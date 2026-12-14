@@ -10,7 +10,8 @@ import { vocabularyKind, type Word } from '@/lib/mandarin';
 import { wordInk } from '@/lib/card-ink';
 import { useSentenceWords } from './use-sentence-words';
 import { useWorkspace } from './workspace';
-import { GlyphReadingSpeaker, MoreReadingsBadge, MultiReadingSpeakers, hasReadingOptions } from './reading-speakers';
+import { GlyphReadingSpeaker, MoreReadingsBadge, MultiReadingSpeakers, WordMeaningsBadge, hasMoreBadge, hasReadingOptions } from './reading-speakers';
+import { wordEntryLead } from '@/lib/vocabulary-meaning';
 import { ExamplePronunciation } from './example-pronunciation';
 import { MeaningText } from './meaning-text';
 import { PairedReadings } from './paired-readings';
@@ -247,6 +248,9 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
   // Words card (card-ink.ts wordInk); other words keep the link colouring. Traditional
   // words are left to the row's own colour, so nothing new is implied for them.
   const wordHanziInk = word && wordInk({ hanzi: word.hanzi }) === 'card-ink-radical' ? 'card-ink-radical' : '';
+  // Word rows lead with the entry's first sense; the rest sit behind its own "+N meanings" pill
+  // (an HSK pill marks an assigned translation, which stays whole).
+  const hintWordLead = (entry: HintWord) => wordEntryLead({ meaning: entry.meaning, kind: entry.search.tab, hsk: Boolean(entry.hsk) });
   const kindLabel = (kind: string) => kind === 'Components' ? 'As a component' : kind === 'Radicals' ? 'As a radical' : 'As a character';
   // Words first: when the tapped glyph is itself a one-character word (我), the word is the
   // popup's main entry — its reading, recording and HSK translation lead, and the separate
@@ -345,7 +349,8 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
             <span className="lesson-hint-word-pronunciation"><span className="pinyin">{word.pinyin}</span>
               {word.pinyin && <ExamplePronunciation request={{ text: word.hanzi, reading: word.pinyin, audio: word.audio ?? null }} label={word.hanzi}/>}
             </span>
-            {word.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={word.meaning}/></span>}
+            {word.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={hintWordLead(word).lead}/></span>}
+              {hintWordLead(word).more > 0 && <span className="lesson-hint-more-readings"><WordMeaningsBadge hanzi={word.hanzi} pinyin={word.pinyin} meaning={word.meaning} more={hintWordLead(word).more} speaker={<ExamplePronunciation request={{ text: word.hanzi, reading: word.pinyin, audio: word.audio ?? null }} label={word.hanzi}/>}/></span>}
           </span>
         </span>
       </DetailExampleReference>}
@@ -367,7 +372,8 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
               {!reuseHeroReading && <span className="lesson-hint-word-pronunciation"><span className="pinyin">{entry.pinyin}</span>
                 {entry.pinyin && <ExamplePronunciation request={{ text: entry.hanzi, reading: entry.pinyin, audio: entry.audio ?? null }} label={entry.hanzi}/>}
               </span>}
-              {entry.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={entry.meaning}/></span>}
+              {entry.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={hintWordLead(entry).lead}/></span>}
+              {hintWordLead(entry).more > 0 && <span className="lesson-hint-more-readings"><WordMeaningsBadge hanzi={entry.hanzi} pinyin={entry.pinyin} meaning={entry.meaning} more={hintWordLead(entry).more} speaker={<ExamplePronunciation request={{ text: entry.hanzi, reading: entry.pinyin, audio: entry.audio ?? null }} label={entry.hanzi}/>}/></span>}
             </span>
           </span>
         </DetailExampleReference>;
@@ -406,7 +412,7 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
               {!reuseHeroReading && <span className="lesson-hint-word-pronunciation">{inlineReading}</span>}
               {row.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={row.meaning}/></span>}
               {/* Keep the shared popup control on its own line below the translation. */}
-              {primary.added > 0 && <span className="lesson-hint-more-readings"><MoreReadingsBadge count={primary.added} spoken={row.spoken} reading={row.pinyin}/></span>}</>}
+              {hasMoreBadge(row.spoken, row.pinyin) && <span className="lesson-hint-more-readings"><MoreReadingsBadge count={primary.added} spoken={row.spoken} reading={row.pinyin}/></span>}</>}
             </span>
           </span>
         </DetailExampleReference>;

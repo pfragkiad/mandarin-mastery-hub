@@ -1291,3 +1291,7 @@
 - [x] Make 'Primary readings only' a pill
 - [x] Rename the switch to a 'Secondary entries' pill, on by default
 - [x] Right-align the View-as dropdown only when it lists several word entries
+
+## Word meanings pill
+- [x] "+N meanings" on word grid cards and word detail cards, each entry keeping its own senses
+- [x] Same "+N meanings" pill on hint cards (hero and small rows) and small grid cards, for characters and words

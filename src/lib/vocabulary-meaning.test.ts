@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { characterMeaning, dictionaryMeanings, uniqueFormSenses, vocabularyLedMeaning } from './vocabulary-meaning';
+import { words } from './mandarin';
+import { characterMeaning, dictionaryMeanings, wordEntryLead, wordLead, uniqueFormSenses, vocabularyLedMeaning } from './vocabulary-meaning';
 
 describe('vocabulary-led character translations', () => {
   it('puts the same-glyph vocabulary translation before the character translation (和)', () => {
@@ -47,5 +48,23 @@ describe('script-form translation merging', () => {
   });
   it('keeps genuinely different senses whole (制 / 製)', () => {
     expect(uniqueFormSenses(['system; overpower'], 'manufacture; produce')).toBe('manufacture; produce');
+  });
+});
+
+// Owner rule: word entries lead with their first sense and keep the rest behind "+N meanings",
+// each entry on its own; HSK-assigned translations stay whole.
+describe('word entry leads', () => {
+  it('splits the two 谢 entries separately: xiè "to thank" +3, Xiè "surname Xie" whole', () => {
+    const entries = words.filter(word => word.hanzi === '谢');
+    const thank = entries.find(word => word.pinyin === 'xiè');
+    const surname = entries.find(word => word.pinyin === 'Xiè');
+    expect(thank && wordLead(thank)).toEqual({ lead: 'to thank', more: 3 });
+    expect(surname && wordLead(surname)).toEqual({ lead: 'surname Xie', more: 0 });
+  });
+  it('keeps an HSK-assigned translation whole and never shortens phrases', () => {
+    const meaning = 'bag; package; to wrap; classifier for packages';
+    expect(wordEntryLead({ meaning, kind: 'word', hsk: true })).toEqual({ lead: meaning, more: 0 });
+    expect(wordEntryLead({ meaning, kind: 'phrase', hsk: false })).toEqual({ lead: meaning, more: 0 });
+    expect(wordEntryLead({ meaning, kind: 'word', hsk: false })).toEqual({ lead: 'bag; package; to wrap', more: 1 });
   });
 });

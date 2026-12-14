@@ -9,6 +9,7 @@ import { TileSpeaker } from './tile-speaker';
 import { SoundChartLink } from './sound-chart-link';
 import { ReadingsPopup } from './readings-popup';
 import { dictionaryMeanings } from '@/lib/vocabulary-meaning';
+import type { ReactNode } from 'react';
 
 // One speaker per recorded reading of a glyph ("liào / liǎo" → liào 🔊 / liǎo 🔊).
 // Purpose: a glyph whose catalogue reading joins several readings with " / " never plays
@@ -26,6 +27,9 @@ export const isMultiReading = (reading: string | null | undefined) => splitReadi
 /** Use the shared multi-reading control whenever a record has either several pinyin readings
  * or additional same-pinyin Cantonese/classifier entries, so its count pill is never hidden. */
 export const hasReadingOptions = (glyph: string, reading: string | null | undefined) => isMultiReading(reading) || Boolean(reading && hasRecordedReadingUsage(glyph) && primaryReadings(glyph, reading).added) || Boolean(reading && furtherMeanings(glyph, reading));
+
+/** Whether a glyph row has anything behind its pill: further readings or further meanings. */
+export const hasMoreBadge = (glyph: string, reading: string) => primaryReadings(glyph, reading).added > 0 || Boolean(furtherMeanings(glyph, reading));
 
 /** Further dictionary meanings of a character whose card leads with only the first one
  * (谢 "to thank" → "+3 meanings"). Only for an exact Characters record with this reading whose
@@ -98,4 +102,13 @@ export function MultiReadingSpeakers({ spoken, reading, variant, textClassName =
     </Fragment>)}
     {showMoreReadings && <MoreReadingsBadge count={primary.added} spoken={spoken} reading={reading} chartFrom={chartFrom} onError={onError}/>}
   </span>;
+}
+
+/** "+N meanings" for one vocabulary word entry whose card leads with its first sense only.
+ * Inputs: that exact entry's headword, reading and recorded meaning — never another entry of
+ * the same written word — and `speaker`, the entry's own audio control for the form's row.
+ * The form is the shared readings popup in meanings mode (numbered senses, already open). */
+export function WordMeaningsBadge({ hanzi, pinyin, meaning, more, speaker }: { hanzi: string; pinyin: string; meaning: string; /** Further senses, from wordLead / wordEntryLead. */ more: number; speaker: ReactNode }) {
+  if (!more) return null;
+  return <ReadingsPopup meanings count={more} glyph={hanzi} items={[{ reading: pinyin, meaning }]} speaker={() => <AudioControlGroup>{speaker}</AudioControlGroup>}/>;
 }

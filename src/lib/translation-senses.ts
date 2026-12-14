@@ -159,6 +159,19 @@ export function groupedTranslationSenses(meanings: string[], reviewed?: Reviewed
   return senses.sort((a, b) => a.rank - b.rank).map(({ glosses, notes }) => ({ glosses, notes }));
 }
 
+/**
+ * What a word card leads with when its entry records several senses (谢 xiè "to thank" with
+ * three more): the first sense's glosses, and how many further senses sit behind the
+ * "+N meanings" pill. Strictly per entry — it reads only the text handed in, so two entries of
+ * one written word (谢 xiè / 谢 Xiè "surname Xie") are never mixed. One sense: text unchanged.
+ */
+export function leadingSense(meaning: string): { lead: string; more: number } {
+  const senses = groupedTranslationSenses([meaning]);
+  const first = senses[0];
+  if (!first || senses.length < 2) return { lead: meaning, more: 0 };
+  return { lead: first.glosses.map(gloss => gloss.text).join('; '), more: senses.length - 1 };
+}
+
 /** Expansion is useful only when the exact-pinyin group holds more than one sense. */
 export function hasMultipleTranslationSenses(items: { meaning: string }[]): boolean {
   return groupedTranslationSenses(items.map(item => item.meaning)).length > 1;

@@ -2,7 +2,7 @@ import { cardMeaning, cardReadingSplit } from './glyph-presentation';
 import { getVocabularyRevision, vocabularyKind, words, type Word } from './mandarin';
 import { TRANSLATION_SEPARATOR } from './data-contract';
 import { characterMeaningNormalization } from './character-meaning-normalization';
-import { groupedTranslationSenses } from './translation-senses';
+import { groupedTranslationSenses, leadingSense } from './translation-senses';
 
 /**
  * Vocabulary-led character translations: when a Characters record's exact glyph is also an HSK
@@ -149,4 +149,19 @@ export function uniqueFormSenses(shown: string[], meaning: string): string {
     .map(sense => splitTopLevel(sense, /[,，]/).filter(term => !given.has(termKey(term))).join(', '))
     .filter(Boolean)
     .join(TRANSLATION_SEPARATOR);
+}
+
+/**
+ * What one vocabulary entry leads with on cards, details, small cards and hint rows, and how
+ * many further senses its "+N meanings" pill holds. Only word entries without an HSK level
+ * (the dictionary import) are shortened: an HSK translation is the short assigned one and
+ * stays whole, even when one written word is several HSK cards. Strictly per entry — only the
+ * text handed in is read, so 谢 xiè and 谢 Xiè "surname Xie" never share senses.
+ */
+export function wordEntryLead(entry: { meaning: string; kind: string; hsk: boolean }): { lead: string; more: number } {
+  return entry.kind === 'word' && !entry.hsk ? leadingSense(entry.meaning) : { lead: entry.meaning, more: 0 };
+}
+/** wordEntryLead for a vocabulary record. */
+export function wordLead(word: Word): { lead: string; more: number } {
+  return wordEntryLead({ meaning: word.meaning, kind: vocabularyKind(word), hsk: word.entry?.hskLevel != null });
 }

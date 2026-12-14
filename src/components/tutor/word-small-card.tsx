@@ -1,4 +1,6 @@
 import { useEffect, type ReactNode } from 'react';
+import { wordLead } from '@/lib/vocabulary-meaning';
+import { WordMeaningsBadge } from './reading-speakers';
 import { Link } from '@tanstack/react-router';
 import { ChevronRight } from 'lucide-react';
 import type { Word } from '@/lib/mandarin';
@@ -33,7 +35,10 @@ export function WordSmallCard({ word, lessonText, sameLabel, footer }: {
   useEffect(() => { ensureWordFrequency?.(); }, [ensureWordFrequency]);
   const hanzi = lessonText?.hanzi ?? word?.hanzi ?? '';
   const pinyin = lessonText?.pinyin ?? word?.pinyin ?? '';
-  const meaning = lessonText?.meaning ?? word?.meaning ?? '';
+  // A lesson's own wording stays as written; a word entry leads with its first sense and keeps
+  // the rest behind the shared "+N meanings" pill (vocabulary-meaning.ts wordLead).
+  const lead = word && !lessonText ? wordLead(word) : null;
+  const meaning = lessonText?.meaning ?? lead?.lead ?? word?.meaning ?? '';
   const hsk = word ? wordHskPill(word) : null;
   const source = defaultWordRankSource(preferences.wordRankSource);
   const ranked = wordFrequencyStore.loaded && wordFrequencyVersion >= 0;
@@ -53,7 +58,7 @@ export function WordSmallCard({ word, lessonText, sameLabel, footer }: {
         <CopyHanzi text={hanzi}/>
       </span>
       <span className="glyph-usage-facts">
-        {preferences.pinyin && pinyin && <span className="glyph-usage-facts-row"><span className="example-pinyin-row"><span className="pinyin">{pinyin}</span><ExamplePronunciation request={{ text: hanzi, reading: pinyin, audio: word && sameReading(word.pinyin, pinyin) ? word.audio ?? null : null }} label={hanzi}/></span></span>}
+        {preferences.pinyin && pinyin && <span className="glyph-usage-facts-row"><span className="example-pinyin-row"><span className="pinyin">{pinyin}</span><ExamplePronunciation request={{ text: hanzi, reading: pinyin, audio: word && sameReading(word.pinyin, pinyin) ? word.audio ?? null : null }} label={hanzi}/>{word && lead && lead.more > 0 && <WordMeaningsBadge hanzi={word.hanzi} pinyin={word.pinyin} meaning={word.meaning} more={lead.more} speaker={<ExamplePronunciation request={{ text: word.hanzi, reading: word.pinyin, audio: word.audio ?? null }} label={word.hanzi}/>}/>}</span></span>}
         <span className={lessonText ? 'lesson-translation' : undefined}><SmallGridMeaning text={meaning}/></span>
       </span>
     </DetailExampleReference>

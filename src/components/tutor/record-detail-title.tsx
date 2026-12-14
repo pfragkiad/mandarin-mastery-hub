@@ -17,7 +17,7 @@ import { CopyHanzi } from './copy-hanzi';
  *  When the identity pills no longer fit on the reading line (they would wrap under the
  *  pinyin, above the translation), they move as one group below the translation instead.
  *  Usage notes follow the entire hero row, below both the hanzi and any wrapped pills. */
-export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, metadataCollapsed = true, hideCopy = false, glyphContent, pinyin, meaning, meaningNote, script, audio, chartLink, pinyinContent, meaningContent, readingsInMeaning = false, pinyinFallback = 'Pinyin not recorded', meaningFallback = 'No English meaning recorded yet', forms, formSwitch, glyphClassName = '', pill, source, glyphAside, stateControl, category, compactHero = false, layout = 'record' }: {
+export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, metadataCollapsed = true, hideCopy = false, glyphContent, pinyin, meaning, meaningNote, script, audio, chartLink, pinyinContent, readingExtra, meaningContent, readingsInMeaning = false, pinyinFallback = 'Pinyin not recorded', meaningFallback = 'No English meaning recorded yet', forms, formSwitch, glyphClassName = '', pill, source, glyphAside, stateControl, category, compactHero = false, layout = 'record' }: {
   /** Compact sourced facts without topics; the full existing facts remain in the disclosure. */
   metadataSummary?: ReactNode;
   metadataDetails?: ReactNode;
@@ -48,6 +48,8 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
   source?: ReactNode;
   /** Replaces the pinyin text + single speaker, e.g. one speaker per reading (MultiReadingSpeakers). */
   pinyinContent?: ReactNode;
+  /** Follows the reading and its audio on the same line (a word's "+N meanings" pill). */
+  readingExtra?: ReactNode;
   /** Replaces the single meaning line, e.g. one meaning per reading (了 le / liǎo). */
   meaningContent?: ReactNode;
   /** The meaningContent already labels each reading with its own speaker (ReadingMeanings
@@ -232,7 +234,7 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
         {source && <SourceInfo inline className="detail-footnote">{source}</SourceInfo>}
         <div className="glyph-usage-facts">
           {!readingsInMeaning && <span className="catalog-detail-pinyin-row">
-            <span className="catalog-detail-reading">{pinyinContent ?? <><span className="pinyin">{pinyin || pinyinFallback}</span>{audio}{chartLink}</>}</span>
+            <span className="catalog-detail-reading">{pinyinContent ?? <><span className="pinyin">{pinyin || pinyinFallback}</span>{audio}{chartLink}</>}{readingExtra}</span>
           </span>}
           {!meaningContent && <h2><MeaningText text={meaning || meaningFallback}/></h2>}
           {(meaningContent || readingsInMeaning) && (meaningContent ?? <h2><MeaningText text={meaning || meaningFallback}/></h2>)}
@@ -254,7 +256,7 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
           {(!readingsInMeaning || identityPills || source || stateControl || category) && <div className="catalog-detail-top-row">
             {(!readingsInMeaning || identityPills || source) && <div className="catalog-detail-pinyin-row" ref={rowRef}>
               {/* Pinyin and its audio controls stay together, followed directly by identity pills and any record-specific source ⓘ. */}
-              {!readingsInMeaning && <span className="catalog-detail-reading">{pinyinContent ?? <><span className="pinyin">{pinyin || pinyinFallback}</span>{audioControls}</>}</span>}
+              {!readingsInMeaning && <span className="catalog-detail-reading">{pinyinContent ?? <><span className="pinyin">{pinyin || pinyinFallback}</span>{audioControls}</>}{readingExtra}</span>}
               {!(pillsBelow && canMovePills) && identityPills}
               {source && <SourceInfo inline className="detail-footnote">{source}</SourceInfo>}
             </div>}
