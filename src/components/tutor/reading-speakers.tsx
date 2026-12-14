@@ -2,7 +2,7 @@ import { AudioControlGroup } from './audio-control-group';
 import { Fragment, useState } from 'react';
 import { Volume2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { characterRecording, playCharacter, primaryReadings, readingMeanings } from '@/lib/catalog-store';
+import { characterRecording, hasRecordedReadingUsage, playCharacter, primaryReadings, readingPopupData } from '@/lib/catalog-store';
 import { useWorkspace } from './workspace';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { TileSpeaker } from './tile-speaker';
@@ -16,11 +16,15 @@ import { ReadingsPopup } from './readings-popup';
 // pipeline (exact character-reading recording → validated Mandarin TTS).
 // Inputs: `spoken` (glyph text to pronounce), `reading` (the recorded reading string),
 // `variant` picks the surrounding control style so each surface keeps its own look.
-// Callers render this only when isMultiReading(reading); single readings keep their own markup.
+// Callers use hasReadingOptions: multiple pinyin readings or a single pinyin with additional
+// Cantonese/classifier entries; ordinary single readings keep their own markup.
 
 /** Readings recorded in one catalogue field, split only on the " / " separator. */
 export const splitReadings = (reading: string | null | undefined) => (reading ?? '').split('/').map(part => part.trim()).filter(Boolean);
 export const isMultiReading = (reading: string | null | undefined) => splitReadings(reading).length > 1;
+/** Use the shared multi-reading control whenever a record has either several pinyin readings
+ * or additional same-pinyin Cantonese/classifier entries, so its count pill is never hidden. */
+export const hasReadingOptions = (glyph: string, reading: string | null | undefined) => isMultiReading(reading) || Boolean(reading && hasRecordedReadingUsage(glyph) && primaryReadings(glyph, reading).added);
 
 export type ReadingSpeakerVariant = 'header' | 'tile' | 'inline' | 'example' | 'practice';
 
@@ -50,11 +54,10 @@ export function GlyphReadingSpeaker({ spoken, reading, variant, onError }: { spo
 /** Shared count opens exact per-reading translations instead of extending the record card. */
 export function MoreReadingsBadge({ count, spoken, reading, chartFrom, onError }: { count: number; spoken: string; reading: string; chartFrom?: string | undefined; onError?: ((message: string | null) => void) | undefined }) {
   if (count < 1) return null;
-  const items = readingMeanings(spoken);
+  const data = readingPopupData(spoken, reading);
   // An ambiguous/contextual component reading must never borrow lexical translations.
-  const parts = splitReadings(reading);
-  if (!items || items.length !== parts.length || items.some(item => !parts.includes(item.reading))) return <span className="more-readings-badge">+{count} {count === 1 ? 'reading' : 'readings'}</span>;
-  return <ReadingsPopup count={count} glyph={spoken} items={items} speaker={each => <AudioControlGroup><GlyphReadingSpeaker spoken={spoken} reading={each} variant="tile" onError={onError}/>{chartFrom && <SoundChartLink reading={each} from={chartFrom} variant="tile"/>}</AudioControlGroup>}/>;
+  if (!data) return <span className="more-readings-badge">+{count} {count === 1 ? 'reading' : 'readings'}</span>;
+  return <ReadingsPopup count={count} glyph={spoken} items={data.items} sourceItems={data.sourceItems} speaker={each => <AudioControlGroup><GlyphReadingSpeaker spoken={spoken} reading={each} variant="tile" onError={onError}/>{chartFrom && <SoundChartLink reading={each} from={chartFrom} variant="tile"/>}</AudioControlGroup>}/>;
 }
 
 /** "reading 🔊 / reading 🔊": every primary reading beside its own speaker. `prefix` (e.g. "Name · ")

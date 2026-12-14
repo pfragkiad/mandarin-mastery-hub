@@ -10,7 +10,7 @@ import { lessonGlyphHint } from '@/lib/lesson-hints';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { useWorkspace } from './workspace';
 import { requestDetailTab } from '@/lib/detail-tab-memory';
-import { GlyphReadingSpeaker, MultiReadingSpeakers, isMultiReading } from './reading-speakers';
+import { GlyphReadingSpeaker, MultiReadingSpeakers, hasReadingOptions } from './reading-speakers';
 import { HintChar, useLessonHints } from './lesson-hints';
 import { SentenceHints } from './sentence-section';
 
@@ -140,7 +140,7 @@ function HowellGlyph({ glyph, self, marked }: { glyph: string; self: boolean; ma
   return <span className="howell-glyph-wrap">
     {tile}{marked && <HashMark/>}
     {pinyin && <span className="howell-glyph-reading">(
-      {isMultiReading(pinyin)
+      {hasReadingOptions(record.hint.spoken, pinyin)
         ? <MultiReadingSpeakers spoken={record.hint.spoken} reading={pinyin} variant="example"/>
         : <><span className="pinyin">{pinyin}</span><GlyphReadingSpeaker spoken={record.hint.spoken} reading={pinyin} variant="example"/></>}
     )</span>}

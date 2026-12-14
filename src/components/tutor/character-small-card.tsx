@@ -9,7 +9,7 @@ import { kindRankSource, usageOrder, usageRank } from '@/lib/usage-frequency';
 import { useWorkspace } from './workspace';
 import { ExampleCardMeta } from './sentence-section';
 import { ExamplePronunciation } from './example-pronunciation';
-import { MultiReadingSpeakers, isMultiReading } from './reading-speakers';
+import { MultiReadingSpeakers, hasReadingOptions } from './reading-speakers';
 import { PairedReadings } from './paired-readings';
 import { pairedReadingRows } from '@/lib/meaning-pointers';
 import { UsageLabel } from './usage-label';
@@ -71,7 +71,7 @@ export function CharacterSmallCard({ entry, kind, sameLabel, headerNote, masked 
       <span className="glyph-usage-facts">
         {paired ? <PairedReadings rows={paired} plain showPinyin={preferences.pinyin} className="small-card-paired" speaker={reading => <ExamplePronunciation request={characterAudioRequest(entry.hanzi, reading)} label={masked ? 'this character' : `character ${entry.hanzi} ${reading}`}/>}/> : <>
         {preferences.pinyin && entry.pinyin && <span className="glyph-usage-facts-row">
-          <span className="example-pinyin-row">{isMultiReading(entry.pinyin) ? <MultiReadingSpeakers spoken={entry.hanzi} reading={entry.pinyin} variant="example"/> : <><span className="pinyin">{entry.pinyin}</span><ExamplePronunciation request={characterAudioRequest(entry.hanzi, entry.pinyin)} label={masked ? 'this character' : `character ${entry.hanzi}`}/></>}</span>
+          <span className="example-pinyin-row">{hasReadingOptions(entry.hanzi, entry.pinyin) ? <MultiReadingSpeakers spoken={entry.hanzi} reading={entry.pinyin} variant="example"/> : <><span className="pinyin">{entry.pinyin}</span><ExamplePronunciation request={characterAudioRequest(entry.hanzi, entry.pinyin)} label={masked ? 'this character' : `character ${entry.hanzi}`}/></>}</span>
         </span>}
         <SmallGridMeaning text={entry.meaning}/></>}
       </span>

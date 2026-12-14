@@ -59,6 +59,45 @@ export interface TranslationSense {
   labels?: string[];
 }
 
+/** Explicit dialect/measure-word metadata that the owner wants outside a mixed main
+ * translation. These are presentation groups, not new dictionary readings or source edits. */
+export type SupplementaryReadingUsage = {
+  main: string;
+  cantonese: string[];
+  classifiers: string[];
+};
+const CANTONESE_NOTE = /[（(]\s*Cant(?:\.|onese)\s*[）)]/i;
+const CLASSIFIER_LIST = /^CL:\s*/i;
+export const isCantoneseUsage = (text: string) => CANTONESE_NOTE.test(text) || /^Cantonese$/i.test(text.trim());
+export const isClassifierList = (text: string) => CLASSIFIER_LIST.test(text.trim());
+/** Remove a dialect qualifier only when the separate red Cantonese pill carries it. */
+export const withoutCantoneseQualifier = (text: string) => text.replace(/\s*[（(]\s*Cant(?:\.|onese)\s*[）)]/gi, '').trim();
+
+/** Split only explicit source labels. A Cantonese label owns its complete grouped sense, so
+ * following unlabelled synonyms stay with it. Never leave a card with an empty translation:
+ * Cantonese-only records remain the primary entry; a classifier list likewise stays if it is
+ * the only recorded content. Multi-reading ownership is resolved by the caller, never guessed. */
+export function supplementaryReadingUsage(meaning: string): SupplementaryReadingUsage {
+  const units = translationSenses(meaning);
+  const classifiers = units.filter(isClassifierList);
+  const lexicalUnits = units.filter(unit => !isClassifierList(unit));
+  const senses = groupedTranslationSenses([lexicalUnits.join('; ')]);
+  const cantoneseSenses = senses.filter(sense => sense.glosses.some(gloss => isCantoneseUsage(gloss.text)));
+  const ordinarySenses = senses.filter(sense => !cantoneseSenses.includes(sense));
+  const separateCantonese = cantoneseSenses.length > 0 && ordinarySenses.length > 0;
+  const cantonese = separateCantonese ? cantoneseSenses.flatMap(sense => sense.glosses.map(gloss => gloss.text)) : [];
+  const removed = new Set(cantonese);
+  const separateClassifiers = classifiers.length > 0 && senses.length > 0;
+  let mainUnits = units.filter(unit => (!separateCantonese || !removed.has(unit)) && (!separateClassifiers || !isClassifierList(unit)));
+  // A classifier may still move out when the remaining primary meaning is Cantonese-only.
+  if (!mainUnits.length && cantonese.length) {
+    mainUnits = units.filter(unit => !isClassifierList(unit));
+    cantonese.length = 0;
+  }
+  if (!mainUnits.length) return { main: meaning, cantonese: [], classifiers: [] };
+  return { main: mainUnits.join('; '), cantonese, classifiers: separateClassifiers ? classifiers : [] };
+}
+
 const SURNAME = /^surname\b/i;
 const VARIANT_POINTER = /^(?:[a-z]+ )?variant of\b/i;
 const opensSense = (gloss: string) => /^classifier\b/i.test(gloss) || translationQualifier(gloss.match(PARENTHETICAL)?.[0].trim() ?? '') !== null;

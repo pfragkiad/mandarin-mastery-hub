@@ -10,6 +10,7 @@ import type { RadicalIdentityFile } from './radical-identities';
 import type { RadicalStrokeFile } from './radical-strokes';
 import { hydrateUsageOrder, type UsageOrderFile } from './usage-frequency';
 import { hydrateCharacterVariants, type CharacterVariantFile } from './character-variants';
+import { supplementaryReadingUsage } from './translation-senses';
 
 export type CatalogRow = [string, string, string, string, CharacterScript?];
 export type CharacterFile = { characters: CatalogRow[] };
@@ -91,6 +92,11 @@ export function recordedCatalogRow(row: CatalogRow): CatalogRow | undefined {
 
 // Rows by glyph, rebuilt whenever the catalogue is rehydrated (catalog.version).
 let primaryIndex: { version: number; rows: Map<string, CatalogRow[]> } | null = null;
+// Cheap gate for single-reading cards: only these glyphs can have additional same-pinyin
+// Cantonese/classifier entries, so ordinary cards never run the full usage/count adapter.
+let readingUsageGlyphs = new Set<string>();
+export const hasRecordedReadingUsage = (glyph: string) => readingUsageGlyphs.has(glyph);
+const containsReadingUsage = (text: string) => /[（(]\s*Cant(?:\.|onese)\s*[）)]|\bCL:/i.test(text);
 
 /** The readings a record's cards lead with, plus how many further readings sit behind the
  * "+N readings" badge.
@@ -124,10 +130,20 @@ export function primaryReadings(glyph: string, pinyin: string): { pinyin: string
   if (splitApplies && catalog.meaningPointers[glyph]) return { pinyin, added: 0 };
   // Every original reading must still be listed before any of them is called primary.
   if (!first.length || first.some(reading => !shown.includes(reading))) return { pinyin, added: 0 };
+  // Explicit Cantonese senses and CL lists add same-pinyin usage entries. Count each
+  // reading/kind once even when both the original and augmented dictionary rows record it.
+  const popup = readingPopupData(glyph, pinyin);
+  const usageAdded = new Set(popup ? [...popup.items, ...popup.sourceItems].flatMap(item => {
+    const usage = supplementaryReadingUsage(item.meaning);
+    return [
+      ...(usage.cantonese.length ? [`${item.reading}:cantonese`] : []),
+      ...(usage.classifiers.length ? [`${item.reading}:classifier`] : []),
+    ];
+  }) : []).size;
   const lead = splitApplies && first.length > 1 ? first[0] : undefined;
   const primary = lead ? [lead] : first;
-  if (primary.length >= shown.length) return { pinyin, added: 0 };
-  return { pinyin: primary.join(' / '), added: shown.length - primary.length, ...(lead ? { lead } : {}) };
+  if (primary.length >= shown.length) return { pinyin, added: usageAdded };
+  return { pinyin: primary.join(' / '), added: shown.length - primary.length + usageAdded, ...(lead ? { lead } : {}) };
 }
 
 export function hydrateCatalog(data: CatalogData, identities?: RadicalIdentityFile, strokes?: RadicalStrokeFile, strokeCatalog?: StrokeFile) {
@@ -176,6 +192,9 @@ export function hydrateCatalog(data: CatalogData, identities?: RadicalIdentityFi
   catalog.readingMeanings = data.readingMeanings ?? {};
   catalog.meaningPointers = data.meaningPointers ?? {};
   catalog.meaningNormalizations = data.meaningNormalizations ?? [];
+  readingUsageGlyphs = new Set();
+  for (const row of [...catalog.characters, ...catalog.radicals, ...catalog.components]) if (containsReadingUsage(row[2])) readingUsageGlyphs.add(row[0]);
+  for (const [glyph, record] of Object.entries(catalog.readingMeanings)) if (Object.values(record.readings).some(containsReadingUsage)) readingUsageGlyphs.add(glyph);
   if (identities) catalog.radicalIdentities = identities;
   if (strokes) catalog.radicalStrokes = strokes;
   catalog.loaded = true; catalog.version += 1;
@@ -209,6 +228,26 @@ export function groupReadingMeanings<T extends { reading: string; meaning: strin
 /** Meaning for one exact reading (e.g. 了 liǎo), or undefined when no reviewed split applies. */
 export function readingMeaning(glyph: string, reading: string): string | undefined {
   return readingMeanings(glyph)?.find(item => item.reading === reading.normalize('NFC'))?.meaning;
+}
+
+export type ReadingPopupItem = { reading: string; meaning: string };
+/** Exact rows for All readings, plus an original single-reading row whose explicit Cantonese/CL
+ * metadata may not be repeated in the later dictionary augmentation. A combined original row
+ * with several readings is never assigned to one of them by guesswork. A single-reading record
+ * without a reviewed split still gets a popup when it has same-pinyin usage entries. */
+export function readingPopupData(glyph: string, pinyin: string): { items: ReadingPopupItem[]; sourceItems: ReadingPopupItem[] } | null {
+  const row = [...catalog.characters, ...catalog.radicals, ...catalog.components].find(item => item[0] === glyph && item[1] === pinyin);
+  if (!row) return null;
+  const readings = pinyin.split('/').map(part => part.trim()).filter(Boolean);
+  const reviewed = readingMeanings(glyph);
+  const validReviewed = reviewed && reviewed.length === readings.length && reviewed.every((item, index) => item.reading === readings[index]?.normalize('NFC')) ? reviewed : null;
+  const items = validReviewed ?? (readings.length === 1 ? [{ reading: readings[0] as string, meaning: row[2] }] : null);
+  if (!items) return null;
+  const original = recordedCatalogRow(row) ?? row;
+  const originalReadings = original[1].split('/').map(part => part.trim()).filter(Boolean);
+  const sourceItems = validReviewed && originalReadings.length === 1 && items.some(item => item.reading === originalReadings[0])
+    ? [{ reading: originalReadings[0] as string, meaning: original[2] }] : [];
+  return { items, sourceItems };
 }
 
 let pending: Promise<void> | null = null;

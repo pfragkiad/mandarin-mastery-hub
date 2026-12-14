@@ -13,7 +13,7 @@ import { loadStrokeGeometry } from '@/lib/character-enrichment';
 import { libraryEntries, libraryDestination, savedGlyphEntry, savedGlyphDestination, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
 import { characterAudioRequest, readingMeanings } from '@/lib/catalog-store';
 import { ExamplePronunciation } from './example-pronunciation';
-import { GlyphReadingSpeaker, MultiReadingSpeakers, isMultiReading } from './reading-speakers';
+import { GlyphReadingSpeaker, MultiReadingSpeakers, hasReadingOptions } from './reading-speakers';
 import { SoundChartLink } from './sound-chart-link';
 import { bookmarkHint, bookmarkLabel, CardDetailsAction, CardPracticeActions } from './record-card-footer';
 import { rememberStartDetails } from '@/lib/detail-trail';
@@ -130,7 +130,7 @@ export function DailyCharacterHero({ children }: { children?: React.ReactNode })
 function DailyPinyin({ entry, showPinyin, chartLinks }: { entry: LibraryEntry; showPinyin: boolean; chartLinks: boolean }) {
   const [error, setError] = useState<string | null>(null);
   // Several readings: each beside its own speaker (hidden pinyin keeps one per reading too).
-  if (isMultiReading(entry.pinyin)) return <div className="daily-hero-pinyin">
+  if (hasReadingOptions(entry.hanzi, entry.pinyin)) return <div className="daily-hero-pinyin">
     <MultiReadingSpeakers spoken={entry.hanzi} reading={entry.pinyin} variant="header" textClassName={showPinyin ? 'pinyin' : 'sr-only'} onError={setError} chartFrom={chartLinks ? entry.hanzi : undefined}/>
     {error && <p className="library-note" role="status">{error}</p>}
   </div>;

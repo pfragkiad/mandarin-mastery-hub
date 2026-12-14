@@ -12,7 +12,7 @@ import { phraseParts, wordCharacters, isChineseGlyph } from '@/lib/vocabulary-de
 import { useWorkspace } from './workspace';
 import { CharacterDecomposition } from './character-enrichment';
 import { ExamplePronunciation } from './example-pronunciation';
-import { MultiReadingSpeakers, isMultiReading } from './reading-speakers';
+import { MultiReadingSpeakers, hasReadingOptions } from './reading-speakers';
 
 /** The breakdown's source ⓘ note, shown beside the Decomposition drawer tab (word detail
  *  cards) exactly as the glyph cards show theirs. Phrases and words carry different notes. */
@@ -33,7 +33,7 @@ export function VocabularyCharacterHeading({ glyph, pinyin = '' }: { glyph: stri
   const reading = pinyin || facts?.pinyin || '';
   return <div className="decomposition-part">
     {destination ? <Button asChild variant="ghost" className={`decomposition-glyph${glyphRadicalLinks(glyph).length ? ' is-radical' : ''}`}><Link to="/characters" search={destination} resetScroll={false} title={openDetailsHint(glyph, destination.tab)} aria-label={openDetailsHint(glyph, destination.tab)}><strong lang="zh-CN">{glyph}</strong></Link></Button> : <strong lang="zh-CN" className={`decomposition-glyph decomposition-glyph-static${glyphRadicalLinks(glyph).length ? ' is-radical' : ''}`}>{glyph}</strong>}
-    <div className="vocabulary-part-facts"><span className="example-pinyin-row">{isMultiReading(reading) ? <MultiReadingSpeakers spoken={glyph} reading={reading} variant="example"/> : <><span className="pinyin">{reading || '—'}</span>{reading && <ExamplePronunciation request={characterAudioRequest(glyph, reading)} label={`character ${glyph}`}/>}</>}</span><small>{facts?.meaning || 'Meaning not recorded'}</small></div>
+    <div className="vocabulary-part-facts"><span className="example-pinyin-row">{hasReadingOptions(glyph, reading) ? <MultiReadingSpeakers spoken={glyph} reading={reading} variant="example"/> : <><span className="pinyin">{reading || '—'}</span>{reading && <ExamplePronunciation request={characterAudioRequest(glyph, reading)} label={`character ${glyph}`}/>}</>}</span><small>{facts?.meaning || 'Meaning not recorded'}</small></div>
   </div>;
 }
 

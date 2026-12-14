@@ -10,15 +10,46 @@ vi.mock('./pointed-meaning', () => ({ PointedParts: () => null }));
 vi.mock('@/lib/catalog-store', () => ({ groupReadingMeanings: () => [] }));
 
 describe('Reading accordion', () => {
-  it('keeps measure words and catalogue identifiers outside the numbered sense count', () => {
+  it('moves measure words into a separate same-pinyin entry, outside numbered senses', () => {
     const data = JSON.parse(readFileSync('public/data/translation-senses.json', 'utf8')) as ReviewedTranslationFile;
     const record = data.entries['鳥']!['niǎo']!;
     const { container } = render(<ReadingMeanings translationPopup items={[{ reading: record.pinyin, meaning: record.originalText }]} reviewed={{ [record.pinyin]: record }}/>);
     const trigger = screen.getByRole('button', { name: 'Translations for niǎo' });
     expect(trigger.querySelector('.reading-more-senses')?.textContent).toBe('+2 more');
     expect(container.querySelector('.reading-translation-metadata')?.textContent).toContain('Kangxi radical 196');
-    expect(container.querySelector('.reading-translation-metadata')?.textContent).toContain('CL:');
-    expect(container.querySelector('.reading-translation-metadata .translation-sense-number')).toBeNull();
+    expect(container.querySelector('.reading-translation-metadata')?.textContent).not.toContain('CL:');
+    expect(container.querySelector('.reading-classifier')?.textContent).toContain('Classifier');
+    expect(container.querySelector('.reading-classifier')?.textContent).toContain('隻 / 只 (zhī)');
+    expect(container.querySelector('.reading-classifier .translation-sense-number')?.textContent).toBe('');
+  });
+  it('separates 觉’s classifier and 吨’s Cantonese sense from their main translations', () => {
+    const data = JSON.parse(readFileSync('public/data/translation-senses.json', 'utf8')) as ReviewedTranslationFile;
+    const jiao = data.entries['觉']!['jiào']!;
+    const { container: sleep } = render(<ReadingMeanings translationPopup items={[{ reading: jiao.pinyin, meaning: jiao.originalText }]} reviewed={{ jiào: jiao }}/>);
+    expect(sleep.querySelector('.reading-meaning:not(.reading-classifier)')?.textContent).toContain('a nap; a sleep');
+    expect(sleep.querySelector('.reading-meaning:not(.reading-classifier)')?.textContent).not.toContain('CL:');
+    expect(sleep.querySelector('.reading-classifier')?.textContent).toContain('場 / 场 (cháng)');
+
+    const dun = data.entries['吨']!['dūn']!;
+    const { container } = render(<ReadingMeanings translationPopup items={[{ reading: dun.pinyin, meaning: dun.originalText }]} reviewed={{ dūn: dun }}/>);
+    expect(container.querySelector('.reading-meaning:not(.reading-cantonese)')?.textContent).toContain('metric ton');
+    expect(container.querySelector('.reading-meaning:not(.reading-cantonese)')?.textContent).not.toContain('babble');
+    expect(container.querySelector('.reading-cantonese .translation-cantonese')?.textContent).toBe('Cantonese');
+    expect(container.querySelector('.reading-cantonese')?.textContent).toContain('to babble, gibberish');
+    expect(container.querySelectorAll('.reading-meaning-reading .pinyin')).toHaveLength(2);
+  });
+  it('retains an original Cantonese sense when the later reviewed reading omits it', () => {
+    const data = JSON.parse(readFileSync('public/data/translation-senses.json', 'utf8')) as ReviewedTranslationFile;
+    const record = data.entries['呢']!['ne']!;
+    const { container } = render(<ReadingMeanings translationPopup items={[{ reading: 'ne', meaning: record.originalText }, { reading: 'ní', meaning: 'dense wool fabric (used for coats and jackets)' }]} sourceItems={[{ reading: 'ne', meaning: 'interrogative or emphatic final; (Cant.) this' }]} reviewed={{ ne: record }}/>);
+    expect(container.querySelector('.reading-cantonese')?.textContent).toContain('this');
+    expect(container.querySelector('.reading-meaning:not(.reading-cantonese)')?.textContent).not.toContain('(Cant.)');
+  });
+  it('does not create an empty main entry for a Cantonese-only record', () => {
+    const { container } = render(<ReadingMeanings translationPopup items={[{ reading: 'dāi', meaning: '(Cant.) a necktie, a tire' }]}/>);
+    expect(container.querySelectorAll('.reading-meaning')).toHaveLength(1);
+    expect(container.querySelector('.translation-cantonese')?.textContent).toBe('Cantonese');
+    expect(container.querySelector('.translation-sense-text')?.textContent).toContain('a necktie, a tire');
   });
   it('uses the exact reviewed partition for the first sense and remaining count', () => {
     const reviewed = {

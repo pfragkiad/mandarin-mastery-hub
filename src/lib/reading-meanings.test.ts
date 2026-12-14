@@ -43,6 +43,18 @@ describe('meaning for each reading', () => {
     expect(primaryReadings('和', 'hé / hè')).toEqual({ pinyin: 'hé / hè', added: 0 });
   });
 
+  it('counts explicit Cantonese and classifier usage as additional same-pinyin entries', () => {
+    const shown = (glyph: string) => catalog.characters.find(item => item[0] === glyph)![1];
+    expect(primaryReadings('千', shown('千'))).toEqual({ pinyin: 'qiān', added: 1 });
+    expect(primaryReadings('呢', shown('呢'))).toEqual({ pinyin: 'ne', added: 2 });
+    expect(primaryReadings('呀', shown('呀'))).toEqual({ pinyin: 'ya', added: 2 });
+    expect(primaryReadings('吨', shown('吨'))).toEqual({ pinyin: 'dūn', added: 2 });
+    expect(primaryReadings('觉', shown('觉'))).toEqual({ pinyin: 'jué', added: 2 });
+    expect(cardMeaning('千', shown('千'), catalog.characters.find(row => row[0] === '千')![2])).toBe('thousand; many, numerous; very');
+    expect(cardMeaning('吨', shown('吨'), catalog.characters.find(row => row[0] === '吨')![2])).toBe('metric ton');
+    expect(cardMeaning('呢', shown('呢'), catalog.characters.find(row => row[0] === '呢')![2])).toBe('interrogative or emphatic final');
+  });
+
   it('差 shows chà with its own meaning, never the combined translation of several readings', () => {
     const row = catalog.characters.find(item => item[0] === '差')!;
     expect(row[2]).toBe('to differ; different, wrong; nearly, almost; an officer');

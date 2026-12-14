@@ -1270,3 +1270,9 @@
 - [x] Hide duplicated pinyin/audio in single-character hint entries only when their displayed reading matches the hint hero; preserve different readings, additional-reading pills and multi-character word rows. Three rule tests, 28 hint interactions and 就/觉 at both widths pass.
 - [x] Move reading-wide Taiwan labels out of pinyin into cyan translation usage pills, preserving exact regional scope; 会/和/唫 verified at both widths, 32 review/meaning tests pass.
 - [x] Investigate the apparent duplicate 会 entry: huì's final sense records Taiwan huǐ, and huǐ is an independently recorded regional reading of that shared meaning; no records or flags deleted.
+
+# Classifier and Cantonese reading entries
+- [x] Keep the readings form on a placeholder until lazy reviewed processing finishes; never show fallback text that changes after opening.
+- [x] Keep explicit CL/classifier notes and Cantonese meanings out of mixed main translations; show each as an additional same-pinyin entry, with Cantonese in red and classifier wording spelled out.
+- [x] Preserve exact readings, recordings, reviewed text and review flags; fail closed when a mixed multi-reading source does not identify the owning pronunciation.
+- [x] Add focused tests and verify 觉, 呢, 千, 呀 and 吨 on wide and wrapping layouts, including counts, expansion and independent audio controls.

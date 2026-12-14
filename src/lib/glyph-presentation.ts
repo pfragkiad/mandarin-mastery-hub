@@ -3,6 +3,7 @@ import { radicalIdentity, type RadicalLink } from './radical-identities';
 import { radicalForms } from './radical-strokes';
 import { componentFormMeaning, componentFormReference } from './component-form-references';
 import { characterMeaningNormalization } from './character-meaning-normalization';
+import { supplementaryReadingUsage } from './translation-senses';
 
 // Exact Unicode 17.0 NamesList entries and attributed component descriptions;
 // never classify from appearance or missing pinyin.
@@ -62,7 +63,10 @@ export function primaryReadingMeaning(glyph: string, pinyin: string, meaning: st
  * meaning when the original joined several readings (primaryReadingMeaning). Other reviewed
  * per-reading senses stay behind the "+N readings" pill, so cards never grow with added readings. */
 export function cardMeaning(glyph: string, pinyin: string, meaning: string): string {
-  return displayMeaning(primaryReadingMeaning(glyph, pinyin, meaning) ?? componentFormMeaning(glyph, pinyin, meaning) ?? radicalNoteMeaning(glyph, meaning) ?? characterMeaningNormalization(glyph, pinyin, meaning)?.meaning ?? meaning);
+  const recorded = primaryReadingMeaning(glyph, pinyin, meaning) ?? componentFormMeaning(glyph, pinyin, meaning) ?? radicalNoteMeaning(glyph, meaning) ?? characterMeaningNormalization(glyph, pinyin, meaning)?.meaning ?? meaning;
+  // Explicit Cantonese senses and CL lists live in their own same-pinyin popup entries;
+  // mixed main cards show only the ordinary meanings. Source records stay unchanged.
+  return displayMeaning(supplementaryReadingUsage(recorded).main);
 }
 
 /** The reviewed per-reading split the Advanced drawer may show for this exact record, or null. */

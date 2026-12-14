@@ -16,7 +16,7 @@ import { detailTrail } from '@/lib/detail-trail';
 import { RANK_SOURCES, kindRankSource, usageOrder, usageRank } from '@/lib/usage-frequency';
 import { IncrementalList } from './incremental-list';
 import { TileSpeaker } from './tile-speaker';
-import { MultiReadingSpeakers, isMultiReading } from './reading-speakers';
+import { MultiReadingSpeakers, hasReadingOptions } from './reading-speakers';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { useWorkspace } from './workspace';
 import { GameChoices } from './game-controls';
@@ -224,7 +224,7 @@ export function RecordReading({ glyph, kind, entry, textClassName }: { glyph: st
   const pinyin = entry.pinyin || fallback?.pinyin || '';
   if (!spoken && !pinyin) return null;
   return <span className={`pinyin ${textClassName}`}>
-    {spoken && reading && isMultiReading(reading)
+    {spoken && reading && hasReadingOptions(spoken, reading)
       ? <MultiReadingSpeakers spoken={spoken} reading={reading} variant="tile" textClassName="pinyin-text" prefix={!fallback && info.componentName ? 'Name · ' : undefined}/>
       : <><span className="pinyin-text">{pinyin}</span><TileSpeaker available={audioAvailable} hasRecording={Boolean(recording)} label={`Listen to ${spoken ?? glyph}`} unavailableLabel={`No audio available for ${spoken ?? glyph}`} title={recording ? 'Listen · Recording' : 'Mandarin speech · no recording'} onActivate={async () => { if (spoken) await playCharacter(spoken, preferences.slow, reading); }}/></>}
   </span>;

@@ -10,7 +10,7 @@ import { vocabularyKind, type Word } from '@/lib/mandarin';
 import { wordInk } from '@/lib/card-ink';
 import { useSentenceWords } from './use-sentence-words';
 import { useWorkspace } from './workspace';
-import { GlyphReadingSpeaker, MoreReadingsBadge, MultiReadingSpeakers, isMultiReading } from './reading-speakers';
+import { GlyphReadingSpeaker, MoreReadingsBadge, MultiReadingSpeakers, hasReadingOptions } from './reading-speakers';
 import { ExamplePronunciation } from './example-pronunciation';
 import { MeaningText } from './meaning-text';
 import { PairedReadings } from './paired-readings';
@@ -312,7 +312,7 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
             {/* The speaker is the hero's only control, so listening never navigates. */}
             {word.pinyin && <ExamplePronunciation request={{ text: word.hanzi, reading: word.pinyin, audio: word.audio ?? null }} label={word.hanzi}/>}
           </span>
-          : hint?.pinyin ? (isMultiReading(hint.pinyin)
+          : hint?.pinyin ? (hasReadingOptions(hint.spoken, hint.pinyin)
             ? <span className="lesson-hint-pinyin"><MultiReadingSpeakers spoken={hint.spoken} reading={hint.pinyin} variant="example"/></span>
             : <span className="lesson-hint-pinyin"><span className="pinyin">{hint.pinyin}</span><GlyphReadingSpeaker spoken={hint.spoken} reading={hint.pinyin} variant="example"/></span>)
             : hint?.componentName ? <span className="lesson-hint-pinyin"><span className="pinyin">Name · {hint.componentName}</span></span> : null}
@@ -378,7 +378,7 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
         const primary = primaryReadings(row.spoken, row.pinyin);
         const reuseHeroReading = !row.componentName && hintReadingMatchesHero(row.glyph, primary.pinyin, heroReading);
         const inlineReading = row.pinyin
-          ? (isMultiReading(row.pinyin)
+          ? (hasReadingOptions(row.spoken, row.pinyin)
             ? <MultiReadingSpeakers spoken={row.spoken} reading={row.pinyin} variant="example" showMoreReadings={false}/>
             : <><span className="pinyin">{row.pinyin}</span><GlyphReadingSpeaker spoken={row.spoken} reading={row.pinyin} variant="example"/></>)
           : row.componentName ? <span className="pinyin">Name · {row.componentName}</span> : null;

@@ -13,7 +13,7 @@ import { isSentencePhrasesLoaded, isVocabularyLoaded, vocabularyKind, type Word 
 import { randomOverviewWord, randomOverviewIdiom, overviewWordDestination, randomOverviewCharacter, overviewCharacterDestination } from '@/lib/overview';
 import { loadIdioms, type IdiomRankClass } from '@/lib/idioms';
 import { catalog, characterAudioRequest } from '@/lib/catalog-store';
-import { MultiReadingSpeakers, isMultiReading } from './reading-speakers';
+import { MultiReadingSpeakers, hasReadingOptions } from './reading-speakers';
 import { libraryEntries, filterLibrary, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
 import { ExamplePronunciation } from './example-pronunciation';
 import { SoundChartLink } from './sound-chart-link';
@@ -254,7 +254,7 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
           <div className="discovery-record-pinyin">
             {/* Glyph tiles (never Words/Phrases) add the Sound chart link beside each reading's speaker,
                 following the same "Sound chart links on cards" setting as the Glyphs grid cards. */}
-            {!word && entry && isMultiReading(entry.pinyin) ? <MultiReadingSpeakers spoken={entry.hanzi} reading={entry.pinyin} variant="header" textClassName={preferences.pinyin ? 'pinyin' : 'sr-only'} onError={setAudioError} chartFrom={chartLinks ? entry.hanzi : undefined}/> : <>
+            {!word && entry && hasReadingOptions(entry.hanzi, entry.pinyin) ? <MultiReadingSpeakers spoken={entry.hanzi} reading={entry.pinyin} variant="header" textClassName={preferences.pinyin ? 'pinyin' : 'sr-only'} onError={setAudioError} chartFrom={chartLinks ? entry.hanzi : undefined}/> : <>
             {preferences.pinyin && <span className="pinyin">{pinyin}</span>}
             <AudioControlGroup><ExamplePronunciation request={word ? { ...characterAudioRequest(word.hanzi, word.pinyin), audio: word.audio ?? null } : characterAudioRequest(entry?.hanzi ?? '', entry?.pinyin ?? '')} label={hanzi ?? 'this record'} onError={setAudioError}/>
             {!word && entry?.pinyin && chartLinks && <SoundChartLink reading={entry.pinyin} from={entry.hanzi} variant="header"/>}</AudioControlGroup></>}

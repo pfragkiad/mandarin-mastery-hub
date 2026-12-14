@@ -7,7 +7,7 @@ import { Link } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
 import { useWorkspace } from './workspace';
 import { ExamplePronunciation } from './example-pronunciation';
-import { MultiReadingSpeakers, isMultiReading } from './reading-speakers';
+import { MultiReadingSpeakers, hasReadingOptions } from './reading-speakers';
 import { EtymologyPanel, EtymologyRecordLink, ScriptPairArrow, etymologyHasContent, useInheritedEtymology } from './etymology-section';
 import type { RelatedForm } from '@/lib/etymology';
 
@@ -46,7 +46,7 @@ function CharacterHeading({ glyph, hasNotes, counterpart }: { glyph: string; has
     {/* With a traditional form's notes shown below, the pair reads "师 → 師" on one line. */}
     {counterpart ? <span className="etymology-script-pair">{tile}<ScriptPairArrow form={counterpart}/></span> : tile}
     <div className="vocabulary-part-facts">
-      <span className="example-pinyin-row">{isMultiReading(reading)
+      <span className="example-pinyin-row">{hasReadingOptions(glyph, reading)
         ? <MultiReadingSpeakers spoken={glyph} reading={reading} variant="example"/>
         : <><span className="pinyin">{reading || '—'}</span>{reading && <ExamplePronunciation request={characterAudioRequest(glyph, reading)} label={`character ${glyph}`}/>}</>}</span>
       <small>{facts?.meaning || 'Meaning not recorded'}</small>

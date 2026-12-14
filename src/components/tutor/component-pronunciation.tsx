@@ -9,7 +9,7 @@ import { useWorkspace } from './workspace';
 import { contextualRadical } from '@/lib/radical-context';
 import { sharedFormPresentation } from './decomposition-tree';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
-import { MultiReadingSpeakers, isMultiReading } from './reading-speakers';
+import { MultiReadingSpeakers, hasReadingOptions } from './reading-speakers';
 import { MeaningText } from './meaning-text';
 
 /** Keep the recorded gloss intact; offer the shared full-text hint only when the
@@ -63,6 +63,6 @@ export function ComponentPronunciation({ glyph, position, owner, showMeaning = f
     ? <span className="stroke-component-reading-meaning">{pronunciation}{translation}</span>
     : pronunciation;
   // Several recorded readings (" / ") each get their own speaker for that exact reading.
-  if (spoken && reading && pinyin === reading && isMultiReading(reading)) return withMeaning(<span className="component-pronunciation"><MultiReadingSpeakers spoken={spoken} reading={reading} variant="inline"/></span>);
+  if (spoken && reading && pinyin === reading && hasReadingOptions(spoken, reading)) return withMeaning(<span className="component-pronunciation"><MultiReadingSpeakers spoken={spoken} reading={reading} variant="inline"/></span>);
   return withMeaning(<span className="component-pronunciation">{pinyin && <span className="pinyin">{pinyin}</span>}<Button variant="ghost" size="icon" className={`decomposition-listen${recording ? '' : ' audio-tts-only'}`} disabled={!available} aria-label={available ? `Listen to ${spoken ?? glyph}` : `No audio available for ${glyph}`} title={available ? 'Listen to component pronunciation' : 'No recorded component pronunciation'} onClick={() => { if (spoken) void playCharacter(spoken, preferences.slow, reading); }}><Volume2 size={13}/></Button></span>);
 }

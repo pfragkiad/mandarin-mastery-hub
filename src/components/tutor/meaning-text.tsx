@@ -2,7 +2,7 @@ import { vocabularyData } from '@/lib/data-contract';
 import { parsePinyin, toneMark } from '@/lib/pinyin-guide';
 import { MeaningReading } from './meaning-reading';
 import { Fragment } from 'react';
-import { pronunciationNote, translationQualifier } from '@/lib/translation-senses';
+import { isCantoneseUsage, pronunciationNote, translationQualifier } from '@/lib/translation-senses';
 
 /** Display-only conversion of explicitly numbered dictionary readings. Unsupported
  * bracket content stays literal; no reading is derived from a neighbouring glyph. */
@@ -73,10 +73,12 @@ export function MeaningText({ text, sentence = false, qualifierPills = false }: 
       ? translationQualifier(part, parts.slice(0, index).join('')) ?? (parts.slice(index + 1).join('').trim() ? null : pronunciationNote(part))
       : null;
     const regional = qualifier !== null && /^Taiwan(?:\s|$)/i.test(qualifier);
-    const content = meaningReadings(qualifier === 'Taiwan reading' ? 'Taiwan' : qualifier ?? part).map((piece, i) => piece.reading
+    const cantonese = qualifier !== null && isCantoneseUsage(qualifier);
+    const label = qualifier === 'Taiwan reading' ? 'Taiwan' : cantonese ? 'Cantonese' : qualifier ?? part;
+    const content = meaningReadings(label).map((piece, i) => piece.reading
       ? <MeaningReading key={i} reading={piece.reading} glyph={piece.glyph ?? ''} bare={qualifier !== null}/>
       : piece.text);
-    if (qualifier !== null) return <span key={index} className={`word-hsk-id phrase-style-pill translation-qualifier${regional ? ' translation-region' : ''}`}>{content}</span>;
+    if (qualifier !== null) return <span key={index} className={`word-hsk-id phrase-style-pill translation-qualifier${regional ? ' translation-region' : ''}${cantonese ? ' translation-cantonese' : ''}`}>{content}</span>;
     return /^component form of/i.test(part) || /^[（(]/.test(part)
       ? <em key={index} className="italic">{content}</em>
       : <Fragment key={index}>{content}</Fragment>;
