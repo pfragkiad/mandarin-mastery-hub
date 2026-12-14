@@ -1252,3 +1252,6 @@
 
 ## Plain right-aligned sense numbers
 - [x] Remove dots from sense numbers, retaining a shared right edge and left-aligned translations; verified all 13 markers at 1402/390px, preview build OK.
+
+## Indexed meaning previews
+- [x] Always index the first meaning of multi-entry readings and add a +N more expansion pill; centred numbers and shared left translation edge verified at 1402/390px, indices 1–13 without repetition, single entries plain; preview build OK.

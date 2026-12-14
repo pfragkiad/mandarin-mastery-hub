@@ -45,17 +45,20 @@ export function ReadingMeanings({ items, speaker, className, translationPopup = 
     return () => observer?.disconnect();
   });
   if (translationPopup) return <Accordion type="single" collapsible className="reading-meanings readings-popup-list">
-    {samePinyinGroups(items).map(group => <AccordionItem value={group.reading} className="reading-meaning reading-accordion-item" key={group.reading}>
+    {samePinyinGroups(items).map(group => {
+      const senses = group.items.flatMap(item => translationSenses(item.meaning).map(text => ({ text, pointer: item.parts?.find(part => part.text === text) })));
+      const first = senses[0];
+      return <AccordionItem value={group.reading} className="reading-meaning reading-accordion-item" key={group.reading}>
       <span className="reading-meaning-label"><span className="reading-meaning-reading"><span className="pinyin" lang="zh-Latn-pinyin">{group.reading}</span>{speaker?.(group.reading)}</span></span>
       {hasMultipleTranslationSenses(group.items) ? <>
-        <AccordionTrigger className="reading-translation-trigger" aria-label={`Translations for ${group.reading}`}><span><MeaningText text={(group.items[0]?.meaning ?? '').split(';')[0] ?? ''}/></span></AccordionTrigger>
+        <AccordionTrigger className="reading-translation-trigger" aria-label={`Translations for ${group.reading}`}><span className="reading-first-sense"><span className="translation-sense-number">1</span><span className="translation-sense-text"><MeaningText text={first?.text ?? ''} qualifierPills/> <span className="more-readings-badge reading-more-senses">+{senses.length - 1} more</span></span></span></AccordionTrigger>
         <AccordionContent className="reading-translation-content">
           {/* Number only recorded semicolon boundaries; exact sense pointers retain their
               own links and embedded pronunciations continue using the shared speaker. */}
-          <ol className="translation-senses">{group.items.flatMap(item => translationSenses(item.meaning).map(text => ({ text, pointer: item.parts?.find(part => part.text === text) }))).map(({ text, pointer }, index) => <li key={index}>{pointer ? <PointedParts parts={[pointer]} qualifierPills/> : <MeaningText text={text} qualifierPills/>}</li>)}</ol>
+          <ol className="translation-senses" start={2}>{senses.slice(1).map(({ text, pointer }, index) => <li key={index}><span className="translation-sense-number">{index + 2}</span><span className="translation-sense-text">{pointer ? <PointedParts parts={[pointer]} qualifierPills/> : <MeaningText text={text} qualifierPills/>}</span></li>)}</ol>
         </AccordionContent>
       </> : <span>{group.items[0]?.parts ? <PointedParts parts={group.items[0].parts} qualifierPills/> : <MeaningText text={group.items[0]?.meaning ?? ''} qualifierPills/>}</span>}
-    </AccordionItem>)}
+    </AccordionItem>; })}
   </Accordion>;
   return <div ref={ref} className={`reading-meanings pointed-meaning${className ? ` ${className}` : ''}`}>
     {groupReadingMeanings(items).map(({ readings, first: item }) => <span key={readings.join('/')} className="reading-meaning">

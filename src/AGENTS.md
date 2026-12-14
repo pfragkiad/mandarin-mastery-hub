@@ -8,4 +8,4 @@
 - Added readings never change a card's layout: MultiReadingSpeakers trims every surface to the record's original readings (catalog-store primaryReadings, fail closed) and appends the shared MoreReadingsBadge; ReadingsPopup renders exact-pinyin grouped translations behind the shared count pill (bottom sheet when its readable width cannot fit), so no card spans extra grid tracks.
 
 - Audio eligibility and status messages stay in audio.ts; multi-character callers pass spoken text into usePronunciationAvailability, so single-syllable controls never promise Fish playback.
-- Detailed translations use the shared single-open Accordion inside ReadingsPopup, translationSenses for top-level semicolon boundaries and MeaningText's opt-in entry-leading qualifier pills; this avoids nested overlays while preserving exact sense pointers and independent audio.
+- Detailed translations use the shared single-open Accordion inside ReadingsPopup, keeping the first indexed sense visible with a remaining-sense count and expanding only later senses in matching columns; translationSenses preserves source boundaries and opt-in qualifier pills avoid changing other surfaces.

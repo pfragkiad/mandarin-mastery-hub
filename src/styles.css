@@ -7232,21 +7232,23 @@ html:root button.more-readings-badge.more-readings-badge[data-ui-button] { heigh
 .readings-popup-list .reading-meaning-reading { flex: 0 0 auto; gap: var(--pronunciation-group-gap); justify-content: flex-start; }
 /* The final fixed track shares the Close button's axis, even when preview text wraps. */
 html:root button.reading-translation-trigger.reading-translation-trigger { display: grid; grid-template-columns: minmax(0, 1fr) var(--readings-action-size); align-items: center; width: 100%; min-width: 0; height: auto; min-height: 0; padding: 0; gap: 8px; font-size: inherit !important; line-height: inherit; font-weight: inherit; text-align: left; white-space: normal; text-decoration: none; }
-.reading-translation-trigger > span { min-width: 0; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.reading-translation-trigger > .reading-first-sense { min-width: 0; display: grid; grid-template-columns: 3ch minmax(0, 1fr); gap: 12px; }
+.reading-more-senses { display: inline-block; margin-left: 4px; vertical-align: middle; }
 .reading-translation-trigger > svg { justify-self: center; width: 14px; height: 14px; }
 .reading-accordion-item { border: 0; }
 .reading-accordion-item > h3 { min-width: 0; margin: 0; padding: 0; font-size: inherit; font-weight: inherit; }
-.reading-accordion-item > [role='region'] { grid-column: 1 / -1; min-width: 0; }
+.reading-accordion-item > [role='region'] { grid-column: 2; min-width: 0; }
 .reading-translation-content { padding: 14px 0 0; }
-.translation-senses { margin: 0; padding: 0; list-style: none; counter-reset: translation-sense; font-size: var(--small-card-meaning-size); line-height: var(--small-card-meaning-line); }
-.translation-senses > li { position: relative; counter-increment: translation-sense; padding-left: calc(3ch + 12px); margin-block: 10px; text-align: left; }
-.translation-senses > li::before { content: counter(translation-sense); position: absolute; left: 0; top: 0; width: 3ch; text-align: right; font-variant-numeric: tabular-nums; color: var(--muted-foreground); }
+.translation-senses { margin: 0; padding: 0; list-style: none; font-size: var(--small-card-meaning-size); line-height: var(--small-card-meaning-line); }
+.translation-senses > li { display: grid; grid-template-columns: 3ch minmax(0, 1fr); gap: 12px; margin-block: 10px; text-align: left; }
+.translation-sense-number { text-align: center; align-self: start; font-variant-numeric: tabular-nums; color: var(--muted-foreground); }
+.translation-sense-text { min-width: 0; text-align: left; overflow-wrap: anywhere; }
 .translation-senses > li:first-child { margin-top: 0; }
 .translation-senses > li:last-child { margin-bottom: 0; }
 .translation-senses > li::marker { color: var(--muted-foreground); }
 /* Reuse the recorded-style pill, keeping longer source labels readable on narrow forms. */
 html:root .translation-qualifier.word-hsk-id { display: inline; white-space: normal; font-weight: 500; font-style: normal; letter-spacing: 0; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
-@container (max-width: 350px) { .readings-popup-list .reading-meaning { grid-template-columns: minmax(0, 1fr); row-gap: 6px; } .readings-popup-list .reading-meaning-label { max-width: 100%; } }
+@container (max-width: 350px) { .readings-popup-list .reading-meaning { grid-template-columns: minmax(0, 1fr); row-gap: 6px; } .readings-popup-list .reading-meaning-label { max-width: 100%; } .reading-accordion-item > [role='region'] { grid-column: 1; } }
 
 .readings-form-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .readings-form-heading h3 { margin: 0; padding-right: 0; }
