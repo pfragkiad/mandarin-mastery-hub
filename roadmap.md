@@ -1330,3 +1330,4 @@
 - [x] Reword the pair note: "No usage scope or regional note is recorded for this pair…" everywhere it appears.
 - [x] Grid card shows source-only variants as inert greyed boxes (greyed purple = traditional variant, grey = Unicode variant), no stroke count; detail tile uses the same inks.
 - [ ] Stroke names handover (reports/stroke-names-frontend-handover.md): verify acceptance examples in the app; `import-stroke-name-supplements.py --check` fails on catalog.json baseline hash (owner's data side).
+- [x] Source-only variant box: ghost dashed border on grid card + detail selector; grid box not clickable, no hint. Owner still to confirm it shows in their preview.

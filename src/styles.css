@@ -1928,14 +1928,14 @@ html .search-field .search-modes .search-toggle { position: static; transform: n
 /* Source-only variant forms share two disabled inks everywhere they appear (detail tile and
    grid-card box): greyed purple for traditional variants, plain grey for the other Unicode variants. */
 :root { --source-variant-traditional: color-mix(in oklab, var(--traditional) 45%, var(--muted-foreground)); --source-variant-other: var(--muted-foreground); }
-.radical-form-choice.is-unavailable { cursor: default; opacity: .65; border-style: dashed; }
+.radical-form-choice.radical-form-choice.is-unavailable, .radical-form-choice.radical-form-choice.is-unavailable:hover { cursor: default; opacity: .7; background: transparent; border: 1.5px dashed color-mix(in oklab, var(--source-variant-other) 70%, transparent); }
+.radical-form-choice.radical-form-choice.is-unavailable.is-traditional, .radical-form-choice.radical-form-choice.is-unavailable.is-traditional:hover { border-color: color-mix(in oklab, var(--source-variant-traditional) 70%, transparent); }
 html :is(.practice-header, .catalog-detail-forms) .form-switch .radical-form-choice.is-unavailable:not(.is-traditional):not(.is-radical) strong, .radical-form-choice.radical-form-choice.is-unavailable strong { color: var(--source-variant-other); }
 .radical-form-choice.radical-form-choice.is-unavailable.is-traditional strong { color: var(--source-variant-traditional); }
 /* Source-only variant box on a grid card (爲 beside 为 / 為): a form with no record of its own,
    so it reads disabled: greyed purple ink (grey for non-traditional links), dashed border. */
-.word-card .tile-hanzi-row > .tile-form.is-source-variant { color: var(--source-variant-traditional); border-style: dashed; opacity: .6; cursor: default; }
+.library-page.library-page .word-card .word-open .tile-hanzi-row > .tile-form.is-source-variant, .word-card .tile-hanzi-row > .tile-form.is-source-variant { color: var(--source-variant-traditional); border: 1.5px dashed color-mix(in oklab, currentColor 70%, transparent); background: transparent; opacity: .7; cursor: default; }
 .word-card.word-card .tile-hanzi-row > .tile-form.is-source-variant:not(.traditional-character) { color: var(--source-variant-other); }
-.radical-form-choice.is-unavailable:hover { background: transparent; border-color: transparent; }
 /* Related written forms (context-dependent associations) and recorded pair notes. */
 .detail-sheet .related-forms { max-width: min(100%, calc(2 * (var(--form-switch-tile-max) + 6px) + 8px)); }
 .related-forms .radical-form-list { grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); }
