@@ -46,3 +46,10 @@ hsk-short-sentence-release.json -text
 hsk-short-sentence-replacements.md -text
 hsk-short-sentence-lessons.json -text
 hsk-short-sentence-validation.json -text
+missing-character-definitions.md -text
+component-completeness.json -text
+component-completeness.md -text
+component-completeness.csv -text
+glyph-completeness-frontend-handoff.md -text
+glyph-completeness-frontend-handoff.json -text
+glyph-completeness-frontend-handoff.csv -text

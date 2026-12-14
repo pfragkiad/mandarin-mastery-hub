@@ -1,4 +1,4 @@
-import { catalog, primaryReadings, readingMeanings } from './catalog-store';
+import { catalog, definitionSupplement, primaryReadings, readingMeanings } from './catalog-store';
 import { radicalIdentity, type RadicalLink } from './radical-identities';
 import { radicalForms } from './radical-strokes';
 import { componentFormMeaning, componentFormReference } from './component-form-references';
@@ -63,7 +63,10 @@ export function primaryReadingMeaning(glyph: string, pinyin: string, meaning: st
  * meaning when the original joined several readings (primaryReadingMeaning). Other reviewed
  * per-reading senses stay behind the "+N readings" pill, so cards never grow with added readings. */
 export function cardMeaning(glyph: string, pinyin: string, meaning: string): string {
-  const recorded = primaryReadingMeaning(glyph, pinyin, meaning) ?? componentFormMeaning(glyph, pinyin, meaning) ?? radicalNoteMeaning(glyph, meaning) ?? characterMeaningNormalization(glyph, pinyin, meaning)?.meaning ?? meaning;
+  // A reviewed definition must also reach the lead card when the imported English
+  // was empty (e.g. 箢); additional readings still live in the existing popup.
+  const missingMeaning = meaning === '' ? cardReadingSplit(glyph, pinyin, meaning)?.[0]?.meaning : undefined;
+  const recorded = primaryReadingMeaning(glyph, pinyin, meaning) ?? definitionSupplement(glyph, pinyin, meaning)?.meaning ?? missingMeaning ?? componentFormMeaning(glyph, pinyin, meaning) ?? radicalNoteMeaning(glyph, meaning) ?? characterMeaningNormalization(glyph, pinyin, meaning)?.meaning ?? meaning;
   // Explicit Cantonese senses and CL lists live in their own same-pinyin popup entries;
   // mixed main cards show only the ordinary meanings. Source records stay unchanged.
   return displayMeaning(supplementaryReadingUsage(recorded).main);
@@ -154,16 +157,17 @@ export function glyphPresentation(glyph: string, kind: string, pinyin = '', mean
   const characterPinyin = pureForm ? '' : pinyin;
   const formReference = componentFormReference(glyph);
   const normalization = !pureForm ? characterMeaningNormalization(glyph, pinyin, meaning, kind) : null;
+  const definition = !pureForm ? definitionSupplement(glyph, pinyin, meaning) : undefined;
   const source = reviewed?.source ?? (reviewed?.unicodeName || supplement || kangxiSymbol
     ? `Unicode NamesList 17.0.0${reviewed?.unicodeName ? ` · ${reviewed.unicodeName}` : ''}`
     : 'Recorded exact Kangxi identity · see source records');
   return {
-    label, canonicalRadical, characterRadical, component, componentName, characterPinyin,
+    label, canonicalRadical, characterRadical, component, componentName, characterPinyin, definition,
     reading: componentName?.pinyin ?? characterPinyin,
     readingFallback: component ? 'Component name not recorded' : 'Pinyin not recorded',
     meaning: pureForm ? reviewed?.meaning ?? (identity.radicals.length ? variantMeaning(identity.radicals.map(item => item.glyph)) : 'Component form; meaning not recorded') : cardMeaning(glyph, pinyin, meaning),
     speech: pureForm ? componentName?.text ?? null : glyph,
     codePoint: codePoint === undefined ? '' : `U+${codePoint.toString(16).toUpperCase().padStart(4, '0')}`,
-    source: formReference ? `${formReference.evidence.source}. Meaning and reading of the linked ${formReference.target.glyph} record are shown with the original form note; this form's own recorded reading is retained.` : pureForm ? `${source}${componentName ? ` · ${componentName.source}` : ''}` : normalization ? `Reviewed English gloss shared by ${normalization.simplified} / ${normalization.traditional}. Original recorded definition: ${normalization.originalMeaning}` : null,
+    source: definition ? `English definition: ${definition.source} ${definition.note} Original imported English definition was empty.` : formReference ? `${formReference.evidence.source}. Meaning and reading of the linked ${formReference.target.glyph} record are shown with the original form note; this form's own recorded reading is retained.` : pureForm ? `${source}${componentName ? ` · ${componentName.source}` : ''}` : normalization ? `Reviewed English gloss shared by ${normalization.simplified} / ${normalization.traditional}. Original recorded definition: ${normalization.originalMeaning}` : null,
   };
 }

@@ -1,0 +1,4912 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "publicationState": "Release handoff bundled with the definition fixes, generated catalogue metadata and source reviews in the same delivery. Frontend deployment must serve this matching revision; the report alone does not confirm deployment.",
+  "syncedFrontendBase": "3c077e7d",
+  "releaseValidation": {
+    "targetedVitestFiles": 9,
+    "targetedVitestTests": 181,
+    "definitionImporterTests": 4,
+    "componentAuditTests": 7,
+    "combinedAuditTests": 5,
+    "typeScript": "passed",
+    "sourceAndRegenerationChecks": "passed",
+    "substantiveLintErrors": 0,
+    "lintLimit": "Full formatting lint remains affected by existing repository formatting; substantive lint has existing warnings."
+  },
+  "scope": "Full scans of all stored Characters and Components and all browsable Characters; complete inventories below contain every affected exact record. Same glyphs in different sections keep separate IDs.",
+  "inputs": {
+    "public/data/catalog.json": "d308b07029d344a9858db86f65f4d4ddc4b2709e0d15034183fe6fbbb7548b81",
+    "public/data/characters.json": "6b004580bd747e449aafc01646273487c2022bc18f3630fc57127f305d72e1bd",
+    "public/data/components.json": "6c90c52f84f7bf76965e467a6a5ee3783a007b62b0dcb120a31af4f372366b4a",
+    "public/data/radicals.json": "9c4dde1e3561d968b051c5500b95ccf824a6c1774ba6a19d555c38d5fc43987a",
+    "public/data/strokes.json": "8adff494f921822f232b6215b7f8404f6a9e0aa33f888da7ae80492036a7533f",
+    "public/data/radical-identities.json": "02e539cd6ec6ced6cada48ece34893066e0b5e4c368ca9099ad3bfe20cecfaf7",
+    "public/data/radical-strokes.json": "396a0e058b8fd9cc58ed99756905c9b97866b8b92681f079cb41f2c22dc17077",
+    "public/data/character-variants-v1.4.0.json": "db57fc8c13118934a88f7c666fa6e72bff50bc718101d6b426658f188373fc73",
+    "public/data/character-meaning-normalizations.json": "2f90add378a2e6ebcf0624c489f5bf5ee676e00390b88fdb695a8c99c063f5d7",
+    "src/data/component-form-references.json": "3e1fb90c030dec10e58dd659d8aad1deb7bb3a89c812645a6547b78ff039c02a",
+    "src/data/radical-contextual-identities.json": "2bd30e629c875c7512ee027b15a5ad9df35a6fe6edd6a27bbb934b2f5d9bca6b",
+    "src/lib/catalog-store.ts": "80ad4a177a7bfbeb3396191e07b9d2afd8c641697a238ca64dbf646ac19594b6",
+    "src/lib/character-library.ts": "15f98edeb9603dd02689d8b4bfcbb88efe4799b9cf23cd6772d10be2ec0c4538",
+    "src/lib/glyph-presentation.ts": "8032f6130cb92e012284bbec1c1be9aeb48f72570012f0ee3b110f54e747cbd0",
+    "src/lib/radical-identities.ts": "faafcec257ecf64cccf6fb51b055ad4a189064b3fe4bbed65290f5326d281fe3",
+    "src/lib/radical-strokes.ts": "5e76dba44ee5d2d1b54f694813cac0a20995612a0d03a37baf6c63fd0ac76379",
+    "src/lib/character-variants.ts": "8e8fa37fafd7ae0d3071594b0ee7821c62d7f23fe08bd721aaa40d8db3bafcad",
+    "src/lib/character-meaning-normalization.ts": "cbff5f00429e32d95a3fc66f1858a54fac07ab3a88ce080bdba7436d44b57d96",
+    "src/lib/component-families.ts": "edc5dadbabaf733d7aa25facefcf26e33cb33e8b8ffea9ea637e07ecb7ce8f5e",
+    "src/lib/component-form-references.ts": "c2f4c84a76c0f2b33f4a2c9e2224fa56f1d99e72104567333b9837b6d15c4e3e",
+    "src/lib/radical-contextual-identity.ts": "a530c8314e849e14832b123fe7429d8aae334c37447ab531da739c21a3dce1bf",
+    "src/lib/translation-senses.ts": "542a7154abfec7cd0b8ef8f7ff2665591a5f41ce23d2df72b94560b1823c7c35",
+    "src/lib/reviewed-translation-senses.ts": "d981489fec36cd5d66052761cd7b6cb671e278c662e5c8a565d0878d22c96f1a",
+    "importer/data/components/cjk_component_metadata_patch.md": "7d8e5e353cf712367aa3761586dcf4787712261907858b7ca8978be3ebd27d3b",
+    "importer/data/components/component-completeness-review.json": "f33e19d23d85bf55b156a06bbb4a2264c6f4e6a85ac7c0db1a7930e7022d2304",
+    "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+    "scripts/audit-component-completeness.mjs": "01b5b4222016317f755384e063d1d93777050a74f5b15d95e17cabf9c8117968",
+    "scripts/audit-glyph-completeness.mjs": "4e1ef79a063240b6c26bb12248c5bcc017e7b1fd0d471bfc2a8139f73aa58646",
+    "src/lib/vocabulary-meaning.ts": "d89e9cccc0c3601d306c18c82884e403f427a7a988a03571e10a4bce25445155",
+    "importer/data/character-meanings/missing-definitions-review.json": "1061224250d41305d878c561ea7e42d341921d6a1b22cf190afd0bdc14ba1d11",
+    "importer/data/character-meanings/missing-definitions-sources.json": "1fd8364b43471d66caca9d38dc40a6c6ac16883e65d66f1cc39b472ce4df26a1"
+  },
+  "summary": {
+    "characters": {
+      "storedRecords": 9575,
+      "missingEnglish": 42,
+      "missingPinyin": 9,
+      "missingBoth": 5,
+      "affectedRecords": 46,
+      "browsableCharacters": 9536,
+      "componentOnlyRowsExcluded": 39,
+      "affectedBrowsableCharacters": 36,
+      "affectedExcludedComponentRows": 10,
+      "browsableEmptyEnglishBeforeSupplements": 36,
+      "browsableMissingEnglishNow": 0,
+      "browsableMissingPinyinNow": 0,
+      "definitionSupplements": 35,
+      "visibleDefinitionSupplements": 34,
+      "existingReadingReviewsReused": 2
+    },
+    "components": {
+      "storedRecords": 1843,
+      "missingEnglish": 56,
+      "missingPinyin": 30,
+      "missingBoth": 26,
+      "affectedRecords": 60,
+      "componentRecords": 1843,
+      "rawMissingEnglish": 56,
+      "rawMissingPinyin": 30,
+      "rawMissingBoth": 26,
+      "trackedRecords": 60,
+      "missingPresentedDescription": 0,
+      "missingNameOrFamilyPronunciation": 1,
+      "rawPinyinGapsWithFamilyContext": 29,
+      "rawPinyinGapsWithOwnNameOnly": 0,
+      "followups": 4,
+      "suppliedProposalChecks": 10
+    },
+    "affectedExactRecords": 106,
+    "affectedDistinctGlyphs": 67
+  },
+  "completedBackend": {
+    "definitions": "catalog.definitionSupplements; validated by catalog-store definitionSupplement against the complete original Characters tuple, pinyin and empty imported meaning; existing source rows remain unchanged.",
+    "presentation": "glyph-presentation cardMeaning/glyphPresentation and vocabulary-meaning characterMeaning; existing 牚/箢 reviewed meanings now reach their otherwise-empty lead cards.",
+    "search": "character-library rowSearchText shared with site-search; in-memory indexing includes sourced definitions and all validated reviewed reading glosses. search-index.json remains vocabulary-only.",
+    "unchanged": [
+      "exact record IDs and section membership",
+      "original pinyin and source tuples",
+      "all audio bindings and attribution",
+      "1,542 existing readingMeanings records",
+      "IDS trees and geometry",
+      "family-qualified form keys"
+    ]
+  },
+  "openFollowups": [
+    {
+      "id": "Components:⺀",
+      "glyph": "⺀",
+      "status": "identity-versus-family-context-review",
+      "finding": "The shared adapter correctly describes a Unicode repeat/two-dot component. Its exact Unicode identity is radical 3 丶, but the family file records the same code point under family 15 冫, whose unqualified fallback says bīng / ice. These are separate sourced contexts, not one unconditional lexical identity.",
+      "nextAction": "Keep the two-dot description; review family-qualified usage and the owning context before choosing family audio or ice meanings. Never change it to standalone bīng merely because the raw English says ice.",
+      "recordedRow": [
+        "⺀",
+        "",
+        "ice",
+        "Component",
+        "Common"
+      ]
+    },
+    {
+      "id": "Components:⺊",
+      "glyph": "⺊",
+      "status": "family-reading-meaning-review",
+      "finding": "The own description is divination-related, but the unqualified family fallback currently returns bo / bǔ and the card's lead meaning about radish. Source availability is not the problem; the family sense is.",
+      "dictionaryEntries": [
+        "卜 卜 [bu3] /(bound form) to divine/",
+        "蔔 卜 [bo2] /used in 蘿蔔|萝卜[luo2 bo5]/"
+      ],
+      "browserEvidence": {
+        "url": "https://stroke-order.learningweb.moe.edu.tw/dictMean.jsp?ID=21344&la=0",
+        "captureMethod": "Short browser-reviewed MOE radical-handbook excerpt, not original HTML.",
+        "text": "部首 卜；音讀 ㄅㄨˇ (bǔ)；「卜」是占卜的意思。"
+      },
+      "nextAction": "Review the exact family-25 divination form's reading and meaning together. Keep the standalone character's other readings and original tuples intact; no generic first-reading override.",
+      "recordedRow": [
+        "⺊",
+        "",
+        "",
+        "Component",
+        "Common"
+      ]
+    },
+    {
+      "id": "Components:龶",
+      "glyph": "龶",
+      "status": "component-name-candidate",
+      "finding": "The shared description already says top component of 青 (青字头), but neither an own component-name pronunciation nor a family fallback is currently exposed.",
+      "candidate": {
+        "text": "青字头",
+        "pinyin": "qīngzìtóu",
+        "kind": "component-name-only"
+      },
+      "dictionaryEntry": "青字頭 青字头 [qing1 zi4 tou2] /Chinese character component 龶, used in 青, 毒, 素 etc/",
+      "nextAction": "If filling this gap, attach the attested component name and its multi-syllable pronunciation to the name field; keep standalone lexical pinyin empty. Do not assign 青 identity, qīng lexical pronunciation or borrowed audio/strokes.",
+      "recordedRow": [
+        "龶",
+        "",
+        "",
+        "4 strokes · Component",
+        "Common"
+      ]
+    },
+    {
+      "id": "Components:𠘨",
+      "glyph": "𠘨",
+      "status": "family-reading-meaning-review",
+      "finding": "The exact identity gives the 几 family and the meaning small table, while the current family fallback says jǐ. CC-CEDICT and MOE's concise dictionary explicitly give jī for small table; preserve other sources' historical variation rather than declaring every jǐ entry an error.",
+      "dictionaryEntry": "几 几 [ji1] /small table/",
+      "browserEvidence": {
+        "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=21156&la=0&powerMode=0",
+        "captureMethod": "Short browser-reviewed MOE concise-dictionary excerpt, not original HTML.",
+        "text": "几；漢語拼音 jī；小桌子。"
+      },
+      "nextAction": "Review the exact family-16 table reading/sense separately from 几's jǐ how-many use. Retain the component's own blank lexical reading and source disagreement notes.",
+      "recordedRow": [
+        "𠘨",
+        "",
+        "",
+        "2 strokes · Component",
+        "Common"
+      ]
+    }
+  ],
+  "characterRecords": [
+    {
+      "id": "Characters:⺀",
+      "glyph": "⺀",
+      "kind": "Characters",
+      "codePoint": "U+2E80",
+      "originalRow": [
+        "⺀",
+        "",
+        "ice",
+        "Stroke count not recorded",
+        "Common"
+      ],
+      "visibleInCharacters": false,
+      "rawMissing": {
+        "english": false,
+        "pinyin": true
+      },
+      "effectivePinyin": "",
+      "effectiveEnglish": "Two-dot component; Unicode radical repeat",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "component-only; excluded from Characters",
+      "componentDestinationId": "Components:⺀",
+      "dictionarySource": null,
+      "sourceNote": null,
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {}
+    },
+    {
+      "id": "Characters:⺈",
+      "glyph": "⺈",
+      "kind": "Characters",
+      "codePoint": "U+2E88",
+      "originalRow": [
+        "⺈",
+        "",
+        "",
+        "Stroke count not recorded",
+        "Common"
+      ],
+      "visibleInCharacters": false,
+      "rawMissing": {
+        "english": true,
+        "pinyin": true
+      },
+      "effectivePinyin": "xiédāotóu",
+      "effectiveEnglish": "Top-position knife component (刀 family)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "component-only; excluded from Characters",
+      "componentDestinationId": "Components:⺈",
+      "dictionarySource": null,
+      "sourceNote": null,
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {}
+    },
+    {
+      "id": "Characters:⺊",
+      "glyph": "⺊",
+      "kind": "Characters",
+      "codePoint": "U+2E8A",
+      "originalRow": [
+        "⺊",
+        "",
+        "",
+        "Stroke count not recorded",
+        "Common"
+      ],
+      "visibleInCharacters": false,
+      "rawMissing": {
+        "english": true,
+        "pinyin": true
+      },
+      "effectivePinyin": "",
+      "effectiveEnglish": "Top-position component of 卜",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "component-only; excluded from Characters",
+      "componentDestinationId": "Components:⺊",
+      "dictionarySource": null,
+      "sourceNote": null,
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {}
+    },
+    {
+      "id": "Characters:⺌",
+      "glyph": "⺌",
+      "kind": "Characters",
+      "codePoint": "U+2E8C",
+      "originalRow": [
+        "⺌",
+        "",
+        "",
+        "Stroke count not recorded",
+        "Common"
+      ],
+      "visibleInCharacters": false,
+      "rawMissing": {
+        "english": true,
+        "pinyin": true
+      },
+      "effectivePinyin": "",
+      "effectiveEnglish": "Top-position component of 小",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "component-only; excluded from Characters",
+      "componentDestinationId": "Components:⺌",
+      "dictionarySource": null,
+      "sourceNote": null,
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {}
+    },
+    {
+      "id": "Characters:⺍",
+      "glyph": "⺍",
+      "kind": "Characters",
+      "codePoint": "U+2E8D",
+      "originalRow": [
+        "⺍",
+        "",
+        "",
+        "Stroke count not recorded",
+        "Common"
+      ],
+      "visibleInCharacters": false,
+      "rawMissing": {
+        "english": true,
+        "pinyin": true
+      },
+      "effectivePinyin": "",
+      "effectiveEnglish": "Top-position component of 小",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "component-only; excluded from Characters",
+      "componentDestinationId": "Components:⺍",
+      "dictionarySource": null,
+      "sourceNote": null,
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {}
+    },
+    {
+      "id": "Characters:⺗",
+      "glyph": "⺗",
+      "kind": "Characters",
+      "codePoint": "U+2E97",
+      "originalRow": [
+        "⺗",
+        "",
+        "heart; mind; soul",
+        "Stroke count not recorded",
+        "Common"
+      ],
+      "visibleInCharacters": false,
+      "rawMissing": {
+        "english": false,
+        "pinyin": true
+      },
+      "effectivePinyin": "",
+      "effectiveEnglish": "Bottom-position heart component (心 family)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "component-only; excluded from Characters",
+      "componentDestinationId": "Components:⺗",
+      "dictionarySource": null,
+      "sourceNote": null,
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {}
+    },
+    {
+      "id": "Characters:⺳",
+      "glyph": "⺳",
+      "kind": "Characters",
+      "codePoint": "U+2EB3",
+      "originalRow": [
+        "⺳",
+        "",
+        "net, network",
+        "Stroke count not recorded",
+        "Common"
+      ],
+      "visibleInCharacters": false,
+      "rawMissing": {
+        "english": false,
+        "pinyin": true
+      },
+      "effectivePinyin": "",
+      "effectiveEnglish": "net; network; component form of 网",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "component-only; excluded from Characters",
+      "componentDestinationId": "Components:⺳",
+      "dictionarySource": null,
+      "sourceNote": null,
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {}
+    },
+    {
+      "id": "Characters:⺼",
+      "glyph": "⺼",
+      "kind": "Characters",
+      "codePoint": "U+2EBC",
+      "originalRow": [
+        "⺼",
+        "",
+        "meat, flesh; organic compound",
+        "Stroke count not recorded",
+        "Common"
+      ],
+      "visibleInCharacters": false,
+      "rawMissing": {
+        "english": false,
+        "pinyin": true
+      },
+      "effectivePinyin": "",
+      "effectiveEnglish": "flesh; meat; component form of 肉",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "component-only; excluded from Characters",
+      "componentDestinationId": "Components:⺼",
+      "dictionarySource": null,
+      "sourceNote": null,
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {}
+    },
+    {
+      "id": "Characters:侌",
+      "glyph": "侌",
+      "kind": "Characters",
+      "codePoint": "U+4F8C",
+      "originalRow": [
+        "侌",
+        "yīn",
+        "",
+        "8 strokes · 人 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "yīn",
+      "effectiveEnglish": "shade; the sun obscured by clouds (old variant of 陰)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E4%BE%8C",
+      "sourceNote": "Only the recorded Mandarin reading is covered; historical and compound scope is retained.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "yīn": "cmn-syl-yin1"
+      }
+    },
+    {
+      "id": "Characters:倠",
+      "glyph": "倠",
+      "kind": "Characters",
+      "codePoint": "U+5020",
+      "originalRow": [
+        "倠",
+        "suī",
+        "",
+        "10 strokes · 人 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "suī",
+      "effectiveEnglish": "ugly in appearance (in 仳倠 and 倠丑)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E5%80%A0",
+      "sourceNote": "Only the recorded Mandarin reading is covered; historical and compound scope is retained.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "suī": "cmn-syl-sui1"
+      }
+    },
+    {
+      "id": "Characters:兓",
+      "glyph": "兓",
+      "kind": "Characters",
+      "codePoint": "U+5153",
+      "originalRow": [
+        "兓",
+        "jīn",
+        "",
+        "8 strokes · 儿 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "jīn",
+      "effectiveEnglish": "sharp; pointed (in 兓兓)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=79122&powerMode=2",
+      "sourceNote": "MOE explicitly binds the sharp/pointed sense to jīn; Han Dian's page heading instead shows qīn. The imported jīn reading and recording remain unchanged; no qīn or zàn reading is added.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "jīn": "cmn-syl-jin1"
+      }
+    },
+    {
+      "id": "Characters:冡",
+      "glyph": "冡",
+      "kind": "Characters",
+      "codePoint": "U+51A1",
+      "originalRow": [
+        "冡",
+        "méng",
+        "",
+        "10 strokes · 冖 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "méng",
+      "effectiveEnglish": "to cover (old variant of 蒙)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E5%86%A1",
+      "sourceNote": "The classical entry supplies the covering sense. The imported méng agrees with the preserved exact CC-CEDICT headword, while Han Dian's modern heading shows měng. No pronunciation correction is made.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "méng": "cmn-syl-meng2"
+      }
+    },
+    {
+      "id": "Characters:匛",
+      "glyph": "匛",
+      "kind": "Characters",
+      "codePoint": "U+531B",
+      "originalRow": [
+        "匛",
+        "jiù",
+        "",
+        "5 strokes · 匚 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "jiù",
+      "effectiveEnglish": "coffin (old variant of 柩)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E5%8C%9B",
+      "sourceNote": "Only the recorded Mandarin reading is covered; historical and compound scope is retained.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "jiù": "cmn-syl-jiu4"
+      }
+    },
+    {
+      "id": "Characters:厽",
+      "glyph": "厽",
+      "kind": "Characters",
+      "codePoint": "U+53BD",
+      "originalRow": [
+        "厽",
+        "lěi",
+        "",
+        "6 strokes · 厶 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "lěi",
+      "effectiveEnglish": "to pile up lumps of earth to build a wall",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E5%8E%BD",
+      "sourceNote": "Only the recorded Mandarin reading is covered; historical and compound scope is retained.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "lěi": "cmn-syl-lei3"
+      }
+    },
+    {
+      "id": "Characters:吂",
+      "glyph": "吂",
+      "kind": "Characters",
+      "codePoint": "U+5402",
+      "originalRow": [
+        "吂",
+        "máng",
+        "",
+        "6 strokes · 口 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "máng",
+      "effectiveEnglish": "a sound of refusal; unwilling to answer (archaic)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E5%90%82",
+      "sourceNote": "Only the recorded máng sense is included. The separate historical departing-tone sense concerning old age is not assigned to it.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "máng": "cmn-syl-mang2"
+      }
+    },
+    {
+      "id": "Characters:嘼",
+      "glyph": "嘼",
+      "kind": "Characters",
+      "codePoint": "U+563C",
+      "originalRow": [
+        "嘼",
+        "chù",
+        "",
+        "15 strokes · 口 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "chù",
+      "effectiveEnglish": "livestock; domestic animals (ancient form of 畜)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E5%98%BC",
+      "sourceNote": "Only the imported chù reading is covered; the source's xù, shòu and dān entries are not imported.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "chù": "cmn-syl-chu4"
+      }
+    },
+    {
+      "id": "Characters:圤",
+      "glyph": "圤",
+      "kind": "Characters",
+      "codePoint": "U+5724",
+      "originalRow": [
+        "圤",
+        "pú",
+        "",
+        "5 strokes · 土 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "pú",
+      "effectiveEnglish": "clod of earth (variant of 墣)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E5%9C%A4",
+      "sourceNote": "The source's separate Old Zhuang entry is excluded from this Mandarin reading.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "pú": "cmn-syl-pu2"
+      }
+    },
+    {
+      "id": "Characters:夃",
+      "glyph": "夃",
+      "kind": "Characters",
+      "codePoint": "U+5903",
+      "originalRow": [
+        "夃",
+        "gǔ",
+        "",
+        "4 strokes · 夂 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "gǔ",
+      "effectiveEnglish": "to sell (archaic)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E5%A4%83",
+      "sourceNote": "The source's yíng entry is not assigned to the recorded gǔ reading.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "gǔ": "cmn-syl-gu3"
+      }
+    },
+    {
+      "id": "Characters:媷",
+      "glyph": "媷",
+      "kind": "Characters",
+      "codePoint": "U+5AB7",
+      "originalRow": [
+        "媷",
+        "rù",
+        "",
+        "13 strokes · 女 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "rù",
+      "effectiveEnglish": "lazy; indolent",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E5%AA%B7",
+      "sourceNote": "Only the recorded Mandarin reading is covered; historical and compound scope is retained.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "rù": "cmn-syl-ru4"
+      }
+    },
+    {
+      "id": "Characters:屚",
+      "glyph": "屚",
+      "kind": "Characters",
+      "codePoint": "U+5C5A",
+      "originalRow": [
+        "屚",
+        "lòu",
+        "",
+        "11 strokes · 尸 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "lòu",
+      "effectiveEnglish": "to leak; a hole in a roof admitting water (old variant of 漏)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E5%B1%9A",
+      "sourceNote": "Only the recorded Mandarin reading is covered; historical and compound scope is retained.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "lòu": "cmn-syl-lou4"
+      }
+    },
+    {
+      "id": "Characters:巸",
+      "glyph": "巸",
+      "kind": "Characters",
+      "codePoint": "U+5DF8",
+      "originalRow": [
+        "巸",
+        "yí",
+        "",
+        "10 strokes · 己 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "yí",
+      "effectiveEnglish": "broad-chinned; to grow; to become strong; fine; beautiful",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E5%B7%B8",
+      "sourceNote": "Only the recorded Mandarin reading is covered; historical and compound scope is retained.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "yí": "cmn-syl-yi2"
+      }
+    },
+    {
+      "id": "Characters:惢",
+      "glyph": "惢",
+      "kind": "Characters",
+      "codePoint": "U+60E2",
+      "originalRow": [
+        "惢",
+        "suǒ",
+        "",
+        "12 strokes · 心 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "suǒ",
+      "effectiveEnglish": "doubts; misgivings; good (archaic)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E6%83%A2",
+      "sourceNote": "The ruǐ ritual, dejection and flower senses and the separate Old Zhuang entry are excluded.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "suǒ": "cmn-syl-suo3"
+      }
+    },
+    {
+      "id": "Characters:斦",
+      "glyph": "斦",
+      "kind": "Characters",
+      "codePoint": "U+65A6",
+      "originalRow": [
+        "斦",
+        "yín",
+        "",
+        "8 strokes · 斤 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "yín",
+      "effectiveEnglish": "two axes (archaic)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E6%96%A6",
+      "sourceNote": "斤 is translated here in its axe sense. The source's separate zhì entry for a cutting support is not assigned to yín.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "yín": "cmn-syl-yin2"
+      }
+    },
+    {
+      "id": "Characters:楱",
+      "glyph": "楱",
+      "kind": "Characters",
+      "codePoint": "U+6971",
+      "originalRow": [
+        "楱",
+        "zòu",
+        "",
+        "13 strokes · 木 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "zòu",
+      "effectiveEnglish": "to insert; to thrust in (archaic)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E6%A5%B1",
+      "sourceNote": "The fruit sense belongs to còu and is excluded from the recorded zòu reading.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "zòu": "cmn-syl-zou4"
+      }
+    },
+    {
+      "id": "Characters:榍",
+      "glyph": "榍",
+      "kind": "Characters",
+      "codePoint": "U+698D",
+      "originalRow": [
+        "榍",
+        "xiè",
+        "",
+        "14 strokes · 木 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "xiè",
+      "effectiveEnglish": "titanite; sphene (in 榍石, a mineral)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E6%A6%8D",
+      "sourceNote": "The mineral is identified through the compound 榍石; no chemical or historical meaning is inferred from the glyph's components.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "xiè": "cmn-syl-xie4"
+      }
+    },
+    {
+      "id": "Characters:氺",
+      "glyph": "氺",
+      "kind": "Characters",
+      "codePoint": "U+6C3A",
+      "originalRow": [
+        "氺",
+        "shuǐ",
+        "",
+        "5 strokes · 水 radical",
+        "Common"
+      ],
+      "visibleInCharacters": false,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "",
+      "effectiveEnglish": "water, liquid, lotion, juice; component form of 水",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "component-only; excluded from Characters",
+      "componentDestinationId": "Components:氺",
+      "dictionarySource": null,
+      "sourceNote": null,
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "shuǐ": "cmn-syl-shui3"
+      }
+    },
+    {
+      "id": "Characters:汒",
+      "glyph": "汒",
+      "kind": "Characters",
+      "codePoint": "U+6C52",
+      "originalRow": [
+        "汒",
+        "máng",
+        "",
+        "6 strokes · 水 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "máng",
+      "effectiveEnglish": "vague; indistinct; unclear (same as 茫)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E6%B1%92",
+      "sourceNote": "The separate Old Zhuang canal sense is excluded.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "máng": "cmn-syl-mang2"
+      }
+    },
+    {
+      "id": "Characters:泶",
+      "glyph": "泶",
+      "kind": "Characters",
+      "codePoint": "U+6CF6",
+      "originalRow": [
+        "泶",
+        "xué",
+        "",
+        "9 strokes · 水 radical",
+        "Simplified"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "xué",
+      "effectiveEnglish": "a spring that has water in summer and dries up in winter",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E6%B3%B6",
+      "sourceNote": "Only the recorded Mandarin reading is covered; historical and compound scope is retained.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "xué": "cmn-syl-xue2"
+      }
+    },
+    {
+      "id": "Characters:牚",
+      "glyph": "牚",
+      "kind": "Characters",
+      "codePoint": "U+725A",
+      "originalRow": [
+        "牚",
+        "chèng / chēng",
+        "",
+        "12 strokes · 牙 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "chèng / chēng",
+      "effectiveEnglish": "slanting pillar; crossbar between the legs of a table or chair",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: existing reading review shown on lead card",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%89%9A",
+      "sourceNote": "Mainland basic/detailed definitions distinguish the noun chèng from support chēng. The Guoyu section also records chēng for a slanting pillar; these are regional conventions, not exclusive universal meanings.",
+      "reviewedDefinitions": {
+        "chèng": "slanting pillar; crossbar between the legs of a table or chair",
+        "chēng": "to support; to prop up (variant of 撐 / 撑)"
+      },
+      "exactReadingAudioBindings": {
+        "chèng": "cmn-syl-cheng4",
+        "chēng": "cmn-syl-cheng1"
+      }
+    },
+    {
+      "id": "Characters:犾",
+      "glyph": "犾",
+      "kind": "Characters",
+      "codePoint": "U+72BE",
+      "originalRow": [
+        "犾",
+        "yín",
+        "",
+        "7 strokes · 犬 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "yín",
+      "effectiveEnglish": "dogs biting or barking at each other (variant of 㹜)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hant/%E3%B9%9C",
+      "sourceNote": "Only the recorded Mandarin reading is covered; historical and compound scope is retained.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "yín": "cmn-syl-yin2"
+      }
+    },
+    {
+      "id": "Characters:狊",
+      "glyph": "狊",
+      "kind": "Characters",
+      "codePoint": "U+72CA",
+      "originalRow": [
+        "狊",
+        "jú",
+        "",
+        "9 strokes · 犬 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "jú",
+      "effectiveEnglish": "the look of a watching dog; a bird spreading its wings; an ape-like animal in ancient texts",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E7%8B%8A",
+      "sourceNote": "Only the recorded Mandarin reading is covered; historical and compound scope is retained.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "jú": "cmn-syl-ju2"
+      }
+    },
+    {
+      "id": "Characters:猒",
+      "glyph": "猒",
+      "kind": "Characters",
+      "codePoint": "U+7312",
+      "originalRow": [
+        "猒",
+        "yàn",
+        "",
+        "12 strokes · 犬 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "yàn",
+      "effectiveEnglish": "satiated; satisfied (old variant of 厭)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E7%8C%92",
+      "sourceNote": "Only the recorded Mandarin reading is covered; historical and compound scope is retained.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "yàn": "cmn-syl-yan4"
+      }
+    },
+    {
+      "id": "Characters:碹",
+      "glyph": "碹",
+      "kind": "Characters",
+      "codePoint": "U+78B9",
+      "originalRow": [
+        "碹",
+        "xuàn",
+        "",
+        "14 strokes · 石 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "xuàn",
+      "effectiveEnglish": "an arch or vault in a bridge or culvert; to build an arch with brick or stone",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E7%A2%B9",
+      "sourceNote": "Only the recorded Mandarin reading is covered; historical and compound scope is retained.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "xuàn": "cmn-syl-xuan4"
+      }
+    },
+    {
+      "id": "Characters:竘",
+      "glyph": "竘",
+      "kind": "Characters",
+      "codePoint": "U+7AD8",
+      "originalRow": [
+        "竘",
+        "qǔ",
+        "",
+        "10 strokes · 立 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "qǔ",
+      "effectiveEnglish": "imposing; grand; a craftsman (archaic)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E7%AB%98",
+      "sourceNote": "The separate kǒu senses are excluded from the imported qǔ reading.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "qǔ": "cmn-syl-qu3"
+      }
+    },
+    {
+      "id": "Characters:箢",
+      "glyph": "箢",
+      "kind": "Characters",
+      "codePoint": "U+7BA2",
+      "originalRow": [
+        "箢",
+        "yuān",
+        "",
+        "14 strokes · 竹 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "yuān / wǎn",
+      "effectiveEnglish": "used in 箢箕 (yuān jī) and 箢篼 (yuān dōu); Taiwan pr. [wan3]",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: existing reading review shown on lead card",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%AE%A2",
+      "sourceNote": "Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading.",
+      "reviewedDefinitions": {
+        "yuān": "used in 箢箕 (yuān jī) and 箢篼 (yuān dōu); Taiwan pr. [wan3]",
+        "wǎn": "(Taiwan reading) used in 箢箕 (yuān jī) and 箢篼 (yuān dōu)"
+      },
+      "exactReadingAudioBindings": {
+        "yuān": "cmn-syl-yuan1",
+        "wǎn": "cmn-syl-wan3"
+      }
+    },
+    {
+      "id": "Characters:羍",
+      "glyph": "羍",
+      "kind": "Characters",
+      "codePoint": "U+7F8D",
+      "originalRow": [
+        "羍",
+        "dá",
+        "",
+        "9 strokes · 羊 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "dá",
+      "effectiveEnglish": "a little lamb",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E7%BE%8D",
+      "sourceNote": "Only the recorded Mandarin reading is covered; historical and compound scope is retained.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "dá": "cmn-syl-da2"
+      }
+    },
+    {
+      "id": "Characters:臱",
+      "glyph": "臱",
+      "kind": "Characters",
+      "codePoint": "U+81F1",
+      "originalRow": [
+        "臱",
+        "mián",
+        "",
+        "15 strokes · 自 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "mián",
+      "effectiveEnglish": "not visible; to gaze into the distance (archaic)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E8%87%B1",
+      "sourceNote": "The biān basket sense is excluded from the imported mián reading.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "mián": "cmn-syl-mian2"
+      }
+    },
+    {
+      "id": "Characters:舯",
+      "glyph": "舯",
+      "kind": "Characters",
+      "codePoint": "U+822F",
+      "originalRow": [
+        "舯",
+        "zhōng",
+        "",
+        "10 strokes · 舟 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "zhōng",
+      "effectiveEnglish": "midships; the middle part of a ship",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E8%88%AF",
+      "sourceNote": "Only the recorded Mandarin reading is covered; historical and compound scope is retained.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "zhōng": "cmn-syl-zhong1"
+      }
+    },
+    {
+      "id": "Characters:豙",
+      "glyph": "豙",
+      "kind": "Characters",
+      "codePoint": "U+8C59",
+      "originalRow": [
+        "豙",
+        "yì",
+        "",
+        "11 strokes · 豕 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "yì",
+      "effectiveEnglish": "a pig bristling in anger; to cut away; to remove (archaic)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E8%B1%99",
+      "sourceNote": "Only the recorded Mandarin reading is covered; historical and compound scope is retained.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "yì": "cmn-syl-yi4"
+      }
+    },
+    {
+      "id": "Characters:镙",
+      "glyph": "镙",
+      "kind": "Characters",
+      "codePoint": "U+9559",
+      "originalRow": [
+        "镙",
+        "luó",
+        "",
+        "16 strokes · 金 radical",
+        "Simplified"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "luó",
+      "effectiveEnglish": "a small ancient warming vessel (in 锉镙)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E9%95%99",
+      "sourceNote": "The recorded compound is retained; no modern screw or bolt sense is inferred from a similar character.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "luó": "cmn-syl-luo2"
+      }
+    },
+    {
+      "id": "Characters:閵",
+      "glyph": "閵",
+      "kind": "Characters",
+      "codePoint": "U+95B5",
+      "originalRow": [
+        "閵",
+        "lìn",
+        "",
+        "16 strokes · 門 radical",
+        "Traditional"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "lìn",
+      "effectiveEnglish": "a kind of yellow bird (in 今閵); to trample (archaic)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E9%96%B5",
+      "sourceNote": "Only the recorded Mandarin reading is covered; historical and compound scope is retained.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "lìn": "cmn-syl-lin4"
+      }
+    },
+    {
+      "id": "Characters:隡",
+      "glyph": "隡",
+      "kind": "Characters",
+      "codePoint": "U+96A1",
+      "originalRow": [
+        "隡",
+        "sà",
+        "",
+        "13 strokes · 阜 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "sà",
+      "effectiveEnglish": "used in place names (lexical meaning uncertain)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.dong-chinese.com/wiki/%E9%9A%A1",
+      "sourceNote": "Dong Chinese lists a geographical-place-name use. Han Dian provides a reading but no definition; another checked dictionary says the meaning is unknown. The uncertainty remains visible; meanings of 薩 are not inherited.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "sà": "cmn-syl-sa4"
+      }
+    },
+    {
+      "id": "Characters:韰",
+      "glyph": "韰",
+      "kind": "Characters",
+      "codePoint": "U+97F0",
+      "originalRow": [
+        "韰",
+        "xiè",
+        "",
+        "16 strokes · 韭 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "xiè",
+      "effectiveEnglish": "narrow-minded; swift; surname Xie",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E9%9F%B0",
+      "sourceNote": "The narrow-minded sense is independently supported by MOE B05661. The compound 韰果 describes narrow-minded but daring conduct. The component proposal's shallot gloss is not used as this standalone headword's definition.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "xiè": "cmn-syl-xie4"
+      }
+    },
+    {
+      "id": "Characters:鬳",
+      "glyph": "鬳",
+      "kind": "Characters",
+      "codePoint": "U+9B33",
+      "originalRow": [
+        "鬳",
+        "yàn",
+        "",
+        "16 strokes · 鬲 radical",
+        "Common"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "yàn",
+      "effectiveEnglish": "an ancient cooking vessel similar to 鬲",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E9%AC%B3",
+      "sourceNote": "Only the recorded Mandarin reading is covered; historical and compound scope is retained.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "yàn": "cmn-syl-yan4"
+      }
+    },
+    {
+      "id": "Characters:魝",
+      "glyph": "魝",
+      "kind": "Characters",
+      "codePoint": "U+9B5D",
+      "originalRow": [
+        "魝",
+        "jié",
+        "",
+        "13 strokes · 魚 radical",
+        "Traditional"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "jié",
+      "effectiveEnglish": "to cut open and dress fish (ancient Chu usage)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E9%AD%9D",
+      "sourceNote": "The classical jié entry supplies the fish-preparation sense. Han Dian's modern heading instead shows jì with dissection; the imported jié reading and recording remain unchanged.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "jié": "cmn-syl-jie2"
+      }
+    },
+    {
+      "id": "Characters:龶",
+      "glyph": "龶",
+      "kind": "Characters",
+      "codePoint": "U+9FB6",
+      "originalRow": [
+        "龶",
+        "",
+        "",
+        "4 strokes · 土 radical",
+        "Common"
+      ],
+      "visibleInCharacters": false,
+      "rawMissing": {
+        "english": true,
+        "pinyin": true
+      },
+      "effectivePinyin": "",
+      "effectiveEnglish": "Top component of 青 (青字头)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "component-only; excluded from Characters",
+      "componentDestinationId": "Components:龶",
+      "dictionarySource": null,
+      "sourceNote": null,
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {}
+    }
+  ],
+  "componentRecords": [
+    {
+      "id": "Components:⺀",
+      "glyph": "⺀",
+      "codePoint": "U+2E80",
+      "originalRow": [
+        "⺀",
+        "",
+        "ice",
+        "Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": false,
+        "pinyin": true
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "family-context",
+      "pronunciation": "bīng",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "component-description",
+      "presentation": {
+        "description": "Two-dot component; Unicode radical repeat",
+        "lexicalPinyin": "",
+        "componentName": null,
+        "source": "Unicode NamesList 17.0.0 · CJK RADICAL REPEAT",
+        "pureComponent": true,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": {
+          "headingGlyph": "冫",
+          "pinyin": "bīng",
+          "meaning": "ice",
+          "scope": "family context; not this component's standalone lexical pronunciation"
+        }
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "⺀",
+          "kind": "symbol",
+          "radicals": [
+            {
+              "id": "kangxi-3",
+              "number": 3,
+              "glyph": "丶"
+            }
+          ],
+          "equivalentGlyphs": [],
+          "sourceIds": [
+            "Unicode UCD:17.0.0:5dfae545282bff81ddc7cab62ec1c380e90d74ecd692cdcfe8f01e40c70d082d"
+          ]
+        },
+        "exactFamilyForms": [
+          {
+            "familyId": 15,
+            "heading": "冫",
+            "formKey": "15-1"
+          }
+        ],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": null
+      },
+      "followup": {
+        "status": "identity-versus-family-context-review",
+        "finding": "The shared adapter correctly describes a Unicode repeat/two-dot component. Its exact Unicode identity is radical 3 丶, but the family file records the same code point under family 15 冫, whose unqualified fallback says bīng / ice. These are separate sourced contexts, not one unconditional lexical identity.",
+        "nextAction": "Keep the two-dot description; review family-qualified usage and the owning context before choosing family audio or ice meanings. Never change it to standalone bīng merely because the raw English says ice.",
+        "recordedRow": [
+          "⺀",
+          "",
+          "ice",
+          "Component",
+          "Common"
+        ]
+      },
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:⺈",
+      "glyph": "⺈",
+      "codePoint": "U+2E88",
+      "originalRow": [
+        "⺈",
+        "",
+        "",
+        "Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": true
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "family-context",
+      "pronunciation": "dāo",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "component-description",
+      "presentation": {
+        "description": "Top-position knife component (刀 family)",
+        "lexicalPinyin": "",
+        "componentName": {
+          "text": "斜刀头",
+          "pinyin": "xiédāotóu",
+          "source": "User-reviewed component name"
+        },
+        "source": "Unicode NamesList 17.0.0 · CJK RADICAL KNIFE ONE · User-reviewed component name",
+        "pureComponent": true,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": {
+          "headingGlyph": "刀",
+          "pinyin": "dāo",
+          "meaning": "knife; old coin; measure",
+          "scope": "family context; not this component's standalone lexical pronunciation"
+        }
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "⺈",
+          "kind": "symbol",
+          "radicals": [
+            {
+              "id": "kangxi-18",
+              "number": 18,
+              "glyph": "刀"
+            }
+          ],
+          "equivalentGlyphs": [
+            "刀"
+          ],
+          "sourceIds": [
+            "Unicode UCD/Unihan:17.0.0:93f921a96a9ae7e84da4060cbbffc16ef110f05c120978f37fade33ea0bbb02a",
+            "Unicode UCD:17.0.0:5dfae545282bff81ddc7cab62ec1c380e90d74ecd692cdcfe8f01e40c70d082d"
+          ]
+        },
+        "exactFamilyForms": [
+          {
+            "familyId": 18,
+            "heading": "刀",
+            "formKey": "18-2"
+          }
+        ],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:⺊",
+      "glyph": "⺊",
+      "codePoint": "U+2E8A",
+      "originalRow": [
+        "⺊",
+        "",
+        "",
+        "Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": true
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "family-context",
+      "pronunciation": "bo / bǔ",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "component-description",
+      "presentation": {
+        "description": "Top-position component of 卜",
+        "lexicalPinyin": "",
+        "componentName": null,
+        "source": "Unicode NamesList 17.0.0 · CJK RADICAL DIVINATION",
+        "pureComponent": true,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": {
+          "headingGlyph": "卜",
+          "pinyin": "bo / bǔ",
+          "meaning": "used in 萝卜 / 蘿蔔 (radish)",
+          "scope": "family context; not this component's standalone lexical pronunciation"
+        }
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "⺊",
+          "kind": "symbol",
+          "radicals": [
+            {
+              "id": "kangxi-25",
+              "number": 25,
+              "glyph": "卜"
+            }
+          ],
+          "equivalentGlyphs": [
+            "卜"
+          ],
+          "sourceIds": [
+            "Unicode UCD/Unihan:17.0.0:93f921a96a9ae7e84da4060cbbffc16ef110f05c120978f37fade33ea0bbb02a",
+            "Unicode UCD:17.0.0:5dfae545282bff81ddc7cab62ec1c380e90d74ecd692cdcfe8f01e40c70d082d"
+          ]
+        },
+        "exactFamilyForms": [
+          {
+            "familyId": 25,
+            "heading": "卜",
+            "formKey": "25-1"
+          }
+        ],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": null
+      },
+      "followup": {
+        "status": "family-reading-meaning-review",
+        "finding": "The own description is divination-related, but the unqualified family fallback currently returns bo / bǔ and the card's lead meaning about radish. Source availability is not the problem; the family sense is.",
+        "dictionaryEntries": [
+          "卜 卜 [bu3] /(bound form) to divine/",
+          "蔔 卜 [bo2] /used in 蘿蔔|萝卜[luo2 bo5]/"
+        ],
+        "browserEvidence": {
+          "url": "https://stroke-order.learningweb.moe.edu.tw/dictMean.jsp?ID=21344&la=0",
+          "captureMethod": "Short browser-reviewed MOE radical-handbook excerpt, not original HTML.",
+          "text": "部首 卜；音讀 ㄅㄨˇ (bǔ)；「卜」是占卜的意思。"
+        },
+        "nextAction": "Review the exact family-25 divination form's reading and meaning together. Keep the standalone character's other readings and original tuples intact; no generic first-reading override.",
+        "recordedRow": [
+          "⺊",
+          "",
+          "",
+          "Component",
+          "Common"
+        ]
+      },
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:⺌",
+      "glyph": "⺌",
+      "codePoint": "U+2E8C",
+      "originalRow": [
+        "⺌",
+        "",
+        "",
+        "Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": true
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "family-context",
+      "pronunciation": "xiǎo",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "component-description",
+      "presentation": {
+        "description": "Top-position component of 小",
+        "lexicalPinyin": "",
+        "componentName": null,
+        "source": "Unicode NamesList 17.0.0 · CJK RADICAL SMALL ONE",
+        "pureComponent": true,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": {
+          "headingGlyph": "小",
+          "pinyin": "xiǎo",
+          "meaning": "small, tiny, insignificant",
+          "scope": "family context; not this component's standalone lexical pronunciation"
+        }
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "⺌",
+          "kind": "symbol",
+          "radicals": [
+            {
+              "id": "kangxi-42",
+              "number": 42,
+              "glyph": "小"
+            }
+          ],
+          "equivalentGlyphs": [
+            "小"
+          ],
+          "sourceIds": [
+            "Unicode UCD/Unihan:17.0.0:93f921a96a9ae7e84da4060cbbffc16ef110f05c120978f37fade33ea0bbb02a",
+            "Unicode UCD:17.0.0:5dfae545282bff81ddc7cab62ec1c380e90d74ecd692cdcfe8f01e40c70d082d"
+          ]
+        },
+        "exactFamilyForms": [
+          {
+            "familyId": 42,
+            "heading": "小",
+            "formKey": "42-1"
+          }
+        ],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:⺍",
+      "glyph": "⺍",
+      "codePoint": "U+2E8D",
+      "originalRow": [
+        "⺍",
+        "",
+        "",
+        "Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": true
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "family-context",
+      "pronunciation": "xiǎo",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "component-description",
+      "presentation": {
+        "description": "Top-position component of 小",
+        "lexicalPinyin": "",
+        "componentName": null,
+        "source": "Unicode NamesList 17.0.0 · CJK RADICAL SMALL TWO",
+        "pureComponent": true,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": {
+          "headingGlyph": "小",
+          "pinyin": "xiǎo",
+          "meaning": "small, tiny, insignificant",
+          "scope": "family context; not this component's standalone lexical pronunciation"
+        }
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "⺍",
+          "kind": "symbol",
+          "radicals": [
+            {
+              "id": "kangxi-42",
+              "number": 42,
+              "glyph": "小"
+            }
+          ],
+          "equivalentGlyphs": [
+            "小"
+          ],
+          "sourceIds": [
+            "Unicode UCD/Unihan:17.0.0:93f921a96a9ae7e84da4060cbbffc16ef110f05c120978f37fade33ea0bbb02a",
+            "Unicode UCD:17.0.0:5dfae545282bff81ddc7cab62ec1c380e90d74ecd692cdcfe8f01e40c70d082d"
+          ]
+        },
+        "exactFamilyForms": [
+          {
+            "familyId": 42,
+            "heading": "小",
+            "formKey": "42-2"
+          }
+        ],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:⺗",
+      "glyph": "⺗",
+      "codePoint": "U+2E97",
+      "originalRow": [
+        "⺗",
+        "",
+        "heart; mind; soul",
+        "Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": false,
+        "pinyin": true
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "family-context",
+      "pronunciation": "xīn",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "component-description",
+      "presentation": {
+        "description": "Bottom-position heart component (心 family)",
+        "lexicalPinyin": "",
+        "componentName": null,
+        "source": "Unicode NamesList 17.0.0 · CJK RADICAL HEART TWO",
+        "pureComponent": true,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": {
+          "headingGlyph": "心",
+          "pinyin": "xīn",
+          "meaning": "heart; mind, intelligence; soul; 5th lunar mansion, determinative star α Scorpii (Antares)",
+          "scope": "family context; not this component's standalone lexical pronunciation"
+        }
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "⺗",
+          "kind": "symbol",
+          "radicals": [
+            {
+              "id": "kangxi-61",
+              "number": 61,
+              "glyph": "心"
+            }
+          ],
+          "equivalentGlyphs": [
+            "心"
+          ],
+          "sourceIds": [
+            "Unicode UCD/Unihan:17.0.0:93f921a96a9ae7e84da4060cbbffc16ef110f05c120978f37fade33ea0bbb02a",
+            "Unicode UCD:17.0.0:5dfae545282bff81ddc7cab62ec1c380e90d74ecd692cdcfe8f01e40c70d082d"
+          ]
+        },
+        "exactFamilyForms": [
+          {
+            "familyId": 61,
+            "heading": "心",
+            "formKey": "61-2"
+          }
+        ],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:⺳",
+      "glyph": "⺳",
+      "codePoint": "U+2EB3",
+      "originalRow": [
+        "⺳",
+        "",
+        "net, network",
+        "Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": false,
+        "pinyin": true
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "family-context",
+      "pronunciation": "wǎng",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "component-description",
+      "presentation": {
+        "description": "net; network; component form of 网",
+        "lexicalPinyin": "",
+        "componentName": null,
+        "source": "Unicode NamesList 17.0.0",
+        "pureComponent": true,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": {
+          "headingGlyph": "网",
+          "pinyin": "wǎng",
+          "meaning": "net; network",
+          "scope": "family context; not this component's standalone lexical pronunciation"
+        }
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "⺳",
+          "kind": "symbol",
+          "radicals": [
+            {
+              "id": "kangxi-122",
+              "number": 122,
+              "glyph": "网"
+            }
+          ],
+          "equivalentGlyphs": [],
+          "sourceIds": [
+            "Unicode UCD:17.0.0:5dfae545282bff81ddc7cab62ec1c380e90d74ecd692cdcfe8f01e40c70d082d"
+          ]
+        },
+        "exactFamilyForms": [
+          {
+            "familyId": 122,
+            "heading": "网",
+            "formKey": "122-4"
+          }
+        ],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:⺼",
+      "glyph": "⺼",
+      "codePoint": "U+2EBC",
+      "originalRow": [
+        "⺼",
+        "",
+        "meat, flesh; organic compound",
+        "Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": false,
+        "pinyin": true
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "family-context",
+      "pronunciation": "ròu",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "component-description",
+      "presentation": {
+        "description": "flesh; meat; component form of 肉",
+        "lexicalPinyin": "",
+        "componentName": null,
+        "source": "Unicode NamesList 17.0.0",
+        "pureComponent": true,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": {
+          "headingGlyph": "肉",
+          "pinyin": "ròu",
+          "meaning": "flesh; meat",
+          "scope": "family context; not this component's standalone lexical pronunciation"
+        }
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "⺼",
+          "kind": "symbol",
+          "radicals": [
+            {
+              "id": "kangxi-130",
+              "number": 130,
+              "glyph": "肉"
+            }
+          ],
+          "equivalentGlyphs": [
+            "肉"
+          ],
+          "sourceIds": [
+            "Unicode UCD/Unihan:17.0.0:93f921a96a9ae7e84da4060cbbffc16ef110f05c120978f37fade33ea0bbb02a",
+            "Unicode UCD:17.0.0:5dfae545282bff81ddc7cab62ec1c380e90d74ecd692cdcfe8f01e40c70d082d"
+          ]
+        },
+        "exactFamilyForms": [
+          {
+            "familyId": 130,
+            "heading": "肉",
+            "formKey": "130-1"
+          }
+        ],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:亀",
+      "glyph": "亀",
+      "codePoint": "U+4E80",
+      "originalRow": [
+        "亀",
+        "",
+        "",
+        "11 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": true
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "family-context",
+      "pronunciation": "guī",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "component-description",
+      "presentation": {
+        "description": "turtle or tortoise; cuckold; component form of 龜",
+        "lexicalPinyin": "",
+        "componentName": null,
+        "source": "Recorded exact Kangxi identity · see source records",
+        "pureComponent": true,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": {
+          "headingGlyph": "龜",
+          "pinyin": "guī",
+          "meaning": "turtle or tortoise; cuckold",
+          "scope": "family context; not this component's standalone lexical pronunciation"
+        }
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "亀",
+          "kind": "variant",
+          "radicals": [
+            {
+              "id": "kangxi-213",
+              "number": 213,
+              "glyph": "龜"
+            }
+          ],
+          "equivalentGlyphs": [
+            "⻲"
+          ],
+          "sourceIds": [
+            "Unicode UCD:17.0.0:826f83be25cd18fb8a5015a514704504e1982e840ea14d058bf583e1cc620c83"
+          ]
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:侌",
+      "glyph": "侌",
+      "codePoint": "U+4F8C",
+      "originalRow": [
+        "侌",
+        "yīn",
+        "",
+        "8 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "lexical",
+      "pronunciation": "yīn",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "source-bound-definition-supplement",
+      "presentation": {
+        "description": "shade; the sun obscured by clouds (old variant of 陰)",
+        "lexicalPinyin": "yīn",
+        "componentName": null,
+        "source": "English definition: Han Dian dictionary; AI-assisted English adaptation, not independently certified. Only the recorded Mandarin reading is covered; historical and compound scope is retained. Original imported English definition was empty.",
+        "pureComponent": false,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": null
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "侌",
+          "kind": "unmapped",
+          "radicals": [],
+          "equivalentGlyphs": [],
+          "sourceIds": []
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": "https://www.zdic.net/hans/%E4%BE%8C",
+        "dictionaryNote": "Only the recorded Mandarin reading is covered; historical and compound scope is retained.",
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:倠",
+      "glyph": "倠",
+      "codePoint": "U+5020",
+      "originalRow": [
+        "倠",
+        "suī",
+        "",
+        "10 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "lexical",
+      "pronunciation": "suī",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "source-bound-definition-supplement",
+      "presentation": {
+        "description": "ugly in appearance (in 仳倠 and 倠丑)",
+        "lexicalPinyin": "suī",
+        "componentName": null,
+        "source": "English definition: Han Dian dictionary; AI-assisted English adaptation, not independently certified. Only the recorded Mandarin reading is covered; historical and compound scope is retained. Original imported English definition was empty.",
+        "pureComponent": false,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": null
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "倠",
+          "kind": "unmapped",
+          "radicals": [],
+          "equivalentGlyphs": [],
+          "sourceIds": []
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": "https://www.zdic.net/hans/%E5%80%A0",
+        "dictionaryNote": "Only the recorded Mandarin reading is covered; historical and compound scope is retained.",
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:兓",
+      "glyph": "兓",
+      "codePoint": "U+5153",
+      "originalRow": [
+        "兓",
+        "jīn",
+        "",
+        "8 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "lexical",
+      "pronunciation": "jīn",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "source-bound-definition-supplement",
+      "presentation": {
+        "description": "sharp; pointed (in 兓兓)",
+        "lexicalPinyin": "jīn",
+        "componentName": null,
+        "source": "English definition: Taiwan MOE dictionary; AI-assisted English adaptation, not independently certified. MOE explicitly binds the sharp/pointed sense to jīn; Han Dian's page heading instead shows qīn. The imported jīn reading and recording remain unchanged; no qīn or zàn reading is added. Original imported English definition was empty.",
+        "pureComponent": false,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": null
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "兓",
+          "kind": "unmapped",
+          "radicals": [],
+          "equivalentGlyphs": [],
+          "sourceIds": []
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=79122&powerMode=2",
+        "dictionaryNote": "MOE explicitly binds the sharp/pointed sense to jīn; Han Dian's page heading instead shows qīn. The imported jīn reading and recording remain unchanged; no qīn or zàn reading is added.",
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:冡",
+      "glyph": "冡",
+      "codePoint": "U+51A1",
+      "originalRow": [
+        "冡",
+        "méng",
+        "",
+        "10 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "lexical",
+      "pronunciation": "méng",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "source-bound-definition-supplement",
+      "presentation": {
+        "description": "to cover (old variant of 蒙)",
+        "lexicalPinyin": "méng",
+        "componentName": null,
+        "source": "English definition: Han Dian dictionary; AI-assisted English adaptation, not independently certified. The classical entry supplies the covering sense. The imported méng agrees with the preserved exact CC-CEDICT headword, while Han Dian's modern heading shows měng. No pronunciation correction is made. Original imported English definition was empty.",
+        "pureComponent": false,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": null
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "冡",
+          "kind": "unmapped",
+          "radicals": [],
+          "equivalentGlyphs": [],
+          "sourceIds": []
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": "https://www.zdic.net/hans/%E5%86%A1",
+        "dictionaryNote": "The classical entry supplies the covering sense. The imported méng agrees with the preserved exact CC-CEDICT headword, while Han Dian's modern heading shows měng. No pronunciation correction is made.",
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:匛",
+      "glyph": "匛",
+      "codePoint": "U+531B",
+      "originalRow": [
+        "匛",
+        "jiù",
+        "",
+        "5 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "lexical",
+      "pronunciation": "jiù",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "source-bound-definition-supplement",
+      "presentation": {
+        "description": "coffin (old variant of 柩)",
+        "lexicalPinyin": "jiù",
+        "componentName": null,
+        "source": "English definition: Han Dian dictionary; AI-assisted English adaptation, not independently certified. Only the recorded Mandarin reading is covered; historical and compound scope is retained. Original imported English definition was empty.",
+        "pureComponent": false,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": null
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "匛",
+          "kind": "unmapped",
+          "radicals": [],
+          "equivalentGlyphs": [],
+          "sourceIds": []
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": "https://www.zdic.net/hans/%E5%8C%9B",
+        "dictionaryNote": "Only the recorded Mandarin reading is covered; historical and compound scope is retained.",
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:厽",
+      "glyph": "厽",
+      "codePoint": "U+53BD",
+      "originalRow": [
+        "厽",
+        "lěi",
+        "",
+        "6 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "lexical",
+      "pronunciation": "lěi",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "source-bound-definition-supplement",
+      "presentation": {
+        "description": "to pile up lumps of earth to build a wall",
+        "lexicalPinyin": "lěi",
+        "componentName": null,
+        "source": "English definition: Han Dian dictionary; AI-assisted English adaptation, not independently certified. Only the recorded Mandarin reading is covered; historical and compound scope is retained. Original imported English definition was empty.",
+        "pureComponent": false,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": null
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "厽",
+          "kind": "unmapped",
+          "radicals": [],
+          "equivalentGlyphs": [],
+          "sourceIds": []
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": "https://www.zdic.net/hans/%E5%8E%BD",
+        "dictionaryNote": "Only the recorded Mandarin reading is covered; historical and compound scope is retained.",
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:吂",
+      "glyph": "吂",
+      "codePoint": "U+5402",
+      "originalRow": [
+        "吂",
+        "máng",
+        "",
+        "6 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "lexical",
+      "pronunciation": "máng",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "source-bound-definition-supplement",
+      "presentation": {
+        "description": "a sound of refusal; unwilling to answer (archaic)",
+        "lexicalPinyin": "máng",
+        "componentName": null,
+        "source": "English definition: Han Dian dictionary; AI-assisted English adaptation, not independently certified. Only the recorded máng sense is included. The separate historical departing-tone sense concerning old age is not assigned to it. Original imported English definition was empty.",
+        "pureComponent": false,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": null
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "吂",
+          "kind": "unmapped",
+          "radicals": [],
+          "equivalentGlyphs": [],
+          "sourceIds": []
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": "https://www.zdic.net/hans/%E5%90%82",
+        "dictionaryNote": "Only the recorded máng sense is included. The separate historical departing-tone sense concerning old age is not assigned to it.",
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:嘼",
+      "glyph": "嘼",
+      "codePoint": "U+563C",
+      "originalRow": [
+        "嘼",
+        "chù",
+        "",
+        "15 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "lexical",
+      "pronunciation": "chù",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "source-bound-definition-supplement",
+      "presentation": {
+        "description": "livestock; domestic animals (ancient form of 畜)",
+        "lexicalPinyin": "chù",
+        "componentName": null,
+        "source": "English definition: Han Dian dictionary; AI-assisted English adaptation, not independently certified. Only the imported chù reading is covered; the source's xù, shòu and dān entries are not imported. Original imported English definition was empty.",
+        "pureComponent": false,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": null
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "嘼",
+          "kind": "unmapped",
+          "radicals": [],
+          "equivalentGlyphs": [],
+          "sourceIds": []
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": "https://www.zdic.net/hans/%E5%98%BC",
+        "dictionaryNote": "Only the imported chù reading is covered; the source's xù, shòu and dān entries are not imported.",
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:圤",
+      "glyph": "圤",
+      "codePoint": "U+5724",
+      "originalRow": [
+        "圤",
+        "pú",
+        "",
+        "5 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "lexical",
+      "pronunciation": "pú",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "source-bound-definition-supplement",
+      "presentation": {
+        "description": "clod of earth (variant of 墣)",
+        "lexicalPinyin": "pú",
+        "componentName": null,
+        "source": "English definition: Han Dian dictionary; AI-assisted English adaptation, not independently certified. The source's separate Old Zhuang entry is excluded from this Mandarin reading. Original imported English definition was empty.",
+        "pureComponent": false,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": null
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "圤",
+          "kind": "unmapped",
+          "radicals": [],
+          "equivalentGlyphs": [],
+          "sourceIds": []
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": "https://www.zdic.net/hans/%E5%9C%A4",
+        "dictionaryNote": "The source's separate Old Zhuang entry is excluded from this Mandarin reading.",
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:夃",
+      "glyph": "夃",
+      "codePoint": "U+5903",
+      "originalRow": [
+        "夃",
+        "gǔ",
+        "",
+        "4 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "lexical",
+      "pronunciation": "gǔ",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "source-bound-definition-supplement",
+      "presentation": {
+        "description": "to sell (archaic)",
+        "lexicalPinyin": "gǔ",
+        "componentName": null,
+        "source": "English definition: Han Dian dictionary; AI-assisted English adaptation, not independently certified. The source's yíng entry is not assigned to the recorded gǔ reading. Original imported English definition was empty.",
+        "pureComponent": false,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": null
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "夃",
+          "kind": "unmapped",
+          "radicals": [],
+          "equivalentGlyphs": [],
+          "sourceIds": []
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": "https://www.zdic.net/hans/%E5%A4%83",
+        "dictionaryNote": "The source's yíng entry is not assigned to the recorded gǔ reading.",
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:媷",
+      "glyph": "媷",
+      "codePoint": "U+5AB7",
+      "originalRow": [
+        "媷",
+        "rù",
+        "",
+        "13 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "lexical",
+      "pronunciation": "rù",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "source-bound-definition-supplement",
+      "presentation": {
+        "description": "lazy; indolent",
+        "lexicalPinyin": "rù",
+        "componentName": null,
+        "source": "English definition: Han Dian dictionary; AI-assisted English adaptation, not independently certified. Only the recorded Mandarin reading is covered; historical and compound scope is retained. Original imported English definition was empty.",
+        "pureComponent": false,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": null
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "媷",
+          "kind": "unmapped",
+          "radicals": [],
+          "equivalentGlyphs": [],
+          "sourceIds": []
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": "https://www.zdic.net/hans/%E5%AA%B7",
+        "dictionaryNote": "Only the recorded Mandarin reading is covered; historical and compound scope is retained.",
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": "The supplied graceful/delicate proposal conflicts with the checked 懈惰 (lazy/indolent) definition."
+    },
+    {
+      "id": "Components:屚",
+      "glyph": "屚",
+      "codePoint": "U+5C5A",
+      "originalRow": [
+        "屚",
+        "lòu",
+        "",
+        "11 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "lexical",
+      "pronunciation": "lòu",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "source-bound-definition-supplement",
+      "presentation": {
+        "description": "to leak; a hole in a roof admitting water (old variant of 漏)",
+        "lexicalPinyin": "lòu",
+        "componentName": null,
+        "source": "English definition: Han Dian dictionary; AI-assisted English adaptation, not independently certified. Only the recorded Mandarin reading is covered; historical and compound scope is retained. Original imported English definition was empty.",
+        "pureComponent": false,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": null
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "屚",
+          "kind": "unmapped",
+          "radicals": [],
+          "equivalentGlyphs": [],
+          "sourceIds": []
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": "https://www.zdic.net/hans/%E5%B1%9A",
+        "dictionaryNote": "Only the recorded Mandarin reading is covered; historical and compound scope is retained.",
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:巸",
+      "glyph": "巸",
+      "codePoint": "U+5DF8",
+      "originalRow": [
+        "巸",
+        "yí",
+        "",
+        "10 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "lexical",
+      "pronunciation": "yí",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "source-bound-definition-supplement",
+      "presentation": {
+        "description": "broad-chinned; to grow; to become strong; fine; beautiful",
+        "lexicalPinyin": "yí",
+        "componentName": null,
+        "source": "English definition: Han Dian dictionary; AI-assisted English adaptation, not independently certified. Only the recorded Mandarin reading is covered; historical and compound scope is retained. Original imported English definition was empty.",
+        "pureComponent": false,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": null
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "巸",
+          "kind": "unmapped",
+          "radicals": [],
+          "equivalentGlyphs": [],
+          "sourceIds": []
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": "https://www.zdic.net/hans/%E5%B7%B8",
+        "dictionaryNote": "Only the recorded Mandarin reading is covered; historical and compound scope is retained.",
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:惢",
+      "glyph": "惢",
+      "codePoint": "U+60E2",
+      "originalRow": [
+        "惢",
+        "suǒ",
+        "",
+        "12 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "lexical",
+      "pronunciation": "suǒ",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "source-bound-definition-supplement",
+      "presentation": {
+        "description": "doubts; misgivings; good (archaic)",
+        "lexicalPinyin": "suǒ",
+        "componentName": null,
+        "source": "English definition: Han Dian dictionary; AI-assisted English adaptation, not independently certified. The ruǐ ritual, dejection and flower senses and the separate Old Zhuang entry are excluded. Original imported English definition was empty.",
+        "pureComponent": false,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": null
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "惢",
+          "kind": "unmapped",
+          "radicals": [],
+          "equivalentGlyphs": [],
+          "sourceIds": []
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": "https://www.zdic.net/hans/%E6%83%A2",
+        "dictionaryNote": "The ruǐ ritual, dejection and flower senses and the separate Old Zhuang entry are excluded.",
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": "The supplied pistil/stamen sense belongs to ruǐ, not the recorded suǒ reading."
+    },
+    {
+      "id": "Components:斉",
+      "glyph": "斉",
+      "codePoint": "U+6589",
+      "originalRow": [
+        "斉",
+        "",
+        "",
+        "8 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": true
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "family-context",
+      "pronunciation": "qí",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "component-description",
+      "presentation": {
+        "description": "even, uniform, of equal length; component form of 齊",
+        "lexicalPinyin": "",
+        "componentName": null,
+        "source": "Recorded exact Kangxi identity · see source records",
+        "pureComponent": true,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": {
+          "headingGlyph": "齊",
+          "pinyin": "qí",
+          "meaning": "even, uniform, of equal length",
+          "scope": "family context; not this component's standalone lexical pronunciation"
+        }
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "斉",
+          "kind": "variant",
+          "radicals": [
+            {
+              "id": "kangxi-210",
+              "number": 210,
+              "glyph": "齊"
+            }
+          ],
+          "equivalentGlyphs": [
+            "⻫"
+          ],
+          "sourceIds": [
+            "Unicode UCD:17.0.0:826f83be25cd18fb8a5015a514704504e1982e840ea14d058bf583e1cc620c83"
+          ]
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:斦",
+      "glyph": "斦",
+      "codePoint": "U+65A6",
+      "originalRow": [
+        "斦",
+        "yín",
+        "",
+        "8 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "lexical",
+      "pronunciation": "yín",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "source-bound-definition-supplement",
+      "presentation": {
+        "description": "two axes (archaic)",
+        "lexicalPinyin": "yín",
+        "componentName": null,
+        "source": "English definition: Han Dian dictionary; AI-assisted English adaptation, not independently certified. 斤 is translated here in its axe sense. The source's separate zhì entry for a cutting support is not assigned to yín. Original imported English definition was empty.",
+        "pureComponent": false,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": null
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "斦",
+          "kind": "unmapped",
+          "radicals": [],
+          "equivalentGlyphs": [],
+          "sourceIds": []
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": "https://www.zdic.net/hans/%E6%96%A6",
+        "dictionaryNote": "斤 is translated here in its axe sense. The source's separate zhì entry for a cutting support is not assigned to yín.",
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": "The supplied anvil/chopping-block sense belongs to the source's separate zhì entry; do not attach it to yín."
+    },
+    {
+      "id": "Components:歯",
+      "glyph": "歯",
+      "codePoint": "U+6B6F",
+      "originalRow": [
+        "歯",
+        "",
+        "",
+        "12 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": true
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "family-context",
+      "pronunciation": "chǐ",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "component-description",
+      "presentation": {
+        "description": "teeth; gears, cogs; age; component form of 齒",
+        "lexicalPinyin": "",
+        "componentName": null,
+        "source": "Recorded exact Kangxi identity · see source records",
+        "pureComponent": true,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": {
+          "headingGlyph": "齒",
+          "pinyin": "chǐ",
+          "meaning": "teeth; gears, cogs; age",
+          "scope": "family context; not this component's standalone lexical pronunciation"
+        }
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "歯",
+          "kind": "variant",
+          "radicals": [
+            {
+              "id": "kangxi-211",
+              "number": 211,
+              "glyph": "齒"
+            }
+          ],
+          "equivalentGlyphs": [
+            "⻭"
+          ],
+          "sourceIds": [
+            "Unicode UCD:17.0.0:826f83be25cd18fb8a5015a514704504e1982e840ea14d058bf583e1cc620c83"
+          ]
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:氺",
+      "glyph": "氺",
+      "codePoint": "U+6C3A",
+      "originalRow": [
+        "氺",
+        "shuǐ",
+        "",
+        "5 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "family-context",
+      "pronunciation": "shuǐ",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "component-description",
+      "presentation": {
+        "description": "water, liquid, lotion, juice; component form of 水",
+        "lexicalPinyin": "",
+        "componentName": null,
+        "source": "Recorded exact Kangxi identity · see source records",
+        "pureComponent": true,
+        "lexicalPinyinIntentionallySuppressed": true,
+        "familyFallback": {
+          "headingGlyph": "水",
+          "pinyin": "shuǐ",
+          "meaning": "water, liquid, lotion, juice",
+          "scope": "family context; not this component's standalone lexical pronunciation"
+        }
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "氺",
+          "kind": "variant",
+          "radicals": [
+            {
+              "id": "kangxi-85",
+              "number": 85,
+              "glyph": "水"
+            }
+          ],
+          "equivalentGlyphs": [
+            "⺢"
+          ],
+          "sourceIds": [
+            "Unicode UCD/Unihan:17.0.0:93f921a96a9ae7e84da4060cbbffc16ef110f05c120978f37fade33ea0bbb02a"
+          ]
+        },
+        "exactFamilyForms": [
+          {
+            "familyId": 85,
+            "heading": "水",
+            "formKey": "85-2"
+          }
+        ],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:汒",
+      "glyph": "汒",
+      "codePoint": "U+6C52",
+      "originalRow": [
+        "汒",
+        "máng",
+        "",
+        "6 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "lexical",
+      "pronunciation": "máng",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "source-bound-definition-supplement",
+      "presentation": {
+        "description": "vague; indistinct; unclear (same as 茫)",
+        "lexicalPinyin": "máng",
+        "componentName": null,
+        "source": "English definition: Han Dian dictionary; AI-assisted English adaptation, not independently certified. The separate Old Zhuang canal sense is excluded. Original imported English definition was empty.",
+        "pureComponent": false,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": null
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "汒",
+          "kind": "unmapped",
+          "radicals": [],
+          "equivalentGlyphs": [],
+          "sourceIds": []
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": "https://www.zdic.net/hans/%E6%B1%92",
+        "dictionaryNote": "The separate Old Zhuang canal sense is excluded.",
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:牚",
+      "glyph": "牚",
+      "codePoint": "U+725A",
+      "originalRow": [
+        "牚",
+        "chèng / chēng",
+        "",
+        "12 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "lexical",
+      "pronunciation": "chèng / chēng",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "reviewed-reading-meanings",
+      "presentation": {
+        "description": "slanting pillar; crossbar between the legs of a table or chair",
+        "lexicalPinyin": "chèng / chēng",
+        "componentName": null,
+        "source": null,
+        "pureComponent": false,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": null
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "牚",
+          "kind": "unmapped",
+          "radicals": [],
+          "equivalentGlyphs": [],
+          "sourceIds": []
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": [
+          {
+            "reading": "chèng",
+            "meaning": "slanting pillar; crossbar between the legs of a table or chair"
+          },
+          {
+            "reading": "chēng",
+            "meaning": "to support; to prop up (variant of 撐 / 撑)"
+          }
+        ]
+      },
+      "followup": null,
+      "suppliedProposalCheck": "The existing review distinguishes chèng slanting pillar/crossbar from chēng support/prop; a single support gloss loses the first reading's sense."
+    },
+    {
+      "id": "Components:犾",
+      "glyph": "犾",
+      "codePoint": "U+72BE",
+      "originalRow": [
+        "犾",
+        "yín",
+        "",
+        "7 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "lexical",
+      "pronunciation": "yín",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "source-bound-definition-supplement",
+      "presentation": {
+        "description": "dogs biting or barking at each other (variant of 㹜)",
+        "lexicalPinyin": "yín",
+        "componentName": null,
+        "source": "English definition: Han Dian dictionary; AI-assisted English adaptation, not independently certified. Only the recorded Mandarin reading is covered; historical and compound scope is retained. Original imported English definition was empty.",
+        "pureComponent": false,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": null
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "犾",
+          "kind": "unmapped",
+          "radicals": [],
+          "equivalentGlyphs": [],
+          "sourceIds": []
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": "https://www.zdic.net/hant/%E3%B9%9C",
+        "dictionaryNote": "Only the recorded Mandarin reading is covered; historical and compound scope is retained.",
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:狊",
+      "glyph": "狊",
+      "codePoint": "U+72CA",
+      "originalRow": [
+        "狊",
+        "jú",
+        "",
+        "9 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "lexical",
+      "pronunciation": "jú",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "source-bound-definition-supplement",
+      "presentation": {
+        "description": "the look of a watching dog; a bird spreading its wings; an ape-like animal in ancient texts",
+        "lexicalPinyin": "jú",
+        "componentName": null,
+        "source": "English definition: Han Dian dictionary; AI-assisted English adaptation, not independently certified. Only the recorded Mandarin reading is covered; historical and compound scope is retained. Original imported English definition was empty.",
+        "pureComponent": false,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": null
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "狊",
+          "kind": "unmapped",
+          "radicals": [],
+          "equivalentGlyphs": [],
+          "sourceIds": []
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": "https://www.zdic.net/hans/%E7%8B%8A",
+        "dictionaryNote": "Only the recorded Mandarin reading is covered; historical and compound scope is retained.",
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:猒",
+      "glyph": "猒",
+      "codePoint": "U+7312",
+      "originalRow": [
+        "猒",
+        "yàn",
+        "",
+        "12 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "lexical",
+      "pronunciation": "yàn",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "source-bound-definition-supplement",
+      "presentation": {
+        "description": "satiated; satisfied (old variant of 厭)",
+        "lexicalPinyin": "yàn",
+        "componentName": null,
+        "source": "English definition: Han Dian dictionary; AI-assisted English adaptation, not independently certified. Only the recorded Mandarin reading is covered; historical and compound scope is retained. Original imported English definition was empty.",
+        "pureComponent": false,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": null
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "猒",
+          "kind": "unmapped",
+          "radicals": [],
+          "equivalentGlyphs": [],
+          "sourceIds": []
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": "https://www.zdic.net/hans/%E7%8C%92",
+        "dictionaryNote": "Only the recorded Mandarin reading is covered; historical and compound scope is retained.",
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:竘",
+      "glyph": "竘",
+      "codePoint": "U+7AD8",
+      "originalRow": [
+        "竘",
+        "qǔ",
+        "",
+        "10 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "lexical",
+      "pronunciation": "qǔ",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "source-bound-definition-supplement",
+      "presentation": {
+        "description": "imposing; grand; a craftsman (archaic)",
+        "lexicalPinyin": "qǔ",
+        "componentName": null,
+        "source": "English definition: Han Dian dictionary; AI-assisted English adaptation, not independently certified. The separate kǒu senses are excluded from the imported qǔ reading. Original imported English definition was empty.",
+        "pureComponent": false,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": null
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "竘",
+          "kind": "unmapped",
+          "radicals": [],
+          "equivalentGlyphs": [],
+          "sourceIds": []
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": "https://www.zdic.net/hans/%E7%AB%98",
+        "dictionaryNote": "The separate kǒu senses are excluded from the imported qǔ reading.",
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": "The checked qǔ entry gives imposing/grand and craftsman, not the proposed stand upright gloss."
+    },
+    {
+      "id": "Components:竜",
+      "glyph": "竜",
+      "codePoint": "U+7ADC",
+      "originalRow": [
+        "竜",
+        "",
+        "",
+        "10 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": true
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "family-context",
+      "pronunciation": "lóng",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "component-description",
+      "presentation": {
+        "description": "dragon; component form of 龍",
+        "lexicalPinyin": "",
+        "componentName": null,
+        "source": "Recorded exact Kangxi identity · see source records",
+        "pureComponent": true,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": {
+          "headingGlyph": "龍",
+          "pinyin": "lóng",
+          "meaning": "dragon",
+          "scope": "family context; not this component's standalone lexical pronunciation"
+        }
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "竜",
+          "kind": "variant",
+          "radicals": [
+            {
+              "id": "kangxi-212",
+              "number": 212,
+              "glyph": "龍"
+            }
+          ],
+          "equivalentGlyphs": [
+            "⻯"
+          ],
+          "sourceIds": [
+            "Unicode UCD:17.0.0:826f83be25cd18fb8a5015a514704504e1982e840ea14d058bf583e1cc620c83"
+          ]
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:羍",
+      "glyph": "羍",
+      "codePoint": "U+7F8D",
+      "originalRow": [
+        "羍",
+        "dá",
+        "",
+        "9 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "lexical",
+      "pronunciation": "dá",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "source-bound-definition-supplement",
+      "presentation": {
+        "description": "a little lamb",
+        "lexicalPinyin": "dá",
+        "componentName": null,
+        "source": "English definition: Han Dian dictionary; AI-assisted English adaptation, not independently certified. Only the recorded Mandarin reading is covered; historical and compound scope is retained. Original imported English definition was empty.",
+        "pureComponent": false,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": null
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "羍",
+          "kind": "unmapped",
+          "radicals": [],
+          "equivalentGlyphs": [],
+          "sourceIds": []
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": "https://www.zdic.net/hans/%E7%BE%8D",
+        "dictionaryNote": "Only the recorded Mandarin reading is covered; historical and compound scope is retained.",
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:臱",
+      "glyph": "臱",
+      "codePoint": "U+81F1",
+      "originalRow": [
+        "臱",
+        "mián",
+        "",
+        "15 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "lexical",
+      "pronunciation": "mián",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "source-bound-definition-supplement",
+      "presentation": {
+        "description": "not visible; to gaze into the distance (archaic)",
+        "lexicalPinyin": "mián",
+        "componentName": null,
+        "source": "English definition: Han Dian dictionary; AI-assisted English adaptation, not independently certified. The biān basket sense is excluded from the imported mián reading. Original imported English definition was empty.",
+        "pureComponent": false,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": null
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "臱",
+          "kind": "unmapped",
+          "radicals": [],
+          "equivalentGlyphs": [],
+          "sourceIds": []
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": "https://www.zdic.net/hans/%E8%87%B1",
+        "dictionaryNote": "The biān basket sense is excluded from the imported mián reading.",
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:豙",
+      "glyph": "豙",
+      "codePoint": "U+8C59",
+      "originalRow": [
+        "豙",
+        "yì",
+        "",
+        "11 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "lexical",
+      "pronunciation": "yì",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "source-bound-definition-supplement",
+      "presentation": {
+        "description": "a pig bristling in anger; to cut away; to remove (archaic)",
+        "lexicalPinyin": "yì",
+        "componentName": null,
+        "source": "English definition: Han Dian dictionary; AI-assisted English adaptation, not independently certified. Only the recorded Mandarin reading is covered; historical and compound scope is retained. Original imported English definition was empty.",
+        "pureComponent": false,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": null
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "豙",
+          "kind": "unmapped",
+          "radicals": [],
+          "equivalentGlyphs": [],
+          "sourceIds": []
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": "https://www.zdic.net/hans/%E8%B1%99",
+        "dictionaryNote": "Only the recorded Mandarin reading is covered; historical and compound scope is retained.",
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:閵",
+      "glyph": "閵",
+      "codePoint": "U+95B5",
+      "originalRow": [
+        "閵",
+        "lìn",
+        "",
+        "16 strokes · Component",
+        "Traditional"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "lexical",
+      "pronunciation": "lìn",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "source-bound-definition-supplement",
+      "presentation": {
+        "description": "a kind of yellow bird (in 今閵); to trample (archaic)",
+        "lexicalPinyin": "lìn",
+        "componentName": null,
+        "source": "English definition: Han Dian dictionary; AI-assisted English adaptation, not independently certified. Only the recorded Mandarin reading is covered; historical and compound scope is retained. Original imported English definition was empty.",
+        "pureComponent": false,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": null
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "閵",
+          "kind": "unmapped",
+          "radicals": [],
+          "equivalentGlyphs": [],
+          "sourceIds": []
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": "https://www.zdic.net/hans/%E9%96%B5",
+        "dictionaryNote": "Only the recorded Mandarin reading is covered; historical and compound scope is retained.",
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": "The checked source gives a bird and trample, not the supplied threshold/door-sill gloss."
+    },
+    {
+      "id": "Components:隡",
+      "glyph": "隡",
+      "codePoint": "U+96A1",
+      "originalRow": [
+        "隡",
+        "sà",
+        "",
+        "13 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "lexical",
+      "pronunciation": "sà",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "source-bound-definition-supplement",
+      "presentation": {
+        "description": "used in place names (lexical meaning uncertain)",
+        "lexicalPinyin": "sà",
+        "componentName": null,
+        "source": "English definition: Dong Chinese dictionary; AI-assisted English adaptation, not independently certified. Dong Chinese lists a geographical-place-name use. Han Dian provides a reading but no definition; another checked dictionary says the meaning is unknown. The uncertainty remains visible; meanings of 薩 are not inherited. Original imported English definition was empty.",
+        "pureComponent": false,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": null
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "隡",
+          "kind": "unmapped",
+          "radicals": [],
+          "equivalentGlyphs": [],
+          "sourceIds": []
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": "https://www.dong-chinese.com/wiki/%E9%9A%A1",
+        "dictionaryNote": "Dong Chinese lists a geographical-place-name use. Han Dian provides a reading but no definition; another checked dictionary says the meaning is unknown. The uncertainty remains visible; meanings of 薩 are not inherited.",
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": "The checked sources retain uncertainty and place-name use. Do not inherit Bodhisattva from 薩/萨 or a tree relationship."
+    },
+    {
+      "id": "Components:韰",
+      "glyph": "韰",
+      "codePoint": "U+97F0",
+      "originalRow": [
+        "韰",
+        "xiè",
+        "",
+        "16 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "lexical",
+      "pronunciation": "xiè",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "source-bound-definition-supplement",
+      "presentation": {
+        "description": "narrow-minded; swift; surname Xie",
+        "lexicalPinyin": "xiè",
+        "componentName": null,
+        "source": "English definition: Han Dian dictionary; AI-assisted English adaptation, not independently certified. The narrow-minded sense is independently supported by MOE B05661. The compound 韰果 describes narrow-minded but daring conduct. The component proposal's shallot gloss is not used as this standalone headword's definition. Original imported English definition was empty.",
+        "pureComponent": false,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": null
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "韰",
+          "kind": "unmapped",
+          "radicals": [],
+          "equivalentGlyphs": [],
+          "sourceIds": []
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": "https://www.zdic.net/hans/%E9%9F%B0",
+        "dictionaryNote": "The narrow-minded sense is independently supported by MOE B05661. The compound 韰果 describes narrow-minded but daring conduct. The component proposal's shallot gloss is not used as this standalone headword's definition.",
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": "The checked standalone headword gives narrow-minded/swift/surname senses, not a shallot gloss inherited from 薤."
+    },
+    {
+      "id": "Components:鬳",
+      "glyph": "鬳",
+      "codePoint": "U+9B33",
+      "originalRow": [
+        "鬳",
+        "yàn",
+        "",
+        "16 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "lexical",
+      "pronunciation": "yàn",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "source-bound-definition-supplement",
+      "presentation": {
+        "description": "an ancient cooking vessel similar to 鬲",
+        "lexicalPinyin": "yàn",
+        "componentName": null,
+        "source": "English definition: Han Dian dictionary; AI-assisted English adaptation, not independently certified. Only the recorded Mandarin reading is covered; historical and compound scope is retained. Original imported English definition was empty.",
+        "pureComponent": false,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": null
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "鬳",
+          "kind": "unmapped",
+          "radicals": [],
+          "equivalentGlyphs": [],
+          "sourceIds": []
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": "https://www.zdic.net/hans/%E9%AC%B3",
+        "dictionaryNote": "Only the recorded Mandarin reading is covered; historical and compound scope is retained.",
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:魝",
+      "glyph": "魝",
+      "codePoint": "U+9B5D",
+      "originalRow": [
+        "魝",
+        "jié",
+        "",
+        "13 strokes · Component",
+        "Traditional"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "lexical",
+      "pronunciation": "jié",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "source-bound-definition-supplement",
+      "presentation": {
+        "description": "to cut open and dress fish (ancient Chu usage)",
+        "lexicalPinyin": "jié",
+        "componentName": null,
+        "source": "English definition: Han Dian dictionary; AI-assisted English adaptation, not independently certified. The classical jié entry supplies the fish-preparation sense. Han Dian's modern heading instead shows jì with dissection; the imported jié reading and recording remain unchanged. Original imported English definition was empty.",
+        "pureComponent": false,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": null
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "魝",
+          "kind": "unmapped",
+          "radicals": [],
+          "equivalentGlyphs": [],
+          "sourceIds": []
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": "https://www.zdic.net/hans/%E9%AD%9D",
+        "dictionaryNote": "The classical jié entry supplies the fish-preparation sense. Han Dian's modern heading instead shows jì with dissection; the imported jié reading and recording remain unchanged.",
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:鼡",
+      "glyph": "鼡",
+      "codePoint": "U+9F21",
+      "originalRow": [
+        "鼡",
+        "",
+        "",
+        "8 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": true
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "family-context",
+      "pronunciation": "shǔ",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "component-description",
+      "presentation": {
+        "description": "rat, mouse; component form of 鼠",
+        "lexicalPinyin": "",
+        "componentName": null,
+        "source": "Recorded exact Kangxi identity · see source records",
+        "pureComponent": true,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": {
+          "headingGlyph": "鼠",
+          "pinyin": "shǔ",
+          "meaning": "rat, mouse",
+          "scope": "family context; not this component's standalone lexical pronunciation"
+        }
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "鼡",
+          "kind": "variant",
+          "radicals": [
+            {
+              "id": "kangxi-208",
+              "number": 208,
+              "glyph": "鼠"
+            }
+          ],
+          "equivalentGlyphs": [],
+          "sourceIds": [
+            "Unicode UCD:17.0.0:826f83be25cd18fb8a5015a514704504e1982e840ea14d058bf583e1cc620c83"
+          ]
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:龶",
+      "glyph": "龶",
+      "codePoint": "U+9FB6",
+      "originalRow": [
+        "龶",
+        "",
+        "",
+        "4 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": true
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "unrecorded",
+      "pronunciation": "",
+      "missingDescription": false,
+      "missingPronunciation": true,
+      "englishStatus": "component-description",
+      "presentation": {
+        "description": "Top component of 青 (青字头)",
+        "lexicalPinyin": "",
+        "componentName": null,
+        "source": "Owner-supplied CJK component metadata patch · descriptive label only",
+        "pureComponent": true,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": null
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "龶",
+          "kind": "unmapped",
+          "radicals": [],
+          "equivalentGlyphs": [],
+          "sourceIds": []
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": null
+      },
+      "followup": {
+        "status": "component-name-candidate",
+        "finding": "The shared description already says top component of 青 (青字头), but neither an own component-name pronunciation nor a family fallback is currently exposed.",
+        "candidate": {
+          "text": "青字头",
+          "pinyin": "qīngzìtóu",
+          "kind": "component-name-only"
+        },
+        "dictionaryEntry": "青字頭 青字头 [qing1 zi4 tou2] /Chinese character component 龶, used in 青, 毒, 素 etc/",
+        "nextAction": "If filling this gap, attach the attested component name and its multi-syllable pronunciation to the name field; keep standalone lexical pinyin empty. Do not assign 青 identity, qīng lexical pronunciation or borrowed audio/strokes.",
+        "recordedRow": [
+          "龶",
+          "",
+          "",
+          "4 strokes · Component",
+          "Common"
+        ]
+      },
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:𠘨",
+      "glyph": "𠘨",
+      "codePoint": "U+20628",
+      "originalRow": [
+        "𠘨",
+        "",
+        "",
+        "2 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": true
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "family-context",
+      "pronunciation": "jǐ",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "component-description",
+      "presentation": {
+        "description": "small table; component form of 几",
+        "lexicalPinyin": "",
+        "componentName": null,
+        "source": "Recorded exact Kangxi identity · see source records",
+        "pureComponent": true,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": {
+          "headingGlyph": "几",
+          "pinyin": "jǐ",
+          "meaning": "small table",
+          "scope": "family context; not this component's standalone lexical pronunciation"
+        }
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "𠘨",
+          "kind": "variant",
+          "radicals": [
+            {
+              "id": "kangxi-16",
+              "number": 16,
+              "glyph": "几"
+            }
+          ],
+          "equivalentGlyphs": [
+            "⺇"
+          ],
+          "sourceIds": [
+            "Unicode UCD/Unihan:17.0.0:93f921a96a9ae7e84da4060cbbffc16ef110f05c120978f37fade33ea0bbb02a"
+          ]
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": null
+      },
+      "followup": {
+        "status": "family-reading-meaning-review",
+        "finding": "The exact identity gives the 几 family and the meaning small table, while the current family fallback says jǐ. CC-CEDICT and MOE's concise dictionary explicitly give jī for small table; preserve other sources' historical variation rather than declaring every jǐ entry an error.",
+        "dictionaryEntry": "几 几 [ji1] /small table/",
+        "browserEvidence": {
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=21156&la=0&powerMode=0",
+          "captureMethod": "Short browser-reviewed MOE concise-dictionary excerpt, not original HTML.",
+          "text": "几；漢語拼音 jī；小桌子。"
+        },
+        "nextAction": "Review the exact family-16 table reading/sense separately from 几's jǐ how-many use. Retain the component's own blank lexical reading and source disagreement notes.",
+        "recordedRow": [
+          "𠘨",
+          "",
+          "",
+          "2 strokes · Component",
+          "Common"
+        ]
+      },
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:𡯂",
+      "glyph": "𡯂",
+      "codePoint": "U+21BC2",
+      "originalRow": [
+        "𡯂",
+        "",
+        "",
+        "3 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": true
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "family-context",
+      "pronunciation": "wāng",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "component-description",
+      "presentation": {
+        "description": "weak; component form of 尢",
+        "lexicalPinyin": "",
+        "componentName": null,
+        "source": "Recorded exact Kangxi identity · see source records",
+        "pureComponent": true,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": {
+          "headingGlyph": "尢",
+          "pinyin": "wāng",
+          "meaning": "weak",
+          "scope": "family context; not this component's standalone lexical pronunciation"
+        }
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "𡯂",
+          "kind": "variant",
+          "radicals": [
+            {
+              "id": "kangxi-43",
+              "number": 43,
+              "glyph": "尢"
+            }
+          ],
+          "equivalentGlyphs": [
+            "⺑"
+          ],
+          "sourceIds": [
+            "Unicode UCD:17.0.0:38619c05a17e771554000fe604afee92e10eb49e0616ecf0c87af3c1eb0f4320",
+            "Unicode UCD:17.0.0:5dfae545282bff81ddc7cab62ec1c380e90d74ecd692cdcfe8f01e40c70d082d"
+          ]
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:𤴔",
+      "glyph": "𤴔",
+      "codePoint": "U+24D14",
+      "originalRow": [
+        "𤴔",
+        "",
+        "",
+        "5 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": true
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "family-context",
+      "pronunciation": "pǐ",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "component-description",
+      "presentation": {
+        "description": "roll, bolt of cloth; foot; component form of 疋",
+        "lexicalPinyin": "",
+        "componentName": null,
+        "source": "Recorded exact Kangxi identity · see source records",
+        "pureComponent": true,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": {
+          "headingGlyph": "疋",
+          "pinyin": "pǐ",
+          "meaning": "roll, bolt of cloth; foot",
+          "scope": "family context; not this component's standalone lexical pronunciation"
+        }
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "𤴔",
+          "kind": "variant",
+          "radicals": [
+            {
+              "id": "kangxi-103",
+              "number": 103,
+              "glyph": "疋"
+            }
+          ],
+          "equivalentGlyphs": [
+            "⺪"
+          ],
+          "sourceIds": [
+            "Unicode UCD/Unihan:17.0.0:93f921a96a9ae7e84da4060cbbffc16ef110f05c120978f37fade33ea0bbb02a"
+          ]
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:𥫗",
+      "glyph": "𥫗",
+      "codePoint": "U+25AD7",
+      "originalRow": [
+        "𥫗",
+        "",
+        "",
+        "6 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": true
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "family-context",
+      "pronunciation": "zhú",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "component-description",
+      "presentation": {
+        "description": "bamboo; flute; component form of 竹",
+        "lexicalPinyin": "",
+        "componentName": null,
+        "source": "Recorded exact Kangxi identity · see source records",
+        "pureComponent": true,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": {
+          "headingGlyph": "竹",
+          "pinyin": "zhú",
+          "meaning": "bamboo; flute",
+          "scope": "family context; not this component's standalone lexical pronunciation"
+        }
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "𥫗",
+          "kind": "variant",
+          "radicals": [
+            {
+              "id": "kangxi-118",
+              "number": 118,
+              "glyph": "竹"
+            }
+          ],
+          "equivalentGlyphs": [
+            "⺮"
+          ],
+          "sourceIds": [
+            "Unicode UCD/Unihan:17.0.0:93f921a96a9ae7e84da4060cbbffc16ef110f05c120978f37fade33ea0bbb02a"
+          ]
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:𦉫",
+      "glyph": "𦉫",
+      "codePoint": "U+2626B",
+      "originalRow": [
+        "𦉫",
+        "",
+        "",
+        "5 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": true
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "family-context",
+      "pronunciation": "wǎng",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "component-description",
+      "presentation": {
+        "description": "net; network; component form of 网",
+        "lexicalPinyin": "",
+        "componentName": null,
+        "source": "Recorded exact Kangxi identity · see source records",
+        "pureComponent": true,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": {
+          "headingGlyph": "网",
+          "pinyin": "wǎng",
+          "meaning": "net; network",
+          "scope": "family context; not this component's standalone lexical pronunciation"
+        }
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "𦉫",
+          "kind": "variant",
+          "radicals": [
+            {
+              "id": "kangxi-122",
+              "number": 122,
+              "glyph": "网"
+            }
+          ],
+          "equivalentGlyphs": [
+            "⺵"
+          ],
+          "sourceIds": [
+            "Unicode UCD/Unihan:17.0.0:93f921a96a9ae7e84da4060cbbffc16ef110f05c120978f37fade33ea0bbb02a"
+          ]
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:𦍋",
+      "glyph": "𦍋",
+      "codePoint": "U+2634B",
+      "originalRow": [
+        "𦍋",
+        "",
+        "",
+        "6 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": true
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "family-context",
+      "pronunciation": "yáng",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "component-description",
+      "presentation": {
+        "description": "sheep, goat; component form of 羊",
+        "lexicalPinyin": "",
+        "componentName": null,
+        "source": "Recorded exact Kangxi identity · see source records",
+        "pureComponent": true,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": {
+          "headingGlyph": "羊",
+          "pinyin": "yáng",
+          "meaning": "sheep, goat",
+          "scope": "family context; not this component's standalone lexical pronunciation"
+        }
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "𦍋",
+          "kind": "variant",
+          "radicals": [
+            {
+              "id": "kangxi-123",
+              "number": 123,
+              "glyph": "羊"
+            }
+          ],
+          "equivalentGlyphs": [
+            "⺸"
+          ],
+          "sourceIds": [
+            "Unicode UCD:17.0.0:38619c05a17e771554000fe604afee92e10eb49e0616ecf0c87af3c1eb0f4320",
+            "Unicode UCD:17.0.0:5dfae545282bff81ddc7cab62ec1c380e90d74ecd692cdcfe8f01e40c70d082d"
+          ]
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:𦍌",
+      "glyph": "𦍌",
+      "codePoint": "U+2634C",
+      "originalRow": [
+        "𦍌",
+        "",
+        "",
+        "6 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": true
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "family-context",
+      "pronunciation": "yáng",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "component-description",
+      "presentation": {
+        "description": "sheep, goat; component form of 羊",
+        "lexicalPinyin": "",
+        "componentName": null,
+        "source": "Recorded exact Kangxi identity · see source records",
+        "pureComponent": true,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": {
+          "headingGlyph": "羊",
+          "pinyin": "yáng",
+          "meaning": "sheep, goat",
+          "scope": "family context; not this component's standalone lexical pronunciation"
+        }
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "𦍌",
+          "kind": "variant",
+          "radicals": [
+            {
+              "id": "kangxi-123",
+              "number": 123,
+              "glyph": "羊"
+            }
+          ],
+          "equivalentGlyphs": [
+            "⺷"
+          ],
+          "sourceIds": [
+            "Unicode UCD/Unihan:17.0.0:93f921a96a9ae7e84da4060cbbffc16ef110f05c120978f37fade33ea0bbb02a"
+          ]
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:𦥑",
+      "glyph": "𦥑",
+      "codePoint": "U+26951",
+      "originalRow": [
+        "𦥑",
+        "",
+        "",
+        "6 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": true
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "family-context",
+      "pronunciation": "jiù",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "component-description",
+      "presentation": {
+        "description": "mortar; bone joint socket; component form of 臼",
+        "lexicalPinyin": "",
+        "componentName": null,
+        "source": "Recorded exact Kangxi identity · see source records",
+        "pureComponent": true,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": {
+          "headingGlyph": "臼",
+          "pinyin": "jiù",
+          "meaning": "mortar; bone joint socket",
+          "scope": "family context; not this component's standalone lexical pronunciation"
+        }
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "𦥑",
+          "kind": "variant",
+          "radicals": [
+            {
+              "id": "kangxi-134",
+              "number": 134,
+              "glyph": "臼"
+            }
+          ],
+          "equivalentGlyphs": [
+            "⺽"
+          ],
+          "sourceIds": [
+            "Unicode UCD/Unihan:17.0.0:93f921a96a9ae7e84da4060cbbffc16ef110f05c120978f37fade33ea0bbb02a"
+          ]
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:𧢲",
+      "glyph": "𧢲",
+      "codePoint": "U+278B2",
+      "originalRow": [
+        "𧢲",
+        "",
+        "",
+        "7 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": true
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "family-context",
+      "pronunciation": "jiǎo",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "component-description",
+      "presentation": {
+        "description": "horn; angle, corner; point; 1st lunar mansion, determinative star Spica; component form of 角",
+        "lexicalPinyin": "",
+        "componentName": null,
+        "source": "Recorded exact Kangxi identity · see source records",
+        "pureComponent": true,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": {
+          "headingGlyph": "角",
+          "pinyin": "jiǎo",
+          "meaning": "horn; angle, corner; point; 1st lunar mansion, determinative star Spica",
+          "scope": "family context; not this component's standalone lexical pronunciation"
+        }
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "𧢲",
+          "kind": "variant",
+          "radicals": [
+            {
+              "id": "kangxi-148",
+              "number": 148,
+              "glyph": "角"
+            }
+          ],
+          "equivalentGlyphs": [
+            "⻇"
+          ],
+          "sourceIds": [
+            "Unicode UCD:17.0.0:38619c05a17e771554000fe604afee92e10eb49e0616ecf0c87af3c1eb0f4320",
+            "Unicode UCD:17.0.0:5dfae545282bff81ddc7cab62ec1c380e90d74ecd692cdcfe8f01e40c70d082d"
+          ]
+        },
+        "exactFamilyForms": [
+          {
+            "familyId": 148,
+            "heading": "角",
+            "formKey": "148-1"
+          }
+        ],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:𧾷",
+      "glyph": "𧾷",
+      "codePoint": "U+27FB7",
+      "originalRow": [
+        "𧾷",
+        "",
+        "",
+        "7 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": true
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "family-context",
+      "pronunciation": "zú",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "component-description",
+      "presentation": {
+        "description": "foot; attain, satisfy, enough; component form of 足",
+        "lexicalPinyin": "",
+        "componentName": null,
+        "source": "Recorded exact Kangxi identity · see source records",
+        "pureComponent": true,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": {
+          "headingGlyph": "足",
+          "pinyin": "zú",
+          "meaning": "foot; attain, satisfy, enough",
+          "scope": "family context; not this component's standalone lexical pronunciation"
+        }
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "𧾷",
+          "kind": "variant",
+          "radicals": [
+            {
+              "id": "kangxi-157",
+              "number": 157,
+              "glyph": "足"
+            }
+          ],
+          "equivalentGlyphs": [
+            "⻊"
+          ],
+          "sourceIds": [
+            "Unicode UCD/Unihan:17.0.0:93f921a96a9ae7e84da4060cbbffc16ef110f05c120978f37fade33ea0bbb02a"
+          ]
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:𨸏",
+      "glyph": "𨸏",
+      "codePoint": "U+28E0F",
+      "originalRow": [
+        "𨸏",
+        "",
+        "",
+        "8 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": true
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "family-context",
+      "pronunciation": "fù",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "component-description",
+      "presentation": {
+        "description": "mound; abundant, ample, numerous; component form of 阜",
+        "lexicalPinyin": "",
+        "componentName": null,
+        "source": "Recorded exact Kangxi identity · see source records",
+        "pureComponent": true,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": {
+          "headingGlyph": "阜",
+          "pinyin": "fù",
+          "meaning": "mound; abundant, ample, numerous",
+          "scope": "family context; not this component's standalone lexical pronunciation"
+        }
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "𨸏",
+          "kind": "variant",
+          "radicals": [
+            {
+              "id": "kangxi-170",
+              "number": 170,
+              "glyph": "阜"
+            }
+          ],
+          "equivalentGlyphs": [
+            "⻕"
+          ],
+          "sourceIds": [
+            "Unicode UCD:17.0.0:38619c05a17e771554000fe604afee92e10eb49e0616ecf0c87af3c1eb0f4320",
+            "Unicode UCD:17.0.0:5dfae545282bff81ddc7cab62ec1c380e90d74ecd692cdcfe8f01e40c70d082d"
+          ]
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:𩙿",
+      "glyph": "𩙿",
+      "codePoint": "U+2967F",
+      "originalRow": [
+        "𩙿",
+        "",
+        "",
+        "8 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": true
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "family-context",
+      "pronunciation": "shí",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "component-description",
+      "presentation": {
+        "description": "eat; meal; food; component form of 食",
+        "lexicalPinyin": "",
+        "componentName": null,
+        "source": "Recorded exact Kangxi identity · see source records",
+        "pureComponent": true,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": {
+          "headingGlyph": "食",
+          "pinyin": "shí",
+          "meaning": "eat; meal; food",
+          "scope": "family context; not this component's standalone lexical pronunciation"
+        }
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "𩙿",
+          "kind": "variant",
+          "radicals": [
+            {
+              "id": "kangxi-184",
+              "number": 184,
+              "glyph": "食"
+            }
+          ],
+          "equivalentGlyphs": [
+            "⻞"
+          ],
+          "sourceIds": [
+            "Unicode UCD/Unihan:17.0.0:93f921a96a9ae7e84da4060cbbffc16ef110f05c120978f37fade33ea0bbb02a"
+          ]
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:𩠐",
+      "glyph": "𩠐",
+      "codePoint": "U+29810",
+      "originalRow": [
+        "𩠐",
+        "",
+        "",
+        "9 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": true
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "family-context",
+      "pronunciation": "shǒu",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "component-description",
+      "presentation": {
+        "description": "head; first; leader, chief; a poem; component form of 首",
+        "lexicalPinyin": "",
+        "componentName": null,
+        "source": "Recorded exact Kangxi identity · see source records",
+        "pureComponent": true,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": {
+          "headingGlyph": "首",
+          "pinyin": "shǒu",
+          "meaning": "head; first; leader, chief; a poem",
+          "scope": "family context; not this component's standalone lexical pronunciation"
+        }
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "𩠐",
+          "kind": "variant",
+          "radicals": [
+            {
+              "id": "kangxi-185",
+              "number": 185,
+              "glyph": "首"
+            }
+          ],
+          "equivalentGlyphs": [
+            "⻡"
+          ],
+          "sourceIds": [
+            "Unicode UCD:17.0.0:38619c05a17e771554000fe604afee92e10eb49e0616ecf0c87af3c1eb0f4320",
+            "Unicode UCD:17.0.0:5dfae545282bff81ddc7cab62ec1c380e90d74ecd692cdcfe8f01e40c70d082d"
+          ]
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:𫜹",
+      "glyph": "𫜹",
+      "codePoint": "U+2B739",
+      "originalRow": [
+        "𫜹",
+        "",
+        "",
+        "3 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": true
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "family-context",
+      "pronunciation": "jì",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "component-description",
+      "presentation": {
+        "description": "snout; component form of 彐",
+        "lexicalPinyin": "",
+        "componentName": null,
+        "source": "Recorded exact Kangxi identity · see source records",
+        "pureComponent": true,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": {
+          "headingGlyph": "彐",
+          "pinyin": "jì",
+          "meaning": "snout",
+          "scope": "family context; not this component's standalone lexical pronunciation"
+        }
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "𫜹",
+          "kind": "variant",
+          "radicals": [
+            {
+              "id": "kangxi-58",
+              "number": 58,
+              "glyph": "彐"
+            }
+          ],
+          "equivalentGlyphs": [
+            "⺕"
+          ],
+          "sourceIds": [
+            "Unicode UCD/Unihan:17.0.0:93f921a96a9ae7e84da4060cbbffc16ef110f05c120978f37fade33ea0bbb02a"
+          ]
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": null
+    },
+    {
+      "id": "Components:𱷥",
+      "glyph": "𱷥",
+      "codePoint": "U+31DE5",
+      "originalRow": [
+        "𱷥",
+        "",
+        "",
+        "11 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": true
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "family-context",
+      "pronunciation": "lóng",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "component-description",
+      "presentation": {
+        "description": "dragon; component form of 龍",
+        "lexicalPinyin": "",
+        "componentName": null,
+        "source": "Recorded exact Kangxi identity · see source records",
+        "pureComponent": true,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": {
+          "headingGlyph": "龍",
+          "pinyin": "lóng",
+          "meaning": "dragon",
+          "scope": "family context; not this component's standalone lexical pronunciation"
+        }
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "𱷥",
+          "kind": "variant",
+          "radicals": [
+            {
+              "id": "kangxi-212",
+              "number": 212,
+              "glyph": "龍"
+            }
+          ],
+          "equivalentGlyphs": [],
+          "sourceIds": [
+            "Unicode UCD:17.0.0:826f83be25cd18fb8a5015a514704504e1982e840ea14d058bf583e1cc620c83"
+          ]
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": "The current exact Unicode radical identity is family 212 龍, already described through the shared adapter; the supplied bamboo guess is not used."
+    },
+    {
+      "id": "Components:𲋄",
+      "glyph": "𲋄",
+      "codePoint": "U+322C4",
+      "originalRow": [
+        "𲋄",
+        "",
+        "",
+        "4 strokes · Component",
+        "Common"
+      ],
+      "rawMissing": {
+        "english": true,
+        "pinyin": true
+      },
+      "hasEnglish": true,
+      "pronunciationKind": "family-context",
+      "pronunciation": "fēng",
+      "missingDescription": false,
+      "missingPronunciation": false,
+      "englishStatus": "component-description",
+      "presentation": {
+        "description": "wind; air; manners, atmosphere; component form of 風",
+        "lexicalPinyin": "",
+        "componentName": null,
+        "source": "Recorded exact Kangxi identity · see source records",
+        "pureComponent": true,
+        "lexicalPinyinIntentionallySuppressed": false,
+        "familyFallback": {
+          "headingGlyph": "風",
+          "pinyin": "fēng",
+          "meaning": "wind; air; manners, atmosphere",
+          "scope": "family context; not this component's standalone lexical pronunciation"
+        }
+      },
+      "evidence": {
+        "identity": {
+          "glyph": "𲋄",
+          "kind": "variant",
+          "radicals": [
+            {
+              "id": "kangxi-182",
+              "number": 182,
+              "glyph": "風"
+            }
+          ],
+          "equivalentGlyphs": [],
+          "sourceIds": [
+            "Unicode UCD:17.0.0:826f83be25cd18fb8a5015a514704504e1982e840ea14d058bf583e1cc620c83"
+          ]
+        },
+        "exactFamilyForms": [],
+        "dictionarySource": null,
+        "dictionaryNote": null,
+        "reviewedReadings": null
+      },
+      "followup": null,
+      "suppliedProposalCheck": "The current exact Unicode radical identity is family 182 風, already described through the shared adapter; no unknown-meaning placeholder is necessary."
+    }
+  ],
+  "evidence": {
+    "characterReview": "importer/data/character-meanings/missing-definitions-review.json",
+    "characterSourceManifest": "importer/data/character-meanings/missing-definitions-sources.json",
+    "componentReview": "importer/data/components/component-completeness-review.json",
+    "characterSourceCount": 40,
+    "qualification": "AI-assisted dictionary source review and English adaptation, not independent linguistic certification. Exact source excerpts and original tuples are retained. Historical and compound restrictions remain explicit."
+  }
+}

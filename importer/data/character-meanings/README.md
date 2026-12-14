@@ -1,5 +1,44 @@
 # Reviewed script-pair English glosses
 
+## Missing single-character definitions
+
+The [complete frontend handoff](../../../reports/glyph-completeness-frontend-handoff.md)
+adds an exhaustive pinyin/English check across both Characters and Components.
+It separates the 9 raw Character pinyin blanks (all excluded component-only forms)
+from actual browsable Character gaps, with exact IDs and a combined spreadsheet.
+Generate/check with `node scripts/audit-glyph-completeness.mjs --write` / `--check`;
+the script writes reports only and does not change this review or runtime data.
+
+The independent `missing-definitions-review.json` covers all 37 imported Characters
+tuples with pinyin but empty English. `missing-definitions-sources.json` pins the
+dictionary responses and explicitly labelled browser excerpts under
+[sources/](sources/README.md). English is an AI-assisted dictionary adaptation,
+not an unchanged upstream translation or independent external certification.
+Exact original tuples, readings, source excerpts, compound scope, variant notes
+and source disagreements remain attached to each decision.
+
+`scripts/acquire-missing-character-definitions.py --write` acquires evidence only;
+existing snapshots remain unchanged. `scripts/import-missing-character-definitions.py --write`
+compiles 35 definitions into the independent `definitionSupplements` key
+inside `public/data/catalog.json` and writes the
+[complete report](../../../reports/missing-character-definitions.md). `--check`
+validates source hashes, excerpts, exact tuples and exhaustive inventory offline.
+Run `python scripts/import-missing-character-definitions.test.py` for regression checks.
+
+The other two blank rows, 牚 and 箢, already have reviewed per-reading definitions;
+the shared card adapter now exposes their primary definition when the imported
+English is empty. Source row files, audio, lexical readings and polyphone reviews
+stay intact. Runtime application requires the exact current Characters tuple and
+reading; pure component presentation and contextual family fallbacks remain separate.
+Base catalogue writers preserve this metadata key; rerun `--check` after imports.
+
+韰 receives its own narrow-minded/swift/surname senses, never a shallot meaning
+borrowed from 薤. 隡 retains visible lexical uncertainty: one dictionary records
+place-name use while others give no established definition. No relationship,
+pronunciation, historical annotation or geometry is inferred from these glosses.
+
+## Reviewed equivalent script pairs
+
 This separate editorial layer preserves the owner's requested definition harmonization
 across base catalogue reimports. Imported row files remain unchanged. The application
 loads the generated sidecar with the catalogue and uses the same meaning adapters in

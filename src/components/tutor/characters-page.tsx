@@ -350,7 +350,7 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource, gues
   const detailMnemonicFacts: MnemonicFacts = { pinyin: fallback ? fallback.pinyin : info.reading || undefined, meaning: detailMnemonicMeaning || undefined, ...(audioAvailable ? { onListen: () => { void listen(); } } : {}) };
   // Original definitions are visible beside the readings; dictionary credits belong in
   // License Information, not a duplicate reading-source hint or technical release-date note.
-  const sourceNote = info.source || undefined;
+  const sourceNote = info.definition ? <>{info.source}<br/><a href={info.definition.sourceUrl} target="_blank" rel="noreferrer">Dictionary source</a></> : info.source || undefined;
   const metadataSource = kind === 'Characters' ? rankSource ?? parseRankSource(preferences.rankSource) : 'written';
   const metadataRank = usageRank(heading, kind, preferences.includeTraditional, metadataSource);
   // Reuse the full fact's exact identity/dictionary precedence, never a graphical guess.

@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "source": "Han Dian; preserved dictionary evidence, not an upstream English translation",
+  "sources": {
+    "侌": {
+      "path": "importer/data/character-meanings/sources/4f8c.html.gz",
+      "url": "https://www.zdic.net/hans/%E4%BE%8C",
+      "sha256": "a3fe228d9a43adeeba120992d3d762b877a093bcee6904ebae3a0707cb6e499d",
+      "sourceBytesSha256": "42c53504cda3e5967bf36a1099a0132b51cf69b6785235693acd704fdbea1ff0",
+      "sourceBytes": 52882,
+      "acquired": "2026-12-14"
+    },
+    "倠": {
+      "path": "importer/data/character-meanings/sources/5020.html.gz",
+      "url": "https://www.zdic.net/hans/%E5%80%A0",
+      "sha256": "00f5ed735afccbcf71ed6722a709830a1ddacffda7c50980980d28a36b03560c",
+      "sourceBytesSha256": "d57a823301cf9392d9426c17c39bfc8910e345dc1b7cc9bfc8829fe2311ddc9b",
+      "sourceBytes": 41225,
+      "acquired": "2026-12-14"
+    },
+    "兓": {
+      "path": "importer/data/character-meanings/sources/5153.html.gz",
+      "url": "https://www.zdic.net/hans/%E5%85%93",
+      "sha256": "f674f79d0d75c789122ffd909bfc50399f2bda2cbc5c689f88b68768b52cc545",
+      "sourceBytesSha256": "2657d6c2c41039f8f8020ac80d484b7988942a137d049548594291a0377d1978",
+      "sourceBytes": 34472,
+      "acquired": "2026-12-14"
+    },
+    "冡": {
+      "path": "importer/data/character-meanings/sources/51a1.html.gz",
+      "url": "https://www.zdic.net/hans/%E5%86%A1",
+      "sha256": "f44a68be56cdd4e6d095c06d5e48a2fdb38c656f9b11903747249181d98edbae",
+      "sourceBytesSha256": "729762cb1c720912490e7f1bce7331494e860a068403188ce06783bd5c37e267",
+      "sourceBytes": 42888,
+      "acquired": "2026-12-14"
+    },
+    "匛": {
+      "path": "importer/data/character-meanings/sources/531b.html.gz",
+      "url": "https://www.zdic.net/hans/%E5%8C%9B",
+      "sha256": "8749ff72540e8ca81451607ce8c5c82e2169623efbdd08a2b48abc7f44436dcf",
+      "sourceBytesSha256": "80029ae6288f1f0cd7c590945ab650f54ede2327eb2acb30b54eae0a56fce815",
+      "sourceBytes": 41020,
+      "acquired": "2026-12-14"
+    },
+    "厽": {
+      "path": "importer/data/character-meanings/sources/53bd.html.gz",
+      "url": "https://www.zdic.net/hans/%E5%8E%BD",
+      "sha256": "73cdf4c8a1ac22f4edd69c63283b97bc722efd1473824d0c0d2c101df54784f5",
+      "sourceBytesSha256": "0d3a7b1e3923936d62f4094170c2e401f55b395b52c4775980dd4f7ad034d133",
+      "sourceBytes": 46844,
+      "acquired": "2026-12-14"
+    },
+    "吂": {
+      "path": "importer/data/character-meanings/sources/5402.html.gz",
+      "url": "https://www.zdic.net/hans/%E5%90%82",
+      "sha256": "dec2fd944e8ee7aa4b92969825407bea7aa237311c62ae0787ab244e7579c375",
+      "sourceBytesSha256": "249a7fb381951f28a04d3590f7c2aeec2cc275019bfa11d7f31e10dffa98468d",
+      "sourceBytes": 31813,
+      "acquired": "2026-12-14"
+    },
+    "嘼": {
+      "path": "importer/data/character-meanings/sources/563c.html.gz",
+      "url": "https://www.zdic.net/hans/%E5%98%BC",
+      "sha256": "0791373fbb30ad97fa35f181a1609753daad4e182b3b0c14d413f6422f8db0c4",
+      "sourceBytesSha256": "9860db9caeaa2264bd1674fc3615a7bb0c0a557c111c3413d5836bebd97efc07",
+      "sourceBytes": 54334,
+      "acquired": "2026-12-14"
+    },
+    "圤": {
+      "path": "importer/data/character-meanings/sources/5724.html.gz",
+      "url": "https://www.zdic.net/hans/%E5%9C%A4",
+      "sha256": "1b48f81ec4d9c57ee8872a900eadeb5a80ad0f26a7e66bcda68cb20917ccb5ca",
+      "sourceBytesSha256": "e7330d199733e079a0a9a4b3af0034a4e22d862b77ada7cd9b63e2f86d34e407",
+      "sourceBytes": 36042,
+      "acquired": "2026-12-14"
+    },
+    "夃": {
+      "path": "importer/data/character-meanings/sources/5903.html.gz",
+      "url": "https://www.zdic.net/hans/%E5%A4%83",
+      "sha256": "4c98f70561818a5bfac145ce96295e652f3a4a9a0b2fe47f2aa758f6ed8d70a2",
+      "sourceBytesSha256": "d4fb4451e52c3542d2a16fd1fa172daeb77f086d885fa7db962db62eaa3f5483",
+      "sourceBytes": 45301,
+      "acquired": "2026-12-14"
+    },
+    "媷": {
+      "path": "importer/data/character-meanings/sources/5ab7.html.gz",
+      "url": "https://www.zdic.net/hans/%E5%AA%B7",
+      "sha256": "5768b93891edd9a5983820ac17f966a4e6143a6b98d34a65dda53374590011f0",
+      "sourceBytesSha256": "e11ab7a269a52ec148e46839c660d67be0429e93d3156fc0be2be2ed2017e02f",
+      "sourceBytes": 30520,
+      "acquired": "2026-12-14"
+    },
+    "屚": {
+      "path": "importer/data/character-meanings/sources/5c5a.html.gz",
+      "url": "https://www.zdic.net/hans/%E5%B1%9A",
+      "sha256": "81007a685c78f680e78a9171d335ea887af109c923228889b27ef1e294d1f84b",
+      "sourceBytesSha256": "e7fa04e70ee64c7e95800158ca8e6b8460290ccb62d2a86748751499fa020379",
+      "sourceBytes": 42030,
+      "acquired": "2026-12-14"
+    },
+    "巸": {
+      "path": "importer/data/character-meanings/sources/5df8.html.gz",
+      "url": "https://www.zdic.net/hans/%E5%B7%B8",
+      "sha256": "724735de67abaf9492c7c1d1cfbb1fa2e1c18ae51d77de95f9e112e392dd2c4b",
+      "sourceBytesSha256": "2b79d36982ba7d39db502efb083006f3e3343571bdb8988d2f20b673d447fa70",
+      "sourceBytes": 48080,
+      "acquired": "2026-12-14"
+    },
+    "惢": {
+      "path": "importer/data/character-meanings/sources/60e2.html.gz",
+      "url": "https://www.zdic.net/hans/%E6%83%A2",
+      "sha256": "20b65e2f0fc4f644f6a80a7919240c16b662c9d6df74a9222692151844713e80",
+      "sourceBytesSha256": "21e73ffc56e7c4d48cb632e53b02554a862b54fa42c2198c15cc5b1be9c93af0",
+      "sourceBytes": 44727,
+      "acquired": "2026-12-14"
+    },
+    "斦": {
+      "path": "importer/data/character-meanings/sources/65a6.html.gz",
+      "url": "https://www.zdic.net/hans/%E6%96%A6",
+      "sha256": "08ee533900a25c9127aef5c30ceda3064402447af4da1fecc1dd8dfa0a0519f8",
+      "sourceBytesSha256": "16d03995165b9f75c3f9a997203da525a9fc0c9db83aa3a4fdaf7947059ea2d2",
+      "sourceBytes": 34699,
+      "acquired": "2026-12-14"
+    },
+    "楱": {
+      "path": "importer/data/character-meanings/sources/6971.html.gz",
+      "url": "https://www.zdic.net/hans/%E6%A5%B1",
+      "sha256": "745996c968aab2f14dba7588773994a950361f50f36193e53bf0485399d8b0aa",
+      "sourceBytesSha256": "695ebc6698e4ad585e2ee9f1f433886c32da489c05a74cc442f2530963c0ded6",
+      "sourceBytes": 36739,
+      "acquired": "2026-12-14"
+    },
+    "榍": {
+      "path": "importer/data/character-meanings/sources/698d.html.gz",
+      "url": "https://www.zdic.net/hans/%E6%A6%8D",
+      "sha256": "82dc642c18948e7b7e5069f53cb2f7e651916507a81fe059c3668dc0ab3989d8",
+      "sourceBytesSha256": "95a62903726524820d40bc764de9f5c8a63cb34fc8c7136277b3dabba419fef8",
+      "sourceBytes": 40553,
+      "acquired": "2026-12-14"
+    },
+    "氺": {
+      "path": "importer/data/character-meanings/sources/6c3a.html.gz",
+      "url": "https://www.zdic.net/hans/%E6%B0%BA",
+      "sha256": "f6d6e9e8fd4b22f78b3caec0c138643256635d1fd1f6e55b7719acf14de67064",
+      "sourceBytesSha256": "0d512e1566cc81328802880f92f49b30e053a7bda8793b2927e306d38b7339ff",
+      "sourceBytes": 27770,
+      "acquired": "2026-12-14"
+    },
+    "汒": {
+      "path": "importer/data/character-meanings/sources/6c52.html.gz",
+      "url": "https://www.zdic.net/hans/%E6%B1%92",
+      "sha256": "3887a985abc5c1c9a1e6830cacfaadaa173eb983b61bc5ca8c8ca0e3f8fad34f",
+      "sourceBytesSha256": "e352bbe87b760c3f4ed8edf97f32b8098972a5e10852b13f57ed7f2ed05c2eb3",
+      "sourceBytes": 39104,
+      "acquired": "2026-12-14"
+    },
+    "泶": {
+      "path": "importer/data/character-meanings/sources/6cf6.html.gz",
+      "url": "https://www.zdic.net/hans/%E6%B3%B6",
+      "sha256": "84e1fbcda0023dd2ee64172c59535090b34f3fb8e4cb537f33b8b6a8308d6e87",
+      "sourceBytesSha256": "7baf72865aa346b8c4caad5508d41a727f3bb3732e5485079c03484d6e298752",
+      "sourceBytes": 40903,
+      "acquired": "2026-12-14"
+    },
+    "牚": {
+      "path": "importer/data/character-meanings/sources/725a.html.gz",
+      "url": "https://www.zdic.net/hans/%E7%89%9A",
+      "sha256": "a7bafb4090730431e3644d82b703a13affb61cbab04d5b8f2e26b5b83ba96755",
+      "sourceBytesSha256": "7ca2b0abfb7c94ab3485093148be17c3046867d9f2eb3bd2f538083f57c53712",
+      "sourceBytes": 45788,
+      "acquired": "2026-12-14"
+    },
+    "犾": {
+      "path": "importer/data/character-meanings/sources/72be.html.gz",
+      "url": "https://www.zdic.net/hans/%E7%8A%BE",
+      "sha256": "6a7a1324dc67aedd6a9604b315842e65aa9fea5a9952f60e716e7942a26ec6dd",
+      "sourceBytesSha256": "8bf7f1754db53e45be6c3267f4bd24e4bdd827624aea7626b70d01770a3fac9f",
+      "sourceBytes": 36791,
+      "acquired": "2026-12-14"
+    },
+    "狊": {
+      "path": "importer/data/character-meanings/sources/72ca.html.gz",
+      "url": "https://www.zdic.net/hans/%E7%8B%8A",
+      "sha256": "d206b004309ab26464e1bd1e9512c1cd567b0a099eed48ddab4423a7c60dedd6",
+      "sourceBytesSha256": "8844a5fa3450af808a61e7d47e6d7da1d13944321a3d227dd25fbef3ecdb67fe",
+      "sourceBytes": 34380,
+      "acquired": "2026-12-14"
+    },
+    "猒": {
+      "path": "importer/data/character-meanings/sources/7312.html.gz",
+      "url": "https://www.zdic.net/hans/%E7%8C%92",
+      "sha256": "7f0b8860baab2593e65b1a5e57ccd7e6923cb1836f50ef9cc7c1d1dec2081718",
+      "sourceBytesSha256": "dca596933de912d7d54bd7328289e2c657636e4f111b1edf52d39d7482028869",
+      "sourceBytes": 53808,
+      "acquired": "2026-12-14"
+    },
+    "碹": {
+      "path": "importer/data/character-meanings/sources/78b9.html.gz",
+      "url": "https://www.zdic.net/hans/%E7%A2%B9",
+      "sha256": "2211dc4fdcda9617c49b6b1adec61ed3512d2292f5c48a36d169b69d642caf39",
+      "sourceBytesSha256": "9bc2fae0cd8e7948cb1bd6b3543731a55e6606d4a85d200e023d145ef791c471",
+      "sourceBytes": 30723,
+      "acquired": "2026-12-14"
+    },
+    "竘": {
+      "path": "importer/data/character-meanings/sources/7ad8.html.gz",
+      "url": "https://www.zdic.net/hans/%E7%AB%98",
+      "sha256": "f1ff9af75e0441b063b964c4e7407a58e6071006d66811a3b8abe7aed10d624d",
+      "sourceBytesSha256": "646cf969b5e1f7473e2e7dfb47e9ee643df35d7c5d982a15f34b3256b3bc8c7a",
+      "sourceBytes": 41730,
+      "acquired": "2026-12-14"
+    },
+    "箢": {
+      "path": "importer/data/character-meanings/sources/7ba2.html.gz",
+      "url": "https://www.zdic.net/hans/%E7%AE%A2",
+      "sha256": "c4b381758a1db98abca528d67dbe28c69c23e59542025ab7644ae5d807acbdce",
+      "sourceBytesSha256": "45955a174cce509994b8e6225c1b86e4918f4ea9073be7526c98311de4325947",
+      "sourceBytes": 29387,
+      "acquired": "2026-12-14"
+    },
+    "羍": {
+      "path": "importer/data/character-meanings/sources/7f8d.html.gz",
+      "url": "https://www.zdic.net/hans/%E7%BE%8D",
+      "sha256": "cf9cc1d292d9aeb9f56a3d945349b45d0710844a7837789dbd1be1531e62dbec",
+      "sourceBytesSha256": "5b087cd559ce1388d2489c7047d8f76af42fdfb6b8de95300eb1e98bb372c495",
+      "sourceBytes": 46457,
+      "acquired": "2026-12-14"
+    },
+    "臱": {
+      "path": "importer/data/character-meanings/sources/81f1.html.gz",
+      "url": "https://www.zdic.net/hans/%E8%87%B1",
+      "sha256": "7389170f4bca0645ee079d99ea36efc828feb3f5d79c3c33eec0973af7dbcca7",
+      "sourceBytesSha256": "1be3597d8939ffce4a016cc6aaed69d5390becbcedaf13570748cc959a53de4b",
+      "sourceBytes": 36496,
+      "acquired": "2026-12-14"
+    },
+    "舯": {
+      "path": "importer/data/character-meanings/sources/822f.html.gz",
+      "url": "https://www.zdic.net/hans/%E8%88%AF",
+      "sha256": "ef960aa7830da86d817dfab90f350959bf3b070bf56036204b0d3c2778f8abb3",
+      "sourceBytesSha256": "80c61b19535de6aa30bee3b88e571f05f706d948b1e83025cfb645f10e89d7f3",
+      "sourceBytes": 32805,
+      "acquired": "2026-12-14"
+    },
+    "豙": {
+      "path": "importer/data/character-meanings/sources/8c59.html.gz",
+      "url": "https://www.zdic.net/hans/%E8%B1%99",
+      "sha256": "716748fc8ce7830381a675ab8423cb07054936f439d8e5918333bfd86026bc18",
+      "sourceBytesSha256": "fbf5165d0c5ca88e4d007a680868fe0426b50607330a4b3594fbfc15ecd390a8",
+      "sourceBytes": 36438,
+      "acquired": "2026-12-14"
+    },
+    "镙": {
+      "path": "importer/data/character-meanings/sources/9559.html.gz",
+      "url": "https://www.zdic.net/hans/%E9%95%99",
+      "sha256": "c563b8b3ff73d3e11db9a0b7f34c707c8988b5e36832da2a2fdb1b5f824d13f2",
+      "sourceBytesSha256": "8346043d41c79e87f6dcf6d5f9146b85be099585933ba0fffe5f41d3a535bbf5",
+      "sourceBytes": 30127,
+      "acquired": "2026-12-14"
+    },
+    "閵": {
+      "path": "importer/data/character-meanings/sources/95b5.html.gz",
+      "url": "https://www.zdic.net/hans/%E9%96%B5",
+      "sha256": "3ebc41e507d208a187833324b55888330773acd79e1a25698e9ad7e06ff172f4",
+      "sourceBytesSha256": "545f5383e3057e3bd079c0168472dcaa792a6680f21fab4338fb321635ad2ca4",
+      "sourceBytes": 43378,
+      "acquired": "2026-12-14"
+    },
+    "隡": {
+      "path": "importer/data/character-meanings/sources/96a1.html.gz",
+      "url": "https://www.zdic.net/hans/%E9%9A%A1",
+      "sha256": "89338863d30f6e292f78f993dea49faff35c94436eea44051f6be6f22e2c3d98",
+      "sourceBytesSha256": "795284c1d79fc024b4380d4bb95187eeb3d24e2f34307139da3d04f200ac2c8c",
+      "sourceBytes": 24851,
+      "acquired": "2026-12-14"
+    },
+    "韰": {
+      "path": "importer/data/character-meanings/sources/97f0.html.gz",
+      "url": "https://www.zdic.net/hans/%E9%9F%B0",
+      "sha256": "f69de492f01b98e3a7b129ecd15ed79cc748d221b01da6e8ede1e237a099c8ae",
+      "sourceBytesSha256": "2f319014c56bdb6f7b69edd51b33854fcbc5239b3106d4cf906d18c75b2fc576",
+      "sourceBytes": 37760,
+      "acquired": "2026-12-14"
+    },
+    "鬳": {
+      "path": "importer/data/character-meanings/sources/9b33.html.gz",
+      "url": "https://www.zdic.net/hans/%E9%AC%B3",
+      "sha256": "71d9f24bf03ebdb15a47e2fe22d939e6fad40839c0c61cfcaa6e425c1d6d4719",
+      "sourceBytesSha256": "1df0446168f7c4864f8b53410a5858fd32ce1de62e852592a3d3843c0896bfd2",
+      "sourceBytes": 43574,
+      "acquired": "2026-12-14"
+    },
+    "魝": {
+      "path": "importer/data/character-meanings/sources/9b5d.html.gz",
+      "url": "https://www.zdic.net/hans/%E9%AD%9D",
+      "sha256": "22adbd176de05d69f139bb2e0ccedbd2594e809a652bec6188770011cd8b46f3",
+      "sourceBytesSha256": "af1264f1cfe95cdba201f69e296f2c30b798658450104b098d82bd0d32202f3d",
+      "sourceBytes": 34109,
+      "acquired": "2026-12-14"
+    },
+    "3e5c-zdic": {
+      "path": "importer/data/character-meanings/sources/3e5c-zdic.html.gz",
+      "url": "https://www.zdic.net/hant/%E3%B9%9C",
+      "sha256": "ac192a567e8dae88175490158bd7650761f6268cc2f606e4b0c5fa047fc52662",
+      "sourceBytesSha256": "02aaee90b2fc407450469b62dd8a0c2050fdfdb27a2d2d49455af07eb161d7f3",
+      "sourceBytes": 35498,
+      "acquired": "2026-12-14"
+    },
+    "5153-moe": {
+      "path": "importer/data/character-meanings/sources/5153-moe.json",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=79122&powerMode=2",
+      "sha256": "f2cc7ca6ff1c9ecb4c8e196158133dd5bf2812647a61746ad532627e7a00717b",
+      "sourceBytes": 407,
+      "acquired": "2026-12-14",
+      "captureMethod": "Short exact excerpt from the browser-readable MOE C00380 entry; not original HTML. Direct HTML acquisition failed certificate validation."
+    },
+    "96a1-dong": {
+      "path": "importer/data/character-meanings/sources/96a1-dong.json",
+      "url": "https://www.dong-chinese.com/wiki/%E9%9A%A1",
+      "sha256": "bfab8ba393a685bdc14447d858940e77b62828ed56fcb7ea734e55a0f582acdc",
+      "sourceBytes": 466,
+      "acquired": "2026-12-14",
+      "captureMethod": "Short exact definition excerpt from the browser-readable Dong Chinese dictionary; not original HTML. Structural commentary is excluded."
+    }
+  }
+}

@@ -29,7 +29,14 @@ export type CatalogFile = {
   readingRevisions?: ReadingRevisionRecord[];
   /** Reviewed links from one meaning sense to the related character that owns it (meaning-pointers.ts). */
   meaningPointers?: Record<string, import('./meaning-pointers').MeaningPointerRecord>;
+  /** Source-bound definitions for otherwise empty Characters meanings; original rows stay intact. */
+  definitionSupplements?: DefinitionSupplementFile;
 };
+
+export type DefinitionSupplementRecord = {
+  recordedRow: CatalogRow; meaning: string; source: string; sourceUrl: string; note: string; date: string;
+};
+export type DefinitionSupplementFile = { schemaVersion: number; reviewSha256: string; records: Record<string, DefinitionSupplementRecord> };
 /** Logical catalogue passed to hydration after joining metadata with the three row files. */
 export type CatalogData = CatalogFile & CharacterFile & RadicalFile & ComponentFile & {
   /** Independent editorial sidecar, preserved when a base catalogue is reimported. */
@@ -72,6 +79,7 @@ export const catalog = {
   trees: {} as Record<string, DecompositionNode>, readingAudio: {} as CatalogFile['readingAudio'], audio: {} as CatalogFile['audio'], componentRadicals: {} as Record<string, string>,
   readingMeanings: {} as Record<string, ReadingMeaningRecord>,
   meaningPointers: {} as NonNullable<CatalogFile['meaningPointers']>,
+  definitionSupplements: { schemaVersion: 1, reviewSha256: '', records: {} } as DefinitionSupplementFile,
   meaningNormalizations: [] as NonNullable<CatalogData['meaningNormalizations']>,
   radicalIdentities: { schemaVersion: 1, sources: {}, identities: {} } as RadicalIdentityFile,
   radicalStrokes: { schemaVersion: 1, source: '', records: {} } as RadicalStrokeFile,
@@ -104,6 +112,17 @@ function catalogRowIndex() {
     primaryIndex = { version: catalog.version, rows, characters: new Map(catalog.characters.map(row => [row[0], row])) };
   }
   return primaryIndex;
+}
+
+/** Fill only an exact source-bound empty definition. A different reading or edited
+ * tuple never borrows it. Accept the applied gloss too for idempotent presentation. */
+export function definitionSupplement(glyph: string, pinyin: string, meaning: string): DefinitionSupplementRecord | undefined {
+  const record = catalog.definitionSupplements.records[glyph];
+  const row = record ? catalogRowIndex().characters.get(glyph) : undefined;
+  if (!record || !row || !record.meaning.trim() || record.recordedRow[2] !== '' ||
+      JSON.stringify(row) !== JSON.stringify(record.recordedRow) || pinyin !== row[1] ||
+      (meaning !== '' && meaning !== record.meaning)) return undefined;
+  return record;
 }
 
 /** First listed reviewed reading, independent of card presentation exceptions.
@@ -212,6 +231,7 @@ export function hydrateCatalog(data: CatalogData, identities?: RadicalIdentityFi
   catalog.readingAudio = readingAudio;
   catalog.readingMeanings = data.readingMeanings ?? {};
   catalog.meaningPointers = data.meaningPointers ?? {};
+  catalog.definitionSupplements = data.definitionSupplements ?? { schemaVersion: 1, reviewSha256: '', records: {} };
   catalog.meaningNormalizations = data.meaningNormalizations ?? [];
   readingUsageGlyphs = new Set();
   for (const row of [...catalog.characters, ...catalog.radicals, ...catalog.components]) if (containsReadingUsage(row[2])) readingUsageGlyphs.add(row[0]);

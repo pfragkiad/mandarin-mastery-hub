@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "scope": "Read-only tracking of component English and pinyin completeness. These findings do not approve runtime changes, lexical inheritance, contextual conversions or geometry.",
+  "proposalSha256": "7d8e5e353cf712367aa3761586dcf4787712261907858b7ca8978be3ebd27d3b",
+  "followups": {
+    "龶": {
+      "status": "component-name-candidate",
+      "finding": "The shared description already says top component of 青 (青字头), but neither an own component-name pronunciation nor a family fallback is currently exposed.",
+      "candidate": {
+        "text": "青字头",
+        "pinyin": "qīngzìtóu",
+        "kind": "component-name-only"
+      },
+      "dictionaryEntry": "青字頭 青字头 [qing1 zi4 tou2] /Chinese character component 龶, used in 青, 毒, 素 etc/",
+      "nextAction": "If filling this gap, attach the attested component name and its multi-syllable pronunciation to the name field; keep standalone lexical pinyin empty. Do not assign 青 identity, qīng lexical pronunciation or borrowed audio/strokes.",
+      "recordedRow": [
+        "龶",
+        "",
+        "",
+        "4 strokes · Component",
+        "Common"
+      ]
+    },
+    "⺊": {
+      "status": "family-reading-meaning-review",
+      "finding": "The own description is divination-related, but the unqualified family fallback currently returns bo / bǔ and the card's lead meaning about radish. Source availability is not the problem; the family sense is.",
+      "dictionaryEntries": [
+        "卜 卜 [bu3] /(bound form) to divine/",
+        "蔔 卜 [bo2] /used in 蘿蔔|萝卜[luo2 bo5]/"
+      ],
+      "browserEvidence": {
+        "url": "https://stroke-order.learningweb.moe.edu.tw/dictMean.jsp?ID=21344&la=0",
+        "captureMethod": "Short browser-reviewed MOE radical-handbook excerpt, not original HTML.",
+        "text": "部首 卜；音讀 ㄅㄨˇ (bǔ)；「卜」是占卜的意思。"
+      },
+      "nextAction": "Review the exact family-25 divination form's reading and meaning together. Keep the standalone character's other readings and original tuples intact; no generic first-reading override.",
+      "recordedRow": [
+        "⺊",
+        "",
+        "",
+        "Component",
+        "Common"
+      ]
+    },
+    "𠘨": {
+      "status": "family-reading-meaning-review",
+      "finding": "The exact identity gives the 几 family and the meaning small table, while the current family fallback says jǐ. CC-CEDICT and MOE's concise dictionary explicitly give jī for small table; preserve other sources' historical variation rather than declaring every jǐ entry an error.",
+      "dictionaryEntry": "几 几 [ji1] /small table/",
+      "browserEvidence": {
+        "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=21156&la=0&powerMode=0",
+        "captureMethod": "Short browser-reviewed MOE concise-dictionary excerpt, not original HTML.",
+        "text": "几；漢語拼音 jī；小桌子。"
+      },
+      "nextAction": "Review the exact family-16 table reading/sense separately from 几's jǐ how-many use. Retain the component's own blank lexical reading and source disagreement notes.",
+      "recordedRow": [
+        "𠘨",
+        "",
+        "",
+        "2 strokes · Component",
+        "Common"
+      ]
+    },
+    "⺀": {
+      "status": "identity-versus-family-context-review",
+      "finding": "The shared adapter correctly describes a Unicode repeat/two-dot component. Its exact Unicode identity is radical 3 丶, but the family file records the same code point under family 15 冫, whose unqualified fallback says bīng / ice. These are separate sourced contexts, not one unconditional lexical identity.",
+      "nextAction": "Keep the two-dot description; review family-qualified usage and the owning context before choosing family audio or ice meanings. Never change it to standalone bīng merely because the raw English says ice.",
+      "recordedRow": [
+        "⺀",
+        "",
+        "ice",
+        "Component",
+        "Common"
+      ]
+    }
+  },
+  "proposalChecks": {
+    "媷": "The supplied graceful/delicate proposal conflicts with the checked 懈惰 (lazy/indolent) definition.",
+    "惢": "The supplied pistil/stamen sense belongs to ruǐ, not the recorded suǒ reading.",
+    "斦": "The supplied anvil/chopping-block sense belongs to the source's separate zhì entry; do not attach it to yín.",
+    "牚": "The existing review distinguishes chèng slanting pillar/crossbar from chēng support/prop; a single support gloss loses the first reading's sense.",
+    "竘": "The checked qǔ entry gives imposing/grand and craftsman, not the proposed stand upright gloss.",
+    "閵": "The checked source gives a bird and trample, not the supplied threshold/door-sill gloss.",
+    "隡": "The checked sources retain uncertainty and place-name use. Do not inherit Bodhisattva from 薩/萨 or a tree relationship.",
+    "韰": "The checked standalone headword gives narrow-minded/swift/surname senses, not a shallot gloss inherited from 薤.",
+    "𱷥": "The current exact Unicode radical identity is family 212 龍, already described through the shared adapter; the supplied bamboo guess is not used.",
+    "𲋄": "The current exact Unicode radical identity is family 182 風, already described through the shared adapter; no unknown-meaning placeholder is necessary."
+  },
+  "cedict": {
+    "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+    "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8"
+  }
+}

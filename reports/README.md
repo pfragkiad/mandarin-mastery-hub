@@ -1,5 +1,11 @@
 # Audit and review reports
 
+- [Complete Characters/Components frontend handoff](glyph-completeness-frontend-handoff.md), [combined JSON](glyph-completeness-frontend-handoff.json), [combined spreadsheet](glyph-completeness-frontend-handoff.csv): raw and browsable counts, all 106 affected exact records across 67 glyphs, completed definition fixes, intentional component-only gaps, four scoped follow-ups and frontend acceptance checks. Generated/checked by `scripts/audit-glyph-completeness.mjs`; publication status is explicit.
+
+- [Component translation/pinyin completeness](component-completeness.md), [complete JSON](component-completeness.json), [spreadsheet CSV](component-completeness.csv): all 1,843 exact Components records, raw versus rendered gaps and source-checked follow-ups. Generated/checked by `scripts/audit-component-completeness.mjs`; includes the bundled Character definition supplements without modifying app data.
+
+- [Missing Character English definitions](missing-character-definitions.md): all 37 empty-English imported Characters tuples; 35 source-bound supplements and two reused per-reading reviews. Generated/checked by `scripts/import-missing-character-definitions.py`; original rows/readings/audio stay intact.
+
 [Frontend verification after 3ab2deb4](translation-sense-frontend-verification.md)
 records desktop/small-screen sense checks, compatibility with primary Unihan and
 related-character cards, the matching hint-reading cleanup, tests and audit caveats.

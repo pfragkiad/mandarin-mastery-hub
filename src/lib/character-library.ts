@@ -1,4 +1,4 @@
-import { catalog, recordedCatalogRow, type CatalogRow } from './catalog-store';
+import { catalog, definitionSupplement, recordedCatalogRow, type CatalogRow } from './catalog-store';
 import { includeScript, type CharacterScript } from './learning-preferences';
 import { kindFromId, sortByUsage, usageOrder, usageRank, usageRankMatches, type RankSource } from './usage-frequency';
 import { radicalIdentity, radicalSearchGlyphs } from './radical-identities';
@@ -81,7 +81,7 @@ export function rowSearchText(row: object, hanzi: string, pinyin: string, meanin
   const originalMeaning = reviewed.length && original ? displayMeaning(original[2]) : '';
   const reviewedMeanings = reviewed.map(item => item.meaning).join(' ');
   const readings = [...new Set([...pinyin.split(/[,/;]/), ...reviewed.map(item => item.reading)].map(value => value.trim()).filter(Boolean))];
-  meaning = displayMeaning(componentFormMeaning(hanzi, pinyin, meaning) ?? meaning);
+  meaning = displayMeaning(definitionSupplement(hanzi, pinyin, meaning)?.meaning ?? componentFormMeaning(hanzi, pinyin, meaning) ?? meaning);
   const glyphs = radicalSearchGlyphs(hanzi).join(' ');
   const related = relatedGroup(hanzi).join(' ');
   const source = [hanzi, pinyin, meaning, note, glyphs, related, readings.join(' / '), reviewedMeanings, originalMeaning];

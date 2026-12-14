@@ -1,0 +1,546 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "scope": "All 37 imported Characters rows with a recorded reading and empty English. No additional pronunciations, identities, etymology or geometry are assigned.",
+  "verification": "AI-assisted dictionary source review and English adaptation, not independent linguistic certification. Exact source excerpts and original tuples are retained. Historical and compound restrictions remain explicit.",
+  "entries": {
+    "侌": {
+      "meaning": "shade; the sun obscured by clouds (old variant of 陰)",
+      "evidence": [
+        "同“陰”",
+        "雲覆日也"
+      ],
+      "recordedRow": [
+        "侌",
+        "yīn",
+        "",
+        "8 strokes · 人 radical",
+        "Common"
+      ]
+    },
+    "倠": {
+      "meaning": "ugly in appearance (in 仳倠 and 倠丑)",
+      "evidence": [
+        "形象丑恶",
+        "仳倠，醜也"
+      ],
+      "recordedRow": [
+        "倠",
+        "suī",
+        "",
+        "10 strokes · 人 radical",
+        "Common"
+      ]
+    },
+    "兓": {
+      "meaning": "sharp; pointed (in 兓兓)",
+      "sourceIds": [
+        "兓",
+        "5153-moe"
+      ],
+      "evidence": [
+        "㈠jīn",
+        "「兓兓」：尖銳"
+      ],
+      "note": "MOE explicitly binds the sharp/pointed sense to jīn; Han Dian's page heading instead shows qīn. The imported jīn reading and recording remain unchanged; no qīn or zàn reading is added.",
+      "recordedRow": [
+        "兓",
+        "jīn",
+        "",
+        "8 strokes · 儿 radical",
+        "Common"
+      ]
+    },
+    "冡": {
+      "meaning": "to cover (old variant of 蒙)",
+      "evidence": [
+        "覆也",
+        "通作蒙"
+      ],
+      "note": "The classical entry supplies the covering sense. The imported méng agrees with the preserved exact CC-CEDICT headword, while Han Dian's modern heading shows měng. No pronunciation correction is made.",
+      "recordedRow": [
+        "冡",
+        "méng",
+        "",
+        "10 strokes · 冖 radical",
+        "Common"
+      ]
+    },
+    "匛": {
+      "meaning": "coffin (old variant of 柩)",
+      "evidence": [
+        "與柩同。棺也"
+      ],
+      "recordedRow": [
+        "匛",
+        "jiù",
+        "",
+        "5 strokes · 匚 radical",
+        "Common"
+      ]
+    },
+    "厽": {
+      "meaning": "to pile up lumps of earth to build a wall",
+      "evidence": [
+        "垒土块为墙"
+      ],
+      "recordedRow": [
+        "厽",
+        "lěi",
+        "",
+        "6 strokes · 厶 radical",
+        "Common"
+      ]
+    },
+    "吂": {
+      "meaning": "a sound of refusal; unwilling to answer (archaic)",
+      "evidence": [
+        "表示不肯之声",
+        "使人問，而不肯答曰吂"
+      ],
+      "note": "Only the recorded máng sense is included. The separate historical departing-tone sense concerning old age is not assigned to it.",
+      "recordedRow": [
+        "吂",
+        "máng",
+        "",
+        "6 strokes · 口 radical",
+        "Common"
+      ]
+    },
+    "嘼": {
+      "meaning": "livestock; domestic animals (ancient form of 畜)",
+      "evidence": [
+        "嘼chù",
+        "牲畜"
+      ],
+      "note": "Only the imported chù reading is covered; the source's xù, shòu and dān entries are not imported.",
+      "recordedRow": [
+        "嘼",
+        "chù",
+        "",
+        "15 strokes · 口 radical",
+        "Common"
+      ]
+    },
+    "圤": {
+      "meaning": "clod of earth (variant of 墣)",
+      "evidence": [
+        "塊也",
+        "一作墣"
+      ],
+      "note": "The source's separate Old Zhuang entry is excluded from this Mandarin reading.",
+      "recordedRow": [
+        "圤",
+        "pú",
+        "",
+        "5 strokes · 土 radical",
+        "Common"
+      ]
+    },
+    "夃": {
+      "meaning": "to sell (archaic)",
+      "evidence": [
+        "夃gǔ",
+        "卖"
+      ],
+      "note": "The source's yíng entry is not assigned to the recorded gǔ reading.",
+      "recordedRow": [
+        "夃",
+        "gǔ",
+        "",
+        "4 strokes · 夂 radical",
+        "Common"
+      ]
+    },
+    "媷": {
+      "meaning": "lazy; indolent",
+      "evidence": [
+        "懈惰"
+      ],
+      "recordedRow": [
+        "媷",
+        "rù",
+        "",
+        "13 strokes · 女 radical",
+        "Common"
+      ]
+    },
+    "屚": {
+      "meaning": "to leak; a hole in a roof admitting water (old variant of 漏)",
+      "evidence": [
+        "屋穿水入也。與漏同"
+      ],
+      "recordedRow": [
+        "屚",
+        "lòu",
+        "",
+        "11 strokes · 尸 radical",
+        "Common"
+      ]
+    },
+    "巸": {
+      "meaning": "broad-chinned; to grow; to become strong; fine; beautiful",
+      "evidence": [
+        "宽下巴",
+        "成长；壮大",
+        "美好"
+      ],
+      "recordedRow": [
+        "巸",
+        "yí",
+        "",
+        "10 strokes · 己 radical",
+        "Common"
+      ]
+    },
+    "惢": {
+      "meaning": "doubts; misgivings; good (archaic)",
+      "evidence": [
+        "惢suǒ",
+        "疑虑",
+        "善"
+      ],
+      "note": "The ruǐ ritual, dejection and flower senses and the separate Old Zhuang entry are excluded.",
+      "recordedRow": [
+        "惢",
+        "suǒ",
+        "",
+        "12 strokes · 心 radical",
+        "Common"
+      ]
+    },
+    "斦": {
+      "meaning": "two axes (archaic)",
+      "evidence": [
+        "二斤"
+      ],
+      "note": "斤 is translated here in its axe sense. The source's separate zhì entry for a cutting support is not assigned to yín.",
+      "recordedRow": [
+        "斦",
+        "yín",
+        "",
+        "8 strokes · 斤 radical",
+        "Common"
+      ]
+    },
+    "楱": {
+      "meaning": "to insert; to thrust in (archaic)",
+      "evidence": [
+        "楱zòu",
+        "插"
+      ],
+      "note": "The fruit sense belongs to còu and is excluded from the recorded zòu reading.",
+      "recordedRow": [
+        "楱",
+        "zòu",
+        "",
+        "13 strokes · 木 radical",
+        "Common"
+      ]
+    },
+    "榍": {
+      "meaning": "titanite; sphene (in 榍石, a mineral)",
+      "evidence": [
+        "〔～石〕",
+        "副矿物"
+      ],
+      "note": "The mineral is identified through the compound 榍石; no chemical or historical meaning is inferred from the glyph's components.",
+      "recordedRow": [
+        "榍",
+        "xiè",
+        "",
+        "14 strokes · 木 radical",
+        "Common"
+      ]
+    },
+    "氺": {
+      "meaning": "water (old variant of 水)",
+      "evidence": [
+        "同“水”"
+      ],
+      "note": "A raw Characters tuple exists, but the normal Characters library excludes pure component forms. This definition never changes that classification or supplies a contextual family reading.",
+      "recordedRow": [
+        "氺",
+        "shuǐ",
+        "",
+        "5 strokes · 水 radical",
+        "Common"
+      ]
+    },
+    "汒": {
+      "meaning": "vague; indistinct; unclear (same as 茫)",
+      "evidence": [
+        "模糊，不清楚"
+      ],
+      "note": "The separate Old Zhuang canal sense is excluded.",
+      "recordedRow": [
+        "汒",
+        "máng",
+        "",
+        "6 strokes · 水 radical",
+        "Common"
+      ]
+    },
+    "泶": {
+      "meaning": "a spring that has water in summer and dries up in winter",
+      "evidence": [
+        "夏天有水，冬天干涸的泉"
+      ],
+      "recordedRow": [
+        "泶",
+        "xué",
+        "",
+        "9 strokes · 水 radical",
+        "Simplified"
+      ]
+    },
+    "牚": {
+      "status": "existing-reviewed",
+      "note": "Keep the existing individually reviewed chèng/chēng senses; expose their primary definition when the imported combined English is empty.",
+      "recordedRow": [
+        "牚",
+        "chèng / chēng",
+        "",
+        "12 strokes · 牙 radical",
+        "Common"
+      ]
+    },
+    "犾": {
+      "meaning": "dogs biting or barking at each other (variant of 㹜)",
+      "sourceIds": [
+        "犾",
+        "3e5c-zdic"
+      ],
+      "evidence": [
+        "同㹜",
+        "兩犬相咬",
+        "犬相吠"
+      ],
+      "recordedRow": [
+        "犾",
+        "yín",
+        "",
+        "7 strokes · 犬 radical",
+        "Common"
+      ]
+    },
+    "狊": {
+      "meaning": "the look of a watching dog; a bird spreading its wings; an ape-like animal in ancient texts",
+      "evidence": [
+        "犬视的样子",
+        "鸟展双翅",
+        "一种像猿的动物"
+      ],
+      "recordedRow": [
+        "狊",
+        "jú",
+        "",
+        "9 strokes · 犬 radical",
+        "Common"
+      ]
+    },
+    "猒": {
+      "meaning": "satiated; satisfied (old variant of 厭)",
+      "evidence": [
+        "同“厭”",
+        "猒，飽也"
+      ],
+      "recordedRow": [
+        "猒",
+        "yàn",
+        "",
+        "12 strokes · 犬 radical",
+        "Common"
+      ]
+    },
+    "碹": {
+      "meaning": "an arch or vault in a bridge or culvert; to build an arch with brick or stone",
+      "evidence": [
+        "弧形部分",
+        "用砖、石等筑成弧形"
+      ],
+      "recordedRow": [
+        "碹",
+        "xuàn",
+        "",
+        "14 strokes · 石 radical",
+        "Common"
+      ]
+    },
+    "竘": {
+      "meaning": "imposing; grand; a craftsman (archaic)",
+      "evidence": [
+        "竘qǔ",
+        "雄伟",
+        "匠人"
+      ],
+      "note": "The separate kǒu senses are excluded from the imported qǔ reading.",
+      "recordedRow": [
+        "竘",
+        "qǔ",
+        "",
+        "10 strokes · 立 radical",
+        "Common"
+      ]
+    },
+    "箢": {
+      "status": "existing-reviewed",
+      "note": "Keep the existing compound-qualified yuān/wǎn review; expose the primary definition when the imported combined English is empty.",
+      "recordedRow": [
+        "箢",
+        "yuān",
+        "",
+        "14 strokes · 竹 radical",
+        "Common"
+      ]
+    },
+    "羍": {
+      "meaning": "a little lamb",
+      "evidence": [
+        "小羊羔"
+      ],
+      "recordedRow": [
+        "羍",
+        "dá",
+        "",
+        "9 strokes · 羊 radical",
+        "Common"
+      ]
+    },
+    "臱": {
+      "meaning": "not visible; to gaze into the distance (archaic)",
+      "evidence": [
+        "臱mián",
+        "不见",
+        "远望"
+      ],
+      "note": "The biān basket sense is excluded from the imported mián reading.",
+      "recordedRow": [
+        "臱",
+        "mián",
+        "",
+        "15 strokes · 自 radical",
+        "Common"
+      ]
+    },
+    "舯": {
+      "meaning": "midships; the middle part of a ship",
+      "evidence": [
+        "船体长度的中点",
+        "midships"
+      ],
+      "recordedRow": [
+        "舯",
+        "zhōng",
+        "",
+        "10 strokes · 舟 radical",
+        "Common"
+      ]
+    },
+    "豙": {
+      "meaning": "a pig bristling in anger; to cut away; to remove (archaic)",
+      "evidence": [
+        "猪发怒，毛竖起",
+        "删夷，剔除"
+      ],
+      "recordedRow": [
+        "豙",
+        "yì",
+        "",
+        "11 strokes · 豕 radical",
+        "Common"
+      ]
+    },
+    "镙": {
+      "meaning": "a small ancient warming vessel (in 锉镙)",
+      "evidence": [
+        "古代小釜一类的温器"
+      ],
+      "note": "The recorded compound is retained; no modern screw or bolt sense is inferred from a similar character.",
+      "recordedRow": [
+        "镙",
+        "luó",
+        "",
+        "16 strokes · 金 radical",
+        "Simplified"
+      ]
+    },
+    "閵": {
+      "meaning": "a kind of yellow bird (in 今閵); to trample (archaic)",
+      "evidence": [
+        "似雊鵒而黃",
+        "践踏"
+      ],
+      "recordedRow": [
+        "閵",
+        "lìn",
+        "",
+        "16 strokes · 門 radical",
+        "Traditional"
+      ]
+    },
+    "隡": {
+      "meaning": "used in place names (lexical meaning uncertain)",
+      "sourceIds": [
+        "隡",
+        "96a1-dong"
+      ],
+      "evidence": [
+        "geographical place name"
+      ],
+      "note": "Dong Chinese lists a geographical-place-name use. Han Dian provides a reading but no definition; another checked dictionary says the meaning is unknown. The uncertainty remains visible; meanings of 薩 are not inherited.",
+      "recordedRow": [
+        "隡",
+        "sà",
+        "",
+        "13 strokes · 阜 radical",
+        "Common"
+      ]
+    },
+    "韰": {
+      "meaning": "narrow-minded; swift; surname Xie",
+      "evidence": [
+        "褊狭",
+        "迅速",
+        "姓"
+      ],
+      "note": "The narrow-minded sense is independently supported by MOE B05661. The compound 韰果 describes narrow-minded but daring conduct. The component proposal's shallot gloss is not used as this standalone headword's definition.",
+      "recordedRow": [
+        "韰",
+        "xiè",
+        "",
+        "16 strokes · 韭 radical",
+        "Common"
+      ]
+    },
+    "鬳": {
+      "meaning": "an ancient cooking vessel similar to 鬲",
+      "evidence": [
+        "鬲类器物"
+      ],
+      "recordedRow": [
+        "鬳",
+        "yàn",
+        "",
+        "16 strokes · 鬲 radical",
+        "Common"
+      ]
+    },
+    "魝": {
+      "meaning": "to cut open and dress fish (ancient Chu usage)",
+      "evidence": [
+        "音結",
+        "楚人謂治魚也",
+        "割也"
+      ],
+      "note": "The classical jié entry supplies the fish-preparation sense. Han Dian's modern heading instead shows jì with dissection; the imported jié reading and recording remain unchanged.",
+      "recordedRow": [
+        "魝",
+        "jié",
+        "",
+        "13 strokes · 魚 radical",
+        "Traditional"
+      ]
+    }
+  }
+}

@@ -1,5 +1,40 @@
 # Component metadata patch guide
 
+## Translation and pinyin completeness tracker
+
+The [complete frontend handoff](../../../reports/glyph-completeness-frontend-handoff.md)
+combines this tracker with all Character English and pinyin gaps, retaining distinct
+section IDs and intentional component-only exclusions. JSON and CSV companions
+carry all affected exact records. Generate/check with
+`node scripts/audit-glyph-completeness.mjs --write` / `--check`; it owns reports only.
+
+`component-completeness-review.json` records source-checked follow-ups for the
+exact current component tuples. It retains the attested 青字头 component-name
+candidate, separate family reading/sense issues for ⺊ and 𠘨, and the distinct
+Unicode versus family-file contexts for ⺀. The CC-CEDICT archive is checksum-bound;
+short MOE browser excerpts identify their capture method. These are tracking
+findings, not runtime approvals or standalone lexical reading assignments.
+
+Run `node scripts/audit-component-completeness.mjs --write` or `--check` from the
+repository root. The read-only audit hydrates the actual shared adapters, scans
+all 1,843 Components records and writes the standalone
+[tracker](../../../reports/component-completeness.md), complete
+[JSON inventory](../../../reports/component-completeness.json) and
+[spreadsheet CSV](../../../reports/component-completeness.csv). Test with
+`node --test scripts/audit-component-completeness.test.mjs`.
+
+Raw blanks remain distinct from displayed descriptions, component names and
+family-context readings: a component does not acquire lexical pinyin just because
+a family can be spoken. The audited release includes the bundled Character
+definition supplements, which also supply exact lexical Components records;
+it is not a claim about a deployed build. Existing component-only descriptions,
+record identities, family keys, source trees, audio and geometry remain unchanged.
+The original proposal's incorrect or reading-mismatched glosses are tracked
+separately instead of being applied, including its rare-glyph guesses for
+𱷥 (the current exact 龍 identity) and 𲋄 (the current exact 風 identity).
+
+## Preserved proposal and applied reviews
+
 This directory holds importer-only component metadata proposals. Read this guide
 before applying the supplied [CJK Component Metadata Patch](cjk_component_metadata_patch.md).
 The handoff is a review queue, not an executable patch or verified dictionary.

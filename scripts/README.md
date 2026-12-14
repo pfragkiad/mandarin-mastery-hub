@@ -1,5 +1,28 @@
 # Importers and font builders
 
+Full frontend completeness handoff: `node scripts/audit-glyph-completeness.mjs --write`
+or `--check` combines the full Character and Component scans into
+`reports/glyph-completeness-frontend-handoff.md/json/csv`. Tracks all affected
+exact IDs, distinguishes stored component-only rows from browsable Characters,
+and records release status, implementation contracts, source cautions
+and frontend acceptance checks. Owns report files only. Tests:
+`node --test scripts/audit-glyph-completeness.test.mjs`.
+
+Component completeness: `node scripts/audit-component-completeness.mjs --write`
+or `--check` scans the full Components library through the real adapters and
+tracks raw/presented English, lexical pinyin, component names and family readings
+separately. Writes only `reports/component-completeness.md/json/csv`; checks
+source-bound follow-ups under `importer/data/components`. Tests:
+`node --test scripts/audit-component-completeness.test.mjs`.
+
+Missing Character English: `acquire-missing-character-definitions.py --write`
+preserves dictionary evidence for the 37 empty-English imported tuples;
+`import-missing-character-definitions.py --write` / `--check` validates the
+review and compiles only catalogue `definitionSupplements` plus
+`reports/missing-character-definitions.md`. Original rows, readings, audio and
+polyphone reviews stay intact. Tests: `python scripts/import-missing-character-definitions.test.py`.
+See [the review guide](../importer/data/character-meanings/README.md).
+
 Run scripts from the repository root. Importer-only pinned inputs belong in [importer/data/](../importer/data/README.md); runtime outputs belong in [public/data/](../public/data/README.md) or [src/data/](../src/data/README.md). Standalone analysis outputs belong in [reports/](../reports/README.md). Read [catalog.md](../public/data/catalog.md) before changing catalogue inputs or output schemas.
 
 | Script | Usage and output |
