@@ -17,7 +17,7 @@ type DisplayReadingRow = {
   exact: ReviewedTranslationReading | null;
   senses: TranslationSense[];
   metadata: ReadingMetadata[];
-  usage?: 'cantonese' | 'classifier';
+  usage?: 'cantonese';
 };
 
 // Rows of the shared All readings popup for a character whose dictionary meaning has an
@@ -30,8 +30,9 @@ type DisplayReadingRow = {
 // omitted by a later augmentation; a mixed multi-reading original is never assigned by guesswork.
 // An item may carry `parts` (meaningPointers for that reading) to add "→ 幹" links to
 // senses owned by a related character. `speaker(reading)` renders that exact reading's own
-// audio right after its pinyin. Popup rows group exact pinyin; explicit Cantonese senses and
-// CL lists become separate same-pinyin usage rows. One accordion entry may expand at a time.
+// audio right after its pinyin. Popup rows group exact pinyin; explicit Cantonese senses
+// have usage rows, while CL lists stay as metadata of their existing reading.
+// One accordion entry may expand at a time.
 // Speakers stay outside the trigger so playback never changes expansion. No React state:
 // a DOM measurement publishes the widest pinyin + audio label so translations share one edge.
 export function ReadingMeanings({ items, sourceItems = [], speaker, className, translationPopup = false, reviewed }: { items: ReadingItem[]; sourceItems?: ReadingItem[] | undefined; speaker?: ((reading: string) => ReactNode) | undefined; className?: string | undefined; translationPopup?: boolean; reviewed?: Record<string, ReviewedTranslationReading> | undefined }) {
@@ -76,21 +77,17 @@ export function ReadingMeanings({ items, sourceItems = [], speaker, className, t
         const cantonese = allSenses.filter(sense => sense.labels?.some(isCantoneseUsage) || sense.glosses.some(gloss => isCantoneseUsage(gloss.text)));
         const ordinary = allSenses.filter(sense => !cantonese.includes(sense));
         const separateCantonese = cantonese.length > 0 && ordinary.length > 0;
-        const separateClassifiers = exact.measure_words.length > 0 && allSenses.length > 0;
         const metadata = [...exact.pronunciationNotes, ...exact.measure_words, ...(exact.catalogueNotes ?? [])]
-          .filter(note => !separateClassifiers || !exact.measure_words.includes(note))
           .sort((a, b) => a.sourceUnit - b.sourceUnit);
         rows.push({ id: group.reading, reading: group.reading, items: group.items, exact, senses: separateCantonese ? ordinary : allSenses, metadata });
         if (separateCantonese) rows.push({ id: `${group.reading}:cantonese`, reading: group.reading, items: group.items, exact, senses: cantonese, metadata: [], usage: 'cantonese' });
-        if (separateClassifiers) rows.push({ id: `${group.reading}:classifier`, reading: group.reading, items: group.items, exact, senses: [], metadata: exact.measure_words, usage: 'classifier' });
       } else {
         const split = group.items.map(item => ({ item, usage: supplementaryReadingUsage(item.meaning) }));
         const mainItems = split.map(({ item, usage }) => ({ ...item, meaning: usage.main }));
         const cantoneseItems = split.filter(({ usage }) => usage.cantonese.length).map(({ item, usage }) => ({ ...item, meaning: usage.cantonese.join('; ') }));
         const classifiers = split.flatMap(({ usage }) => usage.classifiers);
-        rows.push({ id: group.reading, reading: group.reading, items: mainItems, exact: null, senses: groupedTranslationSenses(mainItems.map(item => item.meaning)), metadata: [] });
+        rows.push({ id: group.reading, reading: group.reading, items: mainItems, exact: null, senses: groupedTranslationSenses(mainItems.map(item => item.meaning)), metadata: classifiers.map((text, sourceUnit) => ({ text, sourceUnit })) });
         if (cantoneseItems.length) rows.push({ id: `${group.reading}:cantonese`, reading: group.reading, items: cantoneseItems, exact: null, senses: groupedTranslationSenses(cantoneseItems.map(item => item.meaning)), metadata: [], usage: 'cantonese' });
-        if (classifiers.length) rows.push({ id: `${group.reading}:classifier`, reading: group.reading, items: group.items, exact: null, senses: [], metadata: classifiers.map((text, sourceUnit) => ({ text, sourceUnit })), usage: 'classifier' });
       }
       // The original Unihan row can retain an explicit usage that the later CC-CEDICT split
       // does not repeat (呢 ne "(Cant.) this"). Add only a missing kind for its exact recorded
@@ -99,8 +96,9 @@ export function ReadingMeanings({ items, sourceItems = [], speaker, className, t
         const cantoneseItems = [{ ...source, meaning: sourceUsage.cantonese.join('; ') } as ReadingItem];
         rows.push({ id: `${group.reading}:original-cantonese`, reading: group.reading, items: cantoneseItems, exact: null, senses: groupedTranslationSenses(cantoneseItems.map(item => item.meaning)), metadata: [], usage: 'cantonese' });
       }
-      if (sourceUsage?.classifiers.length && !rows.some(row => row.reading === group.reading && row.usage === 'classifier')) {
-        rows.push({ id: `${group.reading}:original-classifier`, reading: group.reading, items: [source as ReadingItem], exact: null, senses: [], metadata: sourceUsage.classifiers.map((text, sourceUnit) => ({ text, sourceUnit })), usage: 'classifier' });
+      const mainRow = rows.find(row => row.reading === group.reading && !row.usage);
+      if (mainRow && sourceUsage?.classifiers.length) {
+        for (const text of sourceUsage.classifiers) if (!mainRow.metadata.some(note => note.text === text)) mainRow.metadata.push({ text, sourceUnit: mainRow.metadata.length });
       }
     }
     return <Accordion type="single" collapsible className="reading-meanings readings-popup-list">
@@ -126,7 +124,7 @@ export function ReadingMeanings({ items, sourceItems = [], speaker, className, t
         const translationLabel = `Translations for ${row.reading}${row.usage === 'cantonese' ? ' (Cantonese)' : ''}`;
         return <AccordionItem value={row.id} className={`reading-meaning reading-accordion-item${row.usage ? ` reading-${row.usage}` : ''}`} key={row.id}>
           <span className="reading-meaning-label"><span className="reading-meaning-reading"><span className="pinyin" lang="zh-Latn-pinyin">{row.reading}</span><span className="reading-meaning-audio">{speaker?.(row.reading)}</span></span></span>
-          {row.usage === 'classifier' ? <span className="reading-first-sense reading-single-sense reading-classifier"><span className="translation-sense-number" aria-hidden="true"/><span className="translation-sense-text"><span className="word-hsk-id phrase-style-pill translation-qualifier" title="A classifier is a measure word used when counting or specifying a noun.">Classifier</span> <MeaningText text={row.metadata.map(note => note.text.replace(/^CL:\s*/i, '')).join('; ')}/></span></span> : first && row.senses.length > 1 ? <>
+          {first && row.senses.length > 1 ? <>
             {/* The count sits in the trigger's own right-hand track beside the chevron, so it
                 never wraps under the preview; the closed preview is clamped by CSS. */}
             <AccordionTrigger className="reading-translation-trigger" aria-label={translationLabel}><span className="reading-first-sense"><span className="translation-sense-number">1</span><span className="translation-sense-text">{sense(first, true)}</span></span><span className="reading-more-cell"><span className="more-readings-badge reading-more-senses">+{row.senses.length - 1} more</span></span></AccordionTrigger>
@@ -134,7 +132,7 @@ export function ReadingMeanings({ items, sourceItems = [], speaker, className, t
               <ol className="translation-senses" start={2}>{row.senses.slice(1).map((item, index) => <li key={index}><span className="translation-sense-number">{index + 2}</span><span className="translation-sense-text">{sense(item)}</span></li>)}</ol>
             </AccordionContent>
           </> : first && <span className="reading-first-sense reading-single-sense">{/* Empty number cell: text shares the numbered rows' left edge. */}<span className="translation-sense-number" aria-hidden="true"/><span className="translation-sense-text">{sense(first, true)}</span></span>}
-          {row.usage !== 'classifier' && row.metadata.length > 0 && <span className="reading-translation-content reading-translation-metadata">{row.metadata.map((note, index) => <Fragment key={index}>{index > 0 && '; '}<MeaningText text={note.text}/></Fragment>)}</span>}
+          {row.metadata.length > 0 && <span className="reading-translation-content reading-translation-metadata">{row.metadata.map((note, index) => <Fragment key={index}>{index > 0 && '; '}<span className={/^CL:\s*/i.test(note.text) ? 'reading-classifier' : undefined}>{/^CL:\s*/i.test(note.text) ? <><span className="word-hsk-id phrase-style-pill translation-qualifier" title="A classifier is a measure word used when counting or specifying a noun.">Classifier</span> <MeaningText text={note.text.replace(/^CL:\s*/i, '')}/></> : <MeaningText text={note.text}/>}</span></Fragment>)}</span>}
         </AccordionItem>;
       })}
     </Accordion>;

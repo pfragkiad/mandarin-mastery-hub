@@ -130,14 +130,13 @@ export function primaryReadings(glyph: string, pinyin: string): { pinyin: string
   if (splitApplies && catalog.meaningPointers[glyph]) return { pinyin, added: 0 };
   // Every original reading must still be listed before any of them is called primary.
   if (!first.length || first.some(reading => !shown.includes(reading))) return { pinyin, added: 0 };
-  // Explicit Cantonese senses and CL lists add same-pinyin usage entries. Count each
+  // Explicit Cantonese senses add same-pinyin usage entries; classifiers remain metadata. Count each
   // reading/kind once even when both the original and augmented dictionary rows record it.
   const popup = readingPopupData(glyph, pinyin);
   const usageAdded = new Set(popup ? [...popup.items, ...popup.sourceItems].flatMap(item => {
     const usage = supplementaryReadingUsage(item.meaning);
     return [
       ...(usage.cantonese.length ? [`${item.reading}:cantonese`] : []),
-      ...(usage.classifiers.length ? [`${item.reading}:classifier`] : []),
     ];
   }) : []).size;
   const lead = splitApplies && first.length > 1 ? first[0] : undefined;

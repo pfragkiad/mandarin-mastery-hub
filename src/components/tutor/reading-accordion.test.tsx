@@ -10,7 +10,7 @@ vi.mock('./pointed-meaning', () => ({ PointedParts: () => null }));
 vi.mock('@/lib/catalog-store', () => ({ groupReadingMeanings: () => [] }));
 
 describe('Reading accordion', () => {
-  it('moves measure words into a separate same-pinyin entry, outside numbered senses', () => {
+  it('keeps measure words in their reading as metadata outside numbered senses', () => {
     const data = JSON.parse(readFileSync('public/data/translation-senses.json', 'utf8')) as ReviewedTranslationFile;
     const record = data.entries['鳥']!['niǎo']!;
     const { container } = render(<ReadingMeanings translationPopup items={[{ reading: record.pinyin, meaning: record.originalText }]} reviewed={{ [record.pinyin]: record }}/>);
@@ -20,14 +20,16 @@ describe('Reading accordion', () => {
     expect(container.querySelector('.reading-translation-metadata')?.textContent).not.toContain('CL:');
     expect(container.querySelector('.reading-classifier')?.textContent).toContain('Classifier');
     expect(container.querySelector('.reading-classifier')?.textContent).toContain('隻 / 只 (zhī)');
-    expect(container.querySelector('.reading-classifier .translation-sense-number')?.textContent).toBe('');
+    expect(container.querySelector('.reading-classifier .translation-sense-number')).toBeNull();
+    expect(container.querySelectorAll('.reading-accordion-item')).toHaveLength(1);
   });
-  it('separates 觉’s classifier and 吨’s Cantonese sense from their main translations', () => {
+  it('attaches 觉’s classifier to sleep while separating 吨’s Cantonese sense', () => {
     const data = JSON.parse(readFileSync('public/data/translation-senses.json', 'utf8')) as ReviewedTranslationFile;
     const jiao = data.entries['觉']!['jiào']!;
     const { container: sleep } = render(<ReadingMeanings translationPopup items={[{ reading: jiao.pinyin, meaning: jiao.originalText }]} reviewed={{ jiào: jiao }}/>);
     expect(sleep.querySelector('.reading-meaning:not(.reading-classifier)')?.textContent).toContain('a nap; a sleep');
-    expect(sleep.querySelector('.reading-meaning:not(.reading-classifier)')?.textContent).not.toContain('CL:');
+    expect(sleep.querySelectorAll('.reading-accordion-item')).toHaveLength(1);
+    expect(sleep.querySelector('.reading-meaning .reading-classifier')?.textContent).toContain('Classifier');
     expect(sleep.querySelector('.reading-classifier')?.textContent).toContain('場 / 场 (cháng)');
 
     const dun = data.entries['吨']!['dūn']!;
