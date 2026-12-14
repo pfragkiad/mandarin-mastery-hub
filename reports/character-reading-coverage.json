@@ -75,9 +75,9 @@
     "public/data/components.json": "83b89c4ad36eefe6c0fb8013d835c5d6f549b647c29ba4e8f558fe8490fda0f6",
     "public/data/strokes.json": "8adff494f921822f232b6215b7f8404f6a9e0aa33f888da7ae80492036a7533f",
     "public/data/etymology/index.json": "f884ef6374995fc6fcae70aa519105fc3b0591ff5e1adcc7dc854427f82f4dce",
-    "scripts/audit-reading-coverage.mjs": "8e0614fdadea4cc38fb255fbb23152ad3dfb77f3f6114156bb25b23ded209b06",
-    "src/lib/catalog-store.ts": "1661538c0f018c9bbb789bfb1c478c350a5a2debc26e1e4180b59e7f71d19d0a",
-    "src/lib/glyph-presentation.ts": "ff963069cee980653cb2fdb56a1df974c89b2eb6dfb0a81c2a9d28f6c0c500da",
+    "scripts/audit-reading-coverage.mjs": "4ea6b8a811c566a2e4a0130c19475897357aa41f47dccff664a88970103ec74a",
+    "src/lib/catalog-store.ts": "443e364dc95d6e198d1ce2e5773133fe9613c5d2550a58cbfc08d467c94cb9ae",
+    "src/lib/glyph-presentation.ts": "64a90469f0e0311632624bdf026de1ecc28e12b390240d57796bd8c1bb14e863",
     "src/lib/character-library.ts": "054a9fdbbe36923ba7d8d2a74f84fd6c14784defca591be294bc19a4b2dbbdca",
     "src/lib/vocabulary-meaning.ts": "2d05a4e7929576e19f99633449217380637d80433b5f006f38f6215c28715c0a",
     "src/components/tutor/reading-meanings.tsx": "27e84ff71e8d92052891d7c16cdd932550a5d211a28288e775ab117d0f3a5f38",
@@ -223,8 +223,8 @@
       "glyph": "了",
       "pinyin": "le / liǎo / liào",
       "rawMeaning": "to finish; particle of completed action",
-      "entryMeaning": "to finish; particle of completed action",
-      "gridMeaning": "to finish; particle of completed action",
+      "entryMeaning": "particle of completed action",
+      "gridMeaning": "particle of completed action",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -1275,8 +1275,8 @@
       "glyph": "乾",
       "pinyin": "qián / gān",
       "rawMeaning": "dry; warming principle of the sun, penetrating and fertilizing, heavenly generative principle (male); trigram ☰; hexagram ䷀",
-      "entryMeaning": "dry; warming principle of the sun, penetrating and fertilizing, heavenly generative principle (male); trigram ☰; hexagram ䷀",
-      "gridMeaning": "dry; warming principle of the sun, penetrating and fertilizing, heavenly generative principle (male); trigram ☰; hexagram ䷀",
+      "entryMeaning": "heaven; male principle; trigram ☰; hexagram ䷀",
+      "gridMeaning": "heaven; male principle; trigram ☰; hexagram ䷀",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -3086,8 +3086,8 @@
       "glyph": "俾",
       "pinyin": "bǐ / bì",
       "rawMeaning": "so that, in order that; to cause; (Cant.) to give (synonymous with Mandarin 給)",
-      "entryMeaning": "so that, in order that; to cause; (Cant.) to give (synonymous with Mandarin 給)",
-      "gridMeaning": "so that, in order that; to cause; (Cant.) to give (synonymous with Mandarin 給)",
+      "entryMeaning": "so that; in order that; to cause; to enable",
+      "gridMeaning": "so that; in order that; to cause; to enable",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -5092,8 +5092,8 @@
       "glyph": "剋",
       "pinyin": "kēi / kè",
       "rawMeaning": "subdue, overcome; cut down",
-      "entryMeaning": "subdue, overcome; cut down",
-      "gridMeaning": "subdue, overcome; cut down",
+      "entryMeaning": "to scold; to beat",
+      "gridMeaning": "to scold; to beat",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -5400,8 +5400,8 @@
       "glyph": "剽",
       "pinyin": "piāo / piào",
       "rawMeaning": "rob, plunder; slice off; fast",
-      "entryMeaning": "rob, plunder; slice off; fast",
-      "gridMeaning": "rob, plunder; slice off; fast",
+      "entryMeaning": "to rob; swift; nimble",
+      "gridMeaning": "to rob; swift; nimble",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -6409,8 +6409,8 @@
       "glyph": "卜",
       "pinyin": "bo / bǔ / bó",
       "rawMeaning": "fortune telling; prophesy",
-      "entryMeaning": "fortune telling; prophesy",
-      "gridMeaning": "fortune telling; prophesy",
+      "entryMeaning": "used in 萝卜 / 蘿蔔 (radish)",
+      "gridMeaning": "used in 萝卜 / 蘿蔔 (radish)",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -7128,8 +7128,8 @@
       "glyph": "叚",
       "pinyin": "xiá / jiǎ",
       "rawMeaning": "false",
-      "entryMeaning": "false",
-      "gridMeaning": "false",
+      "entryMeaning": "used in personal names and surnames",
+      "gridMeaning": "used in personal names and surnames",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -8577,8 +8577,8 @@
       "glyph": "呷",
       "pinyin": "xiā / xiá / gā",
       "rawMeaning": "suck, swallow, drink",
-      "entryMeaning": "suck, swallow, drink",
-      "gridMeaning": "suck, swallow, drink",
+      "entryMeaning": "to sip; to drink",
+      "gridMeaning": "to sip; to drink",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -10562,8 +10562,8 @@
       "glyph": "啵",
       "pinyin": "bo / bō",
       "rawMeaning": "phonetic",
-      "entryMeaning": "phonetic",
-      "gridMeaning": "phonetic",
+      "entryMeaning": "grammatical particle equivalent to 吧",
+      "gridMeaning": "grammatical particle equivalent to 吧",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -11509,8 +11509,8 @@
       "glyph": "嗯",
       "pinyin": "ǹg / en / ēn / èn",
       "rawMeaning": "final particle",
-      "entryMeaning": "final particle",
-      "gridMeaning": "final particle",
+      "entryMeaning": "interjection expressing agreement or assent",
+      "gridMeaning": "interjection expressing agreement or assent",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -11568,8 +11568,8 @@
       "glyph": "嗲",
       "pinyin": "diǎ / diē",
       "rawMeaning": "(Cant.) saliva; intensifying particle; inviting, coquettish; 嗲哋. 'daddy'",
-      "entryMeaning": "(Cant.) saliva; intensifying particle; inviting, coquettish; 嗲哋. 'daddy'",
-      "gridMeaning": "(Cant.) saliva; intensifying particle; inviting, coquettish; 嗲哋. 'daddy'",
+      "entryMeaning": "coy; affectedly sweet in voice or manner",
+      "gridMeaning": "coy; affectedly sweet in voice or manner",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -12098,8 +12098,8 @@
       "glyph": "嘸",
       "pinyin": "fǔ / wǔ / ḿ",
       "rawMeaning": "unclear; an expletive; not",
-      "entryMeaning": "unclear; an expletive; not",
-      "gridMeaning": "unclear; an expletive; not",
+      "entryMeaning": "perplexed; astonished",
+      "gridMeaning": "perplexed; astonished",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -12267,8 +12267,8 @@
       "glyph": "噠",
       "pinyin": "dā / dá",
       "rawMeaning": "sound made to get a horse to move forward",
-      "entryMeaning": "sound made to get a horse to move forward",
-      "gridMeaning": "sound made to get a horse to move forward",
+      "entryMeaning": "sound of hoofbeats or clattering; command to a horse",
+      "gridMeaning": "sound of hoofbeats or clattering; command to a horse",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -13179,8 +13179,8 @@
       "glyph": "地",
       "pinyin": "de / dì",
       "rawMeaning": "earth; soil, ground; region",
-      "entryMeaning": "earth; soil, ground; region",
-      "gridMeaning": "earth; soil, ground; region",
+      "entryMeaning": "structural particle marking an adverbial",
+      "gridMeaning": "structural particle marking an adverbial",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -13849,8 +13849,8 @@
       "glyph": "堤",
       "pinyin": "dī / tí",
       "rawMeaning": "dike",
-      "entryMeaning": "dike",
-      "gridMeaning": "dike",
+      "entryMeaning": "dike; embankment",
+      "gridMeaning": "dike; embankment",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -16600,8 +16600,8 @@
       "glyph": "崾",
       "pinyin": "yào / yǎo",
       "rawMeaning": "place name in Shanxi province",
-      "entryMeaning": "place name in Shanxi province",
-      "gridMeaning": "place name in Shanxi province",
+      "entryMeaning": "mountain saddle; pass (in 崾崄; used in place names)",
+      "gridMeaning": "mountain saddle; pass (in 崾崄; used in place names)",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -16951,8 +16951,8 @@
       "glyph": "差",
       "pinyin": "chà / chā / chāi / cī",
       "rawMeaning": "to differ; different, wrong; nearly, almost; an officer",
-      "entryMeaning": "to differ; different, wrong; nearly, almost; an officer",
-      "gridMeaning": "to differ; different, wrong; nearly, almost; an officer",
+      "entryMeaning": "different; wrong; lacking; inferior; nearly",
+      "gridMeaning": "different; wrong; lacking; inferior; nearly",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -18113,8 +18113,8 @@
       "glyph": "彷",
       "pinyin": "páng / fǎng",
       "rawMeaning": "like, resembling; resemble",
-      "entryMeaning": "like, resembling; resemble",
-      "gridMeaning": "like, resembling; resemble",
+      "entryMeaning": "to wander; to hesitate (as in 彷徨)",
+      "gridMeaning": "to wander; to hesitate (as in 彷徨)",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -18347,8 +18347,8 @@
       "glyph": "徵",
       "pinyin": "zhǐ / zhēng",
       "rawMeaning": "summon, recruit; musical note",
-      "entryMeaning": "summon, recruit; musical note",
-      "gridMeaning": "summon, recruit; musical note",
+      "entryMeaning": "the fourth note of the traditional five-note scale (sol)",
+      "gridMeaning": "the fourth note of the traditional five-note scale (sol)",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -22099,8 +22099,8 @@
       "glyph": "摽",
       "pinyin": "biào / biāo",
       "rawMeaning": "throw out; push out; strike",
-      "entryMeaning": "throw out; push out; strike",
-      "gridMeaning": "throw out; push out; strike",
+      "entryMeaning": "to bind tightly; to cling to; to compete; to strike",
+      "gridMeaning": "to bind tightly; to cling to; to compete; to strike",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -23447,8 +23447,8 @@
       "glyph": "斗",
       "pinyin": "dòu / dǒu",
       "rawMeaning": "a dipper; unit of volume (ten 升 or litres); Kangxi radical 68; 8th lunar mansion, determinative star φ Sagittarii",
-      "entryMeaning": "a dipper; unit of volume (ten 升 or litres); 8th lunar mansion, determinative star φ Sagittarii",
-      "gridMeaning": "a dipper; unit of volume (ten 升 or litres); 8th lunar mansion, determinative star φ Sagittarii",
+      "entryMeaning": "to fight; to struggle; to contend",
+      "gridMeaning": "to fight; to struggle; to contend",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -24651,8 +24651,8 @@
       "glyph": "杓",
       "pinyin": "biāo / sháo",
       "rawMeaning": "handle of cup, ladle, spoon; name of a constellation (the handle of the Big Dipper)",
-      "entryMeaning": "handle of cup, ladle, spoon; name of a constellation (the handle of the Big Dipper)",
-      "gridMeaning": "handle of cup, ladle, spoon; name of a constellation (the handle of the Big Dipper)",
+      "entryMeaning": "handle of a spoon or ladle; the handle stars of the Big Dipper",
+      "gridMeaning": "handle of a spoon or ladle; the handle stars of the Big Dipper",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -24967,8 +24967,8 @@
       "glyph": "柁",
       "pinyin": "tuó / duò",
       "rawMeaning": "large tie-beams",
-      "entryMeaning": "large tie-beams",
-      "gridMeaning": "large tie-beams",
+      "entryMeaning": "large roof beam; girder",
+      "gridMeaning": "large roof beam; girder",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -25002,8 +25002,8 @@
       "glyph": "柏",
       "pinyin": "bǎi / bó / bò",
       "rawMeaning": "cypress, cedar",
-      "entryMeaning": "cypress, cedar",
-      "gridMeaning": "cypress, cedar",
+      "entryMeaning": "cypress; cedar",
+      "gridMeaning": "cypress; cedar",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -26917,8 +26917,8 @@
       "glyph": "欻",
       "pinyin": "xū / hū / chuā",
       "rawMeaning": "sudden, abrupt, quick",
-      "entryMeaning": "sudden, abrupt, quick",
-      "gridMeaning": "sudden, abrupt, quick",
+      "entryMeaning": "sudden; abrupt; quick",
+      "gridMeaning": "sudden; abrupt; quick",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -27530,8 +27530,8 @@
       "glyph": "氾",
       "pinyin": "fán / fàn",
       "rawMeaning": "overflow, flood, inundate",
-      "entryMeaning": "overflow, flood, inundate",
-      "gridMeaning": "overflow, flood, inundate",
+      "entryMeaning": "used in personal names and surnames",
+      "gridMeaning": "used in personal names and surnames",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -27565,8 +27565,8 @@
       "glyph": "氿",
       "pinyin": "jiǔ / guǐ",
       "rawMeaning": "spring",
-      "entryMeaning": "spring",
-      "gridMeaning": "spring",
+      "entryMeaning": "used in the names of East Jiu and West Jiu lakes in Yixing",
+      "gridMeaning": "used in the names of East Jiu and West Jiu lakes in Yixing",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -27705,8 +27705,8 @@
       "glyph": "沈",
       "pinyin": "shěn / chén",
       "rawMeaning": "sink, submerge; addicted to; surname",
-      "entryMeaning": "sink, submerge; addicted to; surname",
-      "gridMeaning": "sink, submerge; addicted to; surname",
+      "entryMeaning": "surname Shen; short for Shenyang (沈阳 / 瀋陽)",
+      "gridMeaning": "surname Shen; short for Shenyang (沈阳 / 瀋陽)",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -27775,8 +27775,8 @@
       "glyph": "沓",
       "pinyin": "dá / tà",
       "rawMeaning": "connected, joined; repeated",
-      "entryMeaning": "connected, joined; repeated",
-      "gridMeaning": "connected, joined; repeated",
+      "entryMeaning": "a pile or pad of sheets (classifier)",
+      "gridMeaning": "a pile or pad of sheets (classifier)",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -31278,8 +31278,8 @@
       "glyph": "牚",
       "pinyin": "chèng / chēng",
       "rawMeaning": "",
-      "entryMeaning": "",
-      "gridMeaning": "",
+      "entryMeaning": "slanting pillar; crossbar between the legs of a table or chair",
+      "gridMeaning": "slanting pillar; crossbar between the legs of a table or chair",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -32223,8 +32223,8 @@
       "glyph": "畬",
       "pinyin": "shē / yú",
       "rawMeaning": "reclaimed field",
-      "entryMeaning": "reclaimed field",
-      "gridMeaning": "reclaimed field",
+      "entryMeaning": "slash-and-burn agriculture",
+      "gridMeaning": "slash-and-burn agriculture",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -33251,8 +33251,8 @@
       "glyph": "眄",
       "pinyin": "miàn / miǎn",
       "rawMeaning": "to look askance; looking dull",
-      "entryMeaning": "to look askance; looking dull",
-      "gridMeaning": "to look askance; looking dull",
+      "entryMeaning": "to look askance; to look sideways",
+      "gridMeaning": "to look askance; to look sideways",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -33560,8 +33560,8 @@
       "glyph": "瞭",
       "pinyin": "liào / liǎo",
       "rawMeaning": "bright, clear; clear-sighted",
-      "entryMeaning": "bright, clear; clear-sighted",
-      "gridMeaning": "bright, clear; clear-sighted",
+      "entryMeaning": "to look from afar (as in 瞭望); clear-sighted",
+      "gridMeaning": "to look from afar (as in 瞭望); clear-sighted",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -33840,8 +33840,8 @@
       "glyph": "砉",
       "pinyin": "huā / huò / xū",
       "rawMeaning": "the sound of flaying, separating skin and bone; the sound of flying quickly, whooshing",
-      "entryMeaning": "the sound of flaying, separating skin and bone; the sound of flying quickly, whooshing",
-      "gridMeaning": "the sound of flaying, separating skin and bone; the sound of flying quickly, whooshing",
+      "entryMeaning": "whoosh; cracking sound; sound of something flying quickly",
+      "gridMeaning": "whoosh; cracking sound; sound of something flying quickly",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -34067,8 +34067,8 @@
       "glyph": "碡",
       "pinyin": "zhóu / dú",
       "rawMeaning": "stone roller used to level fields",
-      "entryMeaning": "stone roller used to level fields",
-      "gridMeaning": "stone roller used to level fields",
+      "entryMeaning": "stone roller used for threshing grain or leveling ground",
+      "gridMeaning": "stone roller used for threshing grain or leveling ground",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -36875,8 +36875,8 @@
       "glyph": "繃",
       "pinyin": "běng / bēng",
       "rawMeaning": "bind, draw firmly, strap",
-      "entryMeaning": "bind, draw firmly, strap",
-      "gridMeaning": "bind, draw firmly, strap",
+      "entryMeaning": "to keep a taut or stern face",
+      "gridMeaning": "to keep a taut or stern face",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -38406,8 +38406,8 @@
       "glyph": "耙",
       "pinyin": "bà / pá / pā",
       "rawMeaning": "rake",
-      "entryMeaning": "rake",
-      "gridMeaning": "rake",
+      "entryMeaning": "harrow; to harrow",
+      "gridMeaning": "harrow; to harrow",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -38570,8 +38570,8 @@
       "glyph": "聒",
       "pinyin": "guō / guā",
       "rawMeaning": "clamor, din, hubbub",
-      "entryMeaning": "clamor, din, hubbub",
-      "gridMeaning": "clamor, din, hubbub",
+      "entryMeaning": "clamor; din; hubbub; to be noisy",
+      "gridMeaning": "clamor; din; hubbub; to be noisy",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -39748,8 +39748,8 @@
       "glyph": "舍",
       "pinyin": "shě / shè",
       "rawMeaning": "house, dwelling; dwell, reside",
-      "entryMeaning": "house, dwelling; dwell, reside",
-      "gridMeaning": "house, dwelling; dwell, reside",
+      "entryMeaning": "to give up; to abandon; to give alms",
+      "gridMeaning": "to give up; to abandon; to give alms",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -40122,8 +40122,8 @@
       "glyph": "芎",
       "pinyin": "xiōng / qiōng",
       "rawMeaning": "a kind of herb",
-      "entryMeaning": "a kind of herb",
-      "gridMeaning": "a kind of herb",
+      "entryMeaning": "a medicinal herb (as in 川芎 and 芎藭)",
+      "gridMeaning": "a medicinal herb (as in 川芎 and 芎藭)",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -40185,8 +40185,8 @@
       "glyph": "芘",
       "pinyin": "bǐ / pí",
       "rawMeaning": "Malva sylvestris",
-      "entryMeaning": "Malva sylvestris",
-      "gridMeaning": "Malva sylvestris",
+      "entryMeaning": "pyrene (an organic compound)",
+      "gridMeaning": "pyrene (an organic compound)",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -40605,8 +40605,8 @@
       "glyph": "苧",
       "pinyin": "níng / zhù",
       "rawMeaning": "China grass, ramie (Boehmeria nivea)",
-      "entryMeaning": "China grass, ramie (Boehmeria nivea)",
-      "gridMeaning": "China grass, ramie (Boehmeria nivea)",
+      "entryMeaning": "limonene; used in 薺薴 / 荠苧",
+      "gridMeaning": "limonene; used in 薺薴 / 荠苧",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -41586,8 +41586,8 @@
       "glyph": "菹",
       "pinyin": "zū / jū",
       "rawMeaning": "salted or pickled vegetables",
-      "entryMeaning": "salted or pickled vegetables",
-      "gridMeaning": "salted or pickled vegetables",
+      "entryMeaning": "salted or pickled vegetables; to mince; marshland",
+      "gridMeaning": "salted or pickled vegetables; to mince; marshland",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -41614,8 +41614,8 @@
       "glyph": "萎",
       "pinyin": "wěi / wēi",
       "rawMeaning": "wither, wilt",
-      "entryMeaning": "wither, wilt",
-      "gridMeaning": "wither, wilt",
+      "entryMeaning": "to wither; to wilt; to decline; spiritless",
+      "gridMeaning": "to wither; to wilt; to decline; spiritless",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -41689,8 +41689,8 @@
       "glyph": "著",
       "pinyin": "zhù / zhe / zhāo / zháo / zhuó",
       "rawMeaning": "manifest; (Cant.) to wear",
-      "entryMeaning": "manifest; (Cant.) to wear",
-      "gridMeaning": "manifest; (Cant.) to wear",
+      "entryMeaning": "manifest; outstanding; to make known; to write; book",
+      "gridMeaning": "manifest; outstanding; to make known; to write; book",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -42251,8 +42251,8 @@
       "glyph": "蕃",
       "pinyin": "bō / fān / fán",
       "rawMeaning": "foreign things",
-      "entryMeaning": "foreign things",
-      "gridMeaning": "foreign things",
+      "entryMeaning": "used in 吐蕃, the historical Tibetan kingdom",
+      "gridMeaning": "used in 吐蕃, the historical Tibetan kingdom",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -42403,8 +42403,8 @@
       "glyph": "薄",
       "pinyin": "báo / bó / bò",
       "rawMeaning": "thin, slight, weak; poor, stingy",
-      "entryMeaning": "thin, slight, weak; poor, stingy",
-      "gridMeaning": "thin, slight, weak; poor, stingy",
+      "entryMeaning": "thin; weak; light; infertile; cold in manner",
+      "gridMeaning": "thin; weak; light; infertile; cold in manner",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -43904,8 +43904,8 @@
       "glyph": "袷",
       "pinyin": "qiā / jiá",
       "rawMeaning": "lined garment",
-      "entryMeaning": "lined garment",
-      "gridMeaning": "lined garment",
+      "entryMeaning": "used in 袷袢, a long robe worn by some Central Asian peoples",
+      "gridMeaning": "used in 袷袢, a long robe worn by some Central Asian peoples",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -45147,8 +45147,8 @@
       "glyph": "諷",
       "pinyin": "fěng / fèng",
       "rawMeaning": "recite, incant; satirize",
-      "entryMeaning": "recite, incant; satirize",
-      "gridMeaning": "recite, incant; satirize",
+      "entryMeaning": "to recite; to satirize; to mock",
+      "gridMeaning": "to recite; to satirize; to mock",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -45362,8 +45362,8 @@
       "glyph": "識",
       "pinyin": "shí / shì / zhì",
       "rawMeaning": "recognize, understand, know",
-      "entryMeaning": "recognize, understand, know",
-      "gridMeaning": "recognize, understand, know",
+      "entryMeaning": "to recognize; to understand; to know; knowledge",
+      "gridMeaning": "to recognize; to understand; to know; knowledge",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -45542,8 +45542,8 @@
       "glyph": "讽",
       "pinyin": "fěng / fèng",
       "rawMeaning": "recite, incant; satirize",
-      "entryMeaning": "recite, incant; satirize",
-      "gridMeaning": "recite, incant; satirize",
+      "entryMeaning": "to recite; to satirize; to mock",
+      "gridMeaning": "to recite; to satirize; to mock",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -45570,8 +45570,8 @@
       "glyph": "识",
       "pinyin": "shí / shì / zhì",
       "rawMeaning": "recognize, understand, know",
-      "entryMeaning": "recognize, understand, know",
-      "gridMeaning": "recognize, understand, know",
+      "entryMeaning": "to recognize; to understand; to know; knowledge",
+      "gridMeaning": "to recognize; to understand; to know; knowledge",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -47213,8 +47213,8 @@
       "glyph": "跌",
       "pinyin": "diē / dié",
       "rawMeaning": "stumble, slip, fall down; stamp",
-      "entryMeaning": "stumble, slip, fall down; stamp",
-      "gridMeaning": "stumble, slip, fall down; stamp",
+      "entryMeaning": "to stumble; to slip; to fall; to drop",
+      "gridMeaning": "to stumble; to slip; to fall; to drop",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -47813,8 +47813,8 @@
       "glyph": "蹣",
       "pinyin": "pán / mán",
       "rawMeaning": "to jump over; to limp",
-      "entryMeaning": "to jump over; to limp",
-      "gridMeaning": "to jump over; to limp",
+      "entryMeaning": "to limp; to stagger (as in 蹣跚)",
+      "gridMeaning": "to limp; to stagger (as in 蹣跚)",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -47841,8 +47841,8 @@
       "glyph": "蹬",
       "pinyin": "dēng / dèng",
       "rawMeaning": "step on, tread on; lose energy",
-      "entryMeaning": "step on, tread on; lose energy",
-      "gridMeaning": "step on, tread on; lose energy",
+      "entryMeaning": "to step on; to tread on; to put on shoes or trousers",
+      "gridMeaning": "to step on; to tread on; to put on shoes or trousers",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -49138,8 +49138,8 @@
       "glyph": "适",
       "pinyin": "shì / kuò",
       "rawMeaning": "go, reach; appropriate, suitable",
-      "entryMeaning": "go, reach; appropriate, suitable",
-      "gridMeaning": "go, reach; appropriate, suitable",
+      "entryMeaning": "to go; to reach; appropriate; suitable; comfortable",
+      "gridMeaning": "to go; to reach; appropriate; suitable; comfortable",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -49758,8 +49758,8 @@
       "glyph": "都",
       "pinyin": "dōu / dū",
       "rawMeaning": "metropolis, capital; all, the whole; elegant, refined",
-      "entryMeaning": "metropolis, capital; all, the whole; elegant, refined",
-      "gridMeaning": "metropolis, capital; all, the whole; elegant, refined",
+      "entryMeaning": "all; both; entirely; even; already",
+      "gridMeaning": "all; both; entirely; even; already",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -50097,8 +50097,8 @@
       "glyph": "醱",
       "pinyin": "fā / pò / pō",
       "rawMeaning": "to brew for the second time",
-      "entryMeaning": "to brew for the second time",
-      "gridMeaning": "to brew for the second time",
+      "entryMeaning": "to ferment (as in 醱酵)",
+      "gridMeaning": "to ferment (as in 醱酵)",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -50249,8 +50249,8 @@
       "glyph": "釐",
       "pinyin": "xī / lí",
       "rawMeaning": "manage, control; thousandth part of tael",
-      "entryMeaning": "manage, control; thousandth part of tael",
-      "gridMeaning": "manage, control; thousandth part of tael",
+      "entryMeaning": "good fortune; auspiciousness (as in 禧)",
+      "gridMeaning": "good fortune; auspiciousness (as in 禧)",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -53414,8 +53414,8 @@
       "glyph": "隄",
       "pinyin": "dī / tí",
       "rawMeaning": "dike, embankment",
-      "entryMeaning": "dike, embankment",
-      "gridMeaning": "dike, embankment",
+      "entryMeaning": "dike; embankment",
+      "gridMeaning": "dike; embankment",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -54400,8 +54400,8 @@
       "glyph": "頗",
       "pinyin": "pō / pǒ",
       "rawMeaning": "lean one side; very, rather",
-      "entryMeaning": "lean one side; very, rather",
-      "gridMeaning": "lean one side; very, rather",
+      "entryMeaning": "to lean to one side; inclined; very; rather",
+      "gridMeaning": "to lean to one side; inclined; very; rather",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -56779,8 +56779,8 @@
       "glyph": "麃",
       "pinyin": "páo / biāo",
       "rawMeaning": "till, plow",
-      "entryMeaning": "till, plow",
-      "gridMeaning": "till, plow",
+      "entryMeaning": "a kind of deer (archaic)",
+      "gridMeaning": "a kind of deer (archaic)",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -57563,8 +57563,8 @@
       "glyph": "卜",
       "pinyin": "bo / bǔ / bó",
       "rawMeaning": "fortune telling; prophesy",
-      "entryMeaning": "fortune telling; prophesy",
-      "gridMeaning": "fortune telling; prophesy",
+      "entryMeaning": "used in 萝卜 / 蘿蔔 (radish)",
+      "gridMeaning": "used in 萝卜 / 蘿蔔 (radish)",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -57902,8 +57902,8 @@
       "glyph": "斗",
       "pinyin": "dòu / dǒu",
       "rawMeaning": "a dipper; unit of volume (ten 升 or litres); Kangxi radical 68; 8th lunar mansion, determinative star φ Sagittarii",
-      "entryMeaning": "a dipper; unit of volume (ten 升 or litres); 8th lunar mansion, determinative star φ Sagittarii",
-      "gridMeaning": "a dipper; unit of volume (ten 升 or litres); 8th lunar mansion, determinative star φ Sagittarii",
+      "entryMeaning": "to fight; to struggle; to contend",
+      "gridMeaning": "to fight; to struggle; to contend",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -59931,8 +59931,8 @@
       "glyph": "了",
       "pinyin": "le / liǎo / liào",
       "rawMeaning": "to finish; particle of completed action",
-      "entryMeaning": "to finish; particle of completed action",
-      "gridMeaning": "to finish; particle of completed action",
+      "entryMeaning": "particle of completed action",
+      "gridMeaning": "particle of completed action",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -61637,8 +61637,8 @@
       "glyph": "卜",
       "pinyin": "bo / bǔ / bó",
       "rawMeaning": "fortune telling; prophesy",
-      "entryMeaning": "fortune telling; prophesy",
-      "gridMeaning": "fortune telling; prophesy",
+      "entryMeaning": "used in 萝卜 / 蘿蔔 (radish)",
+      "gridMeaning": "used in 萝卜 / 蘿蔔 (radish)",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -62181,8 +62181,8 @@
       "glyph": "叚",
       "pinyin": "xiá / jiǎ",
       "rawMeaning": "false",
-      "entryMeaning": "false",
-      "gridMeaning": "false",
+      "entryMeaning": "used in personal names and surnames",
+      "gridMeaning": "used in personal names and surnames",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -64472,8 +64472,8 @@
       "glyph": "差",
       "pinyin": "chà / chā / chāi / cī",
       "rawMeaning": "to differ; different, wrong; nearly, almost; an officer",
-      "entryMeaning": "to differ; different, wrong; nearly, almost; an officer",
-      "gridMeaning": "to differ; different, wrong; nearly, almost; an officer",
+      "entryMeaning": "different; wrong; lacking; inferior; nearly",
+      "gridMeaning": "different; wrong; lacking; inferior; nearly",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -65011,8 +65011,8 @@
       "glyph": "徵",
       "pinyin": "zhǐ / zhēng",
       "rawMeaning": "summon, recruit; musical note",
-      "entryMeaning": "summon, recruit; musical note",
-      "gridMeaning": "summon, recruit; musical note",
+      "entryMeaning": "the fourth note of the traditional five-note scale (sol)",
+      "gridMeaning": "the fourth note of the traditional five-note scale (sol)",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -65900,8 +65900,8 @@
       "glyph": "斗",
       "pinyin": "dòu / dǒu",
       "rawMeaning": "a dipper; unit of volume (ten 升 or litres); Kangxi radical 68; 8th lunar mansion, determinative star φ Sagittarii",
-      "entryMeaning": "a dipper; unit of volume (ten 升 or litres); 8th lunar mansion, determinative star φ Sagittarii",
-      "gridMeaning": "a dipper; unit of volume (ten 升 or litres); 8th lunar mansion, determinative star φ Sagittarii",
+      "entryMeaning": "to fight; to struggle; to contend",
+      "gridMeaning": "to fight; to struggle; to contend",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -66789,8 +66789,8 @@
       "glyph": "氾",
       "pinyin": "fán / fàn",
       "rawMeaning": "overflow, flood, inundate",
-      "entryMeaning": "overflow, flood, inundate",
-      "gridMeaning": "overflow, flood, inundate",
+      "entryMeaning": "used in personal names and surnames",
+      "gridMeaning": "used in personal names and surnames",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -66824,8 +66824,8 @@
       "glyph": "氿",
       "pinyin": "jiǔ / guǐ",
       "rawMeaning": "spring",
-      "entryMeaning": "spring",
-      "gridMeaning": "spring",
+      "entryMeaning": "used in the names of East Jiu and West Jiu lakes in Yixing",
+      "gridMeaning": "used in the names of East Jiu and West Jiu lakes in Yixing",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -66894,8 +66894,8 @@
       "glyph": "沓",
       "pinyin": "dá / tà",
       "rawMeaning": "connected, joined; repeated",
-      "entryMeaning": "connected, joined; repeated",
-      "gridMeaning": "connected, joined; repeated",
+      "entryMeaning": "a pile or pad of sheets (classifier)",
+      "gridMeaning": "a pile or pad of sheets (classifier)",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -67419,8 +67419,8 @@
       "glyph": "牚",
       "pinyin": "chèng / chēng",
       "rawMeaning": "",
-      "entryMeaning": "",
-      "gridMeaning": "",
+      "entryMeaning": "slanting pillar; crossbar between the legs of a table or chair",
+      "gridMeaning": "slanting pillar; crossbar between the legs of a table or chair",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -69490,8 +69490,8 @@
       "glyph": "舍",
       "pinyin": "shě / shè",
       "rawMeaning": "house, dwelling; dwell, reside",
-      "entryMeaning": "house, dwelling; dwell, reside",
-      "gridMeaning": "house, dwelling; dwell, reside",
+      "entryMeaning": "to give up; to abandon; to give alms",
+      "gridMeaning": "to give up; to abandon; to give alms",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -69864,8 +69864,8 @@
       "glyph": "著",
       "pinyin": "zhù / zhe / zhāo / zháo / zhuó",
       "rawMeaning": "manifest; (Cant.) to wear",
-      "entryMeaning": "manifest; (Cant.) to wear",
-      "gridMeaning": "manifest; (Cant.) to wear",
+      "entryMeaning": "manifest; outstanding; to make known; to write; book",
+      "gridMeaning": "manifest; outstanding; to make known; to write; book",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -70017,8 +70017,8 @@
       "glyph": "薄",
       "pinyin": "báo / bó / bò",
       "rawMeaning": "thin, slight, weak; poor, stingy",
-      "entryMeaning": "thin, slight, weak; poor, stingy",
-      "gridMeaning": "thin, slight, weak; poor, stingy",
+      "entryMeaning": "thin; weak; light; infertile; cold in manner",
+      "gridMeaning": "thin; weak; light; infertile; cold in manner",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -71673,8 +71673,8 @@
       "glyph": "都",
       "pinyin": "dōu / dū",
       "rawMeaning": "metropolis, capital; all, the whole; elegant, refined",
-      "entryMeaning": "metropolis, capital; all, the whole; elegant, refined",
-      "gridMeaning": "metropolis, capital; all, the whole; elegant, refined",
+      "entryMeaning": "all; both; entirely; even; already",
+      "gridMeaning": "all; both; entirely; even; already",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -72993,8 +72993,8 @@
       "glyph": "麃",
       "pinyin": "páo / biāo",
       "rawMeaning": "till, plow",
-      "entryMeaning": "till, plow",
-      "gridMeaning": "till, plow",
+      "entryMeaning": "a kind of deer (archaic)",
+      "gridMeaning": "a kind of deer (archaic)",
       "status": "reviewed-split-displays",
       "lines": [
         {
@@ -74113,7 +74113,7 @@
         "Simplified"
       ],
       "displayedPinyin": "le / liǎo / liào",
-      "displayedMeaning": "to finish; particle of completed action",
+      "displayedMeaning": "particle of completed action",
       "writtenSourceRank": 5,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -77734,7 +77734,7 @@
         "Traditional"
       ],
       "displayedPinyin": "qián / gān",
-      "displayedMeaning": "dry; warming principle of the sun, penetrating and fertilizing, heavenly generative principle (male); trigram ☰; hexagram ䷀",
+      "displayedMeaning": "heaven; male principle; trigram ☰; hexagram ䷀",
       "writtenSourceRank": 1999,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -84391,7 +84391,7 @@
         "Common"
       ],
       "displayedPinyin": "bǐ / bì",
-      "displayedMeaning": "so that, in order that; to cause; (Cant.) to give (synonymous with Mandarin 給)",
+      "displayedMeaning": "so that; in order that; to cause; to enable",
       "writtenSourceRank": 3519,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -92799,7 +92799,7 @@
         "Traditional"
       ],
       "displayedPinyin": "kēi / kè",
-      "displayedMeaning": "subdue, overcome; cut down",
+      "displayedMeaning": "to scold; to beat",
       "writtenSourceRank": null,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -93472,7 +93472,7 @@
         "Common"
       ],
       "displayedPinyin": "piāo / piào",
-      "displayedMeaning": "rob, plunder; slice off; fast",
+      "displayedMeaning": "to rob; swift; nimble",
       "writtenSourceRank": 4386,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -96983,7 +96983,7 @@
         "Simplified"
       ],
       "displayedPinyin": "bo / bǔ / bó",
-      "displayedMeaning": "fortune telling; prophesy",
+      "displayedMeaning": "used in 萝卜 / 蘿蔔 (radish)",
       "writtenSourceRank": 1979,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -99253,7 +99253,7 @@
         "Common"
       ],
       "displayedPinyin": "xiá / jiǎ",
-      "displayedMeaning": "false",
+      "displayedMeaning": "used in personal names and surnames",
       "writtenSourceRank": null,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -102476,7 +102476,7 @@
         "Common"
       ],
       "displayedPinyin": "xiā / xiá / gā",
-      "displayedMeaning": "suck, swallow, drink",
+      "displayedMeaning": "to sip; to drink",
       "writtenSourceRank": 4071,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -107020,7 +107020,7 @@
         "Common"
       ],
       "displayedPinyin": "bo / bō",
-      "displayedMeaning": "phonetic",
+      "displayedMeaning": "grammatical particle equivalent to 吧",
       "writtenSourceRank": 4244,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -109174,7 +109174,7 @@
         "Common"
       ],
       "displayedPinyin": "ǹg / en / ēn / èn",
-      "displayedMeaning": "final particle",
+      "displayedMeaning": "interjection expressing agreement or assent",
       "writtenSourceRank": 2042,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -109206,7 +109206,7 @@
         "Common"
       ],
       "displayedPinyin": "diǎ / diē",
-      "displayedMeaning": "(Cant.) saliva; intensifying particle; inviting, coquettish; 嗲哋. 'daddy'",
+      "displayedMeaning": "coy; affectedly sweet in voice or manner",
       "writtenSourceRank": 4711,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -110377,7 +110377,7 @@
         "Traditional"
       ],
       "displayedPinyin": "fǔ / wǔ / ḿ",
-      "displayedMeaning": "unclear; an expletive; not",
+      "displayedMeaning": "perplexed; astonished",
       "writtenSourceRank": null,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -110835,7 +110835,7 @@
         "Traditional"
       ],
       "displayedPinyin": "dā / dá",
-      "displayedMeaning": "sound made to get a horse to move forward",
+      "displayedMeaning": "sound of hoofbeats or clattering; command to a horse",
       "writtenSourceRank": null,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -113611,7 +113611,7 @@
         "Common"
       ],
       "displayedPinyin": "de / dì",
-      "displayedMeaning": "earth; soil, ground; region",
+      "displayedMeaning": "structural particle marking an adverbial",
       "writtenSourceRank": 21,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -116984,7 +116984,7 @@
         "Common"
       ],
       "displayedPinyin": "dī / tí",
-      "displayedMeaning": "dike",
+      "displayedMeaning": "dike; embankment",
       "writtenSourceRank": 2464,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -132843,7 +132843,7 @@
         "Common"
       ],
       "displayedPinyin": "yào / yǎo",
-      "displayedMeaning": "place name in Shanxi province",
+      "displayedMeaning": "mountain saddle; pass (in 崾崄; used in place names)",
       "writtenSourceRank": 5365,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -134329,7 +134329,7 @@
         "Common"
       ],
       "displayedPinyin": "chà / chā / chāi / cī",
-      "displayedMeaning": "to differ; different, wrong; nearly, almost; an officer",
+      "displayedMeaning": "different; wrong; lacking; inferior; nearly",
       "writtenSourceRank": 732,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -140352,7 +140352,7 @@
         "Common"
       ],
       "displayedPinyin": "páng / fǎng",
-      "displayedMeaning": "like, resembling; resemble",
+      "displayedMeaning": "to wander; to hesitate (as in 彷徨)",
       "writtenSourceRank": 3487,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -141441,7 +141441,7 @@
         "Traditional"
       ],
       "displayedPinyin": "zhǐ / zhēng",
-      "displayedMeaning": "summon, recruit; musical note",
+      "displayedMeaning": "the fourth note of the traditional five-note scale (sol)",
       "writtenSourceRank": 4086,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -158842,7 +158842,7 @@
         "Common"
       ],
       "displayedPinyin": "biào / biāo",
-      "displayedMeaning": "throw out; push out; strike",
+      "displayedMeaning": "to bind tightly; to cling to; to compete; to strike",
       "writtenSourceRank": null,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -162935,7 +162935,7 @@
         "Simplified"
       ],
       "displayedPinyin": "dòu / dǒu",
-      "displayedMeaning": "a dipper; unit of volume (ten 升 or litres); 8th lunar mansion, determinative star φ Sagittarii",
+      "displayedMeaning": "to fight; to struggle; to contend",
       "writtenSourceRank": 580,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -168929,7 +168929,7 @@
         "Common"
       ],
       "displayedPinyin": "biāo / sháo",
-      "displayedMeaning": "handle of cup, ladle, spoon; name of a constellation (the handle of the Big Dipper)",
+      "displayedMeaning": "handle of a spoon or ladle; the handle stars of the Big Dipper",
       "writtenSourceRank": 5690,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -170458,7 +170458,7 @@
         "Common"
       ],
       "displayedPinyin": "tuó / duò",
-      "displayedMeaning": "large tie-beams",
+      "displayedMeaning": "large roof beam; girder",
       "writtenSourceRank": 6974,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -170572,7 +170572,7 @@
         "Common"
       ],
       "displayedPinyin": "bǎi / bó / bò",
-      "displayedMeaning": "cypress, cedar",
+      "displayedMeaning": "cypress; cedar",
       "writtenSourceRank": 1596,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -180020,7 +180020,7 @@
         "Common"
       ],
       "displayedPinyin": "xū / hū / chuā",
-      "displayedMeaning": "sudden, abrupt, quick",
+      "displayedMeaning": "sudden; abrupt; quick",
       "writtenSourceRank": null,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -183913,7 +183913,7 @@
         "Common"
       ],
       "displayedPinyin": "fán / fàn",
-      "displayedMeaning": "overflow, flood, inundate",
+      "displayedMeaning": "used in personal names and surnames",
       "writtenSourceRank": null,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -183942,7 +183942,7 @@
         "Common"
       ],
       "displayedPinyin": "jiǔ / guǐ",
-      "displayedMeaning": "spring",
+      "displayedMeaning": "used in the names of East Jiu and West Jiu lakes in Yixing",
       "writtenSourceRank": null,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -185068,7 +185068,7 @@
         "Simplified"
       ],
       "displayedPinyin": "shěn / chén",
-      "displayedMeaning": "sink, submerge; addicted to; surname",
+      "displayedMeaning": "surname Shen; short for Shenyang (沈阳 / 瀋陽)",
       "writtenSourceRank": 1681,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -185241,7 +185241,7 @@
         "Common"
       ],
       "displayedPinyin": "dá / tà",
-      "displayedMeaning": "connected, joined; repeated",
+      "displayedMeaning": "a pile or pad of sheets (classifier)",
       "writtenSourceRank": 3806,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -203111,7 +203111,7 @@
         "Common"
       ],
       "displayedPinyin": "chèng / chēng",
-      "displayedMeaning": "",
+      "displayedMeaning": "slanting pillar; crossbar between the legs of a table or chair",
       "writtenSourceRank": null,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -212236,7 +212236,7 @@
         "Common"
       ],
       "displayedPinyin": "shē / yú",
-      "displayedMeaning": "reclaimed field",
+      "displayedMeaning": "slash-and-burn agriculture",
       "writtenSourceRank": null,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -218433,7 +218433,7 @@
         "Common"
       ],
       "displayedPinyin": "miàn / miǎn",
-      "displayedMeaning": "to look askance; looking dull",
+      "displayedMeaning": "to look askance; to look sideways",
       "writtenSourceRank": 6853,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -220693,7 +220693,7 @@
         "Traditional"
       ],
       "displayedPinyin": "liào / liǎo",
-      "displayedMeaning": "bright, clear; clear-sighted",
+      "displayedMeaning": "to look from afar (as in 瞭望); clear-sighted",
       "writtenSourceRank": 4345,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -221809,7 +221809,7 @@
         "Common"
       ],
       "displayedPinyin": "huā / huò / xū",
-      "displayedMeaning": "the sound of flaying, separating skin and bone; the sound of flying quickly, whooshing",
+      "displayedMeaning": "whoosh; cracking sound; sound of something flying quickly",
       "writtenSourceRank": 5216,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -223650,7 +223650,7 @@
         "Common"
       ],
       "displayedPinyin": "zhóu / dú",
-      "displayedMeaning": "stone roller used to level fields",
+      "displayedMeaning": "stone roller used for threshing grain or leveling ground",
       "writtenSourceRank": 5540,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -239653,7 +239653,7 @@
         "Traditional"
       ],
       "displayedPinyin": "běng / bēng",
-      "displayedMeaning": "bind, draw firmly, strap",
+      "displayedMeaning": "to keep a taut or stern face",
       "writtenSourceRank": 8962,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -247758,7 +247758,7 @@
         "Common"
       ],
       "displayedPinyin": "bà / pá / pā",
-      "displayedMeaning": "rake",
+      "displayedMeaning": "harrow; to harrow",
       "writtenSourceRank": 4126,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -248583,7 +248583,7 @@
         "Common"
       ],
       "displayedPinyin": "guō / guā",
-      "displayedMeaning": "clamor, din, hubbub",
+      "displayedMeaning": "clamor; din; hubbub; to be noisy",
       "writtenSourceRank": 5079,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -255424,7 +255424,7 @@
         "Simplified"
       ],
       "displayedPinyin": "shě / shè",
-      "displayedMeaning": "house, dwelling; dwell, reside",
+      "displayedMeaning": "to give up; to abandon; to give alms",
       "writtenSourceRank": 1344,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -257278,7 +257278,7 @@
         "Common"
       ],
       "displayedPinyin": "xiōng / qiōng",
-      "displayedMeaning": "a kind of herb",
+      "displayedMeaning": "a medicinal herb (as in 川芎 and 芎藭)",
       "writtenSourceRank": 5116,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -257452,7 +257452,7 @@
         "Common"
       ],
       "displayedPinyin": "bǐ / pí",
-      "displayedMeaning": "Malva sylvestris",
+      "displayedMeaning": "pyrene (an organic compound)",
       "writtenSourceRank": 6550,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -259038,7 +259038,7 @@
         "Common"
       ],
       "displayedPinyin": "níng / zhù",
-      "displayedMeaning": "China grass, ramie (Boehmeria nivea)",
+      "displayedMeaning": "limonene; used in 薺薴 / 荠苧",
       "writtenSourceRank": 7800,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -263053,7 +263053,7 @@
         "Common"
       ],
       "displayedPinyin": "zū / jū",
-      "displayedMeaning": "salted or pickled vegetables",
+      "displayedMeaning": "salted or pickled vegetables; to mince; marshland",
       "writtenSourceRank": 5606,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -263350,7 +263350,7 @@
         "Common"
       ],
       "displayedPinyin": "wěi / wēi",
-      "displayedMeaning": "wither, wilt",
+      "displayedMeaning": "to wither; to wilt; to decline; spiritless",
       "writtenSourceRank": 2757,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -263980,7 +263980,7 @@
         "Traditional"
       ],
       "displayedPinyin": "zhù / zhe / zhāo / zháo / zhuó",
-      "displayedMeaning": "manifest; (Cant.) to wear",
+      "displayedMeaning": "manifest; outstanding; to make known; to write; book",
       "writtenSourceRank": 777,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -266690,7 +266690,7 @@
         "Common"
       ],
       "displayedPinyin": "bō / fān / fán",
-      "displayedMeaning": "foreign things",
+      "displayedMeaning": "used in 吐蕃, the historical Tibetan kingdom",
       "writtenSourceRank": 3646,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -267488,7 +267488,7 @@
         "Common"
       ],
       "displayedPinyin": "báo / bó / bò",
-      "displayedMeaning": "thin, slight, weak; poor, stingy",
+      "displayedMeaning": "thin; weak; light; infertile; cold in manner",
       "writtenSourceRank": 1433,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -277107,7 +277107,7 @@
         "Common"
       ],
       "displayedPinyin": "qiā / jiá",
-      "displayedMeaning": "lined garment",
+      "displayedMeaning": "used in 袷袢, a long robe worn by some Central Asian peoples",
       "writtenSourceRank": 5322,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -283594,7 +283594,7 @@
         "Traditional"
       ],
       "displayedPinyin": "fěng / fèng",
-      "displayedMeaning": "recite, incant; satirize",
+      "displayedMeaning": "to recite; to satirize; to mock",
       "writtenSourceRank": null,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -284521,7 +284521,7 @@
         "Traditional"
       ],
       "displayedPinyin": "shí / shì / zhì",
-      "displayedMeaning": "recognize, understand, know",
+      "displayedMeaning": "to recognize; to understand; to know; knowledge",
       "writtenSourceRank": 6345,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -285932,7 +285932,7 @@
         "Simplified"
       ],
       "displayedPinyin": "fěng / fèng",
-      "displayedMeaning": "recite, incant; satirize",
+      "displayedMeaning": "to recite; to satirize; to mock",
       "writtenSourceRank": 2322,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -286202,7 +286202,7 @@
         "Simplified"
       ],
       "displayedPinyin": "shí / shì / zhì",
-      "displayedMeaning": "recognize, understand, know",
+      "displayedMeaning": "to recognize; to understand; to know; knowledge",
       "writtenSourceRank": 340,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -295431,7 +295431,7 @@
         "Common"
       ],
       "displayedPinyin": "diē / dié",
-      "displayedMeaning": "stumble, slip, fall down; stamp",
+      "displayedMeaning": "to stumble; to slip; to fall; to drop",
       "writtenSourceRank": 1590,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -297563,7 +297563,7 @@
         "Traditional"
       ],
       "displayedPinyin": "pán / mán",
-      "displayedMeaning": "to jump over; to limp",
+      "displayedMeaning": "to limp; to stagger (as in 蹣跚)",
       "writtenSourceRank": 8097,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -297720,7 +297720,7 @@
         "Common"
       ],
       "displayedPinyin": "dēng / dèng",
-      "displayedMeaning": "step on, tread on; lose energy",
+      "displayedMeaning": "to step on; to tread on; to put on shoes or trousers",
       "writtenSourceRank": 3349,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -303487,7 +303487,7 @@
         "Simplified"
       ],
       "displayedPinyin": "shì / kuò",
-      "displayedMeaning": "go, reach; appropriate, suitable",
+      "displayedMeaning": "to go; to reach; appropriate; suitable; comfortable",
       "writtenSourceRank": 663,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -307673,7 +307673,7 @@
         "Common"
       ],
       "displayedPinyin": "dōu / dū",
-      "displayedMeaning": "metropolis, capital; all, the whole; elegant, refined",
+      "displayedMeaning": "all; both; entirely; even; already",
       "writtenSourceRank": 68,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -310165,7 +310165,7 @@
         "Traditional"
       ],
       "displayedPinyin": "fā / pò / pō",
-      "displayedMeaning": "to brew for the second time",
+      "displayedMeaning": "to ferment (as in 醱酵)",
       "writtenSourceRank": 8931,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -310625,7 +310625,7 @@
         "Traditional"
       ],
       "displayedPinyin": "xī / lí",
-      "displayedMeaning": "manage, control; thousandth part of tael",
+      "displayedMeaning": "good fortune; auspiciousness (as in 禧)",
       "writtenSourceRank": 6670,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -325980,7 +325980,7 @@
         "Common"
       ],
       "displayedPinyin": "dī / tí",
-      "displayedMeaning": "dike, embankment",
+      "displayedMeaning": "dike; embankment",
       "writtenSourceRank": 7591,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -331072,7 +331072,7 @@
         "Traditional"
       ],
       "displayedPinyin": "pō / pǒ",
-      "displayedMeaning": "lean one side; very, rather",
+      "displayedMeaning": "to lean to one side; inclined; very; rather",
       "writtenSourceRank": 6800,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -350369,7 +350369,7 @@
         "Common"
       ],
       "displayedPinyin": "páo / biāo",
-      "displayedMeaning": "till, plow",
+      "displayedMeaning": "a kind of deer (archaic)",
       "writtenSourceRank": 7558,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -354546,7 +354546,7 @@
         "Common"
       ],
       "displayedPinyin": "bo / bǔ / bó",
-      "displayedMeaning": "fortune telling; prophesy",
+      "displayedMeaning": "used in 萝卜 / 蘿蔔 (radish)",
       "writtenSourceRank": 1979,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -355795,7 +355795,7 @@
         "Common"
       ],
       "displayedPinyin": "dòu / dǒu",
-      "displayedMeaning": "a dipper; unit of volume (ten 升 or litres); 8th lunar mansion, determinative star φ Sagittarii",
+      "displayedMeaning": "to fight; to struggle; to contend",
       "writtenSourceRank": 580,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -363281,7 +363281,7 @@
         "Simplified"
       ],
       "displayedPinyin": "le / liǎo / liào",
-      "displayedMeaning": "to finish; particle of completed action",
+      "displayedMeaning": "particle of completed action",
       "writtenSourceRank": 5,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -370163,7 +370163,7 @@
         "Simplified"
       ],
       "displayedPinyin": "bo / bǔ / bó",
-      "displayedMeaning": "fortune telling; prophesy",
+      "displayedMeaning": "used in 萝卜 / 蘿蔔 (radish)",
       "writtenSourceRank": 1979,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -371792,7 +371792,7 @@
         "Common"
       ],
       "displayedPinyin": "xiá / jiǎ",
-      "displayedMeaning": "false",
+      "displayedMeaning": "used in personal names and surnames",
       "writtenSourceRank": null,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -380544,7 +380544,7 @@
         "Common"
       ],
       "displayedPinyin": "chà / chā / chāi / cī",
-      "displayedMeaning": "to differ; different, wrong; nearly, almost; an officer",
+      "displayedMeaning": "different; wrong; lacking; inferior; nearly",
       "writtenSourceRank": 732,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -383345,7 +383345,7 @@
         "Traditional"
       ],
       "displayedPinyin": "zhǐ / zhēng",
-      "displayedMeaning": "summon, recruit; musical note",
+      "displayedMeaning": "the fourth note of the traditional five-note scale (sol)",
       "writtenSourceRank": 4086,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -386478,7 +386478,7 @@
         "Simplified"
       ],
       "displayedPinyin": "dòu / dǒu",
-      "displayedMeaning": "a dipper; unit of volume (ten 升 or litres); 8th lunar mansion, determinative star φ Sagittarii",
+      "displayedMeaning": "to fight; to struggle; to contend",
       "writtenSourceRank": 580,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -391312,7 +391312,7 @@
         "Common"
       ],
       "displayedPinyin": "fán / fàn",
-      "displayedMeaning": "overflow, flood, inundate",
+      "displayedMeaning": "used in personal names and surnames",
       "writtenSourceRank": null,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -391341,7 +391341,7 @@
         "Common"
       ],
       "displayedPinyin": "jiǔ / guǐ",
-      "displayedMeaning": "spring",
+      "displayedMeaning": "used in the names of East Jiu and West Jiu lakes in Yixing",
       "writtenSourceRank": null,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -391571,7 +391571,7 @@
         "Common"
       ],
       "displayedPinyin": "dá / tà",
-      "displayedMeaning": "connected, joined; repeated",
+      "displayedMeaning": "a pile or pad of sheets (classifier)",
       "writtenSourceRank": 3806,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -393620,7 +393620,7 @@
         "Common"
       ],
       "displayedPinyin": "chèng / chēng",
-      "displayedMeaning": "",
+      "displayedMeaning": "slanting pillar; crossbar between the legs of a table or chair",
       "writtenSourceRank": null,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -401904,7 +401904,7 @@
         "Simplified"
       ],
       "displayedPinyin": "shě / shè",
-      "displayedMeaning": "house, dwelling; dwell, reside",
+      "displayedMeaning": "to give up; to abandon; to give alms",
       "writtenSourceRank": 1344,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -402995,7 +402995,7 @@
         "Traditional"
       ],
       "displayedPinyin": "zhù / zhe / zhāo / zháo / zhuó",
-      "displayedMeaning": "manifest; (Cant.) to wear",
+      "displayedMeaning": "manifest; outstanding; to make known; to write; book",
       "writtenSourceRank": 777,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -403351,7 +403351,7 @@
         "Common"
       ],
       "displayedPinyin": "báo / bó / bò",
-      "displayedMeaning": "thin, slight, weak; poor, stingy",
+      "displayedMeaning": "thin; weak; light; infertile; cold in manner",
       "writtenSourceRank": 1433,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -408575,7 +408575,7 @@
         "Common"
       ],
       "displayedPinyin": "dōu / dū",
-      "displayedMeaning": "metropolis, capital; all, the whole; elegant, refined",
+      "displayedMeaning": "all; both; entirely; even; already",
       "writtenSourceRank": 68,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [
@@ -412871,7 +412871,7 @@
         "Common"
       ],
       "displayedPinyin": "páo / biāo",
-      "displayedMeaning": "till, plow",
+      "displayedMeaning": "a kind of deer (archaic)",
       "writtenSourceRank": 7558,
       "status": "dictionary-headword-readings-present",
       "dictionaryEntryIds": [

@@ -185,7 +185,10 @@ async function build() {
         ? []
         : reviewPronunciationNotes(effectivePinyin, evidence).map(note =>
           applyWordingReview(row[0], evidence.find(value => value.id === note.entryId), note, wordingReviews));
-      const split = entry ? cardReadingSplit(entry.hanzi, entry.pinyin, entry.meaning) : null;
+      // Cards may already lead with a single reading's translation. The complete
+      // All readings split still binds the exact imported combined definition;
+      // feeding the card preview back into that guard creates false failures.
+      const split = entry ? cardReadingSplit(entry.hanzi, entry.pinyin, row[2]) : null;
       const groups = split ? store.groupReadingMeanings(split) : null;
       const recordedReadings = effectivePinyin.split('/').map(value => value.trim()).filter(Boolean);
       const reviewed = store.readingMeanings(row[0]);

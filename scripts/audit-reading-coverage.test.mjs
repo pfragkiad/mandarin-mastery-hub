@@ -1,6 +1,16 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+import { readFileSync } from 'node:fs';
 import { applyWordingReview, compareReadings, numberedReading, parseDictionary, reviewPronunciationNotes, scopeFlags } from './audit-reading-coverage.mjs';
+
+test('audits the complete reading split independently of a single-reading card preview', () => {
+  const report = JSON.parse(readFileSync(new URL('../reports/character-reading-coverage.json', import.meta.url), 'utf8'));
+  const entry = report.format.find(item => item.id === 'Characters:差');
+  assert.notEqual(entry.entryMeaning, entry.rawMeaning);
+  assert.equal(entry.status, 'reviewed-split-displays');
+  assert(entry.lines.some(line => line.readings.includes('chā') && line.meaning.includes('difference')));
+  assert.equal(report.format.filter(item => item.status !== 'reviewed-split-displays').length, 0);
+});
 
 test('preserves tones, including neutral readings, while agreeing on ü/u: and Unicode composition', () => {
   assert.equal(numberedReading('nǚ'), 'nu:3');

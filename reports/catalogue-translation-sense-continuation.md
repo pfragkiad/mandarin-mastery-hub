@@ -146,3 +146,10 @@ headword-reading bindings and zero format problems against its pinned source.
 
 This report records the reviewed continuation against d1982092; later repository
 commits do not change its audit baseline.
+
+Before pushing, remote changes through ee288be0 were merged without rewriting
+history. The coverage audit now checks complete reading splits against the source
+combined definition independently of the newer single-reading card preview.
+Post-merge verification passed 90 affected UI/data tests, 12 coverage tests,
+TypeScript and the production build using the committed Vite 8.1.5. Concurrent
+local dependency edits are excluded from this continuation.
