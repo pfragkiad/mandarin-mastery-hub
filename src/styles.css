@@ -4976,6 +4976,10 @@ html:root .lesson-hint-word > .lesson-hint-word-arrow svg { width: 16px; height:
 .lesson-hint-word-label :is(.word-hsk-id, .lesson-hint-pill) { padding: 0 6px; }
 .lesson-hint-word-label .component-reuse-label { padding: 0; font-weight: 500; }
 .lesson-hint-word-row { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: start; gap: 8px; }
+/* Without a repeated glyph, readings and meanings use the entire small-card row. */
+.lesson-hint-word .lesson-hint-word-row:not(:has(.lesson-hint-word-hanzi)) { grid-template-columns: minmax(0, 1fr); grid-template-areas: none; }
+.lesson-hint-word .lesson-hint-word-row:not(:has(.lesson-hint-word-hanzi)) .lesson-hint-word-facts { display: flex; width: 100%; }
+.lesson-hint-word .lesson-hint-word-row:not(:has(.lesson-hint-word-hanzi)) :is(.lesson-hint-word-pronunciation, .lesson-hint-word-meaning) { grid-area: auto; }
 .lesson-hint-word-facts { display: flex; align-items: center; flex-wrap: wrap; gap: 2px 8px; min-width: 0; }
 .lesson-hint-word-pronunciation { display: inline-flex; align-items: center; flex-wrap: wrap; min-width: 0; }
 /* fitDetailExample tries the shared small text steps first, then moves the entire facts
