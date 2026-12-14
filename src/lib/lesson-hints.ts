@@ -45,6 +45,12 @@ export type LessonGlyphHint = {
 const ORDER: LibraryKind[] = ['Characters', 'Components', 'Radicals'];
 const KINDS = new Set<LibraryKind>(ORDER);
 
+/** Only a single-character entry may reuse the hero's exact displayed reading/audio.
+ * Different tones, missing readings and longer words retain their own controls. */
+export function hintReadingMatchesHero(glyph: string, reading: string, heroReading: string): boolean {
+  return Array.from(glyph).length === 1 && Boolean(reading.trim()) && reading.trim() === heroReading.trim();
+}
+
 function hintForEntry(kind: LibraryKind, entry: ReturnType<typeof libraryEntries>[number], includeTraditional: boolean, rankSource: RankSource = 'written'): LessonGlyphHint {
   const glyph = entry.hanzi;
   const row = (kind === 'Characters' ? catalog.characters : kind === 'Components' ? catalog.components : catalog.radicals).find(item => item[0] === glyph);

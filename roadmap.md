@@ -1260,3 +1260,12 @@
 - [x] Accept the configured access code without the obsolete minimum/entropy restriction.
 - [x] Keep access-code messages neutral and free of character counts; six focused tests and live unlock/lock verification pass.
 - [x] Move Admin access into its own section immediately before License information; verified in Preferences.
+
+## Translation-sense continuation verification
+- [x] Confirm checkout includes main through 3ab2deb4 without changing dependencies.
+- [x] Check desktop/small-screen previews, counts, expansion, metadata and independent audio for 艮、和、得、当、行、了、的、着 and 唫 yín; 42 expansions and 18 natural recording playbacks pass, with 38 flags preserved.
+- [x] Run focused review/presentation tests and record findings in reports/translation-sense-frontend-verification.md, including checkout-hash and older 车 test caveats.
+- [x] Check merged review compatibility with primary Unihan-split previews and related-character paired readings, including 发 and 干; 16 compatibility tests and six real headings pass.
+- [x] Hide duplicated pinyin/audio in single-character hint entries only when their displayed reading matches the hint hero; preserve different readings, additional-reading pills and multi-character word rows. Three rule tests, 28 hint interactions and 就/觉 at both widths pass.
+- [x] Move reading-wide Taiwan labels out of pinyin into cyan translation usage pills, preserving exact regional scope; 会/和/唫 verified at both widths, 32 review/meaning tests pass.
+- [x] Investigate the apparent duplicate 会 entry: huì's final sense records Taiwan huǐ, and huǐ is an independently recorded regional reading of that shared meaning; no records or flags deleted.

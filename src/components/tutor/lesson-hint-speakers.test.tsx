@@ -122,14 +122,14 @@ describe('quick-card speakers', () => {
 
   // Owner rule (2026-11-30): the heading never repeats a translation, even when every
   // small card below records the exact same text — the cards are the only meaning line.
-  it('keeps pinyin plus translation on every small card and shows no translation in the heading', () => {
+  it('reuses matching hero readings while retaining each small card translation', () => {
     const card = openPopupFor('半', '半');
     expect(card.querySelector('.lesson-hint-common-meaning')).toBeNull();
     expect(card.querySelector('.lesson-hint-head .lesson-hint-meaning')).toBeNull();
     const rows = Array.from(card.querySelectorAll<HTMLElement>('.lesson-hint-word'));
     expect(rows.map(row => row.querySelector('.lesson-hint-word-label > span:first-child')?.textContent)).toEqual(['As a word', 'As a character', 'As a component']);
     for (const row of rows) {
-      expect(row.querySelector('.pinyin')?.textContent).toBe('bàn');
+      expect(row.querySelector('.pinyin')).toBeNull();
       expect(row.querySelector('.lesson-hint-word-meaning')?.textContent).toBe('half');
     }
   });
@@ -167,10 +167,12 @@ describe('quick-card speakers', () => {
     expect(link.getAttribute('data-search')).toContain('jintian');
   });
 
-  it('speaks a kind row from that exact record reading', () => {
+  it('speaks a reused kind reading from the hero without losing the exact record link', () => {
     const card = openPopupFor('今');
     const row = wordRow(card, 'As a character')!;
-    fireEvent.click(within(row).getByRole('button', { name: 'Listen to 今 jīn' }));
+    const head = card.querySelector<HTMLElement>('.lesson-hint-head');
+    if (!head) throw new Error('Missing hint hero');
+    fireEvent.click(within(head).getByRole('button', { name: 'Listen to 今 jīn' }));
     // playCharacter takes (spoken, slow, reading) — the row's own recorded reading, not the word's.
     expect(vi.mocked(catalogStore.playCharacter).mock.calls[0]).toEqual(['今', false, 'jīn']);
     const link = row.querySelector('a.lesson-hint-word-target')!;

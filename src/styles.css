@@ -7264,7 +7264,6 @@ html:root button.reading-translation-trigger.reading-translation-trigger { displ
 .reading-accordion-item > [role='region'] { grid-column: 3; min-width: 0; }
 .reading-translation-content { padding: 2px calc(var(--readings-action-size) + 8px) 4px 8px; }
 .reading-translation-metadata { grid-column: 3; min-width: 0; }
-.readings-popup-list .reading-region { margin-left: 4px; }
 .translation-senses { margin: 0; padding: 0; list-style: none; font-size: var(--small-card-meaning-size); line-height: var(--small-card-meaning-line); }
 .translation-senses > li { display: grid; grid-template-columns: 3ch minmax(0, 1fr); gap: 12px; margin-block: 10px; text-align: left; }
 .translation-sense-number { text-align: center; align-self: start; font-variant-numeric: tabular-nums; color: var(--muted-foreground); }
@@ -7274,6 +7273,9 @@ html:root button.reading-translation-trigger.reading-translation-trigger { displ
 .translation-senses > li::marker { color: var(--muted-foreground); }
 /* Reuse the recorded-style pill, keeping longer source labels readable on narrow forms. */
 html:root .translation-qualifier.word-hsk-id { display: inline; white-space: normal; font-weight: 500; font-style: normal; letter-spacing: 0; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+/* Regional usage keeps the shared pill shape, with the existing cyan ink. A short
+   pronunciation annotation and its speaker stay together rather than splitting the border. */
+html:root .translation-qualifier.word-hsk-id.translation-region { display: inline-flex; align-items: center; white-space: nowrap; color: var(--sound-link); border-color: color-mix(in oklab, var(--sound-link) 40%, transparent); }
 /* A reading inside a label chip keeps the chip's height: its speaker drops the usual
    bordered capsule and shrinks to the chip's line, so it never overlaps the chip outline. */
 html:root .translation-qualifier.translation-qualifier .tile-speaker { width: 18px; min-width: 18px; height: 18px; margin: 0 0 0 3px; padding: 0; border: 0; background: none; vertical-align: middle; }

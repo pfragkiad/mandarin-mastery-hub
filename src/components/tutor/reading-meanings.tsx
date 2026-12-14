@@ -53,7 +53,10 @@ export function ReadingMeanings({ items, speaker, className, translationPopup = 
       const exact = matchingReviewedTranslation(reviewed?.[group.reading], group.reading, meanings);
       const metadata = exact ? [...exact.pronunciationNotes, ...exact.measure_words, ...(exact.catalogueNotes ?? [])].sort((a, b) => a.sourceUnit - b.sourceUnit) : [];
       const senses = groupedTranslationSenses(meanings, exact ?? undefined, group.reading);
-      const sense = ({ glosses, notes, labels }: TranslationSense) => <>
+      const sense = ({ glosses, notes, labels }: TranslationSense, firstSense = false) => <>
+        {/* Reading-wide regional scope belongs with usage, never inside the pinyin label.
+            Sense-specific Taiwan notes remain attached only to their own meanings. */}
+        {firstSense && exact?.region === 'tw' && <><span lang="en" className="word-hsk-id phrase-style-pill translation-qualifier translation-region">Taiwan</span> </>}
         {labels?.map(label => <Fragment key={label}><span className="word-hsk-id phrase-style-pill translation-qualifier">{label}</span> </Fragment>)}
         {glosses.map(({ text, source, originalText }, index) => {
           const pointer = group.items[source]?.parts?.find(part => part.text === (originalText ?? text));
@@ -63,15 +66,15 @@ export function ReadingMeanings({ items, speaker, className, translationPopup = 
       </>;
       const first = senses[0];
       return <AccordionItem value={group.reading} className="reading-meaning reading-accordion-item" key={group.reading}>
-      <span className="reading-meaning-label"><span className="reading-meaning-reading"><span className="pinyin" lang="zh-Latn-pinyin">{group.reading}{exact?.region === 'tw' && <span lang="en" className="phrase-style-pill reading-region">Taiwan</span>}</span><span className="reading-meaning-audio">{speaker?.(group.reading)}</span></span></span>
+      <span className="reading-meaning-label"><span className="reading-meaning-reading"><span className="pinyin" lang="zh-Latn-pinyin">{group.reading}</span><span className="reading-meaning-audio">{speaker?.(group.reading)}</span></span></span>
       {first && senses.length > 1 ? <>
         {/* The count sits in the trigger's own right-hand track beside the chevron, so it
             never wraps under the preview; the closed preview is clamped by CSS. */}
-        <AccordionTrigger className="reading-translation-trigger" aria-label={`Translations for ${group.reading}`}><span className="reading-first-sense"><span className="translation-sense-number">1</span><span className="translation-sense-text">{sense(first)}</span></span><span className="reading-more-cell"><span className="more-readings-badge reading-more-senses">+{senses.length - 1} more</span></span></AccordionTrigger>
+        <AccordionTrigger className="reading-translation-trigger" aria-label={`Translations for ${group.reading}`}><span className="reading-first-sense"><span className="translation-sense-number">1</span><span className="translation-sense-text">{sense(first, true)}</span></span><span className="reading-more-cell"><span className="more-readings-badge reading-more-senses">+{senses.length - 1} more</span></span></AccordionTrigger>
         <AccordionContent className="reading-translation-content">
           <ol className="translation-senses" start={2}>{senses.slice(1).map((item, index) => <li key={index}><span className="translation-sense-number">{index + 2}</span><span className="translation-sense-text">{sense(item)}</span></li>)}</ol>
         </AccordionContent>
-      </> : first && <span className="reading-first-sense reading-single-sense">{/* Empty number cell: text shares the numbered rows' left edge. */}<span className="translation-sense-number" aria-hidden="true"/><span className="translation-sense-text">{sense(first)}</span></span>}
+      </> : first && <span className="reading-first-sense reading-single-sense">{/* Empty number cell: text shares the numbered rows' left edge. */}<span className="translation-sense-number" aria-hidden="true"/><span className="translation-sense-text">{sense(first, true)}</span></span>}
       {metadata.length > 0 && <span className="reading-translation-content reading-translation-metadata">{metadata.map((note, index) => <Fragment key={index}>{index > 0 && '; '}<MeaningText text={note.text}/></Fragment>)}</span>}
     </AccordionItem>; })}
   </Accordion>;

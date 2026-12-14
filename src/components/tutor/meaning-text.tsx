@@ -72,10 +72,11 @@ export function MeaningText({ text, sentence = false, qualifierPills = false }: 
     const qualifier = qualifierPills
       ? translationQualifier(part, parts.slice(0, index).join('')) ?? (parts.slice(index + 1).join('').trim() ? null : pronunciationNote(part))
       : null;
-    const content = meaningReadings(qualifier ?? part).map((piece, i) => piece.reading
+    const regional = qualifier !== null && /^Taiwan(?:\s|$)/i.test(qualifier);
+    const content = meaningReadings(qualifier === 'Taiwan reading' ? 'Taiwan' : qualifier ?? part).map((piece, i) => piece.reading
       ? <MeaningReading key={i} reading={piece.reading} glyph={piece.glyph ?? ''} bare={qualifier !== null}/>
       : piece.text);
-    if (qualifier !== null) return <span key={index} className="word-hsk-id phrase-style-pill translation-qualifier">{content}</span>;
+    if (qualifier !== null) return <span key={index} className={`word-hsk-id phrase-style-pill translation-qualifier${regional ? ' translation-region' : ''}`}>{content}</span>;
     return /^component form of/i.test(part) || /^[（(]/.test(part)
       ? <em key={index} className="italic">{content}</em>
       : <Fragment key={index}>{content}</Fragment>;

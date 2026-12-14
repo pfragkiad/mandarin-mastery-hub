@@ -1,5 +1,18 @@
 import { describe, expect, it } from 'vitest';
-import { lessonGlyphHint, lessonGlyphHintById, lessonGlyphHints } from './lesson-hints';
+import { hintReadingMatchesHero, lessonGlyphHint, lessonGlyphHintById, lessonGlyphHints } from './lesson-hints';
+
+describe('hint reading reuse', () => {
+  it('reuses the hero pronunciation for an exact single-character reading', () => {
+    expect(hintReadingMatchesHero('就', 'jiù', 'jiù')).toBe(true);
+  });
+  it('keeps a different single-character reading independently pronounceable', () => {
+    expect(hintReadingMatchesHero('觉', 'jué', 'jiào')).toBe(false);
+    expect(hintReadingMatchesHero('就', '', '')).toBe(false);
+  });
+  it('never removes pronunciation from a multi-character word', () => {
+    expect(hintReadingMatchesHero('今天', 'jīntiān', 'jīntiān')).toBe(false);
+  });
+});
 
 describe('lessonGlyphHint', () => {
   it('uses the exact Characters record before a radical card of the same form', () => {

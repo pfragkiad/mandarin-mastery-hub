@@ -1,5 +1,9 @@
 # Audit and review reports
 
+[Frontend verification after 3ab2deb4](translation-sense-frontend-verification.md)
+records desktop/small-screen sense checks, compatibility with primary Unihan and
+related-character cards, the matching hint-reading cleanup, tests and audit caveats.
+
 [2026-12-14 continuation](catalogue-translation-sense-continuation.md) summarizes
 the full guideline review after pulling d1982092. Its
 [changes-only JSON](catalogue-translation-sense-changes.json) excludes unchanged

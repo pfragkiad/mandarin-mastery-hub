@@ -5,17 +5,17 @@ import { Link, useLocation } from '@tanstack/react-router';
 import { ChevronRight, X } from 'lucide-react';
 import { Popover, PopoverAnchor, PopoverContent } from '@/components/ui/popover';
 import { detailTrail, historyEntry, rememberSoundDetail } from '@/lib/detail-trail';
-import { lessonGlyphHint, lessonGlyphHintById, lessonGlyphHints, type LessonGlyphHint } from '@/lib/lesson-hints';
+import { hintReadingMatchesHero, lessonGlyphHint, lessonGlyphHintById, lessonGlyphHints, type LessonGlyphHint } from '@/lib/lesson-hints';
 import { vocabularyKind, type Word } from '@/lib/mandarin';
 import { wordInk } from '@/lib/card-ink';
 import { useSentenceWords } from './use-sentence-words';
 import { useWorkspace } from './workspace';
-import { GlyphReadingSpeaker, MultiReadingSpeakers, isMultiReading } from './reading-speakers';
+import { GlyphReadingSpeaker, MoreReadingsBadge, MultiReadingSpeakers, isMultiReading } from './reading-speakers';
 import { ExamplePronunciation } from './example-pronunciation';
 import { MeaningText } from './meaning-text';
 import { PairedReadings } from './paired-readings';
 import { pairedReadingRows } from '@/lib/meaning-pointers';
-import { catalog } from '@/lib/catalog-store';
+import { catalog, primaryReadings } from '@/lib/catalog-store';
 import { libraryEntries } from '@/lib/character-library';
 import { UsageLabel } from './usage-label';
 import { kindRankSource, parseRankSource } from '@/lib/usage-frequency';
@@ -252,6 +252,8 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
   // "As a word" row folds into the head. Multi-character words keep the glyph head and an
   // "In the word" row, since the head then describes a different record than the word.
   const wordLeads = word != null && Array.from(word.hanzi).length === 1 && word.hanzi === glyph;
+  // Compare the actual primary reading printed in the hero, not its full hidden inventory.
+  const heroReading = wordLeads && word ? word.pinyin : hint?.pinyin ? primaryReadings(hint.spoken, hint.pinyin).pinyin : '';
   const headInk = wordLeads && wordHanziInk ? wordHanziInk : hint?.ink ?? '';
   // A breakdown part passes the radical(s) resolved for that exact occurrence (owner's declared
   // radical, or every recorded candidate when nothing narrows them); otherwise the record's own.
@@ -342,6 +344,7 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
       {matchingWords.map(entry => {
         // The hero already identifies this glyph; only a longer word needs its own Hanzi.
         const showWordHanzi = Array.from(entry.hanzi).length > 1;
+        const reuseHeroReading = hintReadingMatchesHero(entry.hanzi, entry.pinyin, heroReading);
         const entryInk = wordInk({ hanzi: entry.hanzi }) === 'card-ink-radical' ? 'card-ink-radical' : '';
         const current = wordIsCurrent(entry);
         return <DetailExampleReference key={entry.search.word} className={`lesson-hint-word${current ? ' is-current' : ''}`}>
@@ -353,17 +356,19 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
           <span className="lesson-hint-word-row">
             {showWordHanzi && <span lang="zh-CN" className={`lesson-hint-word-hanzi ${entryInk}`.trim()}>{entry.hanzi}</span>}
             <span className="lesson-hint-word-facts">
-              <span className="lesson-hint-word-pronunciation"><span className="pinyin">{entry.pinyin}</span>
+              {!reuseHeroReading && <span className="lesson-hint-word-pronunciation"><span className="pinyin">{entry.pinyin}</span>
                 {entry.pinyin && <ExamplePronunciation request={{ text: entry.hanzi, reading: entry.pinyin, audio: entry.audio ?? null }} label={entry.hanzi}/>}
-              </span>
+              </span>}
               {entry.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={entry.meaning}/></span>}
             </span>
           </span>
         </DetailExampleReference>;
       })}
       {allHints.map(row => {
-        // Each kind row always carries its own recorded reading and translation, including
-        // exact repetitions of the word row. A pure component's recorded name replaces pinyin.
+        // Matching single-character readings reuse the hero's speaker. Additional readings
+        // remain reachable through their badge; names and related-character pairs stay intact.
+        const primary = primaryReadings(row.spoken, row.pinyin);
+        const reuseHeroReading = !row.componentName && hintReadingMatchesHero(row.glyph, primary.pinyin, heroReading);
         const inlineReading = row.pinyin
           ? (isMultiReading(row.pinyin)
             ? <MultiReadingSpeakers spoken={row.spoken} reading={row.pinyin} variant="example"/>
@@ -390,7 +395,9 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
           <span className="lesson-hint-word-row">
             <span className="lesson-hint-word-facts">
               {paired ? <PairedReadings rows={paired} plain className="lesson-hint-paired" speaker={reading => <GlyphReadingSpeaker spoken={row.spoken} reading={reading} variant="example"/>}/> : <>
-              <span className="lesson-hint-word-pronunciation">{inlineReading}</span>
+              {reuseHeroReading
+                ? <MoreReadingsBadge count={primary.added} spoken={row.spoken} reading={row.pinyin}/>
+                : <span className="lesson-hint-word-pronunciation">{inlineReading}</span>}
               {row.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={row.meaning}/></span>}</>}
             </span>
           </span>
