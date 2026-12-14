@@ -11,6 +11,7 @@ imports; the application does not currently fetch or display them.
 | [howell/](howell/README.md) | English author interpretations, original PDF, extracted text and both MIT notices. |
 | [shuowen/](shuowen/README.md) | Original upstream archive containing individually identified Chinese JSON records, Apache-2.0 notice and source-format documentation. |
 | [translations/](translations/README.md) | Separate, newly AI-authored English Shuowen drafts, exact-source hashes and schema; original Chinese stays unchanged. |
+| [unihan/](unihan/README.md) | Unicode 17.0.0 `Unihan_Variants.txt` for strict form-variant suggestions (`kTraditionalVariant`, `kSimplifiedVariant`, `kZVariant`) on `no-exact-headword` characters without an existing `character-variants-v1.4.0.json` match. |
 | [.gitattributes](.gitattributes) | Prevents Git line-ending conversion of checksum-bound source files. |
 
 ## Acquire and verify

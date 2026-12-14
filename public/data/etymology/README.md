@@ -76,8 +76,12 @@ not a regeneration timestamp. There is intentionally no `verified` etymology fla
 | `no-exact-headword` | No imported entry has this exact headword. This does not mean the glyph has no history or meaning. |
 
 Every target has `historicalRoleVerified: false`. `relatedFormSuggestions` come
-only from the active, recorded written-form association file and retain its notes;
-they never copy an explanation onto another character. They remain suggestions
+from the active, recorded written-form association file (`character-variants-v1.4.0.json`)
+or, when a `no-exact-headword` character has no catalogue match there, from strict
+Unicode `Unihan_Variants.txt` form variants (`kTraditionalVariant`, `kSimplifiedVariant`,
+`kZVariant`). They retain their notes and never copy an explanation onto another
+character; `index.sourceHeadwords` routes source-only variant headwords (such as `爲`
+for `为` / `為`) to their shard for attributed display. They remain suggestions
 requiring review even for apparently ordinary simplified/traditional pairs.
 
 Examples to retain as integration checks:

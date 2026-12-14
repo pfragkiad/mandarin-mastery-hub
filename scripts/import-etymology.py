@@ -244,13 +244,36 @@ def association(target, entries):
             'historicalRoleVerified': False}
 
 
-def related_suggestions(snapshot, entries):
+def load_unihan_variants():
+    """Load strict form variants (kTraditionalVariant, kSimplifiedVariant, kZVariant) from Unihan."""
+    path = SOURCES / 'unihan/Unihan_Variants.txt'
+    raw = path.read_bytes()
+    variants = defaultdict(lambda: defaultdict(list))
+    for line in raw.decode('utf-8').splitlines():
+        if not line or line.startswith('#'):
+            continue
+        parts = line.split('\t')
+        if len(parts) < 3 or parts[1] not in ('kTraditionalVariant', 'kSimplifiedVariant', 'kZVariant'):
+            continue
+        glyph = chr(int(parts[0][2:], 16))
+        targets = [chr(int(token.split('<')[0][2:], 16)) for token in parts[2].split()]
+        for target in targets:
+            if target not in variants[glyph][parts[1]]:
+                variants[glyph][parts[1]].append(target)
+    return variants, digest(raw.replace(b'\r\n', b'\n'))
+
+
+def related_suggestions(snapshot, entries, unihan):
     """Recorded written-form relationships are suggestions, never inherited notes."""
     records = {record['glyph']: record['id'] for record in snapshot['records'] if record['kind'] == 'Characters'}
     related = defaultdict(dict)
+    group_partners = defaultdict(list)
     for head, forms in snapshot['variants']['groups'].items():
         group = list(dict.fromkeys([head, *forms]))
         for glyph in group:
+            for partner in group:
+                if partner != glyph and partner not in group_partners[glyph]:
+                    group_partners[glyph].append(partner)
             if glyph not in records:
                 continue
             for candidate in group:
@@ -261,11 +284,38 @@ def related_suggestions(snapshot, entries):
                     'entryIds': [entry['id'] for entry in entries[candidate]], 'requiresReview': True,
                     'evidenceFile': 'public/data/character-variants-v1.4.0.json', 'groupHead': head,
                     'recordedNotes': notes}
+    strict_fields = ('kTraditionalVariant', 'kSimplifiedVariant', 'kZVariant')
+    for glyph in records:
+        if glyph in entries:
+            continue
+        if any(item['recordId'] in records.values() and item['glyph'] in entries for item in related[glyph].values()):
+            continue
+        found = {}
+        for field in strict_fields:
+            for candidate in unihan.get(glyph, {}).get(field, []):
+                if candidate != glyph and candidate in entries and candidate not in found:
+                    found[candidate] = field
+        if not found:
+            mids = list(dict.fromkeys([
+                *group_partners.get(glyph, []),
+                *(t for field in strict_fields for t in unihan.get(glyph, {}).get(field, [])),
+            ]))
+            for mid in mids:
+                for field in strict_fields:
+                    for candidate in unihan.get(mid, {}).get(field, []):
+                        if candidate != glyph and candidate in entries and candidate not in found:
+                            found[candidate] = f'{field} via {mid}'
+        for candidate, label in found.items():
+            related[glyph][candidate] = {'glyph': candidate, 'recordId': records.get(candidate),
+                'entryIds': [entry['id'] for entry in entries[candidate]], 'requiresReview': True,
+                'evidenceFile': 'importer/data/etymology/unihan/Unihan_Variants.txt', 'groupHead': glyph,
+                'recordedNotes': {candidate: {'classification': 'unihan_variant', 'explanation': f'Unihan {label} form {candidate}'}}}
     return {glyph: [items[key] for key in sorted(items)] for glyph, items in related.items()}
 
 
 def build(snapshot, manifest):
     entries = source_entries(manifest)
+    unihan, unihan_hash = load_unihan_variants()
     translation_inputs, translation_summary = attach_shuowen_translations(entries, manifest)
     metadata = copy.deepcopy(manifest['dataset_metadata'])
     metadata['version'] = {'1.0.0': '1.1.0', '1.1.0': '1.2.0', '1.1.1': '1.2.1',
@@ -282,7 +332,7 @@ def build(snapshot, manifest):
         associations[record['glyph']].append(record)
     for form in forms:
         form_associations[form['glyph']].append(form)
-    suggestions = related_suggestions(snapshot, entries)
+    suggestions = related_suggestions(snapshot, entries, unihan)
     owners = {row['glyph']: row for row in snapshot['babelstone']}
     glyphs = set(entries) | {record['glyph'] for record in records} | {form['glyph'] for form in forms}
     shards = defaultdict(dict)
@@ -326,13 +376,17 @@ def build(snapshot, manifest):
         glyph = record['glyph']
         record_index[record['id']] = {'glyph': glyph, 'status': record['status'], 'file': shard_for(glyph)}
     form_index = {f'{form["familyId"]}/{form["formKey"]}': {**form, 'file': shard_for(form['glyph'])} for form in forms}
+    source_headwords = {item['glyph']: shard_for(item['glyph'])
+                        for items in suggestions.values() for item in items if item['recordId'] is None}
     inputs = {**snapshot['inputs'], **translation_inputs,
+        'importer/data/etymology/unihan/Unihan_Variants.txt': unihan_hash,
         'importer/data/etymology/manifest.json': digest((SOURCES / 'manifest.json').read_bytes().replace(b'\r\n', b'\n')),
         'public/data/etymology/etymology.schema.json': digest((OUTPUT / 'etymology.schema.json').read_bytes().replace(b'\r\n', b'\n')),
         'scripts/import-etymology.py': digest(Path(__file__).read_bytes().replace(b'\r\n', b'\n'))}
     index = {'$schema': './etymology.schema.json#/$defs/index', 'format': 'mandarin-etymology-index', 'schemaVersion': 1,
         'dataset_metadata': metadata, 'repositoryInputHashMode': 'sha256-utf8-LF; upstream file hashes preserve original bytes',
-        'inputs': inputs, 'shards': shard_inventory, 'records': record_index, 'radicalForms': form_index}
+        'inputs': inputs, 'shards': shard_inventory, 'records': record_index, 'radicalForms': form_index,
+        'sourceHeadwords': dict(sorted(source_headwords.items()))}
     outputs[OUTPUT / 'index.json'] = serialized(index)
     source_glyphs = {source: {glyph for glyph, notes in entries.items() if any(entry['sourceId'] == source for entry in notes)}
                      for source in ('howell', 'shuowen')}

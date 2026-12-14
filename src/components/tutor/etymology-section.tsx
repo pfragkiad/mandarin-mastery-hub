@@ -13,7 +13,7 @@ import { HintChar, HintGlyphs } from './lesson-hints';
 import { SentenceHints } from './sentence-section';
 import { glyphScript, libraryDestination } from '@/lib/character-library';
 import { openDetailsHint } from '@/lib/tile-hints';
-import { hasAnyOwnEtymologyText, inheritableCounterpart, loadEtymologyIndex, resolveEtymology, type EtymologyEntry, type EtymologyIndex, type EtymologyRequest, type EtymologyView, type RelatedForm } from '@/lib/etymology';
+import { hasAnyOwnEtymologyText, inheritableCounterpart, loadEtymologyIndex, resolveEtymology, resolveSourceHeadword, type EtymologyEntry, type EtymologyIndex, type EtymologyRequest, type EtymologyView, type InheritableRelatedForm, type RelatedForm } from '@/lib/etymology';
 
 /**
  * Etymology tab content of a glyph detail card (Characters, Components, Radicals and radical
@@ -209,7 +209,7 @@ const LoadingLines = () => <div className="section-placeholder" aria-busy="true"
  * The notes stay attributed to the traditional form; review notices remain source-specific,
  * nothing is copied into the simplified record. `undefined` = still loading.
  */
-export function useInheritedEtymology(view: EtymologyView | null | undefined, enabled: boolean): { form: RelatedForm | null; inherited: EtymologyView | null | undefined } {
+export function useInheritedEtymology(view: EtymologyView | null | undefined, enabled: boolean): { form: InheritableRelatedForm | null; inherited: EtymologyView | null | undefined } {
   const form = inheritableCounterpart(view, glyph => glyphScript(glyph) === 'Traditional');
   const inherited = useEtymologyView(form ? { recordId: form.recordId, glyph: form.glyph } : null, enabled && Boolean(form));
   const usable = inherited === undefined ? undefined : inherited?.status === 'exact-headword' && etymologyHasContent(inherited) ? inherited : null;
@@ -218,13 +218,13 @@ export function useInheritedEtymology(view: EtymologyView | null | undefined, en
 
 /** "师 → 師" on one line: the simplified glyph (static, it is this record), an arrow and the
  *  traditional form's record link (opens its card on Etymology). */
-export function ScriptPairArrow({ form }: { form: RelatedForm }) {
+export function ScriptPairArrow({ form }: { form: RelatedForm & { recordId: string } }) {
   return <><ArrowRight className="etymology-pair-arrow" aria-label="traditional form"/><EtymologyRecordLink id={form.recordId} glyph={form.glyph}/></>;
 }
 
 /** Note + the traditional form's notes. `headless` drops the "师 → 師" row when the caller's own
  *  heading already shows it (word cards). */
-function InheritedEtymology({ view, form, inherited, headless }: { view: EtymologyView; form: RelatedForm; inherited: EtymologyView; headless: boolean }) {
+function InheritedEtymology({ view, form, inherited, headless }: { view: EtymologyView; form: RelatedForm & { recordId: string }; inherited: EtymologyView; headless: boolean }) {
   return <div className="etymology-inherited">
     {!headless && <div className="etymology-inherited-row"><span className="decomposition-glyph decomposition-glyph-static"><strong lang="zh-CN">{view.glyph}</strong></span><ScriptPairArrow form={form}/></div>}
     <p className="glyph-usage-meaning etymology-inherited-note">No entry for <span lang="zh-CN">{view.glyph}</span> in Howell or Shuowen Jiezi. These notes are for its traditional form <span lang="zh-CN" className="traditional-character">{form.glyph}</span>:</p>
@@ -232,16 +232,45 @@ function InheritedEtymology({ view, form, inherited, headless }: { view: Etymolo
   </div>;
 }
 
+function useSourceHeadwordView(glyph: string | null, enabled: boolean): EtymologyView | null | undefined {
+  const [state, setState] = useState<{ glyph: string; view: EtymologyView | null } | null>(null);
+  const known = glyph !== null && state?.glyph === glyph;
+  useEffect(() => {
+    if (!glyph || !enabled || known) return;
+    let live = true;
+    void resolveSourceHeadword(glyph).then(view => { if (live) setState({ glyph, view }); });
+    return () => { live = false; };
+  }, [glyph, enabled, known]);
+  if (!glyph) return null;
+  return state && known ? state.view : undefined;
+}
+
+function SourceVariantEtymology({ view, variant, headless }: { view: EtymologyView; variant: RelatedForm; headless: boolean }) {
+  const resolved = useSourceHeadwordView(variant.glyph, true);
+  if (resolved === undefined) return <LoadingLines/>;
+  if (!resolved || !etymologyHasContent(resolved)) return null;
+  return <div className="etymology-inherited">
+    {!headless && <div className="etymology-inherited-row"><span className="decomposition-glyph decomposition-glyph-static"><strong lang="zh-CN">{view.glyph}</strong></span><ArrowRight className="etymology-pair-arrow" aria-label="source variant"/><span className="decomposition-glyph decomposition-glyph-static"><strong lang="zh-CN">{variant.glyph}</strong></span></div>}
+    <p className="glyph-usage-meaning etymology-inherited-note">No entry for <span lang="zh-CN">{view.glyph}</span> in Howell or Shuowen Jiezi. These notes are for its variant form <span lang="zh-CN">{variant.glyph}</span> (suggested, not reviewed):</p>
+    <EtymologyPanel view={resolved}/>
+  </div>;
+}
+
 /** "No exact headword": the traditional form's notes in place when inheritableCounterpart
- *  allows it, otherwise the related forms as links with their recorded notes. */
+ *  allows it, source-only variant notes when no catalogue link exists, otherwise links. */
 function RelatedEtymology({ view, headless }: { view: EtymologyView; headless: boolean }) {
   const { form, inherited } = useInheritedEtymology(view, true);
   if (form && inherited === undefined) return <LoadingLines/>;
   if (form && inherited) return <InheritedEtymology view={view} form={form} inherited={inherited} headless={headless}/>;
+  const linked = view.related.filter((item): item is RelatedForm & { recordId: string } => item.recordId !== null);
+  const sourceOnly = view.related.filter(item => item.recordId === null);
+  if (!linked.length && sourceOnly.length > 0) {
+    return <SourceVariantEtymology view={view} variant={sourceOnly[0]!} headless={headless}/>;
+  }
   const recordLink = (id: string, target: string) => <EtymologyRecordLink id={id} glyph={target}/>;
   return <>
     <p className="glyph-usage-meaning">No entry for <span lang="zh-CN">{view.glyph}</span> in Howell or Shuowen Jiezi. Related written forms have their own notes (suggested, not reviewed):</p>
-    <div className="glyph-usage-parents">{view.related.map(item => <div key={item.recordId} className="glyph-usage-reference">{recordLink(item.recordId, item.glyph)}{item.explanation && <span className="glyph-usage-meaning">{item.explanation}</span>}</div>)}</div>
+    <div className="glyph-usage-parents">{linked.map(item => <div key={item.recordId} className="glyph-usage-reference">{recordLink(item.recordId, item.glyph)}{item.explanation && <span className="glyph-usage-meaning">{item.explanation}</span>}</div>)}</div>
   </>;
 }
 

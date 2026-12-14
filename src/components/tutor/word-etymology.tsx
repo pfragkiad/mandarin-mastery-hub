@@ -9,7 +9,7 @@ import { useWorkspace } from './workspace';
 import { ExamplePronunciation } from './example-pronunciation';
 import { MultiReadingSpeakers, hasReadingOptions } from './reading-speakers';
 import { EtymologyPanel, EtymologyRecordLink, ScriptPairArrow, etymologyHasContent, useInheritedEtymology } from './etymology-section';
-import type { RelatedForm } from '@/lib/etymology';
+import type { InheritableRelatedForm } from '@/lib/etymology';
 
 /**
  * Etymology tab body for every word card (owner-requested: inherited from the word's
@@ -29,7 +29,7 @@ export function wordEtymologyRequests(glyphs: readonly string[]): EtymologyReque
 }
 
 /** Heading of one character block: tile link (to its notes when it has some), reading, meaning. */
-function CharacterHeading({ glyph, hasNotes, counterpart }: { glyph: string; hasNotes: boolean; counterpart?: RelatedForm | null | undefined }) {
+function CharacterHeading({ glyph, hasNotes, counterpart }: { glyph: string; hasNotes: boolean; counterpart?: InheritableRelatedForm | null | undefined }) {
   const { preferences } = useWorkspace();
   const facts = glyphIndex()[glyph];
   const reading = facts?.pinyin ?? '';

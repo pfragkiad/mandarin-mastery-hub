@@ -614,7 +614,10 @@
           "const": true
         },
         "evidenceFile": {
-          "const": "public/data/character-variants-v1.4.0.json"
+          "enum": [
+            "public/data/character-variants-v1.4.0.json",
+            "importer/data/etymology/unihan/Unihan_Variants.txt"
+          ]
         },
         "groupHead": {
           "type": "string",
@@ -993,6 +996,18 @@
                 "required": ["file", "headingId", "familyId", "formKey", "contextualIdentity"]
               }
             ]
+          }
+        },
+        "sourceHeadwords": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^glyphs/[a-f0-9]{4,6}\\.json$"
+          },
+          "propertyNames": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1
           }
         }
       }

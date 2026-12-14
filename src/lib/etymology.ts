@@ -28,7 +28,8 @@ const recordTarget = z.object({ glyph: z.string(), status, file: z.string() });
 const formTarget = z.object({ id: z.string(), headingId: z.string(), familyId: z.number().int(), formKey: z.string(), glyph: z.string(), status, file: z.string() }).passthrough();
 const indexSchema = z.object({ format: z.literal('mandarin-etymology-index'), schemaVersion: z.literal(1), dataset_metadata: metadataSchema,
   shards: z.record(z.string(), z.object({ sha256: checksum, bytes: z.number().int().positive() }).passthrough()),
-  records: z.record(z.string(), recordTarget), radicalForms: z.record(z.string(), formTarget) });
+  records: z.record(z.string(), recordTarget), radicalForms: z.record(z.string(), formTarget),
+  sourceHeadwords: z.record(z.string(), z.string()).optional() });
 export type EtymologyIndex = z.infer<typeof indexSchema>;
 const editorialReviewSchema = z.object({ reviewId: z.string().min(1), status: z.literal('partial-editorial-review'),
   changes: z.array(z.enum(['translation', 'uncertainty', 'source-reading', 'review-assessment'])).min(1),
@@ -57,7 +58,8 @@ const shardSchema = z.object({ format: z.string(), schemaVersion: z.literal(1), 
 export type EtymologyRequest = { recordId: string; glyph: string; familyId?: number | undefined; formKey?: string | undefined };
 /** `classification`: the written-form note's recorded classification for this pair
  *  (context_dependent_not_error, orthographic_variant, …), absent when none is recorded. */
-export type RelatedForm = { glyph: string; recordId: string; explanation?: string; classification?: string };
+export type RelatedForm = { glyph: string; recordId: string | null; explanation?: string; classification?: string };
+export type InheritableRelatedForm = RelatedForm & { recordId: string };
 export type EtymologyView = {
   glyph: string; status: EtymologyStatus;
   /** Source entries allowed for display — only for exact-headword Characters records. */
@@ -118,14 +120,21 @@ export function etymologyView(index: EtymologyIndex, request: EtymologyRequest, 
     return { ...base, standalone };
   }
   if (found.status === 'no-exact-headword') {
-    const related = character.relatedFormSuggestions.flatMap(item => {
-      const id = item.recordId;
-      // Only forms whose own record exists with its own exact headword become links.
-      if (!id || index.records[id]?.glyph !== item.glyph || index.records[id]?.status !== 'exact-headword') return [];
+    const related = character.relatedFormSuggestions.flatMap<RelatedForm>(item => {
+      const id = item.recordId ?? null;
       const note = item.recordedNotes?.[item.glyph];
       const explanation = note?.explanation;
       const classification = typeof note?.['classification'] === 'string' ? note['classification'] : undefined;
-      return [{ glyph: item.glyph, recordId: id, ...(explanation ? { explanation } : {}), ...(classification ? { classification } : {}) }];
+      if (id) {
+        // Only forms whose own record exists with its own exact headword become links.
+        if (index.records[id]?.glyph !== item.glyph || index.records[id]?.status !== 'exact-headword') return [];
+        return [{ glyph: item.glyph, recordId: id, ...(explanation ? { explanation } : {}), ...(classification ? { classification } : {}) }];
+      }
+      // Source-only variant headwords (not in the catalogue, e.g. 爲 for 为/為) are routed via sourceHeadwords.
+      if (item.entryIds.length > 0 && index.sourceHeadwords?.[item.glyph]) {
+        return [{ glyph: item.glyph, recordId: null, ...(explanation ? { explanation } : {}), ...(classification ? { classification } : {}) }];
+      }
+      return [];
     });
     return { ...base, related };
   }
@@ -140,11 +149,12 @@ export function etymologyView(index: EtymologyIndex, request: EtymologyRequest, 
  * no note other than a plain "traditional" one — so context-dependent pairs (发 → 發 / 髮,
  * 后 → 後) and orthographic/regional variants keep only their links, never borrowed text.
  */
-export function inheritableCounterpart(view: EtymologyView | null | undefined, isTraditional: (glyph: string) => boolean): RelatedForm | null {
+export function inheritableCounterpart(view: EtymologyView | null | undefined, isTraditional: (glyph: string) => boolean): InheritableRelatedForm | null {
   if (!view || view.status !== 'no-exact-headword' || view.related.length !== 1) return null;
   const form = view.related[0]!;
+  if (!form.recordId) return null;
   if (form.classification !== undefined && form.classification !== 'traditional') return null;
-  return isTraditional(form.glyph) ? form : null;
+  return isTraditional(form.glyph) ? (form as RelatedForm & { recordId: string }) : null;
 }
 
 /** Howell marks glossed senses with *asterisks*; split them out for emphasis without altering text.
@@ -217,6 +227,23 @@ export async function resolveEtymology(request: EtymologyRequest): Promise<Etymo
     const characters = await loadShard(index, target.file);
     const parsed = characterSchema.safeParse(characters[request.glyph]);
     return parsed.success ? etymologyView(index, request, await validateEtymologyTranslations(parsed.data)) : null;
+  } catch { return null; }
+}
+
+/** Resolve a source-only variant headword (such as 爲 for 为/為) from its pinned shard. */
+export async function resolveSourceHeadword(glyph: string): Promise<EtymologyView | null> {
+  try {
+    const index = await loadEtymologyIndex();
+    const file = index.sourceHeadwords?.[glyph];
+    if (!file) return null;
+    const characters = await loadShard(index, file);
+    const parsed = characterSchema.safeParse(characters[glyph]);
+    if (!parsed.success || parsed.data.glyph !== glyph) return null;
+    const validated = await validateEtymologyTranslations(parsed.data);
+    const entries = validated.entries.filter(entry => entry.headword === glyph);
+    if (!entries.length) return null;
+    return { glyph, status: 'exact-headword', entries, coverage: validated.comparison.coverage,
+      standalone: null, related: [], metadata: index.dataset_metadata };
   } catch { return null; }
 }
 
