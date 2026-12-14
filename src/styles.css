@@ -7310,7 +7310,7 @@ html:root .translation-qualifier.translation-qualifier .tile-speaker > svg.lucid
 /* Character-wide original gloss above the per-reading rows: label line, then the text. */
 /* Unihan character overview: the first row of the readings list, on the same pinyin / speaker /
    translation columns as the entries below; its caption spans the row above them. */
-.readings-popup-list .reading-meaning.readings-overview { row-gap: 0; margin-bottom: 10px; background: color-mix(in oklab, var(--primary) 9%, transparent); }
+.readings-popup-list .reading-meaning.readings-overview { row-gap: 0; margin-bottom: 10px; background: var(--background); box-shadow: inset 3px 0 0 var(--primary); }
 .readings-popup-list .reading-meaning.readings-overview + .reading-meaning { border-top: 0; }
 .readings-overview-label { grid-column: 1 / -1; margin-bottom: 6px; }
 .readings-popup-list .readings-overview-text { grid-column: 3; grid-row: 2 / span var(--overview-readings, 1); }

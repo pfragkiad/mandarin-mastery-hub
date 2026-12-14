@@ -1331,3 +1331,4 @@
 - [x] Grid card shows source-only variants as inert greyed boxes (greyed purple = traditional variant, grey = Unicode variant), no stroke count; detail tile uses the same inks.
 - [x] Stroke names handover checked; importer and review-batch checks need the owner-only raw website snapshots, so they cannot run in this checkout.
 - [x] Source-only variant box: ghost dashed border on grid card + detail selector; grid box not clickable, no hint. Owner still to confirm it shows in their preview.
+- [ ] Card/detail main meaning vs main reading mismatch (为 wèi shown with wéi's Unihan gloss): awaiting the owner's choice before changing cards.
