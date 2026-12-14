@@ -21,10 +21,18 @@ Verified against the current working tree on 2026-12-14. Existing unrelated
   in-memory storage setup for that page suite. Production storage was unchanged.
 - Website review, supplement and batch generators pass their offline checks,
   verifying downloaded bytes and exact source/geometry bindings.
-- Production build is blocked by the installed Vite/Rolldown toolchain:
-  `Missing field optimizeModulePreloadRelativePaths`. An isolated plain HTML
-  Vite build with no application imports reproduces the same failure. No
-  dependency or lockfile changes were made to work around it.
+- Production build passes in a clean checkout of the delivery, using the
+  repository's declared Vite 8.1.5, Zod 3.25.76 and Rolldown 1.2.1. Client, SSR
+  and Cloudflare/Nitro output complete successfully. TypeScript and all 45
+  targeted frontend tests also pass in that checkout. The built naming sidecar
+  is byte-for-byte identical to its source, and the handover's code bindings
+  match the checked-out source after normalizing code line endings.
+- The initial working-directory build failed with
+  `Missing field optimizeModulePreloadRelativePaths` under the unrelated local
+  Vite 8.4.2 dependency edit. An isolated plain HTML build reproduced that
+  environment failure. Those local package/lockfile changes were left untouched
+  and are excluded from the delivery; no dependency changes were needed for the
+  passing clean-checkout build.
 
 The [initial source review](stroke-name-web-review.md) records 398 selected positions
 and 133 unresolved published alternatives. The

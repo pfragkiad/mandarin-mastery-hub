@@ -48,6 +48,12 @@ Load **`/data/stroke-names/supplements.json`** lazily through the adapter. Keep 
 Importer inputs, website snapshots and audit HTML/CSV are offline material, not
 browser data dependencies. No new package dependency is required.
 
+Large original reference downloads and website HTML remain in the local ignored
+`raw/` directories. Their URLs/checksums, small pinned source tables, completed
+audits and runtime data are included in Git. A fresh frontend checkout has all
+runtime assets; regenerating the offline source audits requires the preserved
+raw collection described in the input guides.
+
 Each exact-glyph record carries `sourceId`, `sourceRecord`, `sourceCandidates`
 when provisional, `geometrySha256`, `strokeCount`, allowed `familyFormKeys`,
 `provisional`, `independentlyReviewed: false`, and an ordered `strokes` array.
@@ -139,6 +145,8 @@ Frontend acceptance checks:
 - [Executed verification and limitations](stroke-name-verification.md).
 - [Machine-readable handover](stroke-names-frontend-handover.json): exact asset/code bindings, current
   counts and example labels. It does not assert live deployment.
+  Data hashes use original bytes; code hashes use LF line endings so a normal
+  Git checkout preserves the binding across operating systems.
 
 ## Regeneration and checks
 

@@ -23,8 +23,13 @@ def build():
     files = ['public/data/stroke-names/supplements.json', 'src/lib/stroke-names.ts',
              'src/lib/stroke-name-supplements.ts', 'src/lib/stroke-name-fallback.ts',
              'src/components/tutor/writing-practice.tsx', 'src/lib/license-information.ts']
-    bindings = [{'path': path, 'sha256': hashlib.sha256((ROOT / path).read_bytes()).hexdigest(),
-                 'bytes': (ROOT / path).stat().st_size} for path in files]
+    bindings = []
+    for path in files:
+        raw = (ROOT / path).read_bytes()
+        code = Path(path).suffix in ['.ts', '.tsx']
+        canonical = raw.replace(b'\r\n', b'\n') if code else raw
+        bindings.append({'path': path, 'sha256': hashlib.sha256(canonical).hexdigest(), 'bytes': len(canonical),
+                         'hashBasis': 'UTF-8 source with LF line endings' if code else 'raw bytes'})
     examples = []
     for glyph, number in [('丟', 5), ('伕', 5), ('亂', 12), ('澀', 13), ('牴', 4), ('聯', 13), ('慼', 9), ('鱻', 2)]:
         record = runtime['records'][glyph]
@@ -100,6 +105,12 @@ Load **`{data['runtimeUrl']}`** lazily through the adapter. Keep the
 {data['bindings'][0]['bytes']:,}-byte naming sidecar out of page bundles.
 Importer inputs, website snapshots and audit HTML/CSV are offline material, not
 browser data dependencies. No new package dependency is required.
+
+Large original reference downloads and website HTML remain in the local ignored
+`raw/` directories. Their URLs/checksums, small pinned source tables, completed
+audits and runtime data are included in Git. A fresh frontend checkout has all
+runtime assets; regenerating the offline source audits requires the preserved
+raw collection described in the input guides.
 
 Each exact-glyph record carries `sourceId`, `sourceRecord`, `sourceCandidates`
 when provisional, `geometrySha256`, `strokeCount`, allowed `familyFormKeys`,
@@ -185,6 +196,8 @@ Frontend acceptance checks:
 - [Executed verification and limitations](stroke-name-verification.md).
 - [Machine-readable handover]({PREFIX}.json): exact asset/code bindings, current
   counts and example labels. It does not assert live deployment.
+  Data hashes use original bytes; code hashes use LF line endings so a normal
+  Git checkout preserves the binding across operating systems.
 
 ## Regeneration and checks
 

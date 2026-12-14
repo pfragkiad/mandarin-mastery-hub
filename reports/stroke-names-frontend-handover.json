@@ -16,32 +16,38 @@
     {
       "path": "public/data/stroke-names/supplements.json",
       "sha256": "468f403e8da4b9d14c1aae871d5c21d1329b89ecb6cfce0bf3d70b8523a70101",
-      "bytes": 3339171
+      "bytes": 3339171,
+      "hashBasis": "raw bytes"
     },
     {
       "path": "src/lib/stroke-names.ts",
-      "sha256": "606a907be7ce6b401f17255314f9202ddf4b0f862ccdc571c61b0c6ecb4552b4",
-      "bytes": 5557
+      "sha256": "696c30c32e972e673d8ed2284c4db60d60630a0c681bd3d2cbad97458143a21a",
+      "bytes": 5458,
+      "hashBasis": "UTF-8 source with LF line endings"
     },
     {
       "path": "src/lib/stroke-name-supplements.ts",
       "sha256": "e86652b502c0062355b3c0ff9cc2b65b0273a7202ae05dded8098b3f3de81379",
-      "bytes": 6123
+      "bytes": 6123,
+      "hashBasis": "UTF-8 source with LF line endings"
     },
     {
       "path": "src/lib/stroke-name-fallback.ts",
       "sha256": "c5b3967dcfc92d282b12d9fba24fedef6e8c4413c8809c7cceb26df74eeb3611",
-      "bytes": 3591
+      "bytes": 3591,
+      "hashBasis": "UTF-8 source with LF line endings"
     },
     {
       "path": "src/components/tutor/writing-practice.tsx",
       "sha256": "260a9f86918fb73028cb08329408ebe626138de6a7754e097603e01b8370e62f",
-      "bytes": 147434
+      "bytes": 147434,
+      "hashBasis": "UTF-8 source with LF line endings"
     },
     {
       "path": "src/lib/license-information.ts",
-      "sha256": "a820e937bc2067799f5e9a4b2ed1e29c28631e0a5cf39c43e72a6424364c8148",
-      "bytes": 10362
+      "sha256": "e897d7f80e17a094aefb7f3431c435d39a5ef1433db5ccb365cfea95210d93c8",
+      "bytes": 10287,
+      "hashBasis": "UTF-8 source with LF line endings"
     }
   ],
   "coverage": {
