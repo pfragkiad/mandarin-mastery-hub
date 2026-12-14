@@ -17,10 +17,29 @@ import { characterMeaningNormalization } from './character-meaning-normalization
  *   vocabulary lead (character-meaning-normalization); arbitrary forms never do.
  * - Glyph comma terms that the vocabulary already gives are removed (爱 → "love; like; be fond
  *   of"), and a glyph sense left empty disappears.
+ * - Dictionary words without an HSK level (the spoken-frequency import) lead only with their
+ *   first ordinary meaning (谢 → "to thank", not its four senses), and only when no HSK word
+ *   records that reading. Names and surnames (capitalised reading, 谢 Xiè "surname Xie") and
+ *   pointer glosses ("variant of …", "used in …") never lead; the whole entry stays on its own
+ *   word card. HSK words keep leading in full — one glyph may be several HSK word cards, each
+ *   with its own assigned translation, and all of them still count.
  * - Records with a reviewed per-reading split (了 le / liǎo) keep that split unchanged.
  */
 let index: Map<string, Word[]> | null = null;
 let indexedRevision = -1;
+type VocabularyLead = { pinyin: string; meaning: string; /** Lead taken from a non-HSK dictionary word (first meaning only). */ dictionary?: boolean };
+/** Glosses that describe a relationship or a name rather than a meaning a card can lead with. */
+const NON_LEADING_GLOSS = /^(?:\([^)]*\)\s*)*(?:surname\b|(?:old |erhua |archaic |japanese )?variant of\b|used in\b|see\b|abbr\. for\b|same as\b)/i;
+/** Leads a Characters record may show for this exact glyph (see module comment). */
+function vocabularyLeads(glyph: string): VocabularyLead[] {
+  return vocabularyWords(glyph).flatMap((word): VocabularyLead[] => {
+    if (word.entry?.hskLevel != null || !word.entry) return [{ pinyin: word.pinyin, meaning: word.meaning }];
+    // A capitalised reading is the dictionary's marking of a proper noun (Xiè, the surname).
+    if (word.pinyin !== word.pinyin.toLowerCase()) return [];
+    const first = word.entry.meanings.map(text => text.trim()).find(text => text && !NON_LEADING_GLOSS.test(text));
+    return first ? [{ pinyin: word.pinyin, meaning: first, dictionary: true }] : [];
+  });
+}
 function vocabularyWords(glyph: string): Word[] {
   // Parts arrive independently; rebuild even when a later load replaces records
   // without changing their count. Never require the complete vocabulary download.
@@ -44,14 +63,17 @@ function vocabularyWords(glyph: string): Word[] {
 const norm = (text: string) => text.normalize('NFC').trim().toLowerCase();
 
 /** The vocabulary-led text for a meaning already prepared for display (see module comment). */
-export function vocabularyLedMeaning(glyph: string, readings: string, meaning: string, vocabulary: { pinyin: string; meaning: string }[] = vocabularyWords(glyph)): string {
+export function vocabularyLedMeaning(glyph: string, readings: string, meaning: string, vocabulary: VocabularyLead[] = vocabularyLeads(glyph)): string {
   const recorded = new Set(readings.split('/').map(norm).filter(Boolean));
   const leading = [...new Set(vocabulary.filter(word => recorded.has(norm(word.pinyin)) && word.meaning.trim()).map(word => word.meaning.trim()))];
   if (!leading.length || leading.length === 1 && norm(leading[0] ?? '') === norm(meaning)) return meaning;
   const vocab = leading.join(TRANSLATION_SEPARATOR);
   const given = new Set(leading.flatMap(text => splitTopLevel(text, /[·;,]/)).map(norm));
+  // A dictionary lead reads "to thank" where the glyph records "thank": compare those loosely
+  // (termKey), so the same word is not printed twice. HSK leads keep their exact comparison.
+  const loose = new Set(vocabulary.filter(word => word.dictionary && recorded.has(norm(word.pinyin))).flatMap(word => splitTopLevel(word.meaning.replace(/^(?:\([^)]*\)\s*)+/, ''), /[·;,]/)).map(termKey));
   const rest = splitTopLevel(meaning, /[;；]/)
-    .map(sense => splitTopLevel(sense, /[,，]/).filter(term => !given.has(norm(term))).join(', '))
+    .map(sense => splitTopLevel(sense, /[,，]/).filter(term => !given.has(norm(term)) && !loose.has(termKey(term))).join(', '))
     .filter(Boolean);
   return rest.length ? `${vocab}; ${rest.join('; ')}` : vocab;
 }

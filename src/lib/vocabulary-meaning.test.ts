@@ -12,6 +12,17 @@ describe('vocabulary-led character translations', () => {
   it('leaves an identical translation unchanged', () => {
     expect(vocabularyLedMeaning('x', 'a', 'same', [{ pinyin: 'a', meaning: 'same' }])).toBe('same');
   });
+  // Owner rule: a non-HSK dictionary word leads a character with its first ordinary meaning
+  // only — never its surname entry or its whole sense list; HSK words keep leading in full.
+  it('leads 谢 with "to thank" only, without the surname or the other dictionary senses', () => {
+    const shown = characterMeaning('谢', 'xiè', 'thank; decline');
+    expect(shown).toBe('to thank; decline');
+    expect(shown).not.toContain('surname');
+    expect(shown).not.toContain('wither');
+  });
+  it('keeps every HSK word translation of the same glyph and reading', () => {
+    expect(vocabularyLedMeaning('会', 'huì', 'assemble', [{ pinyin: 'huì', meaning: 'can; know how' }, { pinyin: 'huì', meaning: 'meeting' }])).toBe('can; know how; meeting; assemble');
+  });
   it('never fronts a word read differently from the card', () => {
     expect(vocabularyLedMeaning('长', 'zhǎng', 'grow; chief', [{ pinyin: 'cháng', meaning: 'long' }])).toBe('grow; chief');
   });
