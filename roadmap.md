@@ -1331,3 +1331,5 @@
 - [x] Grid card shows source-only variants as inert greyed boxes (greyed purple = traditional variant, grey = Unicode variant), no stroke count; detail tile uses the same inks.
 - [x] Stroke names handover checked; importer and review-batch checks now pass without local website snapshots. The delivery runner checks all current stroke generators and suites; `--verify-raw` explicitly requires the original archive. Supplementary geometry/source bytes remain checksum-exact across checkouts.
 - [x] Source-only variant box: ghost dashed border on grid card + detail selector; grid box not clickable, no hint. Owner still to confirm it shows in their preview.
+- [x] Card/detail main meaning uses its own validated reading meaning; Unihan remains character-wide inside All readings without pinyin/audio.
+- [x] All readings: drop 'variant of X / Y (pinyin)' senses when X/Y are the card's own script forms (为: variant of 為 / 为).

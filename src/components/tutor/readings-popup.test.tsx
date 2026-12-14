@@ -23,3 +23,14 @@ describe('Readings popup loading', () => {
     expect(screen.getByText('Cantonese')).toBeTruthy();
   });
 });
+
+ it('keeps Unihan character-wide without assigning it a pinyin or speaker', async () => {
+    const { container } = render(<ReadingsPopup count={1} glyph="为" overview={{ readings: ['wèi'], meaning: 'do, handle, govern, act; be' }} items={[{ reading: 'wèi', meaning: 'because of; for; to' }]} speaker={reading => <span aria-label={`Audio ${reading}`}/>}/>);
+    fireEvent.click(screen.getByRole('button', { name: 'All readings of 为: +1 reading' }));
+    pending.resolve?.(null);
+    await waitFor(() => expect(screen.getByText('do, handle, govern, act; be')).toBeTruthy());
+    const overview = container.ownerDocument.querySelector('.readings-overview');
+    expect(overview).not.toBeNull();
+    expect(overview?.querySelector('.pinyin')).toBeNull();
+    expect(overview?.querySelector('[aria-label="Audio wèi"]')).toBeNull();
+ });
