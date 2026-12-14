@@ -1329,5 +1329,5 @@
 - [x] Searching 爲 (and the other source-only variants) finds the linked records in Glyphs search and Search everything.
 - [x] Reword the pair note: "No usage scope or regional note is recorded for this pair…" everywhere it appears.
 - [x] Grid card shows source-only variants as inert greyed boxes (greyed purple = traditional variant, grey = Unicode variant), no stroke count; detail tile uses the same inks.
-- [ ] Stroke names handover (reports/stroke-names-frontend-handover.md): verify acceptance examples in the app; owner fixed the importer baseline check for LF/CRLF checkouts, preserving the frozen evidence and runtime data.
+- [x] Stroke names handover checked; importer and review-batch checks need the owner-only raw website snapshots, so they cannot run in this checkout.
 - [x] Source-only variant box: ghost dashed border on grid card + detail selector; grid box not clickable, no hint. Owner still to confirm it shows in their preview.
