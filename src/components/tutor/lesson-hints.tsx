@@ -1,7 +1,7 @@
 import { CopyHanzi } from './copy-hanzi';
 import { useCallback, useContext, useEffect, useMemo, useRef, useState, type HTMLAttributes, type KeyboardEvent, type MouseEvent, type ReactNode } from 'react';
 import { stableContext } from '@/lib/stable-context';
-import { Link, useLocation } from '@tanstack/react-router';
+import { Link, useLocation, useNavigate } from '@tanstack/react-router';
 import { ChevronRight, X } from 'lucide-react';
 import { Popover, PopoverAnchor, PopoverContent } from '@/components/ui/popover';
 import { detailTrail, historyEntry, rememberSoundDetail } from '@/lib/detail-trail';
@@ -191,6 +191,7 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
   useEffect(() => { ensureVocabulary?.(); }, [ensureVocabulary]);
   const hints = useLessonHints();
   const location = useLocation();
+  const navigate = useNavigate();
   const currentSearch = location.search as Record<string, unknown>;
   // Usage and Learn & Practice are faces of the SAME exact library record.
   // The face/mode never changes whether its destination is already open.
@@ -258,19 +259,26 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
   // A breakdown part passes the radical(s) resolved for that exact occurrence (owner's declared
   // radical, or every recorded candidate when nothing narrows them); otherwise the record's own.
   const radicalNumbers = radicals?.length ? radicals : hint?.radicalNumber ? [hint.radicalNumber] : [];
-  // Actions follow the highest available card: containing/exact word first,
-  // then Character, Component, Radical or Stroke without borrowing another form.
-  const actionWord = word ?? matchingWords[0];
+  // A Current row takes priority: its writing actions switch this mounted card,
+  // even when the hint also lists a containing word. Other hints retain word-first actions.
+  const currentGlyph = allHints.find(glyphIsCurrent);
+  const currentWord = word && wordIsCurrent(word) ? word : matchingWords.find(wordIsCurrent);
+  const actionWord = currentGlyph ? undefined : currentWord ?? word ?? matchingWords[0];
   const actionGlyph = allHints.find(row => row.kind === 'Characters')
     ?? allHints.find(row => row.kind === 'Components') ?? hint;
-  const actionHanzi = actionWord?.hanzi ?? actionGlyph?.glyph ?? glyph;
+  const actionHanzi = currentGlyph?.glyph ?? actionWord?.hanzi ?? actionGlyph?.glyph ?? glyph;
   // Focus is a Han-character position in the original word, not a UTF-16 offset
   // or a deduplicated selector index. Repeated characters resolve to their first entry.
   const actionFocus = Array.from(actionHanzi).filter(char => /\p{Script=Han}/u.test(char)).indexOf(glyph);
-  // The open record already provides these actions; any visible Current row
-  // suppresses the entire duplicate footer, not just its individual buttons.
-  const hasCurrent = Boolean(word && !wordLeads && wordIsCurrent(word))
-    || matchingWords.some(wordIsCurrent) || allHints.some(glyphIsCurrent);
+  const hasCurrent = Boolean(currentGlyph || currentWord);
+  // Replacing only the face/mode preserves the exact record, filters, variant and
+  // history entry; the hint closes before the same card's writer is shown.
+  const practiceCurrent = (mode: 'trace' | 'recall') => {
+    void navigate({ to: '.', search: ((previous: Record<string, unknown>) => {
+      const { mode: _mode, ...rest } = previous;
+      return { ...rest, card: 'practice', ...(mode === 'recall' ? { mode: 'recall' } : {}), ...(currentWord && actionFocus >= 0 ? { focus: actionFocus } : {}) };
+    }) as never, replace: true, resetScroll: false });
+  };
   // Wait for the real catalogue and all vocabulary parts, not a timed delay or the
   // summary seed: otherwise word rows prepend themselves to an already visible card.
   if (vocabularyReady === false || !catalogVersion) return <div className="lesson-hint-body" aria-busy="true">
@@ -405,10 +413,11 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
       })}
     </div>
     {/* Shared footer preserves the originating page. Strokes never have a quick card. */}
-    {!hasCurrent && <div className="detail-reference-row">
+    <div className="detail-reference-row">
       <DetailRecordActions hanzi={actionHanzi} practice={{ character: actionHanzi, ...(actionWord ? { word: actionWord.search.word } : {}), ...(actionFocus > 0 ? { focus: actionFocus } : {}) }}
-        onNavigate={() => { rememberReturn(); onClose(); }}
-        internetSearch={preferences.cardExamplesLinks === true ? externalExampleSources(actionHanzi)[0] : undefined}/>
-    </div>}
+        onNavigate={() => { if (!hasCurrent) rememberReturn(); onClose(); }}
+        onPractice={hasCurrent ? practiceCurrent : undefined}
+        internetSearch={!hasCurrent && preferences.cardExamplesLinks === true ? externalExampleSources(actionHanzi)[0] : undefined}/>
+    </div>
   </div>;
 }

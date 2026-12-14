@@ -23,15 +23,16 @@ import { hydrateCatalog } from '@/lib/catalog-store';
 import { readCatalog } from '@/test/catalog-fixture';
 import { detailTrail, historyEntry } from '@/lib/detail-trail';
 
-const routeLocation = vi.hoisted(() => ({ pathname: '/lessons' }));
+const routeLocation = vi.hoisted(() => ({ pathname: '/lessons', search: {} as Record<string, unknown> }));
+const navigate = vi.hoisted(() => vi.fn());
 
 vi.mock('@tanstack/react-router', () => ({
   // Links keep their destination as data attributes so a test can see which exact record the
   // card itself would open, independently of the speaker beside its reading.
   Link: ({ children, className, to, search, ...rest }: { children?: React.ReactNode; className?: string; to?: string; search?: unknown; [key: string]: unknown }) =>
     <a className={className} data-to={to} data-search={typeof search === 'object' ? JSON.stringify(search) : undefined} {...rest}>{children}</a>,
-  useLocation: () => ({ pathname: routeLocation.pathname, search: {} }),
-  useNavigate: () => () => {},
+  useLocation: () => routeLocation,
+  useNavigate: () => navigate,
 }));
 vi.mock('./workspace', () => ({
   useWorkspace: () => ({
@@ -70,7 +71,7 @@ function wordRow(card: HTMLElement, label: string) {
     .find(row => row.querySelector('.lesson-hint-word-label')?.textContent === label);
 }
 
-afterEach(() => { cleanup(); detailTrail.clear(); routeLocation.pathname = '/lessons'; });
+afterEach(() => { cleanup(); detailTrail.clear(); routeLocation.pathname = '/lessons'; routeLocation.search = {}; navigate.mockClear(); });
 
 const shuowenEntry: EtymologyEntry = {
   id: 'shuowen:hint-test', sourceId: 'shuowen', headword: '今',
@@ -108,6 +109,21 @@ describe('Shuowen exact-character quick cards', () => {
 });
 
 describe('quick-card speakers', () => {
+  it.each(['trace', 'recall'] as const)('closes a current-character hint and selects %s within the same exact card', mode => {
+    routeLocation.pathname = '/characters';
+    routeLocation.search = { tab: 'Characters', id: 'Characters:今', q: '今', page: 2, mode: 'recall' };
+    detailTrail.push({ label: 'Glyphs', href: 'original-library' });
+    const card = openPopupFor('今');
+    // 今 is inside 今天, but Current must still practise 今, not navigate to the word.
+    fireEvent.click(within(card).getByRole('button', { name: `${mode === 'trace' ? 'Trace' : 'Recall'} 今` }));
+    expect(document.querySelector('.lesson-hint-card')).toBeNull();
+    const call = navigate.mock.calls.at(-1)?.[0] as { to: string; replace: boolean; resetScroll: boolean; search: (previous: Record<string, unknown>) => Record<string, unknown> } | undefined;
+    if (!call) throw new Error('Missing same-card navigation');
+    expect(call.to).toBe('.');
+    expect(call.replace).toBe(true);
+    expect(call.search(routeLocation.search)).toEqual({ tab: 'Characters', id: 'Characters:今', q: '今', page: 2, card: 'practice', ...(mode === 'recall' ? { mode: 'recall' } : {}) });
+    expect(detailTrail.get().map(step => step.label)).toEqual(['Glyphs']);
+  });
   it.each(['/pinyin/tone-pairs', '/pinyin/tone-changes'])('keeps earlier detail history when a %s hint opens a glyph', pathname => {
     routeLocation.pathname = pathname;
     detailTrail.push({ label: 'Original word', href: 'earlier-word-entry' });

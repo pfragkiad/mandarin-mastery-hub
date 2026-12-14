@@ -122,15 +122,18 @@ export function CardDetailsAction({ hanzi, onDetails, renderLink, className = ''
 /** One writing action for every card and detail panel. Callers keep exact glyph,
  * stroke/family/variant destinations and optional return callbacks; the chosen
  * mode, label, brush, styling and accessible name are owned here. */
-export function CardPracticeAction({ hanzi, mode, practice, onNavigate }: {
+export function CardPracticeAction({ hanzi, mode, practice, onNavigate, onPractice }: {
   hanzi: string;
   mode: 'trace' | 'recall';
   practice?: PracticeSearch | undefined;
   onNavigate?: (() => void) | undefined;
+  /** Current-record hints switch the mounted card instead of following a new link. */
+  onPractice?: ((mode: 'trace' | 'recall') => void) | undefined;
 }) {
   const recall = mode === 'recall';
   const label = recall ? 'Recall' : 'Trace';
   const Icon = recall ? ExpertPracticeIcon : PracticeIcon;
+  if (onPractice) return <Button variant="outline" size="sm" className={recall ? 'card-expert-action' : 'card-practice-action'} aria-label={`${label} ${hanzi}`} title={`${label} ${hanzi}`} onClick={() => { onNavigate?.(); onPractice(mode); }}><Icon aria-hidden="true"/>{label}</Button>;
   // Hints know the exact containing vocabulary record; bypass headword resolution
   // so duplicate spellings retain their identity and the tapped character's position.
   if (practice?.word) return <Button asChild variant="outline" size="sm" className={recall ? 'card-expert-action' : 'card-practice-action'}><Link to="/vocabulary" search={{ word: practice.word, card: 'practice', ...(recall ? { mode: 'recall' as const } : {}), ...(practice.focus ? { focus: practice.focus } : {}) }} title={`${label} ${hanzi}`} aria-label={`${label} ${hanzi}`} onClick={onNavigate}><Icon aria-hidden="true"/>{label}</Link></Button>;
@@ -138,12 +141,13 @@ export function CardPracticeAction({ hanzi, mode, practice, onNavigate }: {
 }
 
 /** Shared adjacent Trace/Recall pair; fragments preserve each caller's action-row layout. */
-export function CardPracticeActions({ hanzi, practice, onNavigate }: {
+export function CardPracticeActions({ hanzi, practice, onNavigate, onPractice }: {
   hanzi: string;
   practice?: PracticeSearch | undefined;
   onNavigate?: (() => void) | undefined;
+  onPractice?: ((mode: 'trace' | 'recall') => void) | undefined;
 }) {
-  return <><CardPracticeAction hanzi={hanzi} mode="trace" practice={practice} onNavigate={onNavigate}/><CardPracticeAction hanzi={hanzi} mode="recall" practice={practice} onNavigate={onNavigate}/></>;
+  return <><CardPracticeAction hanzi={hanzi} mode="trace" practice={practice} onNavigate={onNavigate} onPractice={onPractice}/><CardPracticeAction hanzi={hanzi} mode="recall" practice={practice} onNavigate={onNavigate} onPractice={onPractice}/></>;
 }
 
 /** Full record cards share Usage, Trace, Recall and optional Web in that order.
@@ -181,9 +185,9 @@ export function RecordCardFooter({ metadata, hanzi, bookmarked, onBookmark, prac
  * (target=_blank, noopener) styled like the neighbouring buttons, marked with the same
  * up-right arrow the grid action rows use. Nothing from the external site is imported.
  */
-export function DetailRecordActions({ practice, hanzi, onNavigate, similar, internetSearch }: { practice: PracticeSearch; hanzi: string; onNavigate?: () => void; similar?: string | undefined; internetSearch?: { name: string; url: string } | undefined }) {
+export function DetailRecordActions({ practice, hanzi, onNavigate, onPractice, similar, internetSearch }: { practice: PracticeSearch; hanzi: string; onNavigate?: () => void; onPractice?: ((mode: 'trace' | 'recall') => void) | undefined; similar?: string | undefined; internetSearch?: { name: string; url: string } | undefined }) {
   return <div className="word-detail-actions">
-    <CardPracticeActions hanzi={hanzi} practice={practice} onNavigate={onNavigate}/>
+    <CardPracticeActions hanzi={hanzi} practice={practice} onNavigate={onNavigate} onPractice={onPractice}/>
     <DetailExtraActions hanzi={hanzi} onNavigate={onNavigate} similar={similar} internetSearch={internetSearch}/>
   </div>;
 }
