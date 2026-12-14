@@ -101,7 +101,7 @@ export function ReadingMeanings({ items, sourceItems = [], speaker, className, t
         for (const text of sourceUsage.classifiers) if (!mainRow.metadata.some(note => note.text === text)) mainRow.metadata.push({ text, sourceUnit: mainRow.metadata.length });
       }
     }
-    return <Accordion type="single" collapsible {...(expandSingle && rows.length === 1 && rows[0] ? { defaultValue: rows[0].id } : {})} className="reading-meanings readings-popup-list">
+    return <Accordion type="multiple" {...(expandSingle && rows.length === 1 && rows[0] ? { defaultValue: [rows[0].id] } : {})} className="reading-meanings readings-popup-list">
       {header}
       {rows.map(row => {
         // Senses are a display grouping of the recorded glosses; each gloss keeps its own
