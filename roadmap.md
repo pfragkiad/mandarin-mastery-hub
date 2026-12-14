@@ -1,3 +1,9 @@
+# Secondary readings in the Sound chart and readings form
+- [x] Mark secondary readings on Sound chart character cards (pill + readings form), keeping the exact reading, meaning and audio.
+- [x] Add the remembered "Primary readings only" switch; the arrival character stays listed.
+- [x] Show the original Unihan translation as a character overview at the top of All readings.
+- [x] Regression tests for 觉 jiao4/nap, 泡 pao1/puffed, 乐 yue4/music, 地 di4/ground (sound cards and search); verified pāo at wide and phone widths.
+
 # Shared grid-card clearance and small copy icons
 ## Section arrivals and phrase hints
 - [x] Align right-side card section arrivals like Trace/Recall, preserving manual scrolling and library position.

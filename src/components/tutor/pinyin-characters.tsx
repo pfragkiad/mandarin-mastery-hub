@@ -9,7 +9,7 @@
 // Simplified + traditional forms of an ordinary script pair that both read this sound
 // with the same recorded meaning share one row (groupScriptForms); each box still opens
 // its own record and different ranks are listed per box.
-import { useEffect, useMemo, useRef, type ReactNode } from 'react';
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { glyphRadicalLinks } from '@/lib/glyph-presentation';
 import { ChevronRight, Puzzle } from 'lucide-react';
 import { openDetailsHint } from '@/lib/tile-hints';
@@ -17,14 +17,15 @@ import { Link, useSearch } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
 import { libraryEntries } from '@/lib/character-library';
 import { rememberSoundDetail } from '@/lib/detail-trail';
-import { characterAudioRequest, readingMeaning } from '@/lib/catalog-store';
+import { characterAudioRequest, isPrimaryReading, primaryReading, readingMeaning } from '@/lib/catalog-store';
 import { toneMark, type Tone } from '@/lib/pinyin-guide';
 import { characterDestinations, groupSoundForms, radicalDestinations, radicalsFirst, syllableCharacters } from '@/lib/syllable-characters';
 import { kindRankSource, usageOrder, usageRank } from '@/lib/usage-frequency';
 import { UsageLabel } from './usage-label';
 import { ExampleCardMeta, SentenceHints } from './sentence-section';
 import { ExamplePronunciation } from './example-pronunciation';
-import { splitReadings } from './reading-speakers';
+import { MoreReadingsBadge, splitReadings } from './reading-speakers';
+import { FilterWideningToggle } from './filter-form';
 import { SoundExampleGlyph } from './sound-example-glyph';
 import { CopyHanzi } from './copy-hanzi';
 import { TileStampHint } from './tile-stamp-hint';
@@ -36,6 +37,14 @@ import { ExampleSection, ExampleTabs } from './example-tabs';
 
 /** Characters shown before "Show all". */
 export const SYLLABLE_CHARACTERS_SHOWN = 5;
+
+/** Remembered "Primary readings only" choice for every sound's character list. */
+const PRIMARY_ONLY_KEY = 'tutor.sound.primaryReadingsOnly';
+
+/** A character listed under a sound that is not its designated primary reading (泡 under pāo).
+ *  Classifies the exact displayed reading; a record without a designated primary (unreviewed
+ *  polyphone) is never called secondary. */
+export const isSecondarySoundReading = (glyph: string, reading: string) => primaryReading(glyph) !== undefined && !isPrimaryReading(glyph, reading);
 
 /** Exact originating sound-example row. Focus only after the modal and expanded
  * grid settle; nearest scrolling leaves already-visible rows in place. */
@@ -81,7 +90,17 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
   const shownMeaning = (entry: (typeof entries)[number]) => (tone !== null ? readingMeaning(entry.hanzi, toneMark(base, tone)) : undefined) ?? entry.meaning;
   // Ordinary script pairs and exact radical-family forms share one sound entry only
   // with identical recorded meanings. Keep both form hints and count the shared entries.
-  const rows = useMemo(() => groupSoundForms(matches, shownMeaning, glyph => radicalCard(glyph)?.entry.id), [matches, base, tone, radicalCard]);
+  const allRows = useMemo(() => groupSoundForms(matches, shownMeaning, glyph => radicalCard(glyph)?.entry.id), [matches, base, tone, radicalCard]);
+  // Learner switch: hide characters that read this sound only as a secondary reading. Read
+  // after mount so the server and first client render agree; remembered across sounds.
+  const [primaryOnly, setPrimaryOnlyState] = useState(false);
+  useEffect(() => { try { setPrimaryOnlyState(localStorage.getItem(PRIMARY_ONLY_KEY) === '1'); } catch { /* storage unavailable */ } }, []);
+  const setPrimaryOnly = (value: boolean) => { setPrimaryOnlyState(value); try { localStorage.setItem(PRIMARY_ONLY_KEY, value ? '1' : '0'); } catch { /* ignore */ } };
+  const shownReading = tone !== null ? toneMark(base, tone).normalize('NFC') : '';
+  const secondaryRow = (row: (typeof allRows)[number]) => { const first = row.forms[0]; return Boolean(first && isSecondarySoundReading(first.hanzi, shownReading)); };
+  const secondaryCount = useMemo(() => allRows.filter(secondaryRow).length, [allRows, shownReading]);
+  // The character the learner arrived from always stays listed, even as a secondary reading.
+  const rows = useMemo(() => (primaryOnly ? allRows.filter(row => !secondaryRow(row) || row.forms.some(form => form.hanzi === search.focus)) : allRows), [allRows, primaryOnly, shownReading, search.focus]);
   // Resolve the actual form inside a grouped row, never a similar glyph or its
   // primary form. Lazy catalogue arrival re-evaluates expansion automatically.
   const selectedIndex = rows.findIndex(row => row.forms.some(form => form.hanzi === search.focus));
@@ -95,7 +114,9 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
       : !catalogVersion ? <p className="library-note">Loading characters…</p>
       : !matches.length ? <p className="library-note">No character in the dictionary reads <span lang="zh-Latn-pinyin">{toneMark(base, tone)}</span>.</p>
       : <>
-        <ExpandableCharacterGrid key={`${base}:${tone}:${includeTraditional}:${search.focus ?? ''}`} initialCount={SYLLABLE_CHARACTERS_SHOWN} totalCount={rows.length} defaultExpanded={selectedIndex >= SYLLABLE_CHARACTERS_SHOWN} {...(selectedKey ? { selectedKey } : {})} cards={rows.map(({ key, forms }) => {
+        {secondaryCount > 0 && <div className="sound-reading-filter"><FilterWideningToggle active={primaryOnly} onToggle={() => setPrimaryOnly(!primaryOnly)} label="Primary readings only" title={primaryOnly ? 'Showing only characters whose main reading is this sound. Click to include secondary readings.' : 'Hide characters that read this sound only as a secondary reading.'}/></div>}
+        {!rows.length && <p className="library-note">No character has <span lang="zh-Latn-pinyin">{shownReading}</span> as its primary reading.</p>}
+        <ExpandableCharacterGrid key={`${base}:${tone}:${includeTraditional}:${primaryOnly}:${search.focus ?? ''}`} initialCount={SYLLABLE_CHARACTERS_SHOWN} totalCount={rows.length} defaultExpanded={selectedIndex >= SYLLABLE_CHARACTERS_SHOWN} {...(selectedKey ? { selectedKey } : {})} cards={rows.map(({ key, forms }) => {
           // All forms in a row record the same meaning (groupScriptForms), so one line serves them.
           const first = forms[0];
           if (!first) return null;
@@ -116,6 +137,10 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
           // The card-wide link and centred arrow open the primary form (whose rank heads
           // the card), so the hint names exactly that glyph. It records the same return trail
           // as the tile links, so the details window's Back comes back to this sound.
+          // Secondary reading of this character: the card keeps this sound's own pinyin, audio
+          // and meaning, and the shared readings form shows its primary reading and the rest.
+          const secondary = isSecondarySoundReading(first.hanzi, reading);
+          const otherReadings = splitReadings(first.pinyin).length - 1;
           const primaryKind = radicalCard(first.hanzi) ? 'Radicals' : 'Characters';
           const primaryHint = openDetailsHint(first.hanzi, primaryKind);
           const arrow = <Link to="/characters" search={destinationFor(first)} resetScroll={false} className="detail-arrow-link small-card-target" title={primaryHint} aria-label={primaryHint}
@@ -152,6 +177,10 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
               <span className="example-pinyin-row"><span className="pinyin">{reading}</span><ExamplePronunciation request={characterAudioRequest(first.hanzi, spokenReading)} label={`character ${first.hanzi}`}/></span>
             </span>
             {meaning && <SmallGridMeaning text={meaning}/>}
+            {secondary && <span className="sound-secondary-reading">
+              <span className="word-hsk-id phrase-style-pill sound-secondary-pill" title={`${reading} is a secondary reading of ${first.hanzi}; its primary reading is ${primaryReading(first.hanzi)}.`}>Secondary reading</span>
+              <MoreReadingsBadge count={otherReadings} spoken={first.hanzi} reading={first.pinyin}/>
+            </span>}
           </span>
           </DetailExampleReference>
         </SoundCharacterCard>; })}/>

@@ -57,7 +57,7 @@ export function MoreReadingsBadge({ count, spoken, reading, chartFrom, onError }
   const data = readingPopupData(spoken, reading);
   // An ambiguous/contextual component reading must never borrow lexical translations.
   if (!data) return <span className="more-readings-badge">+{count} {count === 1 ? 'reading' : 'readings'}</span>;
-  return <ReadingsPopup count={count} glyph={spoken} items={data.items} sourceItems={data.sourceItems} speaker={each => <AudioControlGroup><GlyphReadingSpeaker spoken={spoken} reading={each} variant="tile" onError={onError}/>{chartFrom && <SoundChartLink reading={each} from={chartFrom} variant="tile"/>}</AudioControlGroup>}/>;
+  return <ReadingsPopup count={count} glyph={spoken} items={data.items} sourceItems={data.sourceItems} {...(data.overview ? { overview: data.overview } : {})} speaker={each => <AudioControlGroup><GlyphReadingSpeaker spoken={spoken} reading={each} variant="tile" onError={onError}/>{chartFrom && <SoundChartLink reading={each} from={chartFrom} variant="tile"/>}</AudioControlGroup>}/>;
 }
 
 /** "reading 🔊 / reading 🔊": every primary reading beside its own speaker. `prefix` (e.g. "Name · ")

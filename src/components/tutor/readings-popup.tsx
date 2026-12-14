@@ -6,15 +6,20 @@ import { Sheet, SheetContent, SheetTitle } from '@/components/ui/sheet';
 import { ReadingMeanings } from './reading-meanings';
 import { loadReviewedTranslationSenses, type ReviewedTranslationFile } from '@/lib/reviewed-translation-senses';
 import { SectionPlaceholder } from './section-placeholder';
+import { MeaningText } from './meaning-text';
+import { supplementaryReadingUsage } from '@/lib/translation-senses';
 
 /** Shared +N readings form. Exact rows and speakers are supplied by the caller; it owns
  * visibility and lazy editorial-partition loading. A bottom sheet replaces the anchored popup when its readable width
  * no longer fits, not based on device type. Neither presentation changes library history. */
-export function ReadingsPopup({ count, glyph, items, sourceItems = [], speaker }: {
+export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview, speaker }: {
   count: number; glyph: string;
   items: { reading: string; meaning: string }[];
   /** Original single-reading text can retain explicit Cantonese/CL metadata omitted by a later split. */
   sourceItems?: { reading: string; meaning: string }[] | undefined;
+  /** Original character-wide dictionary gloss (Unihan), shown above the per-reading rows. It
+   * spans every reading, so it carries no pinyin or speaker of its own. */
+  overview?: string | undefined;
   speaker: (reading: string) => ReactNode;
 }) {
   const [open, setOpen] = useState(false);
@@ -39,9 +44,11 @@ export function ReadingsPopup({ count, glyph, items, sourceItems = [], speaker }
   useEffect(() => { setOpen(false); }, [glyph]);
   const label = `+${count} ${count === 1 ? 'reading' : 'readings'}`;
   const trigger = <Button variant="outline" size="sm" className="more-readings-badge" aria-label={`All readings of ${glyph}: ${label}`} onClick={event => event.stopPropagation()}>{label}</Button>;
+  // Cantonese text stays in its own entry below; classifier lists stay with their reading.
+  const overviewText = overview ? supplementaryReadingUsage(overview).main.trim() : '';
   const content = !settled
     ? <SectionPlaceholder heading={null} label="Readings" shape="text" rows={Math.min(4, Math.max(2, count))}/>
-    : <ReadingMeanings items={items} sourceItems={sourceItems} speaker={speaker} translationPopup reviewed={reviewed?.entries[glyph]}/>;
+    : <>{overviewText && <p className="readings-overview"><span className="readings-overview-label">Character overview (Unihan)</span><span lang="en"><MeaningText text={overviewText}/></span></p>}<ReadingMeanings items={items} sourceItems={sourceItems} speaker={speaker} translationPopup reviewed={reviewed?.entries[glyph]}/></>;
   if (narrow) return <Sheet open={open} onOpenChange={setOpen}>
     {/* A real Button keeps the same shared pill styling in both presentations. */}
     <Button variant="outline" size="sm" className="more-readings-badge" aria-label={`All readings of ${glyph}: ${label}`} onClick={event => { event.stopPropagation(); setOpen(true); }}>{label}</Button>

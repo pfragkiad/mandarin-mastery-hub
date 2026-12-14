@@ -7292,6 +7292,13 @@ html:root .translation-qualifier.translation-qualifier .tile-speaker > svg.lucid
 @container (max-width: 440px) { .readings-popup-list { grid-template-columns: max-content minmax(0, 1fr); } .readings-popup-list .reading-meaning > :is(h3, .reading-single-sense, [role='region'], .reading-translation-metadata) { grid-column: 1 / -1; } .readings-popup-list .reading-single-sense, html:root button.reading-translation-trigger.reading-translation-trigger, .reading-translation-content { padding-left: 0; } .readings-popup-list .reading-single-sense, html:root button.reading-translation-trigger.reading-translation-trigger { padding-top: 0; } }
 @container (max-width: 440px) { .readings-popup-list .reading-translation-metadata { padding-left: calc(3ch + 12px); } }
 
+/* Character-wide original gloss above the per-reading rows: label line, then the text. */
+.readings-overview { display: grid; gap: 4px; margin: 12px 0 2px; padding: 10px 12px; border: 1px solid var(--border); border-radius: var(--form-radius); font-size: var(--small-card-meaning-size); line-height: 1.45; }
+.readings-overview-label { color: var(--muted-foreground); font-size: var(--card-pill-size); font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+/* Sound chart: secondary-reading marker + readings form under the translation, clickable
+   above the card-wide link; the switch sits above the character grid. */
+.sound-secondary-reading { position: relative; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 4px; pointer-events: auto; }
+.sound-reading-filter { display: flex; justify-content: flex-end; margin: 0 0 10px; }
 .readings-form-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .readings-form-heading h3 { margin: 0; padding-right: 0; }
 .readings-form-heading > button { flex: none; width: var(--readings-action-size); height: var(--readings-action-size); }

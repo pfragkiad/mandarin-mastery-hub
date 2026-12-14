@@ -256,7 +256,7 @@ export type ReadingPopupItem = { reading: string; meaning: string };
  * metadata may not be repeated in the later dictionary augmentation. A combined original row
  * with several readings is never assigned to one of them by guesswork. A single-reading record
  * without a reviewed split still gets a popup when it has same-pinyin usage entries. */
-export function readingPopupData(glyph: string, pinyin: string): { items: ReadingPopupItem[]; sourceItems: ReadingPopupItem[] } | null {
+export function readingPopupData(glyph: string, pinyin: string): { items: ReadingPopupItem[]; sourceItems: ReadingPopupItem[]; overview?: string } | null {
   const row = [...catalog.characters, ...catalog.radicals, ...catalog.components].find(item => item[0] === glyph && item[1] === pinyin);
   if (!row) return null;
   const readings = pinyin.split('/').map(part => part.trim()).filter(Boolean);
@@ -268,7 +268,10 @@ export function readingPopupData(glyph: string, pinyin: string): { items: Readin
   const originalReadings = original[1].split('/').map(part => part.trim()).filter(Boolean);
   const sourceItems = validReviewed && originalReadings.length === 1 && items.some(item => item.reading === originalReadings[0])
     ? [{ reading: originalReadings[0] as string, meaning: original[2] }] : [];
-  return { items, sourceItems };
+  // The original character-wide gloss is not owned by any single reviewed reading, so the
+  // popup shows it as a separate overview above the per-reading rows (reviewed splits only).
+  const overview = validReviewed ? original[2].trim() : '';
+  return { items, sourceItems, ...(overview ? { overview } : {}) };
 }
 
 let pending: Promise<void> | null = null;
