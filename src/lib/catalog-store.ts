@@ -92,12 +92,19 @@ export function recordedCatalogRow(row: CatalogRow): CatalogRow | undefined {
 // Rows by glyph, rebuilt whenever the catalogue is rehydrated (catalog.version).
 let primaryIndex: { version: number; rows: Map<string, CatalogRow[]> } | null = null;
 
-/** The readings a record originally listed, plus how many reviewed readings were added later
- * (和: "hé", 5 added). Cards show only these primary readings with a "+N readings" badge; the
- * full list stays in the detail card's Advanced drawer. Fails closed to the full recorded
- * reading unless the exact displayed row has a validated source tuple whose readings are all
- * still listed (a replaced reading, 剖 pǒ → pǒu, is never presented as the primary one). */
-export function primaryReadings(glyph: string, pinyin: string): { pinyin: string; added: number } {
+/** The readings a record's cards lead with, plus how many further readings sit behind the
+ * "+N readings" badge.
+ * - Readings added later by review are counted, not shown (和: "hé", 5 added).
+ * - A record whose original row already joined several readings (差 "chà / chā") leads with the
+ *   first listed one only, because one combined translation cannot say which reading owns which
+ *   sense; `lead` names it so the card can show that reading's own reviewed meaning. This needs
+ *   the validated per-reading split of this exact row; without it both readings stay.
+ * - A character whose senses belong to different related characters (发 → 發 / 髮, reviewed
+ *   meaningPointers) keeps every reading: its cards pair each reading with its own meaning.
+ * Fails closed to the full recorded reading unless the exact displayed row has a validated
+ * source tuple whose readings are all still listed (a replaced reading, 剖 pǒ → pǒu, is never
+ * presented as the primary one). */
+export function primaryReadings(glyph: string, pinyin: string): { pinyin: string; added: number; lead?: string } {
   if (!primaryIndex || primaryIndex.version !== catalog.version) {
     const rows = new Map<string, CatalogRow[]>();
     for (const key of ['characters', 'radicals', 'components'] as const) for (const row of catalog[key]) {
@@ -109,10 +116,18 @@ export function primaryReadings(glyph: string, pinyin: string): { pinyin: string
   const split = (value: string) => value.split('/').map(part => part.trim()).filter(Boolean);
   const row = primaryIndex.rows.get(glyph)?.find(item => item[1] === pinyin);
   const original = row ? recordedCatalogRow(row)?.[1] : undefined;
-  if (!original || original === pinyin) return { pinyin, added: 0 };
+  if (!row || !original) return { pinyin, added: 0 };
   const shown = split(pinyin), first = split(original);
-  if (!first.length || first.length >= shown.length || first.some(reading => !shown.includes(reading))) return { pinyin, added: 0 };
-  return { pinyin: first.join(' / '), added: shown.length - first.length };
+  // The reviewed split must describe exactly this row: same combined meaning, same readings.
+  const reviewed = readingMeanings(glyph);
+  const splitApplies = Boolean(reviewed && row[2] === catalog.readingMeanings[glyph]?.combined && reviewed.length === shown.length && reviewed.every((item, index) => item.reading === shown[index]?.normalize('NFC')));
+  if (splitApplies && catalog.meaningPointers[glyph]) return { pinyin, added: 0 };
+  // Every original reading must still be listed before any of them is called primary.
+  if (!first.length || first.some(reading => !shown.includes(reading))) return { pinyin, added: 0 };
+  const lead = splitApplies && first.length > 1 ? first[0] : undefined;
+  const primary = lead ? [lead] : first;
+  if (primary.length >= shown.length) return { pinyin, added: 0 };
+  return { pinyin: primary.join(' / '), added: shown.length - primary.length, ...(lead ? { lead } : {}) };
 }
 
 export function hydrateCatalog(data: CatalogData, identities?: RadicalIdentityFile, strokes?: RadicalStrokeFile, strokeCatalog?: StrokeFile) {

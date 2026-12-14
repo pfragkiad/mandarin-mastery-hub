@@ -13,6 +13,8 @@ import { useWorkspace } from './workspace';
 import { GlyphReadingSpeaker, MultiReadingSpeakers, isMultiReading } from './reading-speakers';
 import { ExamplePronunciation } from './example-pronunciation';
 import { MeaningText } from './meaning-text';
+import { PairedReadings } from './paired-readings';
+import { pairedReadingRows } from '@/lib/meaning-pointers';
 import { catalog } from '@/lib/catalog-store';
 import { libraryEntries } from '@/lib/character-library';
 import { UsageLabel } from './usage-label';
@@ -338,6 +340,8 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
         </span>
       </DetailExampleReference>}
       {matchingWords.map(entry => {
+        // The hero already identifies this glyph; only a longer word needs its own Hanzi.
+        const showWordHanzi = Array.from(entry.hanzi).length > 1;
         const entryInk = wordInk({ hanzi: entry.hanzi }) === 'card-ink-radical' ? 'card-ink-radical' : '';
         const current = wordIsCurrent(entry);
         return <DetailExampleReference key={entry.search.word} className={`lesson-hint-word${current ? ' is-current' : ''}`}>
@@ -347,7 +351,7 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
           <span className="lesson-hint-word-label"><span>As a word</span>{entry.hsk && <span className="word-hsk-id hsk-level-pill" title={entry.hsk.title}>{entry.hsk.label}</span>}{current && <CurrentMarker/>}</span>
           {!current && <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ChevronRight/></span>}
           <span className="lesson-hint-word-row">
-            <span lang="zh-CN" className={`lesson-hint-word-hanzi ${entryInk}`.trim()}>{entry.hanzi}</span>
+            {showWordHanzi && <span lang="zh-CN" className={`lesson-hint-word-hanzi ${entryInk}`.trim()}>{entry.hanzi}</span>}
             <span className="lesson-hint-word-facts">
               <span className="lesson-hint-word-pronunciation"><span className="pinyin">{entry.pinyin}</span>
                 {entry.pinyin && <ExamplePronunciation request={{ text: entry.hanzi, reading: entry.pinyin, audio: entry.audio ?? null }} label={entry.hanzi}/>}
@@ -365,7 +369,11 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
             ? <MultiReadingSpeakers spoken={row.spoken} reading={row.pinyin} variant="example"/>
             : <><span className="pinyin">{row.pinyin}</span><GlyphReadingSpeaker spoken={row.spoken} reading={row.pinyin} variant="example"/></>)
           : row.componentName ? <span className="pinyin">Name · {row.componentName}</span> : null;
-        const glyphEl = <span lang="zh-CN" className={`lesson-hint-word-hanzi ${row.ink}`.trim()}>{row.glyph}</span>;
+        // A character whose senses belong to different related characters (发 → 發 / 髮) pairs
+        // each reading with its own sense. Validated against the exact library record, never
+        // against the display-joined hint text; "→ 髮" stays unlinked (the row is one link).
+        const record = row.componentName ? undefined : libraryEntries(row.kind).find(entry => entry.id === row.id && entry.hanzi === row.glyph);
+        const paired = record ? pairedReadingRows(row.glyph, record.pinyin, record.meaning, row.kind !== 'Radicals') : null;
         const rowLabel = openDetailsHint(row.glyph, row.kind);
         const current = glyphIsCurrent(row);
         return <DetailExampleReference key={row.id} className={`lesson-hint-word${current ? ' is-current' : ''}`}>
@@ -380,10 +388,10 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
           {/* Same centred navigation mark as the other small reference cards. */}
           {!current && <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ChevronRight/></span>}
           <span className="lesson-hint-word-row">
-            {glyphEl}
             <span className="lesson-hint-word-facts">
+              {paired ? <PairedReadings rows={paired} plain className="lesson-hint-paired" speaker={reading => <GlyphReadingSpeaker spoken={row.spoken} reading={reading} variant="example"/>}/> : <>
               <span className="lesson-hint-word-pronunciation">{inlineReading}</span>
-              {row.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={row.meaning}/></span>}
+              {row.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={row.meaning}/></span>}</>}
             </span>
           </span>
         </DetailExampleReference>;

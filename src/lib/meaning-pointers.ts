@@ -1,4 +1,5 @@
-import { catalog } from './catalog-store';
+import { catalog, groupReadingMeanings } from './catalog-store';
+import { cardReadingSplit } from './glyph-presentation';
 import { relatedGroup } from './character-variants';
 
 /**
@@ -43,4 +44,24 @@ export function cardMeaningPointers(glyph: string, _pinyin: string, meaning: str
   // Cards show the original translation only; per-reading lines live in the Advanced drawer.
   const parts = meaningPointers(glyph, meaning);
   return parts ? [parts] : null;
+}
+
+/** One line of a paired card: the reading(s) that share one sense, that sense, and its pointers. */
+export type PairedReadingRow = { readings: string[]; meaning: string; parts: MeaningPart[] | null };
+
+/**
+ * Reading-with-meaning lines for a character whose senses belong to different related
+ * characters (发: fā "issue, dispatch…" → 發, fà / fǎ "hair" → 髮). Only these records keep every
+ * reading on cards and headings, each paired with its own sense, because the reading is what
+ * tells the related characters apart. Null for every other record (cards then lead with one
+ * primary reading). Fails closed: needs the reviewed pointer record and the validated
+ * per-reading split of this exact record. `links: false` (radical cards, which have no related
+ * characters) keeps the paired lines without pointers.
+ */
+export function pairedReadingRows(glyph: string, pinyin: string, meaning: string, links = true): PairedReadingRow[] | null {
+  const record = catalog.meaningPointers[glyph];
+  const split = record ? cardReadingSplit(glyph, pinyin, meaning) : null;
+  if (!record || !split) return null;
+  const rows = groupReadingMeanings(split).map(group => ({ readings: group.readings, meaning: group.meaning, parts: links ? meaningPointers(glyph, record.combined, group.meaning, group.first.reading) : null }));
+  return rows.length > 1 ? rows : null;
 }

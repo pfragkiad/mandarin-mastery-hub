@@ -15,13 +15,13 @@ const word = { hanzi: '爱', pinyin: 'ài', meaning: 'love', search: { tab: 'wor
 const character = { kind: 'Characters', id: 'Characters:爱', pinyin: 'ài', meaning: 'love', search: { tab: 'Characters', id: 'Characters:爱' } };
 
 describe('RecordKindSwitch', () => {
-  it('keeps only the first translation sense when abbreviating menu entries', () => {
-    expect(kindOptionMeaning('(bound form) worker; (bound form) workshop; troublesome')).toBe('(bound form) worker…');
-    expect(kindOptionMeaning('to do · to engage in · to write')).toBe('to do…');
+  it('retains all recorded senses without premature ellipses', () => {
+    expect(kindOptionMeaning('(bound form) worker; (bound form) workshop; troublesome')).toBe('(bound form) worker; (bound form) workshop; troublesome');
+    expect(kindOptionMeaning('to do · to engage in · to write')).toBe('to do · to engage in · to write');
   });
   it('keeps a single translation intact without adding an omission mark', () => {
     expect(kindOptionMeaning('  to do  ')).toBe('to do');
-    expect(kindOptionMeaning('worker; ')).toBe('worker');
+    expect(kindOptionMeaning('worker; ')).toBe('worker;');
   });
   it('stays a plain label when the form has no other entry', () => {
     state.words = [word]; state.glyphs = [];
