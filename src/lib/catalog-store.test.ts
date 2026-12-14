@@ -11,6 +11,51 @@ beforeEach(async () => {
 });
 afterEach(() => vi.unstubAllGlobals());
 
+describe('primary reading designation', () => {
+  it('uses the first reviewed reading for polyphones and treats subsequent readings as secondary', () => {
+    store.hydrateCatalog(readCatalog());
+    for (const [glyph, primary, secondary] of [
+      ['觉', 'jué', ['jiào']],
+      ['泡', 'pào', ['pāo']],
+      ['乐', 'lè', ['yuè', 'lào']],
+      ['长', 'zhǎng', ['cháng', 'zhàng']],
+    ] as const) {
+      expect(store.primaryReading(glyph)).toBe(primary);
+      expect(store.isPrimaryReading(glyph, primary)).toBe(true);
+      expect(store.isPrimaryReading(glyph, primary.normalize('NFD'))).toBe(true);
+      for (const reading of secondary) expect(store.isPrimaryReading(glyph, reading)).toBe(false);
+      expect(store.isPrimaryReading(glyph, 'unknown')).toBe(false);
+    }
+    for (const [glyph, review] of Object.entries(store.catalog.readingMeanings)) {
+      expect(store.primaryReading(glyph), glyph).toBe(Object.keys(review.readings)[0]);
+    }
+  });
+
+  it('uses the sole character reading without borrowing component or family readings', () => {
+    store.hydrateCatalog(readCatalog());
+    expect(store.primaryReading('字')).toBe('zì');
+    expect(store.isPrimaryReading('字', 'zì')).toBe(true);
+    expect(store.isPrimaryReading('字', 'zī')).toBe(false);
+    expect(store.primaryReading('水')).toBe('shuǐ');
+    expect(store.primaryReading('⻗')).toBeUndefined();
+    expect(store.primaryReading('unknown')).toBeUndefined();
+    expect(store.isPrimaryReading('unknown', '')).toBe(false);
+  });
+
+  it('fails closed on stale reviews and unreviewed polyphones, and rebuilds after hydration', () => {
+    store.hydrateCatalog(readCatalog());
+    expect(store.primaryReading('觉')).toBe('jué');
+    const row = store.catalog.characters.find(row => row[0] === '觉')!;
+    row[2] = 'changed source meaning';
+    expect(store.primaryReading('觉')).toBeUndefined();
+    expect(store.isPrimaryReading('觉', 'jué')).toBe(false);
+    store.hydrateCatalog(readCatalog());
+    expect(store.primaryReading('觉')).toBe('jué');
+    delete store.catalog.readingMeanings['觉'];
+    expect(store.primaryReading('觉')).toBeUndefined();
+  });
+});
+
 describe('split catalogue loading', () => {
   it('joins the recorded sections and sidecars once while retaining shared row arrays', async () => {
     const rows = { characters: store.catalog.characters, radicals: store.catalog.radicals, components: store.catalog.components, strokes: store.catalog.strokes };

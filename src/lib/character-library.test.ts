@@ -1,7 +1,76 @@
 import { describe, expect, it } from 'vitest';
 import { defaultPreferences } from './learning-preferences';
-import { filterLibrary, libraryEntries, libraryPage, libraryDestination, glyphScript, radicalCardRecord, radicalVariantFallback, radicalVariantEntry, savedGlyphEntry, savedGlyphDestination } from './character-library';
+import { filterLibrary, libraryEntries, libraryPage, libraryDestination, glyphScript, radicalCardRecord, radicalVariantFallback, radicalVariantEntry, savedGlyphEntry, savedGlyphDestination, rowSearchText } from './character-library';
 import { radicalForm } from './radical-strokes';
+import { catalog } from './catalog-store';
+import { displayMeaning } from './glyph-presentation';
+describe('reviewed character reading search', () => {
+  it('keeps records without a reading when the pinyin query is empty', () => {
+    const entry = { id: 'Components:⺀', hanzi: '⺀', pinyin: '', meaning: 'Two-dot component', note: '' };
+    expect(filterLibrary([entry], '', '', false, true, undefined, undefined, true, true)).toEqual([entry]);
+  });
+  it.each([
+    ['觉', 'nap', 'jiào', 'jiao4', 'jiao1'],
+    ['觉', 'sleep', 'jiào', 'jiao4', 'jiao1'],
+    ['泡', 'puffed', 'pāo', 'pao1', 'pao2'],
+    ['乐', 'music', 'yuè', 'yue4', 'yue1'],
+    ['长', 'Taiwan reading', 'zhàng', 'zhang4', 'zhang1'],
+    ['地', 'ground', 'dì', 'di4', 'di1'],
+    ['差', 'official post', 'chāi', 'chai1', 'chai2'],
+    ['呢', 'wool fabric', 'ní', 'ni2', 'ni4'],
+  ])('finds %s by reviewed %s and its secondary pinyin', (glyph, meaning, marked, numbered, wrongTone) => {
+    const entries = libraryEntries('Characters');
+    const matches = (query: string, pinyinOnly = false, exact = false) => filterLibrary(entries, query, '', false, false, undefined, undefined, pinyinOnly, exact).some(entry => entry.hanzi === glyph);
+    expect(matches(meaning)).toBe(true);
+    expect(matches(meaning, true)).toBe(false);
+    for (const [pinyinOnly, exact] of [[false, false], [true, false], [true, true]]) {
+      expect(matches(marked, pinyinOnly, exact)).toBe(true);
+      expect(matches(numbered, pinyinOnly, exact)).toBe(true);
+      expect(matches(wrongTone, pinyinOnly, exact)).toBe(false);
+    }
+  });
+
+  it('refreshes reviewed text without replacing entries and rejects a changed source', () => {
+    const entries = libraryEntries('Characters');
+    const record = catalog.readingMeanings['泡']!;
+    const meaning = record.readings['pāo']!;
+    const combined = record.combined;
+    const matches = (query: string) => filterLibrary(entries, query).some(entry => entry.hanzi === '泡');
+    try {
+      expect(matches('puffed')).toBe(true);
+      record.readings['pāo'] = 'edited review gloss';
+      expect(matches('puffed')).toBe(false);
+      expect(matches('edited review gloss')).toBe(true);
+      record.combined = 'changed source definition';
+      expect(matches('edited review gloss')).toBe(false);
+    } finally {
+      record.readings['pāo'] = meaning;
+      record.combined = combined;
+    }
+  });
+
+  it('indexes every reviewed character gloss and its original definition despite card presentation', () => {
+    const normalize = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+    const entries = new Map(libraryEntries('Characters').map(entry => [entry.hanzi, entry]));
+    for (const [glyph, review] of Object.entries(catalog.readingMeanings)) {
+      const entry = entries.get(glyph);
+      if (!entry) continue; // Pure component forms are browsed in Components.
+      const text = rowSearchText(entry, entry.hanzi, entry.pinyin, entry.meaning, entry.note);
+      for (const meaning of Object.values(review.readings)) expect(text.meaning, glyph).toContain(normalize(meaning));
+      expect(text.meaning, glyph).toContain(normalize(displayMeaning(review.combined)));
+    }
+  });
+
+  it('does not lend lexical secondary readings or meanings to contextual family forms', () => {
+    const heading = libraryEntries('Radicals').find(entry => entry.kangxiIndex === 96)!;
+    const form = radicalForm(96, '96-1')!;
+    const variant = radicalVariantEntry(heading, form);
+    expect(variant.hanzi).toBe('王');
+    expect(filterLibrary([variant], 'wang4', '', false, true)).toEqual([]);
+    expect(filterLibrary([variant], 'to rule', '', false, true)).toEqual([]);
+  });
+});
+
 describe('Catalogue requirements', () => {
   it('preserves exact traditional script for lion in Practice', () => {
     expect(glyphScript('獅')).toBe('Traditional');

@@ -91,7 +91,37 @@ export function recordedCatalogRow(row: CatalogRow): CatalogRow | undefined {
 }
 
 // Rows by glyph, rebuilt whenever the catalogue is rehydrated (catalog.version).
-let primaryIndex: { version: number; rows: Map<string, CatalogRow[]> } | null = null;
+let primaryIndex: { version: number; rows: Map<string, CatalogRow[]>; characters: Map<string, CatalogRow> } | null = null;
+
+/** Shared exact-glyph lookup; never scan all Characters for each search row. */
+function catalogRowIndex() {
+  if (!primaryIndex || primaryIndex.version !== catalog.version) {
+    const rows = new Map<string, CatalogRow[]>();
+    for (const key of ['characters', 'radicals', 'components'] as const) for (const row of catalog[key]) {
+      const list = rows.get(row[0]);
+      if (list) list.push(row); else rows.set(row[0], [row]);
+    }
+    primaryIndex = { version: catalog.version, rows, characters: new Map(catalog.characters.map(row => [row[0], row])) };
+  }
+  return primaryIndex;
+}
+
+/** First listed reviewed reading, independent of card presentation exceptions.
+ * Single-reading Characters use their sole recorded reading. Missing/stale reviews
+ * and unreviewed polyphones have no designated primary; never borrow a family reading. */
+export function primaryReading(glyph: string): string | undefined {
+  const reviewed = readingMeanings(glyph);
+  if (reviewed) return Object.keys(catalog.readingMeanings[glyph]!.readings)[0];
+  if (catalog.readingMeanings[glyph]) return undefined;
+  const readings = catalogRowIndex().characters.get(glyph)?.[1].split('/').map(part => part.trim()).filter(Boolean);
+  return readings?.length === 1 ? readings[0] : undefined;
+}
+
+/** Compare exact recorded tones (NFC accepts canonically equivalent tone marks). */
+export function isPrimaryReading(glyph: string, reading: string): boolean {
+  const primary = primaryReading(glyph);
+  return primary !== undefined && primary.normalize('NFC') === reading.trim().normalize('NFC');
+}
 // Cheap gate for single-reading cards: only these glyphs can have additional same-pinyin
 // Cantonese/classifier entries, so ordinary cards never run the full usage/count adapter.
 let readingUsageGlyphs = new Set<string>();
@@ -111,16 +141,8 @@ const containsReadingUsage = (text: string) => /[（(]\s*Cant(?:\.|onese)\s*[）
  * source tuple whose readings are all still listed (a replaced reading, 剖 pǒ → pǒu, is never
  * presented as the primary one). */
 export function primaryReadings(glyph: string, pinyin: string): { pinyin: string; added: number; lead?: string } {
-  if (!primaryIndex || primaryIndex.version !== catalog.version) {
-    const rows = new Map<string, CatalogRow[]>();
-    for (const key of ['characters', 'radicals', 'components'] as const) for (const row of catalog[key]) {
-      const list = rows.get(row[0]);
-      if (list) list.push(row); else rows.set(row[0], [row]);
-    }
-    primaryIndex = { version: catalog.version, rows };
-  }
   const split = (value: string) => value.split('/').map(part => part.trim()).filter(Boolean);
-  const row = primaryIndex.rows.get(glyph)?.find(item => item[1] === pinyin);
+  const row = catalogRowIndex().rows.get(glyph)?.find(item => item[1] === pinyin);
   const original = row ? recordedCatalogRow(row)?.[1] : undefined;
   if (!row || !original) return { pinyin, added: 0 };
   const shown = split(pinyin), first = split(original);
@@ -205,7 +227,7 @@ export function hydrateCatalog(data: CatalogData, identities?: RadicalIdentityFi
  *  later data correction can never leave a stale split showing (callers keep the combined text). */
 export function readingMeanings(glyph: string): { reading: string; meaning: string }[] | null {
   const record = catalog.readingMeanings[glyph];
-  const row = record ? catalog.characters.find(item => item[0] === glyph) : undefined;
+  const row = record ? catalogRowIndex().characters.get(glyph) : undefined;
   if (!record || !row || row[2] !== record.combined) return null;
   const readings = row[1].split('/').map(part => part.trim()).filter(Boolean);
   if (readings.length < 2 || readings.length !== Object.keys(record.readings).length || readings.some(reading => !record.readings[reading])) return null;

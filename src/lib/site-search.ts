@@ -1,22 +1,18 @@
-import { referenceCatalog, type ReferenceKind } from './character-library';
+import { referenceCatalog, rowSearchText, type ReferenceKind, type RowSearchText } from './character-library';
 import { includeScript, type CharacterScript } from './learning-preferences';
 import { vocabularyKind, type Word } from './mandarin';
 import { usageRank } from './usage-frequency';
-import { radicalSearchGlyphs } from './radical-identities';
-import { relatedGroup } from './character-variants';
-import { cardMeaning, cardReadingSplit, displayMeaning } from './glyph-presentation';
+import { cardMeaning, cardReadingSplit } from './glyph-presentation';
 import { characterMeaning } from './vocabulary-meaning';
 import { pinyinReadingMatches } from './pinyin-tones';
-import { componentFormMeaning } from './component-form-references';
 import { normalizeHanziWhitespace } from './hanzi-whitespace';
 
 const normalize = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
 // Global search scans every word and catalogue row on each keystroke, so the
 // normalized free text of each record is cached per record object (a WeakMap,
-// so replaced or hydrated rows simply get fresh entries). Reference rows also
-// remember the radical search glyphs they were built with and rebuild when the
-// radical data loads later, so cached text never goes stale.
+// so replaced or hydrated rows simply get fresh entries). Reference text uses
+// the same reviewed-reading adapter as the Glyphs library.
 const wordText = new WeakMap<Word, { source: string; hanziPinyinMeaning: string; all: string; hanzi: string; meaning: string; meaningWords: string[] }>();
 const wordSearchText = (w: Word) => {
   let text = wordText.get(w);
@@ -28,27 +24,6 @@ const wordSearchText = (w: Word) => {
   }
   return text;
 };
-type RowText = { source: string[]; text: string; normalizedPinyin: string; readings: string[]; meaning: string; written: string };
-const rowText = new WeakMap<object, RowText>();
-const rowSearchText = (row: object, hanzi: string, pinyin: string, meaning: string, note: string) => {
-  // Exact reviewed variant meanings are searchable just as they are in the library.
-  // A linked character's different pronunciation never enters this record's readings.
-  // Strip trailing/leading "Kangxi radical N" index notes so free-text and English
-  // searches match the trimmed translation shown on cards, not hidden index labels.
-  meaning = displayMeaning(componentFormMeaning(hanzi, pinyin, meaning) ?? meaning);
-  const glyphs = radicalSearchGlyphs(hanzi).join(' ');
-  // Related characters (干 ↔ 乾 / 幹) are written forms of one recorded association set.
-  const related = relatedGroup(hanzi).join(' ');
-  const source = [hanzi, pinyin, meaning, note, glyphs, related];
-  let text = rowText.get(row);
-  // Rebuild whenever any source field differs, so an in-place update is never missed.
-  if (!text || text.source.some((value, index) => value !== source[index])) {
-    text = { source, text: normalize(`${hanzi} ${pinyin} ${meaning} ${note} ${glyphs}`), normalizedPinyin: normalize(pinyin), readings: pinyin.split(/[,/;]/), meaning: normalize(meaning), written: `${hanzi} ${glyphs} ${related}` };
-    rowText.set(row, text);
-  }
-  return text;
-};
-
 export type SearchHit =
   | { kind: 'Word'; word: Word }
   | { kind: ReferenceKind; hanzi: string; pinyin: string; meaning: string; note: string; script?: CharacterScript; readingSplit?: { reading: string; meaning: string }[] };
@@ -105,7 +80,7 @@ export function searchAll(items: Word[], query: string, includeTraditional = fal
   // top of free text; 'pinyin' matches readings loosely; 'exact' whole readings only.
   // Hanzi mode also accepts the row's sourced radical search glyphs (e.g. 氵 for
   // radical 85), the same identities free-text search already uses.
-  const refMatch = (text: RowText) =>
+  const refMatch = (text: RowSearchText) =>
     pinyinMode === 'hanzi' ? text.written.includes(written)
     : pinyinMode === 'english' ? text.meaning.includes(q)
     : pinyinMode === 'any'

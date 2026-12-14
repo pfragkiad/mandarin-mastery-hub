@@ -3,7 +3,8 @@ import { includeScript, type CharacterScript } from './learning-preferences';
 import { kindFromId, sortByUsage, usageOrder, usageRank, usageRankMatches, type RankSource } from './usage-frequency';
 import { radicalIdentity, radicalSearchGlyphs } from './radical-identities';
 import { radicalFamily, radicalForms, radicalForm, radicalFormStrokeCount, type RadicalForm } from './radical-strokes';
-import { displayMeaning, glyphPresentation, pureComponentForm } from './glyph-presentation';
+import { cardReadingSplit, displayMeaning, glyphPresentation, pureComponentForm } from './glyph-presentation';
+import { componentFormMeaning } from './component-form-references';
 import { pinyinReadingMatches } from './pinyin-tones';
 import { contextualVariantIdentity } from './radical-contextual-identity';
 import { relatedGroup, scriptHead } from './character-variants';
@@ -27,6 +28,9 @@ export const referenceCatalog: { kind: ReferenceKind; entries: CatalogRow[] }[] 
 ];
 const strokeSamples = [ ['丶', 'diǎn', 'Dot'], ['一', 'héng', 'Horizontal'], ['丨', 'shù', 'Vertical'], ['丿', 'piě', 'Left-falling'], ['㇏', 'nà', 'Right-falling'], ['㇀', 'tí', 'Rising'] ];
 const cache = new Map<LibraryKind, { version: number; entries: LibraryEntry[] }>();
+// Card meanings may lead with one reading. Search retains the exact source tuple
+// behind each generated entry, without lending that tuple to contextual variants.
+const entrySources = new WeakMap<object, { row: CatalogRow; pinyin: string; meaning: string }>();
 export const TREE_SOURCE = 'Make Me a Hanzi IDS (bddc96d)';
 /** The recorded Make Me a Hanzi tree of exactly this glyph, as a spreadable `decomposition` field
  *  (empty when none is recorded). Radical variant forms take their own glyph's tree through this,
@@ -46,7 +50,8 @@ export function libraryEntries(kind: LibraryKind): LibraryEntry[] {
   // Pure component forms exist once, in the Components tab; the Characters tab keeps the
   // ordinary characters, including dual radical forms such as 门 and 马.
   const visible = kind === 'Characters' ? rows.filter(row => !pureComponentForm(row[0] ?? '')) : rows;
-  const entries = visible.map(([hanzi = '', pinyin = '', meaning = '', note = '', script]) => {
+  const entries = visible.map(row => {
+    const [hanzi = '', pinyin = '', meaning = '', note = '', script] = row;
     const presentation = glyphPresentation(hanzi, kind, pinyin, meaning);
     // Radicals carry their own exact-glyph tree too, like Characters and Components; strokes never do.
     const tree = kind === 'Strokes' ? undefined : catalog.trees[hanzi];
@@ -54,13 +59,41 @@ export function libraryEntries(kind: LibraryKind): LibraryEntry[] {
     // A Components row with no stroke count (⺗, ⺈, ⺮…) takes its exact form's count from the radical
     // family file, where the same code point is recorded; its own count always wins when present.
     const kangxiIndex = kind === 'Radicals' ? Number(note.match(/\bRadical #(\d+)\b/i)?.[1]) : NaN;
-    return { id: `${kind}:${hanzi}`, hanzi, pinyin: presentation.characterPinyin, meaning: presentation.meaning, note, ...(Number.isInteger(kangxiIndex) && kangxiIndex >= 1 && kangxiIndex <= 214 ? { kangxiIndex } : {}), ...(script ? { script: script as CharacterScript } : {}), strokes: kind === 'Strokes' ? undefined : Number(note.match(/^(\d+) strokes?/)?.[1]) || (kind === 'Components' ? radicalFormStrokeCount(hanzi) : undefined),
+    const entry = { id: `${kind}:${hanzi}`, hanzi, pinyin: presentation.characterPinyin, meaning: presentation.meaning, note, ...(Number.isInteger(kangxiIndex) && kangxiIndex >= 1 && kangxiIndex <= 214 ? { kangxiIndex } : {}), ...(script ? { script: script as CharacterScript } : {}), strokes: kind === 'Strokes' ? undefined : Number(note.match(/^(\d+) strokes?/)?.[1]) || (kind === 'Components' ? radicalFormStrokeCount(hanzi) : undefined),
       ...glyphDecomposition(tree ? hanzi : '') };
+    entrySources.set(entry, { row: row as CatalogRow, pinyin: entry.pinyin, meaning: entry.meaning });
+    return entry;
   });
   cache.set(kind, { version: catalog.version, entries });
   return entries;
 }
 const normalize = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+
+export type RowSearchText = { source: string[]; text: string; normalizedPinyin: string; readings: string[]; meaning: string; written: string };
+const rowText = new WeakMap<object, RowSearchText>();
+/** Shared in-memory glyph search fields. Reviewed glosses include their recorded labels;
+ * only an exact lexical row may add them, never a contextual family form or linked glyph.
+ * Keep written forms separate so Hanzi searches cannot match characters mentioned in glosses. */
+export function rowSearchText(row: object, hanzi: string, pinyin: string, meaning: string, note: string): RowSearchText {
+  const binding = entrySources.get(row);
+  const original = binding && binding.row[0] === hanzi && binding.pinyin === pinyin && binding.meaning === meaning && binding.row[1] === pinyin ? binding.row : undefined;
+  const reviewed = cardReadingSplit(hanzi, pinyin, original?.[2] ?? meaning) ?? [];
+  const originalMeaning = reviewed.length && original ? displayMeaning(original[2]) : '';
+  const reviewedMeanings = reviewed.map(item => item.meaning).join(' ');
+  const readings = [...new Set([...pinyin.split(/[,/;]/), ...reviewed.map(item => item.reading)].map(value => value.trim()).filter(Boolean))];
+  meaning = displayMeaning(componentFormMeaning(hanzi, pinyin, meaning) ?? meaning);
+  const glyphs = radicalSearchGlyphs(hanzi).join(' ');
+  const related = relatedGroup(hanzi).join(' ');
+  const source = [hanzi, pinyin, meaning, note, glyphs, related, readings.join(' / '), reviewedMeanings, originalMeaning];
+  let text = rowText.get(row);
+  // Validate inputs on every lookup, including in-place review edits and lazy hydration.
+  if (!text || text.source.some((value, index) => value !== source[index])) {
+    const allMeanings = `${meaning} ${originalMeaning} ${reviewedMeanings}`;
+    text = { source, text: normalize(`${hanzi} ${readings.join(' ')} ${allMeanings} ${note} ${glyphs}`), normalizedPinyin: normalize(readings.join(' / ')), readings, meaning: normalize(allMeanings), written: `${hanzi} ${glyphs} ${related}` };
+    rowText.set(row, text);
+  }
+  return text;
+}
 /** Bookmark-only identities preserve the recorded family and form key, including duplicate glyphs. */
 export function radicalVariantEntry(heading: LibraryEntry, form: RadicalForm): LibraryEntry {
   const first = radicalFamily(heading.kangxiIndex ?? 0)?.forms.find(item => item.character === heading.hanzi);
@@ -118,8 +151,7 @@ export function filterLibrary(entries: LibraryEntry[], query: string, strokeCoun
   const q = normalize(query);
   const hanQuery = /\p{Script=Han}/u.test(query);
   const matchesQuery = (entry: LibraryEntry) => {
-    if (pinyinOnly && pinyinExact) return entry.pinyin.split(/[,/;]/).some(reading => pinyinReadingMatches(reading, query, true));
-    if (pinyinOnly) return pinyinReadingMatches(entry.pinyin, query, false);
+    if (!q) return true;
     // Plain (non-Pinyin) mode still honours pinyin input exactly like global
     // search: tone numbers or marks ("shi1", "shī") match readings even though
     // the Hanzi, meaning and note text never contains digits.
@@ -129,8 +161,10 @@ export function filterLibrary(entries: LibraryEntry[], query: string, strokeCoun
     // hold the stroke's own Chinese name (横折), which stays searchable.
     // Context-dependent related characters (干 ↔ 乾 / 幹, from the v1.4.0 variants file) are
     // written forms of one recorded association set, so they still find each other.
-    if (hanQuery) return [entry.hanzi, ...relatedGroup(entry.hanzi), ...(kind === 'Strokes' ? [entry.note ?? ''] : []), ...radicalSearchGlyphs(entry.hanzi), ...(entry.kangxiIndex ? radicalFamily(entry.kangxiIndex)?.forms.flatMap(form => [form.character, ...form.aliases]) ?? [] : [])].join(' ').includes(normalizeHanziWhitespace(query).trim());
-    return normalize([entry.hanzi, entry.pinyin, displayMeaning(entry.meaning), entry.note, ...radicalSearchGlyphs(entry.hanzi), ...(entry.kangxiIndex ? radicalFamily(entry.kangxiIndex)?.forms.flatMap(form => [form.character, ...form.aliases]) ?? [] : [])].join(' ')).includes(q) || pinyinReadingMatches(entry.pinyin, query, false);
+    if (hanQuery && !pinyinOnly) return [entry.hanzi, ...relatedGroup(entry.hanzi), ...(kind === 'Strokes' ? [entry.note ?? ''] : []), ...radicalSearchGlyphs(entry.hanzi), ...(entry.kangxiIndex ? radicalFamily(entry.kangxiIndex)?.forms.flatMap(form => [form.character, ...form.aliases]) ?? [] : [])].join(' ').includes(normalizeHanziWhitespace(query).trim());
+    const text = rowSearchText(entry, entry.hanzi, entry.pinyin, entry.meaning, entry.note);
+    if (pinyinOnly) return text.readings.some(reading => pinyinReadingMatches(reading, query, pinyinExact));
+    return text.text.includes(q) || text.readings.some(reading => pinyinReadingMatches(reading, query, false)) || Boolean(entry.kangxiIndex && normalize(radicalFamily(entry.kangxiIndex)?.forms.flatMap(form => [form.character, ...form.aliases]).join(' ') ?? '').includes(q));
   };
   // "Include lower ranks" widens a rank group into rank 1..group.max (usage-frequency
   // usageRankMatches); unranked records have no rank and stay out.

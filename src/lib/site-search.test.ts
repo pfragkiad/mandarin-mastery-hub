@@ -2,10 +2,58 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import { isSearchableQuery, searchAll, startSearchMode } from './site-search';
 import { words } from './mandarin';
 import * as frequency from './usage-frequency';
+import { catalog } from './catalog-store';
 
 afterEach(() => vi.restoreAllMocks());
 
 describe('Header search across the library', () => {
+  it.each([
+    ['觉', 'nap', 'jiào', 'jiao4', 'jiao1'],
+    ['觉', 'sleep', 'jiào', 'jiao4', 'jiao1'],
+    ['泡', 'puffed', 'pāo', 'pao1', 'pao2'],
+    ['乐', 'music', 'yuè', 'yue4', 'yue1'],
+    ['长', 'Taiwan reading', 'zhàng', 'zhang4', 'zhang1'],
+    ['地', 'ground', 'dì', 'di4', 'di1'],
+    ['差', 'official post', 'chāi', 'chai1', 'chai2'],
+    ['呢', 'wool fabric', 'ní', 'ni2', 'ni4'],
+  ])('finds %s by reviewed %s and its secondary reading in every search mode', (glyph, meaning, marked, numbered, wrongTone) => {
+    const matches = (query: string, mode: Parameters<typeof searchAll>[4] = 'any') => searchAll([], query, false, Infinity, mode).some(hit => hit.kind === 'Character' && hit.hanzi === glyph);
+    expect(matches(meaning)).toBe(true);
+    expect(matches(meaning, 'english')).toBe(true);
+    expect(matches(meaning, 'pinyin')).toBe(false);
+    for (const mode of ['any', 'pinyin', 'exact'] as const) {
+      expect(matches(marked, mode)).toBe(true);
+      expect(matches(numbered, mode)).toBe(true);
+      expect(matches(wrongTone, mode)).toBe(false);
+    }
+  });
+
+  it('refreshes cached reviewed glosses after edits and rejects a stale split', () => {
+    const record = catalog.readingMeanings['泡']!;
+    const meaning = record.readings['pāo']!;
+    const row = catalog.characters.find(row => row[0] === '泡')!;
+    const combined = row[2];
+    const matches = (query: string) => searchAll([], query, false, Infinity, 'english').some(hit => hit.kind === 'Character' && hit.hanzi === '泡');
+    try {
+      expect(matches('puffed')).toBe(true);
+      record.readings['pāo'] = 'edited review gloss';
+      expect(matches('puffed')).toBe(false);
+      expect(matches('edited review gloss')).toBe(true);
+      row[2] = 'changed source definition';
+      expect(matches('edited review gloss')).toBe(false);
+    } finally {
+      record.readings['pāo'] = meaning;
+      row[2] = combined;
+    }
+  });
+
+  it('keeps script filtering and written-form scope when indexing reviewed glosses', () => {
+    expect(searchAll([], 'nap', false, Infinity).some(hit => hit.kind === 'Character' && hit.hanzi === '覺')).toBe(false);
+    expect(searchAll([], 'nap', true, Infinity).some(hit => hit.kind === 'Character' && hit.hanzi === '覺')).toBe(true);
+    // 場 occurs only in 觉's classifier gloss, not in its written forms.
+    expect(searchAll([], '場', true, Infinity, 'hanzi').some(hit => hit.kind === 'Character' && hit.hanzi === '觉')).toBe(false);
+  });
+
   it('finds the supplied idiom with pasted blank lines or spaces', () => {
     const word = { id: 'copied-idiom', hanzi: '有的放矢', pinyin: 'yǒudì-fàngshǐ', meaning: 'have a clear objective', translation: '', type: 'idiom', collection: 'test', level: '7', sentence: '', entryKind: 'word' as const };
     for (const query of ['有\n\n的\n\n放\n\n矢', '有 的 放 矢']) {
