@@ -5,6 +5,7 @@ import { hydrateCatalog, type CatalogData } from '@/lib/catalog-store';
 import type { RadicalStrokeFile } from '@/lib/radical-strokes';
 import type { Word } from '@/lib/mandarin';
 import * as catalogStore from '@/lib/catalog-store';
+import * as strokeNameSource from '@/lib/stroke-names';
 
 const navigateSpy = vi.hoisted(() => vi.fn());
 vi.mock('@tanstack/react-router', () => ({
@@ -64,6 +65,40 @@ const catalogData: CatalogData = {
 };
 
 hydrateCatalog(catalogData);
+
+describe('basic names while optional source names load', () => {
+  let nameSpy: ReturnType<typeof vi.spyOn> | undefined;
+  afterEach(() => { nameSpy?.mockRestore(); cleanup(); localStorage.clear(); writer.create.mockReturnValue(writer); });
+
+  it('draws and names every stroke before a slow lookup, then updates names without rebuilding playback', async () => {
+    let resolveNames!: (names: strokeNameSource.StrokeName[]) => void;
+    nameSpy = vi.spyOn(strokeNameSource, 'strokeNames').mockImplementationOnce(() =>
+      new Promise(resolve => { resolveNames = resolve; }));
+    writer.create.mockClear().mockReturnValue(writer);
+    localStorage.setItem('tutor-stroke-panel-open', 'true');
+    render(<WritingPractice character="学" view="practice" mode="trace"/>);
+    await waitFor(() => expect(document.querySelectorAll('.stroke-estimated')).toHaveLength(2));
+    expect([...document.querySelectorAll('.stroke-estimated')].every(node => node.textContent === 'est.')).toBe(true);
+    expect(writer.create).toHaveBeenCalledTimes(1);
+    await act(async () => resolveNames([
+      { name: '横', pinyin: 'héng', provisional: true }, { name: '竖', pinyin: 'shù', provisional: true },
+    ]));
+    await waitFor(() => expect([...document.querySelectorAll('.stroke-estimated')].every(node => node.textContent === 'ver.')).toBe(true));
+    expect(document.querySelectorAll('[data-stroke-index] .stroke-pinyin')).toHaveLength(2);
+    expect(writer.create).toHaveBeenCalledTimes(1);
+  });
+
+  it('keeps drawing and basic names when the optional name lookup rejects', async () => {
+    nameSpy = vi.spyOn(strokeNameSource, 'strokeNames').mockRejectedValueOnce(new Error('Name source unavailable'));
+    writer.create.mockClear().mockReturnValue(writer);
+    localStorage.setItem('tutor-stroke-panel-open', 'true');
+    render(<WritingPractice character="学" view="practice" mode="trace"/>);
+    await waitFor(() => expect(document.querySelectorAll('.stroke-estimated')).toHaveLength(2));
+    expect([...document.querySelectorAll('.stroke-estimated')].every(node => node.textContent === 'est.')).toBe(true);
+    expect(writer.create).toHaveBeenCalledTimes(1);
+    expect(screen.queryByText('Stroke data couldn’t load. Please try again.')).toBeNull();
+  });
+});
 
 describe('individual stroke score review', () => {
   afterEach(() => { cleanup(); localStorage.clear(); writer.create.mockReturnValue(writer); });

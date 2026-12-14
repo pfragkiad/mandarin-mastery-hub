@@ -1,0 +1,596 @@
+{
+  "format": "stroke-names-frontend-handover",
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "branch": "main",
+  "frontendWiring": "implemented",
+  "deploymentVerified": false,
+  "priority": [
+    "Original recorded names and exact native family records",
+    "Bound complementary names only after an original lookup misses",
+    "Explicitly estimated alternatives or a basic estimate for every drawn path"
+  ],
+  "lengthPolicy": "2>1 only orders estimated fallback alternatives; length never validates a source or resolves a name.",
+  "runtimeUrl": "/data/stroke-names/supplements.json",
+  "bindings": [
+    {
+      "path": "public/data/stroke-names/supplements.json",
+      "sha256": "468f403e8da4b9d14c1aae871d5c21d1329b89ecb6cfce0bf3d70b8523a70101",
+      "bytes": 3339171
+    },
+    {
+      "path": "src/lib/stroke-names.ts",
+      "sha256": "606a907be7ce6b401f17255314f9202ddf4b0f862ccdc571c61b0c6ecb4552b4",
+      "bytes": 5557
+    },
+    {
+      "path": "src/lib/stroke-name-supplements.ts",
+      "sha256": "e86652b502c0062355b3c0ff9cc2b65b0273a7202ae05dded8098b3f3de81379",
+      "bytes": 6123
+    },
+    {
+      "path": "src/lib/stroke-name-fallback.ts",
+      "sha256": "c5b3967dcfc92d282b12d9fba24fedef6e8c4413c8809c7cceb26df74eeb3611",
+      "bytes": 3591
+    },
+    {
+      "path": "src/components/tutor/writing-practice.tsx",
+      "sha256": "260a9f86918fb73028cb08329408ebe626138de6a7754e097603e01b8370e62f",
+      "bytes": 147434
+    },
+    {
+      "path": "src/lib/license-information.ts",
+      "sha256": "a820e937bc2067799f5e9a4b2ed1e29c28631e0a5cf39c43e72a6424364c8148",
+      "bytes": 10362
+    }
+  ],
+  "coverage": {
+    "scope": "Distinct exact glyphs across the original catalogue and family-selection baseline; existing recorded names plus imported source versions.",
+    "baselineGlyphs": 9608,
+    "withExistingOrSupplementalSequences": 9231,
+    "singleDisplayedChoiceAtEveryStroke": 8143,
+    "withSlashAlternatives": 1088,
+    "estimatedConflictFallbackPositions": 1135,
+    "independentCorrectnessReviewClaimed": false
+  },
+  "import": {
+    "importedGlyphs": 2350,
+    "importedRecordIds": 2783,
+    "filledFamilySelections": 11,
+    "byTier": {
+      "exact-recorded-complement": 923,
+      "component-derived-version": 535,
+      "conflicting-source-version": 892
+    },
+    "heldGlyphs": 379
+  },
+  "disagreements": {
+    "unresolvedDisagreementPositions": 1338,
+    "wholeCharacterGroups": 40,
+    "websiteSupportedPositions": 731,
+    "wholeCharacterPairs": 35,
+    "wholeCharacterMultiWayGroups": 5,
+    "consistentWholeCharacterGroups": 35,
+    "mappedComparisonPositions": 712,
+    "mappedComparisonGroups": 52
+  },
+  "remainingGroups": [
+    {
+      "names": [
+        "撇",
+        "竖撇"
+      ],
+      "positions": 641,
+      "glyphs": 477
+    },
+    {
+      "names": [
+        "竖弯",
+        "竖折"
+      ],
+      "positions": 133,
+      "glyphs": 120
+    },
+    {
+      "names": [
+        "横",
+        "横折"
+      ],
+      "positions": 64,
+      "glyphs": 61
+    },
+    {
+      "names": [
+        "横",
+        "竖"
+      ],
+      "positions": 60,
+      "glyphs": 58
+    },
+    {
+      "names": [
+        "横折",
+        "竖"
+      ],
+      "positions": 60,
+      "glyphs": 59
+    },
+    {
+      "names": [
+        "卧钩",
+        "扁斜钩",
+        "斜钩"
+      ],
+      "positions": 43,
+      "glyphs": 43
+    },
+    {
+      "names": [
+        "横折弯钩",
+        "横斜钩"
+      ],
+      "positions": 42,
+      "glyphs": 42
+    },
+    {
+      "names": [
+        "撇折",
+        "横"
+      ],
+      "positions": 40,
+      "glyphs": 16
+    },
+    {
+      "names": [
+        "捺",
+        "提捺"
+      ],
+      "positions": 36,
+      "glyphs": 36
+    },
+    {
+      "names": [
+        "横折",
+        "点"
+      ],
+      "positions": 31,
+      "glyphs": 19
+    },
+    {
+      "names": [
+        "横折",
+        "横折折撇"
+      ],
+      "positions": 30,
+      "glyphs": 30
+    },
+    {
+      "names": [
+        "竖",
+        "竖撇"
+      ],
+      "positions": 20,
+      "glyphs": 20
+    },
+    {
+      "names": [
+        "横折",
+        "横折钩"
+      ],
+      "positions": 18,
+      "glyphs": 12
+    },
+    {
+      "names": [
+        "竖弯钩",
+        "竖提"
+      ],
+      "positions": 16,
+      "glyphs": 16
+    },
+    {
+      "names": [
+        "提捺",
+        "点"
+      ],
+      "positions": 15,
+      "glyphs": 10
+    },
+    {
+      "names": [
+        "竖",
+        "竖钩"
+      ],
+      "positions": 14,
+      "glyphs": 14
+    },
+    {
+      "names": [
+        "撇折",
+        "点"
+      ],
+      "positions": 12,
+      "glyphs": 12
+    },
+    {
+      "names": [
+        "斜钩",
+        "横"
+      ],
+      "positions": 9,
+      "glyphs": 9
+    },
+    {
+      "names": [
+        "横折",
+        "横撇",
+        "横钩"
+      ],
+      "positions": 8,
+      "glyphs": 8
+    },
+    {
+      "names": [
+        "斜钩",
+        "竖"
+      ],
+      "positions": 7,
+      "glyphs": 7
+    },
+    {
+      "names": [
+        "横",
+        "竖钩"
+      ],
+      "positions": 5,
+      "glyphs": 5
+    },
+    {
+      "names": [
+        "撇",
+        "撇折"
+      ],
+      "positions": 4,
+      "glyphs": 4
+    },
+    {
+      "names": [
+        "撇折",
+        "竖"
+      ],
+      "positions": 4,
+      "glyphs": 4
+    },
+    {
+      "names": [
+        "撇",
+        "横折"
+      ],
+      "positions": 3,
+      "glyphs": 3
+    },
+    {
+      "names": [
+        "横",
+        "竖折折",
+        "竖折撇"
+      ],
+      "positions": 3,
+      "glyphs": 3
+    },
+    {
+      "names": [
+        "横折弯钩",
+        "横折提"
+      ],
+      "positions": 3,
+      "glyphs": 3
+    },
+    {
+      "names": [
+        "竖",
+        "竖折折"
+      ],
+      "positions": 3,
+      "glyphs": 3
+    },
+    {
+      "names": [
+        "横斜弯钩",
+        "横斜钩"
+      ],
+      "positions": 2,
+      "glyphs": 2
+    },
+    {
+      "names": [
+        "撇",
+        "横"
+      ],
+      "positions": 1,
+      "glyphs": 1
+    },
+    {
+      "names": [
+        "撇",
+        "横折钩"
+      ],
+      "positions": 1,
+      "glyphs": 1
+    },
+    {
+      "names": [
+        "撇折",
+        "竖折"
+      ],
+      "positions": 1,
+      "glyphs": 1
+    },
+    {
+      "names": [
+        "横",
+        "横折钩"
+      ],
+      "positions": 1,
+      "glyphs": 1
+    },
+    {
+      "names": [
+        "横",
+        "横撇",
+        "横钩"
+      ],
+      "positions": 1,
+      "glyphs": 1
+    },
+    {
+      "names": [
+        "横折钩",
+        "横钩"
+      ],
+      "positions": 1,
+      "glyphs": 1
+    },
+    {
+      "names": [
+        "横折钩",
+        "竖"
+      ],
+      "positions": 1,
+      "glyphs": 1
+    },
+    {
+      "names": [
+        "横折钩",
+        "竖撇"
+      ],
+      "positions": 1,
+      "glyphs": 1
+    },
+    {
+      "names": [
+        "横撇",
+        "横钩",
+        "点"
+      ],
+      "positions": 1,
+      "glyphs": 1
+    },
+    {
+      "names": [
+        "点",
+        "竖弯"
+      ],
+      "positions": 1,
+      "glyphs": 1
+    },
+    {
+      "names": [
+        "竖",
+        "竖折"
+      ],
+      "positions": 1,
+      "glyphs": 1
+    },
+    {
+      "names": [
+        "竖折弯钩",
+        "竖钩"
+      ],
+      "positions": 1,
+      "glyphs": 1
+    }
+  ],
+  "examples": [
+    {
+      "glyph": "丟",
+      "strokeNumber": 5,
+      "stroke": {
+        "name": "撇折",
+        "pinyin": "piě zhé"
+      },
+      "provisional": false,
+      "geometrySha256": "a7a97e5dd9963666a81cb4913e85811e7868d94314a0b7eeceb34d0eb50d3f82"
+    },
+    {
+      "glyph": "伕",
+      "strokeNumber": 5,
+      "stroke": {
+        "name": "竖撇 / 撇",
+        "pinyin": "shù piě / piě",
+        "alternatives": [
+          "撇",
+          "竖撇"
+        ],
+        "resolution": "fallback-source-alternatives",
+        "ambiguous": true,
+        "estimated": true,
+        "fallbackReason": "source-name-conflict"
+      },
+      "provisional": true,
+      "geometrySha256": "efb052e0b363488915f5dcc5061181941871b951d7c939afe8c0eea8e2ba26e7"
+    },
+    {
+      "glyph": "亂",
+      "strokeNumber": 12,
+      "stroke": {
+        "name": "点",
+        "pinyin": "diǎn",
+        "alternatives": [
+          "点",
+          "捺"
+        ],
+        "resolution": "website-supported-name",
+        "ambiguous": false,
+        "websiteEvidence": [
+          {
+            "source": "gushiju",
+            "url": "https://gushiju.net/zidian/%E4%BA%82",
+            "sha256": "b555885a75280fadf643c57c84401bbf94c98607e392216f26ddb1d4cb795983",
+            "name": "点"
+          },
+          {
+            "source": "dancihu",
+            "url": "https://www.dancihu.com/bishun/4e82.htm",
+            "sha256": "e3e0e71dae6ee420201934526f99f2c7213f36e046ca38fa772867950432537a",
+            "name": "点"
+          }
+        ]
+      },
+      "provisional": true,
+      "geometrySha256": "49c0e06ea2129a4faec0db96f70e670741ae106d5ac31955c90a077cbbaa6867"
+    },
+    {
+      "glyph": "澀",
+      "strokeNumber": 13,
+      "stroke": {
+        "name": "提",
+        "pinyin": "tí",
+        "alternatives": [
+          "提",
+          "点"
+        ],
+        "resolution": "website-supported-name",
+        "ambiguous": false,
+        "websiteEvidence": [
+          {
+            "source": "gushiju",
+            "url": "https://gushiju.net/zidian/%E6%BE%80",
+            "sha256": "9d5050a6a066e602dca2951c0abc547850c91b438dba89c4ee90f01cd4636ab0",
+            "name": "提"
+          },
+          {
+            "source": "dancihu",
+            "url": "https://www.dancihu.com/bishun/6f80.htm",
+            "sha256": "8c2855a05ec34c52478191687a196871751fea9144e97b7e5df144185194875c",
+            "name": "提"
+          }
+        ]
+      },
+      "provisional": true,
+      "geometrySha256": "22a56c6168bc36546697adcfdb2d5a03f054542ae1a34126bb99405ae0d86ccd"
+    },
+    {
+      "glyph": "牴",
+      "strokeNumber": 4,
+      "stroke": {
+        "name": "提",
+        "pinyin": "tí",
+        "alternatives": [
+          "提",
+          "竖"
+        ],
+        "resolution": "website-supported-name",
+        "ambiguous": false,
+        "websiteEvidence": [
+          {
+            "source": "gushiju",
+            "url": "https://gushiju.net/zidian/%E7%89%B4",
+            "sha256": "bd5c7f225dc5abb22bf9465946bde58a6f893a51310ca2234b00052772cef24f",
+            "name": "提"
+          },
+          {
+            "source": "dancihu",
+            "url": "https://www.dancihu.com/bishun/7274.htm",
+            "sha256": "4907252cd738eea71d42a0c021b8985827e2a7f798b20c9cddc144a0b86eb619",
+            "name": "提"
+          }
+        ]
+      },
+      "provisional": true,
+      "geometrySha256": "87a83e76894b0d54d97dee0e4518fa4f864b3e697a3b0604386b0b185d749362"
+    },
+    {
+      "glyph": "聯",
+      "strokeNumber": 13,
+      "stroke": {
+        "name": "竖提",
+        "pinyin": "shù tí",
+        "alternatives": [
+          "竖提",
+          "竖折"
+        ],
+        "resolution": "website-supported-name",
+        "ambiguous": false,
+        "websiteEvidence": [
+          {
+            "source": "gushiju",
+            "url": "https://gushiju.net/zidian/%E8%81%AF",
+            "sha256": "70a924a1548ab0bc7194f0cb3779cb68bcf12470a548b85abd0566e5d96a8ff9",
+            "name": "竖提"
+          },
+          {
+            "source": "dancihu",
+            "url": "https://www.dancihu.com/bishun/806f.htm",
+            "sha256": "8cb23cb13d5f54a99b3fcd78f102d9aa39dd72e0d142a8847565f041161bfe00",
+            "name": "竖提"
+          }
+        ]
+      },
+      "provisional": true,
+      "geometrySha256": "19494494c25d1d20b062b98690f53f0f2f36fe5b8a13c598a600e67379f42007"
+    },
+    {
+      "glyph": "慼",
+      "strokeNumber": 9,
+      "stroke": {
+        "name": "斜钩",
+        "pinyin": "xié gōu",
+        "alternatives": [
+          "斜钩",
+          "卧钩",
+          "竖钩"
+        ],
+        "resolution": "website-supported-name",
+        "ambiguous": false,
+        "websiteEvidence": [
+          {
+            "source": "gushiju",
+            "url": "https://gushiju.net/zidian/%E6%85%BC",
+            "sha256": "e27432f5af8841ac1710ce434bb29eebd39b2a55fc9e99e1dca391766cff4582",
+            "name": "斜钩"
+          },
+          {
+            "source": "dancihu",
+            "url": "https://www.dancihu.com/bishun/617c.htm",
+            "sha256": "6d4fac8bbfe8b2bd3990703c37d4c2301c3e417021a32e7680d0d70cf76f0165",
+            "name": "斜钩"
+          }
+        ]
+      },
+      "provisional": true,
+      "geometrySha256": "9ab14952153daa0efeefc9d270cc589ae75d148774828e8c128ac010e3d78c58"
+    },
+    {
+      "glyph": "鱻",
+      "strokeNumber": 2,
+      "stroke": {
+        "name": "横钩",
+        "pinyin": "héng gōu"
+      },
+      "provisional": true,
+      "geometrySha256": "f059f0f205fe3f6871b080b4cfd3613850425f798986c1ffda97240101b140a7"
+    }
+  ],
+  "verificationReport": "reports/stroke-name-verification.md"
+}

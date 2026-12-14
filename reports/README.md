@@ -1,5 +1,63 @@
 # Audit and review reports
 
+[Stroke-name frontend handover](stroke-names-frontend-handover.md) and
+[machine-readable bindings](stroke-names-frontend-handover.json) document the
+implemented shared frontend integration, original-source priority, fallback-only
+2>1 ordering, display states, current coverage, acceptance examples and checks.
+
+[Longer-name priority inventory](stroke-name-longer-priority-review.md),
+[spreadsheet](stroke-name-longer-priority-review.csv),
+[full evidence](stroke-name-longer-priority-review.json) and
+[visual review](stroke-name-longer-priority-review.html) gather 1,151 mixed-length
+positions across 658 glyphs. The original 1,131 single-winner decisions and 20
+additional longest-label ties remain separate. Choices at that snapshot and
+reference comparisons are offline review evidence. The app now uses length only
+to order explicitly estimated fallback alternatives; original sources retain priority.
+
+[Smaller stroke-name groups](stroke-name-smaller-groups-web-review.md),
+[position ledger](stroke-name-smaller-groups-web-review.json) and
+[spreadsheet](stroke-name-smaller-groups-web-review.csv) review 408 positions in
+17 groups after the first website review. Exact glyph/count/source-order checks
+and conservative Hanzi Writer direction checks guard accepted name choices.
+
+[Stroke-name verification](stroke-name-verification.md) records the passing
+checks, immediate basic fallback behavior and reproduced pre-existing test/build
+limitations for this integration.
+
+[Website stroke-name review](stroke-name-web-review.md) and its
+[531-position evidence ledger](stroke-name-web-review.json) check the three
+requested pairs against exact traditional-character dictionary entries. Official
+Taiwan and Mainland naming charts remain separately attributed type references.
+Published slashes and different-order forms remain unresolved; the app imports
+only supported exact-position provisional choices, keeping original alternatives.
+
+[Complementary stroke-name import](stroke-name-import.md) records 923 recorded
+complements, 892 conflicting-source versions and 535 component-derived versions.
+Existing names retain priority; provisional versions and basic estimates are
+marked, and every drawn stroke keeps a fallback. The
+[batch review](stroke-name-review-batches.md), [visual viewer](stroke-name-review-batches.html)
+and [CSV](stroke-name-review-batches.csv) group remaining name sets with exact
+paths, source conventions, component contexts and checksum-scoped membership.
+No batch approvals are created by grouping. The earlier missing-name/material
+reports below are frozen **pre-import snapshots**, preserved as selection inputs.
+
+[Missing stroke names: completed material collection and audit](missing-stroke-names.md),
+[complete per-glyph JSON](missing-stroke-names.json), [per-record CSV](missing-stroke-names.csv)
+and [current adapter baseline](missing-stroke-names-baseline.json) cover every raw
+Character/Component/Radical row and family-qualified form. The 44-resource source
+collection retains original bytes/checksums; exact table candidates, component
+derivations, regional references, count conflicts and unavailable outlines remain
+separate. Generated/checked by `scripts/audit-missing-stroke-names.mjs` and
+`scripts/audit-stroke-name-materials.py`; downloads by
+`scripts/acquire-stroke-name-materials.py`. No runtime or approval changes.
+
+[Stroke-name library comparison](stroke-name-sources.md) and its
+[generated coverage audit](stroke-name-source-audit.json) compare pinned cnchar,
+cnchar-trad and hanzilib sources against the exact self-hosted Hanzi Writer glyphs.
+Recorded entries, component-derived sequences, ambiguities and count agreement
+remain distinct; this research does not change runtime naming or validate geometry.
+See the [source guide](../importer/data/stroke-names/README.md).
+
 - [Complete Characters/Components frontend handoff](glyph-completeness-frontend-handoff.md), [combined JSON](glyph-completeness-frontend-handoff.json), [combined spreadsheet](glyph-completeness-frontend-handoff.csv): raw and browsable counts, all 106 affected exact records across 67 glyphs, completed definition fixes, intentional component-only gaps, four scoped follow-ups and frontend acceptance checks. Generated/checked by `scripts/audit-glyph-completeness.mjs`; publication status is explicit.
 
 - [Component translation/pinyin completeness](component-completeness.md), [complete JSON](component-completeness.json), [spreadsheet CSV](component-completeness.csv): all 1,843 exact Components records, raw versus rendered gaps and source-checked follow-ups. Generated/checked by `scripts/audit-component-completeness.mjs`; includes the bundled Character definition supplements without modifying app data.

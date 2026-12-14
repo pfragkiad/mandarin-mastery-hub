@@ -1,0 +1,714 @@
+{
+  "format": "stroke-name-reference-acquisition-plan",
+  "date": "2026-12-14",
+  "scope": "Detailed names and contextual components; Mainland/Taiwan/Hong Kong references and Japanese labeled-stroke comparison. Excludes unrelated fonts, speech/media and other-language curricula.",
+  "secondaryIndex": {
+    "repository": "hanzi-chai/strokes",
+    "commit": "283a2e2da3efffbf7c32edcb5ec22788c1aafab7"
+  },
+  "materials": [
+    {
+      "id": "cn-gf0023",
+      "file": "G-gf-0023-2020.pdf",
+      "category": "mainland-reference",
+      "kind": "pdf",
+      "purpose": "Stroke naming, order or contextual component reference; never automatic name binding.",
+      "urls": [
+        {
+          "url": "https://www.moe.gov.cn/jyb_sjzl/ziliao/A19/202103/W020210318300204215237.pdf",
+          "provenance": "primary-site"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/zispace/hanzi-docs/main/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/2-GF-%E8%AF%AD%E8%A8%80%E6%96%87%E5%AD%97%E8%A7%84%E8%8C%83/20201123-GF%200023-2020%E3%80%8A%E9%80%9A%E7%94%A8%E8%A7%84%E8%8C%83%E6%B1%89%E5%AD%97%E7%AC%94%E9%A1%BA%E8%A7%84%E8%8C%83%E3%80%8B.pdf",
+          "provenance": "secondary-mirror"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/G/gf-0023-2020.pdf",
+          "gitBlobSha": "53faf84b4eeb3399c0ae46819e91b4dcd4f0b641",
+          "provenance": "pinned-secondary-mirror"
+        }
+      ]
+    },
+    {
+      "id": "cn-1997",
+      "file": "G-stroke-order-1997.pdf",
+      "category": "mainland-reference",
+      "kind": "pdf",
+      "purpose": "Stroke naming, order or contextual component reference; never automatic name binding.",
+      "urls": [
+        {
+          "url": "https://www.moe.gov.cn/jyb_sjzl/ziliao/A19/201001/W020181228294361117660.pdf",
+          "provenance": "primary-site"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/zispace/hanzi-docs/main/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/1-%E6%97%A7%E7%89%88%E5%AD%97%E8%A1%A8/19970407-%E7%8E%B0%E4%BB%A3%E6%B1%89%E8%AF%AD%E9%80%9A%E7%94%A8%E5%AD%97%E7%AC%94%E9%A1%BA%E8%A7%84%E8%8C%83.pdf",
+          "provenance": "secondary-mirror"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/G/stroke-order-1997.pdf",
+          "gitBlobSha": "9996a58e3f515d307bf35e104cf624a84f876d5e",
+          "provenance": "pinned-secondary-mirror"
+        }
+      ]
+    },
+    {
+      "id": "cn-gf3002",
+      "file": "G-gf-3002-1999.pdf",
+      "category": "mainland-reference",
+      "kind": "pdf",
+      "purpose": "Stroke naming, order or contextual component reference; never automatic name binding.",
+      "urls": [
+        {
+          "url": "https://www.moe.gov.cn/jyb_sjzl/ziliao/A19/201001/W020150902457900316281.pdf",
+          "provenance": "primary-site"
+        },
+        {
+          "url": "https://gf.ywky.edu.cn/uploads/pdf/GF3002-1999%20GB13000.1%E5%AD%97%E7%AC%A6%E9%9B%86%E6%B1%89%E5%AD%97%E7%AC%94%E9%A1%BA%E8%A7%84%E8%8C%83.pdf",
+          "provenance": "secondary-mirror"
+        },
+        {
+          "url": "https://jwc.bjwlxy.cn/system/_content/download.jsp?owner=1490969099&urltype=news.DownloadAttachUrl&wbfileid=6503666",
+          "provenance": "secondary-mirror"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/zispace/hanzi-docs/main/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/2-GF-%E8%AF%AD%E8%A8%80%E6%96%87%E5%AD%97%E8%A7%84%E8%8C%83/19991001-GF%203002-1999%E3%80%8AGB13000.1%E5%AD%97%E7%AC%A6%E9%9B%86%E6%B1%89%E5%AD%97%E7%AC%94%E9%A1%BA%E8%A7%84%E8%8C%83%E3%80%8B.pdf",
+          "provenance": "secondary-mirror"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/G/gf-3002-1999.pdf",
+          "gitBlobSha": "4500a72bce326385b08003197edb91c04f40c2d8",
+          "provenance": "pinned-secondary-mirror"
+        }
+      ]
+    },
+    {
+      "id": "cn-gf3003",
+      "file": "G-gf-3003-1999.pdf",
+      "category": "mainland-reference",
+      "kind": "pdf",
+      "purpose": "Stroke naming, order or contextual component reference; never automatic name binding.",
+      "urls": [
+        {
+          "url": "https://www.moe.gov.cn/jyb_sjzl/ziliao/A19/201001/W020150902458280061291.pdf",
+          "provenance": "primary-site"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/zispace/hanzi-docs/main/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/2-GF-%E8%AF%AD%E8%A8%80%E6%96%87%E5%AD%97%E8%A7%84%E8%8C%83/19991001-GF%203003-1999%E3%80%8AGB13000.1%E5%AD%97%E7%AC%A6%E9%9B%86%E6%B1%89%E5%AD%97%E5%AD%97%E5%BA%8F%EF%BC%88%E7%AC%94%E7%94%BB%E5%BA%8F%EF%BC%89%E8%A7%84%E8%8C%83%E3%80%8B.pdf",
+          "provenance": "secondary-mirror"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/G/gf-3003-1999.pdf",
+          "gitBlobSha": "dff62b5ae42b73f3f0fa1d9637da7009257a618a",
+          "provenance": "pinned-secondary-mirror"
+        }
+      ]
+    },
+    {
+      "id": "cn-gf2001",
+      "file": "G-gf-2001-2001.pdf",
+      "category": "mainland-reference",
+      "kind": "pdf",
+      "purpose": "Stroke naming, order or contextual component reference; never automatic name binding.",
+      "urls": [
+        {
+          "url": "https://www.moe.gov.cn/ewebeditor/uploadfile/2015/01/12/20150112170016626.pdf",
+          "provenance": "primary-site"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/zispace/hanzi-docs/main/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/2-GF-%E8%AF%AD%E8%A8%80%E6%96%87%E5%AD%97%E8%A7%84%E8%8C%83/20011219-GF%202001-2001%E3%80%8AGB%2013000.1%20%E5%AD%97%E7%AC%A6%E9%9B%86%E6%B1%89%E5%AD%97%E6%8A%98%E7%AC%94%E8%A7%84%E8%8C%83%E3%80%8B-%E5%8E%8B%E7%BC%A9%E7%89%88.pdf",
+          "provenance": "secondary-mirror"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/G/gf-2001-2001.pdf",
+          "gitBlobSha": "e7ae665a589ad878242b44b15eaaebb6dc4cf45c",
+          "provenance": "pinned-secondary-mirror"
+        }
+      ]
+    },
+    {
+      "id": "cn-gf3001",
+      "file": "G-gf-3001-1997.pdf",
+      "category": "mainland-reference",
+      "kind": "pdf",
+      "purpose": "Stroke naming, order or contextual component reference; never automatic name binding.",
+      "urls": [
+        {
+          "url": "https://raw.githubusercontent.com/zispace/hanzi-docs/main/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/2-GF-%E8%AF%AD%E8%A8%80%E6%96%87%E5%AD%97%E8%A7%84%E8%8C%83/19971201-GF%203001-1997%E3%80%8A%E4%BF%A1%E6%81%AF%E5%A4%84%E7%90%86%E7%94%A8GB13000.1%E5%AD%97%E7%AC%A6%E9%9B%86%E6%B1%89%E5%AD%97%E9%83%A8%E4%BB%B6%E8%A7%84%E8%8C%83%E3%80%8B.pdf",
+          "provenance": "secondary-mirror"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/G/gf-3001-1997.pdf",
+          "gitBlobSha": "fe3d4405e7af2438ee923d89c64825ff17d7b8a1",
+          "provenance": "pinned-secondary-mirror"
+        }
+      ]
+    },
+    {
+      "id": "cn-gf0013",
+      "file": "G-gf-0013-2009.pdf",
+      "category": "mainland-reference",
+      "kind": "pdf",
+      "purpose": "Stroke naming, order or contextual component reference; never automatic name binding.",
+      "urls": [
+        {
+          "url": "https://raw.githubusercontent.com/zispace/hanzi-docs/main/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/2-GF-%E8%AF%AD%E8%A8%80%E6%96%87%E5%AD%97%E8%A7%84%E8%8C%83/20090324-GF%200013-2009%E3%80%8A%E7%8E%B0%E4%BB%A3%E5%B8%B8%E7%94%A8%E7%8B%AC%E4%BD%93%E5%AD%97%E8%A7%84%E8%8C%83%E3%80%8B.pdf",
+          "provenance": "secondary-mirror"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/G/gf-0013-2009.pdf",
+          "gitBlobSha": "0487d736363e6102faac0a1ed3c7f422f323f1ad",
+          "provenance": "pinned-secondary-mirror"
+        }
+      ]
+    },
+    {
+      "id": "cn-gf0014",
+      "file": "G-gf-0014-2009.pdf",
+      "category": "mainland-reference",
+      "kind": "pdf",
+      "purpose": "Stroke naming, order or contextual component reference; never automatic name binding.",
+      "urls": [
+        {
+          "url": "https://raw.githubusercontent.com/zispace/hanzi-docs/main/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/2-GF-%E8%AF%AD%E8%A8%80%E6%96%87%E5%AD%97%E8%A7%84%E8%8C%83/20090324-GF%200014-2009%E3%80%8A%E7%8E%B0%E4%BB%A3%E5%B8%B8%E7%94%A8%E5%AD%97%E9%83%A8%E4%BB%B6%E5%8F%8A%E9%83%A8%E4%BB%B6%E5%90%8D%E7%A7%B0%E8%A7%84%E8%8C%83%E3%80%8B.pdf",
+          "provenance": "secondary-mirror"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/G/gf-0014-2009.pdf",
+          "gitBlobSha": "bb3923a5cab4c344217418b0ee4bebb548271bc6",
+          "provenance": "pinned-secondary-mirror"
+        }
+      ]
+    },
+    {
+      "id": "cn-calligraphy",
+      "file": "G-calligraphy-guideline-2013.html",
+      "category": "mainland-reference",
+      "kind": "html",
+      "purpose": "Stroke naming, order or contextual component reference; never automatic name binding.",
+      "urls": [
+        {
+          "url": "https://www.moe.gov.cn/srcsite/A26/s8001/201301/t20130125_147389.html",
+          "provenance": "primary-site"
+        },
+        {
+          "url": "https://hudong.moe.gov.cn/srcsite/A26/s8001/201301/t20130125_147389.html",
+          "provenance": "primary-site"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/G/calligraphy-guideline-2013.html",
+          "gitBlobSha": "7a86607f82fc9f3e6f8c4130e41868c85a08a101",
+          "provenance": "pinned-secondary-mirror"
+        }
+      ]
+    },
+    {
+      "id": "hk-ncs",
+      "file": "H-ncs-teaching-kit-part-2.pdf",
+      "category": "hongkong-reference",
+      "kind": "pdf",
+      "purpose": "Stroke naming, order or contextual component reference; never automatic name binding.",
+      "urls": [
+        {
+          "url": "https://www.edb.gov.hk/attachment/en/student-parents/ncs-students/support-to-teacher/ncs%20teaching%20kit_2_edb.pdf",
+          "provenance": "primary-site"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/H/ncs-teaching-kit-part-2.pdf",
+          "gitBlobSha": "d63eb4dc97d41aa07f129fd49b9058f92066d46f",
+          "provenance": "pinned-secondary-mirror"
+        }
+      ]
+    },
+    {
+      "id": "hk-components",
+      "file": "H-computer-glyph-component-guidelines.pdf",
+      "category": "hongkong-reference",
+      "kind": "pdf",
+      "purpose": "Stroke naming, order or contextual component reference; never automatic name binding.",
+      "urls": [
+        {
+          "url": "https://www.ccli.gov.hk/doc/glyph.pdf",
+          "provenance": "primary-site"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/H/computer-glyph-component-guidelines.pdf",
+          "gitBlobSha": "68c9b2a139c677da1d7c31b429c625576a1a8a4d",
+          "provenance": "pinned-secondary-mirror"
+        }
+      ]
+    },
+    {
+      "id": "tw-principle",
+      "file": "T-stroke-order-principles.pdf",
+      "category": "taiwan-reference",
+      "kind": "pdf",
+      "purpose": "Stroke naming, order or contextual component reference; never automatic name binding.",
+      "urls": [
+        {
+          "url": "https://stroke-order.learningweb.moe.edu.tw/download/principle.pdf",
+          "provenance": "primary-site"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/T/stroke-order-principles.pdf",
+          "gitBlobSha": "024f63ff60197f10666ec84bc1f703eed811735b",
+          "provenance": "pinned-secondary-mirror"
+        }
+      ]
+    },
+    {
+      "id": "tw-prompts",
+      "file": "T-stroke-order-prompts.zip",
+      "category": "taiwan-reference",
+      "kind": "zip",
+      "purpose": "Stroke naming, order or contextual component reference; never automatic name binding.",
+      "urls": [
+        {
+          "url": "https://stroke-order.learningweb.moe.edu.tw/download/6063png.zip",
+          "provenance": "primary-site"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/T/stroke-order-prompts.zip",
+          "gitBlobSha": "1c28dd0d39300bd8f2a77629c209b14f8d29e5fc",
+          "provenance": "pinned-secondary-mirror"
+        }
+      ]
+    },
+    {
+      "id": "tw-embeds",
+      "file": "T-animation-embed-urls.csv",
+      "category": "taiwan-reference",
+      "kind": "csv",
+      "purpose": "Stroke naming, order or contextual component reference; never automatic name binding.",
+      "urls": [
+        {
+          "url": "https://stroke-order.learningweb.moe.edu.tw/file/files/List%20of%20Stroke%20Order%20Animation%20Embed%20URLs.csv",
+          "provenance": "primary-site"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/T/animation-embed-urls.csv",
+          "gitBlobSha": "31d57c067e24a3a6e2b606897d1d259e699bae1d",
+          "provenance": "pinned-secondary-mirror"
+        }
+      ]
+    },
+    {
+      "id": "tw-teacher-errata",
+      "file": "T-teacher-manual-errata.pdf",
+      "category": "taiwan-reference",
+      "kind": "pdf",
+      "purpose": "Stroke naming, order or contextual component reference; never automatic name binding.",
+      "urls": [
+        {
+          "url": "https://ws.moe.edu.tw/001/Upload/6/relfile/7856/95992/00f56e67-f139-406c-99eb-b5938617a049.pdf",
+          "provenance": "primary-site"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/T/teacher-manual-errata.pdf",
+          "gitBlobSha": "7cb8cc561ba130065fafcc08effd9261dcc0d6e1",
+          "provenance": "pinned-secondary-mirror"
+        }
+      ]
+    },
+    {
+      "id": "tw-teacher-strokes",
+      "file": "T-teacher-stroke-names.html",
+      "category": "taiwan-reference",
+      "kind": "html",
+      "purpose": "Stroke naming, order or contextual component reference; never automatic name binding.",
+      "urls": [
+        {
+          "url": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/STD/fu.htm?open",
+          "provenance": "primary-site"
+        }
+      ]
+    },
+    {
+      "id": "tw-stroke-names-1",
+      "file": "T-fu2-1.jpg",
+      "category": "taiwan-reference",
+      "kind": "image",
+      "purpose": "Stroke naming, order or contextual component reference; never automatic name binding.",
+      "urls": [
+        {
+          "url": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/STD/jpg/fu2-1.jpg",
+          "provenance": "primary-site"
+        }
+      ]
+    },
+    {
+      "id": "tw-stroke-names-2",
+      "file": "T-fu2-2.jpg",
+      "category": "taiwan-reference",
+      "kind": "image",
+      "purpose": "Stroke naming, order or contextual component reference; never automatic name binding.",
+      "urls": [
+        {
+          "url": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/STD/jpg/fu2-2.jpg",
+          "provenance": "primary-site"
+        }
+      ]
+    },
+    {
+      "id": "tw-cns-announcement",
+      "file": "T-cns-11643-2-and-3-announcement-2007.html",
+      "category": "taiwan-reference",
+      "kind": "html",
+      "purpose": "Stroke naming, order or contextual component reference; never automatic name binding.",
+      "urls": [
+        {
+          "url": "https://fsms.bsmi.gov.tw/cat/epaper/9701.html",
+          "provenance": "primary-site"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/T/cns-11643-2-and-3-announcement-2007.html",
+          "gitBlobSha": "2372d1919ca5a8b86d5d8d194f74be068883059f",
+          "provenance": "pinned-secondary-mirror"
+        }
+      ]
+    },
+    {
+      "id": "tw-studyweb",
+      "file": "T-stroke-order-web-resources-2025.html",
+      "category": "taiwan-reference",
+      "kind": "html",
+      "purpose": "Stroke naming, order or contextual component reference; never automatic name binding.",
+      "urls": [
+        {
+          "url": "https://stroke-order.learningweb.moe.edu.tw/resource.jsp?ID=3&la=0",
+          "provenance": "primary-site"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/T/stroke-order-web-resources-2025.html",
+          "gitBlobSha": "eb6f0f3b35954232725a337bd2b6eb586e17a65f",
+          "provenance": "pinned-secondary-mirror"
+        }
+      ]
+    },
+    {
+      "id": "cn-calligraphy-strokes",
+      "file": "G-calligraphy-stroke-names-2013.jpg",
+      "category": "mainland-reference",
+      "kind": "image",
+      "purpose": "Stroke naming, order or contextual component reference; never automatic name binding.",
+      "urls": [
+        {
+          "url": "https://www.moe.gov.cn/ewebeditor/uploadfile/2013/02/06/20130206145800854.jpg",
+          "provenance": "primary-site"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/G/calligraphy-stroke-names-2013.jpg",
+          "gitBlobSha": "68a05edbe7518d51c18addb3b042ca94c78eea31",
+          "provenance": "pinned-secondary-mirror"
+        }
+      ]
+    },
+    {
+      "id": "cn-calligraphy-rules",
+      "file": "G-calligraphy-stroke-order-rules-2013.jpg",
+      "category": "mainland-reference",
+      "kind": "image",
+      "purpose": "Stroke naming, order or contextual component reference; never automatic name binding.",
+      "urls": [
+        {
+          "url": "https://www.moe.gov.cn/ewebeditor/uploadfile/2013/02/06/20130206152537507.jpg",
+          "provenance": "primary-site"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/G/calligraphy-stroke-order-rules-2013.jpg",
+          "gitBlobSha": "2e23053b69156f7a2af0edcd7b13821f212d70f6",
+          "provenance": "pinned-secondary-mirror"
+        }
+      ]
+    },
+    {
+      "id": "tw-handbook-snapshot",
+      "file": "T-stroke-order-handbook-online-snapshot.zip",
+      "category": "taiwan-reference",
+      "kind": "zip",
+      "purpose": "Offline official manual HTML/images with individual source manifests; secondary packaging.",
+      "urls": [
+        {
+          "url": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/T/stroke-order-handbook-online-snapshot.zip",
+          "gitBlobSha": "39828a56bfa70d565e945a3b886a737e320c24bd",
+          "provenance": "pinned-secondary-packaging-of-official-pages"
+        }
+      ]
+    },
+    {
+      "id": "tw-teacher-snapshot",
+      "file": "T-teacher-manual-online-snapshot.zip",
+      "category": "taiwan-reference",
+      "kind": "zip",
+      "purpose": "Offline official manual HTML/images with individual source manifests; secondary packaging.",
+      "urls": [
+        {
+          "url": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/T/teacher-manual-online-snapshot.zip",
+          "gitBlobSha": "6a49153ba832c68acbf41c37e4a4c9b2a9f40432",
+          "provenance": "pinned-secondary-packaging-of-official-pages"
+        }
+      ]
+    },
+    {
+      "id": "tw-principles-snapshot",
+      "file": "T-standard-form-principles-online-snapshot.zip",
+      "category": "taiwan-reference",
+      "kind": "zip",
+      "purpose": "Offline official manual HTML/images with individual source manifests; secondary packaging.",
+      "urls": [
+        {
+          "url": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/T/standard-form-principles-online-snapshot.zip",
+          "gitBlobSha": "c4b2017a123e81e729d616aeb2559b6873e996c6",
+          "provenance": "pinned-secondary-packaging-of-official-pages"
+        }
+      ]
+    },
+    {
+      "id": "kanjivg-labeled-strokes",
+      "file": "kanjivg-20260714.xml.gz",
+      "category": "japanese-comparison",
+      "kind": "gzip",
+      "purpose": "Per-path CJK stroke type labels; Japanese convention, comparison only.",
+      "urls": [
+        {
+          "url": "https://github.com/KanjiVG/kanjivg/releases/download/r20260714/kanjivg-20260714.xml.gz",
+          "provenance": "upstream-source"
+        }
+      ]
+    },
+    {
+      "id": "cns-properties",
+      "file": "CNS-20261028-Properties.zip",
+      "category": "taiwan-five-class-data",
+      "kind": "zip",
+      "purpose": "Official CNS five-class stroke order, component or exact-encoding reference; not detailed stroke names.",
+      "urls": [
+        {
+          "url": "https://data.cns11643.gov.tw/opendata/Properties.zip",
+          "provenance": "upstream-source"
+        }
+      ]
+    },
+    {
+      "id": "cns-mappings",
+      "file": "CNS-20261028-MapingTables.zip",
+      "category": "taiwan-five-class-data",
+      "kind": "zip",
+      "purpose": "Official CNS five-class stroke order, component or exact-encoding reference; not detailed stroke names.",
+      "urls": [
+        {
+          "url": "https://data.cns11643.gov.tw/opendata/MapingTables.zip",
+          "provenance": "upstream-source"
+        }
+      ]
+    },
+    {
+      "id": "cns-release",
+      "file": "CNS-20261028-release.txt",
+      "category": "taiwan-five-class-data",
+      "kind": "text",
+      "purpose": "Official CNS five-class stroke order, component or exact-encoding reference; not detailed stroke names.",
+      "urls": [
+        {
+          "url": "https://data.cns11643.gov.tw/opendata/release.txt",
+          "provenance": "upstream-source"
+        }
+      ]
+    },
+    {
+      "id": "cns-file-list",
+      "file": "CNS-20261028-OpenDataFilesList.csv",
+      "category": "taiwan-five-class-data",
+      "kind": "text",
+      "purpose": "Official CNS five-class stroke order, component or exact-encoding reference; not detailed stroke names.",
+      "urls": [
+        {
+          "url": "https://data.cns11643.gov.tw/opendata/OpenDataFilesList.csv",
+          "provenance": "upstream-source"
+        }
+      ]
+    },
+    {
+      "id": "cns-license",
+      "file": "CNS-license.html",
+      "category": "license",
+      "kind": "html",
+      "purpose": "Official attribution/reuse declaration.",
+      "urls": [
+        {
+          "url": "https://www.cns11643.gov.tw/pageView.jsp?ID=59",
+          "provenance": "upstream-source"
+        }
+      ]
+    },
+    {
+      "id": "unicode-17-strokes",
+      "file": "Unicode-17.0.0-U31C0.pdf",
+      "category": "terminology",
+      "kind": "pdf",
+      "purpose": "Versioned encoded stroke names, not per-character sequences.",
+      "urls": [
+        {
+          "url": "https://www.unicode.org/Public/17.0.0/charts/PDF/U31C0.pdf",
+          "provenance": "upstream-source"
+        }
+      ]
+    },
+    {
+      "id": "unicode-17-names",
+      "file": "Unicode-17.0.0-NamesList.txt",
+      "category": "terminology",
+      "kind": "text",
+      "purpose": "Versioned exact identity/terminology reference.",
+      "urls": [
+        {
+          "url": "https://www.unicode.org/Public/17.0.0/ucd/NamesList.txt",
+          "provenance": "upstream-source"
+        }
+      ]
+    },
+    {
+      "id": "hanzilib-distribution",
+      "file": "hanzilib-0.0.12.whl",
+      "category": "detailed-names",
+      "kind": "zip",
+      "purpose": "Full pinned Python source/data release.",
+      "urls": [
+        {
+          "url": "https://files.pythonhosted.org/packages/9c/13/44a3098f59a059067e04935589b2af9e6b5aed352eb9236ceee293d92903/hanzilib-0.0.12-py3-none-any.whl",
+          "provenance": "upstream-source",
+          "sha256": "51a5b54f283b5ba3c90e1ebbf6aa72d22e87acff46f48345ceeb9f6bb88d8a70"
+        }
+      ]
+    },
+    {
+      "id": "makemeahanzi-dictionary-txt",
+      "file": "makemeahanzi-dictionary.txt",
+      "category": "component-occurrences",
+      "kind": "text",
+      "purpose": "Pinned dictionary per-stroke component membership or original notices; no names.",
+      "urls": [
+        {
+          "url": "https://raw.githubusercontent.com/skishore/makemeahanzi/bddc96d41bef78427ed0e034e9f7e31d71fd1b92/dictionary.txt",
+          "provenance": "upstream-source"
+        }
+      ]
+    },
+    {
+      "id": "makemeahanzi-README-md",
+      "file": "makemeahanzi-README.md",
+      "category": "component-occurrences",
+      "kind": "text",
+      "purpose": "Pinned dictionary per-stroke component membership or original notices; no names.",
+      "urls": [
+        {
+          "url": "https://raw.githubusercontent.com/skishore/makemeahanzi/bddc96d41bef78427ed0e034e9f7e31d71fd1b92/README.md",
+          "provenance": "upstream-source"
+        }
+      ]
+    },
+    {
+      "id": "makemeahanzi-COPYING",
+      "file": "makemeahanzi-COPYING",
+      "category": "component-occurrences",
+      "kind": "text",
+      "purpose": "Pinned dictionary per-stroke component membership or original notices; no names.",
+      "urls": [
+        {
+          "url": "https://raw.githubusercontent.com/skishore/makemeahanzi/bddc96d41bef78427ed0e034e9f7e31d71fd1b92/COPYING",
+          "provenance": "upstream-source"
+        }
+      ]
+    },
+    {
+      "id": "makemeahanzi-LGPL",
+      "file": "makemeahanzi-LGPL",
+      "category": "component-occurrences",
+      "kind": "text",
+      "purpose": "Pinned dictionary per-stroke component membership or original notices; no names.",
+      "urls": [
+        {
+          "url": "https://raw.githubusercontent.com/skishore/makemeahanzi/bddc96d41bef78427ed0e034e9f7e31d71fd1b92/LGPL",
+          "provenance": "upstream-source"
+        }
+      ]
+    },
+    {
+      "id": "cjklib-strokeorder",
+      "file": "cjklib-strokeorder.csv",
+      "category": "detailed-names",
+      "kind": "text",
+      "purpose": "Historical Python naming table, contextual glyph indices or exact family identity.",
+      "urls": [
+        {
+          "url": "https://raw.githubusercontent.com/cburgmer/cjklib/3faf249e1416ed5dca4d7b9a3341400bf64a9e50/cjklib/data/strokeorder.csv",
+          "provenance": "upstream-source"
+        }
+      ]
+    },
+    {
+      "id": "cjklib-strokes",
+      "file": "cjklib-strokes.csv",
+      "category": "detailed-names",
+      "kind": "text",
+      "purpose": "Historical Python naming table, contextual glyph indices or exact family identity.",
+      "urls": [
+        {
+          "url": "https://raw.githubusercontent.com/cburgmer/cjklib/3faf249e1416ed5dca4d7b9a3341400bf64a9e50/cjklib/data/strokes.csv",
+          "provenance": "upstream-source"
+        }
+      ]
+    },
+    {
+      "id": "cjklib-characterdecomposition",
+      "file": "cjklib-characterdecomposition.csv",
+      "category": "detailed-names",
+      "kind": "text",
+      "purpose": "Historical Python naming table, contextual glyph indices or exact family identity.",
+      "urls": [
+        {
+          "url": "https://raw.githubusercontent.com/cburgmer/cjklib/3faf249e1416ed5dca4d7b9a3341400bf64a9e50/cjklib/data/characterdecomposition.csv",
+          "provenance": "upstream-source"
+        }
+      ]
+    },
+    {
+      "id": "cjklib-localecharacterglyph",
+      "file": "cjklib-localecharacterglyph.csv",
+      "category": "detailed-names",
+      "kind": "text",
+      "purpose": "Historical Python naming table, contextual glyph indices or exact family identity.",
+      "urls": [
+        {
+          "url": "https://raw.githubusercontent.com/cburgmer/cjklib/3faf249e1416ed5dca4d7b9a3341400bf64a9e50/cjklib/data/localecharacterglyph.csv",
+          "provenance": "upstream-source"
+        }
+      ]
+    },
+    {
+      "id": "cjklib-radicalequivalentcharacter",
+      "file": "cjklib-radicalequivalentcharacter.csv",
+      "category": "detailed-names",
+      "kind": "text",
+      "purpose": "Historical Python naming table, contextual glyph indices or exact family identity.",
+      "urls": [
+        {
+          "url": "https://raw.githubusercontent.com/cburgmer/cjklib/3faf249e1416ed5dca4d7b9a3341400bf64a9e50/cjklib/data/radicalequivalentcharacter.csv",
+          "provenance": "upstream-source"
+        }
+      ]
+    },
+    {
+      "id": "cjklib-kangxiradical",
+      "file": "cjklib-kangxiradical.csv",
+      "category": "detailed-names",
+      "kind": "text",
+      "purpose": "Historical Python naming table, contextual glyph indices or exact family identity.",
+      "urls": [
+        {
+          "url": "https://raw.githubusercontent.com/cburgmer/cjklib/3faf249e1416ed5dca4d7b9a3341400bf64a9e50/cjklib/data/kangxiradical.csv",
+          "provenance": "upstream-source"
+        }
+      ]
+    }
+  ]
+}

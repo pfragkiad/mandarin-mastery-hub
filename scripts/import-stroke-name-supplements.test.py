@@ -1,0 +1,53 @@
+"""Regression checks for owner-requested complexity and geometry arbitration."""
+import importlib.util
+from pathlib import Path
+import unittest
+
+spec = importlib.util.spec_from_file_location('stroke_policy', Path(__file__).with_name('import-stroke-name-supplements.py'))
+policy = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(policy)
+
+
+class StrokeNamePolicyTests(unittest.TestCase):
+    def test_longer_name_only_orders_estimated_fallback_alternatives(self):
+        result = policy.choose_disputed_name(['横', '横提'])
+        self.assertEqual(result['displayNames'], ['横提', '横'])
+        self.assertEqual(result['resolution'], 'fallback-source-alternatives')
+        self.assertTrue(result['ambiguous'])
+        self.assertTrue(result['estimated'])
+
+    def test_equal_names_keep_both_alternatives(self):
+        result = policy.choose_disputed_name(['横', '提'])
+        self.assertEqual(result['displayNames'], ['横', '提'])
+        self.assertTrue(result['ambiguous'])
+
+    def test_longest_tied_names_remain_slash_candidates(self):
+        result = policy.choose_disputed_name(['横', '横钩|横撇'])
+        self.assertEqual(result['displayNames'], ['横钩', '横撇', '横'])
+        self.assertIn('横', result['alternatives'])
+
+    def test_full_straight_median_arbitrates_clear_direction(self):
+        names, evidence = policy.arbitrate_by_median(['横', '竖'], [[0, 0], [100, 5], [500, 0]])
+        self.assertEqual(names, ['横'])
+        self.assertEqual(evidence['rejectedNames'], ['竖'])
+
+    def test_curved_or_compound_path_does_not_get_a_straight_direction_verdict(self):
+        names, evidence = policy.arbitrate_by_median(['横', '竖'], [[0, 0], [500, 0], [500, -500]])
+        self.assertEqual(names, ['横', '竖'])
+        self.assertIsNone(evidence)
+
+    def test_dot_versus_right_falling_is_contextual_not_a_length_threshold(self):
+        names, evidence = policy.arbitrate_by_median(['点', '捺'], [[0, 0], [300, -300]])
+        self.assertEqual(names, ['点', '捺'])
+        self.assertIsNone(evidence)
+
+    def test_frozen_whole_character_disagreement_counts(self):
+        result = policy.complexity_summary(policy.load(policy.INPUT))
+        self.assertEqual(result['disputedPositions'], 2129)
+        self.assertEqual(result['resolvedPositions'], 1131)
+        self.assertEqual(result['tiedPositions'], 998)
+        self.assertEqual(result['fullyResolvedGlyphs'], 348)
+
+
+if __name__ == '__main__':
+    unittest.main()

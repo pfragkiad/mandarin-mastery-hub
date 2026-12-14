@@ -1,10 +1,12 @@
-/** Per-character stroke names from cnchar-order's recorded stroke-order table.
+/** Per-character recorded names: existing exact records, then a bound supplement.
  * Names are looked up by exact character, never inferred from stroke geometry.
  * Loaded lazily so the dictionary stays out of the page bundle. */
 import { RADICAL_STROKE_SUPPLEMENTS } from './radical-stroke-supplements';
 import { loadCatalog } from './catalog-store';
-import { radicalStrokes } from './radical-strokes';
-export type StrokeName = { name: string; pinyin: string };
+import { radicalStrokes, type RadicalForm } from './radical-strokes';
+import { supplementalStrokeNames } from './stroke-name-supplements';
+export type StrokeName = { name: string; pinyin: string; source?: string; ambiguous?: boolean; provisional?: boolean;
+  estimated?: boolean; fallbackReason?: 'source-name-conflict' };
 
 type Cnchar = {
   use: (plugin: unknown) => void;
@@ -43,12 +45,16 @@ const CNCHAR_DIAN_VARIANT = '点2';
 
 const cache = new Map<string, StrokeName[] | null>();
 
-/** The recorded stroke names for one character, in writing order, or null when the table has no entry. */
-export async function strokeNames(character: string): Promise<StrokeName[] | null> {
+/** Existing names, then marked complementary source versions in writing order.
+ * Supplements require the drawn glyph's checksum/count; existing family records
+ * retain priority. The writing display supplies a basic estimate when this misses. */
+export async function strokeNames(character: string, form?: RadicalForm): Promise<StrokeName[] | null> {
   await loadCatalog();
-  const exact = radicalStrokes(character);
-  if (exact) return exact.status === 'recorded' ? exact.strokes.map(({ name, pinyin }) => ({ name, pinyin })) : null;
-  return cncharStrokeNames(character);
+  if (form && form.character !== character) return null;
+  const exact = radicalStrokes(character, form);
+  if (exact && exact.status !== 'unrecorded') return exact.status === 'recorded' ? exact.strokes.map(({ name, pinyin }) => ({ name, pinyin })) : null;
+  const existing = exact ? null : await cncharStrokeNames(character);
+  return existing ?? supplementalStrokeNames(character, form);
 }
 
 /** Import-time exact cnchar lookup, independent of the generated sidecar. */

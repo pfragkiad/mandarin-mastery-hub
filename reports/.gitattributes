@@ -1,4 +1,29 @@
 # Preserve the supplied lesson audit bytes across platforms.
+# Stroke-name source joins bind baseline/report bytes by SHA-256.
+missing-stroke-names-baseline.json -text
+missing-stroke-names.json -text
+missing-stroke-names.csv -text
+missing-stroke-names.md -text
+stroke-name-source-audit.json -text whitespace=cr-at-eol
+stroke-name-sources.md -text
+stroke-name-import.json -text
+stroke-name-import.md -text
+stroke-name-review-batches.json -text
+stroke-name-review-batches.md -text
+stroke-name-review-batches.csv -text
+stroke-name-review-batches.html -text
+stroke-name-web-review.json -text
+stroke-name-web-review.md -text
+stroke-name-web-review.csv -text
+stroke-name-smaller-groups-web-review.json -text
+stroke-name-smaller-groups-web-review.md -text
+stroke-name-smaller-groups-web-review.csv -text
+stroke-name-longer-priority-review.json -text
+stroke-name-longer-priority-review.md -text
+stroke-name-longer-priority-review.csv -text
+stroke-name-longer-priority-review.html -text
+stroke-names-frontend-handover.md -text
+stroke-names-frontend-handover.json -text
 # Keep the original CSV's supplied line endings without whitespace normalization.
 hsk-level1-lessons-classification-changes.csv -text -whitespace
 hsk-level1-lessons-source-example-discrepancies.json -text

@@ -1,0 +1,71 @@
+{
+  "format": "stroke-name-research-sources",
+  "files": [
+    {
+      "file": "cnchar-3.2.6.tgz",
+      "url": "https://registry.npmjs.org/cnchar/-/cnchar-3.2.6.tgz",
+      "sha256": "4d02768878d178b5944b54b1bb92b319111d06082e3978347ab2305902af6d92",
+      "version": "3.2.6",
+      "license": "MIT"
+    },
+    {
+      "file": "cnchar-order-3.2.6.tgz",
+      "url": "https://registry.npmjs.org/cnchar-order/-/cnchar-order-3.2.6.tgz",
+      "sha256": "98112307108d5815203d6eeafae05fac332f2040433f006782e305e96e729d58",
+      "version": "3.2.6",
+      "license": "MIT"
+    },
+    {
+      "file": "cnchar-trad-3.2.6.tgz",
+      "url": "https://registry.npmjs.org/cnchar-trad/-/cnchar-trad-3.2.6.tgz",
+      "sha256": "89904ebd94780c89be07f39f67be3c1734314a0fbb08e7f8388e5b3b907231f4",
+      "version": "3.2.6",
+      "license": "MIT"
+    },
+    {
+      "file": "hanzilib-strokeorder.csv",
+      "archiveMember": "hanzilib/data/strokeorder.csv",
+      "url": "https://files.pythonhosted.org/packages/9c/13/44a3098f59a059067e04935589b2af9e6b5aed352eb9236ceee293d92903/hanzilib-0.0.12-py3-none-any.whl",
+      "distributionSha256": "51a5b54f283b5ba3c90e1ebbf6aa72d22e87acff46f48345ceeb9f6bb88d8a70",
+      "sha256": "b5c0bce7cd2a9a0bfba2defa402fa16312edecc1eec6478c3f9c094166fc8a07",
+      "version": "0.0.12",
+      "license": "LGPL-3.0-or-later; retain individual source notices"
+    },
+    {
+      "file": "hanzilib-strokes.csv",
+      "archiveMember": "hanzilib/data/strokes.csv",
+      "url": "https://files.pythonhosted.org/packages/9c/13/44a3098f59a059067e04935589b2af9e6b5aed352eb9236ceee293d92903/hanzilib-0.0.12-py3-none-any.whl",
+      "distributionSha256": "51a5b54f283b5ba3c90e1ebbf6aa72d22e87acff46f48345ceeb9f6bb88d8a70",
+      "sha256": "d76b90587d541d9c39e8cccb5ff06790cff9b2c1f23e862eb0be7eeea63b375e",
+      "version": "0.0.12",
+      "license": "LGPL-3.0-or-later; retain individual source notices"
+    },
+    {
+      "file": "hanzilib-characterdecomposition.csv",
+      "archiveMember": "hanzilib/data/characterdecomposition.csv",
+      "url": "https://files.pythonhosted.org/packages/9c/13/44a3098f59a059067e04935589b2af9e6b5aed352eb9236ceee293d92903/hanzilib-0.0.12-py3-none-any.whl",
+      "distributionSha256": "51a5b54f283b5ba3c90e1ebbf6aa72d22e87acff46f48345ceeb9f6bb88d8a70",
+      "sha256": "c2f36626b698df36ee6f902c9f08e97ec558042b14e2e28d7e20bb877a96f23e",
+      "version": "0.0.12",
+      "license": "LGPL-3.0-or-later; retain individual source notices"
+    },
+    {
+      "file": "hanzilib-localecharacterglyph.csv",
+      "archiveMember": "hanzilib/data/localecharacterglyph.csv",
+      "url": "https://files.pythonhosted.org/packages/9c/13/44a3098f59a059067e04935589b2af9e6b5aed352eb9236ceee293d92903/hanzilib-0.0.12-py3-none-any.whl",
+      "distributionSha256": "51a5b54f283b5ba3c90e1ebbf6aa72d22e87acff46f48345ceeb9f6bb88d8a70",
+      "sha256": "a836d9d79fb82cc3539faa24f62d7dcecc8469978d623115ce1265e64020560d",
+      "version": "0.0.12",
+      "license": "LGPL-3.0-or-later; retain individual source notices"
+    },
+    {
+      "file": "hanzilib-COPYING",
+      "archiveMember": "hanzilib-0.0.12.dist-info/licenses/COPYING",
+      "url": "https://files.pythonhosted.org/packages/9c/13/44a3098f59a059067e04935589b2af9e6b5aed352eb9236ceee293d92903/hanzilib-0.0.12-py3-none-any.whl",
+      "distributionSha256": "51a5b54f283b5ba3c90e1ebbf6aa72d22e87acff46f48345ceeb9f6bb88d8a70",
+      "sha256": "6d438048a4cdab963e7d7dbff8d36a27c6491983f72b7cdd8ace5c7a3fb129ca",
+      "version": "0.0.12",
+      "license": "LGPL-3.0-or-later; retain individual source notices"
+    }
+  ]
+}

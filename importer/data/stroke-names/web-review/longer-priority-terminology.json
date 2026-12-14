@@ -1,0 +1,16 @@
+{
+  "format": "stroke-name-terminology-references",
+  "resources": [
+    {
+      "id": "tw-moe-stroke-classification",
+      "name": "Taiwan Ministry of Education: stroke classification table",
+      "url": "https://dict.variants.moe.edu.tw/page.jsp?ID=298&la=1&powerMode=2",
+      "path": "importer/data/stroke-names/web-review/raw/longer-priority/references/moe-stroke-classification.html",
+      "sha256": "55b84d49e1aa2ad2fdb8bf9b753a6eaea293a4f0ba3f086f266600b71ed2d3f6",
+      "bytes": 21145,
+      "retrievedUtc": "2026-12-14T19:04:18.900653+00:00",
+      "scope": "terminology-only; no per-occurrence assignments",
+      "license": "No open reuse licence assumed"
+    }
+  ]
+}

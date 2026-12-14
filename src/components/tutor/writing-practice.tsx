@@ -30,7 +30,8 @@ import { referenceCatalog, radicalVariantFallback, radicalVariantMeaning, type R
 import { PracticeFooterRow, PracticePrintButton, PracticeSheet } from './practice-sheet';
 import type HanziWriter from 'hanzi-writer';
 import { loadStrokeGeometry, StrokeDataUnavailable, type ComponentOccurrence, type OutlineSource } from '@/lib/character-enrichment';
-import { formatStrokeIndices, strokeNames } from '@/lib/stroke-names';
+import { formatStrokeIndices, strokeNames, type StrokeName } from '@/lib/stroke-names';
+import { strokeLabelsForGeometry, type StrokeLabel } from '@/lib/stroke-name-fallback';
 import { historicalRadicalHeading, orderedRadicalForms, practiceStrokeNames, radicalFamily, radicalForm, radicalForms, radicalStrokes, type RadicalForm } from '@/lib/radical-strokes';
 import { RadicalForms } from './radical-forms';
 import { isRadicalSubstitute } from '@/lib/radical-substitute';
@@ -67,37 +68,9 @@ import { historyPosition } from '@/lib/detail-trail';
 import { noteDetailEntry, takeRequestedTab } from '@/lib/detail-tab-memory';
 import type { CardView } from './card-view';
 
-type StrokeInfo = { path: string; name: string; pinyin: string; direction: string; ambiguous?: boolean; estimated?: boolean };
+type StrokeInfo = StrokeLabel;
 
-function nameStroke(median: Array<[number, number]>): { name: string; pinyin: string; direction: string } {
-  // Geometry-based labels are a fallback for ordinary characters only. Exact
-  // radical forms reject missing names instead of treating this as source data.
-  if (median.length < 2) return { name: '点', pinyin: 'diǎn', direction: 'A short dot stroke.' };
-  const [sx, sy] = median[0] ?? [0, 0];
-  const [ex, ey] = median[median.length - 1] ?? [0, 0];
-  const dx = ex - sx;
-  const down = sy - ey; // median coordinates: y grows upward, so positive = moving down
-  let length = 0;
-  for (let i = 1; i < median.length; i++) { const a = median[i]; const b = median[i - 1]; if (a && b) length += Math.hypot(a[0] - b[0], a[1] - b[1]); }
-  if (length < 200) return { name: '点', pinyin: 'diǎn', direction: 'A short dot stroke.' };
-  // Compound stroke: the dominant direction changes partway through.
-  const mid = median[Math.floor(median.length / 2)] ?? [0, 0];
-  const h1 = mid[0] - sx, v1 = mid[1] - sy;
-  const h2 = ex - mid[0], v2 = ey - mid[1];
-  const dom1 = Math.abs(h1) > Math.abs(v1) * 1.6 ? 'h' : Math.abs(v1) > Math.abs(h1) * 1.6 ? 'v' : 'd';
-  const dom2 = Math.abs(h2) > Math.abs(v2) * 1.6 ? 'h' : Math.abs(v2) > Math.abs(h2) * 1.6 ? 'v' : 'd';
-  if (dom1 !== 'd' && dom2 !== 'd' && dom1 !== dom2 && Math.min(Math.hypot(h1, v1), Math.hypot(h2, v2)) > 220) {
-    return { name: '折', pinyin: 'zhé', direction: 'A compound stroke with a turn — one continuous movement.' };
-  }
-  if (down < -dx * 0.25 && dx > 40) return { name: '提', pinyin: 'tí', direction: 'Rising from lower left to upper right.' };
-  if (Math.abs(down) < 120 && dx > 0) return { name: '横', pinyin: 'héng', direction: 'Horizontal, left to right.' };
-  if (Math.abs(dx) < 90 && down > 0) return { name: '竖', pinyin: 'shù', direction: 'Vertical, top to bottom.' };
-  if (dx < -40 && down > 0) return { name: '撇', pinyin: 'piě', direction: 'Falling to the left.' };
-  if (dx > 40 && down > 0) return { name: '捺', pinyin: 'nà', direction: 'Falling to the right.' };
-  if (dx < 0) return { name: '撇', pinyin: 'piě', direction: 'Falling to the left.' };
-  if (down > 0) return { name: '竖', pinyin: 'shù', direction: 'Top to bottom.' };
-  return { name: '点', pinyin: 'diǎn', direction: 'A short dot stroke.' };
-}
+
 
 
 /** Boolean preference remembered in this browser. Starts at `initial` (SSR-safe), then applies
@@ -358,7 +331,7 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
   // The sub-line names a stroke in every mode (owner's choice): with the Next stroke switch on
   // it names the next stroke; with the switch off it names the stroke just completed ("current:
   // héng"), staying empty until the first stroke is drawn. While Play animates it names the
-  // stroke being drawn. A stroke with no recorded name leaves it empty rather than guessing one.
+  // stroke being drawn, including a marked source version or basic fallback when needed.
   const currentStroke = next > 0 ? strokes[next - 1] : undefined;
   const strokeLabel = playing ? stroke?.pinyin ?? ''
     : showStroke ? (stroke?.pinyin ? `next: ${stroke.pinyin}` : '')
@@ -591,10 +564,11 @@ function StrokeGuide({ inspection, side, etymology = null, cardKey, embedded = f
                   <span className="stroke-frame">
                     {/* Earlier strokes fuller in their component colour, later ones faint, this one glowing. */}
                     <StrokePicture strokes={strokes} groups={groups} index={i} glowId={glowId}/>
-                    {stroke.estimated && <span className="stroke-estimated" title="No recorded stroke order for this character — name estimated from the stroke's shape">est.</span>}
+                    {stroke.estimated && <span className="stroke-estimated" title={stroke.fallbackReason === 'source-name-conflict' ? 'Unresolved source alternatives; longer names are listed first as fallback only' : 'No usable recorded stroke name — basic name estimated from this stroke’s shape'}>est.</span>}
+                    {!stroke.estimated && stroke.provisional && <span className="stroke-estimated" title="Source-based name version; unverified">ver.</span>}
                     {stroke.ambiguous && <span className="stroke-ambiguous" title="The source records two names for this stroke"><TriangleAlert size={10} aria-hidden="true"/></span>}
                   </span>
-                  <span className="stroke-pinyin">{stroke.pinyin}</span>
+                  <span className="stroke-pinyin" title={stroke.source ? `${stroke.estimated ? 'Fallback alternatives' : stroke.provisional ? 'Name version' : 'Recorded names'} from ${stroke.source}; not independently reviewed` : undefined}>{stroke.pinyin}</span>
                 </Button>
               </li>
             ); })}
@@ -869,27 +843,30 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
     setReady(false); setPlaying(false); setPaused(false); setMessage('Loading stroke order…');
     setStrokes([]); setMedians([]); setActiveStroke(null);
     if (target.current) target.current.innerHTML = '';
-    Promise.all([import('hanzi-writer'), loadStrokeGeometry(character), strokeNames(character)]).then(([{ default: Writer }, { data, source }, names]) => {
-      // Load browser-only playback, exact outlines and recorded names together;
-      // the active guard prevents a previous character's load from taking over.
+    // Optional name loading must never delay the drawn paths/basic labels. A
+    // failed name chunk or slow sidecar keeps the fallback and playback usable.
+    const namesPromise = strokeNames(character, radicalSelection).catch(() => null);
+    Promise.all([import('hanzi-writer'), loadStrokeGeometry(character)]).then(([{ default: Writer }, { data, source }]) => {
+      // The active guard prevents a previous character's load from taking over.
       if (!active || !target.current) return;
-      const exact = radicalStrokes(character, radicalSelection);
-      // Recorded and ambiguous records carry the source's exact names (ambiguous ones keep
-      // their recorded alternatives, e.g. 心's 斜钩 / 卧钩); derived ones show too but are
-      // labelled unverified in the Strokes heading. Unrecorded and count-mismatched sequences
-      // still fail closed — never invent names from stroke geometry.
-      const exactNames = exact ? practiceStrokeNames(exact, data.strokes.length) : null;
-      // Source name for the heading's label, or null when the names are recorded (or absent).
-      setDerivedSource(exactNames?.derived ? exact?.source ?? 'the stroke source' : null);
-      const selectedNames = exact ? exactNames?.strokes ?? null : names;
-      setStrokes(data.strokes.map((path, i) => {
-        const fallback = nameStroke(data.medians[i] ?? []);
-        const recorded = selectedNames?.[i];
-        // A " / " inside a recorded name marks the source's own alternatives
-        // (心's 斜钩 / 卧钩); only those strokes carry the ambiguous marker.
-        const ambiguous = exact?.status === 'ambiguous' && Boolean(recorded?.name.includes(' / '));
-        return { path, name: recorded?.name ?? (exact ? '' : fallback.name), pinyin: recorded?.pinyin ?? (exact ? 'Not recorded' : fallback.pinyin), direction: fallback.direction, ambiguous, estimated: !recorded && !exact };
-      }));
+      const applyNames = (names: StrokeName[] | null) => {
+        if (!active) return;
+        const exact = radicalStrokes(character, radicalSelection);
+        // Recorded and ambiguous records carry the source's exact names (ambiguous ones keep
+        // their recorded alternatives, e.g. 心's 斜钩 / 卧钩); derived ones show too but are
+        // labelled unverified in the Strokes heading. Unrecorded and count-mismatched sequences
+        // fail closed at the source layer; the display supplies a marked basic
+        // estimate for any stroke still missing a usable name.
+        const exactNames = exact ? practiceStrokeNames(exact, data.strokes.length) : null;
+        // Source name for the heading's label, or null when the names are recorded (or absent).
+        setDerivedSource(exactNames?.derived ? exact?.source ?? 'the stroke source' : null);
+        // Only a genuinely unrecorded exact form can take the complementary table.
+        // Reject a whole mismatched sequence; never shift labels onto other paths.
+        const preferredNames: StrokeName[] | null = exact ? exactNames?.strokes ?? (exact.status === 'unrecorded' ? names : null) : names;
+        setStrokes(strokeLabelsForGeometry(data, preferredNames));
+      };
+      applyNames(null);
+      void namesPromise.then(applyNames);
       setMedians(data.medians as MedianPoint[][]);
       setOutlineSource(source);
       onStrokeCount?.(data.strokes.length);

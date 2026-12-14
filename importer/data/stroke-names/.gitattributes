@@ -1,0 +1,7 @@
+# Original reference bytes are checksum-bound, including source line endings.
+*.csv -text whitespace=cr-at-eol
+*.txt -text whitespace=cr-at-eol
+*.tgz -text
+*.json -text whitespace=cr-at-eol
+hanzilib-COPYING -text whitespace=cr-at-eol
+materials/*.json -text whitespace=cr-at-eol

@@ -41,6 +41,11 @@ export const LICENSE_GROUPS: LicenseGroup[] = [
     { name: 'BabelStone IDS', url: 'https://www.babelstone.co.uk/CJK/IDS.HTML', use: 'Graphical breakdowns and graphical components (IDS 2025-06-27 · Unicode 16.0).', license: 'Personal and commercial use permitted by the maintainer' },
     { name: 'cjklib', url: 'https://github.com/cburgmer/cjklib', use: 'Radical family forms on the Radicals list and stroke names.', license: 'LGPL-3.0-or-later' },
     { name: 'cnchar-order 3.2.6', url: 'https://github.com/theajack/cnchar', use: 'Stroke order names.', license: 'MIT' },
+    { name: 'cnchar-trad 3.2.6', url: 'https://github.com/theajack/cnchar', use: 'Complementary exact Traditional stroke-name sequences.', license: 'MIT' },
+    { name: 'hanzilib 0.0.12', url: 'https://pypi.org/project/hanzilib/0.0.12/', use: 'Complementary stroke names and clearly marked source-derived name versions.', license: 'LGPL-3.0-or-later', licenseUrl: 'https://www.gnu.org/licenses/lgpl-3.0.html' },
+    { name: '单词乎 · stroke-name references', url: 'https://www.dancihu.com/bishun/', use: 'Detailed names used to compare specific disputed strokes; individual pages are attributed with each source version.', license: 'No open licence recorded; name facts only' },
+    { name: '古诗句 · stroke-name references', url: 'https://gushiju.net/zidian/', use: 'Detailed names used to compare specific disputed strokes; individual pages are attributed with each source version.', license: 'No open licence recorded; name facts only' },
+    { name: '好查 · stroke-name references', url: 'https://www.hao86.com/bishun/', use: 'Additional detailed stroke-name references for 綠 and 鴻, with exact page attribution.', license: 'No open licence recorded; name facts only' },
   ] },
   { id: 'etymology', title: 'Etymology', entries: [
     { name: 'Etymological Dictionary of Han/Chinese Characters', url: 'https://github.com/conscientiousCode/Etymological-Dictionary-of-Han-Chinese-Characters-Database', use: 'Lawrence J. Howell’s etymology notes on the Etymology tab.', credits: ['Copyright (c) 2024 Lawrence J. Howell', 'Parser and output: Copyright (c) 2024 Daniel B. Herman'], license: 'MIT', licenseUrl: HOWELL_LICENSES },

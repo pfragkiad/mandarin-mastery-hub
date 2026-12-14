@@ -1,0 +1,51 @@
+# Stroke-name integration verification
+
+Verified against the current working tree on 2026-12-14. Existing unrelated
+`package.json` changes and the supplied lockfile were left untouched.
+
+- TypeScript: `node node_modules/typescript/bin/tsc --noEmit --pretty false` passes.
+- Core lookup, supplement, fallback, radical and practice-mode suites: 45 tests
+  pass across five files. Exact-position website attribution, stale hash/count
+  rejection, retained alternatives and existing-source priority are covered.
+- Python policy tests: seven pass. Website-evidence tests: seven pass. The three
+  smaller-group tests pass, covering the frozen 408-position scope and rejection
+  of matching-count website sequences that contradict Hanzi Writer's drawing.
+  The offline
+  SVG review viewer's two tests pass, including all three 魚 occurrences in 鱻.
+- The Practice page suite passes 36 of 37 tests. Both added tests pass: basic
+  names and playback appear while optional names are pending, and a rejected
+  name lookup leaves drawing usable. A later name result updates labels without
+  creating a new writer. The remaining Print-button/layout assertion also fails
+  with the original HEAD implementation; it is unrelated to stroke naming.
+- This environment's Node/JSDOM native storage required an isolated temporary
+  in-memory storage setup for that page suite. Production storage was unchanged.
+- Website review, supplement and batch generators pass their offline checks,
+  verifying downloaded bytes and exact source/geometry bindings.
+- Production build is blocked by the installed Vite/Rolldown toolchain:
+  `Missing field optimizeModulePreloadRelativePaths`. An isolated plain HTML
+  Vite build with no application imports reproduces the same failure. No
+  dependency or lockfile changes were made to work around it.
+
+The [initial source review](stroke-name-web-review.md) records 398 selected positions
+and 133 unresolved published alternatives. The
+[smaller-group review](stroke-name-smaller-groups-web-review.md) adds 333 selections
+and retains 75 positions (62 trajectory/order conflicts and 13 published alternatives).
+The [import audit](stroke-name-import.md)
+separates naming coverage from independent correctness review. Native recorded
+names retain priority, provisional names remain marked, and every available
+drawn path has a basic estimate even if optional naming data is slow or fails.
+
+The separate [longer-name priority inventory](stroke-name-longer-priority-review.md)
+gathers 1,151 positions across 658 glyphs with 1,326 downloaded reference pages.
+Its five Python tests and two SVG/HTML viewer tests pass. Checks prove that every
+current longer-priority application is present, the held native 心 case remains
+unapplied, embedded source identities stay exact and runtime supplement bytes
+are unchanged. Inventory/reference findings are pending review; this collection
+does not apply naming changes or certify the rest of the catalogue.
+
+After the owner's fallback-only correction, 1,135 mixed-length supplemental
+positions retain all alternatives and carry an explicit estimated-fallback marker.
+No live position uses the retired `more-complex-name` resolution. All 731 earlier
+source-supported supplemental selections are byte-for-byte unchanged, and original
+source records and geometry hashes remain intact. The longer-name inventory now
+uses the preserved pre-correction runtime bytes solely as an offline audit input.

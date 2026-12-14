@@ -1,0 +1,753 @@
+{
+  "format": "stroke-name-reference-acquisition",
+  "planSha256": "4e777fd455fd35149151506100bc008dea0bdcef5991da96846bb5ebfc0a8e54",
+  "summary": {
+    "planned": 44,
+    "downloaded": 44,
+    "unavailable": 0,
+    "bytes": 263017792
+  },
+  "resources": [
+    {
+      "id": "cn-gf0023",
+      "file": "raw/G-gf-0023-2020.pdf",
+      "category": "mainland-reference",
+      "status": "downloaded",
+      "requestedUrl": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/G/gf-0023-2020.pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/G/gf-0023-2020.pdf",
+      "provenance": "pinned-secondary-mirror",
+      "contentType": "application/octet-stream",
+      "bytes": 51412684,
+      "sha256": "0ff0890afc34c5e486edeebafb05350dec69a7bf0d1d75044d7d3f7b722ec3d0",
+      "retrievedAt": "2026-12-14T15:34:10.202199+00:00",
+      "attempts": [
+        {
+          "url": "https://www.moe.gov.cn/jyb_sjzl/ziliao/A19/202103/W020210318300204215237.pdf",
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/zispace/hanzi-docs/main/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/2-GF-%E8%AF%AD%E8%A8%80%E6%96%87%E5%AD%97%E8%A7%84%E8%8C%83/20201123-GF%200023-2020%E3%80%8A%E9%80%9A%E7%94%A8%E8%A7%84%E8%8C%83%E6%B1%89%E5%AD%97%E7%AC%94%E9%A1%BA%E8%A7%84%E8%8C%83%E3%80%8B.pdf",
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "id": "cn-1997",
+      "file": "raw/G-stroke-order-1997.pdf",
+      "category": "mainland-reference",
+      "status": "downloaded",
+      "requestedUrl": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/G/stroke-order-1997.pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/G/stroke-order-1997.pdf",
+      "provenance": "pinned-secondary-mirror",
+      "contentType": "application/octet-stream",
+      "bytes": 13214987,
+      "sha256": "ca8a0139744cf8105cb7e4ae7464ebc68cb76310b5a29e7cf004b2489a35ae65",
+      "retrievedAt": "2026-12-14T15:34:09.047916+00:00",
+      "attempts": [
+        {
+          "url": "https://www.moe.gov.cn/jyb_sjzl/ziliao/A19/201001/W020181228294361117660.pdf",
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/zispace/hanzi-docs/main/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/1-%E6%97%A7%E7%89%88%E5%AD%97%E8%A1%A8/19970407-%E7%8E%B0%E4%BB%A3%E6%B1%89%E8%AF%AD%E9%80%9A%E7%94%A8%E5%AD%97%E7%AC%94%E9%A1%BA%E8%A7%84%E8%8C%83.pdf",
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "id": "cn-gf3002",
+      "file": "raw/G-gf-3002-1999.pdf",
+      "category": "mainland-reference",
+      "status": "downloaded",
+      "requestedUrl": "https://gf.ywky.edu.cn/uploads/pdf/GF3002-1999%20GB13000.1%E5%AD%97%E7%AC%A6%E9%9B%86%E6%B1%89%E5%AD%97%E7%AC%94%E9%A1%BA%E8%A7%84%E8%8C%83.pdf",
+      "resolvedUrl": "https://gf.ywky.edu.cn/uploads/pdf/GF3002-1999%20GB13000.1%E5%AD%97%E7%AC%A6%E9%9B%86%E6%B1%89%E5%AD%97%E7%AC%94%E9%A1%BA%E8%A7%84%E8%8C%83.pdf",
+      "provenance": "secondary-mirror",
+      "contentType": "application/pdf",
+      "bytes": 6730497,
+      "sha256": "cb5cb74f108dafed41a3583bc8d33d8dd318d1a21d714923c0f1ced89443cf3e",
+      "retrievedAt": "2026-12-14T15:34:02.384382+00:00",
+      "attempts": [
+        {
+          "url": "https://www.moe.gov.cn/jyb_sjzl/ziliao/A19/201001/W020150902457900316281.pdf",
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "id": "cn-gf3003",
+      "file": "raw/G-gf-3003-1999.pdf",
+      "category": "mainland-reference",
+      "status": "downloaded",
+      "requestedUrl": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/G/gf-3003-1999.pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/G/gf-3003-1999.pdf",
+      "provenance": "pinned-secondary-mirror",
+      "contentType": "application/octet-stream",
+      "bytes": 7651554,
+      "sha256": "faea5e6806161c0646c57f8602ecf42820945afae80307f85e45b3e130f87d83",
+      "retrievedAt": "2026-12-14T15:33:55.040598+00:00",
+      "attempts": [
+        {
+          "url": "https://www.moe.gov.cn/jyb_sjzl/ziliao/A19/201001/W020150902458280061291.pdf",
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/zispace/hanzi-docs/main/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/2-GF-%E8%AF%AD%E8%A8%80%E6%96%87%E5%AD%97%E8%A7%84%E8%8C%83/19991001-GF%203003-1999%E3%80%8AGB13000.1%E5%AD%97%E7%AC%A6%E9%9B%86%E6%B1%89%E5%AD%97%E5%AD%97%E5%BA%8F%EF%BC%88%E7%AC%94%E7%94%BB%E5%BA%8F%EF%BC%89%E8%A7%84%E8%8C%83%E3%80%8B.pdf",
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "id": "cn-gf2001",
+      "file": "raw/G-gf-2001-2001.pdf",
+      "category": "mainland-reference",
+      "status": "downloaded",
+      "requestedUrl": "https://www.moe.gov.cn/ewebeditor/uploadfile/2015/01/12/20150112170016626.pdf",
+      "resolvedUrl": "http://www.moe.gov.cn/ewebeditor/uploadfile/2015/01/12/20150112170016626.pdf",
+      "provenance": "primary-site",
+      "contentType": "application/pdf",
+      "bytes": 5039255,
+      "sha256": "0a1dd59e367aa8314c4d6f7887fa333358eb11dfa2364ad7eba78a1b6206259b",
+      "retrievedAt": "2026-12-14T15:33:51.850689+00:00",
+      "attempts": []
+    },
+    {
+      "id": "cn-gf3001",
+      "file": "raw/G-gf-3001-1997.pdf",
+      "category": "mainland-reference",
+      "status": "downloaded",
+      "requestedUrl": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/G/gf-3001-1997.pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/G/gf-3001-1997.pdf",
+      "provenance": "pinned-secondary-mirror",
+      "contentType": "application/octet-stream",
+      "bytes": 12292718,
+      "sha256": "567e39f99c4a1ba0a6ba3c9cbfb35fdd8674a75199d6bf9356a7061331b16884",
+      "retrievedAt": "2026-12-14T15:33:53.187109+00:00",
+      "attempts": [
+        {
+          "url": "https://raw.githubusercontent.com/zispace/hanzi-docs/main/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/2-GF-%E8%AF%AD%E8%A8%80%E6%96%87%E5%AD%97%E8%A7%84%E8%8C%83/19971201-GF%203001-1997%E3%80%8A%E4%BF%A1%E6%81%AF%E5%A4%84%E7%90%86%E7%94%A8GB13000.1%E5%AD%97%E7%AC%A6%E9%9B%86%E6%B1%89%E5%AD%97%E9%83%A8%E4%BB%B6%E8%A7%84%E8%8C%83%E3%80%8B.pdf",
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "id": "cn-gf0013",
+      "file": "raw/G-gf-0013-2009.pdf",
+      "category": "mainland-reference",
+      "status": "downloaded",
+      "requestedUrl": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/G/gf-0013-2009.pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/G/gf-0013-2009.pdf",
+      "provenance": "pinned-secondary-mirror",
+      "contentType": "application/octet-stream",
+      "bytes": 583875,
+      "sha256": "eeedf11ca7e0e38c2a79283c5b9e200fbec011c87c1fa24536045518ab94e5a7",
+      "retrievedAt": "2026-12-14T15:33:53.852686+00:00",
+      "attempts": [
+        {
+          "url": "https://raw.githubusercontent.com/zispace/hanzi-docs/main/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/2-GF-%E8%AF%AD%E8%A8%80%E6%96%87%E5%AD%97%E8%A7%84%E8%8C%83/20090324-GF%200013-2009%E3%80%8A%E7%8E%B0%E4%BB%A3%E5%B8%B8%E7%94%A8%E7%8B%AC%E4%BD%93%E5%AD%97%E8%A7%84%E8%8C%83%E3%80%8B.pdf",
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "id": "cn-gf0014",
+      "file": "raw/G-gf-0014-2009.pdf",
+      "category": "mainland-reference",
+      "status": "downloaded",
+      "requestedUrl": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/G/gf-0014-2009.pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/G/gf-0014-2009.pdf",
+      "provenance": "pinned-secondary-mirror",
+      "contentType": "application/octet-stream",
+      "bytes": 4751233,
+      "sha256": "bb554d91ac39dc10470e3186555ca1140c150b678190f63624ecf6f2298dffc6",
+      "retrievedAt": "2026-12-14T15:33:55.039146+00:00",
+      "attempts": [
+        {
+          "url": "https://raw.githubusercontent.com/zispace/hanzi-docs/main/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/2-GF-%E8%AF%AD%E8%A8%80%E6%96%87%E5%AD%97%E8%A7%84%E8%8C%83/20090324-GF%200014-2009%E3%80%8A%E7%8E%B0%E4%BB%A3%E5%B8%B8%E7%94%A8%E5%AD%97%E9%83%A8%E4%BB%B6%E5%8F%8A%E9%83%A8%E4%BB%B6%E5%90%8D%E7%A7%B0%E8%A7%84%E8%8C%83%E3%80%8B.pdf",
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "id": "cn-calligraphy",
+      "file": "raw/G-calligraphy-guideline-2013.html",
+      "category": "mainland-reference",
+      "status": "downloaded",
+      "requestedUrl": "https://www.moe.gov.cn/srcsite/A26/s8001/201301/t20130125_147389.html",
+      "resolvedUrl": "http://www.moe.gov.cn/srcsite/A26/s8001/201301/t20130125_147389.html",
+      "provenance": "primary-site",
+      "contentType": "text/html",
+      "bytes": 32717,
+      "sha256": "617281912bc26edf17c19a5fb15c6025e010fbd656221f934c8f34db88f32f7d",
+      "retrievedAt": "2026-12-14T15:33:57.879018+00:00",
+      "attempts": []
+    },
+    {
+      "id": "hk-ncs",
+      "file": "raw/H-ncs-teaching-kit-part-2.pdf",
+      "category": "hongkong-reference",
+      "status": "downloaded",
+      "requestedUrl": "https://www.edb.gov.hk/attachment/en/student-parents/ncs-students/support-to-teacher/ncs%20teaching%20kit_2_edb.pdf",
+      "resolvedUrl": "https://www.edb.gov.hk/attachment/en/student-parents/ncs-students/support-to-teacher/ncs%20teaching%20kit_2_edb.pdf",
+      "provenance": "primary-site",
+      "contentType": "application/pdf",
+      "bytes": 1770386,
+      "sha256": "ed708d0979963fade7a7f479d9a2d867fe9bc6bf5148fda2fa00ec447a76bfef",
+      "retrievedAt": "2026-12-14T15:33:58.795983+00:00",
+      "attempts": []
+    },
+    {
+      "id": "hk-components",
+      "file": "raw/H-computer-glyph-component-guidelines.pdf",
+      "category": "hongkong-reference",
+      "status": "downloaded",
+      "requestedUrl": "https://www.ccli.gov.hk/doc/glyph.pdf",
+      "resolvedUrl": "https://www.ccli.gov.hk/doc/glyph.pdf",
+      "provenance": "primary-site",
+      "contentType": "application/pdf",
+      "bytes": 10405372,
+      "sha256": "b8e21986eaf6c1ef0421e72e4ae65b1c5ec712029b0b6040d88dea2213ad09a2",
+      "retrievedAt": "2026-12-14T15:34:04.691947+00:00",
+      "attempts": []
+    },
+    {
+      "id": "tw-principle",
+      "file": "raw/T-stroke-order-principles.pdf",
+      "category": "taiwan-reference",
+      "status": "downloaded",
+      "requestedUrl": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/T/stroke-order-principles.pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/T/stroke-order-principles.pdf",
+      "provenance": "pinned-secondary-mirror",
+      "contentType": "application/octet-stream",
+      "bytes": 377371,
+      "sha256": "a1c6f3e99745a294c519ba4df3c747697406e4e2ed3e1dc723ca99fef5ccd9e2",
+      "retrievedAt": "2026-12-14T15:34:22.981143+00:00",
+      "attempts": [
+        {
+          "url": "https://stroke-order.learningweb.moe.edu.tw/download/principle.pdf",
+          "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1082)>"
+        }
+      ]
+    },
+    {
+      "id": "tw-prompts",
+      "file": "raw/T-stroke-order-prompts.zip",
+      "category": "taiwan-reference",
+      "status": "downloaded",
+      "requestedUrl": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/T/stroke-order-prompts.zip",
+      "resolvedUrl": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/T/stroke-order-prompts.zip",
+      "provenance": "pinned-secondary-mirror",
+      "contentType": "application/zip",
+      "bytes": 16144520,
+      "sha256": "71ab4ab4f48c8503095819a88f0032b8408b1705afe89902196cc0be8d3fbfc3",
+      "retrievedAt": "2026-12-14T15:34:26.452040+00:00",
+      "attempts": [
+        {
+          "url": "https://stroke-order.learningweb.moe.edu.tw/download/6063png.zip",
+          "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1082)>"
+        }
+      ]
+    },
+    {
+      "id": "tw-embeds",
+      "file": "raw/T-animation-embed-urls.csv",
+      "category": "taiwan-reference",
+      "status": "downloaded",
+      "requestedUrl": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/T/animation-embed-urls.csv",
+      "resolvedUrl": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/T/animation-embed-urls.csv",
+      "provenance": "pinned-secondary-mirror",
+      "contentType": "text/plain; charset=utf-8",
+      "bytes": 975091,
+      "sha256": "0e7f259549340ed5f70c460ebd31a52057dd4d642363a32a5ba91c7cfdce3803",
+      "retrievedAt": "2026-12-14T15:34:26.697874+00:00",
+      "attempts": [
+        {
+          "url": "https://stroke-order.learningweb.moe.edu.tw/file/files/List%20of%20Stroke%20Order%20Animation%20Embed%20URLs.csv",
+          "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1082)>"
+        }
+      ]
+    },
+    {
+      "id": "tw-teacher-errata",
+      "file": "raw/T-teacher-manual-errata.pdf",
+      "category": "taiwan-reference",
+      "status": "downloaded",
+      "requestedUrl": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/T/teacher-manual-errata.pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/T/teacher-manual-errata.pdf",
+      "provenance": "pinned-secondary-mirror",
+      "contentType": "application/octet-stream",
+      "bytes": 44396,
+      "sha256": "0841fa7407d70f28f9a60c7d54dc0cbf14d46ce12334a8e2e170cbb3ec756710",
+      "retrievedAt": "2026-12-14T15:34:10.146650+00:00",
+      "attempts": [
+        {
+          "url": "https://ws.moe.edu.tw/001/Upload/6/relfile/7856/95992/00f56e67-f139-406c-99eb-b5938617a049.pdf",
+          "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1082)>"
+        }
+      ]
+    },
+    {
+      "id": "tw-teacher-strokes",
+      "file": "raw/T-teacher-stroke-names.html",
+      "category": "taiwan-reference",
+      "status": "downloaded",
+      "requestedUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/STD/fu.htm?open",
+      "resolvedUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/STD/fu.htm?open",
+      "provenance": "primary-site",
+      "transport": "windows-curl-verified-system-trust",
+      "contentType": "text/html",
+      "bytes": 678,
+      "sha256": "b7d9c3b2553de67503de05fe0c760495fb6e81a058abdb278243441269cf6df7",
+      "retrievedAt": "2026-12-14T15:36:27.833136+00:00",
+      "attempts": [
+        {
+          "url": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/STD/fu.htm?open",
+          "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1082)>"
+        }
+      ]
+    },
+    {
+      "id": "tw-stroke-names-1",
+      "file": "raw/T-fu2-1.jpg",
+      "category": "taiwan-reference",
+      "status": "downloaded",
+      "requestedUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/STD/jpg/fu2-1.jpg",
+      "resolvedUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/STD/jpg/fu2-1.jpg",
+      "provenance": "primary-site",
+      "transport": "windows-curl-verified-system-trust",
+      "contentType": "image/jpeg",
+      "bytes": 127922,
+      "sha256": "aa5bf15ec8b566231310c5e52d705510689c933e05a2e83c5bc6d588215605fa",
+      "retrievedAt": "2026-12-14T15:36:29.069141+00:00",
+      "attempts": [
+        {
+          "url": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/STD/jpg/fu2-1.jpg",
+          "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1082)>"
+        }
+      ]
+    },
+    {
+      "id": "tw-stroke-names-2",
+      "file": "raw/T-fu2-2.jpg",
+      "category": "taiwan-reference",
+      "status": "downloaded",
+      "requestedUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/STD/jpg/fu2-2.jpg",
+      "resolvedUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/STD/jpg/fu2-2.jpg",
+      "provenance": "primary-site",
+      "transport": "windows-curl-verified-system-trust",
+      "contentType": "image/jpeg",
+      "bytes": 124025,
+      "sha256": "5d4ca7be8ccd127a415113272d97914c4c0c3f6cebe5a89bc35c71aac6cb9444",
+      "retrievedAt": "2026-12-14T15:36:32.610200+00:00",
+      "attempts": [
+        {
+          "url": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/STD/jpg/fu2-2.jpg",
+          "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1082)>"
+        }
+      ]
+    },
+    {
+      "id": "tw-cns-announcement",
+      "file": "raw/T-cns-11643-2-and-3-announcement-2007.html",
+      "category": "taiwan-reference",
+      "status": "downloaded",
+      "requestedUrl": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/T/cns-11643-2-and-3-announcement-2007.html",
+      "resolvedUrl": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/T/cns-11643-2-and-3-announcement-2007.html",
+      "provenance": "pinned-secondary-mirror",
+      "contentType": "application/octet-stream",
+      "bytes": 83091,
+      "sha256": "2456f8e8e86f5efc931fd4ecb9491f732885e9d448309cf2ac550a40462a9a56",
+      "retrievedAt": "2026-12-14T15:34:51.637180+00:00",
+      "attempts": [
+        {
+          "url": "https://fsms.bsmi.gov.tw/cat/epaper/9701.html",
+          "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1082)>"
+        }
+      ]
+    },
+    {
+      "id": "tw-studyweb",
+      "file": "raw/T-stroke-order-web-resources-2025.html",
+      "category": "taiwan-reference",
+      "status": "downloaded",
+      "requestedUrl": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/T/stroke-order-web-resources-2025.html",
+      "resolvedUrl": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/T/stroke-order-web-resources-2025.html",
+      "provenance": "pinned-secondary-mirror",
+      "contentType": "text/plain; charset=utf-8",
+      "bytes": 5589,
+      "sha256": "07e6bb775a3a1bb82d3dea0ebd1f851c50eaf35705f2206b734f0fb3109b3474",
+      "retrievedAt": "2026-12-14T15:34:49.596738+00:00",
+      "attempts": [
+        {
+          "url": "https://stroke-order.learningweb.moe.edu.tw/resource.jsp?ID=3&la=0",
+          "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1082)>"
+        }
+      ]
+    },
+    {
+      "id": "cn-calligraphy-strokes",
+      "file": "raw/G-calligraphy-stroke-names-2013.jpg",
+      "category": "mainland-reference",
+      "status": "downloaded",
+      "requestedUrl": "https://www.moe.gov.cn/ewebeditor/uploadfile/2013/02/06/20130206145800854.jpg",
+      "resolvedUrl": "http://www.moe.gov.cn/ewebeditor/uploadfile/2013/02/06/20130206145800854.jpg",
+      "provenance": "primary-site",
+      "contentType": "image/jpeg",
+      "bytes": 44278,
+      "sha256": "efd3f02eb8359f9c631af4f6ca15c7a03e34951f870c8a9b631c1bb1db1c2084",
+      "retrievedAt": "2026-12-14T15:34:35.039946+00:00",
+      "attempts": []
+    },
+    {
+      "id": "cn-calligraphy-rules",
+      "file": "raw/G-calligraphy-stroke-order-rules-2013.jpg",
+      "category": "mainland-reference",
+      "status": "downloaded",
+      "requestedUrl": "https://www.moe.gov.cn/ewebeditor/uploadfile/2013/02/06/20130206152537507.jpg",
+      "resolvedUrl": "http://www.moe.gov.cn/ewebeditor/uploadfile/2013/02/06/20130206152537507.jpg",
+      "provenance": "primary-site",
+      "contentType": "image/jpeg",
+      "bytes": 67702,
+      "sha256": "0950ca4c12a3bf58e19238ea2b5f07eec79036637ffdc1cc61de7957d95765c1",
+      "retrievedAt": "2026-12-14T15:34:40.248881+00:00",
+      "attempts": []
+    },
+    {
+      "id": "tw-handbook-snapshot",
+      "file": "raw/T-stroke-order-handbook-online-snapshot.zip",
+      "category": "taiwan-reference",
+      "status": "downloaded",
+      "requestedUrl": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/T/stroke-order-handbook-online-snapshot.zip",
+      "resolvedUrl": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/T/stroke-order-handbook-online-snapshot.zip",
+      "provenance": "pinned-secondary-packaging-of-official-pages",
+      "contentType": "application/zip",
+      "bytes": 62476676,
+      "sha256": "586d74c16bfaac416cec8849fd4382830bcb7ef5d5e82c4a67ed7bae553aafec",
+      "retrievedAt": "2026-12-14T15:34:39.405068+00:00",
+      "attempts": []
+    },
+    {
+      "id": "tw-teacher-snapshot",
+      "file": "raw/T-teacher-manual-online-snapshot.zip",
+      "category": "taiwan-reference",
+      "status": "downloaded",
+      "requestedUrl": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/T/teacher-manual-online-snapshot.zip",
+      "resolvedUrl": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/T/teacher-manual-online-snapshot.zip",
+      "provenance": "pinned-secondary-packaging-of-official-pages",
+      "contentType": "application/zip",
+      "bytes": 29595931,
+      "sha256": "997b571a08f93daeac136c63cfb3221ba3f63d8ea347db9b294ac7c9916cd727",
+      "retrievedAt": "2026-12-14T15:34:41.630914+00:00",
+      "attempts": []
+    },
+    {
+      "id": "tw-principles-snapshot",
+      "file": "raw/T-standard-form-principles-online-snapshot.zip",
+      "category": "taiwan-reference",
+      "status": "downloaded",
+      "requestedUrl": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/T/standard-form-principles-online-snapshot.zip",
+      "resolvedUrl": "https://raw.githubusercontent.com/hanzi-chai/strokes/283a2e2da3efffbf7c32edcb5ec22788c1aafab7/T/standard-form-principles-online-snapshot.zip",
+      "provenance": "pinned-secondary-packaging-of-official-pages",
+      "contentType": "application/zip",
+      "bytes": 15149582,
+      "sha256": "ed30c27385b4b75b7ee76347b0d110740911f80d56d12a2a456088bfd45f8e1c",
+      "retrievedAt": "2026-12-14T15:34:42.540141+00:00",
+      "attempts": []
+    },
+    {
+      "id": "kanjivg-labeled-strokes",
+      "file": "raw/kanjivg-20260714.xml.gz",
+      "category": "japanese-comparison",
+      "status": "downloaded",
+      "requestedUrl": "https://github.com/KanjiVG/kanjivg/releases/download/r20260714/kanjivg-20260714.xml.gz",
+      "resolvedUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/2060612/17eeea30-83a1-4ab4-b892-853ef808e330?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-14T16%3A21%3A51Z&rscd=attachment%3B+filename%3Dkanjivg-20260714.xml.gz&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-14T15%3A20%3A52Z&ske=2026-12-14T16%3A21%3A51Z&sks=b&skv=2018-11-09&sig=l4aar%2FLc%2F9KBWs2%2BK5hTctWfIpHxKlk8YjpRoAISIaE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzI2Mjc4NSwibmJmIjoxNzk3MjYyNDg1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.YjGizTMIvEPekahpVTaACNoA9P0g1nLOKqNghIiYQQM&response-content-disposition=attachment%3B%20filename%3Dkanjivg-20260714.xml.gz&response-content-type=application%2Foctet-stream",
+      "provenance": "upstream-source",
+      "contentType": "application/octet-stream",
+      "bytes": 3608635,
+      "sha256": "d4a8e5e11533fe6a5d81a158b2c153964322641d2982c90a919461f3c06dca6b",
+      "retrievedAt": "2026-12-14T15:34:46.511995+00:00",
+      "attempts": []
+    },
+    {
+      "id": "cns-properties",
+      "file": "raw/CNS-20261028-Properties.zip",
+      "category": "taiwan-five-class-data",
+      "status": "downloaded",
+      "requestedUrl": "https://data.cns11643.gov.tw/opendata/Properties.zip",
+      "resolvedUrl": "https://data.cns11643.gov.tw/opendata/Properties.zip",
+      "provenance": "upstream-source",
+      "transport": "windows-curl-verified-system-trust",
+      "contentType": "application/zip",
+      "bytes": 3159773,
+      "sha256": "dd5275cbb7a75a4f3211623f47c2e5f90c0bc9f312d0513711a8cc00bdfc62bb",
+      "retrievedAt": "2026-12-14T15:36:15.692549+00:00",
+      "attempts": [
+        {
+          "url": "https://data.cns11643.gov.tw/opendata/Properties.zip",
+          "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1082)>"
+        }
+      ]
+    },
+    {
+      "id": "cns-mappings",
+      "file": "raw/CNS-20261028-MapingTables.zip",
+      "category": "taiwan-five-class-data",
+      "status": "downloaded",
+      "requestedUrl": "https://data.cns11643.gov.tw/opendata/MapingTables.zip",
+      "resolvedUrl": "https://data.cns11643.gov.tw/opendata/MapingTables.zip",
+      "provenance": "upstream-source",
+      "transport": "windows-curl-verified-system-trust",
+      "contentType": "application/zip",
+      "bytes": 813039,
+      "sha256": "605cadc2074cb5399bf03a268ab1f66a52384f08acb27021178c13d041cb87d2",
+      "retrievedAt": "2026-12-14T15:36:11.016075+00:00",
+      "attempts": [
+        {
+          "url": "https://data.cns11643.gov.tw/opendata/MapingTables.zip",
+          "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1082)>"
+        }
+      ]
+    },
+    {
+      "id": "cns-release",
+      "file": "raw/CNS-20261028-release.txt",
+      "category": "taiwan-five-class-data",
+      "status": "downloaded",
+      "requestedUrl": "https://data.cns11643.gov.tw/opendata/release.txt",
+      "resolvedUrl": "https://data.cns11643.gov.tw/opendata/release.txt",
+      "provenance": "upstream-source",
+      "transport": "windows-curl-verified-system-trust",
+      "contentType": "text/plain",
+      "bytes": 3150,
+      "sha256": "1ac2a833649a5eaf758dc653cd73823d9d33b144707fdccef0baaae66be5fe38",
+      "retrievedAt": "2026-12-14T15:36:13.182703+00:00",
+      "attempts": [
+        {
+          "url": "https://data.cns11643.gov.tw/opendata/release.txt",
+          "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1082)>"
+        }
+      ]
+    },
+    {
+      "id": "cns-file-list",
+      "file": "raw/CNS-20261028-OpenDataFilesList.csv",
+      "category": "taiwan-five-class-data",
+      "status": "downloaded",
+      "requestedUrl": "https://data.cns11643.gov.tw/opendata/OpenDataFilesList.csv",
+      "resolvedUrl": "https://data.cns11643.gov.tw/opendata/OpenDataFilesList.csv",
+      "provenance": "upstream-source",
+      "transport": "windows-curl-verified-system-trust",
+      "contentType": "text/csv",
+      "bytes": 4464,
+      "sha256": "9a6cafedca0430ad4ce440c5ecde0b0b4db9334ba4c1c37cb0931d5b224ef0ad",
+      "retrievedAt": "2026-12-14T15:36:15.238454+00:00",
+      "attempts": [
+        {
+          "url": "https://data.cns11643.gov.tw/opendata/OpenDataFilesList.csv",
+          "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1082)>"
+        }
+      ]
+    },
+    {
+      "id": "cns-license",
+      "file": "raw/CNS-license.html",
+      "category": "license",
+      "status": "downloaded",
+      "requestedUrl": "https://www.cns11643.gov.tw/pageView.jsp?ID=59",
+      "resolvedUrl": "https://www.cns11643.gov.tw/pageView.jsp?ID=59",
+      "provenance": "upstream-source",
+      "transport": "windows-curl-verified-system-trust",
+      "contentType": "text/html;charset=UTF-8",
+      "bytes": 13309,
+      "sha256": "2e2fef5db82ec2496a5732fa3d289da4631b59744e696ce2e79cadb503524580",
+      "retrievedAt": "2026-12-14T15:36:18.937460+00:00",
+      "attempts": [
+        {
+          "url": "https://www.cns11643.gov.tw/pageView.jsp?ID=59",
+          "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1082)>"
+        }
+      ]
+    },
+    {
+      "id": "unicode-17-strokes",
+      "file": "raw/Unicode-17.0.0-U31C0.pdf",
+      "category": "terminology",
+      "status": "downloaded",
+      "requestedUrl": "https://www.unicode.org/Public/17.0.0/charts/PDF/U31C0.pdf",
+      "resolvedUrl": "https://www.unicode.org/Public/17.0.0/charts/PDF/U31C0.pdf",
+      "provenance": "upstream-source",
+      "contentType": "application/pdf",
+      "bytes": 127483,
+      "sha256": "a2c36d58ae34fae5c85b31490f44515ade46b6f48e9ccf0c83180cd311eb9df5",
+      "retrievedAt": "2026-12-14T15:34:46.792907+00:00",
+      "attempts": []
+    },
+    {
+      "id": "unicode-17-names",
+      "file": "raw/Unicode-17.0.0-NamesList.txt",
+      "category": "terminology",
+      "status": "downloaded",
+      "requestedUrl": "https://www.unicode.org/Public/17.0.0/ucd/NamesList.txt",
+      "resolvedUrl": "https://www.unicode.org/Public/17.0.0/ucd/NamesList.txt",
+      "provenance": "upstream-source",
+      "contentType": "text/plain; charset=utf-8",
+      "bytes": 2061500,
+      "sha256": "0dcedcb47ab03d71bdd6864dd6224508c5722c9556786b1c65c8d7296cad3af4",
+      "retrievedAt": "2026-12-14T15:34:47.645840+00:00",
+      "attempts": []
+    },
+    {
+      "id": "hanzilib-distribution",
+      "file": "raw/hanzilib-0.0.12.whl",
+      "category": "detailed-names",
+      "status": "downloaded",
+      "requestedUrl": "https://files.pythonhosted.org/packages/9c/13/44a3098f59a059067e04935589b2af9e6b5aed352eb9236ceee293d92903/hanzilib-0.0.12-py3-none-any.whl",
+      "resolvedUrl": "https://files.pythonhosted.org/packages/9c/13/44a3098f59a059067e04935589b2af9e6b5aed352eb9236ceee293d92903/hanzilib-0.0.12-py3-none-any.whl",
+      "provenance": "upstream-source",
+      "contentType": "application/octet-stream",
+      "bytes": 10695741,
+      "sha256": "51a5b54f283b5ba3c90e1ebbf6aa72d22e87acff46f48345ceeb9f6bb88d8a70",
+      "retrievedAt": "2026-12-14T15:34:48.038517+00:00",
+      "attempts": []
+    },
+    {
+      "id": "makemeahanzi-dictionary-txt",
+      "file": "raw/makemeahanzi-dictionary.txt",
+      "category": "component-occurrences",
+      "status": "downloaded",
+      "requestedUrl": "https://raw.githubusercontent.com/skishore/makemeahanzi/bddc96d41bef78427ed0e034e9f7e31d71fd1b92/dictionary.txt",
+      "resolvedUrl": "https://raw.githubusercontent.com/skishore/makemeahanzi/bddc96d41bef78427ed0e034e9f7e31d71fd1b92/dictionary.txt",
+      "provenance": "upstream-source",
+      "contentType": "text/plain; charset=utf-8",
+      "bytes": 2570140,
+      "sha256": "744bb05d5b0742e9ee35c37791f94d56a173349b3367569e7ca11e510364d203",
+      "retrievedAt": "2026-12-14T15:34:47.236260+00:00",
+      "attempts": []
+    },
+    {
+      "id": "makemeahanzi-README-md",
+      "file": "raw/makemeahanzi-README.md",
+      "category": "component-occurrences",
+      "status": "downloaded",
+      "requestedUrl": "https://raw.githubusercontent.com/skishore/makemeahanzi/bddc96d41bef78427ed0e034e9f7e31d71fd1b92/README.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/skishore/makemeahanzi/bddc96d41bef78427ed0e034e9f7e31d71fd1b92/README.md",
+      "provenance": "upstream-source",
+      "contentType": "text/plain; charset=utf-8",
+      "bytes": 9268,
+      "sha256": "6ffcf76fe14ff4c4a57b40fe1e2f40fadf7398a0ad8dca68e6c169e8843756d1",
+      "retrievedAt": "2026-12-14T15:34:47.466675+00:00",
+      "attempts": []
+    },
+    {
+      "id": "makemeahanzi-COPYING",
+      "file": "raw/makemeahanzi-COPYING",
+      "category": "component-occurrences",
+      "status": "downloaded",
+      "requestedUrl": "https://raw.githubusercontent.com/skishore/makemeahanzi/bddc96d41bef78427ed0e034e9f7e31d71fd1b92/COPYING",
+      "resolvedUrl": "https://raw.githubusercontent.com/skishore/makemeahanzi/bddc96d41bef78427ed0e034e9f7e31d71fd1b92/COPYING",
+      "provenance": "upstream-source",
+      "contentType": "text/plain; charset=utf-8",
+      "bytes": 1016,
+      "sha256": "26fa6b699b32401de4b75a4af574c2e0a99b3df6cb12df9313d257ee4634359c",
+      "retrievedAt": "2026-12-14T15:34:47.733696+00:00",
+      "attempts": []
+    },
+    {
+      "id": "makemeahanzi-LGPL",
+      "file": "raw/makemeahanzi-LGPL",
+      "category": "component-occurrences",
+      "status": "downloaded",
+      "requestedUrl": "https://raw.githubusercontent.com/skishore/makemeahanzi/bddc96d41bef78427ed0e034e9f7e31d71fd1b92/LGPL",
+      "resolvedUrl": "https://raw.githubusercontent.com/skishore/makemeahanzi/bddc96d41bef78427ed0e034e9f7e31d71fd1b92/LGPL",
+      "provenance": "upstream-source",
+      "contentType": "text/plain; charset=utf-8",
+      "bytes": 9767,
+      "sha256": "eeb6fd06beac4a94a12ffb66876ecd6af68d5b6f38650d5f11aa90125933098b",
+      "retrievedAt": "2026-12-14T15:34:47.968160+00:00",
+      "attempts": []
+    },
+    {
+      "id": "cjklib-strokeorder",
+      "file": "raw/cjklib-strokeorder.csv",
+      "category": "detailed-names",
+      "status": "downloaded",
+      "requestedUrl": "https://raw.githubusercontent.com/cburgmer/cjklib/3faf249e1416ed5dca4d7b9a3341400bf64a9e50/cjklib/data/strokeorder.csv",
+      "resolvedUrl": "https://raw.githubusercontent.com/cburgmer/cjklib/3faf249e1416ed5dca4d7b9a3341400bf64a9e50/cjklib/data/strokeorder.csv",
+      "provenance": "upstream-source",
+      "contentType": "text/plain; charset=utf-8",
+      "bytes": 15698,
+      "sha256": "7041dcaa8ba66dfe949c0e09290442c0a5f59b1a88c7e7e057d6da38457fc121",
+      "retrievedAt": "2026-12-14T15:34:50.043999+00:00",
+      "attempts": []
+    },
+    {
+      "id": "cjklib-strokes",
+      "file": "raw/cjklib-strokes.csv",
+      "category": "detailed-names",
+      "status": "downloaded",
+      "requestedUrl": "https://raw.githubusercontent.com/cburgmer/cjklib/3faf249e1416ed5dca4d7b9a3341400bf64a9e50/cjklib/data/strokes.csv",
+      "resolvedUrl": "https://raw.githubusercontent.com/cburgmer/cjklib/3faf249e1416ed5dca4d7b9a3341400bf64a9e50/cjklib/data/strokes.csv",
+      "provenance": "upstream-source",
+      "contentType": "text/plain; charset=utf-8",
+      "bytes": 1709,
+      "sha256": "4b5691958e152d5cdc24f9cb3125d992a7f94cd936dfd9ea51bd50511a8339db",
+      "retrievedAt": "2026-12-14T15:34:48.268935+00:00",
+      "attempts": []
+    },
+    {
+      "id": "cjklib-characterdecomposition",
+      "file": "raw/cjklib-characterdecomposition.csv",
+      "category": "detailed-names",
+      "status": "downloaded",
+      "requestedUrl": "https://raw.githubusercontent.com/cburgmer/cjklib/3faf249e1416ed5dca4d7b9a3341400bf64a9e50/cjklib/data/characterdecomposition.csv",
+      "resolvedUrl": "https://raw.githubusercontent.com/cburgmer/cjklib/3faf249e1416ed5dca4d7b9a3341400bf64a9e50/cjklib/data/characterdecomposition.csv",
+      "provenance": "upstream-source",
+      "contentType": "text/plain; charset=utf-8",
+      "bytes": 728792,
+      "sha256": "8056ec73d24cca75350b52655712a64e0dea11656a0ebd3f1fc1ad6d06397261",
+      "retrievedAt": "2026-12-14T15:34:48.374290+00:00",
+      "attempts": []
+    },
+    {
+      "id": "cjklib-localecharacterglyph",
+      "file": "raw/cjklib-localecharacterglyph.csv",
+      "category": "detailed-names",
+      "status": "downloaded",
+      "requestedUrl": "https://raw.githubusercontent.com/cburgmer/cjklib/3faf249e1416ed5dca4d7b9a3341400bf64a9e50/cjklib/data/localecharacterglyph.csv",
+      "resolvedUrl": "https://raw.githubusercontent.com/cburgmer/cjklib/3faf249e1416ed5dca4d7b9a3341400bf64a9e50/cjklib/data/localecharacterglyph.csv",
+      "provenance": "upstream-source",
+      "contentType": "text/plain; charset=utf-8",
+      "bytes": 78126,
+      "sha256": "9857e50c4e14125a093a64a4bd6d25d5aacfb967cf0e725ffaf61c49648391af",
+      "retrievedAt": "2026-12-14T15:34:48.580984+00:00",
+      "attempts": []
+    },
+    {
+      "id": "cjklib-radicalequivalentcharacter",
+      "file": "raw/cjklib-radicalequivalentcharacter.csv",
+      "category": "detailed-names",
+      "status": "downloaded",
+      "requestedUrl": "https://raw.githubusercontent.com/cburgmer/cjklib/3faf249e1416ed5dca4d7b9a3341400bf64a9e50/cjklib/data/radicalequivalentcharacter.csv",
+      "resolvedUrl": "https://raw.githubusercontent.com/cburgmer/cjklib/3faf249e1416ed5dca4d7b9a3341400bf64a9e50/cjklib/data/radicalequivalentcharacter.csv",
+      "provenance": "upstream-source",
+      "contentType": "text/plain; charset=utf-8",
+      "bytes": 6821,
+      "sha256": "ef91e3edf074793be36eb99e8f0fb840b11ef684bbd6a97952c2cd26f9911b06",
+      "retrievedAt": "2026-12-14T15:34:48.688578+00:00",
+      "attempts": []
+    },
+    {
+      "id": "cjklib-kangxiradical",
+      "file": "raw/cjklib-kangxiradical.csv",
+      "category": "detailed-names",
+      "status": "downloaded",
+      "requestedUrl": "https://raw.githubusercontent.com/cburgmer/cjklib/3faf249e1416ed5dca4d7b9a3341400bf64a9e50/cjklib/data/kangxiradical.csv",
+      "resolvedUrl": "https://raw.githubusercontent.com/cburgmer/cjklib/3faf249e1416ed5dca4d7b9a3341400bf64a9e50/cjklib/data/kangxiradical.csv",
+      "provenance": "upstream-source",
+      "contentType": "text/plain; charset=utf-8",
+      "bytes": 7231,
+      "sha256": "396cb1dfba371746339dc7b835558c22670323d1c19579b59a890884ebea5ea6",
+      "retrievedAt": "2026-12-14T15:34:48.874489+00:00",
+      "attempts": []
+    }
+  ]
+}

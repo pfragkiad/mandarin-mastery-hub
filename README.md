@@ -16,6 +16,8 @@ Start with [catalog.md](public/data/catalog.md) for the split glyph catalogue, J
 | `src/data/` | [Data imported through TypeScript](src/data/README.md) |
 | `src/assets/mnemonics/` | [Memory pictures and their naming](src/assets/mnemonics/README.md) |
 | `importer/data/` | [Importer-only source inputs](importer/data/README.md) |
+| `importer/data/stroke-names/` | [Pinned stroke-name libraries and reference downloads](importer/data/stroke-names/README.md) and [missing-name audit](reports/missing-stroke-names.md) |
+| `public/data/stroke-names/` | [Complementary naming data](public/data/stroke-names/README.md), [import report](reports/stroke-name-import.md) and [visual batch review](reports/stroke-name-review-batches.html) |
 | `importer/data/spoken-frequency/` | [Spoken character/word sources](importer/data/spoken-frequency/README.md) and [offline rankings/statistics](reports/spoken-frequency/README.md) |
 | `importer/hsk/` | [HSK Level 1–6 handoffs, official 7–9 seed and import commands](importer/hsk/README.md) |
 | `reports/` | [Offline audits, reports, and notes](reports/README.md) |

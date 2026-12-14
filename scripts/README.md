@@ -1,5 +1,72 @@
 # Importers and font builders
 
+`python scripts/build-stroke-name-frontend-handover.py --write` / `--check`
+generates the final frontend handover and exact asset/code bindings from current
+naming data. It does not execute tests or assert deployment; executed results
+remain in `reports/stroke-name-verification.md`.
+
+`python scripts/gather-longer-stroke-name-review.py --acquire` collects the
+1,151-position longer-name inventory: 1,131 original single-winner proposals and
+20 extra tied-longest cases. `--write` / `--check` generates an exact-position
+JSON/CSV/Markdown review and an offline SVG viewer. Source comparisons preserve
+current choices, discarded alternatives, geometry hashes and review status;
+they do not apply changes or approvals. Runtime names are read as a checksum-bound
+snapshot only. See [the input guide](../importer/data/stroke-names/web-review/README.md).
+
+`python scripts/review-smaller-stroke-name-groups.py --acquire` collects the
+408-position continuation across 17 smaller groups, reusing verified same-day
+pages without replacing the first review's snapshots. `--write` / `--check`
+produces the separate JSON/CSV/Markdown audit. Clear basic-direction conflicts
+against the actual Hanzi Writer order reject a website sequence; compound/dot
+conventions remain unassessed. Accepted choices remain provisional and imported
+through the existing complementary stroke-name pipeline.
+
+`python scripts/review-stroke-name-web-evidence.py --acquire` collects dictionary
+pages for the frozen 531-position, three-pair review. `--write` / `--check` verify
+original HTML bytes and exact glyph/count/order compatibility offline, producing
+`reports/stroke-name-web-review.json/md`. Both dictionaries must publish the same
+single detailed name; source slashes and order mismatches abstain. Official naming
+charts are preserved separately and animation availability never supplies a name.
+Regression tests: `python scripts/stroke-name-web-review.test.py`.
+See [the inputs](../importer/data/stroke-names/web-review/README.md).
+
+`python scripts/import-stroke-name-supplements.py --write` / `--check` imports
+complementary exact-recorded names and explicitly provisional source versions,
+preserving existing records and exact outline/family bindings. The owner policy
+uses conservative median direction arbitration and slash
+alternatives. `python scripts/build-stroke-name-review-batches.py --write` /
+`--check` produces the position-scoped review JSON/CSV/Markdown and a self-contained
+SVG/HTML viewer. Both use the frozen pre-import evidence and require only Python's
+standard library plus Node. Tests:
+`python scripts/import-stroke-name-supplements.test.py` and
+`node --test scripts/stroke-name-review-batches.test.mjs`.
+See [the runtime contract](../public/data/stroke-names/README.md).
+
+The current policy gives original recorded sources priority. Name length is used
+only to order explicitly estimated mixed-length fallback alternatives; it never
+validates a name or removes a shorter candidate. The earlier longer-name inventory
+is historical and uses `runtime-longer-priority-snapshot.json` for reproducibility.
+
+Complete missing-name research pipeline:
+`python scripts/acquire-stroke-name-materials.py --download` preserves the bounded
+44-resource collection; `--check` verifies its bytes offline.
+`node scripts/audit-missing-stroke-names.mjs --write` / `--check` uses the real shared
+catalogue/name adapters and geometry/tree validation to inventory exact raw records
+and family selections. `python scripts/audit-stroke-name-materials.py --write` /
+`--check` joins the preserved detailed-name tables, CNS, KanjiVG and donor context,
+verifies PDF lengths and snapshot members, and writes
+`reports/missing-stroke-names.md/json/csv`. Requires isolated hanzilib 0.0.12,
+SQLAlchemy and pypdf[crypto] 7.4.0 plus Node; no app dependency changes.
+See [the source guide](../importer/data/stroke-names/README.md).
+
+`python scripts/audit-stroke-name-sources.py --write` / `--check` compares actual
+cnchar 3.2.6/order/Traditional and hanzilib 0.0.12 stroke lookup results with the
+self-hosted Hanzi Writer glyphs. `--download` acquires checksum-bound inputs under
+[importer/data/stroke-names](../importer/data/stroke-names/README.md).
+Requires Node and a separate Python environment with hanzilib 0.0.12/SQLAlchemy.
+Owns only the offline JSON report; source coverage and equal counts are not
+geometry validation or approval. No application dependency changes are needed.
+
 `node scripts/import-component-presentation.mjs --write` / `--check` validates
 the four owner-requested component resolutions against original component/parent
 tuples and pinned CC-CEDICT evidence, exporting only the small browser presentation

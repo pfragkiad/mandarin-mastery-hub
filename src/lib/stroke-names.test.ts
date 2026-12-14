@@ -1,5 +1,15 @@
-import { describe, expect, it } from 'vitest';
+import { readFileSync } from 'node:fs';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 import { strokeNames } from './stroke-names';
+import { radicalForm } from './radical-strokes';
+
+afterEach(() => vi.unstubAllGlobals());
+function serveStrokeData() {
+  vi.stubGlobal('fetch', vi.fn(async (url: string) => {
+    try { return new Response(readFileSync(`public${url}`)); }
+    catch { return new Response(null, { status: 404 }); }
+  }));
+}
 
 describe('stroke names from cnchar-order', () => {
   it('names every stroke of 门, including the compound 横折钩', async () => {
@@ -13,8 +23,11 @@ describe('stroke names from cnchar-order', () => {
     expect(names?.[3]).toEqual({ name: '横折', pinyin: 'héng zhé' });
   });
 
-  it('does not invent recorded names for 鱻 when the exact source has none', async () => {
-    expect(await strokeNames('鱻')).toBeNull();
+  it('keeps 鱻’s fallback version provisional when its exact recorded source has none', async () => {
+    serveStrokeData();
+    const names = await strokeNames('鱻');
+    expect(names).toHaveLength(33);
+    expect(names?.[1]).toMatchObject({ name: '横钩', provisional: true });
   });
 
   it('reports 九’s second stroke as 横折弯钩, correcting cnchar-order’s conflation', async () => {
@@ -48,5 +61,18 @@ describe('stroke names from cnchar-order', () => {
     const names = await strokeNames('宀');
     expect(names?.map(stroke => stroke.name)).toEqual(['点', '点', '横钩']);
     expect(names?.map(stroke => stroke.pinyin)).toEqual(['diǎn', 'diǎn', 'héng gōu']);
+  });
+
+  it('preserves 魚’s existing 横撇 instead of replacing it with any complementary version', async () => {
+    const fetcher = vi.fn();
+    vi.stubGlobal('fetch', fetcher);
+    expect((await strokeNames('魚'))?.[1]).toEqual({ name: '横撇', pinyin: 'héng piě' });
+    expect(fetcher).not.toHaveBeenCalled();
+  });
+
+  it('adds the exact 長 sequence in its own previously unrecorded family selection', async () => {
+    serveStrokeData();
+    expect((await strokeNames('長', radicalForm(168, '168-kangxi')))?.map(stroke => stroke.name))
+      .toEqual(['横', '竖', '横', '横', '横', '竖提', '撇', '捺']);
   });
 });
