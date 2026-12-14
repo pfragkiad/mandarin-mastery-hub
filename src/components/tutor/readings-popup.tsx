@@ -7,6 +7,7 @@ import { ReadingMeanings } from './reading-meanings';
 import { loadReviewedTranslationSenses, type ReviewedTranslationFile } from '@/lib/reviewed-translation-senses';
 import { SectionPlaceholder } from './section-placeholder';
 import { MeaningText } from './meaning-text';
+import { scriptGroup } from '@/lib/character-variants';
 import { supplementaryReadingUsage } from '@/lib/translation-senses';
 
 /** Shared +N readings form. Exact rows and speakers are supplied by the caller; it owns
@@ -62,7 +63,7 @@ export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview,
   const overviewText = overview ? supplementaryReadingUsage(overview.meaning).main.trim() : '';
   const content = !settled
     ? <SectionPlaceholder heading={null} label="Readings" shape="text" rows={Math.min(4, Math.max(2, count))}/>
-    : <><ReadingMeanings header={overviewText && overview ? <div className="reading-meaning readings-overview" style={{ '--overview-readings': Math.max(1, overview.readings.length) } as CSSProperties}><span className="readings-overview-label">Character overview (Unihan)</span>{overview.readings.map(reading => <span key={reading} className="reading-meaning-label"><span className="reading-meaning-reading"><span className="pinyin" lang="zh-Latn-pinyin">{reading}</span><span className="reading-meaning-audio">{speaker(reading)}</span></span></span>)}<span lang="en" className="reading-first-sense reading-single-sense readings-overview-text"><span className="translation-sense-number" aria-hidden="true"/><span className="translation-sense-text"><MeaningText text={overviewText}/></span></span></div> : undefined} items={items} sourceItems={sourceItems} speaker={speaker} translationPopup expandSingle={meanings} reviewed={reviewed?.entries[glyph]}/></>;
+    : <><ReadingMeanings header={overviewText && overview ? <div className="reading-meaning readings-overview" style={{ '--overview-readings': Math.max(1, overview.readings.length) } as CSSProperties}><span className="readings-overview-label">Character overview (Unihan)</span>{overview.readings.map(reading => <span key={reading} className="reading-meaning-label"><span className="reading-meaning-reading"><span className="pinyin" lang="zh-Latn-pinyin">{reading}</span><span className="reading-meaning-audio">{speaker(reading)}</span></span></span>)}<span lang="en" className="reading-first-sense reading-single-sense readings-overview-text"><span className="translation-sense-number" aria-hidden="true"/><span className="translation-sense-text"><MeaningText text={overviewText}/></span></span></div> : undefined} ownForms={scriptGroup(glyph)} items={items} sourceItems={sourceItems} speaker={speaker} translationPopup expandSingle={meanings} reviewed={reviewed?.entries[glyph]}/></>;
   if (narrow) return <Sheet open={open} onOpenChange={setOpen}>
     {/* A real Button keeps the same shared pill styling in both presentations. */}
     <Button variant="outline" size="sm" className="more-readings-badge" aria-label={`${title} of ${glyph}: ${label}`} onClick={event => { event.stopPropagation(); setOpen(true); }}>{label}</Button>

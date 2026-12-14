@@ -35,7 +35,7 @@ type DisplayReadingRow = {
 // One accordion entry may expand at a time.
 // Speakers stay outside the trigger so playback never changes expansion. No React state:
 // a DOM measurement publishes the widest pinyin + audio label so translations share one edge.
-export function ReadingMeanings({ items, sourceItems = [], speaker, className, translationPopup = false, reviewed, expandSingle = false, header }: { /** Optional first row sharing the popup list's columns (the Unihan character overview). */ header?: ReactNode; items: ReadingItem[]; sourceItems?: ReadingItem[] | undefined; speaker?: ((reading: string) => ReactNode) | undefined; className?: string | undefined; translationPopup?: boolean; reviewed?: Record<string, ReviewedTranslationReading> | undefined; /** Open the list when it holds one reading only (the meanings form). */ expandSingle?: boolean }) {
+export function ReadingMeanings({ items, sourceItems = [], speaker, className, translationPopup = false, reviewed, expandSingle = false, header, ownForms }: { /** The card's own script forms (为 / 為). A "variant of 為 / 为" pointer naming only these is hidden: the form selector already shows them. */ ownForms?: readonly string[] | undefined; /** Optional first row sharing the popup list's columns (the Unihan character overview). */ header?: ReactNode; items: ReadingItem[]; sourceItems?: ReadingItem[] | undefined; speaker?: ((reading: string) => ReactNode) | undefined; className?: string | undefined; translationPopup?: boolean; reviewed?: Record<string, ReviewedTranslationReading> | undefined; /** Open the list when it holds one reading only (the meanings form). */ expandSingle?: boolean }) {
   const ref = useRef<HTMLDivElement>(null);
   useLayoutEffect(() => {
     const element = ref.current;
@@ -100,6 +100,15 @@ export function ReadingMeanings({ items, sourceItems = [], speaker, className, t
       if (mainRow && sourceUsage?.classifiers.length) {
         for (const text of sourceUsage.classifiers) if (!mainRow.metadata.some(note => note.text === text)) mainRow.metadata.push({ text, sourceUnit: mainRow.metadata.length });
       }
+    }
+    // Display only: drop variant pointers that name nothing but this card's own forms, and
+    // never leave a reading without a meaning. Recorded text and review data stay unchanged.
+    if (ownForms?.length) for (const row of rows) {
+      const kept = row.senses.filter(item => !item.glosses.every(gloss => {
+        const han = gloss.text.match(/\p{Script=Han}/gu) ?? [];
+        return /^(?:[a-z]+ )?variant of\b/i.test(gloss.text.trim()) && han.length > 0 && han.every(form => ownForms.includes(form));
+      }));
+      if (kept.length > 0) row.senses = kept;
     }
     return <Accordion type="multiple" {...(expandSingle && rows.length === 1 && rows[0] ? { defaultValue: [rows[0].id] } : {})} className="reading-meanings readings-popup-list">
       {header}
