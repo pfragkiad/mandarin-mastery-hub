@@ -7350,12 +7350,12 @@ html:root .global-search-results .search-hit :is(.pinyin, .pinyin-text) { font-s
 html:root .global-search-results .search-hit .hit-meaning { font-size: 15px; line-height: 1.5; color: var(--foreground); vertical-align: middle; }
 .search-hit-reading { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 2px var(--pronunciation-group-gap, 8px); margin-right: 12px; vertical-align: middle; max-width: 100%; }
 .search-hit-reading .multi-reading { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 2px var(--pronunciation-group-gap, 8px); }
-.global-search-options { display: flex; align-items: center; gap: 8px; }
-html:root .global-search-options .filter-upto-toggle { min-height: 32px; }
 
 /* Search everything uses the app's standard (one display size) text and control sizes: the
    older rules above were drawn for the retired Compact size. */
 html:root .global-search { --detail-sheet-default-width: 720px; gap: 14px; }
+/* Result kind tabs reuse the example tab bar; the dialog's own gap spaces them. */
+.global-search > .example-tabs { margin: 0; padding: 0; border: 0; }
 html:root .global-search-results { max-height: min(560px, 60dvh); }
 html:root :is(.global-search-hint, .global-search .hero-search-empty) { font-size: var(--small-card-meaning-size, 14px); }
 html:root .global-search-foot { font-size: var(--card-pill-size, 13px); }

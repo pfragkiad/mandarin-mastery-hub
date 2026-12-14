@@ -16,6 +16,26 @@ export const useExampleTab = () => useContext(Context)?.active;
 
 const formatTabLabel = (label: string, count?: number) => typeof count === 'number' ? `${label} (${count})` : label;
 
+/** The tab bar itself, shared by the URL-backed example drawers and by Search everything,
+ * whose tabs are window state (a dialog over any page must not write the page's URL).
+ * Inputs: the sections with their counts (0 = disabled, undefined = still loading), the
+ * active id, the controlled panel id, and the selection callback. */
+export function ExampleTabBar<Id extends string>({ sections, active, panelId, waiting = false, onSelect, trailing, label = 'Examples' }: { sections: { id: Id; label: string; icon: LucideIcon; count?: number | undefined }[]; active: Id | undefined; panelId: string; waiting?: boolean; onSelect: (id: Id) => void; trailing?: ReactNode; label?: string }) {
+  return <div className={`stroke-guide example-tabs${active ? ' is-open' : ''}`}>
+    <div className="stroke-tabs">
+      <div className="stroke-tab-list" role="tablist" aria-label={label}>
+        {sections.map(({ id, label: name, icon: Icon, count }) => {
+          const disabled = waiting || count === 0;
+          return <span className="stroke-tab-item" key={id}>
+            <Button variant="ghost" role="tab" id={`${panelId}-${id}`} className="stroke-tab" disabled={disabled} aria-disabled={disabled || undefined} aria-selected={active === id} aria-controls={active === id ? panelId : undefined} onClick={() => { if (!disabled && active !== id) onSelect(id); }}><Icon size={13} aria-hidden="true"/>{formatTabLabel(name, count)}</Button>
+          </span>;
+        })}
+      </div>
+      {trailing}
+    </div>
+  </div>;
+}
+
 /** Shared non-collapsible example tabs for glyph, vocabulary and sound details. Sections
  * register availability after exact source loading; only the selected body mounts.
  * URL selection preserves browser Back and exact record links. Legacy off selections
@@ -48,19 +68,7 @@ export function ExampleTabs({ children, trailing }: { children: ReactNode; /** O
     void loading.run('', action);
   };
   return <Context.Provider value={value}>
-    {sections.length > 0 && <div className={`stroke-guide example-tabs${active ? ' is-open' : ''}`}>
-      <div className="stroke-tabs">
-        <div className="stroke-tab-list" role="tablist" aria-label="Examples">
-          {sections.map(({ id, label, icon: Icon, count }) => {
-            const disabled = waiting || count === 0;
-            return <span className="stroke-tab-item" key={id}>
-              <Button variant="ghost" role="tab" id={`${panelId}-${id}`} className="stroke-tab" disabled={disabled} aria-disabled={disabled || undefined} aria-selected={active === id} aria-controls={active === id ? panelId : undefined} onClick={() => { if (!disabled && active !== id) select(id); }}><Icon size={13} aria-hidden="true"/>{formatTabLabel(label, count)}</Button>
-            </span>;
-          })}
-        </div>
-        {trailing}
-      </div>
-    </div>}
+    {sections.length > 0 && <ExampleTabBar sections={sections} active={active} panelId={panelId} waiting={waiting} onSelect={select} trailing={trailing}/>}
     {waiting && <SectionPlaceholder heading={null} label="Examples" shape={sections.some(section => section.id === 'phrase' || section.id === 'idiom') ? 'cards' : 'tiles'} rows={2}/>}
     {children}
   </Context.Provider>;

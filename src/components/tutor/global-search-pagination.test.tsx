@@ -25,6 +25,26 @@ import { GlobalSearch } from './global-search';
 afterEach(() => { cleanup(); vi.clearAllMocks(); delete preferences.libraryPerPage; });
 
 describe('Search everything pagination', () => {
+  it('splits results into kind tabs, opening the first with results and paging each on its own', () => {
+    const word = (id: string, entryKind: 'word' | 'phrase' | 'idiom') => ({ kind: 'Word', word: { id, hanzi: id, entryKind } }) as unknown as SearchHit;
+    hits.push(word('w1', 'word'), word('p1', 'phrase'), word('i1', 'idiom'), { kind: 'Radical', hanzi: '水', pinyin: 'shuǐ', meaning: 'water', note: '' });
+    try {
+      render(<GlobalSearch open onOpenChange={vi.fn()}/>);
+      fireEvent.change(screen.getByRole('textbox', { name: 'Search everything' }), { target: { value: 'test' } });
+      fireEvent.click(screen.getByRole('button', { name: 'Apply' }));
+      expect(screen.getAllByRole('tab').map(tab => tab.textContent)).toEqual(['In a word (1)', 'In a character (23)', 'In a component (0)', 'In a radical (1)', 'In a phrase (1)', 'In an idiom (1)']);
+      expect(screen.getByRole('tab', { name: 'In a word (1)' })).toHaveAttribute('aria-selected', 'true');
+      expect(screen.getByRole('tab', { name: 'In a component (0)' })).toBeDisabled();
+      expect(screen.getAllByRole('option')).toHaveLength(1);
+      fireEvent.click(screen.getByRole('tab', { name: 'In a character (23)' }));
+      expect(screen.getAllByRole('option')).toHaveLength(10);
+      expect(screen.getByText('1–10 of 23')).toBeInTheDocument();
+      fireEvent.click(screen.getByRole('button', { name: 'Next page' }));
+      fireEvent.click(screen.getByRole('tab', { name: 'In a radical (1)' }));
+      expect(screen.getByText('1–1 of 1')).toBeInTheDocument();
+    } finally { hits.length = 23; }
+  });
+
   it('pages ten results at a time, shares the page-size preference, and resets after a size change', () => {
     render(<GlobalSearch open onOpenChange={vi.fn()}/>);
     fireEvent.change(screen.getByRole('textbox', { name: 'Search everything' }), { target: { value: 'test' } });

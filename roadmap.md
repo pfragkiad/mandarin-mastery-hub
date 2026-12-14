@@ -1311,3 +1311,6 @@
 - [x] 6 High-frequency entries first
 - [x] 7 Pill to include phrases/idioms
 - [x] Search window uses the standard (Comfortable) sizes/components throughout: box, buttons, hint, foot, pills
+
+## Search result tabs (2026-12-14)
+- [x] Six kind tabs (word, character, component, radical, phrase, idiom), each with its own order and pages; replaces the Phrases & idioms pill

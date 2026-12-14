@@ -3,10 +3,14 @@ import { useNavigate, useRouter } from '@tanstack/react-router';
 import { Check, PenLine } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/components/ui/dialog';
-import { searchAll, type GlobalPinyinMode } from '@/lib/site-search';
+import { searchAll, type GlobalPinyinMode, type SearchHit } from '@/lib/site-search';
+import { vocabularyKind, type Word } from '@/lib/mandarin';
+import { loadIdioms } from '@/lib/idioms';
+import { sectionIcons } from '@/lib/section-icons';
+import { ExampleTabBar } from './example-tabs';
 import { SearchHitContent } from './search-hit-content';
 import { IncrementalList } from './incremental-list';
-import { FilterWideningToggle, PinyinSearchInput } from './filter-form';
+import { PinyinSearchInput } from './filter-form';
 import { defaultWordRankSource, wordFrequencyStore, wordRank } from '@/lib/word-frequency';
 import { DetailSheetResizeHandle, useDetailSheetResize } from './detail-sheet';
 import { useWorkspace } from './workspace';
@@ -15,7 +19,19 @@ import { overviewWordDestination } from '@/lib/overview';
 import { CatalogPagination } from './catalog-pagination';
 import { useLibraryDensity } from './use-library-density';
 
-const PHRASES_KEY = 'tutor.search.phrases';
+/** Result tabs (owner order: words, then glyphs, then phrases and idioms). Each tab is one
+ * record kind with its own learner-priority order and pages, like the sound card's tabs. */
+type SearchTab = 'word' | 'character' | 'component' | 'radical' | 'phrase' | 'idiom';
+const SEARCH_TABS = [
+  { id: 'word', label: 'In a word', icon: sectionIcons.Words },
+  { id: 'character', label: 'In a character', icon: sectionIcons.Characters },
+  { id: 'component', label: 'In a component', icon: sectionIcons.Components },
+  { id: 'radical', label: 'In a radical', icon: sectionIcons.Radicals },
+  { id: 'phrase', label: 'In a phrase', icon: sectionIcons.Phrases },
+  { id: 'idiom', label: 'In an idiom', icon: sectionIcons.Idioms },
+] satisfies { id: SearchTab; label: string; icon: unknown }[];
+/** Explicit record identity decides the tab, never glyph length. */
+const hitTab = (hit: SearchHit): SearchTab => hit.kind === 'Word' ? vocabularyKind(hit.word) : hit.kind === 'Radical' ? 'radical' : hit.kind === 'Component' ? 'component' : 'character';
 /** A click on a row's own control (speaker, readings pill, sound link) or inside a popup it
  * opened must not open the result. Popups are portaled, so they are outside the row element. */
 const rowControl = (target: EventTarget, row: HTMLElement) => !(target instanceof Node) || !row.contains(target) || (target instanceof Element && target.closest('button, a, [role="button"]') !== null);
@@ -50,10 +66,11 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
     onOpenChange(true);
   }), [router, onOpenChange]);
   const { preferences, items, catalogVersion, vocabularySearchWords, ensureVocabularySearch, ensureWordFrequency, wordFrequencyVersion = 0 } = useWorkspace();
-  // Phrases and idioms are an opt-in part of the results (owner rule), remembered on this device.
-  const [withPhrases, setWithPhrases] = useState(false);
-  useEffect(() => { try { setWithPhrases(window.localStorage.getItem(PHRASES_KEY) === '1'); } catch { /* storage unavailable */ } }, []);
-  const togglePhrases = () => setWithPhrases(value => { try { window.localStorage.setItem(PHRASES_KEY, value ? '0' : '1'); } catch { /* storage unavailable */ } scrollTop.current = 0; setPage(1); return !value; });
+  // Idioms live in their own lazy file; they join the search only once this window opens.
+  const [idioms, setIdioms] = useState<Word[]>([]);
+  useEffect(() => { if (!open) return; let live = true; loadIdioms().then(({ words }) => { if (live) setIdioms(words); }).catch(() => { /* the idiom tab simply stays empty */ }); return () => { live = false; }; }, [open]);
+  // The learner's tab choice for the applied search; none yet = the first tab with results.
+  const [tab, setTab] = useState<SearchTab | null>(null);
   const [page, setPage] = useState(1);
   // Search shares the libraries' remembered 10/20/50 record count, not their grid density.
   const density = useLibraryDensity(() => setPage(1));
@@ -72,21 +89,30 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
   const [applied, setApplied] = useState<{ query: string; py: GlobalPinyinMode }>({ query: '', py: 'any' });
   // A mode toggle alone filters nothing while the box is empty, so it never offers Apply.
   const changed = query.trim() !== '' && (query !== applied.query || py !== applied.py);
-  const apply = () => { if (changed) { scrollTop.current = 0; setResultChunk(80); setPage(1); setApplied({ query, py }); } };
+  const apply = () => { if (changed) { scrollTop.current = 0; setResultChunk(80); setPage(1); setTab(null); setApplied({ query, py }); } };
   const editQuery = (value: string) => {
     setQuery(value);
     if (value.trim() === '') setApplied({ query: '', py });
   };
   // Keep one ordered result set through lazy catalogue hydration and handle-driven
   // resizing. Pagination changes only the visible slice, never matching or ordering.
-  const searchItems = vocabularySearchWords ?? items;
+  const baseItems = vocabularySearchWords ?? items;
+  const searchItems = useMemo(() => idioms.length ? [...baseItems, ...idioms.filter(word => preferences.includeTraditional || word.script !== 'Traditional')] : baseItems, [baseItems, idioms, preferences.includeTraditional]);
   // Words order by their recorded spoken frequency once that lazy table is here (same source as cards).
   const rankSource = defaultWordRankSource(preferences.wordRankSource);
   // eslint-disable-next-line react-hooks/exhaustive-deps -- catalogVersion / wordFrequencyVersion re-run the search when lazy data lands
-  const allHits = useMemo(() => searchAll(searchItems, applied.query, preferences.includeTraditional, Infinity, applied.py, { phrases: withPhrases, ...(preferences.rankSource ? { characterRankSource: preferences.rankSource } : {}), ...(wordFrequencyStore.loaded ? { wordRank: word => wordRank(word, rankSource) } : {}) }), [searchItems, applied, preferences.includeTraditional, preferences.rankSource, catalogVersion, withPhrases, wordFrequencyVersion, rankSource]);
-  const pages = Math.max(1, Math.ceil(allHits.length / density.size));
+  const allHits = useMemo(() => searchAll(searchItems, applied.query, preferences.includeTraditional, Infinity, applied.py, { phrases: true, ...(preferences.rankSource ? { characterRankSource: preferences.rankSource } : {}), ...(wordFrequencyStore.loaded ? { wordRank: word => wordRank(word, rankSource) } : {}) }), [searchItems, applied, preferences.includeTraditional, preferences.rankSource, catalogVersion, wordFrequencyVersion, rankSource]);
+  // One ordered search, split by record kind: each tab keeps the search's own order.
+  const groups = useMemo(() => {
+    const byTab: Record<SearchTab, SearchHit[]> = { word: [], character: [], component: [], radical: [], phrase: [], idiom: [] };
+    for (const hit of allHits) byTab[hitTab(hit)].push(hit);
+    return byTab;
+  }, [allHits]);
+  const active = tab && groups[tab].length ? tab : SEARCH_TABS.find(item => groups[item.id].length)?.id;
+  const tabHits = active ? groups[active] : [];
+  const pages = Math.max(1, Math.ceil(tabHits.length / density.size));
   const current = Math.min(page, pages);
-  const hits = allHits.slice((current - 1) * density.size, current * density.size);
+  const hits = tabHits.slice((current - 1) * density.size, current * density.size);
   useEffect(() => { if (page > pages) setPage(pages); }, [page, pages]);
   const changePage = (next: number) => {
     setPage(next);
@@ -94,7 +120,8 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
     setResultChunk(80);
     if (results.current) results.current.scrollTop = 0;
   };
-  const close = () => { returnEntry.current = null; scrollTop.current = 0; setResultChunk(80); setPage(1); onOpenChange(false); setQuery(''); setApplied({ query: '', py }); };
+  const selectTab = (next: SearchTab) => { setTab(next); changePage(1); };
+  const close = () => { returnEntry.current = null; scrollTop.current = 0; setResultChunk(80); setPage(1); setTab(null); onOpenChange(false); setQuery(''); setApplied({ query: '', py }); };
   const openHit = (hit: (typeof hits)[number]) => {
     returnEntry.current = historyEntry();
     scrollTop.current = results.current?.scrollTop ?? 0;
@@ -118,10 +145,9 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
       e.preventDefault();
       if (changed) apply(); else if (hits[0]) openHit(hits[0]);
     }}/>{/* Apply appears only while there is something valid and new to search. */}{changed && <Button type="submit" variant="outline" className="global-search-apply"><Check/>Apply</Button>}{/* Can't type it? Draw it: opens the Hanzi finder. */}<Button type="button" variant="outline" className="global-search-draw" title="Draw a character to find it" aria-label="Draw a character to find it" onClick={() => { close(); navigate({ to: '/finder' }); }}><PenLine/><span className="sr-only sm:not-sr-only">Draw</span></Button></form>
-    {/* A result filter, not search text: it applies at once and is remembered. */}
-    <div className="global-search-options"><FilterWideningToggle active={withPhrases} onToggle={togglePhrases} label="Phrases & idioms" title={withPhrases ? 'Phrases and idioms are listed after words and glyphs' : 'Also list phrases and idioms, after words and glyphs'}/></div>
-    {applied.query.trim() === '' ? <p className="global-search-hint">Type, then press Apply or Enter to search. Press Enter again to open the first result.</p> : hits.length ? <div ref={results} className="global-search-results" role="listbox" aria-label="Search results"><IncrementalList items={hits} resetKey={`${applied.query}\0${applied.py}\0${current}\0${density.size}`} chunk={resultChunk} renderItem={hit => <div key={hit.kind === 'Word' ? `w-${hit.word.id}` : `${hit.kind}-${hit.hanzi}`} className="hero-search-hit search-hit" role="option" tabIndex={0} aria-selected={false} onClick={event => { if (!rowControl(event.target, event.currentTarget)) openHit(hit); }} onKeyDown={event => { if (event.key === 'Enter' && event.target === event.currentTarget) openHit(hit); }}><SearchHitContent hit={hit} interactive/></div>}/></div> : <p className="hero-search-empty">No matches yet — try a character, pinyin, or English meaning.</p>}
-    {applied.query.trim() !== '' && hits.length > 0 && <div className="global-search-foot global-search-pager"><CatalogPagination total={allHits.length} current={current} pages={pages} range={`${(current - 1) * density.size + 1}–${Math.min(current * density.size, allHits.length)}`} perPage={density.size} onPerPageChange={density.onPerPageChange} onPageChange={changePage} showShortcuts={false}/></div>}
+    {applied.query.trim() !== '' && allHits.length > 0 && <ExampleTabBar sections={SEARCH_TABS.map(item => ({ ...item, count: groups[item.id].length }))} active={active} panelId="global-search-panel" onSelect={selectTab} label="Result kinds"/>}
+    {applied.query.trim() === '' ? <p className="global-search-hint">Type, then press Apply or Enter to search. Press Enter again to open the first result.</p> : hits.length ? <div ref={results} id="global-search-panel" className="global-search-results" role="listbox" aria-label="Search results"><IncrementalList items={hits} resetKey={`${applied.query}\0${applied.py}\0${active}\0${current}\0${density.size}`} chunk={resultChunk} renderItem={hit => <div key={hit.kind === 'Word' ? `w-${hit.word.id}` : `${hit.kind}-${hit.hanzi}`} className="hero-search-hit search-hit" role="option" tabIndex={0} aria-selected={false} onClick={event => { if (!rowControl(event.target, event.currentTarget)) openHit(hit); }} onKeyDown={event => { if (event.key === 'Enter' && event.target === event.currentTarget) openHit(hit); }}><SearchHitContent hit={hit} interactive/></div>}/></div> : <p className="hero-search-empty">No matches yet — try a character, pinyin, or English meaning.</p>}
+    {applied.query.trim() !== '' && hits.length > 0 && <div className="global-search-foot global-search-pager"><CatalogPagination total={tabHits.length} current={current} pages={pages} range={`${(current - 1) * density.size + 1}–${Math.min(current * density.size, tabHits.length)}`} perPage={density.size} onPerPageChange={density.onPerPageChange} onPageChange={changePage} showShortcuts={false}/></div>}
     <DetailSheetResizeHandle resize={resize} label="Resize search window" corner/>
   </DialogContent></Dialog>;
 }
