@@ -1,7 +1,7 @@
 import { readCatalog } from '@/test/catalog-fixture';
 import { readFileSync } from 'node:fs';
 import { beforeAll, describe, expect, it } from 'vitest';
-import { characterVariants, hydrateCharacterVariants, relatedGroup, scriptGroup, scriptHead, type CharacterVariantFile } from './character-variants';
+import { associationNote, characterVariants, hydrateCharacterVariants, relatedGroup, scriptGroup, scriptHead, verifiedOneToOneRow, type CharacterVariantFile } from './character-variants';
 import { splitReadings, isMultiReading } from '@/components/tutor/reading-speakers';
 
 beforeAll(() => hydrateCharacterVariants(JSON.parse(readFileSync('public/data/character-variants-v1.4.0.json', 'utf8')) as CharacterVariantFile));
@@ -50,5 +50,34 @@ describe('one speaker per recorded reading', () => {
     const catalog = readCatalog();
     expect(catalog.characters.find(row => row[0] === '了')?.[1]).toBe('le / liǎo');
     expect(catalog.readingAudio['了']?.['liǎo']).toBe('cmn-syl-liao3');
+  });
+});
+
+describe('full 2013 & OpenCC variant audit coverage', () => {
+  it('covers every pair in groups with either verified1to1 or associationNotes', () => {
+    const file = JSON.parse(readFileSync('public/data/character-variants-v1.4.0.json', 'utf8')) as CharacterVariantFile;
+    let total = 0;
+    let missing = 0;
+    for (const [simplified, traditionals] of Object.entries(file.groups)) {
+      for (const traditional of traditionals) {
+        total += 1;
+        if (!associationNote(simplified, traditional) && !verifiedOneToOneRow(simplified, traditional)) {
+          missing += 1;
+        }
+      }
+    }
+    expect(total).toBe(2006);
+    expect(missing).toBe(0);
+  });
+
+  it('records 2013 row numbers for verified 1-to-1 pairs and splits newly audited contextual pairs', () => {
+    expect(verifiedOneToOneRow('书', '書')).toMatch(/^\d{4}$/);
+    expect(verifiedOneToOneRow('爱', '愛')).toMatch(/^\d{4}$/);
+    expect(scriptGroup('松')).toEqual(['松']);
+    expect(relatedGroup('松')).toEqual(['松', '鬆']);
+    expect(scriptGroup('霉')).toEqual(['霉']);
+    expect(relatedGroup('霉')).toEqual(['霉', '黴']);
+    expect(scriptGroup('丰')).toEqual(['丰', '豐']);
+    expect(scriptGroup('广')).toEqual(['广', '廣']);
   });
 });

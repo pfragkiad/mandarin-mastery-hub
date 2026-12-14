@@ -28,6 +28,7 @@ export type CharacterVariantFile = {
   source: string;
   groups: Record<string, string[]>;
   revision?: { version?: string };
+  verified1to1?: Record<string, Record<string, string>>;
   associationNotes?: Record<string, Record<string, AssociationNote>>;
 };
 
@@ -48,6 +49,7 @@ export const characterVariants = {
   /** Context-dependent association sets: simplified key → every recorded traditional form. */
   related: {} as Record<string, string[]>,
   relatedHead: {} as Record<string, string>,
+  verified1to1: {} as Record<string, Record<string, string>>,
   notes: {} as Record<string, Record<string, AssociationNote>>,
   /** Simplified keys documented as staying unchanged in traditional writing for some meaning. */
   alsoTraditional: new Set<string>(),
@@ -70,6 +72,7 @@ export function hydrateCharacterVariants(file: CharacterVariantFile) {
   const notes = file.associationNotes ?? {};
   characterVariants.source = file.source;
   characterVariants.version = file.revision?.version ?? '';
+  characterVariants.verified1to1 = file.verified1to1 ?? {};
   characterVariants.notes = notes;
   characterVariants.groups = {};
   characterVariants.head = {};
@@ -111,6 +114,10 @@ export const relatedGroup = (glyph: string) => {
 };
 /** Recorded note for the association between a simplified key and one traditional form. */
 export const associationNote = (simplified: string, traditional: string) => characterVariants.notes[simplified]?.[traditional];
+
+/** 2013 《通用规范汉字表》 Appendix 1 row number when the pair is verified 1-to-1 across
+ *  Appendix 1 and OpenCC 1.4.2 (with no Taiwan/HK glyph divergence), or undefined. */
+export const verifiedOneToOneRow = (simplified: string, traditional: string) => characterVariants.verified1to1[simplified]?.[traditional];
 
 /** Collapse grouped traditional records into their simplified card, keeping first-seen order.
  * `all` resolves a head that the filtered list itself lacks (e.g. a search matching only 爺).

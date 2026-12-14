@@ -5,7 +5,7 @@ import { Link } from '@tanstack/react-router';
 import { ArrowLeftRight, ChevronDown } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { SourceInfo } from '@/components/tutor/source-info';
-import { associationNote, characterVariants, CONTEXT_DEPENDENT, relatedGroup, scriptGroup, type AssociationNote } from '@/lib/character-variants';
+import { associationNote, characterVariants, CONTEXT_DEPENDENT, relatedGroup, scriptGroup, verifiedOneToOneRow, type AssociationNote } from '@/lib/character-variants';
 import { componentCardGlyphs, componentFamilyGroup } from '@/lib/component-families';
 import { resolveEtymology, type RelatedForm } from '@/lib/etymology';
 import { FormSwitchThumb } from './form-switch-thumb';
@@ -116,9 +116,11 @@ export function ScriptForms({ glyph, kind = 'Characters', destination = 'referen
 }
 
 /** Caveat/provenance shown beside the form-switch tray (top right) when applicable:
- *  script pairs without a recorded usage qualification, or component-family groups. */
+ *  script pairs without a recorded usage qualification or 1-to-1 verification, or component-family groups. */
 function scriptFormsSwitchNote(forms: LibraryEntry[], family: ReturnType<typeof componentFamilyGroup>) {
-  const missingQualification = forms.slice(1).some(entry => !associationNote(forms[0]!.hanzi, entry.hanzi));
+  const missingQualification = forms.slice(1).some(entry =>
+    !associationNote(forms[0]!.hanzi, entry.hanzi) && !verifiedOneToOneRow(forms[0]!.hanzi, entry.hanzi)
+  );
   if (family) {
     return <>Forms of Kangxi radical #{family.familyId} that share its reading · {catalog.radicalStrokes.source}{forms.some(entry => entry.script === 'Traditional') && missingQualification ? <><br/>No usage scope or regional note is recorded for this pair. That does not prove the forms are interchangeable in every context.</> : null}</>;
   }
@@ -128,7 +130,17 @@ function scriptFormsSwitchNote(forms: LibraryEntry[], family: ReturnType<typeof 
 
 /** Provenance of a form group (shown in the SCRIPT/COMPONENT FORMS heading's ⓘ). */
 function ScriptFormsNote({ forms, family }: { forms: LibraryEntry[]; family: ReturnType<typeof componentFamilyGroup> }) {
-  return <>{family ? <>Forms of Kangxi radical #{family.familyId} that share its reading · {catalog.radicalStrokes.source}{forms.some(entry => entry.script === 'Traditional') ? <><br/>Simplified ↔ traditional links · {VARIANT_LINK_SOURCE}</> : null}</> : <>Simplified ↔ traditional links · {VARIANT_LINK_SOURCE}{forms.slice(1).some(entry => !associationNote(forms[0]!.hanzi, entry.hanzi)) && <><br/>No usage scope or regional note is recorded for this pair. That does not prove the forms are interchangeable in every context.</>}</>}</>;
+  const simplified = forms[0]?.hanzi;
+  const verifiedRows = simplified
+    ? forms.slice(1).map(entry => verifiedOneToOneRow(simplified, entry.hanzi)).filter((row): row is string => Boolean(row))
+    : [];
+  const missingQualification = simplified
+    ? forms.slice(1).some(entry => !associationNote(simplified, entry.hanzi) && !verifiedOneToOneRow(simplified, entry.hanzi))
+    : false;
+  if (family) {
+    return <>Forms of Kangxi radical #{family.familyId} that share its reading · {catalog.radicalStrokes.source}{forms.some(entry => entry.script === 'Traditional') ? <><br/>Simplified ↔ traditional links · {VARIANT_LINK_SOURCE}</> : null}</>;
+  }
+  return <>Simplified ↔ traditional links · {VARIANT_LINK_SOURCE}{verifiedRows.length > 0 && <><br/>Verified 1-to-1 in 2013 《通用规范汉字表》 Appendix 1 (row {verifiedRows.join(', ')}) and OpenCC 1.4.2 (no Taiwan/HK glyph divergence).</>}{missingQualification && <><br/>No usage scope or regional note is recorded for this pair. That does not prove the forms are interchangeable in every context.</>}</>;
 }
 
 /** Hanzi of a form-switch tile. In Recall the glyph stays on its tile but carries the same
