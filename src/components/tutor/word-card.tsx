@@ -52,7 +52,7 @@ import { usePhrasePairing } from './phrase-pairing';
 import { examplePinyin, orderExamples, phraseStyle } from '@/lib/data-contract';
 import { toSentenceWord } from './use-sentence-words';
 import { learnerNote } from '@/lib/learner-note';
-import { missingMetadataClass } from './metadata-presentation';
+import { hasRecordedMetadata, missingMetadataClass } from './metadata-presentation';
 
 /**
  * Detail heading glyphs of a multi-character word or phrase.
@@ -193,11 +193,11 @@ export function WordDetailContent({ word, onNavigate, rankSource, guest }: { wor
   const metadataRank = showWordFrequency ? wordRank(word, activeWordSource) : null;
   const metadataSource = WORD_RANK_SOURCES.find(source => source.id === activeWordSource)?.label;
   const metadataSummary = <>
-    {showWordFrequency && <span>{metadataSource} {metadataRank === null ? '· Not in source' : `#${metadataRank.toLocaleString('en-US')}`}</span>}
+    {showWordFrequency && metadataRank !== null && <span>{metadataSource} #{metadataRank.toLocaleString('en-US')}</span>}
     {idiom && <span>Frequency #{idiom.rank.toLocaleString('en-US')}</span>}
     {hskPill && <span className="catalog-hsk-value">HSK: {hskPill.label.replace(/^(?:HSK|ID)\s*/, '')}</span>}
-    {!hskPill && !idiom && word.level && <span className={missingMetadataClass(word.level)}>{word.level}</span>}
-    {showType && <span className={missingMetadataClass(word.type)}>{word.type}</span>}
+    {!hskPill && !idiom && hasRecordedMetadata(word.level) && <span>{word.level}</span>}
+    {showType && hasRecordedMetadata(word.type) && <span>{word.type}</span>}
   </>;
   const metadataDetails = (showType || topics.length > 0 || hskPill || word.level || idiom || showWordFrequency) && <dl className="catalog-facts">
       {idiom && <div><dt className="catalog-rank-label">Frequency rank<SourceInfo inline className="detail-footnote">Corpus frequency rank · THUOCL chengyu frequency list · Percentage is the cumulative share of idiom occurrences up to this rank.</SourceInfo></dt><dd><UsageLabel rank={idiom.rank} scale="idiom" groupLabel={idiomBand} title={`How often ${word.hanzi} appears in the THUOCL chengyu corpus.`}/></dd></div>}

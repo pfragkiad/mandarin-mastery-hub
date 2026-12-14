@@ -4,3 +4,8 @@ export function missingMetadataClass(text: unknown): string {
     ? 'unclassified-option'
     : '';
 }
+
+/** Summary rows omit absent classifications; full Facts and filters retain their fallbacks. */
+export function hasRecordedMetadata(text: unknown): boolean {
+  return typeof text === 'string' && text.trim().length > 0 && !missingMetadataClass(text);
+}
