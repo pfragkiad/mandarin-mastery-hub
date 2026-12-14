@@ -2,9 +2,10 @@ import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, expect, it, vi } from 'vitest';
 import { ComponentPronunciation } from './component-pronunciation';
 import { playCharacter } from '@/lib/catalog-store';
+import { usePronunciationAvailability } from './use-pronunciation-availability';
 vi.mock('./workspace', () => ({ useWorkspace: () => ({ preferences: { slow: false } }) }));
 vi.mock('@/lib/catalog-store', async original => ({ ...await original<object>(), characterRecording: () => null, playCharacter: vi.fn(async () => null) }));
-vi.mock('./use-pronunciation-availability', () => ({ usePronunciationAvailability: (_recording: boolean, reading: string | null) => Boolean(reading) }));
+vi.mock('./use-pronunciation-availability', () => ({ usePronunciationAvailability: vi.fn((_recording: boolean, reading: string | null) => Boolean(reading)) }));
 afterEach(() => { cleanup(); vi.clearAllMocks(); });
 it('uses the exact component reading for 木', () => {
   render(<ComponentPronunciation glyph="木"/>);
@@ -20,4 +21,28 @@ it('does not invent a reading for unknown parts', () => {
   render(<ComponentPronunciation glyph="?"/>);
   fireEvent.click(screen.getByRole('button', { name: 'No audio available for ?' }));
   expect(playCharacter).not.toHaveBeenCalled();
+});
+
+it('speaks 青字头 as a component name for 龶', () => {
+  render(<ComponentPronunciation glyph="龶"/>);
+  fireEvent.click(screen.getByRole('button', { name: 'Listen to 青字头' }));
+  expect(playCharacter).toHaveBeenCalledWith('青字头', false, 'qīngzìtóu');
+  expect(usePronunciationAvailability).toHaveBeenCalledWith(false, 'qīngzìtóu', '青字头');
+});
+
+it('speaks the divination and table family readings', () => {
+  const { rerender } = render(<ComponentPronunciation glyph="⺊"/>);
+  fireEvent.click(screen.getByRole('button', { name: /^Listen to 卜(?: bǔ)?$/ }));
+  expect(playCharacter).toHaveBeenCalledWith('卜', false, 'bǔ');
+  rerender(<ComponentPronunciation glyph="𠘨"/>);
+  fireEvent.click(screen.getByRole('button', { name: /^Listen to 几(?: jī)?$/ }));
+  expect(playCharacter).toHaveBeenCalledWith('几', false, 'jī');
+});
+
+it('offers ice speech for ⺀ only under a recorded ice-family owner', () => {
+  const { rerender } = render(<ComponentPronunciation glyph="⺀"/>);
+  expect(screen.getByRole('button', { name: 'No audio available for ⺀' })).toBeDisabled();
+  rerender(<ComponentPronunciation glyph="⺀" position="bottom" owner="冬"/>);
+  fireEvent.click(screen.getByRole('button', { name: 'Listen to 冫' }));
+  expect(playCharacter).toHaveBeenCalledWith('冫', false, 'bīng');
 });

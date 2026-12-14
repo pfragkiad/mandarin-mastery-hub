@@ -4,6 +4,7 @@ import { radicalForms } from './radical-strokes';
 import { componentFormMeaning, componentFormReference } from './component-form-references';
 import { characterMeaningNormalization } from './character-meaning-normalization';
 import { supplementaryReadingUsage } from './translation-senses';
+import { componentPresentationReview } from './component-presentation-review';
 
 // Exact Unicode 17.0 NamesList entries and attributed component descriptions;
 // never classify from appearance or missing pinyin.
@@ -153,7 +154,8 @@ export function glyphPresentation(glyph: string, kind: string, pinyin = '', mean
   const noteRadical = !component && (kind === 'Characters' || kind === 'Character') && identity.radicals.length === 0 ? recordedRadicalNoteFamily(glyph, meaning) : undefined;
   const characterRadical = canonicalRadical ?? (dualGlyph && (kind === 'Characters' || kind === 'Character') && identity.radicals.length === 1 ? identity.radicals[0] : noteRadical);
   const label = kind === 'Strokes' || kind === 'Stroke' ? 'Stroke' : component ? (variant ? 'Component variant' : 'Component') : kind.replace(/s$/, '');
-  const componentName = pureForm ? reviewed?.name : undefined;
+  const componentReview = componentPresentationReview(glyph);
+  const componentName = pureForm ? componentReview?.name ?? reviewed?.name : undefined;
   const characterPinyin = pureForm ? '' : pinyin;
   const formReference = componentFormReference(glyph);
   const normalization = !pureForm ? characterMeaningNormalization(glyph, pinyin, meaning, kind) : null;
@@ -162,7 +164,7 @@ export function glyphPresentation(glyph: string, kind: string, pinyin = '', mean
     ? `Unicode NamesList 17.0.0${reviewed?.unicodeName ? ` · ${reviewed.unicodeName}` : ''}`
     : 'Recorded exact Kangxi identity · see source records');
   return {
-    label, canonicalRadical, characterRadical, component, componentName, characterPinyin, definition,
+    label, canonicalRadical, characterRadical, component, componentName, characterPinyin, definition, componentReview,
     reading: componentName?.pinyin ?? characterPinyin,
     readingFallback: component ? 'Component name not recorded' : 'Pinyin not recorded',
     meaning: pureForm ? reviewed?.meaning ?? (identity.radicals.length ? variantMeaning(identity.radicals.map(item => item.glyph)) : 'Component form; meaning not recorded') : cardMeaning(glyph, pinyin, meaning),

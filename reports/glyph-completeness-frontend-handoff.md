@@ -2,7 +2,7 @@
 
 Audit date: 2026-12-14.
 
-**Release handoff:** the definition fixes, generated catalogue metadata, supporting source reviews and these reports are bundled in the same delivery. The work was synced with upstream frontend commit `3c077e7d` before integration checks. Update the frontend checkout or Lovable to the delivery commit and verify deployment separately; a report does not establish that a live site has updated. Existing unrelated package.json/package-lock.json changes are excluded. Published history is preserved.
+**Release handoff:** the component resolutions and refreshed reports are bundled in the same delivery, building on the previously delivered definition fixes. The work was synced with upstream frontend commit `545fa7b7` before integration checks. Update the frontend checkout or Lovable to the delivery commit and verify deployment separately; a report does not establish that a live site has updated. Existing unrelated package.json/package-lock.json changes are excluded. Published history is preserved.
 
 Full scans of all stored Characters and Components and all browsable Characters; complete inventories below contain every affected exact record. Same glyphs in different sections keep separate IDs.
 
@@ -17,7 +17,7 @@ These are **106 separate record IDs across 67 glyphs**, not 106 distinct charact
 
 Characters presentation has **9536** browsable records; **39** pure component rows stay excluded. Of the 46 raw Character gaps, **36** are browsable Characters and **10** are excluded component-only rows. All 9 raw Character pinyin blanks belong to those excluded forms; there is no browsable Character with missing pinyin.
 
-Outcome for the audited implementation: **0** missing English and **0** missing pinyin among browsable Characters. Components have **0** missing descriptions and **1** without a recorded component-name/family pronunciation. **29** raw pinyin blanks already receive contextual family readings. Three of those family/context cases still need review; presence is not correctness.
+Outcome for the audited implementation: **0** missing English and **0** missing pinyin among browsable Characters. Components have **0** missing descriptions and **0** actionable pronunciation gaps. **1** unqualified pronunciation remains intentionally unrecorded: ⺀ receives ice/bīng only in the exact family-15 selection or validated owner context. **28** raw pinyin blanks receive family readings, and 龶 now has its attested component name. All four follow-ups are resolved within their documented scope.
 
 ## Completed implementation: frontend should reuse this
 
@@ -30,16 +30,16 @@ Outcome for the audited implementation: **0** missing English and **0** missing 
 - Existing pinyin, audio and pronunciation eligibility are unchanged. 韰 already has `xiè` → `cmn-syl-xie4`; an absent English gloss never implied absent Mandarin audio. Use `audio.ts` and exact reading bindings, never infer speech from the English or a related glyph.
 - Preserve component-only presentation. A component name such as 青字头 and a family reading such as 小 xiǎo are not standalone lexical pinyin for a fragment.
 
-## Remaining frontend/source work: four exact follow-ups
+## Applied component resolutions: four exact records
 
-| Record | Current result/problem | Evidence and scoped next action |
+| Record | Original finding | Applied resolution and evidence |
 | --- | --- | --- |
-| Components:⺀ | The shared adapter correctly describes a Unicode repeat/two-dot component. Its exact Unicode identity is radical 3 丶, but the family file records the same code point under family 15 冫, whose unqualified fallback says bīng / ice. These are separate sourced contexts, not one unconditional lexical identity. | Keep the two-dot description; review family-qualified usage and the owning context before choosing family audio or ice meanings. Never change it to standalone bīng merely because the raw English says ice. |
-| Components:⺊ | The own description is divination-related, but the unqualified family fallback currently returns bo / bǔ and the card's lead meaning about radish. Source availability is not the problem; the family sense is. | Review the exact family-25 divination form's reading and meaning together. Keep the standalone character's other readings and original tuples intact; no generic first-reading override. [Dictionary evidence](https://stroke-order.learningweb.moe.edu.tw/dictMean.jsp?ID=21344&la=0). |
-| Components:龶 | The shared description already says top component of 青 (青字头), but neither an own component-name pronunciation nor a family fallback is currently exposed. | If filling this gap, attach the attested component name and its multi-syllable pronunciation to the name field; keep standalone lexical pinyin empty. Do not assign 青 identity, qīng lexical pronunciation or borrowed audio/strokes. Name candidate: 青字头 (qīngzìtóu), component-name-only. |
-| Components:𠘨 | The exact identity gives the 几 family and the meaning small table, while the current family fallback says jǐ. CC-CEDICT and MOE's concise dictionary explicitly give jī for small table; preserve other sources' historical variation rather than declaring every jǐ entry an error. | Review the exact family-16 table reading/sense separately from 几's jǐ how-many use. Retain the component's own blank lexical reading and source disagreement notes. [Dictionary evidence](https://dict.concised.moe.edu.tw/dictView.jsp?ID=21156&la=0&powerMode=0). |
+| Components:⺀ | The shared adapter correctly describes a Unicode repeat/two-dot component. Its exact Unicode identity is radical 3 丶, but the family file records the same code point under family 15 冫, whose unqualified fallback says bīng / ice. These are separate sourced contexts, not one unconditional lexical identity. | Keep the general two-dot description and no unqualified pronunciation. Ice/bīng applies only to the exact recorded family-15 form selection or an owner whose declared radical resolves that form. Unicode's radical-3 identity stays unchanged. |
+| Components:⺊ | The own description is divination-related, but the unqualified family fallback currently returns bo / bǔ and the card's lead meaning about radish. Source availability is not the problem; the family sense is. | Use the divination reading and sense for this exact component's family fallback. The standalone 卜 readings, radish senses and original rows remain unchanged. [Dictionary evidence](https://stroke-order.learningweb.moe.edu.tw/dictMean.jsp?ID=21344&la=0). |
+| Components:龶 | The shared description already says top component of 青 (青字头), but neither an own component-name pronunciation nor a family fallback is currently exposed. | Expose the attested component name and its pronunciation; standalone lexical pinyin remains empty. No 青 identity, recording or stroke inheritance. Attested name: 青字头 (qīngzìtóu), component-name-only. |
+| Components:𠘨 | The exact identity gives the 几 family and the meaning small table, while the current family fallback says jǐ. CC-CEDICT and MOE's concise dictionary explicitly give jī for small table; preserve other sources' historical variation rather than declaring every jǐ entry an error. | Use modern jī for the table-family fallback. MOE's revised dictionary also records historical/read-aloud jǐ and spoken jī; retain that source variation and the standalone 几 readings without retuning them. [Dictionary evidence](https://dict.concised.moe.edu.tw/dictView.jsp?ID=21156&la=0&powerMode=0). |
 
-These four are tracked findings, not applied corrections or new owner-approval records. Implement only within the exact documented name/family/context scope. Do not blanket-copy the first reading of a radical into its variants.
+The owner requested these four presentation resolutions. The original source tuples remain unchanged. `component-presentation-review.ts` validates the tiny generated review against exact component and parent tuples; `radicalVariantFallback` validates family membership. No graphical identity, lexical alias or stroke binding is created. Do not blanket-copy the first reading of a radical into its variants.
 
 ## Character English inventory: every recorded-pinyin/empty-English case
 
@@ -106,9 +106,9 @@ These exact stored Character rows are intentionally absent from the Characters b
 
 | Exact Component record | Empty raw fields | Current English/description | Offered pronunciation | Pronunciation scope | Follow-up |
 | --- | --- | --- | --- | --- | --- |
-| Components:⺀ | pinyin | Two-dot component; Unicode radical repeat | bīng | family-context | identity-versus-family-context-review |
+| Components:⺀ | pinyin | Two-dot component; Unicode radical repeat | Not recorded | unrecorded | resolved-family-qualified-only |
 | Components:⺈ | English, pinyin | Top-position knife component (刀 family) | dāo | family-context | Covered in audited implementation |
-| Components:⺊ | English, pinyin | Top-position component of 卜 | bo / bǔ | family-context | family-reading-meaning-review |
+| Components:⺊ | English, pinyin | Top-position component of 卜 | bǔ | family-context | resolved-family-reading |
 | Components:⺌ | English, pinyin | Top-position component of 小 | xiǎo | family-context | Covered in audited implementation |
 | Components:⺍ | English, pinyin | Top-position component of 小 | xiǎo | family-context | Covered in audited implementation |
 | Components:⺗ | pinyin | Bottom-position heart component (心 family) | xīn | family-context | Covered in audited implementation |
@@ -149,8 +149,8 @@ These exact stored Character rows are intentionally absent from the Characters b
 | Components:鬳 | English | an ancient cooking vessel similar to 鬲 | yàn | lexical | Covered in audited implementation |
 | Components:魝 | English | to cut open and dress fish (ancient Chu usage) | jié | lexical | Covered in audited implementation |
 | Components:鼡 | English, pinyin | rat, mouse; component form of 鼠 | shǔ | family-context | Covered in audited implementation |
-| Components:龶 | English, pinyin | Top component of 青 (青字头) | Not recorded | unrecorded | component-name-candidate |
-| Components:𠘨 | English, pinyin | small table; component form of 几 | jǐ | family-context | family-reading-meaning-review |
+| Components:龶 | English, pinyin | Top component of 青 (青字头) | qīngzìtóu | component-name | resolved-component-name |
+| Components:𠘨 | English, pinyin | small table; component form of 几 | jī | family-context | resolved-family-reading |
 | Components:𡯂 | English, pinyin | weak; component form of 尢 | wāng | family-context | Covered in audited implementation |
 | Components:𤴔 | English, pinyin | roll, bolt of cloth; foot; component form of 疋 | pǐ | family-context | Covered in audited implementation |
 | Components:𥫗 | English, pinyin | bamboo; flute; component form of 竹 | zhú | family-context | Covered in audited implementation |
@@ -182,8 +182,8 @@ These exact stored Character rows are intentionally absent from the Characters b
 2. Across Glyphs grid/details, Practice, Sound examples and shared Character cards, check 韰 xiè (narrow-minded), 媷 rù (indolent), 舯 zhōng (midships), 榍 xiè (titanite), plus 牚 and 箢. Confirm meaningful English, exact source notes, unchanged IDs/readings and existing audio behaviour.
 3. In both Global Search and Glyphs, verify those English terms find the exact Character. Retain secondary-reading checks: 觉 nap/jiao4, 泡 puffed/pao1, 乐 music/yue4, 地 ground/di4; preserve wrong-tone rejection and script filtering.
 4. Confirm the nine raw Character pinyin blanks remain component-only. Keep 214 radical headings, family-qualified selections, URL history and bookmarks unchanged.
-5. For Components, show descriptive/name/family information in its own role. If adding 龶 speech, use the attested 青字头 name and validate multi-character audio/TTS eligibility; do not create a qīng lexical reading or borrow 青 recordings.
-6. Resolve ⺊/𠘨 by a source-bound family reading-and-meaning decision; preserve standalone multi-reading characters. Resolve ⺀ through exact family/owner context, not an unconditional ice/dot alias.
+5. For Components, reuse the reviewed 龶 name 青字头 (qīngzìtóu) through glyphPresentation; playback requests the component name and needs a confirmed Mandarin voice when no recording exists. Do not create a qīng lexical reading or borrow 青 recordings.
+6. Verify ⺊ uses bǔ/divination and 𠘨 uses jī/small table, preserving standalone 卜/几 records and the documented historical jǐ alternative. Standalone ⺀ has the two-dot description and no pronunciation; family 15 form 15-1 or 冬 owner context supplies ice/bīng. A different owner or wrong form key must not.
 7. Verify desktop and phone layouts with the same shared adapters and source controls. Recall must continue hiding answers/extra clues. No copied definitions in JSX, new static character index, guessed pinyin or invented audio.
 
 ## Reproduction and validation
@@ -191,6 +191,9 @@ These exact stored Character rows are intentionally absent from the Characters b
 Run from the repository root (the npm commands can be invoked as npm.cmd under PowerShell):
 
 ```text
+node scripts/import-component-presentation.mjs --check
+python scripts/import-radical-identities.py --check
+node scripts/export-catalog-ids.mjs --check
 python scripts/import-missing-character-definitions.py --check
 python scripts/import-missing-character-definitions.test.py
 python scripts/import-character-meaning-normalizations.py --check
@@ -200,12 +203,12 @@ node --test scripts/audit-component-completeness.test.mjs
 node scripts/audit-glyph-completeness.mjs --check
 node --test scripts/audit-glyph-completeness.test.mjs
 npx tsc --noEmit
-npm test -- src/lib/missing-character-definitions.test.ts src/components/tutor/character-definition-source.test.tsx src/lib/catalog-store.test.ts src/lib/character-library.test.ts src/lib/site-search.test.ts src/lib/reading-meanings.test.ts src/lib/syllable-characters.test.ts src/lib/vocabulary-meaning.test.ts src/components/tutor/pinyin-secondary-readings.test.tsx
+npm test -- --testTimeout=20000 src/lib/component-presentation-review.test.ts src/lib/component-variant-reading.test.ts src/lib/component-metadata-patch.test.ts src/lib/character-library.test.ts src/lib/glyph-presentation.test.ts src/lib/radical-context.test.ts src/lib/radical-identities.test.ts src/components/tutor/component-pronunciation.test.tsx src/lib/site-search.test.ts src/components/tutor/audio-preparation.test.tsx src/lib/audio.test.ts
 ```
 
 On Node 26, the Sound-chart test may need `NODE_OPTIONS=--no-experimental-webstorage` exported to worker processes so jsdom supplies localStorage. This is a runner/environment setting, not a frontend feature change.
 
-After syncing upstream frontend commit 3c077e7d, this release verified **181 targeted Vitest tests across nine files**, **four definition-importer tests**, **12 audit tests** (seven component and five combined), the source/reading/gloss checks and TypeScript. The Node runner setting above was exported to the Vitest workers. Re-run the listed checks after any frontend edits. Full repository formatting lint remains affected by existing formatting issues; substantive lint found zero errors and existing warnings.
+After syncing upstream frontend commit 545fa7b7, this component update verified **239 targeted Vitest tests across 11 files** and **12 audit tests** (seven component and five combined). Coverage includes the new component review, existing family/presentation/identity/context adapters, Global Search, component playback, audio preparation and the audio pipeline. TypeScript and source/regeneration checks passed. The Node runner setting above was exported to workers; corpus-backed radical-context tests used --testTimeout=20000. Re-run the listed checks after frontend edits. Full repository formatting lint remains affected by existing formatting issues.
 
 To regenerate this handoff after source/implementation changes: `node scripts/audit-glyph-completeness.mjs --write`. The generator owns these three report files only.
 

@@ -10,10 +10,21 @@ carry all affected exact records. Generate/check with
 
 `component-completeness-review.json` records source-checked follow-ups for the
 exact current component tuples. It retains the attested 青字头 component-name
-candidate, separate family reading/sense issues for ⺊ and 𠘨, and the distinct
+name, separate family reading/sense issues for ⺊ and 𠘨, and the distinct
 Unicode versus family-file contexts for ⺀. The CC-CEDICT archive is checksum-bound;
-short MOE browser excerpts identify their capture method. These are tracking
-findings, not runtime approvals or standalone lexical reading assignments.
+short MOE browser excerpts identify their capture method. The owner requested
+the four scoped resolutions on 2026-12-14. `resolution` records the attested name,
+the divination/table family senses and the qualified-only ice context. Original
+findings remain as history; none assigns standalone lexical pinyin or a new identity.
+
+`node scripts/import-component-presentation.mjs --write` (or `--check`) validates
+the exact component/parent tuples and pinned dictionary entries, then exports only
+these decisions to `src/data/component-presentation-review.json`. The shared
+`component-presentation-review.ts`, `glyphPresentation`, `radicalVariantFallback`
+and `contextualRadical` adapters enforce the name/family/owner boundaries. 龶 now
+has 青字头 qīngzìtóu; ⺊ uses bǔ/divination and 𠘨 jī/small table, retaining the
+documented jǐ source alternative. ⺀ stays unpronounced outside the selected
+family-15 form or validated ice-family owner; that blank is intentional.
 
 Run `node scripts/audit-component-completeness.mjs --write` or `--check` from the
 repository root. The read-only audit hydrates the actual shared adapters, scans

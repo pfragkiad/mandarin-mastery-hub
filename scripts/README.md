@@ -1,5 +1,11 @@
 # Importers and font builders
 
+`node scripts/import-component-presentation.mjs --write` / `--check` validates
+the four owner-requested component resolutions against original component/parent
+tuples and pinned CC-CEDICT evidence, exporting only the small browser presentation
+subset to `src/data/component-presentation-review.json`. Never changes raw catalogue,
+identities, recordings or geometry. Regression tests: `src/lib/component-presentation-review.test.ts`.
+
 Full frontend completeness handoff: `node scripts/audit-glyph-completeness.mjs --write`
 or `--check` combines the full Character and Component scans into
 `reports/glyph-completeness-frontend-handoff.md/json/csv`. Tracks all affected

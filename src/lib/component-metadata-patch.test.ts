@@ -23,7 +23,8 @@ describe('source-backed component metadata patch', () => {
       expect(entry).toMatchObject({ id: `Components:${glyph}`, pinyin: '' });
       expect(glyphIndex()[glyph]?.id).toBe(`Components:${glyph}`);
       expect(entry.meaning).toContain(`component form of ${heading.hanzi}`);
-      expect(radicalVariantFallback(glyph, entry.pinyin)).toMatchObject({ headingGlyph: heading.hanzi, spoken: heading.hanzi, pinyin: heading.pinyin });
+      // Additional lexical readings on the heading do not change a component's family reading.
+      expect(radicalVariantFallback(glyph, entry.pinyin)).toMatchObject({ headingGlyph: heading.hanzi, spoken: heading.hanzi, pinyin: glyph === '𧢲' ? 'jiǎo' : heading.pinyin });
       expect(radicalVariantFallback(glyph, entry.pinyin, 1)).toBeNull();
       expect(catalog.components.find(row => row[0] === glyph)?.slice(1, 3)).toEqual(['', '']);
     });
@@ -41,7 +42,7 @@ describe('source-backed component metadata patch', () => {
 
   it('describes 龶 once as a component without borrowing 青 identity, sound or meaning', () => {
     const info = glyphPresentation('龶', 'Components');
-    expect(info).toMatchObject({ label: 'Component', meaning: 'Top component of 青 (青字头)', characterPinyin: '', reading: '', speech: null });
+    expect(info).toMatchObject({ label: 'Component', meaning: 'Top component of 青 (青字头)', characterPinyin: '', reading: 'qīngzìtóu', speech: '青字头' });
     expect(info.source).toContain('descriptive label only');
     expect(info.source).not.toContain('Unicode NamesList');
     expect(libraryEntries('Characters').some(entry => entry.hanzi === '龶')).toBe(false);

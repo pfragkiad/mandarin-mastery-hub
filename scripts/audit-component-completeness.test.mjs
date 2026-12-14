@@ -58,15 +58,20 @@ test('the inventory covers every exact component and tracks every original blank
   assert.equal(result.report.counts.rawMissingBoth, 26);
 });
 
-test('current dictionary fixes cover component translations while the remaining name gap stays explicit', () => {
+test('dictionary fixes cover translations and the name while unqualified repeat pronunciation stays intentional', () => {
   const { records, counts } = result.report;
   assert.equal(counts.missingPresentedDescription, 0);
-  assert.deepEqual(records.filter(record => record.missingPronunciation).map(record => record.glyph), ['龶']);
+  assert.deepEqual(records.filter(record => record.missingPronunciation).map(record => record.glyph), ['⺀']);
+  assert.equal(counts.actionableMissingPronunciation, 0);
+  assert.equal(counts.intentionallyUnrecordedUnqualifiedPronunciation, 1);
+  assert.equal(counts.followups, 0);
+  assert.equal(counts.resolvedFollowups, 4);
   const candidate = records.find(record => record.glyph === '龶');
   assert.equal(candidate.followup.candidate.pinyin, 'qīngzìtóu');
   assert.equal(candidate.followup.candidate.kind, 'component-name-only');
   assert.equal(candidate.presentation.lexicalPinyin, '');
-  assert.equal(candidate.presentation.componentName, null);
+  assert.equal(candidate.presentation.componentName.text, '青字头');
+  assert.equal(candidate.pronunciation, 'qīngzìtóu');
   assert.equal(records.find(record => record.glyph === '韰').englishStatus, 'source-bound-definition-supplement');
   assert.match(records.find(record => record.glyph === '隡').presentation.description, /uncertain/);
 });
@@ -75,9 +80,10 @@ test('source conflicts and rare exact identities remain visible rather than beco
   const record = glyph => result.report.records.find(item => item.glyph === glyph);
   assert.equal(record('⺀').evidence.identity.radicals[0].number, 3);
   assert.equal(record('⺀').evidence.exactFamilyForms[0].familyId, 15);
-  assert.equal(record('⺀').followup.status, 'identity-versus-family-context-review');
-  assert.equal(record('⺊').followup.status, 'family-reading-meaning-review');
-  assert.equal(record('𠘨').followup.status, 'family-reading-meaning-review');
+  assert.equal(record('⺀').followup.status, 'resolved-family-qualified-only');
+  assert.equal(record('⺀').presentation.familyFallback, null);
+  assert.equal(record('⺊').presentation.familyFallback.pinyin, 'bǔ');
+  assert.equal(record('𠘨').presentation.familyFallback.pinyin, 'jī');
   assert.equal(record('𱷥').evidence.identity.radicals[0].glyph, '龍');
   assert.equal(record('𲋄').evidence.identity.radicals[0].glyph, '風');
 });

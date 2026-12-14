@@ -17,6 +17,7 @@ import { radicalIdentity, type RadicalLink } from './radical-identities';
 import { glyphRadicalLinks } from './glyph-presentation';
 import { radicalFamily } from './radical-strokes';
 import { contextualVariantIdentity } from './radical-contextual-identity';
+import { componentPresentationReview } from './component-presentation-review';
 import type { DecompositionNode } from './character-library';
 
 export type ContextualRadical = {
@@ -70,7 +71,9 @@ export function childOwner(node: DecompositionNode, owner?: string): string | un
 
 function reviewedForm(family: number, glyph: string): boolean {
   const key = radicalFamily(family)?.forms.find(form => form.character === glyph)?.key;
-  return Boolean(contextualVariantIdentity(family, key, glyph));
+  const review = componentPresentationReview(glyph);
+  return Boolean(contextualVariantIdentity(family, key, glyph) ||
+    (review?.kind === 'family-qualified-only' && review.family?.id === family && review.family.formKey === key));
 }
 
 /** Position and owner of the breakdown node at `path` (child indexes from the root), for

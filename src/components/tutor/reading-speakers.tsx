@@ -56,7 +56,7 @@ export function GlyphReadingSpeaker({ spoken, reading, variant, onError }: { spo
   const { preferences } = useWorkspace();
   const [error, setError] = useState<string | null>(null);
   const recording = characterRecording(spoken, reading);
-  const available = usePronunciationAvailability(Boolean(recording), reading);
+  const available = usePronunciationAvailability(Boolean(recording), reading, spoken);
   const report = onError ?? setError;
   const play = async () => report(await playCharacter(spoken, preferences.slow, reading));
   const label = `Listen to ${spoken} ${reading}`;

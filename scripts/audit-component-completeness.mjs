@@ -36,6 +36,7 @@ export function completeness(raw, presentation, fallback) {
     pronunciation: fallback?.reading ?? presentation.reading ?? '',
     missingDescription: !hasEnglish,
     missingPronunciation: pronunciationKind === 'unrecorded',
+    pronunciationIntentionallyUnrecorded: pronunciationKind === 'unrecorded' && presentation.componentReview?.kind === 'family-qualified-only',
   };
 }
 
@@ -95,6 +96,7 @@ export async function buildAudit() {
         dictionaryNote: presentation.definition?.note ?? null,
         reviewedReadings: reviewedReadings ?? null },
       followup: review.followups[entry.hanzi] ?? null,
+      resolution: presentation.componentReview ?? null,
       suppliedProposalCheck: review.proposalChecks[entry.hanzi] ?? null,
     };
   });
@@ -109,14 +111,17 @@ export async function buildAudit() {
     trackedRecords: tracked.length,
     missingPresentedDescription: records.filter(record => record.missingDescription).length,
     missingNameOrFamilyPronunciation: records.filter(record => record.missingPronunciation).length,
+    intentionallyUnrecordedUnqualifiedPronunciation: records.filter(record => record.pronunciationIntentionallyUnrecorded).length,
+    actionableMissingPronunciation: records.filter(record => record.missingPronunciation && !record.pronunciationIntentionallyUnrecorded).length,
     rawPinyinGapsWithFamilyContext: records.filter(record => record.rawMissing.pinyin && record.pronunciationKind === 'family-context').length,
     rawPinyinGapsWithOwnNameOnly: records.filter(record => record.rawMissing.pinyin && record.pronunciationKind === 'component-name').length,
-    followups: records.filter(record => record.followup).length,
+    followups: records.filter(record => record.followup && !record.followup.status.startsWith('resolved-')).length,
+    resolvedFollowups: records.filter(record => record.followup?.status.startsWith('resolved-')).length,
     suppliedProposalChecks: Object.keys(review.proposalChecks).length,
   };
   const inputs = ['public/data/catalog.json', 'public/data/characters.json', 'public/data/components.json', 'public/data/radicals.json', 'public/data/strokes.json',
     'public/data/radical-identities.json', 'public/data/radical-strokes.json', 'public/data/character-variants-v1.4.0.json', 'public/data/character-meaning-normalizations.json',
-    'src/data/component-form-references.json', 'src/data/radical-contextual-identities.json', 'src/lib/catalog-store.ts', 'src/lib/character-library.ts',
+    'src/data/component-form-references.json', 'src/data/radical-contextual-identities.json', 'src/data/component-presentation-review.json', 'src/lib/component-presentation-review.ts', 'src/lib/radical-context.ts', 'scripts/import-component-presentation.mjs', 'src/lib/catalog-store.ts', 'src/lib/character-library.ts',
     'src/lib/glyph-presentation.ts', 'src/lib/radical-identities.ts', 'src/lib/radical-strokes.ts', 'src/lib/character-variants.ts', 'src/lib/character-meaning-normalization.ts',
     'src/lib/component-families.ts', 'src/lib/component-form-references.ts', 'src/lib/radical-contextual-identity.ts', 'src/lib/translation-senses.ts', 'src/lib/reviewed-translation-senses.ts',
     'importer/data/components/cjk_component_metadata_patch.md', reviewPath, review.cedict.path, 'scripts/audit-component-completeness.mjs'];
@@ -130,12 +135,12 @@ export async function buildAudit() {
   const escape = value => String(value ?? '').replaceAll('|', '\\|').replaceAll('\n', ' ');
   const lines = ['# Component translation and pinyin completeness', '', `Snapshot date: ${review.date}.`, '', report.scope, '', report.policy, '',
     `Scanned **${counts.componentRecords}** records. Raw data has **${counts.rawMissingEnglish}** empty English fields and **${counts.rawMissingPinyin}** empty pinyin fields, overlapping in **${counts.rawMissingBoth}** records (${counts.trackedRecords} tracked records).`, '',
-    `After the shared presentation adapters: **${counts.missingPresentedDescription}** missing descriptions and **${counts.missingNameOrFamilyPronunciation}** without a recorded component-name or family reading. **${counts.rawPinyinGapsWithFamilyContext}** raw pinyin gaps already have contextual family pronunciation. These are not standalone lexical pinyin additions.`, '',
-    '## Follow-up queue', ''];
+    `After the shared presentation adapters: **${counts.missingPresentedDescription}** missing descriptions and **${counts.actionableMissingPronunciation}** actionable pronunciation gaps. **${counts.missingNameOrFamilyPronunciation}** unqualified pronunciation remains intentionally unrecorded (⺀); its ice reading needs exact family/owner context. **${counts.rawPinyinGapsWithFamilyContext}** raw pinyin gaps have family pronunciation and **${counts.rawPinyinGapsWithOwnNameOnly}** has an attested component name. These are not standalone lexical pinyin additions.`, '',
+    `## Reviewed resolutions (${counts.resolvedFollowups} resolved; ${counts.followups} open)`, ''];
   for (const record of records.filter(item => item.followup)) {
     const finding = record.followup;
-    lines.push(`- **${record.glyph} (${record.codePoint}) — ${finding.status}**: ${finding.finding}`, `  Next: ${finding.nextAction}`);
-    if (finding.candidate) lines.push(`  Attested name candidate: **${finding.candidate.text} — ${finding.candidate.pinyin}** (${finding.candidate.kind}).`);
+    lines.push(`- **${record.glyph} (${record.codePoint}) — ${finding.status}**: ${finding.resolution?.note ?? finding.finding}`);
+    if (finding.candidate) lines.push(`  Attested component name: **${finding.candidate.text} — ${finding.candidate.pinyin}** (${finding.candidate.kind}).`);
     if (finding.browserEvidence) lines.push(`  Source: [dictionary entry](${finding.browserEvidence.url}).`);
   }
   lines.push('', '## Tracked raw/presentation gaps', '',
@@ -160,7 +165,7 @@ export async function buildAudit() {
   for (const record of tracked) csvRows.push([record.id, record.glyph, record.codePoint, record.originalRow[1], record.originalRow[2], record.rawMissing.pinyin, record.rawMissing.english,
     record.presentation.description, record.presentation.lexicalPinyin, record.presentation.componentName?.text, record.presentation.componentName?.pinyin,
     record.pronunciation, record.pronunciationKind, record.presentation.familyFallback?.headingGlyph, record.englishStatus,
-    record.followup?.status ?? '', record.followup?.nextAction ?? '', record.suppliedProposalCheck ?? '']);
+    record.followup?.status ?? '', record.followup?.resolution?.note ?? record.followup?.nextAction ?? '', record.suppliedProposalCheck ?? '']);
   return { report, serialized: {
     [outputs.json]: JSON.stringify(report, null, 2) + '\n',
     [outputs.markdown]: lines.join('\n'),

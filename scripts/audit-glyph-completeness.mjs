@@ -110,11 +110,12 @@ export async function buildHandoff() {
   }
   const report = {
     schemaVersion: 1, date: sourceReview.date,
-    publicationState: 'Release handoff bundled with the definition fixes, generated catalogue metadata and source reviews in the same delivery. Frontend deployment must serve this matching revision; the report alone does not confirm deployment.',
-    syncedFrontendBase: '3c077e7d',
-    releaseValidation: { targetedVitestFiles: 9, targetedVitestTests: 181, definitionImporterTests: 4,
+    publicationState: 'Component resolutions and refreshed reports build on the previously delivered definition fixes. Frontend deployment must serve matching implementation and data; the report alone does not confirm deployment.',
+    syncedFrontendBase: '545fa7b7',
+    releaseValidation: { targetedVitestFiles: 11, targetedVitestTests: 239,
       componentAuditTests: 7, combinedAuditTests: 5, typeScript: 'passed',
       sourceAndRegenerationChecks: 'passed', substantiveLintErrors: 0,
+      testRunner: 'NODE_OPTIONS=--no-experimental-webstorage; --testTimeout=20000 for existing corpus-backed radical-context checks',
       lintLimit: 'Full formatting lint remains affected by existing repository formatting; substantive lint has existing warnings.' },
     scope: 'Full scans of all stored Characters and Components and all browsable Characters; complete inventories below contain every affected exact record. Same glyphs in different sections keep separate IDs.',
     inputs, summary,
@@ -122,9 +123,11 @@ export async function buildHandoff() {
       definitions: 'catalog.definitionSupplements; validated by catalog-store definitionSupplement against the complete original Characters tuple, pinyin and empty imported meaning; existing source rows remain unchanged.',
       presentation: 'glyph-presentation cardMeaning/glyphPresentation and vocabulary-meaning characterMeaning; existing 牚/箢 reviewed meanings now reach their otherwise-empty lead cards.',
       search: 'character-library rowSearchText shared with site-search; in-memory indexing includes sourced definitions and all validated reviewed reading glosses. search-index.json remains vocabulary-only.',
+      components: 'The exact-tuple component-presentation review supplies the 龶 name and ⺊/𠘨 family senses; qualified-only ⺀ fallback requires family 15 form 15-1 or a validated owner context. Shared pronunciation eligibility receives the actual spoken component name.',
       unchanged: ['exact record IDs and section membership', 'original pinyin and source tuples', 'all audio bindings and attribution', '1,542 existing readingMeanings records', 'IDS trees and geometry', 'family-qualified form keys'],
     },
-    openFollowups: affectedComponents.filter(record => record.followup).map(record => ({ id: record.id, glyph: record.glyph, ...record.followup })),
+    openFollowups: affectedComponents.filter(record => record.followup && !record.followup.status.startsWith('resolved-')).map(record => ({ id: record.id, glyph: record.glyph, ...record.followup })),
+    resolvedFollowups: affectedComponents.filter(record => record.followup?.status.startsWith('resolved-')).map(record => ({ id: record.id, glyph: record.glyph, ...record.followup })),
     characterRecords: affectedCharacters, componentRecords: affectedComponents,
     evidence: { characterReview: 'importer/data/character-meanings/missing-definitions-review.json',
       characterSourceManifest: 'importer/data/character-meanings/missing-definitions-sources.json',
@@ -135,7 +138,7 @@ export async function buildHandoff() {
   const esc = value => String(value ?? '').replaceAll('|', '\\|').replaceAll('\n', ' ');
   const lines = ['# Frontend handoff: Character and Component English/pinyin completeness', '',
     `Audit date: ${report.date}.`, '',
-    '**Release handoff:** the definition fixes, generated catalogue metadata, supporting source reviews and these reports are bundled in the same delivery. The work was synced with upstream frontend commit `3c077e7d` before integration checks. Update the frontend checkout or Lovable to the delivery commit and verify deployment separately; a report does not establish that a live site has updated. Existing unrelated package.json/package-lock.json changes are excluded. Published history is preserved.', '',
+    '**Release handoff:** the component resolutions and refreshed reports are bundled in the same delivery, building on the previously delivered definition fixes. The work was synced with upstream frontend commit `545fa7b7` before integration checks. Update the frontend checkout or Lovable to the delivery commit and verify deployment separately; a report does not establish that a live site has updated. Existing unrelated package.json/package-lock.json changes are excluded. Published history is preserved.', '',
     report.scope, '', '## Coverage and exact counts', '',
     '| Scope | Records scanned | Raw empty English | Raw empty pinyin | Raw both empty | Exact records affected |',
     '| --- | ---: | ---: | ---: | ---: | ---: |',
@@ -143,7 +146,7 @@ export async function buildHandoff() {
     `| Components | ${summary.components.storedRecords} | ${summary.components.missingEnglish} | ${summary.components.missingPinyin} | ${summary.components.missingBoth} | ${summary.components.affectedRecords} |`, '',
     `These are **${summary.affectedExactRecords} separate record IDs across ${summary.affectedDistinctGlyphs} glyphs**, not ${summary.affectedExactRecords} distinct characters. Never merge Characters:<glyph> and Components:<glyph>.`, '',
     `Characters presentation has **${summary.characters.browsableCharacters}** browsable records; **${summary.characters.componentOnlyRowsExcluded}** pure component rows stay excluded. Of the ${summary.characters.affectedRecords} raw Character gaps, **${visibleAffected.length}** are browsable Characters and **${hiddenAffected.length}** are excluded component-only rows. All ${summary.characters.missingPinyin} raw Character pinyin blanks belong to those excluded forms; there is no browsable Character with missing pinyin.`, '',
-    `Outcome for the audited implementation: **${summary.characters.browsableMissingEnglishNow}** missing English and **${summary.characters.browsableMissingPinyinNow}** missing pinyin among browsable Characters. Components have **${components.counts.missingPresentedDescription}** missing descriptions and **${components.counts.missingNameOrFamilyPronunciation}** without a recorded component-name/family pronunciation. **${components.counts.rawPinyinGapsWithFamilyContext}** raw pinyin blanks already receive contextual family readings. Three of those family/context cases still need review; presence is not correctness.`, '',
+    `Outcome for the audited implementation: **${summary.characters.browsableMissingEnglishNow}** missing English and **${summary.characters.browsableMissingPinyinNow}** missing pinyin among browsable Characters. Components have **${components.counts.missingPresentedDescription}** missing descriptions and **${components.counts.actionableMissingPronunciation}** actionable pronunciation gaps. **${components.counts.missingNameOrFamilyPronunciation}** unqualified pronunciation remains intentionally unrecorded: ⺀ receives ice/bīng only in the exact family-15 selection or validated owner context. **${components.counts.rawPinyinGapsWithFamilyContext}** raw pinyin blanks receive family readings, and 龶 now has its attested component name. All four follow-ups are resolved within their documented scope.`, '',
     '## Completed implementation: frontend should reuse this', '',
     `- **${summary.characters.definitionSupplements}** sourced English supplements cover blank imported Character meanings: **${summary.characters.visibleDefinitionSupplements}** are browsable Characters, while 氺 stays component-only. The other **${summary.characters.existingReadingReviewsReused}** browsable gaps, 牚 and 箢, reuse their existing reviewed per-reading definitions.`,
     '- `public/data/catalog.json` has a new independent `definitionSupplements` object (`schemaVersion`, `reviewSha256`, `records`). Each record contains `recordedRow`, `meaning`, `source`, `sourceUrl`, `note`, `date`.',
@@ -153,16 +156,16 @@ export async function buildHandoff() {
     '- Character detail source information exposes the definition attribution, scope note and dictionary link. English supplements are AI-assisted dictionary adaptations with retained evidence, not independent linguistic certification.',
     '- Existing pinyin, audio and pronunciation eligibility are unchanged. 韰 already has `xiè` → `cmn-syl-xie4`; an absent English gloss never implied absent Mandarin audio. Use `audio.ts` and exact reading bindings, never infer speech from the English or a related glyph.',
     '- Preserve component-only presentation. A component name such as 青字头 and a family reading such as 小 xiǎo are not standalone lexical pinyin for a fragment.', '',
-    '## Remaining frontend/source work: four exact follow-ups', '',
-    '| Record | Current result/problem | Evidence and scoped next action |',
+    '## Applied component resolutions: four exact records', '',
+    '| Record | Original finding | Applied resolution and evidence |',
     '| --- | --- | --- |'];
   for (const record of affectedComponents.filter(item => item.followup)) {
     const finding = record.followup;
-    const candidate = finding.candidate ? ` Name candidate: ${finding.candidate.text} (${finding.candidate.pinyin}), component-name-only.` : '';
+    const candidate = finding.candidate ? ` Attested name: ${finding.candidate.text} (${finding.candidate.pinyin}), component-name-only.` : '';
     const evidence = finding.browserEvidence ? ` [Dictionary evidence](${finding.browserEvidence.url}).` : '';
-    lines.push(`| ${record.id} | ${esc(finding.finding)} | ${esc(finding.nextAction)}${candidate}${evidence} |`);
+    lines.push(`| ${record.id} | ${esc(finding.finding)} | ${esc(finding.resolution?.note ?? finding.nextAction)}${candidate}${evidence} |`);
   }
-  lines.push('', 'These four are tracked findings, not applied corrections or new owner-approval records. Implement only within the exact documented name/family/context scope. Do not blanket-copy the first reading of a radical into its variants.', '',
+  lines.push('', 'The owner requested these four presentation resolutions. The original source tuples remain unchanged. `component-presentation-review.ts` validates the tiny generated review against exact component and parent tuples; `radicalVariantFallback` validates family membership. No graphical identity, lexical alias or stroke binding is created. Do not blanket-copy the first reading of a radical into its variants.', '',
     '## Character English inventory: every recorded-pinyin/empty-English case', '',
     `All ${englishReviewRows.length} original rows below retain their empty imported English. The shared layer supplies the current result. The visibility column prevents 氺 from being reintroduced into Characters.`, '',
     '| Exact Character record | Imported pinyin | Characters visibility | Current English/description | Outcome |',
@@ -189,12 +192,15 @@ export async function buildHandoff() {
     '2. Across Glyphs grid/details, Practice, Sound examples and shared Character cards, check 韰 xiè (narrow-minded), 媷 rù (indolent), 舯 zhōng (midships), 榍 xiè (titanite), plus 牚 and 箢. Confirm meaningful English, exact source notes, unchanged IDs/readings and existing audio behaviour.',
     '3. In both Global Search and Glyphs, verify those English terms find the exact Character. Retain secondary-reading checks: 觉 nap/jiao4, 泡 puffed/pao1, 乐 music/yue4, 地 ground/di4; preserve wrong-tone rejection and script filtering.',
     '4. Confirm the nine raw Character pinyin blanks remain component-only. Keep 214 radical headings, family-qualified selections, URL history and bookmarks unchanged.',
-    '5. For Components, show descriptive/name/family information in its own role. If adding 龶 speech, use the attested 青字头 name and validate multi-character audio/TTS eligibility; do not create a qīng lexical reading or borrow 青 recordings.',
-    '6. Resolve ⺊/𠘨 by a source-bound family reading-and-meaning decision; preserve standalone multi-reading characters. Resolve ⺀ through exact family/owner context, not an unconditional ice/dot alias.',
+    '5. For Components, reuse the reviewed 龶 name 青字头 (qīngzìtóu) through glyphPresentation; playback requests the component name and needs a confirmed Mandarin voice when no recording exists. Do not create a qīng lexical reading or borrow 青 recordings.',
+    '6. Verify ⺊ uses bǔ/divination and 𠘨 uses jī/small table, preserving standalone 卜/几 records and the documented historical jǐ alternative. Standalone ⺀ has the two-dot description and no pronunciation; family 15 form 15-1 or 冬 owner context supplies ice/bīng. A different owner or wrong form key must not.',
     '7. Verify desktop and phone layouts with the same shared adapters and source controls. Recall must continue hiding answers/extra clues. No copied definitions in JSX, new static character index, guessed pinyin or invented audio.', '',
     '## Reproduction and validation', '',
     'Run from the repository root (the npm commands can be invoked as npm.cmd under PowerShell):', '',
     '```text',
+    'node scripts/import-component-presentation.mjs --check',
+    'python scripts/import-radical-identities.py --check',
+    'node scripts/export-catalog-ids.mjs --check',
     'python scripts/import-missing-character-definitions.py --check',
     'python scripts/import-missing-character-definitions.test.py',
     'python scripts/import-character-meaning-normalizations.py --check',
@@ -204,10 +210,10 @@ export async function buildHandoff() {
     'node scripts/audit-glyph-completeness.mjs --check',
     'node --test scripts/audit-glyph-completeness.test.mjs',
     'npx tsc --noEmit',
-    'npm test -- src/lib/missing-character-definitions.test.ts src/components/tutor/character-definition-source.test.tsx src/lib/catalog-store.test.ts src/lib/character-library.test.ts src/lib/site-search.test.ts src/lib/reading-meanings.test.ts src/lib/syllable-characters.test.ts src/lib/vocabulary-meaning.test.ts src/components/tutor/pinyin-secondary-readings.test.tsx',
+    'npm test -- --testTimeout=20000 src/lib/component-presentation-review.test.ts src/lib/component-variant-reading.test.ts src/lib/component-metadata-patch.test.ts src/lib/character-library.test.ts src/lib/glyph-presentation.test.ts src/lib/radical-context.test.ts src/lib/radical-identities.test.ts src/components/tutor/component-pronunciation.test.tsx src/lib/site-search.test.ts src/components/tutor/audio-preparation.test.tsx src/lib/audio.test.ts',
     '```', '',
     'On Node 26, the Sound-chart test may need `NODE_OPTIONS=--no-experimental-webstorage` exported to worker processes so jsdom supplies localStorage. This is a runner/environment setting, not a frontend feature change.', '',
-    'After syncing upstream frontend commit 3c077e7d, this release verified **181 targeted Vitest tests across nine files**, **four definition-importer tests**, **12 audit tests** (seven component and five combined), the source/reading/gloss checks and TypeScript. The Node runner setting above was exported to the Vitest workers. Re-run the listed checks after any frontend edits. Full repository formatting lint remains affected by existing formatting issues; substantive lint found zero errors and existing warnings.', '',
+    'After syncing upstream frontend commit 545fa7b7, this component update verified **239 targeted Vitest tests across 11 files** and **12 audit tests** (seven component and five combined). Coverage includes the new component review, existing family/presentation/identity/context adapters, Global Search, component playback, audio preparation and the audio pipeline. TypeScript and source/regeneration checks passed. The Node runner setting above was exported to workers; corpus-backed radical-context tests used --testTimeout=20000. Re-run the listed checks after frontend edits. Full repository formatting lint remains affected by existing formatting issues.', '',
     'To regenerate this handoff after source/implementation changes: `node scripts/audit-glyph-completeness.mjs --write`. The generator owns these three report files only.', '',
     '## Files to pass to the frontend', '',
     '- This Markdown is the complete standalone handoff.',
@@ -228,7 +234,7 @@ export async function buildHandoff() {
     record.originalRow[1], record.originalRow[2], record.rawMissing.pinyin, record.rawMissing.english, record.presentation.description,
     record.presentation.lexicalPinyin, record.presentation.componentName?.text, record.presentation.componentName?.pinyin,
     record.pronunciation, record.pronunciationKind, record.evidence.dictionarySource, record.followup?.status ?? record.englishStatus,
-    record.followup?.nextAction ?? 'Verify shared component presentation']);
+    record.followup?.resolution?.note ?? record.followup?.nextAction ?? 'Verify shared component presentation']);
   return { report, serialized: {
     [reportPaths.markdown]: lines.join('\n'),
     [reportPaths.json]: JSON.stringify(report, null, 2) + '\n',

@@ -50,13 +50,14 @@ test('all raw Character pinyin gaps stay excluded component-only records', () =>
   assert.equal(characters.existingReadingReviewsReused, 2);
 });
 
-test('the four remaining issues are scoped to component name/family/context rather than new lexical pinyin', () => {
-  assert.deepEqual(result.report.openFollowups.map(record => record.glyph).sort(), ['⺀', '⺊', '龶', '𠘨'].sort());
-  const name = result.report.openFollowups.find(record => record.glyph === '龶');
+test('the four resolved issues remain scoped to component name/family/context rather than new lexical pinyin', () => {
+  assert.deepEqual(result.report.openFollowups, []);
+  assert.deepEqual(result.report.resolvedFollowups.map(record => record.glyph).sort(), ['⺀', '⺊', '龶', '𠘨'].sort());
+  const name = result.report.resolvedFollowups.find(record => record.glyph === '龶');
   assert.equal(name.candidate.kind, 'component-name-only');
   const report = result.serialized['reports/glyph-completeness-frontend-handoff.md'];
   assert.match(report, /bundled in the same delivery/);
-  assert.equal(result.report.syncedFrontendBase, '3c077e7d');
+  assert.equal(result.report.syncedFrontendBase, '545fa7b7');
   assert.match(report, /source disagreements/);
   assert.match(report, /lexical meaning uncertain/);
 });

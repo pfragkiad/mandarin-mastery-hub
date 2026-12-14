@@ -78,6 +78,11 @@ The same guide documents a separate four-record meaning-first form-reference
 subset under `src/data/`: three exact same-reading old variants reuse their linked
 record's meaning, while 龹 exposes related 卷 context with independent pronunciation.
 The browser validates both source and target tuples before showing those annotations.
+The separate `src/data/component-presentation-review.json` export supplies the
+owner-requested 龶 name, ⺊/𠘨 family senses and qualified-only ⺀ ice policy.
+Generate/check with `node scripts/import-component-presentation.mjs --write` /
+`--check`; shared adapters validate exact component/parent tuples and family
+membership before applying these presentation decisions.
 
 For lesson authoring and external consumers, [catalog_ids.json](catalog_ids.json)
 exports the exact selectable Characters records as `{ "characters": { "次": "Characters:次" } }`.

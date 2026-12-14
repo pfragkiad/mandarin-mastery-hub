@@ -306,7 +306,7 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource, gues
   const spoken = fallback ? fallback.spoken : base.text;
   const reading = fallback ? fallback.reading : base.reading;
   const recording = spoken ? characterRecording(spoken, reading) : null;
-  const audioAvailable = usePronunciationAvailability(Boolean(recording), reading);
+  const audioAvailable = usePronunciationAvailability(Boolean(recording), reading, spoken ?? undefined);
   const listen = async () => setAudioError(spoken ? await playCharacter(spoken, preferences.slow, reading) : null);
   // A Characters record with a reviewed split (了 le / liǎo) lists each reading's own meaning.
   // The family's own radical card (干 #51) shows the same reviewed split, validated against this
@@ -351,7 +351,8 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource, gues
   const detailMnemonicFacts: MnemonicFacts = { pinyin: fallback ? fallback.pinyin : info.reading || undefined, meaning: detailMnemonicMeaning || undefined, ...(audioAvailable ? { onListen: () => { void listen(); } } : {}) };
   // Original definitions are visible beside the readings; dictionary credits belong in
   // License Information, not a duplicate reading-source hint or technical release-date note.
-  const sourceNote = info.definition ? <>{info.source}<br/><a href={info.definition.sourceUrl} target="_blank" rel="noreferrer">Dictionary source</a></> : info.source || undefined;
+  const componentSource = fallback?.sourceNote ? { note: fallback.sourceNote, sourceUrl: fallback.sourceUrl } : info.componentReview;
+  const sourceNote = info.definition ? <>{info.source}<br/><a href={info.definition.sourceUrl} target="_blank" rel="noreferrer">Dictionary source</a></> : componentSource ? <>{info.source}<br/>{componentSource.note}<br/><a href={componentSource.sourceUrl} target="_blank" rel="noreferrer">Component reading source</a></> : info.source || undefined;
   const metadataSource = kind === 'Characters' ? rankSource ?? parseRankSource(preferences.rankSource) : 'written';
   const metadataRank = usageRank(heading, kind, preferences.includeTraditional, metadataSource);
   // Reuse the full fact's exact identity/dictionary precedence, never a graphical guess.
@@ -485,7 +486,7 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
   const spoken = fallback ? fallback.spoken : base.text;
   const reading = fallback ? fallback.reading : base.reading;
   const recording = spoken ? characterRecording(spoken, reading) : null;
-  const audioAvailable = usePronunciationAvailability(Boolean(recording), reading);
+  const audioAvailable = usePronunciationAvailability(Boolean(recording), reading, spoken ?? undefined);
   const [audioError, setAudioError] = useState<string | null>(null);
   const info = glyphPresentation(entry.hanzi, kind, entry.pinyin, entry.meaning);
   // Reviewed per-reading meanings (干 gān / gàn) show every reading's senses on the grid card.

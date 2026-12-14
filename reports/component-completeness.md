@@ -8,29 +8,25 @@ Raw blanks, lexical readings, component-name readings and sourced family-context
 
 Scanned **1843** records. Raw data has **56** empty English fields and **30** empty pinyin fields, overlapping in **26** records (60 tracked records).
 
-After the shared presentation adapters: **0** missing descriptions and **1** without a recorded component-name or family reading. **29** raw pinyin gaps already have contextual family pronunciation. These are not standalone lexical pinyin additions.
+After the shared presentation adapters: **0** missing descriptions and **0** actionable pronunciation gaps. **1** unqualified pronunciation remains intentionally unrecorded (⺀); its ice reading needs exact family/owner context. **28** raw pinyin gaps have family pronunciation and **1** has an attested component name. These are not standalone lexical pinyin additions.
 
-## Follow-up queue
+## Reviewed resolutions (4 resolved; 0 open)
 
-- **⺀ (U+2E80) — identity-versus-family-context-review**: The shared adapter correctly describes a Unicode repeat/two-dot component. Its exact Unicode identity is radical 3 丶, but the family file records the same code point under family 15 冫, whose unqualified fallback says bīng / ice. These are separate sourced contexts, not one unconditional lexical identity.
-  Next: Keep the two-dot description; review family-qualified usage and the owning context before choosing family audio or ice meanings. Never change it to standalone bīng merely because the raw English says ice.
-- **⺊ (U+2E8A) — family-reading-meaning-review**: The own description is divination-related, but the unqualified family fallback currently returns bo / bǔ and the card's lead meaning about radish. Source availability is not the problem; the family sense is.
-  Next: Review the exact family-25 divination form's reading and meaning together. Keep the standalone character's other readings and original tuples intact; no generic first-reading override.
+- **⺀ (U+2E80) — resolved-family-qualified-only**: Keep the general two-dot description and no unqualified pronunciation. Ice/bīng applies only to the exact recorded family-15 form selection or an owner whose declared radical resolves that form. Unicode's radical-3 identity stays unchanged.
+- **⺊ (U+2E8A) — resolved-family-reading**: Use the divination reading and sense for this exact component's family fallback. The standalone 卜 readings, radish senses and original rows remain unchanged.
   Source: [dictionary entry](https://stroke-order.learningweb.moe.edu.tw/dictMean.jsp?ID=21344&la=0).
-- **龶 (U+9FB6) — component-name-candidate**: The shared description already says top component of 青 (青字头), but neither an own component-name pronunciation nor a family fallback is currently exposed.
-  Next: If filling this gap, attach the attested component name and its multi-syllable pronunciation to the name field; keep standalone lexical pinyin empty. Do not assign 青 identity, qīng lexical pronunciation or borrowed audio/strokes.
-  Attested name candidate: **青字头 — qīngzìtóu** (component-name-only).
-- **𠘨 (U+20628) — family-reading-meaning-review**: The exact identity gives the 几 family and the meaning small table, while the current family fallback says jǐ. CC-CEDICT and MOE's concise dictionary explicitly give jī for small table; preserve other sources' historical variation rather than declaring every jǐ entry an error.
-  Next: Review the exact family-16 table reading/sense separately from 几's jǐ how-many use. Retain the component's own blank lexical reading and source disagreement notes.
+- **龶 (U+9FB6) — resolved-component-name**: Expose the attested component name and its pronunciation; standalone lexical pinyin remains empty. No 青 identity, recording or stroke inheritance.
+  Attested component name: **青字头 — qīngzìtóu** (component-name-only).
+- **𠘨 (U+20628) — resolved-family-reading**: Use modern jī for the table-family fallback. MOE's revised dictionary also records historical/read-aloud jǐ and spoken jī; retain that source variation and the standalone 几 readings without retuning them.
   Source: [dictionary entry](https://dict.concised.moe.edu.tw/dictView.jsp?ID=21156&la=0&powerMode=0).
 
 ## Tracked raw/presentation gaps
 
 | Exact record | Missing raw fields | Current English/description | Pronunciation offered | Scope | Follow-up |
 | --- | --- | --- | --- | --- | --- |
-| Components:⺀ | pinyin | Two-dot component; Unicode radical repeat | bīng | family-context | identity-versus-family-context-review |
+| Components:⺀ | pinyin | Two-dot component; Unicode radical repeat | Not recorded | unrecorded | resolved-family-qualified-only |
 | Components:⺈ | English, pinyin | Top-position knife component (刀 family) | dāo | family-context | Covered in audited implementation |
-| Components:⺊ | English, pinyin | Top-position component of 卜 | bo / bǔ | family-context | family-reading-meaning-review |
+| Components:⺊ | English, pinyin | Top-position component of 卜 | bǔ | family-context | resolved-family-reading |
 | Components:⺌ | English, pinyin | Top-position component of 小 | xiǎo | family-context | Covered in audited implementation |
 | Components:⺍ | English, pinyin | Top-position component of 小 | xiǎo | family-context | Covered in audited implementation |
 | Components:⺗ | pinyin | Bottom-position heart component (心 family) | xīn | family-context | Covered in audited implementation |
@@ -71,8 +67,8 @@ After the shared presentation adapters: **0** missing descriptions and **1** wit
 | Components:鬳 | English | an ancient cooking vessel similar to 鬲 | yàn | lexical | Covered in audited implementation |
 | Components:魝 | English | to cut open and dress fish (ancient Chu usage) | jié | lexical | Covered in audited implementation |
 | Components:鼡 | English, pinyin | rat, mouse; component form of 鼠 | shǔ | family-context | Covered in audited implementation |
-| Components:龶 | English, pinyin | Top component of 青 (青字头) | Not recorded | unrecorded | component-name-candidate |
-| Components:𠘨 | English, pinyin | small table; component form of 几 | jǐ | family-context | family-reading-meaning-review |
+| Components:龶 | English, pinyin | Top component of 青 (青字头) | qīngzìtóu | component-name | resolved-component-name |
+| Components:𠘨 | English, pinyin | small table; component form of 几 | jī | family-context | resolved-family-reading |
 | Components:𡯂 | English, pinyin | weak; component form of 尢 | wāng | family-context | Covered in audited implementation |
 | Components:𤴔 | English, pinyin | roll, bolt of cloth; foot; component form of 疋 | pǐ | family-context | Covered in audited implementation |
 | Components:𥫗 | English, pinyin | bamboo; flute; component form of 竹 | zhú | family-context | Covered in audited implementation |

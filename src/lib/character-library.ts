@@ -7,6 +7,7 @@ import { cardReadingSplit, displayMeaning, glyphPresentation, pureComponentForm 
 import { componentFormMeaning } from './component-form-references';
 import { pinyinReadingMatches } from './pinyin-tones';
 import { contextualVariantIdentity } from './radical-contextual-identity';
+import { componentPresentationReview, hasReviewedComponentFamily } from './component-presentation-review';
 import { relatedGroup, scriptHead } from './character-variants';
 import { componentCardHead } from './component-families';
 import { glyphCardInk, isRadicalGlyph } from './card-ink';
@@ -272,7 +273,7 @@ export function libraryDestination(glyph: string, includeTraditional = false) {
  * Exception: an exactly selected form (familyId + formKey) with a reviewed contextual
  * identity (radical #96's 王-shaped jade component) presents that identity instead of the
  * look-alike character's own reading — the standalone record itself is never changed. */
-export function radicalVariantFallback(glyph: string, ownPinyin = '', familyId?: number, formKey?: string): { headingGlyph: string; pinyin: string; spoken: string; reading: string | null; meaning: string } | null {
+export function radicalVariantFallback(glyph: string, ownPinyin = '', familyId?: number, formKey?: string): { headingGlyph: string; pinyin: string; spoken: string; reading: string | null; meaning: string; sourceNote?: string; sourceUrl?: string } | null {
   const contextual = contextualVariantIdentity(familyId, formKey, glyph);
   if (contextual) {
     // Fail closed unless the reviewed parent is this family's recorded heading.
@@ -281,7 +282,13 @@ export function radicalVariantFallback(glyph: string, ownPinyin = '', familyId?:
     if (family?.kangxiHeading !== contextual.parentRadical || form?.character !== glyph) return null;
     return { headingGlyph: contextual.parentRadical, pinyin: contextual.parentRadicalPinyin, spoken: contextual.parentRadical, reading: contextual.parentRadicalPinyin, meaning: contextual.meaning };
   }
-  const hit = radicalForms(glyph).find(item => item.form.character === glyph && (familyId === undefined || item.family.id === familyId));
+  const review = componentPresentationReview(glyph);
+  if (hasReviewedComponentFamily(glyph) && !review) return null;
+  // The Unicode repeat symbol is not unconditionally an ice component. An
+  // explicit family selection (or resolved owner context) must identify this form.
+  if (review?.kind === 'family-qualified-only' && familyId !== review.family?.id) return null;
+  const hit = radicalForms(glyph).find(item => item.form.character === glyph && (familyId === undefined || item.family.id === familyId) && (formKey === undefined || item.form.key === formKey));
+  if (formKey !== undefined && !hit) return null;
   // Without a family form, fall back to a unique exact Kangxi identity (e.g. component 亻 → 人).
   const identity = hit || familyId !== undefined ? undefined : radicalIdentity(glyph).radicals;
   const target = hit ? { id: hit.family.id, glyph: hit.family.kangxiHeading } : identity?.length === 1 && identity[0] ? { id: identity[0].number, glyph: identity[0].glyph } : null;
@@ -290,6 +297,12 @@ export function radicalVariantFallback(glyph: string, ownPinyin = '', familyId?:
   // A reviewed component name (e.g. ⺈ 斜刀头) is not a lexical reading: the variant still
   // follows its family's reading, sound and meaning.
   if (own.reading && !own.componentName) return null;
+  if (review?.family) {
+    const family = review.family;
+    if (target.id !== family.id || target.glyph !== family.heading || (family.formKey && hit?.form.key !== family.formKey)) return null;
+    return { headingGlyph: family.heading, pinyin: family.reading, spoken: family.heading,
+      reading: family.reading, meaning: family.meaning, sourceNote: review.note, sourceUrl: review.sourceUrl };
+  }
   const heading = libraryEntries('Radicals').find(entry => entry.kangxiIndex === target.id && (!hit || entry.hanzi === target.glyph));
   if (!heading || heading.hanzi === glyph) return null;
   // A variant's contextual family name stays on the reviewed source reading;

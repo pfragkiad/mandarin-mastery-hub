@@ -69,7 +69,7 @@ describe('Contextual radical resolution', () => {
   });
   // Radical only: reading, meaning and card stay the part's own without a reviewed identity.
   it.each([
-    ['⺀', 'bottom', '冬', 15], ['㔾', 'bottom', '危', 26], ['川', 'inner', '州', 47], ['旡', 'right', '既', 71],
+    ['㔾', 'bottom', '危', 26], ['川', 'inner', '州', 47], ['旡', 'right', '既', 71],
     ['母', 'bottom', '每', 80], ['民', 'right', '氓', 83], ['耂', 'top', '老', 125], ['肀', 'top', '肃', 129], ['虎', 'left', '彪', 141],
   ])('gives %s (%s of %s) Radical #%i without borrowing the family reading', (glyph, position, owner, number) => {
     expect(numbers(glyph, position, owner)).toEqual([number]);
@@ -78,6 +78,9 @@ describe('Contextual radical resolution', () => {
   it('keeps 母 in 海 (declared 水) and standalone ⺀ on their own identities', () => {
     expect(numbers('母', 'bottom', '海')).toEqual([]);
     expect(numbers('⺀', 'bottom')).toEqual([3]);
+  });
+  it('uses the reviewed ice-family form for ⺀ only when the owner declares 冫', () => {
+    expect(contextualRadical('⺀', 'bottom', '冬')).toMatchObject({ radicals: [{ number: 15 }], form: { family: 15, glyph: '⺀' }, basis: 'declared' });
   });
   it('records 釒 as Kangxi #167 from Unihan kRSUnicode 167.0', () => {
     expect(radicalIdentity('釒').radicals.map(radical => radical.number)).toEqual([167]);

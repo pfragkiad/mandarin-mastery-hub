@@ -1,11 +1,16 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-14",
-  "scope": "Read-only tracking of component English and pinyin completeness. These findings do not approve runtime changes, lexical inheritance, contextual conversions or geometry.",
+  "scope": "Source-reviewed component completeness findings. The owner requested the four resolutions below on 2026-12-14. Apply only their exact name/family/context scope; never lexical inheritance, identity changes or geometry.",
   "proposalSha256": "7d8e5e353cf712367aa3761586dcf4787712261907858b7ca8978be3ebd27d3b",
   "followups": {
     "龶": {
-      "status": "component-name-candidate",
+      "status": "resolved-component-name",
+      "resolution": {
+        "kind": "component-name",
+        "name": { "text": "青字头", "pinyin": "qīngzìtóu", "source": "CC-CEDICT: 青字頭 / 青字头 [qing1 zi4 tou2]; component name only" },
+        "note": "Expose the attested component name and its pronunciation; standalone lexical pinyin remains empty. No 青 identity, recording or stroke inheritance."
+      },
       "finding": "The shared description already says top component of 青 (青字头), but neither an own component-name pronunciation nor a family fallback is currently exposed.",
       "candidate": {
         "text": "青字头",
@@ -23,7 +28,12 @@
       ]
     },
     "⺊": {
-      "status": "family-reading-meaning-review",
+      "status": "resolved-family-reading",
+      "resolution": {
+        "kind": "family-reading",
+        "family": { "id": 25, "heading": "卜", "reading": "bǔ", "meaning": "divination; to divine", "headingRow": ["卜", "bo / bǔ", "fortune telling; prophesy", "2 strokes · Radical #25", "Common"] },
+        "note": "Use the divination reading and sense for this exact component's family fallback. The standalone 卜 readings, radish senses and original rows remain unchanged."
+      },
       "finding": "The own description is divination-related, but the unqualified family fallback currently returns bo / bǔ and the card's lead meaning about radish. Source availability is not the problem; the family sense is.",
       "dictionaryEntries": [
         "卜 卜 [bu3] /(bound form) to divine/",
@@ -44,7 +54,13 @@
       ]
     },
     "𠘨": {
-      "status": "family-reading-meaning-review",
+      "status": "resolved-family-reading",
+      "resolution": {
+        "kind": "family-reading",
+        "family": { "id": 16, "heading": "几", "reading": "jī", "meaning": "small table", "headingRow": ["几", "jǐ", "small table", "2 strokes · Radical #16", "Common"] },
+        "note": "Use modern jī for the table-family fallback. MOE's revised dictionary also records historical/read-aloud jǐ and spoken jī; retain that source variation and the standalone 几 readings without retuning them.",
+        "alternateSourceUrl": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=5304&word=%3D%E5%87%A0"
+      },
       "finding": "The exact identity gives the 几 family and the meaning small table, while the current family fallback says jǐ. CC-CEDICT and MOE's concise dictionary explicitly give jī for small table; preserve other sources' historical variation rather than declaring every jǐ entry an error.",
       "dictionaryEntry": "几 几 [ji1] /small table/",
       "browserEvidence": {
@@ -62,7 +78,13 @@
       ]
     },
     "⺀": {
-      "status": "identity-versus-family-context-review",
+      "status": "resolved-family-qualified-only",
+      "resolution": {
+        "kind": "family-qualified-only",
+        "family": { "id": 15, "formKey": "15-1", "heading": "冫", "reading": "bīng", "meaning": "ice", "headingRow": ["冫", "bīng", "ice; Kangxi radical 15", "2 strokes · Radical #15", "Common"] },
+        "note": "Keep the general two-dot description and no unqualified pronunciation. Ice/bīng applies only to the exact recorded family-15 form selection or an owner whose declared radical resolves that form. Unicode's radical-3 identity stays unchanged.",
+        "sourceUrl": "https://www.unicode.org/charts/PDF/U2E80.pdf"
+      },
       "finding": "The shared adapter correctly describes a Unicode repeat/two-dot component. Its exact Unicode identity is radical 3 丶, but the family file records the same code point under family 15 冫, whose unqualified fallback says bīng / ice. These are separate sourced contexts, not one unconditional lexical identity.",
       "nextAction": "Keep the two-dot description; review family-qualified usage and the owning context before choosing family audio or ice meanings. Never change it to standalone bīng merely because the raw English says ice.",
       "recordedRow": [

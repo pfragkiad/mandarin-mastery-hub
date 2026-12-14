@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-14",
-  "publicationState": "Release handoff bundled with the definition fixes, generated catalogue metadata and source reviews in the same delivery. Frontend deployment must serve this matching revision; the report alone does not confirm deployment.",
-  "syncedFrontendBase": "3c077e7d",
+  "publicationState": "Component resolutions and refreshed reports build on the previously delivered definition fixes. Frontend deployment must serve matching implementation and data; the report alone does not confirm deployment.",
+  "syncedFrontendBase": "545fa7b7",
   "releaseValidation": {
-    "targetedVitestFiles": 9,
-    "targetedVitestTests": 181,
-    "definitionImporterTests": 4,
+    "targetedVitestFiles": 11,
+    "targetedVitestTests": 239,
     "componentAuditTests": 7,
     "combinedAuditTests": 5,
     "typeScript": "passed",
     "sourceAndRegenerationChecks": "passed",
     "substantiveLintErrors": 0,
+    "testRunner": "NODE_OPTIONS=--no-experimental-webstorage; --testTimeout=20000 for existing corpus-backed radical-context checks",
     "lintLimit": "Full formatting lint remains affected by existing repository formatting; substantive lint has existing warnings."
   },
   "scope": "Full scans of all stored Characters and Components and all browsable Characters; complete inventories below contain every affected exact record. Same glyphs in different sections keep separate IDs.",
@@ -27,9 +27,13 @@
     "public/data/character-meaning-normalizations.json": "2f90add378a2e6ebcf0624c489f5bf5ee676e00390b88fdb695a8c99c063f5d7",
     "src/data/component-form-references.json": "3e1fb90c030dec10e58dd659d8aad1deb7bb3a89c812645a6547b78ff039c02a",
     "src/data/radical-contextual-identities.json": "2bd30e629c875c7512ee027b15a5ad9df35a6fe6edd6a27bbb934b2f5d9bca6b",
+    "src/data/component-presentation-review.json": "dad988cdd86a395a84ad5dcd900aa57dcade5ee3bedabe3fe018345fd0b8be5d",
+    "src/lib/component-presentation-review.ts": "f610b1a2707684295dc0f2de8e64564cfb0393dff9a3129073dc5d931d99eeca",
+    "src/lib/radical-context.ts": "5e6493ffc0b3075b6fb558931ff522f8c88aea6d2dacebdb2c84c88ac48bb4f5",
+    "scripts/import-component-presentation.mjs": "1ccecc0b92361aa71804290d7b3e09932aa7ef8f06101ec5cb11eaed20fc2d68",
     "src/lib/catalog-store.ts": "80ad4a177a7bfbeb3396191e07b9d2afd8c641697a238ca64dbf646ac19594b6",
-    "src/lib/character-library.ts": "15f98edeb9603dd02689d8b4bfcbb88efe4799b9cf23cd6772d10be2ec0c4538",
-    "src/lib/glyph-presentation.ts": "8032f6130cb92e012284bbec1c1be9aeb48f72570012f0ee3b110f54e747cbd0",
+    "src/lib/character-library.ts": "37daef84b8b5532e03dc25558637fc271108b18a2cea71814064f4480ffb81e3",
+    "src/lib/glyph-presentation.ts": "580f3aa934ad5d4494385367b803fb7c09b1f71a0b3ed00a91bdafc3df85a64d",
     "src/lib/radical-identities.ts": "faafcec257ecf64cccf6fb51b055ad4a189064b3fe4bbed65290f5326d281fe3",
     "src/lib/radical-strokes.ts": "5e76dba44ee5d2d1b54f694813cac0a20995612a0d03a37baf6c63fd0ac76379",
     "src/lib/character-variants.ts": "8e8fa37fafd7ae0d3071594b0ee7821c62d7f23fe08bd721aaa40d8db3bafcad",
@@ -40,10 +44,10 @@
     "src/lib/translation-senses.ts": "542a7154abfec7cd0b8ef8f7ff2665591a5f41ce23d2df72b94560b1823c7c35",
     "src/lib/reviewed-translation-senses.ts": "d981489fec36cd5d66052761cd7b6cb671e278c662e5c8a565d0878d22c96f1a",
     "importer/data/components/cjk_component_metadata_patch.md": "7d8e5e353cf712367aa3761586dcf4787712261907858b7ca8978be3ebd27d3b",
-    "importer/data/components/component-completeness-review.json": "f33e19d23d85bf55b156a06bbb4a2264c6f4e6a85ac7c0db1a7930e7022d2304",
+    "importer/data/components/component-completeness-review.json": "383389bc2e2bb0f93eb4507d9dcf37f14ffddfade2054d25ab4bdb6bc09e0b49",
     "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
-    "scripts/audit-component-completeness.mjs": "01b5b4222016317f755384e063d1d93777050a74f5b15d95e17cabf9c8117968",
-    "scripts/audit-glyph-completeness.mjs": "4e1ef79a063240b6c26bb12248c5bcc017e7b1fd0d471bfc2a8139f73aa58646",
+    "scripts/audit-component-completeness.mjs": "de7b398a6c3a21cd8b0e56251920a72661f275cb74de246090ba1c72fb1f542a",
+    "scripts/audit-glyph-completeness.mjs": "2bd908d1067584ac8e8876f28a21cebe6c24e8ac5b753b296ba9403daa964ebf",
     "src/lib/vocabulary-meaning.ts": "d89e9cccc0c3601d306c18c82884e403f427a7a988a03571e10a4bce25445155",
     "importer/data/character-meanings/missing-definitions-review.json": "1061224250d41305d878c561ea7e42d341921d6a1b22cf190afd0bdc14ba1d11",
     "importer/data/character-meanings/missing-definitions-sources.json": "1fd8364b43471d66caca9d38dc40a6c6ac16883e65d66f1cc39b472ce4df26a1"
@@ -79,9 +83,12 @@
       "trackedRecords": 60,
       "missingPresentedDescription": 0,
       "missingNameOrFamilyPronunciation": 1,
-      "rawPinyinGapsWithFamilyContext": 29,
-      "rawPinyinGapsWithOwnNameOnly": 0,
-      "followups": 4,
+      "intentionallyUnrecordedUnqualifiedPronunciation": 1,
+      "actionableMissingPronunciation": 0,
+      "rawPinyinGapsWithFamilyContext": 28,
+      "rawPinyinGapsWithOwnNameOnly": 1,
+      "followups": 0,
+      "resolvedFollowups": 4,
       "suppliedProposalChecks": 10
     },
     "affectedExactRecords": 106,
@@ -91,6 +98,7 @@
     "definitions": "catalog.definitionSupplements; validated by catalog-store definitionSupplement against the complete original Characters tuple, pinyin and empty imported meaning; existing source rows remain unchanged.",
     "presentation": "glyph-presentation cardMeaning/glyphPresentation and vocabulary-meaning characterMeaning; existing 牚/箢 reviewed meanings now reach their otherwise-empty lead cards.",
     "search": "character-library rowSearchText shared with site-search; in-memory indexing includes sourced definitions and all validated reviewed reading glosses. search-index.json remains vocabulary-only.",
+    "components": "The exact-tuple component-presentation review supplies the 龶 name and ⺊/𠘨 family senses; qualified-only ⺀ fallback requires family 15 form 15-1 or a validated owner context. Shared pronunciation eligibility receives the actual spoken component name.",
     "unchanged": [
       "exact record IDs and section membership",
       "original pinyin and source tuples",
@@ -100,11 +108,31 @@
       "family-qualified form keys"
     ]
   },
-  "openFollowups": [
+  "openFollowups": [],
+  "resolvedFollowups": [
     {
       "id": "Components:⺀",
       "glyph": "⺀",
-      "status": "identity-versus-family-context-review",
+      "status": "resolved-family-qualified-only",
+      "resolution": {
+        "kind": "family-qualified-only",
+        "family": {
+          "id": 15,
+          "formKey": "15-1",
+          "heading": "冫",
+          "reading": "bīng",
+          "meaning": "ice",
+          "headingRow": [
+            "冫",
+            "bīng",
+            "ice; Kangxi radical 15",
+            "2 strokes · Radical #15",
+            "Common"
+          ]
+        },
+        "note": "Keep the general two-dot description and no unqualified pronunciation. Ice/bīng applies only to the exact recorded family-15 form selection or an owner whose declared radical resolves that form. Unicode's radical-3 identity stays unchanged.",
+        "sourceUrl": "https://www.unicode.org/charts/PDF/U2E80.pdf"
+      },
       "finding": "The shared adapter correctly describes a Unicode repeat/two-dot component. Its exact Unicode identity is radical 3 丶, but the family file records the same code point under family 15 冫, whose unqualified fallback says bīng / ice. These are separate sourced contexts, not one unconditional lexical identity.",
       "nextAction": "Keep the two-dot description; review family-qualified usage and the owning context before choosing family audio or ice meanings. Never change it to standalone bīng merely because the raw English says ice.",
       "recordedRow": [
@@ -118,7 +146,24 @@
     {
       "id": "Components:⺊",
       "glyph": "⺊",
-      "status": "family-reading-meaning-review",
+      "status": "resolved-family-reading",
+      "resolution": {
+        "kind": "family-reading",
+        "family": {
+          "id": 25,
+          "heading": "卜",
+          "reading": "bǔ",
+          "meaning": "divination; to divine",
+          "headingRow": [
+            "卜",
+            "bo / bǔ",
+            "fortune telling; prophesy",
+            "2 strokes · Radical #25",
+            "Common"
+          ]
+        },
+        "note": "Use the divination reading and sense for this exact component's family fallback. The standalone 卜 readings, radish senses and original rows remain unchanged."
+      },
       "finding": "The own description is divination-related, but the unqualified family fallback currently returns bo / bǔ and the card's lead meaning about radish. Source availability is not the problem; the family sense is.",
       "dictionaryEntries": [
         "卜 卜 [bu3] /(bound form) to divine/",
@@ -141,7 +186,16 @@
     {
       "id": "Components:龶",
       "glyph": "龶",
-      "status": "component-name-candidate",
+      "status": "resolved-component-name",
+      "resolution": {
+        "kind": "component-name",
+        "name": {
+          "text": "青字头",
+          "pinyin": "qīngzìtóu",
+          "source": "CC-CEDICT: 青字頭 / 青字头 [qing1 zi4 tou2]; component name only"
+        },
+        "note": "Expose the attested component name and its pronunciation; standalone lexical pinyin remains empty. No 青 identity, recording or stroke inheritance."
+      },
       "finding": "The shared description already says top component of 青 (青字头), but neither an own component-name pronunciation nor a family fallback is currently exposed.",
       "candidate": {
         "text": "青字头",
@@ -161,7 +215,25 @@
     {
       "id": "Components:𠘨",
       "glyph": "𠘨",
-      "status": "family-reading-meaning-review",
+      "status": "resolved-family-reading",
+      "resolution": {
+        "kind": "family-reading",
+        "family": {
+          "id": 16,
+          "heading": "几",
+          "reading": "jī",
+          "meaning": "small table",
+          "headingRow": [
+            "几",
+            "jǐ",
+            "small table",
+            "2 strokes · Radical #16",
+            "Common"
+          ]
+        },
+        "note": "Use modern jī for the table-family fallback. MOE's revised dictionary also records historical/read-aloud jǐ and spoken jī; retain that source variation and the standalone 几 readings without retuning them.",
+        "alternateSourceUrl": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=5304&word=%3D%E5%87%A0"
+      },
       "finding": "The exact identity gives the 几 family and the meaning small table, while the current family fallback says jǐ. CC-CEDICT and MOE's concise dictionary explicitly give jī for small table; preserve other sources' historical variation rather than declaring every jǐ entry an error.",
       "dictionaryEntry": "几 几 [ji1] /small table/",
       "browserEvidence": {
@@ -1539,7 +1611,7 @@
         "english": true,
         "pinyin": true
       },
-      "effectivePinyin": "",
+      "effectivePinyin": "qīngzìtóu",
       "effectiveEnglish": "Top component of 青 (青字头)",
       "missingVisibleEnglish": false,
       "missingVisiblePinyin": false,
@@ -1568,10 +1640,11 @@
         "pinyin": true
       },
       "hasEnglish": true,
-      "pronunciationKind": "family-context",
-      "pronunciation": "bīng",
+      "pronunciationKind": "unrecorded",
+      "pronunciation": "",
       "missingDescription": false,
-      "missingPronunciation": false,
+      "missingPronunciation": true,
+      "pronunciationIntentionallyUnrecorded": true,
       "englishStatus": "component-description",
       "presentation": {
         "description": "Two-dot component; Unicode radical repeat",
@@ -1580,12 +1653,7 @@
         "source": "Unicode NamesList 17.0.0 · CJK RADICAL REPEAT",
         "pureComponent": true,
         "lexicalPinyinIntentionallySuppressed": false,
-        "familyFallback": {
-          "headingGlyph": "冫",
-          "pinyin": "bīng",
-          "meaning": "ice",
-          "scope": "family context; not this component's standalone lexical pronunciation"
-        }
+        "familyFallback": null
       },
       "evidence": {
         "identity": {
@@ -1615,7 +1683,26 @@
         "reviewedReadings": null
       },
       "followup": {
-        "status": "identity-versus-family-context-review",
+        "status": "resolved-family-qualified-only",
+        "resolution": {
+          "kind": "family-qualified-only",
+          "family": {
+            "id": 15,
+            "formKey": "15-1",
+            "heading": "冫",
+            "reading": "bīng",
+            "meaning": "ice",
+            "headingRow": [
+              "冫",
+              "bīng",
+              "ice; Kangxi radical 15",
+              "2 strokes · Radical #15",
+              "Common"
+            ]
+          },
+          "note": "Keep the general two-dot description and no unqualified pronunciation. Ice/bīng applies only to the exact recorded family-15 form selection or an owner whose declared radical resolves that form. Unicode's radical-3 identity stays unchanged.",
+          "sourceUrl": "https://www.unicode.org/charts/PDF/U2E80.pdf"
+        },
         "finding": "The shared adapter correctly describes a Unicode repeat/two-dot component. Its exact Unicode identity is radical 3 丶, but the family file records the same code point under family 15 冫, whose unqualified fallback says bīng / ice. These are separate sourced contexts, not one unconditional lexical identity.",
         "nextAction": "Keep the two-dot description; review family-qualified usage and the owning context before choosing family audio or ice meanings. Never change it to standalone bīng merely because the raw English says ice.",
         "recordedRow": [
@@ -1625,6 +1712,32 @@
           "Component",
           "Common"
         ]
+      },
+      "resolution": {
+        "recordedRow": [
+          "⺀",
+          "",
+          "ice",
+          "Component",
+          "Common"
+        ],
+        "kind": "family-qualified-only",
+        "family": {
+          "id": 15,
+          "formKey": "15-1",
+          "heading": "冫",
+          "reading": "bīng",
+          "meaning": "ice",
+          "headingRow": [
+            "冫",
+            "bīng",
+            "ice; Kangxi radical 15",
+            "2 strokes · Radical #15",
+            "Common"
+          ]
+        },
+        "note": "Keep the general two-dot description and no unqualified pronunciation. Ice/bīng applies only to the exact recorded family-15 form selection or an owner whose declared radical resolves that form. Unicode's radical-3 identity stays unchanged.",
+        "sourceUrl": "https://www.unicode.org/charts/PDF/U2E80.pdf"
       },
       "suppliedProposalCheck": null
     },
@@ -1648,6 +1761,7 @@
       "pronunciation": "dāo",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
         "description": "Top-position knife component (刀 family)",
@@ -1698,6 +1812,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -1717,9 +1832,10 @@
       },
       "hasEnglish": true,
       "pronunciationKind": "family-context",
-      "pronunciation": "bo / bǔ",
+      "pronunciation": "bǔ",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
         "description": "Top-position component of 卜",
@@ -1730,8 +1846,8 @@
         "lexicalPinyinIntentionallySuppressed": false,
         "familyFallback": {
           "headingGlyph": "卜",
-          "pinyin": "bo / bǔ",
-          "meaning": "used in 萝卜 / 蘿蔔 (radish)",
+          "pinyin": "bǔ",
+          "meaning": "divination; to divine",
           "scope": "family context; not this component's standalone lexical pronunciation"
         }
       },
@@ -1766,7 +1882,24 @@
         "reviewedReadings": null
       },
       "followup": {
-        "status": "family-reading-meaning-review",
+        "status": "resolved-family-reading",
+        "resolution": {
+          "kind": "family-reading",
+          "family": {
+            "id": 25,
+            "heading": "卜",
+            "reading": "bǔ",
+            "meaning": "divination; to divine",
+            "headingRow": [
+              "卜",
+              "bo / bǔ",
+              "fortune telling; prophesy",
+              "2 strokes · Radical #25",
+              "Common"
+            ]
+          },
+          "note": "Use the divination reading and sense for this exact component's family fallback. The standalone 卜 readings, radish senses and original rows remain unchanged."
+        },
         "finding": "The own description is divination-related, but the unqualified family fallback currently returns bo / bǔ and the card's lead meaning about radish. Source availability is not the problem; the family sense is.",
         "dictionaryEntries": [
           "卜 卜 [bu3] /(bound form) to divine/",
@@ -1785,6 +1918,31 @@
           "Component",
           "Common"
         ]
+      },
+      "resolution": {
+        "recordedRow": [
+          "⺊",
+          "",
+          "",
+          "Component",
+          "Common"
+        ],
+        "kind": "family-reading",
+        "family": {
+          "id": 25,
+          "heading": "卜",
+          "reading": "bǔ",
+          "meaning": "divination; to divine",
+          "headingRow": [
+            "卜",
+            "bo / bǔ",
+            "fortune telling; prophesy",
+            "2 strokes · Radical #25",
+            "Common"
+          ]
+        },
+        "note": "Use the divination reading and sense for this exact component's family fallback. The standalone 卜 readings, radish senses and original rows remain unchanged.",
+        "sourceUrl": "https://stroke-order.learningweb.moe.edu.tw/dictMean.jsp?ID=21344&la=0"
       },
       "suppliedProposalCheck": null
     },
@@ -1808,6 +1966,7 @@
       "pronunciation": "xiǎo",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
         "description": "Top-position component of 小",
@@ -1854,6 +2013,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -1876,6 +2036,7 @@
       "pronunciation": "xiǎo",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
         "description": "Top-position component of 小",
@@ -1922,6 +2083,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -1944,6 +2106,7 @@
       "pronunciation": "xīn",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
         "description": "Bottom-position heart component (心 family)",
@@ -1990,6 +2153,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -2012,6 +2176,7 @@
       "pronunciation": "wǎng",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
         "description": "net; network; component form of 网",
@@ -2055,6 +2220,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -2077,6 +2243,7 @@
       "pronunciation": "ròu",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
         "description": "flesh; meat; component form of 肉",
@@ -2123,6 +2290,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -2145,6 +2313,7 @@
       "pronunciation": "guī",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
         "description": "turtle or tortoise; cuckold; component form of 龜",
@@ -2184,6 +2353,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -2206,6 +2376,7 @@
       "pronunciation": "yīn",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "source-bound-definition-supplement",
       "presentation": {
         "description": "shade; the sun obscured by clouds (old variant of 陰)",
@@ -2230,6 +2401,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -2252,6 +2424,7 @@
       "pronunciation": "suī",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "source-bound-definition-supplement",
       "presentation": {
         "description": "ugly in appearance (in 仳倠 and 倠丑)",
@@ -2276,6 +2449,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -2298,6 +2472,7 @@
       "pronunciation": "jīn",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "source-bound-definition-supplement",
       "presentation": {
         "description": "sharp; pointed (in 兓兓)",
@@ -2322,6 +2497,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -2344,6 +2520,7 @@
       "pronunciation": "méng",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "source-bound-definition-supplement",
       "presentation": {
         "description": "to cover (old variant of 蒙)",
@@ -2368,6 +2545,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -2390,6 +2568,7 @@
       "pronunciation": "jiù",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "source-bound-definition-supplement",
       "presentation": {
         "description": "coffin (old variant of 柩)",
@@ -2414,6 +2593,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -2436,6 +2616,7 @@
       "pronunciation": "lěi",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "source-bound-definition-supplement",
       "presentation": {
         "description": "to pile up lumps of earth to build a wall",
@@ -2460,6 +2641,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -2482,6 +2664,7 @@
       "pronunciation": "máng",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "source-bound-definition-supplement",
       "presentation": {
         "description": "a sound of refusal; unwilling to answer (archaic)",
@@ -2506,6 +2689,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -2528,6 +2712,7 @@
       "pronunciation": "chù",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "source-bound-definition-supplement",
       "presentation": {
         "description": "livestock; domestic animals (ancient form of 畜)",
@@ -2552,6 +2737,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -2574,6 +2760,7 @@
       "pronunciation": "pú",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "source-bound-definition-supplement",
       "presentation": {
         "description": "clod of earth (variant of 墣)",
@@ -2598,6 +2785,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -2620,6 +2808,7 @@
       "pronunciation": "gǔ",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "source-bound-definition-supplement",
       "presentation": {
         "description": "to sell (archaic)",
@@ -2644,6 +2833,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -2666,6 +2856,7 @@
       "pronunciation": "rù",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "source-bound-definition-supplement",
       "presentation": {
         "description": "lazy; indolent",
@@ -2690,6 +2881,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": "The supplied graceful/delicate proposal conflicts with the checked 懈惰 (lazy/indolent) definition."
     },
     {
@@ -2712,6 +2904,7 @@
       "pronunciation": "lòu",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "source-bound-definition-supplement",
       "presentation": {
         "description": "to leak; a hole in a roof admitting water (old variant of 漏)",
@@ -2736,6 +2929,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -2758,6 +2952,7 @@
       "pronunciation": "yí",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "source-bound-definition-supplement",
       "presentation": {
         "description": "broad-chinned; to grow; to become strong; fine; beautiful",
@@ -2782,6 +2977,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -2804,6 +3000,7 @@
       "pronunciation": "suǒ",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "source-bound-definition-supplement",
       "presentation": {
         "description": "doubts; misgivings; good (archaic)",
@@ -2828,6 +3025,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": "The supplied pistil/stamen sense belongs to ruǐ, not the recorded suǒ reading."
     },
     {
@@ -2850,6 +3048,7 @@
       "pronunciation": "qí",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
         "description": "even, uniform, of equal length; component form of 齊",
@@ -2889,6 +3088,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -2911,6 +3111,7 @@
       "pronunciation": "yín",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "source-bound-definition-supplement",
       "presentation": {
         "description": "two axes (archaic)",
@@ -2935,6 +3136,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": "The supplied anvil/chopping-block sense belongs to the source's separate zhì entry; do not attach it to yín."
     },
     {
@@ -2957,6 +3159,7 @@
       "pronunciation": "chǐ",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
         "description": "teeth; gears, cogs; age; component form of 齒",
@@ -2996,6 +3199,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -3018,6 +3222,7 @@
       "pronunciation": "shuǐ",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
         "description": "water, liquid, lotion, juice; component form of 水",
@@ -3063,6 +3268,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -3085,6 +3291,7 @@
       "pronunciation": "máng",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "source-bound-definition-supplement",
       "presentation": {
         "description": "vague; indistinct; unclear (same as 茫)",
@@ -3109,6 +3316,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -3131,6 +3339,7 @@
       "pronunciation": "chèng / chēng",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "reviewed-reading-meanings",
       "presentation": {
         "description": "slanting pillar; crossbar between the legs of a table or chair",
@@ -3164,6 +3373,7 @@
         ]
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": "The existing review distinguishes chèng slanting pillar/crossbar from chēng support/prop; a single support gloss loses the first reading's sense."
     },
     {
@@ -3186,6 +3396,7 @@
       "pronunciation": "yín",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "source-bound-definition-supplement",
       "presentation": {
         "description": "dogs biting or barking at each other (variant of 㹜)",
@@ -3210,6 +3421,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -3232,6 +3444,7 @@
       "pronunciation": "jú",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "source-bound-definition-supplement",
       "presentation": {
         "description": "the look of a watching dog; a bird spreading its wings; an ape-like animal in ancient texts",
@@ -3256,6 +3469,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -3278,6 +3492,7 @@
       "pronunciation": "yàn",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "source-bound-definition-supplement",
       "presentation": {
         "description": "satiated; satisfied (old variant of 厭)",
@@ -3302,6 +3517,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -3324,6 +3540,7 @@
       "pronunciation": "qǔ",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "source-bound-definition-supplement",
       "presentation": {
         "description": "imposing; grand; a craftsman (archaic)",
@@ -3348,6 +3565,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": "The checked qǔ entry gives imposing/grand and craftsman, not the proposed stand upright gloss."
     },
     {
@@ -3370,6 +3588,7 @@
       "pronunciation": "lóng",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
         "description": "dragon; component form of 龍",
@@ -3409,6 +3628,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -3431,6 +3651,7 @@
       "pronunciation": "dá",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "source-bound-definition-supplement",
       "presentation": {
         "description": "a little lamb",
@@ -3455,6 +3676,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -3477,6 +3699,7 @@
       "pronunciation": "mián",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "source-bound-definition-supplement",
       "presentation": {
         "description": "not visible; to gaze into the distance (archaic)",
@@ -3501,6 +3724,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -3523,6 +3747,7 @@
       "pronunciation": "yì",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "source-bound-definition-supplement",
       "presentation": {
         "description": "a pig bristling in anger; to cut away; to remove (archaic)",
@@ -3547,6 +3772,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -3569,6 +3795,7 @@
       "pronunciation": "lìn",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "source-bound-definition-supplement",
       "presentation": {
         "description": "a kind of yellow bird (in 今閵); to trample (archaic)",
@@ -3593,6 +3820,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": "The checked source gives a bird and trample, not the supplied threshold/door-sill gloss."
     },
     {
@@ -3615,6 +3843,7 @@
       "pronunciation": "sà",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "source-bound-definition-supplement",
       "presentation": {
         "description": "used in place names (lexical meaning uncertain)",
@@ -3639,6 +3868,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": "The checked sources retain uncertainty and place-name use. Do not inherit Bodhisattva from 薩/萨 or a tree relationship."
     },
     {
@@ -3661,6 +3891,7 @@
       "pronunciation": "xiè",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "source-bound-definition-supplement",
       "presentation": {
         "description": "narrow-minded; swift; surname Xie",
@@ -3685,6 +3916,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": "The checked standalone headword gives narrow-minded/swift/surname senses, not a shallot gloss inherited from 薤."
     },
     {
@@ -3707,6 +3939,7 @@
       "pronunciation": "yàn",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "source-bound-definition-supplement",
       "presentation": {
         "description": "an ancient cooking vessel similar to 鬲",
@@ -3731,6 +3964,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -3753,6 +3987,7 @@
       "pronunciation": "jié",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "source-bound-definition-supplement",
       "presentation": {
         "description": "to cut open and dress fish (ancient Chu usage)",
@@ -3777,6 +4012,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -3799,6 +4035,7 @@
       "pronunciation": "shǔ",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
         "description": "rat, mouse; component form of 鼠",
@@ -3836,6 +4073,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -3854,16 +4092,21 @@
         "pinyin": true
       },
       "hasEnglish": true,
-      "pronunciationKind": "unrecorded",
-      "pronunciation": "",
+      "pronunciationKind": "component-name",
+      "pronunciation": "qīngzìtóu",
       "missingDescription": false,
-      "missingPronunciation": true,
+      "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
         "description": "Top component of 青 (青字头)",
         "lexicalPinyin": "",
-        "componentName": null,
-        "source": "Owner-supplied CJK component metadata patch · descriptive label only",
+        "componentName": {
+          "text": "青字头",
+          "pinyin": "qīngzìtóu",
+          "source": "CC-CEDICT: 青字頭 / 青字头 [qing1 zi4 tou2]; component name only"
+        },
+        "source": "Owner-supplied CJK component metadata patch · descriptive label only · CC-CEDICT: 青字頭 / 青字头 [qing1 zi4 tou2]; component name only",
         "pureComponent": true,
         "lexicalPinyinIntentionallySuppressed": false,
         "familyFallback": null
@@ -3882,7 +4125,16 @@
         "reviewedReadings": null
       },
       "followup": {
-        "status": "component-name-candidate",
+        "status": "resolved-component-name",
+        "resolution": {
+          "kind": "component-name",
+          "name": {
+            "text": "青字头",
+            "pinyin": "qīngzìtóu",
+            "source": "CC-CEDICT: 青字頭 / 青字头 [qing1 zi4 tou2]; component name only"
+          },
+          "note": "Expose the attested component name and its pronunciation; standalone lexical pinyin remains empty. No 青 identity, recording or stroke inheritance."
+        },
         "finding": "The shared description already says top component of 青 (青字头), but neither an own component-name pronunciation nor a family fallback is currently exposed.",
         "candidate": {
           "text": "青字头",
@@ -3898,6 +4150,23 @@
           "4 strokes · Component",
           "Common"
         ]
+      },
+      "resolution": {
+        "recordedRow": [
+          "龶",
+          "",
+          "",
+          "4 strokes · Component",
+          "Common"
+        ],
+        "kind": "component-name",
+        "name": {
+          "text": "青字头",
+          "pinyin": "qīngzìtóu",
+          "source": "CC-CEDICT: 青字頭 / 青字头 [qing1 zi4 tou2]; component name only"
+        },
+        "note": "Expose the attested component name and its pronunciation; standalone lexical pinyin remains empty. No 青 identity, recording or stroke inheritance.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
       },
       "suppliedProposalCheck": null
     },
@@ -3918,9 +4187,10 @@
       },
       "hasEnglish": true,
       "pronunciationKind": "family-context",
-      "pronunciation": "jǐ",
+      "pronunciation": "jī",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
         "description": "small table; component form of 几",
@@ -3931,7 +4201,7 @@
         "lexicalPinyinIntentionallySuppressed": false,
         "familyFallback": {
           "headingGlyph": "几",
-          "pinyin": "jǐ",
+          "pinyin": "jī",
           "meaning": "small table",
           "scope": "family context; not this component's standalone lexical pronunciation"
         }
@@ -3960,7 +4230,25 @@
         "reviewedReadings": null
       },
       "followup": {
-        "status": "family-reading-meaning-review",
+        "status": "resolved-family-reading",
+        "resolution": {
+          "kind": "family-reading",
+          "family": {
+            "id": 16,
+            "heading": "几",
+            "reading": "jī",
+            "meaning": "small table",
+            "headingRow": [
+              "几",
+              "jǐ",
+              "small table",
+              "2 strokes · Radical #16",
+              "Common"
+            ]
+          },
+          "note": "Use modern jī for the table-family fallback. MOE's revised dictionary also records historical/read-aloud jǐ and spoken jī; retain that source variation and the standalone 几 readings without retuning them.",
+          "alternateSourceUrl": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=5304&word=%3D%E5%87%A0"
+        },
         "finding": "The exact identity gives the 几 family and the meaning small table, while the current family fallback says jǐ. CC-CEDICT and MOE's concise dictionary explicitly give jī for small table; preserve other sources' historical variation rather than declaring every jǐ entry an error.",
         "dictionaryEntry": "几 几 [ji1] /small table/",
         "browserEvidence": {
@@ -3976,6 +4264,32 @@
           "2 strokes · Component",
           "Common"
         ]
+      },
+      "resolution": {
+        "recordedRow": [
+          "𠘨",
+          "",
+          "",
+          "2 strokes · Component",
+          "Common"
+        ],
+        "kind": "family-reading",
+        "family": {
+          "id": 16,
+          "heading": "几",
+          "reading": "jī",
+          "meaning": "small table",
+          "headingRow": [
+            "几",
+            "jǐ",
+            "small table",
+            "2 strokes · Radical #16",
+            "Common"
+          ]
+        },
+        "note": "Use modern jī for the table-family fallback. MOE's revised dictionary also records historical/read-aloud jǐ and spoken jī; retain that source variation and the standalone 几 readings without retuning them.",
+        "alternateSourceUrl": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=5304&word=%3D%E5%87%A0",
+        "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=21156&la=0&powerMode=0"
       },
       "suppliedProposalCheck": null
     },
@@ -3999,6 +4313,7 @@
       "pronunciation": "wāng",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
         "description": "weak; component form of 尢",
@@ -4039,6 +4354,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -4061,6 +4377,7 @@
       "pronunciation": "pǐ",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
         "description": "roll, bolt of cloth; foot; component form of 疋",
@@ -4100,6 +4417,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -4122,6 +4440,7 @@
       "pronunciation": "zhú",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
         "description": "bamboo; flute; component form of 竹",
@@ -4161,6 +4480,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -4183,6 +4503,7 @@
       "pronunciation": "wǎng",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
         "description": "net; network; component form of 网",
@@ -4222,6 +4543,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -4244,6 +4566,7 @@
       "pronunciation": "yáng",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
         "description": "sheep, goat; component form of 羊",
@@ -4284,6 +4607,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -4306,6 +4630,7 @@
       "pronunciation": "yáng",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
         "description": "sheep, goat; component form of 羊",
@@ -4345,6 +4670,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -4367,6 +4693,7 @@
       "pronunciation": "jiù",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
         "description": "mortar; bone joint socket; component form of 臼",
@@ -4406,6 +4733,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -4428,6 +4756,7 @@
       "pronunciation": "jiǎo",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
         "description": "horn; angle, corner; point; 1st lunar mansion, determinative star Spica; component form of 角",
@@ -4474,6 +4803,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -4496,6 +4826,7 @@
       "pronunciation": "zú",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
         "description": "foot; attain, satisfy, enough; component form of 足",
@@ -4535,6 +4866,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -4557,6 +4889,7 @@
       "pronunciation": "fù",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
         "description": "mound; abundant, ample, numerous; component form of 阜",
@@ -4597,6 +4930,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -4619,6 +4953,7 @@
       "pronunciation": "shí",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
         "description": "eat; meal; food; component form of 食",
@@ -4658,6 +4993,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -4680,6 +5016,7 @@
       "pronunciation": "shǒu",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
         "description": "head; first; leader, chief; a poem; component form of 首",
@@ -4720,6 +5057,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -4742,6 +5080,7 @@
       "pronunciation": "jì",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
         "description": "snout; component form of 彐",
@@ -4781,6 +5120,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": null
     },
     {
@@ -4803,6 +5143,7 @@
       "pronunciation": "lóng",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
         "description": "dragon; component form of 龍",
@@ -4840,6 +5181,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": "The current exact Unicode radical identity is family 212 龍, already described through the shared adapter; the supplied bamboo guess is not used."
     },
     {
@@ -4862,6 +5204,7 @@
       "pronunciation": "fēng",
       "missingDescription": false,
       "missingPronunciation": false,
+      "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
         "description": "wind; air; manners, atmosphere; component form of 風",
@@ -4899,6 +5242,7 @@
         "reviewedReadings": null
       },
       "followup": null,
+      "resolution": null,
       "suppliedProposalCheck": "The current exact Unicode radical identity is family 182 風, already described through the shared adapter; no unknown-meaning placeholder is necessary."
     }
   ],

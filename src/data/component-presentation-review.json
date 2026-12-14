@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "review": "importer/data/components/component-completeness-review.json",
+  "records": {
+    "龶": {
+      "recordedRow": [
+        "龶",
+        "",
+        "",
+        "4 strokes · Component",
+        "Common"
+      ],
+      "kind": "component-name",
+      "name": {
+        "text": "青字头",
+        "pinyin": "qīngzìtóu",
+        "source": "CC-CEDICT: 青字頭 / 青字头 [qing1 zi4 tou2]; component name only"
+      },
+      "note": "Expose the attested component name and its pronunciation; standalone lexical pinyin remains empty. No 青 identity, recording or stroke inheritance.",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    "⺊": {
+      "recordedRow": [
+        "⺊",
+        "",
+        "",
+        "Component",
+        "Common"
+      ],
+      "kind": "family-reading",
+      "family": {
+        "id": 25,
+        "heading": "卜",
+        "reading": "bǔ",
+        "meaning": "divination; to divine",
+        "headingRow": [
+          "卜",
+          "bo / bǔ",
+          "fortune telling; prophesy",
+          "2 strokes · Radical #25",
+          "Common"
+        ]
+      },
+      "note": "Use the divination reading and sense for this exact component's family fallback. The standalone 卜 readings, radish senses and original rows remain unchanged.",
+      "sourceUrl": "https://stroke-order.learningweb.moe.edu.tw/dictMean.jsp?ID=21344&la=0"
+    },
+    "𠘨": {
+      "recordedRow": [
+        "𠘨",
+        "",
+        "",
+        "2 strokes · Component",
+        "Common"
+      ],
+      "kind": "family-reading",
+      "family": {
+        "id": 16,
+        "heading": "几",
+        "reading": "jī",
+        "meaning": "small table",
+        "headingRow": [
+          "几",
+          "jǐ",
+          "small table",
+          "2 strokes · Radical #16",
+          "Common"
+        ]
+      },
+      "note": "Use modern jī for the table-family fallback. MOE's revised dictionary also records historical/read-aloud jǐ and spoken jī; retain that source variation and the standalone 几 readings without retuning them.",
+      "alternateSourceUrl": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=5304&word=%3D%E5%87%A0",
+      "sourceUrl": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=21156&la=0&powerMode=0"
+    },
+    "⺀": {
+      "recordedRow": [
+        "⺀",
+        "",
+        "ice",
+        "Component",
+        "Common"
+      ],
+      "kind": "family-qualified-only",
+      "family": {
+        "id": 15,
+        "formKey": "15-1",
+        "heading": "冫",
+        "reading": "bīng",
+        "meaning": "ice",
+        "headingRow": [
+          "冫",
+          "bīng",
+          "ice; Kangxi radical 15",
+          "2 strokes · Radical #15",
+          "Common"
+        ]
+      },
+      "note": "Keep the general two-dot description and no unqualified pronunciation. Ice/bīng applies only to the exact recorded family-15 form selection or an owner whose declared radical resolves that form. Unicode's radical-3 identity stays unchanged.",
+      "sourceUrl": "https://www.unicode.org/charts/PDF/U2E80.pdf"
+    }
+  }
+}
