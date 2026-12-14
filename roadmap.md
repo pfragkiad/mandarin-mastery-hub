@@ -1272,6 +1272,7 @@
 - [x] Investigate the apparent duplicate 会 entry: huì's final sense records Taiwan huǐ, and huǐ is an independently recorded regional reading of that shared meaning; no records or flags deleted.
 
 # Classifier and Cantonese reading entries
+- [x] Apply the same main-translation cleanup to shared detail headings and small grid cards; Cantonese meanings remain available only through the readings form. Verified 呢/千/吨 detail headings and 尼's 呢 small card at 1430/390px; 44 focused tests pass.
 - [x] Keep the readings form on a placeholder until lazy reviewed processing finishes; never show fallback text that changes after opening.
 - [x] Keep explicit CL/classifier notes and Cantonese meanings out of mixed main translations; show each as an additional same-pinyin entry, with Cantonese in red and classifier wording spelled out.
 - [x] Preserve exact readings, recordings, reviewed text and review flags; fail closed when a mixed multi-reading source does not identify the owning pronunciation.

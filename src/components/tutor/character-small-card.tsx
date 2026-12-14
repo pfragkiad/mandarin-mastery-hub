@@ -2,7 +2,7 @@ import { Link } from '@tanstack/react-router';
 import { ChevronRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import type { LibraryEntry } from '@/lib/character-library';
-import { glyphRadicalLinks } from '@/lib/glyph-presentation';
+import { cardMeaning, glyphRadicalLinks } from '@/lib/glyph-presentation';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { catalog, characterAudioRequest } from '@/lib/catalog-store';
 import { kindRankSource, usageOrder, usageRank } from '@/lib/usage-frequency';
@@ -73,7 +73,7 @@ export function CharacterSmallCard({ entry, kind, sameLabel, headerNote, masked 
         {preferences.pinyin && entry.pinyin && <span className="glyph-usage-facts-row">
           <span className="example-pinyin-row">{hasReadingOptions(entry.hanzi, entry.pinyin) ? <MultiReadingSpeakers spoken={entry.hanzi} reading={entry.pinyin} variant="example"/> : <><span className="pinyin">{entry.pinyin}</span><ExamplePronunciation request={characterAudioRequest(entry.hanzi, entry.pinyin)} label={masked ? 'this character' : `character ${entry.hanzi}`}/></>}</span>
         </span>}
-        <SmallGridMeaning text={entry.meaning}/></>}
+        <SmallGridMeaning text={cardMeaning(entry.hanzi, entry.pinyin, entry.meaning)}/></>}
       </span>
     </DetailExampleReference>
     {/* The "Same as …" note exists twice and CSS shows one: in the header when this row's cards

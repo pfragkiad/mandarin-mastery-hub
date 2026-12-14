@@ -2,7 +2,7 @@ import { readCatalog } from '@/test/catalog-fixture';
 import { beforeAll, describe, expect, it } from 'vitest';
 import fs from 'fs';
 import { catalog, groupReadingMeanings, hydrateCatalog, primaryReadings, readingMeaning, readingMeanings, type CatalogData } from './catalog-store';
-import { cardMeaning, cardReadingSplit, primaryReadingMeaning } from './glyph-presentation';
+import { cardMeaning, cardReadingSplit, glyphPresentation, primaryReadingMeaning } from './glyph-presentation';
 import { pairedReadingRows } from './meaning-pointers';
 import { characterMeaning } from './vocabulary-meaning';
 import { libraryEntries } from './character-library';
@@ -66,6 +66,19 @@ describe('meaning for each reading', () => {
     expect(cardMeaning(he[0], he[1], he[2])).toBe('harmony, peace; peaceful, calm');
     // A changed definition invalidates the split: both original readings and the text stay.
     expect(primaryReadingMeaning(row[0], row[1], `${row[2]}; changed`)).toBeUndefined();
+  });
+
+  it.each([
+    ['呢', 'interrogative or emphatic final'],
+    ['千', 'thousand; many, numerous; very'],
+    ['吨', 'metric ton'],
+  ])('keeps %s Cantonese meanings only in readings, not shared detail or small-card meanings', (glyph, expected) => {
+    const row = catalog.characters.find(item => item[0] === glyph);
+    if (!row) throw new Error(`Missing catalogue fixture ${glyph}`);
+    expect(row[2]).toContain('(Cant.)');
+    expect(glyphPresentation(row[0], 'Characters', row[1], row[2]).meaning).toBe(expected);
+    expect(cardMeaning(row[0], row[1], row[2])).toBe(expected);
+    expect(primaryReadings(row[0], row[1]).added).toBeGreaterThan(0);
   });
 
   it('发 and 干 keep every reading, each paired with its own sense and related character', () => {
