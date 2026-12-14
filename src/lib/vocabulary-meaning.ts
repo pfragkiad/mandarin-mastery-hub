@@ -153,13 +153,17 @@ export function uniqueFormSenses(shown: string[], meaning: string): string {
 
 /**
  * What one vocabulary entry leads with on cards, details, small cards and hint rows, and how
- * many further senses its "+N meanings" pill holds. Only word entries without an HSK level
- * (the dictionary import) are shortened: an HSK translation is the short assigned one and
- * stays whole, even when one written word is several HSK cards. Strictly per entry — only the
- * text handed in is read, so 谢 xiè and 谢 Xiè "surname Xie" never share senses.
+ * many further senses its "+N meanings" pill holds. Every word entry (never a phrase or idiom)
+ * leads with its first sense, HSK or not (于 "(of time or place) in; at; on" +2). One exception:
+ * a short HSK-assigned translation whose only further "sense" is a classifier, surname or
+ * variant note (名 "name; classifier for people", 姓 "surname; to be surnamed") stays whole,
+ * because splitting it would hide or reorder half of a two-part gloss. Strictly per entry —
+ * only the text handed in is read, so 谢 xiè and 谢 Xiè "surname Xie" never share senses.
  */
+const SHORT_HSK_GLOSS = /(?:^|;\s*)(?:classifier\b|surname\b|(?:[a-z]+ )?variant of\b)/i;
 export function wordEntryLead(entry: { meaning: string; kind: string; hsk: boolean }): { lead: string; more: number } {
-  return entry.kind === 'word' && !entry.hsk ? leadingSense(entry.meaning) : { lead: entry.meaning, more: 0 };
+  if (entry.kind !== 'word' || entry.hsk && SHORT_HSK_GLOSS.test(entry.meaning)) return { lead: entry.meaning, more: 0 };
+  return leadingSense(entry.meaning);
 }
 /** wordEntryLead for a vocabulary record. */
 export function wordLead(word: Word): { lead: string; more: number } {

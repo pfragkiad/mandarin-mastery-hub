@@ -61,10 +61,12 @@ describe('word entry leads', () => {
     expect(thank && wordLead(thank)).toEqual({ lead: 'to thank', more: 3 });
     expect(surname && wordLead(surname)).toEqual({ lead: 'surname Xie', more: 0 });
   });
-  it('keeps an HSK-assigned translation whole and never shortens phrases', () => {
-    const meaning = 'bag; package; to wrap; classifier for packages';
-    expect(wordEntryLead({ meaning, kind: 'word', hsk: true })).toEqual({ lead: meaning, more: 0 });
-    expect(wordEntryLead({ meaning, kind: 'phrase', hsk: false })).toEqual({ lead: meaning, more: 0 });
-    expect(wordEntryLead({ meaning, kind: 'word', hsk: false })).toEqual({ lead: 'bag; package; to wrap', more: 1 });
+  it('shortens an HSK word with labelled senses (于 +2) but keeps short classifier/surname glosses whole', () => {
+    const yu = '(of time or place) in; at; on; (indicating any indirect relation) to; toward; vis-à-vis; with regard to; for; (indicating a source) from; out of';
+    expect(wordEntryLead({ meaning: yu, kind: 'word', hsk: true })).toEqual({ lead: '(of time or place) in; at; on', more: 2 });
+    const bag = 'bag; package; to wrap; classifier for packages';
+    expect(wordEntryLead({ meaning: bag, kind: 'word', hsk: true })).toEqual({ lead: bag, more: 0 });
+    expect(wordEntryLead({ meaning: 'surname; to be surnamed', kind: 'word', hsk: true }).more).toBe(0);
+    expect(wordEntryLead({ meaning: yu, kind: 'phrase', hsk: false })).toEqual({ lead: yu, more: 0 });
   });
 });
