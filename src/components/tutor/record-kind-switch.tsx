@@ -41,11 +41,9 @@ type Option = { key: string; label: string; note: string; reading: string; curre
 const KIND_LABEL: Record<string, string> = { Characters: 'Character', Components: 'Component', Radicals: 'Radical', word: 'Word', idiom: 'Idiom', phrase: 'Phrase' };
 const AS_SEPARATOR = '~';
 
-/** Menu-only abbreviation: retain the first recorded sense, not the full definition.
- * The shared menu CSS adds another ellipsis if that sense exceeds the available width. */
+/** Keep the recorded description intact: only the menu's two-line clamp may omit text. */
 export function kindOptionMeaning(meaning: string): string {
-  const [first = '', ...remaining] = meaning.split(/;|\s·\s/);
-  return `${first.trim()}${remaining.some(sense => sense.trim()) ? '…' : ''}`;
+  return meaning.trim();
 }
 
 /** What the host card hands its guest: which of the host's tabs exist, the Recall progress the
