@@ -319,3 +319,8 @@ written examples of 17-20 characters remain unchanged.
 grouping words by the recorded pinyin spaces leaves more loose characters than the
 vocabulary alone would; about half look like mis-spaced recorded pinyin to correct at the
 source. Word grouping reads these spaces through `src/lib/phrase-pinyin-align.ts`.
+
+[Source-only etymology variants: historical-status audit request](etymology-variant-historical-audit.md)
+lists all 248 source-only variant forms and their 260 exact record links with empty
+verdict/evidence columns for an external reviewer; no generator, filled in by hand.
+The app may label a form "Historical variant" only from a verified row.
