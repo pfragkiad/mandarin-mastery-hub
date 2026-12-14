@@ -27,7 +27,16 @@ describe("hosted protected Fish audio", () => {
     expect((await handleAdminAccess(new Request(`${origin}/api/admin-access`), env)).status).toBe(
       401,
     );
-    expect((await handleAdminAccess(request, { ADMIN_ACCESS_CODE: "short" })).status).toBe(503);
+    expect((await handleAdminAccess(request, { ADMIN_ACCESS_CODE: "" })).status).toBe(503);
+  });
+
+  it("accepts an exact configured code without obsolete minimum or entropy restrictions", async () => {
+    const fixture = "demo-code-42";
+    const request = new Request(`${origin}/api/admin-access`, {
+      headers: { "X-Admin-Access-Code": fixture },
+    });
+    expect((await handleAdminAccess(request, { ADMIN_ACCESS_CODE: fixture })).status).toBe(200);
+    expect((await handleAdminAccess(request, { ADMIN_ACCESS_CODE: "other-code" })).status).toBe(401);
   });
 
   it("fails closed for missing, invalid, and cross-origin access", async () => {

@@ -12,8 +12,8 @@ export function adminAccessCode(): string | null {
 }
 
 export async function unlockAdmin(code: string): Promise<string | null> {
-  if (!/^[A-Za-z0-9_-]{32,128}$/.test(code))
-    return "Use the 32–128 character admin access code configured for this site.";
+  if (!/^[A-Za-z0-9_-]{1,128}$/.test(code))
+    return "Enter the admin access code configured for this site.";
   try {
     const response = await fetch("/api/admin-access", {
       cache: "no-store",

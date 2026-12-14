@@ -6,7 +6,7 @@ export function serverSecret(env: unknown, name: string): string | undefined {
   return typeof process !== "undefined" ? process.env[name]?.trim() : undefined;
 }
 
-/** Check the shared, high-entropy code without exposing either secret to the browser. */
+/** Verify the configured code exactly without exposing it or enforcing obsolete entropy rules. */
 export async function checkAdminAccess(
   request: Request,
   env: unknown,
@@ -14,13 +14,12 @@ export async function checkAdminAccess(
   const expected = serverSecret(env, "ADMIN_ACCESS_CODE");
   if (
     !expected ||
-    !/^[A-Za-z0-9_-]{32,128}$/.test(expected) ||
-    new Set(expected).size < 12 ||
+    !/^[A-Za-z0-9_-]{1,128}$/.test(expected) ||
     expected === serverSecret(env, "FISH_AUDIO_API_KEY")
   )
     return "unconfigured";
   const actual = request.headers.get("x-admin-access-code") ?? "";
-  if (!/^[A-Za-z0-9_-]{32,128}$/.test(actual)) return "denied";
+  if (!/^[A-Za-z0-9_-]{1,128}$/.test(actual)) return "denied";
   const encoder = new TextEncoder();
   const [a, b] = await Promise.all([
     crypto.subtle.digest("SHA-256", encoder.encode(actual)),
@@ -29,7 +28,7 @@ export async function checkAdminAccess(
   const left = new Uint8Array(a);
   const right = new Uint8Array(b);
   let difference = 0;
-  for (let i = 0; i < left.length; i++) difference |= left[i]! ^ right[i]!;
+  for (let i = 0; i < left.length; i++) difference |= (left[i] ?? 0) ^ (right[i] ?? 0);
   return difference === 0 ? "allowed" : "denied";
 }
 

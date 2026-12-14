@@ -22,4 +22,13 @@ describe("tab-scoped admin access", () => {
     lockAdmin();
     expect(adminAccessCode()).toBeNull();
   });
+
+  it("submits a configured code without the obsolete minimum restriction", async () => {
+    const fixture = "demo-code-42";
+    const fetchMock = vi.fn().mockResolvedValue(new Response("authorized"));
+    vi.stubGlobal("fetch", fetchMock);
+    expect(await unlockAdmin(fixture)).toBeNull();
+    expect(fetchMock).toHaveBeenCalledOnce();
+    expect(adminAccessCode()).toBe(fixture);
+  });
 });

@@ -1255,3 +1255,8 @@
 
 ## Indexed meaning previews
 - [x] Always index the first meaning of multi-entry readings and add a +N more expansion pill; centred numbers and shared left translation edge verified at 1402/390px, indices 1–13 without repetition, single entries plain; preview build OK.
+
+## Neutral admin-access validation
+- [x] Accept the configured access code without the obsolete minimum/entropy restriction.
+- [x] Keep access-code messages neutral and free of character counts; six focused tests and live unlock/lock verification pass.
+- [x] Move Admin access into its own section immediately before License information; verified in Preferences.
