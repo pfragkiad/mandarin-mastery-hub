@@ -1245,3 +1245,7 @@
 - [x] Right-align numbered meaning markers at their periods; verified one- and two-digit markers share an edge.
 - [x] Align translation chevrons directly beneath Close in wide popups and narrow sheets; measured matching axes at 1402/390px.
 - [x] Vertically centre translations and chevrons with each row's pinyin and audio group when side by side; measured centres agree within 0.02px, no preview errors.
+
+## Single-open reading accordion
+- [x] Replace nested translation popups with an inline single-open accordion, preserving single-entry plain text, numbered senses, pills, audio and chevron alignment; verified switching and closing at 1402/390px, 22 focused tests pass and preview build OK.
+- [x] Restore the shared pinyin-to-audio gap without stretching it to fill the label column; all six readings measure 8px in both form sizes, no overflow or runtime errors.
