@@ -7298,6 +7298,14 @@ html:root .translation-qualifier.translation-qualifier .tile-speaker > svg.lucid
 /* Sound chart: secondary-reading marker + readings form under the translation, clickable
    above the card-wide link; the switch sits above the character grid. */
 .sound-secondary-reading { position: relative; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 4px; pointer-events: auto; }
+/* The overview's own recorded reading(s): pinyin beside its speaker, like a card heading. */
+.readings-overview-readings { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+.readings-form .readings-overview-reading .pinyin { font-size: var(--small-card-meaning-size); }
+.readings-overview-reading { display: inline-flex; align-items: center; gap: var(--pronunciation-group-gap); }
+/* Secondary-reading marker: neon red, distinct from the China-red HSK/Cantonese pills. */
+:root { --secondary-reading-ink: oklch(.56 .25 22); }
+:root.dark { --secondary-reading-ink: oklch(.7 .25 22); }
+html:root .sound-secondary-pill.word-hsk-id { color: var(--secondary-reading-ink); border-color: color-mix(in oklab, var(--secondary-reading-ink) 70%, transparent); box-shadow: 0 0 6px color-mix(in oklab, var(--secondary-reading-ink) 45%, transparent), inset 0 0 4px color-mix(in oklab, var(--secondary-reading-ink) 20%, transparent); }
 .sound-reading-filter { display: flex; justify-content: flex-end; margin: 0 0 10px; }
 .readings-form-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .readings-form-heading h3 { margin: 0; padding-right: 0; }
