@@ -120,15 +120,15 @@ export function ScriptForms({ glyph, kind = 'Characters', destination = 'referen
 function scriptFormsSwitchNote(forms: LibraryEntry[], family: ReturnType<typeof componentFamilyGroup>) {
   const missingQualification = forms.slice(1).some(entry => !associationNote(forms[0]!.hanzi, entry.hanzi));
   if (family) {
-    return <>Forms of Kangxi radical #{family.familyId} that share its reading · {catalog.radicalStrokes.source}{forms.some(entry => entry.script === 'Traditional') && missingQualification ? <><br/>No usage qualification is recorded for this pair. That does not prove the forms are interchangeable in every context.</> : null}</>;
+    return <>Forms of Kangxi radical #{family.familyId} that share its reading · {catalog.radicalStrokes.source}{forms.some(entry => entry.script === 'Traditional') && missingQualification ? <><br/>No usage scope or regional note is recorded for this pair. That does not prove the forms are interchangeable in every context.</> : null}</>;
   }
   if (!missingQualification) return null;
-  return <>No usage qualification is recorded for this pair. That does not prove the forms are interchangeable in every context.</>;
+  return <>No usage scope or regional note is recorded for this pair. That does not prove the forms are interchangeable in every context.</>;
 }
 
 /** Provenance of a form group (shown in the SCRIPT/COMPONENT FORMS heading's ⓘ). */
 function ScriptFormsNote({ forms, family }: { forms: LibraryEntry[]; family: ReturnType<typeof componentFamilyGroup> }) {
-  return <>{family ? <>Forms of Kangxi radical #{family.familyId} that share its reading · {catalog.radicalStrokes.source}{forms.some(entry => entry.script === 'Traditional') ? <><br/>Simplified ↔ traditional links · {VARIANT_LINK_SOURCE}</> : null}</> : <>Simplified ↔ traditional links · {VARIANT_LINK_SOURCE}{forms.slice(1).some(entry => !associationNote(forms[0]!.hanzi, entry.hanzi)) && <><br/>No usage qualification is recorded for this pair. That does not prove the forms are interchangeable in every context.</>}</>}</>;
+  return <>{family ? <>Forms of Kangxi radical #{family.familyId} that share its reading · {catalog.radicalStrokes.source}{forms.some(entry => entry.script === 'Traditional') ? <><br/>Simplified ↔ traditional links · {VARIANT_LINK_SOURCE}</> : null}</> : <>Simplified ↔ traditional links · {VARIANT_LINK_SOURCE}{forms.slice(1).some(entry => !associationNote(forms[0]!.hanzi, entry.hanzi)) && <><br/>No usage scope or regional note is recorded for this pair. That does not prove the forms are interchangeable in every context.</>}</>}</>;
 }
 
 /** Hanzi of a form-switch tile. In Recall the glyph stays on its tile but carries the same

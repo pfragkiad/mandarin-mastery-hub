@@ -1326,3 +1326,5 @@
 - [x] Audit request written: reports/etymology-variant-historical-audit.md (248 forms, 260 links).
 - [x] Non-selectable tile for source-only variant forms on the detail card (owner commit 1a730dc6): "Traditional variant" (kTraditionalVariant) / "Unicode variant" (kZVariant), "Not in catalogue"; checked 为 and 值.
 - [ ] "Historical variant" label only from verified rows of the audit file. Blocked: owner is running the audit.
+- [x] Searching 爲 (and the other source-only variants) finds the linked records in Glyphs search and Search everything.
+- [x] Reword the pair note: "No usage scope or regional note is recorded for this pair…" everywhere it appears.

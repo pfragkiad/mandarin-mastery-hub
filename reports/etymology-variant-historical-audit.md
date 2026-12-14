@@ -41,6 +41,16 @@ Rules:
 6. Do not change catalogue records, readings, meanings, IDS, geometry or the etymology
    handoff; return this file (or a JSON/CSV with the same columns) with the columns filled.
 
+## Region / standard information (not held today)
+
+The repository stores only `Unihan_Variants.txt` for these forms: variant links
+(`kTraditionalVariant`, `kZVariant`, `kSemanticVariant` with dictionary tags such as
+`<kHKGlyph`). It holds no regional-standard or Kangxi data. If region/standard labels are
+wanted (e.g. Taiwan standard vs Kangxi form), the reviewer may add them in the Note column
+from Unihan `kIRG_TSource` / `kIRG_HSource` / `kIRG_JSource` / `kIRG_KSource` /
+`kIRG_GSource` (Unihan_IRGSources.txt) and `kKangXi` / `kIRGKangXi`
+(Unihan_DictionaryIndices.txt), citing the exact field and value.
+
 ## How the app will use the result
 
 - `historical` → non-selectable white tile labelled "Historical variant".
