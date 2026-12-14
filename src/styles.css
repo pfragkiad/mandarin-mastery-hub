@@ -4615,7 +4615,9 @@ html .game-setup :is(.filter-select, .saved-filter-toggle) { height: var(--game-
 /* Pinyin starts level with the top of the box(es) and the translation follows it with the
    same row gap as the stacked layout. Two intrinsic rows size a spanning tile only once;
    the outer card's body track absorbs taller neighbours without moving the tile down. */
-.library-page .word-card .word-open .pinyin { grid-column: 2; grid-row: 1; align-self: start; margin: 0; }
+/* Only the card's outer reading row occupies a grid track. Nested pinyin in paired
+   readings stays centred by its shared flex row, alongside its audio capsule. */
+.library-page .word-card .word-open > .word-character > .pinyin { grid-column: 2; grid-row: 1; align-self: start; margin: 0; }
 .library-page .word-card .word-open :is(.word-meaning, .catalog-entry-meaning) { grid-column: 2; grid-row: 2; align-self: start; margin: 0; }
 .library-page .word-card .word-open .tile-hanzi-row { --forms: var(--forms-per-row, 1); flex-wrap: nowrap; gap: var(--form-gap); max-width: none; }
 .library-page .word-card .word-open .tile-hanzi-row:has(> .tile-form:nth-child(7)) { flex-wrap: wrap; }
@@ -4626,7 +4628,7 @@ html .game-setup :is(.filter-select, .saved-filter-toggle) { height: var(--game-
 .library-page .word-card .word-open:not([data-stacked]) { row-gap: 2px; }
 .library-page .word-card .word-open[data-stacked] :is(.tile-hanzi-row, .word-hanzi-tile) { grid-column: 1; grid-row: 1; margin-bottom: calc(var(--grid-card-inner-gap) + var(--grid-card-copy-overhang)); }
 .library-page .word-card .word-open[data-stacked] .tile-hanzi-row { width: 100%; font-size: min(1em, calc((100cqi - (var(--forms) - 1) * var(--form-gap)) / var(--forms) / var(--form-ratio))); }
-.library-page .word-card .word-open[data-stacked] .pinyin { grid-column: 1; grid-row: 2; align-self: auto; }
+.library-page .word-card .word-open[data-stacked] > .word-character > .pinyin { grid-column: 1; grid-row: 2; align-self: auto; }
 .library-page .word-card .word-open[data-stacked] :is(.word-meaning, .catalog-entry-meaning) { grid-column: 1; grid-row: 3; }
 /* Compact: a little more room beside the boxes so their corner 部/繁 stamps clear the pinyin. */
 .library-page .word-card .word-open:has(.tile-form) { column-gap: 16px; }
