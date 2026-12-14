@@ -73,7 +73,7 @@ export function DrawingBoard({ entry, last = false, onFinish, onSettle, restored
   const initialSnapshot = useRef(restored);
   const prompt = entry.word ?? entry;
   const request = { ...characterAudioRequest(prompt.hanzi, prompt.pinyin), audio: entry.word?.audio ?? null };
-  const audioAvailable = usePronunciationAvailability(audioCandidates(request).some(candidate => candidate.kind === 'recording'), prompt.pinyin);
+  const audioAvailable = usePronunciationAvailability(audioCandidates(request).some(candidate => candidate.kind === 'recording'), prompt.pinyin, request.text);
 
   useEffect(() => {
     const node = target.current; if (!node) return;

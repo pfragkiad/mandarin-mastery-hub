@@ -8,10 +8,10 @@ describe('Record detail heading', () => {
   it('starts full facts folded by default and toggles them without changing the card face', () => {
     const { getByRole, queryByText } = render(<RecordDetailTitle hanzi="很" metadataSummary={<span>Written #88</span>} metadataDetails={<dl><dt>Stroke count</dt><dd>9</dd></dl>}/>);
     expect(queryByText('Stroke count')).toBeNull();
-    fireEvent.click(getByRole('button', { name: 'Details' }));
+    fireEvent.click(getByRole('button', { name: 'Facts' }));
     expect(queryByText('Stroke count')).not.toBeNull();
-    expect(getByRole('button', { name: 'Details' }).getAttribute('aria-expanded')).toBe('true');
-    fireEvent.click(getByRole('button', { name: 'Details' }));
+    expect(getByRole('button', { name: 'Facts' }).getAttribute('aria-expanded')).toBe('true');
+    fireEvent.click(getByRole('button', { name: 'Facts' }));
     expect(queryByText('Stroke count')).toBeNull();
   });
 
@@ -19,7 +19,7 @@ describe('Record detail heading', () => {
     const props = { hanzi: '很', metadataSummary: <span>Written #88</span>, metadataDetails: <dl><dt>Stroke count</dt><dd>9</dd></dl> };
     const { rerender, queryByText, getByRole } = render(<RecordDetailTitle {...props}/>);
     expect(queryByText('Stroke count')).toBeNull();
-    fireEvent.click(getByRole('button', { name: 'Details' }));
+    fireEvent.click(getByRole('button', { name: 'Facts' }));
     expect(queryByText('Stroke count')).not.toBeNull();
     rerender(<RecordDetailTitle {...props} hanzi="好"/>);
     expect(queryByText('Stroke count')).toBeNull();

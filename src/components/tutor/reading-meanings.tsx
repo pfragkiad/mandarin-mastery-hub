@@ -1,10 +1,14 @@
 import { useLayoutEffect, useRef, type ReactNode } from 'react';
+import { ChevronDown } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
+import { samePinyinGroups } from '@/lib/reading-groups';
 import { MeaningText } from './meaning-text';
 import { PointedParts } from './pointed-meaning';
 import type { MeaningPart } from '@/lib/meaning-pointers';
 import { groupReadingMeanings } from '@/lib/catalog-store';
 
-// Rows of the detail card's Advanced drawer for a character whose dictionary meaning has an
+// Rows of the shared All readings popup for a character whose dictionary meaning has an
 // owner-reviewed split by reading (了: le "particle of completed action", liǎo "to finish;
 // to understand"). Purpose: never pair one reading with another reading's sense, while cards
 // and the detail heading keep only the primary reading and original translation.
@@ -12,10 +16,10 @@ import { groupReadingMeanings } from '@/lib/catalog-store';
 // meanings (catalog-store readingMeanings, which fails closed to the combined meaning).
 // An item may carry `parts` (meaningPointers for that reading) to add "→ 幹" links to
 // senses owned by a related character. `speaker(reading)` renders that exact reading's own
-// audio right after its pinyin. Readings sharing one meaning (发 fà / fǎ "hair") share one row.
+// audio right after its pinyin. Popup rows group exact pinyin; each translation opens its full recorded meanings.
 // No React state: a DOM measurement publishes the widest pinyin + audio label so every
 // translation starts at one shared edge.
-export function ReadingMeanings({ items, speaker, className }: { items: { reading: string; meaning: string; parts?: MeaningPart[] | null }[]; speaker?: ((reading: string) => ReactNode) | undefined; className?: string | undefined }) {
+export function ReadingMeanings({ items, speaker, className, translationPopup = false }: { items: { reading: string; meaning: string; parts?: MeaningPart[] | null }[]; speaker?: ((reading: string) => ReactNode) | undefined; className?: string | undefined; translationPopup?: boolean }) {
   const ref = useRef<HTMLDivElement>(null);
   useLayoutEffect(() => {
     const element = ref.current;
@@ -40,6 +44,17 @@ export function ReadingMeanings({ items, speaker, className }: { items: { readin
     void document.fonts?.ready.then(measure);
     return () => observer?.disconnect();
   });
+  if (translationPopup) return <div className="reading-meanings readings-popup-list">
+    {samePinyinGroups(items).map(group => <div className="reading-meaning" key={group.reading}>
+      <span className="reading-meaning-label"><span className="reading-meaning-reading"><span className="pinyin" lang="zh-Latn-pinyin">{group.reading}</span>{speaker?.(group.reading)}</span></span>
+      <Popover>
+        <PopoverTrigger asChild><Button variant="ghost" className="reading-translation-trigger" aria-label={`Translations for ${group.reading}`}><span><MeaningText text={(group.items[0]?.meaning ?? '').split(';')[0] ?? ''}/></span><ChevronDown/></Button></PopoverTrigger>
+        <PopoverContent className="source-info-popover reading-translation-popover" align="start" onClick={event => event.stopPropagation()}>
+          <div className="hint-rows">{group.items.map((item, index) => <p key={index}>{item.parts ? <PointedParts parts={item.parts}/> : <MeaningText text={item.meaning}/>}</p>)}</div>
+        </PopoverContent>
+      </Popover>
+    </div>)}
+  </div>;
   return <div ref={ref} className={`reading-meanings pointed-meaning${className ? ` ${className}` : ''}`}>
     {groupReadingMeanings(items).map(({ readings, first: item }) => <span key={readings.join('/')} className="reading-meaning">
       <span className="reading-meaning-label">{readings.map(reading => <span key={reading} className="reading-meaning-reading"><span className="pinyin" lang="zh-Latn-pinyin">{reading}</span>{speaker?.(reading)}</span>)}</span>

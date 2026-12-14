@@ -1750,7 +1750,7 @@ function PracticeTitleGlyphs({ text, word, pairing, isWord }: { text: string; wo
 function WordReading({ word, pinyin, onError }: { word: (typeof words)[number] | undefined; pinyin?: ReactNode; onError: (failed: boolean) => void }) {
   const { preferences } = useWorkspace();
   const request = word ? { ...characterAudioRequest(word.hanzi, word.pinyin), audio: word.audio ?? null } : null;
-  const available = usePronunciationAvailability(Boolean(request && audioCandidates(request).some(candidate => candidate.kind === 'recording')), word?.pinyin);
-  if (!word) return null;
-  return <><span className="pinyin">{pinyin ?? word.pinyin}</span><Button variant="ghost" size="icon" className={`practice-listen${available ? '' : ' audio-tts-only'}`} disabled={!available} aria-label={available ? `Listen to ${word.hanzi}` : `No audio available for ${word.hanzi}`} title={available ? 'Listen to pronunciation' : undefined} onClick={async () => onError(Boolean(audioMessage(await playPronunciation(request!, preferences.slow))))}><Volume2/></Button></>;
+  const available = usePronunciationAvailability(Boolean(request && audioCandidates(request).some(candidate => candidate.kind === 'recording')), word?.pinyin, request?.text);
+  if (!word || !request) return null;
+  return <><span className="pinyin">{pinyin ?? word.pinyin}</span><Button variant="ghost" size="icon" className={`practice-listen${available ? '' : ' audio-tts-only'}`} disabled={!available} aria-label={available ? `Listen to ${word.hanzi}` : `No audio available for ${word.hanzi}`} title={available ? 'Listen to pronunciation' : undefined} onClick={async () => onError(Boolean(audioMessage(await playPronunciation(request, preferences.slow))))}><Volume2/></Button></>;
 }

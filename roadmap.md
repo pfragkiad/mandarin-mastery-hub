@@ -1229,3 +1229,8 @@
 
 ## Primary reading only on cards
 - [x] Cards, small cards, hints, Start cards, search results and detail headings show only the original reading(s) and translation; added readings are counted in a shared "+N readings" badge and listed in the detail card's Advanced drawer (closed by default). Multi-entry card spans and row layouts removed.
+
+## Reading popups and audio eligibility
+- [x] Replace Advanced with the shared larger +N readings popup, using a bottom sheet when space is narrow; retain the collapsed Facts drawer. Verified 和 at 1551px and 390px.
+- [x] Group same-pinyin meanings behind their translation popup with one speaker; exact tone grouping test and wide/narrow translation interactions pass.
+- [x] Restrict Fish Audio to missing multi-character recordings and remove all learner-facing Fish Audio hints; 64 focused tests pass, live exact-character playback made no Fish request.

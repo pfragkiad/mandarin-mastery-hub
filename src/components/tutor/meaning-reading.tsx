@@ -14,7 +14,7 @@ export function MeaningReading({ reading, glyph }: { reading: string; glyph: str
   const word = items.find(item => item.hanzi === glyph && pinyinNumbered(item.pinyin) === pinyinNumbered(reading) && item.audio);
   const request = { ...characterAudioRequest(glyph || reading, reading), audio: word?.audio ?? null };
   const hasRecording = recordingCandidates(request).length > 0;
-  const available = usePronunciationAvailability(hasRecording, reading);
+  const available = usePronunciationAvailability(hasRecording, reading, request.text);
   return <span className="meaning-reading pinyin"> ({reading}<TileSpeaker
     available={available} hasRecording={hasRecording} label={`Listen to ${glyph ? `${glyph} ${reading}` : reading}`}
     unavailableLabel={`No audio available for ${reading}`} title={hasRecording ? 'Listen · Recording' : 'Mandarin speech · no recording'}

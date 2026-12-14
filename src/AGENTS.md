@@ -5,4 +5,6 @@
 - Characters outside every Google Fonts slice (radical forms like ⺝, Kangxi/stroke symbols, rarer Ext-A/B parts) come from per-style 'Tutor … Extras' faces built by scripts/build-supplement-fonts.py, listed right after each Google family; their ranges exclude what Google serves, so breakdown parts never fall back to the system font. Rebuild when the data gains such characters.
 - One display size: no density preference, root size attribute or size branches in components (why: Compact was retired by the owner). In styles.css, rules prefixed `html:root` are the standard sizes; keep the prefix, it preserves their priority over the plainer rules they refine.
 
-- Added readings never change a card's layout: MultiReadingSpeakers trims every surface to the record's original readings (catalog-store primaryReadings, fail closed) and appends the shared MoreReadingsBadge; ReadingMeanings renders the per-reading rows only inside the detail heading's Advanced drawer, so no card spans extra grid tracks.
+- Added readings never change a card's layout: MultiReadingSpeakers trims every surface to the record's original readings (catalog-store primaryReadings, fail closed) and appends the shared MoreReadingsBadge; ReadingsPopup renders exact-pinyin grouped translations behind the shared count pill (bottom sheet when its readable width cannot fit), so no card spans extra grid tracks.
+
+- Audio eligibility and status messages stay in audio.ts; multi-character callers pass spoken text into usePronunciationAvailability, so single-syllable controls never promise Fish playback.

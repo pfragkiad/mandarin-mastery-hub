@@ -138,7 +138,7 @@ export function WordDetailContent({ word, onNavigate, rankSource, guest }: { wor
   const request = { ...characterAudioRequest(word.hanzi, word.pinyin), audio: word.audio ?? null };
   const source = audioCandidates(request)[0]?.label ?? 'Browser TTS';
   const hasRecording = audioCandidates(request).some(c => c.kind === 'recording');
-  const audioAvailable = usePronunciationAvailability(hasRecording, word.pinyin);
+  const audioAvailable = usePronunciationAvailability(hasRecording, word.pinyin, request.text);
   const { saved, toggleSaved, preferences, wordFrequencyVersion, ensureWordFrequency } = useWorkspace();
   const isWordRecord = vocabularyKind(word) === 'word';
   useEffect(() => { if (isWordRecord) ensureWordFrequency(); }, [isWordRecord, ensureWordFrequency]);
@@ -295,7 +295,7 @@ export function WordCard({ word, list = false, initiallyOpen = false, open: cont
   const request = { ...characterAudioRequest(word.hanzi, word.pinyin), audio: word.audio ?? null };
   const source = audioCandidates(request)[0]?.label ?? 'Browser TTS';
   const hasRecording = audioCandidates(request).some(c => c.kind === 'recording');
-  const audioAvailable = usePronunciationAvailability(hasRecording, word.pinyin);
+  const audioAvailable = usePronunciationAvailability(hasRecording, word.pinyin, request.text);
   const { saved, toggleSaved, preferences, wordFrequencyVersion } = useWorkspace();
   const activeWordSource = rankSource ?? defaultWordRankSource(preferences.wordRankSource);
   const bookmarked = saved.includes(word.id);

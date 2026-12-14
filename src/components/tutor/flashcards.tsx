@@ -298,7 +298,7 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
   const lastCard = Boolean(card && deck && deck.length > 1 && index === deck.length - 1);
   const request = { ...characterAudioRequest(card?.hanzi ?? '', card?.pinyin), audio: card?.audio ?? null };
   const source = audioCandidates(request)[0]?.label;
-  const audioAvailable = usePronunciationAvailability(audioCandidates(request).some(candidate => candidate.kind === 'recording'), card?.pinyin);
+  const audioAvailable = usePronunciationAvailability(audioCandidates(request).some(candidate => candidate.kind === 'recording'), card?.pinyin, request.text);
 
   const uniqueMissed = [...new Map(missed.map(m => [m.id, m])).values()];
   const kept = uniqueMissed.filter(m => !session.skipped.includes(m.id));

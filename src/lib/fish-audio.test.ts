@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { audioCandidates, audioMessage, playPronunciation, setTtsEngine } from "./audio";
+import { audioCandidates, audioMessage, playPronunciation, setTtsEngine, fishEligible, ttsAvailable } from "./audio";
 
 describe("Fish pronunciation", () => {
   afterEach(() => {
@@ -53,7 +53,7 @@ describe("Fish pronunciation", () => {
     expect(JSON.parse(fetchMock.mock.calls[0]?.[1].body)).toEqual({ text: "你好" });
   });
 
-  it("falls back to the device voice and reports a Fish failure", async () => {
+  it("falls back to the device voice without a learner-facing service warning", async () => {
     const fetchMock = vi
       .fn()
       .mockResolvedValueOnce(
@@ -87,8 +87,31 @@ describe("Fish pronunciation", () => {
       candidate: { label: "Browser TTS" },
       warning: "fish-failed",
     });
-    expect(audioMessage(result)).toContain("device Mandarin voice");
+    expect(audioMessage(result)).toBeNull();
     expect(synth.speak).toHaveBeenCalledOnce();
+  });
+
+  it("never sends a single syllable to Fish, even with punctuation", async () => {
+    const fetchMock = vi.fn().mockResolvedValue(new Response("configured", { headers: { "Content-Type": "text/plain" } }));
+    vi.stubGlobal("fetch", fetchMock);
+    const synth = { getVoices: () => [{ lang: "zh-CN" }], addEventListener() {}, cancel() {}, resume() {}, speak: vi.fn(), speaking: false, pending: false, paused: false };
+    vi.stubGlobal("speechSynthesis", synth);
+    vi.stubGlobal("SpeechSynthesisUtterance", class { constructor(public text: string) {} });
+    setTtsEngine("fish");
+    await vi.waitFor(() => expect(audioCandidates({ text: "你好" })[0]?.label).toBe("Fish Audio"));
+    fetchMock.mockClear();
+    expect(fishEligible("和！")).toBe(false);
+    expect(fishEligible("你好")).toBe(true);
+    expect(audioCandidates({ text: "和", reading: "hé" })[0]?.label).toBe("Browser TTS");
+    expect(await playPronunciation({ text: "和", reading: "hé" })).toMatchObject({ ok: true, candidate: { label: "Browser TTS" } });
+    expect(fetchMock).not.toHaveBeenCalled();
+    expect(synth.speak).toHaveBeenCalledOnce();
+    expect(ttsAvailable("和")).toBe(true);
+  });
+
+  it("never displays Fish failure or invalid-text diagnostics", () => {
+    expect(audioMessage({ ok: false, candidate: null, reason: "fish-failed", canUseTts: false })).toBeNull();
+    expect(audioMessage({ ok: false, candidate: null, reason: "fish-invalid-text", canUseTts: false })).toBeNull();
   });
 
   it("uses the device voice when the local Fish proxy is not configured", async () => {

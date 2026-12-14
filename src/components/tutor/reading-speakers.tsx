@@ -2,11 +2,12 @@ import { AudioControlGroup } from './audio-control-group';
 import { Fragment, useState } from 'react';
 import { Volume2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { characterRecording, playCharacter, primaryReadings } from '@/lib/catalog-store';
+import { characterRecording, playCharacter, primaryReadings, readingMeanings } from '@/lib/catalog-store';
 import { useWorkspace } from './workspace';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { TileSpeaker } from './tile-speaker';
 import { SoundChartLink } from './sound-chart-link';
+import { ReadingsPopup } from './readings-popup';
 
 // One speaker per recorded reading of a glyph ("liào / liǎo" → liào 🔊 / liǎo 🔊).
 // Purpose: a glyph whose catalogue reading joins several readings with " / " never plays
@@ -46,11 +47,14 @@ export function GlyphReadingSpeaker({ spoken, reading, variant, onError }: { spo
   return <>{control}{!onError && error && <span role="status" className="example-audio-error">{error}</span>}</>;
 }
 
-/** "+5 readings": how many reviewed readings a card leaves out. One shared badge for every
- *  card, hint and breakdown row; the readings themselves live in the detail card's Advanced drawer. */
-export function MoreReadingsBadge({ count }: { count: number }) {
+/** Shared count opens exact per-reading translations instead of extending the record card. */
+export function MoreReadingsBadge({ count, spoken, reading, chartFrom, onError }: { count: number; spoken: string; reading: string; chartFrom?: string | undefined; onError?: ((message: string | null) => void) | undefined }) {
   if (count < 1) return null;
-  return <span className="more-readings-badge" title={`${count} more ${count === 1 ? 'reading' : 'readings'} in the Advanced section of the detail card`}>+{count} {count === 1 ? 'reading' : 'readings'}</span>;
+  const items = readingMeanings(spoken);
+  // An ambiguous/contextual component reading must never borrow lexical translations.
+  const parts = splitReadings(reading);
+  if (!items || items.length !== parts.length || items.some(item => !parts.includes(item.reading))) return <span className="more-readings-badge">+{count} {count === 1 ? 'reading' : 'readings'}</span>;
+  return <ReadingsPopup count={count} glyph={spoken} items={items} speaker={each => <AudioControlGroup><GlyphReadingSpeaker spoken={spoken} reading={each} variant="tile" onError={onError}/>{chartFrom && <SoundChartLink reading={each} from={chartFrom} variant="tile"/>}</AudioControlGroup>}/>;
 }
 
 /** "reading 🔊 / reading 🔊": every primary reading beside its own speaker. `prefix` (e.g. "Name · ")
@@ -72,6 +76,6 @@ export function MultiReadingSpeakers({ spoken, reading, variant, textClassName =
           : <GlyphReadingSpeaker spoken={spoken} reading={part} variant={variant} onError={onError}/>}
       </span>
     </Fragment>)}
-    <MoreReadingsBadge count={primary.added}/>
+    <MoreReadingsBadge count={primary.added} spoken={spoken} reading={reading} chartFrom={chartFrom} onError={onError}/>
   </span>;
 }
