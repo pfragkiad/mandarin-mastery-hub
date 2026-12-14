@@ -7,6 +7,7 @@ import { MeaningText } from './meaning-text';
 import { PointedParts } from './pointed-meaning';
 import type { MeaningPart } from '@/lib/meaning-pointers';
 import { groupReadingMeanings } from '@/lib/catalog-store';
+import { hasMultipleTranslationSenses, translationSenses } from '@/lib/translation-senses';
 
 // Rows of the shared All readings popup for a character whose dictionary meaning has an
 // owner-reviewed split by reading (了: le "particle of completed action", liǎo "to finish;
@@ -47,12 +48,14 @@ export function ReadingMeanings({ items, speaker, className, translationPopup = 
   if (translationPopup) return <div className="reading-meanings readings-popup-list">
     {samePinyinGroups(items).map(group => <div className="reading-meaning" key={group.reading}>
       <span className="reading-meaning-label"><span className="reading-meaning-reading"><span className="pinyin" lang="zh-Latn-pinyin">{group.reading}</span>{speaker?.(group.reading)}</span></span>
-      <Popover>
+      {hasMultipleTranslationSenses(group.items) ? <Popover>
         <PopoverTrigger asChild><Button variant="ghost" className="reading-translation-trigger" aria-label={`Translations for ${group.reading}`}><span><MeaningText text={(group.items[0]?.meaning ?? '').split(';')[0] ?? ''}/></span><ChevronDown/></Button></PopoverTrigger>
         <PopoverContent className="source-info-popover reading-translation-popover" align="start" onClick={event => event.stopPropagation()}>
-          <div className="hint-rows">{group.items.map((item, index) => <p key={index}>{item.parts ? <PointedParts parts={item.parts}/> : <MeaningText text={item.meaning}/>}</p>)}</div>
+          {/* Number only recorded semicolon boundaries; exact sense pointers retain their
+              own links and embedded pronunciations continue using the shared speaker. */}
+          <ol className="translation-senses">{group.items.flatMap(item => translationSenses(item.meaning).map(text => ({ text, pointer: item.parts?.find(part => part.text === text) }))).map(({ text, pointer }, index) => <li key={index}>{pointer ? <PointedParts parts={[pointer]} qualifierPills/> : <MeaningText text={text} qualifierPills/>}</li>)}</ol>
         </PopoverContent>
-      </Popover>
+      </Popover> : <span>{group.items[0]?.parts ? <PointedParts parts={group.items[0].parts} qualifierPills/> : <MeaningText text={group.items[0]?.meaning ?? ''} qualifierPills/>}</span>}
     </div>)}
   </div>;
   return <div ref={ref} className={`reading-meanings pointed-meaning${className ? ` ${className}` : ''}`}>

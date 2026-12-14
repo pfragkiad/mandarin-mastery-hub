@@ -13,12 +13,12 @@ import type { MeaningPart } from '@/lib/meaning-pointers';
 // "→ 乾" marker without a link, for grid tiles whose whole face is already a button (no nested
 // interactive content). PointedMeaning is the
 // single-line heading.
-export function PointedParts({ parts, plain = false }: { parts: MeaningPart[]; plain?: boolean }) {
+export function PointedParts({ parts, plain = false, qualifierPills = false }: { parts: MeaningPart[]; plain?: boolean; qualifierPills?: boolean }) {
   return <>{parts.map((part, index) => {
     const target = part.related ? libraryEntries('Characters').find(entry => entry.hanzi === part.related) : undefined;
     return <span key={index}>
       {index > 0 && '; '}
-      <MeaningText text={part.text}/>
+      <MeaningText text={part.text} qualifierPills={qualifierPills}/>
       {target && plain && <> <span className={`meaning-pointer${target.script === 'Traditional' ? ' traditional-character' : ''}`} title={`This sense belongs to ${target.hanzi}`}>→ <span lang="zh-CN">{target.hanzi}</span></span></>}
       {target && !plain && <> <Link to="/characters" search={{ tab: 'Characters', id: target.id }} resetScroll={false} className={`meaning-pointer${target.script === 'Traditional' ? ' traditional-character' : ''}`} title={`This sense belongs to ${target.hanzi} — open its card`} aria-label={`"${part.text}" belongs to ${target.hanzi}, open its card`}>→ <span lang="zh-CN">{target.hanzi}</span></Link></>}
     </span>;

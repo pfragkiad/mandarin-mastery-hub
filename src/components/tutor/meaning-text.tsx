@@ -2,6 +2,7 @@ import { vocabularyData } from '@/lib/data-contract';
 import { parsePinyin, toneMark } from '@/lib/pinyin-guide';
 import { MeaningReading } from './meaning-reading';
 import { Fragment } from 'react';
+import { translationQualifier } from '@/lib/translation-senses';
 
 /** Display-only conversion of explicitly numbered dictionary readings. Unsupported
  * bracket content stays literal; no reading is derived from a neighbouring glyph. */
@@ -64,11 +65,14 @@ export function trimTranslationPeriod(text: string): string {
  * Form descriptions and parenthesised spans render italic; surrounding meanings stay upright.
  * `sentence` keeps a full-sentence translation (example sentences) exactly as recorded.
  */
-export function MeaningText({ text, sentence = false }: { text: string; sentence?: boolean }) {
-  return <>{meaningParts(sentence ? text : trimTranslationPeriod(text)).map((part, index) => {
-    const content = meaningReadings(part).map((piece, i) => piece.reading
+export function MeaningText({ text, sentence = false, qualifierPills = false }: { text: string; sentence?: boolean; qualifierPills?: boolean }) {
+  const parts = meaningParts(sentence ? text : trimTranslationPeriod(text));
+  return <>{parts.map((part, index) => {
+    const qualifier = qualifierPills ? translationQualifier(part, parts.slice(0, index).join('')) : null;
+    const content = meaningReadings(qualifier ?? part).map((piece, i) => piece.reading
       ? <MeaningReading key={i} reading={piece.reading} glyph={piece.glyph ?? ''}/>
       : piece.text);
+    if (qualifier !== null) return <span key={index} className="word-hsk-id phrase-style-pill translation-qualifier">{content}</span>;
     return /^component form of/i.test(part) || /^[（(]/.test(part)
       ? <em key={index} className="italic">{content}</em>
       : <Fragment key={index}>{content}</Fragment>;

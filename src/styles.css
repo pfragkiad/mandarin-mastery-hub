@@ -7235,6 +7235,13 @@ html:root button.reading-translation-trigger[data-ui-button] { min-width: 0; hei
 .reading-translation-trigger > svg { flex: none; width: 14px; height: 14px; }
 .reading-translation-popover { width: min(420px, calc(100vw - 32px)); max-width: min(420px, calc(100vw - 32px)); }
 .reading-translation-popover p { margin: 0; font-size: var(--small-card-meaning-size); line-height: var(--small-card-meaning-line); }
+.translation-senses { margin: 0; padding-left: 26px; list-style: decimal; font-size: var(--small-card-meaning-size); line-height: var(--small-card-meaning-line); }
+.translation-senses > li { padding-left: 6px; margin-block: 10px; }
+.translation-senses > li:first-child { margin-top: 0; }
+.translation-senses > li:last-child { margin-bottom: 0; }
+.translation-senses > li::marker { color: var(--muted-foreground); }
+/* Reuse the recorded-style pill, keeping longer source labels readable on narrow forms. */
+html:root .translation-qualifier.word-hsk-id { display: inline; white-space: normal; font-weight: 500; font-style: normal; letter-spacing: 0; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 @container (max-width: 350px) { .readings-popup-list .reading-meaning { grid-template-columns: minmax(0, 1fr); row-gap: 6px; } .readings-popup-list .reading-meaning-label { max-width: 100%; } }
 
 .readings-form-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }

@@ -1234,3 +1234,8 @@
 - [x] Replace Advanced with the shared larger +N readings popup, using a bottom sheet when space is narrow; retain the collapsed Facts drawer. Verified 和 at 1551px and 390px.
 - [x] Group same-pinyin meanings behind their translation popup with one speaker; exact tone grouping test and wide/narrow translation interactions pass.
 - [x] Restrict Fish Audio to missing multi-character recordings and remove all learner-facing Fish Audio hints; 64 focused tests pass, live exact-character playback made no Fish request.
+
+## Detailed translation format
+- [x] Show semicolon-separated meanings as a numbered list with existing-style usage-label pills; exact meanings, character links and embedded audio preserved; verified 和 at 1402/390px with no errors or overflow.
+- [x] Apply pills only to labels at the start of a semicolon-separated entry, never to notes within an entry; live literary/math labels and inline Taiwan pronunciation verified.
+- [x] Show single translation entries directly without a dropdown; verified hú directly and hé's numbered popup at both widths; 43 focused tests pass and preview build OK.
