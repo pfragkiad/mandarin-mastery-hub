@@ -1351,7 +1351,7 @@
 - [x] First meaning + "+N meanings" pill on radical and component grid cards, small cards, hint rows and breakdown rows; search, finder and flashcards use the same text. Word cards keep their own entry.
 - [x] Component forms with their own translation (⺗ "heart; mind; soul") show it; forms without keep the family's (owner's answer).
 - [x] All small cards show the primary entry and the primary reading (owner, 22:34): audited; character, component, radical and word small cards, hint rows and breakdown rows share the lead + primary reading. Sound chart cards keep the reading of their sound; the graphical "structural variant of" sentence keeps its approved wording.
-- [x] Vite/zod check: build OK here on vite 8.4.2 and zod 4.6.7, lock files consistent; nothing downgraded (owner told).
+- [x] Vite/zod check: removed the template's obsolete Rolldown 1.2.1 override, which conflicted with Vite 8.4.2's required ~1.4.0 and caused InvalidArg / optimizeModulePreloadRelativePaths; bun/npm locks now select 1.4.0, repeated preview builds and the Vitest path pass, zod 4.6.7 unchanged.
 
 ## Sound-specific main meaning (2026-12-14)
 - [x] Sound chart cards keep the exact sound being browsed and show that reading’s first/main meaning, including secondary readings, with the usual further-meaning pill; 乐 yuè shows “music” +1 meaning, never lè’s “happy” (browser and 21 targeted tests).
