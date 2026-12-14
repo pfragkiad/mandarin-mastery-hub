@@ -1,11 +1,11 @@
-import { useLayoutEffect, useRef, type ReactNode } from 'react';
+import { Fragment, useLayoutEffect, useRef, type ReactNode } from 'react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import { samePinyinGroups } from '@/lib/reading-groups';
 import { MeaningText } from './meaning-text';
 import { PointedParts } from './pointed-meaning';
 import type { MeaningPart } from '@/lib/meaning-pointers';
 import { groupReadingMeanings } from '@/lib/catalog-store';
-import { hasMultipleTranslationSenses, translationSenses } from '@/lib/translation-senses';
+import { groupedTranslationSenses, type TranslationSense } from '@/lib/translation-senses';
 
 // Rows of the shared All readings popup for a character whose dictionary meaning has an
 // owner-reviewed split by reading (了: le "particle of completed action", liǎo "to finish;
@@ -46,18 +46,27 @@ export function ReadingMeanings({ items, speaker, className, translationPopup = 
   });
   if (translationPopup) return <Accordion type="single" collapsible className="reading-meanings readings-popup-list">
     {samePinyinGroups(items).map(group => {
-      const senses = group.items.flatMap(item => translationSenses(item.meaning).map(text => ({ text, pointer: item.parts?.find(part => part.text === text) })));
+      // Senses are a display grouping of the recorded glosses; each gloss keeps its own
+      // exact pointer link, and a pronunciation note follows its sense as a chip.
+      const senses = groupedTranslationSenses(group.items.map(item => item.meaning));
+      const sense = ({ glosses, notes }: TranslationSense) => <>
+        {glosses.map(({ text, source }, index) => {
+          const pointer = group.items[source]?.parts?.find(part => part.text === text);
+          return <Fragment key={index}>{index > 0 && '; '}{pointer ? <PointedParts parts={[pointer]} qualifierPills/> : <MeaningText text={text} qualifierPills/>}</Fragment>;
+        })}
+        {notes.map((note, index) => <Fragment key={index}> <MeaningText text={`(${note})`} qualifierPills/></Fragment>)}
+      </>;
       const first = senses[0];
       return <AccordionItem value={group.reading} className="reading-meaning reading-accordion-item" key={group.reading}>
       <span className="reading-meaning-label"><span className="reading-meaning-reading"><span className="pinyin" lang="zh-Latn-pinyin">{group.reading}</span><span className="reading-meaning-audio">{speaker?.(group.reading)}</span></span></span>
-      {hasMultipleTranslationSenses(group.items) ? <>
-        <AccordionTrigger className="reading-translation-trigger" aria-label={`Translations for ${group.reading}`}><span className="reading-first-sense"><span className="translation-sense-number">1</span><span className="translation-sense-text"><MeaningText text={first?.text ?? ''} qualifierPills/> <span className="more-readings-badge reading-more-senses">+{senses.length - 1} more</span></span></span></AccordionTrigger>
+      {first && senses.length > 1 ? <>
+        {/* The count sits in the trigger's own right-hand track beside the chevron, so it
+            never wraps under the preview; the closed preview is clamped by CSS. */}
+        <AccordionTrigger className="reading-translation-trigger" aria-label={`Translations for ${group.reading}`}><span className="reading-first-sense"><span className="translation-sense-number">1</span><span className="translation-sense-text">{sense(first)}</span></span><span className="reading-more-cell"><span className="more-readings-badge reading-more-senses">+{senses.length - 1} more</span></span></AccordionTrigger>
         <AccordionContent className="reading-translation-content">
-          {/* Number only recorded semicolon boundaries; exact sense pointers retain their
-              own links and embedded pronunciations continue using the shared speaker. */}
-          <ol className="translation-senses" start={2}>{senses.slice(1).map(({ text, pointer }, index) => <li key={index}><span className="translation-sense-number">{index + 2}</span><span className="translation-sense-text">{pointer ? <PointedParts parts={[pointer]} qualifierPills/> : <MeaningText text={text} qualifierPills/>}</span></li>)}</ol>
+          <ol className="translation-senses" start={2}>{senses.slice(1).map((item, index) => <li key={index}><span className="translation-sense-number">{index + 2}</span><span className="translation-sense-text">{sense(item)}</span></li>)}</ol>
         </AccordionContent>
-      </> : <span className="reading-single-sense">{group.items[0]?.parts ? <PointedParts parts={group.items[0].parts} qualifierPills/> : <MeaningText text={group.items[0]?.meaning ?? ''} qualifierPills/>}</span>}
+      </> : first && <span className="reading-first-sense reading-single-sense">{/* Empty number cell: text shares the numbered rows' left edge. */}<span className="translation-sense-number" aria-hidden="true"/><span className="translation-sense-text">{sense(first)}</span></span>}
     </AccordionItem>; })}
   </Accordion>;
   return <div ref={ref} className={`reading-meanings pointed-meaning${className ? ` ${className}` : ''}`}>

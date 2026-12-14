@@ -2,7 +2,7 @@ import { vocabularyData } from '@/lib/data-contract';
 import { parsePinyin, toneMark } from '@/lib/pinyin-guide';
 import { MeaningReading } from './meaning-reading';
 import { Fragment } from 'react';
-import { translationQualifier } from '@/lib/translation-senses';
+import { pronunciationNote, translationQualifier } from '@/lib/translation-senses';
 
 /** Display-only conversion of explicitly numbered dictionary readings. Unsupported
  * bracket content stays literal; no reading is derived from a neighbouring glyph. */
@@ -68,9 +68,12 @@ export function trimTranslationPeriod(text: string): string {
 export function MeaningText({ text, sentence = false, qualifierPills = false }: { text: string; sentence?: boolean; qualifierPills?: boolean }) {
   const parts = meaningParts(sentence ? text : trimTranslationPeriod(text));
   return <>{parts.map((part, index) => {
-    const qualifier = qualifierPills ? translationQualifier(part, parts.slice(0, index).join('')) : null;
+    // Chips: labels opening the entry, plus a pronunciation note closing it ("(Taiwan pr. [han4])").
+    const qualifier = qualifierPills
+      ? translationQualifier(part, parts.slice(0, index).join('')) ?? (parts.slice(index + 1).join('').trim() ? null : pronunciationNote(part))
+      : null;
     const content = meaningReadings(qualifier ?? part).map((piece, i) => piece.reading
-      ? <MeaningReading key={i} reading={piece.reading} glyph={piece.glyph ?? ''}/>
+      ? <MeaningReading key={i} reading={piece.reading} glyph={piece.glyph ?? ''} bare={qualifier !== null}/>
       : piece.text);
     if (qualifier !== null) return <span key={index} className="word-hsk-id phrase-style-pill translation-qualifier">{content}</span>;
     return /^component form of/i.test(part) || /^[（(]/.test(part)

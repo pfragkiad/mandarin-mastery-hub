@@ -1,4 +1,4 @@
-/** Display-only sense boundaries: semicolons inside recorded parentheses stay in their
+/** Recorded gloss boundaries: semicolons inside recorded parentheses stay in their
  * original sense. Unbalanced parentheses fail closed to the unchanged complete text. */
 export function translationSenses(text: string): string[] {
   const stack: string[] = [];
@@ -19,16 +19,72 @@ export function translationSenses(text: string): string[] {
   return senses.filter(Boolean);
 }
 
-/** Only explicit parenthesised usage notes become pills. Character/form references
- * remain prose, with their recorded glyph and pronunciation handled by MeaningText. */
-export function translationQualifier(part: string, precedingText = ''): string | null {
-  if (precedingText.trim()) return null;
+const PARENTHETICAL = /^\s*[（(][^（）()]*[）)]/;
+const usageLabel = (part: string): string | null => {
   if (!/^[（(].*[）)]$/s.test(part)) return null;
   const label = part.slice(1, -1);
   return /\p{Script=Han}|\b(?:variant|form) of\b/iu.test(label) ? null : label;
+};
+
+/** Only explicit parenthesised usage labels that open an entry become pills, including
+ * several in a row ("(Taiwan reading) (joining two nouns) and"). A note after the entry's
+ * own words, and character/form references, remain prose handled by MeaningText. */
+export function translationQualifier(part: string, precedingText = ''): string | null {
+  let rest = precedingText;
+  while (rest.trim()) {
+    const leading = rest.match(PARENTHETICAL)?.[0];
+    if (!leading || usageLabel(leading.trim()) === null) return null;
+    rest = rest.slice(leading.length);
+  }
+  return usageLabel(part);
 }
 
-/** A dropdown is useful only when the exact-pinyin group contains multiple senses. */
+const PRONUNCIATION_NOTE = /^[A-Za-z][A-Za-z .]*\bpr\.\s*\[[^\]]+\]$/;
+/** "Taiwan pr. [huo4]": a recorded note about how the preceding meaning is pronounced,
+ * never a meaning itself. Returns the note without parentheses, or null for anything else. */
+export function pronunciationNote(part: string): string | null {
+  const text = part.trim().replace(/^[（(](.*)[）)]$/s, '$1').trim();
+  return PRONUNCIATION_NOTE.test(text) ? text : null;
+}
+
+export interface TranslationSense {
+  /** Recorded glosses in source order; `source` is the index of the meaning they came from. */
+  glosses: { text: string; source: number }[];
+  /** Pronunciation notes recorded as their own gloss, shown after the sense they annotate. */
+  notes: string[];
+}
+
+const SURNAME = /^surname\b/i;
+const VARIANT_POINTER = /^(?:[a-z]+ )?variant of\b/i;
+const opensSense = (gloss: string) => /^classifier\b/i.test(gloss) || translationQualifier(gloss.match(PARENTHETICAL)?.[0].trim() ?? '') !== null;
+
+/** Display-only grouping of recorded glosses into numbered senses. The source has no sense
+ * data, so this is a deliberate heuristic: a gloss opens a new sense only when it starts
+ * with a usage label or "classifier"; other glosses stay with the preceding sense as
+ * near-synonyms. A whole-gloss pronunciation note annotates the preceding sense. Surnames
+ * and variant pointers stand alone and are listed after the meanings (variant pointers
+ * last), so the first sense is a meaning. Recorded text is never rewritten. */
+export function groupedTranslationSenses(meanings: string[]): TranslationSense[] {
+  const senses: (TranslationSense & { rank: number })[] = [];
+  let open: TranslationSense | null = null;
+  meanings.forEach((meaning, source) => {
+    open = null;
+    for (const text of translationSenses(meaning)) {
+      const last = senses[senses.length - 1];
+      const note = pronunciationNote(text);
+      if (note && !/^[（(]/.test(text) && last) { last.notes.push(note); continue; }
+      const rank = VARIANT_POINTER.test(text) ? 2 : SURNAME.test(text) ? 1 : 0;
+      if (rank) { senses.push({ glosses: [{ text, source }], notes: [], rank }); open = null; continue; }
+      if (open && !opensSense(text)) { (open as TranslationSense).glosses.push({ text, source }); continue; }
+      const sense = { glosses: [{ text, source }], notes: [], rank: 0 };
+      senses.push(sense); open = sense;
+    }
+  });
+  // Array.prototype.sort is stable, so recorded order survives within each rank.
+  return senses.sort((a, b) => a.rank - b.rank).map(({ glosses, notes }) => ({ glosses, notes }));
+}
+
+/** Expansion is useful only when the exact-pinyin group holds more than one sense. */
 export function hasMultipleTranslationSenses(items: { meaning: string }[]): boolean {
-  return items.reduce((count, item) => count + translationSenses(item.meaning).length, 0) > 1;
+  return groupedTranslationSenses(items.map(item => item.meaning)).length > 1;
 }

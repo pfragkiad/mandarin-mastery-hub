@@ -8,17 +8,18 @@ import { pinyinNumbered } from '@/lib/pinyin-tones';
 
 /** Inline source reading, independent of card navigation. TileSpeaker works inside
  * card buttons too; exact-reading recordings and normal speech availability apply. */
-export function MeaningReading({ reading, glyph }: { reading: string; glyph: string }) {
+/** `bare` omits the parentheses, for a reading already enclosed by a label chip. */
+export function MeaningReading({ reading, glyph, bare = false }: { reading: string; glyph: string; bare?: boolean }) {
   const { preferences, items } = useWorkspace();
   const [error, setError] = useState<string | null>(null);
   const word = items.find(item => item.hanzi === glyph && pinyinNumbered(item.pinyin) === pinyinNumbered(reading) && item.audio);
   const request = { ...characterAudioRequest(glyph || reading, reading), audio: word?.audio ?? null };
   const hasRecording = recordingCandidates(request).length > 0;
   const available = usePronunciationAvailability(hasRecording, reading, request.text);
-  return <span className="meaning-reading pinyin"> ({reading}<TileSpeaker
+  return <span className="meaning-reading pinyin">{!bare && ' ('}{reading}<TileSpeaker
     available={available} hasRecording={hasRecording} label={`Listen to ${glyph ? `${glyph} ${reading}` : reading}`}
     unavailableLabel={`No audio available for ${reading}`} title={hasRecording ? 'Listen · Recording' : 'Mandarin speech · no recording'}
-    onActivate={() => { void playPronunciation(request, preferences.slow).then(result => setError(audioMessage(result))); }}/>)
+    onActivate={() => { void playPronunciation(request, preferences.slow).then(result => setError(audioMessage(result))); }}/>{!bare && ')'}
     {error && <span role="status" className="example-audio-error">{error}</span>}
   </span>;
 }
