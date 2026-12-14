@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { characterMeaning, uniqueFormSenses, vocabularyLedMeaning } from './vocabulary-meaning';
+import { characterMeaning, dictionaryMeanings, uniqueFormSenses, vocabularyLedMeaning } from './vocabulary-meaning';
 
 describe('vocabulary-led character translations', () => {
   it('puts the same-glyph vocabulary translation before the character translation (和)', () => {
@@ -19,6 +19,16 @@ describe('vocabulary-led character translations', () => {
     expect(shown).toBe('to thank; decline');
     expect(shown).not.toContain('surname');
     expect(shown).not.toContain('wither');
+  });
+  // Owner rule: the dictionary meanings a character card leaves out sit behind "+N meanings".
+  it('counts the three further dictionary senses of 谢 and none for an HSK-led character (和)', () => {
+    const further = dictionaryMeanings('谢', 'xiè');
+    expect(further.more).toBe(3);
+    expect(further.items).toHaveLength(1);
+    expect(further.items[0]?.reading).toBe('xiè');
+    expect(further.items[0]?.meaning).toContain('to wither');
+    expect(further.items[0]?.meaning).not.toContain('surname');
+    expect(dictionaryMeanings('和', 'hé').more).toBe(0);
   });
   it('keeps every HSK word translation of the same glyph and reading', () => {
     expect(vocabularyLedMeaning('会', 'huì', 'assemble', [{ pinyin: 'huì', meaning: 'can; know how' }, { pinyin: 'huì', meaning: 'meeting' }])).toBe('can; know how; meeting; assemble');

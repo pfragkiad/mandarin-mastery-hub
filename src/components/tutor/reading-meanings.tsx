@@ -35,7 +35,7 @@ type DisplayReadingRow = {
 // One accordion entry may expand at a time.
 // Speakers stay outside the trigger so playback never changes expansion. No React state:
 // a DOM measurement publishes the widest pinyin + audio label so translations share one edge.
-export function ReadingMeanings({ items, sourceItems = [], speaker, className, translationPopup = false, reviewed }: { items: ReadingItem[]; sourceItems?: ReadingItem[] | undefined; speaker?: ((reading: string) => ReactNode) | undefined; className?: string | undefined; translationPopup?: boolean; reviewed?: Record<string, ReviewedTranslationReading> | undefined }) {
+export function ReadingMeanings({ items, sourceItems = [], speaker, className, translationPopup = false, reviewed, expandSingle = false }: { items: ReadingItem[]; sourceItems?: ReadingItem[] | undefined; speaker?: ((reading: string) => ReactNode) | undefined; className?: string | undefined; translationPopup?: boolean; reviewed?: Record<string, ReviewedTranslationReading> | undefined; /** Open the list when it holds one reading only (the meanings form). */ expandSingle?: boolean }) {
   const ref = useRef<HTMLDivElement>(null);
   useLayoutEffect(() => {
     const element = ref.current;
@@ -101,7 +101,7 @@ export function ReadingMeanings({ items, sourceItems = [], speaker, className, t
         for (const text of sourceUsage.classifiers) if (!mainRow.metadata.some(note => note.text === text)) mainRow.metadata.push({ text, sourceUnit: mainRow.metadata.length });
       }
     }
-    return <Accordion type="single" collapsible className="reading-meanings readings-popup-list">
+    return <Accordion type="single" collapsible {...(expandSingle && rows.length === 1 && rows[0] ? { defaultValue: rows[0].id } : {})} className="reading-meanings readings-popup-list">
       {rows.map(row => {
         // Senses are a display grouping of the recorded glosses; each gloss keeps its own
         // exact pointer link, and a pronunciation note follows its sense as a chip.

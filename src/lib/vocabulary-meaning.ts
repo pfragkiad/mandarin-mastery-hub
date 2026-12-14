@@ -2,6 +2,7 @@ import { cardMeaning, cardReadingSplit } from './glyph-presentation';
 import { getVocabularyRevision, vocabularyKind, words, type Word } from './mandarin';
 import { TRANSLATION_SEPARATOR } from './data-contract';
 import { characterMeaningNormalization } from './character-meaning-normalization';
+import { groupedTranslationSenses } from './translation-senses';
 
 /**
  * Vocabulary-led character translations: when a Characters record's exact glyph is also an HSK
@@ -21,13 +22,14 @@ import { characterMeaningNormalization } from './character-meaning-normalization
  *   first ordinary meaning (谢 → "to thank", not its four senses), and only when no HSK word
  *   records that reading. Names and surnames (capitalised reading, 谢 Xiè "surname Xie") and
  *   pointer glosses ("variant of …", "used in …") never lead; the whole entry stays on its own
- *   word card. HSK words keep leading in full — one glyph may be several HSK word cards, each
+ *   word card. The meanings left out sit behind the "+N meanings" pill (dictionaryMeanings).
+ *   HSK words keep leading in full — one glyph may be several HSK word cards, each
  *   with its own assigned translation, and all of them still count.
  * - Records with a reviewed per-reading split (了 le / liǎo) keep that split unchanged.
  */
 let index: Map<string, Word[]> | null = null;
 let indexedRevision = -1;
-type VocabularyLead = { pinyin: string; meaning: string; /** Lead taken from a non-HSK dictionary word (first meaning only). */ dictionary?: boolean };
+type VocabularyLead = { pinyin: string; meaning: string; /** Lead taken from a non-HSK dictionary word (first meaning only). */ dictionary?: boolean; /** That word's complete recorded meaning list. */ full?: string };
 /** Glosses that describe a relationship or a name rather than a meaning a card can lead with. */
 const NON_LEADING_GLOSS = /^(?:\([^)]*\)\s*)*(?:surname\b|(?:old |erhua |archaic |japanese )?variant of\b|used in\b|see\b|abbr\. for\b|same as\b)/i;
 /** Leads a Characters record may show for this exact glyph (see module comment). */
@@ -37,7 +39,7 @@ function vocabularyLeads(glyph: string): VocabularyLead[] {
     // A capitalised reading is the dictionary's marking of a proper noun (Xiè, the surname).
     if (word.pinyin !== word.pinyin.toLowerCase()) return [];
     const first = word.entry.meanings.map(text => text.trim()).find(text => text && !NON_LEADING_GLOSS.test(text));
-    return first ? [{ pinyin: word.pinyin, meaning: first, dictionary: true }] : [];
+    return first ? [{ pinyin: word.pinyin, meaning: first, dictionary: true, full: word.entry.meanings.map(text => text.trim()).filter(Boolean).join(TRANSLATION_SEPARATOR) }] : [];
   });
 }
 function vocabularyWords(glyph: string): Word[] {
@@ -58,6 +60,28 @@ function vocabularyWords(glyph: string): Word[] {
   return matches.filter(word => !matches.some(other =>
     norm(other.pinyin) === norm(word.pinyin) && other.entry?.hskLevel != null &&
     (word.entry?.hskLevel == null || other.entry.hskLevel < word.entry.hskLevel)));
+}
+
+/**
+ * The dictionary words behind a character's trimmed lead (谢 "to thank"): each matching word's
+ * exact reading with its complete recorded meanings, and `more`, how many further senses the
+ * card leaves out — counted with the readings form's own sense grouping, so the "+N meanings"
+ * pill and the numbered list it opens always agree. Empty when nothing is left out.
+ */
+let meaningsCache = new Map<string, { items: { reading: string; meaning: string }[]; more: number }>();
+let meaningsRevision = -1;
+export function dictionaryMeanings(glyph: string, readings: string): { items: { reading: string; meaning: string }[]; more: number } {
+  const revision = getVocabularyRevision();
+  if (meaningsRevision !== revision) { meaningsRevision = revision; meaningsCache = new Map(); }
+  const key = `${glyph}\u0000${readings}`;
+  const cached = meaningsCache.get(key);
+  if (cached) return cached;
+  const recorded = new Set(readings.split('/').map(norm).filter(Boolean));
+  const items = vocabularyLeads(glyph).filter(lead => lead.dictionary && lead.full && recorded.has(norm(lead.pinyin))).map(lead => ({ reading: lead.pinyin, meaning: lead.full as string }));
+  const more = items.reduce((sum, item) => sum + Math.max(0, groupedTranslationSenses([item.meaning]).length - 1), 0);
+  const result = more > 0 ? { items, more } : { items: [], more: 0 };
+  meaningsCache.set(key, result);
+  return result;
 }
 
 const norm = (text: string) => text.normalize('NFC').trim().toLowerCase();

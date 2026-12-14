@@ -12,7 +12,7 @@ import { supplementaryReadingUsage } from '@/lib/translation-senses';
 /** Shared +N readings form. Exact rows and speakers are supplied by the caller; it owns
  * visibility and lazy editorial-partition loading. A bottom sheet replaces the anchored popup when its readable width
  * no longer fits, not based on device type. Neither presentation changes library history. */
-export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview, speaker }: {
+export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview, speaker, meanings = false }: {
   count: number; glyph: string;
   items: { reading: string; meaning: string }[];
   /** Original single-reading text can retain explicit Cantonese/CL metadata omitted by a later split. */
@@ -21,6 +21,9 @@ export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview,
    * its own recorded reading(s), each beside that exact reading's speaker. */
   overview?: { readings: string[]; meaning: string } | undefined;
   speaker: (reading: string) => ReactNode;
+  /** The same form for one reading's further dictionary meanings (谢 "+3 meanings"): the pill
+   * and title say meanings, and the single reading opens expanded. */
+  meanings?: boolean;
 }) {
   const [open, setOpen] = useState(false);
   const [narrow, setNarrow] = useState(false);
@@ -51,24 +54,26 @@ export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview,
     return () => window.removeEventListener('resize', update);
   }, []);
   useEffect(() => { setOpen(false); }, [glyph]);
-  const label = `+${count} ${count === 1 ? 'reading' : 'readings'}`;
-  const trigger = <Button variant="outline" size="sm" className="more-readings-badge" aria-label={`All readings of ${glyph}: ${label}`} onPointerDown={event => placeFrom(event.currentTarget)} onKeyDown={event => placeFrom(event.currentTarget)} onClick={event => event.stopPropagation()}>{label}</Button>;
+  const noun = meanings ? 'meaning' : 'reading';
+  const label = `+${count} ${count === 1 ? noun : `${noun}s`}`;
+  const title = meanings ? 'All meanings' : 'All readings';
+  const trigger = <Button variant="outline" size="sm" className="more-readings-badge" aria-label={`${title} of ${glyph}: ${label}`} onPointerDown={event => placeFrom(event.currentTarget)} onKeyDown={event => placeFrom(event.currentTarget)} onClick={event => event.stopPropagation()}>{label}</Button>;
   // Cantonese text stays in its own entry below; classifier lists stay with their reading.
   const overviewText = overview ? supplementaryReadingUsage(overview.meaning).main.trim() : '';
   const content = !settled
     ? <SectionPlaceholder heading={null} label="Readings" shape="text" rows={Math.min(4, Math.max(2, count))}/>
-    : <>{overviewText && <div className="readings-overview"><span className="readings-overview-label">Character overview (Unihan)</span><span className="readings-overview-readings">{overview?.readings.map((reading, index) => <span key={reading} className="readings-overview-reading">{index > 0 && <span className="pinyin" aria-hidden="true">/</span>}<span className="pinyin" lang="zh-Latn-pinyin">{reading}</span>{speaker(reading)}</span>)}</span><span lang="en"><MeaningText text={overviewText}/></span></div>}<ReadingMeanings items={items} sourceItems={sourceItems} speaker={speaker} translationPopup reviewed={reviewed?.entries[glyph]}/></>;
+    : <>{overviewText && <div className="readings-overview"><span className="readings-overview-label">Character overview (Unihan)</span><span className="readings-overview-readings">{overview?.readings.map((reading, index) => <span key={reading} className="readings-overview-reading">{index > 0 && <span className="pinyin" aria-hidden="true">/</span>}<span className="pinyin" lang="zh-Latn-pinyin">{reading}</span>{speaker(reading)}</span>)}</span><span lang="en"><MeaningText text={overviewText}/></span></div>}<ReadingMeanings items={items} sourceItems={sourceItems} speaker={speaker} translationPopup expandSingle={meanings} reviewed={reviewed?.entries[glyph]}/></>;
   if (narrow) return <Sheet open={open} onOpenChange={setOpen}>
     {/* A real Button keeps the same shared pill styling in both presentations. */}
-    <Button variant="outline" size="sm" className="more-readings-badge" aria-label={`All readings of ${glyph}: ${label}`} onClick={event => { event.stopPropagation(); setOpen(true); }}>{label}</Button>
+    <Button variant="outline" size="sm" className="more-readings-badge" aria-label={`${title} of ${glyph}: ${label}`} onClick={event => { event.stopPropagation(); setOpen(true); }}>{label}</Button>
     <SheetContent side="bottom" className="readings-form readings-sheet" aria-describedby={undefined} onPointerDownOutside={event => event.preventDefault()}>
-      <SheetTitle>All readings · {glyph}</SheetTitle>{content}
+      <SheetTitle>{title} · {glyph}</SheetTitle>{content}
     </SheetContent>
   </Sheet>;
   return <Popover open={open} onOpenChange={setOpen}>
     <PopoverTrigger asChild>{trigger}</PopoverTrigger>
-    <PopoverContent className="readings-form" align="start" side={side} aria-label={`All readings of ${glyph}`} onClick={event => event.stopPropagation()}>
-      <div className="readings-form-heading"><h3>All readings · {glyph}</h3><Button variant="ghost" size="icon" aria-label="Close all readings" onClick={() => setOpen(false)}><X/></Button></div>{content}
+    <PopoverContent className="readings-form" align="start" side={side} aria-label={`${title} of ${glyph}`} onClick={event => event.stopPropagation()}>
+      <div className="readings-form-heading"><h3>{title} · {glyph}</h3><Button variant="ghost" size="icon" aria-label={`Close ${title.toLowerCase()}`} onClick={() => setOpen(false)}><X/></Button></div>{content}
     </PopoverContent>
   </Popover>;
 }

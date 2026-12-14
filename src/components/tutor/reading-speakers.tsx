@@ -8,6 +8,7 @@ import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { TileSpeaker } from './tile-speaker';
 import { SoundChartLink } from './sound-chart-link';
 import { ReadingsPopup } from './readings-popup';
+import { dictionaryMeanings } from '@/lib/vocabulary-meaning';
 
 // One speaker per recorded reading of a glyph ("liào / liǎo" → liào 🔊 / liǎo 🔊).
 // Purpose: a glyph whose catalogue reading joins several readings with " / " never plays
@@ -24,7 +25,18 @@ export const splitReadings = (reading: string | null | undefined) => (reading ??
 export const isMultiReading = (reading: string | null | undefined) => splitReadings(reading).length > 1;
 /** Use the shared multi-reading control whenever a record has either several pinyin readings
  * or additional same-pinyin Cantonese/classifier entries, so its count pill is never hidden. */
-export const hasReadingOptions = (glyph: string, reading: string | null | undefined) => isMultiReading(reading) || Boolean(reading && hasRecordedReadingUsage(glyph) && primaryReadings(glyph, reading).added);
+export const hasReadingOptions = (glyph: string, reading: string | null | undefined) => isMultiReading(reading) || Boolean(reading && hasRecordedReadingUsage(glyph) && primaryReadings(glyph, reading).added) || Boolean(reading && furtherMeanings(glyph, reading));
+
+/** Further dictionary meanings of a character whose card leads with only the first one
+ * (谢 "to thank" → "+3 meanings"). Only for an exact Characters record with this reading whose
+ * row is a single reading; the form adds that record's own translation as the overview. */
+function furtherMeanings(glyph: string, reading: string) {
+  if (isMultiReading(reading)) return null;
+  const found = dictionaryMeanings(glyph, reading);
+  if (!found.more) return null;
+  const own = readingPopupData(glyph, reading);
+  return { ...found, overview: own?.items[0]?.meaning.trim() ? { readings: [reading], meaning: own.items[0].meaning.trim() } : undefined };
+}
 
 export type ReadingSpeakerVariant = 'header' | 'tile' | 'inline' | 'example' | 'practice';
 
@@ -53,11 +65,16 @@ export function GlyphReadingSpeaker({ spoken, reading, variant, onError }: { spo
 
 /** Shared count opens exact per-reading translations instead of extending the record card. */
 export function MoreReadingsBadge({ count, spoken, reading, chartFrom, onError }: { count: number; spoken: string; reading: string; chartFrom?: string | undefined; onError?: ((message: string | null) => void) | undefined }) {
-  if (count < 1) return null;
+  const speaker = (each: string) => <AudioControlGroup><GlyphReadingSpeaker spoken={spoken} reading={each} variant="tile" onError={onError}/>{chartFrom && <SoundChartLink reading={each} from={chartFrom} variant="tile"/>}</AudioControlGroup>;
+  if (count < 1) {
+    // No further reading: the same pill and form list the dictionary meanings the card left out.
+    const further = furtherMeanings(spoken, reading);
+    return further ? <ReadingsPopup meanings count={further.more} glyph={spoken} items={further.items} {...(further.overview ? { overview: further.overview } : {})} speaker={speaker}/> : null;
+  }
   const data = readingPopupData(spoken, reading);
   // An ambiguous/contextual component reading must never borrow lexical translations.
   if (!data) return <span className="more-readings-badge">+{count} {count === 1 ? 'reading' : 'readings'}</span>;
-  return <ReadingsPopup count={count} glyph={spoken} items={data.items} sourceItems={data.sourceItems} {...(data.overview ? { overview: data.overview } : {})} speaker={each => <AudioControlGroup><GlyphReadingSpeaker spoken={spoken} reading={each} variant="tile" onError={onError}/>{chartFrom && <SoundChartLink reading={each} from={chartFrom} variant="tile"/>}</AudioControlGroup>}/>;
+  return <ReadingsPopup count={count} glyph={spoken} items={data.items} sourceItems={data.sourceItems} {...(data.overview ? { overview: data.overview } : {})} speaker={speaker}/>;
 }
 
 /** "reading 🔊 / reading 🔊": every primary reading beside its own speaker. `prefix` (e.g. "Name · ")
