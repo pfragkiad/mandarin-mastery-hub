@@ -251,7 +251,7 @@ function SourceVariantEtymology({ view, variant, headless }: { view: EtymologyVi
   if (!resolved || !etymologyHasContent(resolved)) return null;
   return <div className="etymology-inherited">
     {!headless && <div className="etymology-inherited-row"><span className="decomposition-glyph decomposition-glyph-static"><strong lang="zh-CN">{view.glyph}</strong></span><ArrowRight className="etymology-pair-arrow" aria-label="source variant"/><span className="decomposition-glyph decomposition-glyph-static"><strong lang="zh-CN">{variant.glyph}</strong></span></div>}
-    <p className="glyph-usage-meaning etymology-inherited-note">No entry for <span lang="zh-CN">{view.glyph}</span> in Howell or Shuowen Jiezi. These notes are for its variant form <span lang="zh-CN">{variant.glyph}</span> (suggested, not reviewed):</p>
+    <p className="glyph-usage-meaning etymology-inherited-note">No entry for <span lang="zh-CN">{view.glyph}</span> in Howell or Shuowen Jiezi. These notes are for its variant form <span lang="zh-CN">{variant.glyph}</span>:</p>
     <EtymologyPanel view={resolved}/>
   </div>;
 }
@@ -269,7 +269,7 @@ function RelatedEtymology({ view, headless }: { view: EtymologyView; headless: b
   }
   const recordLink = (id: string, target: string) => <EtymologyRecordLink id={id} glyph={target}/>;
   return <>
-    <p className="glyph-usage-meaning">No entry for <span lang="zh-CN">{view.glyph}</span> in Howell or Shuowen Jiezi. Related written forms have their own notes (suggested, not reviewed):</p>
+    <p className="glyph-usage-meaning">No entry for <span lang="zh-CN">{view.glyph}</span> in Howell or Shuowen Jiezi. Related written forms have their own notes:</p>
     <div className="glyph-usage-parents">{linked.map(item => <div key={item.recordId} className="glyph-usage-reference">{recordLink(item.recordId, item.glyph)}{item.explanation && <span className="glyph-usage-meaning">{item.explanation}</span>}</div>)}</div>
   </>;
 }
@@ -327,7 +327,23 @@ export function EtymologyIndicator({ recordId, hanzi, relatedRecords = [], desti
     loadEtymologyIndex().then(result => { loadedIndex = result; if (live) setIndex(result); }).catch(() => { /* no marker */ });
     return () => { live = false; };
   }, [current]);
-  if (!current || !hasAnyOwnEtymologyText(current, [{ recordId, glyph: hanzi }, ...relatedRecords])) return null;
+  const forms = [{ recordId, glyph: hanzi }, ...relatedRecords];
+  const owns = Boolean(current) && hasAnyOwnEtymologyText(current!, forms);
+  // Forms without their own headword may still fill the tab (a source-only variant such as
+  // 爲 for 为/為, or linked related forms). Those live in the shard, so resolve exactly the
+  // forms the index marks no-exact-headword and reuse the tab's own content rule.
+  const pending = current && !owns ? forms.filter(form => form.recordId.startsWith('Characters:') && current.records[form.recordId]?.glyph === form.glyph && current.records[form.recordId]?.status === 'no-exact-headword') : [];
+  const pendingKey = pending.map(form => form.recordId).join('|');
+  const [related, setRelated] = useState<{ key: string; has: boolean } | null>(null);
+  useEffect(() => {
+    if (!pendingKey) return;
+    let live = true;
+    void Promise.all(pending.map(form => resolveEtymology(form))).then(views => { if (live) setRelated({ key: pendingKey, has: views.some(etymologyHasContent) }); });
+    return () => { live = false; };
+    // pendingKey identifies the exact forms; the array itself is rebuilt every render.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [pendingKey]);
+  if (!current || !(owns || (pendingKey && related?.key === pendingKey && related.has))) return null;
   if (destination) return <CardSourceAction destination={destination} label={`Open etymology for ${hanzi}`}><History className="catalog-source-icon" aria-hidden="true"/></CardSourceAction>;
   return <span title="Etymology notes available"><History className="catalog-source-icon" aria-label="Etymology notes available"/></span>;
 }
