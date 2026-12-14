@@ -1,4 +1,4 @@
-import { catalog, readingMeanings } from './catalog-store';
+import { catalog, primaryReadings, readingMeanings } from './catalog-store';
 import { radicalIdentity, type RadicalLink } from './radical-identities';
 import { radicalForms } from './radical-strokes';
 import { componentFormMeaning, componentFormReference } from './component-form-references';
@@ -50,11 +50,19 @@ export function displayMeaning(meaning: string): string {
   return parts.length ? parts.join('; ') : meaning;
 }
 
-/** Card translation: the record's own original translation. Reviewed per-reading senses
- * (干 gān / gàn) are not merged into this line; they stay in the detail card's Advanced drawer
- * (cardReadingSplit), so cards never grow with added readings. */
+/** The reviewed meaning of the one reading a card leads with, when the record's original row
+ * joined several readings under one combined translation (差 "chà / chā": chà's own senses,
+ * without chā's or chāi's). Undefined for every other record, which keeps its own translation. */
+export function primaryReadingMeaning(glyph: string, pinyin: string, meaning: string): string | undefined {
+  const lead = primaryReadings(glyph, pinyin).lead;
+  return lead ? cardReadingSplit(glyph, pinyin, meaning)?.find(item => item.reading === lead.normalize('NFC'))?.meaning : undefined;
+}
+
+/** Card translation: the record's own original translation, or the lead reading's own reviewed
+ * meaning when the original joined several readings (primaryReadingMeaning). Other reviewed
+ * per-reading senses stay behind the "+N readings" pill, so cards never grow with added readings. */
 export function cardMeaning(glyph: string, pinyin: string, meaning: string): string {
-  return displayMeaning(componentFormMeaning(glyph, pinyin, meaning) ?? radicalNoteMeaning(glyph, meaning) ?? characterMeaningNormalization(glyph, pinyin, meaning)?.meaning ?? meaning);
+  return displayMeaning(primaryReadingMeaning(glyph, pinyin, meaning) ?? componentFormMeaning(glyph, pinyin, meaning) ?? radicalNoteMeaning(glyph, meaning) ?? characterMeaningNormalization(glyph, pinyin, meaning)?.meaning ?? meaning);
 }
 
 /** The reviewed per-reading split the Advanced drawer may show for this exact record, or null. */
@@ -149,7 +157,7 @@ export function glyphPresentation(glyph: string, kind: string, pinyin = '', mean
     label, canonicalRadical, characterRadical, component, componentName, characterPinyin,
     reading: componentName?.pinyin ?? characterPinyin,
     readingFallback: component ? 'Component name not recorded' : 'Pinyin not recorded',
-    meaning: pureForm ? reviewed?.meaning ?? (identity.radicals.length ? variantMeaning(identity.radicals.map(item => item.glyph)) : 'Component form; meaning not recorded') : componentFormMeaning(glyph, pinyin, meaning) ?? radicalNoteMeaning(glyph, meaning) ?? normalization?.meaning ?? displayMeaning(meaning),
+    meaning: pureForm ? reviewed?.meaning ?? (identity.radicals.length ? variantMeaning(identity.radicals.map(item => item.glyph)) : 'Component form; meaning not recorded') : primaryReadingMeaning(glyph, pinyin, meaning) ?? componentFormMeaning(glyph, pinyin, meaning) ?? radicalNoteMeaning(glyph, meaning) ?? normalization?.meaning ?? displayMeaning(meaning),
     speech: pureForm ? componentName?.text ?? null : glyph,
     codePoint: codePoint === undefined ? '' : `U+${codePoint.toString(16).toUpperCase().padStart(4, '0')}`,
     source: formReference ? `${formReference.evidence.source}. Meaning and reading of the linked ${formReference.target.glyph} record are shown with the original form note; this form's own recorded reading is retained.` : pureForm ? `${source}${componentName ? ` · ${componentName.source}` : ''}` : normalization ? `Reviewed English gloss shared by ${normalization.simplified} / ${normalization.traditional}. Original recorded definition: ${normalization.originalMeaning}` : null,

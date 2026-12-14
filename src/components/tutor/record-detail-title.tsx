@@ -187,7 +187,12 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
       const labels = Array.from(info.querySelectorAll<HTMLElement>('.reading-meaning-label'));
       const labelWidth = labels.reduce((width, label) => Math.max(width, label.scrollWidth), 0);
       const splitNeeded = labels.length ? leadWidth + labelWidth + 14 + 160 + gap + state.offsetWidth : 0;
-      setInfoBelow(labels.length > 1 || (hero.offsetHeight > 0 && Math.max(needed, readingNeeded, splitNeeded) > row.clientWidth + 0.5));
+      // Paired reading lines (PairedReadings: 发 fā … → 發 / fà / fǎ hair → 髮) stay beside the
+      // hanzi while their widest reading label still leaves a readable translation column.
+      const paired = Array.from(info.querySelectorAll<HTMLElement>('.paired-reading-label'));
+      const pairedWidth = paired.reduce((width, label) => Math.max(width, label.scrollWidth), 0);
+      const pairedNeeded = paired.length ? leadWidth + pairedWidth + 14 + 160 + gap + state.offsetWidth : 0;
+      setInfoBelow(labels.length > 1 || (hero.offsetHeight > 0 && Math.max(needed, readingNeeded, splitNeeded, pairedNeeded) > row.clientWidth + 0.5));
     };
     measure();
     if (typeof ResizeObserver === 'undefined') return;

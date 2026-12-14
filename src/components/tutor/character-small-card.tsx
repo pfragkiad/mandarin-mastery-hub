@@ -10,6 +10,8 @@ import { useWorkspace } from './workspace';
 import { ExampleCardMeta } from './sentence-section';
 import { ExamplePronunciation } from './example-pronunciation';
 import { MultiReadingSpeakers, isMultiReading } from './reading-speakers';
+import { PairedReadings } from './paired-readings';
+import { pairedReadingRows } from '@/lib/meaning-pointers';
 import { UsageLabel } from './usage-label';
 import { SmallGridMeaning } from './small-grid-meaning';
 import { SoundExampleGlyph } from './sound-example-glyph';
@@ -45,6 +47,9 @@ export function CharacterSmallCard({ entry, kind, sameLabel, headerNote, masked 
   const ranked = forms.find(form => form.script !== 'Traditional') ?? entry;
   const rank = usageOrder.loaded ? usageRank(ranked, kind, preferences.includeTraditional, rankSource) : null;
   const hint = openDetailsHint(entry.hanzi, kind);
+  // A character whose senses belong to different related characters (发 → 發 / 髮) pairs each
+  // reading with its own sense instead of a reading row over one joined translation.
+  const paired = pairedReadingRows(entry.hanzi, entry.pinyin, entry.meaning);
   // Traditional keeps the purple tile used everywhere else (exact record metadata, never shape
   // inference); a glyph that is itself a sourced Kangxi radical wears the gold 部 stamp.
   const inkOf = (form: LibraryEntry) => masked ? '' : `${form.script === 'Traditional' ? ' traditional-character' : ''}${glyphRadicalLinks(form.hanzi).length ? ' is-radical' : ''}`;
@@ -64,10 +69,11 @@ export function CharacterSmallCard({ entry, kind, sameLabel, headerNote, masked 
         : partners.length ? <span className="pinyin-character-glyphs">{forms.map(tile)}</span> : tile(entry)}
       {/* Two lines beside the tile: reading + speaker on top, meaning below. */}
       <span className="glyph-usage-facts">
+        {paired ? <PairedReadings rows={paired} plain showPinyin={preferences.pinyin} className="small-card-paired" speaker={reading => <ExamplePronunciation request={characterAudioRequest(entry.hanzi, reading)} label={masked ? 'this character' : `character ${entry.hanzi} ${reading}`}/>}/> : <>
         {preferences.pinyin && entry.pinyin && <span className="glyph-usage-facts-row">
           <span className="example-pinyin-row">{isMultiReading(entry.pinyin) ? <MultiReadingSpeakers spoken={entry.hanzi} reading={entry.pinyin} variant="example"/> : <><span className="pinyin">{entry.pinyin}</span><ExamplePronunciation request={characterAudioRequest(entry.hanzi, entry.pinyin)} label={masked ? 'this character' : `character ${entry.hanzi}`}/></>}</span>
         </span>}
-        <SmallGridMeaning text={entry.meaning}/>
+        <SmallGridMeaning text={entry.meaning}/></>}
       </span>
     </DetailExampleReference>
     {/* The "Same as …" note exists twice and CSS shows one: in the header when this row's cards

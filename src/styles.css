@@ -7273,3 +7273,29 @@ html:root .translation-qualifier.translation-qualifier .tile-speaker > svg.lucid
 .readings-form-heading h3 { margin: 0; padding-right: 0; }
 .readings-form-heading > button { flex: none; width: var(--readings-action-size); height: var(--readings-action-size); }
 .readings-sheet > .close-x { right: 18px; width: var(--readings-action-size); height: var(--readings-action-size); display: inline-flex; align-items: center; justify-content: center; }
+
+/* Paired readings (paired-readings.tsx): a character whose senses belong to different related
+   characters (发 → 發 / 髮) shows each reading on the line of its own sense. One row per sense:
+   reading(s) + audio first, the sense continuing on the same line and wrapping under it. */
+.paired-readings { display: grid; row-gap: 6px; min-width: 0; text-align: left; }
+.paired-reading { display: flex; flex-wrap: wrap; align-items: center; column-gap: var(--pronunciation-group-gap); row-gap: 2px; min-width: 0; }
+.paired-reading-label { display: inline-flex; flex-wrap: wrap; align-items: center; column-gap: 6px; row-gap: 2px; white-space: nowrap; }
+.paired-reading-meaning { flex: 1 1 12ch; min-width: 0; overflow-wrap: break-word; }
+/* Detail heading: readings keep the heading's pinyin size, senses the heading's own type. */
+.paired-readings-heading { margin: 0; }
+.paired-readings-heading .paired-readings { row-gap: 8px; }
+/* Grid card: takes the place of both the pinyin line and the translation beside the box. */
+html:root .library-page .word-card .word-open .catalog-entry-paired { grid-column: 2; grid-row: 1 / span 2; align-self: start; width: 100%; font-size: var(--grid-card-meaning-size); font-weight: var(--grid-card-meaning-weight); line-height: var(--grid-card-meaning-line); color: var(--foreground); white-space: normal; }
+.catalog-entry-paired .paired-reading-meaning { flex-basis: 14ch; }
+html:root .library-page .word-card .word-open:has(> .word-character > .pinyin) .catalog-entry-paired { grid-row: 2; }
+@container card-body (max-width: 250px) {
+  .library-page .word-card .word-open:has(> .catalog-entry-paired) { grid-template-columns: minmax(0, 1fr); }
+  .library-page .word-card .word-open:has(> .catalog-entry-paired) .tile-hanzi-row { grid-column: 1; grid-row: 1; margin-bottom: calc(var(--grid-card-inner-gap) + var(--grid-card-copy-overhang)); }
+  html:root .library-page .word-card .word-open .catalog-entry-paired, html:root .library-page .word-card .word-open:has(> .word-character > .pinyin) .catalog-entry-paired { grid-column: 1; grid-row: 3; }
+}
+/* Hide translation modes blur only the senses; the readings follow the pinyin mode. */
+:is(.reveal-hide-meaning, .reveal-hide-pinyin-meaning, .reveal-hide-hanzi-meaning) .paired-reading-meaning { filter: blur(6px); pointer-events: none; user-select: none; transition: filter .15s; }
+:is(.reveal-hide-meaning, .reveal-hide-pinyin-meaning, .reveal-hide-hanzi-meaning) .is-revealed .paired-reading-meaning { filter: none; pointer-events: auto; user-select: auto; }
+.small-card-paired { font-size: var(--small-card-meaning-size); line-height: var(--small-card-meaning-line); font-weight: var(--small-card-meaning-weight); row-gap: 4px; }
+/* Quick card rows keep the row's own translation type (.lesson-hint-word-meaning). */
+.lesson-hint-paired { font-size: 13px; font-weight: 400; line-height: var(--hint-text-line); row-gap: 4px; }

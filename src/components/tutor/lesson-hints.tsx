@@ -13,6 +13,8 @@ import { useWorkspace } from './workspace';
 import { GlyphReadingSpeaker, MultiReadingSpeakers, isMultiReading } from './reading-speakers';
 import { ExamplePronunciation } from './example-pronunciation';
 import { MeaningText } from './meaning-text';
+import { PairedReadings } from './paired-readings';
+import { pairedReadingRows } from '@/lib/meaning-pointers';
 import { catalog } from '@/lib/catalog-store';
 import { libraryEntries } from '@/lib/character-library';
 import { UsageLabel } from './usage-label';
@@ -365,6 +367,11 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
             ? <MultiReadingSpeakers spoken={row.spoken} reading={row.pinyin} variant="example"/>
             : <><span className="pinyin">{row.pinyin}</span><GlyphReadingSpeaker spoken={row.spoken} reading={row.pinyin} variant="example"/></>)
           : row.componentName ? <span className="pinyin">Name · {row.componentName}</span> : null;
+        // A character whose senses belong to different related characters (发 → 發 / 髮) pairs
+        // each reading with its own sense. Validated against the exact library record, never
+        // against the display-joined hint text; "→ 髮" stays unlinked (the row is one link).
+        const record = row.componentName ? undefined : libraryEntries(row.kind).find(entry => entry.id === row.id && entry.hanzi === row.glyph);
+        const paired = record ? pairedReadingRows(row.glyph, record.pinyin, record.meaning, row.kind !== 'Radicals') : null;
         const glyphEl = <span lang="zh-CN" className={`lesson-hint-word-hanzi ${row.ink}`.trim()}>{row.glyph}</span>;
         const rowLabel = openDetailsHint(row.glyph, row.kind);
         const current = glyphIsCurrent(row);
@@ -382,8 +389,9 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
           <span className="lesson-hint-word-row">
             {glyphEl}
             <span className="lesson-hint-word-facts">
+              {paired ? <PairedReadings rows={paired} plain className="lesson-hint-paired" speaker={reading => <GlyphReadingSpeaker spoken={row.spoken} reading={reading} variant="example"/>}/> : <>
               <span className="lesson-hint-word-pronunciation">{inlineReading}</span>
-              {row.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={row.meaning}/></span>}
+              {row.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={row.meaning}/></span>}</>}
             </span>
           </span>
         </DetailExampleReference>;

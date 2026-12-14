@@ -2,13 +2,16 @@ import { readCatalog } from '@/test/catalog-fixture';
 import { beforeAll, describe, expect, it } from 'vitest';
 import fs from 'fs';
 import { catalog, groupReadingMeanings, hydrateCatalog, primaryReadings, readingMeaning, readingMeanings, type CatalogData } from './catalog-store';
-import { cardReadingSplit } from './glyph-presentation';
+import { cardMeaning, cardReadingSplit, primaryReadingMeaning } from './glyph-presentation';
+import { pairedReadingRows } from './meaning-pointers';
 import { characterMeaning } from './vocabulary-meaning';
 import { libraryEntries } from './character-library';
+import { hydrateCharacterVariants, type CharacterVariantFile } from './character-variants';
 
 const read = (f: string) => JSON.parse(fs.readFileSync(`public/data/${f}`, 'utf8'));
 let data: CatalogData;
 beforeAll(() => {
+  hydrateCharacterVariants(read('character-variants-v1.4.0.json') as CharacterVariantFile);
   data = readCatalog();
   hydrateCatalog(data, read('radical-identities.json'), read('radical-strokes.json'));
 });
@@ -27,19 +30,50 @@ describe('meaning for each reading', () => {
     }
   });
 
-  it('cards show only the original readings and count the added ones', () => {
+  it('cards lead with one primary reading and count every other one', () => {
     const shown = (glyph: string) => catalog.characters.find(item => item[0] === glyph)![1];
     expect(shown('和')).toBe('hé / hè / hú / huó / huò / hàn');
     expect(primaryReadings('和', shown('和'))).toEqual({ pinyin: 'hé', added: 5 });
-    expect(primaryReadings('差', shown('差'))).toEqual({ pinyin: 'chà / chā', added: 2 });
     expect(primaryReadings('大', shown('大'))).toEqual({ pinyin: 'dà', added: 1 });
-    // Nothing added (地), a replaced reading (剖) or an unknown row keeps the full recorded line.
-    expect(primaryReadings('地', shown('地'))).toEqual({ pinyin: shown('地'), added: 0 });
+    // An original row that joined several readings leads with the first listed one only.
+    expect(primaryReadings('差', shown('差'))).toEqual({ pinyin: 'chà', added: 3, lead: 'chà' });
+    expect(primaryReadings('地', shown('地'))).toEqual({ pinyin: 'de', added: 1, lead: 'de' });
+    // A replaced reading (剖) or an unknown row keeps the full recorded line.
     expect(primaryReadings('剖', shown('剖'))).toEqual({ pinyin: shown('剖'), added: 0 });
     expect(primaryReadings('和', 'hé / hè')).toEqual({ pinyin: 'hé / hè', added: 0 });
   });
 
-  it('地 pairs the adverbial particle with de and land senses with dì in the Advanced drawer; cards keep the original', () => {
+  it('差 shows chà with its own meaning, never the combined translation of several readings', () => {
+    const row = catalog.characters.find(item => item[0] === '差')!;
+    expect(row[2]).toBe('to differ; different, wrong; nearly, almost; an officer');
+    expect(primaryReadingMeaning(row[0], row[1], row[2])).toBe('different; wrong; lacking; inferior; nearly');
+    expect(cardMeaning(row[0], row[1], row[2])).toBe('different; wrong; lacking; inferior; nearly');
+    // 和 originally listed one reading: its own original translation stays.
+    const he = catalog.characters.find(item => item[0] === '和')!;
+    expect(primaryReadingMeaning(he[0], he[1], he[2])).toBeUndefined();
+    expect(cardMeaning(he[0], he[1], he[2])).toBe('harmony, peace; peaceful, calm');
+    // A changed definition invalidates the split: both original readings and the text stay.
+    expect(primaryReadingMeaning(row[0], row[1], `${row[2]}; changed`)).toBeUndefined();
+  });
+
+  it('发 and 干 keep every reading, each paired with its own sense and related character', () => {
+    const fa = catalog.characters.find(item => item[0] === '发')!;
+    expect(primaryReadings('发', fa[1])).toEqual({ pinyin: 'fā / fà / fǎ', added: 0 });
+    expect(pairedReadingRows(fa[0], fa[1], fa[2])).toEqual([
+      { readings: ['fā'], meaning: 'issue, dispatch, send out', parts: [{ text: 'issue, dispatch, send out', related: '發' }] },
+      { readings: ['fà', 'fǎ'], meaning: 'hair', parts: [{ text: 'hair', related: '髮' }] },
+    ]);
+    const gan = catalog.characters.find(item => item[0] === '干')!;
+    expect(primaryReadings('干', gan[1])).toEqual({ pinyin: 'gān / gàn', added: 0 });
+    expect(pairedReadingRows(gan[0], gan[1], gan[2])?.map(row => [row.readings.join('/'), row.parts?.find(part => part.related)?.related])).toEqual([['gān', '乾'], ['gàn', '幹']]);
+    // Radical cards pair the lines without related-character links; other records are not paired.
+    expect(pairedReadingRows(gan[0], gan[1], gan[2], false)?.every(row => row.parts === null)).toBe(true);
+    expect(pairedReadingRows(fa[0], fa[1], `${fa[2]}; changed`)).toBeNull();
+    const cha = catalog.characters.find(item => item[0] === '差')!;
+    expect(pairedReadingRows(cha[0], cha[1], cha[2])).toBeNull();
+  });
+
+  it('地 pairs the adverbial particle with de and land senses with dì; the card leads with de', () => {
     const row = catalog.characters.find(item => item[0] === '地')!;
     const split = [
       { reading: 'de', meaning: 'structural particle marking an adverbial' },
@@ -47,7 +81,7 @@ describe('meaning for each reading', () => {
     ];
     expect(readingMeanings('地')).toEqual(split);
     expect(cardReadingSplit(row[0], row[1], row[2])).toEqual(split);
-    expect(characterMeaning(row[0], row[1], row[2])).toBe('earth; soil, ground; region');
+    expect(characterMeaning(row[0], row[1], row[2])).toBe('structural particle marking an adverbial');
     expect(row[2]).toBe('earth; soil, ground; region');
   });
 
