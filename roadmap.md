@@ -1454,3 +1454,8 @@
 - [x] Format every explicitly recorded inline pinyin with the shared reading/audio control, including tone-marked parentheses.
 - [x] Regression-test and browser-verify full exact secondary-reading meanings in List results; keep primary meanings separate.
 - [x] Twenty focused tests pass; browser-verified 的’s five inline pinyin controls and 了 liǎo’s full secondary meaning with no page errors.
+
+## Readings form heading sizes
+- [x] Double the form title and each reading's pinyin as reading titles; keep meanings at the ordinary size.
+- [x] Render recorded notes (alternative-reading references, pronunciation notes) in grey.
+- [x] Browser-verified 32px title/pinyin vs 16px meanings, grey notes, shared inset and no horizontal overflow in popup and bottom sheet; 17 readings tests pass.
