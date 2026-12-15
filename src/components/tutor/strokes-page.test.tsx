@@ -57,10 +57,11 @@ vi.mock('./character-enrichment', async importOriginal => ({
 
 const catalogData: CatalogData = {
   version: 1, source: 'test',
-  characters: [['学', 'xué', 'learn', '8 strokes · 子 radical'], ['乙', 'yǐ', 'second; 2nd heavenly stem', '1 stroke · 乙 radical']],
+  characters: [['学', 'xué', 'learn', '8 strokes · 子 radical'], ['乙', 'yǐ', 'second; 2nd heavenly stem', '1 stroke · 乙 radical'], ['要', 'yào / yāo', 'necessary, essential; necessity', '9 strokes · 襾 radical']],
   radicals: [['乙', 'yǐ', 'second; 2nd heavenly stem', '1 stroke · Radical #5']],
   components: [],
   trees: { 学: { glyph: '学', position: 'top', children: [{ glyph: '子', position: 'bottom' }] }, 冂: { glyph: '⿰', position: 'root', children: [{ glyph: '丨', position: 'left' }, { glyph: '𠃌', position: 'right' }] } },
+  readingMeanings: { 要: { readings: { yào: 'to want', yāo: '(bound form) to demand; to coerce' }, combined: 'necessary, essential; necessity', source: 'test review' } },
   readingAudio: {}, audio: {},
 };
 
@@ -335,6 +336,22 @@ describe('character practice sections by mode', () => {
     expect(within(strip).getByRole('button', { name: 'Listen to 学 xué' })).not.toBeNull();
     expect(within(strip).getByRole('button', { name: 'Listen to 乙 yǐ' })).not.toBeNull();
     unmount();
+  });
+
+  it('shows a multi-reading character\'s primary reading, audio and primary meaning in both selector views', () => {
+    render(<StrokesPage initialCharacter="学要" focus={1} mode="trace"/>);
+    const closed = document.querySelector('.word-strip-picker > .stroke-progress-tile') as HTMLElement;
+    expect(closed.querySelector('.word-strip-pinyin')?.textContent).toBe('yào');
+    expect(within(closed).getByRole('button', { name: 'Listen to 要 yào' })).not.toBeNull();
+    expect(closed.querySelector('.stroke-progress-meaning > .glyph-usage-meaning:not(.is-sizer)')?.textContent).toBe('to want');
+
+    const menu = characterMenu();
+    const choice = within(menu).getByRole('button', { name: /^Practice character 2/ }).closest('.word-strip-tile') as HTMLElement;
+    expect(choice.querySelector('.word-strip-pinyin')?.textContent).toBe('yào');
+    expect(within(choice).getByRole('button', { name: 'Listen to 要 yào' })).not.toBeNull();
+    expect(choice.querySelector('.stroke-progress-meaning')?.textContent).toBe('to want');
+    expect(choice.textContent).not.toContain('yāo');
+    expect(choice.textContent).not.toContain('to demand');
   });
 
   it("plays a tile's character from its speaker without selecting that tile", () => {

@@ -24,7 +24,7 @@ import { glyphLead } from '@/lib/vocabulary-meaning';
 import { glyphDecomposition, glyphScript, libraryDestination, libraryEntries, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
 import { CardDetailsAction } from './record-card-footer';
 import { pureComponentForm } from '@/lib/glyph-presentation';
-import { catalog, playCharacter, characterRecording, characterAudioRequest } from '@/lib/catalog-store';
+import { catalog, playCharacter, characterRecording, characterAudioRequest, primaryReadings } from '@/lib/catalog-store';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { useWorkspace } from './workspace';
 import { referenceCatalog, radicalVariantFallback, radicalVariantMeaning, type ReferenceKind } from '@/lib/character-library';
@@ -1607,8 +1607,8 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus: request
 
 // Word practice's character strip, inside the writing card under the mode tabs.
 // Inputs: the word's characters, the focused position, the live mode and each position's
-// reported progress. A tile shows the character, its own pinyin only when the catalogue
-// records exactly one reading (a word reading is never split onto its characters), and a
+// reported progress. A tile shows the character's shared primary reading, exact-reading
+// audio and primary meaning (a word reading is never split onto its characters), and a
 // bar for the strokes drawn in the current mode, with a tick once the character is done.
 // Every tile shows the stroke you are on after its reading ("1 / 5") and no count once
 // the character is finished: Recall blanks
@@ -1637,7 +1637,10 @@ function WordCharacterStrip({ characters, repeats, focus, hideGlyphs, mode, prog
   // one is marked selected, and choosing closes the menu.
   const tile = (c: string, i: number, menu: boolean) => {
       const reading = facts[c]?.pinyin;
-      const single = reading && !isMultiReading(reading) ? reading : null;
+      // Match every other character card: multi-reading records lead with their validated
+      // primary reading, whose own recording/TTS control and primary meaning stay paired.
+      const primary = reading ? primaryReadings(c, reading).pinyin : null;
+      const single = primary && !isMultiReading(primary) ? primary : null;
       const repeat = repeats[i];
       const record = records.get(c);
       const ink = record ? glyphCardInk('Characters', record.script, isRadicalGlyph(record, 'Characters')) : 'card-ink-character';

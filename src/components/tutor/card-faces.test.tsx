@@ -1,5 +1,6 @@
 import { fireEvent, render, screen } from '@testing-library/react';
 import { describe, expect, it, vi } from 'vitest';
+import { hydrateCatalog } from '@/lib/catalog-store';
 
 vi.mock('@tanstack/react-router', () => ({ Link: ({ children }: { children?: React.ReactNode }) => <a>{children}</a>, useNavigate: () => () => {}, useSearch: () => ({}) }));
 vi.mock('./writing-practice', () => ({ characterDecompositionPanel: (glyph: string) => ({ info: null, body: <div>breakdown of {glyph}</div> }) }));
@@ -30,6 +31,30 @@ describe('Decomposition and Etymology character selector', () => {
     rerender(<CardFaces view="etymology" decomposition={null} etymology={etymology} characters={['学', '生']}/>);
     expect(screen.getByRole('region', { name: 'Etymology of 生' })).toBeInTheDocument();
   });
+  it('uses the primary reading and primary meaning in the closed card and dropdown', () => {
+    hydrateCatalog({
+      version: 1, source: 'test',
+      characters: [
+        ['不', 'bù', 'no, not', '4 strokes'],
+        ['要', 'yào / yāo', 'necessary, essential; necessity', '9 strokes'],
+      ],
+      radicals: [], components: [], trees: {}, readingAudio: {}, audio: {},
+      readingMeanings: { 要: { readings: { yào: 'to want', yāo: '(bound form) to demand; to coerce' }, combined: 'necessary, essential; necessity', source: 'test review' } },
+    });
+    render(<CardFaces view="decomposition" decomposition={null} etymology={etymology} characters={['不', '要']}/>);
+    fireEvent.click(screen.getByRole('button', { name: /Character shown: 不/ }));
+    const choice = screen.getAllByRole('option')[1]!;
+    expect(choice.querySelector('.pinyin')?.textContent).toBe('yào');
+    expect(choice.querySelector('small')?.textContent).toBe('to want');
+    expect(choice.textContent).not.toContain('yāo');
+    expect(choice.textContent).not.toContain('to demand');
+
+    fireEvent.click(choice);
+    const closed = document.querySelector('.word-character-picker-layout > .word-character-picker')!;
+    expect(closed.querySelector('.pinyin')?.textContent).toBe('yào');
+    expect(closed.querySelector('small')?.textContent).toBe('to want');
+  });
+
   it('offers no selector for a single glyph', () => {
     render(<CardFaces view="decomposition" decomposition={{ info: null, body: <div>own breakdown</div> }} etymology={etymology} characters={['学']}/>);
     expect(screen.getByText('own breakdown')).toBeInTheDocument();

@@ -3,7 +3,8 @@ import { Check, ChevronDown } from 'lucide-react';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { glyphIndex } from '@/lib/character-library';
 import { glyphRadicalLinks } from '@/lib/glyph-presentation';
-import { characterAudioRequest } from '@/lib/catalog-store';
+import { characterAudioRequest, primaryReadings } from '@/lib/catalog-store';
+import { exactReadingLead, glyphLead } from '@/lib/vocabulary-meaning';
 import { ExamplePronunciation } from './example-pronunciation';
 import { MultiReadingSpeakers, isMultiReading } from './reading-speakers';
 
@@ -15,7 +16,15 @@ export type WordCharacterOption = { glyph: string; pinyin?: string | undefined }
  * is the word's own reading for that position, falling back to the catalogue reading. */
 function CharacterCardBody({ option, speaker }: { option: WordCharacterOption; speaker: boolean }) {
   const facts = glyphIndex()[option.glyph];
-  const reading = option.pinyin || facts?.pinyin || '';
+  // An explicit word-position reading stays exact. Otherwise match the character cards:
+  // one validated primary reading with its own primary meaning, never every reading over
+  // the combined dictionary definition.
+  const reading = option.pinyin || (facts ? primaryReadings(option.glyph, facts.pinyin).pinyin : '');
+  const meaning = facts
+    ? option.pinyin
+      ? exactReadingLead(option.glyph, option.pinyin, facts.meaning).lead
+      : glyphLead('Characters', option.glyph, facts.pinyin, facts.meaning).lead
+    : 'Meaning not recorded';
   return <>
     <span className={`decomposition-glyph decomposition-glyph-static${glyphRadicalLinks(option.glyph).length ? ' is-radical' : ''}`}><strong lang="zh-CN">{option.glyph}</strong></span>
     <span className="vocabulary-part-facts">
@@ -24,7 +33,7 @@ function CharacterCardBody({ option, speaker }: { option: WordCharacterOption; s
           ? <MultiReadingSpeakers spoken={option.glyph} reading={reading} variant="example"/>
           : <><span className="pinyin">{reading || '—'}</span>{speaker && reading && <span className="word-character-picker-audio"><ExamplePronunciation request={characterAudioRequest(option.glyph, reading)} label={`character ${option.glyph}`}/></span>}</>}
       </span>
-      <small>{facts?.meaning || 'Meaning not recorded'}</small>
+      <small>{meaning}</small>
     </span>
   </>;
 }

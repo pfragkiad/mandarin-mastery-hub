@@ -1,4 +1,5 @@
 # Current request
+- [x] Draw and Decomposition/Etymology character selectors now show 要’s primary reading yào and primary meaning “to want”; Draw has exact-reading audio in both views and decomposition retains audio on its selected card. Browser-verified both closed cards and dropdowns; 10 focused tests pass.
 - [x] Allow horizontal-only resizing of the anchored readings form through the shared width grip; the width is not remembered after it closes. Browser-verified the form widens without flipping to the other viewport edge, the phone sheet keeps no grip, and 50 focused tests pass.
 - [x] Trace/Recall: the headword no longer shows the "Reveal this character?" confirmation once the practised character is finished or revealed. Browser-verified on 不要 (hero target disappears after revealing 要); 4 focused tests pass.
 - [x] Restore the original side-by-side reading/meaning alignment without changing the approved typography or content.
