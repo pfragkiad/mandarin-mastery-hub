@@ -1,4 +1,5 @@
 # Current request
+- [x] Scoped the readings title font away from the accordion's first-meaning heading; browser-verified matching meaning typography and pinyin/translation alignment for All readings and All meanings in popup and sheet at 1280/420px.
 - [x] Aligned readings pinyin with translation text and kept the default audio gap; browser-verified at 1280/1190/420px in popup and sheet.
 - [x] Removed reading expansion background tint, preserving the Unihan overview; verified unchanged colours in popup and sheet.
 - [x] Aligned readings audio borders with meaning text and removed empty alternative-only tracks; measured matching left edges and 8px note gap at 1280/1190/420px.

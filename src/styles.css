@@ -7265,8 +7265,9 @@ html:root button.more-readings-badge.more-readings-badge[data-ui-button] { heigh
 .readings-form.readings-popover > .readings-form-heading { flex: none; }
 .readings-form-body { min-width: 0; overflow-x: hidden; }
 .readings-form.readings-popover > .readings-form-body { flex: 1; min-height: 0; overflow-y: auto; }
-/* The form title uses the page titles' display face at the ordinary meaning text size. */
-.readings-form h3 { margin: 0 0 16px; padding-right: 24px; font-family: var(--font-display); font-size: var(--small-card-meaning-size); font-weight: 400; }
+/* Only the form's own title uses the page titles' display face. AccordionTrigger also
+   wraps the first meaning in an h3, which must keep the shared body font and metrics. */
+.readings-form > .readings-form-heading > h3 { margin: 0 0 16px; padding-right: 24px; font-family: var(--font-display); font-size: var(--small-card-meaning-size); font-weight: 400; }
 .readings-sheet { width: 100%; max-height: 80dvh; border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
 /* SheetTitle's own utility classes need the two-class pair to lose their font. */
 .readings-form.readings-sheet > h2 { font-family: var(--font-display); font-weight: 400; }
