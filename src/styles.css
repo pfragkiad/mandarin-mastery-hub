@@ -7302,6 +7302,9 @@ html:root button.reading-translation-trigger.reading-translation-trigger { displ
 .reading-translation-metadata { grid-column: 2; grid-row: 3; min-width: 0; padding-left: calc(8px + 3ch + 12px); color: var(--muted-foreground); }
 /* Single and reference-only rows have no expanded-content track above their notes. */
 .readings-popup-list .reading-accordion-item:not(:has(h3)) > .reading-translation-metadata { grid-row: 2; }
+/* A reference-only note is the reading's content, not a second row below an empty
+   meaning. Share the first-line alignment while retaining the translation text inset. */
+.readings-popup-list .reading-accordion-item:not(:has(.reading-first-sense)) > .reading-translation-metadata { grid-row: 1; padding-top: calc((var(--reading-row-height) - 1lh) / 2); }
 @container (max-width: 440px) {
   .readings-popup-list { grid-template-columns: minmax(0, 1fr); }
   .readings-popup-list .reading-meaning:not(.readings-overview) { grid-template-columns: minmax(0, 1fr); row-gap: 8px; }
@@ -7313,7 +7316,8 @@ html:root button.reading-translation-trigger.reading-translation-trigger { displ
   .reading-translation-content { padding: 0 0 4px; }
   .reading-translation-metadata { grid-column: 1; grid-row: 4; padding-left: calc(3ch + 12px); }
   .readings-popup-list .reading-accordion-item:has(.reading-single-sense) > .reading-translation-metadata { grid-row: 3; }
-  .readings-popup-list .reading-accordion-item:not(:has(.reading-first-sense)) > .reading-translation-metadata { grid-row: 2; }
+  .readings-popup-list .reading-accordion-item:not(:has(.reading-first-sense)) { row-gap: 0; }
+  .readings-popup-list .reading-accordion-item:not(:has(.reading-first-sense)) > .reading-translation-metadata { grid-row: 2; padding-top: 0; }
 }
 .translation-senses { margin: 0; padding: 0; list-style: none; font-size: var(--small-card-meaning-size); line-height: var(--small-card-meaning-line); }
 .translation-senses > li { display: grid; grid-template-columns: 3ch minmax(0, 1fr); gap: 12px; margin-block: 10px; text-align: left; }
