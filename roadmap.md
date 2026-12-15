@@ -1409,3 +1409,6 @@
 
 ## Two-colour verified-pair hint
 - [x] Colour the first 1 green and the second purple; browser-verified both colours and hover/focus hint without page errors.
+
+## Verified-pair primary meaning
+- [x] Verified 1-1 grid cards show only the simplified primary-reading lead; 鲜/鮮 shows fresh +3 meanings, with full meanings still accessible. Eleven focused tests pass and the live card is verified.

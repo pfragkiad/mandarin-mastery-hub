@@ -98,7 +98,7 @@ import { sourceVariantForms, sourceVariantLabel } from '@/lib/source-variant-for
 import { CharacterMeaningsBadge, MoreReadingsBadge, MultiReadingSpeakers, hasReadingOptions, splitReadings } from './reading-speakers';
 import { SoundChartLink } from './sound-chart-link';
 import { componentCardGlyphs, componentCardHead } from '@/lib/component-families';
-import { collapseScriptForms, scriptGroup, scriptHead } from '@/lib/character-variants';
+import { collapseScriptForms, scriptGroup, scriptHead, verifiedOneToOneRow } from '@/lib/character-variants';
 import { usePublishSections } from '@/lib/section-switch';
 import { useOneLineTitle } from './one-line-title';
 import { shownGlyph } from '@/lib/radical-display-glyph';
@@ -561,6 +561,9 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
   // differ, joined by " / " in tile order, traditional ones purple; identical, already-covered or empty ones collapse
   // (预 / 預 keeps one line). Components and radical family cards keep their single family meaning.
   const formMeanings = kind === 'Characters' && multiStrokes && !matched ? multiStrokes.reduce<{ text: string; recorded: string; traditional: boolean }[]>((list, form, index) => {
+    // Verified 1-1 forms share the simplified head's primary-reading lead and meaning count.
+    // Do not append the Traditional record's fuller gloss; its source text stays untouched.
+    if (index > 0 && verifiedOneToOneRow(entry.hanzi, form.glyph)) return list;
     // Forms collapse by their own recorded translations: the head leads with its primary
     // reading's authored meaning (vocabulary-meaning.ts), which a traditional form sharing the
     // head's recorded translation (这 / 這) must not repeat. A further form adds only the terms the earlier forms

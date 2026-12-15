@@ -6,6 +6,8 @@ import { WorkspaceProvider } from './workspace';
 import { libraryEntries, radicalVariantEntry, type LibraryEntry } from '@/lib/character-library';
 import { radicalFamily } from '@/lib/radical-strokes';
 import { TooltipProvider } from '@/components/ui/tooltip';
+import { readFileSync } from 'node:fs';
+import { hydrateCharacterVariants, type CharacterVariantFile } from '@/lib/character-variants';
 
 // jsdom has no ResizeObserver; the card only uses it to re-measure clipped text.
 class ResizeObserverStub { observe() {} unobserve() {} disconnect() {} }
@@ -18,7 +20,7 @@ vi.mock('@tanstack/react-router', () => ({
   useSearch: () => ({}),
 }));
 
-afterEach(() => { cleanup(); });
+afterEach(() => { cleanup(); localStorage.clear(); });
 
 /** Renders one grid card and waits until its own tile button is in the document. */
 function shown(entry: LibraryEntry, kind: 'Radicals' | 'Characters') {
@@ -59,6 +61,19 @@ describe('Radical grid card badges', () => {
     expect(meaning?.textContent).toContain('to want');
     expect(meaning?.textContent).toContain('+8 meanings');
     expect(meaning?.textContent).not.toContain('to need');
+  });
+
+  it('鲜 / 鮮 shows only the simplified primary-reading lead on its verified 1-1 card', async () => {
+    hydrateCharacterVariants(JSON.parse(readFileSync('public/data/character-variants-v1.4.0.json', 'utf8')) as CharacterVariantFile);
+    localStorage.setItem('tutor-preferences', JSON.stringify({ includeTraditional: true }));
+    const entry = libraryEntries('Characters').find(item => item.hanzi === '鲜');
+    if (!entry) throw new Error('Missing character 鲜');
+    await shown(entry, 'Characters');
+    const card = screen.getByRole('button', { name: /^View 鲜/ });
+    await waitFor(() => expect(card.querySelector('.tile-hanzi-row')?.textContent).toContain('鮮'));
+    const meaning = card.querySelector('.catalog-entry-meaning');
+    expect(meaning?.textContent).toBe('fresh+3 meanings');
+    expect(meaning?.textContent).not.toContain('bright');
   });
 
   // The badge itself is untouched for other kinds: a character still advertises its phrase.
