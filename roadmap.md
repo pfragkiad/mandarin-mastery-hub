@@ -1493,3 +1493,5 @@
 ## Record section action rules
 - [x] Shared type-specific usage plus Decomposition/Etymology actions between Grid and List; verified all four kinds in both live layouts and retained missing-section slots.
 - [x] Owner confirmed Lessons stays as an additional word-only action.
+
+- [x] List rows with no room (actions folded into the menu) show the grid's single rank label instead of every source rank

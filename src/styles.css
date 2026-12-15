@@ -7505,6 +7505,10 @@ html:root .small-grid-content.small-grid-content .glyph-usage-reference .pinyin-
 html:root .record-row-grid .record-row-card { position: relative; display: grid; grid-template-columns: auto 24px minmax(0, 1fr) auto; grid-template-rows: auto auto auto auto; min-height: 0; height: auto; gap: 0 var(--grid-card-inner-gap); padding: 12px 0; align-items: center; border: 0; border-top: 1px solid var(--border); border-radius: 0; background: transparent; box-shadow: none; transform: none; }
 html:root .record-row-grid .record-row-card:is(:hover, :focus-within, .is-selected) { border-color: var(--border); background: transparent; box-shadow: none; transform: none; }
 html:root .record-row-grid .record-row-card > .word-card-top { grid-column: 1 / 4; grid-row: 1; padding: 0 0 6px; min-width: 0; }
+/* Source ranks: every source while the row has room; a row whose actions fold into the menu
+   (measured on the row by RecordRowTools) keeps the grid's single rank label instead. */
+.row-ranks-all, .row-rank-single { display: contents; }
+.record-row-card:not([data-row-compact]) .row-rank-single, .record-row-card[data-row-compact] .row-ranks-all { display: none; }
 html:root .record-row-grid .record-row-card > .record-row-tools { grid-column: 4; grid-row: 1; justify-self: end; display: flex; align-items: center; flex-wrap: nowrap; gap: 6px; padding-bottom: 6px; }
 /* Header actions are the cards' own shared buttons, shown icon-only: their words never
    appear here, so the row keeps one compact line beside the bookmark at the far right. */

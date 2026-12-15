@@ -144,7 +144,10 @@ export function RecordRowTools({ hanzi, bookmark, pinned, rest }: { hanzi: strin
     if (!tools || !card) return;
     const sync = () => {
       if (!compact) needed.current = tools.scrollWidth;
-      setCompact(rowToolsNeedMenu(needed.current, card.clientWidth));
+      const folded = rowToolsNeedMenu(needed.current, card.clientWidth);
+      setCompact(folded);
+      // The same space condition trims the header to a single rank label (styles.css).
+      card.toggleAttribute('data-row-compact', folded);
     };
     sync();
     const observer = new ResizeObserver(sync);

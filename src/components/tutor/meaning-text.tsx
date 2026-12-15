@@ -109,8 +109,12 @@ export function trimTranslationPeriod(text: string): string {
  * become pills even after lexical text; explanatory grammar stays italic with or without
  * parentheses. Surrounding translations remain upright and keep their recorded text.
  * `sentence` keeps a full-sentence translation (example sentences) exactly as recorded.
+ * `notes` selects the reading/meaning-form prose style shared with List rows: an
+ * explanation is grey and upright, and a standalone bracketed note drops only its outer
+ * bracket pair. Without it (cards, details, hints) prose stays italic as recorded.
+ * Either way the label/prose decision is the same shared policy; only the ink differs.
  */
-export function MeaningText({ text, sentence = false, qualifierPills = true, stackExamples = false }: { text: string; sentence?: boolean; qualifierPills?: boolean | 'senses'; /** Readings forms retain stacked dictionary examples and grey explanatory notes. */ stackExamples?: boolean }) {
+export function MeaningText({ text, sentence = false, qualifierPills = true, stackExamples = false, notes = stackExamples }: { text: string; sentence?: boolean; qualifierPills?: boolean | 'senses'; /** Grey upright explanations, as in reading forms, meaning forms and List rows. */ notes?: boolean; /** Readings forms retain stacked dictionary examples and grey explanatory notes. */ stackExamples?: boolean }) {
   const parts = meaningSegments(sentence ? text : trimTranslationPeriod(text), sentence);
   return <>{parts.map((segment, index) => {
     const part = segment.text;
@@ -130,12 +134,16 @@ export function MeaningText({ text, sentence = false, qualifierPills = true, sta
     const label = qualifier === 'Taiwan reading' ? 'Taiwan' : cantonese ? 'Cantonese' : qualifier ?? part;
     // Readings-form notes keep their source text but drop only the outer bracket pair.
     // Translation-internal parentheses are ordinary translation text and stay untouched.
-    const note = stackExamples && qualifier === null && /^[（(].*[）)]$/su.test(part.trim()) ? part.trim().slice(1, -1) : null;
+    const proseNotes = notes || stackExamples;
+    const note = proseNotes && !sentence && qualifier === null && /^[（(].*[）)]$/su.test(part.trim()) ? part.trim().slice(1, -1) : null;
     const content = meaningReadings(note ?? label, parts.slice(0, index).map(part => part.text).join('')).map((piece, i) => piece.reading
-      ? <MeaningReading key={i} reading={piece.reading} glyph={piece.glyph ?? ''} bare={stackExamples || qualifier !== null}/>
+      ? <MeaningReading key={i} reading={piece.reading} glyph={piece.glyph ?? ''} bare={proseNotes || qualifier !== null}/>
       : piece.text);
     if (qualifier !== null) return <span key={index} className={`word-hsk-id phrase-style-pill translation-qualifier${regional ? ' translation-region' : ''}${cantonese ? ' translation-cantonese' : ''}`}>{content}</span>;
     if (note !== null) return <span key={index} className="meaning-parenthetical">{content}</span>;
+    // An unbracketed explanation ("structural particle marking an adverbial") is the same
+    // kind of prose as a bracketed one, so it shares that grey note ink in these forms.
+    if (proseNotes && !sentence && segment.style === 'prose') return <span key={index} className="meaning-parenthetical">{content}</span>;
     return segment.style === 'prose' || segment.style === 'pill'
       ? <em key={index} className="italic">{content}</em>
       : <Fragment key={index}>{content}</Fragment>;
