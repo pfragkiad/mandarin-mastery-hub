@@ -1406,3 +1406,6 @@
 - [x] Group verified 1-to-1 pairs for the same sound, using the simplified definition and rank.
 - [x] Position the visible 1-1 pill at the top between the two form boxes, replacing the information icon and retaining its exact hint text.
 - [x] Verify targeted tests (29 passed), live paired Sound card and wide/narrow detail hint (no runtime errors).
+
+## Two-colour verified-pair hint
+- [x] Colour the first 1 green and the second purple; browser-verified both colours and hover/focus hint without page errors.
