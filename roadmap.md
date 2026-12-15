@@ -1,4 +1,5 @@
 # Current request
+- [x] Show 的’s grammar once under de with scoped dì/di references and distinct meanings/audio retained. Checked shared card/search/sound/lesson/practice/game entry points; browser verified at 1280/886/420px; 33 tests pass.
 - [x] Removed readings resize handles and saved sizing; browser-verified title dragging and no horizontal overflow; four focused tests pass.
 - [x] Made the readings popup draggable by its heading and aligned Unihan definition with numbered meaning text; checked both popup placements.
 - [x] Put List meanings pills beside the primary meaning when room permits, otherwise below; browser-checked both libraries at wide/narrow widths.

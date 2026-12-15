@@ -10,6 +10,35 @@ vi.mock('./pointed-meaning', () => ({ PointedParts: () => null }));
 vi.mock('@/lib/catalog-store', () => ({ groupReadingMeanings: () => [] }));
 
 describe('Reading accordion', () => {
+  it('shows 的 grammar once under de and references it from its recorded alternatives', () => {
+    const data = JSON.parse(readFileSync('public/data/translation-senses.json', 'utf8')) as ReviewedTranslationFile;
+    const reviewed = data.entries['的'];
+    if (!reviewed) throw new Error('Missing 的 readings');
+    const { container } = render(<ReadingMeanings translationPopup primary="de" reviewed={reviewed}
+      speaker={reading => <button>Play {reading}</button>}
+      items={Object.values(reviewed).map(record => ({ reading: record.pinyin, meaning: record.originalText }))}/>);
+    fireEvent.click(screen.getByRole('button', { name: 'Translations for de' }));
+    const rows = Array.from(container.querySelectorAll('.reading-accordion-item'));
+    const row = (reading: string) => rows.find(element => element.querySelector('.pinyin')?.textContent === reading);
+    expect(row('de')?.querySelectorAll('.translation-sense-number')).toHaveLength(3);
+    expect(row('dì')?.querySelectorAll('.translation-sense-number')).toHaveLength(1);
+    expect(row('dì')?.textContent).toContain("bull's-eye; target");
+    expect(row('di')?.querySelectorAll('.translation-sense-number')).toHaveLength(0);
+    for (const reading of ['dì', 'di']) {
+      expect(row(reading)?.textContent).toContain('Alternative reading of de in poetry and songs');
+      expect(row(reading)?.textContent).not.toContain('possessive particle');
+      expect(screen.getByRole('button', { name: `Play ${reading}` })).toBeTruthy();
+    }
+    expect(row('dī')?.textContent).toContain('a taxi');
+    expect(row('dí')?.textContent).toContain('really and truly');
+  });
+  it('retains alternative meanings when the source reading is absent', () => {
+    const data = JSON.parse(readFileSync('public/data/translation-senses.json', 'utf8')) as ReviewedTranslationFile;
+    const record = data.entries['的']?.['di'];
+    if (!record) throw new Error('Missing di reading');
+    render(<ReadingMeanings translationPopup reviewed={{ di: record }} items={[{ reading: 'di', meaning: record.originalText }]}/>);
+    expect(screen.getByRole('button', { name: 'Translations for di' }).textContent).toContain('possessive particle');
+  });
   it('keeps measure words in their reading as metadata outside numbered senses', () => {
     const data = JSON.parse(readFileSync('public/data/translation-senses.json', 'utf8')) as ReviewedTranslationFile;
     const record = data.entries['鳥']!['niǎo']!;

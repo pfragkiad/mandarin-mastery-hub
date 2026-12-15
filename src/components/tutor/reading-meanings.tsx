@@ -7,6 +7,7 @@ import type { MeaningPart } from '@/lib/meaning-pointers';
 import { groupReadingMeanings } from '@/lib/catalog-store';
 import { groupedTranslationSenses, isCantoneseUsage, showUsageLabelPill, supplementaryReadingUsage, withoutCantoneseQualifier, type TranslationSense } from '@/lib/translation-senses';
 import { matchingReviewedTranslation, type ReviewedTranslationReading } from '@/lib/reviewed-translation-senses';
+import { pinyinNumbered } from '@/lib/pinyin-tones';
 
 type ReadingItem = { reading: string; meaning: string; parts?: MeaningPart[] | null };
 type ReadingMetadata = { text: string; sourceUnit: number };
@@ -100,6 +101,31 @@ export function ReadingMeanings({ items, sourceItems = [], speaker, className, t
       if (mainRow && sourceUsage?.classifiers.length) {
         for (const text of sourceUsage.classifiers) if (!mainRow.metadata.some(note => note.text === text)) mainRow.metadata.push({ text, sourceUnit: mainRow.metadata.length });
       }
+    }
+    // A source can expand an explicit alternative-pronunciation notice into copied senses.
+    // Reference the visible source reading instead, but only with reciprocal pronunciation
+    // evidence and identical reviewed glosses/labels. Distinct senses and audio stay local.
+    for (const row of rows) {
+      if (!row.exact || row.usage) continue;
+      const references = new Set<string>();
+      row.senses = row.senses.filter(sense => {
+        const scope = sense.notes.find(note => /^alternative reading; .+$/.test(note));
+        if (!scope) return true;
+        const context = scope.slice('alternative reading; '.length);
+        const target = rows.find(other => other !== row && other.exact && !other.usage
+          && other.exact.pronunciationNotes.some(note => {
+            const notice = /^also pr\. (.+) (in .+)$/.exec(note.text);
+            return notice?.[2] === context && (notice[1]?.match(/\[([^\]]+)\]/g) ?? [])
+              .some(token => token.slice(1, -1).toLowerCase() === pinyinNumbered(row.reading).toLowerCase());
+          })
+          && other.senses.some(candidate => candidate.glosses.length === sense.glosses.length
+            && candidate.glosses.every((gloss, index) => gloss.text === sense.glosses[index]?.text)
+            && JSON.stringify(candidate.labels ?? []) === JSON.stringify(sense.labels ?? [])));
+        if (!target) return true;
+        references.add(`Alternative reading of ${target.reading} ${context}; see that reading’s meanings.`);
+        return false;
+      });
+      for (const text of references) row.metadata.push({ text, sourceUnit: row.exact.sourceUnits.length });
     }
     // Display only: drop variant pointers that name nothing but this card's own forms, and
     // never leave a reading without a meaning. Recorded text and review data stay unchanged.
