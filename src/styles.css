@@ -7329,7 +7329,7 @@ html:root .translation-qualifier.translation-qualifier .tile-speaker > svg.lucid
 /* Structured dictionary examples in readings forms: Hanzi + pinyin/audio, translation below.
    The pronunciation row and speaker retain the shared spacing and sizing policy. */
 .dictionary-example-sense { display: block; font-style: normal; }
-.meaning-parenthetical, .dictionary-example-lead, .dictionary-example-tail { color: var(--muted-foreground); font-style: normal; }
+.meaning-parenthetical, .dictionary-example-lead { color: var(--muted-foreground); font-style: normal; }
 .dictionary-example-list { display: grid; gap: 10px; min-width: 0; margin-top: 8px; }
 .dictionary-example { display: grid; gap: 2px; min-width: 0; }
 .dictionary-example-heading { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; min-width: 0; }

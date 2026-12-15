@@ -151,11 +151,11 @@ export function ReadingMeanings({ items, sourceItems = [], speaker, className, t
             {/* Regional/dialect scope belongs with usage, never inside the pinyin label. */}
             {firstSense && row.exact?.region === 'tw' && <><span lang="en" className="word-hsk-id phrase-style-pill translation-qualifier translation-region">Taiwan</span> </>}
             {firstSense && cantonese && <><span lang="en" className="word-hsk-id phrase-style-pill translation-qualifier translation-cantonese">Cantonese</span> </>}
-            {labels?.filter(label => !isCantoneseUsage(label)).map(label => <Fragment key={label}>{showUsageLabelPill(label) ? <span className="word-hsk-id phrase-style-pill translation-qualifier">{label}</span> : <em className="italic"> ({label})</em>} </Fragment>)}
+            {labels?.filter(label => !isCantoneseUsage(label)).map(label => <Fragment key={label}>{showUsageLabelPill(label) ? <span className="word-hsk-id phrase-style-pill translation-qualifier">{label}</span> : <span className="meaning-parenthetical">{label}</span>} </Fragment>)}
             {glosses.map(({ text, source, originalText }, index) => {
               const pointer = row.items[source]?.parts?.find(part => part.text === (originalText ?? text));
               const shown = cantonese ? withoutCantoneseQualifier(text) : text;
-              return <Fragment key={index}>{index > 0 && '; '}{pointer ? <PointedParts parts={[{ ...pointer, text: shown }]} qualifierPills={!row.exact}/> : <MeaningText text={shown} qualifierPills={!row.exact} stackExamples/>}</Fragment>;
+              return <Fragment key={index}>{index > 0 && '; '}{pointer ? <PointedParts parts={[{ ...pointer, text: shown }]} qualifierPills={!row.exact} stackExamples/> : <MeaningText text={shown} qualifierPills={!row.exact} stackExamples/>}</Fragment>;
             })}
             {notes.map((note, index) => <Fragment key={index}> <MeaningText text={`(${note})`} qualifierPills stackExamples/></Fragment>)}
           </>;
