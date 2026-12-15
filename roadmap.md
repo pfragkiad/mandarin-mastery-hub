@@ -1425,6 +1425,8 @@
 - [x] Verified Glyphs and Vocabulary List/Grid switching, Usage return, shared 18px reading/translation and 60px glyph styles, medium-width fit and narrow-screen fallback; 25 focused tests pass.
 
 ## Full primary meanings in List view
-- [ ] Show complete primary-reading meanings directly in Glyphs and Vocabulary List rows; preserve Grid previews and other-readings popups.
-- [ ] Verify 鲜/鮮, Vocabulary and Grid switching with focused tests and the live app.
-- [ ] Remove duplicate header frequency ranks in List rows; retain stroke counts and the right-hand frequency bars.
+- [x] Show complete primary-reading meanings directly in Glyphs and Vocabulary List rows; preserve Grid previews and other-readings popups.
+- [x] Verify 鲜/鮮, Vocabulary and Grid switching with focused tests and the live app.
+- [x] Replace List frequency bars with Written / Subtitles / Podcasts ranks in the header; keep exact source scopes and stroke counts.
+- [x] Arrange List actions in equal-width 3/3 columns, with Web and bookmark together above the reference actions.
+- [x] Twenty focused tests pass; real Glyphs/Vocabulary List rows, Grid previews, header source ranks and grouped actions verified without page errors.

@@ -97,16 +97,19 @@ export function CardSourceAction({ destination, label, children }: { destination
 }
 
 /** Right rail: independent bookmark and exact-source section buttons aligned with Hanzi. */
-export function CardSideRail({ hanzi, bookmarked, onBookmark, indicators }: {
+export function CardSideRail({ hanzi, bookmarked, onBookmark, indicators, internetSearch }: {
   hanzi: string;
   bookmarked: boolean;
   onBookmark: () => void;
   indicators?: ReactNode;
+  /** List rows pair Web and bookmark above their reference actions; Grid keeps its rail. */
+  internetSearch?: WebSearchSource | undefined;
 }) {
   const railRef = useRef<HTMLDivElement | null>(null);
   useRailHanziTop(railRef, [hanzi, indicators]);
+  const bookmark = <Button variant="ghost" size="icon" className="card-bookmark-action card-rail-bookmark" title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, hanzi)} aria-pressed={bookmarked} onClick={onBookmark}><Bookmark className={bookmarked ? 'bookmark-saved' : ''} aria-hidden="true"/></Button>;
   return <div className="card-side-rail" ref={railRef}>
-    <Button variant="ghost" size="icon" className="card-bookmark-action card-rail-bookmark" title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, hanzi)} aria-pressed={bookmarked} onClick={onBookmark}><Bookmark className={bookmarked ? 'bookmark-saved' : ''} aria-hidden="true"/></Button>
+    {internetSearch ? <div className="record-row-web-bookmark"><WebSearchAction source={internetSearch} hanzi={hanzi}/>{bookmark}</div> : bookmark}
     {indicators && <span className="catalog-card-indicators">{indicators}</span>}
   </div>;
 }
