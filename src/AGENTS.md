@@ -23,3 +23,7 @@
 - Readings-popup title dragging uses a separate CSS translate with viewport-clamped offsets, reset on close; it never changes audio controls or record history. Unihan caption and text use the same number-column-plus-gap inset as the meaning lists.
 
 - ReadingMeanings replaces copied alternative-pronunciation senses with scoped references only when validated visible siblings have identical glosses/labels and reciprocal exact pronunciation notices; preserve distinct senses, standalone meanings forms and raw source data. This prevents source-expanded alternatives from repeating whole numbered lists.
+
+- Readings-only spacing reserves a pinyin slot from the sense-number column and shared audio gap; reference-only rows place metadata in row 2 to avoid phantom meaning/accordion tracks. Keep these styles shared by popup and sheet.
+
+- Reading accordion expansion changes content visibility only, never the row background; the separate Unihan overview retains its own styling.

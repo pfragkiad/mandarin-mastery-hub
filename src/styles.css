@@ -7272,11 +7272,10 @@ html:root button.more-readings-badge.more-readings-badge[data-ui-button] { heigh
    list now share one left edge rather than squeezing meanings beside the audio controls. */
 .readings-popup-list .reading-meaning { grid-column: 1; grid-template-columns: minmax(0, 1fr); row-gap: 8px; align-items: start; padding: 10px var(--reading-entry-inset); }
 .readings-popup-list .reading-meaning + .reading-meaning { border-top: 1px solid var(--border); }
-.readings-popup-list .reading-accordion-item[data-state='open'] { background: color-mix(in oklab, var(--foreground) 6%, transparent); }
 .readings-popup-list .reading-meaning-label { grid-column: 1; grid-row: 1; display: flex; justify-content: flex-start; }
 .readings-popup-list .reading-meaning-reading { display: flex; flex: 0 1 auto; flex-wrap: wrap; justify-content: flex-start; gap: var(--pronunciation-group-gap); }
 /* Pinyin, audio and Primary centre together on the header, independent of meaning height. */
-.readings-popup-list .reading-meaning-reading > .pinyin { display: flex; align-items: center; min-height: var(--reading-row-height); white-space: nowrap; }
+.readings-popup-list .reading-meaning-reading > .pinyin { display: flex; align-items: center; min-height: var(--reading-row-height); min-width: calc(3ch + 12px - var(--pronunciation-group-gap)); white-space: nowrap; }
 .readings-popup-list .reading-single-sense { grid-column: 1; grid-row: 2; min-width: 0; display: grid; grid-template-columns: 3ch minmax(0, 1fr); gap: 12px; padding: 0; }
 /* The final fixed track shares the Close button's axis, even when preview text wraps. */
 html:root button.reading-translation-trigger.reading-translation-trigger { display: grid; grid-template-columns: minmax(0, 1fr) auto var(--readings-action-size); align-items: start; width: 100%; min-width: 0; height: auto; min-height: 0; padding: 0; gap: 8px; font-size: inherit !important; line-height: inherit; font-weight: inherit; text-align: left; white-space: normal; text-decoration: none; }
@@ -7294,6 +7293,8 @@ html:root button.reading-translation-trigger.reading-translation-trigger { displ
 .reading-translation-content { padding: 0 0 4px; }
 /* Metadata belongs to the translation text, not its reserved sense-number column. */
 .reading-translation-metadata { grid-column: 1; grid-row: 4; min-width: 0; padding-left: calc(3ch + 12px); }
+/* A reference-only reading has no numbered meanings or expander: do not reserve their rows. */
+.readings-popup-list .reading-accordion-item:not(:has(.reading-first-sense)) > .reading-translation-metadata { grid-row: 2; }
 .translation-senses { margin: 0; padding: 0; list-style: none; font-size: var(--small-card-meaning-size); line-height: var(--small-card-meaning-line); }
 .translation-senses > li { display: grid; grid-template-columns: 3ch minmax(0, 1fr); gap: 12px; margin-block: 10px; text-align: left; }
 .translation-sense-number { text-align: center; align-self: start; font-variant-numeric: tabular-nums; color: var(--muted-foreground); }
