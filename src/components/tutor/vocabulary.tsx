@@ -30,7 +30,6 @@ import { DetailLoading, useDetailLoading } from './detail-loading';
 import { GridCardPlaceholder } from './section-placeholder';
 import { DraftFilterForm, PinyinSearchInput } from './filter-form';
 import { LibraryTools } from './library-tools';
-import { useSmallLibraryScreen } from './use-small-library-screen';
 import { cardRevealClass } from './card-reveal-toggle';
 import { LessonHintsProvider } from './lesson-hints';
 import { useCardPeek } from './card-peek';
@@ -49,8 +48,8 @@ const ADD_WORD_ENABLED = false;
 
 export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId = '', tab, page, sort, seed = 1, collection = 'All collections', subtopic = ALL_SUBTOPICS, level = 'All levels', status = 'All words', py = undefined, pos = 'All types', style = 'All styles', band = ALL_IDIOM_BANDS, bandUpTo = undefined, rank = undefined, freq = undefined, onWordOpen, onPageChange, onFiltersChange }: { revealId?: string; initialQuery?: string; initialWordId?: string; sort?: Sort | undefined; seed?: number | undefined; tab?: 'word' | 'idiom' | 'phrase'; page?: number; collection?: string; subtopic?: string; level?: string; status?: string; py?: 'pinyin' | 'exact' | undefined; pos?: string; style?: string; band?: string; bandUpTo?: '1' | undefined; rank?: WordRankSource | undefined; freq?: WordRankSource | undefined; onWordOpen?: (id: string | null, page?: number) => void; onPageChange?: (page: number) => void; onFiltersChange?: (filters: Filters, replace?: boolean) => void } = {}) {
   const [listChoice, setListChoice] = useState(false);
-  const smallLibrary = useSmallLibraryScreen();
-  const rowList = listChoice && !smallLibrary;
+  // List is a layout choice, not a wide-screen mode: once chosen it stays a list at every width.
+  const rowList = listChoice;
   const rowClass = rowList ? ' record-row-grid' : '';
   const wantedLevels = !initialWordId && tab !== 'phrase' && level !== 'All levels' ? parseSelectedLevels(level) : undefined;
   const wantedKey = wantedLevels?.join(',') ?? '';

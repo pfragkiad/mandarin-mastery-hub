@@ -88,7 +88,6 @@ import { GridCardPlaceholder } from './section-placeholder';
 import { DraftFilterForm, FilterWideningToggle, PinyinSearchInput } from './filter-form';
 import { FrequencyRangeControl, StrokeRangeControl } from './game-controls';
 import { LibraryTools } from './library-tools';
-import { useSmallLibraryScreen } from './use-small-library-screen';
 import { cardRevealClass } from './card-reveal-toggle';
 import { HintChar, LessonHintsProvider, useLessonHints } from './lesson-hints';
 import { useCardPeek, isPlainCardDoubleClick } from './card-peek';
@@ -679,8 +678,8 @@ export type CharactersSearch = { exampleList?: string | undefined; /** Kind swit
 export function CharactersPage({ search, onSearch }: { search: CharactersSearch; onSearch: (next: CharactersSearch, replace?: boolean) => void }) {
   const { preferences, catalogVersion, saved } = useWorkspace();
   const [listChoice, setListChoice] = useState(false);
-  const smallLibrary = useSmallLibraryScreen();
-  const rowList = listChoice && !smallLibrary;
+  // List is a layout choice, not a wide-screen mode: once chosen it stays a list at every width.
+  const rowList = listChoice;
   const rowClass = rowList ? ' record-row-grid' : '';
   const catalogReady = catalogVersion > 0;
   // Subscribe only the feedback boundary so the skeleton paints before expensive sorting.

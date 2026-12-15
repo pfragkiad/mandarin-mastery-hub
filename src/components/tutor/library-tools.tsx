@@ -30,6 +30,8 @@ export function LibraryTools({ flashcards, drawing, sort, layout }: { flashcards
         same words as the View sheet's own "Sort" / "Show" headings instead. */}
     {!small && sort && <><span className="library-tool-label">Sort by</span><LibrarySort {...sort} layout="toolbar"/></>}
     {small ? <><CardRevealToggle study sort={sort}/>{mobilePlay}</> : <CardRevealToggle play={desktopPlay} faceLabel="View"/>}
-    {!small && layout && <div className="view-tools" role="group" aria-label="Record layout"><Button variant="ghost" size="icon" className={!layout.list ? 'selected' : ''} aria-label="Grid view" title="Grid view" aria-pressed={!layout.list} onClick={() => layout.onChange(false)}><LayoutGrid/></Button><Button variant="ghost" size="icon" className={layout.list ? 'selected' : ''} aria-label="List view" title="List view" aria-pressed={layout.list} onClick={() => layout.onChange(true)}><List/></Button></div>}
+    {/* The layout choice belongs to the library, not to a screen size: it stays available
+        everywhere so a chosen List never silently turns back into cards. */}
+    {layout && <div className="view-tools" role="group" aria-label="Record layout"><Button variant="ghost" size="icon" className={!layout.list ? 'selected' : ''} aria-label="Grid view" title="Grid view" aria-pressed={!layout.list} onClick={() => layout.onChange(false)}><LayoutGrid/></Button><Button variant="ghost" size="icon" className={layout.list ? 'selected' : ''} aria-label="List view" title="List view" aria-pressed={layout.list} onClick={() => layout.onChange(true)}><List/></Button></div>}
   </div>;
 }
