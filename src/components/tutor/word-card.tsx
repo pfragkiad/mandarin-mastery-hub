@@ -396,7 +396,7 @@ export function WordCard({ word, rowList = false, list = false, initiallyOpen = 
       <WordLessonIndicator word={word} destination={{ to: '/vocabulary', word: word.id, tab: vocabularyKind(word), examples: 'lesson' }} unavailableLabel={`No lessons recorded for ${word.hanzi}`}/>
       {word.sentence || word.entry?.examples.length
         ? <CardSourceAction destination={{ to: '/vocabulary', word: word.id, tab: vocabularyKind(word), examples: 'phrase' }} label={`Open phrases for ${word.hanzi}`}><Quote className="catalog-source-icon" aria-hidden="true"/></CardSourceAction>
-        : <CardSourceUnavailable label={`No phrases recorded for ${word.hanzi}`} text="In a phrase"><Quote className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable>}
+        : <CardSourceUnavailable label={`No phrases recorded for ${word.hanzi}`} text="Phrases"><Quote className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable>}
       <WrittenFormIdiomIndicator hanzi={word.hanzi} script={word.script} destination={{ to: '/vocabulary', word: word.id, tab: vocabularyKind(word), examples: 'idiom' }}/>
     </>}
     {Array.from(word.hanzi).some(isChineseGlyph)

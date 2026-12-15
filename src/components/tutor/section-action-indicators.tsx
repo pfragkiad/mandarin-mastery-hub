@@ -14,7 +14,7 @@ export function CharacterWordIndicator({ hanzi, destination }: { hanzi: string; 
   if (!vocabularyReady) return null;
   return characterWords(hanzi, items, preferences.includeTraditional).length
     ? <CardSourceAction destination={destination} label={`Open words for ${hanzi}`}><Icon className="catalog-source-icon" aria-hidden="true"/></CardSourceAction>
-    : <CardSourceUnavailable label={`No words recorded for ${hanzi}`} text="In a word"><Icon className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable>;
+    : <CardSourceUnavailable label={`No words recorded for ${hanzi}`} text="Words"><Icon className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable>;
 }
 
 /** Whole written-form idiom membership, never individual-character or semantic
@@ -33,5 +33,5 @@ export function WrittenFormIdiomIndicator({ hanzi, script, destination }: { hanz
   if (available?.key !== key) return null;
   return available.has
     ? <CardSourceAction destination={destination} label={`Open idioms for ${hanzi}`}><Icon className="catalog-source-icon" aria-hidden="true"/></CardSourceAction>
-    : <CardSourceUnavailable label={`No idioms recorded for ${hanzi}`} text="In an idiom"><Icon className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable>;
+    : <CardSourceUnavailable label={`No idioms recorded for ${hanzi}`} text="Idioms"><Icon className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable>;
 }

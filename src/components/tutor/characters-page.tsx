@@ -681,7 +681,7 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
     {kind === 'Characters' && <CharacterWordIndicator hanzi={entry.hanzi} destination={{ ...sourceDestination, examples: 'word' }}/>}
     {kind === 'Components' && (hasExample
       ? <CardSourceAction destination={{ ...sourceDestination, examples: 'character' }} label={`Open parent characters for ${entry.hanzi}`}><Puzzle className="catalog-source-icon" aria-hidden="true"/></CardSourceAction>
-      : gSourceParents !== null && <CardSourceUnavailable label={`No parent characters recorded for ${entry.hanzi}`} text="In a character"><Puzzle className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable>)}
+      : gSourceParents !== null && <CardSourceUnavailable label={`No parent characters recorded for ${entry.hanzi}`} text="Characters"><Puzzle className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable>)}
     {hasBreakdown ? <CardSourceAction destination={{ ...sourceDestination, card: 'decomposition' }} label={`Open decomposition for ${entry.hanzi}`}><GitBranch className="catalog-source-icon" aria-hidden="true"/></CardSourceAction> : <CardSourceUnavailable label={`No decomposition recorded for ${entry.hanzi}`} text="Decomposition"><GitBranch className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable>}
     <EtymologyIndicator recordId={entry.id} hanzi={entry.hanzi} relatedRecords={relatedEtymologyRecords} familyId={entry.kangxiIndex} formKey={entry.radicalVariant} destination={{ ...sourceDestination, card: 'etymology' }} unavailableLabel={`No etymology recorded for ${entry.hanzi}`}/>
   </> : null;

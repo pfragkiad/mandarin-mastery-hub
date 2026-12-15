@@ -1,4 +1,6 @@
 # Current request
+- [x] Checked meaning-pill identification against the frontend handover: all 164 terms and the exact-context audit match; readings-form pill example and 98 focused tests pass.
+- [x] Checked Grid/List and folded menus across Characters, Components, Radicals, Strokes, Words, Phrases and Idioms; disabled labels now match available section names.
 - [x] Restrict Web search links and the Preferences option to verified admins; non-admins receive an off effective preference even with an older enabled save.
 - [x] Keep Draw’s character selector, square and controls in a fixed left column independently of Strokes visibility; browser-check locked/revealed Recall and pinned/hidden/floating Strokes at wide and narrow widths.
 - [x] Draw and Decomposition/Etymology character selectors now show 要’s primary reading yào and primary meaning “to want”; Draw has exact-reading audio in both views and decomposition retains audio on its selected card. Browser-verified both closed cards and dropdowns; 10 focused tests pass.
