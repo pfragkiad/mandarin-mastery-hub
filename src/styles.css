@@ -2127,9 +2127,9 @@ html:root .source-info-popover > p { font-size: 13px; }
 :is(.detail-sheet, .global-search) .detail-sheet-resize { right: -14px; top: 50%; bottom: auto; transform: translateY(-50%); width: 14px; height: 48px; cursor: ew-resize; border: 0; box-shadow: none; background: transparent; color: var(--muted-foreground); }
 :is(.detail-sheet, .global-search) .detail-sheet-resize:hover, :is(.detail-sheet, .global-search) .detail-sheet-resize:focus-visible { transform: translateY(-50%); color: var(--primary); }
 :is(.detail-sheet, .global-search) .detail-sheet-resize svg { width: 12px; height: 20px; }
-/* The readings popup clips its own edges, so its width grip sits just inside the right edge.
-   It keeps the shared bordered handle look so it reads as a control, not a stray icon. */
-.readings-popover .detail-sheet-resize { right: 2px; top: 50%; bottom: auto; transform: translateY(-50%); width: 16px; height: 56px; cursor: ew-resize; }
+/* Like the shared detail window, keep the grip outside the form so it never covers
+   the body's scrollbar. The popup reserves viewport room for this bordered control. */
+.readings-popover .detail-sheet-resize { right: -18px; top: 50%; bottom: auto; transform: translateY(-50%); width: 16px; height: 56px; cursor: ew-resize; }
 .readings-popover .detail-sheet-resize:hover, .readings-popover .detail-sheet-resize:focus-visible { transform: translateY(-50%); }
 .readings-popover .detail-sheet-resize svg { width: 12px; height: 20px; }
 .global-search .detail-sheet-resize-corner { right: 4px; bottom: 4px; width: 20px; height: 20px; cursor: nwse-resize; border: 0; box-shadow: none; background: transparent; color: var(--muted-foreground); }
@@ -7269,7 +7269,7 @@ html:root button.more-readings-badge.more-readings-badge[data-ui-button] { heigh
 .readings-form { --readings-action-size: 36px; --readings-form-inset: 18px; width: min(560px, calc(100vw - 32px)); max-height: min(75dvh, calc(var(--radix-popover-content-available-height, 75dvh) - 12px)); overflow-y: auto; overflow-x: hidden; padding: var(--readings-form-inset); border-radius: var(--form-radius); background: var(--card); color: var(--foreground); box-shadow: var(--shadow-popover); container-type: inline-size; }
 /* The anchored popup keeps its natural height but takes the shared width variable, so the
    grip can widen it; the bottom sheet stays a full-width form with no grip. */
-.readings-form.readings-popover { position: relative; display: flex; flex-direction: column; overflow: hidden; width: min(var(--detail-sheet-width, 560px), calc(100vw - 32px)); }
+.readings-form.readings-popover { position: relative; display: flex; flex-direction: column; overflow: visible; width: min(var(--detail-sheet-width, 560px), calc(100vw - 48px)); }
 .readings-form.readings-popover > .readings-form-heading { flex: none; }
 /* The body reaches the form's own edges so a reading section's background can span the
    whole width; its padding puts the content back at the shared inset. */

@@ -88,7 +88,7 @@ export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview,
   // The dragged width belongs to this opening only, so it is dropped when the form closes.
   return <Popover open={open} onOpenChange={next => { if (!next) resize.reset(); setOpen(next); }}>
     <PopoverTrigger asChild>{trigger}</PopoverTrigger>
-    <PopoverContent ref={resize.sheet} style={{ ...resize.style, translate: `${position.x}px ${position.y}px` }} className="readings-form readings-popover" align="start" side={side} collisionPadding={8} aria-label={`${title} of ${glyph}`} onClick={event => event.stopPropagation()}>
+    <PopoverContent ref={resize.sheet} style={{ ...resize.style, translate: `${position.x}px ${position.y}px` }} className="readings-form readings-popover" align="start" side={side} collisionPadding={24} aria-label={`${title} of ${glyph}`} onClick={event => event.stopPropagation()}>
       {/* Drag only the title band; close, speakers and meaning expanders stay independent. */}
       <div className="readings-form-heading" onPointerDown={event => {
         if (event.button !== 0 || (event.target as HTMLElement).closest('button') || !resize.sheet.current) return;
@@ -99,7 +99,9 @@ export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview,
       }} onPointerMove={event => {
         const drag = moving.current;
         if (!drag) return;
-        setPosition({ x: drag.offsetX + readingsDragDelta(event.clientX - drag.x, drag.left, drag.width, window.innerWidth), y: drag.offsetY + readingsDragDelta(event.clientY - drag.y, drag.top, drag.height, window.innerHeight) });
+        // Include the outside width grip in the horizontal bounds so title dragging
+        // cannot strand it beyond the viewport; vertical bounds still use the form alone.
+        setPosition({ x: drag.offsetX + readingsDragDelta(event.clientX - drag.x, drag.left, drag.width + 18, window.innerWidth), y: drag.offsetY + readingsDragDelta(event.clientY - drag.y, drag.top, drag.height, window.innerHeight) });
       }} onPointerUp={event => {
         moving.current = null;
         if (event.currentTarget.hasPointerCapture(event.pointerId)) event.currentTarget.releasePointerCapture(event.pointerId);
