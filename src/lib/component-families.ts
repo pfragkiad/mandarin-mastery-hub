@@ -13,7 +13,20 @@
 //      (⺀ is listed under 冫 but its identity is #3 丶, so it stays separate);
 //   3. its own recorded reading is empty (it presents the family reading), equals the
 //      family reading, or is the same syllable recorded without a tone mark
-//      (氵 "shui" ↔ 水 shuǐ). A different recorded sound (纟 sī vs 糸 mì) keeps it apart.
+//      (氵 "shui" ↔ 水 shuǐ). A different recorded sound normally keeps it apart.
+//
+// Owner-reviewed exception to rule 3 only: these exact non-lexical component forms join the
+// recorded family even though the import also carries another reading. Rules 1 and 2 still
+// apply, so this cannot merge an ambiguous/shared form or a contradictory Kangxi identity.
+// The list is deliberately closed: look-alike lexical characters never become eligible by
+// shape or by a similar dictionary note. Presentation still gives each form the family
+// reading/audio through radicalVariantFallback; its own record and source text stay intact.
+const REVIEWED_COMPONENT_FORMS: Readonly<Record<number, ReadonlySet<string>>> = {
+  5: new Set(['乛']),
+  86: new Set(['灬']),
+  120: new Set(['纟', '糹']),
+  146: new Set(['覀']),
+};
 // The family's main form (family.canonical) must itself be a Components record.
 //
 // Simplified/Traditional script partners (Unihan, character-variants.ts) of a member join
@@ -61,7 +74,8 @@ function build() {
       if ((familyCount.get(glyph) ?? 0) !== 1 || (shared[glyph]?.families.length ?? 0) > 1) continue;
       const identity = radicalIdentity(glyph).radicals;
       if (identity.length && !(identity.length === 1 && identity[0]?.number === family.id)) continue;
-      if (!sharesFamilyReading(ownReading.get(glyph) ?? '', familyReadings)) continue;
+      const reviewedComponentForm = REVIEWED_COMPONENT_FORMS[family.id]?.has(glyph) ?? false;
+      if (!reviewedComponentForm && !sharesFamilyReading(ownReading.get(glyph) ?? '', familyReadings)) continue;
       forms.push(glyph);
     }
     if (forms.length < 2) continue;

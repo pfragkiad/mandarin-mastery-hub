@@ -12,6 +12,15 @@ it('component variants without a name borrow their Kangxi radical reading (扌 �
   expect(radicalVariantFallback('土', 'tǔ')).toBeNull();
 });
 
+it('approved non-lexical component forms use their family reading and audio target', () => {
+  const read = (f: string) => JSON.parse(fs.readFileSync(`public/data/${f}`, 'utf8'));
+  hydrateCatalog(readCatalog(), read('radical-identities.json'), read('radical-strokes.json'));
+  for (const [glyph, ownReading, headingGlyph, pinyin] of [
+    ['乛', 'ya', '乙', 'yǐ'], ['灬', 'biāo', '火', 'huǒ'], ['覀', 'xī', '襾', 'yà'],
+    ['纟', 'sī', '糸', 'mì'], ['糹', 'sī', '糸', 'mì'],
+  ] as const) expect(radicalVariantFallback(glyph, ownReading), glyph).toMatchObject({ headingGlyph, pinyin, spoken: headingGlyph, reading: pinyin });
+});
+
 it('traditional variant 訁 inherits the family 149 meaning for its practice translation', () => {
   const read = (f: string) => JSON.parse(fs.readFileSync(`public/data/${f}`, 'utf8'));
   hydrateCatalog(readCatalog(), read('radical-identities.json'), read('radical-strokes.json'));
