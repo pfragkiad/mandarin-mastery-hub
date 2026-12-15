@@ -1,6 +1,6 @@
 # Current request
-- [ ] Allow horizontal-only resizing of the anchored readings form; the width is not remembered after it closes.
-- [ ] Trace: do not show the "Reveal this character?" confirmation when that character is already completed or revealed.
+- [x] Allow horizontal-only resizing of the anchored readings form through the shared width grip; the width is not remembered after it closes. Browser-verified the form widens without flipping to the other viewport edge, the phone sheet keeps no grip, and 50 focused tests pass.
+- [x] Trace/Recall: the headword no longer shows the "Reveal this character?" confirmation once the practised character is finished or revealed. Browser-verified on 不要 (hero target disappears after revealing 要); 4 focused tests pass.
 - [x] Restore the original side-by-side reading/meaning alignment without changing the approved typography or content.
 - [x] Add subtle alternating grey backgrounds per reading section, stable during expansion.
 - [x] Show "possessive particle" as a pill in the reviewed readings form.

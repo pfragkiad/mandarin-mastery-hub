@@ -1,6 +1,6 @@
 import { fireEvent, render, screen } from '@testing-library/react';
 import { describe, expect, it, vi } from 'vitest';
-import { RecallRevealTarget, requestRecallReveal, useRecallRevealRequest } from './recall-reveal';
+import { RecallRevealTarget, recallHeroNeedsReveal, requestRecallReveal, useRecallRevealRequest } from './recall-reveal';
 
 describe('confirmed Recall reveal', () => {
   it('does not reveal when the hidden picture is clicked or confirmation is cancelled', () => {
@@ -35,5 +35,12 @@ describe('confirmed Recall reveal', () => {
     expect(selected).toHaveBeenCalledTimes(1);
     expect(unselected).not.toHaveBeenCalled();
     expect(otherCard).not.toHaveBeenCalled();
+  });
+
+  it('keeps the heading confirmation only while the practised character is still hidden', () => {
+    expect(recallHeroNeedsReveal(true, '', '要')).toBe(true);
+    expect(recallHeroNeedsReveal(true, '要', '要')).toBe(false);
+    expect(recallHeroNeedsReveal(true, '要', '不')).toBe(true);
+    expect(recallHeroNeedsReveal(false, '', '要')).toBe(false);
   });
 });

@@ -21,6 +21,12 @@ export function useRecallRevealRequest(cardKey: string, active: boolean, onRevea
   }, [cardKey, active, onReveal]);
 }
 
+/** The heading's confirmation asks for the character currently practised, so it belongs to that
+ * character alone: once it is finished or revealed, the headword keeps no dead reveal target. */
+export function recallHeroNeedsReveal(recall: boolean, revealed: string, selected: string): boolean {
+  return recall && !revealed.includes(selected);
+}
+
 /** Transparent hit target over a blurred heading or hidden picture. The existing alert
  * dialog keeps Cancel focused and never exposes the answer before confirmation. */
 export function RecallRevealTarget({ children, onReveal, multiCharacter = false }: { children: ReactNode; onReveal: () => void; multiCharacter?: boolean }) {
