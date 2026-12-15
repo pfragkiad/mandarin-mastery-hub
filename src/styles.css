@@ -7508,14 +7508,17 @@ html:root .small-grid-content.small-grid-content .glyph-usage-reference .pinyin-
    and all following numbered meanings on exactly the same left text edge. */
 html:root .record-row-grid .record-row-card { position: relative; display: grid; grid-template-columns: auto 24px minmax(0, 1fr) auto; grid-template-rows: auto auto auto auto; min-height: 0; height: auto; gap: 0 var(--grid-card-inner-gap); padding: 12px 0; align-items: center; border: 0; border-top: 1px solid var(--border); border-radius: 0; background: transparent; box-shadow: none; transform: none; }
 html:root .record-row-grid .record-row-card:is(:hover, :focus-within, .is-selected) { border-color: var(--border); background: transparent; box-shadow: none; transform: none; }
-html:root .record-row-grid .record-row-card > .word-card-top { grid-column: 1 / 4; grid-row: 1; padding: 0 0 6px; min-width: 0; }
+/* Metadata and tools share a content-sized flex line, independent of the full-width
+   reading/meaning subgrid. Never let a flexible text track push actions to the page edge. */
+html:root .record-row-grid .record-row-heading { grid-column: 1 / -1; grid-row: 1; display: flex; align-items: center; flex-wrap: wrap; gap: 6px 12px; padding-bottom: 6px; min-width: 0; }
+html:root .record-row-grid .record-row-heading > .word-card-top { flex: 0 1 auto; width: auto; max-width: 100%; padding: 0; min-width: 0; }
 /* Source ranks: every source while the row has room; a row whose actions fold into the menu
    (measured on the row by RecordRowTools) keeps the grid's single rank label instead. */
 .row-ranks-all, .row-rank-single { display: contents; }
 .record-row-card:not([data-row-compact]) .row-rank-single, .record-row-card[data-row-compact] .row-ranks-all { display: none; }
-html:root .record-row-grid .record-row-card > .record-row-tools { grid-column: 4; grid-row: 1; justify-self: end; display: flex; align-items: center; flex-wrap: nowrap; gap: 6px; padding-bottom: 6px; }
+html:root .record-row-grid .record-row-heading > .record-row-tools { flex: none; display: flex; align-items: center; flex-wrap: nowrap; gap: 6px; }
 /* Header actions are the cards' own shared buttons, shown icon-only: their words never
-   appear here, so the row keeps one compact line beside the bookmark at the far right. */
+   appear here, so the row keeps one compact action group with the bookmark last. */
 html:root .record-row-tools :is(.card-action-label, .card-source-label, .practice-row-action-label) { display: none; }
 html:root .record-row-tools > :is(button, a, .card-source-unavailable) { width: 32px; height: 32px; min-width: 0; padding: 0; justify-content: center; gap: 0; border: 1px solid var(--border); border-radius: var(--form-radius); background: transparent; box-shadow: none; color: var(--muted-foreground); }
 html:root .record-row-tools > :is(button, a):is(:hover, :focus-visible) { color: var(--foreground); background: var(--accent); }

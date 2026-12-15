@@ -1,4 +1,5 @@
 # Current request
+- [x] Move List action groups directly beside row metadata in both libraries: verified 12px gaps at 1280/1474/2200px, retained single ranks and folded menus at 360/420px, no overflow and unchanged Grid headers; 9 shared tests pass.
 - [x] Capped Glyphs and Vocabulary at 1400px on large screens, keeping their headings, controls, pagination and Grid/List records aligned; browser-checked both pages at 2200px, the current 1553px viewport and 420px with no overflow.
 - [x] Checked meaning-pill identification against the frontend handover: all 164 terms and the exact-context audit match; readings-form pill example and 98 focused tests pass.
 - [x] Checked Grid/List and folded menus across Characters, Components, Radicals, Strokes, Words, Phrases and Idioms; disabled labels now match available section names.

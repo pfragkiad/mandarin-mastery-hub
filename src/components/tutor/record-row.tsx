@@ -7,7 +7,7 @@ import { MeaningText } from './meaning-text';
 
 /**
  * Shared parts of a library List row (Glyphs and Vocabulary), so both libraries keep one row:
- * header pills with the record's icon-only actions and its bookmark at the far right, a
+ * header pills immediately followed by the record's icon-only actions and bookmark, a
  * meanings pill, and the record's own card body (Hanzi, reading, first meaning on at most
  * two lines).
  * The record cards own the data; these parts only arrange it.
@@ -124,8 +124,14 @@ export function rowToolsNeedMenu(neededWidth: number, cardWidth: number): boolea
   return neededWidth > cardWidth * 0.5 + 1;
 }
 
-/** Header tools: the record's own shared actions as icon-only buttons, then the bookmark at
- * the far right. `pinned` (Trace and Recall) never enters the menu; `rest` (Usage,
+/** List-only header groups metadata and actions at their natural widths. Wrapping the
+ * complete action group preserves the reading tracks below; Grid keeps its original header. */
+export function RecordRowHeading({ enabled, header, tools }: { enabled: boolean; header: ReactNode; tools: ReactNode }) {
+  return enabled ? <div className="record-row-heading">{header}{tools}</div> : <>{header}</>;
+}
+
+/** Header tools: the record's own shared actions as icon-only buttons, then the bookmark
+ * last. `pinned` (Trace and Recall) never enters the menu; `rest` (Usage,
  * Decomposition, Etymology, Web) sits inline while the row has room for every button and
  * folds into a "⋯" menu when it does not. The switch is measured on the row itself — the
  * width all buttons need against the room the record's own card gives them — so it follows
