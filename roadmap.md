@@ -1391,3 +1391,7 @@
 
 ## Substitute explanation (2026-12-15)
 - [x] Add a shared substitute hint to the form selector itself and the Substitute grid pill, without changing classification; wide/narrow browser checks and 13 existing tests pass.
+
+## Secondary-reading search results (2026-12-15)
+- [x] Glyphs grid: one card per matching secondary reading (its own pinyin/audio/first meaning), "Secondary reading" pill, "Secondary entries" switch.
+- [x] Search everything: same secondary-reading rows with the pill and switch.

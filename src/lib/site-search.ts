@@ -26,7 +26,7 @@ const wordSearchText = (w: Word) => {
 };
 export type SearchHit =
   | { kind: 'Word'; word: Word }
-  | { kind: ReferenceKind; hanzi: string; pinyin: string; meaning: string; note: string; script?: CharacterScript; readingSplit?: { reading: string; meaning: string }[] };
+  | { kind: ReferenceKind; hanzi: string; pinyin: string; meaning: string; note: string; script?: CharacterScript; readingSplit?: { reading: string; meaning: string }[]; /** Search everything row for this exact secondary reading (secondary-reading-results.ts). */ matchedReading?: string };
 
 // Pinyin search modes shared with the library filters: 'pinyin' restricts the
 // query to readings, 'exact' additionally requires the whole reading to match
