@@ -189,7 +189,7 @@ export function libraryPage<T extends { id: string | number }>(entries: T[], pag
   return { entries: entries.slice((current - 1) * size, current * size), pages, current };
 }
 
-type IndexedGlyph = { kind: LibraryKind; id: string; pinyin: string; meaning: string; script?: CharacterScript };
+type IndexedGlyph = { kind: LibraryKind; id: string; pinyin: string; meaning: string; script?: CharacterScript; variant?: string };
 /** Exact catalogue forms, including recorded radical variants. Graphical-part cards and
  * contextual identification share this boundary so neither relabels a lexical leaf. */
 export function knownCatalogueGlyphs(): Set<string> {
@@ -205,14 +205,18 @@ export function knownCatalogueGlyphs(): Set<string> {
   return known;
 }
 const glyphCache = { version: -1, index: null as null | Record<string, IndexedGlyph> };
+const decompositionCache = { version: -1, index: null as null | Record<string, IndexedGlyph> };
 // Glyphs inside a sourced tree point at real library records. This resolves a glyph to
 // its card; when a glyph exists as several records, the radical card wins.
-export function glyphIndex(): Record<string, IndexedGlyph> {
-  if (glyphCache.version === catalog.version && glyphCache.index) return glyphCache.index;
+export function glyphIndex(priority: 'default' | 'decomposition' = 'default'): Record<string, IndexedGlyph> {
+  const cache = priority === 'decomposition' ? decompositionCache : glyphCache;
+  if (cache.version === catalog.version && cache.index) return cache.index;
   const index: Record<string, IndexedGlyph> = {};
   // Exact recorded stroke symbols are valid tree leaves too. Put them last so
   // shared forms keep their existing lexical/radical identity; never index seed samples.
-  const kinds: LibraryKind[] = ['Radicals', 'Characters', 'Components'];
+  // Decomposition references choose exact Components, then Characters, then Radicals.
+  // This is a destination rule, never an assignment of the owning record's radical.
+  const kinds: LibraryKind[] = priority === 'decomposition' ? ['Components', 'Characters', 'Radicals'] : ['Radicals', 'Characters', 'Components'];
   if (catalog.strokes.length) kinds.push('Strokes');
   for (const kind of kinds) {
     for (const entry of libraryEntries(kind)) {
@@ -223,18 +227,48 @@ export function glyphIndex(): Record<string, IndexedGlyph> {
       else if (kind === 'Characters' && entry.script) existing.script = entry.script;
     }
   }
+  if (priority === 'decomposition') {
+    // The recorded radical-only forms have no ordinary row. Preserve their exact
+    // family-qualified form key rather than substituting a heading or an alias.
+    const forms = new Map<string, { heading: LibraryEntry; form: RadicalForm }[]>();
+    for (const heading of libraryEntries('Radicals')) {
+      if (heading.kangxiIndex === undefined) continue;
+      for (const form of radicalFamily(heading.kangxiIndex)?.forms ?? []) {
+        const existing = forms.get(form.character) ?? [];
+        existing.push({ heading, form });
+        forms.set(form.character, existing);
+      }
+    }
+    for (const [glyph, matches] of forms) {
+      if (index[glyph] || matches.length !== 1) continue;
+      const match = matches[0];
+      if (!match) continue;
+      const entry = radicalVariantEntry(match.heading, match.form);
+      index[glyph] = { kind: 'Radicals', id: match.heading.id, variant: match.form.key, pinyin: entry.pinyin, meaning: entry.meaning };
+    }
+  }
   // Missing symbol records may link to a unique sourced canonical identity.
   // Existing exact records remain intact; ambiguous identities never pick a radical.
   for (const identity of Object.values(catalog.radicalIdentities.identities)) {
     if (identity.glyph in index || identity.radicals.length !== 1) continue;
     const radical = identity.radicals[0];
-    const target = radical ? index[radical.glyph] : undefined;
+    if (!radical) continue;
+    if (priority === 'decomposition') {
+      const heading = libraryEntries('Radicals').find(entry => entry.hanzi === radical.glyph);
+      if (heading) index[identity.glyph] = { kind: 'Radicals', id: heading.id, pinyin: heading.pinyin, meaning: heading.meaning };
+      continue;
+    }
+    const target = index[radical.glyph];
     if (target?.kind === 'Radicals') index[identity.glyph] = target;
   }
-  glyphCache.version = catalog.version;
-  glyphCache.index = index;
+  cache.version = catalog.version;
+  cache.index = index;
   return index;
 }
+
+/** Shared exact-record priority for graphical decomposition only. */
+export const decompositionGlyphIndex = () => glyphIndex('decomposition');
+export const decompositionDestination = (glyph: string, includeTraditional = false) => libraryDestination(glyph, includeTraditional, 'decomposition');
 
 /** Script belongs to the exact recorded form, never a canonical-symbol link or its parent tree. */
 export function glyphScript(glyph: string): CharacterScript | undefined {
@@ -263,12 +297,12 @@ function libraryPosition(kind: LibraryKind, id: string, includeTraditional: bool
   return cached.order.get(id) ?? -1;
 }
 
-export function libraryDestination(glyph: string, includeTraditional = false) {
-  const hit = glyphIndex()[glyph];
+export function libraryDestination(glyph: string, includeTraditional = false, priority: 'default' | 'decomposition' = 'default') {
+  const hit = glyphIndex(priority)[glyph];
   if (!hit) return undefined;
   const index = libraryPosition(hit.kind, hit.id, includeTraditional);
   const page = index < 0 ? 1 : Math.floor(index / LIBRARY_PAGE_SIZE) + 1;
-  return { tab: hit.kind, id: hit.id, ...(page > 1 ? { page } : {}) };
+  return { tab: hit.kind, id: hit.id, ...(hit.variant ? { variant: hit.variant } : {}), ...(page > 1 ? { page } : {}) };
 }
 
 /** A Kangxi variant form without its own recorded component name or reading inherits the

@@ -1,4 +1,9 @@
 # Current request
+- [x] Reran duplicate Component-parent suppression and exact declared-Radical tests alongside decomposition priority; no duplicate/incorrect membership introduced.
+- [x] Confirmed all 1,811 known Hanzi leaves are Components (the only other leaf is ？); BabelStone counts match the supplied 1,770/15/3/8/353 categories.
+- [x] Verified the existing declared-only Radical rule remains unchanged.
+- [x] Applied exact Component → Character → Radical priority to decomposition references, with family-qualified radical-only forms and original stroke/graphical records retained.
+- [x] Verified 桌’s recorded decompositions and 木’s declared-only usage in the browser; 171 focused tests pass.
 - [x] Restricted Radical component examples and exact-form references to matching metadata; 103 focused tests pass and both 木 lists exclude 休/床 in the browser.
 - [x] Restricted Radical character examples to the Radical shown in each character’s metadata; 木 includes 本 and excludes 休/床.
 - [x] Added shared tooltips explaining Characters, Components and Radicals “In a character”, plus Radicals “In a component”; browser-verified all explanations.

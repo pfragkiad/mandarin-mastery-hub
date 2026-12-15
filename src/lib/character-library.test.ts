@@ -1,9 +1,25 @@
 import { describe, expect, it } from 'vitest';
 import { defaultPreferences } from './learning-preferences';
-import { filterLibrary, libraryEntries, libraryPage, libraryDestination, glyphScript, radicalCardRecord, radicalVariantFallback, radicalVariantEntry, savedGlyphEntry, savedGlyphDestination, rowSearchText } from './character-library';
+import { filterLibrary, libraryEntries, libraryPage, libraryDestination, decompositionGlyphIndex, decompositionDestination, glyphScript, radicalCardRecord, radicalVariantFallback, radicalVariantEntry, savedGlyphEntry, savedGlyphDestination, rowSearchText } from './character-library';
 import { radicalForm } from './radical-strokes';
 import { catalog } from './catalog-store';
 import { displayMeaning } from './glyph-presentation';
+describe('Decomposition exact-record priority', () => {
+  it('chooses Components before same-glyph Characters and Radicals', () => {
+    expect(decompositionGlyphIndex()['木']?.id).toBe('Components:木');
+    expect(decompositionDestination('卓')?.id).toBe('Components:卓');
+    expect(libraryDestination('木')?.id).toBe('Radicals:木');
+  });
+  it('chooses Characters when no same-glyph Component exists', () => {
+    expect(decompositionDestination('杲')?.id).toBe('Characters:杲');
+  });
+  it('uses sourced Radical fallback only without an exact Component or Character', () => {
+    expect(decompositionDestination('⼁')?.id).toBe('Radicals:丨');
+    expect(decompositionDestination('㇒')?.id).toBe('Strokes:㇒');
+    expect(decompositionDestination('牜')?.tab).toBe('Radicals');
+    expect(decompositionDestination('牜')?.variant).toBeDefined();
+  });
+});
 describe('reviewed character reading search', () => {
   it('keeps records without a reading when the pinyin query is empty', () => {
     const entry = { id: 'Components:⺀', hanzi: '⺀', pinyin: '', meaning: 'Two-dot component', note: '' };

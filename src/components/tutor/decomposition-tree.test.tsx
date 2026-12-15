@@ -14,7 +14,7 @@ vi.mock('./lesson-hints', () => ({
 
 vi.mock('@tanstack/react-router', () => ({
   // The real Link forwards the button's classes onto its anchor, so the box styling stays observable in tests.
-  Link: ({ children, className }: { children?: ReactNode; className?: string }) => <a className={className}>{children}</a>,
+  Link: ({ children, className, search }: { children?: ReactNode; className?: string; search?: { id?: string } }) => <a className={className} href={search?.id}>{children}</a>,
 }));
 vi.mock('./workspace', () => ({
   useWorkspace: () => ({
@@ -34,6 +34,10 @@ vi.mock('./use-pronunciation-availability', () => ({
 }));
 
 describe('Decomposition component audio', () => {
+  it('links 木 and 卓 to Components but 杲 to its Characters record', () => {
+    const { container } = render(<DecompositionTree node={{ glyph: '⿱', position: '', children: [{ glyph: '卓', position: 'top' }, { glyph: '木', position: 'bottom' }, { glyph: '杲', position: 'bottom' }] }}/>);
+    expect([...container.querySelectorAll('a.decomposition-glyph')].map(link => link.getAttribute('href'))).toEqual(['Components:卓', 'Components:木', 'Characters:杲']);
+  });
   it('opens the exact unlisted 𠃋 leaf in 车 without inventing speech or a library link', () => {
     hints.enabled = true;
     try {
@@ -44,7 +48,7 @@ describe('Decomposition component audio', () => {
       expect(container.querySelector('a')).toBeNull();
     } finally { hints.enabled = false; }
   });
-  it('opens the exact ㇒ quick card and speaks its recorded 撇 name', () => {
+  it('opens the exact stroke-only ㇒ quick card and speaks its recorded 撇 name', () => {
     hints.enabled = true;
     try {
       render(<DecompositionTree node={{ glyph: '㇒', position: 'bottom' }} owner="耂"/>);
@@ -139,7 +143,7 @@ it('marks pure Components parts with is-component instead of character green, wh
   expect(radTile?.classList.contains('is-component')).toBe(false);
 });
 
-it('marks a single stroke part with is-stroke, so it never takes character green', () => {
+it('keeps a stroke-only source token bound to its recorded Stroke identity', () => {
   const { container } = render(<DecompositionTree node={{ glyph: '㇒', position: 'bottom' }} owner="耂"/>);
   const tile = container.querySelector('.decomposition-glyph');
   expect(tile?.classList.contains('is-stroke')).toBe(true);

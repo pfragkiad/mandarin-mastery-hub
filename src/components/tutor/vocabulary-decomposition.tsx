@@ -6,7 +6,7 @@ import { Link } from '@tanstack/react-router';
 import { GitBranch } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { catalog, characterAudioRequest } from '@/lib/catalog-store';
-import { glyphIndex, libraryDestination, TREE_SOURCE } from '@/lib/character-library';
+import { decompositionGlyphIndex as glyphIndex, decompositionDestination as libraryDestination, TREE_SOURCE } from '@/lib/character-library';
 import { vocabularyKind, type Word } from '@/lib/mandarin';
 import { phraseParts, wordCharacters, isChineseGlyph } from '@/lib/vocabulary-decomposition';
 import { useWorkspace } from './workspace';

@@ -6,7 +6,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Link } from '@tanstack/react-router';
 import { ChevronRight, Columns2, Columns3, Rows2, Rows3, FlipHorizontal2, RotateCw, Layers2, Minus, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { glyphIndex, glyphScript, libraryDestination, libraryEntries, radicalVariantFallback, type DecompositionNode } from '@/lib/character-library';
+import { decompositionGlyphIndex as glyphIndex, glyphScript, decompositionDestination as libraryDestination, libraryEntries, radicalVariantFallback, type DecompositionNode } from '@/lib/character-library';
 import { glyphPresentation } from '@/lib/glyph-presentation';
 import { characterRecording, playCharacter } from '@/lib/catalog-store';
 import { CharacterMeaningsBadge, MultiReadingSpeakers, hasReadingOptions } from './reading-speakers';
@@ -87,7 +87,9 @@ function UnknownPartMark({ glyph }: { glyph: string }) {
 export function sharedFormPresentation(form: { family: number; glyph: string }, heading: string, includeTraditional: boolean) {
   const familyForm = radicalFamily(form.family)?.forms.find(item => item.character === form.glyph);
   const base = libraryDestination(heading, includeTraditional);
-  const destination = base ? { ...base, ...(familyForm && form.glyph !== heading ? { variant: familyForm.key } : {}) } : undefined;
+  const exact = glyphIndex()[form.glyph];
+  const destination = exact && exact.kind !== 'Radicals' ? libraryDestination(form.glyph, includeTraditional)
+    : base ? { ...base, tab: 'Radicals' as const, id: `Radicals:${heading}`, ...(familyForm && form.glyph !== heading ? { variant: familyForm.key } : {}) } : undefined;
   // The form key lets a reviewed contextual identity (王 as 玉's jade form) win over the
   // look-alike character's own reading and meaning.
   const fallback = radicalVariantFallback(form.glyph, '', form.family, familyForm?.key);
