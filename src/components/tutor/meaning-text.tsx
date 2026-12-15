@@ -2,7 +2,8 @@ import { vocabularyData } from '@/lib/data-contract';
 import { parsePinyin, toneMark } from '@/lib/pinyin-guide';
 import { MeaningReading } from './meaning-reading';
 import { Fragment } from 'react';
-import { isCantoneseUsage, pronunciationNote, REVIEWED_USAGE_LABELS, showUsageLabelPill, translationQualifier } from '@/lib/translation-senses';
+import { isCantoneseUsage, pronunciationNote } from '@/lib/translation-senses';
+import { meaningSegments } from '@/lib/meaning-presentation';
 
 /** Display-only conversion of explicit dictionary pinyin (numbered or tone-marked).
  * Context retains the written reference across italic splits; it never supplies a reading. */
@@ -61,12 +62,16 @@ export function stackedDictionaryExamples(text: string): { lead: string; example
   return /^\s*\)?$/.test(tail) ? { lead: text.slice(0, first.index), examples, tail } : null;
 }
 
-/** Split points: form descriptions and parenthesised spans are not lexical translations. */
-const SPLIT = /(component form of[^;·\n]*|[（(](?:[^（）()·\n]|[（(][^（）()·\n]*[）)])*[）)])/gi;
-
-/** Pure splitter so the italic rule is testable without rendering. */
+/** Compatibility splitter backed by the policy used by the renderer and audit. */
 export function meaningParts(text: string): string[] {
-  return text.split(SPLIT);
+  const parts: string[] = [];
+  let lexical = '';
+  for (const segment of meaningSegments(text)) {
+    if (segment.style === 'text') lexical += segment.text;
+    else { parts.push(lexical, segment.text); lexical = ''; }
+  }
+  parts.push(lexical);
+  return parts;
 }
 
 /** Abbreviations and ellipses whose final period is part of the word, not sentence punctuation. */
@@ -100,54 +105,38 @@ export function trimTranslationPeriod(text: string): string {
 }
 
 /**
- * Form descriptions and parenthesised spans render italic; surrounding meanings stay upright.
+ * One category/explanation policy covers every reading and library. Compact categories
+ * become pills even after lexical text; explanatory grammar stays italic with or without
+ * parentheses. Surrounding translations remain upright and keep their recorded text.
  * `sentence` keeps a full-sentence translation (example sentences) exactly as recorded.
  */
-export function MeaningText({ text, sentence = false, qualifierPills = false, stackExamples = false }: { text: string; sentence?: boolean; qualifierPills?: boolean | 'senses'; /** Readings forms stack recognised dictionary examples; cards retain inline previews. */ stackExamples?: boolean }) {
-  const parts = meaningParts(sentence ? text : trimTranslationPeriod(text));
-  // 'senses' (cards): the text joins several senses with "; ", so a label opens an entry when it
-  // follows the last top-level separator ("this; these; (bound form) this"). Separators inside
-  // brackets sit in their own bracketed part and never count.
-  const before = (index: number) => {
-    if (qualifierPills !== 'senses') return parts.slice(0, index).join('');
-    let text = '';
-    for (let i = index - 1; i >= 0; i -= 1) {
-      const part = parts[i] ?? '';
-      const cut = /^[（(]/.test(part) ? -1 : Math.max(part.lastIndexOf(';'), part.lastIndexOf('；'), part.lastIndexOf('·'));
-      if (cut >= 0) return part.slice(cut + 1) + text;
-      text = part + text;
-    }
-    return text;
-  };
-  return <>{parts.map((part, index) => {
+export function MeaningText({ text, sentence = false, qualifierPills = true, stackExamples = false }: { text: string; sentence?: boolean; qualifierPills?: boolean | 'senses'; /** Readings forms retain stacked dictionary examples and grey explanatory notes. */ stackExamples?: boolean }) {
+  const parts = meaningSegments(sentence ? text : trimTranslationPeriod(text), sentence);
+  return <>{parts.map((segment, index) => {
+    const part = segment.text;
     const stacked = stackExamples ? stackedDictionaryExamples(part) : null;
     if (stacked) return <span key={index} className="dictionary-example-sense"><span className="dictionary-example-lead">{stacked.lead.replace(/^[（(]/u, '')}</span><span className="dictionary-example-list">{stacked.examples.map(example => <span className="dictionary-example" key={`${example.hanzi}-${example.reading}`}>
       <span className="dictionary-example-heading"><span lang="zh-CN" className="dictionary-example-hanzi">{example.hanzi}</span><MeaningReading reading={example.reading} glyph={example.spoken} stacked bare/></span>
       <span lang="en" className="dictionary-example-translation">{example.translation}</span>
     </span>)}</span></span>;
-    // Chips: labels opening the entry, plus a pronunciation note closing it ("(Taiwan pr. [han4])").
-    const found = qualifierPills
-      ? translationQualifier(part, before(index)) ?? (parts.slice(index + 1).join('').trim() ? null : pronunciationNote(part))
+    // Recorded pronunciation notes keep their separate audio-capable presentation.
+    // Categories inside an explanatory outer bracket never escape that context.
+    const pronunciation = !sentence && qualifierPills && segment.reason !== 'unbalanced parentheses' ? pronunciationNote(part) : null;
+    const qualifier = !sentence && qualifierPills
+      ? pronunciation ?? (segment.style === 'pill' ? part.slice(1, -1).trim() : null)
       : null;
-    // Cards pill only short labels the readings form itself shows as pills. Long explanatory
-    // notes remain italic prose in both places; pronunciation chips keep their compact audio.
-    const pronunciation = pronunciationNote(part);
-    // Owner-reviewed exception in readings forms: this grammatical label belongs to ~'s,
-    // so it need not open a separate sense to read as a pill.
-    const inlineQualifier = stackExamples && part.trim() === '(possessive particle)' ? 'possessive particle' : null;
-    const qualifier = inlineQualifier ?? (found !== null && (pronunciation !== null || showUsageLabelPill(found)) && (qualifierPills !== 'senses' || pronunciation !== null || REVIEWED_USAGE_LABELS.has(found)) ? found : null);
     const regional = qualifier !== null && /^Taiwan(?:\s|$)/i.test(qualifier);
     const cantonese = qualifier !== null && isCantoneseUsage(qualifier);
     const label = qualifier === 'Taiwan reading' ? 'Taiwan' : cantonese ? 'Cantonese' : qualifier ?? part;
     // Readings-form notes keep their source text but drop only the outer bracket pair.
     // Translation-internal parentheses are ordinary translation text and stay untouched.
     const note = stackExamples && qualifier === null && /^[（(].*[）)]$/su.test(part.trim()) ? part.trim().slice(1, -1) : null;
-    const content = meaningReadings(note ?? label, parts.slice(0, index).join('')).map((piece, i) => piece.reading
+    const content = meaningReadings(note ?? label, parts.slice(0, index).map(part => part.text).join('')).map((piece, i) => piece.reading
       ? <MeaningReading key={i} reading={piece.reading} glyph={piece.glyph ?? ''} bare={stackExamples || qualifier !== null}/>
       : piece.text);
     if (qualifier !== null) return <span key={index} className={`word-hsk-id phrase-style-pill translation-qualifier${regional ? ' translation-region' : ''}${cantonese ? ' translation-cantonese' : ''}`}>{content}</span>;
     if (note !== null) return <span key={index} className="meaning-parenthetical">{content}</span>;
-    return /^component form of/i.test(part) || /^[（(]/.test(part)
+    return segment.style === 'prose' || segment.style === 'pill'
       ? <em key={index} className="italic">{content}</em>
       : <Fragment key={index}>{content}</Fragment>;
   })}</>;

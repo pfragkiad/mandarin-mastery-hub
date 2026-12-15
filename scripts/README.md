@@ -1,5 +1,13 @@
 # Importers and font builders
 
+`node scripts/audit-meaning-presentation.mjs --write` / `--check` scans every
+library translation, all recorded readings, vocabulary meanings and stored
+example translations using the exact browser `meaning-presentation.ts` policy.
+It generates the [full review](../reports/parenthesized-meaning-label-review.md),
+pill-only term snapshot, TSV and source-bound occurrence ledger, including nested parentheses and bare
+grammatical explanations. Sources are read-only; Node 22.18+ is required for
+native TypeScript imports.
+
 `python scripts/check-stroke-name-delivery.py` runs all six current stroke-name
 generator checks, all four Python suites and both Node viewer suites. It requires
 only committed inputs, Python and Node. `--app` also runs the entire app test

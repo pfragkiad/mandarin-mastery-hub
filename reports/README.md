@@ -1,5 +1,18 @@
 # Audit and review reports
 
+[Meaning-pill frontend handover](meaning-presentation-frontend-handover.md) is the
+frontend entry point, with a [pill-terms-only list](meaning-pill-terms.json), shared
+rendering rules, customization points and acceptance checks.
+
+[Universal meaning presentation audit](parenthesized-meaning-label-review.md),
+[full TSV](parenthesized-meaning-label-review.tsv) and
+[occurrence ledger](parenthesized-meaning-label-review.json) replace the limited
+81-label review. The audit applies the shared browser policy to every catalogue
+meaning, all readings, vocabulary meanings and stored sentence translations,
+including nested parentheses and unparenthesized grammatical explanations.
+Exact source pointers, readings, text offsets and SHA-256 checksums stay offline.
+Generate/check with `node scripts/audit-meaning-presentation.mjs --write / --check`.
+
 [Stroke-name frontend handover](stroke-names-frontend-handover.md) and
 [machine-readable bindings](stroke-names-frontend-handover.json) document the
 implemented shared frontend integration, original-source priority, fallback-only

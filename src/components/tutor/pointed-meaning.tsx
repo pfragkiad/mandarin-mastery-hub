@@ -13,7 +13,7 @@ import type { MeaningPart } from '@/lib/meaning-pointers';
 // "→ 乾" marker without a link, for grid tiles whose whole face is already a button (no nested
 // interactive content). PointedMeaning is the
 // single-line heading.
-export function PointedParts({ parts, plain = false, qualifierPills = false, stackExamples = false }: { parts: MeaningPart[]; plain?: boolean; qualifierPills?: boolean; stackExamples?: boolean }) {
+export function PointedParts({ parts, plain = false, qualifierPills = true, stackExamples = false }: { parts: MeaningPart[]; plain?: boolean; qualifierPills?: boolean; stackExamples?: boolean }) {
   return <>{parts.map((part, index) => {
     const target = part.related ? libraryEntries('Characters').find(entry => entry.hanzi === part.related) : undefined;
     return <span key={index}>

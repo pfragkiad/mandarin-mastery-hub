@@ -42,17 +42,9 @@ export function translationQualifier(part: string, precedingText = ''): string |
   return usageLabel(part);
 }
 
-/** Every usage label the reviewed readings data records for a sense (translation-senses.json,
- * which loads only when All readings opens). Cards read their text without that file, so they
- * turn a bracketed note into a pill only when it is exactly one of these labels and opens a
- * sense; every other note stays italic prose, as in the readings form.
- * translation-sense-labels.test.ts fails when the data gains a label missing here. */
-export const REVIEWED_USAGE_LABELS: ReadonlySet<string> = new Set(["after a numeral", "after a verb", "anatomy", "archaic", "before an adjective", "bound form", "Buddhism", "Cantonese", "chemistry", "Chinese chess", "classical", "classifier", "colloquial", "computing", "dialect", "dialectal sentence particle", "directional complement", "discourse particle", "drawing attention to", "fandom slang", "figurative", "formal", "gaming", "Han Dian historical entry", "historical", "historical dictionary sense", "historical Guoyu sense", "historical/component use", "in classical novels", "in fixed expressions", "in giving distances", "indicating a source", "indicating agreement", "indicating any indirect relation", "intensifier", "intensifier in a comparison", "interjection", "interjection expressing disapproval, commiseration etc", "interjection expressing surprise", "interjection expressing surprise, sorrow, regret, disappointment etc", "interjection showing disapproval", "Internet", "Internet slang", "joining two nouns", "legal", "linguistics", "literary", "loanword", "math.", "medicine", "metalwork", "metonym", "military", "music", "negative prefix for verbs", "noun suffix", "old barbarian dialects", "onomatopoeia", "particle used for emphasis", "pastry", "physics", "polite", "prefix", "printing", "pronoun", "scoffing or dismissive interjection", "sentence-final particle", "Sichuan dialect", "slang", "specifier", "sports", "suffix", "Taiwan", "Taiwan MOE dialectal use", "TCM", "used in bird names", "used in comparison", "used in the passive voice", "verb complement", "when used before a noun of location", "Wu dialect"]);
-
-/** Pills are for compact labels, not whole explanations. The same label can still open a
- * reviewed sense; over this display-only word limit it remains readable italic prose instead. */
-export const MAX_USAGE_LABEL_PILL_WORDS = 4;
-export const showUsageLabelPill = (label: string) => label.trim().split(/\s+/u).length <= MAX_USAGE_LABEL_PILL_WORDS;
+// Presentation is universal; source-reviewed sense labels do not restrict what can
+// be recognized inside another reading's unchanged translation.
+export { MAX_USAGE_LABEL_PILL_LENGTH, showUsageLabelPill } from './meaning-presentation';
 
 const PRONUNCIATION_NOTE = /^[A-Za-z][A-Za-z .]*\bpr\.\s*\[[^\]]+\]$/;
 /** "Taiwan pr. [huo4]": a recorded note about how the preceding meaning is pronounced,
