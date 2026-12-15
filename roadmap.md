@@ -1,4 +1,5 @@
 # Current request
+- [x] Removed readings resize handles and saved sizing; browser-verified title dragging and no horizontal overflow; four focused tests pass.
 - [x] Made the readings popup draggable by its heading and aligned Unihan definition with numbered meaning text; checked both popup placements.
 - [x] Put List meanings pills beside the primary meaning when room permits, otherwise below; browser-checked both libraries at wide/narrow widths.
 - [x] Make List meaning pills count the additional items actually displayed; checked 的 and 谢 at wide and narrow widths.

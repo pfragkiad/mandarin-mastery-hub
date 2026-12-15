@@ -2127,11 +2127,9 @@ html:root .source-info-popover > p { font-size: 13px; }
 :is(.detail-sheet, .global-search) .detail-sheet-resize { right: -14px; top: 50%; bottom: auto; transform: translateY(-50%); width: 14px; height: 48px; cursor: ew-resize; border: 0; box-shadow: none; background: transparent; color: var(--muted-foreground); }
 :is(.detail-sheet, .global-search) .detail-sheet-resize:hover, :is(.detail-sheet, .global-search) .detail-sheet-resize:focus-visible { transform: translateY(-50%); color: var(--primary); }
 :is(.detail-sheet, .global-search) .detail-sheet-resize svg { width: 12px; height: 20px; }
-:is(.global-search, .readings-popover) .detail-sheet-resize-corner { right: 4px; bottom: 4px; width: 20px; height: 20px; cursor: nwse-resize; border: 0; box-shadow: none; background: transparent; color: var(--muted-foreground); }
-:is(.global-search, .readings-popover) .detail-sheet-resize-corner:hover, :is(.global-search, .readings-popover) .detail-sheet-resize-corner:focus-visible { transform: none; color: var(--primary); }
-:is(.global-search, .readings-popover) .detail-sheet-resize-corner svg { width: 12px; height: 12px; }
-.readings-popover[data-side='top'] .detail-sheet-resize-corner { top: 4px; bottom: auto; cursor: nesw-resize; }
-.readings-popover[data-side='top'] .detail-sheet-resize-corner svg { transform: rotate(-90deg); }
+.global-search .detail-sheet-resize-corner { right: 4px; bottom: 4px; width: 20px; height: 20px; cursor: nwse-resize; border: 0; box-shadow: none; background: transparent; color: var(--muted-foreground); }
+.global-search .detail-sheet-resize-corner:hover, .global-search .detail-sheet-resize-corner:focus-visible { transform: none; color: var(--primary); }
+.global-search .detail-sheet-resize-corner svg { width: 12px; height: 12px; }
 .detail-sheet-bar { position: relative; display: flex; align-items: center; justify-content: space-between; padding: 8px 12px; flex-shrink: 0; border-bottom: 1px solid var(--border); border-top-left-radius: inherit; border-top-right-radius: inherit; }
 .detail-sheet-bar { display: grid; grid-template-columns: 1fr auto 1fr; }
 .detail-sheet-start { display: flex; justify-content: flex-start; align-items: center; min-width: 0; }
@@ -7262,11 +7260,8 @@ html:root .more-readings-badge { flex: none; align-self: center; padding: 0 7px;
    above its numbered meanings; playback stays independent of meaning expansion. */
 html:root button.more-readings-badge.more-readings-badge[data-ui-button] { height: auto; min-height: 0; padding: 2px 9px; font-size: var(--card-pill-size) !important; line-height: var(--card-pill-line); border-radius: var(--form-radius); }
 .readings-form { --readings-action-size: 36px; width: min(560px, calc(100vw - 32px)); max-height: min(75dvh, var(--radix-popover-content-available-height, 75dvh)); overflow-y: auto; overflow-x: hidden; padding: 18px; border-radius: var(--form-radius); background: var(--card); color: var(--foreground); box-shadow: var(--shadow-popover); container-type: inline-size; }
-/* The anchored readings popup is a resizable window like the search form: the shared resize
-   variables (written by useDetailSheetResize) replace its default size once the owner drags
-   the corner grip, and its own scroll body keeps that grip fixed while the readings scroll.
-   The bottom sheet stays a full-width form with no grip. */
-.readings-form.readings-popover { position: relative; display: flex; flex-direction: column; overflow: hidden; width: min(var(--detail-sheet-width, 560px), calc(100vw - 32px)); height: var(--detail-sheet-height, auto); max-height: min(var(--detail-sheet-height, 75dvh), var(--radix-popover-content-available-height, 75dvh)); }
+/* Natural-size readings popup: only the title drags; long content scrolls vertically. */
+.readings-form.readings-popover { position: relative; display: flex; flex-direction: column; overflow: hidden; }
 .readings-form.readings-popover > .readings-form-heading { flex: none; }
 .readings-form-body { min-width: 0; overflow-x: hidden; }
 .readings-form.readings-popover > .readings-form-body { flex: 1; min-height: 0; overflow-y: auto; }
