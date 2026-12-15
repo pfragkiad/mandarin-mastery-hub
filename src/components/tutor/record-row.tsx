@@ -7,7 +7,7 @@ import { MeaningText } from './meaning-text';
 
 /**
  * Shared parts of a library List row (Glyphs and Vocabulary), so both libraries keep one row:
- * header pills immediately followed by the record's icon-only actions and bookmark, a
+ * header pills with a consistently right-aligned group of actions and bookmark, a
  * meanings pill, and the record's own card body (Hanzi, reading, first meaning on at most
  * two lines).
  * The record cards own the data; these parts only arrange it.
@@ -124,15 +124,15 @@ export function rowToolsNeedMenu(neededWidth: number, cardWidth: number): boolea
   return neededWidth > cardWidth * 0.5 + 1;
 }
 
-/** List-only header groups metadata and actions at their natural widths. Wrapping the
+/** List-only header keeps metadata left and action groups on one shared right edge. Wrapping the
  * complete action group preserves the reading tracks below; Grid keeps its original header. */
 export function RecordRowHeading({ enabled, header, tools }: { enabled: boolean; header: ReactNode; tools: ReactNode }) {
   return enabled ? <div className="record-row-heading">{header}{tools}</div> : <>{header}</>;
 }
 
-/** Header tools: the record's own shared actions as icon-only buttons, then the bookmark
- * last. `pinned` (Trace and Recall) never enters the menu; `rest` (Usage,
- * Decomposition, Etymology, Web) sits inline while the row has room for every button and
+/** Header tools: Trace, Recall and bookmark on top, section actions below.
+ * `pinned` (Trace and Recall) never enters the menu; `rest` (Usage,
+ * Decomposition, Etymology, Web) stays visible while the row has room for every button and
  * folds into a "⋯" menu when it does not. The switch is measured on the row itself — the
  * width all buttons need against the room the record's own card gives them — so it follows
  * the record's space, never a assumed screen size. Both branches render the cards' exact
@@ -149,10 +149,15 @@ export function RecordRowTools({ hanzi, bookmark, pinned, rest }: { hanzi: strin
     const card = tools?.closest<HTMLElement>('.record-row-card');
     if (!tools || !card) return;
     const sync = () => {
-      if (!compact) needed.current = tools.scrollWidth;
+      if (!compact) {
+        // Preserve the original single-line width test despite the two-row presentation:
+        // shrinking the group must not silently change the small-screen menu threshold.
+        const buttons = Array.from(tools.querySelectorAll<HTMLElement>(':scope > .record-row-action-group > *'));
+        needed.current = buttons.reduce((width, button) => width + button.getBoundingClientRect().width, 0) + Math.max(0, buttons.length - 1) * 6;
+      }
       const folded = rowToolsNeedMenu(needed.current, card.clientWidth);
       setCompact(folded);
-      // The same space condition trims the header to a single rank label (styles.css).
+      // Expose the menu state independently of the always-single selected rank.
       card.toggleAttribute('data-row-compact', folded);
     };
     sync();
@@ -162,12 +167,11 @@ export function RecordRowTools({ hanzi, bookmark, pinned, rest }: { hanzi: strin
     return () => observer.disconnect();
   }, [compact]);
   return <div className="record-row-tools" ref={ref}>
-    {pinned}
-    {compact ? <Popover open={open} onOpenChange={setOpen}>
+    <div className="record-row-action-group record-row-primary-actions">{pinned}{bookmark}</div>
+    <div className="record-row-action-group record-row-section-actions">{compact ? <Popover open={open} onOpenChange={setOpen}>
       <PopoverTrigger asChild><Button variant="ghost" size="icon" className="card-rail-bookmark record-row-menu-trigger" aria-label={`More actions for ${hanzi}`} title="More actions"><MoreHorizontal aria-hidden="true"/></Button></PopoverTrigger>
       {/* Any chosen action navigates or opens a card, so the menu closes behind it. */}
       <PopoverContent className="record-row-menu" align="end" aria-label={`More actions for ${hanzi}`} onClick={() => setOpen(false)}>{rest}</PopoverContent>
-    </Popover> : rest}
-    {bookmark}
+    </Popover> : rest}</div>
   </div>;
 }
