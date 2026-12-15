@@ -108,7 +108,9 @@ export function useDetailSheetResize(storageKey = 'tutor-detail-width', heightSt
       // Centred dialogs grow symmetrically from the middle (2x); top-anchored expanded
       // dialogs and edge-pinned popovers grow from their fixed edge (1x).
       const fixedEdge = anchored || sheet.current.classList.contains('global-search-expanded');
-      drag.current = { x: event.clientX, y: event.clientY, width: rect.width, height: rect.height, widthFactor: fixedEdge ? 1 : 2, heightFactor: fixedEdge ? 1 : 2 };
+      // A popup above its anchor has a fixed bottom edge: its top grip grows upwards.
+      const heightFactor = anchored && sheet.current.dataset['side'] === 'top' ? -1 : fixedEdge ? 1 : 2;
+      drag.current = { x: event.clientX, y: event.clientY, width: rect.width, height: rect.height, widthFactor: fixedEdge ? 1 : 2, heightFactor };
       beginDetailResize(sheet.current);
       event.currentTarget.setPointerCapture(event.pointerId);
     },
@@ -153,7 +155,8 @@ export function useDetailSheetResize(storageKey = 'tutor-detail-width', heightSt
       }
       if (heightStorageKey && (event.key === 'ArrowUp' || event.key === 'ArrowDown')) {
         event.preventDefault();
-        saveHeight(applyHeight(sheet.current.getBoundingClientRect().height + (event.key === 'ArrowDown' ? 32 : -32)));
+        const direction = anchored && sheet.current.dataset['side'] === 'top' ? -1 : 1;
+        saveHeight(applyHeight(sheet.current.getBoundingClientRect().height + direction * (event.key === 'ArrowDown' ? 32 : -32)));
       }
     },
   };

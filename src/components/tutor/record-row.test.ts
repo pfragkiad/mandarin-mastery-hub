@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { rowSenses } from './record-row';
+import { rowAdditionalMeaningCount, rowSenses } from './record-row';
 
 // Owner rule: the fold-out lists the rest of the meanings, and includes the primary meaning
 // only when the row shows an ellipsis (its two-line lead is incomplete).
@@ -20,6 +20,16 @@ describe('List row fold-out meanings', () => {
   });
   it('repeats the primary meaning when it is cut by the ellipsis', () => {
     expect(rowSenses('fresh', full, 2, true).map(sense => sense.number)).toEqual([1, 2, 3]);
+  });
+  it('counts the three displayed additional items even when the card preview reports two', () => {
+    const lead = "of; ~'s (possessive particle); (used after an attribute when it modifies a noun)";
+    const rest = ['(used at the end of a declarative sentence for emphasis)', '(used after a noun to form a nominal expression)', 'also pr. di in poetry and songs'];
+    const complete = [lead, ...rest].join('; ');
+    expect(rowAdditionalMeaningCount(rowSenses(lead, complete, 2, false))).toBe(3);
+    expect(rowAdditionalMeaningCount(rowSenses(lead, complete, 2, true))).toBe(3);
+  });
+  it('does not count revealing a clipped primary as an additional meaning', () => {
+    expect(rowAdditionalMeaningCount(rowSenses('one', 'one', 0, true))).toBe(0);
   });
   it('offers nothing for a single complete meaning, and the full text when that one is cut', () => {
     expect(rowSenses('one', 'one', 0, false)).toEqual([]);

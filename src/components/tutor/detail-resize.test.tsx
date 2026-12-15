@@ -1,7 +1,7 @@
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { useRef } from 'react';
-import { DetailSheet } from './detail-sheet';
+import { DetailSheet, DetailSheetResizeHandle, useDetailSheetResize } from './detail-sheet';
 import { PinyinSoundSheet } from './pinyin-sound-sheet';
 import { useSideFit } from './use-side-fit';
 
@@ -87,5 +87,41 @@ describe('detail window resize measurement', () => {
     fireEvent(handle, pointerEvent('pointerup', 740));
     expect(sheet).not.toHaveAttribute('data-detail-resizing');
     expect(fit).toHaveBeenCalledTimes(1);
+  });
+});
+
+describe.each(['top', 'bottom'] as const)('anchored readings resize on %s', side => {
+  it('grows when its free edge is dragged outwards, and shrinks inwards', () => {
+    function Probe() {
+      const resize = useDetailSheetResize('test-readings-width', 'test-readings-height', false, { anchored: true });
+      return <div ref={resize.sheet} data-side={side} style={resize.style}><DetailSheetResizeHandle resize={resize} label="Resize readings form" corner/></div>;
+    }
+    localStorage.removeItem('test-readings-width');
+    localStorage.removeItem('test-readings-height');
+    Object.defineProperties(HTMLElement.prototype, {
+      setPointerCapture: { value: vi.fn(), configurable: true, writable: true },
+      hasPointerCapture: { value: vi.fn(() => false), configurable: true, writable: true },
+      releasePointerCapture: { value: vi.fn(), configurable: true, writable: true },
+    });
+    render(<Probe/>);
+    const handle = screen.getByRole('slider', { name: 'Resize readings form' });
+    const owner = handle.parentElement!;
+    vi.spyOn(owner, 'getBoundingClientRect').mockReturnValue({ x: 0, y: 0, top: 0, left: 0, right: 560, bottom: 400, width: 560, height: 400, toJSON: () => ({}) });
+    const pointerEvent = (type: string, clientY: number) => {
+      const event = new MouseEvent(type, { bubbles: true, button: 0, clientX: 550, clientY });
+      Object.defineProperty(event, 'pointerId', { value: 1 });
+      return event;
+    };
+    const direction = side === 'top' ? -1 : 1;
+    fireEvent(handle, pointerEvent('pointerdown', 300));
+    fireEvent(handle, pointerEvent('pointerup', 300 + direction * 50));
+    expect(localStorage.getItem('test-readings-height')).toBe('450');
+    fireEvent(handle, pointerEvent('pointerdown', 300));
+    fireEvent(handle, pointerEvent('pointerup', 300 - direction * 50));
+    expect(localStorage.getItem('test-readings-height')).toBe('350');
+    fireEvent.keyDown(handle, { key: side === 'top' ? 'ArrowUp' : 'ArrowDown' });
+    expect(localStorage.getItem('test-readings-height')).toBe('432');
+    localStorage.removeItem('test-readings-width');
+    localStorage.removeItem('test-readings-height');
   });
 });

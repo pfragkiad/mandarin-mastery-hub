@@ -1,8 +1,13 @@
 import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import { ReadingsPopup } from './readings-popup';
+import { ReadingsPopup, readingsDragDelta } from './readings-popup';
 
 const pending: { resolve?: (value: null) => void } = {};
+it('moves freely within the viewport and keeps every dragged edge reachable', () => {
+  expect(readingsDragDelta(50, 100, 560, 1280)).toBe(50);
+  expect(readingsDragDelta(-200, 100, 560, 1280)).toBe(-92);
+  expect(readingsDragDelta(1000, 100, 560, 1280)).toBe(612);
+});
 vi.mock('@/lib/reviewed-translation-senses', async importOriginal => {
   const actual = await importOriginal<typeof import('@/lib/reviewed-translation-senses')>();
   return { ...actual, loadReviewedTranslationSenses: () => new Promise<null>(resolve => { pending.resolve = resolve; }) };

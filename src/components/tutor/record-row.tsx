@@ -1,5 +1,5 @@
 import { ChevronDown, ChevronRight, ChevronUp, MoreHorizontal } from 'lucide-react';
-import { useEffect, useState, type DependencyList, type ReactNode, type RefObject } from 'react';
+import { useEffect, useRef, useState, type DependencyList, type ReactNode, type RefObject } from 'react';
 import { Button } from '@/components/ui/button';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { translationSenses } from '@/lib/translation-senses';
@@ -54,12 +54,53 @@ export function useClampedMeaning(ref: RefObject<HTMLElement | null>, enabled: b
   return clamped;
 }
 
+/** Count exactly the additional numbered items rendered below the primary meaning.
+ * A clipped primary (item 1) is revealed in place, so it never adds to the pill's count. */
+export function rowAdditionalMeaningCount(senses: RowSense[]): number {
+  return senses.filter(sense => sense.number !== 1).length;
+}
+
 /** Card-style meanings pill expands this row in place, without opening the readings form.
- * Reuse the card's additional-sense count; a clipped primary alone offers its full text. */
-export function RecordRowToggle({ hanzi, open, onToggle, available, count }: { hanzi: string; open: boolean; onToggle: () => void; available: boolean; count: number }) {
-  if (!available) return null;
+ * Derive its count from the same items as RecordRowSenses, not a separate card preview. */
+export function RecordRowToggle({ hanzi, open, onToggle, senses }: { hanzi: string; open: boolean; onToggle: () => void; senses: RowSense[] }) {
+  const ref = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    const pill = ref.current;
+    const row = pill?.closest<HTMLElement>('.record-row-card');
+    const text = row?.querySelector<HTMLElement>('.word-meaning > .translation-sense-text');
+    if (!pill || !row || !text) return;
+    // The pill remains a sibling of the navigation button (never a nested button).
+    // Only use spare space on the last visible text line; clipped leads keep it below.
+    const sync = () => {
+      const bounds = text.getBoundingClientRect();
+      const range = document.createRange();
+      range.selectNodeContents(text);
+      const lines = typeof range.getClientRects === 'function' ? Array.from(range.getClientRects()) : [];
+      const last = lines.at(-1);
+      const clipped = !open && text.scrollHeight > text.clientHeight + 1;
+      const fits = last && !clipped && last.right + 8 + pill.offsetWidth <= bounds.right;
+      if (fits) {
+        const parent = row.getBoundingClientRect();
+        pill.style.left = `${last.right - parent.left + 8}px`;
+        pill.style.top = `${last.top - parent.top + (last.height - pill.offsetHeight) / 2}px`;
+        pill.dataset['inline'] = 'true';
+      } else {
+        delete pill.dataset['inline'];
+        pill.style.removeProperty('left');
+        pill.style.removeProperty('top');
+      }
+    };
+    sync();
+    const observer = new ResizeObserver(sync);
+    observer.observe(text);
+    observer.observe(pill);
+    document.fonts?.ready.then(sync).catch(() => undefined);
+    return () => observer.disconnect();
+  }, [open, hanzi, senses.length]);
+  if (!senses.length) return null;
+  const count = rowAdditionalMeaningCount(senses);
   const Icon = open ? ChevronUp : ChevronDown;
-  return <Button variant="ghost" className="more-readings-badge record-row-toggle" aria-expanded={open} aria-label={`${open ? 'Hide' : 'Show'} meanings of ${hanzi}`} title={open ? 'Hide meanings' : 'Show all meanings'} onClick={onToggle}>{count > 0 ? `+${count} ${count === 1 ? 'meaning' : 'meanings'}` : 'Full meaning'}<Icon aria-hidden="true"/></Button>;
+  return <Button ref={ref} variant="ghost" className="more-readings-badge record-row-toggle" aria-expanded={open} aria-label={`${open ? 'Hide' : 'Show'} meanings of ${hanzi}`} title={open ? 'Hide meanings' : 'Show all meanings'} onClick={onToggle}>{count > 0 ? `+${count} ${count === 1 ? 'meaning' : 'meanings'}` : 'Full meaning'}<Icon aria-hidden="true"/></Button>;
 }
 
 /** Numbered meanings under the row, in the readings form's own number/text styling. */

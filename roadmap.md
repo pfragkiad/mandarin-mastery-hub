@@ -1,4 +1,9 @@
 # Current request
+- [x] Made the readings popup draggable by its heading and aligned Unihan definition with numbered meaning text; checked both popup placements.
+- [x] Put List meanings pills beside the primary meaning when room permits, otherwise below; browser-checked both libraries at wide/narrow widths.
+- [x] Make List meaning pills count the additional items actually displayed; checked 的 and 谢 at wide and narrow widths.
+- [x] Reused shared pinyin/audio spacing and corrected above-pill resizing with a top-edge grip; browser-checked inward/outward drags and saved size.
+- [x] Removed overflowing negative list margins and horizontal scrolling; checked expanded 360px popup and 420px sheet.
 - [x] Unified actual small-grid cards and List rows through one shared content style. Compared the same 有 word: pinyin, meaning, rank and pill font size/weight/line-height/color now match, as do the glyph box dimensions. Checked both libraries at wide and narrow widths.
 - [x] Stacked each readings-form pinyin/audio header above its numbered meanings; Primary follows audio; single-sense entries show 1. Confirmed matching number/text edges, retained expand arrows and resizing at 1280px/420px; 14 existing readings tests pass.
 - [x] Corrected List rows to SMALL reference-card styles (64px glyph boxes, shared 15px pinyin/16px meaning), pinyin above the primary meaning, and aligned numbered meanings on expansion. Checked both libraries at 1280px and 420px; closed previews retain two-line ellipses; 15 focused tests pass.

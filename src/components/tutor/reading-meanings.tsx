@@ -139,7 +139,7 @@ export function ReadingMeanings({ items, sourceItems = [], speaker, className, t
         return <AccordionItem value={row.id} className={`reading-meaning reading-accordion-item${row.usage ? ` reading-${row.usage}` : ''}`} key={row.id}>
           {/* Each reading heads its own list: pinyin, exact audio, then the Primary label.
               Speakers remain outside the meaning-expansion trigger. */}
-          <span className="reading-meaning-label"><span className="reading-meaning-reading"><span className="pinyin" lang="zh-Latn-pinyin">{row.reading}</span><span className="reading-meaning-audio">{speaker?.(row.reading)}</span>{isPrimary && <span lang="en" className="word-hsk-id phrase-style-pill translation-qualifier primary-reading-pill">Primary</span>}</span></span>
+          <span className="reading-meaning-label"><span className="reading-meaning-reading"><span className="pinyin" lang="zh-Latn-pinyin">{row.reading}</span>{speaker?.(row.reading)}{isPrimary && <span lang="en" className="word-hsk-id phrase-style-pill translation-qualifier primary-reading-pill">Primary</span>}</span></span>
           {first && row.senses.length > 1 ? <>
             {/* The count sits in the trigger's own right-hand track beside the chevron, so it
                 never wraps under the preview; the closed preview is clamped by CSS. */}

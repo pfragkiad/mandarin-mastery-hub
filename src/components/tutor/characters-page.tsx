@@ -680,7 +680,7 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
         {kind === 'Characters' && <EtymologyIndicator recordId={entry.id} hanzi={entry.hanzi} relatedRecords={relatedEtymologyRecords} destination={{ ...sourceDestination, card: 'etymology' }}/>}
         {kind === 'Characters' && preferences.cardExamplesLinks === true && <><hr className="record-row-menu-divider"/><DetailWebAction hanzi={entry.hanzi} internetSearch={externalExampleSources(entry.hanzi)[0]}/></>}
       </RecordRowTools>
-      <RecordRowToggle hanzi={entry.hanzi} open={rowOpen} onToggle={() => setRowOpen(value => !value)} available={rowMore.length > 0} count={matchedLead?.more ?? (leadOnly ? ownMeaning.more : 0)}/>
+      <RecordRowToggle hanzi={entry.hanzi} open={rowOpen} onToggle={() => setRowOpen(value => !value)} senses={rowMore}/>
       <RecordRowDetails hanzi={entry.hanzi} onDetails={onDetails ? () => onDetails(entry.id) : () => onSelect(entry.id)}/>
       {rowOpen && rowMore.length > 0 && <RecordRowSenses senses={rowMore}/>}
     </> : <>

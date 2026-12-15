@@ -406,7 +406,7 @@ export function WordCard({ word, rowList = false, list = false, initiallyOpen = 
         {rowEtymology[0] && <EtymologyIndicator recordId={rowEtymology[0].recordId} hanzi={rowEtymology[0].glyph} relatedRecords={rowEtymology.slice(1)} destination={{ to: '/vocabulary', word: word.id, tab: vocabularyKind(word), card: 'etymology' }}/>}
         {!hideInternetSearch && !isPhrase && preferences.cardExamplesLinks === true && <><hr className="record-row-menu-divider"/><DetailWebAction hanzi={word.hanzi} internetSearch={externalExampleSources(word.hanzi)[0]}/></>}
       </RecordRowTools>
-      <RecordRowToggle hanzi={word.hanzi} open={rowOpen} onToggle={() => setRowOpen(value => !value)} available={rowMore.length > 0} count={leading.more}/>
+      <RecordRowToggle hanzi={word.hanzi} open={rowOpen} onToggle={() => setRowOpen(value => !value)} senses={rowMore}/>
       <RecordRowDetails hanzi={word.hanzi} onDetails={onDetails ?? (() => setOpen(true))}/>
       {rowOpen && rowMore.length > 0 && <RecordRowSenses senses={rowMore}/>}
     </> : <>
