@@ -22,7 +22,7 @@ import { GuestTop, RecordKindSwitch, useGuestView, type GuestFaces } from './rec
 import { characterAudioRequest } from '@/lib/catalog-store';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { RecordRowPrimary, RecordRowSenses, RecordRowToggle, RecordRowTools, rowSenses, useClampedMeaning } from './record-row';
-import { RailBookmark, CardDetailsAction, CardPracticeActions, CardSideRail, CardSourceAction, CardSourceUnavailable, CardTopMeta, DetailBookmark, DetailWebAction, FindSimilarAction, RecordCardFooter } from './record-card-footer';
+import { RailBookmark, CardPracticeActions, CardSideRail, CardSourceAction, CardSourceUnavailable, CardTopMeta, DetailBookmark, DetailWebAction, FindSimilarAction, RecordCardFooter } from './record-card-footer';
 import { TileSpeaker } from './tile-speaker';
 import { WordMeaningsBadge } from './reading-speakers';
 import { wordLead } from '@/lib/vocabulary-meaning';
@@ -32,6 +32,8 @@ import { TonePairLink } from './tone-pair-link';
 import { VocabularyDecomposition, VocabularyDecompositionInfo } from './vocabulary-decomposition';
 import { ExampleTabs } from './example-tabs';
 import { WordLessonIndicator, WordLessonsSection } from './lesson-links';
+import { WrittenFormIdiomIndicator } from './section-action-indicators';
+import { WrittenFormIdiomsSection } from './glyph-usage';
 import { SentenceExample } from './sentence-example';
 import { externalExampleSources } from '@/lib/external-examples';
 import { ExampleCardMeta, MoreExamples, SentenceHints, SentenceSection } from './sentence-section';
@@ -256,6 +258,7 @@ export function WordDetailContent({ word, onNavigate, rankSource, guest }: { wor
     </SentenceSection>}
     {/* Course lessons that teach this exact HSK word (recorded entry number, never spelling):
         one more "In a…" tab beside the examples. */}
+    {vocabularyKind(word) === 'word' && <WrittenFormIdiomsSection entry={word}/>}
     <WordLessonsSection word={word}/>
     </ExampleTabs>
     </div>}
@@ -367,7 +370,7 @@ export function WordCard({ word, rowList = false, list = false, initiallyOpen = 
   const [rowOpen, setRowOpen] = useState(false);
   const rowClipped = useClampedMeaning(bodyRef, rowList, [word.id, preferences.font, preferences.meaning]);
   // Etymology notes belong to the word's characters (word-etymology.tsx); the menu offers the tab only when one has notes.
-  const rowEtymology = rowList ? wordEtymologyRequests(Array.from(word.hanzi).filter(isChineseGlyph)) : [];
+  const rowEtymology = wordEtymologyRequests(Array.from(word.hanzi).filter(isChineseGlyph));
   const rowMore = rowList ? rowSenses(leading.lead, word.meaning, leading.more, rowClipped) : [];
   // List wraps independently of the grid's two-line fit and never shrinks its full reading.
   useSideFit(bodyRef, !rowList, [word.hanzi, idiomTraditional, word.pinyin, word.meaning, preferences.pinyin, preferences.meaning, preferences.font], { shrinkText: true, rowSync: true });
@@ -386,12 +389,23 @@ export function WordCard({ word, rowList = false, list = false, initiallyOpen = 
   // the bookmark drop to a second line.
   useCardFooterFit(footerRef, [word.id, word.type, word.hskId, hskLevel, word.script, wordStyleTop, preferences.font, preferences.pinyin, preferences.meaning]);
   const hasSideRail = header === undefined;
-  // A section the word has nothing recorded for keeps its slot, crossed out, instead of vanishing.
-  const railIndicators = wordStyleTop
-    ? <><WordLessonIndicator word={word} destination={{ to: '/vocabulary', word: word.id, tab: vocabularyKind(word), examples: 'lesson' }} unavailableLabel={`No lessons recorded for ${word.hanzi}`}/>{word.sentence
+  // Share section slots between Grid and List, including the confirmed word-only
+  // Lessons exception. Phrase availability uses exactly the detail section's sources.
+  const railIndicators = <>
+    {headword && <>
+      <WordLessonIndicator word={word} destination={{ to: '/vocabulary', word: word.id, tab: vocabularyKind(word), examples: 'lesson' }} unavailableLabel={`No lessons recorded for ${word.hanzi}`}/>
+      {word.sentence || word.entry?.examples.length
         ? <CardSourceAction destination={{ to: '/vocabulary', word: word.id, tab: vocabularyKind(word), examples: 'phrase' }} label={`Open phrases for ${word.hanzi}`}><Quote className="catalog-source-icon" aria-hidden="true"/></CardSourceAction>
-        : <CardSourceUnavailable label={`No phrases recorded for ${word.hanzi}`} text="Phrases"><Quote className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable>}</>
-    : null;
+        : <CardSourceUnavailable label={`No phrases recorded for ${word.hanzi}`} text="In a phrase"><Quote className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable>}
+      <WrittenFormIdiomIndicator hanzi={word.hanzi} script={word.script} destination={{ to: '/vocabulary', word: word.id, tab: vocabularyKind(word), examples: 'idiom' }}/>
+    </>}
+    {Array.from(word.hanzi).some(isChineseGlyph)
+      ? <CardSourceAction destination={{ to: '/vocabulary', word: word.id, tab: vocabularyKind(word), card: 'decomposition' }} label={`Open decomposition for ${word.hanzi}`}><GitBranch className="catalog-source-icon" aria-hidden="true"/></CardSourceAction>
+      : <CardSourceUnavailable label={`No decomposition recorded for ${word.hanzi}`} text="Decomposition"><GitBranch className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable>}
+    {rowEtymology[0]
+      ? <EtymologyIndicator recordId={rowEtymology[0].recordId} hanzi={rowEtymology[0].glyph} relatedRecords={rowEtymology.slice(1)} destination={{ to: '/vocabulary', word: word.id, tab: vocabularyKind(word), card: 'etymology' }} unavailableLabel={`No etymology recorded for ${word.hanzi}`}/>
+      : <CardSourceUnavailable label={`No etymology recorded for ${word.hanzi}`} text="Etymology"><History className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable>}
+  </>;
   return <><article data-entry-id={word.id} className={`word-card ${rowList ? `record-row-card small-grid-content${rowOpen ? ' is-row-expanded' : ''}` : ''} ${hasSideRail ? 'has-side-rail' : ''} ${wordStyleTop ? 'headword-card' : ''} ${comfortableWord ? 'comfortable-word-card' : ''} ${list ? 'word-list-item' : ''} ${ink ? `${ink} card-ink` : ''} ${open ? 'is-selected' : ''} ${revealed ? 'is-revealed' : ''}`} onDoubleClick={event => { if (onDetails && isPlainCardDoubleClick(preferences.cardReveal, event.target)) onDetails(); }}>
     {/* Word cards: the top row shows the HSK/identity pills on the left;
         lesson/sentence indicators sit in the right side rail above the bookmark. */}
@@ -411,11 +425,7 @@ export function WordCard({ word, rowList = false, list = false, initiallyOpen = 
         bookmark={<RailBookmark hanzi={word.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(word.id)}/>}
         pinned={!hidePractice && <CardPracticeActions hanzi={word.hanzi}/>}
         rest={<>
-          <CardDetailsAction hanzi={word.hanzi} onDetails={onDetails ?? (() => setOpen(true))}/>
-          <CardSourceAction destination={{ to: '/vocabulary', word: word.id, tab: vocabularyKind(word), card: 'decomposition' }} label={`Open decomposition for ${word.hanzi}`}><GitBranch className="catalog-source-icon" aria-hidden="true"/></CardSourceAction>
-          {rowEtymology[0]
-            ? <EtymologyIndicator recordId={rowEtymology[0].recordId} hanzi={rowEtymology[0].glyph} relatedRecords={rowEtymology.slice(1)} destination={{ to: '/vocabulary', word: word.id, tab: vocabularyKind(word), card: 'etymology' }} unavailableLabel={`No etymology recorded for ${word.hanzi}`}/>
-            : <CardSourceUnavailable label={`No etymology recorded for ${word.hanzi}`} text="Etymology"><History className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable>}
+          {railIndicators}
           {!hideInternetSearch && !isPhrase && preferences.cardExamplesLinks === true && <DetailWebAction hanzi={word.hanzi} internetSearch={externalExampleSources(word.hanzi)[0]}/>}
         </>}
       />

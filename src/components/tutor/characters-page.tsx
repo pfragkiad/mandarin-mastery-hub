@@ -31,7 +31,7 @@ import { useLibraryDensity } from './use-library-density';
 import { useFooterFitColumns } from './use-footer-fit-columns';
 import { useKeyboardPaging } from '@/lib/keyboard-paging';
 import { Link } from '@tanstack/react-router';
-import { Search, GitBranch, Quote, Puzzle } from 'lucide-react';
+import { Search, GitBranch, Puzzle } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { babelStoneId, parseBabelStoneId, parseUnicodeGraphicalId, unicodeCodePointLabel, unicodeGraphicalId } from '@/lib/babelstone-components';
 import { guestGridTarget, useRecordGridAction } from './record-grid-action';
@@ -46,15 +46,15 @@ import { libraryEntries, glyphDecomposition, filterLibrary, libraryPage, library
 import { playCharacter, characterRecording, catalog, primaryReading, readingMeanings } from '@/lib/catalog-store';
 import { strokeSpeech } from '@/lib/stroke-names';
 import { useRecordScroll, focusRecordCard } from '@/lib/selection-scroll';
-import { CharacterSentenceIndicator } from './character-sentence-indicator';
+import { CharacterWordIndicator } from './section-action-indicators';
 import { includeSelectedRecord } from '@/lib/record-selection';
-import { glyphUsage } from '@/lib/glyph-usage';
+
 import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { useWorkspace } from './workspace';
 import { DetailCardPlaceholder } from './section-placeholder';
 import { GuestTop, RadicalKindSwitch, RecordKindSwitch, useGuestView, type GuestFaces } from './record-kind-switch';
 import { RecordRowPrimary, RecordRowSenses, RecordRowToggle, RecordRowTools, rowSenses, useClampedMeaning } from './record-row';
-import { RailBookmark, CardDetailsAction, CardPracticeActions, CardSideRail, CardSourceAction, CardSourceUnavailable, CardTopMeta, DetailBookmark, DetailWebAction, FindSimilarAction, RecordCardFooter } from './record-card-footer';
+import { RailBookmark, CardPracticeActions, CardSideRail, CardSourceAction, CardSourceUnavailable, CardTopMeta, DetailBookmark, DetailWebAction, FindSimilarAction, RecordCardFooter } from './record-card-footer';
 import { TileSpeaker } from './tile-speaker';
 import { CharacterWordsSection, CharacterIdiomsSection, GlyphUsageExamples, useGSourceParents } from './glyph-usage';
 import { ExampleTabs } from './example-tabs';
@@ -493,7 +493,7 @@ function componentCardRank(entry: LibraryEntry, forms: string[], includeTraditio
  * indicator lookups (BabelStone component parents) are skipped since nothing shows them.
  */
 export function CatalogTile({ entry, kind, selected, onSelect, revealed = false, onDetails, header, rowList = false, rankSource: gridRankSource }: { rowList?: boolean; entry: LibraryEntry; kind: LibraryKind; selected: boolean; onSelect: (id: string) => void; revealed?: boolean; onDetails?: (id: string) => void; header?: ReactNode; /** Characters grid: the source whose rank the card shows. */ rankSource?: RankSource | undefined }) {
-  const { preferences, saved, toggleSaved, items, catalogVersion } = useWorkspace();
+  const { preferences, saved, toggleSaved, catalogVersion } = useWorkspace();
   // Cards outside the Characters grid (Start, Saved…) have no grid choice: use the Preferences default.
   const rankSource = gridRankSource ?? kindRankSource(kind, preferences.rankSource);
   const indicators = header === undefined;
@@ -502,10 +502,9 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
   const componentForms = kind === 'Components' ? componentCardForms(entry, preferences.includeTraditional) : undefined;
   // Only Components need this lazy lookup for a grid badge; Character details load it in Usage.
   const gSourceParents = useGSourceParents(entry, indicators && kind === 'Components' ? kind : null, preferences.includeTraditional, catalogVersion, componentForms);
-  // Components advertise "In a character" when any displayed exact form has G-source or Hanzi decomposition parents. Radicals never
-  // advertise it: every Kangxi family has at least one character in the catalogue, so the badge
-  // would say nothing (owner choice, 2026-11-27). Characters advertise a phrase instead.
-  const hasExample = useMemo(() => !indicators || kind === 'Radicals' ? false : kind === 'Components' ? (gSourceParents?.length ?? 0) > 0 : glyphUsage(entry, kind, items, libraryEntries('Characters'), preferences.includeTraditional).length > 0, [entry, kind, items, preferences.includeTraditional, catalogVersion, gSourceParents, indicators]);
+  // Components keep exact parent membership; Characters use the shared word-bank
+  // indicator below, and Radicals deliberately have no usage slot.
+  const hasExample = (gSourceParents?.length ?? 0) > 0;
   // Saved variant cards carry their exact family + form key; ordinary cards pass neither.
   const fallback = kind === 'Radicals' || kind === 'Components' ? radicalVariantFallback(entry.hanzi, entry.pinyin, entry.radicalVariant ? entry.kangxiIndex : undefined, entry.radicalVariant) : null;
   const base = speechTarget(entry, kind);
@@ -676,17 +675,15 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
     return record ? [{ recordId: record.id, glyph: record.hanzi }] : [];
   }) : [];
   const sourceDestination = { to: '/characters' as const, id: entry.id, tab: kind, ...(entry.radicalVariant ? { variant: entry.radicalVariant } : {}) };
-  // Rail order (owner choice): usage first — phrases for characters, parent characters for
-  // components — then the breakdown, then etymology. This is the same sequence the List row's
-  // actions use, so both library layouts read the card's sections in one order.
-  // A section the record has nothing recorded for keeps its slot, crossed out, instead of
-  // vanishing; a lookup still running leaves the slot empty so it never promises an absence.
+  // One section fragment for both layouts: type-specific usage, then the common
+  // decomposition/etymology slots. Unsupported usage kinds never get placeholders.
   const railIndicators = kind !== 'Strokes' ? <>
-    {!hasExample && kind === 'Characters' && <CharacterSentenceIndicator recordId={entry.id} hanzi={entry.hanzi} destination={{ ...sourceDestination, examples: 'phrase' }} unavailableLabel={`No phrases recorded for ${entry.hanzi}`}/>}
-    {hasExample && <CardSourceAction destination={{ ...sourceDestination, examples: kind === 'Components' ? 'character' : 'phrase' }} label={`Open ${kind === 'Components' ? 'parent characters' : 'phrases'} for ${entry.hanzi}`}>{kind === 'Components' ? <Puzzle className="catalog-source-icon" aria-hidden="true"/> : <Quote className="catalog-source-icon" aria-hidden="true"/>}</CardSourceAction>}
-    {kind === 'Components' && !hasExample && gSourceParents !== null && <CardSourceUnavailable label={`No parent characters recorded for ${entry.hanzi}`} text="Parent characters"><Puzzle className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable>}
+    {kind === 'Characters' && <CharacterWordIndicator hanzi={entry.hanzi} destination={{ ...sourceDestination, examples: 'word' }}/>}
+    {kind === 'Components' && (hasExample
+      ? <CardSourceAction destination={{ ...sourceDestination, examples: 'character' }} label={`Open parent characters for ${entry.hanzi}`}><Puzzle className="catalog-source-icon" aria-hidden="true"/></CardSourceAction>
+      : gSourceParents !== null && <CardSourceUnavailable label={`No parent characters recorded for ${entry.hanzi}`} text="In a character"><Puzzle className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable>)}
     {hasBreakdown ? <CardSourceAction destination={{ ...sourceDestination, card: 'decomposition' }} label={`Open decomposition for ${entry.hanzi}`}><GitBranch className="catalog-source-icon" aria-hidden="true"/></CardSourceAction> : <CardSourceUnavailable label={`No decomposition recorded for ${entry.hanzi}`} text="Decomposition"><GitBranch className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable>}
-    {kind === 'Characters' && <EtymologyIndicator recordId={entry.id} hanzi={entry.hanzi} relatedRecords={relatedEtymologyRecords} destination={{ ...sourceDestination, card: 'etymology' }} unavailableLabel={`No etymology recorded for ${entry.hanzi}`}/>}
+    <EtymologyIndicator recordId={entry.id} hanzi={entry.hanzi} relatedRecords={relatedEtymologyRecords} familyId={entry.kangxiIndex} formKey={entry.radicalVariant} destination={{ ...sourceDestination, card: 'etymology' }} unavailableLabel={`No etymology recorded for ${entry.hanzi}`}/>
   </> : null;
   return <article data-entry-id={entry.id} className={`word-card catalog-card ${rowList ? `record-row-card small-grid-content${rowOpen ? ' is-row-expanded' : ''}` : ''} ${hasSideRail ? 'has-side-rail' : ''} ${kind === 'Radicals' ? 'radical-family-card' : ''} ${kind === 'Strokes' ? 'stroke-card' : ''} ${displayedForms.length <= 2 ? 'few-forms' : ''} ${entry.script === 'Traditional' ? 'is-traditional' : ''} ${cardInk} ${selected ? 'is-selected' : ''} ${revealed ? 'is-revealed' : ''}`} onDoubleClick={event => { if (onDetails && isPlainCardDoubleClick(preferences.cardReveal, event.target)) onDetails(entry.id); }}>
     {/* The library tab already names the kind, so the top row carries no category word: it opens with
@@ -705,9 +702,7 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
         bookmark={<RailBookmark hanzi={entry.hanzi} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)}/>}
         pinned={!(kind === 'Strokes' && !strokeWritable(entry.hanzi)) && <CardPracticeActions hanzi={entry.hanzi} practice={kind === 'Strokes' ? { stroke: entry.hanzi } : { character: entry.hanzi, ...(entry.radicalVariant ? { family: entry.kangxiIndex, variant: entry.radicalVariant } : {}) }}/>}
         rest={<>
-          <CardDetailsAction hanzi={entry.hanzi} onDetails={onDetails ? () => onDetails(entry.id) : () => onSelect(entry.id)}/>
-          {kind !== 'Strokes' && (hasBreakdown ? <CardSourceAction destination={{ ...sourceDestination, card: 'decomposition' }} label={`Open decomposition for ${entry.hanzi}`}><GitBranch className="catalog-source-icon" aria-hidden="true"/></CardSourceAction> : <CardSourceUnavailable label={`No decomposition recorded for ${entry.hanzi}`} text="Decomposition"><GitBranch className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable>)}
-          {kind === 'Characters' && <EtymologyIndicator recordId={entry.id} hanzi={entry.hanzi} relatedRecords={relatedEtymologyRecords} destination={{ ...sourceDestination, card: 'etymology' }} unavailableLabel={`No etymology recorded for ${entry.hanzi}`}/>}
+          {railIndicators}
           {kind === 'Characters' && preferences.cardExamplesLinks === true && <DetailWebAction hanzi={entry.hanzi} internetSearch={externalExampleSources(entry.hanzi)[0]}/>}
         </>}
       />

@@ -320,7 +320,7 @@ let loadedIndex: EtymologyIndex | null = null;
  * text (owner's choice: the book stays the Lessons marker). Loads the shared index lazily
  * after mount; nothing shows while loading or if it fails. Inputs are exact record IDs and
  * glyphs: the card head plus its other displayed forms, never inferred canonical identities. */
-export function EtymologyIndicator({ recordId, hanzi, relatedRecords = [], destination, unavailableLabel }: { recordId: string; hanzi: string; relatedRecords?: readonly { recordId: string; glyph: string }[]; destination?: CardSourceDestination; unavailableLabel?: string | undefined }) {
+export function EtymologyIndicator({ recordId, hanzi, relatedRecords = [], destination, unavailableLabel, familyId, formKey }: { familyId?: number | undefined; formKey?: string | undefined; recordId: string; hanzi: string; relatedRecords?: readonly { recordId: string; glyph: string }[]; destination?: CardSourceDestination; unavailableLabel?: string | undefined }) {
   const [index, setIndex] = useState<EtymologyIndex | null>(null);
   const current = index ?? loadedIndex;
   useEffect(() => {
@@ -329,13 +329,13 @@ export function EtymologyIndicator({ recordId, hanzi, relatedRecords = [], desti
     loadEtymologyIndex().then(result => { loadedIndex = result; if (live) setIndex(result); }).catch(() => { /* no marker */ });
     return () => { live = false; };
   }, [current]);
-  const forms = [{ recordId, glyph: hanzi }, ...relatedRecords];
+  const forms = [{ recordId, glyph: hanzi, familyId, formKey }, ...relatedRecords];
   const owns = Boolean(current) && hasAnyOwnEtymologyText(current!, forms);
   // Forms without their own headword may still fill the tab (a source-only variant such as
   // 爲 for 为/為, or linked related forms). Those live in the shard, so resolve exactly the
   // forms the index marks no-exact-headword and reuse the tab's own content rule.
-  const pending = current && !owns ? forms.filter(form => form.recordId.startsWith('Characters:') && current.records[form.recordId]?.glyph === form.glyph && current.records[form.recordId]?.status === 'no-exact-headword') : [];
-  const pendingKey = pending.map(form => form.recordId).join('|');
+  const pending = current && !owns ? forms.filter(form => !form.recordId.startsWith('Characters:') || (current.records[form.recordId]?.glyph === form.glyph && current.records[form.recordId]?.status === 'no-exact-headword')) : [];
+  const pendingKey = pending.map(form => `${form.recordId}/${'familyId' in form ? form.familyId ?? '' : ''}/${'formKey' in form ? form.formKey ?? '' : ''}`).join('|');
   const [related, setRelated] = useState<{ key: string; has: boolean } | null>(null);
   useEffect(() => {
     if (!pendingKey) return;

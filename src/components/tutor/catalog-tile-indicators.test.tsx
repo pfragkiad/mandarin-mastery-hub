@@ -23,7 +23,7 @@ vi.mock('@tanstack/react-router', () => ({
 afterEach(() => { cleanup(); localStorage.clear(); });
 
 /** Renders one grid card and waits until its own tile button is in the document. */
-function shown(entry: LibraryEntry, kind: 'Radicals' | 'Characters', rowList = false) {
+function shown(entry: LibraryEntry, kind: 'Radicals' | 'Characters' | 'Components', rowList = false) {
   render(<TooltipProvider><WorkspaceProvider><CatalogTile entry={entry} kind={kind} rowList={rowList} selected={false} onSelect={() => {}}/></WorkspaceProvider></TooltipProvider>);
   return waitFor(() => expect(screen.getByRole('button', { name: new RegExp(`^View ${entry.hanzi}`) })).toBeTruthy());
 }
@@ -93,7 +93,7 @@ describe('Radical grid card badges', () => {
     expect(more?.querySelector('li')?.textContent?.startsWith('2')).toBe(true);
     // The row's actions are icon-only and sit left of the bookmark, which stays rightmost;
     // the old right-edge Details chevron is gone.
-    expect(screen.getByRole('button', { name: 'Open usage for 鲜' })).toBeTruthy();
+    expect(screen.queryByRole('button', { name: 'Open usage for 鲜' })).toBeNull();
     expect(screen.getByRole('link', { name: 'Trace 鲜' })).toBeTruthy();
     expect(screen.getByRole('link', { name: 'Recall 鲜' })).toBeTruthy();
     expect(screen.getByRole('button', { name: 'Bookmark 鲜' })).toBeTruthy();
@@ -112,12 +112,13 @@ describe('Radical grid card badges', () => {
     expect(more?.textContent).not.toContain('particle');
   });
 
-  // The badge itself is untouched for other kinds: a character still advertises its phrase.
-  it('keeps the example badge on other kinds', async () => {
+  // Characters advertise their word section, not the phrase or parent-character sections.
+  it('uses only In a word on character cards', async () => {
     const entry = libraryEntries('Characters').find(item => item.hanzi === '一');
     if (!entry) throw new Error('Missing character 一');
     await shown(entry, 'Characters');
-    expect(screen.getByRole('link', { name: 'Open phrases for 一' })).toBeTruthy();
+    await waitFor(() => expect(screen.getByRole('link', { name: 'Open words for 一' })).toBeTruthy());
+    expect(screen.queryByRole('link', { name: 'Open phrases for 一' })).toBeNull();
   });
 
   // Rail order (owner choice): usage first, then the breakdown, then etymology — the same
@@ -125,23 +126,13 @@ describe('Radical grid card badges', () => {
   // A section the record has nothing recorded for keeps its slot, crossed out, instead of
   // vanishing: the rail reads the same from card to card. The shared etymology index is served
   // as-is, and the card is one whose own glyph the index has no entry for at all.
-  it('keeps a section the character has nothing for as a crossed-out slot on the rail', async () => {
-    const index = JSON.parse(readFileSync('public/data/etymology/index.json', 'utf8'));
-    const entry = libraryEntries('Characters').find(item => !index.records[`Characters:${item.hanzi}`]);
-    if (!entry) throw new Error('Every character card has an etymology record');
-    const originalFetch = globalThis.fetch;
-    globalThis.fetch = (async (input: RequestInfo | URL) =>
-      String(input).endsWith('/data/etymology/index.json')
-        ? new Response(JSON.stringify(index), { status: 200, headers: { 'content-type': 'application/json' } })
-        : new Response('{}', { status: 404 })) as typeof fetch;
-    try {
-      await shown(entry, 'Characters');
-      const slot = await waitFor(() => screen.getByRole('img', { name: `No etymology recorded for ${entry.hanzi}` }));
-      expect(slot.closest('.card-source-unavailable')).toBeTruthy();
-      expect(screen.queryByRole('link', { name: `No etymology recorded for ${entry.hanzi}` })).toBeNull();
-    } finally {
-      globalThis.fetch = originalFetch;
-    }
+  it('keeps missing decomposition as an inert crossed-out slot', async () => {
+    const entry = libraryEntries('Characters').find(item => item.hanzi === '一');
+    if (!entry) throw new Error('Missing character 一');
+    await shown(entry, 'Characters');
+    const slot = screen.getByRole('img', { name: 'No decomposition recorded for 一' });
+    expect(slot.closest('.card-source-unavailable')).toBeTruthy();
+    expect(screen.queryByRole('link', { name: 'Open decomposition for 一' })).toBeNull();
   });
 
   it('orders the grid card rail usage, then decomposition, then etymology', async () => {
@@ -156,9 +147,10 @@ describe('Radical grid card badges', () => {
       if (!entry) throw new Error('Missing character 好');
       await shown(entry, 'Characters');
       await waitFor(() => expect(screen.getByRole('link', { name: 'Open etymology for 好' })).toBeTruthy());
+      await waitFor(() => expect(screen.getByRole('link', { name: 'Open words for 好' })).toBeTruthy());
       const labels = Array.from(document.querySelectorAll('.card-side-rail [aria-label]'))
         .map(el => el.getAttribute('aria-label') ?? '');
-      const usage = labels.findIndex(label => label === 'Open phrases for 好');
+      const usage = labels.findIndex(label => label === 'Open words for 好');
       const decomposition = labels.findIndex(label => label === 'Open decomposition for 好');
       const etymology = labels.findIndex(label => label === 'Open etymology for 好');
       expect(usage).toBeGreaterThanOrEqual(0);
@@ -167,5 +159,15 @@ describe('Radical grid card badges', () => {
     } finally {
       globalThis.fetch = originalFetch;
     }
+  });
+});
+
+// Both views preserve common slots even on a kind with no usage control.
+describe('Shared record section rules', () => {
+  it.each([false, true])('Radicals have only common section controls (List=%s)', async rowList => {
+    await shown(radical(85), 'Radicals', rowList);
+    await waitFor(() => expect(document.querySelector('[aria-label="Open etymology for 水"], [aria-label="No etymology recorded for 水"]')).toBeTruthy());
+    expect(screen.getByRole('link', { name: 'Open decomposition for 水' })).toBeTruthy();
+    expect(document.querySelector('[aria-label^="Open words"], [aria-label^="Open phrases"], [aria-label^="Open parent characters"], [aria-label^="Open lessons"]')).toBeNull();
   });
 });
