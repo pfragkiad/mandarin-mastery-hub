@@ -1388,3 +1388,6 @@
 
 ## Nonduplicate Character parents (2026-12-15)
 - [x] Exclude parent characters already covered by the exact-glyph Component list; verified 木 hides its duplicate tab while 杲 → 桌 and component 卓 → 桌 remain available in the browser; 41 focused tests pass.
+
+## Substitute explanation (2026-12-15)
+- [x] Add a shared substitute hint to the form selector itself and the Substitute grid pill, without changing classification; wide/narrow browser checks and 13 existing tests pass.
