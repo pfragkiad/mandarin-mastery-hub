@@ -114,3 +114,15 @@ it('loads live phrases when the compact search index is unavailable', async () =
   expect(loadVocabularySearchIndex).toHaveBeenCalledOnce();
   expect(loadSentencePhrases).toHaveBeenCalledOnce();
 });
+
+it('disables every shared Web search preference for a non-admin with an old enabled save', async () => {
+  localStorage.setItem('tutor-preferences', JSON.stringify({ cardExamplesLinks: true }));
+  let workspace: ReturnType<typeof useWorkspace> | undefined;
+  function Probe() { workspace = useWorkspace(); return null; }
+  try {
+    await act(async () => { render(<WorkspaceProvider><Probe/></WorkspaceProvider>); });
+    expect(workspace?.preferences.cardExamplesLinks).toBe(false);
+    await act(async () => { if (workspace) workspace.setPreferences({ ...workspace.preferences, cardExamplesLinks: true }); });
+    expect(workspace?.preferences.cardExamplesLinks).toBe(false);
+  } finally { localStorage.removeItem('tutor-preferences'); }
+});

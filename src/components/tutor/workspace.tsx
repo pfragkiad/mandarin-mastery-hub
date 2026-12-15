@@ -1,4 +1,4 @@
-import { useCallback, useContext, useEffect, useRef, useState, type ReactNode, type Dispatch, type SetStateAction } from 'react';
+import { useCallback, useContext, useEffect, useRef, useState, useMemo, type ReactNode, type Dispatch, type SetStateAction } from 'react';
 import { stableContext } from '@/lib/stable-context';
 import { getVocabularySearchWords, getVocabularySummary, isSentencePhrasesLoaded, isVocabularyLoaded, loadSentencePhrases, loadVocabulary, loadVocabularySearchIndex, loadVocabularySummary, words, type VocabularySummary, type Word } from '@/lib/mandarin';
 import { DrawingSessionProvider } from './drawing-session';
@@ -7,6 +7,7 @@ import { loadCatalog, catalog } from '@/lib/catalog-store';
 import { loadWordFrequency, wordFrequencyStore } from '@/lib/word-frequency';
 import { defaultPreferences, defaultTheme, restoredTheme, includeScript, type Preferences } from '@/lib/learning-preferences';
 import { setTtsEngine } from '@/lib/audio';
+import { useAdminAccess, webSearchLinksEnabled } from '@/lib/admin-access';
 type Workspace = { items: Word[]; addWord: (word: Word) => void; saved: string[]; toggleSaved: (id: string) => void; preferences: Preferences; setPreferences: (value: Preferences) => void; theme: 'light' | 'dark'; setTheme: (value: 'light' | 'dark') => void; catalogVersion: number; vocabularyVersion: number; wordFrequencyVersion: number; vocabularyReady: boolean; sentencePhrasesReady: boolean; vocabularySummary: VocabularySummary | null; ensureVocabulary: (levels?: readonly string[]) => void; ensureSentencePhrases: () => void; ensureWordFrequency: () => void; vocabularySearchWords: Word[] | null; ensureVocabularySearch: () => void };
 /** Independently subscribed, session-only reveals survive route unmounts without
  * rerendering the entire workspace or persisting record IDs in browser storage. */
@@ -25,6 +26,9 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
   const [saved, setSaved] = useState<string[]>([]);
   const [revealed, setRevealed] = useState<ReadonlySet<string>>(() => new Set());
   const [preferences, setPreferences] = useState<Preferences>(defaultPreferences);
+  const adminAccess = useAdminAccess();
+  // All cards, hints, games and detail views receive the same effective preference.
+  const effectivePreferences = useMemo(() => ({ ...preferences, cardExamplesLinks: webSearchLinksEnabled(preferences.cardExamplesLinks, adminAccess) }), [preferences, adminAccess]);
   const [loaded, setLoaded] = useState(false);
   // Restore browser preferences after hydration. Gate writes until restoration
   // finishes so first-render defaults cannot overwrite a saved preference.
@@ -87,7 +91,7 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
   const vocabularyReady = isVocabularyLoaded();
   const sentencePhrasesReady = isSentencePhrasesLoaded();
   const vocabularySearchWords = vocabularyReady && sentencePhrasesReady ? items : searchWords ? [...searchWords, ...sessionItems].filter(w => includeScript(w.script, preferences.includeTraditional)) : null;
-  return <WorkspaceContext.Provider value={{ items: items.filter(w => includeScript(w.script, preferences.includeTraditional)), addWord: w => setSessionItems(prev => [...prev, w]), saved, toggleSaved: id => setSaved(prev => prev.includes(id) ? prev.filter(x => x !== id) : [...prev, id]), preferences, setPreferences, theme, setTheme, catalogVersion, vocabularyVersion, wordFrequencyVersion, vocabularyReady, sentencePhrasesReady, vocabularySummary, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency, vocabularySearchWords, ensureVocabularySearch }}><CardRevealsContext.Provider value={{ revealed, setRevealed }}><DrawingSessionProvider><FlashcardSessionProvider>{children}</FlashcardSessionProvider></DrawingSessionProvider></CardRevealsContext.Provider></WorkspaceContext.Provider>;
+  return <WorkspaceContext.Provider value={{ items: items.filter(w => includeScript(w.script, preferences.includeTraditional)), addWord: w => setSessionItems(prev => [...prev, w]), saved, toggleSaved: id => setSaved(prev => prev.includes(id) ? prev.filter(x => x !== id) : [...prev, id]), preferences: effectivePreferences, setPreferences, theme, setTheme, catalogVersion, vocabularyVersion, wordFrequencyVersion, vocabularyReady, sentencePhrasesReady, vocabularySummary, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency, vocabularySearchWords, ensureVocabularySearch }}><CardRevealsContext.Provider value={{ revealed, setRevealed }}><DrawingSessionProvider><FlashcardSessionProvider>{children}</FlashcardSessionProvider></DrawingSessionProvider></CardRevealsContext.Provider></WorkspaceContext.Provider>;
 }
 export function useWorkspace() { const value = useContext(WorkspaceContext); if (!value) throw new Error('WorkspaceProvider is required'); return value; }
 export function useEnsureVocabulary(levels?: readonly string[]) {

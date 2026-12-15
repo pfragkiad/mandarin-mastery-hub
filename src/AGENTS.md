@@ -30,3 +30,5 @@
 - In readings forms only, MeaningText stackExamples formats a fully recognised `as in Hanzi (valid pinyin) "translation" or …` source sequence as one block per example: slightly larger exact Hanzi form(s), bare pinyin/audio above, unquoted translation below. Standalone explanatory notes omit their outer parentheses and are grey/upright; translation-internal parentheses keep their ordinary styling, and the exact inline label "possessive particle" is a pill even after `~'s`. stackedDictionaryExamples fails closed for arbitrary prose, keeps source data unchanged and binds script-pair audio to the final exact form.
 
 - Reading sections alternate two subtle grey backgrounds by their reading-row index; expansion changes content visibility only, never the section colour. The separate Unihan overview retains its own styling.
+
+- Admin presentation state comes from admin-access.ts only after server verification (including restored tab codes); Workspace exposes Web search as enabled only for verified admins with explicit opt-in, so all existing cards/hints/details fail closed without separate surface checks.

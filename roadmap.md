@@ -1,4 +1,5 @@
 # Current request
+- [x] Restrict Web search links and the Preferences option to verified admins; non-admins receive an off effective preference even with an older enabled save.
 - [x] Keep Draw’s character selector, square and controls in a fixed left column independently of Strokes visibility; browser-check locked/revealed Recall and pinned/hidden/floating Strokes at wide and narrow widths.
 - [x] Draw and Decomposition/Etymology character selectors now show 要’s primary reading yào and primary meaning “to want”; Draw has exact-reading audio in both views and decomposition retains audio on its selected card. Browser-verified both closed cards and dropdowns; 10 focused tests pass.
 - [x] Allow horizontal-only resizing of the anchored readings form through the shared width grip; the width is not remembered after it closes. Browser-verified the form widens without flipping to the other viewport edge, the phone sheet keeps no grip, and 50 focused tests pass.

@@ -5,10 +5,10 @@ import { STRICTNESS_LEVELS, leniency } from '@/lib/handwriting-strictness';
 import { Info, Moon, Sun } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Switch } from '@/components/ui/switch';
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import { useWorkspace } from './workspace';
 import { audioMessage, playPronunciation, setTtsEngine } from '@/lib/audio';
-import { adminAccessCode, lockAdmin, unlockAdmin } from '@/lib/admin-access';
+import { useAdminAccess, lockAdmin, unlockAdmin } from '@/lib/admin-access';
 import { Input } from '@/components/ui/input';
 import { defaultPreferences, vocabularySort, type Preferences } from '@/lib/learning-preferences';
 import { HandwritingTryPad } from './handwriting-try-pad';
@@ -26,9 +26,8 @@ export function PreferencesPage() {
  const [audioError, setAudioError] = useState<string | null>(null);
  const [adminCode, setAdminCode] = useState('');
  const [adminCodeMessage, setAdminCodeMessage] = useState<string | null>(null);
- const [adminAccess, setAdminAccess] = useState(false);
+ const adminAccess = useAdminAccess();
  const [checkingAdmin, setCheckingAdmin] = useState(false);
- useEffect(() => { setAdminAccess(Boolean(adminAccessCode())); }, []);
  return <div className="page-enter settings-layout">
   <div className="page-heading"><div><div className="eyebrow">WORKSPACE & STUDY PREFERENCES</div><h1>Preferences</h1><p>Adjust character display, frequency sources, study cards, handwriting and audio.</p></div></div>
   <div className="settings-notice"><Info size={16} className="shrink-0"/>Your preferences are saved in this browser and stay set when you come back.</div>
@@ -51,7 +50,7 @@ export function PreferencesPage() {
    {/* Stacked on phones (settings-row-stacked): the longest option ("Show only translation") would squeeze the label into one-word lines, so the select drops to its own full-width line. */}
    <div className="settings-row settings-row-stacked"><div><label htmlFor="card-reveal-setting">Default card visibility</label><p>What cards hide at first, for self-testing.</p></div><FilterSelect id="card-reveal-setting" value={preferences.cardReveal} onValueChange={v => setPreferences({...preferences,cardReveal:v as Preferences['cardReveal']})} items={[{ value: 'all', label: 'Show all' }, { value: 'meaning', label: 'Hide translation' }, { value: 'hanzi', label: 'Hide hanzi' }, { value: 'pinyin', label: 'Hide pronunciation' }, { value: 'pinyin-meaning', label: 'Show only Hanzi' }, { value: 'hanzi-pinyin', label: 'Show only translation' }, { value: 'hanzi-meaning', label: 'Show only pinyin' }]}/></div>
    <div className="settings-row"><div><label htmlFor="sound-chart-links-setting">Sound links on cards</label><p>Show the sound-wave link beside glyph and word sound buttons, including on Start. Single characters open Sound chart; recorded two-character words open Tone pairs. Details windows always keep it.</p></div><Switch id="sound-chart-links-setting" checked={preferences.soundChartLinks !== false} onCheckedChange={soundChartLinks => setPreferences({...preferences,soundChartLinks})}/></div>
-   <div className="settings-row"><div><label htmlFor="card-examples-links-setting">Web search links</label><p>Show purple Web buttons in character and word card action rows, and Web search in detail cards. Searches open Purple Culture in a new window.</p></div><Switch id="card-examples-links-setting" className="examples-switch" checked={preferences.cardExamplesLinks === true} onCheckedChange={cardExamplesLinks => setPreferences({...preferences,cardExamplesLinks})}/></div>
+   {adminAccess && <div className="settings-row"><div><label htmlFor="card-examples-links-setting">Web search links</label><p>Show purple Web buttons in character and word card action rows, and Web search in detail cards. Searches open Purple Culture in a new window.</p></div><Switch id="card-examples-links-setting" className="examples-switch" checked={preferences.cardExamplesLinks === true} onCheckedChange={cardExamplesLinks => setPreferences({...preferences,cardExamplesLinks})}/></div>}
   </section>
   <section className="settings-section"><h2>Handwriting & strokes</h2>
    <div className="settings-row"><div><label htmlFor="slow-strokes-setting">Slower stroke animation</label><p>Play draws strokes at half the normal speed.</p></div><Switch id="slow-strokes-setting" checked={preferences.animationSpeed === SLOW_SPEED} onCheckedChange={slow => setPreferences({...preferences,animationSpeed: slow ? SLOW_SPEED : 0.5})}/></div>
@@ -68,7 +67,7 @@ export function PreferencesPage() {
    <div className="settings-row"><div><label>Restore defaults</label><p>Restore the default preferences.</p></div><Button variant="outline" size="sm" onClick={() => setPreferences(defaultPreferences)}>Reset preferences</Button></div>
   </section>
   <section className="settings-section"><h2>Admin access</h2>
-   <div className="settings-row settings-row-stacked"><div><label htmlFor="admin-access-code">Admin access code</label><p>Enter your admin access code.</p>{adminCodeMessage && <p role="status">{adminCodeMessage}</p>}</div><div><Input id="admin-access-code" type="password" autoComplete="off" value={adminCode} onChange={event => setAdminCode(event.target.value)} placeholder="Admin access code"/><Button variant="outline" size="sm" disabled={checkingAdmin || !adminCode} onClick={async () => { setCheckingAdmin(true); const message = await unlockAdmin(adminCode); setCheckingAdmin(false); setAdminCode(''); setAdminCodeMessage(message ?? 'Admin access is unlocked for this tab.'); if (!message) { setAdminAccess(true); setTtsEngine('fish'); setPreferences({...preferences,ttsEngine:'fish'}); } }}>Unlock</Button>{adminAccess && <Button variant="ghost" size="sm" onClick={() => { try { lockAdmin(); setTtsEngine('fish'); setAdminAccess(false); setAdminCodeMessage('Admin access is locked.'); } catch { setAdminCodeMessage('Could not clear the access code from browser storage.'); } }}>Lock</Button>}</div></div>
+   <div className="settings-row settings-row-stacked"><div><label htmlFor="admin-access-code">Admin access code</label><p>Enter your admin access code.</p>{adminCodeMessage && <p role="status">{adminCodeMessage}</p>}</div><div><Input id="admin-access-code" type="password" autoComplete="off" value={adminCode} onChange={event => setAdminCode(event.target.value)} placeholder="Admin access code"/><Button variant="outline" size="sm" disabled={checkingAdmin || !adminCode} onClick={async () => { setCheckingAdmin(true); const message = await unlockAdmin(adminCode); setCheckingAdmin(false); setAdminCode(''); setAdminCodeMessage(message ?? 'Admin access is unlocked for this tab.'); if (!message) { setTtsEngine('fish'); setPreferences({...preferences,ttsEngine:'fish'}); } }}>Unlock</Button>{adminAccess && <Button variant="ghost" size="sm" onClick={() => { try { lockAdmin(); setTtsEngine('fish'); setAdminCodeMessage('Admin access is locked.'); } catch { setAdminCodeMessage('Could not clear the access code from browser storage.'); } }}>Lock</Button>}</div></div>
   </section>
   {/* Licences and credits for every source, kept here instead of in hints. */}
   <LicenseInformation/>
