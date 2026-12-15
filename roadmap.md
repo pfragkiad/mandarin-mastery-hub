@@ -1,4 +1,6 @@
 # Current request
+- [x] Unified actual small-grid cards and List rows through one shared content style. Compared the same 有 word: pinyin, meaning, rank and pill font size/weight/line-height/color now match, as do the glyph box dimensions. Checked both libraries at wide and narrow widths.
+- [x] Stacked each readings-form pinyin/audio header above its numbered meanings; Primary follows audio; single-sense entries show 1. Confirmed matching number/text edges, retained expand arrows and resizing at 1280px/420px; 14 existing readings tests pass.
 - [x] Corrected List rows to SMALL reference-card styles (64px glyph boxes, shared 15px pinyin/16px meaning), pinyin above the primary meaning, and aligned numbered meanings on expansion. Checked both libraries at 1280px and 420px; closed previews retain two-line ellipses; 15 focused tests pass.
 - [x] Replaced the earlier main-grid comparison with the owner's clarified SMALL reference-card styles; the List-only fold-out, ⋯ menu and Details controls remain.
 - [x] Rebuilt the List row from the owner's mockup: header pills + bookmark + "⋯" actions menu (Usage, Trace, Recall, Decomposition, Etymology only when recorded, divider, Web search), fold-out arrow for further meanings (primary repeated only when its two-line lead is cut), first meaning on two lines max, large Details arrow on the right.

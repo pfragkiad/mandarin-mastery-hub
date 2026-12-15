@@ -137,9 +137,9 @@ export function ReadingMeanings({ items, sourceItems = [], speaker, className, t
         const first = row.senses[0];
         const translationLabel = `Translations for ${row.reading}${row.usage === 'cantonese' ? ' (Cantonese)' : ''}`;
         return <AccordionItem value={row.id} className={`reading-meaning reading-accordion-item${row.usage ? ` reading-${row.usage}` : ''}`} key={row.id}>
-          {/* The primary mark sits in the pinyin's own column, so every translation still
-              starts at the same distance (owner rule for this form's columns). */}
-          <span className="reading-meaning-label"><span className="reading-meaning-reading"><span className="pinyin" lang="zh-Latn-pinyin">{isPrimary && <span lang="en" className="word-hsk-id phrase-style-pill translation-qualifier primary-reading-pill">Primary</span>}{row.reading}</span><span className="reading-meaning-audio">{speaker?.(row.reading)}</span></span></span>
+          {/* Each reading heads its own list: pinyin, exact audio, then the Primary label.
+              Speakers remain outside the meaning-expansion trigger. */}
+          <span className="reading-meaning-label"><span className="reading-meaning-reading"><span className="pinyin" lang="zh-Latn-pinyin">{row.reading}</span><span className="reading-meaning-audio">{speaker?.(row.reading)}</span>{isPrimary && <span lang="en" className="word-hsk-id phrase-style-pill translation-qualifier primary-reading-pill">Primary</span>}</span></span>
           {first && row.senses.length > 1 ? <>
             {/* The count sits in the trigger's own right-hand track beside the chevron, so it
                 never wraps under the preview; the closed preview is clamped by CSS. */}
@@ -147,7 +147,7 @@ export function ReadingMeanings({ items, sourceItems = [], speaker, className, t
             <AccordionContent className="reading-translation-content">
               <ol className="translation-senses" start={2}>{row.senses.slice(1).map((item, index) => <li key={index}><span className="translation-sense-number">{index + 2}</span><span className="translation-sense-text">{sense(item)}</span></li>)}</ol>
             </AccordionContent>
-          </> : first && <span className="reading-first-sense reading-single-sense">{/* Empty number cell: text shares the numbered rows' left edge. */}<span className="translation-sense-number" aria-hidden="true"/><span className="translation-sense-text">{sense(first, true)}</span></span>}
+          </> : first && <span className="reading-first-sense reading-single-sense"><span className="translation-sense-number">1</span><span className="translation-sense-text">{sense(first, true)}</span></span>}
           {row.metadata.length > 0 && <span className="reading-translation-content reading-translation-metadata">{row.metadata.map((note, index) => <Fragment key={index}>{index > 0 && '; '}<span className={/^CL:\s*/i.test(note.text) ? 'reading-classifier' : undefined}>{/^CL:\s*/i.test(note.text) ? <><span className="word-hsk-id phrase-style-pill translation-qualifier" title="A classifier is a measure word used when counting or specifying a noun.">Classifier</span> <MeaningText text={note.text.replace(/^CL:\s*/i, '')}/></> : <MeaningText text={note.text}/>}</span></Fragment>)}</span>}
         </AccordionItem>;
       })}

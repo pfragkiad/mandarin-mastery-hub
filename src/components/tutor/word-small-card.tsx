@@ -45,7 +45,7 @@ export function WordSmallCard({ word, lessonText, sameLabel, footer }: {
   const hint = openDetailsHint(hanzi, 'word');
   const own = word ? toSentenceWord(word) : undefined;
   const traditional = word?.script === 'Traditional' ? 'traditional-character' : '';
-  return <div className={`glyph-usage-example glyph-parent-card${sameLabel ? ' is-exact-glyph' : ''}`}>
+  return <div className={`glyph-usage-example glyph-parent-card small-grid-content${sameLabel ? ' is-exact-glyph' : ''}`}>
     {(word || lessonText?.type || sameLabel) && <ExampleCardMeta identity={<>
       {lessonText?.type && <span className="example-card-topic">{lessonText.type}</span>}
       {hsk && <span className="word-hsk-id hsk-level-pill" title={hsk.title}>{hsk.label}</span>}

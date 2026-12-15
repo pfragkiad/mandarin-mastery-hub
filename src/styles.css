@@ -7256,8 +7256,8 @@ html:root .reading-meanings :is(.reading-meaning-label, .reading-meaning-reading
 /* "+5 readings": quiet outlined count after the primary reading, same on every surface. */
 html:root .more-readings-badge { flex: none; align-self: center; padding: 0 7px; border: 1px solid var(--border); border-radius: 999px; color: var(--muted-foreground); font-family: var(--font-sans, inherit); font-size: var(--card-pill-size); font-weight: var(--card-pill-weight); line-height: var(--card-pill-line); letter-spacing: 0; white-space: nowrap; }
 
-/* All readings shares existing card/popup tokens. Exact-pinyin accordion rows keep
-   speakers independent of expansion and only one full translation list open. */
+/* All readings shares existing form tokens. Each exact reading has a pinyin/audio header
+   above its numbered meanings; playback stays independent of meaning expansion. */
 html:root button.more-readings-badge.more-readings-badge[data-ui-button] { height: auto; min-height: 0; padding: 2px 9px; font-size: var(--card-pill-size) !important; line-height: var(--card-pill-line); border-radius: var(--form-radius); }
 .readings-form { --readings-action-size: 36px; width: min(560px, calc(100vw - 32px)); max-height: min(75dvh, var(--radix-popover-content-available-height, 75dvh)); overflow-y: auto; padding: 18px; border-radius: var(--form-radius); background: var(--card); color: var(--foreground); box-shadow: var(--shadow-popover); container-type: inline-size; }
 /* The anchored readings popup is a resizable window like the search form: the shared resize
@@ -7269,21 +7269,20 @@ html:root button.more-readings-badge.more-readings-badge[data-ui-button] { heigh
 .readings-form.readings-popover > .readings-form-body { flex: 1; min-height: 0; overflow-y: auto; }
 .readings-form h3 { margin: 0 0 16px; padding-right: 24px; font-size: var(--small-card-meaning-size); font-weight: 600; }
 .readings-sheet { width: 100%; max-height: 80dvh; border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
-.readings-popup-list { --reading-row-height: 36px; --reading-entry-inset: 18px; grid-template-columns: max-content max-content minmax(0, 1fr); column-gap: var(--pronunciation-group-gap); row-gap: 0; margin: 10px calc(-1 * var(--reading-entry-inset)) 0; }
-/* Every entry shares the list's three tracks (pinyin | audio | meanings): pinyin ends at one
-   right edge, audio capsules start at one left edge and meanings follow at one distance.
-   Entries are full-width bands, so the divider and the open entry's tint reach both edges. */
-.readings-popup-list .reading-meaning { grid-column: 1 / -1; grid-template-columns: subgrid; align-items: start; padding: 10px var(--reading-entry-inset); }
+.readings-popup-list { --reading-row-height: 36px; --reading-entry-inset: 18px; grid-template-columns: minmax(0, 1fr); row-gap: 0; margin: 10px calc(-1 * var(--reading-entry-inset)) 0; }
+/* Full-width reading bands keep their dividers and expanded tint; their header and numbered
+   list now share one left edge rather than squeezing meanings beside the audio controls. */
+.readings-popup-list .reading-meaning { grid-column: 1; grid-template-columns: minmax(0, 1fr); row-gap: 8px; align-items: start; padding: 10px var(--reading-entry-inset); }
 .readings-popup-list .reading-meaning + .reading-meaning { border-top: 1px solid var(--border); }
 .readings-popup-list .reading-accordion-item[data-state='open'] { background: color-mix(in oklab, var(--foreground) 6%, transparent); }
-.readings-popup-list :is(.reading-meaning-label, .reading-meaning-reading) { display: contents; }
-/* Pinyin, audio and the first translation line each centre in one fixed-height first row,
-   so later wrapped lines never pull the reading away from the first line's middle. */
-.readings-popup-list .reading-meaning-reading > .pinyin { justify-self: end; display: flex; align-items: center; min-height: var(--reading-row-height); white-space: nowrap; }
+.readings-popup-list .reading-meaning-label { grid-column: 1; grid-row: 1; display: flex; justify-content: flex-start; }
+.readings-popup-list .reading-meaning-reading { display: flex; flex: 0 1 auto; flex-wrap: wrap; justify-content: flex-start; gap: var(--pronunciation-group-gap); }
+/* Pinyin, audio and Primary centre together on the header, independent of meaning height. */
+.readings-popup-list .reading-meaning-reading > .pinyin { display: flex; align-items: center; min-height: var(--reading-row-height); white-space: nowrap; }
 .readings-popup-list .reading-meaning-audio { justify-self: start; display: flex; align-items: center; min-height: var(--reading-row-height); }
-.readings-popup-list .reading-single-sense { min-width: 0; display: grid; grid-template-columns: 3ch minmax(0, 1fr); gap: 12px; padding-block: calc((var(--reading-row-height) - 1lh) / 2); padding-left: 8px; }
+.readings-popup-list .reading-single-sense { grid-column: 1; grid-row: 2; min-width: 0; display: grid; grid-template-columns: 3ch minmax(0, 1fr); gap: 12px; padding: 0; }
 /* The final fixed track shares the Close button's axis, even when preview text wraps. */
-html:root button.reading-translation-trigger.reading-translation-trigger { display: grid; grid-template-columns: minmax(0, 1fr) auto var(--readings-action-size); align-items: start; width: 100%; min-width: 0; height: auto; min-height: 0; padding: calc((var(--reading-row-height) - 1lh) / 2) 0 calc((var(--reading-row-height) - 1lh) / 2) 8px; gap: 8px; font-size: inherit !important; line-height: inherit; font-weight: inherit; text-align: left; white-space: normal; text-decoration: none; }
+html:root button.reading-translation-trigger.reading-translation-trigger { display: grid; grid-template-columns: minmax(0, 1fr) auto var(--readings-action-size); align-items: start; width: 100%; min-width: 0; height: auto; min-height: 0; padding: 0; gap: 8px; font-size: inherit !important; line-height: inherit; font-weight: inherit; text-align: left; white-space: normal; text-decoration: none; }
 .reading-translation-trigger > .reading-first-sense { min-width: 0; display: grid; grid-template-columns: 3ch minmax(0, 1fr); gap: 12px; }
 /* The count keeps one place on every row: its own track beside the chevron, centred on the
    first line. The closed preview is clamped so a long first sense never pushes it around. */
@@ -7293,11 +7292,11 @@ html:root button.reading-translation-trigger.reading-translation-trigger { displ
 /* The count only announces hidden senses; once they are listed it would repeat them. */
 .reading-translation-trigger[data-state='open'] .reading-more-senses { display: none; }
 .reading-accordion-item { border: 0; }
-.reading-accordion-item > h3 { min-width: 0; margin: 0; padding: 0; font-size: inherit; font-weight: inherit; }
-.reading-accordion-item > [role='region'] { grid-column: 3; min-width: 0; }
-.reading-translation-content { padding: 2px calc(var(--readings-action-size) + 8px) 4px 8px; }
+.reading-accordion-item > h3 { grid-column: 1; grid-row: 2; min-width: 0; margin: 0; padding: 0; font-size: inherit; font-weight: inherit; }
+.reading-accordion-item > [role='region'] { grid-column: 1; grid-row: 3; min-width: 0; }
+.reading-translation-content { padding: 0 0 4px; }
 /* Metadata belongs to the translation text, not its reserved sense-number column. */
-.reading-translation-metadata { grid-column: 3; min-width: 0; padding-left: calc(8px + 3ch + 12px); }
+.reading-translation-metadata { grid-column: 1; grid-row: 4; min-width: 0; padding-left: calc(3ch + 12px); }
 .translation-senses { margin: 0; padding: 0; list-style: none; font-size: var(--small-card-meaning-size); line-height: var(--small-card-meaning-line); }
 .translation-senses > li { display: grid; grid-template-columns: 3ch minmax(0, 1fr); gap: 12px; margin-block: 10px; text-align: left; }
 .translation-sense-number { text-align: center; align-self: start; font-variant-numeric: tabular-nums; color: var(--muted-foreground); }
@@ -7314,7 +7313,7 @@ html:root .translation-qualifier.word-hsk-id.translation-region { display: inlin
 html:root .translation-qualifier.word-hsk-id.translation-cantonese { display: inline-flex; align-items: center; white-space: nowrap; color: var(--hsk-level); border-color: color-mix(in oklab, var(--hsk-level) 45%, transparent); }
 /* Primary-reading marker in the readings form: the app's character green, in the pinyin's own
    column so every translation still starts at one distance. */
-html:root .translation-qualifier.word-hsk-id.primary-reading-pill { display: inline-flex; align-items: center; white-space: nowrap; margin-inline-end: var(--pronunciation-group-gap); color: var(--primary); border-color: color-mix(in oklab, var(--primary) 45%, transparent); }
+html:root .translation-qualifier.word-hsk-id.primary-reading-pill { display: inline-flex; align-items: center; white-space: nowrap; margin: 0; color: var(--primary); border-color: color-mix(in oklab, var(--primary) 45%, transparent); }
 /* Classifier usage has its own magenta role, independent of script and region colours. */
 :root { --classifier-ink: oklch(.48 .19 325); }
 :root.dark { --classifier-ink: oklch(.79 .15 325); }
@@ -7323,8 +7322,6 @@ html:root .reading-classifier .translation-qualifier.word-hsk-id { display: inli
    bordered capsule and shrinks to the chip's line, so it never overlaps the chip outline. */
 html:root .translation-qualifier.translation-qualifier .tile-speaker { width: 18px; min-width: 18px; height: 18px; margin: 0 0 0 3px; padding: 0; border: 0; background: none; vertical-align: middle; }
 html:root .translation-qualifier.translation-qualifier .tile-speaker > svg.lucide-volume-2 { width: 13px; height: 13px; }
-@container (max-width: 440px) { .readings-popup-list { grid-template-columns: max-content minmax(0, 1fr); } .readings-popup-list .reading-meaning > :is(h3, .reading-single-sense, [role='region'], .reading-translation-metadata) { grid-column: 1 / -1; } .readings-popup-list .reading-single-sense, html:root button.reading-translation-trigger.reading-translation-trigger, .reading-translation-content { padding-left: 0; } .readings-popup-list .reading-single-sense, html:root button.reading-translation-trigger.reading-translation-trigger { padding-top: 0; } }
-@container (max-width: 440px) { .readings-popup-list .reading-translation-metadata { padding-left: calc(3ch + 12px); } }
 
 /* Character-wide original gloss above the per-reading rows: label line, then the text. */
 /* Unihan character overview: the first row of the readings list, on the same pinyin / speaker /
@@ -7417,28 +7414,35 @@ html:root .search-hit .hit-meaning .meaning-reading .tile-speaker { width: 26px;
 /* The grid, not the row, carries the named container: an element can never be its own query
    container, so a rule that changes the row's own tracks has to measure the grid instead. */
 html:root .catalog-results .record-row-grid { container: library-record / inline-size; grid-template-columns: minmax(0, 1fr) !important; gap: 0; }
+/* The actual small-grid cards and List rows share one content style, including header
+   ranks/pill weight and idle/hover translation ink. Repeated scope outranks legacy main-grid
+   overrides without changing full library cards or adding a separate List type scale. */
+html:root .small-grid-content.small-grid-content.small-grid-content :is(.example-card-meta, .word-card-top) :is(.word-hsk-id, .component-reuse-label, .usage-strokes, .usage-strokes *, .card-top-meta, .card-top-pos, .word-level) { font-size: var(--small-card-pill-size); font-weight: var(--small-card-pill-weight); line-height: var(--small-card-pill-line); letter-spacing: 0; }
+html:root .small-grid-content.small-grid-content.small-grid-content :is(.word-hsk-id, .sentence-style-pill, .practice-kind) { font-size: var(--small-card-pill-size); font-weight: var(--small-card-pill-weight); line-height: var(--small-card-pill-line); letter-spacing: 0; padding: var(--card-pill-pad-y) var(--card-pill-pad-x); }
+html:root .small-grid-content.small-grid-content .glyph-usage-reference .pinyin { font-size: var(--small-card-pinyin-size); font-weight: 400; line-height: var(--small-card-pinyin-line); color: var(--terracotta); }
+html:root .small-grid-content.small-grid-content .glyph-usage-reference .glyph-usage-meaning { font-size: var(--small-card-meaning-size); font-weight: var(--small-card-meaning-weight); line-height: var(--small-card-meaning-line); color: var(--foreground); }
+html:root .small-grid-content.small-grid-content .glyph-usage-reference .pinyin-text { font-size: inherit; font-weight: inherit; line-height: inherit; }
 /* List rows use SMALL reference-card roles. Subgrid tracks keep the expanded lead
    and all following numbered meanings on exactly the same left text edge. */
-html:root .record-row-grid .record-row-card { display: grid; grid-template-columns: 28px auto 24px minmax(0, 1fr) auto; grid-template-rows: auto auto auto; min-height: 0; height: auto; gap: 0 10px; padding: 12px 0; align-items: center; border: 0; border-top: 1px solid var(--border); border-radius: 0; background: transparent; box-shadow: none; transform: none; }
+html:root .record-row-grid .record-row-card { display: grid; grid-template-columns: 28px auto 24px minmax(0, 1fr) auto; grid-template-rows: auto auto auto; min-height: 0; height: auto; gap: 0 var(--grid-card-inner-gap); padding: 12px 0; align-items: center; border: 0; border-top: 1px solid var(--border); border-radius: 0; background: transparent; box-shadow: none; transform: none; }
 html:root .record-row-grid .record-row-card:is(:hover, :focus-within, .is-selected) { border-color: var(--border); background: transparent; box-shadow: none; transform: none; }
 html:root .record-row-grid .record-row-card > .word-card-top { grid-column: 2 / 5; grid-row: 1; padding: 0 0 6px; min-width: 0; }
 html:root .record-row-grid .record-row-card > .record-row-tools { grid-column: 5; grid-row: 1; justify-self: end; display: flex; align-items: center; gap: 8px; padding-bottom: 6px; }
 html:root .record-row-menu-trigger svg { width: 16px; height: 16px; }
 html:root .record-row-grid .record-row-card > .record-row-toggle { grid-column: 1; grid-row: 2; width: 28px; height: 28px; padding: 0; color: var(--muted-foreground); align-self: start; }
 html:root .record-row-grid .record-row-card > .record-row-toggle svg { width: 18px; height: 18px; }
-html:root .record-row-grid .record-row-card > .word-open.word-open { grid-column: 2 / 5; grid-row: 2; display: grid; grid-template-columns: subgrid; grid-template-rows: auto auto; container-type: normal; align-items: start; justify-items: stretch; justify-content: normal; column-gap: normal; row-gap: 4px; padding: 0 0 6px !important; min-width: 0; min-height: 0; height: auto; text-align: left; }
+html:root .record-row-grid .record-row-card > .word-open.word-open { grid-column: 2 / 5; grid-row: 2; display: grid; grid-template-columns: subgrid; grid-template-rows: auto auto; container-type: normal; align-items: start; justify-items: stretch; justify-content: normal; column-gap: normal; row-gap: 2px; padding: 0 0 6px !important; min-width: 0; min-height: 0; height: auto; text-align: left; }
 html:root .record-row-grid .record-row-card .word-character { display: contents; }
 html:root .record-row-grid .record-row-card :is(.tile-hanzi-row, .word-character > .word-hanzi-tile) { grid-column: 1; grid-row: 1 / 3; margin: 0; align-self: start; }
 html:root .record-row-grid .record-row-card .tile-form { width: var(--reference-glyph-box-size); height: var(--reference-glyph-box-size); flex: none; font-size: var(--reference-glyph-size); font-weight: 400; line-height: 1; }
 html:root .record-row-grid .record-row-card .word-hanzi-tile { --tile-size: var(--reference-glyph-size) !important; min-width: var(--reference-glyph-box-size); min-height: var(--reference-glyph-box-size); height: auto; padding: 8px; font-size: var(--reference-glyph-size); }
-html:root .record-row-grid .record-row-card .word-character > .pinyin { grid-column: 2 / 4; grid-row: 1; width: auto; min-width: 0; max-width: 100%; height: auto; padding: 0; white-space: normal; overflow: visible; font-size: var(--small-card-pinyin-size); line-height: var(--small-card-pinyin-line); justify-content: flex-start; text-align: left; }
+html:root .record-row-grid .record-row-card .word-character > .pinyin { grid-column: 2 / 4; grid-row: 1; width: auto; min-width: 0; max-width: 100%; height: auto; padding: 0; white-space: normal; overflow: visible; justify-content: flex-start; text-align: left; }
 html:root .record-row-grid .record-row-card .word-character > .pinyin :is(.pinyin-text, .multi-reading) { overflow: visible; text-overflow: clip; max-width: 100%; font-size: inherit; flex-wrap: wrap; }
 html:root .record-row-grid .record-row-card .multi-reading-part { flex-wrap: nowrap; }
-html:root .record-row-grid .record-row-card .word-open > :is(.word-meaning, .catalog-entry-paired, .tile-absent) { grid-column: 2 / 4; grid-row: 2; width: auto; min-width: 0; text-align: left; align-self: start; font-size: var(--small-card-meaning-size); font-weight: var(--small-card-meaning-weight); line-height: var(--small-card-meaning-line); }
+html:root .record-row-grid .record-row-card .word-open > :is(.word-meaning, .catalog-entry-paired, .tile-absent) { grid-column: 2 / 4; grid-row: 2; width: auto; min-width: 0; text-align: left; align-self: start; }
 html:root .record-row-grid .record-row-card .word-open > .word-meaning { display: block; overflow: visible; white-space: normal; }
 html:root .record-row-grid .record-row-card:not(.is-row-expanded) .word-meaning > .translation-sense-text { display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; -webkit-line-clamp: 2; }
 html:root .record-row-grid .record-row-card.is-row-expanded .word-open > .word-meaning { display: grid; grid-template-columns: subgrid; }
-html:root .record-row-grid .record-row-card .word-card-top :is(.word-hsk-id, .usage-label, .card-top-meta) { font-size: var(--small-card-pill-size); line-height: var(--small-card-pill-line); }
 html:root .record-row-grid .record-row-card .pinyin :is(.tile-speaker, .example-listen) svg { width: 16px; height: 16px; }
 html:root .record-row-grid .record-row-card > .record-row-details { grid-column: 5; grid-row: 2; justify-self: end; width: 44px; height: 44px; padding: 0; color: var(--muted-foreground); align-self: start; }
 html:root .record-row-grid .record-row-card > .record-row-details svg { width: 30px; height: 30px; }
