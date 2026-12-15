@@ -1,4 +1,7 @@
 # Current request
+- [x] Restricted Radical component examples and exact-form references to matching metadata; 103 focused tests pass and both 木 lists exclude 休/床 in the browser.
+- [x] Restricted Radical character examples to the Radical shown in each character’s metadata; 木 includes 本 and excludes 休/床.
+- [x] Added shared tooltips explaining Characters, Components and Radicals “In a character”, plus Radicals “In a component”; browser-verified all explanations.
 - [x] Added the shared “In a character” usage tab to Characters through exact BabelStone membership: 杲 lists 桌; component 卓 keeps 桌 through BabelStone plus the recorded Hanzi decomposition, without duplicating Hanzi lists onto Characters.
 - [x] Characters show the tab only when exact decomposition parents exist; ordinary 桌 has no loading or disabled empty tab.
 - [x] The nonempty Characters tab alone uses the existing character-green token and italic text; Components keeps ordinary tab styling.

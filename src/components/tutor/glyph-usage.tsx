@@ -3,7 +3,7 @@ import { glyphRadicalLinks } from '@/lib/glyph-presentation';
 import { Link } from '@tanstack/react-router';
 import { Puzzle, ScrollText } from 'lucide-react';
 import { libraryEntries, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
-import { characterWords, glyphUsage, glyphParentCharacters, glyphParentCharactersGSource, radicalParentCharacters } from '@/lib/glyph-usage';
+import { characterWords, glyphUsage, glyphParentCharacters, glyphParentCharactersGSource, radicalParentCharacters, hasDeclaredRadical } from '@/lib/glyph-usage';
 import { idiomsForCharacter, loadIdioms } from '@/lib/idioms';
 import type { Word } from '@/lib/mandarin';
 import { useWorkspace } from './workspace';
@@ -168,9 +168,13 @@ export function GlyphUsageExamples({ entry, kind, familyGlyph }: { entry: Librar
     return () => { cancelled = true; };
   }, [entry, kind, preferences.includeTraditional, catalogVersion, familyGlyph]);
   const loadedParents = kind === 'Radicals' ? radicalParents : gSourceParents;
-  const parents = useMemo(() => kind === 'Components' || kind === 'Radicals'
-    ? componentCharacterExamples(entry.hanzi, loadedParents ?? [], libraryEntries('Characters'), preferences.includeTraditional)
-    : loadedParents ?? [], [kind, entry.hanzi, loadedParents, preferences.includeTraditional, catalogVersion]);
+  const parents = useMemo(() => {
+    const rows = kind === 'Components' || kind === 'Radicals'
+      ? componentCharacterExamples(entry.hanzi, loadedParents ?? [], libraryEntries('Characters'), preferences.includeTraditional)
+      : loadedParents ?? [];
+    // Even an added exact-form reference must agree with the character's Radical facts.
+    return kind === 'Radicals' ? rows.filter(parent => hasDeclaredRadical(parent, familyGlyph ?? entry.hanzi)) : rows;
+  }, [kind, entry.hanzi, familyGlyph, loadedParents, preferences.includeTraditional, catalogVersion]);
   // Reading lookup for the Tatoeba sentence's own pinyin line: exact glyph → recorded
   // reading, Characters first, then Components and Radicals as fallback. Built only
   // when a Tatoeba example is shown; multi-reading entries keep their " / " join for
@@ -192,13 +196,13 @@ export function GlyphUsageExamples({ entry, kind, familyGlyph }: { entry: Librar
       return <CharacterSmallCard key={key} entry={parent} partners={forms.slice(1)} kind={targetKind} sameLabel={same ? `Same as ${kind === 'Components' ? 'component' : kind === 'Radicals' ? 'radical' : 'character'}` : undefined}/>;
     })}/></SentenceHints>; };
   const characterSection = kind === 'Characters' || kind === 'Components' || kind === 'Radicals'
-    ? <ExampleSection id="character" label="In a character" icon={Puzzle} available={kind !== 'Characters' || (loadedParents !== null && parents.length > 0)} emphasized={kind === 'Characters'} count={loadedParents === null ? undefined : parents.length}>
+    ? <ExampleSection id="character" label="In a character" icon={Puzzle} hint={kind === 'Radicals' ? 'Characters whose Radical metadata names this radical. Merely containing its shape as a component does not qualify; variant forms show only matching forms.' : kind === 'Components' ? 'Characters containing this component in either recorded graphical decomposition. An existing character with the same form is shown first.' : 'Characters containing this form in the recorded BabelStone decomposition, excluding those already listed for the same-form Component record.'} available={kind !== 'Characters' || (loadedParents !== null && parents.length > 0)} emphasized={kind === 'Characters'} count={loadedParents === null ? undefined : parents.length}>
         {loadedParents === null ? <SectionPlaceholder heading={null} label="In a character" shape="tiles"/> : parentGrid(parents, 'Characters')}
       </ExampleSection>
     : null;
   if (kind === 'Components' || kind === 'Radicals') return <>
     {characterSection}
-    {kind === 'Radicals' && <ExampleSection id="component" label="In a component" icon={sectionIcons.Components} count={componentParents === null ? undefined : componentParents.length}>
+    {kind === 'Radicals' && <ExampleSection id="component" label="In a component" icon={sectionIcons.Components} hint="Components whose Radical metadata names this radical. Merely containing its shape in a decomposition does not qualify; variant forms show only matching forms." count={componentParents === null ? undefined : componentParents.length}>
       {componentParents === null ? <SectionPlaceholder heading={null} label="In a component" shape="tiles"/> : parentGrid(componentParents, 'Components')}
     </ExampleSection>}
   </>;

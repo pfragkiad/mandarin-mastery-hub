@@ -41,7 +41,8 @@ describe('Existing glyph usage', () => {
     const ordered = kind === 'Components'
       ? await glyphParentCharactersGSource(glyph('丷'), parents, false, loaderFor(Object.fromEntries(parents.map(parent => [parent.hanzi, gSourceRecord('⿱丷八')]))))
       : glyphParentCharacters(glyph('丷'), kind, parents);
-    expect(ordered.slice(0, 6).map(row => row.hanzi)).toEqual(['的', '一', '是', '不', '了', '在']);
+    // 一 and 人 own other Radical identities, so artificial 丷 notes cannot override them.
+    expect(ordered.slice(0, 6).map(row => row.hanzi)).toEqual(kind === 'Radicals' ? ['的', '是', '不', '了', '在', '龘'] : ['的', '一', '是', '不', '了', '在']);
     expect(ordered.at(-1)?.hanzi).toBe('龘');
   });
   it('finds parent components through exact BabelStone G-source trees, never the Hanzi structure', async () => {
@@ -60,6 +61,13 @@ describe('Existing glyph usage', () => {
     const parent = { ...glyph('好', '6 strokes · 女 radical'), decomposition: { root: { glyph: '子', position: '' }, source: 'recorded', status: 'recorded' } };
     expect(glyphParentCharacters(glyph('女'), 'Radicals', [parent]).map(row => row.id)).toEqual(['Characters:好']);
     expect(glyphParentCharacters(glyph('子'), 'Radicals', [parent])).toEqual([]);
+  });
+  it('lists 本 under radical 木 but not 休 or 床 that merely contain 木', async () => {
+    const parents = [glyph('本', '5 strokes · 木 radical'), glyph('休', '6 strokes · 人 radical'), glyph('床', '7 strokes · 广 radical')].map(parent => ({
+      ...parent, decomposition: { root: { glyph: '木', position: '' }, source: 'recorded', status: 'recorded' },
+    }));
+    expect((await radicalParentCharacters(glyph('木'), parents)).map(parent => parent.hanzi)).toEqual(['本']);
+    expect(glyphParentCharacters(glyph('木'), 'Components', parents).map(parent => parent.hanzi).sort()).toEqual(['休', '床', '本'].sort());
   });
   it('respects script preferences and preserves exact parent IDs without duplicates', () => {
     const parent = { ...glyph('媽', '13 strokes · 女 radical'), script: 'Traditional' as const };

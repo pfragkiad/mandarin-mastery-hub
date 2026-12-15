@@ -9,7 +9,7 @@ import { libraryEntries, radicalVariantEntry } from './character-library';
 import { radicalFamily } from './radical-strokes';
 import { radicalIdentity } from './radical-identities';
 import { contextualRadical } from './radical-context';
-import { radicalParentCharacters } from './glyph-usage';
+import { radicalParentCharacters, hasDeclaredRadical } from './glyph-usage';
 import { readEnrichment } from '@/test/enrichment-fixture';
 
 const read = (f: string) => JSON.parse(fs.readFileSync(`public/data/${f}`, 'utf8'));
@@ -89,6 +89,16 @@ describe('Contextual radical resolution', () => {
 
 describe('Radical variant cards use contextual forms', () => {
   const characters = () => libraryEntries('Characters');
+  it('keeps radical 木 parents consistent with character metadata, not component membership', async () => {
+    const wood = libraryEntries('Radicals').find(entry => entry.hanzi === '木');
+    if (!wood) throw new Error('Missing radical 木 fixture');
+    const parents = await radicalParentCharacters(wood, characters(), true, '木', readEnrichment);
+    expect(parents.map(parent => parent.hanzi)).toContain('本');
+    expect(parents.map(parent => parent.hanzi)).not.toContain('休');
+    expect(parents.map(parent => parent.hanzi)).not.toContain('床');
+    expect(hasDeclaredRadical({ id: 'Characters:麦', hanzi: '麦', pinyin: '', meaning: '', note: '7 strokes · 木 radical' }, '木')).toBe(false);
+    expect(hasDeclaredRadical({ id: 'Characters:麦', hanzi: '麦', pinyin: '', meaning: '', note: '7 strokes · 木 radical' }, '麥')).toBe(true);
+  });
   const variant = (family: number, glyph: string) => {
     const heading = libraryEntries('Radicals').find(entry => entry.kangxiIndex === family)!;
     const form = radicalFamily(family)!.forms.find(item => item.character === glyph)!;

@@ -31,6 +31,11 @@ describe('Exact-glyph detail examples', () => {
     expect(exampleTabSearch('component')).toBe('component');
     expect(exampleTabSearch('components')).toBeUndefined();
   });
+  it('lists 木-assigned components only, excluding decomposition-only and undeclared matches', async () => {
+    const row = (hanzi: string): LibraryEntry => ({ id: `Components:${hanzi}`, hanzi, pinyin: '', meaning: '', note: '', decomposition: { root: { glyph: '木', position: '' }, source: 'recorded', status: 'recorded' } });
+    const matches = await radicalComponentExamples(row('木'), [row('本'), row('休'), row('床'), row('杲')], { 本: '木', 休: '人', 床: '广' }, false, '木');
+    expect(matches.map(row => row.id)).toEqual(['Components:本']);
+  });
   it('puts both single-character 地 word entries ahead of other HSK entries without reordering the rest', () => {
     const rows = [{ id: '地铁', hanzi: '地铁', hskId: 335 }, { id: '地-de', hanzi: '地', hskId: 332 }, { id: '草地', hanzi: '草地', hskId: 548 }, { id: '地-di', hanzi: '地', hskId: 589 }];
     expect(exactGlyphFirst('地', rows).map(row => row.id)).toEqual(['地-de', '地-di', '地铁', '草地']);

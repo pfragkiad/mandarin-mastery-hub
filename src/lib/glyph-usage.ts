@@ -6,6 +6,7 @@ import { vocabularyKind, type Word } from './mandarin';
 import { sortByUsage } from './usage-frequency';
 import { breakdownUsesForm } from './radical-context';
 import { breakdownDisplayGlyph, radicalIdentity } from './radical-identities';
+import { glyphRadicalLinks } from './glyph-presentation';
 
 export type GlyphUsage = { word: Word; sentence: boolean; matchedGlyph: string };
 
@@ -74,6 +75,14 @@ export type GSourceTrees = (character: string) => DecompositionNode[];
 
 const isMultiFormRadical = (entry: LibraryEntry) => entry.kangxiIndex !== undefined && new Set(radicalFamily(entry.kangxiIndex)?.forms.map(form => form.character) ?? []).size > 1;
 
+/** Match the Radical displayed in metadata: an exact owning identity takes priority
+ * over dictionary indexing. Ordinary components use their separate assigned notes. */
+export function hasDeclaredRadical(parent: LibraryEntry, assigned: string): boolean {
+  const own = glyphRadicalLinks(parent.hanzi);
+  return own.length > 0 ? own.some(radical => radical.glyph === assigned)
+    : parent.note.match(/·\s*(.+?) radical$/)?.[1] === assigned;
+}
+
 /** Exact recorded relationships only; exclude the glyph's own radical family, hidden scripts
  * and duplicate records.
  * Radical examples: characters whose dictionary radical is the family heading. When the
@@ -92,7 +101,7 @@ export function glyphParentCharacters(entry: LibraryEntry, kind: LibraryKind, ch
     if (own.has(parent.hanzi) || seen.has(parent.id) || !includeScript(parent.script, includeTraditional)) return false;
     const related = kind === 'Radicals'
       // Shared glyphs count for the form their context resolves to (鄱's right-side 阝 → ⻏ of 邑).
-      ? parent.note.match(/·\s*(.+?) radical$/)?.[1] === assigned && (!multiForm || Boolean(gSource && entry.kangxiIndex !== undefined && gSource(parent.hanzi).some(tree => breakdownUsesForm(tree, parent.hanzi, entry.kangxiIndex!, entry.hanzi))))
+      ? hasDeclaredRadical(parent, assigned) && (!multiForm || Boolean(gSource && entry.kangxiIndex !== undefined && gSource(parent.hanzi).some(tree => breakdownUsesForm(tree, parent.hanzi, entry.kangxiIndex!, entry.hanzi))))
       : Boolean(parent.decomposition && containsComponent(parent.decomposition.root, entry.hanzi));
     if (related) seen.add(parent.id);
     return related;
@@ -139,7 +148,7 @@ const withSourcedForms = (node: DecompositionNode): DecompositionNode => ({ ...n
 export async function radicalParentCharacters(entry: LibraryEntry, characters: LibraryEntry[], includeTraditional = false, familyGlyph?: string, load: EnrichmentLoader = loadRecord): Promise<LibraryEntry[]> {
   if (!isMultiFormRadical(entry)) return glyphParentCharacters(entry, 'Radicals', characters, includeTraditional, familyGlyph);
   const assigned = familyGlyph ?? entry.hanzi;
-  const candidates = characters.filter(parent => parent.note.match(/·\s*(.+?) radical$/)?.[1] === assigned);
+  const candidates = characters.filter(parent => hasDeclaredRadical(parent, assigned));
   const trees = new Map<string, DecompositionNode[]>();
   await Promise.all([...new Set(candidates.map(parent => parent.hanzi))].map(async hanzi => {
     trees.set(hanzi, gSourceDecompositions(await load(hanzi)).flatMap(alternative => alternative.tree ? [withSourcedForms(alternative.tree)] : []));

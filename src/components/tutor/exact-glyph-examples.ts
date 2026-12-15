@@ -1,6 +1,6 @@
 import type { LibraryEntry } from '@/lib/character-library';
 import { includeScript } from '@/lib/learning-preferences';
-import { radicalParentCharacters, type EnrichmentLoader } from '@/lib/glyph-usage';
+import { radicalParentCharacters, hasDeclaredRadical, type EnrichmentLoader } from '@/lib/glyph-usage';
 import { sortByUsage } from '@/lib/usage-frequency';
 
 /** Same-form presentation is exact text equality, never a family/script alias. */
@@ -38,5 +38,7 @@ export async function radicalComponentExamples(entry: LibraryEntry, components: 
   const matches = await radicalParentCharacters(entry, candidates, includeTraditional, familyGlyph, load);
   const ids = new Set(matches.map(row => row.id));
   const parents = sortByUsage(components.filter(row => ids.has(row.id)), 'Components', includeTraditional);
-  return componentCharacterExamples(entry.hanzi, parents, components, includeTraditional);
+  // Exact self references also require the same owning/assigned Radical as metadata.
+  return componentCharacterExamples(entry.hanzi, parents, components, includeTraditional)
+    .filter(row => hasDeclaredRadical({ ...row, note: `· ${assignments[row.hanzi] ?? ''} radical` }, familyGlyph ?? entry.hanzi));
 }
