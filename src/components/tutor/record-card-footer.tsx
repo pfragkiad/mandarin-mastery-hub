@@ -81,6 +81,9 @@ export type CardSourceDestination = ({ to: '/vocabulary'; word: string; tab: 'wo
  * library filters/page, but discard the previous card's writing mode and selection. */
 export function CardSourceAction({ destination, label, children }: { destination: CardSourceDestination; label: string; children: ReactNode }) {
   const { examples, card } = destination;
+  // Shared reference labels are visible only on full-row library cards; grid icons stay unchanged.
+  const text = card === 'etymology' ? 'Etymology' : card === 'decomposition' ? 'Decomposition' : examples === 'lesson' ? 'Lessons' : examples === 'character' ? 'Characters' : 'Phrases';
+  const content = <>{children}<span className="card-source-label">{text}</span></>;
   const section = { ...(examples ? { examples } : {}), ...(card ? { card } : {}) };
   return <Button asChild variant="ghost" size="icon" className="card-source-action" title={label} aria-label={label} onClick={event => {
     if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
@@ -88,8 +91,8 @@ export function CardSourceAction({ destination, label, children }: { destination
     if (href) requestDetailSectionScroll(href, card ? '.card-face' : '.example-tabs');
   }}>
     {destination.to === '/vocabulary'
-      ? <Link from="/vocabulary" to="/vocabulary" resetScroll={false} search={previous => { const { word: _word, show: _show, card: _card, mode: _mode, focus: _focus, examples: _examples, ...rest } = previous; return { ...rest, word: destination.word, tab: destination.tab, ...section }; }}>{children}</Link>
-      : <Link from="/characters" to="/characters" resetScroll={false} search={previous => { const { id: _id, character: _character, variant: _variant, card: _card, mode: _mode, examples: _examples, ...rest } = previous; return { ...rest, id: destination.id, tab: destination.tab, ...(destination.variant ? { variant: destination.variant } : {}), ...section }; }}>{children}</Link>}
+      ? <Link from="/vocabulary" to="/vocabulary" resetScroll={false} search={previous => { const { word: _word, show: _show, card: _card, mode: _mode, focus: _focus, examples: _examples, ...rest } = previous; return { ...rest, word: destination.word, tab: destination.tab, ...section }; }}>{content}</Link>
+      : <Link from="/characters" to="/characters" resetScroll={false} search={previous => { const { id: _id, character: _character, variant: _variant, card: _card, mode: _mode, examples: _examples, ...rest } = previous; return { ...rest, id: destination.id, tab: destination.tab, ...(destination.variant ? { variant: destination.variant } : {}), ...section }; }}>{content}</Link>}
   </Button>;
 }
 

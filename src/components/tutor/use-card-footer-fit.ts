@@ -33,6 +33,7 @@ export function useCardFooterFit(ref: RefObject<HTMLElement | null>, deps: Depen
     if (!card) return;
     let lastWidth = -1;
     const measure = (force = false) => {
+      if (card.classList.contains('record-row-card')) { applyFooterStep(card, 0); return; }
       const width = footer.clientWidth;
       if (!force && width === lastWidth) return;
       lastWidth = width;

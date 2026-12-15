@@ -1,5 +1,5 @@
 import { Link } from '@tanstack/react-router';
-import { Play } from 'lucide-react';
+import { Play, LayoutGrid, List } from 'lucide-react';
 import { FlashcardsIcon } from './game-catalog';
 import { Button } from '@/components/ui/button';
 import type { DrawingSearch } from '@/lib/drawing-game';
@@ -12,7 +12,7 @@ import { useSmallLibraryScreen } from './use-small-library-screen';
 /** Shared library actions. Small screens keep Filters/Saved beside one View sheet and an
  * icon-only Play action; desktop shows the same segmented Sort beside labelled Play/Show.
  * Every game link preserves the library's exact filters. */
-export function LibraryTools({ flashcards, drawing, sort }: { flashcards?: Partial<FlashcardFilters> | undefined; drawing?: DrawingSearch | undefined; sort?: LibrarySortControl | undefined; }) {
+export function LibraryTools({ flashcards, drawing, sort, layout }: { flashcards?: Partial<FlashcardFilters> | undefined; drawing?: DrawingSearch | undefined; sort?: LibrarySortControl | undefined; layout?: { list: boolean; onChange: (list: boolean) => void } }) {
   const small = useSmallLibraryScreen();
   const desktopPlay = drawing
     ? <LibraryPlayMenu flashcards={flashcards} drawing={drawing}/>
@@ -30,5 +30,6 @@ export function LibraryTools({ flashcards, drawing, sort }: { flashcards?: Parti
         same words as the View sheet's own "Sort" / "Show" headings instead. */}
     {!small && sort && <><span className="library-tool-label">Sort by</span><LibrarySort {...sort} layout="toolbar"/></>}
     {small ? <><CardRevealToggle study sort={sort}/>{mobilePlay}</> : <CardRevealToggle play={desktopPlay} faceLabel="View"/>}
+    {!small && layout && <div className="view-tools" role="group" aria-label="Record layout"><Button variant="ghost" size="icon" className={!layout.list ? 'selected' : ''} aria-label="Grid view" title="Grid view" aria-pressed={!layout.list} onClick={() => layout.onChange(false)}><LayoutGrid/></Button><Button variant="ghost" size="icon" className={layout.list ? 'selected' : ''} aria-label="List view" title="List view" aria-pressed={layout.list} onClick={() => layout.onChange(true)}><List/></Button></div>}
   </div>;
 }

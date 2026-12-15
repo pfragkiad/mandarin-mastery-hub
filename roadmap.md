@@ -1412,3 +1412,14 @@
 
 ## Verified-pair primary meaning
 - [x] Verified 1-1 grid cards show only the simplified primary-reading lead; 鲜/鮮 shows fresh +3 meanings, with full meanings still accessible. Eleven focused tests pass and the live card is verified.
+
+## Wide-screen record List view
+- [x] Add Grid/List controls without restoring Compact.
+- [x] One record per full row, action columns on the right with labelled reference actions and icon-only bookmark.
+- [x] Reuse compact frequency rows before the action columns.
+- [x] Confirm full-reading scope, preserve narrow-screen grid behavior, and verify both layouts.
+- [x] Preserve main grid-card pinyin, translation and tile styling rather than the minimal global-search row design.
+- [x] Owner confirmed library List only; global search stays unchanged.
+- [x] Remove List card frames and reduce row spacing, keeping main grid typography and tiles.
+
+- [x] Verified Glyphs and Vocabulary List/Grid switching, Usage return, shared 18px reading/translation and 60px glyph styles, medium-width fit and narrow-screen fallback; 25 focused tests pass.
