@@ -1,5 +1,5 @@
 import { useEffect, useState, type ReactNode } from 'react';
-import { X } from 'lucide-react';
+import { CloseButton } from '@/components/ui/close-button';
 import { Button } from '@/components/ui/button';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { Sheet, SheetContent, SheetTitle } from '@/components/ui/sheet';
@@ -75,7 +75,7 @@ export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview,
   return <Popover open={open} onOpenChange={setOpen}>
     <PopoverTrigger asChild>{trigger}</PopoverTrigger>
     <PopoverContent className="readings-form" align="start" side={side} aria-label={`${title} of ${glyph}`} onClick={event => event.stopPropagation()}>
-      <div className="readings-form-heading"><h3>{title} · {glyph}</h3><Button variant="ghost" size="icon" aria-label={`Close ${title.toLowerCase()}`} onClick={() => setOpen(false)}><X/></Button></div>{content}
+      <div className="readings-form-heading"><h3>{title} · {glyph}</h3><CloseButton aria-label={`Close ${title.toLowerCase()}`} onClick={() => setOpen(false)}/></div>{content}
     </PopoverContent>
   </Popover>;
 }

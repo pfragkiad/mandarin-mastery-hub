@@ -2,7 +2,8 @@ import { CopyHanzi } from './copy-hanzi';
 import { useCallback, useContext, useEffect, useMemo, useRef, useState, type HTMLAttributes, type KeyboardEvent, type MouseEvent, type ReactNode } from 'react';
 import { stableContext } from '@/lib/stable-context';
 import { Link, useLocation, useNavigate } from '@tanstack/react-router';
-import { ChevronRight, X } from 'lucide-react';
+import { ChevronRight } from 'lucide-react';
+import { CloseButton } from '@/components/ui/close-button';
 import { Popover, PopoverAnchor, PopoverContent } from '@/components/ui/popover';
 import { detailTrail, historyEntry, rememberSoundDetail } from '@/lib/detail-trail';
 import { hintReadingMatchesHero, lessonGlyphHint, lessonGlyphHintById, lessonGlyphHints, type LessonGlyphHint } from '@/lib/lesson-hints';
@@ -286,7 +287,7 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
   // Wait for the real catalogue and all vocabulary parts, not a timed delay or the
   // summary seed: otherwise word rows prepend themselves to an already visible card.
   if (vocabularyReady === false || !catalogVersion) return <div className="lesson-hint-body" aria-busy="true">
-    <button type="button" className="lesson-hint-close" aria-label="Close" onClick={onClose}><X size={14} aria-hidden="true"/></button>
+    <CloseButton className="lesson-hint-close" onClick={onClose}/>
     <div className="section-placeholder" role="status">
       <span className="sr-only">Loading hint…</span>
       <div className="lesson-hint-head section-placeholder-row" aria-hidden="true">
@@ -299,7 +300,7 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
     </div>
   </div>;
   return <div className="lesson-hint-body">
-    <button type="button" className="lesson-hint-close" aria-label="Close" onClick={onClose}><X size={14} aria-hidden="true"/></button>
+    <CloseButton className="lesson-hint-close" onClick={onClose}/>
     <div className="lesson-hint-head">
       {/* The glyph wears its record's identity ink (record-ink.ts), the same as its library card:
           八 is gold whichever record the popup describes. */}

@@ -1,5 +1,6 @@
 import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, type ReactNode } from 'react';
-import { ArrowLeft, ArrowRight, ChevronDown, GripVertical, LayoutGrid, X } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ChevronDown, GripVertical, LayoutGrid } from 'lucide-react';
+import { CloseButton } from '@/components/ui/close-button';
 import * as DialogPrimitive from '@radix-ui/react-dialog';
 import { Dialog, DialogPortal, DialogOverlay, DialogTitle, DialogDescription } from '@/components/ui/dialog';
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from '@/components/ui/dropdown-menu';
@@ -234,7 +235,7 @@ export function DetailSheetBar({ back, forward, onForward, backSteps, backLang, 
     {inList && <DetailNeighbours shortcuts={showShortcuts} position={position} total={total} neighbourLabel={neighbourLabel} previousLabel={previousLabel} nextLabel={nextLabel} labelKind={neighbourKind} onPrevious={onPrevious} onNext={onNext}/>}
     <div className="detail-sheet-end">
       {gridAction && <Button variant="ghost" size="icon" className="close-x" aria-label={gridAction.label} title={gridAction.label} onClick={gridAction.onSelect}><LayoutGrid aria-hidden="true"/></Button>}
-      <Button variant="ghost" size="icon" className="close-x" aria-label={closeLabel} title={closeTitle ?? closeLabel} onClick={onClose}><X/></Button>
+      <CloseButton aria-label={closeLabel} title={closeTitle ?? closeLabel} onClick={onClose}/>
     </div>
   </div>;
 }

@@ -20,6 +20,7 @@ import { Grid3x3, AudioWaveform, ArrowRightLeft, LayoutGrid, BookOpen, BookText,
 import { sectionIcons } from '@/lib/section-icons';
 import { NAV_EXPANDED_KEY, NAV_PHONE_MAX, navModeFor, navSizeFor, phoneTabFor, readNavExpanded, type NavSize, type PhoneTab } from '@/lib/nav-layout';
 import { Button } from '@/components/ui/button';
+import { CloseButton } from '@/components/ui/close-button';
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/components/ui/dialog';
 import { GlobalSearch } from './global-search';
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from '@/components/ui/dropdown-menu';
@@ -167,7 +168,7 @@ export function TutorShell({ children }: { children: React.ReactNode }) {
     <aside className={`sidebar ${mobileOpen ? 'is-open' : ''}`}>
       {/* Logo row; on phones the drawer's close button sits at its right end. */}
       <div className="sidebar-head"><Link to="/" className="brand" aria-label="Mandarin Tutor home" title="Start" onClick={() => setMobileOpen(false)}><span className="brand-mark">语</span><span className="brand-copy"><strong>Mandarin<span className="brand-dot">.</span></strong><small>TUTOR / 一步一步</small></span></Link>
-        <Button ref={drawerCloseRef} variant="ghost" size="icon" className="drawer-close close-x" aria-label="Close menu" title="Close menu" onClick={() => setMobileOpen(false)}><X/></Button></div>
+        <CloseButton ref={drawerCloseRef} className="drawer-close" aria-label="Close menu" onClick={() => setMobileOpen(false)}/></div>
       {/* Full menu and drawer: sub-items visible, indented (folded for non-current items only when the list would scroll). Icon strip: main
           icons only, sub-items in a labelled flyout (nav-group.tsx). */}
       <nav aria-label="Main navigation" ref={navRef}>{navSections.map(section => <div key={section.label ?? 'start'} className="nav-section" role="group" aria-label={section.label ?? undefined}>

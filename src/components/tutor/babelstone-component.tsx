@@ -1,6 +1,7 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import { Link } from '@tanstack/react-router';
-import { ChevronRight, X } from 'lucide-react';
+import { ChevronRight } from 'lucide-react';
+import { CloseButton } from '@/components/ui/close-button';
 import { Button } from '@/components/ui/button';
 import { babelStoneDescriptionText, babelStoneGraphicalLabel, babelStoneId, resolveBabelStoneComponent, type BabelStoneComponent as ComponentDefinition } from '@/lib/babelstone-components';
 import { HintChar, useLessonHints } from './lesson-hints';
@@ -33,7 +34,7 @@ function BabelStoneHintCard({ token, definition, glyph, relationshipQuery, onClo
   const id = definition?.id ?? token.slice(1, -1);
   const label = `Open BabelStone component #${id}`;
   return <div className="lesson-hint-body">
-    <Button variant="ghost" className="lesson-hint-close" aria-label="Close" onClick={onClose}><X aria-hidden="true"/></Button>
+    <CloseButton className="lesson-hint-close" onClick={onClose}/>
     <div className="lesson-hint-head">
       <span className="lesson-hint-glyph"><span className={glyph ? 'babelstone-pua-glyph' : 'babelstone-component-id'}>{glyph ?? token}</span></span>
       <div className="lesson-hint-reading"><span className="lesson-hint-pills"><span className="lesson-hint-pill babelstone-id-pill">BabelStone/#{id}</span></span></div>

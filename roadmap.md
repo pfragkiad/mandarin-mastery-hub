@@ -1,4 +1,5 @@
 # Current request
+- [x] Unified every detail/form/menu/quick-card dismissal X through the original detail-form CloseButton; removed competing hint/readings/menu sizes and styles while preserving placement and actions. All 73 focused tests pass; browser-verified matching detail/search/readings/narrow-sheet buttons and successful dismissal with no page errors.
 - [x] Remembered the last 10 submitted search terms in separate first-party cookies per searchable library grid and global search; shared Recent searches menus draft selected terms for Apply. Verified reload persistence, global/grid isolation and narrow screens in the browser, with focused tests.
 - [x] Marked the primary reading in the All readings form with a green "Primary" pill in that row's pinyin column; 14 focused tests pass and the 了 form is browser-verified with all translations sharing one left edge.
 - [x] Built `meaning-label-pill-review.md` listing all 81 recorded parenthesised meaning-label candidates exactly once, with recorded examples and blank pill/prose decisions; marked the four-word rule as temporary and verified counts/display statuses.

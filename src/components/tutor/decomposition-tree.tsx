@@ -4,7 +4,8 @@ import { MeaningText } from './meaning-text';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { useEffect, useRef, useState } from 'react';
 import { Link } from '@tanstack/react-router';
-import { ChevronRight, Columns2, Columns3, Rows2, Rows3, FlipHorizontal2, RotateCw, Layers2, Minus, X } from 'lucide-react';
+import { ChevronRight, Columns2, Columns3, Rows2, Rows3, FlipHorizontal2, RotateCw, Layers2, Minus } from 'lucide-react';
+import { CloseButton } from '@/components/ui/close-button';
 import { Button } from '@/components/ui/button';
 import { decompositionGlyphIndex as glyphIndex, glyphScript, decompositionDestination as libraryDestination, libraryEntries, radicalVariantFallback, type DecompositionNode } from '@/lib/character-library';
 import { glyphPresentation } from '@/lib/glyph-presentation';
@@ -216,7 +217,7 @@ function DecompositionNodeRow({ node, owner, scope, identified, standIns, path }
             const radical = context.radicals[0]!;
             const label = `Open Kangxi radical #${radical.number} ${resolvedHeading}`;
             return <div className="lesson-hint-body">
-              <Button variant="ghost" className="lesson-hint-close" aria-label="Close" onClick={onClose}><X aria-hidden="true"/></Button>
+              <CloseButton className="lesson-hint-close" onClick={onClose}/>
               <div className="lesson-hint-head">
                 <span lang="zh-CN" className="lesson-hint-glyph card-ink-radical">{shownGlyph}<CopyHanzi text={shownGlyph}/></span>
                 <div className="lesson-hint-reading">
@@ -252,7 +253,7 @@ function DecompositionNodeRow({ node, owner, scope, identified, standIns, path }
             const pillLabel = unicodeGraphicalPillLabel(node.glyph);
             const label = `Open Unicode graphical component ${node.glyph} (${cpLabel})`;
             return <div className="lesson-hint-body">
-              <Button variant="ghost" className="lesson-hint-close" aria-label="Close" onClick={onClose}><X aria-hidden="true"/></Button>
+              <CloseButton className="lesson-hint-close" onClick={onClose}/>
               <div className="lesson-hint-head">
                 <span className="lesson-hint-glyph graphical-glyph">{node.glyph}</span>
                 <div className="lesson-hint-reading"><span className="lesson-hint-pills"><span className="lesson-hint-pill babelstone-id-pill">{pillLabel}</span></span></div>

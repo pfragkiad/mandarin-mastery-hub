@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import * as DialogPrimitive from "@radix-ui/react-dialog";
-import { X } from "lucide-react";
+import { CloseButton } from './close-button';
 
 import { cn } from "@/lib/utils";
 
@@ -44,10 +44,7 @@ const DialogContent = React.forwardRef<
       {...props}
     >
       {children}
-      <DialogPrimitive.Close className="close-x absolute right-4 top-4 rounded-sm ring-offset-background focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 disabled:pointer-events-none">
-        <X className="h-4 w-4" />
-        <span className="sr-only">Close</span>
-      </DialogPrimitive.Close>
+      <DialogPrimitive.Close asChild><CloseButton className="absolute right-4 top-4"/></DialogPrimitive.Close>
     </DialogPrimitive.Content>
   </DialogPortal>
 ));
