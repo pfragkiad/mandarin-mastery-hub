@@ -9,6 +9,7 @@ import { associationNote, characterVariants, CONTEXT_DEPENDENT, relatedGroup, sc
 import { componentCardGlyphs, componentFamilyGroup } from '@/lib/component-families';
 import { resolveEtymology, type RelatedForm } from '@/lib/etymology';
 import { FormSwitchThumb } from './form-switch-thumb';
+import { VerifiedPairBadge } from './verified-pair-badge';
 import { catalog } from '@/lib/catalog-store';
 import { libraryEntries, type LibraryEntry } from '@/lib/character-library';
 import { RANK_SOURCES, kindRankSource, usageOrder, usageRank } from '@/lib/usage-frequency';
@@ -79,9 +80,13 @@ export function ScriptForms({ glyph, kind = 'Characters', destination = 'referen
   const baseSwitchNote = layout === 'switch' && hideLabel ? scriptFormsSwitchNote(forms, family) : null;
   const sourceVariantNote = sourceVariants.length > 0 ? <>Forms marked “Not in catalogue” are Unihan variants with etymology notes only — they have no character entry, stroke geometry or audio in the catalogue, so they cannot be opened.</> : null;
   const switchNote = baseSwitchNote && sourceVariantNote ? <>{baseSwitchNote}<br/>{sourceVariantNote}</> : baseSwitchNote ?? sourceVariantNote;
+  // Only a plain verified pair replaces its information icon; other notes stay intact.
+  const verifiedForm = !family && !sourceVariants.length && forms.length === 2
+    ? forms.find(entry => entry.script === 'Traditional' && verifiedOneToOneRow(forms[0]?.hanzi ?? '', entry.hanzi)) : undefined;
   const formList = <div className={`radical-form-list${layout === 'switch' && totalForms > 4 ? ' is-balanced' : ''}`} role="group" aria-label={`Script forms of ${glyph}`} style={layout === 'switch' ? { '--form-switch-cols': formSwitchColumns(totalForms) } as CSSProperties : undefined}>
     {/* Practice's tray: one frame that slides to the chosen form instead of a border appearing. */}
     {layout === 'switch' && <FormSwitchThumb/>}
+    {layout === 'switch' && verifiedForm && <span className="form-pair-marker"><VerifiedPairBadge glyph={verifiedForm.hanzi}/></span>}
     {forms.map(entry => {
       const selected = entry.hanzi === glyph;
       const rankSource = kindRankSource(kind, preferences.rankSource);
@@ -110,7 +115,7 @@ export function ScriptForms({ glyph, kind = 'Characters', destination = 'referen
   </div>;
   return <div className={`radical-family-section script-forms${layout === 'switch' ? ' form-switch' : ''}`}>
     {!hideLabel && <h3 className="eyebrow flex-wrap"><span>{family ? 'COMPONENT FORMS' : 'SCRIPT FORMS'}</span><SourceInfo inline className="detail-footnote"><ScriptFormsNote forms={forms} family={family}/></SourceInfo></h3>}
-    {switchNote ? <div className="form-switch-row">{formList}<SourceInfo inline align="end" className="detail-footnote" label="About these forms">{switchNote}</SourceInfo></div> : formList}
+    {switchNote && !verifiedForm ? <div className="form-switch-row">{formList}<SourceInfo inline align="end" className="detail-footnote" label="About these forms">{switchNote}</SourceInfo></div> : formList}
     {!family && <AssociationNotes forms={forms.map(entry => entry.hanzi)}/>}
   </div>;
 }

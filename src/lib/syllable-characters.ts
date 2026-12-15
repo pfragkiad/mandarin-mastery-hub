@@ -8,7 +8,7 @@ import type { Tone } from './pinyin-guide';
 import type { RankSource } from './usage-frequency';
 import { radicalIdentity } from './radical-identities';
 import { radicalFamily } from './radical-strokes';
-import { scriptGroup, scriptHead } from './character-variants';
+import { scriptGroup, scriptHead, verifiedOneToOneRow } from './character-variants';
 
 /** One "In a character" row: a single record, or simplified + traditional forms shown together. */
 export type SyllableRow<T> = { key: string; forms: T[] };
@@ -21,8 +21,17 @@ export type SyllableRow<T> = { key: string; forms: T[] };
  *  so a partial or different-sense correspondence is never presented as one word.
  *  A row sits at its best-listed member's position; forms keep script-group order
  *  (simplified first) and each keeps its own record, link and rank. */
-export function groupScriptForms<T extends { id: string; hanzi: string }>(rows: T[], meaning: (row: T) => string, head: (glyph: string) => string = scriptHead, order: (glyph: string) => string[] = scriptGroup): SyllableRow<T>[] {
-  const keyOf = (row: T) => `${head(row.hanzi)}\u0000${meaning(row).trim()}`;
+export function groupScriptForms<T extends { id: string; hanzi: string }>(rows: T[], meaning: (row: T) => string, head: (glyph: string) => string = scriptHead, order: (glyph: string) => string[] = scriptGroup, verifiedSoundPairs = false): SyllableRow<T>[] {
+  // Sound callers supply one exact syllable + tone. Only a listed simplified head
+  // and its explicitly verified counterpart may share that head's definition key;
+  // no record is added or rewritten, and other callers keep strict meaning equality.
+  const listed = new Map(rows.map(row => [row.hanzi, row]));
+  const keyOf = (row: T) => {
+    const simplified = head(row.hanzi);
+    const primary = listed.get(simplified);
+    const verified = verifiedSoundPairs && primary && verifiedOneToOneRow(simplified, row.hanzi);
+    return `${simplified}\u0000${meaning(verified ? primary : row).trim()}`;
+  };
   const byKey = new Map<string, T[]>();
   for (const row of rows) byKey.set(keyOf(row), [...(byKey.get(keyOf(row)) ?? []), row]);
   const out: SyllableRow<T>[] = [];
@@ -49,12 +58,14 @@ export function pairScriptForms<T extends { id: string; hanzi: string; meaning: 
   return groupScriptForms(rows, row => `${row.meaning.trim()}\u0000${row.pinyin.trim()}`);
 }
 
-/** Sound-card presentation only: combine existing script rows when every form resolves
+/** Sound-card presentation only: verified 1-to-1 script pairs use the listed simplified
+ * form's definition for this exact sound, even when source wording differs. Otherwise
+ * combine existing script rows when every form resolves
  * to the same exact sourced radical card and records the same meaning for this sound.
  * The caller supplies already tone-filtered records; both glyphs retain their own hints,
  * destinations and records. Shared dictionary radicals or visual similarity are not evidence. */
 export function groupSoundForms<T extends { id: string; hanzi: string }>(rows: T[], meaning: (row: T) => string, family: (glyph: string) => string | undefined): SyllableRow<T>[] {
-  const grouped = groupScriptForms(rows, meaning);
+  const grouped = groupScriptForms(rows, meaning, scriptHead, scriptGroup, true);
   const out: SyllableRow<T>[] = [];
   const families = new Map<string, SyllableRow<T>>();
   for (const row of grouped) {

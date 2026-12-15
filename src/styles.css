@@ -3887,6 +3887,8 @@ html .practice-title-glyph.is-radical.is-traditional { color: var(--trad-radical
 .form-switch-row { display: flex; align-items: flex-start; gap: 10px; max-width: 100%; }
 .form-switch-row > .radical-form-list { flex: 1 1 auto; min-width: 0; }
 .form-switch-row > .source-info-trigger { flex: none; margin-top: 2px; }
+.form-switch .form-pair-marker { position: absolute; left: 50%; top: 0; transform: translate(-50%, -50%); z-index: 3; }
+html:root .form-pair-marker > .word-hsk-id { background: var(--card); height: auto; min-height: 0; }
 html:root .radical-family-section { --form-switch-tile-max: 340px; }
 /* Trays with more forms than fit one row (form-switch-columns.ts) become an equal-width grid
    whose column count balances the rows, so five forms wrap 3+2 instead of 4+1 and no tile

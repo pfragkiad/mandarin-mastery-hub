@@ -5,13 +5,44 @@ import { hydrateCatalog } from './catalog-store';
 import { hydrateUsageOrder } from './usage-frequency';
 import { libraryEntries } from './character-library';
 import { characterDestinations, pairScriptForms, groupScriptForms, groupSoundForms, radicalDestinations, syllableCharacters } from './syllable-characters';
-import { hydrateCharacterVariants } from './character-variants';
+import { hydrateCharacterVariants, verifiedOneToOneRow } from './character-variants';
 import { usageRank } from './usage-frequency';
+import { exactReadingLead } from './vocabulary-meaning';
 
 const read = (f: string) => JSON.parse(fs.readFileSync(`public/data/${f}`, 'utf8'));
 beforeAll(() => {
+  hydrateCharacterVariants(read('character-variants-v1.4.0.json'));
   hydrateUsageOrder(read('usage-order.json'));
   hydrateCatalog(readCatalog(), read('radical-identities.json'), read('radical-strokes.json'));
+});
+
+describe('verified one-to-one Sound pairs', () => {
+  it('marks 鲜/鮮 as 1-1 but never marks the contextual 郁/鬱 pair', () => {
+    expect(verifiedOneToOneRow('鲜', '鮮')).toBe('3135');
+    expect(verifiedOneToOneRow('郁', '鬱')).toBeUndefined();
+  });
+  it('groups 鲜/鮮 under xiān using the simplified definition despite different full meanings', () => {
+    const found = syllableCharacters(libraryEntries('Characters'), 'xian', 1, true);
+    const meaning = (entry: (typeof found)[number]) => exactReadingLead(entry.hanzi, 'xiān', entry.meaning).full;
+    const rows = groupSoundForms(found, meaning, () => undefined);
+    const pairs = rows.filter(row => row.forms.some(form => form.hanzi === '鲜' || form.hanzi === '鮮'));
+    expect(pairs).toHaveLength(1);
+    expect(pairs[0]?.forms.map(form => form.id)).toEqual(['Characters:鲜', 'Characters:鮮']);
+    const first = pairs[0]?.forms[0];
+    expect(first && meaning(first)).toBe('fresh; bright (in color); delicious; tasty; delicacy; aquatic foods; fish; old variant of 鮮 / 鲜 (xiān)');
+  });
+
+  it('never adds a verified counterpart absent from the selected sound list', () => {
+    const rows = [{ id: 'Characters:鮮', hanzi: '鮮', meaning: 'fresh' }];
+    expect(groupSoundForms(rows, row => row.meaning, () => undefined)[0]?.forms).toEqual(rows);
+    const otherTone = syllableCharacters(libraryEntries('Characters'), 'xian', 4, true);
+    expect(groupSoundForms(otherTone, row => row.meaning, () => undefined).flatMap(row => row.forms.map(form => form.hanzi))).not.toContain('鲜');
+  });
+
+  it('keeps context-dependent 郁/鬱 separate even with matching sound and gloss', () => {
+    const rows = [{ id: 'Characters:郁', hanzi: '郁', meaning: 'same' }, { id: 'Characters:鬱', hanzi: '鬱', meaning: 'same' }];
+    expect(groupSoundForms(rows, row => row.meaning, () => undefined).map(row => row.forms.map(form => form.hanzi))).toEqual([['郁'], ['鬱']]);
+  });
 });
 
 describe('Sound chart groups exact radical-family forms', () => {

@@ -1401,3 +1401,8 @@
 ## Secondary-reading search results (2026-12-15)
 - [x] Glyphs grid: one card per matching secondary reading (its own pinyin/audio/first meaning), "Secondary reading" pill, "Secondary entries" switch.
 - [x] Search everything: same secondary-reading rows with the pill and switch.
+
+## Verified Sound pairs (2026-12-15)
+- [x] Group verified 1-to-1 pairs for the same sound, using the simplified definition and rank.
+- [x] Position the visible 1-1 pill at the top between the two form boxes, replacing the information icon and retaining its exact hint text.
+- [x] Verify targeted tests (29 passed), live paired Sound card and wide/narrow detail hint (no runtime errors).

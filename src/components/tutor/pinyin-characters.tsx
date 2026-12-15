@@ -128,8 +128,8 @@ function SoundKindSection({ kind, id, label, noun, icon, base, tone, backLabel, 
   // the readings form's order. Thus secondary 乐 yuè shows "music" (+1 meaning), not lè's
   // "happy" or yuè's trailing surname. Grouping still compares each form's complete text.
   const shownMeaning = (entry: (typeof entries)[number]) => exactReadingLead(entry.hanzi, shownReading, entry.meaning).full;
-  // Ordinary script pairs and exact radical-family forms share one sound entry only
-  // with identical recorded meanings. Keep both form hints and count the shared entries.
+  // Verified 1-to-1 character pairs use the simplified definition for this sound.
+  // Other script pairs and radical-family forms still require identical meanings.
   const allRows = useMemo(() => (kind === 'Characters' ? groupSoundForms(matches, shownMeaning, glyph => radicalCard(glyph)?.entry.id) : groupScriptForms(matches, shownMeaning)), [matches, base, tone, radicalCard, kind]);
   const secondaryRow = (row: (typeof allRows)[number]) => { const first = row.forms[0]; return Boolean(first && isSecondarySoundReading(first.hanzi, shownReading)); };
   const secondaryCount = useMemo(() => allRows.filter(secondaryRow).length, [allRows, shownReading]);
@@ -149,7 +149,8 @@ function SoundKindSection({ kind, id, label, noun, icon, base, tone, backLabel, 
       : <>
         {!rows.length && <p className="library-note">No {noun} has <span lang="zh-Latn-pinyin">{shownReading}</span> as its primary reading.</p>}
         <ExpandableCharacterGrid key={`${kind}:${base}:${tone}:${includeTraditional}:${primaryOnly}:${search.focus ?? ''}`} initialCount={SYLLABLE_CHARACTERS_SHOWN} totalCount={rows.length} defaultExpanded={selectedIndex >= SYLLABLE_CHARACTERS_SHOWN} {...(selectedKey ? { selectedKey } : {})} cards={rows.map(({ key, forms }) => {
-          // All forms in a row record the same meaning (groupScriptForms), so one line serves them.
+          // Script-group order puts the simplified form first: its exact-reading
+          // definition, meaning count and speaker serve verified pairs without rewriting either record.
           const first = forms[0];
           if (!first) return null;
           const meaning = shownMeaning(first);
