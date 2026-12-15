@@ -1,6 +1,6 @@
 # Frontend handover: stroke names
 
-Date: 2026-12-14. Delivery branch: `main`.
+Date: 2026-12-15. Delivery branch: `main`.
 
 The shared frontend wiring is implemented. Use the existing adapters and writing
 component; no separate stroke renderer, compatibility layer or new app workflow

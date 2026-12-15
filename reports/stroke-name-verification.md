@@ -1,6 +1,6 @@
 # Stroke-name integration verification
 
-Verification history on 2026-12-14. The initial checks below used the populated
+Verification history on 2026-12-14 and 2026-12-15. The initial checks below used the populated
 research checkout and did not establish clean-checkout portability. The later
 delivery follow-up below records that separate verification. Existing unrelated
 `package.json` changes and the supplied lockfile were left untouched.
@@ -102,9 +102,9 @@ were available. The previously passing populated-checkout checks were insufficie
   Python suites contain 30 tests; the Node viewer suites contain four tests.
   The same eleven commands with `--verify-raw` pass in the populated research
   checkout, including all original HTML/reference byte checks and reparsing.
-- TypeScript passes in the isolated checkout. Complete app-suite/build results
-  are recorded below after the run finishes; earlier focused passes are not a
-  claim that the whole app suite passes.
+- TypeScript and the production build passed in that isolated checkout. The
+  complete app attempt was unsuccessful and incomplete, as recorded below;
+  focused passes are not a claim that the whole app suite passes.
 - The importer no longer freezes live catalogue presentation/decomposition
   metadata, script-variant reviews or meaning normalizations. They are historical
   audit context, not inputs to assigning or binding these supplemental names.
@@ -117,3 +117,48 @@ were available. The previously passing populated-checkout checks were insufficie
   imported items, matching the real workspace, and its Saved test uses the current
   Saved collection control. All 23 tests in that suite pass. Production app code
   was unchanged. The entire app suite was restarted after this fixture correction.
+
+## Earlier whole-app attempt: failed and incomplete
+
+The run used base `d014cfda` with the stroke-delivery patch and Flashcards fixture
+correction, before subsequent repository updates. It selected 251 files and
+reported 2,467 tests: 2,038 passed, 318 failed, and 111 assertions were unfinished
+when the LessonPage worker exhausted its JavaScript heap. The report's top-level
+pending count was zero despite those unfinished assertions. The delivery runner
+now reports unaccounted tests explicitly and fails if any remain.
+
+Of the failures, 257 were in the lesson-rendering file; the others spanned broader
+UI/data expectations, router mocks, font coverage and Practice presentation. These
+are historical results, not the current repository's test status. That attempt
+did not establish a whole-app pass. TypeScript and production build checks still
+ran after the failure and passed.
+
+## Post-sync scope and results: 2026-12-15
+
+Synced to `7351326a` before reassessing verification. The incoming Practice change
+updates translation presentation; stroke-name resolver/fallback logic and naming
+data remain unchanged. Dependency updates removed the old Rolldown override.
+The handover was regenerated for the current WritingPractice source binding.
+
+The relevant checks ran in the isolated checkout after `npm ci` using the current
+lockfile (Vite 8.4.2, Rolldown 1.4.0, Zod 4.6.7 and Vitest 4.1.12):
+
+- All eleven delivery commands pass: six generator checks, 30 Python tests and
+  four Node viewer tests. Website HTML/reference downloads are absent there.
+- All 64 tests pass across the eight core suites: stroke names, supplements,
+  fallback, native radical strokes, local geometry, component stroke groups,
+  direction hints and Practice mode tabs.
+- Both selected `basic names while optional source names load` integration cases
+  pass: slow and rejected sources preserve drawn paths/basic names, and a later
+  source result does not rebuild playback. The other 35 tests in that file were
+  not selected; this is not a full Practice-page-suite pass.
+- TypeScript and the current-lockfile production build pass. The built naming
+  sidecar is byte-for-byte identical to the source, and all ten supplementary
+  outlines, including 牜, retain their exact frozen checksums in the built output.
+- A negative check replayed the earlier incomplete result through the delivery
+  runner with a simulated successful child exit: it reports all 111 unaccounted
+  tests, returns failure, and still executes every selected command afterward.
+
+The old exhaustive lesson run is not repeated as a stroke-name release check.
+Its incomplete results need a separate repository-wide test investigation; no
+current whole-app pass or resolution of its broader failures is claimed here.

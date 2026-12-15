@@ -71,8 +71,12 @@ def main():
                     tests = json.loads(app_report.read_text(encoding='utf-8'))
                     row['appTests'] = {key: tests[key] for key in ['numTotalTests', 'numPassedTests', 'numFailedTests', 'numPendingTests']}
                     row['appTests']['files'] = len(tests['testResults'])
+                    # A crashed worker can leave assertions unfinished without
+                    # including them in Vitest's top-level pending-test count.
+                    accounted = sum(tests[key] for key in ['numPassedTests', 'numFailedTests', 'numPendingTests']) + tests.get('numTodoTests', 0)
+                    row['appTests']['unaccountedTests'] = max(0, tests['numTotalTests'] - accounted)
                     print(json.dumps(row['appTests']), flush=True)
-                    if not tests['success']:
+                    if not tests['success'] or row['appTests']['unaccountedTests']:
                         row['exitCode'] = exit_code = exit_code or 1
                 except (OSError, ValueError, KeyError) as error:
                     print(f'FAIL: invalid app test result: {error}', flush=True)

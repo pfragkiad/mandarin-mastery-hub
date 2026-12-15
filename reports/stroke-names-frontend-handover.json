@@ -1,7 +1,7 @@
 {
   "format": "stroke-names-frontend-handover",
   "schemaVersion": 1,
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "branch": "main",
   "frontendWiring": "implemented",
   "deploymentVerified": false,
@@ -39,8 +39,8 @@
     },
     {
       "path": "src/components/tutor/writing-practice.tsx",
-      "sha256": "260a9f86918fb73028cb08329408ebe626138de6a7754e097603e01b8370e62f",
-      "bytes": 147434,
+      "sha256": "596e1d923da933d0cb984cb9024e16eadfd29d3b5fb2dc6eb31e2f383ec7558c",
+      "bytes": 147322,
       "hashBasis": "UTF-8 source with LF line endings"
     },
     {

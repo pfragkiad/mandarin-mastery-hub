@@ -36,7 +36,7 @@ def build():
         examples.append({'glyph': glyph, 'strokeNumber': number, 'stroke': record['strokes'][number - 1],
                          'provisional': record['provisional'], 'geometrySha256': record['geometrySha256']})
     assert not any(stroke.get('resolution') == 'more-complex-name' for record in runtime['records'].values() for stroke in record['strokes'])
-    return {'format': 'stroke-names-frontend-handover', 'schemaVersion': 1, 'date': '2026-12-14',
+    return {'format': 'stroke-names-frontend-handover', 'schemaVersion': 1, 'date': '2026-12-15',
             'branch': 'main', 'frontendWiring': 'implemented', 'deploymentVerified': False,
             'priority': ['Original recorded names and exact native family records',
                          'Bound complementary names only after an original lookup misses',
