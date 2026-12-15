@@ -3,6 +3,7 @@ import { CloseButton } from '@/components/ui/close-button';
 import { Button } from '@/components/ui/button';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { Sheet, SheetContent, SheetTitle } from '@/components/ui/sheet';
+import { DetailSheetResizeHandle, useDetailSheetResize } from './detail-sheet';
 import { ReadingMeanings } from './reading-meanings';
 import { loadReviewedTranslationSenses, type ReviewedTranslationFile } from '@/lib/reviewed-translation-senses';
 import { SectionPlaceholder } from './section-placeholder';
@@ -28,6 +29,9 @@ export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview,
   meanings?: boolean;
 }) {
   const [open, setOpen] = useState(false);
+  // The anchored form is a resizable window: same grip, storage and keyboard handling as the
+  // search form, but growing from its fixed anchor edge rather than symmetrically.
+  const resize = useDetailSheetResize('tutor-readings-width', 'tutor-readings-height', false, { anchored: true });
   const [narrow, setNarrow] = useState(false);
   // The form's height is capped to the space on its side, so the positioner never flips it by
   // itself; choose the roomier side when it opens, so a pill near the bottom opens upwards
@@ -69,13 +73,15 @@ export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview,
     {/* A real Button keeps the same shared pill styling in both presentations. */}
     <Button variant="outline" size="sm" className="more-readings-badge" aria-label={`${title} of ${glyph}: ${label}`} onClick={event => { event.stopPropagation(); setOpen(true); }}>{label}</Button>
     <SheetContent side="bottom" className="readings-form readings-sheet" aria-describedby={undefined} onPointerDownOutside={event => event.preventDefault()}>
-      <SheetTitle>{title} · {glyph}</SheetTitle>{content}
+      <SheetTitle>{title} · {glyph}</SheetTitle><div className="readings-form-body">{content}</div>
     </SheetContent>
   </Sheet>;
   return <Popover open={open} onOpenChange={setOpen}>
     <PopoverTrigger asChild>{trigger}</PopoverTrigger>
-    <PopoverContent className="readings-form" align="start" side={side} aria-label={`${title} of ${glyph}`} onClick={event => event.stopPropagation()}>
-      <div className="readings-form-heading"><h3>{title} · {glyph}</h3><CloseButton aria-label={`Close ${title.toLowerCase()}`} onClick={() => setOpen(false)}/></div>{content}
+    <PopoverContent ref={resize.sheet} style={resize.style} className="readings-form readings-popover" align="start" side={side} aria-label={`${title} of ${glyph}`} onClick={event => event.stopPropagation()}>
+      <div className="readings-form-heading"><h3>{title} · {glyph}</h3><CloseButton aria-label={`Close ${title.toLowerCase()}`} onClick={() => setOpen(false)}/></div>
+      <div className="readings-form-body">{content}</div>
+      <DetailSheetResizeHandle resize={resize} label="Resize readings form" corner/>
     </PopoverContent>
   </Popover>;
 }

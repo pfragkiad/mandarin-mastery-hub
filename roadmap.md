@@ -1,4 +1,5 @@
 # Current request
+- [ ] Keep the grid cards' sizes and styles in List view: every item in a row (Hanzi boxes, pills, rank text, icons, arrows) uses the same sizes and styles as the grid cards, per the owner's "all" / "same styles".
 - [x] Rebuilt the List row from the owner's mockup: header pills + bookmark + "⋯" actions menu (Usage, Trace, Recall, Decomposition, Etymology only when recorded, divider, Web search), fold-out arrow for further meanings (primary repeated only when its two-line lead is cut), first meaning on two lines max, large Details arrow on the right.
 - [x] Made the List row's four actions (Usage / Trace / Recall / Web) icon-only like the rail beside them, keeping their hover hints and accessible names; grid cards, detail panels and Start still show their words. Browser-verified at 1044px and 420px in both libraries.
 - [x] Keep List view a list at every width: the choice no longer falls back to cards below 1281px, the Grid/List toggle stays available on phones, and narrow rows move their actions below the record instead of squeezing the reading and meaning. Browser-verified in Glyphs and Vocabulary at 1288/900/700/560/420/375px.
