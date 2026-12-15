@@ -1,6 +1,6 @@
 # Current request
+- [x] Put all List actions on one left-aligned first line in Trace/Recall/usage/decomposition/etymology/bookmark order, selected rank/strokes on the second. Both libraries checked at 1642/1280/360px: one action line, no overflow, Grid unchanged; 9 tests pass.
 - [x] Show only the selected frequency rank in all List items; browser-verified Subtitles/Podcasts source switching in both libraries.
-- [x] Align every List action group with the common list right edge: Trace/Recall/bookmark above section actions; verified both libraries at 1642/2200/1280/420/360px, retained narrow menus, no overflow, Grid unchanged and 9 shared tests pass.
 - [x] Capped Glyphs and Vocabulary at 1400px on large screens, keeping their headings, controls, pagination and Grid/List records aligned; browser-checked both pages at 2200px, the current 1553px viewport and 420px with no overflow.
 - [x] Checked meaning-pill identification against the frontend handover: all 164 terms and the exact-context audit match; readings-form pill example and 98 focused tests pass.
 - [x] Checked Grid/List and folded menus across Characters, Components, Radicals, Strokes, Words, Phrases and Idioms; disabled labels now match available section names.
