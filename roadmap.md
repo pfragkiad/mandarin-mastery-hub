@@ -1423,3 +1423,8 @@
 - [x] Remove List card frames and reduce row spacing, keeping main grid typography and tiles.
 
 - [x] Verified Glyphs and Vocabulary List/Grid switching, Usage return, shared 18px reading/translation and 60px glyph styles, medium-width fit and narrow-screen fallback; 25 focused tests pass.
+
+## Full primary meanings in List view
+- [ ] Show complete primary-reading meanings directly in Glyphs and Vocabulary List rows; preserve Grid previews and other-readings popups.
+- [ ] Verify 鲜/鮮, Vocabulary and Grid switching with focused tests and the live app.
+- [ ] Remove duplicate header frequency ranks in List rows; retain stroke counts and the right-hand frequency bars.

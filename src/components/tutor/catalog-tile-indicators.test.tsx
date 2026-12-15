@@ -23,8 +23,8 @@ vi.mock('@tanstack/react-router', () => ({
 afterEach(() => { cleanup(); localStorage.clear(); });
 
 /** Renders one grid card and waits until its own tile button is in the document. */
-function shown(entry: LibraryEntry, kind: 'Radicals' | 'Characters') {
-  render(<TooltipProvider><WorkspaceProvider><CatalogTile entry={entry} kind={kind} selected={false} onSelect={() => {}}/></WorkspaceProvider></TooltipProvider>);
+function shown(entry: LibraryEntry, kind: 'Radicals' | 'Characters', rowList = false) {
+  render(<TooltipProvider><WorkspaceProvider><CatalogTile entry={entry} kind={kind} rowList={rowList} selected={false} onSelect={() => {}}/></WorkspaceProvider></TooltipProvider>);
   return waitFor(() => expect(screen.getByRole('button', { name: new RegExp(`^View ${entry.hanzi}`) })).toBeTruthy());
 }
 
@@ -74,6 +74,21 @@ describe('Radical grid card badges', () => {
     const meaning = card.querySelector('.catalog-entry-meaning');
     expect(meaning?.textContent).toBe('fresh+3 meanings');
     expect(meaning?.textContent).not.toContain('bright');
+  });
+
+  it('鲜 / 鮮 List exposes all primary-reading meanings, not the Traditional gloss or secondary reading', async () => {
+    hydrateCharacterVariants(JSON.parse(readFileSync('public/data/character-variants-v1.4.0.json', 'utf8')) as CharacterVariantFile);
+    localStorage.setItem('tutor-preferences', JSON.stringify({ includeTraditional: true }));
+    const entry = libraryEntries('Characters').find(item => item.hanzi === '鲜');
+    if (!entry) throw new Error('Missing character 鲜');
+    await shown(entry, 'Characters', true);
+    const card = screen.getByRole('button', { name: /^View 鲜/ });
+    const meaning = card.querySelector('.catalog-entry-meaning');
+    expect(meaning?.textContent).toContain('fresh');
+    expect(meaning?.textContent).toContain('bright (in color)');
+    expect(meaning?.textContent).toContain('aquatic foods');
+    expect(meaning?.textContent).not.toContain('+3 meanings');
+    expect(meaning?.textContent).not.toContain('rare');
   });
 
   // The badge itself is untouched for other kinds: a character still advertises its phrase.
