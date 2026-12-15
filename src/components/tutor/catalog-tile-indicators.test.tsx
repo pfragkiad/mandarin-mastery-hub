@@ -8,7 +8,6 @@ import { radicalFamily } from '@/lib/radical-strokes';
 import { TooltipProvider } from '@/components/ui/tooltip';
 import { readFileSync } from 'node:fs';
 import { hydrateCharacterVariants, type CharacterVariantFile } from '@/lib/character-variants';
-import { characterLessons } from '@/lib/lessons';
 
 // jsdom has no ResizeObserver; the card only uses it to re-measure clipped text.
 class ResizeObserverStub { observe() {} unobserve() {} disconnect() {} }
@@ -124,14 +123,25 @@ describe('Radical grid card badges', () => {
   // Rail order (owner choice): usage first, then the breakdown, then etymology — the same
   // sequence the List row's actions use, so both layouts read a card's sections in one order.
   // A section the record has nothing recorded for keeps its slot, crossed out, instead of
-  // vanishing: the rail reads the same from card to card.
+  // vanishing: the rail reads the same from card to card. The shared etymology index is served
+  // as-is, and the card is one whose own glyph the index has no entry for at all.
   it('keeps a section the character has nothing for as a crossed-out slot on the rail', async () => {
-    const entry = libraryEntries('Characters').find(item => !characterLessons(item.id, item.hanzi).length);
-    if (!entry) throw new Error('Every character has a lesson');
-    await shown(entry, 'Characters');
-    const slot = screen.getByRole('img', { name: `No lessons recorded for ${entry.hanzi}` });
-    expect(slot.closest('.card-source-unavailable')).toBeTruthy();
-    expect(screen.queryByRole('link', { name: `No lessons recorded for ${entry.hanzi}` })).toBeNull();
+    const index = JSON.parse(readFileSync('public/data/etymology/index.json', 'utf8'));
+    const entry = libraryEntries('Characters').find(item => !index.records[`Characters:${item.hanzi}`]);
+    if (!entry) throw new Error('Every character card has an etymology record');
+    const originalFetch = globalThis.fetch;
+    globalThis.fetch = (async (input: RequestInfo | URL) =>
+      String(input).endsWith('/data/etymology/index.json')
+        ? new Response(JSON.stringify(index), { status: 200, headers: { 'content-type': 'application/json' } })
+        : new Response('{}', { status: 404 })) as typeof fetch;
+    try {
+      await shown(entry, 'Characters');
+      const slot = await waitFor(() => screen.getByRole('img', { name: `No etymology recorded for ${entry.hanzi}` }));
+      expect(slot.closest('.card-source-unavailable')).toBeTruthy();
+      expect(screen.queryByRole('link', { name: `No etymology recorded for ${entry.hanzi}` })).toBeNull();
+    } finally {
+      globalThis.fetch = originalFetch;
+    }
   });
 
   it('orders the grid card rail usage, then decomposition, then etymology', async () => {

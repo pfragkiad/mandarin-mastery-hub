@@ -10,7 +10,7 @@ import { revealToFaceView } from '@/lib/face-view';
 import { cardMnemonic, mnemonicFor } from '@/lib/mnemonics';
 import { MnemonicPreview, TileMnemonicButton, type MnemonicChoice, type MnemonicFacts, type MnemonicFamily } from './mnemonic';
 import { pronunciationAvailable, ttsAvailable } from '@/lib/audio';
-import { CharacterLessonIndicator, CharacterLessonsSection } from './lesson-links';
+import { CharacterLessonsSection } from './lesson-links';
 import { UsageLabel } from './usage-label';
 import { DetailSheet } from './detail-sheet';
 import { usePracticeGrid } from './use-practice-grid';
@@ -682,7 +682,6 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
   // A section the record has nothing recorded for keeps its slot, crossed out, instead of
   // vanishing; a lookup still running leaves the slot empty so it never promises an absence.
   const railIndicators = kind !== 'Strokes' ? <>
-    {kind === 'Characters' && <CharacterLessonIndicator recordId={entry.id} hanzi={entry.hanzi} destination={{ ...sourceDestination, examples: 'lesson' }} unavailableLabel={`No lessons recorded for ${entry.hanzi}`}/>}
     {!hasExample && kind === 'Characters' && <CharacterSentenceIndicator recordId={entry.id} hanzi={entry.hanzi} destination={{ ...sourceDestination, examples: 'phrase' }} unavailableLabel={`No phrases recorded for ${entry.hanzi}`}/>}
     {hasExample && <CardSourceAction destination={{ ...sourceDestination, examples: kind === 'Components' ? 'character' : 'phrase' }} label={`Open ${kind === 'Components' ? 'parent characters' : 'phrases'} for ${entry.hanzi}`}>{kind === 'Components' ? <Puzzle className="catalog-source-icon" aria-hidden="true"/> : <Quote className="catalog-source-icon" aria-hidden="true"/>}</CardSourceAction>}
     {kind === 'Components' && !hasExample && gSourceParents !== null && <CardSourceUnavailable label={`No parent characters recorded for ${entry.hanzi}`} text="Parent characters"><Puzzle className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable>}
