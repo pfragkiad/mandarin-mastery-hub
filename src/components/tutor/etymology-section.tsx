@@ -5,7 +5,7 @@ import { Link } from '@tanstack/react-router';
 import { ArrowRight, ChevronDown, History, TriangleAlert } from 'lucide-react';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { Button } from '@/components/ui/button';
-import { CardSourceAction, type CardSourceDestination } from './record-card-footer';
+import { CardSourceAction, CardSourceUnavailable, type CardSourceDestination } from './record-card-footer';
 import { HintBody, SourceInfo } from './source-info';
 import { HowellEntry, HowellKeyInfo } from './howell-entry';
 import { useWorkspace } from './workspace';
@@ -320,7 +320,7 @@ let loadedIndex: EtymologyIndex | null = null;
  * text (owner's choice: the book stays the Lessons marker). Loads the shared index lazily
  * after mount; nothing shows while loading or if it fails. Inputs are exact record IDs and
  * glyphs: the card head plus its other displayed forms, never inferred canonical identities. */
-export function EtymologyIndicator({ recordId, hanzi, relatedRecords = [], destination }: { recordId: string; hanzi: string; relatedRecords?: readonly { recordId: string; glyph: string }[]; destination?: CardSourceDestination }) {
+export function EtymologyIndicator({ recordId, hanzi, relatedRecords = [], destination, unavailableLabel }: { recordId: string; hanzi: string; relatedRecords?: readonly { recordId: string; glyph: string }[]; destination?: CardSourceDestination; unavailableLabel?: string | undefined }) {
   const [index, setIndex] = useState<EtymologyIndex | null>(null);
   const current = index ?? loadedIndex;
   useEffect(() => {
@@ -345,7 +345,9 @@ export function EtymologyIndicator({ recordId, hanzi, relatedRecords = [], desti
     // pendingKey identifies the exact forms; the array itself is rebuilt every render.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [pendingKey]);
-  if (!current || !(owns || (pendingKey && related?.key === pendingKey && related.has))) return null;
-  if (destination) return <CardSourceAction destination={destination} label={`Open etymology for ${hanzi}`}><History className="catalog-source-icon" aria-hidden="true"/></CardSourceAction>;
-  return <span title="Etymology notes available"><History className="catalog-source-icon" aria-label="Etymology notes available"/></span>;
+  // Still resolving a shard: keep the slot empty rather than promise an absence.
+  if (!current || (pendingKey && related?.key !== pendingKey)) return null;
+  const has = owns || (pendingKey ? related?.key === pendingKey && related.has : false);
+  if (has) return destination ? <CardSourceAction destination={destination} label={`Open etymology for ${hanzi}`}><History className="catalog-source-icon" aria-hidden="true"/></CardSourceAction> : <span title="Etymology notes available"><History className="catalog-source-icon" aria-label="Etymology notes available"/></span>;
+  return unavailableLabel ? <CardSourceUnavailable label={unavailableLabel} text="Etymology"><History className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable> : null;
 }

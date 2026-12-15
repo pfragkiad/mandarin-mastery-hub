@@ -96,6 +96,20 @@ export function CardSourceAction({ destination, label, children }: { destination
   </Button>;
 }
 
+/**
+ * A section the record has nothing recorded for. The grid rail and the List row keep the
+ * same slot, the same icon and the same box, but the control is inert and crossed out, so a
+ * missing breakdown reads as "nothing here" instead of a button that quietly disappeared.
+ * Inputs: the accessible name (names the record and its section), the section word the "⋯"
+ * menu shows, and the section's own icon.
+ */
+export function CardSourceUnavailable({ label, text, children }: { label: string; text: string; children: ReactNode }) {
+  return <span className="card-source-action card-source-unavailable" title={label}>
+    <span className="card-source-icon-frame" role="img" aria-label={label}>{children}</span>
+    <span className="card-source-label">{text}</span>
+  </span>;
+}
+
 /** The square bookmark of the card rail; List rows place the same button in their header. */
 export function RailBookmark({ hanzi, bookmarked, onBookmark }: { hanzi: string; bookmarked: boolean; onBookmark: () => void }) {
   return <Button variant="ghost" size="icon" className="card-bookmark-action card-rail-bookmark" title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, hanzi)} aria-pressed={bookmarked} onClick={onBookmark}><Bookmark className={bookmarked ? 'bookmark-saved' : ''} aria-hidden="true"/></Button>;

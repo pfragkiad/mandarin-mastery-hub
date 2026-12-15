@@ -1486,3 +1486,4 @@
 ## List row action rail
 - [x] Remove the row's right-edge Details chevron; every action sits icon-only left of the bookmark, which stays top right.
 - [x] Keep the "⋯" menu on rows with no room for all buttons, with Trace and Recall always outside it; browser-verified both branches at 1280px and 420px.
+- [x] Keep a section the record has nothing recorded for as an inert crossed-out icon in the grid rail and the List row (Lessons, Phrases / parent characters, Decomposition, Etymology); lazy lookups stay empty while still running. Browser-verified 32×28 rail and 32×32 row boxes with matching 12px corners, and the crossed-out line inside the folded "⋯" menu; 29 focused tests pass.

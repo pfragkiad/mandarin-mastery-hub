@@ -6,7 +6,7 @@ import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNod
 import { RecallHeadword, recallHeadwordComplete } from './practice-header';
 import { RecallRevealTarget, recallHeroNeedsReveal, requestRecallReveal } from './recall-reveal';
 import { IdiomForms } from './script-forms';
-import { GitBranch, Quote } from 'lucide-react';
+import { GitBranch, History, Quote } from 'lucide-react';
 import { Link, useSearch } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
 import { vocabularyKind, wordCollections, words as vocabularyWords, type Word } from '@/lib/mandarin';
@@ -22,7 +22,7 @@ import { GuestTop, RecordKindSwitch, useGuestView, type GuestFaces } from './rec
 import { characterAudioRequest } from '@/lib/catalog-store';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { RecordRowPrimary, RecordRowSenses, RecordRowToggle, RecordRowTools, rowSenses, useClampedMeaning } from './record-row';
-import { RailBookmark, CardDetailsAction, CardPracticeActions, CardSideRail, CardSourceAction, CardTopMeta, DetailBookmark, DetailWebAction, FindSimilarAction, RecordCardFooter } from './record-card-footer';
+import { RailBookmark, CardDetailsAction, CardPracticeActions, CardSideRail, CardSourceAction, CardSourceUnavailable, CardTopMeta, DetailBookmark, DetailWebAction, FindSimilarAction, RecordCardFooter } from './record-card-footer';
 import { TileSpeaker } from './tile-speaker';
 import { WordMeaningsBadge } from './reading-speakers';
 import { wordLead } from '@/lib/vocabulary-meaning';
@@ -31,7 +31,7 @@ import { SoundChartLink } from './sound-chart-link';
 import { TonePairLink } from './tone-pair-link';
 import { VocabularyDecomposition, VocabularyDecompositionInfo } from './vocabulary-decomposition';
 import { ExampleTabs } from './example-tabs';
-import { WordLessonIndicator, WordLessonsSection, wordLessonCount } from './lesson-links';
+import { WordLessonIndicator, WordLessonsSection } from './lesson-links';
 import { SentenceExample } from './sentence-example';
 import { externalExampleSources } from '@/lib/external-examples';
 import { ExampleCardMeta, MoreExamples, SentenceHints, SentenceSection } from './sentence-section';
@@ -325,7 +325,6 @@ export function WordCard({ word, rowList = false, list = false, initiallyOpen = 
   // icon) and hide the footer type, so the labels sit in the same place in every view.
   const wordStyleTop = headword || isPhrase;
   // A book joins the top-right icons when a course lesson teaches this exact HSK word.
-  const hasLessons = wordLessonCount(word) > 0;
   const tileFit = wordTileFit(word.hanzi);
   // Phrases: up to 12 glyphs per line, breaking after punctuation or at matched word edges
   // (the same textual word matching as the phrase breakdown); CSS sizes the box from the longest line.
@@ -387,8 +386,11 @@ export function WordCard({ word, rowList = false, list = false, initiallyOpen = 
   // the bookmark drop to a second line.
   useCardFooterFit(footerRef, [word.id, word.type, word.hskId, hskLevel, word.script, wordStyleTop, preferences.font, preferences.pinyin, preferences.meaning]);
   const hasSideRail = header === undefined;
-  const railIndicators = wordStyleTop && (word.sentence || hasLessons)
-    ? <>{hasLessons && <WordLessonIndicator word={word} destination={{ to: '/vocabulary', word: word.id, tab: vocabularyKind(word), examples: 'lesson' }}/>}{word.sentence && <CardSourceAction destination={{ to: '/vocabulary', word: word.id, tab: vocabularyKind(word), examples: 'phrase' }} label={`Open phrases for ${word.hanzi}`}><Quote className="catalog-source-icon" aria-hidden="true"/></CardSourceAction>}</>
+  // A section the word has nothing recorded for keeps its slot, crossed out, instead of vanishing.
+  const railIndicators = wordStyleTop
+    ? <><WordLessonIndicator word={word} destination={{ to: '/vocabulary', word: word.id, tab: vocabularyKind(word), examples: 'lesson' }} unavailableLabel={`No lessons recorded for ${word.hanzi}`}/>{word.sentence
+        ? <CardSourceAction destination={{ to: '/vocabulary', word: word.id, tab: vocabularyKind(word), examples: 'phrase' }} label={`Open phrases for ${word.hanzi}`}><Quote className="catalog-source-icon" aria-hidden="true"/></CardSourceAction>
+        : <CardSourceUnavailable label={`No phrases recorded for ${word.hanzi}`} text="Phrases"><Quote className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable>}</>
     : null;
   return <><article data-entry-id={word.id} className={`word-card ${rowList ? `record-row-card small-grid-content${rowOpen ? ' is-row-expanded' : ''}` : ''} ${hasSideRail ? 'has-side-rail' : ''} ${wordStyleTop ? 'headword-card' : ''} ${comfortableWord ? 'comfortable-word-card' : ''} ${list ? 'word-list-item' : ''} ${ink ? `${ink} card-ink` : ''} ${open ? 'is-selected' : ''} ${revealed ? 'is-revealed' : ''}`} onDoubleClick={event => { if (onDetails && isPlainCardDoubleClick(preferences.cardReveal, event.target)) onDetails(); }}>
     {/* Word cards: the top row shows the HSK/identity pills on the left;
@@ -411,7 +413,9 @@ export function WordCard({ word, rowList = false, list = false, initiallyOpen = 
         rest={<>
           <CardDetailsAction hanzi={word.hanzi} onDetails={onDetails ?? (() => setOpen(true))}/>
           <CardSourceAction destination={{ to: '/vocabulary', word: word.id, tab: vocabularyKind(word), card: 'decomposition' }} label={`Open decomposition for ${word.hanzi}`}><GitBranch className="catalog-source-icon" aria-hidden="true"/></CardSourceAction>
-          {rowEtymology[0] && <EtymologyIndicator recordId={rowEtymology[0].recordId} hanzi={rowEtymology[0].glyph} relatedRecords={rowEtymology.slice(1)} destination={{ to: '/vocabulary', word: word.id, tab: vocabularyKind(word), card: 'etymology' }}/>}
+          {rowEtymology[0]
+            ? <EtymologyIndicator recordId={rowEtymology[0].recordId} hanzi={rowEtymology[0].glyph} relatedRecords={rowEtymology.slice(1)} destination={{ to: '/vocabulary', word: word.id, tab: vocabularyKind(word), card: 'etymology' }} unavailableLabel={`No etymology recorded for ${word.hanzi}`}/>
+            : <CardSourceUnavailable label={`No etymology recorded for ${word.hanzi}`} text="Etymology"><History className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable>}
           {!hideInternetSearch && !isPhrase && preferences.cardExamplesLinks === true && <DetailWebAction hanzi={word.hanzi} internetSearch={externalExampleSources(word.hanzi)[0]}/>}
         </>}
       />

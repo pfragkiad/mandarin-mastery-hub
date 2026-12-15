@@ -7467,6 +7467,28 @@ html:root .search-hit .hit-meaning .meaning-reading .tile-speaker { width: 26px;
 /* Full-row library layout reuses the same cards and actions, never a display-size mode. */
 .card-source-label { display: none; }
 
+/* A section the record has nothing recorded for keeps its slot: the same icon in the same
+   box, inert and crossed out, so a missing breakdown reads as "nothing here" rather than a
+   button that quietly disappeared. */
+.card-source-unavailable { display: inline-flex; align-items: center; justify-content: center; gap: 10px; cursor: default; color: var(--muted-foreground); border-radius: var(--control-radius); }
+.card-source-icon-frame { position: relative; display: inline-grid; place-items: center; }
+.card-source-icon-frame::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 24px;
+  height: 1.5px;
+  border-radius: 1px;
+  background: currentColor;
+  transform: translate(-50%, -50%) rotate(-45deg);
+  pointer-events: none;
+}
+html:root .card-side-rail .card-source-unavailable { opacity: .6; }
+/* The rail's generic indicator-span rule would size this slot to the bare icon; keep it the
+   same box as the enabled section buttons beside it. */
+html:root .card-side-rail .catalog-card-indicators > span.card-source-unavailable { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; width: 32px; height: 28px; }
+
 /* The grid, not the row, carries the named container: an element can never be its own query
    container, so a rule that changes the row's own tracks has to measure the grid instead. */
 html:root .catalog-results .record-row-grid { container: library-record / inline-size; grid-template-columns: minmax(0, 1fr) !important; gap: 0; }
@@ -7487,8 +7509,10 @@ html:root .record-row-grid .record-row-card > .record-row-tools { grid-column: 4
 /* Header actions are the cards' own shared buttons, shown icon-only: their words never
    appear here, so the row keeps one compact line beside the bookmark at the far right. */
 html:root .record-row-tools :is(.card-action-label, .card-source-label, .practice-row-action-label) { display: none; }
-html:root .record-row-tools > :is(button, a) { width: 32px; height: 32px; min-width: 0; padding: 0; justify-content: center; gap: 0; border: 1px solid var(--border); border-radius: var(--form-radius); background: transparent; box-shadow: none; color: var(--muted-foreground); }
+html:root .record-row-tools > :is(button, a, .card-source-unavailable) { width: 32px; height: 32px; min-width: 0; padding: 0; justify-content: center; gap: 0; border: 1px solid var(--border); border-radius: var(--form-radius); background: transparent; box-shadow: none; color: var(--muted-foreground); }
 html:root .record-row-tools > :is(button, a):is(:hover, :focus-visible) { color: var(--foreground); background: var(--accent); }
+/* A crossed-out section is not an action, so it never takes the hover tint. */
+html:root .record-row-tools > .card-source-unavailable { opacity: .6; }
 html:root .record-row-tools svg { width: 16px; height: 16px; flex: none; }
 html:root .record-row-tools .catalog-source-icon { position: static; color: inherit; }
 /* The external search keeps its own blueish-purple ink, like every other Web action. */
@@ -7499,6 +7523,7 @@ html:root .record-row-tools > .detail-internet-action:is(:hover, :focus-visible)
 html:root .record-row-menu { width: auto; min-width: 190px; padding: 6px; display: flex; flex-direction: column; gap: 2px; border-radius: var(--form-radius); }
 html:root .record-row-menu > :is(a, button), html:root .record-row-menu .card-source-action { width: 100%; height: 34px; padding: 0 10px; justify-content: flex-start; gap: 10px; border: 0; background: transparent; box-shadow: none; font-size: 14px; font-weight: 500; color: var(--foreground); }
 html:root .record-row-menu > :is(a, button):is(:hover, :focus-visible), html:root .record-row-menu .card-source-action:is(:hover, :focus-visible) { background: var(--accent); }
+html:root .record-row-menu .card-source-unavailable:is(:hover, :focus-visible) { background: transparent; }
 html:root .record-row-menu .card-source-label { display: inline; }
 html:root .record-row-menu svg { width: 16px; height: 16px; flex: none; }
 html:root .record-row-menu .catalog-source-icon { position: static; color: var(--muted-foreground); }
