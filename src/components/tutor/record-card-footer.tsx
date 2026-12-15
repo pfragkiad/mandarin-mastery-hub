@@ -14,7 +14,7 @@ type WebSearchSource = { name: string; url: string };
 
 /** Shared external action: exact supplied URL, new window, distinct purple ink. */
 function WebSearchAction({ source, hanzi, detail = false }: { source: WebSearchSource; hanzi: string; detail?: boolean }) {
-  return <Button asChild variant="outline" size="sm" className="detail-internet-action"><a href={source.url} target="_blank" rel="noopener noreferrer" title={`Search ${source.name} for example phrases with ${hanzi} (opens in a new window)`}><ArrowUpRight aria-hidden="true"/>{detail ? 'Web search' : 'Web'}</a></Button>;
+  return <Button asChild variant="outline" size="sm" className="detail-internet-action"><a href={source.url} target="_blank" rel="noopener noreferrer" title={`Search ${source.name} for example phrases with ${hanzi} (opens in a new window)`}><ArrowUpRight aria-hidden="true"/><span className="card-action-label">{detail ? 'Web search' : 'Web'}</span></a></Button>;
 }
 
 export type PracticeSearch = { character?: string; stroke?: string; family?: number; variant?: string; mode?: PracticeMode; word?: string; focus?: number };
@@ -81,7 +81,7 @@ export type CardSourceDestination = ({ to: '/vocabulary'; word: string; tab: 'wo
  * library filters/page, but discard the previous card's writing mode and selection. */
 export function CardSourceAction({ destination, label, children }: { destination: CardSourceDestination; label: string; children: ReactNode }) {
   const { examples, card } = destination;
-  // Shared reference labels are visible only on full-row library cards; grid icons stay unchanged.
+  // Shared reference labels are hidden everywhere by .card-source-label; the rail is icon-only.
   const text = card === 'etymology' ? 'Etymology' : card === 'decomposition' ? 'Decomposition' : examples === 'lesson' ? 'Lessons' : examples === 'character' ? 'Characters' : 'Phrases';
   const content = <>{children}<span className="card-source-label">{text}</span></>;
   const section = { ...(examples ? { examples } : {}), ...(card ? { card } : {}) };
@@ -122,7 +122,7 @@ export function CardDetailsAction({ hanzi, onDetails, renderLink, className = ''
   hanzi: string;
   className?: string;
 } & ({ onDetails: () => void; renderLink?: never } | { renderLink: (content: ReactNode) => ReactElement; onDetails?: never })) {
-  const content = <><List aria-hidden="true"/>Usage</>;
+  const content = <><List aria-hidden="true"/><span className="card-action-label">Usage</span></>;
   return <Button asChild={Boolean(renderLink)} variant="outline" size="sm" className={`card-details-action card-practice-action ${className}`} title={`Open usage for ${hanzi}`} aria-label={`Open usage for ${hanzi}`} onClick={onDetails}>{renderLink ? renderLink(content) : content}</Button>;
 }
 
@@ -140,11 +140,11 @@ export function CardPracticeAction({ hanzi, mode, practice, onNavigate, onPracti
   const recall = mode === 'recall';
   const label = recall ? 'Recall' : 'Trace';
   const Icon = recall ? ExpertPracticeIcon : PracticeIcon;
-  if (onPractice) return <Button variant="outline" size="sm" className={recall ? 'card-expert-action' : 'card-practice-action'} aria-label={`${label} ${hanzi}`} title={`${label} ${hanzi}`} onClick={() => { onNavigate?.(); onPractice(mode); }}><Icon aria-hidden="true"/>{label}</Button>;
+  if (onPractice) return <Button variant="outline" size="sm" className={recall ? 'card-expert-action' : 'card-practice-action'} aria-label={`${label} ${hanzi}`} title={`${label} ${hanzi}`} onClick={() => { onNavigate?.(); onPractice(mode); }}><Icon aria-hidden="true"/><span className="card-action-label">{label}</span></Button>;
   // Hints know the exact containing vocabulary record; bypass headword resolution
   // so duplicate spellings retain their identity and the tapped character's position.
-  if (practice?.word) return <Button asChild variant="outline" size="sm" className={recall ? 'card-expert-action' : 'card-practice-action'}><Link to="/vocabulary" search={{ word: practice.word, card: 'practice', ...(recall ? { mode: 'recall' as const } : {}), ...(practice.focus ? { focus: practice.focus } : {}) }} title={`${label} ${hanzi}`} aria-label={`${label} ${hanzi}`} onClick={onNavigate}><Icon aria-hidden="true"/>{label}</Link></Button>;
-  return <Button asChild variant="outline" size="sm" className={recall ? 'card-expert-action' : 'card-practice-action'}><Link to="/strokes" search={{ ...(practice ?? { character: hanzi }), mode }} title={`${label} ${hanzi}`} aria-label={`${label} ${hanzi}`} onClick={onNavigate}><Icon aria-hidden="true"/>{label}</Link></Button>;
+  if (practice?.word) return <Button asChild variant="outline" size="sm" className={recall ? 'card-expert-action' : 'card-practice-action'}><Link to="/vocabulary" search={{ word: practice.word, card: 'practice', ...(recall ? { mode: 'recall' as const } : {}), ...(practice.focus ? { focus: practice.focus } : {}) }} title={`${label} ${hanzi}`} aria-label={`${label} ${hanzi}`} onClick={onNavigate}><Icon aria-hidden="true"/><span className="card-action-label">{label}</span></Link></Button>;
+  return <Button asChild variant="outline" size="sm" className={recall ? 'card-expert-action' : 'card-practice-action'}><Link to="/strokes" search={{ ...(practice ?? { character: hanzi }), mode }} title={`${label} ${hanzi}`} aria-label={`${label} ${hanzi}`} onClick={onNavigate}><Icon aria-hidden="true"/><span className="card-action-label">{label}</span></Link></Button>;
 }
 
 /** Shared adjacent Trace/Recall pair; fragments preserve each caller's action-row layout. */

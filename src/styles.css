@@ -7407,7 +7407,7 @@ html:root .search-hit .hit-meaning .meaning-reading .tile-speaker { width: 26px;
 /* The grid, not the row, carries the named container: an element can never be its own query
    container, so a rule that changes the row's own tracks has to measure the grid instead. */
 html:root .catalog-results .record-row-grid { container: library-record / inline-size; grid-template-columns: minmax(0, 1fr) !important; gap: 0; }
-html:root .record-row-grid .record-row-card { display: grid; grid-template-columns: minmax(0, 1fr) 148px 48px; grid-template-rows: auto auto; min-height: 0; height: auto; gap: 0 20px; padding: 14px 0; align-items: center; border: 0; border-top: 1px solid var(--border); border-radius: 0; background: transparent; box-shadow: none; transform: none; }
+html:root .record-row-grid .record-row-card { display: grid; grid-template-columns: minmax(0, 1fr) 32px 48px; grid-template-rows: auto auto; min-height: 0; height: auto; gap: 0 20px; padding: 14px 0; align-items: center; border: 0; border-top: 1px solid var(--border); border-radius: 0; background: transparent; box-shadow: none; transform: none; }
 html:root .record-row-grid .record-row-card:is(:hover, :focus-within, .is-selected) { border-color: var(--border); background: transparent; box-shadow: none; transform: none; }
 html:root .record-row-grid .record-row-card > .word-card-top { grid-column: 1; grid-row: 1; padding: 0 0 8px; min-width: 0; }
 html:root .record-row-grid .record-row-card > .word-open { grid-column: 1; grid-row: 2; display: grid; grid-template-columns: max-content minmax(0, 1fr); grid-template-rows: auto 1fr; padding: 0 0 12px; min-width: 0; min-height: 0; height: auto; gap: 8px 22px; align-content: start; align-items: start; }
@@ -7419,8 +7419,11 @@ html:root .record-row-grid .record-row-card .multi-reading-part { flex-wrap: now
 html:root .record-row-grid .record-row-card :is(.tile-hanzi-row, .word-character > .word-hanzi-tile) { grid-column: 1; grid-row: 1 / 3; align-self: start; }
 html:root .record-row-grid .record-row-card .word-open > .word-meaning { grid-column: 2; grid-row: 2; display: -webkit-box; -webkit-box-orient: vertical; width: auto; min-width: 0; overflow: hidden; white-space: normal; -webkit-line-clamp: 4; }
 html:root .record-row-grid .record-row-card > .word-card-bottom { grid-column: 2; grid-row: 1 / 3; align-self: start; padding: 0; margin: 0; border: 0; width: 100%; height: auto; min-height: 0; display: block; }
-html:root .record-row-grid .record-row-card .card-labelled-actions { display: flex; flex-direction: column; flex-wrap: nowrap; align-items: stretch; width: 100%; gap: 8px; }
-html:root .record-row-grid .record-row-card .card-labelled-actions > * { width: 100%; justify-content: flex-start; }
+html:root .record-row-grid .record-row-card .card-labelled-actions { display: flex; flex-direction: column; flex-wrap: nowrap; align-items: flex-start; width: 100%; gap: 8px; }
+/* The four actions carry icons only here, like the rail beside them: the label span is
+   hidden in List rows, so grid cards, detail panels and Start still show their words. */
+html:root .record-row-grid .record-row-card .card-action-label { display: none; }
+html:root .record-row-grid .record-row-card .card-labelled-actions > * { width: 32px; height: 32px; padding: 0; justify-content: center; }
 /* The Web slot stays reserved even when the "Search on the internet" preference hides the
    button: without it the shorter column re-centres itself in the row and Usage/Trace/Recall
    sit lower than they do with Web shown. The spacer is the same 32px box the Web button
@@ -7443,10 +7446,12 @@ html:root .record-row-grid .record-row-card .card-source-action { width: 32px; h
    columns without squeezing them into a strip, so the actions move under the record. The row
    stays one unframed list row with its top divider — only the vertical order changes. */
 @container library-record (max-width: 560px) {
-  html:root .record-row-grid .record-row-card { grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto auto auto; column-gap: 12px; }
+  /* The actions column takes only the width its icons need, so both icon columns sit side by
+     side at the left instead of one stretching across the row and leaving a blank gap. */
+  html:root .record-row-grid .record-row-card { grid-template-columns: min-content minmax(0, 1fr); grid-template-rows: auto auto auto; column-gap: 12px; }
   html:root .record-row-grid .record-row-card > .word-card-top { grid-column: 1 / -1; grid-row: 1; }
   html:root .record-row-grid .record-row-card > .word-open { grid-column: 1 / -1; grid-row: 2; }
   html:root .record-row-grid .record-row-card > .word-card-bottom { grid-column: 1; grid-row: 3; align-self: start; }
-  html:root .record-row-grid .record-row-card > .card-side-rail { grid-column: 2; grid-row: 3; align-self: start; }
+  html:root .record-row-grid .record-row-card > .card-side-rail { grid-column: 2; grid-row: 3; align-self: start; justify-self: start; }
 }
 

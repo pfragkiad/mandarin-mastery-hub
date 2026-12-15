@@ -1,4 +1,5 @@
 # Current request
+- [x] Made the List row's four actions (Usage / Trace / Recall / Web) icon-only like the rail beside them, keeping their hover hints and accessible names; grid cards, detail panels and Start still show their words. Browser-verified at 1044px and 420px in both libraries.
 - [x] Keep List view a list at every width: the choice no longer falls back to cards below 1281px, the Grid/List toggle stays available on phones, and narrow rows move their actions below the record instead of squeezing the reading and meaning. Browser-verified in Glyphs and Vocabulary at 1288/900/700/560/420/375px.
 - [x] Fix List reading/meaning wrapping as the available row width decreases, preserving the action columns; verified both libraries at 1809/1352/1282px and in a 620px container.
 - [x] Limit List translations to four lines with ellipses; retain the exact selected reading and full detail text. Browser-verified ellipses on 的; 21 shared-card tests pass.
