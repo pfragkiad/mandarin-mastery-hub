@@ -1474,3 +1474,10 @@
 - [x] Restored the readings form title and each reading's pinyin to the ordinary meaning text size after the owner's doubling request; browser-verified popup and sheet.
 - [x] Make the "All readings"/"All meanings" title use the page titles' display font; verified popup and sheet.
 - [x] Detail headings lead with the record's primary meaning and carry the shared "+N meanings" pill at the end of that translation line, on the same line, for characters and words alike; browser-verified 要 ("to want" +8 meanings) and 一点 ("a bit; a little bit" +3 meanings).
+
+## List view expanded meanings
+- [x] Expanded List meanings use the row's own reading-pinyin size instead of the legacy large-list size; browser-measured 15px header pinyin against 15px quoted pinyin.
+- [x] A pronunciation chip's label and its reading keep the shared pronunciation gap instead of running together; browser-measured 8px in the "Taiwan pr. huǐ" chip.
+- [x] Wrapped/long entries in List rows use the readings form's example format (stacked Hanzi + bare pinyin above an unquoted translation); browser-verified 3 stacked examples in 的's expanded row.
+- [x] Pills are atomic: a label such as "possessive particle" moves to the next line whole instead of splitting its border across two lines.
+- [x] The readings/meanings form's title and its close X share one vertical axis in the popup and the bottom sheet; browser-measured offset 0 at 1280px and 420px; 28 readings tests pass.

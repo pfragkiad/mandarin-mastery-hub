@@ -7272,9 +7272,16 @@ html:root button.more-readings-badge.more-readings-badge[data-ui-button] { heigh
 .readings-form-body { min-width: 0; overflow-x: hidden; margin-inline: calc(-1 * var(--readings-form-inset)); padding-inline: var(--readings-form-inset); }
 .readings-form.readings-popover > .readings-form-body { flex: 1; min-height: 0; overflow-y: auto; }
 /* Only the form's own title is semibold. AccordionTrigger also wraps the first meaning
-   in an h3, which must keep the shared body font, weight and alignment metrics. */
-.readings-form > .readings-form-heading > h3 { margin: 0 0 16px; padding-right: 24px; font-family: var(--font-sans); font-size: var(--small-card-meaning-size); line-height: var(--small-card-meaning-line); font-weight: 600; }
+   in an h3, which must keep the shared body font, weight and alignment metrics.
+   The gap below the title belongs to the heading row, not to the h3's own margin box: a
+   bottom margin on a flex item is centred with it, which pushed the title above the X. */
+.readings-form > .readings-form-heading > h3 { margin: 0; padding-right: 24px; font-family: var(--font-sans); font-size: var(--small-card-meaning-size); line-height: var(--small-card-meaning-line); font-weight: 600; }
 .readings-sheet { width: 100%; max-height: 80dvh; border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+/* The bottom sheet's title shares the close button's axis: the band is as tall as the shared
+   X and starts at the X's own top inset, so both centre on the same line. The reserved right
+   space keeps a long title clear of the button. */
+.readings-form.readings-sheet { padding-top: 16px; }
+.readings-form.readings-sheet > h2 { min-height: var(--readings-action-size); display: flex; align-items: center; padding-right: var(--readings-action-size); }
 /* Both titles use the meaning text's font; the two-class pair beats SheetTitle's utilities. */
 .readings-form.readings-sheet > h2 { font-family: var(--font-sans); font-size: var(--small-card-meaning-size); line-height: var(--small-card-meaning-line); font-weight: 600; }
 .readings-popup-list { --reading-row-height: 36px; grid-template-columns: max-content minmax(0, 1fr); column-gap: var(--pronunciation-group-gap); row-gap: 0; min-width: 0; margin: 10px 0 0; }
@@ -7335,8 +7342,9 @@ html:root button.reading-translation-trigger.reading-translation-trigger { displ
 .translation-senses > li:first-child { margin-top: 0; }
 .translation-senses > li:last-child { margin-bottom: 0; }
 .translation-senses > li::marker { color: var(--muted-foreground); }
-/* Reuse the recorded-style pill, keeping longer source labels readable on narrow forms. */
-html:root .translation-qualifier.word-hsk-id { display: inline; white-space: normal; font-weight: 500; font-style: normal; letter-spacing: 0; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+/* Reuse the recorded-style pill. A pill is one atomic label: when the translation wraps, the
+   whole pill moves to the next line instead of splitting its border across two lines. */
+html:root .translation-qualifier.word-hsk-id { display: inline-flex; align-items: center; white-space: nowrap; font-weight: 500; font-style: normal; letter-spacing: 0; }
 /* Regional usage keeps the shared pill shape, with the existing cyan ink. A short
    pronunciation annotation and its speaker stay together rather than splitting the border. */
 html:root .translation-qualifier.word-hsk-id.translation-region { display: inline-flex; align-items: center; white-space: nowrap; color: var(--sound-link); border-color: color-mix(in oklab, var(--sound-link) 40%, transparent); }
@@ -7389,7 +7397,7 @@ html:root .sound-secondary-pill.word-hsk-id { color: var(--secondary-reading-ink
 /* "Secondary entries" pill at the right end of the sound card's tab bar: the same pill as the
    writing switches (Arrows, Next stroke), on = secondary readings listed. */
 .example-tabs .stroke-tabs > .stroke-pill { flex: none; border: 1px solid var(--border); border-radius: 999px; padding-inline: 12px; height: 28px; font-size: 13px; }
-.readings-form-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.readings-form-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
 .readings-form-heading h3 { margin: 0; padding-right: 0; }
 .readings-form-heading > button { flex: none; }
 .readings-popover .readings-form-heading { cursor: move; touch-action: none; user-select: none; }
@@ -7501,6 +7509,13 @@ html:root .record-row-grid .record-row-card > .catalog-card-audio-error { grid-c
 html:root .record-row-grid .record-row-card > .record-row-senses { grid-column: 2 / 4; grid-row: 4; list-style: none; margin: 0; padding: 0 0 2px; display: grid; grid-template-columns: subgrid; row-gap: 6px; font-size: var(--small-card-meaning-size); font-weight: var(--small-card-meaning-weight); line-height: var(--small-card-meaning-line); color: var(--foreground); }
 html:root .record-row-grid .record-row-card > .record-row-senses > li { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; align-items: start; }
 html:root .record-row-grid .record-row-card .translation-sense-number { text-align: center; }
+/* A reading quoted inside an expanded List meaning keeps the row's own reading-pinyin type.
+   The legacy large-list .pinyin size must not leak into inline readings inside a numbered
+   sense, so the pinyin in a folded-out meaning matches the pinyin above the row. */
+html:root .record-row-grid .record-row-card :is(.record-row-senses, .word-meaning) .meaning-reading.pinyin { font-size: var(--small-card-pinyin-size); line-height: var(--small-card-pinyin-line); font-weight: 400; }
+/* A pronunciation chip reads "Taiwan pr. huǐ": its label and its reading keep the shared
+   pronunciation gap instead of running together. */
+html:root .translation-qualifier .meaning-reading.pinyin { margin-inline-start: var(--pronunciation-group-gap); }
 /* Actions menu: the cards' own shared buttons as full-width icon + label lines. */
 html:root .record-row-menu { width: auto; min-width: 190px; padding: 6px; display: flex; flex-direction: column; gap: 2px; border-radius: var(--form-radius); }
 html:root .record-row-menu > :is(a, button), html:root .record-row-menu .card-source-action { width: 100%; height: 34px; padding: 0 10px; justify-content: flex-start; gap: 10px; border: 0; background: transparent; box-shadow: none; font-size: 14px; font-weight: 500; color: var(--foreground); }

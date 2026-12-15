@@ -103,10 +103,12 @@ export function RecordRowToggle({ hanzi, open, onToggle, senses }: { hanzi: stri
   return <Button ref={ref} variant="ghost" className="more-readings-badge record-row-toggle" aria-expanded={open} aria-label={`${open ? 'Hide' : 'Show'} meanings of ${hanzi}`} title={open ? 'Hide meanings' : 'Show all meanings'} onClick={onToggle}>{count > 0 ? `+${count} ${count === 1 ? 'meaning' : 'meanings'}` : 'Full meaning'}<Icon aria-hidden="true"/></Button>;
 }
 
-/** Numbered meanings under the row, in the readings form's own number/text styling. */
+/** Numbered meanings under the row, in the readings form's own number/text styling.
+ * `stackExamples` keeps the readings form's format here too: recognised dictionary examples
+ * stack their Hanzi, bare pinyin and unquoted translation, and explanatory notes go grey. */
 export function RecordRowSenses({ senses }: { senses: RowSense[] }) {
   // Sense 1 is now fully visible in the expanded lead, never repeated underneath it.
-  return <ol className="record-row-senses" lang="en">{senses.filter(sense => sense.number !== 1).map(sense => <li key={sense.number}><span className="translation-sense-number">{sense.number}</span><span className="translation-sense-text"><MeaningText text={sense.text} qualifierPills="senses"/></span></li>)}</ol>;
+  return <ol className="record-row-senses" lang="en">{senses.filter(sense => sense.number !== 1).map(sense => <li key={sense.number}><span className="translation-sense-number">{sense.number}</span><span className="translation-sense-text"><MeaningText text={sense.text} qualifierPills="senses" stackExamples/></span></li>)}</ol>;
 }
 
 /** The expanded lead shares the fold-out's number/text columns; closed rows stay unnumbered. */

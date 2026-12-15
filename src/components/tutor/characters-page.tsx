@@ -614,10 +614,12 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
   // the first; the popup, tooltip and detail card keep them all.
   const plainMeaning = !pointerLines && formMeanings.length <= 1;
   const trimmedMeaning = useSenseTrim(tileRef, plainMeaning && !rowList ? tileMeaning : '');
-  const cardMeaningText = plainMeaning ? <MeaningText text={rowList ? tileMeaning : trimmedMeaning} qualifierPills="senses"/> : meaningText;
+  // An expanded List lead reads like the readings form (stacked examples, bare pinyin, grey
+  // notes); the closed two-line clamp keeps the plain inline text.
+  const [rowOpen, setRowOpen] = useState(false);
+  const cardMeaningText = plainMeaning ? <MeaningText text={rowList ? tileMeaning : trimmedMeaning} qualifierPills="senses" stackExamples={rowList && rowOpen}/> : meaningText;
   // List rows: the lead keeps two lines; the fold-out lists the further meanings of this exact
   // reading, and repeats the lead only when the two-line limit cuts it (record-row.tsx).
-  const [rowOpen, setRowOpen] = useState(false);
   const rowClipped = useClampedMeaning(tileRef, rowList, [tileMeaning, preferences.font, preferences.meaning]);
   const rowMore = rowList && plainMeaning && hasMeaning && kind !== 'Strokes' ? rowSenses(tileMeaning, matchedLead?.full ?? (leadOnly ? ownMeaning.full : tileMeaning), matchedLead?.more ?? (leadOnly ? ownMeaning.more : 0), rowClipped) : [];
   // List has its own wrapping tracks; the grid's stacked attribute would move pinyin onto Hanzi.
