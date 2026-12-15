@@ -7265,12 +7265,12 @@ html:root button.more-readings-badge.more-readings-badge[data-ui-button] { heigh
 .readings-form.readings-popover > .readings-form-heading { flex: none; }
 .readings-form-body { min-width: 0; overflow-x: hidden; }
 .readings-form.readings-popover > .readings-form-body { flex: 1; min-height: 0; overflow-y: auto; }
-/* Only the form's own title uses the page titles' display face. AccordionTrigger also
-   wraps the first meaning in an h3, which must keep the shared body font and metrics. */
-.readings-form > .readings-form-heading > h3 { margin: 0 0 16px; padding-right: 24px; font-family: var(--font-display); font-size: var(--small-card-meaning-size); font-weight: 400; }
+/* Only the form's own title is semibold. AccordionTrigger also wraps the first meaning
+   in an h3, which must keep the shared body font, weight and alignment metrics. */
+.readings-form > .readings-form-heading > h3 { margin: 0 0 16px; padding-right: 24px; font-family: var(--font-sans); font-size: var(--small-card-meaning-size); line-height: var(--small-card-meaning-line); font-weight: 600; }
 .readings-sheet { width: 100%; max-height: 80dvh; border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
-/* SheetTitle's own utility classes need the two-class pair to lose their font. */
-.readings-form.readings-sheet > h2 { font-family: var(--font-display); font-weight: 400; }
+/* Both titles use the meaning text's font; the two-class pair beats SheetTitle's utilities. */
+.readings-form.readings-sheet > h2 { font-family: var(--font-sans); font-size: var(--small-card-meaning-size); line-height: var(--small-card-meaning-line); font-weight: 600; }
 .readings-popup-list { --reading-row-height: 36px; --reading-entry-inset: 0px; grid-template-columns: minmax(0, 1fr); row-gap: 0; min-width: 0; margin: 10px 0 0; }
 /* Full-width reading bands keep their dividers; their header and numbered
    list now share one left edge rather than squeezing meanings beside the audio controls. */
@@ -7325,6 +7325,17 @@ html:root .reading-classifier .translation-qualifier.word-hsk-id { display: inli
    bordered capsule and shrinks to the chip's line, so it never overlaps the chip outline. */
 html:root .translation-qualifier.translation-qualifier .tile-speaker { width: 18px; min-width: 18px; height: 18px; margin: 0 0 0 3px; padding: 0; border: 0; background: none; vertical-align: middle; }
 html:root .translation-qualifier.translation-qualifier .tile-speaker > svg.lucide-volume-2 { width: 13px; height: 13px; }
+
+/* Structured dictionary examples in readings forms: Hanzi + pinyin/audio, translation below.
+   The pronunciation row and speaker retain the shared spacing and sizing policy. */
+.dictionary-example-sense { display: block; }
+.dictionary-example-list { display: grid; gap: 10px; min-width: 0; margin-top: 8px; }
+.dictionary-example { display: grid; gap: 2px; min-width: 0; }
+.dictionary-example-heading { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; min-width: 0; }
+.dictionary-example-hanzi { font-family: var(--font-hanzi); }
+html:root .dictionary-example-heading .meaning-reading.example-pinyin-row { display: inline-flex; align-items: center; min-width: 0; font-style: normal; }
+.dictionary-example-heading .meaning-reading-control { display: inline-flex; align-items: center; }
+.dictionary-example-translation { min-width: 0; overflow-wrap: anywhere; }
 
 /* Character-wide original gloss above the per-reading rows: label line, then the text. */
 /* Unihan character overview: the first row of the readings list, on the same pinyin / speaker /

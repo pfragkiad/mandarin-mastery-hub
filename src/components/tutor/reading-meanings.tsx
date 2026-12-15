@@ -155,7 +155,7 @@ export function ReadingMeanings({ items, sourceItems = [], speaker, className, t
             {glosses.map(({ text, source, originalText }, index) => {
               const pointer = row.items[source]?.parts?.find(part => part.text === (originalText ?? text));
               const shown = cantonese ? withoutCantoneseQualifier(text) : text;
-              return <Fragment key={index}>{index > 0 && '; '}{pointer ? <PointedParts parts={[{ ...pointer, text: shown }]} qualifierPills={!row.exact}/> : <MeaningText text={shown} qualifierPills={!row.exact}/>}</Fragment>;
+              return <Fragment key={index}>{index > 0 && '; '}{pointer ? <PointedParts parts={[{ ...pointer, text: shown }]} qualifierPills={!row.exact}/> : <MeaningText text={shown} qualifierPills={!row.exact} stackExamples/>}</Fragment>;
             })}
             {notes.map((note, index) => <Fragment key={index}> <MeaningText text={`(${note})`} qualifierPills/></Fragment>)}
           </>;

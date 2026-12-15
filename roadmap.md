@@ -1,4 +1,6 @@
 # Current request
+- [x] Restored All readings and All meanings titles to the meaning text's body font at semibold weight; browser-verified matching font/size in popup and sheet.
+- [x] Stacked recognised dictionary examples in readings forms as exact Hanzi + pinyin/audio above their translations; preserved source text, audio bindings, alignment and no horizontal overflow. Browser-verified both forms at 1280/420px; 58 focused tests pass.
 - [x] Scoped the readings title font away from the accordion's first-meaning heading; browser-verified matching meaning typography and pinyin/translation alignment for All readings and All meanings in popup and sheet at 1280/420px.
 - [x] Aligned readings pinyin with translation text and kept the default audio gap; browser-verified at 1280/1190/420px in popup and sheet.
 - [x] Removed reading expansion background tint, preserving the Unihan overview; verified unchanged colours in popup and sheet.

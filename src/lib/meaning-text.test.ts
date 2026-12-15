@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { meaningParts, meaningReadings, trimTranslationPeriod } from '@/components/tutor/meaning-text';
+import { meaningParts, meaningReadings, stackedDictionaryExamples, trimTranslationPeriod } from '@/components/tutor/meaning-text';
 import { vocabularyData } from '@/lib/data-contract';
 
 describe('meaningParts', () => {
@@ -52,6 +52,26 @@ describe('numbered readings in translations', () => {
   it('keeps the written reference when the pinyin begins an italic parenthesis split', () => {
     expect(meaningReadings('(xīn de)', 'or 新的 ')[1]).toEqual({ text: '(xīn de)', reading: 'xīn de', glyph: '新的' });
     expect(meaningReadings('(as in a noun)')).toEqual([{ text: '(as in a noun)' }]);
+  });
+});
+
+describe('stacked dictionary examples', () => {
+  it('separates each exact Hanzi, pinyin and translation without changing their recorded values', () => {
+    const text = '(used after a noun, verb or adjective to form a nominal expression, as in 皮革的 (pí gé de) "one made of leather" or 跑堂兒的 / 跑堂儿的[pao3 tang2 r5 de5] "a waiter (literally, one who runs back and forth in a restaurant)" or 新的 (xīn de) "new one")';
+    expect(stackedDictionaryExamples(text)).toEqual({
+      lead: '(used after a noun, verb or adjective to form a nominal expression, as in ',
+      examples: [
+        { hanzi: '皮革的', reading: 'pí gé de', spoken: '皮革的', translation: 'one made of leather' },
+        { hanzi: '跑堂兒的 / 跑堂儿的', reading: 'pǎo táng r de', spoken: '跑堂儿的', translation: 'a waiter (literally, one who runs back and forth in a restaurant)' },
+        { hanzi: '新的', reading: 'xīn de', spoken: '新的', translation: 'new one' },
+      ],
+      tail: ')',
+    });
+  });
+
+  it('leaves ordinary parenthesised notes and unquoted references inline', () => {
+    expect(stackedDictionaryExamples('(used before a noun of location)')).toBeNull();
+    expect(stackedDictionaryExamples('to understand (as in 了解)')).toBeNull();
   });
 });
 

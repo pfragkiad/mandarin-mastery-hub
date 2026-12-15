@@ -8,18 +8,23 @@ import { pinyinNumbered } from '@/lib/pinyin-tones';
 
 /** Inline source reading, independent of card navigation. TileSpeaker works inside
  * card buttons too; exact-reading recordings and normal speech availability apply. */
-/** `bare` omits the parentheses, for a reading already enclosed by a label chip. */
-export function MeaningReading({ reading, glyph, bare = false }: { reading: string; glyph: string; bare?: boolean }) {
+/** `bare` omits the parentheses, for a reading already enclosed by a label chip.
+ * `stacked` uses the shared pinyin/audio row inside a structured dictionary example. */
+export function MeaningReading({ reading, glyph, bare = false, stacked = false }: { reading: string; glyph: string; bare?: boolean; stacked?: boolean }) {
   const { preferences, items } = useWorkspace();
   const [error, setError] = useState<string | null>(null);
   const word = items.find(item => item.hanzi === glyph && pinyinNumbered(item.pinyin) === pinyinNumbered(reading) && item.audio);
   const request = { ...characterAudioRequest(glyph || reading, reading), audio: word?.audio ?? null };
   const hasRecording = recordingCandidates(request).length > 0;
   const available = usePronunciationAvailability(hasRecording, reading, request.text);
-  return <span className="meaning-reading pinyin">{!bare && ' ('}{reading}<TileSpeaker
+  const control = <TileSpeaker
     available={available} hasRecording={hasRecording} label={`Listen to ${glyph ? `${glyph} ${reading}` : reading}`}
     unavailableLabel={`No audio available for ${reading}`} title={hasRecording ? 'Listen · Recording' : 'Mandarin speech · no recording'}
-    onActivate={() => { void playPronunciation(request, preferences.slow).then(result => setError(audioMessage(result))); }}/>{!bare && ')'}
+    onActivate={() => { void playPronunciation(request, preferences.slow).then(result => setError(audioMessage(result))); }}/>;
+  return <span className={`meaning-reading pinyin${stacked ? ' example-pinyin-row' : ''}`}>
+    {stacked
+      ? <><span>{!bare && '('}{reading}</span><span className="meaning-reading-control">{control}{!bare && ')'}</span></>
+      : <>{!bare && ' ('}{reading}{control}{!bare && ')'}</>}
     {error && <span role="status" className="example-audio-error">{error}</span>}
   </span>;
 }

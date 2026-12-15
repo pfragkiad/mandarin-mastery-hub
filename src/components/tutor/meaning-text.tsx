@@ -27,6 +27,40 @@ export function meaningReadings(text: string, preceding = ''): Array<{ text: str
   return parts;
 }
 
+type DictionaryExample = { hanzi: string; reading: string; spoken: string; translation: string };
+
+/** Recognise CC-CEDICT's explicit `as in 汉字 (pinyin) "translation" or …` examples.
+ * Fail closed unless every example has a valid recorded reading and quoted translation;
+ * arbitrary parenthesised prose stays inline. Source strings are never rewritten. */
+export function stackedDictionaryExamples(text: string): { lead: string; examples: DictionaryExample[]; tail: string } | null {
+  const matches = [...text.matchAll(/[\p{Script=Han}]+(?:\s*\/\s*[\p{Script=Han}]+)*\s*(?:\[[^\[\]\n]+\]|\([^()\n]+\))\s*"[^"\n]*"/gu)];
+  const first = matches[0];
+  if (!first || first.index === undefined || !/\bas in\s+$/.test(text.slice(0, first.index))) return null;
+  const examples: DictionaryExample[] = [];
+  let end = first.index;
+  for (const match of matches) {
+    const index = match.index;
+    if (index === undefined || (examples.length > 0 && !/^\s+or\s+$/.test(text.slice(end, index)))) return null;
+    const found = /^([\p{Script=Han}]+(?:\s*\/\s*[\p{Script=Han}]+)*)\s*(\[[^\[\]\n]+\]|\([^()\n]+\))\s*"([^"\n]*)"$/u.exec(match[0]);
+    if (!found) return null;
+    const hanzi = found[1] ?? '';
+    const readingToken = found[2] ?? '';
+    const readings = meaningReadings(readingToken, hanzi).filter(piece => piece.reading);
+    const reading = readings.length === 1 ? readings[0]?.reading : undefined;
+    if (!reading) return null;
+    examples.push({
+      hanzi,
+      reading,
+      // For a script pair, audio follows the final exact written form, as inline readings do.
+      spoken: hanzi.match(/([\p{Script=Han}]+)\s*$/u)?.[1] ?? hanzi,
+      translation: found[3] ?? '',
+    });
+    end = index + match[0].length;
+  }
+  const tail = text.slice(end);
+  return /^\s*\)?$/.test(tail) ? { lead: text.slice(0, first.index), examples, tail } : null;
+}
+
 /** Split points: form descriptions and parenthesised spans are not lexical translations. */
 const SPLIT = /(component form of[^;·\n]*|[（(](?:[^（）()·\n]|[（(][^（）()·\n]*[）)])*[）)])/gi;
 
@@ -69,7 +103,7 @@ export function trimTranslationPeriod(text: string): string {
  * Form descriptions and parenthesised spans render italic; surrounding meanings stay upright.
  * `sentence` keeps a full-sentence translation (example sentences) exactly as recorded.
  */
-export function MeaningText({ text, sentence = false, qualifierPills = false }: { text: string; sentence?: boolean; qualifierPills?: boolean | 'senses' }) {
+export function MeaningText({ text, sentence = false, qualifierPills = false, stackExamples = false }: { text: string; sentence?: boolean; qualifierPills?: boolean | 'senses'; /** Readings forms stack recognised dictionary examples; cards retain inline previews. */ stackExamples?: boolean }) {
   const parts = meaningParts(sentence ? text : trimTranslationPeriod(text));
   // 'senses' (cards): the text joins several senses with "; ", so a label opens an entry when it
   // follows the last top-level separator ("this; these; (bound form) this"). Separators inside
@@ -86,6 +120,11 @@ export function MeaningText({ text, sentence = false, qualifierPills = false }: 
     return text;
   };
   return <>{parts.map((part, index) => {
+    const stacked = stackExamples ? stackedDictionaryExamples(part) : null;
+    if (stacked) return <em key={index} className="italic dictionary-example-sense">{stacked.lead}<span className="dictionary-example-list">{stacked.examples.map((example, exampleIndex) => <span className="dictionary-example" key={`${example.hanzi}-${example.reading}`}>
+      <span className="dictionary-example-heading"><span lang="zh-CN" className="dictionary-example-hanzi">{example.hanzi}</span><MeaningReading reading={example.reading} glyph={example.spoken} stacked/></span>
+      <span lang="en" className="dictionary-example-translation">"{example.translation}"{exampleIndex === stacked.examples.length - 1 ? stacked.tail : ''}</span>
+    </span>)}</span></em>;
     // Chips: labels opening the entry, plus a pronunciation note closing it ("(Taiwan pr. [han4])").
     const found = qualifierPills
       ? translationQualifier(part, before(index)) ?? (parts.slice(index + 1).join('').trim() ? null : pronunciationNote(part))
