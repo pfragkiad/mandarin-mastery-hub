@@ -107,4 +107,28 @@ describe('Reading accordion', () => {
     expect(screen.getByRole('button', { name: 'Translations for hé' }).getAttribute('aria-expanded')).toBe('false');
     expect(screen.queryByRole('button', { name: 'Translations for hú' })).toBeNull();
   });
+  it('marks only the designated primary reading with a Primary pill', () => {
+    const { container } = render(<ReadingMeanings translationPopup primary="le" items={[
+      { reading: 'le', meaning: 'particle of completed action' },
+      { reading: 'liǎo', meaning: 'to finish; to understand (as in 了解)' },
+    ]}/>);
+    const pills = container.querySelectorAll('.primary-reading-pill');
+    expect(pills).toHaveLength(1);
+    expect(pills[0]?.textContent).toBe('Primary');
+    expect(pills[0]?.closest('.reading-meaning')?.textContent).toContain('particle of completed action');
+  });
+  it('marks the primary reading once, never its Cantonese usage row', () => {
+    const { container } = render(<ReadingMeanings translationPopup primary="dūn" items={[
+      { reading: 'dūn', meaning: 'metric ton; (Cant.) to babble, gibberish' },
+    ]}/>);
+    expect(container.querySelectorAll('.primary-reading-pill')).toHaveLength(1);
+    expect(container.querySelector('.reading-cantonese .primary-reading-pill')).toBeNull();
+  });
+  it('leaves every row unmarked when no primary reading is designated', () => {
+    const { container } = render(<ReadingMeanings translationPopup items={[
+      { reading: 'hé', meaning: 'and; (math.) sum' },
+      { reading: 'huò', meaning: 'mix; classifier for rinses' },
+    ]}/>);
+    expect(container.querySelectorAll('.primary-reading-pill')).toHaveLength(0);
+  });
 });

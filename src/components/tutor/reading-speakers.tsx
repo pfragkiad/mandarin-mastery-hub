@@ -2,7 +2,7 @@ import { AudioPlaybackIcon } from './audio-playback-icon';
 import { AudioControlGroup } from './audio-control-group';
 import { Fragment, useState } from 'react';
 import { Button } from '@/components/ui/button';
-import { characterRecording, hasRecordedReadingUsage, playCharacter, primaryReadings, readingPopupData } from '@/lib/catalog-store';
+import { characterRecording, hasRecordedReadingUsage, playCharacter, primaryReading, primaryReadings, readingPopupData } from '@/lib/catalog-store';
 import { useWorkspace } from './workspace';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { TileSpeaker } from './tile-speaker';
@@ -63,7 +63,9 @@ export function MoreReadingsBadge({ count, spoken, reading, chartFrom, onError }
   const data = readingPopupData(spoken, reading);
   // An ambiguous/contextual component reading must never borrow lexical translations.
   if (!data) return <span className="more-readings-badge">+{count} {count === 1 ? 'reading' : 'readings'}</span>;
-  return <ReadingsPopup count={count} glyph={spoken} items={data.items} sourceItems={data.sourceItems} {...(data.overview ? { overview: data.overview } : {})} speaker={speaker}/>;
+  // The form marks which row is the reading the card leads with (catalog-store primaryReading).
+  const primary = primaryReading(spoken);
+  return <ReadingsPopup count={count} glyph={spoken} items={data.items} sourceItems={data.sourceItems} {...(data.overview ? { overview: data.overview } : {})} {...(primary ? { primary } : {})} speaker={speaker}/>;
 }
 
 /** "reading 🔊 / reading 🔊": every primary reading beside its own speaker. `prefix` (e.g. "Name · ")

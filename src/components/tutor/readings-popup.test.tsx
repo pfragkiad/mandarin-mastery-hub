@@ -34,3 +34,14 @@ describe('Readings popup loading', () => {
     expect(overview?.querySelector('.pinyin')).toBeNull();
     expect(overview?.querySelector('[aria-label="Audio wèi"]')).toBeNull();
  });
+
+ it('marks the designated primary reading in the opened form', async () => {
+    const { container } = render(<ReadingsPopup count={2} glyph="了" primary="le" items={[{ reading: 'le', meaning: 'particle of completed action' }, { reading: 'liǎo', meaning: 'to finish' }]} speaker={() => null}/>);
+    fireEvent.click(screen.getByRole('button', { name: 'All readings of 了: +2 readings' }));
+    pending.resolve?.(null);
+    await waitFor(() => expect(screen.getByText('particle of completed action')).toBeTruthy());
+    const pills = container.ownerDocument.querySelectorAll('.primary-reading-pill');
+    expect(pills).toHaveLength(1);
+    expect(pills[0]?.textContent).toBe('Primary');
+    expect(pills[0]?.closest('.reading-meaning')?.textContent).toContain('particle of completed action');
+ });

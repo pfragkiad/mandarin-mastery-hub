@@ -35,7 +35,7 @@ type DisplayReadingRow = {
 // One accordion entry may expand at a time.
 // Speakers stay outside the trigger so playback never changes expansion. No React state:
 // a DOM measurement publishes the widest pinyin + audio label so translations share one edge.
-export function ReadingMeanings({ items, sourceItems = [], speaker, className, translationPopup = false, reviewed, expandSingle = false, header, ownForms }: { /** The card's own script forms (为 / 為). A "variant of 為 / 为" pointer naming only these is hidden: the form selector already shows them. */ ownForms?: readonly string[] | undefined; /** Optional first row sharing the popup list's columns (the Unihan character overview). */ header?: ReactNode; items: ReadingItem[]; sourceItems?: ReadingItem[] | undefined; speaker?: ((reading: string) => ReactNode) | undefined; className?: string | undefined; translationPopup?: boolean; reviewed?: Record<string, ReviewedTranslationReading> | undefined; /** Open the list when it holds one reading only (the meanings form). */ expandSingle?: boolean }) {
+export function ReadingMeanings({ items, sourceItems = [], speaker, className, translationPopup = false, reviewed, expandSingle = false, header, ownForms, primary }: { /** The card's own script forms (为 / 為). A "variant of 為 / 为" pointer naming only these is hidden: the form selector already shows them. */ ownForms?: readonly string[] | undefined; /** Optional first row sharing the popup list's columns (the Unihan character overview). */ header?: ReactNode; items: ReadingItem[]; sourceItems?: ReadingItem[] | undefined; speaker?: ((reading: string) => ReactNode) | undefined; className?: string | undefined; translationPopup?: boolean; reviewed?: Record<string, ReviewedTranslationReading> | undefined; /** Open the list when it holds one reading only (the meanings form). */ expandSingle?: boolean; /** Exact designated primary reading (catalog-store primaryReading); its row is marked. */ primary?: string | undefined }) {
   const ref = useRef<HTMLDivElement>(null);
   useLayoutEffect(() => {
     const element = ref.current;
@@ -115,6 +115,10 @@ export function ReadingMeanings({ items, sourceItems = [], speaker, className, t
       {rows.map(row => {
         // Senses are a display grouping of the recorded glosses; each gloss keeps its own
         // exact pointer link, and a pronunciation note follows its sense as a chip.
+        // The designated primary reading is marked so the learner can see which row a card's
+        // translation came from. A Cantonese usage row repeats the same pinyin rather than
+        // being a reading of its own, so it never carries the mark.
+        const isPrimary = primary !== undefined && !row.usage && primary.normalize('NFC') === row.reading.normalize('NFC');
         const sense = ({ glosses, notes, labels }: TranslationSense, firstSense = false) => {
           const cantonese = row.usage === 'cantonese' || Boolean(labels?.some(isCantoneseUsage)) || glosses.some(gloss => isCantoneseUsage(gloss.text));
           return <>
@@ -133,7 +137,9 @@ export function ReadingMeanings({ items, sourceItems = [], speaker, className, t
         const first = row.senses[0];
         const translationLabel = `Translations for ${row.reading}${row.usage === 'cantonese' ? ' (Cantonese)' : ''}`;
         return <AccordionItem value={row.id} className={`reading-meaning reading-accordion-item${row.usage ? ` reading-${row.usage}` : ''}`} key={row.id}>
-          <span className="reading-meaning-label"><span className="reading-meaning-reading"><span className="pinyin" lang="zh-Latn-pinyin">{row.reading}</span><span className="reading-meaning-audio">{speaker?.(row.reading)}</span></span></span>
+          {/* The primary mark sits in the pinyin's own column, so every translation still
+              starts at the same distance (owner rule for this form's columns). */}
+          <span className="reading-meaning-label"><span className="reading-meaning-reading"><span className="pinyin" lang="zh-Latn-pinyin">{isPrimary && <span lang="en" className="word-hsk-id phrase-style-pill translation-qualifier primary-reading-pill">Primary</span>}{row.reading}</span><span className="reading-meaning-audio">{speaker?.(row.reading)}</span></span></span>
           {first && row.senses.length > 1 ? <>
             {/* The count sits in the trigger's own right-hand track beside the chevron, so it
                 never wraps under the preview; the closed preview is clamped by CSS. */}

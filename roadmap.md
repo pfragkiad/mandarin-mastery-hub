@@ -1,4 +1,5 @@
 # Current request
+- [x] Marked the primary reading in the All readings form with a green "Primary" pill in that row's pinyin column; 14 focused tests pass and the 了 form is browser-verified with all translations sharing one left edge.
 - [x] Built `meaning-label-pill-review.md` listing all 81 recorded parenthesised meaning-label candidates exactly once, with recorded examples and blank pill/prose decisions; marked the four-word rule as temporary and verified counts/display statuses.
 - [x] Replaced the 40-character usage-label pill limit with a four-word limit; "(when used before a noun of location)" and other longer labels render as italic parenthesised prose on cards and in All readings.
 - [x] Audited all recorded meaning labels: four exceed four words, two were already prose, and the two remaining cases now follow the rule; 65 focused tests pass and the 尽 card and All meanings are browser-verified with no page errors.

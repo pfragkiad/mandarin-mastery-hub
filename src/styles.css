@@ -7302,6 +7302,9 @@ html:root .translation-qualifier.word-hsk-id { display: inline; white-space: nor
 html:root .translation-qualifier.word-hsk-id.translation-region { display: inline-flex; align-items: center; white-space: nowrap; color: var(--sound-link); border-color: color-mix(in oklab, var(--sound-link) 40%, transparent); }
 /* Cantonese usage parallels the cyan Taiwan pill, using the established China-red token. */
 html:root .translation-qualifier.word-hsk-id.translation-cantonese { display: inline-flex; align-items: center; white-space: nowrap; color: var(--hsk-level); border-color: color-mix(in oklab, var(--hsk-level) 45%, transparent); }
+/* Primary-reading marker in the readings form: the app's character green, in the pinyin's own
+   column so every translation still starts at one distance. */
+html:root .translation-qualifier.word-hsk-id.primary-reading-pill { display: inline-flex; align-items: center; white-space: nowrap; margin-inline-end: var(--pronunciation-group-gap); color: var(--primary); border-color: color-mix(in oklab, var(--primary) 45%, transparent); }
 /* Classifier usage has its own magenta role, independent of script and region colours. */
 :root { --classifier-ink: oklch(.48 .19 325); }
 :root.dark { --classifier-ink: oklch(.79 .15 325); }
