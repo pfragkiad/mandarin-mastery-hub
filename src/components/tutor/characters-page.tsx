@@ -676,12 +676,15 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
     return record ? [{ recordId: record.id, glyph: record.hanzi }] : [];
   }) : [];
   const sourceDestination = { to: '/characters' as const, id: entry.id, tab: kind, ...(entry.radicalVariant ? { variant: entry.radicalVariant } : {}) };
+  // Rail order (owner choice): usage first — phrases for characters, parent characters for
+  // components — then the breakdown, then etymology. This is the same sequence the List row's
+  // actions use, so both library layouts read the card's sections in one order.
   const railIndicators = kind !== 'Strokes' ? <>
     {kind === 'Characters' && <CharacterLessonIndicator recordId={entry.id} hanzi={entry.hanzi} destination={{ ...sourceDestination, examples: 'lesson' }}/>}
-    {kind === 'Characters' && <EtymologyIndicator recordId={entry.id} hanzi={entry.hanzi} relatedRecords={relatedEtymologyRecords} destination={{ ...sourceDestination, card: 'etymology' }}/>}
     {!hasExample && kind === 'Characters' && <CharacterSentenceIndicator recordId={entry.id} hanzi={entry.hanzi} destination={{ ...sourceDestination, examples: 'phrase' }}/>}
     {hasExample && <CardSourceAction destination={{ ...sourceDestination, examples: kind === 'Components' ? 'character' : 'phrase' }} label={`Open ${kind === 'Components' ? 'parent characters' : 'phrases'} for ${entry.hanzi}`}>{kind === 'Components' ? <Puzzle className="catalog-source-icon" aria-hidden="true"/> : <Quote className="catalog-source-icon" aria-hidden="true"/>}</CardSourceAction>}
     {hasBreakdown && <CardSourceAction destination={{ ...sourceDestination, card: 'decomposition' }} label={`Open decomposition for ${entry.hanzi}`}><GitBranch className="catalog-source-icon" aria-hidden="true"/></CardSourceAction>}
+    {kind === 'Characters' && <EtymologyIndicator recordId={entry.id} hanzi={entry.hanzi} relatedRecords={relatedEtymologyRecords} destination={{ ...sourceDestination, card: 'etymology' }}/>}
   </> : null;
   return <article data-entry-id={entry.id} className={`word-card catalog-card ${rowList ? `record-row-card small-grid-content${rowOpen ? ' is-row-expanded' : ''}` : ''} ${hasSideRail ? 'has-side-rail' : ''} ${kind === 'Radicals' ? 'radical-family-card' : ''} ${kind === 'Strokes' ? 'stroke-card' : ''} ${displayedForms.length <= 2 ? 'few-forms' : ''} ${entry.script === 'Traditional' ? 'is-traditional' : ''} ${cardInk} ${selected ? 'is-selected' : ''} ${revealed ? 'is-revealed' : ''}`} onDoubleClick={event => { if (onDetails && isPlainCardDoubleClick(preferences.cardReveal, event.target)) onDetails(entry.id); }}>
     {/* The library tab already names the kind, so the top row carries no category word: it opens with

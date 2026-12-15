@@ -119,4 +119,31 @@ describe('Radical grid card badges', () => {
     await shown(entry, 'Characters');
     expect(screen.getByRole('link', { name: 'Open phrases for 一' })).toBeTruthy();
   });
+
+  // Rail order (owner choice): usage first, then the breakdown, then etymology — the same
+  // sequence the List row's actions use, so both layouts read a card's sections in one order.
+  it('orders the grid card rail usage, then decomposition, then etymology', async () => {
+    const index = JSON.parse(readFileSync('public/data/etymology/index.json', 'utf8'));
+    const originalFetch = globalThis.fetch;
+    globalThis.fetch = (async (input: RequestInfo | URL) =>
+      String(input).endsWith('/data/etymology/index.json')
+        ? new Response(JSON.stringify(index), { status: 200, headers: { 'content-type': 'application/json' } })
+        : new Response('{}', { status: 404 })) as typeof fetch;
+    try {
+      const entry = libraryEntries('Characters').find(item => item.hanzi === '好');
+      if (!entry) throw new Error('Missing character 好');
+      await shown(entry, 'Characters');
+      await waitFor(() => expect(screen.getByRole('link', { name: 'Open etymology for 好' })).toBeTruthy());
+      const labels = Array.from(document.querySelectorAll('.card-side-rail [aria-label]'))
+        .map(el => el.getAttribute('aria-label') ?? '');
+      const usage = labels.findIndex(label => label === 'Open phrases for 好');
+      const decomposition = labels.findIndex(label => label === 'Open decomposition for 好');
+      const etymology = labels.findIndex(label => label === 'Open etymology for 好');
+      expect(usage).toBeGreaterThanOrEqual(0);
+      expect(decomposition).toBeGreaterThan(usage);
+      expect(etymology).toBeGreaterThan(decomposition);
+    } finally {
+      globalThis.fetch = originalFetch;
+    }
+  });
 });
