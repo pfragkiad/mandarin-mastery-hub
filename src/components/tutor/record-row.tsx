@@ -18,17 +18,19 @@ export type RowSense = { number: number; text: string };
  * Which meanings the fold-out lists. Inputs: the meaning the row leads with, the reading's
  * complete recorded text, how many further senses it has, and whether the lead is cut by the
  * two-line limit. The lead is repeated only when it is cut (owner rule); otherwise the list
- * continues the numbering after it. A lead that is not an exact prefix of the recorded senses
+ * continues at 2 after it. A lead that is not an exact prefix of the recorded senses
  * (authored leads, family fallbacks) cannot be subtracted safely, so every sense is listed.
  */
 export function rowSenses(lead: string, full: string, more: number, clipped: boolean): RowSense[] {
   if (more <= 0) return clipped && full ? [{ number: 1, text: full }] : [];
   const senses = translationSenses(full).map((text, index) => ({ number: index + 1, text: text.trim() })).filter(sense => sense.text);
-  if (clipped) return senses;
   // A lead may join the first few recorded senses ("of; ~'s (possessive particle); …"): skip
   // exactly those, and only when the lead is that exact prefix of the recorded text.
   const covered = senses.findIndex((_, index) => senses.slice(0, index + 1).map(sense => sense.text).join('; ') === lead.trim()) + 1;
-  return covered > 0 ? senses.slice(covered) : senses;
+  // The displayed primary meaning is one numbered item even when it contains several
+  // source glosses. Number the remaining displayed items, not their raw gloss offsets.
+  const remaining = (covered > 0 ? senses.slice(covered) : senses).map((sense, index) => ({ ...sense, number: index + 2 }));
+  return clipped ? [{ number: 1, text: lead.trim() }, ...remaining] : remaining;
 }
 
 /** True while the row's meaning is cut by its line limit (it then ends in an ellipsis).

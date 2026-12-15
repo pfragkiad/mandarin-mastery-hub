@@ -9,7 +9,14 @@ describe('List row fold-out meanings', () => {
     expect(rowSenses('fresh', full, 2, false)).toEqual([{ number: 2, text: 'bright (in color)' }, { number: 3, text: 'delicious' }]);
   });
   it('skips every sense a joined lead already shows', () => {
-    expect(rowSenses('fresh; bright (in color)', full, 2, false)).toEqual([{ number: 3, text: 'delicious' }]);
+    expect(rowSenses('fresh; bright (in color)', full, 2, false)).toEqual([{ number: 2, text: 'delicious' }]);
+  });
+  it('numbers the items after a three-gloss primary meaning as 2, 3, 4', () => {
+    const lead = "of; ~'s (possessive particle); (used after an attribute when it modifies a noun)";
+    const rest = ['(used at the end of a declarative sentence for emphasis)', '(used after a noun to form a nominal expression)', 'also pr. di in poetry and songs'];
+    const complete = [lead, ...rest].join('; ');
+    expect(rowSenses(lead, complete, 3, false)).toEqual(rest.map((text, index) => ({ number: index + 2, text })));
+    expect(rowSenses(lead, complete, 3, true)).toEqual([{ number: 1, text: lead }, ...rest.map((text, index) => ({ number: index + 2, text }))]);
   });
   it('repeats the primary meaning when it is cut by the ellipsis', () => {
     expect(rowSenses('fresh', full, 2, true).map(sense => sense.number)).toEqual([1, 2, 3]);
