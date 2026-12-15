@@ -1,4 +1,4 @@
-import { List, ArrowUpRight, Bookmark, ScanSearch } from 'lucide-react';
+import { TextQuote, ArrowUpRight, Bookmark, ScanSearch } from 'lucide-react';
 import { useRef } from 'react';
 import { ExpertPracticeIcon, PracticeIcon } from './practice-icons';
 import { useRailHanziTop } from './use-rail-hanzi-top';
@@ -121,12 +121,12 @@ export function CardSideRail({ hanzi, bookmarked, onBookmark, indicators }: {
 
 /** Shared Usage action, styled as a peer of Trace and Recall.
  * Callers retain exact destinations/return trails via a link renderer or callback;
- * the label, list icon and outline button are never recreated by individual pages. */
+ * the label, quotation icon and outline button are never recreated by individual pages. */
 export function CardDetailsAction({ hanzi, onDetails, renderLink, className = '' }: {
   hanzi: string;
   className?: string;
 } & ({ onDetails: () => void; renderLink?: never } | { renderLink: (content: ReactNode) => ReactElement; onDetails?: never })) {
-  const content = <><List aria-hidden="true"/><span className="card-action-label">Usage</span></>;
+  const content = <><TextQuote aria-hidden="true"/><span className="card-action-label">Usage</span></>;
   return <Button asChild={Boolean(renderLink)} variant="outline" size="sm" className={`card-details-action card-practice-action ${className}`} title={`Open usage for ${hanzi}`} aria-label={`Open usage for ${hanzi}`} onClick={onDetails}>{renderLink ? renderLink(content) : content}</Button>;
 }
 
