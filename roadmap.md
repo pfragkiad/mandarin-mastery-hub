@@ -1,4 +1,5 @@
 # Current request
+- [x] Removed the entire rank/strokes secondary header from both libraries’ List view; browser-checked 1642/1280/360px, with the action line intact, no overflow and Grid headers unchanged.
 - [x] Put all List actions on one left-aligned first line in Trace/Recall/usage/decomposition/etymology/bookmark order, selected rank/strokes on the second. Both libraries checked at 1642/1280/360px: one action line, no overflow, Grid unchanged; 9 tests pass.
 - [x] Show only the selected frequency rank in all List items; browser-verified Subtitles/Podcasts source switching in both libraries.
 - [x] Capped Glyphs and Vocabulary at 1400px on large screens, keeping their headings, controls, pagination and Grid/List records aligned; browser-checked both pages at 2200px, the current 1553px viewport and 420px with no overflow.

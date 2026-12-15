@@ -123,9 +123,9 @@ export function rowToolsNeedMenu(neededWidth: number, cardWidth: number): boolea
   return neededWidth > cardWidth + 1;
 }
 
-/** List-only header orders the single action line before metadata; Grid keeps its header. */
+/** List keeps only the action header, without the secondary rank/strokes line; Grid keeps its header. */
 export function RecordRowHeading({ enabled, header, tools }: { enabled: boolean; header: ReactNode; tools: ReactNode }) {
-  return enabled ? <div className="record-row-heading">{tools}{header}</div> : <>{header}</>;
+  return enabled ? tools && <div className="record-row-heading">{tools}</div> : <>{header}</>;
 }
 
 /** Header tools: Trace, Recall, section actions and bookmark on one left-aligned line.
