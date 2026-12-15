@@ -2127,6 +2127,11 @@ html:root .source-info-popover > p { font-size: 13px; }
 :is(.detail-sheet, .global-search) .detail-sheet-resize { right: -14px; top: 50%; bottom: auto; transform: translateY(-50%); width: 14px; height: 48px; cursor: ew-resize; border: 0; box-shadow: none; background: transparent; color: var(--muted-foreground); }
 :is(.detail-sheet, .global-search) .detail-sheet-resize:hover, :is(.detail-sheet, .global-search) .detail-sheet-resize:focus-visible { transform: translateY(-50%); color: var(--primary); }
 :is(.detail-sheet, .global-search) .detail-sheet-resize svg { width: 12px; height: 20px; }
+/* The readings popup clips its own edges, so its width grip sits just inside the right edge.
+   It keeps the shared bordered handle look so it reads as a control, not a stray icon. */
+.readings-popover .detail-sheet-resize { right: 2px; top: 50%; bottom: auto; transform: translateY(-50%); width: 16px; height: 56px; cursor: ew-resize; }
+.readings-popover .detail-sheet-resize:hover, .readings-popover .detail-sheet-resize:focus-visible { transform: translateY(-50%); }
+.readings-popover .detail-sheet-resize svg { width: 12px; height: 20px; }
 .global-search .detail-sheet-resize-corner { right: 4px; bottom: 4px; width: 20px; height: 20px; cursor: nwse-resize; border: 0; box-shadow: none; background: transparent; color: var(--muted-foreground); }
 .global-search .detail-sheet-resize-corner:hover, .global-search .detail-sheet-resize-corner:focus-visible { transform: none; color: var(--primary); }
 .global-search .detail-sheet-resize-corner svg { width: 12px; height: 12px; }
@@ -7259,9 +7264,10 @@ html:root .more-readings-badge { flex: none; align-self: center; padding: 0 7px;
 /* All readings shares existing form tokens. Each exact reading has a pinyin/audio header
    beside its numbered meanings on wide forms and above them on narrow forms. */
 html:root button.more-readings-badge.more-readings-badge[data-ui-button] { height: auto; min-height: 0; padding: 2px 9px; font-size: var(--card-pill-size) !important; line-height: var(--card-pill-line); border-radius: var(--form-radius); }
-.readings-form { --readings-action-size: 36px; --readings-form-inset: 18px; width: min(560px, calc(100vw - 32px)); max-height: min(75dvh, var(--radix-popover-content-available-height, 75dvh)); overflow-y: auto; overflow-x: hidden; padding: var(--readings-form-inset); border-radius: var(--form-radius); background: var(--card); color: var(--foreground); box-shadow: var(--shadow-popover); container-type: inline-size; }
-/* Natural-size readings popup: only the title drags; long content scrolls vertically. */
-.readings-form.readings-popover { position: relative; display: flex; flex-direction: column; overflow: hidden; }
+.readings-form { --readings-action-size: 36px; --readings-form-inset: 18px; width: min(560px, calc(100vw - 32px)); max-height: min(75dvh, calc(var(--radix-popover-content-available-height, 75dvh) - 12px)); overflow-y: auto; overflow-x: hidden; padding: var(--readings-form-inset); border-radius: var(--form-radius); background: var(--card); color: var(--foreground); box-shadow: var(--shadow-popover); container-type: inline-size; }
+/* The anchored popup keeps its natural height but takes the shared width variable, so the
+   grip can widen it; the bottom sheet stays a full-width form with no grip. */
+.readings-form.readings-popover { position: relative; display: flex; flex-direction: column; overflow: hidden; width: min(var(--detail-sheet-width, 560px), calc(100vw - 32px)); }
 .readings-form.readings-popover > .readings-form-heading { flex: none; }
 /* The body reaches the form's own edges so a reading section's background can span the
    whole width; its padding puts the content back at the shared inset. */

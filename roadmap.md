@@ -1,4 +1,6 @@
 # Current request
+- [ ] Allow horizontal-only resizing of the anchored readings form; the width is not remembered after it closes.
+- [ ] Trace: do not show the "Reveal this character?" confirmation when that character is already completed or revealed.
 - [x] Restore the original side-by-side reading/meaning alignment without changing the approved typography or content.
 - [x] Add subtle alternating grey backgrounds per reading section, stable during expansion.
 - [x] Show "possessive particle" as a pill in the reviewed readings form.

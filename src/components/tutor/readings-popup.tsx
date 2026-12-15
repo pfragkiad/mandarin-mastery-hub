@@ -3,6 +3,7 @@ import { CloseButton } from '@/components/ui/close-button';
 import { Button } from '@/components/ui/button';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { Sheet, SheetContent, SheetTitle } from '@/components/ui/sheet';
+import { DetailSheetResizeHandle, useDetailSheetResize } from './detail-sheet';
 import { ReadingMeanings } from './reading-meanings';
 import { loadReviewedTranslationSenses, type ReviewedTranslationFile } from '@/lib/reviewed-translation-senses';
 import { SectionPlaceholder } from './section-placeholder';
@@ -33,8 +34,10 @@ export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview,
   meanings?: boolean;
 }) {
   const [open, setOpen] = useState(false);
-  // Keep title dragging independent of sizing and the form's reading controls.
-  const sheet = useRef<HTMLDivElement>(null);
+  // The anchored form is a resizable window like the search form, but width only and never
+  // stored: the shared grip's temporary-size mode keeps the dragged width for this opening
+  // alone, and the readings stay mounted while it changes. Title dragging stays separate.
+  const resize = useDetailSheetResize('tutor-readings-width', undefined, true, { anchored: true });
   const [position, setPosition] = useState({ x: 0, y: 0 });
   const moving = useRef<{ x: number; y: number; left: number; top: number; width: number; height: number; offsetX: number; offsetY: number } | null>(null);
   useEffect(() => { if (!open) setPosition({ x: 0, y: 0 }); }, [open]);
@@ -82,14 +85,15 @@ export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview,
       <SheetTitle>{title} · {glyph}</SheetTitle><div className="readings-form-body">{content}</div>
     </SheetContent>
   </Sheet>;
-  return <Popover open={open} onOpenChange={setOpen}>
+  // The dragged width belongs to this opening only, so it is dropped when the form closes.
+  return <Popover open={open} onOpenChange={next => { if (!next) resize.reset(); setOpen(next); }}>
     <PopoverTrigger asChild>{trigger}</PopoverTrigger>
-    <PopoverContent ref={sheet} style={{ translate: `${position.x}px ${position.y}px` }} className="readings-form readings-popover" align="start" side={side} aria-label={`${title} of ${glyph}`} onClick={event => event.stopPropagation()}>
+    <PopoverContent ref={resize.sheet} style={{ ...resize.style, translate: `${position.x}px ${position.y}px` }} className="readings-form readings-popover" align="start" side={side} collisionPadding={8} aria-label={`${title} of ${glyph}`} onClick={event => event.stopPropagation()}>
       {/* Drag only the title band; close, speakers and meaning expanders stay independent. */}
       <div className="readings-form-heading" onPointerDown={event => {
-        if (event.button !== 0 || (event.target as HTMLElement).closest('button') || !sheet.current) return;
+        if (event.button !== 0 || (event.target as HTMLElement).closest('button') || !resize.sheet.current) return;
         event.preventDefault();
-        const rect = sheet.current.getBoundingClientRect();
+        const rect = resize.sheet.current.getBoundingClientRect();
         moving.current = { x: event.clientX, y: event.clientY, left: rect.left, top: rect.top, width: rect.width, height: rect.height, offsetX: position.x, offsetY: position.y };
         event.currentTarget.setPointerCapture(event.pointerId);
       }} onPointerMove={event => {
@@ -101,6 +105,7 @@ export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview,
         if (event.currentTarget.hasPointerCapture(event.pointerId)) event.currentTarget.releasePointerCapture(event.pointerId);
       }} onPointerCancel={() => { moving.current = null; }}><h3 title="Drag to move">{title} · {glyph}</h3><CloseButton aria-label={`Close ${title.toLowerCase()}`} onClick={() => setOpen(false)}/></div>
       <div className="readings-form-body">{content}</div>
+      <DetailSheetResizeHandle resize={resize} label="Resize readings form width"/>
     </PopoverContent>
   </Popover>;
 }
