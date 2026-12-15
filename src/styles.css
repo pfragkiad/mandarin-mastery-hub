@@ -7405,7 +7405,7 @@ html:root .search-hit .hit-meaning .meaning-reading .tile-speaker { width: 26px;
 .card-source-label { display: none; }
 @media (min-width: 1281px) {
   html:root .catalog-results .record-row-grid { grid-template-columns: minmax(0, 1fr) !important; gap: 0; }
-  html:root .record-row-grid .record-row-card { display: grid; grid-template-columns: minmax(0, 1fr) 148px 48px; grid-template-rows: auto auto; min-height: 0; height: auto; gap: 0 20px; padding: 14px 0; align-items: center; border: 0; border-bottom: 1px solid var(--border); border-radius: 0; background: transparent; box-shadow: none; transform: none; }
+  html:root .record-row-grid .record-row-card { display: grid; grid-template-columns: minmax(0, 1fr) 148px 48px; grid-template-rows: auto auto; min-height: 0; height: auto; gap: 0 20px; padding: 14px 0; align-items: center; border: 0; border-top: 1px solid var(--border); border-radius: 0; background: transparent; box-shadow: none; transform: none; }
   html:root .record-row-grid .record-row-card:is(:hover, :focus-within, .is-selected) { border-color: var(--border); background: transparent; box-shadow: none; transform: none; }
   html:root .record-row-grid .record-row-card > .word-card-top { grid-column: 1; grid-row: 1; padding: 0 0 8px; min-width: 0; }
   html:root .record-row-grid .record-row-card > .word-open { grid-column: 1; grid-row: 2; display: grid; grid-template-columns: max-content minmax(0, 1fr); grid-template-rows: auto 1fr; padding: 0 0 12px; min-height: 0; height: auto; gap: 8px 22px; align-content: start; align-items: start; }
