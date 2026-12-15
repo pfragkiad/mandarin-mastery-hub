@@ -1,4 +1,8 @@
 # Current request
+- [x] Added the shared “In a character” usage tab to Characters through exact BabelStone membership: 杲 lists 桌; component 卓 keeps 桌 through BabelStone plus the recorded Hanzi decomposition, without duplicating Hanzi lists onto Characters.
+- [x] Characters show the tab only when exact decomposition parents exist; ordinary 桌 has no loading or disabled empty tab.
+- [x] The nonempty Characters tab alone uses the existing character-green token and italic text; Components keeps ordinary tab styling.
+- [x] Added exact-source and empty/nonempty regression coverage; 46 focused tests and typecheck pass, browser-verified both parent lists, styling and the empty case with no page errors.
 - [x] Simplified–Traditional information notes state the one-to-one relationship and unchanged Taiwan/Hong Kong traditional form directly, without checking reports, table rows or software versions.
 - [x] Merged only the owner-approved non-lexical component forms 乛→乙, 灬→火, 覀→襾 and 纟/糹→糸 through a closed exact-form exception; canonical → simplified combining → Traditional combining order, exact records/strokes/decomposition/ranks/bookmarks/notes and family reading/audio preserved. Browser-verified every merged card, direct 乛 details, 糸→糹 selector navigation, excluded 西/乚/王/阝/⺀ cards and phone layouts with no page errors; 87 focused tests pass and the preview build is clean. The older unrelated 王 dictionary-text assertion still expects superseded wording.
 - [x] Kept full primary-reading meanings in details only and first meanings on cards (Sound chart: selected reading); component-owned translations remain independent. Hint reading and meaning counts sit side by side; browser-verified 一’s three hint kinds and full component detail, 19 focused tests pass.

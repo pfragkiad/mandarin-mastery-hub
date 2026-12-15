@@ -10,22 +10,24 @@ const records = vi.hoisted(() => {
   const variant = { ...grass, id: 'Components:艹', hanzi: '艹' };
   const flower = { ...grass, id: 'Characters:花', hanzi: '花' };
   const zhuo = { id: 'Components:卓', hanzi: '卓', pinyin: 'zhuó', meaning: 'profound', note: '' } as LibraryEntry;
+  const gao = { id: 'Characters:杲', hanzi: '杲', pinyin: 'gǎo', meaning: 'bright sun', note: '' } as LibraryEntry;
+  const zhuoCharacter = { ...zhuo, id: 'Characters:卓' } as LibraryEntry;
   const table = {
     id: 'Characters:桌', hanzi: '桌', pinyin: 'zhuō', meaning: 'table', note: '',
     decomposition: { root: { glyph: '⿱', position: 'root', children: [{ glyph: '卓', position: 'top' }, { glyph: '木', position: 'bottom' }] }, source: 'recorded', status: 'recorded' },
   } as LibraryEntry;
-  return { grass, variant, flower, zhuo, table };
+  return { grass, variant, flower, zhuo, zhuoCharacter, gao, table };
 });
 vi.mock('@/lib/character-library', async original => ({
   ...await original<typeof import('@/lib/character-library')>(),
-  libraryEntries: (kind: string) => kind === 'Components' ? [records.grass, records.variant, records.zhuo] : [records.flower, records.table],
+  libraryEntries: (kind: string) => kind === 'Components' ? [records.grass, records.variant, records.zhuo] : [records.flower, records.table, records.gao],
 }));
 vi.mock('@/lib/glyph-usage', async original => ({
   ...await original<typeof import('@/lib/glyph-usage')>(),
-  glyphParentCharactersGSource: vi.fn(async (entry: LibraryEntry) => entry.hanzi === '艹' ? [records.flower] : []),
+  glyphParentCharactersGSource: vi.fn(async (entry: LibraryEntry) => entry.hanzi === '艹' ? [records.flower] : entry.hanzi === '杲' ? [records.table] : []),
 }));
 
-describe('grouped component example availability', () => {
+describe('recorded parent-character availability', () => {
   it('finds the grass variant’s recorded parent when the main form has none', async () => {
     const { result } = renderHook(() => useGSourceParents(records.grass, 'Components', true, 0, ['艸', '艹']));
     await waitFor(() => expect(result.current?.map(row => row.id)).toEqual(['Characters:花']));
@@ -34,8 +36,16 @@ describe('grouped component example availability', () => {
     const { result } = renderHook(() => useGSourceParents(records.grass, 'Components', true, 0));
     await waitFor(() => expect(result.current).toEqual([]));
   });
-  it('includes characters whose Hanzi decomposition contains the component (e.g. 卓 in 桌)', async () => {
+  it('includes characters whose Hanzi decomposition contains the component (卓 in 桌)', async () => {
     const { result } = renderHook(() => useGSourceParents(records.zhuo, 'Components', true, 0));
     await waitFor(() => expect(result.current?.map(row => row.id)).toEqual(['Characters:桌']));
+  });
+  it('gives a Characters record its BabelStone parent (杲 in 桌)', async () => {
+    const { result } = renderHook(() => useGSourceParents(records.gao, 'Characters', true, 0));
+    await waitFor(() => expect(result.current?.map(row => row.id)).toEqual(['Characters:桌']));
+  });
+  it('does not duplicate a component’s Hanzi parents onto its Characters record', async () => {
+    const { result } = renderHook(() => useGSourceParents(records.zhuoCharacter, 'Characters', true, 0));
+    await waitFor(() => expect(result.current).toEqual([]));
   });
 });

@@ -7,7 +7,7 @@ import { exampleTabSearch, type ExampleTab } from '@/lib/detail-example-tabs';
 import { DetailLoading, useDetailLoading } from './detail-loading';
 import { SectionPlaceholder } from './section-placeholder';
 
-type Section = { id: ExampleTab; label: string; icon: LucideIcon; count?: number | undefined };
+type Section = { id: ExampleTab; label: string; icon: LucideIcon; count?: number | undefined; emphasized?: boolean };
 type ExampleContext = { active: ExampleTab | undefined; panelId: string; register: (section: Section) => () => void; loading: ReturnType<typeof useDetailLoading> };
 const Context = stableContext<ExampleContext | null>('detailExampleTabs', null);
 const order: ExampleTab[] = ['character', 'component', 'radical', 'word', 'phrase', 'idiom', 'lesson'];
@@ -20,14 +20,14 @@ const formatTabLabel = (label: string, count?: number) => typeof count === 'numb
  * whose tabs are window state (a dialog over any page must not write the page's URL).
  * Inputs: the sections with their counts (0 = disabled, undefined = still loading), the
  * active id, the controlled panel id, and the selection callback. */
-export function ExampleTabBar<Id extends string>({ sections, active, panelId, waiting = false, onSelect, trailing, label = 'Examples' }: { sections: { id: Id; label: string; icon: LucideIcon; count?: number | undefined }[]; active: Id | undefined; panelId: string; waiting?: boolean; onSelect: (id: Id) => void; trailing?: ReactNode; label?: string }) {
+export function ExampleTabBar<Id extends string>({ sections, active, panelId, waiting = false, onSelect, trailing, label = 'Examples' }: { sections: { id: Id; label: string; icon: LucideIcon; count?: number | undefined; emphasized?: boolean }[]; active: Id | undefined; panelId: string; waiting?: boolean; onSelect: (id: Id) => void; trailing?: ReactNode; label?: string }) {
   return <div className={`stroke-guide example-tabs${active ? ' is-open' : ''}`}>
     <div className="stroke-tabs">
       <div className="stroke-tab-list" role="tablist" aria-label={label}>
-        {sections.map(({ id, label: name, icon: Icon, count }) => {
+        {sections.map(({ id, label: name, icon: Icon, count, emphasized }) => {
           const disabled = waiting || count === 0;
           return <span className="stroke-tab-item" key={id}>
-            <Button variant="ghost" role="tab" id={`${panelId}-${id}`} className="stroke-tab" disabled={disabled} aria-disabled={disabled || undefined} aria-selected={active === id} aria-controls={active === id ? panelId : undefined} onClick={() => { if (!disabled && active !== id) onSelect(id); }}><Icon size={13} aria-hidden="true"/>{formatTabLabel(name, count)}</Button>
+            <Button variant="ghost" role="tab" id={`${panelId}-${id}`} className={`stroke-tab${emphasized ? ' record-parent-emphasis' : ''}`} disabled={disabled} aria-disabled={disabled || undefined} aria-selected={active === id} aria-controls={active === id ? panelId : undefined} onClick={() => { if (!disabled && active !== id) onSelect(id); }}><Icon size={13} aria-hidden="true"/>{formatTabLabel(name, count)}</Button>
           </span>;
         })}
       </div>
@@ -77,13 +77,13 @@ export function ExampleTabs({ children, trailing }: { children: ReactNode; /** O
 /** Reuses the original standalone heading outside an examples drawer (fixtures
  * and other consumers). In a drawer, availability registers one tab, avoiding
  * duplicate headings and keeping empty optional source sections hidden. */
-export function ExampleSection({ id, label, icon: Icon, available = true, count, className = 'glyph-usage-section', sectionRef, children }: { id: ExampleTab; label: string; icon: LucideIcon; available?: boolean; count?: number | undefined; className?: string; sectionRef?: Ref<HTMLElement>; children: ReactNode }) {
+export function ExampleSection({ id, label, icon: Icon, available = true, count, emphasized = false, className = 'glyph-usage-section', sectionRef, children }: { id: ExampleTab; label: string; icon: LucideIcon; available?: boolean; count?: number | undefined; /** Rare contextual tabs may use the shared green italic emphasis. */ emphasized?: boolean; className?: string; sectionRef?: Ref<HTMLElement>; children: ReactNode }) {
   const context = useContext(Context);
   const register = context?.register;
   useEffect(() => {
     if (!available || !register) return;
-    return register({ id, label, icon: Icon, count });
-  }, [register, available, count, id, label, Icon]);
+    return register({ id, label, icon: Icon, count, emphasized });
+  }, [register, available, count, emphasized, id, label, Icon]);
   if (!available || (context && context.active !== id)) return null;
   return <section ref={sectionRef} className={`${className}${context ? ' stroke-drawer example-tab-panel' : ''}`} aria-label={label} {...(context ? { id: context.panelId, role: 'tabpanel', 'aria-labelledby': `${context.panelId}-${id}` } : {})}>
     {!context && <h3 className="eyebrow"><Icon size={13} aria-hidden="true"/>{formatTabLabel(label, count).toUpperCase()}</h3>}

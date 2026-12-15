@@ -192,13 +192,23 @@ describe('Absent-record notes', () => {
     expect(await screen.findByText('No recorded example phrase yet.')).toBeInTheDocument();
   });
 
-  it('keeps the phrase section when a character has no example', async () => {
+  it('keeps the phrase section but no empty parent tab when a character has no examples', async () => {
     const he: LibraryEntry = { id: 'Characters:和', hanzi: '和', pinyin: 'hé', meaning: 'harmony; and', note: '8 strokes' };
     render(<GlyphUsageExamples entry={he} kind="Characters" />);
     expect(screen.getByRole('heading', { level: 3, name: 'IN A PHRASE' })).toBeInTheDocument();
     expect(await screen.findByText('No recorded example phrase yet.')).toBeInTheDocument();
+    expect(screen.queryByRole('heading', { name: /IN A CHARACTER/ })).toBeNull();
     // The external search is no longer in the section head: it lives in the card's action row.
     expect(screen.queryByRole('link', { name: /Web search/ })).toBeNull();
+  });
+
+  it('shows the Characters parent tab only when a recorded decomposition contains the glyph', async () => {
+    workspaceState.includeTraditional = true;
+    const fish: LibraryEntry = { id: 'Characters:魚', hanzi: '魚', pinyin: 'yú', meaning: 'fish', note: '11 strokes' };
+    render(<TooltipProvider><GlyphUsageExamples entry={fish} kind="Characters" /></TooltipProvider>);
+    expect(await screen.findByRole('heading', { level: 3, name: 'IN A CHARACTER (1)' })).toBeInTheDocument();
+    expect(screen.getByText('鮮')).toBeInTheDocument();
+    workspaceState.includeTraditional = false;
   });
 
   it('hides "Web search" in the detail action row when external links are off, and shows it when enabled', () => {

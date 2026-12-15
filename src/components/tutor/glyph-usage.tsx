@@ -76,8 +76,9 @@ function useFallbackExample(recordId: string, enabled: boolean, lessonEnabled: b
   return enabled && loaded?.recordId === recordId ? loaded : null;
 }
 
-/** Component parents resolve through lazily loaded BabelStone G-source trees plus recorded
- * Hanzi decompositions; null while loading. */
+/** Character parents come from lazily loaded BabelStone G-source trees; Component parents
+ * additionally use recorded Hanzi decompositions. Both are exact membership, never shape
+ * similarity: 杲 finds 桌 through BabelStone, while component 卓 finds it through Hanzi. */
 export function useGSourceParents(entry: LibraryEntry, kind: LibraryKind | null, includeTraditional: boolean, catalogVersion: number, displayedForms?: string[]): LibraryEntry[] | null {
   const [parents, setParents] = useState<LibraryEntry[] | null>(null);
   // Only grouped-card availability includes displayed variants. Detail callers omit
@@ -89,13 +90,15 @@ export function useGSourceParents(entry: LibraryEntry, kind: LibraryKind | null,
     return [entry, ...libraryEntries('Components').filter(row => row.id !== entry.id && forms.has(row.hanzi))];
   }, [entry, formsKey, catalogVersion]);
   useEffect(() => {
-    if (kind !== 'Components') { setParents(null); return; }
+    if (kind !== 'Components' && kind !== 'Characters') { setParents(null); return; }
     let cancelled = false;
     setParents(null);
     const characters = libraryEntries('Characters');
     Promise.all(subjects.map(async subject => [
       ...await glyphParentCharactersGSource(subject, characters, includeTraditional),
-      ...glyphParentCharacters(subject, 'Components', characters, includeTraditional),
+      // Every character used as a Hanzi part already has a Components record; only
+      // those cards add that source. Characters use BabelStone for the remaining rare cases.
+      ...(kind === 'Components' ? glyphParentCharacters(subject, 'Components', characters, includeTraditional) : []),
     ]))
       .then(groups => {
         if (!cancelled) {
@@ -157,7 +160,7 @@ export function GlyphUsageExamples({ entry, kind, familyGlyph }: { entry: Librar
       .then(rows => { if (!cancelled) setComponentParents(rows); });
     return () => { cancelled = true; };
   }, [entry, kind, preferences.includeTraditional, catalogVersion, familyGlyph]);
-  const loadedParents = kind === 'Components' ? gSourceParents : radicalParents;
+  const loadedParents = kind === 'Radicals' ? radicalParents : gSourceParents;
   const parents = useMemo(() => kind === 'Components' || kind === 'Radicals'
     ? componentCharacterExamples(entry.hanzi, loadedParents ?? [], libraryEntries('Characters'), preferences.includeTraditional)
     : loadedParents ?? [], [kind, entry.hanzi, loadedParents, preferences.includeTraditional, catalogVersion]);
@@ -173,19 +176,21 @@ export function GlyphUsageExamples({ entry, kind, familyGlyph }: { entry: Librar
         if (row.hanzi && row.pinyin && !readings.has(row.hanzi)) readings.set(row.hanzi, row.pinyin);
     return (glyph: string) => readings.get(glyph) ?? null;
   }, [tatoeba, catalogVersion]);
-  // While the BabelStone sidecars load (up to ~20s on a first component card), show a pulsing
-  // placeholder in the section's own shape; once loaded with no sourced parent characters, hide
-  // the whole "In a character" section (owner choice).
+  // Components and Radicals keep their existing loading/empty tabs. The rare Characters
+  // parent tab exists only after exact recorded decompositions yield at least one parent.
   const parentGrid = (rows: LibraryEntry[], targetKind: 'Characters' | 'Components') => { const pairs = pairScriptForms(rows); return <SentenceHints backLabel={entry.hanzi}><PagedExamples key={`${targetKind}:${entry.id}:${familyGlyph ?? ''}:${preferences.includeTraditional}`} kind={targetKind === 'Characters' ? 'character' : 'component'} label={targetKind === 'Characters' ? 'Character examples' : 'Component examples'} searchTexts={pairs.map(({ forms }) => forms.map(form => `${form.hanzi} ${form.pinyin} ${form.meaning}`).join(' '))} cards={pairs.map(({ key, forms }) => {
       // A simplified ↔ traditional pair with the same translation and reading shares one card.
       const parent = forms[0]!;
       const same = forms.some(form => isExactGlyphExample(entry.hanzi, form.hanzi));
       return <CharacterSmallCard key={key} entry={parent} partners={forms.slice(1)} kind={targetKind} sameLabel={same ? `Same as ${kind === 'Components' ? 'component' : kind === 'Radicals' ? 'radical' : 'character'}` : undefined}/>;
     })}/></SentenceHints>; };
+  const characterSection = kind === 'Characters' || kind === 'Components' || kind === 'Radicals'
+    ? <ExampleSection id="character" label="In a character" icon={Puzzle} available={kind !== 'Characters' || (loadedParents !== null && parents.length > 0)} emphasized={kind === 'Characters'} count={loadedParents === null ? undefined : parents.length}>
+        {loadedParents === null ? <SectionPlaceholder heading={null} label="In a character" shape="tiles"/> : parentGrid(parents, 'Characters')}
+      </ExampleSection>
+    : null;
   if (kind === 'Components' || kind === 'Radicals') return <>
-    <ExampleSection id="character" label="In a character" icon={Puzzle} count={loadedParents === null ? undefined : parents.length}>
-      {loadedParents === null ? <SectionPlaceholder heading={null} label="In a character" shape="tiles"/> : parentGrid(parents, 'Characters')}
-    </ExampleSection>
+    {characterSection}
     {kind === 'Radicals' && <ExampleSection id="component" label="In a component" icon={sectionIcons.Components} count={componentParents === null ? undefined : componentParents.length}>
       {componentParents === null ? <SectionPlaceholder heading={null} label="In a component" shape="tiles"/> : parentGrid(componentParents, 'Components')}
     </ExampleSection>}
@@ -212,9 +217,9 @@ export function GlyphUsageExamples({ entry, kind, familyGlyph }: { entry: Librar
           (ownSentencePinyin), never the Tatoeba transcription. */}
       <SentenceExample smallCard heading="" sentence={tatoeba.sentence} pinyin={tatoebaReadingFor ? ownSentencePinyin(tatoeba.sentence, tatoebaReadingFor) : undefined} translation={tatoeba.translation} sourceDetails={tatoebaSentenceHasNote(tatoeba) ? <TatoebaSentenceSource example={tatoeba}/> : undefined}/>
     </div>);
-  return <SentenceSection hanzi={entry.hanzi} count={fallbackLoading ? undefined : sentenceExamples.length}>
+  return <>{characterSection}<SentenceSection hanzi={entry.hanzi} count={fallbackLoading ? undefined : sentenceExamples.length}>
     {sentenceExamples.length > 0 ? <MoreExamples key={entry.id} examples={sentenceExamples}/> : fallbackLoading ? <SectionPlaceholder heading={null} label="In a phrase" shape="cards" rows={2}/> : null}
-  </SentenceSection>;
+  </SentenceSection></>;
 }
 
 /** All ranked idioms containing the exact Characters record, loaded lazily. */
