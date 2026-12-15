@@ -20,4 +20,4 @@
 
 - Anchored readings popups resize from their free edge (top when data-side is top, bottom otherwise), keeping the anchor edge fixed; their scroll body contains zero negative-inline-margin list bands, so resized readings never require horizontal scrolling. Reading audio is a direct child of reading-meaning-reading to inherit the shared pronunciation spacing.
 
-- Readings-popup title dragging uses a separate CSS translate with viewport-clamped offsets, reset on close; it never changes the resize anchor, audio controls or record history. Unihan text uses the same number-column-plus-gap inset as the meaning lists.
+- Readings-popup title dragging uses a separate CSS translate with viewport-clamped offsets, reset on close; it never changes the resize anchor, audio controls or record history. Unihan caption and text use the same number-column-plus-gap inset as the meaning lists.
