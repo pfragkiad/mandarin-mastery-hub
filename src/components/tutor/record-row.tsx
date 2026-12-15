@@ -1,0 +1,83 @@
+import { ChevronDown, ChevronRight, MoreHorizontal } from 'lucide-react';
+import { useEffect, useState, type DependencyList, type ReactNode, type RefObject } from 'react';
+import { Button } from '@/components/ui/button';
+import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
+import { translationSenses } from '@/lib/translation-senses';
+import { MeaningText } from './meaning-text';
+
+/**
+ * Shared parts of a library List row (Glyphs and Vocabulary), so both libraries keep one row:
+ * header pills with bookmark + "⋯" actions menu, a fold-out arrow, the record's own card body
+ * (Hanzi, reading, first meaning on at most two lines) and a large arrow to Details.
+ * The record cards own the data; these parts only arrange it.
+ */
+
+export type RowSense = { number: number; text: string };
+
+/**
+ * Which meanings the fold-out lists. Inputs: the meaning the row leads with, the reading's
+ * complete recorded text, how many further senses it has, and whether the lead is cut by the
+ * two-line limit. The lead is repeated only when it is cut (owner rule); otherwise the list
+ * continues the numbering after it. A lead that is not an exact prefix of the recorded senses
+ * (authored leads, family fallbacks) cannot be subtracted safely, so every sense is listed.
+ */
+export function rowSenses(lead: string, full: string, more: number, clipped: boolean): RowSense[] {
+  if (more <= 0) return clipped && full ? [{ number: 1, text: full }] : [];
+  const senses = translationSenses(full).map((text, index) => ({ number: index + 1, text: text.trim() })).filter(sense => sense.text);
+  if (clipped) return senses;
+  // A lead may join the first few recorded senses ("of; ~'s (possessive particle); …"): skip
+  // exactly those, and only when the lead is that exact prefix of the recorded text.
+  const covered = senses.findIndex((_, index) => senses.slice(0, index + 1).map(sense => sense.text).join('; ') === lead.trim()) + 1;
+  return covered > 0 ? senses.slice(covered) : senses;
+}
+
+/** True while the row's meaning is cut by its line limit (it then ends in an ellipsis).
+ * Measured on the element itself, so it follows the row's width, fonts and preferences. */
+export function useClampedMeaning(ref: RefObject<HTMLElement | null>, enabled: boolean, deps: DependencyList): boolean {
+  const [clamped, setClamped] = useState(false);
+  useEffect(() => {
+    const meaning = enabled ? ref.current?.querySelector<HTMLElement>('.word-meaning') : null;
+    if (!meaning) { setClamped(false); return; }
+    const sync = () => { if (meaning.isConnected) setClamped(meaning.scrollHeight > meaning.clientHeight + 1); };
+    sync();
+    const observer = new ResizeObserver(sync);
+    observer.observe(meaning);
+    document.fonts?.ready.then(sync).catch(() => undefined);
+    return () => observer.disconnect();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [enabled, ...deps]);
+  return clamped;
+}
+
+/** Fold-out arrow at the row's left edge. Rows with nothing further keep the empty slot so
+ * every Hanzi starts at the same distance. */
+export function RecordRowToggle({ hanzi, open, onToggle, available }: { hanzi: string; open: boolean; onToggle: () => void; available: boolean }) {
+  if (!available) return <span className="record-row-toggle" aria-hidden="true"/>;
+  const Icon = open ? ChevronDown : ChevronRight;
+  return <Button variant="ghost" size="icon" className="record-row-toggle" aria-expanded={open} aria-label={`${open ? 'Hide' : 'Show'} meanings of ${hanzi}`} title={open ? 'Hide meanings' : 'Show all meanings'} onClick={onToggle}><Icon aria-hidden="true"/></Button>;
+}
+
+/** Numbered meanings under the row, in the readings form's own number/text styling. */
+export function RecordRowSenses({ senses }: { senses: RowSense[] }) {
+  return <ol className="record-row-senses" lang="en">{senses.map(sense => <li key={sense.number}><span className="translation-sense-number">{sense.number}</span><span className="translation-sense-text"><MeaningText text={sense.text} qualifierPills="senses"/></span></li>)}</ol>;
+}
+
+/** Header tools: the bookmark, then a "⋯" menu holding the record's own shared actions
+ * (Usage, Trace, Recall, Web and its reference sections) as icon + label lines. `children`
+ * are those exact shared buttons, so destinations and accessible names stay theirs. */
+export function RecordRowTools({ hanzi, bookmark, children }: { hanzi: string; bookmark: ReactNode; children: ReactNode }) {
+  const [open, setOpen] = useState(false);
+  return <div className="record-row-tools">
+    {bookmark}
+    <Popover open={open} onOpenChange={setOpen}>
+      <PopoverTrigger asChild><Button variant="ghost" size="icon" className="card-rail-bookmark record-row-menu-trigger" aria-label={`Actions for ${hanzi}`} title="Actions"><MoreHorizontal aria-hidden="true"/></Button></PopoverTrigger>
+      {/* Any chosen action navigates or opens a card, so the menu closes behind it. */}
+      <PopoverContent className="record-row-menu" align="end" aria-label={`Actions for ${hanzi}`} onClick={() => setOpen(false)}>{children}</PopoverContent>
+    </Popover>
+  </div>;
+}
+
+/** Large arrow at the row's right edge: opens the exact record's Details. */
+export function RecordRowDetails({ hanzi, onDetails }: { hanzi: string; onDetails: () => void }) {
+  return <Button variant="ghost" size="icon" className="record-row-details" aria-label={`Open details for ${hanzi}`} title="Open details" onClick={onDetails}><ChevronRight aria-hidden="true"/></Button>;
+}

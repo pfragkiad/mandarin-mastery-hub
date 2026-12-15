@@ -1,4 +1,4 @@
-import { render, screen, cleanup, waitFor } from '@testing-library/react';
+import { render, screen, cleanup, waitFor, fireEvent } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import type { ReactNode } from 'react';
 import { CatalogTile } from './characters-page';
@@ -76,28 +76,35 @@ describe('Radical grid card badges', () => {
     expect(meaning?.textContent).not.toContain('bright');
   });
 
-  it('鲜 / 鮮 List exposes all primary-reading meanings, not the Traditional gloss or secondary reading', async () => {
+  it('鲜 / 鮮 List row leads with the primary meaning and folds out the other primary-reading meanings', async () => {
     hydrateCharacterVariants(JSON.parse(readFileSync('public/data/character-variants-v1.4.0.json', 'utf8')) as CharacterVariantFile);
     localStorage.setItem('tutor-preferences', JSON.stringify({ includeTraditional: true }));
     const entry = libraryEntries('Characters').find(item => item.hanzi === '鲜');
     if (!entry) throw new Error('Missing character 鲜');
     await shown(entry, 'Characters', true);
-    const card = screen.getByRole('button', { name: /^View 鲜/ });
-    const meaning = card.querySelector('.catalog-entry-meaning');
-    expect(meaning?.textContent).toContain('fresh');
-    expect(meaning?.textContent).toContain('bright (in color)');
-    expect(meaning?.textContent).toContain('aquatic foods');
-    expect(meaning?.textContent).not.toContain('+3 meanings');
-    expect(meaning?.textContent).not.toContain('rare');
+    const meaning = screen.getByRole('button', { name: /^View 鲜/ }).querySelector('.catalog-entry-meaning');
+    expect(meaning?.textContent).toBe('fresh');
+    fireEvent.click(screen.getByRole('button', { name: 'Show meanings of 鲜' }));
+    const more = document.querySelector('.record-row-senses');
+    expect(more?.textContent).toContain('bright (in color)');
+    expect(more?.textContent).toContain('aquatic foods');
+    expect(more?.textContent).not.toContain('rare');
+    // The lead is complete (not cut), so the fold-out continues after it instead of repeating it.
+    expect(more?.querySelector('li')?.textContent?.startsWith('2')).toBe(true);
+    expect(screen.getByRole('button', { name: 'Open details for 鲜' })).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'Actions for 鲜' })).toBeTruthy();
   });
 
-  it('List search result for 了 liǎo shows all of that secondary reading’s meanings, not le’s', async () => {
+  it('List search result for 了 liǎo leads with and folds out that secondary reading’s meanings, not le’s', async () => {
     const entry = libraryEntries('Characters').find(item => item.hanzi === '了');
     if (!entry) throw new Error('Missing character 了');
     await shown({ ...entry, matchedReading: 'liǎo' }, 'Characters', true);
     const meaning = screen.getByRole('button', { name: /^View 了/ }).querySelector('.catalog-entry-meaning');
-    expect(meaning?.textContent).toBe('to finish; to understand (as in 了解)');
-    expect(meaning?.textContent).not.toContain('particle');
+    expect(meaning?.textContent).toBe('to finish');
+    fireEvent.click(screen.getByRole('button', { name: 'Show meanings of 了' }));
+    const more = document.querySelector('.record-row-senses');
+    expect(more?.textContent).toContain('to understand');
+    expect(more?.textContent).not.toContain('particle');
   });
 
   // The badge itself is untouched for other kinds: a character still advertises its phrase.

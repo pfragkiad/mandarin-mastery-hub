@@ -6,13 +6,14 @@ import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNod
 import { RecallHeadword, recallHeadwordComplete } from './practice-header';
 import { RecallRevealTarget, requestRecallReveal } from './recall-reveal';
 import { IdiomForms } from './script-forms';
-import { Quote } from 'lucide-react';
+import { GitBranch, Quote } from 'lucide-react';
 import { Link, useSearch } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
 import { vocabularyKind, wordCollections, words as vocabularyWords, type Word } from '@/lib/mandarin';
 import { primarySubtopicLabel } from '@/lib/vocabulary-subtopics';
 import { phraseParts, wordCharacters, isChineseGlyph } from '@/lib/vocabulary-decomposition';
 import { wordEtymologyRequests } from './word-etymology';
+import { EtymologyIndicator } from './etymology-section';
 import { matchedWordSpans, phraseTileLines } from '@/lib/phrase-tile-fit';
 import { playPronunciation, audioCandidates, audioMessage } from '@/lib/audio';
 import { useWorkspace } from './workspace';
@@ -20,7 +21,8 @@ import { DetailCardPlaceholder } from './section-placeholder';
 import { GuestTop, RecordKindSwitch, useGuestView, type GuestFaces } from './record-kind-switch';
 import { characterAudioRequest } from '@/lib/catalog-store';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
-import { CardSideRail, CardSourceAction, CardTopMeta, DetailBookmark, DetailWebAction, FindSimilarAction, RecordCardFooter } from './record-card-footer';
+import { RecordRowDetails, RecordRowSenses, RecordRowToggle, RecordRowTools, rowSenses, useClampedMeaning } from './record-row';
+import { RailBookmark, CardDetailsAction, CardPracticeActions, CardSideRail, CardSourceAction, CardTopMeta, DetailBookmark, DetailWebAction, FindSimilarAction, RecordCardFooter } from './record-card-footer';
 import { TileSpeaker } from './tile-speaker';
 import { WordMeaningsBadge } from './reading-speakers';
 import { wordLead } from '@/lib/vocabulary-meaning';
@@ -356,9 +358,14 @@ export function WordCard({ word, rowList = false, list = false, initiallyOpen = 
   // three in Comfortable) drops its last semicolon senses on the card only; the first always stays.
   // A word entry with several senses shows its first sense; "+N meanings" follows the audio.
   const leading = wordLead(word);
-  // List shows this exact word entry's complete translation, never another reading's senses.
+  // List rows lead like grid cards; their fold-out lists this exact entry's further senses.
   const trimmedMeaning = useSenseTrim(bodyRef, rowList ? '' : leading.lead);
-  const cardMeaning = rowList ? word.meaning : trimmedMeaning;
+  const cardMeaning = rowList ? leading.lead : trimmedMeaning;
+  const [rowOpen, setRowOpen] = useState(false);
+  const rowClipped = useClampedMeaning(bodyRef, rowList, [word.id, preferences.font, preferences.meaning]);
+  // Etymology notes belong to the word's characters (word-etymology.tsx); the menu offers the tab only when one has notes.
+  const rowEtymology = rowList ? wordEtymologyRequests(Array.from(word.hanzi).filter(isChineseGlyph)) : [];
+  const rowMore = rowList ? rowSenses(leading.lead, word.meaning, leading.more, rowClipped) : [];
   // List wraps independently of the grid's two-line fit and never shrinks its full reading.
   useSideFit(bodyRef, !rowList, [word.hanzi, idiomTraditional, word.pinyin, word.meaning, preferences.pinyin, preferences.meaning, preferences.font], { shrinkText: true, rowSync: true });
   // The HSK, Radical, Traditional and phrase-style pills come from WordIdentityPills, shared with the detail card.
@@ -389,7 +396,22 @@ export function WordCard({ word, rowList = false, list = false, initiallyOpen = 
     {singleGlyph && preferences.soundChartLinks !== false && <SoundChartLink reading={word.pinyin} from={word.hanzi} variant="tile"/>}{!singleGlyph && headword && preferences.soundChartLinks !== false && <TonePairLink word={word} variant="tile"/>}</AudioControlGroup></span>}{isPhrase ? <span lang="zh-CN" className="word-hanzi-tile phrase-hanzi-tile" style={{ '--tile-per-line': phraseLongest } as CSSProperties}>{phraseLines.map((line, index) => <span key={index} className="word-hanzi-line">{pairing.paired || hintsOn ? Array.from(line).map((ch, i) => cardGlyph(ch, lineStarts[index]! + i)) : line}</span>)}<CopyHanzi text={word.hanzi}/></span> : idiomTraditional ? <span className="tile-hanzi-row word-hanzi-forms"><span lang="zh-CN" className={`word-hanzi-tile${tileFit.lines === 2 ? ' is-two-line' : ''}`} style={tileFit.style}>{(() => { const g = (text: string, start: number) => pairing.paired || hintsOn ? Array.from(text).map((ch, i) => cardGlyph(ch, start + i)) : text; return tileFit.lines === 2 ? <><span className="word-hanzi-line">{g(tileFit.parts[0]!, 0)}</span><span className="word-hanzi-line">{g(tileFit.parts[1]!, Array.from(tileFit.parts[0]!).length)}</span></> : g(word.hanzi, 0); })()}<CopyHanzi text={word.hanzi}/></span><span lang="zh-Hant" className={`word-hanzi-tile traditional-character tile-stamp-traditional${tileFit.lines === 2 ? ' is-two-line' : ''}`} style={tileFit.style} title="Traditional form">{(() => { const tradFit = wordTileFit(idiomTraditional); const g = (text: string, start: number) => pairing.paired || hintsOn ? Array.from(text).map((ch, i) => cardGlyph(ch, start + i)) : text; return tradFit.lines === 2 ? <><span className="word-hanzi-line">{g(tradFit.parts[0]!, 0)}</span><span className="word-hanzi-line">{g(tradFit.parts[1]!, Array.from(tradFit.parts[0]!).length)}</span></> : g(idiomTraditional, 0); })()}<CopyHanzi text={idiomTraditional}/></span></span> : <span lang="zh-CN" className={`word-hanzi-tile${tileFit.lines === 2 ? ' is-two-line' : ''}`} style={tileFit.style}>{(() => { const g = (text: string, start: number) => pairing.paired || hintsOn ? Array.from(text).map((ch, i) => cardGlyph(ch, start + i)) : text; return tileFit.lines === 2 ? <><span className="word-hanzi-line">{g(tileFit.parts[0]!, 0)}</span><span className="word-hanzi-line">{g(tileFit.parts[1]!, Array.from(tileFit.parts[0]!).length)}</span></> : g(word.hanzi, 0); })()}<CopyHanzi text={word.hanzi}/></span>}</span>{preferences.meaning && <span className="word-meaning" title={word.meaning}><MeaningText text={cardMeaning} qualifierPills="senses"/>{/* "+N meanings" follows the translation. */}{!rowList && leading.more > 0 && <WordMeaningsBadge hanzi={word.hanzi} pinyin={word.pinyin} meaning={word.meaning} more={leading.more} speaker={<TileSpeaker available={audioAvailable} hasRecording={hasRecording} label={`Listen to ${word.hanzi}`} unavailableLabel={`No audio available for ${word.hanzi}`} onActivate={() => { void listen(); }}/>}/>}</span>}</Button>
     {/* Phrases and idioms carry no type in the footer: their "Example Phrase" label adds nothing
         and the row's width belongs to the actions; ordinary words keep their part of speech. */}
+    {rowList && hasSideRail ? <>
+      {/* List row: bookmark + actions menu in the header line, fold-out arrow left, Details arrow right. */}
+      <RecordRowTools hanzi={word.hanzi} bookmark={<RailBookmark hanzi={word.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(word.id)}/>}>
+        {/* Menu follows the card's tabs: Usage, Trace, Recall, Decomposition, Etymology (only when a character of the word has notes), then Web search. */}
+        <CardDetailsAction hanzi={word.hanzi} onDetails={onDetails ?? (() => setOpen(true))}/>
+        {!hidePractice && <CardPracticeActions hanzi={word.hanzi}/>}
+        <CardSourceAction destination={{ to: '/vocabulary', word: word.id, tab: vocabularyKind(word), card: 'decomposition' }} label={`Open decomposition for ${word.hanzi}`}><GitBranch className="catalog-source-icon" aria-hidden="true"/></CardSourceAction>
+        {rowEtymology[0] && <EtymologyIndicator recordId={rowEtymology[0].recordId} hanzi={rowEtymology[0].glyph} relatedRecords={rowEtymology.slice(1)} destination={{ to: '/vocabulary', word: word.id, tab: vocabularyKind(word), card: 'etymology' }}/>}
+        {!hideInternetSearch && !isPhrase && preferences.cardExamplesLinks === true && <><hr className="record-row-menu-divider"/><DetailWebAction hanzi={word.hanzi} internetSearch={externalExampleSources(word.hanzi)[0]}/></>}
+      </RecordRowTools>
+      <RecordRowToggle hanzi={word.hanzi} open={rowOpen} onToggle={() => setRowOpen(value => !value)} available={rowMore.length > 0}/>
+      <RecordRowDetails hanzi={word.hanzi} onDetails={onDetails ?? (() => setOpen(true))}/>
+      {rowOpen && rowMore.length > 0 && <RecordRowSenses senses={rowMore}/>}
+    </> : <>
     <RecordCardFooter internetSearch={!hideInternetSearch && !isPhrase && preferences.cardExamplesLinks === true ? externalExampleSources(word.hanzi)[0] : undefined} footerRef={footerRef} metadata={isPhrase ? '' : <span className={missingMetadataClass(word.type)}>{word.type}</span>} hanzi={word.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(word.id)} hideBookmark hidePractice={hidePractice} onDetails={onDetails ?? (() => setOpen(true))}/>
     {hasSideRail && <CardSideRail hanzi={word.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(word.id)} indicators={railIndicators}/>}
+    </>}
   </article></>;
 }

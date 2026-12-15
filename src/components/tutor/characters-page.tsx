@@ -53,7 +53,8 @@ import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { useWorkspace } from './workspace';
 import { DetailCardPlaceholder } from './section-placeholder';
 import { GuestTop, RadicalKindSwitch, RecordKindSwitch, useGuestView, type GuestFaces } from './record-kind-switch';
-import { CardSideRail, CardSourceAction, CardTopMeta, DetailBookmark, DetailWebAction, FindSimilarAction, RecordCardFooter } from './record-card-footer';
+import { RecordRowDetails, RecordRowSenses, RecordRowToggle, RecordRowTools, rowSenses, useClampedMeaning } from './record-row';
+import { RailBookmark, CardDetailsAction, CardPracticeActions, CardSideRail, CardSourceAction, CardTopMeta, DetailBookmark, DetailWebAction, FindSimilarAction, RecordCardFooter } from './record-card-footer';
 import { TileSpeaker } from './tile-speaker';
 import { CharacterWordsSection, CharacterIdiomsSection, GlyphUsageExamples, useGSourceParents } from './glyph-usage';
 import { ExampleTabs } from './example-tabs';
@@ -504,10 +505,10 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
   // Cards show that first sense of the record's own translation; "+N meanings" follows it.
   // Radicals and Components read their own text, never the same-glyph character's (glyphLead).
   const leadOnly = kind !== 'Strokes' && !info.component && !fallback;
-  // List rows expose the complete meaning of this reading; Grid keeps its authored lead.
+  // Grid cards and List rows both lead with the authored first meaning; List's fold-out lists the rest.
   const ownMeaning = glyphLead(kind, entry.hanzi, entry.pinyin, entry.meaning);
-  const splitMeaning = !info.component && !fallback ? rowList ? ownMeaning.full : ownMeaning.lead : info.meaning;
-  const tileMeaning = matchedLead ? rowList ? matchedLead.full : matchedLead.lead : kind === 'Components' && fallback?.meaning ? (/component form of/i.test(info.meaning) ? info.meaning : `${fallback.meaning}; ${info.meaning}`) : kind === 'Radicals' || kind === 'Components' ? stripKangxiLabel(splitMeaning) : splitMeaning;
+  const splitMeaning = !info.component && !fallback ? ownMeaning.lead : info.meaning;
+  const tileMeaning = matchedLead ? matchedLead.lead : kind === 'Components' && fallback?.meaning ? (/component form of/i.test(info.meaning) ? info.meaning : `${fallback.meaning}; ${info.meaning}`) : kind === 'Radicals' || kind === 'Components' ? stripKangxiLabel(splitMeaning) : splitMeaning;
   const componentRadical = kind === 'Components' ? radicalIdentity(entry.hanzi).radicals : info.characterRadical ? [info.characterRadical] : [];
   const hasPinyin = Boolean(info.reading || fallback?.pinyin);
   const hasMeaning = Boolean(info.meaning);
@@ -595,6 +596,11 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
   const plainMeaning = !pointerLines && formMeanings.length <= 1;
   const trimmedMeaning = useSenseTrim(tileRef, plainMeaning && !rowList ? tileMeaning : '');
   const cardMeaningText = plainMeaning ? <MeaningText text={rowList ? tileMeaning : trimmedMeaning} qualifierPills="senses"/> : meaningText;
+  // List rows: the lead keeps two lines; the fold-out lists the further meanings of this exact
+  // reading, and repeats the lead only when the two-line limit cuts it (record-row.tsx).
+  const [rowOpen, setRowOpen] = useState(false);
+  const rowClipped = useClampedMeaning(tileRef, rowList, [tileMeaning, preferences.font, preferences.meaning]);
+  const rowMore = rowList && plainMeaning && hasMeaning && kind !== 'Strokes' ? rowSenses(tileMeaning, matchedLead?.full ?? (leadOnly ? ownMeaning.full : tileMeaning), matchedLead?.more ?? (leadOnly ? ownMeaning.more : 0), rowClipped) : [];
   // List has its own wrapping tracks; the grid's stacked attribute would move pinyin onto Hanzi.
   useSideFit(tileRef, !rowList && !pairedReadings, [tileMeaning, displayedForms.length, sourceVariants.length, preferences.font, preferences.pinyin, preferences.meaning, preferences.includeTraditional], { shrinkText: true, rowSync: true });
   // A row too narrow for its labels gets two attempts before it drops one onto a second line:
@@ -664,8 +670,23 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
     <Tooltip open={clipped && engaged}><TooltipTrigger asChild>{tile}</TooltipTrigger>
     {clipped && !hideMeaning && <TooltipContent side={side} className="tile-tooltip"><span className="tile-tooltip-head">{!hideHanzi && <strong lang="zh-CN">{entry.hanzi}</strong>}{hidePinyin ? null : hasPinyin ? <span className="pinyin">{matched ? matched : fallback ? fallback.pinyin : info.componentName ? `Name · ${info.reading}` : info.reading}</span> : <span className="tile-absent">{info.component ? 'name not recorded' : 'no pinyin'}</span>}</span><p className="tile-tooltip-meaning">{tileMeaning ? meaningText : <MeaningText text="No English meaning recorded in this source."/>}</p>{entry.script === 'Traditional' && <small className="traditional-label">Traditional</small>}</TooltipContent>}
   </Tooltip>
+    {rowList && hasSideRail ? <>
+      {/* List row: bookmark + actions menu in the header line, fold-out arrow left, Details arrow right. */}
+      <RecordRowTools hanzi={entry.hanzi} bookmark={<RailBookmark hanzi={entry.hanzi} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)}/>}>
+        {/* Menu follows the card's tabs: Usage, Trace, Recall, Decomposition, Etymology (each only when the record has it), then Web search. */}
+        <CardDetailsAction hanzi={entry.hanzi} onDetails={onDetails ? () => onDetails(entry.id) : () => onSelect(entry.id)}/>
+        {!(kind === 'Strokes' && !strokeWritable(entry.hanzi)) && <CardPracticeActions hanzi={entry.hanzi} practice={kind === 'Strokes' ? { stroke: entry.hanzi } : { character: entry.hanzi, ...(entry.radicalVariant ? { family: entry.kangxiIndex, variant: entry.radicalVariant } : {}) }}/>}
+        {kind !== 'Strokes' && hasBreakdown && <CardSourceAction destination={{ ...sourceDestination, card: 'decomposition' }} label={`Open decomposition for ${entry.hanzi}`}><GitBranch className="catalog-source-icon" aria-hidden="true"/></CardSourceAction>}
+        {kind === 'Characters' && <EtymologyIndicator recordId={entry.id} hanzi={entry.hanzi} relatedRecords={relatedEtymologyRecords} destination={{ ...sourceDestination, card: 'etymology' }}/>}
+        {kind === 'Characters' && preferences.cardExamplesLinks === true && <><hr className="record-row-menu-divider"/><DetailWebAction hanzi={entry.hanzi} internetSearch={externalExampleSources(entry.hanzi)[0]}/></>}
+      </RecordRowTools>
+      <RecordRowToggle hanzi={entry.hanzi} open={rowOpen} onToggle={() => setRowOpen(value => !value)} available={rowMore.length > 0}/>
+      <RecordRowDetails hanzi={entry.hanzi} onDetails={onDetails ? () => onDetails(entry.id) : () => onSelect(entry.id)}/>
+      {rowOpen && rowMore.length > 0 && <RecordRowSenses senses={rowMore}/>}
+    </> : <>
     <RecordCardFooter internetSearch={kind === 'Characters' && preferences.cardExamplesLinks === true ? externalExampleSources(entry.hanzi)[0] : undefined} footerRef={footerRef} practice={kind === 'Strokes' ? { stroke: entry.hanzi } : { character: entry.hanzi, ...(entry.radicalVariant ? { family: entry.kangxiIndex, variant: entry.radicalVariant } : {}) }} metadata={metadata} hanzi={entry.hanzi} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)} hideBookmark hidePractice={kind === 'Strokes' && !strokeWritable(entry.hanzi)} onDetails={onDetails ? () => onDetails(entry.id) : () => onSelect(entry.id)}/>
     {hasSideRail && <CardSideRail hanzi={entry.hanzi} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)} indicators={railIndicators}/>}
+    </>}
     {audioError && <p className="catalog-card-audio-error" role="status">{audioError}</p>}
   </article>;
 }

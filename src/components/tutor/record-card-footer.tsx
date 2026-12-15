@@ -96,6 +96,11 @@ export function CardSourceAction({ destination, label, children }: { destination
   </Button>;
 }
 
+/** The square bookmark of the card rail; List rows place the same button in their header. */
+export function RailBookmark({ hanzi, bookmarked, onBookmark }: { hanzi: string; bookmarked: boolean; onBookmark: () => void }) {
+  return <Button variant="ghost" size="icon" className="card-bookmark-action card-rail-bookmark" title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, hanzi)} aria-pressed={bookmarked} onClick={onBookmark}><Bookmark className={bookmarked ? 'bookmark-saved' : ''} aria-hidden="true"/></Button>;
+}
+
 /** Right rail: independent bookmark and exact-source section buttons aligned with Hanzi.
  * The rail is always icon-only — its buttons carry a title and an accessible name, never
  * a visible word — so List rows keep their reference actions compact beside the labelled
@@ -108,9 +113,8 @@ export function CardSideRail({ hanzi, bookmarked, onBookmark, indicators }: {
 }) {
   const railRef = useRef<HTMLDivElement | null>(null);
   useRailHanziTop(railRef, [hanzi, indicators]);
-  const bookmark = <Button variant="ghost" size="icon" className="card-bookmark-action card-rail-bookmark" title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, hanzi)} aria-pressed={bookmarked} onClick={onBookmark}><Bookmark className={bookmarked ? 'bookmark-saved' : ''} aria-hidden="true"/></Button>;
   return <div className="card-side-rail" ref={railRef}>
-    {bookmark}
+    <RailBookmark hanzi={hanzi} bookmarked={bookmarked} onBookmark={onBookmark}/>
     {indicators && <span className="catalog-card-indicators">{indicators}</span>}
   </div>;
 }
