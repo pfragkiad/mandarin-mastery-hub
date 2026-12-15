@@ -121,10 +121,10 @@ export function MeaningText({ text, sentence = false, qualifierPills = false, st
   };
   return <>{parts.map((part, index) => {
     const stacked = stackExamples ? stackedDictionaryExamples(part) : null;
-    if (stacked) return <em key={index} className="italic dictionary-example-sense">{stacked.lead}<span className="dictionary-example-list">{stacked.examples.map((example, exampleIndex) => <span className="dictionary-example" key={`${example.hanzi}-${example.reading}`}>
-      <span className="dictionary-example-heading"><span lang="zh-CN" className="dictionary-example-hanzi">{example.hanzi}</span><MeaningReading reading={example.reading} glyph={example.spoken} stacked/></span>
-      <span lang="en" className="dictionary-example-translation">"{example.translation}"{exampleIndex === stacked.examples.length - 1 ? stacked.tail : ''}</span>
-    </span>)}</span></em>;
+    if (stacked) return <span key={index} className="dictionary-example-sense"><span className="dictionary-example-lead">{stacked.lead}</span><span className="dictionary-example-list">{stacked.examples.map((example, exampleIndex) => <span className="dictionary-example" key={`${example.hanzi}-${example.reading}`}>
+      <span className="dictionary-example-heading"><span lang="zh-CN" className="dictionary-example-hanzi">{example.hanzi}</span><MeaningReading reading={example.reading} glyph={example.spoken} stacked bare/></span>
+      <span lang="en" className="dictionary-example-translation"><MeaningText text={example.translation} stackExamples/>{exampleIndex === stacked.examples.length - 1 && <span className="dictionary-example-tail">{stacked.tail}</span>}</span>
+    </span>)}</span></span>;
     // Chips: labels opening the entry, plus a pronunciation note closing it ("(Taiwan pr. [han4])").
     const found = qualifierPills
       ? translationQualifier(part, before(index)) ?? (parts.slice(index + 1).join('').trim() ? null : pronunciationNote(part))
@@ -132,14 +132,18 @@ export function MeaningText({ text, sentence = false, qualifierPills = false, st
     // Cards pill only short labels the readings form itself shows as pills. Long explanatory
     // notes remain italic prose in both places; pronunciation chips keep their compact audio.
     const pronunciation = pronunciationNote(part);
-    const qualifier = found !== null && (pronunciation !== null || showUsageLabelPill(found)) && (qualifierPills !== 'senses' || pronunciation !== null || REVIEWED_USAGE_LABELS.has(found)) ? found : null;
+    // Owner-reviewed exception in readings forms: this grammatical label belongs to ~'s,
+    // so it need not open a separate sense to read as a pill.
+    const inlineQualifier = stackExamples && part.trim() === '(possessive particle)' ? 'possessive particle' : null;
+    const qualifier = inlineQualifier ?? (found !== null && (pronunciation !== null || showUsageLabelPill(found)) && (qualifierPills !== 'senses' || pronunciation !== null || REVIEWED_USAGE_LABELS.has(found)) ? found : null);
     const regional = qualifier !== null && /^Taiwan(?:\s|$)/i.test(qualifier);
     const cantonese = qualifier !== null && isCantoneseUsage(qualifier);
     const label = qualifier === 'Taiwan reading' ? 'Taiwan' : cantonese ? 'Cantonese' : qualifier ?? part;
     const content = meaningReadings(label, parts.slice(0, index).join('')).map((piece, i) => piece.reading
-      ? <MeaningReading key={i} reading={piece.reading} glyph={piece.glyph ?? ''} bare={qualifier !== null}/>
+      ? <MeaningReading key={i} reading={piece.reading} glyph={piece.glyph ?? ''} bare={stackExamples || qualifier !== null}/>
       : piece.text);
     if (qualifier !== null) return <span key={index} className={`word-hsk-id phrase-style-pill translation-qualifier${regional ? ' translation-region' : ''}${cantonese ? ' translation-cantonese' : ''}`}>{content}</span>;
+    if (stackExamples && /^[（(]/.test(part)) return <span key={index} className="meaning-parenthetical">{content}</span>;
     return /^component form of/i.test(part) || /^[（(]/.test(part)
       ? <em key={index} className="italic">{content}</em>
       : <Fragment key={index}>{content}</Fragment>;
