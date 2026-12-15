@@ -1,4 +1,5 @@
 # Current request
+- [x] Aligned readings pinyin with translation text and kept the default audio gap; browser-verified at 1280/1190/420px in popup and sheet.
 - [x] Removed reading expansion background tint, preserving the Unihan overview; verified unchanged colours in popup and sheet.
 - [x] Aligned readings audio borders with meaning text and removed empty alternative-only tracks; measured matching left edges and 8px note gap at 1280/1190/420px.
 - [x] Show 的’s grammar once under de with scoped dì/di references and distinct meanings/audio retained. Checked shared card/search/sound/lesson/practice/game entry points; browser verified at 1280/886/420px; 33 tests pass.
