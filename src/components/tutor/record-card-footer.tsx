@@ -81,8 +81,10 @@ export type CardSourceDestination = ({ to: '/vocabulary'; word: string; tab: 'wo
  * library filters/page, but discard the previous card's writing mode and selection. */
 export function CardSourceAction({ destination, label, children }: { destination: CardSourceDestination; label: string; children: ReactNode }) {
   const { examples, card } = destination;
-  // Shared reference labels are hidden everywhere by .card-source-label; the rail is icon-only.
-  const text = card === 'etymology' ? 'Etymology' : card === 'decomposition' ? 'Decomposition' : examples === 'lesson' ? 'Lessons' : examples === 'character' ? 'Characters' : 'Phrases';
+  // The icon-only rail hides these labels; the folded menu shows the exact section name.
+  // Never let Words or Idioms fall through to the phrase label.
+  const sectionLabels: Record<ExampleTab, string> = { character: 'Characters', component: 'Components', radical: 'Radicals', word: 'Words', phrase: 'Phrases', idiom: 'Idioms', lesson: 'Lessons' };
+  const text = card === 'etymology' ? 'Etymology' : card === 'decomposition' ? 'Decomposition' : examples ? sectionLabels[examples] : 'Phrases';
   const content = <>{children}<span className="card-source-label">{text}</span></>;
   const section = { ...(examples ? { examples } : {}), ...(card ? { card } : {}) };
   return <Button asChild variant="ghost" size="icon" className="card-source-action" title={label} aria-label={label} onClick={event => {
