@@ -477,7 +477,7 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
   const hasBreakdown = decompositionHasContent(entry.decomposition?.root, unknownTreeRecord);
   const componentForms = kind === 'Components' ? componentCardForms(entry, preferences.includeTraditional) : undefined;
   const gSourceParents = useGSourceParents(entry, indicators ? kind : null, preferences.includeTraditional, catalogVersion, componentForms);
-  // Components advertise "In a character" when any displayed exact form has G-source parents. Radicals never
+  // Components advertise "In a character" when any displayed exact form has G-source or Hanzi decomposition parents. Radicals never
   // advertise it: every Kangxi family has at least one character in the catalogue, so the badge
   // would say nothing (owner choice, 2026-11-27). Characters advertise a phrase instead.
   const hasExample = useMemo(() => !indicators || kind === 'Radicals' ? false : kind === 'Components' ? (gSourceParents?.length ?? 0) > 0 : glyphUsage(entry, kind, items, libraryEntries('Characters'), preferences.includeTraditional).length > 0, [entry, kind, items, preferences.includeTraditional, catalogVersion, gSourceParents, indicators]);

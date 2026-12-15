@@ -3,7 +3,7 @@ import { glyphRadicalLinks } from '@/lib/glyph-presentation';
 import { Link } from '@tanstack/react-router';
 import { Puzzle, ScrollText } from 'lucide-react';
 import { libraryEntries, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
-import { characterWords, glyphUsage, glyphParentCharactersGSource, radicalParentCharacters } from '@/lib/glyph-usage';
+import { characterWords, glyphUsage, glyphParentCharacters, glyphParentCharactersGSource, radicalParentCharacters } from '@/lib/glyph-usage';
 import { idiomsForCharacter, loadIdioms } from '@/lib/idioms';
 import type { Word } from '@/lib/mandarin';
 import { useWorkspace } from './workspace';
@@ -76,7 +76,8 @@ function useFallbackExample(recordId: string, enabled: boolean, lessonEnabled: b
   return enabled && loaded?.recordId === recordId ? loaded : null;
 }
 
-/** Component parents resolve through lazily loaded BabelStone G-source trees; null while loading. */
+/** Component parents resolve through lazily loaded BabelStone G-source trees plus recorded
+ * Hanzi decompositions; null while loading. */
 export function useGSourceParents(entry: LibraryEntry, kind: LibraryKind | null, includeTraditional: boolean, catalogVersion: number, displayedForms?: string[]): LibraryEntry[] | null {
   const [parents, setParents] = useState<LibraryEntry[] | null>(null);
   // Only grouped-card availability includes displayed variants. Detail callers omit
@@ -91,8 +92,17 @@ export function useGSourceParents(entry: LibraryEntry, kind: LibraryKind | null,
     if (kind !== 'Components') { setParents(null); return; }
     let cancelled = false;
     setParents(null);
-    Promise.all(subjects.map(subject => glyphParentCharactersGSource(subject, libraryEntries('Characters'), includeTraditional)))
-      .then(groups => { if (!cancelled) setParents([...new Map(groups.flat().map(row => [row.id, row])).values()]); });
+    const characters = libraryEntries('Characters');
+    Promise.all(subjects.map(async subject => [
+      ...await glyphParentCharactersGSource(subject, characters, includeTraditional),
+      ...glyphParentCharacters(subject, 'Components', characters, includeTraditional),
+    ]))
+      .then(groups => {
+        if (!cancelled) {
+          const unique = [...new Map(groups.flat().map(row => [row.id, row])).values()];
+          setParents(sortByUsage(unique, 'Characters', includeTraditional));
+        }
+      });
     return () => { cancelled = true; };
   }, [subjects, kind, includeTraditional, catalogVersion]);
   return parents;
