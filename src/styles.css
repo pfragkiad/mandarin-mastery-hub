@@ -7259,11 +7259,13 @@ html:root .more-readings-badge { flex: none; align-self: center; padding: 0 7px;
 /* All readings shares existing form tokens. Each exact reading has a pinyin/audio header
    beside its numbered meanings on wide forms and above them on narrow forms. */
 html:root button.more-readings-badge.more-readings-badge[data-ui-button] { height: auto; min-height: 0; padding: 2px 9px; font-size: var(--card-pill-size) !important; line-height: var(--card-pill-line); border-radius: var(--form-radius); }
-.readings-form { --readings-action-size: 36px; width: min(560px, calc(100vw - 32px)); max-height: min(75dvh, var(--radix-popover-content-available-height, 75dvh)); overflow-y: auto; overflow-x: hidden; padding: 18px; border-radius: var(--form-radius); background: var(--card); color: var(--foreground); box-shadow: var(--shadow-popover); container-type: inline-size; }
+.readings-form { --readings-action-size: 36px; --readings-form-inset: 18px; width: min(560px, calc(100vw - 32px)); max-height: min(75dvh, var(--radix-popover-content-available-height, 75dvh)); overflow-y: auto; overflow-x: hidden; padding: var(--readings-form-inset); border-radius: var(--form-radius); background: var(--card); color: var(--foreground); box-shadow: var(--shadow-popover); container-type: inline-size; }
 /* Natural-size readings popup: only the title drags; long content scrolls vertically. */
 .readings-form.readings-popover { position: relative; display: flex; flex-direction: column; overflow: hidden; }
 .readings-form.readings-popover > .readings-form-heading { flex: none; }
-.readings-form-body { min-width: 0; overflow-x: hidden; }
+/* The body reaches the form's own edges so a reading section's background can span the
+   whole width; its padding puts the content back at the shared inset. */
+.readings-form-body { min-width: 0; overflow-x: hidden; margin-inline: calc(-1 * var(--readings-form-inset)); padding-inline: var(--readings-form-inset); }
 .readings-form.readings-popover > .readings-form-body { flex: 1; min-height: 0; overflow-y: auto; }
 /* Only the form's own title is semibold. AccordionTrigger also wraps the first meaning
    in an h3, which must keep the shared body font, weight and alignment metrics. */
@@ -7275,7 +7277,10 @@ html:root button.more-readings-badge.more-readings-badge[data-ui-button] { heigh
 /* Original wide alignment: the complete pronunciation group sits at the left and the
    numbered meanings start beside it on the same first line. Keep zero inset so no band
    can create horizontal overflow; narrow forms retain the later stacked arrangement. */
-.readings-popup-list .reading-meaning { grid-column: 1 / -1; grid-template-columns: subgrid; row-gap: 0; align-items: start; padding: 10px 0; }
+/* Each reading's band is full-bleed: the negative margin cancels the form inset while the
+   matching padding keeps the pinyin and meanings at their original columns, so the subgrid
+   tracks still line up with the list's own tracks. */
+.readings-popup-list .reading-meaning { grid-column: 1 / -1; grid-template-columns: subgrid; row-gap: 0; align-items: start; margin-inline: calc(-1 * var(--readings-form-inset)); padding: 10px var(--readings-form-inset); }
 .readings-popup-list .reading-meaning + .reading-meaning { border-top: 1px solid var(--border); }
 .readings-popup-list .reading-meaning-label { grid-column: 1; grid-row: 1; display: flex; justify-content: flex-start; padding-left: 0; }
 .readings-popup-list .reading-meaning-reading { display: flex; flex: 0 1 auto; flex-wrap: wrap; justify-content: flex-start; gap: var(--pronunciation-group-gap); }
@@ -7360,7 +7365,10 @@ html:root .dictionary-example-heading .meaning-reading.example-pinyin-row { disp
 /* Character-wide original gloss above the per-reading rows: label line, then the text. */
 /* The original Unihan block has its own 18px inset from the accent bar. Its caption
    and definition share that edge, independent of pronunciation and sense-number tracks. */
-.readings-popup-list .reading-meaning.readings-overview { grid-template-columns: minmax(0, 1fr); column-gap: 0; row-gap: 0; padding: 10px 18px; margin-bottom: 10px; background: var(--background); box-shadow: inset 3px 0 0 var(--primary); }
+/* The overview band is full-bleed like the readings; its accent bar and text keep the
+   original inset from the form edge, so the bar is drawn as an out-of-flow marker. */
+.readings-popup-list .reading-meaning.readings-overview { position: relative; grid-template-columns: minmax(0, 1fr); column-gap: 0; row-gap: 0; padding: 10px var(--readings-form-inset) 10px calc(var(--readings-form-inset) * 2); margin-bottom: 10px; background: var(--background); }
+.readings-popup-list .reading-meaning.readings-overview::before { content: ''; position: absolute; top: 0; bottom: 0; left: var(--readings-form-inset); width: 3px; background: var(--primary); }
 .readings-popup-list .reading-meaning.readings-overview + .reading-meaning { border-top: 0; }
 .readings-overview-label { grid-column: 1; grid-row: 1; margin-bottom: 6px; }
 .readings-popup-list .readings-overview-text { grid-column: 1; grid-row: 2; padding: 0; display: block; }

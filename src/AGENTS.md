@@ -20,7 +20,7 @@
 
 - Readings popups use natural sizing with no resize hook, persisted custom dimensions or sizing handles; retain vertical-only scrolling and direct-child reading audio for shared pronunciation spacing.
 
-- Readings-popup title dragging uses a separate CSS translate with viewport-clamped offsets, reset on close; it never changes audio controls or record history. Unihan caption and definition share the original block's 18px inset from its accent bar, independent of reading/number tracks.
+- Readings-popup title dragging uses a separate CSS translate with viewport-clamped offsets, reset on close; it never changes audio controls or record history. Unihan caption and definition share the original block's 18px inset from its accent bar, independent of reading/number tracks. Every reading band and the Unihan overview are full-bleed to the form's edges (negative inline margins cancel the form inset, matching padding restores the columns); the overview keeps its accent bar at the original inset.
 
 - ReadingMeanings replaces copied alternative-pronunciation senses with scoped references only when validated visible siblings have identical glosses/labels and reciprocal exact pronunciation notices; preserve distinct senses, standalone meanings forms and raw source data. This prevents source-expanded alternatives from repeating whole numbered lists.
 
