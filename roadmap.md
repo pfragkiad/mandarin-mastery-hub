@@ -1,4 +1,5 @@
 # Current request
+- [x] Capped Glyphs and Vocabulary at 1400px on large screens, keeping their headings, controls, pagination and Grid/List records aligned; browser-checked both pages at 2200px, the current 1553px viewport and 420px with no overflow.
 - [x] Checked meaning-pill identification against the frontend handover: all 164 terms and the exact-context audit match; readings-form pill example and 98 focused tests pass.
 - [x] Checked Grid/List and folded menus across Characters, Components, Radicals, Strokes, Words, Phrases and Idioms; disabled labels now match available section names.
 - [x] Restrict Web search links and the Preferences option to verified admins; non-admins receive an off effective preference even with an older enabled save.

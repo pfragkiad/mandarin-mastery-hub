@@ -2269,6 +2269,10 @@ html:root .source-info-popover > p { font-size: 13px; }
 }
 
 /* Libraries share top spacing and controls above the grid/reference panel. */
+/* Glyphs and Vocabulary stop widening together on large monitors: the heading, filters,
+   view controls, pagination and records keep one aligned 1400px content column. The outer
+   workspace still owns the responsive gutter, so this adds no second horizontal inset. */
+.library-page.record-library-page { width: 100%; max-width: 1400px; margin-inline: auto; }
 .library-heading { margin-bottom: 6px; min-height: 70px; }
 .library-heading h1 { margin-top: 0; }
 .library-source-note { color: var(--muted-foreground); font-size: 10px; text-transform: uppercase; letter-spacing: 1.2px; line-height: 1.6; margin-top: 5px; }
