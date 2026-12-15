@@ -41,6 +41,18 @@ describe('numbered readings in translations', () => {
   it('leaves other brackets and unsupported tone numbers unchanged', () => {
     expect(meaningReadings('note [archaic]; [he6]; [123]')).toEqual([{ text: 'note [archaic]; [he6]; [123]' }]);
   });
+  it('formats recorded tone-marked multi-syllable pinyin and keeps neutral syllables and exact glyphs', () => {
+    const text = '皮革的 (pí gé de) or 跑堂儿的 (pǎo táng r de) or 新的 (xīn de)';
+    const pieces = meaningReadings(text);
+    expect(pieces.filter(piece => piece.reading).map(piece => [piece.reading, piece.glyph])).toEqual([
+      ['pí gé de', '皮革的'], ['pǎo táng r de', '跑堂儿的'], ['xīn de', '新的'],
+    ]);
+    expect(pieces.map(piece => piece.text).join('')).toBe(text);
+  });
+  it('keeps the written reference when the pinyin begins an italic parenthesis split', () => {
+    expect(meaningReadings('(xīn de)', 'or 新的 ')[1]).toEqual({ text: '(xīn de)', reading: 'xīn de', glyph: '新的' });
+    expect(meaningReadings('(as in a noun)')).toEqual([{ text: '(as in a noun)' }]);
+  });
 });
 
 describe('trimTranslationPeriod', () => {

@@ -91,6 +91,15 @@ describe('Radical grid card badges', () => {
     expect(meaning?.textContent).not.toContain('rare');
   });
 
+  it('List search result for 了 liǎo shows all of that secondary reading’s meanings, not le’s', async () => {
+    const entry = libraryEntries('Characters').find(item => item.hanzi === '了');
+    if (!entry) throw new Error('Missing character 了');
+    await shown({ ...entry, matchedReading: 'liǎo' }, 'Characters', true);
+    const meaning = screen.getByRole('button', { name: /^View 了/ }).querySelector('.catalog-entry-meaning');
+    expect(meaning?.textContent).toBe('to finish; to understand (as in 了解)');
+    expect(meaning?.textContent).not.toContain('particle');
+  });
+
   // The badge itself is untouched for other kinds: a character still advertises its phrase.
   it('keeps the example badge on other kinds', async () => {
     const entry = libraryEntries('Characters').find(item => item.hanzi === '一');

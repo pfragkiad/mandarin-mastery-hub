@@ -1430,3 +1430,8 @@
 - [x] Replace List frequency bars with Written / Subtitles / Podcasts ranks in the header; keep exact source scopes and stroke counts.
 - [x] Arrange List actions in equal-width 3/3 columns, with Web and bookmark together above the reference actions.
 - [x] Twenty focused tests pass; real Glyphs/Vocabulary List rows, Grid previews, header source ranks and grouped actions verified without page errors.
+
+## Inline pinyin and secondary List meanings
+- [x] Format every explicitly recorded inline pinyin with the shared reading/audio control, including tone-marked parentheses.
+- [x] Regression-test and browser-verify full exact secondary-reading meanings in List results; keep primary meanings separate.
+- [x] Twenty focused tests pass; browser-verified 的’s five inline pinyin controls and 了 liǎo’s full secondary meaning with no page errors.

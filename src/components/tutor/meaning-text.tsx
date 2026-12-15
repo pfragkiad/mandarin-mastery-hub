@@ -4,18 +4,22 @@ import { MeaningReading } from './meaning-reading';
 import { Fragment } from 'react';
 import { isCantoneseUsage, pronunciationNote, REVIEWED_USAGE_LABELS, showUsageLabelPill, translationQualifier } from '@/lib/translation-senses';
 
-/** Display-only conversion of explicitly numbered dictionary readings. Unsupported
- * bracket content stays literal; no reading is derived from a neighbouring glyph. */
-export function meaningReadings(text: string): Array<{ text: string; reading?: string; glyph?: string }> {
+/** Display-only conversion of explicit dictionary pinyin (numbered or tone-marked).
+ * Context retains the written reference across italic splits; it never supplies a reading. */
+export function meaningReadings(text: string, preceding = ''): Array<{ text: string; reading?: string; glyph?: string }> {
   const parts: Array<{ text: string; reading?: string; glyph?: string }> = [];
   let start = 0;
-  for (const match of text.matchAll(/\[([^\[\]\n]+)\]/g)) {
-    const raw = match[1];
-    if (!raw || !/^(?:[a-züÜvV:]+[1-5][\s'’-]*)+$/i.test(raw)) continue;
-    const syllables = [...raw.matchAll(/[a-züÜvV:]+[1-5]/gi)].map(token => parsePinyin(token[0]));
-    if (syllables.some(syllable => !syllable?.tone)) continue;
-    const reading = syllables.map(syllable => syllable?.tone ? toneMark(syllable.base, syllable.tone) : '').join(' ');
-    const glyph = text.slice(0, match.index).match(/([\p{Script=Han}]+)\s*$/u)?.[1] ?? '';
+  for (const match of text.matchAll(/\[([^\[\]\n]+)\]|[（(]([^（）()\n]+)[）)]/g)) {
+    const raw = (match[1] ?? match[2])?.trim().normalize('NFC');
+    if (!raw) continue;
+    const numbered = /^(?:[a-züÜvV:]+[1-5][\s'’-]*)+$/i.test(raw);
+    // Ordinary parenthesised English stays prose; require explicit tones, never guess them.
+    if (!numbered && (!/[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜńňǹ]/i.test(raw) || !/^[a-züāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜńňǹ\s'’-]+$/i.test(raw))) continue;
+    const tokens = numbered ? [...raw.matchAll(/[a-züÜvV:]+[1-5]/gi)].map(token => token[0]) : raw.split(/[\s'’-]+/).filter(Boolean);
+    const syllables = tokens.map(parsePinyin);
+    if (syllables.some(syllable => !syllable)) continue;
+    const reading = syllables.map(syllable => syllable ? toneMark(syllable.base, syllable.tone ?? 5) : '').join(' ');
+    const glyph = `${preceding}${text.slice(0, match.index)}`.match(/([\p{Script=Han}]+)\s*$/u)?.[1] ?? '';
     parts.push({ text: text.slice(start, match.index) }, { text: match[0], reading, glyph });
     start = match.index + match[0].length;
   }
@@ -93,7 +97,7 @@ export function MeaningText({ text, sentence = false, qualifierPills = false }: 
     const regional = qualifier !== null && /^Taiwan(?:\s|$)/i.test(qualifier);
     const cantonese = qualifier !== null && isCantoneseUsage(qualifier);
     const label = qualifier === 'Taiwan reading' ? 'Taiwan' : cantonese ? 'Cantonese' : qualifier ?? part;
-    const content = meaningReadings(label).map((piece, i) => piece.reading
+    const content = meaningReadings(label, parts.slice(0, index).join('')).map((piece, i) => piece.reading
       ? <MeaningReading key={i} reading={piece.reading} glyph={piece.glyph ?? ''} bare={qualifier !== null}/>
       : piece.text);
     if (qualifier !== null) return <span key={index} className={`word-hsk-id phrase-style-pill translation-qualifier${regional ? ' translation-region' : ''}${cantonese ? ' translation-cantonese' : ''}`}>{content}</span>;
