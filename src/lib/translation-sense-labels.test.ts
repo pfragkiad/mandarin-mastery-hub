@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { MAX_USAGE_LABEL_PILL_LENGTH, REVIEWED_USAGE_LABELS, showUsageLabelPill } from './translation-senses';
+import { MAX_USAGE_LABEL_PILL_WORDS, REVIEWED_USAGE_LABELS, showUsageLabelPill } from './translation-senses';
 
 describe('card usage-label pills', () => {
   it('lists exactly the labels the reviewed readings data records', () => {
@@ -22,11 +22,13 @@ describe('card usage-label pills', () => {
     expect(REVIEWED_USAGE_LABELS.has('possessive particle')).toBe(false);
   });
 
-  it('limits pills to 40 characters and keeps longer explanations as prose', () => {
-    expect(MAX_USAGE_LABEL_PILL_LENGTH).toBe(40);
+  it('limits meaning pills to four words and keeps longer explanations as prose', () => {
+    expect(MAX_USAGE_LABEL_PILL_WORDS).toBe(4);
     expect(showUsageLabelPill('bound form')).toBe(true);
-    expect(showUsageLabelPill('x'.repeat(40))).toBe(true);
-    expect(showUsageLabelPill('x'.repeat(41))).toBe(false);
+    expect(showUsageLabelPill('a four word label')).toBe(true);
+    expect(showUsageLabelPill('a five word long label')).toBe(false);
+    expect(showUsageLabelPill('when used before a noun of location')).toBe(false);
+    expect(showUsageLabelPill('used in the passive voice')).toBe(false);
     expect(showUsageLabelPill('alternative reading; for greater clarity when spelling out numbers digit by digit')).toBe(false);
   });
 });

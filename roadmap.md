@@ -1,4 +1,6 @@
 # Current request
+- [x] Replaced the 40-character usage-label pill limit with a four-word limit; "(when used before a noun of location)" and other longer labels render as italic parenthesised prose on cards and in All readings.
+- [x] Audited all recorded meaning labels: four exceed four words, two were already prose, and the two remaining cases now follow the rule; 65 focused tests pass and the 尽 card and All meanings are browser-verified with no page errors.
 - [x] Reran duplicate Component-parent suppression and exact declared-Radical tests alongside decomposition priority; no duplicate/incorrect membership introduced.
 - [x] Confirmed all 1,811 known Hanzi leaves are Components (the only other leaf is ？); BabelStone counts match the supplied 1,770/15/3/8/353 categories.
 - [x] Verified the existing declared-only Radical rule remains unchanged.
