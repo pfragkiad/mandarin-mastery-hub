@@ -25,7 +25,10 @@ export function LibraryTools({ flashcards, drawing, sort }: { flashcards?: Parti
       ? <Button asChild variant="outline" size="icon"><Link to="/flashcards" search={flashcards} aria-label="Play Flashcards" title="Practice these items with flashcards"><Play/></Link></Button>
       : null;
   return <div className="catalog-tools-row">
-    {!small && sort && <LibrarySort {...sort} layout="toolbar"/>}
-    {small ? <><CardRevealToggle study sort={sort}/>{mobilePlay}</> : <CardRevealToggle play={desktopPlay}/>}
+    {/* Desktop names each segmented control, because "Pinyin" appears in both: it is a sort
+        choice in the first triplet and a displayed face in the second. Small screens get the
+        same words as the View sheet's own "Sort" / "Show" headings instead. */}
+    {!small && sort && <><span className="library-tool-label">Sort by</span><LibrarySort {...sort} layout="toolbar"/></>}
+    {small ? <><CardRevealToggle study sort={sort}/>{mobilePlay}</> : <CardRevealToggle play={desktopPlay} faceLabel="View"/>}
   </div>;
 }

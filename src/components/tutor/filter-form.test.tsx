@@ -196,6 +196,25 @@ describe('Grid action-row clear-all', () => {
   });
 });
 
+/** A grid's remembered display switch (the Glyphs grid's "Secondary entries") belongs to the
+ *  filters it narrows, so the page hands it to the form and it lands in the shared action row
+ *  immediately before the labelled clear-all — on desktop and in the phone Filters sheet. */
+describe('Filter action-row trailing control', () => {
+  it('sits in the action row immediately before Clear filters', () => {
+    render(<DraftFilterForm applied={{ level: 'HSK 3.0 · 1' }} active count={10} resetLabel="Reset" trailingActions={<button type="button">Secondary entries</button>} onApply={vi.fn()} onClear={() => ({ level: '' })}>{({ draft }) => <input aria-label="Level" value={draft.level} readOnly/>}</DraftFilterForm>);
+    expect([...document.querySelectorAll('.filter-submit button')].map(button => button.textContent)).toEqual(['Secondary entries', 'Clear filters']);
+  });
+
+  it('sits before Clear filters in the phone Filters sheet too', () => {
+    vi.stubGlobal('matchMedia', () => ({ matches: true, addEventListener: vi.fn(), removeEventListener: vi.fn() }));
+    render(<DraftFilterForm applied={{ level: 'HSK 3.0 · 1' }} active count={10} trailingActions={<button type="button">Secondary entries</button>} onApply={vi.fn()} onClear={() => ({ level: '' })} filterFields={({ draft }) => <input aria-label="Level" value={draft.level} readOnly/>}>{({ draft }) => <input aria-label="Query" value={draft.level} readOnly/>}</DraftFilterForm>);
+    fireEvent.click(screen.getByRole('button', { name: /Filters/ }));
+    const labels = [...document.querySelectorAll('.library-sheet-actions button')].map(button => button.textContent);
+    expect(labels[0]).toBe('Secondary entries');
+    expect(labels).toContain('Clear filters');
+  });
+});
+
 /** Games place the clear-all on the "Filters" heading line (clearPlacement="heading") while
  *  keeping the action row below permanently mounted to reserve space for Apply and Reset. */
 describe('Game filter heading clear-all', () => {

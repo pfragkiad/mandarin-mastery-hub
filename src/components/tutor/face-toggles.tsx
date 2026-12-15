@@ -18,8 +18,8 @@ const FACES: { key: Face; mark: string; label: string; name: string }[] = [
   { key: 'translations', mark: '', label: 'EN', name: 'translation' },
 ];
 
-export function FaceToggles({ view, onChange, label, size = 'sheet' }: { view: FaceView; onChange: (next: FaceView) => void; label: string; size?: 'sheet' | 'toolbar' }) {
-  return <div className={`face-toggles is-${size}`} role="group" aria-label={label}>
+export function FaceToggles({ view, onChange, label, size = 'sheet', visibleLabel }: { view: FaceView; onChange: (next: FaceView) => void; label: string; size?: 'sheet' | 'toolbar'; /** Purpose word shown beside the row on desktop toolbars (e.g. "View"), so a value like "Pinyin" never reads as a sort choice. */ visibleLabel?: string }) {
+  const group = <div className={`face-toggles is-${size}`} role="group" aria-label={label}>
     {FACES.map(f => {
       const locked = isLastShownFace(view, f.key);
       return <button key={f.key} type="button" className="face-toggle" aria-pressed={view[f.key]} aria-disabled={locked || undefined}
@@ -29,6 +29,10 @@ export function FaceToggles({ view, onChange, label, size = 'sheet' }: { view: F
       </button>;
     })}
   </div>;
+  // The toolbar row carries no heading of its own, so the purpose word sits outside the
+  // framed group: the frame stays the control, the word stays its name.
+  if (visibleLabel) return <><span className="library-tool-label">{visibleLabel}</span>{group}</>;
+  return group;
 }
 
 /**

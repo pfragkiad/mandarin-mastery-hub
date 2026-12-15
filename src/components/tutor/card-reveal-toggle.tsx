@@ -21,7 +21,7 @@ const FLIP_KEYS: Record<string, keyof FaceView> = { '1': 'translations', '2': 'h
 const JUMP_KEYS: Record<string, CardReveal> = { '0': 'all', '4': 'pinyin-meaning', '5': 'hanzi-pinyin', '6': 'hanzi-meaning' };
 
 /** Shared hidden-face buttons and optional remembered-reveal toggle for both libraries. */
-export function CardRevealToggle({ study, sort, play }: { study?: boolean; sort?: LibrarySortControl | undefined; play?: ReactNode } = {}) {
+export function CardRevealToggle({ study, sort, play, faceLabel }: { study?: boolean; sort?: LibrarySortControl | undefined; play?: ReactNode; /** Purpose word shown before the Hanzi · Pinyin · EN row on desktop toolbars. */ faceLabel?: string } = {}) {
   const { preferences, setPreferences } = useWorkspace();
   const [open, setOpen] = useState(false);
   const current = preferences.cardReveal;
@@ -51,7 +51,7 @@ export function CardRevealToggle({ study, sort, play }: { study?: boolean; sort?
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [preferences, setPreferences]);
 
-  const toggles = (size: 'sheet' | 'toolbar') => <FaceToggles view={view} onChange={setView} label="Show on cards" size={size}/>;
+  const toggles = (size: 'sheet' | 'toolbar') => <FaceToggles view={view} onChange={setView} label="Show on cards" size={size} {...(size === 'toolbar' && faceLabel ? { visibleLabel: faceLabel } : {})}/>;
   // The universal Glyph quick cards switch (gridHints, absent = off), beside the face buttons as in lessons.
   const hints = (size: 'sheet' | 'toolbar') => <CharacterHintsToggle checked={preferences.gridHints === true} onChange={gridHints => setPreferences({ ...preferences, gridHints })} size={size}/>;
   if (study) {
