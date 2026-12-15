@@ -1472,3 +1472,4 @@
 - [x] Browser-verified 32px title/pinyin vs 16px meanings, grey notes, shared inset and no horizontal overflow in popup and bottom sheet; 17 readings tests pass.
 - [x] Restored the readings form title and each reading's pinyin to the ordinary meaning text size after the owner's doubling request; browser-verified popup and sheet.
 - [x] Make the "All readings"/"All meanings" title use the page titles' display font; verified popup and sheet.
+- [x] Detail headings lead with the record's primary meaning and carry the shared "+N meanings" pill at the end of that translation line, on the same line, for characters and words alike; browser-verified 要 ("to want" +8 meanings) and 一点 ("a bit; a little bit" +3 meanings).
