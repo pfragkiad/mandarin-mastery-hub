@@ -7372,9 +7372,12 @@ html:root .library-page .word-card .word-open:has(> .word-character > .pinyin) .
 
 /* Search everything rows: card-like sizes, with the reading, its speaker and the
    "+N meanings / +N readings" pill kept together as one inline group. */
-.global-search-results .search-hit { cursor: pointer; padding: 12px 16px; line-height: 1.55; }
+.global-search-results .search-hit { --search-hit-hanzi-size: 26px; --search-hit-line-height: 1.55; cursor: pointer; padding: 12px 16px; line-height: var(--search-hit-line-height); }
 .global-search-results .search-hit:focus-visible { outline: 2px solid var(--ring); outline-offset: -2px; }
-html:root .global-search-results .search-hit strong { font-size: 26px; margin-right: 12px; vertical-align: middle; }
+html:root .global-search-results .search-hit strong { font-size: var(--search-hit-hanzi-size); margin-right: 12px; vertical-align: middle; }
+/* Float only across the first Hanzi line, centring its badges with that line rather
+   than the full result (whose translation can wrap to several lines). */
+.global-search-results .search-hit .search-hit-badges { margin-top: 0; min-height: calc(var(--search-hit-hanzi-size) * var(--search-hit-line-height)); }
 html:root .global-search-results .search-hit :is(.pinyin, .pinyin-text) { font-size: 16px; margin-right: 0; }
 html:root .global-search-results .search-hit .hit-meaning { font-size: 15px; line-height: 1.5; color: var(--foreground); vertical-align: middle; }
 .search-hit-reading { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 2px var(--pronunciation-group-gap, 8px); margin-right: 12px; vertical-align: middle; max-width: 100%; }
