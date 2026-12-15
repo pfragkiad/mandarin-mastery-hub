@@ -1,4 +1,4 @@
-import { ChevronDown, ChevronRight, MoreHorizontal } from 'lucide-react';
+import { ChevronDown, ChevronRight, ChevronUp, MoreHorizontal } from 'lucide-react';
 import { useEffect, useState, type DependencyList, type ReactNode, type RefObject } from 'react';
 import { Button } from '@/components/ui/button';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
@@ -7,7 +7,7 @@ import { MeaningText } from './meaning-text';
 
 /**
  * Shared parts of a library List row (Glyphs and Vocabulary), so both libraries keep one row:
- * header pills with bookmark + "⋯" actions menu, a fold-out arrow, the record's own card body
+ * header pills with bookmark + "⋯" actions menu, a meanings pill, the record's own card body
  * (Hanzi, reading, first meaning on at most two lines) and a large arrow to Details.
  * The record cards own the data; these parts only arrange it.
  */
@@ -54,12 +54,12 @@ export function useClampedMeaning(ref: RefObject<HTMLElement | null>, enabled: b
   return clamped;
 }
 
-/** Fold-out arrow at the row's left edge. Rows with nothing further keep the empty slot so
- * every Hanzi starts at the same distance. */
-export function RecordRowToggle({ hanzi, open, onToggle, available }: { hanzi: string; open: boolean; onToggle: () => void; available: boolean }) {
-  if (!available) return <span className="record-row-toggle" aria-hidden="true"/>;
-  const Icon = open ? ChevronDown : ChevronRight;
-  return <Button variant="ghost" size="icon" className="record-row-toggle" aria-expanded={open} aria-label={`${open ? 'Hide' : 'Show'} meanings of ${hanzi}`} title={open ? 'Hide meanings' : 'Show all meanings'} onClick={onToggle}><Icon aria-hidden="true"/></Button>;
+/** Card-style meanings pill expands this row in place, without opening the readings form.
+ * Reuse the card's additional-sense count; a clipped primary alone offers its full text. */
+export function RecordRowToggle({ hanzi, open, onToggle, available, count }: { hanzi: string; open: boolean; onToggle: () => void; available: boolean; count: number }) {
+  if (!available) return null;
+  const Icon = open ? ChevronUp : ChevronDown;
+  return <Button variant="ghost" className="more-readings-badge record-row-toggle" aria-expanded={open} aria-label={`${open ? 'Hide' : 'Show'} meanings of ${hanzi}`} title={open ? 'Hide meanings' : 'Show all meanings'} onClick={onToggle}>{count > 0 ? `+${count} ${count === 1 ? 'meaning' : 'meanings'}` : 'Full meaning'}<Icon aria-hidden="true"/></Button>;
 }
 
 /** Numbered meanings under the row, in the readings form's own number/text styling. */
