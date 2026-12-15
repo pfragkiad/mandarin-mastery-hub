@@ -53,7 +53,7 @@ import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { useWorkspace } from './workspace';
 import { DetailCardPlaceholder } from './section-placeholder';
 import { GuestTop, RadicalKindSwitch, RecordKindSwitch, useGuestView, type GuestFaces } from './record-kind-switch';
-import { RecordRowDetails, RecordRowPrimary, RecordRowSenses, RecordRowToggle, RecordRowTools, rowSenses, useClampedMeaning } from './record-row';
+import { RecordRowPrimary, RecordRowSenses, RecordRowToggle, RecordRowTools, rowSenses, useClampedMeaning } from './record-row';
 import { RailBookmark, CardDetailsAction, CardPracticeActions, CardSideRail, CardSourceAction, CardTopMeta, DetailBookmark, DetailWebAction, FindSimilarAction, RecordCardFooter } from './record-card-footer';
 import { TileSpeaker } from './tile-speaker';
 import { CharacterWordsSection, CharacterIdiomsSection, GlyphUsageExamples, useGSourceParents } from './glyph-usage';
@@ -692,17 +692,21 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
     {clipped && !hideMeaning && <TooltipContent side={side} className="tile-tooltip"><span className="tile-tooltip-head">{!hideHanzi && <strong lang="zh-CN">{entry.hanzi}</strong>}{hidePinyin ? null : hasPinyin ? <span className={rowList ? 'pinyin example-pinyin-row' : 'pinyin'}>{matched ? matched : fallback ? fallback.pinyin : info.componentName ? `Name · ${info.reading}` : info.reading}</span> : <span className="tile-absent">{info.component ? 'name not recorded' : 'no pinyin'}</span>}</span><p className="tile-tooltip-meaning">{tileMeaning ? meaningText : <MeaningText text="No English meaning recorded in this source."/>}</p>{entry.script === 'Traditional' && <small className="traditional-label">Traditional</small>}</TooltipContent>}
   </Tooltip>
     {rowList && hasSideRail ? <>
-      {/* List row: bookmark + actions menu in the header line, fold-out arrow left, Details arrow right. */}
-      <RecordRowTools hanzi={entry.hanzi} bookmark={<RailBookmark hanzi={entry.hanzi} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)}/>}>
-        {/* Menu follows the card's tabs: Usage, Trace, Recall, Decomposition, Etymology (each only when the record has it), then Web search. */}
-        <CardDetailsAction hanzi={entry.hanzi} onDetails={onDetails ? () => onDetails(entry.id) : () => onSelect(entry.id)}/>
-        {!(kind === 'Strokes' && !strokeWritable(entry.hanzi)) && <CardPracticeActions hanzi={entry.hanzi} practice={kind === 'Strokes' ? { stroke: entry.hanzi } : { character: entry.hanzi, ...(entry.radicalVariant ? { family: entry.kangxiIndex, variant: entry.radicalVariant } : {}) }}/>}
-        {kind !== 'Strokes' && hasBreakdown && <CardSourceAction destination={{ ...sourceDestination, card: 'decomposition' }} label={`Open decomposition for ${entry.hanzi}`}><GitBranch className="catalog-source-icon" aria-hidden="true"/></CardSourceAction>}
-        {kind === 'Characters' && <EtymologyIndicator recordId={entry.id} hanzi={entry.hanzi} relatedRecords={relatedEtymologyRecords} destination={{ ...sourceDestination, card: 'etymology' }}/>}
-        {kind === 'Characters' && preferences.cardExamplesLinks === true && <><hr className="record-row-menu-divider"/><DetailWebAction hanzi={entry.hanzi} internetSearch={externalExampleSources(entry.hanzi)[0]}/></>}
-      </RecordRowTools>
+      {/* List row: the record's icon-only actions in the header line, bookmark at the far
+          right. Trace and Recall never enter the menu; the rest folds into "⋯" when the row
+          has no room for every button. */}
+      <RecordRowTools
+        hanzi={entry.hanzi}
+        bookmark={<RailBookmark hanzi={entry.hanzi} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)}/>}
+        pinned={!(kind === 'Strokes' && !strokeWritable(entry.hanzi)) && <CardPracticeActions hanzi={entry.hanzi} practice={kind === 'Strokes' ? { stroke: entry.hanzi } : { character: entry.hanzi, ...(entry.radicalVariant ? { family: entry.kangxiIndex, variant: entry.radicalVariant } : {}) }}/>}
+        rest={<>
+          <CardDetailsAction hanzi={entry.hanzi} onDetails={onDetails ? () => onDetails(entry.id) : () => onSelect(entry.id)}/>
+          {kind !== 'Strokes' && hasBreakdown && <CardSourceAction destination={{ ...sourceDestination, card: 'decomposition' }} label={`Open decomposition for ${entry.hanzi}`}><GitBranch className="catalog-source-icon" aria-hidden="true"/></CardSourceAction>}
+          {kind === 'Characters' && <EtymologyIndicator recordId={entry.id} hanzi={entry.hanzi} relatedRecords={relatedEtymologyRecords} destination={{ ...sourceDestination, card: 'etymology' }}/>}
+          {kind === 'Characters' && preferences.cardExamplesLinks === true && <DetailWebAction hanzi={entry.hanzi} internetSearch={externalExampleSources(entry.hanzi)[0]}/>}
+        </>}
+      />
       <RecordRowToggle hanzi={entry.hanzi} open={rowOpen} onToggle={() => setRowOpen(value => !value)} senses={rowMore}/>
-      <RecordRowDetails hanzi={entry.hanzi} onDetails={onDetails ? () => onDetails(entry.id) : () => onSelect(entry.id)}/>
       {rowOpen && rowMore.length > 0 && <RecordRowSenses senses={rowMore}/>}
     </> : <>
     <RecordCardFooter internetSearch={kind === 'Characters' && preferences.cardExamplesLinks === true ? externalExampleSources(entry.hanzi)[0] : undefined} footerRef={footerRef} practice={kind === 'Strokes' ? { stroke: entry.hanzi } : { character: entry.hanzi, ...(entry.radicalVariant ? { family: entry.kangxiIndex, variant: entry.radicalVariant } : {}) }} metadata={metadata} hanzi={entry.hanzi} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)} hideBookmark hidePractice={kind === 'Strokes' && !strokeWritable(entry.hanzi)} onDetails={onDetails ? () => onDetails(entry.id) : () => onSelect(entry.id)}/>

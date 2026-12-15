@@ -21,7 +21,7 @@ import { DetailCardPlaceholder } from './section-placeholder';
 import { GuestTop, RecordKindSwitch, useGuestView, type GuestFaces } from './record-kind-switch';
 import { characterAudioRequest } from '@/lib/catalog-store';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
-import { RecordRowDetails, RecordRowPrimary, RecordRowSenses, RecordRowToggle, RecordRowTools, rowSenses, useClampedMeaning } from './record-row';
+import { RecordRowPrimary, RecordRowSenses, RecordRowToggle, RecordRowTools, rowSenses, useClampedMeaning } from './record-row';
 import { RailBookmark, CardDetailsAction, CardPracticeActions, CardSideRail, CardSourceAction, CardTopMeta, DetailBookmark, DetailWebAction, FindSimilarAction, RecordCardFooter } from './record-card-footer';
 import { TileSpeaker } from './tile-speaker';
 import { WordMeaningsBadge } from './reading-speakers';
@@ -401,17 +401,21 @@ export function WordCard({ word, rowList = false, list = false, initiallyOpen = 
     {/* Phrases and idioms carry no type in the footer: their "Example Phrase" label adds nothing
         and the row's width belongs to the actions; ordinary words keep their part of speech. */}
     {rowList && hasSideRail ? <>
-      {/* List row: bookmark + actions menu in the header line, fold-out arrow left, Details arrow right. */}
-      <RecordRowTools hanzi={word.hanzi} bookmark={<RailBookmark hanzi={word.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(word.id)}/>}>
-        {/* Menu follows the card's tabs: Usage, Trace, Recall, Decomposition, Etymology (only when a character of the word has notes), then Web search. */}
-        <CardDetailsAction hanzi={word.hanzi} onDetails={onDetails ?? (() => setOpen(true))}/>
-        {!hidePractice && <CardPracticeActions hanzi={word.hanzi}/>}
-        <CardSourceAction destination={{ to: '/vocabulary', word: word.id, tab: vocabularyKind(word), card: 'decomposition' }} label={`Open decomposition for ${word.hanzi}`}><GitBranch className="catalog-source-icon" aria-hidden="true"/></CardSourceAction>
-        {rowEtymology[0] && <EtymologyIndicator recordId={rowEtymology[0].recordId} hanzi={rowEtymology[0].glyph} relatedRecords={rowEtymology.slice(1)} destination={{ to: '/vocabulary', word: word.id, tab: vocabularyKind(word), card: 'etymology' }}/>}
-        {!hideInternetSearch && !isPhrase && preferences.cardExamplesLinks === true && <><hr className="record-row-menu-divider"/><DetailWebAction hanzi={word.hanzi} internetSearch={externalExampleSources(word.hanzi)[0]}/></>}
-      </RecordRowTools>
+      {/* List row: the record's icon-only actions in the header line, bookmark at the far
+          right. Trace and Recall never enter the menu; the rest folds into "⋯" when the row
+          has no room for every button. */}
+      <RecordRowTools
+        hanzi={word.hanzi}
+        bookmark={<RailBookmark hanzi={word.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(word.id)}/>}
+        pinned={!hidePractice && <CardPracticeActions hanzi={word.hanzi}/>}
+        rest={<>
+          <CardDetailsAction hanzi={word.hanzi} onDetails={onDetails ?? (() => setOpen(true))}/>
+          <CardSourceAction destination={{ to: '/vocabulary', word: word.id, tab: vocabularyKind(word), card: 'decomposition' }} label={`Open decomposition for ${word.hanzi}`}><GitBranch className="catalog-source-icon" aria-hidden="true"/></CardSourceAction>
+          {rowEtymology[0] && <EtymologyIndicator recordId={rowEtymology[0].recordId} hanzi={rowEtymology[0].glyph} relatedRecords={rowEtymology.slice(1)} destination={{ to: '/vocabulary', word: word.id, tab: vocabularyKind(word), card: 'etymology' }}/>}
+          {!hideInternetSearch && !isPhrase && preferences.cardExamplesLinks === true && <DetailWebAction hanzi={word.hanzi} internetSearch={externalExampleSources(word.hanzi)[0]}/>}
+        </>}
+      />
       <RecordRowToggle hanzi={word.hanzi} open={rowOpen} onToggle={() => setRowOpen(value => !value)} senses={rowMore}/>
-      <RecordRowDetails hanzi={word.hanzi} onDetails={onDetails ?? (() => setOpen(true))}/>
       {rowOpen && rowMore.length > 0 && <RecordRowSenses senses={rowMore}/>}
     </> : <>
     <RecordCardFooter internetSearch={!hideInternetSearch && !isPhrase && preferences.cardExamplesLinks === true ? externalExampleSources(word.hanzi)[0] : undefined} footerRef={footerRef} metadata={isPhrase ? '' : <span className={missingMetadataClass(word.type)}>{word.type}</span>} hanzi={word.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(word.id)} hideBookmark hidePractice={hidePractice} onDetails={onDetails ?? (() => setOpen(true))}/>

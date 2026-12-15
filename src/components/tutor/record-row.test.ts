@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { rowAdditionalMeaningCount, rowSenses } from './record-row';
+import { rowAdditionalMeaningCount, rowSenses, rowToolsNeedMenu } from './record-row';
 
 // Owner rule: the fold-out lists the rest of the meanings, and includes the primary meaning
 // only when the row shows an ellipsis (its two-line lead is incomplete).
@@ -34,5 +34,20 @@ describe('List row fold-out meanings', () => {
   it('offers nothing for a single complete meaning, and the full text when that one is cut', () => {
     expect(rowSenses('one', 'one', 0, false)).toEqual([]);
     expect(rowSenses('a very long meaning', 'a very long meaning', 0, true)).toEqual([{ number: 1, text: 'a very long meaning' }]);
+  });
+});
+
+// Owner rule: the secondary actions fold into the "⋯" menu only when they would take more
+// than half the record's own card. Trace and Recall never enter it, and the bookmark stays
+// the rightmost control. The decision uses the measured button width, never a screen width.
+describe('List row action rail', () => {
+  const allButtons = 222; // six 32px buttons with 6px gaps
+  it('keeps every button inline while the row has room for all of them', () => {
+    expect(rowToolsNeedMenu(allButtons, 1200)).toBe(false);
+    expect(rowToolsNeedMenu(allButtons, 443)).toBe(false);
+  });
+  it('folds the secondary actions once they would crowd the record', () => {
+    expect(rowToolsNeedMenu(allButtons, 441)).toBe(true);
+    expect(rowToolsNeedMenu(allButtons, 350)).toBe(true);
   });
 });

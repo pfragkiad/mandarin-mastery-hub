@@ -86,13 +86,18 @@ describe('Radical grid card badges', () => {
     expect(meaning?.textContent).toBe('fresh');
     fireEvent.click(screen.getByRole('button', { name: 'Show meanings of 鲜' }));
     const more = document.querySelector('.record-row-senses');
-    expect(more?.textContent).toContain('bright (in color)');
+    expect(more?.textContent).toContain('bright in color');
     expect(more?.textContent).toContain('aquatic foods');
     expect(more?.textContent).not.toContain('rare');
     // The lead is complete (not cut), so the fold-out continues after it instead of repeating it.
     expect(more?.querySelector('li')?.textContent?.startsWith('2')).toBe(true);
-    expect(screen.getByRole('button', { name: 'Open details for 鲜' })).toBeTruthy();
-    expect(screen.getByRole('button', { name: 'Actions for 鲜' })).toBeTruthy();
+    // The row's actions are icon-only and sit left of the bookmark, which stays rightmost;
+    // the old right-edge Details chevron is gone.
+    expect(screen.getByRole('button', { name: 'Open usage for 鲜' })).toBeTruthy();
+    expect(screen.getByRole('link', { name: 'Trace 鲜' })).toBeTruthy();
+    expect(screen.getByRole('link', { name: 'Recall 鲜' })).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'Bookmark 鲜' })).toBeTruthy();
+    expect(screen.queryByRole('button', { name: 'Open details for 鲜' })).toBeNull();
   });
 
   it('List search result for 了 liǎo leads with and folds out that secondary reading’s meanings, not le’s', async () => {

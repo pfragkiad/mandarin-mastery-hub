@@ -1481,3 +1481,7 @@
 - [x] Wrapped/long entries in List rows use the readings form's example format (stacked Hanzi + bare pinyin above an unquoted translation); browser-verified 3 stacked examples in 的's expanded row.
 - [x] Pills are atomic: a label such as "possessive particle" moves to the next line whole instead of splitting its border across two lines.
 - [x] The readings/meanings form's title and its close X share one vertical axis in the popup and the bottom sheet; browser-measured offset 0 at 1280px and 420px; 28 readings tests pass.
+
+## List row action rail
+- [x] Remove the row's right-edge Details chevron; every action sits icon-only left of the bookmark, which stays top right.
+- [x] Keep the "⋯" menu on rows with no room for all buttons, with Trace and Recall always outside it; browser-verified both branches at 1280px and 420px.

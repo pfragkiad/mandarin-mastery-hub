@@ -7483,8 +7483,25 @@ html:root .small-grid-content.small-grid-content .glyph-usage-reference .pinyin-
 html:root .record-row-grid .record-row-card { position: relative; display: grid; grid-template-columns: auto 24px minmax(0, 1fr) auto; grid-template-rows: auto auto auto auto; min-height: 0; height: auto; gap: 0 var(--grid-card-inner-gap); padding: 12px 0; align-items: center; border: 0; border-top: 1px solid var(--border); border-radius: 0; background: transparent; box-shadow: none; transform: none; }
 html:root .record-row-grid .record-row-card:is(:hover, :focus-within, .is-selected) { border-color: var(--border); background: transparent; box-shadow: none; transform: none; }
 html:root .record-row-grid .record-row-card > .word-card-top { grid-column: 1 / 4; grid-row: 1; padding: 0 0 6px; min-width: 0; }
-html:root .record-row-grid .record-row-card > .record-row-tools { grid-column: 4; grid-row: 1; justify-self: end; display: flex; align-items: center; gap: 8px; padding-bottom: 6px; }
-html:root .record-row-menu-trigger svg { width: 16px; height: 16px; }
+html:root .record-row-grid .record-row-card > .record-row-tools { grid-column: 4; grid-row: 1; justify-self: end; display: flex; align-items: center; flex-wrap: nowrap; gap: 6px; padding-bottom: 6px; }
+/* Header actions are the cards' own shared buttons, shown icon-only: their words never
+   appear here, so the row keeps one compact line beside the bookmark at the far right. */
+html:root .record-row-tools :is(.card-action-label, .card-source-label, .practice-row-action-label) { display: none; }
+html:root .record-row-tools > :is(button, a) { width: 32px; height: 32px; min-width: 0; padding: 0; justify-content: center; gap: 0; border: 1px solid var(--border); border-radius: var(--form-radius); background: transparent; box-shadow: none; color: var(--muted-foreground); }
+html:root .record-row-tools > :is(button, a):is(:hover, :focus-visible) { color: var(--foreground); background: var(--accent); }
+html:root .record-row-tools svg { width: 16px; height: 16px; flex: none; }
+html:root .record-row-tools .catalog-source-icon { position: static; color: inherit; }
+/* The external search keeps its own blueish-purple ink, like every other Web action. */
+html:root .record-row-tools > .detail-internet-action { color: var(--examples-link); border-color: color-mix(in oklch, var(--examples-link) 45%, transparent); }
+html:root .record-row-tools > .detail-internet-action:is(:hover, :focus-visible) { color: var(--examples-link); background: color-mix(in oklch, var(--examples-link) 14%, transparent); }
+/* A row with no room for every button folds its secondary actions into a "⋯" menu; Trace,
+   Recall and the bookmark stay outside it. The menu reuses the cards' own shared buttons. */
+html:root .record-row-menu { width: auto; min-width: 190px; padding: 6px; display: flex; flex-direction: column; gap: 2px; border-radius: var(--form-radius); }
+html:root .record-row-menu > :is(a, button), html:root .record-row-menu .card-source-action { width: 100%; height: 34px; padding: 0 10px; justify-content: flex-start; gap: 10px; border: 0; background: transparent; box-shadow: none; font-size: 14px; font-weight: 500; color: var(--foreground); }
+html:root .record-row-menu > :is(a, button):is(:hover, :focus-visible), html:root .record-row-menu .card-source-action:is(:hover, :focus-visible) { background: var(--accent); }
+html:root .record-row-menu .card-source-label { display: inline; }
+html:root .record-row-menu svg { width: 16px; height: 16px; flex: none; }
+html:root .record-row-menu .catalog-source-icon { position: static; color: var(--muted-foreground); }
 html:root .record-row-grid .record-row-card > .record-row-toggle { grid-column: 2 / 4; grid-row: 3; justify-self: start; gap: 4px; margin-bottom: 6px; }
 html:root .record-row-grid .record-row-card > .record-row-toggle[data-inline='true'] { position: absolute; margin: 0; grid-area: auto; }
 html:root .record-row-grid .record-row-card.is-row-expanded > .record-row-toggle { grid-column: 3; }
@@ -7502,9 +7519,7 @@ html:root .record-row-grid .record-row-card .word-open > .word-meaning { display
 html:root .record-row-grid .record-row-card:not(.is-row-expanded) .word-meaning > .translation-sense-text { display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; -webkit-line-clamp: 2; }
 html:root .record-row-grid .record-row-card.is-row-expanded .word-open > .word-meaning { display: grid; grid-template-columns: subgrid; }
 html:root .record-row-grid .record-row-card .pinyin :is(.tile-speaker, .example-listen) svg { width: 16px; height: 16px; }
-html:root .record-row-grid .record-row-card > .record-row-details { grid-column: 4; grid-row: 2; justify-self: end; width: 44px; height: 44px; padding: 0; color: var(--muted-foreground); align-self: start; }
-html:root .record-row-grid .record-row-card > .record-row-details svg { width: 30px; height: 30px; }
-html:root .record-row-grid .record-row-card > :is(.record-row-details, .record-row-toggle):is(:hover, :focus-visible) { color: var(--primary); }
+html:root .record-row-grid .record-row-card > .record-row-toggle:is(:hover, :focus-visible) { color: var(--primary); }
 html:root .record-row-grid .record-row-card > .catalog-card-audio-error { grid-column: 1 / -1; }
 html:root .record-row-grid .record-row-card > .record-row-senses { grid-column: 2 / 4; grid-row: 4; list-style: none; margin: 0; padding: 0 0 2px; display: grid; grid-template-columns: subgrid; row-gap: 6px; font-size: var(--small-card-meaning-size); font-weight: var(--small-card-meaning-weight); line-height: var(--small-card-meaning-line); color: var(--foreground); }
 html:root .record-row-grid .record-row-card > .record-row-senses > li { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; align-items: start; }
@@ -7516,17 +7531,7 @@ html:root .record-row-grid .record-row-card :is(.record-row-senses, .word-meanin
 /* A pronunciation chip reads "Taiwan pr. huǐ": its label and its reading keep the shared
    pronunciation gap instead of running together. */
 html:root .translation-qualifier .meaning-reading.pinyin { margin-inline-start: var(--pronunciation-group-gap); }
-/* Actions menu: the cards' own shared buttons as full-width icon + label lines. */
-html:root .record-row-menu { width: auto; min-width: 190px; padding: 6px; display: flex; flex-direction: column; gap: 2px; border-radius: var(--form-radius); }
-html:root .record-row-menu > :is(a, button), html:root .record-row-menu .card-source-action { width: 100%; height: 34px; padding: 0 10px; justify-content: flex-start; gap: 10px; border: 0; background: transparent; box-shadow: none; font-size: 14px; font-weight: 500; color: var(--foreground); }
-html:root .record-row-menu > :is(a, button):is(:hover, :focus-visible), html:root .record-row-menu .card-source-action:is(:hover, :focus-visible) { background: var(--accent); }
-html:root .record-row-menu .card-source-label { display: inline; }
-html:root .record-row-menu svg { width: 16px; height: 16px; flex: none; }
-html:root .record-row-menu .catalog-source-icon { position: static; color: var(--muted-foreground); }
-html:root .record-row-menu-divider { width: 100%; margin: 4px 0; border: 0; border-top: 1px solid var(--border); }
 /* Narrow rows keep pinyin above meanings and the same numbered text edge. */
 @container library-record (max-width: 640px) {
   html:root .record-row-grid .record-row-card { column-gap: 6px; }
-  html:root .record-row-grid .record-row-card > .record-row-details { width: 32px; height: 32px; }
-  html:root .record-row-grid .record-row-card > .record-row-details svg { width: 24px; height: 24px; }
 }

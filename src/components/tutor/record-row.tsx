@@ -1,4 +1,4 @@
-import { ChevronDown, ChevronRight, ChevronUp, MoreHorizontal } from 'lucide-react';
+import { ChevronDown, ChevronUp, MoreHorizontal } from 'lucide-react';
 import { useEffect, useRef, useState, type DependencyList, type ReactNode, type RefObject } from 'react';
 import { Button } from '@/components/ui/button';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
@@ -7,8 +7,9 @@ import { MeaningText } from './meaning-text';
 
 /**
  * Shared parts of a library List row (Glyphs and Vocabulary), so both libraries keep one row:
- * header pills with bookmark + "⋯" actions menu, a meanings pill, the record's own card body
- * (Hanzi, reading, first meaning on at most two lines) and a large arrow to Details.
+ * header pills with the record's icon-only actions and its bookmark at the far right, a
+ * meanings pill, and the record's own card body (Hanzi, reading, first meaning on at most
+ * two lines).
  * The record cards own the data; these parts only arrange it.
  */
 
@@ -116,22 +117,48 @@ export function RecordRowPrimary({ open, children }: { open: boolean; children: 
   return <>{open && <span className="translation-sense-number">1</span>}<span className="translation-sense-text">{children}</span></>;
 }
 
-/** Header tools: the bookmark, then a "⋯" menu holding the record's own shared actions
- * (Usage, Trace, Recall, Web and its reference sections) as icon + label lines. `children`
- * are those exact shared buttons, so destinations and accessible names stay theirs. */
-export function RecordRowTools({ hanzi, bookmark, children }: { hanzi: string; bookmark: ReactNode; children: ReactNode }) {
-  const [open, setOpen] = useState(false);
-  return <div className="record-row-tools">
-    {bookmark}
-    <Popover open={open} onOpenChange={setOpen}>
-      <PopoverTrigger asChild><Button variant="ghost" size="icon" className="card-rail-bookmark record-row-menu-trigger" aria-label={`Actions for ${hanzi}`} title="Actions"><MoreHorizontal aria-hidden="true"/></Button></PopoverTrigger>
-      {/* Any chosen action navigates or opens a card, so the menu closes behind it. */}
-      <PopoverContent className="record-row-menu" align="end" aria-label={`Actions for ${hanzi}`} onClick={() => setOpen(false)}>{children}</PopoverContent>
-    </Popover>
-  </div>;
+/** The row folds its secondary actions into the "⋯" menu once they would take more than half
+ * the record's own card: past that the Hanzi, reading and meaning have no room left. The
+ * figure is the width all the buttons need, measured on the row, never a screen width. */
+export function rowToolsNeedMenu(neededWidth: number, cardWidth: number): boolean {
+  return neededWidth > cardWidth * 0.5 + 1;
 }
 
-/** Large arrow at the row's right edge: opens the exact record's Details. */
-export function RecordRowDetails({ hanzi, onDetails }: { hanzi: string; onDetails: () => void }) {
-  return <Button variant="ghost" size="icon" className="record-row-details" aria-label={`Open details for ${hanzi}`} title="Open details" onClick={onDetails}><ChevronRight aria-hidden="true"/></Button>;
+/** Header tools: the record's own shared actions as icon-only buttons, then the bookmark at
+ * the far right. `pinned` (Trace and Recall) never enters the menu; `rest` (Usage,
+ * Decomposition, Etymology, Web) sits inline while the row has room for every button and
+ * folds into a "⋯" menu when it does not. The switch is measured on the row itself — the
+ * width all buttons need against the room the record's own card gives them — so it follows
+ * the record's space, never a assumed screen size. Both branches render the cards' exact
+ * shared buttons, so destinations and accessible names stay theirs. */
+export function RecordRowTools({ hanzi, bookmark, pinned, rest }: { hanzi: string; bookmark: ReactNode; pinned: ReactNode; rest: ReactNode }) {
+  const ref = useRef<HTMLDivElement>(null);
+  const [open, setOpen] = useState(false);
+  const [compact, setCompact] = useState(false);
+  // The width every button needs, remembered from the inline layout so a folded row can
+  // still tell when the card has grown enough to show them all again.
+  const needed = useRef(0);
+  useEffect(() => {
+    const tools = ref.current;
+    const card = tools?.closest<HTMLElement>('.record-row-card');
+    if (!tools || !card) return;
+    const sync = () => {
+      if (!compact) needed.current = tools.scrollWidth;
+      setCompact(rowToolsNeedMenu(needed.current, card.clientWidth));
+    };
+    sync();
+    const observer = new ResizeObserver(sync);
+    observer.observe(tools);
+    observer.observe(card);
+    return () => observer.disconnect();
+  }, [compact]);
+  return <div className="record-row-tools" ref={ref}>
+    {pinned}
+    {compact ? <Popover open={open} onOpenChange={setOpen}>
+      <PopoverTrigger asChild><Button variant="ghost" size="icon" className="card-rail-bookmark record-row-menu-trigger" aria-label={`More actions for ${hanzi}`} title="More actions"><MoreHorizontal aria-hidden="true"/></Button></PopoverTrigger>
+      {/* Any chosen action navigates or opens a card, so the menu closes behind it. */}
+      <PopoverContent className="record-row-menu" align="end" aria-label={`More actions for ${hanzi}`} onClick={() => setOpen(false)}>{rest}</PopoverContent>
+    </Popover> : rest}
+    {bookmark}
+  </div>;
 }
