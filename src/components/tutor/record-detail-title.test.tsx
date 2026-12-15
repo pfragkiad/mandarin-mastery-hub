@@ -56,6 +56,13 @@ describe('Record detail heading', () => {
     expect(head(container).querySelector('h2')?.textContent).toBe('How is the weather today?');
   });
 
+  it('puts the meanings pill at the end of the translation, on the same line', () => {
+    const { container } = render(<RecordDetailTitle hanzi="要" pinyin="yào" meaning="to want" meaningExtra={<button type="button" className="more-readings-badge">+8 meanings</button>}/>);
+    const h2 = head(container).querySelector('h2') as HTMLElement;
+    expect(h2.textContent).toBe('to want+8 meanings');
+    expect(h2.querySelector('.more-readings-badge')).not.toBeNull();
+  });
+
   it('puts the audio control on the pinyin line, vertically centered with it', () => {
     const { container } = render(<RecordDetailTitle hanzi="我" pinyin="wǒ" meaning="I" audio={<button type="button" aria-label="Listen to 我"/>}/>);
     const row = head(container).querySelector('.catalog-detail-pinyin-row') as HTMLElement;

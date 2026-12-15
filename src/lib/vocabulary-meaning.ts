@@ -43,9 +43,9 @@ function reviewedReadingLead(glyph: string, reading: string): { lead: string; mo
 }
 
 /**
- * What a Characters record leads with on every grid, small, hint and search card: the authored
- * primary sense of its primary reading, plus the number of further senses. Only records outside
- * the reviewed handoff use the conservative fallback grouping. Detail headings keep full text.
+ * What a Characters record leads with on every grid, small, hint and search card, and on its
+ * detail heading: the authored primary sense of its primary reading, plus the number of further
+ * senses. Only records outside the reviewed handoff use the conservative fallback grouping.
  */
 export function characterLead(glyph: string, pinyin: string, meaning: string): { lead: string; more: number; full: string } {
   const full = characterMeaning(glyph, pinyin, meaning);
