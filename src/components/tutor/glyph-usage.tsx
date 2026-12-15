@@ -76,9 +76,9 @@ function useFallbackExample(recordId: string, enabled: boolean, lessonEnabled: b
   return enabled && loaded?.recordId === recordId ? loaded : null;
 }
 
-/** Character parents come from lazily loaded BabelStone G-source trees; Component parents
- * additionally use recorded Hanzi decompositions. Both are exact membership, never shape
- * similarity: 杲 finds 桌 through BabelStone, while component 卓 finds it through Hanzi. */
+/** Character parents come from lazily loaded BabelStone G-source trees, excluding
+ * coverage of the exact-glyph Component record. Components also use Hanzi trees:
+ * 杲 finds 桌 through BabelStone, while component 卓 finds it through Hanzi. */
 export function useGSourceParents(entry: LibraryEntry, kind: LibraryKind | null, includeTraditional: boolean, catalogVersion: number, displayedForms?: string[]): LibraryEntry[] | null {
   const [parents, setParents] = useState<LibraryEntry[] | null>(null);
   // Only grouped-card availability includes displayed variants. Detail callers omit
@@ -93,6 +93,13 @@ export function useGSourceParents(entry: LibraryEntry, kind: LibraryKind | null,
     if (kind !== 'Components' && kind !== 'Characters') { setParents(null); return; }
     let cancelled = false;
     setParents(null);
+    // The exact-glyph Component list includes every BabelStone parent plus Hanzi
+    // parents, so it covers the entire Character list. Skip that duplicate lookup
+    // (木), but never borrow a variant/family identity to suppress a rare case (杲).
+    if (kind === 'Characters' && libraryEntries('Components').some(component => component.hanzi === entry.hanzi)) {
+      setParents([]);
+      return;
+    }
     const characters = libraryEntries('Characters');
     Promise.all(subjects.map(async subject => [
       ...await glyphParentCharactersGSource(subject, characters, includeTraditional),

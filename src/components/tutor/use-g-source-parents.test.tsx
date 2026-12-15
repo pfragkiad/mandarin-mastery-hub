@@ -12,19 +12,21 @@ const records = vi.hoisted(() => {
   const zhuo = { id: 'Components:卓', hanzi: '卓', pinyin: 'zhuó', meaning: 'profound', note: '' } as LibraryEntry;
   const gao = { id: 'Characters:杲', hanzi: '杲', pinyin: 'gǎo', meaning: 'bright sun', note: '' } as LibraryEntry;
   const zhuoCharacter = { ...zhuo, id: 'Characters:卓' } as LibraryEntry;
+  const wood = { id: 'Components:木', hanzi: '木', pinyin: 'mù', meaning: 'wood', note: '' } as LibraryEntry;
+  const woodCharacter = { ...wood, id: 'Characters:木' } as LibraryEntry;
   const table = {
     id: 'Characters:桌', hanzi: '桌', pinyin: 'zhuō', meaning: 'table', note: '',
     decomposition: { root: { glyph: '⿱', position: 'root', children: [{ glyph: '卓', position: 'top' }, { glyph: '木', position: 'bottom' }] }, source: 'recorded', status: 'recorded' },
   } as LibraryEntry;
-  return { grass, variant, flower, zhuo, zhuoCharacter, gao, table };
+  return { grass, variant, flower, zhuo, zhuoCharacter, wood, woodCharacter, gao, table };
 });
 vi.mock('@/lib/character-library', async original => ({
   ...await original<typeof import('@/lib/character-library')>(),
-  libraryEntries: (kind: string) => kind === 'Components' ? [records.grass, records.variant, records.zhuo] : [records.flower, records.table, records.gao],
+  libraryEntries: (kind: string) => kind === 'Components' ? [records.grass, records.variant, records.zhuo, records.wood] : [records.flower, records.table, records.gao],
 }));
 vi.mock('@/lib/glyph-usage', async original => ({
   ...await original<typeof import('@/lib/glyph-usage')>(),
-  glyphParentCharactersGSource: vi.fn(async (entry: LibraryEntry) => entry.hanzi === '艹' ? [records.flower] : entry.hanzi === '杲' ? [records.table] : []),
+  glyphParentCharactersGSource: vi.fn(async (entry: LibraryEntry) => entry.hanzi === '艹' ? [records.flower] : entry.hanzi === '杲' || entry.hanzi === '木' ? [records.table] : []),
 }));
 
 describe('recorded parent-character availability', () => {
@@ -47,5 +49,13 @@ describe('recorded parent-character availability', () => {
   it('does not duplicate a component’s Hanzi parents onto its Characters record', async () => {
     const { result } = renderHook(() => useGSourceParents(records.zhuoCharacter, 'Characters', true, 0));
     await waitFor(() => expect(result.current).toEqual([]));
+  });
+  it('excludes 木’s BabelStone parents already covered by its exact Component record', async () => {
+    const { result } = renderHook(() => useGSourceParents(records.woodCharacter, 'Characters', true, 0));
+    await waitFor(() => expect(result.current).toEqual([]));
+  });
+  it('retains 木’s parents on the Component record, deduplicated across both sources', async () => {
+    const { result } = renderHook(() => useGSourceParents(records.wood, 'Components', true, 0));
+    await waitFor(() => expect(result.current?.map(row => row.id)).toEqual(['Characters:桌']));
   });
 });

@@ -1377,3 +1377,6 @@
 
 ## Wrapped reading badges (2026-12-15)
 - [x] Move pinyin/audio and translation together below Hanzi when +N readings wraps; shared small-card fitting, width recovery, wide/narrow browser checks and focused tests.
+
+## Nonduplicate Character parents (2026-12-15)
+- [x] Exclude parent characters already covered by the exact-glyph Component list; verified 木 hides its duplicate tab while 杲 → 桌 and component 卓 → 桌 remain available in the browser; 41 focused tests pass.
