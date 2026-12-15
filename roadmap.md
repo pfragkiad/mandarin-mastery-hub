@@ -1,4 +1,5 @@
 # Current request
+- [x] Built `meaning-label-pill-review.md` listing all 81 recorded parenthesised meaning-label candidates exactly once, with recorded examples and blank pill/prose decisions; marked the four-word rule as temporary and verified counts/display statuses.
 - [x] Replaced the 40-character usage-label pill limit with a four-word limit; "(when used before a noun of location)" and other longer labels render as italic parenthesised prose on cards and in All readings.
 - [x] Audited all recorded meaning labels: four exceed four words, two were already prose, and the two remaining cases now follow the rule; 65 focused tests pass and the 尽 card and All meanings are browser-verified with no page errors.
 - [x] Reran duplicate Component-parent suppression and exact declared-Radical tests alongside decomposition priority; no duplicate/incorrect membership introduced.
