@@ -138,7 +138,7 @@ export function ReadingMeanings({ items, sourceItems = [], speaker, className, t
     }
     return <Accordion type="multiple" {...(expandSingle && rows.length === 1 && rows[0] ? { defaultValue: [rows[0].id] } : {})} className="reading-meanings readings-popup-list">
       {header}
-      {rows.map(row => {
+      {rows.map((row, rowIndex) => {
         // Senses are a display grouping of the recorded glosses; each gloss keeps its own
         // exact pointer link, and a pronunciation note follows its sense as a chip.
         // The designated primary reading is marked so the learner can see which row a card's
@@ -162,7 +162,7 @@ export function ReadingMeanings({ items, sourceItems = [], speaker, className, t
         };
         const first = row.senses[0];
         const translationLabel = `Translations for ${row.reading}${row.usage === 'cantonese' ? ' (Cantonese)' : ''}`;
-        return <AccordionItem value={row.id} className={`reading-meaning reading-accordion-item${row.usage ? ` reading-${row.usage}` : ''}`} key={row.id}>
+        return <AccordionItem value={row.id} className={`reading-meaning reading-accordion-item${rowIndex % 2 === 1 ? ' reading-section-alternate' : ''}${row.usage ? ` reading-${row.usage}` : ''}`} key={row.id}>
           {/* Each reading heads its own list: pinyin, exact audio, then the Primary label.
               Speakers remain outside the meaning-expansion trigger. */}
           <span className="reading-meaning-label"><span className="reading-meaning-reading"><span className="pinyin" lang="zh-Latn-pinyin">{row.reading}</span>{speaker?.(row.reading)}{isPrimary && <span lang="en" className="word-hsk-id phrase-style-pill translation-qualifier primary-reading-pill">Primary</span>}</span></span>

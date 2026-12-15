@@ -7257,7 +7257,7 @@ html:root .reading-meanings :is(.reading-meaning-label, .reading-meaning-reading
 html:root .more-readings-badge { flex: none; align-self: center; padding: 0 7px; border: 1px solid var(--border); border-radius: 999px; color: var(--muted-foreground); font-family: var(--font-sans, inherit); font-size: var(--card-pill-size); font-weight: var(--card-pill-weight); line-height: var(--card-pill-line); letter-spacing: 0; white-space: nowrap; }
 
 /* All readings shares existing form tokens. Each exact reading has a pinyin/audio header
-   above its numbered meanings; playback stays independent of meaning expansion. */
+   beside its numbered meanings on wide forms and above them on narrow forms. */
 html:root button.more-readings-badge.more-readings-badge[data-ui-button] { height: auto; min-height: 0; padding: 2px 9px; font-size: var(--card-pill-size) !important; line-height: var(--card-pill-line); border-radius: var(--form-radius); }
 .readings-form { --readings-action-size: 36px; width: min(560px, calc(100vw - 32px)); max-height: min(75dvh, var(--radix-popover-content-available-height, 75dvh)); overflow-y: auto; overflow-x: hidden; padding: 18px; border-radius: var(--form-radius); background: var(--card); color: var(--foreground); box-shadow: var(--shadow-popover); container-type: inline-size; }
 /* Natural-size readings popup: only the title drags; long content scrolls vertically. */
@@ -7271,18 +7271,19 @@ html:root button.more-readings-badge.more-readings-badge[data-ui-button] { heigh
 .readings-sheet { width: 100%; max-height: 80dvh; border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
 /* Both titles use the meaning text's font; the two-class pair beats SheetTitle's utilities. */
 .readings-form.readings-sheet > h2 { font-family: var(--font-sans); font-size: var(--small-card-meaning-size); line-height: var(--small-card-meaning-line); font-weight: 600; }
-.readings-popup-list { --reading-row-height: 36px; --reading-entry-inset: 0px; grid-template-columns: minmax(0, 1fr); row-gap: 0; min-width: 0; margin: 10px 0 0; }
-/* Full-width reading bands keep their dividers; their header and numbered
-   list now share one left edge rather than squeezing meanings beside the audio controls. */
-.readings-popup-list .reading-meaning { grid-column: 1; grid-template-columns: minmax(0, 1fr); row-gap: 8px; align-items: start; padding: 10px var(--reading-entry-inset); }
+.readings-popup-list { --reading-row-height: 36px; grid-template-columns: max-content minmax(0, 1fr); column-gap: var(--pronunciation-group-gap); row-gap: 0; min-width: 0; margin: 10px 0 0; }
+/* Original wide alignment: the complete pronunciation group sits at the left and the
+   numbered meanings start beside it on the same first line. Keep zero inset so no band
+   can create horizontal overflow; narrow forms retain the later stacked arrangement. */
+.readings-popup-list .reading-meaning { grid-column: 1 / -1; grid-template-columns: subgrid; row-gap: 0; align-items: start; padding: 10px 0; }
 .readings-popup-list .reading-meaning + .reading-meaning { border-top: 1px solid var(--border); }
-.readings-popup-list .reading-meaning-label { grid-column: 1; grid-row: 1; display: flex; justify-content: flex-start; padding-left: calc(3ch + 12px); }
+.readings-popup-list .reading-meaning-label { grid-column: 1; grid-row: 1; display: flex; justify-content: flex-start; padding-left: 0; }
 .readings-popup-list .reading-meaning-reading { display: flex; flex: 0 1 auto; flex-wrap: wrap; justify-content: flex-start; gap: var(--pronunciation-group-gap); }
 /* Pinyin, audio and Primary centre together on the header, independent of meaning height. */
 .readings-popup-list .reading-meaning-reading > .pinyin { display: flex; align-items: center; min-height: var(--reading-row-height); white-space: nowrap; }
-.readings-popup-list .reading-single-sense { grid-column: 1; grid-row: 2; min-width: 0; display: grid; grid-template-columns: 3ch minmax(0, 1fr); gap: 12px; padding: 0; }
+.readings-popup-list .reading-single-sense { grid-column: 2; grid-row: 1; min-width: 0; display: grid; grid-template-columns: 3ch minmax(0, 1fr); gap: 12px; padding: calc((var(--reading-row-height) - 1lh) / 2) 0 calc((var(--reading-row-height) - 1lh) / 2) 8px; }
 /* The final fixed track shares the Close button's axis, even when preview text wraps. */
-html:root button.reading-translation-trigger.reading-translation-trigger { display: grid; grid-template-columns: minmax(0, 1fr) auto var(--readings-action-size); align-items: start; width: 100%; min-width: 0; height: auto; min-height: 0; padding: 0; gap: 8px; font-size: inherit !important; line-height: inherit; font-weight: inherit; text-align: left; white-space: normal; text-decoration: none; }
+html:root button.reading-translation-trigger.reading-translation-trigger { display: grid; grid-template-columns: minmax(0, 1fr) auto var(--readings-action-size); align-items: start; width: 100%; min-width: 0; height: auto; min-height: 0; padding: calc((var(--reading-row-height) - 1lh) / 2) 0 calc((var(--reading-row-height) - 1lh) / 2) 8px; gap: 8px; font-size: inherit !important; line-height: inherit; font-weight: inherit; text-align: left; white-space: normal; text-decoration: none; }
 .reading-translation-trigger > .reading-first-sense { min-width: 0; display: grid; grid-template-columns: 3ch minmax(0, 1fr); gap: 12px; }
 /* The count keeps one place on every row: its own track beside the chevron, centred on the
    first line. The closed preview is clamped so a long first sense never pushes it around. */
@@ -7291,15 +7292,29 @@ html:root button.reading-translation-trigger.reading-translation-trigger { displ
 .reading-translation-trigger > svg { grid-column: 3; justify-self: center; align-self: start; margin-top: calc((1lh - 14px) / 2); width: 14px; height: 14px; }
 /* The count only announces hidden senses; once they are listed it would repeat them. */
 .reading-translation-trigger[data-state='open'] .reading-more-senses { display: none; }
-.reading-accordion-item { border: 0; }
-.reading-accordion-item > h3 { grid-column: 1; grid-row: 2; min-width: 0; margin: 0; padding: 0; font-size: inherit; font-weight: inherit; }
-.reading-accordion-item > [role='region'] { grid-column: 1; grid-row: 3; min-width: 0; }
-.reading-translation-content { padding: 0 0 4px; }
+.reading-accordion-item { border: 0; background: color-mix(in oklab, var(--foreground) 2%, transparent); }
+.reading-accordion-item.reading-section-alternate { background: color-mix(in oklab, var(--foreground) 5%, transparent); }
+.reading-accordion-item > h3 { grid-column: 2; grid-row: 1; min-width: 0; margin: 0; padding: 0; font-size: inherit; font-weight: inherit; }
+.reading-accordion-item > [role='region'] { grid-column: 2; grid-row: 2; min-width: 0; }
+.reading-translation-content { padding: 2px calc(var(--readings-action-size) + 8px) 4px 8px; }
 /* Metadata belongs to the translation text, not its reserved sense-number column.
    Recorded notes (alternative-reading references, pronunciation notes) read as quiet grey. */
-.reading-translation-metadata { grid-column: 1; grid-row: 4; min-width: 0; padding-left: calc(3ch + 12px); color: var(--muted-foreground); }
-/* A reference-only reading has no numbered meanings or expander: do not reserve their rows. */
-.readings-popup-list .reading-accordion-item:not(:has(.reading-first-sense)) > .reading-translation-metadata { grid-row: 2; }
+.reading-translation-metadata { grid-column: 2; grid-row: 3; min-width: 0; padding-left: calc(8px + 3ch + 12px); color: var(--muted-foreground); }
+/* Single and reference-only rows have no expanded-content track above their notes. */
+.readings-popup-list .reading-accordion-item:not(:has(h3)) > .reading-translation-metadata { grid-row: 2; }
+@container (max-width: 440px) {
+  .readings-popup-list { grid-template-columns: minmax(0, 1fr); }
+  .readings-popup-list .reading-meaning:not(.readings-overview) { grid-template-columns: minmax(0, 1fr); row-gap: 8px; }
+  .readings-popup-list .reading-meaning-label { grid-column: 1; grid-row: 1; padding-left: calc(3ch + 12px); }
+  .reading-accordion-item > h3 { grid-column: 1; grid-row: 2; }
+  .readings-popup-list .reading-single-sense { grid-column: 1; grid-row: 2; padding: 0; }
+  html:root button.reading-translation-trigger.reading-translation-trigger { padding: 0; }
+  .reading-accordion-item > [role='region'] { grid-column: 1; grid-row: 3; }
+  .reading-translation-content { padding: 0 0 4px; }
+  .reading-translation-metadata { grid-column: 1; grid-row: 4; padding-left: calc(3ch + 12px); }
+  .readings-popup-list .reading-accordion-item:has(.reading-single-sense) > .reading-translation-metadata { grid-row: 3; }
+  .readings-popup-list .reading-accordion-item:not(:has(.reading-first-sense)) > .reading-translation-metadata { grid-row: 2; }
+}
 .translation-senses { margin: 0; padding: 0; list-style: none; font-size: var(--small-card-meaning-size); line-height: var(--small-card-meaning-line); }
 .translation-senses > li { display: grid; grid-template-columns: 3ch minmax(0, 1fr); gap: 12px; margin-block: 10px; text-align: left; }
 .translation-sense-number { text-align: center; align-self: start; font-variant-numeric: tabular-nums; color: var(--muted-foreground); }
@@ -7346,10 +7361,10 @@ html:root .dictionary-example-heading .meaning-reading.example-pinyin-row { disp
    the accent bar. */
 .readings-popup-list .reading-meaning.readings-overview { grid-template-columns: calc(3ch + 12px) minmax(0, 1fr); column-gap: 0; row-gap: 0; margin-bottom: 10px; background: var(--background); box-shadow: inset 3px 0 0 var(--primary); }
 .readings-popup-list .reading-meaning.readings-overview + .reading-meaning { border-top: 0; }
-.readings-overview-label { grid-column: 2; margin-bottom: 6px; }
-.readings-popup-list .readings-overview-text { grid-column: 2; display: block; }
+.readings-overview-label { grid-column: 2; grid-row: 1; margin-bottom: 6px; }
+.readings-popup-list .readings-overview-text { grid-column: 2; grid-row: 2; display: block; }
 .readings-overview-text > .translation-sense-number { display: none; }
-@container (max-width: 440px) { .readings-popup-list .readings-overview-text { grid-row: auto; } }
+@container (max-width: 440px) { .readings-popup-list .readings-overview-text { grid-row: 2; } }
 .readings-overview-label { color: var(--muted-foreground); font-size: var(--card-pill-size); font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
 /* Sound chart: secondary-reading marker + readings form under the translation, clickable
    above the card-wide link; the switch sits above the character grid. */

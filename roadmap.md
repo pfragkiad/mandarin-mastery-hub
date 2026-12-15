@@ -1,4 +1,6 @@
 # Current request
+- [x] Restore the original side-by-side reading/meaning alignment without changing the approved typography or content.
+- [x] Add subtle alternating grey backgrounds per reading section, stable during expansion.
 - [x] Show "possessive particle" as a pill in the reviewed readings form.
 - [x] Refine stacked examples: larger Hanzi, bare pinyin, unquoted translations, closing parenthesis after translation, and grey upright parenthetical explanations.
 - [x] Remove parentheses from standalone explanatory notes; keep them grey/upright and leave translation-internal parentheses unchanged.
