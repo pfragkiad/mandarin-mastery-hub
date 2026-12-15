@@ -49,7 +49,7 @@ function LessonSearchForm({ q, scope, onApply }: { q: string; scope: string | un
   const applied = { q, scope: scope ?? '' };
   const label = lessonScopeLabel(scope);
   return <div className="lesson-search">
-    <DraftFilterForm searchKey="q" searchModeKey="scope" applied={applied} active={q.trim() !== ''} count={0} showCount={false}
+    <DraftFilterForm historyScope="lessons" searchKey="q" searchModeKey="scope" applied={applied} active={q.trim() !== ''} count={0} showCount={false}
       onApply={onApply} onClear={() => { const empty = { q: '', scope: '' }; onApply(empty); return empty; }}
       chips={q.trim() && label ? [{ label, clear: { scope: '' } }] : []}
       filterFields={({ draft, patch }) => <FilterSelect ariaLabel="Search in" value={draft.scope} onValueChange={scope => patch({ scope })} items={[{ value: '', label: 'All lessons' }, ...lessonScopes.map(s => ({ value: s.id, label: s.label }))]} />}>

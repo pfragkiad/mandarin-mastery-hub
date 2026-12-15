@@ -6,6 +6,7 @@ import { Sheet, SheetContent, SheetTitle } from '@/components/ui/sheet';
 import { useSmallLibraryScreen } from './use-small-library-screen';
 import { SavedFilterRow, SavedFilterToggle, type SavedFilter } from './saved-filter';
 import { normalizeHanziWhitespace } from '@/lib/hanzi-whitespace';
+import { RecentSearches, useRecentSearches } from './recent-searches';
 
 /** Dashed-outline filter toggle shared by "+ lower ranks", "+ fewer strokes", and "Hide radicals". */
 export function FilterWideningToggle({ active, onToggle, label, title }: { active: boolean; onToggle: () => void; label: string; title: string }) {
@@ -97,8 +98,11 @@ export function FilterForm({ children, onApply, onReset, onClear, count, changed
  * cheap result sets such as the Sound chart's syllables), every edit — keystrokes included —
  * applies synchronously with no wait cursor or frame delay, so the applied value catches
  * up before the next keystroke and the draft-sync effect never rolls typing back. */
-export function DraftFilterForm<T extends object>({ applied, active, count, onApply, onClear, autoApply: autoApplyProp = false, live = false, showCount = true, resetLabel, clearPlacement = 'actions', children, filterFields, chips = [], searchKey, searchModeKey, saved }: { applied: T; active: boolean; count: number; onApply: (draft: T) => void; onClear: () => T; autoApply?: boolean; live?: boolean; showCount?: boolean; resetLabel?: string; /** 'heading' lets a section heading (the games' "Filters" line) carry the clear-all instead of the action row. */ clearPlacement?: FilterClearPlacement; children: (controls: ReturnType<typeof useDraftFilters<T>>) => ReactNode; filterFields?: (controls: ReturnType<typeof useDraftFilters<T>>) => ReactNode; chips?: { label: string; clear: Partial<T> }[]; /** Text field cleared by the phone search-box X (only the text; other filters and search modes stay). */ searchKey?: keyof T; /** Search-mode field (Pinyin/Exact) that alone never offers Apply while the search text is empty. */ searchModeKey?: keyof T; /** Saved-only browsing: an immediate toggle (never drafted) after the dropdowns, beside the phone Filters button and first in its drawer. */ saved?: SavedFilter }) {
+export function DraftFilterForm<T extends object>({ applied, active, count, onApply, onClear, autoApply: autoApplyProp = false, live = false, showCount = true, resetLabel, clearPlacement = 'actions', children, filterFields, chips = [], searchKey, searchModeKey, saved, historyScope }: { applied: T; active: boolean; count: number; onApply: (draft: T) => void; onClear: () => T; autoApply?: boolean; live?: boolean; showCount?: boolean; resetLabel?: string; /** 'heading' lets a section heading (the games' "Filters" line) carry the clear-all instead of the action row. */ clearPlacement?: FilterClearPlacement; children: (controls: ReturnType<typeof useDraftFilters<T>>) => ReactNode; filterFields?: (controls: ReturnType<typeof useDraftFilters<T>>) => ReactNode; chips?: { label: string; clear: Partial<T> }[]; /** Text field cleared by the phone search-box X (only the text; other filters and search modes stay). */ searchKey?: keyof T; /** Search-mode field (Pinyin/Exact) that alone never offers Apply while the search text is empty. */ searchModeKey?: keyof T; /** Saved-only browsing: an immediate toggle (never drafted) after the dropdowns, beside the phone Filters button and first in its drawer. */ saved?: SavedFilter; /** Independent cookie identity for this grid's submitted searches. */ historyScope?: string }) {
   const controls = useDraftFilters(applied);
+  const history = useRecentSearches(historyScope);
+  const applyDraft = (draft: T) => { if (searchKey) history.remember(String(draft[searchKey] ?? '')); onApply(draft); };
+  const recent = historyScope && searchKey ? <RecentSearches terms={history.terms} onSelect={term => controls.setDraft(previous => ({ ...previous, [searchKey]: term }))}/> : null;
   const formRef = useRef<HTMLFormElement>(null);
   const autoApply = autoApplyProp || live;
   const small = useSmallLibraryScreen();
@@ -112,11 +116,11 @@ export function DraftFilterForm<T extends object>({ applied, active, count, onAp
   useWaitCursor(autoApply && pending);
   // Auto-submit an edit with the same painted-wait-cursor pattern as FilterForm's Apply.
   const submit = (draft: T) => {
-    if (live) { onApply(draft); return; }
-    if (typeof requestAnimationFrame !== 'function') { startTransition(() => onApply(draft)); return; }
+    if (live) { applyDraft(draft); return; }
+    if (typeof requestAnimationFrame !== 'function') { startTransition(() => applyDraft(draft)); return; }
     startTransition(async () => {
       await new Promise<void>(resolve => requestAnimationFrame(() => requestAnimationFrame(() => resolve())));
-      startTransition(() => onApply(draft));
+      startTransition(() => applyDraft(draft));
     });
   };
   // In auto-apply mode patch/setDraft submit their merged values instead of only drafting.
@@ -147,10 +151,10 @@ export function DraftFilterForm<T extends object>({ applied, active, count, onAp
   };
   // The same isolated drafts feed either desktop fields or a phone sheet.
   if (small && filterFields) return <div className="mobile-library-filters">
-    <form ref={formRef} className="filter-bar shared-filter-form" aria-label="Search filters" onSubmit={event => { event.preventDefault(); submit(controls.draft); }}>{children(renderControls)}{(changed || draftSearch || appliedSearch) && <span className="mobile-search-actions">{changed && <Button type="submit" variant="ghost" size="sm" disabled={pending}><Check/>Apply</Button>}{changed && resetLabel && <Button type="button" variant="ghost" size="sm" disabled={pending} onClick={() => controls.setDraft(applied)}><RotateCcw/>{resetLabel}</Button>}{(draftSearch || appliedSearch) && <Button type="button" variant="ghost" size="icon" className="close-x" disabled={pending} aria-label="Clear search" title="Clear search" onClick={clearSearch}><X/></Button>}</span>}</form>
+    <form ref={formRef} className="filter-bar shared-filter-form" aria-label="Search filters" onSubmit={event => { event.preventDefault(); submit(controls.draft); }}>{children(renderControls)}{recent}{(changed || draftSearch || appliedSearch) && <span className="mobile-search-actions">{changed && <Button type="submit" variant="ghost" size="sm" disabled={pending}><Check/>Apply</Button>}{changed && resetLabel && <Button type="button" variant="ghost" size="sm" disabled={pending} onClick={() => controls.setDraft(applied)}><RotateCcw/>{resetLabel}</Button>}{(draftSearch || appliedSearch) && <Button type="button" variant="ghost" size="icon" className="close-x" disabled={pending} aria-label="Clear search" title="Clear search" onClick={clearSearch}><X/></Button>}</span>}</form>
     <div className="mobile-filter-actions"><Button variant="outline" size="sm" onClick={() => setSheetOpen(true)}><SlidersHorizontal/>Filters{chips.length > 0 && <span className="mobile-filter-count">{chips.length}</span>}</Button>{saved && <SavedFilterToggle {...saved}/>}{chips.map(chip => <Button key={chip.label} variant="ghost" size="sm" className="mobile-state-chip" aria-label={`Remove ${chip.label} filter`} onClick={() => { const next = { ...applied, ...chip.clear }; controls.setDraft(next); submit(next); }}>{chip.label}<X/></Button>)}</div>
     <Sheet open={sheetOpen} onOpenChange={setSheetOpen}><SheetContent side="bottom" className="library-control-sheet" aria-describedby={undefined}><SheetTitle>Filters</SheetTitle><div className="library-sheet-fields">{saved && <SavedFilterRow {...saved}/>}{filterFields(renderControls)}</div>{/* The actions row is always rendered with a reserved button height, so Apply,
       Reset and Clear appearing after an edit never resize the sheet or shift its fields. */}<div className="library-sheet-actions">{active && <Button variant="ghost" disabled={pending} onClick={() => { controls.setDraft(onClear()); setSheetOpen(false); }}><X/>Clear filters</Button>}{changed && <Button disabled={pending} onClick={() => { submit(controls.draft); setSheetOpen(false); }}><Check/>Apply</Button>}{changed && resetLabel && <Button variant="ghost" disabled={pending} onClick={() => controls.setDraft(applied)}><RotateCcw/>{resetLabel}</Button>}</div></SheetContent></Sheet>
   </div>;
-  return <FilterForm count={count} showCount={showCount} {...(resetLabel ? { resetLabel } : {})} clearPlacement={clearPlacement} active={active} changed={changed} autoApply={autoApply} onApply={() => onApply(controls.draft)} onReset={() => controls.setDraft(applied)} onClear={() => controls.setDraft(onClear())}>{children(renderControls)}{filterFields?.(renderControls)}{saved && <SavedFilterToggle {...saved}/>}</FilterForm>;
+  return <FilterForm count={count} showCount={showCount} {...(resetLabel ? { resetLabel } : {})} clearPlacement={clearPlacement} active={active} changed={changed} autoApply={autoApply} onApply={() => applyDraft(controls.draft)} onReset={() => controls.setDraft(applied)} onClear={() => controls.setDraft(onClear())}>{children(renderControls)}{recent}{filterFields?.(renderControls)}{saved && <SavedFilterToggle {...saved}/>}</FilterForm>;
 }

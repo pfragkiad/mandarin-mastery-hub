@@ -1,0 +1,30 @@
+import { beforeEach, describe, expect, it } from 'vitest';
+import { readRecentSearches, recentSearchCookie, rememberSearch } from './recent-searches';
+
+beforeEach(() => { for (const part of document.cookie.split(';')) document.cookie = `${part.split('=')[0]?.trim() ?? ''}=; Path=/; Max-Age=0`; });
+describe('recent search cookies', () => {
+  it('keeps exactly the last 10 submitted searches newest first', () => {
+    for (let index = 1; index <= 12; index++) rememberSearch('Characters', `search ${index}`);
+    expect(readRecentSearches('Characters')).toEqual(['search 12', 'search 11', 'search 10', 'search 9', 'search 8', 'search 7', 'search 6', 'search 5', 'search 4', 'search 3']);
+  });
+  it('keeps each grid and global search independent', () => {
+    rememberSearch('Characters', '了'); rememberSearch('Components', '木'); rememberSearch('word', '学生'); rememberSearch('global', 'water');
+    expect(readRecentSearches('Characters')).toEqual(['了']);
+    expect(readRecentSearches('Components')).toEqual(['木']);
+    expect(readRecentSearches('word')).toEqual(['学生']);
+    expect(readRecentSearches('global')).toEqual(['water']);
+  });
+  it('moves repeats to the front without duplicates and ignores empty queries', () => {
+    rememberSearch('global', 'water'); rememberSearch('global', '火'); rememberSearch('global', ' water '); rememberSearch('global', '  ');
+    expect(readRecentSearches('global')).toEqual(['water', '火']);
+  });
+  it('reads persisted Unicode terms and tolerates malformed cookies', () => {
+    rememberSearch('Characters', 'liǎo 了'); expect(readRecentSearches('Characters')).toEqual(['liǎo 了']);
+    document.cookie = `${recentSearchCookie('global')}=%broken; Path=/`;
+    expect(readRecentSearches('global')).toEqual([]);
+  });
+  it('does not replace history with a query larger than a cookie', () => {
+    rememberSearch('global', 'water'); rememberSearch('global', '了'.repeat(1000));
+    expect(readRecentSearches('global')).toEqual(['water']);
+  });
+});

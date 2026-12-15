@@ -242,7 +242,7 @@ export function PinyinChart({ data, player, filters, selected, tone: requestedTo
           and the other dropdown (chartFilterOptions over 407 syllables, cheap to recompute). */}
       {/* Applying a toned search (ma1) that leaves one exact tile also selects that syllable
           and tone, as a grid click would (fresh Back trail, no sound plays by itself). */}
-      <DraftFilterForm searchKey="q" applied={filters} active={active} count={visible.length} onApply={f => {
+      <DraftFilterForm historyScope="sound-chart" searchKey="q" applied={filters} active={active} count={visible.length} onApply={f => {
         const next = sorted.filter(s => matchesSyllable(s, f.q) && matchesInitial(s, f.initial) && matchesFinal(s, f.final));
         const pick = directSoundMatch(next, f.q) ?? undefined;
         if (pick && (pick.base !== selected || pick.tone !== tone)) { player.stop(); soundTrail.clear(); }
