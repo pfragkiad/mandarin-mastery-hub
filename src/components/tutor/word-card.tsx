@@ -359,7 +359,8 @@ export function WordCard({ word, rowList = false, list = false, initiallyOpen = 
   // List shows this exact word entry's complete translation, never another reading's senses.
   const trimmedMeaning = useSenseTrim(bodyRef, rowList ? '' : leading.lead);
   const cardMeaning = rowList ? word.meaning : trimmedMeaning;
-  useSideFit(bodyRef, true, [word.hanzi, idiomTraditional, word.pinyin, word.meaning, preferences.pinyin, preferences.meaning, preferences.font], { shrinkText: true, rowSync: true });
+  // List wraps independently of the grid's two-line fit and never shrinks its full reading.
+  useSideFit(bodyRef, !rowList, [word.hanzi, idiomTraditional, word.pinyin, word.meaning, preferences.pinyin, preferences.meaning, preferences.font], { shrinkText: true, rowSync: true });
   // The HSK, Radical, Traditional and phrase-style pills come from WordIdentityPills, shared with the detail card.
   // One-character words that are sourced radicals (八, 门) share their Characters card's gold
   // ink and Radical #N pill (card-ink.ts wordInk/wordRadicalNumber, the one central rule).

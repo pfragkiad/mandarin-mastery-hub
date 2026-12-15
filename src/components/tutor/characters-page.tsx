@@ -596,7 +596,8 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
   const plainMeaning = !pointerLines && formMeanings.length <= 1;
   const trimmedMeaning = useSenseTrim(tileRef, plainMeaning && !rowList ? tileMeaning : '');
   const cardMeaningText = plainMeaning ? <MeaningText text={rowList ? tileMeaning : trimmedMeaning} qualifierPills="senses"/> : meaningText;
-  useSideFit(tileRef, !pairedReadings, [tileMeaning, displayedForms.length, sourceVariants.length, preferences.font, preferences.pinyin, preferences.meaning, preferences.includeTraditional], { shrinkText: true, rowSync: true });
+  // List has its own wrapping tracks; the grid's stacked attribute would move pinyin onto Hanzi.
+  useSideFit(tileRef, !rowList && !pairedReadings, [tileMeaning, displayedForms.length, sourceVariants.length, preferences.font, preferences.pinyin, preferences.meaning, preferences.includeTraditional], { shrinkText: true, rowSync: true });
   // A row too narrow for its labels gets two attempts before it drops one onto a second line:
   // first the gold Radical pill's abbreviated "Rad. #N", then a smaller header font
   // (use-card-top-row-fit.ts).

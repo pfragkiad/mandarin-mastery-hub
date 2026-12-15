@@ -1,4 +1,6 @@
 # Current request
+- [x] Fix List reading/meaning wrapping as the available row width decreases, preserving the action columns; verified both libraries at 1809/1352/1282px and in a 620px container.
+- [x] Limit List translations to four lines with ellipses; retain the exact selected reading and full detail text. Browser-verified ellipses on 的; 21 shared-card tests pass.
 - [x] Unified every detail/form/menu/quick-card dismissal X through the original detail-form CloseButton; removed competing hint/readings/menu sizes and styles while preserving placement and actions. All 73 focused tests pass; browser-verified matching detail/search/readings/narrow-sheet buttons and successful dismissal with no page errors.
 - [x] Remembered the last 10 submitted search terms in separate first-party cookies per searchable library grid and global search; shared Recent searches menus draft selected terms for Apply. Verified reload persistence, global/grid isolation and narrow screens in the browser, with focused tests.
 - [x] Marked the primary reading in the All readings form with a green "Primary" pill in that row's pinyin column; 14 focused tests pass and the 了 form is browser-verified with all translations sharing one left edge.
