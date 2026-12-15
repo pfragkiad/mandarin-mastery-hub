@@ -1459,3 +1459,5 @@
 - [x] Double the form title and each reading's pinyin as reading titles; keep meanings at the ordinary size.
 - [x] Render recorded notes (alternative-reading references, pronunciation notes) in grey.
 - [x] Browser-verified 32px title/pinyin vs 16px meanings, grey notes, shared inset and no horizontal overflow in popup and bottom sheet; 17 readings tests pass.
+- [x] Restored the readings form title and each reading's pinyin to the ordinary meaning text size after the owner's doubling request; browser-verified popup and sheet.
+- [x] Make the "All readings"/"All meanings" title use the page titles' display font; verified popup and sheet.

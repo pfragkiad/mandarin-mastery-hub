@@ -26,6 +26,6 @@
 
 - Readings-only headers inset pinyin to the meaning text column and use the shared default audio gap without a reserved pinyin width; reference-only rows place metadata in row 2 to avoid phantom meaning/accordion tracks. Keep these styles shared by popup and sheet.
 
-- The readings form's own title and each reading's pinyin are headings at twice the meaning text size (--readings-heading-size on .readings-form), so the html:root prefix is required on the pinyin rule to outrank the shared `.reading-meanings` inherit rule; the sheet title needs the .readings-form.readings-sheet pair to outrank SheetTitle's utility classes. Recorded reading notes stay grey (muted foreground) on the metadata row.
+- The readings form's title and each reading's pinyin keep the ordinary meaning text size (--small-card-meaning-size); the owner doubled them once and asked for both restored, so do not re-enlarge them. The form's own title uses the page titles' display face (--font-display, weight 400) in both the popup heading and the sheet's SheetTitle, which needs the .readings-form.readings-sheet pair to beat its utility classes. Recorded reading notes stay grey (muted foreground) on the metadata row.
 
 - Reading accordion expansion changes content visibility only, never the row background; the separate Unihan overview retains its own styling.
