@@ -59,6 +59,23 @@ describe('four card tabs', () => {
 
 /** Owner rule: a card whose Usage tab has nothing to show opens Practice directly. */
 describe('empty Usage face', () => {
+  it('keeps 杲 Usage available for its recorded 桌 parent even before the selected body mounts', async () => {
+    const { render, screen, act } = await import('@testing-library/react');
+    const { useEmptyUsage } = await import('./card-view');
+    vi.useFakeTimers();
+    function Probe({ count }: { count: number }) {
+      const usage = useEmptyUsage('Characters:杲');
+      return <><div ref={usage.ref} hidden><div className="example-tabs"><button role="tab" disabled={count === 0} aria-disabled={count === 0}>In a character ({count})</button></div></div><output>{String(usage.empty)}</output></>;
+    }
+    try {
+      const { rerender } = render(<Probe count={0}/>);
+      act(() => { vi.advanceTimersByTime(1000); });
+      expect(screen.getByRole('status').textContent).toBe('true');
+      await act(async () => { rerender(<Probe count={1}/>); });
+      act(() => { vi.advanceTimersByTime(1000); });
+      expect(screen.getByRole('status').textContent).toBe('false');
+    } finally { vi.useRealTimers(); }
+  });
   it('ignores an all-empty example tab row and recovers when recorded usage arrives', async () => {
     const { render, screen, act } = await import('@testing-library/react');
     const { useEmptyUsage } = await import('./card-view');

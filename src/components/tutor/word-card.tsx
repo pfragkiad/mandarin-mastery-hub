@@ -230,7 +230,8 @@ export function WordDetailContent({ word, onNavigate, rankSource, guest }: { wor
     <CardViewTabs view={view} onChange={card.setView} usageEmpty={usageEmpty} decomposition etymology={cardEtymology.available}/>
     {/* Usage face only (Practice shows the writing card instead), framed like the Practice
         face so the shared character drawer below clearly sits outside both tabs. */}
-    {(view === 'details' || usageEmpty) && <div className="card-view-panel" ref={usage.ref} hidden={view !== 'details'}>
+    {/* Availability must keep observing the same panel while other faces are selected. */}
+    {<div className="card-view-panel" ref={usage.ref} hidden={view !== 'details'}>
     {/* Words always offer the phrase tab, even with no recorded
         example; a phrase is itself a sentence, so it shows the section only when one is recorded. */}
     <ExampleTabs key={word.id}>

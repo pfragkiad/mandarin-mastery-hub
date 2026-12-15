@@ -1371,3 +1371,6 @@
 
 ## Sound-specific main meaning (2026-12-14)
 - [x] Sound chart cards keep the exact sound being browsed and show that reading’s first/main meaning, including secondary readings, with the usual further-meaning pill; 乐 yuè shows “music” +1 meaning, never lè’s “happy” (browser and 21 targeted tests).
+
+## Character Usage availability (2026-12-15)
+- [x] Keep 杲’s recorded 桌 parent available while Draw/Decomposition is selected; shared Usage availability observes enabled tabs and late loading. Verified wide/narrow screens and 50 tests.

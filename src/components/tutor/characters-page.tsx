@@ -382,7 +382,9 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource, gues
     {(kind === 'Characters' || kind === 'Components') && !recall && <ComponentFormReference glyph={entry.hanzi}/>}
     {/* Usage face only (Practice shows the writing card instead), framed like the Practice
         face so the shared drawer below clearly sits outside both tabs. */}
-    {unified && (view === 'details' || usageEmpty) && <div className="card-view-panel" ref={usage.ref} hidden={view !== 'details'}>
+    {/* Keep exact usage sources mounted on every face: a late parent must be able to
+        re-enable Usage even while Draw or Decomposition is selected. */}
+    {unified && <div className="card-view-panel" ref={usage.ref} hidden={view !== 'details'}>
     {/* Context-dependent simplified/traditional associations keep separate cards; Related characters links them with the recorded explanation. */}
     {(kind === 'Characters' || kind === 'Components') && <RelatedWrittenForms glyph={entry.hanzi} kind={kind}/>}
     {/* Etymology audit notes belong to radical variant cards only (below the facts), never the family's main form. */}

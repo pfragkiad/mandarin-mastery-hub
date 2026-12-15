@@ -66,13 +66,16 @@ export function useEmptyUsage(key: string) {
       clearTimeout(timer);
       // An all-empty examples tab row is navigation, not usage content. Loading
       // placeholders still keep Usage available until the exact sources settle.
-      const content = Array.from(node.children).some(child => !child.classList.contains('example-tabs'));
+      // A settled nonempty tab is recorded usage even during its body’s commit.
+      // Do not confuse all-zero tab navigation with a real parent-character list.
+      const content = Array.from(node.children).some(child => !child.classList.contains('example-tabs'))
+        || node.querySelector('.example-tabs [role="tab"]:not(:disabled):not([aria-disabled="true"])') !== null;
       if (content) setEmpty(false);
       else timer = setTimeout(() => setEmpty(true), 400);
     };
     check();
     const observer = new MutationObserver(check);
-    observer.observe(node, { childList: true, subtree: true });
+    observer.observe(node, { childList: true, subtree: true, attributes: true, attributeFilter: ['disabled', 'aria-disabled'] });
     return () => { clearTimeout(timer); observer.disconnect(); };
   }, [node, key]);
   return { ref: setNode, empty };

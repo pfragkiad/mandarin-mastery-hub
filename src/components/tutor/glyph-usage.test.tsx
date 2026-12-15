@@ -43,6 +43,7 @@ beforeEach(() => {
 // Controlled catalogue: 鮮 is a Traditional character whose dictionary radical is 魚
 // and whose recorded breakdown contains the exact 魚 form (the family is multi-form).
 const catalogState = vi.hoisted(() => ({
+  table: { id: 'Characters:桌', hanzi: '桌', pinyin: 'zhuō', meaning: 'table', note: '' } as LibraryEntry,
   xian: {
     id: 'Characters:鮮', hanzi: '鮮', pinyin: 'xiān', meaning: 'fresh, new, delicious; rare, few',
     note: '17 strokes · 魚 radical', script: 'Traditional',
@@ -51,13 +52,14 @@ const catalogState = vi.hoisted(() => ({
 }));
 vi.mock('@/lib/character-library', async importOriginal => ({
   ...(await importOriginal<typeof import('@/lib/character-library')>()),
-  libraryEntries: (kind: string) => (kind === 'Characters' ? [catalogState.xian] : []),
+  libraryEntries: (kind: string) => (kind === 'Characters' ? [catalogState.xian, catalogState.table] : []),
 }));
 // Radical variants match through BabelStone direct-G trees; serve 鮮's recorded ⿰魚羊.
 vi.mock('@/lib/character-enrichment', async importOriginal => ({
   ...(await importOriginal<typeof import('@/lib/character-enrichment')>()),
   loadRecord: async (character: string) => character === '鮮'
     ? { comparison: { alternatives: [{ expression: '⿰魚羊', qualifiers: 'GHT', directG: true, virtualG: false }] } }
+    : character === '桌' ? { comparison: { alternatives: [{ expression: '⿱⺊杲', qualifiers: 'G', directG: true, virtualG: false }] } }
     : null,
 }));
 vi.mock('./workspace', () => ({
@@ -83,6 +85,14 @@ const langExample: CharacterHskExample = {
 const strokeForm: LibraryEntry = { id: 'Strokes:㇐', hanzi: '㇐', pinyin: '', meaning: 'Horizontal', note: 'Unicode stroke form', strokes: 1 };
 
 describe('Absent-record notes', () => {
+  it('loads 杲’s recorded 桌 parent while Draw is open and keeps Usage enabled', async () => {
+    routerSearch.value = { card: 'practice' };
+    const gao: LibraryEntry = { id: 'Characters:杲', hanzi: '杲', pinyin: 'gǎo', meaning: 'bright sun', note: '' };
+    const { container } = render(<TooltipProvider><CharacterDetails entry={gao} kind="Characters"/></TooltipProvider>);
+    await waitFor(() => expect(container.querySelector('a[href*="%E6%A1%8C"]')).not.toBeNull());
+    expect(screen.getByRole('tab', { name: 'Usage' })).toBeEnabled();
+    expect(container.querySelector('.card-view-panel')).toHaveAttribute('hidden');
+  });
   it('shows only the checked short excerpt with public attribution to the full original', async () => {
     const example = Object.values(tatoebaData.examples).find(row => row.editorial.excerpt)!;
     vi.mocked(loadCharacterTatoebaExample).mockResolvedValueOnce(example);
