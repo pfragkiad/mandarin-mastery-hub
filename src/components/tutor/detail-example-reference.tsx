@@ -3,12 +3,12 @@ import { lineCount, MEANING_FONT_FLOOR, sideTextMaxStep, useSideFit } from './us
 import { useWorkspace } from './workspace';
 
 /** Central policy for all small detail cards, independent of record kind or viewport. */
-export function detailExampleShouldStack({ pinyinLines, meaningLines, overflow, below, audioWrapped, meaningWrapped = false, maxMeaningLines = 3 }: {
+export function detailExampleShouldStack({ pinyinLines, meaningLines, overflow, below, audioWrapped, readingsWrapped = false, meaningWrapped = false, maxMeaningLines = 3 }: {
   pinyinLines: number; meaningLines: number; overflow: boolean; below: boolean; audioWrapped: boolean;
   /** Quick cards require pinyin + audio + translation on one line; detail grids allow three. */
-  maxMeaningLines?: number; meaningWrapped?: boolean;
+  maxMeaningLines?: number; meaningWrapped?: boolean; readingsWrapped?: boolean;
 }): boolean {
-  return pinyinLines > 1 || meaningLines > maxMeaningLines || meaningWrapped || overflow || below || audioWrapped;
+  return pinyinLines > 1 || meaningLines > maxMeaningLines || meaningWrapped || overflow || below || audioWrapped || readingsWrapped;
 }
 
 /** Where a small card's facts block ends up once its natural single line cannot hold
@@ -46,6 +46,16 @@ export function fitDetailExample(el: HTMLElement): boolean {
     const reading = row?.querySelector<HTMLElement>('.pinyin, :scope > span:first-child');
     return reading ? audio.getBoundingClientRect().top >= reading.getBoundingClientRect().bottom - 1 : false;
   });
+  // The count is part of the pronunciation line. If it drops below its reading,
+  // the side column is too narrow: move all facts, never shrink to rescue that column.
+  const readingsWrapped = () => Array.from(facts.querySelectorAll<HTMLElement>('.multi-reading > .more-readings-badge')).some(badge => {
+    const reading = badge.parentElement?.querySelector<HTMLElement>('.multi-reading-part');
+    return reading ? badge.getBoundingClientRect().top >= reading.getBoundingClientRect().bottom - 1 : false;
+  });
+  if (readingsWrapped()) {
+    el.dataset['stacked'] = '';
+    return true;
+  }
   const needsStack = () => {
     const tileBox = tile.getBoundingClientRect();
     const factsBox = facts.getBoundingClientRect();
@@ -59,6 +69,7 @@ export function fitDetailExample(el: HTMLElement): boolean {
       overflow: el.scrollWidth > el.clientWidth + 1 || facts.scrollWidth > facts.clientWidth + 1,
       below: tileBox.height > 0 && factsBox.top >= tileBox.bottom - 1,
       audioWrapped: audioWrapped(),
+      readingsWrapped: readingsWrapped(),
       meaningWrapped,
       ...(hintCard ? { maxMeaningLines: 1 } : {}),
     });
@@ -98,7 +109,7 @@ export function fitDetailExample(el: HTMLElement): boolean {
     readingFits = readingBox.width > 0
       && pinyin.every(node => lineCount(node) <= 1)
       && (tops.length < 2 || Math.max(...tops) - Math.min(...tops) <= lineBox)
-      && !audioWrapped()
+      && !audioWrapped() && !readingsWrapped()
       && !(tileBox.height > 0 && readingBox.top >= tileBox.bottom - 1)
       && el.scrollWidth <= el.clientWidth + 1;
     if (!readingFits) delete el.dataset['meaningBelow'];

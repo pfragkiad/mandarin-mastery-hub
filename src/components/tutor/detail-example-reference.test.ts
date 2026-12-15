@@ -11,6 +11,10 @@ describe('universal detail example policy', () => {
   it('moves the entire reading block below Hanzi when pinyin needs two lines', () => {
     expect(detailExampleShouldStack({ ...fits, pinyinLines: 2 })).toBe(true);
   });
+  it('rejects the side layout when +N readings wraps, even if pinyin and translation otherwise fit', () => {
+    expect(detailExampleShouldStack({ ...fits, readingsWrapped: true })).toBe(true);
+    expect(detailExampleShouldStack({ ...fits, readingsWrapped: false })).toBe(false);
+  });
   it('keeps the audio beside its pinyin by stacking when the speaker drops', () => {
     expect(detailExampleShouldStack({ ...fits, audioWrapped: true })).toBe(true);
   });

@@ -1374,3 +1374,6 @@
 
 ## Character Usage availability (2026-12-15)
 - [x] Keep 杲’s recorded 桌 parent available while Draw/Decomposition is selected; shared Usage availability observes enabled tabs and late loading. Verified wide/narrow screens and 50 tests.
+
+## Wrapped reading badges (2026-12-15)
+- [x] Move pinyin/audio and translation together below Hanzi when +N readings wraps; shared small-card fitting, width recovery, wide/narrow browser checks and focused tests.
