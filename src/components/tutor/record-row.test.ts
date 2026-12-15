@@ -37,9 +37,8 @@ describe('List row fold-out meanings', () => {
   });
 });
 
-// Owner rule: all actions own a single header line; fold only if they exceed the full
-// record width. Trace and Recall never enter it, and the bookmark stays
-// the rightmost control. The decision uses the measured button width, never a screen width.
+// The wide action grid keeps this measured overflow guard. The container layout separately
+// chooses the narrow bookmark/menu presentation; this helper never assumes a screen width.
 describe('List row action rail', () => {
   const allButtons = 222; // six 32px buttons with 6px gaps
   it('keeps every button inline while the row has room for all of them', () => {

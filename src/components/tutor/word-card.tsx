@@ -427,9 +427,8 @@ export function WordCard({ word, rowList = false, list = false, initiallyOpen = 
     {/* Phrases and idioms carry no type in the footer: their "Example Phrase" label adds nothing
         and the row's width belongs to the actions; ordinary words keep their part of speech. */}
     {rowList && hasSideRail ? <>
-      {/* List row: the record's icon-only actions in the header line, bookmark last.
-          Trace and Recall never enter the menu; the rest folds into "⋯" when the row
-          has no room for every button. */}
+      {/* List row: roomy rows use a right-hand action grid; narrower rows keep
+          the bookmark outside and put every action, including Trace/Recall, in "⋯". */}
       <RecordRowToggle hanzi={word.hanzi} open={rowOpen} onToggle={() => setRowOpen(value => !value)} senses={rowMore}/>
       {rowOpen && rowMore.length > 0 && <RecordRowSenses senses={rowMore}/>}
     </> : <>

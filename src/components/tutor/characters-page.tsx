@@ -706,9 +706,8 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
     {clipped && !hideMeaning && <TooltipContent side={side} className="tile-tooltip"><span className="tile-tooltip-head">{!hideHanzi && <strong lang="zh-CN">{entry.hanzi}</strong>}{hidePinyin ? null : hasPinyin ? <span className={rowList ? 'pinyin example-pinyin-row' : 'pinyin'}>{matched ? matched : fallback ? fallback.pinyin : info.componentName ? `Name · ${info.reading}` : info.reading}</span> : <span className="tile-absent">{info.component ? 'name not recorded' : 'no pinyin'}</span>}</span><p className="tile-tooltip-meaning">{tileMeaning ? meaningText : <MeaningText text="No English meaning recorded in this source."/>}</p>{entry.script === 'Traditional' && <small className="traditional-label">Traditional</small>}</TooltipContent>}
   </Tooltip>
     {rowList && hasSideRail ? <>
-      {/* List row: the record's icon-only actions in the header line, bookmark last.
-          Trace and Recall never enter the menu; the rest folds into "⋯" when the row
-          has no room for every button. */}
+      {/* List row: roomy rows use a right-hand action grid; narrower rows keep
+          the bookmark outside and put every action, including Trace/Recall, in "⋯". */}
       <RecordRowToggle hanzi={entry.hanzi} open={rowOpen} onToggle={() => setRowOpen(value => !value)} senses={rowMore}/>
       {rowOpen && rowMore.length > 0 && <RecordRowSenses senses={rowMore}/>}
     </> : <>

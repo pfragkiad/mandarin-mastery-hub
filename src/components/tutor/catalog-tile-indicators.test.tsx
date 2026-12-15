@@ -91,9 +91,11 @@ describe('Radical grid card badges', () => {
     expect(more?.textContent).not.toContain('rare');
     // The lead is complete (not cut), so the fold-out continues after it instead of repeating it.
     expect(more?.querySelector('li')?.textContent?.startsWith('2')).toBe(true);
-    // The row's actions are icon-only and sit left of the bookmark, which stays rightmost;
-    // the old right-edge Details chevron is gone.
+    // The narrow row keeps bookmark + menu outside; every action, including Trace/Recall,
+    // is available inside the menu. The old right-edge Details chevron is gone.
     expect(screen.queryByRole('button', { name: 'Open usage for 鲜' })).toBeNull();
+    expect(screen.queryByRole('link', { name: 'Trace 鲜' })).toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: 'More actions for 鲜' }));
     expect(screen.getByRole('link', { name: 'Trace 鲜' })).toBeTruthy();
     expect(screen.getByRole('link', { name: 'Recall 鲜' })).toBeTruthy();
     expect(screen.getByRole('button', { name: 'Bookmark 鲜' })).toBeTruthy();
@@ -166,6 +168,8 @@ describe('Radical grid card badges', () => {
 describe('Shared record section rules', () => {
   it.each([false, true])('Radicals have only common section controls (List=%s)', async rowList => {
     await shown(radical(85), 'Radicals', rowList);
+    // jsdom exposes the narrow List presentation, so section controls live behind its menu.
+    if (rowList) fireEvent.click(screen.getByRole('button', { name: 'More actions for 水' }));
     await waitFor(() => expect(document.querySelector('[aria-label="Open etymology for 水"], [aria-label="No etymology recorded for 水"]')).toBeTruthy());
     expect(screen.getByRole('link', { name: 'Open decomposition for 水' })).toBeTruthy();
     expect(document.querySelector('[aria-label^="Open words"], [aria-label^="Open phrases"], [aria-label^="Open parent characters"], [aria-label^="Open lessons"]')).toBeNull();

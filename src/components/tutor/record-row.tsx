@@ -7,10 +7,9 @@ import { MeaningText } from './meaning-text';
 
 /**
  * Shared parts of a library List row (Glyphs and Vocabulary), so both libraries keep one row:
- * a left-aligned action line above the selected rank/strokes/identity line, a
- * meanings pill, and the record's own card body (Hanzi, reading, first meaning on at most
- * two lines).
- * The record cards own the data; these parts only arrange it.
+ * roomy rows use Hanzi/reading, a flexible central meaning and a compact right action grid;
+ * narrower rows put the meaning below and keep only the bookmark and an action menu above.
+ * The record cards own the data, text and styling; these parts only arrange it.
  */
 
 export type RowSense = { number: number; text: string };
@@ -123,24 +122,21 @@ export function rowToolsNeedMenu(neededWidth: number, cardWidth: number): boolea
   return neededWidth > cardWidth + 1;
 }
 
-/** List keeps only the action header, without the secondary rank/strokes line; Grid keeps its header. */
+/** List places actions beside the record; Grid keeps the card's original metadata header. */
 export function RecordRowHeading({ enabled, header, tools }: { enabled: boolean; header: ReactNode; tools: ReactNode }) {
   return enabled ? tools && <div className="record-row-heading">{tools}</div> : <>{header}</>;
 }
 
-/** Header tools: Trace, Recall, section actions and bookmark on one left-aligned line.
- * `pinned` (Trace and Recall) never enters the menu; `rest` (Usage,
- * Decomposition, Etymology, Web) stays visible while the row has room for every button and
- * folds into a "⋯" menu when it does not. The switch is measured on the row itself — the
- * width all buttons need against the room the record's own card gives them — so it follows
- * the record's space, never a assumed screen size. Both branches render the cards' exact
- * shared buttons, so destinations and accessible names stay theirs. */
+/** List actions: a compact right-hand grid on roomy rows, bookmark + "⋯" on narrower ones.
+ * CSS chooses the layout from the results container's own width, never a device class. The
+ * measured overflow guard still folds an overfull wide group. Narrow menus include Trace and
+ * Recall as well as every section action; both branches reuse the cards' exact shared buttons,
+ * so destinations, accessible names, missing-section markers and bookmarks never diverge. */
 export function RecordRowTools({ hanzi, bookmark, pinned, rest }: { hanzi: string; bookmark: ReactNode; pinned: ReactNode; rest: ReactNode }) {
   const ref = useRef<HTMLDivElement>(null);
   const [open, setOpen] = useState(false);
   const [compact, setCompact] = useState(false);
-  // The width every button needs, remembered from the inline layout so a folded row can
-  // still tell when the card has grown enough to show them all again.
+  // Remember the expanded group's width so a folded row can still recognise new room.
   const needed = useRef(0);
   useEffect(() => {
     const tools = ref.current;
@@ -148,9 +144,9 @@ export function RecordRowTools({ hanzi, bookmark, pinned, rest }: { hanzi: strin
     if (!tools || !card) return;
     const sync = () => {
       if (!compact) needed.current = tools.scrollWidth;
-      const folded = rowToolsNeedMenu(needed.current, card.clientWidth);
+      const wideGrid = getComputedStyle(tools).display === 'grid';
+      const folded = !wideGrid || rowToolsNeedMenu(needed.current, card.clientWidth);
       setCompact(folded);
-      // Expose the menu state independently of the always-single selected rank.
       card.toggleAttribute('data-row-compact', folded);
     };
     sync();
@@ -160,12 +156,13 @@ export function RecordRowTools({ hanzi, bookmark, pinned, rest }: { hanzi: strin
     return () => observer.disconnect();
   }, [compact]);
   return <div className="record-row-tools" ref={ref}>
-    {pinned}
-    {compact ? <Popover open={open} onOpenChange={setOpen}>
-      <PopoverTrigger asChild><Button variant="ghost" size="icon" className="card-rail-bookmark record-row-menu-trigger" aria-label={`More actions for ${hanzi}`} title="More actions"><MoreHorizontal aria-hidden="true"/></Button></PopoverTrigger>
-      {/* Any chosen action navigates or opens a card, so the menu closes behind it. */}
-      <PopoverContent className="record-row-menu" align="end" aria-label={`More actions for ${hanzi}`} onClick={() => setOpen(false)}>{rest}</PopoverContent>
-    </Popover> : rest}
-    {bookmark}
+    {compact ? <>
+      {bookmark}
+      <Popover open={open} onOpenChange={setOpen}>
+        <PopoverTrigger asChild><Button variant="ghost" size="icon" className="card-rail-bookmark record-row-menu-trigger" aria-label={`More actions for ${hanzi}`} title="More actions"><MoreHorizontal aria-hidden="true"/></Button></PopoverTrigger>
+        {/* Any chosen action navigates or opens a card, so the menu closes behind it. */}
+        <PopoverContent className="record-row-menu" align="end" aria-label={`More actions for ${hanzi}`} onClick={() => setOpen(false)}>{pinned}{rest}</PopoverContent>
+      </Popover>
+    </> : <>{pinned}{rest}{bookmark}</>}
   </div>;
 }
