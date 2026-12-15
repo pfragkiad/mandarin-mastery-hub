@@ -38,10 +38,13 @@ export function useClampedMeaning(ref: RefObject<HTMLElement | null>, enabled: b
   useEffect(() => {
     const meaning = enabled ? ref.current?.querySelector<HTMLElement>('.word-meaning') : null;
     if (!meaning) { setClamped(false); return; }
-    const sync = () => { if (meaning.isConnected) setClamped(meaning.scrollHeight > meaning.clientHeight + 1); };
+    // Compare to the closed two-line budget even when expansion reveals the full lead.
+    const content = meaning.querySelector<HTMLElement>(':scope > .translation-sense-text') ?? meaning;
+    const sync = () => { if (meaning.isConnected) setClamped(content.scrollHeight > 2 * parseFloat(getComputedStyle(content).lineHeight) + 1); };
     sync();
     const observer = new ResizeObserver(sync);
     observer.observe(meaning);
+    if (content !== meaning) observer.observe(content);
     document.fonts?.ready.then(sync).catch(() => undefined);
     return () => observer.disconnect();
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -59,7 +62,13 @@ export function RecordRowToggle({ hanzi, open, onToggle, available }: { hanzi: s
 
 /** Numbered meanings under the row, in the readings form's own number/text styling. */
 export function RecordRowSenses({ senses }: { senses: RowSense[] }) {
-  return <ol className="record-row-senses" lang="en">{senses.map(sense => <li key={sense.number}><span className="translation-sense-number">{sense.number}</span><span className="translation-sense-text"><MeaningText text={sense.text} qualifierPills="senses"/></span></li>)}</ol>;
+  // Sense 1 is now fully visible in the expanded lead, never repeated underneath it.
+  return <ol className="record-row-senses" lang="en">{senses.filter(sense => sense.number !== 1).map(sense => <li key={sense.number}><span className="translation-sense-number">{sense.number}</span><span className="translation-sense-text"><MeaningText text={sense.text} qualifierPills="senses"/></span></li>)}</ol>;
+}
+
+/** The expanded lead shares the fold-out's number/text columns; closed rows stay unnumbered. */
+export function RecordRowPrimary({ open, children }: { open: boolean; children: ReactNode }) {
+  return <>{open && <span className="translation-sense-number">1</span>}<span className="translation-sense-text">{children}</span></>;
 }
 
 /** Header tools: the bookmark, then a "⋯" menu holding the record's own shared actions
