@@ -6111,7 +6111,9 @@ html:root .tone-matrix { max-width: 1120px; }
 html:root .tone-rule-list { gap: var(--grid-card-inner-gap); }
 html:root .tone-rule { grid-template-columns: 82px minmax(0, 1fr); min-height: 140px; padding: var(--grid-card-edge-gap); gap: var(--grid-card-inner-gap); }
 html:root .tone-rule-symbol { font-size: 30px; }
-html:root .tone-rule-symbol[lang] { font-size: 60px; }
+/* The hanzi symbol must fit the fixed symbol column even for two characters
+   (轻声), so it uses the shared grid-card hanzi size instead of a larger display size. */
+html:root .tone-rule-symbol[lang] { font-size: var(--grid-card-hanzi-size); }
 html:root .tone-rule-copy { gap: 6px; }
 html:root .tone-rule-copy strong { font-size: 20px; line-height: 1.4; }
 html:root .tone-rule-copy small { font-size: var(--card-head-size); }

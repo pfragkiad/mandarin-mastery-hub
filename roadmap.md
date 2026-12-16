@@ -1,4 +1,5 @@
 # Current request
+- [x] Shrank the tone-change cards' Hanzi symbol to the shared grid-card size so two characters (轻声) stay inside their column; browser-checked all five cards at 1202/407/320px in print and handwritten styles with no overlap; 33 tone tests pass.
 - [x] Fixed structured translation references before pinyin segmentation; 子’s zi meaning now shows 椅子 with exact pinyin/audio and chair below. Verified at 1280/407px; 27 meaning tests pass.
 - [x] Preserved one/two-form selectors and fixed available-width wrapping for larger groups; browser-verified 网, 襾/西, 刀, 马 and idiom pairs at 320/407/580/1280px, equal widths, readable labels and exact substitute selection; 11 focused tests pass.
 - [x] Audited every search box and kept the typing field on a full row on smaller screens, with other controls below. Browser-verified Search everything, Glyphs, Vocabulary, Lessons, Sound chart, Graphical components and detail examples at 407/320px; wide Search everything remains one row.
