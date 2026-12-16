@@ -1,4 +1,5 @@
 # Current request
+- [x] Fixed structured translation references before pinyin segmentation; 子’s zi meaning now shows 椅子 with exact pinyin/audio and chair below. Verified at 1280/407px; 27 meaning tests pass.
 - [x] Preserved one/two-form selectors and fixed available-width wrapping for larger groups; browser-verified 网, 襾/西, 刀, 马 and idiom pairs at 320/407/580/1280px, equal widths, readable labels and exact substitute selection; 11 focused tests pass.
 - [x] Audited every search box and kept the typing field on a full row on smaller screens, with other controls below. Browser-verified Search everything, Glyphs, Vocabulary, Lessons, Sound chart, Graphical components and detail examples at 407/320px; wide Search everything remains one row.
 - [x] Kept Search everything's typing box usable by wrapping its whole action group below when space runs out; fixed the inherited 260px basis found at 320px and verified phone/wide layouts.

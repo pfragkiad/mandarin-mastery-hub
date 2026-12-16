@@ -62,6 +62,14 @@ export function stackedDictionaryExamples(text: string): { lead: string; example
   return /^\s*\)?$/.test(tail) ? { lead: text.slice(0, first.index), examples, tail } : null;
 }
 
+/** Shared structured example presentation; the source reading owns its independent audio. */
+function DictionaryExamples({ value }: { value: NonNullable<ReturnType<typeof stackedDictionaryExamples>> }) {
+  return <span className="dictionary-example-sense"><span className="dictionary-example-lead"><MeaningText text={value.tail.trim() === ')' ? value.lead.replace(/^[（(]/u, '') : value.lead} notes/></span><span className="dictionary-example-list">{value.examples.map(example => <span className="dictionary-example" key={`${example.hanzi}-${example.reading}`}>
+    <span className="dictionary-example-heading"><span lang="zh-CN" className="dictionary-example-hanzi">{example.hanzi}</span><MeaningReading reading={example.reading} glyph={example.spoken} stacked bare/></span>
+    <span lang="en" className="dictionary-example-translation">{example.translation}</span>
+  </span>)}</span></span>;
+}
+
 /** Compatibility splitter backed by the policy used by the renderer and audit. */
 export function meaningParts(text: string): string[] {
   const parts: string[] = [];
@@ -115,14 +123,16 @@ export function trimTranslationPeriod(text: string): string {
  * Either way the label/prose decision is the same shared policy; only the ink differs.
  */
 export function MeaningText({ text, sentence = false, qualifierPills = true, stackExamples = false, notes = stackExamples }: { text: string; sentence?: boolean; qualifierPills?: boolean | 'senses'; /** Grey upright explanations, as in reading forms, meaning forms and List rows. */ notes?: boolean; /** Readings forms retain stacked dictionary examples and grey explanatory notes. */ stackExamples?: boolean }) {
-  const parts = meaningSegments(sentence ? text : trimTranslationPeriod(text), sentence);
+  const displayed = sentence ? text : trimTranslationPeriod(text);
+  // Recognise the complete reference before label/prose segmentation splits its pinyin
+  // parentheses away from the Hanzi and quoted translation (e.g. 子 → 椅子).
+  const completeExample = stackExamples && !sentence ? stackedDictionaryExamples(displayed) : null;
+  if (completeExample) return <DictionaryExamples value={completeExample}/>;
+  const parts = meaningSegments(displayed, sentence);
   return <>{parts.map((segment, index) => {
     const part = segment.text;
     const stacked = stackExamples ? stackedDictionaryExamples(part) : null;
-    if (stacked) return <span key={index} className="dictionary-example-sense"><span className="dictionary-example-lead">{stacked.lead.replace(/^[（(]/u, '')}</span><span className="dictionary-example-list">{stacked.examples.map(example => <span className="dictionary-example" key={`${example.hanzi}-${example.reading}`}>
-      <span className="dictionary-example-heading"><span lang="zh-CN" className="dictionary-example-hanzi">{example.hanzi}</span><MeaningReading reading={example.reading} glyph={example.spoken} stacked bare/></span>
-      <span lang="en" className="dictionary-example-translation">{example.translation}</span>
-    </span>)}</span></span>;
+    if (stacked) return <DictionaryExamples key={index} value={stacked}/>;
     // Recorded pronunciation notes keep their separate audio-capable presentation.
     // Categories inside an explanatory outer bracket never escape that context.
     const pronunciation = !sentence && qualifierPills && segment.reason !== 'unbalanced parentheses' ? pronunciationNote(part) : null;

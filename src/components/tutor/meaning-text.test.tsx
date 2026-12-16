@@ -1,6 +1,9 @@
 import { renderToStaticMarkup } from "react-dom/server";
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import { MeaningText } from "./meaning-text";
+
+// Isolate playback hooks while checking the exact written-form/reading binding.
+vi.mock("./meaning-reading", () => ({ MeaningReading: ({ reading, glyph }: { reading: string; glyph: string }) => <span aria-label={`Listen to ${glyph} ${reading}`}>{reading}</span> }));
 
 describe("shared meaning renderer", () => {
   it("pills an embedded possessive category without a source-reviewed-label gate", () => {
@@ -71,5 +74,31 @@ describe("label and prose styling in reading forms, meaning forms and List rows"
     expect(renderToStaticMarkup(<MeaningText text="He left (at last)." sentence notes />)).toBe(
       "He left <em class=\"italic\">(at last)</em>.",
     );
+  });
+});
+
+
+describe("structured references inside meanings", () => {
+  it("recognises the chair reference before pinyin parentheses are split into prose", () => {
+    const text = 'noun suffix, as in 椅子 (yǐ zi) "chair"';
+    const html = renderToStaticMarkup(<MeaningText text={text} stackExamples/>);
+    expect(html).toContain('dictionary-example-hanzi">椅子</span>');
+    expect(html).toContain('aria-label="Listen to 椅子 yǐ zi"');
+    expect(html).toContain('dictionary-example-translation">chair</span>');
+    expect(html).toContain('noun suffix, as in');
+    expect(html).not.toContain('&quot;chair&quot;');
+  });
+
+  it("keeps category styling and translation-internal context in structured examples", () => {
+    const html = renderToStaticMarkup(<MeaningText text='(bound form) as in 椅子 (yǐ zi) "chair (a seat)"' stackExamples/>);
+    expect(html).toContain('translation-qualifier');
+    expect(html).toContain('>bound form</span>');
+    expect(html).toContain('dictionary-example-translation">chair (a seat)</span>');
+  });
+
+  it("does not turn an unrecorded or invalid reading into a structured audio entry", () => {
+    const html = renderToStaticMarkup(<MeaningText text='as in 椅子 (chair) "chair"' stackExamples/>);
+    expect(html).not.toContain('dictionary-example-heading');
+    expect(html).not.toContain('Listen to');
   });
 });
