@@ -16,14 +16,16 @@ import * as DialogPrimitive from '@radix-ui/react-dialog';
 import { Dialog, DialogPortal, DialogOverlay, DialogTitle, DialogDescription } from '@/components/ui/dialog';
 import { DetailSheetBar, DetailSheetResizeHandle, handleDetailSheetKeyDown, useDetailSheetResize } from './detail-sheet';
 import { type TrailStep } from '@/lib/detail-trail';
+import type { GridAction } from './record-grid-action';
 
-export function PinyinSoundSheet({ open, title, back, steps, onJump, position, total, previousLabel, nextLabel, onBack, onPrevious, onNext, onClose, onClosed, onLeave, children }: {
+export function PinyinSoundSheet({ open, title, back, steps, onJump, position, total, previousLabel, nextLabel, onBack, onPrevious, onNext, gridAction, onClose, onClosed, onLeave, children }: {
   open: boolean; title: string; back?: { label: string; lang?: string | undefined } | undefined;
   /** The live back chain, newest first; the dropdown appears only when it holds more than one step. */
   steps?: TrailStep[] | undefined; onJump?: ((step: TrailStep) => void) | undefined;
   /** Includes quick-card links in React portals, which bypass the example tile's handler. */
   onLeave?: (() => void) | undefined;
   position: number; total: number;
+  gridAction?: GridAction | undefined;
   previousLabel?: string | undefined; nextLabel?: string | undefined;
   onBack: () => void; onPrevious?: (() => void) | undefined; onNext?: (() => void) | undefined; onClose: () => void; onClosed: () => void; children: ReactNode;
 }) {
@@ -41,7 +43,7 @@ export function PinyinSoundSheet({ open, title, back, steps, onJump, position, t
       onKeyDown={event => handleDetailSheetKeyDown(event, { open, onPrevious, onNext })}>
       <DialogTitle className="sr-only">{title}</DialogTitle>
       <DialogDescription className="sr-only">Selected sound</DialogDescription>
-      <DetailSheetBar back={back} backSteps={steps} backLang="zh-Latn-pinyin" onBack={onBack} onJump={onJump} inList={inList} position={position} total={total} neighbourLabel="syllable" previousLabel={previousLabel} nextLabel={nextLabel} neighbourKind="pinyin" onPrevious={onPrevious} onNext={onNext} closeLabel="Close and show the syllable in the chart" closeTitle="Close" onClose={onClose}/>
+      <DetailSheetBar back={back} backSteps={steps} backLang="zh-Latn-pinyin" onBack={onBack} onJump={onJump} inList={inList} position={position} total={total} neighbourLabel="syllable" previousLabel={previousLabel} nextLabel={nextLabel} neighbourKind="pinyin" onPrevious={onPrevious} onNext={onNext} gridAction={gridAction} closeLabel="Close and show the syllable in the chart" closeTitle="Close" onClose={onClose}/>
       <div ref={body} className="detail-sheet-body" onClickCapture={event => {
         if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
         const link = event.target instanceof Element ? event.target.closest<HTMLAnchorElement>('a[href]') : null;

@@ -51,6 +51,7 @@ import { toneExamplesByHsk } from '@/lib/tone-pair-vocabulary';
 import { wordHskPill } from './word-identity-pills';
 import { UsageLabel } from './usage-label';
 import { DetailSheet } from './detail-sheet';
+import { useRecordGridAction } from './record-grid-action';
 import { detailTrail } from '@/lib/detail-trail';
 import { SoundExampleGlyph } from './sound-example-glyph';
 import { SoundDetailHeading } from './sound-detail-heading';
@@ -138,6 +139,25 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
     else { const target = ruleOrder.find(value => value === key); if (target) onChange({ rule: target, example: undefined, closed: undefined }); }
   };
 
+  const gridRef = useRef<HTMLDivElement>(null);
+  const revealGroup = useRef<string | null>(null);
+  // Reveal the exact pair/rule after the modal releases focus, not the word's library.
+  const gridShortcut = useRecordGridAction({ title: mode === 'pairs' ? pairLabel(pair) : TONE_RULES[rule].title,
+    library: mode === 'pairs' ? 'Tone pairs' : 'Tone changes', reveal: () => {
+      stop(); revealGroup.current = mode === 'pairs' ? pair : rule;
+      onChange(mode === 'pairs' ? { pair: undefined, example: undefined } : { rule, closed: true }, true);
+    } });
+  useEffect(() => {
+    if (detailOpen || !revealGroup.current) return;
+    const key = revealGroup.current;
+    revealGroup.current = null;
+    const frame = requestAnimationFrame(() => {
+      const tile = gridRef.current?.querySelector<HTMLElement>(`[data-sound-group="${CSS.escape(key)}"]`);
+      tile?.scrollIntoView({ block: 'nearest' }); tile?.focus({ preventScroll: true });
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [detailOpen]);
+
   // Any change of what is selected (or leaving the page) stops the current recording.
   const selectionKey = `${mode}|${pair}|${rule}|${row?.id ?? ''}`;
   useEffect(() => () => { generation.current += 1; chipStop.current(); stopRecording(); setStatus(IDLE); setActiveCard(null); }, [selectionKey]);
@@ -203,7 +223,7 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
     {failed ? <div className="record-gap pinyin-absent"><p>The tone pairs couldn’t load. <Button variant="link" size="sm" onClick={() => setAttempt(a => a + 1)}>Try again</Button></p></div>
       : !data || !row ? <p className="library-note">Loading words…</p>
       : <div className="tone-sounds-layout">
-        <div className="tone-sounds-main">
+        <div className="tone-sounds-main" ref={gridRef}>
           {admin && <div className="tone-sounds-admin"><button type="button" className={`filter-upto-toggle${primaryOnly ? ' active' : ''}`} aria-pressed={primaryOnly}
             title="Admin: show only Yue Tan's recordings" onClick={() => { stop(); setPrimaryOnly(value => !value); }}>Speaker: Yue Tan only</button></div>}
           {mode === 'pairs'
@@ -214,6 +234,7 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
             history entry. Close/Back then return to the source grid or details,
             skipping example changes within this same tone-pair window. */}
         {detailOpen && <DetailSheet open title={row.headword} label={row.headword}
+          gridAction={gridShortcut}
           position={groupIndex} total={groupOrder.length} neighbourLabel={mode === 'pairs' ? 'tone pair' : 'tone change'}
           neighbourKind="text" previousLabel={previousGroup ? (mode === 'pairs' ? pairLabel(previousGroup) : TONE_RULES[ruleOrder[groupIndex - 1] ?? DEFAULT_RULE].short) : undefined}
           nextLabel={nextGroup ? (mode === 'pairs' ? pairLabel(nextGroup) : TONE_RULES[ruleOrder[groupIndex + 1] ?? DEFAULT_RULE].short) : undefined}
@@ -248,7 +269,7 @@ export function PairMatrix({ data, pair, hidden, onPick }: { data: TonePairData;
           const changedWord = words.find(tonesChanged);
           const changes = Boolean(changedWord);
           return <div key={key} className={`tone-matrix-cell${pair === key ? ' is-selected' : ''}${changes ? ' is-tone-change' : ''}`} title={changes ? 'Changes tone in speech' : undefined}>
-            <button type="button" className="tone-matrix-cell-trigger" aria-pressed={pair === key} aria-label={`${pairLabel(key)}; ${words.length} words${changes ? '; changes tone in speech' : ''}`} onClick={() => {
+            <button type="button" data-sound-group={key} className="tone-matrix-cell-trigger" aria-pressed={pair === key} aria-label={`${pairLabel(key)}; ${words.length} words${changes ? '; changes tone in speech' : ''}`} onClick={() => {
               // A matrix click is a new grid-originated browsing session. An old word-detail
               // return step must not hide the pair arrows or send Close back to Vocabulary.
               detailTrail.clear();
@@ -278,7 +299,7 @@ export function RuleList({ data, rule, onPick }: { data?: TonePairData; rule: To
   return <section className="tone-rule-section" aria-label="Tone changes">
     <h2 className="pinyin-group-title">Common tone changes <span>{RULE_ORDER.length} focus areas</span></h2>
     <div className="tone-rule-list">
-      {RULE_ORDER.map(id => { const r = TONE_RULES[id]; return <button key={id} type="button" className={`tone-rule${rule === id ? ' is-selected' : ''}`} aria-pressed={rule === id} onClick={() => { detailTrail.clear(); onPick(id); }}>
+      {RULE_ORDER.map(id => { const r = TONE_RULES[id]; return <button key={id} type="button" data-sound-group={id} className={`tone-rule${rule === id ? ' is-selected' : ''}`} aria-pressed={rule === id} onClick={() => { detailTrail.clear(); onPick(id); }}>
         <span className="tone-rule-symbol" lang={r.hanzi ? 'zh-CN' : undefined}>{r.symbol}</span>
         <span className="tone-rule-copy"><strong>{r.title}</strong><span>{r.description}</span><small>{r.short}{data ? ` · ${rulePool(data, id).length} words` : ''}</small></span>
       </button>; })}

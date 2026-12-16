@@ -33,6 +33,12 @@ vi.mock('@/lib/audio', async () => ({ ...await vi.importActual<typeof import('@/
 afterEach(() => { cleanup(); detailTrail.clear(); vi.clearAllMocks(); sharedSpeed.slow = false; chartDataMock.current = null; });
 
 describe('Tone changes shared detail navigation', () => {
+  it.each(['pairs', 'changes'] as const)('reveals its own %s grid independently of Close', async mode => {
+    const onChange = vi.fn();
+    render(<ToneSoundsPage mode={mode} search={mode === 'pairs' ? { pair: '3-3' } : { rule: 'third' }} onChange={onChange}/>);
+    fireEvent.click(await screen.findByRole('button', { name: /Show .* in Tone (pairs|changes) grid/ }));
+    expect(onChange).toHaveBeenCalledWith(mode === 'pairs' ? { pair: undefined, example: undefined } : { rule: 'third', closed: true }, true);
+  });
   it.each(['pairs', 'changes'] as const)('uses the shared Slower preference in %s details', async mode => {
     const { playRecordingAt } = await import('@/lib/audio');
     const view = render(<ToneSoundsPage mode={mode} search={mode === 'pairs' ? { pair: '3-3' } : { rule: 'yi' }} onChange={vi.fn()}/>);

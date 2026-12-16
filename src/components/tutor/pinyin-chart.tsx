@@ -15,6 +15,7 @@ import { FilterSelect, type FilterSelectItem } from './filter-select';
 import { ToneContour, sound, type PinyinPlayer } from './pinyin-shared';
 import { SyllableCharacters } from './pinyin-characters';
 import { PinyinSoundSheet } from './pinyin-sound-sheet';
+import { useRecordGridAction } from './record-grid-action';
 import { backTrailSteps } from './detail-sheet';
 import { SoundDetailHeading } from './sound-detail-heading';
 import { focusRecordCard, soundOrigin } from '@/lib/selection-scroll';
@@ -230,6 +231,11 @@ export function PinyinChart({ data, player, filters, selected, tone: requestedTo
   // The tile whose window was just closed keeps the hover look (.is-recent)
   // so the eye finds it again; pointing at another tile, or choosing any tile, drops it.
   const [recent, setRecent] = useState<string | null>(null);
+  // Grid is independent of Close: even an arrival from a word stays on Sound chart.
+  const gridShortcut = useRecordGridAction(syllable ? { title: syllable.base, library: 'Sound chart', reveal: () => {
+    player.stop(); soundTrail.clear(); setArrival(null);
+    closedBase.current = syllable.base; onSelect(undefined);
+  } } : undefined);
   // The card's own content; the window's bar already carries Back and Close.
   const panel = <PinyinPlayerPanel data={data} player={player} syllable={syllable} tone={tone} slow={slow} onSlow={onSlow} onTone={chooseTone} inSheet
     onPlayAll={() => { if (!syllable) return; onTone(undefined); void player.sequence(syllable.tones.filter(t => hasRecording(data, syllable.base, t)).map(t => sound(syllable.base, t))); }}
@@ -282,7 +288,7 @@ export function PinyinChart({ data, player, filters, selected, tone: requestedTo
         modal as the Glyphs details), at every width, so the grid keeps its full width.
         The window's Back offers the card's whole live chain (newest first), so a learner
         who followed several "Sounds alike" links can jump straight back to any of them. */}
-    <PinyinSoundSheet open={Boolean(syllable)} title={syllable?.base ?? ''} back={backSteps[0]} steps={backSteps} position={detailsMode ? -1 : position} total={detailsMode ? 0 : ordered.length}
+    <PinyinSoundSheet open={Boolean(syllable)} title={syllable?.base ?? ''} gridAction={gridShortcut} back={backSteps[0]} steps={backSteps} position={detailsMode ? -1 : position} total={detailsMode ? 0 : ordered.length}
         onLeave={() => {
           player.stop(); leftForCharacter = true;
           rememberSoundDetail(syllable && tone !== null ? toneMark(syllable.base, tone) : syllable?.base ?? 'Sound chart');
