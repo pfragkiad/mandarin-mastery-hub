@@ -302,6 +302,9 @@ export function IdiomForms({ simplified, traditional, selected, hideGlyph = fals
   return <div className="radical-family-section script-forms form-switch idiom-forms">
     <div className="radical-form-list" role="group" aria-label={`Script forms of ${simplified}`} style={{ '--form-switch-cols': 2 } as CSSProperties}>
       <FormSwitchThumb/>
+      {/* Every recorded idiom traditional field is one distinct counterpart of its simplified
+          headword; the badge never certifies an inferred or context-dependent character pair. */}
+      <span className="form-pair-marker"><VerifiedPairBadge glyph={traditional} simplified={simplified} idiom/></span>
       {tiles.map(tile => {
         const current = tile.id === selected;
         const hint = current ? `Drawing the ${tile.label.toLowerCase()} form` : `Draw the ${tile.label.toLowerCase()} form`;

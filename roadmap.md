@@ -1,4 +1,7 @@
 # Current request
+- [x] Audited every search box and kept the typing field on a full row on smaller screens, with other controls below. Browser-verified Search everything, Glyphs, Vocabulary, Lessons, Sound chart, Graphical components and detail examples at 407/320px; wide Search everything remains one row.
+- [x] Kept Search everything's typing box usable by wrapping its whole action group below when space runs out; fixed the inherited 260px basis found at 320px and verified phone/wide layouts.
+- [x] Showed the shared 1-1 pill between recorded Simplified/Traditional idiom forms with idiom-specific evidence text and unchanged character-pair validation. Browser-verified 后顾之忧／後顧之憂, its hint and centred marker at 407/1280px.
 - [x] Replaced the tall List Forms strip with the approved dedicated Forms column on wide rows, retaining full-size tiles and compact equal-height closed rows; narrow wrapping, all glyph tabs, expanded meanings, four-variant 网, copy/reveal behavior and Grid verified in the browser; 20 focused tests pass.
 - [x] Fixed List metadata inheriting the Hanzi font. Browser comparison with a real small reference card confirms DM Sans, 12px, weight 500 and 16px line-height for List rank and Radical pills.
 - [x] Confirmed List rank and Radical pill retain shared 12px/500/16px typography, original rank-tier colour, and gold outlined Radical pill; verified hide/reveal and exact variant copying in the browser.
