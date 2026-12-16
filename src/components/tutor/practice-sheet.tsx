@@ -1,5 +1,8 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
-import { MeaningText } from './meaning-text';
+import { trimTranslationPeriod } from './meaning-text';
+import { primaryReading } from '@/lib/catalog-store';
+import { exactReadingLead, glyphLead } from '@/lib/vocabulary-meaning';
+import { leadingSense } from '@/lib/translation-senses';
 import { Download, Printer } from 'lucide-react';
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from '@/components/ui/dialog';
 import { Button } from '@/components/ui/button';
@@ -127,7 +130,16 @@ export function PracticeFooterRow({ children }: { children?: ReactNode }) {
  *  X) stacked on the calling card. It must be a real nested Dialog: the detail card is a modal
  *  Dialog, so a plain portal beside it receives no clicks. Printing hides everything except
  *  this window (body.practice-printing rules in styles.css). */
-export function PracticeSheet({ text, pinyin, meaning, onClose, outlines }: { text: string; pinyin?: string | undefined; meaning?: string | undefined; onClose: () => void; outlines?: Record<string, StrokeModel> | undefined }) {
+export function PracticeSheet({ text, pinyin: recordedPinyin, meaning: recordedMeaning, kind = 'Characters', onClose, outlines }: { text: string; pinyin?: string | undefined; meaning?: string | undefined; kind?: string; onClose: () => void; outlines?: Record<string, StrokeModel> | undefined }) {
+  // Paper has one reading/meaning, not the character-wide definition. Exact vocabulary
+  // entries and component-owned text stay independent of same-glyph character readings.
+  const character = /^Characters?$/.test(kind) && Array.from(text).length === 1;
+  const pinyin = character ? primaryReading(text) ?? recordedPinyin?.split('/')[0]?.trim() : recordedPinyin;
+  const meaning = recordedMeaning ? character
+    ? exactReadingLead(text, pinyin ?? '', recordedMeaning).lead
+    : /^(?:Components?|Radicals?)$/.test(kind)
+      ? glyphLead(kind, text, pinyin ?? '', recordedMeaning).lead
+      : leadingSense(recordedMeaning).lead : undefined;
   const readings = pinyin?.trim().split(/\s+/) ?? [];
   const tokens = useMemo<PracticeToken[]>(() => {
     const glyphs = Array.from(text).filter(ch => /[㐀-鿿豈-﫿\u31C0-\u31EF]/.test(ch));
@@ -247,7 +259,8 @@ export function PracticeSheet({ text, pinyin, meaning, onClose, outlines }: { te
                 <span lang="zh-CN">{text}</span>
                 {showPinyin && pinyin && <span className="pinyin">{pinyin}</span>}
               </div>
-              {showMeaning && meaning && <p className="practice-translation"><MeaningText text={meaning}/></p>}
+              {/* Paper-only text: dictionary references must never mount audio controls. */}
+              {showMeaning && meaning && <p className="practice-translation">{trimTranslationPeriod(meaning)}</p>}
               {showCumulative && singleCharacter && tokens[0] && <CumulativeStrokeRow token={tokens[0]} diagonal={diagonal} assets={models.assets}/>}
               {!singleCharacter && <p className="practice-instruction">Read the model. Trace the light characters. Write in the empty squares.</p>}
             </header>

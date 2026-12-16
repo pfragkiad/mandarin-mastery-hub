@@ -8,6 +8,27 @@ vi.mock('./practice-sheet-pdf', () => ({
 }));
 
 describe('optional cumulative practice-sheet strokes', () => {
+  it('prints only the primary reading and its primary meaning for 鱻', async () => {
+    render(<PracticeSheet text="鱻" pinyin="xiān / xiǎn" meaning="fish; old variant of 鮮 / 鲜 (xiān)" onClose={() => {}} outlines={{ 鱻: { strokes: ['M0 0 L1 1'] } }}/>);
+    const preview = screen.getByLabelText('Practice sheet preview');
+    await waitFor(() => expect(preview).toHaveAttribute('aria-busy', 'false'));
+    expect(preview.querySelector('.practice-reference .pinyin')).toHaveTextContent(/^xiān$/);
+    expect(preview.querySelector('.practice-translation')).toHaveTextContent(/^fish$/);
+  });
+  it('keeps component-owned references as paper text without audio buttons', async () => {
+    render(<PracticeSheet text="丷" kind="Components" pinyin="bā" meaning="variant of 八 (bā)" onClose={() => {}} outlines={{ 丷: { strokes: ['M0 0 L1 1'] } }}/>);
+    const preview = screen.getByLabelText('Practice sheet preview');
+    await waitFor(() => expect(preview).toHaveAttribute('aria-busy', 'false'));
+    expect(preview.querySelector('.practice-translation')).toHaveTextContent('variant of 八 (bā)');
+    expect(preview.querySelectorAll('button')).toHaveLength(0);
+  });
+  it('keeps a one-character word bound to its own reading and first meaning', async () => {
+    render(<PracticeSheet text="乐" kind="word" pinyin="yuè" meaning="music; surname Yue" onClose={() => {}} outlines={{ 乐: { strokes: ['M0 0 L1 1'] } }}/>);
+    const preview = screen.getByLabelText('Practice sheet preview');
+    await waitFor(() => expect(preview).toHaveAttribute('aria-busy', 'false'));
+    expect(preview.querySelector('.practice-reference .pinyin')).toHaveTextContent(/^yuè$/);
+    expect(preview.querySelector('.practice-translation')).toHaveTextContent(/^music$/);
+  });
   it('downloads the prepared sheet with the selected paper size', async () => {
     render(<PracticeSheet text="一" onClose={() => {}} outlines={{ 一: { strokes: ['M0 0 L1 1'] } }}/>);
     fireEvent.change(screen.getByRole('combobox', { name: 'Paper size' }), { target: { value: 'Letter' } });
