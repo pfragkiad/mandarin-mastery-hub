@@ -1,4 +1,5 @@
 # Current request
+- [x] Replaced the tall List Forms strip with the approved dedicated Forms column on wide rows, retaining full-size tiles and compact equal-height closed rows; narrow wrapping, all glyph tabs, expanded meanings, four-variant 网, copy/reveal behavior and Grid verified in the browser; 20 focused tests pass.
 - [x] Fixed List metadata inheriting the Hanzi font. Browser comparison with a real small reference card confirms DM Sans, 12px, weight 500 and 16px line-height for List rank and Radical pills.
 - [x] Confirmed List rank and Radical pill retain shared 12px/500/16px typography, original rank-tier colour, and gold outlined Radical pill; verified hide/reveal and exact variant copying in the browser.
 - [x] Applied Option B: one primary full-size List tile and a wrapping Forms strip below meanings. Browser-checked Characters/Components/Radicals at 1280/1387/2200/400/320px, expansion, exact copy, inert source-only forms, hide/reveal and unchanged Grid; 20 focused tests pass.

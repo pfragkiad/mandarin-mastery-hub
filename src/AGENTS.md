@@ -37,6 +37,6 @@
 
 - List reading blocks use RecordRowReading to reuse each card’s selected rank and identity pills below pinyin without strokes. Expanded wide bodies share parent row tracks via subgrid so the Hanzi, reading and actions span the complete expansion rather than stretching primary meaning 1. This keeps numbered meanings consecutive without changing pill positioning or Grid.
 
-- Glyph List rows render only the primary tile in the left track and reuse the unchanged additionalFormTiles fragment in a final wrapping Forms row under meanings; Grid keeps the original strip. All form boxes use the same reference size and preserve exact hints/copy stamps and inert source-only variants, so form count never changes translation alignment.
+- Glyph List rows render only the primary tile in the left track and reuse the unchanged additionalFormTiles fragment. Wide rows place full-size forms in a dedicated column between meanings and actions, with the caption in the existing top clearance so forms do not increase the common closed-row height; narrow rows wrap the same tiles below. Grid keeps the original strip. Preserve exact hints/copy stamps and inert source-only variants; never reserve empty form slots or shrink tiles.
 
 - RecordRowReading metadata explicitly uses --font-sans like small reference-card headers, because its word-character ancestor owns the Hanzi font; glyph boxes alone retain --font-hanzi.

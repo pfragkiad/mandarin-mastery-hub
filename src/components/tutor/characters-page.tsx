@@ -684,8 +684,8 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
     <EtymologyIndicator recordId={entry.id} hanzi={entry.hanzi} relatedRecords={relatedEtymologyRecords} familyId={entry.kangxiIndex} formKey={entry.radicalVariant} destination={{ ...sourceDestination, card: 'etymology' }} unavailableLabel={`No etymology recorded for ${entry.hanzi}`}/>
   </> : null;
   const cardHeader = header !== undefined ? header : kind !== 'Strokes' && <div className="word-card-top"><span className="word-level-wrap" ref={rowRef}>{rowList ? usageOrder.loaded && <CardTopMeta lead>{singleRank}</CardTopMeta> : metadata !== null && <CardTopMeta lead>{metadata}</CardTopMeta>}{entry.kangxiIndex !== undefined && <RadicalPill number={entry.kangxiIndex} title="Official Kangxi radical index"/>}{componentRadical.length === 1 && componentRadical[0] && <RadicalPill number={componentRadical[0].number} title="Sourced Kangxi radical identity"/>}{substitute ? <span className="word-hsk-id substitute-pill">Substitute<RadicalSubstituteHint/></span> : info.label === 'Component variant' && <span className="word-hsk-id" title="Component variant form">Variant</span>}{entry.script === 'Traditional' && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}{matched && <span className="word-hsk-id phrase-style-pill sound-secondary-pill" title={`${matched} is a secondary reading of ${entry.hanzi}; its primary reading is ${primaryReading(entry.hanzi)}.`}>Secondary reading</span>}</span></div>;
-  // Reuse the exact form boxes in both layouts: List moves them below meanings,
-  // while Grid keeps its original strip. Source-only forms remain inert.
+  // Reuse the exact form boxes in both layouts: wide List gives them their own column,
+  // narrow List wraps them below, and Grid keeps its original strip. Source-only forms stay inert.
   const additionalFormTiles = <>{displayedForms.slice(1).map(glyph => <span key={glyph} lang="zh-CN" className={`tile-form ${(family ? radicalFormIsTraditional(glyph, family.id, false) : historicalRadicalHeading(glyph, entry.kangxiIndex) || glyphScript(glyph) === 'Traditional') ? 'traditional-character' : ''}${radicalTile ? ' is-radical' : ''}`}>{hintGlyph(glyph, shownGlyph(glyph))}<CopyHanzi text={glyph}/></span>)}{sourceVariants.map(form => <span key={`source:${form.glyph}`} lang="zh-CN" className={`tile-form is-source-variant${form.link === 'traditional' ? ' traditional-character' : ''}`} title={`${form.glyph} · ${sourceVariantLabel(form.link)} · not in catalogue`} aria-disabled="true" onClick={event => { event.preventDefault(); event.stopPropagation(); }} onPointerDown={event => event.stopPropagation()}>{form.glyph}</span>)}</>;
   const hasAdditionalForms = displayedForms.length > 1 || sourceVariants.length > 0;
   const tile = <Button ref={tileRef} variant="ghost" className={`word-open catalog-entry${rowList ? ' glyph-usage-reference' : ''}`} aria-label={label} aria-pressed={selected} onPointerEnter={() => setEngaged(true)} onPointerLeave={() => setEngaged(false)} onFocus={() => setEngaged(true)} onBlur={() => setEngaged(false)} onClick={() => onSelect(entry.id)}>
@@ -720,7 +720,9 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
     </>}
     {rowList && hasAdditionalForms && <div className="record-row-forms">
       <span className="example-card-meta">Forms</span>
-      <Button variant="ghost" className="record-row-forms-tiles" aria-label={`Forms of ${entry.hanzi}`} onClick={() => onSelect(entry.id)}>{additionalFormTiles}</Button>
+      {/* A group, not a button: form hints and copy stamps are independent controls.
+          The primary tile remains the keyboard equivalent for this reveal action. */}
+      <div className="record-row-forms-tiles" role="group" aria-label={`Forms of ${entry.hanzi}`} onClick={() => onSelect(entry.id)}>{additionalFormTiles}</div>
     </div>}
     {audioError && <p className="catalog-card-audio-error" role="status">{audioError}</p>}
   </article>;
