@@ -1507,3 +1507,7 @@
 - [x] Owner confirmed Lessons stays as an additional word-only action.
 
 - [x] List rows with no room (actions folded into the menu) show the grid's single rank label instead of every source rank
+
+## Practice only in detail cards
+- [x] Idiom Trace/Recall links open the idiom's own detail card.
+- [x] Remove the separate practice window for every case; text without a card shows a note.
