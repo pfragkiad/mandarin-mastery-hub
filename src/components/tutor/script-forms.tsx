@@ -83,7 +83,7 @@ export function ScriptForms({ glyph, kind = 'Characters', destination = 'referen
   // Only a plain verified pair replaces its information icon; other notes stay intact.
   const verifiedForm = !family && !sourceVariants.length && forms.length === 2
     ? forms.find(entry => entry.script === 'Traditional' && verifiedOneToOneRow(forms[0]?.hanzi ?? '', entry.hanzi)) : undefined;
-  const formList = <div className={`radical-form-list${layout === 'switch' && totalForms > 4 ? ' is-balanced' : ''}`} role="group" aria-label={`Script forms of ${glyph}`} style={layout === 'switch' ? { '--form-switch-cols': formSwitchColumns(totalForms) } as CSSProperties : undefined}>
+  const formList = <div className={`radical-form-list${layout === 'switch' && totalForms > 2 ? ' is-multiple' : ''}`} role="group" aria-label={`Script forms of ${glyph}`} style={layout === 'switch' ? { '--form-switch-cols': formSwitchColumns(totalForms) } as CSSProperties : undefined}>
     {/* Practice's tray: one frame that slides to the chosen form instead of a border appearing. */}
     {layout === 'switch' && <FormSwitchThumb/>}
     {layout === 'switch' && verifiedForm && <span className="form-pair-marker"><VerifiedPairBadge glyph={verifiedForm.hanzi}/></span>}

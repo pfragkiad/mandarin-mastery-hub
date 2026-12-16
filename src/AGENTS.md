@@ -42,3 +42,5 @@
 - RecordRowReading metadata explicitly uses --font-sans like small reference-card headers, because its word-character ancestor owns the Hanzi font; glyph boxes alone retain --font-hanzi.
 
 - Practice success checks are direct children of the progress/selector tile, absolutely pinned to its top-right with header clearance; never put them in the wrapping reading row, so narrow cards cannot drop them below pinyin.
+
+- Form-switch trays with more than two forms use available-width adaptive equal grid tracks with readable tile minimums and the recorded wide column cap; substitute hint wrappers fill their tracks. Never restore fixed narrow column counts or zero-basis squeezed forms, because labels and substitutes would overlap.

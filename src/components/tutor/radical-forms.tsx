@@ -40,9 +40,9 @@ export function RadicalForms({ familyId, selectedKey, destination = 'reference',
     {/* Switch trays carry --form-switch-cols (formSwitchColumns: five forms wrap 3+2, never
         4+1) so the tray's CSS cap — one maximum width per tile — matches its own widest row:
         the picker stops growing there instead of stretching every form into a banner across a
-        wide (resized) detail window. Trays with more forms than fit one row (.is-balanced)
-        become an equal-width grid whose column count balances the rows. */}
-    <div className={`radical-form-list${layout === 'switch' && forms.length > 4 ? ' is-balanced' : ''}`} role="group" aria-label={`Forms of Kangxi radical ${family.id}`} style={layout === 'switch' ? { '--form-switch-cols': formSwitchColumns(forms.length) } as CSSProperties : undefined}>
+        wide (resized) detail window. Groups larger than two use an available-width grid so narrow trays wrap
+        before labels collide. Existing one/two-form layouts stay unchanged. */}
+    <div className={`radical-form-list${layout === 'switch' && forms.length > 2 ? ' is-multiple' : ''}`} role="group" aria-label={`Forms of Kangxi radical ${family.id}`} style={layout === 'switch' ? { '--form-switch-cols': formSwitchColumns(forms.length) } as CSSProperties : undefined}>
       {/* Practice's tray: one frame that slides to the chosen form instead of a border appearing. */}
       {layout === 'switch' && <FormSwitchThumb/>}
       {/* Purple marks exact recorded Traditional forms: historical Kangxi headings

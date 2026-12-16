@@ -3891,6 +3891,7 @@ html .practice-title-glyph.is-radical.is-traditional { color: var(--trad-radical
    tiles (glyph beside label + strokes) in one tray. Recall blanks the glyph box. */
 .form-switch { margin: 0; border: 0; padding: 0; }
 .form-switch .radical-form-list { position: relative; display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 6px; border: 1px solid var(--border); border-radius: var(--form-radius); background: color-mix(in oklab, var(--background) 45%, var(--card)); }
+.form-switch .radical-form-list.is-multiple { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, max(var(--form-switch-tile-min, 190px), calc((100% - (var(--form-switch-cols, 2) - 1) * 6px) / var(--form-switch-cols, 2)))), 1fr)); width: 100%; }
 /* The selector keeps one maximum tile width (--form-switch-tile-max) and the tray hugs that
    cap: --form-switch-cols (form-switch-columns.ts) is the tile count of the tray's widest row,
    so a two-form picker stops at two capped tiles instead of stretching one tile per form
@@ -3903,13 +3904,11 @@ html .practice-title-glyph.is-radical.is-traditional { color: var(--trad-radical
 .form-switch .form-pair-marker { position: absolute; left: 50%; top: 0; transform: translate(-50%, -50%); z-index: 3; }
 html:root .form-pair-marker > .word-hsk-id { background: var(--card); height: auto; min-height: 0; }
 html:root .radical-family-section { --form-switch-tile-max: 340px; }
-/* Trays with more forms than fit one row (form-switch-columns.ts) become an equal-width grid
-   whose column count balances the rows, so five forms wrap 3+2 instead of 4+1 and no tile
-   stretches wider than its siblings. Phones keep the flex wrap below. */
-.form-switch .radical-form-list.is-balanced { display: grid; grid-template-columns: repeat(var(--form-switch-cols), minmax(0, 1fr)); width: 100%; }
-/* Grid tracks size the tiles now, so the flex era's 150px minimum must not hold them
-   (it would overflow phone widths); the column count already keeps the rows balanced. */
-.form-switch .radical-form-list.is-balanced .radical-form-choice { min-width: 0; }
+/* Available tray width, not viewport or form count, determines wrapping. The minimum
+   keeps glyph + label readable; the recorded column count still caps wide balanced rows.
+   Substitute forms have a hint wrapper: its child must fill its own track, not overflow it. */
+html :is(.practice-header, .catalog-detail-forms) .form-switch .radical-form-list.is-multiple > :not(.form-switch-thumb):not(.form-pair-marker) { min-width: 0; }
+.form-switch .radical-form-list.is-multiple > div > .radical-form-choice { width: 100%; min-width: 0; }
 html :is(.practice-header, .catalog-detail-forms) .form-switch .radical-form-choice { position: relative; z-index: 1; flex: 1 1 0; height: auto; min-height: 0; min-width: 150px; flex-direction: row; align-items: center; justify-content: flex-start; gap: 12px; padding: 8px 18px 8px 12px; border-color: transparent; border-radius: var(--form-radius); background: transparent; color: var(--foreground); }
 :is(.practice-header, .catalog-detail-forms) .form-switch .radical-form-choice:not(.is-traditional):not(.is-radical) strong { color: var(--primary); }
 :is(.practice-header, .catalog-detail-forms) .form-switch .radical-form-choice strong { font-size: 34px; line-height: 1.1; flex-shrink: 0; }
@@ -3925,6 +3924,7 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-characte
 html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-traditional { background: color-mix(in oklab, var(--traditional) 14%, var(--card)); border-color: color-mix(in oklab, var(--traditional) 60%, transparent); }
 html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-radical:not(.is-traditional) { background: color-mix(in oklab, var(--hsk-id) 12%, var(--card)); border-color: color-mix(in oklab, var(--hsk-id) 55%, transparent); }
 html :is(.practice-header, .catalog-detail-forms) .form-switch .radical-form-choice:not(.is-selected):is(:hover, :focus-visible) { background: color-mix(in oklab, var(--foreground) 5%, transparent); }
+.form-switch .is-multiple .form-switch-text { overflow-wrap: anywhere; white-space: normal; }
 .form-switch-text { display: flex; flex-direction: column; align-items: flex-start; gap: 1px; text-align: left; min-width: 0; }
 html :is(.practice-header, .catalog-detail-forms, .related-forms) .form-switch-text b { font-size: 16px; font-weight: 500; line-height: 1.3; color: var(--foreground); }
 html :is(.practice-header, .catalog-detail-forms, .related-forms) .form-switch-text small { font-size: 13px; line-height: 1.3; color: var(--muted-foreground); text-align: left; }
