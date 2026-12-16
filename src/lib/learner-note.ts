@@ -6,6 +6,10 @@
  */
 const NON_LEARNER_NOTE_RE = new RegExp(
   [
+    // Contributor and licence credits are attribution, not study help: they belong to
+    // Preferences -> License information (owner 2026-12-16). Anchored so a note that
+    // only happens to mention a licence keeps showing.
+    '^[\\w .&-]*contributors \\(cc by[^)]*\\)\\.?$',
     '\\beditorial\\b',
     '\\beditorially\\b',
     '\\bdraft\\b',
