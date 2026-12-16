@@ -1516,3 +1516,9 @@
 ## Practice only in detail cards
 - [x] Idiom Trace/Recall links open the idiom's own detail card.
 - [x] Remove the separate practice window for every case; text without a card shows a note.
+
+## Tone pages: all speakers and neutral tone
+- [x] Include every recorded two-character word regardless of speaker; admin-only "Speaker: Yue Tan only" switch.
+- [x] File leading 一/不 words under Tone changes from their recorded reading; word links open that case.
+- [x] Add "The neutral tone" as the fifth Tone changes case.
+- [ ] Admin switch not exercised in the browser (needs the admin code); its filter is unit-tested.

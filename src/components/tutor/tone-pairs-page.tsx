@@ -2,7 +2,9 @@
 // pages, ported from the owner's prototype handoff (reports/pinyin-tone-pairs-frontend-handoff.md).
 //
 // Purpose: hear two-syllable words as whole-word recordings, grouped by dictionary tone pair
-// (a 4 × 5 matrix, neutral second tone last) or by tone change (3 + 3, 一, 不).
+// (a 4 × 5 matrix, neutral second tone last) or by tone change (3 + 3, 一, 不, neutral tone).
+// Every recorded speaker is shown; only a verified admin sees the "Yue Tan only" audit switch,
+// which is session-local and never part of the URL, so a shared link cannot narrow a learner's list.
 // Inputs: `mode`, the route's validated search (pair or rule, exact example id, listen)
 // and `onChange(patch, replace)`, which the route turns into navigation. Choosing a cell, a
 // rule or a word pushes history (Back restores it); Listen first only replaces the entry.
@@ -32,7 +34,7 @@ import { usePublishSections } from '@/lib/section-switch';
 import { hasRecording, loadPinyinData, recordingFor, soundId, toneMark, type PinyinData, type Tone } from '@/lib/pinyin-guide';
 import {
   DEFAULT_PAIR, DEFAULT_RULE, FIRST_TONES, RULE_ORDER, SECOND_TONES, TONE_RULES,
-  loadTonePairs, matrixPairOrder, pairLabel, pairPool, rulePool, resolveToneRule, selectedExample, toneLabel, tonesChanged,
+  loadTonePairs, matrixPairOrder, neutralPitchNote, primarySpeakerOnly, pairLabel, pairPool, rulePool, resolveToneRule, selectedExample, toneLabel, tonesChanged,
   type TonePairData, type TonePairExample, type ToneRule, type ToneChangesSearch, type TonePairsSearch,
 } from '@/lib/tone-pairs';
 import { SourceInfo } from './source-info';
@@ -55,6 +57,7 @@ import { SoundDetailHeading } from './sound-detail-heading';
 import { ExampleSection, ExampleTabs } from './example-tabs';
 import { SoundPlaybackRow } from './sound-playback-row';
 import { toSentenceWord } from './use-sentence-words';
+import { useAdminAccess } from '@/lib/admin-access';
 
 export type ToneSoundsMode = 'pairs' | 'changes';
 type Search = TonePairsSearch & ToneChangesSearch;
@@ -78,7 +81,11 @@ const IDLE: Status = { kind: 'idle', text: '' };
 type ActiveToneCard = { row: 'written'; index: number } | { row: 'written' | 'spoken'; index: 'all' } | null;
 
 export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMode; search: Search; onChange: (patch: ToneSoundsPatch, replace?: boolean) => void }) {
-  const [data, setData] = useState<TonePairData | null>(null);
+  const [allData, setData] = useState<TonePairData | null>(null);
+  // Admin audit only: narrow every pool to the bank's original speaker. Fails closed when locked.
+  const admin = useAdminAccess();
+  const [primaryOnly, setPrimaryOnly] = useState(false);
+  const data = useMemo(() => allData && admin && primaryOnly ? primarySpeakerOnly(allData) : allData, [allData, admin, primaryOnly]);
   const [failed, setFailed] = useState(false);
   const [attempt, setAttempt] = useState(0);
   // Pair/rule selection opens the same top-anchored window as the Sound chart. Bare
@@ -197,9 +204,11 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
       : !data || !row ? <p className="library-note">Loading words…</p>
       : <div className="tone-sounds-layout">
         <div className="tone-sounds-main">
+          {admin && <div className="tone-sounds-admin"><button type="button" className={`filter-upto-toggle${primaryOnly ? ' active' : ''}`} aria-pressed={primaryOnly}
+            title="Admin: show only Yue Tan's recordings" onClick={() => { stop(); setPrimaryOnly(value => !value); }}>Speaker: Yue Tan only</button></div>}
           {mode === 'pairs'
             ? <PairMatrix data={data} pair={pair} hidden={hidden} onPick={p => onChange({ pair: p, example: undefined })}/>
-            : <RuleList rule={rule} onPick={r => onChange({ rule: r, example: r === rule ? search.example : undefined, closed: undefined })}/>}
+            : <RuleList data={data} rule={rule} onPick={r => onChange({ rule: r, example: r === rule ? search.example : undefined, closed: undefined })}/>}
         </div>
         {/* Mount only while open so the shared window records the actual opening
             history entry. Close/Back then return to the source grid or details,
@@ -263,14 +272,15 @@ export function PairMatrix({ data, pair, hidden, onPick }: { data: TonePairData;
   </section>;
 }
 
-/** Four focus cards: the two 一 changes have independent exact-example pools. */
-export function RuleList({ rule, onPick }: { rule: ToneRule; onPick: (rule: ToneRule) => void }) {
+/** Focus cards: the two 一 changes have independent exact-example pools, and the neutral-tone
+ * card re-reads the matrix's neutral column. Each card says how many recorded words it holds. */
+export function RuleList({ data, rule, onPick }: { data?: TonePairData; rule: ToneRule; onPick: (rule: ToneRule) => void }) {
   return <section className="tone-rule-section" aria-label="Tone changes">
-    <h2 className="pinyin-group-title">Common tone changes <span>4 focus areas</span></h2>
+    <h2 className="pinyin-group-title">Common tone changes <span>{RULE_ORDER.length} focus areas</span></h2>
     <div className="tone-rule-list">
       {RULE_ORDER.map(id => { const r = TONE_RULES[id]; return <button key={id} type="button" className={`tone-rule${rule === id ? ' is-selected' : ''}`} aria-pressed={rule === id} onClick={() => { detailTrail.clear(); onPick(id); }}>
         <span className="tone-rule-symbol" lang={r.hanzi ? 'zh-CN' : undefined}>{r.symbol}</span>
-        <span className="tone-rule-copy"><strong>{r.title}</strong><span>{r.description}</span><small>{r.short}</small></span>
+        <span className="tone-rule-copy"><strong>{r.title}</strong><span>{r.description}</span><small>{r.short}{data ? ` · ${rulePool(data, id).length} words` : ''}</small></span>
       </button>; })}
     </div>
     <p className="tone-sounds-helper"><strong>Speech has context.</strong> A third tone often stays low before a non-third tone. Longer third-tone chains depend on phrasing. This small sample does not cover every exception or regional pattern.</p>
@@ -321,6 +331,7 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
     : toneLabel(row.citationTones);
   const description = changed
     ? `${toneLabel(row.citationTones)} → ${toneLabel(row.expectedSpokenTones)} · Expected in speech · draft`
+    : neutralPitchNote(row) ? `Dictionary tones: ${toneLabel(row.citationTones)} · ${neutralPitchNote(row)}`
     : `Dictionary tones: ${toneLabel(row.citationTones)}`;
   const selectedRecord = row.vocabularyEntryId ? wordsById.get(row.vocabularyEntryId) : undefined;
   const selectedWord: HintWord | null = selectedRecord ? toSentenceWord(selectedRecord) : null;

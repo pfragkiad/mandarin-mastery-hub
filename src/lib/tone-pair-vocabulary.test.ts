@@ -3,7 +3,7 @@ import inventory from '@/data/pinyin/inventory.json';
 import authored from '@/data/pinyin/tone-pairs.json';
 import { words, type Word } from './mandarin';
 import { enrichTonePairs, toneExamplesByHsk, vocabularyToneExample } from './tone-pair-vocabulary';
-import type { TonePairData } from './tone-pairs';
+import { exampleToneRule, neutralPitchNote, primarySpeakerOnly, rulePool, type TonePairData } from './tone-pairs';
 import type { PinyinSyllable } from './pinyin-guide';
 
 const data = authored as unknown as TonePairData;
@@ -30,6 +30,38 @@ describe('recorded two-character tone associations', () => {
     expect(vocabularyToneExample({ ...base, audio: null }, syllables)).toBeNull();
     expect(vocabularyToneExample({ ...base, entryKind: 'phrase' }, syllables)).toBeNull();
     expect(vocabularyToneExample({ ...base, pinyin: 'nǐ' }, syllables)).toBeNull();
+  });
+  it('accepts any recorded speaker and names them for the admin audit filter', () => {
+    const other = vocabularyToneExample({ ...base, audio: { url: 'https://example.test/other.mp3', source: 'Wikimedia Lingua Libre / CanonNi', license: 'CC0' } }, syllables);
+    expect(other?.audio.speaker).toBe('CanonNi');
+    expect(vocabularyToneExample(base, syllables)?.audio.speaker).toBe('Yue Tan');
+    const all = { examples: [other!, vocabularyToneExample(base, syllables)!] };
+    expect(primarySpeakerOnly(all).examples.map(e => e.audio.speaker)).toEqual(['Yue Tan']);
+  });
+  it('includes 早上 under 3 + neutral from its own recording', () => {
+    const word = words.find(w => w.hanzi === '早上' && w.audio?.url);
+    if (!word) throw new Error('Missing recorded 早上 fixture');
+    const row = vocabularyToneExample(word, syllables);
+    expect(row?.pair).toBe('3-5');
+    expect(row?.inPairMatrix).toBe(true);
+    expect(rulePool({ examples: [row!] }, 'neutral')).toHaveLength(1);
+    expect(neutralPitchNote(row!)).toBe('After tone 3 the neutral syllable sits higher');
+  });
+  it('files a leading 一/不 by its own recorded reading, never by the following tone', () => {
+    const make = (hanzi: string, pinyin: string) => vocabularyToneExample({ ...base, hanzi, pinyin }, syllables);
+    const yang = make('一样', 'yíyàng');
+    expect([yang?.rule, yang?.inPairMatrix, yang?.citationTones, yang?.expectedSpokenTones, yang?.citationSyllables[0]]).toEqual(['yi', false, [1, 4], [2, 4], 'yī']);
+    expect(exampleToneRule(yang!)).toBe('yi-2');
+    expect(exampleToneRule(make('一般', 'yìbān')!)).toBe('yi-4');
+    const bu = make('不用', 'búyòng');
+    expect([bu?.rule, bu?.inPairMatrix, bu?.citationTones, bu?.expectedSpokenTones]).toEqual(['bu', false, [4, 4], [2, 4]]);
+    const plain = make('不久', 'bùjiǔ');
+    expect([plain?.rule, plain?.inPairMatrix, plain?.expectedSpokenTones]).toEqual(['bu', false, [4, 3]]);
+    // An ordinal 一 recorded as yī and a non-leading 一 stay ordinary matrix words.
+    const ordinal = make('一流', 'yīliú');
+    expect([ordinal?.rule, ordinal?.inPairMatrix, ordinal?.pair]).toEqual([null, true, '1-2']);
+    const last = make('统一', 'tǒngyī');
+    expect([last?.rule, last?.inPairMatrix, last?.pair]).toEqual([null, true, '3-1']);
   });
   it('adds existing recorded words without replacing authored IDs or duplicating exact records', () => {
     const enriched = enrichTonePairs(data, words, syllables);

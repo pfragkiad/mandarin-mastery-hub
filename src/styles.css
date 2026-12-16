@@ -6094,6 +6094,8 @@ html:root .tone-matrix { max-width: 1120px; }
 .tone-matrix-audio button { width: 24px; height: 24px; }
 .tone-matrix-audio button svg { width: 13px; height: 13px; }
 
+/* Admin-only speaker audit switch above the tone matrix / rule cards. */
+.tone-sounds-admin { display: flex; justify-content: flex-end; margin-bottom: 12px; }
 /* Tone change focus areas. */
 .tone-rule-list { display: grid; margin-bottom: 12px; }
 .tone-rule { display: grid; align-items: center; text-align: left; border: 1px solid var(--border); border-radius: var(--form-radius); background: var(--card); color: var(--foreground); cursor: pointer; transition: border-color .15s; }
