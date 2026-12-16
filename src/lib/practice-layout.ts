@@ -9,8 +9,14 @@ export type PracticePage = { blocks: PracticeBlock[] };
 // Rows that fill one A4 page for a single-character sheet (model → trace → copy → memory).
 export const SINGLE_CHARACTER_ROWS = 12;
 export const PRACTICE_CELLS_PER_ROW = 10;
+export type PracticePaper = 'A4' | 'Letter';
+/** Physical paper dimensions shared by preview, print and PDF (millimetres). */
+export const PRACTICE_PAPER = {
+  A4: { width: 210, height: 297, blockHeight: 185, singleRows: 12 },
+  Letter: { width: 215.9, height: 279.4, blockHeight: 165, singleRows: 11 },
+} as const;
 
-export function buildPracticePages(tokens: PracticeToken[], rows: 1 | 2, strokeCounts: Record<string, number> = {}): PracticePage[] {
+export function buildPracticePages(tokens: PracticeToken[], rows: 1 | 2, strokeCounts: Record<string, number> = {}, paper: PracticePaper = 'A4'): PracticePage[] {
   const unique = new Map<string, PracticeToken>();
   // Dedupe by glyph only: a repeated character (爸爸) gets one practice block,
   // keeping the first reading, not one block per occurrence.
@@ -20,7 +26,7 @@ export function buildPracticePages(tokens: PracticeToken[], rows: 1 | 2, strokeC
   if (unique.size === 1) {
     const token = [...unique.values()][0];
     if (!token) return [];
-    return [{ blocks: [{ kind: 'character', token, rows: SINGLE_CHARACTER_ROWS }] }];
+    return [{ blocks: [{ kind: 'character', token, rows: PRACTICE_PAPER[paper].singleRows }] }];
   }
   const blocks: PracticeBlock[] = [...unique.values()].map((token) => ({ kind: 'character', token, rows }));
   const segments = Math.ceil(tokens.length / PRACTICE_CELLS_PER_ROW);
@@ -35,7 +41,7 @@ export function buildPracticePages(tokens: PracticeToken[], rows: 1 | 2, strokeC
     const stepHeight = block.kind === 'character' && (strokeCounts[block.token.text] ?? 0) > 0
       ? Math.ceil((strokeCounts[block.token.text] ?? 0) / 20) * 9 + 3 : 0;
     const size = block.kind === 'character' ? block.rows * 18 + 6 + stepHeight : 65;
-    if (page.blocks.length && height + size > 185) {
+    if (page.blocks.length && height + size > PRACTICE_PAPER[paper].blockHeight) {
       pages.push(page);
       page = { blocks: [] };
       height = 0;

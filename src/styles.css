@@ -1658,6 +1658,7 @@ html:root .kangxi-identity-rows { margin-top: 8px; }
 .practice-options .toggle label { font-size: 12px; color: var(--foreground); cursor: pointer; }
 .practice-options .toggle > button { flex-shrink: 0; }
 .practice-options .practice-preview-print { margin-left: auto; height: 40px; font-size: 12px; }
+.practice-options .practice-preview-download { height: 40px; font-size: 12px; }
 /* One inset for every dropdown arrow: native <select>s draw it as a background
    image at this distance from the right border, Radix triggers (buttons) reserve
    the same room with padding so their inline chevron lands in the same place. */
@@ -1689,6 +1690,7 @@ html:root [role='option'].pinyin-filter-option { min-height: 32px; }
   .practice-options select { width: 100%; }
   .practice-options .toggle { flex: 1 1 140px; }
   .practice-options .practice-preview-print { width: 100%; margin-left: 0; }
+  .practice-options .practice-preview-download { width: 100%; }
 }
 .practice-pages { flex: 1 1 auto; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; align-items: center; gap: 20px; padding: 16px; background: var(--muted); border-radius: var(--control-radius); }
 .practice-page { flex: none; }

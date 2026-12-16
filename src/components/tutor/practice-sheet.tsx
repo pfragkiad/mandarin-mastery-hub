@@ -1,11 +1,12 @@
-import { useEffect, useMemo, useState, type ReactNode } from 'react';
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { MeaningText } from './meaning-text';
-import { Printer } from 'lucide-react';
+import { Download, Printer } from 'lucide-react';
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from '@/components/ui/dialog';
 import { Button } from '@/components/ui/button';
 import { Switch } from '@/components/ui/switch';
-import { buildPracticePages, PRACTICE_CELLS_PER_ROW, type PracticeBlock, type PracticeToken } from '@/lib/practice-layout';
+import { buildPracticePages, PRACTICE_CELLS_PER_ROW, PRACTICE_PAPER, type PracticePaper, type PracticeBlock, type PracticeToken } from '@/lib/practice-layout';
 import { loadStrokeGeometry } from '@/lib/character-enrichment';
+import { preparePracticePdf, downloadPracticePdf } from './practice-sheet-pdf';
 
 type StrokeModel = { strokes: string[] } | null;
 
@@ -138,10 +139,27 @@ export function PracticeSheet({ text, pinyin, meaning, onClose, outlines }: { te
   const [showMeaning, setShowMeaning] = useState(true);
   const [showCumulative, setShowCumulative] = useState(true);
   const [printing, setPrinting] = useState(false);
+  const [paper, setPaper] = useState<PracticePaper>('A4');
+  const preview = useRef<HTMLDivElement>(null);
+  const [pdf, setPdf] = useState<{ key: string; blob: Blob } | null>(null);
+  const [pdfError, setPdfError] = useState('');
+  const [pdfAttempt, setPdfAttempt] = useState(0);
   const models = useStrokeModels(tokens, outlines);
   const pages = useMemo(() => buildPracticePages(tokens, rows, showCumulative
     ? Object.fromEntries(Object.entries(models.assets).map(([glyph, model]) => [glyph, model?.strokes.length ?? 0]))
-    : {}), [tokens, rows, showCumulative, models.assets]);
+    : {}, paper), [tokens, rows, showCumulative, models.assets, paper]);
+  const pdfKey = JSON.stringify([text, pinyin, meaning, paper, rows, diagonal, showPinyin, showMeaning, showCumulative, models.loading]);
+  const readyPdf = pdf?.key === pdfKey ? pdf.blob : null;
+  // Prepare before the click so Download remains a direct user gesture on phones.
+  useEffect(() => {
+    if (models.loading || !preview.current) return;
+    let live = true;
+    setPdfError('');
+    void preparePracticePdf(preview.current, paper).then(blob => {
+      if (live) setPdf({ key: pdfKey, blob });
+    }, () => { if (live) setPdfError('The PDF could not be prepared. Try again, or use Print to save as PDF.'); });
+    return () => { live = false; };
+  }, [pdfKey, pdfAttempt, paper, models.loading]);
   const singleCharacter = new Set(tokens.map(t => t.text)).size === 1;
   useEffect(() => {
     document.body.classList.add('practice-printing');
@@ -161,13 +179,20 @@ export function PracticeSheet({ text, pinyin, meaning, onClose, outlines }: { te
     } finally { setPrinting(false); }
   };
   const fallback = Object.values(models.assets).some(asset => asset === null);
+  const size = PRACTICE_PAPER[paper];
   return <Dialog open onOpenChange={open => { if (!open) onClose(); }}>
     {/* Explicit dismissal only (X or Escape), like the detail cards underneath. */}
     <DialogContent className="practice-sheet-root" onInteractOutside={event => event.preventDefault()}>
       <DialogTitle className="no-print">Handwriting practice sheet</DialogTitle>
-      <DialogDescription className="no-print">{pages.length} A4 {pages.length === 1 ? 'page' : 'pages'} · Print at 100%, without headers or footers. You can also save it as a PDF.</DialogDescription>
+      <style>{`@media print { @page { size: ${paper}; margin: 0; } body.practice-printing .practice-page { width: ${size.width}mm; height: ${size.height - 1}mm; } }`}</style>
+      <DialogDescription className="no-print">{pages.length} {paper} {pages.length === 1 ? 'page' : 'pages'} · Print at 100%, without headers or footers, or download a PDF.</DialogDescription>
       <div className="practice-preview-controls no-print">
         <div className="practice-options">
+          <label>Paper size
+            <select value={paper} onChange={e => setPaper(e.target.value === 'Letter' ? 'Letter' : 'A4')}>
+              <option value="A4">A4</option><option value="Letter">Letter</option>
+            </select>
+          </label>
           {!singleCharacter && (
             <label>
               Rows per character
@@ -199,12 +224,16 @@ export function PracticeSheet({ text, pinyin, meaning, onClose, outlines }: { te
           <Button className="practice-preview-print" onClick={() => void print()} disabled={models.loading || printing}>
             <Printer />{models.loading ? 'Preparing models…' : printing ? 'Opening print dialog…' : 'Print practice sheet'}
           </Button>
+          <Button className="practice-preview-download" variant="outline" disabled={!readyPdf} onClick={() => {
+            if (readyPdf) void downloadPracticePdf(readyPdf, `mandarin-practice-${text}-${paper}.pdf`).catch(() => setPdfError('The PDF could not be downloaded. Try again, or use Print.'));
+          }}><Download/>{readyPdf ? 'Download PDF' : 'Preparing PDF…'}</Button>
         </div>
+        {pdfError && <p role="alert">{pdfError} <Button variant="link" onClick={() => { setPdf(null); setPdfAttempt(value => value + 1); }}>Try again</Button></p>}
         {fallback && <p className="muted text-sm">Some stroke outlines are unavailable; those models use your reading font instead.</p>}
       </div>
-      <div className="practice-pages" aria-label="Practice sheet preview" aria-busy={models.loading}>
+      <div ref={preview} className="practice-pages" aria-label="Practice sheet preview" aria-busy={models.loading}>
         {pages.map((page, i) => (
-          <article className="practice-page" key={i}>
+          <article className="practice-page" style={{ aspectRatio: `${size.width} / ${size.height}` }} key={i}>
             <header className="practice-paper-header">
               <div className="practice-paper-heading">
                 <h2>Mandarin handwriting practice</h2>
