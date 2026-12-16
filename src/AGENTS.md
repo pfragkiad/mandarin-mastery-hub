@@ -40,3 +40,5 @@
 - Glyph List rows render only the primary tile in the left track and reuse the unchanged additionalFormTiles fragment. Wide rows place full-size forms in a dedicated column between meanings and actions, with the caption in the existing top clearance so forms do not increase the common closed-row height; narrow rows wrap the same tiles below. Grid keeps the original strip. Preserve exact hints/copy stamps and inert source-only variants; never reserve empty form slots or shrink tiles.
 
 - RecordRowReading metadata explicitly uses --font-sans like small reference-card headers, because its word-character ancestor owns the Hanzi font; glyph boxes alone retain --font-hanzi.
+
+- Practice success checks are direct children of the progress/selector tile, absolutely pinned to its top-right with header clearance; never put them in the wrapping reading row, so narrow cards cannot drop them below pinyin.

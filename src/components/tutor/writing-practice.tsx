@@ -356,7 +356,9 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
       {hintGlyph
         ? <HintChar glyph={hintGlyph} className="stroke-progress-picture">{picture}<RepeatBadge repeat={word?.repeat}/></HintChar>
         : <span className="stroke-progress-picture" aria-hidden={onReveal ? undefined : true}>{onReveal ? <RecallRevealTarget multiCharacter={Boolean(word)} onReveal={onReveal}>{picture}<RepeatBadge repeat={word?.repeat}/></RecallRevealTarget> : <>{picture}<RepeatBadge repeat={word?.repeat}/></>}</span>}
-      {/* Word position and completion share the reading row; no rank on the draw card. */}
+      {/* Completion is a direct tile child so wrapping reading/pills cannot move its corner. */}
+      {resultHasSuccessTick(result) && <Check className="word-strip-done" aria-hidden="true"/>}
+      {/* Word position shares the reading row; no rank on the draw card. */}
       {/* Reading and speaker stay separate from the completed-stroke status below. */}
       {word ? <span className="stroke-progress-head">
         {word.reading && <span className="word-strip-reading">
@@ -364,14 +366,12 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
           {word.glyph && <GlyphReadingSpeaker spoken={word.glyph} reading={word.reading} variant="tile" onError={word.onError}/>}
         </span>}
         {identity}<TilePosition fact={fact}/>
-        {resultHasSuccessTick(result) && <Check className="word-strip-done" aria-hidden="true"/>}
       </span> : reading ? <span className="stroke-progress-head">
         <span className="word-strip-reading">{isMultiReading(reading.reading)
           ? <MultiReadingSpeakers spoken={reading.spoken} reading={reading.reading} variant="tile" textClassName="pinyin word-strip-pinyin" onError={reading.onError}/>
           : <><span className="pinyin word-strip-pinyin" aria-hidden="true">{reading.reading}</span><GlyphReadingSpeaker spoken={reading.spoken} reading={reading.reading} variant="tile" onError={reading.onError}/></>}</span>
         {identity}
-        {resultHasSuccessTick(result) && <Check className="word-strip-done" aria-hidden="true"/>}
-      </span> : <span className="stroke-progress-head">{identity}{resultHasSuccessTick(result) && <Check className="word-strip-done" aria-hidden="true"/>}</span>}
+      </span> : <span className="stroke-progress-head">{identity}</span>}
       {fact && <TileMeaning fact={fact}/>}
       {/* Narrow cards give the selector count its own row instead of squeezing the reading. */}
       {word && <span className="stroke-progress-position-row"><TilePosition fact={fact}/></span>}
@@ -1682,8 +1682,8 @@ function WordCharacterStrip({ characters, repeats, focus, hideGlyphs, mode, prog
             <GlyphReadingSpeaker spoken={c} reading={single} variant="tile" onError={onError}/>
           </span>}
           {revealed && identity}{!menu && <TilePosition fact={cardFact}/>}
-          {resultHasSuccessTick(result) && <Check className="word-strip-done" aria-hidden="true"/>}
         </span>
+        {resultHasSuccessTick(result) && <Check className="word-strip-done" aria-hidden="true"/>}
         {/* The menu lists a short one-line translation; the closed card keeps the whole one. */}
         {menu ? cardFact.meaning && <span className="stroke-progress-meaning is-brief" title={cardFact.meaning}><span className="glyph-usage-meaning"><MeaningText text={cardFact.meaning}/></span></span> : <TileMeaning fact={cardFact}/>}
         {!menu && <span className="stroke-progress-position-row"><TilePosition fact={cardFact}/></span>}

@@ -6748,8 +6748,9 @@ html:root .daily-hero-copy > p {
 .word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile) :is(.tile-speaker, .lesson-hint-char) { pointer-events: auto; }
 .word-strip-picker > .stroke-progress-tile .recall-reveal-target { pointer-events: auto; }
 .word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile) > .word-strip-select { display: none; }
-/* Completion belongs to the reading row, not the card corner. */
-.stroke-progress-head > .word-strip-done { position: static; flex: 0 0 15px; margin-left: auto; align-self: center; }
+/* Keep completion outside the wrapping header; reserve its corner beside reading/pills. */
+.stroke-progress-tile > .word-strip-done { top: var(--small-card-edge-gap); right: var(--small-card-edge-gap); z-index: 2; }
+.stroke-progress-tile.is-done > .stroke-progress-head { padding-right: 23px; }
 html :is(.practice-progress-row > .stroke-progress-tile, .word-strip-picker > :is(.stroke-progress-tile, .word-strip-tile)) .pinyin { font-size: var(--small-card-pinyin-size); line-height: var(--small-card-pinyin-line); }
 /* Title line: reading, speaker and stroke count on the left; rank and word position pushed to
    the right, dropping to their own line when the card is too narrow (small screens). */
@@ -7085,9 +7086,8 @@ html:root .glyph-parent-card > .detail-sentence-example.sentence-layout-stacked 
 /* Page counters share the existing navigation buttons without an extra target action. */
 html:root .catalog-pagination button.catalog-page-counter { padding-inline: 4px; font-size: inherit; font-weight: inherit; }
 
-/* Draw card: "Character 1 of 4" shares the reading line, far right; the tick follows it. */
+/* Draw card: "Character 1 of 4" shares the reading line; completion stays in the tile corner. */
 .stroke-progress-head > .stroke-progress-position { margin-left: auto; padding-left: 10px; }
-.stroke-progress-head > .stroke-progress-position + .word-strip-done { margin-left: 8px; }
 /* Stroke progress in chunks: one per recorded stroke, evenly spaced; drawn ones filled, the
    stroke you are on outlined (hidden once every stroke is drawn). */
 .word-strip-progress.is-chunked { display: flex; gap: 4px; height: 8px; overflow: visible; background: none; border-radius: 0; }
