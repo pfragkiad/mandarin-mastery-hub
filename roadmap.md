@@ -1,4 +1,7 @@
 # Current request
+- [x] Fixed List metadata inheriting the Hanzi font. Browser comparison with a real small reference card confirms DM Sans, 12px, weight 500 and 16px line-height for List rank and Radical pills.
+- [x] Confirmed List rank and Radical pill retain shared 12px/500/16px typography, original rank-tier colour, and gold outlined Radical pill; verified hide/reveal and exact variant copying in the browser.
+- [x] Applied Option B: one primary full-size List tile and a wrapping Forms strip below meanings. Browser-checked Characters/Components/Radicals at 1280/1387/2200/400/320px, expansion, exact copy, inert source-only forms, hide/reveal and unchanged Grid; 20 focused tests pass.
 - [x] Removed action-induced gaps in expanded List meanings and restored the selected rank/identity pills below pinyin. Checked wide/current/narrow screens, all seven List tabs, source switching, whole pills and unchanged Grid; 29 focused tests pass.
 - [x] Applied the designer's List layout: wide Hanzi/reading + central meanings + right action grid and two-column expanded examples; narrow meaning below with bookmark/menu, one-column examples and separate long-phrase reading rows. Preserved fonts, colours, pills and Grid. Browser-checked all seven tabs at 1642/400px plus Characters/Words/Idioms/Phrases at 1280/1000/800/320px; 29 focused tests pass.
 - [x] Gave List rows' Hanzi tile equal breathing room by raising the space under the action line to the original 18px space below the tile (bottom space unchanged). Browser-checked both libraries; pills stay centred.
