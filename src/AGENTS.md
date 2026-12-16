@@ -34,3 +34,5 @@
 - Reading sections alternate two subtle grey backgrounds by their reading-row index; expansion changes content visibility only, never the section colour. The separate Unihan overview retains its own styling.
 
 - Admin presentation state comes from admin-access.ts only after server verification (including restored tab codes); Workspace exposes Web search as enabled only for verified admins with explicit opt-in, so all existing cards/hints/details fail closed without separate surface checks.
+
+- List reading blocks use RecordRowReading to reuse each card’s selected rank and identity pills below pinyin without strokes. Expanded wide bodies share parent row tracks via subgrid so the Hanzi, reading and actions span the complete expansion rather than stretching primary meaning 1. This keeps numbered meanings consecutive without changing pill positioning or Grid. Narrow multi-form glyph rows reuse the phrase stacking layout to keep readings and atomic pills from being squeezed beside their tiles.

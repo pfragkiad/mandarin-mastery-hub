@@ -1,4 +1,5 @@
 # Current request
+- [x] Removed action-induced gaps in expanded List meanings and restored the selected rank/identity pills below pinyin. Checked wide/current/narrow screens, all seven List tabs, source switching, whole pills and unchanged Grid; 29 focused tests pass.
 - [x] Applied the designer's List layout: wide Hanzi/reading + central meanings + right action grid and two-column expanded examples; narrow meaning below with bookmark/menu, one-column examples and separate long-phrase reading rows. Preserved fonts, colours, pills and Grid. Browser-checked all seven tabs at 1642/400px plus Characters/Words/Idioms/Phrases at 1280/1000/800/320px; 29 focused tests pass.
 - [x] Gave List rows' Hanzi tile equal breathing room by raising the space under the action line to the original 18px space below the tile (bottom space unchanged). Browser-checked both libraries; pills stay centred.
 - [x] Kept the readings-form resize grip outside its scrollbar; browser-checked scrolling, resizing and viewport clearance at 1280/1642/640px with a reserved scrollbar, and 11 focused tests pass.

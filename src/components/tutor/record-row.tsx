@@ -122,6 +122,12 @@ export function rowToolsNeedMenu(neededWidth: number, cardWidth: number): boolea
   return neededWidth > cardWidth + 1;
 }
 
+/** Keep pinyin and the record's existing rank/identity pills in one left-column block.
+ * Grid returns the original reading unchanged; List adds metadata below, never strokes. */
+export function RecordRowReading({ enabled, metadata, children }: { enabled: boolean; metadata: ReactNode; children: ReactNode }) {
+  return enabled ? <span className="record-row-reading">{children}{metadata}</span> : <>{children}</>;
+}
+
 /** List places actions beside the record; Grid keeps the card's original metadata header. */
 export function RecordRowHeading({ enabled, header, tools }: { enabled: boolean; header: ReactNode; tools: ReactNode }) {
   return enabled ? tools && <div className="record-row-heading">{tools}</div> : <>{header}</>;
