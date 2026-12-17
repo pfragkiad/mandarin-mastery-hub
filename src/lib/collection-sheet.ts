@@ -1,7 +1,7 @@
 /**
  * Printable study sheet for a bookmark collection: pure page layout, no DOM.
  *
- * Every entry is one fixed-height row (its texts are cropped to a line), so pages can be
+ * Every entry is one fixed-height row (pinyin is one line, meanings at most two), so pages can be
  * filled deterministically: rows fill a column top to bottom, columns fill a page left to
  * right, and the practice sheet and its solution share the same pages and entry numbers —
  * number 17 on the practice sheet is answered by number 17 on the solution.

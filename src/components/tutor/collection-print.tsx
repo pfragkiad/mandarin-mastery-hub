@@ -22,8 +22,8 @@ import { WritingCellGuides } from './writing-cell-guides';
  * - `job`: which sheet is being sent to the printer right now.
  *
  * Two previews sit side by side: the practice sheet as chosen, and the solution, which always
- * shows every face on the same pages with the same numbers. Long texts are cropped to one
- * line so every row has the same height and the two sheets stay aligned.
+ * shows every face on the same pages with the same numbers. Pinyin stays on one line and
+ * meanings wrap to at most two within the fixed row, keeping the two sheets aligned.
  *
  * Printing: the preview is only a sample (its first pages), so the full sheet is rendered
  * into a body-level portal just for the print and everything else is hidden by the
@@ -118,7 +118,7 @@ export function CollectionPrint({ name, groups, loading, unmatched }: { name: st
         <Button variant="outline" disabled={job !== null} onClick={() => setJob('both')}><Printer aria-hidden="true"/>Print both</Button>
       </div>
     </div>
-    <p className="library-source-note">{total.toLocaleString('en-US')} {total === 1 ? 'card' : 'cards'} · {pagesLabel(pages.length)} per sheet on {paper} · primary reading and its first meaning, cropped to one line · print at 100% without headers or footers{unmatched ? ` · ${unmatched.toLocaleString('en-US')} saved ${unmatched === 1 ? 'item has' : 'items have'} no card and ${unmatched === 1 ? 'is' : 'are'} left out` : ''}</p>
+    <p className="library-source-note">{total.toLocaleString('en-US')} {total === 1 ? 'card' : 'cards'} · {pagesLabel(pages.length)} per sheet on {paper} · primary reading and its first meaning, up to two lines · print at 100% without headers or footers{unmatched ? ` · ${unmatched.toLocaleString('en-US')} saved ${unmatched === 1 ? 'item has' : 'items have'} no card and ${unmatched === 1 ? 'is' : 'are'} left out` : ''}</p>
     <div className="collections-print-previews">{preview(false)}{preview(true)}</div>
     {job && createPortal(<div className="collection-print-root" style={{ width: `${size.width}mm` }}>
       {job !== 'solution' && <SheetPages name={name} pages={pages} columns={columns} view={view} solution={false} paper={paper} exact/>}
