@@ -46,3 +46,34 @@ export function buildSheetPages(groups: readonly SheetGroup[], columns: SheetCol
   for (let index = 0; index < filled.length; index += columns) pages.push(filled.slice(index, index + columns));
   return pages;
 }
+
+/** Small seeded generator (mulberry32): one seed always gives the same order, so the practice
+ * sheet, its solution, the preview and the print all agree until Shuffle picks a new seed. */
+function seededRandom(seed: number): () => number {
+  let state = seed >>> 0;
+  return () => {
+    state = (state + 0x6d2b79f5) >>> 0;
+    let t = state;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+/** Which entries a sheet prints: the whole collection in its own order, or — after Shuffle —
+ * a seeded random order (Fisher–Yates), then at most `limit` of them. A limit with a shuffle
+ * is therefore a random sample; a limit alone keeps the first entries. `limit` null, or a
+ * number that is not a positive whole count, prints everything. Entries are never changed. */
+export function selectSheetEntries(groups: readonly SheetGroup[], seed: number | null, limit: number | null): SheetEntry[] {
+  const all = groups.flatMap(group => group.entries);
+  if (seed !== null) {
+    const random = seededRandom(seed);
+    for (let index = all.length - 1; index > 0; index -= 1) {
+      const other = Math.floor(random() * (index + 1));
+      const moved = all[index]!;
+      all[index] = all[other]!;
+      all[other] = moved;
+    }
+  }
+  return limit !== null && Number.isInteger(limit) && limit > 0 ? all.slice(0, limit) : all;
+}

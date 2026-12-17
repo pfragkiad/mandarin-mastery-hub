@@ -1729,6 +1729,7 @@ html:root [role='option'].pinyin-filter-option { min-height: 32px; }
   .practice-options { gap: 16px; }
   .practice-options > label { flex: 1 1 100%; }
   .practice-options select { width: 100%; }
+  .practice-options input:is([type="text"], [type="number"]) { width: 100%; }
   .practice-options .toggle { flex: 1 1 140px; }
   .practice-options .practice-preview-print { width: 100%; margin-left: 0; }
   .practice-options .practice-preview-download { width: 100%; }
@@ -7756,8 +7757,16 @@ html:root .collections-print-actions > button { height: 40px; }
 @container collections (max-width: 820px) { .collections-print-previews { grid-template-columns: minmax(0, 1fr); } .collections-print-actions { margin-left: 0; } }
 .collection-sheet-page { container-type: inline-size; width: 100%; overflow: hidden; background: var(--paper); color: var(--paper-ink); border: 1px solid var(--border); border-radius: 4px; }
 .collection-sheet-body { --u: calc(100cqw / var(--sheet-w, 210)); display: flex; flex-direction: column; height: 100%; padding: calc(var(--u) * 12); font-family: var(--font-sans, inherit); }
-.collection-sheet-header { flex: none; display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: calc(var(--u) * 5); align-items: baseline; height: calc(var(--u) * 12); font-size: calc(var(--u) * 2.9); color: color-mix(in oklab, var(--paper-ink) 65%, transparent); }
-.collection-sheet-header h2 { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: calc(var(--u) * 4.6); font-weight: 600; color: var(--paper-ink); }
+.collection-sheet-header { flex: none; display: flex; gap: calc(var(--u) * 5); align-items: baseline; height: calc(var(--u) * 12); font-size: calc(var(--u) * 2.9); color: color-mix(in oklab, var(--paper-ink) 65%, transparent); }
+.collection-sheet-header h2 { flex: 1 1 0; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: calc(var(--u) * 4.6); font-weight: 600; color: var(--paper-ink); }
+.collection-sheet-header > span { flex: none; white-space: nowrap; }
+.collection-sheet-name-date { display: flex; gap: calc(var(--u) * 4); white-space: nowrap; }
+.collection-sheet-columns.no-dividers .collection-sheet-row { border-bottom-color: transparent; }
+.practice-options input:is([type="text"], [type="number"]) { height: 40px; max-width: 100%; padding: 0 10px; background: var(--card); border: 1px solid var(--border); border-radius: var(--control-radius); color: var(--foreground); font-size: 12px; }
+html:root .practice-options input:is([type="text"], [type="number"]) { font-size: var(--ui-control-size); min-height: 44px; }
+.practice-options input[type="number"] { width: 9em; }
+.collections-print-order { display: flex; flex-wrap: wrap; gap: 8px; }
+html:root .collections-print-order > button { height: 44px; }
 .collection-sheet-columns { display: grid; gap: calc(var(--u) * 6); align-items: start; min-height: 0; }
 .collection-sheet-column { min-width: 0; }
 .collection-sheet-row { display: grid; grid-template-columns: calc(var(--u) * 6) fit-content(55%) minmax(0, 1fr); gap: calc(var(--u) * 2.5); align-items: center; height: calc(var(--u) * 16); border-bottom: calc(var(--u) * .2) solid color-mix(in oklab, var(--paper-ink) 22%, transparent); }

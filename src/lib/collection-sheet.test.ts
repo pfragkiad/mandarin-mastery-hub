@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buildSheetPages, sheetRowsPerColumn, type SheetGroup, type SheetRow } from './collection-sheet';
+import { buildSheetPages, selectSheetEntries, sheetRowsPerColumn, type SheetGroup, type SheetRow } from './collection-sheet';
 
 const entries = (count: number, prefix: string) => Array.from({ length: count }, (_, i) => ({ hanzi: `${prefix}${i + 1}`, pinyin: 'p', meaning: 'm' }));
 const numbers = (rows: SheetRow[]) => rows.flatMap(row => row.kind === 'entry' ? [row.number] : []);
@@ -23,5 +23,27 @@ describe('collection study sheet layout', () => {
     expect(pages[0]!.map(column => column.length)).toEqual([15, 1]);
     expect(pages[0]![0]![14]).toMatchObject({ kind: 'entry', hanzi: 'c1', number: 15 });
     expect(pages[0]![1]![0]).toMatchObject({ kind: 'entry', hanzi: 'c2', number: 16 });
+  });
+
+  it('prints every entry in collection order unless shuffled or limited', () => {
+    const groups: SheetGroup[] = [{ label: 'Words', entries: entries(3, 'w') }, { label: 'Characters', entries: entries(2, 'c') }];
+    const hanzi = (seed: number | null, limit: number | null) => selectSheetEntries(groups, seed, limit).map(entry => entry.hanzi);
+    expect(hanzi(null, null)).toEqual(['w1', 'w2', 'w3', 'c1', 'c2']);
+    expect(hanzi(null, 2)).toEqual(['w1', 'w2']);
+    expect(hanzi(null, 0)).toHaveLength(5);
+    expect(hanzi(null, 99)).toHaveLength(5);
+  });
+
+  it('shuffles every entry once, repeatably per seed, and samples a limited number', () => {
+    const groups: SheetGroup[] = [{ label: 'Words', entries: entries(40, 'w') }];
+    const hanzi = (seed: number | null, limit: number | null) => selectSheetEntries(groups, seed, limit).map(entry => entry.hanzi);
+    const ordered = hanzi(null, null);
+    const shuffled = hanzi(7, null);
+    expect(shuffled).not.toEqual(ordered);
+    expect([...shuffled].sort()).toEqual([...ordered].sort());
+    expect(hanzi(7, null)).toEqual(shuffled);
+    expect(hanzi(8, null)).not.toEqual(shuffled);
+    expect(hanzi(7, 10)).toEqual(shuffled.slice(0, 10));
+    expect(groups[0]!.entries.map(entry => entry.hanzi)).toEqual(ordered);
   });
 });

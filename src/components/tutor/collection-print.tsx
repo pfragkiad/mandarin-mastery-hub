@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { Printer } from 'lucide-react';
+import { Printer, Shuffle, Undo2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { buildSheetPages, type SheetColumns, type SheetGroup, type SheetPage } from '@/lib/collection-sheet';
+import { Switch } from '@/components/ui/switch';
+import { buildSheetPages, selectSheetEntries, type SheetColumns, type SheetGroup, type SheetPage } from '@/lib/collection-sheet';
 import { PRACTICE_PAPER, type PracticePaper } from '@/lib/practice-layout';
 import { type FaceView } from '@/lib/face-view';
 import { FaceToggles } from './face-toggles';
@@ -20,6 +21,13 @@ import { useSenseTrim } from './use-sense-trim';
  * - `view`: which faces the practice sheet shows, with the same Hanzi · EN · pīn buttons as
  *   the grids; hidden Hanzi become guided writing squares, other hidden faces blank lines.
  * - `columns` (1–3 per page) and `paper` (A4 or Letter).
+ * - `dividers`: whether a thin line separates the entries.
+ * - `title`: the heading text, starting as the collection's name; the owner may type
+ *   another one or clear it to print no title. `nameDate` adds the handwriting sheet's
+ *   Name/Date lines to the page header.
+ * - `seed` and `limit`: Shuffle draws a new random order (null = the collection's own order)
+ *   and "Entries to print" keeps only that many, so shuffle + a number is a random sample.
+ *   Both sheets, the previews and the print share the same selection.
  * - `job`: which sheet is being sent to the printer right now.
  *
  * Two previews sit side by side: the practice sheet as chosen, and the solution, which always
@@ -43,13 +51,13 @@ function SheetMeaning({ text }: { text: string }) {
   return <span ref={ref} className="collection-sheet-meaning" title={text}>{meaning}</span>;
 }
 
-function SheetPages({ name, pages, columns, view, solution, paper, limit, exact }: { name: string; pages: SheetPage[]; /** Tracks per page; a last page with fewer filled columns keeps the same widths. */ columns: SheetColumns; view: FaceView; solution: boolean; paper: PracticePaper; limit?: number; /** True in the print portal: pages take the paper's real size. */ exact?: boolean }) {
+function SheetPages({ title, nameDate, dividers, pages, columns, view, solution, paper, limit, exact }: { /** Heading text; empty prints no title. */ title: string; nameDate: boolean; dividers: boolean; pages: SheetPage[]; /** Tracks per page; a last page with fewer filled columns keeps the same widths. */ columns: SheetColumns; view: FaceView; solution: boolean; paper: PracticePaper; limit?: number; /** True in the print portal: pages take the paper's real size. */ exact?: boolean }) {
   const size = PRACTICE_PAPER[paper];
   const shown = solution ? ALL : view;
   return <>{pages.slice(0, limit).map((page, index) => <article key={index} className="collection-sheet-page" style={{ aspectRatio: `${size.width} / ${size.height}`, ...(exact ? { width: `${size.width}mm`, height: `${size.height - 1}mm`, aspectRatio: 'auto' } : {}) }}>
     <div className="collection-sheet-body" style={{ ['--sheet-w' as string]: size.width }}>
-      <header className="collection-sheet-header"><h2>{name}</h2><span>{solution ? 'Solution' : 'Practice sheet'}</span><span>Page {index + 1} / {pages.length}</span></header>
-      <div className="collection-sheet-columns" style={{ gridTemplateColumns: `repeat(${columns}, minmax(0, 1fr))` }}>
+      <header className="collection-sheet-header"><h2>{title}</h2>{nameDate && <span className="collection-sheet-name-date"><span>Name: ____________________</span><span>Date: ______________</span></span>}<span>{solution ? 'Solution' : 'Practice sheet'}</span><span>Page {index + 1} / {pages.length}</span></header>
+      <div className={`collection-sheet-columns${dividers ? '' : ' no-dividers'}`} style={{ gridTemplateColumns: `repeat(${columns}, minmax(0, 1fr))` }}>
         {page.map((rows, column) => <div key={column} className="collection-sheet-column">
           {rows.map((row, at) => <div key={at} className="collection-sheet-row">
               <span className="collection-sheet-number">{row.number}</span>
@@ -84,8 +92,19 @@ export function CollectionPrint({ name, groups, loading, unmatched }: { name: st
   const [columns, setColumns] = useState<SheetColumns>(2);
   const [paper, setPaper] = useState<PracticePaper>('A4');
   const [job, setJob] = useState<Job | null>(null);
-  const pages = useMemo(() => buildSheetPages(groups, columns, paper), [groups, columns, paper]);
+  const [dividers, setDividers] = useState(true);
+  // null follows the collection's name (also when another collection is opened); a string is
+  // the owner's own heading, and an empty one prints no title.
+  const [customTitle, setCustomTitle] = useState<string | null>(null);
+  const [nameDate, setNameDate] = useState(true);
+  const [seed, setSeed] = useState<number | null>(null);
+  const [limitText, setLimitText] = useState('');
+  const title = (customTitle ?? name).trim();
   const total = groups.reduce((sum, group) => sum + group.entries.length, 0);
+  const typedLimit = Number(limitText);
+  const limit = limitText.trim() && Number.isInteger(typedLimit) && typedLimit > 0 && typedLimit < total ? typedLimit : null;
+  const entries = useMemo(() => selectSheetEntries(groups, seed, limit), [groups, seed, limit]);
+  const pages = useMemo(() => buildSheetPages([{ label: '', entries }], columns, paper), [entries, columns, paper]);
 
   // The full sheet exists only while a print is under way: mount it, let fonts and layout
   // settle, open the browser's print dialog, then take it away again.
@@ -94,7 +113,7 @@ export function CollectionPrint({ name, groups, loading, unmatched }: { name: st
     let live = true;
     const previous = document.title;
     document.body.classList.add('collection-printing');
-    document.title = `${name} – ${job === 'solution' ? 'solution' : 'practice sheet'}`;
+    document.title = `${title || name} – ${job === 'solution' ? 'solution' : 'practice sheet'}`;
     void (async () => {
       await document.fonts.ready;
       await new Promise<void>(resolve => requestAnimationFrame(() => requestAnimationFrame(() => resolve())));
@@ -109,7 +128,7 @@ export function CollectionPrint({ name, groups, loading, unmatched }: { name: st
   const more = pages.length - PREVIEW_PAGES;
   const preview = (solution: boolean) => <section className="collections-print-preview" aria-label={solution ? 'Solution preview' : 'Practice sheet preview'}>
     <h3 className="eyebrow">{solution ? 'SOLUTION' : 'PRACTICE SHEET'}</h3>
-    <SheetPages name={name} pages={pages} columns={columns} view={view} solution={solution} paper={paper} limit={PREVIEW_PAGES}/>
+    <SheetPages title={title} nameDate={nameDate} dividers={dividers} pages={pages} columns={columns} view={view} solution={solution} paper={paper} limit={PREVIEW_PAGES}/>
     {more > 0 && <p className="library-note">+{pagesLabel(more)} more in the print.</p>}
   </section>;
 
@@ -127,17 +146,36 @@ export function CollectionPrint({ name, groups, loading, unmatched }: { name: st
           <option value="A4">A4</option><option value="Letter">Letter</option>
         </select>
       </label>
+      <label>Sheet title
+        <input type="text" value={customTitle ?? name} placeholder="No title" maxLength={80} onChange={event => setCustomTitle(event.target.value)}/>
+      </label>
+      <div className="toggle">
+        <Switch id="collection-sheet-name-date" checked={nameDate} onCheckedChange={setNameDate}/>
+        <label htmlFor="collection-sheet-name-date">Name and date lines</label>
+      </div>
+      <div className="toggle">
+        <Switch id="collection-sheet-dividers" checked={dividers} onCheckedChange={setDividers}/>
+        <label htmlFor="collection-sheet-dividers">Dividing lines</label>
+      </div>
+      <label>Entries to print
+        <input type="number" inputMode="numeric" min={1} max={total} step={1} value={limitText} placeholder={`All ${total.toLocaleString('en-US')}`} onChange={event => setLimitText(event.target.value)}/>
+      </label>
+      <div className="collections-print-order">
+        {/* Math.random only ever runs in this click, never while rendering. */}
+        <Button variant="outline" onClick={() => setSeed(Math.floor(Math.random() * 4294967296))} title={limit ? 'Pick another random set of entries' : 'Put the entries in a new random order'}><Shuffle aria-hidden="true"/>Shuffle</Button>
+        {seed !== null && <Button variant="outline" onClick={() => setSeed(null)} title="Go back to the collection's own order"><Undo2 aria-hidden="true"/>Collection order</Button>}
+      </div>
       <div className="collections-print-actions">
         <Button disabled={job !== null} onClick={() => setJob('practice')}><Printer aria-hidden="true"/>Print practice sheet</Button>
         <Button variant="outline" disabled={job !== null} onClick={() => setJob('solution')}><Printer aria-hidden="true"/>Print solution</Button>
         <Button variant="outline" disabled={job !== null} onClick={() => setJob('both')}><Printer aria-hidden="true"/>Print both</Button>
       </div>
     </div>
-    <p className="library-source-note">{total.toLocaleString('en-US')} {total === 1 ? 'card' : 'cards'} · {pagesLabel(pages.length)} per sheet on {paper} · primary reading and its first meaning, up to two lines · print at 100% without headers or footers{unmatched ? ` · ${unmatched.toLocaleString('en-US')} saved ${unmatched === 1 ? 'item has' : 'items have'} no card and ${unmatched === 1 ? 'is' : 'are'} left out` : ''}</p>
+    <p className="library-source-note">{entries.length < total ? `${entries.length.toLocaleString('en-US')} of ${total.toLocaleString('en-US')} cards` : `${total.toLocaleString('en-US')} ${total === 1 ? 'card' : 'cards'}`}{seed !== null ? entries.length < total ? ', picked at random' : ', shuffled' : entries.length < total ? ', the first in order' : ''} · {pagesLabel(pages.length)} per sheet on {paper} · primary reading and its first meaning, up to two lines · print at 100% without headers or footers{unmatched ? ` · ${unmatched.toLocaleString('en-US')} saved ${unmatched === 1 ? 'item has' : 'items have'} no card and ${unmatched === 1 ? 'is' : 'are'} left out` : ''}</p>
     <div className="collections-print-previews">{preview(false)}{preview(true)}</div>
     {job && createPortal(<div className="collection-print-root" style={{ width: `${size.width}mm` }}>
-      {job !== 'solution' && <SheetPages name={name} pages={pages} columns={columns} view={view} solution={false} paper={paper} exact/>}
-      {job !== 'practice' && <SheetPages name={name} pages={pages} columns={columns} view={view} solution paper={paper} exact/>}
+      {job !== 'solution' && <SheetPages title={title} nameDate={nameDate} dividers={dividers} pages={pages} columns={columns} view={view} solution={false} paper={paper} exact/>}
+      {job !== 'practice' && <SheetPages title={title} nameDate={nameDate} dividers={dividers} pages={pages} columns={columns} view={view} solution paper={paper} exact/>}
     </div>, document.body)}
   </section>;
 }
