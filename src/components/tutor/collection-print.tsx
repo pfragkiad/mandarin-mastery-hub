@@ -62,7 +62,13 @@ function SheetPages({ name, pages, columns, view, solution, paper, limit, exact 
                 </svg>)}
               </span>
               <span className="collection-sheet-text">
-                {shown.pinyin ? <span className="collection-sheet-pinyin">{row.pinyin}</span> : <span className="collection-sheet-blank"/>}
+                {shown.pinyin ? <span className="collection-sheet-pinyin">{row.pinyin}</span> : <span className="collection-sheet-pinyin-blanks" aria-label="Pinyin writing guides">
+                  {/* Six letter-widths per character; separate round dots cannot join into
+                      the browser's uneven dotted-border dashes in previews or on paper. */}
+                  {Array.from(row.hanzi).map((_, index) => <svg key={index} className="collection-sheet-pinyin-blank" viewBox="0 0 60 12" aria-hidden="true">
+                    {Array.from({ length: 12 }, (_, dot) => <circle key={dot} cx={2.5 + dot * 5} cy="11" r=".65" fill="currentColor"/>) }
+                  </svg>)}
+                </span>}
                 {shown.translations ? <SheetMeaning text={row.meaning}/> : <span className="collection-sheet-blank"/>}
               </span>
             </div>)}

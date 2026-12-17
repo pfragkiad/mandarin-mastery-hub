@@ -7769,6 +7769,8 @@ html:root .collections-print-actions > button { height: 40px; }
 .collection-sheet-pinyin { color: color-mix(in oklab, var(--paper-ink) 70%, transparent); }
 .collection-sheet-meaning { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; max-height: 2lh; white-space: normal; overflow-wrap: anywhere; }
 .collection-sheet-blank { display: block; height: calc(var(--u) * 3.6); border-bottom: calc(var(--u) * .25) dotted color-mix(in oklab, var(--paper-ink) 60%, transparent); }
+.collection-sheet-pinyin-blanks { display: flex; gap: 1ch; min-width: 0; height: calc(var(--u) * 3.6); font-size: calc(var(--u) * 2.9); color: color-mix(in oklab, var(--paper-ink) 60%, transparent); }
+.collection-sheet-pinyin-blank { display: block; flex: 0 1 6ch; width: 6ch; max-width: 6ch; min-width: 0; height: 100%; }
 /* Prepare the real paper width offscreen so measured sense trimming finishes before Print. */
 .collection-print-root { display: block; position: fixed; left: -10000px; top: 0; visibility: hidden; }
 @media print {
