@@ -7740,12 +7740,12 @@ html:root .collections-print-actions > button { height: 40px; }
 .collection-sheet-heading { display: flex; align-items: flex-end; height: calc(var(--u) * 10); padding-bottom: calc(var(--u) * 1.4); border-bottom: calc(var(--u) * .35) solid var(--paper-ink); font-size: calc(var(--u) * 2.9); font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
 .collection-sheet-row { display: grid; grid-template-columns: calc(var(--u) * 6) fit-content(55%) minmax(0, 1fr); gap: calc(var(--u) * 2.5); align-items: center; height: calc(var(--u) * 10); border-bottom: calc(var(--u) * .2) solid color-mix(in oklab, var(--paper-ink) 22%, transparent); }
 .collection-sheet-number { font-size: calc(var(--u) * 2.5); text-align: right; font-variant-numeric: tabular-nums; color: color-mix(in oklab, var(--paper-ink) 55%, transparent); }
-.collection-sheet-hanzi { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: calc(var(--u) * 5.4); line-height: 1.2; }
+.collection-sheet-hanzi { display: flex; gap: calc(var(--u) * .5); overflow: hidden; min-width: 0; }
+.collection-sheet-hanzi > .collection-sheet-cell { flex: none; width: calc(var(--u) * 7.4); height: calc(var(--u) * 7.4); }
 .collection-sheet-text { display: grid; gap: calc(var(--u) * .5); min-width: 0; }
 .collection-sheet-pinyin, .collection-sheet-meaning { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: calc(var(--u) * 2.9); line-height: 1.25; }
 .collection-sheet-pinyin { color: color-mix(in oklab, var(--paper-ink) 70%, transparent); }
 .collection-sheet-blank { display: block; height: calc(var(--u) * 3.6); border-bottom: calc(var(--u) * .25) dotted color-mix(in oklab, var(--paper-ink) 60%, transparent); }
-.collection-sheet-blank.is-hanzi { width: calc(var(--u) * 20); height: calc(var(--u) * 7.4); }
 .collection-print-root { display: none; }
 @media print {
   body.collection-printing > *:not(.collection-print-root) { display: none !important; }

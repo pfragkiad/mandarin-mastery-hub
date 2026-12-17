@@ -10,6 +10,7 @@ import { Switch } from '@/components/ui/switch';
 import { buildPracticePages, PRACTICE_CELLS_PER_ROW, PRACTICE_PAPER, type PracticePaper, type PracticeBlock, type PracticeToken } from '@/lib/practice-layout';
 import { loadStrokeGeometry } from '@/lib/character-enrichment';
 import { preparePracticePdf, downloadPracticePdf } from './practice-sheet-pdf';
+import { WritingCellGuides } from './writing-cell-guides';
 
 type StrokeModel = { strokes: string[] } | null;
 
@@ -39,9 +40,7 @@ function WritingCell({ token, kind, diagonal, assets, completedStrokes }: { toke
   const glyph = kind === 'blank' ? '' : (token?.text ?? '');
   return (
     <svg className={`writing-cell ${kind}`} viewBox="0 0 100 100" role="img" aria-label={completedStrokes !== undefined ? `${glyph}: ${completedStrokes} of ${model?.strokes.length ?? 0} strokes` : kind === 'blank' ? 'Blank writing box' : `${kind === 'trace' ? 'Trace' : 'Model'} ${glyph}`}>
-      <rect x=".6" y=".6" width="98.8" height="98.8" fill="none" stroke="currentColor" strokeWidth="1.2" className="cell-frame" />
-      <path d="M50 1 V99 M1 50 H99" fill="none" stroke="currentColor" strokeWidth=".8" strokeDasharray="3 3" className="cell-cross" />
-      {diagonal && <path d="M1 1 L99 99 M99 1 L1 99" fill="none" stroke="currentColor" strokeWidth=".65" strokeDasharray="3 3" className="cell-diagonal" />}
+      <WritingCellGuides diagonal={diagonal}/>
       {glyph && (model ? (
         <g className="writing-glyph" transform="translate(5,84.1015625) scale(.087890625,-.087890625)">
           {model.strokes.slice(0, completedStrokes).map((path, i) => <path d={path} key={i} />)}

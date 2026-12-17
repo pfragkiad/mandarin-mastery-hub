@@ -6,6 +6,7 @@ import { buildSheetPages, type SheetColumns, type SheetGroup, type SheetPage } f
 import { PRACTICE_PAPER, type PracticePaper } from '@/lib/practice-layout';
 import { type FaceView } from '@/lib/face-view';
 import { FaceToggles } from './face-toggles';
+import { WritingCellGuides } from './writing-cell-guides';
 
 /**
  * The Collections page's Print tab: a study sheet of the open collection for paper practice.
@@ -16,7 +17,7 @@ import { FaceToggles } from './face-toggles';
  *
  * State kept here (nothing is saved, and the grid's own Hanzi/Pinyin/EN choice is untouched):
  * - `view`: which faces the practice sheet shows, with the same Hanzi · EN · pīn buttons as
- *   the grids; whatever is switched off becomes a blank line to fill in by hand.
+ *   the grids; hidden Hanzi become guided writing squares, other hidden faces blank lines.
  * - `columns` (1–3 per page) and `paper` (A4 or Letter).
  * - `job`: which sheet is being sent to the printer right now.
  *
@@ -45,8 +46,14 @@ function SheetPages({ name, pages, columns, view, solution, paper, limit, exact 
             ? <div key={at} className="collection-sheet-heading">{row.label} ({row.count.toLocaleString('en-US')})</div>
             : <div key={at} className="collection-sheet-row">
               <span className="collection-sheet-number">{row.number}</span>
-              {/* A hidden face is a blank to write on; the solution prints the text there. */}
-              {shown.hanzi ? <span className="collection-sheet-hanzi" lang="zh-CN">{row.hanzi}</span> : <span className="collection-sheet-blank is-hanzi"/>}
+              {/* One square per code point, including supplementary Hanzi. The same paper
+                  guides remain when the chosen practice view hides the answer. */}
+              <span className="collection-sheet-hanzi" lang="zh-CN">
+                {Array.from(row.hanzi).map((glyph, index) => <svg key={index} className="writing-cell collection-sheet-cell" viewBox="0 0 100 100" role="img" aria-label={shown.hanzi ? `Model ${glyph}` : 'Blank writing box'}>
+                  <WritingCellGuides/>
+                  {shown.hanzi && <text className="writing-glyph writing-font-fallback" x="50" y="52" dy=".33em" textAnchor="middle" fontSize="78">{glyph}</text>}
+                </svg>)}
+              </span>
               <span className="collection-sheet-text">
                 {shown.pinyin ? <span className="collection-sheet-pinyin">{row.pinyin}</span> : <span className="collection-sheet-blank"/>}
                 {shown.translations ? <span className="collection-sheet-meaning">{row.meaning}</span> : <span className="collection-sheet-blank"/>}
