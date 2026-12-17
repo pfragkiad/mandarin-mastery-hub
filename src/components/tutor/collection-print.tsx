@@ -9,6 +9,7 @@ import { type FaceView } from '@/lib/face-view';
 import { FaceToggles } from './face-toggles';
 import { WritingCellGuides } from './writing-cell-guides';
 import { useSenseTrim } from './use-sense-trim';
+import { FilterWideningToggle } from './filter-form';
 
 /**
  * The Collections page's Print tab: a study sheet of the open collection for paper practice.
@@ -168,7 +169,10 @@ export function CollectionPrint({ name, groups, loading, unmatched }: { name: st
         <label htmlFor="collection-sheet-dividers">Dividing lines</label>
       </div>
       <label>Entries to print
-        <input type="number" inputMode="numeric" min={1} max={total} step={1} value={limitText} placeholder={`All ${total.toLocaleString('en-US')}`} onChange={event => setLimitText(event.target.value)}/>
+        <span className="filter-field-row">
+          <input aria-label="Entries to print" type="number" inputMode="numeric" min={1} max={total} step={1} value={limitText} placeholder={`All ${total.toLocaleString('en-US')}`} onChange={event => setLimitText(event.target.value)}/>
+          <FilterWideningToggle active={!limitText.trim()} onToggle={() => setLimitText(limitText.trim() ? '' : '1')} label="All" title="Print all entries"/>
+        </span>
       </label>
       <div className="collections-print-order">
         {/* Math.random only ever runs in this click, never while rendering. */}
