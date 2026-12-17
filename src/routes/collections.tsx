@@ -2,12 +2,12 @@ import { createFileRoute } from '@tanstack/react-router';
 import { CollectionsPage } from '@/components/tutor/collections-page';
 import { pageHead } from '@/lib/mandarin';
 
-// The selected collection and its open tab (Cards, or Merge) live in the URL so Back/Forward
+// The selected collection and its open tab (Cards, Merge or Print) live in the URL so Back/Forward
 // restore them; an unknown or missing ID simply shows the Default collection.
 export const Route = createFileRoute('/collections')({
-  validateSearch: (search: Record<string, unknown>): { collection?: string; tab?: 'merge' } => ({
+  validateSearch: (search: Record<string, unknown>): { collection?: string; tab?: 'merge' | 'print' } => ({
     ...(typeof search['collection'] === 'string' && search['collection'].trim() ? { collection: search['collection'] } : {}),
-    ...(search['tab'] === 'merge' ? { tab: 'merge' as const } : {}),
+    ...(search['tab'] === 'merge' || search['tab'] === 'print' ? { tab: search['tab'] } : {}),
   }),
   head: () => pageHead('Collections', 'Organise bookmarked Mandarin words, phrases, idioms, characters, components and radicals into collections, and import or export each one as a JSON file.'),
   component: CollectionsRoute,
@@ -17,5 +17,5 @@ function CollectionsRoute() {
   const navigate = Route.useNavigate();
   const tab = search.tab ?? 'cards';
   // One navigation sets both values; a call that names no tab keeps the open one.
-  return <CollectionsPage selected={search.collection} tab={tab} onSelect={(collection, options = {}) => { const next = options.tab ?? tab; void navigate({ search: { ...(collection ? { collection } : {}), ...(next === 'merge' ? { tab: 'merge' as const } : {}) }, resetScroll: false, replace: options.replace ?? false }); }}/>;
+  return <CollectionsPage selected={search.collection} tab={tab} onSelect={(collection, options = {}) => { const next = options.tab ?? tab; void navigate({ search: { ...(collection ? { collection } : {}), ...(next !== 'cards' ? { tab: next } : {}) }, resetScroll: false, replace: options.replace ?? false }); }}/>;
 }

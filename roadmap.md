@@ -1533,4 +1533,5 @@
 - [x] JSON import/export, one file per collection, exact-ID matching with merge / replace / copy on a name clash; unmatched IDs kept and listed.
 - [x] Bookmark menu for the target collection once several collections exist; Flashcards plays Default or a chosen collection.
 - [x] Merge tab (into the open collection or a new one, sources untouched), Duplicate under a new name, and a typed name when importing an existing collection (Default included) as new.
+- [x] Print tab: practice sheet + solution previews, Hanzi/EN/pīn choice, 1–3 columns, A4/Letter; primary reading and meaning cropped to one line.
 - [ ] Not requested yet (owner's decision): Drawing game collection choice; Glyphs/Vocabulary "Saved only" choosing a collection; account sync.

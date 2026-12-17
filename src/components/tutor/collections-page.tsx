@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { Link } from '@tanstack/react-router';
-import { Bookmark, Copy, Download, FolderPlus, Layers, Merge, Pencil, Trash2, Upload, Eraser, CircleHelp } from 'lucide-react';
+import { Bookmark, Copy, Download, FolderPlus, Layers, Merge, Pencil, Printer, Trash2, Upload, Eraser, CircleHelp } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Checkbox } from '@/components/ui/checkbox';
@@ -19,15 +19,21 @@ import { WordSmallCard } from './word-small-card';
 import { CharacterSmallCard } from './character-small-card';
 import { ExpandableCharacterGrid } from './expandable-character-grid';
 import { SentenceHints } from './sentence-section';
+import { CollectionPrint } from './collection-print';
+import { trimTranslationPeriod } from './meaning-text';
+import { glyphLead, wordLead } from '@/lib/vocabulary-meaning';
+import { primaryReading } from '@/lib/catalog-store';
+import type { SheetGroup } from '@/lib/collection-sheet';
 
 /**
  * Collections: the manager for bookmark collections (lib/collections.ts).
  *
  * Left: every collection, Default always first, with its item count and "New collection".
  * Right: the selected collection's actions (duplicate, rename, export, clear/delete, play)
- * and two tabs: Cards previews its cards grouped by record type, using the same small cards
- * as the "In a …" sections; Merge combines it with other collections, into itself or into a
- * new collection, without changing the collections it reads from.
+ * and three tabs: Cards previews its cards grouped by record type, using the same small
+ * cards as the "In a …" sections; Merge combines it with other collections, into itself or
+ * into a new collection, without changing the collections it reads from; Print lays the
+ * cards out as a paper practice sheet with its solution (collection-print.tsx).
  * Top: Import JSON (one or several files, one collection per file) and Export all.
  *
  * Inputs: `selected` is the collection ID from the URL (unknown or absent = Default) and
@@ -46,7 +52,7 @@ const VOCABULARY_GROUP = { word: 'Words', idiom: 'Idioms', phrase: 'Phrases' } a
 const VOCABULARY_TAB = { Words: 'word', Idioms: 'idiom', Phrases: 'phrase' } as const;
 type Resolved = { id: string; group: GroupName; hanzi: string; word?: Word; entry?: LibraryEntry };
 type NameDialog = { mode: 'create' } | { mode: 'rename' | 'duplicate'; id: string; name: string };
-export type CollectionsTab = 'cards' | 'merge';
+export type CollectionsTab = 'cards' | 'merge' | 'print';
 type Confirm = { action: 'delete' | 'clear'; id: string; name: string; count: number };
 type PendingImport = { fileName: string; name: string; items: CollectionFileItem[] };
 
@@ -90,6 +96,13 @@ export function CollectionsPage({ selected, tab = 'cards', onSelect }: { selecte
     for (const id of current.itemIds) { const found = resolve(id); if (found) byGroup.set(found.group, [...(byGroup.get(found.group) ?? []), found]); else unmatched.push(id); }
     return { groups: GROUPS.flatMap(group => byGroup.has(group) ? [{ group, records: byGroup.get(group)! }] : []), missing: unmatched };
   }, [current.itemIds, resolve]);
+
+  // Paper rows: one reading and one meaning per card, as on the small cards and the
+  // handwriting sheet — a character's primary reading with that reading's first meaning, a
+  // word's own first meaning, a component's or radical's own text. Built only for the Print tab.
+  const sheetGroups = useMemo<SheetGroup[]>(() => tab !== 'print' ? [] : groups.map(({ group, records }) => ({ label: group, entries: records.map(record => record.word
+    ? { hanzi: record.word.hanzi, pinyin: record.word.pinyin, meaning: trimTranslationPeriod(wordLead(record.word).lead) }
+    : { hanzi: record.entry!.hanzi, pinyin: (group === 'Characters' ? primaryReading(record.entry!.hanzi) : undefined) ?? record.entry!.pinyin.split('/')[0]!.trim(), meaning: trimTranslationPeriod(glyphLead(group, record.entry!.hanzi, record.entry!.pinyin, record.entry!.meaning).lead) }) })), [tab, groups]);
 
   const exportOne = (collection: BookmarkCollection) => {
     const blob = new Blob([`${JSON.stringify(collectionFile(collection, describe), null, 2)}\n`], { type: 'application/json' });
@@ -211,9 +224,10 @@ export function CollectionsPage({ selected, tab = 'cards', onSelect }: { selecte
         <div className="stroke-guide collections-tabs"><div className="stroke-tabs"><div className="stroke-tab-list" role="tablist" aria-label="Collection view">
           <span className="stroke-tab-item"><Button type="button" variant="ghost" role="tab" className="stroke-tab" aria-selected={tab === 'cards'} onClick={() => { if (tab !== 'cards') onSelect(isDefault ? undefined : current.id, { replace: true, tab: 'cards' }); }}><Layers size={13} aria-hidden="true"/>Cards</Button></span>
           <span className="stroke-tab-item"><Button type="button" variant="ghost" role="tab" className="stroke-tab" aria-selected={tab === 'merge'} onClick={() => { if (tab !== 'merge') onSelect(isDefault ? undefined : current.id, { replace: true, tab: 'merge' }); }}><Merge size={13} aria-hidden="true"/>Merge</Button></span>
+          <span className="stroke-tab-item"><Button type="button" variant="ghost" role="tab" className="stroke-tab" aria-selected={tab === 'print'} onClick={() => { if (tab !== 'print') onSelect(isDefault ? undefined : current.id, { replace: true, tab: 'print' }); }}><Printer size={13} aria-hidden="true"/>Print</Button></span>
         </div></div></div>
 
-        {tab === 'merge' ? <section className="collections-merge" aria-label={`Merge collections with ${current.name}`}>
+        {tab === 'print' ? <CollectionPrint key={current.id} name={current.name} groups={sheetGroups} loading={!librariesReady} unmatched={librariesReady ? missing.length : 0}/> : tab === 'merge' ? <section className="collections-merge" aria-label={`Merge collections with ${current.name}`}>
           {others.length === 0
             ? <p className="library-note">There is only one collection so far. Create, duplicate or import another one to merge it with “{current.name}”.</p>
             : <>

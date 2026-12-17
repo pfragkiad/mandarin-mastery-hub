@@ -1,0 +1,123 @@
+import { useEffect, useMemo, useState } from 'react';
+import { createPortal } from 'react-dom';
+import { Printer } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import { buildSheetPages, type SheetColumns, type SheetGroup, type SheetPage } from '@/lib/collection-sheet';
+import { PRACTICE_PAPER, type PracticePaper } from '@/lib/practice-layout';
+import { type FaceView } from '@/lib/face-view';
+import { FaceToggles } from './face-toggles';
+
+/**
+ * The Collections page's Print tab: a study sheet of the open collection for paper practice.
+ *
+ * Inputs: the collection `name`, its `groups` (one per record type, each entry already
+ * reduced to hanzi, the primary reading and that reading's primary meaning), `loading` while
+ * cards may still resolve, and `unmatched`, the count of saved items with no card to print.
+ *
+ * State kept here (nothing is saved, and the grid's own Hanzi/Pinyin/EN choice is untouched):
+ * - `view`: which faces the practice sheet shows, with the same Hanzi · EN · pīn buttons as
+ *   the grids; whatever is switched off becomes a blank line to fill in by hand.
+ * - `columns` (1–3 per page) and `paper` (A4 or Letter).
+ * - `job`: which sheet is being sent to the printer right now.
+ *
+ * Two previews sit side by side: the practice sheet as chosen, and the solution, which always
+ * shows every face on the same pages with the same numbers. Long texts are cropped to one
+ * line so every row has the same height and the two sheets stay aligned.
+ *
+ * Printing: the preview is only a sample (its first pages), so the full sheet is rendered
+ * into a body-level portal just for the print and everything else is hidden by the
+ * `collection-printing` body class, the same way the handwriting sheet prints.
+ */
+type Job = 'practice' | 'solution' | 'both';
+const ALL: FaceView = { hanzi: true, pinyin: true, translations: true };
+const PREVIEW_PAGES = 2;
+const pagesLabel = (count: number) => `${count.toLocaleString('en-US')} ${count === 1 ? 'page' : 'pages'}`;
+
+function SheetPages({ name, pages, columns, view, solution, paper, limit, exact }: { name: string; pages: SheetPage[]; /** Tracks per page; a last page with fewer filled columns keeps the same widths. */ columns: SheetColumns; view: FaceView; solution: boolean; paper: PracticePaper; limit?: number; /** True in the print portal: pages take the paper's real size. */ exact?: boolean }) {
+  const size = PRACTICE_PAPER[paper];
+  const shown = solution ? ALL : view;
+  return <>{pages.slice(0, limit).map((page, index) => <article key={index} className="collection-sheet-page" style={{ aspectRatio: `${size.width} / ${size.height}`, ...(exact ? { width: `${size.width}mm`, height: `${size.height - 1}mm`, aspectRatio: 'auto' } : {}) }}>
+    <div className="collection-sheet-body" style={{ ['--sheet-w' as string]: size.width }}>
+      <header className="collection-sheet-header"><h2>{name}</h2><span>{solution ? 'Solution' : 'Practice sheet'}</span><span>Page {index + 1} / {pages.length}</span></header>
+      <div className="collection-sheet-columns" style={{ gridTemplateColumns: `repeat(${columns}, minmax(0, 1fr))` }}>
+        {page.map((rows, column) => <div key={column} className="collection-sheet-column">
+          {rows.map((row, at) => row.kind === 'heading'
+            ? <div key={at} className="collection-sheet-heading">{row.label} ({row.count.toLocaleString('en-US')})</div>
+            : <div key={at} className="collection-sheet-row">
+              <span className="collection-sheet-number">{row.number}</span>
+              {/* A hidden face is a blank to write on; the solution prints the text there. */}
+              {shown.hanzi ? <span className="collection-sheet-hanzi" lang="zh-CN">{row.hanzi}</span> : <span className="collection-sheet-blank is-hanzi"/>}
+              <span className="collection-sheet-text">
+                {shown.pinyin ? <span className="collection-sheet-pinyin">{row.pinyin}</span> : <span className="collection-sheet-blank"/>}
+                {shown.translations ? <span className="collection-sheet-meaning">{row.meaning}</span> : <span className="collection-sheet-blank"/>}
+              </span>
+            </div>)}
+        </div>)}
+      </div>
+    </div>
+  </article>)}</>;
+}
+
+export function CollectionPrint({ name, groups, loading, unmatched }: { name: string; groups: readonly SheetGroup[]; loading: boolean; unmatched: number }) {
+  // Translation only: the first practice form the owner asked for.
+  const [view, setView] = useState<FaceView>({ hanzi: false, pinyin: false, translations: true });
+  const [columns, setColumns] = useState<SheetColumns>(2);
+  const [paper, setPaper] = useState<PracticePaper>('A4');
+  const [job, setJob] = useState<Job | null>(null);
+  const pages = useMemo(() => buildSheetPages(groups, columns, paper), [groups, columns, paper]);
+  const total = groups.reduce((sum, group) => sum + group.entries.length, 0);
+
+  // The full sheet exists only while a print is under way: mount it, let fonts and layout
+  // settle, open the browser's print dialog, then take it away again.
+  useEffect(() => {
+    if (!job) return;
+    let live = true;
+    const previous = document.title;
+    document.body.classList.add('collection-printing');
+    document.title = `${name} – ${job === 'solution' ? 'solution' : 'practice sheet'}`;
+    void (async () => {
+      await document.fonts.ready;
+      await new Promise<void>(resolve => requestAnimationFrame(() => requestAnimationFrame(() => resolve())));
+      if (live) window.print();
+      if (live) setJob(null);
+    })();
+    return () => { live = false; document.body.classList.remove('collection-printing'); document.title = previous; };
+  }, [job, name]);
+
+  if (!total) return <p className="library-note">{loading ? 'Loading the cards…' : 'There are no cards to print in this collection yet.'}</p>;
+  const size = PRACTICE_PAPER[paper];
+  const more = pages.length - PREVIEW_PAGES;
+  const preview = (solution: boolean) => <section className="collections-print-preview" aria-label={solution ? 'Solution preview' : 'Practice sheet preview'}>
+    <h3 className="eyebrow">{solution ? 'SOLUTION' : 'PRACTICE SHEET'}</h3>
+    <SheetPages name={name} pages={pages} columns={columns} view={view} solution={solution} paper={paper} limit={PREVIEW_PAGES}/>
+    {more > 0 && <p className="library-note">+{pagesLabel(more)} more in the print.</p>}
+  </section>;
+
+  return <section className="collections-print" aria-label={`Print ${name}`}>
+    <style>{`@media print { @page { size: ${paper}; margin: 0; } }`}</style>
+    <div className="practice-options collections-print-options">
+      <div className="collections-print-show"><span>Show on the practice sheet</span><FaceToggles view={view} onChange={setView} label="Show on the practice sheet" size="toolbar"/></div>
+      <label>Columns per page
+        <select value={columns} onChange={event => setColumns(Number(event.target.value) as SheetColumns)}>
+          <option value="1">1 column</option><option value="2">2 columns</option><option value="3">3 columns</option>
+        </select>
+      </label>
+      <label>Paper size
+        <select value={paper} onChange={event => setPaper(event.target.value === 'Letter' ? 'Letter' : 'A4')}>
+          <option value="A4">A4</option><option value="Letter">Letter</option>
+        </select>
+      </label>
+      <div className="collections-print-actions">
+        <Button disabled={job !== null} onClick={() => setJob('practice')}><Printer aria-hidden="true"/>Print practice sheet</Button>
+        <Button variant="outline" disabled={job !== null} onClick={() => setJob('solution')}><Printer aria-hidden="true"/>Print solution</Button>
+        <Button variant="outline" disabled={job !== null} onClick={() => setJob('both')}><Printer aria-hidden="true"/>Print both</Button>
+      </div>
+    </div>
+    <p className="library-source-note">{total.toLocaleString('en-US')} {total === 1 ? 'card' : 'cards'} · {pagesLabel(pages.length)} per sheet on {paper} · primary reading and its first meaning, cropped to one line · print at 100% without headers or footers{unmatched ? ` · ${unmatched.toLocaleString('en-US')} saved ${unmatched === 1 ? 'item has' : 'items have'} no card and ${unmatched === 1 ? 'is' : 'are'} left out` : ''}</p>
+    <div className="collections-print-previews">{preview(false)}{preview(true)}</div>
+    {job && createPortal(<div className="collection-print-root" style={{ width: `${size.width}mm` }}>
+      {job !== 'solution' && <SheetPages name={name} pages={pages} columns={columns} view={view} solution={false} paper={paper} exact/>}
+      {job !== 'practice' && <SheetPages name={name} pages={pages} columns={columns} view={view} solution paper={paper} exact/>}
+    </div>, document.body)}
+  </section>;
+}
