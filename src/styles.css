@@ -416,6 +416,15 @@ article.word-card { touch-action: manipulation; }
    begin with `html:root` are the standard sizes; the prefix only keeps their priority over
    the plainer rules they refine, so keep it when editing them. */
 @layer base { * { border-color: var(--border); } body { margin: 0; background: var(--background); color: var(--foreground); font-family: var(--font-sans); font-size: 14px; letter-spacing: 0; } button,a,input,select { -webkit-tap-highlight-color: transparent; } button,a { touch-action: manipulation; } button { cursor: pointer; } h1,h2,h3,p { margin: 0; } a { text-decoration: none; } input,select { font: inherit; } :focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; } }
+/* Dynamic vertical panels keep one content width whether or not they currently overflow.
+   Otherwise a new scrollbar can change wrapping or auto-fit columns, which changes the
+   content height and removes the scrollbar again. Fixed-width menus and horizontal-only
+   strips cannot create that feedback loop and deliberately do not join this group. */
+:is(.overview-library-search .hero-search-results, .practice-pages, .source-info-popover,
+  .game-range-popover, .library-control-sheet, .pinyin-player, .lesson-toc-list,
+  .lesson-sheet-sections, .course-lesson-checklist, .word-strip-picker-menu,
+  .word-character-picker-menu, .license-dialog-body, .collections-library-dialog,
+  .bookmark-collection-menu) { scrollbar-gutter: stable; }
 .workspace { --sidebar-width: 238px; min-height: 100vh; }
 .workspace.is-collapsed { --sidebar-width: 80px; }
 .sidebar { width: var(--sidebar-width); position: fixed; inset: 0 auto 0 0; border-right: 1px solid var(--border); background: var(--sidebar-bg); display: flex; flex-direction: column; z-index: 30; transition: width .2s; }
@@ -610,10 +619,11 @@ html .workspace.is-collapsed .help-link svg:last-child { display: none; }
 /* The framed box and its recessed background appear only while the list actually
    scrolls (see the measured is-scrollable state): a short expanded list that shows
    every row without a scrollbar reads as the ordinary card grid instead. Dropping
-   the inset and the reserved scrollbar gutter in that state is monotone — a wider,
-   unframed box can only fit more content, never less — so the two states never flick. */
+   only the inset is monotone — a wider, unframed box can only fit more content,
+   never less. Keep the gutter reserved in both states so the measured state itself
+   cannot feed a scrollbar-width change back into the auto-fit column count. */
 .expandable-character-grid.is-expanded.is-scrollable { border: 1px solid var(--border); background: color-mix(in oklab, var(--background) 45%, transparent); }
-.expandable-character-grid.is-expanded:not(.is-scrollable) { padding: 0; scrollbar-gutter: auto; }
+.expandable-character-grid.is-expanded:not(.is-scrollable) { padding: 0; }
 @keyframes character-grid-expand { from { opacity: .65; } to { opacity: 1; } }
 .expandable-character-grid.is-expanded:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; border-radius: var(--form-radius); }
 /* Phrase and idiom cards are whole sentences, so their column floor is wider than a word
@@ -1331,7 +1341,7 @@ html:root :is(.tile-form.traditional-character,
 html .global-search.global-search-expanded { --detail-sheet-default-width: 1040px; width: min(var(--detail-sheet-width, var(--detail-sheet-default-width)), calc(100% - 24px)); max-width: none; top: 16px; --tw-translate-y: 0px; translate: -50% 0; transform: none; height: min(var(--detail-sheet-height, calc(100dvh - 32px)), calc(100dvh - 32px)); }
 .global-search:is(.global-search-expanded, [style*="--detail-sheet-height"]) .global-search-results { flex: 1; max-height: none; }
 .global-search .search-field input { height: 46px; font-size: 13px; }
-.global-search-results { min-height: 0; max-height: 316px; overflow-y: auto; overscroll-behavior: contain; border: 1px solid var(--border); border-radius: var(--form-radius); }
+.global-search-results { min-height: 0; max-height: 316px; overflow-y: auto; scrollbar-gutter: stable; overscroll-behavior: contain; border: 1px solid var(--border); border-radius: var(--form-radius); }
 .incremental-list-sentinel { height: 1px; }
 .global-search-results .hero-search-hit { width: 100%; border: 0; border-bottom: 1px solid var(--border); border-radius: 0; background: transparent; cursor: pointer; text-align: left; }
 .global-search-results .hero-search-hit:last-child { border-bottom: 0; }
@@ -2219,7 +2229,8 @@ html:root .source-info-popover > p { font-size: 13px; }
    blocked the pan that a zoomed reader needs to reach the header X. */
 /* Reserve the body's scrollbar even when the content just fits. At an auto-fit column
    breakpoint, a transient scrollbar otherwise narrows the grid, making it taller and
-   restoring the scrollbar every frame (two columns ↔ three columns). */
+   restoring the scrollbar every frame (two columns ↔ three columns). This one body is
+   shared by every record and sound detail card; variants must never reset the gutter. */
 .detail-sheet-body { min-height: 0; overflow-y: auto; scrollbar-gutter: stable; padding: 20px 24px 24px; overscroll-behavior: auto; border-bottom-left-radius: inherit; border-bottom-right-radius: inherit; }
 .detail-sheet .catalog-detail { border: 0; padding: 0; position: static; }
 /* Bottom Close: mirrors the top-bar X so a long card never needs a scroll back up. */
@@ -7352,7 +7363,7 @@ html:root .more-readings-badge { flex: none; align-self: center; padding: 0 7px;
 /* All readings shares existing form tokens. Each exact reading has a pinyin/audio header
    beside its numbered meanings on wide forms and above them on narrow forms. */
 html:root button.more-readings-badge.more-readings-badge[data-ui-button] { height: auto; min-height: 0; padding: 2px 9px; font-size: var(--card-pill-size) !important; line-height: var(--card-pill-line); border-radius: var(--form-radius); }
-.readings-form { --readings-action-size: 36px; --readings-form-inset: 18px; width: min(560px, calc(100vw - 32px)); max-height: min(75dvh, calc(var(--radix-popover-content-available-height, 75dvh) - 12px)); overflow-y: auto; overflow-x: hidden; padding: var(--readings-form-inset); border-radius: var(--form-radius); background: var(--card); color: var(--foreground); box-shadow: var(--shadow-popover); container-type: inline-size; }
+.readings-form { --readings-action-size: 36px; --readings-form-inset: 18px; width: min(560px, calc(100vw - 32px)); max-height: min(75dvh, calc(var(--radix-popover-content-available-height, 75dvh) - 12px)); overflow-y: auto; overflow-x: hidden; scrollbar-gutter: stable; padding: var(--readings-form-inset); border-radius: var(--form-radius); background: var(--card); color: var(--foreground); box-shadow: var(--shadow-popover); container-type: inline-size; }
 /* The anchored popup keeps its natural height but takes the shared width variable, so the
    grip can widen it; the bottom sheet stays a full-width form with no grip. */
 .readings-form.readings-popover { position: relative; display: flex; flex-direction: column; overflow: visible; width: min(var(--detail-sheet-width, 560px), calc(100vw - 48px)); }
@@ -7360,7 +7371,7 @@ html:root button.more-readings-badge.more-readings-badge[data-ui-button] { heigh
 /* The body reaches the form's own edges so a reading section's background can span the
    whole width; its padding puts the content back at the shared inset. */
 .readings-form-body { min-width: 0; overflow-x: hidden; margin-inline: calc(-1 * var(--readings-form-inset)); padding-inline: var(--readings-form-inset); }
-.readings-form.readings-popover > .readings-form-body { flex: 1; min-height: 0; overflow-y: auto; }
+.readings-form.readings-popover > .readings-form-body { flex: 1; min-height: 0; overflow-y: auto; scrollbar-gutter: stable; }
 /* Only the form's own title is semibold. AccordionTrigger also wraps the first meaning
    in an h3, which must keep the shared body font, weight and alignment metrics.
    The gap below the title belongs to the heading row, not to the h3's own margin box: a
