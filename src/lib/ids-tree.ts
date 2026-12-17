@@ -25,6 +25,13 @@ export function hasKnownDecomposition(tree?: DecompositionNode | null): boolean 
   return Boolean(tree?.children?.length && tree.children.some(hasKnownDecompositionParts));
 }
 
+/** Display-only support for the recorded leading source modifier (七, 永).
+ * The modifier is not a component. Strict parsing, source tuples and geometry bindings
+ * still use the complete expression; this tree must never authorize source agreement. */
+export function modifiedIdsDisplayTree(expression: string): DecompositionNode | null {
+  return expression.startsWith('〾') ? parseIdsTree(expression.slice(1)) : null;
+}
+
 /** Parse recorded prefix IDS only; unknown notation stays raw instead of guessed. */
 export function parseIdsTree(expression: string): DecompositionNode | null {
   const tokens = Array.from(expression);
