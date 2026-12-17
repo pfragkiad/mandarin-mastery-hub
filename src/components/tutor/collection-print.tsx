@@ -20,8 +20,8 @@ import { useSenseTrim } from './use-sense-trim';
  * State kept here (nothing is saved, and the grid's own Hanzi/Pinyin/EN choice is untouched):
  * - `view`: which faces the practice sheet shows, with the same Hanzi · EN · pīn buttons as
  *   the grids; hidden Hanzi become guided writing squares, other hidden faces blank lines.
- * - `columns` (1–3 per page), `tileSize` (standard or ×2) and `paper` (A4 or Letter).
- *   Double tiles use taller rows and fewer entries per column on both sheets.
+ * - `columns` (1–3 per page), `tileSize` (Small, Normal ×1.5 or Large ×2) and `paper`.
+ *   Larger tiles use taller rows and fewer entries; accompanying text grows more gently.
  * - `dividers`: whether a thin line separates the entries.
  * - `title`: the heading text, starting as the collection's name; the owner may type
  *   another one or clear it to print no title. `nameDate` adds the handwriting sheet's
@@ -91,7 +91,7 @@ export function CollectionPrint({ name, groups, loading, unmatched }: { name: st
   // Translation only: the first practice form the owner asked for.
   const [view, setView] = useState<FaceView>({ hanzi: false, pinyin: false, translations: true });
   const [columns, setColumns] = useState<SheetColumns>(2);
-  const [tileSize, setTileSize] = useState<SheetTileSize>(1);
+  const [tileSize, setTileSize] = useState<SheetTileSize>(1.5);
   const [paper, setPaper] = useState<PracticePaper>('A4');
   const [job, setJob] = useState<Job | null>(null);
   const [dividers, setDividers] = useState(false);
@@ -145,7 +145,7 @@ export function CollectionPrint({ name, groups, loading, unmatched }: { name: st
       </label>
       <label>Tile size
         <select value={tileSize} onChange={event => setTileSize(Number(event.target.value) as SheetTileSize)}>
-          <option value="1">Standard</option><option value="2">×2 (double)</option>
+          <option value="1">Small</option><option value="1.5">Normal (×1.5)</option><option value="2">Large (×2.0)</option>
         </select>
       </label>
       <label>Paper size

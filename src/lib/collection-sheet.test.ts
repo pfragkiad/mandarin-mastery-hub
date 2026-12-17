@@ -18,6 +18,14 @@ describe('collection study sheet layout', () => {
     expect(maskSheetAnswer('一', 'one; first')).toBe('one; first');
   });
 
+  it('fits normal ×1.5 rows on each paper with continuous numbering', () => {
+    expect([sheetRowsPerColumn('A4', 1.5), sheetRowsPerColumn('Letter', 1.5)]).toEqual([10, 10]);
+    const groups: SheetGroup[] = [{ label: 'Words', entries: entries(23, 'w') }];
+    const pages = buildSheetPages(groups, 2, 'A4', 1.5);
+    expect(pages.map(page => page.map(column => column.length))).toEqual([[10, 10], [3]]);
+    expect(numbers(pages.flat(2))).toEqual(Array.from({ length: 23 }, (_, i) => i + 1));
+  });
+
   it('fills 1, 2 or 3 columns per page in order, numbering entries across groups', () => {
     const groups: SheetGroup[] = [{ label: 'Words', entries: entries(30, 'w') }, { label: 'Empty', entries: [] }, { label: 'Characters', entries: entries(30, 'c') }];
     expect(buildSheetPages(groups, 1, 'A4').map(page => page.length)).toEqual([1, 1, 1, 1]);

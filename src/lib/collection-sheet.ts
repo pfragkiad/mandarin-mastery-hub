@@ -12,7 +12,7 @@ export type SheetEntry = { hanzi: string; pinyin: string; meaning: string };
 export type SheetGroup = { label: string; entries: readonly SheetEntry[] };
 export type SheetRow = { kind: 'entry'; number: number } & SheetEntry;
 export type SheetColumns = 1 | 2 | 3;
-export type SheetTileSize = 1 | 2;
+export type SheetTileSize = 1 | 1.5 | 2;
 /** A page is its columns; a column is its rows. */
 export type SheetPage = SheetRow[][];
 
