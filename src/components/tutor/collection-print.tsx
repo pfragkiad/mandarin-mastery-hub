@@ -42,9 +42,7 @@ function SheetPages({ name, pages, columns, view, solution, paper, limit, exact 
       <header className="collection-sheet-header"><h2>{name}</h2><span>{solution ? 'Solution' : 'Practice sheet'}</span><span>Page {index + 1} / {pages.length}</span></header>
       <div className="collection-sheet-columns" style={{ gridTemplateColumns: `repeat(${columns}, minmax(0, 1fr))` }}>
         {page.map((rows, column) => <div key={column} className="collection-sheet-column">
-          {rows.map((row, at) => row.kind === 'heading'
-            ? <div key={at} className="collection-sheet-heading">{row.label} ({row.count.toLocaleString('en-US')})</div>
-            : <div key={at} className="collection-sheet-row">
+          {rows.map((row, at) => <div key={at} className="collection-sheet-row">
               <span className="collection-sheet-number">{row.number}</span>
               {/* One square per code point, including supplementary Hanzi. The same paper
                   guides remain when the chosen practice view hides the answer. */}

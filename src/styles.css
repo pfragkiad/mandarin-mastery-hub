@@ -7760,11 +7760,10 @@ html:root .collections-print-actions > button { height: 40px; }
 .collection-sheet-header h2 { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: calc(var(--u) * 4.6); font-weight: 600; color: var(--paper-ink); }
 .collection-sheet-columns { display: grid; gap: calc(var(--u) * 6); align-items: start; min-height: 0; }
 .collection-sheet-column { min-width: 0; }
-.collection-sheet-heading { display: flex; align-items: flex-end; height: calc(var(--u) * 10); padding-bottom: calc(var(--u) * 1.4); border-bottom: calc(var(--u) * .35) solid var(--paper-ink); font-size: calc(var(--u) * 2.9); font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
-.collection-sheet-row { display: grid; grid-template-columns: calc(var(--u) * 6) fit-content(55%) minmax(0, 1fr); gap: calc(var(--u) * 2.5); align-items: center; height: calc(var(--u) * 10); border-bottom: calc(var(--u) * .2) solid color-mix(in oklab, var(--paper-ink) 22%, transparent); }
+.collection-sheet-row { display: grid; grid-template-columns: calc(var(--u) * 6) fit-content(55%) minmax(0, 1fr); gap: calc(var(--u) * 2.5); align-items: center; height: calc(var(--u) * 16); border-bottom: calc(var(--u) * .2) solid color-mix(in oklab, var(--paper-ink) 22%, transparent); }
 .collection-sheet-number { font-size: calc(var(--u) * 2.5); text-align: right; font-variant-numeric: tabular-nums; color: color-mix(in oklab, var(--paper-ink) 55%, transparent); }
 .collection-sheet-hanzi { display: flex; gap: calc(var(--u) * .5); overflow: hidden; min-width: 0; }
-.collection-sheet-hanzi > .collection-sheet-cell { flex: none; width: calc(var(--u) * 7.4); height: calc(var(--u) * 7.4); }
+.collection-sheet-hanzi > .collection-sheet-cell { flex: 0 1 auto; min-width: 0; width: calc(var(--u) * 13); height: auto; aspect-ratio: 1; }
 .collection-sheet-text { display: grid; gap: calc(var(--u) * .5); min-width: 0; }
 .collection-sheet-pinyin, .collection-sheet-meaning { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: calc(var(--u) * 2.9); line-height: 1.25; }
 .collection-sheet-pinyin { color: color-mix(in oklab, var(--paper-ink) 70%, transparent); }
