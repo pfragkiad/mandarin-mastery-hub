@@ -21,7 +21,7 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { WORD_RANK_SOURCES, WORD_USAGE_GROUPS, defaultWordRankSource, parseWordRankSource, parseWordUsageFilter, wordFrequencyStore, wordRank, wordRankMaximum, wordRankMatches, wordUsageGroupLabel } from '@/lib/word-frequency';
 import { useFlashcardSession, type FlashCard } from './flashcard-session';
 import { detailTrail } from '@/lib/detail-trail';
-import { RotateCcw, Check, X, Play, Target, BookText, Bookmark, BookOpen } from 'lucide-react';
+import { RotateCcw, Check, X, Play, Target, BookText, Bookmark, BookOpen, FolderPlus } from 'lucide-react';
 import { cardLessons, lessonCourseIds, lessonDeckGroups, lessonDeckIds, lessonDeckKind, lessonDeckTitle, type LessonDeckGroup } from '@/lib/flashcard-lessons';
 import { Link } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
@@ -54,7 +54,7 @@ export type FlashcardFilters = { category: string; collection?: string | undefin
 const FINISH_PAUSE_MS = 450;
 const idiomBandRangeLabel = (band: IdiomRankClass) => `${band.from.toLocaleString('en-US')}–${band.to.toLocaleString('en-US')}`;
 
-export function FlashcardsPage({ category: controlledCategory, collection: controlledCollection, subtopic: controlledSubtopic, level: controlledLevel, pos: controlledPos, usage: controlledUsage, strokes: controlledStrokes, saved: controlledSaved, usageUpTo: controlledUsageUpTo, strokesUpTo: controlledStrokesUpTo, style: controlledStyle, course: controlledCourse, lesson: controlledLesson, lessons: controlledLessons, lessonContent: controlledLessonContent, rank: controlledRank, savedCollection: controlledSavedCollection, onFiltersChange }: Partial<FlashcardFilters> & { onFiltersChange?: (filters: FlashcardFilters) => void } = {}) {
+export function FlashcardsPage({ category: controlledCategory, collection: controlledCollection, subtopic: controlledSubtopic, level: controlledLevel, pos: controlledPos, usage: controlledUsage, strokes: controlledStrokes, saved: controlledSaved, usageUpTo: controlledUsageUpTo, strokesUpTo: controlledStrokesUpTo, style: controlledStyle, course: controlledCourse, lesson: controlledLesson, lessons: controlledLessons, lessonContent: controlledLessonContent, rank: controlledRank, savedCollection: controlledSavedCollection, onFiltersChange, picker }: Partial<FlashcardFilters> & { onFiltersChange?: (filters: FlashcardFilters) => void; /** Picker mode (Collections' "New collection from library"): only the "what" filters and the match count are shown, the button is `label`, and `onPick` receives every matching card with the selection's summary. No round is dealt and the game session is left untouched. */ picker?: { label: string; onPick: (cards: FlashCard[], selection: string) => void } } = {}) {
   const { items, preferences, saved, toggleSaved, bookmarkCollections = [], catalogVersion, wordFrequencyVersion, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency } = useWorkspace();
   const wantedLevels = !controlledCourse && !controlledLesson && controlledCategory !== 'Phrases' && controlledLevel && controlledLevel !== 'All levels' ? parseSelectedLevels(controlledLevel) : undefined;
   const wantedKey = wantedLevels?.join(',') ?? '';
@@ -128,7 +128,9 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
   // The round lives in root session state so opening a card's Details and pressing
   // Back resumes the same card (still turned over) instead of a fresh setup.
   const [session, setSession] = useFlashcardSession();
-  const { direction, showFrontPinyin, deckSize, deck, index, flipped, missed, repeat, round } = session;
+  const { direction, showFrontPinyin, deckSize, index, flipped, missed, repeat, round } = session;
+  // The picker only reads the filtered pool: a round left open in Flashcards stays out of it.
+  const deck = picker ? null : session.deck;
   const patch = (next: Partial<typeof session>) => setSession(s => ({ ...s, ...next }));
   // Coming back from details ends that details-Back step, so a later details window
   // opened from a library grid never offers a stale "Back to Flashcards".
@@ -182,6 +184,7 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
     return { strokes: options.strokes, ranks };
   };
   const isReference = category.startsWith('Ref:');
+  const referenceCardCache = useRef(new Map<string, Card[]>());
 
   // Deck pool for a set of filters; `savedFilter` narrows it to bookmarked records, like the
   // Drawing game's All/Saved switch. Saved radical variants join the Radicals pool.
@@ -189,10 +192,21 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
   // the other current picks, so it never offers a lesson with no cards behind it.
   const poolFor = (f: FlashcardFilters, savedFilter: boolean): Card[] => {
     const fStyle = flashcardVocabularyKind(f.category) === 'phrase' ? f.style ?? '' : '';
-    const referenceCards = (kind: ReferenceKind) => {
+    const referenceCards = (kind: ReferenceKind): Card[] => {
       const reference = referenceCatalog.find(c => c.kind === kind);
       if (!reference) return [];
       const libraryKind = libraryKinds[reference.kind];
+      // Building a kind's cards resolves every record's lead meaning (thousands of characters);
+      // the pool, Saved count and lesson choices all ask for the same list in one render, so
+      // it is built once per catalogue version and script preference.
+      const cacheKey = `${kind}|${preferences.includeTraditional}|${catalogVersion}|${reference.entries.length}`;
+      const cached = referenceCardCache.current.get(cacheKey);
+      if (cached) return cached;
+      const built = buildReferenceCards(reference, libraryKind);
+      referenceCardCache.current.set(cacheKey, built);
+      return built;
+    };
+    const buildReferenceCards = (reference: (typeof referenceCatalog)[number], libraryKind: LibraryKind): Card[] => {
       return reference.entries.filter(row => includeScript(row[4], preferences.includeTraditional)).map(([hanzi, pinyin, meaning, , script]) => ({ id: `${libraryKind}:${hanzi}`, libraryKind, hanzi, pinyin, meaning: glyphLead(libraryKind, hanzi, pinyin, meaning).lead, ...(script ? { script } : {}) }));
     };
     let base: Card[];
@@ -271,7 +285,8 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
       ? [...(savedOnly ? ['Saved'] : []), courseCollectionSummary(customCourseId, customLessonIds, customLessonContent), direction === 'zh' ? 'Chinese → English' : 'English → Chinese']
       : [...(savedOnly ? ['Saved'] : []), flashcardKindLabel(category), ...(!isReference && collection ? [collection] : []), ...(!isReference && subtopicLabel ? [subtopicLabel] : []), ...(!isReference && selectedLevels.length ? [selectedLevels.join(', ')] : []), ...(!isReference && pos !== 'All types' ? [pos] : []), ...(style ? [style] : []), ...(course ? [courseLabel(course)] : []), ...(lesson ? [lessonDeckTitle(lesson) ?? lesson] : []), ...(idiomBand ? [usageUpTo === '1' ? `Rank 1–${idiomBand.to.toLocaleString('en-US')}` : `Rank ${idiomBandRangeLabel(idiomBand)}`] : []), ...(category === 'Words' && usage ? (() => { const wg = WORD_USAGE_GROUPS.find(g => g.value === usage); return wg ? [usageUpTo === '1' && wg.value !== UNRANKED && Number.isFinite(wg.max) ? `Rank 1–${wg.max.toLocaleString('en-US')}` : wg.label] : []; })() : []), ...(category === 'Words' && wordRankSourceOf(applied) !== defaultWordRankSource(preferences.wordRankSource) ? [WORD_RANK_SOURCES.find(item => item.id === wordRankSourceOf(applied))?.label ?? ''] : []), ...(refKind && groupInfo ? [usageUpTo === '1' && groupInfo.value !== UNRANKED ? `Rank 1–${groupInfo.max.toLocaleString('en-US')}` : usageGroupLabel(groupInfo, refKind, preferences.includeTraditional, rankSourceOf(applied, refKind))] : []), ...(refKind === 'Characters' && rankSourceOf(applied, refKind) !== 'written' ? [RANK_SOURCES.find(item => item.id === rankSourceOf(applied, refKind))?.label ?? ''] : []), ...(refKind && strokes ? [formatStrokeRangeLabel(strokes, strokesUpTo === '1')] : []), direction === 'zh' ? 'Chinese → English' : 'English → Chinese'];
     const customRange = parseRankRange(usage);
-    return [...parts, ...(customRange ? [`Rank ${rankRangeLabel(customRange)}`] : [])].join(' · ');
+    // The collection picker deals no round, so its summary leaves the play direction out.
+    return [...parts, ...(customRange ? [`Rank ${rankRangeLabel(customRange)}`] : [])].filter(part => !picker || (part !== 'Chinese → English' && part !== 'English → Chinese')).join(' · ');
   };
   const [settingsOpen, setSettingsOpen] = useState(false);
   /** Deal a round: a fresh deck from `cards` (capped to the deck size) or, for a review, every card in `cards`. */
@@ -330,7 +345,7 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
     return () => window.removeEventListener('keydown', onKey);
   }, [setSession]);
   const setup = (action: ReactNode, summary: ReactNode) => <>
-      <GameSetup summary={summary} action={action} matchCount={pool.length} selection={settingsLabel()}
+      <GameSetup whatLabel={picker ? 'What to include' : undefined} summary={summary} action={action} matchCount={pool.length} selection={settingsLabel()}
         preview={pool[0] && <><span className="pinyin">{pool[0].pinyin}</span><span className={`game-preview-hanzi${category === 'Radicals' || category === 'Ref:Radical' ? ' card-ink-radical' : ''}${Array.from(pool[0].hanzi).length > 3 ? ' is-long' : ''}`} lang="zh-CN">{pool[0].hanzi}</span></>} filters={<DraftFilterForm applied={applied} active={activeFilters} count={pool.length} showCount={false} resetLabel="Reset" clearPlacement="heading" onApply={configure} onClear={() => { const empty: FlashcardFilters = { category, collection: '', subtopic: '', level: 'All levels', pos: 'All types', usage: '', strokes: '', course: undefined, lesson: undefined, lessons: undefined, lessonContent: undefined }; configure(empty); return empty; }}>{({ draft, patch }) => { const draftReference = draft.category.startsWith('Ref:'); const draftCourse = draft.category === 'Course'; const draftSaved = draft.category === 'Saved'; const draftIdiom = draft.category === 'Idioms'; const draftRefKind = draftReference ? libraryKinds[draft.category.slice(4) as ReferenceKind] : undefined; const { facets, glyph } = setupChoices; const draftSubtopic = draft.subtopic || ALL_SUBTOPICS; return <>
         {/* Kind selection stays separate from vocabulary-only topics and glyph ranges. */}
         <div className="game-filter-row">
@@ -380,17 +395,21 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
         {/* Bookmarks live only in Collections → Saved. */}
         </GameFilters>}
       </>; }}</DraftFilterForm>}>
-        <div className="game-option-row">
+        {!picker && <><div className="game-option-row">
         <GameChoices label="Direction" value={direction} onChange={v => { if (v === 'zh' || v === 'en') patch({ direction: v, flipped: false }); }} options={[{ value: 'zh', label: 'Chinese → English' }, { value: 'en', label: 'English → Chinese' }]} />
         <GameChoices label="Cards" value={String(deckSize)} onChange={v => patch({ deckSize: v === 'all' ? 'all' : Number(v) })} options={[...deckSizes.map(n => ({ value: String(n), label: String(n) })), { value: 'all', label: 'All' }]} />
         </div>
         <div className="flash-options">
           <label className={`flash-option ${direction === 'en' ? 'is-disabled' : ''}`}><Switch checked={showFrontPinyin} onCheckedChange={value => patch({ showFrontPinyin: value })} disabled={direction === 'en'} aria-label="Show pinyin on card front" /><span>Show pinyin on front</span></label>
           <label className="flash-option"><Switch checked={repeat} onCheckedChange={value => patch({ repeat: value })} aria-label="Repeat missed cards until all are known" /><span>Repeat missed until known</span></label>
-        </div>
+        </div></>}
       </GameSetup>
   </>;
   const firstTry = reviewed - uniqueMissed.length;
+  if (picker) return <div className="game-page game-picker">
+    {setup(<Button onClick={() => picker.onPick(pool, settingsLabel())} disabled={!pool.length || courseDeckLoading}><FolderPlus />{picker.label}</Button>, pool.length ? `All ${cardsUnit(pool.length)} will be added` : 'No cards match')}
+    <GameReady available={pool.length > 0} loading={courseDeckLoading}/>
+  </div>;
   return <div className="page-enter game-page">
     <div className="page-heading"><div><div className="eyebrow">REMEMBER · RECALL · REPEAT</div><h1>Turn a card, test your memory.</h1></div><span className="heading-hanzi">记<span>jì</span></span></div>
     {/* Game dropdowns apply immediately: filters only shape the next deck, never the active round. */}

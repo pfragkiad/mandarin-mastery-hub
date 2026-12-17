@@ -3,18 +3,18 @@ import { useId, type ReactNode } from 'react';
 /** Shared settings and feedback layout for all five games. Filters and round controls
  * keep their own URL/session state; count, recorded preview, selection and Start share
  * a feedback column that stacks below settings when the available width is limited. */
-export function GameSetup({ filters, children, summary, action, matchCount, unit = 'cards', preview, selection }: { filters: ReactNode; children: ReactNode; summary?: ReactNode; action?: ReactNode; matchCount?: number; unit?: string; preview?: ReactNode; selection?: ReactNode }) {
+export function GameSetup({ filters, children, summary, action, matchCount, unit = 'cards', preview, selection, whatLabel = 'What to practise' }: { filters: ReactNode; children: ReactNode; summary?: ReactNode; action?: ReactNode; matchCount?: number; unit?: string; preview?: ReactNode; selection?: ReactNode; /** Heading of the filter group; a picker that only gathers cards renames it and passes no `children`, which hides the How group. */ whatLabel?: string | undefined }) {
   const id = useId();
   return <section className="game-setup" aria-label="Game setup">
     <div className="game-setup-settings">
     <div className="game-setup-group" role="group" aria-labelledby={`${id}-what`}>
-      <h2 className="game-setup-label" id={`${id}-what`}>What to practise</h2>
+      <h2 className="game-setup-label" id={`${id}-what`}>{whatLabel}</h2>
       {filters}
     </div>
-    <div className="game-setup-group" role="group" aria-labelledby={`${id}-how`}>
+    {children && <div className="game-setup-group" role="group" aria-labelledby={`${id}-how`}>
       <h2 className="game-setup-label" id={`${id}-how`}>How</h2>
       <div className="game-options">{children}</div>
-    </div>
+    </div>}
     </div>
     <aside className="game-setup-feedback" aria-label="Selected pool">
       {matchCount !== undefined && <div className="game-match-count" aria-live="polite"><strong>{matchCount.toLocaleString('en-US')}</strong><span>{unit} match your selection</span></div>}

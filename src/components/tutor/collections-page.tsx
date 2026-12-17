@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { Link } from '@tanstack/react-router';
-import { Bookmark, Copy, Download, FolderPlus, Layers, Merge, Pencil, Printer, Trash2, Upload, Eraser, CircleHelp, ListPlus } from 'lucide-react';
+import { Bookmark, Copy, Download, FolderPlus, Layers, Merge, Pencil, Printer, Trash2, Upload, Eraser, CircleHelp, ListPlus, Library } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
@@ -22,6 +22,8 @@ import { CharacterSmallCard } from './character-small-card';
 import { ExpandableCharacterGrid } from './expandable-character-grid';
 import { SentenceHints } from './sentence-section';
 import { CollectionPrint } from './collection-print';
+import { FlashcardsPage } from './flashcards';
+import type { FlashCard } from './flashcard-session';
 import { trimTranslationPeriod } from './meaning-text';
 import { glyphLead, wordLead } from '@/lib/vocabulary-meaning';
 import { primaryReading } from '@/lib/catalog-store';
@@ -36,7 +38,8 @@ import type { SheetGroup } from '@/lib/collection-sheet';
  * cards as the "In a …" sections; Merge combines it with other collections, into itself or
  * into a new collection, without changing the collections it reads from; Print lays the
  * cards out as a paper practice sheet with its solution (collection-print.tsx).
- * Top: Load characters/words (a plain Hanzi list, one entry per line, pasted or from a
+ * Top: New collection from library (the Flashcards "what" filters in a window; every card they
+ * match becomes a new collection), Load characters/words (a plain Hanzi list, one entry per line, pasted or from a
  * .txt/.csv file; each line becomes its most advanced card — lib/hanzi-list.ts), Import JSON
  * (this app's own files, one collection per file) and Export all.
  *
@@ -79,6 +82,9 @@ export function CollectionsPage({ selected, tab = 'cards', onSelect }: { selecte
   const [listInto, setListInto] = useState<'new' | 'current'>('new');
   const [listName, setListName] = useState('');
   const [listMode, setListMode] = useState<HanziListMode>('auto');
+  // "New collection from library": the window and the name typed for the new collection.
+  const [libraryOpen, setLibraryOpen] = useState(false);
+  const [libraryName, setLibraryName] = useState('');
   // Merge tab drafts: nothing changes until Merge is pressed.
   const [mergeSources, setMergeSources] = useState<readonly string[]>([]);
   const [mergeInto, setMergeInto] = useState<'current' | 'new'>('current');
@@ -145,6 +151,18 @@ export function CollectionsPage({ selected, tab = 'cards', onSelect }: { selecte
       ...(notFound.length ? [`Not found, so not added (${notFound.length.toLocaleString('en-US')}): ${notFound.slice(0, 40).join('、')}${notFound.length > 40 ? '…' : ''}`] : [])] });
     setListOpen(false);
     onSelect(result.id === DEFAULT_COLLECTION_ID ? undefined : result.id, { tab: 'cards' });
+  };
+
+  // The Flashcards filters hand over their whole matching pool; card IDs are the exact record
+  // IDs bookmarks use, so the new collection behaves like any hand-made one.
+  const createFromLibrary = (cards: FlashCard[], selection: string) => {
+    if (!cards.length) return;
+    const name = libraryName.trim() || selection || 'From library';
+    const shown = uniqueCollectionName(bookmarkCollections, name);
+    const result = collectionActions.importFile({ name, items: cards.map(card => ({ id: card.id, kind: card.libraryKind ?? '', hanzi: card.hanzi })) }, 'copy', name);
+    setStatus({ tone: 'ok', lines: [`Created “${shown}” with ${plural(result.added, 'card')} from the library.`] });
+    setLibraryOpen(false);
+    onSelect(result.id, { tab: 'cards' });
   };
 
   const exportOne = (collection: BookmarkCollection) => {
@@ -235,6 +253,7 @@ export function CollectionsPage({ selected, tab = 'cards', onSelect }: { selecte
     <div className="page-heading library-heading has-heading-mark"><div><div className="eyebrow">SAVE · GROUP · SHARE</div><h1>Collections</h1><p>Your bookmarks, grouped your way. Each collection can be exported to its own file and imported on another device.</p></div>{/* Decorative title mark, as on Glyphs (汉字). */}<span className="heading-hanzi" lang="zh-CN" aria-hidden="true">收藏<span>shōu cáng</span></span></div>
     <div className="collections-toolbar">
       <Button variant="outline" size="sm" onClick={openCreate}><FolderPlus aria-hidden="true"/>New collection</Button>
+      <Button variant="outline" size="sm" onClick={() => { setLibraryName(''); setLibraryOpen(true); }} title="Make a collection from every card that matches a set of filters"><Library aria-hidden="true"/>New collection from library</Button>
       <Button variant="outline" size="sm" onClick={openList} title="Make a collection from a plain list of Hanzi, one entry per line"><ListPlus aria-hidden="true"/>Load characters/words</Button>
       <Button variant="outline" size="sm" onClick={() => fileInput.current?.click()} title="Import a collection file exported from this app"><Upload aria-hidden="true"/>Import JSON</Button>
       <Button variant="outline" size="sm" onClick={exportAll}><Download aria-hidden="true"/>Export all</Button>
@@ -317,6 +336,13 @@ export function CollectionsPage({ selected, tab = 'cards', onSelect }: { selecte
       <DialogDescription>{nameDialog?.mode === 'rename' ? `Give “${nameDialog.name}” a new name.` : nameDialog?.mode === 'duplicate' ? `Name the copy of “${nameDialog.name}”. It starts with the same cards and changes separately.` : 'Name the collection; then add cards to it from any bookmark.'}</DialogDescription>
       <form onSubmit={submitName} className="collections-dialog-form"><label htmlFor="collection-name">Collection name</label><Input id="collection-name" autoFocus maxLength={60} value={draftName} onChange={event => setDraftName(event.target.value)} placeholder="e.g. Travel words"/>
         <div className="collections-dialog-actions"><Button type="button" variant="outline" onClick={() => setNameDialog(null)}>Cancel</Button><Button type="submit" disabled={!draftName.trim()}>{nameDialog?.mode === 'rename' ? 'Rename' : nameDialog?.mode === 'duplicate' ? 'Duplicate' : 'Create'}</Button></div></form>
+    </DialogContent></Dialog>
+
+    <Dialog open={libraryOpen} onOpenChange={setLibraryOpen}><DialogContent className="collections-dialog collections-library-dialog">
+      <DialogTitle>New collection from library</DialogTitle>
+      <DialogDescription>Choose what to include with the same filters as Flashcards. Every card that matches goes into a new collection; the library itself is not changed.</DialogDescription>
+      <div className="collections-dialog-form"><label htmlFor="library-collection-name">Collection name</label><Input id="library-collection-name" maxLength={60} value={libraryName} onChange={event => setLibraryName(event.target.value)} placeholder="Named after your selection if left empty"/></div>
+      {libraryOpen && <FlashcardsPage picker={{ label: 'Create collection', onPick: createFromLibrary }}/>}
     </DialogContent></Dialog>
 
     <Dialog open={listOpen} onOpenChange={setListOpen}><DialogContent className="collections-dialog collections-list-dialog">
