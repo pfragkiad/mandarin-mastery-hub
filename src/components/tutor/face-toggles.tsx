@@ -9,25 +9,28 @@ import { isLastShownFace, nextFaceView, type Face, type FaceView } from '@/lib/f
  * bottom sheets — one look sized like the row's outline buttons) or
  * 'sheet' (legacy full width with 42px touch targets, kept for any sheet that wants it).
  * All surfaces read and write the same root preferences; navigation cannot restore local copies.
- * The last shown face cannot be switched off (nextFaceView), so a page never goes blank; its
+ * The last identifying face (Hanzi or EN) cannot be switched off (nextFaceView), so a page never goes blank; its
  * button stays focusable and says why in its title.
  */
 const FACES: { key: Face; mark: string; label: string; name: string }[] = [
   { key: 'hanzi', mark: '汉', label: 'Hanzi', name: 'hanzi' },
-  { key: 'pinyin', mark: 'pīn', label: 'Pinyin', name: 'pinyin' },
   { key: 'translations', mark: '', label: 'EN', name: 'translation' },
+  { key: 'pinyin', mark: 'pīn', label: '', name: 'pinyin' },
 ];
 
 export function FaceToggles({ view, onChange, label, size = 'sheet', visibleLabel }: { view: FaceView; onChange: (next: FaceView) => void; label: string; size?: 'sheet' | 'toolbar'; /** Purpose word shown beside the row on desktop toolbars (e.g. "View"), so a value like "Pinyin" never reads as a sort choice. */ visibleLabel?: string }) {
-  const group = <div className={`face-toggles is-${size}`} role="group" aria-label={label}>
-    {FACES.map(f => {
+  // Identifying prompts share a frame; the optional pronunciation helper has its own.
+  const buttons = FACES.map(f => {
       const locked = isLastShownFace(view, f.key);
-      return <button key={f.key} type="button" className="face-toggle" aria-pressed={view[f.key]} aria-disabled={locked || undefined}
-        title={locked ? `Keep at least one shown` : view[f.key] ? `Hide ${f.name}` : `Show ${f.name}`}
+      return <button key={f.key} type="button" className="face-toggle" aria-label={f.key === 'pinyin' ? 'Pinyin' : undefined} aria-pressed={view[f.key]} aria-disabled={locked || undefined}
+        title={locked ? `Keep Hanzi or EN shown` : view[f.key] ? `Hide ${f.name}` : `Show ${f.name}`}
         onClick={() => { const next = nextFaceView(view, f.key); if (next !== view) onChange(next); }}>
         {f.mark && <span className="face-toggle-mark" lang={f.key === 'hanzi' ? 'zh-CN' : undefined} aria-hidden="true">{f.mark}</span>}{f.label}
       </button>;
-    })}
+    });
+  const group = <div className={`face-toggle-row is-${size}`} role="group" aria-label={label}>
+    <div className={`face-toggles is-${size}`}>{buttons.slice(0, 2)}</div>
+    <div className={`face-toggles is-${size} face-pinyin-helper`}>{buttons.slice(2)}</div>
   </div>;
   // The toolbar row carries no heading of its own, so the purpose word sits outside the
   // framed group: the frame stays the control, the word stays its name.

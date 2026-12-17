@@ -1,4 +1,5 @@
 # Current request
+- [x] Separated pinyin helper from Hanzi/EN, enforced an identifying prompt (including legacy saves and shortcuts), and verified hand cursors and two-click reveal behavior in both libraries; 320px View controls fit; 30 focused tests pass.
 - [x] Added direct PDF download and A4/Letter paper sizing; browser downloads verified with exact PDF dimensions, reviewed rendered A4/Letter pages, tested multi-page exports and Letter printing; 10 focused tests pass.
 - [x] Shrank the tone-change cards' Hanzi symbol to the shared grid-card size so two characters (轻声) stay inside their column; browser-checked all five cards at 1202/407/320px in print and handwritten styles with no overlap; 33 tone tests pass.
 - [x] Fixed structured translation references before pinyin segmentation; 子’s zi meaning now shows 椅子 with exact pinyin/audio and chair below. Verified at 1280/407px; 27 meaning tests pass.

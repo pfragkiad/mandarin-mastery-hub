@@ -2824,6 +2824,9 @@ html:root .library-page .filter-bar .search-field .search-modes { position: stat
    Override the tile's Button cursor without changing reveal clicks or keyboard focus.
    Descendant controls opt back in, so passive labels/icons never inherit a hand. */
 .library-page .word-card, .library-page .word-card .word-open { cursor: default; }
+/* Hidden-mode cards toggle on every click, including a second click to hide again. */
+.library-page [class*='reveal-hide-'] .word-card,
+.library-page [class*='reveal-hide-'] .word-card .word-open { cursor: pointer; }
 .library-page .word-card a[href],
 .library-page .word-card button:not(.word-open):not(:disabled),
 .library-page .word-card [role='button']:not([aria-disabled='true']) { cursor: pointer; }
@@ -5976,6 +5979,13 @@ html:root .lesson-toc-tools .face-toggles.is-toolbar > .face-toggle { flex: 1 1 
 .lesson-confirm-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 2px; }
 /* One row of display toggles (on = shown): 汉 Hanzi · pīn Pinyin · EN — face-toggles.tsx, shared by
    lessons and the Glyphs/Vocabulary grids. The toolbar size matches the grid's outline buttons. */
+.face-toggle-row { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.face-toggle-row > .face-toggles:first-child { flex: 1 1 auto; }
+.face-toggle-row > .face-pinyin-helper { flex: none; }
+.library-study-section .face-toggle-row, .lesson-toc-tools .face-toggle-row, .lesson-sheet-row.is-faces .face-toggle-row { width: 100%; }
+.library-control-sheet .library-study-section .face-toggle-row > .face-toggles:first-child { flex: 1 1 0; width: auto; min-width: 0; }
+.library-control-sheet .library-study-section .face-toggle-row > .face-pinyin-helper { flex: none; width: auto; }
+.library-study-section .face-toggle-row > .face-pinyin-helper, .lesson-toc-tools .face-toggle-row > .face-pinyin-helper { width: auto; }
 .face-toggles { display: flex; gap: 0; border: 1px solid var(--border); border-radius: var(--control-radius); overflow: hidden; }
 .face-toggle { flex: 1 1 0; display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-width: 0; padding: 7px 4px; border: 0; background: transparent; color: var(--muted-foreground); font: inherit; font-size: 12px; white-space: nowrap; cursor: pointer; transition: color .15s, background .15s; }
 .face-toggle + .face-toggle { border-left: 1px solid var(--border); }

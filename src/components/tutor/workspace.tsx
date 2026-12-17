@@ -5,7 +5,7 @@ import { DrawingSessionProvider } from './drawing-session';
 import { FlashcardSessionProvider } from './flashcard-session';
 import { loadCatalog, catalog } from '@/lib/catalog-store';
 import { loadWordFrequency, wordFrequencyStore } from '@/lib/word-frequency';
-import { defaultPreferences, defaultTheme, restoredTheme, includeScript, type Preferences } from '@/lib/learning-preferences';
+import { defaultPreferences, learningCardReveal, defaultTheme, restoredTheme, includeScript, type Preferences } from '@/lib/learning-preferences';
 import { setTtsEngine } from '@/lib/audio';
 import { useAdminAccess, webSearchLinksEnabled } from '@/lib/admin-access';
 type Workspace = { items: Word[]; addWord: (word: Word) => void; saved: string[]; toggleSaved: (id: string) => void; preferences: Preferences; setPreferences: (value: Preferences) => void; theme: 'light' | 'dark'; setTheme: (value: 'light' | 'dark') => void; catalogVersion: number; vocabularyVersion: number; wordFrequencyVersion: number; vocabularyReady: boolean; sentencePhrasesReady: boolean; vocabularySummary: VocabularySummary | null; ensureVocabulary: (levels?: readonly string[]) => void; ensureSentencePhrases: () => void; ensureWordFrequency: () => void; vocabularySearchWords: Word[] | null; ensureVocabularySearch: () => void };
@@ -28,7 +28,7 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
   const [preferences, setPreferences] = useState<Preferences>(defaultPreferences);
   const adminAccess = useAdminAccess();
   // All cards, hints, games and detail views receive the same effective preference.
-  const effectivePreferences = useMemo(() => ({ ...preferences, cardExamplesLinks: webSearchLinksEnabled(preferences.cardExamplesLinks, adminAccess) }), [preferences, adminAccess]);
+  const effectivePreferences = useMemo(() => ({ ...preferences, cardReveal: learningCardReveal(preferences.cardReveal), cardExamplesLinks: webSearchLinksEnabled(preferences.cardExamplesLinks, adminAccess) }), [preferences, adminAccess]);
   const [loaded, setLoaded] = useState(false);
   // Restore browser preferences after hydration. Gate writes until restoration
   // finishes so first-render defaults cannot overwrite a saved preference.

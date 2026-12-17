@@ -5,7 +5,7 @@ import { useWorkspace } from './workspace';
 import { defaultPreferences, type CardReveal } from '@/lib/learning-preferences';
 import { Sheet, SheetContent, SheetTitle } from '@/components/ui/sheet';
 import { Switch } from '@/components/ui/switch';
-import { faceViewToReveal, revealToFaceView, type FaceView } from '@/lib/face-view';
+import { faceViewToReveal, revealToFaceView, nextFaceView, type FaceView } from '@/lib/face-view';
 import { CharacterHintsToggle, FaceToggles } from './face-toggles';
 import { LibrarySort, type LibrarySortControl } from './library-sort';
 
@@ -15,10 +15,10 @@ import { LibrarySort, type LibrarySortControl } from './library-sort';
  * "Remember revealed cards" toggle in any hidden mode. Small screens collect Sort, Show and
  * Glyph quick cards in one View sheet; Play remains a separate action in the shared toolbar.
  * Shortcuts (outside text fields): 0 shows all; 1 / 2 / 3 flip translation / hanzi / pinyin
- * like their buttons; 4 / 5 / 6 jump to hanzi only / translation only / pinyin only.
+ * like their buttons; 4 / 5 jump to hanzi only / translation only (pinyin is a helper, never a prompt alone).
  */
 const FLIP_KEYS: Record<string, keyof FaceView> = { '1': 'translations', '2': 'hanzi', '3': 'pinyin' };
-const JUMP_KEYS: Record<string, CardReveal> = { '0': 'all', '4': 'pinyin-meaning', '5': 'hanzi-pinyin', '6': 'hanzi-meaning' };
+const JUMP_KEYS: Record<string, CardReveal> = { '0': 'all', '4': 'pinyin-meaning', '5': 'hanzi-pinyin' };
 
 /** Shared hidden-face buttons and optional remembered-reveal toggle for both libraries. */
 export function CardRevealToggle({ study, sort, play, faceLabel }: { study?: boolean; sort?: LibrarySortControl | undefined; play?: ReactNode; /** Purpose word shown before the Hanzi · Pinyin · EN row on desktop toolbars. */ faceLabel?: string } = {}) {
@@ -44,7 +44,7 @@ export function CardRevealToggle({ study, sort, play, faceLabel }: { study?: boo
       const face = FLIP_KEYS[event.key];
       if (!face) return;
       const now = revealToFaceView(preferences.cardReveal);
-      const reveal = faceViewToReveal({ ...now, [face]: !now[face] });
+      const reveal = faceViewToReveal(nextFaceView(now, face));
       if (reveal) setPreferences({ ...preferences, cardReveal: reveal });
     };
     window.addEventListener('keydown', onKeyDown);
