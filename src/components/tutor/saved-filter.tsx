@@ -22,7 +22,7 @@ export type SavedFilter = { on: boolean; count: number; onToggle: () => void; no
  * Selection stays in the parent's filter draft; empty collections cannot be newly
  * selected, but an already selected empty collection can still be deselected. */
 export function GameBookmarkCollection({ on, count, onToggle, noun }: SavedFilter) {
-  return <GameField label="Saved collections">
+  return <GameField label="Collections">
     <Button type="button" variant="outline" size="sm"
       className={`saved-filter-toggle${on ? ' selected' : ''}`}
       aria-pressed={on} disabled={count === 0 && !on}

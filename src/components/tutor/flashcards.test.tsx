@@ -144,9 +144,9 @@ describe('Saved deck', () => {
     bookmarks.saved = ['hello'];
     await renderWords();
     // Words holds 12 mocked words; only 你好 is bookmarked.
-    fireEvent.click(screen.getByRole('button', { name: 'Saved' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Collections' }));
     fireEvent.click(await screen.findByRole('button', { name: 'Start · 1 card' }));
-    expect(screen.getByRole('button', { name: /Saved collection · Chinese → English · 1 card/ })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Collection · Default · Chinese → English · 1 card/ })).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Flip card' }));
     expect(screen.getByText('hello', { selector: '[aria-hidden="false"] .flash-word' })).toBeInTheDocument();
   });
