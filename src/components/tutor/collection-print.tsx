@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { Printer } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -7,6 +7,7 @@ import { PRACTICE_PAPER, type PracticePaper } from '@/lib/practice-layout';
 import { type FaceView } from '@/lib/face-view';
 import { FaceToggles } from './face-toggles';
 import { WritingCellGuides } from './writing-cell-guides';
+import { useSenseTrim } from './use-sense-trim';
 
 /**
  * The Collections page's Print tab: a study sheet of the open collection for paper practice.
@@ -34,6 +35,14 @@ const ALL: FaceView = { hanzi: true, pinyin: true, translations: true };
 const PREVIEW_PAGES = 2;
 const pagesLabel = (count: number) => `${count.toLocaleString('en-US')} ${count === 1 ? 'page' : 'pages'}`;
 
+/** Fit only the printed presentation: drop trailing top-level semicolon senses using the
+ * shared measured fitter, preserving the first sense and the source meaning unchanged. */
+function SheetMeaning({ text }: { text: string }) {
+  const ref = useRef<HTMLSpanElement>(null);
+  const meaning = useSenseTrim(ref, text, 2);
+  return <span ref={ref} className="collection-sheet-meaning" title={text}>{meaning}</span>;
+}
+
 function SheetPages({ name, pages, columns, view, solution, paper, limit, exact }: { name: string; pages: SheetPage[]; /** Tracks per page; a last page with fewer filled columns keeps the same widths. */ columns: SheetColumns; view: FaceView; solution: boolean; paper: PracticePaper; limit?: number; /** True in the print portal: pages take the paper's real size. */ exact?: boolean }) {
   const size = PRACTICE_PAPER[paper];
   const shown = solution ? ALL : view;
@@ -54,7 +63,7 @@ function SheetPages({ name, pages, columns, view, solution, paper, limit, exact 
               </span>
               <span className="collection-sheet-text">
                 {shown.pinyin ? <span className="collection-sheet-pinyin">{row.pinyin}</span> : <span className="collection-sheet-blank"/>}
-                {shown.translations ? <span className="collection-sheet-meaning">{row.meaning}</span> : <span className="collection-sheet-blank"/>}
+                {shown.translations ? <SheetMeaning text={row.meaning}/> : <span className="collection-sheet-blank"/>}
               </span>
             </div>)}
         </div>)}

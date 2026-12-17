@@ -7769,11 +7769,12 @@ html:root .collections-print-actions > button { height: 40px; }
 .collection-sheet-pinyin { color: color-mix(in oklab, var(--paper-ink) 70%, transparent); }
 .collection-sheet-meaning { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; max-height: 2lh; white-space: normal; overflow-wrap: anywhere; }
 .collection-sheet-blank { display: block; height: calc(var(--u) * 3.6); border-bottom: calc(var(--u) * .25) dotted color-mix(in oklab, var(--paper-ink) 60%, transparent); }
-.collection-print-root { display: none; }
+/* Prepare the real paper width offscreen so measured sense trimming finishes before Print. */
+.collection-print-root { display: block; position: fixed; left: -10000px; top: 0; visibility: hidden; }
 @media print {
   body.collection-printing > *:not(.collection-print-root) { display: none !important; }
   html:has(body.collection-printing), body.collection-printing { overflow: visible !important; height: auto !important; margin: 0 !important; padding: 0 !important; background: var(--paper) !important; }
-  body.collection-printing .collection-print-root { display: block; }
+  body.collection-printing .collection-print-root { display: block; position: static; visibility: visible; }
   .collection-print-root .collection-sheet-page { border: 0; border-radius: 0; page-break-after: always; break-inside: avoid; }
   .collection-print-root .collection-sheet-page:last-child { page-break-after: auto; }
 }
