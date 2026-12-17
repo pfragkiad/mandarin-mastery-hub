@@ -8,7 +8,7 @@ import { vocabularyKind, type Word } from '@/lib/mandarin';
 import { loadIdioms } from '@/lib/idioms';
 import { sectionIcons } from '@/lib/section-icons';
 import { ExampleTabBar } from './example-tabs';
-import { expandSecondaryReadings, SECONDARY_RESULTS_KEY } from '@/lib/secondary-reading-results';
+import { SECONDARY_RESULTS_KEY } from '@/lib/secondary-reading-results';
 import { SearchHitContent } from './search-hit-content';
 import { IncrementalList } from './incremental-list';
 import { PinyinSearchInput } from './filter-form';
@@ -108,16 +108,17 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
   const [hideSecondary, setHideSecondaryState] = useState(false);
   useEffect(() => { try { setHideSecondaryState(localStorage.getItem(SECONDARY_RESULTS_KEY) === '1'); } catch { /* storage unavailable */ } }, [open]);
   const setHideSecondary = (value: boolean) => { setHideSecondaryState(value); try { localStorage.setItem(SECONDARY_RESULTS_KEY, value ? '1' : '0'); } catch { /* ignore */ } };
-  const allHits = useMemo(() => searchAll(searchItems, applied.query, preferences.includeTraditional, Infinity, applied.py, { phrases: true, ...(preferences.rankSource ? { characterRankSource: preferences.rankSource } : {}), ...(wordFrequencyStore.loaded ? { wordRank: word => wordRank(word, rankSource) } : {}) }), [searchItems, applied, preferences.includeTraditional, preferences.rankSource, catalogVersion, wordFrequencyVersion, rankSource]);
+  const allHits = useMemo(() => searchAll(searchItems, applied.query, preferences.includeTraditional, Infinity, applied.py, { phrases: true, splitReadings: true, ...(preferences.rankSource ? { characterRankSource: preferences.rankSource } : {}), ...(wordFrequencyStore.loaded ? { wordRank: word => wordRank(word, rankSource) } : {}) }), [searchItems, applied, preferences.includeTraditional, preferences.rankSource, catalogVersion, wordFrequencyVersion, rankSource]);
   // One ordered search, split by record kind: each tab keeps the search's own order.
   const groups = useMemo(() => {
     const byTab: Record<SearchTab, SearchHit[]> = { word: [], character: [], component: [], radical: [], phrase: [], idiom: [] };
     for (const hit of allHits) byTab[hitTab(hit)].push(hit);
     // Characters matched through a secondary reading list one row per matching reading; the
     // remembered "Secondary entries" pill hides those rows (secondary-reading-results.ts).
-    const expanded = expandSecondaryReadings(byTab.character.filter((hit): hit is Exclude<SearchHit, { kind: 'Word' }> => hit.kind !== 'Word'), applied.query, applied.py, hideSecondary);
-    byTab.character = expanded.entries;
-    return { ...byTab, secondaryCount: expanded.count };
+    // searchAll already placed each of those rows by its own match step.
+    const secondaryCount = byTab.character.filter(hit => hit.kind !== 'Word' && hit.matchedReading).length;
+    if (hideSecondary) byTab.character = byTab.character.filter(hit => hit.kind === 'Word' || !hit.matchedReading);
+    return { ...byTab, secondaryCount };
   }, [allHits, applied, hideSecondary]);
   const secondaryToggle = groups.secondaryCount > 0 ? <Button type="button" variant="ghost" size="sm" className={`stroke-pill sound-secondary-toggle${hideSecondary ? '' : ' is-on'}`} aria-pressed={!hideSecondary} onClick={() => setHideSecondary(!hideSecondary)} title={hideSecondary ? 'Secondary readings are hidden. Click to also list characters that match this search only through a secondary reading.' : 'Click to hide rows for characters that match this search through a secondary reading.'}>Secondary entries</Button> : null;
   const active = tab && groups[tab].length ? tab : SEARCH_TABS.find(item => groups[item.id].length)?.id;

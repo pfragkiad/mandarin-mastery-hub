@@ -103,6 +103,37 @@ describe('Header search across the library', () => {
       .flatMap(hit => hit.kind === 'Word' ? [hit.word.id] : []);
     expect(ids).toEqual(['c', 'r', 'p', 'm']);
   });
+  // Owner rule (2026-12-17): an exact meaning leads, then whole reading, part of a reading, the
+  // rest of the meanings, and last of all matches found only in parenthesised text.
+  it('puts an exact meaning first, then readings, other meanings and parenthesised text last', () => {
+    const base = { translation: '', type: 'noun', collection: 'test', level: '', sentence: '', entryKind: 'word' as const };
+    const list = [
+      { ...base, id: 'paren', hanzi: '甲', pinyin: 'jiǎ', meaning: 'number (zzsix)' },
+      { ...base, id: 'inside', hanzi: '乙', pinyin: 'yǐ', meaning: 'zzsixteen' },
+      { ...base, id: 'word', hanzi: '丙', pinyin: 'bǐng', meaning: 'zzsix times' },
+      { ...base, id: 'partial', hanzi: '丁', pinyin: 'zzsixiǎng', meaning: 'thought' },
+      { ...base, id: 'reading', hanzi: '戊', pinyin: 'zzsix', meaning: 'whole reading' },
+      { ...base, id: 'later', hanzi: '己', pinyin: 'jǐ', meaning: 'half a dozen; zzsix' },
+      { ...base, id: 'exact', hanzi: '庚', pinyin: 'gēng', meaning: '(Numeral) zzsix' },
+    ];
+    const ids = searchAll(list, 'zzsix', false, 10000).flatMap(hit => hit.kind === 'Word' ? [hit.word.id] : []);
+    expect(ids).toEqual(['exact', 'later', 'reading', 'partial', 'word', 'inside', 'paren']);
+  });
+  it('lists 六 first for "six" and treats "to eat" like "eat"', () => {
+    const six = searchAll(words, 'six', false, 10000);
+    expect(six[0]).toMatchObject({ kind: 'Word', word: { hanzi: '六' } });
+    const eat = searchAll(words, 'eat', false, 10000);
+    expect(eat[0]).toMatchObject({ kind: 'Word', word: { hanzi: '吃' } });
+  });
+  it('places a secondary-reading row by its own step, after every primary-reading match', () => {
+    // 觉: primary jué, secondary jiào "nap; sleep".
+    const hits = searchAll([], 'jiao', false, Infinity, 'any', { splitReadings: true }).filter(hit => hit.kind === 'Character');
+    const at = hits.findIndex(hit => hit.kind === 'Character' && hit.hanzi === '觉' && hit.matchedReading === 'jiào');
+    expect(at).toBeGreaterThan(0);
+    const firstSecondary = hits.findIndex(hit => hit.kind === 'Character' && hit.matchedReading);
+    expect(hits.slice(0, firstSecondary).every(hit => hit.kind === 'Character' && !hit.matchedReading)).toBe(true);
+    expect(hits.slice(firstSecondary).some(hit => hit.kind === 'Character' && !hit.matchedReading && /^jiao/.test(hit.pinyin.normalize('NFD').replace(/[\u0300-\u036f]/g, '')))).toBe(false);
+  });
   it('orders lower HSK levels first, then higher spoken frequency inside one match step', () => {
     const base = { hanzi: '为', pinyin: 'zzwei', meaning: 'test', translation: '', type: 'noun', collection: 'test', level: '', sentence: '', entryKind: 'word' as const };
     const levelled = (id: string, hskLevel: number | null): Word => hskLevel === null ? { ...base, id } : { ...base, id, entry: { hskLevel } as NonNullable<Word['entry']> };
