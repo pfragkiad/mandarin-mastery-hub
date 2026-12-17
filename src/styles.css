@@ -681,6 +681,32 @@ html:root .example-card-meta > .detail-arrow-link svg { width: 17px; height: 17p
 /* The hover/focus affordance when targeting the chevron arrow lives with the exact-glyph
    identity border it has to outrank (see .is-exact-glyph below). */
 .example-card-meta .exact-glyph-label { color: var(--primary); }
+/* Small grid cards also carry the shared bookmark toggle, in the header band of the very same
+   right-edge strip the chevron occupies: the bookmark sits on the label line and the chevron's
+   clickable area starts below the header, so the two never overlap. --small-card-meta-height is
+   the header row's own min-height (see the .example-card-meta rule below), so the band always
+   ends exactly where the header does. */
+.glyph-parent-card { --small-card-meta-height: calc(var(--card-pill-line) + 2 * var(--card-pill-pad-y) + 2px); }
+.glyph-usage-example:has(> .small-card-bookmark) { --small-card-head-band: calc(var(--small-card-edge-gap) + var(--small-card-meta-height)); }
+html:root .glyph-usage-example > .small-card-bookmark {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 52px;
+  height: var(--small-card-head-band);
+  display: grid;
+  place-items: center;
+  padding: var(--small-card-edge-gap) 0 0;
+  box-sizing: border-box;
+  border: 0;
+  background: transparent;
+  color: var(--muted-foreground);
+  z-index: 1;
+}
+html:root .glyph-usage-example > .small-card-bookmark:hover,
+html:root .glyph-usage-example > .small-card-bookmark:focus-visible { background: transparent; color: var(--foreground); }
+html:root .glyph-usage-example > .small-card-bookmark svg { width: 16px; height: 16px; }
+.glyph-usage-example:has(> .small-card-bookmark) > .example-card-meta > .detail-arrow-link.small-card-target { top: var(--small-card-head-band); }
 /* Metadata belongs above its example; the quieter inner rule distinguishes examples
    from the full-weight dividers between different detail sections. */
 .idiom-examples-section .glyph-usage-example { display: grid; gap: var(--detail-example-gap, 6px); margin-top: var(--detail-example-gap, 6px); }
@@ -2649,7 +2675,7 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
 }
 /* Every small In a… card shares header clearance and tile-to-text spacing;
    HSK pills and rank labels cannot give otherwise identical cards different gaps. */
-:is(.detail-sheet, .pinyin-characters) .glyph-parent-card > .example-card-meta { min-height: calc(var(--card-pill-line) + 2 * var(--card-pill-pad-y) + 2px); }
+:is(.detail-sheet, .pinyin-characters) .glyph-parent-card > .example-card-meta { min-height: var(--small-card-meta-height); }
 :is(.detail-sheet, .pinyin-characters) .glyph-parent-card > .example-card-meta :is(.component-reuse-label, .word-hsk-id) { font-size: var(--card-head-size); line-height: var(--card-head-line); letter-spacing: 0; }
 :is(.detail-sheet, .pinyin-characters) .glyph-parent-card > .example-card-meta :is(.word-hsk-id, .sentence-style-pill) { padding: var(--card-pill-pad-y) var(--card-pill-pad-x); }
 :is(.detail-sheet, .pinyin-characters) .glyph-parent-card > .glyph-usage-reference { gap: var(--grid-card-inner-gap); }

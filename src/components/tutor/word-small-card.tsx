@@ -19,6 +19,7 @@ import { ExamplePronunciation } from './example-pronunciation';
 import { SmallGridMeaning } from './small-grid-meaning';
 import { toSentenceWord } from './use-sentence-words';
 import { sameReading } from './lesson-text';
+import { RailBookmark } from './record-card-footer';
 
 /** Shared small word card for reference lists and lesson review/word banks.
  * Lesson text stays recorded as supplied; only an exact matched record provides
@@ -31,7 +32,7 @@ export function WordSmallCard({ word, lessonText, sameLabel, footer }: {
   sameLabel?: string;
   footer?: ReactNode;
 }) {
-  const { preferences, ensureWordFrequency, wordFrequencyVersion = 0 } = useWorkspace();
+  const { preferences, ensureWordFrequency, wordFrequencyVersion = 0, saved, toggleSaved } = useWorkspace();
   useEffect(() => { ensureWordFrequency?.(); }, [ensureWordFrequency]);
   const hanzi = lessonText?.hanzi ?? word?.hanzi ?? '';
   const pinyin = lessonText?.pinyin ?? word?.pinyin ?? '';
@@ -46,6 +47,9 @@ export function WordSmallCard({ word, lessonText, sameLabel, footer }: {
   const own = word ? toSentenceWord(word) : undefined;
   const traditional = word?.script === 'Traditional' ? 'traditional-character' : '';
   return <div className={`glyph-usage-example glyph-parent-card small-grid-content${sameLabel ? ' is-exact-glyph' : ''}`}>
+    {/* The shared bookmark sits in the header band of the card's right-edge strip (styles.css
+        .small-card-bookmark), so the chevron's clickable area starts below the header. */}
+    {word && <RailBookmark className="small-card-bookmark" hanzi={hanzi} bookmarked={saved.includes(word.id)} onBookmark={() => toggleSaved(word.id)}/>}
     {(word || lessonText?.type || sameLabel) && <ExampleCardMeta identity={<>
       {lessonText?.type && <span className="example-card-topic">{lessonText.type}</span>}
       {hsk && <span className="word-hsk-id hsk-level-pill" title={hsk.title}>{hsk.label}</span>}

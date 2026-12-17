@@ -19,6 +19,7 @@ import { SoundExampleGlyph } from './sound-example-glyph';
 import { CopyHanzi } from './copy-hanzi';
 import { TileStampHint } from './tile-stamp-hint';
 import { DetailExampleReference } from './detail-example-reference';
+import { RailBookmark } from './record-card-footer';
 
 /** The small grid card for one exact glyph record: rank and the open-details arrow in the
  *  header (no Radical/Traditional pill: the tile's corner stamp carries that as a hint), then the glyph tile with its reading + speaker and
@@ -40,7 +41,7 @@ import { DetailExampleReference } from './detail-example-reference';
  *  in its details); the reading, speaker and meaning line are `entry`'s and serve them all. */
 const NO_PARTNERS: LibraryEntry[] = [];
 export function CharacterSmallCard({ entry, kind, sameLabel, headerNote, masked = false, navigable = true, className = '', partners = NO_PARTNERS }: { entry: LibraryEntry; kind: 'Characters' | 'Components'; sameLabel?: string | undefined; headerNote?: string | undefined; masked?: boolean; navigable?: boolean; className?: string; partners?: LibraryEntry[] }) {
-  const { preferences } = useWorkspace();
+  const { preferences, saved, toggleSaved } = useWorkspace();
   const forms = [entry, ...partners];
   // Characters follow the Preferences rank source; Components only have written exposure ranks.
   const rankSource = kindRankSource(kind, preferences.rankSource);
@@ -61,6 +62,10 @@ export function CharacterSmallCard({ entry, kind, sameLabel, headerNote, masked 
     return <SoundExampleGlyph key={form.id} glyph={form.hanzi} className={ink.trim()} copy stamp={stamp} fallback={!navigable ? <span className={`decomposition-glyph${ink}`}><strong lang="zh-CN">{form.hanzi}</strong><CopyHanzi text={form.hanzi}/>{stamp}</span> : <Button asChild variant="ghost" className={`decomposition-glyph${ink}`}><Link to="/characters" search={{ tab: kind, id: form.id }} resetScroll={false} title={formHint} aria-label={formHint}><strong lang="zh-CN">{form.hanzi}</strong><CopyHanzi text={form.hanzi}/>{stamp}</Link></Button>}/>;
   };
   return <div className={`glyph-usage-example glyph-parent-card small-grid-content${sameLabel ? ' is-exact-glyph' : ''}${masked ? ' is-masked' : ''}${className ? ` ${className}` : ''}`}>
+    {/* The shared bookmark occupies the header band of the right-edge navigation strip
+        (styles.css .small-card-bookmark); the chevron's area starts below the header.
+        Recall masks the glyph and the selector row has no strip, so neither gets one. */}
+    {!masked && navigable && <RailBookmark className="small-card-bookmark" hanzi={entry.hanzi} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)}/>}
     <ExampleCardMeta
       identity={<><UsageLabel rank={rank} kind={kind} source={rankSource} glyph={ranked.hanzi} includeTraditional={preferences.includeTraditional} compact/>{sameLabel && <span className="example-card-topic exact-glyph-label">{sameLabel}</span>}{headerNote && <span className="example-card-topic"><span aria-hidden="true">· </span>{headerNote}</span>}</>}
       link={masked || !navigable ? undefined : <Link to="/characters" search={{ tab: kind, id: entry.id }} resetScroll={false} className="detail-arrow-link small-card-target" title={hint} aria-label={hint}><ChevronRight aria-hidden="true"/></Link>}/>

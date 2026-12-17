@@ -112,9 +112,12 @@ export function CardSourceUnavailable({ label, text, children }: { label: string
   </span>;
 }
 
-/** The square bookmark of the card rail; List rows place the same button in their header. */
-export function RailBookmark({ hanzi, bookmarked, onBookmark }: { hanzi: string; bookmarked: boolean; onBookmark: () => void }) {
-  return <Button variant="ghost" size="icon" className="card-bookmark-action card-rail-bookmark" title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, hanzi)} aria-pressed={bookmarked} onClick={onBookmark}><Bookmark className={bookmarked ? 'bookmark-saved' : ''} aria-hidden="true"/></Button>;
+/** The square bookmark of the card rail; List rows place the same button in their header.
+ *  `className` lets a surface drop the same toggle into its own slot — small grid cards put
+ *  it in the header band of their right-edge strip — without recreating icon, labels or
+ *  pressed state. */
+export function RailBookmark({ hanzi, bookmarked, onBookmark, className = '' }: { hanzi: string; bookmarked: boolean; onBookmark: () => void; className?: string }) {
+  return <Button variant="ghost" size="icon" className={`card-bookmark-action card-rail-bookmark${className ? ` ${className}` : ''}`} title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, hanzi)} aria-pressed={bookmarked} onClick={onBookmark}><Bookmark className={bookmarked ? 'bookmark-saved' : ''} aria-hidden="true"/></Button>;
 }
 
 /** Right rail: independent bookmark and exact-source section buttons aligned with Hanzi.

@@ -225,6 +225,24 @@ function flushRows() {
     }
     for (const c of cards) if (!c.fit) finishFit(c.el);
     layoutSmallCardMetadata(cards.map(c => c.el));
+    syncSmallCardHeadBands(cards.map(c => c.el));
+  }
+}
+
+/** Small grid cards put the shared bookmark in the header band of their right-edge strip
+ * (styles.css .small-card-bookmark) and start the chevron's clickable area where that band
+ * ends. The header can wrap to a second line on a narrow card, so the band is measured from
+ * the header's own box instead of assumed from its min-height. A card whose header collapsed
+ * into the reading line keeps the CSS token band. */
+export function syncSmallCardHeadBands(bodies: readonly HTMLElement[]) {
+  for (const body of bodies) {
+    const card = body.closest<HTMLElement>('.glyph-parent-card');
+    if (!card || !card.querySelector(':scope > .small-card-bookmark')) continue;
+    const header = smallCardHeader(body);
+    if (!header || header.hasAttribute('data-header-empty')) continue;
+    const edge = parseFloat(getComputedStyle(card).paddingTop) || 0;
+    const height = header.getBoundingClientRect().height;
+    if (height > 0) card.style.setProperty('--small-card-head-band', `${Math.round(edge + height)}px`);
   }
 }
 
