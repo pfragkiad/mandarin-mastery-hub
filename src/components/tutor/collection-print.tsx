@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { Printer, Shuffle, Undo2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -55,6 +55,32 @@ function SheetMeaning({ text, tileSize }: { text: string; tileSize: SheetTileSiz
   return <span ref={ref} className="collection-sheet-meaning" style={{ ['--sheet-meaning-lines' as string]: maxLines }} title={text}>{meaning}</span>;
 }
 
+/** A printed reading that never ends in an ellipsis: when it is wider than its column the
+ * text is scaled down until the whole reading fits on its one line. The scale is a CSS
+ * variable on the element (display-only), re-measured when the text, the tile size or the
+ * column's width changes, in the previews and in the printed copy alike. */
+function SheetPinyin({ text, tileSize }: { text: string; tileSize: SheetTileSize }) {
+  const ref = useRef<HTMLSpanElement>(null);
+  useLayoutEffect(() => {
+    const element = ref.current;
+    if (!element) return;
+    const fit = () => {
+      // Measure at full size first; scrollWidth is the unshrunk reading, clientWidth the column.
+      element.style.setProperty('--sheet-pinyin-fit', '1');
+      const available = element.clientWidth, needed = element.scrollWidth;
+      if (available > 0 && needed > available) element.style.setProperty('--sheet-pinyin-fit', String(Math.floor((available / needed) * 980) / 1000));
+    };
+    fit();
+    if (typeof ResizeObserver === 'undefined') return;
+    // The element fills its column, so its own width changes only when the column does.
+    let width = element.clientWidth;
+    const observer = new ResizeObserver(() => { if (Math.abs(element.clientWidth - width) >= 0.5) { width = element.clientWidth; fit(); } });
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, [text, tileSize]);
+  return <span ref={ref} className="collection-sheet-pinyin">{text}</span>;
+}
+
 function SheetPages({ title, nameDate, dividers, pages, columns, tileSize, view, solution, paper, limit, exact }: { /** Heading text; empty prints no title. */ title: string; nameDate: boolean; dividers: boolean; pages: SheetPage[]; /** Tracks per page; a last page with fewer filled columns keeps the same widths. */ columns: SheetColumns; tileSize: SheetTileSize; view: FaceView; solution: boolean; paper: PracticePaper; limit?: number; /** True in the print portal: pages take the paper's real size. */ exact?: boolean }) {
   const size = PRACTICE_PAPER[paper];
   const shown = solution ? ALL : view;
@@ -74,7 +100,7 @@ function SheetPages({ title, nameDate, dividers, pages, columns, tileSize, view,
                 </svg>)}
               </span>
               <span className="collection-sheet-text">
-                {shown.pinyin ? <span className="collection-sheet-pinyin">{row.pinyin}</span> : <span className="collection-sheet-pinyin-blanks" aria-label="Pinyin writing guides">
+                {shown.pinyin ? <SheetPinyin text={row.pinyin} tileSize={tileSize}/> : <span className="collection-sheet-pinyin-blanks" aria-label="Pinyin writing guides">
                   {/* Six letter-widths per character; separate round dots cannot join into
                       the browser's uneven dotted-border dashes in previews or on paper. */}
                   {Array.from(row.hanzi).map((_, index) => <svg key={index} className="collection-sheet-pinyin-blank" viewBox="0 0 60 12" aria-hidden="true">

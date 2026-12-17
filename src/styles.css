@@ -7780,7 +7780,8 @@ html:root .collections-print-order > button { height: 44px; }
 .collection-sheet-hanzi > .collection-sheet-cell { flex: 0 1 auto; min-width: 0; width: calc(var(--u) * 13 * var(--sheet-tile-size, 1)); height: auto; aspect-ratio: 1; }
 .collection-sheet-text { display: grid; gap: calc(var(--u) * .5); min-width: 0; }
 .collection-sheet-pinyin, .collection-sheet-meaning { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: calc(var(--u) * var(--sheet-text-mm)); line-height: 1.25; }
-.collection-sheet-pinyin { color: color-mix(in oklab, var(--paper-ink) 70%, transparent); }
+/* Readings shrink to fit their column (SheetPinyin sets the scale) instead of being cut short. */
+.collection-sheet-pinyin { display: block; text-overflow: clip; font-size: calc(var(--u) * var(--sheet-text-mm) * var(--sheet-pinyin-fit, 1)); color: color-mix(in oklab, var(--paper-ink) 70%, transparent); }
 .collection-sheet-meaning { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: var(--sheet-meaning-lines, 2); line-clamp: var(--sheet-meaning-lines, 2); max-height: calc(var(--sheet-meaning-lines, 2) * 1lh); white-space: normal; overflow-wrap: anywhere; }
 .collection-sheet-blank { display: block; height: calc(var(--u) * 3.6); border-bottom: calc(var(--u) * .25) dotted color-mix(in oklab, var(--paper-ink) 60%, transparent); }
 .collection-sheet-pinyin-blanks { display: flex; gap: 1ch; min-width: 0; height: calc(var(--u) * 3.6); font-size: calc(var(--u) * var(--sheet-text-mm)); color: color-mix(in oklab, var(--paper-ink) 60%, transparent); }
