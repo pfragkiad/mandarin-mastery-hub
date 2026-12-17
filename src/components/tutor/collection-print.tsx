@@ -33,7 +33,8 @@ import { useSenseTrim } from './use-sense-trim';
  *
  * Two previews sit side by side: the practice sheet as chosen, and the solution, which always
  * shows every face on the same pages with the same numbers. Pinyin stays on one line and
- * meanings wrap to at most two within the fixed row, keeping the two sheets aligned.
+ * meanings wrap to two lines for Small or four for Normal/Large within the fixed row,
+ * keeping the two sheets aligned.
  *
  * Printing: the preview is only a sample (its first pages), so the full sheet is rendered
  * into a body-level portal just for the print and everything else is hidden by the
@@ -46,10 +47,11 @@ const pagesLabel = (count: number) => `${count.toLocaleString('en-US')} ${count 
 
 /** Fit only the printed presentation: drop trailing top-level semicolon senses using the
  * shared measured fitter, preserving the first sense and the source meaning unchanged. */
-function SheetMeaning({ text }: { text: string }) {
+function SheetMeaning({ text, tileSize }: { text: string; tileSize: SheetTileSize }) {
   const ref = useRef<HTMLSpanElement>(null);
-  const meaning = useSenseTrim(ref, text, 2);
-  return <span ref={ref} className="collection-sheet-meaning" title={text}>{meaning}</span>;
+  const maxLines = tileSize === 1 ? 2 : 4;
+  const meaning = useSenseTrim(ref, text, maxLines);
+  return <span ref={ref} className="collection-sheet-meaning" style={{ ['--sheet-meaning-lines' as string]: maxLines }} title={text}>{meaning}</span>;
 }
 
 function SheetPages({ title, nameDate, dividers, pages, columns, tileSize, view, solution, paper, limit, exact }: { /** Heading text; empty prints no title. */ title: string; nameDate: boolean; dividers: boolean; pages: SheetPage[]; /** Tracks per page; a last page with fewer filled columns keeps the same widths. */ columns: SheetColumns; tileSize: SheetTileSize; view: FaceView; solution: boolean; paper: PracticePaper; limit?: number; /** True in the print portal: pages take the paper's real size. */ exact?: boolean }) {
@@ -78,7 +80,8 @@ function SheetPages({ title, nameDate, dividers, pages, columns, tileSize, view,
                     {Array.from({ length: 12 }, (_, dot) => <circle key={dot} cx={2.5 + dot * 5} cy="11" r=".65" fill="currentColor"/>) }
                   </svg>)}
                 </span>}
-                {shown.translations ? <SheetMeaning text={solution ? row.meaning : maskSheetAnswer(row.hanzi, row.meaning)}/> : <span className="collection-sheet-blank"/>}
+                {/* Remount on size changes so previously trimmed senses can return. */}
+                {shown.translations ? <SheetMeaning key={tileSize} tileSize={tileSize} text={solution ? row.meaning : maskSheetAnswer(row.hanzi, row.meaning)}/> : <span className="collection-sheet-blank"/>}
               </span>
             </div>)}
         </div>)}
