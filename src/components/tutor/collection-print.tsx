@@ -8,7 +8,7 @@ import { PRACTICE_PAPER, type PracticePaper } from '@/lib/practice-layout';
 import { type FaceView } from '@/lib/face-view';
 import { FaceToggles } from './face-toggles';
 import { WritingCellGuides } from './writing-cell-guides';
-import { useSenseTrim } from './use-sense-trim';
+import { splitSenses, useSenseTrim } from './use-sense-trim';
 import { FilterWideningToggle } from './filter-form';
 
 /**
@@ -51,8 +51,43 @@ const pagesLabel = (count: number) => `${count.toLocaleString('en-US')} ${count 
 function SheetMeaning({ text, tileSize }: { text: string; tileSize: SheetTileSize }) {
   const ref = useRef<HTMLSpanElement>(null);
   const maxLines = tileSize === 1 ? 2 : 4;
+  // Runs before the sense trim measures: every render starts again from full-size text.
+  useLayoutEffect(() => { const element = ref.current; if (element) resetMeaningFit(element); });
   const meaning = useSenseTrim(ref, text, maxLines);
+  // Trimming comes first. Only when a single sense is left and it still does not fit its
+  // lines is the text scaled down (in steps, to SHEET_MEANING_MIN_FIT) so it shows whole.
+  const lastSense = splitSenses(meaning).length < 2;
+  useLayoutEffect(() => {
+    const element = ref.current;
+    if (!element || !lastSense) return;
+    shrinkMeaningToFit(element);
+    if (typeof ResizeObserver === 'undefined') return;
+    // A single sense never re-renders on a column resize, so re-fit it here.
+    let width = element.clientWidth;
+    const observer = new ResizeObserver(() => { if (Math.abs(element.clientWidth - width) >= 0.5) { width = element.clientWidth; resetMeaningFit(element); shrinkMeaningToFit(element); } });
+    observer.observe(element);
+    return () => observer.disconnect();
+  });
   return <span ref={ref} className="collection-sheet-meaning" style={{ ['--sheet-meaning-lines' as string]: maxLines }} title={text}>{meaning}</span>;
+}
+
+/** Smallest scale a translation shrinks to; past it the last line ends in an ellipsis again. */
+const SHEET_MEANING_MIN_FIT = 0.6;
+function resetMeaningFit(element: HTMLElement) {
+  element.style.removeProperty('--sheet-meaning-fit');
+  element.removeAttribute('data-shrunk');
+}
+/** Scales an overflowing translation down until it fits the height its lines had at full size.
+ * While shrunk the line clamp is lifted (data-shrunk), so smaller text may use more lines. */
+function shrinkMeaningToFit(element: HTMLElement) {
+  if (element.scrollHeight <= element.clientHeight + 1) return;
+  element.setAttribute('data-shrunk', '');
+  for (let fit = 0.95; fit >= SHEET_MEANING_MIN_FIT - 0.001; fit -= 0.05) {
+    element.style.setProperty('--sheet-meaning-fit', fit.toFixed(2));
+    if (element.scrollHeight <= element.clientHeight + 1) return;
+  }
+  // Still too long at the smallest size: keep that size and let the clamp cut it.
+  element.removeAttribute('data-shrunk');
 }
 
 /** A printed reading that never ends in an ellipsis: when it is wider than its column the
