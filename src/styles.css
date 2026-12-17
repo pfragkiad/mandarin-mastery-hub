@@ -7705,8 +7705,21 @@ html:root .collections-list-item.is-current { background: var(--accent); }
 .collections-dialog-form label { font-size: 13px; font-weight: 500; }
 .collections-dialog-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 10px; }
 .collections-dialog-choices { display: grid; gap: 8px; margin-top: 6px; }
-html:root .collections-dialog-choices > button { height: auto; min-height: 44px; padding: 8px 14px; display: grid; justify-items: start; gap: 2px; text-align: left; white-space: normal; }
+html:root .collections-dialog-choices > button { height: auto; min-height: 44px; padding: 8px 14px; display: grid; justify-items: start; justify-content: stretch; gap: 2px; text-align: left; white-space: normal; }
 .collections-dialog-choices small { font-size: 12px; font-weight: 400; opacity: 0.8; }
+/* Merge tab and the new-name import row. */
+.collections-tabs { margin-top: 18px; margin-bottom: 18px; }
+.collections-merge { display: grid; gap: 18px; max-width: 560px; }
+.collections-merge-group { display: grid; gap: 4px; min-width: 0; margin: 0; padding: 0; border: 0; }
+.collections-merge-group > legend { margin-bottom: 8px; padding: 0; overflow-wrap: anywhere; }
+.collections-merge-row { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 12px; align-items: center; min-height: 36px; }
+.collections-merge-row > label { display: grid; grid-template-columns: minmax(0, auto) minmax(0, 1fr); gap: 12px; align-items: baseline; min-width: 0; font-size: 14px; cursor: pointer; }
+.collections-merge-row > label > .collections-list-count { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.collections-merge-name { margin-top: 8px; }
+.collections-merge-summary { font-size: 13px; color: var(--muted-foreground); }
+.collections-merge-actions { display: flex; }
+.collections-import-new { margin-top: 4px; padding-top: 12px; border-top: 1px solid var(--border); }
+.collections-import-new-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; align-items: center; }
 @container collections (max-width: 760px) {
   .collections-layout { grid-template-columns: minmax(0, 1fr); gap: 18px; }
   .collections-missing li { grid-template-columns: minmax(40px, auto) minmax(0, 1fr) auto; }

@@ -1532,4 +1532,5 @@
 - [x] Collections page: Default always first, custom collections (create, rename, delete, clear), preview grouped per record type, remembered in this browser.
 - [x] JSON import/export, one file per collection, exact-ID matching with merge / replace / copy on a name clash; unmatched IDs kept and listed.
 - [x] Bookmark menu for the target collection once several collections exist; Flashcards plays Default or a chosen collection.
+- [x] Merge tab (into the open collection or a new one, sources untouched), Duplicate under a new name, and a typed name when importing an existing collection (Default included) as new.
 - [ ] Not requested yet (owner's decision): Drawing game collection choice; Glyphs/Vocabulary "Saved only" choosing a collection; account sync.

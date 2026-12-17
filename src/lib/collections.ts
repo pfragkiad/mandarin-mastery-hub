@@ -132,14 +132,16 @@ export function importTarget(collections: readonly BookmarkCollection[], name: s
 /**
  * Apply a parsed file. `merge` adds new items to the same-named collection, `replace` swaps
  * its items, `copy` (and any name with no match) creates a new collection under a free name.
+ * `copyName` is the learner's own name for that new collection (the file's name when absent);
+ * this is also how an exported Default comes back as a separate collection.
  * Returns the new list, the collection that received the items and how many were added.
  */
-export function importCollection(collections: readonly BookmarkCollection[], file: { name: string; items: readonly CollectionFileItem[] }, mode: ImportMode, newId: string, now = new Date().toISOString()): { collections: BookmarkCollection[]; id: string; added: number } {
+export function importCollection(collections: readonly BookmarkCollection[], file: { name: string; items: readonly CollectionFileItem[] }, mode: ImportMode, newId: string, now = new Date().toISOString(), copyName?: string): { collections: BookmarkCollection[]; id: string; added: number } {
   const target = mode === 'copy' ? undefined : importTarget(collections, file.name);
   const fileInfo = Object.fromEntries(file.items.filter(item => item.kind || item.hanzi).map(item => [item.id, { kind: item.kind, hanzi: item.hanzi }]));
   const fileIds = file.items.map(item => item.id);
   if (!target) {
-    const created: BookmarkCollection = { id: newId, name: uniqueCollectionName(collections, file.name), itemIds: fileIds, ...(Object.keys(fileInfo).length ? { info: fileInfo } : {}), createdAt: now, updatedAt: now };
+    const created: BookmarkCollection = { id: newId, name: uniqueCollectionName(collections, (mode === 'copy' && copyName && cleanName(copyName)) || file.name), itemIds: fileIds, ...(Object.keys(fileInfo).length ? { info: fileInfo } : {}), createdAt: now, updatedAt: now };
     return { collections: [...collections, created], id: newId, added: fileIds.length };
   }
   const kept = mode === 'replace' ? [] : target.itemIds;
@@ -148,4 +150,35 @@ export function importCollection(collections: readonly BookmarkCollection[], fil
   const { info: _info, ...rest } = target;
   const next: BookmarkCollection = { ...rest, itemIds, ...(Object.keys(info).length ? { info } : {}), updatedAt: now };
   return { collections: collections.map(c => c.id === target.id ? next : c), id: target.id, added: itemIds.length - kept.length };
+}
+
+/** A second collection with the same items under a new name. Works for Default too; the
+ *  copy is an ordinary collection (renamable, deletable). */
+export function duplicateCollection(collections: readonly BookmarkCollection[], id: string, newId: string, name: string, now = new Date().toISOString()): BookmarkCollection[] {
+  const source = collections.find(c => c.id === id);
+  if (!source) return [...collections];
+  return [...collections, { id: newId, name: uniqueCollectionName(collections, name || `${source.name} copy`), itemIds: [...source.itemIds], ...(source.info ? { info: { ...source.info } } : {}), createdAt: now, updatedAt: now }];
+}
+
+export type MergeTarget = { id: string } | { name: string };
+/**
+ * Combine the items of `sourceIds` into one collection: an existing one (`{ id }`, which keeps
+ * its own items first) or a new one (`{ name }`). Sources are read in list order, an item held
+ * by several is kept once, and no source is changed or removed. Returns the receiving
+ * collection and how many items it gained.
+ */
+export function mergeCollections(collections: readonly BookmarkCollection[], sourceIds: readonly string[], target: MergeTarget, newId: string, now = new Date().toISOString()): { collections: BookmarkCollection[]; id: string; added: number } {
+  const existing = 'id' in target ? collections.find(c => c.id === target.id) : undefined;
+  if ('id' in target && !existing) return { collections: [...collections], id: target.id, added: 0 };
+  const sources = collections.filter(c => sourceIds.includes(c.id) && c.id !== existing?.id);
+  const itemIds = unique([...(existing?.itemIds ?? []), ...sources.flatMap(c => c.itemIds)]);
+  // The receiving collection's own notes win over a source's for the same ID.
+  const info = Object.fromEntries(Object.entries({ ...Object.assign({}, ...sources.map(c => c.info ?? {})), ...existing?.info }).filter(([id]) => itemIds.includes(id))) as Record<string, CollectionItemInfo>;
+  const extra = Object.keys(info).length ? { info } : {};
+  if (existing) {
+    const { info: _info, ...rest } = existing;
+    return { collections: collections.map(c => c.id === existing.id ? { ...rest, itemIds, ...extra, updatedAt: now } : c), id: existing.id, added: itemIds.length - existing.itemIds.length };
+  }
+  const name = uniqueCollectionName(collections, 'name' in target ? target.name : '');
+  return { collections: [...collections, { id: newId, name, itemIds, ...extra, createdAt: now, updatedAt: now }], id: newId, added: itemIds.length };
 }

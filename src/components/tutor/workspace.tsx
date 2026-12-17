@@ -8,10 +8,10 @@ import { loadWordFrequency, wordFrequencyStore } from '@/lib/word-frequency';
 import { defaultPreferences, learningCardReveal, defaultTheme, restoredTheme, includeScript, type Preferences } from '@/lib/learning-preferences';
 import { setTtsEngine } from '@/lib/audio';
 import { useAdminAccess, webSearchLinksEnabled } from '@/lib/admin-access';
-import { clearCollection, COLLECTIONS_STORAGE_KEY, createCollection, DEFAULT_COLLECTION_ID, deleteCollection, importCollection, renameCollection, restoreCollections, storedCollections, toggleCollectionItem, type BookmarkCollection, type CollectionFileItem, type ImportMode } from '@/lib/collections';
+import { clearCollection, COLLECTIONS_STORAGE_KEY, createCollection, DEFAULT_COLLECTION_ID, deleteCollection, duplicateCollection, importCollection, mergeCollections, renameCollection, restoreCollections, storedCollections, toggleCollectionItem, type BookmarkCollection, type CollectionFileItem, type ImportMode, type MergeTarget } from '@/lib/collections';
 /** Collection management for the Collections page and the bookmark menu. Every action keeps
  * the built-in Default collection first; `create` and `importFile` return the collection's ID. */
-export type CollectionActions = { create: (name: string) => string; rename: (id: string, name: string) => void; remove: (id: string) => void; clear: (id: string) => void; importFile: (file: { name: string; items: readonly CollectionFileItem[] }, mode: ImportMode) => { id: string; added: number } };
+export type CollectionActions = { create: (name: string) => string; rename: (id: string, name: string) => void; remove: (id: string) => void; clear: (id: string) => void; /** `copyName` names the new collection when mode is 'copy'. */ importFile: (file: { name: string; items: readonly CollectionFileItem[] }, mode: ImportMode, copyName?: string) => { id: string; added: number }; /** Copies a collection under a new name; returns the copy's ID. */ duplicate: (id: string, name: string) => string; /** Combines the named collections into an existing or a new one; sources stay as they are. */ merge: (sourceIds: readonly string[], target: MergeTarget) => { id: string; added: number } };
 type Workspace = { items: Word[]; addWord: (word: Word) => void; /** The Default collection's record IDs: what every "saved" filter and count means. */ saved: string[]; /** Adds or removes a record in one collection (Default when none is named). */ toggleSaved: (id: string, collectionId?: string) => void; /** Every bookmark collection, Default first; remembered in this browser. */ bookmarkCollections: BookmarkCollection[]; collectionActions: CollectionActions; preferences: Preferences; setPreferences: (value: Preferences) => void; theme: 'light' | 'dark'; setTheme: (value: 'light' | 'dark') => void; catalogVersion: number; vocabularyVersion: number; wordFrequencyVersion: number; vocabularyReady: boolean; sentencePhrasesReady: boolean; vocabularySummary: VocabularySummary | null; ensureVocabulary: (levels?: readonly string[]) => void; ensureSentencePhrases: () => void; ensureWordFrequency: () => void; vocabularySearchWords: Word[] | null; ensureVocabularySearch: () => void };
 /** Independently subscribed, session-only reveals survive route unmounts without
  * rerendering the entire workspace or persisting record IDs in browser storage. */
@@ -53,7 +53,9 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
     rename: (id, name) => updateCollections(renameCollection(collectionsRef.current, id, name)),
     remove: id => updateCollections(deleteCollection(collectionsRef.current, id)),
     clear: id => updateCollections(clearCollection(collectionsRef.current, id)),
-    importFile: (file, mode) => { const result = importCollection(collectionsRef.current, file, mode, crypto.randomUUID()); updateCollections(result.collections); return { id: result.id, added: result.added }; },
+    importFile: (file, mode, copyName) => { const result = importCollection(collectionsRef.current, file, mode, crypto.randomUUID(), undefined, copyName); updateCollections(result.collections); return { id: result.id, added: result.added }; },
+    duplicate: (id, name) => { const newId = crypto.randomUUID(); updateCollections(duplicateCollection(collectionsRef.current, id, newId, name)); return newId; },
+    merge: (sourceIds, target) => { const result = mergeCollections(collectionsRef.current, sourceIds, target, crypto.randomUUID()); updateCollections(result.collections); return { id: result.id, added: result.added }; },
   }), [updateCollections]);
   const [revealed, setRevealed] = useState<ReadonlySet<string>>(() => new Set());
   const [preferences, setPreferences] = useState<Preferences>(defaultPreferences);

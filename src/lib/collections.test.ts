@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { clearCollection, collectionFile, createCollection, DEFAULT_COLLECTION_ID, deleteCollection, importCollection, parseCollectionFile, renameCollection, restoreCollections, toggleCollectionItem, withDefaultFirst } from './collections';
+import { clearCollection, collectionFile, createCollection, DEFAULT_COLLECTION_ID, deleteCollection, importCollection, parseCollectionFile, renameCollection, restoreCollections, toggleCollectionItem, withDefaultFirst, duplicateCollection, mergeCollections } from './collections';
 
 const NOW = '2026-12-17T00:00:00.000Z';
 const start = () => restoreCollections(null, NOW);
@@ -70,5 +70,34 @@ describe('bookmark collections', () => {
     expect(parseCollectionFile('{"items":[]}').ok).toBe(false);
     expect(parseCollectionFile(JSON.stringify({ format: 'mandarin-tutor-collection', version: 99, items: [] })).ok).toBe(false);
     expect(parseCollectionFile(JSON.stringify({ format: 'mandarin-tutor-collection', version: 1, name: 'x', items: [{ id: 'a' }, { id: 'a' }, { id: 3 }, null] }))).toEqual({ ok: true, name: 'x', items: [{ id: 'a', kind: '', hanzi: '' }] });
+  });
+  it('imports an exported Default as a separately named collection when asked', () => {
+    const list = toggleCollectionItem(start(), 'default', 'one', NOW);
+    const file = { name: 'Default', items: [{ id: 'two', kind: '', hanzi: '' }] };
+    const copied = importCollection(list, file, 'copy', 'n', NOW, 'Phone bookmarks');
+    expect(copied.collections.map(c => [c.id, c.name, c.itemIds])).toEqual([['default', 'Default', ['one']], ['n', 'Phone bookmarks', ['two']]]);
+    // A taken name still gets a free one rather than a second "Default".
+    expect(importCollection(list, file, 'copy', 'n', NOW, 'default').collections[1]!.name).toBe('default (2)');
+    expect(importCollection(list, file, 'replace', 'n', NOW).collections[0]!.itemIds).toEqual(['two']);
+  });
+
+  it('duplicates a collection under a new name without touching the original', () => {
+    let list = createCollection(start(), 'a', 'Trip', NOW);
+    list = toggleCollectionItem(list, 'a', 'one', NOW);
+    const copy = duplicateCollection(list, 'a', 'b', 'Trip', NOW);
+    expect(copy.map(c => [c.id, c.name, c.itemIds])).toEqual([['default', 'Default', []], ['a', 'Trip', ['one']], ['b', 'Trip (2)', ['one']]]);
+    expect(toggleCollectionItem(copy, 'b', 'two', NOW)[1]!.itemIds).toEqual(['one']);
+    expect(duplicateCollection(toggleCollectionItem(start(), 'default', 'x', NOW), 'default', 'd', 'Backup', NOW)[1]).toMatchObject({ id: 'd', name: 'Backup', itemIds: ['x'] });
+  });
+
+  it('merges collections into an existing or a new one, keeping each item once and every source intact', () => {
+    let list = createCollection(createCollection(start(), 'a', 'Trip', NOW), 'b', 'Food', NOW);
+    for (const [c, id] of [['default', 'one'], ['a', 'one'], ['a', 'two'], ['b', 'two'], ['b', 'three']] as const) list = toggleCollectionItem(list, c, id, NOW);
+    const into = mergeCollections(list, ['a', 'b'], { id: 'default' }, 'n', NOW);
+    expect([into.id, into.added, into.collections[0]!.itemIds]).toEqual(['default', 2, ['one', 'two', 'three']]);
+    expect(into.collections.slice(1).map(c => c.itemIds)).toEqual([['one', 'two'], ['two', 'three']]);
+    const fresh = mergeCollections(list, ['a', 'b'], { name: 'Trip' }, 'n', NOW);
+    expect([fresh.added, fresh.collections.map(c => c.name), fresh.collections[3]!.itemIds]).toEqual([3, ['Default', 'Trip', 'Food', 'Trip (2)'], ['one', 'two', 'three']]);
+    expect(mergeCollections(list, ['a'], { id: 'missing' }, 'n', NOW).collections).toEqual(list);
   });
 });

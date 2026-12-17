@@ -1,11 +1,13 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { Link } from '@tanstack/react-router';
-import { Bookmark, Download, FolderPlus, Pencil, Trash2, Upload, Eraser, CircleHelp } from 'lucide-react';
+import { Bookmark, Copy, Download, FolderPlus, Layers, Merge, Pencil, Trash2, Upload, Eraser, CircleHelp } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
+import { Checkbox } from '@/components/ui/checkbox';
+import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from '@/components/ui/dialog';
 import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle } from '@/components/ui/alert-dialog';
-import { COLLECTION_FILE_MAX_BYTES, collectionFile, collectionFileName, DEFAULT_COLLECTION_ID, importTarget, parseCollectionFile, type BookmarkCollection, type CollectionFileItem, type CollectionItemInfo, type ImportMode } from '@/lib/collections';
+import { COLLECTION_FILE_MAX_BYTES, collectionFile, collectionFileName, DEFAULT_COLLECTION_ID, importTarget, parseCollectionFile, uniqueCollectionName, type BookmarkCollection, type CollectionFileItem, type CollectionItemInfo, type ImportMode } from '@/lib/collections';
 import { deliverFile, downloadBlob } from '@/lib/download-file';
 import { savedGlyphEntry, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
 import { loadIdioms } from '@/lib/idioms';
@@ -22,14 +24,16 @@ import { SentenceHints } from './sentence-section';
  * Collections: the manager for bookmark collections (lib/collections.ts).
  *
  * Left: every collection, Default always first, with its item count and "New collection".
- * Right: the selected collection's actions (rename, export, clear/delete, play) and a preview
- * of its cards grouped by record type, using the same small cards as the "In a …" sections.
+ * Right: the selected collection's actions (duplicate, rename, export, clear/delete, play)
+ * and two tabs: Cards previews its cards grouped by record type, using the same small cards
+ * as the "In a …" sections; Merge combines it with other collections, into itself or into a
+ * new collection, without changing the collections it reads from.
  * Top: Import JSON (one or several files, one collection per file) and Export all.
  *
- * Inputs: `selected` is the collection ID from the URL (unknown or absent = Default);
- * `onSelect` writes it back, so Back/Forward restore the selection.
- * State kept here: the open dialog, files waiting for a merge/replace/copy decision, and the
- * last import/export status. Collections themselves live in the workspace (browser storage).
+ * Inputs: `selected` is the collection ID from the URL (unknown or absent = Default) and
+ * `tab` the open tab; `onSelect` writes both back, so Back/Forward restore them.
+ * State kept here: the open dialog, files waiting for a merge/replace/new-name decision, the
+ * unapplied Merge choices, and the last status line. Collections themselves live in the workspace (browser storage).
  *
  * A collection may hold any record, so each ID is resolved against its own library: words
  * and phrases from Vocabulary, idioms from their separate lazy dataset, glyphs and exact
@@ -41,14 +45,15 @@ const GROUPS: readonly GroupName[] = ['Words', 'Idioms', 'Phrases', 'Characters'
 const VOCABULARY_GROUP = { word: 'Words', idiom: 'Idioms', phrase: 'Phrases' } as const;
 const VOCABULARY_TAB = { Words: 'word', Idioms: 'idiom', Phrases: 'phrase' } as const;
 type Resolved = { id: string; group: GroupName; hanzi: string; word?: Word; entry?: LibraryEntry };
-type NameDialog = { mode: 'create' } | { mode: 'rename'; id: string; name: string };
+type NameDialog = { mode: 'create' } | { mode: 'rename' | 'duplicate'; id: string; name: string };
+export type CollectionsTab = 'cards' | 'merge';
 type Confirm = { action: 'delete' | 'clear'; id: string; name: string; count: number };
 type PendingImport = { fileName: string; name: string; items: CollectionFileItem[] };
 
 const glyphKind = (id: string): LibraryKind | undefined => (['Characters', 'Components', 'Radicals', 'Strokes'] as const).find(kind => id.startsWith(`${kind}:`));
 const plural = (count: number, word: string) => `${count.toLocaleString('en-US')} ${word}${count === 1 ? '' : 's'}`;
 
-export function CollectionsPage({ selected, onSelect }: { selected?: string | undefined; onSelect: (id: string | undefined, replace?: boolean) => void }) {
+export function CollectionsPage({ selected, tab = 'cards', onSelect }: { selected?: string | undefined; tab?: CollectionsTab; onSelect: (id: string | undefined, options?: { replace?: boolean; tab?: CollectionsTab }) => void }) {
   const { bookmarkCollections, collectionActions, toggleSaved, items, catalogVersion, vocabularyReady, sentencePhrasesReady, ensureVocabulary, ensureSentencePhrases } = useWorkspace();
   const [idioms, setIdioms] = useState<Word[] | null>(null);
   const [nameDialog, setNameDialog] = useState<NameDialog | null>(null);
@@ -57,6 +62,10 @@ export function CollectionsPage({ selected, onSelect }: { selected?: string | un
   const [pending, setPending] = useState<PendingImport[]>([]);
   const [status, setStatus] = useState<{ tone: 'ok' | 'error'; lines: string[] } | null>(null);
   const fileInput = useRef<HTMLInputElement>(null);
+  // Merge tab drafts: nothing changes until Merge is pressed.
+  const [mergeSources, setMergeSources] = useState<readonly string[]>([]);
+  const [mergeInto, setMergeInto] = useState<'current' | 'new'>('current');
+  const [mergeName, setMergeName] = useState('');
 
   // A collection can hold any record, so every library it may point into is loaded here.
   useEffect(() => { ensureVocabulary(); ensureSentencePhrases(); }, [ensureVocabulary, ensureSentencePhrases]);
@@ -96,8 +105,8 @@ export function CollectionsPage({ selected, onSelect }: { selected?: string | un
     setStatus({ tone: 'ok', lines: [`Exported ${plural(bookmarkCollections.length, 'collection')}, one file each.`] });
   };
 
-  const applyImport = (file: PendingImport, mode: ImportMode): string => {
-    const result = collectionActions.importFile(file, mode);
+  const applyImport = (file: PendingImport, mode: ImportMode, copyName?: string): string => {
+    const result = collectionActions.importFile(file, mode, copyName);
     const unmatched = librariesReady ? file.items.filter(item => !resolve(item.id)).length : 0;
     onSelect(result.id === DEFAULT_COLLECTION_ID ? undefined : result.id);
     return `${file.fileName}: ${plural(result.added, 'item')} added${mode === 'replace' ? ' (replaced the old list)' : ''}${unmatched ? `, ${unmatched.toLocaleString('en-US')} not found in this app (kept)` : ''}.`;
@@ -120,30 +129,47 @@ export function CollectionsPage({ selected, onSelect }: { selected?: string | un
     setPending(conflicts);
     setStatus(lines.length ? { tone: failed ? 'error' : 'ok', lines } : null);
   };
-  const decide = (mode: ImportMode) => {
+  const decide = (mode: ImportMode, copyName?: string) => {
     const [file, ...rest] = pending;
     if (!file) return;
-    const line = applyImport(file, mode);
+    const line = applyImport(file, mode, copyName);
     setPending(rest);
     setStatus(previous => ({ tone: previous?.tone ?? 'ok', lines: [...(previous?.lines ?? []), line] }));
   };
 
   const openCreate = () => { setDraftName(''); setNameDialog({ mode: 'create' }); };
+  const openDuplicate = () => { setDraftName(uniqueCollectionName(bookmarkCollections, `${current.name} copy`)); setNameDialog({ mode: 'duplicate', id: current.id, name: current.name }); };
   const openRename = () => { setDraftName(current.name); setNameDialog({ mode: 'rename', id: current.id, name: current.name }); };
   const submitName = (event: FormEvent) => {
     event.preventDefault();
     if (!nameDialog || !draftName.trim()) return;
-    if (nameDialog.mode === 'create') onSelect(collectionActions.create(draftName));
+    if (nameDialog.mode === 'create') onSelect(collectionActions.create(draftName), { tab: 'cards' });
+    else if (nameDialog.mode === 'duplicate') { onSelect(collectionActions.duplicate(nameDialog.id, draftName), { tab: 'cards' }); setStatus({ tone: 'ok', lines: [`Duplicated “${nameDialog.name}” (${plural(current.itemIds.length, 'item')}).`] }); }
     else collectionActions.rename(nameDialog.id, draftName);
     setNameDialog(null);
   };
   const runConfirm = () => {
     if (!confirm) return;
-    if (confirm.action === 'delete') { collectionActions.remove(confirm.id); onSelect(undefined, true); }
+    if (confirm.action === 'delete') { collectionActions.remove(confirm.id); onSelect(undefined, { replace: true }); }
     else collectionActions.clear(confirm.id);
     setConfirm(null);
   };
 
+  // Merge: the open collection always takes part; the ticked ones are added to it, or all
+  // of them go into a new collection. Ticks for collections that no longer exist are ignored.
+  const others = bookmarkCollections.filter(collection => collection.id !== current.id);
+  const ticked = others.filter(collection => mergeSources.includes(collection.id));
+  const mergedCount = new Set([...current.itemIds, ...ticked.flatMap(collection => collection.itemIds)]).size;
+  const mergeGain = mergedCount - current.itemIds.length;
+  const runMerge = () => {
+    if (!ticked.length) return;
+    const ids = ticked.map(collection => collection.id);
+    const names = ticked.map(collection => `“${collection.name}”`).join(', ');
+    const result = mergeInto === 'new' ? collectionActions.merge([current.id, ...ids], { name: mergeName.trim() || `${current.name} merged` }) : collectionActions.merge(ids, { id: current.id });
+    setStatus({ tone: 'ok', lines: [mergeInto === 'new' ? `Merged “${current.name}” and ${names} into a new collection (${plural(result.added, 'item')}).` : `Merged ${names} into “${current.name}”: ${plural(result.added, 'new item')} added.`] });
+    setMergeSources([]); setMergeName(''); setMergeInto('current');
+    onSelect(result.id === DEFAULT_COLLECTION_ID ? undefined : result.id, { tab: 'cards' });
+  };
   const conflict = pending[0];
   const section = (label: string, count: number, icon: ReactNode, children: ReactNode) => <section key={label} className="glyph-usage-section collections-section" aria-label={label}>
     <h3 className="eyebrow">{icon}{`${label} (${count.toLocaleString('en-US')})`.toUpperCase()}</h3>{children}
@@ -173,6 +199,7 @@ export function CollectionsPage({ selected, onSelect }: { selected?: string | un
           <div className="collections-preview-actions">
             {current.itemIds.length > 0 && <Button asChild variant="outline" size="sm"><Link to="/flashcards" search={{ category: 'Saved', ...(isDefault ? {} : { savedCollection: current.id }) }} title={`Practise “${current.name}” with flashcards`}><FlashcardsIcon/>Play Flashcards</Link></Button>}
             <Button variant="outline" size="sm" onClick={() => exportOne(current)}><Download aria-hidden="true"/>Export JSON</Button>
+            <Button variant="outline" size="sm" onClick={openDuplicate}><Copy aria-hidden="true"/>Duplicate</Button>
             {!isDefault && <Button variant="outline" size="sm" onClick={openRename}><Pencil aria-hidden="true"/>Rename</Button>}
             {isDefault
               ? <Button variant="outline" size="sm" disabled={!current.itemIds.length} onClick={() => setConfirm({ action: 'clear', id: current.id, name: current.name, count: current.itemIds.length })}><Eraser aria-hidden="true"/>Clear</Button>
@@ -180,6 +207,34 @@ export function CollectionsPage({ selected, onSelect }: { selected?: string | un
           </div>
         </div>
 
+        {/* The shared non-collapsible tab row (Trace | Recall, In a …). */}
+        <div className="stroke-guide collections-tabs"><div className="stroke-tabs"><div className="stroke-tab-list" role="tablist" aria-label="Collection view">
+          <span className="stroke-tab-item"><Button type="button" variant="ghost" role="tab" className="stroke-tab" aria-selected={tab === 'cards'} onClick={() => { if (tab !== 'cards') onSelect(isDefault ? undefined : current.id, { replace: true, tab: 'cards' }); }}><Layers size={13} aria-hidden="true"/>Cards</Button></span>
+          <span className="stroke-tab-item"><Button type="button" variant="ghost" role="tab" className="stroke-tab" aria-selected={tab === 'merge'} onClick={() => { if (tab !== 'merge') onSelect(isDefault ? undefined : current.id, { replace: true, tab: 'merge' }); }}><Merge size={13} aria-hidden="true"/>Merge</Button></span>
+        </div></div></div>
+
+        {tab === 'merge' ? <section className="collections-merge" aria-label={`Merge collections with ${current.name}`}>
+          {others.length === 0
+            ? <p className="library-note">There is only one collection so far. Create, duplicate or import another one to merge it with “{current.name}”.</p>
+            : <>
+              <p className="library-note">Combine “{current.name}” with other collections. A card saved in more than one is kept once, and the collections you tick stay as they are.</p>
+              <fieldset className="collections-merge-group"><legend className="eyebrow">COLLECTIONS TO MERGE WITH “{current.name.toUpperCase()}”</legend>
+                {others.map(collection => { const id = `merge-source-${collection.id}`; const on = mergeSources.includes(collection.id); return <div key={collection.id} className="collections-merge-row">
+                  <Checkbox id={id} checked={on} onCheckedChange={checked => setMergeSources(previous => checked === true ? [...previous.filter(other => other !== collection.id), collection.id] : previous.filter(other => other !== collection.id))}/>
+                  <label htmlFor={id}><span className="collections-list-name">{collection.name}</span><span className="collections-list-count">{plural(collection.itemIds.length, 'item')}</span></label>
+                </div>; })}
+              </fieldset>
+              <fieldset className="collections-merge-group"><legend className="eyebrow">SAVE THE RESULT IN</legend>
+                <RadioGroup value={mergeInto} onValueChange={value => setMergeInto(value === 'new' ? 'new' : 'current')} aria-label="Save the result in">
+                  <div className="collections-merge-row"><RadioGroupItem id="merge-into-current" value="current"/><label htmlFor="merge-into-current"><span className="collections-list-name">“{current.name}”</span><span className="collections-list-count">add the other cards to this collection</span></label></div>
+                  <div className="collections-merge-row"><RadioGroupItem id="merge-into-new" value="new"/><label htmlFor="merge-into-new"><span className="collections-list-name">A new collection</span><span className="collections-list-count">keep every collection unchanged</span></label></div>
+                </RadioGroup>
+                {mergeInto === 'new' && <div className="collections-dialog-form collections-merge-name"><label htmlFor="merge-new-name">New collection name</label><Input id="merge-new-name" maxLength={60} value={mergeName} onChange={event => setMergeName(event.target.value)} placeholder={uniqueCollectionName(bookmarkCollections, `${current.name} merged`)}/></div>}
+              </fieldset>
+              <p className="collections-merge-summary" role="status">{!ticked.length ? 'Tick at least one collection to merge.' : mergeInto === 'new' ? `The new collection will hold ${plural(mergedCount, 'item')}.` : `“${current.name}” will gain ${plural(mergeGain, 'new item')} and hold ${plural(mergedCount, 'item')}.`}</p>
+              <div className="collections-merge-actions"><Button disabled={!ticked.length} onClick={runMerge}><Merge aria-hidden="true"/>Merge</Button></div>
+            </>}
+        </section> : <>
         {!current.itemIds.length && <section className="glyph-usage-section collections-section" aria-label="Cards"><h3 className="eyebrow"><Bookmark size={13} aria-hidden="true"/>CARDS (0)</h3><p className="library-note">Nothing in this collection yet. Use the bookmark on any card to add it{bookmarkCollections.length > 1 ? ' and pick this collection' : ''}, or import a collection file.</p></section>}
         {/* The wrapper classes are the ones the Sound chart and Tone pairs use to give small
             cards their detail-card look (border, tile size, header band) outside a detail card. */}
@@ -194,25 +249,21 @@ export function CollectionsPage({ selected, onSelect }: { selected?: string | un
           ? <><p className="library-note">These saved items have no matching card here (for example hidden Traditional forms, or records from another version). They stay in the collection and in its exported file.</p>
             <ul className="collections-missing">{missing.map(id => { const info = current.info?.[id]; return <li key={id}><span lang="zh-CN">{info?.hanzi || '—'}</span><span>{info?.kind || 'Unknown type'}</span><code>{id}</code><Button variant="ghost" size="sm" onClick={() => toggleSaved(id, current.id)} aria-label={`Remove ${info?.hanzi || id} from ${current.name}`}>Remove</Button></li>; })}</ul></>
           : <p className="library-note">Loading the cards for {plural(missing.length, 'item')}…</p>)}
+        </>}
       </div>
     </div>
 
     <Dialog open={nameDialog !== null} onOpenChange={open => { if (!open) setNameDialog(null); }}><DialogContent className="collections-dialog">
-      <DialogTitle>{nameDialog?.mode === 'rename' ? 'Rename collection' : 'New collection'}</DialogTitle>
-      <DialogDescription>{nameDialog?.mode === 'rename' ? `Give “${nameDialog.name}” a new name.` : 'Name the collection; then add cards to it from any bookmark.'}</DialogDescription>
+      <DialogTitle>{nameDialog?.mode === 'rename' ? 'Rename collection' : nameDialog?.mode === 'duplicate' ? 'Duplicate collection' : 'New collection'}</DialogTitle>
+      <DialogDescription>{nameDialog?.mode === 'rename' ? `Give “${nameDialog.name}” a new name.` : nameDialog?.mode === 'duplicate' ? `Name the copy of “${nameDialog.name}”. It starts with the same cards and changes separately.` : 'Name the collection; then add cards to it from any bookmark.'}</DialogDescription>
       <form onSubmit={submitName} className="collections-dialog-form"><label htmlFor="collection-name">Collection name</label><Input id="collection-name" autoFocus maxLength={60} value={draftName} onChange={event => setDraftName(event.target.value)} placeholder="e.g. Travel words"/>
-        <div className="collections-dialog-actions"><Button type="button" variant="outline" onClick={() => setNameDialog(null)}>Cancel</Button><Button type="submit" disabled={!draftName.trim()}>{nameDialog?.mode === 'rename' ? 'Rename' : 'Create'}</Button></div></form>
+        <div className="collections-dialog-actions"><Button type="button" variant="outline" onClick={() => setNameDialog(null)}>Cancel</Button><Button type="submit" disabled={!draftName.trim()}>{nameDialog?.mode === 'rename' ? 'Rename' : nameDialog?.mode === 'duplicate' ? 'Duplicate' : 'Create'}</Button></div></form>
     </DialogContent></Dialog>
 
     <Dialog open={Boolean(conflict)} onOpenChange={open => { if (!open) setPending(rest => rest.slice(1)); }}><DialogContent className="collections-dialog">
       <DialogTitle>“{conflict?.name}” already exists</DialogTitle>
-      <DialogDescription>{conflict?.fileName} holds {plural(conflict?.items.length ?? 0, 'item')}. Choose what to do with the collection you already have.</DialogDescription>
-      <div className="collections-dialog-choices">
-        <Button onClick={() => decide('merge')}>Merge<small>Add the new items, keep the old ones</small></Button>
-        <Button variant="outline" onClick={() => decide('replace')}>Replace<small>Keep only the file's items</small></Button>
-        <Button variant="outline" onClick={() => decide('copy')}>Import as a copy<small>Keep both, under a new name</small></Button>
-        <Button variant="ghost" onClick={() => setPending(rest => rest.slice(1))}>Skip this file</Button>
-      </div>
+      <DialogDescription>{conflict?.fileName} holds {plural(conflict?.items.length ?? 0, 'item')}. Merge it into the collection you already have, replace that collection, or import the file under a new name.</DialogDescription>
+      {conflict && <ImportConflictChoices key={`${conflict.fileName}:${pending.length}`} suggestedName={uniqueCollectionName(bookmarkCollections, conflict.name)} onDecide={decide} onSkip={() => setPending(rest => rest.slice(1))}/>}
     </DialogContent></Dialog>
 
     <AlertDialog open={confirm !== null} onOpenChange={open => { if (!open) setConfirm(null); }}><AlertDialogContent>
@@ -220,5 +271,21 @@ export function CollectionsPage({ selected, onSelect }: { selected?: string | un
         <AlertDialogDescription>{confirm?.action === 'delete' ? `The collection and its ${plural(confirm.count, 'bookmark')} will be removed from this browser.` : `All ${plural(confirm?.count ?? 0, 'bookmark')} will be removed from this collection.`} The cards themselves are not affected. Export it first if you want a copy.</AlertDialogDescription></AlertDialogHeader>
       <AlertDialogFooter><AlertDialogCancel>Cancel</AlertDialogCancel><AlertDialogAction onClick={runConfirm}>{confirm?.action === 'delete' ? 'Delete' : 'Clear'}</AlertDialogAction></AlertDialogFooter>
     </AlertDialogContent></AlertDialog>
+  </div>;
+}
+
+/** The three answers for a file whose collection name already exists (Default included):
+ * merge into it, replace it, or import the file as a new collection under a name typed here.
+ * Kept as its own component so each waiting file starts with its own suggested name. */
+function ImportConflictChoices({ suggestedName, onDecide, onSkip }: { suggestedName: string; onDecide: (mode: ImportMode, copyName?: string) => void; onSkip: () => void }) {
+  const [name, setName] = useState(suggestedName);
+  return <div className="collections-dialog-choices">
+    <Button onClick={() => onDecide('merge')}>Merge<small>Add the new items, keep the old ones</small></Button>
+    <Button variant="outline" onClick={() => onDecide('replace')}>Replace<small>Keep only the file's items</small></Button>
+    <form className="collections-dialog-form collections-import-new" onSubmit={event => { event.preventDefault(); if (name.trim()) onDecide('copy', name); }}>
+      <label htmlFor="import-new-name">Or import it as a new collection named</label>
+      <div className="collections-import-new-row"><Input id="import-new-name" maxLength={60} value={name} onChange={event => setName(event.target.value)}/><Button type="submit" variant="outline" disabled={!name.trim()}>Import as new</Button></div>
+    </form>
+    <Button variant="ghost" onClick={onSkip}>Skip this file</Button>
   </div>;
 }
