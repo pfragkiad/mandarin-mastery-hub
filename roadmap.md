@@ -1541,3 +1541,7 @@
 - [x] Add consecutive displayed cards with Shift-click on bookmarks, including collection targets; verify forward/reverse ranges and order resets.
 - [x] Opening a new bookmark collection menu closes the existing open one.
 - [x] Shift-click reuses the last chosen collection without reopening its menu.
+
+## Grid card rail shape
+- [x] Split the rail into two aligned columns: bookmark + earlier sections on the right, later sections on the left.
+- [x] Four icons or fewer stay a single column (owner choice); verify every library tab at wide and phone widths.

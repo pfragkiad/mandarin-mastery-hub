@@ -1,5 +1,5 @@
 import { TextQuote, ArrowUpRight, Bookmark, Check, ScanSearch, Settings2 } from 'lucide-react';
-import { useEffect, useRef, useState } from 'react';
+import { Children, Fragment, isValidElement, useEffect, useRef, useState } from 'react';
 import { Popover, PopoverAnchor, PopoverContent } from '@/components/ui/popover';
 import { useWorkspace, type BookmarkRangeSelection } from './workspace';
 import { DEFAULT_COLLECTION_ID } from '@/lib/collections';
@@ -225,10 +225,28 @@ export function RailBookmark({ hanzi, bookmarked, onBookmark, className = '', re
   return target.wrap(<Button {...target.menuProps} variant="ghost" size="icon" className={`card-bookmark-action card-rail-bookmark${className ? ` ${className}` : ''}`} title={target.title} aria-label={target.label} aria-pressed={target.bookmarked} onClick={target.onBookmark}><Bookmark className={target.bookmarked ? 'bookmark-saved' : ''} aria-hidden="true"/></Button>);
 }
 
+/** Flatten a caller's indicator fragment into its individual section controls.
+ * Callers build the rail as one fragment whose entries can render nothing (a section whose
+ * source is still loading, a kind that has no usage row), so the rail has to see the real
+ * list before it can tell where its second column starts. Nested fragments are unwrapped and
+ * empty slots dropped. */
+function railIndicatorItems(indicators: ReactNode): ReactNode[] {
+  return Children.toArray(indicators).flatMap(child =>
+    isValidElement(child) && child.type === Fragment
+      ? railIndicatorItems((child.props as { children?: ReactNode }).children)
+      : [child]);
+}
+
 /** Right rail: independent bookmark and exact-source section buttons aligned with Hanzi.
  * The rail is always icon-only — its buttons carry a title and an accessible name, never
  * a visible word — so List rows keep their reference actions compact beside the labelled
- * Usage / Trace / Recall / Web column. */
+ * Usage / Trace / Recall / Web column.
+ *
+ * Shape (owner's choice): the rail splits into two columns of as-equal-as-possible height,
+ * reading on down the bookmark's own column first. The bookmark keeps the card's top-right
+ * corner and the later section icons form a second column to its LEFT, row-aligned with it,
+ * instead of one long single column. Nothing else on the card shifts. A rail of four icons or
+ * fewer stays a single column. */
 export function CardSideRail({ hanzi, bookmarked, onBookmark, indicators, recordId }: {
   hanzi: string;
   /** Exact record ID: enables the collection menu once several collections exist. */
@@ -239,9 +257,22 @@ export function CardSideRail({ hanzi, bookmarked, onBookmark, indicators, record
 }) {
   const railRef = useRef<HTMLDivElement | null>(null);
   useRailHanziTop(railRef, [hanzi, indicators]);
+  const items = railIndicatorItems(indicators);
+  // Two columns of as-equal-as-possible height, reading on down the bookmark's column first:
+  // with six icons that is the bookmark plus the first two sections on the right and the last
+  // three sections on the left, row-aligned with it. A rail of four icons or fewer stays a
+  // single column (owner choice), so short cards never gain an orphan slot beside the bookmark.
+  const total = items.length + 1;
+  const split = total > 4 ? Math.ceil(total / 2) - 1 : items.length;
+  const leading = items.slice(0, split);
+  const trailing = items.slice(split);
   return <div className="card-side-rail" ref={railRef}>
-    <RailBookmark recordId={recordId} hanzi={hanzi} bookmarked={bookmarked} onBookmark={onBookmark}/>
-    {indicators && <span className="catalog-card-indicators">{indicators}</span>}
+    {trailing[0] && <span className="card-rail-slot card-rail-slot-left">{trailing[0]}</span>}
+    <span className="card-rail-slot card-rail-slot-right">
+      <RailBookmark recordId={recordId} hanzi={hanzi} bookmarked={bookmarked} onBookmark={onBookmark}/>
+    </span>
+    {trailing.length > 1 && <span className="catalog-card-indicators card-rail-slot-left">{trailing.slice(1)}</span>}
+    {leading.length > 0 && <span className="catalog-card-indicators card-rail-slot-right">{leading}</span>}
   </div>;
 }
 
