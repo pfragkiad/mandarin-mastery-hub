@@ -94,11 +94,11 @@ export function CollectionPrint({ name, groups, loading, unmatched }: { name: st
   const [tileSize, setTileSize] = useState<SheetTileSize>(1);
   const [paper, setPaper] = useState<PracticePaper>('A4');
   const [job, setJob] = useState<Job | null>(null);
-  const [dividers, setDividers] = useState(true);
+  const [dividers, setDividers] = useState(false);
   // null follows the collection's name (also when another collection is opened); a string is
   // the owner's own heading, and an empty one prints no title.
   const [customTitle, setCustomTitle] = useState<string | null>(null);
-  const [nameDate, setNameDate] = useState(true);
+  const [nameDate, setNameDate] = useState(false);
   const [seed, setSeed] = useState<number | null>(null);
   const [limitText, setLimitText] = useState('');
   const title = (customTitle ?? name).trim();
