@@ -1,7 +1,8 @@
 import { TextQuote, ArrowUpRight, Bookmark, Check, ScanSearch, Settings2 } from 'lucide-react';
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Popover, PopoverAnchor, PopoverContent } from '@/components/ui/popover';
-import { useWorkspace } from './workspace';
+import { useWorkspace, type BookmarkRangeSelection } from './workspace';
+import { DEFAULT_COLLECTION_ID } from '@/lib/collections';
 import { ExpertPracticeIcon, PracticeIcon } from './practice-icons';
 import { useRailHanziTop } from './use-rail-hanzi-top';
 import { requestDetailSectionScroll } from '@/lib/detail-section-scroll';
@@ -51,6 +52,18 @@ export function bookmarkHint(bookmarked: boolean) {
  *  and simply keep the plain one-click toggle. */
 function useOptionalWorkspace() { try { return useWorkspace(); } catch { return null; } }
 
+/** Capture only rendered cards in the closest list, in DOM/display order. The
+ * snapshot survives the target menu's portal without including unrelated cards. */
+function bookmarkSelection(event?: SyntheticEvent): BookmarkRangeSelection | null {
+  const element = event?.currentTarget as HTMLElement | undefined;
+  const scope = element?.closest('[data-bookmark-scope]');
+  if (!scope) return null;
+  const order = [...new Set([...scope.querySelectorAll<HTMLElement>('[data-bookmark-id]')]
+    .filter(button => button.closest('[data-bookmark-scope]') === scope && button.getClientRects().length > 0)
+    .map(button => button.dataset['bookmarkId']).filter((id): id is string => Boolean(id)))];
+  return { scope, order, shift: Boolean(event && 'shiftKey' in event && event.shiftKey) };
+}
+
 /**
  * Collection target for one bookmark button, shared by every bookmark in the app.
  *
@@ -59,6 +72,8 @@ function useOptionalWorkspace() { try { return useWorkspace(); } catch { return 
  * more collections (and the caller names the exact `recordId`), the same button instead opens
  * a small menu listing Default first, then the others, each ticked when it holds this record;
  * the icon reads as filled while any collection holds it.
+ * Shift activation adds the inclusive displayed range directly to the last chosen
+ * collection, without reopening the menu or toggling saved cards off.
  *
  * Returns the state, hint and accessible name the button should show, extra menu attributes
  * to spread on it, and `wrap`, which anchors the menu to the button. The menu is anchored
@@ -68,36 +83,65 @@ function useOptionalWorkspace() { try { return useWorkspace(); } catch { return 
 export function useBookmarkTarget(recordId: string | undefined, bookmarked: boolean, onBookmark: () => void, hanzi = '') {
   const workspace = useOptionalWorkspace();
   const [open, setOpen] = useState(false);
+  // Menus stay locally subscribed: opening another closes this one without
+  // rerendering the library owner or its card list for menu feedback.
+  useEffect(() => {
+    if (!open) return;
+    const close = () => setOpen(false);
+    document.addEventListener('bookmark-collection-menu-open', close);
+    return () => document.removeEventListener('bookmark-collection-menu-open', close);
+  }, [open]);
+  const pendingSelection = useRef<BookmarkRangeSelection | null>(null);
   const collections = workspace?.bookmarkCollections;
+  const singleClick = (event?: SyntheticEvent) => {
+    const selection = bookmarkSelection(event);
+    if (workspace && collections && recordId && event && 'shiftKey' in event && event.shiftKey) workspace.bookmarkLastRange(recordId, selection);
+    else if (workspace && collections && recordId && selection) workspace.bookmarkCard(recordId, DEFAULT_COLLECTION_ID, selection);
+    else onBookmark();
+  };
+  const rangeHint = 'Shift-click to add consecutive cards to the last chosen collection';
   if (!workspace || !recordId || !collections || collections.length < 2) {
-    return { bookmarked, onBookmark, title: bookmarkHint(bookmarked), label: bookmarkLabel(bookmarked, hanzi || undefined), menuProps: {}, wrap: (button: ReactElement) => button };
+    return { bookmarked, onBookmark: singleClick, title: `${bookmarkHint(bookmarked)} · ${rangeHint}`, label: bookmarkLabel(bookmarked, hanzi || undefined), menuProps: { 'data-bookmark-id': recordId }, wrap: (button: ReactElement) => button };
   }
   const held = collections.filter(collection => collection.itemIds.includes(recordId));
   const inAny = held.length > 0;
   const where = inAny ? `In ${held.map(collection => collection.name).join(', ')}` : 'Bookmark';
   return {
     bookmarked: inAny,
-    onBookmark: () => setOpen(value => !value),
-    title: `${where} · choose collections`,
+    onBookmark: (event?: SyntheticEvent) => {
+      pendingSelection.current = bookmarkSelection(event);
+      if (event && 'shiftKey' in event && event.shiftKey) {
+        document.dispatchEvent(new Event('bookmark-collection-menu-open'));
+        setOpen(false);
+        workspace.bookmarkLastRange(recordId, pendingSelection.current);
+        return;
+      }
+      if (!open) document.dispatchEvent(new Event('bookmark-collection-menu-open'));
+      setOpen(!open);
+    },
+    title: `${where} · choose collections · ${rangeHint}`,
     label: `${hanzi ? `${bookmarkLabel(false, hanzi)}: ` : ''}choose collections${inAny ? ` (in ${held.map(collection => collection.name).join(', ')})` : ''}`,
-    menuProps: { 'aria-haspopup': 'menu' as const, 'aria-expanded': open, 'data-bookmark-menu': open ? 'open' : 'closed' },
+    menuProps: { 'data-bookmark-id': recordId, 'aria-haspopup': 'menu' as const, 'aria-expanded': open, 'data-bookmark-menu': open ? 'open' : 'closed' },
     wrap: (button: ReactElement) => <Popover open={open} onOpenChange={setOpen}>
       <PopoverAnchor asChild>{button}</PopoverAnchor>
       {/* The menu is portalled but React events still bubble to the card around the button,
           so activation is stopped here: ticking a collection never opens or reveals a card.
           A press on the button itself is left to its own toggle instead of closing first. */}
-      <PopoverContent className="record-row-menu bookmark-collection-menu" align="end" role="menu" aria-label={`Collections for ${hanzi || 'this record'}`}
+      {open && <PopoverContent className="record-row-menu bookmark-collection-menu" align="end" role="menu" aria-label={`Collections for ${hanzi || 'this record'}`}
         onClick={event => event.stopPropagation()} onKeyDown={event => event.stopPropagation()} onPointerDown={event => event.stopPropagation()}
         onInteractOutside={event => { if ((event.target as Element | null)?.closest?.('[data-bookmark-menu="open"]')) event.preventDefault(); }}>
         <span className="bookmark-collection-menu-title">Bookmark in</span>
         {collections.map(collection => {
           const checked = collection.itemIds.includes(recordId);
-          return <Button key={collection.id} type="button" variant="ghost" role="menuitemcheckbox" aria-checked={checked} className="bookmark-collection-option" onClick={() => workspace.toggleSaved(recordId, collection.id)}>
+          return <Button key={collection.id} type="button" variant="ghost" role="menuitemcheckbox" aria-checked={checked} className="bookmark-collection-option" onClick={event => {
+            const selection = pendingSelection.current;
+            workspace.bookmarkCard(recordId, collection.id, selection ? { ...selection, shift: selection.shift || event.shiftKey } : null);
+          }}>
             <span className="bookmark-collection-check" aria-hidden="true">{checked && <Check/>}</span><span className="bookmark-collection-name">{collection.name}</span><span className="bookmark-collection-count">{collection.itemIds.length}</span>
           </Button>;
         })}
         <Button asChild variant="ghost" className="bookmark-collection-manage"><Link to="/collections" onClick={() => setOpen(false)}><Settings2 aria-hidden="true"/>Manage collections</Link></Button>
-      </PopoverContent>
+      </PopoverContent>}
     </Popover>,
   };
 }
@@ -113,7 +157,7 @@ export function TileBookmark({ hanzi, bookmarked, onBookmark, recordId }: { hanz
   const activate = (event: SyntheticEvent) => {
     event.stopPropagation();
     event.preventDefault();
-    target.onBookmark();
+    target.onBookmark(event);
   };
   return target.wrap(<span
     {...target.menuProps}

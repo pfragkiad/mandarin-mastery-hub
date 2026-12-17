@@ -76,7 +76,7 @@ export function GameResults({ eyebrow, score, total, unit, sub, listTitle, listK
     <p className="game-results-sub">{sub}</p>
     {hasList ? <>
       <div className="game-results-head"><span>{listTitle}</span><small>Untick any you want to skip</small></div>
-      <ul className={`game-missed is-${listKind}`} aria-label={listTitle}>{children}</ul>
+      <ul data-bookmark-scope className={`game-missed is-${listKind}`} aria-label={listTitle}>{children}</ul>
     </> : empty && <p className="game-results-perfect">{empty}</p>}
     {extra}
     <div className="game-results-actions">{actions}</div>

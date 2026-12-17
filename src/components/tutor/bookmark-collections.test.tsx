@@ -49,3 +49,73 @@ describe('bookmark target collection', () => {
     expect(workspace.saved).toEqual(['word-1']);
   });
 });
+
+/** Small real bookmark controls in a displayed-order list. */
+function RangeCards({ ids }: { ids: string[] }) {
+  const { saved, toggleSaved } = useWorkspace();
+  return <div data-bookmark-scope>{ids.map(id => <RailBookmark key={id} recordId={id} hanzi={id} bookmarked={saved.includes(id)} onBookmark={() => toggleSaved(id)}/>)}</div>;
+}
+describe('Shift-click bookmark controls', () => {
+  beforeEach(() => {
+    localStorage.clear();
+    // jsdom has no layout; visible controls in this fixture have one client rect.
+    vi.spyOn(HTMLElement.prototype, 'getClientRects').mockReturnValue([{ width: 10, height: 10 }] as unknown as DOMRectList);
+  });
+  it('adds the inclusive range and never removes an already saved endpoint', () => {
+    render(<WorkspaceProvider><Probe/><RangeCards ids={['c', 'a', 'd', 'b']}/></WorkspaceProvider>);
+    fireEvent.click(screen.getByRole('button', { name: 'Bookmark c' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Bookmark d' }), { shiftKey: true });
+    expect(workspace.saved).toEqual(['c', 'a', 'd']);
+    fireEvent.click(screen.getByRole('button', { name: 'Remove bookmark c' }), { shiftKey: true });
+    expect(workspace.saved).toEqual(['c', 'a', 'd']);
+    fireEvent.click(screen.getByRole('button', { name: 'Remove bookmark a' }));
+    expect(workspace.saved).toEqual(['c', 'd']);
+  });
+  it('resets the anchor when the displayed order changes', () => {
+    const view = render(<WorkspaceProvider><Probe/><RangeCards ids={['a', 'b', 'c']}/></WorkspaceProvider>);
+    fireEvent.click(screen.getByRole('button', { name: 'Bookmark a' }));
+    view.rerender(<WorkspaceProvider><Probe/><RangeCards ids={['c', 'b', 'a']}/></WorkspaceProvider>);
+    fireEvent.click(screen.getByRole('button', { name: 'Bookmark c' }), { shiftKey: true });
+    expect(workspace.saved).toEqual(['a', 'c']);
+  });
+  it('Shift-click reuses the last collection, adds its range and closes the open menu', () => {
+    render(<WorkspaceProvider><Probe/><RangeCards ids={['a', 'b', 'c', 'd']}/></WorkspaceProvider>);
+    act(() => { workspace.collectionActions.create('Travel'); });
+    fireEvent.click(screen.getByRole('button', { name: 'Bookmark a: choose collections' }));
+    fireEvent.click(screen.getByRole('menuitemcheckbox', { name: 'Travel 0' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Bookmark c: choose collections' }), { shiftKey: true });
+    expect(screen.queryByRole('menu')).toBeNull();
+    expect(workspace.bookmarkCollections.map(c => c.itemIds)).toEqual([[], ['a', 'b', 'c']]);
+    fireEvent.click(screen.getByRole('button', { name: 'Bookmark c: choose collections (in Travel)' }));
+    fireEvent.click(screen.getByRole('menuitemcheckbox', { name: 'Default 0' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Bookmark d: choose collections' }), { shiftKey: true });
+    expect(screen.queryByRole('menu')).toBeNull();
+    expect(workspace.bookmarkCollections.map(c => c.itemIds)).toEqual([['c', 'd'], ['a', 'b', 'c']]);
+  });
+  it('closes the existing menu when another bookmark menu opens', () => {
+    render(<WorkspaceProvider><Probe/><RangeCards ids={['a', 'b']}/></WorkspaceProvider>);
+    act(() => { workspace.collectionActions.create('Travel'); });
+    fireEvent.click(screen.getByRole('button', { name: 'Bookmark a: choose collections' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Bookmark b: choose collections' }));
+    expect(screen.getAllByRole('menu')).toHaveLength(1);
+    expect(screen.getByRole('menu', { name: 'Collections for b' })).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'Bookmark a: choose collections' }).getAttribute('aria-expanded')).toBe('false');
+  });
+  it('Shift-click before choosing a collection adds only the clicked card to Default', () => {
+    render(<WorkspaceProvider><Probe/><RangeCards ids={['a', 'b']}/></WorkspaceProvider>);
+    act(() => { workspace.collectionActions.create('Travel'); });
+    fireEvent.click(screen.getByRole('button', { name: 'Bookmark b: choose collections' }), { shiftKey: true });
+    expect(screen.queryByRole('menu')).toBeNull();
+    expect(workspace.bookmarkCollections.map(c => c.itemIds)).toEqual([['b'], []]);
+  });
+
+});
+
+it('does not reuse anchors from another displayed list', () => {
+  localStorage.clear();
+  render(<WorkspaceProvider><Probe/></WorkspaceProvider>);
+  const first = {}, second = {};
+  act(() => workspace.bookmarkCard('a', 'default', { scope: first, order: ['a', 'b', 'c'], shift: false }));
+  act(() => workspace.bookmarkCard('c', 'default', { scope: second, order: ['a', 'b', 'c'], shift: true }));
+  expect(workspace.saved).toEqual(['a', 'c']);
+});

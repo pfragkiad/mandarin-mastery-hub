@@ -81,6 +81,17 @@ export function toggleCollectionItem(collections: readonly BookmarkCollection[],
     return { ...rest, itemIds: has ? c.itemIds.filter(id => id !== itemId) : [...c.itemIds, itemId], ...(has ? (Object.keys(info).length ? { info } : {}) : (c.info ? { info: c.info } : {})), updatedAt: now };
   });
 }
+/** Inclusive display-order range. A stale/missing anchor adds only the clicked
+ * record; Shift never removes an existing bookmark. */
+export function bookmarkRangeIds(order: readonly string[], anchor: string | undefined, itemId: string): string[] {
+  const start = anchor === undefined ? -1 : order.indexOf(anchor);
+  const end = order.indexOf(itemId);
+  return start < 0 || end < 0 ? [itemId] : unique(order.slice(Math.min(start, end), Math.max(start, end) + 1));
+}
+/** Add the range atomically, retaining existing IDs and imported metadata. */
+export function addCollectionItems(collections: readonly BookmarkCollection[], collectionId: string, itemIds: readonly string[], now = new Date().toISOString()): BookmarkCollection[] {
+  return collections.map(c => c.id === collectionId ? { ...c, itemIds: unique([...c.itemIds, ...itemIds]), updatedAt: now } : c);
+}
 export function createCollection(collections: readonly BookmarkCollection[], id: string, name: string, now = new Date().toISOString()): BookmarkCollection[] {
   return [...collections, { id, name: uniqueCollectionName(collections, name), itemIds: [], createdAt: now, updatedAt: now }];
 }

@@ -1536,3 +1536,8 @@
 - [x] Merge tab (into the open collection or a new one, sources untouched), Duplicate under a new name, and a typed name when importing an existing collection (Default included) as new.
 - [x] Print tab: practice sheet + solution previews, Hanzi/EN/pīn choice, 1–3 columns, A4/Letter; primary reading and meaning cropped to one line.
 - [ ] Not requested yet (owner's decision): Drawing game collection choice; Glyphs/Vocabulary "Saved only" choosing a collection; account sync.
+
+## Shift-click collection ranges
+- [x] Add consecutive displayed cards with Shift-click on bookmarks, including collection targets; verify forward/reverse ranges and order resets.
+- [x] Opening a new bookmark collection menu closes the existing open one.
+- [x] Shift-click reuses the last chosen collection without reopening its menu.

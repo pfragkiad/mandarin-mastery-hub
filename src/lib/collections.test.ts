@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { clearCollection, collectionFile, createCollection, DEFAULT_COLLECTION_ID, deleteCollection, importCollection, parseCollectionFile, renameCollection, restoreCollections, toggleCollectionItem, withDefaultFirst, duplicateCollection, mergeCollections } from './collections';
+import { addCollectionItems, bookmarkRangeIds, clearCollection, collectionFile, createCollection, DEFAULT_COLLECTION_ID, deleteCollection, importCollection, parseCollectionFile, renameCollection, restoreCollections, toggleCollectionItem, withDefaultFirst, duplicateCollection, mergeCollections } from './collections';
 
 const NOW = '2026-12-17T00:00:00.000Z';
 const start = () => restoreCollections(null, NOW);
@@ -99,5 +99,23 @@ describe('bookmark collections', () => {
     const fresh = mergeCollections(list, ['a', 'b'], { name: 'Trip' }, 'n', NOW);
     expect([fresh.added, fresh.collections.map(c => c.name), fresh.collections[3]!.itemIds]).toEqual([3, ['Default', 'Trip', 'Food', 'Trip (2)'], ['one', 'two', 'three']]);
     expect(mergeCollections(list, ['a'], { id: 'missing' }, 'n', NOW).collections).toEqual(list);
+  });
+});
+
+describe('visible-order bookmark ranges', () => {
+  it('includes both endpoints in the displayed order, forwards and backwards', () => {
+    const order = ['c', 'a', 'd', 'b'];
+    expect(bookmarkRangeIds(order, 'c', 'd')).toEqual(['c', 'a', 'd']);
+    expect(bookmarkRangeIds(order, 'b', 'a')).toEqual(['a', 'd', 'b']);
+  });
+  it('adds only the clicked card without a current anchor', () => {
+    expect(bookmarkRangeIds(['a', 'b'], undefined, 'b')).toEqual(['b']);
+    expect(bookmarkRangeIds(['a', 'b'], 'old-page', 'b')).toEqual(['b']);
+  });
+  it('adds a range once without removing saved items or changing another collection', () => {
+    let list = createCollection(start(), 'custom', 'Travel', NOW);
+    list = toggleCollectionItem(list, 'custom', 'b', NOW);
+    list = addCollectionItems(list, 'custom', ['a', 'b', 'c', 'a'], NOW);
+    expect(list.map(c => c.itemIds)).toEqual([[], ['b', 'a', 'c']]);
   });
 });
