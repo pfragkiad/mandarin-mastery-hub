@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState, type CSSProperties } from 'react';
 import { Link, useNavigate } from '@tanstack/react-router';
-import { AudioWaveform, Bookmark, ChevronRight } from 'lucide-react';
+import { AudioWaveform, ChevronRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { words } from '@/lib/mandarin';
 import { includeScript } from '@/lib/learning-preferences';
@@ -11,7 +11,7 @@ import { randomDiscoveryPair, recordedDiscoveryPairs } from '@/lib/overview-tone
 import { WordCard } from './word-card';
 import { useWorkspace } from './workspace';
 import { DiscoveryReroll, DiscoveryRowChevron, DiscoveryRowToggle } from './overview-discovery';
-import { bookmarkHint, bookmarkLabel, CardDetailsAction } from './record-card-footer';
+import { RailBookmark, CardDetailsAction } from './record-card-footer';
 import { ExamplePronunciation } from './example-pronunciation';
 import { MeaningText } from './meaning-text';
 import { LessonHintsProvider } from './lesson-hints';
@@ -64,7 +64,7 @@ export function TonePairDiscoveryTile({ open = false, onToggle = () => {} }: { o
   const shuffle = () => { if (bank) setSelected(randomDiscoveryPair(bank, row?.pair)); };
   const label = row ? pairLabel(row.pair) : '';
   const note = failed ? 'Tone pairs could not load. Reload the page to try again.' : bank && !count ? 'No recorded tone pairs are available.' : 'Loading tone pairs…';
-  const bookmark = word && <Button variant="ghost" size="icon" className="card-bookmark-action card-rail-bookmark discovery-record-bookmark" title={bookmarkHint(saved.includes(word.id))} aria-label={bookmarkLabel(saved.includes(word.id), word.hanzi)} aria-pressed={saved.includes(word.id)} onClick={() => toggleSaved(word.id)}><Bookmark aria-hidden="true" className={saved.includes(word.id) ? 'bookmark-saved' : ''}/></Button>;
+  const bookmark = word && <RailBookmark className="discovery-record-bookmark" recordId={word.id} hanzi={word.hanzi} bookmarked={saved.includes(word.id)} onBookmark={() => toggleSaved(word.id)}/>;
   const header = <div className="discovery-tile-top discovery-card-top">
     <Link to="/pinyin/tone-pairs" className="discovery-tile-heading" title="Open Tone pairs" aria-label="Open Tone pairs">
       <span className="stat-icon" aria-hidden="true"><AudioWaveform/></span>

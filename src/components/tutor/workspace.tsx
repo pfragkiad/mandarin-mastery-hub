@@ -8,12 +8,16 @@ import { loadWordFrequency, wordFrequencyStore } from '@/lib/word-frequency';
 import { defaultPreferences, learningCardReveal, defaultTheme, restoredTheme, includeScript, type Preferences } from '@/lib/learning-preferences';
 import { setTtsEngine } from '@/lib/audio';
 import { useAdminAccess, webSearchLinksEnabled } from '@/lib/admin-access';
-type Workspace = { items: Word[]; addWord: (word: Word) => void; saved: string[]; toggleSaved: (id: string) => void; preferences: Preferences; setPreferences: (value: Preferences) => void; theme: 'light' | 'dark'; setTheme: (value: 'light' | 'dark') => void; catalogVersion: number; vocabularyVersion: number; wordFrequencyVersion: number; vocabularyReady: boolean; sentencePhrasesReady: boolean; vocabularySummary: VocabularySummary | null; ensureVocabulary: (levels?: readonly string[]) => void; ensureSentencePhrases: () => void; ensureWordFrequency: () => void; vocabularySearchWords: Word[] | null; ensureVocabularySearch: () => void };
+import { clearCollection, COLLECTIONS_STORAGE_KEY, createCollection, DEFAULT_COLLECTION_ID, deleteCollection, importCollection, renameCollection, restoreCollections, storedCollections, toggleCollectionItem, type BookmarkCollection, type CollectionFileItem, type ImportMode } from '@/lib/collections';
+/** Collection management for the Collections page and the bookmark menu. Every action keeps
+ * the built-in Default collection first; `create` and `importFile` return the collection's ID. */
+export type CollectionActions = { create: (name: string) => string; rename: (id: string, name: string) => void; remove: (id: string) => void; clear: (id: string) => void; importFile: (file: { name: string; items: readonly CollectionFileItem[] }, mode: ImportMode) => { id: string; added: number } };
+type Workspace = { items: Word[]; addWord: (word: Word) => void; /** The Default collection's record IDs: what every "saved" filter and count means. */ saved: string[]; /** Adds or removes a record in one collection (Default when none is named). */ toggleSaved: (id: string, collectionId?: string) => void; /** Every bookmark collection, Default first; remembered in this browser. */ bookmarkCollections: BookmarkCollection[]; collectionActions: CollectionActions; preferences: Preferences; setPreferences: (value: Preferences) => void; theme: 'light' | 'dark'; setTheme: (value: 'light' | 'dark') => void; catalogVersion: number; vocabularyVersion: number; wordFrequencyVersion: number; vocabularyReady: boolean; sentencePhrasesReady: boolean; vocabularySummary: VocabularySummary | null; ensureVocabulary: (levels?: readonly string[]) => void; ensureSentencePhrases: () => void; ensureWordFrequency: () => void; vocabularySearchWords: Word[] | null; ensureVocabularySearch: () => void };
 /** Independently subscribed, session-only reveals survive route unmounts without
  * rerendering the entire workspace or persisting record IDs in browser storage. */
 const CardRevealsContext = stableContext<{ revealed: ReadonlySet<string>; setRevealed: Dispatch<SetStateAction<ReadonlySet<string>>> } | null>('workspace.cardReveals', null);
 export function useSessionCardReveals() { return useContext(CardRevealsContext); }
-// Shared session records/bookmarks and persisted display preferences live here;
+// Shared session records, browser-remembered bookmark collections and display preferences live here;
 // page selections and applied filters belong to route search, not this context.
 const WorkspaceContext = stableContext<Workspace | null>('workspace', null);
 export function WorkspaceProvider({ children }: { children: ReactNode }) {
@@ -23,7 +27,34 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
   // Any loaded part supersedes the Start seed, not just a complete all-level load.
   const baseWords = words.length > 0 ? words : (vocabularySummary?.seedWords ?? words);
   const items = [...baseWords, ...sessionItems];
-  const [saved, setSaved] = useState<string[]>([]);
+  // Bookmark collections (lib/collections.ts): Default first, restored from this browser
+  // after hydration; writes wait for that restore so the empty first render never
+  // overwrites what was saved. A ref mirrors the list so create/import can return the
+  // new collection's ID synchronously to the page that asked for it.
+  const [bookmarkCollections, setBookmarkCollections] = useState<BookmarkCollection[]>(() => restoreCollections(null));
+  const collectionsRef = useRef(bookmarkCollections);
+  const [collectionsLoaded, setCollectionsLoaded] = useState(false);
+  const updateCollections = useCallback((next: BookmarkCollection[]) => { collectionsRef.current = next; setBookmarkCollections(next); }, []);
+  useEffect(() => {
+    let raw: unknown = null;
+    try { const text = localStorage.getItem(COLLECTIONS_STORAGE_KEY); if (text) raw = JSON.parse(text); } catch { /* unavailable or invalid storage starts with an empty Default */ }
+    // Bookmarks made before the restore finished (first moments of a visit) are kept.
+    const early = collectionsRef.current[0]?.itemIds ?? [];
+    let restored = restoreCollections(raw);
+    for (const id of early) if (!restored[0]!.itemIds.includes(id)) restored = toggleCollectionItem(restored, DEFAULT_COLLECTION_ID, id);
+    updateCollections(restored);
+    setCollectionsLoaded(true);
+  }, [updateCollections]);
+  useEffect(() => { if (collectionsLoaded) { try { localStorage.setItem(COLLECTIONS_STORAGE_KEY, JSON.stringify(storedCollections(bookmarkCollections))); } catch { /* storage full or unavailable: keep for this visit */ } } }, [bookmarkCollections, collectionsLoaded]);
+  const saved = useMemo(() => bookmarkCollections[0]?.itemIds ?? [], [bookmarkCollections]);
+  const toggleSaved = useCallback((id: string, collectionId: string = DEFAULT_COLLECTION_ID) => updateCollections(toggleCollectionItem(collectionsRef.current, collectionId, id)), [updateCollections]);
+  const collectionActions = useMemo<CollectionActions>(() => ({
+    create: name => { const id = crypto.randomUUID(); updateCollections(createCollection(collectionsRef.current, id, name)); return id; },
+    rename: (id, name) => updateCollections(renameCollection(collectionsRef.current, id, name)),
+    remove: id => updateCollections(deleteCollection(collectionsRef.current, id)),
+    clear: id => updateCollections(clearCollection(collectionsRef.current, id)),
+    importFile: (file, mode) => { const result = importCollection(collectionsRef.current, file, mode, crypto.randomUUID()); updateCollections(result.collections); return { id: result.id, added: result.added }; },
+  }), [updateCollections]);
   const [revealed, setRevealed] = useState<ReadonlySet<string>>(() => new Set());
   const [preferences, setPreferences] = useState<Preferences>(defaultPreferences);
   const adminAccess = useAdminAccess();
@@ -91,7 +122,7 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
   const vocabularyReady = isVocabularyLoaded();
   const sentencePhrasesReady = isSentencePhrasesLoaded();
   const vocabularySearchWords = vocabularyReady && sentencePhrasesReady ? items : searchWords ? [...searchWords, ...sessionItems].filter(w => includeScript(w.script, preferences.includeTraditional)) : null;
-  return <WorkspaceContext.Provider value={{ items: items.filter(w => includeScript(w.script, preferences.includeTraditional)), addWord: w => setSessionItems(prev => [...prev, w]), saved, toggleSaved: id => setSaved(prev => prev.includes(id) ? prev.filter(x => x !== id) : [...prev, id]), preferences: effectivePreferences, setPreferences, theme, setTheme, catalogVersion, vocabularyVersion, wordFrequencyVersion, vocabularyReady, sentencePhrasesReady, vocabularySummary, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency, vocabularySearchWords, ensureVocabularySearch }}><CardRevealsContext.Provider value={{ revealed, setRevealed }}><DrawingSessionProvider><FlashcardSessionProvider>{children}</FlashcardSessionProvider></DrawingSessionProvider></CardRevealsContext.Provider></WorkspaceContext.Provider>;
+  return <WorkspaceContext.Provider value={{ items: items.filter(w => includeScript(w.script, preferences.includeTraditional)), addWord: w => setSessionItems(prev => [...prev, w]), saved, toggleSaved, bookmarkCollections, collectionActions, preferences: effectivePreferences, setPreferences, theme, setTheme, catalogVersion, vocabularyVersion, wordFrequencyVersion, vocabularyReady, sentencePhrasesReady, vocabularySummary, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency, vocabularySearchWords, ensureVocabularySearch }}><CardRevealsContext.Provider value={{ revealed, setRevealed }}><DrawingSessionProvider><FlashcardSessionProvider>{children}</FlashcardSessionProvider></DrawingSessionProvider></CardRevealsContext.Provider></WorkspaceContext.Provider>;
 }
 export function useWorkspace() { const value = useContext(WorkspaceContext); if (!value) throw new Error('WorkspaceProvider is required'); return value; }
 export function useEnsureVocabulary(levels?: readonly string[]) {

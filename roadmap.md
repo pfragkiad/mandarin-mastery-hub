@@ -1527,3 +1527,9 @@
 - [x] File leading 一/不 words under Tone changes from their recorded reading; word links open that case.
 - [x] Add "The neutral tone" as the fifth Tone changes case.
 - [ ] Admin switch not exercised in the browser (needs the admin code); its filter is unit-tested.
+
+# Bookmark collections
+- [x] Collections page: Default always first, custom collections (create, rename, delete, clear), preview grouped per record type, remembered in this browser.
+- [x] JSON import/export, one file per collection, exact-ID matching with merge / replace / copy on a name clash; unmatched IDs kept and listed.
+- [x] Bookmark menu for the target collection once several collections exist; Flashcards plays Default or a chosen collection.
+- [ ] Not requested yet (owner's decision): Drawing game collection choice; Glyphs/Vocabulary "Saved only" choosing a collection; account sync.

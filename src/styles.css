@@ -7676,3 +7676,48 @@ html:root .record-row-grid .record-row-forms-tiles:is(:hover, :focus-visible) { 
 @container library-record (max-width: 640px) {
   html:root .record-row-grid .record-row-card { column-gap: 6px; }
 }
+
+/* ── Collections page and the bookmark collection menu ─────────────────────────────────
+   The page reuses the library heading, outline buttons, section eyebrows and small cards;
+   only its two-column frame (collection list beside the preview) is its own. The list
+   moves above the preview once the two no longer fit side by side. */
+.collections-page { container: collections / inline-size; }
+.collections-toolbar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+.collections-status { margin-top: 12px; padding: 10px 14px; border: 1px solid var(--border); border-radius: var(--form-radius); font-size: 13px; line-height: 1.5; color: var(--foreground); }
+.collections-status.is-error { border-color: var(--destructive); }
+.collections-layout { display: grid; grid-template-columns: minmax(200px, 260px) minmax(0, 1fr); gap: 28px; margin-top: 22px; align-items: start; }
+.collections-list { display: flex; flex-direction: column; gap: 4px; padding: 8px; border: 1px solid var(--border); border-radius: var(--form-radius); }
+html:root .collections-list-item { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px; align-items: center; justify-content: stretch; width: 100%; height: 40px; padding: 0 10px; font-size: 14px; font-weight: 500; text-align: left; color: var(--foreground); }
+html:root .collections-list-item svg { width: 16px; height: 16px; color: var(--muted-foreground); }
+html:root .collections-list-item.is-current { background: var(--accent); }
+.collections-list-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.collections-list-count, .bookmark-collection-count { font-size: 12px; color: var(--muted-foreground); font-variant-numeric: tabular-nums; }
+.collections-preview { min-width: 0; }
+.collections-preview-head { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: flex-end; justify-content: space-between; }
+.collections-preview-head h2 { font-family: var(--font-display); font-size: 23px; font-weight: 400; overflow-wrap: anywhere; }
+.collections-preview-head p { margin-top: 4px; font-size: 13px; color: var(--muted-foreground); }
+.collections-preview-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.collections-section > .eyebrow { display: flex; align-items: center; gap: 6px; margin-bottom: 14px; }
+.collections-missing { display: grid; gap: 6px; margin-top: 12px; padding: 0; list-style: none; }
+.collections-missing li { display: grid; grid-template-columns: minmax(48px, auto) auto minmax(0, 1fr) auto; gap: 12px; align-items: center; font-size: 13px; }
+.collections-missing code { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--muted-foreground); font-size: 12px; }
+.collections-dialog-form { display: grid; gap: 8px; margin-top: 6px; }
+.collections-dialog-form label { font-size: 13px; font-weight: 500; }
+.collections-dialog-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 10px; }
+.collections-dialog-choices { display: grid; gap: 8px; margin-top: 6px; }
+html:root .collections-dialog-choices > button { height: auto; min-height: 44px; padding: 8px 14px; display: grid; justify-items: start; gap: 2px; text-align: left; white-space: normal; }
+.collections-dialog-choices small { font-size: 12px; font-weight: 400; opacity: 0.8; }
+@container collections (max-width: 760px) {
+  .collections-layout { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .collections-missing li { grid-template-columns: minmax(40px, auto) minmax(0, 1fr) auto; }
+  .collections-missing code { display: none; }
+}
+/* Bookmark menu (several collections): ticks in a fixed column so names stay aligned. */
+html:root .bookmark-collection-menu { min-width: 220px; max-width: min(320px, 90vw); max-height: min(360px, 70vh); overflow-y: auto; }
+.bookmark-collection-menu-title { padding: 4px 10px 2px; font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted-foreground); }
+html:root .bookmark-collection-menu > .bookmark-collection-option { display: grid; grid-template-columns: 16px minmax(0, 1fr) auto; }
+.bookmark-collection-check { display: grid; place-items: center; width: 16px; height: 16px; color: var(--primary); }
+.bookmark-collection-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: left; }
+html:root .bookmark-collection-menu > .bookmark-collection-manage { margin-top: 4px; border-top: 1px solid var(--border); border-radius: 0; color: var(--muted-foreground); }
+/* The small-card wrapper brings its own top rule and spacing; each section already draws one. */
+html:root .collections-page .collections-cards.detail-examples { margin-top: 0; padding-top: 0; border-top: 0; }

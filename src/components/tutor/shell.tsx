@@ -16,7 +16,7 @@ const vocabularySections = [{ label: 'Words', tab: 'word' }, { label: 'Idioms', 
 // glyph, so it sits under Glyphs in the side menu, the header dropdown and the phone tab
 // bar. It is not a catalogue tab, so it keeps its own route and never a `tab` value.
 const finderSection = { key: 'finder', label: 'Hanzi finder', to: '/finder' } as const;
-import { Grid3x3, AudioWaveform, ArrowRightLeft, LayoutGrid, BookOpen, BookText, Settings, Gamepad2, Library, ArrowUpRight, ChevronRight, X, Search, CircleHelp, ArrowRight, Sun, Moon, AudioLines, PanelLeftClose, PanelLeftOpen, MoreHorizontal } from 'lucide-react';
+import { Grid3x3, AudioWaveform, ArrowRightLeft, LayoutGrid, BookOpen, BookText, Settings, Gamepad2, Library, ArrowUpRight, ChevronRight, X, Search, CircleHelp, ArrowRight, Sun, Moon, AudioLines, PanelLeftClose, PanelLeftOpen, MoreHorizontal, Bookmark } from 'lucide-react';
 import { sectionIcons } from '@/lib/section-icons';
 import { NAV_EXPANDED_KEY, NAV_PHONE_MAX, navModeFor, navSizeFor, phoneTabFor, readNavExpanded, type NavSize, type PhoneTab } from '@/lib/nav-layout';
 import { Button } from '@/components/ui/button';
@@ -34,7 +34,7 @@ import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigge
 // small uppercase heading; the icon strip draws it as a thin line.
 // `games` marks a game family: its sub-items are that family's games, and it is
 // the current item on any of those game pages.
-type NavItem = { key: string; to: '/' | '/characters' | '/vocabulary' | GameEntry['to'] | '/pinyin' | '/lessons'; name: string; icon: GameIcon; games?: GameEntry[] };
+type NavItem = { key: string; to: '/' | '/characters' | '/vocabulary' | GameEntry['to'] | '/pinyin' | '/lessons' | '/collections'; name: string; icon: GameIcon; games?: GameEntry[] };
 // Pinyin sounds pages, in menu order; each is its own route and the header dropdown switches them.
 const pinyinSoundPages = [
   { key: 'chart', label: 'Sound chart', to: '/pinyin', icon: Grid3x3 },
@@ -47,6 +47,8 @@ const navSections: { label: string | null; items: NavItem[] }[] = [
   { label: 'Games', items: [
     { key: 'hanzi-games', to: HANZI_GAMES[0]!.to, name: 'Hanzi games', icon: HanziIcon, games: HANZI_GAMES },
     { key: 'pinyin-games', to: PINYIN_GAMES[0]!.to, name: 'Pinyin games', icon: PinyinGamesIcon, games: PINYIN_GAMES },
+    // Bookmark collections (import, export, custom lists) sit beside the games that play them.
+    { key: 'collections', to: '/collections', name: 'Collections', icon: Bookmark },
   ] },
 ];
 const navigation = navSections.flatMap(section => section.items);

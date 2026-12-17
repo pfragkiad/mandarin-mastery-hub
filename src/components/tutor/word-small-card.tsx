@@ -26,8 +26,10 @@ import { RailBookmark } from './record-card-footer';
  * navigation, HSK, frequency and matching-reading audio. Missing matches stay unlinked.
  * Lesson-only marker classes preserve the existing reveal controls, not styling.
  */
-export function WordSmallCard({ word, lessonText, sameLabel, footer }: {
+export function WordSmallCard({ word, lessonText, sameLabel, footer, tab = 'word' }: {
   word: Word | null;
+  /** Vocabulary tab the record lives in; Collections passes 'phrase' / 'idiom' so the link opens the right card. */
+  tab?: 'word' | 'phrase' | 'idiom';
   lessonText?: { hanzi: string; pinyin: string; meaning: string; type: string };
   sameLabel?: string;
   footer?: ReactNode;
@@ -49,16 +51,16 @@ export function WordSmallCard({ word, lessonText, sameLabel, footer }: {
   return <div className={`glyph-usage-example glyph-parent-card small-grid-content${sameLabel ? ' is-exact-glyph' : ''}`}>
     {/* The shared bookmark sits in the header band of the card's right-edge strip (styles.css
         .small-card-bookmark), so the chevron's clickable area starts below the header. */}
-    {word && <RailBookmark className="small-card-bookmark" hanzi={hanzi} bookmarked={saved.includes(word.id)} onBookmark={() => toggleSaved(word.id)}/>}
+    {word && <RailBookmark className="small-card-bookmark" hanzi={hanzi} recordId={word.id} bookmarked={saved.includes(word.id)} onBookmark={() => toggleSaved(word.id)}/>}
     {(word || lessonText?.type || sameLabel) && <ExampleCardMeta identity={<>
       {lessonText?.type && <span className="example-card-topic">{lessonText.type}</span>}
       {hsk && <span className="word-hsk-id hsk-level-pill" title={hsk.title}>{hsk.label}</span>}
       {word && (ranked ? <UsageLabel rank={wordRank(word, source)} source={source} subject={hanzi} rankings={WORD_RANK_SOURCES.map(s => ({ label: s.label, rank: wordRank(word, s.id) }))} note="All meanings and readings of this written word are counted together." compact/> : !hsk && <UsageLabel rank={null} compact/>)}
       {sameLabel && <span className="example-card-topic exact-glyph-label">{sameLabel}</span>}
-    </>} link={word && <Link to="/vocabulary" search={{ tab: 'word', word: word.id }} resetScroll={false} className="detail-arrow-link small-card-target" title={hint} aria-label={hint}><ChevronRight aria-hidden="true"/></Link>}/>}
+    </>} link={word && <Link to="/vocabulary" search={{ tab, word: word.id }} resetScroll={false} className="detail-arrow-link small-card-target" title={hint} aria-label={hint}><ChevronRight aria-hidden="true"/></Link>}/>}
     <DetailExampleReference>
       <span className={`pinyin-character-glyphs word-example-glyphs${lessonText ? ' lesson-hanzi' : ''}`} style={wordTileFit(hanzi).style}>
-        {Array.from(hanzi).map((glyph, index) => own && word ? <SoundExampleGlyph key={index} glyph={glyph} word={own} className={traditional} fallback={<Button asChild variant="ghost" className={`decomposition-glyph ${traditional}`}><Link to="/vocabulary" search={{ tab: 'word', word: word.id }} resetScroll={false} title={hint}><strong lang="zh-CN">{glyph}</strong></Link></Button>}/> : <span key={index} className="decomposition-glyph"><strong lang="zh-CN">{glyph}</strong></span>)}
+        {Array.from(hanzi).map((glyph, index) => own && word ? <SoundExampleGlyph key={index} glyph={glyph} word={own} className={traditional} fallback={<Button asChild variant="ghost" className={`decomposition-glyph ${traditional}`}><Link to="/vocabulary" search={{ tab, word: word.id }} resetScroll={false} title={hint}><strong lang="zh-CN">{glyph}</strong></Link></Button>}/> : <span key={index} className="decomposition-glyph"><strong lang="zh-CN">{glyph}</strong></span>)}
         <CopyHanzi text={hanzi}/>
       </span>
       <span className="glyph-usage-facts">

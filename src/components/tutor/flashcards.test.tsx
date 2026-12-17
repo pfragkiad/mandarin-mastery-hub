@@ -5,16 +5,16 @@ import { playPronunciation } from '@/lib/audio';
 import { FlashcardSessionProvider } from './flashcard-session';
 import { detailTrail } from '@/lib/detail-trail';
 
-const bookmarks = vi.hoisted(() => ({ saved: [] as string[], toggle: vi.fn() }));
+const bookmarks = vi.hoisted(() => ({ saved: [] as string[], toggle: vi.fn(), collections: undefined as { id: string; name: string; itemIds: string[] }[] | undefined }));
 if (typeof globalThis.ResizeObserver === 'undefined') {
   globalThis.ResizeObserver = class { observe() {} unobserve() {} disconnect() {} };
 }
-beforeEach(() => { bookmarks.saved = []; bookmarks.toggle.mockReset(); bookmarks.toggle.mockImplementation((id: string) => bookmarks.saved.push(id)); });
+beforeEach(() => { bookmarks.saved = []; bookmarks.collections = undefined; bookmarks.toggle.mockReset(); bookmarks.toggle.mockImplementation((id: string) => bookmarks.saved.push(id)); });
 const numbers = ['二', '三', '四', '五', '六', '七', '八', '九', '十', '百', '千'].map((hanzi, i) => ({ id: `number-${i}`, hanzi, pinyin: `èr-${i}`, meaning: `number ${i}`, collection: 'Numbers', level: 'Level 1' }));
 // Match the real workspace's stable imported items: a fresh array on every
 // render repeatedly retriggers the course-deck effect's empty-state update.
 const workspaceItems = [{ id: 'hello', hanzi: '你好', pinyin: 'nǐ hǎo', meaning: 'hello', collection: 'Greetings', level: 'Level 1', audio: { url: 'https://example.com/hello.mp3', source: 'Test', license: 'Test' } }, ...numbers, { id: 'phrase-1', hanzi: '你好吗', pinyin: 'nǐ hǎo ma', meaning: 'how are you', collection: 'Greetings', level: 'Level 1', entryKind: 'phrase' }];
-vi.mock('./workspace', () => ({ useWorkspace: () => ({ items: workspaceItems, saved: bookmarks.saved, toggleSaved: bookmarks.toggle, preferences: { includeTraditional: false }, catalogVersion: 1 }) }));
+vi.mock('./workspace', () => ({ useWorkspace: () => ({ items: workspaceItems, saved: bookmarks.saved, toggleSaved: bookmarks.toggle, ...(bookmarks.collections ? { bookmarkCollections: bookmarks.collections } : {}), preferences: { includeTraditional: false }, catalogVersion: 1 }) }));
 vi.mock('@/lib/audio', async importOriginal => ({ ...await importOriginal<typeof import('@/lib/audio')>(), playPronunciation: vi.fn() }));
 // The fixture's collections are not in the real taxonomy, so the shared facet helper lists them from the fixture (other facets stay real).
 vi.mock('@/lib/mandarin', async importOriginal => { const real = await importOriginal<typeof import('@/lib/mandarin')>(); const fixtureCollections = (items: { collection: string }[]) => ['Greetings', 'Numbers'].filter(name => items.some(w => w.collection === name)); return { ...real, collections: ['Greetings', 'Numbers'], collectionOptions: fixtureCollections, vocabularyFacetOptions: (items: Parameters<typeof real.vocabularyFacetOptions>[0], selection: Parameters<typeof real.vocabularyFacetOptions>[1]) => { const facets = real.vocabularyFacetOptions(items, selection); const inOthers = items.filter(w => (selection.level === 'All levels' || w.level === selection.level) && (selection.pos === 'All types' || real.partOfSpeechList(w).includes(selection.pos))); const listed = fixtureCollections(inOthers); return { ...facets, collections: selection.collection === 'All collections' || listed.includes(selection.collection) ? listed : [...listed, selection.collection] }; }, speak: vi.fn() }; });
@@ -149,6 +149,19 @@ describe('Saved deck', () => {
     expect(screen.getByRole('button', { name: /Saved collection · Chinese → English · 1 card/ })).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Flip card' }));
     expect(screen.getByText('hello', { selector: '[aria-hidden="false"] .flash-word' })).toBeInTheDocument();
+  });
+
+  it('deals the chosen bookmark collection, and Default when none is chosen', async () => {
+    bookmarks.saved = ['hello'];
+    bookmarks.collections = [{ id: 'default', name: 'Default', itemIds: ['hello'] }, { id: 'travel', name: 'Travel', itemIds: ['number-0', 'number-1'] }];
+    const view = render(<FlashcardsPage category="Saved" savedCollection="travel" />);
+    expect(await screen.findByRole('button', { name: 'Start · 2 cards' })).toBeInTheDocument();
+    expect(screen.getByRole('combobox', { name: 'Collection' })).toHaveTextContent('Travel (2)');
+    view.unmount();
+    // An unknown collection (deleted, or a link from another browser) falls back to Default.
+    render(<FlashcardsPage category="Saved" savedCollection="missing" />);
+    expect(await screen.findByRole('button', { name: 'Start · 1 card' })).toBeInTheDocument();
+    expect(screen.getByRole('combobox', { name: 'Collection' })).toHaveTextContent('Default (1)');
   });
 });
 

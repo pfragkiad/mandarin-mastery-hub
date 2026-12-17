@@ -1,7 +1,7 @@
 import { Link } from '@tanstack/react-router';
 import { ChevronRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import type { LibraryEntry } from '@/lib/character-library';
+import { savedGlyphDestination, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
 import { glyphRadicalLinks } from '@/lib/glyph-presentation';
 import { glyphLead } from '@/lib/vocabulary-meaning';
 import { openDetailsHint } from '@/lib/tile-hints';
@@ -40,7 +40,7 @@ import { RailBookmark } from './record-card-footer';
  *  `entry`; only the simplified form's rank is shown (owner rule: the traditional rank stays
  *  in its details); the reading, speaker and meaning line are `entry`'s and serve them all. */
 const NO_PARTNERS: LibraryEntry[] = [];
-export function CharacterSmallCard({ entry, kind, sameLabel, headerNote, masked = false, navigable = true, className = '', partners = NO_PARTNERS }: { entry: LibraryEntry; kind: 'Characters' | 'Components'; sameLabel?: string | undefined; headerNote?: string | undefined; masked?: boolean; navigable?: boolean; className?: string; partners?: LibraryEntry[] }) {
+export function CharacterSmallCard({ entry, kind, sameLabel, headerNote, masked = false, navigable = true, className = '', partners = NO_PARTNERS }: { entry: LibraryEntry; kind: LibraryKind; sameLabel?: string | undefined; headerNote?: string | undefined; masked?: boolean; navigable?: boolean; className?: string; partners?: LibraryEntry[] }) {
   const { preferences, saved, toggleSaved } = useWorkspace();
   const forms = [entry, ...partners];
   // Characters follow the Preferences rank source; Components only have written exposure ranks.
@@ -58,17 +58,18 @@ export function CharacterSmallCard({ entry, kind, sameLabel, headerNote, masked 
   const tile = (form: LibraryEntry) => {
     const ink = inkOf(form);
     const formHint = openDetailsHint(form.hanzi, kind);
-    const stamp = masked ? null : <TileStampHint radicals={glyphRadicalLinks(form.hanzi).map(radical => radical.number)} traditional={form.script === 'Traditional'} glyph={form.hanzi} kind={kind}/>;
+    // Strokes carry no radical or script stamp.
+    const stamp = masked || kind === 'Strokes' ? null : <TileStampHint radicals={glyphRadicalLinks(form.hanzi).map(radical => radical.number)} traditional={form.script === 'Traditional'} glyph={form.hanzi} kind={kind}/>;
     return <SoundExampleGlyph key={form.id} glyph={form.hanzi} className={ink.trim()} copy stamp={stamp} fallback={!navigable ? <span className={`decomposition-glyph${ink}`}><strong lang="zh-CN">{form.hanzi}</strong><CopyHanzi text={form.hanzi}/>{stamp}</span> : <Button asChild variant="ghost" className={`decomposition-glyph${ink}`}><Link to="/characters" search={{ tab: kind, id: form.id }} resetScroll={false} title={formHint} aria-label={formHint}><strong lang="zh-CN">{form.hanzi}</strong><CopyHanzi text={form.hanzi}/>{stamp}</Link></Button>}/>;
   };
   return <div className={`glyph-usage-example glyph-parent-card small-grid-content${sameLabel ? ' is-exact-glyph' : ''}${masked ? ' is-masked' : ''}${className ? ` ${className}` : ''}`}>
     {/* The shared bookmark occupies the header band of the right-edge navigation strip
         (styles.css .small-card-bookmark); the chevron's area starts below the header.
         Recall masks the glyph and the selector row has no strip, so neither gets one. */}
-    {!masked && navigable && <RailBookmark className="small-card-bookmark" hanzi={entry.hanzi} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)}/>}
+    {!masked && navigable && <RailBookmark className="small-card-bookmark" hanzi={entry.hanzi} recordId={entry.id} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)}/>}
     <ExampleCardMeta
       identity={<><UsageLabel rank={rank} kind={kind} source={rankSource} glyph={ranked.hanzi} includeTraditional={preferences.includeTraditional} compact/>{sameLabel && <span className="example-card-topic exact-glyph-label">{sameLabel}</span>}{headerNote && <span className="example-card-topic"><span aria-hidden="true">· </span>{headerNote}</span>}</>}
-      link={masked || !navigable ? undefined : <Link to="/characters" search={{ tab: kind, id: entry.id }} resetScroll={false} className="detail-arrow-link small-card-target" title={hint} aria-label={hint}><ChevronRight aria-hidden="true"/></Link>}/>
+      link={masked || !navigable ? undefined : <Link to="/characters" search={entry.radicalVariant ? savedGlyphDestination(entry) : { tab: kind, id: entry.id }} resetScroll={false} className="detail-arrow-link small-card-target" title={hint} aria-label={hint}><ChevronRight aria-hidden="true"/></Link>}/>
     <DetailExampleReference>
       {masked
         ? <span className="decomposition-glyph small-card-masked-glyph" aria-hidden="true"><strong lang="zh-CN" className="is-blurred">{entry.hanzi}</strong></span>

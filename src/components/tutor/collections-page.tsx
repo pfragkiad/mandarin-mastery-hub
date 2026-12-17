@@ -1,0 +1,224 @@
+import { useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react';
+import { Link } from '@tanstack/react-router';
+import { Bookmark, Download, FolderPlus, Pencil, Trash2, Upload, Eraser, CircleHelp } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import { Input } from '@/components/ui/input';
+import { Dialog, DialogContent, DialogDescription, DialogTitle } from '@/components/ui/dialog';
+import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle } from '@/components/ui/alert-dialog';
+import { COLLECTION_FILE_MAX_BYTES, collectionFile, collectionFileName, DEFAULT_COLLECTION_ID, importTarget, parseCollectionFile, type BookmarkCollection, type CollectionFileItem, type CollectionItemInfo, type ImportMode } from '@/lib/collections';
+import { deliverFile, downloadBlob } from '@/lib/download-file';
+import { savedGlyphEntry, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
+import { loadIdioms } from '@/lib/idioms';
+import { vocabularyKind, type Word } from '@/lib/mandarin';
+import { sectionIcons } from '@/lib/section-icons';
+import { FlashcardsIcon } from './game-catalog';
+import { useWorkspace } from './workspace';
+import { WordSmallCard } from './word-small-card';
+import { CharacterSmallCard } from './character-small-card';
+import { ExpandableCharacterGrid } from './expandable-character-grid';
+import { SentenceHints } from './sentence-section';
+
+/**
+ * Collections: the manager for bookmark collections (lib/collections.ts).
+ *
+ * Left: every collection, Default always first, with its item count and "New collection".
+ * Right: the selected collection's actions (rename, export, clear/delete, play) and a preview
+ * of its cards grouped by record type, using the same small cards as the "In a …" sections.
+ * Top: Import JSON (one or several files, one collection per file) and Export all.
+ *
+ * Inputs: `selected` is the collection ID from the URL (unknown or absent = Default);
+ * `onSelect` writes it back, so Back/Forward restore the selection.
+ * State kept here: the open dialog, files waiting for a merge/replace/copy decision, and the
+ * last import/export status. Collections themselves live in the workspace (browser storage).
+ *
+ * A collection may hold any record, so each ID is resolved against its own library: words
+ * and phrases from Vocabulary, idioms from their separate lazy dataset, glyphs and exact
+ * radical variants from the catalogue. IDs are matched exactly; an ID nothing matches is
+ * listed under "Not in this app" instead of being dropped or guessed at.
+ */
+type GroupName = 'Words' | 'Idioms' | 'Phrases' | 'Characters' | 'Components' | 'Radicals' | 'Strokes';
+const GROUPS: readonly GroupName[] = ['Words', 'Idioms', 'Phrases', 'Characters', 'Components', 'Radicals', 'Strokes'];
+const VOCABULARY_GROUP = { word: 'Words', idiom: 'Idioms', phrase: 'Phrases' } as const;
+const VOCABULARY_TAB = { Words: 'word', Idioms: 'idiom', Phrases: 'phrase' } as const;
+type Resolved = { id: string; group: GroupName; hanzi: string; word?: Word; entry?: LibraryEntry };
+type NameDialog = { mode: 'create' } | { mode: 'rename'; id: string; name: string };
+type Confirm = { action: 'delete' | 'clear'; id: string; name: string; count: number };
+type PendingImport = { fileName: string; name: string; items: CollectionFileItem[] };
+
+const glyphKind = (id: string): LibraryKind | undefined => (['Characters', 'Components', 'Radicals', 'Strokes'] as const).find(kind => id.startsWith(`${kind}:`));
+const plural = (count: number, word: string) => `${count.toLocaleString('en-US')} ${word}${count === 1 ? '' : 's'}`;
+
+export function CollectionsPage({ selected, onSelect }: { selected?: string | undefined; onSelect: (id: string | undefined, replace?: boolean) => void }) {
+  const { bookmarkCollections, collectionActions, toggleSaved, items, catalogVersion, vocabularyReady, sentencePhrasesReady, ensureVocabulary, ensureSentencePhrases } = useWorkspace();
+  const [idioms, setIdioms] = useState<Word[] | null>(null);
+  const [nameDialog, setNameDialog] = useState<NameDialog | null>(null);
+  const [draftName, setDraftName] = useState('');
+  const [confirm, setConfirm] = useState<Confirm | null>(null);
+  const [pending, setPending] = useState<PendingImport[]>([]);
+  const [status, setStatus] = useState<{ tone: 'ok' | 'error'; lines: string[] } | null>(null);
+  const fileInput = useRef<HTMLInputElement>(null);
+
+  // A collection can hold any record, so every library it may point into is loaded here.
+  useEffect(() => { ensureVocabulary(); ensureSentencePhrases(); }, [ensureVocabulary, ensureSentencePhrases]);
+  useEffect(() => { let alive = true; void loadIdioms().then(({ words }) => { if (alive) setIdioms(words); }).catch(() => { if (alive) setIdioms([]); }); return () => { alive = false; }; }, []);
+  const librariesReady = vocabularyReady && sentencePhrasesReady && idioms !== null && catalogVersion > 0;
+
+  const vocabulary = useMemo(() => new Map([...items, ...(idioms ?? [])].map(word => [word.id, word] as const)), [items, idioms]);
+  // Exact-ID lookup only. `catalogVersion` is read so a late catalogue load re-resolves glyphs.
+  const resolve = useMemo(() => (id: string): Resolved | undefined => {
+    const kind = glyphKind(id);
+    if (kind) { const entry = catalogVersion >= 0 ? savedGlyphEntry(id) : undefined; return entry ? { id, group: kind, hanzi: entry.hanzi, entry } : undefined; }
+    const word = vocabulary.get(id);
+    return word ? { id, group: VOCABULARY_GROUP[vocabularyKind(word)], hanzi: word.hanzi, word } : undefined;
+  }, [vocabulary, catalogVersion]);
+  const describe = (id: string): CollectionItemInfo | undefined => { const found = resolve(id); return found ? { kind: found.group, hanzi: found.hanzi } : undefined; };
+
+  const current = bookmarkCollections.find(collection => collection.id === selected) ?? bookmarkCollections[0]!;
+  const isDefault = current.id === DEFAULT_COLLECTION_ID;
+  const { groups, missing } = useMemo(() => {
+    const byGroup = new Map<GroupName, Resolved[]>();
+    const unmatched: string[] = [];
+    for (const id of current.itemIds) { const found = resolve(id); if (found) byGroup.set(found.group, [...(byGroup.get(found.group) ?? []), found]); else unmatched.push(id); }
+    return { groups: GROUPS.flatMap(group => byGroup.has(group) ? [{ group, records: byGroup.get(group)! }] : []), missing: unmatched };
+  }, [current.itemIds, resolve]);
+
+  const exportOne = (collection: BookmarkCollection) => {
+    const blob = new Blob([`${JSON.stringify(collectionFile(collection, describe), null, 2)}\n`], { type: 'application/json' });
+    void deliverFile(blob, collectionFileName(collection.name));
+    setStatus({ tone: 'ok', lines: [`Exported “${collection.name}” (${plural(collection.itemIds.length, 'item')}).`] });
+  };
+  // One file per collection; plain downloads so the browser can save several in a row.
+  const exportAll = () => {
+    bookmarkCollections.forEach((collection, index) => {
+      const blob = new Blob([`${JSON.stringify(collectionFile(collection, describe), null, 2)}\n`], { type: 'application/json' });
+      setTimeout(() => downloadBlob(blob, collectionFileName(collection.name)), index * 250);
+    });
+    setStatus({ tone: 'ok', lines: [`Exported ${plural(bookmarkCollections.length, 'collection')}, one file each.`] });
+  };
+
+  const applyImport = (file: PendingImport, mode: ImportMode): string => {
+    const result = collectionActions.importFile(file, mode);
+    const unmatched = librariesReady ? file.items.filter(item => !resolve(item.id)).length : 0;
+    onSelect(result.id === DEFAULT_COLLECTION_ID ? undefined : result.id);
+    return `${file.fileName}: ${plural(result.added, 'item')} added${mode === 'replace' ? ' (replaced the old list)' : ''}${unmatched ? `, ${unmatched.toLocaleString('en-US')} not found in this app (kept)` : ''}.`;
+  };
+  const readFiles = async (files: FileList | null) => {
+    if (!files?.length) return;
+    const lines: string[] = [];
+    const conflicts: PendingImport[] = [];
+    let failed = false;
+    for (const file of Array.from(files)) {
+      if (file.size > COLLECTION_FILE_MAX_BYTES) { lines.push(`${file.name}: too large to be a collection file.`); failed = true; continue; }
+      const parsed = parseCollectionFile(await file.text());
+      if (!parsed.ok) { lines.push(`${file.name}: ${parsed.error}`); failed = true; continue; }
+      const next = { fileName: file.name, name: parsed.name, items: parsed.items };
+      // A same-named collection needs the learner's decision; anything else is simply added.
+      if (importTarget(bookmarkCollections, parsed.name) || conflicts.some(other => other.name.toLowerCase() === parsed.name.toLowerCase())) conflicts.push(next);
+      else lines.push(applyImport(next, 'copy'));
+    }
+    if (fileInput.current) fileInput.current.value = '';
+    setPending(conflicts);
+    setStatus(lines.length ? { tone: failed ? 'error' : 'ok', lines } : null);
+  };
+  const decide = (mode: ImportMode) => {
+    const [file, ...rest] = pending;
+    if (!file) return;
+    const line = applyImport(file, mode);
+    setPending(rest);
+    setStatus(previous => ({ tone: previous?.tone ?? 'ok', lines: [...(previous?.lines ?? []), line] }));
+  };
+
+  const openCreate = () => { setDraftName(''); setNameDialog({ mode: 'create' }); };
+  const openRename = () => { setDraftName(current.name); setNameDialog({ mode: 'rename', id: current.id, name: current.name }); };
+  const submitName = (event: FormEvent) => {
+    event.preventDefault();
+    if (!nameDialog || !draftName.trim()) return;
+    if (nameDialog.mode === 'create') onSelect(collectionActions.create(draftName));
+    else collectionActions.rename(nameDialog.id, draftName);
+    setNameDialog(null);
+  };
+  const runConfirm = () => {
+    if (!confirm) return;
+    if (confirm.action === 'delete') { collectionActions.remove(confirm.id); onSelect(undefined, true); }
+    else collectionActions.clear(confirm.id);
+    setConfirm(null);
+  };
+
+  const conflict = pending[0];
+  const section = (label: string, count: number, icon: ReactNode, children: ReactNode) => <section key={label} className="glyph-usage-section collections-section" aria-label={label}>
+    <h3 className="eyebrow">{icon}{`${label} (${count.toLocaleString('en-US')})`.toUpperCase()}</h3>{children}
+  </section>;
+
+  return <div className="page-enter library-page collections-page">
+    <div className="page-heading library-heading has-heading-mark"><div><div className="eyebrow">SAVE · GROUP · SHARE</div><h1>Collections</h1><p>Your bookmarks, grouped your way. Each collection can be exported to its own file and imported on another device.</p></div>{/* Decorative title mark, as on Glyphs (汉字). */}<span className="heading-hanzi" lang="zh-CN" aria-hidden="true">收藏<span>shōu cáng</span></span></div>
+    <div className="collections-toolbar">
+      <Button variant="outline" size="sm" onClick={openCreate}><FolderPlus aria-hidden="true"/>New collection</Button>
+      <Button variant="outline" size="sm" onClick={() => fileInput.current?.click()}><Upload aria-hidden="true"/>Import JSON</Button>
+      <Button variant="outline" size="sm" onClick={exportAll}><Download aria-hidden="true"/>Export all</Button>
+      <input ref={fileInput} type="file" accept="application/json,.json" multiple hidden aria-label="Collection files to import" onChange={event => { void readFiles(event.target.files); }}/>
+    </div>
+    <p className="library-source-note">Remembered in this browser only · export a collection to keep a copy or move it to another device</p>
+    {status && <div className={`collections-status${status.tone === 'error' ? ' is-error' : ''}`} role={status.tone === 'error' ? 'alert' : 'status'}>{status.lines.map((line, index) => <p key={index}>{line}</p>)}</div>}
+
+    <div className="collections-layout">
+      <nav className="collections-list" aria-label="Collections">
+        {bookmarkCollections.map(collection => <Button key={collection.id} variant="ghost" className={`collections-list-item${collection.id === current.id ? ' is-current' : ''}`} aria-current={collection.id === current.id ? 'true' : undefined} onClick={() => onSelect(collection.id === DEFAULT_COLLECTION_ID ? undefined : collection.id)}>
+          <Bookmark aria-hidden="true" className={collection.id === current.id ? 'bookmark-saved' : ''}/><span className="collections-list-name">{collection.name}</span><span className="collections-list-count">{collection.itemIds.length.toLocaleString('en-US')}</span>
+        </Button>)}
+      </nav>
+
+      <div className="collections-preview">
+        <div className="collections-preview-head">
+          <div><h2>{current.name}</h2><p>{plural(current.itemIds.length, 'item')}{isDefault ? ' · the collection every bookmark goes to first' : ''}</p></div>
+          <div className="collections-preview-actions">
+            {current.itemIds.length > 0 && <Button asChild variant="outline" size="sm"><Link to="/flashcards" search={{ category: 'Saved', ...(isDefault ? {} : { savedCollection: current.id }) }} title={`Practise “${current.name}” with flashcards`}><FlashcardsIcon/>Play Flashcards</Link></Button>}
+            <Button variant="outline" size="sm" onClick={() => exportOne(current)}><Download aria-hidden="true"/>Export JSON</Button>
+            {!isDefault && <Button variant="outline" size="sm" onClick={openRename}><Pencil aria-hidden="true"/>Rename</Button>}
+            {isDefault
+              ? <Button variant="outline" size="sm" disabled={!current.itemIds.length} onClick={() => setConfirm({ action: 'clear', id: current.id, name: current.name, count: current.itemIds.length })}><Eraser aria-hidden="true"/>Clear</Button>
+              : <Button variant="outline" size="sm" onClick={() => setConfirm({ action: 'delete', id: current.id, name: current.name, count: current.itemIds.length })}><Trash2 aria-hidden="true"/>Delete</Button>}
+          </div>
+        </div>
+
+        {!current.itemIds.length && <section className="glyph-usage-section collections-section" aria-label="Cards"><h3 className="eyebrow"><Bookmark size={13} aria-hidden="true"/>CARDS (0)</h3><p className="library-note">Nothing in this collection yet. Use the bookmark on any card to add it{bookmarkCollections.length > 1 ? ' and pick this collection' : ''}, or import a collection file.</p></section>}
+        {/* The wrapper classes are the ones the Sound chart and Tone pairs use to give small
+            cards their detail-card look (border, tile size, header band) outside a detail card. */}
+        <SentenceHints backLabel="Collections"><div className="pinyin-characters detail-examples collections-cards">
+          {groups.map(({ group, records }) => { const Icon = sectionIcons[group]; return section(group, records.length, <Icon size={13} aria-hidden="true"/>,
+            <ExpandableCharacterGrid key={`${current.id}:${group}`} initialCount={12} label={`All ${group.toLowerCase()} in ${current.name}`} cards={records.map(record => record.word
+              ? <WordSmallCard key={record.id} word={record.word} tab={VOCABULARY_TAB[group as keyof typeof VOCABULARY_TAB]}/>
+              : <CharacterSmallCard key={record.id} entry={record.entry!} kind={group as LibraryKind}/>)}/>); })}
+        </div></SentenceHints>
+        {/* Unmatched IDs: while libraries load they may still resolve, so say that instead. */}
+        {missing.length > 0 && section(librariesReady ? 'Not in this app' : 'Loading', missing.length, <CircleHelp size={13} aria-hidden="true"/>, librariesReady
+          ? <><p className="library-note">These saved items have no matching card here (for example hidden Traditional forms, or records from another version). They stay in the collection and in its exported file.</p>
+            <ul className="collections-missing">{missing.map(id => { const info = current.info?.[id]; return <li key={id}><span lang="zh-CN">{info?.hanzi || '—'}</span><span>{info?.kind || 'Unknown type'}</span><code>{id}</code><Button variant="ghost" size="sm" onClick={() => toggleSaved(id, current.id)} aria-label={`Remove ${info?.hanzi || id} from ${current.name}`}>Remove</Button></li>; })}</ul></>
+          : <p className="library-note">Loading the cards for {plural(missing.length, 'item')}…</p>)}
+      </div>
+    </div>
+
+    <Dialog open={nameDialog !== null} onOpenChange={open => { if (!open) setNameDialog(null); }}><DialogContent className="collections-dialog">
+      <DialogTitle>{nameDialog?.mode === 'rename' ? 'Rename collection' : 'New collection'}</DialogTitle>
+      <DialogDescription>{nameDialog?.mode === 'rename' ? `Give “${nameDialog.name}” a new name.` : 'Name the collection; then add cards to it from any bookmark.'}</DialogDescription>
+      <form onSubmit={submitName} className="collections-dialog-form"><label htmlFor="collection-name">Collection name</label><Input id="collection-name" autoFocus maxLength={60} value={draftName} onChange={event => setDraftName(event.target.value)} placeholder="e.g. Travel words"/>
+        <div className="collections-dialog-actions"><Button type="button" variant="outline" onClick={() => setNameDialog(null)}>Cancel</Button><Button type="submit" disabled={!draftName.trim()}>{nameDialog?.mode === 'rename' ? 'Rename' : 'Create'}</Button></div></form>
+    </DialogContent></Dialog>
+
+    <Dialog open={Boolean(conflict)} onOpenChange={open => { if (!open) setPending(rest => rest.slice(1)); }}><DialogContent className="collections-dialog">
+      <DialogTitle>“{conflict?.name}” already exists</DialogTitle>
+      <DialogDescription>{conflict?.fileName} holds {plural(conflict?.items.length ?? 0, 'item')}. Choose what to do with the collection you already have.</DialogDescription>
+      <div className="collections-dialog-choices">
+        <Button onClick={() => decide('merge')}>Merge<small>Add the new items, keep the old ones</small></Button>
+        <Button variant="outline" onClick={() => decide('replace')}>Replace<small>Keep only the file's items</small></Button>
+        <Button variant="outline" onClick={() => decide('copy')}>Import as a copy<small>Keep both, under a new name</small></Button>
+        <Button variant="ghost" onClick={() => setPending(rest => rest.slice(1))}>Skip this file</Button>
+      </div>
+    </DialogContent></Dialog>
+
+    <AlertDialog open={confirm !== null} onOpenChange={open => { if (!open) setConfirm(null); }}><AlertDialogContent>
+      <AlertDialogHeader><AlertDialogTitle>{confirm?.action === 'delete' ? `Delete “${confirm.name}”?` : `Clear “${confirm?.name}”?`}</AlertDialogTitle>
+        <AlertDialogDescription>{confirm?.action === 'delete' ? `The collection and its ${plural(confirm.count, 'bookmark')} will be removed from this browser.` : `All ${plural(confirm?.count ?? 0, 'bookmark')} will be removed from this collection.`} The cards themselves are not affected. Export it first if you want a copy.</AlertDialogDescription></AlertDialogHeader>
+      <AlertDialogFooter><AlertDialogCancel>Cancel</AlertDialogCancel><AlertDialogAction onClick={runConfirm}>{confirm?.action === 'delete' ? 'Delete' : 'Clear'}</AlertDialogAction></AlertDialogFooter>
+    </AlertDialogContent></AlertDialog>
+  </div>;
+}

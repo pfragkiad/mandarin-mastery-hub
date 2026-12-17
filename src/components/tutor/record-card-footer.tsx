@@ -1,5 +1,7 @@
-import { TextQuote, ArrowUpRight, Bookmark, ScanSearch } from 'lucide-react';
-import { useRef } from 'react';
+import { TextQuote, ArrowUpRight, Bookmark, Check, ScanSearch, Settings2 } from 'lucide-react';
+import { useRef, useState } from 'react';
+import { Popover, PopoverAnchor, PopoverContent } from '@/components/ui/popover';
+import { useWorkspace } from './workspace';
 import { ExpertPracticeIcon, PracticeIcon } from './practice-icons';
 import { useRailHanziTop } from './use-rail-hanzi-top';
 import { requestDetailSectionScroll } from '@/lib/detail-section-scroll';
@@ -45,34 +47,92 @@ export function bookmarkHint(bookmarked: boolean) {
   return bookmarked ? 'Remove bookmark' : 'Bookmark · add to study list';
 }
 
+/** The workspace when a provider is mounted; small isolated renders (and tests) have none
+ *  and simply keep the plain one-click toggle. */
+function useOptionalWorkspace() { try { return useWorkspace(); } catch { return null; } }
+
+/**
+ * Collection target for one bookmark button, shared by every bookmark in the app.
+ *
+ * With only the Default collection the button is the plain one-click toggle it always was:
+ * the caller's own `bookmarked` / `onBookmark` pass straight through. Once the learner has
+ * more collections (and the caller names the exact `recordId`), the same button instead opens
+ * a small menu listing Default first, then the others, each ticked when it holds this record;
+ * the icon reads as filled while any collection holds it.
+ *
+ * Returns the state, hint and accessible name the button should show, extra menu attributes
+ * to spread on it, and `wrap`, which anchors the menu to the button. The menu is anchored
+ * (not a Radix trigger) and toggled from `onBookmark`, so in-card buttons that must swallow
+ * their click (TileBookmark) work the same way as ordinary ones.
+ */
+export function useBookmarkTarget(recordId: string | undefined, bookmarked: boolean, onBookmark: () => void, hanzi = '') {
+  const workspace = useOptionalWorkspace();
+  const [open, setOpen] = useState(false);
+  const collections = workspace?.bookmarkCollections;
+  if (!workspace || !recordId || !collections || collections.length < 2) {
+    return { bookmarked, onBookmark, title: bookmarkHint(bookmarked), label: bookmarkLabel(bookmarked, hanzi || undefined), menuProps: {}, wrap: (button: ReactElement) => button };
+  }
+  const held = collections.filter(collection => collection.itemIds.includes(recordId));
+  const inAny = held.length > 0;
+  const where = inAny ? `In ${held.map(collection => collection.name).join(', ')}` : 'Bookmark';
+  return {
+    bookmarked: inAny,
+    onBookmark: () => setOpen(value => !value),
+    title: `${where} · choose collections`,
+    label: `${hanzi ? `${bookmarkLabel(false, hanzi)}: ` : ''}choose collections${inAny ? ` (in ${held.map(collection => collection.name).join(', ')})` : ''}`,
+    menuProps: { 'aria-haspopup': 'menu' as const, 'aria-expanded': open, 'data-bookmark-menu': open ? 'open' : 'closed' },
+    wrap: (button: ReactElement) => <Popover open={open} onOpenChange={setOpen}>
+      <PopoverAnchor asChild>{button}</PopoverAnchor>
+      {/* The menu is portalled but React events still bubble to the card around the button,
+          so activation is stopped here: ticking a collection never opens or reveals a card.
+          A press on the button itself is left to its own toggle instead of closing first. */}
+      <PopoverContent className="record-row-menu bookmark-collection-menu" align="end" role="menu" aria-label={`Collections for ${hanzi || 'this record'}`}
+        onClick={event => event.stopPropagation()} onKeyDown={event => event.stopPropagation()} onPointerDown={event => event.stopPropagation()}
+        onInteractOutside={event => { if ((event.target as Element | null)?.closest?.('[data-bookmark-menu="open"]')) event.preventDefault(); }}>
+        <span className="bookmark-collection-menu-title">Bookmark in</span>
+        {collections.map(collection => {
+          const checked = collection.itemIds.includes(recordId);
+          return <Button key={collection.id} type="button" variant="ghost" role="menuitemcheckbox" aria-checked={checked} className="bookmark-collection-option" onClick={() => workspace.toggleSaved(recordId, collection.id)}>
+            <span className="bookmark-collection-check" aria-hidden="true">{checked && <Check/>}</span><span className="bookmark-collection-name">{collection.name}</span><span className="bookmark-collection-count">{collection.itemIds.length}</span>
+          </Button>;
+        })}
+        <Button asChild variant="ghost" className="bookmark-collection-manage"><Link to="/collections" onClick={() => setOpen(false)}><Settings2 aria-hidden="true"/>Manage collections</Link></Button>
+      </PopoverContent>
+    </Popover>,
+  };
+}
+
 /**
  * Bookmark toggle embedded in a clickable card face (Start's random cards), at the far
  * right of the pinyin line. The face is a real <button>, so like TileSpeaker this is a
  * role="button" span that swallows activation (the card neither opens nor reveals).
  * Inputs: the record's hanzi (for the label), its saved state and the toggle callback.
  */
-export function TileBookmark({ hanzi, bookmarked, onBookmark }: { hanzi: string; bookmarked: boolean; onBookmark: () => void }) {
+export function TileBookmark({ hanzi, bookmarked, onBookmark, recordId }: { hanzi: string; bookmarked: boolean; onBookmark: () => void; /** Exact record ID: enables the collection menu. */ recordId?: string | undefined }) {
+  const target = useBookmarkTarget(recordId, bookmarked, onBookmark, hanzi);
   const activate = (event: SyntheticEvent) => {
     event.stopPropagation();
     event.preventDefault();
-    onBookmark();
+    target.onBookmark();
   };
-  return <span
+  return target.wrap(<span
+    {...target.menuProps}
     role="button"
     tabIndex={0}
-    aria-label={bookmarkLabel(bookmarked, hanzi)}
-    aria-pressed={bookmarked}
-    title={bookmarkHint(bookmarked)}
+    aria-label={target.label}
+    aria-pressed={target.bookmarked}
+    title={target.title}
     className="tile-speaker tile-bookmark"
     onClick={activate}
     onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') activate(event); }}
-  ><Bookmark className={bookmarked ? 'bookmark-saved' : ''}/></span>;
+  ><Bookmark className={target.bookmarked ? 'bookmark-saved' : ''}/></span>);
 }
 
 /** Entry-owned saved state for detail headers; callers retain the exact record/form ID
  * and supply its current state and toggle, independent of navigation or Practice actions. */
-export function DetailBookmark({ hanzi, bookmarked, onBookmark }: { hanzi: string; bookmarked: boolean; onBookmark: () => void }) {
-  return <Button variant="ghost" size="icon" className="card-bookmark-action detail-bookmark-action" title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, hanzi)} aria-pressed={bookmarked} onClick={onBookmark}><Bookmark aria-hidden="true" className={bookmarked ? 'bookmark-saved' : ''}/></Button>;
+export function DetailBookmark({ hanzi, bookmarked, onBookmark, recordId }: { hanzi: string; bookmarked: boolean; onBookmark: () => void; /** Exact record ID: enables the collection menu. */ recordId?: string | undefined }) {
+  const target = useBookmarkTarget(recordId, bookmarked, onBookmark, hanzi);
+  return target.wrap(<Button {...target.menuProps} variant="ghost" size="icon" className="card-bookmark-action detail-bookmark-action" title={target.title} aria-label={target.label} aria-pressed={target.bookmarked} onClick={target.onBookmark}><Bookmark aria-hidden="true" className={target.bookmarked ? 'bookmark-saved' : ''}/></Button>);
 }
 
 export type CardSourceDestination = ({ to: '/vocabulary'; word: string; tab: 'word' | 'phrase' | 'idiom' } | { to: '/characters'; id: string; tab: LibraryKind; variant?: string }) & { examples?: ExampleTab; card?: 'decomposition' | 'etymology' };
@@ -116,16 +176,19 @@ export function CardSourceUnavailable({ label, text, children }: { label: string
  *  `className` lets a surface drop the same toggle into its own slot — small grid cards put
  *  it in the header band of their right-edge strip — without recreating icon, labels or
  *  pressed state. */
-export function RailBookmark({ hanzi, bookmarked, onBookmark, className = '' }: { hanzi: string; bookmarked: boolean; onBookmark: () => void; className?: string }) {
-  return <Button variant="ghost" size="icon" className={`card-bookmark-action card-rail-bookmark${className ? ` ${className}` : ''}`} title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, hanzi)} aria-pressed={bookmarked} onClick={onBookmark}><Bookmark className={bookmarked ? 'bookmark-saved' : ''} aria-hidden="true"/></Button>;
+export function RailBookmark({ hanzi, bookmarked, onBookmark, className = '', recordId }: { hanzi: string; bookmarked: boolean; onBookmark: () => void; className?: string; /** Exact record ID: enables the collection menu once several collections exist. */ recordId?: string | undefined }) {
+  const target = useBookmarkTarget(recordId, bookmarked, onBookmark, hanzi);
+  return target.wrap(<Button {...target.menuProps} variant="ghost" size="icon" className={`card-bookmark-action card-rail-bookmark${className ? ` ${className}` : ''}`} title={target.title} aria-label={target.label} aria-pressed={target.bookmarked} onClick={target.onBookmark}><Bookmark className={target.bookmarked ? 'bookmark-saved' : ''} aria-hidden="true"/></Button>);
 }
 
 /** Right rail: independent bookmark and exact-source section buttons aligned with Hanzi.
  * The rail is always icon-only — its buttons carry a title and an accessible name, never
  * a visible word — so List rows keep their reference actions compact beside the labelled
  * Usage / Trace / Recall / Web column. */
-export function CardSideRail({ hanzi, bookmarked, onBookmark, indicators }: {
+export function CardSideRail({ hanzi, bookmarked, onBookmark, indicators, recordId }: {
   hanzi: string;
+  /** Exact record ID: enables the collection menu once several collections exist. */
+  recordId?: string | undefined;
   bookmarked: boolean;
   onBookmark: () => void;
   indicators?: ReactNode;
@@ -133,7 +196,7 @@ export function CardSideRail({ hanzi, bookmarked, onBookmark, indicators }: {
   const railRef = useRef<HTMLDivElement | null>(null);
   useRailHanziTop(railRef, [hanzi, indicators]);
   return <div className="card-side-rail" ref={railRef}>
-    <RailBookmark hanzi={hanzi} bookmarked={bookmarked} onBookmark={onBookmark}/>
+    <RailBookmark recordId={recordId} hanzi={hanzi} bookmarked={bookmarked} onBookmark={onBookmark}/>
     {indicators && <span className="catalog-card-indicators">{indicators}</span>}
   </div>;
 }

@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as CharactersRouteImport } from './routes/characters'
+import { Route as CollectionsRouteImport } from './routes/collections'
 import { Route as DrawingRouteImport } from './routes/drawing'
 import { Route as FinderRouteImport } from './routes/finder'
 import { Route as FlashcardsRouteImport } from './routes/flashcards'
@@ -36,6 +37,11 @@ const IndexRoute = IndexRouteImport.update({
 const CharactersRoute = CharactersRouteImport.update({
   id: '/characters',
   path: '/characters',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CollectionsRoute = CollectionsRouteImport.update({
+  id: '/collections',
+  path: '/collections',
   getParentRoute: () => rootRouteImport,
 } as any)
 const DrawingRoute = DrawingRouteImport.update({
@@ -122,6 +128,7 @@ const PinyinTypeWhatYouHearRoute = PinyinTypeWhatYouHearRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/characters': typeof CharactersRoute
+  '/collections': typeof CollectionsRoute
   '/drawing': typeof DrawingRoute
   '/finder': typeof FinderRoute
   '/flashcards': typeof FlashcardsRoute
@@ -142,6 +149,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/characters': typeof CharactersRoute
+  '/collections': typeof CollectionsRoute
   '/drawing': typeof DrawingRoute
   '/finder': typeof FinderRoute
   '/flashcards': typeof FlashcardsRoute
@@ -163,6 +171,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/characters': typeof CharactersRoute
+  '/collections': typeof CollectionsRoute
   '/drawing': typeof DrawingRoute
   '/finder': typeof FinderRoute
   '/flashcards': typeof FlashcardsRoute
@@ -185,6 +194,7 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/characters'
+    | '/collections'
     | '/drawing'
     | '/finder'
     | '/flashcards'
@@ -205,6 +215,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/characters'
+    | '/collections'
     | '/drawing'
     | '/finder'
     | '/flashcards'
@@ -225,6 +236,7 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/characters'
+    | '/collections'
     | '/drawing'
     | '/finder'
     | '/flashcards'
@@ -246,6 +258,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   CharactersRoute: typeof CharactersRoute
+  CollectionsRoute: typeof CollectionsRoute
   DrawingRoute: typeof DrawingRoute
   FinderRoute: typeof FinderRoute
   FlashcardsRoute: typeof FlashcardsRoute
@@ -278,6 +291,13 @@ declare module '@tanstack/react-router' {
       path: '/characters'
       fullPath: '/characters'
       preLoaderRoute: typeof CharactersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/collections': {
+      id: '/collections'
+      path: '/collections'
+      fullPath: '/collections'
+      preLoaderRoute: typeof CollectionsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/drawing': {
@@ -398,6 +418,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   CharactersRoute: CharactersRoute,
+  CollectionsRoute: CollectionsRoute,
   DrawingRoute: DrawingRoute,
   FinderRoute: FinderRoute,
   FlashcardsRoute: FlashcardsRoute,

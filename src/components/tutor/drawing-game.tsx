@@ -525,7 +525,7 @@ export function DrawingGamePage({
                   <MeaningText text={prompt.meaning} />
                 </span>
                 <ReviewReason reason={reasons.get(entry.id) ?? "passed"} />
-                <TileBookmark hanzi={prompt.hanzi} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)} />
+                <TileBookmark recordId={entry.id} hanzi={prompt.hanzi} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)} />
               </MissedTick>
             );
           })}
