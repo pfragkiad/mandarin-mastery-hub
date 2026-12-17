@@ -707,12 +707,12 @@ html:root .glyph-usage-example > .small-card-bookmark:focus-visible { background
 html:root .glyph-usage-example > .small-card-bookmark svg { width: 16px; height: 16px; }
 /* Small record cards use the owner's round-button mockup, not a full-height strip.
    Keep the existing 56px text reservation and the bookmark's header band unchanged;
-   centre the circle in the remaining body so it never covers the bookmark. Lesson
+   centre the circle on the measured Hanzi tile row, independently of footers. Lesson
    index/link strips above remain independent of these shared record cards. */
 .glyph-usage-example .example-card-meta > .detail-arrow-link.small-card-target {
   position: absolute;
   right: 4px;
-  top: calc(50% + var(--small-card-head-band, 0px) / 2);
+  top: var(--small-card-tile-center, calc(50% + var(--small-card-head-band, 0px) / 2));
   bottom: auto;
   width: 44px;
   height: 44px;
