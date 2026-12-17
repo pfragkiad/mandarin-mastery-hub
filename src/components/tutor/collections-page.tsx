@@ -1,15 +1,17 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { Link } from '@tanstack/react-router';
-import { Bookmark, Copy, Download, FolderPlus, Layers, Merge, Pencil, Printer, Trash2, Upload, Eraser, CircleHelp } from 'lucide-react';
+import { Bookmark, Copy, Download, FolderPlus, Layers, Merge, Pencil, Printer, Trash2, Upload, Eraser, CircleHelp, ListPlus } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
+import { Textarea } from '@/components/ui/textarea';
 import { Checkbox } from '@/components/ui/checkbox';
 import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from '@/components/ui/dialog';
 import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle } from '@/components/ui/alert-dialog';
 import { COLLECTION_FILE_MAX_BYTES, collectionFile, collectionFileName, DEFAULT_COLLECTION_ID, importTarget, parseCollectionFile, uniqueCollectionName, type BookmarkCollection, type CollectionFileItem, type CollectionItemInfo, type ImportMode } from '@/lib/collections';
 import { deliverFile, downloadBlob } from '@/lib/download-file';
-import { savedGlyphEntry, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
+import { libraryEntries, savedGlyphEntry, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
+import { HANZI_LIST_MODES, parseHanziList, resolveHanziList, type HanziListKind, type HanziListMode } from '@/lib/hanzi-list';
 import { loadIdioms } from '@/lib/idioms';
 import { vocabularyKind, type Word } from '@/lib/mandarin';
 import { sectionIcons } from '@/lib/section-icons';
@@ -34,7 +36,9 @@ import type { SheetGroup } from '@/lib/collection-sheet';
  * cards as the "In a …" sections; Merge combines it with other collections, into itself or
  * into a new collection, without changing the collections it reads from; Print lays the
  * cards out as a paper practice sheet with its solution (collection-print.tsx).
- * Top: Import JSON (one or several files, one collection per file) and Export all.
+ * Top: Load characters/words (a plain Hanzi list, one entry per line, pasted or from a
+ * .txt/.csv file; each line becomes its most advanced card — lib/hanzi-list.ts), Import JSON
+ * (this app's own files, one collection per file) and Export all.
  *
  * Inputs: `selected` is the collection ID from the URL (unknown or absent = Default) and
  * `tab` the open tab; `onSelect` writes both back, so Back/Forward restore them.
@@ -68,6 +72,13 @@ export function CollectionsPage({ selected, tab = 'cards', onSelect }: { selecte
   const [pending, setPending] = useState<PendingImport[]>([]);
   const [status, setStatus] = useState<{ tone: 'ok' | 'error'; lines: string[] } | null>(null);
   const fileInput = useRef<HTMLInputElement>(null);
+  // "Load characters/words": the pasted or file text, where it goes, and the new name.
+  const listInput = useRef<HTMLInputElement>(null);
+  const [listOpen, setListOpen] = useState(false);
+  const [listText, setListText] = useState('');
+  const [listInto, setListInto] = useState<'new' | 'current'>('new');
+  const [listName, setListName] = useState('');
+  const [listMode, setListMode] = useState<HanziListMode>('auto');
   // Merge tab drafts: nothing changes until Merge is pressed.
   const [mergeSources, setMergeSources] = useState<readonly string[]>([]);
   const [mergeInto, setMergeInto] = useState<'current' | 'new'>('current');
@@ -103,6 +114,38 @@ export function CollectionsPage({ selected, tab = 'cards', onSelect }: { selecte
   const sheetGroups = useMemo<SheetGroup[]>(() => tab !== 'print' ? [] : groups.map(({ group, records }) => ({ label: group, entries: records.map(record => record.word
     ? { hanzi: record.word.hanzi, pinyin: record.word.pinyin, meaning: trimTranslationPeriod(wordLead(record.word).lead) }
     : { hanzi: record.entry!.hanzi, pinyin: (group === 'Characters' ? primaryReading(record.entry!.hanzi) : undefined) ?? record.entry!.pinyin.split('/')[0]!.trim(), meaning: trimTranslationPeriod(glyphLead(group, record.entry!.hanzi, record.entry!.pinyin, record.entry!.meaning).lead) }) })), [tab, groups]);
+
+  // Written form → record ID per library, first recorded record first. Built only while the
+  // list dialog is open; glyph libraries are read whole, so a typed form is never converted.
+  const listLookup = useMemo(() => {
+    if (!listOpen || !librariesReady) return null;
+    const maps = new Map<HanziListKind, Map<string, string>>();
+    const add = (kind: HanziListKind, hanzi: string, id: string) => { const map = maps.get(kind) ?? new Map<string, string>(); if (!map.has(hanzi)) map.set(hanzi, id); maps.set(kind, map); };
+    for (const word of vocabulary.values()) add(VOCABULARY_GROUP[vocabularyKind(word)], word.hanzi, word.id);
+    for (const kind of ['Characters', 'Components', 'Radicals', 'Strokes'] as const) for (const entry of libraryEntries(kind)) add(kind, entry.hanzi, entry.id);
+    return (kind: HanziListKind, hanzi: string) => maps.get(kind)?.get(hanzi);
+  }, [listOpen, librariesReady, vocabulary]);
+  const listParsed = useMemo(() => parseHanziList(listText), [listText]);
+  const listResolved = useMemo(() => listLookup ? resolveHanziList(listParsed.entries, listLookup, HANZI_LIST_MODES[listMode]) : null, [listParsed, listLookup, listMode]);
+  const openList = () => { setListText(''); setListName(''); setListInto('new'); setListMode('auto'); setListOpen(true); };
+  const readListFile = async (file: File | undefined) => {
+    if (listInput.current) listInput.current.value = '';
+    if (!file) return;
+    if (file.size > COLLECTION_FILE_MAX_BYTES) { setStatus({ tone: 'error', lines: [`${file.name}: too large to be a list.`] }); return; }
+    setListText(await file.text());
+    if (!listName.trim()) setListName(file.name.replace(/\.[^.]+$/, ''));
+  };
+  const loadList = () => {
+    if (!listResolved?.items.length) return;
+    const name = listInto === 'current' ? current.name : listName.trim() || 'Loaded list';
+    const result = collectionActions.importFile({ name, items: listResolved.items }, listInto === 'current' ? 'merge' : 'copy', name);
+    const { missing: notFound } = listResolved;
+    const target = listInto === 'current' ? current.name : uniqueCollectionName(bookmarkCollections, name);
+    setStatus({ tone: 'ok', lines: [`Loaded ${listResolved.counts.map(({ kind, count }) => `${count.toLocaleString('en-US')} ${count === 1 ? kind.slice(0, -1).toLowerCase() : kind.toLowerCase()}`).join(', ')} into “${target}”${result.added < listResolved.items.length ? ` (${plural(result.added, 'new item')}, the rest were already there)` : ''}.`,
+      ...(notFound.length ? [`Not found, so not added (${notFound.length.toLocaleString('en-US')}): ${notFound.slice(0, 40).join('、')}${notFound.length > 40 ? '…' : ''}`] : [])] });
+    setListOpen(false);
+    onSelect(result.id === DEFAULT_COLLECTION_ID ? undefined : result.id, { tab: 'cards' });
+  };
 
   const exportOne = (collection: BookmarkCollection) => {
     const blob = new Blob([`${JSON.stringify(collectionFile(collection, describe), null, 2)}\n`], { type: 'application/json' });
@@ -192,7 +235,8 @@ export function CollectionsPage({ selected, tab = 'cards', onSelect }: { selecte
     <div className="page-heading library-heading has-heading-mark"><div><div className="eyebrow">SAVE · GROUP · SHARE</div><h1>Collections</h1><p>Your bookmarks, grouped your way. Each collection can be exported to its own file and imported on another device.</p></div>{/* Decorative title mark, as on Glyphs (汉字). */}<span className="heading-hanzi" lang="zh-CN" aria-hidden="true">收藏<span>shōu cáng</span></span></div>
     <div className="collections-toolbar">
       <Button variant="outline" size="sm" onClick={openCreate}><FolderPlus aria-hidden="true"/>New collection</Button>
-      <Button variant="outline" size="sm" onClick={() => fileInput.current?.click()}><Upload aria-hidden="true"/>Import JSON</Button>
+      <Button variant="outline" size="sm" onClick={openList} title="Make a collection from a plain list of Hanzi, one entry per line"><ListPlus aria-hidden="true"/>Load characters/words</Button>
+      <Button variant="outline" size="sm" onClick={() => fileInput.current?.click()} title="Import a collection file exported from this app"><Upload aria-hidden="true"/>Import JSON</Button>
       <Button variant="outline" size="sm" onClick={exportAll}><Download aria-hidden="true"/>Export all</Button>
       <input ref={fileInput} type="file" accept="application/json,.json" multiple hidden aria-label="Collection files to import" onChange={event => { void readFiles(event.target.files); }}/>
     </div>
@@ -249,7 +293,7 @@ export function CollectionsPage({ selected, tab = 'cards', onSelect }: { selecte
               <div className="collections-merge-actions"><Button disabled={!ticked.length} onClick={runMerge}><Merge aria-hidden="true"/>Merge</Button></div>
             </>}
         </section> : <>
-        {!current.itemIds.length && <section className="glyph-usage-section collections-section" aria-label="Cards"><h3 className="eyebrow"><Bookmark size={13} aria-hidden="true"/>CARDS (0)</h3><p className="library-note">Nothing in this collection yet. Use the bookmark on any card to add it{bookmarkCollections.length > 1 ? ' and pick this collection' : ''}, or import a collection file.</p></section>}
+        {!current.itemIds.length && <section className="glyph-usage-section collections-section" aria-label="Cards"><h3 className="eyebrow"><Bookmark size={13} aria-hidden="true"/>CARDS (0)</h3><p className="library-note">Nothing in this collection yet. Use the bookmark on any card to add it{bookmarkCollections.length > 1 ? ' and pick this collection' : ''}, or load a list of characters/words.</p></section>}
         {/* Reuse the small reference cards and their complete shared styling boundary:
             tiles, text, bookmarks, tile-centred arrows and available-width grid tracks.
             Collection groups change only the heading, never the cards' presentation. */}
@@ -273,6 +317,34 @@ export function CollectionsPage({ selected, tab = 'cards', onSelect }: { selecte
       <DialogDescription>{nameDialog?.mode === 'rename' ? `Give “${nameDialog.name}” a new name.` : nameDialog?.mode === 'duplicate' ? `Name the copy of “${nameDialog.name}”. It starts with the same cards and changes separately.` : 'Name the collection; then add cards to it from any bookmark.'}</DialogDescription>
       <form onSubmit={submitName} className="collections-dialog-form"><label htmlFor="collection-name">Collection name</label><Input id="collection-name" autoFocus maxLength={60} value={draftName} onChange={event => setDraftName(event.target.value)} placeholder="e.g. Travel words"/>
         <div className="collections-dialog-actions"><Button type="button" variant="outline" onClick={() => setNameDialog(null)}>Cancel</Button><Button type="submit" disabled={!draftName.trim()}>{nameDialog?.mode === 'rename' ? 'Rename' : nameDialog?.mode === 'duplicate' ? 'Duplicate' : 'Create'}</Button></div></form>
+    </DialogContent></Dialog>
+
+    <Dialog open={listOpen} onOpenChange={setListOpen}><DialogContent className="collections-dialog collections-list-dialog">
+      <DialogTitle>Load characters/words</DialogTitle>
+      <DialogDescription>Type or paste Hanzi, one entry per line, or choose a .txt / .csv file (only its first column is read). Each line becomes a card with exactly that written form; lines without one are listed and left out.</DialogDescription>
+      <form className="collections-dialog-form" onSubmit={event => { event.preventDefault(); loadList(); }}>
+        <label htmlFor="hanzi-list-text">Hanzi list</label>
+        <Textarea id="hanzi-list-text" lang="zh-CN" rows={8} autoFocus value={listText} onChange={event => setListText(event.target.value)} placeholder={'他们\n其他\n木'}/>
+        <div><Button type="button" variant="outline" size="sm" onClick={() => listInput.current?.click()}><Upload aria-hidden="true"/>Choose a list file</Button></div>
+        <input ref={listInput} type="file" accept=".txt,.csv,.tsv,text/plain,text/csv" hidden aria-label="Hanzi list file to load" onChange={event => { void readListFile(event.target.files?.[0]); }}/>
+        <fieldset className="collections-merge-group"><legend className="eyebrow">READ EACH LINE AS</legend>
+          <RadioGroup value={listMode} onValueChange={value => setListMode(value === 'words' || value === 'characters' ? value : 'auto')} aria-label="Read each line as">
+            <div className="collections-merge-row"><RadioGroupItem id="list-mode-auto" value="auto"/><label htmlFor="list-mode-auto"><span className="collections-list-name">Most advanced card</span><span className="collections-list-count">word, then character, component, radical</span></label></div>
+            <div className="collections-merge-row"><RadioGroupItem id="list-mode-words" value="words"/><label htmlFor="list-mode-words"><span className="collections-list-name">Words only</span><span className="collections-list-count">words, idioms and phrases</span></label></div>
+            <div className="collections-merge-row"><RadioGroupItem id="list-mode-characters" value="characters"/><label htmlFor="list-mode-characters"><span className="collections-list-name">Characters only</span><span className="collections-list-count">one character per line</span></label></div>
+          </RadioGroup>
+        </fieldset>
+        <p className="collections-merge-summary" role="status">{!listParsed.entries.length ? (listParsed.skipped ? 'No line holds Hanzi yet.' : 'Nothing entered yet.') : !listResolved ? 'Loading the cards to match against…'
+          : `${listResolved.items.length ? `Found ${listResolved.counts.map(({ kind, count }) => `${count.toLocaleString('en-US')} ${count === 1 ? kind.slice(0, -1).toLowerCase() : kind.toLowerCase()}`).join(', ')}` : 'No entry has a card'}${listResolved.missing.length ? ` · ${listResolved.missing.length.toLocaleString('en-US')} not found: ${listResolved.missing.slice(0, 12).join('、')}${listResolved.missing.length > 12 ? '…' : ''}` : ''}${listParsed.skipped ? ` · ${plural(listParsed.skipped, 'line')} without Hanzi skipped` : ''}`}</p>
+        <fieldset className="collections-merge-group"><legend className="eyebrow">ADD THEM TO</legend>
+          <RadioGroup value={listInto} onValueChange={value => setListInto(value === 'current' ? 'current' : 'new')} aria-label="Add them to">
+            <div className="collections-merge-row"><RadioGroupItem id="list-into-new" value="new"/><label htmlFor="list-into-new"><span className="collections-list-name">A new collection</span></label></div>
+            <div className="collections-merge-row"><RadioGroupItem id="list-into-current" value="current"/><label htmlFor="list-into-current"><span className="collections-list-name">“{current.name}”</span><span className="collections-list-count">keeps the cards it already has</span></label></div>
+          </RadioGroup>
+          {listInto === 'new' && <div className="collections-dialog-form collections-merge-name"><label htmlFor="hanzi-list-name">New collection name</label><Input id="hanzi-list-name" maxLength={60} value={listName} onChange={event => setListName(event.target.value)} placeholder={uniqueCollectionName(bookmarkCollections, 'Loaded list')}/></div>}
+        </fieldset>
+        <div className="collections-dialog-actions"><Button type="button" variant="outline" onClick={() => setListOpen(false)}>Cancel</Button><Button type="submit" disabled={!listResolved?.items.length}>Load{listResolved?.items.length ? ` ${plural(listResolved.items.length, 'card')}` : ''}</Button></div>
+      </form>
     </DialogContent></Dialog>
 
     <Dialog open={Boolean(conflict)} onOpenChange={open => { if (!open) setPending(rest => rest.slice(1)); }}><DialogContent className="collections-dialog">
