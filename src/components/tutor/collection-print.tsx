@@ -48,7 +48,7 @@ function SheetPages({ name, pages, columns, view, solution, paper, limit, exact 
                   guides remain when the chosen practice view hides the answer. */}
               <span className="collection-sheet-hanzi" lang="zh-CN">
                 {Array.from(row.hanzi).map((glyph, index) => <svg key={index} className="writing-cell collection-sheet-cell" viewBox="0 0 100 100" role="img" aria-label={shown.hanzi ? `Model ${glyph}` : 'Blank writing box'}>
-                  <WritingCellGuides/>
+                  <WritingCellGuides diagonal/>
                   {shown.hanzi && <text className="writing-glyph writing-font-fallback" x="50" y="52" dy=".33em" textAnchor="middle" fontSize="78">{glyph}</text>}
                 </svg>)}
               </span>
