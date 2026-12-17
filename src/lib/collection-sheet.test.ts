@@ -1,12 +1,21 @@
 import { describe, expect, it } from 'vitest';
-import { buildSheetPages, selectSheetEntries, sheetRowsPerColumn, type SheetGroup, type SheetRow } from './collection-sheet';
+import { buildSheetPages, maskSheetAnswer, selectSheetEntries, sheetRowsPerColumn, type SheetGroup, type SheetRow } from './collection-sheet';
 
 const entries = (count: number, prefix: string) => Array.from({ length: count }, (_, i) => ({ hanzi: `${prefix}${i + 1}`, pinyin: 'p', meaning: 'm' }));
 const numbers = (rows: SheetRow[]) => rows.flatMap(row => row.kind === 'entry' ? [row.number] : []);
 
 describe('collection study sheet layout', () => {
-  it('allows at most 15 entries per column on both paper sizes', () => {
+  it('allows at most 15 standard entries per column and repaginates for double-size tiles', () => {
     expect([sheetRowsPerColumn('A4'), sheetRowsPerColumn('Letter')]).toEqual([15, 15]);
+    expect([sheetRowsPerColumn('A4', 2), sheetRowsPerColumn('Letter', 2)]).toEqual([8, 7]);
+    const groups: SheetGroup[] = [{ label: 'Words', entries: entries(18, 'w') }];
+    expect(buildSheetPages(groups, 1, 'A4', 2).map(page => page[0]!.length)).toEqual([8, 8, 2]);
+  });
+
+  it('replaces every answer character in a practice translation with a square', () => {
+    expect(maskSheetAnswer('会', 'meeting; association (noun sense of 会)')).toBe('meeting; association (noun sense of □)');
+    expect(maskSheetAnswer('他们', '他们 means they; 他 appears here too; unrelated 你 stays')).toBe('□□ means they; □ appears here too; unrelated 你 stays');
+    expect(maskSheetAnswer('一', 'one; first')).toBe('one; first');
   });
 
   it('fills 1, 2 or 3 columns per page in order, numbering entries across groups', () => {

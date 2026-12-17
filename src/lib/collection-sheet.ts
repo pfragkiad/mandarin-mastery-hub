@@ -12,6 +12,7 @@ export type SheetEntry = { hanzi: string; pinyin: string; meaning: string };
 export type SheetGroup = { label: string; entries: readonly SheetEntry[] };
 export type SheetRow = { kind: 'entry'; number: number } & SheetEntry;
 export type SheetColumns = 1 | 2 | 3;
+export type SheetTileSize = 1 | 2;
 /** A page is its columns; a column is its rows. */
 export type SheetPage = SheetRow[][];
 
@@ -20,16 +21,17 @@ export const SHEET_MARGIN_MM = 12;
 export const SHEET_HEADER_MM = 12;
 export const SHEET_ROW_MM = 16;
 
-/** Rows that fit under the page header. One millimetre is kept free, as on the handwriting
- * sheet, so a printer's rounding never pushes the last row onto an empty page. */
-export function sheetRowsPerColumn(paper: PracticePaper): number {
-  return Math.min(15, Math.floor((PRACTICE_PAPER[paper].height - 1 - SHEET_MARGIN_MM * 2 - SHEET_HEADER_MM) / SHEET_ROW_MM));
+/** Rows that fit under the page header. Double-size tiles also double the row height, so
+ * the previews and printed paper repaginate instead of clipping. One millimetre is kept free,
+ * as on the handwriting sheet, so a printer's rounding never creates an empty page. */
+export function sheetRowsPerColumn(paper: PracticePaper, tileSize: SheetTileSize = 1): number {
+  return Math.min(15, Math.floor((PRACTICE_PAPER[paper].height - 1 - SHEET_MARGIN_MM * 2 - SHEET_HEADER_MM) / (SHEET_ROW_MM * tileSize)));
 }
 
 /** Flatten record types into one numbered sheet, retaining their entry order without
- * headings or forced breaks. Larger writing rows hold at most 15 entries per column. */
-export function buildSheetPages(groups: readonly SheetGroup[], columns: SheetColumns, paper: PracticePaper): SheetPage[] {
-  const perColumn = sheetRowsPerColumn(paper);
+ * headings or forced breaks. Standard rows hold at most 15 entries per column. */
+export function buildSheetPages(groups: readonly SheetGroup[], columns: SheetColumns, paper: PracticePaper, tileSize: SheetTileSize = 1): SheetPage[] {
+  const perColumn = sheetRowsPerColumn(paper, tileSize);
   const filled: SheetRow[][] = [];
   let column: SheetRow[] = [];
   let number = 0;
@@ -45,6 +47,14 @@ export function buildSheetPages(groups: readonly SheetGroup[], columns: SheetCol
   const pages: SheetPage[] = [];
   for (let index = 0; index < filled.length; index += columns) pages.push(filled.slice(index, index + columns));
   return pages;
+}
+
+/** Keep a practice translation from giving away any code point of its own Hanzi answer.
+ * Each matching character becomes one hollow square; unrelated Hanzi and all recorded source
+ * data stay untouched. The solution sheet deliberately uses the original meaning instead. */
+export function maskSheetAnswer(hanzi: string, meaning: string): string {
+  const answers = new Set(Array.from(hanzi));
+  return Array.from(meaning, character => answers.has(character) ? '□' : character).join('');
 }
 
 /** Small seeded generator (mulberry32): one seed always gives the same order, so the practice
