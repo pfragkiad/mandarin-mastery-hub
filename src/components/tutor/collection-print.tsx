@@ -143,7 +143,7 @@ function SheetPages({ title, nameDate, dividers, pages, columns, tileSize, view,
                   </svg>)}
                 </span>}
                 {/* Remount on size changes so previously trimmed senses can return. */}
-                {shown.translations ? <SheetMeaning key={tileSize} tileSize={tileSize} text={solution ? row.meaning : maskSheetAnswer(row.hanzi, row.meaning)}/> : <span className="collection-sheet-blank"/>}
+                {shown.translations ? <SheetMeaning key={tileSize} tileSize={tileSize} text={solution || shown.hanzi ? row.meaning : maskSheetAnswer(row.hanzi, row.meaning)}/> : <span className="collection-sheet-blank"/>}
               </span>
             </div>)}
         </div>)}
@@ -193,6 +193,10 @@ export function CollectionPrint({ name, groups, loading, unmatched }: { name: st
   if (!total) return <p className="library-note">{loading ? 'Loading the cards…' : 'There are no cards to print in this collection yet.'}</p>;
   const size = PRACTICE_PAPER[paper];
   const more = pages.length - PREVIEW_PAGES;
+  // With Hanzi, pinyin and translations all shown the practice sheet already is the answer
+  // sheet, so the separate solution (its preview and both of its print buttons) is switched off.
+  const noSolution = view.hanzi && view.pinyin && view.translations;
+  const solutionOff = noSolution ? 'The sheet already shows every answer' : undefined;
   const preview = (solution: boolean) => <section className="collections-print-preview" aria-label={solution ? 'Solution preview' : 'Practice sheet preview'}>
     <h3 className="eyebrow">{solution ? 'SOLUTION' : 'PRACTICE SHEET'}</h3>
     <SheetPages title={title} nameDate={nameDate} dividers={dividers} pages={pages} columns={columns} tileSize={tileSize} view={view} solution={solution} paper={paper} limit={PREVIEW_PAGES}/>
@@ -242,12 +246,12 @@ export function CollectionPrint({ name, groups, loading, unmatched }: { name: st
       </div>
       <div className="collections-print-actions">
         <Button disabled={job !== null} onClick={() => setJob('practice')}><Printer aria-hidden="true"/>Print practice sheet</Button>
-        <Button variant="outline" disabled={job !== null} onClick={() => setJob('solution')}><Printer aria-hidden="true"/>Print solution</Button>
-        <Button variant="outline" disabled={job !== null} onClick={() => setJob('both')}><Printer aria-hidden="true"/>Print both</Button>
+        <Button variant="outline" disabled={job !== null || noSolution} title={solutionOff} onClick={() => setJob('solution')}><Printer aria-hidden="true"/>Print solution</Button>
+        <Button variant="outline" disabled={job !== null || noSolution} title={solutionOff} onClick={() => setJob('both')}><Printer aria-hidden="true"/>Print both</Button>
       </div>
     </div>
     <p className="library-source-note">{entries.length < total ? `${entries.length.toLocaleString('en-US')} of ${total.toLocaleString('en-US')} cards` : `${total.toLocaleString('en-US')} ${total === 1 ? 'card' : 'cards'}`}{seed !== null ? entries.length < total ? ', picked at random' : ', shuffled' : entries.length < total ? ', the first in order' : ''} · {pagesLabel(pages.length)} per sheet on {paper} · primary reading and its first meaning, up to two lines · print at 100% without headers or footers{unmatched ? ` · ${unmatched.toLocaleString('en-US')} saved ${unmatched === 1 ? 'item has' : 'items have'} no card and ${unmatched === 1 ? 'is' : 'are'} left out` : ''}</p>
-    <div className="collections-print-previews">{preview(false)}{preview(true)}</div>
+    <div className="collections-print-previews">{preview(false)}{!noSolution && preview(true)}</div>
     {job && createPortal(<div className="collection-print-root" style={{ width: `${size.width}mm` }}>
       {job !== 'solution' && <SheetPages title={title} nameDate={nameDate} dividers={dividers} pages={pages} columns={columns} tileSize={tileSize} view={view} solution={false} paper={paper} exact/>}
       {job !== 'practice' && <SheetPages title={title} nameDate={nameDate} dividers={dividers} pages={pages} columns={columns} tileSize={tileSize} view={view} solution paper={paper} exact/>}

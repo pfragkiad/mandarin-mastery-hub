@@ -26,4 +26,22 @@ describe('collection print entry selection', () => {
     expect(count).toHaveValue(1);
     expect(practice.getAllByRole('img')).toHaveLength(1);
   });
+
+  it('switches the solution off once Hanzi, pinyin and translations are all shown', () => {
+    const entries = [{ hanzi: '一', pinyin: 'yī', meaning: 'one' }];
+    render(<CollectionPrint name="Default" groups={[{ label: '', entries }]} loading={false} unmatched={0}/>);
+    const solutionButton = screen.getByRole('button', { name: 'Print solution' });
+    const both = screen.getByRole('button', { name: 'Print both' });
+    expect(screen.getByRole('region', { name: 'Solution preview' })).toBeInTheDocument();
+    expect(solutionButton).toBeEnabled();
+    // Translations start on; turn Hanzi and pinyin on as well.
+    for (const name of [/Hanzi/, /pīn|Pinyin/i]) fireEvent.click(screen.getByRole('button', { name }));
+    expect(screen.queryByRole('region', { name: 'Solution preview' })).toBeNull();
+    expect(solutionButton).toBeDisabled();
+    expect(both).toBeDisabled();
+    expect(screen.getByRole('button', { name: 'Print practice sheet' })).toBeEnabled();
+    fireEvent.click(screen.getByRole('button', { name: /Hanzi/ }));
+    expect(screen.getByRole('region', { name: 'Solution preview' })).toBeInTheDocument();
+    expect(solutionButton).toBeEnabled();
+  });
 });
