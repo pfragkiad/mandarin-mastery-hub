@@ -656,9 +656,9 @@ html:root .example-card-meta > .detail-arrow-link svg { width: 17px; height: 17p
 /* Pills participate in the centred header instead of overhanging it asymmetrically.
    Compact box metrics preserve clearance above the radical tile's corner stamp. */
 .example-card-meta > .word-hsk-id.word-hsk-id { margin-block: 0; line-height: 14px; padding-block: 1px; }
-/* Small grid cards navigate only through their right-edge chevron arrow so swiping or
-   scrolling across a list never triggers an accidental tap on the card body. The reserved
-   padding keeps every reading, meaning and speaker clear of the arrow's strip below. */
+/* Small grid cards navigate only through their right-edge chevron button so swiping or
+   scrolling across a list never triggers an accidental tap on the card body. The existing
+   reserved padding keeps every reading, meaning and speaker clear of the button below. */
 .glyph-usage-example:has(> .example-card-meta > .small-card-target) { position: relative; padding-right: 56px; transition: border-color .12s ease; }
 /* The arrow's hit area is one vertical strip pinned to the card's right edge, as tall as the
    card itself: the link covers the whole strip so a thumb anywhere along that edge opens the
@@ -669,8 +669,7 @@ html:root .example-card-meta > .detail-arrow-link svg { width: 17px; height: 17p
    `align-self: center` — in a grid container that would size the box to its glyph and float it
    in the middle instead of stretching it over the whole card. */
 .lesson-link > .detail-arrow-link.small-card-target,
-.lesson-index-item > .detail-arrow-link.small-card-target,
-.glyph-usage-example .example-card-meta > .detail-arrow-link.small-card-target { position: absolute; right: 0; top: 0; bottom: 0; height: auto; transform: none; margin: 0; align-self: stretch; width: 52px; border-radius: 0 var(--form-radius) var(--form-radius) 0; }
+.lesson-index-item > .detail-arrow-link.small-card-target { position: absolute; right: 0; top: 0; bottom: 0; height: auto; transform: none; margin: 0; align-self: stretch; width: 52px; border-radius: 0 var(--form-radius) var(--form-radius) 0; }
 .lesson-link > .detail-arrow-link.small-card-target { border-radius: 0 var(--control-radius) var(--control-radius) 0; }
 .glyph-usage-example .example-card-meta > .detail-arrow-link.small-card-target:hover,
 .glyph-usage-example .example-card-meta > .detail-arrow-link.small-card-target:focus-visible,
@@ -682,8 +681,8 @@ html:root .example-card-meta > .detail-arrow-link svg { width: 17px; height: 17p
    identity border it has to outrank (see .is-exact-glyph below). */
 .example-card-meta .exact-glyph-label { color: var(--primary); }
 /* Small grid cards also carry the shared bookmark toggle, in the header band of the very same
-   right-edge strip the chevron occupies: the bookmark sits on the label line and the chevron's
-   clickable area starts below the header, so the two never overlap. --small-card-meta-height is
+   right-edge column the chevron occupies: the bookmark sits on the label line and the chevron's
+   round button sits below the header, so the two never overlap. --small-card-meta-height is
    the header row's own min-height (see the .example-card-meta rule below), so the band always
    ends exactly where the header does. */
 .glyph-parent-card { --small-card-meta-height: calc(var(--card-pill-line) + 2 * var(--card-pill-pad-y) + 2px); }
@@ -706,7 +705,23 @@ html:root .glyph-usage-example > .small-card-bookmark {
 html:root .glyph-usage-example > .small-card-bookmark:hover,
 html:root .glyph-usage-example > .small-card-bookmark:focus-visible { background: transparent; color: var(--foreground); }
 html:root .glyph-usage-example > .small-card-bookmark svg { width: 16px; height: 16px; }
-.glyph-usage-example:has(> .small-card-bookmark) > .example-card-meta > .detail-arrow-link.small-card-target { top: var(--small-card-head-band); }
+/* Small record cards use the owner's round-button mockup, not a full-height strip.
+   Keep the existing 56px text reservation and the bookmark's header band unchanged;
+   centre the circle in the remaining body so it never covers the bookmark. Lesson
+   index/link strips above remain independent of these shared record cards. */
+.glyph-usage-example .example-card-meta > .detail-arrow-link.small-card-target {
+  position: absolute;
+  right: 4px;
+  top: calc(50% + var(--small-card-head-band, 0px) / 2);
+  bottom: auto;
+  width: 44px;
+  height: 44px;
+  transform: translateY(-50%);
+  margin: 0;
+  align-self: center;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+}
 /* Metadata belongs above its example; the quieter inner rule distinguishes examples
    from the full-weight dividers between different detail sections. */
 .idiom-examples-section .glyph-usage-example { display: grid; gap: var(--detail-example-gap, 6px); margin-top: var(--detail-example-gap, 6px); }

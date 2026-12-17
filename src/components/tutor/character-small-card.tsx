@@ -63,9 +63,8 @@ export function CharacterSmallCard({ entry, kind, sameLabel, headerNote, masked 
     return <SoundExampleGlyph key={form.id} glyph={form.hanzi} className={ink.trim()} copy stamp={stamp} fallback={!navigable ? <span className={`decomposition-glyph${ink}`}><strong lang="zh-CN">{form.hanzi}</strong><CopyHanzi text={form.hanzi}/>{stamp}</span> : <Button asChild variant="ghost" className={`decomposition-glyph${ink}`}><Link to="/characters" search={{ tab: kind, id: form.id }} resetScroll={false} title={formHint} aria-label={formHint}><strong lang="zh-CN">{form.hanzi}</strong><CopyHanzi text={form.hanzi}/>{stamp}</Link></Button>}/>;
   };
   return <div className={`glyph-usage-example glyph-parent-card small-grid-content${sameLabel ? ' is-exact-glyph' : ''}${masked ? ' is-masked' : ''}${className ? ` ${className}` : ''}`}>
-    {/* The shared bookmark occupies the header band of the right-edge navigation strip
-        (styles.css .small-card-bookmark); the chevron's area starts below the header.
-        Recall masks the glyph and the selector row has no strip, so neither gets one. */}
+    {/* The shared bookmark keeps the header band; the round chevron button is centred in
+        the body beneath it. Recall and non-navigating selector rows omit both controls. */}
     {!masked && navigable && <RailBookmark className="small-card-bookmark" hanzi={entry.hanzi} recordId={entry.id} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)}/>}
     <ExampleCardMeta
       identity={<><UsageLabel rank={rank} kind={kind} source={rankSource} glyph={ranked.hanzi} includeTraditional={preferences.includeTraditional} compact/>{sameLabel && <span className="example-card-topic exact-glyph-label">{sameLabel}</span>}{headerNote && <span className="example-card-topic"><span aria-hidden="true">· </span>{headerNote}</span>}</>}

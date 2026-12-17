@@ -49,8 +49,8 @@ export function WordSmallCard({ word, lessonText, sameLabel, footer, tab = 'word
   const own = word ? toSentenceWord(word) : undefined;
   const traditional = word?.script === 'Traditional' ? 'traditional-character' : '';
   return <div className={`glyph-usage-example glyph-parent-card small-grid-content${sameLabel ? ' is-exact-glyph' : ''}`}>
-    {/* The shared bookmark sits in the header band of the card's right-edge strip (styles.css
-        .small-card-bookmark), so the chevron's clickable area starts below the header. */}
+    {/* The shared bookmark keeps its header position; the round chevron button is centred
+        below it in the same reserved column without moving the tile or reading. */}
     {word && <RailBookmark className="small-card-bookmark" hanzi={hanzi} recordId={word.id} bookmarked={saved.includes(word.id)} onBookmark={() => toggleSaved(word.id)}/>}
     {(word || lessonText?.type || sameLabel) && <ExampleCardMeta identity={<>
       {lessonText?.type && <span className="example-card-topic">{lessonText.type}</span>}
