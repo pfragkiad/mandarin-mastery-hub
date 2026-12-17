@@ -11,7 +11,7 @@ vi.mock('@/lib/tone-pairs', async () => {
   return { ...actual, loadTonePairs: async () => data as unknown as TonePairData };
 });
 const sharedSpeed = vi.hoisted(() => ({ slow: false as import('@/lib/audio').PronunciationSpeed, setPreferences: vi.fn() }));
-vi.mock('./workspace', () => ({ useWorkspace: () => ({ preferences: { slow: sharedSpeed.slow }, setPreferences: sharedSpeed.setPreferences }) }));
+vi.mock('./workspace', () => ({ useWorkspace: () => ({ preferences: { slow: sharedSpeed.slow }, setPreferences: sharedSpeed.setPreferences, saved: [] as string[], toggleSaved: vi.fn() }) }));
 vi.mock('@/lib/section-switch', () => ({ usePublishSections: vi.fn() }));
 vi.mock('./one-line-title', () => ({ useOneLineTitle: vi.fn() }));
 vi.mock('./source-info', () => ({ SourceInfo: () => null }));

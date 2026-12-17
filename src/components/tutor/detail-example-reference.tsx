@@ -133,7 +133,10 @@ export function DetailExampleReference({ children, className = '', fitKey }: { c
   // stacked meanings and a footer). Write only a CSS offset, leaving content in place.
   useLayoutEffect(() => {
     const body = ref.current;
-    const card = body?.closest<HTMLElement>('.small-grid-content');
+    // The shared library cards (.small-grid-content) and the Sound chart's own small cards
+    // (.glyph-usage-example) both put their arrow in the card's right column, so both follow
+    // the measured tile row.
+    const card = body?.closest<HTMLElement>('.small-grid-content, .glyph-usage-example');
     const tile = body?.querySelector<HTMLElement>(':scope > .word-example-glyphs, :scope > .pinyin-character-glyphs, :scope > .decomposition-glyph');
     if (!body || !card || !tile) return;
     const measure = () => {

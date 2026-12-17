@@ -38,6 +38,7 @@ import { TileStampHint } from './tile-stamp-hint';
 import { useWorkspace } from './workspace';
 import { ExpandableCharacterGrid } from './expandable-character-grid';
 import { DetailExampleReference } from './detail-example-reference';
+import { RailBookmark } from './record-card-footer';
 import { SmallGridMeaning } from './small-grid-meaning';
 import { ExampleSection, ExampleTabs, useExampleTab } from './example-tabs';
 
@@ -103,7 +104,7 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
 function SoundKindSection({ kind, id, label, noun, icon, base, tone, backLabel, onLeave, primaryOnly, onSecondaryCount }: { kind: SoundKind; id: ExampleTab; label: string; noun: string; icon: LucideIcon; base: string; tone: Tone | null; backLabel: string; onLeave: () => void; primaryOnly: boolean; onSecondaryCount: (kind: SoundKind, count: number) => void }) {
   const active = useExampleTab() === id;
   const search = useSearch({ strict: false });
-  const { preferences, catalogVersion } = useWorkspace();
+  const { preferences, catalogVersion, saved, toggleSaved } = useWorkspace();
   const includeTraditional = preferences.includeTraditional;
   // catalogVersion is 0 until the lazily fetched catalogue is installed.
   const entries = useMemo(() => (catalogVersion ? libraryEntries(kind as LibraryKind) : []), [catalogVersion, kind]);
@@ -182,6 +183,9 @@ function SoundKindSection({ kind, id, label, noun, icon, base, tone, backLabel, 
             <ChevronRight aria-hidden="true"/>
           </Link>;
           return <SoundCharacterCard key={key} selected={key === selectedKey}>
+          {/* The shared bookmark sits in the card's header band, above the round chevron, and
+              writes the exact record the card's own arrow opens (its primary form). */}
+          <RailBookmark className="small-card-bookmark" hanzi={first.hanzi} recordId={first.id} bookmarked={saved.includes(first.id)} onBookmark={() => toggleSaved(first.id)}/>
           <ExampleCardMeta identity={metadata} link={arrow}/>
           <DetailExampleReference>
           {/* Hanzi hints and grouped-form links stay above the card-wide destination,

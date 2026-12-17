@@ -58,6 +58,7 @@ import { SoundDetailHeading } from './sound-detail-heading';
 import { ExampleSection, ExampleTabs } from './example-tabs';
 import { SoundPlaybackRow } from './sound-playback-row';
 import { toSentenceWord } from './use-sentence-words';
+import { RailBookmark } from './record-card-footer';
 import { useAdminAccess } from '@/lib/admin-access';
 
 export type ToneSoundsMode = 'pairs' | 'changes';
@@ -323,7 +324,7 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
   onPlay: () => void; onPick: (id: string) => void; chips: SyllableChips;
   slow: import('@/lib/audio').PronunciationSpeed; onSlow: (slow: import('@/lib/audio').PronunciationSpeed) => void;
 }) {
-  const { vocabularyVersion, ensureVocabulary } = useWorkspace();
+  const { vocabularyVersion, ensureVocabulary, saved, toggleSaved } = useWorkspace();
   useEffect(() => { ensureVocabulary?.(); }, [ensureVocabulary]);
   const changed = tonesChanged(row);
   const wordsById = useMemo(() => new Map(vocabularyWords.map(word => [word.id, word])), [vocabularyVersion]);
@@ -390,6 +391,10 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
           onPick(example.id);
         }}
       >
+          {/* The shared bookmark sits in the card's header band, above the round chevron, and
+              writes the exact vocabulary record the card's own arrow opens. Hidden in Listen
+              first, where the word itself is masked, and when the row has no exact record. */}
+          {!hidden && record && <RailBookmark className="small-card-bookmark" hanzi={record.hanzi} recordId={record.id} bookmarked={saved.includes(record.id)} onBookmark={() => toggleSaved(record.id)}/>}
           <ExampleCardMeta identity={hidden ? `Recording ${index + 1}` : hsk ? <span className="word-hsk-id hsk-level-pill" title={hsk.title}>{hsk.label}</span> : <UsageLabel rank={null} compact/>} link={ownLink}/>
           <span className="glyph-usage-reference">
             <span className="pinyin-character-glyphs">{Array.from(hidden ? '••' : example.headword).map((glyph, glyphIndex) => {
