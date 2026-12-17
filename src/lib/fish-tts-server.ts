@@ -1,4 +1,5 @@
 import { checkAdminAccess, serverSecret } from "./admin-access-server";
+import { fishPronunciationText } from "./fish-pronunciation";
 
 const voice = "933563129e564b19a115bedd57b7406a";
 const headers = { "Cache-Control": "no-store", "Content-Type": "text/plain; charset=utf-8" };
@@ -7,7 +8,7 @@ function reply(status: number, message: string): Response {
   return new Response(message, { status, headers });
 }
 
-async function readText(request: Request): Promise<string | null> {
+async function readRequest(request: Request): Promise<{ text: string; reading?: string } | null> {
   if (!request.body) return null;
   const reader = request.body.getReader();
   const chunks: Uint8Array[] = [];
@@ -32,11 +33,13 @@ async function readText(request: Request): Promise<string | null> {
     const data: unknown = JSON.parse(new TextDecoder().decode(bytes));
     if (typeof data !== "object" || data === null || !("text" in data)) return null;
     const text = data.text;
+    const reading = "reading" in data ? data.reading : undefined;
+    if (reading !== undefined && (typeof reading !== "string" || reading.length > 4000)) return null;
     return typeof text === "string" &&
       text.length <= 300 &&
       /\p{Script=Han}/u.test(text) &&
       /^[\p{Script=Han}\p{P}\p{N}\p{Z}\s]+$/u.test(text)
-      ? text
+      ? { text, ...(typeof reading === "string" ? { reading } : {}) }
       : null;
   } catch {
     return null;
@@ -59,8 +62,10 @@ export async function handleFishTts(request: Request, env: unknown): Promise<Res
   if (request.method === "GET") return reply(200, "configured");
   if (!/^application\/json(?:\s*;|$)/i.test(request.headers.get("content-type") ?? ""))
     return reply(415, "JSON is required.");
-  const text = await readText(request);
-  if (!text) return reply(400, "Enter Mandarin text of up to 300 characters.");
+  const payload = await readRequest(request);
+  if (!payload) return reply(400, "Enter Mandarin text of up to 300 characters.");
+  // Exact recorded pinyin controls polyphonic readings; unsupported alignments fail closed.
+  const text = fishPronunciationText(payload.text, payload.reading) ?? payload.text;
   try {
     const response = await fetch("https://api.fish.audio/v1/tts", {
       method: "POST",

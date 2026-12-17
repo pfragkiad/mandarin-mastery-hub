@@ -2,6 +2,7 @@ import type { IncomingMessage, ServerResponse } from "node:http";
 import type { Plugin } from "vite";
 import { loadEnv } from "vite";
 import { handleAdminAccess } from "./admin-access-server";
+import { fishPronunciationText } from "./fish-pronunciation";
 
 const endpoint = "/__local/fish-tts";
 const voice = "933563129e564b19a115bedd57b7406a";
@@ -90,11 +91,16 @@ export function fishTtsDevPlugin(): Plugin {
             if (body.length > 4096) return reply(res, 413, "Text is too long.");
           }
           let text: unknown;
+          let reading: unknown;
           try {
             const payload: unknown = JSON.parse(body);
             text =
               typeof payload === "object" && payload !== null && "text" in payload
                 ? payload.text
+                : undefined;
+            reading =
+              typeof payload === "object" && payload !== null && "reading" in payload
+                ? payload.reading
                 : undefined;
           } catch {
             return reply(res, 400, "Invalid JSON.");
@@ -107,6 +113,11 @@ export function fishTtsDevPlugin(): Plugin {
           ) {
             return reply(res, 400, "Enter Mandarin text of up to 300 characters.");
           }
+          if (reading !== undefined && (typeof reading !== "string" || reading.length > 4000))
+            return reply(res, 400, "The recorded reading is invalid.");
+          // Pin each Han syllable only when its existing pinyin aligns one-to-one;
+          // otherwise retain ordinary text rather than guessing an unknown reading.
+          const spokenText = fishPronunciationText(text, typeof reading === "string" ? reading : null) ?? text;
 
           const response = await fetch("https://api.fish.audio/v1/tts", {
             method: "POST",
@@ -115,7 +126,7 @@ export function fishTtsDevPlugin(): Plugin {
               "Content-Type": "application/json",
               model: "s3-pro-free",
             },
-            body: JSON.stringify({ text, reference_id: voice, format: "mp3", language: "zh-CN" }),
+            body: JSON.stringify({ text: spokenText, reference_id: voice, format: "mp3", language: "zh-CN" }),
           });
           if (!response.ok)
             return reply(res, 502, `Fish Audio request failed (${response.status}).`);

@@ -50,7 +50,7 @@ describe("Fish pronunciation", () => {
       candidate: { label: "Fish Audio" },
     });
     expect(fetchMock).toHaveBeenCalledOnce();
-    expect(JSON.parse(fetchMock.mock.calls[0]?.[1].body)).toEqual({ text: "你好" });
+    expect(JSON.parse(fetchMock.mock.calls[0]?.[1].body)).toEqual({ text: "你好", reading: "nǐ hǎo" });
   });
 
   it("falls back to the device voice without a learner-facing service warning", async () => {

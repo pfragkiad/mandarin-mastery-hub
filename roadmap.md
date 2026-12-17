@@ -1545,3 +1545,7 @@
 ## Grid card rail shape
 - [x] Split the rail into two aligned columns: bookmark + earlier sections on the right, later sections on the left.
 - [x] Four icons or fewer stay a single column (owner choice); verify every library tab at wide and phone widths.
+
+# Current fixes
+- [x] Corrected Fish Audio for 大学生 by sending its exact recorded reading as da4/xue2/sheng1 phoneme controls; unsupported alignments fail closed. Live playback and 12 focused audio tests pass.
+- [x] Stopped the 电 detail view's every-frame two/three-column oscillation by reserving the outer scrollbar gutter; reproduced at 1040px with real desktop scrollbars and verified stable afterwards. Related detail-grid tests pass.
