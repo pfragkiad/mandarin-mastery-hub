@@ -5,6 +5,7 @@ import { courses as allCourses } from '@/lib/lesson-curricula';
 import { DraftFilterForm } from './filter-form';
 import { FilterSelect } from './filter-select';
 import { TopicSelect } from './topic-select';
+import { topicSelectionFacets } from '@/lib/topic-selection';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { GameSetup, GameReady, deckSummary } from './game-setup';
 import { GameChoices, GameFilters, GameField, GameLevelPills, StrokeRangeControl, FrequencyRangeControl } from './game-controls';
@@ -28,7 +29,7 @@ import { Switch } from '@/components/ui/switch';
 import { includeScript } from '@/lib/learning-preferences';
 import { collections as allCollections, filterWords, matchesLevel, matchesTopic, parseSelectedLevels, partOfSpeechList, vocabularyFacetOptions, vocabularyKind, type Word } from '@/lib/mandarin';
 import { ALL_IDIOM_BANDS, filterIdioms, loadIdioms, type IdiomRankClass } from '@/lib/idioms';
-import { ALL_SUBTOPICS, inSubtopic, subtopicById, subtopicOptions } from '@/lib/vocabulary-subtopics';
+import { ALL_SUBTOPICS, inSubtopic, subtopicById } from '@/lib/vocabulary-subtopics';
 import { libraryFilterOptions } from '@/lib/library-filter-options';
 import { DEFAULT_FLASHCARD_KIND, flashcardKindLabel, flashcardKinds, flashcardVocabularyKind } from '@/lib/flashcard-filters';
 import { matchesPhraseStyle } from '@/lib/data-contract';
@@ -157,16 +158,14 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
     if (vocabKind === 'idiom') {
       const draftTopic = draft.collection || 'All collections';
       const idiomPool = filterIdioms(idiomWords, idiomRankClasses, '', draft.usage || ALL_IDIOM_BANDS, draft.saved ? 'Saved words' : 'All words', saved, false, false, draft.usageUpTo === '1');
-      const idiomTopics = allCollections.filter(c => c !== 'All collections' && (c === draftTopic || idiomPool.some(w => w.collection === c || w.collections?.includes(c))));
-      const idiomSubtopics = subtopicOptions(filterIdioms(idiomWords, idiomRankClasses, '', draft.usage || ALL_IDIOM_BANDS, draft.saved ? 'Saved words' : 'All words', saved, false, false, draft.usageUpTo === '1'), 'All collections', draftSubtopic);
-      return { styles: [] as string[], collections: idiomTopics, levels: [] as string[], posOptions: [] as string[], subtopics: idiomSubtopics };
+      const topicFacets = topicSelectionFacets(idiomPool, draftTopic, draftSubtopic);
+      return { styles: [] as string[], ...topicFacets, levels: [] as string[], posOptions: [] as string[] };
     }
     const inLesson = lessonIds(draft);
     const kindItems = vocabKind ? items.filter(w => vocabularyKind(w) === vocabKind && (!draft.saved || saved.includes(w.id)) && (!inLesson || inLesson.has(w.id))) : [];
     const facets = vocabularyFacetOptions(kindItems.filter(w => inSubtopic(w, draftSubtopic)), { collection: draft.collection || 'All collections', level: draft.level ?? 'All levels', pos: draft.pos ?? 'All types', style: vocabKind === 'phrase' ? draft.style : undefined });
-    const topicFacets = vocabularyFacetOptions(kindItems, { collection: 'All collections', level: draft.level, pos: draft.pos, style: vocabKind === 'phrase' ? draft.style : undefined });
-    const subtopics = subtopicOptions(filterWords(kindItems, '', 'All collections', draft.level ?? 'All levels', 'All words', [], false, draft.pos ?? 'All types').filter(w => matchesPhraseStyle(w.entry, vocabKind === 'phrase' ? draft.style : undefined)), 'All collections', draftSubtopic);
-    return { styles: vocabKind === 'phrase' && kindItems.length ? facets.styles : [], collections: topicFacets.collections, levels: facets.levels, posOptions: facets.pos, subtopics };
+    const topicFacets = topicSelectionFacets(filterWords(kindItems, '', 'All collections', draft.level ?? 'All levels', 'All words', [], false, draft.pos ?? 'All types').filter(w => matchesPhraseStyle(w.entry, vocabKind === 'phrase' ? draft.style : undefined)), draft.collection || 'All collections', draftSubtopic);
+    return { styles: vocabKind === 'phrase' && kindItems.length ? facets.styles : [], ...topicFacets, levels: facets.levels, posOptions: facets.pos };
   };
   // Glyph decks: rank groups and stroke counts narrow each other the same way the
   // Glyphs library does, for Characters, Components and Radicals alike.

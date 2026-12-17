@@ -10,6 +10,7 @@ import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/components/ui/dialog';
 import { FilterSelect } from './filter-select';
 import { TopicSelect } from './topic-select';
+import { topicSelectionFacets } from '@/lib/topic-selection';
 import { FrequencyRangeControl } from './game-controls';
 import { parseRankRange, rankRangeLabel } from '@/lib/rank-range';
 import { useWorkspace } from './workspace';
@@ -17,7 +18,7 @@ import { WordCard, WordDetailContent } from './word-card';
 import { ALL_VOCABULARY_LEVELS, collections, filterWords, isSentencePhrasesLoaded, isVocabularyLoaded, loadVocabulary, parseSelectedLevels, vocabularyFacetOptions, vocabularyKind } from '@/lib/mandarin';
 import { ALL_IDIOM_BANDS, filterIdioms, loadIdioms, type IdiomDataset } from '@/lib/idioms';
 import { WORD_RANK_SOURCES, WORD_USAGE_GROUPS, defaultWordRankSource, filterWordsByRank, loadWordFrequency, parseWordUsageFilter, sortWordsByFrequency, wordFrequencyStore, wordRank, wordRankMaximum, wordUsageGroupLabel, type WordRankSource } from '@/lib/word-frequency';
-import { ALL_SUBTOPICS, inSubtopic, subtopicById, subtopicOptions } from '@/lib/vocabulary-subtopics';
+import { ALL_SUBTOPICS, inSubtopic, subtopicById } from '@/lib/vocabulary-subtopics';
 import { matchesPhraseStyle } from '@/lib/data-contract';
 import { Tabs, TabsContent } from '@/components/ui/tabs';
 import { vocabularyPage } from '@/lib/vocabulary-page';
@@ -226,18 +227,17 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
         const draftTopic = draft.collection || 'All collections';
         const draftSubtopic = draft.subtopic || ALL_SUBTOPICS;
         const idiomPool = filterIdioms(kindItems, idiomRankClasses, query, draft.band || ALL_IDIOM_BANDS, status, saved, Boolean(py), py === 'exact', draft.bandUpTo === '1');
-        const idiomTopics = collections.filter(c => c !== 'All collections' && (c === draftTopic || idiomPool.some(w => w.collection === c || w.collections?.includes(c))));
-        const idiomSubtopics = subtopicOptions(filterIdioms(kindItems, idiomRankClasses, query, draft.band || ALL_IDIOM_BANDS, status, saved, Boolean(py), py === 'exact', draft.bandUpTo === '1'), 'All collections', draftSubtopic);
+        const topicFacets = topicSelectionFacets(idiomPool, collection, subtopic);
         return <>
           <span className="filter-field-row"><FrequencyRangeControl labelled={false} scale="idiom" value={draft.band === ALL_IDIOM_BANDS ? '' : (draft.band ?? '')} upTo={draft.bandUpTo === '1'} allowUnranked={false}
             groups={idiomRankClasses.map(c => ({ value: c.id, min: c.from, max: c.to, label: `${bandRangeLabel(c)} · ${c.cumulativePct.toFixed(1)}%` }))}
             maxRank={idiomMaxRank}
             onChange={(nextBand, upTo) => patch({ band: nextBand || ALL_IDIOM_BANDS, bandUpTo: upTo ? '1' : undefined })}/></span>
-          <TopicSelect topics={idiomTopics} subtopics={idiomSubtopics} collection={draftTopic} subtopic={draftSubtopic} onChange={patch}/>
+          <TopicSelect topics={topicFacets.collections} subtopics={topicFacets.subtopics} collection={draftTopic} subtopic={draftSubtopic} onChange={patch}/>
         </>;
       }
-      // The other dropdowns are narrowed by the draft subtopic too; the subtopic choices are narrowed
-      // by every other draft pick (topic, level, type) but never by themselves.
+      // Other dropdowns retain their own-facet convention. The combined Topic menu
+      // instead shows classifications on the applied topic/subtopic pool until Apply.
       const draftTopic = draft.collection || 'All collections';
       const draftSubtopic = draft.subtopic || ALL_SUBTOPICS;
       // Rank narrows every other dropdown using the same exact-source pool as results.
@@ -245,8 +245,7 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
       const draftRank = kind === 'word' ? parseWordUsageFilter(draft.band === ALL_IDIOM_BANDS ? '' : draft.band) : undefined;
       const rankedFacetBase = filterWordsByRank(facetBase, draft.rank ?? wordRankSource, draftRank, draft.bandUpTo === '1');
       const facets = vocabularyFacetOptions(rankedFacetBase.filter(w => inSubtopic(w, draftSubtopic)), { collection: draftTopic, level: draft.level || 'All levels', pos: draft.pos || 'All types', style: kind === 'phrase' ? draft.style || facetStyle : 'All styles' });
-      const topicFacets = vocabularyFacetOptions(rankedFacetBase.filter(w => inSubtopic(w, draftSubtopic)), { collection: draftTopic, level: draft.level || 'All levels', pos: draft.pos || 'All types', style: kind === 'phrase' ? draft.style || facetStyle : 'All styles' });
-      const subtopics = subtopicOptions(filterWords(rankedFacetBase, '', draftTopic, draft.level || 'All levels', 'All words', [], false, draft.pos || 'All types').filter(w => matchesPhraseStyle(w.entry, kind === 'phrase' ? draft.style || facetStyle : 'All styles')), draftTopic, draftSubtopic);
+      const topicFacets = topicSelectionFacets(filterWords(rankedFacetBase, '', 'All collections', draft.level || 'All levels', 'All words', [], false, draft.pos || 'All types').filter(w => matchesPhraseStyle(w.entry, kind === 'phrase' ? draft.style || facetStyle : 'All styles')), collection, subtopic);
       return <>
       {kind === 'word' && (() => {
         const draftWordSource: WordRankSource = draft.rank ?? wordRankSource;
@@ -259,7 +258,7 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
           maxRank={wordRankMaximum(draftWordSource)}
           onChange={(nextBand, upTo) => patch({ band: nextBand || ALL_IDIOM_BANDS, bandUpTo: upTo ? '1' : undefined })}/></span>;
       })()}
-      <TopicSelect topics={topicFacets.collections} subtopics={subtopics} collection={draftTopic} subtopic={draftSubtopic} onChange={patch}/>
+      <TopicSelect topics={topicFacets.collections} subtopics={topicFacets.subtopics} collection={draftTopic} subtopic={draftSubtopic} onChange={patch}/>
       <FilterSelect ariaLabel="HSK level" value={draft.level || 'All levels'} onValueChange={level => patch({ level })} items={[{ value: 'All levels', label: 'All levels' }, ...(isVocabularyLoaded() || (draftRank && wordFrequencyStore.loaded) ? facets.levels : ALL_VOCABULARY_LEVELS).map(l => ({ value: l, label: l }))]} />
       <FilterSelect ariaLabel="Part of speech" value={draft.pos || 'All types'} onValueChange={pos => patch({ pos })} items={[{ value: 'All types', label: 'All types' }, ...facets.pos.map(p => ({ value: p, label: p }))]} />
       {kind === 'phrase' && <FilterSelect ariaLabel="Sentence style" value={draft.style || 'All styles'} onValueChange={style => patch({ style })} items={[{ value: 'All styles', label: 'All styles' }, ...facets.styles.map(s => ({ value: s, label: s }))]} />}

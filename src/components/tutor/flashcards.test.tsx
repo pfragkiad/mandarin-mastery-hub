@@ -308,7 +308,7 @@ describe('What to practise kinds', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Phrases' }));
     expect(await screen.findByRole('button', { name: 'Start · 1 card' })).toBeInTheDocument();
     openFilters();
-    expect(optionLabels(screen.getByRole('combobox', { name: 'Topic' }))).toEqual(['All topics', 'Greetings', 'Unclassified']);
+    expect(optionLabels(screen.getByRole('combobox', { name: 'Topic' }))).toEqual(['All topics', 'Greetings']);
     fireEvent.click(screen.getByRole('button', { name: 'Words' }));
     expect(await screen.findByRole('button', { name: 'Start · 10 cards' })).toBeInTheDocument();
   });
