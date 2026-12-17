@@ -7772,10 +7772,13 @@ html:root .practice-options input:is([type="text"], [type="number"]) { font-size
 .practice-options input[type="number"] { width: 9em; }
 .collections-print-order { display: flex; flex-wrap: wrap; gap: 8px; }
 html:root .collections-print-order > button { height: 44px; }
-.collection-sheet-columns { display: grid; gap: calc(var(--u) * 6); align-items: start; min-height: 0; }
+/* Entry numbers hang to the left of their row (in the page margin for the first column, in the
+   column gap for the others), so every column's tiles start at its own left edge and the first
+   column lines up with the sheet title. The gap leaves room for a three-digit number. */
+.collection-sheet-columns { display: grid; gap: calc(var(--u) * 9); align-items: start; min-height: 0; }
 .collection-sheet-column { min-width: 0; }
-.collection-sheet-row { display: grid; grid-template-columns: calc(var(--u) * 6) fit-content(55%) minmax(0, 1fr); gap: calc(var(--u) * 2.5); align-items: center; height: calc(var(--u) * 16 * var(--sheet-tile-size, 1)); border-bottom: calc(var(--u) * .2) solid color-mix(in oklab, var(--paper-ink) 22%, transparent); }
-.collection-sheet-number { font-size: calc(var(--u) * 2.5); text-align: right; font-variant-numeric: tabular-nums; color: color-mix(in oklab, var(--paper-ink) 55%, transparent); }
+.collection-sheet-row { position: relative; display: grid; grid-template-columns: fit-content(60%) minmax(0, 1fr); gap: calc(var(--u) * 2.5); align-items: center; height: calc(var(--u) * 16 * var(--sheet-tile-size, 1)); border-bottom: calc(var(--u) * .2) solid color-mix(in oklab, var(--paper-ink) 22%, transparent); }
+.collection-sheet-number { position: absolute; right: 100%; top: 50%; translate: 0 -50%; margin-right: calc(var(--u) * 1.5); white-space: nowrap; font-size: calc(var(--u) * 2.5); text-align: right; font-variant-numeric: tabular-nums; color: color-mix(in oklab, var(--paper-ink) 55%, transparent); }
 .collection-sheet-hanzi { display: flex; gap: calc(var(--u) * .5); overflow: hidden; min-width: 0; }
 .collection-sheet-hanzi > .collection-sheet-cell { flex: 0 1 auto; min-width: 0; width: calc(var(--u) * 13 * var(--sheet-tile-size, 1)); height: auto; aspect-ratio: 1; }
 .collection-sheet-text { display: grid; gap: calc(var(--u) * .5); min-width: 0; }
