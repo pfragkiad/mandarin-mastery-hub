@@ -2678,7 +2678,9 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
 }
 /* Detail columns follow the actual resized window, not a two-column ceiling.
    Phrase/idiom lists wrap on their own floor (--detail-sentence-min-width) above. */
-:is(.detail-sheet, .detail-examples) :is(section[aria-label='In a word'], section[aria-label='In a character'], section[aria-label='In a component']) .glyph-usage-parents:not(.example-list) { grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--detail-example-min-width)), 1fr)); }
+/* Collections renders the very same small cards, grouped by kind rather than an
+   "In a…" title. Use this same available-width policy, not the legacy two-column grid. */
+:is(.detail-sheet, .detail-examples) :is(section[aria-label='In a word'], section[aria-label='In a character'], section[aria-label='In a component'], .collections-section) .glyph-usage-parents:not(.example-list) { grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--detail-example-min-width)), 1fr)); }
 .etymology-standalone-note {
   display: flex;
   align-items: center;

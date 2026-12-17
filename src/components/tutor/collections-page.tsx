@@ -250,8 +250,9 @@ export function CollectionsPage({ selected, tab = 'cards', onSelect }: { selecte
             </>}
         </section> : <>
         {!current.itemIds.length && <section className="glyph-usage-section collections-section" aria-label="Cards"><h3 className="eyebrow"><Bookmark size={13} aria-hidden="true"/>CARDS (0)</h3><p className="library-note">Nothing in this collection yet. Use the bookmark on any card to add it{bookmarkCollections.length > 1 ? ' and pick this collection' : ''}, or import a collection file.</p></section>}
-        {/* The wrapper classes are the ones the Sound chart and Tone pairs use to give small
-            cards their detail-card look (border, tile size, header band) outside a detail card. */}
+        {/* Reuse the small reference cards and their complete shared styling boundary:
+            tiles, text, bookmarks, tile-centred arrows and available-width grid tracks.
+            Collection groups change only the heading, never the cards' presentation. */}
         <SentenceHints backLabel="Collections"><div className="pinyin-characters detail-examples collections-cards">
           {groups.map(({ group, records }) => { const Icon = sectionIcons[group]; return section(group, records.length, <Icon size={13} aria-hidden="true"/>,
             <ExpandableCharacterGrid key={`${current.id}:${group}`} initialCount={12} label={`All ${group.toLowerCase()} in ${current.name}`} cards={records.map(record => record.word
