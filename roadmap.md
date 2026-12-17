@@ -1,4 +1,5 @@
 # Current request
+- [x] Restored duplicate-display suppression for source-modified BabelStone trees: 七 and 永 show only the matching G-source breakdown, genuinely different structures remain, and strict parsing/identity/geometry stay unchanged. Browser verified at 1280/478px; 101 focused tests pass.
 - [x] Restored 七 and 永’s modified-source breakdowns as trees, retaining their full source notation in the information note without changing strict matching, contextual identity evidence or geometry. Browser-verified both at 1280/478px; 67 focused tests pass.
 - [x] Separated pinyin helper from Hanzi/EN, enforced an identifying prompt (including legacy saves and shortcuts), and verified hand cursors and two-click reveal behavior in both libraries; 320px View controls fit; 30 focused tests pass.
 - [x] Added direct PDF download and A4/Letter paper sizing; browser downloads verified with exact PDF dimensions, reviewed rendered A4/Letter pages, tested multi-page exports and Letter printing; 10 focused tests pass.
