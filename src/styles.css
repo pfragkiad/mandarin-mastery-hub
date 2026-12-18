@@ -7926,7 +7926,9 @@ html:root .finder-sheet { --detail-sheet-default-width: 960px; }
 
 /* Finder List reuses the exact match content, ink and actions. Container sizing
    stacks the reading/meaning before they can squeeze against the glyph. */
-.finder-results-head > .view-tools { margin-left: auto; align-self: center; }
+.finder-match-controls > .view-tools { margin-left: auto; flex: 0 0 auto; }
+.finder-sheet .finder-results > .example-tabs { margin: 0 0 14px; padding: 0; }
+.finder-sheet .finder-results > .example-tabs .finder-count { text-align: right; }
 .finder-hits-list { grid-template-columns: minmax(0, 1fr); gap: 0; container: finder-list / inline-size; }
 html:root .finder-hits-list .finder-hit { display: grid; grid-template-columns: 56px 64px minmax(0, 1fr) 48px 34px; gap: 12px; padding: 12px 4px; border-radius: 0; border: 0; border-top: 1px solid var(--border); background: transparent; text-align: left; }
 html:root .finder-hits-list .finder-hit-rank { position: static; grid-column: 1; grid-row: 1; }

@@ -24,6 +24,7 @@ import { FilterSelect } from './filter-select';
 import { loadStrokeGeometry, type StrokeGeometry } from '@/lib/character-enrichment';
 import { eraseFinderStrokes } from '@/lib/finder-eraser';
 import { RecordLayoutToggle } from './library-tools';
+import { ExampleTabBar } from './example-tabs';
 
 /**
  * HanziFinderPage — draw a character on the board and see the catalogue glyphs
@@ -475,17 +476,22 @@ export function HanziFinderPage({ scope, similar, list = false, onList, subStrok
         </div>
       </section>
       <section className="finder-results" aria-label="Matches" aria-busy={matching}>
-        <div className="finder-results-head"><h2>{similar && reference ? <>Similar to <span lang="zh-CN">{similar}</span>{similarRecord && <RecordReading glyph={similar} kind={similarRecord.kind} entry={similarRecord.entry} textClassName="finder-heading-pinyin"/>}</> : 'Matches'}</h2><span className="finder-count" aria-live="polite">{strokes.length} {strokes.length === 1 ? 'stroke' : 'strokes'} drawn</span>{!status && <span className="finder-results-count">{hits.length} at {cap}% or more</span>}<RecordLayoutToggle list={list} onChange={value => onList?.(value)}/></div>
+        {/* Use the sound card's non-collapsible section header, not a separate title style. */}
+        <ExampleTabBar sections={[{ id: 'matches', label: 'Matches', icon: ScanSearch }]} active="matches" panelId="finder-matches-panel" label="Finder sections" onSelect={() => {}} trailing={<span className="finder-count" aria-live="polite">{strokes.length} {strokes.length === 1 ? 'stroke' : 'strokes'} drawn{!status && <> · {hits.length} at {cap}% or more</>}</span>}/>
+        <div id="finder-matches-panel" role="tabpanel" aria-labelledby="finder-matches-panel-matches">
+        {similar && reference && <div className="finder-results-head"><span>Similar to <span lang="zh-CN">{similar}</span></span>{similarRecord && <RecordReading glyph={similar} kind={similarRecord.kind} entry={similarRecord.entry} textClassName="finder-heading-pinyin"/>}</div>}
     <div className="lesson-filter finder-scope finder-match-controls">
       <FilterSelect label="Search in" ariaLabel="Search in" value={scope} items={FINDER_SCOPES.map(s => ({ value: s.key, label: s.label }))} onValueChange={value => { const selected = FINDER_SCOPES.find(s => s.key === value); if (selected) onScope(selected.key); }}/>
       <FilterSelect label="Similarity" ariaLabel="Minimum similarity" value={String(cap)} items={FINDER_CAP_OPTIONS.map(c => ({ value: String(c), label: `${c}%+` }))} onValueChange={value => setCap(Number(value))}/>
       <Button variant="outline" size="sm" className={`stroke-pill canvas-switch finder-sub-stroke${subStrokes ? ' is-on' : ''}`} aria-label="Sub-stroke matching" title="Match groups of recorded strokes rather than only whole glyphs. Similarity is not certainty." aria-pressed={subStrokes} onClick={() => onSubStrokes?.(!subStrokes)}>{subStrokes && <Check size={16} aria-hidden="true"/>}Sub-stroke</Button>
+      <RecordLayoutToggle list={list} onChange={value => onList?.(value)}/>
     </div>
         <div className="finder-matches-scroll global-search-results" tabIndex={0} role="region" aria-label="Scrollable matches">
         {loadError ? <div className="record-gap"><p className="finder-status">Stroke data couldn’t load.</p><Button variant="outline" onClick={() => setRetry(n => n + 1)}>Try again</Button></div>
           : matching && !hits.length ? <div className="record-gap"><p className="finder-status">Comparing strokes…</p></div>
           : status ? <div className="record-gap"><p className="finder-status">{status}</p></div>
           : <div className={`finder-hits${list ? ' finder-hits-list' : ''}`}><IncrementalList items={hits} resetKey={results} chunk={60} renderItem={tile}/></div>}
+        </div>
         </div>
       </section>
     </div>
