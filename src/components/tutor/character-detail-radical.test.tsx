@@ -37,7 +37,7 @@ function radicalFact(glyph: string, kind: LibraryKind = 'Characters') {
   const entry = libraryEntries(kind).find(item => item.hanzi === glyph);
   if (!entry) throw new Error(`Missing ${kind} record ${glyph}`);
   const { container } = render(<CharacterDetails entry={entry} kind={kind}/>);
-  fireEvent.click(within(container).getByRole('button', { name: 'Details' }));
+  fireEvent.click(within(container).getByRole('button', { name: 'Facts' }));
   const facts = container.querySelector('.catalog-facts');
   if (!(facts instanceof HTMLElement)) throw new Error('Missing facts');
   const row = within(facts).getByText('Radical').parentElement;
