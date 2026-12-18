@@ -106,7 +106,7 @@ export function DraftFilterForm<T extends object>({ applied, active, count, onAp
   const controls = useDraftFilters(applied);
   const history = useRecentSearches(historyScope);
   const applyDraft = (draft: T) => { if (searchKey) history.remember(String(draft[searchKey] ?? '')); onApply(draft); };
-  const recent = historyScope && searchKey ? <RecentSearches terms={history.terms} onSelect={term => controls.setDraft(previous => ({ ...previous, [searchKey]: term }))}/> : null;
+  const recent = historyScope && searchKey ? <RecentSearches terms={history.terms} onClear={history.clear} onSelect={term => controls.setDraft(previous => ({ ...previous, [searchKey]: term }))}/> : null;
   const formRef = useRef<HTMLFormElement>(null);
   const autoApply = autoApplyProp || live;
   const small = useSmallLibraryScreen();
