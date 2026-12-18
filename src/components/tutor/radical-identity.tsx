@@ -15,14 +15,13 @@ import { SoundExampleGlyph } from './sound-example-glyph';
 import { SentenceHints } from './sentence-section';
 import { MeaningText } from './meaning-text';
 
-/** Exact-form identity provenance beside the metadata Radical label; no duplicate card.
+/** Learner-facing dictionary role and exact-form identity beside the Radical label; no duplicate card.
  * The supplied fallback is already sourced by the caller, never inferred here. */
 export function RadicalIdentityInfo({ glyph, fallbackRadical }: { glyph: string; fallbackRadical?: RadicalLink | undefined }) {
   const identity = radicalIdentity(glyph);
   const radicals = identity.radicals.length ? identity.radicals : fallbackRadical ? [fallbackRadical] : [];
   const sources = identity.sourceIds.flatMap(id => catalog.radicalIdentities.sources[id] ? [catalog.radicalIdentities.sources[id]] : []);
-  if (!radicals.length) return null;
-  return <SourceInfo inline label="Kangxi identity" className="detail-footnote identity-footnote">{identity.kind === 'canonical' ? 'Canonical Kangxi radical.' : 'Sourced Kangxi radical form.'}{identity.equivalentGlyphs.length > 0 && <><br/>Unicode-equivalent forms · <span lang="zh-CN">{identity.equivalentGlyphs.join(' · ')}</span></>}<br/>Source · {sources.length ? `${[...new Set(sources.map(source => `${source.provider} ${source.version}`))].join(' · ')}` : 'Radical families'}</SourceInfo>;
+  return <SourceInfo inline label="About radicals" className="detail-footnote identity-footnote">The radical groups a character for dictionary lookup. It often suggests a broad meaning category, such as water, plants or people, but does not give the character’s complete meaning.<br/>A dictionary radical is not automatically the historical meaning part or sound part. A combined label means the same form has both roles in this character.{radicals.length > 0 && <><br/>{identity.kind === 'canonical' ? 'Canonical Kangxi radical.' : 'Sourced Kangxi radical form.'}{identity.equivalentGlyphs.length > 0 && <><br/>Unicode-equivalent forms · <span lang="zh-CN">{identity.equivalentGlyphs.join(' · ')}</span></>}<br/>Source · {sources.length ? `${[...new Set(sources.map(source => `${source.provider} ${source.version}`))].join(' · ')}` : 'Radical families'}</>}</SourceInfo>;
 }
 
 /** One exact glyph in the facts row, sharing the Radical card's decomposition layout:
