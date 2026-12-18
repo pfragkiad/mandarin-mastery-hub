@@ -7492,9 +7492,6 @@ html:root .dictionary-example-heading .meaning-reading.example-pinyin-row { disp
 .readings-overview-text > .translation-sense-number { display: none; }
 @container (max-width: 440px) { .readings-popup-list .readings-overview-text { grid-row: 2; } }
 .readings-overview-label { color: var(--muted-foreground); font-size: var(--card-pill-size); font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
-/* Sound chart: secondary-reading marker + readings form under the translation, clickable
-   above the card-wide link; the switch sits above the character grid. */
-.sound-secondary-reading { position: relative; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 4px; pointer-events: auto; }
 /* Secondary-reading marker: neon red, distinct from the China-red HSK/Cantonese pills. */
 :root { --secondary-reading-ink: oklch(.56 .25 22); }
 :root.dark { --secondary-reading-ink: oklch(.7 .25 22); }

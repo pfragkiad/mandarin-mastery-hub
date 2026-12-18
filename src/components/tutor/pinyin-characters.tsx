@@ -210,15 +210,15 @@ function SoundKindSection({ kind, id, label, noun, icon, base, tone, backLabel, 
             return <SoundExampleGlyph key={entry.id} glyph={entry.hanzi} className={className} copy stamp={stamp} fallback={fallback}/>;
           })}</span>
           <span className="glyph-usage-facts">
-            {/* Reading + speaker above the meaning, the same row the parent-character cards use. */}
+            {/* Reading-scoped pills belong beside pinyin/audio, not below the meaning. */}
             <span className="glyph-usage-facts-row">
               <span className="example-pinyin-row"><span className="pinyin">{reading}</span><ExamplePronunciation request={characterAudioRequest(first.hanzi, spokenReading)} label={`character ${first.hanzi}`}/></span>
-            </span>
-            {meaning && <SmallGridMeaning text={lead.lead} after={<CharacterMeaningsBadge glyph={first.hanzi} reading={first.pinyin} meaning={first.meaning} kind={kind} specificReading={shownReading}/>}/>}
-            {secondary && <span className="sound-secondary-reading">
+              {secondary && <>
               <span className="word-hsk-id phrase-style-pill sound-secondary-pill" title={`${reading} is a secondary reading of ${first.hanzi}; its primary reading is ${primaryReading(first.hanzi)}.`}>Secondary reading</span>
               <MoreReadingsBadge count={otherReadings} spoken={first.hanzi} reading={first.pinyin}/>
-            </span>}
+              </>}
+            </span>
+            {meaning && <SmallGridMeaning text={lead.lead} after={<CharacterMeaningsBadge glyph={first.hanzi} reading={first.pinyin} meaning={first.meaning} kind={kind} specificReading={shownReading}/>}/>}
           </span>
           </DetailExampleReference>
         </SoundCharacterCard>; })}/>
