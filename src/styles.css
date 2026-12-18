@@ -664,7 +664,7 @@ html:root .example-card-meta > .detail-arrow-link svg { width: 17px; height: 17p
 /* Small grid cards navigate only through their right-edge chevron button so swiping or
    scrolling across a list never triggers an accidental tap on the card body. The existing
    reserved padding keeps every reading, meaning and speaker clear of the button below. */
-.glyph-usage-example:has(> .example-card-meta > .small-card-target) { position: relative; padding-right: 56px; transition: border-color .12s ease; }
+.glyph-usage-example:has(> .example-card-meta > .small-card-target) { position: relative; padding-right: calc(var(--small-card-edge-gap) + 52px); transition: border-color .12s ease; }
 /* The arrow's hit area is one vertical strip pinned to the card's right edge, as tall as the
    card itself: the link covers the whole strip so a thumb anywhere along that edge opens the
    record, while the chevron glyph stays small (16px compact / 18px comfortable, centred by
@@ -694,7 +694,7 @@ html:root .example-card-meta > .detail-arrow-link svg { width: 17px; height: 17p
 .glyph-usage-example:has(> .small-card-bookmark) { --small-card-head-band: calc(var(--small-card-edge-gap) + var(--small-card-meta-height)); }
 html:root .glyph-usage-example > .small-card-bookmark {
   position: absolute;
-  right: 0;
+  right: calc(var(--small-card-edge-gap) - 4px);
   top: 0;
   width: 52px;
   height: var(--small-card-head-band);
@@ -711,12 +711,12 @@ html:root .glyph-usage-example > .small-card-bookmark:hover,
 html:root .glyph-usage-example > .small-card-bookmark:focus-visible { background: transparent; color: var(--foreground); }
 html:root .glyph-usage-example > .small-card-bookmark svg { width: 16px; height: 16px; }
 /* Small record cards use the owner's round-button mockup, not a full-height strip.
-   Keep the existing 56px text reservation and the bookmark's header band unchanged;
+   Reserve the circle plus the shared card-edge inset; keep the bookmark on its centreline.
    centre the circle on the measured Hanzi tile row, independently of footers. Lesson
    index/link strips above remain independent of these shared record cards. */
 .glyph-usage-example .example-card-meta > .detail-arrow-link.small-card-target {
   position: absolute;
-  right: 4px;
+  right: var(--small-card-edge-gap);
   top: var(--small-card-tile-center, calc(50% + var(--small-card-head-band, 0px) / 2));
   bottom: auto;
   width: 44px;
