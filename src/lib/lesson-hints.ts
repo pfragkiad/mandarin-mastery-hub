@@ -1,5 +1,5 @@
 import { catalog } from './catalog-store';
-import { libraryEntries, radicalVariantEntry, radicalVariantFallback, savedGlyphDestination, type LibraryKind } from './character-library';
+import { libraryEntries, radicalVariantEntry, radicalVariantEntryFallback, radicalVariantFallback, savedGlyphDestination, type LibraryKind } from './character-library';
 import { glyphPresentation, glyphRadicalLinks } from './glyph-presentation';
 import { radicalForms } from './radical-strokes';
 import { glyphLead } from './vocabulary-meaning';
@@ -57,7 +57,7 @@ function hintForEntry(kind: LibraryKind, entry: ReturnType<typeof libraryEntries
   const info = glyphPresentation(glyph, kind, row?.[1] ?? '', row?.[2] ?? '');
   // Components with no own reading inherit their radical family's reading, as in reference cards.
   const fallback = kind === 'Radicals' && entry.radicalVariant
-    ? radicalVariantFallback(glyph, entry.pinyin, entry.kangxiIndex, entry.radicalVariant)
+    ? radicalVariantFallback(glyph, entry.pinyin, entry.kangxiIndex, entry.radicalVariant) ?? radicalVariantEntryFallback(entry)
     : kind === 'Components' && !entry.pinyin ? radicalVariantFallback(glyph, '') : null;
   const meaning = !fallback && !info.component && row ? glyphLead(kind, glyph, row[1], row[2]).lead : fallback ? `${fallback.meaning}; component form of ${fallback.headingGlyph}` : entry.meaning;
   return {
@@ -82,7 +82,20 @@ export function lessonGlyphHint(glyph: string, includeTraditional: boolean, rank
     const entry = libraryEntries(kind).find(item => item.hanzi === glyph);
     if (entry) return hintForEntry(kind, entry, includeTraditional, rankSource);
   }
-  return null;
+  // A radical-family form with no library record of its own (牜 under 牛 #93) is still an exact
+  // recorded form: its hint is that family-qualified variant. Only a form of exactly one family
+  // qualifies (glyphIndex's rule); a form shared by several families never picks one.
+  const variants = variantOnlyHints(glyph, includeTraditional, rankSource);
+  return variants.length === 1 ? variants[0] ?? null : null;
+}
+
+/** Family-qualified variant hints for an exact glyph that is a recorded radical-family form. */
+function variantOnlyHints(glyph: string, includeTraditional: boolean, rankSource: RankSource): LessonGlyphHint[] {
+  return radicalForms(glyph).flatMap(({ family, form }) => {
+    const heading = libraryEntries('Radicals').find(entry => entry.kangxiIndex === family.id && entry.hanzi === family.kangxiHeading);
+    if (!heading || heading.hanzi === glyph) return [];
+    return [hintForEntry('Radicals', radicalVariantEntry(heading, form), includeTraditional, rankSource)];
+  });
 }
 
 /** Exact records plus sourced radical-family forms. Variants keep the clicked glyph and
@@ -96,8 +109,11 @@ export function lessonGlyphHints(glyph: string, includeTraditional: boolean, ran
     if (entry) out.push(hintForEntry(kind, entry, includeTraditional, rankSource));
   }
   const identities = glyphRadicalLinks(glyph);
+  // With no library record at all the recorded family form is the glyph's only identity, so it
+  // needs no separate radical identity to be listed (牜); a glyph with records still does.
+  const variantOnly = out.length === 0;
   for (const { family, form } of radicalForms(glyph)) {
-    if (!identities.some(identity => identity.number === family.id)) continue;
+    if (!variantOnly && !identities.some(identity => identity.number === family.id)) continue;
     const heading = libraryEntries('Radicals').find(entry => entry.kangxiIndex === family.id && entry.hanzi === family.kangxiHeading);
     if (!heading) continue;
     const entry = radicalVariantEntry(heading, form);

@@ -43,7 +43,7 @@ import { RANK_SOURCES, characterFrequency, sortByUsage, usageGroups, usageGroupL
 import { FrequencySources, FrequencySourcesLabel, WrittenRankBar } from './frequency-sources';
 import { parseRankRange, rankRangeLabel } from '@/lib/rank-range';
 import { formatStrokeRangeLabel } from '@/lib/stroke-range';
-import { libraryEntries, glyphDecomposition, filterLibrary, libraryPage, libraryDestination, glyphIndex, glyphScript, plannedCounts, radicalCardRecord, radicalVariantFallback, radicalVariantMeaning, radicalVariantEntry, savedGlyphEntry, savedGlyphDestination, type LibraryKind, type LibraryEntry } from '@/lib/character-library';
+import { libraryEntries, glyphDecomposition, filterLibrary, libraryPage, libraryDestination, glyphIndex, glyphScript, plannedCounts, radicalCardRecord, radicalVariantEntryFallback, radicalVariantFallback, radicalVariantMeaning, radicalVariantEntry, savedGlyphEntry, savedGlyphDestination, type LibraryKind, type LibraryEntry } from '@/lib/character-library';
 import { playCharacter, characterRecording, catalog, primaryReading, readingMeanings } from '@/lib/catalog-store';
 import { strokeSpeech } from '@/lib/stroke-names';
 import { useRecordScroll, focusRecordCard } from '@/lib/selection-scroll';
@@ -509,7 +509,7 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
   // indicator below, and Radicals deliberately have no usage slot.
   const hasExample = (gSourceParents?.length ?? 0) > 0;
   // Saved variant cards carry their exact family + form key; ordinary cards pass neither.
-  const fallback = kind === 'Radicals' || kind === 'Components' ? radicalVariantFallback(entry.hanzi, entry.pinyin, entry.radicalVariant ? entry.kangxiIndex : undefined, entry.radicalVariant) : null;
+  const fallback = (kind === 'Radicals' || kind === 'Components' ? radicalVariantFallback(entry.hanzi, entry.pinyin, entry.radicalVariant ? entry.kangxiIndex : undefined, entry.radicalVariant) : null) ?? radicalVariantEntryFallback(entry);
   const base = speechTarget(entry, kind);
   const spoken = fallback ? fallback.spoken : base.text;
   // Secondary-reading search result (了 liǎo): the card shows this exact reading's pinyin, audio

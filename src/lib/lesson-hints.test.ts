@@ -80,3 +80,19 @@ describe('lessonGlyphHints ink', () => {
     expect(lessonGlyphHint('我', false)!.ink).toBe('card-ink-character');
   });
 });
+
+// Owner request (2026-12-18): a variant-only radical form found in the Finder (牜) gets a real
+// quick card, radical gold and a family-qualified link, instead of "No Glyphs card".
+describe('variant-only radical forms', () => {
+  it('resolves 牜 to its exact form in family #93 with the family reading and audio', () => {
+    const hint = lessonGlyphHint('牜', false);
+    expect(hint?.glyph).toBe('牜');
+    expect(hint?.kind).toBe('Radicals');
+    expect(hint?.radicalNumber).toBe(93);
+    expect(hint?.pinyin).toBe('niú');
+    expect(hint?.spoken).toBe('牛');
+    expect(hint?.search).toEqual({ tab: 'Radicals', id: 'Radicals:牛', variant: '93-2' });
+    expect(hint?.ink).toBe('card-ink-radical');
+    expect(lessonGlyphHints('牜', false).map(row => row.id)).toEqual([hint?.id]);
+  });
+});

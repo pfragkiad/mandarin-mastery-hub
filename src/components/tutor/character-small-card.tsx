@@ -1,7 +1,7 @@
 import { Link } from '@tanstack/react-router';
 import { ChevronRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { savedGlyphDestination, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
+import { radicalVariantEntryFallback, savedGlyphDestination, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
 import { glyphRadicalLinks } from '@/lib/glyph-presentation';
 import { glyphLead } from '@/lib/vocabulary-meaning';
 import { openDetailsHint } from '@/lib/tile-hints';
@@ -54,6 +54,9 @@ export function CharacterSmallCard({ entry, kind, sameLabel, headerNote, masked 
   const paired = pairedReadingRows(entry.hanzi, entry.pinyin, entry.meaning);
   // Traditional keeps the purple tile used everywhere else (exact record metadata, never shape
   // inference); a glyph that is itself a sourced Kangxi radical wears the gold 部 stamp.
+  // A family-qualified variant form (⻏ under 邑) is read and played as its family heading,
+  // like its library card; every other record speaks its own glyph.
+  const spoken = radicalVariantEntryFallback(entry)?.spoken ?? entry.hanzi;
   const inkOf = (form: LibraryEntry) => masked ? '' : `${form.script === 'Traditional' ? ' traditional-character' : ''}${glyphRadicalLinks(form.hanzi).length ? ' is-radical' : ''}`;
   const tile = (form: LibraryEntry) => {
     const ink = inkOf(form);
@@ -77,7 +80,7 @@ export function CharacterSmallCard({ entry, kind, sameLabel, headerNote, masked 
       <span className="glyph-usage-facts">
         {paired ? <PairedReadings rows={paired} plain showPinyin={preferences.pinyin} className="small-card-paired" speaker={reading => <ExamplePronunciation request={characterAudioRequest(entry.hanzi, reading)} label={masked ? 'this character' : `character ${entry.hanzi} ${reading}`}/>}/> : <>
         {preferences.pinyin && entry.pinyin && <span className="glyph-usage-facts-row">
-          <span className="example-pinyin-row">{hasReadingOptions(entry.hanzi, entry.pinyin) ? <MultiReadingSpeakers spoken={entry.hanzi} reading={entry.pinyin} variant="example"/> : <><span className="pinyin">{entry.pinyin}</span><ExamplePronunciation request={characterAudioRequest(entry.hanzi, entry.pinyin)} label={masked ? 'this character' : `character ${entry.hanzi}`}/></>}</span>
+          <span className="example-pinyin-row">{hasReadingOptions(spoken, entry.pinyin) ? <MultiReadingSpeakers spoken={spoken} reading={entry.pinyin} variant="example"/> : <><span className="pinyin">{entry.pinyin}</span><ExamplePronunciation request={characterAudioRequest(spoken, entry.pinyin)} label={masked ? 'this character' : `character ${entry.hanzi}`}/></>}</span>
         </span>}
         {/* Every section leads with the first sense of the record's own translation. */}
         <SmallGridMeaning text={glyphLead(kind, entry.hanzi, entry.pinyin, entry.meaning).lead} after={masked ? undefined : <CharacterMeaningsBadge glyph={entry.hanzi} reading={entry.pinyin} meaning={entry.meaning} kind={kind}/>}/></>}

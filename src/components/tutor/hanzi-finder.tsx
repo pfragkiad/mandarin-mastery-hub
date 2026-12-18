@@ -8,10 +8,10 @@ import { Switch } from '@/components/ui/switch';
 import { findMatches, findSubStrokeMatches, FINDER_CAP_OPTIONS, FINDER_MIN_SCORE, loadFinderIndex, referenceDrawing, type FinderIndex, type FinderStroke } from '@/lib/hanzi-finder';
 import { finderDestination, finderRecord, FINDER_SCOPES, type FinderScope } from '@/lib/hanzi-finder-records';
 import { accuracyGrade } from '@/lib/accuracy-grade';
-import { glyphCardInk, isRadicalGlyph } from '@/lib/card-ink';
 import { glyphPresentation } from '@/lib/glyph-presentation';
 import { glyphLead } from '@/lib/vocabulary-meaning';
-import { radicalVariantFallback, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
+import { radicalVariantEntryFallback, radicalVariantFallback, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
+import { glyphRecordInk } from '@/lib/record-ink';
 import { characterRecording, playCharacter } from '@/lib/catalog-store';
 import { detailTrail } from '@/lib/detail-trail';
 import { RANK_SOURCES, kindRankSource, usageOrder, usageRank } from '@/lib/usage-frequency';
@@ -182,7 +182,7 @@ export function RecordReading({ glyph, kind, entry, textClassName }: { glyph: st
   const { preferences } = useWorkspace();
   const info = glyphPresentation(glyph, kind, entry.pinyin, entry.meaning);
   // A variant form is qualified by its exact family + form key, as on its card.
-  const fallback = kind === 'Radicals' || kind === 'Components' ? radicalVariantFallback(glyph, entry.pinyin, entry.radicalVariant ? entry.kangxiIndex : undefined, entry.radicalVariant) : null;
+  const fallback = (kind === 'Radicals' || kind === 'Components' ? radicalVariantFallback(glyph, entry.pinyin, entry.radicalVariant ? entry.kangxiIndex : undefined, entry.radicalVariant) : null) ?? radicalVariantEntryFallback(entry);
   const spoken = fallback ? fallback.spoken : info.speech;
   const reading = fallback ? fallback.reading : info.reading || null;
   const recording = spoken ? characterRecording(spoken, reading) : null;
@@ -213,7 +213,8 @@ export function RecordReading({ glyph, kind, entry, textClassName }: { glyph: st
 export function FinderHitTile({ hit, onOpen, onSimilar }: { hit: FinderHit; onOpen: () => void; onSimilar: () => void }) {
   const { preferences } = useWorkspace();
   const hints = useLessonHints();
-  const ink = glyphCardInk(hit.kind, hit.entry.script, isRadicalGlyph(hit.entry, hit.kind));
+  // The record's own identity ink (record-ink.ts): a family variant form (牜) is gold, a substitute brick red.
+  const ink = glyphRecordInk(hit.entry, hit.kind);
   const rankSource = kindRankSource(hit.kind, preferences.rankSource);
   const rank = usageOrder.loaded ? usageRank(hit.entry, hit.kind, preferences.includeTraditional, rankSource) : null;
   return <div className={`finder-hit ${ink}`}>
