@@ -1,22 +1,12 @@
-import { Bookmark, Check } from 'lucide-react';
+import { useState } from 'react';
+import { Bookmark, Check, ChevronDown } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { Switch } from '@/components/ui/switch';
+import { Checkbox } from '@/components/ui/checkbox';
 import { GameField } from './game-controls';
 
-/**
- * Saved-only browsing control shared by the Glyphs and Vocabulary libraries.
- *
- * Inputs: `on` (the URL-backed saved-only state), `count` (bookmarked records in the
- * current tab, independent of the other filters), `onToggle` (flips the URL state at
- * once — it is not a draft, so unapplied search/dropdown edits stay untouched) and
- * `noun` for accessible labels ("glyphs", "words"…).
- *
- * Two presentations of the same state:
- * - SavedFilterToggle: a compact bookmark button with the count, used inline after the
- *   desktop dropdowns and beside the phone Filters button.
- * - SavedFilterRow: the "Saved only" switch row that opens the phone Filters drawer.
- */
-export type SavedFilter = { on: boolean; count: number; onToggle: () => void; noun: string; labelled?: boolean };
+/** Bookmark-collection filters. Games keep the one-button GameBookmarkCollection; the grid
+ * pages (Glyphs, Vocabulary) list every collection in their Filters panel (CollectionFilter). */
+export type SavedFilter = { on: boolean; count: number; onToggle: () => void; noun: string };
 
 /** Games expose the existing session bookmarks as their sole saved collection.
  * Selection stays in the parent's filter draft; empty collections cannot be newly
@@ -33,18 +23,43 @@ export function GameBookmarkCollection({ on, count, onToggle, noun }: SavedFilte
   </GameField>;
 }
 
-export function SavedFilterToggle({ on, count, onToggle, noun, labelled = false }: SavedFilter) {
-  return <Button type="button" variant="outline" size="sm" className={`saved-filter-toggle${on ? ' selected' : ''}`} aria-pressed={on}
-    aria-label={on ? `Show all ${noun} (showing ${count} saved)` : `Show only saved ${noun} (${count})`}
-    title={on ? `Showing saved ${noun} only` : `Show only saved ${noun}`} onClick={onToggle}>
-    <Bookmark fill={on ? 'currentColor' : 'none'}/>{labelled && <span>Saved ·</span>}<span className="saved-filter-count">{count.toLocaleString('en-US')}</span>
-  </Button>;
+/** One bookmark collection as the grid filter lists it: `count` is how many of its cards
+ * belong to the open tab (a collection may mix words, characters, radicals…). */
+export type CollectionChoice = { id: string; name: string; count: number };
+
+/** The URL keeps the ticked collections as one comma-separated list of collection IDs. */
+export const parseCollectionIds = (value: string | undefined) => (value ?? '').split(',').filter(Boolean);
+
+/** Names of the ticked collections, for the section heading and the applied-filter chip.
+ * IDs with no collection (deleted, or not restored yet) are left out rather than shown raw. */
+export function collectionFilterLabel(collections: readonly CollectionChoice[], ids: readonly string[]) {
+  const names = collections.filter(collection => ids.includes(collection.id)).map(collection => collection.name);
+  return names.length ? names.join(', ') : ids.length ? 'Saved' : 'Any';
 }
 
-export function SavedFilterRow({ on, count, onToggle, noun }: SavedFilter) {
-  return <label className="saved-filter-row">
-    <Bookmark fill={on ? 'currentColor' : 'none'}/><span className="saved-filter-row-label">Saved only</span>
-    <span className="saved-filter-row-count">{count.toLocaleString('en-US')} saved</span>
-    <Switch checked={on} onCheckedChange={onToggle} aria-label={`Show only saved ${noun}`}/>
-  </label>;
+/**
+ * "Collection" section of the grid Filters panel (Glyphs and Vocabulary), replacing the old
+ * saved-only bookmark button. It lists every bookmark collection, Default first, exactly as
+ * the bookmark menu does, with the number of its cards in the open tab; ticking several
+ * shows the cards held by any of them. `value` is the drafted ID list, so nothing changes
+ * until Apply, like the other filters. The section folds; it opens by itself while a
+ * collection is ticked.
+ */
+export function CollectionFilter({ collections, value, onChange }: { collections: readonly CollectionChoice[]; value: readonly string[]; onChange: (ids: string[]) => void }) {
+  const [open, setOpen] = useState(value.length > 0);
+  const label = collectionFilterLabel(collections, value);
+  return <section className="collection-filter" data-active={value.length > 0 || undefined}>
+    <button type="button" className="collection-filter-head" aria-expanded={open} onClick={() => setOpen(previous => !previous)}>
+      <Bookmark aria-hidden="true" fill={value.length ? 'currentColor' : 'none'}/><span className="collection-filter-title">Collection: <span className="collection-filter-value">{label}</span></span><ChevronDown aria-hidden="true"/>
+    </button>
+    {open && <div className="collection-filter-list" role="group" aria-label="Collections">
+      {collections.map(collection => {
+        const checked = value.includes(collection.id);
+        return <label key={collection.id} className="collection-filter-option">
+          <Checkbox checked={checked} onCheckedChange={next => onChange(next === true ? [...value.filter(id => id !== collection.id), collection.id] : value.filter(id => id !== collection.id))}/>
+          <span className="bookmark-collection-name">{collection.name}</span><span className="bookmark-collection-count">{collection.count.toLocaleString('en-US')}</span>
+        </label>;
+      })}
+    </div>}
+  </section>;
 }

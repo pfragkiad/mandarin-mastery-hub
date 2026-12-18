@@ -1535,7 +1535,7 @@
 - [x] Bookmark menu for the target collection once several collections exist; Flashcards plays Default or a chosen collection.
 - [x] Merge tab (into the open collection or a new one, sources untouched), Duplicate under a new name, and a typed name when importing an existing collection (Default included) as new.
 - [x] Print tab: practice sheet + solution previews, Hanzi/EN/pīn choice, 1–3 columns, A4/Letter; primary reading and meaning cropped to one line.
-- [ ] Not requested yet (owner's decision): Drawing game collection choice; Glyphs/Vocabulary "Saved only" choosing a collection; account sync.
+- [ ] Not requested yet (owner's decision): Drawing game collection choice; account sync.
 
 ## Shift-click collection ranges
 - [x] Add consecutive displayed cards with Shift-click on bookmarks, including collection targets; verify forward/reverse ranges and order resets.
@@ -1554,3 +1554,9 @@
 - [x] Phones: the handwritten web font drew 123 used characters (爲, 内, 值, 清…) with a look-alike's Taiwan-standard shape; they now come from the original LXGW WenKai design ('Tutor Kai Variants'). Verified without a system Kai font.
 - [ ] Vocabulary font subsets miss 1,768 newer Words/Phrases characters (vocabulary-fonts.test.ts fails for Kai and Serif, from before this change); rebuild with scripts/build-vocabulary-fonts.py when the owner asks.
 - [x] Frequency rank hint opens on click, not on hover (owner, image-1690).
+
+## Grouped Filters and View on grid pages
+- [x] Glyphs and Vocabulary: Filters popover (wide) / bottom sheet (small) with chips; View popover with Sort, Show, Glyph quick cards; Play and Grid/List on the right.
+- [x] Collection filter (bookmark collections, counted per tab) replaces the Saved button; collections only, Course stays in games (owner answer).
+- [ ] Not built from the mockup (owner to confirm): inline Rank/Strokes sliders inside the panel (the existing dropdowns are used), "+ New collection" in the filter, chips opening the panel; the Graphical components view keeps its plain search row.
+- [ ] grid-loading-placeholder and character-detail-source tests fail from before this change (their router mocks lack useLocation).

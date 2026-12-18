@@ -7843,3 +7843,41 @@ html:root .bookmark-collection-menu > .bookmark-collection-option { display: gri
 html:root .bookmark-collection-menu > .bookmark-collection-manage { margin-top: 4px; border-top: 1px solid var(--border); border-radius: 0; color: var(--muted-foreground); }
 /* The small-card wrapper brings its own top rule and spacing; each section already draws one. */
 html:root .collections-page .collections-cards.detail-examples { margin-top: 0; padding-top: 0; border-top: 0; }
+
+/* Grid pages (Glyphs, Vocabulary) keep one control layout at every width: the search on its
+   own row, then Filters with its applied-filter chips on the left and View, Play and the
+   Grid/List choice on the right. Small screens already had this (rules above, ≤1280px); the
+   wide-screen half lives here. The Filters and View panels are popovers under their buttons
+   on wide screens and bottom sheets on small ones, with the same content in both. */
+@media (min-width: 1281px) {
+  .library-page [role='tabpanel']:has(> .mobile-library-filters.is-grouped) { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 10px; }
+  .library-page [role='tabpanel'] > .mobile-library-filters.is-grouped { display: contents; }
+  .library-page [role='tabpanel']:has(> .mobile-library-filters.is-grouped) > :not(.mobile-library-filters, .catalog-tools-row) { flex: 1 0 100%; min-width: 0; }
+  html .library-page [role='tabpanel'] > .mobile-library-filters.is-grouped > form { flex: 1 0 100%; min-width: 0; margin-bottom: 0; }
+  .mobile-library-filters.is-grouped > .mobile-filter-actions { display: flex; flex: 1 1 0; flex-wrap: wrap; align-items: center; gap: 8px; min-width: 0; }
+  .mobile-library-filters.is-grouped .mobile-search-actions { display: inline-flex; align-items: center; gap: 4px; }
+  .library-page [role='tabpanel']:has(> .mobile-library-filters.is-grouped) > .catalog-tools-row { flex: none; margin: 0 0 0 auto; gap: 8px; }
+  html:root .library-page .mobile-library-filters.is-grouped > .mobile-filter-actions > button,
+  html:root .library-page [role='tabpanel']:has(> .mobile-library-filters.is-grouped) > .catalog-tools-row button[data-ui-button] { height: 40px; min-height: 40px; font-size: var(--ui-control-size); }
+}
+/* Popover shell of the shared Filters / View panel: same fields and spacing as the bottom
+   sheet (.library-control-sheet), sized to its button instead of the screen. */
+html:root .library-control-popover { width: min(380px, calc(100vw - 24px)); max-height: min(80dvh, var(--radix-popover-content-available-height, 80dvh)); padding: 16px; gap: 14px; border-radius: var(--form-radius); }
+.library-popover-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.library-popover-head h2 { font-size: 16px; font-weight: 600; }
+.library-control-popover .filter-field-row { display: flex; width: 100%; min-width: 0; }
+.library-control-popover .filter-field-row > * { flex: 1 1 auto; min-width: 0; }
+.library-view-actions { justify-content: space-between; }
+/* Collection filter (saved-filter.tsx): a folding section listing every bookmark collection,
+   Default first, with the count of its cards on the open tab. */
+.collection-filter { display: grid; min-width: 0; border: 1px solid var(--border); border-radius: var(--control-radius); background: var(--card); }
+.collection-filter[data-active] { border-color: color-mix(in oklab, var(--primary) 45%, var(--border)); }
+.collection-filter-head { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px; padding: 0 12px; font-size: var(--ui-control-size, 14px); text-align: left; cursor: pointer; }
+.collection-filter-head > svg { width: 18px; height: 18px; flex-shrink: 0; }
+.collection-filter-head > svg:last-child { margin-left: auto; color: var(--muted-foreground); transition: transform .15s; }
+.collection-filter-head[aria-expanded='true'] > svg:last-child { transform: rotate(180deg); }
+.collection-filter-title { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.collection-filter[data-active] .collection-filter-value { color: var(--primary); }
+.collection-filter-list { display: grid; padding: 0 12px 8px; max-height: 220px; overflow-y: auto; scrollbar-gutter: stable; }
+.collection-filter-option { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 10px; min-height: 36px; font-size: var(--ui-control-size, 14px); cursor: pointer; }
+.collection-filter-option .bookmark-collection-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

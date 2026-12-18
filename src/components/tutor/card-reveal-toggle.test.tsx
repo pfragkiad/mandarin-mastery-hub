@@ -85,7 +85,7 @@ describe('phone View sheet', () => {
     const sort = { value: 'random' as const, words, onChange: vi.fn(), onReshuffle: vi.fn() };
     render(<CardRevealToggle study sort={sort}/>);
     fireEvent.click(screen.getByRole('button', { name: 'View' }));
-    fireEvent.click(screen.getByRole('button', { name: 'Reset' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Reset view' }));
     expect(preferences.cardReveal).toBe('all');
     expect(preferences.gridHints).toBe(true);
     expect(preferences.rememberCardReveals).toBe(false);
@@ -99,7 +99,7 @@ describe('phone View sheet', () => {
     preferences.gridHints = false;
     render(<CardRevealToggle study/>);
     fireEvent.click(screen.getByRole('button', { name: 'View' }));
-    fireEvent.click(screen.getByRole('button', { name: 'Reset' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Reset view' }));
     expect(preferences.cardReveal).toBe('all');
     expect(preferences.gridHints).toBe(true);
   });

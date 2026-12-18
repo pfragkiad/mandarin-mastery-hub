@@ -64,7 +64,7 @@ vi.mock('@/lib/character-enrichment', async importOriginal => ({
 }));
 vi.mock('./workspace', () => ({
   useWorkspace: () => ({
-    items: workspaceState.items, saved: [], toggleSaved: () => {},
+    items: workspaceState.items, saved: [], bookmarkCollections: [], toggleSaved: () => {},
     preferences: { includeTraditional: workspaceState.includeTraditional, cardExamplesLinks: workspaceState.cardExamplesLinks, pinyin: true, slow: false },
     catalogVersion: 0, theme: 'light',
   }),

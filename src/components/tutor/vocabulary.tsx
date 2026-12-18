@@ -31,6 +31,8 @@ import { DetailLoading, useDetailLoading } from './detail-loading';
 import { GridCardPlaceholder } from './section-placeholder';
 import { DraftFilterForm, PinyinSearchInput } from './filter-form';
 import { LibraryTools } from './library-tools';
+import { CollectionFilter, collectionFilterLabel, parseCollectionIds, type CollectionChoice } from './saved-filter';
+import { DEFAULT_COLLECTION_ID } from '@/lib/collections';
 import { cardRevealClass } from './card-reveal-toggle';
 import { LessonHintsProvider } from './lesson-hints';
 import { useCardPeek } from './card-peek';
@@ -41,20 +43,20 @@ import { vocabularySort } from '@/lib/learning-preferences';
 // Motivational small-caps line shared by Words and Phrases; the per-kind
 // provenance note stays in the (i) beside the title.
 const vocabularyMotto = 'WORDS BUILT FROM THE CHARACTERS YOU KNOW';
-type Filters = { sort?: Sort | undefined; seed?: number | undefined; q?: string; collection?: string; subtopic?: string; level?: string; status?: string; py?: 'pinyin' | 'exact' | undefined; pos?: string; style?: string; band?: string; /** '1' widens the rank band to rank 1..band end ("include lower ranks"). */ bandUpTo?: '1' | undefined; /** Words tab: the Rank filter's own source (absent = follows `freq`). */ rank?: WordRankSource | undefined; /** Words tab: source of the Frequency order and the cards' rank label (absent = Preferences default). */ freq?: WordRankSource | undefined };
+type Filters = { /** Collection filter: comma-separated bookmark collection IDs. */ col?: string | undefined; sort?: Sort | undefined; seed?: number | undefined; q?: string; collection?: string; subtopic?: string; level?: string; status?: string | undefined; py?: 'pinyin' | 'exact' | undefined; pos?: string; style?: string; band?: string; /** '1' widens the rank band to rank 1..band end ("include lower ranks"). */ bandUpTo?: '1' | undefined; /** Words tab: the Rank filter's own source (absent = follows `freq`). */ rank?: WordRankSource | undefined; /** Words tab: source of the Frequency order and the cards' rank label (absent = Preferences default). */ freq?: WordRankSource | undefined };
 /** Route callbacks own applied filters and selection; local state only owns the add-entry dialog. */
 // Adding words is hidden: without storage or accounts, additions would vanish on reload.
 // The dialog and session-only addWord stay in place so it can return when storage exists.
 const ADD_WORD_ENABLED = false;
 
-export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId = '', tab, page, sort, seed = 1, collection = 'All collections', subtopic = ALL_SUBTOPICS, level = 'All levels', status = 'All words', py = undefined, pos = 'All types', style = 'All styles', band = ALL_IDIOM_BANDS, bandUpTo = undefined, rank = undefined, freq = undefined, onWordOpen, onPageChange, onFiltersChange }: { revealId?: string; initialQuery?: string; initialWordId?: string; sort?: Sort | undefined; seed?: number | undefined; tab?: 'word' | 'idiom' | 'phrase'; page?: number; collection?: string; subtopic?: string; level?: string; status?: string; py?: 'pinyin' | 'exact' | undefined; pos?: string; style?: string; band?: string; bandUpTo?: '1' | undefined; rank?: WordRankSource | undefined; freq?: WordRankSource | undefined; onWordOpen?: (id: string | null, page?: number) => void; onPageChange?: (page: number) => void; onFiltersChange?: (filters: Filters, replace?: boolean) => void } = {}) {
+export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId = '', tab, page, sort, seed = 1, collection = 'All collections', subtopic = ALL_SUBTOPICS, level = 'All levels', status: legacyStatus = 'All words', col = undefined, py = undefined, pos = 'All types', style = 'All styles', band = ALL_IDIOM_BANDS, bandUpTo = undefined, rank = undefined, freq = undefined, onWordOpen, onPageChange, onFiltersChange }: { revealId?: string; initialQuery?: string; initialWordId?: string; sort?: Sort | undefined; seed?: number | undefined; tab?: 'word' | 'idiom' | 'phrase'; page?: number; collection?: string; subtopic?: string; level?: string; status?: string | undefined; col?: string | undefined; py?: 'pinyin' | 'exact' | undefined; pos?: string; style?: string; band?: string; bandUpTo?: '1' | undefined; rank?: WordRankSource | undefined; freq?: WordRankSource | undefined; onWordOpen?: (id: string | null, page?: number) => void; onPageChange?: (page: number) => void; onFiltersChange?: (filters: Filters, replace?: boolean) => void } = {}) {
   const [listChoice, setListChoice] = useState(false);
   // List is a layout choice, not a wide-screen mode: once chosen it stays a list at every width.
   const rowList = listChoice;
   const rowClass = rowList ? ' record-row-grid' : '';
   const wantedLevels = !initialWordId && tab !== 'phrase' && level !== 'All levels' ? parseSelectedLevels(level) : undefined;
   const wantedKey = wantedLevels?.join(',') ?? '';
-  const { items, saved, addWord, preferences, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency, wordFrequencyVersion, vocabularySummary } = useWorkspace();
+  const { items, bookmarkCollections, addWord, preferences, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency, wordFrequencyVersion, vocabularySummary } = useWorkspace();
   // Wait for the requested level pool and frequency sidecar before mounting cards:
   // seed/partial records otherwise briefly display HSK order before frequency arrives.
   const [loadedPool, setLoadedPool] = useState<string | null>(null);
@@ -91,9 +93,14 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
   // Rank filter. Until the filter picks its own source it follows the shown one.
   const wordRankSource: WordRankSource = freq ?? defaultWordSource;
   const filterWordSource: WordRankSource = rank ?? wordRankSource;
-  const appliedFilters = { q: query, collection, subtopic, level, pos, py, style, band, bandUpTo, rank: rank !== wordRankSource ? rank : undefined };
+  // Collection filter: the ticked bookmark collections (older links' "Saved words" status
+  // means Default). Collections can mix kinds; each tab keeps only its own records.
+  const collectionKey = col ?? (legacyStatus === 'Saved words' ? DEFAULT_COLLECTION_ID : '');
+  const collectionIds = useMemo(() => parseCollectionIds(collectionKey), [collectionKey]);
+  const status = collectionIds.length ? 'Saved words' : 'All words';
+  const saved = useMemo(() => [...new Set(bookmarkCollections.filter(c => collectionIds.includes(c.id)).flatMap(c => c.itemIds))], [bookmarkCollections, collectionIds]);
+  const appliedFilters = { q: query, collection, subtopic, level, pos, py, style, band, bandUpTo, rank: rank !== wordRankSource ? rank : undefined, col: collectionKey || undefined };
   const activeFilters = Boolean(query || collection !== 'All collections' || subtopic !== ALL_SUBTOPICS || level !== 'All levels' || pos !== 'All types' || style !== 'All styles' || band !== ALL_IDIOM_BANDS || py || status !== 'All words');
-  const setStatus = (status: string) => onFiltersChange?.({ status });
   const [adding, setAdding] = useState(false);
   // Keep the shared single-card skeleton through hydration and lazy data loading.
   const [gridReady, setGridReady] = useState(false);
@@ -213,7 +220,12 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
     if (previous === null || previous === (page ?? 1) || initialWordId) return;
     topPaginationRef.current?.scrollIntoView({ block: 'start', behavior: 'instant' });
   }, [page, initialWordId]);
-  const reset = () => { const empty = { q: '', collection: 'All collections', subtopic: ALL_SUBTOPICS, level: 'All levels', py: undefined, pos: 'All types', style: 'All styles', band: ALL_IDIOM_BANDS, bandUpTo: undefined, rank: appliedFilters.rank }; onFiltersChange?.({ ...empty, status: 'All words' }); return empty; };
+  // Collection filter choices: every bookmark collection with the number of its cards on this tab.
+  const collectionChoices: CollectionChoice[] = bookmarkCollections.map(c => ({ id: c.id, name: c.name, count: categoryItems.filter(w => c.itemIds.includes(w.id)).length }));
+  const collectionField = (value: string | undefined, patch: (next: { col: string | undefined }) => void) => <CollectionFilter collections={collectionChoices} value={parseCollectionIds(value)} onChange={ids => patch({ col: ids.join(',') || undefined })}/>;
+  // Games read one collection; only Default can be handed over as "saved".
+  const playSaved = collectionIds.includes(DEFAULT_COLLECTION_ID) ? { saved: true } : {};
+  const reset = () => { const empty = { q: '', collection: 'All collections', subtopic: ALL_SUBTOPICS, level: 'All levels', py: undefined, pos: 'All types', style: 'All styles', band: ALL_IDIOM_BANDS, bandUpTo: undefined, rank: appliedFilters.rank, col: undefined }; onFiltersChange?.({ ...empty, status: undefined }); return empty; };
   const appliedBand = idiomRankClasses.find(c => c.id === band);
   const appliedWordGroup = kind === 'word' && appliedWordRank ? WORD_USAGE_GROUPS.find(g => g.value === appliedWordRank) : undefined;
   const appliedCustomBand = parseRankRange(band);
@@ -222,13 +234,14 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
   return <div className="page-enter library-page record-library-page"><div className="page-heading library-heading"><div><div className="eyebrow library-eyebrow">{vocabularyMotto}</div><h1 ref={titleRef}>Get to know the {label}.</h1></div>{/* Decorative title mark, as on Glyphs (汉字): each section's own name. */}<span className="heading-hanzi" lang="zh-CN" aria-hidden="true">{kind === 'phrase' ? <>句子<span>jù zi</span></> : kind === 'idiom' ? <>成语<span>chéng yǔ</span></> : <>词语<span>cí yǔ</span></>}</span>{ADD_WORD_ENABLED && <Button onClick={() => setAdding(true)}><Plus/>Add word</Button>}</div>
     <Tabs className="catalog-tabs vocabulary-tabs" value={kind}>
     <TabsContent value={kind}>
-    <DraftFilterForm historyScope={`vocabulary-${kind}`} showCount={false} searchKey="q" searchModeKey="py" saved={{ on: status === 'Saved words', count: categoryItems.filter(w => saved.includes(w.id)).length, onToggle: () => setStatus(status === 'Saved words' ? 'All words' : 'Saved words'), noun: label }} applied={appliedFilters} active={activeFilters} count={filtered.length} resetLabel="Reset" onApply={draft => onFiltersChange?.(draft)} onClear={reset} chips={[...(kind === 'idiom' && band !== ALL_IDIOM_BANDS ? [{ label: appliedCustomBand ? `Rank ${rankRangeLabel(appliedCustomBand)}` : appliedBand ? (bandUpTo === '1' ? bandRangeLabel({ from: 1, to: appliedBand.to }) : bandRangeLabel(appliedBand)) : band, clear: { band: ALL_IDIOM_BANDS, bandUpTo: undefined } }] : []), ...(kind === 'word' && appliedWordRank ? [{ label: appliedCustomBand ? `Rank ${rankRangeLabel(appliedCustomBand)}` : appliedWordGroup ? (bandUpTo === '1' && Number.isFinite(appliedWordGroup.max) ? `Rank 1–${appliedWordGroup.max.toLocaleString('en-US')}` : appliedWordGroup.label) : appliedWordRank, clear: { band: ALL_IDIOM_BANDS, bandUpTo: undefined } }] : []), ...(collection !== 'All collections' ? [{ label: collection, clear: { collection: 'All collections', subtopic: ALL_SUBTOPICS } }] : []), ...(subtopic !== ALL_SUBTOPICS ? [{ label: appliedSubtopic?.label ?? subtopic, clear: { subtopic: ALL_SUBTOPICS } }] : []), ...(kind !== 'idiom' && level !== 'All levels' ? [{ label: level, clear: { level: 'All levels' } }] : []), ...(kind !== 'idiom' && pos !== 'All types' ? [{ label: pos, clear: { pos: 'All types' } }] : []), ...(kind === 'phrase' && style !== 'All styles' ? [{ label: style, clear: { style: 'All styles' } }] : [])]} filterFields={({ draft, patch }) => {
+    <DraftFilterForm historyScope={`vocabulary-${kind}`} showCount={false} searchKey="q" searchModeKey="py" grouped applied={appliedFilters} active={activeFilters} count={filtered.length} resetLabel="Reset" onApply={draft => onFiltersChange?.({ ...draft, status: undefined })} onClear={reset} chips={[...(collectionIds.length ? [{ label: `Collection: ${collectionFilterLabel(collectionChoices, collectionIds)}`, clear: { col: undefined } }] : []), ...(kind === 'idiom' && band !== ALL_IDIOM_BANDS ? [{ label: appliedCustomBand ? `Rank ${rankRangeLabel(appliedCustomBand)}` : appliedBand ? (bandUpTo === '1' ? bandRangeLabel({ from: 1, to: appliedBand.to }) : bandRangeLabel(appliedBand)) : band, clear: { band: ALL_IDIOM_BANDS, bandUpTo: undefined } }] : []), ...(kind === 'word' && appliedWordRank ? [{ label: appliedCustomBand ? `Rank ${rankRangeLabel(appliedCustomBand)}` : appliedWordGroup ? (bandUpTo === '1' && Number.isFinite(appliedWordGroup.max) ? `Rank 1–${appliedWordGroup.max.toLocaleString('en-US')}` : appliedWordGroup.label) : appliedWordRank, clear: { band: ALL_IDIOM_BANDS, bandUpTo: undefined } }] : []), ...(collection !== 'All collections' ? [{ label: collection, clear: { collection: 'All collections', subtopic: ALL_SUBTOPICS } }] : []), ...(subtopic !== ALL_SUBTOPICS ? [{ label: appliedSubtopic?.label ?? subtopic, clear: { subtopic: ALL_SUBTOPICS } }] : []), ...(kind !== 'idiom' && level !== 'All levels' ? [{ label: level, clear: { level: 'All levels' } }] : []), ...(kind !== 'idiom' && pos !== 'All types' ? [{ label: pos, clear: { pos: 'All types' } }] : []), ...(kind === 'phrase' && style !== 'All styles' ? [{ label: style, clear: { style: 'All styles' } }] : [])]} filterFields={({ draft, patch }) => {
       if (kind === 'idiom') {
         const draftTopic = draft.collection || 'All collections';
         const draftSubtopic = draft.subtopic || ALL_SUBTOPICS;
         const idiomPool = filterIdioms(kindItems, idiomRankClasses, query, draft.band || ALL_IDIOM_BANDS, status, saved, Boolean(py), py === 'exact', draft.bandUpTo === '1');
         const topicFacets = topicSelectionFacets(idiomPool, collection, subtopic);
         return <>
+          {collectionField(draft.col, patch)}
           <span className="filter-field-row"><FrequencyRangeControl labelled={false} scale="idiom" value={draft.band === ALL_IDIOM_BANDS ? '' : (draft.band ?? '')} upTo={draft.bandUpTo === '1'} allowUnranked={false}
             groups={idiomRankClasses.map(c => ({ value: c.id, min: c.from, max: c.to, label: `${bandRangeLabel(c)} · ${c.cumulativePct.toFixed(1)}%` }))}
             maxRank={idiomMaxRank}
@@ -247,6 +260,7 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
       const facets = vocabularyFacetOptions(rankedFacetBase.filter(w => inSubtopic(w, draftSubtopic)), { collection: draftTopic, level: draft.level || 'All levels', pos: draft.pos || 'All types', style: kind === 'phrase' ? draft.style || facetStyle : 'All styles' });
       const topicFacets = topicSelectionFacets(filterWords(rankedFacetBase, '', 'All collections', draft.level || 'All levels', 'All words', [], false, draft.pos || 'All types').filter(w => matchesPhraseStyle(w.entry, kind === 'phrase' ? draft.style || facetStyle : 'All styles')), collection, subtopic);
       return <>
+      {collectionField(draft.col, patch)}
       {kind === 'word' && (() => {
         const draftWordSource: WordRankSource = draft.rank ?? wordRankSource;
         const wordUnrankedCount = wordFrequencyStore.loaded ? categoryItems.filter(w => wordRank(w, draftWordSource) === null).length : 0;
@@ -265,7 +279,7 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
     </>; }}>{({ draft, patch }) => <>
       <PinyinSearchInput value={draft.q} onChange={q => patch({ q })} py={draft.py} onPyChange={py => patch({ py })} ariaLabel="Search vocabulary" placeholder="Search Chinese, pinyin, or meaning…"/>
     </>}</DraftFilterForm>
-    <LibraryTools layout={{ list: listChoice, onChange: setListChoice }} sort={sortControl} flashcards={kind === 'idiom' ? { category: 'Idioms', ...(status === 'Saved words' ? { saved: true } : {}), ...(collection !== 'All collections' ? { collection } : {}), ...(subtopic !== ALL_SUBTOPICS ? { subtopic } : {}), ...(band !== ALL_IDIOM_BANDS ? { usage: band } : {}), ...(band !== ALL_IDIOM_BANDS && bandUpTo === '1' ? { usageUpTo: '1' as const } : {}) } : { category: kind === 'phrase' ? 'Phrases' : 'Words', ...(status === 'Saved words' ? { saved: true } : {}), ...(collection !== 'All collections' ? { collection } : {}), ...(subtopic !== ALL_SUBTOPICS ? { subtopic } : {}), ...(level !== 'All levels' ? { level } : {}), ...(pos !== 'All types' ? { pos } : {}), ...(kind === 'word' && appliedWordRank ? { usage: appliedWordRank, ...(bandUpTo === '1' ? { usageUpTo: '1' as const } : {}) } : {}), ...(kind === 'word' && appliedWordRank ? { rank: filterWordSource } : {}), ...(kind === 'phrase' && style && style !== 'All styles' ? { style } : {}) }} drawing={kind === 'word' ? { kind: 'Words', ...(status === 'Saved words' ? { saved: true } : {}), ...(collection !== 'All collections' ? { collection } : {}), ...(level !== 'All levels' ? { level } : {}), ...(pos !== 'All types' ? { pos } : {}), ...(appliedWordRank ? { usage: appliedWordRank, ...(bandUpTo === '1' ? { usageUpTo: '1' as const, rank: filterWordSource } : { rank: filterWordSource }) } : {}) } : undefined}/>
+    <LibraryTools layout={{ list: listChoice, onChange: setListChoice }} sort={sortControl} flashcards={kind === 'idiom' ? { category: 'Idioms', ...playSaved, ...(collection !== 'All collections' ? { collection } : {}), ...(subtopic !== ALL_SUBTOPICS ? { subtopic } : {}), ...(band !== ALL_IDIOM_BANDS ? { usage: band } : {}), ...(band !== ALL_IDIOM_BANDS && bandUpTo === '1' ? { usageUpTo: '1' as const } : {}) } : { category: kind === 'phrase' ? 'Phrases' : 'Words', ...playSaved, ...(collection !== 'All collections' ? { collection } : {}), ...(subtopic !== ALL_SUBTOPICS ? { subtopic } : {}), ...(level !== 'All levels' ? { level } : {}), ...(pos !== 'All types' ? { pos } : {}), ...(kind === 'word' && appliedWordRank ? { usage: appliedWordRank, ...(bandUpTo === '1' ? { usageUpTo: '1' as const } : {}) } : {}), ...(kind === 'word' && appliedWordRank ? { rank: filterWordSource } : {}), ...(kind === 'phrase' && style && style !== 'All styles' ? { style } : {}) }} drawing={kind === 'word' ? { kind: 'Words', ...playSaved, ...(collection !== 'All collections' ? { collection } : {}), ...(level !== 'All levels' ? { level } : {}), ...(pos !== 'All types' ? { pos } : {}), ...(appliedWordRank ? { usage: appliedWordRank, ...(bandUpTo === '1' ? { usageUpTo: '1' as const, rank: filterWordSource } : { rank: filterWordSource }) } : {}) } : undefined}/>
     <div className={`vocabulary-workspace ${cardRevealClass(preferences.cardReveal)}`}>{/* Grid character hints (own `gridHints` switch, apart from lessons and detail cards, which sit outside this provider). */}<LessonHintsProvider enabled={preferences.gridHints === true} backLabel={label}><section className="catalog-results" aria-label={`${label} results`} aria-busy={!resultsReady}>
       {!resultsReady ? <div ref={gridFit} className={`word-grid vocab-grid ${gridKindClass} list-view library-list-view${rowClass} is-loading`}><GridCardPlaceholder/></div>
       : kind !== 'idiom' && gridError ? <div className="empty-state"><BookOpen size={32}/><h3>Could not load {label}.</h3><p>Please try opening Vocabulary again.</p></div>

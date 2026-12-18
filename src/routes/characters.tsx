@@ -27,6 +27,7 @@ export const Route = createFileRoute('/characters')({
     if (search['rank'] === 'written' || search['rank'] === 'subtlex' || search['rank'] === 'chipola') out.rank = search['rank'];
     if (search['freq'] === 'written' || search['freq'] === 'subtlex' || search['freq'] === 'chipola') out.freq = search['freq'];
     if (search['status'] === 'saved') out.status = 'saved';
+    const col = str(search['col']); if (col) out.col = col;
     if (search['py'] === 'pinyin' || search['py'] === 'exact') out.py = search['py'];
     if (search['usageUpTo'] === '1' || search['usageUpTo'] === true) out.usageUpTo = '1';
     if (search['strokesUpTo'] === '1' || search['strokesUpTo'] === true) out.strokesUpTo = '1';

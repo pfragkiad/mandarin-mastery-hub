@@ -23,7 +23,7 @@ vi.mock('@/lib/character-enrichment', async importOriginal => ({
 }));
 vi.mock('./workspace', () => ({
   useWorkspace: () => ({
-    items: [], saved: [], toggleSaved: () => {},
+    items: [], saved: [], bookmarkCollections: [], toggleSaved: () => {},
     preferences: { includeTraditional: true, pinyin: true, slow: false, gridHints: hintPreference.enabled },
     catalogVersion: 1, theme: 'light',
   }),
