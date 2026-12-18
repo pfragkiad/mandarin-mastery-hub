@@ -27,6 +27,9 @@ export type PartRoles = {
   /** Exact hanzi the source names as the meaning part (its full form, e.g. 水 not 氵); null
    *  when the source describes that element in words instead of writing a hanzi. */
   meaning: string | null;
+  /** Howell's own short gloss of the sound part ("clean/pure"), when plain. One
+   *  parenthesized idea ("(enclosed land)") is kept without its brackets. */
+  soundGloss?: string;
   /** Howell's own short gloss of the meaning part ("water"), when plain. */
   gloss?: string;
   /** Shuowen 省聲: the sound part appears in abbreviated shape. */
@@ -60,6 +63,18 @@ function leadingElement(text: string): { glyph: string; marked: boolean; rest: H
   return { glyph: first.glyph, marked: first.phonosemantic, rest: tokens.slice(at + 1) };
 }
 
+/** Howell's short wording for the sound element. A single parenthesized idea is the
+ *  same source gloss with its presentation brackets removed; other parentheses, marked
+ *  Japanese senses, arrows or further hanzi fail closed rather than becoming a gloss. */
+function howellSoundGloss(tokens: HowellToken[]): string | undefined {
+  if (!tokens.every(token => token.kind === 'text')) return undefined;
+  let gloss = (tokens.map(token => token.kind === 'text' ? token.text : '').join('').split(':')[0] ?? '').replace(/[.\s]+$/u, '').trim();
+  const wrapped = /^\(([^()]+)\)$/u.exec(gloss);
+  if (wrapped) gloss = wrapped[1]?.trim() ?? '';
+  else if (/[()]/.test(gloss)) return undefined;
+  return gloss && gloss.length <= MAX_GLOSS ? gloss : undefined;
+}
+
 export function howellRoles(text: string): PartRoles | null {
   const blocks = howellPresentation(text).blocks.filter(block => block.kind !== 'gap');
   // The combination must open the note: a preface means it describes another (older) form.
@@ -73,12 +88,13 @@ export function howellRoles(text: string): PartRoles | null {
   const sound = elements[soundAt];
   // "甹# is 丂 as described in 号 …": the # element is being explained, not combined.
   if (!sound || sound.rest.some(token => token.kind === 'glyph')) return null;
+  const soundGloss = howellSoundGloss(sound.rest);
   const other = elements[1 - soundAt] ?? null;
-  if (!other) return { sourceId: 'howell', sound: sound.glyph, meaning: null };
+  if (!other) return { sourceId: 'howell', sound: sound.glyph, meaning: null, ...(soundGloss ? { soundGloss } : {}) };
   // Gloss only when the rest of the element is plain words (no further hanzi or arrows).
   const plain = other.rest.every(token => token.kind === 'text' || token.kind === 'meaning');
   const gloss = plain ? (other.rest.map(token => 'text' in token ? token.text : '').join('').split(':')[0] ?? '').replace(/[.\s]+$/u, '').trim() : '';
-  return { sourceId: 'howell', sound: sound.glyph, meaning: other.glyph, ...(gloss && gloss.length <= MAX_GLOSS && !/[()]/.test(gloss) ? { gloss } : {}) };
+  return { sourceId: 'howell', sound: sound.glyph, meaning: other.glyph, ...(soundGloss ? { soundGloss } : {}), ...(gloss && gloss.length <= MAX_GLOSS && !/[()]/.test(gloss) ? { gloss } : {}) };
 }
 
 const SHUOWEN_FORMULA = /^[从從](\p{Script=Han})[，、]?(\p{Script=Han})(省)?聲$/u;

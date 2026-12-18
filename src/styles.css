@@ -2155,12 +2155,17 @@ html:root .source-info-popover > p { font-size: 13px; }
 .catalog-facts .catalog-rank-label .source-info-trigger { width: 14px; height: 14px; }
 /* Sound and Meaning are separate facts beside Radical. Each reuses the Radical's
    decomposition card: tile + reading/speaker, with the exact record's meaning below.
-   A differing source gets its own labelled card rather than merging historical roles. */
+   Howell's own part wording is a separate, plainly labelled line, never a replacement
+   for the dictionary meaning. A differing source keeps its own labelled card. */
 html:root .catalog-detail .catalog-facts > .sound-meaning-fact { flex: 0 1 auto; min-width: 0; max-width: 100%; }
 .sound-meaning-fact dd { display: flex; flex-direction: column; gap: 8px; }
 .sound-meaning-line { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; min-width: 0; max-width: 100%; }
 .sound-meaning-line > .kangxi-identity-item { flex: 0 1 auto; max-width: 100%; }
-.sound-meaning-line .decomposition-meaning { white-space: normal; overflow-wrap: anywhere; }
+.sound-meaning-line :is(.decomposition-meaning, .decomposition-context) { white-space: normal; overflow-wrap: anywhere; }
+.decomposition-context { display: block; color: var(--foreground); font-size: 12px; line-height: 1.4; }
+:is(.decomposition-context-label, .decomposition-pronunciation-label) { color: var(--terracotta); font-weight: 600; }
+.decomposition-pronunciation-labelled { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 0 var(--decomposition-reading-gap); min-width: 0; }
+.decomposition-pronunciation-label { white-space: nowrap; }
 :is(.sound-meaning-source, .sound-meaning-borrowed) { color: var(--muted-foreground); font-size: 12px; }
 .word-character .pinyin { margin-bottom: 6px; }
 /* Fact labels stay on one shared top row; each value starts directly below its label, so

@@ -34,14 +34,14 @@ describe('sound and meaning parts stated by the sources', () => {
     expect(grouped.sounds.map(row => row.sound)).toEqual(['㫄']);
   });
   it('reads the 青 family and other owner examples from Howell', () => {
-    expect(parts('清')).toEqual([{ sourceId: 'howell', sound: '青', meaning: '水', gloss: 'water' }]);
+    expect(parts('清')).toEqual([{ sourceId: 'howell', sound: '青', soundGloss: 'clean/pure', meaning: '水', gloss: 'water' }]);
     expect(parts('情')[0]).toMatchObject({ sound: '青', meaning: '心' });
     expect(parts('晴')[0]).toMatchObject({ sound: '青', meaning: '日' });
     expect(parts('河')[0]).toMatchObject({ sound: '可', meaning: '水' });
     expect(parts('想')[0]).toMatchObject({ sound: '相', meaning: '心' });
     expect(parts('判')[0]).toMatchObject({ sound: '半', meaning: '刀' });
     expect(parts('刻')[0]).toMatchObject({ sound: '亥', meaning: '刀' });
-    expect(parts('跑')).toEqual([{ sourceId: 'howell', sound: '包', meaning: '足', gloss: 'leg/foot' }]);
+    expect(parts('跑')).toEqual([{ sourceId: 'howell', sound: '包', soundGloss: 'envelop', meaning: '足', gloss: 'leg/foot' }]);
   });
 
   it('reads the traditional form the simplified one borrows from (请 → 請)', () => {
@@ -67,8 +67,13 @@ describe('sound and meaning parts stated by the sources', () => {
     expect(parts('不存在')).toEqual([]);
   });
 
+  it('keeps Howell’s separate sound and meaning wording, including 国’s traditional note', () => {
+    expect(parts('國')).toEqual([{ sourceId: 'howell', sound: '或', soundGloss: 'enclosed land', meaning: '囗', gloss: 'circular enclosure' }]);
+    expect(parts('国')).toEqual([]);
+  });
+
   it('drops punctuation from Howell glosses and never keeps a list of meanings as one', () => {
-    expect(howellRoles('As per 骨# (circulate) + 水 water. However, more follows.')).toMatchObject({ meaning: '水', gloss: 'water' });
-    expect(howellRoles('叚# false + 人: *false*; *deceptive* → *temporary*.')).toEqual({ sourceId: 'howell', sound: '叚', meaning: '人' });
+    expect(howellRoles('As per 骨# (circulate) + 水 water. However, more follows.')).toMatchObject({ soundGloss: 'circulate', meaning: '水', gloss: 'water' });
+    expect(howellRoles('叚# false + 人: *false*; *deceptive* → *temporary*.')).toEqual({ sourceId: 'howell', sound: '叚', soundGloss: 'false', meaning: '人' });
   });
 });

@@ -26,14 +26,18 @@ export function RadicalIdentityInfo({ glyph, fallbackRadical }: { glyph: string;
 
 /** One exact glyph in the facts row, sharing the Radical card's decomposition layout:
  * bordered tile, recorded reading + speaker and optional badge, then its meaning below.
+ * Sound/meaning roles may add a pronunciation label and source-attached contextual gloss;
+ * neither changes the exact record's own reading or dictionary meaning above it.
  * Callers may supply a reviewed meaning override; otherwise the exact record's own
  * presentation is used. No role, family, reading or meaning is inferred from shape. */
-export function DecompositionGlyphFact({ glyph, meaning, badge, label, ink, self = false }: {
+export function DecompositionGlyphFact({ glyph, meaning, badge, label, ink, context, pronunciationLabel, self = false }: {
   glyph: string;
   meaning?: string | undefined;
   badge?: ReactNode;
   label?: string | undefined;
   ink?: string | undefined;
+  context?: string | undefined;
+  pronunciationLabel?: string | undefined;
   self?: boolean;
 }) {
   const { preferences } = useWorkspace();
@@ -47,18 +51,33 @@ export function DecompositionGlyphFact({ glyph, meaning, badge, label, ink, self
   ].filter(Boolean).join(' ') : '';
   const tileInk = ink ?? identityInk;
   const hint = destination ? openDetailsHint(glyph, destination.tab) : glyph;
-  return <SentenceHints backLabel={glyph}><div className="decomposition-part kangxi-identity-item"><SoundExampleGlyph glyph={glyph} className={tileInk} fallback={destination
-    ? <Button asChild variant="ghost" className={`decomposition-glyph ${tileInk}`}><Link to="/characters" search={destination} resetScroll={false} title={label ?? hint} aria-label={label ?? hint}><strong lang="zh-CN">{glyph}</strong></Link></Button>
-    : <span lang="zh-CN" className={`decomposition-glyph decomposition-glyph-static ${tileInk}`}><strong>{glyph}</strong></span>}/><small className="decomposition-facts"><span className="decomposition-facts-row">{record && <ComponentPronunciation glyph={glyph}/>}{badge}</span>{text && <span className="decomposition-meaning"><MeaningText text={text}/></span>}</small></div></SentenceHints>;
+  const pronunciation = record ? <ComponentPronunciation glyph={glyph}/> : null;
+  return <SentenceHints backLabel={glyph}><div className="decomposition-part kangxi-identity-item">
+    <SoundExampleGlyph glyph={glyph} className={tileInk} fallback={destination
+      ? <Button asChild variant="ghost" className={`decomposition-glyph ${tileInk}`}><Link to="/characters" search={destination} resetScroll={false} title={label ?? hint} aria-label={label ?? hint}><strong lang="zh-CN">{glyph}</strong></Link></Button>
+      : <span lang="zh-CN" className={`decomposition-glyph decomposition-glyph-static ${tileInk}`}><strong>{glyph}</strong></span>}/>
+    <small className="decomposition-facts">
+      <span className="decomposition-facts-row">{pronunciation && (pronunciationLabel
+        ? <span className="decomposition-pronunciation-labelled"><span className="decomposition-pronunciation-label">{pronunciationLabel}</span>{pronunciation}</span>
+        : pronunciation)}{badge}</span>
+      {text && <span className="decomposition-meaning"><MeaningText text={text}/></span>}
+      {context && <span className="decomposition-context"><span className="decomposition-context-label">In this character:</span> {context}</span>}
+    </small>
+  </div></SentenceHints>;
 }
 
 /** Shared exact-identity radical entries for the metadata row, matching Decomposition.
- * Callers supply sourced family links; this presentation never infers a family. */
-export function RadicalIdentityCards({ radicals }: { radicals: RadicalLink[] }) {
+ * Callers supply sourced family links and any source-stated role wording by exact glyph;
+ * this presentation never infers a family or substitutes one form for another. */
+export function RadicalIdentityCards({ radicals, details = {} }: {
+  radicals: RadicalLink[];
+  details?: Record<string, { context?: string | undefined; pronunciationLabel?: string | undefined }>;
+}) {
   return <div className="kangxi-identity-rows">{radicals.map(radical => {
     // Reviewed per-reading meanings join like the grid card; no related-character pointers.
     const record = glyphIndex()[radical.glyph];
     const meaning = record?.meaning ? stripKangxiLabel(cardMeaning(radical.glyph, record.pinyin, record.meaning, record.kind)) : undefined;
-    return <DecompositionGlyphFact key={radical.id} glyph={radical.glyph} ink="is-radical" label={`Kangxi radical ${radical.number} · ${openDetailsHint(radical.glyph, 'Radicals')}`} badge={<span className="word-hsk-id radical-tag">Radical #{radical.number}</span>} {...(meaning ? { meaning } : {})}/>;
+    const detail = details[radical.glyph];
+    return <DecompositionGlyphFact key={radical.id} glyph={radical.glyph} ink="is-radical" label={`Kangxi radical ${radical.number} · ${openDetailsHint(radical.glyph, 'Radicals')}`} badge={<span className="word-hsk-id radical-tag">Radical #{radical.number}</span>} context={detail?.context} pronunciationLabel={detail?.pronunciationLabel} {...(meaning ? { meaning } : {})}/>;
   })}</div>;
 }
