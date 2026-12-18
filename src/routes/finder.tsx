@@ -1,5 +1,6 @@
 import { createFileRoute } from '@tanstack/react-router';
 import { HanziFinderPage } from '@/components/tutor/hanzi-finder';
+import { HanziFinderSheet } from '@/components/tutor/hanzi-finder-sheet';
 import { FINDER_SCOPES, type FinderScope } from '@/lib/hanzi-finder-records';
 import { pageHead } from '@/lib/mandarin';
 
@@ -23,11 +24,11 @@ function FinderRoute() {
   const { scope, similar, subStrokes } = Route.useSearch();
   const navigate = Route.useNavigate();
   const matchingMode = subStrokes ? { subStrokes: true as const } : {};
-  return <HanziFinderPage scope={scope ?? 'all'} similar={similar} subStrokes={subStrokes ?? false}
+  return <HanziFinderSheet onClose={() => { void navigate({ to: '/characters', search: { tab: scope === 'Components' || scope === 'Radicals' ? scope : 'Characters' } }); }}><HanziFinderPage scope={scope ?? 'all'} similar={similar} subStrokes={subStrokes ?? false}
     onSubStrokes={enabled => { void navigate({ search: { ...(scope ? { scope } : {}), ...(similar ? { similar } : {}), ...(enabled ? { subStrokes: true } : {}) }, resetScroll: false }); }}
     onScope={next => { void navigate({ search: { ...(next === 'all' ? {} : { scope: next }), ...(similar ? { similar } : {}), ...matchingMode }, resetScroll: false }); }}
     // Editing the forwarded strokes makes it the learner's own drawing: replace (not push) so Back skips the half-edited state.
     onLeaveSimilar={() => { void navigate({ search: { ...(scope ? { scope } : {}), ...matchingMode }, replace: true, resetScroll: false }); }}
     // A match tile's "Find similar" button: that glyph becomes the reference. Pushed, so Back returns to the previous one.
-    onSimilar={next => { void navigate({ search: { ...(scope ? { scope } : {}), similar: next, ...matchingMode }, resetScroll: false }); }}/>;
+    onSimilar={next => { void navigate({ search: { ...(scope ? { scope } : {}), similar: next, ...matchingMode }, resetScroll: false }); }}/></HanziFinderSheet>;
 }

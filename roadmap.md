@@ -1560,3 +1560,6 @@
 - [x] Collection filter (bookmark collections, counted per tab) replaces the Saved button; collections only, Course stays in games (owner answer).
 - [ ] Not built from the mockup (owner to confirm): inline Rank/Strokes sliders inside the panel (the existing dropdowns are used), "+ New collection" in the filter, chips opening the panel; the Graphical components view keeps its plain search row.
 - [ ] grid-loading-placeholder and character-detail-source tests fail from before this change (their router mocks lack useLocation).
+
+## Hanzi Finder detail window
+- [x] Reuse the shared detail shell, place drawing above one scrolling matches container, preserve eraser/matching and verify wide/narrow navigation.

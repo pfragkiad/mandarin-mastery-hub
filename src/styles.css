@@ -7881,3 +7881,31 @@ html:root .library-control-popover { width: min(380px, calc(100vw - 24px)); max-
 .collection-filter-list { display: grid; padding: 0 12px 8px; max-height: 220px; overflow-y: auto; scrollbar-gutter: stable; }
 .collection-filter-option { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 10px; min-height: 36px; font-size: var(--ui-control-size, 14px); cursor: pointer; }
 .collection-filter-option .bookmark-collection-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* Finder uses the existing detail shell with one top drawing area and a contained
+   results viewport. Stable gutters prevent count/column feedback while matching. */
+html:root .finder-sheet { --detail-sheet-default-width: 960px; }
+.finder-sheet .finder-layout { display: flex; flex-direction: column; gap: 22px; --finder-tile-min: 168px; --finder-tile-gap: 14px; }
+.finder-sheet .finder-board-column { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; width: 100%; }
+.finder-sheet .finder-board { flex: 0 1 var(--finder-square-size, 240px); width: min(100%, var(--finder-square-size, 240px)); margin: 0; }
+.finder-sheet .finder-board .writing-grid { margin: 0; }
+.finder-sheet .finder-control-column { flex: 1 1 210px; min-width: 0; }
+.finder-sheet .finder-controls { margin-top: 0; }
+.finder-sheet .finder-control-column > .finder-status { margin: 12px 0 0; font-size: 13px; color: var(--muted-foreground); }
+.finder-sheet .finder-results { width: 100%; border-top: 1px solid var(--border); padding-top: 16px; }
+.finder-sheet .finder-results-head { margin-bottom: 12px; }
+.finder-sheet .finder-results-head h2 { flex-basis: auto; }
+.finder-sheet .finder-scope { margin-bottom: 14px; }
+.finder-matches-scroll { max-height: 42dvh; min-height: 100px; overflow-y: auto; overflow-x: hidden; scrollbar-gutter: stable; padding: 12px; border: 1px solid var(--border); border-radius: var(--form-radius); background: color-mix(in oklab, var(--background) 45%, transparent); }
+.finder-matches-scroll .record-gap { margin: 0; }
+.finder-matches-scroll .finder-hits { align-content: start; }
+.finder-matches-scroll:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+
+.finder-sheet-body { container: finder-content / inline-size; }
+@container finder-content (max-width: 520px) {
+  .finder-sheet .finder-board { flex-basis: min(var(--finder-square-size, 240px), 190px); width: min(100%, var(--finder-square-size, 240px), 190px); }
+  .finder-sheet .finder-board-column { gap: 16px; }
+  .finder-sheet .finder-page .library-heading { margin-bottom: 14px; }
+  .finder-sheet .finder-page .page-intro { margin-top: 10px; font-size: 13px; }
+  .finder-sheet .finder-similar-note { font-size: 12px; margin-bottom: 14px; }
+}
