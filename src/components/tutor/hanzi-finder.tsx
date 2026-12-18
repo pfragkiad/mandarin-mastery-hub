@@ -26,6 +26,7 @@ import { eraseFinderStrokes } from '@/lib/finder-eraser';
 import { RecordLayoutToggle } from './library-tools';
 import { ExampleTabBar } from './example-tabs';
 import { DecompositionGlyphFact } from './radical-identity';
+import { CharacterSmallCard } from './character-small-card';
 
 /**
  * HanziFinderPage — draw a character on the board and see the catalogue glyphs
@@ -461,8 +462,9 @@ export function HanziFinderPage({ scope, similar, list = false, onList, subStrok
           <Button variant="ghost" size="icon" className="stroke-pill canvas-switch" aria-label="Undo" disabled={!strokes.length} title="Undo the last stroke (Ctrl/⌘Z)" onClick={() => commit(rememberedStrokes.slice(0, -1))}><Undo2/></Button>
           <Button variant="ghost" size="icon" className="stroke-pill canvas-switch" aria-label="Clear" disabled={!strokes.length} title="Clear the board" onClick={() => commit([])}><Trash2/></Button>
         </div></div>
-        {/* Exact reference form uses the shared decomposition card, separate from drawing tools. */}
-        {similar && <div className="finder-reference-card" role="group" aria-label="Reference glyph"><DecompositionGlyphFact glyph={similar} ink={similarRecord ? glyphCardInk(similarRecord.kind, similarRecord.entry.script, isRadicalGlyph(similarRecord.entry, similarRecord.kind)) : undefined} meaning={similarRecord ? glyphLead(similarRecord.kind, similar, similarRecord.entry.pinyin, similarRecord.entry.meaning).lead : undefined}/></div>}
+        {/* Exact reference record uses the same small grid card as detail sections;
+            an unrecorded form stays a plain glyph rather than a fabricated record. */}
+        {similar && <div className="finder-reference-card" role="group" aria-label="Reference glyph">{similarRecord ? <CharacterSmallCard entry={similarRecord.entry} kind={similarRecord.kind}/> : <DecompositionGlyphFact glyph={similar}/>}</div>}
         </div>
         <div className="finder-draw-footer">
           <label className="finder-live-row"><Switch checked={live} onCheckedChange={setLive} aria-label="Live results"/><span>Live results</span><span className="finder-count">· {strokes.length} {strokes.length === 1 ? 'stroke' : 'strokes'}</span></label>

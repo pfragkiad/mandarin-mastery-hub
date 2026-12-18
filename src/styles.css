@@ -7951,4 +7951,4 @@ html:root .finder-hits-list .finder-hit-text > .hit-kind { margin: 0; }
 
 .finder-draw-reference-row { display: flex; align-items: flex-start; flex-wrap: wrap; gap: 16px 24px; width: 100%; }
 .finder-draw-reference-row > .finder-draw-stage { flex: 0 1 calc(var(--finder-square-size, 360px) + 64px); min-width: 0; }
-.finder-reference-card { flex: 0 1 240px; max-width: 100%; }
+.finder-reference-card { flex: 0 1 400px; min-width: 0; max-width: 100%; }
