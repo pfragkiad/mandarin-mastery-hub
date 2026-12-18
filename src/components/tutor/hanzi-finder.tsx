@@ -27,6 +27,7 @@ import { RecordLayoutToggle } from './library-tools';
 import { ExampleTabBar } from './example-tabs';
 import { DecompositionGlyphFact } from './radical-identity';
 import { CharacterSmallCard } from './character-small-card';
+import { CopyHanzi } from './copy-hanzi';
 
 /**
  * HanziFinderPage — draw a character on the board and see the catalogue glyphs
@@ -228,8 +229,8 @@ export function FinderHitTile({ hit, onOpen, onSimilar }: { hit: FinderHit; onOp
         the library grids) instead of an open button; the reading/meaning block below still
         opens the glyph's card, so the record stays one click away. */}
     {hints?.enabled
-      ? <HintChar glyph={hit.glyph} className="finder-hit-open finder-hit-glyph-open"><FinderHitGlyph glyph={hit.glyph} traditional={hit.entry.script === 'Traditional'}/></HintChar>
-      : <button type="button" className="finder-hit-open finder-hit-glyph-open" title={`Open ${hit.glyph} in ${hit.kind}`} onClick={onOpen}><FinderHitGlyph glyph={hit.glyph} traditional={hit.entry.script === 'Traditional'}/></button>}
+      ? <HintChar glyph={hit.glyph} className="finder-hit-open finder-hit-glyph-open"><FinderHitGlyph glyph={hit.glyph} traditional={hit.entry.script === 'Traditional'}/><CopyHanzi text={hit.glyph}/></HintChar>
+      : <button type="button" className="finder-hit-open finder-hit-glyph-open" title={`Open ${hit.glyph} in ${hit.kind}`} onClick={onOpen}><FinderHitGlyph glyph={hit.glyph} traditional={hit.entry.script === 'Traditional'}/><CopyHanzi text={hit.glyph}/></button>}
     <button type="button" className="finder-hit-open finder-hit-text" title={`Open ${hit.glyph} in ${hit.kind}`} onClick={onOpen}>
     <RecordReading glyph={hit.glyph} kind={hit.kind} entry={hit.entry} textClassName="finder-hit-pinyin"/>
     <span className="finder-hit-meaning">{glyphLead(hit.kind, hit.glyph, hit.entry.pinyin, hit.entry.meaning).lead}</span>

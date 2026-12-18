@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import { act, fireEvent, render, screen } from '@testing-library/react';
+import { act, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { FinderHitTile, RecordReading, finderBesideCount, finderBoardFor, finderSideColumnsFor, finderResizeFor } from './hanzi-finder';
 import { WorkspaceProvider } from './workspace';
 import type { LibraryEntry } from '@/lib/character-library';
@@ -28,6 +28,17 @@ async function renderTile(onOpen = vi.fn(), onSimilar = vi.fn()) {
 }
 
 describe('finder match tile', () => {
+  it('copies the exact match glyph without opening its card or changing the reference', async () => {
+    const writeText = vi.fn().mockResolvedValue(undefined);
+    Object.defineProperty(navigator, 'clipboard', { configurable: true, value: { writeText } });
+    const { onOpen, onSimilar } = await renderTile();
+    fireEvent.click(screen.getByRole('button', { name: 'Copy 大' }));
+    await waitFor(() => expect(screen.getByRole('button', { name: 'Copied 大' })).toBeInTheDocument());
+    expect(writeText).toHaveBeenCalledWith('大');
+    expect(onOpen).not.toHaveBeenCalled();
+    expect(onSimilar).not.toHaveBeenCalled();
+  });
+
   it('offers opening the card and making the match the reference as two separate controls', async () => {
     await renderTile();
     // Both open targets (character box, reading/meaning block) and the pen must be
