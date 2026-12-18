@@ -206,7 +206,6 @@ function flushRows() {
   for (const grid of grids) {
     if (detailResizeActive(grid)) { pendingGrids.add(grid); continue; }
     const cards = Array.from(rowCards).filter(c => c.el.isConnected && gridOf(c.el) === grid);
-    resetSmallCardMetadata(cards.map(c => c.el));
     // Cards with a custom fit reuse their measured result while content and width are
     // unchanged; a card that was stacked only for its row is measured again, because its own
     // side layout (and font steps) must come back if the row no longer stacks.
@@ -224,116 +223,27 @@ function flushRows() {
       if (!own.get(c) && stacked[index]) { c.el.dataset['stacked'] = ''; resetTextFonts(c.el); c.rowStacked = true; }
     }
     for (const c of cards) if (!c.fit) finishFit(c.el);
-    layoutSmallCardMetadata(cards.map(c => c.el));
     syncSmallCardHeadBands(cards.map(c => c.el));
   }
 }
 
-/** Small grid cards put the shared bookmark in the header band of their right-edge strip
- * (styles.css .small-card-bookmark) and start the chevron's clickable area where that band
- * ends. The header can wrap to a second line on a narrow card, so the band is measured from
- * the header's own box instead of assumed from its min-height. A card whose header collapsed
- * into the reading line keeps the CSS token band. */
+/** Small grid cards keep rank and pills in a permanent header shared with the bookmark.
+ * The chevron starts below that band. Contextual notes can make the header taller, so
+ * measure its actual box rather than assuming the rank/pill min-height. */
 export function syncSmallCardHeadBands(bodies: readonly HTMLElement[]) {
   for (const body of bodies) {
     const card = body.closest<HTMLElement>('.glyph-parent-card');
     if (!card || !card.querySelector(':scope > .small-card-bookmark')) continue;
     const header = smallCardHeader(body);
-    if (!header || header.hasAttribute('data-header-empty')) continue;
+    if (!header) continue;
     const edge = parseFloat(getComputedStyle(card).paddingTop) || 0;
     const height = header.getBoundingClientRect().height;
     if (height > 0) card.style.setProperty('--small-card-head-band', `${Math.round(edge + height)}px`);
   }
 }
 
-/** Keep rank and pills in React's header DOM; only their visual position changes.
- * Measure after the shared body fit, then place the complete metadata beside the
- * reading only when every card in that visual row can keep it on one line. No cloning,
- * reparenting, pronunciation changes or per-card React updates are involved. */
-const SMALL_CARD_METADATA = ':scope > .component-reuse-label, :scope > .pinyin-character-ranks, :scope > .word-hsk-id, :scope > .sentence-style-pill';
 function smallCardHeader(body: HTMLElement): HTMLElement | null {
   return body.closest('.glyph-usage-example, .glyph-parent-card')?.querySelector<HTMLElement>(':scope > .example-card-meta') ?? null;
-}
-
-/** The movable metadata is deliberately direct header content: paired ranks move as
- * one unit. Phrase/idiom categories travel with their ranks; other cards' contextual
- * topics and the details arrow keep their own places; a Same-as note becomes the
- * card's footer (CSS) whenever the header would otherwise be empty. */
-export function smallCardMetadataItems(header: HTMLElement): HTMLElement[] {
-  const selector = header.closest('.detail-sentence-card')
-    ? `${SMALL_CARD_METADATA}, :scope > .example-card-topic`
-    : SMALL_CARD_METADATA;
-  return Array.from(header.querySelectorAll<HTMLElement>(selector));
-}
-
-export function resetSmallCardMetadata(bodies: readonly HTMLElement[]) {
-  for (const body of bodies) {
-    const header = smallCardHeader(body);
-    if (!header) continue;
-    delete header.dataset['metadataInline'];
-    delete header.dataset['headerEmpty'];
-    for (const item of smallCardMetadataItems(header)) {
-      item.style.removeProperty('--small-metadata-left');
-      item.style.removeProperty('--small-metadata-top');
-    }
-  }
-}
-
-export function layoutSmallCardMetadata(bodies: readonly HTMLElement[]) {
-  const candidates = bodies.map(body => {
-    const header = smallCardHeader(body);
-    const metadata = header ? smallCardMetadataItems(header) : [];
-    const reading = body.querySelector<HTMLElement>('.example-pinyin-row, .sentence-pinyin');
-    const facts = reading?.closest<HTMLElement>('.glyph-usage-facts, .sentence-reading');
-    const readingBox = reading?.getBoundingClientRect();
-    const available = facts?.getBoundingClientRect();
-    const widths = metadata.map(item => item.getBoundingClientRect().width);
-    const gap = header ? parseFloat(getComputedStyle(header).columnGap) || 6 : 6;
-    const needed = widths.reduce((sum, width) => sum + width + gap, 0);
-    // Phrase/idiom readings can take a full-width line below Hanzi and still have
-    // room for metadata. Judge that line's actual space, not the Hanzi's stacking.
-    const stackedHeader = body.hasAttribute('data-stacked') && !body.closest('.detail-sentence-card');
-    // A contextual label already reserves this header row: keep its pills and
-    // ranks there rather than crowding the reading and leaving a half-empty header.
-    const occupiedHeader = header && Array.from(header.children).some(child =>
-      !metadata.includes(child as HTMLElement) && !child.classList.contains('detail-arrow-link') &&
-      !child.classList.contains('exact-glyph-label') && Boolean(child.textContent?.trim()));
-    const blocked = occupiedHeader || stackedHeader || (metadata.length > 0 && (
-      !reading || !readingBox || !available || readingBox.width <= 0 ||
-      lineCount(reading) > 1 || readingBox.right + needed > available.right + 1
-    ));
-    return { body, header, metadata, reading, widths, gap, top: rowKey({ el: body, shrinkText: false }), stacked: blocked };
-  });
-  const headersOnly = synchronizedRowStacks(candidates);
-  // Three passes — write the header state, read every final position, write the offsets —
-  // so a long list is laid out once here instead of once per card.
-  const placed = candidates.filter((candidate, index) => {
-    const { body, header, metadata, reading } = candidate;
-    if (headersOnly[index] || !header || !metadata.length || !reading) return false;
-    if (!body.closest('.glyph-parent-card')) return false;
-    header.dataset['metadataInline'] = '';
-    const onlyMetadataAndArrow = Array.from(header.children).every(child => metadata.some(item => item === child) || child.classList.contains('detail-arrow-link')
-      // The Same-as note leaves the header for the card footer once the rank sits beside the reading.
-      || child.classList.contains('exact-glyph-label'))
-      && Array.from(header.childNodes).every(node => node.nodeType !== Node.TEXT_NODE || !node.textContent?.trim());
-    if (onlyMetadataAndArrow) header.dataset['headerEmpty'] = '';
-    return true;
-  });
-  // Removing an empty header may move the reading up; measure its final position.
-  const boxes = placed.map(({ body, reading }) => {
-    const card = body.closest<HTMLElement>('.glyph-parent-card')!;
-    return { readingBox: reading!.getBoundingClientRect(), origin: card.getBoundingClientRect(), clientLeft: card.clientLeft, clientTop: card.clientTop };
-  });
-  for (const [index, { metadata, widths, gap }] of placed.entries()) {
-    const box = boxes[index];
-    if (!box) continue;
-    let left = box.readingBox.right - box.origin.left - box.clientLeft + gap;
-    for (const [itemIndex, item] of metadata.entries()) {
-      item.style.setProperty('--small-metadata-left', `${left}px`);
-      item.style.setProperty('--small-metadata-top', `${box.readingBox.top + box.readingBox.height / 2 - box.origin.top - box.clientTop}px`);
-      left += (widths[itemIndex] ?? 0) + gap;
-    }
-  }
 }
 
 /** Row decision: only visual companions in the same row inherit a stacked layout. */

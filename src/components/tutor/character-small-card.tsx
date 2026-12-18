@@ -83,9 +83,8 @@ export function CharacterSmallCard({ entry, kind, sameLabel, headerNote, masked 
         <SmallGridMeaning text={glyphLead(kind, entry.hanzi, entry.pinyin, entry.meaning).lead} after={masked ? undefined : <CharacterMeaningsBadge glyph={entry.hanzi} reading={entry.pinyin} meaning={entry.meaning} kind={kind}/>}/></>}
       </span>
     </DetailExampleReference>
-    {/* The "Same as …" note exists twice and CSS shows one: in the header when this row's cards
-        all have a header line, otherwise (rank beside the reading, no header) as this footer, so
-        the hanzi tile stays level with the other cards in the row. */}
+    {/* The header permanently holds rank/pills and the bookmark; "Same as …" stays
+        in the footer so it cannot compete for that metadata line. */}
     {sameLabel && <p className="small-card-same-footer exact-glyph-label">{sameLabel}</p>}
   </div>;
 }

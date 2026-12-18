@@ -644,17 +644,12 @@ html .workspace.is-collapsed .help-link svg:last-child { display: none; }
 .example-card-topic { font-size: 11px; line-height: 14px; color: var(--muted-foreground); }
 html:root :is(.glyph-usage-facts-row, .example-card-meta) :is(.component-reuse-label, .example-card-topic) { font-size: 13px; line-height: 1.4; }
 .example-card-meta { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; text-align: left; }
-/* Small-card rank and pills stay in the shared header unless the entire visual row
-   fits them beside pinyin. Only their visual position changes: exact rank tooltips,
-   pill colours, navigation and the common library cards remain untouched. */
-.glyph-parent-card:has(> .example-card-meta[data-metadata-inline]) { position: relative; }
-.glyph-parent-card > .example-card-meta[data-metadata-inline] > :is(.component-reuse-label, .pinyin-character-ranks, .word-hsk-id, .sentence-style-pill) { position: absolute; left: var(--small-metadata-left); top: var(--small-metadata-top); transform: translateY(-50%); margin: 0; }
-/* Phrase/idiom categories are part of the same measured metadata unit, not a
-   second header after their rank and pills move beside the reading. */
-.detail-sentence-card > .example-card-meta[data-metadata-inline] > .example-card-topic { position: absolute; left: var(--small-metadata-left); top: var(--small-metadata-top); transform: translateY(-50%); margin: 0; white-space: nowrap; }
-/* Once the rank and pills join the reading, an otherwise empty header must not leave
-   a blank line above the Hanzi. A remaining topic/note keeps the ordinary header row. */
-.glyph-parent-card > .example-card-meta[data-metadata-inline][data-header-empty] { display: contents; }
+/* Small-card ranks and pills always occupy the reserved header with the bookmark.
+   They never relocate beside the reading or wrap onto another line; contextual notes
+   may wrap in the remaining space without splitting these atomic metadata items. */
+.glyph-parent-card > .example-card-meta { flex-wrap: nowrap; }
+.glyph-parent-card > .example-card-meta > :is(.component-reuse-label, .pinyin-character-ranks, .word-hsk-id, .sentence-style-pill) { flex: none; white-space: nowrap; }
+.glyph-parent-card > .example-card-meta > .pinyin-character-ranks { flex-wrap: nowrap; }
 /* The shared detail arrow (styles.css .detail-arrow-link) rides at the far right of a small
    grid card's header row, vertically centred on the label line, in both display sizes.
    Its square hit target is taller than the label line, so negative block margins keep it from
@@ -2683,8 +2678,8 @@ html .catalog-detail-glyph-row > strong.card-ink-radical.traditional-character {
 }
 /* With no in-flow header, mirror the established lower inset above the Hanzi.
    Keep the copy stamp and lower clearance unchanged, including collapsed headers. */
-.detail-sheet .sentence-section .glyph-usage-example:not(:has(> .example-card-meta:not([data-header-empty]))),
-:is(.detail-sheet, .pinyin-characters) .glyph-parent-card:not(:has(> .example-card-meta:not([data-header-empty]))) {
+.detail-sheet .sentence-section .glyph-usage-example:not(:has(> .example-card-meta)),
+:is(.detail-sheet, .pinyin-characters) .glyph-parent-card:not(:has(> .example-card-meta)) {
   padding-top: calc(var(--small-card-edge-gap) + var(--grid-card-copy-overhang));
 }
 .detail-sheet .kangxi-identity-rows { min-width: 0; }
