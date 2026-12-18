@@ -7874,8 +7874,9 @@ html:root .bookmark-collection-menu > .bookmark-collection-option { display: gri
 .bookmark-collection-check { display: grid; place-items: center; width: 16px; height: 16px; color: var(--primary); }
 .bookmark-collection-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: left; }
 html:root .bookmark-collection-menu > .bookmark-collection-manage { margin-top: 4px; border-top: 1px solid var(--border); border-radius: 0; color: var(--muted-foreground); }
-/* The small-card wrapper brings its own top rule and spacing; each section already draws one. */
+/* Collections keeps only the divider below its tabs, not above each card section. */
 html:root .collections-page .collections-cards.detail-examples { margin-top: 0; padding-top: 0; border-top: 0; --detail-example-min-width: 320px; }
+html:root .collections-page .collections-section { border-top: 0; padding-top: 0; }
 html:root .collections-page .collections-section .glyph-usage-parents:not(.example-list) { grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--detail-example-min-width)), 1fr)); }
 
 /* Grid pages (Glyphs, Vocabulary) keep one control layout at every width: the search on its
