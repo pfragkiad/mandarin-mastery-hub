@@ -76,7 +76,7 @@ describe("local Fish Audio proxy", () => {
     });
     expect(JSON.parse(String(init.body))).toEqual({
       text: "<|phoneme_start|>da4<|phoneme_end|><|phoneme_start|>xue2<|phoneme_end|><|phoneme_start|>sheng1<|phoneme_end|>",
-      reference_id: "933563129e564b19a115bedd57b7406a",
+      reference_id: "9cfa30b01e1a49108846e9db850052cf",
       format: "mp3",
       language: "zh-CN",
     });

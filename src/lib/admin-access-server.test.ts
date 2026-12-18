@@ -85,7 +85,7 @@ describe("hosted protected Fish audio", () => {
     });
     expect(JSON.parse(String(init?.body))).toEqual({
       text: "你好",
-      reference_id: "933563129e564b19a115bedd57b7406a",
+      reference_id: "9cfa30b01e1a49108846e9db850052cf",
       format: "mp3",
       language: "zh-CN",
     });

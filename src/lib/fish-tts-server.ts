@@ -1,7 +1,9 @@
 import { checkAdminAccess, serverSecret } from "./admin-access-server";
 import { fishPronunciationText } from "./fish-pronunciation";
 
-const voice = "933563129e564b19a115bedd57b7406a";
+// Fish Audio's native Standard Mandarin voice "普通话" (educational, clear narration).
+// The English demo voice "Sarah" spoke cross-lingual Chinese with a foreign accent.
+const voice = "9cfa30b01e1a49108846e9db850052cf";
 const headers = { "Cache-Control": "no-store", "Content-Type": "text/plain; charset=utf-8" };
 
 function reply(status: number, message: string): Response {
