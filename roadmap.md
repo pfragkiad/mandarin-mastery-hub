@@ -1563,3 +1563,5 @@
 
 ## Hanzi Finder detail window
 - [x] Reuse the shared detail shell, place drawing above one scrolling matches container, preserve eraser/matching and verify wide/narrow navigation.
+- [x] Confirmed the new native Standard Mandarin Fish voice is global: one audio pipeline, one voice setting, verified on a word, character, component, radical and the finder.
+- [x] Audited playback wiring: one audio pipeline plus shared speaker components (reading speakers 22 files, example speakers 21, playback icon 13); no surface reimplements speech.
