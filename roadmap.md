@@ -1550,3 +1550,4 @@
 - [x] Corrected Fish Audio for 大学生 by sending its exact recorded reading as da4/xue2/sheng1 phoneme controls; unsupported alignments fail closed. Live playback and 12 focused audio tests pass.
 - [x] Stopped the 电 detail view's every-frame two/three-column oscillation by reserving the outer scrollbar gutter; reproduced at 1040px with real desktop scrollbars and verified stable afterwards. Related detail-grid tests pass.
 - [x] Generalized scrollbar stability to expanded grids, readings, search and other dynamic panels; verified the shared record/sound/readings/search shells through real-scrollbar column breakpoints with no recurring reflow. 58 focused tests pass and the preview build is clean.
+- [x] Vocabulary List view: when the list is resized narrower, pinyin/labels/rank crowd against the Hanzi tile while the row has lots of empty space (owner screenshots image-1678/1679).

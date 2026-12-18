@@ -113,7 +113,7 @@ function HowellInline({ text, selfGlyph }: { text: string; selfGlyph: string }) 
  *  Following the link opens that card on its Etymology tab (requestDetailTab), so reading
  *  continues there and Back returns here. The speaker sits outside the link so listening never navigates; `marked` puts Howell's #
  *  right after the tile it was written after. */
-function HowellGlyph({ glyph, self, marked }: { glyph: string; self: boolean; marked: boolean }) {
+export function HowellGlyph({ glyph, self, marked, openTab = 'etymology' }: { glyph: string; self: boolean; marked: boolean; /** Tab the linked card opens on; null keeps that card's usual tab (facts row). */ openTab?: 'etymology' | null }) {
   const { preferences, catalogVersion } = useWorkspace();
   const hints = useLessonHints();
   const record = useMemo(() => {
@@ -134,7 +134,7 @@ function HowellGlyph({ glyph, self, marked }: { glyph: string; self: boolean; ma
   const tile = record && hints?.enabled
     ? <HintChar glyph={glyph} className={tileClass}/>
     : record && !self
-    ? <Link to="/characters" search={record.search} resetScroll={false} onClick={event => { if (event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) requestDetailTab('etymology'); }} className={tileClass} title={label} aria-label={label} lang="zh-CN">{glyph}</Link>
+    ? <Link to="/characters" search={record.search} resetScroll={false} onClick={event => { if (event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey && openTab) requestDetailTab(openTab); }} className={tileClass} title={label} aria-label={label} lang="zh-CN">{glyph}</Link>
     : <span className={tileClass} lang="zh-CN">{glyph}</span>;
   const pinyin = record?.hint.pinyin;
   return <span className="howell-glyph-wrap">

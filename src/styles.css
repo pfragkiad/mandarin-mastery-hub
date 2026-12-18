@@ -2154,6 +2154,16 @@ html:root .source-info-popover > p { font-size: 13px; }
 .example-listen:disabled, .catalog-detail .component-pronunciation button:disabled { color: var(--muted-foreground); }
 .catalog-detail .catalog-facts { grid-template-columns: repeat(auto-fit, minmax(90px, max-content)); column-gap: 40px; }
 .catalog-facts .catalog-rank-label .source-info-trigger { width: 14px; height: 14px; }
+/* Sound and meaning parts fact: one line per source, each part a role caption + the shared
+   Etymology tile; parts wrap whole so a tile never separates from its caption. */
+/* Unlike the other fixed facts it may shrink so its parts wrap inside a narrow card. */
+html:root .catalog-detail .catalog-facts > .sound-meaning-fact { flex: 0 1 auto; min-width: 0; max-width: 100%; }
+.sound-meaning-fact dd { display: flex; flex-direction: column; gap: 6px; }
+.sound-meaning-line { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; }
+.sound-meaning-part { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+:is(.sound-meaning-role, .sound-meaning-source, .sound-meaning-borrowed) { color: var(--muted-foreground); font-size: 12px; }
+.sound-meaning-source { flex-basis: 100%; }
+.sound-meaning-gloss { font-size: 13px; white-space: normal; }
 .word-character .pinyin { margin-bottom: 6px; }
 /* Fact labels stay on one shared top row; each value starts directly below its label, so
    plain text facts line up with the first line of taller cells (frequency rows, radical box). */
@@ -7711,8 +7721,10 @@ html:root .record-row-grid .record-row-forms-tiles:is(:hover, :focus-visible) { 
   html:root .record-row-grid.vocab-phrase-grid .record-row-card .word-character > .pinyin { grid-column: 1 / 3; grid-row: 2; }
   html:root .record-row-grid.vocab-phrase-grid .record-row-card .word-open > :is(.word-meaning, .catalog-entry-paired, .tile-absent) { grid-column: 1 / 4; grid-row: 3; }
 }
-@container library-record (max-width: 640px) {
-  html:root .record-row-grid .record-row-card { column-gap: 6px; }
+/* Stacked rows: the tile's copy stamp hangs 12px past its corner, so the reading, rank and
+   pills start a clear 12px beyond it instead of touching it (the row has the room). */
+@container library-record (max-width: 959px) {
+  html:root .record-row-grid .record-row-card { column-gap: 24px; }
 }
 
 /* ── Collections page and the bookmark collection menu ─────────────────────────────────
