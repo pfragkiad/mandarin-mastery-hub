@@ -186,7 +186,7 @@ function SoundKindSection({ kind, id, label, noun, icon, base, tone, backLabel, 
           {/* The shared bookmark sits in the card's header band, above the round chevron, and
               writes the exact record the card's own arrow opens (its primary form). */}
           <RailBookmark className="small-card-bookmark" hanzi={first.hanzi} recordId={first.id} bookmarked={saved.includes(first.id)} onBookmark={() => toggleSaved(first.id)}/>
-          <ExampleCardMeta identity={metadata} link={arrow}/>
+          <ExampleCardMeta identity={<>{metadata}{secondary && <span className="word-hsk-id phrase-style-pill sound-secondary-pill" title={`${reading} is a secondary reading of ${first.hanzi}; its primary reading is ${primaryReading(first.hanzi)}.`}>Secondary reading</span>}</>} link={arrow}/>
           <DetailExampleReference>
           {/* Hanzi hints and grouped-form links stay above the card-wide destination,
               so each form can still open its own exact record independently. */}
@@ -210,13 +210,10 @@ function SoundKindSection({ kind, id, label, noun, icon, base, tone, backLabel, 
             return <SoundExampleGlyph key={entry.id} glyph={entry.hanzi} className={className} copy stamp={stamp} fallback={fallback}/>;
           })}</span>
           <span className="glyph-usage-facts">
-            {/* Reading-scoped pills belong beside pinyin/audio, not below the meaning. */}
+            {/* The reading count stays with pinyin/audio; Secondary reading follows the header rank. */}
             <span className="glyph-usage-facts-row">
               <span className="example-pinyin-row"><span className="pinyin">{reading}</span><ExamplePronunciation request={characterAudioRequest(first.hanzi, spokenReading)} label={`character ${first.hanzi}`}/></span>
-              {secondary && <>
-              <span className="word-hsk-id phrase-style-pill sound-secondary-pill" title={`${reading} is a secondary reading of ${first.hanzi}; its primary reading is ${primaryReading(first.hanzi)}.`}>Secondary reading</span>
-              <MoreReadingsBadge count={otherReadings} spoken={first.hanzi} reading={first.pinyin}/>
-              </>}
+              {secondary && <MoreReadingsBadge count={otherReadings} spoken={first.hanzi} reading={first.pinyin}/>}
             </span>
             {meaning && <SmallGridMeaning text={lead.lead} after={<CharacterMeaningsBadge glyph={first.hanzi} reading={first.pinyin} meaning={first.meaning} kind={kind} specificReading={shownReading}/>}/>}
           </span>
