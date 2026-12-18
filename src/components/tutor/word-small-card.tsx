@@ -54,8 +54,10 @@ export function WordSmallCard({ word, lessonText, sameLabel, footer, tab = 'word
     {word && <RailBookmark className="small-card-bookmark" hanzi={hanzi} recordId={word.id} bookmarked={saved.includes(word.id)} onBookmark={() => toggleSaved(word.id)}/>}
     {(word || lessonText?.type || sameLabel) && <ExampleCardMeta identity={<>
       {lessonText?.type && <span className="example-card-topic">{lessonText.type}</span>}
-      {hsk && <span className="word-hsk-id hsk-level-pill" title={hsk.title}>{hsk.label}</span>}
+      {/* The header reads rank first, then the identity pills — the same order the full Words/
+          Phrases grid card uses (word-card.tsx: UsageLabel before WordIdentityPills). */}
       {word && (ranked ? <UsageLabel rank={wordRank(word, source)} source={source} subject={hanzi} rankings={WORD_RANK_SOURCES.map(s => ({ label: s.label, rank: wordRank(word, s.id) }))} note="All meanings and readings of this written word are counted together." compact/> : !hsk && <UsageLabel rank={null} compact/>)}
+      {hsk && <span className="word-hsk-id hsk-level-pill" title={hsk.title}>{hsk.label}</span>}
       {sameLabel && <span className="example-card-topic exact-glyph-label">{sameLabel}</span>}
     </>} link={word && <Link to="/vocabulary" search={{ tab, word: word.id }} resetScroll={false} className="detail-arrow-link small-card-target" title={hint} aria-label={hint}><ChevronRight aria-hidden="true"/></Link>}/>}
     <DetailExampleReference>
