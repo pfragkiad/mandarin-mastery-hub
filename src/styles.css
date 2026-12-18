@@ -7747,11 +7747,28 @@ html:root .record-row-grid .record-row-forms-tiles:is(:hover, :focus-visible) { 
    only its two-column frame (collection list beside the preview) is its own. The list
    moves above the preview once the two no longer fit side by side. */
 .collections-page { container: collections / inline-size; }
-.collections-toolbar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+/* Collection management stays in the sidebar; record actions and browsing stay above cards. */
+.collections-sidebar { display: grid; gap: 24px; min-width: 0; }
+html:root .collections-new { width: 100%; }
+.collections-sidebar-group { display: grid; gap: 4px; }
+.collections-sidebar :is(h2.eyebrow) { font-size: 10px; margin: 0 4px 8px; }
+html:root .collections-sidebar-group > button { justify-content: flex-start; white-space: normal; height: auto; min-height: 40px; text-align: left; }
+.collections-storage-note { border-top: 1px solid var(--border); padding: 16px 4px 0; color: var(--muted-foreground); font-size: 12px; line-height: 1.5; }
+.collections-browse-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin: 24px 0 18px; border-bottom: 1px solid var(--border); }
+.collections-card-tools { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; min-width: 0; margin-bottom: 8px; margin-left: auto; }
+.collections-card-tools .search-field { width: 228px; max-width: 100%; }
+.collections-card-tools .search-field input { min-width: 0; width: 100%; }
+.collections-page .library-heading { margin-bottom: 28px; }
+@container collections (max-width: 760px) {
+  .collections-sidebar { gap: 16px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .collections-sidebar > :is(.collections-new, .collections-list, .collections-storage-note) { grid-column: 1 / -1; }
+  .collections-card-tools { width: 100%; margin-left: 0; }
+  .collections-card-tools .search-field { width: 100%; flex-basis: 100%; }
+}
 .collections-status { margin-top: 12px; padding: 10px 14px; border: 1px solid var(--border); border-radius: var(--form-radius); font-size: 13px; line-height: 1.5; color: var(--foreground); }
 .collections-status.is-error { border-color: var(--destructive); }
-.collections-layout { display: grid; grid-template-columns: minmax(200px, 260px) minmax(0, 1fr); gap: 28px; margin-top: 22px; align-items: start; }
-.collections-list { display: flex; flex-direction: column; gap: 4px; padding: 8px; border: 1px solid var(--border); border-radius: var(--form-radius); }
+.collections-layout { display: grid; grid-template-columns: 246px minmax(0, 1fr); gap: 36px; margin-top: 0; align-items: start; }
+.collections-list { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
 html:root .collections-list-item { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px; align-items: center; justify-content: stretch; width: 100%; height: 40px; padding: 0 10px; font-size: 14px; font-weight: 500; text-align: left; color: var(--foreground); }
 html:root .collections-list-item svg { width: 16px; height: 16px; color: var(--muted-foreground); }
 html:root .collections-list-item.is-current { background: var(--accent); }
@@ -7759,7 +7776,7 @@ html:root .collections-list-item.is-current { background: var(--accent); }
 .collections-list-count, .bookmark-collection-count { font-size: 12px; color: var(--muted-foreground); font-variant-numeric: tabular-nums; }
 .collections-preview { min-width: 0; }
 .collections-preview-head { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: flex-end; justify-content: space-between; }
-.collections-preview-head h2 { font-family: var(--font-display); font-size: 23px; font-weight: 400; overflow-wrap: anywhere; }
+.collections-preview-head h2 { font-family: var(--font-display); font-size: 28px; font-weight: 400; overflow-wrap: anywhere; }
 .collections-preview-head p { margin-top: 4px; font-size: 13px; color: var(--muted-foreground); }
 .collections-preview-actions { display: flex; flex-wrap: wrap; gap: 8px; }
 .collections-section > .eyebrow { display: flex; align-items: center; gap: 6px; margin-bottom: 14px; }
@@ -7777,7 +7794,10 @@ html:root .collections-list-item.is-current { background: var(--accent); }
 html:root .collections-dialog-choices > button { height: auto; min-height: 44px; padding: 8px 14px; display: grid; justify-items: start; justify-content: stretch; gap: 2px; text-align: left; white-space: normal; }
 .collections-dialog-choices small { font-size: 12px; font-weight: 400; opacity: 0.8; }
 /* Merge tab and the new-name import row. */
-.collections-tabs { margin-top: 18px; margin-bottom: 18px; }
+.collections-tabs { margin: 0; }
+.collections-tabs .stroke-tabs { margin: 0; }
+.collections-preview-actions { align-items: center; }
+.collections-preview-actions > button:last-child { flex-shrink: 0; }
 .collections-merge { display: grid; gap: 18px; max-width: 560px; }
 .collections-merge-group { display: grid; gap: 4px; min-width: 0; margin: 0; padding: 0; border: 0; }
 .collections-merge-group > legend { margin-bottom: 8px; padding: 0; overflow-wrap: anywhere; }
@@ -7855,7 +7875,8 @@ html:root .bookmark-collection-menu > .bookmark-collection-option { display: gri
 .bookmark-collection-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: left; }
 html:root .bookmark-collection-menu > .bookmark-collection-manage { margin-top: 4px; border-top: 1px solid var(--border); border-radius: 0; color: var(--muted-foreground); }
 /* The small-card wrapper brings its own top rule and spacing; each section already draws one. */
-html:root .collections-page .collections-cards.detail-examples { margin-top: 0; padding-top: 0; border-top: 0; }
+html:root .collections-page .collections-cards.detail-examples { margin-top: 0; padding-top: 0; border-top: 0; --detail-example-min-width: 320px; }
+html:root .collections-page .collections-section .glyph-usage-parents:not(.example-list) { grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--detail-example-min-width)), 1fr)); }
 
 /* Grid pages (Glyphs, Vocabulary) keep one control layout at every width: the search on its
    own row, then Filters with its applied-filter chips on the left and View, Play and the

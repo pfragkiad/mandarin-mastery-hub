@@ -1,7 +1,10 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { Link } from '@tanstack/react-router';
-import { Bookmark, Copy, Download, FolderPlus, Layers, Merge, Pencil, Printer, Trash2, Upload, Eraser, CircleHelp, ListPlus, Library } from 'lucide-react';
+import { Bookmark, Copy, Download, FolderPlus, Layers, Merge, Pencil, Printer, Trash2, Upload, Eraser, CircleHelp, ListPlus, Library, MoreHorizontal, Search } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { DropdownMenu, DropdownMenuTrigger, DropdownMenuContent, DropdownMenuItem } from '@/components/ui/dropdown-menu';
+import { RecordLayoutToggle } from './library-tools';
+import { exampleSearchMatches } from '@/lib/example-search';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { Checkbox } from '@/components/ui/checkbox';
@@ -32,17 +35,18 @@ import type { SheetGroup } from '@/lib/collection-sheet';
 /**
  * Collections: the manager for bookmark collections (lib/collections.ts).
  *
- * Left: every collection, Default always first, with its item count and "New collection".
+ * Left: every collection, Default always first, with its item count, creation/loading and backup actions.
  * Right: the selected collection's actions (duplicate, rename, export, clear/delete, play)
  * and three tabs: Cards previews its cards grouped by record type, using the same small
  * cards as the "In a …" sections; Merge combines it with other collections, into itself or
  * into a new collection, without changing the collections it reads from; Print lays the
  * cards out as a paper practice sheet with its solution (collection-print.tsx).
- * Top: New collection from library (the Flashcards "what" filters in a window; every card they
+ * Sidebar: New collection from library (the Flashcards "what" filters in a window; every card they
  * match becomes a new collection), Load characters/words (a plain Hanzi list, one entry per line, pasted or from a
  * .txt/.csv file; each line becomes its most advanced card — lib/hanzi-list.ts), Import JSON
  * (this app's own files, one collection per file) and Export all.
  *
+ * Cards use one shared Grid/List choice; submitted search matches recorded Hanzi, pinyin and meaning.
  * Inputs: `selected` is the collection ID from the URL (unknown or absent = Default) and
  * `tab` the open tab; `onSelect` writes both back, so Back/Forward restore them.
  * State kept here: the open dialog, files waiting for a merge/replace/new-name decision, the
@@ -66,8 +70,11 @@ type PendingImport = { fileName: string; name: string; items: CollectionFileItem
 const glyphKind = (id: string): LibraryKind | undefined => (['Characters', 'Components', 'Radicals', 'Strokes'] as const).find(kind => id.startsWith(`${kind}:`));
 const plural = (count: number, word: string) => `${count.toLocaleString('en-US')} ${word}${count === 1 ? '' : 's'}`;
 
-export function CollectionsPage({ selected, tab = 'cards', onSelect }: { selected?: string | undefined; tab?: CollectionsTab; onSelect: (id: string | undefined, options?: { replace?: boolean; tab?: CollectionsTab }) => void }) {
+export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, onSelect }: { query?: string; onQuery?: (query: string) => void; selected?: string | undefined; tab?: CollectionsTab; onSelect: (id: string | undefined, options?: { replace?: boolean; tab?: CollectionsTab }) => void }) {
   const { bookmarkCollections, collectionActions, toggleSaved, items, catalogVersion, vocabularyReady, sentencePhrasesReady, ensureVocabulary, ensureSentencePhrases } = useWorkspace();
+  const [listView, setListView] = useState(false);
+  const [searchDraft, setSearchDraft] = useState(query);
+  useEffect(() => { setSearchDraft(query); }, [query]);
   const [idioms, setIdioms] = useState<Word[] | null>(null);
   const [nameDialog, setNameDialog] = useState<NameDialog | null>(null);
   const [draftName, setDraftName] = useState('');
@@ -250,45 +257,55 @@ export function CollectionsPage({ selected, tab = 'cards', onSelect }: { selecte
   </section>;
 
   return <div className="page-enter library-page collections-page">
-    <div className="page-heading library-heading has-heading-mark"><div><div className="eyebrow">SAVE · GROUP · SHARE</div><h1>Collections</h1><p>Your bookmarks, grouped your way. Each collection can be exported to its own file and imported on another device.</p></div>{/* Decorative title mark, as on Glyphs (汉字). */}<span className="heading-hanzi" lang="zh-CN" aria-hidden="true">收藏<span>shōu cáng</span></span></div>
-    <div className="collections-toolbar">
-      <Button variant="outline" size="sm" onClick={openCreate}><FolderPlus aria-hidden="true"/>New collection</Button>
-      <Button variant="outline" size="sm" onClick={() => { setLibraryName(''); setLibraryOpen(true); }} title="Make a collection from every card that matches a set of filters"><Library aria-hidden="true"/>New collection from library</Button>
-      <Button variant="outline" size="sm" onClick={openList} title="Make a collection from a plain list of Hanzi, one entry per line"><ListPlus aria-hidden="true"/>Load characters/words</Button>
-      <Button variant="outline" size="sm" onClick={() => fileInput.current?.click()} title="Import a collection file exported from this app"><Upload aria-hidden="true"/>Import JSON</Button>
-      <Button variant="outline" size="sm" onClick={exportAll}><Download aria-hidden="true"/>Export all</Button>
+    <div className="page-heading library-heading has-heading-mark"><div><div className="eyebrow">SAVE · GROUP · SHARE</div><h1>Collections</h1></div>{/* Decorative title mark, as on Glyphs (汉字). */}<span className="heading-hanzi" lang="zh-CN" aria-hidden="true">收藏<span>shōu cáng</span></span></div>
       <input ref={fileInput} type="file" accept="application/json,.json" multiple hidden aria-label="Collection files to import" onChange={event => { void readFiles(event.target.files); }}/>
-    </div>
-    <p className="library-source-note">Remembered in this browser only · export a collection to keep a copy or move it to another device</p>
+
     {status && <div className={`collections-status${status.tone === 'error' ? ' is-error' : ''}`} role={status.tone === 'error' ? 'alert' : 'status'}>{status.lines.map((line, index) => <p key={index}>{line}</p>)}</div>}
 
     <div className="collections-layout">
-      <nav className="collections-list" aria-label="Collections">
+      <aside className="collections-sidebar">
+        <Button variant="outline" className="collections-new" onClick={openCreate}><FolderPlus aria-hidden="true"/>New collection</Button>
+        <nav className="collections-list" aria-label="Collections"><h2 className="eyebrow">YOUR COLLECTIONS</h2>
         {bookmarkCollections.map(collection => <Button key={collection.id} variant="ghost" className={`collections-list-item${collection.id === current.id ? ' is-current' : ''}`} aria-current={collection.id === current.id ? 'true' : undefined} onClick={() => onSelect(collection.id === DEFAULT_COLLECTION_ID ? undefined : collection.id)}>
           <Bookmark aria-hidden="true" className={collection.id === current.id ? 'bookmark-saved' : ''}/><span className="collections-list-name">{collection.name}</span><span className="collections-list-count">{collection.itemIds.length.toLocaleString('en-US')}</span>
         </Button>)}
-      </nav>
+        </nav>
+        <div className="collections-sidebar-group"><h2 className="eyebrow">ADD WORDS</h2>
+          <Button variant="ghost" onClick={() => { setLibraryName(''); setLibraryOpen(true); }}><Library aria-hidden="true"/>From library</Button>
+          <Button variant="ghost" onClick={openList}><ListPlus aria-hidden="true"/>Paste characters or words</Button>
+        </div>
+        <div className="collections-sidebar-group"><h2 className="eyebrow">BACKUP</h2>
+          <Button variant="ghost" onClick={() => fileInput.current?.click()}><Upload aria-hidden="true"/>Import JSON</Button>
+          <Button variant="ghost" onClick={exportAll}><Download aria-hidden="true"/>Export all</Button>
+        </div>
+        <p className="collections-storage-note">Collections live in this browser only. Export one to back it up or move it to another device.</p>
+      </aside>
 
       <div className="collections-preview">
         <div className="collections-preview-head">
-          <div><h2>{current.name}</h2><p>{plural(current.itemIds.length, 'item')}{isDefault ? ' · the collection every bookmark goes to first' : ''}</p></div>
+          <div><h2>{current.name}</h2><p>{plural(current.itemIds.length, 'item')}</p></div>
           <div className="collections-preview-actions">
-            {current.itemIds.length > 0 && <Button asChild variant="outline" size="sm"><Link to="/flashcards" search={{ category: 'Saved', ...(isDefault ? {} : { savedCollection: current.id }) }} title={`Practise “${current.name}” with flashcards`}><FlashcardsIcon/>Play Flashcards</Link></Button>}
+            {current.itemIds.length > 0 && <Button asChild size="sm"><Link to="/flashcards" search={{ category: 'Saved', ...(isDefault ? {} : { savedCollection: current.id }) }} title={`Practise “${current.name}” with flashcards`}><FlashcardsIcon/>Play Flashcards</Link></Button>}
             <Button variant="outline" size="sm" onClick={() => exportOne(current)}><Download aria-hidden="true"/>Export JSON</Button>
-            <Button variant="outline" size="sm" onClick={openDuplicate}><Copy aria-hidden="true"/>Duplicate</Button>
-            {!isDefault && <Button variant="outline" size="sm" onClick={openRename}><Pencil aria-hidden="true"/>Rename</Button>}
-            {isDefault
-              ? <Button variant="outline" size="sm" disabled={!current.itemIds.length} onClick={() => setConfirm({ action: 'clear', id: current.id, name: current.name, count: current.itemIds.length })}><Eraser aria-hidden="true"/>Clear</Button>
-              : <Button variant="outline" size="sm" onClick={() => setConfirm({ action: 'delete', id: current.id, name: current.name, count: current.itemIds.length })}><Trash2 aria-hidden="true"/>Delete</Button>}
+            <DropdownMenu><DropdownMenuTrigger asChild><Button variant="outline" size="icon" aria-label="Collection actions"><MoreHorizontal aria-hidden="true"/></Button></DropdownMenuTrigger>
+              <DropdownMenuContent align="end">
+                <DropdownMenuItem onSelect={openDuplicate}><Copy aria-hidden="true"/>Duplicate</DropdownMenuItem>
+                {!isDefault && <DropdownMenuItem onSelect={openRename}><Pencil aria-hidden="true"/>Rename</DropdownMenuItem>}
+                {isDefault ? <DropdownMenuItem disabled={!current.itemIds.length} onSelect={() => setConfirm({ action: 'clear', id: current.id, name: current.name, count: current.itemIds.length })}><Eraser aria-hidden="true"/>Clear</DropdownMenuItem>
+                  : <DropdownMenuItem onSelect={() => setConfirm({ action: 'delete', id: current.id, name: current.name, count: current.itemIds.length })}><Trash2 aria-hidden="true"/>Delete</DropdownMenuItem>}
+              </DropdownMenuContent>
+            </DropdownMenu>
           </div>
         </div>
 
         {/* The shared non-collapsible tab row (Trace | Recall, In a …). */}
-        <div className="stroke-guide collections-tabs"><div className="stroke-tabs"><div className="stroke-tab-list" role="tablist" aria-label="Collection view">
+        <div className="collections-browse-bar"><div className="stroke-guide collections-tabs"><div className="stroke-tabs"><div className="stroke-tab-list" role="tablist" aria-label="Collection view">
           <span className="stroke-tab-item"><Button type="button" variant="ghost" role="tab" className="stroke-tab" aria-selected={tab === 'cards'} onClick={() => { if (tab !== 'cards') onSelect(isDefault ? undefined : current.id, { replace: true, tab: 'cards' }); }}><Layers size={13} aria-hidden="true"/>Cards</Button></span>
           <span className="stroke-tab-item"><Button type="button" variant="ghost" role="tab" className="stroke-tab" aria-selected={tab === 'merge'} onClick={() => { if (tab !== 'merge') onSelect(isDefault ? undefined : current.id, { replace: true, tab: 'merge' }); }}><Merge size={13} aria-hidden="true"/>Merge</Button></span>
           <span className="stroke-tab-item"><Button type="button" variant="ghost" role="tab" className="stroke-tab" aria-selected={tab === 'print'} onClick={() => { if (tab !== 'print') onSelect(isDefault ? undefined : current.id, { replace: true, tab: 'print' }); }}><Printer size={13} aria-hidden="true"/>Print</Button></span>
         </div></div></div>
+          {tab === 'cards' && <div className="collections-card-tools"><form className="search-field" onSubmit={event => { event.preventDefault(); onQuery?.(searchDraft.trim()); }}><Search aria-hidden="true"/><input type="search" aria-label="Search collection items" placeholder={`Search ${current.itemIds.length} items`} value={searchDraft} onChange={event => { setSearchDraft(event.target.value); if (!event.target.value) onQuery?.(''); }}/></form><RecordLayoutToggle list={listView} onChange={setListView}/></div>}
+        </div>
 
         {tab === 'print' ? <CollectionPrint key={current.id} name={current.name} groups={sheetGroups} loading={!librariesReady} unmatched={librariesReady ? missing.length : 0}/> : tab === 'merge' ? <section className="collections-merge" aria-label={`Merge collections with ${current.name}`}>
           {others.length === 0
@@ -317,10 +334,11 @@ export function CollectionsPage({ selected, tab = 'cards', onSelect }: { selecte
             tiles, text, bookmarks, tile-centred arrows and available-width grid tracks.
             Collection groups change only the heading, never the cards' presentation. */}
         <SentenceHints backLabel="Collections"><div className="pinyin-characters detail-examples collections-cards">
-          {groups.map(({ group, records }) => { const Icon = sectionIcons[group]; return section(group, records.length, <Icon size={13} aria-hidden="true"/>,
-            <ExpandableCharacterGrid key={`${current.id}:${group}`} initialCount={12} label={`All ${group.toLowerCase()} in ${current.name}`} cards={records.map(record => record.word
+          {groups.map(({ group, records: allRecords }) => { const records = allRecords.filter(record => exampleSearchMatches([record.hanzi, record.word?.pinyin ?? record.entry?.pinyin, record.word?.meaning ?? record.entry?.meaning].join(' '), query)); if (!records.length) return null; const Icon = sectionIcons[group]; return section(group, records.length, <Icon size={13} aria-hidden="true"/>,
+            <ExpandableCharacterGrid key={`${current.id}:${group}`} initialCount={12} controlledList={listView} label={`All ${group.toLowerCase()} in ${current.name}`} cards={records.map(record => record.word
               ? <WordSmallCard key={record.id} word={record.word} tab={VOCABULARY_TAB[group as keyof typeof VOCABULARY_TAB]}/>
               : <CharacterSmallCard key={record.id} entry={record.entry!} kind={group as LibraryKind}/>)}/>); })}
+          {query && !groups.some(({ records }) => records.some(record => exampleSearchMatches([record.hanzi, record.word?.pinyin ?? record.entry?.pinyin, record.word?.meaning ?? record.entry?.meaning].join(' '), query))) && <p className="library-note">No matching items in this collection.</p>}
         </div></SentenceHints>
         {/* Unmatched IDs: while libraries load they may still resolve, so say that instead. */}
         {missing.length > 0 && section(librariesReady ? 'Not in this app' : 'Loading', missing.length, <CircleHelp size={13} aria-hidden="true"/>, librariesReady

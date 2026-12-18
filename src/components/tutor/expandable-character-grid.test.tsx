@@ -18,6 +18,17 @@ describe('Collapsed preview row completion', () => {
 });
 
 describe('Expandable character examples', () => {
+  it('accepts one shared collection layout control without adding per-section switches', () => {
+    const cards = ['一', '二'].map(glyph => <a key={glyph} href={`/characters?id=Characters:${glyph}`}>{glyph}</a>);
+    const { container, rerender } = render(<ExpandableCharacterGrid cards={cards} initialCount={2} controlledList={false}/>);
+    expect(screen.queryByRole('button', { name: 'List view' })).toBeNull();
+    expect(container.querySelector('.small-card-list')).toBeNull();
+    rerender(<ExpandableCharacterGrid cards={cards} initialCount={2} controlledList={true}/>);
+    expect(container.querySelector('.small-card-list')).not.toBeNull();
+    expect(screen.getAllByRole('link')).toHaveLength(2);
+    expect(screen.getByRole('link', { name: '二' })).toHaveAttribute('href', '/characters?id=Characters:二');
+  });
+
   it('keeps exact destinations and the expanded set when switching display layouts', () => {
     const cards = ['一', '二', '三'].map(glyph => <a key={glyph} href={`/characters?id=Characters:${glyph}`}>{glyph}</a>);
     const { container } = render(<ExpandableCharacterGrid cards={cards} initialCount={2}/>);

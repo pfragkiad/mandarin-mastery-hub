@@ -1573,3 +1573,7 @@
 
 ## Phrase/idiom List consistency
 - [x] Phrase and idiom List use the same shared side-by-side sentence body; supplied Vocabulary record browser-verified wide/narrow, content and Grid preserved; 26 focused tests pass.
+
+# Collections mockup redesign
+- [x] Reorganize sidebar and actions, preserve icons and shared cards.
+- [x] Verified exact collection search, shared Grid/List, loading a list, action menu, Merge and desktop/narrow layout; focused tests pass.

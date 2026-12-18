@@ -66,8 +66,8 @@ function measureRowFloor(element: HTMLElement, maxRows = 3): number {
  * `initialCount`) and scrolls any `.is-selected` card into view inside the grid.
  * `animateSelection` opts exact `data-layout-key` cards into measured layout motion;
  * other example grids keep their existing behaviour. */
-export function ExpandableCharacterGrid(props: Omit<Parameters<typeof CharacterGrid>[0], 'list'>) {
-  return <SmallCardLayout>{list => <CharacterGrid {...props} list={list}/>}</SmallCardLayout>;
+export function ExpandableCharacterGrid({ controlledList, ...props }: Omit<Parameters<typeof CharacterGrid>[0], 'list'> & { controlledList?: boolean }) {
+  return <SmallCardLayout {...(controlledList !== undefined ? { controlledList } : {})}>{list => <CharacterGrid {...props} list={list}/>}</SmallCardLayout>;
 }
 
 /** Keep expansion and paging independent of the selected display layout. */
