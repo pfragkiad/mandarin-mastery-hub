@@ -20,6 +20,11 @@ export function LibraryTools({ flashcards, drawing, sort, layout }: { flashcards
     <CardRevealToggle study sort={sort}/>{play}
     {/* The layout choice belongs to the library, not to a screen size: it stays available
         everywhere so a chosen List never silently turns back into cards. */}
-    {layout && <div className="view-tools" role="group" aria-label="Record layout"><Button variant="ghost" size="icon" className={!layout.list ? 'selected' : ''} aria-label="Grid view" title="Grid view" aria-pressed={!layout.list} onClick={() => layout.onChange(false)}><LayoutGrid/></Button><Button variant="ghost" size="icon" className={layout.list ? 'selected' : ''} aria-label="List view" title="List view" aria-pressed={layout.list} onClick={() => layout.onChange(true)}><List/></Button></div>}
+    {layout && <RecordLayoutToggle {...layout}/>}
   </div>;
+}
+
+/** Shared Grid/List buttons; the caller owns its layout and history. */
+export function RecordLayoutToggle({ list, onChange }: { list: boolean; onChange: (list: boolean) => void }) {
+  return <div className="view-tools" role="group" aria-label="Record layout"><Button variant="ghost" size="icon" className={!list ? 'selected' : ''} aria-label="Grid view" title="Grid view" aria-pressed={!list} onClick={() => onChange(false)}><LayoutGrid/></Button><Button variant="ghost" size="icon" className={list ? 'selected' : ''} aria-label="List view" title="List view" aria-pressed={list} onClick={() => onChange(true)}><List/></Button></div>;
 }

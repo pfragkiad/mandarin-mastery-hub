@@ -7920,3 +7920,26 @@ html:root .finder-sheet { --detail-sheet-default-width: 960px; }
 .finder-draw-footer .writer-controls { margin: 12px 0 0; }
 .finder-draw-footer .writer-controls > button { width: 100%; }
 .finder-draw-footer > .finder-status { font-size: 13px; color: var(--muted-foreground); margin: 12px 0 0; }
+
+/* Finder List reuses the exact match content, ink and actions. Container sizing
+   stacks the reading/meaning before they can squeeze against the glyph. */
+.finder-results-head > .view-tools { margin-left: auto; align-self: center; }
+.finder-hits-list { grid-template-columns: minmax(0, 1fr); gap: 0; container: finder-list / inline-size; }
+html:root .finder-hits-list .finder-hit { display: grid; grid-template-columns: 56px 64px minmax(0, 1fr) 48px 34px; gap: 12px; padding: 12px 4px; border-radius: 0; border: 0; border-top: 1px solid var(--border); background: transparent; text-align: left; }
+html:root .finder-hits-list .finder-hit-rank { position: static; grid-column: 1; grid-row: 1; }
+html:root .finder-hits-list .finder-hit-glyph-open { grid-column: 2; grid-row: 1; }
+html:root .finder-hits-list .finder-hit-glyph { width: 64px; height: 64px; }
+html:root .finder-hits-list .finder-hit-glyph strong { font-size: 42px; }
+html:root .finder-hits-list .finder-hit-score { position: static; transform: none; grid-column: 4; grid-row: 1; text-align: center; }
+html:root .finder-hits-list .finder-hit-similar { position: static; grid-column: 5; grid-row: 1; }
+html:root .finder-hits-list .finder-hit-text { grid-column: 3; grid-row: 1; display: grid; grid-template-columns: minmax(80px, .4fr) minmax(0, 1fr) 100px; gap: 12px; margin: 0; text-align: left; }
+.finder-hits-list .finder-hit-pinyin { justify-content: flex-start; }
+html:root .finder-hits-list .finder-hit-text > .hit-kind { margin: 0; }
+@container finder-list (max-width: 700px) {
+  html:root .finder-hits-list .finder-hit { grid-template-columns: 64px minmax(0, 1fr) 42px 34px; gap: 10px; }
+  html:root .finder-hits-list .finder-hit-glyph-open { grid-column: 1; }
+  html:root .finder-hits-list .finder-hit-rank { grid-column: 1; grid-row: 2; text-align: center; }
+  html:root .finder-hits-list .finder-hit-text { grid-column: 2; grid-row: 1 / span 2; grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  html:root .finder-hits-list .finder-hit-score { grid-column: 3; }
+  html:root .finder-hits-list .finder-hit-similar { grid-column: 4; }
+}

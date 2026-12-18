@@ -23,6 +23,7 @@ import { useWorkspace } from './workspace';
 import { GameChoices } from './game-controls';
 import { loadStrokeGeometry, type StrokeGeometry } from '@/lib/character-enrichment';
 import { eraseFinderStrokes } from '@/lib/finder-eraser';
+import { RecordLayoutToggle } from './library-tools';
 
 /**
  * HanziFinderPage — draw a character on the board and see the catalogue glyphs
@@ -234,7 +235,7 @@ export function FinderHitTile({ hit, onOpen, onSimilar }: { hit: FinderHit; onOp
   </div>;
 }
 
-export function HanziFinderPage({ scope, similar, subStrokes = false, onSubStrokes, onScope, onLeaveSimilar, onSimilar }: { scope: FinderScope; similar?: string | undefined; subStrokes?: boolean; onSubStrokes?: (enabled: boolean) => void; onScope: (scope: FinderScope) => void; onLeaveSimilar: () => void; onSimilar: (glyph: string) => void }) {
+export function HanziFinderPage({ scope, similar, list = false, onList, subStrokes = false, onSubStrokes, onScope, onLeaveSimilar, onSimilar }: { scope: FinderScope; similar?: string | undefined; list?: boolean; onList?: (list: boolean) => void; subStrokes?: boolean; onSubStrokes?: (enabled: boolean) => void; onScope: (scope: FinderScope) => void; onLeaveSimilar: () => void; onSimilar: (glyph: string) => void }) {
   const navigate = useNavigate();
   const { preferences, catalogVersion } = useWorkspace();
   const initial = similar && rememberedFor !== similar ? [] : rememberedStrokes;
@@ -474,7 +475,7 @@ export function HanziFinderPage({ scope, similar, subStrokes = false, onSubStrok
         </div>
       </section>
       <section className="finder-results" aria-label="Matches" aria-busy={matching}>
-        <div className="finder-results-head"><h2>{similar && reference ? <>Similar to <span lang="zh-CN">{similar}</span>{similarRecord && <RecordReading glyph={similar} kind={similarRecord.kind} entry={similarRecord.entry} textClassName="finder-heading-pinyin"/>}</> : 'Matches'}</h2><span className="finder-count" aria-live="polite">{strokes.length} {strokes.length === 1 ? 'stroke' : 'strokes'} drawn</span>{!status && <span className="finder-results-count">{hits.length} at {cap}% or more</span>}</div>
+        <div className="finder-results-head"><h2>{similar && reference ? <>Similar to <span lang="zh-CN">{similar}</span>{similarRecord && <RecordReading glyph={similar} kind={similarRecord.kind} entry={similarRecord.entry} textClassName="finder-heading-pinyin"/>}</> : 'Matches'}</h2><span className="finder-count" aria-live="polite">{strokes.length} {strokes.length === 1 ? 'stroke' : 'strokes'} drawn</span>{!status && <span className="finder-results-count">{hits.length} at {cap}% or more</span>}<RecordLayoutToggle list={list} onChange={value => onList?.(value)}/></div>
     <div className="lesson-filter finder-scope">
       <GameChoices label="Search in" value={scope} options={FINDER_SCOPES.map(s => ({ value: s.key, label: s.label }))} onChange={value => onScope(value as FinderScope)}/>
       <GameChoices label="Similarity" value={String(cap)} options={FINDER_CAP_OPTIONS.map(c => ({ value: String(c), label: `${c}%+` }))} onChange={value => setCap(Number(value))}/>
@@ -484,7 +485,7 @@ export function HanziFinderPage({ scope, similar, subStrokes = false, onSubStrok
         {loadError ? <div className="record-gap"><p className="finder-status">Stroke data couldn’t load.</p><Button variant="outline" onClick={() => setRetry(n => n + 1)}>Try again</Button></div>
           : matching && !hits.length ? <div className="record-gap"><p className="finder-status">Comparing strokes…</p></div>
           : status ? <div className="record-gap"><p className="finder-status">{status}</p></div>
-          : <div className="finder-hits"><IncrementalList items={hits} resetKey={results} chunk={60} renderItem={tile}/></div>}
+          : <div className={`finder-hits${list ? ' finder-hits-list' : ''}`}><IncrementalList items={hits} resetKey={results} chunk={60} renderItem={tile}/></div>}
         </div>
       </section>
     </div>
