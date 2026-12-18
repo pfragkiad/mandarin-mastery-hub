@@ -11,7 +11,7 @@
 // State: the lazily loaded sidecars (tone pairs; the Sound chart's syllable recordings for
 // the chips) and the playback state, which stays silent: the card shows no loading/playing/
 // finished label, only an error if a recording fails. Speed is the app-wide "Slower pronunciation"
-// preference, as for every other speaker; the detail's Slower switch edits that same preference.
+// preference, as for every other speaker; only Tone changes keeps the detail speed selector.
 //
 // Rules carried over from the handoff:
 // - The word speaker plays one exact whole-word recording (the word card's own CDN attachment);
@@ -431,7 +431,7 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
           </div>
         </>}
       </div>
-      <SoundPlaybackRow slow={slow} onSlow={onSlow}>
+      <SoundPlaybackRow slow={slow} onSlow={onSlow} showSpeed={mode === 'changes'}>
         <Button variant="outline" size="sm" className="pinyin-playall" aria-label={`Play ${hidden ? 'the recording' : row.headword}`} title={`Play word · ${row.audio.speaker}`} onClick={onPlay}>
           <span><Play aria-hidden="true"/>{changed ? 'Written → Spoken' : 'Play word'}</span>
         </Button>

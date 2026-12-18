@@ -318,7 +318,8 @@ function toneTileHint(base: string, tone: Tone, playable: boolean): string {
   return `Click to listen to ${toneMark(base, tone)} (recorded sound)${tone <= 4 ? ` · or press ${tone}` : ''}`;
 }
 
-/** Selected-syllable player: Back, tone buttons (neutral selectable but never playable), play-all, slow, parts, sound-alikes and characters. Exported for tests. */
+/** Selected-syllable player: Back, tone buttons, Play all, parts, sound-alikes and characters.
+ * Playback uses Preferences; this short-sound card has no speed selector. Exported for tests. */
 export function PinyinPlayerPanel({ data, player, syllable, tone, slow, onSlow, onTone, onPlayAll, onSelect, onLeave, inSheet = false }: {
   data: PinyinData; player: PinyinPlayer; syllable?: PinyinSyllable | undefined; tone: Tone | null; slow: import('@/lib/audio').PronunciationSpeed;
   onSlow: (slow: import('@/lib/audio').PronunciationSpeed) => void; onTone: (tone: Tone) => void; onPlayAll: () => void; onSelect: (base: string, label: string, current: Tone | null) => void; onLeave: () => void;
@@ -382,7 +383,7 @@ export function PinyinPlayerPanel({ data, player, syllable, tone, slow, onSlow, 
         <ToneContour tone={t} /><span lang="zh-Latn-pinyin">{toneMark(syllable.base, t)}</span><small>{t === 5 ? 'Neutral' : `Tone ${t}`}</small>
       </button>;
     })}</div>
-    <SoundPlaybackRow slow={slow} onSlow={onSlow}>
+    <SoundPlaybackRow slow={slow} onSlow={onSlow} showSpeed={false}>
       {/* One button whose two labels share a grid cell: the hidden one still
           reserves its width, so switching Play all ⇄ Stop never resizes it. */}
       <Button variant="outline" size="sm" className="pinyin-playall" disabled={!sequencePlaying && recorded.length === 0} onClick={sequencePlaying ? player.stop : onPlayAll}>

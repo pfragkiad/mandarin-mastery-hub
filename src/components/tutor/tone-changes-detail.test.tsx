@@ -39,7 +39,8 @@ describe('Tone changes shared detail navigation', () => {
     fireEvent.click(await screen.findByRole('button', { name: /Show .* in Tone (pairs|changes) grid/ }));
     expect(onChange).toHaveBeenCalledWith(mode === 'pairs' ? { pair: undefined, example: undefined } : { rule: 'third', closed: true }, true);
   });
-  it.each(['pairs', 'changes'] as const)('uses the shared Slower preference in %s details', async mode => {
+  it('uses the shared Slower preference in Tone changes details', async () => {
+    const mode = 'changes' as const;
     const { playRecordingAt } = await import('@/lib/audio');
     const view = render(<ToneSoundsPage mode={mode} search={mode === 'pairs' ? { pair: '3-3' } : { rule: 'yi' }} onChange={vi.fn()}/>);
     fireEvent.click(await screen.findByRole('button', { name: /^Slower$/ }));
@@ -50,7 +51,8 @@ describe('Tone changes shared detail navigation', () => {
     fireEvent.click(screen.getByRole('button', { name: /^Play (可以|一些)$/ }));
     expect(playRecordingAt).toHaveBeenCalledWith(expect.any(String), 0.65, expect.any(Function));
   });
-  it.each(['pairs', 'changes'] as const)('uses the shared Slowest pace in %s details', async mode => {
+  it('uses the shared Slowest pace in Tone changes details', async () => {
+    const mode = 'changes' as const;
     const { playRecordingAt } = await import('@/lib/audio');
     const view = render(<ToneSoundsPage mode={mode} search={mode === 'pairs' ? { pair: '3-3' } : { rule: 'yi' }} onChange={vi.fn()}/>);
     fireEvent.click(await screen.findByRole('button', { name: /^Slowest$/ }));
@@ -59,6 +61,14 @@ describe('Tone changes shared detail navigation', () => {
     view.rerender(<ToneSoundsPage mode={mode} search={mode === 'pairs' ? { pair: '3-3' } : { rule: 'yi' }} onChange={vi.fn()}/>);
     fireEvent.click(screen.getByRole('button', { name: /^Play (可以|一些)$/ }));
     expect(playRecordingAt).toHaveBeenCalledWith(expect.any(String), 0.5, expect.any(Function));
+  });
+  it('keeps Tone pairs playback at the Preferences pace without a local selector', async () => {
+    sharedSpeed.slow = true;
+    const { playRecordingAt } = await import('@/lib/audio');
+    render(<ToneSoundsPage mode="pairs" search={{ pair: '3-3' }} onChange={vi.fn()}/>);
+    fireEvent.click(await screen.findByRole('button', { name: 'Play 可以' }));
+    expect(sharedSpeed.setPreferences).not.toHaveBeenCalled();
+    expect(playRecordingAt).toHaveBeenCalledWith(expect.any(String), 0.65, expect.any(Function));
   });
   it('steps between rules and clears the previous exact word selection', async () => {
     const onChange = vi.fn();
