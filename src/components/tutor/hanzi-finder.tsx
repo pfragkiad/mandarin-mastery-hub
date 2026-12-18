@@ -25,6 +25,7 @@ import { loadStrokeGeometry, type StrokeGeometry } from '@/lib/character-enrichm
 import { eraseFinderStrokes } from '@/lib/finder-eraser';
 import { RecordLayoutToggle } from './library-tools';
 import { ExampleTabBar } from './example-tabs';
+import { DecompositionGlyphFact } from './radical-identity';
 
 /**
  * HanziFinderPage — draw a character on the board and see the catalogue glyphs
@@ -439,19 +440,10 @@ export function HanziFinderPage({ scope, similar, list = false, onList, subStrok
 
   return <SentenceHints backLabel="Hanzi finder"><div className="finder-page library-page">
     <div className="page-heading library-heading"><div><div className="eyebrow">DRAW · COMPARE · OPEN</div><h1>Hanzi finder</h1><p className="page-intro">Draw a character, then explore its matches. Percentages show visual similarity, not certainty.</p></div></div>
-    {/* "Find similar" note above the board: the reference glyph in its own box (the only
-        control that opens its card) and what the board is showing. The glyph's name and
-        reading appear once, in the results heading below, so this note never repeats them. */}
-    {similar && <p className="finder-similar-note">
-      {similarRecord
-        ? <button type="button" className={`finder-similar-glyph ${glyphCardInk(similarRecord.kind, similarRecord.entry.script, isRadicalGlyph(similarRecord.entry, similarRecord.kind))}`} title={`Open ${similar} in ${similarRecord.kind}`} onClick={() => open({ glyph: similar, score: 100, ...similarRecord })}><strong lang="zh-CN">{similar}</strong></button>
-        : <strong lang="zh-CN" className="finder-similar-glyph">{similar}</strong>}
-      <span>{reference ? 'Recorded strokes shown below. Draw or erase to edit them.' : ''}</span>
-    </p>}
     {/* Drawing stays above a single bounded matches list, independent of result count. */}
     <div ref={layoutRef} className="finder-layout" style={{ ['--finder-square-size' as string]: `${canvasSize}px` }}>
       <section ref={boardRef} className="finder-board-column" aria-label="Drawing board">
-        <div className="finder-draw-stage"><div className="writer-board finder-board"><div className="writing-grid">
+        <div className="finder-draw-reference-row"><div className="finder-draw-stage"><div className="writer-board finder-board"><div className="writing-grid">
           <svg ref={svg} className="finder-canvas" style={tool === 'eraser' ? { cursor: 'cell' } : undefined} viewBox={`0 0 ${BOARD} ${BOARD}`} role="img" aria-label={`Drawing board, ${strokes.length} ${strokes.length === 1 ? 'stroke' : 'strokes'} drawn`} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up}>
             {outline?.ready && <g className="finder-outline" transform={outline.transform} aria-hidden="true">
               {strokes.map((s, i) => isOutlined(s) ? <path key={i} d={outline.paths[outlineStrokes!.indexOf(s)]}/> : null)}
@@ -469,6 +461,9 @@ export function HanziFinderPage({ scope, similar, list = false, onList, subStrok
           <Button variant="ghost" size="icon" className="stroke-pill canvas-switch" aria-label="Undo" disabled={!strokes.length} title="Undo the last stroke (Ctrl/⌘Z)" onClick={() => commit(rememberedStrokes.slice(0, -1))}><Undo2/></Button>
           <Button variant="ghost" size="icon" className="stroke-pill canvas-switch" aria-label="Clear" disabled={!strokes.length} title="Clear the board" onClick={() => commit([])}><Trash2/></Button>
         </div></div>
+        {/* Exact reference form uses the shared decomposition card, separate from drawing tools. */}
+        {similar && <div className="finder-reference-card" role="group" aria-label="Reference glyph"><DecompositionGlyphFact glyph={similar} ink={similarRecord ? glyphCardInk(similarRecord.kind, similarRecord.entry.script, isRadicalGlyph(similarRecord.entry, similarRecord.kind)) : undefined} meaning={similarRecord ? glyphLead(similarRecord.kind, similar, similarRecord.entry.pinyin, similarRecord.entry.meaning).lead : undefined}/></div>}
+        </div>
         <div className="finder-draw-footer">
           <label className="finder-live-row"><Switch checked={live} onCheckedChange={setLive} aria-label="Live results"/><span>Live results</span><span className="finder-count">· {strokes.length} {strokes.length === 1 ? 'stroke' : 'strokes'}</span></label>
           {!live && <div className="writer-controls writer-controls-arranged"><Button disabled={!strokes.length || !stale || !index} onClick={() => setSearched(strokes)}><Search/>Find</Button></div>}
@@ -479,7 +474,7 @@ export function HanziFinderPage({ scope, similar, list = false, onList, subStrok
         {/* Use the sound card's non-collapsible section header, not a separate title style. */}
         <ExampleTabBar sections={[{ id: 'matches', label: 'Matches', icon: ScanSearch }]} active="matches" panelId="finder-matches-panel" label="Finder sections" onSelect={() => {}} trailing={<span className="finder-count" aria-live="polite">{strokes.length} {strokes.length === 1 ? 'stroke' : 'strokes'} drawn{!status && <> · {hits.length} at {cap}% or more</>}</span>}/>
         <div id="finder-matches-panel" role="tabpanel" aria-labelledby="finder-matches-panel-matches">
-        {similar && reference && <div className="finder-results-head"><span>Similar to <span lang="zh-CN">{similar}</span></span>{similarRecord && <RecordReading glyph={similar} kind={similarRecord.kind} entry={similarRecord.entry} textClassName="finder-heading-pinyin"/>}</div>}
+
     <div className="lesson-filter finder-scope finder-match-controls">
       <FilterSelect label="Search in" ariaLabel="Search in" value={scope} items={FINDER_SCOPES.map(s => ({ value: s.key, label: s.label }))} onValueChange={value => { const selected = FINDER_SCOPES.find(s => s.key === value); if (selected) onScope(selected.key); }}/>
       <FilterSelect label="Similarity" ariaLabel="Minimum similarity" value={String(cap)} items={FINDER_CAP_OPTIONS.map(c => ({ value: String(c), label: `${c}%+` }))} onValueChange={value => setCap(Number(value))}/>
