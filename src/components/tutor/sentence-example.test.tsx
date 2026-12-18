@@ -8,6 +8,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import type { ReactNode } from 'react';
 import { SentenceExample } from './sentence-example';
 import { LessonHintsProvider } from './lesson-hints';
+import { SmallCardLayout } from './small-card-layout';
 
 vi.mock('@tanstack/react-router', () => ({
   Link: ({ children }: { children?: ReactNode }) => <a>{children}</a>,
@@ -33,6 +34,16 @@ function renderSentence(props: { sentence: string; pinyin?: string; translation?
 }
 
 describe('Recorded sentence notes collapse behind the card (i)', () => {
+  it('uses the idiom side layout for phrase List while preserving the Grid layout and content', () => {
+    const { container } = render(<SmallCardLayout>{() => <SentenceExample smallCard sentence="这是我的书。" pinyin="zhè shì wǒ de shū." translation="This is my book."/>}</SmallCardLayout>);
+    const text = container.querySelector('.detail-sentence-example')?.textContent;
+    expect(container.querySelector('.sentence-layout-stacked')).not.toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: 'List view' }));
+    expect(container.querySelector('.sentence-layout-side')).not.toBeNull();
+    expect(container.querySelector('.detail-sentence-example')?.textContent).toBe(text);
+    fireEvent.click(screen.getByRole('button', { name: 'Grid view' }));
+    expect(container.querySelector('.sentence-layout-stacked')).not.toBeNull();
+  });
   it('keeps the note out of the card body and offers it behind one (i) left of the style pill', () => {
     const container = renderSentence({
       sentence: '别逼他马上回答。', pinyin: 'Bié bī tā mǎ shàng huí dá.',

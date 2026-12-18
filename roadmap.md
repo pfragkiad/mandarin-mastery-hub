@@ -1570,3 +1570,6 @@
 - [x] Added shared Grid/List to detail examples, sound cards, graphical related forms, collections and lesson small-card grids. Browser-verified wide/narrow word, idiom, sound, tone-pair, lesson and graphical lists, plus collection bookmarking and exact Vocabulary navigation; 55 focused tests pass.
 - [x] Clarification: Finder uses drawing-canvas match tiles; preserve those separately and add List to actual small reference-card containers.
 - [x] Clarification: use existing small-card metadata; similarity percentages belong only to Finder matches and are not added elsewhere.
+
+## Phrase/idiom List consistency
+- [x] Phrase and idiom List use the same shared side-by-side sentence body; supplied Vocabulary record browser-verified wide/narrow, content and Grid preserved; 26 focused tests pass.
