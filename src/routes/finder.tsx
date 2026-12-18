@@ -2,6 +2,7 @@ import { createFileRoute } from '@tanstack/react-router';
 import { HanziFinderPage } from '@/components/tutor/hanzi-finder';
 import { HanziFinderSheet } from '@/components/tutor/hanzi-finder-sheet';
 import { FINDER_SCOPES, type FinderScope } from '@/lib/hanzi-finder-records';
+import { historyPosition, visitAt } from '@/lib/detail-trail';
 import { pageHead } from '@/lib/mandarin';
 
 // Hanzi finder: draw a character, see matching glyphs. The scope (?scope=Characters…)
@@ -25,7 +26,17 @@ function FinderRoute() {
   const navigate = Route.useNavigate();
   const layoutMode = list ? { list: true as const } : {};
   const matchingMode = { ...(subStrokes ? { subStrokes: true as const } : {}), ...layoutMode };
-  return <HanziFinderSheet onClose={() => { void navigate({ to: '/characters', search: { tab: scope === 'Components' || scope === 'Radicals' ? scope : 'Characters' } }); }}><HanziFinderPage scope={scope ?? 'all'} similar={similar} list={list ?? false} onList={enabled => { void navigate({ search: { ...(scope ? { scope } : {}), ...(similar ? { similar } : {}), ...(subStrokes ? { subStrokes: true } : {}), ...(enabled ? { list: true } : {}) }, resetScroll: false }); }} subStrokes={subStrokes ?? false}
+  const close = () => { void navigate({ to: '/characters', search: { tab: scope === 'Components' || scope === 'Radicals' ? scope : 'Characters' } }); };
+  // Opened from a glyph's "Find similar" (?similar=): Back names that glyph and steps back
+  // through history to the card it came from, like Back in other detail forms. A deep link
+  // with no earlier entry has nowhere to return to, so it closes into the library instead.
+  const back = similar ? { label: similar, lang: 'zh-CN' } : undefined;
+  const onBack = similar ? () => {
+    const index = historyPosition().index;
+    if (index !== undefined && index > 0 && visitAt(index - 1)) { window.history.back(); return; }
+    close();
+  } : undefined;
+  return <HanziFinderSheet onClose={close} back={back} onBack={onBack}><HanziFinderPage scope={scope ?? 'all'} similar={similar} list={list ?? false} onList={enabled => { void navigate({ search: { ...(scope ? { scope } : {}), ...(similar ? { similar } : {}), ...(subStrokes ? { subStrokes: true } : {}), ...(enabled ? { list: true } : {}) }, resetScroll: false }); }} subStrokes={subStrokes ?? false}
     onSubStrokes={enabled => { void navigate({ search: { ...(scope ? { scope } : {}), ...(similar ? { similar } : {}), ...(enabled ? { subStrokes: true } : {}), ...layoutMode }, resetScroll: false }); }}
     onScope={next => { void navigate({ search: { ...(next === 'all' ? {} : { scope: next }), ...(similar ? { similar } : {}), ...matchingMode }, resetScroll: false }); }}
     // Editing the forwarded strokes makes it the learner's own drawing: replace (not push) so Back skips the half-edited state.

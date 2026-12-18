@@ -1,6 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
 import { act, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { FinderHitTile, RecordReading, finderBesideCount, finderBoardFor, finderSideColumnsFor, finderResizeFor } from './hanzi-finder';
+import { HanziFinderSheet } from './hanzi-finder-sheet';
 import { WorkspaceProvider } from './workspace';
 import type { LibraryEntry } from '@/lib/character-library';
 
@@ -144,5 +145,18 @@ describe('finder reference reading', () => {
     const { container } = render(<WorkspaceProvider><RecordReading glyph="⺁" kind="Characters" entry={{ id: 'characters:⺁', hanzi: '⺁', pinyin: '', meaning: '', note: '' } as LibraryEntry} textClassName="finder-heading-pinyin"/></WorkspaceProvider>);
     await act(async () => { await new Promise(resolve => setTimeout(resolve, 0)); });
     expect(container.textContent).toBe('');
+  });
+});
+
+describe('finder window back button', () => {
+  it('names the glyph the finder was opened from', () => {
+    render(<HanziFinderSheet onClose={vi.fn()} back={{ label: '工', lang: 'zh-CN' }} onBack={vi.fn()}><p>drawing</p></HanziFinderSheet>);
+    const back = screen.getByRole('button', { name: 'Back to 工' });
+    expect(back.querySelector('[lang="zh-CN"]')?.textContent).toBe('工');
+  });
+
+  it('falls back to the Glyphs library when the finder was opened on its own', () => {
+    render(<HanziFinderSheet onClose={vi.fn()}><p>drawing</p></HanziFinderSheet>);
+    expect(screen.getByRole('button', { name: 'Back to Glyphs' })).toBeInTheDocument();
   });
 });
