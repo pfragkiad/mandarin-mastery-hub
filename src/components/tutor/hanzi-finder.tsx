@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState, type PointerEvent as ReactPointer
 import { HintChar, useLessonHints } from './lesson-hints';
 import { SentenceHints } from './sentence-section';
 import { useNavigate } from '@tanstack/react-router';
-import { ScanSearch, Check, Eraser, Pencil, Radio, Search, Trash2, Undo2 } from 'lucide-react';
+import { ScanSearch, Check, Eraser, Pencil, Search, Trash2, Undo2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Switch } from '@/components/ui/switch';
 import { findMatches, findSubStrokeMatches, FINDER_CAP_OPTIONS, FINDER_MIN_SCORE, loadFinderIndex, referenceDrawing, type FinderIndex, type FinderStroke } from '@/lib/hanzi-finder';
@@ -20,7 +20,7 @@ import { TileSpeaker } from './tile-speaker';
 import { MultiReadingSpeakers, hasReadingOptions } from './reading-speakers';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { useWorkspace } from './workspace';
-import { GameChoices } from './game-controls';
+import { FilterSelect } from './filter-select';
 import { loadStrokeGeometry, type StrokeGeometry } from '@/lib/character-enrichment';
 import { eraseFinderStrokes } from '@/lib/finder-eraser';
 import { RecordLayoutToggle } from './library-tools';
@@ -476,10 +476,10 @@ export function HanziFinderPage({ scope, similar, list = false, onList, subStrok
       </section>
       <section className="finder-results" aria-label="Matches" aria-busy={matching}>
         <div className="finder-results-head"><h2>{similar && reference ? <>Similar to <span lang="zh-CN">{similar}</span>{similarRecord && <RecordReading glyph={similar} kind={similarRecord.kind} entry={similarRecord.entry} textClassName="finder-heading-pinyin"/>}</> : 'Matches'}</h2><span className="finder-count" aria-live="polite">{strokes.length} {strokes.length === 1 ? 'stroke' : 'strokes'} drawn</span>{!status && <span className="finder-results-count">{hits.length} at {cap}% or more</span>}<RecordLayoutToggle list={list} onChange={value => onList?.(value)}/></div>
-    <div className="lesson-filter finder-scope">
-      <GameChoices label="Search in" value={scope} options={FINDER_SCOPES.map(s => ({ value: s.key, label: s.label }))} onChange={value => onScope(value as FinderScope)}/>
-      <GameChoices label="Similarity" value={String(cap)} options={FINDER_CAP_OPTIONS.map(c => ({ value: String(c), label: `${c}%+` }))} onChange={value => setCap(Number(value))}/>
-      <Button variant="ghost" size="sm" className={`stroke-pill canvas-switch${subStrokes ? ' is-on' : ''}`} aria-pressed={subStrokes} onClick={() => onSubStrokes?.(!subStrokes)}>{subStrokes ? <Check size={16} aria-hidden="true"/> : <Radio size={16} aria-hidden="true"/>}Sub-stroke matching</Button>
+    <div className="lesson-filter finder-scope finder-match-controls">
+      <FilterSelect label="Search in" ariaLabel="Search in" value={scope} items={FINDER_SCOPES.map(s => ({ value: s.key, label: s.label }))} onValueChange={value => { const selected = FINDER_SCOPES.find(s => s.key === value); if (selected) onScope(selected.key); }}/>
+      <FilterSelect label="Similarity" ariaLabel="Minimum similarity" value={String(cap)} items={FINDER_CAP_OPTIONS.map(c => ({ value: String(c), label: `${c}%+` }))} onValueChange={value => setCap(Number(value))}/>
+      <Button variant="outline" size="sm" className={`stroke-pill canvas-switch finder-sub-stroke${subStrokes ? ' is-on' : ''}`} aria-label="Sub-stroke matching" title="Match groups of recorded strokes rather than only whole glyphs. Similarity is not certainty." aria-pressed={subStrokes} onClick={() => onSubStrokes?.(!subStrokes)}>{subStrokes && <Check size={16} aria-hidden="true"/>}Sub-stroke</Button>
     </div>
         <div className="finder-matches-scroll global-search-results" tabIndex={0} role="region" aria-label="Scrollable matches">
         {loadError ? <div className="record-gap"><p className="finder-status">Stroke data couldn’t load.</p><Button variant="outline" onClick={() => setRetry(n => n + 1)}>Try again</Button></div>
