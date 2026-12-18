@@ -2,8 +2,9 @@ import { useEffect, useMemo, useRef, useState, type PointerEvent as ReactPointer
 import { HintChar, useLessonHints } from './lesson-hints';
 import { SentenceHints } from './sentence-section';
 import { useNavigate } from '@tanstack/react-router';
-import { ScanSearch, Check, Eraser, Pencil, Radio, Search, Undo2 } from 'lucide-react';
+import { ScanSearch, Check, Eraser, Pencil, Radio, Search, Trash2, Undo2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { Switch } from '@/components/ui/switch';
 import { findMatches, findSubStrokeMatches, FINDER_CAP_OPTIONS, FINDER_MIN_SCORE, loadFinderIndex, referenceDrawing, type FinderIndex, type FinderStroke } from '@/lib/hanzi-finder';
 import { finderDestination, finderRecord, FINDER_SCOPES, type FinderScope } from '@/lib/hanzi-finder-records';
 import { accuracyGrade } from '@/lib/accuracy-grade';
@@ -102,7 +103,7 @@ const TILE_MIN = 124;         // smallest match tile; same as .finder-hits minma
 const TILE_GAP = 10;          // gap between tiles; same as .finder-hits gap
 const BOARD_NARROW_MAX = 300; // board size on containers too narrow for halves
 const TILE_ESTIMATE = 196;    // tile height used until a real tile has been measured
-let rememberedCanvasSize = 240;
+let rememberedCanvasSize = 360;
 /** Reserve a full density-specific match track; resizing affects presentation only. */
 export function finderResizeFor(width: number, requested: number, tileMin = TILE_MIN) {
   const max = Math.max(0, width - tileMin - SIDE_GAP);
@@ -430,7 +431,7 @@ export function HanziFinderPage({ scope, similar, subStrokes = false, onSubStrok
     window.addEventListener('pointerup', up);
     window.addEventListener('pointercancel', up);
   };
-  const resetCanvasSize = () => { rememberedCanvasSize = 240; setCanvasSize(240); };
+  const resetCanvasSize = () => { rememberedCanvasSize = 360; setCanvasSize(360); };
   const tile = (hit: (typeof hits)[number]) => <FinderHitTile key={hit.glyph} hit={hit} onOpen={() => open(hit)} onSimilar={() => onSimilar(hit.glyph)}/>;
   const status = loadError ? null : !index ? 'Loading stroke data…' : similar && !reference ? `${similar} has no recorded stroke data, so the finder can’t compare it. Draw it on the board instead.` : strokes.length === 0 ? 'Draw a character on the board, one stroke at a time.' : stale ? 'Press Find to compare this drawing.' : hits.length === 0 ? `No glyph matches ${cap}% or more yet. Keep drawing, or Clear and try again.` : null;
 
@@ -448,7 +449,7 @@ export function HanziFinderPage({ scope, similar, subStrokes = false, onSubStrok
     {/* Drawing stays above a single bounded matches list, independent of result count. */}
     <div ref={layoutRef} className="finder-layout" style={{ ['--finder-square-size' as string]: `${canvasSize}px` }}>
       <section ref={boardRef} className="finder-board-column" aria-label="Drawing board">
-        <div className="writer-board finder-board"><div className="writing-grid">
+        <div className="finder-draw-stage"><div className="writer-board finder-board"><div className="writing-grid">
           <svg ref={svg} className="finder-canvas" style={tool === 'eraser' ? { cursor: 'cell' } : undefined} viewBox={`0 0 ${BOARD} ${BOARD}`} role="img" aria-label={`Drawing board, ${strokes.length} ${strokes.length === 1 ? 'stroke' : 'strokes'} drawn`} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up}>
             {outline?.ready && <g className="finder-outline" transform={outline.transform} aria-hidden="true">
               {strokes.map((s, i) => isOutlined(s) ? <path key={i} d={outline.paths[outlineStrokes!.indexOf(s)]}/> : null)}
@@ -458,14 +459,20 @@ export function HanziFinderPage({ scope, similar, subStrokes = false, onSubStrok
           </svg>
           <Button type="button" variant="ghost" size="icon" className="writer-resize-handle" title="Drag to resize · double-click to reset" aria-label="Resize finder square" onPointerDown={startCanvasResize} onDoubleClick={resetCanvasSize}><svg width="14" height="14" viewBox="0 0 12 12" aria-hidden="true"><path d="M10.5 2.5 2.5 10.5M10.5 6.5 6.5 10.5M10.5 10.5h0" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round"/></svg></Button>
         </div></div>
-        <div className="finder-control-column"><div className="finder-controls">
-          <GameChoices label="Drawing tool" value={tool} options={[{ value: 'pencil', label: 'Pencil', icon: <Pencil size={16} aria-hidden="true"/> }, { value: 'eraser', label: 'Eraser', icon: <Eraser size={16} aria-hidden="true"/> }]} onChange={setTool}/>
-          <Button variant="outline" disabled={!strokes.length} title="Undo the last stroke (Ctrl/⌘Z)" onClick={() => commit(rememberedStrokes.slice(0, -1))}><Undo2/>Undo</Button>
-          <Button variant="outline" disabled={!strokes.length} title="Clear the board" onClick={() => commit([])}><Eraser/>Clear</Button>
-          <Button variant="ghost" size="sm" className={`stroke-pill canvas-switch${live ? ' is-on' : ''}`} aria-pressed={live} title={live ? 'Stop updating results after every stroke' : 'Update results after every stroke'} onClick={() => setLive(!live)}>{live ? <Check size={16} aria-hidden="true"/> : <Radio size={16} aria-hidden="true"/>}Live results</Button>
-          {!live && <Button disabled={!strokes.length || !stale || !index} onClick={() => setSearched(strokes)}><Search/>Find</Button>}
+        {/* Same selected icon treatment as Recall's canvas controls; outside the
+            square so tools never cover the learner's ink. */}
+        <div className="writer-toggles finder-tool-rail" role="group" aria-label="Drawing tools">
+          <Button variant="ghost" size="icon" className={`stroke-pill canvas-switch${tool === 'pencil' ? ' is-on' : ''}`} aria-label="Pencil" aria-pressed={tool === 'pencil'} title="Pencil · draw one stroke at a time" onClick={() => setTool('pencil')}><Pencil/></Button>
+          <Button variant="ghost" size="icon" className={`stroke-pill canvas-switch${tool === 'eraser' ? ' is-on' : ''}`} aria-label="Eraser" aria-pressed={tool === 'eraser'} title="Eraser · tap or drag across a stroke" onClick={() => setTool('eraser')}><Eraser/></Button>
+          <div className="finder-tool-divider" role="separator"/>
+          <Button variant="ghost" size="icon" className="stroke-pill canvas-switch" aria-label="Undo" disabled={!strokes.length} title="Undo the last stroke (Ctrl/⌘Z)" onClick={() => commit(rememberedStrokes.slice(0, -1))}><Undo2/></Button>
+          <Button variant="ghost" size="icon" className="stroke-pill canvas-switch" aria-label="Clear" disabled={!strokes.length} title="Clear the board" onClick={() => commit([])}><Trash2/></Button>
+        </div></div>
+        <div className="finder-draw-footer">
+          <label className="finder-live-row"><Switch checked={live} onCheckedChange={setLive} aria-label="Live results"/><span>Live results</span><span className="finder-count">· {strokes.length} {strokes.length === 1 ? 'stroke' : 'strokes'}</span></label>
+          {!live && <div className="writer-controls writer-controls-arranged"><Button disabled={!strokes.length || !stale || !index} onClick={() => setSearched(strokes)}><Search/>Find</Button></div>}
+          <p className="finder-status">{tool === 'eraser' ? 'Tap or drag across a stroke to erase it.' : 'Draw one stroke at a time.'}</p>
         </div>
-        <p className="finder-status">{tool === 'eraser' ? 'Tap or drag across a stroke to erase it.' : 'Draw one stroke at a time.'}</p></div>
       </section>
       <section className="finder-results" aria-label="Matches" aria-busy={matching}>
         <div className="finder-results-head"><h2>{similar && reference ? <>Similar to <span lang="zh-CN">{similar}</span>{similarRecord && <RecordReading glyph={similar} kind={similarRecord.kind} entry={similarRecord.entry} textClassName="finder-heading-pinyin"/>}</> : 'Matches'}</h2><span className="finder-count" aria-live="polite">{strokes.length} {strokes.length === 1 ? 'stroke' : 'strokes'} drawn</span>{!status && <span className="finder-results-count">{hits.length} at {cap}% or more</span>}</div>

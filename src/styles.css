@@ -7886,8 +7886,8 @@ html:root .library-control-popover { width: min(380px, calc(100vw - 24px)); max-
    results viewport. Stable gutters prevent count/column feedback while matching. */
 html:root .finder-sheet { --detail-sheet-default-width: 960px; }
 .finder-sheet .finder-layout { display: flex; flex-direction: column; gap: 22px; --finder-tile-min: 168px; --finder-tile-gap: 14px; }
-.finder-sheet .finder-board-column { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; width: 100%; }
-.finder-sheet .finder-board { flex: 0 1 var(--finder-square-size, 240px); width: min(100%, var(--finder-square-size, 240px)); margin: 0; }
+.finder-sheet .finder-board-column { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; width: 100%; }
+.finder-sheet .finder-board { flex: 1 1 auto; min-width: 0; width: calc(100% - 64px); margin: 0; }
 .finder-sheet .finder-board .writing-grid { margin: 0; }
 .finder-sheet .finder-control-column { flex: 1 1 210px; min-width: 0; }
 .finder-sheet .finder-controls { margin-top: 0; }
@@ -7903,9 +7903,21 @@ html:root .finder-sheet { --detail-sheet-default-width: 960px; }
 
 .finder-sheet-body { container: finder-content / inline-size; }
 @container finder-content (max-width: 520px) {
-  .finder-sheet .finder-board { flex-basis: min(var(--finder-square-size, 240px), 190px); width: min(100%, var(--finder-square-size, 240px), 190px); }
+
   .finder-sheet .finder-board-column { gap: 16px; }
   .finder-sheet .finder-page .library-heading { margin-bottom: 14px; }
   .finder-sheet .finder-page .page-intro { margin-top: 10px; font-size: 13px; }
   .finder-sheet .finder-similar-note { font-size: 12px; margin-bottom: 14px; }
 }
+
+.finder-draw-stage { display: flex; align-items: flex-start; gap: 14px; width: min(100%, calc(var(--finder-square-size, 360px) + 64px)); }
+.finder-sheet .finder-tool-rail { display: flex; flex-direction: column; flex: 0 0 50px; gap: 6px; padding: 5px; border: 1px solid var(--border); border-radius: var(--form-radius); background: var(--card); }
+.finder-sheet .finder-tool-rail > .stroke-pill { width: 38px; height: 40px; min-height: 40px; min-width: 0; padding: 0; border: 1px solid transparent; border-radius: var(--control-radius); color: var(--muted-foreground); }
+.finder-sheet .finder-tool-rail > .stroke-pill.is-on { color: var(--primary); border-color: color-mix(in oklab, var(--primary) 45%, transparent); background: color-mix(in oklab, var(--primary) 12%, transparent); }
+.finder-sheet .finder-tool-rail > .stroke-pill svg { width: 20px; height: 20px; }
+.finder-tool-divider { height: 1px; background: var(--border); margin: 4px; }
+.finder-draw-footer { width: min(100%, var(--finder-square-size, 360px)); }
+.finder-live-row { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; font-size: var(--ui-control-size, 14px); cursor: pointer; }
+.finder-draw-footer .writer-controls { margin: 12px 0 0; }
+.finder-draw-footer .writer-controls > button { width: 100%; }
+.finder-draw-footer > .finder-status { font-size: 13px; color: var(--muted-foreground); margin: 12px 0 0; }
