@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync, readdirSync } from 'node:fs';
-import { howellRoles, shuowenRoles, soundMeaningParts } from './phonetic-semantic';
+import { howellRoles, shuowenRoles, soundMeaningParts, radicalPartRoles, type PartRoles } from './phonetic-semantic';
 
 /** Every recorded shard, so the owner's examples are checked against the real source text. */
 const characters: Record<string, { entries: { sourceId: string; text: string }[] }> = {};
@@ -9,6 +9,30 @@ for (const file of readdirSync(dir).filter(name => name.endsWith('.json'))) Obje
 const parts = (glyph: string) => soundMeaningParts(characters[glyph]?.entries ?? []);
 
 describe('sound and meaning parts stated by the sources', () => {
+  it('shows an exact radical meaning part once, keeping its sound part separate', () => {
+    const rows = parts('清');
+    const grouped = radicalPartRoles(rows, ['水']);
+    expect(grouped.meaningMatches).toEqual(rows);
+    expect(grouped.meanings).toEqual([]);
+    expect(grouped.sounds).toEqual(rows);
+    expect(grouped.soundMatches).toEqual([]);
+  });
+
+  it('shows an exact radical sound part once without changing its meaning role', () => {
+    const rows: PartRoles[] = [{ sourceId: 'howell', sound: '土', meaning: '才' }];
+    const grouped = radicalPartRoles(rows, ['土']);
+    expect(grouped.soundMatches).toEqual(rows);
+    expect(grouped.sounds).toEqual([]);
+    expect(grouped.meanings).toEqual(rows);
+  });
+
+  it('does not merge side forms or discard a differing source part', () => {
+    expect(radicalPartRoles(parts('清'), ['氵']).meanings).toEqual(parts('清'));
+    const rows = parts('傍');
+    const grouped = radicalPartRoles(rows, ['旁']);
+    expect(grouped.soundMatches.map(row => row.sound)).toEqual(['旁']);
+    expect(grouped.sounds.map(row => row.sound)).toEqual(['㫄']);
+  });
   it('reads the 青 family and other owner examples from Howell', () => {
     expect(parts('清')).toEqual([{ sourceId: 'howell', sound: '青', meaning: '水', gloss: 'water' }]);
     expect(parts('情')[0]).toMatchObject({ sound: '青', meaning: '心' });

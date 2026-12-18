@@ -34,6 +34,18 @@ export type PartRoles = {
 };
 
 const MAX_GLOSS = 40;
+/** Presentation-only deduplication against the exact displayed radical forms. This does
+ * not change source roles or infer that a side form belongs to a radical family. */
+export function radicalPartRoles(rows: readonly PartRoles[], radicals: readonly string[]) {
+  const soundMatches = rows.filter(row => radicals.includes(row.sound));
+  const meaningMatches = rows.filter(row => row.meaning !== null && radicals.includes(row.meaning));
+  return {
+    soundMatches,
+    meaningMatches,
+    sounds: rows.filter(row => !radicals.includes(row.sound)),
+    meanings: rows.filter(row => row.meaning !== null && !radicals.includes(row.meaning)),
+  };
+}
 const ELEMENT_LEAD = /^(?:As per |Originally,? )?$/;
 
 /** The element a composition part opens with: its first top-level hanzi, allowed only after
