@@ -2149,16 +2149,15 @@ html:root .source-info-popover > p { font-size: 13px; }
 .example-listen:disabled, .catalog-detail .component-pronunciation button:disabled { color: var(--muted-foreground); }
 .catalog-detail .catalog-facts { grid-template-columns: repeat(auto-fit, minmax(90px, max-content)); column-gap: 40px; }
 .catalog-facts .catalog-rank-label .source-info-trigger { width: 14px; height: 14px; }
-/* Sound and meaning parts fact: one line per source, each part a role caption + the shared
-   Etymology tile; parts wrap whole so a tile never separates from its caption. */
-/* Unlike the other fixed facts it may shrink so its parts wrap inside a narrow card. */
+/* Sound and Meaning are separate facts beside Radical. Each reuses the Radical's
+   decomposition card: tile + reading/speaker, with the exact record's meaning below.
+   A differing source gets its own labelled card rather than merging historical roles. */
 html:root .catalog-detail .catalog-facts > .sound-meaning-fact { flex: 0 1 auto; min-width: 0; max-width: 100%; }
-.sound-meaning-fact dd { display: flex; flex-direction: column; gap: 6px; }
-.sound-meaning-line { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; }
-.sound-meaning-part { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
-:is(.sound-meaning-role, .sound-meaning-source, .sound-meaning-borrowed) { color: var(--muted-foreground); font-size: 12px; }
-.sound-meaning-source { flex-basis: 100%; }
-.sound-meaning-gloss { font-size: 13px; white-space: normal; }
+.sound-meaning-fact dd { display: flex; flex-direction: column; gap: 8px; }
+.sound-meaning-line { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; min-width: 0; max-width: 100%; }
+.sound-meaning-line > .kangxi-identity-item { flex: 0 1 auto; max-width: 100%; }
+.sound-meaning-line .decomposition-meaning { white-space: normal; overflow-wrap: anywhere; }
+:is(.sound-meaning-source, .sound-meaning-borrowed) { color: var(--muted-foreground); font-size: 12px; }
 .word-character .pinyin { margin-bottom: 6px; }
 /* Fact labels stay on one shared top row; each value starts directly below its label, so
    plain text facts line up with the first line of taller cells (frequency rows, radical box). */
