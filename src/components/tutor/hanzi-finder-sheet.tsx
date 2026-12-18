@@ -7,13 +7,13 @@ import { DetailSheetBar, DetailSheetResizeHandle, useDetailSheetResize } from '.
  * controls. The caller owns navigation; drawing stays mounted while filters change.
  *
  * `back` names where the window came from (a glyph's "Find similar" opens it with that
- * glyph's strokes on the board); without it Back reads "Glyphs", the library the finder
- * is normally opened from. `onBack` performs that return — history for a glyph origin,
- * the caller's close otherwise. */
+ * glyph's strokes on the board, so Back reads "Glyphs (人)"); without it Back reads
+ * "Glyphs", the library the finder is normally opened from. `onBack` performs that
+ * return — history for a glyph origin, the caller's close otherwise. */
 export function HanziFinderSheet({ onClose, back, onBack, children }: {
   onClose: () => void;
   /** Where Back goes and what it names. Defaults to the Glyphs library. */
-  back?: { label: string; lang?: string | undefined } | undefined;
+  back?: { label: string; lang?: string | undefined; glyph?: string | undefined } | undefined;
   onBack?: (() => void) | undefined;
   children: ReactNode;
 }) {

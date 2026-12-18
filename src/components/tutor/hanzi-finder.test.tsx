@@ -149,10 +149,11 @@ describe('finder reference reading', () => {
 });
 
 describe('finder window back button', () => {
-  it('names the glyph the finder was opened from', () => {
-    render(<HanziFinderSheet onClose={vi.fn()} back={{ label: '工', lang: 'zh-CN' }} onBack={vi.fn()}><p>drawing</p></HanziFinderSheet>);
-    const back = screen.getByRole('button', { name: 'Back to 工' });
+  it('names the Glyphs library and the glyph the finder was opened from', () => {
+    render(<HanziFinderSheet onClose={vi.fn()} back={{ label: 'Glyphs', glyph: '工' }} onBack={vi.fn()}><p>drawing</p></HanziFinderSheet>);
+    const back = screen.getByRole('button', { name: 'Back to Glyphs (工)' });
     expect(back.querySelector('[lang="zh-CN"]')?.textContent).toBe('工');
+    expect(back.textContent).toContain('Glyphs');
   });
 
   it('falls back to the Glyphs library when the finder was opened on its own', () => {

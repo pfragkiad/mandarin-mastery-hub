@@ -27,10 +27,11 @@ function FinderRoute() {
   const layoutMode = list ? { list: true as const } : {};
   const matchingMode = { ...(subStrokes ? { subStrokes: true as const } : {}), ...layoutMode };
   const close = () => { void navigate({ to: '/characters', search: { tab: scope === 'Components' || scope === 'Radicals' ? scope : 'Characters' } }); };
-  // Opened from a glyph's "Find similar" (?similar=): Back names that glyph and steps back
-  // through history to the card it came from, like Back in other detail forms. A deep link
-  // with no earlier entry has nowhere to return to, so it closes into the library instead.
-  const back = similar ? { label: similar, lang: 'zh-CN' } : undefined;
+  // Opened from a glyph's "Find similar" (?similar=): Back names the Glyphs library and
+  // that exact glyph ("Glyphs (人)") and steps back through history to the card it came
+  // from, like Back in other detail forms. A deep link with no earlier entry has nowhere
+  // to return to, so it closes into the library instead.
+  const back = similar ? { label: 'Glyphs', glyph: similar } : undefined;
   const onBack = similar ? () => {
     const index = historyPosition().index;
     if (index !== undefined && index > 0 && visitAt(index - 1)) { window.history.back(); return; }

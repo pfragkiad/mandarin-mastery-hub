@@ -2221,6 +2221,8 @@ html:root .catalog-detail .catalog-facts > .sound-meaning-fact { flex: 0 1 auto;
 /* A trail label ("Practice (吃)", "Vocabulary (…)") is only ever as long as the row allows:
    the label gives way with an ellipsis rather than sliding under the neighbour pill. */
 .detail-sheet-back > span { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+/* The hanzi in a "Glyphs (人)" Back label never gives way; the section name does. */
+.detail-sheet-back-glyph { flex: none; }
 .detail-sheet-back:hover { background: transparent; color: var(--primary); }
 .detail-sheet-nav { display: flex; align-items: center; gap: 2px; grid-column: 2; border: 1px solid var(--border); border-radius: 999px; padding: 0 2px; }
 /* Equal text metrics keep the count optically centred with neighbouring labels,
