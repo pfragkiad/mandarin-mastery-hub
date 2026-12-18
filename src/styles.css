@@ -2961,8 +2961,10 @@ html:root :is(.detail-sheet, .practice-page-content, .pinyin-characters) .decomp
 html:root :is(.detail-sheet, .practice-page-content, .pinyin-characters) .decomposition-glyph strong { font-size: var(--reference-glyph-size); }
 html:root :is(.detail-sheet, .practice-page-content) .decomposition-glyph-wide { width: auto; min-width: var(--reference-glyph-box-size); }
 html:root :is(.detail-sheet, .practice-page-content) .source-glyph-box { min-width: var(--reference-glyph-box-size); height: var(--reference-glyph-box-size); font-size: var(--reference-glyph-size); }
-html:root .detail-sheet { --detail-sheet-default-width: 960px; --detail-example-min-width: 300px; --detail-sentence-min-width: 440px; }
-html:root .detail-examples { --detail-example-min-width: 300px; }
+/* Reserve room for paired Hanzi, the reading count and the permanent metadata header:
+   crowded small-card grids reduce columns before squeezing the meaning beside the tiles. */
+html:root .detail-sheet { --detail-sheet-default-width: 960px; --detail-example-min-width: 400px; --detail-sentence-min-width: 440px; }
+html:root .detail-examples { --detail-example-min-width: 400px; }
 html:root .detail-sheet .catalog-detail-head { --detail-pinyin-size: 20px; }
 html:root .detail-sheet .catalog-detail-head .pinyin { font-size: var(--detail-pinyin-size); line-height: 1.5; }
 html:root .detail-sheet .catalog-detail-head :is(h2, .catalog-detail-meaning-note) { line-height: 1.5; }
