@@ -1,12 +1,14 @@
 // Coloured frequency-rank label shared by glyph cards, glyph details, vocabulary and the Sound
 // chart's "In a character" rows. Inputs: the exact supplied rank (null = unranked), the library
 // kind (for the group name) and `compact` ("Written #12" instead of "Written #12 · group").
-// Every label opens the same formatted hint above it. Optional exact-glyph context adds the other
+// Every label opens the same formatted hint above it on click or Enter/Space, never on hover
+// (owner choice): the click stays on the label, so it never opens the card or link around it. Optional exact-glyph context adds the other
 // recorded character sources; word callers pass their two recorded word sources. Colour tiers and
 // ranks come only from the supplied measurements, never estimates or cross-source substitutions.
 import { RANK_SOURCES, characterFrequency, usageGroupFor, type RankSource } from '@/lib/usage-frequency';
 import type { LibraryKind } from '@/lib/character-library';
-import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip';
+import { useRef, useState } from 'react';
+import { Popover, PopoverAnchor, PopoverContent } from '@/components/ui/popover';
 
 /** Exact rank colour tier: glyphs use ≤300 / ≤500 / ≤1000; idioms have a flatter head
  * distribution (62.8% at rank 1,000, 80.9% at 2,000, 92.6% at 3,500) so their colour bands
@@ -85,11 +87,16 @@ export function UsageLabel({ rank, kind, scale = 'default', compact = false, pre
   const scopeNote = note ?? (kind === 'Characters' ? 'All meanings and readings of this exact character are counted together.' : kind === 'Components' || kind === 'Radicals' ? `Based on character frequency, not a separate ${kind === 'Radicals' ? 'radical' : 'component'} corpus.` : undefined);
   const formatted = formatUsageLabelText(rank, { sourceName, prefix, compact, group, omitSource });
   const rankValue = rank === null ? 'Unranked' : `#${rank.toLocaleString('en-US')}`;
-  return <Tooltip><TooltipTrigger asChild><span className={`component-reuse-label usage-${tier}`} tabIndex={0}>{formatted}</span></TooltipTrigger><TooltipContent side="top" className="tile-tooltip rank-tooltip">
+  // Controlled popover anchored on the label: the label toggles it itself so the event can be
+  // kept from the surrounding card/link, and an outside press on the label is left to that toggle.
+  const [open, setOpen] = useState(false);
+  const label = useRef<HTMLSpanElement>(null);
+  const toggle = (event: { preventDefault(): void; stopPropagation(): void }) => { event.preventDefault(); event.stopPropagation(); setOpen(value => !value); };
+  return <Popover open={open} onOpenChange={setOpen}><PopoverAnchor asChild><span ref={label} className={`component-reuse-label usage-${tier}`} role="button" tabIndex={0} aria-haspopup="dialog" aria-expanded={open} onClick={toggle} onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') toggle(event); }}>{formatted}</span></PopoverAnchor><PopoverContent side="top" className="tile-tooltip rank-tooltip" onInteractOutside={event => { if (label.current?.contains(event.target as Node)) event.preventDefault(); }}>
     <span className="rank-tooltip-header"><span>Frequency rank</span><strong className={`usage-${tier}`}>{title || (!source && !kind) ? rankValue : `${sourceInfo?.label ?? 'Rank'} · ${rankValue}`}</strong></span>
     <p className="rank-tooltip-description">{description}</p>
     {contextRanks && contextRanks.length > 1 && <span className="rank-tooltip-sources" role="list" aria-label="Ranks by source">{contextRanks.map(item => <span key={item.label} role="listitem" className={item.label === sourceInfo?.label ? 'is-active' : undefined}><span>{item.label}</span><strong>{item.rank === null ? 'Not in source' : `#${item.rank.toLocaleString('en-US')}`}</strong></span>)}</span>}
     <p className="rank-tooltip-foot">{rank === null ? 'Unavailable ranks stay unranked; another source’s rank is never substituted.' : 'Lower numbers mean more common; #1 is most frequent.'}</p>
     {scopeNote && <p className="rank-tooltip-note">{scopeNote}</p>}
-  </TooltipContent></Tooltip>;
+  </PopoverContent></Popover>;
 }

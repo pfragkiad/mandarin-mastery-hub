@@ -68,7 +68,7 @@ export const LICENSE_GROUPS: LicenseGroup[] = [
     { name: 'Chipola (2025)', url: 'https://osf.io/mu7r2/', use: 'Chipola ranks for characters and words.', credits: ['Zhao, Ning & Lei, Lei (2025). Chipola: A Chinese Podcast Lexical Database for capturing spoken language nuances and predicting behavioral data. Behavior Research Methods 57, 166.'], license: 'No licence published by the authors' },
   ] },
   { id: 'fonts', title: 'Fonts', entries: [
-    { name: 'LXGW WenKai TC, Noto Sans SC, Noto Serif SC', url: 'https://fonts.google.com', use: 'The three character styles.', license: 'SIL Open Font License 1.1', licenseUrl: 'https://openfontlicense.org' },
+    { name: 'LXGW WenKai, LXGW WenKai TC, Noto Sans SC, Noto Serif SC', url: 'https://fonts.google.com', use: 'The three character styles.', license: 'SIL Open Font License 1.1', licenseUrl: 'https://openfontlicense.org' },
     { name: 'DM Sans, Lora', url: 'https://fonts.google.com', use: 'Interface text and headings.', license: 'SIL Open Font License 1.1', licenseUrl: 'https://openfontlicense.org' },
     { name: 'BabelStone Han PUA', url: 'https://www.babelstone.co.uk/Fonts/PUA.html', use: 'Graphical components that have no standard character.', license: 'See the font’s page for its terms' },
   ] },

@@ -1551,3 +1551,6 @@
 - [x] Stopped the 电 detail view's every-frame two/three-column oscillation by reserving the outer scrollbar gutter; reproduced at 1040px with real desktop scrollbars and verified stable afterwards. Related detail-grid tests pass.
 - [x] Generalized scrollbar stability to expanded grids, readings, search and other dynamic panels; verified the shared record/sound/readings/search shells through real-scrollbar column breakpoints with no recurring reflow. 58 focused tests pass and the preview build is clean.
 - [x] Vocabulary List view: when the list is resized narrower, pinyin/labels/rank crowd against the Hanzi tile while the row has lots of empty space (owner screenshots image-1678/1679).
+- [x] Phones: the handwritten web font drew 123 used characters (爲, 内, 值, 清…) with a look-alike's Taiwan-standard shape; they now come from the original LXGW WenKai design ('Tutor Kai Variants'). Verified without a system Kai font.
+- [ ] Vocabulary font subsets miss 1,768 newer Words/Phrases characters (vocabulary-fonts.test.ts fails for Kai and Serif, from before this change); rebuild with scripts/build-vocabulary-fonts.py when the owner asks.
+- [x] Frequency rank hint opens on click, not on hover (owner, image-1690).
