@@ -7892,7 +7892,7 @@ html:root .finder-sheet { --detail-sheet-default-width: 960px; }
 .finder-sheet .finder-control-column { flex: 1 1 210px; min-width: 0; }
 .finder-sheet .finder-controls { margin-top: 0; }
 .finder-sheet .finder-control-column > .finder-status { margin: 12px 0 0; font-size: 13px; color: var(--muted-foreground); }
-.finder-sheet .finder-results { width: 100%; border-top: 1px solid var(--border); padding-top: 16px; }
+.finder-sheet .finder-results { width: 100%; padding-top: 16px; }
 .finder-sheet .finder-results-head { margin-bottom: 12px; }
 .finder-sheet .finder-results-head h2 { flex-basis: auto; }
 .finder-sheet .finder-scope { margin-bottom: 14px; }
