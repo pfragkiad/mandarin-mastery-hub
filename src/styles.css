@@ -6998,6 +6998,16 @@ html:root .practice-progress-row .stroke-progress-picture .word-strip-glyph { fo
 .graphical-variant-heading { display: flex; align-items: center; gap: 6px; margin: 0; }
 .graphical-variant-cards { display: flex; flex-wrap: wrap; gap: 10px; }
 .graphical-variant-cards > .glyph-parent-card { width: min(100%, 340px); }
+/* Shared Finder-style layout choice for all small-card collections. List keeps
+   the original card contents and tile-aligned actions, but removes outer frames. */
+.small-card-layout { min-width: 0; }
+.small-card-layout-tools { display: flex; justify-content: flex-end; margin-bottom: 8px; }
+html:root .small-card-list { display: grid; grid-template-columns: minmax(0, 1fr) !important; gap: 0; min-width: 0; }
+html:root .small-card-layout .small-card-list > :is(.glyph-parent-card, .glyph-usage-example, .lesson-card) {
+  width: 100%; max-width: 100%; justify-self: stretch; margin: 0;
+  border: 0; border-top: 1px solid var(--border); border-radius: 0;
+  background: transparent; padding-top: var(--small-card-edge-gap);
+}
 .graphical-stand-in { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
 /* Selector row inside "In a character": one option per group, count muted after the label;
    a related form shows as a thin boxed tile with its own reading. Wraps when it cannot fit. */

@@ -48,7 +48,7 @@ export function PagedExamples({ cards, searchTexts, kind, label }: { cards: Reac
   return <div ref={listRef}>
     {paging && <div className="example-results-toolbar"><div className="search-field"><Search aria-hidden="true"/><input type="search" aria-label={`Search ${label.toLowerCase()}`} placeholder="Hanzi, pinyin, English…" value={state.query} onChange={event => update(1, event.target.value, true)}/></div></div>}
     {paging && <CatalogPagination top {...pagination}/>}
-    <ExpandableCharacterGrid key={`${key}:${paged.current}:${state.query}:${perPage}`} cards={paged.entries} initialCount={perPage} defaultExpanded layout={grid ? 'grid' : 'list'} label={label}/>
+    <ExpandableCharacterGrid resetKey={`${key}:${paged.current}:${state.query}:${perPage}`} cards={paged.entries} initialCount={perPage} defaultExpanded layout={grid ? 'grid' : 'list'} label={label}/>
     {paged.pages > 1 && <CatalogPagination {...pagination}/>}
   </div>;
 }

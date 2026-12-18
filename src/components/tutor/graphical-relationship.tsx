@@ -3,6 +3,7 @@ import { Link } from '@tanstack/react-router';
 import { catalog, characterAudioRequest } from '@/lib/catalog-store';
 import { libraryEntries } from '@/lib/character-library';
 import { CharacterSmallCard } from './character-small-card';
+import { SmallCardLayout } from './small-card-layout';
 import { graphicalRelationshipQueryKey, graphicalRelationships, type GraphicalRelationshipQuery, type VerifiedGraphicalRelationship } from '@/lib/graphical-relationships';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { ExamplePronunciation } from './example-pronunciation';
@@ -258,7 +259,7 @@ export function GraphicalRelationshipNotes({ query, limit, combined = NO_COMBINE
     {/* Detail card: one section, one shared small character card per related form. */}
     {cards.length > 0 && <div className="graphical-variant-card">
       <h3 className="babelstone-section-heading graphical-variant-heading">Structural variants<SourceInfo inline className="detail-footnote">{cards.map(part => <span key={part.group.target.recordId}>{cards.length > 1 && <><span lang="zh-CN">{part.group.target.glyph}</span><br/></>}{part.hint}</span>)}</SourceInfo></h3>
-      <div className="graphical-variant-cards">{cards.map(part => <CharacterSmallCard key={part.group.target.recordId} entry={part.entry!} kind="Characters" headerNote={`in ${count(part.parents.length)}`}/>)}</div>
+      <SmallCardLayout>{list => <div className={`graphical-variant-cards${list ? ' small-card-list' : ''}`}>{cards.map(part => <CharacterSmallCard key={part.group.target.recordId} entry={part.entry!} kind="Characters" headerNote={`in ${count(part.parents.length)}`}/>)}</div>}</SmallCardLayout>
     </div>}
     {/* Small surfaces (grid cards, hints): the one-line sentence. */}
     {parts.filter(part => !part.entry).map(part => <span key={part.group.target.recordId} className="graphical-relationship-group">

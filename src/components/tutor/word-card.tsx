@@ -254,7 +254,7 @@ export function WordDetailContent({ word, onNavigate, rankSource, guest }: { wor
           <ExampleCardMeta identity={style ? <SentenceStylePill style={style}/> : undefined}/>
           <SentenceExample smallCard heading="" sentence={example.simplified} pinyin={examplePinyin(example)} translation={example.english} note={example.notes} audioRequest={{ text: example.simplified, reading: examplePinyin(example), audio: example.audio ?? null }}/>
         </div>;
-      })}/> : word.sentence && <div className="glyph-usage-example glyph-parent-card detail-sentence-card"><SentenceExample smallCard heading="" sentence={word.sentence} pinyin={word.sentencePinyin} translation={word.translation} audioRequest={{ text: word.sentence, reading: word.sentencePinyin ?? null, audio: null }} /></div>}
+      })}/> : word.sentence && <MoreExamples examples={[<div key="sentence" className="glyph-usage-example glyph-parent-card detail-sentence-card"><SentenceExample smallCard heading="" sentence={word.sentence} pinyin={word.sentencePinyin} translation={word.translation} audioRequest={{ text: word.sentence, reading: word.sentencePinyin ?? null, audio: null }} /></div>]}/>}
     </SentenceSection>}
     {/* Course lessons that teach this exact HSK word (recorded entry number, never spelling):
         one more "In a…" tab beside the examples. */}
