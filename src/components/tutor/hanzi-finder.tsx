@@ -464,7 +464,6 @@ export function HanziFinderPage({ scope, similar, subStrokes = false, onSubStrok
         <div className="writer-toggles finder-tool-rail" role="group" aria-label="Drawing tools">
           <Button variant="ghost" size="icon" className={`stroke-pill canvas-switch${tool === 'pencil' ? ' is-on' : ''}`} aria-label="Pencil" aria-pressed={tool === 'pencil'} title="Pencil · draw one stroke at a time" onClick={() => setTool('pencil')}><Pencil/></Button>
           <Button variant="ghost" size="icon" className={`stroke-pill canvas-switch${tool === 'eraser' ? ' is-on' : ''}`} aria-label="Eraser" aria-pressed={tool === 'eraser'} title="Eraser · tap or drag across a stroke" onClick={() => setTool('eraser')}><Eraser/></Button>
-          <div className="finder-tool-divider" role="separator"/>
           <Button variant="ghost" size="icon" className="stroke-pill canvas-switch" aria-label="Undo" disabled={!strokes.length} title="Undo the last stroke (Ctrl/⌘Z)" onClick={() => commit(rememberedStrokes.slice(0, -1))}><Undo2/></Button>
           <Button variant="ghost" size="icon" className="stroke-pill canvas-switch" aria-label="Clear" disabled={!strokes.length} title="Clear the board" onClick={() => commit([])}><Trash2/></Button>
         </div></div>
