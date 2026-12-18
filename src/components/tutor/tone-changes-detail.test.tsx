@@ -42,11 +42,11 @@ describe('Tone changes shared detail navigation', () => {
   it('uses the shared Slower preference in Tone changes details', async () => {
     const mode = 'changes' as const;
     const { playRecordingAt } = await import('@/lib/audio');
-    const view = render(<ToneSoundsPage mode={mode} search={mode === 'pairs' ? { pair: '3-3' } : { rule: 'yi' }} onChange={vi.fn()}/>);
+    const view = render(<ToneSoundsPage mode={mode} search={{ rule: 'yi' }} onChange={vi.fn()}/>);
     fireEvent.click(await screen.findByRole('button', { name: /^Slower$/ }));
     expect(sharedSpeed.setPreferences).toHaveBeenCalledWith({ slow: true });
     sharedSpeed.slow = true;
-    view.rerender(<ToneSoundsPage mode={mode} search={mode === 'pairs' ? { pair: '3-3' } : { rule: 'yi' }} onChange={vi.fn()}/>);
+    view.rerender(<ToneSoundsPage mode={mode} search={{ rule: 'yi' }} onChange={vi.fn()}/>);
     expect(screen.getByRole('button', { name: /^Slower$/ })).toHaveAttribute('aria-pressed', 'true');
     fireEvent.click(screen.getByRole('button', { name: /^Play (可以|一些)$/ }));
     expect(playRecordingAt).toHaveBeenCalledWith(expect.any(String), 0.65, expect.any(Function));
@@ -54,11 +54,11 @@ describe('Tone changes shared detail navigation', () => {
   it('uses the shared Slowest pace in Tone changes details', async () => {
     const mode = 'changes' as const;
     const { playRecordingAt } = await import('@/lib/audio');
-    const view = render(<ToneSoundsPage mode={mode} search={mode === 'pairs' ? { pair: '3-3' } : { rule: 'yi' }} onChange={vi.fn()}/>);
+    const view = render(<ToneSoundsPage mode={mode} search={{ rule: 'yi' }} onChange={vi.fn()}/>);
     fireEvent.click(await screen.findByRole('button', { name: /^Slowest$/ }));
     expect(sharedSpeed.setPreferences).toHaveBeenCalledWith({ slow: 'slowest' });
     sharedSpeed.slow = 'slowest';
-    view.rerender(<ToneSoundsPage mode={mode} search={mode === 'pairs' ? { pair: '3-3' } : { rule: 'yi' }} onChange={vi.fn()}/>);
+    view.rerender(<ToneSoundsPage mode={mode} search={{ rule: 'yi' }} onChange={vi.fn()}/>);
     fireEvent.click(screen.getByRole('button', { name: /^Play (可以|一些)$/ }));
     expect(playRecordingAt).toHaveBeenCalledWith(expect.any(String), 0.5, expect.any(Function));
   });
