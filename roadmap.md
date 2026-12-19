@@ -1582,3 +1582,7 @@
 - [x] Export selection dialog, all collections selected initially; JSON or single-compilation ZIP.
 - [x] Import compilation JSON/ZIP only, retaining per-collection conflict decisions; reject legacy formats.
 - [x] Verified selected/all JSON and ZIP downloads, both imports, sequential Merge/Replace, legacy rejection and narrow dialog; 20 focused tests pass.
+
+# Click hints and consistent small-card targets
+- [x] Radical, Traditional, HSK, secondary-reading and style hints share click/tap/keyboard opening, with card-navigation isolation; one divider below Collections tabs.
+- [x] Matched Words' smaller inner quick-card target for Characters/Radicals, keeping copy and corner badges outside it; verified identical 44px targets in Grid/List and narrow screens, glyph quick cards, badge click isolation, Escape and one tab divider. 39 focused tests pass.

@@ -1172,11 +1172,11 @@ html:root .catalog-detail-state > .detail-bookmark-action > svg { width: 24px; h
   color: var(--traditional);
   pointer-events: none;
 }
-/* Corner-stamp hint (TileStampHint): an invisible hover target lying exactly over a tile's
+/* Corner-stamp hint (TileStampHint): an invisible click target lying exactly over a tile's
    部 / 繁 stamp. Small grid cards show no Radical #N / Traditional pill, so the stamp explains
-   itself on hover. The stamps are pseudo-elements and cannot hold a hint themselves. */
-.tile-stamp-hint { position: absolute; top: -9px; right: -11px; width: 24px; height: 22px; z-index: 3; border-radius: 999px; cursor: help; }
-.tile-stamp-hint.is-wide { width: 40px; }
+   itself on click/tap. The targets stay outside the centred glyph's quick-card area. */
+.tile-stamp-hint { position: absolute; top: -9px; right: -11px; width: 20px; height: 20px; z-index: 3; border-radius: 999px; cursor: pointer; }
+.tile-stamp-hint.is-wide { width: 40px; top: -12px; }
 .tile-stamp-tooltip-row { display: flex; flex-direction: column; gap: 2px; }
 .tile-stamp-tooltip-row strong { font-weight: 600; }
 .tile-stamp-tooltip-row strong.is-radical { color: var(--hsk-id); }
@@ -3583,6 +3583,17 @@ html:root .practice-intro .practice-meaning:has(> .practice-hanzi) > .practice-h
 :is(.detail-sheet, .pinyin-characters) .sentence-example-glyphs p.sentence-hanzi { font-size: inherit; line-height: inherit; }
 /* Override the boxed-tile inset without clearing the shared frame's centre anchor. */
 .word-example-glyphs .decomposition-glyph.lesson-hint-char::before { inset: 50% auto auto 50%; width: var(--glyph-hint-frame-size); height: var(--glyph-hint-frame-size); transform: translate(-50%, -50%); }
+/* Words and exact character/radical examples share the same smaller inner target.
+   Corner stamps and copy controls belong to the outer tile, never this click area. */
+html:root :is(.detail-sheet, .practice-page-content, .pinyin-characters) :is(.reference-glyph-target:not(.decomposition-glyph), .word-example-glyphs .reference-glyph-target) {
+  display: inline-flex; align-items: center; justify-content: center; flex: none;
+  width: 1em; height: 1em; min-width: 0; padding: 0; border: 0; line-height: 1;
+  font-size: var(--reference-glyph-size);
+}
+html:root :is(.detail-sheet, .pinyin-characters) .word-example-glyphs .reference-glyph-target { font-size: inherit; }
+html:root .reference-glyph-target.lesson-hint-char::before {
+  inset: 50% auto auto 50%; width: var(--glyph-hint-frame-size); height: var(--glyph-hint-frame-size); transform: translate(-50%, -50%);
+}
 .word-example-glyphs .decomposition-glyph:is(:hover, :focus-visible) { border-color: transparent; }
 .glyph-usage-reference:has(> .word-example-glyphs), .detail-example-reference { flex-wrap: wrap; }
 /* Wrap only when the actual words cannot fit beside the tile, not at a fixed
@@ -7885,7 +7896,8 @@ html:root .collections-dialog-choices > button { height: auto; min-height: 44px;
 .collections-dialog-choices small { font-size: 12px; font-weight: 400; opacity: 0.8; }
 /* Merge tab and the new-name import row. */
 .collections-tabs { margin: 0; }
-.collections-tabs .stroke-tabs { margin: 0; }
+.collections-tabs .stroke-tabs { margin: 0; border-bottom: 0; }
+.collections-tabs .stroke-tab[aria-selected='true']::after { content: none; }
 .collections-preview-actions { align-items: center; }
 .collections-preview-actions > button:last-child { flex-shrink: 0; }
 .collections-merge { display: grid; gap: 18px; max-width: 560px; }

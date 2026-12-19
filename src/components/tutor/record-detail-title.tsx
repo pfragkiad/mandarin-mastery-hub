@@ -1,3 +1,4 @@
+import { HintPill } from './click-hint';
 import { AudioControlGroup } from './audio-control-group';
 import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { ChevronDown } from 'lucide-react';
@@ -208,7 +209,7 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
   // Identity pills sit immediately after the pinyin + audio controls; the bookmark stays alone
   // at the far right of the top row.
   const identityPills = (traditional || pill) && <span ref={pillsRef} className={`catalog-detail-pills${pillsBelow && canMovePills ? ' is-below' : ''}`}>
-    {traditional && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}
+    {traditional && <HintPill className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</HintPill>}
     {pill && <span className="catalog-detail-pill">{pill}</span>}
   </span>;
   const audioControls = (audio || chartLink) && <AudioControlGroup>{audio}{chartLink}</AudioControlGroup>;
@@ -217,7 +218,7 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
     {metadataDetails && <CollapsibleTrigger asChild><Button variant="ghost" size="sm" className="record-metadata-trigger">Facts<ChevronDown className={metadataOpen ? 'is-open' : ''}/></Button></CollapsibleTrigger>}
   </div>;
   const pillsGroup = (traditional || pill || stateControl) && <span className={`catalog-detail-pills${stateControl ? ' has-state-control' : ''}`}>
-    {traditional && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}
+    {traditional && <HintPill className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</HintPill>}
     {pill && <span className="catalog-detail-pill">{pill}</span>}
     {stateControl}
   </span>;

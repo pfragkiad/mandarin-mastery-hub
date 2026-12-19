@@ -1,6 +1,6 @@
 import { AudioPlaybackIcon } from './audio-playback-icon';
 import { useEffect, useRef, useState } from 'react';
-import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip';
+import { ClickHint } from './click-hint';
 import { Button } from '@/components/ui/button';
 import { glyphIndex, radicalVariantFallback } from '@/lib/character-library';
 import { glyphPresentation } from '@/lib/glyph-presentation';
@@ -17,7 +17,6 @@ import { MeaningText } from './meaning-text';
 function StrokeGroupMeaning({ meaning }: { meaning: string }) {
   const ref = useRef<HTMLSpanElement>(null);
   const [clipped, setClipped] = useState(false);
-  const [open, setOpen] = useState(false);
   useEffect(() => {
     const element = ref.current;
     if (!element) return;
@@ -30,12 +29,11 @@ function StrokeGroupMeaning({ meaning }: { meaning: string }) {
     document.fonts?.ready.then(measure).catch(() => undefined);
     return () => observer?.disconnect();
   }, [meaning, clipped]);
-  const text = <span ref={ref} className="stroke-component-meaning" tabIndex={clipped ? 0 : undefined} onClick={() => { if (clipped) setOpen(value => !value); }}><MeaningText text={meaning}/></span>;
+  const text = <span ref={ref} className="stroke-component-meaning"><MeaningText text={meaning}/></span>;
   if (!clipped) return text;
-  return <Tooltip open={open} onOpenChange={setOpen}>
-    <TooltipTrigger asChild>{text}</TooltipTrigger>
-    {clipped && <TooltipContent side="top" className="tile-tooltip"><p className="tile-tooltip-meaning"><MeaningText text={meaning}/></p></TooltipContent>}
-  </Tooltip>;
+  return <ClickHint content={<p className="tile-tooltip-meaning"><MeaningText text={meaning}/></p>}>
+    <span className="stroke-component-meaning-hint">{text}</span>
+  </ClickHint>;
 }
 
 /** Exact component readings only; optional stroke-heading meanings use the same resolved

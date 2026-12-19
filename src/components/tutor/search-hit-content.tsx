@@ -1,3 +1,4 @@
+import { HintPill } from './click-hint';
 import { vocabularyKind, type Word } from '@/lib/mandarin';
 import { formatHskLevel } from '@/lib/data-contract';
 import type { SearchHit } from '@/lib/site-search';
@@ -41,9 +42,9 @@ export function SearchHitContent({ hit, interactive = false }: { hit: SearchHit;
   return <>
     {/* Badges come first so float:right pins them on line 1 while hanzi, pinyin and meaning flow inline beside and below them. */}
     <span className="search-hit-badges">
-      {hskLevel != null && <span className="word-hsk-id hsk-level-pill" title="HSK 3.0 level in the syllabus">HSK {formatHskLevel(hskLevel)}</span>}
+      {hskLevel != null && <HintPill className="word-hsk-id hsk-level-pill" title="HSK 3.0 level in the syllabus">HSK {formatHskLevel(hskLevel)}</HintPill>}
       {traditional && <span className="word-hsk-id traditional-pill">Traditional</span>}
-      {matched && <span className="word-hsk-id phrase-style-pill sound-secondary-pill" title={`${matched} is a secondary reading of ${record.hanzi}; its primary reading is ${primaryReading(record.hanzi)}.`}>Secondary reading</span>}
+      {matched && <HintPill className="word-hsk-id phrase-style-pill sound-secondary-pill" title={`${matched} is a secondary reading of ${record.hanzi}; its primary reading is ${primaryReading(record.hanzi)}.`}>Secondary reading</HintPill>}
       <span className="word-hsk-id hit-kind">{kind}</span>
     </span>
     <strong lang="zh-CN" className={traditional ? 'traditional-character' : undefined}>{record.hanzi}</strong>

@@ -6,7 +6,7 @@ import { stableContext } from '@/lib/stable-context';
 import { exampleTabSearch, type ExampleTab } from '@/lib/detail-example-tabs';
 import { DetailLoading, useDetailLoading } from './detail-loading';
 import { SectionPlaceholder } from './section-placeholder';
-import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip';
+import { SourceInfo } from './source-info';
 
 type Section = { id: ExampleTab; label: string; icon: LucideIcon; count?: number | undefined; emphasized?: boolean; hint?: string | undefined };
 type ExampleContext = { active: ExampleTab | undefined; panelId: string; register: (section: Section) => () => void; loading: ReturnType<typeof useDetailLoading> };
@@ -29,8 +29,9 @@ export function ExampleTabBar<Id extends string>({ sections, active, panelId, wa
           const disabled = waiting || count === 0;
           const item = <span className="stroke-tab-item" key={id}>
             <Button variant="ghost" role="tab" id={`${panelId}-${id}`} className={`stroke-tab${emphasized ? ' record-parent-emphasis' : ''}`} disabled={disabled} aria-disabled={disabled || undefined} aria-selected={active === id} aria-controls={active === id ? panelId : undefined} onClick={() => { if (!disabled && active !== id) onSelect(id); }}><Icon size={13} aria-hidden="true"/>{formatTabLabel(name, count)}</Button>
+            {hint && <SourceInfo inline className="detail-footnote" label={`About ${name.toLowerCase()}`}>{hint}</SourceInfo>}
           </span>;
-          return hint ? <TooltipProvider key={id}><Tooltip><TooltipTrigger asChild>{item}</TooltipTrigger><TooltipContent className="max-w-sm whitespace-normal normal-case">{hint}</TooltipContent></Tooltip></TooltipProvider> : item;
+          return item;
         })}
       </div>
       {trailing}
@@ -88,7 +89,7 @@ export function ExampleSection({ id, label, icon: Icon, available = true, count,
   }, [register, available, count, emphasized, hint, id, label, Icon]);
   if (!available || (context && context.active !== id)) return null;
   return <section ref={sectionRef} className={`${className}${context ? ' stroke-drawer example-tab-panel' : ''}`} aria-label={label} {...(context ? { id: context.panelId, role: 'tabpanel', 'aria-labelledby': `${context.panelId}-${id}` } : {})}>
-    {!context && <h3 className="eyebrow" title={hint}><Icon size={13} aria-hidden="true"/>{formatTabLabel(label, count).toUpperCase()}</h3>}
+    {!context && <h3 className="eyebrow"><Icon size={13} aria-hidden="true"/>{formatTabLabel(label, count).toUpperCase()}{hint && <SourceInfo inline className="detail-footnote" label={`About ${label.toLowerCase()}`}>{hint}</SourceInfo>}</h3>}
     {context ? <DetailLoading loading={context.loading} variant="examples">{children}</DetailLoading> : children}
   </section>;
 }

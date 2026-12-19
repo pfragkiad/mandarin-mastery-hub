@@ -1,3 +1,4 @@
+import { HintPill } from './click-hint';
 // "In a character" section of the Sound chart's Selected sound card: the characters
 // whose recorded reading is exactly this syllable in the chosen tone, most used first.
 // Inputs: the syllable base, the chosen tone (null = none chosen yet, so nothing is
@@ -186,7 +187,7 @@ function SoundKindSection({ kind, id, label, noun, icon, base, tone, backLabel, 
           {/* The shared bookmark sits in the card's header band, above the round chevron, and
               writes the exact record the card's own arrow opens (its primary form). */}
           <RailBookmark className="small-card-bookmark" hanzi={first.hanzi} recordId={first.id} bookmarked={saved.includes(first.id)} onBookmark={() => toggleSaved(first.id)}/>
-          <ExampleCardMeta identity={<>{metadata}{secondary && <span className="word-hsk-id phrase-style-pill sound-secondary-pill" title={`${reading} is a secondary reading of ${first.hanzi}; its primary reading is ${primaryReading(first.hanzi)}.`}>Secondary reading</span>}</>} link={arrow}/>
+          <ExampleCardMeta identity={<>{metadata}{secondary && <HintPill className="word-hsk-id phrase-style-pill sound-secondary-pill" title={`${reading} is a secondary reading of ${first.hanzi}; its primary reading is ${primaryReading(first.hanzi)}.`}>Secondary reading</HintPill>}</>} link={arrow}/>
           <DetailExampleReference>
           {/* Hanzi hints and grouped-form links stay above the card-wide destination,
               so each form can still open its own exact record independently. */}

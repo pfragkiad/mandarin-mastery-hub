@@ -13,9 +13,11 @@
  * Tricky logic: both inner spans are `aria-hidden` and the pill carries its own accessible name,
  * so shortening the visible text never changes what a screen reader announces.
  */
+import { HintPill } from './click-hint';
+
 export function RadicalPill({ number, title }: { number: number; title: string }) {
-  return <span className="word-hsk-id" title={title} aria-label={`Kangxi radical ${number}`}>
+  return <HintPill className="word-hsk-id" title={title} aria-label={`Kangxi radical ${number}`}>
     <span className="radical-pill-full" aria-hidden="true">Radical #{number}</span>
     <span className="radical-pill-short" aria-hidden="true">Rad. #{number}</span>
-  </span>;
+  </HintPill>;
 }
