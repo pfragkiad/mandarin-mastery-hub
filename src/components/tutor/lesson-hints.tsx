@@ -348,11 +348,17 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
     <CloseButton className="lesson-hint-close" onClick={onClose}/>
     </div>
     <div className="lesson-hint-records">
-      {word && !wordLeads && <section className="lesson-hint-translation-group lesson-hint-word-group lesson-hint-containing-word">
-        <div className="lesson-hint-group-meaning">
-          <span className="lesson-hint-word-pronunciation lesson-hint-translation-reading"><span lang="zh-CN" className={`lesson-hint-word-hanzi ${wordHanziInk}`.trim()}>{word.hanzi}</span><span className="pinyin">{word.pinyin}</span>{word.pinyin && wordAudio(word)}</span>
-          <span className="lesson-hint-primary-meaning"><MeaningText text={hintWordLead(word).lead} qualifierPills="senses"/></span>
-          {hintWordLead(word).more > 0 && <span className="lesson-hint-meaning-counts"><WordMeaningsBadge hanzi={word.hanzi} pinyin={word.pinyin} meaning={word.meaning} more={hintWordLead(word).more} speaker={<ExamplePronunciation request={{ text: word.hanzi, reading: word.pinyin, audio: word.audio ?? null }} label={word.hanzi}/>}/></span>}
+      {word && !wordLeads && (() => {
+        const wordChars = Array.from(word.hanzi).length;
+        const tileSize = wordChars > 6 ? 'is-long is-phrase' : wordChars >= 4 ? 'is-long' : '';
+        return <section className="lesson-hint-translation-group lesson-hint-word-group lesson-hint-containing-word">
+        <div className="lesson-hint-group-meaning lesson-hint-word-head">
+          <span lang="zh-CN" className={`lesson-hint-word-tile ${tileSize} ${wordHanziInk}`.trim()}>{word.hanzi}</span>
+          <div className="lesson-hint-word-body">
+            {word.pinyin && <span className="lesson-hint-word-pronunciation lesson-hint-translation-reading"><span className="pinyin">{word.pinyin}</span>{wordAudio(word)}</span>}
+            <span className="lesson-hint-primary-meaning"><MeaningText text={hintWordLead(word).lead} qualifierPills="senses"/></span>
+            {hintWordLead(word).more > 0 && <span className="lesson-hint-meaning-counts"><WordMeaningsBadge hanzi={word.hanzi} pinyin={word.pinyin} meaning={word.meaning} more={hintWordLead(word).more} speaker={<ExamplePronunciation request={{ text: word.hanzi, reading: word.pinyin, audio: word.audio ?? null }} label={word.hanzi}/>}/></span>}
+          </div>
         </div>
         <DetailExampleReference className={`lesson-hint-word lesson-hint-role${wordIsCurrent(word) ? ' is-current' : ''}`}>
         {/* The card's own navigation sits under the whole card, so the word's speaker is a
@@ -367,7 +373,8 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
         {/* The card-wide link keeps this centred navigation mark decorative only; a disabled
             row has no destination, so it shows no arrow. */}
         {!wordIsCurrent(word) && <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ChevronRight/></span>}
-      </DetailExampleReference></section>}
+      </DetailExampleReference></section>;
+      })()}
       {matchingWords.map(entry => {
         // The hero already identifies this glyph; only a longer word needs its own Hanzi.
         const showWordHanzi = Array.from(entry.hanzi).length > 1;

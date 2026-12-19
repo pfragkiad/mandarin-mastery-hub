@@ -5044,6 +5044,12 @@ html:root .lesson-hints-toggle.is-toolbar strong { font-size: var(--ui-control-s
 .lesson-hint-translation-group { overflow: hidden; border-radius: var(--control-radius); background: var(--secondary); }
 .lesson-hint-group-meaning { padding: 12px; font-size: var(--hint-text-size); line-height: var(--hint-text-line); font-weight: 600; white-space: normal; overflow-wrap: anywhere; }
 .lesson-hint-group-meaning > .lesson-hint-translation-reading { display: flex; margin-bottom: 6px; font-weight: 400; }
+.lesson-hint-word-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.lesson-hint-word-tile { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; min-width: 52px; min-height: 52px; max-width: 100%; padding: 8px 10px; border: 1px solid var(--border); border-radius: var(--form-radius); background: var(--card); font-family: var(--font-hanzi); font-size: 24px; font-weight: 400; line-height: 1.15; white-space: nowrap; }
+.lesson-hint-word-tile.is-long { font-size: 20px; padding: 8px 9px; }
+.lesson-hint-word-tile.is-phrase { white-space: normal; text-align: center; }
+.lesson-hint-word-body { display: flex; flex-direction: column; flex: 1 1 150px; min-width: 0; }
+.lesson-hint-word-body > .lesson-hint-translation-reading { display: flex; margin-bottom: 4px; font-weight: 400; }
 html:root .lesson-hint-translation-reading > .pinyin { font-size: var(--small-card-pinyin-size); line-height: var(--small-card-pinyin-line); }
 /* Clamp only the translation: count controls remain visible and wrap independently. */
 .lesson-hint-primary-meaning { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
@@ -5075,7 +5081,7 @@ html:root .lesson-hint-body > .hint-record-actions > :is(a, button) { width: 100
 /* Same breathing room under the hint hero's hanging stamp. */
 .lesson-hint-head:not(:last-child):has(.lesson-hint-glyph > .tile-copy) { margin-bottom: 10px; }
 .lesson-hint-glyph:is(.card-ink-radical, .card-ink-character, .card-ink-component, .card-ink-substitute):not(.traditional-character) { color: var(--card-ink); }
-.lesson-hint-word-hanzi:is(.card-ink-radical, .card-ink-character, .card-ink-component, .card-ink-substitute, .is-traditional) { color: var(--card-ink); }
+:is(.lesson-hint-word-hanzi, .lesson-hint-word-tile):is(.card-ink-radical, .card-ink-character, .card-ink-component, .card-ink-substitute, .is-traditional) { color: var(--card-ink); }
 .lesson-hint-reading { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
 .lesson-hint-pills { display: flex; flex-wrap: wrap; gap: 4px; }
 /* Hero reading line: pinyin + speaker, then the Traditional / Radical #N pills beside the
