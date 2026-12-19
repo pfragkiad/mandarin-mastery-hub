@@ -5043,6 +5043,7 @@ html:root .lesson-hints-toggle.is-toolbar strong { font-size: var(--ui-control-s
 .lesson-hint-header { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 12px; }
 .lesson-hint-translation-group { overflow: hidden; border-radius: var(--control-radius); background: var(--secondary); }
 .lesson-hint-group-meaning { padding: 12px; font-size: var(--hint-text-size); line-height: var(--hint-text-line); font-weight: 600; }
+.lesson-hint-group-meaning > .more-readings-badge { margin-left: 6px; vertical-align: middle; }
 .lesson-hint-translation-group .lesson-hint-role { border-radius: 0; background: transparent; border-top: 1px solid var(--border); }
 .lesson-hint-role .lesson-hint-word-label { display: flex; justify-content: space-between; }
 .lesson-hint-role .lesson-hint-word-label > span:first-child { margin-right: auto; }

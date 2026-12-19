@@ -392,9 +392,16 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
         const firstRecord = first && !first.componentName ? libraryEntries(first.kind).find(entry => entry.id === first.id && entry.hanzi === first.glyph) : undefined;
         // Related-character reading pairs keep their exact sense/audio bindings in
         // the shared heading, rather than repeating them inside each role row.
+        const groupPrimary = first ? primaryReadings(first.spoken, first.pinyin) : null;
         const groupPairs = first && firstRecord ? pairedReadingRows(first.glyph, firstRecord.pinyin, firstRecord.meaning, first.kind !== 'Radicals') : null;
         return <section className="lesson-hint-translation-group" key={first?.id}>
-        <div className="lesson-hint-group-meaning">{groupPairs && first ? <PairedReadings rows={groupPairs} plain className="lesson-hint-paired" speaker={reading => <GlyphReadingSpeaker spoken={first.spoken} reading={reading} variant="example"/>}/> : <MeaningText text={group.meaning} qualifierPills="senses"/>}</div>
+        <div className="lesson-hint-group-meaning">{groupPairs && first ? <PairedReadings rows={groupPairs} plain className="lesson-hint-paired" speaker={reading => <GlyphReadingSpeaker spoken={first.spoken} reading={reading} variant="example"/>}/> : <MeaningText text={group.meaning} qualifierPills="senses"/>}
+          {/* Counts belong to the shared translation, not its individual role links. */}
+          {!groupPairs && first && <>
+            {firstRecord && <CharacterMeaningsBadge glyph={first.glyph} reading={firstRecord.pinyin} meaning={firstRecord.meaning} kind={first.kind}/>}
+            {groupPrimary && (first.kind === 'Characters' ? groupPrimary.added > 0 : hasMoreBadge(first.spoken, first.pinyin)) && <MoreReadingsBadge count={groupPrimary.added} spoken={first.spoken} reading={first.pinyin}/>}
+          </>}
+        </div>
         {group.rows.map(row => {
         // Matching single-character readings reuse the hero's speaker. Additional readings
         // remain reachable through their badge; names and related-character pairs stay intact.
@@ -427,9 +434,7 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
             <span className="lesson-hint-word-facts">
               {!paired && <>
               {!reuseHeroReading && <span className="lesson-hint-word-pronunciation">{inlineReading}</span>}
-              {record && <span className="lesson-hint-word-meaning"><CharacterMeaningsBadge glyph={row.glyph} reading={record.pinyin} meaning={record.meaning} kind={row.kind}/></span>}
-              {/* Hint counts share the translation line, wrapping together only when needed. */}
-              {(row.kind === 'Characters' ? primary.added > 0 : hasMoreBadge(row.spoken, row.pinyin)) && <span className="lesson-hint-reading-count"><MoreReadingsBadge count={primary.added} spoken={row.spoken} reading={row.pinyin}/></span>}</>}
+              </>}
             </span>
           </span>
         </DetailExampleReference>;
