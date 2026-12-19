@@ -1624,3 +1624,6 @@
 - [x] Move alternate readings/audio above their translations, preserving exact word/glyph identities; 好 verified at 1280/390px.
 - [x] Reuse bordered speaker plus Sound chart / eligible tone links across hint pronunciation controls; exact 好 hào Sound chart navigation verified and 52 hint tests pass. Audible playback for unrecorded hào unavailable in headless browser (no Mandarin voice); exact audio request covered by test.
 - [x] Match containing-word groups to the same reading/audio, translation and linked role layout; 除了 verified at 1280/390px.
+
+# Conditional hint word pronunciation
+- [x] Hide matching single-word reading/audio and same-pinyin headwords; keep all distinct headword readings explicit. Browser-verified 半, 好 and 长 at 1280/390px.

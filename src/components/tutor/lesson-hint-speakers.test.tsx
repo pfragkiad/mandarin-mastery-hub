@@ -41,6 +41,8 @@ vi.mock('./workspace', () => ({
       { id: 'ban', hanzi: '半', pinyin: 'bàn', meaning: 'half', collection: 'Numbers', level: 'Level 1', hskLevel: 1, hsk_index: 7, audio: null },
       { id: 'hao3', hanzi: '好', pinyin: 'hǎo', meaning: 'good', collection: 'Test', level: 'Level 1', audio: null },
       { id: 'hao4', hanzi: '好', pinyin: 'hào', meaning: 'to be fond of; to like', collection: 'Test', level: 'Level 5', audio: { url: 'https://example.com/hao4.mp3', source: 'Test', license: 'Test' } },
+      { id: 'jiu1', hanzi: '就', pinyin: 'jiù', meaning: 'then', collection: 'Test', level: 'Level 1', audio: null },
+      { id: 'jiu2', hanzi: '就', pinyin: 'jiù', meaning: 'only', collection: 'Test', level: 'Level 2', audio: null },
     ],
     saved: [], toggleSaved: () => {},
     preferences: { includeTraditional: false, pinyin: true, slow: false },
@@ -148,6 +150,8 @@ describe('quick-card speakers', () => {
     expect(rows.map(row => row.querySelector('.lesson-hint-word-label > span:first-child')?.textContent)).toEqual(['As a word', 'As a character', 'As a component']);
     for (const row of rows) expect(row.querySelector('.pinyin')).toBeNull();
     expect(rows[0]?.closest('.lesson-hint-word-group')?.querySelector('.lesson-hint-primary-meaning')?.textContent).toBe('half');
+    expect(rows[0]?.closest('.lesson-hint-word-group')?.querySelector('.lesson-hint-translation-reading')).toBeNull();
+    expect(card.querySelector('.lesson-hint-head .pinyin')?.textContent).toBe('bàn');
     const groups = card.querySelectorAll('.lesson-hint-translation-group');
     expect(groups).toHaveLength(2);
     expect(groups[0]?.querySelector('.lesson-hint-primary-meaning')?.textContent).toBe('half');
@@ -204,7 +208,7 @@ describe('quick-card speakers', () => {
     expect(group.querySelector('.lesson-hint-word-target')?.getAttribute('data-search')).toContain('hao4');
   });
 
-  it('shows and speaks a word reading above its translation even when it matches the hero', () => {
+  it('shows both distinct headword readings even when one matches the hero', () => {
     const card = openPopupFor('好', '好');
     const group = Array.from(card.querySelectorAll<HTMLElement>('.lesson-hint-word-group'))
       .find(entry => entry.querySelector('.lesson-hint-primary-meaning')?.textContent === 'good');
@@ -217,6 +221,13 @@ describe('quick-card speakers', () => {
       text: '好', reading: 'hǎo', audio: null,
     });
     expect(group.querySelector('.lesson-hint-word-target')?.getAttribute('data-search')).toContain('hao3');
+  });
+
+  it('does not repeat a shared main reading just because HSK levels and translations differ', () => {
+    const card = openPopupFor('就', '就');
+    expect(card.querySelectorAll('.lesson-hint-word-group')).toHaveLength(2);
+    expect(card.querySelectorAll('.lesson-hint-word-group .lesson-hint-translation-reading')).toHaveLength(0);
+    expect(card.querySelector('.lesson-hint-head .pinyin')?.textContent).toBe('jiù');
   });
 
   it('speaks a reused kind reading from the hero without losing the exact record link', () => {
