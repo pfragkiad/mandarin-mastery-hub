@@ -1,4 +1,5 @@
 # Current request
+- [x] Matched sidebar/bottom navigation order; Lessons and Collections follow all games below their divider. Added shared random Tone changes card; browser-verified shuffle, exact Details and narrow expansion; 13 sampling/navigation tests pass. Existing unrelated HSK hint test still fails.
 - [x] Replaced Merge with Add / New collection dialogs using shared checklists and exact-ID summaries. Verified both actions, cancellation, unchanged sources, reload persistence and narrow layout; 39 focused tests pass.
 - [x] Hide empty topics/subtopics after Apply; retain additional classifications only from matching multi-topic entries. Verified Leisure, Sports and Numbers menus against recorded memberships, All topics clearing and the narrow drawer; 58 focused tests pass.
 - [x] Restored duplicate-display suppression for source-modified BabelStone trees: 七 and 永 show only the matching G-source breakdown, genuinely different structures remain, and strict parsing/identity/geometry stay unchanged. Browser verified at 1280/478px; 101 focused tests pass.

@@ -79,7 +79,7 @@ export function DiscoveryReroll({ label, disabled, onClick }: { label: string; d
 }
 
 /** Shared expansion identities for library records, syllables and tone pairs. */
-export type DiscoveryRowKey = DiscoveryCategory | 'sound' | 'tone-pair';
+export type DiscoveryRowKey = DiscoveryCategory | 'sound' | 'tone-pair' | 'tone-change';
 
 // Which phone row is open, remembered per history entry like the picks, so Back from
 // Details returns to the row that was open. Session memory only; new visits start collapsed.
@@ -89,7 +89,7 @@ const openByEntry = new Map<string, DiscoveryRowKey | null>();
  * Library group of the Start random rows; on phones it gets a small uppercase label like the
  * Start games groups ("Hanzi games"), named and iconed after its side-menu item.
  */
-export interface DiscoveryGroup { title: string; icon: React.ReactNode; categories: DiscoveryCategory[]; sound?: boolean; tonePair?: boolean }
+export interface DiscoveryGroup { title: string; icon: React.ReactNode; categories: DiscoveryCategory[]; sound?: boolean; tonePair?: boolean; toneChange?: boolean }
 
 /**
  * Start random cards. State: which phone row is expanded (one at a time, all
@@ -99,7 +99,7 @@ export interface DiscoveryGroup { title: string; icon: React.ReactNode; categori
  * Inputs: `groups` (order of labels and rows) and renderers for syllables/tone pairs;
  * both sound rows share the same expansion/history state as the library rows.
  */
-export function DiscoveryRowList({ groups, renderSound, renderTonePair }: { groups: DiscoveryGroup[]; renderSound: (open: boolean, onToggle: () => void) => React.ReactNode; renderTonePair?: (open: boolean, onToggle: () => void) => React.ReactNode }) {
+export function DiscoveryRowList({ groups, renderSound, renderTonePair, renderToneChange }: { groups: DiscoveryGroup[]; renderSound: (open: boolean, onToggle: () => void) => React.ReactNode; renderTonePair?: (open: boolean, onToggle: () => void) => React.ReactNode; renderToneChange?: (open: boolean, onToggle: () => void) => React.ReactNode }) {
   const [open, setOpen] = useState<DiscoveryRowKey | null>(null);
   useEffect(() => { setOpen(openByEntry.get(historyEntry()) ?? null); }, []);
   const toggle = (key: DiscoveryRowKey) => () => setOpen(current => {
@@ -113,6 +113,7 @@ export function DiscoveryRowList({ groups, renderSound, renderTonePair }: { grou
       {group.categories.map(category => <DiscoveryTile key={category} category={category} open={open === category} onToggle={toggle(category)}/>)}
       {group.sound && renderSound(open === 'sound', toggle('sound'))}
       {group.tonePair && renderTonePair?.(open === 'tone-pair', toggle('tone-pair'))}
+      {group.toneChange && renderToneChange?.(open === 'tone-change', toggle('tone-change'))}
     </div>)}
   </>;
 }

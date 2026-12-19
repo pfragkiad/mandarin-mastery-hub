@@ -43,13 +43,13 @@ const pinyinSoundPages = [
 ] as const;
 const navSections: { label: string | null; divided?: boolean; items: NavItem[] }[] = [
   { label: null, items: [{ key: 'start', to: '/', name: 'Start', icon: LayoutGrid }] },
-  { label: 'Learn', items: [{ key: 'glyphs', to: '/characters', name: 'Glyphs', icon: Library }, { key: 'vocabulary', to: '/vocabulary', name: 'Vocabulary', icon: BookOpen }, { key: 'lessons', to: '/lessons', name: 'Lessons', icon: BookText }, { key: 'pinyin', to: '/pinyin', name: 'Pinyin sounds', icon: AudioLines }] },
+  { label: 'Learn', items: [{ key: 'glyphs', to: '/characters', name: 'Glyphs', icon: Library }, { key: 'vocabulary', to: '/vocabulary', name: 'Vocabulary', icon: BookOpen }, { key: 'pinyin', to: '/pinyin', name: 'Pinyin sounds', icon: AudioLines }] },
   { label: 'Games', items: [
     { key: 'hanzi-games', to: HANZI_GAMES[0]!.to, name: 'Hanzi games', icon: HanziIcon, games: HANZI_GAMES },
     { key: 'pinyin-games', to: PINYIN_GAMES[0]!.to, name: 'Pinyin games', icon: PinyinGamesIcon, games: PINYIN_GAMES },
   ] },
   // Collections manages the workspace, independently of the games that use it.
-  { label: null, divided: true, items: [{ key: 'collections', to: '/collections', name: 'Collections', icon: Bookmark }] },
+  { label: null, divided: true, items: [{ key: 'lessons', to: '/lessons', name: 'Lessons', icon: BookText }, { key: 'collections', to: '/collections', name: 'Collections', icon: Bookmark }] },
 ];
 const navigation = navSections.flatMap(section => section.items);
 // Preferences lives in the menu's bottom row (beside the shrink/expand button, under
@@ -68,9 +68,9 @@ const phoneTabs: { key: Exclude<PhoneTab, 'more'>; to: '/' | '/characters' | '/v
   { key: 'start', to: '/', label: 'Start', icon: LayoutGrid },
   { key: 'glyphs', to: '/characters', label: 'Glyphs', icon: Library },
   { key: 'vocabulary', to: '/vocabulary', label: 'Vocabulary', icon: BookOpen },
+  { key: 'pinyin', to: '/pinyin', label: 'Pinyin sounds', icon: AudioLines },
   { key: 'games', to: '/flashcards', label: 'Games', icon: Gamepad2 },
   { key: 'lessons', to: '/lessons', label: 'Lessons', icon: BookText },
-  { key: 'pinyin', to: '/pinyin', label: 'Pinyin sounds', icon: AudioLines },
 ];
 export function TutorShell({ children }: { children: React.ReactNode }) {
   // One listener covers boxed glyph selections even inside portalled detail sheets.

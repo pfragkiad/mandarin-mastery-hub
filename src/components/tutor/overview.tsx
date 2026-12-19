@@ -21,23 +21,23 @@ import { OverviewGames } from './overview-games';
 const DISCOVERY_GROUPS: DiscoveryGroup[] = [
   { title: 'Glyphs', icon: <Library/>, categories: ['Characters', 'Components', 'Radicals'] },
   { title: 'Vocabulary', icon: <BookOpen/>, categories: ['word', 'phrase', 'idiom'] },
-  { title: 'Pinyin sounds', icon: <AudioLines/>, categories: [], sound: true, tonePair: true },
+  { title: 'Pinyin sounds', icon: <AudioLines/>, categories: [], sound: true, tonePair: true, toneChange: true },
 ];
 
-const START_CARD_COLUMNS = [8, 4, 3, 2, 1] as const;
+const START_CARD_COLUMNS = [9, 3, 2, 1] as const;
 
 export function OverviewPage() {
   const { items, preferences, catalogVersion } = useWorkspace();
-  // Eight discovery cards share the existing available-width/button-fit policy.
+  // Nine discovery cards share the existing available-width/button-fit policy.
   const discoveryRef = useRef<HTMLElement>(null);
   // The returned callback goes on the grid's ref, so the column rule follows the mounted grid.
   const discoveryFit = useFooterFitColumns(discoveryRef, [preferences.font], START_CARD_COLUMNS);
   return <div className="page-enter overview-page">
     {/* No search here: the header Search already covers the library. */}<DailyCharacterHero/>
     <section ref={discoveryFit} className="overview-discovery-row" aria-label="Learning library — totals and a random record per category">
-      {/* Recorded syllables and tone pairs join the library cards; narrow rows
-          share one expansion state across all eight discoveries. */}
-      <DiscoveryRowList groups={DISCOVERY_GROUPS} renderSound={(open, onToggle) => <SoundDiscoveryTile open={open} onToggle={onToggle}/>} renderTonePair={(open, onToggle) => <TonePairDiscoveryTile open={open} onToggle={onToggle}/>}/>
+      {/* Recorded syllables, tone pairs and tone changes join the library cards; narrow rows
+          share one expansion state across all nine discoveries. */}
+      <DiscoveryRowList groups={DISCOVERY_GROUPS} renderSound={(open, onToggle) => <SoundDiscoveryTile open={open} onToggle={onToggle}/>} renderTonePair={(open, onToggle) => <TonePairDiscoveryTile open={open} onToggle={onToggle}/>} renderToneChange={(open, onToggle) => <TonePairDiscoveryTile mode="changes" open={open} onToggle={onToggle}/>}/>
     </section>
     <SavedStrip/>
     {/* All five games, grouped as Hanzi games and Pinyin games. */}
