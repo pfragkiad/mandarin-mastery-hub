@@ -1,3 +1,4 @@
+import { TileStampHint } from './tile-stamp-hint';
 import { glyphIndex, libraryDestination } from '@/lib/character-library';
 import { glyphRadicalLinks } from '@/lib/glyph-presentation';
 import { characterAudioRequest } from '@/lib/catalog-store';
@@ -38,8 +39,8 @@ function CharacterHeading({ glyph, hasNotes, counterpart }: { glyph: string; has
   const tile = hasNotes
     ? <EtymologyRecordLink id={`Characters:${glyph}`} glyph={glyph}/>
     : destination
-      ? <Button asChild variant="ghost" className={`decomposition-glyph${rad}`}><Link to="/characters" search={destination} resetScroll={false} title={openDetailsHint(glyph, destination.tab)} aria-label={openDetailsHint(glyph, destination.tab)}><strong lang="zh-CN">{glyph}</strong></Link></Button>
-      : <strong lang="zh-CN" className={`decomposition-glyph decomposition-glyph-static${rad}`}>{glyph}</strong>;
+      ? <Button asChild variant="ghost" className={`decomposition-glyph${rad}`}><Link to="/characters" search={destination} resetScroll={false} title={openDetailsHint(glyph, destination.tab)} aria-label={openDetailsHint(glyph, destination.tab)}><strong lang="zh-CN">{glyph}</strong><TileStampHint glyph={glyph} radicals={glyphRadicalLinks(glyph).map(radical => radical.number)}/></Link></Button>
+      : <strong lang="zh-CN" className={`decomposition-glyph decomposition-glyph-static${rad}`}>{glyph}<TileStampHint glyph={glyph} radicals={glyphRadicalLinks(glyph).map(radical => radical.number)}/></strong>;
   // Same heading markup as the word Decomposition list (vocabulary-decomposition.tsx):
   // tile, then reading + speaker over the meaning, so both tabs introduce a character alike.
   return <div className="decomposition-part">

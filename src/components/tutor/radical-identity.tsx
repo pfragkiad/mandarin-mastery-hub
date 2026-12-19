@@ -1,3 +1,5 @@
+import { glyphRadicalLinks } from '@/lib/glyph-presentation';
+import { TileStampHint } from './tile-stamp-hint';
 import { SourceInfo } from '@/components/tutor/source-info';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { Link } from '@tanstack/react-router';
@@ -54,8 +56,8 @@ export function DecompositionGlyphFact({ glyph, meaning, badge, label, ink, cont
   const pronunciation = record ? <ComponentPronunciation glyph={glyph}/> : null;
   return <SentenceHints backLabel={glyph}><div className="decomposition-part kangxi-identity-item">
     <SoundExampleGlyph glyph={glyph} className={tileInk} fallback={destination
-      ? <Button asChild variant="ghost" className={`decomposition-glyph ${tileInk}`}><Link to="/characters" search={destination} resetScroll={false} title={label ?? hint} aria-label={label ?? hint}><strong lang="zh-CN">{glyph}</strong></Link></Button>
-      : <span lang="zh-CN" className={`decomposition-glyph decomposition-glyph-static ${tileInk}`}><strong>{glyph}</strong></span>}/>
+      ? <Button asChild variant="ghost" className={`decomposition-glyph ${tileInk}`}><Link to="/characters" search={destination} resetScroll={false} title={label ?? hint} aria-label={label ?? hint}><strong lang="zh-CN">{glyph}</strong><TileStampHint glyph={glyph} radicals={tileInk.split(' ').includes('is-radical') ? glyphRadicalLinks(glyph).map(radical => radical.number) : []} traditional={tileInk.split(' ').includes('traditional-character')}/></Link></Button>
+      : <span lang="zh-CN" className={`decomposition-glyph decomposition-glyph-static ${tileInk}`}><strong>{glyph}</strong><TileStampHint glyph={glyph} radicals={tileInk.split(' ').includes('is-radical') ? glyphRadicalLinks(glyph).map(radical => radical.number) : []} traditional={tileInk.split(' ').includes('traditional-character')}/></span>}/>
     <small className="decomposition-facts">
       <span className="decomposition-facts-row">{pronunciation && (pronunciationLabel
         ? <span className="decomposition-pronunciation-labelled"><span className="decomposition-pronunciation-label">{pronunciationLabel}</span>{pronunciation}</span>

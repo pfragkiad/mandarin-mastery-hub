@@ -1,3 +1,4 @@
+import { TileStampHint } from './tile-stamp-hint';
 import { Fragment, useEffect, useId, useState } from 'react';
 import { glyphRadicalLinks } from '@/lib/glyph-presentation';
 import { requestDetailTab } from '@/lib/detail-tab-memory';
@@ -196,7 +197,7 @@ export function EtymologyRecordLink({ id, glyph }: { id: string; glyph: string }
   const search = destination && destination.id === id ? destination : { tab, id };
   const hint = openDetailsHint(glyph, tab);
   if (preferences.gridHints === true) return <SentenceHints backLabel={glyph}><HintChar glyph={glyph} className={`decomposition-glyph${glyphScript(glyph) === 'Traditional' ? ' traditional-character' : ''}${glyphRadicalLinks(glyph).length ? ' is-radical' : ''}`}><strong lang="zh-CN">{glyph}</strong></HintChar></SentenceHints>;
-  return <Button asChild variant="ghost" className={`decomposition-glyph${glyphScript(glyph) === 'Traditional' ? ' traditional-character' : ''}${glyphRadicalLinks(glyph).length ? ' is-radical' : ''}`}><Link to="/characters" search={search} resetScroll={false} onClick={event => { if (event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) requestDetailTab('etymology'); }} title={hint} aria-label={hint}><strong lang="zh-CN">{glyph}</strong></Link></Button>;
+  return <Button asChild variant="ghost" className={`decomposition-glyph${glyphScript(glyph) === 'Traditional' ? ' traditional-character' : ''}${glyphRadicalLinks(glyph).length ? ' is-radical' : ''}`}><Link to="/characters" search={search} resetScroll={false} onClick={event => { if (event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) requestDetailTab('etymology'); }} title={hint} aria-label={hint}><strong lang="zh-CN">{glyph}</strong><TileStampHint glyph={glyph} radicals={glyphRadicalLinks(glyph).map(radical => radical.number)} traditional={glyphScript(glyph) === 'Traditional'}/></Link></Button>;
 }
 
 const LoadingLines = () => <div className="section-placeholder" aria-busy="true"><span className="sr-only">Loading etymology…</span><div className="section-placeholder-lines" aria-hidden="true">{[34, 92, 58].map((width, i) => <span className="section-placeholder-block" key={i} style={{ width: `${width}%` }}/>)}</div></div>;

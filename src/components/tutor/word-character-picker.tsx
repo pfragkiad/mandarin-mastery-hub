@@ -1,3 +1,4 @@
+import { TileStampHint } from './tile-stamp-hint';
 import { useLayoutEffect, useRef, useState, type CSSProperties } from 'react';
 import { Check, ChevronDown } from 'lucide-react';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
@@ -26,7 +27,7 @@ function CharacterCardBody({ option, speaker }: { option: WordCharacterOption; s
       : glyphLead('Characters', option.glyph, facts.pinyin, facts.meaning).lead
     : 'Meaning not recorded';
   return <>
-    <span className={`decomposition-glyph decomposition-glyph-static${glyphRadicalLinks(option.glyph).length ? ' is-radical' : ''}`}><strong lang="zh-CN">{option.glyph}</strong></span>
+    <span className={`decomposition-glyph decomposition-glyph-static${glyphRadicalLinks(option.glyph).length ? ' is-radical' : ''}`}><strong lang="zh-CN">{option.glyph}</strong><TileStampHint glyph={option.glyph} radicals={glyphRadicalLinks(option.glyph).map(radical => radical.number)}/></span>
     <span className="vocabulary-part-facts">
       <span className="example-pinyin-row">
         {speaker && isMultiReading(reading)

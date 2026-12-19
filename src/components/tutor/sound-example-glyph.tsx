@@ -1,5 +1,7 @@
 import type { ReactNode } from 'react';
 import { CopyHanzi } from './copy-hanzi';
+import { TileStampHint } from './tile-stamp-hint';
+import { glyphRadicalLinks } from '@/lib/glyph-presentation';
 import { HintChar, useLessonHints, type HintWord } from './lesson-hints';
 
 /** Sound-detail example tile: the shared quick card carries exact character/word
@@ -11,6 +13,7 @@ import { HintChar, useLessonHints, type HintWord } from './lesson-hints';
 export function SoundExampleGlyph({ glyph, word = null, className = '', copy = false, stamp = null, fallback }: { glyph: string; copy?: boolean; stamp?: ReactNode; word?: HintWord | null; className?: string; fallback: ReactNode }) {
   const hints = useLessonHints();
   if (!hints?.enabled) return <>{fallback}</>;
-  const target = <HintChar glyph={glyph} word={word} className={`reference-glyph-target${word ? ` decomposition-glyph ${className}` : ''}`}><strong>{glyph}</strong></HintChar>;
-  return word ? target : <span className={`decomposition-glyph ${className}`.trim()}>{target}{copy && <CopyHanzi text={glyph}/>}{stamp}</span>;
+  const corner = stamp ?? <TileStampHint glyph={glyph} radicals={className.split(' ').includes('is-radical') ? glyphRadicalLinks(glyph).map(radical => radical.number) : []} traditional={className.split(' ').includes('traditional-character')}/>;
+  const target = <HintChar glyph={glyph} word={word} className="reference-glyph-target"><strong>{glyph}</strong></HintChar>;
+  return <span className={`decomposition-glyph ${className}`.trim()}>{target}{!word && copy && <CopyHanzi text={glyph}/>}{corner}</span>;
 }

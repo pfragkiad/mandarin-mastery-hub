@@ -4998,9 +4998,9 @@ a.lesson-word-link { text-decoration: none; }
 .lesson-hint-char::before { content: ''; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: var(--glyph-hint-frame-size); height: var(--glyph-hint-frame-size); box-sizing: border-box; border: 1px solid var(--glyph-hint-ink); border-radius: var(--control-radius); box-shadow: var(--glyph-hint-glow); opacity: 0; pointer-events: none; transition: opacity .12s ease; }
 .lesson-hint-char:is(:hover, :focus-visible, [data-hint-active]) { box-shadow: none; background: transparent; outline: none; }
 .lesson-hint-char:is(:hover, :focus-visible, [data-hint-active])::before { opacity: 1; }
-/* Decomposition/example tiles carry their glyph size on an inner <strong>, so 1em on the outer
-   span would collapse ::before into a tiny circle. Frame the tile itself with a clean inset. */
-.decomposition-glyph.lesson-hint-char::before { inset: 3px; width: auto; height: auto; transform: none; }
+/* Every boxed hint uses the centred glyph-relative frame, including legacy callers.
+   The shared HintChar separates its outer box from the one-em target and corner stamps. */
+.decomposition-glyph.lesson-hint-char::before { inset: 50% auto auto 50%; width: var(--glyph-hint-frame-size); height: var(--glyph-hint-frame-size); transform: translate(-50%, -50%); }
 /* Normalise the inner target only; its shared frame stays centred without
    changing glyph ink, the outer tile or its corner controls. */
 .tile-form .lesson-hint-char { display: inline-flex; align-items: center; justify-content: center; width: 1em; height: 1em; line-height: 1; flex: none; }

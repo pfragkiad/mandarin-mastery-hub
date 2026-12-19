@@ -1,4 +1,6 @@
 import { CopyHanzi } from './copy-hanzi';
+import { TileStampHint } from './tile-stamp-hint';
+import { glyphRadicalLinks } from '@/lib/glyph-presentation';
 import { useCallback, useContext, useEffect, useMemo, useRef, useState, type HTMLAttributes, type KeyboardEvent, type MouseEvent, type ReactNode } from 'react';
 import { stableContext } from '@/lib/stable-context';
 import { Link, useLocation, useNavigate } from '@tanstack/react-router';
@@ -120,12 +122,19 @@ export function LessonHintsGate({ enabled, children }: { enabled: boolean; child
 }
 
 /** One hint target. Extra props (sentence pair-hover handlers, classes) merge in. */
-export function HintChar({ glyph, word, renderCard, radicals, focusable = true, className = '', children, ...rest }: { glyph: string; word?: HintWord | null; renderCard?: HintCardRenderer; radicals?: number[] | undefined; focusable?: boolean } & HTMLAttributes<HTMLSpanElement>) {
+export function HintChar({ glyph, word, renderCard, radicals, radicalTitle, focusable = true, className = '', children, ...rest }: { glyph: string; word?: HintWord | null; renderCard?: HintCardRenderer; radicals?: number[] | undefined; radicalTitle?: string | undefined; focusable?: boolean } & HTMLAttributes<HTMLSpanElement>) {
   const hints = useLessonHints();
   const activate = (el: HTMLElement) => hints?.open(el, glyph, word ?? null, renderCard, radicals);
-  return <span {...rest} role="button" tabIndex={focusable ? 0 : -1} data-lesson-hint="" className={`lesson-hint-char ${className}`.trim()} aria-label={`${glyph}: quick card`}
+  // Boxed decomposition/etymology/source tiles use the same one-em inner target as
+  // small reference cards. Keep their exact custom hint body and measured ink intact,
+  // with the contextual corner stamp outside the target so it cannot open that hint.
+  const boxed = className.split(' ').includes('decomposition-glyph') && !className.split(' ').includes('reference-glyph-target');
+  const target = <span {...rest} role="button" tabIndex={focusable ? 0 : -1} data-lesson-hint="" className={`lesson-hint-char ${boxed ? 'reference-glyph-target' : className}`.trim()} aria-label={`${glyph}: quick card`}
     onClick={(e: MouseEvent<HTMLSpanElement>) => { e.preventDefault(); e.stopPropagation(); activate(e.currentTarget); }}
     onKeyDown={(e: KeyboardEvent<HTMLSpanElement>) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); activate(e.currentTarget); } }}>{children ?? glyph}</span>;
+  if (!boxed) return target;
+  const numbers = radicals ?? (className.split(' ').includes('is-radical') ? glyphRadicalLinks(glyph).map(radical => radical.number) : []);
+  return <span className={className} lang={rest.lang}>{target}<TileStampHint radicals={numbers} traditional={className.split(' ').includes('traditional-character')} glyph={glyph} description={radicalTitle}/></span>;
 }
 
 /** Recorded text with every Han character as a hint target (plain text when hints are off).
