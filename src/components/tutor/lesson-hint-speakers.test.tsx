@@ -147,10 +147,10 @@ describe('quick-card speakers', () => {
     const rows = Array.from(card.querySelectorAll<HTMLElement>('.lesson-hint-word'));
     expect(rows.map(row => row.querySelector('.lesson-hint-word-label > span:first-child')?.textContent)).toEqual(['As a word', 'As a character', 'As a component']);
     for (const row of rows) expect(row.querySelector('.pinyin')).toBeNull();
-    expect(rows[0]?.closest('.lesson-hint-word-group')?.querySelector('.lesson-hint-group-meaning')?.textContent).toBe('half');
+    expect(rows[0]?.closest('.lesson-hint-word-group')?.querySelector('.lesson-hint-primary-meaning')?.textContent).toBe('half');
     const groups = card.querySelectorAll('.lesson-hint-translation-group');
     expect(groups).toHaveLength(2);
-    expect(groups[0]?.querySelector('.lesson-hint-group-meaning')?.textContent).toBe('half');
+    expect(groups[0]?.querySelector('.lesson-hint-primary-meaning')?.textContent).toBe('half');
     expect(groups[1]?.querySelectorAll('.lesson-hint-role')).toHaveLength(2);
     for (const row of Array.from(card.querySelectorAll('.lesson-hint-role'))) {
       expect(row.textContent).not.toContain('half');
@@ -202,6 +202,21 @@ describe('quick-card speakers', () => {
     });
     expect(card.isConnected).toBe(true);
     expect(group.querySelector('.lesson-hint-word-target')?.getAttribute('data-search')).toContain('hao4');
+  });
+
+  it('shows and speaks a word reading above its translation even when it matches the hero', () => {
+    const card = openPopupFor('好', '好');
+    const group = Array.from(card.querySelectorAll<HTMLElement>('.lesson-hint-word-group'))
+      .find(entry => entry.querySelector('.lesson-hint-primary-meaning')?.textContent === 'good');
+    if (!group) throw new Error('Missing primary word');
+    const reading = group.querySelector('.lesson-hint-translation-reading');
+    expect(reading?.querySelector('.pinyin')?.textContent).toBe('hǎo');
+    expect(reading?.nextElementSibling?.className).toBe('lesson-hint-primary-meaning');
+    fireEvent.click(within(group).getByRole('button', { name: 'Listen to 好' }));
+    expect(vi.mocked(audio.playPronunciation).mock.calls.at(-1)?.[0]).toEqual({
+      text: '好', reading: 'hǎo', audio: null,
+    });
+    expect(group.querySelector('.lesson-hint-word-target')?.getAttribute('data-search')).toContain('hao3');
   });
 
   it('speaks a reused kind reading from the hero without losing the exact record link', () => {

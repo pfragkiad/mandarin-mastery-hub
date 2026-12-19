@@ -378,13 +378,13 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
       {matchingWords.map(entry => {
         // The hero already identifies this glyph; only a longer word needs its own Hanzi.
         const showWordHanzi = Array.from(entry.hanzi).length > 1;
-        const reuseHeroReading = hintReadingMatchesHero(entry.hanzi, entry.pinyin, heroReading);
         const entryInk = wordInk({ hanzi: entry.hanzi }) === 'card-ink-radical' ? 'card-ink-radical' : '';
         const current = wordIsCurrent(entry);
         // Word meanings remain independent, but share the glyph groups' heading/role layout.
         return <section key={entry.search.word} className="lesson-hint-translation-group lesson-hint-word-group">
           <div className="lesson-hint-group-meaning">
-            {!reuseHeroReading && entry.pinyin && <span className="lesson-hint-word-pronunciation lesson-hint-translation-reading"><span className="pinyin">{entry.pinyin}</span>{wordAudio(entry)}</span>}
+            {/* Each HSK word owns its reading/audio, even when it matches the hero. */}
+            {entry.pinyin && <span className="lesson-hint-word-pronunciation lesson-hint-translation-reading"><span className="pinyin">{entry.pinyin}</span>{wordAudio(entry)}</span>}
             <span className="lesson-hint-primary-meaning"><MeaningText text={hintWordLead(entry).lead} qualifierPills="senses"/></span>
             {hintWordLead(entry).more > 0 && <span className="lesson-hint-meaning-counts"><WordMeaningsBadge hanzi={entry.hanzi} pinyin={entry.pinyin} meaning={entry.meaning} more={hintWordLead(entry).more} speaker={<ExamplePronunciation request={{ text: entry.hanzi, reading: entry.pinyin, audio: entry.audio ?? null }} label={entry.hanzi}/>}/></span>}
           </div>
