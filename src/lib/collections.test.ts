@@ -1,10 +1,19 @@
 import { describe, expect, it } from 'vitest';
-import { addCollectionItems, bookmarkRangeIds, clearCollection, collectionFile, createCollection, DEFAULT_COLLECTION_ID, deleteCollection, importCollection, importWorkspace, parseCollectionFile, renameCollection, restoreCollections, toggleCollectionItem, withDefaultFirst, duplicateCollection, mergeCollections } from './collections';
+import { collectionSelectionCounts, addCollectionItems, bookmarkRangeIds, clearCollection, collectionFile, createCollection, DEFAULT_COLLECTION_ID, deleteCollection, importCollection, importWorkspace, parseCollectionFile, renameCollection, restoreCollections, toggleCollectionItem, withDefaultFirst, duplicateCollection, mergeCollections } from './collections';
 
 const NOW = '2026-12-17T00:00:00.000Z';
 const start = () => restoreCollections(null, NOW);
 
 describe('bookmark collections', () => {
+  it('counts added cards and duplicates against the destination by exact ID', () => {
+    const sources = restoreCollections({ collections: [{ id: 'a', name: 'A', itemIds: ['one', 'two'] }, { id: 'b', name: 'B', itemIds: ['two', 'three'] }] }, NOW).slice(1);
+    expect(collectionSelectionCounts(sources, ['one', 'old'])).toEqual({ total: 4, selected: 4, existing: 2, added: 2, duplicates: 2 });
+  });
+  it('counts a new collection from only the ticked collections', () => {
+    const sources = restoreCollections({ collections: [{ id: 'a', name: 'A', itemIds: ['one', 'two'] }, { id: 'b', name: 'B', itemIds: ['two', 'three'] }] }, NOW).slice(1);
+    expect(collectionSelectionCounts(sources)).toEqual({ total: 3, selected: 4, existing: 0, added: 3, duplicates: 1 });
+    expect(collectionSelectionCounts([]).total).toBe(0);
+  });
   it('always has the Default collection, first, and never renames or deletes it', () => {
     let list = createCollection(start(), 'a', 'Verbs', NOW);
     expect(list.map(c => c.name)).toEqual(['Default', 'Verbs']);

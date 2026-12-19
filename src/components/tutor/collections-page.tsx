@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { Link } from '@tanstack/react-router';
-import { Bookmark, Copy, Download, FolderPlus, Layers, Merge, Pencil, Printer, Trash2, Upload, Eraser, CircleHelp, ListPlus, Library, MoreHorizontal, Search, FileText, ChevronDown, Plus } from 'lucide-react';
+import { Bookmark, Copy, Download, FolderPlus, Layers, Pencil, Printer, Trash2, Upload, Eraser, CircleHelp, ListPlus, Library, MoreHorizontal, Search, FileText, ChevronDown, Plus } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { DropdownMenu, DropdownMenuTrigger, DropdownMenuContent, DropdownMenuItem, DropdownMenuLabel } from '@/components/ui/dropdown-menu';
 import { FilterSelect } from './filter-select';
@@ -13,7 +13,7 @@ import { Checkbox } from '@/components/ui/checkbox';
 import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from '@/components/ui/dialog';
 import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle } from '@/components/ui/alert-dialog';
-import { COLLECTION_FILE_MAX_BYTES, DEFAULT_COLLECTION_ID, uniqueCollectionName, type BookmarkCollection, type CollectionFileItem, type CollectionItemInfo, type WorkspaceImportMode } from '@/lib/collections';
+import { collectionSelectionCounts, COLLECTION_FILE_MAX_BYTES, DEFAULT_COLLECTION_ID, uniqueCollectionName, type BookmarkCollection, type CollectionFileItem, type CollectionItemInfo, type WorkspaceImportMode } from '@/lib/collections';
 import { deliverFile } from '@/lib/download-file';
 import { collectionArchive, compilationFilename, compilationText, readCompilation } from '@/lib/collection-archive';
 import { libraryEntries, savedGlyphEntry, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
@@ -40,9 +40,9 @@ import type { SheetGroup } from '@/lib/collection-sheet';
  *
  * Left: every collection, Default always first, with its item count, creation/loading and backup actions.
  * Right: the selected collection's actions (duplicate, rename, export, clear/delete, play)
- * and three tabs: Cards previews its cards grouped by record type, using the same small
- * cards as the "In a …" sections; Merge combines it with other collections, into itself or
- * into a new collection, without changing the collections it reads from; Print lays the
+ * and two tabs: Cards previews its cards grouped by record type, using the same small
+ * cards as the "In a …" sections; Add and New collection open the same checklist to copy
+ * exact cards from selected collections without changing the sources; Print lays the
  * cards out as a paper practice sheet with its solution (collection-print.tsx).
  * Sidebar: New collection from library (the Flashcards "what" filters in a window; every card they
  * match becomes a new collection), Load characters/words (a plain Hanzi list, one entry per line, pasted or from a
@@ -53,7 +53,7 @@ import type { SheetGroup } from '@/lib/collection-sheet';
  * Inputs: `selected` is the collection ID from the URL (unknown or absent = Default) and
  * `tab` the open tab; `onSelect` writes both back, so Back/Forward restore them.
  * State kept here: the open dialog, a validated file waiting for a workspace Merge/Replace decision, the
- * unapplied Merge choices, and the last status line. Collections themselves live in the workspace (browser storage).
+ * unapplied collection-copy choices, and the last status line. Collections themselves live in the workspace (browser storage).
  *
  * A collection may hold any record, so each ID is resolved against its own library: words
  * and phrases from Vocabulary, idioms from their separate lazy dataset, glyphs and exact
@@ -66,7 +66,7 @@ const VOCABULARY_GROUP = { word: 'Words', idiom: 'Idioms', phrase: 'Phrases' } a
 const VOCABULARY_TAB = { Words: 'word', Idioms: 'idiom', Phrases: 'phrase' } as const;
 type Resolved = { id: string; group: GroupName; hanzi: string; word?: Word; entry?: LibraryEntry };
 type NameDialog = { mode: 'create' } | { mode: 'rename' | 'duplicate'; id: string; name: string };
-export type CollectionsTab = 'cards' | 'merge' | 'print';
+export type CollectionsTab = 'cards' | 'print';
 type Confirm = { action: 'delete' | 'clear'; id: string; name: string; count: number };
 type PendingImport = { fileName: string; collections: { name: string; items: CollectionFileItem[] }[] };
 
@@ -110,7 +110,9 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
   const [libraryName, setLibraryName] = useState('');
   const [libraryInto, setLibraryInto] = useState<'new' | 'current'>('new');
   const [libraryTarget, setLibraryTarget] = useState('');
-  // Merge tab drafts: nothing changes until Merge is pressed.
+  // Both collection-copy paths share one checklist; nothing changes until its action is pressed.
+  const [combineOpen, setCombineOpen] = useState(false);
+  const [combineFilter, setCombineFilter] = useState('');
   const [mergeSources, setMergeSources] = useState<readonly string[]>([]);
   const [mergeInto, setMergeInto] = useState<'current' | 'new'>('current');
   const [mergeName, setMergeName] = useState('');
@@ -277,17 +279,18 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
 
   // Merge: the open collection always takes part; the ticked ones are added to it, or all
   // of them go into a new collection. Ticks for collections that no longer exist are ignored.
-  const others = bookmarkCollections.filter(collection => collection.id !== current.id);
-  const ticked = others.filter(collection => mergeSources.includes(collection.id));
-  const mergedCount = new Set([...current.itemIds, ...ticked.flatMap(collection => collection.itemIds)]).size;
-  const mergeGain = mergedCount - current.itemIds.length;
+  const combineOptions = bookmarkCollections.filter(collection => mergeInto === 'new' || collection.id !== current.id);
+  const ticked = combineOptions.filter(collection => mergeSources.includes(collection.id));
+  const combineVisible = combineOptions.filter(collection => collection.name.toLocaleLowerCase().includes(combineFilter.trim().toLocaleLowerCase()));
+  const counts = collectionSelectionCounts(ticked, mergeInto === 'new' ? [] : current.itemIds);
+  const combineAllChecked = combineOptions.length > 0 && ticked.length === combineOptions.length;
+  const suggestedName = ticked.map(collection => collection.name).join(' + ') || 'From collections';
+  const openCombine = (into: 'current' | 'new') => { setMergeInto(into); setMergeSources([]); setMergeName(''); setCombineFilter(''); setCombineOpen(true); };
   const runMerge = () => {
     if (!ticked.length) return;
-    const ids = ticked.map(collection => collection.id);
-    const names = ticked.map(collection => `“${collection.name}”`).join(', ');
-    const result = mergeInto === 'new' ? collectionActions.merge([current.id, ...ids], { name: mergeName.trim() || `${current.name} merged` }) : collectionActions.merge(ids, { id: current.id });
-    setStatus({ tone: 'ok', lines: [mergeInto === 'new' ? `Merged “${current.name}” and ${names} into a new collection (${plural(result.added, 'item')}).` : `Merged ${names} into “${current.name}”: ${plural(result.added, 'new item')} added.`] });
-    setMergeSources([]); setMergeName(''); setMergeInto('current');
+    const result = collectionActions.merge(ticked.map(collection => collection.id), mergeInto === 'new' ? { name: mergeName.trim() || suggestedName } : { id: current.id });
+    setStatus({ tone: 'ok', lines: [mergeInto === 'new' ? `Created a collection with ${plural(result.added, 'card')}. The selected collections are unchanged.` : `Added ${plural(result.added, 'card')} to “${current.name}”. The selected collections are unchanged.`] });
+    setCombineOpen(false); setMergeSources([]); setMergeName('');
     onSelect(result.id === DEFAULT_COLLECTION_ID ? undefined : result.id, { tab: 'cards' });
   };
   const section = (label: string, count: number, icon: ReactNode, children: ReactNode) => <section key={label} className="glyph-usage-section collections-section" aria-label={label}>
@@ -303,6 +306,7 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
     <div className="collections-layout">
       <aside className="collections-sidebar">
         <DropdownMenu><DropdownMenuTrigger asChild><Button variant="outline" className="collections-new"><FolderPlus aria-hidden="true"/>New collection<ChevronDown aria-hidden="true" className="collections-new-chevron"/></Button></DropdownMenuTrigger><DropdownMenuContent align="start" className="collections-new-menu">
+          <DropdownMenuItem onSelect={() => openCombine('new')}><Layers aria-hidden="true"/><span className="collections-menu-copy"><strong>From existing collections</strong><small>Combine selected collections into a new one</small></span></DropdownMenuItem>
           <DropdownMenuItem onSelect={openCreate}><FolderPlus aria-hidden="true"/><span className="collections-menu-copy"><strong>Empty collection</strong><small>Start blank, add words later</small></span></DropdownMenuItem>
           <DropdownMenuItem onSelect={() => openLibrary('new')}><Library aria-hidden="true"/><span className="collections-menu-copy"><strong>From library</strong><small>Pick entries by course or filters</small></span></DropdownMenuItem>
           <DropdownMenuItem onSelect={() => openList('new')}><ListPlus aria-hidden="true"/><span className="collections-menu-copy"><strong>From list of characters or words</strong><small>Paste a list or choose a file</small></span></DropdownMenuItem>
@@ -325,9 +329,10 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
         <div className="collections-preview-head">
           <div><h2>{current.name}</h2><p>{plural(current.itemIds.length, 'item')}</p></div>
           <div className="collections-preview-actions">
-            <DropdownMenu><DropdownMenuTrigger asChild><Button variant="outline" size="sm"><Plus aria-hidden="true"/>Add words<ChevronDown aria-hidden="true"/></Button></DropdownMenuTrigger>
+            <DropdownMenu><DropdownMenuTrigger asChild><Button variant="outline" size="sm"><Plus aria-hidden="true"/>Add<ChevronDown aria-hidden="true"/></Button></DropdownMenuTrigger>
               <DropdownMenuContent align="start" className="collections-add-menu">
                 <DropdownMenuLabel className="collections-add-caption">Add to <strong>{current.name}</strong></DropdownMenuLabel>
+                <DropdownMenuItem onSelect={() => openCombine('current')}><Layers aria-hidden="true"/><span className="collections-menu-copy"><strong>From other collections</strong><small>Add their cards; keep the originals unchanged</small></span></DropdownMenuItem>
                 <DropdownMenuItem onSelect={() => openLibrary('current')}><Library aria-hidden="true"/><span className="collections-menu-copy"><strong>From library</strong><small>Pick entries by course or filters</small></span></DropdownMenuItem>
                 <DropdownMenuItem onSelect={() => openList('current')}><ListPlus aria-hidden="true"/><span className="collections-menu-copy"><strong>From list of characters or words</strong><small>Paste a list or choose a file</small></span></DropdownMenuItem>
               </DropdownMenuContent>
@@ -348,34 +353,12 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
         {/* The shared non-collapsible tab row (Trace | Recall, In a …). */}
         <div className="collections-browse-bar"><div className="stroke-guide collections-tabs"><div className="stroke-tabs"><div className="stroke-tab-list" role="tablist" aria-label="Collection view">
           <span className="stroke-tab-item"><Button type="button" variant="ghost" role="tab" className="stroke-tab" aria-selected={tab === 'cards'} onClick={() => { if (tab !== 'cards') onSelect(isDefault ? undefined : current.id, { replace: true, tab: 'cards' }); }}><Layers size={13} aria-hidden="true"/>Cards</Button></span>
-          <span className="stroke-tab-item"><Button type="button" variant="ghost" role="tab" className="stroke-tab" aria-selected={tab === 'merge'} onClick={() => { if (tab !== 'merge') onSelect(isDefault ? undefined : current.id, { replace: true, tab: 'merge' }); }}><Merge size={13} aria-hidden="true"/>Merge</Button></span>
           <span className="stroke-tab-item"><Button type="button" variant="ghost" role="tab" className="stroke-tab" aria-selected={tab === 'print'} onClick={() => { if (tab !== 'print') onSelect(isDefault ? undefined : current.id, { replace: true, tab: 'print' }); }}><Printer size={13} aria-hidden="true"/>Print</Button></span>
         </div></div></div>
           {tab === 'cards' && <div className="collections-card-tools"><form className="search-field" onSubmit={event => { event.preventDefault(); onQuery?.(searchDraft.trim()); }}><Search aria-hidden="true"/><input type="search" aria-label="Search collection items" placeholder={`Search ${current.itemIds.length} items`} value={searchDraft} onChange={event => { setSearchDraft(event.target.value); if (!event.target.value) onQuery?.(''); }}/></form><RecordLayoutToggle list={listView} onChange={setListView}/></div>}
         </div>
 
-        {tab === 'print' ? <CollectionPrint key={current.id} name={current.name} groups={sheetGroups} loading={!librariesReady} unmatched={librariesReady ? missing.length : 0}/> : tab === 'merge' ? <section className="collections-merge" aria-label={`Merge collections with ${current.name}`}>
-          {others.length === 0
-            ? <p className="library-note">There is only one collection so far. Create, duplicate or import another one to merge it with “{current.name}”.</p>
-            : <>
-              <p className="library-note">Combine “{current.name}” with other collections. A card saved in more than one is kept once, and the collections you tick stay as they are.</p>
-              <fieldset className="collections-merge-group"><legend className="eyebrow">COLLECTIONS TO MERGE WITH “{current.name.toUpperCase()}”</legend>
-                {others.map(collection => { const id = `merge-source-${collection.id}`; const on = mergeSources.includes(collection.id); return <div key={collection.id} className="collections-merge-row">
-                  <Checkbox id={id} checked={on} onCheckedChange={checked => setMergeSources(previous => checked === true ? [...previous.filter(other => other !== collection.id), collection.id] : previous.filter(other => other !== collection.id))}/>
-                  <label htmlFor={id}><span className="collections-list-name">{collection.name}</span><span className="collections-list-count">{plural(collection.itemIds.length, 'item')}</span></label>
-                </div>; })}
-              </fieldset>
-              <fieldset className="collections-merge-group"><legend className="eyebrow">SAVE THE RESULT IN</legend>
-                <RadioGroup value={mergeInto} onValueChange={value => setMergeInto(value === 'new' ? 'new' : 'current')} aria-label="Save the result in">
-                  <div className="collections-merge-row"><RadioGroupItem id="merge-into-current" value="current"/><label htmlFor="merge-into-current"><span className="collections-list-name">“{current.name}”</span><span className="collections-list-count">add the other cards to this collection</span></label></div>
-                  <div className="collections-merge-row"><RadioGroupItem id="merge-into-new" value="new"/><label htmlFor="merge-into-new"><span className="collections-list-name">A new collection</span><span className="collections-list-count">keep every collection unchanged</span></label></div>
-                </RadioGroup>
-                {mergeInto === 'new' && <div className="collections-dialog-form collections-merge-name"><label htmlFor="merge-new-name">New collection name</label><Input id="merge-new-name" maxLength={60} value={mergeName} onChange={event => setMergeName(event.target.value)} placeholder={uniqueCollectionName(bookmarkCollections, `${current.name} merged`)}/></div>}
-              </fieldset>
-              <p className="collections-merge-summary" role="status">{!ticked.length ? 'Tick at least one collection to merge.' : mergeInto === 'new' ? `The new collection will hold ${plural(mergedCount, 'item')}.` : `“${current.name}” will gain ${plural(mergeGain, 'new item')} and hold ${plural(mergedCount, 'item')}.`}</p>
-              <div className="collections-merge-actions"><Button disabled={!ticked.length} onClick={runMerge}><Merge aria-hidden="true"/>Merge</Button></div>
-            </>}
-        </section> : <>
+        {tab === 'print' ? <CollectionPrint key={current.id} name={current.name} groups={sheetGroups} loading={!librariesReady} unmatched={librariesReady ? missing.length : 0}/> : <>
         {!current.itemIds.length && <section className="glyph-usage-section collections-section" aria-label="Cards"><h3 className="eyebrow"><Bookmark size={13} aria-hidden="true"/>CARDS (0)</h3><p className="library-note">Nothing in this collection yet. Use the bookmark on any card to add it{bookmarkCollections.length > 1 ? ' and pick this collection' : ''}, or load a list of characters/words.</p></section>}
         {/* Reuse the small reference cards and their complete shared styling boundary:
             tiles, text, bookmarks, tile-centred arrows and available-width grid tracks.
@@ -395,6 +378,26 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
         </>}
       </div>
     </div>
+
+    {/* Shared export checklist styling, with one exact-ID summary for Add and Create. */}
+    <Dialog open={combineOpen} onOpenChange={setCombineOpen}><DialogContent className="collections-dialog collections-export-dialog collections-combine-dialog">
+      <div className="collections-export-heading"><DialogTitle>{mergeInto === 'new' ? 'New collection from existing collections' : 'Add from other collections'}</DialogTitle>
+        <DialogDescription>{mergeInto === 'new' ? 'Combine collections into a new one. A card that appears more than once is kept once, and every collection you tick stays as it is.' : `Their cards are added to “${current.name}”. A card that appears more than once is kept once, and the collections you tick are never changed.`}</DialogDescription></div>
+      {mergeInto === 'new' && <div className="collections-dialog-form"><label htmlFor="combine-name">Collection name</label><Input id="combine-name" maxLength={60} value={mergeName} onChange={event => setMergeName(event.target.value)} placeholder="Named after your selection if left empty"/></div>}
+      <section className="collections-export-section" aria-label="Collections to include">
+        <div className="collections-export-caption">Collections</div>
+        {combineOptions.length > 8 && <div className="search-field collections-export-search"><Search size={14} aria-hidden="true"/><Input aria-label="Filter source collections" placeholder="Filter by name" value={combineFilter} onChange={event => setCombineFilter(event.target.value)}/></div>}
+        <div className="collections-export-box">
+          <div className="collections-export-row collections-export-select-all"><Checkbox id="combine-select-all" checked={combineAllChecked ? true : ticked.length ? 'indeterminate' : false} onCheckedChange={() => setMergeSources(combineAllChecked ? [] : combineOptions.map(collection => collection.id))}/><label htmlFor="combine-select-all">Select all</label><span className="collections-list-count" aria-live="polite">{ticked.length} of {combineOptions.length} selected</span></div>
+          <div className="collections-export-list">{combineVisible.map(collection => { const id = `combine-${collection.id}`; const checked = mergeSources.includes(collection.id); return <div key={id} className={`collections-export-row${checked ? ' is-selected' : ''}`}><Checkbox id={id} checked={checked} onCheckedChange={value => setMergeSources(previous => value === true ? [...previous.filter(other => other !== collection.id), collection.id] : previous.filter(other => other !== collection.id))}/><label htmlFor={id} className="collections-list-name">{collection.name}</label><span className="collections-list-count">{plural(collection.itemIds.length, 'item')}</span></div>; })}
+            {!combineVisible.length && <p className="collections-export-empty">{combineOptions.length ? 'No collections match this name.' : 'Create or import another collection to add its cards.'}</p>}</div>
+        </div>
+      </section>
+      <div className="collections-combine-summary" role="status" aria-label="Selection summary">
+        {(mergeInto === 'new' ? [[counts.total, 'cards in the new collection'], [counts.selected, 'cards ticked'], [counts.duplicates, 'duplicates kept once'], [0, 'collections changed']] : [[counts.total, `cards in “${current.name}” after`], [counts.existing, 'already there'], [`+${counts.added}`, 'added'], [counts.duplicates, 'duplicates kept once']]).map(([value, label]) => <div key={label}><strong>{value}</strong><span>{label}</span></div>)}
+      </div>
+      <div className="collections-dialog-actions collections-export-actions"><Button variant="outline" onClick={() => setCombineOpen(false)}>Cancel</Button><Button disabled={!ticked.length} onClick={runMerge}>{mergeInto === 'new' ? `Create collection · ${plural(counts.total, 'card')}` : `Add ${plural(counts.added, 'card')} to “${current.name}”`}</Button></div>
+    </DialogContent></Dialog>
 
     <Dialog open={exportOpen} onOpenChange={setExportOpen}><DialogContent className="collections-dialog collections-export-dialog">
       <div className="collections-export-heading"><DialogTitle>Export workspace</DialogTitle>

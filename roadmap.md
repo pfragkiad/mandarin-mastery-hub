@@ -1,4 +1,5 @@
 # Current request
+- [x] Replaced Merge with Add / New collection dialogs using shared checklists and exact-ID summaries. Verified both actions, cancellation, unchanged sources, reload persistence and narrow layout; 39 focused tests pass.
 - [x] Hide empty topics/subtopics after Apply; retain additional classifications only from matching multi-topic entries. Verified Leisure, Sports and Numbers menus against recorded memberships, All topics clearing and the narrow drawer; 58 focused tests pass.
 - [x] Restored duplicate-display suppression for source-modified BabelStone trees: 七 and 永 show only the matching G-source breakdown, genuinely different structures remain, and strict parsing/identity/geometry stay unchanged. Browser verified at 1280/478px; 101 focused tests pass.
 - [x] Restored 七 and 永’s modified-source breakdowns as trees, retaining their full source notation in the information note without changing strict matching, contextual identity evidence or geometry. Browser-verified both at 1280/478px; 67 focused tests pass.

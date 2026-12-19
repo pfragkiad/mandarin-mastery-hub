@@ -2,13 +2,13 @@ import { createFileRoute } from '@tanstack/react-router';
 import { CollectionsPage } from '@/components/tutor/collections-page';
 import { pageHead } from '@/lib/mandarin';
 
-// The selected collection and its open tab (Cards, Merge or Print) live in the URL so Back/Forward
+// The selected collection and its open tab (Cards or Print) live in the URL so Back/Forward
 // restore them; an unknown or missing ID simply shows the Default collection.
 export const Route = createFileRoute('/collections')({
-  validateSearch: (search: Record<string, unknown>): { collection?: string; q?: string; tab?: 'merge' | 'print' } => ({
+  validateSearch: (search: Record<string, unknown>): { collection?: string; q?: string; tab?: 'print' } => ({
     ...(typeof search['q'] === 'string' && search['q'].trim() ? { q: search['q'].trim() } : {}),
     ...(typeof search['collection'] === 'string' && search['collection'].trim() ? { collection: search['collection'] } : {}),
-    ...(search['tab'] === 'merge' || search['tab'] === 'print' ? { tab: search['tab'] } : {}),
+    ...(search['tab'] === 'print' ? { tab: search['tab'] } : {}),
   }),
   head: () => pageHead('Collections', 'Organise bookmarked Mandarin words, phrases, idioms, characters, components and radicals into collections, and import or export your workspace as JSON or ZIP.'),
   component: CollectionsRoute,

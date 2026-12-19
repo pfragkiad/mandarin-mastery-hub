@@ -37,6 +37,14 @@ export type CollectionFile = { format: typeof COLLECTION_FILE_FORMAT; version: n
 export type ParsedCollectionFile = { ok: true; name: string; items: CollectionFileItem[] } | { ok: false; error: string };
 export type ImportMode = 'merge' | 'replace' | 'copy';
 
+/** Count exact card IDs using the same union as mergeCollections; repeated occurrences
+ * include overlaps with the receiving collection, not just between source collections. */
+export function collectionSelectionCounts(sources: readonly BookmarkCollection[], existing: readonly string[] = []) {
+  const selected = sources.flatMap(collection => collection.itemIds);
+  const total = new Set([...existing, ...selected]).size;
+  return { total, selected: selected.length, existing: existing.length, added: total - existing.length, duplicates: existing.length + selected.length - total };
+}
+
 const emptyDefault = (now: string): BookmarkCollection => ({ id: DEFAULT_COLLECTION_ID, name: DEFAULT_COLLECTION_NAME, itemIds: [], createdAt: now, updatedAt: now });
 const cleanName = (name: string) => name.replace(/\s+/g, ' ').trim().slice(0, NAME_MAX);
 const unique = (ids: readonly string[]) => [...new Set(ids)];
