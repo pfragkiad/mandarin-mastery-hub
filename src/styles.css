@@ -5043,7 +5043,11 @@ html:root .lesson-hints-toggle.is-toolbar strong { font-size: var(--ui-control-s
 .lesson-hint-header { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 12px; }
 .lesson-hint-translation-group { overflow: hidden; border-radius: var(--control-radius); background: var(--secondary); }
 .lesson-hint-group-meaning { padding: 12px; font-size: var(--hint-text-size); line-height: var(--hint-text-line); font-weight: 600; white-space: normal; overflow-wrap: anywhere; }
-.lesson-hint-group-meaning > .more-readings-badge { margin-left: 6px; vertical-align: middle; }
+/* Clamp only the translation: count controls remain visible and wrap independently. */
+.lesson-hint-primary-meaning { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+.lesson-hint-meaning-counts { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 6px; }
+.lesson-hint-meaning-counts:not(:has(> *)) { display: none; }
+.lesson-hint-meaning-counts > .more-readings-badge { margin: 0; flex: 0 0 auto; }
 .lesson-hint-translation-group .lesson-hint-role { border-radius: 0; background: transparent; border-top: 1px solid var(--border); }
 /* The final role's outline follows the group's corners instead of being clipped square. */
 .lesson-hint-translation-group .lesson-hint-role:last-child { border-radius: 0 0 var(--control-radius) var(--control-radius); }

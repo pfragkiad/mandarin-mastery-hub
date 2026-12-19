@@ -1614,3 +1614,8 @@
 
 # Hint translation wrapping
 - [x] Allow two- and three-line hint translations without forced wide cards or truncated text; browser-verified complete 亻 and 的 translations and count badges at 1280/390px.
+
+# Hint translation limits and count wrapping
+- [x] Cap primary hint translations at three readable lines with ellipses and preserve full underlying text; browser-verified a long recorded 㐆 translation.
+- [x] Place meaning/reading pills below translations in a wrapping row; browser-verified at 1280/390/320/240px, with all 51 focused hint tests passing.
+- [x] Align wrapped count pills exactly with the translation’s left edge, without leading spacing; verified both same-row and separate-row pills.

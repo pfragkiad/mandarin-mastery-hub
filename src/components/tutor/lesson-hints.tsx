@@ -372,8 +372,8 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
         // Word meanings remain independent, but share the glyph groups' heading/role layout.
         return <section key={entry.search.word} className="lesson-hint-translation-group lesson-hint-word-group">
           <div className="lesson-hint-group-meaning">
-            <MeaningText text={hintWordLead(entry).lead} qualifierPills="senses"/>
-            {hintWordLead(entry).more > 0 && <WordMeaningsBadge hanzi={entry.hanzi} pinyin={entry.pinyin} meaning={entry.meaning} more={hintWordLead(entry).more} speaker={<ExamplePronunciation request={{ text: entry.hanzi, reading: entry.pinyin, audio: entry.audio ?? null }} label={entry.hanzi}/>}/>}
+            <span className="lesson-hint-primary-meaning"><MeaningText text={hintWordLead(entry).lead} qualifierPills="senses"/></span>
+            {hintWordLead(entry).more > 0 && <span className="lesson-hint-meaning-counts"><WordMeaningsBadge hanzi={entry.hanzi} pinyin={entry.pinyin} meaning={entry.meaning} more={hintWordLead(entry).more} speaker={<ExamplePronunciation request={{ text: entry.hanzi, reading: entry.pinyin, audio: entry.audio ?? null }} label={entry.hanzi}/>}/></span>}
           </div>
           <DetailExampleReference className={`lesson-hint-word lesson-hint-role${current ? ' is-current' : ''}`}>
           {current
@@ -399,12 +399,12 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
         const groupPrimary = first ? primaryReadings(first.spoken, first.pinyin) : null;
         const groupPairs = first && firstRecord ? pairedReadingRows(first.glyph, firstRecord.pinyin, firstRecord.meaning, first.kind !== 'Radicals') : null;
         return <section className="lesson-hint-translation-group" key={first?.id}>
-        <div className="lesson-hint-group-meaning">{groupPairs && first ? <PairedReadings rows={groupPairs} plain className="lesson-hint-paired" speaker={reading => <GlyphReadingSpeaker spoken={first.spoken} reading={reading} variant="example"/>}/> : <MeaningText text={group.meaning} qualifierPills="senses"/>}
+        <div className="lesson-hint-group-meaning">{groupPairs && first ? <PairedReadings rows={groupPairs} plain className="lesson-hint-paired" speaker={reading => <GlyphReadingSpeaker spoken={first.spoken} reading={reading} variant="example"/>}/> : <span className="lesson-hint-primary-meaning"><MeaningText text={group.meaning} qualifierPills="senses"/></span>}
           {/* Counts belong to the shared translation, not its individual role links. */}
-          {!groupPairs && first && <>
+          {!groupPairs && first && <span className="lesson-hint-meaning-counts">
             {firstRecord && <CharacterMeaningsBadge glyph={first.glyph} reading={firstRecord.pinyin} meaning={firstRecord.meaning} kind={first.kind}/>}
             {groupPrimary && (first.kind === 'Characters' ? groupPrimary.added > 0 : hasMoreBadge(first.spoken, first.pinyin)) && <MoreReadingsBadge count={groupPrimary.added} spoken={first.spoken} reading={first.pinyin}/>}
-          </>}
+          </span>}
         </div>
         {group.rows.map(row => {
         // Matching single-character readings reuse the hero's speaker. Additional readings
