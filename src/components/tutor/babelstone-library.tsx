@@ -220,8 +220,8 @@ export function BabelStoneCard({ item, selected, charMap, onDetails }: {
     <div className="word-card-top"><span className="word-level-wrap" ref={rowRef}>
       <CardTopMeta lead>{countLabel}</CardTopMeta>
       {item.kind === 'babelstone'
-        ? <span className="word-hsk-id babelstone-id-pill" title="BabelStone component identifier in IDS.TXT">BabelStone/#{item.id}</span>
-        : <span className="word-hsk-id babelstone-id-pill" title="Standard Unicode code point">{unicodeGraphicalPillLabel(item.glyph)}</span>}
+        ? <span className="word-hsk-id babelstone-id-pill" title="Number of this part in the BabelStone list">BabelStone/#{item.id}</span>
+        : <span className="word-hsk-id babelstone-id-pill" title="Standard character used as a part">{unicodeGraphicalPillLabel(item.glyph)}</span>}
     </span></div>
     <div ref={tileRef} className="word-open catalog-entry">
       <span className="word-character">
@@ -391,12 +391,11 @@ export function BabelStoneDetail({ componentId, definition, parents }: {
       </dl>}
       pinyinContent={<></>}
       meaningContent={<></>}
+      // Learner wording only: file names, dates and code points stay out of the hint.
       source={<>
-        BabelStone IDS.TXT · 2025-06-27 · component #{componentId}
-        {definition?.codePoint ? <><br/>Unicode private-use code point: U+{definition.codePoint.toString(16).toUpperCase()}</> : null}
-        {definition?.suggestedSubstitution ? <><br/>Suggested substitution: <span className="babelstone-sub-glyph">{definition.suggestedSubstitution}</span></> : null}
-        {definition?.description ? <><br/>Recorded description: {definition.description}</> : null}
-        <br/>Font-specific graphical component · no inferred pronunciation, lexical meaning or stroke order.
+        A shape that appears inside characters but is not a character itself, so it has no sound, meaning or stroke order of its own.
+        {definition?.description ? <><br/>Where it appears: {definition.description}</> : null}
+        {definition?.suggestedSubstitution ? <><br/>Closest standard character: <span className="babelstone-sub-glyph">{definition.suggestedSubstitution}</span></> : null}
       </>}
     />
     <GraphicalParentSection parents={parents} backLabel={`BabelStone #${componentId}`} partId={babelStoneId(componentId)} part={`{${componentId}}`} combined={combined}/>
@@ -428,10 +427,10 @@ export function UnicodeGraphicalDetail({ item }: { item: UnicodeGraphicalItem })
       </dl>}
       pinyinContent={<></>}
       meaningContent={<></>}
+      // Learner wording only: source and code-point details stay out of the hint.
       source={<>
-        Standard Unicode character · {item.codePointLabel}
-        <br/>Appears in BabelStone direct-G breakdowns without a catalogue card of its own.
-        <br/>Reference character and location are derived from the most frequent recorded host character · no inferred pronunciation, lexical meaning or stroke order.
+        A part that appears inside characters but has no card of its own, so no sound, meaning or stroke order is shown for it.
+        <br/>The reference character is the most common character that contains it.
       </>}
     />
     <GraphicalParentSection parents={item.parents} backLabel={`Unicode ${item.codePointLabel}`} partId={item.detailId} part={item.glyph} combined={combined}/>

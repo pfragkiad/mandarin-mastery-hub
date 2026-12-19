@@ -117,7 +117,7 @@ const kinds: LibraryKind[] = ['Characters', 'Components', 'Radicals', 'Strokes']
 // are listed in License information (Preferences), so the title carries no (i).
 const glyphsMotto = 'STUDY THE BLOCKS · ONE CHARACTER AT A TIME';
 // The graphical view's visible intro sentence above the search.
-const graphicalComponentsNote = 'Graphical components include numbered BabelStone private-use forms (IDs follow BabelStone’s identifiers) and standard Unicode parts that appear in breakdowns without a card of their own.';
+const graphicalComponentsNote = 'Graphical components are shapes that appear inside characters without being characters themselves: numbered BabelStone parts and standard characters that have no card of their own.';
 /** Strokes speak their recorded Chinese name (㇐ → 横); other glyphs speak themselves. */
 /** Hint for the purple "+N" tab count: `shared` Traditional forms folded into a
  * Simplified card, plus `standalone` Traditional records with no linked Simplified
