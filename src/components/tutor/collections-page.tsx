@@ -96,9 +96,11 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
   const [listTarget, setListTarget] = useState('');
   const [listName, setListName] = useState('');
   const [listMode, setListMode] = useState<HanziListMode>('auto');
-  // "New collection from library": the window and the name typed for the new collection.
+  // Shared library picker fixes creation versus adding, without changing the Flashcards session.
   const [libraryOpen, setLibraryOpen] = useState(false);
   const [libraryName, setLibraryName] = useState('');
+  const [libraryInto, setLibraryInto] = useState<'new' | 'current'>('new');
+  const [libraryTarget, setLibraryTarget] = useState('');
   // Merge tab drafts: nothing changes until Merge is pressed.
   const [mergeSources, setMergeSources] = useState<readonly string[]>([]);
   const [mergeInto, setMergeInto] = useState<'current' | 'new'>('current');
@@ -170,12 +172,14 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
 
   // The Flashcards filters hand over their whole matching pool; card IDs are the exact record
   // IDs bookmarks use, so the new collection behaves like any hand-made one.
+  const openLibrary = (into: 'new' | 'current') => { setLibraryInto(into); setLibraryTarget(current.id); setLibraryName(''); setLibraryOpen(true); };
   const createFromLibrary = (cards: FlashCard[], selection: string) => {
     if (!cards.length) return;
-    const name = libraryName.trim() || selection || 'From library';
-    const shown = uniqueCollectionName(bookmarkCollections, name);
-    const result = collectionActions.importFile({ name, items: cards.map(card => ({ id: card.id, kind: card.libraryKind ?? '', hanzi: card.hanzi })) }, 'copy', name);
-    setStatus({ tone: 'ok', lines: [`Created “${shown}” with ${plural(result.added, 'card')} from the library.`] });
+    const destination = bookmarkCollections.find(collection => collection.id === libraryTarget) ?? current;
+    const name = libraryInto === 'current' ? destination.name : libraryName.trim() || selection || 'From library';
+    const shown = libraryInto === 'current' ? name : uniqueCollectionName(bookmarkCollections, name);
+    const result = collectionActions.importFile({ name, items: cards.map(card => ({ id: card.id, kind: card.libraryKind ?? '', hanzi: card.hanzi })) }, libraryInto === 'current' ? 'merge' : 'copy', name);
+    setStatus({ tone: 'ok', lines: [libraryInto === 'current' ? `Added ${plural(result.added, 'new card')} from the library to “${shown}”.` : `Created “${shown}” with ${plural(result.added, 'card')} from the library.`] });
     setLibraryOpen(false);
     onSelect(result.id, { tab: 'cards' });
   };
@@ -293,7 +297,7 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
       <aside className="collections-sidebar">
         <DropdownMenu><DropdownMenuTrigger asChild><Button variant="outline" className="collections-new"><FolderPlus aria-hidden="true"/>New collection<ChevronDown aria-hidden="true" className="collections-new-chevron"/></Button></DropdownMenuTrigger><DropdownMenuContent align="start" className="collections-new-menu">
           <DropdownMenuItem onSelect={openCreate}><FolderPlus aria-hidden="true"/>Empty collection</DropdownMenuItem>
-          <DropdownMenuItem onSelect={() => { setLibraryName(''); setLibraryOpen(true); }}><Library aria-hidden="true"/>From library</DropdownMenuItem>
+          <DropdownMenuItem onSelect={() => openLibrary('new')}><Library aria-hidden="true"/>From library</DropdownMenuItem>
           <DropdownMenuItem onSelect={() => openList('new')}><ListPlus aria-hidden="true"/>From pasted characters or words</DropdownMenuItem>
         </DropdownMenuContent></DropdownMenu>
         <nav className="collections-list" aria-label="Collections"><h2 className="eyebrow">YOUR COLLECTIONS</h2>
@@ -302,6 +306,7 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
         </Button>)}
         </nav>
         <div className="collections-sidebar-group"><h2 className="eyebrow">ADD TO A COLLECTION</h2>
+          <Button variant="ghost" onClick={() => openLibrary('current')}><Library aria-hidden="true"/>From library</Button>
           <Button variant="ghost" onClick={() => openList('current')}><ListPlus aria-hidden="true"/>Paste characters or words</Button>
         </div>
         <div className="collections-sidebar-group"><h2 className="eyebrow">BACKUP</h2>
@@ -420,17 +425,15 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
     </DialogContent></Dialog>
 
     <Dialog open={libraryOpen} onOpenChange={setLibraryOpen}><DialogContent className="collections-dialog collections-library-dialog">
-      <DialogTitle>New collection from library</DialogTitle>
-      <DialogDescription>Choose what to include with the same filters as Flashcards. Every card that matches goes into a new collection; the library itself is not changed.</DialogDescription>
-      <div className="collections-dialog-form"><label htmlFor="library-collection-name">Collection name</label><Input id="library-collection-name" maxLength={60} value={libraryName} onChange={event => setLibraryName(event.target.value)} placeholder="Named after your selection if left empty"/></div>
-      {libraryOpen && <FlashcardsPage picker={{ label: 'Create collection', onPick: createFromLibrary }}/>}
+      <DialogTitle>{libraryInto === 'new' ? 'New collection from library' : 'Add from library'}</DialogTitle>
+      <DialogDescription>Choose what to include with the same filters as Flashcards. Every card that matches {libraryInto === 'new' ? 'goes into a new collection' : 'is added to the collection you choose'}; the library itself is not changed.</DialogDescription>
+      {libraryOpen && <FlashcardsPage picker={{ label: libraryInto === 'new' ? 'Create collection' : 'Add to collection', onPick: createFromLibrary, beforeAction: libraryInto === 'new' ? <div className="collections-dialog-form"><label htmlFor="library-collection-name">Collection name</label><Input id="library-collection-name" maxLength={60} value={libraryName} onChange={event => setLibraryName(event.target.value)} placeholder="Named after your selection if left empty"/></div> : <FilterSelect value={libraryTarget} onValueChange={setLibraryTarget} label="Collection" ariaLabel="Destination collection" items={bookmarkCollections.map(collection => ({ value: collection.id, label: collection.name }))}/> }}/>}
     </DialogContent></Dialog>
 
     <Dialog open={listOpen} onOpenChange={setListOpen}><DialogContent className="collections-dialog collections-list-dialog">
       <DialogTitle>{listInto === 'new' ? 'New collection from characters/words' : 'Load characters/words'}</DialogTitle>
       <DialogDescription>Type or paste Hanzi, one entry per line, or choose a .txt or .csv file (only its first column is read). Each line becomes a card with exactly that written form{listInto === 'new' ? ', in a new collection.' : ', added to the collection you choose.'}</DialogDescription>
       <form className="collections-dialog-form collections-load-form" onSubmit={event => { event.preventDefault(); loadList(); }}>
-        {listInto === 'new' && <div><label htmlFor="hanzi-list-name">Collection name</label><Input id="hanzi-list-name" maxLength={60} value={listName} onChange={event => setListName(event.target.value)} placeholder={uniqueCollectionName(bookmarkCollections, 'Loaded list')}/></div>}
         <div><label htmlFor="hanzi-list-text">Hanzi list</label><Textarea id="hanzi-list-text" lang="zh-CN" rows={4} autoFocus value={listText} onChange={event => setListText(event.target.value)} placeholder={'他们\n其他\n木'}/></div>
         <div className="collections-load-file"><Button type="button" variant="outline" size="sm" onClick={() => listInput.current?.click()}><Upload aria-hidden="true"/>Choose a file</Button><span>{plural(listText.split(/\r\n|\r|\n/).filter(line => line.trim()).length, 'line')}</span></div>
         <input ref={listInput} type="file" accept=".txt,.csv,.tsv,text/plain,text/csv" hidden aria-label="Hanzi list file to load" onChange={event => { void readListFile(event.target.files?.[0]); }}/>
@@ -448,6 +451,7 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
             return <div className={`collections-load-row${item ? '' : ' is-left-out'}`} key={text}><span lang={item ? 'zh-CN' : undefined}>{text}</span><span>{item ? <><span className="pinyin">{reading}</span> {meaning}</> : 'Not in the library, left out'}</span><span className="collections-load-kind">{item ? item.kind.replace(/s$/, '') : 'Left out'}</span></div>;
           })}</div>}
         </section>
+        {listInto === 'new' && <div><label htmlFor="hanzi-list-name">Collection name</label><Input id="hanzi-list-name" maxLength={60} value={listName} onChange={event => setListName(event.target.value)} placeholder={uniqueCollectionName(bookmarkCollections, 'Loaded list')}/></div>}
         {listInto === 'current' && <fieldset className="collections-merge-group"><legend>Add them to</legend>
           <FilterSelect value={listTarget} onValueChange={setListTarget} label="Collection" ariaLabel="Destination collection" items={bookmarkCollections.map(collection => ({ value: collection.id, label: collection.name }))}/>
         </fieldset>}
