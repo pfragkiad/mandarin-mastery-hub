@@ -97,31 +97,19 @@ describe('quick-card loading', () => {
   });
 });
 
-describe('quick-card footer target priority', () => {
-  it('targets the containing word before its character for Trace, Recall and Web search', () => {
-    const card = openPopupFor('今');
-    expect(card.querySelector('[aria-label="Trace 今天"]')?.getAttribute('data-search')).toBe(JSON.stringify({ word: 'jintian', card: 'practice' }));
-    expect(card.querySelector('[aria-label="Recall 今天"]')?.getAttribute('data-search')).toBe(JSON.stringify({ word: 'jintian', card: 'practice', mode: 'recall' }));
-    expect(decodeURIComponent(card.querySelector('.detail-internet-action')?.getAttribute('href') ?? '')).toContain('今天');
-  });
-
-  it.each(['Trace', 'Recall'])('opens the exact word with the clicked second character selected for %s', label => {
+describe('quick-card footer glyph destinations', () => {
+  it.each(['Trace', 'Recall', 'Decomposition', 'Etymology'])('targets the hinted character rather than its containing word for %s', label => {
     const card = openPopupFor('天');
-    const link = card.querySelector(`[aria-label="${label} 今天"]`);
-    expect(link?.getAttribute('data-to')).toBe('/vocabulary');
-    expect(JSON.parse(link?.getAttribute('data-search') ?? '{}')).toEqual({ word: 'jintian', card: 'practice', focus: 1, ...(label === 'Recall' ? { mode: 'recall' } : {}) });
+    const link = card.querySelector(`[aria-label="${label} 天"]`);
+    expect(link?.getAttribute('data-to')).toBe('/characters');
+    expect(JSON.parse(link?.getAttribute('data-search') ?? '{}')).toEqual({ tab: 'Characters', id: 'Characters:天', card: label === 'Trace' || label === 'Recall' ? 'practice' : label.toLowerCase(), ...(label === 'Recall' ? { mode: 'recall' } : {}) });
+    expect(link?.textContent).toBe('');
   });
 
-  it('targets the character when no word is available', () => {
-    const card = openPopupFor('今', '今');
-    expect(card.querySelector('[aria-label="Trace 今"]')?.getAttribute('data-search')).toBe(JSON.stringify({ character: '今', mode: 'trace' }));
-  });
-
-  it('targets the component when neither word nor character is available', () => {
+  it('targets the exact component when no character record exists', () => {
     const card = openPopupFor('亻', '亻');
     expect(rowByLabel(card, 'As a character')).toBeUndefined();
-    expect(rowByLabel(card, 'As a component')).toBeDefined();
-    expect(card.querySelector('[aria-label="Recall 亻"]')?.getAttribute('data-search')).toBe(JSON.stringify({ character: '亻', mode: 'recall' }));
+    expect(JSON.parse(card.querySelector('[aria-label="Recall 亻"]')?.getAttribute('data-search') ?? '{}')).toEqual({ tab: 'Components', id: 'Components:亻', card: 'practice', mode: 'recall' });
   });
 });
 
@@ -132,8 +120,8 @@ describe('quick-card rows for the record already open', () => {
     const card = openPopupFor('今');
     const row = rowByLabel(card, 'As a character');
     expectDisabledCurrentRow(row, 'As a character');
-    expect(card.querySelector('[aria-label^="Trace "]')).toBeNull();
-    expect(card.querySelector('[aria-label^="Recall "]')).toBeNull();
+    expect(card.querySelector('[aria-label^="Trace "]')).not.toBeNull();
+    expect(card.querySelector('[aria-label^="Recall "]')).not.toBeNull();
     expect(card.querySelector('.detail-internet-action')).toBeNull();
     if (!row) throw new Error('Missing character row');
     expectClickHidesForm(row, '今');
@@ -159,8 +147,8 @@ describe('quick-card rows for the record already open', () => {
     const card = openPopupFor('今');
     const row = rowByLabel(card, 'In the word');
     expectDisabledCurrentRow(row, 'In the word');
-    expect(card.querySelector('[aria-label^="Trace "]')).toBeNull();
-    expect(card.querySelector('[aria-label^="Recall "]')).toBeNull();
+    expect(card.querySelector('[aria-label^="Trace "]')).not.toBeNull();
+    expect(card.querySelector('[aria-label^="Recall "]')).not.toBeNull();
     expect(card.querySelector('.detail-internet-action')).toBeNull();
     // The row names the record it stands for: the word 今天, not the clicked character.
     if (!row) throw new Error('Missing word row');

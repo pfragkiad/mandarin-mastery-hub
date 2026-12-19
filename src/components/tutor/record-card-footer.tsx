@@ -1,4 +1,4 @@
-import { TextQuote, ArrowUpRight, Bookmark, Check, ScanSearch, Settings2 } from 'lucide-react';
+import { TextQuote, ArrowUpRight, Bookmark, Check, ScanSearch, Settings2, GitBranch, History } from 'lucide-react';
 import { Children, Fragment, isValidElement, useEffect, useRef, useState } from 'react';
 import { Popover, PopoverAnchor, PopoverContent } from '@/components/ui/popover';
 import { useWorkspace, type BookmarkRangeSelection } from './workspace';
@@ -357,6 +357,34 @@ export function DetailRecordActions({ practice, hanzi, onNavigate, onPractice, s
   return <div className="word-detail-actions">
     <CardPracticeActions hanzi={hanzi} practice={practice} onNavigate={onNavigate} onPractice={onPractice}/>
     <DetailExtraActions hanzi={hanzi} onNavigate={onNavigate} similar={similar} internetSearch={internetSearch}/>
+  </div>;
+}
+
+/** Quick-card actions share the existing button and section icons, but all four
+ * target one exact glyph record, never a containing word or a separate writer.
+ * Current targets switch the mounted card without adding a history entry. */
+export function HintRecordActions({ hanzi, destination, onNavigate, onCurrentAction, internetSearch }: {
+  hanzi: string;
+  destination?: { id: string; tab: LibraryKind; variant?: string | undefined } | undefined;
+  onNavigate: () => void;
+  onCurrentAction?: ((action: 'trace' | 'recall' | 'decomposition' | 'etymology') => void) | undefined;
+  internetSearch?: WebSearchSource | undefined;
+}) {
+  const actions = [
+    { action: 'trace', label: 'Trace', Icon: PracticeIcon },
+    { action: 'recall', label: 'Recall', Icon: ExpertPracticeIcon },
+    { action: 'decomposition', label: 'Decomposition', Icon: GitBranch },
+    { action: 'etymology', label: 'Etymology', Icon: History },
+  ] as const;
+  return <div className="word-detail-actions">
+    {destination && actions.map(({ action, label, Icon }) => {
+      const content = <Icon aria-hidden="true"/>;
+      const props = { variant: 'outline' as const, size: 'icon' as const, className: action === 'recall' ? 'card-expert-action' : 'card-practice-action', title: `${label} ${hanzi}`, 'aria-label': `${label} ${hanzi}` };
+      return onCurrentAction
+        ? <Button key={action} {...props} onClick={() => { onNavigate(); onCurrentAction(action); }}>{content}</Button>
+        : <Button key={action} {...props} asChild><Link to="/characters" search={{ ...destination, card: action === 'trace' || action === 'recall' ? 'practice' : action, ...(action === 'recall' ? { mode: 'recall' as const } : {}) }} onClick={onNavigate}>{content}</Link></Button>;
+    })}
+    <DetailWebAction hanzi={hanzi} internetSearch={internetSearch}/>
   </div>;
 }
 

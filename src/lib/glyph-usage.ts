@@ -73,6 +73,16 @@ export async function glyphParentCharactersGSource(entry: LibraryEntry, characte
 /** Recorded BabelStone direct-G trees per character, already loaded by the caller. */
 export type GSourceTrees = (character: string) => DecompositionNode[];
 
+/** Components can themselves contain components. Reuse the two recorded source
+ * matchers and restore Components rank scope; exact IDs survive the union. */
+export async function glyphParentComponents(entry: LibraryEntry, components: LibraryEntry[], includeTraditional = false, load: EnrichmentLoader = loadRecord): Promise<LibraryEntry[]> {
+  const rows = [
+    ...await glyphParentCharactersGSource(entry, components, includeTraditional, load),
+    ...glyphParentCharacters(entry, 'Components', components, includeTraditional),
+  ];
+  return sortByUsage([...new Map(rows.map(row => [row.id, row])).values()], 'Components', includeTraditional);
+}
+
 const isMultiFormRadical = (entry: LibraryEntry) => entry.kangxiIndex !== undefined && new Set(radicalFamily(entry.kangxiIndex)?.forms.map(form => form.character) ?? []).size > 1;
 
 /** Match the Radical displayed in metadata: an exact owning identity takes priority

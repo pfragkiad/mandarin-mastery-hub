@@ -109,19 +109,19 @@ describe('Shuowen exact-character quick cards', () => {
 });
 
 describe('quick-card speakers', () => {
-  it.each(['trace', 'recall'] as const)('closes a current-character hint and selects %s within the same exact card', mode => {
+  it.each(['trace', 'recall', 'decomposition', 'etymology'] as const)('closes a current-character hint and selects %s within the same exact card', mode => {
     routeLocation.pathname = '/characters';
     routeLocation.search = { tab: 'Characters', id: 'Characters:今', q: '今', page: 2, mode: 'recall' };
     detailTrail.push({ label: 'Glyphs', href: 'original-library' });
     const card = openPopupFor('今');
     // 今 is inside 今天, but Current must still practise 今, not navigate to the word.
-    fireEvent.click(within(card).getByRole('button', { name: `${mode === 'trace' ? 'Trace' : 'Recall'} 今` }));
+    fireEvent.click(within(card).getByRole('button', { name: `${mode[0]!.toUpperCase()}${mode.slice(1)} 今` }));
     expect(document.querySelector('.lesson-hint-card')).toBeNull();
     const call = navigate.mock.calls.at(-1)?.[0] as { to: string; replace: boolean; resetScroll: boolean; search: (previous: Record<string, unknown>) => Record<string, unknown> } | undefined;
     if (!call) throw new Error('Missing same-card navigation');
     expect(call.to).toBe('.');
     expect(call.replace).toBe(true);
-    expect(call.search(routeLocation.search)).toEqual({ tab: 'Characters', id: 'Characters:今', q: '今', page: 2, card: 'practice', ...(mode === 'recall' ? { mode: 'recall' } : {}) });
+    expect(call.search(routeLocation.search)).toEqual({ tab: 'Characters', id: 'Characters:今', q: '今', page: 2, card: mode === 'trace' || mode === 'recall' ? 'practice' : mode, ...(mode === 'recall' ? { mode: 'recall' } : {}) });
     expect(detailTrail.get().map(step => step.label)).toEqual(['Glyphs']);
   });
   it.each(['/pinyin/tone-pairs', '/pinyin/tone-changes'])('keeps earlier detail history when a %s hint opens a glyph', pathname => {

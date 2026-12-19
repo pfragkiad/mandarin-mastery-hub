@@ -1599,3 +1599,10 @@
 - [x] Renamed workspace file actions and dated exports; game Compilations unchanged.
 - [x] Workspace/compilation JSON or single-file ZIP imports use one atomic Merge/Replace choice with confirmation and Export first; New workspace confirms an empty Default.
 - [x] 43 focused tests pass; browser verified Merge, Replace/cancel, preview/cancel, dated JSON/ZIP exports and ZIP reimport, Export first, reload persistence, narrow layout and reset search state.
+
+## Hint actions and component usage
+- [x] Four icon-only hint actions open the hinted glyph’s exact detail card; same-record switches preserve history.
+- [x] Standard Components list exact recorded parent Components in the shared usage tabs.
+- [x] Graphical Components share In a character / In a component tabs; removed redundant pre-facts count and corrected direct-visit character loading.
+- [x] Graphical reference character tiles and reference location sit inside shared Facts, collapsed by default.
+- [x] 83 focused tests passed; wide/narrow browser checks exercised both usage tabs, Facts reference hints and all four exact character actions.

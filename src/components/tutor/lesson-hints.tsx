@@ -25,7 +25,7 @@ import { libraryEntries } from '@/lib/character-library';
 import { UsageLabel } from './usage-label';
 import { kindRankSource, parseRankSource } from '@/lib/usage-frequency';
 import { DetailExampleReference } from './detail-example-reference';
-import { DetailRecordActions } from './record-card-footer';
+import { HintRecordActions } from './record-card-footer';
 import { externalExampleSources } from '@/lib/external-examples';
 import { openDetailsHint } from '@/lib/tile-hints';
 
@@ -274,24 +274,20 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
   // A breakdown part passes the radical(s) resolved for that exact occurrence (owner's declared
   // radical, or every recorded candidate when nothing narrows them); otherwise the record's own.
   const radicalNumbers = radicals?.length ? radicals : hint?.radicalNumber ? [hint.radicalNumber] : [];
-  // A Current row takes priority: its writing actions switch this mounted card,
-  // even when the hint also lists a containing word. Other hints retain word-first actions.
+  // Every quick-card action targets the hinted glyph's exact card. A containing
+  // word remains independently linked in its own row, never in these actions.
   const currentGlyph = allHints.find(glyphIsCurrent);
   const currentWord = word && wordIsCurrent(word) ? word : matchingWords.find(wordIsCurrent);
-  const actionWord = currentGlyph ? undefined : currentWord ?? word ?? matchingWords[0];
-  const actionGlyph = allHints.find(row => row.kind === 'Characters')
+  const actionGlyph = currentGlyph ?? allHints.find(row => row.kind === 'Characters')
     ?? allHints.find(row => row.kind === 'Components') ?? hint;
-  const actionHanzi = currentGlyph?.glyph ?? actionWord?.hanzi ?? actionGlyph?.glyph ?? glyph;
-  // Focus is a Han-character position in the original word, not a UTF-16 offset
-  // or a deduplicated selector index. Repeated characters resolve to their first entry.
-  const actionFocus = Array.from(actionHanzi).filter(char => /\p{Script=Han}/u.test(char)).indexOf(glyph);
+  const actionHanzi = actionGlyph?.glyph ?? glyph;
   const hasCurrent = Boolean(currentGlyph || currentWord);
   // Replacing only the face/mode preserves the exact record, filters, variant and
   // history entry; the hint closes before the same card's writer is shown.
-  const practiceCurrent = (mode: 'trace' | 'recall') => {
+  const switchCurrent = (action: 'trace' | 'recall' | 'decomposition' | 'etymology') => {
     void navigate({ to: '.', search: ((previous: Record<string, unknown>) => {
       const { mode: _mode, ...rest } = previous;
-      return { ...rest, card: 'practice', ...(mode === 'recall' ? { mode: 'recall' } : {}), ...(currentWord && actionFocus >= 0 ? { focus: actionFocus } : {}) };
+      return { ...rest, card: action === 'trace' || action === 'recall' ? 'practice' : action, ...(action === 'recall' ? { mode: 'recall' } : {}) };
     }) as never, replace: true, resetScroll: false });
   };
   // Wait for the real catalogue and all vocabulary parts, not a timed delay or the
@@ -431,9 +427,9 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
     </div>
     {/* Shared footer preserves the originating page. Strokes never have a quick card. */}
     <div className="detail-reference-row">
-      <DetailRecordActions hanzi={actionHanzi} practice={{ character: actionHanzi, ...(actionWord ? { word: actionWord.search.word } : {}), ...(actionFocus > 0 ? { focus: actionFocus } : {}) }}
-        onNavigate={() => { if (!hasCurrent) rememberReturn(); onClose(); }}
-        onPractice={hasCurrent ? practiceCurrent : undefined}
+      <HintRecordActions hanzi={actionHanzi} destination={actionGlyph?.search}
+        onNavigate={() => { if (!currentGlyph) rememberReturn(); onClose(); }}
+        onCurrentAction={currentGlyph ? switchCurrent : undefined}
         internetSearch={!hasCurrent && preferences.cardExamplesLinks === true ? externalExampleSources(actionHanzi)[0] : undefined}/>
     </div>
   </div>;
