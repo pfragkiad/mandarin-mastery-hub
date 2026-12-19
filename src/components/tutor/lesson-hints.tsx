@@ -20,7 +20,7 @@ import { ExamplePronunciation } from './example-pronunciation';
 import { AudioControlGroup } from './audio-control-group';
 import { SoundChartLink } from './sound-chart-link';
 import { TonePairLink } from './tone-pair-link';
-import { MeaningText } from './meaning-text';
+import { MeaningText, withoutRepeatedMeaningReading } from './meaning-text';
 import { PairedReadings } from './paired-readings';
 import { pairedReadingRows } from '@/lib/meaning-pointers';
 import { catalog, primaryReadings } from '@/lib/catalog-store';
@@ -356,7 +356,7 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
           <span lang="zh-CN" className={`lesson-hint-word-tile ${tileSize} ${wordHanziInk}`.trim()}>{word.hanzi}</span>
           <div className="lesson-hint-word-body">
             {word.pinyin && <span className="lesson-hint-word-pronunciation lesson-hint-translation-reading"><span className="pinyin">{word.pinyin}</span>{wordAudio(word)}</span>}
-            <span className="lesson-hint-primary-meaning"><MeaningText text={hintWordLead(word).lead} qualifierPills="senses"/></span>
+            <span className="lesson-hint-primary-meaning"><MeaningText text={withoutRepeatedMeaningReading(hintWordLead(word).lead, word.pinyin)} qualifierPills="senses"/></span>
             {hintWordLead(word).more > 0 && <span className="lesson-hint-meaning-counts"><WordMeaningsBadge hanzi={word.hanzi} pinyin={word.pinyin} meaning={word.meaning} more={hintWordLead(word).more} speaker={<ExamplePronunciation request={{ text: word.hanzi, reading: word.pinyin, audio: word.audio ?? null }} label={word.hanzi}/>}/></span>}
           </div>
         </div>
@@ -385,7 +385,7 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
           <div className="lesson-hint-group-meaning">
             {/* Each HSK word owns its reading/audio, even when it matches the hero. */}
             {entry.pinyin && <span className="lesson-hint-word-pronunciation lesson-hint-translation-reading"><span className="pinyin">{entry.pinyin}</span>{wordAudio(entry)}</span>}
-            <span className="lesson-hint-primary-meaning"><MeaningText text={hintWordLead(entry).lead} qualifierPills="senses"/></span>
+            <span className="lesson-hint-primary-meaning"><MeaningText text={withoutRepeatedMeaningReading(hintWordLead(entry).lead, entry.pinyin)} qualifierPills="senses"/></span>
             {hintWordLead(entry).more > 0 && <span className="lesson-hint-meaning-counts"><WordMeaningsBadge hanzi={entry.hanzi} pinyin={entry.pinyin} meaning={entry.meaning} more={hintWordLead(entry).more} speaker={<ExamplePronunciation request={{ text: entry.hanzi, reading: entry.pinyin, audio: entry.audio ?? null }} label={entry.hanzi}/>}/></span>}
           </div>
           <DetailExampleReference className={`lesson-hint-word lesson-hint-role${current ? ' is-current' : ''}`}>

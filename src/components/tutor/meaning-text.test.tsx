@@ -1,9 +1,24 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it, vi } from "vitest";
-import { MeaningText } from "./meaning-text";
+import { MeaningText, withoutRepeatedMeaningReading } from "./meaning-text";
 
 // Isolate playback hooks while checking the exact written-form/reading binding.
 vi.mock("./meaning-reading", () => ({ MeaningReading: ({ reading, glyph }: { reading: string; glyph: string }) => <span aria-label={`Listen to ${glyph} ${reading}`}>{reading}</span> }));
+
+describe('hint translation duplicate pronunciation', () => {
+  it('omits the repeated 长 reading already shown above the translation', () => {
+    expect(withoutRepeatedMeaningReading('grow; develop; leader (zhǎng)', 'zhǎng')).toBe('grow; develop; leader');
+  });
+  it('matches numbered and tone-marked pronunciation tokens', () => {
+    expect(withoutRepeatedMeaningReading('grow; develop; leader [zhang3]', 'zhǎng')).toBe('grow; develop; leader');
+  });
+  it('retains different readings and ordinary explanations', () => {
+    expect(withoutRepeatedMeaningReading('long (cháng); grow (after a verb)', 'zhǎng')).toBe('long (cháng); grow (after a verb)');
+  });
+  it('retains pronunciation belonging to an explicitly named character', () => {
+    expect(withoutRepeatedMeaningReading('as in 长 (zhǎng)', 'zhǎng')).toBe('as in 长 (zhǎng)');
+  });
+});
 
 describe("shared meaning renderer", () => {
   it("pills an embedded possessive category without a source-reviewed-label gate", () => {

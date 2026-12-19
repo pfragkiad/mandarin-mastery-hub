@@ -28,6 +28,17 @@ export function meaningReadings(text: string, preceding = ''): Array<{ text: str
   return parts;
 }
 
+/** Hint word headers already speak this exact reading. Hide only a standalone
+ * duplicate pronunciation token; other readings and named Hanzi references stay.
+ * This is display-only: recorded translations and meaning counts remain intact. */
+export function withoutRepeatedMeaningReading(text: string, reading: string): string {
+  const expected = meaningReadings(`(${reading})`).find(piece => piece.reading)?.reading;
+  if (!expected) return text;
+  return meaningReadings(text).map(piece =>
+    piece.reading === expected && !piece.glyph ? '' : piece.text,
+  ).join('').trim();
+}
+
 type DictionaryExample = { hanzi: string; reading: string; spoken: string; translation: string };
 
 /** Recognise CC-CEDICT's explicit `as in 汉字 (pinyin) "translation" or …` examples.
