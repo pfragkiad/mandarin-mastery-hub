@@ -5045,6 +5045,8 @@ html:root .lesson-hints-toggle.is-toolbar strong { font-size: var(--ui-control-s
 .lesson-hint-group-meaning { padding: 12px; font-size: var(--hint-text-size); line-height: var(--hint-text-line); font-weight: 600; }
 .lesson-hint-group-meaning > .more-readings-badge { margin-left: 6px; vertical-align: middle; }
 .lesson-hint-translation-group .lesson-hint-role { border-radius: 0; background: transparent; border-top: 1px solid var(--border); }
+/* The final role's outline follows the group's corners instead of being clipped square. */
+.lesson-hint-translation-group .lesson-hint-role:last-child { border-radius: 0 0 var(--control-radius) var(--control-radius); }
 .lesson-hint-role .lesson-hint-word-label { display: flex; justify-content: space-between; }
 .lesson-hint-role .lesson-hint-word-label > span:first-child { margin-right: auto; }
 .lesson-hint-role .lesson-hint-word-row:has(.lesson-hint-word-facts:empty) { display: none; }
