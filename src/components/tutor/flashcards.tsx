@@ -21,7 +21,7 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { WORD_RANK_SOURCES, WORD_USAGE_GROUPS, defaultWordRankSource, parseWordRankSource, parseWordUsageFilter, wordFrequencyStore, wordRank, wordRankMaximum, wordRankMatches, wordUsageGroupLabel } from '@/lib/word-frequency';
 import { useFlashcardSession, type FlashCard } from './flashcard-session';
 import { detailTrail } from '@/lib/detail-trail';
-import { RotateCcw, Check, X, Play, Target, BookText, Bookmark, BookOpen, FolderPlus } from 'lucide-react';
+import { RotateCcw, Check, X, Play, Target, BookText, Bookmark, BookOpen } from 'lucide-react';
 import { cardLessons, lessonCourseIds, lessonDeckGroups, lessonDeckIds, lessonDeckKind, lessonDeckTitle, type LessonDeckGroup } from '@/lib/flashcard-lessons';
 import { Link } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
@@ -54,7 +54,7 @@ export type FlashcardFilters = { category: string; collection?: string | undefin
 const FINISH_PAUSE_MS = 450;
 const idiomBandRangeLabel = (band: IdiomRankClass) => `${band.from.toLocaleString('en-US')}–${band.to.toLocaleString('en-US')}`;
 
-export function FlashcardsPage({ category: controlledCategory, collection: controlledCollection, subtopic: controlledSubtopic, level: controlledLevel, pos: controlledPos, usage: controlledUsage, strokes: controlledStrokes, saved: controlledSaved, usageUpTo: controlledUsageUpTo, strokesUpTo: controlledStrokesUpTo, style: controlledStyle, course: controlledCourse, lesson: controlledLesson, lessons: controlledLessons, lessonContent: controlledLessonContent, rank: controlledRank, savedCollection: controlledSavedCollection, onFiltersChange, picker }: Partial<FlashcardFilters> & { onFiltersChange?: (filters: FlashcardFilters) => void; /** Picker mode (Collections' "New collection from library"): only the "what" filters and the match count are shown, the button is `label`, and `onPick` receives every matching card with the selection's summary. No round is dealt and the game session is left untouched. */ picker?: { label: string; beforeAction?: ReactNode; onPick: (cards: FlashCard[], selection: string) => void } } = {}) {
+export function FlashcardsPage({ category: controlledCategory, collection: controlledCollection, subtopic: controlledSubtopic, level: controlledLevel, pos: controlledPos, usage: controlledUsage, strokes: controlledStrokes, saved: controlledSaved, usageUpTo: controlledUsageUpTo, strokesUpTo: controlledStrokesUpTo, style: controlledStyle, course: controlledCourse, lesson: controlledLesson, lessons: controlledLessons, lessonContent: controlledLessonContent, rank: controlledRank, savedCollection: controlledSavedCollection, onFiltersChange, picker }: Partial<FlashcardFilters> & { onFiltersChange?: (filters: FlashcardFilters) => void; /** Picker mode (Collections' "New collection from library"): only the "what" filters and the match count are shown, and `footer` receives every matching card with the selection's summary to render the closing fields and actions. No round is dealt and the game session is left untouched. */ picker?: { footer: (cards: FlashCard[], selection: string, ready: boolean) => ReactNode } } = {}) {
   const { items, preferences, saved, toggleSaved, bookmarkCollections = [], catalogVersion, wordFrequencyVersion, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency } = useWorkspace();
   const wantedLevels = !controlledCourse && !controlledLesson && controlledCategory !== 'Phrases' && controlledLevel && controlledLevel !== 'All levels' ? parseSelectedLevels(controlledLevel) : undefined;
   const wantedKey = wantedLevels?.join(',') ?? '';
@@ -407,8 +407,10 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
   </>;
   const firstTry = reviewed - uniqueMissed.length;
   if (picker) return <div className="game-page game-picker">
-    {setup(<>{picker.beforeAction}<Button onClick={() => picker.onPick(pool, settingsLabel())} disabled={!pool.length || courseDeckLoading}><FolderPlus />{picker.label}</Button></>, pool.length ? `All ${cardsUnit(pool.length)} will be added` : 'No cards match')}
+    {setup(undefined, pool.length ? `All ${cardsUnit(pool.length)} will be added` : 'No cards match')}
     <GameReady available={pool.length > 0} loading={courseDeckLoading}/>
+    {/* The owner closes the picker with its own destination and Cancel/confirm row, shared with its other "add to collection" forms. */}
+    {picker.footer(pool, settingsLabel(), pool.length > 0 && !courseDeckLoading)}
   </div>;
   return <div className="page-enter game-page">
     <div className="page-heading"><div><div className="eyebrow">REMEMBER · RECALL · REPEAT</div><h1>Turn a card, test your memory.</h1></div><span className="heading-hanzi">记<span>jì</span></span></div>

@@ -427,7 +427,14 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
     <Dialog open={libraryOpen} onOpenChange={setLibraryOpen}><DialogContent className="collections-dialog collections-library-dialog">
       <DialogTitle>{libraryInto === 'new' ? 'New collection from library' : 'Add from library'}</DialogTitle>
       <DialogDescription>Choose what to include with the same filters as Flashcards. Every card that matches {libraryInto === 'new' ? 'goes into a new collection' : 'is added to the collection you choose'}; the library itself is not changed.</DialogDescription>
-      {libraryOpen && <FlashcardsPage picker={{ label: libraryInto === 'new' ? 'Create collection' : 'Add to collection', onPick: createFromLibrary, beforeAction: libraryInto === 'new' ? <div className="collections-dialog-form"><label htmlFor="library-collection-name">Collection name</label><Input id="library-collection-name" maxLength={60} value={libraryName} onChange={event => setLibraryName(event.target.value)} placeholder="Named after your selection if left empty"/></div> : <FilterSelect value={libraryTarget} onValueChange={setLibraryTarget} label="Collection" ariaLabel="Destination collection" items={bookmarkCollections.map(collection => ({ value: collection.id, label: collection.name }))}/> }}/>}
+      {/* Same closing block as the pasted-list form: name or "Add them to" destination, then Cancel and the counted action. */}
+      {libraryOpen && <FlashcardsPage picker={{ footer: (cards, selection, ready) => <form className="collections-dialog-form collections-load-form collections-library-footer" onSubmit={event => { event.preventDefault(); createFromLibrary(cards, selection); }}>
+        {libraryInto === 'new' && <div><label htmlFor="library-collection-name">Collection name</label><Input id="library-collection-name" maxLength={60} value={libraryName} onChange={event => setLibraryName(event.target.value)} placeholder={uniqueCollectionName(bookmarkCollections, selection || 'From library')}/></div>}
+        {libraryInto === 'current' && <fieldset className="collections-merge-group"><legend>Add them to</legend>
+          <FilterSelect value={libraryTarget} onValueChange={setLibraryTarget} label="Collection" ariaLabel="Destination collection" items={bookmarkCollections.map(collection => ({ value: collection.id, label: collection.name }))}/>
+        </fieldset>}
+        <div className="collections-dialog-actions"><Button type="button" variant="outline" onClick={() => setLibraryOpen(false)}>Cancel</Button><Button type="submit" disabled={!ready}>{libraryInto === 'new' ? 'Create collection' : 'Add to collection'}{ready ? ` · ${plural(cards.length, 'card')}` : ''}</Button></div>
+      </form> }}/>}
     </DialogContent></Dialog>
 
     <Dialog open={listOpen} onOpenChange={setListOpen}><DialogContent className="collections-dialog collections-list-dialog">
