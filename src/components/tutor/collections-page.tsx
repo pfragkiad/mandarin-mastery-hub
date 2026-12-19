@@ -69,6 +69,8 @@ export type CollectionsTab = 'cards' | 'merge' | 'print';
 type Confirm = { action: 'delete' | 'clear'; id: string; name: string; count: number };
 type PendingImport = { fileName: string; name: string; items: CollectionFileItem[] };
 
+/** Rows listed in the library selection preview before the remainder is summarised. */
+const LIBRARY_PREVIEW_ROWS = 200;
 const glyphKind = (id: string): LibraryKind | undefined => (['Characters', 'Components', 'Radicals', 'Strokes'] as const).find(kind => id.startsWith(`${kind}:`));
 const plural = (count: number, word: string) => `${count.toLocaleString('en-US')} ${word}${count === 1 ? '' : 's'}`;
 
@@ -119,6 +121,14 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
     const word = vocabulary.get(id);
     return word ? { id, group: VOCABULARY_GROUP[vocabularyKind(word)], hanzi: word.hanzi, word } : undefined;
   }, [vocabulary, catalogVersion]);
+  // One preview row for every "add cards" form (pasted list and library selection): written form,
+  // primary reading + lead meaning from the exact record, and its kind; unmatched lines read "Left out".
+  const previewRow = (text: string, id: string | undefined, kind: string | undefined, fallback?: { pinyin: string; meaning: string }) => {
+    const record = id ? resolve(id) : undefined;
+    const reading = record?.word?.pinyin ?? record?.entry?.pinyin ?? fallback?.pinyin;
+    const meaning = record?.word ? wordLead(record.word).lead : record?.entry ? glyphLead(record.group, record.hanzi, record.entry.pinyin, record.entry.meaning).lead : fallback?.meaning ?? '';
+    return <div className={`collections-load-row${id ? '' : ' is-left-out'}`} key={id ?? text}><span lang={id ? 'zh-CN' : undefined}>{text}</span><span>{id ? <><span className="pinyin">{reading}</span> {meaning}</> : 'Not in the library, left out'}</span><span className="collections-load-kind">{id ? (kind ?? record?.group ?? 'Card').replace(/s$/, '') : 'Left out'}</span></div>;
+  };
   const describe = (id: string): CollectionItemInfo | undefined => { const found = resolve(id); return found ? { kind: found.group, hanzi: found.hanzi } : undefined; };
 
   const current = bookmarkCollections.find(collection => collection.id === selected) ?? bookmarkCollections[0]!;
@@ -424,11 +434,17 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
         <div className="collections-dialog-actions"><Button type="button" variant="outline" onClick={() => setNameDialog(null)}>Cancel</Button><Button type="submit" disabled={!draftName.trim()}>{nameDialog?.mode === 'rename' ? 'Rename' : nameDialog?.mode === 'duplicate' ? 'Duplicate' : 'Create'}</Button></div></form>
     </DialogContent></Dialog>
 
-    <Dialog open={libraryOpen} onOpenChange={setLibraryOpen}><DialogContent className="collections-dialog collections-library-dialog">
+    <Dialog open={libraryOpen} onOpenChange={setLibraryOpen}><DialogContent className="collections-dialog collections-list-dialog collections-library-dialog">
       <DialogTitle>{libraryInto === 'new' ? 'New collection from library' : 'Add from library'}</DialogTitle>
       <DialogDescription>Choose what to include with the same filters as Flashcards. Every card that matches {libraryInto === 'new' ? 'goes into a new collection' : 'is added to the collection you choose'}; the library itself is not changed.</DialogDescription>
       {/* Same closing block as the pasted-list form: name or "Add them to" destination, then Cancel and the counted action. */}
       {libraryOpen && <FlashcardsPage picker={{ footer: (cards, selection, ready) => <form className="collections-dialog-form collections-load-form collections-library-footer" onSubmit={event => { event.preventDefault(); createFromLibrary(cards, selection); }}>
+        <section className="collections-load-preview" aria-label="Selection preview">
+          <div className="collections-export-caption"><span>Preview</span><span role="status">{!ready && !cards.length ? 'No cards match' : !ready ? 'Loading cards…' : `${plural(cards.length, 'card')} will be added`}</span></div>
+          {/* Same rows as the pasted-list preview; a large selection lists its first cards only. */}
+          {cards.length > 0 && <div className="collections-load-rows">{cards.slice(0, LIBRARY_PREVIEW_ROWS).map(card => previewRow(card.hanzi, card.id, card.libraryKind, card))}
+            {cards.length > LIBRARY_PREVIEW_ROWS && <div className="collections-load-row collections-load-more"><span/><span>and {plural(cards.length - LIBRARY_PREVIEW_ROWS, 'more card')}</span><span/></div>}</div>}
+        </section>
         {libraryInto === 'new' && <div><label htmlFor="library-collection-name">Collection name</label><Input id="library-collection-name" maxLength={60} value={libraryName} onChange={event => setLibraryName(event.target.value)} placeholder={uniqueCollectionName(bookmarkCollections, selection || 'From library')}/></div>}
         {libraryInto === 'current' && <fieldset className="collections-merge-group"><legend>Add them to</legend>
           <FilterSelect value={libraryTarget} onValueChange={setLibraryTarget} label="Collection" ariaLabel="Destination collection" items={bookmarkCollections.map(collection => ({ value: collection.id, label: collection.name }))}/>
@@ -452,10 +468,8 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
           <div className="collections-export-caption"><span>Preview</span><span role="status">{!listText.trim() ? 'Nothing entered yet' : !listResolved ? 'Loading cards…' : `${plural(listResolved.items.length, 'card')} will be added · ${listResolved.missing.length + listParsed.skipped} left out`}</span></div>
           {listResolved && listText.trim() && <div className="collections-load-rows">{[...new Set(listText.replace(/^\uFEFF/, '').split(/\r\n|\r|\n/).map(line => (line.split(/[,;\t]/)[0] ?? '').trim().replace(/^["']+|["']+$/g, '').trim()).filter(Boolean))].slice(0, 5000).map(text => {
             // Preview uses the resolver's exact ID, never a second independently chosen match.
-            const item = listResolved.items.find(item => item.hanzi === text); const record = item ? resolve(item.id) : undefined;
-            const reading = record?.word?.pinyin ?? record?.entry?.pinyin;
-            const meaning = record?.word ? wordLead(record.word).lead : record?.entry ? glyphLead(record.group, record.hanzi, record.entry.pinyin, record.entry.meaning).lead : '';
-            return <div className={`collections-load-row${item ? '' : ' is-left-out'}`} key={text}><span lang={item ? 'zh-CN' : undefined}>{text}</span><span>{item ? <><span className="pinyin">{reading}</span> {meaning}</> : 'Not in the library, left out'}</span><span className="collections-load-kind">{item ? item.kind.replace(/s$/, '') : 'Left out'}</span></div>;
+            const item = listResolved.items.find(item => item.hanzi === text);
+            return previewRow(text, item?.id, item?.kind);
           })}</div>}
         </section>
         {listInto === 'new' && <div><label htmlFor="hanzi-list-name">Collection name</label><Input id="hanzi-list-name" maxLength={60} value={listName} onChange={event => setListName(event.target.value)} placeholder={uniqueCollectionName(bookmarkCollections, 'Loaded list')}/></div>}

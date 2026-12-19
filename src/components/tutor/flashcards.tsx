@@ -345,7 +345,7 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
     return () => window.removeEventListener('keydown', onKey);
   }, [setSession]);
   const setup = (action: ReactNode, summary: ReactNode) => <>
-      <GameSetup whatLabel={picker ? 'What to include' : undefined} summary={summary} action={action} matchCount={pool.length} selection={settingsLabel()}
+      <GameSetup whatLabel={picker ? 'What to include' : undefined} feedback={!picker} summary={summary} action={action} matchCount={pool.length} selection={settingsLabel()}
         preview={pool[0] && <><span className="pinyin">{pool[0].pinyin}</span><span className={`game-preview-hanzi${category === 'Radicals' || category === 'Ref:Radical' ? ' card-ink-radical' : ''}${Array.from(pool[0].hanzi).length > 3 ? ' is-long' : ''}`} lang="zh-CN">{pool[0].hanzi}</span></>} filters={<DraftFilterForm applied={applied} active={activeFilters} count={pool.length} showCount={false} resetLabel="Reset" clearPlacement="heading" onApply={configure} onClear={() => { const empty: FlashcardFilters = { category, collection: '', subtopic: '', level: 'All levels', pos: 'All types', usage: '', strokes: '', course: undefined, lesson: undefined, lessons: undefined, lessonContent: undefined }; configure(empty); return empty; }}>{({ draft, patch }) => { const draftReference = draft.category.startsWith('Ref:'); const draftCourse = draft.category === 'Course'; const draftSaved = draft.category === 'Saved'; const draftIdiom = draft.category === 'Idioms'; const draftRefKind = draftReference ? libraryKinds[draft.category.slice(4) as ReferenceKind] : undefined; const { facets, glyph } = setupChoices; const draftSubtopic = draft.subtopic || ALL_SUBTOPICS; return <>
         {/* Kind selection stays separate from vocabulary-only topics and glyph ranges. */}
         <div className="game-filter-row">
@@ -407,8 +407,7 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
   </>;
   const firstTry = reviewed - uniqueMissed.length;
   if (picker) return <div className="game-page game-picker">
-    {setup(undefined, pool.length ? `All ${cardsUnit(pool.length)} will be added` : 'No cards match')}
-    <GameReady available={pool.length > 0} loading={courseDeckLoading}/>
+    {setup(undefined, undefined)}
     {/* The owner closes the picker with its own destination and Cancel/confirm row, shared with its other "add to collection" forms. */}
     {picker.footer(pool, settingsLabel(), pool.length > 0 && !courseDeckLoading)}
   </div>;

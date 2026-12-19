@@ -7838,11 +7838,16 @@ html:root .collections-load-segments > button[aria-pressed="true"] { background:
 .collections-load-row.is-left-out > span:nth-child(2), .collections-load-row.is-left-out .collections-load-kind { color: var(--destructive); }
 .collections-dialog-form { display: grid; gap: 8px; margin-top: 6px; }
 /* "New collection from library": wide enough for the Flashcards filter panel, scrolling inside the window. */
-.collections-library-dialog { max-width: min(1080px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); overflow-y: auto; }
+/* Library picker shares the pasted-list window: plain filter fields, then the same Preview,
+   destination and action rows. No side match column. */
 .collections-library-dialog .game-picker { min-width: 0; }
-/* Library picker closes with the pasted-list form's destination and action rows. */
+html:root .collections-library-dialog .game-setup { max-width: none; margin-bottom: 0; border: 0; background: none; }
+html:root .collections-library-dialog .game-setup-settings { width: 100%; padding: 0; }
 html:root .collections-library-footer { margin-top: 20px; }
-.collections-library-dialog .game-setup { max-width: none; margin-bottom: 0; }
+/* Apply/Reset take room only while they are shown, so no empty band sits above the Preview. */
+html:root .collections-library-dialog .game-setup .shared-filter-form > .filter-submit { min-height: 0; }
+.collections-library-dialog .game-picker { margin-top: 10px; }
+.collections-load-more { color: var(--muted-foreground); }
 .collections-dialog-form label { font-size: 13px; font-weight: 500; }
 .collections-dialog-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 10px; }
 .collections-dialog-choices { display: grid; gap: 8px; margin-top: 6px; }
