@@ -3590,6 +3590,10 @@ html:root :is(.detail-sheet, .practice-page-content, .pinyin-characters) :is(.re
   width: 1em; height: 1em; min-width: 0; padding: 0; border: 0; line-height: 1;
   font-size: var(--reference-glyph-size);
 }
+/* Sound word tiles size their ink on <strong>; keep the shared em-based hover
+   frame at that same size, not at the surrounding card's small text size.
+   Whole-word boxes still inherit their fitted glyph size from the rule below. */
+html:root :is(.detail-sheet, .practice-page-content, .pinyin-characters) .reference-glyph-target.decomposition-glyph { font-size: var(--reference-glyph-size); }
 html:root :is(.detail-sheet, .pinyin-characters) .word-example-glyphs .reference-glyph-target { font-size: inherit; }
 html:root .reference-glyph-target.lesson-hint-char::before {
   inset: 50% auto auto 50%; width: var(--glyph-hint-frame-size); height: var(--glyph-hint-frame-size); transform: translate(-50%, -50%);
