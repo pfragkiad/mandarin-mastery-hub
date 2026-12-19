@@ -7815,8 +7815,20 @@ html:root .collections-export-actions > button { font-size: 12px; padding-inline
 /* Collection initialization reuses menus, buttons and exact-record meaning adapters. */
 html:root .collections-new .collections-new-chevron { margin-left: auto; width: 16px; }
 .collections-new-menu { width: var(--radix-dropdown-menu-trigger-width); min-width: 260px; }
-html:root .collections-list-dialog { width: 608px; max-width: calc(100% - 32px); max-height: calc(100dvh - 32px); overflow-y: auto; scrollbar-gutter: stable; padding: 28px; gap: 10px; }
-.collections-list-dialog > h2 { padding-right: 28px; }
+/* Both "add cards" windows: one resizable width (shared grip outside the frame), with the
+   content scrolling inside so the grip is never clipped. */
+html:root .collections-list-dialog { width: min(var(--detail-sheet-width, 760px), calc(100% - 32px)); max-width: none; max-height: calc(100dvh - 32px); display: flex; flex-direction: column; overflow: visible; padding: 0; }
+.collections-list-scroll { display: grid; gap: 10px; min-width: 0; min-height: 0; overflow-y: auto; scrollbar-gutter: stable; padding: 28px; border-radius: inherit; }
+.collections-list-scroll > h2 { padding-right: 28px; }
+.collections-list-dialog .detail-sheet-resize { right: -14px; top: 50%; bottom: auto; transform: translateY(-50%); width: 14px; height: 48px; cursor: ew-resize; border: 0; box-shadow: none; background: transparent; color: var(--muted-foreground); }
+.collections-list-dialog .detail-sheet-resize:hover, .collections-list-dialog .detail-sheet-resize:focus-visible { transform: translateY(-50%); color: var(--primary); }
+.collections-list-dialog .detail-sheet-resize svg { width: 12px; height: 20px; }
+@media (max-width: 580px) { .collections-list-dialog .detail-sheet-resize { display: none; } }
+/* Kind groups keep their choices on one line; a group that does not fit moves below whole. */
+.collections-library-dialog .game-kind-groups { display: flex; flex-wrap: wrap; }
+.collections-library-dialog .game-kind-groups > .game-choice-field { flex: 0 1 auto; min-width: 0; max-width: 100%; }
+.collections-library-dialog .game-kind-groups .game-choice-options { flex-wrap: nowrap; width: fit-content; max-width: 100%; }
+html:root .collections-library-dialog .game-kind-groups .game-choice-options button { white-space: nowrap; flex: 0 1 auto; }
 html:root .collections-load-form { gap: 20px; min-width: 0; }
 .collections-load-form .collections-dialog-actions { flex-wrap: wrap; }
 .collections-load-form textarea { margin-top: 8px; font-size: 18px; }

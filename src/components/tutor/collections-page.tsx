@@ -4,6 +4,7 @@ import { Bookmark, Copy, Download, FolderPlus, Layers, Merge, Pencil, Printer, T
 import { Button } from '@/components/ui/button';
 import { DropdownMenu, DropdownMenuTrigger, DropdownMenuContent, DropdownMenuItem } from '@/components/ui/dropdown-menu';
 import { FilterSelect } from './filter-select';
+import { DetailSheetResizeHandle, useDetailSheetResize } from './detail-sheet';
 import { RecordLayoutToggle } from './library-tools';
 import { exampleSearchMatches } from '@/lib/example-search';
 import { Input } from '@/components/ui/input';
@@ -99,6 +100,8 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
   const [listName, setListName] = useState('');
   const [listMode, setListMode] = useState<HanziListMode>('auto');
   // Shared library picker fixes creation versus adding, without changing the Flashcards session.
+  // Both "add cards" windows share one remembered width; only one is ever open.
+  const addResize = useDetailSheetResize('tutor-collections-add-width');
   const [libraryOpen, setLibraryOpen] = useState(false);
   const [libraryName, setLibraryName] = useState('');
   const [libraryInto, setLibraryInto] = useState<'new' | 'current'>('new');
@@ -434,7 +437,7 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
         <div className="collections-dialog-actions"><Button type="button" variant="outline" onClick={() => setNameDialog(null)}>Cancel</Button><Button type="submit" disabled={!draftName.trim()}>{nameDialog?.mode === 'rename' ? 'Rename' : nameDialog?.mode === 'duplicate' ? 'Duplicate' : 'Create'}</Button></div></form>
     </DialogContent></Dialog>
 
-    <Dialog open={libraryOpen} onOpenChange={setLibraryOpen}><DialogContent className="collections-dialog collections-list-dialog collections-library-dialog">
+    <Dialog open={libraryOpen} onOpenChange={setLibraryOpen}><DialogContent ref={addResize.sheet} style={addResize.style} className="collections-dialog collections-list-dialog collections-library-dialog"><div className="collections-list-scroll">
       <DialogTitle>{libraryInto === 'new' ? 'New collection from library' : 'Add from library'}</DialogTitle>
       <DialogDescription>Choose what to include with the same filters as Flashcards. Every card that matches {libraryInto === 'new' ? 'goes into a new collection' : 'is added to the collection you choose'}; the library itself is not changed.</DialogDescription>
       {/* Same closing block as the pasted-list form: name or "Add them to" destination, then Cancel and the counted action. */}
@@ -451,9 +454,10 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
         </fieldset>}
         <div className="collections-dialog-actions"><Button type="button" variant="outline" onClick={() => setLibraryOpen(false)}>Cancel</Button><Button type="submit" disabled={!ready}>{libraryInto === 'new' ? 'Create collection' : 'Add to collection'}{ready ? ` · ${plural(cards.length, 'card')}` : ''}</Button></div>
       </form> }}/>}
+    </div><DetailSheetResizeHandle resize={addResize} label="Resize form width"/>
     </DialogContent></Dialog>
 
-    <Dialog open={listOpen} onOpenChange={setListOpen}><DialogContent className="collections-dialog collections-list-dialog">
+    <Dialog open={listOpen} onOpenChange={setListOpen}><DialogContent ref={addResize.sheet} style={addResize.style} className="collections-dialog collections-list-dialog"><div className="collections-list-scroll">
       <DialogTitle>{listInto === 'new' ? 'New collection from characters/words' : 'Load characters/words'}</DialogTitle>
       <DialogDescription>Type or paste Hanzi, one entry per line, or choose a .txt or .csv file (only its first column is read). Each line becomes a card with exactly that written form{listInto === 'new' ? ', in a new collection.' : ', added to the collection you choose.'}</DialogDescription>
       <form className="collections-dialog-form collections-load-form" onSubmit={event => { event.preventDefault(); loadList(); }}>
@@ -478,6 +482,7 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
         </fieldset>}
         <div className="collections-dialog-actions"><Button type="button" variant="outline" onClick={() => setListOpen(false)}>Cancel</Button><Button type="submit" disabled={!listResolved?.items.length}>{listInto === 'new' ? 'Create collection' : 'Add to collection'}{listResolved?.items.length ? ` · ${plural(listResolved.items.length, 'card')}` : ''}</Button></div>
       </form>
+    </div><DetailSheetResizeHandle resize={addResize} label="Resize form width"/>
     </DialogContent></Dialog>
 
     <Dialog open={Boolean(conflict && importTarget(bookmarkCollections, conflict.name))} onOpenChange={open => { if (!open) setPending(rest => rest.slice(1)); }}><DialogContent className="collections-dialog">
