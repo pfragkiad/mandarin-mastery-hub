@@ -293,7 +293,7 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
   // Wait for the real catalogue and all vocabulary parts, not a timed delay or the
   // summary seed: otherwise word rows prepend themselves to an already visible card.
   if (vocabularyReady === false || !catalogVersion) return <div className="lesson-hint-body" aria-busy="true">
-    <CloseButton className="lesson-hint-close" onClick={onClose}/>
+    <div className="lesson-hint-toolbar"><CloseButton className="lesson-hint-close" onClick={onClose}/></div>
     <div className="section-placeholder" role="status">
       <span className="sr-only">Loading hint…</span>
       <div className="lesson-hint-head section-placeholder-row" aria-hidden="true">
@@ -306,7 +306,14 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
     </div>
   </div>;
   return <div className="lesson-hint-body">
-    <CloseButton className="lesson-hint-close" onClick={onClose}/>
+    {/* Shared actions and dismissal share one centre line above the hint content. */}
+    <div className="lesson-hint-toolbar">
+      <HintRecordActions hanzi={actionHanzi} destination={actionGlyph?.search}
+        onNavigate={() => { if (!currentGlyph) rememberReturn(); onClose(); }}
+        onCurrentAction={currentGlyph ? switchCurrent : undefined}
+        internetSearch={!hasCurrent && preferences.cardExamplesLinks === true ? externalExampleSources(actionHanzi)[0] : undefined}/>
+      <CloseButton className="lesson-hint-close" onClick={onClose}/>
+    </div>
     <div className="lesson-hint-head">
       {/* The glyph wears its record's identity ink (record-ink.ts), the same as its library card:
           八 is gold whichever record the popup describes. */}
@@ -425,12 +432,6 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
         </DetailExampleReference>;
       })}
     </div>
-    {/* Shared footer preserves the originating page. Strokes never have a quick card. */}
-    <div className="detail-reference-row">
-      <HintRecordActions hanzi={actionHanzi} destination={actionGlyph?.search}
-        onNavigate={() => { if (!currentGlyph) rememberReturn(); onClose(); }}
-        onCurrentAction={currentGlyph ? switchCurrent : undefined}
-        internetSearch={!hasCurrent && preferences.cardExamplesLinks === true ? externalExampleSources(actionHanzi)[0] : undefined}/>
-    </div>
+
   </div>;
 }
