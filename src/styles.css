@@ -7794,6 +7794,8 @@ html:root .collections-export-dialog { width: 440px; max-width: calc(100% - 32px
 .collections-export-box { border: 1px solid var(--border); border-radius: var(--control-radius); overflow: hidden; }
 .collections-export-row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px; align-items: center; min-height: 40px; padding: 10px 12px; }
 .collections-export-row label { font-size: 12px; font-weight: 600; cursor: pointer; }
+/* Shared Checkbox behavior, with square list-selection corners rather than button rounding. */
+html:root .collections-export-row [role='checkbox'] { border-radius: 4px; width: 18px; height: 18px; box-shadow: none; }
 .collections-export-row .collections-list-count { font-size: 10px; }
 .collections-export-row.is-selected { background: color-mix(in oklab, var(--primary) 8%, var(--background)); }
 .collections-export-select-all { border-bottom: 1px solid var(--border); }
@@ -7805,6 +7807,9 @@ html:root .collections-export-dialog { width: 440px; max-width: calc(100% - 32px
 .collections-export-format { display: flex; align-items: flex-start; gap: 8px; padding: 12px 10px; border: 1px solid var(--border); border-radius: var(--control-radius); cursor: pointer; }
 .collections-export-format.is-selected { border-color: color-mix(in oklab, var(--primary) 55%, var(--border)); background: color-mix(in oklab, var(--primary) 6%, var(--background)); }
 .collections-export-format > button { flex-shrink: 0; margin-top: 1px; }
+/* Leave visible space between the radio ring and its selected dot, as in the mockup. */
+html:root .collections-export-format [role='radio'] { display: grid; place-items: center; width: 18px; height: 18px; border-radius: 50%; box-shadow: none; }
+html:root .collections-export-format [role='radio'] svg { width: 10px; height: 10px; }
 .collections-export-format strong { display: block; font-size: 12px; }
 .collections-export-format small { display: block; margin-top: 4px; font-size: 11px; line-height: 1.4; color: var(--muted-foreground); }
 .collections-export-filename { display: flex; gap: 6px; align-items: center; color: var(--muted-foreground); min-width: 0; }

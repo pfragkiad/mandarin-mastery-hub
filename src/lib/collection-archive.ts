@@ -3,6 +3,11 @@ import { COLLECTION_FILE_FORMAT, COLLECTION_FILE_MAX_BYTES, COLLECTION_FILE_VERS
 
 export const COMPILATION_FORMAT = 'mandarin-tutor-compilation';
 export const COMPILATION_FILENAME = 'mandarin-tutor-compilation.json';
+/** Local calendar date matches the date learners see when naming their backup. */
+export function compilationFilename(zipped = false, date = new Date()): string {
+  const day = [date.getFullYear(), String(date.getMonth() + 1).padStart(2, '0'), String(date.getDate()).padStart(2, '0')].join('-');
+  return `collections-${day}.${zipped ? 'zip' : 'json'}`;
+}
 export type CompilationCollection = { name: string; items: CollectionFileItem[] };
 export type ParsedCompilation = { ok: true; collections: CompilationCollection[] } | { ok: false; error: string };
 
@@ -16,8 +21,8 @@ export function compilationText(collections: readonly BookmarkCollection[], desc
 }
 
 /** Synchronous compression retains the download button's browser gesture. */
-export function collectionArchive(text: string): Uint8Array<ArrayBuffer> {
-  return new Uint8Array(zipSync({ [COMPILATION_FILENAME]: strToU8(text) }));
+export function collectionArchive(text: string, filename = COMPILATION_FILENAME): Uint8Array<ArrayBuffer> {
+  return new Uint8Array(zipSync({ [filename]: strToU8(text) }));
 }
 
 /** Compilation-only contract: reject old single-collection files, not reinterpret them. */

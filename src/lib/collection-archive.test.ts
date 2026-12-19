@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { strFromU8, strToU8, unzipSync, zipSync } from 'fflate';
-import { collectionArchive, compilationText, COMPILATION_FILENAME, parseCompilation, readCompilation } from './collection-archive';
+import { collectionArchive, compilationFilename, compilationText, COMPILATION_FILENAME, parseCompilation, readCompilation } from './collection-archive';
 import { collectionFile, createCollection, restoreCollections, toggleCollectionItem, COLLECTION_FILE_MAX_BYTES } from './collections';
 
 const NOW = '2026-12-19T08:50:00.000Z';
@@ -8,6 +8,15 @@ const fixtures = () => toggleCollectionItem(createCollection(restoreCollections(
 const describeItem = (id: string) => id === 'Characters:木' ? { kind: 'Characters', hanzi: '木' } : undefined;
 
 describe('compilation export/import', () => {
+  it('names JSON and ZIP backups with a zero-padded local yyyy-MM-dd date', () => {
+    const day = new Date(2026, 0, 9, 23, 30);
+    expect(compilationFilename(false, day)).toBe('collections-2026-01-09.json');
+    expect(compilationFilename(true, day)).toBe('collections-2026-01-09.zip');
+  });
+  it('keeps the dated JSON filename inside the ZIP', () => {
+    const filename = compilationFilename(false, new Date(2026, 11, 19));
+    expect(Object.keys(unzipSync(collectionArchive(compilationText(fixtures(), describeItem, NOW), filename)))).toEqual(['collections-2026-12-19.json']);
+  });
   it('keeps all collections including empty Default in one JSON document', () => {
     const parsed = parseCompilation(compilationText(fixtures(), describeItem, NOW));
     expect(parsed).toEqual({ ok: true, collections: [

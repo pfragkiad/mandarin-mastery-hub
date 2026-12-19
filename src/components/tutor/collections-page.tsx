@@ -15,7 +15,7 @@ import { Dialog, DialogContent, DialogDescription, DialogTitle } from '@/compone
 import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle } from '@/components/ui/alert-dialog';
 import { COLLECTION_FILE_MAX_BYTES, DEFAULT_COLLECTION_ID, importTarget, uniqueCollectionName, type BookmarkCollection, type CollectionFileItem, type CollectionItemInfo, type ImportMode } from '@/lib/collections';
 import { deliverFile } from '@/lib/download-file';
-import { collectionArchive, compilationText, COMPILATION_FILENAME, readCompilation } from '@/lib/collection-archive';
+import { collectionArchive, compilationFilename, compilationText, readCompilation } from '@/lib/collection-archive';
 import { libraryEntries, savedGlyphEntry, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
 import { HANZI_LIST_MODES, parseHanziList, resolveHanziList, type HanziListKind, type HanziListMode } from '@/lib/hanzi-list';
 import { loadIdioms } from '@/lib/idioms';
@@ -91,6 +91,7 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
   const [exportIds, setExportIds] = useState<string[]>([]);
   const [exportZip, setExportZip] = useState(false);
   const [exportFilter, setExportFilter] = useState('');
+  const [exportDate, setExportDate] = useState<Date | null>(null);
   // One shared paste/file form: the sidebar entry fixes creation versus adding; only adding chooses a destination.
   const listInput = useRef<HTMLInputElement>(null);
   const [listOpen, setListOpen] = useState(false);
@@ -202,15 +203,16 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
     if (!collections.length) return;
     try {
       const text = compilationText(collections, describe);
-      const blob = new Blob([zipped ? collectionArchive(text) : text], { type: zipped ? 'application/zip' : 'application/json' });
-      void deliverFile(blob, zipped ? 'mandarin-tutor-compilation.zip' : COMPILATION_FILENAME).then(() => {
+      const date = exportOpen && exportDate ? exportDate : new Date();
+      const blob = new Blob([zipped ? collectionArchive(text, compilationFilename(false, date)) : text], { type: zipped ? 'application/zip' : 'application/json' });
+      void deliverFile(blob, compilationFilename(zipped, date)).then(() => {
         setStatus({ tone: 'ok', lines: [`Exported ${plural(collections.length, 'collection')} in one compilation${zipped ? ' ZIP' : ' JSON'} file.`] });
         setExportOpen(false);
       }).catch(() => setStatus({ tone: 'error', lines: ['Could not export collections. Please try again.'] }));
     } catch { setStatus({ tone: 'error', lines: ['Could not export collections. Please try again.'] }); }
   };
   const exportOne = (collection: BookmarkCollection) => exportCollections([collection], false);
-  const exportAll = () => { setExportIds(bookmarkCollections.map(collection => collection.id)); setExportZip(false); setExportFilter(''); setExportOpen(true); };
+  const exportAll = () => { setExportDate(new Date()); setExportIds(bookmarkCollections.map(collection => collection.id)); setExportZip(false); setExportFilter(''); setExportOpen(true); };
   const exportSelected = bookmarkCollections.filter(collection => exportIds.includes(collection.id));
   const exportItemCount = exportSelected.reduce((count, collection) => count + collection.itemIds.length, 0);
   // Name filtering only narrows the checklist; hidden selections remain in the compilation.
@@ -425,7 +427,7 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
           <label className={`collections-export-format${!exportZip ? ' is-selected' : ''}`} htmlFor="export-json"><RadioGroupItem id="export-json" value="json"/><span><strong>JSON</strong><small>One .json file you can open or edit</small></span></label>
           <label className={`collections-export-format${exportZip ? ' is-selected' : ''}`} htmlFor="export-zip"><RadioGroupItem id="export-zip" value="zip"/><span><strong>ZIP</strong><small>The same .json, compressed to share</small></span></label>
         </RadioGroup>
-        <div className="collections-export-filename"><FileText size={13} aria-hidden="true"/><code>{exportZip ? 'mandarin-tutor-compilation.zip' : COMPILATION_FILENAME}</code></div>
+        <div className="collections-export-filename"><FileText size={13} aria-hidden="true"/><code>{exportDate ? compilationFilename(exportZip, exportDate) : ''}</code></div>
       </section>
       <div className="collections-dialog-actions collections-export-actions"><Button variant="outline" onClick={() => setExportOpen(false)}>Cancel</Button><Button disabled={!exportSelected.length} onClick={() => exportCollections(exportSelected, exportZip)}><Download aria-hidden="true"/>Export {plural(exportSelected.length, 'collection')} · {plural(exportItemCount, 'item')}</Button></div>
     </DialogContent></Dialog>
