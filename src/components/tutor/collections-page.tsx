@@ -295,7 +295,7 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
   </section>;
 
   return <div className="page-enter library-page collections-page">
-    <div className="page-heading library-heading has-heading-mark"><div><div className="eyebrow">SAVE · GROUP · SHARE</div><h1>Collections</h1></div>{/* Decorative title mark, as on Glyphs (汉字). */}<span className="heading-hanzi" lang="zh-CN" aria-hidden="true">收藏<span>shōu cáng</span></span></div>
+    <div className="page-heading library-heading has-heading-mark"><div><div className="eyebrow">SAVE · GROUP · SHARE</div><h1>Collections</h1><p>Organise your saved cards into collections. Together, they form your workspace—import, merge or export it as one file.</p></div>{/* Decorative title mark, as on Glyphs (汉字). */}<span className="heading-hanzi" lang="zh-CN" aria-hidden="true">收藏<span>shōu cáng</span></span></div>
       <input ref={fileInput} type="file" accept="application/json,application/zip,.json,.zip" hidden aria-label="Workspace file to import" onChange={event => { void readFiles(event.target.files); }}/>
 
     {status && <div className={`collections-status${status.tone === 'error' ? ' is-error' : ''}`} role={status.tone === 'error' ? 'alert' : 'status'}>{status.lines.map((line, index) => <p key={index}>{line}</p>)}</div>}
