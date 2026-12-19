@@ -1611,3 +1611,6 @@
 - [x] Group identical displayed glyph translations once above independently linked role/rank rows; keep words separate and preserve readings/audio and related-character pairs.
 - [x] Restore Trace, Recall, Decomposition and Etymology with visible labels in a fixed two-by-two footer; preserve exact glyph-detail destinations.
 - [x] Browser-verified shared/different translations at 1280/390px, containing-word audio controls, exact action links, footer geometry and Close/Escape; all 51 focused tests passed.
+
+# Hint translation wrapping
+- [x] Allow two- and three-line hint translations without forced wide cards or truncated text; browser-verified complete 亻 and 的 translations and count badges at 1280/390px.

@@ -5036,13 +5036,13 @@ html:root .lesson-hints-toggle.is-toolbar strong { font-size: var(--ui-control-s
    own scale: the head glyph (.lesson-hint-glyph) and each row's glyph marker
    (.lesson-hint-word-hanzi) are untouched by this token. */
 .lesson-hint-card { --hint-text-size: 13px; --hint-text-line: 1.45; }
-.lesson-hint-card.lesson-hint-card { width: max-content; min-width: min(320px, calc(100vw - 24px)); max-width: min(480px, calc(100vw - 24px)); padding: 0; border-radius: var(--form-radius); border: 1px solid color-mix(in oklab, var(--border) 80%, var(--primary) 20%); background: var(--card); box-shadow: var(--shadow-popover); outline: none; }
+.lesson-hint-card.lesson-hint-card { width: min(400px, calc(100vw - 24px)); min-width: min(320px, calc(100vw - 24px)); max-width: min(480px, calc(100vw - 24px)); padding: 0; border-radius: var(--form-radius); border: 1px solid color-mix(in oklab, var(--border) 80%, var(--primary) 20%); background: var(--card); box-shadow: var(--shadow-popover); outline: none; }
 .lesson-hint-body { position: relative; display: flex; flex-direction: column; gap: 12px; padding: 16px; }
 .lesson-hint-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 /* The shared quick card groups translations, not records: each role retains its link. */
 .lesson-hint-header { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 12px; }
 .lesson-hint-translation-group { overflow: hidden; border-radius: var(--control-radius); background: var(--secondary); }
-.lesson-hint-group-meaning { padding: 12px; font-size: var(--hint-text-size); line-height: var(--hint-text-line); font-weight: 600; }
+.lesson-hint-group-meaning { padding: 12px; font-size: var(--hint-text-size); line-height: var(--hint-text-line); font-weight: 600; white-space: normal; overflow-wrap: anywhere; }
 .lesson-hint-group-meaning > .more-readings-badge { margin-left: 6px; vertical-align: middle; }
 .lesson-hint-translation-group .lesson-hint-role { border-radius: 0; background: transparent; border-top: 1px solid var(--border); }
 /* The final role's outline follows the group's corners instead of being clipped square. */
