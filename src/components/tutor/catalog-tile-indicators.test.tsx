@@ -37,6 +37,23 @@ const radical = (index: number) => {
 describe('Radical grid card badges', () => {
   // Every Kangxi family has at least one character in the catalogue, so the "In a character"
   // badge said nothing on radical cards (owner choice) while the breakdown badge stays.
+  it.each([undefined, <span key="start">Radicals</span>])('uses a click-only radical stamp in library and Start cards (header=%s)', async header => {
+    const entry = radical(65);
+    const select = vi.fn();
+    render(<TooltipProvider><WorkspaceProvider><CatalogTile entry={entry} kind="Radicals" selected={false} onSelect={select} {...(header ? { header } : {})}/></WorkspaceProvider></TooltipProvider>);
+    const stamp = await screen.findByRole('button', { name: /^Radical #65$/ });
+    fireEvent.pointerMove(stamp);
+    expect(screen.queryByRole('dialog')).toBeNull();
+    fireEvent.click(stamp);
+    expect(await screen.findByRole('dialog')).toHaveTextContent('Radical #65');
+    expect(select).not.toHaveBeenCalled();
+    fireEvent.keyDown(screen.getByRole('dialog'), { key: 'Escape' });
+    await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull());
+    fireEvent.keyDown(stamp, { key: 'Enter' });
+    expect(await screen.findByRole('dialog')).toHaveTextContent('This character is itself a dictionary radical.');
+    expect(select).not.toHaveBeenCalled();
+  });
+
   it('shows no "In a character" badge on a radical family card', async () => {
     await shown(radical(85), 'Radicals');
     expect(screen.queryByLabelText('In a character available')).toBeNull();
