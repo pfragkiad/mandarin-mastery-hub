@@ -987,7 +987,14 @@ html:root .decomposition-trees > p.enrichment-expression > small { font-size: va
 /* Shared row gaps apply to both siblings and parent/child rows, without
    accumulating nested margins. Vocabulary word groups keep their own layout. */
 .decomposition-tree:not(.vocabulary-parts), .decomposition-tree ul, .decomposition-tree:not(.vocabulary-parts) li { display: flex; flex-direction: column; gap: var(--record-tile-gap); }
-.decomposition-tree ul { list-style: none; margin: 0 0 0 2px; padding: 0 0 0 10px; border-left: 1px solid var(--border); }
+/* Each nested row gets a rounded elbow, like a reply thread. Separate rails continue
+   past earlier siblings but stop at the last row's centre, even when its text wraps.
+   Only nested breakdown rows receive connectors; flat word/phrase lists stay untouched. */
+.decomposition-tree ul { list-style: none; margin: 0 0 0 2px; padding: 0 0 0 22px; border-left: 0; }
+.decomposition-tree ul > li { position: relative; }
+.decomposition-tree ul > li:not(:last-child)::before { content: ''; position: absolute; left: -22px; top: calc(-1 * var(--record-tile-gap)); bottom: calc(-1 * var(--record-tile-gap)); border-left: 1px solid var(--border); pointer-events: none; }
+.decomposition-tree ul > li > .decomposition-node { position: relative; }
+.decomposition-tree ul > li > .decomposition-node::before { content: ''; position: absolute; left: -22px; top: calc(-1 * var(--record-tile-gap)); width: 16px; height: calc(50% + var(--record-tile-gap)); border-left: 1px solid var(--border); border-bottom: 1px solid var(--border); border-bottom-left-radius: 12px; pointer-events: none; }
 /* Position labels share one right-aligned column so the outline icon or glyph sits a uniform,
    short distance to the right of every label (root, top, bottom, stroke numbers). */
 .decomposition-node { display: flex; align-items: center; gap: 10px; min-height: 46px; }
