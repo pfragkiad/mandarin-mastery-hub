@@ -41,15 +41,15 @@ const pinyinSoundPages = [
   { key: 'tone-pairs', label: 'Tone pairs', to: '/pinyin/tone-pairs', icon: AudioWaveform },
   { key: 'tone-changes', label: 'Tone changes', to: '/pinyin/tone-changes', icon: ArrowRightLeft },
 ] as const;
-const navSections: { label: string | null; items: NavItem[] }[] = [
+const navSections: { label: string | null; divided?: boolean; items: NavItem[] }[] = [
   { label: null, items: [{ key: 'start', to: '/', name: 'Start', icon: LayoutGrid }] },
   { label: 'Learn', items: [{ key: 'glyphs', to: '/characters', name: 'Glyphs', icon: Library }, { key: 'vocabulary', to: '/vocabulary', name: 'Vocabulary', icon: BookOpen }, { key: 'lessons', to: '/lessons', name: 'Lessons', icon: BookText }, { key: 'pinyin', to: '/pinyin', name: 'Pinyin sounds', icon: AudioLines }] },
   { label: 'Games', items: [
     { key: 'hanzi-games', to: HANZI_GAMES[0]!.to, name: 'Hanzi games', icon: HanziIcon, games: HANZI_GAMES },
     { key: 'pinyin-games', to: PINYIN_GAMES[0]!.to, name: 'Pinyin games', icon: PinyinGamesIcon, games: PINYIN_GAMES },
-    // Bookmark collections (import, export, custom lists) sit beside the games that play them.
-    { key: 'collections', to: '/collections', name: 'Collections', icon: Bookmark },
   ] },
+  // Collections manages the workspace, independently of the games that use it.
+  { label: null, divided: true, items: [{ key: 'collections', to: '/collections', name: 'Collections', icon: Bookmark }] },
 ];
 const navigation = navSections.flatMap(section => section.items);
 // Preferences lives in the menu's bottom row (beside the shrink/expand button, under
@@ -173,7 +173,8 @@ export function TutorShell({ children }: { children: React.ReactNode }) {
         <CloseButton ref={drawerCloseRef} className="drawer-close" aria-label="Close menu" onClick={() => setMobileOpen(false)}/></div>
       {/* Full menu and drawer: sub-items visible, indented (folded for non-current items only when the list would scroll). Icon strip: main
           icons only, sub-items in a labelled flyout (nav-group.tsx). */}
-      <nav aria-label="Main navigation" ref={navRef}>{navSections.map(section => <div key={section.label ?? 'start'} className="nav-section" role="group" aria-label={section.label ?? undefined}>
+      <nav aria-label="Main navigation" ref={navRef}>{navSections.map(section => <div key={section.label ?? section.items[0]!.key} className="nav-section" role="group" aria-label={section.label ?? undefined}>
+        {section.divided && <span className="nav-sub-divider" aria-hidden="true"/>}
         {section.label && <span className="nav-section-label">{section.label}</span>}
         {section.items.map(n => {
         const subs: NavSub[] | null = n.to === '/characters' ? [...characterSections.map(k => ({ key: k, label: k, to: n.to, search: k === 'Characters' ? {} : { tab: k }, active: path !== '/finder' && k === (charactersTab ?? 'Characters'), icon: sectionIcons[k], cls: 'nav-sub-tab' })), { key: finderSection.key, label: finderSection.label, to: finderSection.to, active: path === '/finder', icon: sectionIcons[finderSection.label], cls: 'nav-sub-tab', divided: true }]
