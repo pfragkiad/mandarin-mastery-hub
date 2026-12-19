@@ -1,3 +1,4 @@
+import { HintPill } from './click-hint';
 import { CopyHanzi } from './copy-hanzi';
 import { TileStampHint } from './tile-stamp-hint';
 import { glyphRadicalLinks } from '@/lib/glyph-presentation';
@@ -331,8 +332,8 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
             : <span className="lesson-hint-pinyin"><span className="pinyin">{hint.pinyin}</span><GlyphReadingSpeaker spoken={hint.spoken} reading={hint.pinyin} variant="example"/></span>)
             : hint?.componentName ? <span className="lesson-hint-pinyin"><span className="pinyin">Name · {hint.componentName}</span></span> : null}
         {(traditional || radicalNumbers.length > 0) && <span className="lesson-hint-pills">
-          {traditional && <span className="lesson-hint-pill is-traditional">Traditional</span>}
-          {radicalNumbers.map(number => <span key={number} className="lesson-hint-pill is-radical">Radical #{number}</span>)}
+          {traditional && <HintPill className="lesson-hint-pill is-traditional" title="Traditional-form record">Traditional</HintPill>}
+          {radicalNumbers.map(number => <HintPill key={number} className="lesson-hint-pill is-radical" title={`Kangxi radical #${number}`}>Radical #{number}</HintPill>)}
         </span>}
         </span>
         {!hint && <p className="lesson-hint-meaning is-absent">{catalogVersion ? 'No Glyphs card for this character yet.' : 'Loading…'}</p>}

@@ -5614,8 +5614,10 @@ html:root .card-rail-bookmark svg { width: 18px; height: 18px; }
    speaker (.tile-speaker), never the muted grey of a disabled control. */
 .finder-hit-glyph-open { position: relative; width: auto; flex: none; margin-bottom: 10px; }
 html:root .finder-hit-glyph-open > .tile-copy { --tile-copy-size: 22px; --tile-copy-hit-area: 9px; }
-/* Quick-card target: the shared white hint frame sits just inside the match square, as in breakdown boxes. */
-.finder-hit-glyph-open.lesson-hint-char::before { inset: 3px; width: auto; height: auto; transform: none; }
+/* Outline-based Finder tiles keep their recorded drawings; only the hint overlay
+   uses the same smaller, centred glyph-relative square as other tile targets. */
+.finder-hit-glyph-open.lesson-hint-char { font-size: 68px; }
+.finder-hit-glyph-open.lesson-hint-char::before { inset: 50% auto auto 50%; width: var(--glyph-hint-frame-size); height: var(--glyph-hint-frame-size); transform: translate(-50%, -50%); }
 .finder-hit-text { margin-top: 6px; }
 .finder-hit-similar { position: absolute; display: inline-flex; align-items: center; justify-content: center; padding: 0; border: 1px solid transparent; border-radius: var(--control-radius); background: none; color: var(--foreground); cursor: pointer; outline-offset: 1px; transition: border-color .2s, color .2s; }
 .finder-hit-similar:is(:hover, :focus-visible) { border-color: var(--card-ink, var(--primary)); color: var(--card-ink, var(--primary)); }
@@ -6953,9 +6955,10 @@ html .stroke-progress-meaning > .glyph-usage-meaning { grid-area: 1 / 1; min-wid
 /* Menu cards: one short line of translation. */
 html .stroke-progress-meaning.is-brief > .glyph-usage-meaning { font-size: var(--small-card-meaning-size); font-weight: var(--small-card-meaning-weight); line-height: var(--small-card-meaning-line); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .stroke-progress-meaning.is-brief { margin: 0; }
-/* The picture box as the quick-card target: its hover frame hugs the box itself. */
-.stroke-progress-picture.lesson-hint-char { border-radius: var(--form-radius); }
-.stroke-progress-picture.lesson-hint-char::before { inset: -1px; width: auto; height: auto; transform: none; border-radius: inherit; }
+/* Progress pictures preserve their recorded ink and outer square; their quick-card
+   overlay uses the same smaller glyph-relative frame, not the whole picture border. */
+.stroke-progress-picture.lesson-hint-char { border-radius: var(--form-radius); font-size: 38px; }
+.stroke-progress-picture.lesson-hint-char::before { inset: 50% auto auto 50%; width: var(--glyph-hint-frame-size); height: var(--glyph-hint-frame-size); transform: translate(-50%, -50%); border-radius: inherit; }
 .glyph-parent-card.is-masked .small-card-masked-glyph { pointer-events: none; user-select: none; }
 .glyph-parent-card.is-masked .small-card-masked-glyph > .is-blurred { display: inline-block; filter: blur(.37em) opacity(.75); }
 /* Drop-down arrow: right edge, vertically centred like the small card's own arrow. */
@@ -7283,6 +7286,7 @@ html:root .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-p
   aspect-ratio: 1;
   align-self: start;
 }
+html:root .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-picture.lesson-hint-char { font-size: calc(var(--practice-fitted-picture, var(--practice-progress-picture)) * .77); }
 html:root .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-picture .word-strip-glyph {
   font-size: calc(var(--practice-fitted-picture, var(--practice-progress-picture)) * .77);
 }
@@ -8088,6 +8092,7 @@ html:root .finder-hits-list .finder-hit-rank { position: static; grid-column: 1;
 html:root .finder-hits-list .finder-hit-glyph-open { grid-column: 2; grid-row: 1; }
 html:root .finder-hits-list .finder-hit-glyph { width: 64px; height: 64px; }
 html:root .finder-hits-list .finder-hit-glyph strong { font-size: 42px; }
+html:root .finder-hits-list .finder-hit-glyph-open.lesson-hint-char { font-size: 42px; }
 html:root .finder-hits-list .finder-hit-score { position: static; transform: none; grid-column: 4; grid-row: 1; text-align: center; }
 html:root .finder-hits-list .finder-hit-similar { position: static; grid-column: 5; grid-row: 1; }
 html:root .finder-hits-list .finder-hit-text { grid-column: 3; grid-row: 1; display: grid; grid-template-columns: minmax(80px, .4fr) minmax(0, 1fr) 100px; gap: 12px; margin: 0; text-align: left; }

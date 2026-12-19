@@ -16,6 +16,7 @@ import { DetailExampleReference } from './detail-example-reference';
 import { wordTileFit } from './word-card';
 import { SoundExampleGlyph } from './sound-example-glyph';
 import { CopyHanzi } from './copy-hanzi';
+import { TileStampHint } from './tile-stamp-hint';
 import { ExamplePronunciation } from './example-pronunciation';
 import { SmallGridMeaning } from './small-grid-meaning';
 import { toSentenceWord } from './use-sentence-words';
@@ -63,7 +64,7 @@ export function WordSmallCard({ word, lessonText, sameLabel, footer, tab = 'word
     </>} link={word && <Link to="/vocabulary" search={{ tab, word: word.id }} resetScroll={false} className="detail-arrow-link small-card-target" title={hint} aria-label={hint}><ChevronRight aria-hidden="true"/></Link>}/>}
     <DetailExampleReference>
       <span className={`pinyin-character-glyphs word-example-glyphs${lessonText ? ' lesson-hanzi' : ''}`} style={wordTileFit(hanzi).style}>
-        {Array.from(hanzi).map((glyph, index) => own && word ? <SoundExampleGlyph key={index} glyph={glyph} word={own} className={traditional} fallback={<Button asChild variant="ghost" className={`decomposition-glyph ${traditional}`}><Link to="/vocabulary" search={{ tab, word: word.id }} resetScroll={false} title={hint}><strong lang="zh-CN">{glyph}</strong></Link></Button>}/> : <span key={index} className="decomposition-glyph"><strong lang="zh-CN">{glyph}</strong></span>)}
+        {Array.from(hanzi).map((glyph, index) => own && word ? <SoundExampleGlyph key={index} glyph={glyph} word={own} className={traditional} fallback={<Button asChild variant="ghost" className={`decomposition-glyph ${traditional}`}><Link to="/vocabulary" search={{ tab, word: word.id }} resetScroll={false} title={hint}><strong lang="zh-CN">{glyph}</strong><TileStampHint glyph={glyph} traditional={Boolean(traditional)}/></Link></Button>}/> : <span key={index} className="decomposition-glyph"><strong lang="zh-CN">{glyph}</strong></span>)}
         <CopyHanzi text={hanzi}/>
       </span>
       <span className="glyph-usage-facts">

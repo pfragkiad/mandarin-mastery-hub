@@ -226,7 +226,7 @@ function DecompositionNodeRow({ node, owner, scope, identified, standIns, path }
                 <div className="lesson-hint-reading">
                   <span className="lesson-hint-reading-row">
                     {shared.pinyin && <span className="lesson-hint-pinyin"><span className="pinyin">{shared.pinyin}</span>{spoken && <NodeAudio glyph={node.glyph} spoken={spoken} reading={reading} recording={Boolean(recording)} available={available}/>}</span>}
-                    <span className="lesson-hint-pills"><span className="lesson-hint-pill is-radical" title={radicalTitle}>Radical #{radical.number}</span></span>
+                    <span className="lesson-hint-pills"><HintPill className="lesson-hint-pill is-radical" title={radicalTitle ?? `Kangxi radical #${radical.number}`}>Radical #{radical.number}</HintPill></span>
                   </span>
                 </div>
               </div>

@@ -289,7 +289,7 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource, gues
     // Keep the existing identity precedence; dictionary assignments use only the
     // exact sourced form's links, never a decomposition or look-alike match.
     if (factRadicals.length) return <RadicalIdentityCards radicals={factRadicals}/>;
-    return (info.canonicalRadical?.number ?? kangxiNumber) ? <span className="word-hsk-id radical-tag">Radical #{kangxiNumber}</span> : null;
+    return (info.canonicalRadical?.number ?? kangxiNumber) ? <HintPill className="word-hsk-id radical-tag" title={`Kangxi radical #${kangxiNumber}`}>Radical #{kangxiNumber}</HintPill> : null;
   })();
   const strokeNameFact = (() => {
     if (kind !== 'Strokes') return null;

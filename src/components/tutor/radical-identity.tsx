@@ -1,3 +1,4 @@
+import { HintPill } from './click-hint';
 import { glyphRadicalLinks } from '@/lib/glyph-presentation';
 import { TileStampHint } from './tile-stamp-hint';
 import { SourceInfo } from '@/components/tutor/source-info';
@@ -80,6 +81,6 @@ export function RadicalIdentityCards({ radicals, details = {} }: {
     const record = glyphIndex()[radical.glyph];
     const meaning = record?.meaning ? stripKangxiLabel(cardMeaning(radical.glyph, record.pinyin, record.meaning, record.kind)) : undefined;
     const detail = details[radical.glyph];
-    return <DecompositionGlyphFact key={radical.id} glyph={radical.glyph} ink="is-radical" label={`Kangxi radical ${radical.number} · ${openDetailsHint(radical.glyph, 'Radicals')}`} badge={<span className="word-hsk-id radical-tag">Radical #{radical.number}</span>} context={detail?.context} pronunciationLabel={detail?.pronunciationLabel} {...(meaning ? { meaning } : {})}/>;
+    return <DecompositionGlyphFact key={radical.id} glyph={radical.glyph} ink="is-radical" label={`Kangxi radical ${radical.number} · ${openDetailsHint(radical.glyph, 'Radicals')}`} badge={<HintPill className="word-hsk-id radical-tag" title={`Kangxi radical #${radical.number}`}>Radical #{radical.number}</HintPill>} context={detail?.context} pronunciationLabel={detail?.pronunciationLabel} {...(meaning ? { meaning } : {})}/>;
   })}</div>;
 }
