@@ -1082,7 +1082,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
           <p className="page-intro">{graphicalComponentsNote}</p>
           <DraftFilterForm historyScope="graphical-components" showCount={false} searchKey="q" applied={{ q: query }} active={Boolean(query)} count={graphicalItems.length} resetLabel="Reset" onApply={draft => set({ q: draft.q, page: 1, id: '' })} onClear={() => { set({ q: '', page: 1, id: '' }); return { q: '' }; }}>{({ draft, patch }) => <>
             <div className="search-field babelstone-search-field"><Search aria-hidden="true"/><input type="search" value={draft.q} onChange={e => patch({ q: e.target.value })} aria-label="Search graphical components" placeholder="Search #number, U+code, description or host character…"/></div>
-            <FilterWideningToggle active={showUnicode} onToggle={() => set({ unicode: showUnicode ? undefined : '1', page: 1, id: '' })} label={`Unicode parts${babelStone.loaded ? ` (+${babelStone.unicodeItems.length})` : ''}`} title="Include standard Unicode graphical parts that have no card in Standard components"/>
+            <FilterWideningToggle active={showUnicode} onToggle={() => set({ unicode: showUnicode ? undefined : '1', page: 1, id: '' })} label={`Unicode parts${babelStone.loaded ? ` (+${babelStone.unicodeItems.length})` : ''}`} title="Also show standard characters used as parts that have no card in Standard components"/>
           </>}</DraftFilterForm>
           <div className="catalog-workspace"><section className="catalog-results" aria-label="Graphical components results" aria-busy={!babelStone.loaded}>
             {graphicalItems.length > 0 && <CatalogPagination top innerRef={topPaginationRef} {...graphicalPaginationProps}/>}

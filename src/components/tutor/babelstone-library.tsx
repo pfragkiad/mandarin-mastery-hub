@@ -351,9 +351,9 @@ function GraphicalParentSection({ parents, backLabel, partId, part, combined = [
     </>}
     {parentEntries.length > 0
       ? <SentenceHints backLabel={backLabel}><ExpandableCharacterGrid key={active?.glyph ?? (onlyStandIns ? STAND_IN : onlyUnidentified ? UNIDENTIFIED : 'all')} cards={cards} initialCount={12} label="All characters containing this component" /></SentenceHints>
-      : <div className="empty-state"><Search/><p>No recorded catalogue characters contain this component in their direct-G breakdown.</p></div>}
+      : <div className="empty-state"><Search/><p>No characters in the library contain this component.</p></div>}
   </ExampleSection>
-  <ExampleSection id="component" label="In a component" icon={Puzzle} count={componentEntries.length} hint="Existing Components containing this exact graphical token in a recorded direct-G or Hanzi decomposition. Reference characters and suggested substitutions do not create matches.">
+  <ExampleSection id="component" label="In a component" icon={Puzzle} count={componentEntries.length} hint="Components that contain exactly this part. Look-alike shapes are not included.">
     <SentenceHints backLabel={backLabel}><ExpandableCharacterGrid cards={componentCards} initialCount={12} label="All components containing this graphical part"/></SentenceHints>
   </ExampleSection></ExampleTabs></>;
 }
@@ -418,7 +418,7 @@ export function UnicodeGraphicalDetail({ item }: { item: UnicodeGraphicalItem })
       category={<span className="practice-kind babelstone-id-pill">Component</span>}
       pill={<span className="word-hsk-id babelstone-id-pill">{unicodeGraphicalPillLabel(item.glyph)}</span>}
       metadataDetails={<dl className="catalog-facts">
-        <div><dt>Code point</dt><dd>{item.codePointLabel}</dd></div>
+        <div><dt>Unicode number</dt><dd>{item.codePointLabel}</dd></div>
         <div><dt>Frequency</dt><dd>{item.parents.length} {item.parents.length === 1 ? 'character' : 'characters'}</dd></div>
         <div><dt>Reference character (from usage)</dt><dd><SentenceHints backLabel={`Unicode ${item.codePointLabel}`}>
           <span className="babelstone-reference-line">{item.refChar ? <ReferenceCharTile char={item.refChar} charMap={charMap}/> : <span className="tile-absent">No reference character recorded</span>}</span>
