@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { Link } from '@tanstack/react-router';
-import { Bookmark, Copy, Download, FolderPlus, Layers, Merge, Pencil, Printer, Trash2, Upload, Eraser, CircleHelp, ListPlus, Library, MoreHorizontal, Search, FileText, ChevronDown } from 'lucide-react';
+import { Bookmark, Copy, Download, FolderPlus, Layers, Merge, Pencil, Printer, Trash2, Upload, Eraser, CircleHelp, ListPlus, Library, MoreHorizontal, Search, FileText, ChevronDown, Plus } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { DropdownMenu, DropdownMenuTrigger, DropdownMenuContent, DropdownMenuItem } from '@/components/ui/dropdown-menu';
+import { DropdownMenu, DropdownMenuTrigger, DropdownMenuContent, DropdownMenuItem, DropdownMenuLabel } from '@/components/ui/dropdown-menu';
 import { FilterSelect } from './filter-select';
 import { DetailSheetResizeHandle, useDetailSheetResize } from './detail-sheet';
 import { RecordLayoutToggle } from './library-tools';
@@ -91,6 +91,7 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
   const [exportIds, setExportIds] = useState<string[]>([]);
   const [exportZip, setExportZip] = useState(false);
   const [exportFilter, setExportFilter] = useState('');
+  const [collectionFilter, setCollectionFilter] = useState('');
   const [exportDate, setExportDate] = useState<Date | null>(null);
   // One shared paste/file form: the sidebar entry fixes creation versus adding; only adding chooses a destination.
   const listInput = useRef<HTMLInputElement>(null);
@@ -311,30 +312,34 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
     <div className="collections-layout">
       <aside className="collections-sidebar">
         <DropdownMenu><DropdownMenuTrigger asChild><Button variant="outline" className="collections-new"><FolderPlus aria-hidden="true"/>New collection<ChevronDown aria-hidden="true" className="collections-new-chevron"/></Button></DropdownMenuTrigger><DropdownMenuContent align="start" className="collections-new-menu">
-          <DropdownMenuItem onSelect={openCreate}><FolderPlus aria-hidden="true"/>Empty collection</DropdownMenuItem>
-          <DropdownMenuItem onSelect={() => openLibrary('new')}><Library aria-hidden="true"/>From library</DropdownMenuItem>
-          <DropdownMenuItem onSelect={() => openList('new')}><ListPlus aria-hidden="true"/>From pasted characters or words</DropdownMenuItem>
+          <DropdownMenuItem onSelect={openCreate}><FolderPlus aria-hidden="true"/><span className="collections-menu-copy"><strong>Empty collection</strong><small>Start blank, add words later</small></span></DropdownMenuItem>
+          <DropdownMenuItem onSelect={() => openLibrary('new')}><Library aria-hidden="true"/><span className="collections-menu-copy"><strong>From library</strong><small>Pick entries by course or filters</small></span></DropdownMenuItem>
+          <DropdownMenuItem onSelect={() => openList('new')}><ListPlus aria-hidden="true"/><span className="collections-menu-copy"><strong>From list of characters or words</strong><small>Paste a list or choose a file</small></span></DropdownMenuItem>
         </DropdownMenuContent></DropdownMenu>
-        <nav className="collections-list" aria-label="Collections"><h2 className="eyebrow">YOUR COLLECTIONS</h2>
-        {bookmarkCollections.map(collection => <Button key={collection.id} variant="ghost" className={`collections-list-item${collection.id === current.id ? ' is-current' : ''}`} aria-current={collection.id === current.id ? 'true' : undefined} onClick={() => onSelect(collection.id === DEFAULT_COLLECTION_ID ? undefined : collection.id)}>
+        {bookmarkCollections.length > 8 && <div className="search-field collections-sidebar-search"><Search aria-hidden="true"/><Input aria-label="Filter collections" placeholder={`Filter ${bookmarkCollections.length} collections`} value={collectionFilter} onChange={event => setCollectionFilter(event.target.value)}/></div>}
+        <nav className="collections-list" aria-label="Collections">
+        {bookmarkCollections.filter(collection => bookmarkCollections.length <= 8 || collection.name.toLocaleLowerCase().includes(collectionFilter.trim().toLocaleLowerCase())).map(collection => <Button key={collection.id} variant="ghost" className={`collections-list-item${collection.id === current.id ? ' is-current' : ''}`} aria-current={collection.id === current.id ? 'true' : undefined} onClick={() => onSelect(collection.id === DEFAULT_COLLECTION_ID ? undefined : collection.id)}>
           <Bookmark aria-hidden="true" className={collection.id === current.id ? 'bookmark-saved' : ''}/><span className="collections-list-name">{collection.name}</span><span className="collections-list-count">{collection.itemIds.length.toLocaleString('en-US')}</span>
         </Button>)}
         </nav>
-        <div className="collections-sidebar-group"><h2 className="eyebrow">ADD TO A COLLECTION</h2>
-          <Button variant="ghost" onClick={() => openLibrary('current')}><Library aria-hidden="true"/>From library</Button>
-          <Button variant="ghost" onClick={() => openList('current')}><ListPlus aria-hidden="true"/>From list of characters or words</Button>
+        <div className="collections-sidebar-footer"><div className="collections-sidebar-backup">
+          <Button variant="outline" onClick={() => fileInput.current?.click()} title="Import JSON / ZIP"><Upload aria-hidden="true"/>Import</Button>
+          <Button variant="outline" onClick={exportAll}><Download aria-hidden="true"/>Export all</Button>
         </div>
-        <div className="collections-sidebar-group"><h2 className="eyebrow">BACKUP</h2>
-          <Button variant="ghost" onClick={() => fileInput.current?.click()}><Upload aria-hidden="true"/>Import JSON / ZIP</Button>
-          <Button variant="ghost" onClick={exportAll}><Download aria-hidden="true"/>Export all</Button>
-        </div>
-        <p className="collections-storage-note">Collections live in this browser only. Export one to back it up or move it to another device.</p>
+        <p className="collections-storage-note">Stored in this browser only. Export to back up or move devices.</p></div>
       </aside>
 
       <div className="collections-preview">
         <div className="collections-preview-head">
           <div><h2>{current.name}</h2><p>{plural(current.itemIds.length, 'item')}</p></div>
           <div className="collections-preview-actions">
+            <DropdownMenu><DropdownMenuTrigger asChild><Button variant="outline" size="sm"><Plus aria-hidden="true"/>Add words<ChevronDown aria-hidden="true"/></Button></DropdownMenuTrigger>
+              <DropdownMenuContent align="start" className="collections-add-menu">
+                <DropdownMenuLabel className="collections-add-caption">Add to <strong>{current.name}</strong></DropdownMenuLabel>
+                <DropdownMenuItem onSelect={() => openLibrary('current')}><Library aria-hidden="true"/><span className="collections-menu-copy"><strong>From library</strong><small>Pick entries by course or filters</small></span></DropdownMenuItem>
+                <DropdownMenuItem onSelect={() => openList('current')}><ListPlus aria-hidden="true"/><span className="collections-menu-copy"><strong>From list of characters or words</strong><small>Paste a list or choose a file</small></span></DropdownMenuItem>
+              </DropdownMenuContent>
+            </DropdownMenu>
             {current.itemIds.length > 0 && <Button asChild size="sm"><Link to="/flashcards" search={{ category: 'Saved', ...(isDefault ? {} : { savedCollection: current.id }) }} title={`Practise “${current.name}” with flashcards`}><FlashcardsIcon/>Play Flashcards</Link></Button>}
             <Button variant="outline" size="sm" onClick={() => exportOne(current)}><Download aria-hidden="true"/>Export JSON</Button>
             <DropdownMenu><DropdownMenuTrigger asChild><Button variant="outline" size="icon" aria-label="Collection actions"><MoreHorizontal aria-hidden="true"/></Button></DropdownMenuTrigger>

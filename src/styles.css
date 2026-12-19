@@ -7748,30 +7748,36 @@ html:root .record-row-grid .record-row-forms-tiles:is(:hover, :focus-visible) { 
    moves above the preview once the two no longer fit side by side. */
 .collections-page { container: collections / inline-size; }
 /* Collection management stays in the sidebar; record actions and browsing stay above cards. */
-.collections-sidebar { display: grid; gap: 24px; min-width: 0; }
+.collections-sidebar { display: flex; flex-direction: column; gap: 16px; min-width: 0; height: min(720px, calc(100dvh - 220px)); min-height: 320px; position: sticky; top: 24px; }
 html:root .collections-new { width: 100%; }
 .collections-sidebar-group { display: grid; gap: 4px; }
 .collections-sidebar :is(h2.eyebrow) { font-size: 10px; margin: 0 4px 8px; }
 html:root .collections-sidebar-group > button { justify-content: flex-start; white-space: normal; height: auto; min-height: 40px; text-align: left; }
-.collections-storage-note { border-top: 1px solid var(--border); padding: 16px 4px 0; color: var(--muted-foreground); font-size: 12px; line-height: 1.5; }
+.collections-sidebar-footer { flex: none; margin-top: auto; border-top: 1px solid var(--border); padding-top: 16px; }
+.collections-sidebar-backup { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+html:root .collections-sidebar-backup > button { padding-inline: 8px; gap: 6px; font-size: 12px; }
+.collections-storage-note { padding: 10px 4px 0; color: var(--muted-foreground); font-size: 12px; line-height: 1.5; }
+.collections-sidebar-search { flex: none; width: 100%; min-width: 0; }
+.collections-sidebar-search input { width: 100%; min-width: 0; }
 .collections-browse-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin: 24px 0 18px; border-bottom: 1px solid var(--border); }
 .collections-card-tools { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; min-width: 0; margin-bottom: 8px; margin-left: auto; }
 .collections-card-tools .search-field { width: 228px; max-width: 100%; }
 .collections-card-tools .search-field input { min-width: 0; width: 100%; }
 .collections-page .library-heading { margin-bottom: 28px; }
 @container collections (max-width: 760px) {
-  .collections-sidebar { gap: 16px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .collections-sidebar > :is(.collections-new, .collections-list, .collections-storage-note) { grid-column: 1 / -1; }
+  .collections-sidebar { gap: 12px; height: auto; min-height: 0; position: static; }
+  .collections-sidebar .collections-list { max-height: 240px; flex: 0 1 auto; }
   .collections-card-tools { width: 100%; margin-left: 0; }
   .collections-card-tools .search-field { width: 100%; flex-basis: 100%; }
 }
 .collections-status { margin-top: 12px; padding: 10px 14px; border: 1px solid var(--border); border-radius: var(--form-radius); font-size: 13px; line-height: 1.5; color: var(--foreground); }
 .collections-status.is-error { border-color: var(--destructive); }
 .collections-layout { display: grid; grid-template-columns: 246px minmax(0, 1fr); gap: 36px; margin-top: 0; align-items: start; }
-.collections-list { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
-html:root .collections-list-item { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px; align-items: center; justify-content: stretch; width: 100%; height: 40px; padding: 0 10px; font-size: 14px; font-weight: 500; text-align: left; color: var(--foreground); }
+.collections-list { display: flex; flex-direction: column; gap: 4px; min-width: 0; min-height: 0; flex: 1 1 auto; overflow-y: auto; scrollbar-gutter: stable; }
+html:root .collections-list-item { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; flex-shrink: 0; gap: 10px; align-items: center; justify-content: stretch; width: 100%; height: 40px; padding: 0 10px; font-size: 14px; font-weight: 500; text-align: left; color: var(--foreground); }
 html:root .collections-list-item svg { width: 16px; height: 16px; color: var(--muted-foreground); }
 html:root .collections-list-item.is-current { background: var(--accent); }
+html:root .collections-list-item.is-current :is(svg, .collections-list-count) { color: var(--primary); }
 .collections-list-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .collections-list-count, .bookmark-collection-count { font-size: 12px; color: var(--muted-foreground); font-variant-numeric: tabular-nums; }
 .collections-preview { min-width: 0; }
@@ -7820,6 +7826,13 @@ html:root .collections-export-actions > button { font-size: 12px; padding-inline
 /* Collection initialization reuses menus, buttons and exact-record meaning adapters. */
 html:root .collections-new .collections-new-chevron { margin-left: auto; width: 16px; }
 .collections-new-menu { width: var(--radix-dropdown-menu-trigger-width); min-width: 260px; }
+.collections-add-menu { width: 342px; max-width: calc(100vw - 32px); }
+.collections-menu-copy { display: grid; gap: 3px; min-width: 0; }
+.collections-menu-copy strong { font-size: 13px; font-weight: 600; }
+.collections-menu-copy small { font-size: 12px; color: var(--muted-foreground); }
+html:root :is(.collections-new-menu, .collections-add-menu) [role='menuitem'] { align-items: center; padding: 10px; gap: 12px; white-space: normal; }
+.collections-add-caption { font-size: 11px; font-weight: 400; color: var(--muted-foreground); }
+.collections-add-caption strong { color: var(--foreground); font-weight: 600; }
 /* Both "add cards" windows: one resizable width (shared grip outside the frame), with the
    content scrolling inside so the grip is never clipped. */
 html:root .collections-list-dialog { width: min(var(--detail-sheet-width, 760px), calc(100% - 32px)); max-width: none; max-height: calc(100dvh - 32px); display: flex; flex-direction: column; overflow: visible; padding: 0; }
