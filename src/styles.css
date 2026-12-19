@@ -5048,8 +5048,8 @@ html:root .lesson-hints-toggle.is-toolbar strong { font-size: var(--ui-control-s
 .lesson-hint-role .lesson-hint-word-label { display: flex; justify-content: space-between; }
 .lesson-hint-role .lesson-hint-word-label > span:first-child { margin-right: auto; }
 .lesson-hint-role .lesson-hint-word-row:has(.lesson-hint-word-facts:empty) { display: none; }
-.lesson-hint-body > .hint-record-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 0; padding-top: 12px; border-top: 1px solid var(--border); }
-.lesson-hint-body > .hint-record-actions > :is(a, button) { width: 100%; min-width: 0; height: 40px; padding-inline: 8px; }
+.lesson-hint-body > .hint-record-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 0; }
+html:root .lesson-hint-body > .hint-record-actions > :is(a, button) { width: 100%; min-width: 0; height: var(--grid-card-action-height); min-height: var(--grid-card-action-height); padding-inline: 8px; }
 .lesson-hint-body > .hint-record-actions > .detail-internet-action { grid-column: 1 / -1; }
 /* Hint records fit their own content in a top-aligned single column. Unlike the
    multi-column detail grids, a short hint must not inherit a longer sibling's height. */
