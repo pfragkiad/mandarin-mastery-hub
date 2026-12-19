@@ -320,7 +320,7 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
         </nav>
         <div className="collections-sidebar-group"><h2 className="eyebrow">ADD TO A COLLECTION</h2>
           <Button variant="ghost" onClick={() => openLibrary('current')}><Library aria-hidden="true"/>From library</Button>
-          <Button variant="ghost" onClick={() => openList('current')}><ListPlus aria-hidden="true"/>Paste characters or words</Button>
+          <Button variant="ghost" onClick={() => openList('current')}><ListPlus aria-hidden="true"/>From list of characters or words</Button>
         </div>
         <div className="collections-sidebar-group"><h2 className="eyebrow">BACKUP</h2>
           <Button variant="ghost" onClick={() => fileInput.current?.click()}><Upload aria-hidden="true"/>Import JSON / ZIP</Button>
