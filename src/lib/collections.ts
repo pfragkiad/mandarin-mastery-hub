@@ -1,6 +1,6 @@
 /**
  * Bookmark collections: named lists of exact record IDs, kept in this browser and moved
- * between devices as one JSON file per collection.
+ * between devices as compilation JSON (optionally zipped), via collection-archive.ts.
  *
  * - The built-in Default collection always exists, always comes first and can only be
  *   cleared (never renamed or deleted). It is what every older "bookmark" means.

@@ -1577,3 +1577,8 @@
 # Collections mockup redesign
 - [x] Reorganize sidebar and actions, preserve icons and shared cards.
 - [x] Verified exact collection search, shared Grid/List, loading a list, action menu, Merge and desktop/narrow layout; focused tests pass.
+
+# Compilation import/export
+- [x] Export selection dialog, all collections selected initially; JSON or single-compilation ZIP.
+- [x] Import compilation JSON/ZIP only, retaining per-collection conflict decisions; reject legacy formats.
+- [x] Verified selected/all JSON and ZIP downloads, both imports, sequential Merge/Replace, legacy rejection and narrow dialog; 20 focused tests pass.

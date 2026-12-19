@@ -7783,6 +7783,7 @@ html:root .collections-list-item.is-current { background: var(--accent); }
 .collections-missing { display: grid; gap: 6px; margin-top: 12px; padding: 0; list-style: none; }
 .collections-missing li { display: grid; grid-template-columns: minmax(48px, auto) auto minmax(0, 1fr) auto; gap: 12px; align-items: center; font-size: 13px; }
 .collections-missing code { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--muted-foreground); font-size: 12px; }
+.collections-export-list { max-height: 40vh; overflow-y: auto; scrollbar-gutter: stable; }
 .collections-dialog-form { display: grid; gap: 8px; margin-top: 6px; }
 /* "New collection from library": wide enough for the Flashcards filter panel, scrolling inside the window. */
 .collections-library-dialog { max-width: min(1080px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); overflow-y: auto; }

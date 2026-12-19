@@ -1,13 +1,64 @@
-import { strToU8, zipSync } from 'fflate';
-import { collectionFile, collectionFileName, type BookmarkCollection, type CollectionItemInfo } from './collections';
+import { strFromU8, strToU8, unzipSync, zipSync } from 'fflate';
+import { COLLECTION_FILE_FORMAT, COLLECTION_FILE_MAX_BYTES, COLLECTION_FILE_VERSION, collectionFile, parseCollectionFile, type BookmarkCollection, type CollectionFileItem, type CollectionItemInfo } from './collections';
 
-/** One ordinary importable JSON per collection, including empty collections.
- * Numbered names prevent sanitised collection names from overwriting one another.
- * Synchronous compression retains the click gesture for the shared download helper. */
-export function collectionArchive(collections: readonly BookmarkCollection[], describe: (id: string) => CollectionItemInfo | undefined, now = new Date().toISOString()): Uint8Array<ArrayBuffer> {
-  const files = Object.fromEntries(collections.map((collection, index) => [
-    `${String(index + 1).padStart(3, '0')}-${collectionFileName(collection.name)}`,
-    strToU8(`${JSON.stringify(collectionFile(collection, describe, now), null, 2)}\n`),
-  ]));
-  return new Uint8Array(zipSync(files));
+export const COMPILATION_FORMAT = 'mandarin-tutor-compilation';
+export const COMPILATION_FILENAME = 'mandarin-tutor-compilation.json';
+export type CompilationCollection = { name: string; items: CollectionFileItem[] };
+export type ParsedCompilation = { ok: true; collections: CompilationCollection[] } | { ok: false; error: string };
+
+/** One document preserves topic collections separately, without leaking local IDs.
+ * Both export paths use it; ZIP is only an optional envelope for this one document. */
+export function compilationText(collections: readonly BookmarkCollection[], describe: (id: string) => CollectionItemInfo | undefined, now = new Date().toISOString()): string {
+  return `${JSON.stringify({ format: COMPILATION_FORMAT, version: 1, exportedAt: now, collections: collections.map(collection => {
+    const { name, items } = collectionFile(collection, describe, now);
+    return { name, items };
+  }) }, null, 2)}\n`;
+}
+
+/** Synchronous compression retains the download button's browser gesture. */
+export function collectionArchive(text: string): Uint8Array<ArrayBuffer> {
+  return new Uint8Array(zipSync({ [COMPILATION_FILENAME]: strToU8(text) }));
+}
+
+/** Compilation-only contract: reject old single-collection files, not reinterpret them. */
+export function parseCompilation(text: string): ParsedCompilation {
+  if (strToU8(text).length > COLLECTION_FILE_MAX_BYTES) return { ok: false, error: 'The compilation is too large (maximum 5 MB).' };
+  let data: unknown;
+  try { data = JSON.parse(text); } catch { return { ok: false, error: 'This file is not valid JSON.' }; }
+  if (!data || typeof data !== 'object' || Array.isArray(data)) return { ok: false, error: 'This is not a Mandarin Tutor compilation file.' };
+  const value = data as Record<string, unknown>;
+  if (value['format'] !== COMPILATION_FORMAT || value['version'] !== 1 || !Array.isArray(value['collections']) || !value['collections'].length) {
+    return { ok: false, error: 'Use a version 1 compilation file. Older collection files are not supported.' };
+  }
+  const collections: CompilationCollection[] = [];
+  for (const entry of value['collections']) {
+    if (!entry || typeof entry !== 'object' || Array.isArray(entry) || typeof entry.name !== 'string' || !entry.name.trim() || !Array.isArray(entry.items)) {
+      return { ok: false, error: 'A collection in this compilation is missing its name or item list.' };
+    }
+    // Reuse exact-ID sanitisation internally, without accepting its old external format.
+    const parsed = parseCollectionFile(JSON.stringify({ format: COLLECTION_FILE_FORMAT, version: COLLECTION_FILE_VERSION, name: entry.name, items: entry.items }));
+    if (!parsed.ok) return parsed;
+    collections.push({ name: parsed.name, items: parsed.items });
+  }
+  return { ok: true, collections };
+}
+
+/** Validate the archive before extraction; never expand oversized entries or read paths.
+ * Exactly one JSON is required, so ZIPs of individual collection files are rejected. */
+export function readCompilation(bytes: Uint8Array, zipped: boolean): ParsedCompilation {
+  if (bytes.length > COLLECTION_FILE_MAX_BYTES) return { ok: false, error: 'The compilation is too large (maximum 5 MB).' };
+  if (!zipped) return parseCompilation(strFromU8(bytes));
+  try {
+    let entries = 0;
+    let valid = true;
+    const files = unzipSync(bytes, { filter: entry => {
+      entries += 1;
+      const allowed = entry.originalSize <= COLLECTION_FILE_MAX_BYTES && entry.name.endsWith('.json') && !entry.name.includes('/') && !entry.name.includes('\\');
+      if (!allowed) valid = false;
+      return allowed && entries === 1;
+    } });
+    const document = Object.values(files)[0];
+    if (!valid || entries !== 1 || !document) return { ok: false, error: 'The ZIP must contain only one compilation JSON file (maximum 5 MB).' };
+    return parseCompilation(strFromU8(document));
+  } catch { return { ok: false, error: 'This ZIP could not be read.' }; }
 }

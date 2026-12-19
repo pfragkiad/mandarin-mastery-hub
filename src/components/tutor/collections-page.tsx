@@ -11,9 +11,9 @@ import { Checkbox } from '@/components/ui/checkbox';
 import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from '@/components/ui/dialog';
 import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle } from '@/components/ui/alert-dialog';
-import { COLLECTION_FILE_MAX_BYTES, collectionFile, collectionFileName, DEFAULT_COLLECTION_ID, importTarget, parseCollectionFile, uniqueCollectionName, type BookmarkCollection, type CollectionFileItem, type CollectionItemInfo, type ImportMode } from '@/lib/collections';
+import { COLLECTION_FILE_MAX_BYTES, DEFAULT_COLLECTION_ID, importTarget, uniqueCollectionName, type BookmarkCollection, type CollectionFileItem, type CollectionItemInfo, type ImportMode } from '@/lib/collections';
 import { deliverFile } from '@/lib/download-file';
-import { collectionArchive } from '@/lib/collection-archive';
+import { collectionArchive, compilationText, COMPILATION_FILENAME, readCompilation } from '@/lib/collection-archive';
 import { libraryEntries, savedGlyphEntry, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
 import { HANZI_LIST_MODES, parseHanziList, resolveHanziList, type HanziListKind, type HanziListMode } from '@/lib/hanzi-list';
 import { loadIdioms } from '@/lib/idioms';
@@ -45,7 +45,7 @@ import type { SheetGroup } from '@/lib/collection-sheet';
  * Sidebar: New collection from library (the Flashcards "what" filters in a window; every card they
  * match becomes a new collection), Load characters/words (a plain Hanzi list, one entry per line, pasted or from a
  * .txt/.csv file; each line becomes its most advanced card — lib/hanzi-list.ts), Import JSON
- * (this app's own files, one collection per file) and Export all.
+ * (compilation JSON or a ZIP containing that single JSON) and Export all.
  *
  * Cards use one shared Grid/List choice; submitted search matches recorded Hanzi, pinyin and meaning.
  * Inputs: `selected` is the collection ID from the URL (unknown or absent = Default) and
@@ -83,6 +83,9 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
   const [pending, setPending] = useState<PendingImport[]>([]);
   const [status, setStatus] = useState<{ tone: 'ok' | 'error'; lines: string[] } | null>(null);
   const fileInput = useRef<HTMLInputElement>(null);
+  const [exportOpen, setExportOpen] = useState(false);
+  const [exportIds, setExportIds] = useState<string[]>([]);
+  const [exportZip, setExportZip] = useState(false);
   // "Load characters/words": the pasted or file text, where it goes, and the new name.
   const listInput = useRef<HTMLInputElement>(null);
   const [listOpen, setListOpen] = useState(false);
@@ -173,22 +176,21 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
     onSelect(result.id, { tab: 'cards' });
   };
 
-  const exportOne = (collection: BookmarkCollection) => {
-    const blob = new Blob([`${JSON.stringify(collectionFile(collection, describe), null, 2)}\n`], { type: 'application/json' });
-    void deliverFile(blob, collectionFileName(collection.name));
-    setStatus({ tone: 'ok', lines: [`Exported “${collection.name}” (${plural(collection.itemIds.length, 'item')}).`] });
-  };
-  // Export all keeps individual importable JSONs together in a single backup download.
-  const exportAll = () => {
+  // Every download is the same compilation contract, including a one-collection export.
+  const exportCollections = (collections: BookmarkCollection[], zipped: boolean) => {
+    if (!collections.length) return;
     try {
-      const blob = new Blob([collectionArchive(bookmarkCollections, describe)], { type: 'application/zip' });
-      void deliverFile(blob, 'mandarin-tutor-collections.zip').then(() => {
-        setStatus({ tone: 'ok', lines: [`Exported ${plural(bookmarkCollections.length, 'collection')} in one ZIP file.`] });
-      }).catch(() => { setStatus({ tone: 'error', lines: ['Could not export collections. Please try again.'] }); });
-    } catch {
-      setStatus({ tone: 'error', lines: ['Could not export collections. Please try again.'] });
-    }
+      const text = compilationText(collections, describe);
+      const blob = new Blob([zipped ? collectionArchive(text) : text], { type: zipped ? 'application/zip' : 'application/json' });
+      void deliverFile(blob, zipped ? 'mandarin-tutor-compilation.zip' : COMPILATION_FILENAME).then(() => {
+        setStatus({ tone: 'ok', lines: [`Exported ${plural(collections.length, 'collection')} in one compilation${zipped ? ' ZIP' : ' JSON'} file.`] });
+        setExportOpen(false);
+      }).catch(() => setStatus({ tone: 'error', lines: ['Could not export collections. Please try again.'] }));
+    } catch { setStatus({ tone: 'error', lines: ['Could not export collections. Please try again.'] }); }
   };
+  const exportOne = (collection: BookmarkCollection) => exportCollections([collection], false);
+  const exportAll = () => { setExportIds(bookmarkCollections.map(collection => collection.id)); setExportZip(false); setExportOpen(true); };
+  const exportSelected = bookmarkCollections.filter(collection => exportIds.includes(collection.id));
 
   const applyImport = (file: PendingImport, mode: ImportMode, copyName?: string): string => {
     const result = collectionActions.importFile(file, mode, copyName);
@@ -203,12 +205,14 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
     let failed = false;
     for (const file of Array.from(files)) {
       if (file.size > COLLECTION_FILE_MAX_BYTES) { lines.push(`${file.name}: too large to be a collection file.`); failed = true; continue; }
-      const parsed = parseCollectionFile(await file.text());
+      const parsed = readCompilation(new Uint8Array(await file.arrayBuffer()), file.name.toLowerCase().endsWith('.zip'));
       if (!parsed.ok) { lines.push(`${file.name}: ${parsed.error}`); failed = true; continue; }
-      const next = { fileName: file.name, name: parsed.name, items: parsed.items };
-      // A same-named collection needs the learner's decision; anything else is simply added.
-      if (importTarget(bookmarkCollections, parsed.name) || conflicts.some(other => other.name.toLowerCase() === parsed.name.toLowerCase())) conflicts.push(next);
-      else lines.push(applyImport(next, 'copy'));
+      for (const collection of parsed.collections) {
+        const next = { fileName: file.name, name: collection.name, items: collection.items };
+        // Queue all collections, not only conflicts: later decisions must not be overwritten
+        // by a stale render or by duplicate names inside the same compilation.
+        conflicts.push(next);
+      }
     }
     if (fileInput.current) fileInput.current.value = '';
     setPending(conflicts);
@@ -221,6 +225,16 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
     setPending(rest);
     setStatus(previous => ({ tone: previous?.tone ?? 'ok', lines: [...(previous?.lines ?? []), line] }));
   };
+
+  // Import non-conflicting collections in order; same-name collections use the existing
+  // Merge / Replace / Import as new dialog. Each workspace update precedes the next item.
+  useEffect(() => {
+    const file = pending[0];
+    if (!file || importTarget(bookmarkCollections, file.name)) return;
+    const line = applyImport(file, 'copy');
+    setPending(rest => rest.slice(1));
+    setStatus(previous => ({ tone: previous?.tone ?? 'ok', lines: [...(previous?.lines ?? []), line] }));
+  }, [pending, bookmarkCollections]);
 
   const openCreate = () => { setDraftName(''); setNameDialog({ mode: 'create' }); };
   const openDuplicate = () => { setDraftName(uniqueCollectionName(bookmarkCollections, `${current.name} copy`)); setNameDialog({ mode: 'duplicate', id: current.id, name: current.name }); };
@@ -262,7 +276,7 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
 
   return <div className="page-enter library-page collections-page">
     <div className="page-heading library-heading has-heading-mark"><div><div className="eyebrow">SAVE · GROUP · SHARE</div><h1>Collections</h1></div>{/* Decorative title mark, as on Glyphs (汉字). */}<span className="heading-hanzi" lang="zh-CN" aria-hidden="true">收藏<span>shōu cáng</span></span></div>
-      <input ref={fileInput} type="file" accept="application/json,.json" multiple hidden aria-label="Collection files to import" onChange={event => { void readFiles(event.target.files); }}/>
+      <input ref={fileInput} type="file" accept="application/json,application/zip,.json,.zip" multiple hidden aria-label="Compilation files to import" onChange={event => { void readFiles(event.target.files); }}/>
 
     {status && <div className={`collections-status${status.tone === 'error' ? ' is-error' : ''}`} role={status.tone === 'error' ? 'alert' : 'status'}>{status.lines.map((line, index) => <p key={index}>{line}</p>)}</div>}
 
@@ -279,7 +293,7 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
           <Button variant="ghost" onClick={openList}><ListPlus aria-hidden="true"/>Paste characters or words</Button>
         </div>
         <div className="collections-sidebar-group"><h2 className="eyebrow">BACKUP</h2>
-          <Button variant="ghost" onClick={() => fileInput.current?.click()}><Upload aria-hidden="true"/>Import JSON</Button>
+          <Button variant="ghost" onClick={() => fileInput.current?.click()}><Upload aria-hidden="true"/>Import JSON / ZIP</Button>
           <Button variant="ghost" onClick={exportAll}><Download aria-hidden="true"/>Export all</Button>
         </div>
         <p className="collections-storage-note">Collections live in this browser only. Export one to back it up or move it to another device.</p>
@@ -353,6 +367,25 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
       </div>
     </div>
 
+    <Dialog open={exportOpen} onOpenChange={setExportOpen}><DialogContent className="collections-dialog">
+      <DialogTitle>Export collections</DialogTitle>
+      <DialogDescription>Select the collections to include. One compilation keeps their names and items separate; ZIP contains that single JSON file.</DialogDescription>
+      <div className="collections-dialog-actions"><Button variant="outline" size="sm" onClick={() => setExportIds(bookmarkCollections.map(collection => collection.id))}>Select all</Button><Button variant="outline" size="sm" onClick={() => setExportIds([])}>Deselect all</Button></div>
+      <fieldset className="collections-merge-group collections-export-list"><legend className="eyebrow">COLLECTIONS TO EXPORT</legend>
+        {bookmarkCollections.map(collection => { const id = `export-collection-${collection.id}`; return <div key={collection.id} className="collections-merge-row">
+          <Checkbox id={id} checked={exportIds.includes(collection.id)} onCheckedChange={checked => setExportIds(previous => checked === true ? [...previous.filter(other => other !== collection.id), collection.id] : previous.filter(other => other !== collection.id))}/>
+          <label htmlFor={id}><span className="collections-list-name">{collection.name}</span><span className="collections-list-count">{plural(collection.itemIds.length, 'item')}</span></label>
+        </div>; })}
+      </fieldset>
+      <fieldset className="collections-merge-group"><legend className="eyebrow">FILE FORMAT</legend>
+        <RadioGroup value={exportZip ? 'zip' : 'json'} onValueChange={value => setExportZip(value === 'zip')} aria-label="Export file format">
+          <div className="collections-merge-row"><RadioGroupItem id="export-json" value="json"/><label htmlFor="export-json">Compilation JSON</label></div>
+          <div className="collections-merge-row"><RadioGroupItem id="export-zip" value="zip"/><label htmlFor="export-zip">ZIP of compilation JSON</label></div>
+        </RadioGroup>
+      </fieldset>
+      <div className="collections-dialog-actions"><Button variant="outline" onClick={() => setExportOpen(false)}>Cancel</Button><Button disabled={!exportSelected.length} onClick={() => exportCollections(exportSelected, exportZip)}><Download aria-hidden="true"/>Export ({exportSelected.length})</Button></div>
+    </DialogContent></Dialog>
+
     <Dialog open={nameDialog !== null} onOpenChange={open => { if (!open) setNameDialog(null); }}><DialogContent className="collections-dialog">
       <DialogTitle>{nameDialog?.mode === 'rename' ? 'Rename collection' : nameDialog?.mode === 'duplicate' ? 'Duplicate collection' : 'New collection'}</DialogTitle>
       <DialogDescription>{nameDialog?.mode === 'rename' ? `Give “${nameDialog.name}” a new name.` : nameDialog?.mode === 'duplicate' ? `Name the copy of “${nameDialog.name}”. It starts with the same cards and changes separately.` : 'Name the collection; then add cards to it from any bookmark.'}</DialogDescription>
@@ -395,7 +428,7 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
       </form>
     </DialogContent></Dialog>
 
-    <Dialog open={Boolean(conflict)} onOpenChange={open => { if (!open) setPending(rest => rest.slice(1)); }}><DialogContent className="collections-dialog">
+    <Dialog open={Boolean(conflict && importTarget(bookmarkCollections, conflict.name))} onOpenChange={open => { if (!open) setPending(rest => rest.slice(1)); }}><DialogContent className="collections-dialog">
       <DialogTitle>“{conflict?.name}” already exists</DialogTitle>
       <DialogDescription>{conflict?.fileName} holds {plural(conflict?.items.length ?? 0, 'item')}. Merge it into the collection you already have, replace that collection, or import the file under a new name.</DialogDescription>
       {conflict && <ImportConflictChoices key={`${conflict.fileName}:${pending.length}`} suggestedName={uniqueCollectionName(bookmarkCollections, conflict.name)} onDecide={decide} onSkip={() => setPending(rest => rest.slice(1))}/>}
