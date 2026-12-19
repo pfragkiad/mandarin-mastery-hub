@@ -7,6 +7,8 @@ import { WorkspaceProvider, useWorkspace } from './workspace';
 import { TooltipProvider } from '@/components/ui/tooltip';
 import { libraryEntries } from '@/lib/character-library';
 import type { Word } from '@/lib/mandarin';
+import { readFileSync } from 'node:fs';
+import { hydrateCharacterVariants, type CharacterVariantFile } from '@/lib/character-variants';
 
 // jsdom has no ResizeObserver; the shared card body only uses it to re-measure after layout.
 class ResizeObserverStub { observe() {} unobserve() {} disconnect() {} }
@@ -33,6 +35,16 @@ const word: Word = {
 afterEach(() => { cleanup(); localStorage.clear(); });
 
 describe('Small grid card bookmark', () => {
+  it('shows the shared pair marker only while both verified forms are visible', () => {
+    hydrateCharacterVariants(JSON.parse(readFileSync('public/data/character-variants-v1.4.0.json', 'utf8')) as CharacterVariantFile);
+    const entry = libraryEntries('Characters').find(item => item.hanzi === '东')!;
+    const partner = libraryEntries('Characters').find(item => item.hanzi === '東')!;
+    const tree = (masked: boolean) => <TooltipProvider><WorkspaceProvider><CharacterSmallCard entry={entry} kind="Characters" partners={[partner]} masked={masked}/></WorkspaceProvider></TooltipProvider>;
+    const { rerender } = render(tree(false));
+    expect(screen.getByRole('button', { name: 'One-to-one pair: 东 and 東' })).toBeTruthy();
+    rerender(tree(true));
+    expect(screen.queryByRole('button', { name: 'One-to-one pair: 东 and 東' })).toBeNull();
+  });
   // Owner rule (2026-12-17): every small grid card carries the shared bookmark toggle in its
   // header band, and it must write the exact record the card shows — never a derived form.
   it('toggles the exact vocabulary record in the workspace saved list', () => {

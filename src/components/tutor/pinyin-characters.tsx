@@ -1,3 +1,4 @@
+import { GridPairMarker } from './verified-pair-badge';
 import { HintPill } from './click-hint';
 // "In a character" section of the Sound chart's Selected sound card: the characters
 // whose recorded reading is exactly this syllable in the chosen tone, most used first.
@@ -209,7 +210,7 @@ function SoundKindSection({ kind, id, label, noun, icon, base, tone, backLabel, 
               <strong>{entry.hanzi}</strong><CopyHanzi text={entry.hanzi}/>{stamp}
             </Link></Button>;
             return <SoundExampleGlyph key={entry.id} glyph={entry.hanzi} className={className} copy stamp={stamp} fallback={fallback}/>;
-          })}</span>
+          })}<GridPairMarker forms={forms.map(form => form.hanzi)}/></span>
           <span className="glyph-usage-facts">
             {/* The reading count stays with pinyin/audio; Secondary reading follows the header rank. */}
             <span className="glyph-usage-facts-row">

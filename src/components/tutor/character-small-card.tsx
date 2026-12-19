@@ -20,6 +20,7 @@ import { CopyHanzi } from './copy-hanzi';
 import { TileStampHint } from './tile-stamp-hint';
 import { DetailExampleReference } from './detail-example-reference';
 import { RailBookmark } from './record-card-footer';
+import { GridPairMarker } from './verified-pair-badge';
 
 /** The small grid card for one exact glyph record: rank and the open-details arrow in the
  *  header (no Radical/Traditional pill: the tile's corner stamp carries that as a hint), then the glyph tile with its reading + speaker and
@@ -75,7 +76,7 @@ export function CharacterSmallCard({ entry, kind, sameLabel, headerNote, masked 
     <DetailExampleReference>
       {masked
         ? <span className="decomposition-glyph small-card-masked-glyph" aria-hidden="true"><strong lang="zh-CN" className="is-blurred">{entry.hanzi}</strong></span>
-        : partners.length ? <span className="pinyin-character-glyphs">{forms.map(tile)}</span> : tile(entry)}
+        : partners.length ? <span className="pinyin-character-glyphs">{forms.map(tile)}<GridPairMarker forms={forms.map(form => form.hanzi)}/></span> : tile(entry)}
       {/* Two lines beside the tile: reading + speaker on top, meaning below. */}
       <span className="glyph-usage-facts">
         {paired ? <PairedReadings rows={paired} plain showPinyin={preferences.pinyin} className="small-card-paired" speaker={reading => <ExamplePronunciation request={characterAudioRequest(entry.hanzi, reading)} label={masked ? 'this character' : `character ${entry.hanzi} ${reading}`}/>}/> : <>

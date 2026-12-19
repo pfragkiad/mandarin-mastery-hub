@@ -4007,6 +4007,11 @@ html .practice-title-glyph.is-radical.is-traditional { color: var(--trad-radical
 .form-switch-row > .source-info-trigger { flex: none; margin-top: 2px; }
 .form-switch .form-pair-marker { position: absolute; left: 50%; top: 0; transform: translate(-50%, -50%); z-index: 3; }
 html:root .form-pair-marker > .word-hsk-id { background: var(--card); height: auto; min-height: 0; }
+/* Centre the same relationship badge over the gap, not the potentially stretched row.
+   Absolute positioning keeps tile sizing and the side-layout fit measurements unchanged. */
+:is(.tile-hanzi-row, .pinyin-character-glyphs):has(> .grid-pair-marker) { position: relative; }
+.grid-pair-marker { display: flex; line-height: 1; position: absolute; top: 0; left: calc(var(--reference-glyph-box-size) + 4px); transform: translate(-50%, -50%); z-index: 3; }
+.tile-hanzi-row > .grid-pair-marker { left: calc(var(--form-ratio, 1.34) * 1em + var(--form-gap, 9px) / 2); }
 html:root .radical-family-section { --form-switch-tile-max: 340px; }
 /* Available tray width, not viewport or form count, determines wrapping. The minimum
    keeps glyph + label readable; the recorded column count still caps wide balanced rows.

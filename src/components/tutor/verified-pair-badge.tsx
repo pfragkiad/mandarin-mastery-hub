@@ -13,5 +13,13 @@ export function VerifiedPairBadge({ glyph, simplified: recordedSimplified, idiom
   const hint = idiom
     ? 'These recorded simplified and traditional idiom forms are a one-to-one pair.'
     : 'These are a one-to-one simplified–traditional pair. The traditional form is the same in Taiwan and Hong Kong.';
-  return <ClickHint content={<HintBody>{hint}</HintBody>}><Button variant="ghost" size="sm" className="word-hsk-id traditional-pill" aria-label={`One-to-one pair: ${simplified} and ${glyph}`}><span><span className="text-primary">1</span><span className="text-foreground">-</span><span className="traditional-character">1</span></span></Button></ClickHint>;
+  return <ClickHint content={<HintBody>{hint}</HintBody>}><Button asChild variant="ghost" size="sm" className="word-hsk-id traditional-pill" aria-label={`One-to-one pair: ${simplified} and ${glyph}`}><span><span><span className="text-primary">1</span><span className="text-foreground">-</span><span className="traditional-character">1</span></span></span></Button></ClickHint>;
+}
+
+/** Grid overlay uses only the two visible exact forms and the already-loaded curated table.
+ * No additional fetch or catalogue scan; the shared hint stops clicks at its own target. */
+export function GridPairMarker({ forms }: { forms: readonly string[] }) {
+  const [simplified, traditional] = forms;
+  if (forms.length !== 2 || !simplified || !traditional || !verifiedOneToOneRow(simplified, traditional)) return null;
+  return <span className="form-pair-marker grid-pair-marker"><VerifiedPairBadge glyph={traditional} simplified={simplified}/></span>;
 }
