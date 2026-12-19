@@ -88,7 +88,7 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
   const [exportIds, setExportIds] = useState<string[]>([]);
   const [exportZip, setExportZip] = useState(false);
   const [exportFilter, setExportFilter] = useState('');
-  // "Load characters/words": the pasted or file text, where it goes, and the new name.
+  // One shared paste/file form: the sidebar entry fixes creation versus adding; only adding chooses a destination.
   const listInput = useRef<HTMLInputElement>(null);
   const [listOpen, setListOpen] = useState(false);
   const [listText, setListText] = useState('');
@@ -147,7 +147,7 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
   }, [listOpen, librariesReady, vocabulary]);
   const listParsed = useMemo(() => parseHanziList(listText), [listText]);
   const listResolved = useMemo(() => listLookup ? resolveHanziList(listParsed.entries, listLookup, HANZI_LIST_MODES[listMode]) : null, [listParsed, listLookup, listMode]);
-  const openList = () => { setListText(''); setListName(''); setListInto('new'); setListTarget(current.id); setListMode('auto'); setListOpen(true); };
+  const openList = (into: 'new' | 'current') => { setListText(''); setListName(''); setListInto(into); setListTarget(current.id); setListMode('auto'); setListOpen(true); };
   const readListFile = async (file: File | undefined) => {
     if (listInput.current) listInput.current.value = '';
     if (!file) return;
@@ -294,13 +294,16 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
         <DropdownMenu><DropdownMenuTrigger asChild><Button variant="outline" className="collections-new"><FolderPlus aria-hidden="true"/>New collection<ChevronDown aria-hidden="true" className="collections-new-chevron"/></Button></DropdownMenuTrigger><DropdownMenuContent align="start" className="collections-new-menu">
           <DropdownMenuItem onSelect={openCreate}><FolderPlus aria-hidden="true"/>Empty collection</DropdownMenuItem>
           <DropdownMenuItem onSelect={() => { setLibraryName(''); setLibraryOpen(true); }}><Library aria-hidden="true"/>From library</DropdownMenuItem>
-          <DropdownMenuItem onSelect={openList}><ListPlus aria-hidden="true"/>From pasted characters or words</DropdownMenuItem>
+          <DropdownMenuItem onSelect={() => openList('new')}><ListPlus aria-hidden="true"/>From pasted characters or words</DropdownMenuItem>
         </DropdownMenuContent></DropdownMenu>
         <nav className="collections-list" aria-label="Collections"><h2 className="eyebrow">YOUR COLLECTIONS</h2>
         {bookmarkCollections.map(collection => <Button key={collection.id} variant="ghost" className={`collections-list-item${collection.id === current.id ? ' is-current' : ''}`} aria-current={collection.id === current.id ? 'true' : undefined} onClick={() => onSelect(collection.id === DEFAULT_COLLECTION_ID ? undefined : collection.id)}>
           <Bookmark aria-hidden="true" className={collection.id === current.id ? 'bookmark-saved' : ''}/><span className="collections-list-name">{collection.name}</span><span className="collections-list-count">{collection.itemIds.length.toLocaleString('en-US')}</span>
         </Button>)}
         </nav>
+        <div className="collections-sidebar-group"><h2 className="eyebrow">ADD TO A COLLECTION</h2>
+          <Button variant="ghost" onClick={() => openList('current')}><ListPlus aria-hidden="true"/>Paste characters or words</Button>
+        </div>
         <div className="collections-sidebar-group"><h2 className="eyebrow">BACKUP</h2>
           <Button variant="ghost" onClick={() => fileInput.current?.click()}><Upload aria-hidden="true"/>Import JSON / ZIP</Button>
           <Button variant="ghost" onClick={exportAll}><Download aria-hidden="true"/>Export all</Button>
@@ -424,9 +427,10 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
     </DialogContent></Dialog>
 
     <Dialog open={listOpen} onOpenChange={setListOpen}><DialogContent className="collections-dialog collections-list-dialog">
-      <DialogTitle>Load characters/words</DialogTitle>
-      <DialogDescription>Type or paste Hanzi, one entry per line, or choose a .txt or .csv file (only its first column is read). Each line becomes a card with exactly that written form.</DialogDescription>
+      <DialogTitle>{listInto === 'new' ? 'New collection from characters/words' : 'Load characters/words'}</DialogTitle>
+      <DialogDescription>Type or paste Hanzi, one entry per line, or choose a .txt or .csv file (only its first column is read). Each line becomes a card with exactly that written form{listInto === 'new' ? ', in a new collection.' : ', added to the collection you choose.'}</DialogDescription>
       <form className="collections-dialog-form collections-load-form" onSubmit={event => { event.preventDefault(); loadList(); }}>
+        {listInto === 'new' && <div><label htmlFor="hanzi-list-name">Collection name</label><Input id="hanzi-list-name" maxLength={60} value={listName} onChange={event => setListName(event.target.value)} placeholder={uniqueCollectionName(bookmarkCollections, 'Loaded list')}/></div>}
         <div><label htmlFor="hanzi-list-text">Hanzi list</label><Textarea id="hanzi-list-text" lang="zh-CN" rows={4} autoFocus value={listText} onChange={event => setListText(event.target.value)} placeholder={'他们\n其他\n木'}/></div>
         <div className="collections-load-file"><Button type="button" variant="outline" size="sm" onClick={() => listInput.current?.click()}><Upload aria-hidden="true"/>Choose a file</Button><span>{plural(listText.split(/\r\n|\r|\n/).filter(line => line.trim()).length, 'line')}</span></div>
         <input ref={listInput} type="file" accept=".txt,.csv,.tsv,text/plain,text/csv" hidden aria-label="Hanzi list file to load" onChange={event => { void readListFile(event.target.files?.[0]); }}/>
@@ -444,10 +448,9 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
             return <div className={`collections-load-row${item ? '' : ' is-left-out'}`} key={text}><span lang={item ? 'zh-CN' : undefined}>{text}</span><span>{item ? <><span className="pinyin">{reading}</span> {meaning}</> : 'Not in the library, left out'}</span><span className="collections-load-kind">{item ? item.kind.replace(/s$/, '') : 'Left out'}</span></div>;
           })}</div>}
         </section>
-        <fieldset className="collections-merge-group"><legend>Add them to</legend>
-          <div className="collections-load-segments" role="group" aria-label="Add them to"><Button type="button" variant="ghost" aria-pressed={listInto === 'new'} onClick={() => setListInto('new')}>New collection</Button><Button type="button" variant="ghost" aria-pressed={listInto === 'current'} onClick={() => setListInto('current')}>Existing collection</Button></div>
-          {listInto === 'new' ? <div className="collections-dialog-form collections-merge-name"><label htmlFor="hanzi-list-name">New collection name</label><Input id="hanzi-list-name" maxLength={60} value={listName} onChange={event => setListName(event.target.value)} placeholder={uniqueCollectionName(bookmarkCollections, 'Loaded list')}/></div> : <FilterSelect value={listTarget} onValueChange={setListTarget} label="Collection" ariaLabel="Destination collection" items={bookmarkCollections.map(collection => ({ value: collection.id, label: collection.name }))}/>}
-        </fieldset>
+        {listInto === 'current' && <fieldset className="collections-merge-group"><legend>Add them to</legend>
+          <FilterSelect value={listTarget} onValueChange={setListTarget} label="Collection" ariaLabel="Destination collection" items={bookmarkCollections.map(collection => ({ value: collection.id, label: collection.name }))}/>
+        </fieldset>}
         <div className="collections-dialog-actions"><Button type="button" variant="outline" onClick={() => setListOpen(false)}>Cancel</Button><Button type="submit" disabled={!listResolved?.items.length}>{listInto === 'new' ? 'Create collection' : 'Add to collection'}{listResolved?.items.length ? ` · ${plural(listResolved.items.length, 'card')}` : ''}</Button></div>
       </form>
     </DialogContent></Dialog>
