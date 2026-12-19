@@ -376,10 +376,10 @@ export function HintRecordActions({ hanzi, destination, onNavigate, onCurrentAct
     { action: 'decomposition', label: 'Decomposition', Icon: GitBranch },
     { action: 'etymology', label: 'Etymology', Icon: History },
   ] as const;
-  return <div className="word-detail-actions">
+  return <div className="word-detail-actions hint-record-actions">
     {destination && actions.map(({ action, label, Icon }) => {
-      const content = <Icon aria-hidden="true"/>;
-      const props = { variant: 'outline' as const, size: 'icon' as const, className: action === 'recall' ? 'card-expert-action' : 'card-practice-action', title: `${label} ${hanzi}`, 'aria-label': `${label} ${hanzi}` };
+      const content = <><Icon aria-hidden="true"/><span>{label}</span></>;
+      const props = { variant: 'outline' as const, size: 'sm' as const, className: action === 'recall' ? 'card-expert-action' : 'card-practice-action', title: `${label} ${hanzi}`, 'aria-label': `${label} ${hanzi}` };
       return onCurrentAction
         ? <Button key={action} {...props} onClick={() => { onNavigate(); onCurrentAction(action); }}>{content}</Button>
         : <Button key={action} {...props} asChild><Link to="/characters" search={{ ...destination, card: action === 'trace' || action === 'recall' ? 'practice' : action, ...(action === 'recall' ? { mode: 'recall' as const } : {}) }} onClick={onNavigate}>{content}</Link></Button>;

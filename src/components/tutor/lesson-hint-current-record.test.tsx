@@ -103,7 +103,7 @@ describe('quick-card footer glyph destinations', () => {
     const link = card.querySelector(`[aria-label="${label} 天"]`);
     expect(link?.getAttribute('data-to')).toBe('/characters');
     expect(JSON.parse(link?.getAttribute('data-search') ?? '{}')).toEqual({ tab: 'Characters', id: 'Characters:天', card: label === 'Trace' || label === 'Recall' ? 'practice' : label.toLowerCase(), ...(label === 'Recall' ? { mode: 'recall' } : {}) });
-    expect(link?.textContent).toBe('');
+    expect(link?.textContent).toBe(label);
   });
 
   it('targets the exact component when no character record exists', () => {

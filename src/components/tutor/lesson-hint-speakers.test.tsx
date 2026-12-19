@@ -138,15 +138,20 @@ describe('quick-card speakers', () => {
 
   // Owner rule (2026-11-30): the heading never repeats a translation, even when every
   // small card below records the exact same text — the cards are the only meaning line.
-  it('reuses matching hero readings while retaining each small card translation', () => {
+  it('groups identical glyph translations while keeping the word card separate', () => {
     const card = openPopupFor('半', '半');
     expect(card.querySelector('.lesson-hint-common-meaning')).toBeNull();
     expect(card.querySelector('.lesson-hint-head .lesson-hint-meaning')).toBeNull();
     const rows = Array.from(card.querySelectorAll<HTMLElement>('.lesson-hint-word'));
     expect(rows.map(row => row.querySelector('.lesson-hint-word-label > span:first-child')?.textContent)).toEqual(['As a word', 'As a character', 'As a component']);
-    for (const row of rows) {
-      expect(row.querySelector('.pinyin')).toBeNull();
-      expect(row.querySelector('.lesson-hint-word-meaning')?.textContent).toBe('half');
+    for (const row of rows) expect(row.querySelector('.pinyin')).toBeNull();
+    expect(rows[0]?.querySelector('.lesson-hint-word-meaning')?.textContent).toBe('half');
+    const groups = card.querySelectorAll('.lesson-hint-translation-group');
+    expect(groups).toHaveLength(1);
+    expect(groups[0]?.querySelector('.lesson-hint-group-meaning')?.textContent).toBe('half');
+    expect(groups[0]?.querySelectorAll('.lesson-hint-role')).toHaveLength(2);
+    for (const row of Array.from(groups[0]?.querySelectorAll('.lesson-hint-role') ?? [])) {
+      expect(row.textContent).not.toContain('half');
     }
   });
 

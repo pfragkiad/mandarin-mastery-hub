@@ -51,6 +51,18 @@ export function hintReadingMatchesHero(glyph: string, reading: string, heroReadi
   return Array.from(glyph).length === 1 && Boolean(reading.trim()) && reading.trim() === heroReading.trim();
 }
 
+/** Presentation-only groups: exact displayed translations share a heading, never
+ * record identities, readings or audio. Preserve first-seen group and role order. */
+export function groupHintTranslations(rows: LessonGlyphHint[]): { meaning: string; rows: LessonGlyphHint[] }[] {
+  const groups = new Map<string, { meaning: string; rows: LessonGlyphHint[] }>();
+  for (const row of rows) {
+    const group = groups.get(row.meaning);
+    if (group) group.rows.push(row);
+    else groups.set(row.meaning, { meaning: row.meaning, rows: [row] });
+  }
+  return Array.from(groups.values());
+}
+
 function hintForEntry(kind: LibraryKind, entry: ReturnType<typeof libraryEntries>[number], includeTraditional: boolean, rankSource: RankSource = 'written'): LessonGlyphHint {
   const glyph = entry.hanzi;
   const row = (kind === 'Characters' ? catalog.characters : kind === 'Components' ? catalog.components : catalog.radicals).find(item => item[0] === glyph);

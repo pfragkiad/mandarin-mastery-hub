@@ -1606,3 +1606,8 @@
 - [x] Graphical Components share In a character / In a component tabs; removed redundant pre-facts count and corrected direct-visit character loading.
 - [x] Graphical reference character tiles and reference location sit inside shared Facts, collapsed by default.
 - [x] 83 focused tests passed; wide/narrow browser checks exercised both usage tabs, Facts reference hints and all four exact character actions.
+
+## Quick-card translation redesign
+- [x] Group identical displayed glyph translations once above independently linked role/rank rows; keep words separate and preserve readings/audio and related-character pairs.
+- [x] Restore Trace, Recall, Decomposition and Etymology with visible labels in a fixed two-by-two footer; preserve exact glyph-detail destinations.
+- [x] Browser-verified shared/different translations at 1280/390px, containing-word audio controls, exact action links, footer geometry and Close/Escape; all 51 focused tests passed.
