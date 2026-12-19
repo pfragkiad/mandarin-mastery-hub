@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { addCollectionItems, bookmarkRangeIds, clearCollection, collectionFile, createCollection, DEFAULT_COLLECTION_ID, deleteCollection, importCollection, parseCollectionFile, renameCollection, restoreCollections, toggleCollectionItem, withDefaultFirst, duplicateCollection, mergeCollections } from './collections';
+import { addCollectionItems, bookmarkRangeIds, clearCollection, collectionFile, createCollection, DEFAULT_COLLECTION_ID, deleteCollection, importCollection, importWorkspace, parseCollectionFile, renameCollection, restoreCollections, toggleCollectionItem, withDefaultFirst, duplicateCollection, mergeCollections } from './collections';
 
 const NOW = '2026-12-17T00:00:00.000Z';
 const start = () => restoreCollections(null, NOW);
@@ -117,5 +117,42 @@ describe('visible-order bookmark ranges', () => {
     list = toggleCollectionItem(list, 'custom', 'b', NOW);
     list = addCollectionItems(list, 'custom', ['a', 'b', 'c', 'a'], NOW);
     expect(list.map(c => c.itemIds)).toEqual([[], ['b', 'a', 'c']]);
+  });
+});
+
+
+describe('single active workspace', () => {
+  const incoming = [
+    { name: 'default', items: [{ id: 'Characters:木', kind: 'Characters', hanzi: '木' }] },
+    { name: 'Travel', items: [{ id: 'new', kind: 'Words', hanzi: '旅行' }] },
+    { name: 'travel', items: [{ id: 'new', kind: 'Words', hanzi: '旅行' }, { id: 'unknown', kind: 'Radicals', hanzi: '牜' }] },
+    { name: 'Empty', items: [] },
+  ];
+  const existing = () => toggleCollectionItem(toggleCollectionItem(createCollection(createCollection(start(), 't', 'Travel', NOW), 'old', 'Old only', NOW), 't', 'old-word', NOW), 'default', 'old-default', NOW);
+  it('Merge keeps other collections and combines same-name exact IDs once, in file order', () => {
+    let n = 0;
+    const before = existing();
+    const next = importWorkspace(before, incoming, 'merge', () => `new-${++n}`, NOW);
+    expect(next.map(c => [c.name, c.itemIds])).toEqual([
+      ['Default', ['old-default', 'Characters:木']], ['Travel', ['old-word', 'new', 'unknown']], ['Old only', []], ['Empty', []],
+    ]);
+    expect(before.map(c => c.itemIds)).toEqual([['old-default'], ['old-word'], []]);
+    expect(next[1]?.id).toBe('t');
+    expect(next[1]?.info?.['unknown']).toEqual({ kind: 'Radicals', hanzi: '牜' });
+  });
+  it('Replace removes old collections and cards, restores only incoming lists and keeps Default first', () => {
+    let n = 0;
+    const next = importWorkspace(existing(), incoming, 'replace', () => `new-${++n}`, NOW);
+    expect(next.map(c => [c.name, c.itemIds])).toEqual([
+      ['Default', ['Characters:木']], ['Travel', ['new', 'unknown']], ['Empty', []],
+    ]);
+    expect(next.some(c => c.id === 't' || c.id === 'old')).toBe(false);
+  });
+  it('Replace adds an empty Default when the imported subset omits it', () => {
+    const next = importWorkspace(existing(), [{ name: 'Only', items: [] }], 'replace', () => 'only', NOW);
+    expect(next.map(c => [c.id, c.name, c.itemIds])).toEqual([['default', 'Default', []], ['only', 'Only', []]]);
+  });
+  it('New workspace leaves only a fresh empty Default', () => {
+    expect(restoreCollections(null, NOW).map(c => [c.id, c.name, c.itemIds])).toEqual([['default', 'Default', []]]);
   });
 });

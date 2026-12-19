@@ -7765,7 +7765,7 @@ html:root .collections-new { width: 100%; }
 .collections-sidebar :is(h2.eyebrow) { font-size: 10px; margin: 0 4px 8px; }
 html:root .collections-sidebar-group > button { justify-content: flex-start; white-space: normal; height: auto; min-height: 40px; text-align: left; }
 .collections-sidebar-footer { flex: none; margin-top: auto; border-top: 1px solid var(--border); padding-top: 16px; }
-.collections-sidebar-backup { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.collections-sidebar-backup { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
 html:root .collections-sidebar-backup > button { padding-inline: 8px; gap: 6px; font-size: 12px; }
 .collections-storage-note { padding: 10px 4px 0; color: var(--muted-foreground); font-size: 12px; line-height: 1.5; }
 .collections-sidebar-search { flex: none; width: 100%; min-width: 0; }

@@ -1,6 +1,6 @@
 /**
  * Bookmark collections: named lists of exact record IDs, kept in this browser and moved
- * between devices as compilation JSON (optionally zipped), via collection-archive.ts.
+ * between devices as workspace JSON (optionally zipped), via collection-archive.ts.
  *
  * - The built-in Default collection always exists, always comes first and can only be
  *   cleared (never renamed or deleted). It is what every older "bookmark" means.
@@ -161,6 +161,16 @@ export function importCollection(collections: readonly BookmarkCollection[], fil
   const { info: _info, ...rest } = target;
   const next: BookmarkCollection = { ...rest, itemIds, ...(Object.keys(info).length ? { info } : {}), updatedAt: now };
   return { collections: collections.map(c => c.id === target.id ? next : c), id: target.id, added: itemIds.length - kept.length };
+}
+
+export type WorkspaceImportMode = 'merge' | 'replace';
+/** One workspace transaction: Merge keeps all existing collections; Replace starts
+ * from an empty Default. Same-name incoming collections merge by exact ID in file
+ * order (including repeated names), so nothing is silently overwritten. */
+export function importWorkspace(collections: readonly BookmarkCollection[], incoming: readonly { name: string; items: readonly CollectionFileItem[] }[], mode: WorkspaceImportMode, newId: () => string, now = new Date().toISOString()): BookmarkCollection[] {
+  let next = mode === 'replace' ? withDefaultFirst([], now) : withDefaultFirst(collections, now);
+  for (const file of incoming) next = importCollection(next, file, 'merge', newId(), now).collections;
+  return withDefaultFirst(next, now);
 }
 
 /** A second collection with the same items under a new name. Works for Default too; the

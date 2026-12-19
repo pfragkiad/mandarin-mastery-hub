@@ -119,3 +119,20 @@ it('does not reuse anchors from another displayed list', () => {
   act(() => workspace.bookmarkCard('c', 'default', { scope: second, order: ['a', 'b', 'c'], shift: true }));
   expect(workspace.saved).toEqual(['a', 'c']);
 });
+
+
+it('imports and replaces the whole workspace atomically and persists the result', () => {
+  localStorage.clear();
+  mount();
+  act(() => { workspace.collectionActions.create('Old only'); workspace.toggleSaved('old'); });
+  const incoming = [{ name: 'Default', items: [{ id: 'new', kind: 'Characters', hanzi: '木' }] }, { name: 'Travel', items: [] }];
+  act(() => workspace.collectionActions.importWorkspace(incoming, 'merge'));
+  expect(workspace.saved).toEqual(['old', 'new']);
+  expect(workspace.bookmarkCollections.map(c => c.name)).toEqual(['Default', 'Old only', 'Travel']);
+  act(() => workspace.collectionActions.importWorkspace(incoming, 'replace'));
+  expect(workspace.saved).toEqual(['new']);
+  expect(workspace.bookmarkCollections.map(c => c.name)).toEqual(['Default', 'Travel']);
+  expect(JSON.parse(localStorage.getItem(COLLECTIONS_STORAGE_KEY) ?? '{}').collections.map((c: { name: string }) => c.name)).toEqual(['Default', 'Travel']);
+  act(() => workspace.collectionActions.newWorkspace());
+  expect(workspace.bookmarkCollections.map(c => [c.name, c.itemIds])).toEqual([['Default', []]]);
+});

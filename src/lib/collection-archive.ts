@@ -2,11 +2,12 @@ import { strFromU8, strToU8, unzipSync, zipSync } from 'fflate';
 import { COLLECTION_FILE_FORMAT, COLLECTION_FILE_MAX_BYTES, COLLECTION_FILE_VERSION, collectionFile, parseCollectionFile, type BookmarkCollection, type CollectionFileItem, type CollectionItemInfo } from './collections';
 
 export const COMPILATION_FORMAT = 'mandarin-tutor-compilation';
-export const COMPILATION_FILENAME = 'mandarin-tutor-compilation.json';
+export const WORKSPACE_FORMAT = 'mandarin-tutor-workspace';
+export const COMPILATION_FILENAME = 'workspace.json';
 /** Local calendar date matches the date learners see when naming their backup. */
 export function compilationFilename(zipped = false, date = new Date()): string {
   const day = [date.getFullYear(), String(date.getMonth() + 1).padStart(2, '0'), String(date.getDate()).padStart(2, '0')].join('-');
-  return `collections-${day}.${zipped ? 'zip' : 'json'}`;
+  return `workspace-${day}.${zipped ? 'zip' : 'json'}`;
 }
 export type CompilationCollection = { name: string; items: CollectionFileItem[] };
 export type ParsedCompilation = { ok: true; collections: CompilationCollection[] } | { ok: false; error: string };
@@ -14,7 +15,7 @@ export type ParsedCompilation = { ok: true; collections: CompilationCollection[]
 /** One document preserves topic collections separately, without leaking local IDs.
  * Both export paths use it; ZIP is only an optional envelope for this one document. */
 export function compilationText(collections: readonly BookmarkCollection[], describe: (id: string) => CollectionItemInfo | undefined, now = new Date().toISOString()): string {
-  return `${JSON.stringify({ format: COMPILATION_FORMAT, version: 1, exportedAt: now, collections: collections.map(collection => {
+  return `${JSON.stringify({ format: WORKSPACE_FORMAT, version: 1, exportedAt: now, collections: collections.map(collection => {
     const { name, items } = collectionFile(collection, describe, now);
     return { name, items };
   }) }, null, 2)}\n`;
@@ -25,20 +26,21 @@ export function collectionArchive(text: string, filename = COMPILATION_FILENAME)
   return new Uint8Array(zipSync({ [filename]: strToU8(text) }));
 }
 
-/** Compilation-only contract: reject old single-collection files, not reinterpret them. */
+/** Workspace and previously exported compilation documents share the same collections contract.
+ * Reject old single-collection files, rather than reinterpreting them. */
 export function parseCompilation(text: string): ParsedCompilation {
-  if (strToU8(text).length > COLLECTION_FILE_MAX_BYTES) return { ok: false, error: 'The compilation is too large (maximum 5 MB).' };
+  if (strToU8(text).length > COLLECTION_FILE_MAX_BYTES) return { ok: false, error: 'The workspace file is too large (maximum 5 MB).' };
   let data: unknown;
   try { data = JSON.parse(text); } catch { return { ok: false, error: 'This file is not valid JSON.' }; }
-  if (!data || typeof data !== 'object' || Array.isArray(data)) return { ok: false, error: 'This is not a Mandarin Tutor compilation file.' };
+  if (!data || typeof data !== 'object' || Array.isArray(data)) return { ok: false, error: 'This is not a Mandarin Tutor workspace or compilation file.' };
   const value = data as Record<string, unknown>;
-  if (value['format'] !== COMPILATION_FORMAT || value['version'] !== 1 || !Array.isArray(value['collections']) || !value['collections'].length) {
-    return { ok: false, error: 'Use a version 1 compilation file. Older collection files are not supported.' };
+  if ((value['format'] !== WORKSPACE_FORMAT && value['format'] !== COMPILATION_FORMAT) || value['version'] !== 1 || !Array.isArray(value['collections']) || !value['collections'].length) {
+    return { ok: false, error: 'Use a version 1 workspace or compilation file. Older collection files are not supported.' };
   }
   const collections: CompilationCollection[] = [];
   for (const entry of value['collections']) {
     if (!entry || typeof entry !== 'object' || Array.isArray(entry) || typeof entry.name !== 'string' || !entry.name.trim() || !Array.isArray(entry.items)) {
-      return { ok: false, error: 'A collection in this compilation is missing its name or item list.' };
+      return { ok: false, error: 'A collection in this workspace file is missing its name or item list.' };
     }
     // Reuse exact-ID sanitisation internally, without accepting its old external format.
     const parsed = parseCollectionFile(JSON.stringify({ format: COLLECTION_FILE_FORMAT, version: COLLECTION_FILE_VERSION, name: entry.name, items: entry.items }));
@@ -51,7 +53,7 @@ export function parseCompilation(text: string): ParsedCompilation {
 /** Validate the archive before extraction; never expand oversized entries or read paths.
  * Exactly one JSON is required, so ZIPs of individual collection files are rejected. */
 export function readCompilation(bytes: Uint8Array, zipped: boolean): ParsedCompilation {
-  if (bytes.length > COLLECTION_FILE_MAX_BYTES) return { ok: false, error: 'The compilation is too large (maximum 5 MB).' };
+  if (bytes.length > COLLECTION_FILE_MAX_BYTES) return { ok: false, error: 'The workspace file is too large (maximum 5 MB).' };
   if (!zipped) return parseCompilation(strFromU8(bytes));
   try {
     let entries = 0;
@@ -63,7 +65,7 @@ export function readCompilation(bytes: Uint8Array, zipped: boolean): ParsedCompi
       return allowed && entries === 1;
     } });
     const document = Object.values(files)[0];
-    if (!valid || entries !== 1 || !document) return { ok: false, error: 'The ZIP must contain only one compilation JSON file (maximum 5 MB).' };
+    if (!valid || entries !== 1 || !document) return { ok: false, error: 'The ZIP must contain only one workspace or compilation JSON file (maximum 5 MB).' };
     return parseCompilation(strFromU8(document));
   } catch { return { ok: false, error: 'This ZIP could not be read.' }; }
 }

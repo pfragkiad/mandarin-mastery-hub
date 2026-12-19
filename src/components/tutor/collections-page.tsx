@@ -13,7 +13,7 @@ import { Checkbox } from '@/components/ui/checkbox';
 import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from '@/components/ui/dialog';
 import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle } from '@/components/ui/alert-dialog';
-import { COLLECTION_FILE_MAX_BYTES, DEFAULT_COLLECTION_ID, importTarget, uniqueCollectionName, type BookmarkCollection, type CollectionFileItem, type CollectionItemInfo, type ImportMode } from '@/lib/collections';
+import { COLLECTION_FILE_MAX_BYTES, DEFAULT_COLLECTION_ID, uniqueCollectionName, type BookmarkCollection, type CollectionFileItem, type CollectionItemInfo, type WorkspaceImportMode } from '@/lib/collections';
 import { deliverFile } from '@/lib/download-file';
 import { collectionArchive, compilationFilename, compilationText, readCompilation } from '@/lib/collection-archive';
 import { libraryEntries, savedGlyphEntry, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
@@ -47,12 +47,12 @@ import type { SheetGroup } from '@/lib/collection-sheet';
  * Sidebar: New collection from library (the Flashcards "what" filters in a window; every card they
  * match becomes a new collection), Load characters/words (a plain Hanzi list, one entry per line, pasted or from a
  * .txt/.csv file; each line becomes its most advanced card — lib/hanzi-list.ts), Import JSON
- * (compilation JSON or a ZIP containing that single JSON) and Export all.
+ * (workspace/compilation JSON or a ZIP containing that single JSON) and Export workspace.
  *
  * Cards use one shared Grid/List choice; submitted search matches recorded Hanzi, pinyin and meaning.
  * Inputs: `selected` is the collection ID from the URL (unknown or absent = Default) and
  * `tab` the open tab; `onSelect` writes both back, so Back/Forward restore them.
- * State kept here: the open dialog, files waiting for a merge/replace/new-name decision, the
+ * State kept here: the open dialog, a validated file waiting for a workspace Merge/Replace decision, the
  * unapplied Merge choices, and the last status line. Collections themselves live in the workspace (browser storage).
  *
  * A collection may hold any record, so each ID is resolved against its own library: words
@@ -68,14 +68,14 @@ type Resolved = { id: string; group: GroupName; hanzi: string; word?: Word; entr
 type NameDialog = { mode: 'create' } | { mode: 'rename' | 'duplicate'; id: string; name: string };
 export type CollectionsTab = 'cards' | 'merge' | 'print';
 type Confirm = { action: 'delete' | 'clear'; id: string; name: string; count: number };
-type PendingImport = { fileName: string; name: string; items: CollectionFileItem[] };
+type PendingImport = { fileName: string; collections: { name: string; items: CollectionFileItem[] }[] };
 
 /** Rows listed in the library selection preview before the remainder is summarised. */
 const LIBRARY_PREVIEW_ROWS = 200;
 const glyphKind = (id: string): LibraryKind | undefined => (['Characters', 'Components', 'Radicals', 'Strokes'] as const).find(kind => id.startsWith(`${kind}:`));
 const plural = (count: number, word: string) => `${count.toLocaleString('en-US')} ${word}${count === 1 ? '' : 's'}`;
 
-export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, onSelect }: { query?: string; onQuery?: (query: string) => void; selected?: string | undefined; tab?: CollectionsTab; onSelect: (id: string | undefined, options?: { replace?: boolean; tab?: CollectionsTab }) => void }) {
+export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, onSelect }: { query?: string; onQuery?: (query: string) => void; selected?: string | undefined; tab?: CollectionsTab; onSelect: (id: string | undefined, options?: { replace?: boolean; tab?: CollectionsTab; clearQuery?: boolean }) => void }) {
   const { bookmarkCollections, collectionActions, toggleSaved, items, catalogVersion, vocabularyReady, sentencePhrasesReady, ensureVocabulary, ensureSentencePhrases } = useWorkspace();
   const [listView, setListView] = useState(false);
   const [searchDraft, setSearchDraft] = useState(query);
@@ -84,7 +84,9 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
   const [nameDialog, setNameDialog] = useState<NameDialog | null>(null);
   const [draftName, setDraftName] = useState('');
   const [confirm, setConfirm] = useState<Confirm | null>(null);
-  const [pending, setPending] = useState<PendingImport[]>([]);
+  const [pending, setPending] = useState<PendingImport | null>(null);
+  const [importMode, setImportMode] = useState<WorkspaceImportMode>('merge');
+  const [workspaceConfirm, setWorkspaceConfirm] = useState<'new' | 'replace' | null>(null);
   const [status, setStatus] = useState<{ tone: 'ok' | 'error'; lines: string[] } | null>(null);
   const fileInput = useRef<HTMLInputElement>(null);
   const [exportOpen, setExportOpen] = useState(false);
@@ -199,7 +201,7 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
     onSelect(result.id, { tab: 'cards' });
   };
 
-  // Every download is the same compilation contract, including a one-collection export.
+  // Every download is the same workspace contract, including a one-collection export.
   const exportCollections = (collections: BookmarkCollection[], zipped: boolean) => {
     if (!collections.length) return;
     try {
@@ -207,7 +209,7 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
       const date = exportOpen && exportDate ? exportDate : new Date();
       const blob = new Blob([zipped ? collectionArchive(text, compilationFilename(false, date)) : text], { type: zipped ? 'application/zip' : 'application/json' });
       void deliverFile(blob, compilationFilename(zipped, date)).then(() => {
-        setStatus({ tone: 'ok', lines: [`Exported ${plural(collections.length, 'collection')} in one compilation${zipped ? ' ZIP' : ' JSON'} file.`] });
+        setStatus({ tone: 'ok', lines: [`Exported ${plural(collections.length, 'collection')} in one workspace${zipped ? ' ZIP' : ' JSON'} file.`] });
         setExportOpen(false);
       }).catch(() => setStatus({ tone: 'error', lines: ['Could not export collections. Please try again.'] }));
     } catch { setStatus({ tone: 'error', lines: ['Could not export collections. Please try again.'] }); }
@@ -216,54 +218,44 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
   const exportAll = () => { setExportDate(new Date()); setExportIds(bookmarkCollections.map(collection => collection.id)); setExportZip(false); setExportFilter(''); setExportOpen(true); };
   const exportSelected = bookmarkCollections.filter(collection => exportIds.includes(collection.id));
   const exportItemCount = exportSelected.reduce((count, collection) => count + collection.itemIds.length, 0);
-  // Name filtering only narrows the checklist; hidden selections remain in the compilation.
+  // Name filtering only narrows the checklist; hidden selections remain in the workspace.
   const exportVisible = bookmarkCollections.filter(collection => collection.name.toLocaleLowerCase().includes(exportFilter.trim().toLocaleLowerCase()));
   const exportAllChecked = exportSelected.length === bookmarkCollections.length;
 
 
-  const applyImport = (file: PendingImport, mode: ImportMode, copyName?: string): string => {
-    const result = collectionActions.importFile(file, mode, copyName);
-    const unmatched = librariesReady ? file.items.filter(item => !resolve(item.id)).length : 0;
-    onSelect(result.id === DEFAULT_COLLECTION_ID ? undefined : result.id);
-    return `${file.fileName}: ${plural(result.added, 'item')} added${mode === 'replace' ? ' (replaced the old list)' : ''}${unmatched ? `, ${unmatched.toLocaleString('en-US')} not found in this app (kept)` : ''}.`;
-  };
+  // Validate the entire document before showing a preview or changing any collection.
+  // A single workspace-level decision applies atomically; Cancel never imports anything.
   const readFiles = async (files: FileList | null) => {
-    if (!files?.length) return;
-    const lines: string[] = [];
-    const conflicts: PendingImport[] = [];
-    let failed = false;
-    for (const file of Array.from(files)) {
-      if (file.size > COLLECTION_FILE_MAX_BYTES) { lines.push(`${file.name}: too large to be a collection file.`); failed = true; continue; }
-      const parsed = readCompilation(new Uint8Array(await file.arrayBuffer()), file.name.toLowerCase().endsWith('.zip'));
-      if (!parsed.ok) { lines.push(`${file.name}: ${parsed.error}`); failed = true; continue; }
-      for (const collection of parsed.collections) {
-        const next = { fileName: file.name, name: collection.name, items: collection.items };
-        // Queue all collections, not only conflicts: later decisions must not be overwritten
-        // by a stale render or by duplicate names inside the same compilation.
-        conflicts.push(next);
-      }
-    }
-    if (fileInput.current) fileInput.current.value = '';
-    setPending(conflicts);
-    setStatus(lines.length ? { tone: failed ? 'error' : 'ok', lines } : null);
-  };
-  const decide = (mode: ImportMode, copyName?: string) => {
-    const [file, ...rest] = pending;
+    const file = files?.[0];
     if (!file) return;
-    const line = applyImport(file, mode, copyName);
-    setPending(rest);
-    setStatus(previous => ({ tone: previous?.tone ?? 'ok', lines: [...(previous?.lines ?? []), line] }));
+    if (fileInput.current) fileInput.current.value = '';
+    try {
+      if (file.size > COLLECTION_FILE_MAX_BYTES) { setStatus({ tone: 'error', lines: [`${file.name}: too large (maximum 5 MB).`] }); return; }
+      const parsed = readCompilation(new Uint8Array(await file.arrayBuffer()), file.name.toLowerCase().endsWith('.zip'));
+      if (!parsed.ok) { setStatus({ tone: 'error', lines: [`${file.name}: ${parsed.error}`] }); return; }
+      setStatus(null);
+      setImportMode('merge');
+      setPending({ fileName: file.name, collections: parsed.collections });
+    } catch { setStatus({ tone: 'error', lines: [`${file.name}: could not read this workspace file.`] }); }
   };
-
-  // Import non-conflicting collections in order; same-name collections use the existing
-  // Merge / Replace / Import as new dialog. Each workspace update precedes the next item.
-  useEffect(() => {
-    const file = pending[0];
-    if (!file || importTarget(bookmarkCollections, file.name)) return;
-    const line = applyImport(file, 'copy');
-    setPending(rest => rest.slice(1));
-    setStatus(previous => ({ tone: previous?.tone ?? 'ok', lines: [...(previous?.lines ?? []), line] }));
-  }, [pending, bookmarkCollections]);
+  const applyWorkspaceImport = () => {
+    if (!pending) return;
+    collectionActions.importWorkspace(pending.collections, importMode);
+    const unmatched = librariesReady ? pending.collections.reduce((count, collection) => count + collection.items.filter(item => !resolve(item.id)).length, 0) : 0;
+    setStatus({ tone: 'ok', lines: [`${importMode === 'replace' ? 'Replaced the workspace' : 'Merged into the workspace'} from ${pending.fileName} · ${plural(pending.collections.length, 'collection')}${unmatched ? ` · ${plural(unmatched, 'unmatched item')} kept` : ''}.`] });
+    setPending(null);
+    setWorkspaceConfirm(null);
+    setCollectionFilter('');
+    onSelect(undefined, { tab: 'cards', clearQuery: true });
+  };
+  const confirmWorkspace = () => {
+    if (workspaceConfirm === 'replace') { applyWorkspaceImport(); return; }
+    collectionActions.newWorkspace();
+    setWorkspaceConfirm(null);
+    setCollectionFilter('');
+    onSelect(undefined, { tab: 'cards', clearQuery: true });
+    setStatus({ tone: 'ok', lines: ['Started a new workspace with an empty Default collection.'] });
+  };
 
   const openCreate = () => { setDraftName(''); setNameDialog({ mode: 'create' }); };
   const openDuplicate = () => { setDraftName(uniqueCollectionName(bookmarkCollections, `${current.name} copy`)); setNameDialog({ mode: 'duplicate', id: current.id, name: current.name }); };
@@ -298,14 +290,13 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
     setMergeSources([]); setMergeName(''); setMergeInto('current');
     onSelect(result.id === DEFAULT_COLLECTION_ID ? undefined : result.id, { tab: 'cards' });
   };
-  const conflict = pending[0];
   const section = (label: string, count: number, icon: ReactNode, children: ReactNode) => <section key={label} className="glyph-usage-section collections-section" aria-label={label}>
     <h3 className="eyebrow">{icon}{`${label} (${count.toLocaleString('en-US')})`.toUpperCase()}</h3>{children}
   </section>;
 
   return <div className="page-enter library-page collections-page">
     <div className="page-heading library-heading has-heading-mark"><div><div className="eyebrow">SAVE · GROUP · SHARE</div><h1>Collections</h1></div>{/* Decorative title mark, as on Glyphs (汉字). */}<span className="heading-hanzi" lang="zh-CN" aria-hidden="true">收藏<span>shōu cáng</span></span></div>
-      <input ref={fileInput} type="file" accept="application/json,application/zip,.json,.zip" multiple hidden aria-label="Compilation files to import" onChange={event => { void readFiles(event.target.files); }}/>
+      <input ref={fileInput} type="file" accept="application/json,application/zip,.json,.zip" hidden aria-label="Workspace file to import" onChange={event => { void readFiles(event.target.files); }}/>
 
     {status && <div className={`collections-status${status.tone === 'error' ? ' is-error' : ''}`} role={status.tone === 'error' ? 'alert' : 'status'}>{status.lines.map((line, index) => <p key={index}>{line}</p>)}</div>}
 
@@ -323,8 +314,9 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
         </Button>)}
         </nav>
         <div className="collections-sidebar-footer"><div className="collections-sidebar-backup">
-          <Button variant="outline" onClick={() => fileInput.current?.click()} title="Import JSON / ZIP"><Upload aria-hidden="true"/>Import</Button>
-          <Button variant="outline" onClick={exportAll}><Download aria-hidden="true"/>Export all</Button>
+          <Button variant="outline" onClick={() => setWorkspaceConfirm('new')}><FolderPlus aria-hidden="true"/>New workspace</Button>
+          <Button variant="outline" onClick={() => fileInput.current?.click()} title="Import workspace or compilation JSON / ZIP"><Upload aria-hidden="true"/>Import workspace</Button>
+          <Button variant="outline" onClick={exportAll}><Download aria-hidden="true"/>Export workspace</Button>
         </div>
         <p className="collections-storage-note">Stored in this browser only. Export to back up or move devices.</p></div>
       </aside>
@@ -405,7 +397,7 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
     </div>
 
     <Dialog open={exportOpen} onOpenChange={setExportOpen}><DialogContent className="collections-dialog collections-export-dialog">
-      <div className="collections-export-heading"><DialogTitle>Export collections</DialogTitle>
+      <div className="collections-export-heading"><DialogTitle>Export workspace</DialogTitle>
         <DialogDescription>Save your collections as a backup, or move them to another device.</DialogDescription></div>
       <section className="collections-export-section" aria-label="Collections to export">
         <div className="collections-export-caption"><span>Collections</span>{bookmarkCollections.length > 8 && <span>{bookmarkCollections.length} total</span>}</div>
@@ -492,32 +484,35 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
     </div><DetailSheetResizeHandle resize={addResize} label="Resize form width"/>
     </DialogContent></Dialog>
 
-    <Dialog open={Boolean(conflict && importTarget(bookmarkCollections, conflict.name))} onOpenChange={open => { if (!open) setPending(rest => rest.slice(1)); }}><DialogContent className="collections-dialog">
-      <DialogTitle>“{conflict?.name}” already exists</DialogTitle>
-      <DialogDescription>{conflict?.fileName} holds {plural(conflict?.items.length ?? 0, 'item')}. Merge it into the collection you already have, replace that collection, or import the file under a new name.</DialogDescription>
-      {conflict && <ImportConflictChoices key={`${conflict.fileName}:${pending.length}`} suggestedName={uniqueCollectionName(bookmarkCollections, conflict.name)} onDecide={decide} onSkip={() => setPending(rest => rest.slice(1))}/>}
+    <Dialog open={pending !== null && workspaceConfirm === null && !exportOpen} onOpenChange={open => { if (!open) setPending(null); }}><DialogContent className="collections-dialog collections-export-dialog">
+      <DialogTitle>Import workspace</DialogTitle>
+      <DialogDescription>Import a workspace or compilation file. Choose one action for all its collections.</DialogDescription>
+      {pending && <>
+        <section className="collections-export-section" aria-label="Import preview">
+          <div className="collections-export-caption"><span>Preview</span><span>{plural(pending.collections.length, 'collection')} · {plural(pending.collections.reduce((count, collection) => count + collection.items.length, 0), 'item')}</span></div>
+          <p className="library-note">{pending.fileName}</p>
+          <div className="collections-export-box"><div className="collections-export-list">{pending.collections.map((collection, index) => <div className="collections-export-row" key={index}><Bookmark size={14} aria-hidden="true"/><span className="collections-list-name">{collection.name}</span><span className="collections-list-count">{plural(collection.items.length, 'item')}</span></div>)}</div></div>
+        </section>
+        <fieldset className="collections-merge-group"><legend className="eyebrow">IMPORT MODE</legend>
+          <RadioGroup value={importMode} onValueChange={value => setImportMode(value === 'replace' ? 'replace' : 'merge')} aria-label="Import mode">
+            <label className={`collections-export-format${importMode === 'merge' ? ' is-selected' : ''}`} htmlFor="workspace-import-merge"><RadioGroupItem id="workspace-import-merge" value="merge"/><span><strong>Merge into this workspace</strong><small>Keep existing collections; combine cards in collections with the same name, without duplicates.</small></span></label>
+            <label className={`collections-export-format${importMode === 'replace' ? ' is-selected' : ''}`} htmlFor="workspace-import-replace"><RadioGroupItem id="workspace-import-replace" value="replace"/><span><strong>Replace this workspace</strong><small>Remove current collections and restore only those in the file. Default is always kept.</small></span></label>
+          </RadioGroup>
+        </fieldset>
+        <div className="collections-dialog-actions"><Button variant="outline" onClick={() => setPending(null)}>Cancel</Button><Button onClick={() => importMode === 'replace' ? setWorkspaceConfirm('replace') : applyWorkspaceImport()}><Upload aria-hidden="true"/>{importMode === 'replace' ? 'Replace workspace' : 'Merge workspace'}</Button></div>
+      </>}
     </DialogContent></Dialog>
+
+    <AlertDialog open={workspaceConfirm !== null} onOpenChange={open => { if (!open) setWorkspaceConfirm(null); }}><AlertDialogContent>
+      <AlertDialogHeader><AlertDialogTitle>{workspaceConfirm === 'replace' ? 'Replace this workspace?' : 'Start a new workspace?'}</AlertDialogTitle>
+        <AlertDialogDescription>{workspaceConfirm === 'replace' ? 'All current collections and their bookmarks will be replaced by the file’s collections.' : 'All current collections and their bookmarks will be removed. A fresh, empty Default collection will remain.'} Export your current workspace first if you want to keep a copy. Library cards and preferences are not affected.</AlertDialogDescription></AlertDialogHeader>
+      <AlertDialogFooter><AlertDialogCancel>Cancel</AlertDialogCancel><Button variant="outline" onClick={() => { setWorkspaceConfirm(null); exportAll(); }}><Download aria-hidden="true"/>Export first</Button><AlertDialogAction onClick={confirmWorkspace}>{workspaceConfirm === 'replace' ? 'Replace workspace' : 'Start fresh'}</AlertDialogAction></AlertDialogFooter>
+    </AlertDialogContent></AlertDialog>
 
     <AlertDialog open={confirm !== null} onOpenChange={open => { if (!open) setConfirm(null); }}><AlertDialogContent>
       <AlertDialogHeader><AlertDialogTitle>{confirm?.action === 'delete' ? `Delete “${confirm.name}”?` : `Clear “${confirm?.name}”?`}</AlertDialogTitle>
         <AlertDialogDescription>{confirm?.action === 'delete' ? `The collection and its ${plural(confirm.count, 'bookmark')} will be removed from this browser.` : `All ${plural(confirm?.count ?? 0, 'bookmark')} will be removed from this collection.`} The cards themselves are not affected. Export it first if you want a copy.</AlertDialogDescription></AlertDialogHeader>
       <AlertDialogFooter><AlertDialogCancel>Cancel</AlertDialogCancel><AlertDialogAction onClick={runConfirm}>{confirm?.action === 'delete' ? 'Delete' : 'Clear'}</AlertDialogAction></AlertDialogFooter>
     </AlertDialogContent></AlertDialog>
-  </div>;
-}
-
-/** The three answers for a file whose collection name already exists (Default included):
- * merge into it, replace it, or import the file as a new collection under a name typed here.
- * Kept as its own component so each waiting file starts with its own suggested name. */
-function ImportConflictChoices({ suggestedName, onDecide, onSkip }: { suggestedName: string; onDecide: (mode: ImportMode, copyName?: string) => void; onSkip: () => void }) {
-  const [name, setName] = useState(suggestedName);
-  return <div className="collections-dialog-choices">
-    <Button onClick={() => onDecide('merge')}>Merge<small>Add the new items, keep the old ones</small></Button>
-    <Button variant="outline" onClick={() => onDecide('replace')}>Replace<small>Keep only the file's items</small></Button>
-    <form className="collections-dialog-form collections-import-new" onSubmit={event => { event.preventDefault(); if (name.trim()) onDecide('copy', name); }}>
-      <label htmlFor="import-new-name">Or import it as a new collection named</label>
-      <div className="collections-import-new-row"><Input id="import-new-name" maxLength={60} value={name} onChange={event => setName(event.target.value)}/><Button type="submit" variant="outline" disabled={!name.trim()}>Import as new</Button></div>
-    </form>
-    <Button variant="ghost" onClick={onSkip}>Skip this file</Button>
   </div>;
 }

@@ -1589,3 +1589,8 @@
 
 # Shared selection controls
 - [x] Shared Checkbox/RadioGroup controls now carry Export’s square checkbox and inset radio-dot styles everywhere, including Merge. Browser-verified equal dimensions, selections and wide/narrow layouts; 22 collection tests pass and build OK.
+
+# Single active workspace
+- [x] Renamed workspace file actions and dated exports; game Compilations unchanged.
+- [x] Workspace/compilation JSON or single-file ZIP imports use one atomic Merge/Replace choice with confirmation and Export first; New workspace confirms an empty Default.
+- [x] 43 focused tests pass; browser verified Merge, Replace/cancel, preview/cancel, dated JSON/ZIP exports and ZIP reimport, Export first, reload persistence, narrow layout and reset search state.

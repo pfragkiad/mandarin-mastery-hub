@@ -10,7 +10,7 @@ export const Route = createFileRoute('/collections')({
     ...(typeof search['collection'] === 'string' && search['collection'].trim() ? { collection: search['collection'] } : {}),
     ...(search['tab'] === 'merge' || search['tab'] === 'print' ? { tab: search['tab'] } : {}),
   }),
-  head: () => pageHead('Collections', 'Organise bookmarked Mandarin words, phrases, idioms, characters, components and radicals into collections, and import or export each one as a JSON file.'),
+  head: () => pageHead('Collections', 'Organise bookmarked Mandarin words, phrases, idioms, characters, components and radicals into collections, and import or export your workspace as JSON or ZIP.'),
   component: CollectionsRoute,
 });
 function CollectionsRoute() {
@@ -18,5 +18,5 @@ function CollectionsRoute() {
   const navigate = Route.useNavigate();
   const tab = search.tab ?? 'cards';
   // One navigation sets both values; a call that names no tab keeps the open one.
-  return <CollectionsPage selected={search.collection} tab={tab} query={search.q ?? ''} onQuery={q => { void navigate({ search: previous => { const { q: _oldQuery, ...rest } = previous; return { ...rest, ...(q ? { q } : {}) }; }, resetScroll: false }); }} onSelect={(collection, options = {}) => { const next = options.tab ?? tab; void navigate({ search: { ...(collection ? { collection } : {}), ...(next !== 'cards' ? { tab: next } : {}), ...(collection === search.collection && search.q ? { q: search.q } : {}) }, resetScroll: false, replace: options.replace ?? false }); }}/>;
+  return <CollectionsPage selected={search.collection} tab={tab} query={search.q ?? ''} onQuery={q => { void navigate({ search: previous => { const { q: _oldQuery, ...rest } = previous; return { ...rest, ...(q ? { q } : {}) }; }, resetScroll: false }); }} onSelect={(collection, options = {}) => { const next = options.tab ?? tab; void navigate({ search: { ...(collection ? { collection } : {}), ...(next !== 'cards' ? { tab: next } : {}), ...(!options.clearQuery && collection === search.collection && search.q ? { q: search.q } : {}) }, resetScroll: false, replace: options.replace ?? false }); }}/>;
 }

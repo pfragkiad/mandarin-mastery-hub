@@ -7,15 +7,22 @@ const NOW = '2026-12-19T08:50:00.000Z';
 const fixtures = () => toggleCollectionItem(createCollection(restoreCollections(null, NOW), 'a', '学习', NOW), 'a', 'Characters:木', NOW);
 const describeItem = (id: string) => id === 'Characters:木' ? { kind: 'Characters', hanzi: '木' } : undefined;
 
-describe('compilation export/import', () => {
+describe('workspace export/import', () => {
+  it('accepts previously exported compilation files and exports the workspace marker', () => {
+    const text = compilationText(fixtures(), describeItem, NOW);
+    expect(JSON.parse(text).format).toBe('mandarin-tutor-workspace');
+    const legacy = text.replace('mandarin-tutor-workspace', 'mandarin-tutor-compilation');
+    expect(parseCompilation(legacy)).toEqual(parseCompilation(text));
+    expect(readCompilation(collectionArchive(legacy), true)).toEqual(parseCompilation(text));
+  });
   it('names JSON and ZIP backups with a zero-padded local yyyy-MM-dd date', () => {
     const day = new Date(2026, 0, 9, 23, 30);
-    expect(compilationFilename(false, day)).toBe('collections-2026-01-09.json');
-    expect(compilationFilename(true, day)).toBe('collections-2026-01-09.zip');
+    expect(compilationFilename(false, day)).toBe('workspace-2026-01-09.json');
+    expect(compilationFilename(true, day)).toBe('workspace-2026-01-09.zip');
   });
   it('keeps the dated JSON filename inside the ZIP', () => {
     const filename = compilationFilename(false, new Date(2026, 11, 19));
-    expect(Object.keys(unzipSync(collectionArchive(compilationText(fixtures(), describeItem, NOW), filename)))).toEqual(['collections-2026-12-19.json']);
+    expect(Object.keys(unzipSync(collectionArchive(compilationText(fixtures(), describeItem, NOW), filename)))).toEqual(['workspace-2026-12-19.json']);
   });
   it('keeps all collections including empty Default in one JSON document', () => {
     const parsed = parseCompilation(compilationText(fixtures(), describeItem, NOW));
