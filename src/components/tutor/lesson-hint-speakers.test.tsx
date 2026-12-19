@@ -39,6 +39,8 @@ vi.mock('./workspace', () => ({
     items: [
       { id: 'jintian', hanzi: '今天', pinyin: 'jīntiān', meaning: 'today', collection: 'Time', level: 'Level 1', audio: { url: 'https://example.com/jintian.mp3', source: 'Test', license: 'Test' } },
       { id: 'ban', hanzi: '半', pinyin: 'bàn', meaning: 'half', collection: 'Numbers', level: 'Level 1', hskLevel: 1, hsk_index: 7, audio: null },
+      { id: 'hao3', hanzi: '好', pinyin: 'hǎo', meaning: 'good', collection: 'Test', level: 'Level 1', audio: null },
+      { id: 'hao4', hanzi: '好', pinyin: 'hào', meaning: 'to be fond of; to like', collection: 'Test', level: 'Level 5', audio: { url: 'https://example.com/hao4.mp3', source: 'Test', license: 'Test' } },
     ],
     saved: [], toggleSaved: () => {},
     preferences: { includeTraditional: false, pinyin: true, slow: false },
@@ -177,7 +179,8 @@ describe('quick-card speakers', () => {
   it('speaks the containing word from its own recording without leaving the popup', () => {
     const card = openPopupFor('今');
     const row = wordRow(card, 'In the word')!;
-    fireEvent.click(within(row).getByRole('button', { name: 'Listen to 今天' }));
+    const group = row.closest<HTMLElement>('.lesson-hint-containing-word')!;
+    fireEvent.click(within(group).getByRole('button', { name: 'Listen to 今天' }));
     const spoken = vi.mocked(audio.playPronunciation).mock.calls[0];
     expect(spoken?.[0]).toEqual({
       text: '今天', reading: 'jīntiān', audio: { url: 'https://example.com/jintian.mp3', source: 'Test', license: 'Test' },
@@ -186,6 +189,19 @@ describe('quick-card speakers', () => {
     const link = row.querySelector('a.lesson-hint-word-target')!;
     expect(link.getAttribute('data-to')).toBe('/vocabulary');
     expect(link.getAttribute('data-search')).toContain('jintian');
+  });
+
+  it('plays an alternate word reading from its own recording rather than the hero reading', () => {
+    const card = openPopupFor('好', '好');
+    const group = Array.from(card.querySelectorAll<HTMLElement>('.lesson-hint-word-group'))
+      .find(entry => entry.textContent?.includes('to be fond of; to like'));
+    if (!group) throw new Error('Missing alternate word');
+    fireEvent.click(within(group).getByRole('button', { name: 'Listen to 好' }));
+    expect(vi.mocked(audio.playPronunciation).mock.calls.at(-1)?.[0]).toEqual({
+      text: '好', reading: 'hào', audio: { url: 'https://example.com/hao4.mp3', source: 'Test', license: 'Test' },
+    });
+    expect(card.isConnected).toBe(true);
+    expect(group.querySelector('.lesson-hint-word-target')?.getAttribute('data-search')).toContain('hao4');
   });
 
   it('speaks a reused kind reading from the hero without losing the exact record link', () => {

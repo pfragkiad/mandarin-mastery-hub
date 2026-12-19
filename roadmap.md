@@ -1619,3 +1619,8 @@
 - [x] Cap primary hint translations at three readable lines with ellipses and preserve full underlying text; browser-verified a long recorded 㐆 translation.
 - [x] Place meaning/reading pills below translations in a wrapping row; browser-verified at 1280/390/320/240px, with all 51 focused hint tests passing.
 - [x] Align wrapped count pills exactly with the translation’s left edge, without leading spacing; verified both same-row and separate-row pills.
+
+# Hint alternate-reading audio
+- [x] Move alternate readings/audio above their translations, preserving exact word/glyph identities; 好 verified at 1280/390px.
+- [x] Reuse bordered speaker plus Sound chart / eligible tone links across hint pronunciation controls; exact 好 hào Sound chart navigation verified and 52 hint tests pass. Audible playback for unrecorded hào unavailable in headless browser (no Mandarin voice); exact audio request covered by test.
+- [x] Match containing-word groups to the same reading/audio, translation and linked role layout; 除了 verified at 1280/390px.

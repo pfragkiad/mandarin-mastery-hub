@@ -5043,6 +5043,8 @@ html:root .lesson-hints-toggle.is-toolbar strong { font-size: var(--ui-control-s
 .lesson-hint-header { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 12px; }
 .lesson-hint-translation-group { overflow: hidden; border-radius: var(--control-radius); background: var(--secondary); }
 .lesson-hint-group-meaning { padding: 12px; font-size: var(--hint-text-size); line-height: var(--hint-text-line); font-weight: 600; white-space: normal; overflow-wrap: anywhere; }
+.lesson-hint-group-meaning > .lesson-hint-translation-reading { display: flex; margin-bottom: 6px; font-weight: 400; }
+html:root .lesson-hint-translation-reading > .pinyin { font-size: var(--small-card-pinyin-size); line-height: var(--small-card-pinyin-line); }
 /* Clamp only the translation: count controls remain visible and wrap independently. */
 .lesson-hint-primary-meaning { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
 .lesson-hint-meaning-counts { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 6px; }
