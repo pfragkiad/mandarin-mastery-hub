@@ -1586,3 +1586,6 @@
 # Click hints and consistent small-card targets
 - [x] Radical, Traditional, HSK, secondary-reading and style hints share click/tap/keyboard opening, with card-navigation isolation; one divider below Collections tabs.
 - [x] Matched Words' smaller inner quick-card target for Characters/Radicals, keeping copy and corner badges outside it; verified identical 44px targets in Grid/List and narrow screens, glyph quick cards, badge click isolation, Escape and one tab divider. 39 focused tests pass.
+
+# Shared selection controls
+- [x] Shared Checkbox/RadioGroup controls now carry Export’s square checkbox and inset radio-dot styles everywhere, including Merge. Browser-verified equal dimensions, selections and wide/narrow layouts; 22 collection tests pass and build OK.
