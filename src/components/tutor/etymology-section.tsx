@@ -10,7 +10,7 @@ import { CardSourceAction, CardSourceUnavailable, type CardSourceDestination } f
 import { HintBody, SourceInfo } from './source-info';
 import { HowellEntry, HowellKeyInfo } from './howell-entry';
 import { useWorkspace } from './workspace';
-import { HintChar, HintGlyphs } from './lesson-hints';
+import { HintChar, HintGlyphs, LessonHintsProvider, useLessonHints } from './lesson-hints';
 import { SentenceHints } from './sentence-section';
 import { glyphScript, libraryDestination } from '@/lib/character-library';
 import { openDetailsHint } from '@/lib/tile-hints';
@@ -110,6 +110,16 @@ function ShuowenReviewNotes({ entries }: { entries: EtymologyEntry[] }) {
  *  Duplicate headwords keep their own source IDs; review headwords never change library
  *  associations, pronunciation or geometry. HintGlyphs preserves the exact source text;
  *  quick cards describe modern exact records, not inferred Classical readings. */
+/** Keep the passage byte-for-byte readable while making each Han character an
+ * independent modern-record hint, never a direct link or a Classical reading. */
+function ShuowenGlyphs({ text }: { text: string }) {
+  const hints = useLessonHints();
+  if (!hints?.enabled) return <>{text}</>;
+  return <>{Array.from(text).map((glyph, index) => /^\p{Script=Han}$/u.test(glyph)
+    ? <HintChar key={index} glyph={glyph} className="reference-glyph-target shuowen-inline-glyph" lang="zh-CN"/>
+    : glyph)}</>;
+}
+
 export function ShuowenSection({ entries }: { entries: EtymologyEntry[] }) {
   const panelId = useId();
   const [open, toggle] = useClassicalOpen();
@@ -124,7 +134,7 @@ export function ShuowenSection({ entries }: { entries: EtymologyEntry[] }) {
     {entries.map(entry => {
       const t = entry.translation;
       return t && <div key={entry.id} className="etymology-translation" data-source-entry={entry.id}>
-        <p className="etymology-text" lang="en">{t.uncertain && <UncertainMark checked={Boolean(t.editorialReview?.caseEvidence)}/>}<span className="etymology-translation-text" lang="en"><HintGlyphs text={t.text}/></span></p>
+        <p className="etymology-text" lang="en">{t.uncertain && <UncertainMark checked={Boolean(t.editorialReview?.caseEvidence)}/>}<span className="etymology-translation-text" lang="en"><ShuowenGlyphs text={t.text}/></span></p>
       </div>;
     })}
     <button type="button" className="etymology-advanced-toggle" aria-expanded={open} aria-controls={open ? panelId : undefined} onClick={toggle}>
@@ -137,10 +147,10 @@ export function ShuowenSection({ entries }: { entries: EtymologyEntry[] }) {
       {entries.map(entry => {
         const reading = entry.translation?.editorialReview?.sourceReading;
         return <div key={entry.id} className="etymology-classical-entry">
-          <p className="etymology-text etymology-classical" lang="lzh"><HintGlyphs text={entry.text}/></p>
+          <p className="etymology-text etymology-classical" lang="lzh"><ShuowenGlyphs text={entry.text}/></p>
           {reading && <>
             <p className="etymology-advanced-note">Editorial reading · partial review · imported original above is unchanged</p>
-            <p className="etymology-text etymology-classical" lang="lzh"><HintGlyphs text={`${reading.headword} — ${reading.text}`}/></p>
+            <p className="etymology-text etymology-classical" lang="lzh"><ShuowenGlyphs text={`${reading.headword} — ${reading.text}`}/></p>
           </>}
         </div>;
       })}
@@ -306,7 +316,7 @@ export function EtymologyPanel({ view, headless = false }: { view: EtymologyView
     const shuowen = view.entries.filter(entry => entry.sourceId === 'shuowen');
     return <div className="etymology-entries">
       {howell.map(entry => <HowellBlock key={entry.id} entry={entry} glyph={view.glyph}/>)}
-      {shuowen.length > 0 && <SentenceHints backLabel={view.glyph}><ShuowenSection entries={shuowen}/></SentenceHints>}
+      {shuowen.length > 0 && <LessonHintsProvider enabled backLabel={view.glyph}><ShuowenSection entries={shuowen}/></LessonHintsProvider>}
     </div>;
   }
   if (view.status === 'context-review-required') {

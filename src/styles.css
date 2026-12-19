@@ -5792,6 +5792,9 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-substitu
    includes leading and visibly drops the triangle below the letters. */
 .etymology-section .etymology-text:has(> .etymology-uncertain-trigger) { display: flex; align-items: last baseline; gap: 5px; }
 .etymology-section .etymology-translation-text { min-width: 0; }
+/* Shuowen references use the shared glyph-relative quick-card frame, with larger
+   ink than the surrounding prose; source text and punctuation stay unchanged. */
+html:root .etymology-section .reference-glyph-target.shuowen-inline-glyph.lesson-hint-char { font-family: var(--font-hanzi); font-size: 28px; font-weight: 400; line-height: 1.2; vertical-align: middle; margin-inline: 2px; }
 .etymology-section .etymology-uncertain-trigger { display: inline-flex; flex: 0 0 20px; align-items: flex-end; justify-content: center; width: 20px; height: 20px; margin-left: -3px; border-radius: 999px; color: var(--experimental); }
 /* The 14px triangle is centred in a 20px hover circle; the -3px margin lets the circle overhang so
    the triangle's own left edge lines up with the Advanced arrow below, and the 5px gap starts the
