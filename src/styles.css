@@ -7918,9 +7918,8 @@ html:root .collections-library-dialog .game-setup .shared-filter-form > .filter-
 html:root .collections-dialog-choices > button { height: auto; min-height: 44px; padding: 8px 14px; display: grid; justify-items: start; justify-content: stretch; gap: 2px; text-align: left; white-space: normal; }
 .collections-dialog-choices small { font-size: 12px; font-weight: 400; opacity: 0.8; }
 /* Merge tab and the new-name import row. */
-.collections-tabs { margin: 0; }
+.collections-tabs { margin: 0; align-self: flex-end; }
 .collections-tabs .stroke-tabs { margin: 0; border-bottom: 0; }
-.collections-tabs .stroke-tab[aria-selected='true']::after { content: none; }
 .collections-preview-actions { align-items: center; }
 .collections-preview-actions > button:last-child { flex-shrink: 0; }
 .collections-merge { display: grid; gap: 18px; max-width: 560px; }
