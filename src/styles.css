@@ -1404,10 +1404,10 @@ html .meaning-reading.pinyin { display: inline; font-size: inherit; font-style: 
 .babelstone-component-facts { display: flex; flex-direction: column; gap: 3px; }
 .babelstone-component-source { display: flex; align-items: center; gap: 6px; color: var(--muted-foreground); font-size: 10px; }
 .babelstone-glyph-link:hover, .babelstone-glyph-link:focus-visible { border-color: var(--graphical-ink); }
-.library-page .components-view-switch { margin-block: var(--library-top-gap, 16px); max-width: 100%; min-width: 0; box-sizing: border-box; }
+.library-page .components-view-switch { margin-block: var(--library-top-gap, 16px); width: 480px; max-width: 100%; min-width: 0; align-self: flex-start; box-sizing: border-box; }
 /* Source labels and counts must fit the library column, including Comfortable
    sizing; allow the labels to wrap instead of widening the page. */
-.library-page .components-view-switch > button { flex: 1 1 auto; min-width: 0; height: auto; min-height: 24px; padding-inline: 6px; white-space: normal; }
+.library-page .components-view-switch > button { flex: 1 1 0; min-width: 0; height: auto; min-height: 38px; padding: 6px 12px; white-space: normal; }
 /* This view has no range controls to stabilize: use the existing library top
    rhythm and collapse the empty action slot, as Vocabulary does. */
 .graphical-components-page .components-view-switch { margin-bottom: 0; }
@@ -4683,7 +4683,7 @@ html:root .library-page .mobile-library-filters .search-field input { height: 40
   .library-page .mobile-library-filters > form { margin-block: 0 !important; }
   /* Preserve the title-to-selector space; increase the lower margin to match
      the visible gap, including the heading's own line-box space. */
-  .library-page [role='tabpanel'] > .components-view-switch { width: 100%; margin-block: var(--library-top-gap) calc(2 * var(--library-top-gap)); }
+  .library-page [role='tabpanel'] > .components-view-switch { margin-block: var(--library-top-gap) calc(2 * var(--library-top-gap)); }
   html .library-page .components-view-switch > button,
   html:root .library-page [role='tabpanel'] > .components-view-switch > button[data-ui-button] { font-size: 13px !important; }
   /* An absent Apply/X must not leave a phantom trailing column and its gap:
@@ -8009,7 +8009,7 @@ html:root .collections-page .collections-section .glyph-usage-parents:not(.examp
 @media (min-width: 1281px) {
   .library-page [role='tabpanel']:has(> .mobile-library-filters.is-grouped) { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 10px; }
   .library-page [role='tabpanel'] > .mobile-library-filters.is-grouped { display: contents; }
-  .library-page [role='tabpanel']:has(> .mobile-library-filters.is-grouped) > :not(.mobile-library-filters, .catalog-tools-row) { flex: 1 0 100%; min-width: 0; }
+  .library-page [role='tabpanel']:has(> .mobile-library-filters.is-grouped) > :not(.mobile-library-filters, .catalog-tools-row, .components-view-switch) { flex: 1 0 100%; min-width: 0; }
   html .library-page [role='tabpanel'] > .mobile-library-filters.is-grouped > form { flex: 1 0 100%; min-width: 0; margin-bottom: 0; }
   .mobile-library-filters.is-grouped > .mobile-filter-actions { display: flex; flex: 1 1 0; flex-wrap: wrap; align-items: center; gap: 8px; min-width: 0; }
   .mobile-library-filters.is-grouped .mobile-search-actions { display: inline-flex; align-items: center; gap: 4px; }
