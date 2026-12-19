@@ -12,7 +12,8 @@ import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from '@/components/ui/dialog';
 import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle } from '@/components/ui/alert-dialog';
 import { COLLECTION_FILE_MAX_BYTES, collectionFile, collectionFileName, DEFAULT_COLLECTION_ID, importTarget, parseCollectionFile, uniqueCollectionName, type BookmarkCollection, type CollectionFileItem, type CollectionItemInfo, type ImportMode } from '@/lib/collections';
-import { deliverFile, downloadBlob } from '@/lib/download-file';
+import { deliverFile } from '@/lib/download-file';
+import { collectionArchive } from '@/lib/collection-archive';
 import { libraryEntries, savedGlyphEntry, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
 import { HANZI_LIST_MODES, parseHanziList, resolveHanziList, type HanziListKind, type HanziListMode } from '@/lib/hanzi-list';
 import { loadIdioms } from '@/lib/idioms';
@@ -177,13 +178,16 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
     void deliverFile(blob, collectionFileName(collection.name));
     setStatus({ tone: 'ok', lines: [`Exported “${collection.name}” (${plural(collection.itemIds.length, 'item')}).`] });
   };
-  // One file per collection; plain downloads so the browser can save several in a row.
+  // Export all keeps individual importable JSONs together in a single backup download.
   const exportAll = () => {
-    bookmarkCollections.forEach((collection, index) => {
-      const blob = new Blob([`${JSON.stringify(collectionFile(collection, describe), null, 2)}\n`], { type: 'application/json' });
-      setTimeout(() => downloadBlob(blob, collectionFileName(collection.name)), index * 250);
-    });
-    setStatus({ tone: 'ok', lines: [`Exported ${plural(bookmarkCollections.length, 'collection')}, one file each.`] });
+    try {
+      const blob = new Blob([collectionArchive(bookmarkCollections, describe)], { type: 'application/zip' });
+      void deliverFile(blob, 'mandarin-tutor-collections.zip').then(() => {
+        setStatus({ tone: 'ok', lines: [`Exported ${plural(bookmarkCollections.length, 'collection')} in one ZIP file.`] });
+      }).catch(() => { setStatus({ tone: 'error', lines: ['Could not export collections. Please try again.'] }); });
+    } catch {
+      setStatus({ tone: 'error', lines: ['Could not export collections. Please try again.'] });
+    }
   };
 
   const applyImport = (file: PendingImport, mode: ImportMode, copyName?: string): string => {
