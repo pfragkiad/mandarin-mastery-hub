@@ -7783,7 +7783,35 @@ html:root .collections-list-item.is-current { background: var(--accent); }
 .collections-missing { display: grid; gap: 6px; margin-top: 12px; padding: 0; list-style: none; }
 .collections-missing li { display: grid; grid-template-columns: minmax(48px, auto) auto minmax(0, 1fr) auto; gap: 12px; align-items: center; font-size: 13px; }
 .collections-missing code { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--muted-foreground); font-size: 12px; }
-.collections-export-list { max-height: 40vh; overflow-y: auto; scrollbar-gutter: stable; }
+/* Export checklist: one fixed select-all row, with scrolling confined to the collections. */
+html:root .collections-export-dialog { width: 440px; max-width: calc(100% - 32px); padding: 24px; gap: 20px; border-radius: var(--form-radius); max-height: calc(100dvh - 32px); overflow-y: auto; scrollbar-gutter: stable; }
+.collections-export-heading { display: grid; gap: 8px; }
+.collections-export-heading h2 { font-size: 16px; line-height: 24px; padding-right: 32px; }
+.collections-export-heading p { font-size: 12px; line-height: 1.5; }
+.collections-export-section { display: grid; gap: 8px; min-width: 0; }
+.collections-export-caption { display: flex; justify-content: space-between; font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted-foreground); }
+.collections-export-caption > span + span { text-transform: none; letter-spacing: 0; }
+.collections-export-box { border: 1px solid var(--border); border-radius: var(--control-radius); overflow: hidden; }
+.collections-export-row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px; align-items: center; min-height: 40px; padding: 10px 12px; }
+.collections-export-row label { font-size: 12px; font-weight: 600; cursor: pointer; }
+.collections-export-row .collections-list-count { font-size: 10px; }
+.collections-export-row.is-selected { background: color-mix(in oklab, var(--primary) 8%, var(--background)); }
+.collections-export-select-all { border-bottom: 1px solid var(--border); }
+.collections-export-list { max-height: min(240px, 32dvh); overflow-y: auto; scrollbar-gutter: stable; }
+.collections-export-empty { padding: 14px; font-size: 12px; color: var(--muted-foreground); }
+.collections-export-search { width: 100%; min-width: 0; }
+.collections-export-search input { width: 100%; min-width: 0; font-size: 12px; }
+.collections-export-formats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.collections-export-format { display: flex; align-items: flex-start; gap: 8px; padding: 12px 10px; border: 1px solid var(--border); border-radius: var(--control-radius); cursor: pointer; }
+.collections-export-format.is-selected { border-color: color-mix(in oklab, var(--primary) 55%, var(--border)); background: color-mix(in oklab, var(--primary) 6%, var(--background)); }
+.collections-export-format > button { flex-shrink: 0; margin-top: 1px; }
+.collections-export-format strong { display: block; font-size: 12px; }
+.collections-export-format small { display: block; margin-top: 4px; font-size: 11px; line-height: 1.4; color: var(--muted-foreground); }
+.collections-export-filename { display: flex; gap: 6px; align-items: center; color: var(--muted-foreground); min-width: 0; }
+.collections-export-filename code { font-size: 10px; overflow-wrap: anywhere; }
+html:root .collections-export-actions { margin-top: 0; flex-wrap: wrap; }
+html:root .collections-export-actions > button { font-size: 12px; padding-inline: 12px; }
+
 .collections-dialog-form { display: grid; gap: 8px; margin-top: 6px; }
 /* "New collection from library": wide enough for the Flashcards filter panel, scrolling inside the window. */
 .collections-library-dialog { max-width: min(1080px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); overflow-y: auto; }

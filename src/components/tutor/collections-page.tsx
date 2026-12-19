@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { Link } from '@tanstack/react-router';
-import { Bookmark, Copy, Download, FolderPlus, Layers, Merge, Pencil, Printer, Trash2, Upload, Eraser, CircleHelp, ListPlus, Library, MoreHorizontal, Search } from 'lucide-react';
+import { Bookmark, Copy, Download, FolderPlus, Layers, Merge, Pencil, Printer, Trash2, Upload, Eraser, CircleHelp, ListPlus, Library, MoreHorizontal, Search, FileText } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { DropdownMenu, DropdownMenuTrigger, DropdownMenuContent, DropdownMenuItem } from '@/components/ui/dropdown-menu';
 import { RecordLayoutToggle } from './library-tools';
@@ -86,6 +86,7 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
   const [exportOpen, setExportOpen] = useState(false);
   const [exportIds, setExportIds] = useState<string[]>([]);
   const [exportZip, setExportZip] = useState(false);
+  const [exportFilter, setExportFilter] = useState('');
   // "Load characters/words": the pasted or file text, where it goes, and the new name.
   const listInput = useRef<HTMLInputElement>(null);
   const [listOpen, setListOpen] = useState(false);
@@ -189,8 +190,13 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
     } catch { setStatus({ tone: 'error', lines: ['Could not export collections. Please try again.'] }); }
   };
   const exportOne = (collection: BookmarkCollection) => exportCollections([collection], false);
-  const exportAll = () => { setExportIds(bookmarkCollections.map(collection => collection.id)); setExportZip(false); setExportOpen(true); };
+  const exportAll = () => { setExportIds(bookmarkCollections.map(collection => collection.id)); setExportZip(false); setExportFilter(''); setExportOpen(true); };
   const exportSelected = bookmarkCollections.filter(collection => exportIds.includes(collection.id));
+  const exportItemCount = exportSelected.reduce((count, collection) => count + collection.itemIds.length, 0);
+  // Name filtering only narrows the checklist; hidden selections remain in the compilation.
+  const exportVisible = bookmarkCollections.filter(collection => collection.name.toLocaleLowerCase().includes(exportFilter.trim().toLocaleLowerCase()));
+  const exportAllChecked = exportSelected.length === bookmarkCollections.length;
+
 
   const applyImport = (file: PendingImport, mode: ImportMode, copyName?: string): string => {
     const result = collectionActions.importFile(file, mode, copyName);
@@ -367,23 +373,37 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
       </div>
     </div>
 
-    <Dialog open={exportOpen} onOpenChange={setExportOpen}><DialogContent className="collections-dialog">
-      <DialogTitle>Export collections</DialogTitle>
-      <DialogDescription>Select the collections to include. One compilation keeps their names and items separate; ZIP contains that single JSON file.</DialogDescription>
-      <div className="collections-dialog-actions"><Button variant="outline" size="sm" onClick={() => setExportIds(bookmarkCollections.map(collection => collection.id))}>Select all</Button><Button variant="outline" size="sm" onClick={() => setExportIds([])}>Deselect all</Button></div>
-      <fieldset className="collections-merge-group collections-export-list"><legend className="eyebrow">COLLECTIONS TO EXPORT</legend>
-        {bookmarkCollections.map(collection => { const id = `export-collection-${collection.id}`; return <div key={collection.id} className="collections-merge-row">
-          <Checkbox id={id} checked={exportIds.includes(collection.id)} onCheckedChange={checked => setExportIds(previous => checked === true ? [...previous.filter(other => other !== collection.id), collection.id] : previous.filter(other => other !== collection.id))}/>
-          <label htmlFor={id}><span className="collections-list-name">{collection.name}</span><span className="collections-list-count">{plural(collection.itemIds.length, 'item')}</span></label>
-        </div>; })}
-      </fieldset>
-      <fieldset className="collections-merge-group"><legend className="eyebrow">FILE FORMAT</legend>
-        <RadioGroup value={exportZip ? 'zip' : 'json'} onValueChange={value => setExportZip(value === 'zip')} aria-label="Export file format">
-          <div className="collections-merge-row"><RadioGroupItem id="export-json" value="json"/><label htmlFor="export-json">Compilation JSON</label></div>
-          <div className="collections-merge-row"><RadioGroupItem id="export-zip" value="zip"/><label htmlFor="export-zip">ZIP of compilation JSON</label></div>
+    <Dialog open={exportOpen} onOpenChange={setExportOpen}><DialogContent className="collections-dialog collections-export-dialog">
+      <div className="collections-export-heading"><DialogTitle>Export collections</DialogTitle>
+        <DialogDescription>Save your collections as a backup, or move them to another device.</DialogDescription></div>
+      <section className="collections-export-section" aria-label="Collections to export">
+        <div className="collections-export-caption"><span>Collections</span>{bookmarkCollections.length > 8 && <span>{bookmarkCollections.length} total</span>}</div>
+        {bookmarkCollections.length > 8 && <div className="search-field collections-export-search"><Search size={14} aria-hidden="true"/><Input aria-label="Filter collections by name" placeholder="Filter by name" value={exportFilter} onChange={event => setExportFilter(event.target.value)}/></div>}
+        <div className="collections-export-box">
+          <div className="collections-export-row collections-export-select-all">
+            <Checkbox id="export-select-all" checked={exportAllChecked ? true : exportSelected.length ? 'indeterminate' : false} onCheckedChange={() => setExportIds(exportAllChecked ? [] : bookmarkCollections.map(collection => collection.id))}/>
+            <label htmlFor="export-select-all">{bookmarkCollections.length > 8 ? `Select all ${bookmarkCollections.length}` : 'Select all'}</label>
+            <span className="collections-list-count" aria-live="polite">{bookmarkCollections.length > 8 ? `${exportSelected.length} selected · ${plural(exportItemCount, 'item')}` : `${exportSelected.length} of ${bookmarkCollections.length} selected`}</span>
+          </div>
+          <div className="collections-export-list">
+            {exportVisible.map(collection => { const id = `export-collection-${collection.id}`; const checked = exportIds.includes(collection.id); return <div key={collection.id} className={`collections-export-row${checked ? ' is-selected' : ''}`}>
+              <Checkbox id={id} checked={checked} onCheckedChange={value => setExportIds(previous => value === true ? [...previous.filter(other => other !== collection.id), collection.id] : previous.filter(other => other !== collection.id))}/>
+              <label htmlFor={id} className="collections-list-name">{collection.name}</label>
+              <span className="collections-list-count">{collection.itemIds.length ? plural(collection.itemIds.length, 'item') : 'Empty'}</span>
+            </div>; })}
+            {!exportVisible.length && <p className="collections-export-empty">No collections match this name.</p>}
+          </div>
+        </div>
+      </section>
+      <section className="collections-export-section" aria-label="File format">
+        <div className="collections-export-caption">File</div>
+        <RadioGroup className="collections-export-formats" value={exportZip ? 'zip' : 'json'} onValueChange={value => setExportZip(value === 'zip')} aria-label="Export file format">
+          <label className={`collections-export-format${!exportZip ? ' is-selected' : ''}`} htmlFor="export-json"><RadioGroupItem id="export-json" value="json"/><span><strong>JSON</strong><small>One .json file you can open or edit</small></span></label>
+          <label className={`collections-export-format${exportZip ? ' is-selected' : ''}`} htmlFor="export-zip"><RadioGroupItem id="export-zip" value="zip"/><span><strong>ZIP</strong><small>The same .json, compressed to share</small></span></label>
         </RadioGroup>
-      </fieldset>
-      <div className="collections-dialog-actions"><Button variant="outline" onClick={() => setExportOpen(false)}>Cancel</Button><Button disabled={!exportSelected.length} onClick={() => exportCollections(exportSelected, exportZip)}><Download aria-hidden="true"/>Export ({exportSelected.length})</Button></div>
+        <div className="collections-export-filename"><FileText size={13} aria-hidden="true"/><code>{exportZip ? 'mandarin-tutor-compilation.zip' : COMPILATION_FILENAME}</code></div>
+      </section>
+      <div className="collections-dialog-actions collections-export-actions"><Button variant="outline" onClick={() => setExportOpen(false)}>Cancel</Button><Button disabled={!exportSelected.length} onClick={() => exportCollections(exportSelected, exportZip)}><Download aria-hidden="true"/>Export {plural(exportSelected.length, 'collection')} · {plural(exportItemCount, 'item')}</Button></div>
     </DialogContent></Dialog>
 
     <Dialog open={nameDialog !== null} onOpenChange={open => { if (!open) setNameDialog(null); }}><DialogContent className="collections-dialog">
