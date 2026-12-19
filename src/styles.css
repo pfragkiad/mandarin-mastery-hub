@@ -7812,6 +7812,30 @@ html:root .collections-export-dialog { width: 440px; max-width: calc(100% - 32px
 html:root .collections-export-actions { margin-top: 0; flex-wrap: wrap; }
 html:root .collections-export-actions > button { font-size: 12px; padding-inline: 12px; }
 
+/* Collection initialization reuses menus, buttons and exact-record meaning adapters. */
+html:root .collections-new .collections-new-chevron { margin-left: auto; width: 16px; }
+.collections-new-menu { width: var(--radix-dropdown-menu-trigger-width); min-width: 260px; }
+html:root .collections-list-dialog { width: 608px; max-width: calc(100% - 32px); max-height: calc(100dvh - 32px); overflow-y: auto; scrollbar-gutter: stable; padding: 28px; gap: 10px; }
+.collections-list-dialog > h2 { padding-right: 28px; }
+html:root .collections-load-form { gap: 20px; min-width: 0; }
+.collections-load-form .collections-dialog-actions { flex-wrap: wrap; }
+.collections-load-form textarea { margin-top: 8px; font-size: 18px; }
+.collections-load-file { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.collections-load-file > span, .collections-load-help { color: var(--muted-foreground); font-size: 12px; }
+.collections-load-help { margin-top: 8px; }
+.collections-load-segments { display: flex; padding: 3px; border: 1px solid var(--border); border-radius: var(--control-radius); gap: 3px; }
+html:root .collections-load-segments > button { flex: 1; min-width: 0; height: auto; min-height: 40px; padding: 8px 6px; white-space: normal; font-size: 13px; }
+html:root .collections-load-segments > button[aria-pressed="true"] { background: var(--accent); box-shadow: inset 0 0 0 1px var(--border); }
+.collections-load-preview { display: grid; gap: 8px; }
+.collections-load-rows { border: 1px solid var(--border); border-radius: var(--control-radius); max-height: 220px; overflow-y: auto; scrollbar-gutter: stable; }
+.collections-load-row { display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; gap: 12px; padding: 12px 14px; align-items: center; font-size: 13px; }
+.collections-load-row + .collections-load-row { border-top: 1px solid var(--border); }
+.collections-load-row > span:first-child { font-family: var(--font-hanzi); font-size: 18px; overflow-wrap: anywhere; }
+.collections-load-row > span:nth-child(2) { overflow-wrap: anywhere; }
+.collections-load-row .pinyin { font-size: 13px; }
+.collections-load-kind { border: 1px solid var(--border); border-radius: 999px; padding: 2px 8px; font-size: 11px; white-space: nowrap; color: var(--primary); }
+.collections-load-row.is-left-out { color: var(--muted-foreground); }
+.collections-load-row.is-left-out > span:nth-child(2), .collections-load-row.is-left-out .collections-load-kind { color: var(--destructive); }
 .collections-dialog-form { display: grid; gap: 8px; margin-top: 6px; }
 /* "New collection from library": wide enough for the Flashcards filter panel, scrolling inside the window. */
 .collections-library-dialog { max-width: min(1080px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); overflow-y: auto; }

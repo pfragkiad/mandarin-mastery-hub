@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { Link } from '@tanstack/react-router';
-import { Bookmark, Copy, Download, FolderPlus, Layers, Merge, Pencil, Printer, Trash2, Upload, Eraser, CircleHelp, ListPlus, Library, MoreHorizontal, Search, FileText } from 'lucide-react';
+import { Bookmark, Copy, Download, FolderPlus, Layers, Merge, Pencil, Printer, Trash2, Upload, Eraser, CircleHelp, ListPlus, Library, MoreHorizontal, Search, FileText, ChevronDown } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { DropdownMenu, DropdownMenuTrigger, DropdownMenuContent, DropdownMenuItem } from '@/components/ui/dropdown-menu';
+import { FilterSelect } from './filter-select';
 import { RecordLayoutToggle } from './library-tools';
 import { exampleSearchMatches } from '@/lib/example-search';
 import { Input } from '@/components/ui/input';
@@ -92,6 +93,7 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
   const [listOpen, setListOpen] = useState(false);
   const [listText, setListText] = useState('');
   const [listInto, setListInto] = useState<'new' | 'current'>('new');
+  const [listTarget, setListTarget] = useState('');
   const [listName, setListName] = useState('');
   const [listMode, setListMode] = useState<HanziListMode>('auto');
   // "New collection from library": the window and the name typed for the new collection.
@@ -145,7 +147,7 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
   }, [listOpen, librariesReady, vocabulary]);
   const listParsed = useMemo(() => parseHanziList(listText), [listText]);
   const listResolved = useMemo(() => listLookup ? resolveHanziList(listParsed.entries, listLookup, HANZI_LIST_MODES[listMode]) : null, [listParsed, listLookup, listMode]);
-  const openList = () => { setListText(''); setListName(''); setListInto('new'); setListMode('auto'); setListOpen(true); };
+  const openList = () => { setListText(''); setListName(''); setListInto('new'); setListTarget(current.id); setListMode('auto'); setListOpen(true); };
   const readListFile = async (file: File | undefined) => {
     if (listInput.current) listInput.current.value = '';
     if (!file) return;
@@ -155,10 +157,11 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
   };
   const loadList = () => {
     if (!listResolved?.items.length) return;
-    const name = listInto === 'current' ? current.name : listName.trim() || 'Loaded list';
+    const destination = bookmarkCollections.find(collection => collection.id === listTarget) ?? current;
+    const name = listInto === 'current' ? destination.name : listName.trim() || 'Loaded list';
     const result = collectionActions.importFile({ name, items: listResolved.items }, listInto === 'current' ? 'merge' : 'copy', name);
     const { missing: notFound } = listResolved;
-    const target = listInto === 'current' ? current.name : uniqueCollectionName(bookmarkCollections, name);
+    const target = listInto === 'current' ? destination.name : uniqueCollectionName(bookmarkCollections, name);
     setStatus({ tone: 'ok', lines: [`Loaded ${listResolved.counts.map(({ kind, count }) => `${count.toLocaleString('en-US')} ${count === 1 ? kind.slice(0, -1).toLowerCase() : kind.toLowerCase()}`).join(', ')} into “${target}”${result.added < listResolved.items.length ? ` (${plural(result.added, 'new item')}, the rest were already there)` : ''}.`,
       ...(notFound.length ? [`Not found, so not added (${notFound.length.toLocaleString('en-US')}): ${notFound.slice(0, 40).join('、')}${notFound.length > 40 ? '…' : ''}`] : [])] });
     setListOpen(false);
@@ -288,16 +291,16 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
 
     <div className="collections-layout">
       <aside className="collections-sidebar">
-        <Button variant="outline" className="collections-new" onClick={openCreate}><FolderPlus aria-hidden="true"/>New collection</Button>
+        <DropdownMenu><DropdownMenuTrigger asChild><Button variant="outline" className="collections-new"><FolderPlus aria-hidden="true"/>New collection<ChevronDown aria-hidden="true" className="collections-new-chevron"/></Button></DropdownMenuTrigger><DropdownMenuContent align="start" className="collections-new-menu">
+          <DropdownMenuItem onSelect={openCreate}><FolderPlus aria-hidden="true"/>Empty collection</DropdownMenuItem>
+          <DropdownMenuItem onSelect={() => { setLibraryName(''); setLibraryOpen(true); }}><Library aria-hidden="true"/>From library</DropdownMenuItem>
+          <DropdownMenuItem onSelect={openList}><ListPlus aria-hidden="true"/>From pasted characters or words</DropdownMenuItem>
+        </DropdownMenuContent></DropdownMenu>
         <nav className="collections-list" aria-label="Collections"><h2 className="eyebrow">YOUR COLLECTIONS</h2>
         {bookmarkCollections.map(collection => <Button key={collection.id} variant="ghost" className={`collections-list-item${collection.id === current.id ? ' is-current' : ''}`} aria-current={collection.id === current.id ? 'true' : undefined} onClick={() => onSelect(collection.id === DEFAULT_COLLECTION_ID ? undefined : collection.id)}>
           <Bookmark aria-hidden="true" className={collection.id === current.id ? 'bookmark-saved' : ''}/><span className="collections-list-name">{collection.name}</span><span className="collections-list-count">{collection.itemIds.length.toLocaleString('en-US')}</span>
         </Button>)}
         </nav>
-        <div className="collections-sidebar-group"><h2 className="eyebrow">ADD WORDS</h2>
-          <Button variant="ghost" onClick={() => { setLibraryName(''); setLibraryOpen(true); }}><Library aria-hidden="true"/>From library</Button>
-          <Button variant="ghost" onClick={openList}><ListPlus aria-hidden="true"/>Paste characters or words</Button>
-        </div>
         <div className="collections-sidebar-group"><h2 className="eyebrow">BACKUP</h2>
           <Button variant="ghost" onClick={() => fileInput.current?.click()}><Upload aria-hidden="true"/>Import JSON / ZIP</Button>
           <Button variant="ghost" onClick={exportAll}><Download aria-hidden="true"/>Export all</Button>
@@ -422,29 +425,30 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
 
     <Dialog open={listOpen} onOpenChange={setListOpen}><DialogContent className="collections-dialog collections-list-dialog">
       <DialogTitle>Load characters/words</DialogTitle>
-      <DialogDescription>Type or paste Hanzi, one entry per line, or choose a .txt / .csv file (only its first column is read). Each line becomes a card with exactly that written form; lines without one are listed and left out.</DialogDescription>
-      <form className="collections-dialog-form" onSubmit={event => { event.preventDefault(); loadList(); }}>
-        <label htmlFor="hanzi-list-text">Hanzi list</label>
-        <Textarea id="hanzi-list-text" lang="zh-CN" rows={8} autoFocus value={listText} onChange={event => setListText(event.target.value)} placeholder={'他们\n其他\n木'}/>
-        <div><Button type="button" variant="outline" size="sm" onClick={() => listInput.current?.click()}><Upload aria-hidden="true"/>Choose a list file</Button></div>
+      <DialogDescription>Type or paste Hanzi, one entry per line, or choose a .txt or .csv file (only its first column is read). Each line becomes a card with exactly that written form.</DialogDescription>
+      <form className="collections-dialog-form collections-load-form" onSubmit={event => { event.preventDefault(); loadList(); }}>
+        <div><label htmlFor="hanzi-list-text">Hanzi list</label><Textarea id="hanzi-list-text" lang="zh-CN" rows={4} autoFocus value={listText} onChange={event => setListText(event.target.value)} placeholder={'他们\n其他\n木'}/></div>
+        <div className="collections-load-file"><Button type="button" variant="outline" size="sm" onClick={() => listInput.current?.click()}><Upload aria-hidden="true"/>Choose a file</Button><span>{plural(listText.split(/\r\n|\r|\n/).filter(line => line.trim()).length, 'line')}</span></div>
         <input ref={listInput} type="file" accept=".txt,.csv,.tsv,text/plain,text/csv" hidden aria-label="Hanzi list file to load" onChange={event => { void readListFile(event.target.files?.[0]); }}/>
-        <fieldset className="collections-merge-group"><legend className="eyebrow">READ EACH LINE AS</legend>
-          <RadioGroup value={listMode} onValueChange={value => setListMode(value === 'words' || value === 'characters' ? value : 'auto')} aria-label="Read each line as">
-            <div className="collections-merge-row"><RadioGroupItem id="list-mode-auto" value="auto"/><label htmlFor="list-mode-auto"><span className="collections-list-name">Most advanced card</span><span className="collections-list-count">word, then character, component, radical</span></label></div>
-            <div className="collections-merge-row"><RadioGroupItem id="list-mode-words" value="words"/><label htmlFor="list-mode-words"><span className="collections-list-name">Words only</span><span className="collections-list-count">words, idioms and phrases</span></label></div>
-            <div className="collections-merge-row"><RadioGroupItem id="list-mode-characters" value="characters"/><label htmlFor="list-mode-characters"><span className="collections-list-name">Characters only</span><span className="collections-list-count">one character per line</span></label></div>
-          </RadioGroup>
+        <fieldset className="collections-merge-group"><legend>Read each line as</legend>
+          <div className="collections-load-segments" role="group" aria-label="Read each line as">{([['auto', 'Best match'], ['words', 'Words only'], ['characters', 'Characters only']] as const).map(([mode, label]) => <Button type="button" variant="ghost" key={mode} aria-pressed={listMode === mode} onClick={() => setListMode(mode)}>{label}</Button>)}</div>
+          <p className="collections-load-help">{listMode === 'auto' ? 'Tries a word first, then a character, component, then radical.' : listMode === 'words' ? 'Matches words, idioms and phrases only.' : 'Matches exact character cards only.'}</p>
         </fieldset>
-        <p className="collections-merge-summary" role="status">{!listParsed.entries.length ? (listParsed.skipped ? 'No line holds Hanzi yet.' : 'Nothing entered yet.') : !listResolved ? 'Loading the cards to match against…'
-          : `${listResolved.items.length ? `Found ${listResolved.counts.map(({ kind, count }) => `${count.toLocaleString('en-US')} ${count === 1 ? kind.slice(0, -1).toLowerCase() : kind.toLowerCase()}`).join(', ')}` : 'No entry has a card'}${listResolved.missing.length ? ` · ${listResolved.missing.length.toLocaleString('en-US')} not found: ${listResolved.missing.slice(0, 12).join('、')}${listResolved.missing.length > 12 ? '…' : ''}` : ''}${listParsed.skipped ? ` · ${plural(listParsed.skipped, 'line')} without Hanzi skipped` : ''}`}</p>
-        <fieldset className="collections-merge-group"><legend className="eyebrow">ADD THEM TO</legend>
-          <RadioGroup value={listInto} onValueChange={value => setListInto(value === 'current' ? 'current' : 'new')} aria-label="Add them to">
-            <div className="collections-merge-row"><RadioGroupItem id="list-into-new" value="new"/><label htmlFor="list-into-new"><span className="collections-list-name">A new collection</span></label></div>
-            <div className="collections-merge-row"><RadioGroupItem id="list-into-current" value="current"/><label htmlFor="list-into-current"><span className="collections-list-name">“{current.name}”</span><span className="collections-list-count">keeps the cards it already has</span></label></div>
-          </RadioGroup>
-          {listInto === 'new' && <div className="collections-dialog-form collections-merge-name"><label htmlFor="hanzi-list-name">New collection name</label><Input id="hanzi-list-name" maxLength={60} value={listName} onChange={event => setListName(event.target.value)} placeholder={uniqueCollectionName(bookmarkCollections, 'Loaded list')}/></div>}
+        <section className="collections-load-preview" aria-label="List preview">
+          <div className="collections-export-caption"><span>Preview</span><span role="status">{!listText.trim() ? 'Nothing entered yet' : !listResolved ? 'Loading cards…' : `${plural(listResolved.items.length, 'card')} will be added · ${listResolved.missing.length + listParsed.skipped} left out`}</span></div>
+          {listResolved && listText.trim() && <div className="collections-load-rows">{[...new Set(listText.replace(/^\uFEFF/, '').split(/\r\n|\r|\n/).map(line => (line.split(/[,;\t]/)[0] ?? '').trim().replace(/^["']+|["']+$/g, '').trim()).filter(Boolean))].slice(0, 5000).map(text => {
+            // Preview uses the resolver's exact ID, never a second independently chosen match.
+            const item = listResolved.items.find(item => item.hanzi === text); const record = item ? resolve(item.id) : undefined;
+            const reading = record?.word?.pinyin ?? record?.entry?.pinyin;
+            const meaning = record?.word ? wordLead(record.word).lead : record?.entry ? glyphLead(record.group, record.hanzi, record.entry.pinyin, record.entry.meaning).lead : '';
+            return <div className={`collections-load-row${item ? '' : ' is-left-out'}`} key={text}><span lang={item ? 'zh-CN' : undefined}>{text}</span><span>{item ? <><span className="pinyin">{reading}</span> {meaning}</> : 'Not in the library, left out'}</span><span className="collections-load-kind">{item ? item.kind.replace(/s$/, '') : 'Left out'}</span></div>;
+          })}</div>}
+        </section>
+        <fieldset className="collections-merge-group"><legend>Add them to</legend>
+          <div className="collections-load-segments" role="group" aria-label="Add them to"><Button type="button" variant="ghost" aria-pressed={listInto === 'new'} onClick={() => setListInto('new')}>New collection</Button><Button type="button" variant="ghost" aria-pressed={listInto === 'current'} onClick={() => setListInto('current')}>Existing collection</Button></div>
+          {listInto === 'new' ? <div className="collections-dialog-form collections-merge-name"><label htmlFor="hanzi-list-name">New collection name</label><Input id="hanzi-list-name" maxLength={60} value={listName} onChange={event => setListName(event.target.value)} placeholder={uniqueCollectionName(bookmarkCollections, 'Loaded list')}/></div> : <FilterSelect value={listTarget} onValueChange={setListTarget} label="Collection" ariaLabel="Destination collection" items={bookmarkCollections.map(collection => ({ value: collection.id, label: collection.name }))}/>}
         </fieldset>
-        <div className="collections-dialog-actions"><Button type="button" variant="outline" onClick={() => setListOpen(false)}>Cancel</Button><Button type="submit" disabled={!listResolved?.items.length}>Load{listResolved?.items.length ? ` ${plural(listResolved.items.length, 'card')}` : ''}</Button></div>
+        <div className="collections-dialog-actions"><Button type="button" variant="outline" onClick={() => setListOpen(false)}>Cancel</Button><Button type="submit" disabled={!listResolved?.items.length}>{listInto === 'new' ? 'Create collection' : 'Add to collection'}{listResolved?.items.length ? ` · ${plural(listResolved.items.length, 'card')}` : ''}</Button></div>
       </form>
     </DialogContent></Dialog>
 
