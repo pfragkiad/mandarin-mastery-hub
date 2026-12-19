@@ -369,7 +369,13 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
         const reuseHeroReading = hintReadingMatchesHero(entry.hanzi, entry.pinyin, heroReading);
         const entryInk = wordInk({ hanzi: entry.hanzi }) === 'card-ink-radical' ? 'card-ink-radical' : '';
         const current = wordIsCurrent(entry);
-        return <DetailExampleReference key={entry.search.word} className={`lesson-hint-word${current ? ' is-current' : ''}`}>
+        // Word meanings remain independent, but share the glyph groups' heading/role layout.
+        return <section key={entry.search.word} className="lesson-hint-translation-group lesson-hint-word-group">
+          <div className="lesson-hint-group-meaning">
+            <MeaningText text={hintWordLead(entry).lead} qualifierPills="senses"/>
+            {hintWordLead(entry).more > 0 && <WordMeaningsBadge hanzi={entry.hanzi} pinyin={entry.pinyin} meaning={entry.meaning} more={hintWordLead(entry).more} speaker={<ExamplePronunciation request={{ text: entry.hanzi, reading: entry.pinyin, audio: entry.audio ?? null }} label={entry.hanzi}/>}/>}
+          </div>
+          <DetailExampleReference className={`lesson-hint-word lesson-hint-role${current ? ' is-current' : ''}`}>
           {current
             ? <HintCloseTarget name={entry.hanzi} onClose={onClose}/>
             : <Link to="/vocabulary" search={entry.search} className="lesson-hint-word-target" title={openDetailsHint(entry.hanzi, entry.search.tab)} aria-label={openDetailsHint(entry.hanzi, entry.search.tab)} onClick={rememberReturn}/>}
@@ -381,11 +387,9 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
               {!reuseHeroReading && <span className="lesson-hint-word-pronunciation"><span className="pinyin">{entry.pinyin}</span>
                 {entry.pinyin && <ExamplePronunciation request={{ text: entry.hanzi, reading: entry.pinyin, audio: entry.audio ?? null }} label={entry.hanzi}/>}
               </span>}
-              {entry.meaning && <span className="lesson-hint-word-meaning"><MeaningText text={hintWordLead(entry).lead} qualifierPills="senses"/></span>}
-              {hintWordLead(entry).more > 0 && <span className="lesson-hint-more-readings"><WordMeaningsBadge hanzi={entry.hanzi} pinyin={entry.pinyin} meaning={entry.meaning} more={hintWordLead(entry).more} speaker={<ExamplePronunciation request={{ text: entry.hanzi, reading: entry.pinyin, audio: entry.audio ?? null }} label={entry.hanzi}/>}/></span>}
             </span>
           </span>
-        </DetailExampleReference>;
+        </DetailExampleReference></section>;
       })}
       {groupHintTranslations(allHints).map(group => {
         const first = group.rows[0];

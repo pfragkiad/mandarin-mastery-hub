@@ -145,12 +145,12 @@ describe('quick-card speakers', () => {
     const rows = Array.from(card.querySelectorAll<HTMLElement>('.lesson-hint-word'));
     expect(rows.map(row => row.querySelector('.lesson-hint-word-label > span:first-child')?.textContent)).toEqual(['As a word', 'As a character', 'As a component']);
     for (const row of rows) expect(row.querySelector('.pinyin')).toBeNull();
-    expect(rows[0]?.querySelector('.lesson-hint-word-meaning')?.textContent).toBe('half');
+    expect(rows[0]?.closest('.lesson-hint-word-group')?.querySelector('.lesson-hint-group-meaning')?.textContent).toBe('half');
     const groups = card.querySelectorAll('.lesson-hint-translation-group');
-    expect(groups).toHaveLength(1);
+    expect(groups).toHaveLength(2);
     expect(groups[0]?.querySelector('.lesson-hint-group-meaning')?.textContent).toBe('half');
-    expect(groups[0]?.querySelectorAll('.lesson-hint-role')).toHaveLength(2);
-    for (const row of Array.from(groups[0]?.querySelectorAll('.lesson-hint-role') ?? [])) {
+    expect(groups[1]?.querySelectorAll('.lesson-hint-role')).toHaveLength(2);
+    for (const row of Array.from(card.querySelectorAll('.lesson-hint-role'))) {
       expect(row.textContent).not.toContain('half');
     }
   });
