@@ -1,4 +1,5 @@
 # Current request
+- [x] Correct 只 zhī word-form playback and its hint speakers without substituting the character's primary zhǐ reading. Browser verified word form, hint hero/group, distinct zhǐ word and Saved flashcard; 54 focused audio/hint/flashcard tests pass and build OK. An unrelated existing 好 translation-group count assertion fails in the broader hint file; left unchanged.
 - [x] Add shared exact-ID bookmarks to idiom small cards; browser saving verified.
 - [x] Add shared exact-record Details chevrons to idiom small cards; browser navigation verified.
 - [x] Apply three-line idiom fit and row-synchronized stacking; 黑 idiom rows verified, 33 shared tests pass.

@@ -5,6 +5,25 @@ import { characterAudioRequest, characterRecording, hydrateCatalog, isNeutralRea
 const rec = { url: '/api/media/a.mp3', source: 'Shtooka', license: 'CC BY-SA 3.0 US', recordingKind: 'word' };
 const char = { url: '/api/media/zhong1.mp3', source: 'audio-cmn', license: 'CC BY-SA 3.0', recordingKind: 'syllable', glyph: '中', reading: 'zhōng' };
 describe('Audio fallback order', () => {
+  const reportedZhi = { ...rec, url: '/__l5e/assets-v1/9c7c4d8f-ec3d-46b7-899a-a44aa7bf65c6/cmn-97e234dd55bd.mp3' };
+  it('plays the explicit zhī word reading instead of its reported zhǐ attachment, including hint requests', () => {
+    for (const request of [
+      { text: '只', reading: 'zhī', audio: reportedZhi },
+      { text: '只', reading: 'zhī', audio: reportedZhi, characterAudio: [{ ...char, glyph: '只', reading: 'zhǐ' }] },
+    ]) {
+      expect(audioCandidates(request)[0]).toMatchObject({ kind: 'recording', tier: 'character-reading', attachment: {
+        url: '/__l5e/assets-v1/5c1cca28-604b-4aa7-a6f5-3dcb98b18023/pinyin-zhi1.mp3',
+        source: 'audio-cmn / Chen Wang', recordingKind: 'syllable',
+      } });
+    }
+  });
+  it('preserves zhǐ and other exact attachments instead of overriding all readings of 只', () => {
+    expect(audioCandidates({ text: '只', reading: 'zhǐ', audio: reportedZhi })[0]).toMatchObject({ tier: 'attached', attachment: reportedZhi });
+    expect(audioCandidates({ text: '只', reading: 'zhī', audio: rec })[0]).toMatchObject({ tier: 'attached', attachment: rec });
+  });
+  it('does not substitute a character primary recording for a different word reading', () => {
+    expect(audioCandidates({ text: '只', reading: 'zhī', characterAudio: [{ ...char, glyph: '只', reading: 'zhǐ' }] }).map(c => c.kind)).toEqual(['tts']);
+  });
   it('prefers the attached recording, then TTS', () => { expect(audioCandidates({ text: '中国', audio: rec }).map(c => c.kind)).toEqual(['recording', 'tts']); });
   it('uses a character recording only for the exact reading', () => {
     expect(audioCandidates({ text: '中', reading: 'zhōng', characterAudio: [char] })[0]).toMatchObject({ tier: 'character-reading' });

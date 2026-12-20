@@ -97,7 +97,18 @@ export function fishEligible(text: string | undefined): boolean {
 
 export function audioCandidates(req: AudioRequest): AudioCandidate[] {
   const list: AudioCandidate[] = [];
-  if (req.audio?.url) list.push({ kind: 'recording', tier: 'attached', attachment: req.audio, label: recordingLabel(req.audio) });
+  // The preserved Level 1 只 attachment says zhǐ (reported by the owner;
+  // Shtooka's source index also records only zhǐ for 只). For the explicit zhī
+  // word reading, use the existing checksum-verified Chen Wang zhī syllable.
+  // Keep this exact request/asset exception shared by word forms, games and hints;
+  // never change the character's primary reading or reuse it for other words.
+  const correctedZhi = req.text === '只' && req.reading?.normalize('NFC').trim().toLowerCase() === 'zhī'
+    && req.audio?.url.endsWith('/9c7c4d8f-ec3d-46b7-899a-a44aa7bf65c6/cmn-97e234dd55bd.mp3');
+  const attachment = correctedZhi ? {
+    url: '/__l5e/assets-v1/5c1cca28-604b-4aa7-a6f5-3dcb98b18023/pinyin-zhi1.mp3',
+    source: 'audio-cmn / Chen Wang', license: 'CC BY-SA 3.0', recordingKind: 'syllable',
+  } : req.audio;
+  if (attachment?.url) list.push({ kind: 'recording', tier: correctedZhi ? 'character-reading' : 'attached', attachment, label: recordingLabel(attachment) });
   const glyphs = Array.from(req.text);
   if (glyphs.length === 1 && req.reading) {
     // A word recording cannot establish a constituent character's pronunciation;

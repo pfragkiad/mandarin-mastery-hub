@@ -41,6 +41,8 @@ vi.mock('./workspace', () => ({
       { id: 'ban', hanzi: '半', pinyin: 'bàn', meaning: 'half', collection: 'Numbers', level: 'Level 1', hskLevel: 1, hsk_index: 7, audio: null },
       { id: 'hao3', hanzi: '好', pinyin: 'hǎo', meaning: 'good', collection: 'Test', level: 'Level 1', audio: null },
       { id: 'hao4', hanzi: '好', pinyin: 'hào', meaning: 'to be fond of; to like', collection: 'Test', level: 'Level 5', audio: { url: 'https://example.com/hao4.mp3', source: 'Test', license: 'Test' } },
+      { id: 'zhi1', hanzi: '只', pinyin: 'zhī', meaning: 'measure word for animals', collection: 'Test', level: 'Level 1', audio: { url: '/__l5e/assets-v1/9c7c4d8f-ec3d-46b7-899a-a44aa7bf65c6/cmn-97e234dd55bd.mp3', source: 'audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan', license: 'CC BY-SA 3.0 US' } },
+      { id: 'zhi3', hanzi: '只', pinyin: 'zhǐ', meaning: 'only; merely', collection: 'Test', level: 'Level 3', audio: null },
       { id: 'jiu1', hanzi: '就', pinyin: 'jiù', meaning: 'then', collection: 'Test', level: 'Level 1', audio: null },
       { id: 'jiu2', hanzi: '就', pinyin: 'jiù', meaning: 'only', collection: 'Test', level: 'Level 2', audio: null },
     ],
@@ -206,6 +208,19 @@ describe('quick-card speakers', () => {
     });
     expect(card.isConnected).toBe(true);
     expect(group.querySelector('.lesson-hint-word-target')?.getAttribute('data-search')).toContain('hao4');
+  });
+
+  it('keeps the 只 zhī word hint independent of the character primary zhǐ reading', () => {
+    const card = openPopupFor('只', '只');
+    const group = within(card).getByRole('region', { name: 'Pronunciation zhī' });
+    fireEvent.click(within(group).getByRole('button', { name: 'Listen to 只' }));
+    const request = vi.mocked(audio.playPronunciation).mock.calls.at(-1)?.[0];
+    expect(request).toMatchObject({ text: '只', reading: 'zhī' });
+    expect(request && audio.audioCandidates(request)[0]).toMatchObject({ kind: 'recording', attachment: {
+      url: '/__l5e/assets-v1/5c1cca28-604b-4aa7-a6f5-3dcb98b18023/pinyin-zhi1.mp3',
+    } });
+    expect(group.querySelector('a[data-search*="zhi1"]')).not.toBeNull();
+    expect(within(card).getByRole('region', { name: 'Pronunciation zhǐ' })).toBeTruthy();
   });
 
   it('shows both distinct headword readings even when one matches the hero', () => {
