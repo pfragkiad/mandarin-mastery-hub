@@ -16,7 +16,7 @@ export function useExampleFrequency() {
     const sources = words ? WORD_RANK_SOURCES : RANK_SOURCES;
     const value = words ? wordSource : characterSource;
     const label = sources.find(source => source.id === value)?.label;
-    return <FilterSelect value={value} ariaLabel={`Example frequency source: ${label}`}
+    return <FilterSelect value={value} label="Frequency" className="example-frequency-select" ariaLabel={`Example frequency source: ${label}`}
       items={sources.map(source => ({ value: source.id, label: source.label }))}
       onValueChange={source => { void navigate({ to: '.', search: prev => ({ ...prev, [words ? 'exampleWordFreq' : 'exampleFreq']: source, exampleList: undefined }), resetScroll: false }); }}/>;
   };
