@@ -21,7 +21,6 @@ vi.mock('./source-info', () => ({ SourceInfo: () => null }));
 vi.mock('./sentence-section', () => ({ SentenceHints: ({ children }: { children: ReactNode }) => children, ExampleCardMeta: () => null }));
 vi.mock('./sound-example-glyph', () => ({ SoundExampleGlyph: ({ fallback }: { fallback: ReactNode }) => fallback }));
 vi.mock('./expandable-character-grid', () => ({ ExpandableCharacterGrid: ({ cards }: { cards: ReactNode[] }) => cards }));
-vi.mock('./example-pronunciation', () => ({ ExamplePronunciation: () => null }));
 vi.mock('./small-grid-meaning', () => ({ SmallGridMeaning: () => null }));
 vi.mock('@tanstack/react-router', () => ({ Link: ({ children }: { children: ReactNode }) => <span>{children}</span>, useSearch: () => ({}), useNavigate: () => vi.fn() }));
 const chartDataMock = vi.hoisted(() => ({ current: null as unknown }));
@@ -31,11 +30,46 @@ vi.mock('@/lib/pinyin-guide', async () => {
 });
 const chipPlayMock = vi.hoisted(() => vi.fn());
 vi.mock('./pinyin-shared', () => ({ ToneContour: () => null, sound: (base: string, tone: number) => ({ base, tone }), usePinyinPlayer: () => ({ play: chipPlayMock, stop: vi.fn(), clearError: vi.fn(), error: '', playing: null }) }));
-vi.mock('@/lib/audio', async () => ({ ...await vi.importActual<typeof import('@/lib/audio')>('@/lib/audio'), playRecordingAt: vi.fn(async () => true), stopRecording: vi.fn() }));
+vi.mock('@/lib/audio', async () => ({ ...await vi.importActual<typeof import('@/lib/audio')>('@/lib/audio'), playRecordingAt: vi.fn(async () => true), playPronunciation: vi.fn(async () => ({ ok: true })), stopRecording: vi.fn() }));
 
 afterEach(() => { cleanup(); detailTrail.clear(); vi.clearAllMocks(); sharedSpeed.slow = false; chartDataMock.current = null; adminMock.value = false; toneDataMock.current = null; });
 
 describe('Tone changes shared detail navigation', () => {
+  it.each(['pairs', 'changes'] as const)('plays and selects an “In a word” speaker on the %s page', async mode => {
+    const onChange = vi.fn();
+    const { playPronunciation, stopRecording } = await import('@/lib/audio');
+    const other = mode === 'pairs' ? '朋友' : '不要';
+    const otherId = mode === 'pairs' ? 'shtooka:cmn-36296e70' : 'shtooka:cmn-c680fcc5';
+    const initialSearch = mode === 'pairs' ? { pair: '2-5', example: 'shtooka:cmn-0b106591' } as const : { rule: 'bu', example: 'shtooka:cmn-395e5ad5' } as const;
+    const view = render(<ToneSoundsPage mode={mode} search={initialSearch} onChange={onChange}/>);
+    const speaker = await screen.findByRole('button', { name: `Listen to ${other}` });
+    expect(document.querySelector('.tone-sounds-example.is-selected')).toHaveTextContent(mode === 'pairs' ? '孩子' : '不错');
+    vi.mocked(stopRecording).mockClear(); // Ignore the initial loading → first-word selection.
+    fireEvent.click(speaker);
+    expect(onChange).toHaveBeenCalledWith({ example: otherId });
+    expect(playPronunciation).toHaveBeenCalledWith(expect.objectContaining({ text: other }), false);
+    // Apply the requested URL selection: this speaker-driven change must not stop its new audio.
+    view.rerender(<ToneSoundsPage mode={mode} search={{ ...initialSearch, example: otherId }} onChange={onChange}/>);
+    expect(stopRecording).not.toHaveBeenCalled();
+    expect(document.querySelector('.tone-sounds-example.is-selected')).toHaveTextContent(other);
+    // Ordinary selection retains the existing stop-on-change behavior.
+    view.rerender(<ToneSoundsPage mode={mode} search={initialSearch} onChange={onChange}/>);
+    expect(stopRecording).toHaveBeenCalledTimes(1);
+  });
+
+  it('colours each Tone changes word tile by its original syllable tone', async () => {
+    render(<ToneSoundsPage mode="changes" search={{ rule: 'yi-4', example: 'shtooka:cmn-03edefb8' }} onChange={vi.fn()}/>);
+    await screen.findByRole('button', { name: 'Listen to 一直' });
+    const card = document.querySelector('[data-layout-key="shtooka:cmn-03edefb8"]');
+    if (!card) throw new Error('Missing 一直 word card');
+    const tiles = card.querySelectorAll('.pinyin-character-glyphs > .tone-pair-glyph');
+    expect(tiles).toHaveLength(2);
+    expect(tiles[0]).toHaveClass('tone-1');
+    expect(tiles[1]).toHaveClass('tone-2');
+    expect(tiles[0]).toHaveTextContent('一');
+    expect(tiles[1]).toHaveTextContent('直');
+  });
+
   it('keeps the admin speaker filter above In a word and filters only that list', async () => {
     adminMock.value = true;
     toneDataMock.current = {

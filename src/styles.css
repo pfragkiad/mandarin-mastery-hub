@@ -6304,7 +6304,10 @@ html .detail-sheet:has(.tone-sounds-card) { --detail-sheet-default-width: 960px;
 /* Keep the group title and selected exact-word tiles together, wrapping only when needed. */
 .tone-sounds-card .pinyin-player-title { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
 .tone-sounds-example .decomposition-glyph { flex-shrink: 0; }
-.tone-pair-glyph .decomposition-glyph strong, .tone-pair-glyph .decomposition-glyph, .tone-pair-glyph strong { color: var(--tone-ink, var(--foreground)); }
+/* "In a word" keeps each syllable's original dictionary-tone ink. The extra card
+   scope outranks the shared green character-link rule; neutral is explicitly grey. */
+.tone-pair-glyph.tone-5 { --tone-ink: var(--muted-foreground); }
+.tone-sounds-example .tone-pair-glyph .decomposition-glyph strong, .tone-pair-glyph .decomposition-glyph strong, .tone-pair-glyph .decomposition-glyph, .tone-pair-glyph strong { color: var(--tone-ink, var(--foreground)); }
 .tone-pair-syllable { color: var(--tone-ink, var(--muted-foreground)); }
 .tone-pair-syllable-group { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .tone-pair-syllable-btn { display: inline-flex; align-items: center; gap: 7px; border-radius: 999px; border: 1px solid color-mix(in oklab, var(--tone-ink, var(--muted-foreground)) 40%, var(--border)); background: color-mix(in oklab, var(--tone-ink, var(--muted-foreground)) 8%, var(--card)); color: var(--tone-ink, var(--muted-foreground)); cursor: pointer; transition: background-color 140ms ease, border-color 140ms ease; }

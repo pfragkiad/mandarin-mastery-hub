@@ -17,8 +17,9 @@
 // - The word speaker plays one exact whole-word recording (the word card's own CDN attachment);
 //   each syllable chip plays only the Sound chart's own recording of that exact syllable + tone.
 //   No TTS, no syllable joining, no automatic fallback on failure.
-// - Any selection change, page switch or unmount stops playback; the word speaker and the
-//   syllable chips are play-only (no stop state, no stop icon), like every other card in the app.
+// - Selection, page switch or unmount stops playback, except that an "In a word" speaker
+//   deliberately selects its own card without stopping its new recording. Speakers and
+//   syllable chips are play-only (no stop state, no stop icon), like every other card.
 // - The dictionary tones, the exact source reading and the *expected in speech* draft stay
 //   separate; the draft is labelled as such and nothing here claims listening approval.
 // - Listen first hides every word name and reading (cells, list, card) but keeps the
@@ -160,9 +161,18 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
     return () => cancelAnimationFrame(frame);
   }, [detailOpen]);
 
-  // Any change of what is selected (or leaving the page) stops the current recording.
+  // Selection normally stops playback. A word-grid speaker is the explicit exception:
+  // its own click selects that word while leaving the just-started recording untouched.
   const selectionKey = `${mode}|${pair}|${rule}|${row?.id ?? ''}`;
-  useEffect(() => () => { generation.current += 1; chipStop.current(); stopRecording(); setStatus(IDLE); setActiveCard(null); }, [selectionKey]);
+  const latestSelectionKey = useRef(selectionKey);
+  latestSelectionKey.current = selectionKey;
+  const gridAudioSelection = useRef<string | null>(null);
+  useEffect(() => () => {
+    const keepGridAudio = gridAudioSelection.current === latestSelectionKey.current;
+    gridAudioSelection.current = null;
+    if (keepGridAudio) return;
+    generation.current += 1; chipStop.current(); stopRecording(); setStatus(IDLE); setActiveCard(null);
+  }, [selectionKey]);
 
   const play = async () => {
     if (!row) return;
@@ -242,6 +252,11 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
           onNext={nextGroup ? () => pickGroup(nextGroup) : undefined}
           onClose={() => { stop(); onChange(mode === 'pairs' ? { pair: undefined, example: undefined } : { rule, closed: true }, true); }}>
           <PracticeCard row={row} pool={pool} mode={mode} hidden={hidden} status={status} activeCard={activeCard} onPick={id => onChange({ example: id })}
+            onAudioPick={id => {
+              const target = `${mode}|${pair}|${rule}|${id}`;
+              if (target !== selectionKey) gridAudioSelection.current = target;
+              onChange({ example: id });
+            }}
             admin={admin} primaryOnly={primaryOnly} onPrimaryOnly={value => { stop(); setPrimaryOnly(value); }}
             slow={slow} onSlow={value => setPreferences({ ...preferences, slow: value })}
             chips={{ data: chartData, player: chipPlayer, error: chipPlayer.error, onPlay: (base, tone) => { generation.current += 1; setStatus(IDLE); setActiveCard(null); void chipPlayer.play(sound(base, tone)); } }}
@@ -332,9 +347,9 @@ export function RuleList({ data, rule, onPick }: { data?: TonePairData; rule: To
  * Both speakers are play-only and the card carries no playback label: nothing appears while
  * a recording loads, plays or ends, and only a failure adds an error line.
  */
-function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onPick, chips, admin, primaryOnly, onPrimaryOnly, slow, onSlow }: {
+function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onPick, onAudioPick, chips, admin, primaryOnly, onPrimaryOnly, slow, onSlow }: {
   row: TonePairExample; pool: TonePairExample[]; mode: ToneSoundsMode; hidden: boolean; status: Status; activeCard: ActiveToneCard;
-  onPlay: () => void; onPick: (id: string) => void; chips: SyllableChips;
+  onPlay: () => void; onPick: (id: string) => void; onAudioPick: (id: string) => void; chips: SyllableChips;
   admin: boolean; primaryOnly: boolean; onPrimaryOnly: (value: boolean) => void;
   slow: import('@/lib/audio').PronunciationSpeed; onSlow: (slow: import('@/lib/audio').PronunciationSpeed) => void;
 }) {
@@ -425,9 +440,12 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
             <span className="glyph-usage-facts">
               <span className="glyph-usage-facts-row"><span className="example-pinyin-row">
                 {!hidden && <Button variant="link" className="pinyin" title={`Select ${example.headword}`} onClick={() => onPick(example.id)}>{coloredPinyin}</Button>}
-                {/* This exact whole-word attachment plays independently of selection. The
-                    shared speaker never joins syllables or falls back after a failed clip. */}
-                <ExamplePronunciation request={{ text: example.headword, audio: example.audio }} label={hidden ? `recording ${index + 1}` : example.headword}/>
+                {/* This exact whole-word attachment plays and selects its own card. The outer
+                    card still ignores the button afterward; onAudioPick preserves this new
+                    recording through the selection change instead of stopping it. */}
+                <span onClick={() => onAudioPick(example.id)}>
+                  <ExamplePronunciation request={{ text: example.headword, audio: example.audio }} label={hidden ? `recording ${index + 1}` : example.headword}/>
+                </span>
               </span></span>
               {!hidden && <SmallGridMeaning text={example.english}/>}
             </span>

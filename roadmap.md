@@ -1,4 +1,6 @@
 # Current request
+- [x] Colour each Tone changes “In a word” Hanzi tile with its syllable’s original dictionary-tone colour; browser-verified 儿 orange / 子 neutral grey at wide and narrow widths, with 17 focused tests passing.
+- [x] Make each Tone pairs/Tone changes word-grid speaker both play its exact recording and select that word card; browser-verified playback without a selection-triggered pause, exact selection and URL behavior on both pages.
 - [x] Enlarged Shuowen passage characters and enabled shared character hints without direct navigation. Browser-verified English click and Advanced Chinese keyboard hints at 1280/390px; 20 source-text and hint tests pass.
 - [x] Unified decomposition, source, etymology, vocabulary/reference and form-selector tile stamps with the shared independent click hint and smaller inner hover target. Browser-verified 前’s exact ⺝/刂 tiles, contextual 月 #130 in 腰, wide/narrow views, form selection, Recall exclusions, Finder and Start/main-grid regression; 72 focused tests pass. Also corrected remaining facts/quick-card radical labels and Finder/progress overlay styles.
 - [x] Main Glyphs/Start radical stamps share independent click/keyboard hints; main Hanzi hover frames use the same smaller glyph-relative size as Words/small cards. Browser-verified Start and wide/narrow Glyphs; 21 focused tests pass.
