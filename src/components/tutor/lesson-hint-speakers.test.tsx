@@ -240,12 +240,14 @@ describe('quick-card speakers', () => {
     expect(group.querySelector('.lesson-hint-word-target')?.getAttribute('data-search')).toContain('hao3');
   });
 
-  it('groups 好 character and component with the hǎo word, keeping all three translations separate', () => {
+  it('groups 好 character and component with the hǎo word, sharing identical glyph translations', () => {
     const card = openPopupFor('好', '好');
     const groups = Array.from(card.querySelectorAll<HTMLElement>('.lesson-hint-pronunciation-group'));
     expect(groups.map(group => group.querySelector('.pinyin')?.textContent)).toEqual(['hǎo', 'hào']);
     const primary = groups[0]!;
-    expect(primary.querySelectorAll('.lesson-hint-translation-group')).toHaveLength(3);
+    // The character/component have the same recorded lead: one translation group
+    // keeps both exact role links, while the word remains independently grouped.
+    expect(primary.querySelectorAll('.lesson-hint-translation-group')).toHaveLength(2);
     expect(Array.from(primary.querySelectorAll('.lesson-hint-word-label')).map(row => row.textContent)).toEqual(['As a word', 'As a character', 'As a component']);
     expect(primary.querySelector('a[data-search*=\"hao3\"]')).not.toBeNull();
     expect(primary.querySelector('a[data-search*=\"Characters\"]')).not.toBeNull();
@@ -256,6 +258,17 @@ describe('quick-card speakers', () => {
     expect(alternate.querySelector('a[data-search*=\"hao4\"]')).not.toBeNull();
     expect(primary.querySelectorAll(':scope > .lesson-hint-translation-reading')).toHaveLength(1);
     expect(alternate.querySelectorAll(':scope > .lesson-hint-translation-reading')).toHaveLength(1);
+  });
+
+  it('keeps the hero, Close and footer outside the scrollable records', () => {
+    const card = openPopupFor('好', '好');
+    const scroll = card.querySelector('.lesson-hint-scroll');
+    expect(scroll).not.toBeNull();
+    expect(card.querySelector('.lesson-hint-header')?.closest('.lesson-hint-scroll')).toBeNull();
+    expect(within(card).getByRole('button', { name: 'Close' }).closest('.lesson-hint-scroll')).toBeNull();
+    expect(scroll?.querySelector('.lesson-hint-records')).not.toBeNull();
+    expect(scroll?.querySelector('.hint-record-actions')).toBeNull();
+    expect(card.querySelector('.hint-record-actions')?.parentElement).toBe(card.querySelector('.lesson-hint-body'));
   });
 
   it('does not repeat a shared main reading just because HSK levels and translations differ', () => {

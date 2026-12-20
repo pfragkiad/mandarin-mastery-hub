@@ -463,6 +463,9 @@ function HintCard({ glyph, word, radicals, currentReading, currentMeaning, onClo
     </div>
     <CloseButton className="lesson-hint-close" onClick={onClose}/>
     </div>
+    {/* Only reading/role groups scroll; the hero, dismissal and footer actions
+        retain their own tracks so both control areas stay reachable. */}
+    <div className="lesson-hint-scroll">
     <div className="lesson-hint-records">
       {word && !wordLeads && (() => {
         const wordChars = Array.from(word.hanzi).length;
@@ -503,6 +506,7 @@ function HintCard({ glyph, word, radicals, currentReading, currentMeaning, onClo
           {bucket.items.map(card => card.node)}
         </section>;
       }) : pronunciationCards.map(card => card.node)}
+    </div>
     </div>
     <HintRecordActions hanzi={actionHanzi} destination={actionGlyph?.search}
       onNavigate={() => { if (!currentGlyph) rememberReturn(); onClose(); }}

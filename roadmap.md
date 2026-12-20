@@ -1,4 +1,5 @@
 # Current request
+- [x] Keep hint hero/X and footer actions fixed outside scrolling readings; verified stationary controls and dismissal at four screen sizes, with 24 hint tests passing.
 - [x] Reflect exact matched reading/meaning in detail headings, with secondary pills before counts; 尽/令 headings, both popup Current markers and reload verified at 1280/390px.
 - [x] Name the red hint pill Secondary reading, distinct from Secondary meaning; dual 行 hint browser and two focused tests pass.
 - [x] Carry exact secondary-meaning matches into Characters/Search cards and hints with an independent green pill; 令 honorific title and 行 commercial firm verified.
