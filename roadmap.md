@@ -1,4 +1,5 @@
 # Current request
+- [x] Restore 400px hint default with a viewport-limited maximum and shared width grip; drag, keyboard resize, reset, reopen and fixed hero/footer verified at four screen sizes; 52 shared tests pass, build OK.
 - [x] Keep hint hero/X and footer actions fixed outside scrolling readings; verified stationary controls and dismissal at four screen sizes, with 24 hint tests passing.
 - [x] Reflect exact matched reading/meaning in detail headings, with secondary pills before counts; 尽/令 headings, both popup Current markers and reload verified at 1280/390px.
 - [x] Name the red hint pill Secondary reading, distinct from Secondary meaning; dual 行 hint browser and two focused tests pass.

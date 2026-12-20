@@ -3,11 +3,12 @@ import { HintPill } from './click-hint';
 import { CopyHanzi } from './copy-hanzi';
 import { TileStampHint } from './tile-stamp-hint';
 import { glyphRadicalLinks } from '@/lib/glyph-presentation';
-import { useCallback, useContext, useEffect, useMemo, useRef, useState, type HTMLAttributes, type KeyboardEvent, type MouseEvent, type ReactNode } from 'react';
+import { useCallback, useContext, useEffect, useMemo, useRef, useState, type ComponentPropsWithoutRef, type HTMLAttributes, type KeyboardEvent, type MouseEvent, type ReactNode } from 'react';
 import { stableContext } from '@/lib/stable-context';
 import { Link, useLocation, useNavigate } from '@tanstack/react-router';
 import { ChevronRight } from 'lucide-react';
 import { CloseButton } from '@/components/ui/close-button';
+import { DetailSheetResizeHandle, useDetailSheetResize } from './detail-sheet';
 import { Popover, PopoverAnchor, PopoverContent } from '@/components/ui/popover';
 import { detailTrail, historyEntry, rememberSoundDetail } from '@/lib/detail-trail';
 import { hintReadingKey, groupHintReadings, groupHintTranslations, hintReadingMatchesHero, lessonGlyphHint, lessonGlyphHintById, lessonGlyphHints, type LessonGlyphHint } from '@/lib/lesson-hints';
@@ -73,6 +74,16 @@ const HAN_CHAR = /^\p{Script=Han}$/u;
 // nested/sibling LessonHintsProviders (detail heading + In a word) coexist.
 let activeHintClose: (() => void) | null = null;
 
+/** Each opening starts compact. Shared display-only resizing keeps the exact
+ * hint body mounted and lets Radix reposition it within the available screen. */
+function ResizableHintContent({ children, ...props }: ComponentPropsWithoutRef<typeof PopoverContent>) {
+  const resize = useDetailSheetResize('tutor-hint-width', undefined, true);
+  return <PopoverContent {...props} ref={resize.sheet} style={resize.style}>
+    {children}
+    <DetailSheetResizeHandle resize={resize} label="Resize hint form"/>
+  </PopoverContent>;
+}
+
 export function LessonHintsProvider({ enabled, backLabel = 'Lesson', characterRefs, children }: { enabled: boolean; backLabel?: string; characterRefs?: Record<string, string> | undefined; children: ReactNode }) {
   const { items } = useWorkspace();
   const [state, setState] = useState<OpenState | null>(null);
@@ -105,7 +116,7 @@ export function LessonHintsProvider({ enabled, backLabel = 'Lesson', characterRe
     {children}
     <Popover open={Boolean(state)} onOpenChange={next => { if (!next) close(); }}>
       {state && <PopoverAnchor virtualRef={{ current: state.el }}/>}
-      {state && <PopoverContent side="bottom" align="center" sideOffset={8} collisionPadding={12} sticky="always" className="lesson-hint-card"
+      {state && <ResizableHintContent side="bottom" align="center" sideOffset={8} collisionPadding={12} sticky="always" className="lesson-hint-card"
         aria-label={`Quick card for ${state.glyph}`}
         // Clicking another character switches the card instead of closing then reopening it.
         onInteractOutside={e => { if ((e.target as Element | null)?.closest?.('[data-lesson-hint]')) e.preventDefault(); }}
@@ -114,7 +125,7 @@ export function LessonHintsProvider({ enabled, backLabel = 'Lesson', characterRe
         {/* Source-only identities supply their own body, sharing the same popup,
             dismissal and focus without entering lexical-character lookup. */}
         {state.renderCard ? state.renderCard(close) : <HintCard key={`${state.glyph}-${state.word?.hanzi ?? ''}`} glyph={state.glyph} word={state.word ?? wordFor(state.glyph)} radicals={state.radicals} currentReading={state.currentReading} currentMeaning={state.currentMeaning} onClose={close}/>}
-      </PopoverContent>}
+      </ResizableHintContent>}
     </Popover>
   </Ctx.Provider>;
 }
