@@ -1,5 +1,4 @@
 import { useEffect, useState, type ReactNode } from 'react';
-import { createPortal } from 'react-dom';
 import { ChevronDown, Eye, Pin, RotateCcw } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useWorkspace } from './workspace';
@@ -12,6 +11,7 @@ import { LibrarySort, type LibrarySortControl } from './library-sort';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { CloseButton } from '@/components/ui/close-button';
 import { useSmallLibraryScreen } from './use-small-library-screen';
+import { useShortcutNotice } from '@/lib/shortcut-notice';
 
 /**
  * Glyphs/Vocabulary display controls: the shared Hanzi · Pinyin · EN buttons (FaceToggles,
@@ -28,7 +28,7 @@ const VIEW_KEYS: Record<string, CardReveal> = { '1': 'hanzi', '2': 'hanzi-pinyin
 export function CardRevealToggle({ study, sort, play, faceLabel }: { study?: boolean; sort?: LibrarySortControl | undefined; play?: ReactNode; /** Purpose word shown before the Hanzi · Pinyin · EN row on desktop toolbars. */ faceLabel?: string } = {}) {
   const { preferences, setPreferences } = useWorkspace();
   const [open, setOpen] = useState(false);
-  const [shortcutNotice, setShortcutNotice] = useState<{ view: FaceView; sequence: number } | null>(null);
+  const { showNotice, feedback } = useShortcutNotice();
   const small = useSmallLibraryScreen();
   const current = preferences.cardReveal;
   const view = revealToFaceView(current);
@@ -39,14 +39,6 @@ export function CardRevealToggle({ study, sort, play, faceLabel }: { study?: boo
     setPreferences({ ...preferences, cardReveal: defaultPreferences.cardReveal, gridHints: defaultPreferences.gridHints === true, rememberCardReveals: false });
     sort?.onChange('rank');
   };
-
-  // Each accepted press restarts the feedback, even when the preset is unchanged.
-  // Keep it outside layout and pointer handling so it never moves or blocks cards.
-  useEffect(() => {
-    if (!shortcutNotice) return;
-    const timeout = window.setTimeout(() => setShortcutNotice(null), 2200);
-    return () => window.clearTimeout(timeout);
-  }, [shortcutNotice]);
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
@@ -67,15 +59,14 @@ export function CardRevealToggle({ study, sort, play, faceLabel }: { study?: boo
         if (reveal) setPreferences({ ...preferences, cardReveal: reveal });
       }
       const next = event.key === '0' ? defaultPreferences.cardReveal : VIEW_KEYS[event.key];
-      if (next) setShortcutNotice(previous => ({ view: revealToFaceView(next), sequence: (previous?.sequence ?? 0) + 1 }));
+      if (next) {
+        const state = revealToFaceView(next);
+        showNotice(`Hanzi ${state.hanzi ? 'on' : 'off'} · Pinyin ${state.pinyin ? 'on' : 'off'} · EN ${state.translations ? 'on' : 'off'}`);
+      }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [preferences, setPreferences, sort]);
-
-  const feedback = shortcutNotice && createPortal(<div key={shortcutNotice.sequence} className="view-shortcut-notice" role="status" aria-live="polite" aria-atomic="true">
-    Hanzi {shortcutNotice.view.hanzi ? 'on' : 'off'} · Pinyin {shortcutNotice.view.pinyin ? 'on' : 'off'} · EN {shortcutNotice.view.translations ? 'on' : 'off'}
-  </div>, document.body);
 
   const toggles = (size: 'sheet' | 'toolbar') => <FaceToggles view={view} onChange={setView} label="Show on cards" size={size} {...(size === 'toolbar' && faceLabel ? { visibleLabel: faceLabel } : {})}/>;
   // The universal Glyph quick cards switch (gridHints, absent = off), beside the face buttons as in lessons.

@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { useShortcutNotice } from './shortcut-notice';
 
 /** Page arrows step once, Home/End reach boundaries. PageUp/PageDown are deliberately
  * left to the browser so the page itself always scrolls. Modal records own their
@@ -10,6 +11,7 @@ export function useKeyboardPaging({ current, pages, onPageChange, disabled = fal
   /** True while a floating record sheet is open: paging must not steal the keys. */
   disabled?: boolean;
 }) {
+  const { showNotice, feedback } = useShortcutNotice();
   useEffect(() => {
     if (pages <= 1 || disabled) return;
     const onKey = (event: KeyboardEvent) => {
@@ -21,9 +23,13 @@ export function useKeyboardPaging({ current, pages, onPageChange, disabled = fal
       const delta = event.key === 'ArrowRight' ? 1 : -1;
       const destination = event.key === 'Home' ? 1 : event.key === 'End' ? pages : current + delta;
       const next = Math.min(pages, Math.max(1, destination));
-      if (next !== current) onPageChange(next);
+      if (next !== current) {
+        onPageChange(next);
+        showNotice(`Page ${next.toLocaleString('en-US')} of ${pages.toLocaleString('en-US')}`);
+      }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   }, [current, pages, onPageChange, disabled]);
+  return feedback;
 }

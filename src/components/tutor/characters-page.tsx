@@ -910,7 +910,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   const peek = useCardPeek(preferences.cardReveal, `${kind}|${paged.current}|${filtered.length}|${savedOnly}|${JSON.stringify(appliedFilters)}|${sort}|${seed}|${rankSource}`, preferences.rememberCardReveals);
   // Clicks only toggle the peek in a Hide mode; the detail panel opens solely via the card's details button.
   const selectTile = (id: string) => peek.reveal(id);
-  useKeyboardPaging({ current: isGraphical ? graphicalPaged.current : paged.current, pages: isGraphical ? graphicalPaged.pages : paged.pages, onPageChange: setPage, disabled: selectedId !== '' });
+  const pagingFeedback = useKeyboardPaging({ current: isGraphical ? graphicalPaged.current : paged.current, pages: isGraphical ? graphicalPaged.pages : paged.pages, onPageChange: setPage, disabled: selectedId !== '' });
   // Sticky strip label: on ranked tabs, name the frequency ranks visible on
   // the current page against the kind's ranked total; otherwise the page number.
   // Tab counts follow the script preference: hiding Traditional removes those records from each tab.
@@ -1072,7 +1072,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   for (let index = sheetIndex - 1; index >= 0; index--) if (filtered[index]?.id !== sheetId) { previousIndex = index; break; }
   const nextIndex = sheetIndex >= 0 ? filtered.findIndex((entry, index) => index > sheetIndex && entry.id !== sheetId) : -1;
   const stepTo = (index: number) => { const target = filtered[index]; if (target) void detailLoading.run(target.id, () => set({ ...savedGlyphDestination(target), variant: target.radicalVariant, page: Math.floor(index / density.size) + 1 })); };
-  return <div className={`page-enter library-page record-library-page${isGraphical ? ' graphical-components-page' : ''}`}><div className="page-heading library-heading"><div><div className="eyebrow library-eyebrow">{catalogReady ? (kind === 'Characters' && !preferences.includeTraditional ? 'Traditional forms hidden · enable them in Preferences.' : glyphsMotto) : `Loading ${plannedCounts[kind].toLocaleString('en-US')} records…`}</div><h1 ref={titleRef}>Get to know the {kind.toLowerCase()}.</h1></div><span className="heading-hanzi">汉字<span>hàn zì</span></span></div>
+  return <div className={`page-enter library-page record-library-page${isGraphical ? ' graphical-components-page' : ''}`}>{pagingFeedback}<div className="page-heading library-heading"><div><div className="eyebrow library-eyebrow">{catalogReady ? (kind === 'Characters' && !preferences.includeTraditional ? 'Traditional forms hidden · enable them in Preferences.' : glyphsMotto) : `Loading ${plannedCounts[kind].toLocaleString('en-US')} records…`}</div><h1 ref={titleRef}>Get to know the {kind.toLowerCase()}.</h1></div><span className="heading-hanzi">汉字<span>hàn zì</span></span></div>
     <Tabs value={kind} className="catalog-tabs">
       {kinds.map(k => <TabsContent value={k} key={k}>
         {k === 'Components' && <div className="lesson-view-switch writer-speed-options components-view-switch" role="group" aria-label="Component type">
