@@ -3,7 +3,7 @@
 // View sheet uses the same rules, that keyboard shortcuts apply fixed presets
 // values, and that the grid container gets the class the stylesheet keys its hiding rules on.
 import { describe, expect, it, vi, beforeEach } from 'vitest';
-import { render, screen, fireEvent } from '@testing-library/react';
+import { render, screen, fireEvent, act } from '@testing-library/react';
 import { CardRevealToggle, cardRevealClass } from './card-reveal-toggle';
 import type { Preferences } from '@/lib/learning-preferences';
 
@@ -131,6 +131,22 @@ describe('phone View sheet', () => {
 });
 
 describe('keyboard shortcuts', () => {
+  it('restarts transient feedback on repeated shortcuts and removes it after the latest press', () => {
+    vi.useFakeTimers();
+    try {
+      render(<CardRevealToggle study/>);
+      expect(screen.queryByRole('status')).toBeNull();
+      fireEvent.keyDown(window, { key: '1' });
+      expect(screen.getByRole('status')).toBeInTheDocument();
+      act(() => vi.advanceTimersByTime(1800));
+      fireEvent.keyDown(window, { key: '1' });
+      act(() => vi.advanceTimersByTime(1800));
+      expect(screen.getByRole('status')).toBeInTheDocument();
+      act(() => vi.advanceTimersByTime(400));
+      expect(screen.queryByRole('status')).toBeNull();
+    } finally { vi.useRealTimers(); }
+  });
+
   it.each([['1', 'hanzi'], ['2', 'hanzi-pinyin'], ['3', 'meaning'], ['4', 'pinyin-meaning']] as const)('%s applies %s repeatedly without toggling', (key, expected) => {
     render(<CardRevealToggle/>);
     fireEvent.keyDown(window, { key });
@@ -176,6 +192,7 @@ describe('keyboard shortcuts', () => {
     }
     expect(setPreferences).not.toHaveBeenCalled();
     editor.remove();
+    expect(screen.queryByRole('status')).toBeNull();
   });
 
   it.each(['dialog', 'alertdialog', 'tooltip', 'quick card'])('blocks every preset while a %s is open even with grid focus', kind => {
@@ -186,6 +203,7 @@ describe('keyboard shortcuts', () => {
     document.body.append(card);
     for (const key of ['0', '1', '2', '3', '4']) fireEvent.keyDown(window, { key });
     expect(setPreferences).not.toHaveBeenCalled();
+    expect(screen.queryByRole('status')).toBeNull();
     card.remove();
     fireEvent.keyDown(window, { key: '1' });
     expect(preferences.cardReveal).toBe('hanzi');
