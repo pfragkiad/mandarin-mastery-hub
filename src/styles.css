@@ -1031,7 +1031,7 @@ html:root .decomposition-trees > p.enrichment-expression > small { font-size: va
   .decomposition-node .decomposition-part { flex-wrap: wrap; }
 }
 
-.decomposition-layout { display: flex; align-items: center; gap: 9px; color: var(--foreground); }
+.decomposition-layout { display: flex; align-items: center; gap: 9px; color: var(--muted-foreground); }
 .decomposition-layout svg { width: 28px; height: 28px; flex: 0 0 28px; margin: 0 6px; }
 .decomposition-layout small { font-size: 12px; }
 .enrichment-note .decomposition-node > span { flex-shrink: 0; }
