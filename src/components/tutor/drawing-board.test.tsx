@@ -28,6 +28,17 @@ it('quizzes only the selected word character, not the whole word', async () => {
   render(<DrawingBoard entry={{ ...entry, id: word.id, hanzi: '好', word, characterIndex: 1 }} onFinish={vi.fn()}/>);
   await waitFor(() => expect(fake.quiz).toHaveBeenCalledTimes(1));
   expect(fake.create.mock.calls[0]?.[1]).toBe('好');
+  expect(screen.getByRole('complementary', { name: 'Word characters' })).toBeTruthy();
+});
+it('omits word-context tiles for a single-character word while keeping its prompt and Practice link', async () => {
+  const word = { id: 'nine', hanzi: '九', pinyin: 'jiǔ', meaning: 'nine', collection: 'Numbers', level: 'HSK 1', type: '', sentence: '', translation: '' };
+  render(<DrawingBoard entry={{ ...entry, id: word.id, hanzi: '九', word, characterIndex: 0 }} onFinish={vi.fn()}/>);
+  await waitFor(() => expect(fake.quiz).toHaveBeenCalledTimes(1));
+  expect(screen.queryByRole('complementary', { name: 'Word characters' })).toBeNull();
+  expect(screen.getByText('jiǔ')).toBeTruthy();
+  expect(screen.getByText('nine')).toBeTruthy();
+  expect(screen.getByRole('button', { name: 'Listen to prompt' })).toBeTruthy();
+  expect(screen.getByRole('link', { name: 'Practice' }).getAttribute('href')).toBe('/strokes?character=%E4%B9%9D&mode=trace');
 });
 it('a wrong stroke can be retried without revealing the guide or ending the card', async () => {
   const finish = vi.fn();

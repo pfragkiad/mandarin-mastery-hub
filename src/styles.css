@@ -362,7 +362,7 @@
 .drawing-board { border: 1px solid var(--border); background: var(--card); border-radius: var(--form-radius); padding: 25px; }
 .drawing-prompt { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 8px; }
 .drawing-prompt .flash-pinyin { font-size: 20px; }
-.drawing-prompt .flash-pinyin-row { gap: 4px; }
+.drawing-prompt .flash-pinyin-row { gap: var(--pronunciation-group-gap); }
 .drawing-meaning { font-size: 19px; line-height: 1.6; overflow-wrap: anywhere; max-width: 100%; }
 .drawing-canvas-column { width: min(100%, var(--drawing-size, 300px)); margin-inline: auto; }
 .drawing-canvas-column .writing-grid { width: 100%; margin: 4px 0 0; }

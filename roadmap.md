@@ -1,4 +1,5 @@
 # Current request
+- [x] Hide single-character word context in Drawing; retain multi-character clues and use the shared bordered-speaker spacing. Browser verified both round types and narrow layout; 25 drawing tests pass.
 - [x] Keep shared small-card List selection borders inset; supplied 一般 and Tone pairs verified at wide/narrow widths, Grid unchanged and build OK.
 - [x] Include both 一 cases in the shared following-tone selector; browser-verified separate pools and disabled unavailable cases.
 - [x] Add following-tone choices above 不/一 detail word lists; 不 starts with tone 4, neon tone-4 emphasis, All tones comparison and URL/reload restoration verified at 1280/390px; 43 related tests pass.
