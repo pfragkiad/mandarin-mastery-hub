@@ -19,11 +19,13 @@ export function readingsDragDelta(delta: number, start: number, size: number, vi
 /** Shared +N readings form. Exact rows and speakers are supplied by the caller; it owns
  * visibility and lazy editorial-partition loading. A bottom sheet replaces the anchored popup when its readable width
  * no longer fits, not based on device type. Neither presentation changes library history. */
-export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview, speaker, meanings = false, primary }: {
+export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview, speaker, meanings = false, primary, currentReading }: {
   count: number; glyph: string;
   items: { reading: string; meaning: string }[];
   /** Exact designated primary reading; its row gets the shared green "Primary" mark. */
   primary?: string | undefined;
+  /** Exact secondary reading of the card that opened this form, separate from primary. */
+  currentReading?: string | undefined;
   /** Original single-reading text can retain explicit Cantonese/CL metadata omitted by a later split. */
   sourceItems?: { reading: string; meaning: string }[] | undefined;
   /** Original character-wide Unihan definition, not a pronunciation-specific gloss. */
@@ -77,7 +79,7 @@ export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview,
   const overviewText = overview ? supplementaryReadingUsage(overview.meaning).main.trim() : '';
   const content = !settled
     ? <SectionPlaceholder heading={null} label="Readings" shape="text" rows={Math.min(4, Math.max(2, count))}/>
-    : <><ReadingMeanings header={overviewText && overview ? <div className="reading-meaning readings-overview"><span className="readings-overview-label">Character overview (Unihan)</span><span lang="en" className="reading-first-sense reading-single-sense readings-overview-text"><span className="translation-sense-number" aria-hidden="true"/><span className="translation-sense-text"><MeaningText text={overviewText} notes/></span></span></div> : undefined} ownForms={scriptGroup(glyph)} items={items} sourceItems={sourceItems} speaker={speaker} translationPopup expandSingle={meanings} reviewed={reviewed?.entries[glyph]} primary={primary}/></>;
+    : <><ReadingMeanings header={overviewText && overview ? <div className="reading-meaning readings-overview"><span className="readings-overview-label">Character overview (Unihan)</span><span lang="en" className="reading-first-sense reading-single-sense readings-overview-text"><span className="translation-sense-number" aria-hidden="true"/><span className="translation-sense-text"><MeaningText text={overviewText} notes/></span></span></div> : undefined} ownForms={scriptGroup(glyph)} items={items} sourceItems={sourceItems} speaker={speaker} translationPopup expandSingle={meanings} reviewed={reviewed?.entries[glyph]} primary={primary} currentReading={currentReading}/></>;
   if (narrow) return <Sheet open={open} onOpenChange={setOpen}>
     {/* A real Button keeps the same shared pill styling in both presentations. */}
     <Button variant="outline" size="sm" className="more-readings-badge" aria-label={`${title} of ${glyph}: ${label}`} onClick={event => { event.stopPropagation(); setOpen(true); }}>{label}</Button>

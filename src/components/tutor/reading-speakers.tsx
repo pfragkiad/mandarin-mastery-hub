@@ -57,7 +57,7 @@ export function GlyphReadingSpeaker({ spoken, reading, variant, onError }: { spo
 }
 
 /** Shared count opens exact per-reading translations instead of extending the record card. */
-export function MoreReadingsBadge({ count, spoken, reading, chartFrom, onError }: { count: number; spoken: string; reading: string; chartFrom?: string | undefined; onError?: ((message: string | null) => void) | undefined }) {
+export function MoreReadingsBadge({ count, spoken, reading, currentReading, chartFrom, onError }: { count: number; spoken: string; reading: string; currentReading?: string | undefined; chartFrom?: string | undefined; onError?: ((message: string | null) => void) | undefined }) {
   const { preferences } = useWorkspace();
   // Hints opened outside Glyphs also need the shared two-control capsule. Each link
   // still validates its own exact syllable and respects the common sound-link preference.
@@ -69,7 +69,7 @@ export function MoreReadingsBadge({ count, spoken, reading, chartFrom, onError }
   if (!data) return <span className="more-readings-badge">+{count} {count === 1 ? 'reading' : 'readings'}</span>;
   // The form marks which row is the reading the card leads with (catalog-store primaryReading).
   const primary = primaryReading(spoken);
-  return <ReadingsPopup count={count} glyph={spoken} items={data.items} sourceItems={data.sourceItems} {...(data.overview ? { overview: data.overview } : {})} {...(primary ? { primary } : {})} speaker={speaker}/>;
+  return <ReadingsPopup currentReading={currentReading} count={count} glyph={spoken} items={data.items} sourceItems={data.sourceItems} {...(data.overview ? { overview: data.overview } : {})} {...(primary ? { primary } : {})} speaker={speaker}/>;
 }
 
 /** "reading 🔊 / reading 🔊": every primary reading beside its own speaker. `prefix` (e.g. "Name · ")

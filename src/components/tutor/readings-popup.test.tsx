@@ -50,3 +50,21 @@ describe('Readings popup loading', () => {
     expect(pills[0]?.textContent).toBe('Primary');
     expect(pills[0]?.closest('.reading-meaning')?.textContent).toContain('particle of completed action');
  });
+
+ it('marks only the exact secondary opener as Current, retaining Primary', async () => {
+    const { container } = render(<ReadingsPopup count={2} glyph="令" primary="lìng" currentReading="lǐng" items={[{ reading: 'lìng', meaning: 'to order; to command' }, { reading: 'líng', meaning: 'used in 脊令' }, { reading: 'lǐng', meaning: 'classifier for a ream of paper' }]} speaker={() => null}/>);
+    fireEvent.click(screen.getByRole('button', { name: 'All readings of 令: +2 readings' }));
+    pending.resolve?.(null);
+    await waitFor(() => expect(screen.getByText('Current')).toBeTruthy());
+    const current = container.ownerDocument.querySelectorAll('.current-reading-pill');
+    expect(current).toHaveLength(1);
+    expect(current[0]?.closest('.reading-meaning')?.textContent).toContain('classifier for a ream of paper');
+    expect(container.ownerDocument.querySelector('.primary-reading-pill')?.closest('.reading-meaning')?.textContent).toContain('to order');
+ });
+ it('does not mark primary-card openings as Current', async () => {
+    render(<ReadingsPopup count={1} glyph="令" primary="lìng" currentReading="lìng" items={[{ reading: 'lìng', meaning: 'to order' }, { reading: 'lǐng', meaning: 'classifier for a ream of paper' }]} speaker={() => null}/>);
+    fireEvent.click(screen.getByRole('button', { name: 'All readings of 令: +1 reading' }));
+    pending.resolve?.(null);
+    await waitFor(() => expect(screen.getByText('Primary')).toBeTruthy());
+    expect(screen.queryByText('Current')).toBeNull();
+ });

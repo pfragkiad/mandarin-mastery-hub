@@ -48,7 +48,7 @@ export function SearchHitContent({ hit, interactive = false }: { hit: SearchHit;
       <span className="word-hsk-id hit-kind">{kind}</span>
     </span>
     <strong lang="zh-CN" className={traditional ? 'traditional-character' : undefined}>{record.hanzi}</strong>
-    {matched ? <span className="search-hit-reading"><span className="pinyin">{matched}</span>{interactive && <><GlyphReadingSpeaker spoken={record.hanzi} reading={matched} variant="example"/><MoreReadingsBadge count={splitReadings(record.pinyin).length - 1} spoken={record.hanzi} reading={record.pinyin}/></>}</span>
+    {matched ? <span className="search-hit-reading"><span className="pinyin">{matched}</span>{interactive && <><GlyphReadingSpeaker spoken={record.hanzi} reading={matched} variant="example"/><MoreReadingsBadge count={splitReadings(record.pinyin).length - 1} spoken={record.hanzi} reading={record.pinyin} currentReading={matched}/></>}</span>
       : !interactive ? <span className="pinyin">{record.pinyin}</span>
       : hit.kind === 'Word' ? <span className="search-hit-reading"><span className="pinyin">{hit.word.pinyin}</span>{hit.word.pinyin && wordSpeaker}{lead.more > 0 && <WordMeaningsBadge hanzi={hit.word.hanzi} pinyin={hit.word.pinyin} meaning={hit.word.meaning} more={lead.more} speaker={wordSpeaker}/>}</span>
       : hit.pinyin ? <span className="search-hit-reading">{hasReadingOptions(hit.hanzi, hit.pinyin)

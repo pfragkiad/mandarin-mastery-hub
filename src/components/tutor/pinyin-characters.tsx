@@ -217,7 +217,7 @@ function SoundKindSection({ kind, id, label, noun, icon, base, tone, backLabel, 
             {/* The reading count stays with pinyin/audio; Secondary reading follows the header rank. */}
             <span className="glyph-usage-facts-row">
               <span className="example-pinyin-row"><span className="pinyin">{reading}</span><ExamplePronunciation request={characterAudioRequest(first.hanzi, spokenReading)} label={`character ${first.hanzi}`}/></span>
-              {secondary && <MoreReadingsBadge count={otherReadings} spoken={first.hanzi} reading={first.pinyin}/>}
+              {secondary && <MoreReadingsBadge count={otherReadings} spoken={first.hanzi} reading={first.pinyin} currentReading={shownReading}/>}
             </span>
             {meaning && <SmallGridMeaning text={lead.lead} after={<CharacterMeaningsBadge glyph={first.hanzi} reading={first.pinyin} meaning={first.meaning} kind={kind} specificReading={shownReading}/>}/>}
           </span>
