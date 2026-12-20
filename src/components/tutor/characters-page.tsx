@@ -358,7 +358,7 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource, gues
   const selectedLead = selectedReading ? exactReadingLead(entry.hanzi, selectedReading, entry.meaning) : null;
   const headingMeaning = matchedMeaning?.text ?? selectedLead?.lead ?? detailLead?.lead ?? detailMeaning;
   const headingMeaningExtra = <>
-    {matchedMeaning && <span className="word-hsk-id phrase-style-pill translation-qualifier secondary-meaning-pill">Secondary meaning</span>}
+    {matchedMeaning && <> <span className="word-hsk-id phrase-style-pill translation-qualifier secondary-meaning-pill">Secondary meaning</span></>}
     {(selectedLead || detailLead) && <CharacterMeaningsBadge glyph={entry.hanzi} reading={entry.pinyin} meaning={info.meaning} kind={kind} specificReading={selectedReading} currentMeaning={matchedMeaning} onError={setAudioError} chartFrom={preferences.soundChartLinks !== false ? entry.hanzi : undefined}/>}
   </>;
   const headingReading = selectedReading && spoken ? <>

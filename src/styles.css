@@ -5075,7 +5075,7 @@ html:root .lesson-hints-toggle.is-toolbar strong { font-size: var(--ui-control-s
 .lesson-hint-card { --hint-text-size: 13px; --hint-text-line: 1.45; }
 /* Cap the actual positioned box, not its body: Radix measures this box when flipping
    and keeping it inside the viewport. Long/lazily loaded hint groups scroll intact. */
-.lesson-hint-card.lesson-hint-card { width: min(400px, calc(100vw - 24px)); min-width: min(320px, calc(100vw - 24px)); max-width: min(480px, calc(100vw - 24px)); max-height: min(calc(100dvh - 24px), var(--radix-popover-content-available-height, calc(100dvh - 24px))); overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; scrollbar-gutter: stable; padding: 0; border-radius: var(--form-radius); border: 1px solid color-mix(in oklab, var(--border) 80%, var(--primary) 20%); background: var(--card); box-shadow: var(--shadow-popover); outline: none; }
+.lesson-hint-card.lesson-hint-card { width: min(560px, calc(100vw - 24px)); min-width: min(320px, calc(100vw - 24px)); max-width: min(560px, calc(100vw - 24px)); max-height: min(calc(100dvh - 24px), var(--radix-popover-content-available-height, calc(100dvh - 24px))); overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; scrollbar-gutter: stable; padding: 0; border-radius: var(--form-radius); border: 1px solid color-mix(in oklab, var(--border) 80%, var(--primary) 20%); background: var(--card); box-shadow: var(--shadow-popover); outline: none; }
 .lesson-hint-body { position: relative; display: flex; flex-direction: column; gap: 12px; padding: 16px; }
 .lesson-hint-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 /* The shared quick card groups translations, not records: each role retains its link. */
@@ -7658,7 +7658,9 @@ html:root .dictionary-example-heading .meaning-reading.example-pinyin-row { disp
 html:root .sound-secondary-pill.word-hsk-id { color: var(--secondary-reading-ink); border-color: color-mix(in oklab, var(--secondary-reading-ink) 70%, transparent); box-shadow: 0 0 6px color-mix(in oklab, var(--secondary-reading-ink) 45%, transparent), inset 0 0 4px color-mix(in oklab, var(--secondary-reading-ink) 20%, transparent); }
 /* Meaning selection is independent of pronunciation: green matches the character's ink. */
 html:root :is(.secondary-meaning-pill, .current-meaning-pill).word-hsk-id { color: var(--primary); border-color: color-mix(in oklab, var(--primary) 60%, transparent); }
-html:root .secondary-meaning-pill.word-hsk-id { vertical-align: middle; margin-inline-start: 6px; }
+/* Flex count rows supply their own gap; inline headings use collapsible whitespace,
+   which disappears at the start of a wrapped line instead of indenting the pill. */
+html:root .secondary-meaning-pill.word-hsk-id { vertical-align: middle; margin-inline-start: 0; }
 html:root .current-meaning-pill { margin-inline-start: 6px; }
 
 /* "Secondary entries" pill at the right end of the sound card's tab bar: the same pill as the
