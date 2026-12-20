@@ -342,7 +342,6 @@ function GraphicalParentSection({ parents, backLabel, partId, part, combined = [
     : 'Showing every character that contains this part. Pick a variant to see which base character it stands for.';
   return <><GraphicalRelationshipNotes query={{ partId }} combined={combined}/>
   <ExampleTabs><ExampleSection id="character" label="In a character" icon={Puzzle} count={shownEntries.length}>
-    {frequency.control()}
     {forms.length > 0 && <>
       <div className="lesson-view-switch writer-speed-options graphical-form-filter" role="group" aria-label="Show characters">
         {option(showAll, () => setPicked(null), 'All with this part', parentEntries.length)}
@@ -353,7 +352,7 @@ function GraphicalParentSection({ parents, backLabel, partId, part, combined = [
       <p className="graphical-form-caption">{caption}</p>
     </>}
     {parentEntries.length > 0
-      ? <SentenceHints backLabel={backLabel}><ExpandableCharacterGrid key={active?.glyph ?? (onlyStandIns ? STAND_IN : onlyUnidentified ? UNIDENTIFIED : 'all')} cards={cards} initialCount={12} label="All characters containing this component" /></SentenceHints>
+      ? <SentenceHints backLabel={backLabel}><ExpandableCharacterGrid toolbar={frequency.control()} key={active?.glyph ?? (onlyStandIns ? STAND_IN : onlyUnidentified ? UNIDENTIFIED : 'all')} cards={cards} initialCount={12} label="All characters containing this component" /></SentenceHints>
       : <div className="empty-state"><Search/><p>No characters in the library contain this component.</p></div>}
   </ExampleSection>
   <ExampleSection id="component" label="In a component" icon={Puzzle} count={componentEntries.length} hint="Components that contain exactly this part. Look-alike shapes are not included.">

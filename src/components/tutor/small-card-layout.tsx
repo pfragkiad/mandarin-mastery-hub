@@ -7,11 +7,12 @@ export const useSmallCardList = () => useContext(SmallCardListContext);
 
 /** Section-local display only: the same Finder controls switch the supplied cards
  * without rebuilding their records, audio, links or source ordering. */
-export function SmallCardLayout({ children, controlledList }: { controlledList?: boolean; children: (list: boolean) => ReactNode }) {
+export function SmallCardLayout({ children, controlledList, inlineTools = false }: { controlledList?: boolean; inlineTools?: boolean; children: (list: boolean, tools: ReactNode) => ReactNode }) {
   const [localList, setList] = useState(false);
   const list = controlledList ?? localList;
+  const tools = controlledList === undefined ? <RecordLayoutToggle list={list} onChange={setList}/> : null;
   return <div className="small-card-layout">
-    {controlledList === undefined && <div className="small-card-layout-tools"><RecordLayoutToggle list={list} onChange={setList}/></div>}
-    <SmallCardListContext.Provider value={list}>{children(list)}</SmallCardListContext.Provider>
+    {!inlineTools && tools && <div className="small-card-layout-tools">{tools}</div>}
+    <SmallCardListContext.Provider value={list}>{children(list, tools)}</SmallCardListContext.Provider>
   </div>;
 }

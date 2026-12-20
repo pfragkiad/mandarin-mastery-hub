@@ -635,6 +635,11 @@ html .workspace.is-collapsed .help-link svg:last-child { display: none; }
 .detail-sheet .expandable-character-grid.example-list { grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--detail-sentence-min-width)), 1fr)); }
 .example-results-toolbar { display: flex; align-items: center; justify-content: space-between; gap: var(--grid-card-inner-gap); margin-bottom: var(--grid-card-inner-gap); }
 .example-results-toolbar .search-field { flex: 0 1 280px; min-width: 0; }
+/* Example controls share one row; wrapping is driven by available card width. */
+.example-controls-toolbar { flex-wrap: wrap; }
+html:root .example-controls-toolbar .search-field { order: 0; flex: 1 1 300px; max-width: none; }
+.example-controls-actions { display: flex; align-items: center; gap: 10px; flex: 0 0 auto; margin-left: auto; max-width: 100%; flex-wrap: wrap; }
+.example-controls-actions .library-sort-toolbar { margin: 0; }
 /* Grid rows stretch to their tallest card; sequential-example spacing belongs
    only to examples outside the grid, never to individual grid siblings. */
 :is(.detail-sheet, .detail-examples) .expandable-character-grid { align-items: stretch; }

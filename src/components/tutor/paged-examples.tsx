@@ -4,12 +4,13 @@ import { Search } from 'lucide-react';
 import { EXAMPLE_PAGE_SIZES, EXAMPLES_PER_PAGE, WORD_PAGE_SIZES, exampleListState, examplePage, type ExamplePageSize } from '@/lib/example-pagination';
 import { CatalogPagination } from './catalog-pagination';
 import { ExpandableCharacterGrid } from './expandable-character-grid';
+import { SmallCardLayout } from './small-card-layout';
 
 /** Phrase/idiom/word list: URL-backed pages (phrases and idioms 5/10/20 in a list, words
  * 10/20 in the small-card grid), full-list search and existing grid
  * scrolling. A page replacement mounts only that page, never hundreds; its grid
  * starts at the top without resetting the surrounding record or writing session. */
-export function PagedExamples({ cards, searchTexts, kind, label }: { cards: ReactNode[]; searchTexts: string[]; kind: 'phrase' | 'idiom' | 'word' | 'character' | 'component'; label: string }) {
+export function PagedExamples({ cards, searchTexts, kind, label, toolbar }: { cards: ReactNode[]; searchTexts: string[]; kind: 'phrase' | 'idiom' | 'word' | 'character' | 'component'; label: string; toolbar?: ReactNode }) {
   const search = useSearch({ strict: false });
   const navigate = useNavigate();
   const key = JSON.stringify([search.id ?? search.word ?? '', search.as ?? '', kind]);
@@ -46,9 +47,11 @@ export function PagedExamples({ cards, searchTexts, kind, label }: { cards: Reac
     ...(!narrow ? { examplePerPage: perPage, examplePerPageSizes: sizes, onExamplePerPageChange: (value: ExamplePageSize) => update(1, state.query, false, value) } : {}),
   };
   return <div ref={listRef}>
-    {paging && <div className="example-results-toolbar"><div className="search-field"><Search aria-hidden="true"/><input type="search" aria-label={`Search ${label.toLowerCase()}`} placeholder="Hanzi, pinyin, English…" value={state.query} onChange={event => update(1, event.target.value, true)}/></div></div>}
+    <SmallCardLayout inlineTools>{(list, tools) => <>
+    <div className="example-results-toolbar example-controls-toolbar">{paging && <div className="search-field"><Search aria-hidden="true"/><input type="search" aria-label={`Search ${label.toLowerCase()}`} placeholder="Hanzi, pinyin, English…" value={state.query} onChange={event => update(1, event.target.value, true)}/></div>}<div className="example-controls-actions">{toolbar}{tools}</div></div>
     {paging && <CatalogPagination top {...pagination}/>}
-    <ExpandableCharacterGrid resetKey={`${key}:${paged.current}:${state.query}:${perPage}`} cards={paged.entries} initialCount={perPage} defaultExpanded layout={grid ? 'grid' : 'list'} label={label}/>
+    <ExpandableCharacterGrid controlledList={list} resetKey={`${key}:${paged.current}:${state.query}:${perPage}`} cards={paged.entries} initialCount={perPage} defaultExpanded layout={grid ? 'grid' : 'list'} label={label}/>
     {paged.pages > 1 && <CatalogPagination {...pagination}/>}
+    </>}</SmallCardLayout>
   </div>;
 }

@@ -48,9 +48,8 @@ export function CharacterWordsSection({ entry }: { entry: LibraryEntry }) {
   const rankedMatches = exactGlyphFirst(entry.hanzi, sortWordsByFrequency(matches, frequency.wordSource));
   const WordsIcon = sectionIcons.Words;
   return <ExampleSection id="word" label="In a word" icon={WordsIcon} count={vocabularyReady ? matches.length : undefined}>
-    {frequency.control(true)}
     {!matches.length ? <p className="library-note">No recorded words yet.</p> : <SentenceHints backLabel={entry.hanzi}>
-      <PagedExamples key={entry.id} kind="word" label="Word examples" searchTexts={rankedMatches.map(word => `${word.hanzi} ${word.pinyin ?? ''} ${word.meaning ?? ''}`)} cards={rankedMatches.map(word => {
+      <PagedExamples toolbar={frequency.control(true)} key={entry.id} kind="word" label="Word examples" searchTexts={rankedMatches.map(word => `${word.hanzi} ${word.pinyin ?? ''} ${word.meaning ?? ''}`)} cards={rankedMatches.map(word => {
         const same = isExactGlyphExample(entry.hanzi, word.hanzi);
         const ownerKind = entry.id.startsWith('Components:') ? 'component' : entry.id.startsWith('Radicals:') ? 'radical' : 'character';
         return <WordSmallCard key={word.id} word={word} rankSource={frequency.wordSource} {...(same ? { sameLabel: `Same as ${ownerKind}` } : {})}/>;
@@ -197,7 +196,7 @@ export function GlyphUsageExamples({ entry, kind, familyGlyph }: { entry: Librar
   }, [tatoeba, catalogVersion]);
   // Components and Radicals keep their existing loading/empty tabs. The rare Characters
   // parent tab exists only after exact recorded decompositions yield at least one parent.
-  const parentGrid = (rows: LibraryEntry[], targetKind: 'Characters' | 'Components') => { const pairs = pairScriptForms(rows); return <SentenceHints backLabel={entry.hanzi}><PagedExamples key={`${targetKind}:${entry.id}:${familyGlyph ?? ''}:${preferences.includeTraditional}`} kind={targetKind === 'Characters' ? 'character' : 'component'} label={targetKind === 'Characters' ? 'Character examples' : 'Component examples'} searchTexts={pairs.map(({ forms }) => forms.map(form => `${form.hanzi} ${form.pinyin} ${form.meaning}`).join(' '))} cards={pairs.map(({ key, forms }) => {
+  const parentGrid = (rows: LibraryEntry[], targetKind: 'Characters' | 'Components') => { const pairs = pairScriptForms(rows); return <SentenceHints backLabel={entry.hanzi}><PagedExamples toolbar={targetKind === 'Characters' ? frequency.control() : undefined} key={`${targetKind}:${entry.id}:${familyGlyph ?? ''}:${preferences.includeTraditional}`} kind={targetKind === 'Characters' ? 'character' : 'component'} label={targetKind === 'Characters' ? 'Character examples' : 'Component examples'} searchTexts={pairs.map(({ forms }) => forms.map(form => `${form.hanzi} ${form.pinyin} ${form.meaning}`).join(' '))} cards={pairs.map(({ key, forms }) => {
       // A simplified ↔ traditional pair with the same translation and reading shares one card.
       const parent = forms[0]!;
       const same = forms.some(form => isExactGlyphExample(entry.hanzi, form.hanzi));
@@ -205,7 +204,6 @@ export function GlyphUsageExamples({ entry, kind, familyGlyph }: { entry: Librar
     })}/></SentenceHints>; };
   const characterSection = kind === 'Characters' || kind === 'Components' || kind === 'Radicals'
     ? <ExampleSection id="character" label="In a character" icon={Puzzle} hint={kind === 'Radicals' ? 'Characters filed under this radical in dictionaries. Characters that only contain its shape are not included; a variant form shows only the characters written with that form.' : kind === 'Components' ? 'Characters that contain this component. A character with the same shape is shown first.' : 'Characters that contain this exact form, apart from those already listed on its Component card.'} available={kind !== 'Characters' || (loadedParents !== null && parents.length > 0)} emphasized={kind === 'Characters'} count={loadedParents === null ? undefined : parents.length}>
-        {frequency.control()}
         {loadedParents === null ? <SectionPlaceholder heading={null} label="In a character" shape="tiles"/> : parentGrid(parents, 'Characters')}
       </ExampleSection>
     : null;

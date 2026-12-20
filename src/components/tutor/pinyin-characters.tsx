@@ -148,13 +148,12 @@ function SoundKindSection({ kind, id, label, noun, icon, base, tone, backLabel, 
   const rankOf = (entry: (typeof entries)[number]) => rankFor(entry);
 
   return <ExampleSection id={id} label={label} icon={icon} count={tone === null || !catalogVersion ? undefined : rows.length}>
-    {active && kind === 'Characters' && frequency.control()}
     {!active ? null : tone === null ? <p className="library-note">Click a tone to see its {noun}s.</p>
       : !catalogVersion ? <p className="library-note">Loading {noun}s…</p>
       : !matches.length ? <p className="library-note">No {noun} in the dictionary reads <span lang="zh-Latn-pinyin">{toneMark(base, tone)}</span>.</p>
       : <>
         {!rows.length && <p className="library-note">No {noun} has <span lang="zh-Latn-pinyin">{shownReading}</span> as its primary reading.</p>}
-        <ExpandableCharacterGrid key={`${kind}:${base}:${tone}:${includeTraditional}:${primaryOnly}:${search.focus ?? ''}`} initialCount={SYLLABLE_CHARACTERS_SHOWN} totalCount={rows.length} defaultExpanded={selectedIndex >= SYLLABLE_CHARACTERS_SHOWN} {...(selectedKey ? { selectedKey } : {})} cards={rows.map(({ key, forms }) => {
+        <ExpandableCharacterGrid toolbar={kind === 'Characters' ? frequency.control() : undefined} key={`${kind}:${base}:${tone}:${includeTraditional}:${primaryOnly}:${search.focus ?? ''}`} initialCount={SYLLABLE_CHARACTERS_SHOWN} totalCount={rows.length} defaultExpanded={selectedIndex >= SYLLABLE_CHARACTERS_SHOWN} {...(selectedKey ? { selectedKey } : {})} cards={rows.map(({ key, forms }) => {
           // Script-group order puts the simplified form first: its exact-reading
           // definition, meaning count and speaker serve verified pairs without rewriting either record.
           const first = forms[0];

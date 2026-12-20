@@ -427,8 +427,7 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
   const selectedIndex = visiblePool.findIndex(e => e.id === row.id);
   const initialCount = 6;
   const wordBank = <SentenceHints backLabel={row.headword}><div className="pinyin-characters detail-examples tone-sounds-bank">{toneFilter}<ExampleTabs trailing={speakerFilter}><ExampleSection id="word" label="In a word" count={visiblePool.length} icon={BookOpen}>
-    {!hidden && frequency.control(true)}
-    <ExpandableCharacterGrid key={`${mode}:${visiblePool[0]?.id}:${hidden}:${primaryOnly}:${following}`} initialCount={initialCount} defaultExpanded={selectedIndex >= initialCount} selectedKey={row.id} cards={visiblePool.map((example, index) => {
+    <ExpandableCharacterGrid toolbar={!hidden ? frequency.control(true) : undefined} key={`${mode}:${visiblePool[0]?.id}:${hidden}:${primaryOnly}:${following}`} initialCount={initialCount} defaultExpanded={selectedIndex >= initialCount} selectedKey={row.id} cards={visiblePool.map((example, index) => {
       const record = example.vocabularyEntryId ? wordsById.get(example.vocabularyEntryId) : undefined;
       const hsk = record ? wordHskPill(record) : null;
       const own: HintWord | null = record ? toSentenceWord(record) : null;

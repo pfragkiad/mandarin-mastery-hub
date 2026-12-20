@@ -67,11 +67,11 @@ function measureRowFloor(element: HTMLElement, maxRows = 3): number {
  * `animateSelection` opts exact `data-layout-key` cards into measured layout motion;
  * other example grids keep their existing behaviour. */
 export function ExpandableCharacterGrid({ controlledList, ...props }: Omit<Parameters<typeof CharacterGrid>[0], 'list'> & { controlledList?: boolean }) {
-  return <SmallCardLayout {...(controlledList !== undefined ? { controlledList } : {})}>{list => <CharacterGrid {...props} list={list}/>}</SmallCardLayout>;
+  return <SmallCardLayout inlineTools {...(controlledList !== undefined ? { controlledList } : {})}>{(list, tools) => <CharacterGrid {...props} list={list} layoutTools={tools}/>}</SmallCardLayout>;
 }
 
 /** Keep expansion and paging independent of the selected display layout. */
-function CharacterGrid({ cards, initialCount, totalCount = cards.length, defaultExpanded = false, selectedKey, animateSelection = false, layout: initialLayout = 'grid', label = 'All character examples', searchTexts, list, resetKey }: { cards: ReactNode[]; initialCount: number; totalCount?: number; defaultExpanded?: boolean; selectedKey?: string; animateSelection?: boolean; layout?: 'grid' | 'list'; label?: string; searchTexts?: string[]; list: boolean; resetKey?: string }) {
+function CharacterGrid({ cards, initialCount, totalCount = cards.length, defaultExpanded = false, selectedKey, animateSelection = false, layout: initialLayout = 'grid', label = 'All character examples', searchTexts, list, resetKey, toolbar, layoutTools }: { cards: ReactNode[]; initialCount: number; totalCount?: number; defaultExpanded?: boolean; selectedKey?: string; animateSelection?: boolean; layout?: 'grid' | 'list'; label?: string; searchTexts?: string[]; list: boolean; resetKey?: string; toolbar?: ReactNode; layoutTools?: ReactNode }) {
   const layout = list ? 'list' : initialLayout;
   const [expanded, setExpanded] = useState(defaultExpanded);
   const [isPending, startTransition] = useTransition();
@@ -239,7 +239,8 @@ function CharacterGrid({ cards, initialCount, totalCount = cards.length, default
   // A list holding one card marks itself is-single: styles.css then sizes that card to its
   // content instead of stretching it across the row (owner 2026-12-12).
   return <>
-    {searching && <div className="example-results-toolbar"><span className="catalog-results-count" aria-live="polite">{shown.length.toLocaleString('en-US')} matches</span><div className="search-field"><Search aria-hidden="true"/><input type="search" aria-label={`Search ${label.toLowerCase()}`} placeholder="Hanzi, pinyin, English…" value={query} onChange={event => { setQuery(event.target.value); if (grid.current) grid.current.scrollTop = 0; }}/></div></div>}
+    {(searching || toolbar || layoutTools) && <div className="example-results-toolbar example-controls-toolbar">{searching && <div className="search-field"><Search aria-hidden="true"/><input type="search" aria-label={`Search ${label.toLowerCase()}`} placeholder="Hanzi, pinyin, English…" value={query} onChange={event => { setQuery(event.target.value); if (grid.current) grid.current.scrollTop = 0; }}/></div>}<div className="example-controls-actions">{toolbar}{layoutTools}</div></div>}
+    {searching && <span className="catalog-results-count" aria-live="polite">{shown.length.toLocaleString('en-US')} matches</span>}
     <div data-bookmark-scope ref={grid} id={id} style={expanded && availableHeight !== undefined ? { '--character-grid-available-height': `${availableHeight}px` } as CSSProperties : undefined} className={`glyph-usage-parents expandable-character-grid${list ? ' small-card-list' : ''}${layout === 'list' ? ' example-list' : ''}${expanded ? ' is-expanded' : ''}${expanded && scrollable ? ' is-scrollable' : ''}${visible.length === 1 && !loadingMore ? ' is-single' : ''}`} tabIndex={expanded ? 0 : undefined} role={expanded ? 'region' : undefined} aria-label={expanded ? label : undefined} aria-busy={loadingMore || undefined} onScroll={batch.hasMore ? event => batch.checkScroll(event.currentTarget) : undefined}>
       {visible.length ? visible : <p className="library-note">No matching examples.</p>}
       {/* Only shown by the shared resize CSS: one reused skeleton paints while
