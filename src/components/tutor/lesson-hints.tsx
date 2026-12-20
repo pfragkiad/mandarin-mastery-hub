@@ -9,7 +9,7 @@ import { ChevronRight } from 'lucide-react';
 import { CloseButton } from '@/components/ui/close-button';
 import { Popover, PopoverAnchor, PopoverContent } from '@/components/ui/popover';
 import { detailTrail, historyEntry, rememberSoundDetail } from '@/lib/detail-trail';
-import { groupHintReadings, groupHintTranslations, hintReadingMatchesHero, lessonGlyphHint, lessonGlyphHintById, lessonGlyphHints, type LessonGlyphHint } from '@/lib/lesson-hints';
+import { hintReadingKey, groupHintReadings, groupHintTranslations, hintReadingMatchesHero, lessonGlyphHint, lessonGlyphHintById, lessonGlyphHints, type LessonGlyphHint } from '@/lib/lesson-hints';
 import { vocabularyKind, type Word } from '@/lib/mandarin';
 import { wordInk } from '@/lib/card-ink';
 import { useSentenceWords } from './use-sentence-words';
@@ -316,13 +316,13 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
   </div>;
   // Pronunciation containers are an extra presentation layer, not merged records.
   // Only distinct single-glyph headwords trigger it; containing-word tiles stay independent.
-  const groupByReading = new Set(matchingWords.map(entry => entry.pinyin.trim()).filter(Boolean)).size > 1;
+  const groupByReading = new Set(matchingWords.map(entry => hintReadingKey(entry.pinyin)).filter(Boolean)).size > 1;
   const renderWord = (entry: HintWord) => {
         // The hero already identifies this glyph; only a longer word needs its own Hanzi.
         const showWordHanzi = Array.from(entry.hanzi).length > 1;
         // Reuse the main reading unless this glyph's headwords have distinct pinyin;
         // then every word shows its reading so each translation is unambiguous.
-        const distinctWordReadings = matchingWords.some(other => other.hanzi === entry.hanzi && other.pinyin.trim() && other.pinyin.trim() !== entry.pinyin.trim());
+        const distinctWordReadings = matchingWords.some(other => other.hanzi === entry.hanzi && other.pinyin.trim() && hintReadingKey(other.pinyin) !== hintReadingKey(entry.pinyin));
         const showWordReading = !groupByReading && (distinctWordReadings || !hintReadingMatchesHero(entry.hanzi, entry.pinyin, heroReading));
         const entryInk = wordInk({ hanzi: entry.hanzi }) === 'card-ink-radical' ? 'card-ink-radical' : '';
         const current = wordIsCurrent(entry);
@@ -358,7 +358,7 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
           {/* Distinct readings belong above the shared translation, not in a role link. */}
           {!groupPairs && group.rows.map(row => {
             const reading = primaryReadings(row.spoken, row.pinyin).pinyin;
-            if (groupByReading || row.componentName || !reading || hintReadingMatchesHero(row.glyph, reading, heroReading) || group.rows.some(other => other !== row && group.rows.indexOf(other) < group.rows.indexOf(row) && other.spoken === row.spoken && primaryReadings(other.spoken, other.pinyin).pinyin === reading)) return null;
+            if (groupByReading || row.componentName || !reading || hintReadingMatchesHero(row.glyph, reading, heroReading) || group.rows.some(other => other !== row && group.rows.indexOf(other) < group.rows.indexOf(row) && other.spoken === row.spoken && hintReadingKey(primaryReadings(other.spoken, other.pinyin).pinyin) === hintReadingKey(reading))) return null;
             return <span key={row.id} className="lesson-hint-word-pronunciation lesson-hint-translation-reading"><span className="pinyin">{reading}</span>{glyphAudio(row.spoken, reading)}</span>;
           })}
           {groupPairs && first ? <PairedReadings rows={groupPairs} plain className="lesson-hint-paired" speaker={reading => glyphAudio(first.spoken, reading)}/> : <span className="lesson-hint-primary-meaning"><MeaningText text={group.meaning} qualifierPills="senses"/></span>}
@@ -484,7 +484,7 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
       {groupByReading ? groupedCards.map(bucket => {
         if (!bucket.reading) return bucket.items.map(card => card.node);
         const sourceWord = bucket.items.find(card => card.word)?.word;
-        const sourceGlyph = allHints.find(row => !row.componentName && primaryReadings(row.spoken, row.pinyin).pinyin === bucket.reading);
+        const sourceGlyph = allHints.find(row => !row.componentName && hintReadingKey(primaryReadings(row.spoken, row.pinyin).pinyin) === hintReadingKey(bucket.reading));
         return <section key={bucket.reading} className="lesson-hint-pronunciation-group" aria-label={`Pronunciation ${bucket.reading}`}>
           <div className="lesson-hint-word-pronunciation lesson-hint-translation-reading">
             <span className="pinyin">{bucket.reading}</span>

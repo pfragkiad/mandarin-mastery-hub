@@ -3,6 +3,10 @@ import { primaryReadings } from './catalog-store';
 import { groupHintReadings, groupHintTranslations, hintReadingMatchesHero, lessonGlyphHint, lessonGlyphHintById, lessonGlyphHints } from './lesson-hints';
 
 describe('hint reading reuse', () => {
+  it('ignores capitalisation without discarding tone differences', () => {
+    expect(hintReadingMatchesHero('好', 'Hǎo', 'hǎo')).toBe(true);
+    expect(hintReadingMatchesHero('好', 'Hǎo', 'hào')).toBe(false);
+  });
   it('reuses the hero pronunciation for an exact single-character reading', () => {
     expect(hintReadingMatchesHero('就', 'jiù', 'jiù')).toBe(true);
   });
@@ -129,6 +133,18 @@ describe('quick-card translation groups', () => {
 
 // Owner mockup: reading containers add structure without merging translation cards.
 describe('quick-card pronunciation groups', () => {
+  it('groups capitalised readings together, preserving their first displayed spelling', () => {
+    const items = ['Hǎo', 'hǎo', 'hào'];
+    expect(groupHintReadings(items, item => item)).toEqual([
+      { reading: 'Hǎo', items: ['Hǎo', 'hǎo'] }, { reading: 'hào', items: ['hào'] },
+    ]);
+  });
+  it('retains 好莱坞’s genuinely different final tones', () => {
+    const items = ['Hǎo lái wù', 'hǎo lái wù', 'hǎo lái wū'];
+    expect(groupHintReadings(items, item => item)).toEqual([
+      { reading: 'Hǎo lái wù', items: items.slice(0, 2) }, { reading: 'hǎo lái wū', items: [items[2]] },
+    ]);
+  });
   it('places the word, character and component under hǎo while keeping hào separate', () => {
     const items = [
       { id: 'word-primary', pinyin: 'hǎo', meaning: 'good' },
