@@ -71,13 +71,14 @@ const PAIR_RE = /^[1-4]-[1-5]$/;
 export const isPair = (value: unknown): value is string => typeof value === 'string' && PAIR_RE.test(value);
 export const isRule = (value: unknown): value is ToneRule => value === 'third' || value === 'yi' || value === 'yi-2' || value === 'yi-4' || value === 'bu' || value === 'neutral' || value === 'neutral-1' || value === 'neutral-2' || value === 'neutral-3' || value === 'neutral-4';
 
-export type ToneSoundsSearch = { example?: string | undefined; listen?: true | undefined };
+export type ToneSoundsSearch = { exampleWordFreq?: 'subtlex' | 'chipola' | undefined; example?: string | undefined; listen?: true | undefined };
 export type TonePairsSearch = ToneSoundsSearch & { pair?: string | undefined };
 export type ToneChangesSearch = ToneSoundsSearch & { rule?: ToneRule | undefined; closed?: true | undefined; following?: string | undefined };
 
 /** Shared part of both validators: unknown values are dropped, never guessed. */
 function common(search: Record<string, unknown>): ToneSoundsSearch {
   const out: ToneSoundsSearch = {};
+  if (search['exampleWordFreq'] === 'subtlex' || search['exampleWordFreq'] === 'chipola') out.exampleWordFreq = search['exampleWordFreq'];
   const example = search['example'];
   if (typeof example === 'string' && example.trim()) out.example = example;
   // The router may parse listen=1 as a number.

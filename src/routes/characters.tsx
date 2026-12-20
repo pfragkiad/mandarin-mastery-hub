@@ -12,6 +12,8 @@ const str = (v: unknown) => (typeof v === 'string' && v ? v : undefined);
 export const Route = createFileRoute('/characters')({
   validateSearch: (search: Record<string, unknown>): CharactersSearch => {
     const out: CharactersSearch = {};
+    if (search['exampleFreq'] === 'written' || search['exampleFreq'] === 'subtlex' || search['exampleFreq'] === 'chipola') out.exampleFreq = search['exampleFreq'];
+    if (search['exampleWordFreq'] === 'subtlex' || search['exampleWordFreq'] === 'chipola') out.exampleWordFreq = search['exampleWordFreq'];
     const exampleList = str(search['exampleList']); if (exampleList && str(search['id'])) out.exampleList = exampleList;
     const examples = exampleTabSearch(search['examples']); if (examples) out.examples = examples;
     if (search['sort'] === 'pinyin' || search['sort'] === 'random') out.sort = search['sort'];

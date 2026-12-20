@@ -1,3 +1,4 @@
+import { useExampleFrequency } from './example-frequency';
 import { GridPairMarker } from './verified-pair-badge';
 import { HintPill } from './click-hint';
 // "In a character" section of the Sound chart's Selected sound card: the characters
@@ -119,7 +120,8 @@ function SoundKindSection({ kind, id, label, noun, icon, base, tone, backLabel, 
   const tileKind = (glyph: string): SoundKind => (kind === 'Characters' && radicalCard(glyph) ? 'Radicals' : kind);
   // Every row's rank comes from this tab's own library scope, so the ranks on one tab are
   // comparable: a radical character on the character tab shows its character rank.
-  const rankSource = kindRankSource(kind, preferences.rankSource);
+  const frequency = useExampleFrequency();
+  const rankSource = kindRankSource(kind, frequency.characterSource);
   const rankFor = (entry: (typeof entries)[number]) => ({ kind, rank: usageRank(entry, kind, includeTraditional, rankSource) });
   const usageLoaded = usageOrder.loaded;
   const matches = useMemo(() => {
@@ -146,6 +148,7 @@ function SoundKindSection({ kind, id, label, noun, icon, base, tone, backLabel, 
   const rankOf = (entry: (typeof entries)[number]) => rankFor(entry);
 
   return <ExampleSection id={id} label={label} icon={icon} count={tone === null || !catalogVersion ? undefined : rows.length}>
+    {active && kind === 'Characters' && frequency.control()}
     {!active ? null : tone === null ? <p className="library-note">Click a tone to see its {noun}s.</p>
       : !catalogVersion ? <p className="library-note">Loading {noun}s…</p>
       : !matches.length ? <p className="library-note">No {noun} in the dictionary reads <span lang="zh-Latn-pinyin">{toneMark(base, tone)}</span>.</p>
@@ -170,7 +173,7 @@ function SoundKindSection({ kind, id, label, noun, icon, base, tone, backLabel, 
           // requests the exact character-reading recording instead of a re-marked syllable.
           const spokenReading = splitReadings(first.pinyin).find(part => part.normalize('NFC') === reading) ?? reading;
           // No Radical/Traditional pills here: each tile's corner stamp carries them as a hint.
-          const metadata = rankInfo ? <UsageLabel rank={rankInfo.rank} kind={rankInfo.kind} source={kindRankSource(rankInfo.kind, preferences.rankSource)} glyph={ranked.hanzi} includeTraditional={includeTraditional} compact/> : <UsageLabel rank={null} compact/>;
+          const metadata = rankInfo ? <UsageLabel rank={rankInfo.rank} kind={rankInfo.kind} source={rankSource} glyph={ranked.hanzi} includeTraditional={includeTraditional} compact/> : <UsageLabel rank={null} compact/>;
           // The card-wide link and centred arrow open the primary form (whose rank heads
           // the card), so the hint names exactly that glyph. It records the same return trail
           // as the tile links, so the details window's Back comes back to this sound.

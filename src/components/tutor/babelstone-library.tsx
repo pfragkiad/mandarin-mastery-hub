@@ -1,3 +1,4 @@
+import { useExampleFrequency } from './example-frequency';
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { Link } from '@tanstack/react-router';
 import { ChevronRight, Puzzle, Search } from 'lucide-react';
@@ -288,6 +289,7 @@ export function graphicalComponentParents(part: string, parents: readonly string
 
 function GraphicalParentSection({ parents, backLabel, partId, part, combined = [] }: { parents: string[]; backLabel: string; partId: string; part: string; combined?: CombinedReasonParent[] }) {
   const { preferences, catalogVersion } = useWorkspace();
+  const frequency = useExampleFrequency();
   const relationships = useGraphicalRelationships({ partId });
   const [picked, setPicked] = useState<{ partId: string; form: string } | null>(null);
   const charMap = useMemo(() => new Map(libraryEntries('Characters').map(entry => [entry.hanzi, entry])), [catalogVersion]);
@@ -295,10 +297,10 @@ function GraphicalParentSection({ parents, backLabel, partId, part, combined = [
     .map(ch => charMap.get(ch))
     .filter((e): e is LibraryEntry => e !== undefined && (preferences.includeTraditional || e.script !== 'Traditional'))
     .sort((a, b) => {
-      const ra = usageRank(a, 'Characters', preferences.includeTraditional) ?? Number.MAX_SAFE_INTEGER;
-      const rb = usageRank(b, 'Characters', preferences.includeTraditional) ?? Number.MAX_SAFE_INTEGER;
+      const ra = usageRank(a, 'Characters', preferences.includeTraditional, frequency.characterSource) ?? Number.MAX_SAFE_INTEGER;
+      const rb = usageRank(b, 'Characters', preferences.includeTraditional, frequency.characterSource) ?? Number.MAX_SAFE_INTEGER;
       return ra - rb || a.hanzi.localeCompare(b.hanzi);
-    }), [parents, charMap, preferences.includeTraditional]);
+    }), [parents, charMap, preferences.includeTraditional, frequency.characterSource]);
   // Approved parents per related form, limited to the characters this list can show.
   const forms = useMemo(() => {
     const byForm = new Map<string, Set<string>>();
@@ -327,7 +329,7 @@ function GraphicalParentSection({ parents, backLabel, partId, part, combined = [
   const shownEntries = active ? active.entries : onlyStandIns ? standInEntries : onlyUnidentified ? pending : parentEntries;
   // The shared small card; a simplified ↔ traditional pair with the same translation and
   // reading shares one (pairScriptForms). Counts above still count characters.
-  const cards = pairScriptForms(shownEntries).map(({ key, forms }) => <CharacterSmallCard key={key} entry={forms[0]!} partners={forms.slice(1)} kind="Characters"/>);
+  const cards = pairScriptForms(shownEntries).map(({ key, forms }) => <CharacterSmallCard key={key} entry={forms[0]!} partners={forms.slice(1)} kind="Characters" rankSource={frequency.characterSource}/>);
   const componentEntries = useMemo(() => graphicalComponentParents(part, parents, libraryEntries('Components'), preferences.includeTraditional), [part, parents, preferences.includeTraditional, catalogVersion]);
   const componentCards = pairScriptForms(componentEntries).map(({ key, forms }) => <CharacterSmallCard key={key} entry={forms[0]!} partners={forms.slice(1)} kind="Components"/>);
   // One selector row inside the section (owner's mockup): All · one tile per related form
@@ -340,6 +342,7 @@ function GraphicalParentSection({ parents, backLabel, partId, part, combined = [
     : 'Showing every character that contains this part. Pick a variant to see which base character it stands for.';
   return <><GraphicalRelationshipNotes query={{ partId }} combined={combined}/>
   <ExampleTabs><ExampleSection id="character" label="In a character" icon={Puzzle} count={shownEntries.length}>
+    {frequency.control()}
     {forms.length > 0 && <>
       <div className="lesson-view-switch writer-speed-options graphical-form-filter" role="group" aria-label="Show characters">
         {option(showAll, () => setPicked(null), 'All with this part', parentEntries.length)}

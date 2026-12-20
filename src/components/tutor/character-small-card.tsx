@@ -6,7 +6,7 @@ import { glyphRadicalLinks } from '@/lib/glyph-presentation';
 import { glyphLead } from '@/lib/vocabulary-meaning';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { catalog, characterAudioRequest } from '@/lib/catalog-store';
-import { kindRankSource, usageOrder, usageRank } from '@/lib/usage-frequency';
+import { kindRankSource, usageOrder, usageRank, type RankSource } from '@/lib/usage-frequency';
 import { useWorkspace } from './workspace';
 import { ExampleCardMeta } from './sentence-section';
 import { ExamplePronunciation } from './example-pronunciation';
@@ -41,11 +41,11 @@ import { GridPairMarker } from './verified-pair-badge';
  *  `entry`; only the simplified form's rank is shown (owner rule: the traditional rank stays
  *  in its details); the reading, speaker and meaning line are `entry`'s and serve them all. */
 const NO_PARTNERS: LibraryEntry[] = [];
-export function CharacterSmallCard({ entry, kind, sameLabel, headerNote, masked = false, navigable = true, className = '', partners = NO_PARTNERS }: { entry: LibraryEntry; kind: LibraryKind; sameLabel?: string | undefined; headerNote?: string | undefined; masked?: boolean; navigable?: boolean; className?: string; partners?: LibraryEntry[] }) {
+export function CharacterSmallCard({ entry, kind, sameLabel, headerNote, masked = false, navigable = true, className = '', rankSource: overrideSource, partners = NO_PARTNERS }: { entry: LibraryEntry; kind: LibraryKind; rankSource?: RankSource | undefined; sameLabel?: string | undefined; headerNote?: string | undefined; masked?: boolean; navigable?: boolean; className?: string; partners?: LibraryEntry[] }) {
   const { preferences, saved, toggleSaved } = useWorkspace();
   const forms = [entry, ...partners];
   // Characters follow the Preferences rank source; Components only have written exposure ranks.
-  const rankSource = kindRankSource(kind, preferences.rankSource);
+  const rankSource = kindRankSource(kind, overrideSource ?? preferences.rankSource);
   // A simplified/traditional pair shows one rank: the simplified form's (first when none is).
   const ranked = forms.find(form => form.script !== 'Traditional') ?? entry;
   const rank = usageOrder.loaded ? usageRank(ranked, kind, preferences.includeTraditional, rankSource) : null;

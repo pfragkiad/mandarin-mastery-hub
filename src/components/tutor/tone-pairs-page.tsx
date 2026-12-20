@@ -1,3 +1,5 @@
+import { useExampleFrequency } from './example-frequency';
+import { wordRank } from '@/lib/word-frequency';
 // Pinyin sounds: the Tone pairs (/pinyin/tone-pairs) and Tone changes (/pinyin/tone-changes)
 // pages, ported from the owner's prototype handoff (reports/pinyin-tone-pairs-frontend-handoff.md).
 //
@@ -367,7 +369,9 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
   toneFilter: import('react').ReactNode; following: import('@/lib/tone-pairs').PairTone | 'all';
   slow: import('@/lib/audio').PronunciationSpeed; onSlow: (slow: import('@/lib/audio').PronunciationSpeed) => void;
 }) {
-  const { vocabularyVersion, ensureVocabulary, saved, toggleSaved } = useWorkspace();
+  const { vocabularyVersion, ensureVocabulary, ensureWordFrequency, saved, toggleSaved } = useWorkspace();
+  const frequency = useExampleFrequency();
+  useEffect(() => { ensureWordFrequency?.(); }, [ensureWordFrequency]);
   useEffect(() => { ensureVocabulary?.(); }, [ensureVocabulary]);
   const changed = tonesChanged(row);
   const wordsById = useMemo(() => new Map(vocabularyWords.map(word => [word.id, word])), [vocabularyVersion]);
@@ -410,13 +414,20 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
   // Like the Sound chart's Secondary entries switch, this admin filter belongs to the
   // example section only. It never changes the grid, group navigation or selected recording.
   const tonePool = followingTonePool(pool, following);
-  const visiblePool = admin && primaryOnly ? primarySpeakerOnly({ examples: tonePool }).examples : tonePool;
+  const speakerPool = admin && primaryOnly ? primarySpeakerOnly({ examples: tonePool }).examples : tonePool;
+  // Exact vocabulary word ranks only; unidentified examples remain unranked at the end.
+  const visiblePool = hidden ? speakerPool : [...speakerPool].sort((a, b) => {
+    const first = a.vocabularyEntryId ? wordsById.get(a.vocabularyEntryId) : undefined;
+    const second = b.vocabularyEntryId ? wordsById.get(b.vocabularyEntryId) : undefined;
+    return (first ? wordRank(first, frequency.wordSource) ?? Infinity : Infinity) - (second ? wordRank(second, frequency.wordSource) ?? Infinity : Infinity);
+  });
   const speakerFilter = admin ? <Button variant="ghost" size="sm" className={`stroke-pill sound-secondary-toggle${primaryOnly ? ' is-on' : ''}`} aria-pressed={primaryOnly}
     title={primaryOnly ? 'Click to show every recorded speaker in this word list.' : "Admin: show only Yue Tan's recordings in this word list."}
     onClick={() => onPrimaryOnly(!primaryOnly)}>Speaker: Yue Tan only</Button> : null;
   const selectedIndex = visiblePool.findIndex(e => e.id === row.id);
   const initialCount = 6;
   const wordBank = <SentenceHints backLabel={row.headword}><div className="pinyin-characters detail-examples tone-sounds-bank">{toneFilter}<ExampleTabs trailing={speakerFilter}><ExampleSection id="word" label="In a word" count={visiblePool.length} icon={BookOpen}>
+    {!hidden && frequency.control(true)}
     <ExpandableCharacterGrid key={`${mode}:${visiblePool[0]?.id}:${hidden}:${primaryOnly}:${following}`} initialCount={initialCount} defaultExpanded={selectedIndex >= initialCount} selectedKey={row.id} cards={visiblePool.map((example, index) => {
       const record = example.vocabularyEntryId ? wordsById.get(example.vocabularyEntryId) : undefined;
       const hsk = record ? wordHskPill(record) : null;
@@ -445,7 +456,7 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
               writes the exact vocabulary record the card's own arrow opens. Hidden in Listen
               first, where the word itself is masked, and when the row has no exact record. */}
           {!hidden && record && <RailBookmark className="small-card-bookmark" hanzi={record.hanzi} recordId={record.id} bookmarked={saved.includes(record.id)} onBookmark={() => toggleSaved(record.id)}/>}
-          <ExampleCardMeta identity={hidden ? `Recording ${index + 1}` : hsk ? <span className="word-hsk-id hsk-level-pill" title={hsk.title}>{hsk.label}</span> : <UsageLabel rank={null} compact/>} link={ownLink}/>
+          <ExampleCardMeta identity={hidden ? `Recording ${index + 1}` : <><UsageLabel rank={record ? wordRank(record, frequency.wordSource) : null} source={frequency.wordSource} subject={example.headword} compact/>{hsk ? <span className="word-hsk-id hsk-level-pill" title={hsk.title}>{hsk.label}</span> : null}</>} link={ownLink}/>
           <span className="glyph-usage-reference">
             <span className="pinyin-character-glyphs">{Array.from(hidden ? '••' : example.headword).map((glyph, glyphIndex) => {
               const tone = example.citationTones[glyphIndex];

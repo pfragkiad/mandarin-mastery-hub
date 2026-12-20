@@ -6,7 +6,7 @@ import { Link } from '@tanstack/react-router';
 import { ChevronRight } from 'lucide-react';
 import type { Word } from '@/lib/mandarin';
 import { openDetailsHint } from '@/lib/tile-hints';
-import { defaultWordRankSource, WORD_RANK_SOURCES, wordFrequencyStore, wordRank } from '@/lib/word-frequency';
+import { defaultWordRankSource, WORD_RANK_SOURCES, wordFrequencyStore, wordRank, type WordRankSource } from '@/lib/word-frequency';
 import { Button } from '@/components/ui/button';
 import { useWorkspace } from './workspace';
 import { ExampleCardMeta } from './sentence-section';
@@ -28,8 +28,9 @@ import { RailBookmark } from './record-card-footer';
  * navigation, HSK, frequency and matching-reading audio. Missing matches stay unlinked.
  * Lesson-only marker classes preserve the existing reveal controls, not styling.
  */
-export function WordSmallCard({ word, lessonText, sameLabel, footer, tab = 'word' }: {
+export function WordSmallCard({ word, lessonText, sameLabel, footer, rankSource, tab = 'word' }: {
   word: Word | null;
+  rankSource?: WordRankSource | undefined;
   /** Vocabulary tab the record lives in; Collections passes 'phrase' / 'idiom' so the link opens the right card. */
   tab?: 'word' | 'phrase' | 'idiom';
   lessonText?: { hanzi: string; pinyin: string; meaning: string; type: string };
@@ -45,7 +46,7 @@ export function WordSmallCard({ word, lessonText, sameLabel, footer, tab = 'word
   const lead = word && !lessonText ? wordLead(word) : null;
   const meaning = lessonText?.meaning ?? lead?.lead ?? word?.meaning ?? '';
   const hsk = word ? wordHskPill(word) : null;
-  const source = defaultWordRankSource(preferences.wordRankSource);
+  const source = rankSource ?? defaultWordRankSource(preferences.wordRankSource);
   const ranked = wordFrequencyStore.loaded && wordFrequencyVersion >= 0;
   const hint = openDetailsHint(hanzi, 'word');
   const own = word ? toSentenceWord(word) : undefined;
