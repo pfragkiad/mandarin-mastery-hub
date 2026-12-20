@@ -88,11 +88,12 @@ export function RecordedDecomposition({ character, tree, status, record }: { cha
   // One (i) per breakdown (owner-requested merge): the first heading's note also carries what
   // used to sit in a separate corner (i) — source order and where the tiles lead.
   const sharedNote = <><br/>BabelStone G-source comes first; the recorded Hanzi structure is added when it differs<br/>Components link to their library cards</>;
+  const depthControls = <span className="decomposition-extension-tools"><Button variant="outline" size="sm" disabled={loading} onClick={() => { void expandAll(); }}>Full depth</Button>{full && <Button variant="ghost" size="sm" onClick={() => { generation.current++; setFull(null); }}>Base depth</Button>}</span>;
   return <div ref={treesRef} className="decomposition-trees">
-    <div className="decomposition-extension-tools"><Button variant="outline" size="sm" disabled={loading} onClick={() => { void expandAll(); }}>Full depth</Button>{full && <Button variant="ghost" size="sm" onClick={() => { generation.current++; setFull(null); }}>Base depth</Button>}</div>
+
     {loading ? <SectionPlaceholder heading={null} label="Extending decomposition" shape="tiles" rows={3}/> : <div key={full ? 'full' : 'base'} className="decomposition-trees">
     {alternatives.map((alternative, index) => <div key={`${alternative.expression}-${index}`}>
-      <h4 className="library-note">BabelStone · G-source<SourceInfo inline className="detail-footnote">IDS source qualifiers · {alternative.qualifiers}<br/>Graphical structure only · not verified etymology or stroke geometry{!alternative.tree && alternative.displayTree && <><br/>Recorded with the 〾 source modifier; retained expression: {alternative.expression}</>}{index === 0 && sharedNote}</SourceInfo></h4>
+      <h4 className="library-note decomposition-source-heading"><span>BabelStone · G-source<SourceInfo inline className="detail-footnote">IDS source qualifiers · {alternative.qualifiers}<br/>Graphical structure only · not verified etymology or stroke geometry{!alternative.tree && alternative.displayTree && <><br/>Recorded with the 〾 source modifier; retained expression: {alternative.expression}</>}{index === 0 && sharedNote}</SourceInfo></span>{depthControls}</h4>
       {/* Modified source trees are presentation only: duplicate display may be suppressed,
           but no contextual identity propagation, strict source agreement or geometry is established. */}
       {alternative.displayTree ? <ul className="decomposition-tree" aria-label={`BabelStone G-source ${index + 1}`}><DecompositionTree node={alternative.displayTree} resolve={alternative.tree ? babelstoneResolve : undefined} owner={character} scope={character && alternative.tree ? { parent: character, expression: alternative.expression, qualifiers: alternative.qualifiers, hanziTree: hasHanziStructure ? tree : undefined, gTree: alternative.tree } : undefined}/></ul> : <p className="enrichment-expression"><span lang="zh-CN"><SourceGlyphs text={alternative.expression}/></span><small>Source notation retained; tree unavailable.</small></p>}
@@ -100,7 +101,7 @@ export function RecordedDecomposition({ character, tree, status, record }: { cha
     {hasHanziStructure && (matchesGSource
       ? <p className="enrichment-expression"><small>The recorded graphical structure matches the G-source breakdown above.</small></p>
       : <>
-        <h4 className="library-note">Hanzi graphical structure<SourceInfo inline className="detail-footnote">{status ?? 'Imported graphical structure · not verified etymology'}{!alternatives.length && sharedNote}</SourceInfo></h4>
+        <h4 className="library-note decomposition-source-heading"><span>Hanzi graphical structure<SourceInfo inline className="detail-footnote">{status ?? 'Imported graphical structure · not verified etymology'}{!alternatives.length && sharedNote}</SourceInfo></span>{depthControls}</h4>
         <ul className="decomposition-tree" aria-label="Hanzi graphical structure"><DecompositionTree node={displayTree} resolve={hanziResolve} owner={character} identified={identified} standIns={standIns}/></ul>
       </>)}
     </div>}

@@ -1,4 +1,6 @@
 # Current request
+- [x] Keep Full depth immediately next to each source title with an 8px gap, not at the far edge; browser verified 1280/390px and expansion/reset, build OK.
+- [x] Place Full depth at the right of both decomposition source titles; verified alignment at 1280/390px and unchanged expansion/base reset, four focused tests pass and build OK.
 - [x] Render owning root glyphs through the shared decomposition row with identity colour, pinyin/audio and meaning. 雨 gold radical #173, yǔ and rain verified in both sources at 1280/390px; expansion preserved, 27 shared tests pass, build OK.
 - [x] Add independent partial/full decomposition extension, owning glyph roots, collapsible nodes and waiting feedback. Verified 雨 partial/full expansion, collapse/reopen, base reset and contained 390px trees; 30 focused tests pass and build OK.
 - [x] Resolve exact reviewed component primary meanings in details/cards; 占 heading and popup verified at 1280/390px, with 26 focused tests passing. Distinct definitions retained.

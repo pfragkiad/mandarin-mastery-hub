@@ -1009,7 +1009,8 @@ html:root .decomposition-trees > p.enrichment-expression > small { font-size: va
 .decomposition-expand svg { width: 16px; height: 16px; }
 .decomposition-expand .is-open { transform: rotate(90deg); }
 .decomposition-tree ul[hidden] { display: none; }
-.decomposition-extension-tools { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-block: 8px; }
+.decomposition-source-heading { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.decomposition-extension-tools { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 8px; }
 .decomposition-tree { min-width: 0; }
 .decomposition-node .decomposition-part { min-width: 0; }
 .decomposition-node .decomposition-facts { min-width: 0; overflow-wrap: anywhere; }

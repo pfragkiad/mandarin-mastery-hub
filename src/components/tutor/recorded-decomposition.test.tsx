@@ -23,9 +23,9 @@ describe('modified-source duplicate presentation', () => {
       expect(screen.queryByRole('list', { name: 'Hanzi graphical structure' })).not.toBeInTheDocument();
       fireEvent.click(screen.getByRole('button', { name: 'Full depth' }));
       expect(screen.getByLabelText('Extending decomposition')).toBeInTheDocument();
-      await screen.findByRole('button', { name: 'Base depth' });
+      await screen.findAllByRole('button', { name: 'Base depth' });
       expect(screen.getByRole('list', { name: 'Hanzi graphical structure' })).toBeInTheDocument();
-      fireEvent.click(screen.getByRole('button', { name: 'Base depth' }));
+      fireEvent.click(screen.getAllByRole('button', { name: 'Base depth' })[0]!);
       expect(screen.queryByRole('list', { name: 'Hanzi graphical structure' })).not.toBeInTheDocument();
     } finally {
       if (original) catalog.trees['巾'] = original;
