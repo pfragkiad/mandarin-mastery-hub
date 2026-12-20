@@ -35,7 +35,7 @@ import { usePublishSections } from '@/lib/section-switch';
 import { hasRecording, loadPinyinData, recordingFor, soundId, toneMark, type PinyinData, type Tone } from '@/lib/pinyin-guide';
 import {
   DEFAULT_PAIR, DEFAULT_RULE, FIRST_TONES, RULE_ORDER, SECOND_TONES, TONE_RULES,
-  loadTonePairs, matrixPairOrder, neutralPitchNote, primarySpeakerOnly, pairLabel, pairPool, rulePool, resolveToneRule, selectedExample, toneLabel, tonesChanged,
+  loadTonePairs, matrixPairOrder, neutralPitchNote, primarySpeakerOnly, pairLabel, pairPool, rulePool, resolveToneRule, selectedExample, toneLabel, tonesChanged, followingToneFilter, followingTonePool,
   type TonePairData, type TonePairExample, type ToneRule, type ToneChangesSearch, type TonePairsSearch,
 } from '@/lib/tone-pairs';
 import { SourceInfo } from './source-info';
@@ -64,7 +64,7 @@ import { useAdminAccess } from '@/lib/admin-access';
 
 export type ToneSoundsMode = 'pairs' | 'changes';
 type Search = TonePairsSearch & ToneChangesSearch;
-export type ToneSoundsPatch = { pair?: string | undefined; rule?: ToneRule | undefined; example?: string | undefined; listen?: true | undefined; closed?: true | undefined };
+export type ToneSoundsPatch = { pair?: string | undefined; rule?: ToneRule | undefined; example?: string | undefined; listen?: true | undefined; closed?: true | undefined; following?: string | undefined };
 /** The Sound chart recordings behind the card's syllable chips (lazy), and their player. */
 type SyllableChips = { data: PinyinData | null; player: PinyinPlayer; error: string; onPlay: (base: string, tone: Tone) => void };
 
@@ -123,7 +123,11 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
   const pair = search.pair ?? DEFAULT_PAIR;
   const rule = resolveToneRule(data, search.rule ?? DEFAULT_RULE, search.example);
   const pool = useMemo(() => data ? toneExamplesByHsk(mode === 'pairs' ? pairPool(data, pair) : rulePool(data, rule), vocabularyWords) : [], [data, mode, pair, rule, vocabularyVersion]);
-  const row = selectedExample(pool, search.example);
+  const compareTones = mode === 'changes' && (rule === 'bu' || rule === 'yi-2' || rule === 'yi-4');
+  const following = followingToneFilter(pool, rule, search.following, search.example);
+  const filteredPool = compareTones ? followingTonePool(pool, following) : pool;
+  // Keep the writer/header available even if a selected comparison has no recordings.
+  const row = selectedExample(filteredPool, search.example) ?? selectedExample(pool, search.example);
   /* The window's middle-top ‹ › walk the matrix cells themselves, in the grid's reading order
      (first tone down the side, second across the top), skipping any pair with no words so a
      step never lands on an empty cell. DetailSheet offers them only when the window was opened
@@ -139,7 +143,7 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
   const nextGroup = groupIndex >= 0 && groupIndex < groupOrder.length - 1 ? groupOrder[groupIndex + 1] : undefined;
   const pickGroup = (key: string) => {
     if (mode === 'pairs') onChange({ pair: key, example: undefined });
-    else { const target = ruleOrder.find(value => value === key); if (target) onChange({ rule: target, example: undefined, closed: undefined }); }
+    else { const target = ruleOrder.find(value => value === key); if (target) onChange({ rule: target, example: undefined, closed: undefined, ...(search.following !== undefined ? { following: undefined } : {}) }); }
   };
 
   const gridRef = useRef<HTMLDivElement>(null);
@@ -238,7 +242,7 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
         <div className="tone-sounds-main" ref={gridRef}>
           {mode === 'pairs'
             ? <PairMatrix data={data} pair={pair} hidden={hidden} onPick={p => onChange({ pair: p, example: undefined })}/>
-            : <RuleList data={data} rule={rule} onPick={r => onChange({ rule: r, example: r === rule ? search.example : undefined, closed: undefined })}/>}
+            : <RuleList data={data} rule={rule} onPick={r => onChange({ rule: r, example: r === rule ? search.example : undefined, closed: undefined, ...(r !== rule && search.following !== undefined ? { following: undefined } : {}) })}/>}
         </div>
         {/* Mount only while open so the shared window records the actual opening
             history entry. Close/Back then return to the source grid or details,
@@ -252,6 +256,15 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
           onNext={nextGroup ? () => pickGroup(nextGroup) : undefined}
           onClose={() => { stop(); onChange(mode === 'pairs' ? { pair: undefined, example: undefined } : { rule, closed: true }, true); }}>
           <PracticeCard row={row} pool={pool} mode={mode} hidden={hidden} status={status} activeCard={activeCard} onPick={id => onChange({ example: id })}
+            toneFilter={compareTones ? <div className="tone-following-filter" role="group" aria-label="Following dictionary tone">
+              <span>Following tone</span>
+              {(['all', ...SECOND_TONES] as const).map(tone => <Button key={tone} variant="ghost" size="sm"
+                className={`stroke-pill sound-secondary-toggle${tone !== 'all' ? ` tone-${tone}` : ''}${tone === 4 ? ' tone-four-emphasis' : ''}${following === tone ? ' is-on' : ''}`}
+                aria-pressed={following === tone} disabled={tone !== 'all' && !pool.some(example => example.citationTones[1] === tone)}
+                onClick={() => { stop(); onChange({ following: String(tone), example: undefined }); }}>
+                {tone === 'all' ? 'All tones' : tone === 5 ? 'Neutral' : `Tone ${tone}`}
+              </Button>)}
+            </div> : null} following={compareTones ? following : 'all'}
             onAudioPick={id => {
               const target = `${mode}|${pair}|${rule}|${id}`;
               if (target !== selectionKey) gridAudioSelection.current = target;
@@ -347,10 +360,11 @@ export function RuleList({ data, rule, onPick }: { data?: TonePairData; rule: To
  * Both speakers are play-only and the card carries no playback label: nothing appears while
  * a recording loads, plays or ends, and only a failure adds an error line.
  */
-function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onPick, onAudioPick, chips, admin, primaryOnly, onPrimaryOnly, slow, onSlow }: {
+function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onPick, onAudioPick, chips, admin, primaryOnly, onPrimaryOnly, slow, onSlow, toneFilter, following }: {
   row: TonePairExample; pool: TonePairExample[]; mode: ToneSoundsMode; hidden: boolean; status: Status; activeCard: ActiveToneCard;
   onPlay: () => void; onPick: (id: string) => void; onAudioPick: (id: string) => void; chips: SyllableChips;
   admin: boolean; primaryOnly: boolean; onPrimaryOnly: (value: boolean) => void;
+  toneFilter: import('react').ReactNode; following: import('@/lib/tone-pairs').PairTone | 'all';
   slow: import('@/lib/audio').PronunciationSpeed; onSlow: (slow: import('@/lib/audio').PronunciationSpeed) => void;
 }) {
   const { vocabularyVersion, ensureVocabulary, saved, toggleSaved } = useWorkspace();
@@ -395,14 +409,15 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
   </span>;
   // Like the Sound chart's Secondary entries switch, this admin filter belongs to the
   // example section only. It never changes the grid, group navigation or selected recording.
-  const visiblePool = admin && primaryOnly ? primarySpeakerOnly({ examples: pool }).examples : pool;
+  const tonePool = followingTonePool(pool, following);
+  const visiblePool = admin && primaryOnly ? primarySpeakerOnly({ examples: tonePool }).examples : tonePool;
   const speakerFilter = admin ? <Button variant="ghost" size="sm" className={`stroke-pill sound-secondary-toggle${primaryOnly ? ' is-on' : ''}`} aria-pressed={primaryOnly}
     title={primaryOnly ? 'Click to show every recorded speaker in this word list.' : "Admin: show only Yue Tan's recordings in this word list."}
     onClick={() => onPrimaryOnly(!primaryOnly)}>Speaker: Yue Tan only</Button> : null;
   const selectedIndex = visiblePool.findIndex(e => e.id === row.id);
   const initialCount = 6;
-  const wordBank = <SentenceHints backLabel={row.headword}><div className="pinyin-characters detail-examples tone-sounds-bank"><ExampleTabs trailing={speakerFilter}><ExampleSection id="word" label="In a word" count={visiblePool.length} icon={BookOpen}>
-    <ExpandableCharacterGrid key={`${mode}:${visiblePool[0]?.id}:${hidden}:${primaryOnly}`} initialCount={initialCount} defaultExpanded={selectedIndex >= initialCount} selectedKey={row.id} cards={visiblePool.map((example, index) => {
+  const wordBank = <SentenceHints backLabel={row.headword}><div className="pinyin-characters detail-examples tone-sounds-bank">{toneFilter}<ExampleTabs trailing={speakerFilter}><ExampleSection id="word" label="In a word" count={visiblePool.length} icon={BookOpen}>
+    <ExpandableCharacterGrid key={`${mode}:${visiblePool[0]?.id}:${hidden}:${primaryOnly}:${following}`} initialCount={initialCount} defaultExpanded={selectedIndex >= initialCount} selectedKey={row.id} cards={visiblePool.map((example, index) => {
       const record = example.vocabularyEntryId ? wordsById.get(example.vocabularyEntryId) : undefined;
       const hsk = record ? wordHskPill(record) : null;
       const own: HintWord | null = record ? toSentenceWord(record) : null;

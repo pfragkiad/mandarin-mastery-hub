@@ -5,11 +5,24 @@ import { describe, expect, it } from 'vitest';
 import data from '@/data/pinyin/tone-pairs.json';
 import { vocabularyData } from './data-contract';
 import inventory from '@/data/pinyin/inventory.json';
-import { FIRST_TONES, SECOND_TONES, matrixPairOrder, nextExample, pairLabel, pairPool, rulePool, resolveToneRule, selectedExample, toneLabel, tonesChanged, validateToneChangesSearch, validateTonePairsSearch, type TonePairData } from './tone-pairs';
+import { FIRST_TONES, SECOND_TONES, followingToneFilter, followingTonePool, matrixPairOrder, nextExample, pairLabel, pairPool, rulePool, resolveToneRule, selectedExample, toneLabel, tonesChanged, validateToneChangesSearch, validateTonePairsSearch, type TonePairData } from './tone-pairs';
 
 const tp = data as unknown as TonePairData;
 
 describe('tone pair matrix', () => {
+  it('filters by the following original tone, retaining exact links and all-tone comparison', () => {
+    const pool = rulePool(tp, 'bu');
+    expect(followingToneFilter(pool, 'bu')).toBe(4);
+    expect(followingTonePool(pool, 4).map(row => row.headword)).toEqual(['不要', '不错']);
+    expect(followingTonePool(pool, 2).map(row => row.headword)).toEqual(['不行']);
+    expect(followingTonePool(pool, 'all')).toEqual(pool);
+    expect(followingToneFilter(pool, 'bu', undefined, pool[2]?.id)).toBe(2);
+    expect(followingToneFilter(pool, 'bu', 'all')).toBe('all');
+    expect(followingToneFilter(pool, 'bu', 'wrong')).toBe(4);
+    expect(followingToneFilter(rulePool(tp, 'yi-4'), 'yi-4')).toBe('all');
+    expect(validateToneChangesSearch({ rule: 'bu', following: '2' })).toEqual({ rule: 'bu', following: '2' });
+    expect(validateToneChangesSearch({ rule: 'bu', following: 2 })).toEqual({ rule: 'bu', following: '2' });
+  });
   it('separates 一 1 → 2 examples from 1 → 4 using recorded expected tones', () => {
     expect(rulePool(tp, 'yi-2').map(e => e.headword)).toEqual(['一共', '一定']);
     expect(rulePool(tp, 'yi-4').map(e => e.headword)).toEqual(['一些', '一直', '一起']);

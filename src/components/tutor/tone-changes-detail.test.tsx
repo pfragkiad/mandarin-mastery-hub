@@ -35,6 +35,31 @@ vi.mock('@/lib/audio', async () => ({ ...await vi.importActual<typeof import('@/
 afterEach(() => { cleanup(); detailTrail.clear(); vi.clearAllMocks(); sharedSpeed.slow = false; chartDataMock.current = null; adminMock.value = false; toneDataMock.current = null; });
 
 describe('Tone changes shared detail navigation', () => {
+  it('defaults 不 to following tone 4 and restores other tones for comparison', async () => {
+    const onChange = vi.fn();
+    const view = render(<ToneSoundsPage mode="changes" search={{ rule: 'bu' }} onChange={onChange}/>);
+    const filter = await screen.findByRole('group', { name: 'Following dictionary tone' });
+    expect(within(filter).getByRole('button', { name: 'Tone 4' })).toHaveAttribute('aria-pressed', 'true');
+    await screen.findByRole('tab', { name: 'In a word (2)' });
+    expect(screen.queryByRole('button', { name: 'Listen to 不行' })).not.toBeInTheDocument();
+    fireEvent.click(within(filter).getByRole('button', { name: 'All tones' }));
+    expect(onChange).toHaveBeenCalledWith({ following: 'all', example: undefined });
+    view.rerender(<ToneSoundsPage mode="changes" search={{ rule: 'bu', following: 'all' }} onChange={onChange}/>);
+    await screen.findByRole('tab', { name: 'In a word (3)' });
+    expect(screen.getByRole('button', { name: 'Listen to 不行' })).toBeVisible();
+    view.rerender(<ToneSoundsPage mode="changes" search={{ rule: 'bu', following: '2' }} onChange={onChange}/>);
+    await screen.findByRole('tab', { name: 'In a word (1)' });
+    expect(screen.getByRole('button', { name: 'Play 不行' })).toBeVisible();
+  });
+
+  it.each(['yi-2', 'yi-4'] as const)('offers following-tone choices within the %s case', async rule => {
+    render(<ToneSoundsPage mode="changes" search={{ rule }} onChange={vi.fn()}/>);
+    const filter = await screen.findByRole('group', { name: 'Following dictionary tone' });
+    expect(within(filter).getByRole('button', { name: rule === 'yi-2' ? 'Tone 4' : 'All tones' })).toHaveAttribute('aria-pressed', 'true');
+    expect(document.querySelectorAll('.tone-sounds-example')).toHaveLength(rule === 'yi-2' ? 2 : 3);
+    expect(within(filter).getByRole('button', { name: rule === 'yi-2' ? 'Tone 2' : 'Tone 4' })).toBeDisabled();
+  });
+
   it.each(['pairs', 'changes'] as const)('plays and selects an “In a word” speaker on the %s page', async mode => {
     const onChange = vi.fn();
     const { playPronunciation, stopRecording } = await import('@/lib/audio');
@@ -76,7 +101,7 @@ describe('Tone changes shared detail navigation', () => {
       ...data,
       examples: data.examples.map(row => ({ ...row, audio: { ...row.audio, speaker: row.headword === '不要' ? 'Another speaker' : row.audio.speaker } })),
     } as unknown as TonePairData;
-    render(<ToneSoundsPage mode="changes" search={{ rule: 'bu' }} onChange={vi.fn()}/>);
+    render(<ToneSoundsPage mode="changes" search={{ rule: 'bu', following: 'all' }} onChange={vi.fn()}/>);
     const toggle = await screen.findByRole('button', { name: 'Speaker: Yue Tan only' });
     await screen.findByRole('tab', { name: 'In a word (3)' });
     expect(toggle.closest('.example-tabs')).not.toBeNull();
@@ -125,6 +150,12 @@ describe('Tone changes shared detail navigation', () => {
     render(<ToneSoundsPage mode="changes" search={{ rule: 'third' }} onChange={onChange}/>);
     fireEvent.click(await screen.findByRole('button', { name: 'Next tone change in this list' }));
     expect(onChange).toHaveBeenCalledWith({ rule: 'yi-2', example: undefined, closed: undefined });
+  });
+  it('clears a comparison filter when stepping to a different case', async () => {
+    const onChange = vi.fn();
+    render(<ToneSoundsPage mode="changes" search={{ rule: 'bu', following: '4' }} onChange={onChange}/>);
+    fireEvent.click(await screen.findByRole('button', { name: 'Previous tone change in this list' }));
+    expect(onChange).toHaveBeenCalledWith({ rule: 'yi-4', example: undefined, closed: undefined, following: undefined });
   });
 
   it.each(['yi-2', 'yi-4', 'bu'] as const)('keeps the current %s rule and exact example when closing and reopening', async rule => {

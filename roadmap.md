@@ -1,4 +1,6 @@
 # Current request
+- [x] Include both 一 cases in the shared following-tone selector; browser-verified separate pools and disabled unavailable cases.
+- [x] Add following-tone choices above 不/一 detail word lists; 不 starts with tone 4, neon tone-4 emphasis, All tones comparison and URL/reload restoration verified at 1280/390px; 43 related tests pass.
 - [x] Colour each Tone changes “In a word” Hanzi tile with its syllable’s original dictionary-tone colour; browser-verified 儿 orange / 子 neutral grey at wide and narrow widths, with 17 focused tests passing.
 - [x] Make each Tone pairs/Tone changes word-grid speaker both play its exact recording and select that word card; browser-verified playback without a selection-triggered pause, exact selection and URL behavior on both pages.
 - [x] Enlarged Shuowen passage characters and enabled shared character hints without direct navigation. Browser-verified English click and Advanced Chinese keyboard hints at 1280/390px; 20 source-text and hint tests pass.

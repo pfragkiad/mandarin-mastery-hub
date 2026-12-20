@@ -6282,6 +6282,12 @@ html:root .tone-rule-copy small { font-size: var(--card-head-size); }
    cannot fit two tile/reading rows, independent of the navigation or window width. */
 .tone-sounds-card { container: tone-card / inline-size; }
 .tone-sounds-bank { margin-top: 0; }
+.tone-following-filter { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 14px; }
+.tone-following-filter > span { font-size: var(--ui-control-size); color: var(--muted-foreground); margin-right: 4px; }
+.tone-following-filter .stroke-pill { color: var(--tone-ink, var(--muted-foreground)); }
+.tone-following-filter .stroke-pill.is-on { border-color: var(--tone-ink, var(--primary)); background: color-mix(in oklab, var(--tone-ink, var(--primary)) 12%, var(--card)); }
+.tone-following-filter .tone-four-emphasis:not(:disabled) { border-color: var(--tone-ink); box-shadow: 0 0 8px color-mix(in oklab, var(--tone-ink) 35%, transparent); text-shadow: 0 0 8px color-mix(in oklab, var(--tone-ink) 45%, transparent); }
+.tone-following-filter .tone-four-emphasis.is-on { box-shadow: 0 0 12px color-mix(in oklab, var(--tone-ink) 55%, transparent), inset 0 0 5px color-mix(in oklab, var(--tone-ink) 15%, transparent); }
 .tone-sounds-bank .glyph-usage-parents { grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
 /* Reserve room for two examples in the shared top-centred sound window. On narrow
    cards the facts move below the tiles, rather than dropping to one example column. */

@@ -73,7 +73,7 @@ export const isRule = (value: unknown): value is ToneRule => value === 'third' |
 
 export type ToneSoundsSearch = { example?: string | undefined; listen?: true | undefined };
 export type TonePairsSearch = ToneSoundsSearch & { pair?: string | undefined };
-export type ToneChangesSearch = ToneSoundsSearch & { rule?: ToneRule | undefined; closed?: true | undefined };
+export type ToneChangesSearch = ToneSoundsSearch & { rule?: ToneRule | undefined; closed?: true | undefined; following?: string | undefined };
 
 /** Shared part of both validators: unknown values are dropped, never guessed. */
 function common(search: Record<string, unknown>): ToneSoundsSearch {
@@ -93,6 +93,8 @@ export function validateTonePairsSearch(search: Record<string, unknown>): TonePa
 export function validateToneChangesSearch(search: Record<string, unknown>): ToneChangesSearch {
   const out: ToneChangesSearch = common(search);
   if (isRule(search['rule'])) out.rule = search['rule'];
+  if (typeof search['following'] === 'string') out.following = search['following'];
+  else if (typeof search['following'] === 'number') out.following = String(search['following']);
   // Closing hides the window without discarding the URL's exact rule/example.
   if (search['closed'] === true || search['closed'] === 1 || search['closed'] === '1') out.closed = true;
   return out;
@@ -120,6 +122,16 @@ export const rulePool = (data: Pick<TonePairData, 'examples'>, rule: ToneRule) =
   }
   return e.rule === rule;
 });
+/** Compare the following dictionary syllable, never the changed first syllable.
+ * Exact word links keep their own case; bare 不/一 rising links start before tone 4. */
+export function followingToneFilter(pool: readonly TonePairExample[], rule: ToneRule, value?: string, example?: string): PairTone | 'all' {
+  if (value === 'all') return 'all';
+  const tone = Number(value);
+  if (SECOND_TONES.some(t => t === tone)) return tone as PairTone;
+  const exact = pool.find(row => row.id === example)?.citationTones[1];
+  return exact ?? (rule === 'bu' || rule === 'yi-2' ? 4 : 'all');
+}
+export const followingTonePool = (pool: readonly TonePairExample[], tone: PairTone | 'all') => pool.filter(row => tone === 'all' || row.citationTones[1] === tone);
 /** The Tone changes case a contextual 一/不 word belongs to, from its own recorded draft. */
 export function exampleToneRule(e: Pick<TonePairExample, 'rule' | 'expectedSpokenTones'>): ToneRule | null {
   if (e.rule === 'yi') return e.expectedSpokenTones[0] === 2 ? 'yi-2' : 'yi-4';
