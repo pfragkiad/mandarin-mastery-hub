@@ -1,4 +1,5 @@
 # Current request
+- [x] Make Secondary a bordered shared pill in secondary-card hints; omit redundant Secondary pills in All readings while retaining Primary and repeatable Current. Verified 令 lǐng at 1280/390px, repeated openings, seven focused tests and build OK.
 - [x] Preserve secondary-card quick hints with the exact reading’s main meaning and Secondary pill; repeat +N readings openings restore Current in wide and narrow forms. Ten focused checks pass; browser verified 令 lǐng twice at both sizes.
 - [x] Mark the exact secondary-card opener with a red Current pill in All readings, retaining green Primary. Shared Glyphs Grid/List, Search everything and Sound chart openers audited and wired; 令 lǐng verified in wide popup/narrow sheet, nine focused tests pass and build OK.
 - [x] Keep tall quick-card hints inside the viewport with vertical scrolling; verified 行 at 1741×1215, 1280×1800, 390×844 and 740×480, top Close/bottom actions and nested All readings. Shared provider audited across libraries, Start, lessons, Flashcards, sentences, decomposition and etymology; four readings tests pass, build OK.

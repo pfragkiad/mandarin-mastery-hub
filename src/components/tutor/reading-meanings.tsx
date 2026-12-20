@@ -145,7 +145,6 @@ export function ReadingMeanings({ items, sourceItems = [], speaker, className, t
         // translation came from. A Cantonese usage row repeats the same pinyin rather than
         // being a reading of its own, so it never carries the mark.
         const isPrimary = primary !== undefined && !row.usage && primary.normalize('NFC') === row.reading.normalize('NFC');
-        const isSecondary = primary !== undefined && !isPrimary && !row.usage;
         const isCurrent = !isPrimary && !row.usage && currentReading !== undefined && currentReading.normalize('NFC') === row.reading.normalize('NFC');
         const sense = ({ glosses, notes, labels }: TranslationSense, firstSense = false) => {
           const cantonese = row.usage === 'cantonese' || Boolean(labels?.some(isCantoneseUsage)) || glosses.some(gloss => isCantoneseUsage(gloss.text));
@@ -167,7 +166,7 @@ export function ReadingMeanings({ items, sourceItems = [], speaker, className, t
         return <AccordionItem value={row.id} className={`reading-meaning reading-accordion-item${rowIndex % 2 === 1 ? ' reading-section-alternate' : ''}${row.usage ? ` reading-${row.usage}` : ''}`} key={row.id}>
           {/* Each reading heads its own list: pinyin, exact audio, then the Primary label.
               Speakers remain outside the meaning-expansion trigger. */}
-          <span className="reading-meaning-label"><span className="reading-meaning-reading"><span className="pinyin" lang="zh-Latn-pinyin">{row.reading}</span>{speaker?.(row.reading)}{isPrimary && <span lang="en" className="word-hsk-id phrase-style-pill translation-qualifier primary-reading-pill">Primary</span>}{isSecondary && <span lang="en" className="word-hsk-id phrase-style-pill translation-qualifier sound-secondary-pill">Secondary</span>}{isCurrent && <span lang="en" className="word-hsk-id phrase-style-pill translation-qualifier sound-secondary-pill current-reading-pill">Current</span>}</span></span>
+          <span className="reading-meaning-label"><span className="reading-meaning-reading"><span className="pinyin" lang="zh-Latn-pinyin">{row.reading}</span>{speaker?.(row.reading)}{isPrimary && <span lang="en" className="word-hsk-id phrase-style-pill translation-qualifier primary-reading-pill">Primary</span>}{isCurrent && <span lang="en" className="word-hsk-id phrase-style-pill translation-qualifier sound-secondary-pill current-reading-pill">Current</span>}</span></span>
           {first && row.senses.length > 1 ? <>
             {/* The count sits in the trigger's own right-hand track beside the chevron, so it
                 never wraps under the preview; the closed preview is clamped by CSS. */}

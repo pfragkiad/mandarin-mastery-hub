@@ -58,7 +58,7 @@ describe('Readings popup loading', () => {
     await waitFor(() => expect(screen.getByText('Current')).toBeTruthy());
     const current = container.ownerDocument.querySelectorAll('.current-reading-pill');
     expect(current).toHaveLength(1);
-    expect(screen.getAllByText('Secondary')).toHaveLength(2);
+    expect(screen.queryByText('Secondary')).toBeNull();
     expect(current[0]?.closest('.reading-meaning')?.textContent).toContain('classifier for a ream of paper');
     expect(container.ownerDocument.querySelector('.primary-reading-pill')?.closest('.reading-meaning')?.textContent).toContain('to order');
     fireEvent.click(screen.getByRole('button', { name: 'Close all readings' }));
