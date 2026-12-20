@@ -47,6 +47,20 @@ describe('radicals and components keep their own translation', () => {
     });
   });
 
+  it('丨 uses its recorded Unihan translation, not radical or stroke descriptions, in every shared card kind', () => {
+    const overview = '(same as 〡 HANGZHOU NUMERAL ONE) number one; line';
+    for (const kind of ['Radicals', 'Components', 'Characters'] as const) {
+      const record = entry(kind, '丨');
+      expect(glyphMeaning(kind, '丨', record.pinyin, record.meaning)).toBe(overview);
+      expect(glyphLead(kind, '丨', record.pinyin, record.meaning).lead).toContain('number one');
+      expect(glyphLead(kind, '丨', record.pinyin, record.meaning).lead).not.toMatch(/radical|vertical stroke/);
+    }
+    // The per-reading source and a distinct form-specific definition stay untouched.
+    expect(catalog.readingMeanings['丨']?.readings['gǔn']).toContain('radical in Chinese characters');
+    expect(catalog.readingMeanings['丨']?.readings['shù']).toContain('vertical stroke');
+    expect(glyphMeaning('Components', '丨', 'gǔn', 'component-specific description')).toBe('component-specific description');
+  });
+
   it('component 占 shows its reviewed primary meaning, not its original Unihan overview', () => {
     const component = entry('Components', '占');
     expect(catalog.components.find(row => row[0] === '占')?.[2]).toBe('divine; observe; versify');

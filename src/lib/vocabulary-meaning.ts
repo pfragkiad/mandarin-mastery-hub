@@ -1,4 +1,4 @@
-import { cardMeaning } from './glyph-presentation';
+import { cardMeaning, recordedOverviewMeaning } from './glyph-presentation';
 import { catalog, primaryReadings, readingMeaning } from './catalog-store';
 import { vocabularyKind, type Word } from './mandarin';
 import { TRANSLATION_SEPARATOR } from './data-contract';
@@ -50,7 +50,7 @@ function reviewedReadingLead(glyph: string, reading: string): { lead: string; mo
 export function characterLead(glyph: string, pinyin: string, meaning: string): { lead: string; more: number; full: string } {
   const full = characterMeaning(glyph, pinyin, meaning);
   const primary = primaryReadings(glyph, pinyin).pinyin;
-  const reviewed = reviewedReadingLead(glyph, primary);
+  const reviewed = recordedOverviewMeaning(glyph, meaning) === undefined ? reviewedReadingLead(glyph, primary) : null;
   return { ...(reviewed ?? leadingSense(full)), full };
 }
 

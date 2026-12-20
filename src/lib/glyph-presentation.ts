@@ -56,7 +56,16 @@ export function displayMeaning(meaning: string): string {
 /** Use the exact reviewed meaning of the displayed primary reading, including readings
  * added after a single-pinyin Unihan import. Character-wide definitions must not be paired
  * with one pronunciation. Keep paired related-character presentation and stale-review guards. */
+/** Owner-reviewed display exception: 丨's dictionary reading senses describe its radical
+ * classification/shape, not its translation. Use only the unchanged recorded Unihan overview;
+ * never replace a distinct form's meaning or rewrite the readings retained in All readings. */
+export function recordedOverviewMeaning(glyph: string, meaning: string): string | undefined {
+  return glyph === '丨' && meaning === catalog.readingMeanings[glyph]?.combined ? meaning : undefined;
+}
+
 export function primaryReadingMeaning(glyph: string, pinyin: string, meaning: string): string | undefined {
+  const overview = recordedOverviewMeaning(glyph, meaning);
+  if (overview !== undefined) return overview;
   const shown = primaryReadings(glyph, pinyin).pinyin;
   if (shown.includes('/')) return undefined;
   return cardReadingSplit(glyph, pinyin, meaning)?.find(item => item.reading === shown.normalize('NFC'))?.meaning;
