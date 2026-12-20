@@ -5,7 +5,7 @@ import { useWorkspace } from './workspace';
 import { defaultPreferences, type CardReveal } from '@/lib/learning-preferences';
 import { Sheet, SheetContent, SheetTitle } from '@/components/ui/sheet';
 import { Switch } from '@/components/ui/switch';
-import { faceViewToReveal, revealToFaceView, nextFaceView, type FaceView } from '@/lib/face-view';
+import { faceViewToReveal, revealToFaceView, type FaceView } from '@/lib/face-view';
 import { CharacterHintsToggle, FaceToggles } from './face-toggles';
 import { LibrarySort, type LibrarySortControl } from './library-sort';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
@@ -18,11 +18,10 @@ import { useSmallLibraryScreen } from './use-small-library-screen';
  * "Remember revealed cards" toggle in any hidden mode. Grid pages collect Sort, Show and
  * Glyph quick cards behind one View button at every width (a popover on wide screens, a
  * bottom sheet on small ones); Play remains a separate action in the shared toolbar.
- * Shortcuts (outside text fields): 0 shows all; 1 / 2 / 3 flip translation / hanzi / pinyin
- * like their buttons; 4 / 5 jump to hanzi only / translation only (pinyin is a helper, never a prompt alone).
+ * Shortcuts use fixed presets, never flips, and leave text editing and open cards alone.
+ * 0 resets View; 1/2 hide Hanzi without/with pinyin; 3/4 hide EN without/with pinyin.
  */
-const FLIP_KEYS: Record<string, keyof FaceView> = { '1': 'translations', '2': 'hanzi', '3': 'pinyin' };
-const JUMP_KEYS: Record<string, CardReveal> = { '0': 'all', '4': 'pinyin-meaning', '5': 'hanzi-pinyin' };
+const VIEW_KEYS: Record<string, CardReveal> = { '1': 'hanzi', '2': 'hanzi-pinyin', '3': 'meaning', '4': 'pinyin-meaning' };
 
 /** Shared hidden-face buttons and optional remembered-reveal toggle for both libraries. */
 export function CardRevealToggle({ study, sort, play, faceLabel }: { study?: boolean; sort?: LibrarySortControl | undefined; play?: ReactNode; /** Purpose word shown before the Hanzi · Pinyin · EN row on desktop toolbars. */ faceLabel?: string } = {}) {
@@ -41,20 +40,26 @@ export function CardRevealToggle({ study, sort, play, faceLabel }: { study?: boo
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
-      if (event.metaKey || event.ctrlKey || event.altKey) return;
-      const target = event.target as HTMLElement | null;
-      if (target && (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA' || target.tagName === 'SELECT' || target.isContentEditable)) return;
-      const jump = JUMP_KEYS[event.key];
-      if (jump) { setPreferences({ ...preferences, cardReveal: jump }); return; }
-      const face = FLIP_KEYS[event.key];
-      if (!face) return;
-      const now = revealToFaceView(preferences.cardReveal);
-      const reveal = faceViewToReveal(nextFaceView(now, face));
-      if (reveal) setPreferences({ ...preferences, cardReveal: reveal });
+      if (event.defaultPrevented || event.isComposing || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+      if (event.key !== '0' && !VIEW_KEYS[event.key]) return;
+      // Check focus as well as the event target: programmatic/window events must not
+      // bypass an editor, and nested contenteditable/textbox children count as typing.
+      const editing = 'input, textarea, select, [contenteditable]:not([contenteditable="false"]), [role="textbox"], [role="searchbox"], [role="combobox"]';
+      if ([event.target, document.activeElement].some(target => target instanceof Element && target.closest(editing))) return;
+      // Record and quick-card portals live outside the toolbar. Inspect the shared
+      // dialog semantics, not just focus: non-modal hints deliberately keep grid focus.
+      const cards = document.querySelectorAll('[role="dialog"], [role="alertdialog"], [role="tooltip"], .lesson-hint-card');
+      if (Array.from(cards).some(card => !card.closest('[hidden], [aria-hidden="true"], [data-state="closed"]'))) return;
+      event.preventDefault();
+      if (event.key === '0') resetView();
+      else {
+        const reveal = VIEW_KEYS[event.key];
+        if (reveal) setPreferences({ ...preferences, cardReveal: reveal });
+      }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [preferences, setPreferences]);
+  }, [preferences, setPreferences, sort]);
 
   const toggles = (size: 'sheet' | 'toolbar') => <FaceToggles view={view} onChange={setView} label="Show on cards" size={size} {...(size === 'toolbar' && faceLabel ? { visibleLabel: faceLabel } : {})}/>;
   // The universal Glyph quick cards switch (gridHints, absent = off), beside the face buttons as in lessons.
