@@ -1,4 +1,4 @@
-import { fireEvent, render, screen } from '@testing-library/react';
+import { fireEvent, render, screen, within } from '@testing-library/react';
 import { readFileSync } from 'node:fs';
 import { describe, expect, it, vi } from 'vitest';
 import type { CharacterEnrichment } from '@/lib/character-enrichment';
@@ -6,13 +6,38 @@ import { parseIdsTree } from '@/lib/ids-tree';
 import { catalog } from '@/lib/catalog-store';
 import { RecordedDecomposition } from './character-enrichment';
 
-vi.mock('./decomposition-tree', () => ({ DecompositionTree: () => <li>Recorded parts</li> }));
+vi.mock('./decomposition-tree', () => ({ DecompositionTree: ({ node }: { node: unknown }) => <li>{JSON.stringify(node)}</li> }));
 vi.mock('./graphical-relationship', () => ({ useIdentifiedHanziForms: () => undefined, useHanziStandIns: () => undefined }));
 vi.mock('./decomposition-labels', () => ({ useSharedLabelColumn: () => undefined }));
 vi.mock('./source-info', () => ({ SourceInfo: () => null }));
 
 /** Verify the shared renderer hides duplicate display without changing strict source parsing. */
 describe('modified-source duplicate presentation', () => {
+  it('expands and resets only the selected structure when both are visible', async () => {
+    const original = catalog.trees['巾'];
+    catalog.trees['巾'] = parseIdsTree('⿻冂丨')!;
+    try {
+      const tree = parseIdsTree('⿰巾丨')!;
+      const record = { comparison: { alternatives: [{ directG: true, expression: '⿱一丨', qualifiers: 'G', virtualG: false }] } } as CharacterEnrichment;
+      render(<RecordedDecomposition character="test" tree={tree} source="test" record={record}/>);
+      const hanzi = screen.getByRole('list', { name: 'Hanzi graphical structure' });
+      const babelstone = screen.getByRole('list', { name: 'BabelStone G-source 1' });
+      const originalG = babelstone.textContent;
+      const originalHanzi = hanzi.textContent;
+      const heading = screen.getByRole('heading', { name: /Hanzi graphical structure/ });
+      fireEvent.click(within(heading).getByRole('button', { name: 'Full depth' }));
+      await within(heading).findByRole('button', { name: 'Base depth' });
+      expect(hanzi.textContent).toContain('"extension":true');
+      expect(babelstone.textContent).toBe(originalG);
+      expect(screen.getAllByRole('button', { name: 'Base depth' })).toHaveLength(1);
+      fireEvent.click(within(heading).getByRole('button', { name: 'Base depth' }));
+      expect(hanzi.textContent).toBe(originalHanzi);
+      expect(babelstone.textContent).toBe(originalG);
+    } finally {
+      if (original) catalog.trees['巾'] = original;
+      else delete catalog.trees['巾'];
+    }
+  });
   it('compares full sources independently and shows waiting feedback before completion', async () => {
     const original = catalog.trees['巾'];
     catalog.trees['巾'] = parseIdsTree('⿻冂丨')!;
@@ -28,6 +53,9 @@ describe('modified-source duplicate presentation', () => {
       await screen.findAllByRole('button', { name: 'Base depth' });
       expect(screen.getByRole('list', { name: 'Hanzi graphical structure' })).toBeInTheDocument();
       fireEvent.click(screen.getAllByRole('button', { name: 'Base depth' })[0]!);
+      // Once the completed sources diverge, each reset belongs to its own tree too.
+      expect(screen.getByRole('list', { name: 'Hanzi graphical structure' })).toBeInTheDocument();
+      fireEvent.click(screen.getByRole('button', { name: 'Base depth' }));
       expect(screen.queryByRole('list', { name: 'Hanzi graphical structure' })).not.toBeInTheDocument();
     } finally {
       if (original) catalog.trees['巾'] = original;

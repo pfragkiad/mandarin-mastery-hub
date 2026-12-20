@@ -1,4 +1,5 @@
 # Current request
+- [x] Make depth controls source-specific, with independent expansion and completed comparison for a single combined view. 雨 separate expansion/reset and 永 combined expansion verified in the browser; 31 focused tests pass.
 - [x] Keep the current decomposition mounted while expanding, with delayed overlay feedback outside layout. Browser verified identical tree dimensions during controlled slow loading at 1280/390px and successful expansion/reset; 27 shared tests pass, strengthened retention regression passes, build OK.
 - [x] Keep Full depth immediately next to each source title with an 8px gap, not at the far edge; browser verified 1280/390px and expansion/reset, build OK.
 - [x] Place Full depth at the right of both decomposition source titles; verified alignment at 1280/390px and unchanged expansion/base reset, four focused tests pass and build OK.
