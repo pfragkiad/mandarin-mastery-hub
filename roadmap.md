@@ -1,4 +1,5 @@
 # Current request
+- [x] Add independent partial/full decomposition extension, owning glyph roots, collapsible nodes and waiting feedback. Verified 雨 partial/full expansion, collapse/reopen, base reset and contained 390px trees; 30 focused tests pass and build OK.
 - [x] Resolve exact reviewed component primary meanings in details/cards; 占 heading and popup verified at 1280/390px, with 26 focused tests passing. Distinct definitions retained.
 - [x] Explain the universal primary-meaning rule and check radicals: confirmed combined original definitions can remain there; no radical behavior changed during discussion. The radical-family versus lexical-reading boundary awaits owner clarification before any extension.
 - [x] Centre copy icons beside Hanzi in conversations and all sentence examples, including ordinary teaching examples; exact copying and text-centre alignment verified at 1280/390px, with shared sentence tests passing.

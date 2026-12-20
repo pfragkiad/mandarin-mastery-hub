@@ -1,8 +1,9 @@
-import { render, screen } from '@testing-library/react';
+import { fireEvent, render, screen } from '@testing-library/react';
 import { readFileSync } from 'node:fs';
 import { describe, expect, it, vi } from 'vitest';
 import type { CharacterEnrichment } from '@/lib/character-enrichment';
 import { parseIdsTree } from '@/lib/ids-tree';
+import { catalog } from '@/lib/catalog-store';
 import { RecordedDecomposition } from './character-enrichment';
 
 vi.mock('./decomposition-tree', () => ({ DecompositionTree: () => <li>Recorded parts</li> }));
@@ -12,6 +13,25 @@ vi.mock('./source-info', () => ({ SourceInfo: () => null }));
 
 /** Verify the shared renderer hides duplicate display without changing strict source parsing. */
 describe('modified-source duplicate presentation', () => {
+  it('compares full sources independently and shows waiting feedback before completion', async () => {
+    const original = catalog.trees['巾'];
+    catalog.trees['巾'] = parseIdsTree('⿻冂丨')!;
+    try {
+      const tree = parseIdsTree('⿰巾丨')!;
+      const record = { comparison: { alternatives: [{ directG: true, expression: '⿰巾丨', qualifiers: 'G', virtualG: false }] } } as CharacterEnrichment;
+      render(<RecordedDecomposition character="test" tree={tree} source="test" record={record}/>);
+      expect(screen.queryByRole('list', { name: 'Hanzi graphical structure' })).not.toBeInTheDocument();
+      fireEvent.click(screen.getByRole('button', { name: 'Full depth' }));
+      expect(screen.getByLabelText('Extending decomposition')).toBeInTheDocument();
+      await screen.findByRole('button', { name: 'Base depth' });
+      expect(screen.getByRole('list', { name: 'Hanzi graphical structure' })).toBeInTheDocument();
+      fireEvent.click(screen.getByRole('button', { name: 'Base depth' }));
+      expect(screen.queryByRole('list', { name: 'Hanzi graphical structure' })).not.toBeInTheDocument();
+    } finally {
+      if (original) catalog.trees['巾'] = original;
+      else delete catalog.trees['巾'];
+    }
+  });
   it.each([['七', '⿻一乚'], ['永', '⿱丶水']])('shows only BabelStone when %s has identical displayed parts', (character, expression) => {
     const tree = parseIdsTree(expression);
     if (!tree) throw new Error('Invalid fixture');

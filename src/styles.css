@@ -1004,6 +1004,25 @@ html:root .decomposition-trees > p.enrichment-expression > small { font-size: va
    even before measurement. */
 .decomposition-node > span { width: max(42px, var(--decomposition-label-width, 0px)); min-width: min-content; flex-shrink: 0; text-align: left; font-size: 11px; color: var(--muted-foreground); overflow-wrap: normal; word-break: normal; }
 .decomposition-node strong { font-size: 32px; font-weight: 400; }
+/* Independent node controls share the existing ghost button and keep glyph tiles intact. */
+.decomposition-expand { flex: none; width: 24px; height: 24px; }
+.decomposition-expand svg { width: 16px; height: 16px; }
+.decomposition-expand .is-open { transform: rotate(90deg); }
+.decomposition-tree ul[hidden] { display: none; }
+.decomposition-extension-tools { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-block: 8px; }
+.decomposition-tree { min-width: 0; }
+.decomposition-node .decomposition-part { min-width: 0; }
+.decomposition-node .decomposition-facts { min-width: 0; overflow-wrap: anywhere; }
+.decomposition-tree { container-type: inline-size; }
+@container (max-width: 400px) {
+  .decomposition-tree ul { padding-left: 10px; margin-left: 0; }
+  .decomposition-tree ul > li:not(:last-child)::before,
+  .decomposition-tree ul > li > .decomposition-node::before { left: -10px; }
+  .decomposition-tree ul > li > .decomposition-node::before { width: 8px; }
+  .decomposition-node { flex-wrap: wrap; gap: 6px; }
+  .decomposition-node .decomposition-part { flex-wrap: wrap; }
+}
+
 .decomposition-layout { display: flex; align-items: center; gap: 9px; color: var(--foreground); }
 .decomposition-layout svg { width: 28px; height: 28px; flex: 0 0 28px; margin: 0 6px; }
 .decomposition-layout small { font-size: 12px; }

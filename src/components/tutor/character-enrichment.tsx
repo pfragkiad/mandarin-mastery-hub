@@ -1,6 +1,6 @@
 import { SquareDashedMousePointer } from 'lucide-react';
 import { SourceInfo } from '@/components/tutor/source-info';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import type { DecompositionNode } from '@/lib/character-library';
 import { visibleGSourceDecompositions, resolveEnrichment, recordedLayoutDifferences, type CharacterEnrichment } from '@/lib/character-enrichment';
 import { hasKnownDecomposition, modifiedIdsDisplayTree } from '@/lib/ids-tree';
@@ -8,6 +8,8 @@ import { Button } from '@/components/ui/button';
 import { DecompositionTree } from './decomposition-tree';
 import { useHanziStandIns, useIdentifiedHanziForms } from './graphical-relationship';
 import { useSharedLabelColumn } from './decomposition-labels';
+import { comparisonTree, decompositionResolver, extendDecomposition, type ExtendedNode } from '@/lib/decomposition-extension';
+import { SectionPlaceholder } from './section-placeholder';
 import { componentInk } from '@/lib/practice-stroke-groups';
 
 /** Source notation keeps its brackets, operators and separators plain; every hanzi inside it gets
@@ -43,40 +45,65 @@ export function CharacterDecomposition({ character, tree, source, status }: { ch
  *  display:contents wrapper, so the surrounding layout is untouched), keeping long labels
  *  out of their tiles and same-depth tiles left-aligned across both breakdowns. */
 export function RecordedDecomposition({ character, tree, status, record }: { character?: string | undefined; tree: DecompositionNode; source: string; status?: string | undefined; record: CharacterEnrichment | null }) {
-  const alternatives = visibleGSourceDecompositions(record).map(alternative => ({
+  const baseAlternatives = useMemo(() => visibleGSourceDecompositions(record).map(alternative => ({
     ...alternative, displayTree: alternative.tree ?? modifiedIdsDisplayTree(alternative.expression),
-  }));
+  })), [record]);
+  const hanziResolve = useMemo(() => decompositionResolver('hanzi'), [character, tree]);
+  const babelstoneResolve = useMemo(() => decompositionResolver('babelstone'), [character, record]);
+  const [full, setFull] = useState<{ tree: ExtendedNode; alternatives: typeof baseAlternatives } | null>(null);
+  const [loading, setLoading] = useState(false);
+  const generation = useRef(0);
+  useEffect(() => { generation.current++; setFull(null); setLoading(false); }, [character, tree, record]);
+  async function expandAll() {
+    const run = ++generation.current;
+    setLoading(true);
+    // Paint the shared placeholder before walking even a fully cached tree.
+    await new Promise<void>(done => requestAnimationFrame(() => requestAnimationFrame(() => done())));
+    try {
+      const expandedTree = await extendDecomposition(tree, hanziResolve, character ? [character] : []);
+      const expandedAlternatives: typeof baseAlternatives = [];
+      for (const alternative of baseAlternatives) expandedAlternatives.push({ ...alternative,
+        displayTree: alternative.tree ? await extendDecomposition(alternative.tree, babelstoneResolve, character ? [character] : []) : alternative.displayTree,
+      });
+      if (run === generation.current) setFull({ tree: expandedTree, alternatives: expandedAlternatives });
+    } finally { if (run === generation.current) setLoading(false); }
+  }
+  const displayTree = full?.tree ?? tree;
+  const alternatives = full?.alternatives ?? baseAlternatives;
   const hasHanziStructure = hasKnownDecomposition(tree);
   // Agreement with any G-source tree: the same parts in the same order count as a match even when
   // only the layout operator differs (止 ⿽上丨 vs ⿻上丨), so the G-source tree shows alone with the
   // usual "matches" line (owner's choice); a real part difference (null) keeps both trees.
   // Compare the tree actually displayed, including a source-modified display tree. This
   // suppresses duplicate presentation only; strict identities and bindings still use tree.
-  const matchesGSource = alternatives.some(alternative => recordedLayoutDifferences(alternative.displayTree ?? undefined, tree, character) !== null);
+  const matchesGSource = alternatives.some(alternative => recordedLayoutDifferences(alternative.displayTree ? comparisonTree(alternative.displayTree) : undefined, comparisonTree(displayTree), character) !== null);
   // Where the G-source part at the same slot is identified (approved, combined reason or
   // etymology alone), the Hanzi tile presents that radical too: 王 in 顼 reads as jade.
   const identified = useIdentifiedHanziForms(character, hasHanziStructure && !matchesGSource ? tree : undefined, alternatives);
   // A look-alike that only stands in for another shape (王 in 聽) drops its own reading and meaning.
   const standIns = useHanziStandIns(character, hasHanziStructure && !matchesGSource ? tree : undefined, alternatives);
   const treesRef = useRef<HTMLDivElement | null>(null);
-  useSharedLabelColumn(treesRef, `${character}|${record ? 'enriched' : 'plain'}|${alternatives.length}|${matchesGSource}`);
+  useSharedLabelColumn(treesRef, `${character}|${record ? 'enriched' : 'plain'}|${alternatives.length}|${matchesGSource}|${Boolean(full)}`);
   if (!hasHanziStructure && !alternatives.length) return null;
   // One (i) per breakdown (owner-requested merge): the first heading's note also carries what
   // used to sit in a separate corner (i) — source order and where the tiles lead.
   const sharedNote = <><br/>BabelStone G-source comes first; the recorded Hanzi structure is added when it differs<br/>Components link to their library cards</>;
   return <div ref={treesRef} className="decomposition-trees">
+    <div className="decomposition-extension-tools"><Button variant="outline" size="sm" disabled={loading} onClick={() => { void expandAll(); }}>Full depth</Button>{full && <Button variant="ghost" size="sm" onClick={() => { generation.current++; setFull(null); }}>Base depth</Button>}</div>
+    {loading ? <SectionPlaceholder heading={null} label="Extending decomposition" shape="tiles" rows={3}/> : <div key={full ? 'full' : 'base'} className="decomposition-trees">
     {alternatives.map((alternative, index) => <div key={`${alternative.expression}-${index}`}>
       <h4 className="library-note">BabelStone · G-source<SourceInfo inline className="detail-footnote">IDS source qualifiers · {alternative.qualifiers}<br/>Graphical structure only · not verified etymology or stroke geometry{!alternative.tree && alternative.displayTree && <><br/>Recorded with the 〾 source modifier; retained expression: {alternative.expression}</>}{index === 0 && sharedNote}</SourceInfo></h4>
       {/* Modified source trees are presentation only: duplicate display may be suppressed,
           but no contextual identity propagation, strict source agreement or geometry is established. */}
-      {alternative.displayTree ? <ul className="decomposition-tree" aria-label={`BabelStone G-source ${index + 1}`}><DecompositionTree node={alternative.displayTree} owner={character} scope={character && alternative.tree ? { parent: character, expression: alternative.expression, qualifiers: alternative.qualifiers, hanziTree: hasHanziStructure ? tree : undefined, gTree: alternative.tree } : undefined}/></ul> : <p className="enrichment-expression"><span lang="zh-CN"><SourceGlyphs text={alternative.expression}/></span><small>Source notation retained; tree unavailable.</small></p>}
+      {alternative.displayTree ? <ul className="decomposition-tree" aria-label={`BabelStone G-source ${index + 1}`}><DecompositionTree node={alternative.displayTree} resolve={alternative.tree ? babelstoneResolve : undefined} owner={character} scope={character && alternative.tree ? { parent: character, expression: alternative.expression, qualifiers: alternative.qualifiers, hanziTree: hasHanziStructure ? tree : undefined, gTree: alternative.tree } : undefined}/></ul> : <p className="enrichment-expression"><span lang="zh-CN"><SourceGlyphs text={alternative.expression}/></span><small>Source notation retained; tree unavailable.</small></p>}
     </div>)}
     {hasHanziStructure && (matchesGSource
       ? <p className="enrichment-expression"><small>The recorded graphical structure matches the G-source breakdown above.</small></p>
       : <>
         <h4 className="library-note">Hanzi graphical structure<SourceInfo inline className="detail-footnote">{status ?? 'Imported graphical structure · not verified etymology'}{!alternatives.length && sharedNote}</SourceInfo></h4>
-        <ul className="decomposition-tree" aria-label="Hanzi graphical structure"><DecompositionTree node={tree} owner={character} identified={identified} standIns={standIns}/></ul>
+        <ul className="decomposition-tree" aria-label="Hanzi graphical structure"><DecompositionTree node={displayTree} resolve={hanziResolve} owner={character} identified={identified} standIns={standIns}/></ul>
       </>)}
+    </div>}
   </div>;
 }
 export function ComponentPicker({ record, selected, onSelect }: { groupingSource?: string; onGroupingSourceChange?: ((source: string) => void) | undefined; record: CharacterEnrichment; selected: string; onSelect: (path: string) => void }) {

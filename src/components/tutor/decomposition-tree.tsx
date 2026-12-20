@@ -4,7 +4,7 @@ import { TileStampHint } from './tile-stamp-hint';
 import { HintPill } from './click-hint';
 import { MeaningText } from './meaning-text';
 import { openDetailsHint } from '@/lib/tile-hints';
-import { useEffect, useRef, useState } from 'react';
+import { createContext, useContext, useEffect, useRef, useState } from 'react';
 import { Link } from '@tanstack/react-router';
 import { ChevronRight, Columns2, Columns3, Rows2, Rows3, FlipHorizontal2, RotateCw, Layers2, Minus } from 'lucide-react';
 import { CloseButton } from '@/components/ui/close-button';
@@ -31,6 +31,8 @@ import { SentenceHints } from './sentence-section';
 import { GraphicalRelationshipNotes, GraphicalStructuralVariant, StandInNote } from './graphical-relationship';
 import type { StandIn } from '@/lib/graphical-combined-forms';
 import type { GraphicalRelationshipQuery } from '@/lib/graphical-relationships';
+import { type ExtendedNode, type DecompositionResolver } from '@/lib/decomposition-extension';
+import { SectionPlaceholder } from './section-placeholder';
 import { structuralRadicalAt } from '@/lib/graphical-combined-forms';
 
 /** The exact recorded source tree a row belongs to. Only BabelStone direct-G trees pass it,
@@ -109,10 +111,13 @@ export function sharedFormPresentation(form: { family: number; glyph: string }, 
  *  see hanziStandIns. Such a tile shows the dual display instead of the look-alike's own
  *  reading and meaning. */
 export type StandIns = Record<string, StandIn>;
-export function DecompositionTree({ node, owner, scope, identified, standIns }: { node: DecompositionNode; owner?: string | undefined; scope?: DecompositionScope | undefined; identified?: IdentifiedForms | undefined; standIns?: StandIns | undefined }) {
+const ExtensionContext = createContext<DecompositionResolver | undefined>(undefined);
+export function DecompositionTree({ node, owner, scope, identified, standIns, resolve }: { resolve?: DecompositionResolver | undefined; node: ExtendedNode; owner?: string | undefined; scope?: DecompositionScope | undefined; identified?: IdentifiedForms | undefined; standIns?: StandIns | undefined }) {
+  const [rootClosed, setRootClosed] = useState(false);
+  const rows = <DecompositionNodeRow node={node} owner={owner} scope={scope} identified={identified} standIns={standIns} path={ROOT_PATH} ancestors={owner ? [owner] : []}/>;
   // One existing popup provider for the whole tree, or reuse the enclosing card's
   // provider. Recursive rows retain source tokens and contextual radical bindings.
-  return <SentenceHints backLabel={owner ?? node.glyph}><DecompositionNodeRow node={node} owner={owner} scope={scope} identified={identified} standIns={standIns} path={ROOT_PATH}/></SentenceHints>;
+  return <ExtensionContext.Provider value={resolve}><SentenceHints backLabel={owner ?? node.glyph}>{owner && resolve ? <li><div className="decomposition-node"><Button variant="ghost" size="icon" className="decomposition-expand" aria-expanded={!rootClosed} aria-label={`${rootClosed ? 'Expand' : 'Collapse'} ${owner} decomposition`} onClick={() => setRootClosed(value => !value)}><ChevronRight className={rootClosed ? '' : 'is-open'}/></Button><div className="decomposition-part"><span lang="zh-CN" className="decomposition-glyph decomposition-glyph-static"><strong>{owner}</strong><CopyHanzi text={owner}/></span></div></div><ul hidden={rootClosed}>{rows}</ul></li> : rows}</SentenceHints></ExtensionContext.Provider>;
 }
 
 /** Resolve the grid-card pseudo-translation (e.g. "bottom of 定" or "part of 定") for an
@@ -145,9 +150,34 @@ function useUnicodeGraphicalPseudoTranslation(glyph: string, enabled: boolean, i
 }
 
 const ROOT_PATH: readonly number[] = [];
-function DecompositionNodeRow({ node, owner, scope, identified, standIns, path }: { node: DecompositionNode; owner?: string | undefined; scope?: DecompositionScope | undefined; identified?: IdentifiedForms | undefined; standIns?: StandIns | undefined; path: readonly number[] }) {
+function DecompositionNodeRow({ node, owner, scope, identified, standIns, path, ancestors }: { ancestors: readonly string[]; node: ExtendedNode; owner?: string | undefined; scope?: DecompositionScope | undefined; identified?: IdentifiedForms | undefined; standIns?: StandIns | undefined; path: readonly number[] }) {
   const { preferences } = useWorkspace();
   const hints = useLessonHints();
+  const resolve = useContext(ExtensionContext);
+  const [candidate, setCandidate] = useState<DecompositionNode | null>(null);
+  const [closed, setClosed] = useState(false);
+  const [extended, setExtended] = useState(false);
+  const [loading, setLoading] = useState(false);
+  // Probe only exact leaves. Extended descendants start a fresh source context,
+  // never inheriting the outer occurrence's historical identity or stroke bindings.
+  useEffect(() => {
+    let active = true;
+    if (resolve && !node.children?.length && !ancestors.includes(node.glyph)) {
+      void resolve(node.glyph).then(value => { if (active) setCandidate(value); });
+    }
+    return () => { active = false; };
+  }, [node, resolve, ancestors.join('|')]);
+  const children = node.children ?? (extended && candidate ? [candidate] : undefined);
+  const graft = Boolean(node.extension || extended);
+  async function toggleNode() {
+    if (children?.length) { setClosed(value => !value); return; }
+    if (!candidate || !resolve) return;
+    setLoading(true);
+    await new Promise<void>(done => requestAnimationFrame(() => requestAnimationFrame(() => done())));
+    setExtended(true);
+    setClosed(false);
+    setLoading(false);
+  }
   // Placeholder tokens ({n}, ?) carry no glyph ink, so they skip the visual fit.
   // Same-form radical codes (⺝) draw as their radical (月) so both trees show one picture.
   const shownGlyph = breakdownDisplayGlyph(node.glyph);
@@ -280,5 +310,5 @@ function DecompositionNodeRow({ node, owner, scope, identified, standIns, path }
     // outer span and the glyph-fit scale only ever touches the inner <strong>, so an
     // unlinked part (ノ in 丷) never grows its border and matches its linked siblings.
     : <span lang="zh-CN" className={`decomposition-glyph decomposition-glyph-static${traditional ? ' traditional-character' : ''}${isRadical ? ' is-radical' : ''}${unknownPart ? ' decomposition-glyph-unknown' : ''}`} title={unknownPart ? 'Part not recorded in the source data' : undefined} aria-label={unknownPart ? 'Unknown or missing part' : undefined}><strong ref={tileTextRef} style={glyphFitStyle}>{unknownPart ? <UnknownPartMark glyph={shownGlyph}/> : shownGlyph}</strong>{stamp}</span>;
-  return <li><div className="decomposition-node"><span>{node.position}</span>{IDS_LAYOUTS[node.glyph] ? <div className="decomposition-layout" aria-label={`${IDS_LAYOUTS[node.glyph]} structure`}><LayoutIcon operator={node.glyph}/><small>{IDS_LAYOUTS[node.glyph]}</small></div> : <div className="decomposition-part">{glyph}<small className="decomposition-facts"><span className="decomposition-facts-row">{/* Omit the empty pronunciation slot so its flex gap never indents a classification-only row. */}{(pinyin || spoken) ? <span className="decomposition-pronunciation">{spoken && reading && pinyin === reading && hasReadingOptions(spoken, reading) ? <MultiReadingSpeakers spoken={spoken} reading={reading} variant="inline"/> : <>{pinyin ? <span className="pinyin">{pinyin}</span> : null}{spoken ? <NodeAudio glyph={node.glyph} spoken={spoken} reading={reading} recording={Boolean(recording)} available={available}/> : null}</>}</span> : null}{standIn ? <span className="decomposition-classification">Modern shape</span> : context.radicals.length ? context.radicals.map(radical => <HintPill key={radical.id} className="word-hsk-id radical-tag" title={radicalTitle ?? `Kangxi radical #${radical.number}`}>Radical #{radical.number}</HintPill>) : !dictionary ? <span className="decomposition-classification">{classification}</span> : null}{traditional && <HintPill className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</HintPill>}</span>{standIn && <span className="decomposition-meaning"><StandInNote standIn={standIn}/></span>}{(dictionary || fallback?.meaning) ? <span className="decomposition-meaning"><MeaningText text={dictionary || fallback?.meaning || ''} qualifierPills="senses"/>{dictionary && exactRecord && card && !shared && <CharacterMeaningsBadge glyph={node.glyph} reading={card.pinyin} meaning={card.meaning} kind={card.kind}/>}</span> : null}{isUnlistedUnicode && <GraphicalStructuralVariant query={relationshipQuery} parent={scope?.parent ?? null} part={scope ? node.glyph : null} gTree={scope?.gTree} structuralRadical={(scope ? structuralRadicalAt(scope.parent, scope.hanziTree, scope.gTree, path) : null)}/>}</small></div>}</div>{node.children?.length ? <ul>{node.children.map((child, i) => <DecompositionNodeRow key={`${child.position}-${i}`} node={child} owner={childOwner(node, owner)} scope={scope} identified={identified} standIns={standIns} path={[...path, i]}/> )}</ul> : null}</li>;
+  return <li><div className="decomposition-node"><span>{node.position}</span>{(children?.length || candidate) ? <Button variant="ghost" size="icon" className="decomposition-expand" aria-expanded={Boolean(children?.length && !closed)} aria-label={`${children?.length && !closed ? 'Collapse' : 'Expand'} ${node.glyph} decomposition`} onClick={() => { void toggleNode(); }}><ChevronRight className={children?.length && !closed ? 'is-open' : ''}/></Button> : null}{IDS_LAYOUTS[node.glyph] ? <div className="decomposition-layout" aria-label={`${IDS_LAYOUTS[node.glyph]} structure`}><LayoutIcon operator={node.glyph}/><small>{IDS_LAYOUTS[node.glyph]}</small></div> : <div className="decomposition-part">{glyph}<small className="decomposition-facts"><span className="decomposition-facts-row">{/* Omit the empty pronunciation slot so its flex gap never indents a classification-only row. */}{(pinyin || spoken) ? <span className="decomposition-pronunciation">{spoken && reading && pinyin === reading && hasReadingOptions(spoken, reading) ? <MultiReadingSpeakers spoken={spoken} reading={reading} variant="inline"/> : <>{pinyin ? <span className="pinyin">{pinyin}</span> : null}{spoken ? <NodeAudio glyph={node.glyph} spoken={spoken} reading={reading} recording={Boolean(recording)} available={available}/> : null}</>}</span> : null}{standIn ? <span className="decomposition-classification">Modern shape</span> : context.radicals.length ? context.radicals.map(radical => <HintPill key={radical.id} className="word-hsk-id radical-tag" title={radicalTitle ?? `Kangxi radical #${radical.number}`}>Radical #{radical.number}</HintPill>) : !dictionary ? <span className="decomposition-classification">{classification}</span> : null}{traditional && <HintPill className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</HintPill>}</span>{standIn && <span className="decomposition-meaning"><StandInNote standIn={standIn}/></span>}{(dictionary || fallback?.meaning) ? <span className="decomposition-meaning"><MeaningText text={dictionary || fallback?.meaning || ''} qualifierPills="senses"/>{dictionary && exactRecord && card && !shared && <CharacterMeaningsBadge glyph={node.glyph} reading={card.pinyin} meaning={card.meaning} kind={card.kind}/>}</span> : null}{isUnlistedUnicode && <GraphicalStructuralVariant query={relationshipQuery} parent={scope?.parent ?? null} part={scope ? node.glyph : null} gTree={scope?.gTree} structuralRadical={(scope ? structuralRadicalAt(scope.parent, scope.hanziTree, scope.gTree, path) : null)}/>}</small></div>}</div>{loading && <SectionPlaceholder heading={null} label="Extending decomposition" shape="text" rows={2}/>}{children?.length ? <ul hidden={closed}>{children.map((child, i) => <DecompositionNodeRow key={`${child.position}-${i}`} node={child} owner={graft ? node.glyph : childOwner(node, owner)} scope={graft ? undefined : scope} identified={graft ? undefined : identified} standIns={graft ? undefined : standIns} path={graft ? [] : [...path, i]} ancestors={graft ? [...ancestors, node.glyph] : ancestors}/> )}</ul> : null}</li>;
 }

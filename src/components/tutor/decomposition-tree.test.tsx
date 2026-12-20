@@ -34,6 +34,14 @@ vi.mock('./use-pronunciation-availability', () => ({
 }));
 
 describe('Decomposition component audio', () => {
+  it('collapses and reopens a branch without losing its recorded children', () => {
+    const { container } = render(<DecompositionTree node={{ glyph: '⿱', position: 'root', children: [{ glyph: '木', position: 'top' }] }}/>);
+    fireEvent.click(screen.getByRole('button', { name: 'Collapse ⿱ decomposition' }));
+    expect(container.querySelector('ul')).toHaveAttribute('hidden');
+    fireEvent.click(screen.getByRole('button', { name: 'Expand ⿱ decomposition' }));
+    expect(container.querySelector('ul')).not.toHaveAttribute('hidden');
+    expect(container.querySelector('a.decomposition-glyph')).toHaveAttribute('href', 'Components:木');
+  });
   it('links 木 and 卓 to Components but 杲 to its Characters record', () => {
     const { container } = render(<DecompositionTree node={{ glyph: '⿱', position: '', children: [{ glyph: '卓', position: 'top' }, { glyph: '木', position: 'bottom' }, { glyph: '杲', position: 'bottom' }] }}/>);
     expect([...container.querySelectorAll('a.decomposition-glyph')].map(link => link.getAttribute('href'))).toEqual(['Components:卓', 'Components:木', 'Characters:杲']);
