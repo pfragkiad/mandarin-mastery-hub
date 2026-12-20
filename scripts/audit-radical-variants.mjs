@@ -12,6 +12,9 @@ const jiti = createJiti(import.meta.url, { alias: { '@': resolve(root, 'src') },
 const read = path => readFileSync(resolve(root, path));
 const json = path => JSON.parse(read(path));
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
+// Enrichment JSON may be checked out with LF or CRLF. Preserve the audit's
+// historical CRLF input bindings; raw geometry hashes below remain byte-exact.
+const hashEnrichment = bytes => hash(bytes.toString('utf8').replace(/\r\n/g, '\n').replace(/\n/g, '\r\n'));
 // Only local public assets are allowed; an audit never depends on a live CDN.
 globalThis.fetch = async input => {
   const url = String(input);
@@ -57,7 +60,7 @@ for (const name of readdirSync(resolve(root, 'public/data/character-enrichment')
   const groups = envelope.record.mapping.groups.filter(group => glyphs.has(group.glyph));
   if (!groups.length) continue;
   candidates++;
-  inputs.push([path, hash(bytes)]);
+  inputs.push([path, hashEnrichment(bytes)]);
   let geometry;
   try { geometry = await loadStrokeGeometry(envelope.character); }
   catch { rejected.push({ parent: envelope.character, reason: 'geometry-unavailable' }); continue; }

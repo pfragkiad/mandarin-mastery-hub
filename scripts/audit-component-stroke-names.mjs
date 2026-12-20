@@ -11,6 +11,9 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 const read = path => readFileSync(resolve(root, path));
 const json = path => JSON.parse(read(path));
 const hash = value => createHash('sha256').update(value).digest('hex');
+// Keep the historical CRLF bindings stable on LF checkouts too. This applies
+// only to enrichment JSON input hashes, never to raw geometry/source bytes.
+const hashEnrichment = bytes => hash(bytes.toString('utf8').replace(/\r\n/g, '\n').replace(/\n/g, '\r\n'));
 const jiti = createJiti(import.meta.url, { alias: { '@': resolve(root, 'src') }, fsCache: false });
 const load = name => jiti.import(resolve(root, `src/lib/${name}.ts`));
 const { readCatalog } = await jiti.import(resolve(root, 'src/test/catalog-fixture.ts'));
@@ -51,7 +54,7 @@ for (const name of readdirSync(resolve(root, 'public/data/character-enrichment')
   const groups = envelope.record.mapping.groups.filter(row => glyphs.has(row.glyph));
   if (!groups.length) continue;
   candidateParents++;
-  parentInputs.push([path, hash(bytes)]);
+  parentInputs.push([path, hashEnrichment(bytes)]);
   let geometry;
   try { geometry = await loadStrokeGeometry(envelope.character); }
   catch { rejected.push({ parent: envelope.character, reason: 'geometry-unavailable' }); continue; }
