@@ -7086,10 +7086,13 @@ html:root .small-card-layout .small-card-list > :is(.glyph-parent-card, .glyph-u
   background: transparent; padding-top: var(--small-card-edge-gap);
 }
 /* List rows touch: keep the selection ring inside its own row so the next
-   divider and the scroll container cannot cover its bottom or side edges. */
+   divider cannot cover it. Draw over the reserved top divider, not inside
+   that border's padding edge, so the top is no thicker than the other sides. */
 html:root .small-card-layout .small-card-list > :is(.glyph-parent-card, .glyph-usage-example, .lesson-card):is(.is-selected, .is-exact-glyph) {
-  border-top-color: var(--primary);
-  box-shadow: inset 0 0 0 1px var(--primary);
+  border-top-color: transparent;
+  box-shadow: none;
+  outline: 1px solid var(--primary);
+  outline-offset: -1px;
 }
 .graphical-stand-in { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
 /* Selector row inside "In a character": one option per group, count muted after the label;
