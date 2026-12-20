@@ -65,27 +65,17 @@ describe('Tone changes shared detail navigation', () => {
     fireEvent.click(await screen.findByRole('button', { name: /Show .* in Tone (pairs|changes) grid/ }));
     expect(onChange).toHaveBeenCalledWith(mode === 'pairs' ? { pair: undefined, example: undefined } : { rule: 'third', closed: true }, true);
   });
-  it('uses the shared Slower preference in Tone changes details', async () => {
-    const mode = 'changes' as const;
-    const { playRecordingAt } = await import('@/lib/audio');
-    const view = render(<ToneSoundsPage mode={mode} search={{ rule: 'yi' }} onChange={vi.fn()}/>);
-    fireEvent.click(await screen.findByRole('button', { name: /^Slower$/ }));
-    expect(sharedSpeed.setPreferences).toHaveBeenCalledWith({ slow: true });
-    sharedSpeed.slow = true;
-    view.rerender(<ToneSoundsPage mode={mode} search={{ rule: 'yi' }} onChange={vi.fn()}/>);
-    expect(screen.getByRole('button', { name: /^Slower$/ })).toHaveAttribute('aria-pressed', 'true');
-    fireEvent.click(screen.getByRole('button', { name: /^Play (可以|一些)$/ }));
-    expect(playRecordingAt).toHaveBeenCalledWith(expect.any(String), 0.65, expect.any(Function));
-  });
-  it('uses the shared Slowest pace in Tone changes details', async () => {
-    const mode = 'changes' as const;
-    const { playRecordingAt } = await import('@/lib/audio');
-    const view = render(<ToneSoundsPage mode={mode} search={{ rule: 'yi' }} onChange={vi.fn()}/>);
-    fireEvent.click(await screen.findByRole('button', { name: /^Slowest$/ }));
-    expect(sharedSpeed.setPreferences).toHaveBeenCalledWith({ slow: 'slowest' });
+  it('keeps Tone changes playback at the Preferences pace without a local selector', async () => {
     sharedSpeed.slow = 'slowest';
-    view.rerender(<ToneSoundsPage mode={mode} search={{ rule: 'yi' }} onChange={vi.fn()}/>);
-    fireEvent.click(screen.getByRole('button', { name: /^Play (可以|一些)$/ }));
+    const { playRecordingAt } = await import('@/lib/audio');
+    render(<ToneSoundsPage mode="changes" search={{ rule: 'yi' }} onChange={vi.fn()}/>);
+    const play = await screen.findByRole('button', { name: /^Play (可以|一些)$/ });
+    expect(screen.queryByRole('group', { name: 'Pronunciation speed' })).not.toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: /^Normal$/ })).not.toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: /^Slower$/ })).not.toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: /^Slowest$/ })).not.toBeInTheDocument();
+    fireEvent.click(play);
+    expect(sharedSpeed.setPreferences).not.toHaveBeenCalled();
     expect(playRecordingAt).toHaveBeenCalledWith(expect.any(String), 0.5, expect.any(Function));
   });
   it('keeps Tone pairs playback at the Preferences pace without a local selector', async () => {
