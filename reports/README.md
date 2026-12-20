@@ -30,6 +30,13 @@ rejected 不系之舟 xì → jì proposal, dictionary-specific neutral-tone qua
 headword/classification issues and spacing checks, with source links. This is a
 review-only handoff; it does not change runtime pinyin or clear source flags.
 
+[Round 3 supplied audit](idiom-pronunciation-audit_r3.tsv) preserves the later
+282-row version with explicit evidence-status fields. Its [checked findings](idiom-pronunciation-r3-validation.md)
+compare every record with runtime and r2, verify supplied URLs and distinguish
+the broken 淡泊 link, unverified aggregator conflict, exact compound references,
+related-headword scope and retained regional readings. The nine supported reading
+corrections remain review proposals; this check does not import changes.
+
 [Meaning-pill frontend handover](meaning-presentation-frontend-handover.md) is the
 frontend entry point, with a [pill-terms-only list](meaning-pill-terms.json), shared
 rendering rules, customization points and acceptance checks.
