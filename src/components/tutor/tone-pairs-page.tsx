@@ -84,10 +84,11 @@ type ActiveToneCard = { row: 'written'; index: number } | { row: 'written' | 'sp
 
 export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMode; search: Search; onChange: (patch: ToneSoundsPatch, replace?: boolean) => void }) {
   const [allData, setData] = useState<TonePairData | null>(null);
-  // Admin audit only: narrow every pool to the bank's original speaker. Fails closed when locked.
+  // Admin audit only: the detail word bank can narrow to the bank's original speaker.
+  // Grid counts, group navigation and the selected recording stay unfiltered. Fails closed when locked.
   const admin = useAdminAccess();
   const [primaryOnly, setPrimaryOnly] = useState(false);
-  const data = useMemo(() => allData && admin && primaryOnly ? primarySpeakerOnly(allData) : allData, [allData, admin, primaryOnly]);
+  const data = allData;
   const [failed, setFailed] = useState(false);
   const [attempt, setAttempt] = useState(0);
   // Pair/rule selection opens the same top-anchored window as the Sound chart. Bare
@@ -225,8 +226,6 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
       : !data || !row ? <p className="library-note">Loading words…</p>
       : <div className="tone-sounds-layout">
         <div className="tone-sounds-main" ref={gridRef}>
-          {admin && <div className="tone-sounds-admin"><button type="button" className={`filter-upto-toggle${primaryOnly ? ' active' : ''}`} aria-pressed={primaryOnly}
-            title="Admin: show only Yue Tan's recordings" onClick={() => { stop(); setPrimaryOnly(value => !value); }}>Speaker: Yue Tan only</button></div>}
           {mode === 'pairs'
             ? <PairMatrix data={data} pair={pair} hidden={hidden} onPick={p => onChange({ pair: p, example: undefined })}/>
             : <RuleList data={data} rule={rule} onPick={r => onChange({ rule: r, example: r === rule ? search.example : undefined, closed: undefined })}/>}
@@ -243,6 +242,7 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
           onNext={nextGroup ? () => pickGroup(nextGroup) : undefined}
           onClose={() => { stop(); onChange(mode === 'pairs' ? { pair: undefined, example: undefined } : { rule, closed: true }, true); }}>
           <PracticeCard row={row} pool={pool} mode={mode} hidden={hidden} status={status} activeCard={activeCard} onPick={id => onChange({ example: id })}
+            admin={admin} primaryOnly={primaryOnly} onPrimaryOnly={value => { stop(); setPrimaryOnly(value); }}
             slow={slow} onSlow={value => setPreferences({ ...preferences, slow: value })}
             chips={{ data: chartData, player: chipPlayer, error: chipPlayer.error, onPlay: (base, tone) => { generation.current += 1; setStatus(IDLE); setActiveCard(null); void chipPlayer.play(sound(base, tone)); } }}
             onPlay={() => void play()}/>
@@ -332,9 +332,10 @@ export function RuleList({ data, rule, onPick }: { data?: TonePairData; rule: To
  * Both speakers are play-only and the card carries no playback label: nothing appears while
  * a recording loads, plays or ends, and only a failure adds an error line.
  */
-function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onPick, chips, slow, onSlow }: {
+function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onPick, chips, admin, primaryOnly, onPrimaryOnly, slow, onSlow }: {
   row: TonePairExample; pool: TonePairExample[]; mode: ToneSoundsMode; hidden: boolean; status: Status; activeCard: ActiveToneCard;
   onPlay: () => void; onPick: (id: string) => void; chips: SyllableChips;
+  admin: boolean; primaryOnly: boolean; onPrimaryOnly: (value: boolean) => void;
   slow: import('@/lib/audio').PronunciationSpeed; onSlow: (slow: import('@/lib/audio').PronunciationSpeed) => void;
 }) {
   const { vocabularyVersion, ensureVocabulary, saved, toggleSaved } = useWorkspace();
@@ -377,10 +378,16 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
       <SoundExampleGlyph glyph={glyph} word={selectedWord} fallback={<span className="decomposition-glyph decomposition-glyph-static"><strong>{glyph}</strong></span>}/>
     </span>)}
   </span>;
-  const selectedIndex = pool.findIndex(e => e.id === row.id);
+  // Like the Sound chart's Secondary entries switch, this admin filter belongs to the
+  // example section only. It never changes the grid, group navigation or selected recording.
+  const visiblePool = admin && primaryOnly ? primarySpeakerOnly({ examples: pool }).examples : pool;
+  const speakerFilter = admin ? <Button variant="ghost" size="sm" className={`stroke-pill sound-secondary-toggle${primaryOnly ? ' is-on' : ''}`} aria-pressed={primaryOnly}
+    title={primaryOnly ? 'Click to show every recorded speaker in this word list.' : "Admin: show only Yue Tan's recordings in this word list."}
+    onClick={() => onPrimaryOnly(!primaryOnly)}>Speaker: Yue Tan only</Button> : null;
+  const selectedIndex = visiblePool.findIndex(e => e.id === row.id);
   const initialCount = 6;
-  const wordBank = <SentenceHints backLabel={row.headword}><div className="pinyin-characters detail-examples tone-sounds-bank"><ExampleTabs><ExampleSection id="word" label="In a word" count={pool.length} icon={BookOpen}>
-    <ExpandableCharacterGrid key={`${mode}:${pool[0]?.id}:${hidden}`} initialCount={initialCount} defaultExpanded={selectedIndex >= initialCount} selectedKey={row.id} cards={pool.map((example, index) => {
+  const wordBank = <SentenceHints backLabel={row.headword}><div className="pinyin-characters detail-examples tone-sounds-bank"><ExampleTabs trailing={speakerFilter}><ExampleSection id="word" label="In a word" count={visiblePool.length} icon={BookOpen}>
+    <ExpandableCharacterGrid key={`${mode}:${visiblePool[0]?.id}:${hidden}:${primaryOnly}`} initialCount={initialCount} defaultExpanded={selectedIndex >= initialCount} selectedKey={row.id} cards={visiblePool.map((example, index) => {
       const record = example.vocabularyEntryId ? wordsById.get(example.vocabularyEntryId) : undefined;
       const hsk = record ? wordHskPill(record) : null;
       const own: HintWord | null = record ? toSentenceWord(record) : null;

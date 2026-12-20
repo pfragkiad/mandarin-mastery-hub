@@ -6253,8 +6253,6 @@ html:root .tone-matrix { max-width: 1120px; }
 .tone-matrix-audio button { width: 24px; height: 24px; }
 .tone-matrix-audio button svg { width: 13px; height: 13px; }
 
-/* Admin-only speaker audit switch above the tone matrix / rule cards. */
-.tone-sounds-admin { display: flex; justify-content: flex-end; margin-bottom: 12px; }
 /* Tone change focus areas: related cases sit under a small shared section heading. */
 .tone-rule-list { display: grid; margin-bottom: 12px; }
 .tone-rule-subsection { margin: 24px 0; }

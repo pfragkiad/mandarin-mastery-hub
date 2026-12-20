@@ -6,11 +6,14 @@ import data from '@/data/pinyin/tone-pairs.json';
 import { rulePool, type TonePairData } from '@/lib/tone-pairs';
 import type { ReactNode } from 'react';
 
+const toneDataMock = vi.hoisted(() => ({ current: null as import('@/lib/tone-pairs').TonePairData | null }));
 vi.mock('@/lib/tone-pairs', async () => {
   const actual = await vi.importActual<typeof import('@/lib/tone-pairs')>('@/lib/tone-pairs');
-  return { ...actual, loadTonePairs: async () => data as unknown as TonePairData };
+  return { ...actual, loadTonePairs: async () => (toneDataMock.current ?? data) as unknown as TonePairData };
 });
 const sharedSpeed = vi.hoisted(() => ({ slow: false as import('@/lib/audio').PronunciationSpeed, setPreferences: vi.fn() }));
+const adminMock = vi.hoisted(() => ({ value: false }));
+vi.mock('@/lib/admin-access', () => ({ useAdminAccess: () => adminMock.value }));
 vi.mock('./workspace', () => ({ useWorkspace: () => ({ preferences: { slow: sharedSpeed.slow }, setPreferences: sharedSpeed.setPreferences, saved: [] as string[], toggleSaved: vi.fn() }) }));
 vi.mock('@/lib/section-switch', () => ({ usePublishSections: vi.fn() }));
 vi.mock('./one-line-title', () => ({ useOneLineTitle: vi.fn() }));
@@ -30,9 +33,32 @@ const chipPlayMock = vi.hoisted(() => vi.fn());
 vi.mock('./pinyin-shared', () => ({ ToneContour: () => null, sound: (base: string, tone: number) => ({ base, tone }), usePinyinPlayer: () => ({ play: chipPlayMock, stop: vi.fn(), clearError: vi.fn(), error: '', playing: null }) }));
 vi.mock('@/lib/audio', async () => ({ ...await vi.importActual<typeof import('@/lib/audio')>('@/lib/audio'), playRecordingAt: vi.fn(async () => true), stopRecording: vi.fn() }));
 
-afterEach(() => { cleanup(); detailTrail.clear(); vi.clearAllMocks(); sharedSpeed.slow = false; chartDataMock.current = null; });
+afterEach(() => { cleanup(); detailTrail.clear(); vi.clearAllMocks(); sharedSpeed.slow = false; chartDataMock.current = null; adminMock.value = false; toneDataMock.current = null; });
 
 describe('Tone changes shared detail navigation', () => {
+  it('keeps the admin speaker filter above In a word and filters only that list', async () => {
+    adminMock.value = true;
+    toneDataMock.current = {
+      ...data,
+      examples: data.examples.map(row => ({ ...row, audio: { ...row.audio, speaker: row.headword === '不要' ? 'Another speaker' : row.audio.speaker } })),
+    } as unknown as TonePairData;
+    render(<ToneSoundsPage mode="changes" search={{ rule: 'bu' }} onChange={vi.fn()}/>);
+    const toggle = await screen.findByRole('button', { name: 'Speaker: Yue Tan only' });
+    await screen.findByRole('tab', { name: 'In a word (3)' });
+    expect(toggle.closest('.example-tabs')).not.toBeNull();
+    expect(document.querySelector('.tone-sounds-admin')).toBeNull();
+    fireEvent.click(toggle);
+    expect(toggle).toHaveAttribute('aria-pressed', 'true');
+    await screen.findByRole('tab', { name: 'In a word (2)' });
+    expect(screen.getByRole('button', { name: 'Play 不要' })).toBeVisible();
+    expect(screen.queryByRole('button', { name: 'Select 不要, tile 1' })).not.toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Select 不错, tile 1' })).toBeVisible();
+    expect(document.querySelector('[data-sound-group="bu"]')).toHaveTextContent('3 words');
+    fireEvent.click(toggle);
+    await screen.findByRole('tab', { name: 'In a word (3)' });
+    expect(screen.getByRole('button', { name: 'Select 不要, tile 1' })).toBeVisible();
+  });
+
   it.each(['pairs', 'changes'] as const)('reveals its own %s grid independently of Close', async mode => {
     const onChange = vi.fn();
     render(<ToneSoundsPage mode={mode} search={mode === 'pairs' ? { pair: '3-3' } : { rule: 'third' }} onChange={onChange}/>);
