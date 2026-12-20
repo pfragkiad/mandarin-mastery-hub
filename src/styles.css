@@ -5041,6 +5041,9 @@ html:root .lesson-hints-toggle.is-toolbar strong { font-size: var(--ui-control-s
 .lesson-hint-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 /* The shared quick card groups translations, not records: each role retains its link. */
 .lesson-hint-header { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 12px; }
+/* Shared pronunciation frames contain independent translation/role cards. */
+.lesson-hint-pronunciation-group { display: flex; flex-direction: column; gap: 10px; min-width: 0; padding: 12px; border: 1px solid var(--border); border-radius: var(--form-radius); }
+.lesson-hint-pronunciation-group > .lesson-hint-translation-reading { font-weight: 400; }
 .lesson-hint-translation-group { overflow: hidden; border-radius: var(--control-radius); background: var(--secondary); }
 .lesson-hint-group-meaning { padding: 12px; font-size: var(--hint-text-size); line-height: var(--hint-text-line); font-weight: 600; white-space: normal; overflow-wrap: anywhere; }
 .lesson-hint-group-meaning > .lesson-hint-translation-reading { display: flex; margin-bottom: 6px; font-weight: 400; }

@@ -200,7 +200,7 @@ describe('quick-card speakers', () => {
     const group = Array.from(card.querySelectorAll<HTMLElement>('.lesson-hint-word-group'))
       .find(entry => entry.textContent?.includes('to be fond of; to like'));
     if (!group) throw new Error('Missing alternate word');
-    fireEvent.click(within(group).getByRole('button', { name: 'Listen to 好' }));
+    fireEvent.click(within(group.closest<HTMLElement>('.lesson-hint-pronunciation-group')!).getByRole('button', { name: 'Listen to 好' }));
     expect(vi.mocked(audio.playPronunciation).mock.calls.at(-1)?.[0]).toEqual({
       text: '好', reading: 'hào', audio: { url: 'https://example.com/hao4.mp3', source: 'Test', license: 'Test' },
     });
@@ -213,14 +213,34 @@ describe('quick-card speakers', () => {
     const group = Array.from(card.querySelectorAll<HTMLElement>('.lesson-hint-word-group'))
       .find(entry => entry.querySelector('.lesson-hint-primary-meaning')?.textContent === 'good');
     if (!group) throw new Error('Missing primary word');
-    const reading = group.querySelector('.lesson-hint-translation-reading');
+    const outer = group.closest<HTMLElement>('.lesson-hint-pronunciation-group')!;
+    const reading = outer.querySelector('.lesson-hint-translation-reading');
     expect(reading?.querySelector('.pinyin')?.textContent).toBe('hǎo');
-    expect(reading?.nextElementSibling?.className).toBe('lesson-hint-primary-meaning');
-    fireEvent.click(within(group).getByRole('button', { name: 'Listen to 好' }));
+    expect(reading?.nextElementSibling).toBe(group);
+    expect(group.querySelector('.lesson-hint-translation-reading')).toBeNull();
+    fireEvent.click(within(group.closest<HTMLElement>('.lesson-hint-pronunciation-group')!).getByRole('button', { name: 'Listen to 好' }));
     expect(vi.mocked(audio.playPronunciation).mock.calls.at(-1)?.[0]).toEqual({
       text: '好', reading: 'hǎo', audio: null,
     });
     expect(group.querySelector('.lesson-hint-word-target')?.getAttribute('data-search')).toContain('hao3');
+  });
+
+  it('groups 好 character and component with the hǎo word, keeping all three translations separate', () => {
+    const card = openPopupFor('好', '好');
+    const groups = Array.from(card.querySelectorAll<HTMLElement>('.lesson-hint-pronunciation-group'));
+    expect(groups.map(group => group.querySelector('.pinyin')?.textContent)).toEqual(['hǎo', 'hào']);
+    const primary = groups[0]!;
+    expect(primary.querySelectorAll('.lesson-hint-translation-group')).toHaveLength(3);
+    expect(Array.from(primary.querySelectorAll('.lesson-hint-word-label')).map(row => row.textContent)).toEqual(['As a word', 'As a character', 'As a component']);
+    expect(primary.querySelector('a[data-search*=\"hao3\"]')).not.toBeNull();
+    expect(primary.querySelector('a[data-search*=\"Characters\"]')).not.toBeNull();
+    expect(primary.querySelector('a[data-search*=\"Components\"]')).not.toBeNull();
+    const alternate = groups[1]!;
+    expect(alternate.querySelectorAll('.lesson-hint-translation-group')).toHaveLength(1);
+    expect(alternate.querySelector('.lesson-hint-primary-meaning')?.textContent).toBe('to be fond of; to like');
+    expect(alternate.querySelector('a[data-search*=\"hao4\"]')).not.toBeNull();
+    expect(primary.querySelectorAll(':scope > .lesson-hint-translation-reading')).toHaveLength(1);
+    expect(alternate.querySelectorAll(':scope > .lesson-hint-translation-reading')).toHaveLength(1);
   });
 
   it('does not repeat a shared main reading just because HSK levels and translations differ', () => {

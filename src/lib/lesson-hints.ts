@@ -63,6 +63,19 @@ export function groupHintTranslations(rows: LessonGlyphHint[]): { meaning: strin
   return Array.from(groups.values());
 }
 
+/** Group only exact supplied primary readings, retaining each independent item and
+ * first-seen order. Empty readings stay unlabelled; no secondary reading is inferred. */
+export function groupHintReadings<T>(items: T[], readingFor: (item: T) => string): { reading: string; items: T[] }[] {
+  const groups = new Map<string, { reading: string; items: T[] }>();
+  for (const item of items) {
+    const reading = readingFor(item);
+    const group = groups.get(reading);
+    if (group) group.items.push(item);
+    else groups.set(reading, { reading, items: [item] });
+  }
+  return Array.from(groups.values());
+}
+
 function hintForEntry(kind: LibraryKind, entry: ReturnType<typeof libraryEntries>[number], includeTraditional: boolean, rankSource: RankSource = 'written'): LessonGlyphHint {
   const glyph = entry.hanzi;
   const row = (kind === 'Characters' ? catalog.characters : kind === 'Components' ? catalog.components : catalog.radicals).find(item => item[0] === glyph);

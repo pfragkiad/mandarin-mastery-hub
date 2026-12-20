@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { primaryReadings } from './catalog-store';
-import { groupHintTranslations, hintReadingMatchesHero, lessonGlyphHint, lessonGlyphHintById, lessonGlyphHints } from './lesson-hints';
+import { groupHintReadings, groupHintTranslations, hintReadingMatchesHero, lessonGlyphHint, lessonGlyphHintById, lessonGlyphHints } from './lesson-hints';
 
 describe('hint reading reuse', () => {
   it('reuses the hero pronunciation for an exact single-character reading', () => {
@@ -124,5 +124,25 @@ describe('quick-card translation groups', () => {
     expect(groupHintTranslations([first, alternative])).toHaveLength(2);
     const sameMeaning = { ...alternative, meaning: first.meaning };
     expect(groupHintTranslations([first, sameMeaning])[0]?.rows).toEqual([first, sameMeaning]);
+  });
+});
+
+// Owner mockup: reading containers add structure without merging translation cards.
+describe('quick-card pronunciation groups', () => {
+  it('places the word, character and component under hǎo while keeping hào separate', () => {
+    const items = [
+      { id: 'word-primary', pinyin: 'hǎo', meaning: 'good' },
+      { id: 'word-alternate', pinyin: 'hào', meaning: 'to be fond of; to like' },
+      { id: 'character', pinyin: 'hǎo', meaning: 'good; excellent; well' },
+      { id: 'component', pinyin: 'hǎo', meaning: 'good, excellent, fine, well' },
+    ];
+    const groups = groupHintReadings(items, item => item.pinyin);
+    expect(groups.map(group => group.reading)).toEqual(['hǎo', 'hào']);
+    expect(groups[0]?.items).toEqual([items[0], items[2], items[3]]);
+    expect(groups[1]?.items).toEqual([items[1]]);
+  });
+  it('keeps missing and differently toned readings separate without inventing a pronunciation', () => {
+    const items = ['hǎo', '', 'hào'];
+    expect(groupHintReadings(items, item => item).map(group => group.reading)).toEqual(items);
   });
 });
