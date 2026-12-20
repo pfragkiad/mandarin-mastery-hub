@@ -3,7 +3,7 @@
 // the card: it stays verbatim but collapses behind the shared (i) trigger sitting
 // immediately left of the Conversational/Written pill — on the pill's own line, whether
 // that is the pinyin line or the header row that carries the fallback pill.
-import { cleanup, fireEvent, render, screen } from '@testing-library/react';
+import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import type { ReactNode } from 'react';
 import { SentenceExample } from './sentence-example';
@@ -34,6 +34,14 @@ function renderSentence(props: { sentence: string; pinyin?: string; translation?
 }
 
 describe('Recorded sentence notes collapse behind the card (i)', () => {
+  it('offers exact-text copying on ordinary sentence examples, not only conversations', async () => {
+    const writeText = vi.fn().mockResolvedValue(undefined);
+    Object.defineProperty(navigator, 'clipboard', { configurable: true, value: { writeText } });
+    renderSentence({ sentence: '三本书。', pinyin: 'Sān běn shū.', translation: 'Three books.' });
+    fireEvent.click(screen.getByRole('button', { name: 'Copy 三本书。' }));
+    await waitFor(() => expect(screen.getByRole('button', { name: 'Copied 三本书。' })).toBeInTheDocument());
+    expect(writeText).toHaveBeenCalledWith('三本书。');
+  });
   it('uses the idiom side layout for phrase List while preserving the Grid layout and content', () => {
     const { container } = render(<SmallCardLayout>{() => <SentenceExample smallCard sentence="这是我的书。" pinyin="zhè shì wǒ de shū." translation="This is my book."/>}</SmallCardLayout>);
     const text = container.querySelector('.detail-sentence-example')?.textContent;

@@ -39,7 +39,7 @@ import { useSmallCardList } from './small-card-layout';
  * complete Hanzi example in one bordered box, and renders no direct record links;
  * the existing universal character quick-card hints still work on its Hanzi.
  */
-export function SentenceExample({ sentence, pinyin, translation, note, heading = 'IN A PHRASE', onNavigate, audioRequest, sourceDetails, identity, smallCard = false, smallCardLayout = 'stacked', copySentence = false }: { sentence: string; pinyin?: string | undefined; translation?: string; note?: string | null | undefined; heading?: string; onNavigate?: () => void; audioRequest?: AudioRequest; sourceDetails?: ReactNode; identity?: ReactNode; smallCard?: boolean; smallCardLayout?: 'stacked' | 'side'; copySentence?: boolean }) {
+export function SentenceExample({ sentence, pinyin, translation, note, heading = 'IN A PHRASE', onNavigate, audioRequest, sourceDetails, identity, smallCard = false, smallCardLayout = 'stacked', copySentence = true }: { sentence: string; pinyin?: string | undefined; translation?: string; note?: string | null | undefined; heading?: string; onNavigate?: () => void; audioRequest?: AudioRequest; sourceDetails?: ReactNode; identity?: ReactNode; smallCard?: boolean; smallCardLayout?: 'stacked' | 'side'; copySentence?: boolean }) {
   const { preferences } = useWorkspace();
   const list = useSmallCardList();
   const hints = useLessonHints();
@@ -159,7 +159,7 @@ export function SentenceExample({ sentence, pinyin, translation, note, heading =
         right. With pinyin hidden or unrecorded, the same accessories fall back to one
         compact header; a pinyin-bearing card never grows an otherwise empty header. */}
     {!showPinyinLine && accessories && <div className="sentence-card-header">{accessories}</div>}
-    <div className="sentence-hanzi-row"><p className="sentence-hanzi" lang="zh-CN">{glyphs}{/* Conversation copying stays outside character hint targets and copies the unchanged sentence. */}{copySentence && <span className="sentence-copy"><CopyHanzi text={sentence}/></span>}</p></div>
+    <div className="sentence-hanzi-row"><p className={`sentence-hanzi${copySentence ? ' has-sentence-copy' : ''}`} lang="zh-CN"><span className="sentence-copy-text">{glyphs}</span>{/* The text and independent copy control share a centred row, including wrapped examples. */}{copySentence && <span className="sentence-copy"><CopyHanzi text={sentence}/></span>}</p></div>
     <span className="sentence-reading">
       {pinyinLine}
       {translated && <span className="sentence-meaning"><MeaningText text={translated} sentence/></span>}

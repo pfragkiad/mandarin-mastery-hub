@@ -1,4 +1,5 @@
 # Current request
+- [x] Centre copy icons beside Hanzi in conversations and all sentence examples, including ordinary teaching examples; exact copying and text-centre alignment verified at 1280/390px, with shared sentence tests passing.
 - [x] Use the existing bordered speaker + AudioLines control in reading hints; exact 占 zhān/zhàn links and shared border verified in wide popup/narrow sheet, with seven focused tests passing.
 - [x] Add shared copy icons beside conversation sentences in lessons; exact Chinese/punctuation copying and no hint opening verified at wide/narrow widths, with focused copy tests passing.
 - [x] Mask embedded Hanzi in Recall translations/notes, progress hover text and Drawing prompts, preserving English/pinyin and raw records. Browser verified 多少 Recall/Trace switching, narrow layout and a controlled Drawing clue.

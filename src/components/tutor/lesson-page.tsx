@@ -664,7 +664,7 @@ function CoursePosition({ position: p, lessonTitle }: { position: LessonPosition
 
 /** A teaching-plan sentence (hanzi, tone-marked pinyin, English) with the shared sentence
  *  renderer, so its hanzi carry hints/links and its speaker uses the common audio pipeline. */
-function PlanSentence({ line, copySentence = false }: { line: PlanLine; copySentence?: boolean }) {
+function PlanSentence({ line, copySentence = true }: { line: PlanLine; copySentence?: boolean }) {
   return <SentenceExample sentence={line.hanzi} pinyin={line.pinyin} translation={line.english} heading="" copySentence={copySentence}/>;
 }
 
