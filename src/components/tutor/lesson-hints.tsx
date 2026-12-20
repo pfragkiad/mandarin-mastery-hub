@@ -367,10 +367,11 @@ function HintCard({ glyph, word, radicals, currentReading, onClose }: { glyph: s
             if (groupByReading || row.componentName || !reading || hintReadingMatchesHero(row.glyph, reading, heroReading) || group.rows.some(other => other !== row && group.rows.indexOf(other) < group.rows.indexOf(row) && other.spoken === row.spoken && hintReadingKey(primaryReadings(other.spoken, other.pinyin).pinyin) === hintReadingKey(reading))) return null;
             return <span key={row.id} className="lesson-hint-word-pronunciation lesson-hint-translation-reading"><span className="pinyin">{reading}</span>{glyphAudio(row.spoken, reading)}</span>;
           })}
-          {groupPairs && first ? <PairedReadings rows={groupPairs} plain className="lesson-hint-paired" speaker={reading => glyphAudio(first.spoken, reading)}/> : <span className="lesson-hint-primary-meaning"><MeaningText text={group.meaning} qualifierPills="senses"/>{currentReading && group.rows.some(row => row.kind === 'Characters') && <><span> </span><span className="word-hsk-id phrase-style-pill translation-qualifier sound-secondary-pill">Secondary</span></>}</span>}
+          {groupPairs && first ? <PairedReadings rows={groupPairs} plain className="lesson-hint-paired" speaker={reading => glyphAudio(first.spoken, reading)}/> : <span className="lesson-hint-primary-meaning"><MeaningText text={group.meaning} qualifierPills="senses"/></span>}
           {/* Counts belong to the shared translation, not its individual role links. */}
           {!groupPairs && first && <span className="lesson-hint-meaning-counts">
             {firstRecord && <CharacterMeaningsBadge glyph={first.glyph} reading={firstRecord.pinyin} meaning={firstRecord.meaning} kind={first.kind} specificReading={first.kind === 'Characters' ? currentReading : undefined} chartFrom={preferences.soundChartLinks !== false ? glyph : undefined}/>}
+            {currentReading && group.rows.some(row => row.kind === 'Characters') && <span className="word-hsk-id phrase-style-pill translation-qualifier sound-secondary-pill">Secondary</span>}
             {groupPrimary && (first.kind === 'Characters' ? groupPrimary.added > 0 : hasMoreBadge(first.spoken, first.pinyin)) && <MoreReadingsBadge currentReading={currentReading} count={groupPrimary.added} spoken={first.spoken} reading={first.pinyin} chartFrom={preferences.soundChartLinks !== false ? glyph : undefined}/>}
           </span>}
         </div>

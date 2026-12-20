@@ -1,4 +1,5 @@
 # Current request
+- [x] Move the hint Secondary pill into the count row directly before +N readings. Browser verified 令 at 1280/390px and repeated Current openings; focused hint test passes.
 - [x] Make Secondary a bordered shared pill in secondary-card hints; omit redundant Secondary pills in All readings while retaining Primary and repeatable Current. Verified 令 lǐng at 1280/390px, repeated openings, seven focused tests and build OK.
 - [x] Preserve secondary-card quick hints with the exact reading’s main meaning and Secondary pill; repeat +N readings openings restore Current in wide and narrow forms. Ten focused checks pass; browser verified 令 lǐng twice at both sizes.
 - [x] Mark the exact secondary-card opener with a red Current pill in All readings, retaining green Primary. Shared Glyphs Grid/List, Search everything and Sound chart openers audited and wired; 令 lǐng verified in wide popup/narrow sheet, nine focused tests pass and build OK.
