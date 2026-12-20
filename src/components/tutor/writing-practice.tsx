@@ -2,7 +2,7 @@ import { HintPill } from './click-hint';
 import { AudioPlaybackIcon } from './audio-playback-icon';
 import { practiceOrigin } from '@/lib/practice-return';
 import { alignDetailSection } from '@/lib/detail-section-scroll';
-import { MeaningText } from './meaning-text';
+import { MeaningText, maskMeaningHanzi, useMeaningHanziHidden } from './meaning-text';
 import { progressPictureSize, strokeStatusMayWrap } from '@/lib/stroke-progress-layout';
 import { ComponentFormReference } from './component-form-reference';
 import { strokeSpeed } from '@/lib/practice-speed';
@@ -1624,6 +1624,7 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus: request
 // `onError` routes a failed reading to the header's audio note (the same place the word's own
 // speaker reports), so a tile never grows with an inline message.
 function WordCharacterStrip({ characters, repeats, focus, hideGlyphs, mode, progress, onSelect, focusTile, onError }: { characters: string[]; repeats: (TileRepeat | undefined)[]; focus: number; hideGlyphs: boolean; mode: PracticeMode; progress: Record<number, PracticeProgress>; onSelect: (index: number) => void; focusTile: ((word: ProgressTileWord) => ReactNode) | null; onError: (message: string | null) => void }) {
+  const hideMeaningHanzi = useMeaningHanziHidden();
   const facts = charFacts();
   const { preferences } = useWorkspace();
   const records = new Map(libraryEntries('Characters').map(entry => [entry.hanzi, entry]));
@@ -1689,7 +1690,7 @@ function WordCharacterStrip({ characters, repeats, focus, hideGlyphs, mode, prog
         </span>
         {resultHasSuccessTick(result) && <Check className="word-strip-done" aria-hidden="true"/>}
         {/* The menu lists a short one-line translation; the closed card keeps the whole one. */}
-        {menu ? cardFact.meaning && <span className="stroke-progress-meaning is-brief" title={cardFact.meaning}><span className="glyph-usage-meaning"><MeaningText text={cardFact.meaning}/></span></span> : <TileMeaning fact={cardFact}/>}
+        {menu ? cardFact.meaning && <span className="stroke-progress-meaning is-brief" title={hideMeaningHanzi ? maskMeaningHanzi(cardFact.meaning) : cardFact.meaning}><span className="glyph-usage-meaning"><MeaningText text={cardFact.meaning}/></span></span> : <TileMeaning fact={cardFact}/>}
         {!menu && <span className="stroke-progress-position-row"><TilePosition fact={cardFact}/></span>}
         <span className="stroke-pinyin" aria-hidden="true">{status}</span>
         <StrokeChunks done={drawn} total={total} scores={p?.scores ?? []}/>

@@ -1,9 +1,26 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it, vi } from "vitest";
-import { MeaningText, withoutRepeatedMeaningReading } from "./meaning-text";
+import { MeaningText, MeaningHanziHidden, maskMeaningHanzi, withoutRepeatedMeaningReading } from "./meaning-text";
 
 // Isolate playback hooks while checking the exact written-form/reading binding.
 vi.mock("./meaning-reading", () => ({ MeaningReading: ({ reading, glyph }: { reading: string; glyph: string }) => <span aria-label={`Listen to ${glyph} ${reading}`}>{reading}</span> }));
+
+describe('hidden-answer translations', () => {
+  it('masks Hanzi runs while retaining English, pinyin and punctuation', () => {
+    expect(maskMeaningHanzi('how much (多少钱、多少人); duōshao; 𠮷\uFE00')).toBe('how much (…、…); duōshao; …');
+  });
+  it('masks both notes and nested translation examples in Recall scope without changing Trace', () => {
+    const text = 'as in 椅子 (yǐ zi) "chair"';
+    const recall = renderToStaticMarkup(<MeaningHanziHidden.Provider value><MeaningText text={text} stackExamples/></MeaningHanziHidden.Provider>);
+    expect(recall).not.toContain('椅子');
+    expect(recall).toContain('chair');
+    expect(recall).toContain('yǐ zi');
+    expect(renderToStaticMarkup(<MeaningText text={text}/>)).toContain('椅子');
+  });
+  it('masks Drawing prompts without a surrounding record card', () => {
+    expect(renderToStaticMarkup(<MeaningText text="variant of 九; nine" hideHanzi/>)).not.toContain('九');
+  });
+});
 
 describe('hint translation duplicate pronunciation', () => {
   it('omits the repeated 长 reading already shown above the translation', () => {

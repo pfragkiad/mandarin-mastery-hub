@@ -7,7 +7,7 @@ import { SoundMeaningFact } from './sound-meaning-fact';
 import { RecallRevealTarget, requestRecallReveal } from './recall-reveal';
 import { orderLibrary, newShuffleSeed, type LibrarySort as Sort } from '@/lib/library-order';
 import { ReshuffleButton, type LibrarySortControl } from './library-sort';
-import { MeaningText } from './meaning-text';
+import { MeaningText, MeaningHanziHidden } from './meaning-text';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { revealToFaceView } from '@/lib/face-view';
 import { cardMnemonic, mnemonicFor } from '@/lib/mnemonics';
@@ -393,7 +393,7 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource, gues
     {summaryRadicals.map(radical => <span key={radical.id}>Radical {radical.glyph}(#{radical.number})</span>)}
   </>;
   const metadataDetails = <dl className="catalog-facts">{radicalFact && kind !== 'Radicals' && (kind !== 'Characters' || recall) && <div><dt className="catalog-rank-label">Radical{<RadicalIdentityInfo glyph={entry.hanzi} fallbackRadical={factRadicals[0]}/>}</dt><dd>{radicalFact}</dd></div>}{/* Exact Radical/role matches share one card; other source-stated parts stay separate. Hidden in Recall. */}{kind === 'Characters' && !recall && <SoundMeaningFact recordId={etymologyKey} glyph={entry.hanzi} radicalCard={radicalFact} radicals={factRadicals} radicalGlyphs={factRadicals.map(radical => radical.glyph)} radicalLabel={<>Radical{<RadicalIdentityInfo glyph={entry.hanzi} fallbackRadical={factRadicals[0]}/>}</>}/>}<div><dt>Stroke count</dt><dd>{entry.strokes ?? (kind === 'Strokes' ? 1 : 'Not recorded')}</dd></div>{strokeNameFact}{/* Characters: one block lists all three recorded sources (rank + individual share each). */}{kind === 'Characters' && usageOrder.loaded && <div className="catalog-frequency-fact"><FrequencySourcesLabel/><dd><FrequencySources glyph={heading.hanzi} includeTraditional={preferences.includeTraditional} active={rankSource ?? parseRankSource(preferences.rankSource)}/></dd></div>}{(kind === 'Components' || kind === 'Radicals') && usageOrder.loaded && <div className="catalog-frequency-fact"><dt className="catalog-rank-label">Frequency rank<SourceInfo inline className="detail-footnote">{exposureFrequencyHint(kind)}</SourceInfo></dt><dd>{(() => { const rank = usageRank(heading, kind, preferences.includeTraditional); return <WrittenRankBar rank={rank} percent={percentage} topPercent={exposureTopPercent(kind, preferences.includeTraditional)} band={exposureFrequencyBand(kind, rank)} group={usageGroupFor(kind, rank)?.label}/>; })()}</dd></div>}{/* Components show no separate share percentage (owner); the rank bar's tooltip keeps it. */}{percentage !== null && kind === 'Radicals' && <div><dt>Radical assignment share</dt><dd>{formatUsagePercentage(percentage)}</dd></div>}</dl>;
-  const body = <>
+  const body = <MeaningHanziHidden.Provider value={recall}>
     {/* Top of the card: this record's own heading, facts, tab row and Usage tab — or, when
         viewed as another entry of the same character, that entry's (GuestTop). One fixed slot,
         so the tabs rendered after it are never remounted by a switch. */}
@@ -444,7 +444,7 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource, gues
         says so and offers no writing or print action. */}
     {strokePractice && <StrokePractice key={entry.hanzi} glyph={entry.hanzi} mode={card.mode} onModeChange={card.setMode} embedded/>}
     {kind === 'Strokes' && !strokePractice && <div className="record-gap"><p>No representative brush outline is recorded for this stroke yet, so it can’t be traced or recalled. None is inferred.</p></div>}
-  </>;
+  </MeaningHanziHidden.Provider>;
   // A guest's parts join the host's own section; a full card owns its frame.
   return guest ? body : <section className={`catalog-detail ${kind === 'Radicals' && historicalRadicalHeading(entry.hanzi, heading.kangxiIndex) ? 'historical-radical-detail' : ''}`} aria-label={`Details for ${entry.hanzi}`}>{body}</section>;
 }

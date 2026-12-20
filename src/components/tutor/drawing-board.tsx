@@ -171,7 +171,7 @@ export function DrawingBoard({ entry, last = false, onFinish, onSettle, restored
   return <section className="drawing-board">
     <div className="drawing-prompt">
       <div className="flash-pinyin-row">{!entry.word && Array.from(prompt.hanzi).length === 1 && isMultiReading(prompt.pinyin) ? <MultiReadingSpeakers spoken={prompt.hanzi} reading={prompt.pinyin} variant="header" textClassName="pinyin flash-pinyin" onError={message => setAudioError(Boolean(message))}/> : <><span className="pinyin flash-pinyin">{prompt.pinyin}</span><Button variant="ghost" size="icon" disabled={!audioAvailable} className={`tile-speaker${audioAvailable ? '' : ' audio-tts-only'}`} aria-label="Listen to prompt" title="Listen to pronunciation" onClick={async () => setAudioError(Boolean(audioMessage(await playPronunciation(request, preferences.slow))))}><AudioPlaybackIcon text={request.text} reading={request.reading}/></Button></>}</div>
-      <p className="drawing-meaning"><MeaningText text={prompt.meaning}/></p>
+      <p className="drawing-meaning"><MeaningText text={prompt.meaning} hideHanzi/></p>
       {audioError && <p className="meaning-missing" role="status">Audio isn’t available in this browser.</p>}
     </div>
     {/* The meta row and the canvas share one column so Show guide and the stroke count line up with the square's edges. */}

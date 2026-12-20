@@ -1,5 +1,5 @@
 import { Link } from '@tanstack/react-router';
-import { MeaningText } from './meaning-text';
+import { MeaningText, useMeaningHanziHidden } from './meaning-text';
 import { libraryEntries } from '@/lib/character-library';
 import type { MeaningPart } from '@/lib/meaning-pointers';
 
@@ -14,8 +14,9 @@ import type { MeaningPart } from '@/lib/meaning-pointers';
 // interactive content). PointedMeaning is the
 // single-line heading.
 export function PointedParts({ parts, plain = false, qualifierPills = true, stackExamples = false, notes = stackExamples }: { parts: MeaningPart[]; plain?: boolean; qualifierPills?: boolean; stackExamples?: boolean; /** Grey upright explanations (reading/meaning forms and List rows). */ notes?: boolean }) {
+  const hidden = useMeaningHanziHidden();
   return <>{parts.map((part, index) => {
-    const target = part.related ? libraryEntries('Characters').find(entry => entry.hanzi === part.related) : undefined;
+    const target = !hidden && part.related ? libraryEntries('Characters').find(entry => entry.hanzi === part.related) : undefined;
     return <span key={index}>
       {index > 0 && '; '}
       <MeaningText text={part.text} qualifierPills={qualifierPills} stackExamples={stackExamples} notes={notes}/>

@@ -1,9 +1,16 @@
 import { vocabularyData } from '@/lib/data-contract';
 import { parsePinyin, toneMark } from '@/lib/pinyin-guide';
 import { MeaningReading } from './meaning-reading';
-import { Fragment } from 'react';
+import { createContext, Fragment, useContext } from 'react';
 import { isCantoneseUsage, pronunciationNote } from '@/lib/translation-senses';
 import { meaningSegments } from '@/lib/meaning-presentation';
+
+/** Recall/Drawing scope: mask written references before parsing them, so neither
+ * visible translations nor inline reference speakers expose the hidden answer.
+ * Source records and ordinary Trace/Usage rendering stay untouched. */
+export const MeaningHanziHidden = createContext(false);
+export const useMeaningHanziHidden = () => useContext(MeaningHanziHidden);
+export const maskMeaningHanzi = (text: string) => text.replace(/[\p{Script=Han}\uFE00-\uFE0F\u{E0100}-\u{E01EF}]+/gu, '…');
 
 /** Display-only conversion of explicit dictionary pinyin (numbered or tone-marked).
  * Context retains the written reference across italic splits; it never supplies a reading. */
@@ -133,8 +140,10 @@ export function trimTranslationPeriod(text: string): string {
  * bracket pair. Without it (cards, details, hints) prose stays italic as recorded.
  * Either way the label/prose decision is the same shared policy; only the ink differs.
  */
-export function MeaningText({ text, sentence = false, qualifierPills = true, stackExamples = false, notes = stackExamples }: { text: string; sentence?: boolean; qualifierPills?: boolean | 'senses'; /** Grey upright explanations, as in reading forms, meaning forms and List rows. */ notes?: boolean; /** Readings forms retain stacked dictionary examples and grey explanatory notes. */ stackExamples?: boolean }) {
-  const displayed = sentence ? text : trimTranslationPeriod(text);
+export function MeaningText({ text, hideHanzi = false, sentence = false, qualifierPills = true, stackExamples = false, notes = stackExamples }: { text: string; hideHanzi?: boolean; sentence?: boolean; qualifierPills?: boolean | 'senses'; /** Grey upright explanations, as in reading forms, meaning forms and List rows. */ notes?: boolean; /** Readings forms retain stacked dictionary examples and grey explanatory notes. */ stackExamples?: boolean }) {
+  const hidden = useMeaningHanziHidden() || hideHanzi;
+  const safeText = hidden ? maskMeaningHanzi(text) : text;
+  const displayed = sentence ? safeText : trimTranslationPeriod(safeText);
   // Recognise the complete reference before label/prose segmentation splits its pinyin
   // parentheses away from the Hanzi and quoted translation (e.g. 子 → 椅子).
   const completeExample = stackExamples && !sentence ? stackedDictionaryExamples(displayed) : null;

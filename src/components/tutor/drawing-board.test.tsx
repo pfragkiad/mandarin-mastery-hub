@@ -23,6 +23,12 @@ it('starts with hidden character and outline, hints after three misses and never
   expect(fake.quiz.mock.calls[0]?.[0]).toMatchObject({ showHintAfterMisses: 3, markStrokeCorrectAfterMisses: false });
   expect(fake.showCharacter).not.toHaveBeenCalled();
 });
+it('hides Hanzi inside the drawing translation without losing the English clue', async () => {
+  render(<DrawingBoard entry={{ ...entry, meaning: 'one (一、壹)' }} onFinish={vi.fn()}/>);
+  await waitFor(() => expect(fake.quiz).toHaveBeenCalledTimes(1));
+  expect(screen.getByText('one')).toBeTruthy();
+  expect(screen.queryByText(/一、壹/)).toBeNull();
+});
 it('quizzes only the selected word character, not the whole word', async () => {
   const word = { id: 'hello', hanzi: '你好', pinyin: 'nǐ hǎo', meaning: 'hello', collection: 'Greetings', level: 'HSK 1', type: '', sentence: '', translation: '' };
   render(<DrawingBoard entry={{ ...entry, id: word.id, hanzi: '好', word, characterIndex: 1 }} onFinish={vi.fn()}/>);
