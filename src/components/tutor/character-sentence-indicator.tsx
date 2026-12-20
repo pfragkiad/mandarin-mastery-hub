@@ -1,12 +1,14 @@
 import { useEffect, useState } from 'react';
 import { Quote } from 'lucide-react';
 import { loadCharacterSentenceAvailability } from '@/lib/character-tatoeba-examples';
-import { CardSourceAction, type CardSourceDestination } from './record-card-footer';
+import { CardSourceAction, CardSourceUnavailable, type CardSourceDestination } from './record-card-footer';
 
 /** Exact-card sentence availability from a small lazy index. Sentence bodies and
  * review details load only when a character detail card needs the fallback.
+ * With `unavailableLabel` the card keeps the slot and crosses the quote out once the index
+ * has answered "no phrases"; nothing shows while the lookup is still running.
  */
-export function CharacterSentenceIndicator({ recordId, destination, hanzi }: { recordId: string; destination?: CardSourceDestination; hanzi?: string }) {
+export function CharacterSentenceIndicator({ recordId, destination, hanzi, unavailableLabel }: { recordId: string; destination?: CardSourceDestination; hanzi?: string; unavailableLabel?: string | undefined }) {
   const [loaded, setLoaded] = useState<{ recordId: string; available: boolean } | null>(null);
   useEffect(() => {
     let cancelled = false;
@@ -15,7 +17,8 @@ export function CharacterSentenceIndicator({ recordId, destination, hanzi }: { r
     });
     return () => { cancelled = true; };
   }, [recordId]);
-  return loaded?.recordId === recordId && loaded.available
+  if (loaded?.recordId !== recordId) return null;
+  return loaded.available
     ? destination ? <CardSourceAction destination={destination} label={`Open phrases for ${hanzi ?? recordId}`}><Quote className="catalog-source-icon" aria-hidden="true"/></CardSourceAction> : <span title="In a phrase available"><Quote className="catalog-source-icon" aria-label="In a phrase available"/></span>
-    : null;
+    : unavailableLabel ? <CardSourceUnavailable label={unavailableLabel} text="Phrases"><Quote className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable> : null;
 }

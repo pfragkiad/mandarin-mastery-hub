@@ -81,6 +81,16 @@ describe('Sound card "In a character" reading lines', () => {
     expect(rows[0]?.querySelector('button[aria-label="Listen to character 包"]')).not.toBeNull();
   });
 
+  it('carries the shared bookmark for the exact record each card shows', () => {
+    const { container } = renderCard();
+    const cards = container.querySelectorAll('.pinyin-characters .glyph-parent-card');
+    expect(cards.length).toBeGreaterThan(0);
+    // One bookmark per card, in the card's own header band, naming the exact record.
+    const marks = container.querySelectorAll('.pinyin-characters .small-card-bookmark');
+    expect(marks.length).toBe(cards.length);
+    expect([...marks].map(mark => mark.getAttribute('aria-label'))).toEqual(['Bookmark 包', 'Bookmark 剥']);
+  });
+
   it('shows only the reading this sound card is about for a multi-reading record', () => {
     const { container } = renderCard();
     const text = [...container.querySelectorAll('.pinyin-characters .glyph-usage-facts-row')].map(row => row.textContent).join(' ');

@@ -2,6 +2,19 @@ import { describe, expect, it } from 'vitest';
 import { buildPracticePages } from './practice-layout';
 
 describe('practice sheet pagination', () => {
+  it('uses eleven single-character rows on shorter Letter paper', () => {
+    expect(buildPracticePages([{ text: '一' }], 1, {}, 'Letter')[0]?.blocks).toEqual([
+      { kind: 'character', token: { text: '一' }, rows: 11 },
+    ]);
+  });
+  it('repaginates Letter without losing any practice blocks', () => {
+    const tokens = Array.from('一二三四五').map(text => ({ text }));
+    const a4 = buildPracticePages(tokens, 1);
+    const letter = buildPracticePages(tokens, 1, {}, 'Letter');
+    expect(a4).toHaveLength(1);
+    expect(letter).toHaveLength(2);
+    expect(letter.flatMap(page => page.blocks)).toEqual(a4.flatMap(page => page.blocks));
+  });
   it('fits twelve lines with the compact name and date header', () => {
     expect(buildPracticePages([{ text: '一' }], 1)).toEqual([
       { blocks: [{ kind: 'character', token: { text: '一' }, rows: 12 }] },

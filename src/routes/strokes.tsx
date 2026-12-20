@@ -1,18 +1,14 @@
 import { createFileRoute } from '@tanstack/react-router';
-import { StrokesPage } from '@/components/tutor/writing-practice';
-import { StrokePractice } from '@/components/tutor/stroke-practice';
 import { practiceMode, type PracticeMode } from '@/lib/practice-mode';
 import { pageHead } from '@/lib/mandarin';
 import { DetailSheet } from '@/components/tutor/detail-sheet';
 import { focusEntryCard, originLabel, practiceOrigin } from '@/lib/practice-return';
 import { useEffect, useState } from 'react';
-import { loadPracticeGrid, practiceGridIndex, practiceGridReturn, practiceGridSearch, type PracticeGrid } from '@/lib/practice-grid';
-import { focusRecordCard } from '@/lib/selection-scroll';
-import { useRecordGridAction } from '@/components/tutor/record-grid-action';
 import { useWorkspace } from '@/components/tutor/workspace';
 import { libraryDestination } from '@/lib/character-library';
 import { isVocabularyLoaded, vocabularyKind } from '@/lib/mandarin';
 import { libraryEntries } from '@/lib/character-library';
+import { loadIdioms } from '@/lib/idioms';
 export const Route = createFileRoute('/strokes')({ validateSearch: (search: Record<string, unknown>): { grouping?: string; mode?: PracticeMode; character?: string; focus?: number; stroke?: string; family?: number; variant?: string; grid?: string; record?: string } => { const focus = Number(search['focus']); return { ...(typeof search['grid'] === 'string' ? { grid: search['grid'] } : {}), ...(typeof search['record'] === 'string' ? { record: search['record'] } : {}), ...(search['grouping'] === 'make-me-a-hanzi' ? { grouping: 'make-me-a-hanzi' } : {}), mode: practiceMode(search['mode']), ...(Number.isInteger(Number(search['family'])) && Number(search['family']) >= 1 && Number(search['family']) <= 214 ? { family: Number(search['family']) } : {}), ...(typeof search['variant'] === 'string' ? { variant: search['variant'] } : {}), ...(typeof search['stroke'] === 'string' && search['stroke'] ? { stroke: search['stroke'] } : {}), ...(typeof search['character'] === 'string' && search['character'] ? { character: search['character'] } : {}), ...(Number.isInteger(focus) && focus > 0 ? { focus } : {}) }; }, head: () => pageHead('Writing practice', 'Watch authentic Chinese stroke order and practice writing Mandarin characters one stroke at a time.'), component: StrokesRoute });
 /** Writing remains URL-addressable, but uses the shared resizable detail window.
  * Mode/focus changes retain this mounted window and writer; Close returns to the
@@ -28,7 +24,7 @@ function StrokesRoute() {
   // - one character → its exact catalogue record (libraryDestination);
   // - several characters → the vocabulary record with exactly this headword.
   // `undefined` = still loading the data that decides; `null` = no library record (a lesson
-  // word outside the vocabulary, a stroke symbol outside the library): the standalone window stays.
+  // word outside the vocabulary, a stroke symbol outside the library): no writing window, only a note.
   const single = character ? Array.from(character).length === 1 : false;
   const glyphTarget = (() => {
     if (!stroke && !character) return null;
@@ -46,77 +42,53 @@ function StrokesRoute() {
   const needsWord = glyphTarget === null && Boolean(character) && !stroke;
   useEffect(() => { if (needsWord) ensureVocabulary?.(); }, [needsWord, ensureVocabulary]);
   const word = needsWord ? items.find(w => w.hanzi === character && vocabularyKind(w) === 'word') ?? (single ? undefined : items.find(w => w.hanzi === character)) : undefined;
-  const waiting = glyphTarget === undefined || (needsWord && !word && !isVocabularyLoaded());
+  // Idioms live in their own lazily loaded dataset, not in the workspace vocabulary, so a
+  // headword the vocabulary does not hold is looked up there by its exact Simplified or
+  // recorded Traditional form before the standalone window is ever considered.
+  // `undefined` = still loading; `null` = not an idiom either.
+  const needsIdiom = needsWord && !word && !single && isVocabularyLoaded();
+  const [idiom, setIdiom] = useState<{ text: string; id: string; traditional: boolean } | null | undefined>(undefined);
+  useEffect(() => {
+    if (!needsIdiom || !character) return;
+    let cancelled = false;
+    void loadIdioms().then(({ words }) => {
+      if (cancelled) return;
+      const exact = words.find(w => w.hanzi === character);
+      const traditional = exact ? undefined : words.find(w => w.idiomMeta?.traditional === character);
+      const hit = exact ?? traditional;
+      setIdiom(hit ? { text: character, id: hit.id, traditional: !exact } : null);
+    }).catch(() => { if (!cancelled) setIdiom(null); });
+    return () => { cancelled = true; };
+  }, [needsIdiom, character]);
+  const idiomHit = needsIdiom && idiom && idiom.text === character ? idiom : undefined;
+  const idiomPending = needsIdiom && (idiom === undefined || (idiom !== null && idiom.text !== character));
+  const waiting = glyphTarget === undefined || (needsWord && !word && !isVocabularyLoaded()) || idiomPending;
   const recall = mode === 'recall' ? { mode: 'recall' as const } : {};
-  const resolved = Boolean(glyphTarget || word);
+  const resolved = Boolean(glyphTarget || word || idiomHit);
   useEffect(() => {
     if (glyphTarget) void navigate({ to: '/characters', search: { tab: glyphTarget.tab, id: glyphTarget.id, ...(glyphTarget.variant ? { variant: glyphTarget.variant } : {}), ...(glyphTarget.page ? { page: glyphTarget.page } : {}), card: 'practice', ...recall }, replace: true, resetScroll: false });
     else if (word) void navigate({ to: '/vocabulary', search: { tab: vocabularyKind(word), word: word.id, card: 'practice', ...recall, ...(focus ? { focus } : {}) }, replace: true, resetScroll: false });
-  }, [glyphTarget?.id, word?.id, vocabularyVersion]); // eslint-disable-line react-hooks/exhaustive-deps
+    else if (idiomHit) void navigate({ to: '/vocabulary', search: { tab: 'idiom', word: idiomHit.id, card: 'practice', ...recall, ...(idiomHit.traditional ? { form: 'traditional' as const } : {}), ...(focus ? { focus } : {}) }, replace: true, resetScroll: false });
+  }, [glyphTarget?.id, word?.id, idiomHit?.id, vocabularyVersion]); // eslint-disable-line react-hooks/exhaustive-deps
   if (waiting || resolved) return null;
-  return <StandalonePractice/>;
+  return <NoRecordPractice/>;
 }
-/** The separate practice window, kept for what has no record card: single strokes and
- *  words or characters that are not library records. */
-function StandalonePractice() {
-  const { character, focus, stroke, family, variant, mode, grouping, grid, record } = Route.useSearch();
+/** Trace and Recall exist only inside a record's own detail card (owner rule). Text with no
+ *  library record (a lesson word outside the vocabulary, a symbol outside the catalogue, a
+ *  bare /strokes URL) therefore gets no writing window at all: the shared detail sheet shows
+ *  one absent-record note, and Close returns to the page the link was followed from. */
+function NoRecordPractice() {
+  const { character, stroke } = Route.useSearch();
   const navigate = Route.useNavigate();
-  const onModeChange = (mode: PracticeMode) => { void navigate({ search: previous => ({ ...previous, mode }), resetScroll: false }); };
-  const onGroupingSourceChange = (grouping: string) => { void navigate({ search: previous => ({ ...previous, grouping }), resetScroll: false }); };
-  const [pool, setPool] = useState<PracticeGrid | null>(null);
-  useEffect(() => { setPool(grid ? loadPracticeGrid(grid) : null); }, [grid]);
-  const index = practiceGridIndex(pool, record);
-  const step = (offset: number) => {
-    const target = pool?.records[index + offset];
-    if (!target || !grid || index < 0) return;
-    void navigate({ search: { ...practiceGridSearch(target, grid, mode ?? 'trace'), ...(grouping ? { grouping } : {}) }, resetScroll: false });
-  };
-  const glyph = stroke ?? character ?? '我';
-  // Back's origin: the grid this practice was opened from, or the page remembered just
-  // before Practice (Start, a game, a lesson). Named by section, never guessed from the glyph.
-  const originHref = pool && index >= 0 && record ? practiceGridReturn(pool, index) : practiceOrigin();
-  // Close performs its own navigation; Back uses browser history. Both then run the
-  // same deferred reveal/focus restoration for the exact originating grid card.
-  const restoreGridCard = () => {
-    if (pool && index >= 0 && record) focusRecordCard(record);
-    else focusEntryCard();
-  };
+  const glyph = stroke ?? character ?? '';
+  const originHref = practiceOrigin();
   const close = () => {
-    if (pool && index >= 0 && record) {
-      void navigate({ href: practiceGridReturn(pool, index) }); restoreGridCard(); return;
-    }
-    const origin = practiceOrigin();
-    if (origin) { void navigate({ href: origin }); restoreGridCard(); }
+    if (originHref) { void navigate({ href: originHref }); focusEntryCard(); }
     else void navigate({ to: '/characters' });
   };
-  // The shared grid shortcut reveals the card this practice was opened from: the pool's
-  // exact record, or the entry card remembered just before Practice. With no origin at
-  // all (a direct URL) there is no card to reveal, so the shortcut stays absent.
-  // Practice opened from a non-library page (Flashcards, a game, a lesson): the grid shortcut
-  // still targets the practised record's own library card — the exact word with this hanzi,
-  // else the exact catalogue glyph — never the originating page.
-  const { items, preferences } = useWorkspace();
-  const fromLibrary = originHref ? ['/characters', '/vocabulary'].includes(new URL(originHref, 'http://x').pathname) : false;
-  const libraryTarget = (() => {
-    if (fromLibrary || stroke || !character) return undefined;
-    const word = items.find(w => w.hanzi === character && vocabularyKind(w) === 'word') ?? items.find(w => w.hanzi === character);
-    if (word) { const tab = vocabularyKind(word); return { title: glyph, library: tab === 'phrase' ? 'Phrases' : tab === 'idiom' ? 'Idioms' : 'Words', href: `/vocabulary?tab=${tab}&show=${encodeURIComponent(word.id)}` }; }
-    const hit = libraryDestination(character, preferences.includeTraditional);
-    return hit ? { title: glyph, library: hit.tab, recordId: hit.id, href: `/characters?tab=${encodeURIComponent(hit.tab)}${hit.page ? `&page=${hit.page}` : ''}` } : undefined;
-  })();
-  const gridShortcut = useRecordGridAction(
-    pool && index >= 0 && record ? { title: glyph, library: originLabel(originHref), recordId: record, href: practiceGridReturn(pool, index) }
-      : libraryTarget ? libraryTarget
-      : originHref ? { title: glyph, library: originLabel(originHref), href: originHref, reveal: focusEntryCard }
-        : undefined);
-  return <DetailSheet open title={`Writing practice ${glyph}`} label={mode === 'recall' ? 'Recall' : `Practice (${glyph})`} gridAction={gridShortcut} onBack={restoreGridCard} onClose={close}
-    listNavigation={index >= 0} position={index} total={pool?.records.length ?? 0}
-    {...(originHref ? { origin: { label: originLabel(originHref) } } : {})}
-    previousLabel={index > 0 ? pool?.records[index - 1]?.hanzi : undefined}
-    nextLabel={index >= 0 ? pool?.records[index + 1]?.hanzi : undefined}
-    onPrevious={index > 0 ? () => step(-1) : undefined}
-    onNext={pool && index >= 0 && index < pool.records.length - 1 ? () => step(1) : undefined}>
-    {stroke ? <StrokePractice key={stroke} glyph={stroke} mode={mode} onModeChange={onModeChange}/>
-      : <StrokesPage key={character ?? '我'} groupingSource={grouping ?? 'make-me-a-hanzi'} onGroupingSourceChange={onGroupingSourceChange} initialCharacter={character ?? '我'} focus={focus ?? 0} family={family} variant={variant} mode={mode} onModeChange={onModeChange}/>}
+  return <DetailSheet open title={glyph ? `No card for ${glyph}` : 'No card'} label="Writing practice" onBack={focusEntryCard} onClose={close}
+    listNavigation={false} position={0} total={0}
+    {...(originHref ? { origin: { label: originLabel(originHref) } } : {})}>
+    <p role="status" className="library-note">{glyph ? <><span lang="zh-CN">{glyph}</span> has no card in Glyphs or Vocabulary, so there is nothing to trace or recall here.</> : 'Open a card in Glyphs or Vocabulary to trace or recall it.'}</p>
   </DetailSheet>;
 }

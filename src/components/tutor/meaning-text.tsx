@@ -28,6 +28,17 @@ export function meaningReadings(text: string, preceding = ''): Array<{ text: str
   return parts;
 }
 
+/** Hint word headers already speak this exact reading. Hide only a standalone
+ * duplicate pronunciation token; other readings and named Hanzi references stay.
+ * This is display-only: recorded translations and meaning counts remain intact. */
+export function withoutRepeatedMeaningReading(text: string, reading: string): string {
+  const expected = meaningReadings(`(${reading})`).find(piece => piece.reading)?.reading;
+  if (!expected) return text;
+  return meaningReadings(text).map(piece =>
+    piece.reading === expected && !piece.glyph ? '' : piece.text,
+  ).join('').trim();
+}
+
 type DictionaryExample = { hanzi: string; reading: string; spoken: string; translation: string };
 
 /** Recognise CC-CEDICT's explicit `as in 汉字 (pinyin) "translation" or …` examples.
@@ -60,6 +71,14 @@ export function stackedDictionaryExamples(text: string): { lead: string; example
   }
   const tail = text.slice(end);
   return /^\s*\)?$/.test(tail) ? { lead: text.slice(0, first.index), examples, tail } : null;
+}
+
+/** Shared structured example presentation; the source reading owns its independent audio. */
+function DictionaryExamples({ value }: { value: NonNullable<ReturnType<typeof stackedDictionaryExamples>> }) {
+  return <span className="dictionary-example-sense"><span className="dictionary-example-lead"><MeaningText text={value.tail.trim() === ')' ? value.lead.replace(/^[（(]/u, '') : value.lead} notes/></span><span className="dictionary-example-list">{value.examples.map(example => <span className="dictionary-example" key={`${example.hanzi}-${example.reading}`}>
+    <span className="dictionary-example-heading"><span lang="zh-CN" className="dictionary-example-hanzi">{example.hanzi}</span><MeaningReading reading={example.reading} glyph={example.spoken} stacked bare/></span>
+    <span lang="en" className="dictionary-example-translation">{example.translation}</span>
+  </span>)}</span></span>;
 }
 
 /** Compatibility splitter backed by the policy used by the renderer and audit. */
@@ -109,16 +128,22 @@ export function trimTranslationPeriod(text: string): string {
  * become pills even after lexical text; explanatory grammar stays italic with or without
  * parentheses. Surrounding translations remain upright and keep their recorded text.
  * `sentence` keeps a full-sentence translation (example sentences) exactly as recorded.
+ * `notes` selects the reading/meaning-form prose style shared with List rows: an
+ * explanation is grey and upright, and a standalone bracketed note drops only its outer
+ * bracket pair. Without it (cards, details, hints) prose stays italic as recorded.
+ * Either way the label/prose decision is the same shared policy; only the ink differs.
  */
-export function MeaningText({ text, sentence = false, qualifierPills = true, stackExamples = false }: { text: string; sentence?: boolean; qualifierPills?: boolean | 'senses'; /** Readings forms retain stacked dictionary examples and grey explanatory notes. */ stackExamples?: boolean }) {
-  const parts = meaningSegments(sentence ? text : trimTranslationPeriod(text), sentence);
+export function MeaningText({ text, sentence = false, qualifierPills = true, stackExamples = false, notes = stackExamples }: { text: string; sentence?: boolean; qualifierPills?: boolean | 'senses'; /** Grey upright explanations, as in reading forms, meaning forms and List rows. */ notes?: boolean; /** Readings forms retain stacked dictionary examples and grey explanatory notes. */ stackExamples?: boolean }) {
+  const displayed = sentence ? text : trimTranslationPeriod(text);
+  // Recognise the complete reference before label/prose segmentation splits its pinyin
+  // parentheses away from the Hanzi and quoted translation (e.g. 子 → 椅子).
+  const completeExample = stackExamples && !sentence ? stackedDictionaryExamples(displayed) : null;
+  if (completeExample) return <DictionaryExamples value={completeExample}/>;
+  const parts = meaningSegments(displayed, sentence);
   return <>{parts.map((segment, index) => {
     const part = segment.text;
     const stacked = stackExamples ? stackedDictionaryExamples(part) : null;
-    if (stacked) return <span key={index} className="dictionary-example-sense"><span className="dictionary-example-lead">{stacked.lead.replace(/^[（(]/u, '')}</span><span className="dictionary-example-list">{stacked.examples.map(example => <span className="dictionary-example" key={`${example.hanzi}-${example.reading}`}>
-      <span className="dictionary-example-heading"><span lang="zh-CN" className="dictionary-example-hanzi">{example.hanzi}</span><MeaningReading reading={example.reading} glyph={example.spoken} stacked bare/></span>
-      <span lang="en" className="dictionary-example-translation">{example.translation}</span>
-    </span>)}</span></span>;
+    if (stacked) return <DictionaryExamples key={index} value={stacked}/>;
     // Recorded pronunciation notes keep their separate audio-capable presentation.
     // Categories inside an explanatory outer bracket never escape that context.
     const pronunciation = !sentence && qualifierPills && segment.reason !== 'unbalanced parentheses' ? pronunciationNote(part) : null;
@@ -130,12 +155,16 @@ export function MeaningText({ text, sentence = false, qualifierPills = true, sta
     const label = qualifier === 'Taiwan reading' ? 'Taiwan' : cantonese ? 'Cantonese' : qualifier ?? part;
     // Readings-form notes keep their source text but drop only the outer bracket pair.
     // Translation-internal parentheses are ordinary translation text and stay untouched.
-    const note = stackExamples && qualifier === null && /^[（(].*[）)]$/su.test(part.trim()) ? part.trim().slice(1, -1) : null;
+    const proseNotes = notes || stackExamples;
+    const note = proseNotes && !sentence && qualifier === null && /^[（(].*[）)]$/su.test(part.trim()) ? part.trim().slice(1, -1) : null;
     const content = meaningReadings(note ?? label, parts.slice(0, index).map(part => part.text).join('')).map((piece, i) => piece.reading
-      ? <MeaningReading key={i} reading={piece.reading} glyph={piece.glyph ?? ''} bare={stackExamples || qualifier !== null}/>
+      ? <MeaningReading key={i} reading={piece.reading} glyph={piece.glyph ?? ''} bare={proseNotes || qualifier !== null}/>
       : piece.text);
     if (qualifier !== null) return <span key={index} className={`word-hsk-id phrase-style-pill translation-qualifier${regional ? ' translation-region' : ''}${cantonese ? ' translation-cantonese' : ''}`}>{content}</span>;
     if (note !== null) return <span key={index} className="meaning-parenthetical">{content}</span>;
+    // An unbracketed explanation ("structural particle marking an adverbial") is the same
+    // kind of prose as a bracketed one, so it shares that grey note ink in these forms.
+    if (proseNotes && !sentence && segment.style === 'prose') return <span key={index} className="meaning-parenthetical">{content}</span>;
     return segment.style === 'prose' || segment.style === 'pill'
       ? <em key={index} className="italic">{content}</em>
       : <Fragment key={index}>{content}</Fragment>;

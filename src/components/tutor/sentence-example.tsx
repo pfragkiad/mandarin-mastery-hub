@@ -16,6 +16,7 @@ import { SourceInfo } from './source-info';
 import { SentenceStylePill } from './word-identity-pills';
 import { learnerNote } from '@/lib/learner-note';
 import { CopyHanzi } from './copy-hanzi';
+import { useSmallCardList } from './small-card-layout';
 
 /**
  * One recorded example sentence: pinyin line with its speaker, the hanzi line
@@ -40,6 +41,7 @@ import { CopyHanzi } from './copy-hanzi';
  */
 export function SentenceExample({ sentence, pinyin, translation, note, heading = 'IN A PHRASE', onNavigate, audioRequest, sourceDetails, identity, smallCard = false, smallCardLayout = 'stacked' }: { sentence: string; pinyin?: string | undefined; translation?: string; note?: string | null | undefined; heading?: string; onNavigate?: () => void; audioRequest?: AudioRequest; sourceDetails?: ReactNode; identity?: ReactNode; smallCard?: boolean; smallCardLayout?: 'stacked' | 'side' }) {
   const { preferences } = useWorkspace();
+  const list = useSmallCardList();
   const hints = useLessonHints();
   // Pairing state: the index of the hovered/focused pair, or null. Both sides
   // (character and syllable) set and clear it, so leaving either removes the border.
@@ -134,9 +136,9 @@ export function SentenceExample({ sentence, pinyin, translation, note, heading =
   // from alignSentenceEnding; the recorded text is never rewritten.
   const translated = translation ? (pinyin ? alignSentenceEnding(pinyin, translation) : translation) : undefined;
 
-  // Phrase cards always stack; idioms use natural side-by-side wrapping. Neither
-  // layout probes text sizes on hover, resize or scroll; CSS owns variable heights.
-  if (smallCard) return <div className={`glyph-usage-reference detail-example-reference sentence detail-sentence-example sentence-layout-${smallCardLayout}`}>
+  // Every List sentence uses the idiom's natural side-by-side wrapping. Grid keeps
+  // its supplied layout; neither mode measures text on hover, resize or scroll.
+  if (smallCard) return <div className={`glyph-usage-reference detail-example-reference sentence detail-sentence-example sentence-layout-${list ? 'side' : smallCardLayout}`}>
     {/* One copy stamp for the whole example: it copies the exact Hanzi shown in the box. */}
     <div className="sentence-hanzi-row sentence-example-glyphs"><p className="sentence-hanzi" lang="zh-CN">{glyphs}</p><CopyHanzi text={sentence}/></div>
     <span className="sentence-reading glyph-usage-facts">

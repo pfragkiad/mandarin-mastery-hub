@@ -3,7 +3,7 @@ import { glyphRadicalLinks } from '@/lib/glyph-presentation';
 import { Link } from '@tanstack/react-router';
 import { Puzzle, ScrollText } from 'lucide-react';
 import { libraryEntries, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
-import { characterWords, glyphUsage, glyphParentCharacters, glyphParentCharactersGSource, radicalParentCharacters, hasDeclaredRadical } from '@/lib/glyph-usage';
+import { characterWords, glyphUsage, glyphParentCharacters, glyphParentCharactersGSource, glyphParentComponents, radicalParentCharacters, hasDeclaredRadical } from '@/lib/glyph-usage';
 import { idiomsForCharacter, loadIdioms } from '@/lib/idioms';
 import type { Word } from '@/lib/mandarin';
 import { useWorkspace } from './workspace';
@@ -161,9 +161,11 @@ export function GlyphUsageExamples({ entry, kind, familyGlyph }: { entry: Librar
   const [componentParents, setComponentParents] = useState<LibraryEntry[] | null>(null);
   useEffect(() => {
     setComponentParents(null);
-    if (kind !== 'Radicals') return;
+    if (kind !== 'Radicals' && kind !== 'Components') return;
     let cancelled = false;
-    void radicalComponentExamples(entry, libraryEntries('Components'), catalog.componentRadicals, preferences.includeTraditional, familyGlyph)
+    void (kind === 'Components'
+      ? glyphParentComponents(entry, libraryEntries('Components'), preferences.includeTraditional)
+      : radicalComponentExamples(entry, libraryEntries('Components'), catalog.componentRadicals, preferences.includeTraditional, familyGlyph))
       .then(rows => { if (!cancelled) setComponentParents(rows); });
     return () => { cancelled = true; };
   }, [entry, kind, preferences.includeTraditional, catalogVersion, familyGlyph]);
@@ -196,15 +198,15 @@ export function GlyphUsageExamples({ entry, kind, familyGlyph }: { entry: Librar
       return <CharacterSmallCard key={key} entry={parent} partners={forms.slice(1)} kind={targetKind} sameLabel={same ? `Same as ${kind === 'Components' ? 'component' : kind === 'Radicals' ? 'radical' : 'character'}` : undefined}/>;
     })}/></SentenceHints>; };
   const characterSection = kind === 'Characters' || kind === 'Components' || kind === 'Radicals'
-    ? <ExampleSection id="character" label="In a character" icon={Puzzle} hint={kind === 'Radicals' ? 'Characters whose Radical metadata names this radical. Merely containing its shape as a component does not qualify; variant forms show only matching forms.' : kind === 'Components' ? 'Characters containing this component in either recorded graphical decomposition. An existing character with the same form is shown first.' : 'Characters containing this form in the recorded BabelStone decomposition, excluding those already listed for the same-form Component record.'} available={kind !== 'Characters' || (loadedParents !== null && parents.length > 0)} emphasized={kind === 'Characters'} count={loadedParents === null ? undefined : parents.length}>
+    ? <ExampleSection id="character" label="In a character" icon={Puzzle} hint={kind === 'Radicals' ? 'Characters filed under this radical in dictionaries. Characters that only contain its shape are not included; a variant form shows only the characters written with that form.' : kind === 'Components' ? 'Characters that contain this component. A character with the same shape is shown first.' : 'Characters that contain this exact form, apart from those already listed on its Component card.'} available={kind !== 'Characters' || (loadedParents !== null && parents.length > 0)} emphasized={kind === 'Characters'} count={loadedParents === null ? undefined : parents.length}>
         {loadedParents === null ? <SectionPlaceholder heading={null} label="In a character" shape="tiles"/> : parentGrid(parents, 'Characters')}
       </ExampleSection>
     : null;
   if (kind === 'Components' || kind === 'Radicals') return <>
     {characterSection}
-    {kind === 'Radicals' && <ExampleSection id="component" label="In a component" icon={sectionIcons.Components} hint="Components whose Radical metadata names this radical. Merely containing its shape in a decomposition does not qualify; variant forms show only matching forms." count={componentParents === null ? undefined : componentParents.length}>
+    <ExampleSection id="component" label="In a component" icon={sectionIcons.Components} hint={kind === 'Components' ? 'Components that contain exactly this form. Look-alike shapes are not included.' : 'Components filed under this radical in dictionaries. Components that only contain its shape are not included; a variant form shows only the components written with that form.'} count={componentParents === null ? undefined : componentParents.length}>
       {componentParents === null ? <SectionPlaceholder heading={null} label="In a component" shape="tiles"/> : parentGrid(componentParents, 'Components')}
-    </ExampleSection>}
+    </ExampleSection>
   </>;
   // Register actual content separately from loading, so the shared detail drawer can
   // hide word/phrase tabs only after both exact sources settle empty. External search

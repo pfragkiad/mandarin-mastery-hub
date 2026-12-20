@@ -1,3 +1,4 @@
+import { HintPill } from './click-hint';
 import { AudioPlaybackIcon } from './audio-playback-icon';
 import { practiceOrigin } from '@/lib/practice-return';
 import { alignDetailSection } from '@/lib/detail-section-scroll';
@@ -356,7 +357,9 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
       {hintGlyph
         ? <HintChar glyph={hintGlyph} className="stroke-progress-picture">{picture}<RepeatBadge repeat={word?.repeat}/></HintChar>
         : <span className="stroke-progress-picture" aria-hidden={onReveal ? undefined : true}>{onReveal ? <RecallRevealTarget multiCharacter={Boolean(word)} onReveal={onReveal}>{picture}<RepeatBadge repeat={word?.repeat}/></RecallRevealTarget> : <>{picture}<RepeatBadge repeat={word?.repeat}/></>}</span>}
-      {/* Word position and completion share the reading row; no rank on the draw card. */}
+      {/* Completion is a direct tile child so wrapping reading/pills cannot move its corner. */}
+      {resultHasSuccessTick(result) && <Check className="word-strip-done" aria-hidden="true"/>}
+      {/* Word position shares the reading row; no rank on the draw card. */}
       {/* Reading and speaker stay separate from the completed-stroke status below. */}
       {word ? <span className="stroke-progress-head">
         {word.reading && <span className="word-strip-reading">
@@ -364,14 +367,12 @@ function StrokeProgressTile({ strokes, groups, next, showStroke, word, ink, glyp
           {word.glyph && <GlyphReadingSpeaker spoken={word.glyph} reading={word.reading} variant="tile" onError={word.onError}/>}
         </span>}
         {identity}<TilePosition fact={fact}/>
-        {resultHasSuccessTick(result) && <Check className="word-strip-done" aria-hidden="true"/>}
       </span> : reading ? <span className="stroke-progress-head">
         <span className="word-strip-reading">{isMultiReading(reading.reading)
           ? <MultiReadingSpeakers spoken={reading.spoken} reading={reading.reading} variant="tile" textClassName="pinyin word-strip-pinyin" onError={reading.onError}/>
           : <><span className="pinyin word-strip-pinyin" aria-hidden="true">{reading.reading}</span><GlyphReadingSpeaker spoken={reading.spoken} reading={reading.reading} variant="tile" onError={reading.onError}/></>}</span>
         {identity}
-        {resultHasSuccessTick(result) && <Check className="word-strip-done" aria-hidden="true"/>}
-      </span> : <span className="stroke-progress-head">{identity}{resultHasSuccessTick(result) && <Check className="word-strip-done" aria-hidden="true"/>}</span>}
+      </span> : <span className="stroke-progress-head">{identity}</span>}
       {fact && <TileMeaning fact={fact}/>}
       {/* Narrow cards give the selector count its own row instead of squeezing the reading. */}
       {word && <span className="stroke-progress-position-row"><TilePosition fact={fact}/></span>}
@@ -1529,7 +1530,7 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus: request
     ? libraryEntries('Radicals').find(entry => entry.kangxiIndex === familyId)
     : libraryEntries(rankKind).find(entry => entry.hanzi === character);
   const practiceRank = usageOrder.loaded && rankEntry ? usageRank(rankEntry, rankKind, preferences.includeTraditional, kindRankSource(rankKind, preferences.rankSource)) : null;
-  const characterPills = <span className="practice-pills">{practiceRank != null && <UsageLabel rank={practiceRank} kind={rankKind} source={kindRankSource(rankKind, preferences.rankSource)} glyph={character} includeTraditional={preferences.includeTraditional} compact/>}{traditionalPill && !forms && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}{radId ? <span className="word-hsk-id" title="Official Kangxi radical index">Radical #{radId}</span> : <span className="practice-kind">{kindLabel}</span>}</span>;
+  const characterPills = <span className="practice-pills">{practiceRank != null && <UsageLabel rank={practiceRank} kind={rankKind} source={kindRankSource(rankKind, preferences.rankSource)} glyph={character} includeTraditional={preferences.includeTraditional} compact/>}{traditionalPill && !forms && <HintPill className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</HintPill>}{radId ? <HintPill className="word-hsk-id" title="Official Kangxi radical index">Radical #{radId}</HintPill> : <span className="practice-kind">{kindLabel}</span>}</span>;
   const wordPills = wordFact ? <span className="practice-pills"><WordIdentityPills word={wordFact}/></span> : undefined;
   const strip = wordChars.length > 1 ? (focusTile: ((word: ProgressTileWord) => ReactNode) | null) => <WordCharacterStrip characters={wordChars} repeats={repeats} focus={focus} hideGlyphs={recall} mode={mode} progress={wordProgress} onSelect={setCharacter} focusTile={focusTile} onError={message => setAudioError(Boolean(message))}/> : undefined;
   // Repeated characters (爸爸…): how often each distinct character occurs, for the "×2" badge.
@@ -1571,8 +1572,8 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus: request
         onResetAll={selected ? () => setWordProgress({}) : undefined}
         characterNav={selected && wordChars.length > 1 ? { hasPrev: focus > 0, hasNext: focus < wordChars.length - 1, onPrev: () => setCharacter(Math.max(0, focus - 1)), onNext: () => setCharacter(Math.min(wordChars.length - 1, focus + 1)) } : undefined}/>
     </section>;
-  })}</div> : <WritingPractice view={embedded?.view} etymology={embedded?.etymology ?? null} cardKey={embedded?.cardKey} decomposition={embedded ? embedded.decomposition : ownDecomposition} key={isWord ? focus : undefined} character={character} enrichment={showEnrichment ? enrichment : null} groupingSource={groupingSource} radicalSelection={radicalSelection} mode={mode} onModeChange={onModeChange} strip={strip} savedProgress={isWord ? wordProgress[focus] : undefined} onProgress={isWord ? progress => setWordProgress(prev => ({ ...prev, [focus]: progress })) : setSingleProgress} onResetAll={isWord ? () => setWordProgress({}) : undefined} characterNav={wordChars.length > 1 ? { hasPrev: focus > 0, hasNext: focus < wordChars.length - 1, onPrev: () => setCharacter(Math.max(0, focus - 1)), onNext: () => setCharacter(Math.min(wordChars.length - 1, focus + 1)) } : undefined} progressInk={isWord ? undefined : practiceInk} fact={isWord ? undefined : { identity: <>{traditionalPill && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}{radId && <RadicalPill number={radId} title="Sourced Kangxi radical identity"/>}</>, meaning: practiceMeaning || undefined, rank: practiceRank != null ? <UsageLabel rank={practiceRank} kind={rankKind} source={kindRankSource(rankKind, preferences.rankSource)} glyph={character} includeTraditional={preferences.includeTraditional} compact/> : undefined }} reading={!isWord && info.speech && info.reading ? { spoken: info.speech, reading: info.reading, onError: message => setAudioError(Boolean(message)) } : undefined}/>;
-  const printSheet = sheet && <PracticeSheet text={initialCharacter} pinyin={wordFact?.pinyin ?? info.reading} meaning={wordFact?.meaning ?? info.meaning} onClose={() => setSheet(false)}/>;
+  })}</div> : <WritingPractice view={embedded?.view} etymology={embedded?.etymology ?? null} cardKey={embedded?.cardKey} decomposition={embedded ? embedded.decomposition : ownDecomposition} key={isWord ? focus : undefined} character={character} enrichment={showEnrichment ? enrichment : null} groupingSource={groupingSource} radicalSelection={radicalSelection} mode={mode} onModeChange={onModeChange} strip={strip} savedProgress={isWord ? wordProgress[focus] : undefined} onProgress={isWord ? progress => setWordProgress(prev => ({ ...prev, [focus]: progress })) : setSingleProgress} onResetAll={isWord ? () => setWordProgress({}) : undefined} characterNav={wordChars.length > 1 ? { hasPrev: focus > 0, hasNext: focus < wordChars.length - 1, onPrev: () => setCharacter(Math.max(0, focus - 1)), onNext: () => setCharacter(Math.min(wordChars.length - 1, focus + 1)) } : undefined} progressInk={isWord ? undefined : practiceInk} fact={isWord ? undefined : { identity: <>{traditionalPill && <HintPill className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</HintPill>}{radId && <RadicalPill number={radId} title="Sourced Kangxi radical identity"/>}</>, meaning: practiceMeaning || undefined, rank: practiceRank != null ? <UsageLabel rank={practiceRank} kind={rankKind} source={kindRankSource(rankKind, preferences.rankSource)} glyph={character} includeTraditional={preferences.includeTraditional} compact/> : undefined }} reading={!isWord && info.speech && info.reading ? { spoken: info.speech, reading: info.reading, onError: message => setAudioError(Boolean(message)) } : undefined}/>;
+  const printSheet = sheet && <PracticeSheet text={initialCharacter} pinyin={wordFact?.pinyin ?? info.reading} meaning={wordFact?.meaning ?? info.meaning} kind={wordFact ? vocabularyKind(wordFact) : rankKind} onClose={() => setSheet(false)}/>;
   // Record card: no heading of its own (the card's hero is shared by Details and Practice).
   // The practice scope class keeps every writing style; the footer row is the card's own.
   // Print sheet (then the card's Find similar) ends every Trace | Recall row under this practice.
@@ -1646,7 +1647,7 @@ function WordCharacterStrip({ characters, repeats, focus, hideGlyphs, mode, prog
       const ink = record ? glyphCardInk('Characters', record.script, isRadicalGlyph(record, 'Characters')) : 'card-ink-character';
       // Exact record pills follow the reading/speaker, like decomposition; Recall withholds them until completion.
       const radical = record ? glyphPresentation(c, 'Characters').characterRadical : undefined;
-      const identity = <>{record?.script === 'Traditional' && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}{radical && <RadicalPill number={radical.number} title="Sourced Kangxi radical identity"/>}</>;
+      const identity = <>{record?.script === 'Traditional' && <HintPill className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</HintPill>}{radical && <RadicalPill number={radical.number} title="Sourced Kangxi radical identity"/>}</>;
       const rank = record && usageOrder.loaded ? usageRank(record, 'Characters', preferences.includeTraditional, kindRankSource('Characters', preferences.rankSource)) : null;
       const cardFact: TileFact = { identity, meaning: meaningOf(c), rank: rank != null ? <UsageLabel rank={rank} kind="Characters" source={kindRankSource('Characters', preferences.rankSource)} glyph={c} includeTraditional={preferences.includeTraditional} compact/> : undefined, position: `Character ${i + 1} of ${characters.length}`, sizers: characters.filter((other, j) => j !== i).map(meaningOf).filter((text): text is string => Boolean(text)) };
       if (!menu && i === focus && focusTile) return <Fragment key={`${c}-${i}`}>{focusTile({ repeat, fact: cardFact, reading: single, label: `Character ${i + 1}`, glyph: c, ink, hidden: hideGlyphs, onError })}</Fragment>;
@@ -1682,8 +1683,8 @@ function WordCharacterStrip({ characters, repeats, focus, hideGlyphs, mode, prog
             <GlyphReadingSpeaker spoken={c} reading={single} variant="tile" onError={onError}/>
           </span>}
           {revealed && identity}{!menu && <TilePosition fact={cardFact}/>}
-          {resultHasSuccessTick(result) && <Check className="word-strip-done" aria-hidden="true"/>}
         </span>
+        {resultHasSuccessTick(result) && <Check className="word-strip-done" aria-hidden="true"/>}
         {/* The menu lists a short one-line translation; the closed card keeps the whole one. */}
         {menu ? cardFact.meaning && <span className="stroke-progress-meaning is-brief" title={cardFact.meaning}><span className="glyph-usage-meaning"><MeaningText text={cardFact.meaning}/></span></span> : <TileMeaning fact={cardFact}/>}
         {!menu && <span className="stroke-progress-position-row"><TilePosition fact={cardFact}/></span>}

@@ -1,5 +1,5 @@
 import { AudioControlGroup } from './audio-control-group';
-import { bookmarkHint, bookmarkLabel, CardDetailsAction, CardPracticeActions } from './record-card-footer';
+import { RailBookmark, useBookmarkTarget, CardDetailsAction, CardPracticeActions } from './record-card-footer';
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate } from '@tanstack/react-router';
 import { CatalogTile } from './characters-page';
@@ -79,7 +79,7 @@ export function DiscoveryReroll({ label, disabled, onClick }: { label: string; d
 }
 
 /** Shared expansion identities for library records, syllables and tone pairs. */
-export type DiscoveryRowKey = DiscoveryCategory | 'sound' | 'tone-pair';
+export type DiscoveryRowKey = DiscoveryCategory | 'sound' | 'tone-pair' | 'tone-change';
 
 // Which phone row is open, remembered per history entry like the picks, so Back from
 // Details returns to the row that was open. Session memory only; new visits start collapsed.
@@ -89,7 +89,7 @@ const openByEntry = new Map<string, DiscoveryRowKey | null>();
  * Library group of the Start random rows; on phones it gets a small uppercase label like the
  * Start games groups ("Hanzi games"), named and iconed after its side-menu item.
  */
-export interface DiscoveryGroup { title: string; icon: React.ReactNode; categories: DiscoveryCategory[]; sound?: boolean; tonePair?: boolean }
+export interface DiscoveryGroup { title: string; icon: React.ReactNode; categories: DiscoveryCategory[]; sound?: boolean; tonePair?: boolean; toneChange?: boolean }
 
 /**
  * Start random cards. State: which phone row is expanded (one at a time, all
@@ -99,7 +99,7 @@ export interface DiscoveryGroup { title: string; icon: React.ReactNode; categori
  * Inputs: `groups` (order of labels and rows) and renderers for syllables/tone pairs;
  * both sound rows share the same expansion/history state as the library rows.
  */
-export function DiscoveryRowList({ groups, renderSound, renderTonePair }: { groups: DiscoveryGroup[]; renderSound: (open: boolean, onToggle: () => void) => React.ReactNode; renderTonePair?: (open: boolean, onToggle: () => void) => React.ReactNode }) {
+export function DiscoveryRowList({ groups, renderSound, renderTonePair, renderToneChange }: { groups: DiscoveryGroup[]; renderSound: (open: boolean, onToggle: () => void) => React.ReactNode; renderTonePair?: (open: boolean, onToggle: () => void) => React.ReactNode; renderToneChange?: (open: boolean, onToggle: () => void) => React.ReactNode }) {
   const [open, setOpen] = useState<DiscoveryRowKey | null>(null);
   useEffect(() => { setOpen(openByEntry.get(historyEntry()) ?? null); }, []);
   const toggle = (key: DiscoveryRowKey) => () => setOpen(current => {
@@ -113,6 +113,7 @@ export function DiscoveryRowList({ groups, renderSound, renderTonePair }: { grou
       {group.categories.map(category => <DiscoveryTile key={category} category={category} open={open === category} onToggle={toggle(category)}/>)}
       {group.sound && renderSound(open === 'sound', toggle('sound'))}
       {group.tonePair && renderTonePair?.(open === 'tone-pair', toggle('tone-pair'))}
+      {group.toneChange && renderToneChange?.(open === 'tone-change', toggle('tone-change'))}
     </div>)}
   </>;
 }
@@ -195,7 +196,9 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
   // (exact Vocabulary word id or exact Glyphs record id), so the pick appears in that section's Saved view.
   const bookmarkId = record?.id;
   const bookmarked = bookmarkId ? saved.includes(bookmarkId) : false;
-  const bookmarkButton = bookmarkId && <Button variant="ghost" size="icon" className="discovery-bookmark" title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, word ? word.hanzi : entry?.hanzi ?? '')} aria-pressed={bookmarked} onClick={() => toggleSaved(bookmarkId)}><Bookmark className={bookmarked ? 'bookmark-saved' : ''}/></Button>;
+  // The shared target hook keeps this button's own Start styling while offering the collection menu.
+  const bookmarkTarget = useBookmarkTarget(bookmarkId, bookmarked, () => { if (bookmarkId) toggleSaved(bookmarkId); }, word ? word.hanzi : entry?.hanzi ?? '');
+  const bookmarkButton = bookmarkId && bookmarkTarget.wrap(<Button {...bookmarkTarget.menuProps} variant="ghost" size="icon" className="discovery-bookmark" title={bookmarkTarget.title} aria-label={bookmarkTarget.label} aria-pressed={bookmarkTarget.bookmarked} onClick={bookmarkTarget.onBookmark}><Bookmark className={bookmarkTarget.bookmarked ? 'bookmark-saved' : ''}/></Button>);
   const chartLinks = preferences.soundChartLinks !== false;
   const hanzi = word ? word.hanzi : entry?.hanzi;
   const pinyin = word ? word.pinyin : entry?.pinyin || '—';
@@ -227,7 +230,7 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
     <DiscoveryRowToggle open={open} onToggle={onToggle} controls={bodyId} icon={<meta.icon/>} label={meta.label} count={count}
       pick={record ? <span lang="zh-CN" className={`discovery-row-hanzi${ink ? ` ${ink}` : ''}`} style={{ '--pick-chars': Array.from(hanzi ?? '').length || 1 } as React.CSSProperties}>{hanzi}</span> : `Loading ${meta.label.toLowerCase()}…`}/>
     <DiscoveryReroll label={`Show another random ${meta.label.toLowerCase().replace(/s$/, '')}`} onClick={shuffle} disabled={!record}/>
-    {record && hanzi ? <Button variant="ghost" size="icon" className="card-bookmark-action card-rail-bookmark discovery-record-bookmark" title={bookmarkHint(saved.includes(record.id))} aria-label={bookmarkLabel(saved.includes(record.id), hanzi)} aria-pressed={saved.includes(record.id)} onClick={() => toggleSaved(record.id)}><Bookmark aria-hidden="true" className={saved.includes(record.id) ? 'bookmark-saved' : ''}/></Button> : null}
+    {record && hanzi ? <RailBookmark className="discovery-record-bookmark" recordId={record.id} hanzi={hanzi} bookmarked={saved.includes(record.id)} onBookmark={() => toggleSaved(record.id)}/> : null}
     <DiscoveryRowChevron open={open} onToggle={onToggle} controls={bodyId}/>
   </div>
   );

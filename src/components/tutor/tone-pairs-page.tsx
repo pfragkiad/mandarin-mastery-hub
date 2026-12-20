@@ -2,14 +2,16 @@
 // pages, ported from the owner's prototype handoff (reports/pinyin-tone-pairs-frontend-handoff.md).
 //
 // Purpose: hear two-syllable words as whole-word recordings, grouped by dictionary tone pair
-// (a 4 × 5 matrix, neutral second tone last) or by tone change (3 + 3, 一, 不).
+// (a 4 × 5 matrix, neutral second tone last) or by tone change (3 + 3, 一, 不, neutral tone).
+// Every recorded speaker is shown; only a verified admin sees the "Yue Tan only" audit switch,
+// which is session-local and never part of the URL, so a shared link cannot narrow a learner's list.
 // Inputs: `mode`, the route's validated search (pair or rule, exact example id, listen)
 // and `onChange(patch, replace)`, which the route turns into navigation. Choosing a cell, a
 // rule or a word pushes history (Back restores it); Listen first only replaces the entry.
 // State: the lazily loaded sidecars (tone pairs; the Sound chart's syllable recordings for
 // the chips) and the playback state, which stays silent: the card shows no loading/playing/
 // finished label, only an error if a recording fails. Speed is the app-wide "Slower pronunciation"
-// preference, as for every other speaker; the detail's Slower switch edits that same preference.
+// preference, as for every other speaker; only Tone changes keeps the detail speed selector.
 //
 // Rules carried over from the handoff:
 // - The word speaker plays one exact whole-word recording (the word card's own CDN attachment);
@@ -32,7 +34,7 @@ import { usePublishSections } from '@/lib/section-switch';
 import { hasRecording, loadPinyinData, recordingFor, soundId, toneMark, type PinyinData, type Tone } from '@/lib/pinyin-guide';
 import {
   DEFAULT_PAIR, DEFAULT_RULE, FIRST_TONES, RULE_ORDER, SECOND_TONES, TONE_RULES,
-  loadTonePairs, matrixPairOrder, pairLabel, pairPool, rulePool, resolveToneRule, selectedExample, toneLabel, tonesChanged,
+  loadTonePairs, matrixPairOrder, neutralPitchNote, primarySpeakerOnly, pairLabel, pairPool, rulePool, resolveToneRule, selectedExample, toneLabel, tonesChanged,
   type TonePairData, type TonePairExample, type ToneRule, type ToneChangesSearch, type TonePairsSearch,
 } from '@/lib/tone-pairs';
 import { SourceInfo } from './source-info';
@@ -49,12 +51,15 @@ import { toneExamplesByHsk } from '@/lib/tone-pair-vocabulary';
 import { wordHskPill } from './word-identity-pills';
 import { UsageLabel } from './usage-label';
 import { DetailSheet } from './detail-sheet';
+import { useRecordGridAction } from './record-grid-action';
 import { detailTrail } from '@/lib/detail-trail';
 import { SoundExampleGlyph } from './sound-example-glyph';
 import { SoundDetailHeading } from './sound-detail-heading';
 import { ExampleSection, ExampleTabs } from './example-tabs';
 import { SoundPlaybackRow } from './sound-playback-row';
 import { toSentenceWord } from './use-sentence-words';
+import { RailBookmark } from './record-card-footer';
+import { useAdminAccess } from '@/lib/admin-access';
 
 export type ToneSoundsMode = 'pairs' | 'changes';
 type Search = TonePairsSearch & ToneChangesSearch;
@@ -78,7 +83,11 @@ const IDLE: Status = { kind: 'idle', text: '' };
 type ActiveToneCard = { row: 'written'; index: number } | { row: 'written' | 'spoken'; index: 'all' } | null;
 
 export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMode; search: Search; onChange: (patch: ToneSoundsPatch, replace?: boolean) => void }) {
-  const [data, setData] = useState<TonePairData | null>(null);
+  const [allData, setData] = useState<TonePairData | null>(null);
+  // Admin audit only: narrow every pool to the bank's original speaker. Fails closed when locked.
+  const admin = useAdminAccess();
+  const [primaryOnly, setPrimaryOnly] = useState(false);
+  const data = useMemo(() => allData && admin && primaryOnly ? primarySpeakerOnly(allData) : allData, [allData, admin, primaryOnly]);
   const [failed, setFailed] = useState(false);
   const [attempt, setAttempt] = useState(0);
   // Pair/rule selection opens the same top-anchored window as the Sound chart. Bare
@@ -130,6 +139,25 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
     if (mode === 'pairs') onChange({ pair: key, example: undefined });
     else { const target = ruleOrder.find(value => value === key); if (target) onChange({ rule: target, example: undefined, closed: undefined }); }
   };
+
+  const gridRef = useRef<HTMLDivElement>(null);
+  const revealGroup = useRef<string | null>(null);
+  // Reveal the exact pair/rule after the modal releases focus, not the word's library.
+  const gridShortcut = useRecordGridAction({ title: mode === 'pairs' ? pairLabel(pair) : TONE_RULES[rule].title,
+    library: mode === 'pairs' ? 'Tone pairs' : 'Tone changes', reveal: () => {
+      stop(); revealGroup.current = mode === 'pairs' ? pair : rule;
+      onChange(mode === 'pairs' ? { pair: undefined, example: undefined } : { rule, closed: true }, true);
+    } });
+  useEffect(() => {
+    if (detailOpen || !revealGroup.current) return;
+    const key = revealGroup.current;
+    revealGroup.current = null;
+    const frame = requestAnimationFrame(() => {
+      const tile = gridRef.current?.querySelector<HTMLElement>(`[data-sound-group="${CSS.escape(key)}"]`);
+      tile?.scrollIntoView({ block: 'nearest' }); tile?.focus({ preventScroll: true });
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [detailOpen]);
 
   // Any change of what is selected (or leaving the page) stops the current recording.
   const selectionKey = `${mode}|${pair}|${rule}|${row?.id ?? ''}`;
@@ -196,15 +224,18 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
     {failed ? <div className="record-gap pinyin-absent"><p>The tone pairs couldn’t load. <Button variant="link" size="sm" onClick={() => setAttempt(a => a + 1)}>Try again</Button></p></div>
       : !data || !row ? <p className="library-note">Loading words…</p>
       : <div className="tone-sounds-layout">
-        <div className="tone-sounds-main">
+        <div className="tone-sounds-main" ref={gridRef}>
+          {admin && <div className="tone-sounds-admin"><button type="button" className={`filter-upto-toggle${primaryOnly ? ' active' : ''}`} aria-pressed={primaryOnly}
+            title="Admin: show only Yue Tan's recordings" onClick={() => { stop(); setPrimaryOnly(value => !value); }}>Speaker: Yue Tan only</button></div>}
           {mode === 'pairs'
             ? <PairMatrix data={data} pair={pair} hidden={hidden} onPick={p => onChange({ pair: p, example: undefined })}/>
-            : <RuleList rule={rule} onPick={r => onChange({ rule: r, example: r === rule ? search.example : undefined, closed: undefined })}/>}
+            : <RuleList data={data} rule={rule} onPick={r => onChange({ rule: r, example: r === rule ? search.example : undefined, closed: undefined })}/>}
         </div>
         {/* Mount only while open so the shared window records the actual opening
             history entry. Close/Back then return to the source grid or details,
             skipping example changes within this same tone-pair window. */}
         {detailOpen && <DetailSheet open title={row.headword} label={row.headword}
+          gridAction={gridShortcut}
           position={groupIndex} total={groupOrder.length} neighbourLabel={mode === 'pairs' ? 'tone pair' : 'tone change'}
           neighbourKind="text" previousLabel={previousGroup ? (mode === 'pairs' ? pairLabel(previousGroup) : TONE_RULES[ruleOrder[groupIndex - 1] ?? DEFAULT_RULE].short) : undefined}
           nextLabel={nextGroup ? (mode === 'pairs' ? pairLabel(nextGroup) : TONE_RULES[ruleOrder[groupIndex + 1] ?? DEFAULT_RULE].short) : undefined}
@@ -239,7 +270,7 @@ export function PairMatrix({ data, pair, hidden, onPick }: { data: TonePairData;
           const changedWord = words.find(tonesChanged);
           const changes = Boolean(changedWord);
           return <div key={key} className={`tone-matrix-cell${pair === key ? ' is-selected' : ''}${changes ? ' is-tone-change' : ''}`} title={changes ? 'Changes tone in speech' : undefined}>
-            <button type="button" className="tone-matrix-cell-trigger" aria-pressed={pair === key} aria-label={`${pairLabel(key)}; ${words.length} words${changes ? '; changes tone in speech' : ''}`} onClick={() => {
+            <button type="button" data-sound-group={key} className="tone-matrix-cell-trigger" aria-pressed={pair === key} aria-label={`${pairLabel(key)}; ${words.length} words${changes ? '; changes tone in speech' : ''}`} onClick={() => {
               // A matrix click is a new grid-originated browsing session. An old word-detail
               // return step must not hide the pair arrows or send Close back to Vocabulary.
               detailTrail.clear();
@@ -263,14 +294,15 @@ export function PairMatrix({ data, pair, hidden, onPick }: { data: TonePairData;
   </section>;
 }
 
-/** Four focus cards: the two 一 changes have independent exact-example pools. */
-export function RuleList({ rule, onPick }: { rule: ToneRule; onPick: (rule: ToneRule) => void }) {
+/** Focus cards: the two 一 changes have independent exact-example pools, and the neutral-tone
+ * card re-reads the matrix's neutral column. Each card says how many recorded words it holds. */
+export function RuleList({ data, rule, onPick }: { data?: TonePairData; rule: ToneRule; onPick: (rule: ToneRule) => void }) {
   return <section className="tone-rule-section" aria-label="Tone changes">
-    <h2 className="pinyin-group-title">Common tone changes <span>4 focus areas</span></h2>
+    <h2 className="pinyin-group-title">Common tone changes <span>{RULE_ORDER.length} focus areas</span></h2>
     <div className="tone-rule-list">
-      {RULE_ORDER.map(id => { const r = TONE_RULES[id]; return <button key={id} type="button" className={`tone-rule${rule === id ? ' is-selected' : ''}`} aria-pressed={rule === id} onClick={() => { detailTrail.clear(); onPick(id); }}>
+      {RULE_ORDER.map(id => { const r = TONE_RULES[id]; return <button key={id} type="button" data-sound-group={id} className={`tone-rule${rule === id ? ' is-selected' : ''}`} aria-pressed={rule === id} onClick={() => { detailTrail.clear(); onPick(id); }}>
         <span className="tone-rule-symbol" lang={r.hanzi ? 'zh-CN' : undefined}>{r.symbol}</span>
-        <span className="tone-rule-copy"><strong>{r.title}</strong><span>{r.description}</span><small>{r.short}</small></span>
+        <span className="tone-rule-copy"><strong>{r.title}</strong><span>{r.description}</span><small>{r.short}{data ? ` · ${rulePool(data, id).length} words` : ''}</small></span>
       </button>; })}
     </div>
     <p className="tone-sounds-helper"><strong>Speech has context.</strong> A third tone often stays low before a non-third tone. Longer third-tone chains depend on phrasing. This small sample does not cover every exception or regional pattern.</p>
@@ -292,7 +324,7 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
   onPlay: () => void; onPick: (id: string) => void; chips: SyllableChips;
   slow: import('@/lib/audio').PronunciationSpeed; onSlow: (slow: import('@/lib/audio').PronunciationSpeed) => void;
 }) {
-  const { vocabularyVersion, ensureVocabulary } = useWorkspace();
+  const { vocabularyVersion, ensureVocabulary, saved, toggleSaved } = useWorkspace();
   useEffect(() => { ensureVocabulary?.(); }, [ensureVocabulary]);
   const changed = tonesChanged(row);
   const wordsById = useMemo(() => new Map(vocabularyWords.map(word => [word.id, word])), [vocabularyVersion]);
@@ -321,6 +353,7 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
     : toneLabel(row.citationTones);
   const description = changed
     ? `${toneLabel(row.citationTones)} → ${toneLabel(row.expectedSpokenTones)} · Expected in speech · draft`
+    : neutralPitchNote(row) ? `Dictionary tones: ${toneLabel(row.citationTones)} · ${neutralPitchNote(row)}`
     : `Dictionary tones: ${toneLabel(row.citationTones)}`;
   const selectedRecord = row.vocabularyEntryId ? wordsById.get(row.vocabularyEntryId) : undefined;
   const selectedWord: HintWord | null = selectedRecord ? toSentenceWord(selectedRecord) : null;
@@ -358,6 +391,10 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
           onPick(example.id);
         }}
       >
+          {/* The shared bookmark sits in the card's header band, above the round chevron, and
+              writes the exact vocabulary record the card's own arrow opens. Hidden in Listen
+              first, where the word itself is masked, and when the row has no exact record. */}
+          {!hidden && record && <RailBookmark className="small-card-bookmark" hanzi={record.hanzi} recordId={record.id} bookmarked={saved.includes(record.id)} onBookmark={() => toggleSaved(record.id)}/>}
           <ExampleCardMeta identity={hidden ? `Recording ${index + 1}` : hsk ? <span className="word-hsk-id hsk-level-pill" title={hsk.title}>{hsk.label}</span> : <UsageLabel rank={null} compact/>} link={ownLink}/>
           <span className="glyph-usage-reference">
             <span className="pinyin-character-glyphs">{Array.from(hidden ? '••' : example.headword).map((glyph, glyphIndex) => {
@@ -394,7 +431,7 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
           </div>
         </>}
       </div>
-      <SoundPlaybackRow slow={slow} onSlow={onSlow}>
+      <SoundPlaybackRow slow={slow} onSlow={onSlow} showSpeed={mode === 'changes'}>
         <Button variant="outline" size="sm" className="pinyin-playall" aria-label={`Play ${hidden ? 'the recording' : row.headword}`} title={`Play word · ${row.audio.speaker}`} onClick={onPlay}>
           <span><Play aria-hidden="true"/>{changed ? 'Written → Spoken' : 'Play word'}</span>
         </Button>

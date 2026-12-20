@@ -2,15 +2,16 @@ import { useEffect, useMemo, useRef, useState, type PointerEvent as ReactPointer
 import { HintChar, useLessonHints } from './lesson-hints';
 import { SentenceHints } from './sentence-section';
 import { useNavigate } from '@tanstack/react-router';
-import { ScanSearch, Check, Eraser, Radio, Search, Undo2 } from 'lucide-react';
+import { ScanSearch, Check, Eraser, Pencil, Search, Trash2, Undo2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { Switch } from '@/components/ui/switch';
 import { findMatches, findSubStrokeMatches, FINDER_CAP_OPTIONS, FINDER_MIN_SCORE, loadFinderIndex, referenceDrawing, type FinderIndex, type FinderStroke } from '@/lib/hanzi-finder';
 import { finderDestination, finderRecord, FINDER_SCOPES, type FinderScope } from '@/lib/hanzi-finder-records';
 import { accuracyGrade } from '@/lib/accuracy-grade';
-import { glyphCardInk, isRadicalGlyph } from '@/lib/card-ink';
 import { glyphPresentation } from '@/lib/glyph-presentation';
 import { glyphLead } from '@/lib/vocabulary-meaning';
-import { radicalVariantFallback, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
+import { radicalVariantEntryFallback, radicalVariantFallback, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
+import { glyphRecordInk } from '@/lib/record-ink';
 import { characterRecording, playCharacter } from '@/lib/catalog-store';
 import { detailTrail } from '@/lib/detail-trail';
 import { RANK_SOURCES, kindRankSource, usageOrder, usageRank } from '@/lib/usage-frequency';
@@ -19,8 +20,14 @@ import { TileSpeaker } from './tile-speaker';
 import { MultiReadingSpeakers, hasReadingOptions } from './reading-speakers';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { useWorkspace } from './workspace';
-import { GameChoices } from './game-controls';
+import { FilterSelect } from './filter-select';
 import { loadStrokeGeometry, type StrokeGeometry } from '@/lib/character-enrichment';
+import { eraseFinderStrokes } from '@/lib/finder-eraser';
+import { RecordLayoutToggle } from './library-tools';
+import { ExampleTabBar } from './example-tabs';
+import { DecompositionGlyphFact } from './radical-identity';
+import { CharacterSmallCard } from './character-small-card';
+import { CopyHanzi } from './copy-hanzi';
 
 /**
  * HanziFinderPage — draw a character on the board and see the catalogue glyphs
@@ -101,7 +108,7 @@ const TILE_MIN = 124;         // smallest match tile; same as .finder-hits minma
 const TILE_GAP = 10;          // gap between tiles; same as .finder-hits gap
 const BOARD_NARROW_MAX = 300; // board size on containers too narrow for halves
 const TILE_ESTIMATE = 196;    // tile height used until a real tile has been measured
-let rememberedCanvasSize = 240;
+let rememberedCanvasSize = 360;
 /** Reserve a full density-specific match track; resizing affects presentation only. */
 export function finderResizeFor(width: number, requested: number, tileMin = TILE_MIN) {
   const max = Math.max(0, width - tileMin - SIDE_GAP);
@@ -123,47 +130,6 @@ export function finderSideColumnsFor(sideWidth: number, tileMin = TILE_MIN, tile
 export function finderBesideCount(columns: number, availableHeight: number, tileHeight: number, tileGap = TILE_GAP) {
   const rows = Math.max(1, Math.floor((availableHeight + tileGap) / (tileHeight + tileGap)));
   return columns * rows;
-}
-type FinderLayoutState = { board: number | null; beside: number };
-/** Measures the container, the board column and a side tile (refs returned for each), and
- *  derives the board width and how many matches fit beside it. Re-measures on resize and after
- *  every render except during a drag (cheap reads, state only changes when the numbers do),
- *  so results and fonts settle without a loop; the board depends on container, density and chosen size. */
-function useFinderLayout(canvasSize: number) {
-  const layoutRef = useRef<HTMLDivElement>(null);
-  const resizing = useRef(false);
-  const boardRef = useRef<HTMLElement>(null);
-  const sideRef = useRef<HTMLDivElement>(null);
-  const [state, setState] = useState<FinderLayoutState>({ board: null, beside: 4 });
-  const measure = useRef(() => {});
-  measure.current = () => {
-    if (resizing.current) return;
-    const el = layoutRef.current, col = boardRef.current;
-    const w = el?.clientWidth;
-    if (!el || !col || !w) return;
-    // Read the grid's density-specific track size, not a Compact-only estimate:
-    // reserving 124px for a 168px Comfortable tile pushes it outside the screen.
-    const style = getComputedStyle(el);
-    const tileMin = parseFloat(style.getPropertyValue('--finder-tile-min')) || TILE_MIN;
-    const tileGap = parseFloat(style.getPropertyValue('--finder-tile-gap')) || TILE_GAP;
-    const board = finderResizeFor(w, canvasSize, tileMin);
-    const columns = finderSideColumnsFor(w - board - SIDE_GAP, tileMin, tileGap);
-    const side = sideRef.current;
-    const tiles = side ? Array.from(side.children) as HTMLElement[] : [];
-    const tileHeight = tiles.length ? Math.max(...tiles.map(t => t.offsetHeight)) : TILE_ESTIMATE;
-    const available = side ? col.getBoundingClientRect().bottom - side.getBoundingClientRect().top : col.offsetHeight;
-    const beside = finderBesideCount(columns, available, tileHeight, tileGap);
-    setState(prev => prev.board === board && prev.beside === beside ? prev : { board, beside });
-  };
-  useEffect(() => {
-    if (typeof ResizeObserver === 'undefined') return;
-    const ro = new ResizeObserver(() => measure.current());
-    if (layoutRef.current) ro.observe(layoutRef.current);
-    if (boardRef.current) ro.observe(boardRef.current);
-    return () => ro.disconnect();
-  }, []);
-  useEffect(() => { measure.current(); });
-  return { layoutRef, boardRef, sideRef, resizing, ...state };
 }
 const CAP_KEY = 'tutor-finder-cap';
 const BOARD = 300;
@@ -216,7 +182,7 @@ export function RecordReading({ glyph, kind, entry, textClassName }: { glyph: st
   const { preferences } = useWorkspace();
   const info = glyphPresentation(glyph, kind, entry.pinyin, entry.meaning);
   // A variant form is qualified by its exact family + form key, as on its card.
-  const fallback = kind === 'Radicals' || kind === 'Components' ? radicalVariantFallback(glyph, entry.pinyin, entry.radicalVariant ? entry.kangxiIndex : undefined, entry.radicalVariant) : null;
+  const fallback = (kind === 'Radicals' || kind === 'Components' ? radicalVariantFallback(glyph, entry.pinyin, entry.radicalVariant ? entry.kangxiIndex : undefined, entry.radicalVariant) : null) ?? radicalVariantEntryFallback(entry);
   const spoken = fallback ? fallback.spoken : info.speech;
   const reading = fallback ? fallback.reading : info.reading || null;
   const recording = spoken ? characterRecording(spoken, reading) : null;
@@ -247,7 +213,8 @@ export function RecordReading({ glyph, kind, entry, textClassName }: { glyph: st
 export function FinderHitTile({ hit, onOpen, onSimilar }: { hit: FinderHit; onOpen: () => void; onSimilar: () => void }) {
   const { preferences } = useWorkspace();
   const hints = useLessonHints();
-  const ink = glyphCardInk(hit.kind, hit.entry.script, isRadicalGlyph(hit.entry, hit.kind));
+  // The record's own identity ink (record-ink.ts): a family variant form (牜) is gold, a substitute brick red.
+  const ink = glyphRecordInk(hit.entry, hit.kind);
   const rankSource = kindRankSource(hit.kind, preferences.rankSource);
   const rank = usageOrder.loaded ? usageRank(hit.entry, hit.kind, preferences.includeTraditional, rankSource) : null;
   return <div className={`finder-hit ${ink}`}>
@@ -263,8 +230,8 @@ export function FinderHitTile({ hit, onOpen, onSimilar }: { hit: FinderHit; onOp
         the library grids) instead of an open button; the reading/meaning block below still
         opens the glyph's card, so the record stays one click away. */}
     {hints?.enabled
-      ? <HintChar glyph={hit.glyph} className="finder-hit-open finder-hit-glyph-open"><FinderHitGlyph glyph={hit.glyph} traditional={hit.entry.script === 'Traditional'}/></HintChar>
-      : <button type="button" className="finder-hit-open finder-hit-glyph-open" title={`Open ${hit.glyph} in ${hit.kind}`} onClick={onOpen}><FinderHitGlyph glyph={hit.glyph} traditional={hit.entry.script === 'Traditional'}/></button>}
+      ? <HintChar glyph={hit.glyph} className="finder-hit-open finder-hit-glyph-open"><FinderHitGlyph glyph={hit.glyph} traditional={hit.entry.script === 'Traditional'}/><CopyHanzi text={hit.glyph}/></HintChar>
+      : <button type="button" className="finder-hit-open finder-hit-glyph-open" title={`Open ${hit.glyph} in ${hit.kind}`} onClick={onOpen}><FinderHitGlyph glyph={hit.glyph} traditional={hit.entry.script === 'Traditional'}/><CopyHanzi text={hit.glyph}/></button>}
     <button type="button" className="finder-hit-open finder-hit-text" title={`Open ${hit.glyph} in ${hit.kind}`} onClick={onOpen}>
     <RecordReading glyph={hit.glyph} kind={hit.kind} entry={hit.entry} textClassName="finder-hit-pinyin"/>
     <span className="finder-hit-meaning">{glyphLead(hit.kind, hit.glyph, hit.entry.pinyin, hit.entry.meaning).lead}</span>
@@ -273,12 +240,13 @@ export function FinderHitTile({ hit, onOpen, onSimilar }: { hit: FinderHit; onOp
   </div>;
 }
 
-export function HanziFinderPage({ scope, similar, subStrokes = false, onSubStrokes, onScope, onLeaveSimilar, onSimilar }: { scope: FinderScope; similar?: string | undefined; subStrokes?: boolean; onSubStrokes?: (enabled: boolean) => void; onScope: (scope: FinderScope) => void; onLeaveSimilar: () => void; onSimilar: (glyph: string) => void }) {
+export function HanziFinderPage({ scope, similar, list = false, onList, subStrokes = false, onSubStrokes, onScope, onLeaveSimilar, onSimilar }: { scope: FinderScope; similar?: string | undefined; list?: boolean; onList?: (list: boolean) => void; subStrokes?: boolean; onSubStrokes?: (enabled: boolean) => void; onScope: (scope: FinderScope) => void; onLeaveSimilar: () => void; onSimilar: (glyph: string) => void }) {
   const navigate = useNavigate();
   const { preferences, catalogVersion } = useWorkspace();
   const initial = similar && rememberedFor !== similar ? [] : rememberedStrokes;
   const [strokes, setStrokes] = useState<FinderStroke[]>(initial);
   const [current, setCurrent] = useState<[number, number][] | null>(null);
+  const [tool, setTool] = useState('pencil');
   const [index, setIndex] = useState<FinderIndex | null>(null);
   const [loadError, setLoadError] = useState(false);
   const [retry, setRetry] = useState(0);
@@ -329,10 +297,10 @@ export function HanziFinderPage({ scope, similar, subStrokes = false, onSubStrok
     return () => { active = false; };
   }, [outlineGlyph]);
   const outlineStrokes = outline?.ready ? referenceCache.get(outline.glyph) ?? null : null;
-  const isOutlined = (s: FinderStroke, i: number) => Boolean(outlineStrokes && outlineStrokes[i] === s);
+  const isOutlined = (s: FinderStroke) => Boolean(outlineStrokes?.includes(s));
   // While the outline loads, its reference strokes stay blank (no centre-line flash); a failed load shows the centre lines.
   const pendingStrokes = outline && !outline.ready && !outline.failed ? referenceCache.get(outline.glyph) ?? null : null;
-  const isPending = (s: FinderStroke, i: number) => Boolean(pendingStrokes && pendingStrokes[i] === s);
+  const isPending = (s: FinderStroke) => Boolean(pendingStrokes?.includes(s));
   const similarRecord = similar ? finderRecord(similar, 'all', true) : null;
 
   // Results: computed after the stroke has painted, so pointer-up never waits for the search.
@@ -380,14 +348,34 @@ export function HanziFinderPage({ scope, similar, subStrokes = false, onSubStrok
   // stroke it has not yet recorded (or none at all) and drop it. The ref is the
   // live source of truth; `current` state only mirrors it for painting.
   const currentRef = useRef<[number, number][] | null>(null);
+  // Eraser gestures never become drawn strokes. Hit testing uses a 12px brush
+  // on the displayed square, removing whole strokes rather than broken fragments.
+  const erasingRef = useRef<[number, number] | null>(null);
+  const erase = (from: [number, number], to: [number, number]) => {
+    const radius = 12 / (svg.current?.getBoundingClientRect().width || BOARD);
+    const next = eraseFinderStrokes(rememberedStrokes, from, to, radius);
+    if (next.length !== rememberedStrokes.length) commit(next);
+  };
   const down = (e: ReactPointerEvent<SVGSVGElement>) => {
     if (e.button !== 0) return;
     e.currentTarget.setPointerCapture(e.pointerId);
+    if (tool === 'eraser') {
+      const p = point(e);
+      erasingRef.current = p;
+      erase(p, p);
+      return;
+    }
     const start = [point(e)];
     currentRef.current = start;
     setCurrent(start);
   };
   const move = (e: ReactPointerEvent<SVGSVGElement>) => {
+    if (erasingRef.current) {
+      const p = point(e);
+      erase(erasingRef.current, p);
+      erasingRef.current = p;
+      return;
+    }
     const drawing = currentRef.current;
     if (!drawing) return;
     const p = point(e), last = drawing[drawing.length - 1]!;
@@ -400,6 +388,7 @@ export function HanziFinderPage({ scope, similar, subStrokes = false, onSubStrok
   // `strokes` state: two strokes finished inside one render would otherwise read the same stale
   // value and the earlier one would be replaced instead of kept.
   const up = () => {
+    erasingRef.current = null;
     const drawing = currentRef.current;
     currentRef.current = null;
     setCurrent(null);
@@ -416,7 +405,8 @@ export function HanziFinderPage({ scope, similar, subStrokes = false, onSubStrok
     navigate({ to: '/characters', search: finderDestination(hit.kind, hit.entry) });
   };
   const [canvasSize, setCanvasSize] = useState(rememberedCanvasSize);
-  const { layoutRef, boardRef, sideRef, resizing, board, beside } = useFinderLayout(canvasSize);
+  const layoutRef = useRef<HTMLDivElement>(null);
+  const boardRef = useRef<HTMLElement>(null);
   const resizeCleanup = useRef<(() => void) | null>(null);
   useEffect(() => () => resizeCleanup.current?.(), []);
   // Reuse Trace's corner grip and drag direction. Strokes use a fixed viewBox,
@@ -426,16 +416,16 @@ export function HanziFinderPage({ scope, similar, subStrokes = false, onSubStrok
     if (!layout || !col || event.button !== 0) return;
     event.preventDefault();
     resizeCleanup.current?.();
-    resizing.current = true;
-    const start = col.clientWidth, x = event.clientX, y = event.clientY;
-    const tileMin = parseFloat(getComputedStyle(layout).getPropertyValue('--finder-tile-min')) || TILE_MIN;
+
+    const start = canvasSize, x = event.clientX, y = event.clientY;
+
     let size = start;
     const move = (e: PointerEvent) => {
-      size = finderResizeFor(layout.clientWidth, start + Math.max(e.clientX - x, e.clientY - y), tileMin);
-      layout.style.gridTemplateColumns = `${size}px minmax(0, 1fr)`;
+      size = Math.round(Math.min(layout.clientWidth, Math.max(120, start + Math.max(e.clientX - x, e.clientY - y))));
+      layout.style.setProperty('--finder-square-size', `${size}px`);
     };
     const cleanup = () => {
-      resizing.current = false;
+
       window.removeEventListener('pointermove', move);
       window.removeEventListener('pointerup', up);
       window.removeEventListener('pointercancel', up);
@@ -447,57 +437,62 @@ export function HanziFinderPage({ scope, similar, subStrokes = false, onSubStrok
     window.addEventListener('pointerup', up);
     window.addEventListener('pointercancel', up);
   };
-  const resetCanvasSize = () => { rememberedCanvasSize = 240; setCanvasSize(240); };
+  const resetCanvasSize = () => { rememberedCanvasSize = 360; setCanvasSize(360); };
   const tile = (hit: (typeof hits)[number]) => <FinderHitTile key={hit.glyph} hit={hit} onOpen={() => open(hit)} onSimilar={() => onSimilar(hit.glyph)}/>;
   const status = loadError ? null : !index ? 'Loading stroke data…' : similar && !reference ? `${similar} has no recorded stroke data, so the finder can’t compare it. Draw it on the board instead.` : strokes.length === 0 ? 'Draw a character on the board, one stroke at a time.' : stale ? 'Press Find to compare this drawing.' : hits.length === 0 ? `No glyph matches ${cap}% or more yet. Keep drawing, or Clear and try again.` : null;
 
   return <SentenceHints backLabel="Hanzi finder"><div className="finder-page library-page">
-    <div className="page-heading library-heading"><div><div className="eyebrow">DRAW · COMPARE · OPEN</div><h1>Hanzi finder</h1><p className="page-intro">Draw a character to find it. Each match shows how similar it looks, not how certain it is. Glyphs without recorded strokes can’t be found.</p></div></div>
-    <div className="lesson-filter finder-scope">
-      <GameChoices label="Search in" value={scope} options={FINDER_SCOPES.map(s => ({ value: s.key, label: s.label }))} onChange={value => onScope(value as FinderScope)}/>
-      <GameChoices label="Similarity" value={String(cap)} options={FINDER_CAP_OPTIONS.map(c => ({ value: String(c), label: `${c}%+` }))} onChange={value => setCap(Number(value))}/>
-      <Button variant="ghost" size="sm" className={`stroke-pill canvas-switch${subStrokes ? ' is-on' : ''}`} aria-pressed={subStrokes} onClick={() => onSubStrokes?.(!subStrokes)}>{subStrokes ? <Check size={16} aria-hidden="true"/> : <Radio size={16} aria-hidden="true"/>}Sub-stroke matching</Button>
-    </div>
-    {/* "Find similar" note above the board: the reference glyph in its own box (the only
-        control that opens its card) and what the board is showing. The glyph's name and
-        reading appear once, in the results heading below, so this note never repeats them. */}
-    {similar && <p className="finder-similar-note">
-      {similarRecord
-        ? <button type="button" className={`finder-similar-glyph ${glyphCardInk(similarRecord.kind, similarRecord.entry.script, isRadicalGlyph(similarRecord.entry, similarRecord.kind))}`} title={`Open ${similar} in ${similarRecord.kind}`} onClick={() => open({ glyph: similar, score: 100, ...similarRecord })}><strong lang="zh-CN">{similar}</strong></button>
-        : <strong lang="zh-CN" className="finder-similar-glyph">{similar}</strong>}
-      <span>{reference ? 'Its recorded strokes are on the board and compared like a drawing. Draw, Undo or Clear to search your own drawing instead.' : ''}</span>
-    </p>}
-    {/* The board (left) and the first matches (right, as many small tiles as fit beside the board
-        column); the remaining matches continue below across the full width. */}
-    <div ref={layoutRef} className="finder-layout" style={board ? { gridTemplateColumns: `${board}px minmax(0, 1fr)` } : undefined}>
+    <div className="page-heading library-heading"><div><div className="eyebrow">DRAW · COMPARE · OPEN</div><h1>Hanzi finder</h1><p className="page-intro">Draw a character, then explore its matches. Percentages show visual similarity, not certainty.</p></div></div>
+    {/* Drawing stays above a single bounded matches list, independent of result count. */}
+    <div ref={layoutRef} className="finder-layout" style={{ ['--finder-square-size' as string]: `${canvasSize}px` }}>
       <section ref={boardRef} className="finder-board-column" aria-label="Drawing board">
-        <div className="writer-board finder-board"><div className="writing-grid">
-          <svg ref={svg} className="finder-canvas" viewBox={`0 0 ${BOARD} ${BOARD}`} role="img" aria-label={`Drawing board, ${strokes.length} ${strokes.length === 1 ? 'stroke' : 'strokes'} drawn`} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up}>
+        <div className="finder-draw-reference-row"><div className="finder-draw-stage"><div className="writer-board finder-board"><div className="writing-grid">
+          <svg ref={svg} className="finder-canvas" style={tool === 'eraser' ? { cursor: 'cell' } : undefined} viewBox={`0 0 ${BOARD} ${BOARD}`} role="img" aria-label={`Drawing board, ${strokes.length} ${strokes.length === 1 ? 'stroke' : 'strokes'} drawn`} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up}>
             {outline?.ready && <g className="finder-outline" transform={outline.transform} aria-hidden="true">
-              {strokes.map((s, i) => isOutlined(s, i) ? <path key={i} d={outline.paths[i]}/> : null)}
+              {strokes.map((s, i) => isOutlined(s) ? <path key={i} d={outline.paths[outlineStrokes!.indexOf(s)]}/> : null)}
             </g>}
-            {strokes.map((s, i) => isOutlined(s, i) || isPending(s, i) ? null : <path key={i} d={path(s)}/>)}
+            {strokes.map((s, i) => isOutlined(s) || isPending(s) ? null : <path key={i} d={path(s)}/>)}
             {current && <path d={path(current)}/>}
           </svg>
           <Button type="button" variant="ghost" size="icon" className="writer-resize-handle" title="Drag to resize · double-click to reset" aria-label="Resize finder square" onPointerDown={startCanvasResize} onDoubleClick={resetCanvasSize}><svg width="14" height="14" viewBox="0 0 12 12" aria-hidden="true"><path d="M10.5 2.5 2.5 10.5M10.5 6.5 6.5 10.5M10.5 10.5h0" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round"/></svg></Button>
         </div></div>
-        <div className="finder-controls">
-          <Button variant="outline" disabled={!strokes.length} title="Undo the last stroke (Ctrl/⌘Z)" onClick={() => commit(rememberedStrokes.slice(0, -1))}><Undo2/>Undo</Button>
-          <Button variant="outline" disabled={!strokes.length} title="Clear the board" onClick={() => commit([])}><Eraser/>Clear</Button>
-          <Button variant="ghost" size="sm" className={`stroke-pill canvas-switch${live ? ' is-on' : ''}`} aria-pressed={live} title={live ? 'Stop updating results after every stroke' : 'Update results after every stroke'} onClick={() => setLive(!live)}>{live ? <Check size={16} aria-hidden="true"/> : <Radio size={16} aria-hidden="true"/>}Live results</Button>
-          {!live && <Button disabled={!strokes.length || !stale || !index} onClick={() => setSearched(strokes)}><Search/>Find</Button>}
+        {/* Same selected icon treatment as Recall's canvas controls; outside the
+            square so tools never cover the learner's ink. */}
+        <div className="writer-toggles finder-tool-rail" role="group" aria-label="Drawing tools">
+          <Button variant="ghost" size="icon" className={`stroke-pill canvas-switch${tool === 'pencil' ? ' is-on' : ''}`} aria-label="Pencil" aria-pressed={tool === 'pencil'} title="Pencil · draw one stroke at a time" onClick={() => setTool('pencil')}><Pencil/></Button>
+          <Button variant="ghost" size="icon" className={`stroke-pill canvas-switch${tool === 'eraser' ? ' is-on' : ''}`} aria-label="Eraser" aria-pressed={tool === 'eraser'} title="Eraser · tap or drag across a stroke" onClick={() => setTool('eraser')}><Eraser/></Button>
+          <Button variant="ghost" size="icon" className="stroke-pill canvas-switch" aria-label="Undo" disabled={!strokes.length} title="Undo the last stroke (Ctrl/⌘Z)" onClick={() => commit(rememberedStrokes.slice(0, -1))}><Undo2/></Button>
+          <Button variant="ghost" size="icon" className="stroke-pill canvas-switch" aria-label="Clear" disabled={!strokes.length} title="Clear the board" onClick={() => commit([])}><Trash2/></Button>
+        </div></div>
+        {/* Exact reference record uses the same small grid card as detail sections;
+            an unrecorded form stays a plain glyph rather than a fabricated record. */}
+        {similar && <div className="finder-reference-card" role="group" aria-label="Reference glyph">{similarRecord ? <CharacterSmallCard entry={similarRecord.entry} kind={similarRecord.kind}/> : <DecompositionGlyphFact glyph={similar}/>}</div>}
+        </div>
+        <div className="finder-draw-footer">
+          <label className="finder-live-row"><Switch checked={live} onCheckedChange={setLive} aria-label="Live results"/><span>Live results</span><span className="finder-count">· {strokes.length} {strokes.length === 1 ? 'stroke' : 'strokes'}</span></label>
+          {!live && <div className="writer-controls writer-controls-arranged"><Button disabled={!strokes.length || !stale || !index} onClick={() => setSearched(strokes)}><Search/>Find</Button></div>}
+          <p className="finder-status">{tool === 'eraser' ? 'Tap or drag across a stroke to erase it.' : 'Draw one stroke at a time.'}</p>
         </div>
       </section>
       <section className="finder-results" aria-label="Matches" aria-busy={matching}>
-        <div className="finder-results-head"><h2>{similar && reference ? <>Similar to <span lang="zh-CN">{similar}</span>{similarRecord && <RecordReading glyph={similar} kind={similarRecord.kind} entry={similarRecord.entry} textClassName="finder-heading-pinyin"/>}</> : 'Matches'}</h2><span className="finder-count" aria-live="polite">{strokes.length} {strokes.length === 1 ? 'stroke' : 'strokes'} drawn</span>{!status && <span className="finder-results-count">{hits.length} at {cap}% or more</span>}</div>
+        {/* Use the sound card's non-collapsible section header, not a separate title style. */}
+        <ExampleTabBar sections={[{ id: 'matches', label: 'Matches', icon: ScanSearch }]} active="matches" panelId="finder-matches-panel" label="Finder sections" onSelect={() => {}} trailing={<span className="finder-count" aria-live="polite">{strokes.length} {strokes.length === 1 ? 'stroke' : 'strokes'} drawn{!status && <> · {hits.length} at {cap}% or more</>}</span>}/>
+        <div id="finder-matches-panel" role="tabpanel" aria-labelledby="finder-matches-panel-matches">
+
+    <div className="lesson-filter finder-scope finder-match-controls">
+      <FilterSelect label="Search in" ariaLabel="Search in" value={scope} items={FINDER_SCOPES.map(s => ({ value: s.key, label: s.label }))} onValueChange={value => { const selected = FINDER_SCOPES.find(s => s.key === value); if (selected) onScope(selected.key); }}/>
+      <FilterSelect label="Similarity" ariaLabel="Minimum similarity" value={String(cap)} items={FINDER_CAP_OPTIONS.map(c => ({ value: String(c), label: `${c}%+` }))} onValueChange={value => setCap(Number(value))}/>
+      <Button variant="outline" size="sm" className={`stroke-pill canvas-switch finder-sub-stroke${subStrokes ? ' is-on' : ''}`} aria-label="Sub-stroke matching" title="Match groups of recorded strokes rather than only whole glyphs. Similarity is not certainty." aria-pressed={subStrokes} onClick={() => onSubStrokes?.(!subStrokes)}>{subStrokes && <Check size={16} aria-hidden="true"/>}Sub-stroke</Button>
+      <RecordLayoutToggle list={list} onChange={value => onList?.(value)}/>
+    </div>
+        <div className="finder-matches-scroll global-search-results" tabIndex={0} role="region" aria-label="Scrollable matches">
         {loadError ? <div className="record-gap"><p className="finder-status">Stroke data couldn’t load.</p><Button variant="outline" onClick={() => setRetry(n => n + 1)}>Try again</Button></div>
           : matching && !hits.length ? <div className="record-gap"><p className="finder-status">Comparing strokes…</p></div>
           : status ? <div className="record-gap"><p className="finder-status">{status}</p></div>
-          : <div ref={sideRef} className="finder-hits finder-hits-side">{hits.slice(0, beside).map(hit => tile(hit))}</div>}
+          : <div className={`finder-hits${list ? ' finder-hits-list' : ''}`}><IncrementalList items={hits} resetKey={results} chunk={60} renderItem={tile}/></div>}
+        </div>
+        </div>
       </section>
-      {!status && !loadError && hits.length > beside && <section className="finder-hits finder-rest" aria-label="More matches">
-        <IncrementalList items={hits.slice(beside)} resetKey={results} chunk={60} renderItem={hit => tile(hit)}/>
-      </section>}
     </div>
   </div></SentenceHints>;
 }

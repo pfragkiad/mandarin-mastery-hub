@@ -1,11 +1,16 @@
-import { useEffect, useMemo, useState, type ReactNode } from 'react';
-import { MeaningText } from './meaning-text';
-import { Printer } from 'lucide-react';
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { trimTranslationPeriod } from './meaning-text';
+import { primaryReading } from '@/lib/catalog-store';
+import { exactReadingLead, glyphLead } from '@/lib/vocabulary-meaning';
+import { leadingSense } from '@/lib/translation-senses';
+import { Download, Printer } from 'lucide-react';
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from '@/components/ui/dialog';
 import { Button } from '@/components/ui/button';
 import { Switch } from '@/components/ui/switch';
-import { buildPracticePages, PRACTICE_CELLS_PER_ROW, type PracticeBlock, type PracticeToken } from '@/lib/practice-layout';
+import { buildPracticePages, PRACTICE_CELLS_PER_ROW, PRACTICE_PAPER, type PracticePaper, type PracticeBlock, type PracticeToken } from '@/lib/practice-layout';
 import { loadStrokeGeometry } from '@/lib/character-enrichment';
+import { preparePracticePdf, downloadPracticePdf } from './practice-sheet-pdf';
+import { WritingCellGuides } from './writing-cell-guides';
 
 type StrokeModel = { strokes: string[] } | null;
 
@@ -35,9 +40,7 @@ function WritingCell({ token, kind, diagonal, assets, completedStrokes }: { toke
   const glyph = kind === 'blank' ? '' : (token?.text ?? '');
   return (
     <svg className={`writing-cell ${kind}`} viewBox="0 0 100 100" role="img" aria-label={completedStrokes !== undefined ? `${glyph}: ${completedStrokes} of ${model?.strokes.length ?? 0} strokes` : kind === 'blank' ? 'Blank writing box' : `${kind === 'trace' ? 'Trace' : 'Model'} ${glyph}`}>
-      <rect x=".6" y=".6" width="98.8" height="98.8" fill="none" stroke="currentColor" strokeWidth="1.2" className="cell-frame" />
-      <path d="M50 1 V99 M1 50 H99" fill="none" stroke="currentColor" strokeWidth=".8" strokeDasharray="3 3" className="cell-cross" />
-      {diagonal && <path d="M1 1 L99 99 M99 1 L1 99" fill="none" stroke="currentColor" strokeWidth=".65" strokeDasharray="3 3" className="cell-diagonal" />}
+      <WritingCellGuides diagonal={diagonal}/>
       {glyph && (model ? (
         <g className="writing-glyph" transform="translate(5,84.1015625) scale(.087890625,-.087890625)">
           {model.strokes.slice(0, completedStrokes).map((path, i) => <path d={path} key={i} />)}
@@ -126,7 +129,16 @@ export function PracticeFooterRow({ children }: { children?: ReactNode }) {
  *  X) stacked on the calling card. It must be a real nested Dialog: the detail card is a modal
  *  Dialog, so a plain portal beside it receives no clicks. Printing hides everything except
  *  this window (body.practice-printing rules in styles.css). */
-export function PracticeSheet({ text, pinyin, meaning, onClose, outlines }: { text: string; pinyin?: string | undefined; meaning?: string | undefined; onClose: () => void; outlines?: Record<string, StrokeModel> | undefined }) {
+export function PracticeSheet({ text, pinyin: recordedPinyin, meaning: recordedMeaning, kind = 'Characters', onClose, outlines }: { text: string; pinyin?: string | undefined; meaning?: string | undefined; kind?: string; onClose: () => void; outlines?: Record<string, StrokeModel> | undefined }) {
+  // Paper has one reading/meaning, not the character-wide definition. Exact vocabulary
+  // entries and component-owned text stay independent of same-glyph character readings.
+  const character = /^Characters?$/.test(kind) && Array.from(text).length === 1;
+  const pinyin = character ? primaryReading(text) ?? recordedPinyin?.split('/')[0]?.trim() : recordedPinyin;
+  const meaning = recordedMeaning ? character
+    ? exactReadingLead(text, pinyin ?? '', recordedMeaning).lead
+    : /^(?:Components?|Radicals?)$/.test(kind)
+      ? glyphLead(kind, text, pinyin ?? '', recordedMeaning).lead
+      : leadingSense(recordedMeaning).lead : undefined;
   const readings = pinyin?.trim().split(/\s+/) ?? [];
   const tokens = useMemo<PracticeToken[]>(() => {
     const glyphs = Array.from(text).filter(ch => /[㐀-鿿豈-﫿\u31C0-\u31EF]/.test(ch));
@@ -138,10 +150,27 @@ export function PracticeSheet({ text, pinyin, meaning, onClose, outlines }: { te
   const [showMeaning, setShowMeaning] = useState(true);
   const [showCumulative, setShowCumulative] = useState(true);
   const [printing, setPrinting] = useState(false);
+  const [paper, setPaper] = useState<PracticePaper>('A4');
+  const preview = useRef<HTMLDivElement>(null);
+  const [pdf, setPdf] = useState<{ key: string; blob: Blob } | null>(null);
+  const [pdfError, setPdfError] = useState('');
+  const [pdfAttempt, setPdfAttempt] = useState(0);
   const models = useStrokeModels(tokens, outlines);
   const pages = useMemo(() => buildPracticePages(tokens, rows, showCumulative
     ? Object.fromEntries(Object.entries(models.assets).map(([glyph, model]) => [glyph, model?.strokes.length ?? 0]))
-    : {}), [tokens, rows, showCumulative, models.assets]);
+    : {}, paper), [tokens, rows, showCumulative, models.assets, paper]);
+  const pdfKey = JSON.stringify([text, pinyin, meaning, paper, rows, diagonal, showPinyin, showMeaning, showCumulative, models.loading]);
+  const readyPdf = pdf?.key === pdfKey ? pdf.blob : null;
+  // Prepare before the click so Download remains a direct user gesture on phones.
+  useEffect(() => {
+    if (models.loading || !preview.current) return;
+    let live = true;
+    setPdfError('');
+    void preparePracticePdf(preview.current, paper).then(blob => {
+      if (live) setPdf({ key: pdfKey, blob });
+    }, () => { if (live) setPdfError('The PDF could not be prepared. Try again, or use Print to save as PDF.'); });
+    return () => { live = false; };
+  }, [pdfKey, pdfAttempt, paper, models.loading]);
   const singleCharacter = new Set(tokens.map(t => t.text)).size === 1;
   useEffect(() => {
     document.body.classList.add('practice-printing');
@@ -161,13 +190,20 @@ export function PracticeSheet({ text, pinyin, meaning, onClose, outlines }: { te
     } finally { setPrinting(false); }
   };
   const fallback = Object.values(models.assets).some(asset => asset === null);
+  const size = PRACTICE_PAPER[paper];
   return <Dialog open onOpenChange={open => { if (!open) onClose(); }}>
     {/* Explicit dismissal only (X or Escape), like the detail cards underneath. */}
     <DialogContent className="practice-sheet-root" onInteractOutside={event => event.preventDefault()}>
       <DialogTitle className="no-print">Handwriting practice sheet</DialogTitle>
-      <DialogDescription className="no-print">{pages.length} A4 {pages.length === 1 ? 'page' : 'pages'} · Print at 100%, without headers or footers. You can also save it as a PDF.</DialogDescription>
+      <style>{`@media print { @page { size: ${paper}; margin: 0; } body.practice-printing .practice-page { width: ${size.width}mm; height: ${size.height - 1}mm; } }`}</style>
+      <DialogDescription className="no-print">{pages.length} {paper} {pages.length === 1 ? 'page' : 'pages'} · Print at 100%, without headers or footers, or download a PDF.</DialogDescription>
       <div className="practice-preview-controls no-print">
         <div className="practice-options">
+          <label>Paper size
+            <select value={paper} onChange={e => setPaper(e.target.value === 'Letter' ? 'Letter' : 'A4')}>
+              <option value="A4">A4</option><option value="Letter">Letter</option>
+            </select>
+          </label>
           {!singleCharacter && (
             <label>
               Rows per character
@@ -199,12 +235,16 @@ export function PracticeSheet({ text, pinyin, meaning, onClose, outlines }: { te
           <Button className="practice-preview-print" onClick={() => void print()} disabled={models.loading || printing}>
             <Printer />{models.loading ? 'Preparing models…' : printing ? 'Opening print dialog…' : 'Print practice sheet'}
           </Button>
+          <Button className="practice-preview-download" variant="outline" disabled={!readyPdf} onClick={() => {
+            if (readyPdf) void downloadPracticePdf(readyPdf, `mandarin-practice-${text}-${paper}.pdf`).catch(() => setPdfError('The PDF could not be downloaded. Try again, or use Print.'));
+          }}><Download/>{readyPdf ? 'Download PDF' : 'Preparing PDF…'}</Button>
         </div>
+        {pdfError && <p role="alert">{pdfError} <Button variant="link" onClick={() => { setPdf(null); setPdfAttempt(value => value + 1); }}>Try again</Button></p>}
         {fallback && <p className="muted text-sm">Some stroke outlines are unavailable; those models use your reading font instead.</p>}
       </div>
-      <div className="practice-pages" aria-label="Practice sheet preview" aria-busy={models.loading}>
+      <div ref={preview} className="practice-pages" aria-label="Practice sheet preview" aria-busy={models.loading}>
         {pages.map((page, i) => (
-          <article className="practice-page" key={i}>
+          <article className="practice-page" style={{ aspectRatio: `${size.width} / ${size.height}` }} key={i}>
             <header className="practice-paper-header">
               <div className="practice-paper-heading">
                 <h2>Mandarin handwriting practice</h2>
@@ -218,7 +258,8 @@ export function PracticeSheet({ text, pinyin, meaning, onClose, outlines }: { te
                 <span lang="zh-CN">{text}</span>
                 {showPinyin && pinyin && <span className="pinyin">{pinyin}</span>}
               </div>
-              {showMeaning && meaning && <p className="practice-translation"><MeaningText text={meaning}/></p>}
+              {/* Paper-only text: dictionary references must never mount audio controls. */}
+              {showMeaning && meaning && <p className="practice-translation">{trimTranslationPeriod(meaning)}</p>}
               {showCumulative && singleCharacter && tokens[0] && <CumulativeStrokeRow token={tokens[0]} diagonal={diagonal} assets={models.assets}/>}
               {!singleCharacter && <p className="practice-instruction">Read the model. Trace the light characters. Write in the empty squares.</p>}
             </header>

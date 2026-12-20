@@ -1,3 +1,4 @@
+import { TileStampHint } from './tile-stamp-hint';
 import { SourceInfo } from '@/components/tutor/source-info';
 import { practiceHint, switchFormHint } from '@/lib/tile-hints';
 import { formSwitchColumns } from '@/lib/form-switch-columns';
@@ -40,9 +41,9 @@ export function RadicalForms({ familyId, selectedKey, destination = 'reference',
     {/* Switch trays carry --form-switch-cols (formSwitchColumns: five forms wrap 3+2, never
         4+1) so the tray's CSS cap — one maximum width per tile — matches its own widest row:
         the picker stops growing there instead of stretching every form into a banner across a
-        wide (resized) detail window. Trays with more forms than fit one row (.is-balanced)
-        become an equal-width grid whose column count balances the rows. */}
-    <div className={`radical-form-list${layout === 'switch' && forms.length > 4 ? ' is-balanced' : ''}`} role="group" aria-label={`Forms of Kangxi radical ${family.id}`} style={layout === 'switch' ? { '--form-switch-cols': formSwitchColumns(forms.length) } as CSSProperties : undefined}>
+        wide (resized) detail window. Groups larger than two use an available-width grid so narrow trays wrap
+        before labels collide. Existing one/two-form layouts stay unchanged. */}
+    <div className={`radical-form-list${layout === 'switch' && forms.length > 2 ? ' is-multiple' : ''}`} role="group" aria-label={`Forms of Kangxi radical ${family.id}`} style={layout === 'switch' ? { '--form-switch-cols': formSwitchColumns(forms.length) } as CSSProperties : undefined}>
       {/* Practice's tray: one frame that slides to the chosen form instead of a border appearing. */}
       {layout === 'switch' && <FormSwitchThumb/>}
       {/* Purple marks exact recorded Traditional forms: historical Kangxi headings
@@ -54,7 +55,7 @@ export function RadicalForms({ familyId, selectedKey, destination = 'reference',
         const label = standInFormLabel(form.character) ?? radicalFormLabel(form, family, glyphScript(form.character), substitute);
         const className = `radical-form-choice ${substitute ? 'is-substitute w-full' : 'is-radical'} ${historicalRadicalHeading(form.character, family.id) || glyphScript(form.character) === 'Traditional' ? 'is-traditional' : ''} ${selectedKey === form.key ? 'is-selected' : ''}`;
         const strokes = `${form.strokeCount} ${form.strokeCount === 1 ? 'stroke' : 'strokes'}`;
-        const content = <>{layout === 'switch'
+        const content = <>{!hideGlyph && !substitute && <TileStampHint glyph={form.character} radicals={[family.id]} traditional={historicalRadicalHeading(form.character, family.id) || glyphScript(form.character) === 'Traditional'} kind="Radicals"/>}{layout === 'switch'
             ? <><FormSwitchGlyph glyph={shownGlyph(form.character)} hidden={hideGlyph}/><span className="form-switch-text"><b>{label}</b><small className={substitute ? 'pr-6' : undefined}>{form.strokeCount} {form.strokeCount === 1 ? 'stroke' : 'strokes'}{family.forms.filter(other => other.character === form.character).length > 1 && <span lang="zh-CN"> · {form.aliases.join(' ')}</span>}</small></span></>
             : <><strong lang="zh-CN">{shownGlyph(form.character)}</strong><span>{form.strokeCount} {form.strokeCount === 1 ? 'stroke' : 'strokes'}</span><small>{label}{family.forms.filter(other => other.character === form.character).length > 1 && <span lang="zh-CN"> · {form.aliases.join(' ')}</span>}</small></>}</>;
         // Tiles replace the history entry (never push): switching forms keeps the same card or

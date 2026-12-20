@@ -5,6 +5,7 @@ import { defaultWordRankSource, wordFrequencyStore, wordRank } from '@/lib/word-
 import { useWorkspace } from './workspace';
 import { GridCardPlaceholder } from './section-placeholder';
 import { cardWidth, gridColumnsFor } from './use-footer-fit-columns';
+import { SmallCardLayout } from './small-card-layout';
 
 /** Associated cards follow the displayed source rank, with missing ranks last and
  * stable ties. Unmatched entries retain recorded order and never acquire identities. */
@@ -52,6 +53,11 @@ export function LessonEntryGrid({ cards, className = 'lesson-grid lesson-vocab-g
  * never rerenders the cards. Re-measured on resize, content changes and web-font loads.
  */
 export function LessonFitGrid({ className, children }: { className: string; children: ReactNode }) {
+  return <SmallCardLayout>{list => <FittedLessonCards className={`${className}${list ? ' small-card-list' : ''}`}>{children}</FittedLessonCards>}</SmallCardLayout>;
+}
+
+/** Grid measurement stays mounted across layout changes; List's CSS fixes one track. */
+function FittedLessonCards({ className, children }: { className: string; children: ReactNode }) {
   const ref = useRef<HTMLDivElement>(null);
   useLayoutEffect(() => {
     const grid = ref.current;

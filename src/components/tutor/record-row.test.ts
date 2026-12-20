@@ -37,17 +37,18 @@ describe('List row fold-out meanings', () => {
   });
 });
 
-// Owner rule: the secondary actions fold into the "⋯" menu only when they would take more
-// than half the record's own card. Trace and Recall never enter it, and the bookmark stays
-// the rightmost control. The decision uses the measured button width, never a screen width.
+// The wide action grid keeps this measured overflow guard. The container layout separately
+// chooses the narrow bookmark/menu presentation; this helper never assumes a screen width.
 describe('List row action rail', () => {
   const allButtons = 222; // six 32px buttons with 6px gaps
   it('keeps every button inline while the row has room for all of them', () => {
     expect(rowToolsNeedMenu(allButtons, 1200)).toBe(false);
     expect(rowToolsNeedMenu(allButtons, 443)).toBe(false);
+    expect(rowToolsNeedMenu(allButtons, 350)).toBe(false);
+    expect(rowToolsNeedMenu(allButtons, 222)).toBe(false);
   });
   it('folds the secondary actions once they would crowd the record', () => {
-    expect(rowToolsNeedMenu(allButtons, 441)).toBe(true);
-    expect(rowToolsNeedMenu(allButtons, 350)).toBe(true);
+    expect(rowToolsNeedMenu(allButtons, 220)).toBe(true);
+    expect(rowToolsNeedMenu(allButtons, 180)).toBe(true);
   });
 });

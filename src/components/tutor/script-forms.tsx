@@ -1,3 +1,4 @@
+import { TileStampHint } from './tile-stamp-hint';
 import { useEffect, useId, useState, type CSSProperties } from 'react';
 import { openDetailsHint, practiceHint, switchFormHint } from '@/lib/tile-hints';
 import { formSwitchColumns } from '@/lib/form-switch-columns';
@@ -83,7 +84,7 @@ export function ScriptForms({ glyph, kind = 'Characters', destination = 'referen
   // Only a plain verified pair replaces its information icon; other notes stay intact.
   const verifiedForm = !family && !sourceVariants.length && forms.length === 2
     ? forms.find(entry => entry.script === 'Traditional' && verifiedOneToOneRow(forms[0]?.hanzi ?? '', entry.hanzi)) : undefined;
-  const formList = <div className={`radical-form-list${layout === 'switch' && totalForms > 4 ? ' is-balanced' : ''}`} role="group" aria-label={`Script forms of ${glyph}`} style={layout === 'switch' ? { '--form-switch-cols': formSwitchColumns(totalForms) } as CSSProperties : undefined}>
+  const formList = <div className={`radical-form-list${layout === 'switch' && totalForms > 2 ? ' is-multiple' : ''}`} role="group" aria-label={`Script forms of ${glyph}`} style={layout === 'switch' ? { '--form-switch-cols': formSwitchColumns(totalForms) } as CSSProperties : undefined}>
     {/* Practice's tray: one frame that slides to the chosen form instead of a border appearing. */}
     {layout === 'switch' && <FormSwitchThumb/>}
     {layout === 'switch' && verifiedForm && <span className="form-pair-marker"><VerifiedPairBadge glyph={verifiedForm.hanzi}/></span>}
@@ -94,9 +95,10 @@ export function ScriptForms({ glyph, kind = 'Characters', destination = 'referen
       const rank = usageOrder.loaded ? usageRank(entry, kind, preferences.includeTraditional, rankSource) : null;
       const scriptName = formLabel(entry.hanzi, entry.script).toLowerCase();
       const strokes = entry.strokes !== undefined ? `${entry.strokes} ${entry.strokes === 1 ? 'stroke' : 'strokes'}` : 'Strokes not recorded';
+      const stamp = !hideGlyph && entry.script === 'Traditional' ? <TileStampHint glyph={entry.hanzi} traditional/> : null;
       const content = layout === 'switch'
-        ? <><FormSwitchGlyph glyph={entry.hanzi} hidden={hideGlyph}/><span className="form-switch-text"><b>{formLabel(entry.hanzi, entry.script)}</b><small>{strokes}</small></span></>
-        : <><strong lang="zh-CN">{entry.hanzi}</strong><span>{strokes}</span><small>{formLabel(entry.hanzi, entry.script)}{usageOrder.loaded && <> · {rank === null ? 'Unranked' : `${rankName} #${rank.toLocaleString('en-US')}`}</>}</small></>;
+        ? <>{stamp}<FormSwitchGlyph glyph={entry.hanzi} hidden={hideGlyph}/><span className="form-switch-text"><b>{formLabel(entry.hanzi, entry.script)}</b><small>{strokes}</small></span></>
+        : <>{stamp}<strong lang="zh-CN">{entry.hanzi}</strong><span>{strokes}</span><small>{formLabel(entry.hanzi, entry.script)}{usageOrder.loaded && <> · {rank === null ? 'Unranked' : `${rankName} #${rank.toLocaleString('en-US')}`}</>}</small></>;
       return <Button key={entry.id} asChild variant="ghost" className={`radical-form-choice ${entry.script === 'Traditional' ? 'is-traditional' : ''} ${selected ? 'is-selected' : ''}`}>
         {destination === 'practice'
           ? <Link to="/strokes" search={prev => { const { focus: _focus, family: _family, variant: _variant, ...rest } = prev as Record<string, unknown>; return { ...rest, character: entry.hanzi, ...(mode ? { mode } : {}) }; }} replace resetScroll={false} aria-current={selected ? 'true' : undefined} title={practiceHint(entry.hanzi, selected)} aria-label={`${scriptName} form · ${practiceHint(entry.hanzi, selected)}`}>{content}</Link>
@@ -278,7 +280,7 @@ export function RelatedWrittenForms({ glyph, kind = 'Characters' }: { glyph: str
         const rank = usageOrder.loaded ? usageRank(entry, kind, preferences.includeTraditional, rankSource) : null;
         // "Also traditional" only when a note documents the key unchanged in traditional writing.
         const alsoTraditional = entry.hanzi === head && entry.script === 'Simplified' && characterVariants.alsoTraditional.has(head);
-        const content = <><strong lang="zh-CN">{entry.hanzi}</strong><span className="form-switch-text"><b>{entry.pinyin || 'Pinyin not recorded'}</b><small>{label(entry)}{usageOrder.loaded && <> · {rank === null ? 'Unranked' : `${rankName} #${rank.toLocaleString('en-US')}`}</>}{alsoTraditional && <><br/>Simplified &amp; Traditional</>}</small></span></>;
+        const content = <>{entry.script === 'Traditional' && <TileStampHint glyph={entry.hanzi} traditional/>}<strong lang="zh-CN">{entry.hanzi}</strong><span className="form-switch-text"><b>{entry.pinyin || 'Pinyin not recorded'}</b><small>{label(entry)}{usageOrder.loaded && <> · {rank === null ? 'Unranked' : `${rankName} #${rank.toLocaleString('en-US')}`}</>}{alsoTraditional && <><br/>Simplified &amp; Traditional</>}</small></span></>;
         return <Button key={entry.id} asChild variant="ghost" className={`radical-form-choice related-form-choice ${entry.script === 'Traditional' ? 'is-traditional' : ''} ${selected ? 'is-selected' : ''}`}>
           {selected
             ? <span aria-current="true" title={switchFormHint(entry.hanzi, true)}>{content}</span>
@@ -302,13 +304,16 @@ export function IdiomForms({ simplified, traditional, selected, hideGlyph = fals
   return <div className="radical-family-section script-forms form-switch idiom-forms">
     <div className="radical-form-list" role="group" aria-label={`Script forms of ${simplified}`} style={{ '--form-switch-cols': 2 } as CSSProperties}>
       <FormSwitchThumb/>
+      {/* Every recorded idiom traditional field is one distinct counterpart of its simplified
+          headword; the badge never certifies an inferred or context-dependent character pair. */}
+      <span className="form-pair-marker"><VerifiedPairBadge glyph={traditional} simplified={simplified} idiom/></span>
       {tiles.map(tile => {
         const current = tile.id === selected;
         const hint = current ? `Drawing the ${tile.label.toLowerCase()} form` : `Draw the ${tile.label.toLowerCase()} form`;
         return <Button key={tile.id} asChild variant="ghost" className={`radical-form-choice ${tile.id === 'traditional' ? 'is-traditional' : ''} ${current ? 'is-selected' : ''}`}>
           {/* The character position belongs to the other form's character list, so it restarts. */}
           <Link to="." search={((prev: Record<string, unknown>) => { const { form: _form, focus: _focus, ...rest } = prev; return tile.id === 'traditional' ? { ...rest, form: 'traditional' } : rest; }) as never} replace resetScroll={false} data-replace="true" aria-current={current ? 'true' : undefined} title={hint} aria-label={`${tile.label} form · ${hint}`}>
-            <FormSwitchGlyph glyph={tile.text} hidden={hideGlyph}/><span className="form-switch-text"><b>{tile.label}</b></span>
+            {!hideGlyph && tile.id === 'traditional' && <TileStampHint glyph={tile.text} traditional counterpart={simplified}/>}<FormSwitchGlyph glyph={tile.text} hidden={hideGlyph}/><span className="form-switch-text"><b>{tile.label}</b></span>
           </Link>
         </Button>;
       })}

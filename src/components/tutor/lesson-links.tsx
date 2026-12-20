@@ -4,12 +4,15 @@ import { BookText, ChevronRight } from 'lucide-react';
 import { characterLessons } from '@/lib/lessons';
 import { lessonsForWord } from '@/lib/lesson-curricula';
 import type { Word } from '@/lib/mandarin';
-import { CardSourceAction, type CardSourceDestination } from './record-card-footer';
+import { CardSourceAction, CardSourceUnavailable, type CardSourceDestination } from './record-card-footer';
 
 /**
- * Lesson links on record cards: CharacterLessonsSection/Indicator for Characters records
- * (lessons about that character) and WordLessonsSection/Indicator for Vocabulary words
- * (course lessons that teach that exact HSK word).
+ * Lesson links on record cards: CharacterLessonsSection for Characters records (lessons about
+ * that character) and WordLessonsSection/Indicator for Vocabulary words (course lessons that
+ * teach that exact HSK word).
+ *
+ * Owner rule (2026-12-15): lessons are for words only, so a glyph card carries no Lessons
+ * action; the section inside the glyph detail card stays.
  *
  * Lessons about one exact Characters record, shown on its details card (characters-page.tsx).
  * Inputs: the record's ID and exact hanzi. Matching uses the lesson's recorded
@@ -26,15 +29,6 @@ export function CharacterLessonsSection({ recordId, hanzi }: { recordId: string;
       <Link to="/lessons/$lessonId" params={{ lessonId: l.id }} className="detail-arrow-link small-card-target" aria-label={`Open lesson: ${l.title}`} title={`Open lesson: ${l.title}`}><ChevronRight aria-hidden="true"/></Link>
     </div></li>)}</ul>
   </ExampleSection>;
-}
-
-/** Card indicator (top row, beside "In a phrase available"): a book when a lesson covers this exact character. */
-export function CharacterLessonIndicator({ recordId, hanzi, destination }: { recordId: string; hanzi: string; destination?: CardSourceDestination }) {
-  const count = characterLessons(recordId, hanzi).length;
-  if (!count) return null;
-  const label = count === 1 ? 'Lesson available' : `${count} lessons available`;
-  if (destination) return <CardSourceAction destination={destination} label={`Open lessons for ${hanzi}`}><BookText className="catalog-source-icon" aria-hidden="true"/></CardSourceAction>;
-  return <span title={label}><BookText className="catalog-source-icon" aria-label={label}/></span>;
 }
 
 /** The exact Vocabulary record a word card shows (its entry carries the HSK identity). */
@@ -60,10 +54,11 @@ export function WordLessonsSection({ word }: { word: Word }) {
   </ExampleSection>;
 }
 
-/** Word card indicator (top row): a book when a course lesson teaches this exact HSK word. */
-export function WordLessonIndicator({ word, destination }: { word: Word; destination?: CardSourceDestination }) {
+/** Word card indicator (top row): a book when a course lesson teaches this exact HSK word.
+ * With `unavailableLabel` the card keeps the slot and crosses the book out instead of dropping it. */
+export function WordLessonIndicator({ word, destination, unavailableLabel }: { word: Word; destination?: CardSourceDestination; unavailableLabel?: string | undefined }) {
   const count = wordLessons(word).length;
-  if (!count) return null;
+  if (!count) return unavailableLabel ? <CardSourceUnavailable label={unavailableLabel} text="Lessons"><BookText className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable> : null;
   const label = count === 1 ? 'Lesson available' : `${count} lessons available`;
   if (destination) return <CardSourceAction destination={destination} label={`Open lessons for ${word.hanzi}`}><BookText className="catalog-source-icon" aria-hidden="true"/></CardSourceAction>;
   return <span title={label}><BookText className="catalog-source-icon" aria-label={label}/></span>;

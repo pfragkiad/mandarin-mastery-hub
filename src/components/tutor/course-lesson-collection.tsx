@@ -177,20 +177,20 @@ export function CourseLessonCollection({
     ? `${course?.shortTitle ?? course?.title ?? courseId} · ${selectedIds.length ? `${selectedIds.filter(x => x !== NO_LESSONS).length} lessons` : 'All'}`
     : 'Course lessons';
 
-  return <GameField label="Course collections">
+  return <GameField label="Course compilations">
     <Popover open={open} onOpenChange={setOpen}>
       <PopoverTrigger asChild>
         <Button type="button" variant="outline" size="sm"
           className={`saved-filter-toggle course-lesson-trigger${active ? ' selected' : ''}`}
           aria-pressed={active}
-          aria-label={active ? `Course lessons collection: ${summary}` : 'Choose a course lessons collection'}>
+          aria-label={active ? `Course lessons compilation: ${summary}` : 'Choose a course lessons compilation'}>
           {active ? <Check aria-hidden="true" /> : <BookOpen aria-hidden="true" />}
           <span className="course-lesson-trigger-label">{summary}</span>
           <ChevronDown className={open ? 'is-open' : ''} aria-hidden="true" />
         </Button>
       </PopoverTrigger>
       <PopoverContent side="bottom" align="start" sideOffset={4} collisionPadding={12}
-        className="game-range-popover course-lesson-popover" aria-label="Course lessons collection">
+        className="game-range-popover course-lesson-popover" aria-label="Course lessons compilation">
         <CourseLessonPickerBody
           courseId={courseId}
           selectedIds={selectedIds}

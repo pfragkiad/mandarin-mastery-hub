@@ -6,7 +6,7 @@ import { Play, RotateCcw, Target } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { libraryEntries } from "@/lib/character-library";
 import { filterWords, parseSelectedLevels, vocabularyFacetOptions, vocabularyKind } from "@/lib/mandarin";
-import { ALL_SUBTOPICS, inSubtopic, subtopicById, subtopicOptions } from "@/lib/vocabulary-subtopics";
+import { ALL_SUBTOPICS, inSubtopic, subtopicById } from "@/lib/vocabulary-subtopics";
 import { lessonCourseIds, lessonDeckGroups, lessonDeckIds, lessonDeckTitle, type LessonDeckGroup } from "@/lib/flashcard-lessons";
 import { libraryFilterOptions } from "@/lib/library-filter-options";
 import { includeScript } from "@/lib/learning-preferences";
@@ -26,6 +26,7 @@ import { GameBookmarkCollection } from "./saved-filter";
 import { GameSetup, GameReady, deckSummary } from "./game-setup";
 import { GameChoices, GameFilters, GameField, GameLevelPills, StrokeRangeControl, FrequencyRangeControl } from "./game-controls";
 import { TopicSelect } from "./topic-select";
+import { topicSelectionFacets } from '@/lib/topic-selection';
 import { formatStrokeRangeLabel } from "@/lib/stroke-range";
 import { GamePlayBar, GameResults, MissedTick, ReviewReason, toggleSkipped, useRoundEnd } from "./game-round";
 import { TileBookmark } from "./record-card-footer";
@@ -94,9 +95,8 @@ export function DrawingGamePage({
     const draftSubtopic = draft.subtopic || ALL_SUBTOPICS;
     const kindItems = words.filter((word) => includeScript(word.script, preferences.includeTraditional) && (!draft.saved || saved.includes(word.id)) && (!inLesson || inLesson.has(word.id)));
     const facets = vocabularyFacetOptions(kindItems.filter((w) => inSubtopic(w, draftSubtopic)), { collection: draft.collection || "All collections", level: draft.level || "All levels", pos: draft.pos || "All types" });
-    const topicFacets = vocabularyFacetOptions(kindItems, { collection: "All collections", level: draft.level || "All levels", pos: draft.pos || "All types" });
-    const subtopics = subtopicOptions(filterWords(kindItems, "", "All collections", draft.level || "All levels", "All words", [], false, draft.pos || "All types"), "All collections", draftSubtopic);
-    return { collections: topicFacets.collections, levels: facets.levels, pos: facets.pos, subtopics };
+    const topicFacets = topicSelectionFacets(filterWords(kindItems, "", "All collections", draft.level || "All levels", "All words", [], false, draft.pos || "All types"), draft.collection || "All collections", draftSubtopic);
+    return { ...topicFacets, levels: facets.levels, pos: facets.pos };
   };
   const glyphFacets = (draft: DrawingSearch, draftKind: Exclude<DrawingSearch["kind"], "Words" | undefined>) => {
     const inLesson = draftKind === "Characters" ? lessonIdsFor(draft) : undefined;
@@ -525,7 +525,7 @@ export function DrawingGamePage({
                   <MeaningText text={prompt.meaning} />
                 </span>
                 <ReviewReason reason={reasons.get(entry.id) ?? "passed"} />
-                <TileBookmark hanzi={prompt.hanzi} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)} />
+                <TileBookmark recordId={entry.id} hanzi={prompt.hanzi} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)} />
               </MissedTick>
             );
           })}

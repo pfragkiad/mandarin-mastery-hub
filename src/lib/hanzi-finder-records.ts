@@ -53,7 +53,7 @@ export function finderRecord(glyph: string, scope: FinderScope, includeTradition
   if (entry && kind && scope === 'Radicals' && kind !== 'Radicals' && !isRadicalGlyph(entry, kind)) return null;
   if (!entry) {
     const variant = scope === 'all' || scope === 'Radicals' ? radicalVariantRecord(glyph) : undefined;
-    return variant && includeScript(variant.script, includeTraditional) ? { kind: 'Radicals', kindLabel: kindLabels.Radicals, entry: variant } : null;
+    return variant && includeScript(variant.script, includeTraditional) ? { kind: 'Radicals', kindLabel: 'Radical variant', entry: variant } : null;
   }
   if (!kind || !includeScript(entry.script, includeTraditional)) return null;
   return { kind, kindLabel: matchLabel(kind, entry), entry };

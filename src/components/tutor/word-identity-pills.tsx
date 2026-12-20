@@ -1,3 +1,4 @@
+import { HintPill } from './click-hint';
 import type { Word } from '@/lib/mandarin';
 import { vocabularyKind } from '@/lib/mandarin';
 import { formatHskLevel, phraseStyle } from '@/lib/data-contract';
@@ -23,10 +24,10 @@ export function WordIdentityPills({ word, traditional = true, hsk = true }: { wo
   const isPhrase = vocabularyKind(word) === 'phrase';
   const idiomRank = word.idiomMeta?.rank;
   return <>
-    {hskIdentity && <span className="word-hsk-id hsk-level-pill" title={hskIdentity.title}>{hskIdentity.label}</span>}
+    {hskIdentity && <HintPill className="word-hsk-id hsk-level-pill" title={hskIdentity.title}>{hskIdentity.label}</HintPill>}
     {idiomRank != null && <UsageLabel rank={idiomRank} scale="idiom" compact title={`How often ${word.hanzi} appears in the THUOCL chengyu corpus.`}/>}
     {radicalNumber !== undefined && <RadicalPill number={radicalNumber} title="Sourced Kangxi radical identity of this character"/>}
-    {traditional && word.script === 'Traditional' && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}
+    {traditional && word.script === 'Traditional' && <HintPill className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</HintPill>}
     {isPhrase && <PhraseStylePill word={word}/>}
   </>;
 }
@@ -42,7 +43,7 @@ export function PhraseStylePill({ word }: { word: Word }) {
 /** One recorded style pill for phrase records and individual sentence examples.
  * Example callers supply their own recorded style, never the parent word's. */
 export function SentenceStylePill({ style, sentence = false }: { style: 'Conversational' | 'Written'; sentence?: boolean }) {
-  return <span className={`word-hsk-id phrase-style-pill${sentence ? ' sentence-style-pill' : ''}`} title={`${style} style, as recorded with the sentence`}>{style}</span>;
+  return <HintPill className={`word-hsk-id phrase-style-pill${sentence ? ' sentence-style-pill' : ''}`} title={`${style} style, as recorded with the sentence`}>{style}</HintPill>;
 }
 
 /**

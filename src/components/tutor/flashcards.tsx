@@ -5,6 +5,7 @@ import { courses as allCourses } from '@/lib/lesson-curricula';
 import { DraftFilterForm } from './filter-form';
 import { FilterSelect } from './filter-select';
 import { TopicSelect } from './topic-select';
+import { topicSelectionFacets } from '@/lib/topic-selection';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { GameSetup, GameReady, deckSummary } from './game-setup';
 import { GameChoices, GameFilters, GameField, GameLevelPills, StrokeRangeControl, FrequencyRangeControl } from './game-controls';
@@ -28,7 +29,7 @@ import { Switch } from '@/components/ui/switch';
 import { includeScript } from '@/lib/learning-preferences';
 import { collections as allCollections, filterWords, matchesLevel, matchesTopic, parseSelectedLevels, partOfSpeechList, vocabularyFacetOptions, vocabularyKind, type Word } from '@/lib/mandarin';
 import { ALL_IDIOM_BANDS, filterIdioms, loadIdioms, type IdiomRankClass } from '@/lib/idioms';
-import { ALL_SUBTOPICS, inSubtopic, subtopicById, subtopicOptions } from '@/lib/vocabulary-subtopics';
+import { ALL_SUBTOPICS, inSubtopic, subtopicById } from '@/lib/vocabulary-subtopics';
 import { libraryFilterOptions } from '@/lib/library-filter-options';
 import { DEFAULT_FLASHCARD_KIND, flashcardKindLabel, flashcardKinds, flashcardVocabularyKind } from '@/lib/flashcard-filters';
 import { matchesPhraseStyle } from '@/lib/data-contract';
@@ -48,20 +49,20 @@ const shuffle = <T,>(a: T[]) => { const b = [...a]; for (let i = b.length - 1; i
 const deckSizes = ROUND_SIZES; // shared with every game
 
 /** `category` is a flashcardKinds value (glyph kind or Words/Phrases); `collection` narrows vocabulary ('' = all collections). */
-export type FlashcardFilters = { category: string; collection?: string | undefined; subtopic?: string | undefined; level: string; pos: string; usage: string; strokes?: string | undefined; saved?: boolean | undefined; /** '1' widens the rank group to rank 1..group end ("include lower ranks"). */ usageUpTo?: '1' | undefined; /** '1' widens the stroke count to 1..count ("include fewer strokes"). */ strokesUpTo?: '1' | undefined; /** Phrases only: recorded sentence style (Conversational / Written / Unclassified); empty = all styles. */ style?: string | undefined; /** Custom collection: a course ID (e.g. conversational-mandarin). */ course?: string | undefined; /** Legacy single-lesson ID for Characters. */ lesson?: string | undefined; /** Comma-separated lesson IDs within `course` (empty = all lessons in that course). */ lessons?: string | undefined; /** Which recorded lesson items to include: both, vocabulary, or expressions. */ lessonContent?: LessonFlashcardContent | undefined; /** Characters only: the frequency source the Rank filter uses (absent = the Preferences default). */ rank?: RankSource | undefined };
+export type FlashcardFilters = { category: string; collection?: string | undefined; subtopic?: string | undefined; level: string; pos: string; usage: string; strokes?: string | undefined; saved?: boolean | undefined; /** '1' widens the rank group to rank 1..group end ("include lower ranks"). */ usageUpTo?: '1' | undefined; /** '1' widens the stroke count to 1..count ("include fewer strokes"). */ strokesUpTo?: '1' | undefined; /** Phrases only: recorded sentence style (Conversational / Written / Unclassified); empty = all styles. */ style?: string | undefined; /** Custom collection: a course ID (e.g. conversational-mandarin). */ course?: string | undefined; /** Legacy single-lesson ID for Characters. */ lesson?: string | undefined; /** Comma-separated lesson IDs within `course` (empty = all lessons in that course). */ lessons?: string | undefined; /** Which recorded lesson items to include: both, vocabulary, or expressions. */ lessonContent?: LessonFlashcardContent | undefined; /** Characters only: the frequency source the Rank filter uses (absent = the Preferences default). */ rank?: RankSource | undefined; /** Saved decks only: the bookmark collection's ID (absent or unknown = Default). */ savedCollection?: string | undefined };
 /** Last answer → results: the bar's 0.3s fill to 100% plus a short hold before the switch. */
 const FINISH_PAUSE_MS = 450;
 const idiomBandRangeLabel = (band: IdiomRankClass) => `${band.from.toLocaleString('en-US')}–${band.to.toLocaleString('en-US')}`;
 
-export function FlashcardsPage({ category: controlledCategory, collection: controlledCollection, subtopic: controlledSubtopic, level: controlledLevel, pos: controlledPos, usage: controlledUsage, strokes: controlledStrokes, saved: controlledSaved, usageUpTo: controlledUsageUpTo, strokesUpTo: controlledStrokesUpTo, style: controlledStyle, course: controlledCourse, lesson: controlledLesson, lessons: controlledLessons, lessonContent: controlledLessonContent, rank: controlledRank, onFiltersChange }: Partial<FlashcardFilters> & { onFiltersChange?: (filters: FlashcardFilters) => void } = {}) {
-  const { items, preferences, saved, toggleSaved, catalogVersion, wordFrequencyVersion, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency } = useWorkspace();
+export function FlashcardsPage({ category: controlledCategory, collection: controlledCollection, subtopic: controlledSubtopic, level: controlledLevel, pos: controlledPos, usage: controlledUsage, strokes: controlledStrokes, saved: controlledSaved, usageUpTo: controlledUsageUpTo, strokesUpTo: controlledStrokesUpTo, style: controlledStyle, course: controlledCourse, lesson: controlledLesson, lessons: controlledLessons, lessonContent: controlledLessonContent, rank: controlledRank, savedCollection: controlledSavedCollection, onFiltersChange, picker }: Partial<FlashcardFilters> & { onFiltersChange?: (filters: FlashcardFilters) => void; /** Picker mode (Collections' "New collection from library"): only the "what" filters and the match count are shown, and `footer` receives every matching card with the selection's summary to render the closing fields and actions. No round is dealt and the game session is left untouched. */ picker?: { footer: (cards: FlashCard[], selection: string, ready: boolean) => ReactNode } } = {}) {
+  const { items, preferences, saved, toggleSaved, bookmarkCollections = [], catalogVersion, wordFrequencyVersion, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency } = useWorkspace();
   const wantedLevels = !controlledCourse && !controlledLesson && controlledCategory !== 'Phrases' && controlledLevel && controlledLevel !== 'All levels' ? parseSelectedLevels(controlledLevel) : undefined;
   const wantedKey = wantedLevels?.join(',') ?? '';
   useEffect(() => { ensureVocabulary?.(wantedLevels); }, [ensureVocabulary, wantedKey]);
   const [idiomWords, setIdiomWords] = useState<Word[]>([]);
   const [idiomRankClasses, setIdiomRankClasses] = useState<IdiomRankClass[]>([]);
   const [localFilters, setLocalFilters] = useState<FlashcardFilters>({ category: DEFAULT_FLASHCARD_KIND, collection: '', level: 'All levels', pos: 'All types', usage: '', strokes: '' });
-  const applied: FlashcardFilters = { category: controlledCategory ?? localFilters.category, collection: controlledCollection ?? localFilters.collection ?? '', subtopic: controlledSubtopic ?? localFilters.subtopic ?? '', level: controlledLevel ?? localFilters.level, pos: controlledPos ?? localFilters.pos, usage: controlledUsage ?? localFilters.usage, strokes: controlledStrokes ?? localFilters.strokes, saved: controlledSaved ?? localFilters.saved, usageUpTo: controlledUsageUpTo ?? localFilters.usageUpTo, strokesUpTo: controlledStrokesUpTo ?? localFilters.strokesUpTo, style: controlledStyle ?? localFilters.style, course: controlledCourse ?? localFilters.course, lesson: controlledLesson ?? localFilters.lesson, lessons: controlledLessons ?? localFilters.lessons, lessonContent: controlledLessonContent ?? localFilters.lessonContent, rank: controlledRank ?? localFilters.rank };
+  const applied: FlashcardFilters = { category: controlledCategory ?? localFilters.category, collection: controlledCollection ?? localFilters.collection ?? '', subtopic: controlledSubtopic ?? localFilters.subtopic ?? '', level: controlledLevel ?? localFilters.level, pos: controlledPos ?? localFilters.pos, usage: controlledUsage ?? localFilters.usage, strokes: controlledStrokes ?? localFilters.strokes, saved: controlledSaved ?? localFilters.saved, usageUpTo: controlledUsageUpTo ?? localFilters.usageUpTo, strokesUpTo: controlledStrokesUpTo ?? localFilters.strokesUpTo, style: controlledStyle ?? localFilters.style, course: controlledCourse ?? localFilters.course, lesson: controlledLesson ?? localFilters.lesson, lessons: controlledLessons ?? localFilters.lessons, lessonContent: controlledLessonContent ?? localFilters.lessonContent, rank: controlledRank ?? localFilters.rank, savedCollection: controlledSavedCollection ?? localFilters.savedCollection };
   // Rank source for a filter set: only Characters have spoken-source ranks; absent = Preferences default.
   const rankSourceOf = (f: Pick<FlashcardFilters, 'rank'>, refKind: LibraryKind | undefined) => kindRankSource(refKind, f.rank ?? preferences.rankSource);
   const wordRankSourceOf = (f: Pick<FlashcardFilters, 'rank'>) => parseWordRankSource(f.rank, defaultWordRankSource(preferences.wordRankSource));
@@ -78,6 +79,11 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
   const useCourseCollection = applied.category === 'Course' && Boolean(customCourseId);
   // Saved collection: every bookmarked card of every kind, in kind order, each exact record once.
   const useSavedCollection = applied.category === 'Saved';
+  // The Saved deck plays one bookmark collection: the chosen one, else Default (also for an
+  // old link, or one naming a collection this browser no longer has). Every other "saved"
+  // filter and count keeps meaning the Default collection.
+  const savedDeck = bookmarkCollections.find(c => c.id === applied.savedCollection) ?? bookmarkCollections[0];
+  const poolSaved = useSavedCollection && savedDeck ? savedDeck.itemIds : saved;
   const [courseDeck, setCourseDeck] = useState<Card[]>([]);
   const [courseDeckLoading, setCourseDeckLoading] = useState(false);
   useEffect(() => {
@@ -96,13 +102,14 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
     return () => { cancelled = true; };
   }, [useCourseCollection, customCourseId, customLessonIds, customLessonContent, items]);
   useEffect(() => {
-    if (category !== 'Idioms' || idiomWords.length) return;
+    // Idioms live in their own lazy dataset; a Saved deck may hold bookmarked idioms too.
+    if ((category !== 'Idioms' && category !== 'Saved') || idiomWords.length) return;
     let cancelled = false;
     void loadIdioms().then(({ dataset, words }) => {
       if (cancelled) return;
       setIdiomWords(words);
       setIdiomRankClasses(dataset.rankClasses);
-    });
+    }).catch(() => { /* idioms unavailable: the deck simply has none */ });
     return () => { cancelled = true; };
   }, [category, idiomWords.length]);
   // Style only narrows the Phrases deck; a stale value never empties another kind.
@@ -121,7 +128,9 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
   // The round lives in root session state so opening a card's Details and pressing
   // Back resumes the same card (still turned over) instead of a fresh setup.
   const [session, setSession] = useFlashcardSession();
-  const { direction, showFrontPinyin, deckSize, deck, index, flipped, missed, repeat, round } = session;
+  const { direction, showFrontPinyin, deckSize, index, flipped, missed, repeat, round } = session;
+  // The picker only reads the filtered pool: a round left open in Flashcards stays out of it.
+  const deck = picker ? null : session.deck;
   const patch = (next: Partial<typeof session>) => setSession(s => ({ ...s, ...next }));
   // Coming back from details ends that details-Back step, so a later details window
   // opened from a library grid never offers a stale "Back to Flashcards".
@@ -151,16 +160,14 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
     if (vocabKind === 'idiom') {
       const draftTopic = draft.collection || 'All collections';
       const idiomPool = filterIdioms(idiomWords, idiomRankClasses, '', draft.usage || ALL_IDIOM_BANDS, draft.saved ? 'Saved words' : 'All words', saved, false, false, draft.usageUpTo === '1');
-      const idiomTopics = allCollections.filter(c => c !== 'All collections' && (c === draftTopic || idiomPool.some(w => w.collection === c || w.collections?.includes(c))));
-      const idiomSubtopics = subtopicOptions(filterIdioms(idiomWords, idiomRankClasses, '', draft.usage || ALL_IDIOM_BANDS, draft.saved ? 'Saved words' : 'All words', saved, false, false, draft.usageUpTo === '1'), 'All collections', draftSubtopic);
-      return { styles: [] as string[], collections: idiomTopics, levels: [] as string[], posOptions: [] as string[], subtopics: idiomSubtopics };
+      const topicFacets = topicSelectionFacets(idiomPool, draftTopic, draftSubtopic);
+      return { styles: [] as string[], ...topicFacets, levels: [] as string[], posOptions: [] as string[] };
     }
     const inLesson = lessonIds(draft);
     const kindItems = vocabKind ? items.filter(w => vocabularyKind(w) === vocabKind && (!draft.saved || saved.includes(w.id)) && (!inLesson || inLesson.has(w.id))) : [];
     const facets = vocabularyFacetOptions(kindItems.filter(w => inSubtopic(w, draftSubtopic)), { collection: draft.collection || 'All collections', level: draft.level ?? 'All levels', pos: draft.pos ?? 'All types', style: vocabKind === 'phrase' ? draft.style : undefined });
-    const topicFacets = vocabularyFacetOptions(kindItems, { collection: 'All collections', level: draft.level, pos: draft.pos, style: vocabKind === 'phrase' ? draft.style : undefined });
-    const subtopics = subtopicOptions(filterWords(kindItems, '', 'All collections', draft.level ?? 'All levels', 'All words', [], false, draft.pos ?? 'All types').filter(w => matchesPhraseStyle(w.entry, vocabKind === 'phrase' ? draft.style : undefined)), 'All collections', draftSubtopic);
-    return { styles: vocabKind === 'phrase' && kindItems.length ? facets.styles : [], collections: topicFacets.collections, levels: facets.levels, posOptions: facets.pos, subtopics };
+    const topicFacets = topicSelectionFacets(filterWords(kindItems, '', 'All collections', draft.level ?? 'All levels', 'All words', [], false, draft.pos ?? 'All types').filter(w => matchesPhraseStyle(w.entry, vocabKind === 'phrase' ? draft.style : undefined)), draft.collection || 'All collections', draftSubtopic);
+    return { styles: vocabKind === 'phrase' && kindItems.length ? facets.styles : [], ...topicFacets, levels: facets.levels, posOptions: facets.pos };
   };
   // Glyph decks: rank groups and stroke counts narrow each other the same way the
   // Glyphs library does, for Characters, Components and Radicals alike.
@@ -177,6 +184,7 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
     return { strokes: options.strokes, ranks };
   };
   const isReference = category.startsWith('Ref:');
+  const referenceCardCache = useRef(new Map<string, Card[]>());
 
   // Deck pool for a set of filters; `savedFilter` narrows it to bookmarked records, like the
   // Drawing game's All/Saved switch. Saved radical variants join the Radicals pool.
@@ -184,10 +192,21 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
   // the other current picks, so it never offers a lesson with no cards behind it.
   const poolFor = (f: FlashcardFilters, savedFilter: boolean): Card[] => {
     const fStyle = flashcardVocabularyKind(f.category) === 'phrase' ? f.style ?? '' : '';
-    const referenceCards = (kind: ReferenceKind) => {
+    const referenceCards = (kind: ReferenceKind): Card[] => {
       const reference = referenceCatalog.find(c => c.kind === kind);
       if (!reference) return [];
       const libraryKind = libraryKinds[reference.kind];
+      // Building a kind's cards resolves every record's lead meaning (thousands of characters);
+      // the pool, Saved count and lesson choices all ask for the same list in one render, so
+      // it is built once per catalogue version and script preference.
+      const cacheKey = `${kind}|${preferences.includeTraditional}|${catalogVersion}|${reference.entries.length}`;
+      const cached = referenceCardCache.current.get(cacheKey);
+      if (cached) return cached;
+      const built = buildReferenceCards(reference, libraryKind);
+      referenceCardCache.current.set(cacheKey, built);
+      return built;
+    };
+    const buildReferenceCards = (reference: (typeof referenceCatalog)[number], libraryKind: LibraryKind): Card[] => {
       return reference.entries.filter(row => includeScript(row[4], preferences.includeTraditional)).map(([hanzi, pinyin, meaning, , script]) => ({ id: `${libraryKind}:${hanzi}`, libraryKind, hanzi, pinyin, meaning: glyphLead(libraryKind, hanzi, pinyin, meaning).lead, ...(script ? { script } : {}) }));
     };
     let base: Card[];
@@ -201,7 +220,7 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
       base = referenceCards(f.category.slice(4) as ReferenceKind)
         .filter(card => !group || !refKind || usageRankMatches(refKind, usageRank({ ...card, ...(kangxi.get(card.hanzi) ? { kangxiIndex: kangxi.get(card.hanzi) as number } : {}) }, refKind, preferences.includeTraditional, rankSourceOf(f, refKind)), group, f.usageUpTo === '1'))
         .filter(card => matchesStrokeFilter(strokeMap.get(card.hanzi), f.strokes, f.strokesUpTo === '1'));
-      if (savedFilter && refKind === 'Radicals') base = [...base, ...saved.flatMap(id => {
+      if (savedFilter && refKind === 'Radicals') base = [...base, ...poolSaved.flatMap(id => {
         const entry = id.includes(':variant:') ? savedGlyphEntry(id) : undefined;
         // Exact saved variants obey the same family rank and exact-form stroke
         // filters as the main radical pool; adding them must not bypass a range.
@@ -222,9 +241,9 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
     }
     const inLesson = lessonIds(f);
     if (inLesson) base = base.filter(card => inLesson.has(card.id));
-    return savedFilter ? base.filter(card => saved.includes(card.id)) : base;
+    return savedFilter ? base.filter(card => poolSaved.includes(card.id)) : base;
   };
-  const poolDeps = [applied.rank, preferences.rankSource, preferences.wordRankSource, wordFrequencyVersion, items, idiomWords, idiomRankClasses, category, collection, subtopic, level, pos, savedOnly, saved, usage, strokes, usageUpTo, strokesUpTo, style, course, lesson, preferences.includeTraditional, catalogVersion, useCourseCollection, courseDeck, useSavedCollection];
+  const poolDeps = [applied.rank, preferences.rankSource, preferences.wordRankSource, wordFrequencyVersion, items, idiomWords, idiomRankClasses, category, collection, subtopic, level, pos, savedOnly, saved, usage, strokes, usageUpTo, strokesUpTo, style, course, lesson, preferences.includeTraditional, catalogVersion, useCourseCollection, courseDeck, useSavedCollection, poolSaved];
   const pool = useMemo(() => useSavedCollection ? [...new Map(flashcardKinds.flatMap(k => poolFor({ category: k.value, collection: '', level: 'All levels', pos: 'All types', usage: '', strokes: '' }, true)).map(c => [c.id, c])).values()] : useCourseCollection ? (savedOnly ? courseDeck.filter(c => saved.includes(c.id)) : courseDeck) : poolFor({ ...applied, style, course, lesson }, savedOnly), poolDeps);
   // Count shown on the Saved half of the All/Saved switch: bookmarks in this category.
   const savedCount = useMemo(() => useCourseCollection ? courseDeck.filter(c => saved.includes(c.id)).length : poolFor({ ...applied, style, course, lesson }, true).length, poolDeps);
@@ -262,11 +281,12 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
     const idiomBand = category === 'Idioms' && usage ? idiomRankClasses.find(c => c.id === usage) : undefined;
     const subtopicLabel = subtopic ? subtopicById(subtopic)?.label ?? subtopic : '';
     const selectedLevels = parseSelectedLevels(level);
-    const parts = useSavedCollection ? ['Saved collection', direction === 'zh' ? 'Chinese → English' : 'English → Chinese'] : useCourseCollection
+    const parts = useSavedCollection ? [`Collection · ${savedDeck?.name ?? 'Default'}`, direction === 'zh' ? 'Chinese → English' : 'English → Chinese'] : useCourseCollection
       ? [...(savedOnly ? ['Saved'] : []), courseCollectionSummary(customCourseId, customLessonIds, customLessonContent), direction === 'zh' ? 'Chinese → English' : 'English → Chinese']
       : [...(savedOnly ? ['Saved'] : []), flashcardKindLabel(category), ...(!isReference && collection ? [collection] : []), ...(!isReference && subtopicLabel ? [subtopicLabel] : []), ...(!isReference && selectedLevels.length ? [selectedLevels.join(', ')] : []), ...(!isReference && pos !== 'All types' ? [pos] : []), ...(style ? [style] : []), ...(course ? [courseLabel(course)] : []), ...(lesson ? [lessonDeckTitle(lesson) ?? lesson] : []), ...(idiomBand ? [usageUpTo === '1' ? `Rank 1–${idiomBand.to.toLocaleString('en-US')}` : `Rank ${idiomBandRangeLabel(idiomBand)}`] : []), ...(category === 'Words' && usage ? (() => { const wg = WORD_USAGE_GROUPS.find(g => g.value === usage); return wg ? [usageUpTo === '1' && wg.value !== UNRANKED && Number.isFinite(wg.max) ? `Rank 1–${wg.max.toLocaleString('en-US')}` : wg.label] : []; })() : []), ...(category === 'Words' && wordRankSourceOf(applied) !== defaultWordRankSource(preferences.wordRankSource) ? [WORD_RANK_SOURCES.find(item => item.id === wordRankSourceOf(applied))?.label ?? ''] : []), ...(refKind && groupInfo ? [usageUpTo === '1' && groupInfo.value !== UNRANKED ? `Rank 1–${groupInfo.max.toLocaleString('en-US')}` : usageGroupLabel(groupInfo, refKind, preferences.includeTraditional, rankSourceOf(applied, refKind))] : []), ...(refKind === 'Characters' && rankSourceOf(applied, refKind) !== 'written' ? [RANK_SOURCES.find(item => item.id === rankSourceOf(applied, refKind))?.label ?? ''] : []), ...(refKind && strokes ? [formatStrokeRangeLabel(strokes, strokesUpTo === '1')] : []), direction === 'zh' ? 'Chinese → English' : 'English → Chinese'];
     const customRange = parseRankRange(usage);
-    return [...parts, ...(customRange ? [`Rank ${rankRangeLabel(customRange)}`] : [])].join(' · ');
+    // The collection picker deals no round, so its summary leaves the play direction out.
+    return [...parts, ...(customRange ? [`Rank ${rankRangeLabel(customRange)}`] : [])].filter(part => !picker || (part !== 'Chinese → English' && part !== 'English → Chinese')).join(' · ');
   };
   const [settingsOpen, setSettingsOpen] = useState(false);
   /** Deal a round: a fresh deck from `cards` (capped to the deck size) or, for a review, every card in `cards`. */
@@ -325,17 +345,20 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
     return () => window.removeEventListener('keydown', onKey);
   }, [setSession]);
   const setup = (action: ReactNode, summary: ReactNode) => <>
-      <GameSetup summary={summary} action={action} matchCount={pool.length} selection={settingsLabel()}
+      <GameSetup whatLabel={picker ? 'What to include' : undefined} feedback={!picker} summary={summary} action={action} matchCount={pool.length} selection={settingsLabel()}
         preview={pool[0] && <><span className="pinyin">{pool[0].pinyin}</span><span className={`game-preview-hanzi${category === 'Radicals' || category === 'Ref:Radical' ? ' card-ink-radical' : ''}${Array.from(pool[0].hanzi).length > 3 ? ' is-long' : ''}`} lang="zh-CN">{pool[0].hanzi}</span></>} filters={<DraftFilterForm applied={applied} active={activeFilters} count={pool.length} showCount={false} resetLabel="Reset" clearPlacement="heading" onApply={configure} onClear={() => { const empty: FlashcardFilters = { category, collection: '', subtopic: '', level: 'All levels', pos: 'All types', usage: '', strokes: '', course: undefined, lesson: undefined, lessons: undefined, lessonContent: undefined }; configure(empty); return empty; }}>{({ draft, patch }) => { const draftReference = draft.category.startsWith('Ref:'); const draftCourse = draft.category === 'Course'; const draftSaved = draft.category === 'Saved'; const draftIdiom = draft.category === 'Idioms'; const draftRefKind = draftReference ? libraryKinds[draft.category.slice(4) as ReferenceKind] : undefined; const { facets, glyph } = setupChoices; const draftSubtopic = draft.subtopic || ALL_SUBTOPICS; return <>
         {/* Kind selection stays separate from vocabulary-only topics and glyph ranges. */}
         <div className="game-filter-row">
-          {/* Glyphs and Vocabulary pick a library kind; Collections picks a course-lesson deck instead,
+          {/* Glyphs and Vocabulary pick a library kind; Compilations picks a course or bookmark deck instead,
               so the two never combine and switching clears the other's choices. */}
           <div className="game-kind-groups">{['Glyphs', 'Vocabulary'].map(group => <GameChoices key={group} label={group} value={draft.category}
             options={flashcardKinds.filter(k => group === 'Glyphs' ? k.value.startsWith('Ref:') : !k.value.startsWith('Ref:')).map(k => ({ value: k.value, label: k.label }))}
             onChange={category => configure({ category, collection: '', subtopic: '', level: 'All levels', pos: 'All types', usage: '', usageUpTo: undefined, strokes: '', strokesUpTo: undefined, style: undefined, course: undefined, lesson: undefined, lessons: undefined, lessonContent: undefined })}/>)}
-            <GameChoices label="Collections" value={draft.category} options={[{ value: 'Course', label: 'Course', icon: <BookOpen aria-hidden="true"/> }, { value: 'Saved', label: 'Saved', icon: <Bookmark aria-hidden="true"/> }]}
-              onChange={category => configure({ category, collection: '', subtopic: '', level: 'All levels', pos: 'All types', usage: '', usageUpTo: undefined, strokes: '', strokesUpTo: undefined, style: undefined, course: category === 'Course' ? allCourses[0]?.id : undefined, lesson: undefined, lessons: undefined, lessonContent: category === 'Course' ? 'both' : undefined, saved: undefined })}/></div>
+            <GameChoices label="Compilations" value={draft.category} options={[{ value: 'Course', label: 'Course', icon: <BookOpen aria-hidden="true"/> }, { value: 'Saved', label: 'Collections', icon: <Bookmark aria-hidden="true"/> }]}
+              onChange={category => configure({ category, collection: '', subtopic: '', level: 'All levels', pos: 'All types', usage: '', usageUpTo: undefined, strokes: '', strokesUpTo: undefined, style: undefined, course: category === 'Course' ? allCourses[0]?.id : undefined, lesson: undefined, lessons: undefined, lessonContent: category === 'Course' ? 'both' : undefined, saved: undefined })}/>
+            {/* Several bookmark collections: Collections names which one to play, Default first. Like the kind
+                choice it applies at once, since it replaces the whole deck. */}
+            {draftSaved && bookmarkCollections.length > 1 && <GameField label="Collection"><FilterSelect ariaLabel="Collection" value={bookmarkCollections.some(c => c.id === draft.savedCollection) ? draft.savedCollection ?? '' : bookmarkCollections[0]!.id} onValueChange={savedCollection => configure({ ...draft, savedCollection })} items={bookmarkCollections.map(c => ({ value: c.id, label: `${c.name} (${c.itemIds.length})` }))}/></GameField>}</div>
         </div>
         {/* Saved has no filters yet: the whole Filters section stays hidden. */}
         {!draftSaved && <GameFilters count={[draft.subtopic && draft.subtopic !== ALL_SUBTOPICS ? draft.subtopic : draft.collection && draft.collection !== 'All collections' ? draft.collection : '', parseSelectedLevels(draft.level).length > 0, draft.pos !== 'All types' && draft.pos, draft.style !== 'All styles' && draft.style, draft.usage !== ALL_IDIOM_BANDS && draft.usage, draft.strokes, draft.course, draft.lesson, draft.saved].filter(Boolean).length}>
@@ -369,20 +392,25 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
           onCourseChange={c => configure({ ...draft, course: c, lessons: undefined, lesson: undefined })}
           onLessonsChange={ids => patch({ lessons: ids.length ? ids.join(',') : undefined, lesson: undefined })}
           onContentChange={c => patch({ lessonContent: c })}/>}
-        {/* Bookmarks live only in Collections → Saved. */}
+        {/* Bookmarks live only in Compilations → Collections. */}
         </GameFilters>}
       </>; }}</DraftFilterForm>}>
-        <div className="game-option-row">
+        {!picker && <><div className="game-option-row">
         <GameChoices label="Direction" value={direction} onChange={v => { if (v === 'zh' || v === 'en') patch({ direction: v, flipped: false }); }} options={[{ value: 'zh', label: 'Chinese → English' }, { value: 'en', label: 'English → Chinese' }]} />
         <GameChoices label="Cards" value={String(deckSize)} onChange={v => patch({ deckSize: v === 'all' ? 'all' : Number(v) })} options={[...deckSizes.map(n => ({ value: String(n), label: String(n) })), { value: 'all', label: 'All' }]} />
         </div>
         <div className="flash-options">
           <label className={`flash-option ${direction === 'en' ? 'is-disabled' : ''}`}><Switch checked={showFrontPinyin} onCheckedChange={value => patch({ showFrontPinyin: value })} disabled={direction === 'en'} aria-label="Show pinyin on card front" /><span>Show pinyin on front</span></label>
           <label className="flash-option"><Switch checked={repeat} onCheckedChange={value => patch({ repeat: value })} aria-label="Repeat missed cards until all are known" /><span>Repeat missed until known</span></label>
-        </div>
+        </div></>}
       </GameSetup>
   </>;
   const firstTry = reviewed - uniqueMissed.length;
+  if (picker) return <div className="game-page game-picker">
+    {setup(undefined, undefined)}
+    {/* The owner closes the picker with its own destination and Cancel/confirm row, shared with its other "add to collection" forms. */}
+    {picker.footer(pool, settingsLabel(), pool.length > 0 && !courseDeckLoading)}
+  </div>;
   return <div className="page-enter game-page">
     <div className="page-heading"><div><div className="eyebrow">REMEMBER · RECALL · REPEAT</div><h1>Turn a card, test your memory.</h1></div><span className="heading-hanzi">记<span>jì</span></span></div>
     {/* Game dropdowns apply immediately: filters only shape the next deck, never the active round. */}
@@ -441,7 +469,7 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
             ? <MultiReadingSpeakers spoken={m.hanzi} reading={m.pinyin} variant="header" textClassName="pinyin"/>
             : <><span className="pinyin">{m.pinyin}</span><ExamplePronunciation request={missedRequest} label={m.hanzi}/></>}</span>
           <span className="game-missed-note"><MeaningText text={m.meaning}/></span>
-          <TileBookmark hanzi={m.hanzi} bookmarked={saved.includes(m.id)} onBookmark={() => toggleSaved(m.id)}/>
+          <TileBookmark recordId={m.id} hanzi={m.hanzi} bookmarked={saved.includes(m.id)} onBookmark={() => toggleSaved(m.id)}/>
         </MissedTick>;
       })}
     </GameResults>}

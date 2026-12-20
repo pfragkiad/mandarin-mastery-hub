@@ -1,8 +1,16 @@
-import { ALL_SUBTOPICS, subtopicById, type VocabularySubtopic } from './vocabulary-subtopics';
-import { UNCLASSIFIED_TOPIC } from './mandarin';
+import { ALL_SUBTOPICS, inSubtopic, subtopicById, subtopicOptions, type VocabularySubtopic } from './vocabulary-subtopics';
+import { collectionOptions, matchesTopic, UNCLASSIFIED_TOPIC, type Word } from './mandarin';
 
 const TOPIC_PREFIX = 'topic:';
 const SUBTOPIC_PREFIX = 'subtopic:';
+
+/** The combined menu describes the applied pool, not all taxonomy parents. A matching
+ * multi-topic record keeps each of its recorded topics/subtopics available; unrelated
+ * empty parents disappear. Callers supply the pool under their other filters. */
+export function topicSelectionFacets(items: Word[], collection: string, subtopic: string) {
+  const matching = items.filter(word => matchesTopic(word, collection) && inSubtopic(word, subtopic));
+  return { collections: collectionOptions(matching), subtopics: subtopicOptions(matching, 'All collections') };
+}
 
 /** One presentation value, while URL filters retain their original separate identities. */
 export function topicSelectionValue(collection: string, subtopic: string) {
@@ -26,5 +34,5 @@ export function topicSelectionItems(topics: string[], subtopics: VocabularySubto
   return [{ value: '', label: 'All topics' }, ...parents.flatMap(parent => [
     { value: `${TOPIC_PREFIX}${parent}`, label: parent, parent: true },
     ...children.filter(s => s.parentLabel === parent).map(s => ({ value: `${SUBTOPIC_PREFIX}${s.id}`, label: s.label, nested: true })),
-  ]), { value: `${TOPIC_PREFIX}${UNCLASSIFIED_TOPIC}`, label: UNCLASSIFIED_TOPIC }];
+  ]), ...(topics.includes(UNCLASSIFIED_TOPIC) || collection === UNCLASSIFIED_TOPIC ? [{ value: `${TOPIC_PREFIX}${UNCLASSIFIED_TOPIC}`, label: UNCLASSIFIED_TOPIC }] : [])];
 }

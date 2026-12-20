@@ -1,6 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
-import { act, fireEvent, render, screen } from '@testing-library/react';
+import { act, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { FinderHitTile, RecordReading, finderBesideCount, finderBoardFor, finderSideColumnsFor, finderResizeFor } from './hanzi-finder';
+import { HanziFinderSheet } from './hanzi-finder-sheet';
 import { WorkspaceProvider } from './workspace';
 import type { LibraryEntry } from '@/lib/character-library';
 
@@ -28,6 +29,17 @@ async function renderTile(onOpen = vi.fn(), onSimilar = vi.fn()) {
 }
 
 describe('finder match tile', () => {
+  it('copies the exact match glyph without opening its card or changing the reference', async () => {
+    const writeText = vi.fn().mockResolvedValue(undefined);
+    Object.defineProperty(navigator, 'clipboard', { configurable: true, value: { writeText } });
+    const { onOpen, onSimilar } = await renderTile();
+    fireEvent.click(screen.getByRole('button', { name: 'Copy 大' }));
+    await waitFor(() => expect(screen.getByRole('button', { name: 'Copied 大' })).toBeInTheDocument());
+    expect(writeText).toHaveBeenCalledWith('大');
+    expect(onOpen).not.toHaveBeenCalled();
+    expect(onSimilar).not.toHaveBeenCalled();
+  });
+
   it('offers opening the card and making the match the reference as two separate controls', async () => {
     await renderTile();
     // Both open targets (character box, reading/meaning block) and the pen must be
@@ -133,5 +145,19 @@ describe('finder reference reading', () => {
     const { container } = render(<WorkspaceProvider><RecordReading glyph="⺁" kind="Characters" entry={{ id: 'characters:⺁', hanzi: '⺁', pinyin: '', meaning: '', note: '' } as LibraryEntry} textClassName="finder-heading-pinyin"/></WorkspaceProvider>);
     await act(async () => { await new Promise(resolve => setTimeout(resolve, 0)); });
     expect(container.textContent).toBe('');
+  });
+});
+
+describe('finder window back button', () => {
+  it('names the Glyphs library and the glyph the finder was opened from', () => {
+    render(<HanziFinderSheet onClose={vi.fn()} back={{ label: 'Glyphs', glyph: '工' }} onBack={vi.fn()}><p>drawing</p></HanziFinderSheet>);
+    const back = screen.getByRole('button', { name: 'Back to Glyphs (工)' });
+    expect(back.querySelector('[lang="zh-CN"]')?.textContent).toBe('工');
+    expect(back.textContent).toContain('Glyphs');
+  });
+
+  it('falls back to the Glyphs library when the finder was opened on its own', () => {
+    render(<HanziFinderSheet onClose={vi.fn()}><p>drawing</p></HanziFinderSheet>);
+    expect(screen.getByRole('button', { name: 'Back to Glyphs' })).toBeInTheDocument();
   });
 });

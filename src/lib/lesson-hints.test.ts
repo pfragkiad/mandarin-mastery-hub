@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { hintReadingMatchesHero, lessonGlyphHint, lessonGlyphHintById, lessonGlyphHints } from './lesson-hints';
+import { primaryReadings } from './catalog-store';
+import { groupHintReadings, groupHintTranslations, hintReadingMatchesHero, lessonGlyphHint, lessonGlyphHintById, lessonGlyphHints } from './lesson-hints';
 
 describe('hint reading reuse', () => {
   it('reuses the hero pronunciation for an exact single-character reading', () => {
@@ -59,7 +60,7 @@ describe('lessonGlyphHints ink', () => {
     const row = lessonGlyphHints('车', false).find(hint => hint.kind === 'Radicals');
     expect(row?.glyph).toBe('车');
     expect(row?.radicalNumber).toBe(159);
-    expect(row?.pinyin).toBe('chē');
+    expect(primaryReadings(row?.spoken ?? '', row?.pinyin ?? '').pinyin).toBe('chē');
     expect(row?.search.tab).toBe('Radicals');
     expect(row?.search.id).toBe('Radicals:車');
     expect(row?.search.variant).toBe('159-0');
@@ -78,5 +79,70 @@ describe('lessonGlyphHints ink', () => {
   });
   it('colours an ordinary character green', () => {
     expect(lessonGlyphHint('我', false)!.ink).toBe('card-ink-character');
+  });
+});
+
+// Owner request (2026-12-18): a variant-only radical form found in the Finder (牜) gets a real
+// quick card, radical gold and a family-qualified link, instead of "No Glyphs card".
+describe('variant-only radical forms', () => {
+  it('resolves 牜 to its exact form in family #93 with the family reading and audio', () => {
+    const hint = lessonGlyphHint('牜', false);
+    expect(hint?.glyph).toBe('牜');
+    expect(hint?.kind).toBe('Radicals');
+    expect(hint?.radicalNumber).toBe(93);
+    expect(hint?.pinyin).toBe('niú');
+    expect(hint?.spoken).toBe('牛');
+    expect(hint?.search).toEqual({ tab: 'Radicals', id: 'Radicals:牛', variant: '93-2' });
+    expect(hint?.ink).toBe('card-ink-radical');
+    expect(lessonGlyphHints('牜', false).map(row => row.id)).toEqual([hint?.id]);
+  });
+});
+
+// Owner's two mockups: group identical translations only, with every role intact.
+describe('quick-card translation groups', () => {
+  it('shows one translation for matching character, component and radical roles', () => {
+    const rows = lessonGlyphHints('隶', false);
+    expect(rows.map(row => row.kind)).toEqual(['Characters', 'Components', 'Radicals']);
+    const groups = groupHintTranslations(rows);
+    expect(groups).toHaveLength(1);
+    expect(groups[0]?.rows).toEqual(rows);
+  });
+  it('separates the character translation from matching component and radical translations', () => {
+    const rows = lessonGlyphHints('几', false);
+    const groups = groupHintTranslations(rows);
+    expect(groups).toHaveLength(2);
+    expect(groups[0]?.meaning).toBe('how many; how much');
+    expect(groups[0]?.rows.map(row => row.kind)).toEqual(['Characters']);
+    expect(groups[1]?.meaning).toBe('small table');
+    expect(groups[1]?.rows.map(row => row.kind)).toEqual(['Components', 'Radicals']);
+  });
+  it('does not normalize similar text or replace independently recorded readings and destinations', () => {
+    const rows = lessonGlyphHints('几', false);
+    const first = rows[0];
+    if (!first) throw new Error('Missing character fixture');
+    const alternative = { ...first, id: 'independent', pinyin: 'jǐ', meaning: first.meaning + ' ' };
+    expect(groupHintTranslations([first, alternative])).toHaveLength(2);
+    const sameMeaning = { ...alternative, meaning: first.meaning };
+    expect(groupHintTranslations([first, sameMeaning])[0]?.rows).toEqual([first, sameMeaning]);
+  });
+});
+
+// Owner mockup: reading containers add structure without merging translation cards.
+describe('quick-card pronunciation groups', () => {
+  it('places the word, character and component under hǎo while keeping hào separate', () => {
+    const items = [
+      { id: 'word-primary', pinyin: 'hǎo', meaning: 'good' },
+      { id: 'word-alternate', pinyin: 'hào', meaning: 'to be fond of; to like' },
+      { id: 'character', pinyin: 'hǎo', meaning: 'good; excellent; well' },
+      { id: 'component', pinyin: 'hǎo', meaning: 'good, excellent, fine, well' },
+    ];
+    const groups = groupHintReadings(items, item => item.pinyin);
+    expect(groups.map(group => group.reading)).toEqual(['hǎo', 'hào']);
+    expect(groups[0]?.items).toEqual([items[0], items[2], items[3]]);
+    expect(groups[1]?.items).toEqual([items[1]]);
+  });
+  it('keeps missing and differently toned readings separate without inventing a pronunciation', () => {
+    const items = ['hǎo', '', 'hào'];
+    expect(groupHintReadings(items, item => item).map(group => group.reading)).toEqual(items);
   });
 });

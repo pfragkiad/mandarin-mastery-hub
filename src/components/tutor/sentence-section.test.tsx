@@ -25,16 +25,16 @@ describe('Phrase example preview', () => {
   it.each(['phrase', 'idiom'] as const)('limits narrow %s lists to five even with twenty in the URL', kind => {
     const key = JSON.stringify(['Characters:对', '', kind]);
     search = { id: 'Characters:对', exampleList: JSON.stringify({ key, page: 1, query: '', perPage: 20 }) };
-    let resize = () => {};
+    const resizeCallbacks: (() => void)[] = [];
     vi.stubGlobal('ResizeObserver', class {
-      constructor(callback: () => void) { resize = callback; }
+      constructor(callback: () => void) { resizeCallbacks.push(callback); }
       observe(element: HTMLElement) { Object.defineProperty(element, 'clientWidth', { configurable: true, value: 320 }); }
       disconnect() {}
     });
     const cards = Array.from({ length: 64 }, (_, i) => <a key={i} href={`#${i}`}>record {i + 1}</a>);
     const props = { cards, searchTexts: cards.map((_, i) => `record ${i + 1}`), kind, label: 'Examples' };
     const { rerender } = render(<PagedExamples {...props}/>);
-    act(() => resize());
+    act(() => { resizeCallbacks.forEach(callback => callback()); });
     expect(screen.getAllByRole('link')).toHaveLength(5);
     fireEvent.click(screen.getAllByRole('button', { name: 'Next page' })[0] as HTMLElement);
     rerender(<PagedExamples {...props}/>);

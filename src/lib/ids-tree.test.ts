@@ -1,7 +1,19 @@
 import { describe, expect, it } from 'vitest';
-import { parseIdsTree, hasKnownDecomposition } from './ids-tree';
+import { parseIdsTree, hasKnownDecomposition, modifiedIdsDisplayTree } from './ids-tree';
 
 describe('BabelStone IDS trees', () => {
+  it.each([
+    ['〾⿻一乚', '⿻', ['一', '乚']],
+    ['〾⿱丶水', '⿱', ['丶', '水']],
+  ])('displays the recorded parts of %s without accepting it as a strict tree', (expression, operator, parts) => {
+    const tree = modifiedIdsDisplayTree(expression as string);
+    expect(tree?.glyph).toBe(operator);
+    expect(tree?.children?.map(child => child.glyph)).toEqual(parts);
+    expect(parseIdsTree(expression as string)).toBeNull();
+  });
+  it.each(['〾⿻一', '〾⿻一乚多', '〾⿱日[unknown]', '⿻一乚'])('does not invent a display tree for %s', expression => {
+    expect(modifiedIdsDisplayTree(expression)).toBeNull();
+  });
   it('hides unknown-only breakdowns such as 讠, including nested missing parts', () => {
     expect(hasKnownDecomposition(parseIdsTree('⿻？？'))).toBe(false);
     expect(hasKnownDecomposition(parseIdsTree('⿰⿱??？'))).toBe(false);

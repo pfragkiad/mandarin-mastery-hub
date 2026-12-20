@@ -1,6 +1,24 @@
 import { renderToStaticMarkup } from "react-dom/server";
-import { describe, expect, it } from "vitest";
-import { MeaningText } from "./meaning-text";
+import { describe, expect, it, vi } from "vitest";
+import { MeaningText, withoutRepeatedMeaningReading } from "./meaning-text";
+
+// Isolate playback hooks while checking the exact written-form/reading binding.
+vi.mock("./meaning-reading", () => ({ MeaningReading: ({ reading, glyph }: { reading: string; glyph: string }) => <span aria-label={`Listen to ${glyph} ${reading}`}>{reading}</span> }));
+
+describe('hint translation duplicate pronunciation', () => {
+  it('omits the repeated 长 reading already shown above the translation', () => {
+    expect(withoutRepeatedMeaningReading('grow; develop; leader (zhǎng)', 'zhǎng')).toBe('grow; develop; leader');
+  });
+  it('matches numbered and tone-marked pronunciation tokens', () => {
+    expect(withoutRepeatedMeaningReading('grow; develop; leader [zhang3]', 'zhǎng')).toBe('grow; develop; leader');
+  });
+  it('retains different readings and ordinary explanations', () => {
+    expect(withoutRepeatedMeaningReading('long (cháng); grow (after a verb)', 'zhǎng')).toBe('long (cháng); grow (after a verb)');
+  });
+  it('retains pronunciation belonging to an explicitly named character', () => {
+    expect(withoutRepeatedMeaningReading('as in 长 (zhǎng)', 'zhǎng')).toBe('as in 长 (zhǎng)');
+  });
+});
 
 describe("shared meaning renderer", () => {
   it("pills an embedded possessive category without a source-reviewed-label gate", () => {
@@ -28,5 +46,74 @@ describe("shared meaning renderer", () => {
     expect(renderToStaticMarkup(<MeaningText text="(particle)" qualifierPills={false} />)).toBe(
       '<em class="italic">(particle)</em>',
     );
+  });
+});
+
+// Handover rule: reading forms, meaning forms and List rows share one label/prose look.
+describe("label and prose styling in reading forms, meaning forms and List rows", () => {
+  const note = '<span class="meaning-parenthetical">';
+
+  it("keeps a recognised label a pill and its translation unchanged", () => {
+    const html = renderToStaticMarkup(<MeaningText text="of; ~'s (possessive particle)" notes />);
+    expect(html).toContain("of; ~&#x27;s ");
+    expect(html).toContain(">possessive particle</span>");
+    expect(html).not.toContain("meaning-parenthetical");
+  });
+
+  it("shows a bracketed explanation as one grey upright note, never a partial pill", () => {
+    const html = renderToStaticMarkup(<MeaningText text="(particle used for emphasis) indeed" notes />);
+    expect(html).toBe(`${note}particle used for emphasis</span> indeed`);
+  });
+
+  it("gives an unbracketed grammatical explanation the same note style", () => {
+    const html = renderToStaticMarkup(
+      <MeaningText text="ground; structural particle marking an adverbial" notes />,
+    );
+    expect(html).toBe(`ground;${note} structural particle marking an adverbial</span>`);
+  });
+
+  it("leaves lexical uses of a label word as plain translation", () => {
+    const html = renderToStaticMarkup(<MeaningText text="(particle) particle physics" notes />);
+    expect(html.match(/translation-qualifier/g)).toHaveLength(1);
+    expect(html).toContain("</span> particle physics");
+  });
+
+  it("uses the identical styling whether a List row is closed or expanded", () => {
+    const text = "try (after a verb); radius (anatomy)";
+    expect(renderToStaticMarkup(<MeaningText text={text} notes />)).toBe(
+      renderToStaticMarkup(<MeaningText text={text} stackExamples />),
+    );
+  });
+
+  it("keeps a sentence translation exactly as recorded", () => {
+    expect(renderToStaticMarkup(<MeaningText text="He left (at last)." sentence notes />)).toBe(
+      "He left <em class=\"italic\">(at last)</em>.",
+    );
+  });
+});
+
+
+describe("structured references inside meanings", () => {
+  it("recognises the chair reference before pinyin parentheses are split into prose", () => {
+    const text = 'noun suffix, as in 椅子 (yǐ zi) "chair"';
+    const html = renderToStaticMarkup(<MeaningText text={text} stackExamples/>);
+    expect(html).toContain('dictionary-example-hanzi">椅子</span>');
+    expect(html).toContain('aria-label="Listen to 椅子 yǐ zi"');
+    expect(html).toContain('dictionary-example-translation">chair</span>');
+    expect(html).toContain('noun suffix, as in');
+    expect(html).not.toContain('&quot;chair&quot;');
+  });
+
+  it("keeps category styling and translation-internal context in structured examples", () => {
+    const html = renderToStaticMarkup(<MeaningText text='(bound form) as in 椅子 (yǐ zi) "chair (a seat)"' stackExamples/>);
+    expect(html).toContain('translation-qualifier');
+    expect(html).toContain('>bound form</span>');
+    expect(html).toContain('dictionary-example-translation">chair (a seat)</span>');
+  });
+
+  it("does not turn an unrecorded or invalid reading into a structured audio entry", () => {
+    const html = renderToStaticMarkup(<MeaningText text='as in 椅子 (chair) "chair"' stackExamples/>);
+    expect(html).not.toContain('dictionary-example-heading');
+    expect(html).not.toContain('Listen to');
   });
 });

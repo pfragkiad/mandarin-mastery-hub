@@ -15,6 +15,7 @@ import { FilterSelect, type FilterSelectItem } from './filter-select';
 import { ToneContour, sound, type PinyinPlayer } from './pinyin-shared';
 import { SyllableCharacters } from './pinyin-characters';
 import { PinyinSoundSheet } from './pinyin-sound-sheet';
+import { useRecordGridAction } from './record-grid-action';
 import { backTrailSteps } from './detail-sheet';
 import { SoundDetailHeading } from './sound-detail-heading';
 import { focusRecordCard, soundOrigin } from '@/lib/selection-scroll';
@@ -230,6 +231,11 @@ export function PinyinChart({ data, player, filters, selected, tone: requestedTo
   // The tile whose window was just closed keeps the hover look (.is-recent)
   // so the eye finds it again; pointing at another tile, or choosing any tile, drops it.
   const [recent, setRecent] = useState<string | null>(null);
+  // Grid is independent of Close: even an arrival from a word stays on Sound chart.
+  const gridShortcut = useRecordGridAction(syllable ? { title: syllable.base, library: 'Sound chart', reveal: () => {
+    player.stop(); soundTrail.clear(); setArrival(null);
+    closedBase.current = syllable.base; onSelect(undefined);
+  } } : undefined);
   // The card's own content; the window's bar already carries Back and Close.
   const panel = <PinyinPlayerPanel data={data} player={player} syllable={syllable} tone={tone} slow={slow} onSlow={onSlow} onTone={chooseTone} inSheet
     onPlayAll={() => { if (!syllable) return; onTone(undefined); void player.sequence(syllable.tones.filter(t => hasRecording(data, syllable.base, t)).map(t => sound(syllable.base, t))); }}
@@ -282,7 +288,7 @@ export function PinyinChart({ data, player, filters, selected, tone: requestedTo
         modal as the Glyphs details), at every width, so the grid keeps its full width.
         The window's Back offers the card's whole live chain (newest first), so a learner
         who followed several "Sounds alike" links can jump straight back to any of them. */}
-    <PinyinSoundSheet open={Boolean(syllable)} title={syllable?.base ?? ''} back={backSteps[0]} steps={backSteps} position={detailsMode ? -1 : position} total={detailsMode ? 0 : ordered.length}
+    <PinyinSoundSheet open={Boolean(syllable)} title={syllable?.base ?? ''} gridAction={gridShortcut} back={backSteps[0]} steps={backSteps} position={detailsMode ? -1 : position} total={detailsMode ? 0 : ordered.length}
         onLeave={() => {
           player.stop(); leftForCharacter = true;
           rememberSoundDetail(syllable && tone !== null ? toneMark(syllable.base, tone) : syllable?.base ?? 'Sound chart');
@@ -312,7 +318,8 @@ function toneTileHint(base: string, tone: Tone, playable: boolean): string {
   return `Click to listen to ${toneMark(base, tone)} (recorded sound)${tone <= 4 ? ` · or press ${tone}` : ''}`;
 }
 
-/** Selected-syllable player: Back, tone buttons (neutral selectable but never playable), play-all, slow, parts, sound-alikes and characters. Exported for tests. */
+/** Selected-syllable player: Back, tone buttons, Play all, parts, sound-alikes and characters.
+ * Playback uses Preferences; this short-sound card has no speed selector. Exported for tests. */
 export function PinyinPlayerPanel({ data, player, syllable, tone, slow, onSlow, onTone, onPlayAll, onSelect, onLeave, inSheet = false }: {
   data: PinyinData; player: PinyinPlayer; syllable?: PinyinSyllable | undefined; tone: Tone | null; slow: import('@/lib/audio').PronunciationSpeed;
   onSlow: (slow: import('@/lib/audio').PronunciationSpeed) => void; onTone: (tone: Tone) => void; onPlayAll: () => void; onSelect: (base: string, label: string, current: Tone | null) => void; onLeave: () => void;
@@ -376,7 +383,7 @@ export function PinyinPlayerPanel({ data, player, syllable, tone, slow, onSlow, 
         <ToneContour tone={t} /><span lang="zh-Latn-pinyin">{toneMark(syllable.base, t)}</span><small>{t === 5 ? 'Neutral' : `Tone ${t}`}</small>
       </button>;
     })}</div>
-    <SoundPlaybackRow slow={slow} onSlow={onSlow}>
+    <SoundPlaybackRow slow={slow} onSlow={onSlow} showSpeed={false}>
       {/* One button whose two labels share a grid cell: the hidden one still
           reserves its width, so switching Play all ⇄ Stop never resizes it. */}
       <Button variant="outline" size="sm" className="pinyin-playall" disabled={!sequencePlaying && recorded.length === 0} onClick={sequencePlaying ? player.stop : onPlayAll}>

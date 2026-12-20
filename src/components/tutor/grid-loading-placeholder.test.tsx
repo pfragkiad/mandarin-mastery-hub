@@ -34,7 +34,7 @@ vi.mock('@/lib/word-frequency', async importOriginal => ({
 }));
 vi.mock('./workspace', () => ({
   useWorkspace: () => ({
-    items: workspace.items, saved: [], toggleSaved: () => {}, addWord: () => {},
+    items: workspace.items, saved: [], bookmarkCollections: [], toggleSaved: () => {}, addWord: () => {},
     preferences: { includeTraditional: false, pinyin: true, slow: false, cardReveal: 'none', font: 'Kai' },
     catalogVersion: workspace.version, theme: 'light',
   }),

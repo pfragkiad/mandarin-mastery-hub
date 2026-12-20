@@ -39,6 +39,10 @@ vi.mock('./workspace', () => ({
     items: [
       { id: 'jintian', hanzi: '今天', pinyin: 'jīntiān', meaning: 'today', collection: 'Time', level: 'Level 1', audio: { url: 'https://example.com/jintian.mp3', source: 'Test', license: 'Test' } },
       { id: 'ban', hanzi: '半', pinyin: 'bàn', meaning: 'half', collection: 'Numbers', level: 'Level 1', hskLevel: 1, hsk_index: 7, audio: null },
+      { id: 'hao3', hanzi: '好', pinyin: 'hǎo', meaning: 'good', collection: 'Test', level: 'Level 1', audio: null },
+      { id: 'hao4', hanzi: '好', pinyin: 'hào', meaning: 'to be fond of; to like', collection: 'Test', level: 'Level 5', audio: { url: 'https://example.com/hao4.mp3', source: 'Test', license: 'Test' } },
+      { id: 'jiu1', hanzi: '就', pinyin: 'jiù', meaning: 'then', collection: 'Test', level: 'Level 1', audio: null },
+      { id: 'jiu2', hanzi: '就', pinyin: 'jiù', meaning: 'only', collection: 'Test', level: 'Level 2', audio: null },
     ],
     saved: [], toggleSaved: () => {},
     preferences: { includeTraditional: false, pinyin: true, slow: false },
@@ -109,19 +113,19 @@ describe('Shuowen exact-character quick cards', () => {
 });
 
 describe('quick-card speakers', () => {
-  it.each(['trace', 'recall'] as const)('closes a current-character hint and selects %s within the same exact card', mode => {
+  it.each(['trace', 'recall', 'decomposition', 'etymology'] as const)('closes a current-character hint and selects %s within the same exact card', mode => {
     routeLocation.pathname = '/characters';
     routeLocation.search = { tab: 'Characters', id: 'Characters:今', q: '今', page: 2, mode: 'recall' };
     detailTrail.push({ label: 'Glyphs', href: 'original-library' });
     const card = openPopupFor('今');
     // 今 is inside 今天, but Current must still practise 今, not navigate to the word.
-    fireEvent.click(within(card).getByRole('button', { name: `${mode === 'trace' ? 'Trace' : 'Recall'} 今` }));
+    fireEvent.click(within(card).getByRole('button', { name: `${mode[0]!.toUpperCase()}${mode.slice(1)} 今` }));
     expect(document.querySelector('.lesson-hint-card')).toBeNull();
     const call = navigate.mock.calls.at(-1)?.[0] as { to: string; replace: boolean; resetScroll: boolean; search: (previous: Record<string, unknown>) => Record<string, unknown> } | undefined;
     if (!call) throw new Error('Missing same-card navigation');
     expect(call.to).toBe('.');
     expect(call.replace).toBe(true);
-    expect(call.search(routeLocation.search)).toEqual({ tab: 'Characters', id: 'Characters:今', q: '今', page: 2, card: 'practice', ...(mode === 'recall' ? { mode: 'recall' } : {}) });
+    expect(call.search(routeLocation.search)).toEqual({ tab: 'Characters', id: 'Characters:今', q: '今', page: 2, card: mode === 'trace' || mode === 'recall' ? 'practice' : mode, ...(mode === 'recall' ? { mode: 'recall' } : {}) });
     expect(detailTrail.get().map(step => step.label)).toEqual(['Glyphs']);
   });
   it.each(['/pinyin/tone-pairs', '/pinyin/tone-changes'])('keeps earlier detail history when a %s hint opens a glyph', pathname => {
@@ -138,15 +142,22 @@ describe('quick-card speakers', () => {
 
   // Owner rule (2026-11-30): the heading never repeats a translation, even when every
   // small card below records the exact same text — the cards are the only meaning line.
-  it('reuses matching hero readings while retaining each small card translation', () => {
+  it('groups identical glyph translations while keeping the word card separate', () => {
     const card = openPopupFor('半', '半');
     expect(card.querySelector('.lesson-hint-common-meaning')).toBeNull();
     expect(card.querySelector('.lesson-hint-head .lesson-hint-meaning')).toBeNull();
     const rows = Array.from(card.querySelectorAll<HTMLElement>('.lesson-hint-word'));
     expect(rows.map(row => row.querySelector('.lesson-hint-word-label > span:first-child')?.textContent)).toEqual(['As a word', 'As a character', 'As a component']);
-    for (const row of rows) {
-      expect(row.querySelector('.pinyin')).toBeNull();
-      expect(row.querySelector('.lesson-hint-word-meaning')?.textContent).toBe('half');
+    for (const row of rows) expect(row.querySelector('.pinyin')).toBeNull();
+    expect(rows[0]?.closest('.lesson-hint-word-group')?.querySelector('.lesson-hint-primary-meaning')?.textContent).toBe('half');
+    expect(rows[0]?.closest('.lesson-hint-word-group')?.querySelector('.lesson-hint-translation-reading')).toBeNull();
+    expect(card.querySelector('.lesson-hint-head .pinyin')?.textContent).toBe('bàn');
+    const groups = card.querySelectorAll('.lesson-hint-translation-group');
+    expect(groups).toHaveLength(2);
+    expect(groups[0]?.querySelector('.lesson-hint-primary-meaning')?.textContent).toBe('half');
+    expect(groups[1]?.querySelectorAll('.lesson-hint-role')).toHaveLength(2);
+    for (const row of Array.from(card.querySelectorAll('.lesson-hint-role'))) {
+      expect(row.textContent).not.toContain('half');
     }
   });
 
@@ -172,7 +183,8 @@ describe('quick-card speakers', () => {
   it('speaks the containing word from its own recording without leaving the popup', () => {
     const card = openPopupFor('今');
     const row = wordRow(card, 'In the word')!;
-    fireEvent.click(within(row).getByRole('button', { name: 'Listen to 今天' }));
+    const group = row.closest<HTMLElement>('.lesson-hint-containing-word')!;
+    fireEvent.click(within(group).getByRole('button', { name: 'Listen to 今天' }));
     const spoken = vi.mocked(audio.playPronunciation).mock.calls[0];
     expect(spoken?.[0]).toEqual({
       text: '今天', reading: 'jīntiān', audio: { url: 'https://example.com/jintian.mp3', source: 'Test', license: 'Test' },
@@ -181,6 +193,61 @@ describe('quick-card speakers', () => {
     const link = row.querySelector('a.lesson-hint-word-target')!;
     expect(link.getAttribute('data-to')).toBe('/vocabulary');
     expect(link.getAttribute('data-search')).toContain('jintian');
+  });
+
+  it('plays an alternate word reading from its own recording rather than the hero reading', () => {
+    const card = openPopupFor('好', '好');
+    const group = Array.from(card.querySelectorAll<HTMLElement>('.lesson-hint-word-group'))
+      .find(entry => entry.textContent?.includes('to be fond of; to like'));
+    if (!group) throw new Error('Missing alternate word');
+    fireEvent.click(within(group.closest<HTMLElement>('.lesson-hint-pronunciation-group')!).getByRole('button', { name: 'Listen to 好' }));
+    expect(vi.mocked(audio.playPronunciation).mock.calls.at(-1)?.[0]).toEqual({
+      text: '好', reading: 'hào', audio: { url: 'https://example.com/hao4.mp3', source: 'Test', license: 'Test' },
+    });
+    expect(card.isConnected).toBe(true);
+    expect(group.querySelector('.lesson-hint-word-target')?.getAttribute('data-search')).toContain('hao4');
+  });
+
+  it('shows both distinct headword readings even when one matches the hero', () => {
+    const card = openPopupFor('好', '好');
+    const group = Array.from(card.querySelectorAll<HTMLElement>('.lesson-hint-word-group'))
+      .find(entry => entry.querySelector('.lesson-hint-primary-meaning')?.textContent === 'good');
+    if (!group) throw new Error('Missing primary word');
+    const outer = group.closest<HTMLElement>('.lesson-hint-pronunciation-group')!;
+    const reading = outer.querySelector('.lesson-hint-translation-reading');
+    expect(reading?.querySelector('.pinyin')?.textContent).toBe('hǎo');
+    expect(reading?.nextElementSibling).toBe(group);
+    expect(group.querySelector('.lesson-hint-translation-reading')).toBeNull();
+    fireEvent.click(within(group.closest<HTMLElement>('.lesson-hint-pronunciation-group')!).getByRole('button', { name: 'Listen to 好' }));
+    expect(vi.mocked(audio.playPronunciation).mock.calls.at(-1)?.[0]).toEqual({
+      text: '好', reading: 'hǎo', audio: null,
+    });
+    expect(group.querySelector('.lesson-hint-word-target')?.getAttribute('data-search')).toContain('hao3');
+  });
+
+  it('groups 好 character and component with the hǎo word, keeping all three translations separate', () => {
+    const card = openPopupFor('好', '好');
+    const groups = Array.from(card.querySelectorAll<HTMLElement>('.lesson-hint-pronunciation-group'));
+    expect(groups.map(group => group.querySelector('.pinyin')?.textContent)).toEqual(['hǎo', 'hào']);
+    const primary = groups[0]!;
+    expect(primary.querySelectorAll('.lesson-hint-translation-group')).toHaveLength(3);
+    expect(Array.from(primary.querySelectorAll('.lesson-hint-word-label')).map(row => row.textContent)).toEqual(['As a word', 'As a character', 'As a component']);
+    expect(primary.querySelector('a[data-search*=\"hao3\"]')).not.toBeNull();
+    expect(primary.querySelector('a[data-search*=\"Characters\"]')).not.toBeNull();
+    expect(primary.querySelector('a[data-search*=\"Components\"]')).not.toBeNull();
+    const alternate = groups[1]!;
+    expect(alternate.querySelectorAll('.lesson-hint-translation-group')).toHaveLength(1);
+    expect(alternate.querySelector('.lesson-hint-primary-meaning')?.textContent).toBe('to be fond of; to like');
+    expect(alternate.querySelector('a[data-search*=\"hao4\"]')).not.toBeNull();
+    expect(primary.querySelectorAll(':scope > .lesson-hint-translation-reading')).toHaveLength(1);
+    expect(alternate.querySelectorAll(':scope > .lesson-hint-translation-reading')).toHaveLength(1);
+  });
+
+  it('does not repeat a shared main reading just because HSK levels and translations differ', () => {
+    const card = openPopupFor('就', '就');
+    expect(card.querySelectorAll('.lesson-hint-word-group')).toHaveLength(2);
+    expect(card.querySelectorAll('.lesson-hint-word-group .lesson-hint-translation-reading')).toHaveLength(0);
+    expect(card.querySelector('.lesson-hint-head .pinyin')?.textContent).toBe('jiù');
   });
 
   it('speaks a reused kind reading from the hero without losing the exact record link', () => {

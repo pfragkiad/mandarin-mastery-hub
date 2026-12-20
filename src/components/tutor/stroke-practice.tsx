@@ -156,7 +156,7 @@ export function StrokePractice({ glyph, mode: selectedMode, onModeChange, embedd
     </> : <div className="record-gap"><p>No representative brush outline is recorded for this stroke yet, so it can’t be animated. None is inferred.</p></div>}
   </section>
   </>;
-  const printSheet = sheet && outline && <PracticeSheet text={glyph} pinyin={entry.pinyin || undefined} meaning={entry.meaning || undefined} outlines={{ [glyph]: { strokes: [outline] } }} onClose={() => setSheet(false)}/>;
+  const printSheet = sheet && outline && <PracticeSheet text={glyph} pinyin={entry.pinyin || undefined} meaning={entry.meaning || undefined} kind="Strokes" outlines={{ [glyph]: { strokes: [outline] } }} onClose={() => setSheet(false)}/>;
   // Record card: same wrappers as StrokesPage `embedded`, so the frame, tabs and footer match every other card.
   // Print sheet ends the Trace | Recall row; a stroke with no recorded outline keeps it disabled.
   const rowActions = <PracticePrintButton onPrint={() => setSheet(true)} disabled={!outline}/>;

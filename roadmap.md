@@ -1,4 +1,34 @@
 # Current request
+- [x] Enlarged Shuowen passage characters and enabled shared character hints without direct navigation. Browser-verified English click and Advanced Chinese keyboard hints at 1280/390px; 20 source-text and hint tests pass.
+- [x] Unified decomposition, source, etymology, vocabulary/reference and form-selector tile stamps with the shared independent click hint and smaller inner hover target. Browser-verified 前’s exact ⺝/刂 tiles, contextual 月 #130 in 腰, wide/narrow views, form selection, Recall exclusions, Finder and Start/main-grid regression; 72 focused tests pass. Also corrected remaining facts/quick-card radical labels and Finder/progress overlay styles.
+- [x] Main Glyphs/Start radical stamps share independent click/keyboard hints; main Hanzi hover frames use the same smaller glyph-relative size as Words/small cards. Browser-verified Start and wide/narrow Glyphs; 21 focused tests pass.
+- [x] Matched sidebar/bottom navigation order; Lessons and Collections follow all games below their divider. Added shared random Tone changes card; browser-verified shuffle, exact Details and narrow expansion; 13 sampling/navigation tests pass. Existing unrelated HSK hint test still fails.
+- [x] Replaced Merge with Add / New collection dialogs using shared checklists and exact-ID summaries. Verified both actions, cancellation, unchanged sources, reload persistence and narrow layout; 39 focused tests pass.
+- [x] Hide empty topics/subtopics after Apply; retain additional classifications only from matching multi-topic entries. Verified Leisure, Sports and Numbers menus against recorded memberships, All topics clearing and the narrow drawer; 58 focused tests pass.
+- [x] Restored duplicate-display suppression for source-modified BabelStone trees: 七 and 永 show only the matching G-source breakdown, genuinely different structures remain, and strict parsing/identity/geometry stay unchanged. Browser verified at 1280/478px; 101 focused tests pass.
+- [x] Restored 七 and 永’s modified-source breakdowns as trees, retaining their full source notation in the information note without changing strict matching, contextual identity evidence or geometry. Browser-verified both at 1280/478px; 67 focused tests pass.
+- [x] Separated pinyin helper from Hanzi/EN, enforced an identifying prompt (including legacy saves and shortcuts), and verified hand cursors and two-click reveal behavior in both libraries; 320px View controls fit; 30 focused tests pass.
+- [x] Added direct PDF download and A4/Letter paper sizing; browser downloads verified with exact PDF dimensions, reviewed rendered A4/Letter pages, tested multi-page exports and Letter printing; 10 focused tests pass.
+- [x] Shrank the tone-change cards' Hanzi symbol to the shared grid-card size so two characters (轻声) stay inside their column; browser-checked all five cards at 1202/407/320px in print and handwritten styles with no overlap; 33 tone tests pass.
+- [x] Fixed structured translation references before pinyin segmentation; 子’s zi meaning now shows 椅子 with exact pinyin/audio and chair below. Verified at 1280/407px; 27 meaning tests pass.
+- [x] Preserved one/two-form selectors and fixed available-width wrapping for larger groups; browser-verified 网, 襾/西, 刀, 马 and idiom pairs at 320/407/580/1280px, equal widths, readable labels and exact substitute selection; 11 focused tests pass.
+- [x] Audited every search box and kept the typing field on a full row on smaller screens, with other controls below. Browser-verified Search everything, Glyphs, Vocabulary, Lessons, Sound chart, Graphical components and detail examples at 407/320px; wide Search everything remains one row.
+- [x] Kept Search everything's typing box usable by wrapping its whole action group below when space runs out; fixed the inherited 260px basis found at 320px and verified phone/wide layouts.
+- [x] Showed the shared 1-1 pill between recorded Simplified/Traditional idiom forms with idiom-specific evidence text and unchanged character-pair validation. Browser-verified 后顾之忧／後顧之憂, its hint and centred marker at 407/1280px.
+- [x] Replaced the tall List Forms strip with the approved dedicated Forms column on wide rows, retaining full-size tiles and compact equal-height closed rows; narrow wrapping, all glyph tabs, expanded meanings, four-variant 网, copy/reveal behavior and Grid verified in the browser; 20 focused tests pass.
+- [x] Fixed List metadata inheriting the Hanzi font. Browser comparison with a real small reference card confirms DM Sans, 12px, weight 500 and 16px line-height for List rank and Radical pills.
+- [x] Confirmed List rank and Radical pill retain shared 12px/500/16px typography, original rank-tier colour, and gold outlined Radical pill; verified hide/reveal and exact variant copying in the browser.
+- [x] Applied Option B: one primary full-size List tile and a wrapping Forms strip below meanings. Browser-checked Characters/Components/Radicals at 1280/1387/2200/400/320px, expansion, exact copy, inert source-only forms, hide/reveal and unchanged Grid; 20 focused tests pass.
+- [x] Removed action-induced gaps in expanded List meanings and restored the selected rank/identity pills below pinyin. Checked wide/current/narrow screens, all seven List tabs, source switching, whole pills and unchanged Grid; 29 focused tests pass.
+- [x] Applied the designer's List layout: wide Hanzi/reading + central meanings + right action grid and two-column expanded examples; narrow meaning below with bookmark/menu, one-column examples and separate long-phrase reading rows. Preserved fonts, colours, pills and Grid. Browser-checked all seven tabs at 1642/400px plus Characters/Words/Idioms/Phrases at 1280/1000/800/320px; 29 focused tests pass.
+- [x] Gave List rows' Hanzi tile equal breathing room by raising the space under the action line to the original 18px space below the tile (bottom space unchanged). Browser-checked both libraries; pills stay centred.
+- [x] Kept the readings-form resize grip outside its scrollbar; browser-checked scrolling, resizing and viewport clearance at 1280/1642/640px with a reserved scrollbar, and 11 focused tests pass.
+- [x] Removed the entire rank/strokes secondary header from both libraries’ List view; browser-checked 1642/1280/360px, with the action line intact, no overflow and Grid headers unchanged.
+- [x] Put all List actions on one left-aligned first line in Trace/Recall/usage/decomposition/etymology/bookmark order, selected rank/strokes on the second. Both libraries checked at 1642/1280/360px: one action line, no overflow, Grid unchanged; 9 tests pass.
+- [x] Show only the selected frequency rank in all List items; browser-verified Subtitles/Podcasts source switching in both libraries.
+- [x] Capped Glyphs and Vocabulary at 1400px on large screens, keeping their headings, controls, pagination and Grid/List records aligned; browser-checked both pages at 2200px, the current 1553px viewport and 420px with no overflow.
+- [x] Checked meaning-pill identification against the frontend handover: all 164 terms and the exact-context audit match; readings-form pill example and 98 focused tests pass.
+- [x] Checked Grid/List and folded menus across Characters, Components, Radicals, Strokes, Words, Phrases and Idioms; disabled labels now match available section names.
 - [x] Restrict Web search links and the Preferences option to verified admins; non-admins receive an off effective preference even with an older enabled save.
 - [x] Keep Draw’s character selector, square and controls in a fixed left column independently of Strokes visibility; browser-check locked/revealed Recall and pinned/hidden/floating Strokes at wide and narrow widths.
 - [x] Draw and Decomposition/Etymology character selectors now show 要’s primary reading yào and primary meaning “to want”; Draw has exact-reading audio in both views and decomposition retains audio on its selected card. Browser-verified both closed cards and dropdowns; 10 focused tests pass.
@@ -1486,3 +1516,114 @@
 ## List row action rail
 - [x] Remove the row's right-edge Details chevron; every action sits icon-only left of the bookmark, which stays top right.
 - [x] Keep the "⋯" menu on rows with no room for all buttons, with Trace and Recall always outside it; browser-verified both branches at 1280px and 420px.
+- [x] Keep a section the record has nothing recorded for as an inert crossed-out icon in the grid rail and the List row (Lessons, Phrases / parent characters, Decomposition, Etymology); lazy lookups stay empty while still running. Browser-verified 32×28 rail and 32×32 row boxes with matching 12px corners, and the crossed-out line inside the folded "⋯" menu; 29 focused tests pass.
+
+## Record section action rules
+- [x] Shared type-specific usage plus Decomposition/Etymology actions between Grid and List; verified all four kinds in both live layouts and retained missing-section slots.
+- [x] Owner confirmed Lessons stays as an additional word-only action.
+
+- [x] List rows with no room (actions folded into the menu) show the grid's single rank label instead of every source rank
+
+## Practice only in detail cards
+- [x] Idiom Trace/Recall links open the idiom's own detail card.
+- [x] Remove the separate practice window for every case; text without a card shows a note.
+
+## Tone pages: all speakers and neutral tone
+- [x] Include every recorded two-character word regardless of speaker; admin-only "Speaker: Yue Tan only" switch.
+- [x] File leading 一/不 words under Tone changes from their recorded reading; word links open that case.
+- [x] Add "The neutral tone" as the fifth Tone changes case.
+- [ ] Admin switch not exercised in the browser (needs the admin code); its filter is unit-tested.
+
+# Bookmark collections
+- [x] Collections page: Default always first, custom collections (create, rename, delete, clear), preview grouped per record type, remembered in this browser.
+- [x] JSON import/export, one file per collection, exact-ID matching with merge / replace / copy on a name clash; unmatched IDs kept and listed.
+- [x] Bookmark menu for the target collection once several collections exist; Flashcards plays Default or a chosen collection.
+- [x] Merge tab (into the open collection or a new one, sources untouched), Duplicate under a new name, and a typed name when importing an existing collection (Default included) as new.
+- [x] Print tab: practice sheet + solution previews, Hanzi/EN/pīn choice, 1–3 columns, A4/Letter; primary reading and meaning cropped to one line.
+- [ ] Not requested yet (owner's decision): Drawing game collection choice; account sync.
+
+## Shift-click collection ranges
+- [x] Add consecutive displayed cards with Shift-click on bookmarks, including collection targets; verify forward/reverse ranges and order resets.
+- [x] Opening a new bookmark collection menu closes the existing open one.
+- [x] Shift-click reuses the last chosen collection without reopening its menu.
+
+## Grid card rail shape
+- [x] Split the rail into two aligned columns: bookmark + earlier sections on the right, later sections on the left.
+- [x] Four icons or fewer stay a single column (owner choice); verify every library tab at wide and phone widths.
+
+# Current fixes
+- [x] Corrected Fish Audio for 大学生 by sending its exact recorded reading as da4/xue2/sheng1 phoneme controls; unsupported alignments fail closed. Live playback and 12 focused audio tests pass.
+- [x] Stopped the 电 detail view's every-frame two/three-column oscillation by reserving the outer scrollbar gutter; reproduced at 1040px with real desktop scrollbars and verified stable afterwards. Related detail-grid tests pass.
+- [x] Generalized scrollbar stability to expanded grids, readings, search and other dynamic panels; verified the shared record/sound/readings/search shells through real-scrollbar column breakpoints with no recurring reflow. 58 focused tests pass and the preview build is clean.
+- [x] Vocabulary List view: when the list is resized narrower, pinyin/labels/rank crowd against the Hanzi tile while the row has lots of empty space (owner screenshots image-1678/1679).
+- [x] Phones: the handwritten web font drew 123 used characters (爲, 内, 值, 清…) with a look-alike's Taiwan-standard shape; they now come from the original LXGW WenKai design ('Tutor Kai Variants'). Verified without a system Kai font.
+- [ ] Vocabulary font subsets miss 1,768 newer Words/Phrases characters (vocabulary-fonts.test.ts fails for Kai and Serif, from before this change); rebuild with scripts/build-vocabulary-fonts.py when the owner asks.
+- [x] Frequency rank hint opens on click, not on hover (owner, image-1690).
+
+## Grouped Filters and View on grid pages
+- [x] Glyphs and Vocabulary: Filters popover (wide) / bottom sheet (small) with chips; View popover with Sort, Show, Glyph quick cards; Play and Grid/List on the right.
+- [x] Collection filter (bookmark collections, counted per tab) replaces the Saved button; collections only, Course stays in games (owner answer).
+- [ ] Not built from the mockup (owner to confirm): inline Rank/Strokes sliders inside the panel (the existing dropdowns are used), "+ New collection" in the filter, chips opening the panel; the Graphical components view keeps its plain search row.
+- [ ] grid-loading-placeholder and character-detail-source tests fail from before this change (their router mocks lack useLocation).
+
+## Hanzi Finder detail window
+- [x] Reuse the shared detail shell, place drawing above one scrolling matches container, preserve eraser/matching and verify wide/narrow navigation.
+- [x] Confirmed the new native Standard Mandarin Fish voice is global: one audio pipeline, one voice setting, verified on a word, character, component, radical and the finder.
+- [x] Audited playback wiring: one audio pipeline plus shared speaker components (reading speakers 22 files, example speakers 21, playback icon 13); no surface reimplements speech.
+
+## Small-card container List view
+- [x] Added shared Grid/List to detail examples, sound cards, graphical related forms, collections and lesson small-card grids. Browser-verified wide/narrow word, idiom, sound, tone-pair, lesson and graphical lists, plus collection bookmarking and exact Vocabulary navigation; 55 focused tests pass.
+- [x] Clarification: Finder uses drawing-canvas match tiles; preserve those separately and add List to actual small reference-card containers.
+- [x] Clarification: use existing small-card metadata; similarity percentages belong only to Finder matches and are not added elsewhere.
+
+## Phrase/idiom List consistency
+- [x] Phrase and idiom List use the same shared side-by-side sentence body; supplied Vocabulary record browser-verified wide/narrow, content and Grid preserved; 26 focused tests pass.
+
+# Collections mockup redesign
+- [x] Reorganize sidebar and actions, preserve icons and shared cards.
+- [x] Verified exact collection search, shared Grid/List, loading a list, action menu, Merge and desktop/narrow layout; focused tests pass.
+
+# Compilation import/export
+- [x] Export selection dialog, all collections selected initially; JSON or single-compilation ZIP.
+- [x] Import compilation JSON/ZIP only, retaining per-collection conflict decisions; reject legacy formats.
+- [x] Verified selected/all JSON and ZIP downloads, both imports, sequential Merge/Replace, legacy rejection and narrow dialog; 20 focused tests pass.
+
+# Click hints and consistent small-card targets
+- [x] Radical, Traditional, HSK, secondary-reading and style hints share click/tap/keyboard opening, with card-navigation isolation; one divider below Collections tabs.
+- [x] Matched Words' smaller inner quick-card target for Characters/Radicals, keeping copy and corner badges outside it; verified identical 44px targets in Grid/List and narrow screens, glyph quick cards, badge click isolation, Escape and one tab divider. 39 focused tests pass.
+
+# Shared selection controls
+- [x] Shared Checkbox/RadioGroup controls now carry Export’s square checkbox and inset radio-dot styles everywhere, including Merge. Browser-verified equal dimensions, selections and wide/narrow layouts; 22 collection tests pass and build OK.
+
+# Single active workspace
+- [x] Renamed workspace file actions and dated exports; game Compilations unchanged.
+- [x] Workspace/compilation JSON or single-file ZIP imports use one atomic Merge/Replace choice with confirmation and Export first; New workspace confirms an empty Default.
+- [x] 43 focused tests pass; browser verified Merge, Replace/cancel, preview/cancel, dated JSON/ZIP exports and ZIP reimport, Export first, reload persistence, narrow layout and reset search state.
+
+## Hint actions and component usage
+- [x] Four icon-only hint actions open the hinted glyph’s exact detail card; same-record switches preserve history.
+- [x] Standard Components list exact recorded parent Components in the shared usage tabs.
+- [x] Graphical Components share In a character / In a component tabs; removed redundant pre-facts count and corrected direct-visit character loading.
+- [x] Graphical reference character tiles and reference location sit inside shared Facts, collapsed by default.
+- [x] 83 focused tests passed; wide/narrow browser checks exercised both usage tabs, Facts reference hints and all four exact character actions.
+
+## Quick-card translation redesign
+- [x] Group identical displayed glyph translations once above independently linked role/rank rows; keep words separate and preserve readings/audio and related-character pairs.
+- [x] Restore Trace, Recall, Decomposition and Etymology with visible labels in a fixed two-by-two footer; preserve exact glyph-detail destinations.
+- [x] Browser-verified shared/different translations at 1280/390px, containing-word audio controls, exact action links, footer geometry and Close/Escape; all 51 focused tests passed.
+
+# Hint translation wrapping
+- [x] Allow two- and three-line hint translations without forced wide cards or truncated text; browser-verified complete 亻 and 的 translations and count badges at 1280/390px.
+
+# Hint translation limits and count wrapping
+- [x] Cap primary hint translations at three readable lines with ellipses and preserve full underlying text; browser-verified a long recorded 㐆 translation.
+- [x] Place meaning/reading pills below translations in a wrapping row; browser-verified at 1280/390/320/240px, with all 51 focused hint tests passing.
+- [x] Align wrapped count pills exactly with the translation’s left edge, without leading spacing; verified both same-row and separate-row pills.
+
+# Hint alternate-reading audio
+- [x] Move alternate readings/audio above their translations, preserving exact word/glyph identities; 好 verified at 1280/390px.
+- [x] Reuse bordered speaker plus Sound chart / eligible tone links across hint pronunciation controls; exact 好 hào Sound chart navigation verified and 52 hint tests pass. Audible playback for unrecorded hào unavailable in headless browser (no Mandarin voice); exact audio request covered by test.
+- [x] Match containing-word groups to the same reading/audio, translation and linked role layout; 除了 verified at 1280/390px.
+
+# Conditional hint word pronunciation
+- [x] Hide matching single-word reading/audio and same-pinyin headwords; keep all distinct headword readings explicit. Browser-verified 半, 好 and 长 at 1280/390px.

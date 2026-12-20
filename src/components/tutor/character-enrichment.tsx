@@ -3,7 +3,7 @@ import { SourceInfo } from '@/components/tutor/source-info';
 import { useEffect, useRef, useState } from 'react';
 import type { DecompositionNode } from '@/lib/character-library';
 import { visibleGSourceDecompositions, resolveEnrichment, recordedLayoutDifferences, type CharacterEnrichment } from '@/lib/character-enrichment';
-import { hasKnownDecomposition } from '@/lib/ids-tree';
+import { hasKnownDecomposition, modifiedIdsDisplayTree } from '@/lib/ids-tree';
 import { Button } from '@/components/ui/button';
 import { DecompositionTree } from './decomposition-tree';
 import { useHanziStandIns, useIdentifiedHanziForms } from './graphical-relationship';
@@ -43,12 +43,16 @@ export function CharacterDecomposition({ character, tree, source, status }: { ch
  *  display:contents wrapper, so the surrounding layout is untouched), keeping long labels
  *  out of their tiles and same-depth tiles left-aligned across both breakdowns. */
 export function RecordedDecomposition({ character, tree, status, record }: { character?: string | undefined; tree: DecompositionNode; source: string; status?: string | undefined; record: CharacterEnrichment | null }) {
-  const alternatives = visibleGSourceDecompositions(record);
+  const alternatives = visibleGSourceDecompositions(record).map(alternative => ({
+    ...alternative, displayTree: alternative.tree ?? modifiedIdsDisplayTree(alternative.expression),
+  }));
   const hasHanziStructure = hasKnownDecomposition(tree);
   // Agreement with any G-source tree: the same parts in the same order count as a match even when
   // only the layout operator differs (止 ⿽上丨 vs ⿻上丨), so the G-source tree shows alone with the
   // usual "matches" line (owner's choice); a real part difference (null) keeps both trees.
-  const matchesGSource = alternatives.some(alternative => recordedLayoutDifferences(alternative.tree ?? undefined, tree, character) !== null);
+  // Compare the tree actually displayed, including a source-modified display tree. This
+  // suppresses duplicate presentation only; strict identities and bindings still use tree.
+  const matchesGSource = alternatives.some(alternative => recordedLayoutDifferences(alternative.displayTree ?? undefined, tree, character) !== null);
   // Where the G-source part at the same slot is identified (approved, combined reason or
   // etymology alone), the Hanzi tile presents that radical too: 王 in 顼 reads as jade.
   const identified = useIdentifiedHanziForms(character, hasHanziStructure && !matchesGSource ? tree : undefined, alternatives);
@@ -62,8 +66,10 @@ export function RecordedDecomposition({ character, tree, status, record }: { cha
   const sharedNote = <><br/>BabelStone G-source comes first; the recorded Hanzi structure is added when it differs<br/>Components link to their library cards</>;
   return <div ref={treesRef} className="decomposition-trees">
     {alternatives.map((alternative, index) => <div key={`${alternative.expression}-${index}`}>
-      <h4 className="library-note">BabelStone · G-source<SourceInfo inline className="detail-footnote">IDS source qualifiers · {alternative.qualifiers}<br/>Graphical structure only · not verified etymology or stroke geometry{index === 0 && sharedNote}</SourceInfo></h4>
-      {alternative.tree ? <ul className="decomposition-tree" aria-label={`BabelStone G-source ${index + 1}`}><DecompositionTree node={alternative.tree} owner={character} scope={character ? { parent: character, expression: alternative.expression, qualifiers: alternative.qualifiers, hanziTree: hasHanziStructure ? tree : undefined, gTree: alternative.tree } : undefined}/></ul> : <p className="enrichment-expression"><span lang="zh-CN"><SourceGlyphs text={alternative.expression}/></span><small>Source notation retained; tree unavailable.</small></p>}
+      <h4 className="library-note">BabelStone · G-source<SourceInfo inline className="detail-footnote">IDS source qualifiers · {alternative.qualifiers}<br/>Graphical structure only · not verified etymology or stroke geometry{!alternative.tree && alternative.displayTree && <><br/>Recorded with the 〾 source modifier; retained expression: {alternative.expression}</>}{index === 0 && sharedNote}</SourceInfo></h4>
+      {/* Modified source trees are presentation only: duplicate display may be suppressed,
+          but no contextual identity propagation, strict source agreement or geometry is established. */}
+      {alternative.displayTree ? <ul className="decomposition-tree" aria-label={`BabelStone G-source ${index + 1}`}><DecompositionTree node={alternative.displayTree} owner={character} scope={character && alternative.tree ? { parent: character, expression: alternative.expression, qualifiers: alternative.qualifiers, hanziTree: hasHanziStructure ? tree : undefined, gTree: alternative.tree } : undefined}/></ul> : <p className="enrichment-expression"><span lang="zh-CN"><SourceGlyphs text={alternative.expression}/></span><small>Source notation retained; tree unavailable.</small></p>}
     </div>)}
     {hasHanziStructure && (matchesGSource
       ? <p className="enrichment-expression"><small>The recorded graphical structure matches the G-source breakdown above.</small></p>

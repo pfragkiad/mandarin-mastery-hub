@@ -53,11 +53,11 @@ export const LICENSE_GROUPS: LicenseGroup[] = [
   ] },
   { id: 'audio', title: 'Audio recordings', note: 'Recordings play unchanged, apart from the playback speed you choose.', entries: [
     { name: 'audio-cmn syllable recordings', url: 'https://github.com/hugolpz/audio-cmn', use: 'Single-syllable recordings on the Sound chart and character cards (Mainland speaker).', credits: ['Chen Wang 王琛, Hugo Lopez, Nicolas Vion'], license: 'CC BY-SA 3.0', licenseUrl: CC('licenses/by-sa/3.0/') },
-    { name: 'Shtooka · cmn-caen-tan', url: 'https://github.com/hugolpz/audio-cmn', use: 'Most word recordings, Tone pairs and Tone changes, and the whole-word recordings the Sound chart plays for neutral tones.', credits: ['© 2009 Yue Tan', 'MP3 processing: Hugo Lopez and Nicolas Vion (audio-cmn)'], license: 'CC BY-SA 3.0 US', licenseUrl: CC('licenses/by-sa/3.0/us/') },
-    { name: 'Shtooka · cmn-balm-congcong', url: 'http://shtooka.net', use: 'Word recordings.', credits: ['Congcong (傅琮琮)'], license: 'CC BY 3.0 US', licenseUrl: CC('licenses/by/3.0/us/') },
+    { name: 'Shtooka · cmn-caen-tan', url: 'https://github.com/hugolpz/audio-cmn', use: 'Most word recordings, including most Tone pairs and Tone changes words, and the whole-word recordings the Sound chart plays for neutral tones.', credits: ['© 2009 Yue Tan', 'MP3 processing: Hugo Lopez and Nicolas Vion (audio-cmn)'], license: 'CC BY-SA 3.0 US', licenseUrl: CC('licenses/by-sa/3.0/us/') },
+    { name: 'Shtooka · cmn-balm-congcong', url: 'http://shtooka.net', use: 'Word recordings, including some Tone pairs and Tone changes words.', credits: ['Congcong (傅琮琮)'], license: 'CC BY 3.0 US', licenseUrl: CC('licenses/by/3.0/us/') },
     { name: 'Shtooka · cmn-balm-hsk1', url: 'http://shtooka.net', use: 'Word recordings.', credits: ['Wei Gao'], license: 'CC BY 2.0 FR', licenseUrl: CC('licenses/by/2.0/fr/') },
-    { name: 'Wikimedia Commons · Lingua Libre', url: 'https://lingualibre.org', use: 'Word recordings.', credits: ['Fake estate, Luilui6666, Jouketou, 雲角, Aa087159 and other contributors'], license: 'CC BY-SA 4.0', licenseUrl: CC('licenses/by-sa/4.0/') },
-    { name: 'Wikimedia Commons · Lingua Libre (public domain)', url: 'https://lingualibre.org', use: 'Word recordings.', credits: ['CanonNi, Levi Highway and other contributors'], license: 'CC0', licenseUrl: CC('publicdomain/zero/1.0/') },
+    { name: 'Wikimedia Commons · Lingua Libre', url: 'https://lingualibre.org', use: 'Word recordings, including some Tone pairs and Tone changes words.', credits: ['Fake estate, Luilui6666, Jouketou, 雲角, Aa087159 and other contributors'], license: 'CC BY-SA 4.0', licenseUrl: CC('licenses/by-sa/4.0/') },
+    { name: 'Wikimedia Commons · Lingua Libre (public domain)', url: 'https://lingualibre.org', use: 'Word recordings, including some Tone pairs and Tone changes words.', credits: ['CanonNi, Levi Highway and other contributors'], license: 'CC0', licenseUrl: CC('publicdomain/zero/1.0/') },
   ] },
   { id: 'sentences', title: 'Example sentences', entries: [
     { name: 'Tatoeba', url: 'https://tatoeba.org', use: 'Character example sentences and their English translations; some are shortened or edited.', contributors: 'tatoeba', license: 'CC BY 2.0 FR', licenseUrl: CC('licenses/by/2.0/fr/') },
@@ -68,7 +68,7 @@ export const LICENSE_GROUPS: LicenseGroup[] = [
     { name: 'Chipola (2025)', url: 'https://osf.io/mu7r2/', use: 'Chipola ranks for characters and words.', credits: ['Zhao, Ning & Lei, Lei (2025). Chipola: A Chinese Podcast Lexical Database for capturing spoken language nuances and predicting behavioral data. Behavior Research Methods 57, 166.'], license: 'No licence published by the authors' },
   ] },
   { id: 'fonts', title: 'Fonts', entries: [
-    { name: 'LXGW WenKai TC, Noto Sans SC, Noto Serif SC', url: 'https://fonts.google.com', use: 'The three character styles.', license: 'SIL Open Font License 1.1', licenseUrl: 'https://openfontlicense.org' },
+    { name: 'LXGW WenKai, LXGW WenKai TC, Noto Sans SC, Noto Serif SC', url: 'https://fonts.google.com', use: 'The three character styles.', license: 'SIL Open Font License 1.1', licenseUrl: 'https://openfontlicense.org' },
     { name: 'DM Sans, Lora', url: 'https://fonts.google.com', use: 'Interface text and headings.', license: 'SIL Open Font License 1.1', licenseUrl: 'https://openfontlicense.org' },
     { name: 'BabelStone Han PUA', url: 'https://www.babelstone.co.uk/Fonts/PUA.html', use: 'Graphical components that have no standard character.', license: 'See the font’s page for its terms' },
   ] },

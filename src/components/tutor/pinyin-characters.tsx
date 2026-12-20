@@ -1,3 +1,5 @@
+import { GridPairMarker } from './verified-pair-badge';
+import { HintPill } from './click-hint';
 // "In a character" section of the Sound chart's Selected sound card: the characters
 // whose recorded reading is exactly this syllable in the chosen tone, most used first.
 // Inputs: the syllable base, the chosen tone (null = none chosen yet, so nothing is
@@ -38,6 +40,7 @@ import { TileStampHint } from './tile-stamp-hint';
 import { useWorkspace } from './workspace';
 import { ExpandableCharacterGrid } from './expandable-character-grid';
 import { DetailExampleReference } from './detail-example-reference';
+import { RailBookmark } from './record-card-footer';
 import { SmallGridMeaning } from './small-grid-meaning';
 import { ExampleSection, ExampleTabs, useExampleTab } from './example-tabs';
 
@@ -103,7 +106,7 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
 function SoundKindSection({ kind, id, label, noun, icon, base, tone, backLabel, onLeave, primaryOnly, onSecondaryCount }: { kind: SoundKind; id: ExampleTab; label: string; noun: string; icon: LucideIcon; base: string; tone: Tone | null; backLabel: string; onLeave: () => void; primaryOnly: boolean; onSecondaryCount: (kind: SoundKind, count: number) => void }) {
   const active = useExampleTab() === id;
   const search = useSearch({ strict: false });
-  const { preferences, catalogVersion } = useWorkspace();
+  const { preferences, catalogVersion, saved, toggleSaved } = useWorkspace();
   const includeTraditional = preferences.includeTraditional;
   // catalogVersion is 0 until the lazily fetched catalogue is installed.
   const entries = useMemo(() => (catalogVersion ? libraryEntries(kind as LibraryKind) : []), [catalogVersion, kind]);
@@ -182,7 +185,10 @@ function SoundKindSection({ kind, id, label, noun, icon, base, tone, backLabel, 
             <ChevronRight aria-hidden="true"/>
           </Link>;
           return <SoundCharacterCard key={key} selected={key === selectedKey}>
-          <ExampleCardMeta identity={metadata} link={arrow}/>
+          {/* The shared bookmark sits in the card's header band, above the round chevron, and
+              writes the exact record the card's own arrow opens (its primary form). */}
+          <RailBookmark className="small-card-bookmark" hanzi={first.hanzi} recordId={first.id} bookmarked={saved.includes(first.id)} onBookmark={() => toggleSaved(first.id)}/>
+          <ExampleCardMeta identity={<>{metadata}{secondary && <HintPill className="word-hsk-id phrase-style-pill sound-secondary-pill" title={`${reading} is a secondary reading of ${first.hanzi}; its primary reading is ${primaryReading(first.hanzi)}.`}>Secondary reading</HintPill>}</>} link={arrow}/>
           <DetailExampleReference>
           {/* Hanzi hints and grouped-form links stay above the card-wide destination,
               so each form can still open its own exact record independently. */}
@@ -204,17 +210,14 @@ function SoundKindSection({ kind, id, label, noun, icon, base, tone, backLabel, 
               <strong>{entry.hanzi}</strong><CopyHanzi text={entry.hanzi}/>{stamp}
             </Link></Button>;
             return <SoundExampleGlyph key={entry.id} glyph={entry.hanzi} className={className} copy stamp={stamp} fallback={fallback}/>;
-          })}</span>
+          })}<GridPairMarker forms={forms.map(form => form.hanzi)}/></span>
           <span className="glyph-usage-facts">
-            {/* Reading + speaker above the meaning, the same row the parent-character cards use. */}
+            {/* The reading count stays with pinyin/audio; Secondary reading follows the header rank. */}
             <span className="glyph-usage-facts-row">
               <span className="example-pinyin-row"><span className="pinyin">{reading}</span><ExamplePronunciation request={characterAudioRequest(first.hanzi, spokenReading)} label={`character ${first.hanzi}`}/></span>
+              {secondary && <MoreReadingsBadge count={otherReadings} spoken={first.hanzi} reading={first.pinyin}/>}
             </span>
             {meaning && <SmallGridMeaning text={lead.lead} after={<CharacterMeaningsBadge glyph={first.hanzi} reading={first.pinyin} meaning={first.meaning} kind={kind} specificReading={shownReading}/>}/>}
-            {secondary && <span className="sound-secondary-reading">
-              <span className="word-hsk-id phrase-style-pill sound-secondary-pill" title={`${reading} is a secondary reading of ${first.hanzi}; its primary reading is ${primaryReading(first.hanzi)}.`}>Secondary reading</span>
-              <MoreReadingsBadge count={otherReadings} spoken={first.hanzi} reading={first.pinyin}/>
-            </span>}
           </span>
           </DetailExampleReference>
         </SoundCharacterCard>; })}/>

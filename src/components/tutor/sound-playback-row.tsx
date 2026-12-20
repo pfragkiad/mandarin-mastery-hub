@@ -1,11 +1,11 @@
 import type { ReactNode } from 'react';
 import { PronunciationSpeedControl } from './pronunciation-speed-control';
 
-/** Shared sound-detail playback row. The caller owns recording playback; The speed picker
- * updates the workspace preference supplied by the page, never a separate speed. */
-export function SoundPlaybackRow({ children, slow, onSlow }: { children: ReactNode; slow: import('@/lib/audio').PronunciationSpeed; onSlow: (slow: import('@/lib/audio').PronunciationSpeed) => void }) {
+/** Shared sound-detail playback row. The caller owns recording playback; the optional speed
+ * picker edits the shared preference. Syllables and Tone pairs omit it without changing audio. */
+export function SoundPlaybackRow({ children, slow, onSlow, showSpeed = true }: { children: ReactNode; slow: import('@/lib/audio').PronunciationSpeed; onSlow: (slow: import('@/lib/audio').PronunciationSpeed) => void; showSpeed?: boolean }) {
   return <div className="pinyin-player-actions">
     {children}
-    <PronunciationSpeedControl value={slow} onChange={onSlow}/>
+    {showSpeed && <PronunciationSpeedControl value={slow} onChange={onSlow}/>}
   </div>;
 }

@@ -1,3 +1,4 @@
+import { TileStampHint } from './tile-stamp-hint';
 import { Fragment, useEffect, useId, useState } from 'react';
 import { glyphRadicalLinks } from '@/lib/glyph-presentation';
 import { requestDetailTab } from '@/lib/detail-tab-memory';
@@ -5,11 +6,11 @@ import { Link } from '@tanstack/react-router';
 import { ArrowRight, ChevronDown, History, TriangleAlert } from 'lucide-react';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { Button } from '@/components/ui/button';
-import { CardSourceAction, type CardSourceDestination } from './record-card-footer';
+import { CardSourceAction, CardSourceUnavailable, type CardSourceDestination } from './record-card-footer';
 import { HintBody, SourceInfo } from './source-info';
 import { HowellEntry, HowellKeyInfo } from './howell-entry';
 import { useWorkspace } from './workspace';
-import { HintChar, HintGlyphs } from './lesson-hints';
+import { HintChar, HintGlyphs, LessonHintsProvider, useLessonHints } from './lesson-hints';
 import { SentenceHints } from './sentence-section';
 import { glyphScript, libraryDestination } from '@/lib/character-library';
 import { openDetailsHint } from '@/lib/tile-hints';
@@ -109,6 +110,16 @@ function ShuowenReviewNotes({ entries }: { entries: EtymologyEntry[] }) {
  *  Duplicate headwords keep their own source IDs; review headwords never change library
  *  associations, pronunciation or geometry. HintGlyphs preserves the exact source text;
  *  quick cards describe modern exact records, not inferred Classical readings. */
+/** Keep the passage byte-for-byte readable while making each Han character an
+ * independent modern-record hint, never a direct link or a Classical reading. */
+function ShuowenGlyphs({ text }: { text: string }) {
+  const hints = useLessonHints();
+  if (!hints?.enabled) return <>{text}</>;
+  return <>{Array.from(text).map((glyph, index) => /^\p{Script=Han}$/u.test(glyph)
+    ? <HintChar key={index} glyph={glyph} className="reference-glyph-target shuowen-inline-glyph" lang="zh-CN"/>
+    : glyph)}</>;
+}
+
 export function ShuowenSection({ entries }: { entries: EtymologyEntry[] }) {
   const panelId = useId();
   const [open, toggle] = useClassicalOpen();
@@ -123,7 +134,7 @@ export function ShuowenSection({ entries }: { entries: EtymologyEntry[] }) {
     {entries.map(entry => {
       const t = entry.translation;
       return t && <div key={entry.id} className="etymology-translation" data-source-entry={entry.id}>
-        <p className="etymology-text" lang="en">{t.uncertain && <UncertainMark checked={Boolean(t.editorialReview?.caseEvidence)}/>}<span className="etymology-translation-text" lang="en"><HintGlyphs text={t.text}/></span></p>
+        <p className="etymology-text" lang="en">{t.uncertain && <UncertainMark checked={Boolean(t.editorialReview?.caseEvidence)}/>}<span className="etymology-translation-text" lang="en"><ShuowenGlyphs text={t.text}/></span></p>
       </div>;
     })}
     <button type="button" className="etymology-advanced-toggle" aria-expanded={open} aria-controls={open ? panelId : undefined} onClick={toggle}>
@@ -136,10 +147,10 @@ export function ShuowenSection({ entries }: { entries: EtymologyEntry[] }) {
       {entries.map(entry => {
         const reading = entry.translation?.editorialReview?.sourceReading;
         return <div key={entry.id} className="etymology-classical-entry">
-          <p className="etymology-text etymology-classical" lang="lzh"><HintGlyphs text={entry.text}/></p>
+          <p className="etymology-text etymology-classical" lang="lzh"><ShuowenGlyphs text={entry.text}/></p>
           {reading && <>
             <p className="etymology-advanced-note">Editorial reading · partial review · imported original above is unchanged</p>
-            <p className="etymology-text etymology-classical" lang="lzh"><HintGlyphs text={`${reading.headword} — ${reading.text}`}/></p>
+            <p className="etymology-text etymology-classical" lang="lzh"><ShuowenGlyphs text={`${reading.headword} — ${reading.text}`}/></p>
           </>}
         </div>;
       })}
@@ -196,7 +207,7 @@ export function EtymologyRecordLink({ id, glyph }: { id: string; glyph: string }
   const search = destination && destination.id === id ? destination : { tab, id };
   const hint = openDetailsHint(glyph, tab);
   if (preferences.gridHints === true) return <SentenceHints backLabel={glyph}><HintChar glyph={glyph} className={`decomposition-glyph${glyphScript(glyph) === 'Traditional' ? ' traditional-character' : ''}${glyphRadicalLinks(glyph).length ? ' is-radical' : ''}`}><strong lang="zh-CN">{glyph}</strong></HintChar></SentenceHints>;
-  return <Button asChild variant="ghost" className={`decomposition-glyph${glyphScript(glyph) === 'Traditional' ? ' traditional-character' : ''}${glyphRadicalLinks(glyph).length ? ' is-radical' : ''}`}><Link to="/characters" search={search} resetScroll={false} onClick={event => { if (event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) requestDetailTab('etymology'); }} title={hint} aria-label={hint}><strong lang="zh-CN">{glyph}</strong></Link></Button>;
+  return <Button asChild variant="ghost" className={`decomposition-glyph${glyphScript(glyph) === 'Traditional' ? ' traditional-character' : ''}${glyphRadicalLinks(glyph).length ? ' is-radical' : ''}`}><Link to="/characters" search={search} resetScroll={false} onClick={event => { if (event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) requestDetailTab('etymology'); }} title={hint} aria-label={hint}><strong lang="zh-CN">{glyph}</strong><TileStampHint glyph={glyph} radicals={glyphRadicalLinks(glyph).map(radical => radical.number)} traditional={glyphScript(glyph) === 'Traditional'}/></Link></Button>;
 }
 
 const LoadingLines = () => <div className="section-placeholder" aria-busy="true"><span className="sr-only">Loading etymology…</span><div className="section-placeholder-lines" aria-hidden="true">{[34, 92, 58].map((width, i) => <span className="section-placeholder-block" key={i} style={{ width: `${width}%` }}/>)}</div></div>;
@@ -305,7 +316,7 @@ export function EtymologyPanel({ view, headless = false }: { view: EtymologyView
     const shuowen = view.entries.filter(entry => entry.sourceId === 'shuowen');
     return <div className="etymology-entries">
       {howell.map(entry => <HowellBlock key={entry.id} entry={entry} glyph={view.glyph}/>)}
-      {shuowen.length > 0 && <SentenceHints backLabel={view.glyph}><ShuowenSection entries={shuowen}/></SentenceHints>}
+      {shuowen.length > 0 && <LessonHintsProvider enabled backLabel={view.glyph}><ShuowenSection entries={shuowen}/></LessonHintsProvider>}
     </div>;
   }
   if (view.status === 'context-review-required') {
@@ -320,7 +331,7 @@ let loadedIndex: EtymologyIndex | null = null;
  * text (owner's choice: the book stays the Lessons marker). Loads the shared index lazily
  * after mount; nothing shows while loading or if it fails. Inputs are exact record IDs and
  * glyphs: the card head plus its other displayed forms, never inferred canonical identities. */
-export function EtymologyIndicator({ recordId, hanzi, relatedRecords = [], destination }: { recordId: string; hanzi: string; relatedRecords?: readonly { recordId: string; glyph: string }[]; destination?: CardSourceDestination }) {
+export function EtymologyIndicator({ recordId, hanzi, relatedRecords = [], destination, unavailableLabel, familyId, formKey }: { familyId?: number | undefined; formKey?: string | undefined; recordId: string; hanzi: string; relatedRecords?: readonly { recordId: string; glyph: string }[]; destination?: CardSourceDestination; unavailableLabel?: string | undefined }) {
   const [index, setIndex] = useState<EtymologyIndex | null>(null);
   const current = index ?? loadedIndex;
   useEffect(() => {
@@ -329,13 +340,13 @@ export function EtymologyIndicator({ recordId, hanzi, relatedRecords = [], desti
     loadEtymologyIndex().then(result => { loadedIndex = result; if (live) setIndex(result); }).catch(() => { /* no marker */ });
     return () => { live = false; };
   }, [current]);
-  const forms = [{ recordId, glyph: hanzi }, ...relatedRecords];
+  const forms = [{ recordId, glyph: hanzi, familyId, formKey }, ...relatedRecords];
   const owns = Boolean(current) && hasAnyOwnEtymologyText(current!, forms);
   // Forms without their own headword may still fill the tab (a source-only variant such as
   // 爲 for 为/為, or linked related forms). Those live in the shard, so resolve exactly the
   // forms the index marks no-exact-headword and reuse the tab's own content rule.
-  const pending = current && !owns ? forms.filter(form => form.recordId.startsWith('Characters:') && current.records[form.recordId]?.glyph === form.glyph && current.records[form.recordId]?.status === 'no-exact-headword') : [];
-  const pendingKey = pending.map(form => form.recordId).join('|');
+  const pending = current && !owns ? forms.filter(form => !form.recordId.startsWith('Characters:') || (current.records[form.recordId]?.glyph === form.glyph && current.records[form.recordId]?.status === 'no-exact-headword')) : [];
+  const pendingKey = pending.map(form => `${form.recordId}/${'familyId' in form ? form.familyId ?? '' : ''}/${'formKey' in form ? form.formKey ?? '' : ''}`).join('|');
   const [related, setRelated] = useState<{ key: string; has: boolean } | null>(null);
   useEffect(() => {
     if (!pendingKey) return;
@@ -345,7 +356,9 @@ export function EtymologyIndicator({ recordId, hanzi, relatedRecords = [], desti
     // pendingKey identifies the exact forms; the array itself is rebuilt every render.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [pendingKey]);
-  if (!current || !(owns || (pendingKey && related?.key === pendingKey && related.has))) return null;
-  if (destination) return <CardSourceAction destination={destination} label={`Open etymology for ${hanzi}`}><History className="catalog-source-icon" aria-hidden="true"/></CardSourceAction>;
-  return <span title="Etymology notes available"><History className="catalog-source-icon" aria-label="Etymology notes available"/></span>;
+  // Still resolving a shard: keep the slot empty rather than promise an absence.
+  if (!current || (pendingKey && related?.key !== pendingKey)) return null;
+  const has = owns || (pendingKey ? related?.key === pendingKey && related.has : false);
+  if (has) return destination ? <CardSourceAction destination={destination} label={`Open etymology for ${hanzi}`}><History className="catalog-source-icon" aria-hidden="true"/></CardSourceAction> : <span title="Etymology notes available"><History className="catalog-source-icon" aria-label="Etymology notes available"/></span>;
+  return unavailableLabel ? <CardSourceUnavailable label={unavailableLabel} text="Etymology"><History className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable> : null;
 }

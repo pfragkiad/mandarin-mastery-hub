@@ -7,7 +7,8 @@
  * never be mixed: the exact Shtooka source reading bound to its whole-word recording, the
  * authored dictionary (citation) tones, and the *expected in speech* tones, which are an
  * unreviewed teaching draft (e.g. 3+3 heard as 2+3). Grouping always uses the dictionary
- * pair, so 水果 stays in the 3 + 3 cell; 一/不 examples live only under Tone changes.
+ * pair, so 水果 stays in the 3 + 3 cell; words that start with a contextual 一/不 live only
+ * under Tone changes, and the neutral-tone case there re-reads the matrix's neutral column.
  * Neutral tone is stored as 5 and shown as "neutral" (a dot in compact cells).
  *
  * URL search (validated here, owned by the routes): pair / rule, exact example id,
@@ -16,7 +17,7 @@
  */
 
 export type PairTone = 1 | 2 | 3 | 4 | 5;
-export type ToneRule = 'third' | 'yi' | 'yi-2' | 'yi-4' | 'bu';
+export type ToneRule = 'third' | 'yi' | 'yi-2' | 'yi-4' | 'bu' | 'neutral';
 export type TonePairExample = {
   id: string; sourceFileIds: string[]; headword: string; sourceReading: string;
   citationSyllables: string[]; citationTones: PairTone[];
@@ -44,12 +45,27 @@ export const TONE_RULES: Record<ToneRule, { symbol: string; hanzi: boolean; titl
   'yi-2': { symbol: '一', hanzi: true, title: 'The tone of 一 · 1 → 2', short: '1 becomes 2', description: 'Usually yí before tone 4.', detail: 'Before a fourth tone, 一 is usually spoken with tone 2. Counting and ordinal uses can retain yī.' },
   'yi-4': { symbol: '一', hanzi: true, title: 'The tone of 一 · 1 → 4', short: '1 becomes 4', description: 'Usually yì before tones 1, 2 and 3.', detail: 'Before tones 1, 2 and 3, 一 is usually spoken with tone 4. Counting and ordinal uses can retain yī.' },
   bu: { symbol: '不', hanzi: true, title: 'The tone of 不', short: '4 + 4 becomes 2 + 4', description: 'Usually bú before another fourth tone; bù before other full tones.', detail: 'Compare 不要 and 不错 with 不行. The word’s source reading remains attached to its whole-word recording.' },
+  // The neutral case is a pitch description, not a tone relabelling: rows keep rule null and
+  // unchanged dictionary tones, and the pool is every matrix word with a neutral second syllable.
+  neutral: { symbol: '轻声', hanzi: true, title: 'The neutral tone', short: 'Pitch follows the tone before it', description: 'Short and light, with no pitch of its own: fairly low after tone 1, in the middle after tone 2, higher after tone 3, lowest after tone 4.', detail: 'Before a neutral syllable a third tone stays low without rising, and the neutral syllable lands above it.' },
 };
-export const RULE_ORDER: ToneRule[] = ['third', 'yi-2', 'yi-4', 'bu'];
+export const RULE_ORDER: ToneRule[] = ['third', 'yi-2', 'yi-4', 'bu', 'neutral'];
+/** Where a neutral second syllable sits after each first tone (teaching description, Chao's
+ * relative heights 2 / 3 / 4 / 1). It describes pitch only; no tone label is changed. */
+export const NEUTRAL_PITCH: Record<1 | 2 | 3 | 4, string> = { 1: 'fairly low', 2: 'in the middle', 3: 'higher', 4: 'at its lowest' };
+export function neutralPitchNote(e: Pick<TonePairExample, 'citationTones'>): string | null {
+  const first = e.citationTones[0];
+  if (e.citationTones.length !== 2 || e.citationTones[1] !== 5 || first === undefined || first === 5) return null;
+  return `After tone ${first} the neutral syllable sits ${NEUTRAL_PITCH[first]}`;
+}
+/** The whole bank's original speaker. Learners hear every recorded speaker; only the admin
+ * audit filter narrows to this one. */
+export const PRIMARY_SPEAKER = 'Yue Tan';
+export const primarySpeakerOnly = <T extends Pick<TonePairData, 'examples'>>(data: T): T => ({ ...data, examples: data.examples.filter(e => e.audio.speaker === PRIMARY_SPEAKER) });
 
 const PAIR_RE = /^[1-4]-[1-5]$/;
 export const isPair = (value: unknown): value is string => typeof value === 'string' && PAIR_RE.test(value);
-export const isRule = (value: unknown): value is ToneRule => value === 'third' || value === 'yi' || value === 'yi-2' || value === 'yi-4' || value === 'bu';
+export const isRule = (value: unknown): value is ToneRule => value === 'third' || value === 'yi' || value === 'yi-2' || value === 'yi-4' || value === 'bu' || value === 'neutral';
 
 export type ToneSoundsSearch = { example?: string | undefined; listen?: true | undefined };
 export type TonePairsSearch = ToneSoundsSearch & { pair?: string | undefined };
@@ -94,8 +110,14 @@ export function matrixPairOrder(hasExamples: (pair: string) => boolean): string[
 /** Examples for one tone change: the two 3 + 3 matrix words, or the 一 / 不 sets. */
 export const rulePool = (data: Pick<TonePairData, 'examples'>, rule: ToneRule) => data.examples.filter(e => {
   if (rule === 'yi-2' || rule === 'yi-4') return e.rule === 'yi' && e.citationTones[0] === 1 && e.expectedSpokenTones[0] === (rule === 'yi-2' ? 2 : 4);
+  if (rule === 'neutral') return e.inPairMatrix && e.citationTones.length === 2 && e.citationTones[1] === 5;
   return e.rule === rule;
 });
+/** The Tone changes case a contextual 一/不 word belongs to, from its own recorded draft. */
+export function exampleToneRule(e: Pick<TonePairExample, 'rule' | 'expectedSpokenTones'>): ToneRule | null {
+  if (e.rule === 'yi') return e.expectedSpokenTones[0] === 2 ? 'yi-2' : 'yi-4';
+  return e.rule;
+}
 /** Existing rule=yi links resolve through their exact example's recorded draft,
  * never a headword/reading guess. The original default example belongs to 1 → 4. */
 export function resolveToneRule(data: Pick<TonePairData, 'examples'> | null, rule: ToneRule, example?: string): ToneRule {
@@ -122,7 +144,8 @@ export const tonesChanged = (e: Pick<TonePairExample, 'citationTones' | 'expecte
 /** The listening tip under a word: the rule's own detail, otherwise one by tone shape. */
 export function listeningTip(e: TonePairExample): string {
   if (e.rule) return TONE_RULES[e.rule].detail;
-  if (e.citationTones[1] === 5) return 'The second syllable is neutral. Listen to its short, light delivery after the first tone.';
+  const neutral = neutralPitchNote(e);
+  if (neutral) return `${neutral}. Listen to its short, light delivery.`;
   if (e.citationTones[0] === 3) return 'The first third tone is often low here, without the full rise heard in isolation.';
   return 'Listen once, pause, then say the whole word. Play each dictionary sound below to compare the syllables on their own.';
 }
@@ -140,8 +163,9 @@ export async function loadTonePairForWord(word: import('./mandarin').Word): Prom
   const [data, syllables, adapter] = await Promise.all([
     loadAuthoredTonePairs(), import('./pinyin-guide').then(m => m.loadSyllableInventory()), import('./tone-pair-vocabulary'),
   ]);
+  // Contextual 一/不 words are not in the matrix; their link opens Tone changes instead.
   return adapter.enrichTonePairs(data, [word], syllables).examples.find(e =>
-    e.inPairMatrix && e.vocabularyEntryId === word.id && e.headword === word.hanzi &&
+    (e.inPairMatrix || e.rule !== null) && e.vocabularyEntryId === word.id && e.headword === word.hanzi &&
     e.sourceReading === word.pinyin && e.audio.url === word.audio?.url) ?? null;
 }
 

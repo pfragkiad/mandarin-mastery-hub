@@ -111,6 +111,16 @@ export function radicalVariantEntry(heading: LibraryEntry, form: RadicalForm): L
     meaning: fallback ? `${fallback.meaning}; component form of ${fallback.headingGlyph}` : exact?.meaning ?? heading.meaning,
     note: `${form.strokeCount} ${form.strokeCount === 1 ? 'stroke' : 'strokes'} · Kangxi family #${heading.kangxiIndex} · ${form.formKind}` };
 }
+/** What a family-qualified variant entry (radicalVariantEntry) inherits from its family: reading,
+ *  spoken heading and audio. The entry's own `pinyin` is already the inherited one, so asking
+ *  radicalVariantFallback with it would look like a recorded reading and return nothing (牜 then
+ *  had no audio); this re-reads the exact record's own pinyin first, as radicalVariantEntry does.
+ *  Null for ordinary records and for forms that keep their own reading (substitutes). */
+export function radicalVariantEntryFallback(entry: Pick<LibraryEntry, 'hanzi' | 'kangxiIndex' | 'radicalVariant'>) {
+  if (!entry.radicalVariant) return null;
+  const exact = libraryEntries('Components').find(item => item.hanzi === entry.hanzi) ?? libraryEntries('Characters').find(item => item.hanzi === entry.hanzi);
+  return radicalVariantFallback(entry.hanzi, exact?.pinyin ?? '', entry.kangxiIndex, entry.radicalVariant);
+}
 export function savedGlyphEntry(id: string): LibraryEntry | undefined {
   const [headingId, key] = id.split(':variant:');
   const kind = headingId ? kindFromId(headingId) : undefined;

@@ -1,5 +1,7 @@
 import { AudioPlaybackIcon } from './audio-playback-icon';
 import { CopyHanzi } from './copy-hanzi';
+import { TileStampHint } from './tile-stamp-hint';
+import { HintPill } from './click-hint';
 import { MeaningText } from './meaning-text';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { useEffect, useRef, useState } from 'react';
@@ -205,6 +207,7 @@ function DecompositionNodeRow({ node, owner, scope, identified, standIns, path }
   // resolved to a Kangxi radical keeps its gold (the CSS excludes .is-radical).
   const isStroke = card?.kind === 'Strokes';
   const tileClass = `decomposition-glyph${traditional ? ' traditional-character' : ''}${isRadical ? ' is-radical' : ''}${isComponent ? ' is-component' : ''}${isStroke ? ' is-stroke' : ''}${isUnlistedUnicode ? ' is-graphical' : ''}`;
+  const stamp = <TileStampHint glyph={node.glyph} radicals={context.radicals.map(radical => radical.number)} traditional={traditional} description={radicalTitle}/>;
   const glyph = (card || shared) && destination
     ? hints?.enabled
       // The popup lists each exact record; a displayed alias never replaces the
@@ -213,7 +216,7 @@ function DecompositionNodeRow({ node, owner, scope, identified, standIns, path }
       // never 月 #74) must not open the standalone glyph's records: its quick card shows the
       // resolved family only — same number, reading, meaning and destination as this row.
       ? shared && context.radicals[0]
-        ? <HintChar glyph={node.glyph} className={tileClass} lang="zh-CN" renderCard={onClose => {
+        ? <HintChar glyph={node.glyph} radicals={context.radicals.map(radical => radical.number)} radicalTitle={radicalTitle} className={tileClass} lang="zh-CN" renderCard={onClose => {
             const radical = context.radicals[0]!;
             const label = `Open Kangxi radical #${radical.number} ${resolvedHeading}`;
             return <div className="lesson-hint-body">
@@ -223,7 +226,7 @@ function DecompositionNodeRow({ node, owner, scope, identified, standIns, path }
                 <div className="lesson-hint-reading">
                   <span className="lesson-hint-reading-row">
                     {shared.pinyin && <span className="lesson-hint-pinyin"><span className="pinyin">{shared.pinyin}</span>{spoken && <NodeAudio glyph={node.glyph} spoken={spoken} reading={reading} recording={Boolean(recording)} available={available}/>}</span>}
-                    <span className="lesson-hint-pills"><span className="lesson-hint-pill is-radical" title={radicalTitle}>Radical #{radical.number}</span></span>
+                    <span className="lesson-hint-pills"><HintPill className="lesson-hint-pill is-radical" title={radicalTitle ?? `Kangxi radical #${radical.number}`}>Radical #{radical.number}</HintPill></span>
                   </span>
                 </div>
               </div>
@@ -242,13 +245,13 @@ function DecompositionNodeRow({ node, owner, scope, identified, standIns, path }
           }}><strong ref={tileTextRef} style={glyphFitStyle}>{shownGlyph}</strong></HintChar>
         // Every other part keeps its own records, but the head pill repeats exactly the radical(s)
         // this row shows (阝 on the left of 防 is #170; unnarrowed 斗 keeps both #68 and #191).
-        : <HintChar glyph={node.glyph} radicals={context.radicals.map(radical => radical.number)} className={tileClass} lang="zh-CN"><strong ref={tileTextRef} style={glyphFitStyle}>{shownGlyph}</strong></HintChar>
-      : <Button asChild variant="ghost" className={tileClass}><Link to="/characters" search={destination} resetScroll={false} lang="zh-CN" title={openDetailsHint(node.glyph, destination.tab)} aria-label={`${linkTitle} · ${openDetailsHint(node.glyph, destination.tab)}`}><strong ref={tileTextRef} style={glyphFitStyle}>{shownGlyph}</strong></Link></Button>
+        : <HintChar glyph={node.glyph} radicals={context.radicals.map(radical => radical.number)} radicalTitle={radicalTitle} className={tileClass} lang="zh-CN"><strong ref={tileTextRef} style={glyphFitStyle}>{shownGlyph}</strong></HintChar>
+      : <Button asChild variant="ghost" className={tileClass}><Link to="/characters" search={destination} resetScroll={false} lang="zh-CN" title={openDetailsHint(node.glyph, destination.tab)} aria-label={`${linkTitle} · ${openDetailsHint(node.glyph, destination.tab)}`}><strong ref={tileTextRef} style={glyphFitStyle}>{shownGlyph}</strong>{stamp}</Link></Button>
     // Recorded Unicode leaves without catalogue cards (𠃋 in 车) still get the shared
     // dismissible hint in graphical blue, linking to their Unicode Graphical components card.
     : isUnlistedUnicode
       ? (hints?.enabled
-        ? <HintChar glyph={node.glyph} className={tileClass} lang="zh-CN" renderCard={onClose => {
+        ? <HintChar glyph={node.glyph} radicals={context.radicals.map(radical => radical.number)} radicalTitle={radicalTitle} className={tileClass} lang="zh-CN" renderCard={onClose => {
             const cpLabel = unicodeCodePointLabel(node.glyph);
             const pillLabel = unicodeGraphicalPillLabel(node.glyph);
             const label = `Open Unicode graphical component ${node.glyph} (${cpLabel})`;
@@ -272,10 +275,10 @@ function DecompositionNodeRow({ node, owner, scope, identified, standIns, path }
               </div>
             </div>;
           }}><strong ref={tileTextRef} style={glyphFitStyle}>{shownGlyph}</strong></HintChar>
-        : <Button asChild variant="ghost" className={tileClass}><Link to="/characters" search={{ tab: 'Components', view: 'graphical', unicode: '1', id: unicodeGraphicalId(node.glyph) }} resetScroll={false} lang="zh-CN" title={`Open Unicode graphical component ${node.glyph}`} aria-label={`Open Unicode graphical component ${node.glyph}`}><strong ref={tileTextRef} style={glyphFitStyle}>{shownGlyph}</strong></Link></Button>)
+        : <Button asChild variant="ghost" className={tileClass}><Link to="/characters" search={{ tab: 'Components', view: 'graphical', unicode: '1', id: unicodeGraphicalId(node.glyph) }} resetScroll={false} lang="zh-CN" title={`Open Unicode graphical component ${node.glyph}`} aria-label={`Open Unicode graphical component ${node.glyph}`}><strong ref={tileTextRef} style={glyphFitStyle}>{shownGlyph}</strong>{stamp}</Link></Button>)
     // Static tiles keep the same box/text split as linked ones: the bordered box is the
     // outer span and the glyph-fit scale only ever touches the inner <strong>, so an
     // unlinked part (ノ in 丷) never grows its border and matches its linked siblings.
-    : <span lang="zh-CN" className={`decomposition-glyph decomposition-glyph-static${traditional ? ' traditional-character' : ''}${isRadical ? ' is-radical' : ''}${unknownPart ? ' decomposition-glyph-unknown' : ''}`} title={unknownPart ? 'Part not recorded in the source data' : undefined} aria-label={unknownPart ? 'Unknown or missing part' : undefined}><strong ref={tileTextRef} style={glyphFitStyle}>{unknownPart ? <UnknownPartMark glyph={shownGlyph}/> : shownGlyph}</strong></span>;
-  return <li><div className="decomposition-node"><span>{node.position}</span>{IDS_LAYOUTS[node.glyph] ? <div className="decomposition-layout" aria-label={`${IDS_LAYOUTS[node.glyph]} structure`}><LayoutIcon operator={node.glyph}/><small>{IDS_LAYOUTS[node.glyph]}</small></div> : <div className="decomposition-part">{glyph}<small className="decomposition-facts"><span className="decomposition-facts-row">{/* Omit the empty pronunciation slot so its flex gap never indents a classification-only row. */}{(pinyin || spoken) ? <span className="decomposition-pronunciation">{spoken && reading && pinyin === reading && hasReadingOptions(spoken, reading) ? <MultiReadingSpeakers spoken={spoken} reading={reading} variant="inline"/> : <>{pinyin ? <span className="pinyin">{pinyin}</span> : null}{spoken ? <NodeAudio glyph={node.glyph} spoken={spoken} reading={reading} recording={Boolean(recording)} available={available}/> : null}</>}</span> : null}{standIn ? <span className="decomposition-classification">Modern shape</span> : context.radicals.length ? context.radicals.map(radical => <span key={radical.id} className="word-hsk-id radical-tag" title={radicalTitle}>Radical #{radical.number}</span>) : !dictionary ? <span className="decomposition-classification">{classification}</span> : null}{traditional && <span className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</span>}</span>{standIn && <span className="decomposition-meaning"><StandInNote standIn={standIn}/></span>}{(dictionary || fallback?.meaning) ? <span className="decomposition-meaning"><MeaningText text={dictionary || fallback?.meaning || ''} qualifierPills="senses"/>{dictionary && exactRecord && card && !shared && <CharacterMeaningsBadge glyph={node.glyph} reading={card.pinyin} meaning={card.meaning} kind={card.kind}/>}</span> : null}{isUnlistedUnicode && <GraphicalStructuralVariant query={relationshipQuery} parent={scope?.parent ?? null} part={scope ? node.glyph : null} gTree={scope?.gTree} structuralRadical={(scope ? structuralRadicalAt(scope.parent, scope.hanziTree, scope.gTree, path) : null)}/>}</small></div>}</div>{node.children?.length ? <ul>{node.children.map((child, i) => <DecompositionNodeRow key={`${child.position}-${i}`} node={child} owner={childOwner(node, owner)} scope={scope} identified={identified} standIns={standIns} path={[...path, i]}/> )}</ul> : null}</li>;
+    : <span lang="zh-CN" className={`decomposition-glyph decomposition-glyph-static${traditional ? ' traditional-character' : ''}${isRadical ? ' is-radical' : ''}${unknownPart ? ' decomposition-glyph-unknown' : ''}`} title={unknownPart ? 'Part not recorded in the source data' : undefined} aria-label={unknownPart ? 'Unknown or missing part' : undefined}><strong ref={tileTextRef} style={glyphFitStyle}>{unknownPart ? <UnknownPartMark glyph={shownGlyph}/> : shownGlyph}</strong>{stamp}</span>;
+  return <li><div className="decomposition-node"><span>{node.position}</span>{IDS_LAYOUTS[node.glyph] ? <div className="decomposition-layout" aria-label={`${IDS_LAYOUTS[node.glyph]} structure`}><LayoutIcon operator={node.glyph}/><small>{IDS_LAYOUTS[node.glyph]}</small></div> : <div className="decomposition-part">{glyph}<small className="decomposition-facts"><span className="decomposition-facts-row">{/* Omit the empty pronunciation slot so its flex gap never indents a classification-only row. */}{(pinyin || spoken) ? <span className="decomposition-pronunciation">{spoken && reading && pinyin === reading && hasReadingOptions(spoken, reading) ? <MultiReadingSpeakers spoken={spoken} reading={reading} variant="inline"/> : <>{pinyin ? <span className="pinyin">{pinyin}</span> : null}{spoken ? <NodeAudio glyph={node.glyph} spoken={spoken} reading={reading} recording={Boolean(recording)} available={available}/> : null}</>}</span> : null}{standIn ? <span className="decomposition-classification">Modern shape</span> : context.radicals.length ? context.radicals.map(radical => <HintPill key={radical.id} className="word-hsk-id radical-tag" title={radicalTitle ?? `Kangxi radical #${radical.number}`}>Radical #{radical.number}</HintPill>) : !dictionary ? <span className="decomposition-classification">{classification}</span> : null}{traditional && <HintPill className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</HintPill>}</span>{standIn && <span className="decomposition-meaning"><StandInNote standIn={standIn}/></span>}{(dictionary || fallback?.meaning) ? <span className="decomposition-meaning"><MeaningText text={dictionary || fallback?.meaning || ''} qualifierPills="senses"/>{dictionary && exactRecord && card && !shared && <CharacterMeaningsBadge glyph={node.glyph} reading={card.pinyin} meaning={card.meaning} kind={card.kind}/>}</span> : null}{isUnlistedUnicode && <GraphicalStructuralVariant query={relationshipQuery} parent={scope?.parent ?? null} part={scope ? node.glyph : null} gTree={scope?.gTree} structuralRadical={(scope ? structuralRadicalAt(scope.parent, scope.hanziTree, scope.gTree, path) : null)}/>}</small></div>}</div>{node.children?.length ? <ul>{node.children.map((child, i) => <DecompositionNodeRow key={`${child.position}-${i}`} node={child} owner={childOwner(node, owner)} scope={scope} identified={identified} standIns={standIns} path={[...path, i]}/> )}</ul> : null}</li>;
 }

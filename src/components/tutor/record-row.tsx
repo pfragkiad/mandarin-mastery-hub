@@ -7,10 +7,9 @@ import { MeaningText } from './meaning-text';
 
 /**
  * Shared parts of a library List row (Glyphs and Vocabulary), so both libraries keep one row:
- * header pills with the record's icon-only actions and its bookmark at the far right, a
- * meanings pill, and the record's own card body (Hanzi, reading, first meaning on at most
- * two lines).
- * The record cards own the data; these parts only arrange it.
+ * roomy rows use Hanzi/reading, a flexible central meaning and a compact right action grid;
+ * narrower rows put the meaning below and keep only the bookmark and an action menu above.
+ * The record cards own the data, text and styling; these parts only arrange it.
  */
 
 export type RowSense = { number: number; text: string };
@@ -117,26 +116,33 @@ export function RecordRowPrimary({ open, children }: { open: boolean; children: 
   return <>{open && <span className="translation-sense-number">1</span>}<span className="translation-sense-text">{children}</span></>;
 }
 
-/** The row folds its secondary actions into the "⋯" menu once they would take more than half
- * the record's own card: past that the Hanzi, reading and meaning have no room left. The
- * figure is the width all the buttons need, measured on the row, never a screen width. */
+/** Actions own an entire header line, so only fold secondary actions if their combined
+ * width exceeds that line. The reading and metadata no longer compete for this space. */
 export function rowToolsNeedMenu(neededWidth: number, cardWidth: number): boolean {
-  return neededWidth > cardWidth * 0.5 + 1;
+  return neededWidth > cardWidth + 1;
 }
 
-/** Header tools: the record's own shared actions as icon-only buttons, then the bookmark at
- * the far right. `pinned` (Trace and Recall) never enters the menu; `rest` (Usage,
- * Decomposition, Etymology, Web) sits inline while the row has room for every button and
- * folds into a "⋯" menu when it does not. The switch is measured on the row itself — the
- * width all buttons need against the room the record's own card gives them — so it follows
- * the record's space, never a assumed screen size. Both branches render the cards' exact
- * shared buttons, so destinations and accessible names stay theirs. */
+/** Keep pinyin and the record's existing rank/identity pills in one left-column block.
+ * Grid returns the original reading unchanged; List adds metadata below, never strokes. */
+export function RecordRowReading({ enabled, metadata, children }: { enabled: boolean; metadata: ReactNode; children: ReactNode }) {
+  return enabled ? <span className="record-row-reading">{children}{metadata}</span> : <>{children}</>;
+}
+
+/** List places actions beside the record; Grid keeps the card's original metadata header. */
+export function RecordRowHeading({ enabled, header, tools }: { enabled: boolean; header: ReactNode; tools: ReactNode }) {
+  return enabled ? tools && <div className="record-row-heading">{tools}</div> : <>{header}</>;
+}
+
+/** List actions: a compact right-hand grid on roomy rows, bookmark + "⋯" on narrower ones.
+ * CSS chooses the layout from the results container's own width, never a device class. The
+ * measured overflow guard still folds an overfull wide group. Narrow menus include Trace and
+ * Recall as well as every section action; both branches reuse the cards' exact shared buttons,
+ * so destinations, accessible names, missing-section markers and bookmarks never diverge. */
 export function RecordRowTools({ hanzi, bookmark, pinned, rest }: { hanzi: string; bookmark: ReactNode; pinned: ReactNode; rest: ReactNode }) {
   const ref = useRef<HTMLDivElement>(null);
   const [open, setOpen] = useState(false);
   const [compact, setCompact] = useState(false);
-  // The width every button needs, remembered from the inline layout so a folded row can
-  // still tell when the card has grown enough to show them all again.
+  // Remember the expanded group's width so a folded row can still recognise new room.
   const needed = useRef(0);
   useEffect(() => {
     const tools = ref.current;
@@ -144,7 +150,10 @@ export function RecordRowTools({ hanzi, bookmark, pinned, rest }: { hanzi: strin
     if (!tools || !card) return;
     const sync = () => {
       if (!compact) needed.current = tools.scrollWidth;
-      setCompact(rowToolsNeedMenu(needed.current, card.clientWidth));
+      const wideGrid = getComputedStyle(tools).display === 'grid';
+      const folded = !wideGrid || rowToolsNeedMenu(needed.current, card.clientWidth);
+      setCompact(folded);
+      card.toggleAttribute('data-row-compact', folded);
     };
     sync();
     const observer = new ResizeObserver(sync);
@@ -153,12 +162,13 @@ export function RecordRowTools({ hanzi, bookmark, pinned, rest }: { hanzi: strin
     return () => observer.disconnect();
   }, [compact]);
   return <div className="record-row-tools" ref={ref}>
-    {pinned}
-    {compact ? <Popover open={open} onOpenChange={setOpen}>
-      <PopoverTrigger asChild><Button variant="ghost" size="icon" className="card-rail-bookmark record-row-menu-trigger" aria-label={`More actions for ${hanzi}`} title="More actions"><MoreHorizontal aria-hidden="true"/></Button></PopoverTrigger>
-      {/* Any chosen action navigates or opens a card, so the menu closes behind it. */}
-      <PopoverContent className="record-row-menu" align="end" aria-label={`More actions for ${hanzi}`} onClick={() => setOpen(false)}>{rest}</PopoverContent>
-    </Popover> : rest}
-    {bookmark}
+    {compact ? <>
+      {bookmark}
+      <Popover open={open} onOpenChange={setOpen}>
+        <PopoverTrigger asChild><Button variant="ghost" size="icon" className="card-rail-bookmark record-row-menu-trigger" aria-label={`More actions for ${hanzi}`} title="More actions"><MoreHorizontal aria-hidden="true"/></Button></PopoverTrigger>
+        {/* Any chosen action navigates or opens a card, so the menu closes behind it. */}
+        <PopoverContent className="record-row-menu" align="end" aria-label={`More actions for ${hanzi}`} onClick={() => setOpen(false)}>{pinned}{rest}</PopoverContent>
+      </Popover>
+    </> : <>{pinned}{rest}{bookmark}</>}
   </div>;
 }

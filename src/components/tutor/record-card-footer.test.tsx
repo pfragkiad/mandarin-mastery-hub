@@ -1,6 +1,7 @@
 import { afterEach, expect, it, vi } from 'vitest';
 import { cleanup, render, screen } from '@testing-library/react';
-import { CardPracticeActions, CardSideRail, CardSourceAction, DetailBookmark, DetailRecordActions, RecordCardFooter } from './record-card-footer';
+import { CardPracticeActions, CardSideRail, CardSourceAction, CardSourceUnavailable, DetailBookmark, DetailRecordActions, RecordCardFooter } from './record-card-footer';
+import { GitBranch } from 'lucide-react';
 
 const previousSearch = vi.hoisted(() => ({ value: {} as Record<string, unknown> }));
 vi.mock('@tanstack/react-router', () => ({ Link: ({ to, search, children, ...rest }: { to: string; search: Record<string, unknown> | ((previous: Record<string, unknown>) => Record<string, unknown>); children: React.ReactNode }) => {
@@ -80,4 +81,13 @@ it('detail headers toggle the caller-owned exact-form saved state independently 
   rerender(<><DetailBookmark hanzi="⺮" bookmarked onBookmark={toggle}/><DetailRecordActions practice={{ character: '⺮' }} hanzi="⺮"/></>);
   screen.getByRole('button', { name: 'Remove bookmark ⺮' }).click();
   expect(toggle).toHaveBeenCalledTimes(2);
+});
+
+it('a section with nothing recorded keeps its slot as an inert crossed-out icon', () => {
+  render(<CardSourceUnavailable label="No decomposition recorded for 好" text="Decomposition"><GitBranch aria-hidden="true"/></CardSourceUnavailable>);
+  const slot = screen.getByRole('img', { name: 'No decomposition recorded for 好' });
+  const outer = slot.closest('.card-source-unavailable');
+  expect(outer).toBeTruthy();
+  expect(outer?.querySelector('.card-source-label')?.textContent).toBe('Decomposition');
+  expect(screen.queryByRole('link', { name: 'No decomposition recorded for 好' })).toBeNull();
 });

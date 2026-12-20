@@ -44,11 +44,11 @@ describe('grid Hanzi · Pinyin · EN buttons', () => {
     expect(preferences.cardReveal).toBe('pinyin-meaning');
   });
 
-  it('hanzi and translation off is pinyin only', () => {
+  it('keeps Hanzi on when pinyin is the only helper', () => {
     preferences.cardReveal = 'meaning';
     render(<CardRevealToggle/>);
     fireEvent.click(face('Hanzi'));
-    expect(preferences.cardReveal).toBe('hanzi-meaning');
+    expect(preferences.cardReveal).toBe('meaning');
   });
 
   it('the last shown face cannot be switched off', () => {
@@ -85,7 +85,7 @@ describe('phone View sheet', () => {
     const sort = { value: 'random' as const, words, onChange: vi.fn(), onReshuffle: vi.fn() };
     render(<CardRevealToggle study sort={sort}/>);
     fireEvent.click(screen.getByRole('button', { name: 'View' }));
-    fireEvent.click(screen.getByRole('button', { name: 'Reset' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Reset view' }));
     expect(preferences.cardReveal).toBe('all');
     expect(preferences.gridHints).toBe(true);
     expect(preferences.rememberCardReveals).toBe(false);
@@ -99,7 +99,7 @@ describe('phone View sheet', () => {
     preferences.gridHints = false;
     render(<CardRevealToggle study/>);
     fireEvent.click(screen.getByRole('button', { name: 'View' }));
-    fireEvent.click(screen.getByRole('button', { name: 'Reset' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Reset view' }));
     expect(preferences.cardReveal).toBe('all');
     expect(preferences.gridHints).toBe(true);
   });
@@ -141,14 +141,14 @@ describe('keyboard shortcuts', () => {
     expect(preferences.cardReveal).toBe('pinyin');
   });
 
-  it('4 / 5 / 6 jump to hanzi only / translation only / pinyin only, 0 shows all', () => {
+  it('4 / 5 jump to identifying prompts, 6 no longer creates pinyin only, 0 shows all', () => {
     render(<CardRevealToggle/>);
     fireEvent.keyDown(window, { key: '4' });
     expect(preferences.cardReveal).toBe('pinyin-meaning');
     fireEvent.keyDown(window, { key: '5' });
     expect(preferences.cardReveal).toBe('hanzi-pinyin');
     fireEvent.keyDown(window, { key: '6' });
-    expect(preferences.cardReveal).toBe('hanzi-meaning');
+    expect(preferences.cardReveal).toBe('hanzi-pinyin');
     fireEvent.keyDown(window, { key: '0' });
     expect(preferences.cardReveal).toBe('all');
   });

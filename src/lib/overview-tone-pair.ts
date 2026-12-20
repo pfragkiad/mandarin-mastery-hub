@@ -1,4 +1,23 @@
-import { isPair, type TonePairData, type TonePairExample } from './tone-pairs';
+import { isPair, RULE_ORDER, rulePool, type ToneRule, type TonePairData, type TonePairExample } from './tone-pairs';
+
+/** Use exactly the page's recorded rule pools, including neutral-tone examples. */
+export function recordedDiscoveryChanges(data: Pick<TonePairData, 'examples'>): Map<ToneRule, TonePairExample[]> {
+  return new Map(RULE_ORDER.flatMap(rule => {
+    const examples = rulePool(data, rule).filter(row => Boolean(row.audio.url));
+    return examples.length ? [[rule, examples] as const] : [];
+  }));
+}
+
+export function randomDiscoveryChange(data: Pick<TonePairData, 'examples'>, previousRule?: ToneRule, random: () => number = Math.random) {
+  const groups = recordedDiscoveryChanges(data);
+  const all = [...groups.keys()];
+  const others = all.filter(rule => rule !== previousRule);
+  const keys = others.length ? others : all;
+  const rule = keys[Math.floor(random() * keys.length)];
+  const rows = rule ? groups.get(rule) : undefined;
+  const example = rows?.[Math.floor(random() * rows.length)];
+  return rule && example ? { rule, example } : null;
+}
 
 /** Start samples dictionary pairs uniformly, then one attached whole-word example.
  * Empty/unrecorded groups fail closed; shuffle avoids the current pair when possible. */

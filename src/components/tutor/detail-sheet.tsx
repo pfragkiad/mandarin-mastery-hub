@@ -195,8 +195,17 @@ export function handleDetailSheetKeyDown(event: React.KeyboardEvent, { open, onP
 /** Shared stationary top bar for every detail card (Glyphs, Vocabulary, Practice, Tone pairs,
  * Sound chart): Back + optional history dropdown on the left, neighbour stepper in the middle,
  * optional keyboard shortcut help + Close on the right. Each caller owns its return targets. */
+/** The Back button's accessible name: the section it returns to, plus the exact
+ *  hanzi when the window was opened from that glyph's card. */
+function backName(back: { label: string; glyph?: string | undefined }) {
+  return back.glyph ? `${back.label} (${back.glyph})` : back.label;
+}
+
 export function DetailSheetBar({ back, forward, onForward, backSteps, backLang, onBack, onJump, inList, position, total, neighbourLabel, previousLabel, nextLabel, neighbourKind, onPrevious, onNext, showShortcuts = false, gridAction, closeLabel, closeTitle, onClose }: {
-  back?: { label: string; lang?: string | undefined } | undefined;
+  /** Where Back goes and what it names. `glyph` appends that exact hanzi after the
+   *  section name ("Glyphs (人)"), rendered in the handwriting font while the section
+   *  part keeps the UI font. */
+  back?: { label: string; lang?: string | undefined; glyph?: string | undefined } | undefined;
   /** Card a previous Back left; Forward returns to it (details windows only). */
   forward?: { label: string } | undefined;
   onForward?: (() => void) | undefined;
@@ -223,7 +232,7 @@ export function DetailSheetBar({ back, forward, onForward, backSteps, backLang, 
   return <div className="detail-sheet-bar">
     <div className="detail-sheet-start">
       {back && <div className="detail-sheet-back-group">
-        <Button variant="ghost" size="sm" className="detail-sheet-back" title={`Back to ${back.label}`} aria-label={`Back to ${back.label}`} onClick={onBack}><ArrowLeft/><span lang={back.lang ?? backLang}>{back.label}</span></Button>
+        <Button variant="ghost" size="sm" className="detail-sheet-back" title={`Back to ${backName(back)}`} aria-label={`Back to ${backName(back)}`} onClick={onBack}><ArrowLeft/><span lang={back.lang ?? backLang}>{back.label}</span>{back.glyph && <span lang="zh-CN" className="detail-sheet-back-glyph">{back.glyph}</span>}</Button>
         {backSteps && backSteps.length > 1 && <DropdownMenu>
           <DropdownMenuTrigger asChild>
             <Button variant="ghost" size="icon" className="detail-sheet-back-menu" title="Show back history" aria-label="Show back history"><ChevronDown aria-hidden="true"/></Button>

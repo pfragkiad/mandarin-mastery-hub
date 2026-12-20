@@ -5,6 +5,7 @@ import { exampleSearchMatches } from '@/lib/example-search';
 import { useWaitCursor } from './use-wait-cursor';
 import { useIncrementalBatch } from './incremental-list';
 import { detailResizeActive, onDetailResizeEnd } from './detail-resize';
+import { SmallCardLayout } from './small-card-layout';
 
 /** Cards mounted together when a list expands; longer lists add the same amount on scroll. */
 const EXPANDED_CHUNK = 150;
@@ -65,12 +66,20 @@ function measureRowFloor(element: HTMLElement, maxRows = 3): number {
  * `initialCount`) and scrolls any `.is-selected` card into view inside the grid.
  * `animateSelection` opts exact `data-layout-key` cards into measured layout motion;
  * other example grids keep their existing behaviour. */
-export function ExpandableCharacterGrid({ cards, initialCount, totalCount = cards.length, defaultExpanded = false, selectedKey, animateSelection = false, layout = 'grid', label = 'All character examples', searchTexts }: { cards: ReactNode[]; initialCount: number; totalCount?: number; defaultExpanded?: boolean; selectedKey?: string; animateSelection?: boolean; layout?: 'grid' | 'list'; label?: string; searchTexts?: string[] }) {
+export function ExpandableCharacterGrid({ controlledList, ...props }: Omit<Parameters<typeof CharacterGrid>[0], 'list'> & { controlledList?: boolean }) {
+  return <SmallCardLayout {...(controlledList !== undefined ? { controlledList } : {})}>{list => <CharacterGrid {...props} list={list}/>}</SmallCardLayout>;
+}
+
+/** Keep expansion and paging independent of the selected display layout. */
+function CharacterGrid({ cards, initialCount, totalCount = cards.length, defaultExpanded = false, selectedKey, animateSelection = false, layout: initialLayout = 'grid', label = 'All character examples', searchTexts, list, resetKey }: { cards: ReactNode[]; initialCount: number; totalCount?: number; defaultExpanded?: boolean; selectedKey?: string; animateSelection?: boolean; layout?: 'grid' | 'list'; label?: string; searchTexts?: string[]; list: boolean; resetKey?: string }) {
+  const layout = list ? 'list' : initialLayout;
   const [expanded, setExpanded] = useState(defaultExpanded);
   const [isPending, startTransition] = useTransition();
   // Opt-in phrase/idiom search is local to this expanded list, never a library filter.
   const [query, setQuery] = useState('');
   const grid = useRef<HTMLDivElement>(null);
+  // Page/search replacement resets only the inner scroller, not the display choice.
+  useLayoutEffect(() => { if (resetKey && grid.current) grid.current.scrollTop = 0; }, [resetKey]);
   const [previewColumns, setPreviewColumns] = useState(1);
   const collapsedCount = completePreviewRow(initialCount, layout === 'list' ? 1 : previewColumns, cards.length);
   const [availableHeight, setAvailableHeight] = useState<number>();
@@ -186,7 +195,7 @@ export function ExpandableCharacterGrid({ cards, initialCount, totalCount = card
     const stopResizeEnd = onDetailResizeEnd(element, measure);
     window.addEventListener('resize', measure);
     return () => { observer?.disconnect(); stopResizeEnd(); window.removeEventListener('resize', measure); };
-  }, [expanded]);
+  }, [expanded, layout]);
   useEffect(() => {
     const element = grid.current;
     if (!expanded || !element || !selectedKey) return;
@@ -231,7 +240,7 @@ export function ExpandableCharacterGrid({ cards, initialCount, totalCount = card
   // content instead of stretching it across the row (owner 2026-12-12).
   return <>
     {searching && <div className="example-results-toolbar"><span className="catalog-results-count" aria-live="polite">{shown.length.toLocaleString('en-US')} matches</span><div className="search-field"><Search aria-hidden="true"/><input type="search" aria-label={`Search ${label.toLowerCase()}`} placeholder="Hanzi, pinyin, English…" value={query} onChange={event => { setQuery(event.target.value); if (grid.current) grid.current.scrollTop = 0; }}/></div></div>}
-    <div ref={grid} id={id} style={expanded && availableHeight !== undefined ? { '--character-grid-available-height': `${availableHeight}px` } as CSSProperties : undefined} className={`glyph-usage-parents expandable-character-grid${layout === 'list' ? ' example-list' : ''}${expanded ? ' is-expanded' : ''}${expanded && scrollable ? ' is-scrollable' : ''}${visible.length === 1 && !loadingMore ? ' is-single' : ''}`} tabIndex={expanded ? 0 : undefined} role={expanded ? 'region' : undefined} aria-label={expanded ? label : undefined} aria-busy={loadingMore || undefined} onScroll={batch.hasMore ? event => batch.checkScroll(event.currentTarget) : undefined}>
+    <div data-bookmark-scope ref={grid} id={id} style={expanded && availableHeight !== undefined ? { '--character-grid-available-height': `${availableHeight}px` } as CSSProperties : undefined} className={`glyph-usage-parents expandable-character-grid${list ? ' small-card-list' : ''}${layout === 'list' ? ' example-list' : ''}${expanded ? ' is-expanded' : ''}${expanded && scrollable ? ' is-scrollable' : ''}${visible.length === 1 && !loadingMore ? ' is-single' : ''}`} tabIndex={expanded ? 0 : undefined} role={expanded ? 'region' : undefined} aria-label={expanded ? label : undefined} aria-busy={loadingMore || undefined} onScroll={batch.hasMore ? event => batch.checkScroll(event.currentTarget) : undefined}>
       {visible.length ? visible : <p className="library-note">No matching examples.</p>}
       {/* Only shown by the shared resize CSS: one reused skeleton paints while
           the real cards stay mounted but unlayouted until pointer release. */}

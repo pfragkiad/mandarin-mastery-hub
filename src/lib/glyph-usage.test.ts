@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { characterWords, glyphUsage, glyphParentCharacters, glyphParentCharactersGSource, radicalParentCharacters } from './glyph-usage';
+import { characterWords, glyphUsage, glyphParentCharacters, glyphParentCharactersGSource, glyphParentComponents, radicalParentCharacters } from './glyph-usage';
 import type { LibraryEntry } from './character-library';
 import type { CharacterEnrichment } from './character-enrichment';
 import type { Word } from './mandarin';
@@ -115,5 +115,26 @@ describe('Radical variant examples', () => {
   it('fails closed for multi-form variants without BabelStone trees', async () => {
     expect(glyphParentCharacters(form('刀'), 'Radicals', parents, false, '刀')).toEqual([]);
     expect(await radicalParentCharacters(form('刀'), parents, false, '刀', loaderFor({}))).toEqual([]);
+  });
+});
+
+
+describe('Component parents', () => {
+  it('unions recorded BabelStone and Hanzi membership, retaining exact component IDs once', async () => {
+    const source = { ...glyph('子'), id: 'Components:子' };
+    const hanzi = { ...glyph('字'), id: 'Components:字', decomposition: { root: { glyph: '⿱', position: '', children: [{ glyph: '宀', position: '' }, { glyph: '子', position: '' }] }, source: 'recorded', status: 'recorded' } };
+    const babel = { ...glyph('好'), id: 'Components:好' };
+    const absent = { ...glyph('孑'), id: 'Components:孑' };
+    const load = loaderFor({ 字: gSourceRecord('⿱宀子'), 好: gSourceRecord('⿰女子'), 孑: gSourceRecord('⿱宀孑') });
+    const rows = await glyphParentComponents(source, [source, hanzi, hanzi, babel, absent], false, load);
+    expect(rows.map(row => row.id).sort()).toEqual(['Components:好', 'Components:字']);
+    expect(rows.find(row => row.id === hanzi.id)).toBe(hanzi);
+  });
+  it('excludes hidden scripts, missing sources and non-direct-G alternatives', async () => {
+    const traditional = { ...glyph('媽'), id: 'Components:媽', script: 'Traditional' as const };
+    const virtual = { ...glyph('好'), id: 'Components:好' };
+    const load = loaderFor({ 媽: gSourceRecord('⿰女馬'), 好: gSourceRecord('⿰女子', false) });
+    expect(await glyphParentComponents(glyph('女'), [traditional, virtual, glyph('字')], false, load)).toEqual([]);
+    expect((await glyphParentComponents(glyph('女'), [traditional, virtual], true, load)).map(row => row.id)).toEqual(['Components:媽']);
   });
 });

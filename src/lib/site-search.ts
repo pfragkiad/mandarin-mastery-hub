@@ -6,6 +6,8 @@ import { cardReadingSplit } from './glyph-presentation';
 import { glyphMeaning } from './vocabulary-meaning';
 import { pinyinReadingMatches } from './pinyin-tones';
 import { normalizeHanziWhitespace } from './hanzi-whitespace';
+import { primaryReading, readingMeaning } from './catalog-store';
+import { secondaryReadingMatches } from './secondary-reading-results';
 
 const normalize = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
@@ -57,13 +59,57 @@ export const startSearchMode = (query: string, language: 'pinyin' | 'english', e
 /** `phrases` (default on) lists phrases and idioms after everything else; `wordRank` supplies a
  * word's recorded spoken frequency rank (lower = more frequent) once that lazy table is loaded.
  * Characters use their selected spoken source, then Written; components/radicals have Written only. */
-export type SearchOptions = { phrases?: boolean; wordRank?: (word: Word) => number | null; characterRankSource?: RankSource };
+export type SearchOptions = { phrases?: boolean; wordRank?: (word: Word) => number | null; characterRankSource?: RankSource;
+  /** Search everything: a character matched through a secondary reading lists one row per matching
+   * reading (matchedReading), each ordered by its own match step instead of beside the primary row. */
+  splitReadings?: boolean };
+
+// --- Match steps (owner rule, 2026-12-17) -------------------------------------------------
+// A meaning is read as separate senses. Parenthesised or bracketed text (labels shown as pills,
+// such as "(Numeral)", and side remarks) is set aside, so "six" equals the sense of
+// "(Numeral) six"; that set-aside text is only searched in the last group of steps.
+type Senses = { plain: string[]; plainText: string; plainWords: Set<string>; paren: string[]; parenText: string; parenWords: Set<string> };
+const senseCache = new Map<string, Senses>();
+const trimSense = (value: string) => value.replace(/\s+/g, ' ').trim().replace(/^(?:to|a|an|the)\s+/, '').replace(/[.!?]+$/, '').trim();
+const senseList = (value: string) => value.split(/[;,/]/).map(trimSense).filter(Boolean);
+const wordSet = (value: string) => new Set(value.split(/[^a-z0-9]+/).filter(Boolean));
+function meaningSenses(meaning: string): Senses {
+  let made = senseCache.get(meaning);
+  if (!made) {
+    const inside: string[] = [];
+    const plainText = normalize(meaning).replace(/\(([^()]*)\)|\[([^\][]*)\]/g, (_all, round?: string, square?: string) => { inside.push(round ?? square ?? ''); return ' '; });
+    const parenText = inside.join(' ; ');
+    made = { plain: senseList(plainText), plainText, plainWords: wordSet(plainText), paren: senseList(parenText), parenText, parenWords: wordSet(parenText) };
+    senseCache.set(meaning, made);
+  }
+  return made;
+}
+/** Steps inside one reading: 0 the query is its first meaning · 1 it is another whole meaning ·
+ * 2 the whole reading · 3 part of the reading · 4 a whole word of a meaning · 5 inside a meaning.
+ * Secondary readings add SECONDARY; matches found only in parenthesised text add PARENTHESISED. */
+const SECONDARY = 10, PARENTHESISED = 20, OTHER_TEXT = 40, WRITTEN_FORM = -1;
+function meaningStep(meaning: string, q: string): number | null {
+  if (!meaning) return null;
+  const senses = meaningSenses(meaning);
+  const sense = trimSense(q) || q;
+  if (senses.plain[0] === sense) return 0;
+  if (senses.plain.includes(sense)) return 1;
+  if (senses.plainWords.has(q)) return 4;
+  if (senses.plainText.includes(q)) return 5;
+  if (senses.paren.includes(sense)) return PARENTHESISED + 1;
+  if (senses.parenWords.has(q)) return PARENTHESISED + 4;
+  if (senses.parenText.includes(q)) return PARENTHESISED + 5;
+  return null;
+}
+const lowest = (...steps: (number | null | undefined)[]) => steps.reduce<number | null>((best, step) => step == null ? best : best == null || step < best ? step : best, null);
 
 /**
- * Result order (owner rule): how a record matched decides first, frequency second.
- *   0 the written form is exactly the query · 1 a whole reading is the query (wei → wéi, wèi) or
- *   the written form contains it · 2 a reading contains it (wei → wēixìn) · 3 a whole word of the
- *   translation · 4 inside the translation · 5 other text (example sentence, source note).
+ * Result order (owner rule, 2026-12-17): how a record matched decides first, frequency second.
+ *   The exact written form leads. Then, for the primary reading: the query is exactly one of its
+ *   meanings (first meaning before the others; "six" → 六) · a whole reading (wei → wéi, wèi) ·
+ *   part of a reading (wei → wēixìn) · the rest of its meanings (whole word, then inside one).
+ *   The same four steps follow for secondary readings, then both groups again for matches found
+ *   only inside parenthesised text, and finally other text (example sentence, source note).
  * Within one step words precede glyphs. Words order by lower recorded HSK level, then spoken
  * frequency; characters by spoken then Written rank; components/radicals by Written exposure.
  * Unlevelled/unranked records stay last in source order. Phrases and idioms follow everything else.
@@ -88,22 +134,43 @@ export function searchAll(items: Word[], query: string, includeTraditional = fal
     // Keep free-text discovery while sharing tone-number matching with library filters.
     .filter(w => includeScript(w.script, includeTraditional) && wordMatch(w))
     .map(word => ({ kind: 'Word' as const, word }));
+  const allowMeaning = pinyinMode === 'any' || pinyinMode === 'english';
+  const allowPinyin = pinyinMode !== 'english' && pinyinMode !== 'hanzi';
+  /** Best step of one reading (or reading group) with its own meaning text. */
+  const scopeStep = (readings: string[], meaning: string, offset: number): number | null => {
+    const reading = !allowPinyin ? null
+      : readings.some(item => pinyinReadingMatches(item, query, true)) ? 2
+      : readings.some(item => pinyinReadingMatches(item, query, false)) || normalize(readings.join(' / ')).includes(q) ? 3 : null;
+    const step = lowest(reading, allowMeaning ? meaningStep(meaning, q) : null);
+    return step == null ? null : step + offset;
+  };
   const wordTier = (word: Word) => {
     const text = wordSearchText(word);
-    if (text.hanzi === q) return 0;
-    if (hanQuery) return word.hanzi.includes(written) ? 1 : 5;
-    if (pinyinMode !== 'english' && pinyinReadingMatches(word.pinyin, query, true)) return 1;
-    if (pinyinMode !== 'english' && pinyinReadingMatches(word.pinyin, query, false)) return 2;
-    return text.meaningWords.includes(q) ? 3 : text.meaning.includes(q) ? 4 : 5;
+    if (text.hanzi === q) return WRITTEN_FORM;
+    if (hanQuery) return word.hanzi.includes(written) ? 0 : OTHER_TEXT;
+    return scopeStep([word.pinyin], word.meaning, 0) ?? OTHER_TEXT;
   };
-  const refTier = (row: (typeof referenceCatalog)[number]['entries'][number]) => {
+  type RefRow = (typeof referenceCatalog)[number]['entries'][number];
+  /** Steps of a glyph row per reading. Only a designated primary reading splits the readings;
+   * only validated per-reading meanings are assigned to a reading, never the combined line. */
+  const refSteps = (kind: ReferenceKind, row: RefRow) => {
     const [hanzi, pinyin, meaning, note] = row;
     const text = rowSearchText(row, hanzi, pinyin, meaning, note);
-    if (hanzi === written) return 0;
-    if (hanQuery) return text.written.includes(written) ? 1 : 5;
-    if (pinyinMode !== 'english' && text.readings.some(reading => pinyinReadingMatches(reading, query, true))) return 1;
-    if (pinyinMode !== 'english' && (text.normalizedPinyin.includes(q) || text.readings.some(reading => pinyinReadingMatches(reading, query, false)))) return 2;
-    return text.meaning.split(/[^a-z]+/).includes(q) ? 3 : text.meaning.includes(q) ? 4 : 5;
+    if (hanzi === written) return { primary: WRITTEN_FORM, secondary: new Map<string, number>(), rest: OTHER_TEXT };
+    if (hanQuery) return { primary: text.written.includes(written) ? 0 : OTHER_TEXT, secondary: new Map<string, number>(), rest: OTHER_TEXT };
+    const readings = text.readings.map(reading => reading.normalize('NFC'));
+    const designated = primaryReading(hanzi)?.normalize('NFC');
+    const main = designated && readings.includes(designated) ? designated : undefined;
+    const primary = scopeStep(main ? [main] : readings, (main ? readingMeaning(hanzi, main) : undefined) ?? glyphMeaning(kind, hanzi, pinyin, meaning), 0);
+    const secondary = new Map<string, number>();
+    if (main) for (const reading of readings) {
+      if (reading === main) continue;
+      const step = scopeStep([reading], readingMeaning(hanzi, reading) ?? '', SECONDARY);
+      if (step != null) secondary.set(reading, step);
+    }
+    // Meaning text not bound to one reading (the combined source line) ranks with the remaining meanings.
+    const rest = allowMeaning && text.meaning.includes(q) ? SECONDARY + 5 : OTHER_TEXT;
+    return { primary, secondary, rest };
   };
   // Mirror the library filters: 'any' keeps loose tone-number reading matches on
   // top of free text; 'pinyin' matches readings loosely; 'exact' whole readings only.
@@ -120,7 +187,20 @@ export function searchAll(items: Word[], query: string, includeTraditional = fal
       // Free-text fields belong only to unrestricted search; Pinyin/Exact must
       // not admit translation or source-note matches for reference entries.
       .filter(row => { const [hanzi, pinyin, meaning, note, script] = row; if (!includeScript(script, includeTraditional)) return false; const text = rowSearchText(row, hanzi, pinyin, meaning, note); return refMatch(text) || (pinyinMode === 'any' && (hanQuery ? text.written.includes(written) : text.text.includes(q))); })
-      .map(row => { const [hanzi, pinyin, meaning, note, script] = row; const readingSplit = cardReadingSplit(hanzi, pinyin, meaning); return { tier: refTier(row), hit: { kind, hanzi, pinyin, meaning: glyphMeaning(kind, hanzi, pinyin, meaning), note, ...(script ? { script } : {}), ...(readingSplit ? { readingSplit } : {}) } }; }),
+      .flatMap(row => {
+        const [hanzi, pinyin, meaning, note, script] = row;
+        const readingSplit = cardReadingSplit(hanzi, pinyin, meaning);
+        const hit = { kind, hanzi, pinyin, meaning: glyphMeaning(kind, hanzi, pinyin, meaning), note, ...(script ? { script } : {}), ...(readingSplit ? { readingSplit } : {}) };
+        const steps = refSteps(kind, row);
+        const split = options.splitReadings && kind === 'Character' && pinyinMode !== 'hanzi' ? secondaryReadingMatches(hanzi, pinyin, query, pinyinMode) : undefined;
+        if (!split?.secondary.length) return [{ hit, tier: lowest(steps.primary, ...steps.secondary.values(), steps.rest) ?? OTHER_TEXT }];
+        // One row per matching secondary reading, each placed by its own step; the ordinary row
+        // stays only when the primary reading (or its meaning) matched too.
+        return [
+          ...(split.primary ? [{ hit, tier: lowest(steps.primary, steps.rest) ?? OTHER_TEXT }] : []),
+          ...split.secondary.map(reading => ({ hit: { ...hit, matchedReading: reading }, tier: steps.secondary.get(reading) ?? steps.rest })),
+        ];
+      }),
   );
   // Glyph kinds compare their recorded numeric ranks rather than catalogue group order.
   // Only Characters have spoken sources; components/radicals keep their Written exposure rank.

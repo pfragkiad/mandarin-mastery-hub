@@ -1,3 +1,4 @@
+import { TileStampHint } from './tile-stamp-hint';
 import { SourceInfo } from '@/components/tutor/source-info';
 import { glyphRadicalLinks } from '@/lib/glyph-presentation';
 import { openDetailsHint } from '@/lib/tile-hints';
@@ -32,7 +33,7 @@ export function VocabularyCharacterHeading({ glyph, pinyin = '' }: { glyph: stri
   const facts = glyphIndex()[glyph];
   const reading = pinyin || facts?.pinyin || '';
   return <div className="decomposition-part">
-    {destination ? <Button asChild variant="ghost" className={`decomposition-glyph${glyphRadicalLinks(glyph).length ? ' is-radical' : ''}`}><Link to="/characters" search={destination} resetScroll={false} title={openDetailsHint(glyph, destination.tab)} aria-label={openDetailsHint(glyph, destination.tab)}><strong lang="zh-CN">{glyph}</strong></Link></Button> : <strong lang="zh-CN" className={`decomposition-glyph decomposition-glyph-static${glyphRadicalLinks(glyph).length ? ' is-radical' : ''}`}>{glyph}</strong>}
+    {destination ? <Button asChild variant="ghost" className={`decomposition-glyph${glyphRadicalLinks(glyph).length ? ' is-radical' : ''}`}><Link to="/characters" search={destination} resetScroll={false} title={openDetailsHint(glyph, destination.tab)} aria-label={openDetailsHint(glyph, destination.tab)}><strong lang="zh-CN">{glyph}</strong><TileStampHint glyph={glyph} radicals={glyphRadicalLinks(glyph).map(radical => radical.number)}/></Link></Button> : <strong lang="zh-CN" className={`decomposition-glyph decomposition-glyph-static${glyphRadicalLinks(glyph).length ? ' is-radical' : ''}`}>{glyph}<TileStampHint glyph={glyph} radicals={glyphRadicalLinks(glyph).map(radical => radical.number)}/></strong>}
     <div className="vocabulary-part-facts"><span className="example-pinyin-row">{hasReadingOptions(glyph, reading) ? <MultiReadingSpeakers spoken={glyph} reading={reading} variant="example"/> : <><span className="pinyin">{reading || '—'}</span>{reading && <ExamplePronunciation request={characterAudioRequest(glyph, reading)} label={`character ${glyph}`}/>}</>}</span><small>{facts?.meaning || 'Meaning not recorded'}</small></div>
   </div>;
 }
@@ -60,7 +61,7 @@ export function VocabularyDecomposition({ word, bare = false }: { word: Word; ba
         <div className="phrase-part-characters">{Array.from(part.text).filter(isChineseGlyph).map((glyph, glyphIndex) => {
           const destination = libraryDestination(glyph, preferences.includeTraditional);
           const rad = glyphRadicalLinks(glyph).length ? ' is-radical' : '';
-          return destination ? <Button key={glyphIndex} asChild variant="ghost" className={`decomposition-glyph${rad}`}><Link to="/characters" search={destination} resetScroll={false} title={openDetailsHint(glyph, destination.tab)} aria-label={openDetailsHint(glyph, destination.tab)}><strong lang="zh-CN">{glyph}</strong></Link></Button> : <strong key={glyphIndex} lang="zh-CN" className={`decomposition-glyph decomposition-glyph-static${rad}`}>{glyph}</strong>;
+          return destination ? <Button key={glyphIndex} asChild variant="ghost" className={`decomposition-glyph${rad}`}><Link to="/characters" search={destination} resetScroll={false} title={openDetailsHint(glyph, destination.tab)} aria-label={openDetailsHint(glyph, destination.tab)}><strong lang="zh-CN">{glyph}</strong><TileStampHint glyph={glyph} radicals={glyphRadicalLinks(glyph).map(radical => radical.number)}/></Link></Button> : <strong key={glyphIndex} lang="zh-CN" className={`decomposition-glyph decomposition-glyph-static${rad}`}>{glyph}<TileStampHint glyph={glyph} radicals={glyphRadicalLinks(glyph).map(radical => radical.number)}/></strong>;
         })}</div>
         {/* A matched word stays one clear pill link (word + reading); its glyph boxes
             above remain separate character links, so either destination is reachable. */}

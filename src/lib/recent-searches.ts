@@ -3,6 +3,14 @@
 export const RECENT_SEARCH_LIMIT = 10;
 export const recentSearchCookie = (scope: string) => `tutor-search-${encodeURIComponent(scope)}`;
 
+/** Remove only this search surface's history; other lists remain independent. */
+export function clearRecentSearches(scope: string): void {
+  if (typeof document === 'undefined') return;
+  try {
+    document.cookie = `${recentSearchCookie(scope)}=; Path=/; Max-Age=0; SameSite=Lax${location.protocol === 'https:' ? '; Secure' : ''}`;
+  } catch { /* Clearing the visible list still works when cookies are blocked. */ }
+}
+
 export function readRecentSearches(scope: string): string[] {
   if (typeof document === 'undefined') return [];
   try {

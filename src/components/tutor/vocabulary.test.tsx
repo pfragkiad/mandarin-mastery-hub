@@ -8,7 +8,7 @@ import { VocabularyPage } from './vocabulary';
 vi.mock('./workspace', () => ({ useSessionCardReveals: () => null, useWorkspace: () => ({
   // Keyboard pagination needs several pages independently of the imported phrase count.
   items: [...words, ...Array.from({ length: 40 }, (_, index) => ({ ...words.find(word => word.entry?.entryKind === 'phrase')!, id: `paging-phrase-${index}` }))],
-  saved: [], preferences: { cardReveal: 'all' }, addWord: vi.fn(),
+  saved: [], bookmarkCollections: [], preferences: { cardReveal: 'all' }, addWord: vi.fn(),
 }) }));
 vi.mock('./use-library-density', () => ({ useLibraryDensity: () => ({ size: 12, onPerPageChange: vi.fn() }) }));
 vi.mock('@/lib/selection-scroll', () => ({ useRecordScroll: vi.fn() }));

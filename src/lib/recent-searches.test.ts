@@ -1,8 +1,16 @@
 import { beforeEach, describe, expect, it } from 'vitest';
-import { readRecentSearches, recentSearchCookie, rememberSearch } from './recent-searches';
+import { clearRecentSearches, readRecentSearches, recentSearchCookie, rememberSearch } from './recent-searches';
 
 beforeEach(() => { for (const part of document.cookie.split(';')) document.cookie = `${part.split('=')[0]?.trim() ?? ''}=; Path=/; Max-Age=0`; });
 describe('recent search cookies', () => {
+  it('clears only the selected history and allows new searches afterwards', () => {
+    rememberSearch('word', 'hanyu'); rememberSearch('global', 'water');
+    clearRecentSearches('word');
+    expect(readRecentSearches('word')).toEqual([]);
+    expect(readRecentSearches('global')).toEqual(['water']);
+    rememberSearch('word', '学生');
+    expect(readRecentSearches('word')).toEqual(['学生']);
+  });
   it('keeps exactly the last 10 submitted searches newest first', () => {
     for (let index = 1; index <= 12; index++) rememberSearch('Characters', `search ${index}`);
     expect(readRecentSearches('Characters')).toEqual(['search 12', 'search 11', 'search 10', 'search 9', 'search 8', 'search 7', 'search 6', 'search 5', 'search 4', 'search 3']);

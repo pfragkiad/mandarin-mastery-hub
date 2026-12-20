@@ -23,7 +23,7 @@ vi.mock('@tanstack/react-router', () => ({
 afterEach(() => { cleanup(); localStorage.clear(); });
 
 /** Renders one grid card and waits until its own tile button is in the document. */
-function shown(entry: LibraryEntry, kind: 'Radicals' | 'Characters', rowList = false) {
+function shown(entry: LibraryEntry, kind: 'Radicals' | 'Characters' | 'Components', rowList = false) {
   render(<TooltipProvider><WorkspaceProvider><CatalogTile entry={entry} kind={kind} rowList={rowList} selected={false} onSelect={() => {}}/></WorkspaceProvider></TooltipProvider>);
   return waitFor(() => expect(screen.getByRole('button', { name: new RegExp(`^View ${entry.hanzi}`) })).toBeTruthy());
 }
@@ -37,6 +37,23 @@ const radical = (index: number) => {
 describe('Radical grid card badges', () => {
   // Every Kangxi family has at least one character in the catalogue, so the "In a character"
   // badge said nothing on radical cards (owner choice) while the breakdown badge stays.
+  it.each([undefined, <span key="start">Radicals</span>])('uses a click-only radical stamp in library and Start cards (header=%s)', async header => {
+    const entry = radical(65);
+    const select = vi.fn();
+    render(<TooltipProvider><WorkspaceProvider><CatalogTile entry={entry} kind="Radicals" selected={false} onSelect={select} {...(header ? { header } : {})}/></WorkspaceProvider></TooltipProvider>);
+    const stamp = await screen.findByRole('button', { name: /^Radical #65$/ });
+    fireEvent.pointerMove(stamp);
+    expect(screen.queryByRole('dialog')).toBeNull();
+    fireEvent.click(stamp);
+    expect(await screen.findByRole('dialog')).toHaveTextContent('Radical #65');
+    expect(select).not.toHaveBeenCalled();
+    fireEvent.keyDown(screen.getByRole('dialog'), { key: 'Escape' });
+    await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull());
+    fireEvent.keyDown(stamp, { key: 'Enter' });
+    expect(await screen.findByRole('dialog')).toHaveTextContent('This character is itself a dictionary radical.');
+    expect(select).not.toHaveBeenCalled();
+  });
+
   it('shows no "In a character" badge on a radical family card', async () => {
     await shown(radical(85), 'Radicals');
     expect(screen.queryByLabelText('In a character available')).toBeNull();
@@ -71,6 +88,7 @@ describe('Radical grid card badges', () => {
     await shown(entry, 'Characters');
     const card = screen.getByRole('button', { name: /^View 鲜/ });
     await waitFor(() => expect(card.querySelector('.tile-hanzi-row')?.textContent).toContain('鮮'));
+    expect(screen.getByRole('button', { name: 'One-to-one pair: 鲜 and 鮮' })).toBeTruthy();
     const meaning = card.querySelector('.catalog-entry-meaning');
     expect(meaning?.textContent).toBe('fresh+3 meanings');
     expect(meaning?.textContent).not.toContain('bright');
@@ -91,9 +109,11 @@ describe('Radical grid card badges', () => {
     expect(more?.textContent).not.toContain('rare');
     // The lead is complete (not cut), so the fold-out continues after it instead of repeating it.
     expect(more?.querySelector('li')?.textContent?.startsWith('2')).toBe(true);
-    // The row's actions are icon-only and sit left of the bookmark, which stays rightmost;
-    // the old right-edge Details chevron is gone.
-    expect(screen.getByRole('button', { name: 'Open usage for 鲜' })).toBeTruthy();
+    // The narrow row keeps bookmark + menu outside; every action, including Trace/Recall,
+    // is available inside the menu. The old right-edge Details chevron is gone.
+    expect(screen.queryByRole('button', { name: 'Open usage for 鲜' })).toBeNull();
+    expect(screen.queryByRole('link', { name: 'Trace 鲜' })).toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: 'More actions for 鲜' }));
     expect(screen.getByRole('link', { name: 'Trace 鲜' })).toBeTruthy();
     expect(screen.getByRole('link', { name: 'Recall 鲜' })).toBeTruthy();
     expect(screen.getByRole('button', { name: 'Bookmark 鲜' })).toBeTruthy();
@@ -112,16 +132,29 @@ describe('Radical grid card badges', () => {
     expect(more?.textContent).not.toContain('particle');
   });
 
-  // The badge itself is untouched for other kinds: a character still advertises its phrase.
-  it('keeps the example badge on other kinds', async () => {
+  // Characters advertise their word section, not the phrase or parent-character sections.
+  it('uses only In a word on character cards', async () => {
     const entry = libraryEntries('Characters').find(item => item.hanzi === '一');
     if (!entry) throw new Error('Missing character 一');
     await shown(entry, 'Characters');
-    expect(screen.getByRole('link', { name: 'Open phrases for 一' })).toBeTruthy();
+    await waitFor(() => expect(screen.getByRole('link', { name: 'Open words for 一' })).toBeTruthy());
+    expect(screen.queryByRole('link', { name: 'Open phrases for 一' })).toBeNull();
   });
 
   // Rail order (owner choice): usage first, then the breakdown, then etymology — the same
   // sequence the List row's actions use, so both layouts read a card's sections in one order.
+  // A section the record has nothing recorded for keeps its slot, crossed out, instead of
+  // vanishing: the rail reads the same from card to card. The shared etymology index is served
+  // as-is, and the card is one whose own glyph the index has no entry for at all.
+  it('keeps missing decomposition as an inert crossed-out slot', async () => {
+    const entry = libraryEntries('Characters').find(item => item.hanzi === '一');
+    if (!entry) throw new Error('Missing character 一');
+    await shown(entry, 'Characters');
+    const slot = screen.getByRole('img', { name: 'No decomposition recorded for 一' });
+    expect(slot.closest('.card-source-unavailable')).toBeTruthy();
+    expect(screen.queryByRole('link', { name: 'Open decomposition for 一' })).toBeNull();
+  });
+
   it('orders the grid card rail usage, then decomposition, then etymology', async () => {
     const index = JSON.parse(readFileSync('public/data/etymology/index.json', 'utf8'));
     const originalFetch = globalThis.fetch;
@@ -134,9 +167,10 @@ describe('Radical grid card badges', () => {
       if (!entry) throw new Error('Missing character 好');
       await shown(entry, 'Characters');
       await waitFor(() => expect(screen.getByRole('link', { name: 'Open etymology for 好' })).toBeTruthy());
+      await waitFor(() => expect(screen.getByRole('link', { name: 'Open words for 好' })).toBeTruthy());
       const labels = Array.from(document.querySelectorAll('.card-side-rail [aria-label]'))
         .map(el => el.getAttribute('aria-label') ?? '');
-      const usage = labels.findIndex(label => label === 'Open phrases for 好');
+      const usage = labels.findIndex(label => label === 'Open words for 好');
       const decomposition = labels.findIndex(label => label === 'Open decomposition for 好');
       const etymology = labels.findIndex(label => label === 'Open etymology for 好');
       expect(usage).toBeGreaterThanOrEqual(0);
@@ -145,5 +179,17 @@ describe('Radical grid card badges', () => {
     } finally {
       globalThis.fetch = originalFetch;
     }
+  });
+});
+
+// Both views preserve common slots even on a kind with no usage control.
+describe('Shared record section rules', () => {
+  it.each([false, true])('Radicals have only common section controls (List=%s)', async rowList => {
+    await shown(radical(85), 'Radicals', rowList);
+    // jsdom exposes the narrow List presentation, so section controls live behind its menu.
+    if (rowList) fireEvent.click(screen.getByRole('button', { name: 'More actions for 水' }));
+    await waitFor(() => expect(document.querySelector('[aria-label="Open etymology for 水"], [aria-label="No etymology recorded for 水"]')).toBeTruthy());
+    expect(screen.getByRole('link', { name: 'Open decomposition for 水' })).toBeTruthy();
+    expect(document.querySelector('[aria-label^="Open words"], [aria-label^="Open phrases"], [aria-label^="Open parent characters"], [aria-label^="Open lessons"]')).toBeNull();
   });
 });

@@ -1,4 +1,4 @@
-import { useRef, type ReactNode } from 'react';
+import { useLayoutEffect, useRef, type ReactNode } from 'react';
 import { lineCount, MEANING_FONT_FLOOR, sideTextMaxStep, useSideFit } from './use-side-fit';
 import { useWorkspace } from './workspace';
 
@@ -129,5 +129,30 @@ export function DetailExampleReference({ children, className = '', fitKey }: { c
   useSideFit(ref, true, [fitKey ?? children, preferences.pinyin, preferences.meaning, preferences.font], {
     rowSync: true, fit: fitDetailExample,
   });
+  // Small-card arrows follow the actual tile, not the whole body (which can include
+  // stacked meanings and a footer). Write only a CSS offset, leaving content in place.
+  useLayoutEffect(() => {
+    const body = ref.current;
+    // The shared library cards (.small-grid-content) and the Sound chart's own small cards
+    // (.glyph-usage-example) both put their arrow in the card's right column, so both follow
+    // the measured tile row.
+    const card = body?.closest<HTMLElement>('.small-grid-content, .glyph-usage-example');
+    const tile = body?.querySelector<HTMLElement>(':scope > .word-example-glyphs, :scope > .pinyin-character-glyphs, :scope > .decomposition-glyph');
+    if (!body || !card || !tile) return;
+    const measure = () => {
+      const box = tile.getBoundingClientRect();
+      const centre = box.top - card.getBoundingClientRect().top - card.clientTop + box.height / 2;
+      card.style.setProperty('--small-card-tile-center', `${centre}px`);
+    };
+    measure();
+    const observer = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(measure);
+    for (const element of [body, card, tile]) observer?.observe(element);
+    document.fonts?.addEventListener('loadingdone', measure);
+    return () => {
+      observer?.disconnect();
+      document.fonts?.removeEventListener('loadingdone', measure);
+      card.style.removeProperty('--small-card-tile-center');
+    };
+  }, [children, preferences.pinyin, preferences.meaning, preferences.font]);
   return <div ref={ref} className={`glyph-usage-reference detail-example-reference ${className}`}>{children}</div>;
 }

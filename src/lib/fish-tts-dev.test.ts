@@ -57,13 +57,13 @@ describe("local Fish Audio proxy", () => {
     expect(await response.text()).toBe("authorized");
   });
 
-  it("only sends Mandarin text and the selected voice to the free model", async () => {
+  it("pins Mandarin text to the recorded reading on the free model", async () => {
     const status = await fetch(`${origin}/__local/fish-tts`);
     expect(await status.text()).toBe("configured");
     const response = await fetch(`${origin}/__local/fish-tts`, {
       method: "POST",
       headers: { Origin: origin, "Content-Type": "application/json" },
-      body: JSON.stringify({ text: "你好，欢迎学习中文。" }),
+      body: JSON.stringify({ text: "大学生", reading: "dàxuéshēng" }),
     });
     expect(response.status).toBe(200);
     expect(await response.text()).toBe("fake-audio");
@@ -75,8 +75,8 @@ describe("local Fish Audio proxy", () => {
       model: "s3-pro-free",
     });
     expect(JSON.parse(String(init.body))).toEqual({
-      text: "你好，欢迎学习中文。",
-      reference_id: "933563129e564b19a115bedd57b7406a",
+      text: "<|phoneme_start|>da4<|phoneme_end|><|phoneme_start|>xue2<|phoneme_end|><|phoneme_start|>sheng1<|phoneme_end|>",
+      reference_id: "9cfa30b01e1a49108846e9db850052cf",
       format: "mp3",
       language: "zh-CN",
     });

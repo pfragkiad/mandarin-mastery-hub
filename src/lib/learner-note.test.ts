@@ -12,6 +12,7 @@ describe('learnerNote', () => {
       'A short spoken example using 懂.',
       'Editorial mapping to the existing POS taxonomy; the exact syllabus label is retained in syllabus_pos_zh.',
       'The Chinese syllabus includes parenthesized POS uses that may be taught at later levels; the listed POS tags are broader than the main Level 4 sense.',
+      'Tatoeba contributors (CC BY 2.0 FR).',
     ];
     for (const note of hidden) expect(learnerNote(note)).toBeNull();
   });

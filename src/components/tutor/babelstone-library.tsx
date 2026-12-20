@@ -21,7 +21,9 @@ import {
 import { loadGSourceParentsIndex } from '@/lib/character-enrichment';
 import { knownCatalogueGlyphs, libraryEntries, type LibraryEntry } from '@/lib/character-library';
 export { knownCatalogueGlyphs } from '@/lib/character-library';
-import { usageRank } from '@/lib/usage-frequency';
+import { sortByUsage, usageRank } from '@/lib/usage-frequency';
+import { includeScript } from '@/lib/learning-preferences';
+import { ExampleSection, ExampleTabs } from './example-tabs';
 import { glyphRadicalLinks } from '@/lib/glyph-presentation';
 import { useBabelStoneGlyph } from './babelstone-component';
 import { CardTopMeta, RecordCardFooter } from './record-card-footer';
@@ -218,8 +220,8 @@ export function BabelStoneCard({ item, selected, charMap, onDetails }: {
     <div className="word-card-top"><span className="word-level-wrap" ref={rowRef}>
       <CardTopMeta lead>{countLabel}</CardTopMeta>
       {item.kind === 'babelstone'
-        ? <span className="word-hsk-id babelstone-id-pill" title="BabelStone component identifier in IDS.TXT">BabelStone/#{item.id}</span>
-        : <span className="word-hsk-id babelstone-id-pill" title="Standard Unicode code point">{unicodeGraphicalPillLabel(item.glyph)}</span>}
+        ? <span className="word-hsk-id babelstone-id-pill" title="Number of this part in the BabelStone list">BabelStone/#{item.id}</span>
+        : <span className="word-hsk-id babelstone-id-pill" title="Standard character used as a part">{unicodeGraphicalPillLabel(item.glyph)}</span>}
     </span></div>
     <div ref={tileRef} className="word-open catalog-entry">
       <span className="word-character">
@@ -269,11 +271,26 @@ export function BabelStoneCard({ item, selected, charMap, onDetails }: {
 const UNIDENTIFIED = 'unidentified';
 /** Filter value for visual stand-ins (the shape is another form's, the origin is not). */
 const STAND_IN = 'stand-in';
+
+/** The index proves exact direct-G token membership, not lexical identity.
+ * Restore existing Components rows by exact glyph only; recorded Hanzi trees
+ * may add exact Unicode/token matches, never a suggested substitution. */
+export function graphicalComponentParents(part: string, parents: readonly string[], components: readonly LibraryEntry[], includeTraditional: boolean): LibraryEntry[] {
+  const indexed = new Set(parents);
+  const seen = new Set<string>();
+  return sortByUsage(components.filter(entry => {
+    if (entry.hanzi === part || seen.has(entry.id) || !includeScript(entry.script, includeTraditional)) return false;
+    const matches = indexed.has(entry.hanzi) || findGlyphPositionInTree(entry.decomposition?.root, part) !== null;
+    if (matches) seen.add(entry.id);
+    return matches;
+  }), 'Components', includeTraditional);
+}
+
 function GraphicalParentSection({ parents, backLabel, partId, part, combined = [] }: { parents: string[]; backLabel: string; partId: string; part: string; combined?: CombinedReasonParent[] }) {
-  const { preferences } = useWorkspace();
+  const { preferences, catalogVersion } = useWorkspace();
   const relationships = useGraphicalRelationships({ partId });
   const [picked, setPicked] = useState<{ partId: string; form: string } | null>(null);
-  const charMap = useMemo(() => new Map(libraryEntries('Characters').map(entry => [entry.hanzi, entry])), []);
+  const charMap = useMemo(() => new Map(libraryEntries('Characters').map(entry => [entry.hanzi, entry])), [catalogVersion]);
   const parentEntries = useMemo(() => parents
     .map(ch => charMap.get(ch))
     .filter((e): e is LibraryEntry => e !== undefined && (preferences.includeTraditional || e.script !== 'Traditional'))
@@ -311,6 +328,8 @@ function GraphicalParentSection({ parents, backLabel, partId, part, combined = [
   // The shared small card; a simplified ↔ traditional pair with the same translation and
   // reading shares one (pairScriptForms). Counts above still count characters.
   const cards = pairScriptForms(shownEntries).map(({ key, forms }) => <CharacterSmallCard key={key} entry={forms[0]!} partners={forms.slice(1)} kind="Characters"/>);
+  const componentEntries = useMemo(() => graphicalComponentParents(part, parents, libraryEntries('Components'), preferences.includeTraditional), [part, parents, preferences.includeTraditional, catalogVersion]);
+  const componentCards = pairScriptForms(componentEntries).map(({ key, forms }) => <CharacterSmallCard key={key} entry={forms[0]!} partners={forms.slice(1)} kind="Components"/>);
   // One selector row inside the section (owner's mockup): All · one tile per related form
   // (boxed form, its own reading, count) · stand-ins · not identified. The related forms'
   // full cards stay in their own "Structural variants" section above.
@@ -320,8 +339,7 @@ function GraphicalParentSection({ parents, backLabel, partId, part, combined = [
     : onlyUnidentified ? 'Showing the characters with no identified base character yet.'
     : 'Showing every character that contains this part. Pick a variant to see which base character it stands for.';
   return <><GraphicalRelationshipNotes query={{ partId }} combined={combined}/>
-  <section className="glyph-usage-section" aria-label="In a character">
-    <h3 className="babelstone-section-heading"><Puzzle aria-hidden="true" size={16}/>In a character <span className="section-count">({shownEntries.length})</span></h3>
+  <ExampleTabs><ExampleSection id="character" label="In a character" icon={Puzzle} count={shownEntries.length}>
     {forms.length > 0 && <>
       <div className="lesson-view-switch writer-speed-options graphical-form-filter" role="group" aria-label="Show characters">
         {option(showAll, () => setPicked(null), 'All with this part', parentEntries.length)}
@@ -333,8 +351,11 @@ function GraphicalParentSection({ parents, backLabel, partId, part, combined = [
     </>}
     {parentEntries.length > 0
       ? <SentenceHints backLabel={backLabel}><ExpandableCharacterGrid key={active?.glyph ?? (onlyStandIns ? STAND_IN : onlyUnidentified ? UNIDENTIFIED : 'all')} cards={cards} initialCount={12} label="All characters containing this component" /></SentenceHints>
-      : <div className="empty-state"><Search/><p>No recorded catalogue characters contain this component in their direct-G breakdown.</p></div>}
-  </section></>;
+      : <div className="empty-state"><Search/><p>No characters in the library contain this component.</p></div>}
+  </ExampleSection>
+  <ExampleSection id="component" label="In a component" icon={Puzzle} count={componentEntries.length} hint="Components that contain exactly this part. Look-alike shapes are not included.">
+    <SentenceHints backLabel={backLabel}><ExpandableCharacterGrid cards={componentCards} initialCount={12} label="All components containing this graphical part"/></SentenceHints>
+  </ExampleSection></ExampleTabs></>;
 }
 
 /** Detail sheet body for a BabelStone graphical component: header, metadata, and In-a-character grid. */
@@ -344,7 +365,8 @@ export function BabelStoneDetail({ componentId, definition, parents }: {
   parents: string[];
 }) {
   const glyph = useBabelStoneGlyph(definition?.codePoint);
-  const charMap = useMemo(() => new Map(libraryEntries('Characters').map(entry => [entry.hanzi, entry])), []);
+  const { catalogVersion } = useWorkspace();
+  const charMap = useMemo(() => new Map(libraryEntries('Characters').map(entry => [entry.hanzi, entry])), [catalogVersion]);
   const references = babelStoneReferenceChars(definition?.description ?? null);
   // Same combined-reason check as unlisted Unicode parts; the trees carry the {n} token.
   const candidates = useMemo(() => parents.flatMap(ch => { const entry = charMap.get(ch); return entry ? [{ hanzi: ch, tree: entry.decomposition?.root }] : []; }), [parents, charMap]);
@@ -359,25 +381,21 @@ export function BabelStoneDetail({ componentId, definition, parents }: {
       glyphClassName={`babelstone-card-glyph${glyph ? ' babelstone-pua-glyph' : ''}`}
       category={<span className="practice-kind babelstone-id-pill">Component</span>}
       pill={<span className="word-hsk-id babelstone-id-pill">BabelStone/#{componentId}</span>}
-      metadataSummary={<span>{parents.length} {parents.length === 1 ? 'character' : 'characters'}</span>}
       metadataDetails={<dl className="catalog-facts">
         <div><dt>Component number</dt><dd>#{componentId}</dd></div>
         <div><dt>Frequency</dt><dd>{parents.length} {parents.length === 1 ? 'character' : 'characters'}</dd></div>
+        <div><dt>{references.length === 1 ? 'Reference character' : 'Reference characters'}</dt><dd><SentenceHints backLabel={`BabelStone #${componentId}`}>
+          <span className="babelstone-reference-line">{references.length ? references.map(char => <ReferenceCharTile key={char} char={char} charMap={charMap}/>) : <span className="tile-absent">No reference character recorded</span>}</span>
+        </SentenceHints></dd></div>
+        <div><dt>Location in the reference</dt><dd>{babelStoneLocation(definition?.description ?? null)}</dd></div>
       </dl>}
-      pinyinContent={<SentenceHints backLabel={`BabelStone #${componentId}`}>
-        <span className="babelstone-reference-line" aria-label={references.length ? `Reference characters ${references.join(' ')}` : 'No reference character recorded'}>
-          <span className="detail-reference-label">{references.length === 1 ? 'Reference character:' : 'Reference characters:'}</span>
-          {references.length ? references.map(char => <ReferenceCharTile key={char} char={char} charMap={charMap}/>) : <span className="tile-absent">No reference character recorded</span>}
-        </span>
-      </SentenceHints>}
-      meaning={babelStoneLocation(definition?.description ?? null)}
-      meaningContent={<div className="babelstone-reference-line babelstone-location-line"><span className="detail-reference-label">Location in the reference:</span><h2>{babelStoneLocation(definition?.description ?? null)}</h2></div>}
+      pinyinContent={<></>}
+      meaningContent={<></>}
+      // Learner wording only: file names, dates and code points stay out of the hint.
       source={<>
-        BabelStone IDS.TXT · 2025-06-27 · component #{componentId}
-        {definition?.codePoint ? <><br/>Unicode private-use code point: U+{definition.codePoint.toString(16).toUpperCase()}</> : null}
-        {definition?.suggestedSubstitution ? <><br/>Suggested substitution: <span className="babelstone-sub-glyph">{definition.suggestedSubstitution}</span></> : null}
-        {definition?.description ? <><br/>Recorded description: {definition.description}</> : null}
-        <br/>Font-specific graphical component · no inferred pronunciation, lexical meaning or stroke order.
+        A shape that appears inside characters but is not a character itself, so it has no sound, meaning or stroke order of its own.
+        {definition?.description ? <><br/>Where it appears: {definition.description}</> : null}
+        {definition?.suggestedSubstitution ? <><br/>Closest standard character: <span className="babelstone-sub-glyph">{definition.suggestedSubstitution}</span></> : null}
       </>}
     />
     <GraphicalParentSection parents={parents} backLabel={`BabelStone #${componentId}`} partId={babelStoneId(componentId)} part={`{${componentId}}`} combined={combined}/>
@@ -386,7 +404,8 @@ export function BabelStoneDetail({ componentId, definition, parents }: {
 
 /** Detail sheet body for an unlisted standard Unicode graphical component. */
 export function UnicodeGraphicalDetail({ item }: { item: UnicodeGraphicalItem }) {
-  const charMap = useMemo(() => new Map(libraryEntries('Characters').map(entry => [entry.hanzi, entry])), []);
+  const { catalogVersion } = useWorkspace();
+  const charMap = useMemo(() => new Map(libraryEntries('Characters').map(entry => [entry.hanzi, entry])), [catalogVersion]);
   // Characters where this part holds by the combined reason (etymology + Hanzi structure +
   // dictionary radical), checked once here and shared by the sentence and the filter below.
   const candidates = useMemo(() => item.parents.flatMap(ch => { const entry = charMap.get(ch); return entry ? [{ hanzi: ch, tree: entry.decomposition?.root }] : []; }), [item.parents, charMap]);
@@ -398,22 +417,20 @@ export function UnicodeGraphicalDetail({ item }: { item: UnicodeGraphicalItem })
       glyphClassName="babelstone-card-glyph"
       category={<span className="practice-kind babelstone-id-pill">Component</span>}
       pill={<span className="word-hsk-id babelstone-id-pill">{unicodeGraphicalPillLabel(item.glyph)}</span>}
-      metadataSummary={<span>{item.parents.length} {item.parents.length === 1 ? 'character' : 'characters'}</span>}
       metadataDetails={<dl className="catalog-facts">
-        <div><dt>Code point</dt><dd>{item.codePointLabel}</dd></div>
+        <div><dt>Unicode number</dt><dd>{item.codePointLabel}</dd></div>
         <div><dt>Frequency</dt><dd>{item.parents.length} {item.parents.length === 1 ? 'character' : 'characters'}</dd></div>
+        <div><dt>Reference character (from usage)</dt><dd><SentenceHints backLabel={`Unicode ${item.codePointLabel}`}>
+          <span className="babelstone-reference-line">{item.refChar ? <ReferenceCharTile char={item.refChar} charMap={charMap}/> : <span className="tile-absent">No reference character recorded</span>}</span>
+        </SentenceHints></dd></div>
+        <div><dt>Location in the reference</dt><dd>{item.location ?? <span className="tile-absent">No reference location recorded</span>}</dd></div>
       </dl>}
-      pinyinContent={<SentenceHints backLabel={`Unicode ${item.codePointLabel}`}>
-        <span className="babelstone-reference-line" aria-label={item.refChar ? `Reference character ${item.refChar} from usage` : 'No reference character recorded'}>
-          <span className="detail-reference-label">Reference character (from usage):</span>
-          {item.refChar ? <ReferenceCharTile char={item.refChar} charMap={charMap}/> : <span className="tile-absent">No reference character recorded</span>}
-        </span>
-      </SentenceHints>}
+      pinyinContent={<></>}
       meaningContent={<></>}
+      // Learner wording only: source and code-point details stay out of the hint.
       source={<>
-        Standard Unicode character · {item.codePointLabel}
-        <br/>Appears in BabelStone direct-G breakdowns without a catalogue card of its own.
-        <br/>Reference character and location are derived from the most frequent recorded host character · no inferred pronunciation, lexical meaning or stroke order.
+        A part that appears inside characters but has no card of its own, so no sound, meaning or stroke order is shown for it.
+        <br/>The reference character is the most common character that contains it.
       </>}
     />
     <GraphicalParentSection parents={item.parents} backLabel={`Unicode ${item.codePointLabel}`} partId={item.detailId} part={item.glyph} combined={combined}/>

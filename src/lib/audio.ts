@@ -198,7 +198,7 @@ let current: HTMLAudioElement | null = null;
 let pendingFish: AbortController | null = null;
 let fishAudioUrl: string | null = null;
 
-async function playFish(text: string, rate: number): Promise<PlayResult> {
+async function playFish(text: string, rate: number, reading?: string | null): Promise<PlayResult> {
   const candidate: AudioCandidate = { kind: 'tts', label: 'Fish Audio' };
   if (!fishEligible(text) || text.length > 300 || !/\p{Script=Han}/u.test(text) || !/^[\p{Script=Han}\p{P}\p{N}\p{Z}\s]+$/u.test(text)) {
     return { ok: false, candidate, reason: 'fish-invalid-text', canUseTts: false };
@@ -211,7 +211,7 @@ async function playFish(text: string, rate: number): Promise<PlayResult> {
     const response = await fetch(fishEndpoint(), {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', ...(code ? { 'X-Admin-Access-Code': code } : {}) },
-      body: JSON.stringify({ text }),
+      body: JSON.stringify({ text, ...(reading?.trim() ? { reading } : {}) }),
       signal: controller.signal,
     });
     if (controller.signal.aborted) return { ok: false, candidate, reason: 'stopped', canUseTts: false };
@@ -342,7 +342,7 @@ async function preparePronunciation(req: AudioRequest, slow: PronunciationSpeed,
   const first = preferTts ? { kind: 'tts', label: 'Browser TTS' } as const : audioCandidates(req)[0];
   if (first && first.kind === 'recording') return playRecording(first, rate);
   if (!preferTts && ttsEngine === 'fish' && fishConfigured && fishEligible(req.text)) {
-    const fish = await playFish(req.text, rate);
+    const fish = await playFish(req.text, rate, req.reading);
     if (fish.ok || fish.reason === 'stopped') return fish;
     const browser = speakTts(req.text, rate, undefined, req.reading);
     if (browser.ok && (fish.reason === 'fish-failed' || fish.reason === 'fish-invalid-text')) {

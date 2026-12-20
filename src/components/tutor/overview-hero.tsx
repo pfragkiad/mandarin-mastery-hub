@@ -15,7 +15,7 @@ import { characterAudioRequest, readingMeanings } from '@/lib/catalog-store';
 import { ExamplePronunciation } from './example-pronunciation';
 import { GlyphReadingSpeaker, MultiReadingSpeakers, hasReadingOptions } from './reading-speakers';
 import { SoundChartLink } from './sound-chart-link';
-import { bookmarkHint, bookmarkLabel, CardDetailsAction, CardPracticeActions } from './record-card-footer';
+import { RailBookmark, CardDetailsAction, CardPracticeActions } from './record-card-footer';
 import { rememberStartDetails } from '@/lib/detail-trail';
 
 function cssColorToHex(value: string) {
@@ -110,7 +110,7 @@ export function DailyCharacterHero({ children }: { children?: React.ReactNode })
       {component && <span className="daily-hero-ghost" aria-hidden="true" lang="zh-CN">{component}</span>}
       <div className="eyebrow daily-hero-label"><span>CHARACTER OF THE DAY</span>
         {/* Use the exact Characters record ID and shared session bookmark, never the glyph text. */}
-        {entry && <Button variant="ghost" size="icon" className="card-bookmark-action card-rail-bookmark" title={bookmarkHint(saved.includes(entry.id))} aria-label={bookmarkLabel(saved.includes(entry.id), entry.hanzi)} aria-pressed={saved.includes(entry.id)} onClick={() => toggleSaved(entry.id)}><Bookmark aria-hidden="true" className={saved.includes(entry.id) ? 'bookmark-saved' : ''}/></Button>}
+        {entry && <RailBookmark recordId={entry.id} hanzi={entry.hanzi} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)}/>}
       </div>
       {entry ? <>
         <DailyPinyin entry={entry} showPinyin={preferences.pinyin} chartLinks={preferences.soundChartLinks !== false}/>

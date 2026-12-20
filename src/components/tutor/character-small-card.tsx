@@ -1,7 +1,7 @@
 import { Link } from '@tanstack/react-router';
 import { ChevronRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import type { LibraryEntry } from '@/lib/character-library';
+import { radicalVariantEntryFallback, savedGlyphDestination, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
 import { glyphRadicalLinks } from '@/lib/glyph-presentation';
 import { glyphLead } from '@/lib/vocabulary-meaning';
 import { openDetailsHint } from '@/lib/tile-hints';
@@ -19,6 +19,8 @@ import { SoundExampleGlyph } from './sound-example-glyph';
 import { CopyHanzi } from './copy-hanzi';
 import { TileStampHint } from './tile-stamp-hint';
 import { DetailExampleReference } from './detail-example-reference';
+import { RailBookmark } from './record-card-footer';
+import { GridPairMarker } from './verified-pair-badge';
 
 /** The small grid card for one exact glyph record: rank and the open-details arrow in the
  *  header (no Radical/Traditional pill: the tile's corner stamp carries that as a hint), then the glyph tile with its reading + speaker and
@@ -39,8 +41,8 @@ import { DetailExampleReference } from './detail-example-reference';
  *  `entry`; only the simplified form's rank is shown (owner rule: the traditional rank stays
  *  in its details); the reading, speaker and meaning line are `entry`'s and serve them all. */
 const NO_PARTNERS: LibraryEntry[] = [];
-export function CharacterSmallCard({ entry, kind, sameLabel, headerNote, masked = false, navigable = true, className = '', partners = NO_PARTNERS }: { entry: LibraryEntry; kind: 'Characters' | 'Components'; sameLabel?: string | undefined; headerNote?: string | undefined; masked?: boolean; navigable?: boolean; className?: string; partners?: LibraryEntry[] }) {
-  const { preferences } = useWorkspace();
+export function CharacterSmallCard({ entry, kind, sameLabel, headerNote, masked = false, navigable = true, className = '', partners = NO_PARTNERS }: { entry: LibraryEntry; kind: LibraryKind; sameLabel?: string | undefined; headerNote?: string | undefined; masked?: boolean; navigable?: boolean; className?: string; partners?: LibraryEntry[] }) {
+  const { preferences, saved, toggleSaved } = useWorkspace();
   const forms = [entry, ...partners];
   // Characters follow the Preferences rank source; Components only have written exposure ranks.
   const rankSource = kindRankSource(kind, preferences.rankSource);
@@ -53,34 +55,40 @@ export function CharacterSmallCard({ entry, kind, sameLabel, headerNote, masked 
   const paired = pairedReadingRows(entry.hanzi, entry.pinyin, entry.meaning);
   // Traditional keeps the purple tile used everywhere else (exact record metadata, never shape
   // inference); a glyph that is itself a sourced Kangxi radical wears the gold 部 stamp.
+  // A family-qualified variant form (⻏ under 邑) is read and played as its family heading,
+  // like its library card; every other record speaks its own glyph.
+  const spoken = radicalVariantEntryFallback(entry)?.spoken ?? entry.hanzi;
   const inkOf = (form: LibraryEntry) => masked ? '' : `${form.script === 'Traditional' ? ' traditional-character' : ''}${glyphRadicalLinks(form.hanzi).length ? ' is-radical' : ''}`;
   const tile = (form: LibraryEntry) => {
     const ink = inkOf(form);
     const formHint = openDetailsHint(form.hanzi, kind);
-    const stamp = masked ? null : <TileStampHint radicals={glyphRadicalLinks(form.hanzi).map(radical => radical.number)} traditional={form.script === 'Traditional'} glyph={form.hanzi} kind={kind}/>;
+    // Strokes carry no radical or script stamp.
+    const stamp = masked || kind === 'Strokes' ? null : <TileStampHint radicals={glyphRadicalLinks(form.hanzi).map(radical => radical.number)} traditional={form.script === 'Traditional'} glyph={form.hanzi} kind={kind}/>;
     return <SoundExampleGlyph key={form.id} glyph={form.hanzi} className={ink.trim()} copy stamp={stamp} fallback={!navigable ? <span className={`decomposition-glyph${ink}`}><strong lang="zh-CN">{form.hanzi}</strong><CopyHanzi text={form.hanzi}/>{stamp}</span> : <Button asChild variant="ghost" className={`decomposition-glyph${ink}`}><Link to="/characters" search={{ tab: kind, id: form.id }} resetScroll={false} title={formHint} aria-label={formHint}><strong lang="zh-CN">{form.hanzi}</strong><CopyHanzi text={form.hanzi}/>{stamp}</Link></Button>}/>;
   };
   return <div className={`glyph-usage-example glyph-parent-card small-grid-content${sameLabel ? ' is-exact-glyph' : ''}${masked ? ' is-masked' : ''}${className ? ` ${className}` : ''}`}>
+    {/* The shared bookmark keeps the header band; the round chevron button is centred in
+        the body beneath it. Recall and non-navigating selector rows omit both controls. */}
+    {!masked && navigable && <RailBookmark className="small-card-bookmark" hanzi={entry.hanzi} recordId={entry.id} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)}/>}
     <ExampleCardMeta
       identity={<><UsageLabel rank={rank} kind={kind} source={rankSource} glyph={ranked.hanzi} includeTraditional={preferences.includeTraditional} compact/>{sameLabel && <span className="example-card-topic exact-glyph-label">{sameLabel}</span>}{headerNote && <span className="example-card-topic"><span aria-hidden="true">· </span>{headerNote}</span>}</>}
-      link={masked || !navigable ? undefined : <Link to="/characters" search={{ tab: kind, id: entry.id }} resetScroll={false} className="detail-arrow-link small-card-target" title={hint} aria-label={hint}><ChevronRight aria-hidden="true"/></Link>}/>
+      link={masked || !navigable ? undefined : <Link to="/characters" search={entry.radicalVariant ? savedGlyphDestination(entry) : { tab: kind, id: entry.id }} resetScroll={false} className="detail-arrow-link small-card-target" title={hint} aria-label={hint}><ChevronRight aria-hidden="true"/></Link>}/>
     <DetailExampleReference>
       {masked
         ? <span className="decomposition-glyph small-card-masked-glyph" aria-hidden="true"><strong lang="zh-CN" className="is-blurred">{entry.hanzi}</strong></span>
-        : partners.length ? <span className="pinyin-character-glyphs">{forms.map(tile)}</span> : tile(entry)}
+        : partners.length ? <span className="pinyin-character-glyphs">{forms.map(tile)}<GridPairMarker forms={forms.map(form => form.hanzi)}/></span> : tile(entry)}
       {/* Two lines beside the tile: reading + speaker on top, meaning below. */}
       <span className="glyph-usage-facts">
         {paired ? <PairedReadings rows={paired} plain showPinyin={preferences.pinyin} className="small-card-paired" speaker={reading => <ExamplePronunciation request={characterAudioRequest(entry.hanzi, reading)} label={masked ? 'this character' : `character ${entry.hanzi} ${reading}`}/>}/> : <>
         {preferences.pinyin && entry.pinyin && <span className="glyph-usage-facts-row">
-          <span className="example-pinyin-row">{hasReadingOptions(entry.hanzi, entry.pinyin) ? <MultiReadingSpeakers spoken={entry.hanzi} reading={entry.pinyin} variant="example"/> : <><span className="pinyin">{entry.pinyin}</span><ExamplePronunciation request={characterAudioRequest(entry.hanzi, entry.pinyin)} label={masked ? 'this character' : `character ${entry.hanzi}`}/></>}</span>
+          <span className="example-pinyin-row">{hasReadingOptions(spoken, entry.pinyin) ? <MultiReadingSpeakers spoken={spoken} reading={entry.pinyin} variant="example"/> : <><span className="pinyin">{entry.pinyin}</span><ExamplePronunciation request={characterAudioRequest(spoken, entry.pinyin)} label={masked ? 'this character' : `character ${entry.hanzi}`}/></>}</span>
         </span>}
         {/* Every section leads with the first sense of the record's own translation. */}
         <SmallGridMeaning text={glyphLead(kind, entry.hanzi, entry.pinyin, entry.meaning).lead} after={masked ? undefined : <CharacterMeaningsBadge glyph={entry.hanzi} reading={entry.pinyin} meaning={entry.meaning} kind={kind}/>}/></>}
       </span>
     </DetailExampleReference>
-    {/* The "Same as …" note exists twice and CSS shows one: in the header when this row's cards
-        all have a header line, otherwise (rank beside the reading, no header) as this footer, so
-        the hanzi tile stays level with the other cards in the row. */}
+    {/* The header permanently holds rank/pills and the bookmark; "Same as …" stays
+        in the footer so it cannot compete for that metadata line. */}
     {sameLabel && <p className="small-card-same-footer exact-glyph-label">{sameLabel}</p>}
   </div>;
 }
