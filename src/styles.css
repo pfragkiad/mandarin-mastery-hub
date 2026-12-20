@@ -674,9 +674,10 @@ html:root .example-card-meta > .detail-arrow-link svg { width: 17px; height: 17p
    Compact box metrics preserve clearance above the radical tile's corner stamp. */
 .example-card-meta > .word-hsk-id.word-hsk-id { margin-block: 0; line-height: 14px; padding-block: 1px; }
 /* Small grid cards navigate only through their right-edge chevron button so swiping or
-   scrolling across a list never triggers an accidental tap on the card body. The existing
-   reserved padding keeps every reading, meaning and speaker clear of the button below. */
-.glyph-usage-example:has(> .example-card-meta > .small-card-target) { position: relative; padding-right: calc(var(--small-card-edge-gap) + 52px); transition: border-color .12s ease; }
+   scrolling across a list never triggers an accidental tap on the card body. Keep this
+   reservation above the shared card padding shorthand, including phrase/idiom cards,
+   so every header, tile, reading and meaning stays out of the bookmark/chevron column. */
+html:root .glyph-usage-example:has(> .example-card-meta > .small-card-target) { position: relative; padding-right: calc(var(--small-card-edge-gap) + 52px); transition: border-color .12s ease; }
 /* The arrow's hit area is one vertical strip pinned to the card's right edge, as tall as the
    card itself: the link covers the whole strip so a thumb anywhere along that edge opens the
    record, while the chevron glyph stays small (16px compact / 18px comfortable, centred by
