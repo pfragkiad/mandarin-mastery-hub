@@ -113,7 +113,9 @@ export function DrawingBoard({ entry, last = false, onFinish, onSettle, restored
       if (guideRef.current) instance.showOutline();
       setProgress({ completed: 0, total: data.strokes.length }); setState('drawing');
       void instance.quiz({
-        showHintAfterMisses: false, markStrokeCorrectAfterMisses: false, highlightOnComplete: false,
+        // Match Recall: hint the recorded current stroke after three misses,
+        // without revealing the full outline or accepting the stroke automatically.
+        showHintAfterMisses: 3, markStrokeCorrectAfterMisses: false, highlightOnComplete: false,
         onMistake: () => {
           if (!active || settled.current) return;
           setMistakes(count => count + 1);

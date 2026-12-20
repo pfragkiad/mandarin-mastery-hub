@@ -1,4 +1,5 @@
 # Current request
+- [x] Match Recall's current-stroke hint after three failed Drawing attempts; browser verified no hint before three, current-stroke highlight after three, hidden outline and no automatic advance; 25 drawing tests pass.
 - [x] Hide single-character word context in Drawing; retain multi-character clues and use the shared bordered-speaker spacing. Browser verified both round types and narrow layout; 25 drawing tests pass.
 - [x] Keep shared small-card List selection borders inset; supplied 一般 and Tone pairs verified at wide/narrow widths, Grid unchanged and build OK.
 - [x] Include both 一 cases in the shared following-tone selector; browser-verified separate pools and disabled unavailable cases.

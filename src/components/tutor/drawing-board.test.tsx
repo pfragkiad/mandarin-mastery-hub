@@ -16,11 +16,11 @@ beforeEach(() => {
 });
 afterEach(() => { cleanup(); vi.restoreAllMocks(); });
 
-it('starts a quiz with hidden character and outline and disables all automatic hints', async () => {
+it('starts with hidden character and outline, hints after three misses and never auto-accepts a stroke', async () => {
   render(<DrawingBoard entry={entry} onFinish={vi.fn()}/>);
   await waitFor(() => expect(fake.quiz).toHaveBeenCalledTimes(1));
   expect(fake.create.mock.calls[0]?.[2]).toMatchObject({ showCharacter: false, showOutline: false });
-  expect(fake.quiz.mock.calls[0]?.[0]).toMatchObject({ showHintAfterMisses: false, markStrokeCorrectAfterMisses: false });
+  expect(fake.quiz.mock.calls[0]?.[0]).toMatchObject({ showHintAfterMisses: 3, markStrokeCorrectAfterMisses: false });
   expect(fake.showCharacter).not.toHaveBeenCalled();
 });
 it('quizzes only the selected word character, not the whole word', async () => {
