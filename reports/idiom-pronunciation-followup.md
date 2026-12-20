@@ -24,6 +24,8 @@ not a claim that the supplied reading is wrong in every Mandarin variety.
 
 The [complete follow-up TSV](idiom-pronunciation-followup.tsv) retains all 2,461
 IDs, original assessment, previous recommendation, actual decision and notes.
+The [remaining flagged entries](idiom-pronunciation-flagged.tsv) file contains
+only the 282 unresolved rows, with current pinyin and review reasons.
 The [machine-readable decisions](../importer/data/idioms/secondary-pronunciation-decisions.json)
 retain source-specific pinyin and regions, matching scope and checksum bindings.
 Whole-word punctuation-only matches keep their original dictionary headwords;

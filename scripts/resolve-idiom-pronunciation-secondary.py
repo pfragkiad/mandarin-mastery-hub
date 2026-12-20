@@ -26,6 +26,7 @@ WEB = SOURCES / "secondary-web-pronunciations.json"
 MANUAL = BASE / "secondary-pronunciation-review.json"
 OUTPUT = BASE / "secondary-pronunciation-decisions.json"
 TSV = ROOT / "reports/idiom-pronunciation-followup.tsv"
+FLAGGED = ROOT / "reports/idiom-pronunciation-flagged.tsv"
 REPORT = ROOT / "reports/idiom-pronunciation-followup.md"
 TONES = "\u0304\u0301\u030c\u0300"
 INVENTORY = ROOT / "src/data/pinyin/inventory.json"
@@ -299,6 +300,12 @@ def build_outputs():
     writer = csv.DictWriter(buffer, fieldnames=list(audit[0]), delimiter="\t", lineterminator="\n")
     writer.writeheader()
     writer.writerows(audit)
+    flagged_buffer = io.StringIO(newline="")
+    flagged_fields = ["id", "simplified", "traditional", "runtime_pinyin", "method", "notes"]
+    flagged_writer = csv.DictWriter(flagged_buffer, fieldnames=flagged_fields, delimiter="\t", lineterminator="\n")
+    flagged_writer.writeheader()
+    flagged_writer.writerows({field: row[field] for field in flagged_fields}
+                            for row in audit if row["status"] == "flagged_for_review")
     report = f"""# Additional idiom pronunciation review
 
 All **2,461** original flagged records were checked against additional MOE Revised,
@@ -325,6 +332,8 @@ not a claim that the supplied reading is wrong in every Mandarin variety.
 
 The [complete follow-up TSV](idiom-pronunciation-followup.tsv) retains all 2,461
 IDs, original assessment, previous recommendation, actual decision and notes.
+The [remaining flagged entries](idiom-pronunciation-flagged.tsv) file contains
+only the {counts['flagged_for_review']:,} unresolved rows, with current pinyin and review reasons.
 The [machine-readable decisions](../importer/data/idioms/secondary-pronunciation-decisions.json)
 retain source-specific pinyin and regions, matching scope and checksum bindings.
 Whole-word punctuation-only matches keep their original dictionary headwords;
@@ -342,7 +351,8 @@ Generate/check with `python scripts/resolve-idiom-pronunciation-secondary.py --w
 then run both pronunciation and runtime idiom importers. See the
 [source guide](../importer/data/idioms/sources/README.md) for attribution and limits.
 """
-    return {OUTPUT: json.dumps(payload, ensure_ascii=False, indent=2) + "\n", TSV: buffer.getvalue(), REPORT: report}
+    return {OUTPUT: json.dumps(payload, ensure_ascii=False, indent=2) + "\n", TSV: buffer.getvalue(),
+            FLAGGED: flagged_buffer.getvalue(), REPORT: report}
 
 
 def main():
