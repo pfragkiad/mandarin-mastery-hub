@@ -104,7 +104,7 @@ export function LessonHintsProvider({ enabled, backLabel = 'Lesson', characterRe
     {children}
     <Popover open={Boolean(state)} onOpenChange={next => { if (!next) close(); }}>
       {state && <PopoverAnchor virtualRef={{ current: state.el }}/>}
-      {state && <PopoverContent side="bottom" align="center" sideOffset={8} collisionPadding={12} className="lesson-hint-card"
+      {state && <PopoverContent side="bottom" align="center" sideOffset={8} collisionPadding={12} sticky="always" className="lesson-hint-card"
         aria-label={`Quick card for ${state.glyph}`}
         // Clicking another character switches the card instead of closing then reopening it.
         onInteractOutside={e => { if ((e.target as Element | null)?.closest?.('[data-lesson-hint]')) e.preventDefault(); }}

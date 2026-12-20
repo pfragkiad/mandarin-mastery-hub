@@ -1,4 +1,5 @@
 # Current request
+- [x] Keep tall quick-card hints inside the viewport with vertical scrolling; verified 行 at 1741×1215, 1280×1800, 390×844 and 740×480, top Close/bottom actions and nested All readings. Shared provider audited across libraries, Start, lessons, Flashcards, sentences, decomposition and etymology; four readings tests pass, build OK.
 - [x] Correct 只 zhī word-form playback and its hint speakers without substituting the character's primary zhǐ reading. Browser verified word form, hint hero/group, distinct zhǐ word and Saved flashcard; 54 focused audio/hint/flashcard tests pass and build OK. An unrelated existing 好 translation-group count assertion fails in the broader hint file; left unchanged.
 - [x] Add shared exact-ID bookmarks to idiom small cards; browser saving verified.
 - [x] Add shared exact-record Details chevrons to idiom small cards; browser navigation verified.
