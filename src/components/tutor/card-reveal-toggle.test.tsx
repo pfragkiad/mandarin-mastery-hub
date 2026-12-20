@@ -1,6 +1,6 @@
 // Verifies the Hanzi · Pinyin · EN buttons write the universal
 // cardReveal preference, that the last shown face cannot be switched off, that the phone
-// View sheet uses the same rules, that keyboard shortcuts flip or jump the same
+// View sheet uses the same rules, that keyboard shortcuts apply fixed presets
 // values, and that the grid container gets the class the stylesheet keys its hiding rules on.
 import { describe, expect, it, vi, beforeEach } from 'vitest';
 import { render, screen, fireEvent } from '@testing-library/react';
@@ -131,26 +131,79 @@ describe('phone View sheet', () => {
 });
 
 describe('keyboard shortcuts', () => {
-  it('1 / 2 / 3 flip translation / hanzi / pinyin', () => {
+  it.each([['1', 'hanzi'], ['2', 'hanzi-pinyin'], ['3', 'meaning'], ['4', 'pinyin-meaning']] as const)('%s applies %s repeatedly without toggling', (key, expected) => {
     render(<CardRevealToggle/>);
-    fireEvent.keyDown(window, { key: '1' });
-    expect(preferences.cardReveal).toBe('meaning');
-    fireEvent.keyDown(window, { key: '3' });
-    expect(preferences.cardReveal).toBe('pinyin-meaning');
-    fireEvent.keyDown(window, { key: '1' });
-    expect(preferences.cardReveal).toBe('pinyin');
+    fireEvent.keyDown(window, { key });
+    expect(preferences.cardReveal).toBe(expected);
+    fireEvent.keyDown(window, { key });
+    expect(preferences.cardReveal).toBe(expected);
   });
 
-  it('4 / 5 jump to identifying prompts, 6 no longer creates pinyin only, 0 shows all', () => {
-    render(<CardRevealToggle/>);
-    fireEvent.keyDown(window, { key: '4' });
-    expect(preferences.cardReveal).toBe('pinyin-meaning');
-    fireEvent.keyDown(window, { key: '5' });
-    expect(preferences.cardReveal).toBe('hanzi-pinyin');
-    fireEvent.keyDown(window, { key: '6' });
-    expect(preferences.cardReveal).toBe('hanzi-pinyin');
+  it('0 uses the same complete View reset as the button', () => {
+    preferences.cardReveal = 'meaning';
+    preferences.gridHints = false;
+    preferences.rememberCardReveals = true;
+    const sort = { value: 'random' as const, onChange: vi.fn(), onReshuffle: vi.fn() };
+    render(<CardRevealToggle sort={sort}/>);
     fireEvent.keyDown(window, { key: '0' });
     expect(preferences.cardReveal).toBe('all');
+    expect(preferences.gridHints).toBe(true);
+    expect(preferences.rememberCardReveals).toBe(false);
+    expect(sort.onChange).toHaveBeenCalledWith('rank');
+  });
+
+  it('leaves unassigned and modified keys alone', () => {
+    render(<CardRevealToggle/>);
+    fireEvent.keyDown(window, { key: '5' });
+    fireEvent.keyDown(window, { key: '6' });
+    for (const modifier of ['ctrlKey', 'altKey', 'metaKey', 'shiftKey', 'isComposing']) fireEvent.keyDown(window, { key: '1', [modifier]: true });
+    expect(setPreferences).not.toHaveBeenCalled();
+  });
+
+  it.each(['input', 'textarea', 'select', 'editor', 'textbox', 'searchbox'])('does not change View while %s is focused', kind => {
+    render(<CardRevealToggle/>);
+    const editor = document.createElement(['editor', 'textbox', 'searchbox'].includes(kind) ? 'div' : kind);
+    editor.tabIndex = 0;
+    if (kind === 'editor') editor.setAttribute('contenteditable', 'true');
+    if (kind === 'textbox' || kind === 'searchbox') editor.setAttribute('role', kind);
+    const child = document.createElement('span');
+    editor.append(child);
+    document.body.append(editor);
+    editor.focus();
+    for (const key of ['0', '1', '2', '3', '4']) {
+      fireEvent.keyDown(child, { key });
+      fireEvent.keyDown(window, { key });
+    }
+    expect(setPreferences).not.toHaveBeenCalled();
+    editor.remove();
+  });
+
+  it.each(['dialog', 'alertdialog', 'tooltip', 'quick card'])('blocks every preset while a %s is open even with grid focus', kind => {
+    render(<CardRevealToggle/>);
+    const card = document.createElement('div');
+    if (kind === 'quick card') card.className = 'lesson-hint-card';
+    else card.setAttribute('role', kind);
+    document.body.append(card);
+    for (const key of ['0', '1', '2', '3', '4']) fireEvent.keyDown(window, { key });
+    expect(setPreferences).not.toHaveBeenCalled();
+    card.remove();
+    fireEvent.keyDown(window, { key: '1' });
+    expect(preferences.cardReveal).toBe('hanzi');
+  });
+
+  it('ignores closed, hidden cards and already handled key events', () => {
+    render(<CardRevealToggle/>);
+    const card = document.createElement('div');
+    card.setAttribute('role', 'dialog');
+    card.setAttribute('data-state', 'closed');
+    document.body.append(card);
+    const event = new KeyboardEvent('keydown', { key: '1', cancelable: true });
+    event.preventDefault();
+    window.dispatchEvent(event);
+    expect(setPreferences).not.toHaveBeenCalled();
+    fireEvent.keyDown(window, { key: '2' });
+    expect(preferences.cardReveal).toBe('hanzi-pinyin');
+    card.remove();
   });
 });
 
