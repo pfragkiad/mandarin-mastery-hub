@@ -3555,13 +3555,11 @@ html:root .practice-intro .practice-meaning:has(> .practice-hanzi) > .practice-h
 .pinyin-tone-button:is(.tone-1, .tone-2, .tone-3, .tone-4):not(.is-unrecorded):hover, .pinyin-tone-button:is(.tone-1, .tone-2, .tone-3, .tone-4):not(.is-unrecorded):focus-visible { border-color: var(--tone-ink); color: var(--tone-ink); }
 .pinyin-tone-button:is(.tone-1, .tone-2, .tone-3, .tone-4):not(.is-unrecorded).is-current { border-color: var(--tone-ink); color: var(--tone-ink); background: color-mix(in oklch, var(--tone-ink) 14%, transparent); }
 /* Unrecorded tone (neutral): selectable for its characters, never played; grey instead of the accent. */
-/* Its dashed border is drawn by an SVG mask (4px dashes, 5px gaps) instead of
-   border-style: dashed, whose tight browser dashes barely read as dashed. The real border
-   stays transparent so the tile keeps its size; the mask's colour follows --dash-ink. */
+/* Draw the dashed outline at the tile's actual size: stretching an SVG mask scales
+   horizontal and vertical strokes differently, making the bottom edge look thinner.
+   The real border stays transparent so selection never changes the tile's size. */
 .pinyin-tone-button.is-unrecorded { --dash-ink: color-mix(in oklab, var(--muted-foreground) 75%, transparent); position: relative; color: var(--muted-foreground); border-color: transparent; }
-.pinyin-tone-button.is-unrecorded::before { content: ''; position: absolute; inset: -1px; border-radius: inherit; background: var(--dash-ink); pointer-events: none;
-  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100%25' height='100%25'%3E%3Crect width='100%25' height='100%25' rx='7' ry='7' fill='none' stroke='black' stroke-width='2' stroke-dasharray='4 5'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
-  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100%25' height='100%25'%3E%3Crect width='100%25' height='100%25' rx='7' ry='7' fill='none' stroke='black' stroke-width='2' stroke-dasharray='4 5'/%3E%3C/svg%3E") center / 100% 100% no-repeat; }
+.pinyin-tone-button.is-unrecorded::before { content: ''; position: absolute; inset: -1px; border: 1px dashed var(--dash-ink); border-radius: inherit; pointer-events: none; }
 .pinyin-tone-button.is-unrecorded:hover, .pinyin-tone-button.is-unrecorded:focus-visible { --dash-ink: var(--muted-foreground); border-color: transparent; color: var(--foreground); }
 .pinyin-tone-button.is-unrecorded.is-current { --dash-ink: var(--foreground); border-color: transparent; color: var(--foreground); background: var(--muted); }
 /* The stamp is pinned to the tile's own top-right corner: left is reset explicitly and the
