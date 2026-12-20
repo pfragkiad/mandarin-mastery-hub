@@ -64,12 +64,16 @@ export function primaryReadingMeaning(glyph: string, pinyin: string, meaning: st
 
 /** Card translation uses the displayed reading's reviewed meaning when available; source
  * definitions remain intact and character-wide Unihan text belongs in All readings.
- * Owner rule (2026-12-14): a Radicals or Components record never inherits the same-glyph
- * character's reviewed dictionary meaning — radical 几 keeps its own "small table", never
- * "how many" — unless that record has no translation of its own. `kind` is the record's
+ * Distinct Radicals/Components definitions never inherit another record's dictionary
+ * meaning — radical 几 keeps "small table", never "how many". Exact lexical Components
+ * may resolve their own reviewed source tuple; character-wide Unihan is popup-only. `kind` is the record's
  * section (singular or plural); it defaults to Characters. */
 export function cardMeaning(glyph: string, pinyin: string, meaning: string, kind = 'Characters'): string {
-  const ownOnly = !/^Characters?$/.test(kind) && meaning.trim() !== '';
+  // Exact lexical Components may share the reviewed source tuple: this resolves their
+  // original Unihan overview to the primary reading, not a different record's meaning.
+  // Distinct component definitions and radical-family translations remain own-only.
+  const reviewedComponent = /^Components?$/.test(kind) && cardReadingSplit(glyph, pinyin, meaning) !== null;
+  const ownOnly = !/^Characters?$/.test(kind) && !reviewedComponent && meaning.trim() !== '';
   // A reviewed definition must also reach the lead card when the imported English
   // was empty (e.g. 箢); additional readings still live in the existing popup.
   const missingMeaning = meaning === '' ? cardReadingSplit(glyph, pinyin, meaning)?.[0]?.meaning : undefined;

@@ -23,11 +23,11 @@ describe('radicals and components keep their own translation', () => {
     expect(glyphMeaning('Characters', '几', character.pinyin, character.meaning)).toMatch(/^how many/);
   });
 
-  it('radical 大 and component 上 lead with their own recorded text', () => {
+  it('radical 大 keeps its own text and lexical component 上 uses its reviewed reading', () => {
     const big = entry('Radicals', '大');
     expect(glyphLead('Radicals', '大', big.pinyin, big.meaning).full).toBe('big, great, vast, large, high');
     const up = entry('Components', '上');
-    expect(glyphLead('Components', '上', up.pinyin, up.meaning).full).toBe('top; superior, highest; go up, send up');
+    expect(glyphLead('Components', '上', up.pinyin, up.meaning).full).toMatch(/^\(bound form\) up; upper; above/);
   });
 
   it('no radical with a translation of its own shows other text', () => {
@@ -45,6 +45,18 @@ describe('radicals and components keep their own translation', () => {
     expect(glyphLead('Components', '一', one.pinyin, one.meaning)).toEqual({
       lead: 'one', more: 2, full: 'one; a, an; alone',
     });
+  });
+
+  it('component 占 shows its reviewed primary meaning, not its original Unihan overview', () => {
+    const component = entry('Components', '占');
+    expect(catalog.components.find(row => row[0] === '占')?.[2]).toBe('divine; observe; versify');
+    expect(glyphLead('Components', '占', component.pinyin, component.meaning).lead).toBe('to take possession of; to occupy; to take up');
+    expect(glyphMeaning('Components', '占', component.pinyin, component.meaning)).not.toContain('versify');
+    expect(catalog.readingMeanings['占']?.combined).toBe('divine; observe; versify');
+  });
+
+  it('does not replace a distinct or changed component definition with lexical review', () => {
+    expect(glyphMeaning('Components', '占', 'zhàn', 'component-specific description')).toBe('component-specific description');
   });
 
   it('a component form with its own translation shows it; one without keeps its family\'s', () => {
