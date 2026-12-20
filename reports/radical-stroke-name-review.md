@@ -1,5 +1,13 @@
 # Exact radical-form stroke-name review
 
+The follow-up [complete radical-variant audit](radical-variant-audit.md) now
+covers all 68 variants, with a bound decision for each. It corrects four additional
+labels in ⻗ to 点 and source-validates the unchanged sequences for 歺, 牜 and 訁.
+Together the two passes correct four forms / ten label positions, besides the
+earlier owner-reviewed 辶 change. Three variant sequences remain derived and three
+exact outlines are unavailable; the complete audit lists these explicitly.
+The nine-case findings and prior verification below describe the first pass.
+
 This review covers the nine flagged exact radical forms and the already reviewed
 辶 change. It checks standalone names and geometry, independently of parent
 character frequency. Parent occurrence totals in the supplied report were review

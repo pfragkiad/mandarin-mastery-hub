@@ -177,3 +177,41 @@ three declared PDF/archive packages are missing from the installed tree and npm
 lockfile, and installed Rolldown 1.2.1 differs from npm's locked 1.4.0. No package
 declarations, lockfiles or existing versions were changed. The audit records these
 limits; no complete-app or production-build pass is claimed for this revision.
+
+## Complete radical-variant pass: 2026-12-20
+
+All 68 family-qualified radical variants now have explicit source-priority
+decisions; all 303 selections are inventoried. The audit scans all 9,574 enrichment
+files, retains 3,763 exact-glyph occurrences after current tree/raw geometry and
+name-count gates, and separates 78 other-family 阝 occurrences. These bindings do
+not independently certify the inferred occurrence mappings.
+
+This pass changes only four labels in ⻗ (横 → 点 at strokes 5–8) and validates
+the unchanged exact-form sequences of 歺, 牜 and 訁, replacing derived status with
+source-reviewed status. Exact identities/counts and protected source/baseline/
+character-supplement bytes are unchanged. Three variant sequences remain derived;
+three exact outlines remain unavailable. Every drawn path in all 65 available
+variant outlines also passes the shared basic fallback with source names absent.
+
+Executed checks:
+
+- `python scripts/check-stroke-name-delivery.py --verify-raw`: **13/13 commands
+  pass**, including native regeneration, the complete variant audit, original
+  website snapshots, pinned reference checks and the additional archived PDF.
+  The suites contain **31 Python tests and 9 Node tests**. The second additional
+  PDF was unavailable with HTTP 504 and is explicitly not claimed as archived.
+- The eight focused stroke/geometry/Practice-mode suites: **74/74 tests pass**;
+  machine result is `.stroke-verification.local/radical-variant-core.json`.
+- `git diff --check` passes. Independent data comparison confirms the only name
+  differences from the previous delivery are those four positions; exactly three
+  form statuses change from derived to recorded/source-reviewed.
+- Required `python scripts/import-character-meaning-normalizations.py --check`
+  passes after refreshing its stale generated association-audit dispositions
+  against the repository's existing contextual script-pair notes. The runtime
+  meaning sidecar is byte-for-byte unchanged; no meaning reviews were added.
+
+Only the data-focused checks required by this change were repeated. The earlier
+integration/build limitations above still apply; no current whole-app pass is
+claimed. The [full variant audit](radical-variant-audit.md),
+[source inputs](../importer/data/stroke-names/radical-form-review/README.md) and
+[frontend handover](stroke-names-frontend-handover.md) contain the delivery scope.

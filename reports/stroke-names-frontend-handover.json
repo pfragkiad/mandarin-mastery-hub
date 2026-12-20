@@ -51,13 +51,14 @@
     },
     {
       "path": "public/data/radical-strokes.json",
-      "sha256": "348100b01e6b1fbc214b0aeda4c5f45474b7f2c6aae360c9afaf3b3d818e1779",
-      "bytes": 876100,
+      "sha256": "d2a46841506d819c9e3c96bdfab2af04fa7b421507a031e6e6f09fc84fd9ed8a",
+      "bytes": 893028,
       "hashBasis": "UTF-8 generated JSON with LF line endings"
     }
   ],
   "nativeRadicalReview": {
     "audit": "reports/radical-stroke-name-review.md",
+    "variantAudit": "reports/radical-variant-audit.md",
     "corrections": [
       {
         "family": 90,
@@ -68,7 +69,8 @@
           "提",
           "竖"
         ],
-        "geometrySha256": "c7541c9f0618a7475aafe0637a91483b72068ce413778d1552d2a8e63e86ffdd"
+        "geometrySha256": "c7541c9f0618a7475aafe0637a91483b72068ce413778d1552d2a8e63e86ffdd",
+        "kind": "correction"
       },
       {
         "family": 187,
@@ -86,7 +88,8 @@
           "点",
           "点"
         ],
-        "geometrySha256": "d9b234ce1800107c5fff562dc865783cc53877c18dcefbf888e9cbb0ae638d59"
+        "geometrySha256": "d9b234ce1800107c5fff562dc865783cc53877c18dcefbf888e9cbb0ae638d59",
+        "kind": "correction"
       },
       {
         "family": 14,
@@ -96,7 +99,70 @@
           "点",
           "横钩"
         ],
-        "geometrySha256": "9b7860b3fcbc82bfad5963d5f55ba1ac3ec4fbfc689db7e02a128c9de20b9033"
+        "geometrySha256": "9b7860b3fcbc82bfad5963d5f55ba1ac3ec4fbfc689db7e02a128c9de20b9033",
+        "kind": "correction"
+      },
+      {
+        "family": 173,
+        "formKey": "173-1",
+        "glyph": "⻗",
+        "names": [
+          "横",
+          "点",
+          "横钩",
+          "竖",
+          "点",
+          "点",
+          "点",
+          "点"
+        ],
+        "geometrySha256": "0e7de1db12b069fe43fee5e29032f9ed09bc56d111c90124e474815deed7c538",
+        "kind": "correction"
+      }
+    ],
+    "validations": [
+      {
+        "family": 78,
+        "formKey": "78-1",
+        "glyph": "歺",
+        "names": [
+          "竖",
+          "横",
+          "撇",
+          "横撇",
+          "点"
+        ],
+        "geometrySha256": "0d4113a32f2d40f431037b9309d8b106e03d3e12e87d3002d702b83378a0a815",
+        "kind": "source-validation"
+      },
+      {
+        "family": 93,
+        "formKey": "93-2",
+        "glyph": "牜",
+        "names": [
+          "撇",
+          "横",
+          "竖",
+          "提"
+        ],
+        "geometrySha256": "13fc6b90b7a7820712d8b47b95cd0562acd327d5fe6f16e3b0a47ea6e2b860c4",
+        "kind": "source-validation"
+      },
+      {
+        "family": 149,
+        "formKey": "149-2",
+        "glyph": "訁",
+        "names": [
+          "点",
+          "横",
+          "横",
+          "横",
+          "竖",
+          "横折",
+          "横"
+        ],
+        "geometrySha256": "c0478fe0ebcc34e52c42c78bc50a1da04bbcec59334ba52aea871907ebf3ba35",
+        "kind": "source-validation"
       }
     ],
     "parentNamesChanged": false,

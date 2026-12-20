@@ -1,0 +1,1054 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-20",
+  "scope": "All 68 family-qualified radical variants. Ordinary component-only records are deferred. Source retention does not certify every name or a parent mapping.",
+  "ownerApprovalsCreated": 0,
+  "entries": [
+    {
+      "family": 5,
+      "formKey": "5-1",
+      "glyph": "乚",
+      "expectedNames": [
+        "竖弯钩"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "A hooked source stroke may lose its hook or become a different stroke in a parent. The occurrences in chi/ruler and lou/narrow are contextual or mapping leads; they do not rename the standalone hook.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 5,
+      "formKey": "5-2",
+      "glyph": "乛",
+      "expectedNames": [
+        "横钩"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Horizontal hook, left-falling turn and folded hook are distinct source conventions or contextual shapes. Retain the exact source hook; no universal compound-stroke alias is introduced.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 9,
+      "formKey": "9-1",
+      "glyph": "亻",
+      "expectedNames": [
+        "撇",
+        "竖"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Three mapped occurrences instead select a horizontal after the left-falling stroke. Their tree/hash bindings pass, but that does not verify component identification or stroke alignment. Retain the exact two-stroke person form.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cnchar-order 3.2.6"
+    },
+    {
+      "family": 13,
+      "formKey": "13-1",
+      "glyph": "⺆",
+      "expectedNames": [
+        "竖撇",
+        "横折钩"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "No exact mapped parent occurrence was found. Retain the original exact-form source; the existing supplementary outline is recorded for this same code point.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 15,
+      "formKey": "15-1",
+      "glyph": "⺀",
+      "expectedNames": [
+        "点",
+        "点"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Retain the original exact-form recording. All currently comparable bound parent occurrences agree; this is a compatibility result, not independent source certification or owner approval.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 18,
+      "formKey": "18-1",
+      "glyph": "刂",
+      "expectedNames": [
+        "竖",
+        "竖钩"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "The nonmatching occurrences include altered old shapes and mappings in shuai/shi/ban/bian. A matched count does not establish that the group is the standalone knife form.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 18,
+      "formKey": "18-2",
+      "glyph": "⺈",
+      "expectedNames": [
+        "撇",
+        "横钩"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Parent references use both horizontal hook and horizontal-left-falling terminology. Retain the exact original hook; no count of parents or name length decides the subtype.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 25,
+      "formKey": "25-1",
+      "glyph": "⺊",
+      "expectedNames": [
+        "竖",
+        "横"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Retain the original exact-form recording. All currently comparable bound parent occurrences agree; this is a compatibility result, not independent source certification or owner approval.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 26,
+      "formKey": "26-1",
+      "glyph": "㔾",
+      "expectedNames": [
+        "横折钩",
+        "竖弯钩"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Retain the original exact-form recording. All currently comparable bound parent occurrences agree; this is a compatibility result, not independent source certification or owner approval.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 27,
+      "formKey": "27-1",
+      "glyph": "⺁",
+      "expectedNames": [
+        "撇",
+        "竖撇"
+      ],
+      "decision": "retain-recorded-names-outline-unavailable",
+      "note": "Recorded names exist, but no exact standalone outline is installed. Keep the missing-outline state and do not substitute the cliff heading or another character.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 39,
+      "formKey": "39-1",
+      "glyph": "孑",
+      "expectedNames": [
+        "横撇 / 横钩",
+        "竖钩",
+        "提"
+      ],
+      "decision": "retain-recorded-alternatives",
+      "note": "The native record already carries accepted horizontal-left-falling / horizontal-hook alternatives. Retain both and the ambiguous status; no parent comparison establishes a single choice.",
+      "expectedStatus": "ambiguous",
+      "expectedSource": "cnchar-order 3.2.6"
+    },
+    {
+      "family": 42,
+      "formKey": "42-1",
+      "glyph": "⺌",
+      "expectedNames": [
+        "竖",
+        "点",
+        "撇"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Retain the original exact-form recording. All currently comparable bound parent occurrences agree; this is a compatibility result, not independent source certification or owner approval.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 42,
+      "formKey": "42-2",
+      "glyph": "⺍",
+      "expectedNames": [
+        "点",
+        "点",
+        "撇"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Retain the original exact-form recording. All currently comparable bound parent occurrences agree; this is a compatibility result, not independent source certification or owner approval.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 43,
+      "formKey": "43-1",
+      "glyph": "尣",
+      "expectedNames": [
+        "撇",
+        "点",
+        "竖撇",
+        "竖弯钩"
+      ],
+      "decision": "retain-derived-unverified",
+      "note": "Exact-form references use the broader left-falling name for stroke three, while the original derived record uses vertical-left-falling. This does not independently validate the finer subtype. Keep derived status.",
+      "expectedStatus": "derived",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 47,
+      "formKey": "47-1",
+      "glyph": "川",
+      "expectedNames": [
+        "撇",
+        "竖",
+        "竖"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Some parent occurrences change the final vertical to a hooked bend. Retain the exact standalone three-stroke sequence.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cnchar-order 3.2.6"
+    },
+    {
+      "family": 49,
+      "formKey": "49-1",
+      "glyph": "巳",
+      "expectedNames": [
+        "横折",
+        "横",
+        "竖弯钩"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "The min/people occurrence selects a rising vertical turn instead of the standalone curved hook. This is contextual comparison evidence, not a standalone correction.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cnchar-order 3.2.6"
+    },
+    {
+      "family": 58,
+      "formKey": "58-1",
+      "glyph": "彑",
+      "expectedNames": [
+        "竖折",
+        "横折",
+        "横"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Parent tables use slanted turns and different names for the two compound strokes. The standalone original fold sequence remains source-scoped; no universal name replacement follows.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder",
+      "references": [
+        {
+          "source": "Exact U+5F51 dictionary entry, differing compound terminology",
+          "url": "https://gushiju.net/zidian/%E5%BD%91",
+          "scope": "Records slanted-fold / horizontal-left-falling-or-hook / horizontal. This is a naming convention comparison; it does not select a universal label over the original native recording."
+        }
+      ]
+    },
+    {
+      "family": 61,
+      "formKey": "61-1",
+      "glyph": "忄",
+      "expectedNames": [
+        "点",
+        "点",
+        "竖"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Retain the original exact-form recording. All currently comparable bound parent occurrences agree; this is a compatibility result, not independent source certification or owner approval.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 61,
+      "formKey": "61-2",
+      "glyph": "⺗",
+      "expectedNames": [
+        "竖钩",
+        "撇",
+        "点",
+        "点"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "All four named parents use a dot at stroke two, while the exact standalone recorded outline falls left and the original source names it left-falling. Retain the original; parent compression does not establish an error.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 64,
+      "formKey": "64-1",
+      "glyph": "扌",
+      "expectedNames": [
+        "横",
+        "竖钩",
+        "提"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "The nonmatching mappings are in contextual forms in ju, wo and cai. Preserve the standalone hand-side form rather than transferring their transformed or suspect labels.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 66,
+      "formKey": "66-1",
+      "glyph": "攵",
+      "expectedNames": [
+        "撇",
+        "横",
+        "撇",
+        "捺"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "The qi/open mapping selects a mouth-like sequence instead of the expected strike component. Binding checks establish the data version, not semantic correctness of those indices. Flag mapping review only.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cnchar-order 3.2.6"
+    },
+    {
+      "family": 71,
+      "formKey": "71-1",
+      "glyph": "旡",
+      "expectedNames": [
+        "横",
+        "竖折",
+        "竖撇",
+        "竖弯钩"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "The ji/already parent uses broader slanted-turn and left-falling names. Retain the exact standalone source subtypes; longer names are not validation.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 78,
+      "formKey": "78-1",
+      "glyph": "歺",
+      "expectedNames": [
+        "竖",
+        "横",
+        "撇",
+        "横撇",
+        "点"
+      ],
+      "decision": "source-validation",
+      "note": "Validate the existing derived sequence against explicit exact-form names. Retain its recorded 横撇, which is included in the references' accepted alternatives. No label changes and no choice by name length.",
+      "expectedStatus": "recorded",
+      "expectedSource": "Published exact-form stroke reference review"
+    },
+    {
+      "family": 80,
+      "formKey": "80-1",
+      "glyph": "母",
+      "expectedNames": [
+        "竖弯",
+        "横折钩",
+        "点",
+        "横",
+        "点"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Parent sources vary in both first-stroke subtype and the position of the final horizontal/dot. The current standalone Hanzi Writer sequence remains the binding; no cross-regional reorder is applied.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cnchar-order 3.2.6"
+    },
+    {
+      "family": 83,
+      "formKey": "83-1",
+      "glyph": "民",
+      "expectedNames": [
+        "横折",
+        "横",
+        "竖提",
+        "横",
+        "斜钩"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Retain the original exact-form recording. All currently comparable bound parent occurrences agree; this is a compatibility result, not independent source certification or owner approval.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cnchar-order 3.2.6"
+    },
+    {
+      "family": 85,
+      "formKey": "85-1",
+      "glyph": "氵",
+      "expectedNames": [
+        "点",
+        "点",
+        "提"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Retain the original exact-form recording. All currently comparable bound parent occurrences agree; this is a compatibility result, not independent source certification or owner approval.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 85,
+      "formKey": "85-2",
+      "glyph": "氺",
+      "expectedNames": [
+        "竖钩",
+        "点",
+        "提",
+        "撇",
+        "点"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Some parent forms finish with a right-falling sweep rather than a dot. Keep the exact standalone dot, with no global dot/sweep alias.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 86,
+      "formKey": "86-1",
+      "glyph": "灬",
+      "expectedNames": [
+        "点",
+        "点",
+        "点",
+        "点"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Retain the original exact-form recording. All currently comparable bound parent occurrences agree; this is a compatibility result, not independent source certification or owner approval.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 87,
+      "formKey": "87-1",
+      "glyph": "爫",
+      "expectedNames": [
+        "撇",
+        "点",
+        "点",
+        "撇"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Retain the original exact-form recording. All currently comparable bound parent occurrences agree; this is a compatibility result, not independent source certification or owner approval.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 90,
+      "formKey": "90-1",
+      "glyph": "丬",
+      "expectedNames": [
+        "点",
+        "提",
+        "竖"
+      ],
+      "decision": "source-correction",
+      "note": "Both exact-form name sequences agree with the order of the existing three standalone Hanzi Writer paths. No full-character vote is used.",
+      "expectedStatus": "recorded",
+      "expectedSource": "Published exact-form stroke reference review"
+    },
+    {
+      "family": 93,
+      "formKey": "93-1",
+      "glyph": "⺧",
+      "expectedNames": [
+        "撇",
+        "横",
+        "竖",
+        "横"
+      ],
+      "decision": "retain-recorded-names-outline-unavailable",
+      "note": "Recorded exact-form names exist, but no exact standalone outline is installed. Do not substitute cow or borrow parent geometry.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 93,
+      "formKey": "93-2",
+      "glyph": "牜",
+      "expectedNames": [
+        "撇",
+        "横",
+        "竖",
+        "提"
+      ],
+      "decision": "source-validation",
+      "note": "An exact-form entry explicitly names all four strokes. This validates the previously extracted sequence without using 物's prefix or transferring 牛's final horizontal. The existing exact U+725C supplementary outline is retained.",
+      "expectedStatus": "recorded",
+      "expectedSource": "Published exact-form stroke reference review"
+    },
+    {
+      "family": 94,
+      "formKey": "94-1",
+      "glyph": "犭",
+      "expectedNames": [
+        "撇",
+        "弯钩",
+        "撇"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "The zhi/beast comparison reorders or misidentifies the three strokes. It does not authorize changing the recorded standalone dog-side form.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 96,
+      "formKey": "96-1",
+      "glyph": "王",
+      "expectedNames": [
+        "横",
+        "横",
+        "竖",
+        "横"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "The final horizontal becomes a rise in many jade-side occurrences. This is a known contextual change; do not rename the standalone king-shaped form or assign a jade identity from shape.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cnchar-order 3.2.6"
+    },
+    {
+      "family": 103,
+      "formKey": "103-1",
+      "glyph": "⺪",
+      "expectedNames": [
+        "横钩",
+        "竖",
+        "横",
+        "竖",
+        "提"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "No exact mapped parent comparison. The Ministry entry for pi explicitly describes its left-side form as hook plus stop with a rising lower horizontal; retain the recorded component sequence and its existing separately reviewed outline link.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 113,
+      "formKey": "113-1",
+      "glyph": "礻",
+      "expectedNames": [
+        "点",
+        "横撇",
+        "竖",
+        "点"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Retain the original exact-form recording. All currently comparable bound parent occurrences agree; this is a compatibility result, not independent source certification or owner approval.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 118,
+      "formKey": "118-1",
+      "glyph": "⺮",
+      "expectedNames": [
+        "撇",
+        "横",
+        "点",
+        "撇",
+        "横",
+        "点"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Retain the original exact-form recording. All currently comparable bound parent occurrences agree; this is a compatibility result, not independent source certification or owner approval.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 120,
+      "formKey": "120-1",
+      "glyph": "纟",
+      "expectedNames": [
+        "撇折",
+        "撇折",
+        "提"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Retain the original exact-form recording. All currently comparable bound parent occurrences agree; this is a compatibility result, not independent source certification or owner approval.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 120,
+      "formKey": "120-2",
+      "glyph": "糹",
+      "expectedNames": [
+        "撇折",
+        "撇折",
+        "点",
+        "点",
+        "点",
+        "点"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "One repeated-group mapping in luan selects a different component sequence. It is a mapping lead; the other exact occurrences agree. No whole-character or mapping edit is made.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 122,
+      "formKey": "122-1",
+      "glyph": "⺴",
+      "expectedNames": [
+        "点",
+        "横撇",
+        "撇",
+        "横斜钩"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Retain the separately recorded reviewed link to rong, including its provenance and compound-stroke convention. No new parent-to-component inheritance is introduced.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cnchar-order 3.2.6 · recorded for 冗"
+    },
+    {
+      "family": 122,
+      "formKey": "122-2",
+      "glyph": "罓",
+      "expectedNames": [
+        "竖",
+        "横折钩",
+        "撇",
+        "点"
+      ],
+      "decision": "retain-derived-unverified",
+      "note": "Published exact-form entries use folded horizontal terminology, while the original extracted record includes a hook. The reference does not validate the hook subtype or the editorial extraction. Keep derived status.",
+      "expectedStatus": "derived",
+      "expectedSource": "cnchar-order 3.2.6"
+    },
+    {
+      "family": 122,
+      "formKey": "122-3",
+      "glyph": "罒",
+      "expectedNames": [
+        "竖",
+        "横折",
+        "竖",
+        "竖",
+        "横"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Retain the original exact-form recording. All currently comparable bound parent occurrences agree; this is a compatibility result, not independent source certification or owner approval.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 122,
+      "formKey": "122-4",
+      "glyph": "⺳",
+      "expectedNames": [
+        "点",
+        "横钩",
+        "撇",
+        "提捺"
+      ],
+      "decision": "retain-derived-unverified",
+      "note": "The original derived rising-sweep label is not independently validated. References to U+34C1 and parent prefixes do not establish this exact code point and writing style. Keep derived status and the basic fallback.",
+      "expectedStatus": "derived",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 123,
+      "formKey": "123-1",
+      "glyph": "⺶",
+      "expectedNames": [
+        "点",
+        "撇",
+        "横",
+        "横",
+        "横",
+        "撇"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "No exact mapped parent comparison; retain the original exact-form sequence and the installed supplementary outline. Do not copy the standalone sheep order.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 123,
+      "formKey": "123-2",
+      "glyph": "⺷",
+      "expectedNames": [
+        "点",
+        "撇",
+        "横",
+        "横",
+        "竖",
+        "横"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "No exact mapped parent comparison; retain this separately recorded sheep-top form, including its final horizontal. Do not replace it with another sheep form.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 123,
+      "formKey": "123-3",
+      "glyph": "羋",
+      "expectedNames": [
+        "竖",
+        "横",
+        "竖",
+        "竖",
+        "横",
+        "横",
+        "横",
+        "竖"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "The seven-stroke mapped occurrence in mi is not the eight-stroke exact form. Reject that comparison by count; retain the native eight-stroke record.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cnchar-order 3.2.6"
+    },
+    {
+      "family": 125,
+      "formKey": "125-1",
+      "glyph": "耂",
+      "expectedNames": [
+        "横",
+        "竖",
+        "横",
+        "撇"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Retain the original exact-form recording. All currently comparable bound parent occurrences agree; this is a compatibility result, not independent source certification or owner approval.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 129,
+      "formKey": "129-1",
+      "glyph": "肀",
+      "expectedNames": [
+        "横折",
+        "横",
+        "横",
+        "竖"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Retain the original exact-form recording. All currently comparable bound parent occurrences agree; this is a compatibility result, not independent source certification or owner approval.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cnchar-order 3.2.6"
+    },
+    {
+      "family": 130,
+      "formKey": "130-1",
+      "glyph": "⺼",
+      "expectedNames": [
+        "竖",
+        "横折钩",
+        "横",
+        "横"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Both vertical-first and left-falling-first parent shapes occur. Retain the exact standalone vertical-first source and do not substitute moon or infer subtype from frequency.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 140,
+      "formKey": "140-1",
+      "glyph": "艹",
+      "expectedNames": [
+        "横",
+        "竖",
+        "竖"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "One hui/plants occurrence labels a left-falling second stroke. Preserve the standalone three-stroke form; keep four-stroke grass separate.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 140,
+      "formKey": "140-2",
+      "glyph": "⺿",
+      "expectedNames": [
+        "竖",
+        "横",
+        "横",
+        "撇"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "No exact mapped parent comparison. This is a separately recorded four-stroke grass form; never replace it with the more frequent three-stroke form.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 141,
+      "formKey": "141-1",
+      "glyph": "虎",
+      "expectedNames": [
+        "竖",
+        "横",
+        "横钩",
+        "撇",
+        "横",
+        "竖弯钩",
+        "撇",
+        "横斜钩"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Parent sources differ over hook/left-falling terminology and the final hook subtype. Retain the exact source sequence; parent distributions do not validate one global compound name.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cnchar-order 3.2.6"
+    },
+    {
+      "family": 145,
+      "formKey": "145-1",
+      "glyph": "衤",
+      "expectedNames": [
+        "点",
+        "横撇",
+        "竖",
+        "撇",
+        "点"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Retain the original exact-form recording. All currently comparable bound parent occurrences agree; this is a compatibility result, not independent source certification or owner approval.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 146,
+      "formKey": "146-1",
+      "glyph": "覀",
+      "expectedNames": [
+        "横",
+        "竖",
+        "横折",
+        "竖",
+        "竖",
+        "横"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Retain the original exact-form recording. All currently comparable bound parent occurrences agree; this is a compatibility result, not independent source certification or owner approval.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 146,
+      "formKey": "146-2",
+      "glyph": "西",
+      "expectedNames": [
+        "横",
+        "竖",
+        "横折",
+        "撇",
+        "竖弯",
+        "横"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "The shape can change to vertical inner strokes in enclosing parent components. Keep the exact standalone west sequence; the distinct cover form has its own record.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cnchar-order 3.2.6"
+    },
+    {
+      "family": 148,
+      "formKey": "148-1",
+      "glyph": "𧢲",
+      "expectedNames": [],
+      "decision": "hold-missing-sequence-and-count-conflict",
+      "note": "No recorded names or installed exact outline. Exact U+278B2 dictionary references report eight strokes, against seven in the supplied family input. Keep this identity/count conflict explicit; do not copy seven-stroke angle names or geometry.",
+      "expectedStatus": "unrecorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 149,
+      "formKey": "149-1",
+      "glyph": "讠",
+      "expectedNames": [
+        "点",
+        "横折提"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Retain the original exact-form recording. All currently comparable bound parent occurrences agree; this is a compatibility result, not independent source certification or owner approval.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 149,
+      "formKey": "149-2",
+      "glyph": "訁",
+      "expectedNames": [
+        "点",
+        "横",
+        "横",
+        "横",
+        "竖",
+        "横折",
+        "横"
+      ],
+      "decision": "source-validation",
+      "note": "Explicit exact-form names validate the previously editorial 言-to-訁 naming link without borrowing 言's identity, reading or outline. The seven labels are unchanged.",
+      "expectedStatus": "recorded",
+      "expectedSource": "Published exact-form stroke reference review"
+    },
+    {
+      "family": 157,
+      "formKey": "157-1",
+      "glyph": "⻊",
+      "expectedNames": [
+        "竖",
+        "横折",
+        "横",
+        "竖",
+        "横",
+        "竖",
+        "提"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "No exact-code-point mapped parent comparison. Retain the existing explicitly reviewed U+27FB7 outline/identity link and source record; this audit adds no such links.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 162,
+      "formKey": "162-1",
+      "glyph": "辶",
+      "expectedNames": [
+        "点",
+        "横折折撇",
+        "捺"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Preserve the existing owner-reviewed sequence. Older source turn/rising-sweep conventions in parents remain scoped and do not roll it back.",
+      "expectedStatus": "recorded",
+      "expectedSource": "Standard stroke order · manually checked"
+    },
+    {
+      "family": 163,
+      "formKey": "163-1",
+      "glyph": "⻏",
+      "expectedNames": [
+        "横撇弯钩",
+        "竖"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "No exact-code-point parent comparison. Right-ear occurrences written as another code point are kept separate; the standalone source and exact supplementary outline retain priority.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 167,
+      "formKey": "167-1",
+      "glyph": "钅",
+      "expectedNames": [
+        "撇",
+        "横",
+        "横",
+        "横",
+        "竖提"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Retain the original exact-form recording. All currently comparable bound parent occurrences agree; this is a compatibility result, not independent source certification or owner approval.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cnchar-order 3.2.6"
+    },
+    {
+      "family": 167,
+      "formKey": "167-2",
+      "glyph": "釒",
+      "expectedNames": [
+        "撇",
+        "点",
+        "横",
+        "横",
+        "竖",
+        "点",
+        "撇",
+        "提"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Retain the original exact-form recording. All currently comparable bound parent occurrences agree; this is a compatibility result, not independent source certification or owner approval.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 170,
+      "formKey": "170-1",
+      "glyph": "阝",
+      "expectedNames": [
+        "横撇弯钩",
+        "竖"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Exclude occurrences that the shared contextual resolver assigns to the town/right-ear family. Remaining left-ear compound names still differ by source convention; retain the native exact form, without a global alias.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 173,
+      "formKey": "173-1",
+      "glyph": "⻗",
+      "expectedNames": [
+        "横",
+        "点",
+        "横钩",
+        "竖",
+        "点",
+        "点",
+        "点",
+        "点"
+      ],
+      "decision": "source-correction",
+      "note": "Replace the old typographic horizontal-bar classification for the four inner marks with the dots explicitly named in handwriting teaching references for this component. The existing exact-code-point AnimCJK outline and first four names are retained; no standalone 雨 sequence or parent names are copied.",
+      "expectedStatus": "recorded",
+      "expectedSource": "Published exact-form stroke reference review"
+    },
+    {
+      "family": 174,
+      "formKey": "174-1",
+      "glyph": "青",
+      "expectedNames": [
+        "横",
+        "横",
+        "竖",
+        "横",
+        "竖",
+        "横折钩",
+        "横",
+        "横"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Retain the original exact-form recording. All currently comparable bound parent occurrences agree; this is a compatibility result, not independent source certification or owner approval.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cnchar-order 3.2.6"
+    },
+    {
+      "family": 184,
+      "formKey": "184-1",
+      "glyph": "饣",
+      "expectedNames": [
+        "撇",
+        "横钩",
+        "竖提"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "All 41 compared parents use horizontal-left-falling, but published sources also explicitly accept horizontal-hook. Keep the recorded exact-form hook; the parent majority is not a correction.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    },
+    {
+      "family": 184,
+      "formKey": "184-2",
+      "glyph": "飠",
+      "expectedNames": [
+        "撇",
+        "点",
+        "点",
+        "横折",
+        "横",
+        "横",
+        "竖提",
+        "点"
+      ],
+      "decision": "retain-recorded-source",
+      "note": "Retain the original exact-form recording. All currently comparable bound parent occurrences agree; this is a compatibility result, not independent source certification or owner approval.",
+      "expectedStatus": "recorded",
+      "expectedSource": "cjklib · C-locale strokeorder"
+    }
+  ],
+  "references": [
+    {
+      "source": "Taiwan Ministry of Education, exact U+278B2 variant A03777-001-1",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=41296",
+      "glyphCodePoint": "U+278B2",
+      "strokeCount": 8,
+      "scope": "Exact variant identity and total count only; no complete compound stroke names."
+    },
+    {
+      "source": "Han Dian, exact U+278B2 entry",
+      "url": "https://zdic.net/hans/%F0%A7%A2%B2",
+      "glyphCodePoint": "U+278B2",
+      "strokeCount": 8,
+      "fiveClassOrder": "35253434",
+      "scope": "Eight broad stroke classes are not seven compound-stroke names and do not bind an absent outline."
+    }
+  ]
+}

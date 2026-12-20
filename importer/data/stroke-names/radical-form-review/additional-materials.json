@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "retrievedOn": "2026-12-20",
+  "resources": [
+    {
+      "id": "rain-component-teaching",
+      "path": "importer/data/stroke-names/radical-form-review/raw/rain-component-teaching.pdf",
+      "url": "https://wlwzyq.jyc.edu.cn/__local/C/C8/AD/3238AA932616D9A4E794EE78DD6_D62331A5_A23E96.pdf",
+      "bytes": 10632854,
+      "sha256": "ffcec097368ab1323d7c504ce39228c712f7bc5e7f6ec1fef30b5d5e319cb0a6",
+      "status": "downloaded",
+      "use": "Offline handwriting teaching reference; section rain-top, printed page 23 / PDF page 83."
+    },
+    {
+      "id": "handwriting-association-draft",
+      "url": "https://www.ttbz.org.cn/upload/file/20250414/6388021770571464436274889.pdf",
+      "status": "download-unavailable-http-504",
+      "use": "Indexed component-table naming facts transcribed in review.json; original PDF bytes not archived or claimed hashed. Draft, not national standard."
+    }
+  ]
+}

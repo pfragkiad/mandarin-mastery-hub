@@ -1,5 +1,11 @@
 # Stroke-name source research
 
+The [complete radical-variant audit](../../../reports/radical-variant-audit.md)
+and [exact review inputs](radical-form-review/README.md) cover all 68 variants,
+including source-based corrections/validations, retained contextual differences,
+missing outlines and the basic naming fallback. Ordinary component-only records
+are a separate subsequent phase.
+
 Runtime integration is now documented in the
 [complementary import report](../../../reports/stroke-name-import.md) and
 [runtime contract](../../../public/data/stroke-names/README.md). The earlier

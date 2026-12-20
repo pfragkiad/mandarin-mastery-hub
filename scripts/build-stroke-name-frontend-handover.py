@@ -40,7 +40,8 @@ def build():
         assert form['character'] == entry['glyph'] and form['record']['sourceStatus'] == 'source-reviewed'
         native_reviews.append({'family': entry['family'], 'formKey': entry['formKey'], 'glyph': entry['glyph'],
                                'names': [stroke['name'] for stroke in form['record']['strokes']],
-                               'geometrySha256': entry['geometry']['sha256']})
+                               'geometrySha256': entry['geometry']['sha256'],
+                               'kind': 'correction' if entry['codes'] != entry['previousCodes'] else 'source-validation'})
     examples = []
     for glyph, number in [('丟', 5), ('伕', 5), ('亂', 12), ('澀', 13), ('牴', 4), ('聯', 13), ('慼', 9), ('鱻', 2)]:
         record = runtime['records'][glyph]
@@ -54,7 +55,10 @@ def build():
                          'Explicitly estimated alternatives or a basic estimate for every drawn path'],
             'lengthPolicy': '2>1 only orders estimated fallback alternatives; length never validates a source or resolves a name.',
             'runtimeUrl': '/data/stroke-names/supplements.json', 'bindings': bindings,
-            'nativeRadicalReview': {'audit': 'reports/radical-stroke-name-review.md', 'corrections': native_reviews,
+            'nativeRadicalReview': {'audit': 'reports/radical-stroke-name-review.md',
+                                    'variantAudit': 'reports/radical-variant-audit.md',
+                                    'corrections': [row for row in native_reviews if row['kind'] == 'correction'],
+                                    'validations': [row for row in native_reviews if row['kind'] == 'source-validation'],
                                     'parentNamesChanged': False, 'ownerApprovalsCreated': 0},
             'coverage': imported['summary']['nameCoverage'], 'import': {key: imported['summary'][key]
                 for key in ['importedGlyphs', 'importedRecordIds', 'filledFamilySelections', 'byTier', 'heldGlyphs']},
@@ -99,10 +103,14 @@ Pushing the repository does not establish that the live deployment has updated.
 
 The current native radical table includes source-reviewed exact-form corrections:
 丬 (`90-1`) is 点 · 提 · 竖; 馬 (`187-kangxi`) starts 横 · 竖; 冖
-(`14-0`) is 点 · 横钩. The existing owner-reviewed 辶 remains 点 · 横折折撇 · 捺.
+(`14-0`) is 点 · 横钩; ⻗ (`173-1`) is 横 · 点 · 横钩 · 竖 · 点 · 点 · 点 · 点.
+Exact-form references also validate the unchanged sequences for 歺 (`78-1`),
+牜 (`93-2`) and 訁 (`149-2`), replacing their derived status with source-reviewed
+status. The existing owner-reviewed 辶 remains 点 · 横折折撇 · 捺.
 Shared lookups already consume these records. Parent-character names, geometry
 and supplementary character-name data are unchanged. See the
-[radical review](radical-stroke-name-review.md) for the held contextual cases.
+[radical review](radical-stroke-name-review.md) and complete
+[68-variant audit](radical-variant-audit.md) for held contextual cases and gaps.
 
 | File/API | Frontend responsibility |
 | --- | --- |

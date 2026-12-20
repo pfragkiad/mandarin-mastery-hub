@@ -134,6 +134,7 @@ const review = JSON.parse(reviewBytes.toString('utf8')) as {
 if (review.schemaVersion !== 1) throw new Error('Unsupported radical stroke review');
 const reviewSha256 = createHash('sha256').update(reviewBytes).digest('hex');
 const reviewedKeys = new Set<string>();
+const supplementary = JSON.parse(readFileSync('src/data/supplementary-outlines.json', 'utf8')) as Record<string, { file: string; recordedAs: string }>;
 for (const entry of review.entries) {
   const identity = `${entry.family}:${entry.formKey}`;
   if (reviewedKeys.has(identity)) throw new Error(`Duplicate radical stroke review: ${identity}`);
@@ -150,9 +151,15 @@ for (const entry of review.entries) {
   const currentNames = JSON.stringify(form.record.strokes.map(stroke => stroke.name));
   if (![previous, selected].some(sequence => JSON.stringify(sequence.map(stroke => stroke.name)) === currentNames)) throw new Error(`Stale radical stroke review sequence: ${identity}`);
   const expectedGeometryPath = `public/data/hanzi-writer-data/${entry.glyph.codePointAt(0)!.toString(16)}.json`;
-  if (entry.geometry.path !== expectedGeometryPath) throw new Error(`Review must bind the exact standalone geometry: ${identity}`);
-  const geometryBytes = readFileSync(expectedGeometryPath);
-  if (createHash('sha256').update(geometryBytes).digest('hex') !== entry.geometry.sha256 || JSON.parse(geometryBytes.toString('utf8')).strokes.length !== selected.length) throw new Error(`Stale radical stroke review geometry: ${identity}`);
+  // Supplementary outlines qualify only through their already recorded manifest
+  // entry for this exact code point, never a look-alike or a family heading.
+  const exactSupplement = supplementary[entry.glyph];
+  const supplementaryPath = exactSupplement?.recordedAs === entry.glyph ? `public${exactSupplement.file}` : null;
+  if (entry.geometry.path !== expectedGeometryPath && entry.geometry.path !== supplementaryPath) throw new Error(`Review must bind the exact standalone geometry: ${identity}`);
+  const geometryBytes = readFileSync(entry.geometry.path);
+  const geometry = JSON.parse(geometryBytes.toString('utf8'));
+  if (createHash('sha256').update(geometryBytes).digest('hex') !== entry.geometry.sha256 || geometry.strokes.length !== selected.length || geometry.medians.length !== selected.length ||
+    (entry.geometry.path === supplementaryPath && (geometry.character !== entry.glyph || geometry.source?.recordedAs !== entry.glyph))) throw new Error(`Stale radical stroke review geometry: ${identity}`);
   if (!entry.references.length) throw new Error(`Missing naming references: ${identity}`);
   form.record = {
     status: 'recorded', strokes: selected, source: 'Published exact-form stroke reference review',

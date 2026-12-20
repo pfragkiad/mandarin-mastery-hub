@@ -29,6 +29,8 @@ def main():
                  *(['--verify-raw'] if args.verify_raw and i < 4 else [])]
                 for i, name in enumerate(generators)]
     commands.append(['node', 'scripts/run-radical-strokes.mjs', '--check'])
+    commands.append(['node', 'scripts/audit-radical-variants.mjs', '--check',
+                     *(['--verify-raw'] if args.verify_raw else [])])
     commands += [[sys.executable, f'scripts/{name}'] for name in
                  ['import-stroke-name-supplements.test.py', 'stroke-name-web-review.test.py',
                   'stroke-name-smaller-groups.test.py', 'longer-stroke-name-review.test.py']]

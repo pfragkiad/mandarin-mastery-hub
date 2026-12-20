@@ -9,7 +9,7 @@ grammatical explanations. Sources are read-only; Node 22.18+ is required for
 native TypeScript imports.
 
 `python scripts/check-stroke-name-delivery.py` runs all six current stroke-name
-Python generator checks, the native radical generator check, all four Python
+Python generator checks, the native radical generator and full radical-variant audit checks, all four Python
 suites, both Node viewer suites and the native-review rejection tests. It requires committed inputs, Python, Node
 and the normal installed app dependencies for the TypeScript radical importer.
 `--app` also runs the entire app test
@@ -18,6 +18,13 @@ suite, TypeScript and the production build using installed app dependencies.
 and checks its exact bytes and parsed names. Every selected command runs even
 after a failure, and the final exit code reflects every result. Browser tests
 use JSDOM storage, with Node's competing web storage disabled in all workers.
+
+`node scripts/audit-radical-variants.mjs --write` / `--check` compares all 68
+family-qualified variants with current exact-glyph character occurrences through
+the shared tree/raw-geometry/name/fallback adapters. It generates
+`reports/radical-variant-audit.json` and `.md` from the exact reviewed decisions,
+keeps other-family and alias comparisons separate, and never writes runtime names.
+Add `--verify-raw` to check the additional local teaching PDF's original bytes.
 
 `python scripts/build-stroke-name-frontend-handover.py --write` / `--check`
 generates the final frontend handover and exact asset/code bindings from current

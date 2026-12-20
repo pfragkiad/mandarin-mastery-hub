@@ -9,9 +9,9 @@ import { test } from 'node:test';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const reviewPath = 'importer/data/stroke-names/radical-form-review/review.json';
 
-function runChangedReview(change) {
+function runChangedReview(change, formKey) {
   const review = JSON.parse(readFileSync(new URL('../' + reviewPath, import.meta.url), 'utf8'));
-  change(review.entries[0]);
+  change(formKey ? review.entries.find(entry => entry.formKey === formKey) : review.entries[0]);
   const script = `
     import fs from 'node:fs';
     import { syncBuiltinESMExports } from 'node:module';
@@ -40,4 +40,18 @@ test('a different family occurrence cannot reuse the reviewed glyph sequence', (
   const result = runChangedReview(entry => { entry.formKey = '90-unreviewed'; });
   assert.notEqual(result.status, 0);
   assert.match(result.stderr, /Stale radical stroke review identity\/source/);
+});
+
+test('a supplementary review cannot borrow another component outline', () => {
+  const result = runChangedReview(entry => {
+    entry.geometry.path = 'public/data/supplementary-outlines/2eaa.json';
+  }, '173-1');
+  assert.notEqual(result.status, 0);
+  assert.match(result.stderr, /Review must bind the exact standalone geometry/);
+});
+
+test('a changed supplementary checksum rejects the naming review', () => {
+  const result = runChangedReview(entry => { entry.geometry.sha256 = 'f'.repeat(64); }, '93-2');
+  assert.notEqual(result.status, 0);
+  assert.match(result.stderr, /Stale radical stroke review geometry/);
 });

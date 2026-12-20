@@ -11,6 +11,10 @@ describe('Radical-only stroke decompositions', () => {
     { family: 90, key: '90-1', glyph: '丬', names: ['点', '提', '竖'] },
     { family: 187, key: '187-kangxi', glyph: '馬', names: ['横', '竖', '横', '横', '竖', '横折钩', '点', '点', '点', '点'] },
     { family: 14, key: '14-0', glyph: '冖', names: ['点', '横钩'] },
+    { family: 173, key: '173-1', glyph: '⻗', names: ['横', '点', '横钩', '竖', '点', '点', '点', '点'] },
+    { family: 78, key: '78-1', glyph: '歺', names: ['竖', '横', '撇', '横撇', '点'] },
+    { family: 93, key: '93-2', glyph: '牜', names: ['撇', '横', '竖', '提'] },
+    { family: 149, key: '149-2', glyph: '訁', names: ['点', '横', '横', '横', '竖', '横折', '横'] },
   ])('binds the sourced $glyph correction to its exact form and unchanged geometry', async ({ family, key, glyph, names }) => {
     const form = radicalForm(family, key);
     expect(form?.character).toBe(glyph);

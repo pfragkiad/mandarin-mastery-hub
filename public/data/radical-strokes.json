@@ -697,7 +697,7 @@
             "provenance": {
               "id": "exact-form-stroke-review",
               "reviewFile": "importer/data/stroke-names/radical-form-review/review.json",
-              "reviewSha256": "6246667758022fa2e21d11edd9242faa6787b984fc7e90d542c125be5a3e473d",
+              "reviewSha256": "e9c9c4209761abc018664f59cf46290f68b8533debe7d4dbb39691e051aee896",
               "family": 14,
               "formKey": "14-0",
               "character": "冖",
@@ -4538,7 +4538,7 @@
           "formKind": "variant",
           "strokeCount": 5,
           "record": {
-            "status": "derived",
+            "status": "recorded",
             "strokes": [
               {
                 "name": "竖",
@@ -4566,18 +4566,71 @@
                 "glyph": "㇔"
               }
             ],
-            "source": "cjklib · C-locale strokeorder",
-            "sourceStatus": "derived",
+            "source": "Published exact-form stroke reference review",
+            "sourceStatus": "source-reviewed",
+            "officiallyVerified": false,
             "provenance": {
-              "id": "cjklib",
-              "method": "component-decomposition",
-              "record": {
-                "radicalSymbol": "⺞",
-                "glyph": 0,
-                "localeInSource": "C"
-              }
-            },
-            "officiallyVerified": false
+              "id": "exact-form-stroke-review",
+              "reviewFile": "importer/data/stroke-names/radical-form-review/review.json",
+              "reviewSha256": "e9c9c4209761abc018664f59cf46290f68b8533debe7d4dbb39691e051aee896",
+              "family": 78,
+              "formKey": "78-1",
+              "character": "歺",
+              "geometry": {
+                "path": "public/data/hanzi-writer-data/6b7a.json",
+                "sha256": "0d4113a32f2d40f431037b9309d8b106e03d3e12e87d3002d702b83378a0a815"
+              },
+              "previousSource": "cjklib · C-locale strokeorder",
+              "previousProvenance": {
+                "id": "cjklib",
+                "method": "component-decomposition",
+                "record": {
+                  "radicalSymbol": "⺞",
+                  "glyph": 0,
+                  "localeInSource": "C"
+                }
+              },
+              "previousSequence": [
+                "S",
+                "H",
+                "P",
+                "HP",
+                "D"
+              ],
+              "previousNames": [
+                "竖",
+                "横",
+                "撇",
+                "横撇",
+                "点"
+              ],
+              "references": [
+                {
+                  "source": "单词乎 · exact 歺 entry",
+                  "url": "https://www.dancihu.com/zidian/d9828.htm",
+                  "names": [
+                    "竖",
+                    "横",
+                    "撇",
+                    "横撇/横钩",
+                    "点"
+                  ]
+                },
+                {
+                  "source": "古诗句 · exact 歺 entry",
+                  "url": "https://m.gushiju.net/zidian/%E6%AD%BA",
+                  "names": [
+                    "竖",
+                    "横",
+                    "撇",
+                    "横撇/横钩",
+                    "点"
+                  ]
+                }
+              ],
+              "note": "Validate the existing derived sequence against explicit exact-form names. Retain its recorded 横撇, which is included in the references' accepted alternatives. No label changes and no choice by name length.",
+              "ownerApprovalCreated": false
+            }
           }
         }
       ]
@@ -5520,7 +5573,7 @@
             "provenance": {
               "id": "exact-form-stroke-review",
               "reviewFile": "importer/data/stroke-names/radical-form-review/review.json",
-              "reviewSha256": "6246667758022fa2e21d11edd9242faa6787b984fc7e90d542c125be5a3e473d",
+              "reviewSha256": "e9c9c4209761abc018664f59cf46290f68b8533debe7d4dbb39691e051aee896",
               "family": 90,
               "formKey": "90-1",
               "character": "丬",
@@ -5782,7 +5835,7 @@
           "formKind": "variant",
           "strokeCount": 4,
           "record": {
-            "status": "derived",
+            "status": "recorded",
             "strokes": [
               {
                 "name": "撇",
@@ -5805,22 +5858,61 @@
                 "glyph": "㇀"
               }
             ],
-            "source": "cnchar-order 3.2.6",
-            "sourceStatus": "derived",
+            "source": "Published exact-form stroke reference review",
+            "sourceStatus": "source-reviewed",
+            "officiallyVerified": false,
             "provenance": {
-              "id": "cnchar",
-              "method": "component-extraction",
-              "record": {
-                "character": "物",
-                "strokeIndices": [
-                  1,
-                  2,
-                  3,
-                  4
-                ]
-              }
-            },
-            "officiallyVerified": false
+              "id": "exact-form-stroke-review",
+              "reviewFile": "importer/data/stroke-names/radical-form-review/review.json",
+              "reviewSha256": "e9c9c4209761abc018664f59cf46290f68b8533debe7d4dbb39691e051aee896",
+              "family": 93,
+              "formKey": "93-2",
+              "character": "牜",
+              "geometry": {
+                "path": "public/data/supplementary-outlines/725c.json",
+                "sha256": "13fc6b90b7a7820712d8b47b95cd0562acd327d5fe6f16e3b0a47ea6e2b860c4"
+              },
+              "previousSource": "cnchar-order 3.2.6",
+              "previousProvenance": {
+                "id": "cnchar",
+                "method": "component-extraction",
+                "record": {
+                  "character": "物",
+                  "strokeIndices": [
+                    1,
+                    2,
+                    3,
+                    4
+                  ]
+                }
+              },
+              "previousSequence": [
+                "P",
+                "H",
+                "S",
+                "T"
+              ],
+              "previousNames": [
+                "撇",
+                "横",
+                "竖",
+                "提"
+              ],
+              "references": [
+                {
+                  "source": "汉语字典 · exact U+725C 牜 entry",
+                  "url": "https://www.hanyuzidian.net/zidian/29276.html",
+                  "names": [
+                    "撇",
+                    "横",
+                    "竖",
+                    "提"
+                  ]
+                }
+              ],
+              "note": "An exact-form entry explicitly names all four strokes. This validates the previously extracted sequence without using 物's prefix or transferring 牛's final horizontal. The existing exact U+725C supplementary outline is retained.",
+              "ownerApprovalCreated": false
+            }
           }
         }
       ]
@@ -10448,7 +10540,7 @@
           "formKind": "variant",
           "strokeCount": 7,
           "record": {
-            "status": "derived",
+            "status": "recorded",
             "strokes": [
               {
                 "name": "点",
@@ -10486,17 +10578,78 @@
                 "glyph": "㇐"
               }
             ],
-            "source": "cjklib · C-locale strokeorder",
-            "sourceStatus": "derived",
+            "source": "Published exact-form stroke reference review",
+            "sourceStatus": "source-reviewed",
+            "officiallyVerified": false,
             "provenance": {
-              "id": "cjklib",
-              "method": "component-decomposition",
-              "record": {
-                "character": "言",
-                "note": "Equivalent component form; editorial mapping."
-              }
-            },
-            "officiallyVerified": false
+              "id": "exact-form-stroke-review",
+              "reviewFile": "importer/data/stroke-names/radical-form-review/review.json",
+              "reviewSha256": "e9c9c4209761abc018664f59cf46290f68b8533debe7d4dbb39691e051aee896",
+              "family": 149,
+              "formKey": "149-2",
+              "character": "訁",
+              "geometry": {
+                "path": "public/data/hanzi-writer-data/8a01.json",
+                "sha256": "c0478fe0ebcc34e52c42c78bc50a1da04bbcec59334ba52aea871907ebf3ba35"
+              },
+              "previousSource": "cjklib · C-locale strokeorder",
+              "previousProvenance": {
+                "id": "cjklib",
+                "method": "component-decomposition",
+                "record": {
+                  "character": "言",
+                  "note": "Equivalent component form; editorial mapping."
+                }
+              },
+              "previousSequence": [
+                "D",
+                "H",
+                "H",
+                "H",
+                "S",
+                "HZ",
+                "H"
+              ],
+              "previousNames": [
+                "点",
+                "横",
+                "横",
+                "横",
+                "竖",
+                "横折",
+                "横"
+              ],
+              "references": [
+                {
+                  "source": "汉字笔顺查询 · exact 訁 entry",
+                  "url": "https://m.ecjson.com/bishun/1jca.html",
+                  "names": [
+                    "点",
+                    "横",
+                    "横",
+                    "横",
+                    "竖",
+                    "横折",
+                    "横"
+                  ]
+                },
+                {
+                  "source": "词典网 · exact 訁 entry",
+                  "url": "https://m.cidianwang.com/bihua/u8a01.htm",
+                  "names": [
+                    "点",
+                    "横",
+                    "横",
+                    "横",
+                    "竖",
+                    "横折",
+                    "横"
+                  ]
+                }
+              ],
+              "note": "Explicit exact-form names validate the previously editorial 言-to-訁 naming link without borrowing 言's identity, reading or outline. The seven labels are unchanged.",
+              "ownerApprovalCreated": false
+            }
           }
         }
       ]
@@ -12563,38 +12716,100 @@
                 "glyph": "㇑"
               },
               {
-                "name": "横",
-                "pinyin": "héng",
-                "glyph": "㇐"
+                "name": "点",
+                "pinyin": "diǎn",
+                "glyph": "㇔"
               },
               {
-                "name": "横",
-                "pinyin": "héng",
-                "glyph": "㇐"
+                "name": "点",
+                "pinyin": "diǎn",
+                "glyph": "㇔"
               },
               {
-                "name": "横",
-                "pinyin": "héng",
-                "glyph": "㇐"
+                "name": "点",
+                "pinyin": "diǎn",
+                "glyph": "㇔"
               },
               {
-                "name": "横",
-                "pinyin": "héng",
-                "glyph": "㇐"
+                "name": "点",
+                "pinyin": "diǎn",
+                "glyph": "㇔"
               }
             ],
-            "source": "cjklib · C-locale strokeorder",
-            "sourceStatus": "source-record",
+            "source": "Published exact-form stroke reference review",
+            "sourceStatus": "source-reviewed",
+            "officiallyVerified": false,
             "provenance": {
-              "id": "cjklib",
-              "method": "direct",
-              "record": {
-                "radicalSymbol": "⻗",
-                "glyph": 0,
-                "localeInSource": "C"
-              }
-            },
-            "officiallyVerified": false
+              "id": "exact-form-stroke-review",
+              "reviewFile": "importer/data/stroke-names/radical-form-review/review.json",
+              "reviewSha256": "e9c9c4209761abc018664f59cf46290f68b8533debe7d4dbb39691e051aee896",
+              "family": 173,
+              "formKey": "173-1",
+              "character": "⻗",
+              "geometry": {
+                "path": "public/data/supplementary-outlines/2ed7.json",
+                "sha256": "0e7de1db12b069fe43fee5e29032f9ed09bc56d111c90124e474815deed7c538"
+              },
+              "previousSource": "cjklib · C-locale strokeorder",
+              "previousProvenance": {
+                "id": "cjklib",
+                "method": "direct",
+                "record": {
+                  "radicalSymbol": "⻗",
+                  "glyph": 0,
+                  "localeInSource": "C"
+                }
+              },
+              "previousSequence": [
+                "H",
+                "D",
+                "HG",
+                "S",
+                "H",
+                "H",
+                "H",
+                "H"
+              ],
+              "previousNames": [
+                "横",
+                "点",
+                "横钩",
+                "竖",
+                "横",
+                "横",
+                "横",
+                "横"
+              ],
+              "references": [
+                {
+                  "source": "Association handwriting-standard draft, component table item 75 雨字头, PDF page 38",
+                  "url": "https://www.ttbz.org.cn/upload/file/20250414/6388021770571464436274889.pdf#page=38",
+                  "names": [
+                    "横",
+                    "点",
+                    "横钩",
+                    "竖",
+                    "点",
+                    "点",
+                    "点",
+                    "点"
+                  ],
+                  "scope": "Explicitly names the rain-top component's initial four strokes and its four inner dots. This is a draft reference, not an official national standard or certification."
+                },
+                {
+                  "source": "Jiangyin Polytechnic-hosted handwriting teaching reference, section 雨字头, printed page 23 (PDF page 83)",
+                  "url": "https://wlwzyq.jyc.edu.cn/__local/C/C8/AD/3238AA932616D9A4E794EE78DD6_D62331A5_A23E96.pdf#page=83",
+                  "scope": "Explicit component teaching text calls the four inner marks dots; no full-character prefix is used as naming authority."
+                },
+                {
+                  "source": "Beijing Normal University edition handwriting lesson 15, teacher lesson description",
+                  "url": "https://jx.panqjy.cn/doc-13342793.html",
+                  "scope": "The rain-top teaching description explicitly calls the four inner marks dots. This is a third-party lesson presentation, not an independently downloaded official textbook."
+                }
+              ],
+              "note": "Replace the old typographic horizontal-bar classification for the four inner marks with the dots explicitly named in handwriting teaching references for this component. The existing exact-code-point AnimCJK outline and first four names are retained; no standalone 雨 sequence or parent names are copied.",
+              "ownerApprovalCreated": false
+            }
           }
         }
       ]
@@ -13837,7 +14052,7 @@
             "provenance": {
               "id": "exact-form-stroke-review",
               "reviewFile": "importer/data/stroke-names/radical-form-review/review.json",
-              "reviewSha256": "6246667758022fa2e21d11edd9242faa6787b984fc7e90d542c125be5a3e473d",
+              "reviewSha256": "e9c9c4209761abc018664f59cf46290f68b8533debe7d4dbb39691e051aee896",
               "family": 187,
               "formKey": "187-kangxi",
               "character": "馬",
@@ -16811,7 +17026,7 @@
       "provenance": {
         "id": "exact-form-stroke-review",
         "reviewFile": "importer/data/stroke-names/radical-form-review/review.json",
-        "reviewSha256": "6246667758022fa2e21d11edd9242faa6787b984fc7e90d542c125be5a3e473d",
+        "reviewSha256": "e9c9c4209761abc018664f59cf46290f68b8533debe7d4dbb39691e051aee896",
         "family": 14,
         "formKey": "14-0",
         "character": "冖",
@@ -19382,7 +19597,7 @@
       "officiallyVerified": false
     },
     "歺": {
-      "status": "derived",
+      "status": "recorded",
       "strokes": [
         {
           "name": "竖",
@@ -19410,18 +19625,71 @@
           "glyph": "㇔"
         }
       ],
-      "source": "cjklib · C-locale strokeorder",
-      "sourceStatus": "derived",
+      "source": "Published exact-form stroke reference review",
+      "sourceStatus": "source-reviewed",
+      "officiallyVerified": false,
       "provenance": {
-        "id": "cjklib",
-        "method": "component-decomposition",
-        "record": {
-          "radicalSymbol": "⺞",
-          "glyph": 0,
-          "localeInSource": "C"
-        }
-      },
-      "officiallyVerified": false
+        "id": "exact-form-stroke-review",
+        "reviewFile": "importer/data/stroke-names/radical-form-review/review.json",
+        "reviewSha256": "e9c9c4209761abc018664f59cf46290f68b8533debe7d4dbb39691e051aee896",
+        "family": 78,
+        "formKey": "78-1",
+        "character": "歺",
+        "geometry": {
+          "path": "public/data/hanzi-writer-data/6b7a.json",
+          "sha256": "0d4113a32f2d40f431037b9309d8b106e03d3e12e87d3002d702b83378a0a815"
+        },
+        "previousSource": "cjklib · C-locale strokeorder",
+        "previousProvenance": {
+          "id": "cjklib",
+          "method": "component-decomposition",
+          "record": {
+            "radicalSymbol": "⺞",
+            "glyph": 0,
+            "localeInSource": "C"
+          }
+        },
+        "previousSequence": [
+          "S",
+          "H",
+          "P",
+          "HP",
+          "D"
+        ],
+        "previousNames": [
+          "竖",
+          "横",
+          "撇",
+          "横撇",
+          "点"
+        ],
+        "references": [
+          {
+            "source": "单词乎 · exact 歺 entry",
+            "url": "https://www.dancihu.com/zidian/d9828.htm",
+            "names": [
+              "竖",
+              "横",
+              "撇",
+              "横撇/横钩",
+              "点"
+            ]
+          },
+          {
+            "source": "古诗句 · exact 歺 entry",
+            "url": "https://m.gushiju.net/zidian/%E6%AD%BA",
+            "names": [
+              "竖",
+              "横",
+              "撇",
+              "横撇/横钩",
+              "点"
+            ]
+          }
+        ],
+        "note": "Validate the existing derived sequence against explicit exact-form names. Retain its recorded 横撇, which is included in the references' accepted alternatives. No label changes and no choice by name length.",
+        "ownerApprovalCreated": false
+      }
     },
     "殳": {
       "status": "recorded",
@@ -20096,7 +20364,7 @@
       "provenance": {
         "id": "exact-form-stroke-review",
         "reviewFile": "importer/data/stroke-names/radical-form-review/review.json",
-        "reviewSha256": "6246667758022fa2e21d11edd9242faa6787b984fc7e90d542c125be5a3e473d",
+        "reviewSha256": "e9c9c4209761abc018664f59cf46290f68b8533debe7d4dbb39691e051aee896",
         "family": 90,
         "formKey": "90-1",
         "character": "丬",
@@ -20291,7 +20559,7 @@
       "officiallyVerified": false
     },
     "牜": {
-      "status": "derived",
+      "status": "recorded",
       "strokes": [
         {
           "name": "撇",
@@ -20314,22 +20582,61 @@
           "glyph": "㇀"
         }
       ],
-      "source": "cnchar-order 3.2.6",
-      "sourceStatus": "derived",
+      "source": "Published exact-form stroke reference review",
+      "sourceStatus": "source-reviewed",
+      "officiallyVerified": false,
       "provenance": {
-        "id": "cnchar",
-        "method": "component-extraction",
-        "record": {
-          "character": "物",
-          "strokeIndices": [
-            1,
-            2,
-            3,
-            4
-          ]
-        }
-      },
-      "officiallyVerified": false
+        "id": "exact-form-stroke-review",
+        "reviewFile": "importer/data/stroke-names/radical-form-review/review.json",
+        "reviewSha256": "e9c9c4209761abc018664f59cf46290f68b8533debe7d4dbb39691e051aee896",
+        "family": 93,
+        "formKey": "93-2",
+        "character": "牜",
+        "geometry": {
+          "path": "public/data/supplementary-outlines/725c.json",
+          "sha256": "13fc6b90b7a7820712d8b47b95cd0562acd327d5fe6f16e3b0a47ea6e2b860c4"
+        },
+        "previousSource": "cnchar-order 3.2.6",
+        "previousProvenance": {
+          "id": "cnchar",
+          "method": "component-extraction",
+          "record": {
+            "character": "物",
+            "strokeIndices": [
+              1,
+              2,
+              3,
+              4
+            ]
+          }
+        },
+        "previousSequence": [
+          "P",
+          "H",
+          "S",
+          "T"
+        ],
+        "previousNames": [
+          "撇",
+          "横",
+          "竖",
+          "提"
+        ],
+        "references": [
+          {
+            "source": "汉语字典 · exact U+725C 牜 entry",
+            "url": "https://www.hanyuzidian.net/zidian/29276.html",
+            "names": [
+              "撇",
+              "横",
+              "竖",
+              "提"
+            ]
+          }
+        ],
+        "note": "An exact-form entry explicitly names all four strokes. This validates the previously extracted sequence without using 物's prefix or transferring 牛's final horizontal. The existing exact U+725C supplementary outline is retained.",
+        "ownerApprovalCreated": false
+      }
     },
     "犬": {
       "status": "recorded",
@@ -23760,7 +24067,7 @@
       "officiallyVerified": false
     },
     "訁": {
-      "status": "derived",
+      "status": "recorded",
       "strokes": [
         {
           "name": "点",
@@ -23798,17 +24105,78 @@
           "glyph": "㇐"
         }
       ],
-      "source": "cjklib · C-locale strokeorder",
-      "sourceStatus": "derived",
+      "source": "Published exact-form stroke reference review",
+      "sourceStatus": "source-reviewed",
+      "officiallyVerified": false,
       "provenance": {
-        "id": "cjklib",
-        "method": "component-decomposition",
-        "record": {
-          "character": "言",
-          "note": "Equivalent component form; editorial mapping."
-        }
-      },
-      "officiallyVerified": false
+        "id": "exact-form-stroke-review",
+        "reviewFile": "importer/data/stroke-names/radical-form-review/review.json",
+        "reviewSha256": "e9c9c4209761abc018664f59cf46290f68b8533debe7d4dbb39691e051aee896",
+        "family": 149,
+        "formKey": "149-2",
+        "character": "訁",
+        "geometry": {
+          "path": "public/data/hanzi-writer-data/8a01.json",
+          "sha256": "c0478fe0ebcc34e52c42c78bc50a1da04bbcec59334ba52aea871907ebf3ba35"
+        },
+        "previousSource": "cjklib · C-locale strokeorder",
+        "previousProvenance": {
+          "id": "cjklib",
+          "method": "component-decomposition",
+          "record": {
+            "character": "言",
+            "note": "Equivalent component form; editorial mapping."
+          }
+        },
+        "previousSequence": [
+          "D",
+          "H",
+          "H",
+          "H",
+          "S",
+          "HZ",
+          "H"
+        ],
+        "previousNames": [
+          "点",
+          "横",
+          "横",
+          "横",
+          "竖",
+          "横折",
+          "横"
+        ],
+        "references": [
+          {
+            "source": "汉字笔顺查询 · exact 訁 entry",
+            "url": "https://m.ecjson.com/bishun/1jca.html",
+            "names": [
+              "点",
+              "横",
+              "横",
+              "横",
+              "竖",
+              "横折",
+              "横"
+            ]
+          },
+          {
+            "source": "词典网 · exact 訁 entry",
+            "url": "https://m.cidianwang.com/bihua/u8a01.htm",
+            "names": [
+              "点",
+              "横",
+              "横",
+              "横",
+              "竖",
+              "横折",
+              "横"
+            ]
+          }
+        ],
+        "note": "Explicit exact-form names validate the previously editorial 言-to-訁 naming link without borrowing 言's identity, reading or outline. The seven labels are unchanged.",
+        "ownerApprovalCreated": false
+      }
     },
     "谷": {
       "status": "recorded",
@@ -25375,38 +25743,100 @@
           "glyph": "㇑"
         },
         {
-          "name": "横",
-          "pinyin": "héng",
-          "glyph": "㇐"
+          "name": "点",
+          "pinyin": "diǎn",
+          "glyph": "㇔"
         },
         {
-          "name": "横",
-          "pinyin": "héng",
-          "glyph": "㇐"
+          "name": "点",
+          "pinyin": "diǎn",
+          "glyph": "㇔"
         },
         {
-          "name": "横",
-          "pinyin": "héng",
-          "glyph": "㇐"
+          "name": "点",
+          "pinyin": "diǎn",
+          "glyph": "㇔"
         },
         {
-          "name": "横",
-          "pinyin": "héng",
-          "glyph": "㇐"
+          "name": "点",
+          "pinyin": "diǎn",
+          "glyph": "㇔"
         }
       ],
-      "source": "cjklib · C-locale strokeorder",
-      "sourceStatus": "source-record",
+      "source": "Published exact-form stroke reference review",
+      "sourceStatus": "source-reviewed",
+      "officiallyVerified": false,
       "provenance": {
-        "id": "cjklib",
-        "method": "direct",
-        "record": {
-          "radicalSymbol": "⻗",
-          "glyph": 0,
-          "localeInSource": "C"
-        }
-      },
-      "officiallyVerified": false
+        "id": "exact-form-stroke-review",
+        "reviewFile": "importer/data/stroke-names/radical-form-review/review.json",
+        "reviewSha256": "e9c9c4209761abc018664f59cf46290f68b8533debe7d4dbb39691e051aee896",
+        "family": 173,
+        "formKey": "173-1",
+        "character": "⻗",
+        "geometry": {
+          "path": "public/data/supplementary-outlines/2ed7.json",
+          "sha256": "0e7de1db12b069fe43fee5e29032f9ed09bc56d111c90124e474815deed7c538"
+        },
+        "previousSource": "cjklib · C-locale strokeorder",
+        "previousProvenance": {
+          "id": "cjklib",
+          "method": "direct",
+          "record": {
+            "radicalSymbol": "⻗",
+            "glyph": 0,
+            "localeInSource": "C"
+          }
+        },
+        "previousSequence": [
+          "H",
+          "D",
+          "HG",
+          "S",
+          "H",
+          "H",
+          "H",
+          "H"
+        ],
+        "previousNames": [
+          "横",
+          "点",
+          "横钩",
+          "竖",
+          "横",
+          "横",
+          "横",
+          "横"
+        ],
+        "references": [
+          {
+            "source": "Association handwriting-standard draft, component table item 75 雨字头, PDF page 38",
+            "url": "https://www.ttbz.org.cn/upload/file/20250414/6388021770571464436274889.pdf#page=38",
+            "names": [
+              "横",
+              "点",
+              "横钩",
+              "竖",
+              "点",
+              "点",
+              "点",
+              "点"
+            ],
+            "scope": "Explicitly names the rain-top component's initial four strokes and its four inner dots. This is a draft reference, not an official national standard or certification."
+          },
+          {
+            "source": "Jiangyin Polytechnic-hosted handwriting teaching reference, section 雨字头, printed page 23 (PDF page 83)",
+            "url": "https://wlwzyq.jyc.edu.cn/__local/C/C8/AD/3238AA932616D9A4E794EE78DD6_D62331A5_A23E96.pdf#page=83",
+            "scope": "Explicit component teaching text calls the four inner marks dots; no full-character prefix is used as naming authority."
+          },
+          {
+            "source": "Beijing Normal University edition handwriting lesson 15, teacher lesson description",
+            "url": "https://jx.panqjy.cn/doc-13342793.html",
+            "scope": "The rain-top teaching description explicitly calls the four inner marks dots. This is a third-party lesson presentation, not an independently downloaded official textbook."
+          }
+        ],
+        "note": "Replace the old typographic horizontal-bar classification for the four inner marks with the dots explicitly named in handwriting teaching references for this component. The existing exact-code-point AnimCJK outline and first four names are retained; no standalone 雨 sequence or parent names are copied.",
+        "ownerApprovalCreated": false
+      }
     },
     "靑": {
       "status": "derived",
@@ -26357,7 +26787,7 @@
       "provenance": {
         "id": "exact-form-stroke-review",
         "reviewFile": "importer/data/stroke-names/radical-form-review/review.json",
-        "reviewSha256": "6246667758022fa2e21d11edd9242faa6787b984fc7e90d542c125be5a3e473d",
+        "reviewSha256": "e9c9c4209761abc018664f59cf46290f68b8533debe7d4dbb39691e051aee896",
         "family": 187,
         "formKey": "187-kangxi",
         "character": "馬",
@@ -28692,7 +29122,7 @@
       "provenance": {
         "id": "exact-form-stroke-review",
         "reviewFile": "importer/data/stroke-names/radical-form-review/review.json",
-        "reviewSha256": "6246667758022fa2e21d11edd9242faa6787b984fc7e90d542c125be5a3e473d",
+        "reviewSha256": "e9c9c4209761abc018664f59cf46290f68b8533debe7d4dbb39691e051aee896",
         "family": 14,
         "formKey": "14-0",
         "character": "冖",
@@ -35413,7 +35843,7 @@
       "provenance": {
         "id": "exact-form-stroke-review",
         "reviewFile": "importer/data/stroke-names/radical-form-review/review.json",
-        "reviewSha256": "6246667758022fa2e21d11edd9242faa6787b984fc7e90d542c125be5a3e473d",
+        "reviewSha256": "e9c9c4209761abc018664f59cf46290f68b8533debe7d4dbb39691e051aee896",
         "family": 187,
         "formKey": "187-kangxi",
         "character": "馬",
