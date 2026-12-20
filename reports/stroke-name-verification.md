@@ -285,6 +285,15 @@ Machine results are `.stroke-verification.local/build-repair-tests.json`,
 `component-after-build-repair-tests.json` and `synced-tone-tests.json` in that
 same local directory.
 
+A further remote tone-card change, `a7f5f0dd`, arrived during the push and was
+merged normally without rewriting history. Global TypeScript passes again;
+the updated three-suite tone selection passes **35/35 tests**, replacing the
+earlier 36-test snapshot. With the 179 stroke tests and 15 integration tests,
+the current focused selections total **229 passing app tests**. The final tone
+result is `.stroke-verification.local/final-merge-tone-tests.json`.
+The production build also passes after this merge, including its Cloudflare/Nitro
+stage; `.stroke-verification.local/build-final-merge.log` retains the output.
+
 Deliverables: [complete component audit](component-stroke-name-audit.md),
 [complete radical audit](radical-variant-audit.md), and
 `reports/stroke-names-frontend-handover.md` (relative frontend handover path).
