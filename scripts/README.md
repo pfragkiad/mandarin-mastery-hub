@@ -8,8 +8,9 @@ pill-only term snapshot, TSV and source-bound occurrence ledger, including neste
 grammatical explanations. Sources are read-only; Node 22.18+ is required for
 native TypeScript imports.
 
-`python scripts/check-stroke-name-delivery.py` runs all six current stroke-name
-Python generator checks, the native radical generator and full radical-variant audit checks, all four Python
+`python scripts/check-stroke-name-delivery.py` runs the six original stroke-name
+Python generator checks, native radical generation, both complete radical/component
+audits, the additional component importer and finder index checks, all five Python
 suites, both Node viewer suites and the native-review rejection tests. It requires committed inputs, Python, Node
 and the normal installed app dependencies for the TypeScript radical importer.
 `--app` also runs the entire app test
@@ -18,6 +19,16 @@ suite, TypeScript and the production build using installed app dependencies.
 and checks its exact bytes and parsed names. Every selected command runs even
 after a failure, and the final exit code reflects every result. Browser tests
 use JSDOM storage, with Node's competing web storage disabled in all workers.
+
+`python scripts/import-component-stroke-supplements.py --write` / `--check`
+validates all 22 exact component tuples, pinned source SVGs, original Unicode
+counts and recorded naming evidence. It emits eleven exact outlines, a tiny
+manifest and nine provisional name versions. `--verify-raw` also reparses the
+original Unicode, CNS and KanjiVG archives. Four negative source-gate tests run
+with `python scripts/import-component-stroke-supplements.test.py`.
+`node scripts/audit-component-stroke-names.mjs --write` / `--check` proves complete
+scope coverage, validates mapped parent occurrences through the shared adapters,
+and checks the actual basic fallback. Both scripts preserve original records.
 
 `node scripts/audit-radical-variants.mjs --write` / `--check` compares all 68
 family-qualified variants with current exact-glyph character occurrences through
@@ -193,7 +204,7 @@ Run scripts from the repository root. Importer-only pinned inputs belong in [imp
 | `build-kai-variant-font.py <TC ttf> <original ttf> <out dir>` | Builds the handwritten style's small override font for code points LXGW WenKai TC draws with another character's glyph, taken from the original LXGW WenKai. Requires fontTools and Brotli; upload the output and paste its rule into `src/styles.css`. |
 | `build-supplement-fonts.py` | Builds extra font coverage for recorded code points outside the Google Fonts slices. Requires fontTools and network access. |
 | `import-mnemonics.py` | Run `python3 scripts/import-mnemonics.py` after dropping images named by glyph or code point into `importer/data/mnemonics/`. Batches square 1024 px WebP conversion and CDN upload, writes `src/assets/mnemonics/<code point>.webp.asset.json`, merges optional captions; skips existing unless `--replace`, `--dry-run` previews. |
-| `build-finder-medians.py` | Run `python3 scripts/build-finder-medians.py` to write `public/data/finder-medians.json` for the Hanzi finder and its small coverage list `src/data/finder-missing.json`. Downloads hanzi-writer-data 2.0.1 from npm (checksum-pinned), packs only recorded medians for exact catalogue glyphs, and lists glyphs without geometry under `missing`. Requires network access. Rerun when the catalogue gains glyphs. |
+| `build-finder-medians.py` | Run `python3 scripts/build-finder-medians.py` to write `public/data/finder-medians.json` and `src/data/finder-missing.json`; `--check` verifies both without writing. Reads checksum-verified self-hosted Hanzi Writer data offline when present (or downloads the pinned npm tarball with `--download`), adds exact source-reviewed supplementary/component outlines, and lists missing geometry. Rerun after geometry/catalogue changes. |
 | `import-hanzi-writer-data.py` | `--write` / `--check` downloads the checksum-pinned 2.0.1 npm archive and exports/verifies all 9,574 original per-character files plus notices and a hash inventory under [public/data/hanzi-writer-data](../public/data/hanzi-writer-data/README.md). `--package <file.tgz>` works offline; `--out <dir>` supports isolated checks. Preserves exact bytes and existing geometry bindings. |
 
 | `import-hsk-level5.mjs` | Audits/imports 1,600 Level 5 draft terms and 3,200 draft v1.0.5 examples through the shared boundary; split output uses one compact entry per line, with the Level 5 size guarded below 10 MB. Retains exact word IDs, compatible sentence IDs/audio and source verification limits; validates explicitly recorded pronunciation alternatives against exact glyph identities. Test: `node --test scripts/import-hsk-level5.test.mjs`. |

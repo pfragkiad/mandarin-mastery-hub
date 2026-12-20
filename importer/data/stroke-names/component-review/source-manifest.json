@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "repository": "parsimonhi/animCJK",
+  "commit": "5bcfadee2ecdea8f87bea22fef6985017b116191",
+  "resources": [
+    {
+      "glyph": "𠘨",
+      "codePoint": "U+20628",
+      "folder": "svgsZhHans",
+      "path": "importer/data/stroke-names/component-review/sources/svgsZhHans/132648.svg",
+      "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/svgsZhHans/132648.svg",
+      "bytes": 2011,
+      "sha256": "2480bb84de63a16d0a8fe7ef195f9472cb80a19a1ac524c2dc40401b472a7450",
+      "gitBlobSha": "5e044be1ba9be3ecf3da744c43b1c3f11c888cd6",
+      "strokeCount": 2
+    },
+    {
+      "glyph": "𤴔",
+      "codePoint": "U+24D14",
+      "folder": "svgsZhHans",
+      "path": "importer/data/stroke-names/component-review/sources/svgsZhHans/150804.svg",
+      "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/svgsZhHans/150804.svg",
+      "bytes": 2967,
+      "sha256": "0ee426f3c8a29bb8e124a31176a6be8316cb533a7be05da6d494698ecc351e20",
+      "gitBlobSha": "a5d44d801259df23c0a9b16464f76d28807db79a",
+      "strokeCount": 5
+    },
+    {
+      "glyph": "𥫗",
+      "codePoint": "U+25AD7",
+      "folder": "svgsZhHans",
+      "path": "importer/data/stroke-names/component-review/sources/svgsZhHans/154327.svg",
+      "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/svgsZhHans/154327.svg",
+      "bytes": 3318,
+      "sha256": "732d3bcfacfd41440735ad4753d5378e0423d2249e3af301d612d659b0033396",
+      "gitBlobSha": "3414300f5152e5b54cfef87852a5c0e450137131",
+      "strokeCount": 6
+    },
+    {
+      "glyph": "𦉫",
+      "codePoint": "U+2626B",
+      "folder": "svgsZhHans",
+      "path": "importer/data/stroke-names/component-review/sources/svgsZhHans/156267.svg",
+      "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/svgsZhHans/156267.svg",
+      "bytes": 2810,
+      "sha256": "7bf63f874dd70815b596251ab4bb260f874fa5f888c0ce274a67e9981cd63710",
+      "gitBlobSha": "845b51ee83d39338f30a66ad75e2a0e71226dcb8",
+      "strokeCount": 4
+    },
+    {
+      "glyph": "𦍌",
+      "codePoint": "U+2634C",
+      "folder": "svgsZhHans",
+      "path": "importer/data/stroke-names/component-review/sources/svgsZhHans/156492.svg",
+      "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/svgsZhHans/156492.svg",
+      "bytes": 3579,
+      "sha256": "4f828f2184644d373c3c15ea5ea96f5a39d82cf4809531f05a2d0a906c5c2f01",
+      "gitBlobSha": "48b8100d883d72264bfa29013b3e2d40c3d4b3e2",
+      "strokeCount": 6
+    },
+    {
+      "glyph": "𦥑",
+      "codePoint": "U+26951",
+      "folder": "svgsZhHans",
+      "path": "importer/data/stroke-names/component-review/sources/svgsZhHans/158033.svg",
+      "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/svgsZhHans/158033.svg",
+      "bytes": 3468,
+      "sha256": "6a242fe159db5da0c3271f3f5c20328641f4a9875324e8df9d68e5c2701b41c4",
+      "gitBlobSha": "a3606e1461042cc98565353735ac654d5dd4810f",
+      "strokeCount": 7
+    },
+    {
+      "glyph": "𧾷",
+      "codePoint": "U+27FB7",
+      "folder": "svgsZhHans",
+      "path": "importer/data/stroke-names/component-review/sources/svgsZhHans/163767.svg",
+      "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/svgsZhHans/163767.svg",
+      "bytes": 3603,
+      "sha256": "d0ffa90b4c9221a5346bfcede129e20f81a4259b05b27b32612a4c43c12dc4d9",
+      "gitBlobSha": "855c9d5a39ac7540e4644959f32bdd53ac5aed92",
+      "strokeCount": 7
+    },
+    {
+      "glyph": "𫜹",
+      "codePoint": "U+2B739",
+      "folder": "svgsZhHans",
+      "path": "importer/data/stroke-names/component-review/sources/svgsZhHans/177977.svg",
+      "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/svgsZhHans/177977.svg",
+      "bytes": 2116,
+      "sha256": "b14ec5eefc1a6d7c6a0e848b9f9af5f9a299b5fc6645029770e7dbe8ee1d9993",
+      "gitBlobSha": "ce1086434ea45e282ae626a07af4037614952b44",
+      "strokeCount": 3
+    },
+    {
+      "glyph": "𦍌",
+      "codePoint": "U+2634C",
+      "folder": "svgsZhHant",
+      "path": "importer/data/stroke-names/component-review/sources/svgsZhHant/156492.svg",
+      "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/svgsZhHant/156492.svg",
+      "bytes": 3579,
+      "sha256": "4f828f2184644d373c3c15ea5ea96f5a39d82cf4809531f05a2d0a906c5c2f01",
+      "gitBlobSha": "48b8100d883d72264bfa29013b3e2d40c3d4b3e2",
+      "strokeCount": 6
+    },
+    {
+      "glyph": "𦥑",
+      "codePoint": "U+26951",
+      "folder": "svgsZhHant",
+      "path": "importer/data/stroke-names/component-review/sources/svgsZhHant/158033.svg",
+      "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/svgsZhHant/158033.svg",
+      "bytes": 3468,
+      "sha256": "6a242fe159db5da0c3271f3f5c20328641f4a9875324e8df9d68e5c2701b41c4",
+      "gitBlobSha": "a3606e1461042cc98565353735ac654d5dd4810f",
+      "strokeCount": 7
+    },
+    {
+      "glyph": "𧾷",
+      "codePoint": "U+27FB7",
+      "folder": "svgsZhHant",
+      "path": "importer/data/stroke-names/component-review/sources/svgsZhHant/163767.svg",
+      "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/svgsZhHant/163767.svg",
+      "bytes": 3603,
+      "sha256": "d0ffa90b4c9221a5346bfcede129e20f81a4259b05b27b32612a4c43c12dc4d9",
+      "gitBlobSha": "855c9d5a39ac7540e4644959f32bdd53ac5aed92",
+      "strokeCount": 7
+    },
+    {
+      "glyph": "𫜹",
+      "codePoint": "U+2B739",
+      "folder": "svgsZhHant",
+      "path": "importer/data/stroke-names/component-review/sources/svgsZhHant/177977.svg",
+      "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/svgsZhHant/177977.svg",
+      "bytes": 2116,
+      "sha256": "b14ec5eefc1a6d7c6a0e848b9f9af5f9a299b5fc6645029770e7dbe8ee1d9993",
+      "gitBlobSha": "ce1086434ea45e282ae626a07af4037614952b44",
+      "strokeCount": 3
+    },
+    {
+      "glyph": "𠘨",
+      "codePoint": "U+20628",
+      "folder": "svgsJa",
+      "path": "importer/data/stroke-names/component-review/sources/svgsJa/132648.svg",
+      "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/svgsJa/132648.svg",
+      "bytes": 2011,
+      "sha256": "2480bb84de63a16d0a8fe7ef195f9472cb80a19a1ac524c2dc40401b472a7450",
+      "gitBlobSha": "5e044be1ba9be3ecf3da744c43b1c3f11c888cd6",
+      "strokeCount": 2
+    },
+    {
+      "glyph": "𤴔",
+      "codePoint": "U+24D14",
+      "folder": "svgsJa",
+      "path": "importer/data/stroke-names/component-review/sources/svgsJa/150804.svg",
+      "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/svgsJa/150804.svg",
+      "bytes": 2967,
+      "sha256": "0ee426f3c8a29bb8e124a31176a6be8316cb533a7be05da6d494698ecc351e20",
+      "gitBlobSha": "a5d44d801259df23c0a9b16464f76d28807db79a",
+      "strokeCount": 5
+    },
+    {
+      "glyph": "𥫗",
+      "codePoint": "U+25AD7",
+      "folder": "svgsJa",
+      "path": "importer/data/stroke-names/component-review/sources/svgsJa/154327.svg",
+      "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/svgsJa/154327.svg",
+      "bytes": 3318,
+      "sha256": "732d3bcfacfd41440735ad4753d5378e0423d2249e3af301d612d659b0033396",
+      "gitBlobSha": "3414300f5152e5b54cfef87852a5c0e450137131",
+      "strokeCount": 6
+    },
+    {
+      "glyph": "𦉫",
+      "codePoint": "U+2626B",
+      "folder": "svgsJa",
+      "path": "importer/data/stroke-names/component-review/sources/svgsJa/156267.svg",
+      "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/svgsJa/156267.svg",
+      "bytes": 2810,
+      "sha256": "7bf63f874dd70815b596251ab4bb260f874fa5f888c0ce274a67e9981cd63710",
+      "gitBlobSha": "845b51ee83d39338f30a66ad75e2a0e71226dcb8",
+      "strokeCount": 4
+    },
+    {
+      "glyph": "𦍌",
+      "codePoint": "U+2634C",
+      "folder": "svgsJa",
+      "path": "importer/data/stroke-names/component-review/sources/svgsJa/156492.svg",
+      "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/svgsJa/156492.svg",
+      "bytes": 3579,
+      "sha256": "c26ccb269f1b3b7d8b5455a847dbaf2eb23387034fac1d2266d90134208fbaa7",
+      "gitBlobSha": "050e51837de5673913916f4b1f404d0567daa77b",
+      "strokeCount": 6
+    },
+    {
+      "glyph": "𦥑",
+      "codePoint": "U+26951",
+      "folder": "svgsJa",
+      "path": "importer/data/stroke-names/component-review/sources/svgsJa/158033.svg",
+      "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/svgsJa/158033.svg",
+      "bytes": 3468,
+      "sha256": "6a242fe159db5da0c3271f3f5c20328641f4a9875324e8df9d68e5c2701b41c4",
+      "gitBlobSha": "a3606e1461042cc98565353735ac654d5dd4810f",
+      "strokeCount": 7
+    },
+    {
+      "glyph": "𧾷",
+      "codePoint": "U+27FB7",
+      "folder": "svgsJa",
+      "path": "importer/data/stroke-names/component-review/sources/svgsJa/163767.svg",
+      "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/svgsJa/163767.svg",
+      "bytes": 3603,
+      "sha256": "d0ffa90b4c9221a5346bfcede129e20f81a4259b05b27b32612a4c43c12dc4d9",
+      "gitBlobSha": "855c9d5a39ac7540e4644959f32bdd53ac5aed92",
+      "strokeCount": 7
+    },
+    {
+      "glyph": "𩙿",
+      "codePoint": "U+2967F",
+      "folder": "svgsJa",
+      "path": "importer/data/stroke-names/component-review/sources/svgsJa/169599.svg",
+      "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/svgsJa/169599.svg",
+      "bytes": 4287,
+      "sha256": "d957a6d3027a71033799138b05138fadd2eb9a83ee38b6ab9d0e77ba9a930d1a",
+      "gitBlobSha": "12329d2ee82f967c8256541b02ffa1e8eba45b88",
+      "strokeCount": 9
+    },
+    {
+      "glyph": "𫜹",
+      "codePoint": "U+2B739",
+      "folder": "svgsJa",
+      "path": "importer/data/stroke-names/component-review/sources/svgsJa/177977.svg",
+      "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/svgsJa/177977.svg",
+      "bytes": 2116,
+      "sha256": "b14ec5eefc1a6d7c6a0e848b9f9af5f9a299b5fc6645029770e7dbe8ee1d9993",
+      "gitBlobSha": "ce1086434ea45e282ae626a07af4037614952b44",
+      "strokeCount": 3
+    },
+    {
+      "glyph": "亀",
+      "codePoint": "U+4E80",
+      "folder": "svgsJa",
+      "path": "importer/data/stroke-names/component-review/sources/svgsJa/20096.svg",
+      "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/svgsJa/20096.svg",
+      "bytes": 6405,
+      "sha256": "4a4c3fbca5931f826f5e19ff21f01bfdba1842490c1e56225d48a6a8164d8e27",
+      "gitBlobSha": "5accb7e2b83543b1f6e5a4f6c3a1a46cb3ecf1b6",
+      "strokeCount": 11
+    },
+    {
+      "glyph": "斉",
+      "codePoint": "U+6589",
+      "folder": "svgsJa",
+      "path": "importer/data/stroke-names/component-review/sources/svgsJa/25993.svg",
+      "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/svgsJa/25993.svg",
+      "bytes": 4408,
+      "sha256": "306d08cc1729ed1aab504eb6b399688124cf0fe9ce4e0ac52bb813d324cab31c",
+      "gitBlobSha": "4119b9dcff595b063552505a627cae1f8279b650",
+      "strokeCount": 8
+    },
+    {
+      "glyph": "歯",
+      "codePoint": "U+6B6F",
+      "folder": "svgsJa",
+      "path": "importer/data/stroke-names/component-review/sources/svgsJa/27503.svg",
+      "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/svgsJa/27503.svg",
+      "bytes": 5414,
+      "sha256": "fce1900627c96b2ac3afa7895fe3b17153b804363b30acaeb1518cbf33522048",
+      "gitBlobSha": "234047ec24ec1bf146408ba6d8ce4010a69bb0f8",
+      "strokeCount": 12
+    },
+    {
+      "glyph": "竜",
+      "codePoint": "U+7ADC",
+      "folder": "svgsJa",
+      "path": "importer/data/stroke-names/component-review/sources/svgsJa/31452.svg",
+      "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/svgsJa/31452.svg",
+      "bytes": 5289,
+      "sha256": "94fcb54fd077887241b4abbadbc2ac0b13644a15b42ced1702f9d64a6e1a8321",
+      "gitBlobSha": "8857025a3e93bf9ebbbf1e5209cd9454d5c608f7",
+      "strokeCount": 10
+    },
+    {
+      "glyph": "鼡",
+      "codePoint": "U+9F21",
+      "folder": "svgsJa",
+      "path": "importer/data/stroke-names/component-review/sources/svgsJa/40737.svg",
+      "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/svgsJa/40737.svg",
+      "bytes": 4329,
+      "sha256": "0b0d49b23e343d1b6e65d4d65d75f5dbd754aa7c1cac8160f380e4cfee19f9af",
+      "gitBlobSha": "6dc800552da3484eceea6a6ce073d59804faaf0f",
+      "strokeCount": 8
+    }
+  ],
+  "licenses": [
+    {
+      "path": "importer/data/stroke-names/component-review/sources/COPYING.txt",
+      "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/licenses/COPYING.txt",
+      "sha256": "19baa5148c9709776a95d78bf451a909086d7eb424b548c044c70fc1bf8330f2",
+      "bytes": 1495
+    },
+    {
+      "path": "importer/data/stroke-names/component-review/sources/ARPHICPL.txt",
+      "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/licenses/APL/english/ARPHICPL.TXT",
+      "sha256": "3a5e90c0957524a89e48203febcd4492ca4393678abaa7e5b4d70f3ff32b386d",
+      "bytes": 6901
+    }
+  ]
+}

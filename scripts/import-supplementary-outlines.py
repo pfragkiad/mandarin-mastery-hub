@@ -25,6 +25,16 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 BASE = 'https://raw.githubusercontent.com/parsimonhi/animCJK/master'
 
+# Source-reviewed additions requested in the non-character component audit. These
+# are exact source code points, not owner-approved look-alike links. Their pinned
+# SVG bytes/counts and separate manifest are generated offline by
+# import-component-stroke-supplements.py; the original REVIEWED outputs stay intact.
+SOURCE_REVIEWED_COMPONENTS = [
+    ('亀', 'svgsJa'), ('斉', 'svgsJa'), ('歯', 'svgsJa'), ('竜', 'svgsJa'), ('鼡', 'svgsJa'),
+    ('𠘨', 'svgsZhHans'), ('𤴔', 'svgsZhHans'), ('𥫗', 'svgsZhHans'),
+    ('𦍌', 'svgsZhHans'), ('𧾷', 'svgsZhHans'), ('𫜹', 'svgsZhHans'),
+]
+
 # Reviewed by the project owner (Nov 2026): ⺿ uses AnimCJK's Taiwan-style (ZhHant) 艹,
 # which AnimCJK draws with 4 strokes in the order 竖 横 横 撇, matching the radical file.
 REVIEWED = [

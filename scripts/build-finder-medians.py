@@ -9,7 +9,7 @@ the recorded medians into one compact, lazily loaded file.
 Sources (recorded geometry only, never inferred):
   * hanzi-writer-data 2.0.1 (derived from Make Me a Hanzi, Arphic Public License),
     downloaded from the npm registry and checked against RECORDED_SHA256.
-  * Owner-reviewed supplementary outlines in public/data/supplementary-outlines,
+  * Owner-reviewed supplementary and source-reviewed exact component outlines,
     but only those recorded under the same exact code point (recordedAs == glyph);
     reviewed look-alike links stay Practice-only so a drawing of 冗 never "finds" ⺴.
 
@@ -25,7 +25,7 @@ character per coordinate, so a glyph is one string of strokes * POINTS * 2 chars
 
 Run from the repository root: python3 scripts/build-finder-medians.py
 """
-import hashlib, io, json, math, os, tarfile, urllib.request
+import argparse, hashlib, io, json, math, os, tarfile, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TARBALL = 'https://registry.npmjs.org/hanzi-writer-data/-/hanzi-writer-data-2.0.1.tgz'
@@ -73,17 +73,46 @@ def encode(medians):
     return ''.join(chars)
 
 
+def load_local_package():
+    """Read self-hosted Hanzi Writer Data 2.0.1 files and verify every file checksum."""
+    base = os.path.join(ROOT, 'public', 'data', 'hanzi-writer-data')
+    manifest_path = os.path.join(base, 'manifest.json')
+    if not os.path.isfile(manifest_path):
+        return None
+    manifest = json.load(open(manifest_path, encoding='utf-8'))
+    if manifest.get('archiveSha256') != RECORDED_SHA256:
+        raise SystemExit('Local hanzi-writer-data manifest checksum mismatch')
+    files = manifest['files']
+
+    def read_medians(glyph):
+        entry = files[glyph]
+        raw = open(os.path.join(base, entry['file']), 'rb').read()
+        if hashlib.sha256(raw).hexdigest() != entry['sha256']:
+            raise SystemExit(f'Local hanzi-writer-data checksum mismatch for {glyph}')
+        return json.loads(raw)['medians']
+
+    return {glyph: (lambda g=glyph: read_medians(g)) for glyph in files}
+
+
 def main():
-    raw = urllib.request.urlopen(TARBALL).read()
-    digest = hashlib.sha256(raw).hexdigest()
-    if digest != RECORDED_SHA256:
-        raise SystemExit(f'hanzi-writer-data tarball checksum changed: {digest}')
-    package = {}
-    with tarfile.open(fileobj=io.BytesIO(raw), mode='r:gz') as tar:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--check', action='store_true', help='Verify both generated finder files without writing.')
+    parser.add_argument('--download', action='store_true', help='Download the pinned npm tarball instead of reading self-hosted files.')
+    args = parser.parse_args()
+    package = None if args.download else load_local_package()
+    tar = None
+    if package is None:
+        raw = urllib.request.urlopen(TARBALL).read()
+        digest = hashlib.sha256(raw).hexdigest()
+        if digest != RECORDED_SHA256:
+            raise SystemExit(f'hanzi-writer-data tarball checksum changed: {digest}')
+        tar = tarfile.open(fileobj=io.BytesIO(raw), mode='r:gz')
+        package = {}
         for member in tar.getmembers():
             name = member.name.removeprefix('package/')
             if name.endswith('.json') and name != 'package.json' and '/' not in name:
-                package[name[:-5]] = member
+                package[name[:-5]] = lambda m=member: json.load(tar.extractfile(m))['medians']
+    try:
         glyphs = []
         for file, key in (('characters', 'characters'), ('components', 'components'), ('radicals', 'radicals')):
             rows = json.load(open(os.path.join(ROOT, 'public', 'data', f'{file}.json'), encoding='utf-8'))[key]
@@ -91,11 +120,14 @@ def main():
         families = json.load(open(os.path.join(ROOT, 'public', 'data', 'radical-strokes.json'), encoding='utf-8'))['families']
         glyphs += [form['character'] for family in families for form in family['forms']]
         manifest = json.load(open(os.path.join(ROOT, 'src', 'data', 'supplementary-outlines.json'), encoding='utf-8'))
+        # Source-reviewed component entries are exact code points, never owner
+        # look-alike approvals. Existing reviewed entries retain priority.
+        components = json.load(open(os.path.join(ROOT, 'src', 'data', 'component-stroke-outlines.json'), encoding='utf-8'))
+        manifest = {**components, **manifest}
         index, sources, missing = {}, {}, []
         for glyph in dict.fromkeys(glyphs):
             if glyph in package:
-                medians = json.load(tar.extractfile(package[glyph]))['medians']
-                index[glyph] = encode(medians)
+                index[glyph] = encode(package[glyph]())
             elif glyph in manifest and manifest[glyph]['recordedAs'] == glyph:
                 record = json.load(open(os.path.join(ROOT, 'public', manifest[glyph]['file'].lstrip('/')), encoding='utf-8'))
                 if record['character'] != glyph:
@@ -104,6 +136,9 @@ def main():
                 sources[glyph] = record['source']['name']
             else:
                 missing.append(glyph)
+    finally:
+        if tar is not None:
+            tar.close()
     out = {
         'about': 'Hanzi finder comparison index: recorded stroke medians only, resampled and quantised. Built by scripts/build-finder-medians.py.',
         'source': {'name': 'hanzi-writer-data', 'version': '2.0.1', 'derivedFrom': 'Make Me a Hanzi', 'license': 'Arphic Public License', 'tarball': TARBALL, 'sha256': RECORDED_SHA256},
@@ -112,13 +147,20 @@ def main():
         'missing': missing,
         'glyphs': index,
     }
-    with open(OUT, 'w', encoding='utf-8') as f:
-        json.dump(out, f, ensure_ascii=False, separators=(',', ':'))
+    encoded_index = json.dumps(out, ensure_ascii=False, separators=(',', ':'))
+    if args.check:
+        assert open(OUT, encoding='utf-8').read() == encoded_index, 'Stale finder medians'
+    else:
+        with open(OUT, 'w', encoding='utf-8', newline='\n') as f:
+            f.write(encoded_index)
     # Tiny static copy of `missing` so detail cards can offer "Find similar" only for
     # glyphs the index covers, without fetching the whole index.
-    with open(MISSING_OUT, 'w', encoding='utf-8') as f:
-        json.dump({'about': 'Catalogue glyphs without recorded finder geometry; copy of finder-medians.json missing, written by scripts/build-finder-medians.py.', 'missing': missing}, f, ensure_ascii=False, indent=1)
-        f.write('\n')
+    encoded_missing = json.dumps({'about': 'Catalogue glyphs without recorded finder geometry; copy of finder-medians.json missing, written by scripts/build-finder-medians.py.', 'missing': missing}, ensure_ascii=False, indent=1) + '\n'
+    if args.check:
+        assert open(MISSING_OUT, encoding='utf-8').read() == encoded_missing, 'Stale finder missing-geometry list'
+    else:
+        with open(MISSING_OUT, 'w', encoding='utf-8', newline='\n') as f:
+            f.write(encoded_missing)
     print(f'{len(index)} glyphs, {len(missing)} without recorded geometry, {os.path.getsize(OUT) // 1024} KB')
 
 

@@ -58,7 +58,7 @@ describe('complementary recorded and provisional stroke names', () => {
   it('uses the exact-position website choice with attribution and keeps its source version provisional', async () => {
     prepare('亂');
     const result = await names('亂');
-    expect(result?.[11]).toMatchObject({ name: '点', pinyin: 'diǎn', provisional: true });
+    expect(result?.[11]).toMatchObject({ name: '点', pinyin: 'diǎn', provisional: true, alternatives: ['点', '捺'] });
     expect(result?.[11]?.ambiguous).not.toBe(true);
     expect(result?.[11]?.source).toContain('https://www.dancihu.com/bishun/4e82.htm');
     expect(fixture().records['亂'].strokes[11].alternatives).toContain('捺');

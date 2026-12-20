@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "sourceFile": "importer/data/stroke-names/materials/raw/Unicode-17.0.0-NamesList.txt",
+  "sourceSha256": "0dcedcb47ab03d71bdd6864dd6224508c5722c9556786b1c65c8d7296cad3af4",
+  "sourceUrl": "https://www.unicode.org/Public/17.0.0/ucd/NamesList.txt",
+  "method": "Exact CJK STROKE abbreviations from Unicode NamesList, not a choice between multiple Chinese names sharing a printed symbol.",
+  "records": [
+    {
+      "codePoint": "U+31C0",
+      "symbol": "㇀",
+      "abbreviation": "T"
+    },
+    {
+      "codePoint": "U+31C1",
+      "symbol": "㇁",
+      "abbreviation": "WG"
+    },
+    {
+      "codePoint": "U+31C2",
+      "symbol": "㇂",
+      "abbreviation": "XG"
+    },
+    {
+      "codePoint": "U+31C3",
+      "symbol": "㇃",
+      "abbreviation": "BXG"
+    },
+    {
+      "codePoint": "U+31C4",
+      "symbol": "㇄",
+      "abbreviation": "SW"
+    },
+    {
+      "codePoint": "U+31C5",
+      "symbol": "㇅",
+      "abbreviation": "HZZ"
+    },
+    {
+      "codePoint": "U+31C6",
+      "symbol": "㇆",
+      "abbreviation": "HZG"
+    },
+    {
+      "codePoint": "U+31C7",
+      "symbol": "㇇",
+      "abbreviation": "HP"
+    },
+    {
+      "codePoint": "U+31C8",
+      "symbol": "㇈",
+      "abbreviation": "HZWG"
+    },
+    {
+      "codePoint": "U+31C9",
+      "symbol": "㇉",
+      "abbreviation": "SZWG"
+    },
+    {
+      "codePoint": "U+31CA",
+      "symbol": "㇊",
+      "abbreviation": "HZT"
+    },
+    {
+      "codePoint": "U+31CB",
+      "symbol": "㇋",
+      "abbreviation": "HZZP"
+    },
+    {
+      "codePoint": "U+31CC",
+      "symbol": "㇌",
+      "abbreviation": "HPWG"
+    },
+    {
+      "codePoint": "U+31CD",
+      "symbol": "㇍",
+      "abbreviation": "HZW"
+    },
+    {
+      "codePoint": "U+31CE",
+      "symbol": "㇎",
+      "abbreviation": "HZZZ"
+    },
+    {
+      "codePoint": "U+31CF",
+      "symbol": "㇏",
+      "abbreviation": "N"
+    },
+    {
+      "codePoint": "U+31D0",
+      "symbol": "㇐",
+      "abbreviation": "H"
+    },
+    {
+      "codePoint": "U+31D1",
+      "symbol": "㇑",
+      "abbreviation": "S"
+    },
+    {
+      "codePoint": "U+31D2",
+      "symbol": "㇒",
+      "abbreviation": "P"
+    },
+    {
+      "codePoint": "U+31D3",
+      "symbol": "㇓",
+      "abbreviation": "SP"
+    },
+    {
+      "codePoint": "U+31D4",
+      "symbol": "㇔",
+      "abbreviation": "D"
+    },
+    {
+      "codePoint": "U+31D5",
+      "symbol": "㇕",
+      "abbreviation": "HZ"
+    },
+    {
+      "codePoint": "U+31D6",
+      "symbol": "㇖",
+      "abbreviation": "HG"
+    },
+    {
+      "codePoint": "U+31D7",
+      "symbol": "㇗",
+      "abbreviation": "SZ"
+    },
+    {
+      "codePoint": "U+31D8",
+      "symbol": "㇘",
+      "abbreviation": "SWZ"
+    },
+    {
+      "codePoint": "U+31D9",
+      "symbol": "㇙",
+      "abbreviation": "ST"
+    },
+    {
+      "codePoint": "U+31DA",
+      "symbol": "㇚",
+      "abbreviation": "SG"
+    },
+    {
+      "codePoint": "U+31DB",
+      "symbol": "㇛",
+      "abbreviation": "PD"
+    },
+    {
+      "codePoint": "U+31DC",
+      "symbol": "㇜",
+      "abbreviation": "PZ"
+    },
+    {
+      "codePoint": "U+31DD",
+      "symbol": "㇝",
+      "abbreviation": "TN"
+    },
+    {
+      "codePoint": "U+31DE",
+      "symbol": "㇞",
+      "abbreviation": "SZZ"
+    },
+    {
+      "codePoint": "U+31DF",
+      "symbol": "㇟",
+      "abbreviation": "SWG"
+    }
+  ]
+}

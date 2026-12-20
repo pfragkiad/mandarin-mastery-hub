@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "sourceFile": "importer/data/stroke-names/materials/raw/kanjivg-20260714.xml.gz",
+  "sourceSha256": "d4a8e5e11533fe6a5d81a158b2c153964322641d2982c90a919461f3c06dca6b",
+  "sourceUrl": "https://github.com/KanjiVG/kanjivg/releases/download/r20260714/kanjivg-20260714.xml.gz",
+  "method": "Parsed original XML path type attributes in recorded document order. Alphabetic subtype suffixes are retained; they are not independently interpreted.",
+  "records": [
+    {
+      "glyph": "亀",
+      "id": "kvg:kanji_04e80",
+      "strokeTypes": [
+        "㇒",
+        "㇇",
+        "㇑",
+        "㇕a",
+        "㇐a",
+        "㇐a",
+        "㇑",
+        "㇕a",
+        "㇐a",
+        "㇐a",
+        "㇟"
+      ],
+      "region": "Japan"
+    },
+    {
+      "glyph": "斉",
+      "id": "kvg:kanji_06589",
+      "strokeTypes": [
+        "㇑a",
+        "㇐",
+        "㇒",
+        "㇏",
+        "㇒",
+        "㇐a",
+        "㇐a",
+        "㇑"
+      ],
+      "region": "Japan"
+    },
+    {
+      "glyph": "歯",
+      "id": "kvg:kanji_06b6f",
+      "strokeTypes": [
+        "㇑a",
+        "㇐b",
+        "㇑a",
+        "㇐",
+        "㇔",
+        "㇒",
+        "㇐",
+        "㇑",
+        "㇒",
+        "㇔/㇏",
+        "㇗a",
+        "㇑"
+      ],
+      "region": "Japan"
+    },
+    {
+      "glyph": "竜",
+      "id": "kvg:kanji_07adc",
+      "strokeTypes": [
+        "㇑a",
+        "㇐",
+        "㇔",
+        "㇒",
+        "㇐",
+        "㇑",
+        "㇕a",
+        "㇐a",
+        "㇐a",
+        "㇟"
+      ],
+      "region": "Japan"
+    },
+    {
+      "glyph": "鼡",
+      "id": "kvg:kanji_09f21",
+      "strokeTypes": [
+        "㇔",
+        "㇔",
+        "㇒",
+        "㇒",
+        "㇈",
+        "㇐",
+        "㇐",
+        "㇑"
+      ],
+      "region": "Japan"
+    },
+    {
+      "glyph": "𦥑",
+      "id": "kvg:kanji_26951",
+      "strokeTypes": [
+        "㇒",
+        "㇑",
+        "㇐",
+        "㇐",
+        "㇕",
+        "㇐",
+        "㇐"
+      ],
+      "region": "Japan"
+    }
+  ],
+  "copyright": "Copyright (C) 2009-2013 Ulrich Apel",
+  "sourceWebsite": "https://kanjivg.tagaini.net/",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+}

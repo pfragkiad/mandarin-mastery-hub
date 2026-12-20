@@ -1,10 +1,17 @@
 # Stroke-name source research
 
+The subsequent [component-only audit](../../../reports/component-stroke-name-audit.md)
+covers all 22 records outside the Characters library and radical inventory. Its
+[source inputs](component-review/README.md) add eleven exact outlines and nine
+provisional name versions without changing the historical supplement or native
+recordings. Original Unicode counts retain priority where CNS/source outlines
+disagree. All available drawn paths keep the shared basic fallback.
+
 The [complete radical-variant audit](../../../reports/radical-variant-audit.md)
 and [exact review inputs](radical-form-review/README.md) cover all 68 variants,
 including source-based corrections/validations, retained contextual differences,
 missing outlines and the basic naming fallback. Ordinary component-only records
-are a separate subsequent phase.
+are now covered by the separate component audit above.
 
 Runtime integration is now documented in the
 [complementary import report](../../../reports/stroke-name-import.md) and

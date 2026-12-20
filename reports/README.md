@@ -1,5 +1,12 @@
 # Audit and review reports
 
+[Component-only stroke audit](component-stroke-name-audit.md) and its
+[JSON evidence](component-stroke-name-audit.json) complete the 22 remaining
+non-character component records after the radical phase: exact source imports,
+recorded naming versions, parent occurrences, official count conflicts and
+missing-outline dispositions. Generate/check with
+`node scripts/audit-component-stroke-names.mjs --write` / `--check`.
+
 [Radical-variant stroke audit](radical-variant-audit.md) and its
 [bound comparisons](radical-variant-audit.json) cover every one of the 68 variants,
 with current source decisions, explicit missing/derived cases and basic fallback

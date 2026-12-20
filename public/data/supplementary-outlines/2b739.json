@@ -1,0 +1,71 @@
+{
+ "character": "𫜹",
+ "source": {
+  "name": "AnimCJK",
+  "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/svgsZhHans/177977.svg",
+  "recordedAs": "𫜹",
+  "style": "Mainland (ZhHans)",
+  "license": "Arphic Public License",
+  "sha256": "b14ec5eefc1a6d7c6a0e848b9f9af5f9a299b5fc6645029770e7dbe8ee1d9993",
+  "reviewStatus": "source-reviewed-exact-code-point",
+  "ownerApprovalCreated": false,
+  "reviewNote": "Exact recorded source code point and catalogue count; no look-alike link or new owner approval."
+ },
+ "strokes": [
+  "M 784 240 C 788 404 790 519 828 581 C 834 592 840 601 836 610 C 830 625 800 641 751 664 C 735 671 723 672 712 669 C 591 644 449 628 301 613 C 280 612 273 606 284 592 C 290 584 317 556 380 569 C 523 600 626 609 674 611 C 714 613 721 582 724 554 C 732 465 728 186 717 154 C 715 143 711 129 717 119 C 739 75 759 55 778 108 C 795 156 783 196 784 240 Z",
+  "M 274 378 C 251 377 248 368 266 353 C 291 334 314 321 331 326 C 348 332 455 351 655 368 C 677 370 696 385 654 408 C 624 424 586 425 535 413 C 441 393 317 382 274 378 Z",
+  "M 256 128 C 236 127 226 116 247 100 C 266 86 291 76 313 79 C 402 95 663 121 717 119 C 729 119 726 147 717 154 C 669 198 678 162 256 128 Z"
+ ],
+ "medians": [
+  [
+   [
+    284.0,
+    605.0
+   ],
+   [
+    355.0,
+    592.0
+   ],
+   [
+    707.0,
+    638.0
+   ],
+   [
+    767.0,
+    602.0
+   ],
+   [
+    785.0,
+    583.0
+   ],
+   [
+    741.0,
+    84.0
+   ]
+  ],
+  [
+   [
+    260.0,
+    370.0
+   ],
+   [
+    321.0,
+    354.0
+   ],
+   [
+    674.0,
+    389.0
+   ]
+  ],
+  [
+   [
+    240.0,
+    116.0
+   ],
+   [
+    722.0,
+    135.0
+   ]
+  ]
+ ]
+}

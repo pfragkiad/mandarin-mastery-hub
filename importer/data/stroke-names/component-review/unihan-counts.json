@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "url": "https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip",
+  "sourceFile": "importer/data/stroke-names/component-review/raw/Unihan-17.0.0.zip",
+  "sha256": "f7a48b2b545acfaa77b2d607ae28747404ce02baefee16396c5d2d7a8ef34b5e",
+  "bytes": 8518517,
+  "member": "Unihan_IRGSources.txt",
+  "records": [
+    {
+      "glyph": "亀",
+      "property": "kTotalStrokes",
+      "values": "11",
+      "rawLine": "U+4E80\tkTotalStrokes\t11"
+    },
+    {
+      "glyph": "斉",
+      "property": "kTotalStrokes",
+      "values": "8",
+      "rawLine": "U+6589\tkTotalStrokes\t8"
+    },
+    {
+      "glyph": "歯",
+      "property": "kTotalStrokes",
+      "values": "12",
+      "rawLine": "U+6B6F\tkTotalStrokes\t12"
+    },
+    {
+      "glyph": "竜",
+      "property": "kTotalStrokes",
+      "values": "10",
+      "rawLine": "U+7ADC\tkTotalStrokes\t10"
+    },
+    {
+      "glyph": "镸",
+      "property": "kTotalStrokes",
+      "values": "7",
+      "rawLine": "U+9578\tkTotalStrokes\t7"
+    },
+    {
+      "glyph": "鼡",
+      "property": "kTotalStrokes",
+      "values": "8",
+      "rawLine": "U+9F21\tkTotalStrokes\t8"
+    },
+    {
+      "glyph": "龶",
+      "property": "kTotalStrokes",
+      "values": "4",
+      "rawLine": "U+9FB6\tkTotalStrokes\t4"
+    },
+    {
+      "glyph": "𠘨",
+      "property": "kTotalStrokes",
+      "values": "2",
+      "rawLine": "U+20628\tkTotalStrokes\t2"
+    },
+    {
+      "glyph": "𡯂",
+      "property": "kTotalStrokes",
+      "values": "3",
+      "rawLine": "U+21BC2\tkTotalStrokes\t3"
+    },
+    {
+      "glyph": "𤴔",
+      "property": "kTotalStrokes",
+      "values": "5",
+      "rawLine": "U+24D14\tkTotalStrokes\t5"
+    },
+    {
+      "glyph": "𥫗",
+      "property": "kTotalStrokes",
+      "values": "6",
+      "rawLine": "U+25AD7\tkTotalStrokes\t6"
+    },
+    {
+      "glyph": "𦉫",
+      "property": "kTotalStrokes",
+      "values": "5",
+      "rawLine": "U+2626B\tkTotalStrokes\t5"
+    },
+    {
+      "glyph": "𦍋",
+      "property": "kTotalStrokes",
+      "values": "6",
+      "rawLine": "U+2634B\tkTotalStrokes\t6"
+    },
+    {
+      "glyph": "𦍌",
+      "property": "kTotalStrokes",
+      "values": "6",
+      "rawLine": "U+2634C\tkTotalStrokes\t6"
+    },
+    {
+      "glyph": "𦥑",
+      "property": "kTotalStrokes",
+      "values": "6",
+      "rawLine": "U+26951\tkTotalStrokes\t6"
+    },
+    {
+      "glyph": "𧾷",
+      "property": "kTotalStrokes",
+      "values": "7",
+      "rawLine": "U+27FB7\tkTotalStrokes\t7"
+    },
+    {
+      "glyph": "𨸏",
+      "property": "kTotalStrokes",
+      "values": "8",
+      "rawLine": "U+28E0F\tkTotalStrokes\t8"
+    },
+    {
+      "glyph": "𩙿",
+      "property": "kTotalStrokes",
+      "values": "8",
+      "rawLine": "U+2967F\tkTotalStrokes\t8"
+    },
+    {
+      "glyph": "𩠐",
+      "property": "kTotalStrokes",
+      "values": "9",
+      "rawLine": "U+29810\tkTotalStrokes\t9"
+    },
+    {
+      "glyph": "𫜹",
+      "property": "kTotalStrokes",
+      "values": "3",
+      "rawLine": "U+2B739\tkTotalStrokes\t3"
+    },
+    {
+      "glyph": "𱷥",
+      "property": "kTotalStrokes",
+      "values": "11",
+      "rawLine": "U+31DE5\tkTotalStrokes\t11"
+    },
+    {
+      "glyph": "𲋄",
+      "property": "kTotalStrokes",
+      "values": "4",
+      "rawLine": "U+322C4\tkTotalStrokes\t4"
+    }
+  ]
+}

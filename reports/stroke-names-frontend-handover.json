@@ -21,14 +21,14 @@
     },
     {
       "path": "src/lib/stroke-names.ts",
-      "sha256": "696c30c32e972e673d8ed2284c4db60d60630a0c681bd3d2cbad97458143a21a",
-      "bytes": 5458,
+      "sha256": "9f65f0c81d2bfa0a4e1def1db82270f789cd86a27f8a145e1d58e62728dd977f",
+      "bytes": 5483,
       "hashBasis": "UTF-8 source with LF line endings"
     },
     {
       "path": "src/lib/stroke-name-supplements.ts",
-      "sha256": "e86652b502c0062355b3c0ff9cc2b65b0273a7202ae05dded8098b3f3de81379",
-      "bytes": 6123,
+      "sha256": "6b2319d615a829fc1b4aab4fcd38becdbe7ec74986a4ed13313f615eaaa0c876",
+      "bytes": 7506,
       "hashBasis": "UTF-8 source with LF line endings"
     },
     {
@@ -45,8 +45,8 @@
     },
     {
       "path": "src/lib/license-information.ts",
-      "sha256": "04f514c41b38336edb774b3d5618ed0a5f7cdf47ca489a9cc27e733275006699",
-      "bytes": 10471,
+      "sha256": "460bc6dcf89072e6148dc09cb073d3351478348a40dcb018c47c494e73c58341",
+      "bytes": 10812,
       "hashBasis": "UTF-8 source with LF line endings"
     },
     {
@@ -54,6 +54,24 @@
       "sha256": "d2a46841506d819c9e3c96bdfab2af04fa7b421507a031e6e6f09fc84fd9ed8a",
       "bytes": 893028,
       "hashBasis": "UTF-8 generated JSON with LF line endings"
+    },
+    {
+      "path": "src/lib/character-enrichment.ts",
+      "sha256": "bb6b6bc8fd80a8e69ab46d7672113167d1d47ba6739c7cd79d662058fbb0197a",
+      "bytes": 16405,
+      "hashBasis": "UTF-8 source with LF line endings"
+    },
+    {
+      "path": "src/data/component-stroke-outlines.json",
+      "sha256": "cf8cd9ede1bbb080f600ae2fa07680426cb497a47dba11a08cdffae7eebd3d57",
+      "bytes": 1306,
+      "hashBasis": "UTF-8 generated JSON with LF line endings"
+    },
+    {
+      "path": "public/data/stroke-names/component-supplements.json",
+      "sha256": "170f14c9402c0e6b34b51e2cfb796da907a8e44843f2c64f901cb02e6abd1465",
+      "bytes": 9085,
+      "hashBasis": "raw bytes"
     }
   ],
   "nativeRadicalReview": {
@@ -167,6 +185,46 @@
     ],
     "parentNamesChanged": false,
     "ownerApprovalsCreated": 0
+  },
+  "componentStrokeReview": {
+    "audit": "reports/component-stroke-name-audit.md",
+    "runtimeUrl": "/data/stroke-names/component-supplements.json",
+    "outlineManifest": "src/data/component-stroke-outlines.json",
+    "summary": {
+      "componentRecords": 1843,
+      "nonCharacterComponentRecords": 60,
+      "coveredInRadicalPhase": 38,
+      "remainingComponentRecords": 22,
+      "uncoveredRecords": 0,
+      "scannedEnrichmentFiles": 9574,
+      "candidateParents": 12,
+      "boundNamedParents": 11,
+      "rejectedParents": 1,
+      "parentOccurrences": 11,
+      "existingOutlines": 2,
+      "addedExactOutlines": 11,
+      "addedNameVersions": 9,
+      "basicFallbackOnly": 2,
+      "heldCountConflicts": 3,
+      "heldMissingExactOutlines": 6,
+      "fallbackFailures": 0,
+      "disagreementPairs": 0
+    },
+    "provisionalSourceVersions": [
+      "亀",
+      "斉",
+      "歯",
+      "竜",
+      "鼡",
+      "𤴔",
+      "𥫗",
+      "𦍌",
+      "𧾷"
+    ],
+    "basicFallbackOnly": [
+      "𠘨",
+      "𫜹"
+    ]
   },
   "coverage": {
     "scope": "Distinct exact glyphs across the original catalogue and family-selection baseline; existing recorded names plus imported source versions.",

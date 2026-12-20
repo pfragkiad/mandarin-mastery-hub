@@ -4,6 +4,7 @@
 import { z } from 'zod';
 import type { RadicalForm } from './radical-strokes';
 import type { StrokeName } from './stroke-names';
+import componentOutlines from '@/data/component-stroke-outlines.json';
 
 const nameSchema = z.object({
   name: z.string().regex(/^[\u3400-\u9fff]+(?: \/ [\u3400-\u9fff]+)*$/u),
@@ -33,10 +34,10 @@ const nameSchema = z.object({
       : !stroke.estimated && !stroke.fallbackReason);
 });
 const recordSchema = z.object({
-  character: z.string(), sourceId: z.enum(['cnchar-order', 'cnchar-trad', 'hanzilib']),
+  character: z.string(), sourceId: z.enum(['cnchar-order', 'cnchar-trad', 'hanzilib', 'kanjivg']),
   geometrySha256: z.string().regex(/^[a-f0-9]{64}$/), strokeCount: z.number().int().positive(),
   familyFormKeys: z.array(z.string()), strokes: z.array(nameSchema).min(1), provisional: z.boolean(),
-  sourceRecord: z.object({ names: z.array(z.string()).min(1), evidence: z.enum(['exact-whole-character-table', 'exact-whole-glyph-table', 'component-derived']) }).passthrough(),
+  sourceRecord: z.object({ names: z.array(z.string()).min(1), evidence: z.enum(['exact-whole-character-table', 'exact-whole-glyph-table', 'component-derived', 'unicode-equivalent-radical-table', 'regional-stroke-type-version']), region: z.string().optional(), equivalentGlyph: z.string().optional() }).passthrough(),
   sourceCandidates: z.array(z.object({ source: z.enum(['cnchar-order', 'cnchar-trad', 'hanzilib']) }).passthrough()).optional(),
   independentlyReviewed: z.literal(false),
 }).refine(record => record.strokes.length === record.strokeCount && record.sourceRecord.names.length === record.strokeCount);
@@ -46,18 +47,21 @@ const fileSchema = z.object({
   records: z.record(z.string(), recordSchema),
 });
 type SupplementalNames = z.infer<typeof fileSchema>;
-let pending: Promise<SupplementalNames | null> | null = null;
+const pending = new Map<string, Promise<SupplementalNames | null>>();
+const originalUrl = '/data/stroke-names/supplements.json';
+const componentUrl = '/data/stroke-names/component-supplements.json';
 
-function loadSupplements(): Promise<SupplementalNames | null> {
-  if (pending) return pending;
-  const request = Promise.resolve().then(() => fetch('/data/stroke-names/supplements.json')).then(async response => {
+function loadSupplements(url = originalUrl): Promise<SupplementalNames | null> {
+  const hit = pending.get(url);
+  if (hit) return hit;
+  const request = Promise.resolve().then(() => fetch(url)).then(async response => {
     if (!response.ok) throw new Error('Supplementary stroke names unavailable');
     return fileSchema.parse(await response.json());
   }).catch(() => {
-    if (pending === request) pending = null;
+    if (pending.get(url) === request) pending.delete(url);
     return null;
   });
-  pending = request;
+  pending.set(url, request);
   return request;
 }
 
@@ -65,9 +69,19 @@ function loadSupplements(): Promise<SupplementalNames | null> {
  * ambiguous and derived form records remain governed by their original source. */
 export async function supplementalStrokeNames(character: string, form?: RadicalForm): Promise<StrokeName[] | null> {
   if ([...character].length !== 1 || (form && (form.character !== character || form.record.status !== 'unrecorded'))) return null;
-  const file = await loadSupplements();
-  const record = file?.records[character];
+  let file = await loadSupplements();
+  let record = file?.records[character];
+  // The separate component source version is lazy and exact-indexed. Original
+  // records retain priority; no family selection can acquire these names.
+  const component = (componentOutlines as Record<string, { recordedAs: string; style: string } | undefined>)[character];
+  const componentVersion = !record && !form && component?.recordedAs === character;
+  if (componentVersion) {
+    file = await loadSupplements(componentUrl);
+    record = file?.records[character];
+  }
   if (!file || !record || record.character !== character) return null;
+  if (record.sourceId === 'kanjivg' && (!componentVersion || component?.style !== 'Japan (Ja)' || record.sourceRecord.region !== 'Japan (Ja)')) return null;
+  if (record.sourceRecord.evidence === 'unicode-equivalent-radical-table' && (!componentVersion || record.sourceRecord.equivalentGlyph !== character)) return null;
   // Attribution must point to this exact glyph, even when two websites agree.
   if (record.strokes.some(stroke => stroke.websiteEvidence?.some(item => item.url !==
     (item.source === 'dancihu' ? `https://www.dancihu.com/bishun/${character.codePointAt(0)!.toString(16)}.htm`
@@ -80,10 +94,12 @@ export async function supplementalStrokeNames(character: string, form?: RadicalF
   try {
     const { loadStrokeGeometry } = await import('./character-enrichment');
     const geometry = await loadStrokeGeometry(character);
+    if (componentVersion && (geometry.source?.recordedAs !== character || geometry.source.style !== component?.style)) return null;
     if (geometry.checksum !== record.geometrySha256 || geometry.data.strokes.length !== record.strokeCount) return null;
-    return record.strokes.map(({ name, pinyin, ambiguous, websiteEvidence, estimated, fallbackReason }) => ({ name, pinyin,
+    return record.strokes.map(({ name, pinyin, alternatives, ambiguous, websiteEvidence, estimated, fallbackReason }) => ({ name, pinyin,
       source: websiteEvidence ? `${source}; website names: ${websiteEvidence.map(item =>
         `${item.source === 'dancihu' ? '单词乎' : item.source === 'hao86' ? '好查' : '古诗句汉语字典'} (${item.url})`).join(' + ')}` : source,
+      ...(alternatives?.length ? { alternatives } : {}),
       ...(record.provisional ? { provisional: true } : {}),
       ...(estimated ? { estimated: true } : {}),
       ...(fallbackReason ? { fallbackReason } : {}),

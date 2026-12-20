@@ -23,16 +23,18 @@ def build():
     files = ['public/data/stroke-names/supplements.json', 'src/lib/stroke-names.ts',
              'src/lib/stroke-name-supplements.ts', 'src/lib/stroke-name-fallback.ts',
              'src/components/tutor/writing-practice.tsx', 'src/lib/license-information.ts',
-             'public/data/radical-strokes.json']
+             'public/data/radical-strokes.json', 'src/lib/character-enrichment.ts',
+             'src/data/component-stroke-outlines.json', 'public/data/stroke-names/component-supplements.json']
     bindings = []
     for path in files:
         raw = (ROOT / path).read_bytes()
         code = Path(path).suffix in ['.ts', '.tsx']
-        native_metadata = path == 'public/data/radical-strokes.json'
+        native_metadata = path in ['public/data/radical-strokes.json', 'src/data/component-stroke-outlines.json']
         canonical = raw.replace(b'\r\n', b'\n') if code or native_metadata else raw
         bindings.append({'path': path, 'sha256': hashlib.sha256(canonical).hexdigest(), 'bytes': len(canonical),
                          'hashBasis': 'UTF-8 source with LF line endings' if code else 'UTF-8 generated JSON with LF line endings' if native_metadata else 'raw bytes'})
     native = load('public/data/radical-strokes.json')
+    component_audit = load('reports/component-stroke-name-audit.json')
     native_reviews = []
     for entry in load('importer/data/stroke-names/radical-form-review/review.json')['entries']:
         family = next(family for family in native['families'] if family['id'] == entry['family'])
@@ -60,6 +62,12 @@ def build():
                                     'corrections': [row for row in native_reviews if row['kind'] == 'correction'],
                                     'validations': [row for row in native_reviews if row['kind'] == 'source-validation'],
                                     'parentNamesChanged': False, 'ownerApprovalsCreated': 0},
+            'componentStrokeReview': {'audit': 'reports/component-stroke-name-audit.md',
+                                     'runtimeUrl': '/data/stroke-names/component-supplements.json',
+                                     'outlineManifest': 'src/data/component-stroke-outlines.json',
+                                     'summary': component_audit['summary'],
+                                     'provisionalSourceVersions': [row['glyph'] for row in component_audit['records'] if row['decision'] == 'import-exact-source' and row['names']],
+                                     'basicFallbackOnly': [row['glyph'] for row in component_audit['records'] if row['geometry'] and not row['names']]},
             'coverage': imported['summary']['nameCoverage'], 'import': {key: imported['summary'][key]
                 for key in ['importedGlyphs', 'importedRecordIds', 'filledFamilySelections', 'byTier', 'heldGlyphs']},
             'disagreements': batches['summary'],
@@ -111,6 +119,27 @@ Shared lookups already consume these records. Parent-character names, geometry
 and supplementary character-name data are unchanged. See the
 [radical review](radical-stroke-name-review.md) and complete
 [68-variant audit](radical-variant-audit.md) for held contextual cases and gaps.
+
+The subsequent [component audit](component-stroke-name-audit.md) completes every
+remaining component-only catalogue record: 22 reviewed, 11 exact recorded outlines
+added and nine complete provisional name versions. Five name versions use
+explicitly Japanese sources and keep that attribution; four use exact Unicode
+equivalence to recorded radical-symbol names. 𠘨 and 𫜹 have basic estimated names
+for their own recorded paths. Three count conflicts and six missing exact outlines
+stay explicit. The original catalogue counts agree with Unicode 17; different CNS
+counts do not override them. No original name record or parent mapping is replaced.
+
+The existing lazy adapter requests `/data/stroke-names/component-supplements.json`
+only for indexed component misses after the original source and supplement.
+Continue using `loadStrokeGeometry` and `strokeNames`; the small component manifest
+selects exact source outlines, with regional guards and raw SHA/count bindings.
+Where a sidecar stroke retains `alternatives`, `supplementalStrokeNames` forwards
+`StrokeName.alternatives` while `name`/`pinyin` carry the single priority name
+(or slash-separated names when `ambiguous: true` remains unresolved).
+All 13 available component-only outlines keep the basic fallback, including while
+the additional name file is slow, missing or rejected. The finder indexes the same
+11 exact outlines. These additions are separate from the historical base-coverage
+counts below; nine additional source versions do not certify nine glyphs correct.
 
 | File/API | Frontend responsibility |
 | --- | --- |

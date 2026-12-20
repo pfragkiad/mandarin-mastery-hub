@@ -1,5 +1,17 @@
 # Complementary stroke names and source versions
 
+`component-supplements.json` is a separate lazy addition for nine exact component
+records whose original lookup misses. It retains source, region, raw geometry
+SHA-256/count and explicit provisional status. Four versions use recorded
+radical-symbol sequences through exact Unicode equivalence; five use Japanese
+KanjiVG stroke types interpreted through Unicode's named stroke abbreviations,
+never by choosing a longer name for a shared printed symbol. Explicit source
+alternatives remain slash-separated. Source names never create an outline or
+replace a native/original record. See the [complete component audit](../../../reports/component-stroke-name-audit.md)
+and [source inputs](../../../importer/data/stroke-names/component-review/README.md).
+Generate/check with `python scripts/import-component-stroke-supplements.py --write`
+/ `--check`; raw archive verification is optional with `--verify-raw`.
+
 See the completed [frontend handover](../../../reports/stroke-names-frontend-handover.md)
 for the implemented adapters, display states, acceptance examples and delivery checks.
 

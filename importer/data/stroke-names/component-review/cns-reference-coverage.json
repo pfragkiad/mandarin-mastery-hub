@@ -1,0 +1,455 @@
+{
+  "schemaVersion": 1,
+  "method": "Exact Unicode-to-CNS rows and original five-class stroke sequences from the separately pinned CNS material archives. No compound stroke names or paths are inferred.",
+  "records": [
+    {
+      "glyph": "亀",
+      "cns": [
+        {
+          "cns": "3-396C",
+          "mappingMember": "Unicode/CNS2UNICODE_Unicode BMP.txt",
+          "fiveClassSequence": "35251125115",
+          "sourceStrokeCount": "11",
+          "componentIds": [
+            "63",
+            "303",
+            "316"
+          ],
+          "componentReferences": {
+            "63": "1-2B73\tF603E\t󶀾",
+            "303": "1-2E49\tF612E\t󶄮",
+            "316": "1-2E56\tF613B\t󶄻"
+          },
+          "detailNamesAvailable": false,
+          "region": "Taiwan"
+        }
+      ],
+      "detailNamesAvailableInCns": false
+    },
+    {
+      "glyph": "斉",
+      "cns": [
+        {
+          "cns": "3-2939",
+          "mappingMember": "Unicode/CNS2UNICODE_Unicode BMP.txt",
+          "fiveClassSequence": "41343211",
+          "sourceStrokeCount": "8",
+          "componentIds": [
+            "247",
+            "43",
+            "19"
+          ],
+          "componentReferences": {
+            "247": "1-2D6F\tF60F6\t󶃶",
+            "43": "1-2B5F\tF602A\t󶀪",
+            "19": "1-2B47\tF6012\t󶀒"
+          },
+          "detailNamesAvailable": false,
+          "region": "Taiwan"
+        }
+      ],
+      "detailNamesAvailableInCns": false
+    },
+    {
+      "glyph": "歯",
+      "cns": [
+        {
+          "cns": "3-3C47",
+          "mappingMember": "Unicode/CNS2UNICODE_Unicode BMP.txt",
+          "fiveClassSequence": "212143153452",
+          "sourceStrokeCount": "12",
+          "componentIds": [
+            "206",
+            "80",
+            "405"
+          ],
+          "componentReferences": {
+            "206": "1-2D46\tF60CD\t󶃍",
+            "80": "1-2C26\tF604F\t󶁏",
+            "405": "1-2F51\tF6194\t󶆔"
+          },
+          "detailNamesAvailable": false,
+          "region": "Taiwan"
+        }
+      ],
+      "detailNamesAvailableInCns": false
+    },
+    {
+      "glyph": "竜",
+      "cns": [
+        {
+          "cns": "3-3327",
+          "mappingMember": "Unicode/CNS2UNICODE_Unicode BMP.txt",
+          "fiveClassSequence": "4143125115",
+          "sourceStrokeCount": "10",
+          "componentIds": [
+            "339",
+            "316"
+          ],
+          "componentReferences": {
+            "339": "1-2E6D\tF6152\t󶅒",
+            "316": "1-2E56\tF613B\t󶄻"
+          },
+          "detailNamesAvailable": false,
+          "region": "Taiwan"
+        }
+      ],
+      "detailNamesAvailableInCns": false
+    },
+    {
+      "glyph": "镸",
+      "cns": [
+        {
+          "cns": "4-252B",
+          "mappingMember": "Unicode/CNS2UNICODE_Unicode BMP.txt",
+          "fiveClassSequence": "2111154",
+          "sourceStrokeCount": "7",
+          "componentIds": [
+            "447"
+          ],
+          "componentReferences": {
+            "447": "1-2F7B\tF61BE\t󶆾"
+          },
+          "detailNamesAvailable": false,
+          "region": "Taiwan"
+        }
+      ],
+      "detailNamesAvailableInCns": false
+    },
+    {
+      "glyph": "鼡",
+      "cns": [
+        {
+          "cns": "14-5378",
+          "mappingMember": "Unicode/CNS2UNICODE_Unicode BMP.txt",
+          "fiveClassSequence": "44335112",
+          "sourceStrokeCount": "8",
+          "componentIds": [
+            "70",
+            "6",
+            "60",
+            "97"
+          ],
+          "componentReferences": {
+            "70": "1-2B7A\tF6045\t󶁅",
+            "6": "1-2B27\t31D4\t㇔",
+            "60": "1-2B70\tF603B\t󶀻",
+            "97": "1-2C37\tF6060\t󶁠"
+          },
+          "detailNamesAvailable": false,
+          "region": "Taiwan"
+        }
+      ],
+      "detailNamesAvailableInCns": false
+    },
+    {
+      "glyph": "龶",
+      "cns": [
+        {
+          "cns": "14-7E31",
+          "mappingMember": "Unicode/CNS2UNICODE_Unicode BMP.txt",
+          "fiveClassSequence": "1121",
+          "sourceStrokeCount": "4",
+          "componentIds": [
+            "178"
+          ],
+          "componentReferences": {
+            "178": "1-2D2A\tF60B1\t󶂱"
+          },
+          "detailNamesAvailable": false,
+          "region": "Taiwan"
+        }
+      ],
+      "detailNamesAvailableInCns": false
+    },
+    {
+      "glyph": "𠘨",
+      "cns": [
+        {
+          "cns": "10-2654",
+          "mappingMember": "Unicode/CNS2UNICODE_Unicode 2.txt",
+          "fiveClassSequence": "35",
+          "sourceStrokeCount": "2",
+          "componentIds": [
+            "60"
+          ],
+          "componentReferences": {
+            "60": "1-2B70\tF603B\t󶀻"
+          },
+          "detailNamesAvailable": false,
+          "region": "Taiwan"
+        }
+      ],
+      "detailNamesAvailableInCns": false
+    },
+    {
+      "glyph": "𡯂",
+      "cns": [
+        {
+          "cns": "4-214A",
+          "mappingMember": "Unicode/CNS2UNICODE_Unicode 2.txt",
+          "fiveClassSequence": "3435",
+          "sourceStrokeCount": "4",
+          "componentIds": [
+            "48",
+            "57"
+          ],
+          "componentReferences": {
+            "48": "1-2B64\tF602F\t󶀯",
+            "57": "1-2B6D\tF6038\t󶀸"
+          },
+          "detailNamesAvailable": false,
+          "region": "Taiwan"
+        }
+      ],
+      "detailNamesAvailableInCns": false
+    },
+    {
+      "glyph": "𤴔",
+      "cns": [
+        {
+          "cns": "10-6448",
+          "mappingMember": "Unicode/CNS2UNICODE_Unicode 2.txt",
+          "fiveClassSequence": "52121",
+          "sourceStrokeCount": "5",
+          "componentIds": [
+            "17",
+            "208"
+          ],
+          "componentReferences": {
+            "17": "1-2B2D\tF6010\t󶀐",
+            "208": "1-2D48\tF60CF\t󶃏"
+          },
+          "detailNamesAvailable": false,
+          "region": "Taiwan"
+        }
+      ],
+      "detailNamesAvailableInCns": false
+    },
+    {
+      "glyph": "𥫗",
+      "cns": [
+        {
+          "cns": "10-707B",
+          "mappingMember": "Unicode/CNS2UNICODE_Unicode 2.txt",
+          "fiveClassSequence": "314314",
+          "sourceStrokeCount": "6",
+          "componentIds": [
+            "391"
+          ],
+          "componentReferences": {
+            "391": "1-2F43\tF6186\t󶆆"
+          },
+          "detailNamesAvailable": false,
+          "region": "Taiwan"
+        }
+      ],
+      "detailNamesAvailableInCns": false
+    },
+    {
+      "glyph": "𦉫",
+      "cns": [
+        {
+          "cns": "6-2228",
+          "mappingMember": "Unicode/CNS2UNICODE_Unicode 2.txt",
+          "fiveClassSequence": "2522",
+          "sourceStrokeCount": "4",
+          "componentIds": [
+            "39",
+            "3",
+            "3"
+          ],
+          "componentReferences": {
+            "39": "1-2B5B\tF6026\t󶀦",
+            "3": "1-2B23\t31D1\t㇑"
+          },
+          "detailNamesAvailable": false,
+          "region": "Taiwan"
+        }
+      ],
+      "detailNamesAvailableInCns": false
+    },
+    {
+      "glyph": "𦍋",
+      "cns": [
+        {
+          "cns": "4-246C",
+          "mappingMember": "Unicode/CNS2UNICODE_Unicode 2.txt",
+          "fiveClassSequence": "2112112",
+          "sourceStrokeCount": "7",
+          "componentIds": [
+            "205",
+            "97"
+          ],
+          "componentReferences": {
+            "205": "1-2D45\tF60CC\t󶃌",
+            "97": "1-2C37\tF6060\t󶁠"
+          },
+          "detailNamesAvailable": false,
+          "region": "Taiwan"
+        }
+      ],
+      "detailNamesAvailableInCns": false
+    },
+    {
+      "glyph": "𦍌",
+      "cns": [
+        {
+          "cns": "4-232C",
+          "mappingMember": "Unicode/CNS2UNICODE_Unicode 2.txt",
+          "fiveClassSequence": "431121",
+          "sourceStrokeCount": "6",
+          "componentIds": [
+            "407"
+          ],
+          "componentReferences": {
+            "407": "1-2F53\tF6196\t󶆖"
+          },
+          "detailNamesAvailable": false,
+          "region": "Taiwan"
+        }
+      ],
+      "detailNamesAvailableInCns": false
+    },
+    {
+      "glyph": "𦥑",
+      "cns": [
+        {
+          "cns": "4-2474",
+          "mappingMember": "Unicode/CNS2UNICODE_Unicode 2.txt",
+          "fiveClassSequence": "3211511",
+          "sourceStrokeCount": "7",
+          "componentIds": [
+            "394"
+          ],
+          "componentReferences": {
+            "394": "1-2F46\tF6189\t󶆉"
+          },
+          "detailNamesAvailable": false,
+          "region": "Taiwan"
+        }
+      ],
+      "detailNamesAvailableInCns": false
+    },
+    {
+      "glyph": "𧾷",
+      "cns": [
+        {
+          "cns": "11-2958",
+          "mappingMember": "Unicode/CNS2UNICODE_Unicode 2.txt",
+          "fiveClassSequence": "2512121",
+          "sourceStrokeCount": "7",
+          "componentIds": [
+            "119",
+            "208"
+          ],
+          "componentReferences": {
+            "119": "1-2C4D\tF6076\t󶁶",
+            "208": "1-2D48\tF60CF\t󶃏"
+          },
+          "detailNamesAvailable": false,
+          "region": "Taiwan"
+        }
+      ],
+      "detailNamesAvailableInCns": false
+    },
+    {
+      "glyph": "𨸏",
+      "cns": [
+        {
+          "cns": "6-2E45",
+          "mappingMember": "Unicode/CNS2UNICODE_Unicode 2.txt",
+          "fiveClassSequence": "32515151",
+          "sourceStrokeCount": "8",
+          "componentIds": [
+            "5",
+            "321",
+            "73"
+          ],
+          "componentReferences": {
+            "5": "1-2B24\t31D2\t㇒",
+            "321": "1-2E5B\tF6140\t󶅀",
+            "73": "1-2B7D\tF6048\t󶁈"
+          },
+          "detailNamesAvailable": false,
+          "region": "Taiwan"
+        }
+      ],
+      "detailNamesAvailableInCns": false
+    },
+    {
+      "glyph": "𩙿",
+      "cns": [
+        {
+          "cns": "11-3B75",
+          "mappingMember": "Unicode/CNS2UNICODE_Unicode 2.txt",
+          "fiveClassSequence": "341251111",
+          "sourceStrokeCount": "9",
+          "componentIds": [
+            "47",
+            "1",
+            "346",
+            "1"
+          ],
+          "componentReferences": {
+            "47": "1-2B63\tF602E\t󶀮",
+            "1": "1-2B21\t31D0\t㇐",
+            "346": "1-2E74\tF6159\t󶅙"
+          },
+          "detailNamesAvailable": false,
+          "region": "Taiwan"
+        }
+      ],
+      "detailNamesAvailableInCns": false
+    },
+    {
+      "glyph": "𩠐",
+      "cns": [
+        {
+          "cns": "6-3C79",
+          "mappingMember": "Unicode/CNS2UNICODE_Unicode 2.txt",
+          "fiveClassSequence": "5551325111",
+          "sourceStrokeCount": "10",
+          "componentIds": [
+            "170",
+            "1",
+            "392"
+          ],
+          "componentReferences": {
+            "170": "1-2D22\tF60A9\t󶂩",
+            "1": "1-2B21\t31D0\t㇐",
+            "392": "1-2F44\tF6187\t󶆇"
+          },
+          "detailNamesAvailable": false,
+          "region": "Taiwan"
+        }
+      ],
+      "detailNamesAvailableInCns": false
+    },
+    {
+      "glyph": "𫜹",
+      "cns": [],
+      "detailNamesAvailableInCns": false
+    },
+    {
+      "glyph": "𱷥",
+      "cns": [],
+      "detailNamesAvailableInCns": false
+    },
+    {
+      "glyph": "𲋄",
+      "cns": [],
+      "detailNamesAvailableInCns": false
+    }
+  ],
+  "sourceFiles": [
+    {
+      "path": "importer/data/stroke-names/materials/raw/CNS-20261028-MapingTables.zip",
+      "sha256": "605cadc2074cb5399bf03a268ab1f66a52384f08acb27021178c13d041cb87d2"
+    },
+    {
+      "path": "importer/data/stroke-names/materials/raw/CNS-20261028-Properties.zip",
+      "sha256": "dd5275cbb7a75a4f3211623f47c2e5f90c0bc9f312d0513711a8cc00bdfc62bb"
+    }
+  ]
+}

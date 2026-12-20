@@ -5,8 +5,8 @@ import { RADICAL_STROKE_SUPPLEMENTS } from './radical-stroke-supplements';
 import { loadCatalog } from './catalog-store';
 import { radicalStrokes, type RadicalForm } from './radical-strokes';
 import { supplementalStrokeNames } from './stroke-name-supplements';
-export type StrokeName = { name: string; pinyin: string; source?: string; ambiguous?: boolean; provisional?: boolean;
-  estimated?: boolean; fallbackReason?: 'source-name-conflict' };
+export type StrokeName = { name: string; pinyin: string; source?: string; alternatives?: string[];
+  ambiguous?: boolean; provisional?: boolean; estimated?: boolean; fallbackReason?: 'source-name-conflict' };
 
 type Cnchar = {
   use: (plugin: unknown) => void;

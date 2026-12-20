@@ -1,0 +1,1913 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-20",
+  "scope": "All 22 Components records outside the Characters library and exact radical-form inventory; not a claim that the Unicode ideographs have no lexical uses.",
+  "policy": "Original names first; exact bound complementary source versions second; an explicitly estimated basic name for every drawn path. No parent transfer or length-based validation.",
+  "summary": {
+    "componentRecords": 1843,
+    "nonCharacterComponentRecords": 60,
+    "coveredInRadicalPhase": 38,
+    "remainingComponentRecords": 22,
+    "uncoveredRecords": 0,
+    "scannedEnrichmentFiles": 9574,
+    "candidateParents": 12,
+    "boundNamedParents": 11,
+    "rejectedParents": 1,
+    "parentOccurrences": 11,
+    "existingOutlines": 2,
+    "addedExactOutlines": 11,
+    "addedNameVersions": 9,
+    "basicFallbackOnly": 2,
+    "heldCountConflicts": 3,
+    "heldMissingExactOutlines": 6,
+    "fallbackFailures": 0,
+    "disagreementPairs": 0
+  },
+  "bindings": {
+    "reviewSha256": "6255a8bc12f61728737923034f3f3d096df3e6d1fc6af69769f0ffbc43d65568",
+    "catalogueComponentSha256": "6c90c52f84f7bf76965e467a6a5ee3783a007b62b0dcb120a31af4f372366b4a",
+    "namesSha256": "170f14c9402c0e6b34b51e2cfb796da907a8e44843f2c64f901cb02e6abd1465",
+    "treesSha256": "c14ffa7eaead7c1f08403ca0954494ed5358b1a98441a1a800d9bbacd7c00753",
+    "parentInputs": [
+      [
+        "public/data/character-enrichment/5957.json",
+        "b3901e53b75af643f42e09ffce1fb781fcd5051742901cc81076257a3afc760b"
+      ],
+      [
+        "public/data/character-enrichment/61b2.json",
+        "68a1bfd908940d5bbdeb75771dc1236729d997e09d61f22461d379f241287549"
+      ],
+      [
+        "public/data/character-enrichment/6bd2.json",
+        "bab5baec498b114e69f8f3202389a0436c486d2819cedb625c94a76f865e0302"
+      ],
+      [
+        "public/data/character-enrichment/7d20.json",
+        "67459b9fe16d61ffc2a03e6256e25bb7841195143cace441b7adffd69ee62720"
+      ],
+      [
+        "public/data/character-enrichment/8086.json",
+        "07d02d9f48b36916fe14b4784238e6467304a8de912d3c4a9f4e507b9b85bad9"
+      ],
+      [
+        "public/data/character-enrichment/857b.json",
+        "df0bb032db48b197c5428977b73bafa1843a4eeaac381dbf8c75080769cbd083"
+      ],
+      [
+        "public/data/character-enrichment/8cac.json",
+        "6dab1668e5e99543286db7a5686fe0d075d8bc53b90ad99ced39751e83bca41f"
+      ],
+      [
+        "public/data/character-enrichment/8d23.json",
+        "1db8f8f774ec67ee4c5a391e2035b8787f5fbcfd4355553b40f21668c90fc133"
+      ],
+      [
+        "public/data/character-enrichment/9751.json",
+        "699740dc03338e43cf295dddfab95e71fb32506bdf509d233cfbed3b36508378"
+      ],
+      [
+        "public/data/character-enrichment/9752.json",
+        "2c790e9b23ab437a25b65aab6cc6799b3964003316e79ae00df9bb684900aae2"
+      ],
+      [
+        "public/data/character-enrichment/9adf.json",
+        "9cbe1bd65db34ad5a299c3b9bfbd0df7caef963bf003b0e83b37b86e1c79828e"
+      ],
+      [
+        "public/data/character-enrichment/9ea6.json",
+        "b3ca16701eee3d30b30abd6b7f6582853d94e5488d5c86ae711b3e34fa94ee31"
+      ]
+    ]
+  },
+  "coveredByRadicalPhase": [
+    "Components:⺀",
+    "Components:⺈",
+    "Components:⺊",
+    "Components:⺌",
+    "Components:⺍",
+    "Components:⺗",
+    "Components:⺮",
+    "Components:⺳",
+    "Components:⺼",
+    "Components:丬",
+    "Components:乚",
+    "Components:乛",
+    "Components:亻",
+    "Components:刂",
+    "Components:彑",
+    "Components:忄",
+    "Components:扌",
+    "Components:攵",
+    "Components:氵",
+    "Components:氺",
+    "Components:灬",
+    "Components:爫",
+    "Components:犭",
+    "Components:礻",
+    "Components:糹",
+    "Components:纟",
+    "Components:罒",
+    "Components:艹",
+    "Components:衤",
+    "Components:覀",
+    "Components:讠",
+    "Components:辶",
+    "Components:釒",
+    "Components:钅",
+    "Components:阝",
+    "Components:飠",
+    "Components:饣",
+    "Components:𧢲"
+  ],
+  "rejectedParents": [
+    {
+      "parent": "靑",
+      "reason": "missing-or-count-mismatched-name-sequence"
+    }
+  ],
+  "disagreementPairs": [],
+  "records": [
+    {
+      "id": "Components:亀",
+      "glyph": "亀",
+      "recordedRow": [
+        "亀",
+        "",
+        "",
+        "11 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 11,
+      "decision": "import-exact-source",
+      "note": "Exact Japanese code-point outline and Japanese recorded stroke-type sequence, with count/order compatibility checks. Keep the regional source version provisional; no corresponding Chinese glyph is substituted.",
+      "countEvidence": null,
+      "geometry": {
+        "sha256": "fb4ba2b78d4c252c60ff215539cc7821915a6d41d4621496addf3a4886d30e59",
+        "strokeCount": 11,
+        "source": {
+          "name": "AnimCJK",
+          "recordedAs": "亀",
+          "style": "Japan (Ja)",
+          "license": "Arphic Public License",
+          "exact": true
+        }
+      },
+      "names": [
+        {
+          "name": "撇",
+          "pinyin": "piě",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "横撇",
+          "pinyin": "héng piě",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "竖",
+          "pinyin": "shù",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "横折",
+          "pinyin": "héng zhé",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "横",
+          "pinyin": "héng",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "横",
+          "pinyin": "héng",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "竖",
+          "pinyin": "shù",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "横折",
+          "pinyin": "héng zhé",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "横",
+          "pinyin": "héng",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "横",
+          "pinyin": "héng",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "竖弯钩",
+          "pinyin": "shù wān gōu",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        }
+      ],
+      "fallback": {
+        "pathCount": 11,
+        "sourceEstimatedPaths": 0,
+        "allPathsNamed": true,
+        "allBasicPathsNamed": true
+      },
+      "sourceCandidates": [
+        {
+          "path": "importer/data/stroke-names/component-review/sources/svgsJa/20096.svg",
+          "folder": "svgsJa",
+          "strokeCount": 11,
+          "sha256": "4a4c3fbca5931f826f5e19ff21f01bfdba1842490c1e56225d48a6a8164d8e27",
+          "countMatches": true
+        }
+      ],
+      "parentComparison": {
+        "count": 0,
+        "sequences": [],
+        "occurrences": []
+      }
+    },
+    {
+      "id": "Components:斉",
+      "glyph": "斉",
+      "recordedRow": [
+        "斉",
+        "",
+        "",
+        "8 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 8,
+      "decision": "import-exact-source",
+      "note": "Exact Japanese code-point outline and Japanese recorded stroke-type sequence, with count/order compatibility checks. Keep the regional source version provisional; no corresponding Chinese glyph is substituted.",
+      "countEvidence": null,
+      "geometry": {
+        "sha256": "803ae76c066b75b9dddf06b748877403003af04c255589a889522849c7947806",
+        "strokeCount": 8,
+        "source": {
+          "name": "AnimCJK",
+          "recordedAs": "斉",
+          "style": "Japan (Ja)",
+          "license": "Arphic Public License",
+          "exact": true
+        }
+      },
+      "names": [
+        {
+          "name": "竖",
+          "pinyin": "shù",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "横",
+          "pinyin": "héng",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "撇",
+          "pinyin": "piě",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "捺",
+          "pinyin": "nà",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "撇",
+          "pinyin": "piě",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "横",
+          "pinyin": "héng",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "横",
+          "pinyin": "héng",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "竖",
+          "pinyin": "shù",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        }
+      ],
+      "fallback": {
+        "pathCount": 8,
+        "sourceEstimatedPaths": 0,
+        "allPathsNamed": true,
+        "allBasicPathsNamed": true
+      },
+      "sourceCandidates": [
+        {
+          "path": "importer/data/stroke-names/component-review/sources/svgsJa/25993.svg",
+          "folder": "svgsJa",
+          "strokeCount": 8,
+          "sha256": "306d08cc1729ed1aab504eb6b399688124cf0fe9ce4e0ac52bb813d324cab31c",
+          "countMatches": true
+        }
+      ],
+      "parentComparison": {
+        "count": 0,
+        "sequences": [],
+        "occurrences": []
+      }
+    },
+    {
+      "id": "Components:歯",
+      "glyph": "歯",
+      "recordedRow": [
+        "歯",
+        "",
+        "",
+        "12 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 12,
+      "decision": "import-exact-source",
+      "note": "Exact Japanese code-point outline and Japanese recorded stroke-type sequence, with count/order compatibility checks. Keep the regional source version provisional; no corresponding Chinese glyph is substituted.",
+      "countEvidence": null,
+      "geometry": {
+        "sha256": "39e1ae0f6c5d0ca03f6f7624997496309fa8e92f7ff5580712457d37c8bdeb88",
+        "strokeCount": 12,
+        "source": {
+          "name": "AnimCJK",
+          "recordedAs": "歯",
+          "style": "Japan (Ja)",
+          "license": "Arphic Public License",
+          "exact": true
+        }
+      },
+      "names": [
+        {
+          "name": "竖",
+          "pinyin": "shù",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "横",
+          "pinyin": "héng",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "竖",
+          "pinyin": "shù",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "横",
+          "pinyin": "héng",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "点",
+          "pinyin": "diǎn",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "撇",
+          "pinyin": "piě",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "横",
+          "pinyin": "héng",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "竖",
+          "pinyin": "shù",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "撇",
+          "pinyin": "piě",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "点 / 捺",
+          "pinyin": "diǎn / nà",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "alternatives": [
+            "点",
+            "捺"
+          ],
+          "provisional": true,
+          "ambiguous": true
+        },
+        {
+          "name": "竖折",
+          "pinyin": "shù zhé",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "竖",
+          "pinyin": "shù",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        }
+      ],
+      "fallback": {
+        "pathCount": 12,
+        "sourceEstimatedPaths": 0,
+        "allPathsNamed": true,
+        "allBasicPathsNamed": true
+      },
+      "sourceCandidates": [
+        {
+          "path": "importer/data/stroke-names/component-review/sources/svgsJa/27503.svg",
+          "folder": "svgsJa",
+          "strokeCount": 12,
+          "sha256": "fce1900627c96b2ac3afa7895fe3b17153b804363b30acaeb1518cbf33522048",
+          "countMatches": true
+        }
+      ],
+      "parentComparison": {
+        "count": 0,
+        "sequences": [],
+        "occurrences": []
+      }
+    },
+    {
+      "id": "Components:竜",
+      "glyph": "竜",
+      "recordedRow": [
+        "竜",
+        "",
+        "",
+        "10 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 10,
+      "decision": "import-exact-source",
+      "note": "Exact Japanese code-point outline and Japanese recorded stroke-type sequence, with count/order compatibility checks. Keep the regional source version provisional; no corresponding Chinese glyph is substituted.",
+      "countEvidence": null,
+      "geometry": {
+        "sha256": "04a0276fcaee3c6c4ee80c49e9fb7be85a0f725cd62792c08b7d5a52cc0b2b61",
+        "strokeCount": 10,
+        "source": {
+          "name": "AnimCJK",
+          "recordedAs": "竜",
+          "style": "Japan (Ja)",
+          "license": "Arphic Public License",
+          "exact": true
+        }
+      },
+      "names": [
+        {
+          "name": "竖",
+          "pinyin": "shù",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "横",
+          "pinyin": "héng",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "点",
+          "pinyin": "diǎn",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "撇",
+          "pinyin": "piě",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "横",
+          "pinyin": "héng",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "竖",
+          "pinyin": "shù",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "横折",
+          "pinyin": "héng zhé",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "横",
+          "pinyin": "héng",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "横",
+          "pinyin": "héng",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "竖弯钩",
+          "pinyin": "shù wān gōu",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        }
+      ],
+      "fallback": {
+        "pathCount": 10,
+        "sourceEstimatedPaths": 0,
+        "allPathsNamed": true,
+        "allBasicPathsNamed": true
+      },
+      "sourceCandidates": [
+        {
+          "path": "importer/data/stroke-names/component-review/sources/svgsJa/31452.svg",
+          "folder": "svgsJa",
+          "strokeCount": 10,
+          "sha256": "94fcb54fd077887241b4abbadbc2ac0b13644a15b42ced1702f9d64a6e1a8321",
+          "countMatches": true
+        }
+      ],
+      "parentComparison": {
+        "count": 0,
+        "sequences": [],
+        "occurrences": []
+      }
+    },
+    {
+      "id": "Components:镸",
+      "glyph": "镸",
+      "recordedRow": [
+        "镸",
+        "cháng",
+        "long",
+        "7 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 7,
+      "decision": "retain-existing-source",
+      "note": "Existing complementary recording and exact Hanzi Writer outline remain authoritative; parent comparisons do not overwrite them.",
+      "countEvidence": null,
+      "geometry": {
+        "sha256": "93055c6bbc462a05d4301658bb63dbafb34fcc39f0dee9994cc08752ce958918",
+        "strokeCount": 7,
+        "source": {
+          "name": "Hanzi Writer Data",
+          "recordedAs": "镸"
+        }
+      },
+      "names": [
+        {
+          "name": "横",
+          "pinyin": "héng",
+          "source": "hanzilib 0.0.12 · C-locale reference"
+        },
+        {
+          "name": "竖",
+          "pinyin": "shù",
+          "source": "hanzilib 0.0.12 · C-locale reference"
+        },
+        {
+          "name": "横",
+          "pinyin": "héng",
+          "source": "hanzilib 0.0.12 · C-locale reference"
+        },
+        {
+          "name": "横",
+          "pinyin": "héng",
+          "source": "hanzilib 0.0.12 · C-locale reference"
+        },
+        {
+          "name": "横",
+          "pinyin": "héng",
+          "source": "hanzilib 0.0.12 · C-locale reference"
+        },
+        {
+          "name": "撇折",
+          "pinyin": "piě zhé",
+          "source": "hanzilib 0.0.12 · C-locale reference"
+        },
+        {
+          "name": "点",
+          "pinyin": "diǎn",
+          "source": "hanzilib 0.0.12 · C-locale reference"
+        }
+      ],
+      "fallback": {
+        "pathCount": 7,
+        "sourceEstimatedPaths": 0,
+        "allPathsNamed": true,
+        "allBasicPathsNamed": true
+      },
+      "sourceCandidates": [],
+      "parentComparison": {
+        "count": 4,
+        "sequences": [
+          {
+            "names": [
+              "横",
+              "竖",
+              "横",
+              "横",
+              "横",
+              "撇折",
+              "点"
+            ],
+            "uncertain": false,
+            "count": 4,
+            "examples": [
+              "套",
+              "肆",
+              "蕻",
+              "髟"
+            ]
+          }
+        ],
+        "occurrences": [
+          {
+            "parent": "套",
+            "path": [
+              1
+            ],
+            "strokeIndices": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "names": [
+              "横",
+              "竖",
+              "横",
+              "横",
+              "横",
+              "撇折",
+              "点"
+            ],
+            "uncertain": false,
+            "treeSha256": "3103e095968e00c1900492dc251a73ed7f59435997df81b3053f317598a77844",
+            "geometrySha256": "1d395429a648ccc42ebebcd4f3fbb16d6884d629d65ae422bda80f9f69003d9b",
+            "standaloneFit": "fits-current-geometry-guards",
+            "standaloneReuseAllowed": true
+          },
+          {
+            "parent": "肆",
+            "path": [
+              0
+            ],
+            "strokeIndices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "names": [
+              "横",
+              "竖",
+              "横",
+              "横",
+              "横",
+              "撇折",
+              "点"
+            ],
+            "uncertain": false,
+            "treeSha256": "840eca0f6b94fff175ceb949d791b555cd1baad88305e454bac2e6c029090881",
+            "geometrySha256": "88f0e0a1a18021ff4b6a2d46fb230f12652fa019567259f8843702e2a3d03a99",
+            "standaloneFit": "fit-not-established",
+            "standaloneReuseAllowed": false
+          },
+          {
+            "parent": "蕻",
+            "path": [
+              1,
+              0
+            ],
+            "strokeIndices": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "names": [
+              "横",
+              "竖",
+              "横",
+              "横",
+              "横",
+              "撇折",
+              "点"
+            ],
+            "uncertain": false,
+            "treeSha256": "1a2f7b8184c38631d318de1480e17d74cfd1f65ff3fafa4f6dcba18806ba74a9",
+            "geometrySha256": "54947834bf84efb77aadead431f4d4c4f2a8490f71583c7e9594a470e591cb01",
+            "standaloneFit": "fit-not-established",
+            "standaloneReuseAllowed": false
+          },
+          {
+            "parent": "髟",
+            "path": [
+              0
+            ],
+            "strokeIndices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "names": [
+              "横",
+              "竖",
+              "横",
+              "横",
+              "横",
+              "撇折",
+              "点"
+            ],
+            "uncertain": false,
+            "treeSha256": "c6b7e4ad94e32b7ace254642ea41ad10d1e1af7c5240792f08ea399a50998ee8",
+            "geometrySha256": "68cf3b70ebad6de8700fadada2ad64370f9787da12eb18a5807573404bac9871",
+            "standaloneFit": "fit-not-established",
+            "standaloneReuseAllowed": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "Components:鼡",
+      "glyph": "鼡",
+      "recordedRow": [
+        "鼡",
+        "",
+        "",
+        "8 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 8,
+      "decision": "import-exact-source",
+      "note": "Exact Japanese code-point outline and Japanese recorded stroke-type sequence, with count/order compatibility checks. Keep the regional source version provisional; no corresponding Chinese glyph is substituted.",
+      "countEvidence": null,
+      "geometry": {
+        "sha256": "6449e546e1b97e462bf6188b6334aa19d85baecb254ec87ef8dfefbc6c20c6bc",
+        "strokeCount": 8,
+        "source": {
+          "name": "AnimCJK",
+          "recordedAs": "鼡",
+          "style": "Japan (Ja)",
+          "license": "Arphic Public License",
+          "exact": true
+        }
+      },
+      "names": [
+        {
+          "name": "点",
+          "pinyin": "diǎn",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "点",
+          "pinyin": "diǎn",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "撇",
+          "pinyin": "piě",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "撇",
+          "pinyin": "piě",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "横折弯钩",
+          "pinyin": "héng zhé wān gōu",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "横",
+          "pinyin": "héng",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "横",
+          "pinyin": "héng",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        },
+        {
+          "name": "竖",
+          "pinyin": "shù",
+          "source": "KanjiVG 2026-07-14 · Japanese stroke-type reference",
+          "provisional": true
+        }
+      ],
+      "fallback": {
+        "pathCount": 8,
+        "sourceEstimatedPaths": 0,
+        "allPathsNamed": true,
+        "allBasicPathsNamed": true
+      },
+      "sourceCandidates": [
+        {
+          "path": "importer/data/stroke-names/component-review/sources/svgsJa/40737.svg",
+          "folder": "svgsJa",
+          "strokeCount": 8,
+          "sha256": "0b0d49b23e343d1b6e65d4d65d75f5dbd754aa7c1cac8160f380e4cfee19f9af",
+          "countMatches": true
+        }
+      ],
+      "parentComparison": {
+        "count": 0,
+        "sequences": [],
+        "occurrences": []
+      }
+    },
+    {
+      "id": "Components:龶",
+      "glyph": "龶",
+      "recordedRow": [
+        "龶",
+        "",
+        "",
+        "4 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 4,
+      "decision": "retain-existing-source",
+      "note": "Existing complementary recording and exact Hanzi Writer outline remain authoritative; parent comparisons do not overwrite them.",
+      "countEvidence": null,
+      "geometry": {
+        "sha256": "e130e2bea7126e23fab76b5a11cb703ab11a0697e2aab9eb321015afd8a7c449",
+        "strokeCount": 4,
+        "source": {
+          "name": "Hanzi Writer Data",
+          "recordedAs": "龶"
+        }
+      },
+      "names": [
+        {
+          "name": "横",
+          "pinyin": "héng",
+          "source": "hanzilib 0.0.12 · C-locale reference"
+        },
+        {
+          "name": "横",
+          "pinyin": "héng",
+          "source": "hanzilib 0.0.12 · C-locale reference"
+        },
+        {
+          "name": "竖",
+          "pinyin": "shù",
+          "source": "hanzilib 0.0.12 · C-locale reference"
+        },
+        {
+          "name": "横",
+          "pinyin": "héng",
+          "source": "hanzilib 0.0.12 · C-locale reference"
+        }
+      ],
+      "fallback": {
+        "pathCount": 4,
+        "sourceEstimatedPaths": 0,
+        "allPathsNamed": true,
+        "allBasicPathsNamed": true
+      },
+      "sourceCandidates": [],
+      "parentComparison": {
+        "count": 7,
+        "sequences": [
+          {
+            "names": [
+              "横",
+              "横",
+              "竖",
+              "横"
+            ],
+            "uncertain": false,
+            "count": 6,
+            "examples": [
+              "毒",
+              "素",
+              "責",
+              "责",
+              "青",
+              "麦"
+            ]
+          },
+          {
+            "names": [
+              "横",
+              "横",
+              "竖",
+              "横"
+            ],
+            "uncertain": true,
+            "count": 1,
+            "examples": [
+              "憲"
+            ]
+          }
+        ],
+        "occurrences": [
+          {
+            "parent": "憲",
+            "path": [
+              1,
+              0
+            ],
+            "strokeIndices": [
+              3,
+              4,
+              5,
+              6
+            ],
+            "names": [
+              "横",
+              "横",
+              "竖",
+              "横"
+            ],
+            "uncertain": true,
+            "treeSha256": "52679ffed7dd6348cf63e295da015b6b332a1a6682a3b73e1a3d6d67fe3bb63f",
+            "geometrySha256": "b7f10fbd1405baaa4f34c51233253749a80f4c5d4f72109b884cbfc8f937ad75",
+            "standaloneFit": "fits-current-geometry-guards",
+            "standaloneReuseAllowed": true
+          },
+          {
+            "parent": "毒",
+            "path": [
+              0
+            ],
+            "strokeIndices": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "names": [
+              "横",
+              "横",
+              "竖",
+              "横"
+            ],
+            "uncertain": false,
+            "treeSha256": "ed5e3093624e6510a6b53af23f8b4ffcf90120fb4d8f9e589224f87ddc843925",
+            "geometrySha256": "2eeef7b98f8b729b80d811d467eaf2ca4592143f6edaf1132941c426ec22f3f4",
+            "standaloneFit": "fits-current-geometry-guards",
+            "standaloneReuseAllowed": true
+          },
+          {
+            "parent": "素",
+            "path": [
+              0
+            ],
+            "strokeIndices": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "names": [
+              "横",
+              "横",
+              "竖",
+              "横"
+            ],
+            "uncertain": false,
+            "treeSha256": "e34d08630604c2104c59aa15ae35b76503b20a4b40eef3d930c09400cc157f35",
+            "geometrySha256": "54c41d1d18a3d61d9645b1d830b455e5c5a01d1fed3c6c6e694e99bf84fcb663",
+            "standaloneFit": "fits-current-geometry-guards",
+            "standaloneReuseAllowed": true
+          },
+          {
+            "parent": "責",
+            "path": [
+              0
+            ],
+            "strokeIndices": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "names": [
+              "横",
+              "横",
+              "竖",
+              "横"
+            ],
+            "uncertain": false,
+            "treeSha256": "a337cdbc12659038d5aaf3cbfc147412b5b21faf3e26acd4676f34bcd1e15e0f",
+            "geometrySha256": "81c79db4baa82090975314870fadb1b1865ec9bf979c0bb2f236e56a41399187",
+            "standaloneFit": "fits-current-geometry-guards",
+            "standaloneReuseAllowed": true
+          },
+          {
+            "parent": "责",
+            "path": [
+              0
+            ],
+            "strokeIndices": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "names": [
+              "横",
+              "横",
+              "竖",
+              "横"
+            ],
+            "uncertain": false,
+            "treeSha256": "162fa589f3eebcf55298ce513c0088b454f15e6e75a760224db9eb206a7241cc",
+            "geometrySha256": "a58f7b7651949655fa40af5869319aab66c9ea7fe67b1111fedb63258441c8bf",
+            "standaloneFit": "fits-current-geometry-guards",
+            "standaloneReuseAllowed": true
+          },
+          {
+            "parent": "青",
+            "path": [
+              0
+            ],
+            "strokeIndices": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "names": [
+              "横",
+              "横",
+              "竖",
+              "横"
+            ],
+            "uncertain": false,
+            "treeSha256": "20dc6e887c8b19610224856af9d100750544f4d81ad5ab73d680199e3e136608",
+            "geometrySha256": "cea73597fcae7b6896e4902c574cf2dbfd1b30db6e1d60f17188cb72afd21089",
+            "standaloneFit": "fits-current-geometry-guards",
+            "standaloneReuseAllowed": true
+          },
+          {
+            "parent": "麦",
+            "path": [
+              0
+            ],
+            "strokeIndices": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "names": [
+              "横",
+              "横",
+              "竖",
+              "横"
+            ],
+            "uncertain": false,
+            "treeSha256": "98997173b6dbbd2d0f2de28b2e6b6c74c31ec10958eb0bd8b72be065264e24f6",
+            "geometrySha256": "7ed9942f7fd3ab275912f42dddf47b3c3d6e8488e3b7b96b0c84c5c46af79bcf",
+            "standaloneFit": "fits-current-geometry-guards",
+            "standaloneReuseAllowed": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "Components:𠘨",
+      "glyph": "𠘨",
+      "recordedRow": [
+        "𠘨",
+        "",
+        "",
+        "2 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 2,
+      "decision": "import-exact-source",
+      "note": "Exact recorded outline is available, but no eligible complete detailed name recording has been established. Keep every drawn path labeled with an explicitly estimated basic name.",
+      "countEvidence": null,
+      "geometry": {
+        "sha256": "a7984aa30210b00980db15c232228cf60729462693ce3495d319daf277b90bb8",
+        "strokeCount": 2,
+        "source": {
+          "name": "AnimCJK",
+          "recordedAs": "𠘨",
+          "style": "Mainland (ZhHans)",
+          "license": "Arphic Public License",
+          "exact": true
+        }
+      },
+      "names": null,
+      "fallback": {
+        "pathCount": 2,
+        "sourceEstimatedPaths": 2,
+        "allPathsNamed": true,
+        "allBasicPathsNamed": true
+      },
+      "sourceCandidates": [
+        {
+          "path": "importer/data/stroke-names/component-review/sources/svgsZhHans/132648.svg",
+          "folder": "svgsZhHans",
+          "strokeCount": 2,
+          "sha256": "2480bb84de63a16d0a8fe7ef195f9472cb80a19a1ac524c2dc40401b472a7450",
+          "countMatches": true
+        },
+        {
+          "path": "importer/data/stroke-names/component-review/sources/svgsJa/132648.svg",
+          "folder": "svgsJa",
+          "strokeCount": 2,
+          "sha256": "2480bb84de63a16d0a8fe7ef195f9472cb80a19a1ac524c2dc40401b472a7450",
+          "countMatches": true
+        }
+      ],
+      "parentComparison": {
+        "count": 0,
+        "sequences": [],
+        "occurrences": []
+      }
+    },
+    {
+      "id": "Components:𡯂",
+      "glyph": "𡯂",
+      "recordedRow": [
+        "𡯂",
+        "",
+        "",
+        "3 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 3,
+      "decision": "hold-no-exact-outline",
+      "note": "No exact-code-point outline was found in the complete pinned Hanzi Writer/AnimCJK inventories inspected. Keep unavailable; never borrow a heading or infer paths from decomposition.",
+      "countEvidence": null,
+      "geometry": null,
+      "names": null,
+      "fallback": null,
+      "sourceCandidates": [],
+      "parentComparison": {
+        "count": 0,
+        "sequences": [],
+        "occurrences": []
+      }
+    },
+    {
+      "id": "Components:𤴔",
+      "glyph": "𤴔",
+      "recordedRow": [
+        "𤴔",
+        "",
+        "",
+        "5 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 5,
+      "decision": "import-exact-source",
+      "note": "Use the explicitly recorded radical-symbol sequence through its exact Unicode Equivalent_Unified_Ideograph mapping. No parent, heading, reading or lexical identity is transferred; this remains a provisional naming source version.",
+      "countEvidence": null,
+      "geometry": {
+        "sha256": "8ea076eb18c1d7084bf576e837807dcb28ce83aee5715f3d7968129bfed101f3",
+        "strokeCount": 5,
+        "source": {
+          "name": "AnimCJK",
+          "recordedAs": "𤴔",
+          "style": "Mainland (ZhHans)",
+          "license": "Arphic Public License",
+          "exact": true
+        }
+      },
+      "names": [
+        {
+          "name": "横钩",
+          "pinyin": "héng gōu",
+          "source": "hanzilib 0.0.12 · C-locale Unicode-equivalent radical recording",
+          "provisional": true
+        },
+        {
+          "name": "竖",
+          "pinyin": "shù",
+          "source": "hanzilib 0.0.12 · C-locale Unicode-equivalent radical recording",
+          "provisional": true
+        },
+        {
+          "name": "横",
+          "pinyin": "héng",
+          "source": "hanzilib 0.0.12 · C-locale Unicode-equivalent radical recording",
+          "provisional": true
+        },
+        {
+          "name": "竖",
+          "pinyin": "shù",
+          "source": "hanzilib 0.0.12 · C-locale Unicode-equivalent radical recording",
+          "provisional": true
+        },
+        {
+          "name": "提",
+          "pinyin": "tí",
+          "source": "hanzilib 0.0.12 · C-locale Unicode-equivalent radical recording",
+          "provisional": true
+        }
+      ],
+      "fallback": {
+        "pathCount": 5,
+        "sourceEstimatedPaths": 0,
+        "allPathsNamed": true,
+        "allBasicPathsNamed": true
+      },
+      "sourceCandidates": [
+        {
+          "path": "importer/data/stroke-names/component-review/sources/svgsZhHans/150804.svg",
+          "folder": "svgsZhHans",
+          "strokeCount": 5,
+          "sha256": "0ee426f3c8a29bb8e124a31176a6be8316cb533a7be05da6d494698ecc351e20",
+          "countMatches": true
+        },
+        {
+          "path": "importer/data/stroke-names/component-review/sources/svgsJa/150804.svg",
+          "folder": "svgsJa",
+          "strokeCount": 5,
+          "sha256": "0ee426f3c8a29bb8e124a31176a6be8316cb533a7be05da6d494698ecc351e20",
+          "countMatches": true
+        }
+      ],
+      "parentComparison": {
+        "count": 0,
+        "sequences": [],
+        "occurrences": []
+      }
+    },
+    {
+      "id": "Components:𥫗",
+      "glyph": "𥫗",
+      "recordedRow": [
+        "𥫗",
+        "",
+        "",
+        "6 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 6,
+      "decision": "import-exact-source",
+      "note": "Use the explicitly recorded radical-symbol sequence through its exact Unicode Equivalent_Unified_Ideograph mapping. No parent, heading, reading or lexical identity is transferred; this remains a provisional naming source version.",
+      "countEvidence": null,
+      "geometry": {
+        "sha256": "9a01511c330df8e6aa56d697f0db30e29b4542a80088d60910099c685d1b74c3",
+        "strokeCount": 6,
+        "source": {
+          "name": "AnimCJK",
+          "recordedAs": "𥫗",
+          "style": "Mainland (ZhHans)",
+          "license": "Arphic Public License",
+          "exact": true
+        }
+      },
+      "names": [
+        {
+          "name": "撇",
+          "pinyin": "piě",
+          "source": "hanzilib 0.0.12 · C-locale Unicode-equivalent radical recording",
+          "provisional": true
+        },
+        {
+          "name": "横",
+          "pinyin": "héng",
+          "source": "hanzilib 0.0.12 · C-locale Unicode-equivalent radical recording",
+          "provisional": true
+        },
+        {
+          "name": "点",
+          "pinyin": "diǎn",
+          "source": "hanzilib 0.0.12 · C-locale Unicode-equivalent radical recording",
+          "provisional": true
+        },
+        {
+          "name": "撇",
+          "pinyin": "piě",
+          "source": "hanzilib 0.0.12 · C-locale Unicode-equivalent radical recording",
+          "provisional": true
+        },
+        {
+          "name": "横",
+          "pinyin": "héng",
+          "source": "hanzilib 0.0.12 · C-locale Unicode-equivalent radical recording",
+          "provisional": true
+        },
+        {
+          "name": "点",
+          "pinyin": "diǎn",
+          "source": "hanzilib 0.0.12 · C-locale Unicode-equivalent radical recording",
+          "provisional": true
+        }
+      ],
+      "fallback": {
+        "pathCount": 6,
+        "sourceEstimatedPaths": 0,
+        "allPathsNamed": true,
+        "allBasicPathsNamed": true
+      },
+      "sourceCandidates": [
+        {
+          "path": "importer/data/stroke-names/component-review/sources/svgsZhHans/154327.svg",
+          "folder": "svgsZhHans",
+          "strokeCount": 6,
+          "sha256": "732d3bcfacfd41440735ad4753d5378e0423d2249e3af301d612d659b0033396",
+          "countMatches": true
+        },
+        {
+          "path": "importer/data/stroke-names/component-review/sources/svgsJa/154327.svg",
+          "folder": "svgsJa",
+          "strokeCount": 6,
+          "sha256": "732d3bcfacfd41440735ad4753d5378e0423d2249e3af301d612d659b0033396",
+          "countMatches": true
+        }
+      ],
+      "parentComparison": {
+        "count": 0,
+        "sequences": [],
+        "occurrences": []
+      }
+    },
+    {
+      "id": "Components:𦉫",
+      "glyph": "𦉫",
+      "recordedRow": [
+        "𦉫",
+        "",
+        "",
+        "5 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 5,
+      "decision": "hold-source-count-conflict",
+      "note": "The catalogue count is confirmed by Unicode Unihan 17.0.0, while CNS and exact AnimCJK source geometry record a different count. Preserve the original-source priority and both official facts; no shifted sequence, majority-based count change or glyph substitution is authorized.",
+      "countEvidence": {
+        "unihan": "U+2626B\tkTotalStrokes\t5",
+        "cns": [
+          {
+            "cns": "6-2228",
+            "count": "4",
+            "fiveClassSequence": "2522"
+          }
+        ]
+      },
+      "geometry": null,
+      "names": null,
+      "fallback": null,
+      "sourceCandidates": [
+        {
+          "path": "importer/data/stroke-names/component-review/sources/svgsZhHans/156267.svg",
+          "folder": "svgsZhHans",
+          "strokeCount": 4,
+          "sha256": "7bf63f874dd70815b596251ab4bb260f874fa5f888c0ce274a67e9981cd63710",
+          "countMatches": false
+        },
+        {
+          "path": "importer/data/stroke-names/component-review/sources/svgsJa/156267.svg",
+          "folder": "svgsJa",
+          "strokeCount": 4,
+          "sha256": "7bf63f874dd70815b596251ab4bb260f874fa5f888c0ce274a67e9981cd63710",
+          "countMatches": false
+        }
+      ],
+      "parentComparison": {
+        "count": 0,
+        "sequences": [],
+        "occurrences": []
+      }
+    },
+    {
+      "id": "Components:𦍋",
+      "glyph": "𦍋",
+      "recordedRow": [
+        "𦍋",
+        "",
+        "",
+        "6 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 6,
+      "decision": "hold-no-exact-outline",
+      "note": "No exact-code-point outline was found in the complete pinned Hanzi Writer/AnimCJK inventories inspected. Keep unavailable; never borrow a heading or infer paths from decomposition.",
+      "countEvidence": null,
+      "geometry": null,
+      "names": null,
+      "fallback": null,
+      "sourceCandidates": [],
+      "parentComparison": {
+        "count": 0,
+        "sequences": [],
+        "occurrences": []
+      }
+    },
+    {
+      "id": "Components:𦍌",
+      "glyph": "𦍌",
+      "recordedRow": [
+        "𦍌",
+        "",
+        "",
+        "6 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 6,
+      "decision": "import-exact-source",
+      "note": "Use the explicitly recorded radical-symbol sequence through its exact Unicode Equivalent_Unified_Ideograph mapping. No parent, heading, reading or lexical identity is transferred; this remains a provisional naming source version.",
+      "countEvidence": null,
+      "geometry": {
+        "sha256": "e85df1b5066cb49864cfa2ebd0a08313537844a8e4a4b9dd0c0398e7b508e1ad",
+        "strokeCount": 6,
+        "source": {
+          "name": "AnimCJK",
+          "recordedAs": "𦍌",
+          "style": "Mainland (ZhHans)",
+          "license": "Arphic Public License",
+          "exact": true
+        }
+      },
+      "names": [
+        {
+          "name": "点",
+          "pinyin": "diǎn",
+          "source": "hanzilib 0.0.12 · C-locale Unicode-equivalent radical recording",
+          "provisional": true
+        },
+        {
+          "name": "撇",
+          "pinyin": "piě",
+          "source": "hanzilib 0.0.12 · C-locale Unicode-equivalent radical recording",
+          "provisional": true
+        },
+        {
+          "name": "横",
+          "pinyin": "héng",
+          "source": "hanzilib 0.0.12 · C-locale Unicode-equivalent radical recording",
+          "provisional": true
+        },
+        {
+          "name": "横",
+          "pinyin": "héng",
+          "source": "hanzilib 0.0.12 · C-locale Unicode-equivalent radical recording",
+          "provisional": true
+        },
+        {
+          "name": "竖",
+          "pinyin": "shù",
+          "source": "hanzilib 0.0.12 · C-locale Unicode-equivalent radical recording",
+          "provisional": true
+        },
+        {
+          "name": "横",
+          "pinyin": "héng",
+          "source": "hanzilib 0.0.12 · C-locale Unicode-equivalent radical recording",
+          "provisional": true
+        }
+      ],
+      "fallback": {
+        "pathCount": 6,
+        "sourceEstimatedPaths": 0,
+        "allPathsNamed": true,
+        "allBasicPathsNamed": true
+      },
+      "sourceCandidates": [
+        {
+          "path": "importer/data/stroke-names/component-review/sources/svgsZhHans/156492.svg",
+          "folder": "svgsZhHans",
+          "strokeCount": 6,
+          "sha256": "4f828f2184644d373c3c15ea5ea96f5a39d82cf4809531f05a2d0a906c5c2f01",
+          "countMatches": true
+        },
+        {
+          "path": "importer/data/stroke-names/component-review/sources/svgsZhHant/156492.svg",
+          "folder": "svgsZhHant",
+          "strokeCount": 6,
+          "sha256": "4f828f2184644d373c3c15ea5ea96f5a39d82cf4809531f05a2d0a906c5c2f01",
+          "countMatches": true
+        },
+        {
+          "path": "importer/data/stroke-names/component-review/sources/svgsJa/156492.svg",
+          "folder": "svgsJa",
+          "strokeCount": 6,
+          "sha256": "c26ccb269f1b3b7d8b5455a847dbaf2eb23387034fac1d2266d90134208fbaa7",
+          "countMatches": true
+        }
+      ],
+      "parentComparison": {
+        "count": 0,
+        "sequences": [],
+        "occurrences": []
+      }
+    },
+    {
+      "id": "Components:𦥑",
+      "glyph": "𦥑",
+      "recordedRow": [
+        "𦥑",
+        "",
+        "",
+        "6 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 6,
+      "decision": "hold-source-count-conflict",
+      "note": "The catalogue count is confirmed by Unicode Unihan 17.0.0, while CNS and exact AnimCJK source geometry record a different count. Preserve the original-source priority and both official facts; no shifted sequence, majority-based count change or glyph substitution is authorized.",
+      "countEvidence": {
+        "unihan": "U+26951\tkTotalStrokes\t6",
+        "cns": [
+          {
+            "cns": "4-2474",
+            "count": "7",
+            "fiveClassSequence": "3211511"
+          }
+        ]
+      },
+      "geometry": null,
+      "names": null,
+      "fallback": null,
+      "sourceCandidates": [
+        {
+          "path": "importer/data/stroke-names/component-review/sources/svgsZhHans/158033.svg",
+          "folder": "svgsZhHans",
+          "strokeCount": 7,
+          "sha256": "6a242fe159db5da0c3271f3f5c20328641f4a9875324e8df9d68e5c2701b41c4",
+          "countMatches": false
+        },
+        {
+          "path": "importer/data/stroke-names/component-review/sources/svgsZhHant/158033.svg",
+          "folder": "svgsZhHant",
+          "strokeCount": 7,
+          "sha256": "6a242fe159db5da0c3271f3f5c20328641f4a9875324e8df9d68e5c2701b41c4",
+          "countMatches": false
+        },
+        {
+          "path": "importer/data/stroke-names/component-review/sources/svgsJa/158033.svg",
+          "folder": "svgsJa",
+          "strokeCount": 7,
+          "sha256": "6a242fe159db5da0c3271f3f5c20328641f4a9875324e8df9d68e5c2701b41c4",
+          "countMatches": false
+        }
+      ],
+      "parentComparison": {
+        "count": 0,
+        "sequences": [],
+        "occurrences": []
+      }
+    },
+    {
+      "id": "Components:𧾷",
+      "glyph": "𧾷",
+      "recordedRow": [
+        "𧾷",
+        "",
+        "",
+        "7 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 7,
+      "decision": "import-exact-source",
+      "note": "Use the explicitly recorded radical-symbol sequence through its exact Unicode Equivalent_Unified_Ideograph mapping. No parent, heading, reading or lexical identity is transferred; this remains a provisional naming source version.",
+      "countEvidence": null,
+      "geometry": {
+        "sha256": "78b45a25ba3def4013ccbdbf09d50f19815353ea92a4b82946f51c9febe194d0",
+        "strokeCount": 7,
+        "source": {
+          "name": "AnimCJK",
+          "recordedAs": "𧾷",
+          "style": "Mainland (ZhHans)",
+          "license": "Arphic Public License",
+          "exact": true
+        }
+      },
+      "names": [
+        {
+          "name": "竖",
+          "pinyin": "shù",
+          "source": "hanzilib 0.0.12 · C-locale Unicode-equivalent radical recording",
+          "provisional": true
+        },
+        {
+          "name": "横折",
+          "pinyin": "héng zhé",
+          "source": "hanzilib 0.0.12 · C-locale Unicode-equivalent radical recording",
+          "provisional": true
+        },
+        {
+          "name": "横",
+          "pinyin": "héng",
+          "source": "hanzilib 0.0.12 · C-locale Unicode-equivalent radical recording",
+          "provisional": true
+        },
+        {
+          "name": "竖",
+          "pinyin": "shù",
+          "source": "hanzilib 0.0.12 · C-locale Unicode-equivalent radical recording",
+          "provisional": true
+        },
+        {
+          "name": "横",
+          "pinyin": "héng",
+          "source": "hanzilib 0.0.12 · C-locale Unicode-equivalent radical recording",
+          "provisional": true
+        },
+        {
+          "name": "竖",
+          "pinyin": "shù",
+          "source": "hanzilib 0.0.12 · C-locale Unicode-equivalent radical recording",
+          "provisional": true
+        },
+        {
+          "name": "提",
+          "pinyin": "tí",
+          "source": "hanzilib 0.0.12 · C-locale Unicode-equivalent radical recording",
+          "provisional": true
+        }
+      ],
+      "fallback": {
+        "pathCount": 7,
+        "sourceEstimatedPaths": 0,
+        "allPathsNamed": true,
+        "allBasicPathsNamed": true
+      },
+      "sourceCandidates": [
+        {
+          "path": "importer/data/stroke-names/component-review/sources/svgsZhHans/163767.svg",
+          "folder": "svgsZhHans",
+          "strokeCount": 7,
+          "sha256": "d0ffa90b4c9221a5346bfcede129e20f81a4259b05b27b32612a4c43c12dc4d9",
+          "countMatches": true
+        },
+        {
+          "path": "importer/data/stroke-names/component-review/sources/svgsZhHant/163767.svg",
+          "folder": "svgsZhHant",
+          "strokeCount": 7,
+          "sha256": "d0ffa90b4c9221a5346bfcede129e20f81a4259b05b27b32612a4c43c12dc4d9",
+          "countMatches": true
+        },
+        {
+          "path": "importer/data/stroke-names/component-review/sources/svgsJa/163767.svg",
+          "folder": "svgsJa",
+          "strokeCount": 7,
+          "sha256": "d0ffa90b4c9221a5346bfcede129e20f81a4259b05b27b32612a4c43c12dc4d9",
+          "countMatches": true
+        }
+      ],
+      "parentComparison": {
+        "count": 0,
+        "sequences": [],
+        "occurrences": []
+      }
+    },
+    {
+      "id": "Components:𨸏",
+      "glyph": "𨸏",
+      "recordedRow": [
+        "𨸏",
+        "",
+        "",
+        "8 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 8,
+      "decision": "hold-no-exact-outline",
+      "note": "No exact-code-point outline was found in the complete pinned Hanzi Writer/AnimCJK inventories inspected. Keep unavailable; never borrow a heading or infer paths from decomposition.",
+      "countEvidence": null,
+      "geometry": null,
+      "names": null,
+      "fallback": null,
+      "sourceCandidates": [],
+      "parentComparison": {
+        "count": 0,
+        "sequences": [],
+        "occurrences": []
+      }
+    },
+    {
+      "id": "Components:𩙿",
+      "glyph": "𩙿",
+      "recordedRow": [
+        "𩙿",
+        "",
+        "",
+        "8 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 8,
+      "decision": "hold-source-count-conflict",
+      "note": "The catalogue count is confirmed by Unicode Unihan 17.0.0, while CNS and exact AnimCJK source geometry record a different count. Preserve the original-source priority and both official facts; no shifted sequence, majority-based count change or glyph substitution is authorized.",
+      "countEvidence": {
+        "unihan": "U+2967F\tkTotalStrokes\t8",
+        "cns": [
+          {
+            "cns": "11-3B75",
+            "count": "9",
+            "fiveClassSequence": "341251111"
+          }
+        ]
+      },
+      "geometry": null,
+      "names": null,
+      "fallback": null,
+      "sourceCandidates": [
+        {
+          "path": "importer/data/stroke-names/component-review/sources/svgsJa/169599.svg",
+          "folder": "svgsJa",
+          "strokeCount": 9,
+          "sha256": "d957a6d3027a71033799138b05138fadd2eb9a83ee38b6ab9d0e77ba9a930d1a",
+          "countMatches": false
+        }
+      ],
+      "parentComparison": {
+        "count": 0,
+        "sequences": [],
+        "occurrences": []
+      }
+    },
+    {
+      "id": "Components:𩠐",
+      "glyph": "𩠐",
+      "recordedRow": [
+        "𩠐",
+        "",
+        "",
+        "9 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 9,
+      "decision": "hold-no-exact-outline",
+      "note": "No exact-code-point outline was found in the complete pinned Hanzi Writer/AnimCJK inventories inspected. Keep unavailable; never borrow a heading or infer paths from decomposition.",
+      "countEvidence": null,
+      "geometry": null,
+      "names": null,
+      "fallback": null,
+      "sourceCandidates": [],
+      "parentComparison": {
+        "count": 0,
+        "sequences": [],
+        "occurrences": []
+      }
+    },
+    {
+      "id": "Components:𫜹",
+      "glyph": "𫜹",
+      "recordedRow": [
+        "𫜹",
+        "",
+        "",
+        "3 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 3,
+      "decision": "import-exact-source",
+      "note": "Exact recorded outline is available, but no eligible complete detailed name recording has been established. Keep every drawn path labeled with an explicitly estimated basic name.",
+      "countEvidence": null,
+      "geometry": {
+        "sha256": "c052af22a87f69889723f0971637bf503887c64c53944fba9942ace4cdb55efb",
+        "strokeCount": 3,
+        "source": {
+          "name": "AnimCJK",
+          "recordedAs": "𫜹",
+          "style": "Mainland (ZhHans)",
+          "license": "Arphic Public License",
+          "exact": true
+        }
+      },
+      "names": null,
+      "fallback": {
+        "pathCount": 3,
+        "sourceEstimatedPaths": 3,
+        "allPathsNamed": true,
+        "allBasicPathsNamed": true
+      },
+      "sourceCandidates": [
+        {
+          "path": "importer/data/stroke-names/component-review/sources/svgsZhHans/177977.svg",
+          "folder": "svgsZhHans",
+          "strokeCount": 3,
+          "sha256": "b14ec5eefc1a6d7c6a0e848b9f9af5f9a299b5fc6645029770e7dbe8ee1d9993",
+          "countMatches": true
+        },
+        {
+          "path": "importer/data/stroke-names/component-review/sources/svgsZhHant/177977.svg",
+          "folder": "svgsZhHant",
+          "strokeCount": 3,
+          "sha256": "b14ec5eefc1a6d7c6a0e848b9f9af5f9a299b5fc6645029770e7dbe8ee1d9993",
+          "countMatches": true
+        },
+        {
+          "path": "importer/data/stroke-names/component-review/sources/svgsJa/177977.svg",
+          "folder": "svgsJa",
+          "strokeCount": 3,
+          "sha256": "b14ec5eefc1a6d7c6a0e848b9f9af5f9a299b5fc6645029770e7dbe8ee1d9993",
+          "countMatches": true
+        }
+      ],
+      "parentComparison": {
+        "count": 0,
+        "sequences": [],
+        "occurrences": []
+      }
+    },
+    {
+      "id": "Components:𱷥",
+      "glyph": "𱷥",
+      "recordedRow": [
+        "𱷥",
+        "",
+        "",
+        "11 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 11,
+      "decision": "hold-no-exact-outline",
+      "note": "No exact-code-point outline was found in the complete pinned Hanzi Writer/AnimCJK inventories inspected. Keep unavailable; never borrow a heading or infer paths from decomposition.",
+      "countEvidence": null,
+      "geometry": null,
+      "names": null,
+      "fallback": null,
+      "sourceCandidates": [],
+      "parentComparison": {
+        "count": 0,
+        "sequences": [],
+        "occurrences": []
+      }
+    },
+    {
+      "id": "Components:𲋄",
+      "glyph": "𲋄",
+      "recordedRow": [
+        "𲋄",
+        "",
+        "",
+        "4 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 4,
+      "decision": "hold-no-exact-outline",
+      "note": "No exact-code-point outline was found in the complete pinned Hanzi Writer/AnimCJK inventories inspected. Keep unavailable; never borrow a heading or infer paths from decomposition.",
+      "countEvidence": null,
+      "geometry": null,
+      "names": null,
+      "fallback": null,
+      "sourceCandidates": [],
+      "parentComparison": {
+        "count": 0,
+        "sequences": [],
+        "occurrences": []
+      }
+    }
+  ]
+}

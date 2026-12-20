@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-20",
+  "scope": "All 22 Components records outside the Characters library and exact radical-form inventory; not a claim that the Unicode ideographs have no lexical uses.",
+  "ownerApprovalsCreated": 0,
+  "entries": [
+    {
+      "recordId": "Components:亀",
+      "glyph": "亀",
+      "recordedRow": [
+        "亀",
+        "",
+        "",
+        "11 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 11,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/component-review/sources/svgsJa/20096.svg",
+      "nameSource": {
+        "kind": "kanjivg-regional-reference"
+      },
+      "note": "Exact Japanese code-point outline and Japanese recorded stroke-type sequence, with count/order compatibility checks. Keep the regional source version provisional; no corresponding Chinese glyph is substituted."
+    },
+    {
+      "recordId": "Components:斉",
+      "glyph": "斉",
+      "recordedRow": [
+        "斉",
+        "",
+        "",
+        "8 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 8,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/component-review/sources/svgsJa/25993.svg",
+      "nameSource": {
+        "kind": "kanjivg-regional-reference"
+      },
+      "note": "Exact Japanese code-point outline and Japanese recorded stroke-type sequence, with count/order compatibility checks. Keep the regional source version provisional; no corresponding Chinese glyph is substituted."
+    },
+    {
+      "recordId": "Components:歯",
+      "glyph": "歯",
+      "recordedRow": [
+        "歯",
+        "",
+        "",
+        "12 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 12,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/component-review/sources/svgsJa/27503.svg",
+      "nameSource": {
+        "kind": "kanjivg-regional-reference"
+      },
+      "note": "Exact Japanese code-point outline and Japanese recorded stroke-type sequence, with count/order compatibility checks. Keep the regional source version provisional; no corresponding Chinese glyph is substituted."
+    },
+    {
+      "recordId": "Components:竜",
+      "glyph": "竜",
+      "recordedRow": [
+        "竜",
+        "",
+        "",
+        "10 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 10,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/component-review/sources/svgsJa/31452.svg",
+      "nameSource": {
+        "kind": "kanjivg-regional-reference"
+      },
+      "note": "Exact Japanese code-point outline and Japanese recorded stroke-type sequence, with count/order compatibility checks. Keep the regional source version provisional; no corresponding Chinese glyph is substituted."
+    },
+    {
+      "recordId": "Components:镸",
+      "glyph": "镸",
+      "recordedRow": [
+        "镸",
+        "cháng",
+        "long",
+        "7 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 7,
+      "decision": "retain-existing-source",
+      "note": "Existing complementary recording and exact Hanzi Writer outline remain authoritative; parent comparisons do not overwrite them."
+    },
+    {
+      "recordId": "Components:鼡",
+      "glyph": "鼡",
+      "recordedRow": [
+        "鼡",
+        "",
+        "",
+        "8 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 8,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/component-review/sources/svgsJa/40737.svg",
+      "nameSource": {
+        "kind": "kanjivg-regional-reference"
+      },
+      "note": "Exact Japanese code-point outline and Japanese recorded stroke-type sequence, with count/order compatibility checks. Keep the regional source version provisional; no corresponding Chinese glyph is substituted."
+    },
+    {
+      "recordId": "Components:龶",
+      "glyph": "龶",
+      "recordedRow": [
+        "龶",
+        "",
+        "",
+        "4 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 4,
+      "decision": "retain-existing-source",
+      "note": "Existing complementary recording and exact Hanzi Writer outline remain authoritative; parent comparisons do not overwrite them."
+    },
+    {
+      "recordId": "Components:𠘨",
+      "glyph": "𠘨",
+      "recordedRow": [
+        "𠘨",
+        "",
+        "",
+        "2 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 2,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/component-review/sources/svgsZhHans/132648.svg",
+      "nameSource": null,
+      "note": "Exact recorded outline is available, but no eligible complete detailed name recording has been established. Keep every drawn path labeled with an explicitly estimated basic name."
+    },
+    {
+      "recordId": "Components:𡯂",
+      "glyph": "𡯂",
+      "recordedRow": [
+        "𡯂",
+        "",
+        "",
+        "3 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 3,
+      "decision": "hold-no-exact-outline",
+      "note": "No exact-code-point outline was found in the complete pinned Hanzi Writer/AnimCJK inventories inspected. Keep unavailable; never borrow a heading or infer paths from decomposition."
+    },
+    {
+      "recordId": "Components:𤴔",
+      "glyph": "𤴔",
+      "recordedRow": [
+        "𤴔",
+        "",
+        "",
+        "5 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 5,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/component-review/sources/svgsZhHans/150804.svg",
+      "nameSource": {
+        "kind": "unicode-equivalent-radical-table",
+        "radicalSymbol": "⺪"
+      },
+      "note": "Use the explicitly recorded radical-symbol sequence through its exact Unicode Equivalent_Unified_Ideograph mapping. No parent, heading, reading or lexical identity is transferred; this remains a provisional naming source version."
+    },
+    {
+      "recordId": "Components:𥫗",
+      "glyph": "𥫗",
+      "recordedRow": [
+        "𥫗",
+        "",
+        "",
+        "6 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 6,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/component-review/sources/svgsZhHans/154327.svg",
+      "nameSource": {
+        "kind": "unicode-equivalent-radical-table",
+        "radicalSymbol": "⺮"
+      },
+      "note": "Use the explicitly recorded radical-symbol sequence through its exact Unicode Equivalent_Unified_Ideograph mapping. No parent, heading, reading or lexical identity is transferred; this remains a provisional naming source version."
+    },
+    {
+      "recordId": "Components:𦉫",
+      "glyph": "𦉫",
+      "recordedRow": [
+        "𦉫",
+        "",
+        "",
+        "5 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 5,
+      "decision": "hold-source-count-conflict",
+      "note": "The catalogue count is confirmed by Unicode Unihan 17.0.0, while CNS and exact AnimCJK source geometry record a different count. Preserve the original-source priority and both official facts; no shifted sequence, majority-based count change or glyph substitution is authorized.",
+      "countEvidence": {
+        "unihan": "U+2626B\tkTotalStrokes\t5",
+        "cns": [
+          {
+            "cns": "6-2228",
+            "count": "4",
+            "fiveClassSequence": "2522"
+          }
+        ]
+      }
+    },
+    {
+      "recordId": "Components:𦍋",
+      "glyph": "𦍋",
+      "recordedRow": [
+        "𦍋",
+        "",
+        "",
+        "6 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 6,
+      "decision": "hold-no-exact-outline",
+      "note": "No exact-code-point outline was found in the complete pinned Hanzi Writer/AnimCJK inventories inspected. Keep unavailable; never borrow a heading or infer paths from decomposition."
+    },
+    {
+      "recordId": "Components:𦍌",
+      "glyph": "𦍌",
+      "recordedRow": [
+        "𦍌",
+        "",
+        "",
+        "6 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 6,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/component-review/sources/svgsZhHans/156492.svg",
+      "nameSource": {
+        "kind": "unicode-equivalent-radical-table",
+        "radicalSymbol": "⺷"
+      },
+      "note": "Use the explicitly recorded radical-symbol sequence through its exact Unicode Equivalent_Unified_Ideograph mapping. No parent, heading, reading or lexical identity is transferred; this remains a provisional naming source version."
+    },
+    {
+      "recordId": "Components:𦥑",
+      "glyph": "𦥑",
+      "recordedRow": [
+        "𦥑",
+        "",
+        "",
+        "6 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 6,
+      "decision": "hold-source-count-conflict",
+      "note": "The catalogue count is confirmed by Unicode Unihan 17.0.0, while CNS and exact AnimCJK source geometry record a different count. Preserve the original-source priority and both official facts; no shifted sequence, majority-based count change or glyph substitution is authorized.",
+      "countEvidence": {
+        "unihan": "U+26951\tkTotalStrokes\t6",
+        "cns": [
+          {
+            "cns": "4-2474",
+            "count": "7",
+            "fiveClassSequence": "3211511"
+          }
+        ]
+      }
+    },
+    {
+      "recordId": "Components:𧾷",
+      "glyph": "𧾷",
+      "recordedRow": [
+        "𧾷",
+        "",
+        "",
+        "7 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 7,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/component-review/sources/svgsZhHans/163767.svg",
+      "nameSource": {
+        "kind": "unicode-equivalent-radical-table",
+        "radicalSymbol": "⻊"
+      },
+      "note": "Use the explicitly recorded radical-symbol sequence through its exact Unicode Equivalent_Unified_Ideograph mapping. No parent, heading, reading or lexical identity is transferred; this remains a provisional naming source version."
+    },
+    {
+      "recordId": "Components:𨸏",
+      "glyph": "𨸏",
+      "recordedRow": [
+        "𨸏",
+        "",
+        "",
+        "8 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 8,
+      "decision": "hold-no-exact-outline",
+      "note": "No exact-code-point outline was found in the complete pinned Hanzi Writer/AnimCJK inventories inspected. Keep unavailable; never borrow a heading or infer paths from decomposition."
+    },
+    {
+      "recordId": "Components:𩙿",
+      "glyph": "𩙿",
+      "recordedRow": [
+        "𩙿",
+        "",
+        "",
+        "8 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 8,
+      "decision": "hold-source-count-conflict",
+      "note": "The catalogue count is confirmed by Unicode Unihan 17.0.0, while CNS and exact AnimCJK source geometry record a different count. Preserve the original-source priority and both official facts; no shifted sequence, majority-based count change or glyph substitution is authorized.",
+      "countEvidence": {
+        "unihan": "U+2967F\tkTotalStrokes\t8",
+        "cns": [
+          {
+            "cns": "11-3B75",
+            "count": "9",
+            "fiveClassSequence": "341251111"
+          }
+        ]
+      }
+    },
+    {
+      "recordId": "Components:𩠐",
+      "glyph": "𩠐",
+      "recordedRow": [
+        "𩠐",
+        "",
+        "",
+        "9 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 9,
+      "decision": "hold-no-exact-outline",
+      "note": "No exact-code-point outline was found in the complete pinned Hanzi Writer/AnimCJK inventories inspected. Keep unavailable; never borrow a heading or infer paths from decomposition."
+    },
+    {
+      "recordId": "Components:𫜹",
+      "glyph": "𫜹",
+      "recordedRow": [
+        "𫜹",
+        "",
+        "",
+        "3 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 3,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/component-review/sources/svgsZhHans/177977.svg",
+      "nameSource": null,
+      "note": "Exact recorded outline is available, but no eligible complete detailed name recording has been established. Keep every drawn path labeled with an explicitly estimated basic name."
+    },
+    {
+      "recordId": "Components:𱷥",
+      "glyph": "𱷥",
+      "recordedRow": [
+        "𱷥",
+        "",
+        "",
+        "11 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 11,
+      "decision": "hold-no-exact-outline",
+      "note": "No exact-code-point outline was found in the complete pinned Hanzi Writer/AnimCJK inventories inspected. Keep unavailable; never borrow a heading or infer paths from decomposition."
+    },
+    {
+      "recordId": "Components:𲋄",
+      "glyph": "𲋄",
+      "recordedRow": [
+        "𲋄",
+        "",
+        "",
+        "4 strokes · Component",
+        "Common"
+      ],
+      "strokeCount": 4,
+      "decision": "hold-no-exact-outline",
+      "note": "No exact-code-point outline was found in the complete pinned Hanzi Writer/AnimCJK inventories inspected. Keep unavailable; never borrow a heading or infer paths from decomposition."
+    }
+  ]
+}

@@ -37,6 +37,27 @@ and supplementary character-name data are unchanged. See the
 [radical review](radical-stroke-name-review.md) and complete
 [68-variant audit](radical-variant-audit.md) for held contextual cases and gaps.
 
+The subsequent [component audit](component-stroke-name-audit.md) completes every
+remaining component-only catalogue record: 22 reviewed, 11 exact recorded outlines
+added and nine complete provisional name versions. Five name versions use
+explicitly Japanese sources and keep that attribution; four use exact Unicode
+equivalence to recorded radical-symbol names. 𠘨 and 𫜹 have basic estimated names
+for their own recorded paths. Three count conflicts and six missing exact outlines
+stay explicit. The original catalogue counts agree with Unicode 17; different CNS
+counts do not override them. No original name record or parent mapping is replaced.
+
+The existing lazy adapter requests `/data/stroke-names/component-supplements.json`
+only for indexed component misses after the original source and supplement.
+Continue using `loadStrokeGeometry` and `strokeNames`; the small component manifest
+selects exact source outlines, with regional guards and raw SHA/count bindings.
+Where a sidecar stroke retains `alternatives`, `supplementalStrokeNames` forwards
+`StrokeName.alternatives` while `name`/`pinyin` carry the single priority name
+(or slash-separated names when `ambiguous: true` remains unresolved).
+All 13 available component-only outlines keep the basic fallback, including while
+the additional name file is slow, missing or rejected. The finder indexes the same
+11 exact outlines. These additions are separate from the historical base-coverage
+counts below; nine additional source versions do not certify nine glyphs correct.
+
 | File/API | Frontend responsibility |
 | --- | --- |
 | [stroke-names.ts](../src/lib/stroke-names.ts), `strokeNames(character, form?)` | Original lookup first, then a lazily loaded supplement. Pass the selected exact radical form when applicable. |

@@ -31,9 +31,14 @@ def main():
     commands.append(['node', 'scripts/run-radical-strokes.mjs', '--check'])
     commands.append(['node', 'scripts/audit-radical-variants.mjs', '--check',
                      *(['--verify-raw'] if args.verify_raw else [])])
+    commands.append([sys.executable, 'scripts/import-component-stroke-supplements.py', '--check',
+                     *(['--verify-raw'] if args.verify_raw else [])])
+    commands.append(['node', 'scripts/audit-component-stroke-names.mjs', '--check'])
+    commands.append([sys.executable, 'scripts/build-finder-medians.py', '--check'])
     commands += [[sys.executable, f'scripts/{name}'] for name in
                  ['import-stroke-name-supplements.test.py', 'stroke-name-web-review.test.py',
-                  'stroke-name-smaller-groups.test.py', 'longer-stroke-name-review.test.py']]
+                  'stroke-name-smaller-groups.test.py', 'longer-stroke-name-review.test.py',
+                  'import-component-stroke-supplements.test.py']]
     commands += [['node', '--test', 'scripts/stroke-name-review-batches.test.mjs',
                   'scripts/longer-stroke-name-viewer.test.mjs', 'scripts/radical-stroke-review.test.mjs']]
     if args.app:

@@ -4,6 +4,7 @@ import { parseIdsTree, hasKnownDecomposition } from './ids-tree';
 import { childOwner, sameContextualForm } from './radical-context';
 import { breakdownDisplayGlyph } from './radical-identities';
 import supplementaryOutlines from '@/data/supplementary-outlines.json';
+import componentOutlines from '@/data/component-stroke-outlines.json';
 import { fetchHanziWriterData } from './hanzi-writer-data';
 
 const checksum = z.string().regex(/^[a-f0-9]{64}$/);
@@ -129,16 +130,17 @@ const supplementarySchema = z.object({
   strokes: z.array(z.string()), medians: z.array(z.array(z.tuple([z.number(), z.number()]))),
 });
 /**
- * Owner-reviewed outlines for exact glyphs Hanzi Writer Data lacks (see
- * scripts/import-supplementary-outlines.py). Only glyphs listed in the manifest
+ * Reviewed outlines for glyphs Hanzi Writer Data lacks (see the supplementary
+ * and exact-component importers). Only glyphs listed in their small manifests
  * use them; the file must name the same exact character or loading fails closed.
  */
-function loadSupplementaryGeometry(character: string, file: string): Promise<BoundGeometry> {
+function loadSupplementaryGeometry(character: string, file: string, exactSource = false): Promise<BoundGeometry> {
   return fetch(file).then(async response => {
     if (!response.ok) throw new Error('Stroke data unavailable');
     const bytes = await response.arrayBuffer();
     const record = supplementarySchema.parse(JSON.parse(new TextDecoder().decode(bytes)));
     if (record.character !== character || !record.strokes.length || record.strokes.length !== record.medians.length) throw new Error('Invalid stroke geometry');
+    if (exactSource && record.source.recordedAs !== character) throw new Error('Invalid exact component source');
     const { name, recordedAs, style, license } = record.source;
     return { data: { strokes: record.strokes, medians: record.medians }, checksum: await sha256(bytes), source: { name, recordedAs, style, license, exact: recordedAs === character } };
   });
@@ -151,8 +153,10 @@ export function loadStrokeGeometry(character: string): Promise<BoundGeometry> {
   const cached = geometries.get(character);
   if (cached) return cached;
   const supplementary = (supplementaryOutlines as Record<string, { file: string } | undefined>)[character];
-  if (supplementary) {
-    const promise = loadSupplementaryGeometry(character, supplementary.file).catch(error => { geometries.delete(character); throw error; });
+  const component = (componentOutlines as Record<string, { file: string } | undefined>)[character];
+  if (supplementary || component) {
+    const selected = supplementary ?? component!;
+    const promise = loadSupplementaryGeometry(character, selected.file, !supplementary).catch(error => { geometries.delete(character); throw error; });
     geometries.set(character, promise);
     return promise;
   }

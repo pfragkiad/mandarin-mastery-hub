@@ -34,6 +34,8 @@ stroke-names-frontend-handover.md -text
 stroke-names-frontend-handover.json -text
 radical-variant-audit.json -text
 radical-variant-audit.md -text
+component-stroke-name-audit.json -text
+component-stroke-name-audit.md -text
 # Keep the original CSV's supplied line endings without whitespace normalization.
 hsk-level1-lessons-classification-changes.csv -text -whitespace
 hsk-level1-lessons-source-example-discrepancies.json -text
