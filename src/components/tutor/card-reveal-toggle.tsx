@@ -1,5 +1,5 @@
 import { useEffect, useState, type ReactNode } from 'react';
-import { ChevronDown, Eye, Pin, RotateCcw } from 'lucide-react';
+import { ChevronDown, Eye, Keyboard, Pin, RotateCcw } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useWorkspace } from './workspace';
 import { defaultPreferences, type CardReveal } from '@/lib/learning-preferences';
@@ -12,6 +12,22 @@ import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover
 import { CloseButton } from '@/components/ui/close-button';
 import { useSmallLibraryScreen } from './use-small-library-screen';
 import { useShortcutNotice } from '@/lib/shortcut-notice';
+import { ClickHint } from './click-hint';
+
+/** Click-open help beside Show, shared by the View popover and small-screen sheet. */
+function ViewShortcutHint() {
+  return <ClickHint className="tile-tooltip w-80" side="bottom" content={<>
+    <p className="mb-2 flex items-center gap-2 text-sm font-semibold"><Keyboard className="size-4 text-muted-foreground" aria-hidden="true"/>View shortcuts</p>
+    <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 text-xs">
+      <dt className="font-mono text-muted-foreground">0</dt><dd>Reset view</dd>
+      <dt className="font-mono text-muted-foreground">1</dt><dd>Hide Hanzi only</dd>
+      <dt className="font-mono text-muted-foreground">2</dt><dd>Hide Hanzi and pinyin</dd>
+      <dt className="font-mono text-muted-foreground">3</dt><dd>Hide translation only</dd>
+      <dt className="font-mono text-muted-foreground">4</dt><dd>Hide translation and pinyin</dd>
+    </dl>
+    <p className="mt-2 border-t border-border pt-2 text-xs text-muted-foreground">Close View to use these shortcuts. They pause while you type or a detail or hint card is open.</p>
+  </>}><Button asChild variant="ghost" size="icon" className="size-6" aria-label="View keyboard shortcuts"><span><Keyboard className="size-4" aria-hidden="true"/></span></Button></ClickHint>;
+}
 
 /**
  * Glyphs/Vocabulary display controls: the shared Hanzi · Pinyin · EN buttons (FaceToggles,
@@ -77,7 +93,7 @@ export function CardRevealToggle({ study, sort, play, faceLabel }: { study?: boo
     // Same content in both shells: a popover under View on wide screens, a bottom sheet on small ones.
     const body = <>
       {sort && <section className="library-study-section"><h3>Sort</h3><LibrarySort {...sort} layout="sheet"/></section>}
-      <section className="library-study-section"><h3>Show</h3>{toggles('toolbar')}{hints('sheet')}</section>
+      <section className="library-study-section"><h3 className="flex items-center gap-2">Show<ViewShortcutHint/></h3>{toggles('toolbar')}{hints('sheet')}</section>
       {current !== 'all' && <label className="library-remember-row">Remember revealed cards<Switch checked={Boolean(preferences.rememberCardReveals)} onCheckedChange={rememberCardReveals => setPreferences({ ...preferences, rememberCardReveals })}/></label>}
       <div className="library-sheet-actions library-view-actions"><Button type="button" variant="ghost" onClick={resetView}><RotateCcw/>Reset view</Button><Button type="button" variant="outline" onClick={() => setOpen(false)}>Done</Button></div>
     </>;
