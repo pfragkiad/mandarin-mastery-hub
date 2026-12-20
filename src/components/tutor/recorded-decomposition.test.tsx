@@ -21,8 +21,10 @@ describe('modified-source duplicate presentation', () => {
       const record = { comparison: { alternatives: [{ directG: true, expression: '⿰巾丨', qualifiers: 'G', virtualG: false }] } } as CharacterEnrichment;
       render(<RecordedDecomposition character="test" tree={tree} source="test" record={record}/>);
       expect(screen.queryByRole('list', { name: 'Hanzi graphical structure' })).not.toBeInTheDocument();
+      const mountedTree = screen.getByRole('list', { name: 'BabelStone G-source 1' });
       fireEvent.click(screen.getByRole('button', { name: 'Full depth' }));
       expect(screen.getByLabelText('Extending decomposition')).toBeInTheDocument();
+      expect(screen.getByRole('list', { name: 'BabelStone G-source 1' })).toBe(mountedTree);
       await screen.findAllByRole('button', { name: 'Base depth' });
       expect(screen.getByRole('list', { name: 'Hanzi graphical structure' })).toBeInTheDocument();
       fireEvent.click(screen.getAllByRole('button', { name: 'Base depth' })[0]!);

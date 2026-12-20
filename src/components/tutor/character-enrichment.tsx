@@ -91,7 +91,11 @@ export function RecordedDecomposition({ character, tree, status, record }: { cha
   const depthControls = <span className="decomposition-extension-tools"><Button variant="outline" size="sm" disabled={loading} onClick={() => { void expandAll(); }}>Full depth</Button>{full && <Button variant="ghost" size="sm" onClick={() => { generation.current++; setFull(null); }}>Base depth</Button>}</span>;
   return <div ref={treesRef} className="decomposition-trees">
 
-    {loading ? <SectionPlaceholder heading={null} label="Extending decomposition" shape="tiles" rows={3}/> : <div key={full ? 'full' : 'base'} className="decomposition-trees">
+    {/* Keep the old tree mounted while resolving; feedback overlays it only after a
+        short delay, so cached expansion neither flashes nor shrinks the form. */}
+    <div className="decomposition-loading-stage" aria-busy={loading}>
+    {loading && <div className="decomposition-wait-overlay"><SectionPlaceholder heading={null} label="Extending decomposition" shape="text" rows={2}/></div>}
+    <div key={full ? 'full' : 'base'} className="decomposition-trees">
     {alternatives.map((alternative, index) => <div key={`${alternative.expression}-${index}`}>
       <h4 className="library-note decomposition-source-heading"><span>BabelStone · G-source<SourceInfo inline className="detail-footnote">IDS source qualifiers · {alternative.qualifiers}<br/>Graphical structure only · not verified etymology or stroke geometry{!alternative.tree && alternative.displayTree && <><br/>Recorded with the 〾 source modifier; retained expression: {alternative.expression}</>}{index === 0 && sharedNote}</SourceInfo></span>{depthControls}</h4>
       {/* Modified source trees are presentation only: duplicate display may be suppressed,
@@ -104,7 +108,7 @@ export function RecordedDecomposition({ character, tree, status, record }: { cha
         <h4 className="library-note decomposition-source-heading"><span>Hanzi graphical structure<SourceInfo inline className="detail-footnote">{status ?? 'Imported graphical structure · not verified etymology'}{!alternatives.length && sharedNote}</SourceInfo></span>{depthControls}</h4>
         <ul className="decomposition-tree" aria-label="Hanzi graphical structure"><DecompositionTree node={displayTree} resolve={hanziResolve} owner={character} identified={identified} standIns={standIns}/></ul>
       </>)}
-    </div>}
+    </div></div>
   </div>;
 }
 export function ComponentPicker({ record, selected, onSelect }: { groupingSource?: string; onGroupingSourceChange?: ((source: string) => void) | undefined; record: CharacterEnrichment; selected: string; onSelect: (path: string) => void }) {

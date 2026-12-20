@@ -1011,6 +1011,13 @@ html:root .decomposition-trees > p.enrichment-expression > small { font-size: va
 .decomposition-tree ul[hidden] { display: none; }
 .decomposition-source-heading { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
 .decomposition-extension-tools { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+/* Waiting never participates in layout. Delay feedback to avoid a cached-load flash. */
+.decomposition-loading-stage { position: relative; }
+.decomposition-wait-overlay { position: absolute; top: 40px; right: 0; width: 160px; z-index: 2; pointer-events: none; opacity: 0; animation: decomposition-wait-appear 120ms 200ms forwards; }
+.decomposition-wait-overlay .section-placeholder { background: var(--card); border: 1px solid var(--border); border-radius: var(--control-radius); padding: 12px; }
+@keyframes decomposition-wait-appear { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .decomposition-wait-overlay { animation-duration: 1ms; } }
+
 .decomposition-tree { min-width: 0; }
 .decomposition-node .decomposition-part { min-width: 0; }
 .decomposition-node .decomposition-facts { min-width: 0; overflow-wrap: anywhere; }
