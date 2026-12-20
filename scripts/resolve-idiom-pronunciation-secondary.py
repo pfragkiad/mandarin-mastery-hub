@@ -24,6 +24,8 @@ REVIEW = ROOT / "reports/idiom-pronunciation-review.tsv"
 EXTRA = BASE / "secondary-dictionary-evidence.json"
 WEB = SOURCES / "secondary-web-pronunciations.json"
 MANUAL = BASE / "secondary-pronunciation-review.json"
+ROUND4 = BASE / "round4-pronunciation-review.json"
+EXCLUSIONS = BASE / "import-exclusions.json"
 OUTPUT = BASE / "secondary-pronunciation-decisions.json"
 TSV = ROOT / "reports/idiom-pronunciation-followup.tsv"
 FLAGGED = ROOT / "reports/idiom-pronunciation-flagged.tsv"
@@ -150,6 +152,29 @@ def validate_compounds(row, manual):
         raise ValueError(f"Unbound contextual pronunciation change: {row['id']}")
 
 
+def validate_headword(row, manual):
+    """Require the owner's exact paired correction and a complete CEDICT tuple.
+
+    Raw supplied identities remain immutable in this review. A separate exact-ID
+    exclusion controls whether the corrected duplicate is exported to runtime.
+    """
+    lines, accented = compound_dictionary()
+    binding = manual.get("headwordBinding", {})
+    raw = binding.get("rawLine", "")
+    match = re.match(r"^(\S+) (\S+) \[([^]]+)\] /", raw)
+    target, traditional = manual.get("correctedHanzi"), manual.get("correctedTraditional")
+    pinyin = manual.get("pinyin", "")
+    if (manual.get("ownerApprovedHeadword") is not True or not target or not traditional
+            or (target, traditional) == (row["simplified"], row["traditional"])
+            or raw not in lines or not match
+            or (traditional, target) != match.group(1, 2)
+            or key(accented(match[3])) != key(pinyin) or not syllables(target, pinyin)):
+        raise ValueError(f"Unapproved or stale paired headword correction: {row['id']}")
+    return {"source": "cc_cedict_corrected_headword", "word": target, "traditional": traditional,
+            "pinyin": pinyin, "rawLine": raw, "url": binding.get("url"),
+            "scope": "Exact owner-approved corrected headword; raw supplied tuple and record ID retained in provenance."}
+
+
 def choose(row, refs, manual=None):
     """Apply CEDICT priority, explicit contextual review, then available sources.
 
@@ -167,6 +192,9 @@ def choose(row, refs, manual=None):
             return display(ref["pinyin"]), ref["source"], valid, ""
         return None, "ambiguous_cedict_readings", valid, "Distinct CEDICT readings need contextual review."
     if manual:
+        if manual["decision"] == "correct_headword":
+            supported = validate_headword(row, manual)
+            return manual["pinyin"], "reviewed_headword_correction", valid + [supported], manual["reason"]
         if manual["decision"] == "hold":
             return None, "headword_or_source_conflict", valid, manual["reason"]
         target = manual.get("pinyin", row["supplied_pinyin"])
@@ -228,7 +256,23 @@ def build_outputs():
         raise ValueError("Secondary review baseline changed")
     original_evidence_path = BASE / "chengyu_pronunciation_provenance.jsonl"
     originals = {"idiom-" + row["id"]: row for row in map(json.loads, original_evidence_path.read_text(encoding="utf-8").splitlines())}
-    inputs = [REVIEW, EXTRA, WEB, MANUAL, manifest_path, INVENTORY, original_evidence_path]
+    round4 = json.loads(ROUND4.read_text(encoding="utf-8"))
+    round4_path = ROOT / round4["sourceReview"]
+    if round4_path != ROOT / "reports/idiom-pronunciation-audit_r4.tsv" or sha(round4_path) != round4["sourceReviewSha256"]:
+        raise ValueError("Stale round-four pronunciation review")
+    with round4_path.open(encoding="utf-8", newline="") as stream:
+        round4_rows = list(csv.DictReader(stream, delimiter="\t"))
+    round4_by_id = {row["id"]: row for row in round4_rows}
+    if len(round4_by_id) != 282 or len(round4_rows) != len(round4_by_id):
+        raise ValueError("Incomplete or duplicate round-four review scope")
+    exclusion_review = json.loads(EXCLUSIONS.read_text(encoding="utf-8"))
+    exclusion_source = BASE / "chengyu_all8519_english_review.tsv"
+    if exclusion_review["source"] != str(exclusion_source.relative_to(ROOT)).replace("\\", "/") or sha(exclusion_source) != exclusion_review["sourceSha256"]:
+        raise ValueError("Stale idiom exclusion source")
+    exclusions = {row["id"]: row for row in exclusion_review["entries"]}
+    if len(exclusions) != len(exclusion_review["entries"]):
+        raise ValueError("Duplicate idiom import exclusions")
+    inputs = [REVIEW, EXTRA, WEB, MANUAL, ROUND4, EXCLUSIONS, exclusion_source, round4_path, manifest_path, INVENTORY, original_evidence_path]
     dictionaries = {}
     for item in manifest["dictionaries"]:
         path = SOURCES / item["file"]
@@ -248,6 +292,34 @@ def build_outputs():
     if len(manual_by_id) != len(manual):
         raise ValueError("Duplicate contextual review decisions")
     baseline = {row["id"]: row for row in rows}
+    for item in exclusions.values():
+        original = baseline.get(item["id"])
+        if not original or (item["hanzi"], item["traditional"], item["suppliedPinyin"]) != (
+                original["simplified"], original["traditional"], original["supplied_pinyin"]):
+            raise ValueError(f"Stale idiom exclusion tuple: {item['id']}")
+    for row in round4_rows:
+        original = baseline.get(row["id"])
+        if not original or (row["simplified"], row["traditional"], row["runtime_pinyin"]) != (
+                original["simplified"], original["traditional"], original["supplied_pinyin"]):
+            raise ValueError(f"Stale round-four source tuple: {row['id']}")
+    reviewed_ids = set()
+    for item in round4["entries"]:
+        original = round4_by_id.get(item["id"])
+        if item["id"] in reviewed_ids or not original or (
+                item["hanzi"], item["traditional"], item["suppliedPinyin"]) != (
+                original["simplified"], original["traditional"], original["runtime_pinyin"]):
+            raise ValueError(f"Stale or duplicate round-four correction tuple: {item['id']}")
+        if item["decision"] == "correct_headword":
+            if item["id"] not in round4["ownerApprovedHeadwordIds"] or original["verdict"] != "HEADWORD_TYPO":
+                raise ValueError(f"Unapproved round-four headword correction: {item['id']}")
+        elif original["verdict"] != "READING_ERROR" or key(item["pinyin"]) != key(original["audited_pinyin_syllable_spaced"]):
+            raise ValueError(f"Unmatched round-four reading correction: {item['id']}")
+        manual_by_id[item["id"]] = item
+        reviewed_ids.add(item["id"])
+    expected_ids = {row["id"] for row in round4_rows if row["verdict"] in {"READING_ERROR", "HEADWORD_TYPO"}}
+    if reviewed_ids != expected_ids or set(round4["ownerApprovedHeadwordIds"]) != {
+            row["id"] for row in round4["entries"] if row["decision"] == "correct_headword"}:
+        raise ValueError("Incomplete round-four correction coverage")
     if not set(manual_by_id) <= set(baseline) or set(extra_by_id) != set(baseline):
         raise ValueError("Unmatched secondary identities")
     audit, decisions = [], []
@@ -279,7 +351,10 @@ def build_outputs():
             raise ValueError(f"Stale contextual tuple: {row['id']}")
         pinyin, method, valid, note = choose(row, refs, override)
         changed = pinyin is not None and key(pinyin) != key(row["supplied_pinyin"])
-        status = "corrected" if changed else "retained_supported" if pinyin is not None else "flagged_for_review"
+        excluded = exclusions.get(row["id"])
+        status = "excluded_duplicate" if excluded else "corrected" if changed else "retained_supported" if pinyin is not None else "flagged_for_review"
+        if excluded:
+            note += f" Excluded from runtime on every import; retain canonical record {excluded['canonicalId']}."
         selected = pinyin if changed else row["supplied_pinyin"]
         counts[status] += 1
         methods[method] += 1
@@ -288,10 +363,19 @@ def build_outputs():
                           "status": status, "method": method, "reason": note,
                           "references": refs + (override.get("references", []) if override else []),
                           "support": [ref for ref in valid if key(ref["pinyin"]) == key(selected)]})
+        corrected_forms = {"correctedHanzi": override["correctedHanzi"],
+                           "correctedTraditional": override["correctedTraditional"]} if method == "reviewed_headword_correction" else {}
+        decisions[-1].update(corrected_forms)
+        if excluded:
+            decisions[-1]["canonicalId"] = excluded["canonicalId"]
         audit.append({"id": row["id"], "simplified": row["simplified"], "traditional": row["traditional"],
                       "old_assessment": row["assessment"], "status": status, "method": method,
                       "supplied_pinyin": row["supplied_pinyin"], "previous_recommendation": row["recommended_pinyin"],
-                      "runtime_pinyin": selected, "source_count": len({ref["source"] for ref in valid}), "notes": note})
+                      "runtime_pinyin": "" if excluded else selected,
+                      "runtime_simplified": "" if excluded else corrected_forms.get("correctedHanzi", row["simplified"]),
+                      "runtime_traditional": "" if excluded else corrected_forms.get("correctedTraditional", row["traditional"]),
+                      "canonical_id": excluded["canonicalId"] if excluded else "",
+                      "source_count": len({ref["source"] for ref in valid}), "notes": note})
     payload = {"schemaVersion": 1, "scope": "Original 2461 flagged records; original secondary review preserved unchanged.",
                "policy": "CC-CEDICT remains first. Accept single lexical references, including Wiktionary. Retain attested existing regional/citation readings; preserve Mainland/Taiwan and sandhi distinctions. Contextual decisions require recorded evidence. Unsupported cases stay flagged.",
                "inputSha256": {str(path.relative_to(ROOT)).replace("\\", "/"): sha(path) for path in dict.fromkeys(inputs)},
@@ -319,6 +403,7 @@ unchanged; their recommendations are proposals, not automatically accepted facts
 | Additional pinyin corrections | {counts['corrected']:,} |
 | Supported existing readings retained | {counts['retained_supported']:,} |
 | Still flagged, supplied text retained | {counts['flagged_for_review']:,} |
+| Excluded corrected duplicate, canonical record retained | {counts['excluded_duplicate']:,} |
 
 The owner subsequently accepted single dictionary references, including
 Wiktionary. Single-source support is labelled as such, not independently verified.
@@ -341,6 +426,16 @@ complete clause matches keep their original headword and clause boundary. Explic
 compound decisions validate only the changed word occurrences, retaining other
 supplied syllables. No script or lexical identities are normalized. Missing
 coverage remains explicit.
+
+The [round-four import decisions](../importer/data/idioms/round4-pronunciation-review.json)
+apply nine source-checked reading fixes and the owner's explicit paired correction
+of 严于律已/嚴於律已 to 严于律己/嚴於律己 with yǐ to jǐ on `idiom-8090`.
+The owner subsequently requested removing that corrected duplicate. Persistent
+[import exclusions](../importer/data/idioms/import-exclusions.json) exclude
+`idiom-8090` on every runtime import and keep the already-correct `idiom-649`
+with unchanged rank/meaning. Raw source forms and the canonical ID remain in the
+audit; excluded runtime fields are blank. No records are merged or renumbered. Remaining
+flags describe missing/conflicting evidence, not confirmed pronunciation errors.
 
 This review found erroneous or incomplete earlier recommendations, including
 君子好逑 (retain hǎo), 为国为民 (retain wèi), 纯属骗局 (retain shǔ),

@@ -1,14 +1,17 @@
 {
   "schemaVersion": 1,
-  "policy": "Use CC-CEDICT lexical readings first, including when Xinhua disagrees. The additional review accepts single lexical references, including Wiktionary, and explicitly bound whole source clauses. Mainland/Taiwan and phonetic/sandhi readings remain separate. Retain attested existing regional/citation readings; flag unsupported or contradictory cases and preserve their pinyin. Exclude phonetic/sandhi forms, regional readings and other headwords. Ignore spaces, apostrophes, hyphens and case only when comparing pinyin; tones remain significant. Preserve supplied spacing when no reading changes.",
+  "policy": "Use CC-CEDICT lexical readings first, including when Xinhua disagrees. The additional review accepts single lexical references, including Wiktionary, and explicitly bound whole source clauses. Mainland/Taiwan and phonetic/sandhi readings remain separate. Retain attested existing regional/citation readings; flag unsupported or contradictory cases and preserve their pinyin. The initial agreement pass excludes phonetic/sandhi forms, regional-only fields and other headwords. Contextual compound decisions require exact source bindings; headword corrections require the owner's exact paired approval. Honor persistent exact-ID duplicate exclusions on every runtime import. Ignore spaces, apostrophes, hyphens and case only when comparing pinyin; tones remain significant. Preserve supplied spacing when no reading changes.",
   "inputSha256": {
     "importer/data/idioms/chengyu_all8519_english_review.tsv": "589eaaa4614afaf597fa216082816a92a399e925c34c6b95e6cceeb7068f1486",
     "importer/data/idioms/chengyu_pronunciation_provenance.jsonl": "4849960ede599fae21f0d8a82332b266f82fd23c3d1864e16d7c6a324294f96b",
-    "importer/data/idioms/secondary-pronunciation-decisions.json": "5af8cf0d9ba44a7611019088e60faf96dadee9e82d621cbbc149ac2f9b62a0df",
+    "importer/data/idioms/secondary-pronunciation-decisions.json": "e37c0da80c8eca57732b99bdb4230befcaad4588634199f62150eef663d59b4e",
     "reports/idiom-pronunciation-review.tsv": "b69fda059ed73a70e336219a8fbc106c73d4b61cee4a6ebe497352299efc0cb1",
     "importer/data/idioms/secondary-dictionary-evidence.json": "8eff952e57472141965b14d2067b2566a5a884d17fb85e017c2e8b5e5b12aaab",
     "importer/data/idioms/sources/secondary-web-pronunciations.json": "0ce728f27377cab81481541913386433505f9571dc300131cd16ab6c09010468",
     "importer/data/idioms/secondary-pronunciation-review.json": "3fc99035f0c2cbf453227aa80f4426b7523d5d4b1bd0c4179298dbf4fbafe297",
+    "importer/data/idioms/round4-pronunciation-review.json": "546853299b56f21b2d8a3b2eb6517b9ef951a21c996dc74b8e549ea03c461b18",
+    "importer/data/idioms/import-exclusions.json": "f31cacaecae3c0a217b384d1edb0b9453c99ed0779155bc7d0ed443314ff795c",
+    "reports/idiom-pronunciation-audit_r4.tsv": "35b2f1a8ba6c6f87c35750ac8e161e8c23351f9d6bedfe25251bc623a657b44d",
     "importer/data/idioms/sources/secondary-dictionaries.json": "0a47d281cda76610613d4ff1cd92bbfa7635a8dac8312a16aff7c56d3b4ca29f",
     "src/data/pinyin/inventory.json": "f2a31598ce8bab4aaca11b4914a4214cb9741fef20d76c4f9ad457ba79ed8b00",
     "importer/data/idioms/sources/moe-revised-secondary-matched.json.gz": "25881d18774bdb4bc5bbe221cf4fb54cd6be914107c11a54bc40a699751b9661",
@@ -21,25 +24,26 @@
   "totalReviewed": 8519,
   "counts": {
     "retained_supported": 7085,
-    "flagged_for_review": 282,
-    "corrected": 1152
+    "flagged_for_review": 272,
+    "corrected": 1161,
+    "excluded_duplicate": 1
   },
   "methods": {
     "cedict_xinhua_agreement": 4873,
     "retained_single_or_corroborated_source": 1584,
-    "no_usable_source": 268,
+    "no_usable_source": 259,
     "cc_cedict": 394,
     "reviewed_recorded_reading": 216,
     "xinhua_wiktionary_agreement": 791,
-    "contextual_source_review": 29,
-    "contextual_compound_review": 6,
+    "contextual_source_review": 32,
+    "contextual_compound_review": 12,
     "retained_attested_reading": 38,
     "reviewed_source_discrepancy": 13,
     "cc_cedict_clause": 179,
     "retained_attested_alternative": 6,
     "cc_cedict_punctuation": 109,
     "single_recorded_source": 12,
-    "headword_or_source_conflict": 1
+    "reviewed_headword_correction": 1
   },
   "entries": [
     {
@@ -33048,6 +33052,36 @@
       }
     },
     {
+      "id": "idiom-4530",
+      "hanzi": "千斤重担",
+      "traditional": "千斤重擔",
+      "suppliedPinyin": "qiān jīn zhòng dān",
+      "pinyin": "qiān jīn zhòng dàn",
+      "reviewStatus": "owner_source_policy",
+      "method": "contextual_compound_review",
+      "evidence": {
+        "file": "secondary-pronunciation-decisions.json",
+        "id": "idiom-4530",
+        "readings": [
+          {
+            "source": "reviewed_compound_alignment",
+            "word": "千斤重担",
+            "pinyin": "qiān jīn zhòng dàn",
+            "scope": "Only explicitly bound changed lexical-word occurrences were checked; other syllables retained from the supplied record.",
+            "bindings": [
+              {
+                "start": 2,
+                "word": "重担",
+                "pinyin": "zhòng dàn",
+                "rawLine": "重擔 重担 [zhong4 dan4] /heavy burden; difficult task; great responsibility/",
+                "url": "https://www.hanyuguoxue.com/cidian/ci-5b31d0db3"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
       "id": "idiom-4531",
       "hanzi": "兵来将挡",
       "traditional": "兵來將擋",
@@ -41599,6 +41633,36 @@
       }
     },
     {
+      "id": "idiom-5800",
+      "hanzi": "非淡泊无以明志",
+      "traditional": "非淡泊無以明志",
+      "suppliedPinyin": "fēi dàn pō wú yǐ míng zhì",
+      "pinyin": "fēi dàn bó wú yǐ míng zhì",
+      "reviewStatus": "owner_source_policy",
+      "method": "contextual_compound_review",
+      "evidence": {
+        "file": "secondary-pronunciation-decisions.json",
+        "id": "idiom-5800",
+        "readings": [
+          {
+            "source": "reviewed_compound_alignment",
+            "word": "非淡泊无以明志",
+            "pinyin": "fēi dàn bó wú yǐ míng zhì",
+            "scope": "Only explicitly bound changed lexical-word occurrences were checked; other syllables retained from the supplied record.",
+            "bindings": [
+              {
+                "start": 1,
+                "word": "淡泊",
+                "pinyin": "dàn bó",
+                "rawLine": "淡泊 淡泊 [dan4 bo2] /living a simple life/",
+                "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=44050&la=0&powerMode=0"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
       "id": "idiom-5812",
       "hanzi": "我为鱼肉",
       "traditional": "我為魚肉",
@@ -44682,6 +44746,36 @@
       }
     },
     {
+      "id": "idiom-6280",
+      "hanzi": "静若处子",
+      "traditional": "靜若處子",
+      "suppliedPinyin": "jìng ruò chù zǐ",
+      "pinyin": "jìng ruò chǔ zǐ",
+      "reviewStatus": "owner_source_policy",
+      "method": "contextual_compound_review",
+      "evidence": {
+        "file": "secondary-pronunciation-decisions.json",
+        "id": "idiom-6280",
+        "readings": [
+          {
+            "source": "reviewed_compound_alignment",
+            "word": "静若处子",
+            "pinyin": "jìng ruò chǔ zǐ",
+            "scope": "Only explicitly bound changed lexical-word occurrences were checked; other syllables retained from the supplied record.",
+            "bindings": [
+              {
+                "start": 2,
+                "word": "处子",
+                "pinyin": "chǔ zǐ",
+                "rawLine": "處子 处子 [chu3 zi3] /(literary) virgin/maiden/",
+                "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=125330&la=0&powerMode=0"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
       "id": "idiom-6281",
       "hanzi": "身无长物",
       "traditional": "身無長物",
@@ -45613,6 +45707,26 @@
             "rawPinyin": "zuòdì-fēnzāng",
             "pinyin": "zuòdì-fēnzāng",
             "region": "Taiwan Mandarin"
+          }
+        ]
+      }
+    },
+    {
+      "id": "idiom-6448",
+      "hanzi": "力所不逮",
+      "suppliedPinyin": "lì suǒ bù dǎi",
+      "pinyin": "lì suǒ bù dài",
+      "reviewStatus": "owner_source_policy",
+      "method": "contextual_source_review",
+      "evidence": {
+        "file": "secondary-pronunciation-decisions.json",
+        "id": "idiom-6448",
+        "readings": [
+          {
+            "source": "source_checked_whole_expression",
+            "word": "力所不逮",
+            "pinyin": "lì suǒ bù dài",
+            "url": "https://dict.baidu.com/s?py=d%C3%A0i&wd=%E9%80%AE%E7%BB%84%E8%AF%8D"
           }
         ]
       }
@@ -50106,6 +50220,35 @@
       }
     },
     {
+      "id": "idiom-7048",
+      "hanzi": "淡泊以明志",
+      "suppliedPinyin": "dàn pō yǐ míng zhì",
+      "pinyin": "dàn bó yǐ míng zhì",
+      "reviewStatus": "owner_source_policy",
+      "method": "contextual_compound_review",
+      "evidence": {
+        "file": "secondary-pronunciation-decisions.json",
+        "id": "idiom-7048",
+        "readings": [
+          {
+            "source": "reviewed_compound_alignment",
+            "word": "淡泊以明志",
+            "pinyin": "dàn bó yǐ míng zhì",
+            "scope": "Only explicitly bound changed lexical-word occurrences were checked; other syllables retained from the supplied record.",
+            "bindings": [
+              {
+                "start": 0,
+                "word": "淡泊",
+                "pinyin": "dàn bó",
+                "rawLine": "淡泊 淡泊 [dan4 bo2] /living a simple life/",
+                "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=44050&la=0&powerMode=0"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
       "id": "idiom-7049",
       "hanzi": "置之死地而后快",
       "traditional": "置之死地而後快",
@@ -50689,6 +50832,28 @@
       }
     },
     {
+      "id": "idiom-7117",
+      "hanzi": "将熊熊一窝",
+      "traditional": "將熊熊一窩",
+      "suppliedPinyin": "jiāng xióng xióng yī wō",
+      "pinyin": "jiàng xióng xióng yī wō",
+      "reviewStatus": "owner_source_policy",
+      "method": "contextual_source_review",
+      "evidence": {
+        "file": "secondary-pronunciation-decisions.json",
+        "id": "idiom-7117",
+        "readings": [
+          {
+            "source": "source_checked_whole_expression",
+            "word": "将熊熊一窝",
+            "pinyin": "jiàng xióng xióng yī wō",
+            "url": "https://service.shanghai.gov.cn/sheninfo/specialdetail.aspx?Id=7294a2e1-155c-4868-a35e-45388d631cd1",
+            "scope": "Complete recorded latter clause of the published proverb; the source preserves the full proverb and its pinyin."
+          }
+        ]
+      }
+    },
+    {
       "id": "idiom-7145",
       "hanzi": "数见不鲜",
       "traditional": "數見不鮮",
@@ -51111,6 +51276,27 @@
             "rawPinyin": "cōng róng zì zài",
             "pinyin": "cōng róng zì zài",
             "region": "Taiwan Mandarin"
+          }
+        ]
+      }
+    },
+    {
+      "id": "idiom-7209",
+      "hanzi": "打铁先得自身硬",
+      "traditional": "打鐵先得自身硬",
+      "suppliedPinyin": "dǎ tiě xiān dé zì shēn yìng",
+      "pinyin": "dǎ tiě xiān děi zì shēn yìng",
+      "reviewStatus": "owner_source_policy",
+      "method": "contextual_source_review",
+      "evidence": {
+        "file": "secondary-pronunciation-decisions.json",
+        "id": "idiom-7209",
+        "readings": [
+          {
+            "source": "source_checked_whole_expression",
+            "word": "打铁先得自身硬",
+            "pinyin": "dǎ tiě xiān děi zì shēn yìng",
+            "url": "https://www.ctrans.org/search.php?opts=ex&word=%E6%89%93%E9%93%81"
           }
         ]
       }
@@ -52072,6 +52258,36 @@
             "rawPinyin": "hàoshàn-lèshī",
             "pinyin": "hàoshàn-lèshī",
             "region": "Taiwan Mandarin"
+          }
+        ]
+      }
+    },
+    {
+      "id": "idiom-7356",
+      "hanzi": "勒索敲诈",
+      "traditional": "勒索敲詐",
+      "suppliedPinyin": "lēi suǒ qiāo zhà",
+      "pinyin": "lè suǒ qiāo zhà",
+      "reviewStatus": "owner_source_policy",
+      "method": "contextual_compound_review",
+      "evidence": {
+        "file": "secondary-pronunciation-decisions.json",
+        "id": "idiom-7356",
+        "readings": [
+          {
+            "source": "reviewed_compound_alignment",
+            "word": "勒索敲诈",
+            "pinyin": "lè suǒ qiāo zhà",
+            "scope": "Only explicitly bound changed lexical-word occurrences were checked; other syllables retained from the supplied record.",
+            "bindings": [
+              {
+                "start": 0,
+                "word": "勒索",
+                "pinyin": "lè suǒ",
+                "rawLine": "勒索 勒索 [le4 suo3] /to blackmail/to extort/",
+                "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=59358"
+              }
+            ]
           }
         ]
       }
@@ -56120,6 +56336,36 @@
             "source": "chinese_xinhua",
             "url": "https://github.com/pwxcoo/chinese-xinhua/blob/master/data/idiom.json",
             "word": "真人不露相"
+          }
+        ]
+      }
+    },
+    {
+      "id": "idiom-8055",
+      "hanzi": "不忍释卷",
+      "traditional": "不忍釋卷",
+      "suppliedPinyin": "bù rěn shì juǎn",
+      "pinyin": "bù rěn shì juàn",
+      "reviewStatus": "owner_source_policy",
+      "method": "contextual_compound_review",
+      "evidence": {
+        "file": "secondary-pronunciation-decisions.json",
+        "id": "idiom-8055",
+        "readings": [
+          {
+            "source": "reviewed_compound_alignment",
+            "word": "不忍释卷",
+            "pinyin": "bù rěn shì juàn",
+            "scope": "Only explicitly bound changed lexical-word occurrences were checked; other syllables retained from the supplied record.",
+            "bindings": [
+              {
+                "start": 2,
+                "word": "释卷",
+                "pinyin": "shì juàn",
+                "rawLine": "釋卷 释卷 [shi4 juan4] /to stop reading/",
+                "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=128976&la=0&powerMode=0"
+              }
+            ]
           }
         ]
       }

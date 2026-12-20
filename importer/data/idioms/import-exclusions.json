@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "reviewStatus": "owner_requested_exact_duplicate_exclusion",
+  "source": "importer/data/idioms/chengyu_all8519_english_review.tsv",
+  "sourceSha256": "589eaaa4614afaf597fa216082816a92a399e925c34c6b95e6cceeb7068f1486",
+  "policy": "Keep original source bytes and the canonical existing idiom record. Exclude only the exact marked record ID on every import; no automatic deletion based on matching text.",
+  "entries": [
+    {
+      "id": "idiom-8090",
+      "hanzi": "严于律已",
+      "traditional": "嚴於律已",
+      "suppliedPinyin": "yán yú lǜ yǐ",
+      "canonicalId": "idiom-649",
+      "canonicalHanzi": "严于律己",
+      "canonicalTraditional": "嚴於律己",
+      "canonicalPinyin": "yán yú lǜ jǐ",
+      "reason": "Owner requested removal of the corrected duplicate and a lasting exclusion so it cannot be reimported. Retain the already-correct idiom-649 with its original ID, ranking, meaning and metadata."
+    }
+  ]
+}

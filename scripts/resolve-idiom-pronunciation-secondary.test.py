@@ -83,17 +83,33 @@ class SecondaryPronunciationTests(unittest.TestCase):
         payload = json.loads(review.build_outputs()[review.OUTPUT])
         self.assertEqual(len(payload["entries"]), 2461)
         self.assertEqual(len({entry["id"] for entry in payload["entries"]}), 2461)
-        self.assertEqual(payload["counts"], {"corrected": 300, "retained_supported": 1879,
-                                             "flagged_for_review": 282})
+        self.assertEqual(payload["counts"], {"corrected": 309, "retained_supported": 1879,
+                                             "flagged_for_review": 272, "excluded_duplicate": 1})
         by_word = {entry["hanzi"]: entry for entry in payload["entries"]}
         for word, pinyin in {"君子好逑": "hǎo", "为国为民": "wèi", "纯属骗局": "shǔ",
                              "一言中的": "zhòng", "放下屠刀立地成佛": "fó",
                              "钻心刺骨": "zuān", "失败为成功之母": "mǔ"}.items():
             self.assertIn(pinyin, by_word[word]["pinyin"])
-        self.assertIsNone(by_word["严于律已"]["pinyin"])
+        self.assertEqual(by_word["严于律已"]["pinyin"], "yán yú lǜ jǐ")
+        self.assertEqual(by_word["严于律已"]["correctedHanzi"], "严于律己")
+        self.assertEqual(by_word["严于律已"]["status"], "excluded_duplicate")
+        self.assertEqual(by_word["严于律已"]["canonicalId"], "idiom-649")
         for entry in payload["entries"]:
             if entry["pinyin"] is not None:
                 self.assertTrue(entry["support"], entry["id"])
+
+    def test_paired_headword_requires_approval_and_exact_dictionary_tuple(self):
+        manual = json.loads(review.ROUND4.read_text(encoding="utf8"))["entries"]
+        item = next(entry for entry in manual if entry["decision"] == "correct_headword")
+        source_row = row(id=item["id"], simplified=item["hanzi"], traditional=item["traditional"],
+                         supplied_pinyin=item["suppliedPinyin"])
+        self.assertEqual(review.validate_headword(source_row, item)["pinyin"], "yán yú lǜ jǐ")
+        for field, value in [("ownerApprovedHeadword", False), ("correctedHanzi", "严于律已"),
+                             ("correctedTraditional", "嚴於律已"), ("pinyin", "yán yú lǜ yǐ")]:
+            stale = copy.deepcopy(item)
+            stale[field] = value
+            with self.assertRaisesRegex(ValueError, "Unapproved or stale paired headword"):
+                review.validate_headword(source_row, stale)
 
 
 if __name__ == "__main__":

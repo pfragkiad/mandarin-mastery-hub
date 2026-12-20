@@ -20,6 +20,7 @@ CUM_PATH = SRC_DIR / "chengyu_cumulative_all8519.json"
 CLASSES_PATH = SRC_DIR / "chengyu_rank_classes.json"
 TOPICS_PATH = SRC_DIR / "chengyu_all8519_topic_classification.json"
 PRONUNCIATION_CORRECTIONS_PATH = SRC_DIR / "pronunciation-corrections.json"
+EXCLUSIONS_PATH = SRC_DIR / "import-exclusions.json"
 OUT_PATH = ROOT / "public" / "data" / "idioms.json"
 
 
@@ -95,6 +96,8 @@ def build_payload() -> dict:
     required_inputs = {"importer/data/idioms/chengyu_all8519_english_review.tsv",
                        "importer/data/idioms/chengyu_pronunciation_provenance.jsonl",
                        "importer/data/idioms/secondary-pronunciation-decisions.json"}
+    required_inputs.add("importer/data/idioms/round4-pronunciation-review.json")
+    required_inputs.add("importer/data/idioms/import-exclusions.json")
     if not required_inputs <= pronunciation_review["inputSha256"].keys():
         raise ValueError("Incomplete idiom pronunciation input bindings")
     for key, expected in pronunciation_review["inputSha256"].items():
@@ -104,10 +107,34 @@ def build_payload() -> dict:
         if expected != hashlib.sha256(path.read_bytes()).hexdigest():
             raise ValueError(f"Stale idiom pronunciation input: {key}; regenerate pronunciation corrections")
     corrections = pronunciation_review["entries"]
+    reviewed_round4 = json.loads((SRC_DIR / "round4-pronunciation-review.json").read_text(encoding="utf-8"))
+    approved_headwords = {row["id"]: row for row in reviewed_round4["entries"]
+                         if row["id"] in reviewed_round4["ownerApprovedHeadwordIds"]
+                         and row.get("ownerApprovedHeadword") is True and row["decision"] == "correct_headword"}
     entries_by_id = {entry["id"]: entry for entry in entries}
+    # Persistent exact-ID exclusions survive regeneration. Validate both the raw
+    # removed tuple and retained canonical tuple; never deduplicate by word text.
+    exclusions = json.loads(EXCLUSIONS_PATH.read_text(encoding="utf-8"))
+    if (exclusions["source"] != "importer/data/idioms/chengyu_all8519_english_review.tsv"
+            or exclusions["sourceSha256"] != hashlib.sha256(TSV_PATH.read_bytes()).hexdigest()):
+        raise ValueError("Stale idiom exclusion source")
+    excluded_ids = {row["id"] for row in exclusions["entries"]}
+    if len(excluded_ids) != len(exclusions["entries"]):
+        raise ValueError("Duplicate idiom import exclusion")
+    for exclusion in exclusions["entries"]:
+        entry = entries_by_id.get(exclusion["id"])
+        canonical = entries_by_id.get(exclusion["canonicalId"])
+        if (not entry or not canonical or canonical["id"] in excluded_ids
+                or (entry["hanzi"], entry.get("traditional", ""), entry["pinyin"]) != (
+                    exclusion["hanzi"], exclusion["traditional"], exclusion["suppliedPinyin"])
+                or (canonical["hanzi"], canonical.get("traditional", ""), canonical["pinyin"]) != (
+                    exclusion["canonicalHanzi"], exclusion["canonicalTraditional"], exclusion["canonicalPinyin"])):
+            raise ValueError(f"Stale excluded or canonical idiom tuple: {exclusion['id']}")
     corrected_ids = set()
     for correction in corrections:
         entry_id = correction["id"]
+        if entry_id in excluded_ids:
+            raise ValueError(f"Excluded idiom cannot receive a runtime correction: {entry_id}")
         if entry_id in corrected_ids or entry_id not in entries_by_id:
             raise ValueError(f"Duplicate or missing pronunciation correction record: {entry_id}")
         entry = entries_by_id[entry_id]
@@ -115,9 +142,23 @@ def build_payload() -> dict:
             correction["hanzi"], correction.get("traditional"), correction["suppliedPinyin"]
         ) or not correction["pinyin"].strip():
             raise ValueError(f"Stale or empty pronunciation correction: {entry_id}")
+        if "correctedHanzi" in correction or "correctedTraditional" in correction:
+            approved = approved_headwords.get(entry_id)
+            fields = ("hanzi", "traditional", "suppliedPinyin", "correctedHanzi", "correctedTraditional", "pinyin")
+            if (not approved or any(correction.get(field) != approved.get(field) for field in fields)
+                    or correction.get("headwordReviewStatus") != "owner_approved_exact_tuple"):
+                raise ValueError(f"Unapproved or stale paired headword correction: {entry_id}")
+            entry["hanzi"] = correction["correctedHanzi"]
+            entry["traditional"] = correction["correctedTraditional"]
         entry["pinyin"] = correction["pinyin"]
         corrected_ids.add(entry_id)
 
+    entries = [entry for entry in entries if entry["id"] not in excluded_ids]
+    seen_headwords = {}
+    for entry in entries:
+        if entry["hanzi"] in seen_headwords:
+            raise ValueError(f"Duplicate idiom headword: {entry['id']} / {seen_headwords[entry['hanzi']]}; review exact import exclusions")
+        seen_headwords[entry["hanzi"]] = entry["id"]
     entries.sort(key=lambda e: e["rank"])
     return {
         "schemaVersion": 1,

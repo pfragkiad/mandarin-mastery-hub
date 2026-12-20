@@ -19,6 +19,7 @@ BASE = ROOT / "importer/data/idioms"
 INPUT = BASE / "chengyu_all8519_english_review.tsv"
 EVIDENCE = BASE / "chengyu_pronunciation_provenance.jsonl"
 SECONDARY = BASE / "secondary-pronunciation-decisions.json"
+EXCLUSIONS = BASE / "import-exclusions.json"
 CORRECTIONS = BASE / "pronunciation-corrections.json"
 AUDIT = ROOT / "reports/idiom-pronunciation-audit.tsv"
 REPORT = ROOT / "reports/idiom-pronunciation-audit.md"
@@ -29,7 +30,10 @@ POLICY = (
     "and explicitly bound whole source clauses. Mainland/Taiwan and phonetic/sandhi "
     "readings remain separate. Retain attested existing regional/citation readings; "
     "flag unsupported or contradictory cases and preserve their pinyin. "
-    "Exclude phonetic/sandhi forms, regional readings and other headwords. "
+    "The initial agreement pass excludes phonetic/sandhi forms, regional-only "
+    "fields and other headwords. Contextual compound decisions require exact "
+    "source bindings; headword corrections require the owner's exact paired approval. "
+    "Honor persistent exact-ID duplicate exclusions on every runtime import. "
     "Ignore spaces, apostrophes, hyphens and case only when comparing pinyin; "
     "tones remain significant. Preserve supplied spacing when no reading changes."
 )
@@ -87,6 +91,9 @@ def build_outputs() -> dict[Path, str]:
     for filename, expected in secondary["inputSha256"].items():
         if hashlib.sha256((ROOT / filename).read_bytes()).hexdigest() != expected:
             raise ValueError(f"Stale secondary pronunciation input: {filename}")
+    excluded_ids = {row["id"] for row in json.loads(EXCLUSIONS.read_text(encoding="utf-8"))["entries"]}
+    if excluded_ids != {row["id"] for row in secondary["entries"] if row["status"] == "excluded_duplicate"}:
+        raise ValueError("Secondary duplicate exclusions do not match the persistent markers")
     if (len(rows) != 8519 or len({row["id"] for row in rows}) != len(rows)
             or len(evidence_by_id) != len(evidence_rows)
             or set(evidence_by_id) != {row["id"] for row in rows}):
@@ -104,8 +111,9 @@ def build_outputs() -> dict[Path, str]:
             ):
                 raise ValueError(f"Stale secondary pronunciation tuple: {row['id']}")
             pinyin, method = secondary_entry["pinyin"], secondary_entry["method"]
-        changed = pinyin is not None and reading_key(pinyin) != reading_key(row["pinyin"])
-        status = "corrected" if changed else "retained_supported" if pinyin is not None else "flagged_for_review"
+        excluded = secondary_entry is not None and secondary_entry["status"] == "excluded_duplicate"
+        changed = not excluded and pinyin is not None and reading_key(pinyin) != reading_key(row["pinyin"])
+        status = "excluded_duplicate" if excluded else "corrected" if changed else "retained_supported" if pinyin is not None else "flagged_for_review"
         selected = pinyin if changed else row["pinyin"]
         counts[status] += 1
         methods[method] += 1
@@ -120,11 +128,20 @@ def build_outputs() -> dict[Path, str]:
                 "evidence": {"file": SECONDARY.name if secondary_entry else EVIDENCE.name,
                              "id": secondary_entry["id"] if secondary_entry else row["id"], "readings": supporting},
             }
+            if secondary_entry and "correctedHanzi" in secondary_entry:
+                correction.update({"correctedHanzi": secondary_entry["correctedHanzi"],
+                                   "correctedTraditional": secondary_entry["correctedTraditional"],
+                                   "headwordReviewStatus": "owner_approved_exact_tuple"})
             corrections.append(correction)
+        runtime_hanzi = secondary_entry.get("correctedHanzi", row["simplified"]) if secondary_entry else row["simplified"]
+        runtime_traditional = secondary_entry.get("correctedTraditional", row.get("traditional", "")) if secondary_entry else row.get("traditional", "")
         audit.append({
             "id": f"idiom-{row['id']}", "simplified": row["simplified"],
             "traditional": row.get("traditional", ""), "status": status, "method": method,
-            "supplied_pinyin": row["pinyin"], "runtime_pinyin": selected,
+            "supplied_pinyin": row["pinyin"], "runtime_pinyin": "" if excluded else selected,
+            "runtime_simplified": "" if excluded else runtime_hanzi,
+            "runtime_traditional": "" if excluded else runtime_traditional,
+            "canonical_id": secondary_entry["canonicalId"] if excluded else "",
             **{source: " | ".join(dict.fromkeys(item["pinyin"] for item in lexical
                                                 if item["source"] == source)) for source in SOURCES},
         })
@@ -153,6 +170,7 @@ whole-headword pronunciation evidence using the owner's source policy:
 | Corrected runtime reading | {counts['corrected']:,} |
 | Supplied reading supported by the selected reference(s), retained | {counts['retained_supported']:,} |
 | Insufficient evidence under this policy, flagged and retained | {counts['flagged_for_review']:,} |
+| Excluded corrected duplicate, canonical record retained | {counts['excluded_duplicate']:,} |
 
 ## Source decisions
 
@@ -181,6 +199,13 @@ headwords, readings, URLs and input SHA-256 checksums. `reviewStatus` records th
 owner's source-selection policy, not individual human approval or independent
 linguistic certification. Regional/phonetic alternatives remain in the original
 evidence. Source agreement need not mean independent editorial origin.
+
+The owner approved 严于律已/嚴於律已 to 严于律己/嚴於律己 with yǐ to jǐ, then requested
+removing the corrected duplicate. Persistent [import exclusions](../importer/data/idioms/import-exclusions.json)
+exclude `idiom-8090` on every runtime import and retain already-correct `idiom-649`
+with its original rank, meaning and metadata. The excluded source tuple remains
+in this audit with blank runtime fields and its canonical ID; no records are
+merged or renumbered. The runtime handoff has 8,518 unique simplified headwords.
 
 The supplied handoff, original pronunciation comparisons, dictionary snapshots,
 English, IDs, ordering, frequencies, topics and audio remain unchanged. Runtime

@@ -18,6 +18,8 @@ proverb fragments, titles, and names; membership does not certify a chengyu.
 | [pronunciation-corrections.json](pronunciation-corrections.json) | Generated runtime reading corrections under the owner's source policy, bound to input SHA-256 checksums, exact record IDs, script forms and supplied pinyin, with supporting dictionary evidence. Generated/checked by `scripts/import-idiom-pronunciations.py`, consumed by `scripts/import-idioms.py`; original handoff and comparison files stay unchanged. |
 | [secondary-dictionary-evidence.json](secondary-dictionary-evidence.json) | Additional exact-record and complete recorded-clause references for the frozen 2,461-row secondary review. Prepared from preserved dictionary archives by `scripts/prepare-idiom-pronunciation-secondary.py`; source titles, script fields, raw readings, clause boundaries and checksum bindings stay attached. |
 | [secondary-pronunciation-review.json](secondary-pronunciation-review.json) | Assistant-authored contextual decisions and source-error holds. Citations bind whole headwords or explicitly reviewed CC-CEDICT compound occurrences; unchanged syllables are retained, never inferred from character readings. Not individual owner approval. |
+| [round4-pronunciation-review.json](round4-pronunciation-review.json) | Ten exact follow-up tuples bound to the preserved round-four TSV: nine source-checked pinyin fixes and the owner's explicit paired 已/己 headword-and-reading correction. CC-CEDICT compound/whole-headword tuples and contextual citations stay attached. Consumed by the secondary resolver; no blanket adoption of unsourced or regional proposals. |
+| [import-exclusions.json](import-exclusions.json) | Persistent owner-requested exact-ID duplicate exclusions. `idiom-8090` is excluded on every runtime import; retain canonical `idiom-649`. Binds the original source hash and both original/canonical tuples; stale/missing canonical records fail closed. No text-based automatic deletion or source-row removal. |
 | [secondary-pronunciation-decisions.json](secondary-pronunciation-decisions.json) | Generated decisions for all 2,461 secondary rows, consumed by the pronunciation correction generator. Includes source-specific regional fields, evidence, methods and unresolved flags; generated/checked by `scripts/resolve-idiom-pronunciation-secondary.py`. |
 | [chengyu_english_drafts.json](chengyu_english_drafts.json) | Assistant-authored English drafts, input SHA-256 binding, editorial notes and supplementary source URLs. This is an editable generator input. |
 | [chengyu_english_pending.tsv](chengyu_english_pending.tsv) | Generator worklist; header only when no English gaps remain. |
@@ -58,8 +60,9 @@ Supported supplied readings retain their original spacing.
 
 The [complete audit](../../../reports/idiom-pronunciation-audit.md) and
 [every-record TSV](../../../reports/idiom-pronunciation-audit.tsv) cover all
-8,519 entries: **1,152 corrections, 7,085 supported readings retained, and 282
-entries flagged for review with their original pinyin preserved**. A flag means
+8,519 source entries: **1,161 corrections, 7,085 supported readings retained, 272
+entries flagged with their original pinyin preserved, and one excluded duplicate**.
+The runtime handoff contains **8,518 unique simplified headwords**. A flag means
 insufficient evidence under this policy, not a confirmed error. The correction
 counts include source-preferred lexical/neutral-tone alternatives, not only
 unequivocal pronunciation mistakes. ID 603 (好景不长 / 好景不長) now uses
@@ -68,9 +71,23 @@ policy, not individual human review or linguistic certification.
 
 The preserved [secondary review](../../../reports/idiom-pronunciation-review.md)
 covered the original 2,461 flags. The [follow-up](../../../reports/idiom-pronunciation-followup.md)
-adds **300 corrections** and supports **1,879 existing readings**. It checks
-recommendations against actual sources, retains source conflicts and does not
-silently fix headword identity errors such as 严于律已 (已 versus 己).
+adds **309 corrections**, supports **1,879 existing readings** and records one
+owner-requested duplicate exclusion. It checks
+recommendations against actual sources and retains source conflicts. The final
+ten changes comprise nine verified pronunciation fixes and the owner's approved
+**严于律已 / 嚴於律已 → 严于律己 / 嚴於律己**, with **yǐ → jǐ**, on `idiom-8090`.
+The owner then requested removing the corrected duplicate. The original source
+tuple remains recorded, but **`idiom-8090` is excluded from runtime on every
+import** by `import-exclusions.json`. Keep the already-correct **`idiom-649`** and
+its original rank, meaning and metadata. No records are merged or renumbered;
+the excluded source row remains in the audit with `status=excluded_duplicate`,
+blank runtime fields and its canonical ID. The importer validates both source
+tuples and rejects any remaining duplicate simplified headword.
+
+Of the remaining 272 flags, **259 lack a usable exact source and 13 retain source
+discrepancies**. These are evidence flags, not 272 confirmed reading errors. The
+257 round-four unsourced no-discrepancy rows retain their current pronunciation;
+the other five neutral-tone proposals remain held for regional/citation review.
 
 ```powershell
 python scripts/resolve-idiom-pronunciation-secondary.py --write

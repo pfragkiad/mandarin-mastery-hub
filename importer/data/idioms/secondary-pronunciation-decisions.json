@@ -7,6 +7,10 @@
     "importer/data/idioms/secondary-dictionary-evidence.json": "8eff952e57472141965b14d2067b2566a5a884d17fb85e017c2e8b5e5b12aaab",
     "importer/data/idioms/sources/secondary-web-pronunciations.json": "0ce728f27377cab81481541913386433505f9571dc300131cd16ab6c09010468",
     "importer/data/idioms/secondary-pronunciation-review.json": "3fc99035f0c2cbf453227aa80f4426b7523d5d4b1bd0c4179298dbf4fbafe297",
+    "importer/data/idioms/round4-pronunciation-review.json": "546853299b56f21b2d8a3b2eb6517b9ef951a21c996dc74b8e549ea03c461b18",
+    "importer/data/idioms/import-exclusions.json": "f31cacaecae3c0a217b384d1edb0b9453c99ed0779155bc7d0ed443314ff795c",
+    "importer/data/idioms/chengyu_all8519_english_review.tsv": "589eaaa4614afaf597fa216082816a92a399e925c34c6b95e6cceeb7068f1486",
+    "reports/idiom-pronunciation-audit_r4.tsv": "35b2f1a8ba6c6f87c35750ac8e161e8c23351f9d6bedfe25251bc623a657b44d",
     "importer/data/idioms/sources/secondary-dictionaries.json": "0a47d281cda76610613d4ff1cd92bbfa7635a8dac8312a16aff7c56d3b4ca29f",
     "src/data/pinyin/inventory.json": "f2a31598ce8bab4aaca11b4914a4214cb9741fef20d76c4f9ad457ba79ed8b00",
     "importer/data/idioms/chengyu_pronunciation_provenance.jsonl": "4849960ede599fae21f0d8a82332b266f82fd23c3d1864e16d7c6a324294f96b",
@@ -19,22 +23,23 @@
   },
   "counts": {
     "retained_supported": 1879,
-    "flagged_for_review": 282,
-    "corrected": 300
+    "flagged_for_review": 272,
+    "corrected": 309,
+    "excluded_duplicate": 1
   },
   "methods": {
     "retained_single_or_corroborated_source": 1584,
-    "no_usable_source": 268,
+    "no_usable_source": 259,
     "reviewed_recorded_reading": 216,
-    "contextual_source_review": 29,
-    "contextual_compound_review": 6,
+    "contextual_source_review": 32,
+    "contextual_compound_review": 12,
     "retained_attested_reading": 38,
     "reviewed_source_discrepancy": 13,
     "cc_cedict_clause": 179,
     "retained_attested_alternative": 6,
     "cc_cedict_punctuation": 109,
     "single_recorded_source": 12,
-    "headword_or_source_conflict": 1
+    "reviewed_headword_correction": 1
   },
   "entries": [
     {
@@ -34009,12 +34014,28 @@
       "hanzi": "千斤重担",
       "traditional": "千斤重擔",
       "suppliedPinyin": "qiān jīn zhòng dān",
-      "pinyin": null,
-      "status": "flagged_for_review",
-      "method": "no_usable_source",
-      "reason": "No unambiguous supported whole-headword reading; supplied pinyin retained.",
+      "pinyin": "qiān jīn zhòng dàn",
+      "status": "corrected",
+      "method": "contextual_compound_review",
+      "reason": "Round 4 proposal checked against the exact contextual lexical compound; other supplied syllables retained.",
       "references": [],
-      "support": []
+      "support": [
+        {
+          "source": "reviewed_compound_alignment",
+          "word": "千斤重担",
+          "pinyin": "qiān jīn zhòng dàn",
+          "scope": "Only explicitly bound changed lexical-word occurrences were checked; other syllables retained from the supplied record.",
+          "bindings": [
+            {
+              "start": 2,
+              "word": "重担",
+              "pinyin": "zhòng dàn",
+              "rawLine": "重擔 重担 [zhong4 dan4] /heavy burden; difficult task; great responsibility/",
+              "url": "https://www.hanyuguoxue.com/cidian/ci-5b31d0db3"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "idiom-4531",
@@ -62450,12 +62471,28 @@
       "hanzi": "非淡泊无以明志",
       "traditional": "非淡泊無以明志",
       "suppliedPinyin": "fēi dàn pō wú yǐ míng zhì",
-      "pinyin": null,
-      "status": "flagged_for_review",
-      "method": "no_usable_source",
-      "reason": "No unambiguous supported whole-headword reading; supplied pinyin retained.",
+      "pinyin": "fēi dàn bó wú yǐ míng zhì",
+      "status": "corrected",
+      "method": "contextual_compound_review",
+      "reason": "Round 4 proposal checked against the exact contextual lexical compound; other supplied syllables retained.",
       "references": [],
-      "support": []
+      "support": [
+        {
+          "source": "reviewed_compound_alignment",
+          "word": "非淡泊无以明志",
+          "pinyin": "fēi dàn bó wú yǐ míng zhì",
+          "scope": "Only explicitly bound changed lexical-word occurrences were checked; other syllables retained from the supplied record.",
+          "bindings": [
+            {
+              "start": 1,
+              "word": "淡泊",
+              "pinyin": "dàn bó",
+              "rawLine": "淡泊 淡泊 [dan4 bo2] /living a simple life/",
+              "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=44050&la=0&powerMode=0"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "idiom-5802",
@@ -75353,12 +75390,28 @@
       "hanzi": "静若处子",
       "traditional": "靜若處子",
       "suppliedPinyin": "jìng ruò chù zǐ",
-      "pinyin": null,
-      "status": "flagged_for_review",
-      "method": "no_usable_source",
-      "reason": "No unambiguous supported whole-headword reading; supplied pinyin retained.",
+      "pinyin": "jìng ruò chǔ zǐ",
+      "status": "corrected",
+      "method": "contextual_compound_review",
+      "reason": "Round 4 proposal checked against the exact contextual lexical compound; other supplied syllables retained.",
       "references": [],
-      "support": []
+      "support": [
+        {
+          "source": "reviewed_compound_alignment",
+          "word": "静若处子",
+          "pinyin": "jìng ruò chǔ zǐ",
+          "scope": "Only explicitly bound changed lexical-word occurrences were checked; other syllables retained from the supplied record.",
+          "bindings": [
+            {
+              "start": 2,
+              "word": "处子",
+              "pinyin": "chǔ zǐ",
+              "rawLine": "處子 处子 [chu3 zi3] /(literary) virgin/maiden/",
+              "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=125330&la=0&powerMode=0"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "idiom-6283",
@@ -79678,12 +79731,26 @@
       "hanzi": "力所不逮",
       "traditional": "",
       "suppliedPinyin": "lì suǒ bù dǎi",
-      "pinyin": null,
-      "status": "flagged_for_review",
-      "method": "no_usable_source",
-      "reason": "No unambiguous supported whole-headword reading; supplied pinyin retained.",
-      "references": [],
-      "support": []
+      "pinyin": "lì suǒ bù dài",
+      "status": "corrected",
+      "method": "contextual_source_review",
+      "reason": "Round 4 proposal verified against the recorded whole expression in its stated context.",
+      "references": [
+        {
+          "source": "source_checked_whole_expression",
+          "word": "力所不逮",
+          "pinyin": "lì suǒ bù dài",
+          "url": "https://dict.baidu.com/s?py=d%C3%A0i&wd=%E9%80%AE%E7%BB%84%E8%AF%8D"
+        }
+      ],
+      "support": [
+        {
+          "source": "source_checked_whole_expression",
+          "word": "力所不逮",
+          "pinyin": "lì suǒ bù dài",
+          "url": "https://dict.baidu.com/s?py=d%C3%A0i&wd=%E9%80%AE%E7%BB%84%E8%AF%8D"
+        }
+      ]
     },
     {
       "id": "idiom-6449",
@@ -95773,12 +95840,28 @@
       "hanzi": "淡泊以明志",
       "traditional": "",
       "suppliedPinyin": "dàn pō yǐ míng zhì",
-      "pinyin": null,
-      "status": "flagged_for_review",
-      "method": "no_usable_source",
-      "reason": "No unambiguous supported whole-headword reading; supplied pinyin retained.",
+      "pinyin": "dàn bó yǐ míng zhì",
+      "status": "corrected",
+      "method": "contextual_compound_review",
+      "reason": "Round 4 proposal checked against the exact contextual lexical compound; other supplied syllables retained.",
       "references": [],
-      "support": []
+      "support": [
+        {
+          "source": "reviewed_compound_alignment",
+          "word": "淡泊以明志",
+          "pinyin": "dàn bó yǐ míng zhì",
+          "scope": "Only explicitly bound changed lexical-word occurrences were checked; other syllables retained from the supplied record.",
+          "bindings": [
+            {
+              "start": 0,
+              "word": "淡泊",
+              "pinyin": "dàn bó",
+              "rawLine": "淡泊 淡泊 [dan4 bo2] /living a simple life/",
+              "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=44050&la=0&powerMode=0"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "idiom-7049",
@@ -98015,12 +98098,28 @@
       "hanzi": "将熊熊一窝",
       "traditional": "將熊熊一窩",
       "suppliedPinyin": "jiāng xióng xióng yī wō",
-      "pinyin": null,
-      "status": "flagged_for_review",
-      "method": "no_usable_source",
-      "reason": "No unambiguous supported whole-headword reading; supplied pinyin retained.",
-      "references": [],
-      "support": []
+      "pinyin": "jiàng xióng xióng yī wō",
+      "status": "corrected",
+      "method": "contextual_source_review",
+      "reason": "Round 4 proposal verified against the recorded whole expression in its stated context.",
+      "references": [
+        {
+          "source": "source_checked_whole_expression",
+          "word": "将熊熊一窝",
+          "pinyin": "jiàng xióng xióng yī wō",
+          "url": "https://service.shanghai.gov.cn/sheninfo/specialdetail.aspx?Id=7294a2e1-155c-4868-a35e-45388d631cd1",
+          "scope": "Complete recorded latter clause of the published proverb; the source preserves the full proverb and its pinyin."
+        }
+      ],
+      "support": [
+        {
+          "source": "source_checked_whole_expression",
+          "word": "将熊熊一窝",
+          "pinyin": "jiàng xióng xióng yī wō",
+          "url": "https://service.shanghai.gov.cn/sheninfo/specialdetail.aspx?Id=7294a2e1-155c-4868-a35e-45388d631cd1",
+          "scope": "Complete recorded latter clause of the published proverb; the source preserves the full proverb and its pinyin."
+        }
+      ]
     },
     {
       "id": "idiom-7118",
@@ -100635,12 +100734,26 @@
       "hanzi": "打铁先得自身硬",
       "traditional": "打鐵先得自身硬",
       "suppliedPinyin": "dǎ tiě xiān dé zì shēn yìng",
-      "pinyin": null,
-      "status": "flagged_for_review",
-      "method": "no_usable_source",
-      "reason": "No unambiguous supported whole-headword reading; supplied pinyin retained.",
-      "references": [],
-      "support": []
+      "pinyin": "dǎ tiě xiān děi zì shēn yìng",
+      "status": "corrected",
+      "method": "contextual_source_review",
+      "reason": "Round 4 proposal verified against the recorded whole expression in its stated context.",
+      "references": [
+        {
+          "source": "source_checked_whole_expression",
+          "word": "打铁先得自身硬",
+          "pinyin": "dǎ tiě xiān děi zì shēn yìng",
+          "url": "https://www.ctrans.org/search.php?opts=ex&word=%E6%89%93%E9%93%81"
+        }
+      ],
+      "support": [
+        {
+          "source": "source_checked_whole_expression",
+          "word": "打铁先得自身硬",
+          "pinyin": "dǎ tiě xiān děi zì shēn yìng",
+          "url": "https://www.ctrans.org/search.php?opts=ex&word=%E6%89%93%E9%93%81"
+        }
+      ]
     },
     {
       "id": "idiom-7211",
@@ -104836,12 +104949,28 @@
       "hanzi": "勒索敲诈",
       "traditional": "勒索敲詐",
       "suppliedPinyin": "lēi suǒ qiāo zhà",
-      "pinyin": null,
-      "status": "flagged_for_review",
-      "method": "no_usable_source",
-      "reason": "No unambiguous supported whole-headword reading; supplied pinyin retained.",
+      "pinyin": "lè suǒ qiāo zhà",
+      "status": "corrected",
+      "method": "contextual_compound_review",
+      "reason": "Round 4 proposal checked against the exact contextual lexical compound; other supplied syllables retained.",
       "references": [],
-      "support": []
+      "support": [
+        {
+          "source": "reviewed_compound_alignment",
+          "word": "勒索敲诈",
+          "pinyin": "lè suǒ qiāo zhà",
+          "scope": "Only explicitly bound changed lexical-word occurrences were checked; other syllables retained from the supplied record.",
+          "bindings": [
+            {
+              "start": 0,
+              "word": "勒索",
+              "pinyin": "lè suǒ",
+              "rawLine": "勒索 勒索 [le4 suo3] /to blackmail/to extort/",
+              "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=59358"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "idiom-7358",
@@ -125541,12 +125670,28 @@
       "hanzi": "不忍释卷",
       "traditional": "不忍釋卷",
       "suppliedPinyin": "bù rěn shì juǎn",
-      "pinyin": null,
-      "status": "flagged_for_review",
-      "method": "no_usable_source",
-      "reason": "No unambiguous supported whole-headword reading; supplied pinyin retained.",
+      "pinyin": "bù rěn shì juàn",
+      "status": "corrected",
+      "method": "contextual_compound_review",
+      "reason": "Round 4 proposal checked against the exact contextual lexical compound; other supplied syllables retained.",
       "references": [],
-      "support": []
+      "support": [
+        {
+          "source": "reviewed_compound_alignment",
+          "word": "不忍释卷",
+          "pinyin": "bù rěn shì juàn",
+          "scope": "Only explicitly bound changed lexical-word occurrences were checked; other syllables retained from the supplied record.",
+          "bindings": [
+            {
+              "start": 2,
+              "word": "释卷",
+              "pinyin": "shì juàn",
+              "rawLine": "釋卷 释卷 [shi4 juan4] /to stop reading/",
+              "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=128976&la=0&powerMode=0"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "idiom-8056",
@@ -126611,10 +126756,10 @@
       "hanzi": "严于律已",
       "traditional": "嚴於律已",
       "suppliedPinyin": "yán yú lǜ yǐ",
-      "pinyin": null,
-      "status": "flagged_for_review",
-      "method": "headword_or_source_conflict",
-      "reason": "The supplied headword contains 已, while the proposed jǐ pronounces 己. Keep the record unchanged and flag the headword typo; pinyin cannot silently change lexical identity.",
+      "pinyin": "yán yú lǜ jǐ",
+      "status": "excluded_duplicate",
+      "method": "reviewed_headword_correction",
+      "reason": "Owner approved correcting the exact final-character typo and its reading, then requested excluding the corrected duplicate from runtime on every import. Keep canonical idiom-649 with its original ID, ranking, meaning and metadata; preserve the excluded original source tuple in the audit. Excluded from runtime on every import; retain canonical record idiom-649.",
       "references": [
         {
           "source": "chinese_xinhua",
@@ -126623,7 +126768,26 @@
           "region": "unspecified"
         }
       ],
-      "support": []
+      "support": [
+        {
+          "source": "chinese_xinhua",
+          "word": "严于律已",
+          "pinyin": "yán yú lǜ jǐ",
+          "region": "unspecified"
+        },
+        {
+          "source": "cc_cedict_corrected_headword",
+          "word": "严于律己",
+          "traditional": "嚴於律己",
+          "pinyin": "yán yú lǜ jǐ",
+          "rawLine": "嚴於律己 严于律己 [yan2 yu2 lu:4 ji3] /to be strict with oneself/",
+          "url": "https://zdic.net/hans/%E5%9A%B4%E6%96%BC%E5%BE%8B%E5%B7%B1",
+          "scope": "Exact owner-approved corrected headword; raw supplied tuple and record ID retained in provenance."
+        }
+      ],
+      "correctedHanzi": "严于律己",
+      "correctedTraditional": "嚴於律己",
+      "canonicalId": "idiom-649"
     },
     {
       "id": "idiom-8091",

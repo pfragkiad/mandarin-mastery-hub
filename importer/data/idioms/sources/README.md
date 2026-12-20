@@ -83,3 +83,13 @@ Routine offline generation/checks use the committed subsets and do **not** need
 full archives or network access: run `resolve-idiom-pronunciation-secondary.py`,
 then `import-idiom-pronunciations.py`, then `import-idioms.py`, each with
 `--write` / `--check`. Their source bindings reject stale inputs.
+
+The final [round-four correction review](../round4-pronunciation-review.json)
+also binds the supplied review TSV and exact CC-CEDICT compound/whole-headword
+tuples. Public source checks and their exact scope are documented in the
+[round-four validation](../../../../reports/idiom-pronunciation-r4-validation.md).
+This applies nine contextual reading fixes and one explicitly owner-approved
+paired headword/pinyin review. The owner's subsequent exact-ID exclusion removes
+that corrected duplicate from runtime on every import while retaining its source
+tuple and the original canonical record. Remaining regional and unsourced rows
+retain their supplied readings. No original dictionary bytes are edited.

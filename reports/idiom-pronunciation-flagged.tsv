@@ -74,7 +74,6 @@ idiom-4372	倩女幽魂		qiàn nǚ yōu hún	no_usable_source	No unambiguous sup
 idiom-4431	偏安一隅		piān ān yī yú	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-4434	达则兼济天下	達則兼濟天下	dá zé jiān jì tiān xià	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-4474	功夫之王		gōng fū zhī wáng	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
-idiom-4530	千斤重担	千斤重擔	qiān jīn zhòng dān	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-4536	横平竖直	橫平竪直	héngpíng shù zhí	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-4549	纸上得来终觉浅	紙上得來終覺淺	zhǐshàng dé lái zhōng jué qiǎn	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-4551	难登大雅之堂	難登大雅之堂	nán dēngdà yǎ zhī táng	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
@@ -118,7 +117,6 @@ idiom-5612	步履矫健	步履矯健	bù lǚ jiǎojiàn	no_usable_source	No unam
 idiom-5655	火力集中		huǒlì jí zhōng	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-5686	势单力孤	勢單力孤	shì dān lì gū	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-5776	汪洋恣肆		wāngyáng zì sì	reviewed_source_discrepancy	The existing review identifies a source error or valid variation; retain supplied pinyin until a contextual citation settles this source discrepancy.
-idiom-5800	非淡泊无以明志	非淡泊無以明志	fēi dàn pō wú yǐ míng zhì	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-5808	焦灼不安		jiāo zhuóbù ān	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-5839	怒火攻心		nù huǒgōngxīn	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-5890	白费力气	白費力氣	báifèi lì qì	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
@@ -141,7 +139,6 @@ idiom-6182	光荣岁月	光榮歲月	guāng róng suì yuè	no_usable_source	No 
 idiom-6250	举步艰难	舉步艱難	jǔ bù jiān nán	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-6259	专门利人	專門利人	zhuān mén lì rén	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-6275	绝口不谈	絕口不談	jué kǒu bù tán	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
-idiom-6280	静若处子	靜若處子	jìng ruò chù zǐ	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-6291	泰山压顶不弯腰	泰山壓頂不彎腰	tài shān yā dǐng bù wān yāo	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-6292	得意之笔	得意之筆	dé yì zhī bǐ	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-6320	买卖公平	買賣公平	mǎi mài gōng píng	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
@@ -151,7 +148,6 @@ idiom-6413	水可载舟	水可載舟	shuǐ kě zài zhōu	no_usable_source	No un
 idiom-6414	难以理喻	難以理喻	nán yǐ lǐ yù	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-6426	前堵后追	前堵後追	qián dǔ hòu zhuī	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-6429	彻底澄清	徹底澄清	chè dǐ chéng qīng	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
-idiom-6448	力所不逮		lì suǒ bù dǎi	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-6472	春风浩荡	春風浩蕩	chūn fēng hàodàng	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-6473	宏图大略	宏圖大略	hóng tú dà lüè	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-6502	街头巷议	街頭巷議	jiē tóu xiàng yì	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
@@ -195,21 +191,17 @@ idiom-6939	吹面不寒杨柳风	吹面不寒楊柳風	chuī miàn bù hán yán
 idiom-6949	人多眼杂	人多眼雜	rén duō yǎnzá	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-6954	短小精干	短小精乾	duǎnxiǎo jīnggàn	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-7046	白浪滔天		báilàngtāo tiān	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
-idiom-7048	淡泊以明志		dàn pō yǐ míng zhì	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-7071	聪颖过人	聰穎過人	cōng yǐng guò rén	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-7085	脉络分明	脈絡分明	mài luò fēn míng	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
-idiom-7117	将熊熊一窝	將熊熊一窩	jiāng xióng xióng yī wō	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-7130	尔俸尔禄	爾俸爾祿	ěr fèng ěr lù	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-7131	卖儿卖女	賣兒賣女	mài ér mài nǚ	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-7132	千金不换	千金不換	qiān jīn bù huàn	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-7185	日思夜盼		rì sī yè pàn	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-7188	广征博引	廣徵博引	guǎng zhēng bó yǐn	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
-idiom-7209	打铁先得自身硬	打鐵先得自身硬	dǎ tiě xiān dé zì shēn yìng	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-7211	杀父之仇	殺父之仇	shā fù zhī chóu	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-7267	人情世态	人情世態	rén qíng shì tài	reviewed_source_discrepancy	The existing review identifies a source error or valid variation; retain supplied pinyin until a contextual citation settles this source discrepancy.
 idiom-7287	交杯换盏	交杯換盞	jiāo bēihuàn zhǎn	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-7338	立身行事		lì shēn xíng shì	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
-idiom-7356	勒索敲诈	勒索敲詐	lēi suǒ qiāo zhà	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-7371	双管猎枪	雙管獵槍	shuāng guǎn liè qiāng	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-7384	拣了芝麻丢了西瓜	揀了芝麻丟了西瓜	jiǎn le zhī má diū le xī guā	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-7404	所答非所问	所答非所問	suǒ dá fēi suǒ wèn	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
@@ -251,9 +243,7 @@ idiom-8014	洪钟大吕	洪鐘大呂	hóngzhōng dà lǚ	no_usable_source	No una
 idiom-8019	假戏成真	假戲成真	jiǎ xì chéng zhēn	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-8031	慌张失措	慌張失措	huāng zhāng shī cuò	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-8042	费心劳神	費心勞神	fèi xīn láo shén	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
-idiom-8055	不忍释卷	不忍釋卷	bù rěn shì juǎn	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-8072	嘤其鸣矣	嚶其鳴矣	yīng qí míng yǐ	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
-idiom-8090	严于律已	嚴於律已	yán yú lǜ yǐ	headword_or_source_conflict	The supplied headword contains 已, while the proposed jǐ pronounces 己. Keep the record unchanged and flag the headword typo; pinyin cannot silently change lexical identity.
 idiom-8115	大有其人		dà yǒu qí rén	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-8118	身在江湖		shēn zài jiāng hú	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.
 idiom-8120	又见一帘幽梦	又見一簾幽夢	yòu jiàn yī lián yōu mèng	no_usable_source	No unambiguous supported whole-headword reading; supplied pinyin retained.

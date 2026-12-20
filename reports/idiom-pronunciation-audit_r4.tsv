@@ -1,0 +1,283 @@
+id	simplified	traditional	runtime_pinyin	audited_pinyin_syllable_spaced	verdict	confidence	runtime_spacing	regional_note	audit_note	original_flag	evidence_status	source_name	source_url	source_reading	source_note
+idiom-19	解放思想		jiě fàngsī xiǎng	jiě fàng sī xiǎng	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-170	不可忽视	不可忽視	bù kě hū shì	bù kě hū shì	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-196	精心设计	精心設計	jīngxīn shè jì	jīng xīn shè jì	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-231	毫不动摇	毫不動搖	háobù dòng yáo	háo bù dòng yáo	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-518	啃硬骨头	啃硬骨頭	kěn yìnggǔ tóu	kěn yìng gǔ tou	TONE_VARIANT	low	mis-segmented	PRC 现汉: gǔtou (neutral). TW 重編國語辭典: ㄍㄨˇ ˙ㄊㄡ, also neutral. [MOE records differ on neutral tones; unverified]	"Runtime ""gǔ tóu"" gives 头 a full tone; also spacing is mis-segmented (yìnggǔ tóu). Neutral tone is the dictionary form."	no_usable_source	not_retrieved				Policy/variant question; MOE neutral-tone records differ; no entry retrieved.
+idiom-706	充满生机	充滿生機	chōng mǎn shēng jī	chōng mǎn shēng jī	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-817	切身体会	切身體會	qiè shēn tǐ huì	qiè shēn tǐ huì	no_discrepancy_found_unsourced	high	clean		Previously flagged as source discrepancy; resolved: runtime reading is the standard one; source variance was a spelling/segmentation or dialect variant, no supported alternative reading.	reviewed_source_discrepancy	unsourced				
+idiom-846	壮烈牺牲	壯烈犧牲	zhuàng liè xīshēng	zhuàng liè xī shēng	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-880	报效祖国	報效祖國	bào xiào zǔ guó	bào xiào zǔ guó	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-1121	火光冲天	火光沖天	huǒguāng chōng tiān	huǒ guāng chōng tiān	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-1154	带头作用	帶頭作用	dài tóu zuò yòng	dài tóu zuò yòng	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-1394	精神矍铄	精神矍鑠	jīngshén jué shuò	jīng shén jué shuò	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-1439	名声在外	名聲在外	míng shēng zài wài	míng shēng zài wài	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-1448	严重错误	嚴重錯誤	yán zhòng cuò wù	yán zhòng cuò wù	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-1528	扼腕叹息	扼腕嘆息	èwàn tàn xī	è wàn tàn xī	no_discrepancy_found_unsourced	high	mis-segmented		Previously flagged as source discrepancy; resolved: runtime reading is the standard one; source variance was a spelling/segmentation or dialect variant, no supported alternative reading.	reviewed_source_discrepancy	unsourced				
+idiom-1608	破旧不堪	破舊不堪	pò jiù bù kān	pò jiù bù kān	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-1724	坚定意志	堅定意志	jiān dìng yì zhì	jiān dìng yì zhì	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-1784	绕道而行	繞道而行	rào dào ér xíng	rào dào ér xíng	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-1821	择优录取	擇優錄取	zéyōu lù qǔ	zé yōu lù qǔ	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-1873	难以企及	難以企及	nán yǐ qǐ jí	nán yǐ qǐ jí	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-2067	烂熟于心	爛熟於心	làn shú yú xīn	làn shú yú xīn	REGIONAL_NOTE	medium	clean	shú (PRC idiom form); shóu is colloquial, more common in TW/spoken.	Keep shú.	no_usable_source	not_retrieved				Policy/variant question; MOE neutral-tone records differ; no entry retrieved.
+idiom-2163	鼓足干劲	鼓足幹勁	gǔ zú gàn jìn	gǔ zú gàn jìn	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-2167	焦躁不安		jiāo zào bù ān	jiāo zào bù ān	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-2272	难以挽回	難以輓回	nán yǐ wǎnhuí	nán yǐ wǎn huí	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-2356	民办公助	民辦公助	mín bàn gōng zhù	mín bàn gōng zhù	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-2397	可怜天下父母心	可憐天下父母心	kě lián tiān xià fù mǔ xīn	kě lián tiān xià fù mǔ xīn	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-2398	生存技能		shēng cún jì néng	shēng cún jì néng	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-2404	盗墓笔记	盜墓筆記	dào mù bǐ jì	dào mù bǐ jì	NOT_AN_IDIOM	high	clean		Book title. Reading correct.	no_usable_source	n/a_not_an_idiom				Outside idiom scope; reading unsourced.
+idiom-2495	夏日炎炎		xià rì yán yán	xià rì yán yán	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-2552	老无所依	老無所依	lǎo wú suǒ yī	lǎo wú suǒ yī	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-2607	上传下达	上傳下達	shàng chuán xià dá	shàng chuán xià dá	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-2611	财务主管	財務主管	cái wù zhǔ guǎn	cái wù zhǔ guǎn	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-2618	来去自由	來去自由	lái qù zì yóu	lái qù zì yóu	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-2775	投机钻营	投機鑽營	tóu jīzuān yíng	tóu jī zuān yíng	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-2810	不能自主		bù néng zì zhǔ	bù néng zì zhǔ	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-2816	强国富民	強國富民	qiáng guó fù mín	qiáng guó fù mín	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-2866	焕发青春	煥發青春	huàn fā qīng chūn	huàn fā qīng chūn	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-2927	短斤少两	短斤少兩	duǎnjīn shǎo liǎng	duǎn jīn shǎo liǎng	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-2937	残破不堪	殘破不堪	cán pò bù kān	cán pò bù kān	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-2940	名扬天下	名揚天下	míng yángtiān xià	míng yáng tiān xià	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-2985	徘徊不前		pái huái bù qián	pái huái bù qián	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-3001	虚晃一枪	虛晃一槍	xū huǎng yī qiāng	xū huǎng yī qiāng	no_discrepancy_found_unsourced	high	clean		Previously flagged as source discrepancy; resolved: runtime reading is the standard one; source variance was a spelling/segmentation or dialect variant, no supported alternative reading.	reviewed_source_discrepancy	unsourced				
+idiom-3058	人间正道是沧桑	人間正道是滄桑	rén jiān zhèng dào shìcāng sāng	rén jiān zhèng dào shì cāng sāng	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-3069	错上加错	錯上加錯	cuò shàng jiā cuò	cuò shàng jiā cuò	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-3110	语不惊人死不休	語不驚人死不休	yǔ bù jīng rén sǐbù xiū	yǔ bù jīng rén sǐ bù xiū	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-3132	大笔一挥	大筆一揮	dà bǐ yī huī	dà bǐ yī huī	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-3164	年逾花甲		nián yú huā jiǎ	nián yú huā jiǎ	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-3167	大举进攻	大舉進攻	dà jǔ jìn gōng	dà jǔ jìn gōng	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-3301	独此一家	獨此一家	dúcǐ yī jiā	dú cǐ yī jiā	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-3342	蜂拥而入	蜂擁而入	fēng yōng ér rù	fēng yōng ér rù	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-3351	英雄辈出	英雄輩出	yīng xióng bèi chū	yīng xióng bèi chū	no_discrepancy_found_unsourced	high	clean		Previously flagged as source discrepancy; resolved: runtime reading is the standard one; source variance was a spelling/segmentation or dialect variant, no supported alternative reading.	reviewed_source_discrepancy	unsourced				
+idiom-3379	人人有份		rén rén yǒu fèn	rén rén yǒu fèn	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-3409	心动不如行动	心動不如行動	xīn dòng bù rú xíng dòng	xīn dòng bù rú xíng dòng	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-3414	点头称是	點頭稱是	diǎntóu chēng shì	diǎn tóu chēng shì	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-3557	春捂秋冻	春捂秋凍	chūn wǔ qiū dòng	chūn wǔ qiū dòng	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-3586	经营惨淡	經營慘淡	jīng yíng cǎndàn	jīng yíng cǎn dàn	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-3633	家有儿女	家有兒女	jiā yǒu ér nǚ	jiā yǒu ér nǚ	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-3635	不能忘怀	不能忘懷	bù néng wàng huái	bù néng wàng huái	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-3759	群英荟萃	群英薈萃	qún yīng huì cuì	qún yīng huì cuì	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-3763	壮志豪情	壯志豪情	zhuàng zhì háo qíng	zhuàng zhì háo qíng	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-3880	顷刻之间	頃刻之間	qǐng kè zhī jiān	qǐng kè zhī jiān	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-3963	忙中出错	忙中出錯	máng zhōng chū cuò	máng zhōng chū cuò	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-3986	拍板定案		pāi bǎndìng àn	pāi bǎn dìng àn	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-4019	不预则废	不預則廢	bù yù zé fèi	bù yù zé fèi	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-4069	刺刀见红	刺刀見紅	cì dāo jiàn hóng	cì dāo jiàn hóng	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-4106	卓有成就		zhuó yǒu chéng jiù	zhuó yǒu chéng jiù	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-4187	落日余晖	落日余暉	luò rì yú huī	luò rì yú huī	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-4258	聪明能干	聰明能幹	cōng míng néng gàn	cōng míng néng gàn	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-4286	保存实力	保存實力	bǎo cún shí lì	bǎo cún shí lì	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-4301	狭路相逢勇者胜	狹路相逢勇者勝	xiálù xiāngféng yǒng zhě shèng	xiá lù xiāng féng yǒng zhě shèng	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-4314	命丧黄泉	命喪黃泉	mìng sàng huáng quán	mìng sàng huáng quán	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-4372	倩女幽魂		qiàn nǚ yōu hún	qiàn nǚ yōu hún	NOT_AN_IDIOM	high	clean		Film title. Reading correct.	no_usable_source	n/a_not_an_idiom				Outside idiom scope; reading unsourced.
+idiom-4431	偏安一隅		piān ān yī yú	piān ān yī yú	no_discrepancy_found_unsourced	high	clean	see note	Sandhi only: base tone yī is the dictionary form.	no_usable_source	unsourced				
+idiom-4434	达则兼济天下	達則兼濟天下	dá zé jiān jì tiān xià	dá zé jiān jì tiān xià	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-4474	功夫之王		gōng fū zhī wáng	gōng fu zhī wáng	TONE_VARIANT	low	clean	PRC: gōngfu (neutral). TW: gōng fū (full tones) acceptable. [MOE records differ on neutral tones; unverified]	Title (Kung Fu King), not an idiom. Regional variation only.	no_usable_source	not_retrieved				Policy/variant question; MOE neutral-tone records differ; no entry retrieved.
+idiom-4530	千斤重担	千斤重擔	qiān jīn zhòng dān	qiān jīn zhòng dàn	READING_ERROR	high	clean	PRC/TW agree	"重担 = zhòngdàn (担 dàn = a load). dān is the verb ""to carry""."	no_usable_source	not_retrieved				Reviewer supports this correction; I did not retrieve a dictionary entry in this session.
+idiom-4536	横平竖直	橫平竪直	héngpíng shù zhí	héng píng shù zhí	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-4549	纸上得来终觉浅	紙上得來終覺淺	zhǐshàng dé lái zhōng jué qiǎn	zhǐ shàng dé lái zhōng jué qiǎn	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-4551	难登大雅之堂	難登大雅之堂	nán dēngdà yǎ zhī táng	nán dēng dà yǎ zhī táng	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-4558	穷则独善其身	窮則獨善其身	qióng zé dúshàn qí shēn	qióng zé dú shàn qí shēn	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-4585	碧水青山		bì shuǐ qīng shān	bì shuǐ qīng shān	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-4622	一发而不可收拾	一髮而不可收拾	yī fā ér bù kě shōu shí	yī fā ér bù kě shōu shí	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-4680	无可估量	無可估量	wú kě gū liàng	wú kě gū liàng	no_discrepancy_found_unsourced	high	clean	see note	估量 gūliang (PRC neutral) / gū liàng (TW); pypinyin liáng is wrong.	no_usable_source	unsourced				
+idiom-4681	轻装前进	輕裝前進	qīng zhuāng qián jìn	qīng zhuāng qián jìn	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-4744	瞄准射击	瞄准射擊	miáo zhǔn shè jī	miáo zhǔn shè jī	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-4778	富贵吉祥	富貴吉祥	fù guì jí xiáng	fù guì jí xiáng	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-4784	广袤无垠	廣袤無垠	guǎng mào wú yín	guǎng mào wú yín	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-4811	无心插柳柳成荫	無心插柳柳成蔭	wú xīn chā liǔ liǔ chéng yīn	wú xīn chā liǔ liǔ chéng yīn	no_discrepancy_found_unsourced	high	clean		Previously flagged as source discrepancy; resolved: runtime reading is the standard one; source variance was a spelling/segmentation or dialect variant, no supported alternative reading.	reviewed_source_discrepancy	unsourced				
+idiom-4836	封疆大吏		fēng jiāng dà lì	fēng jiāng dà lì	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-4837	毫不利己		háobù lì jǐ	háo bù lì jǐ	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-4856	做小动作	做小動作	zuò xiǎo dòng zuò	zuò xiǎo dòng zuò	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-4861	软弱无能	軟弱無能	ruǎn ruò wú néng	ruǎn ruò wú néng	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-4891	择其善者而从之	擇其善者而從之	zéqí shàn zhě ér cóng zhī	zé qí shàn zhě ér cóng zhī	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-4963	福禄寿喜	福祿壽喜	fú lù shòu xǐ	fú lù shòu xǐ	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-4969	人不犯我		rén bù fànwǒ	rén bù fàn wǒ	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-4996	成由勤俭败由奢	成由勤儉敗由奢	chéng yóu qín jiǎn bài yóu shē	chéng yóu qín jiǎn bài yóu shē	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-5011	暴露目标	暴露目標	bào lù mùbiāo	bào lù mù biāo	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-5058	饶有兴味	饒有興味	ráo yǒu xìng wèi	ráo yǒu xìng wèi	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-5071	雄赳赳气昂昂	雄赳赳氣昂昂	xióng jiū jiū qì áng áng	xióng jiū jiū qì áng áng	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-5119	半丝半缕	半絲半縷	bàn sī bàn lǚ	bàn sī bàn lǚ	no_discrepancy_found_unsourced	high	clean		Previously flagged as source discrepancy; resolved: runtime reading is the standard one; source variance was a spelling/segmentation or dialect variant, no supported alternative reading.	reviewed_source_discrepancy	unsourced				
+idiom-5129	戒急用忍		jiè jí yòngrěn	jiè jí yòng rěn	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-5161	对症用药	對症用藥	duì zhèng yòngyào	duì zhèng yòng yào	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-5356	缺吃少穿		quēchī shǎo chuān	quē chī shǎo chuān	no_discrepancy_found_unsourced	high	mis-segmented		Previously flagged as source discrepancy; resolved: runtime reading is the standard one; source variance was a spelling/segmentation or dialect variant, no supported alternative reading.	reviewed_source_discrepancy	unsourced				
+idiom-5371	姿态万千	姿態萬千	zī tài wàn qiān	zī tài wàn qiān	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-5374	打入另册	打入另冊	dǎ rù lìng cè	dǎ rù lìng cè	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-5378	聪明过人	聰明過人	cōng míng guò rén	cōng míng guò rén	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-5480	身教重于言教	身教重於言教	shēn jiào zhòng yú yán jiào	shēn jiào zhòng yú yán jiào	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-5486	当替罪羊	當替罪羊	dāng tìzuìyáng	dāng tì zuì yáng	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-5492	愁眉紧锁	愁眉緊鎖	chóu méi jǐn suǒ	chóu méi jǐn suǒ	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-5508	纸里包不住火	紙里包不住火	zhǐlǐ bāo bù zhù huǒ	zhǐ lǐ bāo bu zhù huǒ	TONE_VARIANT	low	mis-segmented	Citation forms vary: bù / bú / neutral bu in 包不住. [MOE records differ on neutral tones; unverified]	Potential-complement 不 is neutral in 现汉-style spelling. Policy choice: keep bù for consistency, or neutral bu.	no_usable_source	not_retrieved				Policy/variant question; MOE neutral-tone records differ; no entry retrieved.
+idiom-5514	自我治疗	自我治療	zì wǒ zhìliáo	zì wǒ zhì liáo	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-5521	非宁静无以致远	非寧靜無以致遠	fēi níng jìng wú yǐ zhì yuǎn	fēi níng jìng wú yǐ zhì yuǎn	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-5530	驰名世界	馳名世界	chí míng shì jiè	chí míng shì jiè	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-5598	精确瞄准	精確瞄准	jīngquèmiáo zhǔn	jīng què miáo zhǔn	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-5603	玫瑰人生		méiguī rén shēng	méi gui rén shēng	TONE_VARIANT	low	mis-segmented	PRC: méigui (neutral). TW: méi guī. [MOE records differ on neutral tones; unverified]	Title (La Vie en Rose). Regional variation only.	no_usable_source	not_retrieved				Policy/variant question; MOE neutral-tone records differ; no entry retrieved.
+idiom-5612	步履矫健	步履矯健	bù lǚ jiǎojiàn	bù lǚ jiǎo jiàn	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-5655	火力集中		huǒlì jí zhōng	huǒ lì jí zhōng	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-5686	势单力孤	勢單力孤	shì dān lì gū	shì dān lì gū	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-5776	汪洋恣肆		wāngyáng zì sì	wāng yáng zì sì	no_discrepancy_found_unsourced	high	mis-segmented		Previously flagged as source discrepancy; resolved: runtime reading is the standard one; source variance was a spelling/segmentation or dialect variant, no supported alternative reading.	reviewed_source_discrepancy	unsourced				
+idiom-5800	非淡泊无以明志	非淡泊無以明志	fēi dàn pō wú yǐ míng zhì	fēi dàn bó wú yǐ míng zhì	READING_ERROR	high	clean	PRC/TW agree	淡泊 is dànbó (现汉 7/8; 重編國語辭典 ㄉㄢˋ ㄅㄛˊ). pō only occurs in 湖泊/血泊.	no_usable_source	cited_secondary	ChinesePod dictionary, 澹泊 (variant of 淡泊); also lists 淡泊明志	https://www.chinesepod.com/dictionary/澹泊	dàn bó	Secondary aggregator (CC-CEDICT-based), not 现汉/MOE. Earlier Chinese Notes link was reported broken and has been removed. Link not re-verified by me.
+idiom-5808	焦灼不安		jiāo zhuóbù ān	jiāo zhuó bù ān	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-5839	怒火攻心		nù huǒgōngxīn	nù huǒ gōng xīn	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-5890	白费力气	白費力氣	báifèi lì qì	bái fèi lì qì	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-5895	七窍流血	七竅流血	qī qiào liú xuè	qī qiào liú xuè	REGIONAL_NOTE	medium	clean	Idiom form xuè (literary). Spoken PRC/TW: xiě in 流血.	Keep xuè for the fixed idiom; xiě is the colloquial reading and a valid variant.	no_usable_source	not_retrieved				Policy/variant question; MOE neutral-tone records differ; no entry retrieved.
+idiom-5947	三思后行	三思後行	sān sī hòu xíng	sān sī hòu xíng	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-5955	破格录用	破格錄用	pò gélù yòng	pò gé lù yòng	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-5957	心心相通		xīn xīn xiāngtōng	xīn xīn xiāng tōng	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-5997	门户洞开	門戶洞開	mén hù dòng kāi	mén hù dòng kāi	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6008	若有所悟		ruò yǒu suǒ wù	ruò yǒu suǒ wù	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6027	惊诧莫名	驚詫莫名	jīng chà mò míng	jīng chà mò míng	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6041	儿行千里母担忧	兒行千里母擔憂	ér xíng qiān lǐ mǔ dān yōu	ér xíng qiān lǐ mǔ dān yōu	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6079	圣殿骑士	聖殿騎士	shèng diànqí shì	shèng diànqí shì	NOT_AN_IDIOM	high	mis-segmented		Term (Templar Knights). Reading correct.	no_usable_source	n/a_not_an_idiom				Outside idiom scope; reading unsourced.
+idiom-6096	墙里开花墙外香	牆里開花牆外香	qiáng lǐ kāi huā qiáng wài xiāng	qiáng lǐ kāi huā qiáng wài xiāng	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6132	多费口舌	多費口舌	duō fèi kǒu shé	duō fèi kǒu shé	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6134	遗患无穷	遺患無窮	yí huàn wú qióng	yí huàn wú qióng	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6140	亦可覆舟		yì kě fù zhōu	yì kě fù zhōu	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6170	惊魂不定	驚魂不定	jīng hún bù dìng	jīng hún bù dìng	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6179	狼狈逃窜	狼狽逃竄	lángbèi táo cuàn	láng bèi táo cuàn	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-6182	光荣岁月	光榮歲月	guāng róng suì yuè	guāng róng suì yuè	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6250	举步艰难	舉步艱難	jǔ bù jiān nán	jǔ bù jiān nán	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6259	专门利人	專門利人	zhuān mén lì rén	zhuān mén lì rén	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6275	绝口不谈	絕口不談	jué kǒu bù tán	jué kǒu bù tán	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6280	静若处子	靜若處子	jìng ruò chù zǐ	jìng ruò chǔ zǐ	READING_ERROR	high	clean	PRC/TW agree	处子 = chǔzǐ (virgin/maiden, 3rd tone). chù is a different word/meaning.	no_usable_source	not_retrieved				Reviewer supports this correction; I did not retrieve a dictionary entry in this session.
+idiom-6291	泰山压顶不弯腰	泰山壓頂不彎腰	tài shān yā dǐng bù wān yāo	tài shān yā dǐng bù wān yāo	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6292	得意之笔	得意之筆	dé yì zhī bǐ	dé yì zhī bǐ	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6320	买卖公平	買賣公平	mǎi mài gōng píng	mǎi mài gōng píng	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6373	面不改色心不跳		miàn bù gǎisè xīn bù tiào	miàn bù gǎi sè xīn bù tiào	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-6404	不知有汉	不知有漢	bù zhī yǒu hàn	bù zhī yǒu hàn	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6413	水可载舟	水可載舟	shuǐ kě zài zhōu	shuǐ kě zài zhōu	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6414	难以理喻	難以理喻	nán yǐ lǐ yù	nán yǐ lǐ yù	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6426	前堵后追	前堵後追	qián dǔ hòu zhuī	qián dǔ hòu zhuī	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6429	彻底澄清	徹底澄清	chè dǐ chéng qīng	chè dǐ chéng qīng	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6448	力所不逮		lì suǒ bù dǎi	lì suǒ bù dài	READING_ERROR	high	clean	PRC/TW agree	"逮 is dài in literary use (reach, 力所不逮); dǎi is only the colloquial ""catch"" (逮老鼠)."	no_usable_source	not_retrieved				Reviewer supports this correction; I did not retrieve a dictionary entry in this session.
+idiom-6472	春风浩荡	春風浩蕩	chūn fēng hàodàng	chūn fēng hào dàng	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-6473	宏图大略	宏圖大略	hóng tú dà lüè	hóng tú dà lüè	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6502	街头巷议	街頭巷議	jiē tóu xiàng yì	jiē tóu xiàng yì	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6514	当众出丑	當眾出醜	dāng zhòng chū chǒu	dāng zhòng chū chǒu	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6537	年老色衰		nián lǎo sè shuāi	nián lǎo sè shuāi	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6539	青出于蓝胜于蓝	青出於藍勝於藍	qīng chū yú lán shèng yú lán	qīng chū yú lán shèng yú lán	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6544	人穷志不短	人窮志不短	rén qióng zhì bù duǎn	rén qióng zhì bù duǎn	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6557	游必有方		yóubì yǒu fāng	yóu bì yǒu fāng	no_discrepancy_found_unsourced	high	mis-segmented		Previously flagged as source discrepancy; resolved: runtime reading is the standard one; source variance was a spelling/segmentation or dialect variant, no supported alternative reading.	reviewed_source_discrepancy	unsourced				
+idiom-6579	高不可及		gāo bù kě jí	gāo bù kě jí	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6607	拒人千里之外		jù rén qiān lǐ zhī wài	jù rén qiān lǐ zhī wài	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6610	徘徊观望	徘徊觀望	pái huái guān wàng	pái huái guān wàng	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6615	成败萧何	成敗蕭何	chéng bài xiāo hé	chéng bài xiāo hé	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6620	敢想敢说	敢想敢說	gǎn xiǎng gǎn shuō	gǎn xiǎng gǎn shuō	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6673	立德立言		lì dé lì yán	lì dé lì yán	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6679	年逾不惑		nián yú bù huò	nián yú bù huò	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6685	功臣自居		gōng chén zì jū	gōng chén zì jū	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6702	旁逸斜出		páng yì xié chū	páng yì xié chū	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6719	军容风纪	軍容風紀	jūn róng fēng jì	jūn róng fēng jì	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6735	立于不败	立於不敗	lì yú bù bài	lì yú bù bài	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6738	慢声细语	慢聲細語	màn shēng xì yǔ	màn shēng xì yǔ	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6741	其不善者而改之		qí bù shàn zhě ér gǎizhī	qí bù shàn zhě ér gǎi zhī	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-6745	见龙卸甲	見龍卸甲	jiàn lóng xiè jiǎ	jiàn lóng xiè jiǎ	VERIFY	low	clean		"Colloquial/martial-arts saying, not in 现汉. jiàn (""see"") is the natural reading; xiàn only in the Yijing phrase 见龙在田. Check origin of your source."	no_usable_source	not_retrieved				Policy/variant question; MOE neutral-tone records differ; no entry retrieved.
+idiom-6769	烈士暮年		liè shì mùnián	liè shì mù nián	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-6795	春生夏长	春生夏長	chūn shēng xià zhǎng	chūn shēng xià zhǎng	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6799	西出阳关无故人	西出陽關無故人	xī chū yáng guān wú gù rén	xī chū yáng guān wú gù rén	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6803	波平浪静	波平浪靜	bō píng làngjìng	bō píng làng jìng	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-6822	山乡巨变	山鄉巨變	shān xiāng jù biàn	shān xiāng jù biàn	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6824	心无挂碍	心無罣礙	xīn wú guà ài	xīn wú guà ài	no_discrepancy_found_unsourced	high	clean		Previously flagged as source discrepancy; resolved: runtime reading is the standard one; source variance was a spelling/segmentation or dialect variant, no supported alternative reading.	reviewed_source_discrepancy	unsourced				
+idiom-6832	乘机而入	乘機而入	chéng jīér rù	chéng jī ér rù	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-6833	满目青山	滿目青山	mǎn mùqīng shān	mǎn mù qīng shān	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-6844	胸中块垒	胸中塊壘	xiōng zhōng kuài lěi	xiōng zhōng kuài lěi	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6851	扶摇而上	扶搖而上	fú yáo ér shàng	fú yáo ér shàng	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6859	名门闺秀	名門閨秀	míng mén guī xiù	míng mén guī xiù	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6866	雷霆一击	雷霆一擊	léi tíng yī jī	léi tíng yī jī	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6871	相见时难别亦难	相見時難別亦難	xiāngjiàn shí nán bié yì nán	xiāng jiàn shí nán bié yì nán	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-6883	男大当婚女大当嫁	男大當婚女大當嫁	nán dà dāng hūn nǚ dà dāng jià	nán dà dāng hūn nǚ dà dāng jià	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6886	博拉尔德	博拉爾德	bó lā ěr dé	bó lā ěr dé	NOT_AN_IDIOM	medium	clean		Looks like a transliterated name. Reading plausible but out of scope for an idiom audit; check category.	no_usable_source	n/a_not_an_idiom				Outside idiom scope; reading unsourced.
+idiom-6887	两面夹攻	兩面夾攻	liǎng miàn jiā gōng	liǎng miàn jiā gōng	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-6890	人活一张脸	人活一張臉	rén huóyī zhāng liǎn	rén huó yī zhāng liǎn	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-6939	吹面不寒杨柳风	吹面不寒楊柳風	chuī miàn bù hán yángliǔ fēng	chuī miàn bù hán yáng liǔ fēng	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-6949	人多眼杂	人多眼雜	rén duō yǎnzá	rén duō yǎn zá	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-6954	短小精干	短小精乾	duǎnxiǎo jīnggàn	duǎn xiǎo jīng gàn	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-7046	白浪滔天		báilàngtāo tiān	bái làng tāo tiān	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-7048	淡泊以明志		dàn pō yǐ míng zhì	dàn bó yǐ míng zhì	READING_ERROR	high	clean	PRC/TW agree	Same as idiom-5800: 淡泊 = dànbó, not dànpō.	no_usable_source	cited_secondary	ChinesePod dictionary, 澹泊 (variant of 淡泊); also lists 淡泊明志	https://www.chinesepod.com/dictionary/澹泊	dàn bó	Secondary aggregator (CC-CEDICT-based), not 现汉/MOE. Earlier Chinese Notes link was reported broken and has been removed. Link not re-verified by me.
+idiom-7071	聪颖过人	聰穎過人	cōng yǐng guò rén	cōng yǐng guò rén	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7085	脉络分明	脈絡分明	mài luò fēn míng	mài luò fēn míng	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7117	将熊熊一窝	將熊熊一窩	jiāng xióng xióng yī wō	jiàng xióng xióng yī wō	READING_ERROR	high	clean	PRC/TW agree	"Proverb 兵熊熊一个，将熊熊一窝: 将 = general, jiàng. 熊熊 here = ""incompetent"", still xióng xióng."	no_usable_source	not_retrieved				Reviewer supports this correction; I did not retrieve a dictionary entry in this session.
+idiom-7130	尔俸尔禄	爾俸爾祿	ěr fèng ěr lù	ěr fèng ěr lù	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7131	卖儿卖女	賣兒賣女	mài ér mài nǚ	mài ér mài nǚ	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7132	千金不换	千金不換	qiān jīn bù huàn	qiān jīn bù huàn	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7185	日思夜盼		rì sī yè pàn	rì sī yè pàn	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7188	广征博引	廣徵博引	guǎng zhēng bó yǐn	guǎng zhēng bó yǐn	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7209	打铁先得自身硬	打鐵先得自身硬	dǎ tiě xiān dé zì shēn yìng	dǎ tiě xiān děi zì shēn yìng	READING_ERROR	high	clean	PRC/TW agree	"先得 = ""first must"", 得 děi. dé would not parse."	no_usable_source	not_retrieved				Reviewer supports this correction; I did not retrieve a dictionary entry in this session.
+idiom-7211	杀父之仇	殺父之仇	shā fù zhī chóu	shā fù zhī chóu	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7267	人情世态	人情世態	rén qíng shì tài	rén qíng shì tài	no_discrepancy_found_unsourced	high	clean		Previously flagged as source discrepancy; resolved: runtime reading is the standard one; source variance was a spelling/segmentation or dialect variant, no supported alternative reading.	reviewed_source_discrepancy	unsourced				
+idiom-7287	交杯换盏	交杯換盞	jiāo bēihuàn zhǎn	jiāo bēi huàn zhǎn	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-7338	立身行事		lì shēn xíng shì	lì shēn xíng shì	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7356	勒索敲诈	勒索敲詐	lēi suǒ qiāo zhà	lè suǒ qiāo zhà	READING_ERROR	high	clean	PRC/TW agree	勒索 = lèsuǒ. lēi is only for 勒紧 (tighten a cord).	no_usable_source	cited_moe_related_entry	MOE Dictionary of Chinese Idioms, 敲詐勒索	https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=13426	qiāo zhà lè suǒ	Supports 勒索 = lè suǒ. The audited headword 勒索敲诈 is a reordering of this idiom, not itself an MOE entry. Chinese Notes (CC-CEDICT) also gives lèsuǒ.
+idiom-7371	双管猎枪	雙管獵槍	shuāng guǎn liè qiāng	shuāng guǎn liè qiāng	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7384	拣了芝麻丢了西瓜	揀了芝麻丟了西瓜	jiǎn le zhī má diū le xī guā	jiǎn le zhī má diū le xī guā	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7404	所答非所问	所答非所問	suǒ dá fēi suǒ wèn	suǒ dá fēi suǒ wèn	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7508	非学无以广才	非學無以廣才	fēi xué wú yǐ guǎng cái	fēi xué wú yǐ guǎng cái	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7527	牢骚太盛防肠断	牢騷太盛防腸斷	láo sāo tài shèng fáng cháng duàn	láo sāo tài shèng fáng cháng duàn	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7528	如椽之笔	如椽之筆	rú chuánzhī bǐ	rú chuán zhī bǐ	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-7534	千姿万态	千姿萬態	qiān zī wàn tài	qiān zī wàn tài	no_discrepancy_found_unsourced	high	clean		Previously flagged as source discrepancy; resolved: runtime reading is the standard one; source variance was a spelling/segmentation or dialect variant, no supported alternative reading.	reviewed_source_discrepancy	unsourced				
+idiom-7540	挈妇将雏	挈婦將雛	qiè fù jiāng chú	qiè fù jiāng chú	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7555	耳朵起茧	耳朵起繭	ěr duǒ qǐ jiǎn	ěr duo qǐ jiǎn	TONE_VARIANT	low	clean	PRC: ěrduo (neutral). TW: ěr duǒ (full 3rd tone) is the MOE form. [MOE records differ on neutral tones; unverified]	"Runtime ""duǒ"" is the Taiwan form; fine if you target TW, but PRC citation form is neutral."	no_usable_source	not_retrieved				Policy/variant question; MOE neutral-tone records differ; no entry retrieved.
+idiom-7587	居功厥伟	居功厥偉	jū gōng jué wěi	jū gōng jué wěi	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7615	立业成家	立業成家	lì yè chéng jiā	lì yè chéng jiā	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7620	舍身成仁	捨身成仁	shě shēn chéng rén	shě shēn chéng rén	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7626	知足者常乐	知足者常樂	zhī zú zhě cháng lè	zhī zú zhě cháng lè	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7649	半斤对八两	半斤對八兩	bàn jīn duì bā liǎng	bàn jīn duì bā liǎng	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7668	清华东门	清華東門	qīng huá dōng mén	qīng huá dōng mén	NOT_AN_IDIOM	high	clean		Place name (清华东门). Reading correct.	no_usable_source	n/a_not_an_idiom				Outside idiom scope; reading unsourced.
+idiom-7694	花花型警		huā huā xíng jǐng	huā huā xíng jǐng	NOT_AN_IDIOM	medium	clean		Film title (not a TV title, not an idiom). Reading correct.	no_usable_source	n/a_not_an_idiom				Outside idiom scope; reading unsourced.
+idiom-7702	零乱不堪	零亂不堪	líng luàn bù kān	líng luàn bù kān	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7713	夹道欢呼	夾道歡呼	jiā dào huān hū	jiā dào huān hū	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7721	釜底之鱼	釜底之魚	fǔ dǐ zhī yú	fǔ dǐ zhī yú	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7756	去头去尾	去頭去尾	qù tóu qù wěi	qù tóu qù wěi	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7759	百花凋零		bǎihuā diāo líng	bǎi huā diāo líng	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-7767	信口胡诌	信口胡謅	xìn kǒu hú zhōu	xìn kǒu hú zhōu	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7774	三千里江山		sān qiān lǐ jiāng shān	sān qiān lǐ jiāng shān	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7807	拳不离手	拳不離手	quán bù líshǒu	quán bù lí shǒu	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-7809	明白如话	明白如話	míng báirú huà	míng bái rú huà	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-7833	凭空臆造	憑空臆造	píng kōngyì zào	píng kōng yì zào	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-7853	满山满谷	滿山滿谷	mǎn shān mǎn gǔ	mǎn shān mǎn gǔ	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7855	其奈我何		qí nài wǒ hé	qí nài wǒ hé	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7856	逢山开路遇水搭桥	逢山開路遇水搭橋	féng shān kāi lù yù shuǐ dāqiáo	féng shān kāi lù yù shuǐ dā qiáo	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-7885	女流之辈	女流之輩	nǚ liú zhī bèi	nǚ liú zhī bèi	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7893	不系之舟		bù xìzhī zhōu	bù xì zhī zhōu	OK	medium	mis-segmented	MOE records 繫 primarily as xì; some PRC idiom dictionaries give jì. Retain xì.	Earlier proposed jì was wrong/unsupported; reviewer found xì is correct. Retain runtime reading.	no_usable_source	user_reported_review	Reviewer finding (user), not independently retrieved		xì	Reviewer states xì is correct; I have not retrieved MOE/现汉 text for this entry.
+idiom-7952	有贼心没贼胆	有賊心沒賊膽	yǒu zéi xīn méi zéi dǎn	yǒu zéi xīn méi zéi dǎn	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7953	耿耿忠心		gěng gěng zhōng xīn	gěng gěng zhōng xīn	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7959	不得其详	不得其詳	bù dé qí xiáng	bù dé qí xiáng	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-7971	业精于勤荒于嬉	業精於勤荒於嬉	yè jīngyú qín huāng yú xī	yè jīng yú qín huāng yú xī	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-7984	你言我语	你言我語	nǐ yán wǒ yǔ	nǐ yán wǒ yǔ	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-8007	玲珑小巧	玲瓏小巧	líng lóng xiǎo qiǎo	líng lóng xiǎo qiǎo	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-8014	洪钟大吕	洪鐘大呂	hóngzhōng dà lǚ	hóng zhōng dà lǚ	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-8019	假戏成真	假戲成真	jiǎ xì chéng zhēn	jiǎ xì chéng zhēn	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-8031	慌张失措	慌張失措	huāng zhāng shī cuò	huāng zhāng shī cuò	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-8042	费心劳神	費心勞神	fèi xīn láo shén	fèi xīn láo shén	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-8055	不忍释卷	不忍釋卷	bù rěn shì juǎn	bù rěn shì juàn	READING_ERROR	high	clean	PRC/TW agree	"卷 = juàn when it means book/volume (手不释卷). juǎn is ""to roll""."	no_usable_source	cited_moe_reviewer_supplied	MOE 重編國語辭典修訂本 entry supplied by reviewer	https://dict.revised.moe.edu.tw/dictView.jsp?ID=128976&la=0&powerMode=0	shì juàn	"Reviewer reports MOE records shì juàn; my fetch of the page failed, so unverified by me. Earlier ""conflict"" with juǎn is withdrawn (it rested on one aggregator page title; other sources gave juàn). Headword 不忍释卷 is not itself an MOE idiom (MOE has 手不釋卷, 不忍釋手)."
+idiom-8072	嘤其鸣矣	嚶其鳴矣	yīng qí míng yǐ	yīng qí míng yǐ	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-8090	严于律已	嚴於律已	yán yú lǜ yǐ	yán yú lǜ yǐ	HEADWORD_TYPO	high	clean		"Headword 严于律已 should be 严于律己 (己 jǐ, ""self""). Reading yán yú lǜ jǐ is right; fix the characters, not the pinyin."	headword_or_source_conflict	n/a_headword_typo				Character issue (已/己), not a reading question.
+idiom-8115	大有其人		dà yǒu qí rén	dà yǒu qí rén	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-8118	身在江湖		shēn zài jiāng hú	shēn zài jiāng hú	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-8120	又见一帘幽梦	又見一簾幽夢	yòu jiàn yī lián yōu mèng	yòu jiàn yī lián yōu mèng	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-8155	白沙在涅		báishā zài niè	bái shā zài niè	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-8156	才情横溢	才情橫溢	cái qíng héngyì	cái qíng héng yì	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-8164	浴火凤凰	浴火鳳凰	yù huǒfèng huáng	yù huǒ fèng huáng	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-8216	步履艰辛	步履艱辛	bù lǚ jiān xīn	bù lǚ jiān xīn	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-8232	东成西就	東成西就	dōng chéng xī jiù	dōng chéng xī jiù	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-8235	白首方悔读书迟	白首方悔讀書遲	báishǒu fānghuǐ dú shū chí	bái shǒu fāng huǐ dú shū chí	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-8238	冲冠一怒为红颜	衝冠一怒為紅顏	chōng guān yī nù wèi hóng yán	chōng guān yī nù wèi hóng yán	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-8255	浩若烟海	浩若煙海	hàoruò yān hǎi	hào ruò yān hǎi	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-8257	不分敌我	不分敵我	bù fēn dí wǒ	bù fēn dí wǒ	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-8263	子曰诗云	子曰詩雲	zǐ yuē shī yún	zǐ yuē shī yún	no_discrepancy_found_unsourced	high	clean	see note	pypinyin gives neutral zi for 子; zǐ is correct in 子曰. Previously flagged as source discrepancy; resolved: runtime reading is the standard one; source variance was a spelling/segmentation or dialect variant, no supported alternative reading.	reviewed_source_discrepancy	unsourced				
+idiom-8266	难以逆料	難以逆料	nán yǐ nì liào	nán yǐ nì liào	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-8306	判若霄壤		pàn ruò xiāo rǎng	pàn ruò xiāo rǎng	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-8318	空空道人		kōngkōngdào rén	kōng kōng dào rén	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-8320	仇深似海		chóu shēn sì hǎi	chóu shēn sì hǎi	no_discrepancy_found_unsourced	high	clean	see note	似 is sì here (shì only in 似的).	no_usable_source	unsourced				
+idiom-8338	非志无以成学	非志無以成學	fēi zhì wú yǐ chéng xué	fēi zhì wú yǐ chéng xué	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-8370	人善被人欺		rén shàn bèi rén qī	rén shàn bèi rén qī	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-8386	念念不舍	念念不捨	niàn niàn bù shě	niàn niàn bù shě	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-8389	家人父子		jiā rén fù zǐ	jiā rén fù zǐ	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-8403	眼观四路	眼觀四路	yǎnguān sì lù	yǎn guān sì lù	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-8406	疲乏不堪		pí fá bù kān	pí fá bù kān	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-8436	青云之志	青雲之志	qīng yún zhī zhì	qīng yún zhī zhì	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-8440	来势凶猛	來勢凶猛	lái shì xiōng měng	lái shì xiōng měng	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				
+idiom-8455	白首偕老		báishǒu xié lǎo	bái shǒu xié lǎo	no_discrepancy_found_unsourced	high	mis-segmented			no_usable_source	unsourced				
+idiom-8458	轮流做庄	輪流做莊	lún liú zuò zhuāng	lún liú zuò zhuāng	no_discrepancy_found_unsourced	high	clean			no_usable_source	unsourced				

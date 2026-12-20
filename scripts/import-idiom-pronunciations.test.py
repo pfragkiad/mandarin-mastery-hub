@@ -71,6 +71,7 @@ class PronunciationPolicyTests(unittest.TestCase):
     def test_all_records_audited_and_only_exact_pinyin_fields_change(self):
         outputs = review.build_outputs()
         corrections = json.loads(outputs[review.CORRECTIONS])
+        corrections_by_id = {row["id"]: row for row in corrections["entries"]}
         audit = list(csv.DictReader(io.StringIO(outputs[review.AUDIT]), delimiter="\t"))
         self.assertEqual(len(audit), 8519)
         self.assertEqual(sum(corrections["counts"].values()), len(audit))
@@ -80,15 +81,27 @@ class PronunciationPolicyTests(unittest.TestCase):
         with review.INPUT.open(encoding="utf-8", newline="") as stream:
             original = {"idiom-" + row["id"]: row for row in csv.DictReader(stream, delimiter="\t")}
         for row in payload["entries"]:
-            self.assertEqual(row["hanzi"], original[row["id"]]["simplified"])
+            correction = corrections_by_id.get(row["id"], {})
+            self.assertEqual(row["hanzi"], correction.get("correctedHanzi", original[row["id"]]["simplified"]))
             self.assertEqual(row["meaning"], original[row["id"]]["meaning_en"])
             self.assertEqual(row["rank"], int(original[row["id"]]["frequency_rank"]))
         by_id = {row["id"]: row for row in payload["entries"]}
         self.assertEqual(by_id["idiom-603"]["pinyin"], "hǎo jǐng bù cháng")
         self.assertEqual(by_id["idiom-774"]["pinyin"], "rěn jùn bù jīn")
         self.assertEqual(by_id["idiom-817"]["pinyin"], original["idiom-817"]["pinyin"])
+        self.assertNotIn("idiom-8090", by_id)
+        self.assertEqual(by_id["idiom-649"]["hanzi"], "严于律己")
+        self.assertEqual(len(payload["entries"]), 8518)
+        self.assertEqual(len({entry["hanzi"] for entry in payload["entries"]}), len(payload["entries"]))
         for row in audit:
+            if row["status"] == "excluded_duplicate":
+                self.assertNotIn(row["id"], by_id)
+                self.assertEqual(row["canonical_id"], "idiom-649")
+                self.assertEqual(row["runtime_pinyin"], "")
+                continue
             self.assertEqual(by_id[row["id"]]["pinyin"], row["runtime_pinyin"])
+            self.assertEqual(by_id[row["id"]]["hanzi"], row["runtime_simplified"])
+            self.assertEqual(by_id[row["id"]].get("traditional", ""), row["runtime_traditional"])
             if row["status"] == "flagged_for_review":
                 self.assertEqual(row["runtime_pinyin"], row["supplied_pinyin"])
 
@@ -104,6 +117,17 @@ class PronunciationPolicyTests(unittest.TestCase):
         stale = copy.deepcopy(original)
         stale["entries"].append(stale["entries"][0])
         variants.append(stale)
+        stale = copy.deepcopy(original)
+        stale["entries"][0]["correctedHanzi"] = "unapproved"
+        variants.append(stale)
+        stale = copy.deepcopy(original)
+        removed = next(row for row in json.loads((review.BASE / "round4-pronunciation-review.json").read_text(encoding="utf8"))["entries"]
+                       if row["id"] == "idiom-8090")
+        stale["entries"].append(removed)
+        variants.append(stale)
+        stale = copy.deepcopy(original)
+        stale["entries"][0]["correctedTraditional"] = "unapproved"
+        variants.append(stale)
         with tempfile.TemporaryDirectory() as directory:
             correction_path = Path(directory) / "corrections.json"
             for variant in variants:
@@ -111,6 +135,31 @@ class PronunciationPolicyTests(unittest.TestCase):
                 with patch.object(runtime, "PRONUNCIATION_CORRECTIONS_PATH", correction_path):
                     with self.assertRaises(ValueError):
                         runtime.build_payload()
+
+    def test_import_exclusion_survives_reimports_and_rejects_stale_canonical(self):
+        first = runtime.build_payload()
+        second = runtime.build_payload()
+        self.assertEqual(first, second)
+        self.assertNotIn("idiom-8090", {row["id"] for row in second["entries"]})
+        exclusion = json.loads(runtime.EXCLUSIONS_PATH.read_text(encoding="utf8"))
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "exclusions.json"
+            for field, value in [("canonicalId", "idiom-8090"), ("canonicalPinyin", "stale"),
+                                 ("suppliedPinyin", "stale")]:
+                invalid = copy.deepcopy(exclusion)
+                invalid["entries"][0][field] = value
+                path.write_text(json.dumps(invalid), encoding="utf8")
+                with patch.object(runtime, "EXCLUSIONS_PATH", path):
+                    with self.assertRaisesRegex(ValueError, "Stale excluded or canonical idiom tuple"):
+                        runtime.build_payload()
+
+    def test_unreviewed_duplicate_headword_stops_import(self):
+        with runtime.TSV_PATH.open(encoding="utf8", newline="") as stream:
+            rows = list(csv.DictReader(stream, delimiter="\t"))
+        duplicate = {**rows[0], "id": "unexpected-duplicate"}
+        with patch.object(runtime.csv, "DictReader", return_value=[*rows, duplicate]):
+            with self.assertRaisesRegex(ValueError, "Duplicate idiom headword"):
+                runtime.build_payload()
 
 
 if __name__ == "__main__":
