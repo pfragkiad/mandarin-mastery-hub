@@ -294,17 +294,30 @@ export function PairMatrix({ data, pair, hidden, onPick }: { data: TonePairData;
   </section>;
 }
 
-/** Focus cards: the two 一 changes have independent exact-example pools, and the neutral-tone
- * card re-reads the matrix's neutral column. Each card says how many recorded words it holds. */
+/** Focus cards: 一 has two independent change pools, while the neutral-tone section splits
+ * the matrix's neutral column by the preceding tone. Each card opens only its own recordings. */
 export function RuleList({ data, rule, onPick }: { data?: TonePairData; rule: ToneRule; onPick: (rule: ToneRule) => void }) {
+  const card = (id: ToneRule) => {
+    const r = TONE_RULES[id];
+    return <button key={id} type="button" data-sound-group={id} className={`tone-rule${rule === id ? ' is-selected' : ''}`} aria-pressed={rule === id} onClick={() => { detailTrail.clear(); onPick(id); }}>
+      <span className="tone-rule-symbol" lang={r.hanzi ? 'zh-CN' : undefined}>{r.symbol}</span>
+      <span className="tone-rule-copy"><strong>{r.title}</strong><span>{r.description}</span><small>{r.short}{data ? ` · ${rulePool(data, id).length} words` : ''}</small></span>
+    </button>;
+  };
   return <section className="tone-rule-section" aria-label="Tone changes">
-    <h2 className="pinyin-group-title">Common tone changes <span>{RULE_ORDER.length} focus areas</span></h2>
-    <div className="tone-rule-list">
-      {RULE_ORDER.map(id => { const r = TONE_RULES[id]; return <button key={id} type="button" data-sound-group={id} className={`tone-rule${rule === id ? ' is-selected' : ''}`} aria-pressed={rule === id} onClick={() => { detailTrail.clear(); onPick(id); }}>
-        <span className="tone-rule-symbol" lang={r.hanzi ? 'zh-CN' : undefined}>{r.symbol}</span>
-        <span className="tone-rule-copy"><strong>{r.title}</strong><span>{r.description}</span><small>{r.short}{data ? ` · ${rulePool(data, id).length} words` : ''}</small></span>
-      </button>; })}
-    </div>
+    <h2 className="pinyin-group-title">Common tone changes <span>{RULE_ORDER.length} cases</span></h2>
+    <div className="tone-rule-list">{card('third')}</div>
+    <section className="tone-rule-subsection" aria-labelledby="tone-change-yi-heading">
+      <h3 id="tone-change-yi-heading" className="pinyin-group-title">The tone of 一 <span>2 cases</span></h3>
+      <p className="tone-sounds-helper">In these common contextual uses, the following syllable determines whether 一 rises to tone 2 or falls to tone 4.</p>
+      <div className="tone-rule-list">{(['yi-2', 'yi-4'] as const).map(card)}</div>
+    </section>
+    <div className="tone-rule-list">{card('bu')}</div>
+    <section className="tone-rule-subsection" aria-labelledby="tone-change-neutral-heading">
+      <h3 id="tone-change-neutral-heading" className="pinyin-group-title">The neutral tone <span>4 cases</span></h3>
+      <p className="tone-sounds-helper">A neutral syllable is short and light, with no fixed contour of its own. Its relative pitch depends on the full tone before it.</p>
+      <div className="tone-rule-list">{(['neutral-1', 'neutral-2', 'neutral-3', 'neutral-4'] as const).map(card)}</div>
+    </section>
     <p className="tone-sounds-helper"><strong>Speech has context.</strong> A third tone often stays low before a non-third tone. Longer third-tone chains depend on phrasing. This small sample does not cover every exception or regional pattern.</p>
   </section>;
 }

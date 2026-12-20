@@ -53,6 +53,23 @@ describe('tone pair matrix', () => {
     expect(pairLabel('1-5')).toBe('1 + neutral');
     expect(pairPool(tp, '1-5').map(e => e.headword)).toEqual(['东西', '妈妈']);
   });
+  it('splits neutral endings into four exact preceding-tone pools', () => {
+    const all = rulePool(tp, 'neutral');
+    for (const first of FIRST_TONES) {
+      const rule = `neutral-${first}` as const;
+      const rows = rulePool(tp, rule);
+      expect(rows).toHaveLength(2);
+      expect(rows.every(e => e.citationTones[0] === first && e.citationTones[1] === 5)).toBe(true);
+      expect(all.filter(e => e.citationTones[0] === first)).toEqual(rows);
+      expect(validateToneChangesSearch({ rule })).toEqual({ rule });
+    }
+  });
+  it('restores a combined neutral-tone link to its exact preceding-tone case', () => {
+    const row = rulePool(tp, 'neutral-3')[0];
+    if (!row) throw new Error('Missing neutral-tone fixture');
+    expect(resolveToneRule(tp, 'neutral', row.id)).toBe('neutral-3');
+    expect(resolveToneRule(tp, 'neutral')).toBe('neutral-1');
+  });
   it('不行 keeps its dictionary 4 + 2 with no change', () => {
     const e = rulePool(tp, 'bu').find(x => x.headword === '不行')!;
     expect(tonesChanged(e)).toBe(false);

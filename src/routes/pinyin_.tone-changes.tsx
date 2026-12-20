@@ -3,11 +3,11 @@ import { ToneSoundsPage } from '@/components/tutor/tone-pairs-page';
 import { pageHead } from '@/lib/mandarin';
 import { validateToneChangesSearch } from '@/lib/tone-pairs';
 
-// Tone changes (Pinyin sounds): 3 + 3, 一 and 不. URL search keeps the rule, the exact example,
-// Listen first. Choosing a rule or word pushes history; Listen first replaces it.
+// Tone changes (Pinyin sounds): 3 + 3, 一, 不 and four neutral-tone cases. URL search keeps
+// the rule and exact example. Choosing a rule or word pushes history; Listen first replaces it.
 export const Route = createFileRoute('/pinyin_/tone-changes')({
   validateSearch: validateToneChangesSearch,
-  head: () => pageHead('Tone changes', 'Hear how Mandarin tones change in context: two third tones, 一 and 不, in real whole-word recordings.'),
+  head: () => pageHead('Tone changes', 'Hear how Mandarin tones change in context: two third tones, 一, 不 and the neutral tone, in real whole-word recordings.'),
   component: ToneChangesRoute,
 });
 

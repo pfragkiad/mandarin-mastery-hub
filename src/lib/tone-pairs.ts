@@ -17,7 +17,7 @@
  */
 
 export type PairTone = 1 | 2 | 3 | 4 | 5;
-export type ToneRule = 'third' | 'yi' | 'yi-2' | 'yi-4' | 'bu' | 'neutral';
+export type ToneRule = 'third' | 'yi' | 'yi-2' | 'yi-4' | 'bu' | 'neutral' | 'neutral-1' | 'neutral-2' | 'neutral-3' | 'neutral-4';
 export type TonePairExample = {
   id: string; sourceFileIds: string[]; headword: string; sourceReading: string;
   citationSyllables: string[]; citationTones: PairTone[];
@@ -48,8 +48,12 @@ export const TONE_RULES: Record<ToneRule, { symbol: string; hanzi: boolean; titl
   // The neutral case is a pitch description, not a tone relabelling: rows keep rule null and
   // unchanged dictionary tones, and the pool is every matrix word with a neutral second syllable.
   neutral: { symbol: '轻声', hanzi: true, title: 'The neutral tone', short: 'Pitch follows the tone before it', description: 'Short and light, with no pitch of its own: fairly low after tone 1, in the middle after tone 2, higher after tone 3, lowest after tone 4.', detail: 'Before a neutral syllable a third tone stays low without rising, and the neutral syllable lands above it.' },
+  'neutral-1': { symbol: '1 + ·', hanzi: false, title: 'After tone 1', short: 'Fairly low', description: 'After a first tone, the neutral syllable sits fairly low.', detail: 'Keep the neutral syllable short and light, fairly low after the first tone.' },
+  'neutral-2': { symbol: '2 + ·', hanzi: false, title: 'After tone 2', short: 'In the middle', description: 'After a second tone, the neutral syllable sits in the middle.', detail: 'Keep the neutral syllable short and light, in the middle after the second tone.' },
+  'neutral-3': { symbol: '3 + ·', hanzi: false, title: 'After tone 3', short: 'Higher', description: 'After a third tone, the neutral syllable sits higher.', detail: 'Before a neutral syllable a third tone stays low without rising, and the neutral syllable lands above it.' },
+  'neutral-4': { symbol: '4 + ·', hanzi: false, title: 'After tone 4', short: 'At its lowest', description: 'After a fourth tone, the neutral syllable sits at its lowest.', detail: 'Keep the neutral syllable short and light, at its lowest after the fourth tone.' },
 };
-export const RULE_ORDER: ToneRule[] = ['third', 'yi-2', 'yi-4', 'bu', 'neutral'];
+export const RULE_ORDER: ToneRule[] = ['third', 'yi-2', 'yi-4', 'bu', 'neutral-1', 'neutral-2', 'neutral-3', 'neutral-4'];
 /** Where a neutral second syllable sits after each first tone (teaching description, Chao's
  * relative heights 2 / 3 / 4 / 1). It describes pitch only; no tone label is changed. */
 export const NEUTRAL_PITCH: Record<1 | 2 | 3 | 4, string> = { 1: 'fairly low', 2: 'in the middle', 3: 'higher', 4: 'at its lowest' };
@@ -65,7 +69,7 @@ export const primarySpeakerOnly = <T extends Pick<TonePairData, 'examples'>>(dat
 
 const PAIR_RE = /^[1-4]-[1-5]$/;
 export const isPair = (value: unknown): value is string => typeof value === 'string' && PAIR_RE.test(value);
-export const isRule = (value: unknown): value is ToneRule => value === 'third' || value === 'yi' || value === 'yi-2' || value === 'yi-4' || value === 'bu' || value === 'neutral';
+export const isRule = (value: unknown): value is ToneRule => value === 'third' || value === 'yi' || value === 'yi-2' || value === 'yi-4' || value === 'bu' || value === 'neutral' || value === 'neutral-1' || value === 'neutral-2' || value === 'neutral-3' || value === 'neutral-4';
 
 export type ToneSoundsSearch = { example?: string | undefined; listen?: true | undefined };
 export type TonePairsSearch = ToneSoundsSearch & { pair?: string | undefined };
@@ -111,6 +115,9 @@ export function matrixPairOrder(hasExamples: (pair: string) => boolean): string[
 export const rulePool = (data: Pick<TonePairData, 'examples'>, rule: ToneRule) => data.examples.filter(e => {
   if (rule === 'yi-2' || rule === 'yi-4') return e.rule === 'yi' && e.citationTones[0] === 1 && e.expectedSpokenTones[0] === (rule === 'yi-2' ? 2 : 4);
   if (rule === 'neutral') return e.inPairMatrix && e.citationTones.length === 2 && e.citationTones[1] === 5;
+  if (rule === 'neutral-1' || rule === 'neutral-2' || rule === 'neutral-3' || rule === 'neutral-4') {
+    return e.inPairMatrix && e.citationTones.length === 2 && e.citationTones[0] === Number(rule.slice(-1)) && e.citationTones[1] === 5;
+  }
   return e.rule === rule;
 });
 /** The Tone changes case a contextual 一/不 word belongs to, from its own recorded draft. */
@@ -121,6 +128,11 @@ export function exampleToneRule(e: Pick<TonePairExample, 'rule' | 'expectedSpoke
 /** Existing rule=yi links resolve through their exact example's recorded draft,
  * never a headword/reading guess. The original default example belongs to 1 → 4. */
 export function resolveToneRule(data: Pick<TonePairData, 'examples'> | null, rule: ToneRule, example?: string): ToneRule {
+  // Old combined-neutral links open the exact preceding-tone case; a bare link starts at tone 1.
+  if (rule === 'neutral') {
+    const first = data?.examples.find(row => row.id === example && row.inPairMatrix && row.citationTones[1] === 5)?.citationTones[0];
+    return first === 2 ? 'neutral-2' : first === 3 ? 'neutral-3' : first === 4 ? 'neutral-4' : 'neutral-1';
+  }
   if (rule !== 'yi') return rule;
   const recorded = data?.examples.find(row => row.rule === 'yi' && row.id === example);
   return recorded?.expectedSpokenTones[0] === 2 ? 'yi-2' : 'yi-4';

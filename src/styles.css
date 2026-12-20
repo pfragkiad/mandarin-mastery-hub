@@ -6255,8 +6255,11 @@ html:root .tone-matrix { max-width: 1120px; }
 
 /* Admin-only speaker audit switch above the tone matrix / rule cards. */
 .tone-sounds-admin { display: flex; justify-content: flex-end; margin-bottom: 12px; }
-/* Tone change focus areas. */
+/* Tone change focus areas: related cases sit under a small shared section heading. */
 .tone-rule-list { display: grid; margin-bottom: 12px; }
+.tone-rule-subsection { margin: 24px 0; }
+.tone-rule-subsection .pinyin-group-title { margin-bottom: 6px; }
+.tone-rule-subsection .tone-rule-list { margin-bottom: 0; }
 .tone-rule { display: grid; align-items: center; text-align: left; border: 1px solid var(--border); border-radius: var(--form-radius); background: var(--card); color: var(--foreground); cursor: pointer; transition: border-color .15s; }
 .tone-rule:hover, .tone-rule:focus-visible { border-color: var(--primary); outline: none; }
 .tone-rule.is-selected { border-color: var(--primary); box-shadow: inset 0 0 0 1px var(--primary); }

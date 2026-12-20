@@ -32,9 +32,9 @@ it('does not invent examples when recordings are absent or tones disagree with t
   expect(randomDiscoveryPair({ examples: [{ ...first, pair: '4-4', citationTones: [1, 1] }] })).toBeNull();
 });
 
-it('samples Tone changes only from the five recorded page pools and keeps exact examples', () => {
+it('samples Tone changes only from the eight recorded page pools and keeps exact examples', () => {
   const groups = recordedDiscoveryChanges(data);
-  expect([...groups.keys()]).toEqual(['third', 'yi-2', 'yi-4', 'bu', 'neutral']);
+  expect([...groups.keys()]).toEqual(['third', 'yi-2', 'yi-4', 'bu', 'neutral-1', 'neutral-2', 'neutral-3', 'neutral-4']);
   const pick = randomDiscoveryChange(data, undefined, () => 0);
   expect(pick?.rule).toBe('third');
   expect(groups.get('third')).toContain(pick?.example);

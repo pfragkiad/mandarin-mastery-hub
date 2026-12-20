@@ -102,6 +102,17 @@ describe('Tone changes shared detail navigation', () => {
     expect(playRecordingAt).toHaveBeenCalledWith(row.audio.url, 1, expect.any(Function));
   });
 
+  it('groups 一 into two cases and neutral tone into four preceding-tone cases', () => {
+    const onPick = vi.fn();
+    render(<RuleList data={data as unknown as TonePairData} rule="neutral-3" onPick={onPick}/>);
+    expect(screen.getByRole('heading', { name: /The tone of 一/ })).toBeVisible();
+    expect(screen.getByRole('heading', { name: /The neutral tone/ })).toBeVisible();
+    expect(screen.getAllByRole('button')).toHaveLength(8);
+    expect(screen.getByRole('button', { name: /After tone 3/ })).toHaveAttribute('aria-pressed', 'true');
+    fireEvent.click(screen.getByRole('button', { name: /After tone 4/ }));
+    expect(onPick).toHaveBeenCalledWith('neutral-4');
+  });
+
   it('starts a new grid-originated browsing session when choosing a rule', () => {
     detailTrail.replace({ label: 'Old word', href: '/vocabulary?word=old' });
     const onPick = vi.fn();
