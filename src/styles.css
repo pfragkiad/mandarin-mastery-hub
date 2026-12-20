@@ -640,6 +640,7 @@ html .workspace.is-collapsed .help-link svg:last-child { display: none; }
 html:root .example-controls-toolbar .search-field { order: 0; flex: 1 1 300px; max-width: none; }
 .example-controls-actions { display: flex; align-items: center; gap: 10px; flex: 0 0 auto; margin-left: auto; max-width: 100%; flex-wrap: wrap; }
 .example-controls-actions .library-sort-toolbar { margin: 0; }
+html:root .example-controls-actions > .filter-select { width: auto; flex: 0 0 auto; }
 /* Grid rows stretch to their tallest card; sequential-example spacing belongs
    only to examples outside the grid, never to individual grid siblings. */
 :is(.detail-sheet, .detail-examples) .expandable-character-grid { align-items: stretch; }

@@ -10,12 +10,16 @@ function Fixture({ words = false }: { words?: boolean }) {
   return <><output>{words ? frequency.wordSource : frequency.characterSource}</output>{frequency.control(words)}</>;
 }
 describe('example-only frequency source', () => {
-  beforeEach(() => { state.search = {}; state.navigate.mockReset(); });
+  beforeEach(() => {
+    state.search = {}; state.navigate.mockReset();
+    // Radix scrolls the selected option; the DOM test environment has no layout API.
+    HTMLElement.prototype.scrollIntoView = vi.fn();
+  });
   it('offers all three character sources and changes only the example URL choice', async () => {
     state.search = { freq: 'written', id: 'Components:木' };
     render(<Fixture/>);
-    fireEvent.keyDown(screen.getByRole('button', { name: 'Example frequency source: Written' }), { key: 'ArrowDown' });
-    fireEvent.click(await screen.findByRole('menuitem', { name: /Podcasts/ }));
+    fireEvent.keyDown(screen.getByRole('combobox', { name: 'Example frequency source: Written' }), { key: 'ArrowDown' });
+    fireEvent.click(await screen.findByRole('option', { name: 'Podcasts' }));
     const action = state.navigate.mock.calls[0]?.[0];
     expect(action.search(state.search)).toEqual({ freq: 'written', id: 'Components:木', exampleFreq: 'chipola', exampleList: undefined });
     expect(state.preferences.rankSource).toBe('written');
@@ -24,9 +28,9 @@ describe('example-only frequency source', () => {
     state.search = { exampleWordFreq: 'chipola' };
     render(<Fixture words/>);
     expect(screen.getByRole('status')).toHaveTextContent('chipola');
-    fireEvent.keyDown(screen.getByRole('button', { name: 'Example frequency source: Podcasts' }), { key: 'ArrowDown' });
-    expect(await screen.findByRole('menuitem', { name: /Subtitles/ })).toBeInTheDocument();
-    expect(screen.queryByRole('menuitem', { name: /Written/ })).not.toBeInTheDocument();
+    fireEvent.keyDown(screen.getByRole('combobox', { name: 'Example frequency source: Podcasts' }), { key: 'ArrowDown' });
+    expect(await screen.findByRole('option', { name: 'Subtitles' })).toBeInTheDocument();
+    expect(screen.queryByRole('option', { name: 'Written' })).not.toBeInTheDocument();
     expect(state.preferences.wordRankSource).toBe('subtlex');
   });
 });
