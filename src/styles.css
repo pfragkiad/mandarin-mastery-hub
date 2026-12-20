@@ -5201,6 +5201,9 @@ html:root .lesson-hint-word > .lesson-hint-word-arrow svg { width: 16px; height:
 .lesson-priority.is-b { color: var(--rank-gold); border-color: color-mix(in oklab, var(--rank-gold) 45%, transparent); }
 /* v3.1 teaching plan: dialogue turns (speaker badge + sentence), pattern formula, tasks with hidden model answers. */
 .lesson-dialogue { display: grid; gap: 12px; }
+/* Reuse the exact-text copy stamp inline after conversation Hanzi, not at the row's far edge. */
+.sentence-copy { display: inline-flex; vertical-align: middle; margin-inline-start: 12px; }
+.sentence-copy > .tile-copy { position: relative; inset: auto; transform: none; flex: none; }
 .lesson-turn { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 12px; align-items: start; }
 .lesson-turn-speaker { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 999px; border: 1px solid var(--border); font-size: 12px; font-weight: 600; color: var(--primary); }
 .lesson-formula { display: inline-block; font-size: 13px; padding: 3px 10px; border: 1px solid color-mix(in oklab, var(--primary) 35%, transparent); border-radius: 999px; color: var(--primary); margin: 0 0 10px; }

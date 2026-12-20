@@ -1,4 +1,5 @@
 # Current request
+- [x] Add shared copy icons beside conversation sentences in lessons; exact Chinese/punctuation copying and no hint opening verified at wide/narrow widths, with focused copy tests passing.
 - [x] Mask embedded Hanzi in Recall translations/notes, progress hover text and Drawing prompts, preserving English/pinyin and raw records. Browser verified 多少 Recall/Trace switching, narrow layout and a controlled Drawing clue.
 - [x] Match Recall's current-stroke hint after three failed Drawing attempts; browser verified no hint before three, current-stroke highlight after three, hidden outline and no automatic advance; 25 drawing tests pass.
 - [x] Hide single-character word context in Drawing; retain multi-character clues and use the shared bordered-speaker spacing. Browser verified both round types and narrow layout; 25 drawing tests pass.

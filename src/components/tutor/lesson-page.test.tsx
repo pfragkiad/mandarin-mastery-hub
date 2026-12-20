@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { cleanup, fireEvent, render, screen } from '@testing-library/react';
+import { cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import { LessonPage } from './lesson-page';
 import { lessonSummaries, loadLesson } from '@/lib/lessons';
 import { CardRevealToggle } from './card-reveal-toggle';
@@ -19,6 +19,23 @@ vi.mock('./use-pronunciation-availability', () => ({ usePronunciationAvailabilit
 afterEach(() => { cleanup(); prefs.gridHints = true; prefs.cardReveal = 'all'; prefs.items = []; });
 
 describe('LessonPage', () => {
+  it('copies each conversation sentence exactly without opening a hint or completing its task', async () => {
+    const lesson = (await loadLesson('topic-counting-numbers'))!;
+    const writeText = vi.fn().mockResolvedValue(undefined);
+    Object.defineProperty(navigator, 'clipboard', { configurable: true, value: { writeText } });
+    const { container } = render(<LessonPage lesson={lesson} priority={undefined} onPriority={() => {}}/>);
+    const conversation = container.querySelector('#lesson-conversation');
+    if (!conversation) throw new Error('Missing conversation');
+    const turns = lesson.topic!.plan!.dialogue.turns;
+    expect(conversation.querySelectorAll('.sentence-copy')).toHaveLength(turns.length);
+    const sentence = turns[0]!.hanzi;
+    const before = readProgress();
+    fireEvent.click(within(conversation as HTMLElement).getByRole('button', { name: `Copy ${sentence}` }));
+    await waitFor(() => expect(writeText).toHaveBeenCalledWith(sentence));
+    expect(within(conversation as HTMLElement).getByRole('button', { name: `Copied ${sentence}` })).toBeInTheDocument();
+    expect(container.querySelector('.lesson-hint-card')).toBeNull();
+    expect(readProgress()).toEqual(before);
+  });
   it('shares the latest face values between pages and lessons after navigation', async () => {
     const lesson = await loadLesson('char-6B21');
     if (!lesson) throw new Error('Missing lesson fixture');

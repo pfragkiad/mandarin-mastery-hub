@@ -664,15 +664,15 @@ function CoursePosition({ position: p, lessonTitle }: { position: LessonPosition
 
 /** A teaching-plan sentence (hanzi, tone-marked pinyin, English) with the shared sentence
  *  renderer, so its hanzi carry hints/links and its speaker uses the common audio pipeline. */
-function PlanSentence({ line }: { line: PlanLine }) {
-  return <SentenceExample sentence={line.hanzi} pinyin={line.pinyin} translation={line.english} heading=""/>;
+function PlanSentence({ line, copySentence = false }: { line: PlanLine; copySentence?: boolean }) {
+  return <SentenceExample sentence={line.hanzi} pinyin={line.pinyin} translation={line.english} heading="" copySentence={copySentence}/>;
 }
 
 /** A dialogue: one row per turn with its speaker badge (A, B…) beside the shared sentence renderer. */
 function DialogueTurns({ turns }: { turns: (PlanLine & { speaker: string })[] }) {
   return <div className="lesson-dialogue">{turns.map((t, i) => <div key={i} className="lesson-turn">
     <span className="lesson-turn-speaker" aria-label={`Speaker ${t.speaker}`}>{t.speaker}</span>
-    <PlanSentence line={t}/>
+    <PlanSentence line={t} copySentence/>
   </div>)}</div>;
 }
 
