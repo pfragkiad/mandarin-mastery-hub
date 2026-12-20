@@ -1,3 +1,6 @@
+/** Exact authored sense selected by a search; never an inferred word/character gloss. */
+export type MatchedMeaning = { reading: string; text: string };
+
 /** Source-bound editorial partitions for added readings. The data loads only when
  * All readings opens; it never replaces lexical text, pinyin or audio bindings. */
 export type ReviewedTranslationReading = {

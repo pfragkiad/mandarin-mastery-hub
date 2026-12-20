@@ -37,6 +37,7 @@ export function SearchHitContent({ hit, interactive = false }: { hit: SearchHit;
   const pos = hit.kind === 'Word' && kind === 'word' && hit.word.type && hit.word.type !== 'Unspecified' ? hit.word.type : null;
   // Secondary-reading result (了 liǎo): the row shows that exact reading, its audio and first meaning.
   const matched = hit.kind === 'Character' ? hit.matchedReading : undefined;
+  const matchedMeaning = hit.kind === 'Character' ? hit.matchedMeaning : undefined;
   const lead = hit.kind === 'Word' ? wordLead(hit.word) : matched ? exactReadingLead(hit.hanzi, matched, hit.meaning) : glyphLead(hit.kind, hit.hanzi, hit.pinyin, hit.meaning);
   const wordSpeaker = interactive && hit.kind === 'Word' ? <WordHitSpeaker word={hit.word}/> : null;
   return <>
@@ -44,18 +45,18 @@ export function SearchHitContent({ hit, interactive = false }: { hit: SearchHit;
     <span className="search-hit-badges">
       {hskLevel != null && <HintPill className="word-hsk-id hsk-level-pill" title="HSK 3.0 level in the syllabus">HSK {formatHskLevel(hskLevel)}</HintPill>}
       {traditional && <span className="word-hsk-id traditional-pill">Traditional</span>}
-      {matched && <HintPill className="word-hsk-id phrase-style-pill sound-secondary-pill" title={`${matched} is a secondary reading of ${record.hanzi}; its primary reading is ${primaryReading(record.hanzi)}.`}>Secondary reading</HintPill>}
+      {matchedMeaning && <span className="word-hsk-id phrase-style-pill secondary-meaning-pill">Secondary meaning</span>}{matched && <HintPill className="word-hsk-id phrase-style-pill sound-secondary-pill" title={`${matched} is a secondary reading of ${record.hanzi}; its primary reading is ${primaryReading(record.hanzi)}.`}>Secondary reading</HintPill>}
       <span className="word-hsk-id hit-kind">{kind}</span>
     </span>
     <strong lang="zh-CN" className={traditional ? 'traditional-character' : undefined}>{record.hanzi}</strong>
-    {matched ? <span className="search-hit-reading"><span className="pinyin">{matched}</span>{interactive && <><GlyphReadingSpeaker spoken={record.hanzi} reading={matched} variant="example"/><MoreReadingsBadge count={splitReadings(record.pinyin).length - 1} spoken={record.hanzi} reading={record.pinyin} currentReading={matched}/></>}</span>
+    {matched ? <span className="search-hit-reading"><span className="pinyin">{matched}</span>{interactive && <><GlyphReadingSpeaker spoken={record.hanzi} reading={matched} variant="example"/><MoreReadingsBadge count={splitReadings(record.pinyin).length - 1} spoken={record.hanzi} reading={record.pinyin} currentReading={matched} currentMeaning={matchedMeaning}/></>}</span>
       : !interactive ? <span className="pinyin">{record.pinyin}</span>
       : hit.kind === 'Word' ? <span className="search-hit-reading"><span className="pinyin">{hit.word.pinyin}</span>{hit.word.pinyin && wordSpeaker}{lead.more > 0 && <WordMeaningsBadge hanzi={hit.word.hanzi} pinyin={hit.word.pinyin} meaning={hit.word.meaning} more={lead.more} speaker={wordSpeaker}/>}</span>
       : hit.pinyin ? <span className="search-hit-reading">{hasReadingOptions(hit.hanzi, hit.pinyin)
-        ? <MultiReadingSpeakers spoken={hit.hanzi} reading={hit.pinyin} variant="example"/>
+        ? <MultiReadingSpeakers currentMeaning={matchedMeaning} spoken={hit.hanzi} reading={hit.pinyin} variant="example"/>
         : <><span className="pinyin">{hit.pinyin}</span><GlyphReadingSpeaker spoken={hit.hanzi} reading={hit.pinyin} variant="example"/></>}</span> : null}
     {/* Words show their recorded part of speech before the meaning, and their recorded HSK
         level as a pill, so same-headword entries (点 HSK 1 noun vs HSK 2 verb) differ at a glance. */}
-    <span className="hit-meaning" title={record.meaning}>{pos && <span className="hit-pos">({pos}) </span>}{interactive ? <MeaningText text={lead.lead}/> : lead.lead}{interactive && hit.kind !== 'Word' && <CharacterMeaningsBadge glyph={hit.hanzi} reading={hit.pinyin} meaning={hit.meaning} kind={hit.kind} specificReading={matched}/>}</span>
+    <span className="hit-meaning" title={record.meaning}>{pos && <span className="hit-pos">({pos}) </span>}{interactive ? <MeaningText text={matchedMeaning?.text ?? lead.lead}/> : matchedMeaning?.text ?? lead.lead}{interactive && hit.kind !== 'Word' && <CharacterMeaningsBadge glyph={hit.hanzi} reading={hit.pinyin} meaning={hit.meaning} kind={hit.kind} specificReading={matched ?? matchedMeaning?.reading} currentMeaning={matchedMeaning}/>}</span>
   </>;
 }

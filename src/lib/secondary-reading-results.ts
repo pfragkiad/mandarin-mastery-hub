@@ -1,3 +1,5 @@
+import { reviewedReadingSenses } from './vocabulary-meaning';
+import type { MatchedMeaning } from './reviewed-translation-senses';
 import { primaryReading, readingMeaning } from './catalog-store';
 import { pinyinReadingMatches } from './pinyin-tones';
 
@@ -33,29 +35,41 @@ export function secondaryReadingMatches(glyph: string, pinyin: string, query: st
   return secondary.length ? { primary: hit(primary), secondary } : none;
 }
 
-// One stable virtual object per record + reading, so memoised cards keep their identity.
+/** Match an authored secondary sense only for English-capable searches. A first-sense
+ * hit keeps the normal lead; pinyin/Hanzi queries never imply a meaning selection. */
+export function secondaryMeaningMatch(glyph: string, reading: string, query: string, mode: SecondaryMode): MatchedMeaning | undefined {
+  if (mode !== 'any' && mode !== 'english' || HAN.test(query) || !query.trim()) return undefined;
+  const senses = reviewedReadingSenses(glyph, reading);
+  const index = senses?.findIndex(sense => normalize(sense).includes(normalize(query))) ?? -1;
+  const text = index > 0 ? senses?.[index] : undefined;
+  return text ? { reading, text } : undefined;
+}
+
+// One stable virtual object per record + exact reading/meaning selection.
 const virtual = new WeakMap<object, Map<string, object>>();
-function virtualEntry<T extends object>(entry: T, reading: string): T & { matchedReading: string } {
-  let byReading = virtual.get(entry);
-  if (!byReading) virtual.set(entry, byReading = new Map());
-  let made = byReading.get(reading);
-  if (!made) byReading.set(reading, made = { ...entry, matchedReading: reading });
-  return made as T & { matchedReading: string };
+function virtualEntry<T extends { hanzi: string }>(entry: T, reading: string | undefined, meaning: MatchedMeaning | undefined): T {
+  if (!reading && !meaning) return entry;
+  let selections = virtual.get(entry);
+  if (!selections) virtual.set(entry, selections = new Map());
+  const key = JSON.stringify([reading, meaning]);
+  let made = selections.get(key);
+  if (!made) selections.set(key, made = { ...entry, ...(reading ? { matchedReading: reading } : {}), ...(meaning ? { matchedMeaning: meaning } : {}) });
+  return made as T;
 }
 
 /** Replace/extend matched records with their secondary-reading cards, in place in the list.
  *  `hideSecondary` (the "Secondary entries" switch off) drops those cards, and with them records
  *  that matched only through a secondary reading — except `keepId`, the explicitly selected record.
  *  `count` is how many secondary cards the search produced, hidden or not. */
-export function expandSecondaryReadings<T extends { id?: string; hanzi: string; pinyin: string; matchedReading?: string }>(entries: readonly T[], query: string, mode: SecondaryMode, hideSecondary = false, keepId = ''): { entries: T[]; count: number } {
+export function expandSecondaryReadings<T extends { id?: string; hanzi: string; pinyin: string; matchedReading?: string; matchedMeaning?: MatchedMeaning }>(entries: readonly T[], query: string, mode: SecondaryMode, hideSecondary = false, keepId = ''): { entries: T[]; count: number } {
   let count = 0;
   const out: T[] = [];
   for (const entry of entries) {
     const match = secondaryReadingMatches(entry.hanzi, entry.pinyin, query, mode);
     count += match.secondary.length;
-    if (!match.secondary.length) { out.push(entry); continue; }
-    if (match.primary || (hideSecondary && entry.id === keepId)) out.push(entry);
-    if (!hideSecondary) for (const reading of match.secondary) out.push(virtualEntry(entry, reading));
+    if (!match.secondary.length) { out.push(virtualEntry(entry, entry.matchedReading, secondaryMeaningMatch(entry.hanzi, entry.matchedReading ?? primaryReading(entry.hanzi) ?? '', query, mode))); continue; }
+    if (match.primary || (hideSecondary && entry.id === keepId)) out.push(virtualEntry(entry, undefined, secondaryMeaningMatch(entry.hanzi, primaryReading(entry.hanzi) ?? '', query, mode)));
+    if (!hideSecondary) for (const reading of match.secondary) out.push(virtualEntry(entry, reading, secondaryMeaningMatch(entry.hanzi, reading, query, mode)));
   }
   return { entries: out, count };
 }

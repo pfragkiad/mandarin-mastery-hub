@@ -1,4 +1,9 @@
 # Current request
+- [x] Reflect exact matched reading/meaning in detail headings, with secondary pills before counts; 尽/令 headings, both popup Current markers and reload verified at 1280/390px.
+- [x] Name the red hint pill Secondary reading, distinct from Secondary meaning; dual 行 hint browser and two focused tests pass.
+- [x] Carry exact secondary-meaning matches into Characters/Search cards and hints with an independent green pill; 令 honorific title and 行 commercial firm verified.
+- [x] Mark exact meaning Current in both forms, expanding on every opening while retaining secondary-reading Current; repeated wide/narrow grid/hint/Search openings pass.
+- [x] Test primary/secondary reading-plus-meaning cases and verify 令 honorific title wide/narrow; 83 shared tests, two focused hint tests and 16 heading tests pass, build OK.
 - [x] Move the hint Secondary pill into the count row directly before +N readings. Browser verified 令 at 1280/390px and repeated Current openings; focused hint test passes.
 - [x] Make Secondary a bordered shared pill in secondary-card hints; omit redundant Secondary pills in All readings while retaining Primary and repeatable Current. Verified 令 lǐng at 1280/390px, repeated openings, seven focused tests and build OK.
 - [x] Preserve secondary-card quick hints with the exact reading’s main meaning and Secondary pill; repeat +N readings openings restore Current in wide and narrow forms. Ten focused checks pass; browser verified 令 lǐng twice at both sizes.

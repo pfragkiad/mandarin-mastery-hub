@@ -6,7 +6,7 @@ import { PointedParts } from './pointed-meaning';
 import type { MeaningPart } from '@/lib/meaning-pointers';
 import { groupReadingMeanings } from '@/lib/catalog-store';
 import { groupedTranslationSenses, isCantoneseUsage, supplementaryReadingUsage, withoutCantoneseQualifier, type TranslationSense } from '@/lib/translation-senses';
-import { matchingReviewedTranslation, type ReviewedTranslationReading } from '@/lib/reviewed-translation-senses';
+import { matchingReviewedTranslation, type MatchedMeaning, type ReviewedTranslationReading } from '@/lib/reviewed-translation-senses';
 import { pinyinNumbered } from '@/lib/pinyin-tones';
 
 type ReadingItem = { reading: string; meaning: string; parts?: MeaningPart[] | null };
@@ -33,10 +33,10 @@ type DisplayReadingRow = {
 // senses owned by a related character. `speaker(reading)` renders that exact reading's own
 // audio right after its pinyin. Popup rows group exact pinyin; explicit Cantonese senses
 // have usage rows, while CL lists stay as metadata of their existing reading.
-// One accordion entry may expand at a time.
+// Multiple exact reading entries may stay expanded independently.
 // Speakers stay outside the trigger so playback never changes expansion. No React state:
 // a DOM measurement publishes the widest pinyin + audio label so translations share one edge.
-export function ReadingMeanings({ items, sourceItems = [], speaker, className, translationPopup = false, reviewed, expandSingle = false, header, ownForms, primary, currentReading }: { /** The card's own script forms (为 / 為). A "variant of 為 / 为" pointer naming only these is hidden: the form selector already shows them. */ ownForms?: readonly string[] | undefined; /** Optional first row sharing the popup list's columns (the Unihan character overview). */ header?: ReactNode; items: ReadingItem[]; sourceItems?: ReadingItem[] | undefined; speaker?: ((reading: string) => ReactNode) | undefined; className?: string | undefined; translationPopup?: boolean; reviewed?: Record<string, ReviewedTranslationReading> | undefined; /** Open the list when it holds one reading only (the meanings form). */ expandSingle?: boolean; /** Exact designated primary reading (catalog-store primaryReading); its row is marked. */ primary?: string | undefined; /** Secondary card reading that opened this form. */ currentReading?: string | undefined }) {
+export function ReadingMeanings({ items, sourceItems = [], speaker, className, translationPopup = false, reviewed, expandSingle = false, header, ownForms, primary, currentReading, currentMeaning }: { /** The card's own script forms (为 / 為). A "variant of 為 / 为" pointer naming only these is hidden: the form selector already shows them. */ ownForms?: readonly string[] | undefined; /** Optional first row sharing the popup list's columns (the Unihan character overview). */ header?: ReactNode; items: ReadingItem[]; sourceItems?: ReadingItem[] | undefined; speaker?: ((reading: string) => ReactNode) | undefined; className?: string | undefined; translationPopup?: boolean; reviewed?: Record<string, ReviewedTranslationReading> | undefined; /** Open the list when it holds one reading only (the meanings form). */ expandSingle?: boolean; /** Exact designated primary reading (catalog-store primaryReading); its row is marked. */ primary?: string | undefined; /** Secondary card reading that opened this form. */ currentReading?: string | undefined; currentMeaning?: MatchedMeaning | undefined }) {
   const ref = useRef<HTMLDivElement>(null);
   useLayoutEffect(() => {
     const element = ref.current;
@@ -136,7 +136,13 @@ export function ReadingMeanings({ items, sourceItems = [], speaker, className, t
       }));
       if (kept.length > 0) row.senses = kept;
     }
-    return <Accordion type="multiple" {...(expandSingle && rows.length === 1 && rows[0] ? { defaultValue: [rows[0].id] } : {})} className="reading-meanings readings-popup-list">
+    // Exact authored text + reading validates the marker against the settled display tree.
+    // Reopening remounts this accordion, restoring the selected sense's expansion each time.
+    const senseText = (sense: TranslationSense) => `${(sense.labels ?? []).map(label => `(${label})`).join(' ')} ${sense.glosses.map(gloss => gloss.text).join('; ')}`.trim();
+    const currentSense = (row: DisplayReadingRow, sense: TranslationSense) => currentMeaning !== undefined
+      && row.reading === currentMeaning.reading && senseText(sense) === currentMeaning.text;
+    const expanded = rows.filter(row => expandSingle && rows.length === 1 || row.senses.some((sense, index) => index > 0 && currentSense(row, sense))).map(row => row.id);
+    return <Accordion type="multiple" defaultValue={expanded} className="reading-meanings readings-popup-list">
       {header}
       {rows.map((row, rowIndex) => {
         // Senses are a display grouping of the recorded glosses; each gloss keeps its own
@@ -146,7 +152,8 @@ export function ReadingMeanings({ items, sourceItems = [], speaker, className, t
         // being a reading of its own, so it never carries the mark.
         const isPrimary = primary !== undefined && !row.usage && primary.normalize('NFC') === row.reading.normalize('NFC');
         const isCurrent = !isPrimary && !row.usage && currentReading !== undefined && currentReading.normalize('NFC') === row.reading.normalize('NFC');
-        const sense = ({ glosses, notes, labels }: TranslationSense, firstSense = false) => {
+        const sense = (item: TranslationSense, firstSense = false) => {
+          const { glosses, notes, labels } = item;
           const cantonese = row.usage === 'cantonese' || Boolean(labels?.some(isCantoneseUsage)) || glosses.some(gloss => isCantoneseUsage(gloss.text));
           return <>
             {/* Regional/dialect scope belongs with usage, never inside the pinyin label. */}
@@ -158,6 +165,7 @@ export function ReadingMeanings({ items, sourceItems = [], speaker, className, t
               const shown = cantonese ? withoutCantoneseQualifier(text) : text;
               return <Fragment key={index}>{index > 0 && '; '}{pointer ? <PointedParts parts={[{ ...pointer, text: shown }]} stackExamples/> : <MeaningText text={shown} stackExamples/>}</Fragment>;
             })}
+            {currentSense(row, item) && <> <span lang="en" className="word-hsk-id phrase-style-pill translation-qualifier current-meaning-pill">Current</span></>}
             {notes.map((note, index) => <Fragment key={index}> <MeaningText text={`(${note})`} qualifierPills stackExamples/></Fragment>)}
           </>;
         };

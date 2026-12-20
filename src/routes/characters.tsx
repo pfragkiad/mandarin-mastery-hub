@@ -40,6 +40,7 @@ export const Route = createFileRoute('/characters')({
     const page = Number(search['page']); if (Number.isInteger(page) && page > 1) out.page = page;
     const variant = str(search['variant']); if (variant) out.variant = variant;
     const id = str(search['id']); if (id) out.id = id;
+    const matchReading = str(search['matchReading']); if (matchReading && id) out.matchReading = matchReading;
     const show = str(search['show']); if (show) out.show = show;
     // Unified record card: Practice face and its Recall tab (Trace is the default).
     if (search['card'] === 'practice' || search['card'] === 'decomposition' || search['card'] === 'etymology') out.card = search['card'];

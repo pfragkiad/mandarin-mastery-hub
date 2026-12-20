@@ -1,6 +1,6 @@
 import { beforeAll, describe, expect, it } from 'vitest';
 import { libraryEntries } from './character-library';
-import { expandSecondaryReadings, secondaryReadingMatches } from './secondary-reading-results';
+import { expandSecondaryReadings, secondaryReadingMatches, secondaryMeaningMatch } from './secondary-reading-results';
 import { searchAll } from './site-search';
 
 // Owner rule (2026-12-15): a search matching a secondary reading lists a card for that exact
@@ -31,5 +31,29 @@ describe('secondary-reading search results', () => {
   it('applies to Search everything character hits', () => {
     const hits = searchAll([], 'to finish', false, Infinity).filter((hit): hit is Exclude<typeof hit, { kind: 'Word' }> => hit.kind === 'Character' && hit.hanzi === '了');
     expect(expandSecondaryReadings(hits, 'to finish', 'any').entries.map(hit => hit.matchedReading)).toEqual(['liǎo']);
+  });
+});
+
+// Owner rule: the fifth meaning is the result lead, independent of pronunciation.
+describe('secondary meaning matches', () => {
+  it('selects 令 honorific title without marking the primary reading secondary', () => {
+    const entry = libraryEntries('Characters').find(row => row.hanzi === '令')!;
+    const result = expandSecondaryReadings([entry], 'honorific title', 'any').entries[0];
+    expect(result?.matchedReading).toBeUndefined();
+    expect(result?.matchedMeaning).toEqual({ reading: 'lìng', text: 'honorific title' });
+  });
+  it('can select both a secondary reading and a secondary meaning', () => {
+    const entry = libraryEntries('Characters').find(row => row.hanzi === '行')!;
+    const result = expandSecondaryReadings([entry], 'commercial firm', 'any').entries[0];
+    expect(result?.matchedReading).toBe('háng');
+    expect(result?.matchedMeaning).toEqual({ reading: 'háng', text: 'commercial firm' });
+  });
+  it('never creates a meaning marker for pinyin or a first-meaning match', () => {
+    expect(secondaryMeaningMatch('令', 'lìng', 'ling', 'pinyin')).toBeUndefined();
+    expect(secondaryMeaningMatch('令', 'lìng', 'to command', 'any')).toBeUndefined();
+  });
+  it('gives Search everything the same exact sense', () => {
+    const hit = searchAll([], 'honorific title', false, Infinity, 'any', { splitReadings: true }).find(hit => hit.kind === 'Character' && hit.hanzi === '令');
+    expect(hit && hit.kind !== 'Word' ? hit.matchedMeaning : undefined).toEqual({ reading: 'lìng', text: 'honorific title' });
   });
 });

@@ -25,7 +25,7 @@ export function characterMeaning(glyph: string, pinyin: string, meaning: string)
  * the complete recorded English, so an edited/stale review never selects a card's translation.
  * Cantonese-only entries and self/script-form pointers follow the same visibility rules as
  * cardMeaning; the full popup still owns pronunciation notes and source metadata. */
-function reviewedReadingLead(glyph: string, reading: string): { lead: string; more: number } | null {
+export function reviewedReadingSenses(glyph: string, reading: string): string[] | null {
   if (reading.includes('/')) return null;
   const recorded = readingMeaning(glyph, reading);
   if (recorded === undefined) return null;
@@ -38,8 +38,12 @@ function reviewedReadingLead(glyph: string, reading: string): { lead: string; mo
     return !(/^(?:\([^)]*\)\s*)*(?:[a-z]+ )?variant of\b/i.test(sense) && forms.length > 0 && forms.every(form => ownForms.includes(form)));
   });
   const kept = visible.length ? visible : withoutCantonese;
-  const first = kept[0];
-  return first ? { lead: first, more: kept.length - 1 } : null;
+  return kept;
+}
+
+function reviewedReadingLead(glyph: string, reading: string): { lead: string; more: number } | null {
+  const senses = reviewedReadingSenses(glyph, reading);
+  return senses?.[0] ? { lead: senses[0], more: senses.length - 1 } : null;
 }
 
 /**

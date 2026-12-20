@@ -1,3 +1,4 @@
+import type { MatchedMeaning } from '@/lib/reviewed-translation-senses';
 import { AudioPlaybackIcon } from './audio-playback-icon';
 import { AudioControlGroup } from './audio-control-group';
 import { Fragment, useState } from 'react';
@@ -57,7 +58,7 @@ export function GlyphReadingSpeaker({ spoken, reading, variant, onError }: { spo
 }
 
 /** Shared count opens exact per-reading translations instead of extending the record card. */
-export function MoreReadingsBadge({ count, spoken, reading, currentReading, chartFrom, onError }: { count: number; spoken: string; reading: string; currentReading?: string | undefined; chartFrom?: string | undefined; onError?: ((message: string | null) => void) | undefined }) {
+export function MoreReadingsBadge({ count, spoken, reading, currentReading, currentMeaning, chartFrom, onError }: { count: number; spoken: string; reading: string; currentReading?: string | undefined; currentMeaning?: MatchedMeaning | undefined; chartFrom?: string | undefined; onError?: ((message: string | null) => void) | undefined }) {
   const { preferences } = useWorkspace();
   // Hints opened outside Glyphs also need the shared two-control capsule. Each link
   // still validates its own exact syllable and respects the common sound-link preference.
@@ -69,7 +70,7 @@ export function MoreReadingsBadge({ count, spoken, reading, currentReading, char
   if (!data) return <span className="more-readings-badge">+{count} {count === 1 ? 'reading' : 'readings'}</span>;
   // The form marks which row is the reading the card leads with (catalog-store primaryReading).
   const primary = primaryReading(spoken);
-  return <ReadingsPopup currentReading={currentReading} count={count} glyph={spoken} items={data.items} sourceItems={data.sourceItems} {...(data.overview ? { overview: data.overview } : {})} {...(primary ? { primary } : {})} speaker={speaker}/>;
+  return <ReadingsPopup currentMeaning={currentMeaning} currentReading={currentReading} count={count} glyph={spoken} items={data.items} sourceItems={data.sourceItems} {...(data.overview ? { overview: data.overview } : {})} {...(primary ? { primary } : {})} speaker={speaker}/>;
 }
 
 /** "reading 🔊 / reading 🔊": every primary reading beside its own speaker. `prefix` (e.g. "Name · ")
@@ -78,7 +79,7 @@ export function MoreReadingsBadge({ count, spoken, reading, currentReading, char
  *  Back returns to that glyph; tile and header variants only.
  *  Readings added later by review are left out and counted in a "+N readings" badge
  *  (primaryReadings), so every surface shows the same short line. */
-export function MultiReadingSpeakers({ spoken, reading, variant, textClassName = 'pinyin', prefix, onError, chartFrom, showMoreReadings = true }: { spoken: string; reading: string; variant: ReadingSpeakerVariant; textClassName?: string; prefix?: string | undefined; onError?: ((message: string | null) => void) | undefined; chartFrom?: string | undefined; showMoreReadings?: boolean }) {
+export function MultiReadingSpeakers({ spoken, reading, variant, textClassName = 'pinyin', prefix, onError, chartFrom, showMoreReadings = true, currentMeaning }: { spoken: string; reading: string; variant: ReadingSpeakerVariant; textClassName?: string; prefix?: string | undefined; onError?: ((message: string | null) => void) | undefined; chartFrom?: string | undefined; showMoreReadings?: boolean; currentMeaning?: MatchedMeaning | undefined }) {
   const primary = primaryReadings(spoken, reading);
   const parts = splitReadings(primary.pinyin);
   return <span className="multi-reading" role="group" aria-label={`Readings of ${spoken}`}>
@@ -91,7 +92,7 @@ export function MultiReadingSpeakers({ spoken, reading, variant, textClassName =
           : <GlyphReadingSpeaker spoken={spoken} reading={part} variant={variant} onError={onError}/>}
       </span>
     </Fragment>)}
-    {showMoreReadings && <MoreReadingsBadge count={primary.added} spoken={spoken} reading={reading} chartFrom={chartFrom} onError={onError}/>}
+    {showMoreReadings && <MoreReadingsBadge currentMeaning={currentMeaning} count={primary.added} spoken={spoken} reading={reading} chartFrom={chartFrom} onError={onError}/>}
   </span>;
 }
 
@@ -101,14 +102,14 @@ export function MultiReadingSpeakers({ spoken, reading, variant, textClassName =
  * the record's section (Characters by default; Radicals and Components read their own text). The form lists that
  * reading's own senses. Records that
  * keep every reading (发, 干) never get it. */
-export function CharacterMeaningsBadge({ glyph, reading, meaning, kind = 'Characters', specificReading, chartFrom, onError }: { glyph: string; reading: string; meaning: string; kind?: string | undefined; /** Exact sound being browsed; its senses replace the overall primary reading's. */ specificReading?: string | undefined; chartFrom?: string | undefined; onError?: ((message: string | null) => void) | undefined }) {
+export function CharacterMeaningsBadge({ glyph, reading, meaning, kind = 'Characters', specificReading, currentMeaning, chartFrom, onError }: { glyph: string; reading: string; meaning: string; kind?: string | undefined; /** Exact sound being browsed; its senses replace the overall primary reading's. */ specificReading?: string | undefined; currentMeaning?: MatchedMeaning | undefined; chartFrom?: string | undefined; onError?: ((message: string | null) => void) | undefined }) {
   const { preferences } = useWorkspace();
   const soundFrom = preferences.soundChartLinks !== false ? chartFrom ?? glyph : undefined;
   const primary = specificReading ?? primaryReadings(glyph, reading).pinyin;
   if (isMultiReading(primary)) return null;
   const speaker = (each: string) => <AudioControlGroup><GlyphReadingSpeaker spoken={glyph} reading={each} variant="tile" onError={onError}/>{soundFrom && <SoundChartLink reading={each} from={soundFrom} variant="tile"/>}</AudioControlGroup>;
   const lead = specificReading ? exactReadingLead(glyph, specificReading, meaning) : glyphLead(kind, glyph, reading, meaning);
-  return lead.more > 0 ? <ReadingsPopup meanings count={lead.more} glyph={glyph} items={[{ reading: primary, meaning: lead.full }]} speaker={speaker}/> : null;
+  return lead.more > 0 ? <ReadingsPopup currentMeaning={currentMeaning} meanings count={lead.more} glyph={glyph} items={[{ reading: primary, meaning: lead.full }]} speaker={speaker}/> : null;
 }
 
 /** "+N meanings" for one vocabulary word entry whose card leads with its first sense only.

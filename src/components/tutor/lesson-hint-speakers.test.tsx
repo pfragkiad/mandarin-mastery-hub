@@ -324,7 +324,18 @@ it('keeps a secondary-card hint on its exact primary meaning and reading', () =>
   fireEvent.click(screen.getByRole('button', { name: '令: quick card' }));
   const card = document.querySelector<HTMLElement>('.lesson-hint-card');
   expect(card?.querySelector('.lesson-hint-head .pinyin')?.textContent).toBe('lǐng');
-  const secondary = within(card!).getByText('Secondary');
+  const secondary = within(card!).getByText('Secondary reading');
   expect(secondary.closest('.lesson-hint-translation-group')?.textContent).toContain('classifier for a ream of paper');
   expect(secondary.closest('.lesson-hint-translation-group')?.textContent).not.toContain('to order; to command');
+});
+
+it('keeps a secondary meaning independent from secondary reading in a hint', () => {
+  render(<LessonHintsProvider enabled><HintChar glyph="行" currentReading="háng" currentMeaning={{ reading: 'háng', text: 'commercial firm' }}/></LessonHintsProvider>);
+  fireEvent.click(screen.getByRole('button', { name: '行: quick card' }));
+  const card = document.querySelector<HTMLElement>('.lesson-hint-card')!;
+  const pill = within(card).getByText('Secondary meaning');
+  const group = pill.closest('.lesson-hint-translation-group')!;
+  expect(group.querySelector('.lesson-hint-primary-meaning')?.textContent).toBe('commercial firm');
+  expect(within(group as HTMLElement).getByText('Secondary reading')).toBeTruthy();
+  expect(within(group as HTMLElement).getByRole('button', { name: 'All meanings of 行: +5 meanings' })).toBeTruthy();
 });

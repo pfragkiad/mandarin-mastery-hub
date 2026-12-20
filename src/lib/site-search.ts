@@ -1,3 +1,4 @@
+import type { MatchedMeaning } from './reviewed-translation-senses';
 import { referenceCatalog, rowSearchText, type ReferenceKind, type RowSearchText } from './character-library';
 import { includeScript, type CharacterScript } from './learning-preferences';
 import { vocabularyKind, type Word } from './mandarin';
@@ -7,7 +8,7 @@ import { glyphMeaning } from './vocabulary-meaning';
 import { pinyinReadingMatches } from './pinyin-tones';
 import { normalizeHanziWhitespace } from './hanzi-whitespace';
 import { primaryReading, readingMeaning } from './catalog-store';
-import { secondaryReadingMatches } from './secondary-reading-results';
+import { secondaryReadingMatches, secondaryMeaningMatch } from './secondary-reading-results';
 
 const normalize = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
@@ -28,7 +29,7 @@ const wordSearchText = (w: Word) => {
 };
 export type SearchHit =
   | { kind: 'Word'; word: Word }
-  | { kind: ReferenceKind; hanzi: string; pinyin: string; meaning: string; note: string; script?: CharacterScript; readingSplit?: { reading: string; meaning: string }[]; /** Search everything row for this exact secondary reading (secondary-reading-results.ts). */ matchedReading?: string };
+  | { kind: ReferenceKind; hanzi: string; pinyin: string; meaning: string; note: string; script?: CharacterScript; readingSplit?: { reading: string; meaning: string }[]; /** Search everything row for this exact secondary reading (secondary-reading-results.ts). */ matchedReading?: string; matchedMeaning?: MatchedMeaning };
 
 // Pinyin search modes shared with the library filters: 'pinyin' restricts the
 // query to readings, 'exact' additionally requires the whole reading to match
@@ -202,6 +203,12 @@ export function searchAll(items: Word[], query: string, includeTraditional = fal
         ];
       }),
   );
+  // Exact sense selection is independent of secondary-reading classification.
+  for (const result of refHits) if (result.hit.kind === 'Character') {
+    const hit = result.hit;
+    const meaning = secondaryMeaningMatch(hit.hanzi, hit.matchedReading ?? primaryReading(hit.hanzi) ?? '', query, pinyinMode === 'hanzi' ? 'pinyin' : pinyinMode);
+    if (meaning) result.hit = { ...hit, matchedMeaning: meaning };
+  }
   // Glyph kinds compare their recorded numeric ranks rather than catalogue group order.
   // Only Characters have spoken sources; components/radicals keep their Written exposure rank.
   const rank = (hit: SearchHit, source: RankSource = 'written'): number => {

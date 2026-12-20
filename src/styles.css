@@ -7656,6 +7656,10 @@ html:root .dictionary-example-heading .meaning-reading.example-pinyin-row { disp
 :root { --secondary-reading-ink: oklch(.56 .25 22); }
 :root.dark { --secondary-reading-ink: oklch(.7 .25 22); }
 html:root .sound-secondary-pill.word-hsk-id { color: var(--secondary-reading-ink); border-color: color-mix(in oklab, var(--secondary-reading-ink) 70%, transparent); box-shadow: 0 0 6px color-mix(in oklab, var(--secondary-reading-ink) 45%, transparent), inset 0 0 4px color-mix(in oklab, var(--secondary-reading-ink) 20%, transparent); }
+/* Meaning selection is independent of pronunciation: green matches the character's ink. */
+html:root :is(.secondary-meaning-pill, .current-meaning-pill).word-hsk-id { color: var(--primary); border-color: color-mix(in oklab, var(--primary) 60%, transparent); }
+html:root .current-meaning-pill { margin-inline-start: 6px; }
+
 /* "Secondary entries" pill at the right end of the sound card's tab bar: the same pill as the
    writing switches (Arrows, Next stroke), on = secondary readings listed. */
 .example-tabs .stroke-tabs > .stroke-pill { flex: none; border: 1px solid var(--border); border-radius: 999px; padding-inline: 12px; height: 28px; font-size: 13px; }

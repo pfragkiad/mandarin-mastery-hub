@@ -1,8 +1,10 @@
+import { readFileSync } from 'node:fs';
+import type { ReviewedTranslationFile } from '@/lib/reviewed-translation-senses';
 import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { ReadingsPopup, readingsDragDelta } from './readings-popup';
 
-const pending: { resolve?: (value: null) => void } = {};
+const pending: { resolve?: (value: ReviewedTranslationFile | null) => void } = {};
 it('moves freely within the viewport and keeps every dragged edge reachable', () => {
   expect(readingsDragDelta(50, 100, 560, 1280)).toBe(50);
   expect(readingsDragDelta(-200, 100, 560, 1280)).toBe(-92);
@@ -10,7 +12,7 @@ it('moves freely within the viewport and keeps every dragged edge reachable', ()
 });
 vi.mock('@/lib/reviewed-translation-senses', async importOriginal => {
   const actual = await importOriginal<typeof import('@/lib/reviewed-translation-senses')>();
-  return { ...actual, loadReviewedTranslationSenses: () => new Promise<null>(resolve => { pending.resolve = resolve; }) };
+  return { ...actual, loadReviewedTranslationSenses: () => new Promise<ReviewedTranslationFile | null>(resolve => { pending.resolve = resolve; }) };
 });
 
 /** The lazy reviewed partition must be ready before any source translation is painted. */
@@ -73,3 +75,47 @@ describe('Readings popup loading', () => {
     await waitFor(() => expect(screen.getByText('Primary')).toBeTruthy());
     expect(screen.queryByText('Current')).toBeNull();
  });
+
+it('expands the exact fifth meaning with a green Current marker on every reading-form opening', async () => {
+  const reviewed = JSON.parse(readFileSync('public/data/translation-senses.json', 'utf8')) as ReviewedTranslationFile;
+  const rows = Object.values(reviewed.entries['令']!).map(row => ({ reading: row.pinyin, meaning: row.originalText }));
+  render(<ReadingsPopup count={2} glyph="令" primary="lìng" currentMeaning={{ reading: 'lìng', text: 'honorific title' }} items={rows} speaker={() => null}/>);
+  for (let opening = 0; opening < 2; opening++) {
+    fireEvent.click(screen.getByRole('button', { name: 'All readings of 令: +2 readings' }));
+    if (opening === 0) pending.resolve?.(reviewed);
+    await waitFor(() => expect(screen.getByText('Current')).toBeVisible());
+    const marker = screen.getByText('Current');
+    expect(marker).toHaveClass('current-meaning-pill');
+    expect(marker.closest('li')?.textContent).toBe('5honorific title Current');
+    expect(screen.getByRole('button', { name: 'Translations for lìng' })).toHaveAttribute('data-state', 'open');
+    expect(document.querySelector('.current-reading-pill')).toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: 'Close all readings' }));
+  }
+});
+
+it('marks the selected meaning in All meanings without changing its recorded order', async () => {
+  const reviewed = JSON.parse(readFileSync('public/data/translation-senses.json', 'utf8')) as ReviewedTranslationFile;
+  const row = reviewed.entries['令']!['lìng']!;
+  render(<ReadingsPopup meanings count={8} glyph="令" currentMeaning={{ reading: 'lìng', text: 'honorific title' }} items={[{ reading: row.pinyin, meaning: row.originalText }]} speaker={() => null}/>);
+  fireEvent.click(screen.getByRole('button', { name: 'All meanings of 令: +8 meanings' }));
+  pending.resolve?.(reviewed);
+  await waitFor(() => expect(screen.getByText('Current')).toBeVisible());
+  expect(screen.getByText('Current').closest('li')?.textContent).toBe('5honorific title Current');
+});
+it('keeps reading Current and meaning Current independent', async () => {
+  const reviewed = JSON.parse(readFileSync('public/data/translation-senses.json', 'utf8')) as ReviewedTranslationFile;
+  render(<ReadingsPopup count={4} glyph="行" primary="xíng" currentReading="háng" currentMeaning={{ reading: 'háng', text: 'commercial firm' }} items={Object.values(reviewed.entries['行']!).map(row => ({ reading: row.pinyin, meaning: row.originalText }))} speaker={() => null}/>);
+  fireEvent.click(screen.getByRole('button', { name: 'All readings of 行: +4 readings' }));
+  pending.resolve?.(reviewed);
+  await waitFor(() => expect(document.querySelector('.current-meaning-pill')).toBeVisible());
+  expect(document.querySelector('.current-meaning-pill')?.closest('li')?.textContent).toBe('3commercial firm Current');
+  expect(document.querySelector('.current-reading-pill')?.closest('.reading-meaning-reading')?.textContent).toBe('hángCurrent');
+});
+it('does not mark or expand a meaning absent from the exact settled reading', async () => {
+  render(<ReadingsPopup count={1} glyph="令" currentMeaning={{ reading: 'lìng', text: 'honorific title' }} items={[{ reading: 'lìng', meaning: 'to order; classifier for paper' }]} speaker={() => null}/>);
+  fireEvent.click(screen.getByRole('button', { name: 'All readings of 令: +1 reading' }));
+  pending.resolve?.(null);
+  await waitFor(() => expect(screen.getByText('to order')).toBeVisible());
+  expect(screen.queryByText('Current')).toBeNull();
+  expect(screen.getByRole('button', { name: 'Translations for lìng' })).toHaveAttribute('data-state', 'closed');
+});
