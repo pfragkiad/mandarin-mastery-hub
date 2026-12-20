@@ -7333,6 +7333,11 @@ html:root .glyph-parent-card > .detail-sentence-example.sentence-layout-stacked 
   flex: 1 1 200px;
   min-width: 0;
 }
+/* Row-synchronized stacking wins over the side layout's flexible facts column. */
+.glyph-parent-card > .detail-sentence-example.sentence-layout-side[data-stacked] > .sentence-reading {
+  flex: 0 0 100%;
+  width: 100%;
+}
 .glyph-parent-card > .detail-sentence-example:is(.sentence-layout-stacked, .sentence-layout-side) > .sentence-hanzi-row {
   max-width: 100%;
 }

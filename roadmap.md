@@ -1,4 +1,7 @@
 # Current request
+- [x] Add shared exact-ID bookmarks to idiom small cards; browser saving verified.
+- [x] Add shared exact-record Details chevrons to idiom small cards; browser navigation verified.
+- [x] Apply three-line idiom fit and row-synchronized stacking; 黑 idiom rows verified, 33 shared tests pass.
 - [x] Arrange example search, Frequency and Grid/List in one shared toolbar with pagination below, matching the mockup. Browser verified wide/narrow alignment, List switching and source changes; 14 existing tests pass.
 - [x] Add local frequency-source selectors to applicable In a… lists, sharing existing menus and preserving outer library/Preferences. Verified glyph parent/word, graphical and Sound chart/Tone changes lists, local rank labels and reload restoration; 59 focused tests pass and build OK.
 - [x] Make depth controls source-specific, with independent expansion and completed comparison for a single combined view. 雨 separate expansion/reset and 永 combined expansion verified in the browser; 31 focused tests pass.

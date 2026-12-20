@@ -1,4 +1,4 @@
-import { useMemo, useState, type ReactNode } from 'react';
+import { useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { Link } from '@tanstack/react-router';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { MeaningText } from './meaning-text';
@@ -17,6 +17,8 @@ import { SentenceStylePill } from './word-identity-pills';
 import { learnerNote } from '@/lib/learner-note';
 import { CopyHanzi } from './copy-hanzi';
 import { useSmallCardList } from './small-card-layout';
+import { useSideFit } from './use-side-fit';
+import { fitDetailExample } from './detail-example-reference';
 
 /**
  * One recorded example sentence: pinyin line with its speaker, the hanzi line
@@ -42,6 +44,27 @@ import { useSmallCardList } from './small-card-layout';
 export function SentenceExample({ sentence, pinyin, translation, note, heading = 'IN A PHRASE', onNavigate, audioRequest, sourceDetails, identity, smallCard = false, smallCardLayout = 'stacked', copySentence = true }: { sentence: string; pinyin?: string | undefined; translation?: string; note?: string | null | undefined; heading?: string; onNavigate?: () => void; audioRequest?: AudioRequest; sourceDetails?: ReactNode; identity?: ReactNode; smallCard?: boolean; smallCardLayout?: 'stacked' | 'side'; copySentence?: boolean }) {
   const { preferences } = useWorkspace();
   const list = useSmallCardList();
+  const smallBody = useRef<HTMLDivElement>(null);
+  // Side-layout examples share the three-line fit and visual-row stacking policy.
+  // List rows and explicitly stacked phrase cards retain their existing layout.
+  useSideFit(smallBody, smallCard && smallCardLayout === 'side' && !list,
+    [sentence, pinyin, translation, preferences.pinyin, preferences.meaning, preferences.font],
+    { rowSync: true, fit: fitDetailExample });
+  // Keep the shared Details circle on the measured Hanzi row, even when facts stack.
+  useLayoutEffect(() => {
+    const body = smallBody.current;
+    const card = body?.closest<HTMLElement>('.glyph-parent-card');
+    const tile = body?.querySelector<HTMLElement>('.sentence-hanzi-row');
+    if (!card || !tile) return;
+    const measure = () => {
+      const box = tile.getBoundingClientRect();
+      card.style.setProperty('--small-card-tile-center', `${box.top + box.height / 2 - card.getBoundingClientRect().top}px`);
+    };
+    measure();
+    const observer = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(measure);
+    observer?.observe(card); observer?.observe(tile);
+    return () => { observer?.disconnect(); card.style.removeProperty('--small-card-tile-center'); };
+  }, [smallCard, sentence, list]);
   const hints = useLessonHints();
   // Pairing state: the index of the hovered/focused pair, or null. Both sides
   // (character and syllable) set and clear it, so leaving either removes the border.
@@ -136,9 +159,8 @@ export function SentenceExample({ sentence, pinyin, translation, note, heading =
   // from alignSentenceEnding; the recorded text is never rewritten.
   const translated = translation ? (pinyin ? alignSentenceEnding(pinyin, translation) : translation) : undefined;
 
-  // Every List sentence uses the idiom's natural side-by-side wrapping. Grid keeps
-  // its supplied layout; neither mode measures text on hover, resize or scroll.
-  if (smallCard) return <div className={`glyph-usage-reference detail-example-reference sentence detail-sentence-example sentence-layout-${list ? 'side' : smallCardLayout}`}>
+  // List keeps natural wrapping; side-layout grids synchronize the measured row.
+  if (smallCard) return <div ref={smallBody} className={`glyph-usage-reference detail-example-reference sentence detail-sentence-example sentence-layout-${list ? 'side' : smallCardLayout}`}>
     {/* One copy stamp for the whole example: it copies the exact Hanzi shown in the box. */}
     <div className="sentence-hanzi-row sentence-example-glyphs"><p className="sentence-hanzi" lang="zh-CN">{glyphs}</p><CopyHanzi text={sentence}/></div>
     <span className="sentence-reading glyph-usage-facts">

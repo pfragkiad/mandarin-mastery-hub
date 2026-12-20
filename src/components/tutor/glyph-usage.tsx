@@ -3,7 +3,9 @@ import { sortWordsByFrequency } from '@/lib/word-frequency';
 import { useEffect, useMemo, useState } from 'react';
 import { glyphRadicalLinks } from '@/lib/glyph-presentation';
 import { Link } from '@tanstack/react-router';
-import { Puzzle, ScrollText } from 'lucide-react';
+import { ChevronRight, Puzzle, ScrollText } from 'lucide-react';
+import { openDetailsHint } from '@/lib/tile-hints';
+import { RailBookmark } from './record-card-footer';
 import { libraryEntries, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
 import { characterWords, glyphUsage, glyphParentCharacters, glyphParentCharactersGSource, glyphParentComponents, radicalParentCharacters, hasDeclaredRadical } from '@/lib/glyph-usage';
 import { idiomsForCharacter, loadIdioms } from '@/lib/idioms';
@@ -248,6 +250,7 @@ export function CharacterIdiomsSection({ entry }: { entry: LibraryEntry }) {
 /** Shared character/word examples: exact whole written-form containment only,
  * never a semantic association or a match against individual characters of a word. */
 export function WrittenFormIdiomsSection({ entry }: { entry: { id: string; hanzi: string; script?: string | undefined } }) {
+  const { saved, toggleSaved } = useWorkspace();
   const [idioms, setIdioms] = useState<Word[] | null>(null);
   useEffect(() => {
     let cancelled = false;
@@ -263,7 +266,8 @@ export function WrittenFormIdiomsSection({ entry }: { entry: { id: string; hanzi
         const showTrad = entry.script === 'Traditional' && Boolean(idiom.idiomMeta?.traditional?.includes(entry.hanzi));
         const display = showTrad ? (idiom.idiomMeta?.traditional ?? idiom.hanzi) : idiom.hanzi;
         return <div className="glyph-usage-example glyph-parent-card detail-sentence-card" key={idiom.id}>
-          <ExampleCardMeta identity={<UsageLabel rank={idiom.idiomMeta?.rank ?? null} scale="idiom" compact title={`How often ${idiom.hanzi} appears in the THUOCL chengyu corpus.`}/>}/>
+          <RailBookmark className="small-card-bookmark" hanzi={display} recordId={idiom.id} bookmarked={saved.includes(idiom.id)} onBookmark={() => toggleSaved(idiom.id)}/>
+          <ExampleCardMeta identity={<UsageLabel rank={idiom.idiomMeta?.rank ?? null} scale="idiom" compact title={`How often ${idiom.hanzi} appears in the THUOCL chengyu corpus.`}/>} link={<Link to="/vocabulary" search={{ tab: 'idiom', word: idiom.id, ...(showTrad ? { form: 'traditional' as const } : {}) }} resetScroll={false} className="detail-arrow-link small-card-target" title={openDetailsHint(display, 'word')} aria-label={openDetailsHint(display, 'word')}><ChevronRight aria-hidden="true"/></Link>}/>
           <SentenceExample
             smallCard
             smallCardLayout="side"
