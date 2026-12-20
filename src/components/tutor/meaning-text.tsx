@@ -156,8 +156,8 @@ export function MeaningText({ text, hideHanzi = false, sentence = false, qualifi
     // Recorded pronunciation notes keep their separate audio-capable presentation.
     // Categories inside an explanatory outer bracket never escape that context.
     const pronunciation = !sentence && qualifierPills && segment.reason !== 'unbalanced parentheses' ? pronunciationNote(part) : null;
-    const qualifier = !sentence && qualifierPills
-      ? pronunciation ?? (segment.style === 'pill' ? part.slice(1, -1).trim() : null)
+    const qualifier = qualifierPills && (!sentence || segment.reason === 'literal or figurative gloss label')
+      ? pronunciation ?? (segment.style === 'pill' ? (segment.parenthesized ? part.slice(1, -1) : part).trim() : null)
       : null;
     const regional = qualifier !== null && /^Taiwan(?:\s|$)/i.test(qualifier);
     const cantonese = qualifier !== null && isCantoneseUsage(qualifier);

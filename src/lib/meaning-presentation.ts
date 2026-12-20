@@ -90,6 +90,20 @@ export function meaningSegments(text: string, sentence = false): MeaningSegment[
     let offset = start;
     for (const piece of value.split(/([;；·\n])/)) {
       if (!piece) continue;
+      // Explicit literal/figurative gloss prefixes are labels, including idiom
+      // sentence-style cards. Keep whitespace and source offsets verbatim.
+      const prefix = /^(\s*)(lit\.|fig\.)(?=\s|$)/i.exec(piece);
+      if (prefix) {
+        const leading = prefix[1] ?? '';
+        const label = prefix[2] ?? '';
+        if (leading) segments.push({ text: leading, start: offset, end: offset + leading.length, style: 'text', reason: 'translation text', parenthesized: false });
+        const labelStart = offset + leading.length;
+        segments.push({ text: label, start: labelStart, end: labelStart + label.length, style: 'pill', reason: 'literal or figurative gloss label', parenthesized: false });
+        const rest = piece.slice(leading.length + label.length);
+        if (rest) segments.push({ text: rest, start: labelStart + label.length, end: offset + piece.length, style: 'text', reason: 'translation text', parenthesized: false });
+        offset += piece.length;
+        continue;
+      }
       const prose = !sentence && isMeaningDescription(piece);
       segments.push({
         text: piece,

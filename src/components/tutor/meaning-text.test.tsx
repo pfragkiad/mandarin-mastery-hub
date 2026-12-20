@@ -38,6 +38,20 @@ describe('hint translation duplicate pronunciation', () => {
 });
 
 describe("shared meaning renderer", () => {
+  it('uses shared pills for explicit idiom literal and figurative prefixes, including sentence cards', () => {
+    const text = "lit. to have a target in mind when shooting one's arrows; fig. to have a clear objective";
+    for (const sentence of [false, true]) {
+      const html = renderToStaticMarkup(<MeaningText text={text} sentence={sentence}/>);
+      expect(html.match(/translation-qualifier/g)).toHaveLength(2);
+      expect(html).toContain('>lit.</span> to have a target in mind when shooting one&#x27;s arrows; ');
+      expect(html).toContain('>fig.</span> to have a clear objective');
+    }
+  });
+
+  it('does not label literal or figurative words inside ordinary prose', () => {
+    expect(renderToStaticMarkup(<MeaningText text="a fig. tree; literally a target" sentence/>)).not.toContain('translation-qualifier');
+  });
+
   it("pills an embedded possessive category without a source-reviewed-label gate", () => {
     const html = renderToStaticMarkup(<MeaningText text="of; ~'s (possessive particle)" />);
     expect(html).toContain("translation-qualifier");
