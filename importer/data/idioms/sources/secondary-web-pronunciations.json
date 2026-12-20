@@ -1,0 +1,1373 @@
+{
+  "schemaVersion": 1,
+  "method": "Targeted public dictionary browsing; short pronunciation fields only, not a raw HTML snapshot.",
+  "queried": [
+    {
+      "id": "idiom-207",
+      "word": "率先垂范"
+    },
+    {
+      "id": "idiom-354",
+      "word": "重建家园"
+    },
+    {
+      "id": "idiom-722",
+      "word": "令人咋舌"
+    },
+    {
+      "id": "idiom-804",
+      "word": "舆论哗然"
+    },
+    {
+      "id": "idiom-807",
+      "word": "气势磅礴"
+    },
+    {
+      "id": "idiom-848",
+      "word": "铺平道路"
+    },
+    {
+      "id": "idiom-925",
+      "word": "还本付息"
+    },
+    {
+      "id": "idiom-1113",
+      "word": "从容应对"
+    },
+    {
+      "id": "idiom-1150",
+      "word": "一哄而上"
+    },
+    {
+      "id": "idiom-1392",
+      "word": "传为佳话"
+    },
+    {
+      "id": "idiom-1459",
+      "word": "长足进展"
+    },
+    {
+      "id": "idiom-1750",
+      "word": "大气磅礴"
+    },
+    {
+      "id": "idiom-1884",
+      "word": "取之不尽"
+    },
+    {
+      "id": "idiom-2082",
+      "word": "分内之事"
+    },
+    {
+      "id": "idiom-2608",
+      "word": "吹拉弹唱"
+    },
+    {
+      "id": "idiom-2629",
+      "word": "大喝一声"
+    },
+    {
+      "id": "idiom-2694",
+      "word": "为非作恶"
+    },
+    {
+      "id": "idiom-2733",
+      "word": "为期不远"
+    },
+    {
+      "id": "idiom-2804",
+      "word": "振兴中华"
+    },
+    {
+      "id": "idiom-2974",
+      "word": "天下兴亡"
+    },
+    {
+      "id": "idiom-3032",
+      "word": "传为美谈"
+    },
+    {
+      "id": "idiom-3036",
+      "word": "为国为民"
+    },
+    {
+      "id": "idiom-3314",
+      "word": "不徇私情"
+    },
+    {
+      "id": "idiom-3706",
+      "word": "丈二和尚摸不着头脑"
+    },
+    {
+      "id": "idiom-3732",
+      "word": "分外妖娆"
+    },
+    {
+      "id": "idiom-3761",
+      "word": "塞上江南"
+    },
+    {
+      "id": "idiom-3788",
+      "word": "国难当头"
+    },
+    {
+      "id": "idiom-3837",
+      "word": "笼络人心"
+    },
+    {
+      "id": "idiom-3846",
+      "word": "野火烧不尽"
+    },
+    {
+      "id": "idiom-3941",
+      "word": "无立足之地"
+    },
+    {
+      "id": "idiom-4018",
+      "word": "以天下为己任"
+    },
+    {
+      "id": "idiom-4051",
+      "word": "差之毫厘"
+    },
+    {
+      "id": "idiom-4087",
+      "word": "繁荣兴旺"
+    },
+    {
+      "id": "idiom-4157",
+      "word": "鼓乐齐鸣"
+    },
+    {
+      "id": "idiom-4169",
+      "word": "身体发肤"
+    },
+    {
+      "id": "idiom-4336",
+      "word": "互为表里"
+    },
+    {
+      "id": "idiom-4459",
+      "word": "前不着村后不着店"
+    },
+    {
+      "id": "idiom-4631",
+      "word": "大事化小小事化了"
+    },
+    {
+      "id": "idiom-4637",
+      "word": "旧话重提"
+    },
+    {
+      "id": "idiom-4723",
+      "word": "取之不尽用之不竭"
+    },
+    {
+      "id": "idiom-4823",
+      "word": "鹤发童颜"
+    },
+    {
+      "id": "idiom-4887",
+      "word": "以人为镜"
+    },
+    {
+      "id": "idiom-4935",
+      "word": "春蚕到死丝方尽"
+    },
+    {
+      "id": "idiom-5030",
+      "word": "惊天地泣鬼神"
+    },
+    {
+      "id": "idiom-5038",
+      "word": "种豆得豆"
+    },
+    {
+      "id": "idiom-5041",
+      "word": "满天星斗"
+    },
+    {
+      "id": "idiom-5048",
+      "word": "长江七号"
+    },
+    {
+      "id": "idiom-5049",
+      "word": "民为邦本"
+    },
+    {
+      "id": "idiom-5084",
+      "word": "大有所为"
+    },
+    {
+      "id": "idiom-5158",
+      "word": "身单力薄"
+    },
+    {
+      "id": "idiom-5187",
+      "word": "各取所长"
+    },
+    {
+      "id": "idiom-5227",
+      "word": "贫困潦倒"
+    },
+    {
+      "id": "idiom-5268",
+      "word": "墨迹未干"
+    },
+    {
+      "id": "idiom-5459",
+      "word": "六畜兴旺"
+    },
+    {
+      "id": "idiom-5485",
+      "word": "君子好逑"
+    },
+    {
+      "id": "idiom-5642",
+      "word": "一着不慎"
+    },
+    {
+      "id": "idiom-5730",
+      "word": "击中要害"
+    },
+    {
+      "id": "idiom-5777",
+      "word": "反攻倒算"
+    },
+    {
+      "id": "idiom-5781",
+      "word": "故技重演"
+    },
+    {
+      "id": "idiom-5798",
+      "word": "鲜克有终"
+    },
+    {
+      "id": "idiom-5812",
+      "word": "我为鱼肉"
+    },
+    {
+      "id": "idiom-5824",
+      "word": "哭天喊地"
+    },
+    {
+      "id": "idiom-5830",
+      "word": "翩翩少年"
+    },
+    {
+      "id": "idiom-5933",
+      "word": "翻手为云覆手为雨"
+    },
+    {
+      "id": "idiom-5969",
+      "word": "遗老遗少"
+    },
+    {
+      "id": "idiom-5986",
+      "word": "扼腕长叹"
+    },
+    {
+      "id": "idiom-5992",
+      "word": "浓妆淡抹"
+    },
+    {
+      "id": "idiom-6004",
+      "word": "须发皆白"
+    },
+    {
+      "id": "idiom-6014",
+      "word": "竭尽心力"
+    },
+    {
+      "id": "idiom-6024",
+      "word": "翻手为云"
+    },
+    {
+      "id": "idiom-6035",
+      "word": "干打雷不下雨"
+    },
+    {
+      "id": "idiom-6069",
+      "word": "黄发垂髫"
+    },
+    {
+      "id": "idiom-6077",
+      "word": "人为刀俎"
+    },
+    {
+      "id": "idiom-6084",
+      "word": "气数已尽"
+    },
+    {
+      "id": "idiom-6116",
+      "word": "儿女亲家"
+    },
+    {
+      "id": "idiom-6173",
+      "word": "帝王将相"
+    },
+    {
+      "id": "idiom-6204",
+      "word": "宁为玉碎"
+    },
+    {
+      "id": "idiom-6236",
+      "word": "砍瓜切菜"
+    },
+    {
+      "id": "idiom-6258",
+      "word": "一块石头落地"
+    },
+    {
+      "id": "idiom-6262",
+      "word": "薄情寡义"
+    },
+    {
+      "id": "idiom-6313",
+      "word": "一天一地"
+    },
+    {
+      "id": "idiom-6388",
+      "word": "一朝权在手"
+    },
+    {
+      "id": "idiom-6393",
+      "word": "宁折不弯"
+    },
+    {
+      "id": "idiom-6416",
+      "word": "大将风度"
+    },
+    {
+      "id": "idiom-6417",
+      "word": "鞠躬尽瘁死而后已"
+    },
+    {
+      "id": "idiom-6468",
+      "word": "视为儿戏"
+    },
+    {
+      "id": "idiom-6584",
+      "word": "盘古开天地"
+    },
+    {
+      "id": "idiom-6617",
+      "word": "不为瓦全"
+    },
+    {
+      "id": "idiom-6661",
+      "word": "传为笑谈"
+    },
+    {
+      "id": "idiom-6703",
+      "word": "逞强好胜"
+    },
+    {
+      "id": "idiom-6706",
+      "word": "纯属骗局"
+    },
+    {
+      "id": "idiom-6707",
+      "word": "以人为鉴"
+    },
+    {
+      "id": "idiom-6716",
+      "word": "子为父隐"
+    },
+    {
+      "id": "idiom-6759",
+      "word": "敏而好学"
+    },
+    {
+      "id": "idiom-6775",
+      "word": "奉为至宝"
+    },
+    {
+      "id": "idiom-6777",
+      "word": "不相为谋"
+    },
+    {
+      "id": "idiom-6788",
+      "word": "多不胜数"
+    },
+    {
+      "id": "idiom-6793",
+      "word": "父为子隐"
+    },
+    {
+      "id": "idiom-6815",
+      "word": "置之死地"
+    },
+    {
+      "id": "idiom-6862",
+      "word": "调和阴阳"
+    },
+    {
+      "id": "idiom-6905",
+      "word": "天知地知你知我知"
+    },
+    {
+      "id": "idiom-6959",
+      "word": "煞费心机"
+    },
+    {
+      "id": "idiom-6977",
+      "word": "以古为镜"
+    },
+    {
+      "id": "idiom-6979",
+      "word": "引以为耻"
+    },
+    {
+      "id": "idiom-6982",
+      "word": "称心满意"
+    },
+    {
+      "id": "idiom-6985",
+      "word": "天时不如地利"
+    },
+    {
+      "id": "idiom-7002",
+      "word": "上知天文下知地理"
+    },
+    {
+      "id": "idiom-7009",
+      "word": "本小利薄"
+    },
+    {
+      "id": "idiom-7024",
+      "word": "地利不如人和"
+    },
+    {
+      "id": "idiom-7026",
+      "word": "深恶痛疾"
+    },
+    {
+      "id": "idiom-7070",
+      "word": "水过地皮湿"
+    },
+    {
+      "id": "idiom-7094",
+      "word": "法不阿贵"
+    },
+    {
+      "id": "idiom-7168",
+      "word": "以守为攻"
+    },
+    {
+      "id": "idiom-7179",
+      "word": "万里长征"
+    },
+    {
+      "id": "idiom-7202",
+      "word": "曲不离口"
+    },
+    {
+      "id": "idiom-7233",
+      "word": "一日三省"
+    },
+    {
+      "id": "idiom-7291",
+      "word": "予取予夺"
+    },
+    {
+      "id": "idiom-7418",
+      "word": "钻心刺骨"
+    },
+    {
+      "id": "idiom-7428",
+      "word": "谓予不信"
+    },
+    {
+      "id": "idiom-7432",
+      "word": "舍身为国"
+    },
+    {
+      "id": "idiom-7463",
+      "word": "知无不言言无不尽"
+    },
+    {
+      "id": "idiom-7480",
+      "word": "国家兴亡匹夫有责"
+    },
+    {
+      "id": "idiom-7521",
+      "word": "天下兴亡匹夫有责"
+    },
+    {
+      "id": "idiom-7545",
+      "word": "喟然长叹"
+    },
+    {
+      "id": "idiom-7554",
+      "word": "卖文为生"
+    },
+    {
+      "id": "idiom-7565",
+      "word": "威风扫地"
+    },
+    {
+      "id": "idiom-7574",
+      "word": "形只影单"
+    },
+    {
+      "id": "idiom-7606",
+      "word": "蜀中无大将"
+    },
+    {
+      "id": "idiom-7623",
+      "word": "以古为鉴"
+    },
+    {
+      "id": "idiom-7660",
+      "word": "未为不可"
+    },
+    {
+      "id": "idiom-7678",
+      "word": "行不更名"
+    },
+    {
+      "id": "idiom-7723",
+      "word": "好学深思"
+    },
+    {
+      "id": "idiom-7748",
+      "word": "一言中的"
+    },
+    {
+      "id": "idiom-7750",
+      "word": "失败为成功之母"
+    },
+    {
+      "id": "idiom-7801",
+      "word": "兴国安邦"
+    },
+    {
+      "id": "idiom-7828",
+      "word": "求过于供"
+    },
+    {
+      "id": "idiom-7829",
+      "word": "青灯古佛"
+    },
+    {
+      "id": "idiom-7835",
+      "word": "薄技在身"
+    },
+    {
+      "id": "idiom-7837",
+      "word": "上不着天"
+    },
+    {
+      "id": "idiom-7843",
+      "word": "不差上下"
+    },
+    {
+      "id": "idiom-7847",
+      "word": "有福同享有难同当"
+    },
+    {
+      "id": "idiom-7854",
+      "word": "草率从事"
+    },
+    {
+      "id": "idiom-7862",
+      "word": "好骑者堕"
+    },
+    {
+      "id": "idiom-7884",
+      "word": "仇人相见分外眼红"
+    },
+    {
+      "id": "idiom-7896",
+      "word": "手脚干净"
+    },
+    {
+      "id": "idiom-7898",
+      "word": "大肆铺张"
+    },
+    {
+      "id": "idiom-7901",
+      "word": "曲意迎合"
+    },
+    {
+      "id": "idiom-7905",
+      "word": "洒扫应对"
+    },
+    {
+      "id": "idiom-7914",
+      "word": "天堂地狱"
+    },
+    {
+      "id": "idiom-7918",
+      "word": "一着不慎满盘皆输"
+    },
+    {
+      "id": "idiom-7920",
+      "word": "鲁难未已"
+    },
+    {
+      "id": "idiom-7967",
+      "word": "人不为己天诛地灭"
+    },
+    {
+      "id": "idiom-7968",
+      "word": "大地春回"
+    },
+    {
+      "id": "idiom-7972",
+      "word": "宁为玉碎不为瓦全"
+    },
+    {
+      "id": "idiom-8011",
+      "word": "举措失当"
+    },
+    {
+      "id": "idiom-8016",
+      "word": "不贪为宝"
+    },
+    {
+      "id": "idiom-8064",
+      "word": "精诚所至金石为开"
+    },
+    {
+      "id": "idiom-8090",
+      "word": "严于律已"
+    },
+    {
+      "id": "idiom-8114",
+      "word": "千年万载"
+    },
+    {
+      "id": "idiom-8121",
+      "word": "味如嚼蜡"
+    },
+    {
+      "id": "idiom-8157",
+      "word": "竭忠尽智"
+    },
+    {
+      "id": "idiom-8166",
+      "word": "万应灵药"
+    },
+    {
+      "id": "idiom-8176",
+      "word": "山鸣谷应"
+    },
+    {
+      "id": "idiom-8194",
+      "word": "前人种树后人乘凉"
+    },
+    {
+      "id": "idiom-8215",
+      "word": "叨陪末座"
+    },
+    {
+      "id": "idiom-8220",
+      "word": "万古长存"
+    },
+    {
+      "id": "idiom-8304",
+      "word": "饮马长江"
+    },
+    {
+      "id": "idiom-8310",
+      "word": "穷形尽相"
+    },
+    {
+      "id": "idiom-8366",
+      "word": "放下屠刀立地成佛"
+    },
+    {
+      "id": "idiom-8380",
+      "word": "如临深渊如履薄冰"
+    },
+    {
+      "id": "idiom-8398",
+      "word": "北门锁钥"
+    },
+    {
+      "id": "idiom-8409",
+      "word": "袅袅娜娜"
+    },
+    {
+      "id": "idiom-8438",
+      "word": "非分之财"
+    },
+    {
+      "id": "idiom-8453",
+      "word": "差之毫厘谬以千里"
+    },
+    {
+      "id": "idiom-8462",
+      "word": "一文钱难倒英雄汉"
+    },
+    {
+      "id": "idiom-8480",
+      "word": "患难相恤"
+    },
+    {
+      "id": "idiom-8497",
+      "word": "依法炮制"
+    }
+  ],
+  "readings": [
+    {
+      "word": "气势磅礴",
+      "url": "https://zdic.net/hans/%E6%B0%94%E5%8A%BF%E7%A3%85%E7%A4%B4",
+      "pinyin": "qì shì pāng bó",
+      "bopomofo": "ㄑㄧˋ ㄕˋ ㄆㄤ ㄅㄛˊ",
+      "available": true
+    },
+    {
+      "word": "从容应对",
+      "url": "https://zdic.net/hans/%E4%BB%8E%E5%AE%B9%E5%BA%94%E5%AF%B9",
+      "pinyin": "cóng róng yìng duì",
+      "bopomofo": "ㄘㄨㄥˊ ㄖㄨㄥˊ ㄧㄥˋ ㄉㄨㄟˋ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "一哄而上",
+      "url": "https://zdic.net/hans/%E4%B8%80%E5%93%84%E8%80%8C%E4%B8%8A",
+      "pinyin": "yì hōng ér shàng",
+      "bopomofo": "ㄧˊ ㄏㄨㄥˋ ㄦˊ ㄕㄤˋ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "吹拉弹唱",
+      "url": "https://zdic.net/hans/%E5%90%B9%E6%8B%89%E5%BC%B9%E5%94%B1",
+      "pinyin": "chuī lā tán chàng",
+      "bopomofo": "ㄔㄨㄟ ㄌㄚ ㄊㄢˊ ㄔㄤˋ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "舆论哗然",
+      "url": "https://zdic.net/hans/%E8%88%86%E8%AE%BA%E5%93%97%E7%84%B6",
+      "pinyin": "yú lùn huá rán",
+      "bopomofo": "ㄩˊ ㄌㄨㄣˋ ㄏㄨㄚˊ ㄖㄢˊ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "气势磅礴",
+      "url": "https://zdic.net/hans/%E6%B0%94%E5%8A%BF%E7%A3%85%E7%A4%B4",
+      "pinyin": "qì shì páng bó",
+      "bopomofo": "ㄑㄧˋ ㄕˋ ㄆㄤˊ ㄅㄛˊ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "传为佳话",
+      "url": "https://zdic.net/hans/%E4%BC%A0%E4%B8%BA%E4%BD%B3%E8%AF%9D",
+      "pinyin": "chuán wéi jiā huà",
+      "bopomofo": "ㄔㄨㄢˊ ㄨㄟˊ ㄐㄧㄚ ㄏㄨㄚˋ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "大气磅礴",
+      "url": "https://zdic.net/hans/%E5%A4%A7%E6%B0%94%E7%A3%85%E7%A4%B4",
+      "pinyin": "dà qì páng bó",
+      "bopomofo": "ㄉㄚˋ ㄑㄧˋ ㄆㄤˊ ㄅㄛˊ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "分内之事",
+      "url": "https://zdic.net/hans/%E5%88%86%E5%86%85%E4%B9%8B%E4%BA%8B",
+      "pinyin": "fèn nèi zhī shì",
+      "bopomofo": "ㄈㄣˋ ㄣㄚˋ ㄓ ㄕˋ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "为期不远",
+      "url": "https://zdic.net/hans/%E4%B8%BA%E6%9C%9F%E4%B8%8D%E8%BF%9C",
+      "pinyin": "wéi qī bù yuǎn",
+      "bopomofo": "ㄨㄟˊ ㄑㄧ ㄅㄨˋ ㄩㄢˇ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "不徇私情",
+      "url": "https://zdic.net/hans/%E4%B8%8D%E5%BE%87%E7%A7%81%E6%83%85",
+      "pinyin": "bù xùn sī qíng",
+      "bopomofo": "ㄅㄨˋ ㄒㄩㄣˋ ㄙ ㄑㄧㄥˊ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "为国为民",
+      "url": "https://zdic.net/hans/%E4%B8%BA%E5%9B%BD%E4%B8%BA%E6%B0%91",
+      "pinyin": "wéi guó wéi mín",
+      "bopomofo": "ㄨㄟˋ ㄍㄨㄛˊ ㄨㄟˋ ㄇㄧㄣˊ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "塞上江南",
+      "url": "https://zdic.net/hans/%E5%A1%9E%E4%B8%8A%E6%B1%9F%E5%8D%97",
+      "pinyin": "sāi shàng jiāng nán",
+      "bopomofo": "ㄙㄞ ㄕㄤˋ ㄐㄧㄤ ㄋㄢˊ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "以天下为己任",
+      "url": "https://zdic.net/hans/%E4%BB%A5%E5%A4%A9%E4%B8%8B%E4%B8%BA%E5%B7%B1%E4%BB%BB",
+      "pinyin": "yǐ tiān xià wéi jǐ rèn",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "繁荣兴旺",
+      "url": "https://zdic.net/hans/%E7%B9%81%E8%8D%A3%E5%85%B4%E6%97%BA",
+      "pinyin": "fán róng xīng wàng",
+      "bopomofo": "ㄈㄢˊ ㄖㄨㄥˊ ㄒㄧㄥ ㄨㄤˋ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "身体发肤",
+      "url": "https://zdic.net/hans/%E8%BA%AB%E4%BD%93%E5%8F%91%E8%82%A4",
+      "pinyin": "shēn tǐ fà fū",
+      "bopomofo": "ㄕㄣ ㄊㄧˇ ㄈㄚˋ ㄈㄨ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "互为表里",
+      "url": "https://zdic.net/hans/%E4%BA%92%E4%B8%BA%E8%A1%A8%E9%87%8C",
+      "pinyin": "hù wéi biǎo lǐ",
+      "bopomofo": "ㄏㄨˋ ㄨㄟˊ ㄅㄧㄠˇ ㄌㄧˇ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "鼓乐齐鸣",
+      "url": "https://zdic.net/hans/%E9%BC%93%E4%B9%90%E9%BD%90%E9%B8%A3",
+      "pinyin": "gǔ yuè qí míng",
+      "bopomofo": "ㄍㄨˇ ㄩㄝˋ ㄑㄧˊ ㄇㄧㄥˊ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "旧话重提",
+      "url": "https://zdic.net/hans/%E6%97%A7%E8%AF%9D%E9%87%8D%E6%8F%90",
+      "pinyin": "jiù huà chóng tí",
+      "bopomofo": "ㄐㄧㄡˋ ㄏㄨㄚˋ ㄔㄨㄥˊ ㄊㄧˊ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "春蚕到死丝方尽",
+      "url": "https://zdic.net/hans/%E6%98%A5%E8%9A%95%E5%88%B0%E6%AD%BB%E4%B8%9D%E6%96%B9%E5%B0%BD",
+      "pinyin": "chūn cán dào sǐ sī fāng jìn",
+      "bopomofo": "ㄔㄨㄣ ㄘㄢˊ ㄉㄠˋ ㄙˇ ㄙ ㄈㄤ ㄐㄧㄣˋ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "鹤发童颜",
+      "url": "https://zdic.net/hans/%E9%B9%A4%E5%8F%91%E7%AB%A5%E9%A2%9C",
+      "pinyin": "hè fǎ tóng yán",
+      "bopomofo": "ㄏㄜˋ ㄈㄚˇ ㄊㄨㄥˊ ㄧㄢˊ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "贫困潦倒",
+      "url": "https://zdic.net/hans/%E8%B4%AB%E5%9B%B0%E6%BD%A6%E5%80%92",
+      "pinyin": "pín kùn liáo dǎo",
+      "bopomofo": "ㄆㄧㄣˊ ㄎㄨㄣˋ ㄌㄧㄠˊ ㄉㄠˇ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "各取所长",
+      "url": "https://zdic.net/hans/%E5%90%84%E5%8F%96%E6%89%80%E9%95%BF",
+      "pinyin": "gè qǔ suǒ cháng",
+      "bopomofo": "ㄍㄜˋ ㄑㄩˇ ㄙㄨㄛˇ ㄔㄤˊ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "墨迹未干",
+      "url": "https://zdic.net/hans/%E5%A2%A8%E8%BF%B9%E6%9C%AA%E5%B9%B2",
+      "pinyin": "mò jì wèi gān",
+      "bopomofo": "ㄇㄛˋ ㄐㄧˋ ㄨㄟˋ ㄍㄢ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "君子好逑",
+      "url": "https://zdic.net/hans/%E5%90%9B%E5%AD%90%E5%A5%BD%E9%80%91",
+      "pinyin": "jūn zǐ hǎo qiú",
+      "bopomofo": "ㄐㄩㄣ ㄗˇ ㄏㄠˇ ㄑㄧㄡˊ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "六畜兴旺",
+      "url": "https://zdic.net/hans/%E5%85%AD%E7%95%9C%E5%85%B4%E6%97%BA",
+      "pinyin": "liù chù xīng wàng",
+      "bopomofo": "ㄌㄧㄨˋ ㄔㄨˋ ㄒㄧㄥ ㄨㄤˋ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "反攻倒算",
+      "url": "https://zdic.net/hans/%E5%8F%8D%E6%94%BB%E5%80%92%E7%AE%97",
+      "pinyin": "fǎn gōng dào suàn",
+      "bopomofo": "ㄈㄢˇ ㄍㄨㄥ ㄉㄠˋ ㄙㄨㄢˋ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "故技重演",
+      "url": "https://zdic.net/hans/%E6%95%85%E6%8A%80%E9%87%8D%E6%BC%94",
+      "pinyin": "gù jì chóng yǎn",
+      "bopomofo": "ㄍㄨˋ ㄐㄧˋ ㄔㄨㄥˊ ㄧㄢˇ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "翩翩少年",
+      "url": "https://zdic.net/hans/%E7%BF%A9%E7%BF%A9%E5%B0%91%E5%B9%B4",
+      "pinyin": "piān piān shào nián",
+      "bopomofo": "ㄆㄧㄢ ㄆㄧㄢ ㄕㄠˋ ㄋㄧㄢˊ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "遗老遗少",
+      "url": "https://zdic.net/hans/%E9%81%97%E8%80%81%E9%81%97%E5%B0%91",
+      "pinyin": "yí lǎo yí shǎo",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "黄发垂髫",
+      "url": "https://zdic.net/hans/%E9%BB%84%E5%8F%91%E5%9E%82%E9%AB%AB",
+      "pinyin": "huáng fà chuí tiáo",
+      "bopomofo": "ㄏㄨㄤˊ ㄈㄚˋ ㄔㄨㄟˊ ㄊㄧㄠˊ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "竭尽心力",
+      "url": "https://zdic.net/hans/%E7%AB%AD%E5%B0%BD%E5%BF%83%E5%8A%9B",
+      "pinyin": "jié jìn xīn lì",
+      "bopomofo": "ㄐㄧㄝ ˊ ㄐㄧㄣˋ ㄒㄧㄣ ㄌㄧˋ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "帝王将相",
+      "url": "https://zdic.net/hans/%E5%B8%9D%E7%8E%8B%E5%B0%86%E7%9B%B8",
+      "pinyin": "dì wáng jiòn xiàng",
+      "bopomofo": "ㄉㄧˋ ㄨㄤˊ ㄐㄧㄤˋ ㄒㄧㄤˋ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "儿女亲家",
+      "url": "https://zdic.net/hans/%E5%84%BF%E5%A5%B3%E4%BA%B2%E5%AE%B6",
+      "pinyin": "ér nǚ qìng jiā",
+      "bopomofo": "ㄦˊ ㄋㄩˇ ㄑㄧㄥˋ ㄐㄧㄚ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "一块石头落地",
+      "url": "https://zdic.net/hans/%E4%B8%80%E5%9D%97%E7%9F%B3%E5%A4%B4%E8%90%BD%E5%9C%B0",
+      "pinyin": "yī kuài shí tóu luò dì",
+      "bopomofo": "ㄧˊ ㄎㄨㄞˋ ㄕˊ ㄊㄡ ㄌㄨㄛˋ ㄉㄧˋ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "宁折不弯",
+      "url": "https://zdic.net/hans/%E5%AE%81%E6%8A%98%E4%B8%8D%E5%BC%AF",
+      "pinyin": "nìng zhé bù wān",
+      "bopomofo": "ㄋㄧㄥˊ ㄕㄜˊ ㄅㄨˋ ㄨㄢ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "一天一地",
+      "url": "https://zdic.net/hans/%E4%B8%80%E5%A4%A9%E4%B8%80%E5%9C%B0",
+      "pinyin": "yī tiān yī dì",
+      "bopomofo": "ㄧˋ ㄊㄧㄢ ㄧ ㄉㄧˋ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "视为儿戏",
+      "url": "https://zdic.net/hans/%E8%A7%86%E4%B8%BA%E5%84%BF%E6%88%8F",
+      "pinyin": "shì wéi ér xì",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "奉为至宝",
+      "url": "https://zdic.net/hans/%E5%A5%89%E4%B8%BA%E8%87%B3%E5%AE%9D",
+      "pinyin": "fèng wéi zhì bǎo",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "敏而好学",
+      "url": "https://zdic.net/hans/%E6%95%8F%E8%80%8C%E5%A5%BD%E5%AD%A6",
+      "pinyin": "mǐn ér hào xué",
+      "bopomofo": "ㄇㄧㄣˇ ㄦˊ ㄏㄠˋ ㄒㄩㄝˊ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "子为父隐",
+      "url": "https://zdic.net/hans/%E5%AD%90%E4%B8%BA%E7%88%B6%E9%9A%90",
+      "pinyin": "zǐ wéi fù yǐn",
+      "bopomofo": "ㄗˇ ㄨㄟˊ ㄈㄨˋ ㄧㄣˇ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "调和阴阳",
+      "url": "https://zdic.net/hans/%E8%B0%83%E5%92%8C%E9%98%B4%E9%98%B3",
+      "pinyin": "tiáo hé yīn yáng",
+      "bopomofo": "ㄊㄧㄠˊ ㄏㄜˊ ㄧㄣ ㄧㄤˊ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "引以为耻",
+      "url": "https://zdic.net/hans/%E5%BC%95%E4%BB%A5%E4%B8%BA%E8%80%BB",
+      "pinyin": "yǐn yǐ wéi chǐ",
+      "bopomofo": "ㄧㄣˇ ㄧˇ ㄨㄟˊ ㄔˇ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "称心满意",
+      "url": "https://zdic.net/hans/%E7%A7%B0%E5%BF%83%E6%BB%A1%E6%84%8F",
+      "pinyin": "chèn xīn mǎn yì",
+      "bopomofo": "ㄔㄣˋ ㄒㄧㄣ ㄇㄢˇ ㄧˋ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "一日三省",
+      "url": "https://zdic.net/hans/%E4%B8%80%E6%97%A5%E4%B8%89%E7%9C%81",
+      "pinyin": "yī rì sān xǐng",
+      "bopomofo": "ㄧ ㄖㄧˋ ㄙㄢ ㄒㄧㄥˇ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "曲不离口",
+      "url": "https://zdic.net/hans/%E6%9B%B2%E4%B8%8D%E7%A6%BB%E5%8F%A3",
+      "pinyin": "qǔ bù lí kǒu",
+      "bopomofo": "ㄑㄩˇ ㄅㄨˋ ㄌㄧˊ ㄎㄡˇ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "万里长征",
+      "url": "https://zdic.net/hans/%E4%B8%87%E9%87%8C%E9%95%BF%E5%BE%81",
+      "pinyin": "wàn lǐ cháng zhēng",
+      "bopomofo": "ㄨㄢˋ ㄌㄧˇ ㄔㄤˊ ㄓㄥ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "钻心刺骨",
+      "url": "https://zdic.net/hans/%E9%92%BB%E5%BF%83%E5%88%BA%E9%AA%A8",
+      "pinyin": "zuàn xīn cì gǔ",
+      "bopomofo": "ㄗㄨㄢ ㄒㄧㄣ ㄘˋ ㄍㄨˇ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "喟然长叹",
+      "url": "https://zdic.net/hans/%E5%96%9F%E7%84%B6%E9%95%BF%E5%8F%B9",
+      "pinyin": "kuì rán cháng tàn",
+      "bopomofo": "ㄎㄨㄟˋ ㄖㄢˊ ㄔㄤˊ ㄊㄢˋ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "威风扫地",
+      "url": "https://zdic.net/hans/%E5%A8%81%E9%A3%8E%E6%89%AB%E5%9C%B0",
+      "pinyin": "wēi fēng sǎo dì",
+      "bopomofo": "ㄨㄟ ㄈㄥ ㄙㄠˇ ㄉㄧˋ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "形只影单",
+      "url": "https://zdic.net/hans/%E5%BD%A2%E5%8F%AA%E5%BD%B1%E5%8D%95",
+      "pinyin": "xíng zhī yǐng dān",
+      "bopomofo": "ㄒㄧㄥˊ ㄓ ㄧㄥˇ ㄉㄢ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "以古为鉴",
+      "url": "https://zdic.net/hans/%E4%BB%A5%E5%8F%A4%E4%B8%BA%E9%89%B4",
+      "pinyin": "yǐ gǔ wéi jiàn yǐ gǔ wéi jìng",
+      "bopomofo": "ㄧˇ ㄍㄨˇ ㄨㄟˊ ㄐㄧㄢˋ ㄧˇ ㄍㄨˇ ㄨㄟˊ ㄐㄧㄥˋ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "未为不可",
+      "url": "https://zdic.net/hans/%E6%9C%AA%E4%B8%BA%E4%B8%8D%E5%8F%AF",
+      "pinyin": "wèi wéi bú kě",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "失败为成功之母",
+      "url": "https://zdic.net/hans/%E5%A4%B1%E8%B4%A5%E4%B8%BA%E6%88%90%E5%8A%9F%E4%B9%8B%E6%AF%8D",
+      "pinyin": "shī bài wéi chéng gōng zhī m",
+      "bopomofo": "ㄕ ㄅㄞˋ ㄨㄟˊ ㄔㄥˊ ㄍㄨㄥ ㄓ ㄇㄨˇ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "求过于供",
+      "url": "https://zdic.net/hans/%E6%B1%82%E8%BF%87%E4%BA%8E%E4%BE%9B",
+      "pinyin": "qiú guò yú gòng",
+      "bopomofo": "ㄑㄧㄡˊ ㄍㄨㄛˋ ㄩˊ ㄍㄨㄥˋ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "不差上下",
+      "url": "https://zdic.net/hans/%E4%B8%8D%E5%B7%AE%E4%B8%8A%E4%B8%8B",
+      "pinyin": "bù chā shàng xià",
+      "bopomofo": "ㄅㄨˋ ㄔㄚˋ ㄕㄤˋ ㄒㄧㄚˋ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "草率从事",
+      "url": "https://zdic.net/hans/%E8%8D%89%E7%8E%87%E4%BB%8E%E4%BA%8B",
+      "pinyin": "cǎo shuài cóng shì",
+      "bopomofo": "ㄘㄠˇ ㄕㄨㄞˋ ㄘㄨㄥˊ ㄕˋ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "曲意迎合",
+      "url": "https://zdic.net/hans/%E6%9B%B2%E6%84%8F%E8%BF%8E%E5%90%88",
+      "pinyin": "qǔ yì yíng hé",
+      "bopomofo": "ㄑㄩ ㄧˋ ㄧㄥˊ ㄏㄜˊ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "大肆铺张",
+      "url": "https://zdic.net/hans/%E5%A4%A7%E8%82%86%E9%93%BA%E5%BC%A0",
+      "pinyin": "dà sì pū zhāng",
+      "bopomofo": "ㄉㄚˋ ㄙˋ ㄆㄨ ㄓㄤ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "手脚干净",
+      "url": "https://zdic.net/hans/%E6%89%8B%E8%84%9A%E5%B9%B2%E5%87%80",
+      "pinyin": "shǒu jiǎo gàn jìng",
+      "bopomofo": "ㄕㄡˇ ㄐㄧㄠˇ ㄍㄢ ㄐㄧㄥˋ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "天堂地狱",
+      "url": "https://zdic.net/hans/%E5%A4%A9%E5%A0%82%E5%9C%B0%E7%8B%B1",
+      "pinyin": "tiān táng dì yù",
+      "bopomofo": "ㄊㄧㄢ ㄊㄤˊ ㄉㄧˋ ㄩˋ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "举措失当",
+      "url": "https://zdic.net/hans/%E4%B8%BE%E6%8E%AA%E5%A4%B1%E5%BD%93",
+      "pinyin": "jǔ cuò shī dāng",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "不贪为宝",
+      "url": "https://zdic.net/hans/%E4%B8%8D%E8%B4%AA%E4%B8%BA%E5%AE%9D",
+      "pinyin": "bù tān wèi bǎo",
+      "bopomofo": "ㄅㄨˋ ㄊㄢ ㄨㄟˋ ㄅㄠˇ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "大地春回",
+      "url": "https://zdic.net/hans/%E5%A4%A7%E5%9C%B0%E6%98%A5%E5%9B%9E",
+      "pinyin": "dà dì chūn huí",
+      "bopomofo": "ㄉㄚˋ ㄉㄧˋ ㄔㄨㄣ ㄏㄨㄟˊ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "千年万载",
+      "url": "https://zdic.net/hans/%E5%8D%83%E5%B9%B4%E4%B8%87%E8%BD%BD",
+      "pinyin": "qiān nián wàn zǎi",
+      "bopomofo": "ㄑㄧㄢ ㄋㄧㄢˊ ㄨㄢˋ ㄗㄞˇ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "山鸣谷应",
+      "url": "https://zdic.net/hans/%E5%B1%B1%E9%B8%A3%E8%B0%B7%E5%BA%94",
+      "pinyin": "shān míng gǔ yìng",
+      "bopomofo": "ㄕㄢ ㄇㄧㄥˊ ㄍㄨˇ ㄧㄥˋ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "万应灵药",
+      "url": "https://zdic.net/hans/%E4%B8%87%E5%BA%94%E7%81%B5%E8%8D%AF",
+      "pinyin": "wàn yìng líng yào",
+      "bopomofo": "ㄨㄢˋ ㄧㄥˋ ㄌㄧㄥˊ ㄧㄠˋ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "叨陪末座",
+      "url": "https://zdic.net/hans/%E5%8F%A8%E9%99%AA%E6%9C%AB%E5%BA%A7",
+      "pinyin": "tāo péi mò zuò",
+      "bopomofo": "ㄊㄠ ㄆㄟˊ ㄇㄛˋ ㄗㄨㄛˋ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "万古长存",
+      "url": "https://zdic.net/hans/%E4%B8%87%E5%8F%A4%E9%95%BF%E5%AD%98",
+      "pinyin": "wàn gǔ zhǎng cún",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "饮马长江",
+      "url": "https://zdic.net/hans/%E9%A5%AE%E9%A9%AC%E9%95%BF%E6%B1%9F",
+      "pinyin": "yǐn mǎ cháng jiāng",
+      "bopomofo": "ㄧㄣˋ ㄇㄚˇ ㄔㄤˊ ㄐㄧㄤ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "穷形尽相",
+      "url": "https://zdic.net/hans/%E7%A9%B7%E5%BD%A2%E5%B0%BD%E7%9B%B8",
+      "pinyin": "qióng xíng jìn xiàng",
+      "bopomofo": "ㄑㄩㄥˊ ㄒㄧㄥˊ ㄐㄧㄣˋ ㄒㄧㄤˋ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "北门锁钥",
+      "url": "https://zdic.net/hans/%E5%8C%97%E9%97%A8%E9%94%81%E9%92%A5",
+      "pinyin": "běi mén suǒ yuè",
+      "bopomofo": "ㄅㄟˇ ㄇㄣˊ ㄙㄨㄛˇ ㄩㄝˋ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "非分之财",
+      "url": "https://zdic.net/hans/%E9%9D%9E%E5%88%86%E4%B9%8B%E8%B4%A2",
+      "pinyin": "fēi fèn zhī cái",
+      "bopomofo": "ㄈㄟ ㄈㄣˋ ㄓ ㄘㄞˊ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    },
+    {
+      "word": "依法炮制",
+      "url": "https://zdic.net/hans/%E4%BE%9D%E6%B3%95%E7%82%AE%E5%88%B6",
+      "pinyin": "yī fǎ páo zhì",
+      "bopomofo": "ㄧ ㄈㄚˇ ㄆㄠˊ ㄓˋ",
+      "available": true,
+      "source": "zdic",
+      "captureDate": "2026-12-20"
+    }
+  ]
+}

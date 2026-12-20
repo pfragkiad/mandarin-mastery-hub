@@ -15,6 +15,10 @@ proverb fragments, titles, and names; membership does not certify a chengyu.
 | [chengyu_all8519_pronunciations_merged.tsv](chengyu_all8519_pronunciations_merged.tsv) | Complete 8,519-row pronunciation list, preserving supplied pinyin and separating each reference source, alternatives, phonetic forms, regional readings, and recording links. |
 | [chengyu_english_provenance.jsonl](chengyu_english_provenance.jsonl) | One attributed English decision per input ID, including method, evidence, original dictionary entries or sense references, and review status. |
 | [chengyu_pronunciation_provenance.jsonl](chengyu_pronunciation_provenance.jsonl) | Per-ID pronunciation evidence with raw pinyin, regional tags, source headwords and URLs; recording file identity, speaker and licence evidence. |
+| [pronunciation-corrections.json](pronunciation-corrections.json) | Generated runtime reading corrections under the owner's source policy, bound to input SHA-256 checksums, exact record IDs, script forms and supplied pinyin, with supporting dictionary evidence. Generated/checked by `scripts/import-idiom-pronunciations.py`, consumed by `scripts/import-idioms.py`; original handoff and comparison files stay unchanged. |
+| [secondary-dictionary-evidence.json](secondary-dictionary-evidence.json) | Additional exact-record and complete recorded-clause references for the frozen 2,461-row secondary review. Prepared from preserved dictionary archives by `scripts/prepare-idiom-pronunciation-secondary.py`; source titles, script fields, raw readings, clause boundaries and checksum bindings stay attached. |
+| [secondary-pronunciation-review.json](secondary-pronunciation-review.json) | Assistant-authored contextual decisions and source-error holds. Citations bind whole headwords or explicitly reviewed CC-CEDICT compound occurrences; unchanged syllables are retained, never inferred from character readings. Not individual owner approval. |
+| [secondary-pronunciation-decisions.json](secondary-pronunciation-decisions.json) | Generated decisions for all 2,461 secondary rows, consumed by the pronunciation correction generator. Includes source-specific regional fields, evidence, methods and unresolved flags; generated/checked by `scripts/resolve-idiom-pronunciation-secondary.py`. |
 | [chengyu_english_drafts.json](chengyu_english_drafts.json) | Assistant-authored English drafts, input SHA-256 binding, editorial notes and supplementary source URLs. This is an editable generator input. |
 | [chengyu_english_pending.tsv](chengyu_english_pending.tsv) | Generator worklist; header only when no English gaps remain. |
 | [chengyu_english_population.json](chengyu_english_population.json) | Reproducible counts and input checksums for this handoff. |
@@ -28,6 +32,56 @@ dictionary-field lookups, and 2,158 assistant drafts. Chinese Xinhua explanation
 support drafts where available; they are not an authoritative approval layer.
 The generator uses exact headwords or explicit source forms/references for
 English, never fuzzy matching. It does not use PETCI's Google/DeepL columns.
+
+## Runtime export
+
+`scripts/import-idioms.py` generates the lazy browser handoff at
+[`public/data/idioms.json`](../../../public/data/idioms.json) from the English
+review sheet, ranking files and topic classification. It applies only the exact
+entries in `pronunciation-corrections.json`; changed input checksums or source
+tuples, duplicate corrections or missing records stop the import.
+
+The owner selected **CC-CEDICT lexical readings first**, even when Xinhua
+disagrees. The initial pass required Xinhua/Wiktionary agreement without CEDICT.
+The subsequent owner instruction accepts **single-source dictionary evidence**,
+including Wiktionary and the additional MOE/Cross-Strait snapshots. Existing
+attested readings are retained across regional/full-tone alternatives. When only
+one usable reading exists, use that reading with its recorded regional scope;
+this is source preference, not proof the supplied reading is universally wrong.
+Phonetic/sandhi fields stay separate. Conflicting alternatives without a supported
+existing reading need context review. Exact complete clauses at recorded Chinese
+and pinyin punctuation boundaries retain their source headwords and boundaries.
+Contextual compound corrections require explicit source tuples and occurrence
+bindings; no default character reading can supply missing phrase pronunciation.
+Comparison ignores spacing, apostrophes, hyphens and case, retaining tones.
+Supported supplied readings retain their original spacing.
+
+The [complete audit](../../../reports/idiom-pronunciation-audit.md) and
+[every-record TSV](../../../reports/idiom-pronunciation-audit.tsv) cover all
+8,519 entries: **1,152 corrections, 7,085 supported readings retained, and 282
+entries flagged for review with their original pinyin preserved**. A flag means
+insufficient evidence under this policy, not a confirmed error. The correction
+counts include source-preferred lexical/neutral-tone alternatives, not only
+unequivocal pronunciation mistakes. ID 603 (好景不长 / 好景不長) now uses
+**hǎo jǐng bù cháng**. `reviewStatus=owner_source_policy` describes the source
+policy, not individual human review or linguistic certification.
+
+The preserved [secondary review](../../../reports/idiom-pronunciation-review.md)
+covered the original 2,461 flags. The [follow-up](../../../reports/idiom-pronunciation-followup.md)
+adds **300 corrections** and supports **1,879 existing readings**. It checks
+recommendations against actual sources, retains source conflicts and does not
+silently fix headword identity errors such as 严于律已 (已 versus 己).
+
+```powershell
+python scripts/resolve-idiom-pronunciation-secondary.py --write
+python scripts/resolve-idiom-pronunciation-secondary.py --check
+python scripts/import-idiom-pronunciations.py --write
+python scripts/import-idiom-pronunciations.py --check
+python scripts/import-idioms.py --write
+python scripts/import-idioms.py --check
+python scripts/import-idiom-pronunciations.test.py
+python scripts/resolve-idiom-pronunciation-secondary.test.py
+```
 
 ## Separate topic classification
 

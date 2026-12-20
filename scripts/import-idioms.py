@@ -8,6 +8,7 @@ Usage:
 """
 import argparse
 import csv
+import hashlib
 import json
 import sys
 from pathlib import Path
@@ -18,6 +19,7 @@ TSV_PATH = SRC_DIR / "chengyu_all8519_english_review.tsv"
 CUM_PATH = SRC_DIR / "chengyu_cumulative_all8519.json"
 CLASSES_PATH = SRC_DIR / "chengyu_rank_classes.json"
 TOPICS_PATH = SRC_DIR / "chengyu_all8519_topic_classification.json"
+PRONUNCIATION_CORRECTIONS_PATH = SRC_DIR / "pronunciation-corrections.json"
 OUT_PATH = ROOT / "public" / "data" / "idioms.json"
 
 
@@ -86,6 +88,35 @@ def build_payload() -> dict:
             if subtopics:
                 entry["subtopics"] = subtopics
             entries.append(entry)
+
+    # Keep supplied readings immutable. Generated corrections bind both input
+    # snapshots and exact source tuples, so changed imports require a fresh audit.
+    pronunciation_review = json.loads(PRONUNCIATION_CORRECTIONS_PATH.read_text(encoding="utf-8"))
+    required_inputs = {"importer/data/idioms/chengyu_all8519_english_review.tsv",
+                       "importer/data/idioms/chengyu_pronunciation_provenance.jsonl",
+                       "importer/data/idioms/secondary-pronunciation-decisions.json"}
+    if not required_inputs <= pronunciation_review["inputSha256"].keys():
+        raise ValueError("Incomplete idiom pronunciation input bindings")
+    for key, expected in pronunciation_review["inputSha256"].items():
+        path = (ROOT / key).resolve()
+        if not path.is_relative_to(ROOT) or not key.startswith(("importer/data/idioms/", "importer/data/character-readings/", "reports/idiom-pronunciation-", "src/data/pinyin/")):
+            raise ValueError(f"Unexpected idiom pronunciation input: {key}")
+        if expected != hashlib.sha256(path.read_bytes()).hexdigest():
+            raise ValueError(f"Stale idiom pronunciation input: {key}; regenerate pronunciation corrections")
+    corrections = pronunciation_review["entries"]
+    entries_by_id = {entry["id"]: entry for entry in entries}
+    corrected_ids = set()
+    for correction in corrections:
+        entry_id = correction["id"]
+        if entry_id in corrected_ids or entry_id not in entries_by_id:
+            raise ValueError(f"Duplicate or missing pronunciation correction record: {entry_id}")
+        entry = entries_by_id[entry_id]
+        if (entry["hanzi"], entry.get("traditional"), entry["pinyin"]) != (
+            correction["hanzi"], correction.get("traditional"), correction["suppliedPinyin"]
+        ) or not correction["pinyin"].strip():
+            raise ValueError(f"Stale or empty pronunciation correction: {entry_id}")
+        entry["pinyin"] = correction["pinyin"]
+        corrected_ids.add(entry_id)
 
     entries.sort(key=lambda e: e["rank"])
     return {

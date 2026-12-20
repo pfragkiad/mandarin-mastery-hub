@@ -1,4 +1,7 @@
 # Preserve the supplied lesson audit bytes across platforms.
+# Frozen idiom review input and reproducible pronunciation outputs.
+idiom-pronunciation-*.tsv -text whitespace=-blank-at-eol,cr-at-eol
+idiom-pronunciation-*.md -text
 # Reproducible meaning-presentation audit and frontend term snapshot.
 parenthesized-meaning-label-review.json -text
 parenthesized-meaning-label-review.tsv -text

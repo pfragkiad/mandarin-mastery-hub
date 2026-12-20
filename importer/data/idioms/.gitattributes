@@ -3,3 +3,4 @@
 *.json -text
 *.jsonl -text
 sources/* -text
+sources/secondary-license-manifest.json whitespace=cr-at-eol

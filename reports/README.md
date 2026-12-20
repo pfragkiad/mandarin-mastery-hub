@@ -1,5 +1,22 @@
 # Audit and review reports
 
+[Idiom pronunciation audit](idiom-pronunciation-audit.md) and
+[every-record TSV](idiom-pronunciation-audit.tsv) cover all 8,519 idioms under the
+owner's CC-CEDICT-first policy, including the subsequent acceptance of single-source
+dictionary evidence. They record 1,152 applied corrections, 7,085 supported retained
+readings and 282 unresolved flags, without changing original source files.
+Generate/check with `python scripts/import-idiom-pronunciations.py --write / --check`.
+
+The original [secondary review](idiom-pronunciation-review.md) and
+[TSV](idiom-pronunciation-review.tsv) preserve all 2,461 initial flags. The
+[additional-source follow-up](idiom-pronunciation-followup.md) and
+[full decisions TSV](idiom-pronunciation-followup.tsv) check its recommendations
+against MOE, Cross-Strait, original dictionaries and targeted public lookups:
+300 further corrections, 1,879 retained readings and 282 remaining flags.
+Regional evidence stays explicit; single sources are not independent certification.
+Generate/check with `python scripts/resolve-idiom-pronunciation-secondary.py --write / --check`
+before the main pronunciation and runtime importers.
+
 [Meaning-pill frontend handover](meaning-presentation-frontend-handover.md) is the
 frontend entry point, with a [pill-terms-only list](meaning-pill-terms.json), shared
 rendering rules, customization points and acceptance checks.

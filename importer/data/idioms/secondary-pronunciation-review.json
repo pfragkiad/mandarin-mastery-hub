@@ -1,0 +1,457 @@
+{
+  "schemaVersion": 1,
+  "reviewStatus": "assistant_source_review_not_owner_approval",
+  "policy": "Exact occurrence-scoped contextual decisions with retained source evidence; no character-level pronunciation inheritance.",
+  "entries": [
+    {
+      "id": "idiom-3036",
+      "hanzi": "为国为民",
+      "suppliedPinyin": "wèi guó wèi mín",
+      "decision": "retain",
+      "reason": "For the country and people: retain the existing prepositional wèi. The MOE whole-headword reading and Han Dian's 國語辭典/注音 disagree with the copied wéi header."
+    },
+    {
+      "id": "idiom-3314",
+      "hanzi": "不徇私情",
+      "suppliedPinyin": "bù xùn sī qíng",
+      "decision": "retain",
+      "reason": "Retain xùn; the recorded Han Dian reading confirms it. The earlier recommendation xún copied a source error."
+    },
+    {
+      "id": "idiom-4097",
+      "hanzi": "远水解不了近渴",
+      "suppliedPinyin": "yuǎn shuǐ jiě bù le jìn kě",
+      "decision": "correct",
+      "pinyin": "yuǎn shuǐ jiě bù liǎo jìn kě",
+      "reason": "The inability construction is read liǎo here; le is not an interchangeable neutral-tone alternative in this context."
+    },
+    {
+      "id": "idiom-5485",
+      "hanzi": "君子好逑",
+      "suppliedPinyin": "jūn zǐ hǎo qiú",
+      "decision": "retain",
+      "reason": "Good/ideal mate uses hǎo. The Cross-Strait whole-headword reading confirms the supplied reading; the earlier hào recommendation is rejected."
+    },
+    {
+      "id": "idiom-5992",
+      "hanzi": "浓妆淡抹",
+      "suppliedPinyin": "nóng zhuāng dàn mǒ",
+      "decision": "retain",
+      "reason": "Retain mǒ, attested by MOE for the exact headword; do not copy the Xinhua mò error."
+    },
+    {
+      "id": "idiom-6706",
+      "hanzi": "纯属骗局",
+      "suppliedPinyin": "chúnshǔ piàn jú",
+      "decision": "retain",
+      "reason": "Retain shǔ in belongs/is; the earlier recommendation shú is a source error.",
+      "references": [
+        {
+          "source": "web_context",
+          "word": "纯属骗局",
+          "pinyin": "chún shǔ piàn jú",
+          "url": "https://www.hanyuguoxue.com/zh-hant/cidian/ci-177d2a92a8",
+          "region": "unspecified"
+        }
+      ]
+    },
+    {
+      "id": "idiom-6716",
+      "hanzi": "子为父隐",
+      "suppliedPinyin": "zǐ wèi fù yǐn",
+      "decision": "retain",
+      "reason": "For/hiding for the father uses wèi; Han Dian's 國語辭典 section records it despite a conflicting copied header.",
+      "references": [
+        {
+          "source": "web_context",
+          "word": "子为父隐",
+          "pinyin": "zǐ wèi fù yǐn",
+          "url": "https://zdic.net/hans/子为父隐",
+          "section": "國語辭典",
+          "region": "unspecified"
+        }
+      ]
+    },
+    {
+      "id": "idiom-6777",
+      "hanzi": "不相为谋",
+      "suppliedPinyin": "bù xiāngwèi móu",
+      "decision": "retain",
+      "reason": "The exact MOE reading attests the existing wèi. Retain the supplied reading rather than impose a source disagreement as a correction."
+    },
+    {
+      "id": "idiom-6793",
+      "hanzi": "父为子隐",
+      "suppliedPinyin": "fù wèi zǐ yǐn",
+      "decision": "retain",
+      "reason": "For/hiding for the son uses wèi; the MOE exact whole-headword reading confirms the supplied text."
+    },
+    {
+      "id": "idiom-7432",
+      "hanzi": "舍身为国",
+      "suppliedPinyin": "shě shēn wèi guó",
+      "decision": "retain",
+      "reason": "For the country uses wèi; the Cross-Strait whole-headword reading confirms it."
+    },
+    {
+      "id": "idiom-7554",
+      "hanzi": "卖文为生",
+      "suppliedPinyin": "mài wén wèi shēng",
+      "decision": "correct",
+      "pinyin": "mài wén wéi shēng",
+      "reason": "Baidu Hanyu records the complete expression with shēng; do not propagate the copied shēn typo.",
+      "references": [
+        {
+          "source": "web_context",
+          "word": "卖文为生",
+          "pinyin": "mài wén wéi shēng",
+          "url": "https://hanyu.baidu.com/s?wd=卖文为生",
+          "region": "Mainland Mandarin"
+        }
+      ]
+    },
+    {
+      "id": "idiom-7748",
+      "hanzi": "一言中的",
+      "suppliedPinyin": "yī yán zhōng de",
+      "decision": "correct",
+      "pinyin": "yī yán zhòng dì",
+      "reason": "MOE records zhòng dì, hitting the target. The earlier proposed zhōng dì fixes only half the error."
+    },
+    {
+      "id": "idiom-7750",
+      "hanzi": "失败为成功之母",
+      "suppliedPinyin": "shī bài wèi chéng gōng zhī mǔ",
+      "decision": "correct",
+      "pinyin": "shī bài wéi chéng gōng zhī mǔ",
+      "reason": "Use the additional complete whole-headword reading; the source's final bare m is truncated.",
+      "references": [
+        {
+          "source": "web_context",
+          "word": "失败为成功之母",
+          "pinyin": "shī bài wéi chéng gōng zhī mǔ",
+          "url": "https://www.hanyuguoxue.com/zh-hant/chengyu/ci-721db28c3",
+          "region": "unspecified"
+        }
+      ]
+    },
+    {
+      "id": "idiom-7828",
+      "hanzi": "求过于供",
+      "suppliedPinyin": "qiú guò yú gōng",
+      "decision": "retain",
+      "reason": "Supply uses gōng. MOE Revised and Concise confirm the original whole-headword reading; gòng is not copied."
+    },
+    {
+      "id": "idiom-7901",
+      "hanzi": "曲意迎合",
+      "suppliedPinyin": "qū yì yíng hé",
+      "decision": "retain",
+      "reason": "Retain qū (bending one's intention). The whole-headword source below records qū; Han Dian's qǔ header also conflicts with its own ㄑㄩ annotation.",
+      "references": [
+        {
+          "source": "web_context",
+          "word": "曲意迎合",
+          "pinyin": "qū yì yíng hé",
+          "url": "https://www.70thvictory.com.tw/cd/q/quyiyinghe127306.htm",
+          "region": "unspecified"
+        }
+      ]
+    },
+    {
+      "id": "idiom-8016",
+      "hanzi": "不贪为宝",
+      "suppliedPinyin": "bù tān wèi bǎo",
+      "decision": "correct",
+      "pinyin": "bù tān wéi bǎo",
+      "reason": "The complete lexical reading is recorded by the additional source; Xinhua's wé is malformed.",
+      "references": [
+        {
+          "source": "web_context",
+          "word": "不贪为宝",
+          "pinyin": "bù tān wéi bǎo",
+          "url": "https://www.ic23.cn/guoxuecy/chengyu/butanweibao/",
+          "region": "unspecified"
+        }
+      ]
+    },
+    {
+      "id": "idiom-8090",
+      "hanzi": "严于律已",
+      "suppliedPinyin": "yán yú lǜ yǐ",
+      "decision": "hold",
+      "reason": "The supplied headword contains 已, while the proposed jǐ pronounces 己. Keep the record unchanged and flag the headword typo; pinyin cannot silently change lexical identity."
+    },
+    {
+      "id": "idiom-8304",
+      "hanzi": "饮马长江",
+      "suppliedPinyin": "yǐn mǎ zhǎng jiāng",
+      "decision": "correct",
+      "pinyin": "yìn mǎ cháng jiāng",
+      "reason": "Watering horses uses yìn. Han Dian's explicit ㄧㄣˋ annotation and the cited academic whole-expression transcription support it; the pinyin header's yǐn is internally inconsistent.",
+      "references": [
+        {
+          "source": "web_context",
+          "word": "饮马长江",
+          "pinyin": "yìn mǎ cháng jiāng",
+          "url": "https://zdic.net/hans/饮马长江",
+          "bopomofo": "ㄧㄣˋ ㄇㄚˇ ㄔㄤˊ ㄐㄧㄤ",
+          "region": "unspecified"
+        },
+        {
+          "source": "academic_transcription",
+          "word": "饮马长江",
+          "pinyin": "yìn mǎ chángjiāng",
+          "url": "https://ibn.idsi.md/sites/default/files/imag_file/NIK-119-CHast-6%20-%20p.139_0.pdf#page=121",
+          "region": "unspecified"
+        }
+      ]
+    },
+    {
+      "id": "idiom-8310",
+      "hanzi": "穷形尽相",
+      "suppliedPinyin": "qióng xíng jǐn xiāng",
+      "decision": "correct",
+      "pinyin": "qióng xíng jìn xiàng",
+      "reason": "MOE supplies the complete exact whole-headword reading; Xinhua's jì is incomplete."
+    },
+    {
+      "id": "idiom-8366",
+      "hanzi": "放下屠刀立地成佛",
+      "suppliedPinyin": "fàngxià tú dāo lì de chéng fú",
+      "decision": "correct",
+      "pinyin": "fàng xià tú dāo lì dì chéng fó",
+      "reason": "CEDICT's punctuation-only whole-headword and all additional dictionary entries record dì and fó. The earlier proposal left fú uncorrected."
+    },
+    {
+      "id": "idiom-8398",
+      "hanzi": "北门锁钥",
+      "suppliedPinyin": "běi mén suǒ yào",
+      "decision": "retain",
+      "reason": "MOE attests the supplied yào for this exact expression. Preserve the existing reading rather than force a regional/dictionary variant."
+    },
+    {
+      "id": "idiom-207",
+      "hanzi": "率先垂范",
+      "suppliedPinyin": "lǜ xiān chuí fàn",
+      "decision": "correct",
+      "pinyin": "shuài xiān chuí fàn",
+      "reason": "Leading by example.",
+      "references": [
+        {
+          "source": "web_context",
+          "word": "率先垂范",
+          "pinyin": "shuài xiān chuí fàn",
+          "url": "https://cidian.minito.net/upfx5b.html"
+        }
+      ]
+    },
+    {
+      "id": "idiom-354",
+      "hanzi": "重建家园",
+      "suppliedPinyin": "zhòng jiàn jiā yuán",
+      "decision": "correct",
+      "pinyin": "chóng jiàn jiā yuán",
+      "reason": "Rebuilding a home; only the recorded compound changes.",
+      "bindings": [
+        {
+          "word": "重建",
+          "rawLine": "重建 重建 [chong2 jian4] /to rebuild; to reconstruct; to reestablish/",
+          "pinyin": "chóng jiàn",
+          "start": 0
+        }
+      ]
+    },
+    {
+      "id": "idiom-848",
+      "hanzi": "铺平道路",
+      "suppliedPinyin": "pù píng dào lù",
+      "decision": "correct",
+      "pinyin": "pū píng dào lù",
+      "reason": "Paving a road; only the recorded compound changes.",
+      "bindings": [
+        {
+          "word": "铺平",
+          "rawLine": "鋪平 铺平 [pu1 ping2] /to spread out (material)/to pave (the way, a road etc)/",
+          "pinyin": "pū píng",
+          "start": 0
+        }
+      ]
+    },
+    {
+      "id": "idiom-925",
+      "hanzi": "还本付息",
+      "suppliedPinyin": "hái běnfù xī",
+      "decision": "correct",
+      "pinyin": "huán běn fù xī",
+      "reason": "Repaying principal; only 还本 changes, 付息 retains supplied pronunciation.",
+      "bindings": [
+        {
+          "word": "还本",
+          "rawLine": "還本 还本 [huan2 ben3] /to repay capital/",
+          "pinyin": "huán běn",
+          "start": 0
+        }
+      ]
+    },
+    {
+      "id": "idiom-1459",
+      "hanzi": "长足进展",
+      "suppliedPinyin": "zhǎng zú jìn zhǎn",
+      "decision": "correct",
+      "pinyin": "cháng zú jìn zhǎn",
+      "reason": "Remarkable progress, the exact recorded 长足 sense; only that compound changes.",
+      "bindings": [
+        {
+          "word": "长足",
+          "rawLine": "長足 长足 [chang2 zu2] /remarkable (progress, improvement, expansion etc)/",
+          "pinyin": "cháng zú",
+          "start": 0
+        }
+      ]
+    },
+    {
+      "id": "idiom-2804",
+      "hanzi": "振兴中华",
+      "suppliedPinyin": "zhènxìng zhōng huá",
+      "decision": "correct",
+      "pinyin": "zhèn xīng zhōng huá",
+      "reason": "Revitalizing China, recorded whole expression.",
+      "references": [
+        {
+          "source": "web_context",
+          "word": "振兴中华",
+          "pinyin": "zhèn xīng zhōng huá",
+          "url": "https://m.dancihu.com/chengyu/z3028.htm"
+        }
+      ]
+    },
+    {
+      "id": "idiom-3093",
+      "hanzi": "伺机而动",
+      "suppliedPinyin": "cì jīér dòng",
+      "decision": "correct",
+      "pinyin": "sì jī ér dòng",
+      "reason": "Contextual review confirms the additional exact whole-headword reading, waiting for an opportunity."
+    },
+    {
+      "id": "idiom-5048",
+      "hanzi": "长江七号",
+      "suppliedPinyin": "zhǎng jiāng qī hào",
+      "decision": "correct",
+      "pinyin": "cháng jiāng qī hào",
+      "reason": "Recorded film-title pronunciation; this list item is not thereby certified as an idiom.",
+      "references": [
+        {
+          "source": "encyclopedia_title",
+          "word": "长江七号",
+          "pinyin": "chángjiāng qīhào",
+          "url": "https://en.wikipedia.org/wiki/CJ7"
+        }
+      ]
+    },
+    {
+      "id": "idiom-5084",
+      "hanzi": "大有所为",
+      "suppliedPinyin": "dà yǒu suǒ wèi",
+      "decision": "correct",
+      "pinyin": "dà yǒu suǒ wéi",
+      "reason": "Having scope to accomplish things; only the exact recorded 所为 occurrence changes.",
+      "bindings": [
+        {
+          "word": "所为",
+          "rawLine": "所為 所为 [suo3 wei2] /what one does/doings/",
+          "pinyin": "suǒ wéi",
+          "start": 2
+        }
+      ]
+    },
+    {
+      "id": "idiom-5306",
+      "hanzi": "临机处置",
+      "suppliedPinyin": "lín jīchù zhì",
+      "decision": "correct",
+      "pinyin": "lín jī chǔ zhì",
+      "reason": "Contextual review confirms the additional exact whole-headword reading, handling the situation."
+    },
+    {
+      "id": "idiom-6262",
+      "hanzi": "薄情寡义",
+      "suppliedPinyin": "báo qíng guǎ yì",
+      "decision": "correct",
+      "pinyin": "bó qíng guǎ yì",
+      "reason": "Additional complete Chinese-Japanese dictionary reading.",
+      "references": [
+        {
+          "source": "web_context",
+          "word": "薄情寡义",
+          "pinyin": "bó qíng guǎ yì",
+          "url": "https://bitex-cn.com/?a=worddetail&m=dic&wordid=66635"
+        }
+      ]
+    },
+    {
+      "id": "idiom-6416",
+      "hanzi": "大将风度",
+      "suppliedPinyin": "dà jiāng fēng dù",
+      "decision": "correct",
+      "pinyin": "dà jiàng fēng dù",
+      "reason": "General, jiàng; the recorded complete expression.",
+      "references": [
+        {
+          "source": "encyclopedia_reading",
+          "word": "大将风度",
+          "pinyin": "dà jiàng fēng dù",
+          "url": "https://bkso.baidu.com/item/大将风度/1367749"
+        }
+      ]
+    },
+    {
+      "id": "idiom-6885",
+      "hanzi": "玉不琢不成器",
+      "suppliedPinyin": "yù bù zuó bù chéng qì",
+      "decision": "correct",
+      "pinyin": "yù bù zhuó bù chéng qì",
+      "reason": "Additional recorded whole expression uses zhuó for carving jade."
+    },
+    {
+      "id": "idiom-7009",
+      "hanzi": "本小利薄",
+      "suppliedPinyin": "běnxiǎo lì báo",
+      "decision": "retain",
+      "reason": "Retain the additional dictionary's attested báo; do not treat bó/báo variation as a confirmed error.",
+      "references": [
+        {
+          "source": "web_context",
+          "word": "本小利薄",
+          "pinyin": "běn xiǎo lì báo",
+          "url": "https://kitaislovar.com/slovo/ben/"
+        }
+      ]
+    },
+    {
+      "id": "idiom-8509",
+      "hanzi": "桃李不言下自成蹊",
+      "suppliedPinyin": "táo lǐ bù yán xià zì chéng qī",
+      "decision": "correct",
+      "pinyin": "táo lǐ bù yán xià zì chéng xī",
+      "reason": "The additional recorded whole proverb supplies xī, a path."
+    },
+    {
+      "id": "idiom-7418",
+      "hanzi": "钻心刺骨",
+      "suppliedPinyin": "zuān xīn cì gǔ",
+      "decision": "retain",
+      "pinyin": "zuān xīn cì gǔ",
+      "reason": "Piercing pain uses the exact CC-CEDICT compound 钻心, zuān xīn. Retain the supplied reading; the copied whole-idiom zuàn conflicts with this reviewed contextual sense.",
+      "bindings": [
+        {
+          "start": 0,
+          "word": "钻心",
+          "pinyin": "zuān xīn",
+          "rawLine": "鑽心 钻心 [zuan1 xin1] /to sneak in/to infiltrate/to be piercingly painful/to be unbearable (of pain, itch etc)/"
+        }
+      ]
+    }
+  ]
+}

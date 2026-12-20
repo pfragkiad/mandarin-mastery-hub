@@ -1,4 +1,4 @@
-# Idiom translation reference inputs
+# Idiom translation and pronunciation reference inputs
 
 Original external reference bytes used to populate the owner's 8,519-row English
 review TSV. Files are offline importer inputs, never runtime vocabulary.
@@ -21,6 +21,9 @@ review TSV. Files are offline importer inputs, never runtime vocabulary.
   31,648 Chinese explanations/readings. The manifest binds both the original
   decompressed bytes and the stored gzip. Repository licence: MIT. Explanations
   and pinyin can contain errors; they are reference evidence, not approval.
+  The maintainer describes this as a [collection scraped from websites](https://github.com/pwxcoo/chinese-xinhua#copyright),
+  not an authenticated publisher export. Runtime pronunciation review uses the
+  owner's CC-CEDICT-first policy in the [parent guide](../README.md).
 - `audio-cmn-matches.json`: exact ID/headword matches against the non-truncated
   `64k/hsk` Git tree (8,596 files) of
   [hugolpz/audio-cmn](https://github.com/hugolpz/audio-cmn). Contains 134 MP3 file
@@ -39,3 +42,44 @@ Consumer/generator: [populate-chengyu-english.py](../../../../scripts/populate-c
 The manifest and population audit preserve checksums. The full Kaikki download
 can be omitted once the pinned subset is present. Do not replace source inputs
 with current upstream content without an explicit new snapshot and review.
+
+## Secondary pronunciation sources
+
+The frozen scope is the original [2,461-row review TSV](../../../../reports/idiom-pronunciation-review.tsv).
+All rows were checked against additional dictionary snapshots; targeted public
+lookups supplement those exact matches. The original review remains unchanged.
+
+| File | Purpose / source |
+| --- | --- |
+| `secondary-dictionaries.json` | Pinned acquisition URLs, full archive/decompressed SHA-256 hashes, compact subset hashes, original record indices/object hashes and scope hash. |
+| `moe-revised-secondary-matched.json.gz` | 1,327 intact records from Taiwan MOE Revised, [g0v mirror](https://github.com/g0v/moedict-data/tree/a6dc997417507eb510fc29822bc514de2c92728c). |
+| `moe-idioms-secondary-matched.json.gz` | 102 intact records from MOE Idiom, [kemdict mirror](https://github.com/kemdict/kemdict-data-ministry-of-education/tree/eb82bd5c8666d30966eb62ef23fba3b39c3e03c5). |
+| `moe-concised-secondary-matched.json.gz` | 281 intact records from MOE Concise at the same kemdict commit. |
+| `cross-strait-secondary-matched.json.gz` | 866 intact records from [Cross-Strait dictionary](https://github.com/g0v/moedict-data-csld/tree/a1e91196f84cd2f3456570906191615f477278c8). Taiwan and explicitly marked Mainland readings remain separate. |
+| `secondary-web-pronunciations.json` | Short attributed factual pinyin/bopomofo captures from targeted dictionary lookups. Exact URLs, observed conflicting headers and notes stay attached; not a full HTML archive. |
+| `secondary-license-manifest.json` | Original URLs, byte sizes and SHA-256 hashes for the three preserved MOE usage documents below. |
+| `moe-reviseddict_10312.pdf`, `moe-conciseddict_10312.pdf`, `moe-idiomsdict_10409.pdf` | Unchanged original usage/attribution documents from the pinned kemdict repository. |
+
+MOE's three dictionaries share an editorial origin, **not three independent
+corroborating sources**. The declared terms are CC BY-ND 3.0 TW. Cross-Strait data
+declares CC BY-NC-ND 4.0 (the mirror's format contribution is separate). Complete
+selected record text is retained verbatim, including definitions and regional
+qualifiers. Attribution/reuse restrictions remain recorded; this is not a rights
+clearance. Runtime exports carry pronunciation facts, not these dictionary texts.
+
+Full originals are preserved locally as `moe-revised-a6dc997.json.xz.local`,
+`moe-idioms-eb82bd5.json.gz.local`, `moe-concised-eb82bd5.json.gz.local` and
+`cross-strait-dictionary.json.gz.local`; `*.local` is ignored. For reconstruction,
+download each manifest-pinned URL. Preserve Revised's original XZ bytes; wrap the
+other original JSON bytes in gzip without changing the decompressed bytes, using
+the corresponding local filename. Verify original/raw hashes before rebuilding.
+
+`python scripts/prepare-idiom-pronunciation-secondary.py` rebuilds the compact
+subsets and evidence from those full archives. It preserves original JSON object
+text and source order, matching exact characters, explicit script fields,
+punctuation-only whole headwords or entire recorded clauses. Source headwords and
+clause boundaries remain attached; arbitrary substrings cannot supply readings.
+Routine offline generation/checks use the committed subsets and do **not** need
+full archives or network access: run `resolve-idiom-pronunciation-secondary.py`,
+then `import-idiom-pronunciations.py`, then `import-idioms.py`, each with
+`--write` / `--check`. Their source bindings reject stale inputs.

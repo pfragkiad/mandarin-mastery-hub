@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "file": "moe-reviseddict_10312.pdf",
+      "url": "https://raw.githubusercontent.com/kemdict/kemdict-data-ministry-of-education/eb82bd5c8666d30966eb62ef23fba3b39c3e03c5/license/reviseddict_10312.pdf",
+      "bytes": 109412,
+      "sha256": "0854656a196d3f2583f1e931c3cb4f2d0d7821dacb2d6b80ee5fc9d0563b86b9"
+    },
+    {
+      "file": "moe-conciseddict_10312.pdf",
+      "url": "https://raw.githubusercontent.com/kemdict/kemdict-data-ministry-of-education/eb82bd5c8666d30966eb62ef23fba3b39c3e03c5/license/conciseddict_10312.pdf",
+      "bytes": 109206,
+      "sha256": "0bb35da2444915b3b747e57b0b5833698b54dc439edb0e3b2873bef74bb259b6"
+    },
+    {
+      "file": "moe-idiomsdict_10409.pdf",
+      "url": "https://raw.githubusercontent.com/kemdict/kemdict-data-ministry-of-education/eb82bd5c8666d30966eb62ef23fba3b39c3e03c5/license/idiomsdict_10409.pdf",
+      "bytes": 113996,
+      "sha256": "ce154de2a9fb1eee4a591d2fa0d8cef2437f82e72d21fecdd5098d85d81ac8ad"
+    }
+  ]
+}
