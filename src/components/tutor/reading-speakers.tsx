@@ -58,7 +58,11 @@ export function GlyphReadingSpeaker({ spoken, reading, variant, onError }: { spo
 
 /** Shared count opens exact per-reading translations instead of extending the record card. */
 export function MoreReadingsBadge({ count, spoken, reading, chartFrom, onError }: { count: number; spoken: string; reading: string; chartFrom?: string | undefined; onError?: ((message: string | null) => void) | undefined }) {
-  const speaker = (each: string) => <AudioControlGroup><GlyphReadingSpeaker spoken={spoken} reading={each} variant="tile" onError={onError}/>{chartFrom && <SoundChartLink reading={each} from={chartFrom} variant="tile"/>}</AudioControlGroup>;
+  const { preferences } = useWorkspace();
+  // Hints opened outside Glyphs also need the shared two-control capsule. Each link
+  // still validates its own exact syllable and respects the common sound-link preference.
+  const soundFrom = preferences.soundChartLinks !== false ? chartFrom ?? spoken : undefined;
+  const speaker = (each: string) => <AudioControlGroup><GlyphReadingSpeaker spoken={spoken} reading={each} variant="tile" onError={onError}/>{soundFrom && <SoundChartLink reading={each} from={soundFrom} variant="tile"/>}</AudioControlGroup>;
   if (count < 1) return null;
   const data = readingPopupData(spoken, reading);
   // An ambiguous/contextual component reading must never borrow lexical translations.
@@ -98,9 +102,11 @@ export function MultiReadingSpeakers({ spoken, reading, variant, textClassName =
  * reading's own senses. Records that
  * keep every reading (发, 干) never get it. */
 export function CharacterMeaningsBadge({ glyph, reading, meaning, kind = 'Characters', specificReading, chartFrom, onError }: { glyph: string; reading: string; meaning: string; kind?: string | undefined; /** Exact sound being browsed; its senses replace the overall primary reading's. */ specificReading?: string | undefined; chartFrom?: string | undefined; onError?: ((message: string | null) => void) | undefined }) {
+  const { preferences } = useWorkspace();
+  const soundFrom = preferences.soundChartLinks !== false ? chartFrom ?? glyph : undefined;
   const primary = specificReading ?? primaryReadings(glyph, reading).pinyin;
   if (isMultiReading(primary)) return null;
-  const speaker = (each: string) => <AudioControlGroup><GlyphReadingSpeaker spoken={glyph} reading={each} variant="tile" onError={onError}/>{chartFrom && <SoundChartLink reading={each} from={chartFrom} variant="tile"/>}</AudioControlGroup>;
+  const speaker = (each: string) => <AudioControlGroup><GlyphReadingSpeaker spoken={glyph} reading={each} variant="tile" onError={onError}/>{soundFrom && <SoundChartLink reading={each} from={soundFrom} variant="tile"/>}</AudioControlGroup>;
   const lead = specificReading ? exactReadingLead(glyph, specificReading, meaning) : glyphLead(kind, glyph, reading, meaning);
   return lead.more > 0 ? <ReadingsPopup meanings count={lead.more} glyph={glyph} items={[{ reading: primary, meaning: lead.full }]} speaker={speaker}/> : null;
 }
