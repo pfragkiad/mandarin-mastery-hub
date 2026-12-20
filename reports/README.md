@@ -103,8 +103,8 @@ to order explicitly estimated fallback alternatives; original sources retain pri
 and conservative Hanzi Writer direction checks guard accepted name choices.
 
 [Stroke-name verification](stroke-name-verification.md) records the passing
-checks, immediate basic fallback behavior and reproduced pre-existing test/build
-limitations for this integration.
+stroke/data checks, immediate basic fallback behavior, repaired local production
+build and TypeScript results, and historical broader-suite limitations.
 
 [Website stroke-name review](stroke-name-web-review.md) and its
 [531-position evidence ledger](stroke-name-web-review.json) check the three

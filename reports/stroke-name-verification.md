@@ -215,3 +215,76 @@ integration/build limitations above still apply; no current whole-app pass is
 claimed. The [full variant audit](radical-variant-audit.md),
 [source inputs](../importer/data/stroke-names/radical-form-review/README.md) and
 [frontend handover](stroke-names-frontend-handover.md) contain the delivery scope.
+
+## Completion verification: component work at 84cab986, 2026-12-20
+
+Independently checked the completed implementation after the other agent's
+`84cab986` commit, including its forwarding of source alternatives through
+`StrokeName.alternatives`. The implementation was already committed and synced;
+this verification adds no further runtime or catalogue changes.
+The subsequent `fc5c75a1` checkout-line-ending fix changes only enrichment-input
+audit hashes. Both affected complete-audit gates were repeated afterward; raw
+geometry/source-byte checks and all application code remain unchanged.
+
+The requested stroke audit and supported imports are complete:
+
+| Requirement | Current evidence |
+| --- | --- |
+| Complete radical-variant coverage | All 68 variants have exact family/form decisions; all 303 selections are inventoried. The native generator and complete radical audit pass current checks. |
+| Complete remaining component scope | All 1,843 Components records are enumerated through the shared library adapter. Of 60 component-only records, 38 are covered in the radical phase and all remaining 22 have explicit decisions; zero scoped records are omitted. |
+| Supported recorded source imports | Eleven exact outlines and nine complete provisional name versions are generated reproducibly from pinned sources. Japanese references remain explicitly regional; original source names retain priority. |
+| Basic fallback and source alternatives | Every drawn path in all 13 available remaining-component outlines passes the actual shared fallback, including absent source names. The component tests cover failed optional loading/retry, exact identity, region/count/hash rejection and the slash-separated 点 / 捺 version with both alternatives retained. |
+| No guessed resolutions | Three official count disagreements and six missing exact component outlines remain withheld. Radical derived/missing cases remain explicit. No parent-name transfer, longer-name validation, invented paths or new owner approvals were introduced. |
+| Original data preserved | Compared with `25a570ae`, catalogue tuples/metadata, native radical names and the original supplementary manifest are unchanged. Four protected naming/family/baseline snapshots and all ten legacy geometry files are byte-for-byte identical. Every pre-existing finder entry is unchanged; exactly eleven exact entries were added. |
+| Source material retained | All 44 original planned resources pass archive checksum verification. The additional committed SVGs/licences and the extracted Unicode, CNS and KanjiVG evidence also pass current source checks. The separately recorded unavailable optional PDF is not claimed as archived. |
+
+Executed against the current implementation:
+
+- `python scripts/check-stroke-name-delivery.py --verify-raw`: **17/17 commands
+  pass**, including both complete audits, both source importers, native
+  regeneration, finder regeneration/checks, original source archives and all
+  selected policy suites (**35 Python tests and 9 Node tests**).
+- **179/179 focused app tests pass** across 13 files: stroke names, supplements,
+  basic fallback, native radical strokes, local/supplementary geometry, component
+  source versions, component stroke groups, direction hints, Hanzi finder,
+  Practice mode tabs, card reveal shortcuts and keyboard paging. Machine result:
+  `.stroke-verification.local/component-complete-tests.json`.
+- `python scripts/acquire-stroke-name-materials.py --check`: **44/44 downloaded**,
+  zero unavailable planned resources, 263,017,792 archived bytes verified.
+- `python scripts/import-character-meaning-normalizations.py --check` passes;
+  `git diff --check` passes.
+
+The initial global TypeScript and production-build checks exposed an incomplete
+local dependency installation. TypeScript could not resolve the declared
+PDF/archive modules; Vite could not find its separately locked Rolldown dependency
+and instead loaded Nitro's incompatible root copy, producing
+`InvalidArg: Missing field optimizeModulePreloadRelativePaths`.
+
+Restored eleven absent installation locations from the existing `bun.lock`
+entries, checking each archive's SHA-512 integrity and exact package identity.
+This restores Vite's nested bundler/native binding/helpers and the PDF/archive
+modules with their missing dependencies. No existing installed package was
+replaced: all **522 pre-existing package locations retain their name/version**,
+and `package.json`, `package-lock.json` and `bun.lock` remain byte-for-byte
+unchanged. No application workaround was required.
+
+After the repair, the production build and global TypeScript check pass. All
+**179 stroke-related app tests pass again**, and **15/15 PDF, archive and
+writing-practice integration tests pass**. The build completes the client, SSR
+and Cloudflare/Nitro output; existing advisory warnings do not prevent output.
+This verifies the local production build, not a live deployment or a full
+application-wide test pass. The earlier broad-suite results above remain
+historical and are not represented as a current whole-app result.
+
+Final repository sync includes `befdd023` (the other agent's two tone-change
+commits). The production build and global TypeScript check pass again; the final
+build log is `.stroke-verification.local/build-after-sync.log`. **36/36 tests** covering
+the changed tone detail, tone-pair and overview adapters pass. These changes do
+not alter the stroke inputs, generated handover or dependency definitions.
+Machine results are `.stroke-verification.local/build-repair-tests.json`,
+`component-after-build-repair-tests.json` and `synced-tone-tests.json` in that
+same local directory.
+
+Deliverables: [complete component audit](component-stroke-name-audit.md),
+[complete radical audit](radical-variant-audit.md), and
+`reports/stroke-names-frontend-handover.md` (relative frontend handover path).
