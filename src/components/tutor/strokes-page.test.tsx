@@ -1,4 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
+import { readCatalog } from '@/test/catalog-fixture';
 import { cleanup, fireEvent, render, screen, waitFor, act, within } from '@testing-library/react';
 import { StrokesPage, WritingPractice } from './writing-practice';
 import { hydrateCatalog, type CatalogData } from '@/lib/catalog-store';
@@ -66,6 +67,21 @@ const catalogData: CatalogData = {
 };
 
 hydrateCatalog(catalogData);
+
+describe('single-character progress meaning', () => {
+  afterEach(() => { cleanup(); hydrateCatalog(catalogData); localStorage.clear(); });
+
+  it.each(['trace', 'recall'] as const)('shows only 说’s authored first meaning in %s', async mode => {
+    hydrateCatalog(readCatalog());
+    writer.create.mockReturnValue(writer);
+    render(<StrokesPage initialCharacter="说" mode={mode}/>);
+    await waitFor(() => {
+      const meaning = document.querySelector('.practice-progress-row .stroke-progress-meaning > .glyph-usage-meaning');
+      expect(meaning?.textContent).toBe('to speak; to talk; to say');
+    });
+    expect(document.querySelector('.practice-progress-row .stroke-progress-meaning')?.textContent).not.toContain('to explain');
+  });
+});
 
 describe('basic names while optional source names load', () => {
   let nameSpy: ReturnType<typeof vi.spyOn> | undefined;
@@ -459,11 +475,12 @@ describe('Practice heading actions', () => {
     expect(document.querySelector('.practice-header .card-open-arrow')).toBeNull();
   });
 
-  it('puts Print sheet at the end of the Trace | Recall row, before the collapse arrow', () => {
+  it('puts Print sheet at the end of the non-collapsible Trace | Recall row', () => {
     render(<StrokesPage initialCharacter="学" mode="trace"/>);
     const end = document.querySelector('.practice-mode-tabs .practice-row-end')!;
     expect(end.querySelector('.practice-row-actions .practice-print-action')?.textContent).toBe('Print sheet');
-    expect(end.lastElementChild).toHaveClass('stroke-tabs-collapse');
+    expect(end.lastElementChild).toHaveClass('practice-row-actions');
+    expect(end.querySelector('.stroke-tabs-collapse')).toBeNull();
     expect(document.querySelector('.practice-footer-actions .practice-print-action')).toBeNull();
   });
 
