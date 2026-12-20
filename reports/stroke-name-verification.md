@@ -162,3 +162,18 @@ lockfile (Vite 8.4.2, Rolldown 1.4.0, Zod 4.6.7 and Vitest 4.1.12):
 The old exhaustive lesson run is not repeated as a stroke-name release check.
 Its incomplete results need a separate repository-wide test investigation; no
 current whole-app pass or resolution of its broader failures is claimed here.
+
+## Radical-form source review: 2026-12-20
+
+The [exact-form audit](radical-stroke-name-review.md) records three new corrections
+(丬, 馬, 冖: six label positions) and preserves the existing owner-reviewed 辶.
+All 12 delivery commands, 31 Python tests, seven Node tests and 70 core stroke
+tests pass. The native generator preserves all 214 cards and 303 exact forms.
+Refreshing current donor comparisons removes 27 stale review-only disagreements;
+whole-character names, whole-character review entries and frozen audits are unchanged.
+
+Full integration/type/build checks are blocked by the current dependency setup:
+three declared PDF/archive packages are missing from the installed tree and npm
+lockfile, and installed Rolldown 1.2.1 differs from npm's locked 1.4.0. No package
+declarations, lockfiles or existing versions were changed. The audit records these
+limits; no complete-app or production-build pass is claimed for this revision.

@@ -1,6 +1,6 @@
 # Frontend handover: stroke names
 
-Date: 2026-12-15. Delivery branch: `main`.
+Date: 2026-12-20. Delivery branch: `main`.
 
 The shared frontend wiring is implemented. Use the existing adapters and writing
 component; no separate stroke renderer, compatibility layer or new app workflow
@@ -25,6 +25,13 @@ Pushing the repository does not establish that the live deployment has updated.
    Provisional, ambiguous and estimated are separate states; preserve all three.
 
 ## Integration points
+
+The current native radical table includes source-reviewed exact-form corrections:
+丬 (`90-1`) is 点 · 提 · 竖; 馬 (`187-kangxi`) starts 横 · 竖; 冖
+(`14-0`) is 点 · 横钩. The existing owner-reviewed 辶 remains 点 · 横折折撇 · 捺.
+Shared lookups already consume these records. Parent-character names, geometry
+and supplementary character-name data are unchanged. See the
+[radical review](radical-stroke-name-review.md) for the held contextual cases.
 
 | File/API | Frontend responsibility |
 | --- | --- |
@@ -145,8 +152,9 @@ Frontend acceptance checks:
 - [Executed verification and limitations](stroke-name-verification.md).
 - [Machine-readable handover](stroke-names-frontend-handover.json): exact asset/code bindings, current
   counts and example labels. It does not assert live deployment.
-  Data hashes use original bytes; code hashes use LF line endings so a normal
-  Git checkout preserves the binding across operating systems.
+  Protected naming-sidecar hashes use original bytes. Code and generated native
+  radical metadata use LF line endings so a normal Git checkout preserves their
+  bindings across operating systems. Raw geometry checksums remain byte-exact.
 
 ## Regeneration and checks
 
@@ -179,6 +187,11 @@ Run every current stroke-name generator check and Python/Node regression suite:
 ```text
 python scripts/check-stroke-name-delivery.py
 ```
+
+This also checks the current native radical generator and its exact-form source
+reviews. Native naming corrections retain the historical family/form/glyph/count
+identities and original-source priority without repinning the old baseline.
+Normal app dependencies must be installed for that TypeScript importer.
 
 Add `--app` for the complete app test suite, TypeScript and the production build.
 Add `--verify-raw` for the archived-source audit. All selected checks run even

@@ -2,8 +2,30 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { JSDOM } from 'jsdom';
+import { createHash } from 'node:crypto';
 
 const html = readFileSync(new URL('../reports/stroke-name-review-batches.html', import.meta.url), 'utf8');
+
+test('donor comparisons use scoped native corrections without approving parent names', () => {
+  const data = JSON.parse(readFileSync(new URL('../reports/stroke-name-review-batches.json', import.meta.url), 'utf8'));
+  const native = JSON.parse(readFileSync(new URL('../public/data/radical-strokes.json', import.meta.url), 'utf8'));
+  const review = readFileSync(new URL('../importer/data/stroke-names/radical-form-review/review.json', import.meta.url));
+  const checksum = createHash('sha256').update(review).digest('hex');
+  assert.equal(data.inputs.nativeRadicalReviewSha256, checksum);
+  const comparisons = data.groups.filter(group => group.scope === 'mapped-component-comparison').flatMap(group => group.entries);
+  assert(comparisons.every(entry => !entry.approved));
+  for (const entry of comparisons) for (const source of entry.sourceNames) {
+    if (!source.nativeReview) continue;
+    const binding = source.nativeReview;
+    const form = native.families.find(family => family.id === binding.family)?.forms.find(form => form.key === binding.formKey);
+    assert.equal(form?.character, source.donor);
+    assert.equal(source.name, form.record.strokes[binding.localStroke - 1].name);
+    assert.equal(binding.reviewSha256, checksum);
+    assert(entry.componentContexts.some(context => context.glyph === source.donor && context.localStroke === binding.localStroke));
+  }
+  assert(!comparisons.some(entry => entry.glyph === '冝' && entry.strokeNumber === 1
+    && entry.sourceNames.some(source => source.donor === '冖' && source.name === '撇')));
+});
 
 test('batch viewer renders exact stroke paths and supports paging', () => {
   const dom = new JSDOM(html, { runScripts: 'dangerously' });

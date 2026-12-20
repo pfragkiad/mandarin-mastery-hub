@@ -1,5 +1,6 @@
 // Run with bun scripts/import-radical-strokes.ts. Exact forms only; no outline substitutions.
 import { readFileSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { cncharStrokeNames } from '../src/lib/stroke-names';
 import type { RadicalFile, StrokeFile } from '../src/lib/catalog-store';
 import type { RadicalFamily, RadicalForm, RadicalStrokeRecord } from '../src/lib/radical-strokes';
@@ -28,7 +29,7 @@ const CHECKED: Record<string, string[]> = {
   '車': ['H', 'S', 'HZ', 'H', 'H', 'H', 'S'],
   '門': ['S', 'HZ', 'H', 'H', 'S', 'HZG', 'H', 'H'],
   '頁': ['H', 'P', 'S', 'HZ', 'H', 'H', 'H', 'P', 'D'],
-  '馬': ['S', 'H', 'H', 'H', 'S', 'HZG', 'D', 'D', 'D', 'D'],
+  '馬': ['H', 'S', 'H', 'H', 'S', 'HZG', 'D', 'D', 'D', 'D'],
   '魚': ['P', 'HP', 'S', 'HZ', 'H', 'S', 'H', 'D', 'D', 'D', 'D'],
   '黃': ['H', 'S', 'S', 'H', 'H', 'S', 'HZ', 'H', 'S', 'H', 'P', 'D'],
 };
@@ -49,6 +50,15 @@ for (const [glyph, codes] of Object.entries(CHECKED)) {
 const EQUIVALENT_IDEOGRAPH = { file: 'EquivalentUnifiedIdeograph-17.0.0.txt', sha256: '38619c05a17e771554000fe604afee92e10eb49e0616ecf0c87af3c1eb0f4320' };
 const LINKED: Record<string, { family: number; codePoint: string; recordedAs: string }> = {
   '⺴': { family: 122, codePoint: '2EB4 ; 5197', recordedAs: '冗' },
+};
+// Owner-reviewed Mainland standard stroke names for non-heading family forms whose cjklib C-locale
+// sequence differs from standard naming (matching full characters in cnchar-order).
+const CHECKED_FORMS: Record<string, { family: number; codes: string[]; note: string }> = {
+  '辶': {
+    family: 162,
+    codes: ['D', 'HZZP', 'N'],
+    note: 'Owner-reviewed Mainland standard stroke names (点, 横折折撇, 捺), matching cnchar-order characters containing 辶; replaces cjklib C-locale [D, HZ, TN].',
+  },
 };
 const linkedRecords: Record<string, { strokeCount: number; record: RadicalStrokeRecord }> = {};
 for (const [glyph, link] of Object.entries(LINKED)) {
@@ -82,12 +92,77 @@ for (const family of input.radicals) {
     const duplicate = forms.find(item => item.character === form.character && item.strokeCount === form.strokeCount && JSON.stringify(item.record.strokes) === JSON.stringify(strokes));
     if (duplicate) { duplicate.aliases = [...new Set([...duplicate.aliases, ...form.unicodeRadicalAliases])]; continue; }
     const linked = LINKED[form.character]?.family === family.id ? linkedRecords[form.character] : undefined;
-    forms.push({ key: `${family.id}-${index}`, character: form.character, aliases: form.unicodeRadicalAliases, formKind: form.formKind, strokeCount: linked?.strokeCount ?? form.strokeCount ?? componentCount(form.character), record: linked?.record ?? record });
+    const checkedForm = CHECKED_FORMS[form.character]?.family === family.id ? CHECKED_FORMS[form.character] : undefined;
+    if (checkedForm && checkedForm.codes.length !== form.strokeCount) {
+      throw new Error(`Checked order for ${form.character} has ${checkedForm.codes.length} strokes, expected ${form.strokeCount}`);
+    }
+    const checkedRecord: RadicalStrokeRecord | undefined = checkedForm ? {
+      status: 'recorded',
+      strokes: checkedForm.codes.map(code => {
+        const d = input.strokeDefinitions[code];
+        if (!d?.name) throw new Error(`Unknown code ${code}`);
+        return { name: d.name, pinyin: d.pinyin, glyph: d.symbol ?? symbol(d.name) };
+      }),
+      source: 'Standard stroke order · manually checked',
+      sourceStatus: 'owner-reviewed',
+      provenance: {
+        id: 'owner-review',
+        replaces: form.source,
+        previousSequence: form.strokeSequence,
+        note: checkedForm.note,
+      },
+      officiallyVerified: false,
+    } : undefined;
+    forms.push({ key: `${family.id}-${index}`, character: form.character, aliases: form.unicodeRadicalAliases, formKind: form.formKind, strokeCount: linked?.strokeCount ?? form.strokeCount ?? componentCount(form.character), record: checkedRecord ?? linked?.record ?? record });
   }
   const heading = radicals.find(row => Number(row[3]?.match(/Radical #(\d+)/)?.[1]) === family.id);
   if (!heading) throw new Error(`Missing Kangxi family ${family.id}`);
   if (!forms.some(form => form.character === heading[0])) forms.unshift({ key: `${family.id}-kangxi`, character: heading[0], aliases: [], formKind: 'kangxi-heading', strokeCount: Number(heading[3]?.match(/^(\d+)/)?.[1]), record: records[heading[0]] });
   families.push({ id: family.id, canonical: family.canonical, kangxiHeading: heading[0], familyPinyin: family.familyPinyin, forms });
+}
+// Published exact-form reviews bind one existing family/form/glyph and its raw
+// geometry. They correct labels only and never borrow a component's sequence.
+// Keep the owner's separate 辶 review and every original source input intact.
+const reviewPath = 'importer/data/stroke-names/radical-form-review/review.json';
+const reviewBytes = readFileSync(reviewPath);
+const review = JSON.parse(reviewBytes.toString('utf8')) as {
+  schemaVersion: number;
+  entries: { family: number; formKey: string; glyph: string; expectedSource: string;
+    previousCodes: string[]; codes: string[]; geometry: { path: string; sha256: string };
+    references: unknown[]; note: string }[];
+};
+if (review.schemaVersion !== 1) throw new Error('Unsupported radical stroke review');
+const reviewSha256 = createHash('sha256').update(reviewBytes).digest('hex');
+const reviewedKeys = new Set<string>();
+for (const entry of review.entries) {
+  const identity = `${entry.family}:${entry.formKey}`;
+  if (reviewedKeys.has(identity)) throw new Error(`Duplicate radical stroke review: ${identity}`);
+  reviewedKeys.add(identity);
+  const form = families.find(family => family.id === entry.family)?.forms.find(form => form.key === entry.formKey);
+  if (!form || form.character !== entry.glyph || form.record.source !== entry.expectedSource) throw new Error(`Stale radical stroke review identity/source: ${identity}`);
+  if (entry.codes.length !== form.strokeCount || entry.previousCodes.length !== form.strokeCount) throw new Error(`Radical stroke review count mismatch: ${identity}`);
+  const namesFor = (codes: string[]) => codes.map(code => {
+    const definition = input.strokeDefinitions[code];
+    if (!definition?.name || !definition.pinyin) throw new Error(`Unknown reviewed stroke code ${code}`);
+    return { name: definition.name as string, pinyin: definition.pinyin as string, glyph: definition.symbol ?? symbol(definition.name) };
+  });
+  const previous = namesFor(entry.previousCodes), selected = namesFor(entry.codes);
+  const currentNames = JSON.stringify(form.record.strokes.map(stroke => stroke.name));
+  if (![previous, selected].some(sequence => JSON.stringify(sequence.map(stroke => stroke.name)) === currentNames)) throw new Error(`Stale radical stroke review sequence: ${identity}`);
+  const expectedGeometryPath = `public/data/hanzi-writer-data/${entry.glyph.codePointAt(0)!.toString(16)}.json`;
+  if (entry.geometry.path !== expectedGeometryPath) throw new Error(`Review must bind the exact standalone geometry: ${identity}`);
+  const geometryBytes = readFileSync(expectedGeometryPath);
+  if (createHash('sha256').update(geometryBytes).digest('hex') !== entry.geometry.sha256 || JSON.parse(geometryBytes.toString('utf8')).strokes.length !== selected.length) throw new Error(`Stale radical stroke review geometry: ${identity}`);
+  if (!entry.references.length) throw new Error(`Missing naming references: ${identity}`);
+  form.record = {
+    status: 'recorded', strokes: selected, source: 'Published exact-form stroke reference review',
+    sourceStatus: 'source-reviewed', officiallyVerified: false,
+    provenance: { id: 'exact-form-stroke-review', reviewFile: reviewPath, reviewSha256,
+      family: entry.family, formKey: entry.formKey, character: entry.glyph,
+      geometry: entry.geometry, previousSource: form.record.source, previousProvenance: form.record.provenance ?? null,
+      previousSequence: entry.previousCodes, previousNames: previous.map(stroke => stroke.name),
+      references: entry.references, note: entry.note, ownerApprovalCreated: false },
+  };
 }
 const grouped = new Map<string, RadicalForm[]>();
 for (const family of families) for (const form of family.forms) grouped.set(form.character, [...(grouped.get(form.character) ?? []), form]);
@@ -98,5 +173,8 @@ for (const [glyph, forms] of grouped) {
   exactForms[glyph] = same ? first.record : { status: 'ambiguous', strokes: [], source: 'cjklib · conflicting exact-form records' };
   if (glyph in records) records[glyph] = exactForms[glyph];
 }
-writeFileSync('public/data/radical-strokes.json', JSON.stringify({ schemaVersion: 1, source: 'cnchar-order 3.2.6 · cjklib', sourceVersion: input.schemaVersion, sourceFile: '/data/radical-families-source.json', families, exactForms, records }, null, 2) + '\n');
-console.log('Imported', families.length, 'families and', Object.keys(exactForms).length, 'exact forms; preserved', Object.keys(records).length, 'Kangxi cards.');
+const output = JSON.stringify({ schemaVersion: 1, source: 'cnchar-order 3.2.6 · cjklib', sourceVersion: input.schemaVersion, sourceFile: '/data/radical-families-source.json', families, exactForms, records }, null, 2) + '\n';
+if (process.argv.includes('--check')) {
+  if (readFileSync('public/data/radical-strokes.json', 'utf8').replace(/\r\n/g, '\n') !== output) throw new Error('Stale radical stroke data; regenerate with scripts/import-radical-strokes.ts');
+} else writeFileSync('public/data/radical-strokes.json', output);
+console.log(process.argv.includes('--check') ? 'Checked' : 'Imported', families.length, 'families and', Object.keys(exactForms).length, 'exact forms; preserved', Object.keys(records).length, 'Kangxi cards.');

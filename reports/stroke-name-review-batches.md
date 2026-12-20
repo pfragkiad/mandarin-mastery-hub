@@ -55,7 +55,7 @@ A pair decision can cover its reviewed batch or component subgroup, with individ
 
 ## Separate mapped-component comparisons
 
-An additional **712 comparison positions** in **52 groups** contrast provisional whole-character names with recorded standalone donor names. These are review suggestions, not additional recorded parent-stroke names. Fit remains unestablished where the source says so. They are separate batches in the visual review.
+An additional **685 comparison positions** in **52 groups** contrast provisional whole-character names with recorded standalone donor names. These are review suggestions, not additional recorded parent-stroke names. Fit remains unestablished where the source says so. They are separate batches in the visual review.
 
 This includes the three 魚 occurrences in 鱻: their second strokes can be reviewed together as 横撇 / 横钩 without asserting that decomposition membership already proves the name.
 

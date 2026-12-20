@@ -3,8 +3,40 @@ import { catalog } from './catalog-store';
 import { libraryEntries, filterLibrary } from './character-library';
 import { historicalRadicalHeading, orderedRadicalForms, practiceStrokeNames, radicalStrokes, radicalFamily, radicalForm } from './radical-strokes';
 import { strokeNames } from './stroke-names';
+import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
 
 describe('Radical-only stroke decompositions', () => {
+  it.each([
+    { family: 90, key: '90-1', glyph: '丬', names: ['点', '提', '竖'] },
+    { family: 187, key: '187-kangxi', glyph: '馬', names: ['横', '竖', '横', '横', '竖', '横折钩', '点', '点', '点', '点'] },
+    { family: 14, key: '14-0', glyph: '冖', names: ['点', '横钩'] },
+  ])('binds the sourced $glyph correction to its exact form and unchanged geometry', async ({ family, key, glyph, names }) => {
+    const form = radicalForm(family, key);
+    expect(form?.character).toBe(glyph);
+    expect(form?.record.strokes.map(stroke => stroke.name)).toEqual(names);
+    expect(radicalStrokes(glyph)?.strokes.map(stroke => stroke.name)).toEqual(names);
+    expect((await strokeNames(glyph, form))?.map(stroke => stroke.name)).toEqual(names);
+    expect(form?.record.sourceStatus).toBe('source-reviewed');
+    expect(form?.record.officiallyVerified).toBe(false);
+    const provenance = form?.record.provenance as { ownerApprovalCreated: boolean; geometry: { path: string; sha256: string }; references: unknown[] };
+    expect(provenance.ownerApprovalCreated).toBe(false);
+    expect(provenance.references.length).toBeGreaterThan(0);
+    const raw = readFileSync(provenance.geometry.path);
+    expect(createHash('sha256').update(raw).digest('hex')).toBe(provenance.geometry.sha256);
+    expect(JSON.parse(raw.toString('utf8')).strokes).toHaveLength(names.length);
+  });
+  it('retains recorded contextual/convention names instead of copying a parent-character majority', () => {
+    expect(radicalForm(184, '184-1')?.record.strokes[1]?.name).toBe('横钩');
+    expect(radicalForm(61, '61-2')?.record.strokes[1]?.name).toBe('撇');
+    expect(radicalForm(4, '4-0')?.record.strokes[0]?.name).toBe('竖撇');
+    expect(radicalForm(104, '104-0')?.record.strokes[2]?.name).toBe('竖撇');
+    expect(radicalForm(130, '130-1')?.record.strokes[0]?.name).toBe('竖');
+    const net = radicalForm(122, '122-4');
+    expect(net?.record.status).toBe('derived');
+    expect(net?.record.strokes[3]?.name).toBe('提捺');
+    expect(practiceStrokeNames(net!.record, 4)?.derived).toBe(true);
+  });
   it('records the Traditional side forms 糹, 釒 and 飠 with their cjklib stroke orders', () => {
     const names = (id: number, ch: string) => radicalFamily(id)?.forms.find(form => form.character === ch)?.record.strokes.map(stroke => stroke.name);
     expect(names(120, '糹')).toEqual(['撇折', '撇折', '点', '点', '点', '点']);
@@ -101,5 +133,14 @@ describe('Radical-only stroke decompositions', () => {
     expect(practiceStrokeNames({ ...辵, status: 'unrecorded' }, 7)).toBeNull();
     expect(practiceStrokeNames({ ...辵, status: 'count-mismatch' }, 7)).toBeNull();
     expect(practiceStrokeNames({ ...辵, status: 'recorded' }, 7)?.derived).toBe(false);
+  });
+  it('records 辶 as 点, 横折折撇, 捺 (matching cnchar-order characters containing 辶)', async () => {
+    const record = radicalStrokes('辶');
+    expect(record?.status).toBe('recorded');
+    expect(record?.strokes.map(s => s.name)).toEqual(['点', '横折折撇', '捺']);
+    expect(record?.strokes.map(s => s.pinyin)).toEqual(['diǎn', 'héng zhé zhé piě', 'nà']);
+    expect(record?.strokes.map(s => s.glyph)).toEqual(['㇔', '㇋', '㇏']);
+    expect(radicalForm(162, '162-1')?.record.strokes.map(s => s.name)).toEqual(['点', '横折折撇', '捺']);
+    expect((await strokeNames('辶', radicalForm(162, '162-1')))?.map(s => s.name)).toEqual(['点', '横折折撇', '捺']);
   });
 });

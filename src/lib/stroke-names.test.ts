@@ -75,4 +75,10 @@ describe('stroke names from cnchar-order', () => {
     expect((await strokeNames('長', radicalForm(168, '168-kangxi')))?.map(stroke => stroke.name))
       .toEqual(['横', '竖', '横', '横', '横', '竖提', '撇', '捺']);
   });
+
+  it('names 辶 with 横折折撇 and 捺 rather than legacy 横折 and 提捺', async () => {
+    const names = await strokeNames('辶');
+    expect(names?.map(stroke => stroke.name)).toEqual(['点', '横折折撇', '捺']);
+    expect(names?.map(stroke => stroke.pinyin)).toEqual(['diǎn', 'héng zhé zhé piě', 'nà']);
+  });
 });

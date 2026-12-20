@@ -21,6 +21,23 @@ spec.loader.exec_module(policy)
 def build():
     audit = policy.load(ROOT / 'reports/missing-stroke-names.json')
     imported = policy.load(ROOT / 'public/data/stroke-names/supplements.json')
+    # Keep frozen source evidence intact, but compare against the current exact
+    # donor labels when a separately sourced native review supersedes them.
+    # This refreshes only the unverified comparison queue, never parent names.
+    review_path = ROOT / 'importer/data/stroke-names/radical-form-review/review.json'
+    review_sha = policy.source.sha(review_path.read_bytes())
+    native = policy.load(ROOT / 'public/data/radical-strokes.json')['exactForms']
+    definitions = policy.load(ROOT / 'public/data/radical-families-source.json')['strokeDefinitions']
+    current_donors = {}
+    for entry in policy.load(review_path)['entries']:
+        record = native[entry['glyph']]
+        provenance = record.get('provenance', {})
+        assert (record['status'] == 'recorded' and provenance.get('reviewSha256') == review_sha
+                and provenance.get('family') == entry['family'] and provenance.get('formKey') == entry['formKey'])
+        assert policy.source.sha((ROOT / entry['geometry']['path']).read_bytes()) == entry['geometry']['sha256']
+        names = [stroke['name'] for stroke in record['strokes']]
+        assert names == [definitions[code]['name'] for code in entry['codes']]
+        current_donors[entry['glyph']] = {**entry, 'names': names}
     geometries, positions = {}, []
     for row in audit['records']:
         if not row['geometry']:
@@ -52,8 +69,17 @@ def build():
                 local = donor['strokeIndices'].index(i)
                 donor_context.append({'glyph': donor['donor'], 'path': donor['path'], 'localStroke': local + 1,
                                       'standaloneFit': donor['standaloneFit']})
-                donor_evidence.append({'source': 'mapped-component', 'name': donor['names'][local],
-                                       'donor': donor['donor'], 'kind': 'comparison-only; standalone fit not assumed'})
+                reviewed = current_donors.get(donor['donor'])
+                if reviewed:
+                    assert reviewed['geometry']['sha256'] == donor['donorGeometrySha256']
+                    assert len(reviewed['names']) == len(donor['names'])
+                name = reviewed['names'][local] if reviewed else donor['names'][local]
+                donor_evidence.append({'source': 'mapped-component', 'name': name,
+                                       'donor': donor['donor'], 'kind': 'comparison-only; standalone fit not assumed',
+                                       **({'baselineName': donor['names'][local], 'nativeReview': {
+                                           'family': reviewed['family'], 'formKey': reviewed['formKey'],
+                                           'localStroke': local + 1, 'occurrencePath': donor['path'],
+                                           'reviewSha256': review_sha}} if reviewed else {})})
             # Do not challenge a newly imported exact recorded sequence through
             # a standalone donor whose contextual form can differ. These extra
             # batches help review provisional names, including the three 魚 in 鱻.
@@ -92,7 +118,8 @@ def build():
     extra = [group for group in groups if group['scope'] != 'whole-character']
     return {'format': 'stroke-name-review-batches', 'policy': 'Review membership by exact glyph, stroke number and geometry checksum; allow subgroup decisions and per-occurrence exceptions.',
             'inputs': {'auditSha256': policy.source.sha((ROOT / 'reports/missing-stroke-names.json').read_bytes()),
-                       'supplementsSha256': policy.source.sha((ROOT / 'public/data/stroke-names/supplements.json').read_bytes())},
+                       'supplementsSha256': policy.source.sha((ROOT / 'public/data/stroke-names/supplements.json').read_bytes()),
+                       'nativeRadicalReviewSha256': review_sha},
             'summary': {'unresolvedDisagreementPositions': sum(group['occurrences'] for group in core), 'wholeCharacterGroups': len(core),
                         'websiteSupportedPositions': sum(stroke.get('resolution') == 'website-supported-name' for record in imported['records'].values() for stroke in record['strokes']),
                         'wholeCharacterPairs': sum(len(group['names']) == 2 for group in core),

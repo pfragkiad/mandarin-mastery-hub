@@ -8,7 +8,9 @@ rather than overwriting them by rerunning the old live-adapter audit. Use
 `python scripts/import-stroke-name-supplements.py --check` for the integrated data
 and `python scripts/build-stroke-name-review-batches.py --check` for review outputs.
 The importer accepts LF or CRLF checkouts of frozen naming/identity JSON inputs;
-their other content remains checksum-bound. Unrelated shared catalogue metadata,
+their other content remains checksum-bound. Native radical name reviews may
+evolve separately while exact historical family/form/glyph/count identities
+remain guarded; the current native generator is also checked. Unrelated shared catalogue metadata,
 script-variant reviews and meaning normalizations can evolve independently of
 the naming evidence. Their historical hashes remain in the snapshot. Do not refresh the historical baseline
 to fix a checkout line-ending difference. Original source and geometry checksums
@@ -49,6 +51,7 @@ bindings, or approvals in the running app.
 | `.gitattributes` | Preserves checksum-bound original CSV/text/archive bytes across Git checkouts. |
 | [materials/](materials/README.md) | Expanded original reference collection, acquisition plan, source manifest and local raw files; consumed by the missing-name audit only. |
 | [web-review/](web-review/README.md) | Frozen 531-position review scope, individual dictionary page metadata/checksums and local reference snapshots. Consumed by the website-review generator and complementary importer. |
+| [radical-form-review/](radical-form-review/README.md) | Scoped exact-form corrections for 丬, 馬 and 冖, reference facts and raw standalone geometry bindings. Consumed by the native radical generator; contextual naming differences remain separate. |
 
 Generator/consumer: [audit-stroke-name-sources.py](../../../scripts/audit-stroke-name-sources.py).
 Download again with `python scripts/audit-stroke-name-sources.py --download`.

@@ -1,6 +1,7 @@
 """Run every current stroke-name delivery check from committed inputs.
 
-No downloads or private website archive are needed. --verify-raw additionally
+No downloads or private website archive are needed; normal app dependencies
+must be installed for the native radical importer. --verify-raw additionally
 requires the original archived sources; --app runs the entire app test suite,
 TypeScript and the production build. Every selected command runs, even if an
 earlier command fails. The exit code reports failures, never partial success.
@@ -27,11 +28,12 @@ def main():
     commands = [[sys.executable, f'scripts/{name}', '--check',
                  *(['--verify-raw'] if args.verify_raw and i < 4 else [])]
                 for i, name in enumerate(generators)]
+    commands.append(['node', 'scripts/run-radical-strokes.mjs', '--check'])
     commands += [[sys.executable, f'scripts/{name}'] for name in
                  ['import-stroke-name-supplements.test.py', 'stroke-name-web-review.test.py',
                   'stroke-name-smaller-groups.test.py', 'longer-stroke-name-review.test.py']]
     commands += [['node', '--test', 'scripts/stroke-name-review-batches.test.mjs',
-                  'scripts/longer-stroke-name-viewer.test.mjs']]
+                  'scripts/longer-stroke-name-viewer.test.mjs', 'scripts/radical-stroke-review.test.mjs']]
     if args.app:
         app_report.parent.mkdir(exist_ok=True)
         app_report.unlink(missing_ok=True)

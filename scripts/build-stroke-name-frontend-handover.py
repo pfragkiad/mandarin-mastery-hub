@@ -22,27 +22,40 @@ def build():
     runtime = load('public/data/stroke-names/supplements.json')
     files = ['public/data/stroke-names/supplements.json', 'src/lib/stroke-names.ts',
              'src/lib/stroke-name-supplements.ts', 'src/lib/stroke-name-fallback.ts',
-             'src/components/tutor/writing-practice.tsx', 'src/lib/license-information.ts']
+             'src/components/tutor/writing-practice.tsx', 'src/lib/license-information.ts',
+             'public/data/radical-strokes.json']
     bindings = []
     for path in files:
         raw = (ROOT / path).read_bytes()
         code = Path(path).suffix in ['.ts', '.tsx']
-        canonical = raw.replace(b'\r\n', b'\n') if code else raw
+        native_metadata = path == 'public/data/radical-strokes.json'
+        canonical = raw.replace(b'\r\n', b'\n') if code or native_metadata else raw
         bindings.append({'path': path, 'sha256': hashlib.sha256(canonical).hexdigest(), 'bytes': len(canonical),
-                         'hashBasis': 'UTF-8 source with LF line endings' if code else 'raw bytes'})
+                         'hashBasis': 'UTF-8 source with LF line endings' if code else 'UTF-8 generated JSON with LF line endings' if native_metadata else 'raw bytes'})
+    native = load('public/data/radical-strokes.json')
+    native_reviews = []
+    for entry in load('importer/data/stroke-names/radical-form-review/review.json')['entries']:
+        family = next(family for family in native['families'] if family['id'] == entry['family'])
+        form = next(form for form in family['forms'] if form['key'] == entry['formKey'])
+        assert form['character'] == entry['glyph'] and form['record']['sourceStatus'] == 'source-reviewed'
+        native_reviews.append({'family': entry['family'], 'formKey': entry['formKey'], 'glyph': entry['glyph'],
+                               'names': [stroke['name'] for stroke in form['record']['strokes']],
+                               'geometrySha256': entry['geometry']['sha256']})
     examples = []
     for glyph, number in [('丟', 5), ('伕', 5), ('亂', 12), ('澀', 13), ('牴', 4), ('聯', 13), ('慼', 9), ('鱻', 2)]:
         record = runtime['records'][glyph]
         examples.append({'glyph': glyph, 'strokeNumber': number, 'stroke': record['strokes'][number - 1],
                          'provisional': record['provisional'], 'geometrySha256': record['geometrySha256']})
     assert not any(stroke.get('resolution') == 'more-complex-name' for record in runtime['records'].values() for stroke in record['strokes'])
-    return {'format': 'stroke-names-frontend-handover', 'schemaVersion': 1, 'date': '2026-12-15',
+    return {'format': 'stroke-names-frontend-handover', 'schemaVersion': 1, 'date': '2026-12-20',
             'branch': 'main', 'frontendWiring': 'implemented', 'deploymentVerified': False,
             'priority': ['Original recorded names and exact native family records',
                          'Bound complementary names only after an original lookup misses',
                          'Explicitly estimated alternatives or a basic estimate for every drawn path'],
             'lengthPolicy': '2>1 only orders estimated fallback alternatives; length never validates a source or resolves a name.',
             'runtimeUrl': '/data/stroke-names/supplements.json', 'bindings': bindings,
+            'nativeRadicalReview': {'audit': 'reports/radical-stroke-name-review.md', 'corrections': native_reviews,
+                                    'parentNamesChanged': False, 'ownerApprovalsCreated': 0},
             'coverage': imported['summary']['nameCoverage'], 'import': {key: imported['summary'][key]
                 for key in ['importedGlyphs', 'importedRecordIds', 'filledFamilySelections', 'byTier', 'heldGlyphs']},
             'disagreements': batches['summary'],
@@ -83,6 +96,13 @@ Pushing the repository does not establish that the live deployment has updated.
    Provisional, ambiguous and estimated are separate states; preserve all three.
 
 ## Integration points
+
+The current native radical table includes source-reviewed exact-form corrections:
+丬 (`90-1`) is 点 · 提 · 竖; 馬 (`187-kangxi`) starts 横 · 竖; 冖
+(`14-0`) is 点 · 横钩. The existing owner-reviewed 辶 remains 点 · 横折折撇 · 捺.
+Shared lookups already consume these records. Parent-character names, geometry
+and supplementary character-name data are unchanged. See the
+[radical review](radical-stroke-name-review.md) for the held contextual cases.
 
 | File/API | Frontend responsibility |
 | --- | --- |
@@ -196,8 +216,9 @@ Frontend acceptance checks:
 - [Executed verification and limitations](stroke-name-verification.md).
 - [Machine-readable handover]({PREFIX}.json): exact asset/code bindings, current
   counts and example labels. It does not assert live deployment.
-  Data hashes use original bytes; code hashes use LF line endings so a normal
-  Git checkout preserves the binding across operating systems.
+  Protected naming-sidecar hashes use original bytes. Code and generated native
+  radical metadata use LF line endings so a normal Git checkout preserves their
+  bindings across operating systems. Raw geometry checksums remain byte-exact.
 
 ## Regeneration and checks
 
@@ -230,6 +251,11 @@ Run every current stroke-name generator check and Python/Node regression suite:
 ```text
 python scripts/check-stroke-name-delivery.py
 ```
+
+This also checks the current native radical generator and its exact-form source
+reviews. Native naming corrections retain the historical family/form/glyph/count
+identities and original-source priority without repinning the old baseline.
+Normal app dependencies must be installed for that TypeScript importer.
 
 Add `--app` for the complete app test suite, TypeScript and the production build.
 Add `--verify-raw` for the archived-source audit. All selected checks run even

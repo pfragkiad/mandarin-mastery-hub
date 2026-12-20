@@ -9,8 +9,10 @@ grammatical explanations. Sources are read-only; Node 22.18+ is required for
 native TypeScript imports.
 
 `python scripts/check-stroke-name-delivery.py` runs all six current stroke-name
-generator checks, all four Python suites and both Node viewer suites. It requires
-only committed inputs, Python and Node. `--app` also runs the entire app test
+Python generator checks, the native radical generator check, all four Python
+suites, both Node viewer suites and the native-review rejection tests. It requires committed inputs, Python, Node
+and the normal installed app dependencies for the TypeScript radical importer.
+`--app` also runs the entire app test
 suite, TypeScript and the production build using installed app dependencies.
 `--verify-raw` additionally requires the original local website/reference archive
 and checks its exact bytes and parsed names. Every selected command runs even
@@ -161,7 +163,7 @@ Run scripts from the repository root. Importer-only pinned inputs belong in [imp
 | `import-radical-identities.py` | Reads pinned Unicode/identity inputs, the explicit [component metadata review](../importer/data/components/README.md) and current catalogue records; writes exact sourced `public/data/radical-identities.json`. `--check` verifies without writing. |
 | `import-component-form-references.py` | `--write` compiles the four [reviewed form references](../importer/data/components/README.md) into the small `src/data/component-form-references.json` presentation subset; `--check` validates current tuples, pinned dictionary entries/checksums and output. Never changes catalogue rows, readings, family identities or geometry. |
 | `audit-pronunciation-recordings.mjs` | Offline runtime/metadata audit using the shared pronunciation adapters and pinned Shtooka source index. `--write` saves [the review report](../reports/pronunciation-recording-audit.md) and exact JSON evidence; `--check` verifies them. Uses Node and Python's standard library; no network, listening certification or application-data changes. |
-| `import-radical-strokes.ts` | Run with `bun scripts/import-radical-strokes.ts`. Reads `radicals.json`, `strokes.json`, and the shared versioned radical-family source; writes `public/data/radical-strokes.json`. |
+| `import-radical-strokes.ts` | Run with `node scripts/run-radical-strokes.mjs` (Node/jiti shared-alias runner), or Bun. Reads `radicals.json`, `strokes.json`, the shared versioned family source and [exact-form source reviews](../importer/data/stroke-names/radical-form-review/README.md); writes `public/data/radical-strokes.json`. `--check` validates without writing and accepts Git's generated-text line-ending conversion. Source-review geometry checks remain byte-exact. |
 | `import-component-radicals.py` | Takes a supplied Unihan IRG source path; updates shared `catalog.json` component radical assignments from recorded kRSUnicode values. |
 | `import-character-variants.py` | Takes a supplied Unihan variants path; writes the legacy `public/data/character-variants.json` export. It does not replace the active owner-curated `character-variants-v1.4.0.json`. |
 | `import-character-enrichment.py` | Takes a supplied enrichment handoff JSON; splits it into public per-glyph sidecars and a manifest, checking catalogue-tree compatibility. |

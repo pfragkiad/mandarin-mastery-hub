@@ -1,7 +1,7 @@
 {
   "format": "stroke-names-frontend-handover",
   "schemaVersion": 1,
-  "date": "2026-12-15",
+  "date": "2026-12-20",
   "branch": "main",
   "frontendWiring": "implemented",
   "deploymentVerified": false,
@@ -39,17 +39,69 @@
     },
     {
       "path": "src/components/tutor/writing-practice.tsx",
-      "sha256": "596e1d923da933d0cb984cb9024e16eadfd29d3b5fb2dc6eb31e2f383ec7558c",
-      "bytes": 147322,
+      "sha256": "26fb714b857e1b17d1b363e15f40423eaa51bc7d654ae3af93f487a8429ab134",
+      "bytes": 147881,
       "hashBasis": "UTF-8 source with LF line endings"
     },
     {
       "path": "src/lib/license-information.ts",
-      "sha256": "e897d7f80e17a094aefb7f3431c435d39a5ef1433db5ccb365cfea95210d93c8",
-      "bytes": 10287,
+      "sha256": "04f514c41b38336edb774b3d5618ed0a5f7cdf47ca489a9cc27e733275006699",
+      "bytes": 10471,
       "hashBasis": "UTF-8 source with LF line endings"
+    },
+    {
+      "path": "public/data/radical-strokes.json",
+      "sha256": "348100b01e6b1fbc214b0aeda4c5f45474b7f2c6aae360c9afaf3b3d818e1779",
+      "bytes": 876100,
+      "hashBasis": "UTF-8 generated JSON with LF line endings"
     }
   ],
+  "nativeRadicalReview": {
+    "audit": "reports/radical-stroke-name-review.md",
+    "corrections": [
+      {
+        "family": 90,
+        "formKey": "90-1",
+        "glyph": "丬",
+        "names": [
+          "点",
+          "提",
+          "竖"
+        ],
+        "geometrySha256": "c7541c9f0618a7475aafe0637a91483b72068ce413778d1552d2a8e63e86ffdd"
+      },
+      {
+        "family": 187,
+        "formKey": "187-kangxi",
+        "glyph": "馬",
+        "names": [
+          "横",
+          "竖",
+          "横",
+          "横",
+          "竖",
+          "横折钩",
+          "点",
+          "点",
+          "点",
+          "点"
+        ],
+        "geometrySha256": "d9b234ce1800107c5fff562dc865783cc53877c18dcefbf888e9cbb0ae638d59"
+      },
+      {
+        "family": 14,
+        "formKey": "14-0",
+        "glyph": "冖",
+        "names": [
+          "点",
+          "横钩"
+        ],
+        "geometrySha256": "9b7860b3fcbc82bfad5963d5f55ba1ac3ec4fbfc689db7e02a128c9de20b9033"
+      }
+    ],
+    "parentNamesChanged": false,
+    "ownerApprovalsCreated": 0
+  },
   "coverage": {
     "scope": "Distinct exact glyphs across the original catalogue and family-selection baseline; existing recorded names plus imported source versions.",
     "baselineGlyphs": 9608,
@@ -77,7 +129,7 @@
     "wholeCharacterPairs": 35,
     "wholeCharacterMultiWayGroups": 5,
     "consistentWholeCharacterGroups": 35,
-    "mappedComparisonPositions": 712,
+    "mappedComparisonPositions": 685,
     "mappedComparisonGroups": 52
   },
   "remainingGroups": [

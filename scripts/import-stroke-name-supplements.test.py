@@ -10,6 +10,27 @@ spec.loader.exec_module(policy)
 
 
 class StrokeNameBaselineTests(unittest.TestCase):
+    def test_native_name_reviews_preserve_frozen_exact_family_bindings(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            path = root / 'public/data/radical-strokes.json'
+            path.parent.mkdir(parents=True)
+            selection = {'family': 90, 'formKey': '90-1', 'glyph': '丬', 'heading': '爿',
+                         'strokeCount': 3, 'auditKey': 'family:90:90-1'}
+            form = {'key': '90-1', 'character': '丬', 'strokeCount': 3,
+                    'record': {'strokes': [{'name': name} for name in ['点', '提', '竖']]}}
+            family = {'id': 90, 'kangxiHeading': '爿', 'forms': [form]}
+            baseline = {'inputs': [{'path': 'public/data/radical-strokes.json', 'sha256': 'historical source snapshot'}],
+                        'familySelections': [selection]}
+            path.write_text(policy.json.dumps({'families': [family]}), encoding='utf-8')
+            policy.verify_baseline_inputs(baseline, root)
+            for key, changed in [('character', '爿'), ('key', '90-2'), ('strokeCount', 4)]:
+                with self.subTest(changed=key):
+                    wrong = {**form, key: changed}
+                    path.write_text(policy.json.dumps({'families': [{**family, 'forms': [wrong]}]}), encoding='utf-8')
+                    with self.assertRaisesRegex(AssertionError, 'Native radical identity/count changed'):
+                        policy.verify_baseline_inputs(baseline, root)
+
     def test_display_metadata_updates_do_not_repin_naming_evidence(self):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)

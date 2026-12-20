@@ -1785,244 +1785,217 @@ b045,mapped-component-comparison,竖弯 / 竖折,諶,16,8ba1048c964a79cb00627dc4
 b045,mapped-component-comparison,竖弯 / 竖折,赸,9,044367d108f8d2f4986b990ea5c120e2dd6de77db951aa0477cdabc37f444d7f,山:[1]:2,hanzilib:豎折; mapped-component:竖弯
 b045,mapped-component-comparison,竖弯 / 竖折,鉧,9,be5360166784d7eaeb3dae1315099e9cfd817ce56da093b94684312a0c5dd320,母:[1]:1,hanzilib:豎折; mapped-component:竖弯
 b045,mapped-component-comparison,竖弯 / 竖折,镚,7,1c013b25fbcb20f55572d744c21af42665b8c809e5b6a6f04acd7faa92e87388,崩:[1]:2,hanzilib:豎折; mapped-component:竖弯
-b046,mapped-component-comparison,撇 / 点,冝,1,409ef1f294ecd2c27ac9086f601b06e8aa4febfc388d5b1b5873c89ed790a1f2,冖:[0]:1,hanzilib:點; mapped-component:撇
-b046,mapped-component-comparison,撇 / 点,冡,1,73ee505bd1e0926ef210fade8d5a3e7ec819c45fc06b349cab2df616751f58db,"冖:[0, 0]:1",hanzilib:點; mapped-component:撇
-b046,mapped-component-comparison,撇 / 点,冣,1,e9a91e24a26ce1f67033caccb03f49364edd15535be57b3def4a82e5bd78fb4b,冖:[0]:1,hanzilib:點; mapped-component:撇
-b046,mapped-component-comparison,撇 / 点,勞,9,598efe0add84f8b49a86db92c157e3675e35df6ebadc0988c60cf356b182f43d,冖:[1]:1,cnchar-trad:点2; hanzilib:點; mapped-component:撇
-b046,mapped-component-comparison,撇 / 点,塋,9,9c0afea1a607504c297f535ecad603beaaf70aedc03e63375a733693738b0d94,冖:[1]:1,cnchar-trad:点2; hanzilib:點; mapped-component:撇
-b046,mapped-component-comparison,撇 / 点,學,12,ab2653b570880be03085a81bb599d9ee47b34d75821474c900bb93f7f5afd60a,冖:[1]:1,cnchar-trad:点2; hanzilib:點; mapped-component:撇
-b046,mapped-component-comparison,撇 / 点,寢,11,2182efa5f00558b02baa1aa4e98cceb75d5318a91a14d1d6d4594ca57d4fdcca,"冖:[1, 1, 1]:1",cnchar-trad:点2; hanzilib:點; mapped-component:撇
-b046,mapped-component-comparison,撇 / 点,彙,4,f329741529e258c7af8d2c9ec57d8bd95b654701bf5300ad04a646cf590bb788,"冖:[1, 0]:1",cnchar-trad:点2; hanzilib:點; mapped-component:撇
-b046,mapped-component-comparison,撇 / 点,愛,5,b6ae23942172e2072b7b5816be848c0448a84768d15c0195c8c9410864a0cdb9,"冖:[0, 1, 0]:1",cnchar-trad:点2; hanzilib:點; mapped-component:撇
-b046,mapped-component-comparison,撇 / 点,榮,9,0547d5454cee9c83fa97341be5e78334594af985256c5a3fb9a715169cf02c11,冖:[1]:1,cnchar-trad:点2; hanzilib:點; mapped-component:撇
-b046,mapped-component-comparison,撇 / 点,滎,9,bcdba41906d052a1c7e94d97d423a020dcfc0a00538e117d9a678289aa2d718b,冖:[1]:1,cnchar-trad:点2; hanzilib:點; mapped-component:撇
-b046,mapped-component-comparison,撇 / 点,烕,4,80a9d9bdd5f8025dd7cc41b87db0a326d19684a3a71ae65511afd5312579c6c7,灭:[1]:2,hanzilib:撇; mapped-component:点
-b046,mapped-component-comparison,撇 / 点,烕,5,80a9d9bdd5f8025dd7cc41b87db0a326d19684a3a71ae65511afd5312579c6c7,灭:[1]:3,hanzilib:點; mapped-component:撇
-b046,mapped-component-comparison,撇 / 点,煢,9,99970b32d706dfd1714d26888b64151a9c36964e2df898b7ab8e36a65882cba1,冖:[1]:1,cnchar-trad:点2; hanzilib:點; mapped-component:撇
-b046,mapped-component-comparison,撇 / 点,熒,9,12b372961aa0ebce5a3f490386b1731700810965c6b5fdc26ea0ec091b642de5,"冖:[0, 1]:1",cnchar-trad:点2; hanzilib:點; mapped-component:撇
-b046,mapped-component-comparison,撇 / 点,營,9,929623fa0248289196d6abe838fb9b8cd422a8af374592241caa042581da5a2e,冖:[1]:1,cnchar-trad:点2; hanzilib:點; mapped-component:撇
-b046,mapped-component-comparison,撇 / 点,瑩,9,657c1c3ca81426cb9ef7f8773116d2f7e816b6c00ea1fb2bdef90bc91383c001,冖:[1]:1,cnchar-trad:点2; hanzilib:點; mapped-component:撇
-b046,mapped-component-comparison,撇 / 点,疐,3,90e835fd2ea6f131f3e24845f54129e90606ef9e5696a4994d2b0960e7a5c291,"冖:[0, 0, 1]:1",hanzilib:點; mapped-component:撇
-b046,mapped-component-comparison,撇 / 点,穀,4,192e82ed376769efbb3a9f34d0597d9949a04bae4f213bd93c6a05eb32e065c7,"冖:[0, 0, 1]:1",cnchar-trad:点2; hanzilib:點; mapped-component:撇
-b046,mapped-component-comparison,撇 / 点,縈,9,0d6d135b68b40851968ce63c0c4f623d89176b3c0479f4661bed09e42e86190d,"冖:[0, 1]:1",cnchar-trad:点2; hanzilib:點; mapped-component:撇
-b046,mapped-component-comparison,撇 / 点,臺,7,b062b900191cb26461f33fb3257fb592a327f8d9012a3025df3a3c181a6f9617,冖:[1]:1,hanzilib:點; mapped-component:撇
-b046,mapped-component-comparison,撇 / 点,轂,4,90ac0cea4adb4ce66c03a22bdcae145b8a748032978510411d41c501817cd28e,"冖:[0, 0, 1]:1",cnchar-trad:点2; hanzilib:點; mapped-component:撇
-b046,mapped-component-comparison,撇 / 点,鎣,9,2cb7e199268135853703caa0ae94448660cde13c12d8e688d476d9ccd394808a,冖:[1]:1,cnchar-trad:点2; hanzilib:點; mapped-component:撇
-b047,mapped-component-comparison,撇 / 竖,垔,4,3e448a0299c19948565cc6e56a96049e7d24ddb11702ecea52611241f3ae59af,西:[0]:4,hanzilib:豎; mapped-component:撇
-b047,mapped-component-comparison,撇 / 竖,戜,10,8e9f4eac0a2cf4ce649f59764a0085be0313c4beca775a493edcddb047786a45,戈:[0]:3,hanzilib:豎; mapped-component:撇
-b047,mapped-component-comparison,撇 / 竖,歨,7,ea8ab0f484ded027aa25f863065f6ce592c141a8b8eac537228bb1280a3d498a,止:[1]:3,hanzilib:撇; mapped-component:竖
-b047,mapped-component-comparison,撇 / 竖,觱,4,42b5e5c4734460c47eb5ee821f81841d82658810ef3402ed131a4fb3595fe5ea,咸:[0]:4,hanzilib:撇; mapped-component:竖
-b047,mapped-component-comparison,撇 / 竖,跂,6,8d5f7a9a2abdc7dec31554763716895d58782b6e3e9bd7ce0b7c3712d3f168d3,足:[0]:6,hanzilib:豎; mapped-component:撇
-b047,mapped-component-comparison,撇 / 竖,跡,6,819f6c450888d3c5454a887169e98e01a37bee2de8bb1e4d8052a1f8bc869f31,足:[0]:6,cnchar-trad:竖; hanzilib:豎; mapped-component:撇
-b047,mapped-component-comparison,撇 / 竖,踘,6,83dd437b4d95c06754cb08d8e09adda2b9fc7baccbc6e45f3e97fabcfadd2748,足:[0]:6,hanzilib:豎; mapped-component:撇
-b047,mapped-component-comparison,撇 / 竖,踥,6,601a04495051175a77cb3097b1853d07d0e7fe04315d8703b1937a5d4eab6431,足:[0]:6,hanzilib:豎; mapped-component:撇
-b047,mapped-component-comparison,撇 / 竖,踴,6,26f816810f12022c9045ef07973dd387781f2586d7374ce3bac7fbd5fda2fd27,足:[0]:6,cnchar-trad:竖; hanzilib:豎; mapped-component:撇
-b047,mapped-component-comparison,撇 / 竖,踶,6,57fb294eeaa017c3711b3ead5c951712b5c2bd782b794f0019137e2181771957,足:[0]:6,hanzilib:豎; mapped-component:撇
-b047,mapped-component-comparison,撇 / 竖,蹟,6,aac9ed4bcd95a5c3c70d41752f3d246239135890d1efcf08449a33b628cbaa7a,足:[0]:6,hanzilib:豎; mapped-component:撇
-b047,mapped-component-comparison,撇 / 竖,蹡,6,3a9ff76776feec34b5db4ba0ddd9df9f4cbe523b9fda27d0758ee169d22af996,足:[0]:6,hanzilib:豎; mapped-component:撇
-b047,mapped-component-comparison,撇 / 竖,蹤,6,887986b1d6d51aedaba92141a45f9605d6d0c4d9add7c84a336f9e9a5ef7fcb1,足:[0]:6,cnchar-trad:竖; hanzilib:豎; mapped-component:撇
-b047,mapped-component-comparison,撇 / 竖,蹺,6,06bbdff993999eea84da46aec7001a264caae7e494bc1a4edd607533ac9fd54f,足:[0]:6,cnchar-trad:竖; hanzilib:豎; mapped-component:撇
-b047,mapped-component-comparison,撇 / 竖,躂,6,dfc31e946f12cec6b925d9cc641d0ed0d5589a7345cec1191e8b1606390e176a,足:[0]:6,cnchar-trad:竖; hanzilib:豎; mapped-component:撇
-b047,mapped-component-comparison,撇 / 竖,躍,6,166fb86d7b0bb2dcefb7a63880c8ed635c4b0c82f2a4323489a0fe2935e0f059,足:[0]:6,cnchar-trad:竖; hanzilib:豎; mapped-component:撇
-b047,mapped-component-comparison,撇 / 竖,躑,6,de529fd1996561ffa13573ff7523721148f7e68604aebfad3e6a0da05a7ae727,足:[0]:6,cnchar-trad:竖; hanzilib:豎; mapped-component:撇
-b047,mapped-component-comparison,撇 / 竖,躓,6,b3f351324b30c063afb9a547b4f2c15131ae021b22c8f8b431290faf539a15f9,足:[0]:6,cnchar-trad:竖; hanzilib:豎; mapped-component:撇
-b047,mapped-component-comparison,撇 / 竖,躕,6,690551dfcdd5a2a2fd930d45baf49625f3874d0f229e744f2ea776dd4e71256a,足:[0]:6,cnchar-trad:竖; hanzilib:豎; mapped-component:撇
-b047,mapped-component-comparison,撇 / 竖,躡,6,02289ed0e92cde812acbb1813df9458189446441a9df53b780c389144cb7d3d1,足:[0]:6,cnchar-trad:竖; hanzilib:豎; mapped-component:撇
-b047,mapped-component-comparison,撇 / 竖,轗,11,88653929b486235cc761f09c466c6593de2b2cde6326e9a010273d34bc0c133b,感:[1]:4,hanzilib:撇; mapped-component:竖
-b048,mapped-component-comparison,提 / 横,倻,8,75eec5e266356a41ceb07533b0512a1c073bf217bfc49a2f2a0886dc40ff9635,耶:[1]:6,hanzilib:横; mapped-component:提
-b048,mapped-component-comparison,提 / 横,冣,8,e9a91e24a26ce1f67033caccb03f49364edd15535be57b3def4a82e5bd78fb4b,取:[1]:6,hanzilib:横; mapped-component:提
-b048,mapped-component-comparison,提 / 横,嘢,10,c68b16f52bde29c35810a0d6ee098e09b42f0d33f64cd8d05e7a0975f0c695f0,野:[1]:7,hanzilib:横; mapped-component:提
-b048,mapped-component-comparison,提 / 横,弒,11,fca1d48f00db6a2f6194adafc9bb1427046256bbae51bf000beac7257fabb51b,式:[1]:4,hanzilib:横; mapped-component:提
-b048,mapped-component-comparison,提 / 横,燬,13,16e13b03c7663a265602f2f9b2380b6449ff04ea9f991a7b6f1d6cfcec38699f,毁:[1]:9,hanzilib:横; mapped-component:提
-b048,mapped-component-comparison,提 / 横,犎,6,23f2d1d235b0c27c47f2f9a94040b29fac99f92b374925de61e5eeef8a187dbb,封:[0]:6,hanzilib:横; mapped-component:提
-b048,mapped-component-comparison,提 / 横,虰,5,ab651a7a163699e7226b608caffb7c3435de390a9bb3438baa913da9bcc73074,虫:[0]:5,hanzilib:提; mapped-component:横
-b048,mapped-component-comparison,提 / 横,蚖,5,b6de68eb482dbc6cc0ce1c45a8121dacbec2fd9cb0e685f3123a23740068548b,虫:[0]:5,hanzilib:提; mapped-component:横
-b048,mapped-component-comparison,提 / 横,蛵,5,a3e278f7f22a813d70d8f9df1de2ef791f7689f28b516ac14f8eb405299e6c94,虫:[0]:5,hanzilib:提; mapped-component:横
-b048,mapped-component-comparison,提 / 横,蜎,5,a58bc86bb6d8d7786362ffd50f384581ad7695379010a6798b0ea16f6dca4dda,虫:[0]:5,hanzilib:提; mapped-component:横
-b048,mapped-component-comparison,提 / 横,螉,5,f37bc0347db277b297a780293b1a048dd243662857ca19a418ca68785028811e,虫:[0]:5,hanzilib:提; mapped-component:横
-b048,mapped-component-comparison,提 / 横,蟜,5,91e8022d79105accd3233a34216cb9874c6bb101848fe82ee53852e421068879,虫:[0]:5,hanzilib:提; mapped-component:横
-b048,mapped-component-comparison,提 / 横,蟢,5,21a493f1819515c559e75aa514407903b21f3dc279686a9c19cf26f55786295a,虫:[0]:5,hanzilib:提; mapped-component:横
-b048,mapped-component-comparison,提 / 横,蟭,5,621f57995ac44a89586287e062f7b0096e014cc5d4248fcb00616fc5e9dbb92e,虫:[0]:5,hanzilib:提; mapped-component:横
-b048,mapped-component-comparison,提 / 横,蠮,5,854709e1990141b96e8f242a7131f112d9437fec8bd9726a77c16fa3f731b337,虫:[0]:5,hanzilib:提; mapped-component:横
-b048,mapped-component-comparison,提 / 横,蠵,5,41a0309906299ae5422171056bb4877a04cb979cf98b3c7dba5ad7739a20fd99,虫:[0]:5,hanzilib:提; mapped-component:横
-b048,mapped-component-comparison,提 / 横,譭,16,56b578af02511dc24e58ad04f2d4fcca6afee442a54b45e4c5eb3a7c36361337,毁:[1]:9,hanzilib:横; mapped-component:提
-b048,mapped-component-comparison,提 / 横,鐲,20,7a779eece628c9142501c55fcaf42f8d7aa740f84268164dc60e997e224108ec,蜀:[1]:12,hanzilib:提; mapped-component:横
-b048,mapped-component-comparison,提 / 横,齱,21,192194df0dca39e8b429e641683f5abd65fdaeecc62f7048ce2cabfa8be06950,取:[1]:6,hanzilib:横; mapped-component:提
-b049,mapped-component-comparison,撇 / 竖 / 竖撇,脛,1,3773be8e792a729fecd5b9d6254b0dd1fffb39962a26647c2efe14ac49561856,⺼:[0]:1,cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
-b049,mapped-component-comparison,撇 / 竖 / 竖撇,脫,1,25b8ffc1ca2e2eeb99d30380e9406be80955a6877e49545133fdb2e0885f84c5,⺼:[0]:1,cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
-b049,mapped-component-comparison,撇 / 竖 / 竖撇,脹,1,1559a321407a0c0b1cf87ac7c8bb4293dad0ec9f4e541d9c22b731730f2afed3,⺼:[0]:1,cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
-b049,mapped-component-comparison,撇 / 竖 / 竖撇,腖,1,5ab5bf61ed25ab9f92ce3868bc4e7e7bd1e9a9ceb314d694ce914e62e00b56d8,⺼:[0]:1,cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
-b049,mapped-component-comparison,撇 / 竖 / 竖撇,腦,1,b99f4b31b28ee5b6f599b2aa9abccc9d72cd4df108c998a531205be2ff248e48,⺼:[0]:1,cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
-b049,mapped-component-comparison,撇 / 竖 / 竖撇,腫,1,2a65c357ba89b201856007cad84db880ca38ec9f0c65a9b0c5f9755eb995a71e,⺼:[0]:1,cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
-b049,mapped-component-comparison,撇 / 竖 / 竖撇,腳,1,146fbd6a11f55990a1936a36be0211c2e0239261238ae2209d9a03d302e4901d,⺼:[0]:1,cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
-b049,mapped-component-comparison,撇 / 竖 / 竖撇,腸,1,d2321ca7786fd4bd2ccce3dd9e51b8b037d555cfdec0cc8577c95021da54e183,⺼:[0]:1,cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
-b049,mapped-component-comparison,撇 / 竖 / 竖撇,膠,1,147555b2bb22d8858a94ac1a8c82cff9cceff7ca749e3948fa1c57c10ffba3a6,⺼:[0]:1,cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
-b049,mapped-component-comparison,撇 / 竖 / 竖撇,膩,1,6df1034df8ffbf3fb18652c0c8352e6272e929ca5aa2ec5869449d4187edb63a,⺼:[0]:1,cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
-b049,mapped-component-comparison,撇 / 竖 / 竖撇,膾,1,59a1bb49b33f39a7c26d1fc31492f8cab04851bb560ce05c0603d49f8119b8e4,⺼:[0]:1,cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
-b049,mapped-component-comparison,撇 / 竖 / 竖撇,膿,1,633d399eb4a38e5fe067bb01aa3d0c92e1b51fc30ab26d2e6e3d8e2898bb91e2,⺼:[0]:1,cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
-b049,mapped-component-comparison,撇 / 竖 / 竖撇,臉,1,db244d976788a4adda6fa61c5fcf3ced062db72a8faa796e5cd76356084050ae,⺼:[0]:1,cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
-b049,mapped-component-comparison,撇 / 竖 / 竖撇,臚,1,4b857ff7655ba2dbbb50e7c9e27a28f3974678a638374a470f1e20b9fb47ddb2,⺼:[0]:1,cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
-b049,mapped-component-comparison,撇 / 竖 / 竖撇,芻,5,b9ee0da3187710152427df72f5a9c9f1de60a2fdbc9d10b17842670dae1a8943,"屮:[0, 1]:3",cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
-b049,mapped-component-comparison,撇 / 竖 / 竖撇,芻,10,b9ee0da3187710152427df72f5a9c9f1de60a2fdbc9d10b17842670dae1a8943,"屮:[1, 1]:3",cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
-b049,mapped-component-comparison,撇 / 竖 / 竖撇,賁,4,4124eda642fb9dcbc5214a2d9b3415117f5f53c8e3f5ab2f9d1d611bd2591785,卉:[0]:4,cnchar-trad:竖; hanzilib:豎撇; mapped-component:撇
-b050,mapped-component-comparison,点 / 竖,䜌,5,7ecf44f8b2d6c535727e51a3186bb2fdaaa945055f5527e0d52f605779be5f37,言:[1]:5,hanzilib:點; mapped-component:竖
-b050,mapped-component-comparison,点 / 竖,䜌,11,7ecf44f8b2d6c535727e51a3186bb2fdaaa945055f5527e0d52f605779be5f37,糹:[0]:4,hanzilib:豎; mapped-component:点
-b050,mapped-component-comparison,点 / 竖,弒,10,fca1d48f00db6a2f6194adafc9bb1427046256bbae51bf000beac7257fabb51b,式:[1]:3,hanzilib:點; mapped-component:竖
-b050,mapped-component-comparison,点 / 竖,歰,6,e5a0a72ed5867c51c48e31d0dcaf9def39a19262c7aa79f95479b534c224dbd5,"刃:[0, 1]:3",hanzilib:豎; mapped-component:点
-b050,mapped-component-comparison,点 / 竖,牚,4,2f42713a638a69e4597b178d0d44e5485557ab7b61c03c7bc3e9f76226c9253a,尚:[0]:4,hanzilib:點; mapped-component:竖
-b050,mapped-component-comparison,点 / 竖,訚,1,11d5892d7b05c9b152fd03c4d003b9983d1d91638438114889f3fc823651cc1c,门:[0]:1,hanzilib:豎; mapped-component:点
-b050,mapped-component-comparison,点 / 竖,訚,2,11d5892d7b05c9b152fd03c4d003b9983d1d91638438114889f3fc823651cc1c,门:[0]:2,hanzilib:點; mapped-component:竖
-b050,mapped-component-comparison,点 / 竖,阇,1,af32654d5b555c26d9d6be9655d981abd8914d11d25ce3ff7861eef37370fa3b,门:[0]:1,hanzilib:豎; mapped-component:点
-b050,mapped-component-comparison,点 / 竖,阇,2,af32654d5b555c26d9d6be9655d981abd8914d11d25ce3ff7861eef37370fa3b,门:[0]:2,hanzilib:點; mapped-component:竖
-b050,mapped-component-comparison,点 / 竖,雲,2,8389fc7cef0d0952ecfbd4606e4040bf24c9b0f4a38c5e3898cfa8e0d1d3789f,雨:[0]:2,cnchar-trad:点2; hanzilib:點; mapped-component:竖
-b050,mapped-component-comparison,点 / 竖,電,2,54d46e18a2f13ae3fbfb071f8e4588cfaae3d4d6b0db7677fe98915324430954,雨:[0]:2,cnchar-trad:点2; hanzilib:點; mapped-component:竖
-b050,mapped-component-comparison,点 / 竖,霂,2,f91b55a7ca576885f86e694306d32eb52017ddc8ae770d4dcee8843d2a24b6db,雨:[0]:2,hanzilib:點; mapped-component:竖
-b050,mapped-component-comparison,点 / 竖,霅,2,c651456b2ce0cba549701fa2f8dc54392e5630d3cab15dc0c08b3fa2a8b0f867,雨:[0]:2,hanzilib:點; mapped-component:竖
-b050,mapped-component-comparison,点 / 竖,霝,2,0bdaa7f178620b893ffd523ae03a5321ba38fd3439a5bb0ecacf37f5ae5d5d47,雨:[0]:2,hanzilib:點; mapped-component:竖
-b050,mapped-component-comparison,点 / 竖,霡,2,3adbfb57a680c7a0318dc134f04fdb61c4b28a083d8f8b89d7ef75bfd68ab3bb,雨:[0]:2,hanzilib:點; mapped-component:竖
-b050,mapped-component-comparison,点 / 竖,靂,2,89bf7f42373f0a7f0ea03085e852a457f9c9831905fb9744d52d9c8ca5e0a14b,雨:[0]:2,cnchar-trad:点2; hanzilib:點; mapped-component:竖
-b050,mapped-component-comparison,点 / 竖,黨,4,c62de74e44f36387a2a1162e9e6b34a9dfaae0b59027338beb5635b6e5ed4555,尚:[0]:4,cnchar-trad:点2; hanzilib:點; mapped-component:竖
-b051,mapped-component-comparison,捺 / 提,跂,7,8d5f7a9a2abdc7dec31554763716895d58782b6e3e9bd7ce0b7c3712d3f168d3,足:[0]:7,hanzilib:提; mapped-component:捺
-b051,mapped-component-comparison,捺 / 提,跡,7,819f6c450888d3c5454a887169e98e01a37bee2de8bb1e4d8052a1f8bc869f31,足:[0]:7,cnchar-trad:提; hanzilib:提; mapped-component:捺
-b051,mapped-component-comparison,捺 / 提,踘,7,83dd437b4d95c06754cb08d8e09adda2b9fc7baccbc6e45f3e97fabcfadd2748,足:[0]:7,hanzilib:提; mapped-component:捺
-b051,mapped-component-comparison,捺 / 提,踥,7,601a04495051175a77cb3097b1853d07d0e7fe04315d8703b1937a5d4eab6431,足:[0]:7,hanzilib:提; mapped-component:捺
-b051,mapped-component-comparison,捺 / 提,踴,7,26f816810f12022c9045ef07973dd387781f2586d7374ce3bac7fbd5fda2fd27,足:[0]:7,cnchar-trad:提; hanzilib:提; mapped-component:捺
-b051,mapped-component-comparison,捺 / 提,踶,7,57fb294eeaa017c3711b3ead5c951712b5c2bd782b794f0019137e2181771957,足:[0]:7,hanzilib:提; mapped-component:捺
-b051,mapped-component-comparison,捺 / 提,蹟,7,aac9ed4bcd95a5c3c70d41752f3d246239135890d1efcf08449a33b628cbaa7a,足:[0]:7,hanzilib:提; mapped-component:捺
-b051,mapped-component-comparison,捺 / 提,蹡,7,3a9ff76776feec34b5db4ba0ddd9df9f4cbe523b9fda27d0758ee169d22af996,足:[0]:7,hanzilib:提; mapped-component:捺
-b051,mapped-component-comparison,捺 / 提,蹤,7,887986b1d6d51aedaba92141a45f9605d6d0c4d9add7c84a336f9e9a5ef7fcb1,足:[0]:7,cnchar-trad:提; hanzilib:提; mapped-component:捺
-b051,mapped-component-comparison,捺 / 提,蹺,7,06bbdff993999eea84da46aec7001a264caae7e494bc1a4edd607533ac9fd54f,足:[0]:7,cnchar-trad:提; hanzilib:提; mapped-component:捺
-b051,mapped-component-comparison,捺 / 提,躂,7,dfc31e946f12cec6b925d9cc641d0ed0d5589a7345cec1191e8b1606390e176a,足:[0]:7,cnchar-trad:提; hanzilib:提; mapped-component:捺
-b051,mapped-component-comparison,捺 / 提,躍,7,166fb86d7b0bb2dcefb7a63880c8ed635c4b0c82f2a4323489a0fe2935e0f059,足:[0]:7,cnchar-trad:提; hanzilib:提; mapped-component:捺
-b051,mapped-component-comparison,捺 / 提,躑,7,de529fd1996561ffa13573ff7523721148f7e68604aebfad3e6a0da05a7ae727,足:[0]:7,cnchar-trad:提; hanzilib:提; mapped-component:捺
-b051,mapped-component-comparison,捺 / 提,躓,7,b3f351324b30c063afb9a547b4f2c15131ae021b22c8f8b431290faf539a15f9,足:[0]:7,cnchar-trad:提; hanzilib:提; mapped-component:捺
-b051,mapped-component-comparison,捺 / 提,躕,7,690551dfcdd5a2a2fd930d45baf49625f3874d0f229e744f2ea776dd4e71256a,足:[0]:7,cnchar-trad:提; hanzilib:提; mapped-component:捺
-b051,mapped-component-comparison,捺 / 提,躡,7,02289ed0e92cde812acbb1813df9458189446441a9df53b780c389144cb7d3d1,足:[0]:7,cnchar-trad:提; hanzilib:提; mapped-component:捺
-b052,mapped-component-comparison,横 / 竖,戜,7,8e9f4eac0a2cf4ce649f59764a0085be0313c4beca775a493edcddb047786a45,呈:[1]:6,hanzilib:横; mapped-component:竖
-b052,mapped-component-comparison,横 / 竖,歰,7,e5a0a72ed5867c51c48e31d0dcaf9def39a19262c7aa79f95479b534c224dbd5,"止:[1, 0]:1",hanzilib:横; mapped-component:竖
-b052,mapped-component-comparison,横 / 竖,爯,8,5f34cb819f2dbb1944f648dd33416141a7e7cbde848a117080e2303b6639035e,冉:[1]:4,hanzilib:豎; mapped-component:横
-b052,mapped-component-comparison,横 / 竖,瑪,6,acbfd8991a79a642814880c079a82b7ca61c69757299caed4170f16fb3fbe393,馬:[1]:2,cnchar-trad:竖; hanzilib:豎; mapped-component:横
-b052,mapped-component-comparison,横 / 竖,羕,5,5b84dbe0298a74b4fae15d9619ec1f538681bfd443d0003d52c6840104e26c81,羊:[0]:5,hanzilib:豎; mapped-component:横
-b052,mapped-component-comparison,横 / 竖,羨,5,57810967728f5ea9e0d5f3386e03ce870eaedf0ba9283e31f36aa18199d11ca0,羊:[0]:5,cnchar-trad:竖; hanzilib:豎; mapped-component:横
-b052,mapped-component-comparison,横 / 竖,闖,10,96256c4f39a0c80285451d11535931f980950bc6a7b1cdeb46db54b2c60ae53b,馬:[1]:2,cnchar-trad:竖; hanzilib:豎; mapped-component:横
-b052,mapped-component-comparison,横 / 竖,韱,9,3d1365f44f13939debcbef7b26ee9c035b705d2dfd6d0454ace4ba2ed834ead5,"韭:[1, 1]:4",hanzilib:豎; mapped-component:横
-b052,mapped-component-comparison,横 / 竖,韱,10,3d1365f44f13939debcbef7b26ee9c035b705d2dfd6d0454ace4ba2ed834ead5,"韭:[1, 1]:5",hanzilib:横; mapped-component:竖
-b052,mapped-component-comparison,横 / 竖,韱,13,3d1365f44f13939debcbef7b26ee9c035b705d2dfd6d0454ace4ba2ed834ead5,"韭:[1, 1]:8",hanzilib:豎; mapped-component:横
-b052,mapped-component-comparison,横 / 竖,馱,2,590894a1a7f4f2c0b6f39bedbd61f9b3eb2fc7855a739a5cf01f5933368a6865,馬:[0]:2,cnchar-trad:竖; hanzilib:豎; mapped-component:横
-b052,mapped-component-comparison,横 / 竖,駮,2,38af6e001a23d669c96a70d0e721504185ccb2933e2a65dca5ea84c1bcf42c94,馬:[0]:2,hanzilib:豎; mapped-component:横
-b052,mapped-component-comparison,横 / 竖,騎,2,3672ada83f3be1109397a617c834b1936c17d7b3c93a963fa12a604192c440aa,馬:[0]:2,cnchar-trad:竖; hanzilib:豎; mapped-component:横
-b052,mapped-component-comparison,横 / 竖,驎,2,8268dd323ab5eb703a0b92985cdec980b926391ca799c79ffabd47a25665a2de,馬:[0]:2,hanzilib:豎; mapped-component:横
-b052,mapped-component-comparison,横 / 竖,鱔,17,207356d926d281a4df9d02375fc597b0ee2ad2f273c68223e689c7243001903a,善:[1]:6,hanzilib:横; mapped-component:竖
-b053,mapped-component-comparison,竖 / 竖撇,屰,6,07c2286754359b534b086832b118aa14d9def20545de0d87ec8c0608651b4847,屮:[1]:3,hanzilib:豎撇; mapped-component:竖
-b053,mapped-component-comparison,竖 / 竖撇,歰,9,e5a0a72ed5867c51c48e31d0dcaf9def39a19262c7aa79f95479b534c224dbd5,"止:[1, 0]:3",hanzilib:豎撇; mapped-component:竖
-b053,mapped-component-comparison,竖 / 竖撇,癒,9,c25041c70429e54fe28c4db18d9997d088354c609f7031137f057c1b4becb00c,愈:[1]:4,hanzilib:豎撇; mapped-component:竖
-b053,mapped-component-comparison,竖 / 竖撇,肙,4,75b04bef24d3a3a870cd5ddaf7456b58e1b11597b7874fcf02af152c774b9d46,⺼:[1]:1,hanzilib:豎撇; mapped-component:竖
-b053,mapped-component-comparison,竖 / 竖撇,肰,1,7579a7bd7728350eea4f1ece6f1083ff59c6cbc83a62c6230b859ce5d688e020,⺼:[0]:1,hanzilib:豎撇; mapped-component:竖
-b053,mapped-component-comparison,竖 / 竖撇,胠,1,2fc4e610b5dfce7f6b5349d4ad3ae0c5970919158d78f85e61c0fbab44b4d5c7,⺼:[0]:1,hanzilib:豎撇; mapped-component:竖
-b053,mapped-component-comparison,竖 / 竖撇,脢,1,4bfaeb5c299e86250bdf5a430ca847a78db182e30175d4d3354b348af4559622,⺼:[0]:1,hanzilib:豎撇; mapped-component:竖
-b053,mapped-component-comparison,竖 / 竖撇,脷,1,735bb2099e47a9844b33a82d973363fa5e2b968e251b180d065ab71ffe647431,⺼:[0]:1,hanzilib:豎撇; mapped-component:竖
-b053,mapped-component-comparison,竖 / 竖撇,膕,1,2b83cd726f86b98ef2f716ec3563d5ee414a3df86ea365918544f6b1cca22ef3,⺼:[0]:1,hanzilib:豎撇; mapped-component:竖
-b053,mapped-component-comparison,竖 / 竖撇,膲,1,d4813a8f6efd1e7be55fd3eaf7d10b5f64e488db5ee6ab542afc4931827d90e5,⺼:[0]:1,hanzilib:豎撇; mapped-component:竖
-b053,mapped-component-comparison,竖 / 竖撇,臜,1,06e4febcab695e885b3072cb532ad18de185c8e856770c7a004b0853187c15c9,⺼:[0]:1,hanzilib:豎撇; mapped-component:竖
-b053,mapped-component-comparison,竖 / 竖撇,臢,1,652f9ac98b040ee2b52e54991f3ffcef796558e313507ac52345a9caa53376b5,⺼:[0]:1,hanzilib:豎撇; mapped-component:竖
-b053,mapped-component-comparison,竖 / 竖撇,辥,3,e40efd418134c9cf842d76aa78c5845770f6c9d907dcf0c5dbb456c635a7ff16,"屮:[0, 0]:3",hanzilib:豎撇; mapped-component:竖
-b054,mapped-component-comparison,竖折弯钩 / 竖折折钩,咢,9,0ff06b4939ef0bff054e54dadde9415b73293848a6bd5be0f58e683cb29b01e2,亏:[1]:3,hanzilib:豎折彎鉤; mapped-component:竖折折钩
-b054,mapped-component-comparison,竖折弯钩 / 竖折折钩,弮,9,ef84b51896076d1256115f4c7b5d739d99d859b02f0af40d33dcda1483a80e0f,弓:[1]:3,hanzilib:豎折彎鉤; mapped-component:竖折折钩
-b054,mapped-component-comparison,竖折弯钩 / 竖折折钩,彆,14,dbf878f839e75354fb5f362332e5d7ee608ae9517d6527430f71af5df5886d89,弓:[1]:3,hanzilib:豎折彎鉤; mapped-component:竖折折钩
-b054,mapped-component-comparison,竖折弯钩 / 竖折折钩,彊,3,9986ff82eb4d20bedda2a8ca4930746a36c2e67ac553dd1471f944c5cb563bf3,弓:[0]:3,hanzilib:豎折彎鉤; mapped-component:竖折折钩
-b054,mapped-component-comparison,竖折弯钩 / 竖折折钩,袴,11,8e241b5b31a96804341e67f3f98b6ef6013a50f95c2597ab529a1e887f3b7f40,夸:[1]:6,hanzilib:豎折彎鉤; mapped-component:竖折折钩
-b054,mapped-component-comparison,竖折弯钩 / 竖折折钩,骦,2,daf86b6d51b3a5a9c8851dc629d20266175d73ef231bf735c099012e00ea5918,马:[0]:2,hanzilib:豎折彎鉤; mapped-component:竖折折钩
-b054,mapped-component-comparison,竖折弯钩 / 竖折折钩,鸧,8,ede535aa1b1e1e4931769320e3828e70b3161c53e310ae812268f18f1eebe282,鸟:[1]:4,hanzilib:豎折彎鉤; mapped-component:竖折折钩
-b054,mapped-component-comparison,竖折弯钩 / 竖折折钩,鸰,9,8ae83b2144691091da85ddeb7141eff6aa286c6e676bff1e51d30f229daacfce,鸟:[1]:4,hanzilib:豎折彎鉤; mapped-component:竖折折钩
-b054,mapped-component-comparison,竖折弯钩 / 竖折折钩,鸻,10,82ae9688135841ddc324a9284b31e101b97bda8c4f57d60e6083002fc49d2c5d,鸟:[1]:4,hanzilib:豎折彎鉤; mapped-component:竖折折钩
-b054,mapped-component-comparison,竖折弯钩 / 竖折折钩,鹍,12,d91f5c8f757cfba2d5cef964dd42c91d54962a97b47ab722ae209044950fc7ef,鸟:[1]:4,hanzilib:豎折彎鉤; mapped-component:竖折折钩
-b054,mapped-component-comparison,竖折弯钩 / 竖折折钩,鹙,13,93dd8629a9078f4a7f9f40b78bf87d224a2ffdeb1f57f7cdaa99a1481c67ca68,鸟:[1]:4,hanzilib:豎折彎鉤; mapped-component:竖折折钩
-b054,mapped-component-comparison,竖折弯钩 / 竖折折钩,鹴,21,1137ae88c72841dabeff332c31216bb52e2e22d2a2780a8efe50fd77704ed655,鸟:[1]:4,hanzilib:豎折彎鉤; mapped-component:竖折折钩
-b055,mapped-component-comparison,撇折 / 竖折,枒,6,acfab3612772b15dd884437a99155e876b173b1ff406185c3b529b330b100cc9,牙:[1]:2,hanzilib:豎折; mapped-component:撇折
-b055,mapped-component-comparison,撇折 / 竖折,梿,6,1f5a373613fa67d473e28b1a7e669ce5e0785583f3a95ea3908dbd0acff855f1,连:[1]:2,hanzilib:豎折; mapped-component:撇折
-b055,mapped-component-comparison,撇折 / 竖折,牚,10,2f42713a638a69e4597b178d0d44e5485557ab7b61c03c7bc3e9f76226c9253a,牙:[1]:2,hanzilib:豎折; mapped-component:撇折
-b055,mapped-component-comparison,撇折 / 竖折,玡,6,4dd1bfeec499ab8effaa53113558d9e5e31e3a03ffacec02942d99b4970f8ebe,牙:[1]:2,hanzilib:豎折; mapped-component:撇折
-b055,mapped-component-comparison,撇折 / 竖折,粦,11,9fc2d77734811bce0f9ebd66f1110acacc86f126f4e5518b7f3a95c23c2514e1,舛:[1]:5,hanzilib:豎折; mapped-component:撇折
-b055,mapped-component-comparison,撇折 / 竖折,袯,6,eff19d257f6fa00f23aeadb589a179cd77d04789b5bb7f26d7a381c0f5536b03,发:[1]:1,hanzilib:豎折; mapped-component:撇折
-b055,mapped-component-comparison,撇折 / 竖折,辌,2,bd7aeef03cf02889a2d945a9ca7e26c14f6e43e6b06177bd33d0d9bfcc3d334f,车:[0]:2,hanzilib:豎折; mapped-component:撇折
-b055,mapped-component-comparison,撇折 / 竖折,辒,2,403013485fadb271c21682e7cdaef4f0d8c2436edbba63738b554f6a6a555a19,车:[0]:2,hanzilib:豎折; mapped-component:撇折
-b055,mapped-component-comparison,撇折 / 竖折,酦,8,9e933bbeee73a61c56d67eda05213675499de5671fdd2b7989031903ac2cd928,发:[1]:1,hanzilib:豎折; mapped-component:撇折
-b056,mapped-component-comparison,捺 / 提捺,圙,4,60fab4426171e7a0cfa89a04134f112888dec773d866e743660e632d9655a374,"八:[1, 0]:2",hanzilib:提捺; mapped-component:捺
-b056,mapped-component-comparison,捺 / 提捺,垯,9,6c84b54e452c95eee2c45cc5caf695a459bda37f64b85c93e76e5e65d6f3043e,达:[1]:6,hanzilib:提捺; mapped-component:捺
-b056,mapped-component-comparison,捺 / 提捺,夌,5,36c266ad750736882de7ab9574b6b4ce1c5310f6cfecc7aca0184947ea30dbdb,"八:[0, 1]:2",hanzilib:提捺; mapped-component:捺
-b056,mapped-component-comparison,捺 / 提捺,梿,11,1f5a373613fa67d473e28b1a7e669ce5e0785583f3a95ea3908dbd0acff855f1,连:[1]:7,hanzilib:提捺; mapped-component:捺
-b056,mapped-component-comparison,捺 / 提捺,畟,7,b23c2f33dbf665eca39d364308acf7f1339088a6a4052b88b43fb5611a17de3e,"八:[0, 1]:2",hanzilib:提捺; mapped-component:捺
-b056,mapped-component-comparison,捺 / 提捺,瞇,14,afb8f827684db627444a389a99a0a499f48f0afa234d4bed846d763c2989cf2d,迷:[1]:9,hanzilib:提捺; mapped-component:捺
-b056,mapped-component-comparison,捺 / 提捺,簉,16,f41afe177cda7873ae7bf8d5982c6787ecf839b7edd045e994f65a9d22e7e6ab,造:[1]:10,hanzilib:提捺; mapped-component:捺
-b056,mapped-component-comparison,捺 / 提捺,邠,2,ecc8c43640e6a8874de2bd41a2270ed3316a0590b9678ca6388fa47f9c25cb38,分:[0]:2,hanzilib:提捺; mapped-component:捺
-b057,mapped-component-comparison,撇 / 横,巵,1,0a430fb87b67a925437589d0f4e79c9566f43638ae4ee7428c8cc99011dbb922,"厂:[0, 0]:1",hanzilib:撇; mapped-component:横
-b057,mapped-component-comparison,撇 / 横,戶,4,32283b346084ca990dd6927c0dbd0958e974705bf4d7527b30dbe3cd16dc6f10,尸:[1]:3,cnchar-trad:横; hanzilib:横; mapped-component:撇
-b057,mapped-component-comparison,撇 / 横,歰,5,e5a0a72ed5867c51c48e31d0dcaf9def39a19262c7aa79f95479b534c224dbd5,"刃:[0, 1]:2",hanzilib:横; mapped-component:撇
-b057,mapped-component-comparison,撇 / 横,烕,6,80a9d9bdd5f8025dd7cc41b87db0a326d19684a3a71ae65511afd5312579c6c7,灭:[1]:4,hanzilib:横; mapped-component:撇
-b057,mapped-component-comparison,撇 / 横,虒,1,53e8c6b8b7b526d0d4c136715a71f4e43a0517b558325c94542746cb82117ec2,厂:[0]:1,hanzilib:撇; mapped-component:横
-b057,mapped-component-comparison,撇 / 横,韱,7,3d1365f44f13939debcbef7b26ee9c035b705d2dfd6d0454ace4ba2ed834ead5,"韭:[1, 1]:2",hanzilib:撇; mapped-component:横
-b057,mapped-component-comparison,撇 / 横,韱,16,3d1365f44f13939debcbef7b26ee9c035b705d2dfd6d0454ace4ba2ed834ead5,"戈:[1, 0]:3",hanzilib:横; mapped-component:撇
-b058,mapped-component-comparison,斜钩 / 横,弒,9,fca1d48f00db6a2f6194adafc9bb1427046256bbae51bf000beac7257fabb51b,式:[1]:2,hanzilib:斜鉤; mapped-component:横
-b058,mapped-component-comparison,斜钩 / 横,戜,9,8e9f4eac0a2cf4ce649f59764a0085be0313c4beca775a493edcddb047786a45,戈:[0]:2,hanzilib:横; mapped-component:斜钩
-b058,mapped-component-comparison,斜钩 / 横,烕,3,80a9d9bdd5f8025dd7cc41b87db0a326d19684a3a71ae65511afd5312579c6c7,灭:[1]:1,hanzilib:斜鉤; mapped-component:横
-b058,mapped-component-comparison,斜钩 / 横,觱,3,42b5e5c4734460c47eb5ee821f81841d82658810ef3402ed131a4fb3595fe5ea,咸:[0]:3,hanzilib:斜鉤; mapped-component:横
-b058,mapped-component-comparison,斜钩 / 横,轗,10,88653929b486235cc761f09c466c6593de2b2cde6326e9a010273d34bc0c133b,感:[1]:3,hanzilib:斜鉤; mapped-component:横
-b058,mapped-component-comparison,斜钩 / 横,韱,15,3d1365f44f13939debcbef7b26ee9c035b705d2dfd6d0454ace4ba2ed834ead5,"戈:[1, 0]:2",hanzilib:横; mapped-component:斜钩
-b059,mapped-component-comparison,斜钩 / 竖,弒,12,fca1d48f00db6a2f6194adafc9bb1427046256bbae51bf000beac7257fabb51b,式:[1]:5,hanzilib:豎; mapped-component:斜钩
-b059,mapped-component-comparison,斜钩 / 竖,戜,2,8e9f4eac0a2cf4ce649f59764a0085be0313c4beca775a493edcddb047786a45,呈:[1]:1,hanzilib:斜鉤; mapped-component:竖
-b059,mapped-component-comparison,斜钩 / 竖,觱,7,42b5e5c4734460c47eb5ee821f81841d82658810ef3402ed131a4fb3595fe5ea,咸:[0]:7,hanzilib:豎; mapped-component:斜钩
-b059,mapped-component-comparison,斜钩 / 竖,轗,14,88653929b486235cc761f09c466c6593de2b2cde6326e9a010273d34bc0c133b,感:[1]:7,hanzilib:豎; mapped-component:斜钩
-b059,mapped-component-comparison,斜钩 / 竖,韱,6,3d1365f44f13939debcbef7b26ee9c035b705d2dfd6d0454ace4ba2ed834ead5,"韭:[1, 1]:1",hanzilib:斜鉤; mapped-component:竖
-b060,mapped-component-comparison,横折钩 / 横撇 / 横钩,諦,13,744b58281605ea28752a8d55449270510f95a238d8e8f257d2221cb00cca76b7,帝:[1]:6,cnchar-trad:横折钩; hanzilib:横鉤; mapped-component:横撇
-b060,mapped-component-comparison,横折钩 / 横撇 / 横钩,雲,3,8389fc7cef0d0952ecfbd4606e4040bf24c9b0f4a38c5e3898cfa8e0d1d3789f,雨:[0]:3,cnchar-trad:横撇|横钩; hanzilib:横鉤; mapped-component:横折钩
-b060,mapped-component-comparison,横折钩 / 横撇 / 横钩,電,3,54d46e18a2f13ae3fbfb071f8e4588cfaae3d4d6b0db7677fe98915324430954,雨:[0]:3,cnchar-trad:横撇|横钩; hanzilib:横鉤; mapped-component:横折钩
-b060,mapped-component-comparison,横折钩 / 横撇 / 横钩,靂,3,89bf7f42373f0a7f0ea03085e852a457f9c9831905fb9744d52d9c8ca5e0a14b,雨:[0]:3,cnchar-trad:横撇|横钩; hanzilib:横鉤; mapped-component:横折钩
-b060,mapped-component-comparison,横折钩 / 横撇 / 横钩,黨,5,c62de74e44f36387a2a1162e9e6b34a9dfaae0b59027338beb5635b6e5ed4555,尚:[0]:5,cnchar-trad:横撇|横钩; hanzilib:横鉤; mapped-component:横折钩
-b061,mapped-component-comparison,横折钩 / 横钩,牚,5,2f42713a638a69e4597b178d0d44e5485557ab7b61c03c7bc3e9f76226c9253a,尚:[0]:5,hanzilib:横鉤; mapped-component:横折钩
-b061,mapped-component-comparison,横折钩 / 横钩,霂,3,f91b55a7ca576885f86e694306d32eb52017ddc8ae770d4dcee8843d2a24b6db,雨:[0]:3,hanzilib:横鉤; mapped-component:横折钩
-b061,mapped-component-comparison,横折钩 / 横钩,霅,3,c651456b2ce0cba549701fa2f8dc54392e5630d3cab15dc0c08b3fa2a8b0f867,雨:[0]:3,hanzilib:横鉤; mapped-component:横折钩
-b061,mapped-component-comparison,横折钩 / 横钩,霝,3,0bdaa7f178620b893ffd523ae03a5321ba38fd3439a5bb0ecacf37f5ae5d5d47,雨:[0]:3,hanzilib:横鉤; mapped-component:横折钩
-b061,mapped-component-comparison,横折钩 / 横钩,霡,3,3adbfb57a680c7a0318dc134f04fdb61c4b28a083d8f8b89d7ef75bfd68ab3bb,雨:[0]:3,hanzilib:横鉤; mapped-component:横折钩
-b062,mapped-component-comparison,扁斜钩 / 斜钩,喼,10,119dfd2d668150d21e172133bdc4db4b2233ef11fb46454e0a9d5aa4e79e1935,急:[1]:7,hanzilib:扁斜鉤; mapped-component:斜钩
-b062,mapped-component-comparison,扁斜钩 / 斜钩,瘜,13,32a8b49935b99c9e327c2ca427d8a939aafb15300566c56ed338c54264357f4f,息:[1]:8,hanzilib:扁斜鉤; mapped-component:斜钩
-b062,mapped-component-comparison,扁斜钩 / 斜钩,癒,16,c25041c70429e54fe28c4db18d9997d088354c609f7031137f057c1b4becb00c,愈:[1]:11,hanzilib:扁斜鉤; mapped-component:斜钩
-b062,mapped-component-comparison,扁斜钩 / 斜钩,轗,18,88653929b486235cc761f09c466c6593de2b2cde6326e9a010273d34bc0c133b,感:[1]:11,hanzilib:扁斜鉤; mapped-component:斜钩
-b063,mapped-component-comparison,横 / 横折,戜,6,8e9f4eac0a2cf4ce649f59764a0085be0313c4beca775a493edcddb047786a45,呈:[1]:5,hanzilib:横折; mapped-component:横
-b063,mapped-component-comparison,横 / 横折,戶,3,32283b346084ca990dd6927c0dbd0958e974705bf4d7527b30dbe3cd16dc6f10,尸:[1]:2,cnchar-trad:横折; hanzilib:横折; mapped-component:横
-b063,mapped-component-comparison,横 / 横折,痾,11,fa1f3ed314a603b9083f1f6f1d2df72433e98433134e1e3aaf08abc5ba4633cf,阿:[1]:6,hanzilib:横折; mapped-component:横
-b063,mapped-component-comparison,横 / 横折,齮,22,2da12701233bcddc65cb0f84088a06ef71d69eda73c46fed7374e8a5f68d80d0,奇:[1]:7,hanzilib:横折; mapped-component:横
-b064,mapped-component-comparison,横折 / 横折折撇,垯,8,6c84b54e452c95eee2c45cc5caf695a459bda37f64b85c93e76e5e65d6f3043e,达:[1]:5,hanzilib:横折; mapped-component:横折折撇
-b064,mapped-component-comparison,横折 / 横折折撇,梿,10,1f5a373613fa67d473e28b1a7e669ce5e0785583f3a95ea3908dbd0acff855f1,连:[1]:6,hanzilib:横折; mapped-component:横折折撇
-b064,mapped-component-comparison,横折 / 横折折撇,瞇,13,afb8f827684db627444a389a99a0a499f48f0afa234d4bed846d763c2989cf2d,迷:[1]:8,hanzilib:横折; mapped-component:横折折撇
-b064,mapped-component-comparison,横折 / 横折折撇,簉,15,f41afe177cda7873ae7bf8d5982c6787ecf839b7edd045e994f65a9d22e7e6ab,造:[1]:9,hanzilib:横折; mapped-component:横折折撇
-b065,mapped-component-comparison,横折 / 点,䜌,6,7ecf44f8b2d6c535727e51a3186bb2fdaaa945055f5527e0d52f605779be5f37,言:[1]:6,hanzilib:點; mapped-component:横折
-b065,mapped-component-comparison,横折 / 点,䜌,12,7ecf44f8b2d6c535727e51a3186bb2fdaaa945055f5527e0d52f605779be5f37,糹:[0]:5,hanzilib:横折; mapped-component:点
-b065,mapped-component-comparison,横折 / 点,觱,5,42b5e5c4734460c47eb5ee821f81841d82658810ef3402ed131a4fb3595fe5ea,咸:[0]:5,hanzilib:點; mapped-component:横折
-b065,mapped-component-comparison,横折 / 点,轗,12,88653929b486235cc761f09c466c6593de2b2cde6326e9a010273d34bc0c133b,感:[1]:5,hanzilib:點; mapped-component:横折
-b066,mapped-component-comparison,横折弯钩 / 横斜弯钩,乶,8,a5679482b7a5f8dcc6d6a8ccb4498ed54fc4bd40bc577e16cef76c0461e34d99,乙:[1]:1,hanzilib:横斜彎鉤; mapped-component:横折弯钩
-b066,mapped-component-comparison,横折弯钩 / 横斜弯钩,扢,6,c811f2423c15a23288a3896bb4b821a09b998de2f92e00e0f1cad78e1efe2835,乞:[1]:3,hanzilib:横斜彎鉤; mapped-component:横折弯钩
-b066,mapped-component-comparison,横折弯钩 / 横斜弯钩,矻,8,728228059156cdcdaae80a55cb2f4b2f44cb37dd2c6238e63d2f97b4ee4194b2,乞:[1]:3,hanzilib:横斜彎鉤; mapped-component:横折弯钩
-b066,mapped-component-comparison,横折弯钩 / 横斜弯钩,穵,6,58133c67b7261b12cd39a7152c5bd810a70ea798a9fd2b08faf7fa432f5af7c3,乙:[1]:1,hanzilib:横斜彎鉤; mapped-component:横折弯钩
-b067,mapped-component-comparison,横折弯钩 / 横斜钩,氜,4,c2d843ef887d06ce8aaa526cf6e704ba8e0076b3bc39b5205d2d3f5481783a7c,气:[0]:4,hanzilib:横折彎鉤; mapped-component:横斜钩
-b067,mapped-component-comparison,横折弯钩 / 横斜钩,猇,11,6da2e82d635f2bccef505bf874649355fbb1d0031ac9e84adc5464a5e36f3a82,虎:[1]:8,hanzilib:横折彎鉤; mapped-component:横斜钩
-b067,mapped-component-comparison,横折弯钩 / 横斜钩,虒,10,53e8c6b8b7b526d0d4c136715a71f4e43a0517b558325c94542746cb82117ec2,虎:[1]:8,hanzilib:横折彎鉤; mapped-component:横斜钩
-b067,mapped-component-comparison,横折弯钩 / 横斜钩,飐,2,16ab6378771bb695d66a474552827b6672ca9c6466c3c368b0a1cad2d1533231,风:[0]:2,hanzilib:横折彎鉤; mapped-component:横斜钩
-b068,mapped-component-comparison,竖 / 竖钩,弒,4,fca1d48f00db6a2f6194adafc9bb1427046256bbae51bf000beac7257fabb51b,杀:[0]:4,hanzilib:豎; mapped-component:竖钩
-b068,mapped-component-comparison,竖 / 竖钩,痾,9,fa1f3ed314a603b9083f1f6f1d2df72433e98433134e1e3aaf08abc5ba4633cf,阿:[1]:4,hanzilib:豎鉤; mapped-component:竖
-b068,mapped-component-comparison,竖 / 竖钩,雜,8,70d3be5f305bd924a709c7e6cfa87097ed5a4aed8a279ef60dc470b04e341d4c,"木:[0, 2]:2",cnchar-trad:竖钩; hanzilib:豎鉤; mapped-component:竖
-b068,mapped-component-comparison,竖 / 竖钩,齮,20,2da12701233bcddc65cb0f84088a06ef71d69eda73c46fed7374e8a5f68d80d0,奇:[1]:5,hanzilib:豎鉤; mapped-component:竖
-b069,mapped-component-comparison,捺 / 提捺 / 点,兩,6,39664edce656721e4fc9720a1583c9625f027965920d4ff86b9ac41821ebe672,"入:[1, 1, 0]:2",cnchar-trad:点; hanzilib:提捺; mapped-component:捺
-b069,mapped-component-comparison,捺 / 提捺 / 点,兩,8,39664edce656721e4fc9720a1583c9625f027965920d4ff86b9ac41821ebe672,"入:[1, 1, 1]:2",cnchar-trad:点; hanzilib:提捺; mapped-component:捺
-b069,mapped-component-comparison,捺 / 提捺 / 点,頒,2,849cd117102f78d9ffeb1cda605934af9ab5b7f8a79254a559b01e92c90b98eb,分:[0]:2,cnchar-trad:点; hanzilib:提捺; mapped-component:捺
-b070,mapped-component-comparison,撇 / 横折,戜,3,8e9f4eac0a2cf4ce649f59764a0085be0313c4beca775a493edcddb047786a45,呈:[1]:2,hanzilib:撇; mapped-component:横折
-b070,mapped-component-comparison,撇 / 横折,觱,8,42b5e5c4734460c47eb5ee821f81841d82658810ef3402ed131a4fb3595fe5ea,咸:[0]:8,hanzilib:横折; mapped-component:撇
-b070,mapped-component-comparison,撇 / 横折,轗,15,88653929b486235cc761f09c466c6593de2b2cde6326e9a010273d34bc0c133b,感:[1]:8,hanzilib:横折; mapped-component:撇
-b071,mapped-component-comparison,撇折 / 横,䜌,2,7ecf44f8b2d6c535727e51a3186bb2fdaaa945055f5527e0d52f605779be5f37,言:[1]:2,hanzilib:撇折; mapped-component:横
-b071,mapped-component-comparison,撇折 / 横,䜌,8,7ecf44f8b2d6c535727e51a3186bb2fdaaa945055f5527e0d52f605779be5f37,糹:[0]:1,hanzilib:横; mapped-component:撇折
-b071,mapped-component-comparison,撇折 / 横,䜌,9,7ecf44f8b2d6c535727e51a3186bb2fdaaa945055f5527e0d52f605779be5f37,糹:[0]:2,hanzilib:横; mapped-component:撇折
-b072,mapped-component-comparison,横折弯 / 横折折,燬,15,16e13b03c7663a265602f2f9b2380b6449ff04ea9f991a7b6f1d6cfcec38699f,毁:[1]:11,hanzilib:横折彎; mapped-component:横折折
-b072,mapped-component-comparison,横折弯 / 横折折,蠮,15,854709e1990141b96e8f242a7131f112d9437fec8bd9726a77c16fa3f731b337,翳:[1]:9,hanzilib:横折彎; mapped-component:横折折
-b072,mapped-component-comparison,横折弯 / 横折折,譭,18,56b578af02511dc24e58ad04f2d4fcca6afee442a54b45e4c5eb3a7c36361337,毁:[1]:11,hanzilib:横折彎; mapped-component:横折折
+b046,mapped-component-comparison,撇 / 竖,垔,4,3e448a0299c19948565cc6e56a96049e7d24ddb11702ecea52611241f3ae59af,西:[0]:4,hanzilib:豎; mapped-component:撇
+b046,mapped-component-comparison,撇 / 竖,戜,10,8e9f4eac0a2cf4ce649f59764a0085be0313c4beca775a493edcddb047786a45,戈:[0]:3,hanzilib:豎; mapped-component:撇
+b046,mapped-component-comparison,撇 / 竖,歨,7,ea8ab0f484ded027aa25f863065f6ce592c141a8b8eac537228bb1280a3d498a,止:[1]:3,hanzilib:撇; mapped-component:竖
+b046,mapped-component-comparison,撇 / 竖,觱,4,42b5e5c4734460c47eb5ee821f81841d82658810ef3402ed131a4fb3595fe5ea,咸:[0]:4,hanzilib:撇; mapped-component:竖
+b046,mapped-component-comparison,撇 / 竖,跂,6,8d5f7a9a2abdc7dec31554763716895d58782b6e3e9bd7ce0b7c3712d3f168d3,足:[0]:6,hanzilib:豎; mapped-component:撇
+b046,mapped-component-comparison,撇 / 竖,跡,6,819f6c450888d3c5454a887169e98e01a37bee2de8bb1e4d8052a1f8bc869f31,足:[0]:6,cnchar-trad:竖; hanzilib:豎; mapped-component:撇
+b046,mapped-component-comparison,撇 / 竖,踘,6,83dd437b4d95c06754cb08d8e09adda2b9fc7baccbc6e45f3e97fabcfadd2748,足:[0]:6,hanzilib:豎; mapped-component:撇
+b046,mapped-component-comparison,撇 / 竖,踥,6,601a04495051175a77cb3097b1853d07d0e7fe04315d8703b1937a5d4eab6431,足:[0]:6,hanzilib:豎; mapped-component:撇
+b046,mapped-component-comparison,撇 / 竖,踴,6,26f816810f12022c9045ef07973dd387781f2586d7374ce3bac7fbd5fda2fd27,足:[0]:6,cnchar-trad:竖; hanzilib:豎; mapped-component:撇
+b046,mapped-component-comparison,撇 / 竖,踶,6,57fb294eeaa017c3711b3ead5c951712b5c2bd782b794f0019137e2181771957,足:[0]:6,hanzilib:豎; mapped-component:撇
+b046,mapped-component-comparison,撇 / 竖,蹟,6,aac9ed4bcd95a5c3c70d41752f3d246239135890d1efcf08449a33b628cbaa7a,足:[0]:6,hanzilib:豎; mapped-component:撇
+b046,mapped-component-comparison,撇 / 竖,蹡,6,3a9ff76776feec34b5db4ba0ddd9df9f4cbe523b9fda27d0758ee169d22af996,足:[0]:6,hanzilib:豎; mapped-component:撇
+b046,mapped-component-comparison,撇 / 竖,蹤,6,887986b1d6d51aedaba92141a45f9605d6d0c4d9add7c84a336f9e9a5ef7fcb1,足:[0]:6,cnchar-trad:竖; hanzilib:豎; mapped-component:撇
+b046,mapped-component-comparison,撇 / 竖,蹺,6,06bbdff993999eea84da46aec7001a264caae7e494bc1a4edd607533ac9fd54f,足:[0]:6,cnchar-trad:竖; hanzilib:豎; mapped-component:撇
+b046,mapped-component-comparison,撇 / 竖,躂,6,dfc31e946f12cec6b925d9cc641d0ed0d5589a7345cec1191e8b1606390e176a,足:[0]:6,cnchar-trad:竖; hanzilib:豎; mapped-component:撇
+b046,mapped-component-comparison,撇 / 竖,躍,6,166fb86d7b0bb2dcefb7a63880c8ed635c4b0c82f2a4323489a0fe2935e0f059,足:[0]:6,cnchar-trad:竖; hanzilib:豎; mapped-component:撇
+b046,mapped-component-comparison,撇 / 竖,躑,6,de529fd1996561ffa13573ff7523721148f7e68604aebfad3e6a0da05a7ae727,足:[0]:6,cnchar-trad:竖; hanzilib:豎; mapped-component:撇
+b046,mapped-component-comparison,撇 / 竖,躓,6,b3f351324b30c063afb9a547b4f2c15131ae021b22c8f8b431290faf539a15f9,足:[0]:6,cnchar-trad:竖; hanzilib:豎; mapped-component:撇
+b046,mapped-component-comparison,撇 / 竖,躕,6,690551dfcdd5a2a2fd930d45baf49625f3874d0f229e744f2ea776dd4e71256a,足:[0]:6,cnchar-trad:竖; hanzilib:豎; mapped-component:撇
+b046,mapped-component-comparison,撇 / 竖,躡,6,02289ed0e92cde812acbb1813df9458189446441a9df53b780c389144cb7d3d1,足:[0]:6,cnchar-trad:竖; hanzilib:豎; mapped-component:撇
+b046,mapped-component-comparison,撇 / 竖,轗,11,88653929b486235cc761f09c466c6593de2b2cde6326e9a010273d34bc0c133b,感:[1]:4,hanzilib:撇; mapped-component:竖
+b047,mapped-component-comparison,提 / 横,倻,8,75eec5e266356a41ceb07533b0512a1c073bf217bfc49a2f2a0886dc40ff9635,耶:[1]:6,hanzilib:横; mapped-component:提
+b047,mapped-component-comparison,提 / 横,冣,8,e9a91e24a26ce1f67033caccb03f49364edd15535be57b3def4a82e5bd78fb4b,取:[1]:6,hanzilib:横; mapped-component:提
+b047,mapped-component-comparison,提 / 横,嘢,10,c68b16f52bde29c35810a0d6ee098e09b42f0d33f64cd8d05e7a0975f0c695f0,野:[1]:7,hanzilib:横; mapped-component:提
+b047,mapped-component-comparison,提 / 横,弒,11,fca1d48f00db6a2f6194adafc9bb1427046256bbae51bf000beac7257fabb51b,式:[1]:4,hanzilib:横; mapped-component:提
+b047,mapped-component-comparison,提 / 横,燬,13,16e13b03c7663a265602f2f9b2380b6449ff04ea9f991a7b6f1d6cfcec38699f,毁:[1]:9,hanzilib:横; mapped-component:提
+b047,mapped-component-comparison,提 / 横,犎,6,23f2d1d235b0c27c47f2f9a94040b29fac99f92b374925de61e5eeef8a187dbb,封:[0]:6,hanzilib:横; mapped-component:提
+b047,mapped-component-comparison,提 / 横,虰,5,ab651a7a163699e7226b608caffb7c3435de390a9bb3438baa913da9bcc73074,虫:[0]:5,hanzilib:提; mapped-component:横
+b047,mapped-component-comparison,提 / 横,蚖,5,b6de68eb482dbc6cc0ce1c45a8121dacbec2fd9cb0e685f3123a23740068548b,虫:[0]:5,hanzilib:提; mapped-component:横
+b047,mapped-component-comparison,提 / 横,蛵,5,a3e278f7f22a813d70d8f9df1de2ef791f7689f28b516ac14f8eb405299e6c94,虫:[0]:5,hanzilib:提; mapped-component:横
+b047,mapped-component-comparison,提 / 横,蜎,5,a58bc86bb6d8d7786362ffd50f384581ad7695379010a6798b0ea16f6dca4dda,虫:[0]:5,hanzilib:提; mapped-component:横
+b047,mapped-component-comparison,提 / 横,螉,5,f37bc0347db277b297a780293b1a048dd243662857ca19a418ca68785028811e,虫:[0]:5,hanzilib:提; mapped-component:横
+b047,mapped-component-comparison,提 / 横,蟜,5,91e8022d79105accd3233a34216cb9874c6bb101848fe82ee53852e421068879,虫:[0]:5,hanzilib:提; mapped-component:横
+b047,mapped-component-comparison,提 / 横,蟢,5,21a493f1819515c559e75aa514407903b21f3dc279686a9c19cf26f55786295a,虫:[0]:5,hanzilib:提; mapped-component:横
+b047,mapped-component-comparison,提 / 横,蟭,5,621f57995ac44a89586287e062f7b0096e014cc5d4248fcb00616fc5e9dbb92e,虫:[0]:5,hanzilib:提; mapped-component:横
+b047,mapped-component-comparison,提 / 横,蠮,5,854709e1990141b96e8f242a7131f112d9437fec8bd9726a77c16fa3f731b337,虫:[0]:5,hanzilib:提; mapped-component:横
+b047,mapped-component-comparison,提 / 横,蠵,5,41a0309906299ae5422171056bb4877a04cb979cf98b3c7dba5ad7739a20fd99,虫:[0]:5,hanzilib:提; mapped-component:横
+b047,mapped-component-comparison,提 / 横,譭,16,56b578af02511dc24e58ad04f2d4fcca6afee442a54b45e4c5eb3a7c36361337,毁:[1]:9,hanzilib:横; mapped-component:提
+b047,mapped-component-comparison,提 / 横,鐲,20,7a779eece628c9142501c55fcaf42f8d7aa740f84268164dc60e997e224108ec,蜀:[1]:12,hanzilib:提; mapped-component:横
+b047,mapped-component-comparison,提 / 横,齱,21,192194df0dca39e8b429e641683f5abd65fdaeecc62f7048ce2cabfa8be06950,取:[1]:6,hanzilib:横; mapped-component:提
+b048,mapped-component-comparison,撇 / 竖 / 竖撇,脛,1,3773be8e792a729fecd5b9d6254b0dd1fffb39962a26647c2efe14ac49561856,⺼:[0]:1,cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
+b048,mapped-component-comparison,撇 / 竖 / 竖撇,脫,1,25b8ffc1ca2e2eeb99d30380e9406be80955a6877e49545133fdb2e0885f84c5,⺼:[0]:1,cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
+b048,mapped-component-comparison,撇 / 竖 / 竖撇,脹,1,1559a321407a0c0b1cf87ac7c8bb4293dad0ec9f4e541d9c22b731730f2afed3,⺼:[0]:1,cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
+b048,mapped-component-comparison,撇 / 竖 / 竖撇,腖,1,5ab5bf61ed25ab9f92ce3868bc4e7e7bd1e9a9ceb314d694ce914e62e00b56d8,⺼:[0]:1,cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
+b048,mapped-component-comparison,撇 / 竖 / 竖撇,腦,1,b99f4b31b28ee5b6f599b2aa9abccc9d72cd4df108c998a531205be2ff248e48,⺼:[0]:1,cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
+b048,mapped-component-comparison,撇 / 竖 / 竖撇,腫,1,2a65c357ba89b201856007cad84db880ca38ec9f0c65a9b0c5f9755eb995a71e,⺼:[0]:1,cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
+b048,mapped-component-comparison,撇 / 竖 / 竖撇,腳,1,146fbd6a11f55990a1936a36be0211c2e0239261238ae2209d9a03d302e4901d,⺼:[0]:1,cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
+b048,mapped-component-comparison,撇 / 竖 / 竖撇,腸,1,d2321ca7786fd4bd2ccce3dd9e51b8b037d555cfdec0cc8577c95021da54e183,⺼:[0]:1,cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
+b048,mapped-component-comparison,撇 / 竖 / 竖撇,膠,1,147555b2bb22d8858a94ac1a8c82cff9cceff7ca749e3948fa1c57c10ffba3a6,⺼:[0]:1,cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
+b048,mapped-component-comparison,撇 / 竖 / 竖撇,膩,1,6df1034df8ffbf3fb18652c0c8352e6272e929ca5aa2ec5869449d4187edb63a,⺼:[0]:1,cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
+b048,mapped-component-comparison,撇 / 竖 / 竖撇,膾,1,59a1bb49b33f39a7c26d1fc31492f8cab04851bb560ce05c0603d49f8119b8e4,⺼:[0]:1,cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
+b048,mapped-component-comparison,撇 / 竖 / 竖撇,膿,1,633d399eb4a38e5fe067bb01aa3d0c92e1b51fc30ab26d2e6e3d8e2898bb91e2,⺼:[0]:1,cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
+b048,mapped-component-comparison,撇 / 竖 / 竖撇,臉,1,db244d976788a4adda6fa61c5fcf3ced062db72a8faa796e5cd76356084050ae,⺼:[0]:1,cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
+b048,mapped-component-comparison,撇 / 竖 / 竖撇,臚,1,4b857ff7655ba2dbbb50e7c9e27a28f3974678a638374a470f1e20b9fb47ddb2,⺼:[0]:1,cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
+b048,mapped-component-comparison,撇 / 竖 / 竖撇,芻,5,b9ee0da3187710152427df72f5a9c9f1de60a2fdbc9d10b17842670dae1a8943,"屮:[0, 1]:3",cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
+b048,mapped-component-comparison,撇 / 竖 / 竖撇,芻,10,b9ee0da3187710152427df72f5a9c9f1de60a2fdbc9d10b17842670dae1a8943,"屮:[1, 1]:3",cnchar-trad:撇; hanzilib:豎撇; mapped-component:竖
+b048,mapped-component-comparison,撇 / 竖 / 竖撇,賁,4,4124eda642fb9dcbc5214a2d9b3415117f5f53c8e3f5ab2f9d1d611bd2591785,卉:[0]:4,cnchar-trad:竖; hanzilib:豎撇; mapped-component:撇
+b049,mapped-component-comparison,点 / 竖,䜌,5,7ecf44f8b2d6c535727e51a3186bb2fdaaa945055f5527e0d52f605779be5f37,言:[1]:5,hanzilib:點; mapped-component:竖
+b049,mapped-component-comparison,点 / 竖,䜌,11,7ecf44f8b2d6c535727e51a3186bb2fdaaa945055f5527e0d52f605779be5f37,糹:[0]:4,hanzilib:豎; mapped-component:点
+b049,mapped-component-comparison,点 / 竖,弒,10,fca1d48f00db6a2f6194adafc9bb1427046256bbae51bf000beac7257fabb51b,式:[1]:3,hanzilib:點; mapped-component:竖
+b049,mapped-component-comparison,点 / 竖,歰,6,e5a0a72ed5867c51c48e31d0dcaf9def39a19262c7aa79f95479b534c224dbd5,"刃:[0, 1]:3",hanzilib:豎; mapped-component:点
+b049,mapped-component-comparison,点 / 竖,牚,4,2f42713a638a69e4597b178d0d44e5485557ab7b61c03c7bc3e9f76226c9253a,尚:[0]:4,hanzilib:點; mapped-component:竖
+b049,mapped-component-comparison,点 / 竖,訚,1,11d5892d7b05c9b152fd03c4d003b9983d1d91638438114889f3fc823651cc1c,门:[0]:1,hanzilib:豎; mapped-component:点
+b049,mapped-component-comparison,点 / 竖,訚,2,11d5892d7b05c9b152fd03c4d003b9983d1d91638438114889f3fc823651cc1c,门:[0]:2,hanzilib:點; mapped-component:竖
+b049,mapped-component-comparison,点 / 竖,阇,1,af32654d5b555c26d9d6be9655d981abd8914d11d25ce3ff7861eef37370fa3b,门:[0]:1,hanzilib:豎; mapped-component:点
+b049,mapped-component-comparison,点 / 竖,阇,2,af32654d5b555c26d9d6be9655d981abd8914d11d25ce3ff7861eef37370fa3b,门:[0]:2,hanzilib:點; mapped-component:竖
+b049,mapped-component-comparison,点 / 竖,雲,2,8389fc7cef0d0952ecfbd4606e4040bf24c9b0f4a38c5e3898cfa8e0d1d3789f,雨:[0]:2,cnchar-trad:点2; hanzilib:點; mapped-component:竖
+b049,mapped-component-comparison,点 / 竖,電,2,54d46e18a2f13ae3fbfb071f8e4588cfaae3d4d6b0db7677fe98915324430954,雨:[0]:2,cnchar-trad:点2; hanzilib:點; mapped-component:竖
+b049,mapped-component-comparison,点 / 竖,霂,2,f91b55a7ca576885f86e694306d32eb52017ddc8ae770d4dcee8843d2a24b6db,雨:[0]:2,hanzilib:點; mapped-component:竖
+b049,mapped-component-comparison,点 / 竖,霅,2,c651456b2ce0cba549701fa2f8dc54392e5630d3cab15dc0c08b3fa2a8b0f867,雨:[0]:2,hanzilib:點; mapped-component:竖
+b049,mapped-component-comparison,点 / 竖,霝,2,0bdaa7f178620b893ffd523ae03a5321ba38fd3439a5bb0ecacf37f5ae5d5d47,雨:[0]:2,hanzilib:點; mapped-component:竖
+b049,mapped-component-comparison,点 / 竖,霡,2,3adbfb57a680c7a0318dc134f04fdb61c4b28a083d8f8b89d7ef75bfd68ab3bb,雨:[0]:2,hanzilib:點; mapped-component:竖
+b049,mapped-component-comparison,点 / 竖,靂,2,89bf7f42373f0a7f0ea03085e852a457f9c9831905fb9744d52d9c8ca5e0a14b,雨:[0]:2,cnchar-trad:点2; hanzilib:點; mapped-component:竖
+b049,mapped-component-comparison,点 / 竖,黨,4,c62de74e44f36387a2a1162e9e6b34a9dfaae0b59027338beb5635b6e5ed4555,尚:[0]:4,cnchar-trad:点2; hanzilib:點; mapped-component:竖
+b050,mapped-component-comparison,捺 / 提,跂,7,8d5f7a9a2abdc7dec31554763716895d58782b6e3e9bd7ce0b7c3712d3f168d3,足:[0]:7,hanzilib:提; mapped-component:捺
+b050,mapped-component-comparison,捺 / 提,跡,7,819f6c450888d3c5454a887169e98e01a37bee2de8bb1e4d8052a1f8bc869f31,足:[0]:7,cnchar-trad:提; hanzilib:提; mapped-component:捺
+b050,mapped-component-comparison,捺 / 提,踘,7,83dd437b4d95c06754cb08d8e09adda2b9fc7baccbc6e45f3e97fabcfadd2748,足:[0]:7,hanzilib:提; mapped-component:捺
+b050,mapped-component-comparison,捺 / 提,踥,7,601a04495051175a77cb3097b1853d07d0e7fe04315d8703b1937a5d4eab6431,足:[0]:7,hanzilib:提; mapped-component:捺
+b050,mapped-component-comparison,捺 / 提,踴,7,26f816810f12022c9045ef07973dd387781f2586d7374ce3bac7fbd5fda2fd27,足:[0]:7,cnchar-trad:提; hanzilib:提; mapped-component:捺
+b050,mapped-component-comparison,捺 / 提,踶,7,57fb294eeaa017c3711b3ead5c951712b5c2bd782b794f0019137e2181771957,足:[0]:7,hanzilib:提; mapped-component:捺
+b050,mapped-component-comparison,捺 / 提,蹟,7,aac9ed4bcd95a5c3c70d41752f3d246239135890d1efcf08449a33b628cbaa7a,足:[0]:7,hanzilib:提; mapped-component:捺
+b050,mapped-component-comparison,捺 / 提,蹡,7,3a9ff76776feec34b5db4ba0ddd9df9f4cbe523b9fda27d0758ee169d22af996,足:[0]:7,hanzilib:提; mapped-component:捺
+b050,mapped-component-comparison,捺 / 提,蹤,7,887986b1d6d51aedaba92141a45f9605d6d0c4d9add7c84a336f9e9a5ef7fcb1,足:[0]:7,cnchar-trad:提; hanzilib:提; mapped-component:捺
+b050,mapped-component-comparison,捺 / 提,蹺,7,06bbdff993999eea84da46aec7001a264caae7e494bc1a4edd607533ac9fd54f,足:[0]:7,cnchar-trad:提; hanzilib:提; mapped-component:捺
+b050,mapped-component-comparison,捺 / 提,躂,7,dfc31e946f12cec6b925d9cc641d0ed0d5589a7345cec1191e8b1606390e176a,足:[0]:7,cnchar-trad:提; hanzilib:提; mapped-component:捺
+b050,mapped-component-comparison,捺 / 提,躍,7,166fb86d7b0bb2dcefb7a63880c8ed635c4b0c82f2a4323489a0fe2935e0f059,足:[0]:7,cnchar-trad:提; hanzilib:提; mapped-component:捺
+b050,mapped-component-comparison,捺 / 提,躑,7,de529fd1996561ffa13573ff7523721148f7e68604aebfad3e6a0da05a7ae727,足:[0]:7,cnchar-trad:提; hanzilib:提; mapped-component:捺
+b050,mapped-component-comparison,捺 / 提,躓,7,b3f351324b30c063afb9a547b4f2c15131ae021b22c8f8b431290faf539a15f9,足:[0]:7,cnchar-trad:提; hanzilib:提; mapped-component:捺
+b050,mapped-component-comparison,捺 / 提,躕,7,690551dfcdd5a2a2fd930d45baf49625f3874d0f229e744f2ea776dd4e71256a,足:[0]:7,cnchar-trad:提; hanzilib:提; mapped-component:捺
+b050,mapped-component-comparison,捺 / 提,躡,7,02289ed0e92cde812acbb1813df9458189446441a9df53b780c389144cb7d3d1,足:[0]:7,cnchar-trad:提; hanzilib:提; mapped-component:捺
+b051,mapped-component-comparison,竖 / 竖撇,屰,6,07c2286754359b534b086832b118aa14d9def20545de0d87ec8c0608651b4847,屮:[1]:3,hanzilib:豎撇; mapped-component:竖
+b051,mapped-component-comparison,竖 / 竖撇,歰,9,e5a0a72ed5867c51c48e31d0dcaf9def39a19262c7aa79f95479b534c224dbd5,"止:[1, 0]:3",hanzilib:豎撇; mapped-component:竖
+b051,mapped-component-comparison,竖 / 竖撇,癒,9,c25041c70429e54fe28c4db18d9997d088354c609f7031137f057c1b4becb00c,愈:[1]:4,hanzilib:豎撇; mapped-component:竖
+b051,mapped-component-comparison,竖 / 竖撇,肙,4,75b04bef24d3a3a870cd5ddaf7456b58e1b11597b7874fcf02af152c774b9d46,⺼:[1]:1,hanzilib:豎撇; mapped-component:竖
+b051,mapped-component-comparison,竖 / 竖撇,肰,1,7579a7bd7728350eea4f1ece6f1083ff59c6cbc83a62c6230b859ce5d688e020,⺼:[0]:1,hanzilib:豎撇; mapped-component:竖
+b051,mapped-component-comparison,竖 / 竖撇,胠,1,2fc4e610b5dfce7f6b5349d4ad3ae0c5970919158d78f85e61c0fbab44b4d5c7,⺼:[0]:1,hanzilib:豎撇; mapped-component:竖
+b051,mapped-component-comparison,竖 / 竖撇,脢,1,4bfaeb5c299e86250bdf5a430ca847a78db182e30175d4d3354b348af4559622,⺼:[0]:1,hanzilib:豎撇; mapped-component:竖
+b051,mapped-component-comparison,竖 / 竖撇,脷,1,735bb2099e47a9844b33a82d973363fa5e2b968e251b180d065ab71ffe647431,⺼:[0]:1,hanzilib:豎撇; mapped-component:竖
+b051,mapped-component-comparison,竖 / 竖撇,膕,1,2b83cd726f86b98ef2f716ec3563d5ee414a3df86ea365918544f6b1cca22ef3,⺼:[0]:1,hanzilib:豎撇; mapped-component:竖
+b051,mapped-component-comparison,竖 / 竖撇,膲,1,d4813a8f6efd1e7be55fd3eaf7d10b5f64e488db5ee6ab542afc4931827d90e5,⺼:[0]:1,hanzilib:豎撇; mapped-component:竖
+b051,mapped-component-comparison,竖 / 竖撇,臜,1,06e4febcab695e885b3072cb532ad18de185c8e856770c7a004b0853187c15c9,⺼:[0]:1,hanzilib:豎撇; mapped-component:竖
+b051,mapped-component-comparison,竖 / 竖撇,臢,1,652f9ac98b040ee2b52e54991f3ffcef796558e313507ac52345a9caa53376b5,⺼:[0]:1,hanzilib:豎撇; mapped-component:竖
+b051,mapped-component-comparison,竖 / 竖撇,辥,3,e40efd418134c9cf842d76aa78c5845770f6c9d907dcf0c5dbb456c635a7ff16,"屮:[0, 0]:3",hanzilib:豎撇; mapped-component:竖
+b052,mapped-component-comparison,竖折弯钩 / 竖折折钩,咢,9,0ff06b4939ef0bff054e54dadde9415b73293848a6bd5be0f58e683cb29b01e2,亏:[1]:3,hanzilib:豎折彎鉤; mapped-component:竖折折钩
+b052,mapped-component-comparison,竖折弯钩 / 竖折折钩,弮,9,ef84b51896076d1256115f4c7b5d739d99d859b02f0af40d33dcda1483a80e0f,弓:[1]:3,hanzilib:豎折彎鉤; mapped-component:竖折折钩
+b052,mapped-component-comparison,竖折弯钩 / 竖折折钩,彆,14,dbf878f839e75354fb5f362332e5d7ee608ae9517d6527430f71af5df5886d89,弓:[1]:3,hanzilib:豎折彎鉤; mapped-component:竖折折钩
+b052,mapped-component-comparison,竖折弯钩 / 竖折折钩,彊,3,9986ff82eb4d20bedda2a8ca4930746a36c2e67ac553dd1471f944c5cb563bf3,弓:[0]:3,hanzilib:豎折彎鉤; mapped-component:竖折折钩
+b052,mapped-component-comparison,竖折弯钩 / 竖折折钩,袴,11,8e241b5b31a96804341e67f3f98b6ef6013a50f95c2597ab529a1e887f3b7f40,夸:[1]:6,hanzilib:豎折彎鉤; mapped-component:竖折折钩
+b052,mapped-component-comparison,竖折弯钩 / 竖折折钩,骦,2,daf86b6d51b3a5a9c8851dc629d20266175d73ef231bf735c099012e00ea5918,马:[0]:2,hanzilib:豎折彎鉤; mapped-component:竖折折钩
+b052,mapped-component-comparison,竖折弯钩 / 竖折折钩,鸧,8,ede535aa1b1e1e4931769320e3828e70b3161c53e310ae812268f18f1eebe282,鸟:[1]:4,hanzilib:豎折彎鉤; mapped-component:竖折折钩
+b052,mapped-component-comparison,竖折弯钩 / 竖折折钩,鸰,9,8ae83b2144691091da85ddeb7141eff6aa286c6e676bff1e51d30f229daacfce,鸟:[1]:4,hanzilib:豎折彎鉤; mapped-component:竖折折钩
+b052,mapped-component-comparison,竖折弯钩 / 竖折折钩,鸻,10,82ae9688135841ddc324a9284b31e101b97bda8c4f57d60e6083002fc49d2c5d,鸟:[1]:4,hanzilib:豎折彎鉤; mapped-component:竖折折钩
+b052,mapped-component-comparison,竖折弯钩 / 竖折折钩,鹍,12,d91f5c8f757cfba2d5cef964dd42c91d54962a97b47ab722ae209044950fc7ef,鸟:[1]:4,hanzilib:豎折彎鉤; mapped-component:竖折折钩
+b052,mapped-component-comparison,竖折弯钩 / 竖折折钩,鹙,13,93dd8629a9078f4a7f9f40b78bf87d224a2ffdeb1f57f7cdaa99a1481c67ca68,鸟:[1]:4,hanzilib:豎折彎鉤; mapped-component:竖折折钩
+b052,mapped-component-comparison,竖折弯钩 / 竖折折钩,鹴,21,1137ae88c72841dabeff332c31216bb52e2e22d2a2780a8efe50fd77704ed655,鸟:[1]:4,hanzilib:豎折彎鉤; mapped-component:竖折折钩
+b053,mapped-component-comparison,撇折 / 竖折,枒,6,acfab3612772b15dd884437a99155e876b173b1ff406185c3b529b330b100cc9,牙:[1]:2,hanzilib:豎折; mapped-component:撇折
+b053,mapped-component-comparison,撇折 / 竖折,梿,6,1f5a373613fa67d473e28b1a7e669ce5e0785583f3a95ea3908dbd0acff855f1,连:[1]:2,hanzilib:豎折; mapped-component:撇折
+b053,mapped-component-comparison,撇折 / 竖折,牚,10,2f42713a638a69e4597b178d0d44e5485557ab7b61c03c7bc3e9f76226c9253a,牙:[1]:2,hanzilib:豎折; mapped-component:撇折
+b053,mapped-component-comparison,撇折 / 竖折,玡,6,4dd1bfeec499ab8effaa53113558d9e5e31e3a03ffacec02942d99b4970f8ebe,牙:[1]:2,hanzilib:豎折; mapped-component:撇折
+b053,mapped-component-comparison,撇折 / 竖折,粦,11,9fc2d77734811bce0f9ebd66f1110acacc86f126f4e5518b7f3a95c23c2514e1,舛:[1]:5,hanzilib:豎折; mapped-component:撇折
+b053,mapped-component-comparison,撇折 / 竖折,袯,6,eff19d257f6fa00f23aeadb589a179cd77d04789b5bb7f26d7a381c0f5536b03,发:[1]:1,hanzilib:豎折; mapped-component:撇折
+b053,mapped-component-comparison,撇折 / 竖折,辌,2,bd7aeef03cf02889a2d945a9ca7e26c14f6e43e6b06177bd33d0d9bfcc3d334f,车:[0]:2,hanzilib:豎折; mapped-component:撇折
+b053,mapped-component-comparison,撇折 / 竖折,辒,2,403013485fadb271c21682e7cdaef4f0d8c2436edbba63738b554f6a6a555a19,车:[0]:2,hanzilib:豎折; mapped-component:撇折
+b053,mapped-component-comparison,撇折 / 竖折,酦,8,9e933bbeee73a61c56d67eda05213675499de5671fdd2b7989031903ac2cd928,发:[1]:1,hanzilib:豎折; mapped-component:撇折
+b054,mapped-component-comparison,横 / 竖,戜,7,8e9f4eac0a2cf4ce649f59764a0085be0313c4beca775a493edcddb047786a45,呈:[1]:6,hanzilib:横; mapped-component:竖
+b054,mapped-component-comparison,横 / 竖,歰,7,e5a0a72ed5867c51c48e31d0dcaf9def39a19262c7aa79f95479b534c224dbd5,"止:[1, 0]:1",hanzilib:横; mapped-component:竖
+b054,mapped-component-comparison,横 / 竖,爯,8,5f34cb819f2dbb1944f648dd33416141a7e7cbde848a117080e2303b6639035e,冉:[1]:4,hanzilib:豎; mapped-component:横
+b054,mapped-component-comparison,横 / 竖,羕,5,5b84dbe0298a74b4fae15d9619ec1f538681bfd443d0003d52c6840104e26c81,羊:[0]:5,hanzilib:豎; mapped-component:横
+b054,mapped-component-comparison,横 / 竖,羨,5,57810967728f5ea9e0d5f3386e03ce870eaedf0ba9283e31f36aa18199d11ca0,羊:[0]:5,cnchar-trad:竖; hanzilib:豎; mapped-component:横
+b054,mapped-component-comparison,横 / 竖,韱,9,3d1365f44f13939debcbef7b26ee9c035b705d2dfd6d0454ace4ba2ed834ead5,"韭:[1, 1]:4",hanzilib:豎; mapped-component:横
+b054,mapped-component-comparison,横 / 竖,韱,10,3d1365f44f13939debcbef7b26ee9c035b705d2dfd6d0454ace4ba2ed834ead5,"韭:[1, 1]:5",hanzilib:横; mapped-component:竖
+b054,mapped-component-comparison,横 / 竖,韱,13,3d1365f44f13939debcbef7b26ee9c035b705d2dfd6d0454ace4ba2ed834ead5,"韭:[1, 1]:8",hanzilib:豎; mapped-component:横
+b054,mapped-component-comparison,横 / 竖,鱔,17,207356d926d281a4df9d02375fc597b0ee2ad2f273c68223e689c7243001903a,善:[1]:6,hanzilib:横; mapped-component:竖
+b055,mapped-component-comparison,捺 / 提捺,圙,4,60fab4426171e7a0cfa89a04134f112888dec773d866e743660e632d9655a374,"八:[1, 0]:2",hanzilib:提捺; mapped-component:捺
+b055,mapped-component-comparison,捺 / 提捺,垯,9,6c84b54e452c95eee2c45cc5caf695a459bda37f64b85c93e76e5e65d6f3043e,达:[1]:6,hanzilib:提捺; mapped-component:捺
+b055,mapped-component-comparison,捺 / 提捺,夌,5,36c266ad750736882de7ab9574b6b4ce1c5310f6cfecc7aca0184947ea30dbdb,"八:[0, 1]:2",hanzilib:提捺; mapped-component:捺
+b055,mapped-component-comparison,捺 / 提捺,梿,11,1f5a373613fa67d473e28b1a7e669ce5e0785583f3a95ea3908dbd0acff855f1,连:[1]:7,hanzilib:提捺; mapped-component:捺
+b055,mapped-component-comparison,捺 / 提捺,畟,7,b23c2f33dbf665eca39d364308acf7f1339088a6a4052b88b43fb5611a17de3e,"八:[0, 1]:2",hanzilib:提捺; mapped-component:捺
+b055,mapped-component-comparison,捺 / 提捺,瞇,14,afb8f827684db627444a389a99a0a499f48f0afa234d4bed846d763c2989cf2d,迷:[1]:9,hanzilib:提捺; mapped-component:捺
+b055,mapped-component-comparison,捺 / 提捺,簉,16,f41afe177cda7873ae7bf8d5982c6787ecf839b7edd045e994f65a9d22e7e6ab,造:[1]:10,hanzilib:提捺; mapped-component:捺
+b055,mapped-component-comparison,捺 / 提捺,邠,2,ecc8c43640e6a8874de2bd41a2270ed3316a0590b9678ca6388fa47f9c25cb38,分:[0]:2,hanzilib:提捺; mapped-component:捺
+b056,mapped-component-comparison,撇 / 横,巵,1,0a430fb87b67a925437589d0f4e79c9566f43638ae4ee7428c8cc99011dbb922,"厂:[0, 0]:1",hanzilib:撇; mapped-component:横
+b056,mapped-component-comparison,撇 / 横,戶,4,32283b346084ca990dd6927c0dbd0958e974705bf4d7527b30dbe3cd16dc6f10,尸:[1]:3,cnchar-trad:横; hanzilib:横; mapped-component:撇
+b056,mapped-component-comparison,撇 / 横,歰,5,e5a0a72ed5867c51c48e31d0dcaf9def39a19262c7aa79f95479b534c224dbd5,"刃:[0, 1]:2",hanzilib:横; mapped-component:撇
+b056,mapped-component-comparison,撇 / 横,烕,6,80a9d9bdd5f8025dd7cc41b87db0a326d19684a3a71ae65511afd5312579c6c7,灭:[1]:4,hanzilib:横; mapped-component:撇
+b056,mapped-component-comparison,撇 / 横,虒,1,53e8c6b8b7b526d0d4c136715a71f4e43a0517b558325c94542746cb82117ec2,厂:[0]:1,hanzilib:撇; mapped-component:横
+b056,mapped-component-comparison,撇 / 横,韱,7,3d1365f44f13939debcbef7b26ee9c035b705d2dfd6d0454ace4ba2ed834ead5,"韭:[1, 1]:2",hanzilib:撇; mapped-component:横
+b056,mapped-component-comparison,撇 / 横,韱,16,3d1365f44f13939debcbef7b26ee9c035b705d2dfd6d0454ace4ba2ed834ead5,"戈:[1, 0]:3",hanzilib:横; mapped-component:撇
+b057,mapped-component-comparison,斜钩 / 横,弒,9,fca1d48f00db6a2f6194adafc9bb1427046256bbae51bf000beac7257fabb51b,式:[1]:2,hanzilib:斜鉤; mapped-component:横
+b057,mapped-component-comparison,斜钩 / 横,戜,9,8e9f4eac0a2cf4ce649f59764a0085be0313c4beca775a493edcddb047786a45,戈:[0]:2,hanzilib:横; mapped-component:斜钩
+b057,mapped-component-comparison,斜钩 / 横,烕,3,80a9d9bdd5f8025dd7cc41b87db0a326d19684a3a71ae65511afd5312579c6c7,灭:[1]:1,hanzilib:斜鉤; mapped-component:横
+b057,mapped-component-comparison,斜钩 / 横,觱,3,42b5e5c4734460c47eb5ee821f81841d82658810ef3402ed131a4fb3595fe5ea,咸:[0]:3,hanzilib:斜鉤; mapped-component:横
+b057,mapped-component-comparison,斜钩 / 横,轗,10,88653929b486235cc761f09c466c6593de2b2cde6326e9a010273d34bc0c133b,感:[1]:3,hanzilib:斜鉤; mapped-component:横
+b057,mapped-component-comparison,斜钩 / 横,韱,15,3d1365f44f13939debcbef7b26ee9c035b705d2dfd6d0454ace4ba2ed834ead5,"戈:[1, 0]:2",hanzilib:横; mapped-component:斜钩
+b058,mapped-component-comparison,斜钩 / 竖,弒,12,fca1d48f00db6a2f6194adafc9bb1427046256bbae51bf000beac7257fabb51b,式:[1]:5,hanzilib:豎; mapped-component:斜钩
+b058,mapped-component-comparison,斜钩 / 竖,戜,2,8e9f4eac0a2cf4ce649f59764a0085be0313c4beca775a493edcddb047786a45,呈:[1]:1,hanzilib:斜鉤; mapped-component:竖
+b058,mapped-component-comparison,斜钩 / 竖,觱,7,42b5e5c4734460c47eb5ee821f81841d82658810ef3402ed131a4fb3595fe5ea,咸:[0]:7,hanzilib:豎; mapped-component:斜钩
+b058,mapped-component-comparison,斜钩 / 竖,轗,14,88653929b486235cc761f09c466c6593de2b2cde6326e9a010273d34bc0c133b,感:[1]:7,hanzilib:豎; mapped-component:斜钩
+b058,mapped-component-comparison,斜钩 / 竖,韱,6,3d1365f44f13939debcbef7b26ee9c035b705d2dfd6d0454ace4ba2ed834ead5,"韭:[1, 1]:1",hanzilib:斜鉤; mapped-component:竖
+b059,mapped-component-comparison,横折钩 / 横撇 / 横钩,諦,13,744b58281605ea28752a8d55449270510f95a238d8e8f257d2221cb00cca76b7,帝:[1]:6,cnchar-trad:横折钩; hanzilib:横鉤; mapped-component:横撇
+b059,mapped-component-comparison,横折钩 / 横撇 / 横钩,雲,3,8389fc7cef0d0952ecfbd4606e4040bf24c9b0f4a38c5e3898cfa8e0d1d3789f,雨:[0]:3,cnchar-trad:横撇|横钩; hanzilib:横鉤; mapped-component:横折钩
+b059,mapped-component-comparison,横折钩 / 横撇 / 横钩,電,3,54d46e18a2f13ae3fbfb071f8e4588cfaae3d4d6b0db7677fe98915324430954,雨:[0]:3,cnchar-trad:横撇|横钩; hanzilib:横鉤; mapped-component:横折钩
+b059,mapped-component-comparison,横折钩 / 横撇 / 横钩,靂,3,89bf7f42373f0a7f0ea03085e852a457f9c9831905fb9744d52d9c8ca5e0a14b,雨:[0]:3,cnchar-trad:横撇|横钩; hanzilib:横鉤; mapped-component:横折钩
+b059,mapped-component-comparison,横折钩 / 横撇 / 横钩,黨,5,c62de74e44f36387a2a1162e9e6b34a9dfaae0b59027338beb5635b6e5ed4555,尚:[0]:5,cnchar-trad:横撇|横钩; hanzilib:横鉤; mapped-component:横折钩
+b060,mapped-component-comparison,横折钩 / 横钩,牚,5,2f42713a638a69e4597b178d0d44e5485557ab7b61c03c7bc3e9f76226c9253a,尚:[0]:5,hanzilib:横鉤; mapped-component:横折钩
+b060,mapped-component-comparison,横折钩 / 横钩,霂,3,f91b55a7ca576885f86e694306d32eb52017ddc8ae770d4dcee8843d2a24b6db,雨:[0]:3,hanzilib:横鉤; mapped-component:横折钩
+b060,mapped-component-comparison,横折钩 / 横钩,霅,3,c651456b2ce0cba549701fa2f8dc54392e5630d3cab15dc0c08b3fa2a8b0f867,雨:[0]:3,hanzilib:横鉤; mapped-component:横折钩
+b060,mapped-component-comparison,横折钩 / 横钩,霝,3,0bdaa7f178620b893ffd523ae03a5321ba38fd3439a5bb0ecacf37f5ae5d5d47,雨:[0]:3,hanzilib:横鉤; mapped-component:横折钩
+b060,mapped-component-comparison,横折钩 / 横钩,霡,3,3adbfb57a680c7a0318dc134f04fdb61c4b28a083d8f8b89d7ef75bfd68ab3bb,雨:[0]:3,hanzilib:横鉤; mapped-component:横折钩
+b061,mapped-component-comparison,扁斜钩 / 斜钩,喼,10,119dfd2d668150d21e172133bdc4db4b2233ef11fb46454e0a9d5aa4e79e1935,急:[1]:7,hanzilib:扁斜鉤; mapped-component:斜钩
+b061,mapped-component-comparison,扁斜钩 / 斜钩,瘜,13,32a8b49935b99c9e327c2ca427d8a939aafb15300566c56ed338c54264357f4f,息:[1]:8,hanzilib:扁斜鉤; mapped-component:斜钩
+b061,mapped-component-comparison,扁斜钩 / 斜钩,癒,16,c25041c70429e54fe28c4db18d9997d088354c609f7031137f057c1b4becb00c,愈:[1]:11,hanzilib:扁斜鉤; mapped-component:斜钩
+b061,mapped-component-comparison,扁斜钩 / 斜钩,轗,18,88653929b486235cc761f09c466c6593de2b2cde6326e9a010273d34bc0c133b,感:[1]:11,hanzilib:扁斜鉤; mapped-component:斜钩
+b062,mapped-component-comparison,横 / 横折,戜,6,8e9f4eac0a2cf4ce649f59764a0085be0313c4beca775a493edcddb047786a45,呈:[1]:5,hanzilib:横折; mapped-component:横
+b062,mapped-component-comparison,横 / 横折,戶,3,32283b346084ca990dd6927c0dbd0958e974705bf4d7527b30dbe3cd16dc6f10,尸:[1]:2,cnchar-trad:横折; hanzilib:横折; mapped-component:横
+b062,mapped-component-comparison,横 / 横折,痾,11,fa1f3ed314a603b9083f1f6f1d2df72433e98433134e1e3aaf08abc5ba4633cf,阿:[1]:6,hanzilib:横折; mapped-component:横
+b062,mapped-component-comparison,横 / 横折,齮,22,2da12701233bcddc65cb0f84088a06ef71d69eda73c46fed7374e8a5f68d80d0,奇:[1]:7,hanzilib:横折; mapped-component:横
+b063,mapped-component-comparison,横折 / 横折折撇,垯,8,6c84b54e452c95eee2c45cc5caf695a459bda37f64b85c93e76e5e65d6f3043e,达:[1]:5,hanzilib:横折; mapped-component:横折折撇
+b063,mapped-component-comparison,横折 / 横折折撇,梿,10,1f5a373613fa67d473e28b1a7e669ce5e0785583f3a95ea3908dbd0acff855f1,连:[1]:6,hanzilib:横折; mapped-component:横折折撇
+b063,mapped-component-comparison,横折 / 横折折撇,瞇,13,afb8f827684db627444a389a99a0a499f48f0afa234d4bed846d763c2989cf2d,迷:[1]:8,hanzilib:横折; mapped-component:横折折撇
+b063,mapped-component-comparison,横折 / 横折折撇,簉,15,f41afe177cda7873ae7bf8d5982c6787ecf839b7edd045e994f65a9d22e7e6ab,造:[1]:9,hanzilib:横折; mapped-component:横折折撇
+b064,mapped-component-comparison,横折 / 点,䜌,6,7ecf44f8b2d6c535727e51a3186bb2fdaaa945055f5527e0d52f605779be5f37,言:[1]:6,hanzilib:點; mapped-component:横折
+b064,mapped-component-comparison,横折 / 点,䜌,12,7ecf44f8b2d6c535727e51a3186bb2fdaaa945055f5527e0d52f605779be5f37,糹:[0]:5,hanzilib:横折; mapped-component:点
+b064,mapped-component-comparison,横折 / 点,觱,5,42b5e5c4734460c47eb5ee821f81841d82658810ef3402ed131a4fb3595fe5ea,咸:[0]:5,hanzilib:點; mapped-component:横折
+b064,mapped-component-comparison,横折 / 点,轗,12,88653929b486235cc761f09c466c6593de2b2cde6326e9a010273d34bc0c133b,感:[1]:5,hanzilib:點; mapped-component:横折
+b065,mapped-component-comparison,横折弯钩 / 横斜弯钩,乶,8,a5679482b7a5f8dcc6d6a8ccb4498ed54fc4bd40bc577e16cef76c0461e34d99,乙:[1]:1,hanzilib:横斜彎鉤; mapped-component:横折弯钩
+b065,mapped-component-comparison,横折弯钩 / 横斜弯钩,扢,6,c811f2423c15a23288a3896bb4b821a09b998de2f92e00e0f1cad78e1efe2835,乞:[1]:3,hanzilib:横斜彎鉤; mapped-component:横折弯钩
+b065,mapped-component-comparison,横折弯钩 / 横斜弯钩,矻,8,728228059156cdcdaae80a55cb2f4b2f44cb37dd2c6238e63d2f97b4ee4194b2,乞:[1]:3,hanzilib:横斜彎鉤; mapped-component:横折弯钩
+b065,mapped-component-comparison,横折弯钩 / 横斜弯钩,穵,6,58133c67b7261b12cd39a7152c5bd810a70ea798a9fd2b08faf7fa432f5af7c3,乙:[1]:1,hanzilib:横斜彎鉤; mapped-component:横折弯钩
+b066,mapped-component-comparison,横折弯钩 / 横斜钩,氜,4,c2d843ef887d06ce8aaa526cf6e704ba8e0076b3bc39b5205d2d3f5481783a7c,气:[0]:4,hanzilib:横折彎鉤; mapped-component:横斜钩
+b066,mapped-component-comparison,横折弯钩 / 横斜钩,猇,11,6da2e82d635f2bccef505bf874649355fbb1d0031ac9e84adc5464a5e36f3a82,虎:[1]:8,hanzilib:横折彎鉤; mapped-component:横斜钩
+b066,mapped-component-comparison,横折弯钩 / 横斜钩,虒,10,53e8c6b8b7b526d0d4c136715a71f4e43a0517b558325c94542746cb82117ec2,虎:[1]:8,hanzilib:横折彎鉤; mapped-component:横斜钩
+b066,mapped-component-comparison,横折弯钩 / 横斜钩,飐,2,16ab6378771bb695d66a474552827b6672ca9c6466c3c368b0a1cad2d1533231,风:[0]:2,hanzilib:横折彎鉤; mapped-component:横斜钩
+b067,mapped-component-comparison,竖 / 竖钩,弒,4,fca1d48f00db6a2f6194adafc9bb1427046256bbae51bf000beac7257fabb51b,杀:[0]:4,hanzilib:豎; mapped-component:竖钩
+b067,mapped-component-comparison,竖 / 竖钩,痾,9,fa1f3ed314a603b9083f1f6f1d2df72433e98433134e1e3aaf08abc5ba4633cf,阿:[1]:4,hanzilib:豎鉤; mapped-component:竖
+b067,mapped-component-comparison,竖 / 竖钩,雜,8,70d3be5f305bd924a709c7e6cfa87097ed5a4aed8a279ef60dc470b04e341d4c,"木:[0, 2]:2",cnchar-trad:竖钩; hanzilib:豎鉤; mapped-component:竖
+b067,mapped-component-comparison,竖 / 竖钩,齮,20,2da12701233bcddc65cb0f84088a06ef71d69eda73c46fed7374e8a5f68d80d0,奇:[1]:5,hanzilib:豎鉤; mapped-component:竖
+b068,mapped-component-comparison,捺 / 提捺 / 点,兩,6,39664edce656721e4fc9720a1583c9625f027965920d4ff86b9ac41821ebe672,"入:[1, 1, 0]:2",cnchar-trad:点; hanzilib:提捺; mapped-component:捺
+b068,mapped-component-comparison,捺 / 提捺 / 点,兩,8,39664edce656721e4fc9720a1583c9625f027965920d4ff86b9ac41821ebe672,"入:[1, 1, 1]:2",cnchar-trad:点; hanzilib:提捺; mapped-component:捺
+b068,mapped-component-comparison,捺 / 提捺 / 点,頒,2,849cd117102f78d9ffeb1cda605934af9ab5b7f8a79254a559b01e92c90b98eb,分:[0]:2,cnchar-trad:点; hanzilib:提捺; mapped-component:捺
+b069,mapped-component-comparison,撇 / 横折,戜,3,8e9f4eac0a2cf4ce649f59764a0085be0313c4beca775a493edcddb047786a45,呈:[1]:2,hanzilib:撇; mapped-component:横折
+b069,mapped-component-comparison,撇 / 横折,觱,8,42b5e5c4734460c47eb5ee821f81841d82658810ef3402ed131a4fb3595fe5ea,咸:[0]:8,hanzilib:横折; mapped-component:撇
+b069,mapped-component-comparison,撇 / 横折,轗,15,88653929b486235cc761f09c466c6593de2b2cde6326e9a010273d34bc0c133b,感:[1]:8,hanzilib:横折; mapped-component:撇
+b070,mapped-component-comparison,撇折 / 横,䜌,2,7ecf44f8b2d6c535727e51a3186bb2fdaaa945055f5527e0d52f605779be5f37,言:[1]:2,hanzilib:撇折; mapped-component:横
+b070,mapped-component-comparison,撇折 / 横,䜌,8,7ecf44f8b2d6c535727e51a3186bb2fdaaa945055f5527e0d52f605779be5f37,糹:[0]:1,hanzilib:横; mapped-component:撇折
+b070,mapped-component-comparison,撇折 / 横,䜌,9,7ecf44f8b2d6c535727e51a3186bb2fdaaa945055f5527e0d52f605779be5f37,糹:[0]:2,hanzilib:横; mapped-component:撇折
+b071,mapped-component-comparison,横折弯 / 横折折,燬,15,16e13b03c7663a265602f2f9b2380b6449ff04ea9f991a7b6f1d6cfcec38699f,毁:[1]:11,hanzilib:横折彎; mapped-component:横折折
+b071,mapped-component-comparison,横折弯 / 横折折,蠮,15,854709e1990141b96e8f242a7131f112d9437fec8bd9726a77c16fa3f731b337,翳:[1]:9,hanzilib:横折彎; mapped-component:横折折
+b071,mapped-component-comparison,横折弯 / 横折折,譭,18,56b578af02511dc24e58ad04f2d4fcca6afee442a54b45e4c5eb3a7c36361337,毁:[1]:11,hanzilib:横折彎; mapped-component:横折折
+b072,mapped-component-comparison,撇 / 点,烕,4,80a9d9bdd5f8025dd7cc41b87db0a326d19684a3a71ae65511afd5312579c6c7,灭:[1]:2,hanzilib:撇; mapped-component:点
+b072,mapped-component-comparison,撇 / 点,烕,5,80a9d9bdd5f8025dd7cc41b87db0a326d19684a3a71ae65511afd5312579c6c7,灭:[1]:3,hanzilib:點; mapped-component:撇
 b073,mapped-component-comparison,撇 / 竖弯钩,眬,8,fb500c5405448dc22a1460476f6b98d4ca4534db6a62aa65932f787cc2743a52,龙:[1]:3,hanzilib:撇; mapped-component:竖弯钩
 b073,mapped-component-comparison,撇 / 竖弯钩,眬,9,fb500c5405448dc22a1460476f6b98d4ca4534db6a62aa65932f787cc2743a52,龙:[1]:4,hanzilib:豎彎鉤; mapped-component:撇
 b074,mapped-component-comparison,横 / 竖钩,痾,12,fa1f3ed314a603b9083f1f6f1d2df72433e98433134e1e3aaf08abc5ba4633cf,阿:[1]:7,hanzilib:横; mapped-component:竖钩

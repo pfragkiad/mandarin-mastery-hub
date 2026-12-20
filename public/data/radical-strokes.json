@@ -681,9 +681,9 @@
             "status": "recorded",
             "strokes": [
               {
-                "name": "撇",
-                "pinyin": "piě",
-                "glyph": "㇒"
+                "name": "点",
+                "pinyin": "diǎn",
+                "glyph": "㇔"
               },
               {
                 "name": "横钩",
@@ -691,18 +691,60 @@
                 "glyph": "㇖"
               }
             ],
-            "source": "cjklib · C-locale strokeorder",
-            "sourceStatus": "source-record",
+            "source": "Published exact-form stroke reference review",
+            "sourceStatus": "source-reviewed",
+            "officiallyVerified": false,
             "provenance": {
-              "id": "cjklib",
-              "method": "direct",
-              "record": {
-                "radicalSymbol": "⼍",
-                "glyph": 0,
-                "localeInSource": "C"
-              }
-            },
-            "officiallyVerified": false
+              "id": "exact-form-stroke-review",
+              "reviewFile": "importer/data/stroke-names/radical-form-review/review.json",
+              "reviewSha256": "6246667758022fa2e21d11edd9242faa6787b984fc7e90d542c125be5a3e473d",
+              "family": 14,
+              "formKey": "14-0",
+              "character": "冖",
+              "geometry": {
+                "path": "public/data/hanzi-writer-data/5196.json",
+                "sha256": "9b7860b3fcbc82bfad5963d5f55ba1ac3ec4fbfc689db7e02a128c9de20b9033"
+              },
+              "previousSource": "cjklib · C-locale strokeorder",
+              "previousProvenance": {
+                "id": "cjklib",
+                "method": "direct",
+                "record": {
+                  "radicalSymbol": "⼍",
+                  "glyph": 0,
+                  "localeInSource": "C"
+                }
+              },
+              "previousSequence": [
+                "P",
+                "HG"
+              ],
+              "previousNames": [
+                "撇",
+                "横钩"
+              ],
+              "references": [
+                {
+                  "source": "Taiwan Ministry of Education · 冖 N00044",
+                  "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=114866&q=1",
+                  "names": [
+                    "點",
+                    "橫鉤"
+                  ]
+                },
+                {
+                  "source": "組詞典 · exact 冖 entry",
+                  "url": "https://www.zcdian.com/bishun/zgyiwk.html",
+                  "names": [
+                    "点",
+                    "横撇/横钩"
+                  ],
+                  "scope": "Corroborates 点 and includes the already recorded 横钩 among published alternatives."
+                }
+              ],
+              "note": "The exact Ministry entry explicitly names a dot followed by a horizontal hook. Correct only the first label; retain the recorded 横钩 rather than importing a parent's 横撇 convention.",
+              "ownerApprovalCreated": false
+            }
           }
         }
       ]
@@ -5457,11 +5499,6 @@
             "status": "recorded",
             "strokes": [
               {
-                "name": "竖",
-                "pinyin": "shù",
-                "glyph": "㇑"
-              },
-              {
                 "name": "点",
                 "pinyin": "diǎn",
                 "glyph": "㇔"
@@ -5470,20 +5507,70 @@
                 "name": "提",
                 "pinyin": "tí",
                 "glyph": "㇀"
+              },
+              {
+                "name": "竖",
+                "pinyin": "shù",
+                "glyph": "㇑"
               }
             ],
-            "source": "cjklib · C-locale strokeorder",
-            "sourceStatus": "source-record",
+            "source": "Published exact-form stroke reference review",
+            "sourceStatus": "source-reviewed",
+            "officiallyVerified": false,
             "provenance": {
-              "id": "cjklib",
-              "method": "direct",
-              "record": {
-                "radicalSymbol": "⺦",
-                "glyph": 0,
-                "localeInSource": "C"
-              }
-            },
-            "officiallyVerified": false
+              "id": "exact-form-stroke-review",
+              "reviewFile": "importer/data/stroke-names/radical-form-review/review.json",
+              "reviewSha256": "6246667758022fa2e21d11edd9242faa6787b984fc7e90d542c125be5a3e473d",
+              "family": 90,
+              "formKey": "90-1",
+              "character": "丬",
+              "geometry": {
+                "path": "public/data/hanzi-writer-data/4e2c.json",
+                "sha256": "c7541c9f0618a7475aafe0637a91483b72068ce413778d1552d2a8e63e86ffdd"
+              },
+              "previousSource": "cjklib · C-locale strokeorder",
+              "previousProvenance": {
+                "id": "cjklib",
+                "method": "direct",
+                "record": {
+                  "radicalSymbol": "⺦",
+                  "glyph": 0,
+                  "localeInSource": "C"
+                }
+              },
+              "previousSequence": [
+                "S",
+                "D",
+                "T"
+              ],
+              "previousNames": [
+                "竖",
+                "点",
+                "提"
+              ],
+              "references": [
+                {
+                  "source": "古诗句字典 · exact 丬 entry",
+                  "url": "https://gushiju.net/zidian/%E4%B8%AC",
+                  "names": [
+                    "点",
+                    "提",
+                    "竖"
+                  ]
+                },
+                {
+                  "source": "汉字笔顺查询 · exact 丬 entry",
+                  "url": "https://m.ecjson.com/bishun/111r.html",
+                  "names": [
+                    "点",
+                    "提",
+                    "竖"
+                  ]
+                }
+              ],
+              "note": "Both exact-form name sequences agree with the order of the existing three standalone Hanzi Writer paths. No full-character vote is used.",
+              "ownerApprovalCreated": false
+            }
           }
         }
       ]
@@ -11431,26 +11518,35 @@
                 "glyph": "㇔"
               },
               {
-                "name": "横折",
-                "pinyin": "héng zhé",
-                "glyph": "㇕"
+                "name": "横折折撇",
+                "pinyin": "héng zhé zhé piě",
+                "glyph": "㇋"
               },
               {
-                "name": "提捺",
-                "pinyin": "tí nà",
-                "glyph": "㇝"
+                "name": "捺",
+                "pinyin": "nà",
+                "glyph": "㇏"
               }
             ],
-            "source": "cjklib · C-locale strokeorder",
-            "sourceStatus": "source-record",
+            "source": "Standard stroke order · manually checked",
+            "sourceStatus": "owner-reviewed",
             "provenance": {
-              "id": "cjklib",
-              "method": "direct",
-              "record": {
-                "radicalSymbol": "⻌",
-                "glyph": 0,
-                "localeInSource": "C"
-              }
+              "id": "owner-review",
+              "replaces": {
+                "id": "cjklib",
+                "method": "direct",
+                "record": {
+                  "radicalSymbol": "⻌",
+                  "glyph": 0,
+                  "localeInSource": "C"
+                }
+              },
+              "previousSequence": [
+                "D",
+                "HZ",
+                "TN"
+              ],
+              "note": "Owner-reviewed Mainland standard stroke names (点, 横折折撇, 捺), matching cnchar-order characters containing 辶; replaces cjklib C-locale [D, HZ, TN]."
             },
             "officiallyVerified": false
           }
@@ -13683,17 +13779,16 @@
           "strokeCount": 10,
           "record": {
             "status": "recorded",
-            "source": "Standard stroke order · manually checked",
             "strokes": [
-              {
-                "name": "竖",
-                "pinyin": "shù",
-                "glyph": "㇑"
-              },
               {
                 "name": "横",
                 "pinyin": "héng",
                 "glyph": "㇐"
+              },
+              {
+                "name": "竖",
+                "pinyin": "shù",
+                "glyph": "㇑"
               },
               {
                 "name": "横",
@@ -13735,7 +13830,82 @@
                 "pinyin": "diǎn",
                 "glyph": "㇔"
               }
-            ]
+            ],
+            "source": "Published exact-form stroke reference review",
+            "sourceStatus": "source-reviewed",
+            "officiallyVerified": false,
+            "provenance": {
+              "id": "exact-form-stroke-review",
+              "reviewFile": "importer/data/stroke-names/radical-form-review/review.json",
+              "reviewSha256": "6246667758022fa2e21d11edd9242faa6787b984fc7e90d542c125be5a3e473d",
+              "family": 187,
+              "formKey": "187-kangxi",
+              "character": "馬",
+              "geometry": {
+                "path": "public/data/hanzi-writer-data/99ac.json",
+                "sha256": "d9b234ce1800107c5fff562dc865783cc53877c18dcefbf888e9cbb0ae638d59"
+              },
+              "previousSource": "Standard stroke order · manually checked",
+              "previousProvenance": null,
+              "previousSequence": [
+                "S",
+                "H",
+                "H",
+                "H",
+                "S",
+                "HZG",
+                "D",
+                "D",
+                "D",
+                "D"
+              ],
+              "previousNames": [
+                "竖",
+                "横",
+                "横",
+                "横",
+                "竖",
+                "横折钩",
+                "点",
+                "点",
+                "点",
+                "点"
+              ],
+              "references": [
+                {
+                  "source": "古诗句字典 · exact 馬 entry",
+                  "url": "https://gushiju.net/zidian/%E9%A6%AC",
+                  "names": [
+                    "横",
+                    "竖",
+                    "横",
+                    "横",
+                    "竖",
+                    "横折钩",
+                    "点",
+                    "点",
+                    "点",
+                    "点"
+                  ]
+                },
+                {
+                  "source": "國立臺北教育大學華語文叢書 · 字頻表書寫要點, printed page 34, entry 0504",
+                  "url": "https://www.anjcs.org/sunfolder/wordrecong1.pdf#page=34",
+                  "namedPrefix": [
+                    "橫",
+                    "豎"
+                  ],
+                  "scope": "Explicitly identifies the first two strokes of 馬 when describing 驗; corroborates the exact standalone entry, without authorizing parent-to-form transfer."
+                },
+                {
+                  "source": "Taiwan Ministry of Education · 馬 A04619",
+                  "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=51239&q=1",
+                  "scope": "Describes the lower horizontal-turn hook and four dots; not an independent complete stroke-name sequence."
+                }
+              ],
+              "note": "Corrects the manually entered first-two-stroke reversal; the existing standalone geometry starts horizontal then vertical. All later names are retained.",
+              "ownerApprovalCreated": false
+            }
           }
         },
         {
@@ -16625,9 +16795,9 @@
       "status": "recorded",
       "strokes": [
         {
-          "name": "撇",
-          "pinyin": "piě",
-          "glyph": "㇒"
+          "name": "点",
+          "pinyin": "diǎn",
+          "glyph": "㇔"
         },
         {
           "name": "横钩",
@@ -16635,18 +16805,60 @@
           "glyph": "㇖"
         }
       ],
-      "source": "cjklib · C-locale strokeorder",
-      "sourceStatus": "source-record",
+      "source": "Published exact-form stroke reference review",
+      "sourceStatus": "source-reviewed",
+      "officiallyVerified": false,
       "provenance": {
-        "id": "cjklib",
-        "method": "direct",
-        "record": {
-          "radicalSymbol": "⼍",
-          "glyph": 0,
-          "localeInSource": "C"
-        }
-      },
-      "officiallyVerified": false
+        "id": "exact-form-stroke-review",
+        "reviewFile": "importer/data/stroke-names/radical-form-review/review.json",
+        "reviewSha256": "6246667758022fa2e21d11edd9242faa6787b984fc7e90d542c125be5a3e473d",
+        "family": 14,
+        "formKey": "14-0",
+        "character": "冖",
+        "geometry": {
+          "path": "public/data/hanzi-writer-data/5196.json",
+          "sha256": "9b7860b3fcbc82bfad5963d5f55ba1ac3ec4fbfc689db7e02a128c9de20b9033"
+        },
+        "previousSource": "cjklib · C-locale strokeorder",
+        "previousProvenance": {
+          "id": "cjklib",
+          "method": "direct",
+          "record": {
+            "radicalSymbol": "⼍",
+            "glyph": 0,
+            "localeInSource": "C"
+          }
+        },
+        "previousSequence": [
+          "P",
+          "HG"
+        ],
+        "previousNames": [
+          "撇",
+          "横钩"
+        ],
+        "references": [
+          {
+            "source": "Taiwan Ministry of Education · 冖 N00044",
+            "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=114866&q=1",
+            "names": [
+              "點",
+              "橫鉤"
+            ]
+          },
+          {
+            "source": "組詞典 · exact 冖 entry",
+            "url": "https://www.zcdian.com/bishun/zgyiwk.html",
+            "names": [
+              "点",
+              "横撇/横钩"
+            ],
+            "scope": "Corroborates 点 and includes the already recorded 横钩 among published alternatives."
+          }
+        ],
+        "note": "The exact Ministry entry explicitly names a dot followed by a horizontal hook. Correct only the first label; retain the recorded 横钩 rather than importing a parent's 横撇 convention.",
+        "ownerApprovalCreated": false
+      }
     },
     "冫": {
       "status": "recorded",
@@ -19863,11 +20075,6 @@
       "status": "recorded",
       "strokes": [
         {
-          "name": "竖",
-          "pinyin": "shù",
-          "glyph": "㇑"
-        },
-        {
           "name": "点",
           "pinyin": "diǎn",
           "glyph": "㇔"
@@ -19876,20 +20083,70 @@
           "name": "提",
           "pinyin": "tí",
           "glyph": "㇀"
+        },
+        {
+          "name": "竖",
+          "pinyin": "shù",
+          "glyph": "㇑"
         }
       ],
-      "source": "cjklib · C-locale strokeorder",
-      "sourceStatus": "source-record",
+      "source": "Published exact-form stroke reference review",
+      "sourceStatus": "source-reviewed",
+      "officiallyVerified": false,
       "provenance": {
-        "id": "cjklib",
-        "method": "direct",
-        "record": {
-          "radicalSymbol": "⺦",
-          "glyph": 0,
-          "localeInSource": "C"
-        }
-      },
-      "officiallyVerified": false
+        "id": "exact-form-stroke-review",
+        "reviewFile": "importer/data/stroke-names/radical-form-review/review.json",
+        "reviewSha256": "6246667758022fa2e21d11edd9242faa6787b984fc7e90d542c125be5a3e473d",
+        "family": 90,
+        "formKey": "90-1",
+        "character": "丬",
+        "geometry": {
+          "path": "public/data/hanzi-writer-data/4e2c.json",
+          "sha256": "c7541c9f0618a7475aafe0637a91483b72068ce413778d1552d2a8e63e86ffdd"
+        },
+        "previousSource": "cjklib · C-locale strokeorder",
+        "previousProvenance": {
+          "id": "cjklib",
+          "method": "direct",
+          "record": {
+            "radicalSymbol": "⺦",
+            "glyph": 0,
+            "localeInSource": "C"
+          }
+        },
+        "previousSequence": [
+          "S",
+          "D",
+          "T"
+        ],
+        "previousNames": [
+          "竖",
+          "点",
+          "提"
+        ],
+        "references": [
+          {
+            "source": "古诗句字典 · exact 丬 entry",
+            "url": "https://gushiju.net/zidian/%E4%B8%AC",
+            "names": [
+              "点",
+              "提",
+              "竖"
+            ]
+          },
+          {
+            "source": "汉字笔顺查询 · exact 丬 entry",
+            "url": "https://m.ecjson.com/bishun/111r.html",
+            "names": [
+              "点",
+              "提",
+              "竖"
+            ]
+          }
+        ],
+        "note": "Both exact-form name sequences agree with the order of the existing three standalone Hanzi Writer paths. No full-character vote is used.",
+        "ownerApprovalCreated": false
+      }
     },
     "片": {
       "status": "recorded",
@@ -24318,26 +24575,35 @@
           "glyph": "㇔"
         },
         {
-          "name": "横折",
-          "pinyin": "héng zhé",
-          "glyph": "㇕"
+          "name": "横折折撇",
+          "pinyin": "héng zhé zhé piě",
+          "glyph": "㇋"
         },
         {
-          "name": "提捺",
-          "pinyin": "tí nà",
-          "glyph": "㇝"
+          "name": "捺",
+          "pinyin": "nà",
+          "glyph": "㇏"
         }
       ],
-      "source": "cjklib · C-locale strokeorder",
-      "sourceStatus": "source-record",
+      "source": "Standard stroke order · manually checked",
+      "sourceStatus": "owner-reviewed",
       "provenance": {
-        "id": "cjklib",
-        "method": "direct",
-        "record": {
-          "radicalSymbol": "⻌",
-          "glyph": 0,
-          "localeInSource": "C"
-        }
+        "id": "owner-review",
+        "replaces": {
+          "id": "cjklib",
+          "method": "direct",
+          "record": {
+            "radicalSymbol": "⻌",
+            "glyph": 0,
+            "localeInSource": "C"
+          }
+        },
+        "previousSequence": [
+          "D",
+          "HZ",
+          "TN"
+        ],
+        "note": "Owner-reviewed Mainland standard stroke names (点, 横折折撇, 捺), matching cnchar-order characters containing 辶; replaces cjklib C-locale [D, HZ, TN]."
       },
       "officiallyVerified": false
     },
@@ -26033,17 +26299,16 @@
     },
     "馬": {
       "status": "recorded",
-      "source": "Standard stroke order · manually checked",
       "strokes": [
-        {
-          "name": "竖",
-          "pinyin": "shù",
-          "glyph": "㇑"
-        },
         {
           "name": "横",
           "pinyin": "héng",
           "glyph": "㇐"
+        },
+        {
+          "name": "竖",
+          "pinyin": "shù",
+          "glyph": "㇑"
         },
         {
           "name": "横",
@@ -26085,7 +26350,82 @@
           "pinyin": "diǎn",
           "glyph": "㇔"
         }
-      ]
+      ],
+      "source": "Published exact-form stroke reference review",
+      "sourceStatus": "source-reviewed",
+      "officiallyVerified": false,
+      "provenance": {
+        "id": "exact-form-stroke-review",
+        "reviewFile": "importer/data/stroke-names/radical-form-review/review.json",
+        "reviewSha256": "6246667758022fa2e21d11edd9242faa6787b984fc7e90d542c125be5a3e473d",
+        "family": 187,
+        "formKey": "187-kangxi",
+        "character": "馬",
+        "geometry": {
+          "path": "public/data/hanzi-writer-data/99ac.json",
+          "sha256": "d9b234ce1800107c5fff562dc865783cc53877c18dcefbf888e9cbb0ae638d59"
+        },
+        "previousSource": "Standard stroke order · manually checked",
+        "previousProvenance": null,
+        "previousSequence": [
+          "S",
+          "H",
+          "H",
+          "H",
+          "S",
+          "HZG",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "previousNames": [
+          "竖",
+          "横",
+          "横",
+          "横",
+          "竖",
+          "横折钩",
+          "点",
+          "点",
+          "点",
+          "点"
+        ],
+        "references": [
+          {
+            "source": "古诗句字典 · exact 馬 entry",
+            "url": "https://gushiju.net/zidian/%E9%A6%AC",
+            "names": [
+              "横",
+              "竖",
+              "横",
+              "横",
+              "竖",
+              "横折钩",
+              "点",
+              "点",
+              "点",
+              "点"
+            ]
+          },
+          {
+            "source": "國立臺北教育大學華語文叢書 · 字頻表書寫要點, printed page 34, entry 0504",
+            "url": "https://www.anjcs.org/sunfolder/wordrecong1.pdf#page=34",
+            "namedPrefix": [
+              "橫",
+              "豎"
+            ],
+            "scope": "Explicitly identifies the first two strokes of 馬 when describing 驗; corroborates the exact standalone entry, without authorizing parent-to-form transfer."
+          },
+          {
+            "source": "Taiwan Ministry of Education · 馬 A04619",
+            "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=51239&q=1",
+            "scope": "Describes the lower horizontal-turn hook and four dots; not an independent complete stroke-name sequence."
+          }
+        ],
+        "note": "Corrects the manually entered first-two-stroke reversal; the existing standalone geometry starts horizontal then vertical. All later names are retained.",
+        "ownerApprovalCreated": false
+      }
     },
     "马": {
       "status": "recorded",
@@ -28336,9 +28676,9 @@
       "status": "recorded",
       "strokes": [
         {
-          "name": "撇",
-          "pinyin": "piě",
-          "glyph": "㇒"
+          "name": "点",
+          "pinyin": "diǎn",
+          "glyph": "㇔"
         },
         {
           "name": "横钩",
@@ -28346,18 +28686,60 @@
           "glyph": "㇖"
         }
       ],
-      "source": "cjklib · C-locale strokeorder",
-      "sourceStatus": "source-record",
+      "source": "Published exact-form stroke reference review",
+      "sourceStatus": "source-reviewed",
+      "officiallyVerified": false,
       "provenance": {
-        "id": "cjklib",
-        "method": "direct",
-        "record": {
-          "radicalSymbol": "⼍",
-          "glyph": 0,
-          "localeInSource": "C"
-        }
-      },
-      "officiallyVerified": false
+        "id": "exact-form-stroke-review",
+        "reviewFile": "importer/data/stroke-names/radical-form-review/review.json",
+        "reviewSha256": "6246667758022fa2e21d11edd9242faa6787b984fc7e90d542c125be5a3e473d",
+        "family": 14,
+        "formKey": "14-0",
+        "character": "冖",
+        "geometry": {
+          "path": "public/data/hanzi-writer-data/5196.json",
+          "sha256": "9b7860b3fcbc82bfad5963d5f55ba1ac3ec4fbfc689db7e02a128c9de20b9033"
+        },
+        "previousSource": "cjklib · C-locale strokeorder",
+        "previousProvenance": {
+          "id": "cjklib",
+          "method": "direct",
+          "record": {
+            "radicalSymbol": "⼍",
+            "glyph": 0,
+            "localeInSource": "C"
+          }
+        },
+        "previousSequence": [
+          "P",
+          "HG"
+        ],
+        "previousNames": [
+          "撇",
+          "横钩"
+        ],
+        "references": [
+          {
+            "source": "Taiwan Ministry of Education · 冖 N00044",
+            "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=114866&q=1",
+            "names": [
+              "點",
+              "橫鉤"
+            ]
+          },
+          {
+            "source": "組詞典 · exact 冖 entry",
+            "url": "https://www.zcdian.com/bishun/zgyiwk.html",
+            "names": [
+              "点",
+              "横撇/横钩"
+            ],
+            "scope": "Corroborates 点 and includes the already recorded 横钩 among published alternatives."
+          }
+        ],
+        "note": "The exact Ministry entry explicitly names a dot followed by a horizontal hook. Correct only the first label; retain the recorded 横钩 rather than importing a parent's 横撇 convention.",
+        "ownerApprovalCreated": false
+      }
     },
     "冫": {
       "status": "recorded",
@@ -34973,17 +35355,16 @@
     },
     "馬": {
       "status": "recorded",
-      "source": "Standard stroke order · manually checked",
       "strokes": [
-        {
-          "name": "竖",
-          "pinyin": "shù",
-          "glyph": "㇑"
-        },
         {
           "name": "横",
           "pinyin": "héng",
           "glyph": "㇐"
+        },
+        {
+          "name": "竖",
+          "pinyin": "shù",
+          "glyph": "㇑"
         },
         {
           "name": "横",
@@ -35025,7 +35406,82 @@
           "pinyin": "diǎn",
           "glyph": "㇔"
         }
-      ]
+      ],
+      "source": "Published exact-form stroke reference review",
+      "sourceStatus": "source-reviewed",
+      "officiallyVerified": false,
+      "provenance": {
+        "id": "exact-form-stroke-review",
+        "reviewFile": "importer/data/stroke-names/radical-form-review/review.json",
+        "reviewSha256": "6246667758022fa2e21d11edd9242faa6787b984fc7e90d542c125be5a3e473d",
+        "family": 187,
+        "formKey": "187-kangxi",
+        "character": "馬",
+        "geometry": {
+          "path": "public/data/hanzi-writer-data/99ac.json",
+          "sha256": "d9b234ce1800107c5fff562dc865783cc53877c18dcefbf888e9cbb0ae638d59"
+        },
+        "previousSource": "Standard stroke order · manually checked",
+        "previousProvenance": null,
+        "previousSequence": [
+          "S",
+          "H",
+          "H",
+          "H",
+          "S",
+          "HZG",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "previousNames": [
+          "竖",
+          "横",
+          "横",
+          "横",
+          "竖",
+          "横折钩",
+          "点",
+          "点",
+          "点",
+          "点"
+        ],
+        "references": [
+          {
+            "source": "古诗句字典 · exact 馬 entry",
+            "url": "https://gushiju.net/zidian/%E9%A6%AC",
+            "names": [
+              "横",
+              "竖",
+              "横",
+              "横",
+              "竖",
+              "横折钩",
+              "点",
+              "点",
+              "点",
+              "点"
+            ]
+          },
+          {
+            "source": "國立臺北教育大學華語文叢書 · 字頻表書寫要點, printed page 34, entry 0504",
+            "url": "https://www.anjcs.org/sunfolder/wordrecong1.pdf#page=34",
+            "namedPrefix": [
+              "橫",
+              "豎"
+            ],
+            "scope": "Explicitly identifies the first two strokes of 馬 when describing 驗; corroborates the exact standalone entry, without authorizing parent-to-form transfer."
+          },
+          {
+            "source": "Taiwan Ministry of Education · 馬 A04619",
+            "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=51239&q=1",
+            "scope": "Describes the lower horizontal-turn hook and four dots; not an independent complete stroke-name sequence."
+          }
+        ],
+        "note": "Corrects the manually entered first-two-stroke reversal; the existing standalone geometry starts horizontal then vertical. All later names are retained.",
+        "ownerApprovalCreated": false
+      }
     },
     "骨": {
       "status": "recorded",

@@ -22,7 +22,9 @@ The Python package source is preserved in the local reference collection and
 available as the pinned [hanzilib 0.0.12 distribution](https://pypi.org/project/hanzilib/0.0.12/).
 No additional runtime npm/Python package is installed by this import.
 Frozen naming/identity JSON input checks allow Git's LF/CRLF conversion only;
-changed naming content still fails. Shared catalogue presentation/decomposition
+changed supplementary naming inputs still fail. The current native radical table
+may receive its own source reviews while exact historical family/form/glyph/count
+identities stay guarded; its generator is checked separately. Shared catalogue presentation/decomposition
 metadata, script-variant reviews and meaning normalizations are historical audit
 context rather than live naming inputs, so unrelated edits do not block import.
 Historical baseline, source and geometry hashes
@@ -32,8 +34,9 @@ library sources. `--verify-raw` additionally requires and reparses the original
 local website/reference snapshots; it fails if any required bytes are missing
 or changed. No website archive is needed for a normal checkout's checks.
 
-Run `python scripts/check-stroke-name-delivery.py` for all six current generator
-checks, four Python suites and both Node viewer suites. Add `--app` to run the
+Run `python scripts/check-stroke-name-delivery.py` for all six current Python
+generator checks, the native radical generator, four Python suites and both Node
+viewer suites plus native-review rejection tests. Normal app dependencies must be installed. Add `--app` to run the
 entire app suite, TypeScript and the production build, or `--verify-raw` to audit
 the archived sources as well. The command runs every selected check and returns
 failure if any check fails.

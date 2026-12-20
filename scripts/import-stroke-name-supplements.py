@@ -33,9 +33,10 @@ def load(path):
 def verify_baseline_inputs(baseline, root=ROOT):
     """Check naming/identity inputs despite Git's LF/CRLF checkout conversion.
 
-    The historical baseline keeps its original hashes. Only line endings may
-    vary here; source archives, reference pages and geometry still use their
-    separate raw-byte checksum checks.
+    The historical baseline keeps its original hashes. Supplement inputs permit
+    only line-ending conversion. Native names can receive separate source reviews
+    while exact family identities stay fixed. Archives, reference pages and
+    geometry still use their separate raw-byte checksum checks.
     """
     # These historical audit inputs affect presentation/decomposition, not this
     # import's names, exact section IDs, native family names or geometry bindings.
@@ -44,6 +45,21 @@ def verify_baseline_inputs(baseline, root=ROOT):
     display_inputs = {'public/data/catalog.json', 'public/data/character-variants-v1.4.0.json',
                       'public/data/character-meaning-normalizations.json'}
     for row in baseline['inputs']:
+        if row['path'] == 'public/data/radical-strokes.json':
+            # Native recorded names can receive their own sourced corrections.
+            # The supplement must preserve the frozen exact family identities,
+            # not freeze an older native naming version over those corrections.
+            current = load(root / row['path'])
+            families = {family['id']: family for family in current['families']}
+            expected_families = {selection['family'] for selection in baseline['familySelections']}
+            assert len(current['families']) == len(families) and set(families) == expected_families, 'Native radical family identities changed'
+            for selection in baseline['familySelections']:
+                family = families.get(selection['family'])
+                form = next((form for form in family['forms'] if form['key'] == selection['formKey']), None) if family else None
+                assert (family and family['kangxiHeading'] == selection['heading'] and form
+                        and form['character'] == selection['glyph'] and form['strokeCount'] == selection['strokeCount']), (
+                    f"Native radical identity/count changed: {selection['auditKey']}")
+            continue
         if not row['path'].endswith('.json') or row['path'] in display_inputs:
             continue
         raw = (root / row['path']).read_bytes()
