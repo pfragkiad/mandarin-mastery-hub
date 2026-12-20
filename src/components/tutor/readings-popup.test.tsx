@@ -58,8 +58,13 @@ describe('Readings popup loading', () => {
     await waitFor(() => expect(screen.getByText('Current')).toBeTruthy());
     const current = container.ownerDocument.querySelectorAll('.current-reading-pill');
     expect(current).toHaveLength(1);
+    expect(screen.getAllByText('Secondary')).toHaveLength(2);
     expect(current[0]?.closest('.reading-meaning')?.textContent).toContain('classifier for a ream of paper');
     expect(container.ownerDocument.querySelector('.primary-reading-pill')?.closest('.reading-meaning')?.textContent).toContain('to order');
+    fireEvent.click(screen.getByRole('button', { name: 'Close all readings' }));
+    fireEvent.click(screen.getByRole('button', { name: 'All readings of 令: +2 readings' }));
+    await waitFor(() => expect(screen.getByText('Current')).toBeTruthy());
+    expect(screen.getByText('Current').closest('.reading-meaning')?.textContent).toContain('classifier for a ream of paper');
  });
  it('does not mark primary-card openings as Current', async () => {
     render(<ReadingsPopup count={1} glyph="令" primary="lìng" currentReading="lìng" items={[{ reading: 'lìng', meaning: 'to order' }, { reading: 'lǐng', meaning: 'classifier for a ream of paper' }]} speaker={() => null}/>);

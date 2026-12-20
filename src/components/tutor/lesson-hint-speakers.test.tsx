@@ -14,7 +14,7 @@
 
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
-import { HintGlyphs, LessonHintsProvider } from './lesson-hints';
+import { HintChar, HintGlyphs, LessonHintsProvider } from './lesson-hints';
 import { ShuowenSection } from './etymology-section';
 import type { EtymologyEntry } from '@/lib/etymology';
 import * as audio from '@/lib/audio';
@@ -317,4 +317,14 @@ describe('quick-card hero is reading only', () => {
     const row = wordRow(card, 'As a character')!;
     expect(row.querySelector('a.lesson-hint-word-target')?.getAttribute('data-search')).toContain('今');
   });
+});
+
+it('keeps a secondary-card hint on its exact primary meaning and reading', () => {
+  render(<LessonHintsProvider enabled><HintChar glyph="令" currentReading="lǐng"/></LessonHintsProvider>);
+  fireEvent.click(screen.getByRole('button', { name: '令: quick card' }));
+  const card = document.querySelector<HTMLElement>('.lesson-hint-card');
+  expect(card?.querySelector('.lesson-hint-head .pinyin')?.textContent).toBe('lǐng');
+  const secondary = within(card!).getByText('Secondary');
+  expect(secondary.closest('.lesson-hint-translation-group')?.textContent).toContain('classifier for a ream of paper');
+  expect(secondary.closest('.lesson-hint-translation-group')?.textContent).not.toContain('to order; to command');
 });

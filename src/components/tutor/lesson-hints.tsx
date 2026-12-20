@@ -15,7 +15,7 @@ import { wordInk } from '@/lib/card-ink';
 import { useSentenceWords } from './use-sentence-words';
 import { useWorkspace } from './workspace';
 import { CharacterMeaningsBadge, GlyphReadingSpeaker, MoreReadingsBadge, MultiReadingSpeakers, WordMeaningsBadge, hasMoreBadge, hasReadingOptions } from './reading-speakers';
-import { wordEntryLead } from '@/lib/vocabulary-meaning';
+import { exactReadingLead, wordEntryLead } from '@/lib/vocabulary-meaning';
 import { ExamplePronunciation } from './example-pronunciation';
 import { AudioControlGroup } from './audio-control-group';
 import { SoundChartLink } from './sound-chart-link';
@@ -61,8 +61,8 @@ export type HintWord = { hanzi: string; pinyin: string; meaning: string; search:
 type HintCardRenderer = (onClose: () => void) => ReactNode;
 /** `radicals`: Kangxi numbers the caller already resolved for this exact occurrence (a breakdown
  *  part narrowed by its owner's declared radical); they replace the standalone glyph's pill. */
-type OpenState = { el: HTMLElement; glyph: string; word: HintWord | null; renderCard?: HintCardRenderer; radicals?: number[] };
-type HintsContext = { enabled: boolean; backLabel: string; open: (el: HTMLElement, glyph: string, word: HintWord | null, renderCard?: HintCardRenderer, radicals?: number[]) => void; wordFor: (hanzi: string) => HintWord | null; wordsFor: (text: string, wholeFirst?: boolean, exclude?: string, allowed?: (start: number, end: number) => boolean) => (HintWord | null)[]; wordsMatching: (hanzi: string) => HintWord[]; refFor: (glyph: string) => string | null };
+type OpenState = { el: HTMLElement; glyph: string; word: HintWord | null; renderCard?: HintCardRenderer; radicals?: number[]; currentReading?: string };
+type HintsContext = { enabled: boolean; backLabel: string; open: (el: HTMLElement, glyph: string, word: HintWord | null, renderCard?: HintCardRenderer, radicals?: number[], currentReading?: string) => void; wordFor: (hanzi: string) => HintWord | null; wordsFor: (text: string, wholeFirst?: boolean, exclude?: string, allowed?: (start: number, end: number) => boolean) => (HintWord | null)[]; wordsMatching: (hanzi: string) => HintWord[]; refFor: (glyph: string) => string | null };
 
 const Ctx = stableContext<HintsContext | null>('lessonHints', null);
 export const useLessonHints = () => useContext(Ctx);
@@ -82,10 +82,10 @@ export function LessonHintsProvider({ enabled, backLabel = 'Lesson', characterRe
     if (activeHintClose === close) activeHintClose = null;
     setState(null);
   }, []);
-  const open = useCallback((el: HTMLElement, glyph: string, word: HintWord | null, renderCard?: HintCardRenderer, radicals?: number[]) => {
+  const open = useCallback((el: HTMLElement, glyph: string, word: HintWord | null, renderCard?: HintCardRenderer, radicals?: number[], currentReading?: string) => {
     if (activeHintClose && activeHintClose !== close) activeHintClose();
     activeHintClose = close;
-    setState(current => current?.el === el ? null : { el, glyph, word, ...(renderCard ? { renderCard } : {}), ...(radicals?.length ? { radicals } : {}) });
+    setState(current => current?.el === el ? null : { el, glyph, word, ...(renderCard ? { renderCard } : {}), ...(radicals?.length ? { radicals } : {}), ...(currentReading ? { currentReading } : {}) });
   }, [close]);
   useEffect(() => () => { if (activeHintClose === close) activeHintClose = null; }, [close]);
   // Mark the open character (ring stays while its card is open).
@@ -112,7 +112,7 @@ export function LessonHintsProvider({ enabled, backLabel = 'Lesson', characterRe
         onCloseAutoFocus={e => { e.preventDefault(); anchorRef.current?.focus({ preventScroll: true }); }}>
         {/* Source-only identities supply their own body, sharing the same popup,
             dismissal and focus without entering lexical-character lookup. */}
-        {state.renderCard ? state.renderCard(close) : <HintCard key={`${state.glyph}-${state.word?.hanzi ?? ''}`} glyph={state.glyph} word={state.word ?? wordFor(state.glyph)} radicals={state.radicals} onClose={close}/>}
+        {state.renderCard ? state.renderCard(close) : <HintCard key={`${state.glyph}-${state.word?.hanzi ?? ''}`} glyph={state.glyph} word={state.word ?? wordFor(state.glyph)} radicals={state.radicals} currentReading={state.currentReading} onClose={close}/>}
       </PopoverContent>}
     </Popover>
   </Ctx.Provider>;
@@ -126,9 +126,9 @@ export function LessonHintsGate({ enabled, children }: { enabled: boolean; child
 }
 
 /** One hint target. Extra props (sentence pair-hover handlers, classes) merge in. */
-export function HintChar({ glyph, word, renderCard, radicals, radicalTitle, focusable = true, className = '', children, ...rest }: { glyph: string; word?: HintWord | null; renderCard?: HintCardRenderer; radicals?: number[] | undefined; radicalTitle?: string | undefined; focusable?: boolean } & HTMLAttributes<HTMLSpanElement>) {
+export function HintChar({ glyph, word, renderCard, radicals, radicalTitle, currentReading, focusable = true, className = '', children, ...rest }: { glyph: string; word?: HintWord | null; renderCard?: HintCardRenderer; radicals?: number[] | undefined; radicalTitle?: string | undefined; currentReading?: string | undefined; focusable?: boolean } & HTMLAttributes<HTMLSpanElement>) {
   const hints = useLessonHints();
-  const activate = (el: HTMLElement) => hints?.open(el, glyph, word ?? null, renderCard, radicals);
+  const activate = (el: HTMLElement) => hints?.open(el, glyph, word ?? null, renderCard, radicals, currentReading);
   // Boxed decomposition/etymology/source tiles use the same one-em inner target as
   // small reference cards. Keep their exact custom hint body and measured ink intact,
   // with the contextual corner stamp outside the target so it cannot open that hint.
@@ -199,7 +199,7 @@ function CurrentMarker() {
  *  below are the only place a meaning appears, so the head carries the reading, pills and
  *  stroke count only.
  *  A one-character word (我) is the head entry itself; glyph rank/strokes sit on their own row. */
-function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: HintWord | null; radicals?: number[] | undefined; onClose: () => void }) {
+function HintCard({ glyph, word, radicals, currentReading, onClose }: { glyph: string; word: HintWord | null; radicals?: number[] | undefined; currentReading?: string | undefined; onClose: () => void }) {
   const { preferences, items, catalogVersion, vocabularyReady, ensureVocabulary } = useWorkspace();
   // Quick cards can open on a direct glyph detail visit before full vocabulary
   // has loaded; trigger it so single-character word entries (e.g. 地) appear.
@@ -254,7 +254,13 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
   // Every exact record for this written form (八: character + component + radical).
   // catalogVersion: the catalogue loads lazily; recompute once it arrives.
   // eslint-disable-next-line react-hooks/exhaustive-deps
-  const allHints = useMemo(() => lessonGlyphHints(glyph, preferences.includeTraditional, hintRankSource), [glyph, preferences.includeTraditional, hintRankSource, catalogVersion]);
+  const allHints = useMemo(() => lessonGlyphHints(glyph, preferences.includeTraditional, hintRankSource).map(row => {
+    // Only the exact character role adopts the opener's reading; component/radical
+    // definitions and independent vocabulary entries retain their own identity.
+    return currentReading && row.kind === 'Characters'
+      ? { ...row, meaning: exactReadingLead(row.glyph, currentReading, row.meaning).lead }
+      : row;
+  }), [glyph, preferences.includeTraditional, hintRankSource, catalogVersion, currentReading]);
   // List every exact single-character word entry (whether one like 我 or multiple like 地)
   // as its own "As a word" small card below, with its HSK pill and translation.
   const matchingWords = !word || (Array.from(word.hanzi).length === 1 && word.hanzi === glyph) ? (hints?.wordsMatching(glyph) ?? (word ? [word] : [])) : [];
@@ -272,7 +278,7 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
   // "In the word" row, since the head then describes a different record than the word.
   const wordLeads = word != null && Array.from(word.hanzi).length === 1 && word.hanzi === glyph;
   // Compare the actual primary reading printed in the hero, not its full hidden inventory.
-  const heroReading = wordLeads && word ? word.pinyin : hint?.pinyin ? primaryReadings(hint.spoken, hint.pinyin).pinyin : '';
+  const heroReading = currentReading ?? (wordLeads && word ? word.pinyin : hint?.pinyin ? primaryReadings(hint.spoken, hint.pinyin).pinyin : '');
   // Reuse the grid capsule without borrowing a different word's recording or tone link.
   const wordAudio = (entry: HintWord) => {
     const exact = items?.find(item => item.id === entry.search.word && item.hanzi === entry.hanzi && item.pinyin === entry.pinyin);
@@ -357,15 +363,15 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
         <div className="lesson-hint-group-meaning">
           {/* Distinct readings belong above the shared translation, not in a role link. */}
           {!groupPairs && group.rows.map(row => {
-            const reading = primaryReadings(row.spoken, row.pinyin).pinyin;
+            const reading = row.kind === 'Characters' && currentReading ? currentReading : primaryReadings(row.spoken, row.pinyin).pinyin;
             if (groupByReading || row.componentName || !reading || hintReadingMatchesHero(row.glyph, reading, heroReading) || group.rows.some(other => other !== row && group.rows.indexOf(other) < group.rows.indexOf(row) && other.spoken === row.spoken && hintReadingKey(primaryReadings(other.spoken, other.pinyin).pinyin) === hintReadingKey(reading))) return null;
             return <span key={row.id} className="lesson-hint-word-pronunciation lesson-hint-translation-reading"><span className="pinyin">{reading}</span>{glyphAudio(row.spoken, reading)}</span>;
           })}
-          {groupPairs && first ? <PairedReadings rows={groupPairs} plain className="lesson-hint-paired" speaker={reading => glyphAudio(first.spoken, reading)}/> : <span className="lesson-hint-primary-meaning"><MeaningText text={group.meaning} qualifierPills="senses"/></span>}
+          {groupPairs && first ? <PairedReadings rows={groupPairs} plain className="lesson-hint-paired" speaker={reading => glyphAudio(first.spoken, reading)}/> : <span className="lesson-hint-primary-meaning"><MeaningText text={group.meaning} qualifierPills="senses"/>{currentReading && group.rows.some(row => row.kind === 'Characters') && <span className="word-hsk-id phrase-style-pill sound-secondary-pill">Secondary</span>}</span>}
           {/* Counts belong to the shared translation, not its individual role links. */}
           {!groupPairs && first && <span className="lesson-hint-meaning-counts">
-            {firstRecord && <CharacterMeaningsBadge glyph={first.glyph} reading={firstRecord.pinyin} meaning={firstRecord.meaning} kind={first.kind} chartFrom={preferences.soundChartLinks !== false ? glyph : undefined}/>}
-            {groupPrimary && (first.kind === 'Characters' ? groupPrimary.added > 0 : hasMoreBadge(first.spoken, first.pinyin)) && <MoreReadingsBadge count={groupPrimary.added} spoken={first.spoken} reading={first.pinyin} chartFrom={preferences.soundChartLinks !== false ? glyph : undefined}/>}
+            {firstRecord && <CharacterMeaningsBadge glyph={first.glyph} reading={firstRecord.pinyin} meaning={firstRecord.meaning} kind={first.kind} specificReading={first.kind === 'Characters' ? currentReading : undefined} chartFrom={preferences.soundChartLinks !== false ? glyph : undefined}/>}
+            {groupPrimary && (first.kind === 'Characters' ? groupPrimary.added > 0 : hasMoreBadge(first.spoken, first.pinyin)) && <MoreReadingsBadge currentReading={currentReading} count={groupPrimary.added} spoken={first.spoken} reading={first.pinyin} chartFrom={preferences.soundChartLinks !== false ? glyph : undefined}/>}
           </span>}
         </div>
         {group.rows.map(row => {
@@ -412,7 +418,7 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
       // Related-character pairs already bind their own meanings to several readings;
       // keep that presentation outside a single-pronunciation container.
       return row.componentName || (record && pairedReadingRows(row.glyph, record.pinyin, record.meaning, row.kind !== 'Radicals'))
-        ? '' : primaryReadings(row.spoken, row.pinyin).pinyin;
+        ? '' : row.kind === 'Characters' && currentReading ? currentReading : primaryReadings(row.spoken, row.pinyin).pinyin;
     }).flatMap(bucket => groupHintTranslations(bucket.items).map(group => ({ reading: bucket.reading, group })))
     : groupHintTranslations(allHints).map(group => ({ reading: '', group }));
   const pronunciationCards = [
@@ -430,7 +436,7 @@ function HintCard({ glyph, word, radicals, onClose }: { glyph: string; word: Hin
         {/* Reading + speaker, then the identity pills on the same line (as in decomposition
             rows) to save a row; the pills wrap below only when the line is too narrow. */}
         <span className="lesson-hint-reading-row">
-        {wordLeads && word
+        {currentReading ? <span className="lesson-hint-pinyin"><span className="pinyin">{currentReading}</span>{glyphAudio(glyph, currentReading)}</span> : wordLeads && word
           ? <span className="lesson-hint-pinyin">
             {/* The hero is reading only: it never navigates (owner rule 2026-12-07). The word's
                 own card is reached from the small card below, like every other record. */}

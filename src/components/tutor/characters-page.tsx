@@ -644,7 +644,7 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
   // stays plain so the hint never names the stand-in instead of the exact form. Strokes never
   // show character hints.
   const gridHints = useLessonHints();
-  const hintGlyph = (glyph: string, drawn: ReactNode) => kind !== 'Strokes' && gridHints?.enabled && drawn === glyph && /^\p{Script=Han}$/u.test(glyph) ? <HintChar glyph={glyph} focusable={false}/> : drawn;
+  const hintGlyph = (glyph: string, drawn: ReactNode) => kind !== 'Strokes' && gridHints?.enabled && drawn === glyph && /^\p{Script=Han}$/u.test(glyph) ? <HintChar glyph={glyph} currentReading={matched} focusable={false}/> : drawn;
   // The popup repeats this card's pinyin, speaker and translation (MnemonicFacts).
   const mnemonicFacts = { pinyin: fallback ? fallback.pinyin : info.reading || undefined, meaning: hasMeaning ? meaningText : undefined, ...(audioAvailable && spoken ? { onListen: async () => setAudioError(await playCharacter(spoken, preferences.slow, reading)), listenLabel: `Listen to ${spoken}` } : {}) };
   const mnemonicButton = mnemonic && !hanziHidden ? <TileMnemonicButton mnemonic={mnemonic} facts={mnemonicFacts} family={family ? radicalMnemonicFamily(entry, preferences.slow, setAudioError, { glyph: entry.hanzi, facts: mnemonicFacts }) : undefined}/> : null;

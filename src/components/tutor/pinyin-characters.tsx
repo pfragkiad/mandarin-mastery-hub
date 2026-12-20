@@ -211,7 +211,7 @@ function SoundKindSection({ kind, id, label, noun, icon, base, tone, backLabel, 
               onClick={() => { onLeave(); rememberSoundDetail(backLabel); }}>
               <strong>{entry.hanzi}</strong><CopyHanzi text={entry.hanzi}/>{stamp}
             </Link></Button>;
-            return <SoundExampleGlyph key={entry.id} glyph={entry.hanzi} className={className} copy stamp={stamp} fallback={fallback}/>;
+            return <SoundExampleGlyph key={entry.id} currentReading={secondary ? reading : undefined} glyph={entry.hanzi} className={className} copy stamp={stamp} fallback={fallback}/>;
           })}<GridPairMarker forms={forms.map(form => form.hanzi)}/></span>
           <span className="glyph-usage-facts">
             {/* The reading count stays with pinyin/audio; Secondary reading follows the header rank. */}
