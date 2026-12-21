@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { wiktionaryInline, wiktionaryPresentation, wiktionarySourceText, wiktionaryPassages, wiktionaryReadings, wiktionaryTranslationText, wiktionaryPronunciationGlyphs, type WiktionaryTemplate } from './wiktionary-structure';
+import { wiktionaryInline, wiktionaryPresentation, wiktionarySourceText, wiktionaryPassages, wiktionaryReadings, wiktionaryTranslationText, wiktionaryPronunciationGlyphs, wiktionaryDisplayText, type WiktionaryTemplate } from './wiktionary-structure';
 const root = join(process.cwd(), 'public/data/etymology/wiktionary/glyphs');
 function fixture(glyph: string) {
   const index = JSON.parse(readFileSync(join(root, '../index.json'), 'utf8')) as { records: Record<string, { file: string }> };
@@ -10,6 +10,35 @@ function fixture(glyph: string) {
   return shard.characters[glyph]!.entries[0]!;
 }
 describe('recorded Wiktionary presentation', () => {
+  it('omits off-page directions while keeping the Chinese origin and uncertainty', () => {
+    expect(wiktionaryDisplayText('The original form was 旳. See Etymology 1 below.')).toBe('The original form was 旳.');
+    expect(wiktionaryDisplayText('Probably related to 曜 (OC *lews, to shine); see there for more (STEDT).')).toBe('Probably related to 曜 (OC *lews, to shine).');
+    expect(wiktionaryDisplayText('It may be an independent root. Compare Tibetan རྟགས (rtags, mark, sign).')).toBe('It may be an independent root.');
+  });
+  it('omits other-language notes without deleting Chinese comparisons or historical pronunciation', () => {
+    expect(wiktionaryDisplayText('Compare Korean 인 (in). From Burmese ကျ (kya.).')).toBe('');
+    expect(wiktionaryDisplayText('Compare Japanese 印 (in).')).toBe('Compare Japanese 印 (in).');
+    expect(wiktionaryDisplayText('Compare 山 (shān). Unrelated to 兵. In Middle Chinese (MC ngjweH), the initial changed.')).toBe('Compare 山 (shān). Unrelated to 兵. In Middle Chinese (MC ngjweH), the initial changed.');
+    expect(wiktionaryDisplayText('Cognate with 旱 (OC *ɡaːnʔ, “drought”), Burmese ခန်း (hkan:, “to dry up”).')).toBe('Cognate with 旱 (OC *ɡaːnʔ, “drought”).');
+  });
+  it('keeps Japanese as the sole foreign-language exception but removes its off-page directions', () => {
+    const entry = fixture('倭');
+    const displayed = wiktionaryDisplayText(entry.text);
+    expect(displayed).toContain('Old Japanese 我 (wa, “I, me”)');
+    expect(displayed).not.toContain('(Etymology 2)');
+    expect(displayed).toContain('the distance between Japan and China.');
+    expect(wiktionaryDisplayText('Compare Japanese 印 (in); compare Korean 인 (in).')).toBe('Compare Japanese 印 (in).');
+  });
+  it('retains quoted glosses and malformed notation without guessing sentence boundaries', () => {
+    expect(wiktionaryDisplayText('Means “see there for more”. Compare 山.')).toBe('Means “see there for more”. Compare 山.');
+    expect(wiktionaryDisplayText('Compare Tibetan (uncertain. Chinese relation unclear.')).toBe('Compare Tibetan (uncertain. Chinese relation unclear.');
+    const entry = fixture('的');
+    expect(wiktionarySourceText(wiktionaryPresentation(entry.text, entry.glyphOriginEvidence))).toBe(entry.text);
+    const displayed = wiktionaryDisplayText(entry.text);
+    expect(displayed).not.toMatch(/See Etymology 1 below|see there for more|Tibetan/);
+    expect(displayed).toContain('Alternatively, it may be an independent root on its own.');
+    expect(displayed).toContain('OC *pleːwɢ');
+  });
   it('marks OC reconstructions without changing symbols, quotes or Mandarin readings', () => {
     const text = 'Phono-semantic (OC *baːs): phonetic 甫 (fǔ) (OC *paʔ), semantic 衣 (“clothes”).';
     const tokens = wiktionaryInline(text);

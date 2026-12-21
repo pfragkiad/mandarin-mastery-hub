@@ -96,6 +96,50 @@ export function wiktionarySourceText(blocks: WiktionaryBlock[]): string {
     ? block.header + block.parts.map(part => part.sep + part.text).join('') + block.suffix
     : block.kind === 'path' ? block.prefix + block.steps.map(step => step.sep + step.text).join('') : block.text).join('');
 }
+
+// Source language labels and non-Han scripts identify explicitly foreign context,
+// not OC/MC, Chinese dialects or the owner-allowed Japanese context.
+// Never infer a language from Latin pronunciation.
+const foreignContext = /\b(?:Tibetan|Burmese|Korean|Vietnamese|Thai|Khmer|Mizo|Lai|Mon|English|French|Sanskrit|Mongolian|Turkic|Lahu|Tangkhul|Manipuri|Kinnauri|Garo|Bisu|Qiang|Anong|Lhao Vo|Puroik|Achang|Naga|Tamangic|Bantawa|Malay|Indonesian|Jingpho|Ainu|Pali|Arabic|Persian|Manchu|Russian|Latin|Portuguese|Dutch|Hindi|Shan|Zhuang|Tai|Austroasiatic|Sino-Tibetan|Tibeto-Burman|Tagalog|Proto-(?!Chinese\b|Sinitic\b|Min\b)[A-Za-z-]+)\b|[\p{Script=Tibetan}\p{Script=Myanmar}\p{Script=Thai}\p{Script=Khmer}\p{Script=Hangul}\p{Script=Devanagari}\p{Script=Arabic}\p{Script=Cyrillic}]/u;
+const offPageInstruction = /^see\s+(?:(?:also\s+)?(?:etymology\b|there\b|below\b|above\b|these entries\b|the latter\b|the etymology\b)|[^\n]*\bfor (?:more|further|etymology|this form's historical forms)\b)/i;
+
+/** Learner-facing display exception: omit off-page instructions and foreign-language
+ * context. Run after lossless source parsing so exact compound evidence and original
+ * records are untouched. Sentence boundaries must be outside quotations/reconstructions;
+ * malformed notation stays unchanged rather than authorizing a destructive guess. */
+export function wiktionaryDisplayText(text: string): string {
+  return text.split(/\r?\n/).map(line => {
+    const positions = outside(line);
+    if (!positions) return line;
+    const sentences: string[] = [];
+    let start = 0;
+    for (const i of positions) {
+      if (/[.!?]/.test(line[i] ?? '') && (!line[i + 1] || /\s/.test(line[i + 1] ?? ''))) {
+        sentences.push(line.slice(start, i + 1)); start = i + 1;
+      }
+    }
+    if (start < line.length) sentences.push(line.slice(start));
+    return sentences.map(sentence => {
+      const terminal = sentence.trim().match(/[.!?]$/)?.[0] ?? '';
+      const clauses = pieces(sentence, ['; ', ';']) ?? [{ sep: '', text: sentence }];
+      const kept = clauses.flatMap(clause => {
+        const value = clause.text.trim().replace(/\s*\((?:see (?:above|below|there)[^()]*|etymology \d+[^()]*)\)/gi, '').trim();
+        if (!value || offPageInstruction.test(value.replace(/^[:*#\s]+/, ''))) return [];
+        const foreign = foreignContext.exec(value);
+        if (!foreign) return [value];
+        // A Chinese cognate list may end with a separately named foreign comparison.
+        // Keep its exact Chinese prefix, but not the foreign list that follows it.
+        const comma = outside(value)?.filter(i => i < foreign.index && value.slice(i, i + 2) === ', ').at(-1);
+        if (comma !== undefined && /\p{Script=Han}/u.test(value.slice(0, comma))
+          && value.slice(comma + 2, foreign.index).trim() === '') return [value.slice(0, comma)];
+        return [];
+      });
+      if (!kept.length) return '';
+      const result = kept.join('; ');
+      return terminal && !/[.!?]$/.test(result) ? result + terminal : result;
+    }).filter(Boolean).join(' ');
+  }).filter(line => line.trim()).join('\n');
+}
 /** Paired quotes mark source translations, not dictionary senses. Reconstructions and
  * source pronunciation stay literal text; OC spans only receive presentation colour.
  * Only exact written Han characters are targets. */

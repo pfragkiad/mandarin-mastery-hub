@@ -1,13 +1,14 @@
 import { Fragment, useMemo } from 'react';
 import type { GlyphNoteEntry } from '@/lib/glyph-notes';
-import { wiktionaryInline, wiktionaryPresentation, wiktionaryReadings, wiktionaryTranslationText, wiktionaryPronunciationGlyphs } from '@/lib/wiktionary-structure';
+import { wiktionaryInline, wiktionaryPresentation, wiktionaryReadings, wiktionaryTranslationText, wiktionaryPronunciationGlyphs, wiktionaryDisplayText } from '@/lib/wiktionary-structure';
 import { HintChar, useLessonHints } from './lesson-hints';
 import { SentenceHints } from './sentence-section';
 import { MeaningReading } from './meaning-reading';
 import { HowellGlyph } from './howell-entry';
 
-/** A source-owned Wiktionary passage, partitioned without rewriting claims, order,
- * qualifiers or reconstructions. Only recorded Han-compound expansions get part rows;
+/** A source-owned Wiktionary passage with display-only omission of off-page and
+ * non-Japanese foreign context; original records and compound evidence stay intact.
+ * Only recorded Han-compound expansions get part rows;
  * quoted translation chains get the existing Meaning path layout. Modern quick cards
  * remain independent of every historical reading and described component role. */
 export function WiktionaryEntry({ entry, glyph }: { entry: Extract<GlyphNoteEntry, { sourceId: 'wiktionary' }>; glyph: string }) {
@@ -29,7 +30,8 @@ export function WiktionaryEntry({ entry, glyph }: { entry: Extract<GlyphNoteEntr
           <span className="howell-step-text"><WiktionaryInline text={step.text}/></span>
         </li>)}</ol>
       </div>;
-      return <p key={i} className="etymology-text"><WiktionaryInline text={block.text}/></p>;
+      const displayText = wiktionaryDisplayText(block.text);
+      return displayText.trim() ? <p key={i} className="etymology-text"><WiktionaryInline text={displayText}/></p> : null;
     })}
   </div></SentenceHints>;
 }

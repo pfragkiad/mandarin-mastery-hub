@@ -27,8 +27,9 @@ export function MnemonicHintFact({ request }: { request: EtymologyRequest }) {
   </dd></div>;
 }
 
-/** Additional source: every selected row retains its full narrative, wider scope and
- * individual attribution links. Never execute HTML or turn reconstruction into audio. */
+/** Additional source: raw records retain their narrative and individual attribution;
+ * the shared renderer omits owner-excluded context only from display. Never execute
+ * HTML or turn reconstruction into audio. */
 export function WiktionaryGlyphNotes({ view }: { view: GlyphNotesView }) {
   if (view.status !== 'exact-headword' || !view.entries.length) return null;
   const passages = wiktionaryPassages(view.entries.filter(entry => entry.sourceId === 'wiktionary'));
