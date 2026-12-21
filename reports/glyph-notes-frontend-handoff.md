@@ -1,8 +1,7 @@
 # Frontend handoff: Facts mnemonics and Wiktionary glyph origins
 
 The data import is complete. **Make Me a Hanzi mnemonic hints belong in Facts.**
-**Wiktionary glyph-origin explanations belong in Etymology.** Neither source
-currently has frontend integration. Existing Howell/Shuowen datasets and display
+**Wiktionary glyph-origin explanations belong in Etymology.** Both sources now have lazy frontend integration through `src/lib/glyph-notes.ts`, with mnemonic Facts and independent Wiktionary Etymology rendering in `src/components/tutor/glyph-notes.tsx`. Existing Howell/Shuowen datasets and display
 behavior remain unchanged; catalogue records, meanings, readings, source trees
 and geometry were not modified.
 
@@ -150,6 +149,4 @@ source text/objects/locators, all shard hashes, every target's identity, 214
 radical headings, the 王 contextual block, 嗎 dialect/loanword exclusion, 齉,
 source-specific notices and schema validation (when `jsonschema` is installed).
 
-The existing missing-etymology audit still describes the current Howell/Shuowen
-frontend. Update UI coverage indicators/audits only with the subsequent frontend
-integration, and keep mnemonic coverage independent of historical etymology.
+The missing-etymology audit now includes exact Wiktionary notes through the shared source adapter. Mnemonic coverage is reported separately and never counted as historical etymology. Grid indicators and quick-card actions use the same combined Etymology availability as record cards.

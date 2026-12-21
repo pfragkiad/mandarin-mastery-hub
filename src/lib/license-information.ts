@@ -34,6 +34,9 @@ export const LICENSE_GROUPS: LicenseGroup[] = [
     { name: 'English Wiktionary', url: 'https://en.wiktionary.org', use: 'Idiom meanings. English glosses are unreviewed; some are assistant drafts.', license: 'CC BY-SA 4.0', licenseUrl: 'https://en.wiktionary.org/wiki/Wiktionary:Copyrights' },
     { name: 'PETCI', url: 'https://github.com/kenantang/petci', use: 'Idiom meanings (dictionary translations only).', license: 'Apache-2.0', licenseUrl: 'https://www.apache.org/licenses/LICENSE-2.0' },
   ] },
+  { id: 'mnemonics', title: 'Mnemonic hints', entries: [
+    { name: 'Make Me a Hanzi mnemonic hints', url: 'https://github.com/skishore/makemeahanzi', use: 'Unreviewed pedagogical hints in Facts. Original text is unchanged; exact field selection and JSON packaging only.', credits: ['Make Me a Hanzi contributors; dictionary derived from Unihan and CJKlib.'], license: 'LGPL-3.0-or-later', licenseUrl: 'https://www.gnu.org/licenses/lgpl-3.0.html' },
+  ] },
   { id: 'structure', title: 'Character structure and strokes', entries: [
     { name: 'Make Me a Hanzi', url: 'https://github.com/skishore/makemeahanzi', use: 'The Components list, character breakdowns (IDS bddc96d) and stroke outlines, including printed handwriting practice sheets.', license: 'LGPL (dictionary) · Arphic Public License (outlines)' },
     { name: 'Hanzi Writer and Hanzi Writer Data 2.0.1', url: 'https://hanziwriter.org', use: 'Stroke order, animation, tracing, the stroke-to-component grouping (with Make Me a Hanzi breakdowns), printed handwriting practice sheets and the stroke data the Hanzi finder compares drawings with.', license: 'MIT (software) · Arphic Public License (outlines)' },
@@ -49,6 +52,7 @@ export const LICENSE_GROUPS: LicenseGroup[] = [
     { name: '好查 · stroke-name references', url: 'https://www.hao86.com/bishun/', use: 'Additional detailed stroke-name references for 綠 and 鴻, with exact page attribution.', license: 'No open licence recorded; name facts only' },
   ] },
   { id: 'etymology', title: 'Etymology', entries: [
+    { name: 'Wiktionary glyph origin', url: 'https://en.wiktionary.org', use: 'Independent unreviewed glyph-origin notes on the Etymology tab, retaining full word-history context where recorded. Source text unchanged; selection and JSON packaging only. Individual source and contributor-history links accompany each passage; this source layer retains CC BY-SA share-alike terms.', credits: ['English Wiktionary contributors; extracted by Kaikki / Wiktextract (Tatu Ylonen).'], license: 'CC BY-SA 4.0', licenseUrl: CC('licenses/by-sa/4.0/') },
     { name: 'Etymological Dictionary of Han/Chinese Characters', url: 'https://github.com/conscientiousCode/Etymological-Dictionary-of-Han-Chinese-Characters-Database', use: 'Lawrence J. Howell’s etymology notes on the Etymology tab.', credits: ['Copyright (c) 2024 Lawrence J. Howell', 'Parser and output: Copyright (c) 2024 Daniel B. Herman'], license: 'MIT', licenseUrl: HOWELL_LICENSES },
     { name: 'Shuowen Jiezi (Shuowen.org)', url: 'https://github.com/shuowenjiezi/shuowen', use: 'Shuowen Jiezi entries on the Etymology tab, in the original Chinese. The English beside them is an AI-generated draft.', credits: ['Copyright 2019 Shuowen.org'], license: 'Apache-2.0', licenseUrl: 'https://www.apache.org/licenses/LICENSE-2.0' },
   ] },

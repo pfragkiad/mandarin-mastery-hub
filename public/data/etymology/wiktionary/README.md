@@ -2,12 +2,11 @@
 
 Owner-requested destination: **Etymology**, labeled **Wiktionary glyph origin**,
 with unreviewed source status. This source is independent of Howell and Shuowen.
-The current frontend does not fetch it; existing etymology files and display
-behavior are unchanged by this import.
+The frontend loads it through `src/lib/glyph-notes.ts`; `resolveDisplayEtymology` adds it to the shared Etymology presentation without changing the original Howell/Shuowen evidence resolver.
 
 | File / directory | Purpose / consumer |
 | --- | --- |
-| `index.json` | Exact-record/family-form routing, source-only headwords, full attribution/notices and integrity hashes for lazy shards. Future extension of the shared Etymology adapter. |
+| `index.json` | Exact-record/family-form routing, source-only headwords, full attribution/notices and integrity hashes for lazy shards. Independent source layer in the shared Etymology display adapter. |
 | [glyphs/](glyphs/README.md) | Selected original explanations, source templates and exact associations. |
 | [../../glyph-notes.schema.json](../../glyph-notes.schema.json) | Schema version 1 for both independent source-note handoffs. |
 

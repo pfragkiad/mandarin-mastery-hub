@@ -73,7 +73,7 @@ function WordEtymologyPart({ request, view }: { request: EtymologyRequest; view:
   const counterpart = form && inherited !== null ? form : null;
   return <li className="etymology-word-part" aria-label={`Etymology of ${request.glyph}`}>
     <CharacterHeading glyph={request.glyph} hasNotes={hasNotes && view?.status === 'exact-headword'} counterpart={counterpart}/>
-    {hasNotes ? <EtymologyPanel view={view} headless={Boolean(counterpart)}/> : <p className="glyph-usage-meaning">No entry for <span lang="zh-CN">{request.glyph}</span> in Howell or Shuowen Jiezi.</p>}
+    {hasNotes ? <EtymologyPanel view={view} headless={Boolean(counterpart)}/> : <p className="glyph-usage-meaning">No entry for <span lang="zh-CN">{request.glyph}</span> in Howell, Shuowen Jiezi or Wiktionary.</p>}
   </li>;
 }
 

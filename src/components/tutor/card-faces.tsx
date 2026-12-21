@@ -70,7 +70,7 @@ function CharacterEtymologyFace({ glyph, view, selector }: { glyph: string; view
   return <Face label={`Etymology of ${glyph}`}>
     {selector}
     <div className="etymology-section">
-      {view === undefined || has ? <EtymologyPanel view={view}/> : <p className="glyph-usage-meaning">No entry for <span lang="zh-CN">{glyph}</span> in Howell or Shuowen Jiezi.</p>}
+      {view === undefined || has ? <EtymologyPanel view={view}/> : <p className="glyph-usage-meaning">No entry for <span lang="zh-CN">{glyph}</span> in Howell, Shuowen Jiezi or Wiktionary.</p>}
     </div>
   </Face>;
 }

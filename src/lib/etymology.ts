@@ -17,6 +17,7 @@
  *  - related-form suggestions (发 → 發 / 髮) are links with their recorded note, never copied text.
  */
 import { z } from 'zod';
+import { resolveGlyphNotes, type GlyphNotesView } from './glyph-notes';
 
 const BASE = '/data/etymology/';
 const checksum = z.string().regex(/^[a-f0-9]{64}$/);
@@ -65,6 +66,8 @@ export type EtymologyView = {
   /** Source entries allowed for display — only for exact-headword Characters records. */
   entries: EtymologyEntry[];
   coverage: string;
+  /** Independent display source, excluded from original historical evidence. */
+  wiktionary?: GlyphNotesView | null;
   /** context-review-required: the standalone Characters record with its own exact-headword notes. */
   standalone: string | null;
   /** no-exact-headword: recorded related written forms that have their own records. */
@@ -261,4 +264,16 @@ export async function loadEtymologyEntry(headword: string, entryId: string): Pro
     const entry = (await validateEtymologyTranslations(parsed.data)).entries.find(item => item.id === entryId);
     return entry && entry.headword === headword ? entry : null;
   } catch { return null; }
+}
+
+/** UI-only composition. Graphical validators keep the original resolver's evidence
+ * contract; Wiktionary does not alter Howell/Shuowen coverage or relationships. */
+export async function resolveDisplayEtymology(request: EtymologyRequest): Promise<EtymologyView | null> {
+  const [original, wiktionary] = await Promise.all([resolveEtymology(request), resolveGlyphNotes('wiktionary', request)]);
+  if (original) return { ...original, wiktionary };
+  if (!wiktionary?.entries.length) return null;
+  return { glyph: request.glyph, status: 'no-exact-headword', entries: [], coverage: 'none',
+    standalone: null, related: [], metadata: { source_name: wiktionary.metadata.source_name, import_date: wiktionary.metadata.import_date,
+      version: wiktionary.metadata.version, disclaimer: wiktionary.metadata.disclaimer,
+      license_notices: [{ source_id: 'wiktionary', license: wiktionary.metadata.license }] }, wiktionary };
 }

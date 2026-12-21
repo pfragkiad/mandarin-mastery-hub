@@ -27,3 +27,10 @@ describe('license information', () => {
     for (const link of links) expect(link).not.toMatch(/download|\/Public\/|\.(?:zip|json|tsv|csv|xlsx?)(?:$|\?)/i);
   });
 });
+
+it('credits mnemonic annotations separately from Wiktionary historical notes', () => {
+  expect(licenseOf('Make Me a Hanzi mnemonic hints')).toBe('LGPL-3.0-or-later');
+  expect(licenseOf('Wiktionary glyph origin')).toBe('CC BY-SA 4.0');
+  expect(useOf('Wiktionary glyph origin')).toContain('Individual source and contributor-history links');
+  expect(useOf('Make Me a Hanzi mnemonic hints')).toContain('Facts');
+});

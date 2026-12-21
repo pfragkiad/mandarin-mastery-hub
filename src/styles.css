@@ -2217,6 +2217,15 @@ html:root .catalog-detail .catalog-facts > .sound-meaning-fact { flex: 0 1 auto;
    plain text facts line up with the first line of taller cells (frequency rows, radical box). */
 .catalog-detail .catalog-facts { display: flex; flex-wrap: wrap; gap: 16px 28px; }
 .catalog-detail .catalog-facts > div { flex: none; display: flex; flex-direction: column; }
+/* Mnemonic prose sits beside Stroke count, wrapping only as the Facts row needs. */
+html:root .catalog-detail .catalog-facts > .catalog-stroke-mnemonic-fact { flex: 1 1 240px; max-width: 320px; min-width: 0; flex-direction: row; flex-wrap: wrap; gap: 12px 20px; align-content: flex-start; }
+html:root .catalog-detail .catalog-facts > .catalog-stroke-mnemonic-fact:not(:has(.catalog-mnemonic-fact)) { flex: none; }
+.catalog-stroke-mnemonic-fact > div { display: flex; flex-direction: column; }
+.catalog-stroke-mnemonic-fact > .catalog-mnemonic-fact { flex: 1 1 160px; min-width: 0; }
+html:root .catalog-detail .catalog-mnemonic-fact dd { display: block; }
+.glyph-note-text { white-space: pre-wrap; overflow-wrap: anywhere; }
+.glyph-note-passage + .glyph-note-passage { margin-top: 16px; }
+
 /* Hairline separators sit inside the existing column gap without changing fact widths. */
 .detail-sheet .catalog-facts > div { position: relative; }
 .detail-sheet .catalog-facts > div:not(:last-child)::after {

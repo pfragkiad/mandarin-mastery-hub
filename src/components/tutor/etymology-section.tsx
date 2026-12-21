@@ -1,3 +1,5 @@
+import { WiktionaryGlyphNotes } from './glyph-notes';
+import { hasGlyphNotes, loadGlyphNotesIndex, type GlyphNotesIndex } from '@/lib/glyph-notes';
 import { TileStampHint } from './tile-stamp-hint';
 import { Fragment, useEffect, useId, useState } from 'react';
 import { glyphRadicalLinks } from '@/lib/glyph-presentation';
@@ -15,7 +17,7 @@ import { HintChar, HintGlyphs, LessonHintsProvider, useLessonHints } from './les
 import { SentenceHints } from './sentence-section';
 import { glyphScript, libraryDestination } from '@/lib/character-library';
 import { openDetailsHint } from '@/lib/tile-hints';
-import { hasAnyOwnEtymologyText, inheritableCounterpart, loadEtymologyIndex, resolveEtymology, resolveSourceHeadword, type EtymologyEntry, type EtymologyIndex, type EtymologyRequest, type EtymologyView, type InheritableRelatedForm, type RelatedForm } from '@/lib/etymology';
+import { hasAnyOwnEtymologyText, inheritableCounterpart, loadEtymologyIndex, resolveDisplayEtymology, resolveEtymology, resolveSourceHeadword, type EtymologyEntry, type EtymologyIndex, type EtymologyRequest, type EtymologyView, type InheritableRelatedForm, type RelatedForm } from '@/lib/etymology';
 
 /**
  * Etymology tab content of a glyph detail card (Characters, Components, Radicals and radical
@@ -172,7 +174,7 @@ export function useEtymologyViews(requests: readonly EtymologyRequest[], enabled
   useEffect(() => {
     if (!requests.length || !enabled || known) return;
     let live = true;
-    void Promise.all(requests.map(request => resolveEtymology(request))).then(views => { if (live) setState({ key, views }); });
+    void Promise.all(requests.map(request => resolveDisplayEtymology(request))).then(views => { if (live) setState({ key, views }); });
     return () => { live = false; };
     // `key` encodes every field of every request.
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -192,6 +194,7 @@ export function useEtymologyView(request: EtymologyRequest | null, enabled: bool
  *  (发 with no related form, #96 jade 王) have nothing to show. */
 export function etymologyHasContent(view: EtymologyView | null): view is EtymologyView {
   if (!view) return false;
+  if (view.wiktionary?.status === 'exact-headword' && view.wiktionary.entries.length > 0) return true;
   if (view.status === 'exact-headword') return view.entries.length > 0;
   if (view.status === 'context-review-required') return Boolean(view.standalone);
   if (view.status === 'no-exact-headword') return view.related.length > 0;
@@ -309,9 +312,9 @@ function StandaloneEtymology({ view }: { view: EtymologyView }) {
 
 /** The tab's body; `undefined` (still resolving) shows pulsing text lines. `headless`: see
  *  InheritedEtymology (the caller already shows the simplified → traditional pair). */
-export function EtymologyPanel({ view, headless = false }: { view: EtymologyView | null | undefined; headless?: boolean }) {
+function OriginalEtymologyPanel({ view, headless = false }: { view: EtymologyView | null | undefined; headless?: boolean }) {
   if (view === undefined) return <LoadingLines/>;
-  if (!etymologyHasContent(view)) return null;
+  if (!etymologyHasContent(view ? { ...view, wiktionary: null } : null) || !view) return null;
   if (view.status === 'exact-headword') {
     const howell = view.entries.filter(entry => entry.sourceId === 'howell');
     const shuowen = view.entries.filter(entry => entry.sourceId === 'shuowen');
@@ -326,6 +329,11 @@ export function EtymologyPanel({ view, headless = false }: { view: EtymologyView
   return <RelatedEtymology view={view} headless={headless}/>;
 }
 
+/** Shared presentation adds Wiktionary independently; no source prose is merged. */
+export function EtymologyPanel({ view, headless = false }: { view: EtymologyView | null | undefined; headless?: boolean }) {
+  return <><OriginalEtymologyPanel view={view} headless={headless}/>{view?.wiktionary && <WiktionaryGlyphNotes view={view.wiktionary}/>}</>;
+}
+
 // The index once loaded, so cards mounted later (paging, Start shuffles) mark at once.
 let loadedIndex: EtymologyIndex | null = null;
 /** Scroll marker on a Characters grid card when any displayed script form owns etymology
@@ -335,6 +343,12 @@ let loadedIndex: EtymologyIndex | null = null;
 export function EtymologyIndicator({ recordId, hanzi, relatedRecords = [], destination, unavailableLabel, familyId, formKey }: { familyId?: number | undefined; formKey?: string | undefined; recordId: string; hanzi: string; relatedRecords?: readonly { recordId: string; glyph: string }[]; destination?: CardSourceDestination; unavailableLabel?: string | undefined }) {
   const [index, setIndex] = useState<EtymologyIndex | null>(null);
   const current = index ?? loadedIndex;
+  const [wikiIndex, setWikiIndex] = useState<GlyphNotesIndex | null>(null);
+  useEffect(() => {
+    let live = true;
+    void loadGlyphNotesIndex('wiktionary').then(result => { if (live) setWikiIndex(result); }).catch(() => {});
+    return () => { live = false; };
+  }, []);
   useEffect(() => {
     if (current) return;
     let live = true;
@@ -359,7 +373,8 @@ export function EtymologyIndicator({ recordId, hanzi, relatedRecords = [], desti
   }, [pendingKey]);
   // Still resolving a shard: keep the slot empty rather than promise an absence.
   if (!current || (pendingKey && related?.key !== pendingKey)) return null;
-  const has = owns || (pendingKey ? related?.key === pendingKey && related.has : false);
+  const wikiOwns = wikiIndex && forms.some(form => hasGlyphNotes(wikiIndex, form));
+  const has = wikiOwns || owns || (pendingKey ? related?.key === pendingKey && related.has : false);
   if (has) return destination ? <CardSourceAction destination={destination} label={`Open etymology for ${hanzi}`}><EtymologyIcon className="catalog-source-icon" aria-hidden="true"/></CardSourceAction> : <span title="Etymology notes available"><EtymologyIcon className="catalog-source-icon" aria-label="Etymology notes available"/></span>;
   return unavailableLabel ? <CardSourceUnavailable label={unavailableLabel} text="Etymology"><EtymologyIcon className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable> : null;
 }

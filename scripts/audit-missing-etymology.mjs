@@ -22,6 +22,10 @@ export async function buildMissingEtymologyAudit() {
   const { hydrateCharacterVariants } = await load('character-variants');
   const { libraryEntries, glyphScript } = await load('character-library');
   const { etymologyView, inheritableCounterpart } = await load('etymology');
+  const { glyphNotesIndexSchema, glyphNotesView, hasGlyphNotes } = await load('glyph-notes');
+  const wikiIndex = glyphNotesIndexSchema.parse(json('public/data/etymology/wiktionary/index.json'));
+  const mnemonicIndex = glyphNotesIndexSchema.parse(json('public/data/character-mnemonics/index.json'));
+  const wikiShards = new Map();
 
   hydrateCharacterVariants(json('public/data/character-variants-v1.4.0.json'));
   hydrateCatalog(
@@ -71,6 +75,8 @@ export async function buildMissingEtymologyAudit() {
   const summary = {
     selectableCharacters: entries.length,
     exactHeadword: 0,
+    wiktionaryExactHeadword: 0,
+    mnemonicExactHeadword: 0,
     inheritedFromTraditional: 0,
     relatedLinksOnly: 0,
     completelyMissing: 0,
@@ -91,7 +97,23 @@ export async function buildMissingEtymologyAudit() {
     const view = etymologyView(idx, { recordId: entry.id, glyph: entry.hanzi }, shard.characters[entry.hanzi]);
     assert(view, `Null etymology view for ${entry.id}`);
 
-    if (view.status === 'exact-headword') {
+    const request = { recordId: entry.id, glyph: entry.hanzi };
+    if (hasGlyphNotes(mnemonicIndex, request)) summary.mnemonicExactHeadword++;
+    let wikiOwns = false;
+    if (hasGlyphNotes(wikiIndex, request)) {
+      const file = wikiIndex.records[entry.id].file;
+      if (!wikiShards.has(file)) {
+        const bytes = read(`public/data/etymology/wiktionary/${file}`);
+        assert.equal(bytes.length, wikiIndex.shards[file].bytes);
+        assert.equal(hash(bytes), wikiIndex.shards[file].sha256);
+        wikiShards.set(file, JSON.parse(bytes.toString('utf8')));
+      }
+      const wiki = await glyphNotesView(wikiIndex, request, wikiShards.get(file).characters[entry.hanzi]);
+      assert(wiki?.entries.length, `Invalid Wiktionary view: ${entry.id}`);
+      wikiOwns = true;
+      summary.wiktionaryExactHeadword++;
+    }
+    if (view.status === 'exact-headword' || wikiOwns) {
       summary.exactHeadword++;
       continue;
     }
@@ -148,9 +170,11 @@ export async function buildMissingEtymologyAudit() {
 
   const report = {
     schemaVersion: 1,
-    method: 'All selectable Characters evaluated through shared libraryEntries, etymologyView, and inheritableCounterpart adapters. Simplified records inheriting notes from a Traditional counterpart are excluded from completelyMissing.',
+    method: 'All selectable Characters evaluated through shared libraryEntries, etymologyView, glyphNotesView, and inheritableCounterpart adapters. Wiktionary exact notes count independently; mnemonic coverage is not historical etymology. Simplified records inheriting notes from a Traditional counterpart are excluded from completelyMissing.',
     bindings: {
       etymologyIndexSha256: hash(read('public/data/etymology/index.json')),
+      wiktionaryIndexSha256: hash(read('public/data/etymology/wiktionary/index.json')),
+      mnemonicIndexSha256: hash(read('public/data/character-mnemonics/index.json')),
       charactersSha256: hash(read('public/data/characters.json').toString('utf8').replace(/\r\n/g, '\n')),
     },
     summary,
@@ -169,9 +193,11 @@ export async function buildMissingEtymologyAudit() {
   const md = `# Missing etymology sources audit
 
 Evaluates all **${summary.selectableCharacters}** selectable \`Characters\` records using
-the app's shared etymology adapters (\`etymologyView\` and \`inheritableCounterpart\`).
+the app's shared etymology adapters (\`etymologyView\`, \`glyphNotesView\` and \`inheritableCounterpart\`).
 Simplified characters that inherit notes in place from their Traditional
 counterpart are excluded from the missing count.
+
+Wiktionary has **${summary.wiktionaryExactHeadword}** exact Characters matches. Make Me a Hanzi has **${summary.mnemonicExactHeadword}** exact mnemonic matches, counted separately and never as historical etymology.
 
 ## Coverage breakdown
 
@@ -180,7 +206,7 @@ counterpart are excluded from the missing count.
 | Own exact headword (\`exact-headword\`) | ${summary.exactHeadword} | No |
 | Simplified inheriting Traditional (\`inheritableCounterpart\`) | ${summary.inheritedFromTraditional} | No (excluded) |
 | Related-form / source-headword link only (\`related.length > 0\`) | ${summary.relatedLinksOnly} | No (linked form available) |
-| **Completely missing (no Howell, Shuowen, or related form)** | **${summary.completelyMissing}** | **Yes** |
+| **Completely missing (no Howell, Shuowen, Wiktionary, or related form)** | **${summary.completelyMissing}** | **Yes** |
 
 ### Completely missing by script and usage
 

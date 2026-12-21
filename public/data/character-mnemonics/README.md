@@ -2,12 +2,12 @@
 
 Owner-requested destination: **Facts**, with the label **Make Me a Hanzi mnemonic
 hint**. This dataset is independent of historical etymology. It is generated,
-ready for future lazy frontend integration, and is not fetched by the current UI.
+loaded lazily by `src/lib/glyph-notes.ts` and shown in the record card’s Facts by `src/components/tutor/glyph-notes.tsx`.
 
 | File / directory | Purpose / consumer |
 | --- | --- |
-| `index.json` | Exact record and family-qualified radical-form routing, source-only headword lookup, byte sizes/SHA-256 of lazy shards, source attribution and full license notices. Future shared Facts adapter. |
-| [glyphs/](glyphs/README.md) | Original mnemonic objects and exact associations, grouped by 256-code-point blocks. Future detail-only fetches. |
+| `index.json` | Exact record and family-qualified radical-form routing, source-only headword lookup, byte sizes/SHA-256 of lazy shards, source attribution and full license notices. Shared Facts adapter (`src/lib/glyph-notes.ts`). |
+| [glyphs/](glyphs/README.md) | Original mnemonic objects and exact associations, grouped by 256-code-point blocks. Detail-only fetches. |
 | [../glyph-notes.schema.json](../glyph-notes.schema.json) | Published JSON Schema for both independent handoffs. |
 | `.gitattributes` | LF JSON bytes keep recorded shard checksums stable across platforms. |
 
