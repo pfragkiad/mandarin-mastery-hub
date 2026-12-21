@@ -7871,8 +7871,11 @@ html:root .record-row-grid .record-row-forms-tiles:is(:hover, :focus-visible) { 
   html:root .record-row-grid .record-row-card.is-row-expanded > .record-row-toggle:not([data-inline='true']) { margin-left: 0; }
   html:root .record-row-grid .record-row-card > .record-row-senses { grid-column: 3 / 5; grid-template-columns: subgrid; }
   html:root .record-row-grid .record-row-card > .record-row-senses > li { grid-template-columns: subgrid; }
-  /* Caption and form tiles share the primary tile's top edge and compact row height. */
-  html:root .record-row-grid .record-row-card > .record-row-forms { grid-column: 5; grid-row: 1 / 4; align-self: start; margin: 0; padding: 0; }
+  /* Stretch the caption track across the row so its letters centre between dividers;
+     the form tiles retain their original top alignment. */
+  html:root .record-row-grid .record-row-card > .record-row-forms { grid-column: 5; grid-row: 1 / 4; align-self: stretch; margin: 0; padding: 0; }
+  /* Account for the row's 18px top padding + 1px divider versus 12px bottom padding. */
+  html:root .record-row-grid .record-row-forms > .example-card-meta { align-self: center; translate: 0 -3.5px; }
   html:root .record-row-grid .record-row-card:not(.is-row-expanded) > .record-row-forms { grid-row: 1; }
   html:root .record-row-grid .record-row-forms-tiles { flex-wrap: nowrap; }
   html:root .record-row-grid .dictionary-example-list { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; }
