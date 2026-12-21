@@ -20,6 +20,11 @@ export function detailSheetWidth(width: number, viewport: number): number {
   return Math.round(Math.min(available, Math.max(Math.min(360, available), width)));
 }
 
+/** An edge-pinned hint stops at the screen margin instead of moving its left edge. */
+export function hintSheetWidth(width: number, viewport: number, left: number): number {
+  return Math.min(detailSheetWidth(width, viewport), Math.max(0, Math.floor(viewport - left - 24)));
+}
+
 /** Clamp an adjustable window's height to the available viewport. */
 export function detailSheetHeight(height: number, viewport: number): number {
   const available = Math.max(0, viewport - 32);
@@ -31,11 +36,12 @@ export function detailSheetHeight(height: number, viewport: number): number {
  * storage is restored after hydration, and CSS caps it on smaller screens.
  * `anchored` marks a window pinned to one edge (an anchored popover): dragging then
  * grows it from that fixed edge (1x) instead of symmetrically from the middle (2x). */
-export function useDetailSheetResize(storageKey = 'tutor-detail-width', heightStorageKey?: string, expanded = false, { anchored = false }: { anchored?: boolean } = {}) {
+export function useDetailSheetResize(storageKey = 'tutor-detail-width', heightStorageKey?: string, expanded = false, { anchored = false, keepLeftEdge = false }: { anchored?: boolean; keepLeftEdge?: boolean } = {}) {
   const sheet = useRef<HTMLDivElement>(null);
   const drag = useRef<{ x: number; y: number; width: number; height: number; widthFactor: number; heightFactor: number } | null>(null);
   const pointer = useRef({ x: 0, y: 0 });
   const frame = useRef<number | null>(null);
+  const leftEdge = useRef<number | null>(null);
   const [width, setWidth] = useState<number | null>(null);
   const [height, setHeight] = useState<number | null>(null);
   // Expanded search has its own temporary dimensions: saved compact sizes must
@@ -85,7 +91,9 @@ export function useDetailSheetResize(storageKey = 'tutor-detail-width', heightSt
     } catch { /* keep the current window usable without storage */ }
   };
   const applyWidth = (next: number) => {
-    const clamped = detailSheetWidth(next, window.innerWidth);
+    const clamped = keepLeftEdge
+      ? hintSheetWidth(next, window.innerWidth, leftEdge.current ?? sheet.current?.getBoundingClientRect().left ?? 24)
+      : detailSheetWidth(next, window.innerWidth);
     sheet.current?.style.setProperty('--detail-sheet-width', `${clamped}px`);
     return clamped;
   };
@@ -105,6 +113,7 @@ export function useDetailSheetResize(storageKey = 'tutor-detail-width', heightSt
       if (event.button !== 0 || !sheet.current) return;
       event.preventDefault();
       const rect = sheet.current.getBoundingClientRect();
+      leftEdge.current = keepLeftEdge ? rect.left : null;
       // Centred dialogs grow symmetrically from the middle (2x); top-anchored expanded
       // dialogs and edge-pinned popovers grow from their fixed edge (1x).
       const fixedEdge = anchored || sheet.current.classList.contains('global-search-expanded');
@@ -134,6 +143,7 @@ export function useDetailSheetResize(storageKey = 'tutor-detail-width', heightSt
       if (frame.current !== null) { cancelAnimationFrame(frame.current); frame.current = null; }
       drag.current = null;
       saveWidth(applyWidth(current.width + current.widthFactor * (event.clientX - current.x)));
+      leftEdge.current = null;
       if (heightStorageKey) saveHeight(applyHeight(current.height + current.heightFactor * (event.clientY - current.y)));
       // Restore the real cards and measure only this settled size.
       if (sheet.current) finishDetailResize(sheet.current);

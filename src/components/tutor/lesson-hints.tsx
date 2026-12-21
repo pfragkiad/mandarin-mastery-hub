@@ -77,7 +77,8 @@ let activeHintClose: (() => void) | null = null;
 /** Each opening starts compact. Shared display-only resizing keeps the exact
  * hint body mounted and lets Radix reposition it within the available screen. */
 function ResizableHintContent({ children, ...props }: ComponentPropsWithoutRef<typeof PopoverContent>) {
-  const resize = useDetailSheetResize('tutor-hint-width', undefined, true);
+  // Like the readings popup, this form grows from its anchored edge, never at 2x speed.
+  const resize = useDetailSheetResize('tutor-hint-width', undefined, true, { anchored: true, keepLeftEdge: true });
   return <PopoverContent {...props} ref={resize.sheet} style={resize.style}>
     {children}
     <DetailSheetResizeHandle resize={resize} label="Resize hint form"/>
@@ -116,7 +117,7 @@ export function LessonHintsProvider({ enabled, backLabel = 'Lesson', characterRe
     {children}
     <Popover open={Boolean(state)} onOpenChange={next => { if (!next) close(); }}>
       {state && <PopoverAnchor virtualRef={{ current: state.el }}/>}
-      {state && <ResizableHintContent side="bottom" align="center" sideOffset={8} collisionPadding={12} sticky="always" className="lesson-hint-card"
+      {state && <ResizableHintContent side="bottom" align="start" sideOffset={8} collisionPadding={24} sticky="always" className="lesson-hint-card"
         aria-label={`Quick card for ${state.glyph}`}
         // Clicking another character switches the card instead of closing then reopening it.
         onInteractOutside={e => { if ((e.target as Element | null)?.closest?.('[data-lesson-hint]')) e.preventDefault(); }}

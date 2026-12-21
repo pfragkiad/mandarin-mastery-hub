@@ -2245,9 +2245,9 @@ html:root .catalog-detail .catalog-facts > .sound-meaning-fact { flex: 0 1 auto;
 :is(.detail-sheet, .global-search) .detail-sheet-resize svg { width: 12px; height: 20px; }
 /* Like the shared detail window, keep the grip outside the form so it never covers
    the body's scrollbar. The popup reserves viewport room for this bordered control. */
-.readings-popover .detail-sheet-resize { right: -18px; top: 50%; bottom: auto; transform: translateY(-50%); width: 16px; height: 56px; cursor: ew-resize; }
-.readings-popover .detail-sheet-resize:hover, .readings-popover .detail-sheet-resize:focus-visible { transform: translateY(-50%); }
-.readings-popover .detail-sheet-resize svg { width: 12px; height: 20px; }
+:is(.readings-popover, .lesson-hint-card) .detail-sheet-resize { right: -18px; top: 50%; bottom: auto; transform: translateY(-50%); width: 16px; height: 56px; cursor: ew-resize; }
+:is(.readings-popover, .lesson-hint-card) .detail-sheet-resize:hover, :is(.readings-popover, .lesson-hint-card) .detail-sheet-resize:focus-visible { transform: translateY(-50%); }
+:is(.readings-popover, .lesson-hint-card) .detail-sheet-resize svg { width: 12px; height: 20px; }
 .global-search .detail-sheet-resize-corner { right: 4px; bottom: 4px; width: 20px; height: 20px; cursor: nwse-resize; border: 0; box-shadow: none; background: transparent; color: var(--muted-foreground); }
 .global-search .detail-sheet-resize-corner:hover, .global-search .detail-sheet-resize-corner:focus-visible { transform: none; color: var(--primary); }
 .global-search .detail-sheet-resize-corner svg { width: 12px; height: 12px; }
@@ -5075,13 +5075,9 @@ html:root .lesson-hints-toggle.is-toolbar strong { font-size: var(--ui-control-s
 .lesson-hint-card { --hint-text-size: 13px; --hint-text-line: 1.45; }
 /* Cap the actual positioned box, not its body: Radix measures this box when flipping
    and keeping it inside the viewport. Long/lazily loaded hint groups scroll intact. */
-.lesson-hint-card.lesson-hint-card { display: flex; flex-direction: column; width: min(var(--detail-sheet-width, 400px), calc(100vw - 24px)); min-width: min(320px, calc(100vw - 24px)); max-width: calc(100vw - 24px); max-height: min(calc(100dvh - 24px), var(--radix-popover-content-available-height, calc(100dvh - 24px))); overflow: hidden; padding: 0; border-radius: var(--form-radius); border: 1px solid color-mix(in oklab, var(--border) 80%, var(--primary) 20%); background: var(--card); box-shadow: var(--shadow-popover); outline: none; }
-/* Keep the common width grip inside the clipped shell, outside the scroll track.
-   Its narrow edge strip uses the existing content gutter rather than covering text. */
-.lesson-hint-card > .detail-sheet-resize { right: 1px; top: 50%; bottom: auto; transform: translateY(-50%); width: 14px; height: 48px; cursor: ew-resize; border: 0; box-shadow: none; background: transparent; color: var(--muted-foreground); }
-.lesson-hint-card > .detail-sheet-resize:hover, .lesson-hint-card > .detail-sheet-resize:focus-visible { transform: translateY(-50%); color: var(--primary); }
-.lesson-hint-card > .detail-sheet-resize svg { width: 12px; height: 20px; }
-.lesson-hint-body { position: relative; display: flex; flex-direction: column; min-height: 0; width: 100%; }
+.lesson-hint-card.lesson-hint-card { display: flex; flex-direction: column; width: min(var(--detail-sheet-width, 400px), calc(100vw - 48px)); min-width: min(320px, calc(100vw - 48px)); max-width: calc(100vw - 48px); max-height: min(calc(100dvh - 24px), var(--radix-popover-content-available-height, calc(100dvh - 24px))); overflow: visible; padding: 0; border-radius: var(--form-radius); border: 1px solid color-mix(in oklab, var(--border) 80%, var(--primary) 20%); background: var(--card); box-shadow: var(--shadow-popover); outline: none; }
+/* Clip the content, not the shared outside grip; only the middle records scroll. */
+.lesson-hint-body { position: relative; display: flex; flex-direction: column; min-height: 0; width: 100%; overflow: hidden; border-radius: inherit; }
 /* Only records scroll; the hero/Close and footer retain their own fixed tracks. */
 .lesson-hint-scroll { display: flex; flex-direction: column; gap: 12px; min-height: 0; overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; scrollbar-gutter: stable; padding: 0 16px; }
 .lesson-hint-body[aria-busy] { padding: 16px; gap: 12px; }

@@ -1,6 +1,6 @@
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { DetailSheet, backTrailSteps, detailSheetWidth } from './detail-sheet';
+import { DetailSheet, backTrailSteps, detailSheetWidth, hintSheetWidth } from './detail-sheet';
 import { detailTrail, recordVisit } from '@/lib/detail-trail';
 import type { ReactNode } from 'react';
 import { PinyinSoundSheet } from './pinyin-sound-sheet';
@@ -9,6 +9,10 @@ import { SourceInfo } from './source-info';
 afterEach(() => { cleanup(); vi.unstubAllGlobals(); });
 
 describe('detail window width', () => {
+  it('keeps hint resizing one-for-one until the fixed left edge runs out of screen space', () => {
+    expect(hintSheetWidth(400 + 90, 1377, 300)).toBe(490);
+    expect(hintSheetWidth(2000, 1377, 300)).toBe(1053);
+  });
   it('allows wider windows within the available screen', () => {
     expect(detailSheetWidth(1200, 1600)).toBe(1200);
     expect(detailSheetWidth(2000, 1600)).toBe(1568);
