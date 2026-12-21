@@ -89,6 +89,7 @@ import { RadicalSubstituteHint } from './radical-substitute-hint';
 import { DetailLoading, useDetailLoading } from './detail-loading';
 import { StrokeDrawingTile } from './stroke-drawing-tile';
 import { strokeExamples, strokeWritable } from '@/lib/stroke-examples';
+import { drawUnavailable } from '@/lib/stroke-availability';
 import { GridCardPlaceholder } from './section-placeholder';
 import { DraftFilterForm, FilterWideningToggle, PinyinSearchInput } from './filter-form';
 import { FrequencyRangeControl, StrokeRangeControl } from './game-controls';
@@ -264,7 +265,9 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource, gues
   const etymologyRequest = useMemo(() => unified ? { recordId: etymologyKey, glyph: entry.hanzi, familyId: etymologyFamily?.id, formKey: etymologyFormKey } : null, [unified, etymologyKey, entry.hanzi, etymologyFamily?.id, etymologyFormKey]);
   const cardEtymology = useCardEtymology(etymologyRequest);
   const cardDecomposition = unified && entry.decomposition && hasBreakdown ? entry.decomposition : null;
-  const view = resolveCardView(card.view, { usageEmpty, decomposition: guest ? guest.decomposition : cardDecomposition !== null, etymology: guest ? guest.etymology : cardEtymology.available });
+  // No recorded handwriting outline for this exact form (齉): Draw is struck through like any empty tab.
+  const canDraw = !drawUnavailable(form?.character ?? entry.hanzi);
+  const view = resolveCardView(card.view, { usageEmpty, decomposition: guest ? guest.decomposition : cardDecomposition !== null, etymology: guest ? guest.etymology : cardEtymology.available, draw: canDraw });
   const practising = unified ? view === 'practice' : strokePractice;
   // Recall hides the answer wherever the card would show it: hero, form tiles, memory picture.
   const recall = practising && card.mode === 'recall';
@@ -422,7 +425,7 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource, gues
     {/* Facts follow the title's variant selector; exact Kangxi provenance lives on
         the Radical label above its card. All script forms share this template. */}
     {/* Usage | Practice: the same card, heading and facts; switching replaces the history entry. */}
-    {unified && <CardViewTabs view={view} onChange={card.setView} usageEmpty={usageEmpty} decomposition={cardDecomposition !== null} etymology={cardEtymology.available}/>}
+    {unified && <CardViewTabs view={view} onChange={card.setView} usageEmpty={usageEmpty} decomposition={cardDecomposition !== null} etymology={cardEtymology.available} draw={canDraw}/>}
     {strokePractice && <CardViewTabs view="practice" onChange={() => undefined} usageEmpty/>}
     {(kind === 'Characters' || kind === 'Components') && !recall && <ComponentFormReference glyph={entry.hanzi}/>}
     {/* Usage face only (Practice shows the writing card instead), framed like the Practice

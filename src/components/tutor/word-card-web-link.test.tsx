@@ -32,7 +32,7 @@ vi.mock('./word-etymology', () => ({ wordEtymologyRequests: () => [] }));
 vi.mock('./use-pronunciation-availability', () => ({
   usePronunciationAvailability: () => ({ available: false, canTts: false }),
 }));
-vi.mock('./source-info', () => ({ SourceInfo: () => null }));
+vi.mock('./source-info', async importOriginal => ({ ...(await importOriginal<typeof import('./source-info')>()), SourceInfo: () => null }));
 vi.mock('@/lib/audio', async () => {
   const actual = await vi.importActual<typeof import('@/lib/audio')>('@/lib/audio');
   return { ...actual, playPronunciation: async () => ({ ok: false, canUseTts: false }) };
@@ -52,7 +52,7 @@ describe('Start tone-pair card has no external Web search button', () => {
   it('drops the Web button from a card that asks for it, while the preference stays on', () => {
     render(<WordCard word={word()} hidePractice hideInternetSearch open={false}/>);
     expect(screen.queryByText('Web')).not.toBeInTheDocument();
-    expect(screen.getByText('Usage')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /^Open details for / })).toBeInTheDocument();
   });
 
   it('keeps the Web button on an ordinary word card with the same preference', () => {

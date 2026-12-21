@@ -60,7 +60,7 @@ it('full cards open their exact detail through the primary action and keep pract
   render(<RecordCardFooter metadata="" hanzi="好" bookmarked={false} onBookmark={vi.fn()} hideBookmark onDetails={open}/>);
   expect(screen.getByRole('link', { name: 'Trace 好' }).getAttribute('href')).toBe('/strokes?character=%E5%A5%BD&mode=trace');
   expect(screen.getByRole('link', { name: 'Recall 好' }).getAttribute('href')).toBe('/strokes?character=%E5%A5%BD&mode=recall');
-  screen.getByRole('button', { name: 'Open usage for 好' }).click();
+  screen.getByRole('button', { name: 'Open details for 好' }).click();
   expect(open).toHaveBeenCalledTimes(1);
   expect(screen.queryByRole('button', { name: 'Bookmark 好' })).toBeNull();
 });
@@ -90,4 +90,12 @@ it('a section with nothing recorded keeps its slot as an inert crossed-out icon'
   expect(outer).toBeTruthy();
   expect(outer?.querySelector('.card-source-label')?.textContent).toBe('Decomposition');
   expect(screen.queryByRole('link', { name: 'No decomposition recorded for 好' })).toBeNull();
+});
+
+it('a glyph with no recorded handwriting outline keeps Trace and Recall in place but disabled', () => {
+  render(<RecordCardFooter metadata="" hanzi="齉" bookmarked={false} onBookmark={vi.fn()} hideBookmark onDetails={vi.fn()}/>);
+  expect(screen.getByRole('button', { name: 'Trace 齉' })).toBeDisabled();
+  expect(screen.getByRole('button', { name: 'Recall 齉' })).toBeDisabled();
+  expect(screen.queryByRole('link', { name: 'Trace 齉' })).toBeNull();
+  expect(screen.getByRole('button', { name: 'Open details for 齉' })).toBeEnabled();
 });

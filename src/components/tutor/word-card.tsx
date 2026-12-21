@@ -43,6 +43,7 @@ import { HintChar, useLessonHints } from './lesson-hints';
 import { isHanziChar } from '@/lib/sentence-align';
 import { RecordDetailTitle } from './record-detail-title';
 import { CardViewTabs, resolveCardView, useCardView, useEmptyUsage } from './card-view';
+import { drawUnavailable } from '@/lib/stroke-availability';
 import { CardFaces, useCardEtymology, useRequestedCardTab } from './card-faces';
 import { StrokesPage } from './writing-practice';
 import { WordIdentityPills, wordHskPill, SentenceStylePill } from './word-identity-pills';
@@ -188,7 +189,8 @@ export function WordDetailContent({ word, onNavigate, rankSource, guest }: { wor
   // Every multi-character kind shows the chosen character's own notes; a one-character word
   // keeps the word's inherited notes. Resolved here so the tab row can grey out an empty tab.
   const cardEtymology = useCardEtymology(multiCharacter ? characterEtymology : etymology);
-  const view = resolveCardView(card.view, { usageEmpty, decomposition: guest ? guest.decomposition : true, etymology: guest ? guest.etymology : cardEtymology.available });
+  const canDraw = !drawUnavailable(word.hanzi);
+  const view = resolveCardView(card.view, { usageEmpty, decomposition: guest ? guest.decomposition : true, etymology: guest ? guest.etymology : cardEtymology.available, draw: canDraw });
   const practising = view === 'practice';
   const recall = practising && card.mode === 'recall';
   const recallComplete = recall && recallHeadwordComplete(studied.hanzi, recallRevealed);
@@ -237,7 +239,7 @@ export function WordDetailContent({ word, onNavigate, rankSource, guest }: { wor
     {audioError && <p role="status" className="library-note">{audioError}{canTts && <> <Button variant="link" size="sm" className="h-auto p-0" onClick={() => listen(true)}>Use Browser TTS</Button></>}</p>}
     {/* HSK level/index is plain metadata immediately before Part of speech; only its value is red. */}
     {/* Usage | Practice: the same card, heading and facts; switching replaces the history entry. */}
-    <CardViewTabs view={view} onChange={card.setView} usageEmpty={usageEmpty} decomposition etymology={cardEtymology.available}/>
+    <CardViewTabs view={view} onChange={card.setView} usageEmpty={usageEmpty} decomposition etymology={cardEtymology.available} draw={canDraw}/>
     {/* Usage face only (Practice shows the writing card instead), framed like the Practice
         face so the shared character drawer below clearly sits outside both tabs. */}
     {/* Availability must keep observing the same panel while other faces are selected. */}

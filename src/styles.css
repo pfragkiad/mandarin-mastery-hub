@@ -8258,3 +8258,17 @@ html:root .finder-hits-list .finder-hit-text > .hit-kind { margin: 0; }
 @font-face { font-family: 'Tutor Serif Extras'; src: url('https://fonts.gstatic.com/l/font?kit=H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWq67YK7q9n3d8uPNMuW3thwxKMCcOvxsr0ZWPt_aSU92XYOpo3tjlgXXWKYEyN1-a4A6QMK9tDrjdy4K6MuA4&skey=37fe335b8fd815cc&v=v36') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+36C2, U+4719, U+5827, U+7289, U+8197, U+82BF, U+82F6, U+9F49, U+9FA1; }
 @font-face { font-family: 'Tutor Sans Extras'; src: url('https://fonts.gstatic.com/l/font?kit=k3kCo84MPvpLmixcA63oeAL7Iqp5IZJF9bmaG9_FnYlVVBdIfpTVadPQp69kyCHxh4q-K7q7c4mes0AP_H_Jf5PbC_WrS3WvILRWUc0Nn8aOeh_hOB8kX1yr1jj_xQ&skey=cf0bb10b5602fdc3&v=v41') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+36C2, U+4719, U+5827, U+7289, U+8197, U+82BF, U+82F6, U+9F49, U+9FA1; }
 /* Pinyin character coverage fonts: end */
+
+/* Open-details chevron (owner rule 2026-12-21): the labelled Usage button became a prominent
+   circled chevron at the end of every card action row. Same height as Trace/Recall so it sits
+   on their centre line; on library cards it is also centred under the side rail's column. */
+html:root .card-open-action { flex: none; width: 32px; min-width: 32px; height: 32px; padding: 0; margin-left: auto; border-radius: 50%; color: var(--primary); border: 1.5px solid color-mix(in oklch, var(--primary) 70%, transparent); background: color-mix(in oklch, var(--primary) 14%, transparent); }
+html:root .card-open-action svg { width: 18px; height: 18px; }
+html:root .card-open-action:hover, html:root .card-open-action:focus-visible { color: var(--primary); border-color: var(--primary); background: color-mix(in oklch, var(--primary) 26%, transparent); }
+/* No recorded handwriting outline: Trace/Recall keep their slot, dimmed and struck like the Draw tab. */
+html:root .is-draw-unavailable .card-action-label, html:root .hint-record-actions .is-draw-unavailable > span { text-decoration: line-through; text-decoration-thickness: 1.5px; }
+/* Library cards: the chevron shares the action row (never a line of its own) and is centred
+   under the side rail's bookmark column, whose centre sits 31px from the card edge. */
+html:root .word-card .word-card-bottom:has(> .card-open-action) { display: flex; flex-wrap: nowrap; align-items: center; }
+html:root .word-card .word-card-bottom:has(> .card-open-action) > .card-labelled-actions { width: auto; flex: 1 1 0; }
+html:root .word-card.word-card.has-side-rail > .word-card-bottom:has(> .card-open-action) { margin-right: 0; padding-right: 14px; }

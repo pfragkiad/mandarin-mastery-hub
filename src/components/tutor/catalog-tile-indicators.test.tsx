@@ -111,7 +111,7 @@ describe('Radical grid card badges', () => {
     expect(more?.querySelector('li')?.textContent?.startsWith('2')).toBe(true);
     // The narrow row keeps bookmark + menu outside; every action, including Trace/Recall,
     // is available inside the menu. The old right-edge Details chevron is gone.
-    expect(screen.queryByRole('button', { name: 'Open usage for 鲜' })).toBeNull();
+    expect(screen.queryByRole('button', { name: 'Open details for 鲜' })).toBeNull();
     expect(screen.queryByRole('link', { name: 'Trace 鲜' })).toBeNull();
     fireEvent.click(screen.getByRole('button', { name: 'More actions for 鲜' }));
     expect(screen.getByRole('link', { name: 'Trace 鲜' })).toBeTruthy();

@@ -117,8 +117,8 @@ export function DailyCharacterHero({ children }: { children?: React.ReactNode })
         <StrokeReveal hanzi={entry.hanzi}/>
         <h2 className="daily-hero-meaning" title={entry.meaning}><MeaningText text={entry.meaning}/></h2>
         <div className="daily-hero-actions">
-          {destination && <CardDetailsAction hanzi={entry.hanzi} renderLink={content => <Link to="/characters" search={destination} onClick={() => rememberStartDetails()}>{content}</Link>}/>}
           <CardPracticeActions hanzi={entry.hanzi}/>
+          {destination && <CardDetailsAction hanzi={entry.hanzi} renderLink={content => <Link to="/characters" search={destination} onClick={() => rememberStartDetails()}>{content}</Link>}/>}
         </div>
       </> : <div className="daily-glyph is-loading" aria-hidden="true"/>}
     </div>
