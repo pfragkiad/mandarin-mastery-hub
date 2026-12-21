@@ -1,6 +1,6 @@
 # Character and radical reading coverage
 
-Audit date: 2026-12-13.
+Audit date: 2026-12-21.
 
 This broadens the earlier 76-record audit, which covered explicitly listed multi-reading Characters rows and the exact 艮 supplement. It checks every current character and all 214 radical headings for additional exact-headword dictionary readings. It changes no application content.
 
@@ -8,7 +8,7 @@ This broadens the earlier 76-record audit, which covered explicitly listed multi
 
 The existing shared renderer pairs each reviewed pinyin with its own translation and independent speaker. Consecutive readings with the same reviewed meaning share one translation while keeping one speaker per reading. Grid/search text prefixes meanings with their matching pinyin. Source popups retain the imported definition and linked dictionary evidence. A plain single-reading record with several senses keeps its semicolon-separated translation.
 
-- **Characters**: 9575 raw records; 9536 selectable records; 9407 have exact single-glyph headwords in the pinned source; 0 have additional dictionary-headword reading candidates (0 glyph/reading bindings).
+- **Characters**: 10166 raw records; 10127 selectable records; 9897 have exact single-glyph headwords in the pinned source; 0 have additional dictionary-headword reading candidates (0 glyph/reading bindings).
 - **Radicals**: 214 raw records; 214 selectable records; 214 have exact single-glyph headwords in the pinned source; 0 have additional dictionary-headword reading candidates (0 glyph/reading bindings).
 - **Components**: 1843 raw records; 1843 selectable records; 1710 have exact single-glyph headwords in the pinned source; 0 have additional dictionary-headword reading candidates (0 glyph/reading bindings).
 - **Strokes**: 38 raw records; 38 selectable records; 0 have exact single-glyph headwords in the pinned source; 0 have additional dictionary-headword reading candidates (0 glyph/reading bindings).
@@ -140,7 +140,7 @@ First 50 candidates in unchanged all-form written-source rank order. The JSON in
 
 - **Pronunciation wording reviewed (9 records)**: 0 unresolved. Exact source lines, sense indices and reasons are pinned in pronunciation-note-selections.json and attached to each inventory notice. Reviewed wording cites Taiwanese Tai-lo, already-recorded Mandarin readings, or the English noun reading; none authorizes another Mandarin pronunciation.
 - **Unsupported multi-syllable contracted glyphs (13 CC-CEDICT entries)**: 0 match current catalogue records. Exact source lines, exact record matches and dispositions remain in JSON; no syllable is inferred.
-- **Unavailable single-glyph headword evidence**: 129 Characters records and 100 lexical Components records have no exact headword in this pinned source. Their imported data is retained. This is a source-coverage limit, not a finding that other dictionaries contain no additional information.
+- **Unavailable single-glyph headword evidence**: 230 Characters records and 100 lexical Components records have no exact headword in this pinned source. Their imported data is retained. This is a source-coverage limit, not a finding that other dictionaries contain no additional information.
 - **Components & Strokes scope**: 21 component-only rows carry no lexical reading; 39 pure component forms stay separate; 0 differing lexical tuples remain unreviewed. The exact narrower lexical tuples for 了 and 发 are explicitly bound to their reviewed reading splits. All 38 Strokes keep their recorded terminology.
 
 ## Completion of this source comparison

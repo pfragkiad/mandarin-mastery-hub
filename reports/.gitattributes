@@ -96,3 +96,7 @@ missing-character-usage.json -text
 pinyin-character-coverage.json -text
 catalogue-pronunciation-additions.json -text
 catalogue-translation-sense-review.json -text
+
+# Byte-checked post-expansion pronunciation comparison.
+missing-pronunciation-corrections.json -text
+missing-pronunciation-corrections.md -text

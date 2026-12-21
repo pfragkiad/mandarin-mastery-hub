@@ -1,5 +1,12 @@
 # Importers and font builders
 
+`python scripts/audit-missing-pronunciations.py --write` / `--check` reports the
+13 owner-approved post-expansion reading additions and the wider Unihan reading
+candidates, with exact source locators and no inferred translations. Run after
+`audit-reading-coverage.mjs --write` and `audit-pinyin-character-coverage.mjs
+--write`. The existing note compiler applies explicit Traditional/Taiwan primary
+choices only against unchanged script fields and exact regional source notices.
+
 `python scripts/import-pinyin-coverage-characters.py --write` / `--check` imports
 the [20 exact Pinyin-gap characters](../importer/data/pinyin-character-coverage/README.md)
 through the shared source compiler while preserving all earlier tuples and batches.

@@ -3,13 +3,13 @@
   "date": "2026-12-14",
   "scope": "Review every reading of every entry in the existing added-pronunciation audit against the latest owner-supplied editorial guidelines. Sense structure and display ordering preserve the complete current source-bound English. A separately audited exact-source pass appends missing qualified meanings/contexts to 110 existing readings while retaining their previous English as exact prefixes. Exact pinyin, original rows, historical text, geometry and audio identities remain unchanged.",
   "guidelinesSha256": "d60ef6199b0c171dfcd628243671bbd6cffddd6f036d97103b18c88ae264b55d",
-  "reviewSha256": "12e9ef988c5a686a5d4ad55b3b089b2be242cc0b74a0e43cbf1067859359083f",
-  "sourceAuditSha256": "0b3f94d53954a8971309d99087d0b2c14c566616844781a7e0fefba107243f22",
+  "reviewSha256": "8be9073669d632ad5a8948255f5c3207f04ee539228c5e91c44c7711710ec131",
+  "sourceAuditSha256": "c6bb16b8976dfc661013f600a559a5928aa772f690ee732525f51235ffe4c655",
   "summary": {
-    "glyphEntries": 1487,
-    "readingEntries": 3263,
+    "glyphEntries": 1500,
+    "readingEntries": 3292,
     "reviewedReadings": 3260,
-    "pendingReadings": 3,
+    "pendingReadings": 32,
     "benchmarkReadings": 50,
     "pendingAddedContextReviews": 0,
     "reviewedSenses": 6245,
@@ -2788,7 +2788,7 @@
             }
           ],
           "sourceFile": "importer/data/character-readings/pronunciation-note-selections.json",
-          "sourceSha256": "94bd342a03d4d34f4c553f69c085758c700d36659913c630bf0d4f8adc429fab"
+          "sourceSha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7"
         }
       ]
     },
@@ -2859,7 +2859,7 @@
             }
           ],
           "sourceFile": "importer/data/character-readings/pronunciation-note-selections.json",
-          "sourceSha256": "94bd342a03d4d34f4c553f69c085758c700d36659913c630bf0d4f8adc429fab"
+          "sourceSha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7"
         }
       ]
     },
@@ -3304,7 +3304,7 @@
             }
           ],
           "sourceFile": "importer/data/character-readings/pronunciation-note-selections.json",
-          "sourceSha256": "94bd342a03d4d34f4c553f69c085758c700d36659913c630bf0d4f8adc429fab"
+          "sourceSha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7"
         }
       ]
     },
@@ -3375,7 +3375,7 @@
             }
           ],
           "sourceFile": "importer/data/character-readings/pronunciation-note-selections.json",
-          "sourceSha256": "94bd342a03d4d34f4c553f69c085758c700d36659913c630bf0d4f8adc429fab"
+          "sourceSha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7"
         }
       ]
     },
@@ -357149,6 +357149,670 @@
           "text": "to spread word of something",
           "start": 47,
           "end": 74
+        }
+      ],
+      "status": "pending-editorial-review"
+    },
+    {
+      "glyph": "俵",
+      "pinyin": "biào",
+      "recordIds": [
+        "Characters:俵"
+      ],
+      "sourceMeaning": "(literary) to distribute; Taiwan pr. [biao3]",
+      "sourceUnits": [
+        {
+          "text": "(literary) to distribute",
+          "start": 0,
+          "end": 24
+        },
+        {
+          "text": "Taiwan pr. [biao3]",
+          "start": 26,
+          "end": 44
+        }
+      ],
+      "status": "pending-editorial-review"
+    },
+    {
+      "glyph": "俵",
+      "pinyin": "biǎo",
+      "recordIds": [
+        "Characters:俵"
+      ],
+      "sourceMeaning": "(Taiwan reading) (literary) to distribute",
+      "sourceUnits": [
+        {
+          "text": "(Taiwan reading) (literary) to distribute",
+          "start": 0,
+          "end": 41
+        }
+      ],
+      "status": "pending-editorial-review"
+    },
+    {
+      "glyph": "獴",
+      "pinyin": "měng",
+      "recordIds": [
+        "Characters:獴"
+      ],
+      "sourceMeaning": "mongoose; Taiwan pr. [meng2]",
+      "sourceUnits": [
+        {
+          "text": "mongoose",
+          "start": 0,
+          "end": 8
+        },
+        {
+          "text": "Taiwan pr. [meng2]",
+          "start": 10,
+          "end": 28
+        }
+      ],
+      "status": "pending-editorial-review"
+    },
+    {
+      "glyph": "獴",
+      "pinyin": "méng",
+      "recordIds": [
+        "Characters:獴"
+      ],
+      "sourceMeaning": "(Taiwan reading) mongoose",
+      "sourceUnits": [
+        {
+          "text": "(Taiwan reading) mongoose",
+          "start": 0,
+          "end": 25
+        }
+      ],
+      "status": "pending-editorial-review"
+    },
+    {
+      "glyph": "獺",
+      "pinyin": "tà",
+      "recordIds": [
+        "Characters:獺"
+      ],
+      "sourceMeaning": "(Taiwan reading) otter",
+      "sourceUnits": [
+        {
+          "text": "(Taiwan reading) otter",
+          "start": 0,
+          "end": 22
+        }
+      ],
+      "status": "pending-editorial-review"
+    },
+    {
+      "glyph": "獺",
+      "pinyin": "tǎ",
+      "recordIds": [
+        "Characters:獺"
+      ],
+      "sourceMeaning": "otter; Taiwan pr. [ta4]",
+      "sourceUnits": [
+        {
+          "text": "otter",
+          "start": 0,
+          "end": 5
+        },
+        {
+          "text": "Taiwan pr. [ta4]",
+          "start": 7,
+          "end": 23
+        }
+      ],
+      "status": "pending-editorial-review"
+    },
+    {
+      "glyph": "癤",
+      "pinyin": "jié",
+      "recordIds": [
+        "Characters:癤"
+      ],
+      "sourceMeaning": "(Taiwan reading) pimple; (Taiwan reading) sore; (Taiwan reading) boil",
+      "sourceUnits": [
+        {
+          "text": "(Taiwan reading) pimple",
+          "start": 0,
+          "end": 23
+        },
+        {
+          "text": "(Taiwan reading) sore",
+          "start": 25,
+          "end": 46
+        },
+        {
+          "text": "(Taiwan reading) boil",
+          "start": 48,
+          "end": 69
+        }
+      ],
+      "status": "pending-editorial-review"
+    },
+    {
+      "glyph": "癤",
+      "pinyin": "jiē",
+      "recordIds": [
+        "Characters:癤"
+      ],
+      "sourceMeaning": "pimple; sore; boil; Taiwan pr. [jie2]",
+      "sourceUnits": [
+        {
+          "text": "pimple",
+          "start": 0,
+          "end": 6
+        },
+        {
+          "text": "sore",
+          "start": 8,
+          "end": 12
+        },
+        {
+          "text": "boil",
+          "start": 14,
+          "end": 18
+        },
+        {
+          "text": "Taiwan pr. [jie2]",
+          "start": 20,
+          "end": 37
+        }
+      ],
+      "status": "pending-editorial-review"
+    },
+    {
+      "glyph": "蕁",
+      "pinyin": "qián",
+      "recordIds": [
+        "Characters:蕁"
+      ],
+      "sourceMeaning": "used in 蕁麻 / 荨麻 (qián má); also pr. [xun2]",
+      "sourceUnits": [
+        {
+          "text": "used in 蕁麻 / 荨麻 (qián má)",
+          "start": 0,
+          "end": 25
+        },
+        {
+          "text": "also pr. [xun2]",
+          "start": 27,
+          "end": 42
+        }
+      ],
+      "status": "pending-editorial-review"
+    },
+    {
+      "glyph": "蕁",
+      "pinyin": "xún",
+      "recordIds": [
+        "Characters:蕁"
+      ],
+      "sourceMeaning": "(alternative reading) used in 蕁麻 / 荨麻 (qián má)",
+      "sourceUnits": [
+        {
+          "text": "(alternative reading) used in 蕁麻 / 荨麻 (qián má)",
+          "start": 0,
+          "end": 47
+        }
+      ],
+      "status": "pending-editorial-review"
+    },
+    {
+      "glyph": "薟",
+      "pinyin": "liàn",
+      "recordIds": [
+        "Characters:薟"
+      ],
+      "sourceMeaning": "(Taiwan reading) variant of 蘞 / 蔹 (liǎn); (Taiwan reading) used in 豨薟 / 豨莶 (xī xiān)",
+      "sourceUnits": [
+        {
+          "text": "(Taiwan reading) variant of 蘞 / 蔹 (liǎn)",
+          "start": 0,
+          "end": 40
+        },
+        {
+          "text": "(Taiwan reading) used in 豨薟 / 豨莶 (xī xiān)",
+          "start": 42,
+          "end": 84
+        }
+      ],
+      "status": "pending-editorial-review"
+    },
+    {
+      "glyph": "薟",
+      "pinyin": "xiān",
+      "recordIds": [
+        "Characters:薟"
+      ],
+      "sourceMeaning": "used in 豨薟 / 豨莶 (xī xiān); Taiwan pr. [lian4]",
+      "sourceUnits": [
+        {
+          "text": "used in 豨薟 / 豨莶 (xī xiān)",
+          "start": 0,
+          "end": 25
+        },
+        {
+          "text": "Taiwan pr. [lian4]",
+          "start": 27,
+          "end": 45
+        }
+      ],
+      "status": "pending-editorial-review"
+    },
+    {
+      "glyph": "薟",
+      "pinyin": "liǎn",
+      "recordIds": [
+        "Characters:薟"
+      ],
+      "sourceMeaning": "variant of 蘞 / 蔹 (liǎn); Taiwan pr. [lian4]",
+      "sourceUnits": [
+        {
+          "text": "variant of 蘞 / 蔹 (liǎn)",
+          "start": 0,
+          "end": 23
+        },
+        {
+          "text": "Taiwan pr. [lian4]",
+          "start": 25,
+          "end": 43
+        }
+      ],
+      "status": "pending-editorial-review"
+    },
+    {
+      "glyph": "諍",
+      "pinyin": "zhēng",
+      "recordIds": [
+        "Characters:諍"
+      ],
+      "sourceMeaning": "(Taiwan reading) to admonish; (Taiwan reading) to warn sb of their errors; (Taiwan reading) to criticize frankly",
+      "sourceUnits": [
+        {
+          "text": "(Taiwan reading) to admonish",
+          "start": 0,
+          "end": 28
+        },
+        {
+          "text": "(Taiwan reading) to warn sb of their errors",
+          "start": 30,
+          "end": 73
+        },
+        {
+          "text": "(Taiwan reading) to criticize frankly",
+          "start": 75,
+          "end": 112
+        }
+      ],
+      "status": "pending-editorial-review"
+    },
+    {
+      "glyph": "諍",
+      "pinyin": "zhèng",
+      "recordIds": [
+        "Characters:諍"
+      ],
+      "sourceMeaning": "to admonish; to warn sb of their errors; to criticize frankly; Taiwan pr. [zheng1]",
+      "sourceUnits": [
+        {
+          "text": "to admonish",
+          "start": 0,
+          "end": 11
+        },
+        {
+          "text": "to warn sb of their errors",
+          "start": 13,
+          "end": 39
+        },
+        {
+          "text": "to criticize frankly",
+          "start": 41,
+          "end": 61
+        },
+        {
+          "text": "Taiwan pr. [zheng1]",
+          "start": 63,
+          "end": 82
+        }
+      ],
+      "status": "pending-editorial-review"
+    },
+    {
+      "glyph": "諞",
+      "pinyin": "pián",
+      "recordIds": [
+        "Characters:諞"
+      ],
+      "sourceMeaning": "(Taiwan reading) to brag",
+      "sourceUnits": [
+        {
+          "text": "(Taiwan reading) to brag",
+          "start": 0,
+          "end": 24
+        }
+      ],
+      "status": "pending-editorial-review"
+    },
+    {
+      "glyph": "諞",
+      "pinyin": "piǎn",
+      "recordIds": [
+        "Characters:諞"
+      ],
+      "sourceMeaning": "to brag; Taiwan pr. [pian2]",
+      "sourceUnits": [
+        {
+          "text": "to brag",
+          "start": 0,
+          "end": 7
+        },
+        {
+          "text": "Taiwan pr. [pian2]",
+          "start": 9,
+          "end": 27
+        }
+      ],
+      "status": "pending-editorial-review"
+    },
+    {
+      "glyph": "釃",
+      "pinyin": "sī",
+      "recordIds": [
+        "Characters:釃"
+      ],
+      "sourceMeaning": "(Taiwan reading) (literary) to filter (wine); (Taiwan reading) to pour (wine or tea); (Taiwan reading) to dredge",
+      "sourceUnits": [
+        {
+          "text": "(Taiwan reading) (literary) to filter (wine)",
+          "start": 0,
+          "end": 44
+        },
+        {
+          "text": "(Taiwan reading) to pour (wine or tea)",
+          "start": 46,
+          "end": 84
+        },
+        {
+          "text": "(Taiwan reading) to dredge",
+          "start": 86,
+          "end": 112
+        }
+      ],
+      "status": "pending-editorial-review"
+    },
+    {
+      "glyph": "釃",
+      "pinyin": "shāi",
+      "recordIds": [
+        "Characters:釃"
+      ],
+      "sourceMeaning": "strain",
+      "sourceUnits": [
+        {
+          "text": "strain",
+          "start": 0,
+          "end": 6
+        }
+      ],
+      "status": "pending-editorial-review"
+    },
+    {
+      "glyph": "釃",
+      "pinyin": "shī",
+      "recordIds": [
+        "Characters:釃"
+      ],
+      "sourceMeaning": "(literary) to filter (wine); to pour (wine or tea); to dredge; also pr. [shai1]; Taiwan pr. [si1]",
+      "sourceUnits": [
+        {
+          "text": "(literary) to filter (wine)",
+          "start": 0,
+          "end": 27
+        },
+        {
+          "text": "to pour (wine or tea)",
+          "start": 29,
+          "end": 50
+        },
+        {
+          "text": "to dredge",
+          "start": 52,
+          "end": 61
+        },
+        {
+          "text": "also pr. [shai1]",
+          "start": 63,
+          "end": 79
+        },
+        {
+          "text": "Taiwan pr. [si1]",
+          "start": 81,
+          "end": 97
+        }
+      ],
+      "status": "pending-editorial-review"
+    },
+    {
+      "glyph": "驁",
+      "pinyin": "áo",
+      "recordIds": [
+        "Characters:驁"
+      ],
+      "sourceMeaning": "(Taiwan reading) a noble steed (literary); (Taiwan reading) (of a horse) untamed; (Taiwan reading) (fig.) (of a person) headstrong",
+      "sourceUnits": [
+        {
+          "text": "(Taiwan reading) a noble steed (literary)",
+          "start": 0,
+          "end": 41
+        },
+        {
+          "text": "(Taiwan reading) (of a horse) untamed",
+          "start": 43,
+          "end": 80
+        },
+        {
+          "text": "(Taiwan reading) (fig.) (of a person) headstrong",
+          "start": 82,
+          "end": 130
+        }
+      ],
+      "status": "pending-editorial-review"
+    },
+    {
+      "glyph": "驁",
+      "pinyin": "ào",
+      "recordIds": [
+        "Characters:驁"
+      ],
+      "sourceMeaning": "a noble steed (literary); (of a horse) untamed; (fig.) (of a person) headstrong; Taiwan pr. [ao2]",
+      "sourceUnits": [
+        {
+          "text": "a noble steed (literary)",
+          "start": 0,
+          "end": 24
+        },
+        {
+          "text": "(of a horse) untamed",
+          "start": 26,
+          "end": 46
+        },
+        {
+          "text": "(fig.) (of a person) headstrong",
+          "start": 48,
+          "end": 79
+        },
+        {
+          "text": "Taiwan pr. [ao2]",
+          "start": 81,
+          "end": 97
+        }
+      ],
+      "status": "pending-editorial-review"
+    },
+    {
+      "glyph": "魟",
+      "pinyin": "hōng",
+      "recordIds": [
+        "Characters:魟"
+      ],
+      "sourceMeaning": "(Taiwan reading) (bound form) ray (esp. stingray)",
+      "sourceUnits": [
+        {
+          "text": "(Taiwan reading) (bound form) ray (esp. stingray)",
+          "start": 0,
+          "end": 49
+        }
+      ],
+      "status": "pending-editorial-review"
+    },
+    {
+      "glyph": "魟",
+      "pinyin": "hóng",
+      "recordIds": [
+        "Characters:魟"
+      ],
+      "sourceMeaning": "(bound form) ray (esp. stingray); Taiwan pr. [hong1]",
+      "sourceUnits": [
+        {
+          "text": "(bound form) ray (esp. stingray)",
+          "start": 0,
+          "end": 32
+        },
+        {
+          "text": "Taiwan pr. [hong1]",
+          "start": 34,
+          "end": 52
+        }
+      ],
+      "status": "pending-editorial-review"
+    },
+    {
+      "glyph": "挼",
+      "pinyin": "ruá",
+      "recordIds": [
+        "Characters:挼"
+      ],
+      "sourceMeaning": "(dialect) (of paper or cloth) wrinkled; crumpled; (dialect) (of clothes) worn out; (dialect) (of a fire's intensity, one's physical condition etc) weak; feeble; (dialect) (of skill) poor; inferior",
+      "sourceUnits": [
+        {
+          "text": "(dialect) (of paper or cloth) wrinkled",
+          "start": 0,
+          "end": 38
+        },
+        {
+          "text": "crumpled",
+          "start": 40,
+          "end": 48
+        },
+        {
+          "text": "(dialect) (of clothes) worn out",
+          "start": 50,
+          "end": 81
+        },
+        {
+          "text": "(dialect) (of a fire's intensity, one's physical condition etc) weak",
+          "start": 83,
+          "end": 151
+        },
+        {
+          "text": "feeble",
+          "start": 153,
+          "end": 159
+        },
+        {
+          "text": "(dialect) (of skill) poor",
+          "start": 161,
+          "end": 186
+        },
+        {
+          "text": "inferior",
+          "start": 188,
+          "end": 196
+        }
+      ],
+      "status": "pending-editorial-review"
+    },
+    {
+      "glyph": "挼",
+      "pinyin": "ruó",
+      "recordIds": [
+        "Characters:挼"
+      ],
+      "sourceMeaning": "to rub; to crumple; Taiwan pr. [nuo2]",
+      "sourceUnits": [
+        {
+          "text": "to rub",
+          "start": 0,
+          "end": 6
+        },
+        {
+          "text": "to crumple",
+          "start": 8,
+          "end": 18
+        },
+        {
+          "text": "Taiwan pr. [nuo2]",
+          "start": 20,
+          "end": 37
+        }
+      ],
+      "status": "pending-editorial-review"
+    },
+    {
+      "glyph": "挼",
+      "pinyin": "nuó",
+      "recordIds": [
+        "Characters:挼"
+      ],
+      "sourceMeaning": "(Taiwan reading) to rub; (Taiwan reading) to crumple",
+      "sourceUnits": [
+        {
+          "text": "(Taiwan reading) to rub",
+          "start": 0,
+          "end": 23
+        },
+        {
+          "text": "(Taiwan reading) to crumple",
+          "start": 25,
+          "end": 52
+        }
+      ],
+      "status": "pending-editorial-review"
+    },
+    {
+      "glyph": "熥",
+      "pinyin": "tēng",
+      "recordIds": [
+        "Characters:熥"
+      ],
+      "sourceMeaning": "to heat up (cooked food) by baking or steaming; Taiwan pr. [tong1]",
+      "sourceUnits": [
+        {
+          "text": "to heat up (cooked food) by baking or steaming",
+          "start": 0,
+          "end": 46
+        },
+        {
+          "text": "Taiwan pr. [tong1]",
+          "start": 48,
+          "end": 66
+        }
+      ],
+      "status": "pending-editorial-review"
+    },
+    {
+      "glyph": "熥",
+      "pinyin": "tōng",
+      "recordIds": [
+        "Characters:熥"
+      ],
+      "sourceMeaning": "(Taiwan reading) to heat up (cooked food) by baking or steaming",
+      "sourceUnits": [
+        {
+          "text": "(Taiwan reading) to heat up (cooked food) by baking or steaming",
+          "start": 0,
+          "end": 63
         }
       ],
       "status": "pending-editorial-review"

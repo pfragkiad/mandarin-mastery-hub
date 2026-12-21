@@ -3,10 +3,17 @@
 `.gitattributes` preserves byte-checked generated inputs/outputs across platforms,
 including the character expansion, pronunciation and translation-sense JSON audits.
 
+[Missing pronunciation cases](missing-pronunciation-corrections.md) and its
+[JSON evidence](missing-pronunciation-corrections.json) record 13 applied exact
+pronunciation notices, script-bound Taiwan priority, remaining Unicode source
+differences and 11 empty neutral sounds with unimported transcription candidates.
+Generate/check with `python scripts/audit-missing-pronunciations.py --write` /
+`--check` after the shared reading/Pinyin coverage exports.
+
 [Pinyin character coverage](pinyin-character-coverage.md) and its
 [JSON inventory](pinyin-character-coverage.json) record 22 filled sounds, the
-remaining gáng evidence gap and 200 neutral sounds without independent character
-readings. Generate/check with `node scripts/audit-pinyin-character-coverage.mjs
+remaining gáng evidence gap and 200 neutral sounds currently without character examples
+in the app. Generate/check with `node scripts/audit-pinyin-character-coverage.mjs
 --write` / `--check`; selection and evidence are in the
 [source guide](../importer/data/pinyin-character-coverage/README.md).
 

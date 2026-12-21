@@ -4,7 +4,7 @@
   "scope": "Every Characters row with more than one explicitly recorded reading, plus exact owner-requested missing-reading revisions.",
   "policy": "Editorial review requested by the project owner. Exact imported rows and existing reviewed meanings remain intact. Separate meanings only where cited dictionaries support the exact readings; identical meanings remain grouped. Explicit source-reviewed pronunciation choices are applied only to unchanged original tuples and disclose their original readings and source disagreement. Historical and regional context remains independent of etymology and geometry.",
   "charactersSha256": "4ba5300b2d82e41f1405e715cc8277c762488aa049cfb12b703b8d8ae805ca24",
-  "reviewSha256": "fa105abc3710fb4463fc2249690dd23f105e47c633c6f23f8870bdd12c7385a5",
+  "reviewSha256": "c6b535d9ea90b401cdf317b0e30f0f2303920bd68145006e146921689b80c3f8",
   "sources": {
     "卜": {
       "path": "importer/data/character-readings/sources/535c.html.gz",
@@ -255,10 +255,11 @@
     },
     "pronunciation-note-selections": {
       "path": "importer/data/character-readings/pronunciation-note-selections.json",
-      "sha256": "94bd342a03d4d34f4c553f69c085758c700d36659913c630bf0d4f8adc429fab",
+      "sha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7",
       "format": "exact-source-notices-sense-scope-selections-and-preserved-prior-reviews",
       "acquired": "2026-12-13",
-      "note": "CC-CEDICT notice selection and original review snapshots; not an independent primary dictionary. Current headword meanings are not indiscriminately assigned to every alternate reading."
+      "note": "CC-CEDICT notice selection and original review snapshots; not an independent primary dictionary. Current headword meanings are not indiscriminately assigned to every alternate reading.",
+      "sourceBytes": 2575681
     },
     "pinyin-empty-character-review": {
       "path": "importer/data/pinyin-character-coverage/reading-review.json",
@@ -267,13 +268,22 @@
       "sourceBytes": 1930,
       "acquired": "2026-12-21",
       "captureMethod": "Browser-verified exact character entries, short attributed excerpts and reading-specific scope; English adaptations are AI-assisted, not independent linguistic certification. Not full-page snapshots; direct download timed out."
+    },
+    "unihan17-pronunciation-comparison": {
+      "path": "importer/data/character-readings/sources/unihan-17-character-readings.json",
+      "url": "https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip",
+      "sha256": "a76321598acc2a9543d9fb08eba42796a6577ed5b46d28d70a05546de49abd75",
+      "sourceBytes": 2644759,
+      "acquired": "2026-12-21",
+      "license": "Unicode License V3",
+      "captureMethod": "Exact kMandarin/kHanyuPinyin lines and source line numbers extracted from the checksum-pinned Unicode 17 archive for the current raw Characters scope; candidate evidence, not a reading-to-meaning mapping."
     }
   },
   "counts": {
-    "total": 1543,
-    "covered": 1543,
+    "total": 1556,
+    "covered": 1556,
     "existing": 4,
-    "distinct": 1516,
+    "distinct": 1529,
     "shared": 23,
     "unresolved": 0
   },
@@ -144781,6 +144791,1433 @@
         "rāng": "(bound form, in 嚷嚷) to shout; to make a noise; to spread word of something"
       },
       "source": "Retained original Unihan rǎng gloss; Han Dian exact-character rāng entry with its compound restriction. The added English is an AI-assisted adaptation, not independent linguistic certification."
+    },
+    {
+      "glyph": "俵",
+      "id": "Characters:俵",
+      "recorded": [
+        "俵",
+        "biào",
+        "divide, distribute",
+        "10 strokes · 人 radical",
+        "Common"
+      ],
+      "status": "distinct",
+      "note": "Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading.",
+      "ccCedictEntries": [
+        "俵 俵 [biao4] /(literary) to distribute/Taiwan pr. [biao3]/"
+      ],
+      "references": [
+        {
+          "label": "CC-CEDICT entry",
+          "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E4%BF%B5"
+        },
+        {
+          "label": "Unicode Unihan",
+          "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4FF5"
+        },
+        {
+          "label": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "readingEvidence": {
+        "biào": [
+          "pronunciation-note-selections"
+        ],
+        "biǎo": [
+          "cc-cedict"
+        ]
+      },
+      "readingRevision": {
+        "glyph": "俵",
+        "previous": "biào",
+        "reading": "biào / biǎo",
+        "recordedRow": [
+          "俵",
+          "biào",
+          "divide, distribute",
+          "10 strokes · 人 radical",
+          "Common"
+        ],
+        "recordedSections": {},
+        "readingAudio": {
+          "biǎo": "cmn-syl-biao3"
+        },
+        "source": "Unicode Unihan 17.0.0 (Unicode License V3); exact-headword CC-CEDICT, MDBG/community contributors, 2026-11-24 (CC BY-SA 4.0). Additional pronunciations: pinned CC-CEDICT (MDBG), 24 November 2026 release; exact, sense-scoped pronunciation notices, adapted under CC BY-SA 4.0. Source-derived verification, not independent linguistic certification.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E4%BF%B5",
+        "date": "2026-12-21",
+        "approvedBy": "project-owner-requested dictionary-source augmentation"
+      },
+      "additionalInformation": {
+        "batch": "dictionary-pronunciation-notes",
+        "reviewMethod": "explicit-source-notices-with-reviewed-sense-scope",
+        "sourcesByReading": {
+          "biào": [
+            {
+              "sourceId": "pronunciation-note-selections",
+              "kind": "source-reviewed-summary",
+              "exampleGlyph": "俵",
+              "summary": "(literary) to distribute; Taiwan pr. [biao3]",
+              "references": [
+                {
+                  "label": "Unicode Unihan",
+                  "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4FF5"
+                },
+                {
+                  "label": "CC-CEDICT",
+                  "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E4%BF%B5"
+                }
+              ]
+            }
+          ],
+          "biǎo": [
+            {
+              "sourceId": "cc-cedict",
+              "kind": "exact-headword-or-explicit-alternate",
+              "entries": [
+                "俵 俵 [biao4] /(literary) to distribute/Taiwan pr. [biao3]/"
+              ],
+              "reviewedNoteScopes": [
+                {
+                  "entry": "俵 俵 [biao4] /(literary) to distribute/Taiwan pr. [biao3]/",
+                  "senseIndex": 1,
+                  "numbered": "biao3",
+                  "scope": "whole-headword-entry"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "readings": {
+        "biào": "(literary) to distribute; Taiwan pr. [biao3]",
+        "biǎo": "(Taiwan reading) (literary) to distribute"
+      },
+      "source": "Unicode Unihan 17.0.0 (Unicode License V3); exact-headword CC-CEDICT, MDBG/community contributors, 2026-11-24 (CC BY-SA 4.0). Additional pronunciations: pinned CC-CEDICT (MDBG), 24 November 2026 release; exact, sense-scoped pronunciation notices, adapted under CC BY-SA 4.0. Source-derived verification, not independent linguistic certification."
+    },
+    {
+      "glyph": "獴",
+      "id": "Characters:獴",
+      "recorded": [
+        "獴",
+        "měng",
+        "mongoose",
+        "16 strokes · 犬 radical",
+        "Common"
+      ],
+      "status": "distinct",
+      "note": "Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading.",
+      "ccCedictEntries": [
+        "獴 獴 [meng3] /mongoose/Taiwan pr. [meng2]/"
+      ],
+      "references": [
+        {
+          "label": "CC-CEDICT entry",
+          "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%8D%B4"
+        },
+        {
+          "label": "Unicode Unihan",
+          "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7374"
+        },
+        {
+          "label": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "readingEvidence": {
+        "měng": [
+          "pronunciation-note-selections"
+        ],
+        "méng": [
+          "cc-cedict"
+        ]
+      },
+      "readingRevision": {
+        "glyph": "獴",
+        "previous": "měng",
+        "reading": "měng / méng",
+        "recordedRow": [
+          "獴",
+          "měng",
+          "mongoose",
+          "16 strokes · 犬 radical",
+          "Common"
+        ],
+        "recordedSections": {},
+        "readingAudio": {
+          "méng": "cmn-syl-meng2"
+        },
+        "source": "Unicode Unihan 17.0.0 (Unicode License V3); exact-headword CC-CEDICT, MDBG/community contributors, 2026-11-24 (CC BY-SA 4.0). Additional pronunciations: pinned CC-CEDICT (MDBG), 24 November 2026 release; exact, sense-scoped pronunciation notices, adapted under CC BY-SA 4.0. Source-derived verification, not independent linguistic certification.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%8D%B4",
+        "date": "2026-12-21",
+        "approvedBy": "project-owner-requested dictionary-source augmentation"
+      },
+      "additionalInformation": {
+        "batch": "dictionary-pronunciation-notes",
+        "reviewMethod": "explicit-source-notices-with-reviewed-sense-scope",
+        "sourcesByReading": {
+          "měng": [
+            {
+              "sourceId": "pronunciation-note-selections",
+              "kind": "source-reviewed-summary",
+              "exampleGlyph": "獴",
+              "summary": "mongoose; Taiwan pr. [meng2]",
+              "references": [
+                {
+                  "label": "Unicode Unihan",
+                  "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7374"
+                },
+                {
+                  "label": "CC-CEDICT",
+                  "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%8D%B4"
+                }
+              ]
+            }
+          ],
+          "méng": [
+            {
+              "sourceId": "cc-cedict",
+              "kind": "exact-headword-or-explicit-alternate",
+              "entries": [
+                "獴 獴 [meng3] /mongoose/Taiwan pr. [meng2]/"
+              ],
+              "reviewedNoteScopes": [
+                {
+                  "entry": "獴 獴 [meng3] /mongoose/Taiwan pr. [meng2]/",
+                  "senseIndex": 1,
+                  "numbered": "meng2",
+                  "scope": "whole-headword-entry"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "readings": {
+        "měng": "mongoose; Taiwan pr. [meng2]",
+        "méng": "(Taiwan reading) mongoose"
+      },
+      "source": "Unicode Unihan 17.0.0 (Unicode License V3); exact-headword CC-CEDICT, MDBG/community contributors, 2026-11-24 (CC BY-SA 4.0). Additional pronunciations: pinned CC-CEDICT (MDBG), 24 November 2026 release; exact, sense-scoped pronunciation notices, adapted under CC BY-SA 4.0. Source-derived verification, not independent linguistic certification."
+    },
+    {
+      "glyph": "獺",
+      "id": "Characters:獺",
+      "recorded": [
+        "獺",
+        "tǎ",
+        "otter",
+        "19 strokes · 犬 radical",
+        "Traditional"
+      ],
+      "status": "distinct",
+      "note": "Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading. Owner reading priority: the explicitly sourced Taiwan reading leads this recorded Traditional character; its previous readings and meanings remain available.",
+      "ccCedictEntries": [
+        "獺 獭 [ta3] /otter/Taiwan pr. [ta4]/"
+      ],
+      "references": [
+        {
+          "label": "CC-CEDICT entry",
+          "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%8D%BA"
+        },
+        {
+          "label": "Unicode Unihan",
+          "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=737A"
+        },
+        {
+          "label": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "readingEvidence": {
+        "tǎ": [
+          "pronunciation-note-selections"
+        ],
+        "tà": [
+          "cc-cedict"
+        ]
+      },
+      "readingRevision": {
+        "glyph": "獺",
+        "previous": "tǎ",
+        "reading": "tà / tǎ",
+        "recordedRow": [
+          "獺",
+          "tǎ",
+          "otter",
+          "19 strokes · 犬 radical",
+          "Traditional"
+        ],
+        "recordedSections": {},
+        "readingAudio": {
+          "tà": "cmn-syl-ta4"
+        },
+        "source": "Unicode Unihan 17.0.0 (Unicode License V3); exact-headword CC-CEDICT, MDBG/community contributors, 2026-11-24 (CC BY-SA 4.0). Additional pronunciations: pinned CC-CEDICT (MDBG), 24 November 2026 release; exact, sense-scoped pronunciation notices, adapted under CC BY-SA 4.0. Source-derived verification, not independent linguistic certification.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%8D%BA",
+        "date": "2026-12-21",
+        "approvedBy": "project-owner-requested dictionary-source augmentation"
+      },
+      "additionalInformation": {
+        "batch": "dictionary-pronunciation-notes",
+        "reviewMethod": "explicit-source-notices-with-reviewed-sense-scope",
+        "sourcesByReading": {
+          "tǎ": [
+            {
+              "sourceId": "pronunciation-note-selections",
+              "kind": "source-reviewed-summary",
+              "exampleGlyph": "獺",
+              "summary": "otter; Taiwan pr. [ta4]",
+              "references": [
+                {
+                  "label": "Unicode Unihan",
+                  "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=737A"
+                },
+                {
+                  "label": "CC-CEDICT",
+                  "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%8D%BA"
+                }
+              ]
+            }
+          ],
+          "tà": [
+            {
+              "sourceId": "cc-cedict",
+              "kind": "exact-headword-or-explicit-alternate",
+              "entries": [
+                "獺 獭 [ta3] /otter/Taiwan pr. [ta4]/"
+              ],
+              "reviewedNoteScopes": [
+                {
+                  "entry": "獺 獭 [ta3] /otter/Taiwan pr. [ta4]/",
+                  "senseIndex": 1,
+                  "numbered": "ta4",
+                  "scope": "whole-headword-entry"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "readings": {
+        "tà": "(Taiwan reading) otter",
+        "tǎ": "otter; Taiwan pr. [ta4]"
+      },
+      "source": "Unicode Unihan 17.0.0 (Unicode License V3); exact-headword CC-CEDICT, MDBG/community contributors, 2026-11-24 (CC BY-SA 4.0). Additional pronunciations: pinned CC-CEDICT (MDBG), 24 November 2026 release; exact, sense-scoped pronunciation notices, adapted under CC BY-SA 4.0. Source-derived verification, not independent linguistic certification."
+    },
+    {
+      "glyph": "癤",
+      "id": "Characters:癤",
+      "recorded": [
+        "癤",
+        "jiē",
+        "pimple, sore, boil",
+        "18 strokes · 疒 radical",
+        "Traditional"
+      ],
+      "status": "distinct",
+      "note": "Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading. Owner reading priority: the explicitly sourced Taiwan reading leads this recorded Traditional character; its previous readings and meanings remain available.",
+      "ccCedictEntries": [
+        "癤 疖 [jie1] /pimple/sore/boil/Taiwan pr. [jie2]/"
+      ],
+      "references": [
+        {
+          "label": "CC-CEDICT entry",
+          "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%99%A4"
+        },
+        {
+          "label": "Unicode Unihan",
+          "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7664"
+        },
+        {
+          "label": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "readingEvidence": {
+        "jiē": [
+          "pronunciation-note-selections"
+        ],
+        "jié": [
+          "cc-cedict"
+        ]
+      },
+      "readingRevision": {
+        "glyph": "癤",
+        "previous": "jiē",
+        "reading": "jié / jiē",
+        "recordedRow": [
+          "癤",
+          "jiē",
+          "pimple, sore, boil",
+          "18 strokes · 疒 radical",
+          "Traditional"
+        ],
+        "recordedSections": {},
+        "readingAudio": {
+          "jié": "cmn-syl-jie2"
+        },
+        "source": "Unicode Unihan 17.0.0 (Unicode License V3); exact-headword CC-CEDICT, MDBG/community contributors, 2026-11-24 (CC BY-SA 4.0). Additional pronunciations: pinned CC-CEDICT (MDBG), 24 November 2026 release; exact, sense-scoped pronunciation notices, adapted under CC BY-SA 4.0. Source-derived verification, not independent linguistic certification.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%99%A4",
+        "date": "2026-12-21",
+        "approvedBy": "project-owner-requested dictionary-source augmentation"
+      },
+      "additionalInformation": {
+        "batch": "dictionary-pronunciation-notes",
+        "reviewMethod": "explicit-source-notices-with-reviewed-sense-scope",
+        "sourcesByReading": {
+          "jiē": [
+            {
+              "sourceId": "pronunciation-note-selections",
+              "kind": "source-reviewed-summary",
+              "exampleGlyph": "癤",
+              "summary": "pimple; sore; boil; Taiwan pr. [jie2]",
+              "references": [
+                {
+                  "label": "Unicode Unihan",
+                  "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7664"
+                },
+                {
+                  "label": "CC-CEDICT",
+                  "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%99%A4"
+                }
+              ]
+            }
+          ],
+          "jié": [
+            {
+              "sourceId": "cc-cedict",
+              "kind": "exact-headword-or-explicit-alternate",
+              "entries": [
+                "癤 疖 [jie1] /pimple/sore/boil/Taiwan pr. [jie2]/"
+              ],
+              "reviewedNoteScopes": [
+                {
+                  "entry": "癤 疖 [jie1] /pimple/sore/boil/Taiwan pr. [jie2]/",
+                  "senseIndex": 3,
+                  "numbered": "jie2",
+                  "scope": "whole-headword-entry"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "readings": {
+        "jié": "(Taiwan reading) pimple; (Taiwan reading) sore; (Taiwan reading) boil",
+        "jiē": "pimple; sore; boil; Taiwan pr. [jie2]"
+      },
+      "source": "Unicode Unihan 17.0.0 (Unicode License V3); exact-headword CC-CEDICT, MDBG/community contributors, 2026-11-24 (CC BY-SA 4.0). Additional pronunciations: pinned CC-CEDICT (MDBG), 24 November 2026 release; exact, sense-scoped pronunciation notices, adapted under CC BY-SA 4.0. Source-derived verification, not independent linguistic certification."
+    },
+    {
+      "glyph": "蕁",
+      "id": "Characters:蕁",
+      "recorded": [
+        "蕁",
+        "qián",
+        "nettle",
+        "15 strokes · 艸 radical",
+        "Traditional"
+      ],
+      "status": "distinct",
+      "note": "Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading.",
+      "ccCedictEntries": [
+        "蕁 荨 [qian2] /used in 蕁麻|荨麻[qian2 ma2]/also pr. [xun2]/"
+      ],
+      "references": [
+        {
+          "label": "CC-CEDICT entry",
+          "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%95%81"
+        },
+        {
+          "label": "Unicode Unihan",
+          "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8541"
+        },
+        {
+          "label": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "readingEvidence": {
+        "qián": [
+          "pronunciation-note-selections"
+        ],
+        "xún": [
+          "cc-cedict"
+        ]
+      },
+      "readingRevision": {
+        "glyph": "蕁",
+        "previous": "qián",
+        "reading": "qián / xún",
+        "recordedRow": [
+          "蕁",
+          "qián",
+          "nettle",
+          "15 strokes · 艸 radical",
+          "Traditional"
+        ],
+        "recordedSections": {},
+        "readingAudio": {
+          "xún": "cmn-syl-xun2"
+        },
+        "source": "Unicode Unihan 17.0.0 (Unicode License V3); exact-headword CC-CEDICT, MDBG/community contributors, 2026-11-24 (CC BY-SA 4.0). Additional pronunciations: pinned CC-CEDICT (MDBG), 24 November 2026 release; exact, sense-scoped pronunciation notices, adapted under CC BY-SA 4.0. Source-derived verification, not independent linguistic certification.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%95%81",
+        "date": "2026-12-21",
+        "approvedBy": "project-owner-requested dictionary-source augmentation"
+      },
+      "additionalInformation": {
+        "batch": "dictionary-pronunciation-notes",
+        "reviewMethod": "explicit-source-notices-with-reviewed-sense-scope",
+        "sourcesByReading": {
+          "qián": [
+            {
+              "sourceId": "pronunciation-note-selections",
+              "kind": "source-reviewed-summary",
+              "exampleGlyph": "蕁",
+              "summary": "used in 蕁麻 / 荨麻 (qián má); also pr. [xun2]",
+              "references": [
+                {
+                  "label": "Unicode Unihan",
+                  "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8541"
+                },
+                {
+                  "label": "CC-CEDICT",
+                  "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%95%81"
+                }
+              ]
+            }
+          ],
+          "xún": [
+            {
+              "sourceId": "cc-cedict",
+              "kind": "exact-headword-or-explicit-alternate",
+              "entries": [
+                "蕁 荨 [qian2] /used in 蕁麻|荨麻[qian2 ma2]/also pr. [xun2]/"
+              ],
+              "reviewedNoteScopes": [
+                {
+                  "entry": "蕁 荨 [qian2] /used in 蕁麻|荨麻[qian2 ma2]/also pr. [xun2]/",
+                  "senseIndex": 1,
+                  "numbered": "xun2",
+                  "scope": "whole-headword-entry"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "readings": {
+        "qián": "used in 蕁麻 / 荨麻 (qián má); also pr. [xun2]",
+        "xún": "(alternative reading) used in 蕁麻 / 荨麻 (qián má)"
+      },
+      "source": "Unicode Unihan 17.0.0 (Unicode License V3); exact-headword CC-CEDICT, MDBG/community contributors, 2026-11-24 (CC BY-SA 4.0). Additional pronunciations: pinned CC-CEDICT (MDBG), 24 November 2026 release; exact, sense-scoped pronunciation notices, adapted under CC BY-SA 4.0. Source-derived verification, not independent linguistic certification."
+    },
+    {
+      "glyph": "薟",
+      "id": "Characters:薟",
+      "recorded": [
+        "薟",
+        "xiān",
+        "vine",
+        "16 strokes · 艸 radical",
+        "Traditional"
+      ],
+      "status": "distinct",
+      "note": "Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading. Owner reading priority: the explicitly sourced Taiwan reading leads this recorded Traditional character; its previous readings and meanings remain available.",
+      "ccCedictEntries": [
+        "薟 莶 [lian3] /variant of 蘞|蔹[lian3]/Taiwan pr. [lian4]/",
+        "薟 莶 [xian1] /used in 豨薟|豨莶[xi1 xian1]/Taiwan pr. [lian4]/"
+      ],
+      "references": [
+        {
+          "label": "CC-CEDICT entry",
+          "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%96%9F"
+        },
+        {
+          "label": "Unicode Unihan",
+          "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=859F"
+        },
+        {
+          "label": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "readingEvidence": {
+        "xiān": [
+          "pronunciation-note-selections"
+        ],
+        "liǎn": [
+          "pronunciation-note-selections"
+        ],
+        "liàn": [
+          "cc-cedict"
+        ]
+      },
+      "readingRevision": {
+        "glyph": "薟",
+        "previous": "xiān",
+        "reading": "liàn / xiān / liǎn",
+        "recordedRow": [
+          "薟",
+          "xiān",
+          "vine",
+          "16 strokes · 艸 radical",
+          "Traditional"
+        ],
+        "recordedSections": {},
+        "readingAudio": {
+          "liàn": "cmn-syl-lian4"
+        },
+        "source": "Unicode Unihan 17.0.0 (Unicode License V3); exact-headword CC-CEDICT, MDBG/community contributors, 2026-11-24 (CC BY-SA 4.0). Additional pronunciations: pinned CC-CEDICT (MDBG), 24 November 2026 release; exact, sense-scoped pronunciation notices, adapted under CC BY-SA 4.0. Source-derived verification, not independent linguistic certification.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%96%9F",
+        "date": "2026-12-21",
+        "approvedBy": "project-owner-requested dictionary-source augmentation"
+      },
+      "additionalInformation": {
+        "batch": "dictionary-pronunciation-notes",
+        "reviewMethod": "explicit-source-notices-with-reviewed-sense-scope",
+        "sourcesByReading": {
+          "xiān": [
+            {
+              "sourceId": "pronunciation-note-selections",
+              "kind": "source-reviewed-summary",
+              "exampleGlyph": "薟",
+              "summary": "used in 豨薟 / 豨莶 (xī xiān); Taiwan pr. [lian4]",
+              "references": [
+                {
+                  "label": "Unicode Unihan",
+                  "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=859F"
+                },
+                {
+                  "label": "CC-CEDICT",
+                  "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%96%9F"
+                }
+              ]
+            }
+          ],
+          "liǎn": [
+            {
+              "sourceId": "pronunciation-note-selections",
+              "kind": "source-reviewed-summary",
+              "exampleGlyph": "薟",
+              "summary": "variant of 蘞 / 蔹 (liǎn); Taiwan pr. [lian4]",
+              "references": [
+                {
+                  "label": "Unicode Unihan",
+                  "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=859F"
+                },
+                {
+                  "label": "CC-CEDICT",
+                  "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%96%9F"
+                }
+              ]
+            }
+          ],
+          "liàn": [
+            {
+              "sourceId": "cc-cedict",
+              "kind": "exact-headword-or-explicit-alternate",
+              "entries": [
+                "薟 莶 [lian3] /variant of 蘞|蔹[lian3]/Taiwan pr. [lian4]/",
+                "薟 莶 [xian1] /used in 豨薟|豨莶[xi1 xian1]/Taiwan pr. [lian4]/"
+              ],
+              "reviewedNoteScopes": [
+                {
+                  "entry": "薟 莶 [lian3] /variant of 蘞|蔹[lian3]/Taiwan pr. [lian4]/",
+                  "senseIndex": 1,
+                  "numbered": "lian4",
+                  "scope": "whole-headword-entry"
+                },
+                {
+                  "entry": "薟 莶 [xian1] /used in 豨薟|豨莶[xi1 xian1]/Taiwan pr. [lian4]/",
+                  "senseIndex": 1,
+                  "numbered": "lian4",
+                  "scope": "whole-headword-entry"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "readings": {
+        "liàn": "(Taiwan reading) variant of 蘞 / 蔹 (liǎn); (Taiwan reading) used in 豨薟 / 豨莶 (xī xiān)",
+        "xiān": "used in 豨薟 / 豨莶 (xī xiān); Taiwan pr. [lian4]",
+        "liǎn": "variant of 蘞 / 蔹 (liǎn); Taiwan pr. [lian4]"
+      },
+      "source": "Unicode Unihan 17.0.0 (Unicode License V3); exact-headword CC-CEDICT, MDBG/community contributors, 2026-11-24 (CC BY-SA 4.0). Additional pronunciations: pinned CC-CEDICT (MDBG), 24 November 2026 release; exact, sense-scoped pronunciation notices, adapted under CC BY-SA 4.0. Source-derived verification, not independent linguistic certification."
+    },
+    {
+      "glyph": "諍",
+      "id": "Characters:諍",
+      "recorded": [
+        "諍",
+        "zhèng",
+        "to expostulate; to remonstrate",
+        "13 strokes · 言 radical",
+        "Traditional"
+      ],
+      "status": "distinct",
+      "note": "Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading. Owner reading priority: the explicitly sourced Taiwan reading leads this recorded Traditional character; its previous readings and meanings remain available.",
+      "ccCedictEntries": [
+        "諍 诤 [zheng4] /to admonish/to warn sb of their errors/to criticize frankly/Taiwan pr. [zheng1]/"
+      ],
+      "references": [
+        {
+          "label": "CC-CEDICT entry",
+          "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%AB%8D"
+        },
+        {
+          "label": "Unicode Unihan",
+          "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8ACD"
+        },
+        {
+          "label": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "readingEvidence": {
+        "zhèng": [
+          "pronunciation-note-selections"
+        ],
+        "zhēng": [
+          "cc-cedict"
+        ]
+      },
+      "readingRevision": {
+        "glyph": "諍",
+        "previous": "zhèng",
+        "reading": "zhēng / zhèng",
+        "recordedRow": [
+          "諍",
+          "zhèng",
+          "to expostulate; to remonstrate",
+          "13 strokes · 言 radical",
+          "Traditional"
+        ],
+        "recordedSections": {},
+        "readingAudio": {
+          "zhēng": "cmn-syl-zheng1"
+        },
+        "source": "Unicode Unihan 17.0.0 (Unicode License V3); exact-headword CC-CEDICT, MDBG/community contributors, 2026-11-24 (CC BY-SA 4.0). Additional pronunciations: pinned CC-CEDICT (MDBG), 24 November 2026 release; exact, sense-scoped pronunciation notices, adapted under CC BY-SA 4.0. Source-derived verification, not independent linguistic certification.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%AB%8D",
+        "date": "2026-12-21",
+        "approvedBy": "project-owner-requested dictionary-source augmentation"
+      },
+      "additionalInformation": {
+        "batch": "dictionary-pronunciation-notes",
+        "reviewMethod": "explicit-source-notices-with-reviewed-sense-scope",
+        "sourcesByReading": {
+          "zhèng": [
+            {
+              "sourceId": "pronunciation-note-selections",
+              "kind": "source-reviewed-summary",
+              "exampleGlyph": "諍",
+              "summary": "to admonish; to warn sb of their errors; to criticize frankly; Taiwan pr. [zheng1]",
+              "references": [
+                {
+                  "label": "Unicode Unihan",
+                  "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8ACD"
+                },
+                {
+                  "label": "CC-CEDICT",
+                  "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%AB%8D"
+                }
+              ]
+            }
+          ],
+          "zhēng": [
+            {
+              "sourceId": "cc-cedict",
+              "kind": "exact-headword-or-explicit-alternate",
+              "entries": [
+                "諍 诤 [zheng4] /to admonish/to warn sb of their errors/to criticize frankly/Taiwan pr. [zheng1]/"
+              ],
+              "reviewedNoteScopes": [
+                {
+                  "entry": "諍 诤 [zheng4] /to admonish/to warn sb of their errors/to criticize frankly/Taiwan pr. [zheng1]/",
+                  "senseIndex": 3,
+                  "numbered": "zheng1",
+                  "scope": "whole-headword-entry"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "readings": {
+        "zhēng": "(Taiwan reading) to admonish; (Taiwan reading) to warn sb of their errors; (Taiwan reading) to criticize frankly",
+        "zhèng": "to admonish; to warn sb of their errors; to criticize frankly; Taiwan pr. [zheng1]"
+      },
+      "source": "Unicode Unihan 17.0.0 (Unicode License V3); exact-headword CC-CEDICT, MDBG/community contributors, 2026-11-24 (CC BY-SA 4.0). Additional pronunciations: pinned CC-CEDICT (MDBG), 24 November 2026 release; exact, sense-scoped pronunciation notices, adapted under CC BY-SA 4.0. Source-derived verification, not independent linguistic certification."
+    },
+    {
+      "glyph": "諞",
+      "id": "Characters:諞",
+      "recorded": [
+        "諞",
+        "piǎn",
+        "brag, boast; quibble",
+        "16 strokes · 言 radical",
+        "Traditional"
+      ],
+      "status": "distinct",
+      "note": "Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading. Owner reading priority: the explicitly sourced Taiwan reading leads this recorded Traditional character; its previous readings and meanings remain available.",
+      "ccCedictEntries": [
+        "諞 谝 [pian3] /to brag/Taiwan pr. [pian2]/"
+      ],
+      "references": [
+        {
+          "label": "CC-CEDICT entry",
+          "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%AB%9E"
+        },
+        {
+          "label": "Unicode Unihan",
+          "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8ADE"
+        },
+        {
+          "label": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "readingEvidence": {
+        "piǎn": [
+          "pronunciation-note-selections"
+        ],
+        "pián": [
+          "cc-cedict"
+        ]
+      },
+      "readingRevision": {
+        "glyph": "諞",
+        "previous": "piǎn",
+        "reading": "pián / piǎn",
+        "recordedRow": [
+          "諞",
+          "piǎn",
+          "brag, boast; quibble",
+          "16 strokes · 言 radical",
+          "Traditional"
+        ],
+        "recordedSections": {},
+        "readingAudio": {
+          "pián": "cmn-syl-pian2"
+        },
+        "source": "Unicode Unihan 17.0.0 (Unicode License V3); exact-headword CC-CEDICT, MDBG/community contributors, 2026-11-24 (CC BY-SA 4.0). Additional pronunciations: pinned CC-CEDICT (MDBG), 24 November 2026 release; exact, sense-scoped pronunciation notices, adapted under CC BY-SA 4.0. Source-derived verification, not independent linguistic certification.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%AB%9E",
+        "date": "2026-12-21",
+        "approvedBy": "project-owner-requested dictionary-source augmentation"
+      },
+      "additionalInformation": {
+        "batch": "dictionary-pronunciation-notes",
+        "reviewMethod": "explicit-source-notices-with-reviewed-sense-scope",
+        "sourcesByReading": {
+          "piǎn": [
+            {
+              "sourceId": "pronunciation-note-selections",
+              "kind": "source-reviewed-summary",
+              "exampleGlyph": "諞",
+              "summary": "to brag; Taiwan pr. [pian2]",
+              "references": [
+                {
+                  "label": "Unicode Unihan",
+                  "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8ADE"
+                },
+                {
+                  "label": "CC-CEDICT",
+                  "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%AB%9E"
+                }
+              ]
+            }
+          ],
+          "pián": [
+            {
+              "sourceId": "cc-cedict",
+              "kind": "exact-headword-or-explicit-alternate",
+              "entries": [
+                "諞 谝 [pian3] /to brag/Taiwan pr. [pian2]/"
+              ],
+              "reviewedNoteScopes": [
+                {
+                  "entry": "諞 谝 [pian3] /to brag/Taiwan pr. [pian2]/",
+                  "senseIndex": 1,
+                  "numbered": "pian2",
+                  "scope": "whole-headword-entry"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "readings": {
+        "pián": "(Taiwan reading) to brag",
+        "piǎn": "to brag; Taiwan pr. [pian2]"
+      },
+      "source": "Unicode Unihan 17.0.0 (Unicode License V3); exact-headword CC-CEDICT, MDBG/community contributors, 2026-11-24 (CC BY-SA 4.0). Additional pronunciations: pinned CC-CEDICT (MDBG), 24 November 2026 release; exact, sense-scoped pronunciation notices, adapted under CC BY-SA 4.0. Source-derived verification, not independent linguistic certification."
+    },
+    {
+      "glyph": "釃",
+      "id": "Characters:釃",
+      "recorded": [
+        "釃",
+        "shāi",
+        "strain",
+        "26 strokes · 酉 radical",
+        "Traditional"
+      ],
+      "status": "distinct",
+      "note": "Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading. Owner reading priority: the explicitly sourced Taiwan reading leads this recorded Traditional character; its previous readings and meanings remain available.",
+      "ccCedictEntries": [
+        "釃 酾 [shi1] /(literary) to filter (wine)/to pour (wine or tea)/to dredge/also pr. [shai1]/Taiwan pr. [si1]/"
+      ],
+      "references": [
+        {
+          "label": "CC-CEDICT entry",
+          "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E9%87%83"
+        },
+        {
+          "label": "Unicode Unihan",
+          "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=91C3"
+        },
+        {
+          "label": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "readingEvidence": {
+        "shāi": [
+          "pronunciation-note-selections"
+        ],
+        "shī": [
+          "pronunciation-note-selections"
+        ],
+        "sī": [
+          "cc-cedict"
+        ]
+      },
+      "readingRevision": {
+        "glyph": "釃",
+        "previous": "shāi",
+        "reading": "sī / shāi / shī",
+        "recordedRow": [
+          "釃",
+          "shāi",
+          "strain",
+          "26 strokes · 酉 radical",
+          "Traditional"
+        ],
+        "recordedSections": {},
+        "readingAudio": {
+          "sī": "cmn-syl-si1"
+        },
+        "source": "Unicode Unihan 17.0.0 (Unicode License V3); exact-headword CC-CEDICT, MDBG/community contributors, 2026-11-24 (CC BY-SA 4.0). Additional pronunciations: pinned CC-CEDICT (MDBG), 24 November 2026 release; exact, sense-scoped pronunciation notices, adapted under CC BY-SA 4.0. Source-derived verification, not independent linguistic certification.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E9%87%83",
+        "date": "2026-12-21",
+        "approvedBy": "project-owner-requested dictionary-source augmentation"
+      },
+      "additionalInformation": {
+        "batch": "dictionary-pronunciation-notes",
+        "reviewMethod": "explicit-source-notices-with-reviewed-sense-scope",
+        "sourcesByReading": {
+          "shāi": [
+            {
+              "sourceId": "pronunciation-note-selections",
+              "kind": "source-reviewed-summary",
+              "exampleGlyph": "釃",
+              "summary": "strain",
+              "references": [
+                {
+                  "label": "Unicode Unihan",
+                  "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=91C3"
+                },
+                {
+                  "label": "CC-CEDICT",
+                  "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E9%87%83"
+                }
+              ]
+            }
+          ],
+          "shī": [
+            {
+              "sourceId": "pronunciation-note-selections",
+              "kind": "source-reviewed-summary",
+              "exampleGlyph": "釃",
+              "summary": "(literary) to filter (wine); to pour (wine or tea); to dredge; also pr. [shai1]; Taiwan pr. [si1]",
+              "references": [
+                {
+                  "label": "Unicode Unihan",
+                  "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=91C3"
+                },
+                {
+                  "label": "CC-CEDICT",
+                  "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E9%87%83"
+                }
+              ]
+            }
+          ],
+          "sī": [
+            {
+              "sourceId": "cc-cedict",
+              "kind": "exact-headword-or-explicit-alternate",
+              "entries": [
+                "釃 酾 [shi1] /(literary) to filter (wine)/to pour (wine or tea)/to dredge/also pr. [shai1]/Taiwan pr. [si1]/"
+              ],
+              "reviewedNoteScopes": [
+                {
+                  "entry": "釃 酾 [shi1] /(literary) to filter (wine)/to pour (wine or tea)/to dredge/also pr. [shai1]/Taiwan pr. [si1]/",
+                  "senseIndex": 4,
+                  "numbered": "si1",
+                  "scope": "whole-headword-entry"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "readings": {
+        "sī": "(Taiwan reading) (literary) to filter (wine); (Taiwan reading) to pour (wine or tea); (Taiwan reading) to dredge",
+        "shāi": "strain",
+        "shī": "(literary) to filter (wine); to pour (wine or tea); to dredge; also pr. [shai1]; Taiwan pr. [si1]"
+      },
+      "source": "Unicode Unihan 17.0.0 (Unicode License V3); exact-headword CC-CEDICT, MDBG/community contributors, 2026-11-24 (CC BY-SA 4.0). Additional pronunciations: pinned CC-CEDICT (MDBG), 24 November 2026 release; exact, sense-scoped pronunciation notices, adapted under CC BY-SA 4.0. Source-derived verification, not independent linguistic certification."
+    },
+    {
+      "glyph": "驁",
+      "id": "Characters:驁",
+      "recorded": [
+        "驁",
+        "ào",
+        "wild horse, mustang; wild",
+        "20 strokes · 馬 radical",
+        "Traditional"
+      ],
+      "status": "distinct",
+      "note": "Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading. Owner reading priority: the explicitly sourced Taiwan reading leads this recorded Traditional character; its previous readings and meanings remain available.",
+      "ccCedictEntries": [
+        "驁 骜 [ao4] /a noble steed (literary)/(of a horse) untamed/(fig.) (of a person) headstrong/Taiwan pr. [ao2]/"
+      ],
+      "references": [
+        {
+          "label": "CC-CEDICT entry",
+          "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E9%A9%81"
+        },
+        {
+          "label": "Unicode Unihan",
+          "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9A41"
+        },
+        {
+          "label": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "readingEvidence": {
+        "ào": [
+          "pronunciation-note-selections"
+        ],
+        "áo": [
+          "cc-cedict"
+        ]
+      },
+      "readingRevision": {
+        "glyph": "驁",
+        "previous": "ào",
+        "reading": "áo / ào",
+        "recordedRow": [
+          "驁",
+          "ào",
+          "wild horse, mustang; wild",
+          "20 strokes · 馬 radical",
+          "Traditional"
+        ],
+        "recordedSections": {},
+        "readingAudio": {
+          "áo": "cmn-syl-ao2"
+        },
+        "source": "Unicode Unihan 17.0.0 (Unicode License V3); exact-headword CC-CEDICT, MDBG/community contributors, 2026-11-24 (CC BY-SA 4.0). Additional pronunciations: pinned CC-CEDICT (MDBG), 24 November 2026 release; exact, sense-scoped pronunciation notices, adapted under CC BY-SA 4.0. Source-derived verification, not independent linguistic certification.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E9%A9%81",
+        "date": "2026-12-21",
+        "approvedBy": "project-owner-requested dictionary-source augmentation"
+      },
+      "additionalInformation": {
+        "batch": "dictionary-pronunciation-notes",
+        "reviewMethod": "explicit-source-notices-with-reviewed-sense-scope",
+        "sourcesByReading": {
+          "ào": [
+            {
+              "sourceId": "pronunciation-note-selections",
+              "kind": "source-reviewed-summary",
+              "exampleGlyph": "驁",
+              "summary": "a noble steed (literary); (of a horse) untamed; (fig.) (of a person) headstrong; Taiwan pr. [ao2]",
+              "references": [
+                {
+                  "label": "Unicode Unihan",
+                  "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9A41"
+                },
+                {
+                  "label": "CC-CEDICT",
+                  "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E9%A9%81"
+                }
+              ]
+            }
+          ],
+          "áo": [
+            {
+              "sourceId": "cc-cedict",
+              "kind": "exact-headword-or-explicit-alternate",
+              "entries": [
+                "驁 骜 [ao4] /a noble steed (literary)/(of a horse) untamed/(fig.) (of a person) headstrong/Taiwan pr. [ao2]/"
+              ],
+              "reviewedNoteScopes": [
+                {
+                  "entry": "驁 骜 [ao4] /a noble steed (literary)/(of a horse) untamed/(fig.) (of a person) headstrong/Taiwan pr. [ao2]/",
+                  "senseIndex": 3,
+                  "numbered": "ao2",
+                  "scope": "whole-headword-entry"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "readings": {
+        "áo": "(Taiwan reading) a noble steed (literary); (Taiwan reading) (of a horse) untamed; (Taiwan reading) (fig.) (of a person) headstrong",
+        "ào": "a noble steed (literary); (of a horse) untamed; (fig.) (of a person) headstrong; Taiwan pr. [ao2]"
+      },
+      "source": "Unicode Unihan 17.0.0 (Unicode License V3); exact-headword CC-CEDICT, MDBG/community contributors, 2026-11-24 (CC BY-SA 4.0). Additional pronunciations: pinned CC-CEDICT (MDBG), 24 November 2026 release; exact, sense-scoped pronunciation notices, adapted under CC BY-SA 4.0. Source-derived verification, not independent linguistic certification."
+    },
+    {
+      "glyph": "魟",
+      "id": "Characters:魟",
+      "recorded": [
+        "魟",
+        "hóng",
+        "a ray, skate",
+        "14 strokes · 魚 radical",
+        "Traditional"
+      ],
+      "status": "distinct",
+      "note": "Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading. Owner reading priority: the explicitly sourced Taiwan reading leads this recorded Traditional character; its previous readings and meanings remain available.",
+      "ccCedictEntries": [
+        "魟 𫚉 [hong2] /(bound form) ray (esp. stingray)/Taiwan pr. [hong1]/"
+      ],
+      "references": [
+        {
+          "label": "CC-CEDICT entry",
+          "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E9%AD%9F"
+        },
+        {
+          "label": "Unicode Unihan",
+          "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9B5F"
+        },
+        {
+          "label": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "readingEvidence": {
+        "hóng": [
+          "pronunciation-note-selections"
+        ],
+        "hōng": [
+          "cc-cedict"
+        ]
+      },
+      "readingRevision": {
+        "glyph": "魟",
+        "previous": "hóng",
+        "reading": "hōng / hóng",
+        "recordedRow": [
+          "魟",
+          "hóng",
+          "a ray, skate",
+          "14 strokes · 魚 radical",
+          "Traditional"
+        ],
+        "recordedSections": {},
+        "readingAudio": {
+          "hōng": "cmn-syl-hong1"
+        },
+        "source": "Unicode Unihan 17.0.0 (Unicode License V3); exact-headword CC-CEDICT, MDBG/community contributors, 2026-11-24 (CC BY-SA 4.0). Additional pronunciations: pinned CC-CEDICT (MDBG), 24 November 2026 release; exact, sense-scoped pronunciation notices, adapted under CC BY-SA 4.0. Source-derived verification, not independent linguistic certification.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E9%AD%9F",
+        "date": "2026-12-21",
+        "approvedBy": "project-owner-requested dictionary-source augmentation"
+      },
+      "additionalInformation": {
+        "batch": "dictionary-pronunciation-notes",
+        "reviewMethod": "explicit-source-notices-with-reviewed-sense-scope",
+        "sourcesByReading": {
+          "hóng": [
+            {
+              "sourceId": "pronunciation-note-selections",
+              "kind": "source-reviewed-summary",
+              "exampleGlyph": "魟",
+              "summary": "(bound form) ray (esp. stingray); Taiwan pr. [hong1]",
+              "references": [
+                {
+                  "label": "Unicode Unihan",
+                  "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9B5F"
+                },
+                {
+                  "label": "CC-CEDICT",
+                  "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E9%AD%9F"
+                }
+              ]
+            }
+          ],
+          "hōng": [
+            {
+              "sourceId": "cc-cedict",
+              "kind": "exact-headword-or-explicit-alternate",
+              "entries": [
+                "魟 𫚉 [hong2] /(bound form) ray (esp. stingray)/Taiwan pr. [hong1]/"
+              ],
+              "reviewedNoteScopes": [
+                {
+                  "entry": "魟 𫚉 [hong2] /(bound form) ray (esp. stingray)/Taiwan pr. [hong1]/",
+                  "senseIndex": 1,
+                  "numbered": "hong1",
+                  "scope": "whole-headword-entry"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "readings": {
+        "hōng": "(Taiwan reading) (bound form) ray (esp. stingray)",
+        "hóng": "(bound form) ray (esp. stingray); Taiwan pr. [hong1]"
+      },
+      "source": "Unicode Unihan 17.0.0 (Unicode License V3); exact-headword CC-CEDICT, MDBG/community contributors, 2026-11-24 (CC BY-SA 4.0). Additional pronunciations: pinned CC-CEDICT (MDBG), 24 November 2026 release; exact, sense-scoped pronunciation notices, adapted under CC BY-SA 4.0. Source-derived verification, not independent linguistic certification."
+    },
+    {
+      "glyph": "挼",
+      "id": "Characters:挼",
+      "recorded": [
+        "挼",
+        "ruá",
+        "rub, stroke with hands; crumple",
+        "10 strokes · 手 radical",
+        "Common"
+      ],
+      "status": "distinct",
+      "note": "Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading.",
+      "ccCedictEntries": [
+        "挼 挼 [rua2] /(dialect) (of paper or cloth) wrinkled; crumpled/(dialect) (of clothes) worn out/(dialect) (of a fire's intensity, one's physical condition etc) weak; feeble/(dialect) (of skill) poor; inferior/",
+        "挼 挼 [ruo2] /to rub/to crumple/Taiwan pr. [nuo2]/"
+      ],
+      "references": [
+        {
+          "label": "CC-CEDICT entry",
+          "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E6%8C%BC"
+        },
+        {
+          "label": "Unicode Unihan",
+          "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=633C"
+        },
+        {
+          "label": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "readingEvidence": {
+        "ruá": [
+          "pronunciation-note-selections"
+        ],
+        "ruó": [
+          "pronunciation-note-selections"
+        ],
+        "nuó": [
+          "cc-cedict"
+        ]
+      },
+      "readingRevision": {
+        "glyph": "挼",
+        "previous": "ruá",
+        "reading": "ruá / ruó / nuó",
+        "recordedRow": [
+          "挼",
+          "ruá",
+          "rub, stroke with hands; crumple",
+          "10 strokes · 手 radical",
+          "Common"
+        ],
+        "recordedSections": {},
+        "readingAudio": {
+          "nuó": "cmn-syl-nuo2"
+        },
+        "source": "Unicode Unihan 17.0.0 (Unicode License V3); exact-headword CC-CEDICT, MDBG/community contributors, 2026-11-24 (CC BY-SA 4.0). Additional pronunciations: pinned CC-CEDICT (MDBG), 24 November 2026 release; exact, sense-scoped pronunciation notices, adapted under CC BY-SA 4.0. Source-derived verification, not independent linguistic certification.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E6%8C%BC",
+        "date": "2026-12-21",
+        "approvedBy": "project-owner-requested dictionary-source augmentation"
+      },
+      "additionalInformation": {
+        "batch": "dictionary-pronunciation-notes",
+        "reviewMethod": "explicit-source-notices-with-reviewed-sense-scope",
+        "sourcesByReading": {
+          "ruá": [
+            {
+              "sourceId": "pronunciation-note-selections",
+              "kind": "source-reviewed-summary",
+              "exampleGlyph": "挼",
+              "summary": "(dialect) (of paper or cloth) wrinkled; crumpled; (dialect) (of clothes) worn out; (dialect) (of a fire's intensity, one's physical condition etc) weak; feeble; (dialect) (of skill) poor; inferior",
+              "references": [
+                {
+                  "label": "Unicode Unihan",
+                  "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=633C"
+                },
+                {
+                  "label": "CC-CEDICT",
+                  "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E6%8C%BC"
+                }
+              ]
+            }
+          ],
+          "ruó": [
+            {
+              "sourceId": "pronunciation-note-selections",
+              "kind": "source-reviewed-summary",
+              "exampleGlyph": "挼",
+              "summary": "to rub; to crumple; Taiwan pr. [nuo2]",
+              "references": [
+                {
+                  "label": "Unicode Unihan",
+                  "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=633C"
+                },
+                {
+                  "label": "CC-CEDICT",
+                  "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E6%8C%BC"
+                }
+              ]
+            }
+          ],
+          "nuó": [
+            {
+              "sourceId": "cc-cedict",
+              "kind": "exact-headword-or-explicit-alternate",
+              "entries": [
+                "挼 挼 [ruo2] /to rub/to crumple/Taiwan pr. [nuo2]/"
+              ],
+              "reviewedNoteScopes": [
+                {
+                  "entry": "挼 挼 [ruo2] /to rub/to crumple/Taiwan pr. [nuo2]/",
+                  "senseIndex": 2,
+                  "numbered": "nuo2",
+                  "scope": "whole-headword-entry"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "readings": {
+        "ruá": "(dialect) (of paper or cloth) wrinkled; crumpled; (dialect) (of clothes) worn out; (dialect) (of a fire's intensity, one's physical condition etc) weak; feeble; (dialect) (of skill) poor; inferior",
+        "ruó": "to rub; to crumple; Taiwan pr. [nuo2]",
+        "nuó": "(Taiwan reading) to rub; (Taiwan reading) to crumple"
+      },
+      "source": "Unicode Unihan 17.0.0 (Unicode License V3); exact-headword CC-CEDICT, MDBG/community contributors, 2026-11-24 (CC BY-SA 4.0). Additional pronunciations: pinned CC-CEDICT (MDBG), 24 November 2026 release; exact, sense-scoped pronunciation notices, adapted under CC BY-SA 4.0. Source-derived verification, not independent linguistic certification."
+    },
+    {
+      "glyph": "熥",
+      "id": "Characters:熥",
+      "recorded": [
+        "熥",
+        "tēng",
+        "heat up by steaming",
+        "14 strokes · 火 radical",
+        "Common"
+      ],
+      "status": "distinct",
+      "note": "Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading.",
+      "ccCedictEntries": [
+        "熥 熥 [teng1] /to heat up (cooked food) by baking or steaming/Taiwan pr. [tong1]/"
+      ],
+      "references": [
+        {
+          "label": "CC-CEDICT entry",
+          "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%86%A5"
+        },
+        {
+          "label": "Unicode Unihan",
+          "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=71A5"
+        },
+        {
+          "label": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "readingEvidence": {
+        "tēng": [
+          "pronunciation-note-selections"
+        ],
+        "tōng": [
+          "cc-cedict"
+        ]
+      },
+      "readingRevision": {
+        "glyph": "熥",
+        "previous": "tēng",
+        "reading": "tēng / tōng",
+        "recordedRow": [
+          "熥",
+          "tēng",
+          "heat up by steaming",
+          "14 strokes · 火 radical",
+          "Common"
+        ],
+        "recordedSections": {},
+        "readingAudio": {
+          "tōng": "cmn-syl-tong1"
+        },
+        "source": "Unicode Unihan 17.0.0 (Unicode License V3); exact-headword CC-CEDICT, MDBG/community contributors, 2026-11-24 (CC BY-SA 4.0). Additional pronunciations: pinned CC-CEDICT (MDBG), 24 November 2026 release; exact, sense-scoped pronunciation notices, adapted under CC BY-SA 4.0. Source-derived verification, not independent linguistic certification.",
+        "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%86%A5",
+        "date": "2026-12-21",
+        "approvedBy": "project-owner-requested dictionary-source augmentation"
+      },
+      "additionalInformation": {
+        "batch": "dictionary-pronunciation-notes",
+        "reviewMethod": "explicit-source-notices-with-reviewed-sense-scope",
+        "sourcesByReading": {
+          "tēng": [
+            {
+              "sourceId": "pronunciation-note-selections",
+              "kind": "source-reviewed-summary",
+              "exampleGlyph": "熥",
+              "summary": "to heat up (cooked food) by baking or steaming; Taiwan pr. [tong1]",
+              "references": [
+                {
+                  "label": "Unicode Unihan",
+                  "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=71A5"
+                },
+                {
+                  "label": "CC-CEDICT",
+                  "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%86%A5"
+                }
+              ]
+            }
+          ],
+          "tōng": [
+            {
+              "sourceId": "cc-cedict",
+              "kind": "exact-headword-or-explicit-alternate",
+              "entries": [
+                "熥 熥 [teng1] /to heat up (cooked food) by baking or steaming/Taiwan pr. [tong1]/"
+              ],
+              "reviewedNoteScopes": [
+                {
+                  "entry": "熥 熥 [teng1] /to heat up (cooked food) by baking or steaming/Taiwan pr. [tong1]/",
+                  "senseIndex": 1,
+                  "numbered": "tong1",
+                  "scope": "whole-headword-entry"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "readings": {
+        "tēng": "to heat up (cooked food) by baking or steaming; Taiwan pr. [tong1]",
+        "tōng": "(Taiwan reading) to heat up (cooked food) by baking or steaming"
+      },
+      "source": "Unicode Unihan 17.0.0 (Unicode License V3); exact-headword CC-CEDICT, MDBG/community contributors, 2026-11-24 (CC BY-SA 4.0). Additional pronunciations: pinned CC-CEDICT (MDBG), 24 November 2026 release; exact, sense-scoped pronunciation notices, adapted under CC BY-SA 4.0. Source-derived verification, not independent linguistic certification."
     }
   ]
 }

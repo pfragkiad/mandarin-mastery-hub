@@ -5,6 +5,15 @@ entry in the cumulative added-pronunciation audit. The coverage denominator is
 3,260 reading/translation records across 1,486 glyphs. Pending records remain
 explicitly pending; a syntactic grouping heuristic is not an editorial review.
 
+Later source-backed pronunciation additions remain pending in this semantic
+review. The current inventory has 3,292 reading records: the same 3,260 reviewed
+decisions and 32 pending records, including the 13 newly added pronunciations.
+Their dictionary source checks do not certify new semantic partitions. Appending
+the 13 cases to the pronunciation-note source container refreshed only four
+existing evidence-container hashes; every earlier selection, example summary,
+English, reference and partition was checked unchanged. The old/new hashes and
+scope of that refresh remain in `review.json.sourceContainerRefreshes`.
+
 | File | Purpose | Consumer / generator |
 | --- | --- | --- |
 | `editorial-guidelines.txt` | Exact bytes of the latest owner attachment. | Fingerprint checked by the compiler. |

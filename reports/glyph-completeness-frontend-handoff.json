@@ -16,7 +16,7 @@
   },
   "scope": "Full scans of all stored Characters and Components and all browsable Characters; complete inventories below contain every affected exact record. Same glyphs in different sections keep separate IDs.",
   "inputs": {
-    "public/data/catalog.json": "7252d88fd4e6224568451f51bd529e6dde81bb84c4ed17cd20fd452ba61434fe",
+    "public/data/catalog.json": "c50e9d0215bd31db4710f0caedb49792681ef6d1ce418176bbeb2863a7be516e",
     "public/data/characters.json": "7c9410c36a0619f9a9634ced9b1dee579f16153979f6669ee457f861a7606ffb",
     "public/data/components.json": "6c90c52f84f7bf76965e467a6a5ee3783a007b62b0dcb120a31af4f372366b4a",
     "public/data/radicals.json": "9c4dde1e3561d968b051c5500b95ccf824a6c1774ba6a19d555c38d5fc43987a",
@@ -31,7 +31,7 @@
     "src/lib/component-presentation-review.ts": "f610b1a2707684295dc0f2de8e64564cfb0393dff9a3129073dc5d931d99eeca",
     "src/lib/radical-context.ts": "5e6493ffc0b3075b6fb558931ff522f8c88aea6d2dacebdb2c84c88ac48bb4f5",
     "scripts/import-component-presentation.mjs": "1ccecc0b92361aa71804290d7b3e09932aa7ef8f06101ec5cb11eaed20fc2d68",
-    "src/lib/catalog-store.ts": "ef262561dca452a3342c50b9797a95459d123e0ab12f1907e2d1cfd51ad583e8",
+    "src/lib/catalog-store.ts": "09131ad7330245f4f07473a8c624a3e1fbccf35fbfb441730458364610413b04",
     "src/lib/character-library.ts": "52149d6936e254351ab2444d47ac37963bde588b7e454d55b32f2b8dbb262b6a",
     "src/lib/glyph-presentation.ts": "695b8362c930ade48c0b800ba30e2b1b34f273842005ba7ac507f5ede7d3394c",
     "src/lib/radical-identities.ts": "faafcec257ecf64cccf6fb51b055ad4a189064b3fe4bbed65290f5326d281fe3",

@@ -85,6 +85,20 @@ def note_senses(selection):
     return qualifier, cleaned
 
 
+def prioritize_readings(row, meanings, additions, priority):
+    """Apply an explicit owner choice only with exact Traditional/Taiwan evidence."""
+    if not priority:
+        return meanings
+    require(len(row) > 4 and row[4] == priority['recordedScript'] == 'Traditional' and
+            priority['policy'] == 'taiwan-primary-for-recorded-traditional',
+            'Taiwan primary priority requires recorded Traditional metadata')
+    reading = priority['primary']
+    require(reading in additions and additions[reading]['scopes'] and all(note_senses(scope)[0] == 'Taiwan reading'
+                                       for scope in additions[reading]['scopes']),
+            'Taiwan primary priority requires exact Taiwan pronunciation notices')
+    return {reading: meanings[reading], **{key: value for key, value in meanings.items() if key != reading}}
+
+
 def build(root=ROOT):
     input_dir = root / 'importer/data/character-readings'
     plan_raw = (input_dir / PLAN.name).read_bytes()
@@ -157,11 +171,14 @@ def build(root=ROOT):
             extra_source = {'sourceId': 'cc-cedict', 'kind': 'exact-headword-or-explicit-alternate',
                             'entries': list(dict.fromkeys(addition['entries'])), 'reviewedNoteScopes': addition['scopes']}
             individual[reading] = individual.get(reading, []) + [extra_source] if reading in existing_readings else [extra_source]
+        meanings = prioritize_readings(row, meanings, additions, selected.get('readingPriority'))
         url = 'https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=' + quote(glyph)
         attribution = ((previous_record['source'] + ' ') if previous_record else
                        'Original imported reading and meaning retained without independent re-verification. ')
         attribution += 'Additional pronunciations: pinned CC-CEDICT (MDBG), 24 November 2026 release; exact, sense-scoped pronunciation notices, adapted under CC BY-SA 4.0. Source-derived verification, not independent linguistic certification.'
         note = ' '.join(filter(None, [item.get('note'), 'Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading.']))
+        if selected.get('readingPriority'):
+            note += ' Owner reading priority: the explicitly sourced Taiwan reading leads this recorded Traditional character; its previous readings and meanings remain available.'
         siblings = selected['recordedSections']
         require(siblings == {kind: next(value for value in section if value[0] == glyph)
                              for kind, section in rows.items() if kind != 'characters' and

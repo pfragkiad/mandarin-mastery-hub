@@ -1,5 +1,14 @@
 # Preserved supplementary reading evidence
 
+`unihan-17-character-readings.json` preserves exact `kMandarin` and
+`kHanyuPinyin` source lines/locators for the current raw Characters scope from
+checksum-pinned Unicode 17.0.0. The archive/member and scope hashes are retained;
+the parent manifest pins this subset's bytes. `audit-missing-pronunciations.py`
+compares it with actual hydrated readings, separating recommended-pronunciation
+disagreements, detailed historical/regional candidates and neutral sounds needing
+their own meanings/context. These are source reading lists, not ready-made
+reading-to-meaning mappings or automatic pronunciation corrections.
+
 `<lowercase-codepoint>.html.gz` stores the exact downloaded Han Dian HTML bytes in
 lossless gzip form; `unicode-2019.pdf` is the unmodified Unicode-hosted dictionary
 excerpt document on 叚 and 氾 (and 剋), and `unicode-2023.pdf` records the 伲

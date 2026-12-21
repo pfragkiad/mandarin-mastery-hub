@@ -14,7 +14,7 @@
   },
   "review": {
     "path": "importer/data/character-readings/pronunciation-note-selections.json",
-    "sha256": "94bd342a03d4d34f4c553f69c085758c700d36659913c630bf0d4f8adc429fab"
+    "sha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7"
   },
   "summary": {
     "reviewedNotices": 141,
@@ -22,7 +22,7 @@
     "sharedSourceCorroborations": 1,
     "appliedNoticeScopes": 114,
     "correctedReadingEntries": 110,
-    "remainingCandidates": 0
+    "remainingCandidates": 1
   },
   "corrections": [
     {
@@ -10671,5 +10671,12 @@
       "currentMeaning": "(Guoyu reading) illness; an old grievance or feud; also, in the basic entry, to defecate (same as 屙)"
     }
   ],
-  "remainingCandidates": []
+  "remainingCandidates": [
+    {
+      "glyph": "釃",
+      "targetReading": "shāi",
+      "sourceLine": "釃 酾 [shi1] /(literary) to filter (wine)/to pour (wine or tea)/to dredge/also pr. [shai1]/Taiwan pr. [si1]/",
+      "noticeIndex": 3
+    }
+  ]
 }

@@ -1,0 +1,374 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-21",
+  "selectionSha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7",
+  "policy": "For this owner-approved 13-case batch, Taiwan readings are secondary on Common/Simplified forms; exact Taiwan readings lead recorded Traditional forms. Unqualified alternatives retain source ordering. Raw tuples and prior readings/meanings stay unchanged.",
+  "cases": [
+    {
+      "glyph": "俵",
+      "recordedRow": [
+        "俵",
+        "biào",
+        "divide, distribute",
+        "10 strokes · 人 radical",
+        "Common"
+      ],
+      "previousReadings": [
+        "biào"
+      ],
+      "addedReadings": [
+        "biǎo"
+      ],
+      "readingPriority": null,
+      "notes": [
+        {
+          "entry": "俵 俵 [biao4] /(literary) to distribute/Taiwan pr. [biao3]/",
+          "senseIndex": 1,
+          "numbered": "biao3",
+          "scope": "whole-headword-entry"
+        }
+      ]
+    },
+    {
+      "glyph": "獴",
+      "recordedRow": [
+        "獴",
+        "měng",
+        "mongoose",
+        "16 strokes · 犬 radical",
+        "Common"
+      ],
+      "previousReadings": [
+        "měng"
+      ],
+      "addedReadings": [
+        "méng"
+      ],
+      "readingPriority": null,
+      "notes": [
+        {
+          "entry": "獴 獴 [meng3] /mongoose/Taiwan pr. [meng2]/",
+          "senseIndex": 1,
+          "numbered": "meng2",
+          "scope": "whole-headword-entry"
+        }
+      ]
+    },
+    {
+      "glyph": "獺",
+      "recordedRow": [
+        "獺",
+        "tǎ",
+        "otter",
+        "19 strokes · 犬 radical",
+        "Traditional"
+      ],
+      "previousReadings": [
+        "tǎ"
+      ],
+      "addedReadings": [
+        "tà"
+      ],
+      "readingPriority": {
+        "policy": "taiwan-primary-for-recorded-traditional",
+        "recordedScript": "Traditional",
+        "primary": "tà"
+      },
+      "notes": [
+        {
+          "entry": "獺 獭 [ta3] /otter/Taiwan pr. [ta4]/",
+          "senseIndex": 1,
+          "numbered": "ta4",
+          "scope": "whole-headword-entry"
+        }
+      ]
+    },
+    {
+      "glyph": "癤",
+      "recordedRow": [
+        "癤",
+        "jiē",
+        "pimple, sore, boil",
+        "18 strokes · 疒 radical",
+        "Traditional"
+      ],
+      "previousReadings": [
+        "jiē"
+      ],
+      "addedReadings": [
+        "jié"
+      ],
+      "readingPriority": {
+        "policy": "taiwan-primary-for-recorded-traditional",
+        "recordedScript": "Traditional",
+        "primary": "jié"
+      },
+      "notes": [
+        {
+          "entry": "癤 疖 [jie1] /pimple/sore/boil/Taiwan pr. [jie2]/",
+          "senseIndex": 3,
+          "numbered": "jie2",
+          "scope": "whole-headword-entry"
+        }
+      ]
+    },
+    {
+      "glyph": "蕁",
+      "recordedRow": [
+        "蕁",
+        "qián",
+        "nettle",
+        "15 strokes · 艸 radical",
+        "Traditional"
+      ],
+      "previousReadings": [
+        "qián"
+      ],
+      "addedReadings": [
+        "xún"
+      ],
+      "readingPriority": null,
+      "notes": [
+        {
+          "entry": "蕁 荨 [qian2] /used in 蕁麻|荨麻[qian2 ma2]/also pr. [xun2]/",
+          "senseIndex": 1,
+          "numbered": "xun2",
+          "scope": "whole-headword-entry"
+        }
+      ]
+    },
+    {
+      "glyph": "薟",
+      "recordedRow": [
+        "薟",
+        "xiān",
+        "vine",
+        "16 strokes · 艸 radical",
+        "Traditional"
+      ],
+      "previousReadings": [
+        "xiān",
+        "liǎn"
+      ],
+      "addedReadings": [
+        "liàn"
+      ],
+      "readingPriority": {
+        "policy": "taiwan-primary-for-recorded-traditional",
+        "recordedScript": "Traditional",
+        "primary": "liàn"
+      },
+      "notes": [
+        {
+          "entry": "薟 莶 [lian3] /variant of 蘞|蔹[lian3]/Taiwan pr. [lian4]/",
+          "senseIndex": 1,
+          "numbered": "lian4",
+          "scope": "whole-headword-entry"
+        },
+        {
+          "entry": "薟 莶 [xian1] /used in 豨薟|豨莶[xi1 xian1]/Taiwan pr. [lian4]/",
+          "senseIndex": 1,
+          "numbered": "lian4",
+          "scope": "whole-headword-entry"
+        }
+      ]
+    },
+    {
+      "glyph": "諍",
+      "recordedRow": [
+        "諍",
+        "zhèng",
+        "to expostulate; to remonstrate",
+        "13 strokes · 言 radical",
+        "Traditional"
+      ],
+      "previousReadings": [
+        "zhèng"
+      ],
+      "addedReadings": [
+        "zhēng"
+      ],
+      "readingPriority": {
+        "policy": "taiwan-primary-for-recorded-traditional",
+        "recordedScript": "Traditional",
+        "primary": "zhēng"
+      },
+      "notes": [
+        {
+          "entry": "諍 诤 [zheng4] /to admonish/to warn sb of their errors/to criticize frankly/Taiwan pr. [zheng1]/",
+          "senseIndex": 3,
+          "numbered": "zheng1",
+          "scope": "whole-headword-entry"
+        }
+      ]
+    },
+    {
+      "glyph": "諞",
+      "recordedRow": [
+        "諞",
+        "piǎn",
+        "brag, boast; quibble",
+        "16 strokes · 言 radical",
+        "Traditional"
+      ],
+      "previousReadings": [
+        "piǎn"
+      ],
+      "addedReadings": [
+        "pián"
+      ],
+      "readingPriority": {
+        "policy": "taiwan-primary-for-recorded-traditional",
+        "recordedScript": "Traditional",
+        "primary": "pián"
+      },
+      "notes": [
+        {
+          "entry": "諞 谝 [pian3] /to brag/Taiwan pr. [pian2]/",
+          "senseIndex": 1,
+          "numbered": "pian2",
+          "scope": "whole-headword-entry"
+        }
+      ]
+    },
+    {
+      "glyph": "釃",
+      "recordedRow": [
+        "釃",
+        "shāi",
+        "strain",
+        "26 strokes · 酉 radical",
+        "Traditional"
+      ],
+      "previousReadings": [
+        "shāi",
+        "shī"
+      ],
+      "addedReadings": [
+        "sī"
+      ],
+      "readingPriority": {
+        "policy": "taiwan-primary-for-recorded-traditional",
+        "recordedScript": "Traditional",
+        "primary": "sī"
+      },
+      "notes": [
+        {
+          "entry": "釃 酾 [shi1] /(literary) to filter (wine)/to pour (wine or tea)/to dredge/also pr. [shai1]/Taiwan pr. [si1]/",
+          "senseIndex": 4,
+          "numbered": "si1",
+          "scope": "whole-headword-entry"
+        }
+      ]
+    },
+    {
+      "glyph": "驁",
+      "recordedRow": [
+        "驁",
+        "ào",
+        "wild horse, mustang; wild",
+        "20 strokes · 馬 radical",
+        "Traditional"
+      ],
+      "previousReadings": [
+        "ào"
+      ],
+      "addedReadings": [
+        "áo"
+      ],
+      "readingPriority": {
+        "policy": "taiwan-primary-for-recorded-traditional",
+        "recordedScript": "Traditional",
+        "primary": "áo"
+      },
+      "notes": [
+        {
+          "entry": "驁 骜 [ao4] /a noble steed (literary)/(of a horse) untamed/(fig.) (of a person) headstrong/Taiwan pr. [ao2]/",
+          "senseIndex": 3,
+          "numbered": "ao2",
+          "scope": "whole-headword-entry"
+        }
+      ]
+    },
+    {
+      "glyph": "魟",
+      "recordedRow": [
+        "魟",
+        "hóng",
+        "a ray, skate",
+        "14 strokes · 魚 radical",
+        "Traditional"
+      ],
+      "previousReadings": [
+        "hóng"
+      ],
+      "addedReadings": [
+        "hōng"
+      ],
+      "readingPriority": {
+        "policy": "taiwan-primary-for-recorded-traditional",
+        "recordedScript": "Traditional",
+        "primary": "hōng"
+      },
+      "notes": [
+        {
+          "entry": "魟 𫚉 [hong2] /(bound form) ray (esp. stingray)/Taiwan pr. [hong1]/",
+          "senseIndex": 1,
+          "numbered": "hong1",
+          "scope": "whole-headword-entry"
+        }
+      ]
+    },
+    {
+      "glyph": "挼",
+      "recordedRow": [
+        "挼",
+        "ruá",
+        "rub, stroke with hands; crumple",
+        "10 strokes · 手 radical",
+        "Common"
+      ],
+      "previousReadings": [
+        "ruá",
+        "ruó"
+      ],
+      "addedReadings": [
+        "nuó"
+      ],
+      "readingPriority": null,
+      "notes": [
+        {
+          "entry": "挼 挼 [ruo2] /to rub/to crumple/Taiwan pr. [nuo2]/",
+          "senseIndex": 2,
+          "numbered": "nuo2",
+          "scope": "whole-headword-entry"
+        }
+      ]
+    },
+    {
+      "glyph": "熥",
+      "recordedRow": [
+        "熥",
+        "tēng",
+        "heat up by steaming",
+        "14 strokes · 火 radical",
+        "Common"
+      ],
+      "previousReadings": [
+        "tēng"
+      ],
+      "addedReadings": [
+        "tōng"
+      ],
+      "readingPriority": null,
+      "notes": [
+        {
+          "entry": "熥 熥 [teng1] /to heat up (cooked food) by baking or steaming/Taiwan pr. [tong1]/",
+          "senseIndex": 1,
+          "numbered": "tong1",
+          "scope": "whole-headword-entry"
+        }
+      ]
+    }
+  ]
+}

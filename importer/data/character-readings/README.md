@@ -1,5 +1,27 @@
 # Character reading and meaning sources
 
+The owner's [post-expansion selection](post-expansion-selection.json) applies 13
+explicit CC-CEDICT pronunciation notes missed by the newer character imports.
+All earlier readings and meanings remain exact. Taiwan readings lead eight
+records explicitly classified Traditional; they remain secondary on Common forms.
+蕁's xún is an unqualified alternative, so its original primary stays first.
+Each priority choice is bound to the exact original script field and Taiwan note
+in `pronunciation-note-selections.json`; this is not a shape-based script rule.
+An exact `readingRevisions` overlay takes precedence over a character addition's
+initial reading order while its complete original tuple matches.
+
+The broader [missing-pronunciation audit](../../../reports/missing-pronunciation-corrections.md)
+keeps Unicode candidates separate from these approved additions. The preserved
+[Unihan 17 subset](sources/unihan-17-character-readings.json) holds exact
+`kMandarin` / `kHanyuPinyin` lines for the current raw Characters scope, with
+original archive/member checksums and line numbers. It supplies evidence for
+`scripts/audit-missing-pronunciations.py`, not runtime translations or guessed
+meanings. Eleven empty neutral sounds have transcription candidates pending
+reading-specific sense/context review; they are not imported by this pass.
+
+After the shared reading and Pinyin coverage exports, generate/check this audit
+with `python scripts/audit-missing-pronunciations.py --write` / `--check`.
+
 The later [Pinyin coverage review](../pinyin-character-coverage/README.md) adds
 compound/historical hà to 哈 and compound-bound rāng to 嚷 from exact Han Dian
 character entries. Original rows and the earlier 哈 meanings remain preserved;

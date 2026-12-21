@@ -39,7 +39,7 @@ export async function buildCoverage() {
   const before = new Set(plan.missingBefore.map(s => s.id));
   const resolved = sounds.filter(s => before.has(s.id) && s.characters.length);
   const missing = sounds.filter(s => !s.characters.length).map(s => ({ ...s,
-    reason: s.tone === 5 ? 'No separately sourced character reading; contextual neutral word tones are not lexical evidence.'
+    reason: s.tone === 5 ? 'Not recorded as a character reading in the current catalogue. Independent character-reading and sense/context evidence must be reviewed; word pronunciation alone is insufficient.'
       : 'No exact character reading established in pinned CC-CEDICT/Unihan or supplementary dictionary research.' }));
   const report = { schemaVersion: 1,
     method: 'All selectable Characters, all scripts, shared rowSearchText exact recorded readings; no word splitting, script normalization or pronunciation inference.',
@@ -52,7 +52,7 @@ export async function buildCoverage() {
     '| Sound | Exact character examples |', '| --- | --- |',
     ...resolved.map(s => `| ${s.id} | ${s.characters.map(c => `${c.glyph} ${c.reading}`).join(', ')} |`), '',
     `**${report.summary.emptyToned}** tone 1–4 gap remains: ${missing.filter(s => s.tone !== 5).map(s => s.id).join(', ')}. No supported gáng character was found; the imported inventory is preserved rather than silently corrected.`, '',
-    `**${report.summary.emptyNeutral}** neutral-tone entries remain without independently recorded character readings. Many originate in word contexts. A neutral pronunciation inside a compound does not establish an independent character reading, so none was manufactured. The JSON lists every remaining sound.`, '',
+    `**${report.summary.emptyNeutral}** neutral-tone entries remain without character examples in the catalogue. Many originate in word contexts; independent character-reading and sense/context evidence must be reviewed before import. The broader [missing-pronunciation audit](missing-pronunciation-corrections.md) records Unihan candidates separately. The JSON lists every remaining sound.`, '',
     '齉 is recorded as nàng, 36 strokes, dictionary radical 鼻 #209, with its own sourced English. Its exact Sound chart recording is reused with source/speaker/license. New records have no supplied writing geometry; none is inferred.', '',
     'Rare-glyph font coverage is recorded for the existing Kai, Serif and Sans styles. A small original-WenKai web subset fills Kai gaps, while the two Noto styles reuse recorded Google text subsets. Exact unicode ranges load these fonts only when needed; no font outlines become handwriting geometry.', '',
     'All previous character tuples/order, existing dictionary reviews (except the explicitly extended 哈 review), source trees, radical identities and corpus measurements remain preserved. The 哈 hà and 嚷 rāng additions retain explicit compound/historical restrictions from their exact Han Dian character entries. No word readings were split into new character readings.', '',

@@ -13,6 +13,23 @@ spec.loader.exec_module(module)
 
 
 class PronunciationNoteTests(unittest.TestCase):
+    def test_explicit_taiwan_priority_uses_recorded_script_and_retains_every_meaning(self):
+        scope = {'entry': '獺 獭 [ta3] /otter/Taiwan pr. [ta4]/', 'senseIndex': 1,
+                 'numbered': 'ta4', 'scope': 'whole-headword-entry'}
+        meanings = {'tǎ': 'original otter meaning', 'tà': '(Taiwan reading) otter'}
+        additions = {'tà': {'scopes': [scope]}}
+        priority = {'recordedScript': 'Traditional', 'policy': 'taiwan-primary-for-recorded-traditional', 'primary': 'tà'}
+        result = module.prioritize_readings(['獺', 'tǎ', '', '', 'Traditional'], meanings, additions, priority)
+        self.assertEqual(list(result), ['tà', 'tǎ'])
+        self.assertEqual(dict(result), meanings)
+        self.assertEqual(list(meanings), ['tǎ', 'tà'])
+        self.assertEqual(list(module.prioritize_readings(['獭', 'tǎ', '', '', 'Simplified'], meanings, additions, None)), ['tǎ', 'tà'])
+        with self.assertRaisesRegex(ValueError, 'recorded Traditional'):
+            module.prioritize_readings(['獭', 'tǎ', '', '', 'Simplified'], meanings, additions, priority)
+        alternative = {**scope, 'entry': '獺 獭 [ta3] /otter/also pr. [ta4]/'}
+        with self.assertRaisesRegex(ValueError, 'exact Taiwan'):
+            module.prioritize_readings(['獺', 'tǎ', '', '', 'Traditional'], meanings, {'tà': {'scopes': [alternative]}}, priority)
+
     def test_whole_entry_note_keeps_its_own_headword_meanings(self):
         value = {'entry': '甲 甲 [jia3] /first sense/used in 例[li4]/Taiwan pr. [jia4]/',
                  'senseIndex': 2, 'numbered': 'jia4', 'scope': 'whole-headword-entry'}

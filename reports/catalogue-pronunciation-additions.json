@@ -47,10 +47,11 @@
     },
     "pronunciation-note-selections": {
       "path": "importer/data/character-readings/pronunciation-note-selections.json",
-      "sha256": "94bd342a03d4d34f4c553f69c085758c700d36659913c630bf0d4f8adc429fab",
+      "sha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7",
       "format": "exact-source-notices-sense-scope-selections-and-preserved-prior-reviews",
       "acquired": "2026-12-13",
-      "note": "CC-CEDICT notice selection and original review snapshots; not an independent primary dictionary. Current headword meanings are not indiscriminately assigned to every alternate reading."
+      "note": "CC-CEDICT notice selection and original review snapshots; not an independent primary dictionary. Current headword meanings are not indiscriminately assigned to every alternate reading.",
+      "sourceBytes": 2575681
     },
     "regional-historical-review": {
       "path": "importer/data/character-readings/sources/regional-and-historical-reading-review.json",
@@ -74,8 +75,8 @@
       "note": "Retention is not independent linguistic verification and cannot authorize new readings or senses."
     }
   },
-  "entriesWithAdditionalInformation": 1487,
-  "additionalPronunciations": 1759,
+  "entriesWithAdditionalInformation": 1500,
+  "additionalPronunciations": 1775,
   "entries": [
     {
       "glyph": "了",
@@ -1062,7 +1063,7 @@
               }
             ],
             "sourceFile": "importer/data/character-readings/pronunciation-note-selections.json",
-            "sourceSha256": "94bd342a03d4d34f4c553f69c085758c700d36659913c630bf0d4f8adc429fab"
+            "sourceSha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7"
           }
         ],
         "cù": [
@@ -1078,7 +1079,7 @@
               }
             ],
             "sourceFile": "importer/data/character-readings/pronunciation-note-selections.json",
-            "sourceSha256": "94bd342a03d4d34f4c553f69c085758c700d36659913c630bf0d4f8adc429fab"
+            "sourceSha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7"
           }
         ],
         "zú": [
@@ -1259,7 +1260,7 @@
               }
             ],
             "sourceFile": "importer/data/character-readings/pronunciation-note-selections.json",
-            "sourceSha256": "94bd342a03d4d34f4c553f69c085758c700d36659913c630bf0d4f8adc429fab"
+            "sourceSha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7"
           }
         ],
         "guì": [
@@ -1275,7 +1276,7 @@
               }
             ],
             "sourceFile": "importer/data/character-readings/pronunciation-note-selections.json",
-            "sourceSha256": "94bd342a03d4d34f4c553f69c085758c700d36659913c630bf0d4f8adc429fab"
+            "sourceSha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7"
           }
         ],
         "jué": [
@@ -127957,6 +127958,1291 @@
       "sourceLicenses": [],
       "exactReadingAudioBindings": {
         "rāng": "cmn-syl-rang1"
+      },
+      "historicalMaterial": "Existing Howell/Shuowen text, source identities and historical sections are preserved. Historical dictionary senses are qualified in their own reading-specific glosses and notes.",
+      "runtimeFormat": "catalog.readingMeanings plus exact-row catalog.readingRevisions"
+    },
+    {
+      "glyph": "俵",
+      "recordIds": [
+        "Characters:俵"
+      ],
+      "originalRows": {
+        "Characters:俵": [
+          "俵",
+          "biào",
+          "divide, distribute",
+          "10 strokes · 人 radical",
+          "Common"
+        ]
+      },
+      "reviewMethod": "explicit-source-notices-with-reviewed-sense-scope",
+      "displayPinyin": "biào / biǎo",
+      "additionalReadings": [
+        "biǎo"
+      ],
+      "additionalReadingsByRecord": {
+        "Characters:俵": [
+          "biǎo"
+        ]
+      },
+      "meaningsByReading": {
+        "biào": "(literary) to distribute; Taiwan pr. [biao3]",
+        "biǎo": "(Taiwan reading) (literary) to distribute"
+      },
+      "qualification": "Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading.",
+      "sourcesByReading": {
+        "biào": [
+          {
+            "sourceId": "pronunciation-note-selections",
+            "kind": "source-reviewed-summary",
+            "exampleGlyph": "俵",
+            "summary": "(literary) to distribute; Taiwan pr. [biao3]",
+            "references": [
+              {
+                "label": "Unicode Unihan",
+                "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4FF5"
+              },
+              {
+                "label": "CC-CEDICT",
+                "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E4%BF%B5"
+              }
+            ],
+            "sourceFile": "importer/data/character-readings/pronunciation-note-selections.json",
+            "sourceSha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7"
+          }
+        ],
+        "biǎo": [
+          {
+            "sourceId": "cc-cedict",
+            "kind": "exact-headword-or-explicit-alternate",
+            "entries": [
+              "俵 俵 [biao4] /(literary) to distribute/Taiwan pr. [biao3]/"
+            ],
+            "reviewedNoteScopes": [
+              {
+                "entry": "俵 俵 [biao4] /(literary) to distribute/Taiwan pr. [biao3]/",
+                "senseIndex": 1,
+                "numbered": "biao3",
+                "scope": "whole-headword-entry"
+              }
+            ],
+            "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+            "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+            "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E4%BF%B5"
+          }
+        ]
+      },
+      "sourceLinksShownInApp": [
+        {
+          "label": "CC-CEDICT entry",
+          "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E4%BF%B5"
+        },
+        {
+          "label": "Unicode Unihan",
+          "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=4FF5"
+        }
+      ],
+      "sourceLicenses": [
+        {
+          "label": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "exactReadingAudioBindings": {
+        "biǎo": "cmn-syl-biao3"
+      },
+      "historicalMaterial": "Existing Howell/Shuowen text, source identities and historical sections are preserved. Historical dictionary senses are qualified in their own reading-specific glosses and notes.",
+      "runtimeFormat": "catalog.readingMeanings plus exact-row catalog.readingRevisions"
+    },
+    {
+      "glyph": "獴",
+      "recordIds": [
+        "Characters:獴"
+      ],
+      "originalRows": {
+        "Characters:獴": [
+          "獴",
+          "měng",
+          "mongoose",
+          "16 strokes · 犬 radical",
+          "Common"
+        ]
+      },
+      "reviewMethod": "explicit-source-notices-with-reviewed-sense-scope",
+      "displayPinyin": "měng / méng",
+      "additionalReadings": [
+        "méng"
+      ],
+      "additionalReadingsByRecord": {
+        "Characters:獴": [
+          "méng"
+        ]
+      },
+      "meaningsByReading": {
+        "měng": "mongoose; Taiwan pr. [meng2]",
+        "méng": "(Taiwan reading) mongoose"
+      },
+      "qualification": "Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading.",
+      "sourcesByReading": {
+        "měng": [
+          {
+            "sourceId": "pronunciation-note-selections",
+            "kind": "source-reviewed-summary",
+            "exampleGlyph": "獴",
+            "summary": "mongoose; Taiwan pr. [meng2]",
+            "references": [
+              {
+                "label": "Unicode Unihan",
+                "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7374"
+              },
+              {
+                "label": "CC-CEDICT",
+                "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%8D%B4"
+              }
+            ],
+            "sourceFile": "importer/data/character-readings/pronunciation-note-selections.json",
+            "sourceSha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7"
+          }
+        ],
+        "méng": [
+          {
+            "sourceId": "cc-cedict",
+            "kind": "exact-headword-or-explicit-alternate",
+            "entries": [
+              "獴 獴 [meng3] /mongoose/Taiwan pr. [meng2]/"
+            ],
+            "reviewedNoteScopes": [
+              {
+                "entry": "獴 獴 [meng3] /mongoose/Taiwan pr. [meng2]/",
+                "senseIndex": 1,
+                "numbered": "meng2",
+                "scope": "whole-headword-entry"
+              }
+            ],
+            "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+            "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+            "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%8D%B4"
+          }
+        ]
+      },
+      "sourceLinksShownInApp": [
+        {
+          "label": "CC-CEDICT entry",
+          "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%8D%B4"
+        },
+        {
+          "label": "Unicode Unihan",
+          "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7374"
+        }
+      ],
+      "sourceLicenses": [
+        {
+          "label": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "exactReadingAudioBindings": {
+        "méng": "cmn-syl-meng2"
+      },
+      "historicalMaterial": "Existing Howell/Shuowen text, source identities and historical sections are preserved. Historical dictionary senses are qualified in their own reading-specific glosses and notes.",
+      "runtimeFormat": "catalog.readingMeanings plus exact-row catalog.readingRevisions"
+    },
+    {
+      "glyph": "獺",
+      "recordIds": [
+        "Characters:獺"
+      ],
+      "originalRows": {
+        "Characters:獺": [
+          "獺",
+          "tǎ",
+          "otter",
+          "19 strokes · 犬 radical",
+          "Traditional"
+        ]
+      },
+      "reviewMethod": "explicit-source-notices-with-reviewed-sense-scope",
+      "displayPinyin": "tà / tǎ",
+      "additionalReadings": [
+        "tà"
+      ],
+      "additionalReadingsByRecord": {
+        "Characters:獺": [
+          "tà"
+        ]
+      },
+      "meaningsByReading": {
+        "tà": "(Taiwan reading) otter",
+        "tǎ": "otter; Taiwan pr. [ta4]"
+      },
+      "qualification": "Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading. Owner reading priority: the explicitly sourced Taiwan reading leads this recorded Traditional character; its previous readings and meanings remain available.",
+      "sourcesByReading": {
+        "tǎ": [
+          {
+            "sourceId": "pronunciation-note-selections",
+            "kind": "source-reviewed-summary",
+            "exampleGlyph": "獺",
+            "summary": "otter; Taiwan pr. [ta4]",
+            "references": [
+              {
+                "label": "Unicode Unihan",
+                "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=737A"
+              },
+              {
+                "label": "CC-CEDICT",
+                "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%8D%BA"
+              }
+            ],
+            "sourceFile": "importer/data/character-readings/pronunciation-note-selections.json",
+            "sourceSha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7"
+          }
+        ],
+        "tà": [
+          {
+            "sourceId": "cc-cedict",
+            "kind": "exact-headword-or-explicit-alternate",
+            "entries": [
+              "獺 獭 [ta3] /otter/Taiwan pr. [ta4]/"
+            ],
+            "reviewedNoteScopes": [
+              {
+                "entry": "獺 獭 [ta3] /otter/Taiwan pr. [ta4]/",
+                "senseIndex": 1,
+                "numbered": "ta4",
+                "scope": "whole-headword-entry"
+              }
+            ],
+            "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+            "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+            "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%8D%BA"
+          }
+        ]
+      },
+      "sourceLinksShownInApp": [
+        {
+          "label": "CC-CEDICT entry",
+          "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%8D%BA"
+        },
+        {
+          "label": "Unicode Unihan",
+          "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=737A"
+        }
+      ],
+      "sourceLicenses": [
+        {
+          "label": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "exactReadingAudioBindings": {
+        "tà": "cmn-syl-ta4"
+      },
+      "historicalMaterial": "Existing Howell/Shuowen text, source identities and historical sections are preserved. Historical dictionary senses are qualified in their own reading-specific glosses and notes.",
+      "runtimeFormat": "catalog.readingMeanings plus exact-row catalog.readingRevisions"
+    },
+    {
+      "glyph": "癤",
+      "recordIds": [
+        "Characters:癤"
+      ],
+      "originalRows": {
+        "Characters:癤": [
+          "癤",
+          "jiē",
+          "pimple, sore, boil",
+          "18 strokes · 疒 radical",
+          "Traditional"
+        ]
+      },
+      "reviewMethod": "explicit-source-notices-with-reviewed-sense-scope",
+      "displayPinyin": "jié / jiē",
+      "additionalReadings": [
+        "jié"
+      ],
+      "additionalReadingsByRecord": {
+        "Characters:癤": [
+          "jié"
+        ]
+      },
+      "meaningsByReading": {
+        "jié": "(Taiwan reading) pimple; (Taiwan reading) sore; (Taiwan reading) boil",
+        "jiē": "pimple; sore; boil; Taiwan pr. [jie2]"
+      },
+      "qualification": "Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading. Owner reading priority: the explicitly sourced Taiwan reading leads this recorded Traditional character; its previous readings and meanings remain available.",
+      "sourcesByReading": {
+        "jiē": [
+          {
+            "sourceId": "pronunciation-note-selections",
+            "kind": "source-reviewed-summary",
+            "exampleGlyph": "癤",
+            "summary": "pimple; sore; boil; Taiwan pr. [jie2]",
+            "references": [
+              {
+                "label": "Unicode Unihan",
+                "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7664"
+              },
+              {
+                "label": "CC-CEDICT",
+                "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%99%A4"
+              }
+            ],
+            "sourceFile": "importer/data/character-readings/pronunciation-note-selections.json",
+            "sourceSha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7"
+          }
+        ],
+        "jié": [
+          {
+            "sourceId": "cc-cedict",
+            "kind": "exact-headword-or-explicit-alternate",
+            "entries": [
+              "癤 疖 [jie1] /pimple/sore/boil/Taiwan pr. [jie2]/"
+            ],
+            "reviewedNoteScopes": [
+              {
+                "entry": "癤 疖 [jie1] /pimple/sore/boil/Taiwan pr. [jie2]/",
+                "senseIndex": 3,
+                "numbered": "jie2",
+                "scope": "whole-headword-entry"
+              }
+            ],
+            "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+            "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+            "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%99%A4"
+          }
+        ]
+      },
+      "sourceLinksShownInApp": [
+        {
+          "label": "CC-CEDICT entry",
+          "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%99%A4"
+        },
+        {
+          "label": "Unicode Unihan",
+          "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7664"
+        }
+      ],
+      "sourceLicenses": [
+        {
+          "label": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "exactReadingAudioBindings": {
+        "jié": "cmn-syl-jie2"
+      },
+      "historicalMaterial": "Existing Howell/Shuowen text, source identities and historical sections are preserved. Historical dictionary senses are qualified in their own reading-specific glosses and notes.",
+      "runtimeFormat": "catalog.readingMeanings plus exact-row catalog.readingRevisions"
+    },
+    {
+      "glyph": "蕁",
+      "recordIds": [
+        "Characters:蕁"
+      ],
+      "originalRows": {
+        "Characters:蕁": [
+          "蕁",
+          "qián",
+          "nettle",
+          "15 strokes · 艸 radical",
+          "Traditional"
+        ]
+      },
+      "reviewMethod": "explicit-source-notices-with-reviewed-sense-scope",
+      "displayPinyin": "qián / xún",
+      "additionalReadings": [
+        "xún"
+      ],
+      "additionalReadingsByRecord": {
+        "Characters:蕁": [
+          "xún"
+        ]
+      },
+      "meaningsByReading": {
+        "qián": "used in 蕁麻 / 荨麻 (qián má); also pr. [xun2]",
+        "xún": "(alternative reading) used in 蕁麻 / 荨麻 (qián má)"
+      },
+      "qualification": "Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading.",
+      "sourcesByReading": {
+        "qián": [
+          {
+            "sourceId": "pronunciation-note-selections",
+            "kind": "source-reviewed-summary",
+            "exampleGlyph": "蕁",
+            "summary": "used in 蕁麻 / 荨麻 (qián má); also pr. [xun2]",
+            "references": [
+              {
+                "label": "Unicode Unihan",
+                "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8541"
+              },
+              {
+                "label": "CC-CEDICT",
+                "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%95%81"
+              }
+            ],
+            "sourceFile": "importer/data/character-readings/pronunciation-note-selections.json",
+            "sourceSha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7"
+          }
+        ],
+        "xún": [
+          {
+            "sourceId": "cc-cedict",
+            "kind": "exact-headword-or-explicit-alternate",
+            "entries": [
+              "蕁 荨 [qian2] /used in 蕁麻|荨麻[qian2 ma2]/also pr. [xun2]/"
+            ],
+            "reviewedNoteScopes": [
+              {
+                "entry": "蕁 荨 [qian2] /used in 蕁麻|荨麻[qian2 ma2]/also pr. [xun2]/",
+                "senseIndex": 1,
+                "numbered": "xun2",
+                "scope": "whole-headword-entry"
+              }
+            ],
+            "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+            "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+            "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%95%81"
+          }
+        ]
+      },
+      "sourceLinksShownInApp": [
+        {
+          "label": "CC-CEDICT entry",
+          "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%95%81"
+        },
+        {
+          "label": "Unicode Unihan",
+          "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8541"
+        }
+      ],
+      "sourceLicenses": [
+        {
+          "label": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "exactReadingAudioBindings": {
+        "xún": "cmn-syl-xun2"
+      },
+      "historicalMaterial": "Existing Howell/Shuowen text, source identities and historical sections are preserved. Historical dictionary senses are qualified in their own reading-specific glosses and notes.",
+      "runtimeFormat": "catalog.readingMeanings plus exact-row catalog.readingRevisions"
+    },
+    {
+      "glyph": "薟",
+      "recordIds": [
+        "Characters:薟"
+      ],
+      "originalRows": {
+        "Characters:薟": [
+          "薟",
+          "xiān",
+          "vine",
+          "16 strokes · 艸 radical",
+          "Traditional"
+        ]
+      },
+      "reviewMethod": "explicit-source-notices-with-reviewed-sense-scope",
+      "displayPinyin": "liàn / xiān / liǎn",
+      "additionalReadings": [
+        "liàn",
+        "liǎn"
+      ],
+      "additionalReadingsByRecord": {
+        "Characters:薟": [
+          "liàn",
+          "liǎn"
+        ]
+      },
+      "meaningsByReading": {
+        "liàn": "(Taiwan reading) variant of 蘞 / 蔹 (liǎn); (Taiwan reading) used in 豨薟 / 豨莶 (xī xiān)",
+        "xiān": "used in 豨薟 / 豨莶 (xī xiān); Taiwan pr. [lian4]",
+        "liǎn": "variant of 蘞 / 蔹 (liǎn); Taiwan pr. [lian4]"
+      },
+      "qualification": "Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading. Owner reading priority: the explicitly sourced Taiwan reading leads this recorded Traditional character; its previous readings and meanings remain available.",
+      "sourcesByReading": {
+        "xiān": [
+          {
+            "sourceId": "pronunciation-note-selections",
+            "kind": "source-reviewed-summary",
+            "exampleGlyph": "薟",
+            "summary": "used in 豨薟 / 豨莶 (xī xiān); Taiwan pr. [lian4]",
+            "references": [
+              {
+                "label": "Unicode Unihan",
+                "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=859F"
+              },
+              {
+                "label": "CC-CEDICT",
+                "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%96%9F"
+              }
+            ],
+            "sourceFile": "importer/data/character-readings/pronunciation-note-selections.json",
+            "sourceSha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7"
+          }
+        ],
+        "liǎn": [
+          {
+            "sourceId": "pronunciation-note-selections",
+            "kind": "source-reviewed-summary",
+            "exampleGlyph": "薟",
+            "summary": "variant of 蘞 / 蔹 (liǎn); Taiwan pr. [lian4]",
+            "references": [
+              {
+                "label": "Unicode Unihan",
+                "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=859F"
+              },
+              {
+                "label": "CC-CEDICT",
+                "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%96%9F"
+              }
+            ],
+            "sourceFile": "importer/data/character-readings/pronunciation-note-selections.json",
+            "sourceSha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7"
+          }
+        ],
+        "liàn": [
+          {
+            "sourceId": "cc-cedict",
+            "kind": "exact-headword-or-explicit-alternate",
+            "entries": [
+              "薟 莶 [lian3] /variant of 蘞|蔹[lian3]/Taiwan pr. [lian4]/",
+              "薟 莶 [xian1] /used in 豨薟|豨莶[xi1 xian1]/Taiwan pr. [lian4]/"
+            ],
+            "reviewedNoteScopes": [
+              {
+                "entry": "薟 莶 [lian3] /variant of 蘞|蔹[lian3]/Taiwan pr. [lian4]/",
+                "senseIndex": 1,
+                "numbered": "lian4",
+                "scope": "whole-headword-entry"
+              },
+              {
+                "entry": "薟 莶 [xian1] /used in 豨薟|豨莶[xi1 xian1]/Taiwan pr. [lian4]/",
+                "senseIndex": 1,
+                "numbered": "lian4",
+                "scope": "whole-headword-entry"
+              }
+            ],
+            "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+            "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+            "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%96%9F"
+          }
+        ]
+      },
+      "sourceLinksShownInApp": [
+        {
+          "label": "CC-CEDICT entry",
+          "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%96%9F"
+        },
+        {
+          "label": "Unicode Unihan",
+          "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=859F"
+        }
+      ],
+      "sourceLicenses": [
+        {
+          "label": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "exactReadingAudioBindings": {
+        "liàn": "cmn-syl-lian4"
+      },
+      "historicalMaterial": "Existing Howell/Shuowen text, source identities and historical sections are preserved. Historical dictionary senses are qualified in their own reading-specific glosses and notes.",
+      "runtimeFormat": "catalog.readingMeanings plus exact-row catalog.readingRevisions"
+    },
+    {
+      "glyph": "諍",
+      "recordIds": [
+        "Characters:諍"
+      ],
+      "originalRows": {
+        "Characters:諍": [
+          "諍",
+          "zhèng",
+          "to expostulate; to remonstrate",
+          "13 strokes · 言 radical",
+          "Traditional"
+        ]
+      },
+      "reviewMethod": "explicit-source-notices-with-reviewed-sense-scope",
+      "displayPinyin": "zhēng / zhèng",
+      "additionalReadings": [
+        "zhēng"
+      ],
+      "additionalReadingsByRecord": {
+        "Characters:諍": [
+          "zhēng"
+        ]
+      },
+      "meaningsByReading": {
+        "zhēng": "(Taiwan reading) to admonish; (Taiwan reading) to warn sb of their errors; (Taiwan reading) to criticize frankly",
+        "zhèng": "to admonish; to warn sb of their errors; to criticize frankly; Taiwan pr. [zheng1]"
+      },
+      "qualification": "Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading. Owner reading priority: the explicitly sourced Taiwan reading leads this recorded Traditional character; its previous readings and meanings remain available.",
+      "sourcesByReading": {
+        "zhèng": [
+          {
+            "sourceId": "pronunciation-note-selections",
+            "kind": "source-reviewed-summary",
+            "exampleGlyph": "諍",
+            "summary": "to admonish; to warn sb of their errors; to criticize frankly; Taiwan pr. [zheng1]",
+            "references": [
+              {
+                "label": "Unicode Unihan",
+                "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8ACD"
+              },
+              {
+                "label": "CC-CEDICT",
+                "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%AB%8D"
+              }
+            ],
+            "sourceFile": "importer/data/character-readings/pronunciation-note-selections.json",
+            "sourceSha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7"
+          }
+        ],
+        "zhēng": [
+          {
+            "sourceId": "cc-cedict",
+            "kind": "exact-headword-or-explicit-alternate",
+            "entries": [
+              "諍 诤 [zheng4] /to admonish/to warn sb of their errors/to criticize frankly/Taiwan pr. [zheng1]/"
+            ],
+            "reviewedNoteScopes": [
+              {
+                "entry": "諍 诤 [zheng4] /to admonish/to warn sb of their errors/to criticize frankly/Taiwan pr. [zheng1]/",
+                "senseIndex": 3,
+                "numbered": "zheng1",
+                "scope": "whole-headword-entry"
+              }
+            ],
+            "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+            "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+            "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%AB%8D"
+          }
+        ]
+      },
+      "sourceLinksShownInApp": [
+        {
+          "label": "CC-CEDICT entry",
+          "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%AB%8D"
+        },
+        {
+          "label": "Unicode Unihan",
+          "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8ACD"
+        }
+      ],
+      "sourceLicenses": [
+        {
+          "label": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "exactReadingAudioBindings": {
+        "zhēng": "cmn-syl-zheng1"
+      },
+      "historicalMaterial": "Existing Howell/Shuowen text, source identities and historical sections are preserved. Historical dictionary senses are qualified in their own reading-specific glosses and notes.",
+      "runtimeFormat": "catalog.readingMeanings plus exact-row catalog.readingRevisions"
+    },
+    {
+      "glyph": "諞",
+      "recordIds": [
+        "Characters:諞"
+      ],
+      "originalRows": {
+        "Characters:諞": [
+          "諞",
+          "piǎn",
+          "brag, boast; quibble",
+          "16 strokes · 言 radical",
+          "Traditional"
+        ]
+      },
+      "reviewMethod": "explicit-source-notices-with-reviewed-sense-scope",
+      "displayPinyin": "pián / piǎn",
+      "additionalReadings": [
+        "pián"
+      ],
+      "additionalReadingsByRecord": {
+        "Characters:諞": [
+          "pián"
+        ]
+      },
+      "meaningsByReading": {
+        "pián": "(Taiwan reading) to brag",
+        "piǎn": "to brag; Taiwan pr. [pian2]"
+      },
+      "qualification": "Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading. Owner reading priority: the explicitly sourced Taiwan reading leads this recorded Traditional character; its previous readings and meanings remain available.",
+      "sourcesByReading": {
+        "piǎn": [
+          {
+            "sourceId": "pronunciation-note-selections",
+            "kind": "source-reviewed-summary",
+            "exampleGlyph": "諞",
+            "summary": "to brag; Taiwan pr. [pian2]",
+            "references": [
+              {
+                "label": "Unicode Unihan",
+                "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8ADE"
+              },
+              {
+                "label": "CC-CEDICT",
+                "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%AB%9E"
+              }
+            ],
+            "sourceFile": "importer/data/character-readings/pronunciation-note-selections.json",
+            "sourceSha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7"
+          }
+        ],
+        "pián": [
+          {
+            "sourceId": "cc-cedict",
+            "kind": "exact-headword-or-explicit-alternate",
+            "entries": [
+              "諞 谝 [pian3] /to brag/Taiwan pr. [pian2]/"
+            ],
+            "reviewedNoteScopes": [
+              {
+                "entry": "諞 谝 [pian3] /to brag/Taiwan pr. [pian2]/",
+                "senseIndex": 1,
+                "numbered": "pian2",
+                "scope": "whole-headword-entry"
+              }
+            ],
+            "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+            "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+            "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%AB%9E"
+          }
+        ]
+      },
+      "sourceLinksShownInApp": [
+        {
+          "label": "CC-CEDICT entry",
+          "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E8%AB%9E"
+        },
+        {
+          "label": "Unicode Unihan",
+          "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8ADE"
+        }
+      ],
+      "sourceLicenses": [
+        {
+          "label": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "exactReadingAudioBindings": {
+        "pián": "cmn-syl-pian2"
+      },
+      "historicalMaterial": "Existing Howell/Shuowen text, source identities and historical sections are preserved. Historical dictionary senses are qualified in their own reading-specific glosses and notes.",
+      "runtimeFormat": "catalog.readingMeanings plus exact-row catalog.readingRevisions"
+    },
+    {
+      "glyph": "釃",
+      "recordIds": [
+        "Characters:釃"
+      ],
+      "originalRows": {
+        "Characters:釃": [
+          "釃",
+          "shāi",
+          "strain",
+          "26 strokes · 酉 radical",
+          "Traditional"
+        ]
+      },
+      "reviewMethod": "explicit-source-notices-with-reviewed-sense-scope",
+      "displayPinyin": "sī / shāi / shī",
+      "additionalReadings": [
+        "sī",
+        "shī"
+      ],
+      "additionalReadingsByRecord": {
+        "Characters:釃": [
+          "sī",
+          "shī"
+        ]
+      },
+      "meaningsByReading": {
+        "sī": "(Taiwan reading) (literary) to filter (wine); (Taiwan reading) to pour (wine or tea); (Taiwan reading) to dredge",
+        "shāi": "strain",
+        "shī": "(literary) to filter (wine); to pour (wine or tea); to dredge; also pr. [shai1]; Taiwan pr. [si1]"
+      },
+      "qualification": "Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading. Owner reading priority: the explicitly sourced Taiwan reading leads this recorded Traditional character; its previous readings and meanings remain available.",
+      "sourcesByReading": {
+        "shāi": [
+          {
+            "sourceId": "pronunciation-note-selections",
+            "kind": "source-reviewed-summary",
+            "exampleGlyph": "釃",
+            "summary": "strain",
+            "references": [
+              {
+                "label": "Unicode Unihan",
+                "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=91C3"
+              },
+              {
+                "label": "CC-CEDICT",
+                "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E9%87%83"
+              }
+            ],
+            "sourceFile": "importer/data/character-readings/pronunciation-note-selections.json",
+            "sourceSha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7"
+          }
+        ],
+        "shī": [
+          {
+            "sourceId": "pronunciation-note-selections",
+            "kind": "source-reviewed-summary",
+            "exampleGlyph": "釃",
+            "summary": "(literary) to filter (wine); to pour (wine or tea); to dredge; also pr. [shai1]; Taiwan pr. [si1]",
+            "references": [
+              {
+                "label": "Unicode Unihan",
+                "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=91C3"
+              },
+              {
+                "label": "CC-CEDICT",
+                "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E9%87%83"
+              }
+            ],
+            "sourceFile": "importer/data/character-readings/pronunciation-note-selections.json",
+            "sourceSha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7"
+          }
+        ],
+        "sī": [
+          {
+            "sourceId": "cc-cedict",
+            "kind": "exact-headword-or-explicit-alternate",
+            "entries": [
+              "釃 酾 [shi1] /(literary) to filter (wine)/to pour (wine or tea)/to dredge/also pr. [shai1]/Taiwan pr. [si1]/"
+            ],
+            "reviewedNoteScopes": [
+              {
+                "entry": "釃 酾 [shi1] /(literary) to filter (wine)/to pour (wine or tea)/to dredge/also pr. [shai1]/Taiwan pr. [si1]/",
+                "senseIndex": 4,
+                "numbered": "si1",
+                "scope": "whole-headword-entry"
+              }
+            ],
+            "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+            "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+            "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E9%87%83"
+          }
+        ]
+      },
+      "sourceLinksShownInApp": [
+        {
+          "label": "CC-CEDICT entry",
+          "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E9%87%83"
+        },
+        {
+          "label": "Unicode Unihan",
+          "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=91C3"
+        }
+      ],
+      "sourceLicenses": [
+        {
+          "label": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "exactReadingAudioBindings": {
+        "sī": "cmn-syl-si1"
+      },
+      "historicalMaterial": "Existing Howell/Shuowen text, source identities and historical sections are preserved. Historical dictionary senses are qualified in their own reading-specific glosses and notes.",
+      "runtimeFormat": "catalog.readingMeanings plus exact-row catalog.readingRevisions"
+    },
+    {
+      "glyph": "驁",
+      "recordIds": [
+        "Characters:驁"
+      ],
+      "originalRows": {
+        "Characters:驁": [
+          "驁",
+          "ào",
+          "wild horse, mustang; wild",
+          "20 strokes · 馬 radical",
+          "Traditional"
+        ]
+      },
+      "reviewMethod": "explicit-source-notices-with-reviewed-sense-scope",
+      "displayPinyin": "áo / ào",
+      "additionalReadings": [
+        "áo"
+      ],
+      "additionalReadingsByRecord": {
+        "Characters:驁": [
+          "áo"
+        ]
+      },
+      "meaningsByReading": {
+        "áo": "(Taiwan reading) a noble steed (literary); (Taiwan reading) (of a horse) untamed; (Taiwan reading) (fig.) (of a person) headstrong",
+        "ào": "a noble steed (literary); (of a horse) untamed; (fig.) (of a person) headstrong; Taiwan pr. [ao2]"
+      },
+      "qualification": "Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading. Owner reading priority: the explicitly sourced Taiwan reading leads this recorded Traditional character; its previous readings and meanings remain available.",
+      "sourcesByReading": {
+        "ào": [
+          {
+            "sourceId": "pronunciation-note-selections",
+            "kind": "source-reviewed-summary",
+            "exampleGlyph": "驁",
+            "summary": "a noble steed (literary); (of a horse) untamed; (fig.) (of a person) headstrong; Taiwan pr. [ao2]",
+            "references": [
+              {
+                "label": "Unicode Unihan",
+                "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9A41"
+              },
+              {
+                "label": "CC-CEDICT",
+                "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E9%A9%81"
+              }
+            ],
+            "sourceFile": "importer/data/character-readings/pronunciation-note-selections.json",
+            "sourceSha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7"
+          }
+        ],
+        "áo": [
+          {
+            "sourceId": "cc-cedict",
+            "kind": "exact-headword-or-explicit-alternate",
+            "entries": [
+              "驁 骜 [ao4] /a noble steed (literary)/(of a horse) untamed/(fig.) (of a person) headstrong/Taiwan pr. [ao2]/"
+            ],
+            "reviewedNoteScopes": [
+              {
+                "entry": "驁 骜 [ao4] /a noble steed (literary)/(of a horse) untamed/(fig.) (of a person) headstrong/Taiwan pr. [ao2]/",
+                "senseIndex": 3,
+                "numbered": "ao2",
+                "scope": "whole-headword-entry"
+              }
+            ],
+            "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+            "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+            "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E9%A9%81"
+          }
+        ]
+      },
+      "sourceLinksShownInApp": [
+        {
+          "label": "CC-CEDICT entry",
+          "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E9%A9%81"
+        },
+        {
+          "label": "Unicode Unihan",
+          "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9A41"
+        }
+      ],
+      "sourceLicenses": [
+        {
+          "label": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "exactReadingAudioBindings": {
+        "áo": "cmn-syl-ao2"
+      },
+      "historicalMaterial": "Existing Howell/Shuowen text, source identities and historical sections are preserved. Historical dictionary senses are qualified in their own reading-specific glosses and notes.",
+      "runtimeFormat": "catalog.readingMeanings plus exact-row catalog.readingRevisions"
+    },
+    {
+      "glyph": "魟",
+      "recordIds": [
+        "Characters:魟"
+      ],
+      "originalRows": {
+        "Characters:魟": [
+          "魟",
+          "hóng",
+          "a ray, skate",
+          "14 strokes · 魚 radical",
+          "Traditional"
+        ]
+      },
+      "reviewMethod": "explicit-source-notices-with-reviewed-sense-scope",
+      "displayPinyin": "hōng / hóng",
+      "additionalReadings": [
+        "hōng"
+      ],
+      "additionalReadingsByRecord": {
+        "Characters:魟": [
+          "hōng"
+        ]
+      },
+      "meaningsByReading": {
+        "hōng": "(Taiwan reading) (bound form) ray (esp. stingray)",
+        "hóng": "(bound form) ray (esp. stingray); Taiwan pr. [hong1]"
+      },
+      "qualification": "Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading. Owner reading priority: the explicitly sourced Taiwan reading leads this recorded Traditional character; its previous readings and meanings remain available.",
+      "sourcesByReading": {
+        "hóng": [
+          {
+            "sourceId": "pronunciation-note-selections",
+            "kind": "source-reviewed-summary",
+            "exampleGlyph": "魟",
+            "summary": "(bound form) ray (esp. stingray); Taiwan pr. [hong1]",
+            "references": [
+              {
+                "label": "Unicode Unihan",
+                "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9B5F"
+              },
+              {
+                "label": "CC-CEDICT",
+                "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E9%AD%9F"
+              }
+            ],
+            "sourceFile": "importer/data/character-readings/pronunciation-note-selections.json",
+            "sourceSha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7"
+          }
+        ],
+        "hōng": [
+          {
+            "sourceId": "cc-cedict",
+            "kind": "exact-headword-or-explicit-alternate",
+            "entries": [
+              "魟 𫚉 [hong2] /(bound form) ray (esp. stingray)/Taiwan pr. [hong1]/"
+            ],
+            "reviewedNoteScopes": [
+              {
+                "entry": "魟 𫚉 [hong2] /(bound form) ray (esp. stingray)/Taiwan pr. [hong1]/",
+                "senseIndex": 1,
+                "numbered": "hong1",
+                "scope": "whole-headword-entry"
+              }
+            ],
+            "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+            "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+            "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E9%AD%9F"
+          }
+        ]
+      },
+      "sourceLinksShownInApp": [
+        {
+          "label": "CC-CEDICT entry",
+          "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E9%AD%9F"
+        },
+        {
+          "label": "Unicode Unihan",
+          "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=9B5F"
+        }
+      ],
+      "sourceLicenses": [
+        {
+          "label": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "exactReadingAudioBindings": {
+        "hōng": "cmn-syl-hong1"
+      },
+      "historicalMaterial": "Existing Howell/Shuowen text, source identities and historical sections are preserved. Historical dictionary senses are qualified in their own reading-specific glosses and notes.",
+      "runtimeFormat": "catalog.readingMeanings plus exact-row catalog.readingRevisions"
+    },
+    {
+      "glyph": "挼",
+      "recordIds": [
+        "Characters:挼"
+      ],
+      "originalRows": {
+        "Characters:挼": [
+          "挼",
+          "ruá",
+          "rub, stroke with hands; crumple",
+          "10 strokes · 手 radical",
+          "Common"
+        ]
+      },
+      "reviewMethod": "explicit-source-notices-with-reviewed-sense-scope",
+      "displayPinyin": "ruá / ruó / nuó",
+      "additionalReadings": [
+        "ruó",
+        "nuó"
+      ],
+      "additionalReadingsByRecord": {
+        "Characters:挼": [
+          "ruó",
+          "nuó"
+        ]
+      },
+      "meaningsByReading": {
+        "ruá": "(dialect) (of paper or cloth) wrinkled; crumpled; (dialect) (of clothes) worn out; (dialect) (of a fire's intensity, one's physical condition etc) weak; feeble; (dialect) (of skill) poor; inferior",
+        "ruó": "to rub; to crumple; Taiwan pr. [nuo2]",
+        "nuó": "(Taiwan reading) to rub; (Taiwan reading) to crumple"
+      },
+      "qualification": "Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading.",
+      "sourcesByReading": {
+        "ruá": [
+          {
+            "sourceId": "pronunciation-note-selections",
+            "kind": "source-reviewed-summary",
+            "exampleGlyph": "挼",
+            "summary": "(dialect) (of paper or cloth) wrinkled; crumpled; (dialect) (of clothes) worn out; (dialect) (of a fire's intensity, one's physical condition etc) weak; feeble; (dialect) (of skill) poor; inferior",
+            "references": [
+              {
+                "label": "Unicode Unihan",
+                "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=633C"
+              },
+              {
+                "label": "CC-CEDICT",
+                "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E6%8C%BC"
+              }
+            ],
+            "sourceFile": "importer/data/character-readings/pronunciation-note-selections.json",
+            "sourceSha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7"
+          }
+        ],
+        "ruó": [
+          {
+            "sourceId": "pronunciation-note-selections",
+            "kind": "source-reviewed-summary",
+            "exampleGlyph": "挼",
+            "summary": "to rub; to crumple; Taiwan pr. [nuo2]",
+            "references": [
+              {
+                "label": "Unicode Unihan",
+                "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=633C"
+              },
+              {
+                "label": "CC-CEDICT",
+                "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E6%8C%BC"
+              }
+            ],
+            "sourceFile": "importer/data/character-readings/pronunciation-note-selections.json",
+            "sourceSha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7"
+          }
+        ],
+        "nuó": [
+          {
+            "sourceId": "cc-cedict",
+            "kind": "exact-headword-or-explicit-alternate",
+            "entries": [
+              "挼 挼 [ruo2] /to rub/to crumple/Taiwan pr. [nuo2]/"
+            ],
+            "reviewedNoteScopes": [
+              {
+                "entry": "挼 挼 [ruo2] /to rub/to crumple/Taiwan pr. [nuo2]/",
+                "senseIndex": 2,
+                "numbered": "nuo2",
+                "scope": "whole-headword-entry"
+              }
+            ],
+            "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+            "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+            "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E6%8C%BC"
+          }
+        ]
+      },
+      "sourceLinksShownInApp": [
+        {
+          "label": "CC-CEDICT entry",
+          "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E6%8C%BC"
+        },
+        {
+          "label": "Unicode Unihan",
+          "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=633C"
+        }
+      ],
+      "sourceLicenses": [
+        {
+          "label": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "exactReadingAudioBindings": {
+        "nuó": "cmn-syl-nuo2"
+      },
+      "historicalMaterial": "Existing Howell/Shuowen text, source identities and historical sections are preserved. Historical dictionary senses are qualified in their own reading-specific glosses and notes.",
+      "runtimeFormat": "catalog.readingMeanings plus exact-row catalog.readingRevisions"
+    },
+    {
+      "glyph": "熥",
+      "recordIds": [
+        "Characters:熥"
+      ],
+      "originalRows": {
+        "Characters:熥": [
+          "熥",
+          "tēng",
+          "heat up by steaming",
+          "14 strokes · 火 radical",
+          "Common"
+        ]
+      },
+      "reviewMethod": "explicit-source-notices-with-reviewed-sense-scope",
+      "displayPinyin": "tēng / tōng",
+      "additionalReadings": [
+        "tōng"
+      ],
+      "additionalReadingsByRecord": {
+        "Characters:熥": [
+          "tōng"
+        ]
+      },
+      "meaningsByReading": {
+        "tēng": "to heat up (cooked food) by baking or steaming; Taiwan pr. [tong1]",
+        "tōng": "(Taiwan reading) to heat up (cooked food) by baking or steaming"
+      },
+      "qualification": "Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading.",
+      "sourcesByReading": {
+        "tēng": [
+          {
+            "sourceId": "pronunciation-note-selections",
+            "kind": "source-reviewed-summary",
+            "exampleGlyph": "熥",
+            "summary": "to heat up (cooked food) by baking or steaming; Taiwan pr. [tong1]",
+            "references": [
+              {
+                "label": "Unicode Unihan",
+                "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=71A5"
+              },
+              {
+                "label": "CC-CEDICT",
+                "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%86%A5"
+              }
+            ],
+            "sourceFile": "importer/data/character-readings/pronunciation-note-selections.json",
+            "sourceSha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7"
+          }
+        ],
+        "tōng": [
+          {
+            "sourceId": "cc-cedict",
+            "kind": "exact-headword-or-explicit-alternate",
+            "entries": [
+              "熥 熥 [teng1] /to heat up (cooked food) by baking or steaming/Taiwan pr. [tong1]/"
+            ],
+            "reviewedNoteScopes": [
+              {
+                "entry": "熥 熥 [teng1] /to heat up (cooked food) by baking or steaming/Taiwan pr. [tong1]/",
+                "senseIndex": 1,
+                "numbered": "tong1",
+                "scope": "whole-headword-entry"
+              }
+            ],
+            "sourceFile": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+            "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+            "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%86%A5"
+          }
+        ]
+      },
+      "sourceLinksShownInApp": [
+        {
+          "label": "CC-CEDICT entry",
+          "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E7%86%A5"
+        },
+        {
+          "label": "Unicode Unihan",
+          "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=71A5"
+        }
+      ],
+      "sourceLicenses": [
+        {
+          "label": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "exactReadingAudioBindings": {
+        "tōng": "cmn-syl-tong1"
       },
       "historicalMaterial": "Existing Howell/Shuowen text, source identities and historical sections are preserved. Historical dictionary senses are qualified in their own reading-specific glosses and notes.",
       "runtimeFormat": "catalog.readingMeanings plus exact-row catalog.readingRevisions"

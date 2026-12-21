@@ -230,6 +230,14 @@ export function hydrateCatalog(data: CatalogData, identities?: RadicalIdentityFi
   // tells workspace consumers to recompute after all sidecars are installed.
   for (const key of ['characters', 'radicals', 'components'] as const) {
     const rows = data[key].map(row => {
+      // An exact reviewed revision can extend a later source-import batch too.
+      // Keep that explicit choice ahead of the import's initial reading order.
+      const revision = matchingReadingRevision(row, revisionsByGlyph.get(row[0]), key);
+      if (revision) {
+        const displayed = [row[0], revision.reading, ...row.slice(2)] as CatalogRow;
+        recordedRows.set(displayed, { source: row, sourceSnapshot: JSON.stringify(row), displaySnapshot: JSON.stringify(displayed) });
+        return displayed;
+      }
       const addition = key === 'characters' && additions.schemaVersion === 1 ? additions.records[row[0]] : undefined;
       if (addition && JSON.stringify(addition.recordedRow) === JSON.stringify(row)) {
         const readings = Object.keys(addition.readings);
@@ -243,11 +251,7 @@ export function hydrateCatalog(data: CatalogData, identities?: RadicalIdentityFi
           return displayed;
         }
       }
-      const revision = matchingReadingRevision(row, revisionsByGlyph.get(row[0]), key);
-      if (!revision) return row;
-      const displayed = [row[0], revision.reading, ...row.slice(2)] as CatalogRow;
-      recordedRows.set(displayed, { source: row, sourceSnapshot: JSON.stringify(row), displaySnapshot: JSON.stringify(displayed) });
-      return displayed;
+      return row;
     });
     catalog[key].splice(0, catalog[key].length, ...rows);
   }

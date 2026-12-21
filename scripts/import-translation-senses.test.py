@@ -1,5 +1,6 @@
 import hashlib
 import importlib.util
+import json
 from pathlib import Path
 import unittest
 
@@ -139,10 +140,16 @@ class TranslationSenseTests(unittest.TestCase):
     def test_current_full_inventory_does_not_claim_pending_readings_reviewed(self):
         outputs = module.build()
         audit = outputs[module.AUDIT]
-        self.assertEqual(audit['summary']['readingEntries'], 3260)
+        self.assertEqual(audit['summary']['readingEntries'], len(audit['entries']))
         self.assertEqual(audit['summary']['benchmarkReadings'], 50)
-        self.assertEqual(audit['summary']['reviewedReadings'] + audit['summary']['pendingReadings'], 3260)
+        self.assertEqual(audit['summary']['reviewedReadings'], 3260)
+        self.assertEqual(audit['summary']['reviewedReadings'] + audit['summary']['pendingReadings'], len(audit['entries']))
         self.assertEqual(sum(r['status'].startswith('pending-') for r in audit['entries']), audit['summary']['pendingReadings'])
+        inventory = {(entry['glyph'], entry['pinyin']): entry for entry in audit['entries']}
+        selection = json.loads((module.ROOT / 'importer/data/character-readings/post-expansion-selection.json').read_bytes())
+        for case in selection['cases']:
+            for pinyin in case['addedReadings']:
+                self.assertEqual(inventory[(case['glyph'], pinyin)]['status'], 'pending-editorial-review')
 
 
 if __name__ == '__main__':

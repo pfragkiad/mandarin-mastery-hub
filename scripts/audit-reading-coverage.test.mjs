@@ -1,7 +1,15 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { readFileSync } from 'node:fs';
-import { applyWordingReview, compareReadings, numberedReading, parseDictionary, reviewPronunciationNotes, scopeFlags } from './audit-reading-coverage.mjs';
+import { applyWordingReview, compareReadings, numberedReading, parseDictionary, provenanceHash, reviewPronunciationNotes, scopeFlags } from './audit-reading-coverage.mjs';
+
+test('normalizes runtime JSON provenance across checkouts while preserving exact source-byte hashes', () => {
+  const lf = Buffer.from('{\n  "value": 1\n}\n');
+  const crlf = Buffer.from(lf.toString().replaceAll('\n', '\r\n'));
+  assert.equal(provenanceHash('public/data/radical-strokes.json', lf), provenanceHash('public/data/radical-strokes.json', crlf));
+  assert.notEqual(provenanceHash('importer/data/source.json', lf), provenanceHash('importer/data/source.json', crlf));
+  assert.notEqual(provenanceHash('importer/data/source.gz', lf), provenanceHash('importer/data/source.gz', crlf));
+});
 
 test('audits the complete reading split independently of a single-reading card preview', () => {
   const report = JSON.parse(readFileSync(new URL('../reports/character-reading-coverage.json', import.meta.url), 'utf8'));

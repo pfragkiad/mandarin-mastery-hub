@@ -7,8 +7,11 @@ not affect selection. It found 23 empty toned entries and 200 neutral entries.
 
 Twenty new Characters records and two exact-character reading supplements fill
 22 toned entries. No reliable gáng character was established. The neutral entries
-remain unfilled where only word-context evidence is available: splitting a word
-does not attest a standalone character pronunciation. The sound inventory stays
+still need reviewed character-reading and sense/context bindings: splitting a word
+does not attest a standalone character pronunciation. The later
+[pronunciation audit](../../../reports/missing-pronunciation-corrections.md) records
+11 empty neutral sounds with exact Unihan transcription candidates awaiting that
+review. The sound inventory stays
 unchanged. See [the full coverage report](../../../reports/pinyin-character-coverage.md).
 
 | File | Purpose / consumer |

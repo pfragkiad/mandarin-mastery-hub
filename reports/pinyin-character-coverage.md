@@ -29,7 +29,7 @@ The character library has **10127** selectable entries. Of **223** previously em
 
 **1** tone 1–4 gap remains: gang2. No supported gáng character was found; the imported inventory is preserved rather than silently corrected.
 
-**200** neutral-tone entries remain without independently recorded character readings. Many originate in word contexts. A neutral pronunciation inside a compound does not establish an independent character reading, so none was manufactured. The JSON lists every remaining sound.
+**200** neutral-tone entries remain without character examples in the catalogue. Many originate in word contexts; independent character-reading and sense/context evidence must be reviewed before import. The broader [missing-pronunciation audit](missing-pronunciation-corrections.md) records Unihan candidates separately. The JSON lists every remaining sound.
 
 齉 is recorded as nàng, 36 strokes, dictionary radical 鼻 #209, with its own sourced English. Its exact Sound chart recording is reused with source/speaker/license. New records have no supplied writing geometry; none is inferred.
 

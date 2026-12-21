@@ -1902,7 +1902,7 @@
             }
           ],
           "sourceFile": "importer/data/character-readings/pronunciation-note-selections.json",
-          "sourceSha256": "94bd342a03d4d34f4c553f69c085758c700d36659913c630bf0d4f8adc429fab"
+          "sourceSha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7"
         }
       ],
       "groups": [
@@ -1983,7 +1983,7 @@
             }
           ],
           "sourceFile": "importer/data/character-readings/pronunciation-note-selections.json",
-          "sourceSha256": "94bd342a03d4d34f4c553f69c085758c700d36659913c630bf0d4f8adc429fab"
+          "sourceSha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7"
         }
       ],
       "groups": [
@@ -2202,7 +2202,7 @@
             }
           ],
           "sourceFile": "importer/data/character-readings/pronunciation-note-selections.json",
-          "sourceSha256": "94bd342a03d4d34f4c553f69c085758c700d36659913c630bf0d4f8adc429fab"
+          "sourceSha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7"
         }
       ],
       "groups": [
@@ -2283,7 +2283,7 @@
             }
           ],
           "sourceFile": "importer/data/character-readings/pronunciation-note-selections.json",
-          "sourceSha256": "94bd342a03d4d34f4c553f69c085758c700d36659913c630bf0d4f8adc429fab"
+          "sourceSha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7"
         }
       ],
       "groups": [
@@ -121806,5 +121806,15 @@
       "reviewMethod": "AI editorial reading of the complete exact source text; identical English partitions reused only for separately source-bound reading tuples."
     }
   ],
-  "pendingContextReviews": []
+  "pendingContextReviews": [],
+  "sourceContainerRefreshes": [
+    {
+      "date": "2026-12-21",
+      "sourceFile": "importer/data/character-readings/pronunciation-note-selections.json",
+      "previousSha256": "94bd342a03d4d34f4c553f69c085758c700d36659913c630bf0d4f8adc429fab",
+      "sha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7",
+      "affectedReadingDecisions": 4,
+      "verification": "All prior selection entries and example summaries are exactly unchanged; only the source container gained the 13 owner-approved cases. Per-reading English, references, partitions and linguistic decisions are unchanged."
+    }
+  ]
 }

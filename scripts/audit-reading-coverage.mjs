@@ -16,6 +16,11 @@ const root = new URL('../', import.meta.url);
 const output = ['reports/character-reading-coverage.json', 'reports/character-reading-coverage.md', 'reports/character-reading-review-list.csv'];
 const sha = bytes => createHash('sha256').update(bytes).digest('hex');
 
+/** Runtime JSON provenance agrees across Git's LF/CRLF checkouts. Preserve exact
+ * byte fingerprints for dictionary archives and checksum-bound importer sources. */
+export const provenanceHash = (path, raw) => sha(path.startsWith('public/data/') && path.endsWith('.json')
+  ? raw.toString('utf8').replaceAll('\r\n', '\n') : raw);
+
 /** Tone comparison only: case/composition and explicit u:/ü spellings agree.
  * No script conversion, shape matching, syllable inference or tone stripping. */
 export function numberedReading(value) {
@@ -113,7 +118,7 @@ async function build() {
   const inputs = {};
   const read = path => {
     const raw = readFileSync(new URL(path, root));
-    inputs[path] = sha(raw);
+    inputs[path] = provenanceHash(path, raw);
     return raw;
   };
   const json = path => JSON.parse(read(path).toString('utf8'));
@@ -223,7 +228,7 @@ async function build() {
   const candidates = inventory.filter(item => item.visible && item.missing.length);
   const priorityCharacters = candidates.filter(item => item.kind === 'Characters').sort((a, b) => (a.writtenSourceRank ?? Infinity) - (b.writtenSourceRank ?? Infinity));
   const report = {
-    schemaVersion: 1, date: '2026-12-13',
+    schemaVersion: 1, date: JSON.parse(review.toString('utf8')).updated ?? JSON.parse(review.toString('utf8')).date,
     scope: 'Every existing raw Characters tuple, all 214 Kangxi radical headings, all 1,843 Components and all 38 Strokes, using current hydrated shared presentation; pure component/stroke entries remain separated from lexical character candidates. No catalogue or pronunciation changes are applied.',
     source: { id: 'cc-cedict', archive: source.path, sha256: source.sha256, url: 'https://www.mdbg.net/chinese/dictionary?page=cedict', attribution: 'CC-CEDICT, MDBG and contributors; 24 November 2026 preserved release; CC BY-SA 4.0.', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/' },
     limits: [
@@ -284,7 +289,7 @@ async function build() {
   const meaning = item => item.missing.map(missing => `${missing.numbered}: ${missing.entryIds.flatMap(id => dictionaryById.get(id).senses).join('; ')}`).join(' / ').replaceAll('|', '\\|').replaceAll('\n', ' ');
   const line = item => `| ${item.glyph} | ${item.displayedPinyin || '—'} | ${meaning(item)} |`;
   const lines = [
-    '# Character and radical reading coverage', '', 'Audit date: 2026-12-13.', '',
+    '# Character and radical reading coverage', '', `Audit date: ${report.date}.`, '',
     'This broadens the earlier 76-record audit, which covered explicitly listed multi-reading Characters rows and the exact 艮 supplement. It checks every current character and all 214 radical headings for additional exact-headword dictionary readings. It changes no application content.', '',
     '## Current display format', '',
     'The existing shared renderer pairs each reviewed pinyin with its own translation and independent speaker. Consecutive readings with the same reviewed meaning share one translation while keeping one speaker per reading. Grid/search text prefixes meanings with their matching pinyin. Source popups retain the imported definition and linked dictionary evidence. A plain single-reading record with several senses keeps its semicolon-separated translation.', '',

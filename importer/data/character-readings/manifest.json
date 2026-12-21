@@ -250,10 +250,11 @@
     },
     "pronunciation-note-selections": {
       "path": "importer/data/character-readings/pronunciation-note-selections.json",
-      "sha256": "94bd342a03d4d34f4c553f69c085758c700d36659913c630bf0d4f8adc429fab",
+      "sha256": "7f9dc0664a40deabfa7ad8212cfebe5cdd92a904fdccd7a3806d476da0707ba7",
       "format": "exact-source-notices-sense-scope-selections-and-preserved-prior-reviews",
       "acquired": "2026-12-13",
-      "note": "CC-CEDICT notice selection and original review snapshots; not an independent primary dictionary. Current headword meanings are not indiscriminately assigned to every alternate reading."
+      "note": "CC-CEDICT notice selection and original review snapshots; not an independent primary dictionary. Current headword meanings are not indiscriminately assigned to every alternate reading.",
+      "sourceBytes": 2575681
     },
     "pinyin-empty-character-review": {
       "path": "importer/data/pinyin-character-coverage/reading-review.json",
@@ -262,9 +263,18 @@
       "sourceBytes": 1930,
       "acquired": "2026-12-21",
       "captureMethod": "Browser-verified exact character entries, short attributed excerpts and reading-specific scope; English adaptations are AI-assisted, not independent linguistic certification. Not full-page snapshots; direct download timed out."
+    },
+    "unihan17-pronunciation-comparison": {
+      "path": "importer/data/character-readings/sources/unihan-17-character-readings.json",
+      "url": "https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip",
+      "sha256": "a76321598acc2a9543d9fb08eba42796a6577ed5b46d28d70a05546de49abd75",
+      "sourceBytes": 2644759,
+      "acquired": "2026-12-21",
+      "license": "Unicode License V3",
+      "captureMethod": "Exact kMandarin/kHanyuPinyin lines and source line numbers extracted from the checksum-pinned Unicode 17 archive for the current raw Characters scope; candidate evidence, not a reading-to-meaning mapping."
     }
   },
-  "reviewSha256": "fa105abc3710fb4463fc2249690dd23f105e47c633c6f23f8870bdd12c7385a5",
+  "reviewSha256": "c6b535d9ea90b401cdf317b0e30f0f2303920bd68145006e146921689b80c3f8",
   "coverageReviewSha256": "b118f12a29a9e5c5f91c25e5f0b0c89439c62ccf259adfbed943f278313f3a86",
   "expansionBatchesSha256": "b3bf0c658cf4b89ca0695814e77a7aa22e5115f614c0f9d45e4ec5142989f556"
 }

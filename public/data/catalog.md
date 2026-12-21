@@ -257,3 +257,14 @@ Secondary entries. The coverage audit counts them regardless of that preference.
 Rare font points use the existing Kai/Serif/Sans families and exact demand-loaded
 ranges, including a tiny original-WenKai web subset under `public/fonts/`.
 No character geometry, decomposition or historical identity is inferred.
+
+## Explicit pronunciation-note continuation
+
+The [13-case post-expansion review](../../importer/data/character-readings/post-expansion-selection.json)
+uses the existing exact-tuple `readingRevisions` and `readingMeanings` overlays.
+A valid reviewed revision takes priority over `characterAdditions`' initial
+reading list; source rows and addition evidence remain unchanged. Eight exact
+Taiwan notices lead their recorded Traditional forms; Taiwan readings on shared
+forms stay secondary. Unqualified alternatives never receive a regional priority
+by inference. Existing primary/sense/audio adapters and Sound detail matching
+use the resulting order, with no new lazy-data request or page-bundled source.
