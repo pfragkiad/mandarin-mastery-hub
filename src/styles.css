@@ -5112,6 +5112,8 @@ html:root .lesson-hint-translation-reading > .pinyin { font-size: var(--small-ca
 .lesson-hint-translation-group .lesson-hint-role { border-radius: 0; background: transparent; border-top: 1px solid var(--border); }
 /* The final role's outline follows the group's corners instead of being clipped square. */
 .lesson-hint-translation-group .lesson-hint-role:last-child { border-radius: 0 0 var(--control-radius) var(--control-radius); }
+/* Centre the complete role line (label, rank and pills) on its circled chevron. */
+.lesson-hint-role { justify-content: center; }
 .lesson-hint-role .lesson-hint-word-label { display: flex; justify-content: space-between; }
 .lesson-hint-role .lesson-hint-word-label > span:first-child { margin-right: auto; }
 .lesson-hint-role .lesson-hint-word-row:has(.lesson-hint-word-facts:empty) { display: none; }
