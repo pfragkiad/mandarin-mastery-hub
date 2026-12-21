@@ -5693,10 +5693,10 @@ html:root .card-rail-bookmark svg { width: 18px; height: 18px; }
    speaker (.tile-speaker), never the muted grey of a disabled control. */
 .finder-hit-glyph-open { position: relative; width: auto; flex: none; margin-bottom: 10px; }
 html:root .finder-hit-glyph-open > .tile-copy { --tile-copy-size: 22px; --tile-copy-hit-area: 9px; }
-/* Outline-based Finder tiles keep their recorded drawings; only the hint overlay
-   uses the same smaller, centred glyph-relative square as other tile targets. */
+/* Finder matches contain a canvas rather than a text tile: frame the whole square,
+   so the hover target follows both the Grid and List canvas sizes. */
 .finder-hit-glyph-open.lesson-hint-char { font-size: 68px; }
-.finder-hit-glyph-open.lesson-hint-char::before { inset: 50% auto auto 50%; width: var(--glyph-hint-frame-size); height: var(--glyph-hint-frame-size); transform: translate(-50%, -50%); }
+.finder-hit-glyph-open.lesson-hint-char::before { inset: 0; width: 100%; height: 100%; transform: none; border-radius: 0; }
 .finder-hit-text { margin-top: 6px; }
 .finder-hit-similar { position: absolute; display: inline-flex; align-items: center; justify-content: center; padding: 0; border: 1px solid transparent; border-radius: var(--control-radius); background: none; color: var(--foreground); cursor: pointer; outline-offset: 1px; transition: border-color .2s, color .2s; }
 .finder-hit-similar:is(:hover, :focus-visible) { border-color: var(--card-ink, var(--primary)); color: var(--card-ink, var(--primary)); }
