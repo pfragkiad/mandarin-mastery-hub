@@ -6936,7 +6936,8 @@ html:root .daily-hero-copy > p {
 .card-face-selector { display: flex; width: calc(100% - 34px); min-width: 0; margin-bottom: var(--detail-section-gap, 16px); }
 .card-face .decomposition-section, .card-face .etymology-section { margin-top: 0; }
 /* Wrap whole tabs when their labels no longer fit; never squeeze neighbouring names together. */
-.card-view-tabs [role='tab'] { min-width: 0; padding-inline: 6px; }
+.card-view-tabs [role='tab'] { min-width: 0; padding-inline: 6px; gap: 6px; }
+.card-view-tabs [role='tab'] > svg { width: 16px; height: 16px; flex-shrink: 0; }
 /* All four tabs share the row equally wherever the longest label (Decomposition) fits an equal
    share; a narrower row gives that label a wider share instead, so no label is ever cut. The row
    measures itself (container query), so a narrowed detail card behaves like a small screen. */

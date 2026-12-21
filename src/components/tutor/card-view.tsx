@@ -1,4 +1,7 @@
 import { useEffect, useState } from 'react';
+import { GitBranch, TextQuote } from 'lucide-react';
+import { PracticeIcon } from './practice-icons';
+import { EtymologyIcon } from './etymology-icon';
 import { useNavigate, useSearch } from '@tanstack/react-router';
 import { Tabs, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { practiceMode, type PracticeMode } from '@/lib/practice-mode';
@@ -89,10 +92,10 @@ export function useEmptyUsage(key: string) {
 export function CardViewTabs({ view, onChange, usageEmpty = false, decomposition = false, etymology = false }: { view: CardView; onChange: (view: CardView) => void; usageEmpty?: boolean; decomposition?: boolean; etymology?: boolean }) {
   return <Tabs value={view} onValueChange={value => onChange(parseCardView(value))} className="practice-mode-tabs card-view-tabs">
     <TabsList aria-label="Card view" className="grid w-full grid-cols-4">
-      <TabsTrigger value="details" disabled={usageEmpty} title={usageEmpty ? 'No usage examples recorded' : undefined}>Usage</TabsTrigger>
-      <TabsTrigger value="practice">Draw</TabsTrigger>
-      <TabsTrigger value="decomposition" disabled={!decomposition} title={decomposition ? undefined : 'No breakdown recorded'}>Decomposition</TabsTrigger>
-      <TabsTrigger value="etymology" disabled={!etymology} title={etymology ? undefined : 'No etymology notes recorded'}>Etymology</TabsTrigger>
+      <TabsTrigger value="details" disabled={usageEmpty} title={usageEmpty ? 'No usage examples recorded' : undefined}><TextQuote aria-hidden="true"/>Usage</TabsTrigger>
+      <TabsTrigger value="practice"><PracticeIcon aria-hidden="true"/>Draw</TabsTrigger>
+      <TabsTrigger value="decomposition" disabled={!decomposition} title={decomposition ? undefined : 'No breakdown recorded'}><GitBranch aria-hidden="true"/>Decomposition</TabsTrigger>
+      <TabsTrigger value="etymology" disabled={!etymology} title={etymology ? undefined : 'No etymology notes recorded'}><EtymologyIcon aria-hidden="true"/>Etymology</TabsTrigger>
     </TabsList>
   </Tabs>;
 }
