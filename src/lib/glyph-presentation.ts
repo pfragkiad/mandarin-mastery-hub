@@ -41,15 +41,21 @@ export function pureComponentForm(glyph: string): boolean {
   return radicalIdentity(glyph).kind === 'variant' && !DUAL_CHARACTERS.has(glyph);
 }
 
+/** Classification-only source fragments are not learner meanings. The longer quoted form
+ * occurs in CC-CEDICT ("bird" radical in Chinese characters…), while Unihan usually has
+ * only the index note. Keep this conservative: ordinary prose mentioning a radical stays. */
+const catalogueMeaningNote = /^(?:(?:(?:simplified\s+form\s+of\s+(?:the\s+)?)?Kang[xz]i\s+)?rad(?:ical)?\.?\s*(?:no\.?|number)?\s*#?\s*\d+|(?:["“][^"”]+["”]\s+)?radical in Chinese characters \(Kang[xz]i radical\s+\d+\))$/i;
+
 /** Drop source "rad. 53" / "radical number 94" / "Kangxi radical 134" / "simplified form of Kangxi
- * radical 199" notes from displayed
+ * radical 199" and classification-only "radical in Chinese characters" notes from displayed
  * translations; the Kangxi index already appears in its own places. The source data also
  * carries the misspelling "Kangzi radical 134" (臼), so both spellings are dropped.
- * Keeps the original when nothing else remains. */
+ * Keeps the original when nothing else remains. Recorded source rows and catalogue metadata
+ * stay unchanged, so the information popup can still disclose the exact source wording. */
 export function displayMeaning(meaning: string): string {
   // "simplified form of (the) Kangxi radical 199" (麦, 韦, 齿) is the same kind of index note:
   // the card's Radical #N pill now names it, so the simplified and traditional tiles read alike.
-  const parts = meaning.split(/;\s*/).filter(part => !/^(?:(?:simplified\s+form\s+of\s+(?:the\s+)?)?Kang[xz]i\s+)?rad(?:ical)?\.?\s*(?:no\.?|number)?\s*#?\s*\d+$/i.test(part.trim()));
+  const parts = meaning.split(/;\s*/).filter(part => !catalogueMeaningNote.test(part.trim()));
   return parts.length ? parts.join('; ') : meaning;
 }
 

@@ -61,6 +61,18 @@ describe('radicals and components keep their own translation', () => {
     expect(glyphMeaning('Components', '丨', 'gǔn', 'component-specific description')).toBe('component-specific description');
   });
 
+  it('鸟 and 鳥 never show radical-classification wording as a primary or fallback meaning', () => {
+    for (const [kind, glyph] of [['Characters', '鸟'], ['Components', '鸟'], ['Radicals', '鳥']] as const) {
+      const record = entry(kind, glyph);
+      const lead = glyphLead(kind, glyph, record.pinyin, record.meaning);
+      expect(lead.lead).toBe('bird');
+      expect(lead.full).not.toMatch(/radical in Chinese characters|Kangxi radical 196/);
+    }
+    // Only presentation changes: both recorded dictionary sources retain their exact text.
+    expect(catalog.readingMeanings['鸟']?.readings['niǎo']).toContain('"bird" radical in Chinese characters (Kangxi radical 196)');
+    expect(catalog.characters.find(row => row[0] === '鸟')?.[2]).toBe('bird; Kangxi radical 196');
+  });
+
   it('component 占 shows its reviewed primary meaning, not its original Unihan overview', () => {
     const component = entry('Components', '占');
     expect(catalog.components.find(row => row[0] === '占')?.[2]).toBe('divine; observe; versify');

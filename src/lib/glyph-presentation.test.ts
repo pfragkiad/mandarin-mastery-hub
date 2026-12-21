@@ -17,6 +17,12 @@ describe('displayMeaning', () => {
     expect(displayMeaning('Kangxi radical 35; go slowly')).toBe('go slowly');
   });
 
+  it('omits a quoted radical-classification phrase without removing lexical senses', () => {
+    expect(displayMeaning('bird; "bird" radical in Chinese characters (Kangxi radical 196); (dialect) to pay attention to'))
+      .toBe('bird; (dialect) to pay attention to');
+    expect(displayMeaning('radical in Chinese characters (Kangxi radical 2); above')).toBe('above');
+  });
+
   it('omits abbreviated source notes like "rad. 90"', () => {
     expect(displayMeaning('half of tree trunk; rad. no. 90')).toBe('half of tree trunk');
   });

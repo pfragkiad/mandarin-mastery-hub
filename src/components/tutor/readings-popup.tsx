@@ -10,6 +10,7 @@ import { SectionPlaceholder } from './section-placeholder';
 import { MeaningText } from './meaning-text';
 import { scriptGroup } from '@/lib/character-variants';
 import { supplementaryReadingUsage } from '@/lib/translation-senses';
+import { displayMeaning } from '@/lib/glyph-presentation';
 
 /** Keep a dragged form inside the viewport, preserving a small reachable edge margin. */
 export function readingsDragDelta(delta: number, start: number, size: number, viewport: number): number {
@@ -76,7 +77,9 @@ export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview,
   const title = meanings ? 'All meanings' : 'All readings';
   const trigger = <Button variant="outline" size="sm" className="more-readings-badge" aria-label={`${title} of ${glyph}: ${label}`} onPointerDown={event => placeFrom(event.currentTarget)} onKeyDown={event => placeFrom(event.currentTarget)} onClick={event => event.stopPropagation()}>{label}</Button>;
   // Cantonese text stays in its own entry below; classifier lists stay with their reading.
-  const overviewText = overview ? supplementaryReadingUsage(overview.meaning).main.trim() : '';
+  // The overview is learner-facing too: remove classification-only index notes just like
+  // card translations, without altering the original row retained in source metadata.
+  const overviewText = overview ? displayMeaning(supplementaryReadingUsage(overview.meaning).main).trim() : '';
   const content = !settled
     ? <SectionPlaceholder heading={null} label="Readings" shape="text" rows={Math.min(4, Math.max(2, count))}/>
     : <><ReadingMeanings header={overviewText && overview ? <div className="reading-meaning readings-overview"><span className="readings-overview-label">Character overview (Unihan)</span><span lang="en" className="reading-first-sense reading-single-sense readings-overview-text"><span className="translation-sense-number" aria-hidden="true"/><span className="translation-sense-text"><MeaningText text={overviewText} notes/></span></span></div> : undefined} ownForms={scriptGroup(glyph)} items={items} sourceItems={sourceItems} speaker={speaker} translationPopup expandSingle={meanings} reviewed={reviewed?.entries[glyph]} primary={primary} currentReading={currentReading} currentMeaning={currentMeaning}/></>;

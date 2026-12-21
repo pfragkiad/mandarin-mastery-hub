@@ -42,6 +42,18 @@ describe('Readings popup loading', () => {
     expect(overview?.querySelector('[aria-label="Audio wèi"]')).toBeNull();
  });
 
+ it('cleans the Unihan overview while retaining exact catalogue metadata', async () => {
+    const reviewed = JSON.parse(readFileSync('public/data/translation-senses.json', 'utf8')) as ReviewedTranslationFile;
+    const row = reviewed.entries['鸟']!['niǎo']!;
+    render(<ReadingsPopup count={1} glyph="鸟" overview={{ readings: ['niǎo'], meaning: 'bird; Kangxi radical 196' }} items={[{ reading: row.pinyin, meaning: row.originalText }]} speaker={() => null}/>);
+    fireEvent.click(screen.getByRole('button', { name: 'All readings of 鸟: +1 reading' }));
+    pending.resolve?.(reviewed);
+    await waitFor(() => expect(document.querySelector('.readings-overview-text')).toHaveTextContent('bird'));
+    expect(document.querySelector('.readings-overview-text')?.textContent).toBe('bird');
+    // MeaningText presents the parenthesised index as an italic note without literal brackets.
+    expect(document.querySelector('.reading-translation-metadata')?.textContent).toContain('"bird" radical in Chinese characters Kangxi radical 196');
+ });
+
  it('marks the designated primary reading in the opened form', async () => {
     const { container } = render(<ReadingsPopup count={2} glyph="了" primary="le" items={[{ reading: 'le', meaning: 'particle of completed action' }, { reading: 'liǎo', meaning: 'to finish' }]} speaker={() => null}/>);
     fireEvent.click(screen.getByRole('button', { name: 'All readings of 了: +2 readings' }));
