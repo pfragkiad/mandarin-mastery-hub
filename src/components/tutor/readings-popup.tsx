@@ -3,7 +3,7 @@ import { CloseButton } from '@/components/ui/close-button';
 import { Button } from '@/components/ui/button';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { Sheet, SheetContent, SheetTitle } from '@/components/ui/sheet';
-import { DetailSheetResizeHandle, floatingFormScrollKeys, useDetailSheetResize, usePopoverLeftPin } from './detail-sheet';
+import { DetailSheetResizeHandle, floatingFormScrollKeys, floatingFormWheel, useDetailSheetResize, usePopoverLeftPin } from './detail-sheet';
 import { ReadingMeanings } from './reading-meanings';
 import { loadReviewedTranslationSenses, type MatchedMeaning, type ReviewedTranslationFile } from '@/lib/reviewed-translation-senses';
 import { SectionPlaceholder } from './section-placeholder';
@@ -98,7 +98,7 @@ export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview,
   // The dragged width belongs to this opening only, so it is dropped when the form closes.
   return <Popover open={open} onOpenChange={next => { if (!next) { resize.reset(); leftPin.release(); } setOpen(next); }}>
     <PopoverTrigger asChild>{trigger}</PopoverTrigger>
-    <PopoverContent ref={node => { sheetRef.current = node; resize.sheet.current = node; }} style={{ ...resize.style, translate: `${position.x}px ${position.y}px` }} className="readings-form readings-popover" align="start" side={side} {...leftPin.props} collisionPadding={24} aria-label={`${title} of ${glyph}`} onKeyDown={floatingFormScrollKeys('.readings-form-body')} onClick={event => event.stopPropagation()}>
+    <PopoverContent ref={node => { sheetRef.current = node; resize.sheet.current = node; }} style={{ ...resize.style, translate: `${position.x}px ${position.y}px` }} className="readings-form readings-popover" align="start" side={side} {...leftPin.props} collisionPadding={24} aria-label={`${title} of ${glyph}`} onKeyDown={floatingFormScrollKeys('.readings-form-body')} onWheel={floatingFormWheel('.readings-form-body')} onClick={event => event.stopPropagation()}>
       {/* Drag only the title band; close, speakers and meaning expanders stay independent. */}
       <div className="readings-form-heading" onPointerDown={event => {
         if (event.button !== 0 || (event.target as HTMLElement).closest('button') || !resize.sheet.current) return;

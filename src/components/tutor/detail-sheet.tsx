@@ -1,4 +1,4 @@
-import type { KeyboardEvent as ReactKeyboardEvent } from 'react';
+import type { KeyboardEvent as ReactKeyboardEvent, WheelEvent as ReactWheelEvent } from 'react';
 import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, type ReactNode } from 'react';
 import { ArrowLeft, ArrowRight, ChevronDown, LayoutGrid } from 'lucide-react';
 import { CloseButton } from '@/components/ui/close-button';
@@ -508,5 +508,30 @@ export function floatingFormScrollKeys(scrollSelector: string) {
     event.preventDefault();
     event.stopPropagation();
     scroller.scrollBy({ top: step });
+  };
+}
+
+/** Wheel/touchpad scrolling for a floating form (hint, readings) opened above a detail
+ * form. The detail form's scroll lock cancels wheel events outside itself, which left the
+ * floating form unable to scroll. Input: the selector of the form's own scroll area. When
+ * the browser's own scrolling was cancelled, the nearest scrollable area under the pointer
+ * inside this form (or that default area) is moved by the same distance instead. */
+export function floatingFormWheel(scrollSelector: string) {
+  return (event: ReactWheelEvent<HTMLElement>) => {
+    // A readings form opened from a hint handles its own wheel; the hint below stays put.
+    event.stopPropagation();
+    if (event.ctrlKey) return;
+    const form = event.currentTarget;
+    const native = event.nativeEvent;
+    let scroller: HTMLElement | null = null;
+    for (let node = event.target as HTMLElement | null; node && form.contains(node); node = node.parentElement) {
+      if (node.scrollHeight > node.clientHeight + 1 && /auto|scroll/.test(getComputedStyle(node).overflowY)) { scroller = node; break; }
+    }
+    scroller ??= form.querySelector<HTMLElement>(scrollSelector);
+    if (!scroller) return;
+    const area = scroller;
+    const unit = native.deltaMode === 1 ? 16 : native.deltaMode === 2 ? area.clientHeight : 1;
+    // Decide after every listener has run: only a cancelled wheel needs the manual move.
+    setTimeout(() => { if (native.defaultPrevented) area.scrollTop += native.deltaY * unit; });
   };
 }
