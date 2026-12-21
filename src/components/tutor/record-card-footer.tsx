@@ -370,8 +370,11 @@ export function DetailRecordActions({ practice, hanzi, onNavigate, onPractice, s
 /** Quick-card actions share the existing button and section icons, but all four
  * target one exact glyph record, never a containing word or a separate writer.
  * Current targets switch the mounted card without adding a history entry. */
-export function HintRecordActions({ hanzi, destination, onNavigate, onCurrentAction, internetSearch }: {
+export function HintRecordActions({ hanzi, destination, onNavigate, onCurrentAction, internetSearch, decomposition = false, etymology = false }: {
   hanzi: string;
+  /** Availability belongs to the exact destination card, including radical form keys. */
+  decomposition?: boolean;
+  etymology?: boolean;
   destination?: { id: string; tab: LibraryKind; variant?: string | undefined } | undefined;
   onNavigate: () => void;
   onCurrentAction?: ((action: 'trace' | 'recall' | 'decomposition' | 'etymology') => void) | undefined;
@@ -388,6 +391,7 @@ export function HintRecordActions({ hanzi, destination, onNavigate, onCurrentAct
       const content = <><Icon aria-hidden="true"/><span>{label}</span></>;
       const props = { variant: 'outline' as const, size: 'sm' as const, className: action === 'recall' ? 'card-expert-action' : 'card-practice-action', title: `${label} ${hanzi}`, 'aria-label': `${label} ${hanzi}` };
       if ((action === 'trace' || action === 'recall') && drawUnavailable(hanzi)) return <Button key={action} {...props} disabled className={`${props.className} is-draw-unavailable`} title={`No stroke order recorded for ${hanzi}`}>{content}</Button>;
+      if ((action === 'decomposition' && !decomposition) || (action === 'etymology' && !etymology)) return <Button key={action} {...props} disabled className={`${props.className} is-draw-unavailable`} title={action === 'decomposition' ? `No breakdown recorded for ${hanzi}` : `No etymology notes recorded for ${hanzi}`}>{content}</Button>;
       return onCurrentAction
         ? <Button key={action} {...props} onClick={() => { onNavigate(); onCurrentAction(action); }}>{content}</Button>
         : <Button key={action} {...props} asChild><Link to="/characters" search={{ ...destination, card: action === 'trace' || action === 'recall' ? 'practice' : action, ...(action === 'recall' ? { mode: 'recall' as const } : {}) }} onClick={onNavigate}>{content}</Link></Button>;

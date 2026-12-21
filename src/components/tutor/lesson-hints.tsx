@@ -26,7 +26,12 @@ import { MeaningText, withoutRepeatedMeaningReading } from './meaning-text';
 import { PairedReadings } from './paired-readings';
 import { pairedReadingRows } from '@/lib/meaning-pointers';
 import { catalog, primaryReadings } from '@/lib/catalog-store';
-import { libraryEntries } from '@/lib/character-library';
+import { glyphDecomposition, libraryEntries } from '@/lib/character-library';
+import { radicalFamily } from '@/lib/radical-strokes';
+import { decompositionHasContent } from '@/lib/character-enrichment';
+import { hasKnownDecomposition } from '@/lib/ids-tree';
+import { useCharacterEnrichment } from './character-enrichment';
+import { etymologyHasContent, useEtymologyView } from './etymology-section';
 import { UsageLabel } from './usage-label';
 import { kindRankSource, parseRankSource } from '@/lib/usage-frequency';
 import { DetailExampleReference } from './detail-example-reference';
@@ -305,6 +310,21 @@ function HintCard({ glyph, word, radicals, currentReading, currentMeaning, onClo
   const actionGlyph = currentGlyph ?? allHints.find(row => row.kind === 'Characters')
     ?? allHints.find(row => row.kind === 'Components') ?? hint;
   const actionHanzi = actionGlyph?.glyph ?? glyph;
+  // Match the destination card's exact tree and family-qualified notes, not a
+  // containing word or a look-alike family heading. Unknown trees may gain a
+  // validated G-source alternative through the same loader used by details.
+  const actionTree = glyphDecomposition(actionHanzi).decomposition;
+  const actionEnrichment = useCharacterEnrichment(actionHanzi,
+    actionTree && !hasKnownDecomposition(actionTree.root) ? actionTree.root : undefined);
+  const actionFamily = actionGlyph?.kind === 'Radicals' && actionGlyph.radicalNumber
+    ? radicalFamily(actionGlyph.radicalNumber) : undefined;
+  const actionFormKey = actionGlyph?.search.variant
+    ?? actionFamily?.forms.find(form => form.character === actionHanzi)?.key;
+  const actionEtymology = useEtymologyView(actionGlyph ? {
+    recordId: actionGlyph.id, glyph: actionHanzi,
+    familyId: actionFamily?.id, formKey: actionFormKey,
+  } : null, Boolean(actionGlyph));
+  const actionDecompositionAvailable = Boolean(actionTree && decompositionHasContent(actionTree.root, actionEnrichment));
   const hasCurrent = Boolean(currentGlyph || currentWord);
   // Replacing only the face/mode preserves the exact record, filters, variant and
   // history entry; the hint closes before the same card's writer is shown.
@@ -504,6 +524,7 @@ function HintCard({ glyph, word, radicals, currentReading, currentMeaning, onClo
     </div>
     </div>
     <HintRecordActions hanzi={actionHanzi} destination={actionGlyph?.search}
+      decomposition={actionDecompositionAvailable} etymology={actionEtymology === undefined || etymologyHasContent(actionEtymology)}
       onNavigate={() => { if (!currentGlyph) rememberReturn(); onClose(); }}
       onCurrentAction={currentGlyph ? switchCurrent : undefined}
       internetSearch={!hasCurrent && preferences.cardExamplesLinks === true ? externalExampleSources(actionHanzi)[0] : undefined}/>
