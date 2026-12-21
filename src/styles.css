@@ -7650,8 +7650,8 @@ html:root .translation-qualifier.translation-qualifier .tile-speaker > svg.lucid
 .dictionary-example-list { display: grid; gap: 10px; min-width: 0; margin-top: 8px; }
 .dictionary-example { display: grid; gap: 2px; min-width: 0; }
 .dictionary-example-heading { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; min-width: 0; }
-.dictionary-example-hanzi { font-family: var(--font-hanzi); font-size: 1.125em; font-style: normal; line-height: 1.4; }
-html:root .dictionary-example-heading .meaning-reading.example-pinyin-row { display: inline-flex; align-items: center; min-width: 0; font-style: normal; }
+.dictionary-example-hanzi { font-family: var(--font-hanzi); font-size: 1.5em; font-style: normal; line-height: 1.4; }
+html:root .dictionary-example-heading .meaning-reading.example-pinyin-row { display: inline-flex; align-items: center; column-gap: var(--pronunciation-group-gap); min-width: 0; font-style: normal; }
 .dictionary-example-heading .meaning-reading-control { display: inline-flex; align-items: center; }
 .dictionary-example-translation { min-width: 0; overflow-wrap: anywhere; }
 
