@@ -5,6 +5,7 @@ import { DecompositionTree } from './decomposition-tree';
 import { SourceGlyphs } from './character-enrichment';
 import { playCharacter } from '@/lib/catalog-store';
 import { pronunciationAvailable } from '@/lib/audio';
+import { lessonGlyphHints } from '@/lib/lesson-hints';
 const hints = vi.hoisted(() => ({ enabled: false, open: vi.fn(), card: undefined as undefined | ((close: () => void) => ReactNode), radicals: undefined as number[] | undefined }));
 vi.mock('./sentence-section', () => ({ SentenceHints: ({ children }: { children: ReactNode }) => children }));
 vi.mock('./lesson-hints', () => ({
@@ -34,6 +35,16 @@ vi.mock('./use-pronunciation-availability', () => ({
 }));
 
 describe('Decomposition component audio', () => {
+  it('shows the same validated ⺍ variant translation as its hint, not the positional description', () => {
+    const { container } = render(<DecompositionTree node={{ glyph: '⺍', position: 'top' }} owner="学"/>);
+    const meaning = container.querySelector('.decomposition-meaning');
+    const hint = lessonGlyphHints('⺍', false).find(item => item.kind === 'Components');
+    expect(hint?.meaning).toContain('small, tiny, insignificant');
+    expect(meaning?.textContent).toBe(hint?.meaning);
+    expect(meaning?.textContent).not.toContain('Top-position component');
+    expect(screen.getByText('xiǎo')).toBeInTheDocument();
+  });
+
   it('collapses and reopens a branch without losing its recorded children', () => {
     const { container } = render(<DecompositionTree node={{ glyph: '⿱', position: 'root', children: [{ glyph: '木', position: 'top' }] }}/>);
     fireEvent.click(screen.getByRole('button', { name: 'Collapse ⿱ decomposition' }));
