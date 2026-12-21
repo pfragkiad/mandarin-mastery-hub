@@ -55,6 +55,16 @@ describe('four card tabs', () => {
     expect(resolveCardView('decomposition', { usageEmpty: true, decomposition: false, etymology: true })).toBe('practice');
     expect(resolveCardView('decomposition', { ...all, usageEmpty: true })).toBe('decomposition');
   });
+
+  it('never opens Draw without a recorded outline', () => {
+    const all = { usageEmpty: false, decomposition: true, etymology: true, draw: false };
+    expect(resolveCardView('practice', all)).toBe('details');
+    expect(resolveCardView('details', { ...all, usageEmpty: true })).toBe('decomposition');
+    expect(resolveCardView('practice', { ...all, usageEmpty: true, decomposition: false })).toBe('etymology');
+    // Nothing recorded at all: the card stays on Usage instead of an empty writing square.
+    expect(resolveCardView('details', { usageEmpty: true, decomposition: false, etymology: false, draw: false })).toBe('details');
+    expect(resolveCardView('practice', { usageEmpty: true, decomposition: false, etymology: false, draw: false })).toBe('details');
+  });
 });
 
 /** Owner rule: a card whose Usage tab has nothing to show opens Practice directly. */

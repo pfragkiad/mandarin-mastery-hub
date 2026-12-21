@@ -179,6 +179,9 @@ it('opens the 肉 #130 quick card for 月 in 腰, not the 月 #74 moon records',
     fireEvent.click(screen.getByRole('button', { name: '月: quick card' }));
     const card = render(<>{hints.card?.(() => {})}</>).container;
     expect(card.textContent).toContain('Radical #130');
+    const target = card.querySelector('a.lesson-hint-word-target');
+    expect(target?.classList.contains('lesson-hint-word-arrow')).toBe(true);
+    expect(target?.querySelector('svg')).not.toBeNull();
     expect(card.textContent).toContain('ròu');
     expect(card.textContent).not.toContain('#74');
     expect(card.textContent).not.toContain('yuè');

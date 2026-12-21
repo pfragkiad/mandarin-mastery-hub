@@ -3,6 +3,7 @@
 // 2. character-reading recording for the exact glyph + reading (never a different tone)
 // 3. Fish Audio only for missing multi-character recordings, then a validated browser Mandarin voice
 
+import { readingKey } from './reading-groups';
 import { adminAccessCode } from './admin-access';
 
 export type AudioAttachment = { url: string; source: string; license: string; recordingKind?: string | null; /** Names the record a borrowed recording was made for (the stroke ㇒ playing the radical 丿's syllable clip), so the credit survives into the candidate label. */ via?: string };
@@ -113,7 +114,7 @@ export function audioCandidates(req: AudioRequest): AudioCandidate[] {
   if (glyphs.length === 1 && req.reading) {
     // A word recording cannot establish a constituent character's pronunciation;
     // only the exact single-glyph reading is eligible for this tier.
-    const match = req.characterAudio?.find(c => c.glyph === glyphs[0] && c.reading === req.reading);
+    const match = req.characterAudio?.find(c => c.glyph === glyphs[0] && readingKey(c.reading) === readingKey(req.reading!));
     if (match) list.push({ kind: 'recording', tier: 'character-reading', attachment: match, label: recordingLabel(match) });
   }
   // A recording made for a different glyph that says this exact syllable and tone: ㇒ records
@@ -121,7 +122,7 @@ export function audioCandidates(req: AudioRequest): AudioCandidate[] {
   // name. Only an exact reading match qualifies, it never outranks the entry's own recording,
   // and the attachment keeps its source, licence and the radical it was recorded for.
   if (req.reading) for (const alt of req.alternativeAudio ?? []) {
-    if (alt.reading === req.reading) list.push({ kind: 'recording', tier: 'radical-reading', attachment: alt, label: recordingLabel(alt) });
+    if (readingKey(alt.reading) === readingKey(req.reading)) list.push({ kind: 'recording', tier: 'radical-reading', attachment: alt, label: recordingLabel(alt) });
   }
   if (standaloneTtsReading(req.reading)) list.push({ kind: 'tts', label: ttsLabel(req.text) });
   return list;

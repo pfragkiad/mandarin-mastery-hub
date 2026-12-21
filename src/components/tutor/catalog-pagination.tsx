@@ -96,7 +96,11 @@ export function CatalogPagination({ range, total, totalExtra, current, pages, on
     chooseMode(rankAvailable && saved !== 'page' ? 'rank' : 'page', false);
     setOpen(true);
   };
-  return <div ref={innerRef} className={`catalog-pagination${top ? ' catalog-pagination-top' : ''}`}>
+  // Library grids whose whole result fits the smallest page (10 or fewer records) have nothing
+  // to page or resize: both rows go blank but keep their height, so the cards never jump up
+  // (owner rule 2026-12-21). Small example lists (examplePerPage) keep their own rules.
+  const short = Boolean(perPage) && total <= 10;
+  return <div ref={innerRef} className={`catalog-pagination${top ? ' catalog-pagination-top' : ''}${short ? ' is-short-result' : ''}`}>
     <div className="catalog-pagination-left">
     {pages > 1 && <div className="catalog-pagination-navigation">
       {pages >= 7 && <NavigationShortcuts context="pages" enabled={showShortcuts}><Button variant="ghost" size="icon" aria-label="First page" {...(showShortcuts ? {} : { title: 'First page' })} disabled={current <= 1} onClick={() => onPageChange(1)}><ChevronsLeft/></Button></NavigationShortcuts>}

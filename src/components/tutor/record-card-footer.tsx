@@ -1,4 +1,4 @@
-import { TextQuote, ArrowUpRight, Bookmark, Check, ScanSearch, Settings2, GitBranch } from 'lucide-react';
+import { ChevronRight, ArrowUpRight, Bookmark, Check, ScanSearch, Settings2, GitBranch } from 'lucide-react';
 import { EtymologyIcon } from './etymology-icon';
 import { Children, Fragment, isValidElement, useEffect, useRef, useState } from 'react';
 import { Popover, PopoverAnchor, PopoverContent } from '@/components/ui/popover';
@@ -6,6 +6,7 @@ import { useWorkspace, type BookmarkRangeSelection } from './workspace';
 import { DEFAULT_COLLECTION_ID } from '@/lib/collections';
 import { ExpertPracticeIcon, PracticeIcon } from './practice-icons';
 import { useRailHanziTop } from './use-rail-hanzi-top';
+import { drawUnavailable } from '@/lib/stroke-availability';
 import { requestDetailSectionScroll } from '@/lib/detail-section-scroll';
 import { Link } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
@@ -277,15 +278,17 @@ export function CardSideRail({ hanzi, bookmarked, onBookmark, indicators, record
   </div>;
 }
 
-/** Shared Usage action, styled as a peer of Trace and Recall.
- * Callers retain exact destinations/return trails via a link renderer or callback;
- * the label, quotation icon and outline button are never recreated by individual pages. */
+/** Shared "open this record" action: a prominent circled chevron (owner rule 2026-12-21).
+ * It replaced the labelled Usage button because the card it opens may have no usage at all
+ * (齉), so it promises only the record's detail card. Section shortcuts (In a word…) stay
+ * in the side rail. Callers retain exact destinations/return trails via a link renderer or
+ * callback; the icon, circle and accessible name are never recreated by individual pages. */
 export function CardDetailsAction({ hanzi, onDetails, renderLink, className = '' }: {
   hanzi: string;
   className?: string;
 } & ({ onDetails: () => void; renderLink?: never } | { renderLink: (content: ReactNode) => ReactElement; onDetails?: never })) {
-  const content = <><TextQuote aria-hidden="true"/><span className="card-action-label">Usage</span></>;
-  return <Button asChild={Boolean(renderLink)} variant="outline" size="sm" className={`card-details-action card-practice-action ${className}`} title={`Open usage for ${hanzi}`} aria-label={`Open usage for ${hanzi}`} onClick={onDetails}>{renderLink ? renderLink(content) : content}</Button>;
+  const content = <ChevronRight aria-hidden="true"/>;
+  return <Button asChild={Boolean(renderLink)} variant="outline" size="icon" className={`card-details-action card-open-action ${className}`} title={`Open details for ${hanzi}`} aria-label={`Open details for ${hanzi}`} onClick={onDetails}>{renderLink ? renderLink(content) : content}</Button>;
 }
 
 /** One writing action for every card and detail panel. Callers keep exact glyph,
@@ -302,6 +305,9 @@ export function CardPracticeAction({ hanzi, mode, practice, onNavigate, onPracti
   const recall = mode === 'recall';
   const label = recall ? 'Recall' : 'Trace';
   const Icon = recall ? ExpertPracticeIcon : PracticeIcon;
+  // Confirmed absence of a handwriting outline (never for strokes, which have their own
+  // rule): the action stays in its place, disabled and struck through like the Draw tab.
+  if (!practice?.stroke && drawUnavailable(practice?.character ?? hanzi)) return <Button variant="outline" size="sm" disabled className={`${recall ? 'card-expert-action' : 'card-practice-action'} is-draw-unavailable`} aria-label={`${label} ${hanzi}`} title={`No stroke order recorded for ${hanzi}`}><Icon aria-hidden="true"/><span className="card-action-label">{label}</span></Button>;
   if (onPractice) return <Button variant="outline" size="sm" className={recall ? 'card-expert-action' : 'card-practice-action'} aria-label={`${label} ${hanzi}`} title={`${label} ${hanzi}`} onClick={() => { onNavigate?.(); onPractice(mode); }}><Icon aria-hidden="true"/><span className="card-action-label">{label}</span></Button>;
   // Hints know the exact containing vocabulary record; bypass headword resolution
   // so duplicate spellings retain their identity and the tapped character's position.
@@ -319,7 +325,8 @@ export function CardPracticeActions({ hanzi, practice, onNavigate, onPractice }:
   return <><CardPracticeAction hanzi={hanzi} mode="trace" practice={practice} onNavigate={onNavigate} onPractice={onPractice}/><CardPracticeAction hanzi={hanzi} mode="recall" practice={practice} onNavigate={onNavigate} onPractice={onPractice}/></>;
 }
 
-/** Full record cards share Usage, Trace, Recall and optional Web in that order.
+/** Full record cards share Trace, Recall and optional Web in that order, then the circled
+ * chevron at the bottom right, centred on the side rail's column and on this action row.
  * onDetails opens the exact existing record; small reference/hint cards keep their own arrows.
  * The caller owns bookmark state, and hides the footer bookmark when a top rail/header owns it. */
 export function RecordCardFooter({ metadata, hanzi, bookmarked, onBookmark, practice, footerRef, internetSearch, hideBookmark = false, hidePractice = false, onDetails }: {
@@ -336,10 +343,9 @@ export function RecordCardFooter({ metadata, hanzi, bookmarked, onBookmark, prac
   onDetails?: () => void;
 }) {
   return <div className="word-card-bottom" ref={footerRef}><span>{metadata}</span><div className="daily-hero-actions card-labelled-actions">
-    {onDetails && <CardDetailsAction hanzi={hanzi} onDetails={onDetails}/>}
     {!hidePractice && <CardPracticeActions hanzi={hanzi} practice={practice}/>}
     {internetSearch && <WebSearchAction source={internetSearch} hanzi={hanzi}/>}
-  </div>{!hideBookmark && <Button variant="ghost" size="icon" className="card-bookmark-action card-footer-bookmark" title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, hanzi)} aria-pressed={bookmarked} onClick={onBookmark}><Bookmark className={bookmarked ? 'bookmark-saved' : ''}/></Button>}</div>;
+  </div>{onDetails && <CardDetailsAction hanzi={hanzi} onDetails={onDetails}/>}{!hideBookmark && <Button variant="ghost" size="icon" className="card-bookmark-action card-footer-bookmark" title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, hanzi)} aria-pressed={bookmarked} onClick={onBookmark}><Bookmark className={bookmarked ? 'bookmark-saved' : ''}/></Button>}</div>;
 }
 
 /**
@@ -364,8 +370,11 @@ export function DetailRecordActions({ practice, hanzi, onNavigate, onPractice, s
 /** Quick-card actions share the existing button and section icons, but all four
  * target one exact glyph record, never a containing word or a separate writer.
  * Current targets switch the mounted card without adding a history entry. */
-export function HintRecordActions({ hanzi, destination, onNavigate, onCurrentAction, internetSearch }: {
+export function HintRecordActions({ hanzi, destination, onNavigate, onCurrentAction, internetSearch, decomposition = false, etymology = false }: {
   hanzi: string;
+  /** Availability belongs to the exact destination card, including radical form keys. */
+  decomposition?: boolean;
+  etymology?: boolean;
   destination?: { id: string; tab: LibraryKind; variant?: string | undefined } | undefined;
   onNavigate: () => void;
   onCurrentAction?: ((action: 'trace' | 'recall' | 'decomposition' | 'etymology') => void) | undefined;
@@ -381,6 +390,8 @@ export function HintRecordActions({ hanzi, destination, onNavigate, onCurrentAct
     {destination && actions.map(({ action, label, Icon }) => {
       const content = <><Icon aria-hidden="true"/><span>{label}</span></>;
       const props = { variant: 'outline' as const, size: 'sm' as const, className: action === 'recall' ? 'card-expert-action' : 'card-practice-action', title: `${label} ${hanzi}`, 'aria-label': `${label} ${hanzi}` };
+      if ((action === 'trace' || action === 'recall') && drawUnavailable(hanzi)) return <Button key={action} {...props} disabled className={`${props.className} is-draw-unavailable`} title={`No stroke order recorded for ${hanzi}`}>{content}</Button>;
+      if ((action === 'decomposition' && !decomposition) || (action === 'etymology' && !etymology)) return <Button key={action} {...props} disabled className={`${props.className} is-draw-unavailable`} title={action === 'decomposition' ? `No breakdown recorded for ${hanzi}` : `No etymology notes recorded for ${hanzi}`}>{content}</Button>;
       return onCurrentAction
         ? <Button key={action} {...props} onClick={() => { onNavigate(); onCurrentAction(action); }}>{content}</Button>
         : <Button key={action} {...props} asChild><Link to="/characters" search={{ ...destination, card: action === 'trace' || action === 'recall' ? 'practice' : action, ...(action === 'recall' ? { mode: 'recall' as const } : {}) }} onClick={onNavigate}>{content}</Link></Button>;

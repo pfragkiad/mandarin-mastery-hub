@@ -1,3 +1,4 @@
+import type { KeyboardEvent as ReactKeyboardEvent, WheelEvent as ReactWheelEvent } from 'react';
 import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, type ReactNode } from 'react';
 import { ArrowLeft, ArrowRight, ChevronDown, LayoutGrid } from 'lucide-react';
 import { CloseButton } from '@/components/ui/close-button';
@@ -36,7 +37,7 @@ export function detailSheetHeight(height: number, viewport: number): number {
  * storage is restored after hydration, and CSS caps it on smaller screens.
  * `anchored` marks a window pinned to one edge (an anchored popover): dragging then
  * grows it from that fixed edge (1x) instead of symmetrically from the middle (2x). */
-export function useDetailSheetResize(storageKey = 'tutor-detail-width', heightStorageKey?: string, expanded = false, { anchored = false, keepLeftEdge = false }: { anchored?: boolean; keepLeftEdge?: boolean } = {}) {
+export function useDetailSheetResize(storageKey = 'tutor-detail-width', heightStorageKey?: string, expanded = false, { anchored = false, keepLeftEdge = false, onBegin }: { anchored?: boolean; keepLeftEdge?: boolean; onBegin?: () => void } = {}) {
   const sheet = useRef<HTMLDivElement>(null);
   const drag = useRef<{ x: number; y: number; width: number; height: number; widthFactor: number; heightFactor: number } | null>(null);
   const pointer = useRef({ x: 0, y: 0 });
@@ -112,6 +113,7 @@ export function useDetailSheetResize(storageKey = 'tutor-detail-width', heightSt
     start: (event: React.PointerEvent<HTMLButtonElement>) => {
       if (event.button !== 0 || !sheet.current) return;
       event.preventDefault();
+      onBegin?.();
       const rect = sheet.current.getBoundingClientRect();
       leftEdge.current = keepLeftEdge ? rect.left : null;
       // Centred dialogs grow symmetrically from the middle (2x); top-anchored expanded
@@ -151,6 +153,7 @@ export function useDetailSheetResize(storageKey = 'tutor-detail-width', heightSt
     },
     key: (event: React.KeyboardEvent<HTMLButtonElement>) => {
       if (!sheet.current) return;
+      if (['Home', 'End', 'ArrowLeft', 'ArrowRight'].includes(event.key)) onBegin?.();
       if (event.key === 'Home') { event.preventDefault(); saveWidth(null); saveHeight(null); return; }
       if (event.key === 'End') {
         event.preventDefault();
@@ -170,6 +173,25 @@ export function useDetailSheetResize(storageKey = 'tutor-detail-width', heightSt
       }
     },
   };
+}
+
+/** Keeps an anchored popover's left edge where it is while its width changes. The positioner
+ * otherwise slides a form that touches the screen edge back towards its anchor as it gets
+ * narrower, which looks like resizing from the left. From the first resize of an opening the
+ * form keeps its current side and horizontal offset from the anchor, with collision shifting
+ * off; the width clamp (hintSheetWidth) keeps it inside the screen instead. Any title-drag
+ * translate stays separate, so a moved form resizes from its new position. */
+export function usePopoverLeftPin(sheet: React.RefObject<HTMLDivElement | null>, anchor: () => Element | null | undefined) {
+  const [pin, setPin] = useState<{ alignOffset: number; side: 'top' | 'bottom' | 'left' | 'right' } | null>(null);
+  const begin = () => {
+    const wrapper = sheet.current?.parentElement;
+    const target = anchor();
+    const side = sheet.current?.dataset['side'];
+    if (!wrapper || !target || (side !== 'top' && side !== 'bottom')) return;
+    // The wrapper holds the positioner's own offset, without the form's drag translate.
+    setPin({ alignOffset: wrapper.getBoundingClientRect().left - target.getBoundingClientRect().left, side });
+  };
+  return { begin, release: () => setPin(null), props: pin ? { ...pin, align: 'start' as const, avoidCollisions: false } : {} };
 }
 
 /** Shared outside-pill resize control; `corner` retains search windows' two-axis drag behaviour. */
@@ -464,4 +486,52 @@ export function DetailSheet({ open, title, label, position = -1, total = 0, neig
       <DetailSheetResizeHandle resize={resize}/>
     </DialogPrimitive.Content></DialogPortal>
   </Dialog>;
+}
+
+/** Keeps scrolling keys inside a floating form (hint, readings) that sits above another
+ * scrollable form. Input: the CSS selector of the form's own scroll area. Arrow, Page,
+ * Home/End and Space keys move that area and never reach the form behind; editing
+ * widgets and the resize slider keep their own keys. */
+export function floatingFormScrollKeys(scrollSelector: string) {
+  return (event: ReactKeyboardEvent<HTMLElement>) => {
+    if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey) return;
+    const target = event.target as HTMLElement;
+    if (target.closest('input, textarea, select, [contenteditable="true"], [role="slider"]')) return;
+    const scroller = event.currentTarget.querySelector<HTMLElement>(scrollSelector);
+    if (!scroller) return;
+    const page = Math.max(40, scroller.clientHeight - 40);
+    const steps: Record<string, number> = { ArrowDown: 40, ArrowUp: -40, PageDown: page, PageUp: -page, Home: -scroller.scrollHeight, End: scroller.scrollHeight };
+    // Space activates a focused button or link; it pages only from inert content.
+    if (event.key === ' ' && !target.closest('button, a, [role="button"]')) steps[' '] = event.shiftKey ? -page : page;
+    const step = steps[event.key];
+    if (step === undefined) return;
+    event.preventDefault();
+    event.stopPropagation();
+    scroller.scrollBy({ top: step });
+  };
+}
+
+/** Wheel/touchpad scrolling for a floating form (hint, readings) opened above a detail
+ * form. The detail form's scroll lock cancels wheel events outside itself, which left the
+ * floating form unable to scroll. Input: the selector of the form's own scroll area. When
+ * the browser's own scrolling was cancelled, the nearest scrollable area under the pointer
+ * inside this form (or that default area) is moved by the same distance instead. */
+export function floatingFormWheel(scrollSelector: string) {
+  return (event: ReactWheelEvent<HTMLElement>) => {
+    // A readings form opened from a hint handles its own wheel; the hint below stays put.
+    event.stopPropagation();
+    if (event.ctrlKey) return;
+    const form = event.currentTarget;
+    const native = event.nativeEvent;
+    let scroller: HTMLElement | null = null;
+    for (let node = event.target as HTMLElement | null; node && form.contains(node); node = node.parentElement) {
+      if (node.scrollHeight > node.clientHeight + 1 && /auto|scroll/.test(getComputedStyle(node).overflowY)) { scroller = node; break; }
+    }
+    scroller ??= form.querySelector<HTMLElement>(scrollSelector);
+    if (!scroller) return;
+    const area = scroller;
+    const unit = native.deltaMode === 1 ? 16 : native.deltaMode === 2 ? area.clientHeight : 1;
+    // Decide after every listener has run: only a cancelled wheel needs the manual move.
+    setTimeout(() => { if (native.defaultPrevented) area.scrollTop += native.deltaY * unit; });
+  };
 }

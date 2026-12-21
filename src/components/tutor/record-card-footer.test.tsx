@@ -1,6 +1,6 @@
 import { afterEach, expect, it, vi } from 'vitest';
 import { cleanup, render, screen } from '@testing-library/react';
-import { CardPracticeActions, CardSideRail, CardSourceAction, CardSourceUnavailable, DetailBookmark, DetailRecordActions, RecordCardFooter } from './record-card-footer';
+import { CardPracticeActions, CardSideRail, CardSourceAction, CardSourceUnavailable, DetailBookmark, DetailRecordActions, HintRecordActions, RecordCardFooter } from './record-card-footer';
 import { GitBranch } from 'lucide-react';
 
 const previousSearch = vi.hoisted(() => ({ value: {} as Record<string, unknown> }));
@@ -60,7 +60,7 @@ it('full cards open their exact detail through the primary action and keep pract
   render(<RecordCardFooter metadata="" hanzi="好" bookmarked={false} onBookmark={vi.fn()} hideBookmark onDetails={open}/>);
   expect(screen.getByRole('link', { name: 'Trace 好' }).getAttribute('href')).toBe('/strokes?character=%E5%A5%BD&mode=trace');
   expect(screen.getByRole('link', { name: 'Recall 好' }).getAttribute('href')).toBe('/strokes?character=%E5%A5%BD&mode=recall');
-  screen.getByRole('button', { name: 'Open usage for 好' }).click();
+  screen.getByRole('button', { name: 'Open details for 好' }).click();
   expect(open).toHaveBeenCalledTimes(1);
   expect(screen.queryByRole('button', { name: 'Bookmark 好' })).toBeNull();
 });
@@ -90,4 +90,33 @@ it('a section with nothing recorded keeps its slot as an inert crossed-out icon'
   expect(outer).toBeTruthy();
   expect(outer?.querySelector('.card-source-label')?.textContent).toBe('Decomposition');
   expect(screen.queryByRole('link', { name: 'No decomposition recorded for 好' })).toBeNull();
+});
+
+it('a glyph with no recorded handwriting outline keeps Trace and Recall in place but disabled', () => {
+  render(<RecordCardFooter metadata="" hanzi="齉" bookmarked={false} onBookmark={vi.fn()} hideBookmark onDetails={vi.fn()}/>);
+  expect(screen.getByRole('button', { name: 'Trace 齉' })).toBeDisabled();
+  expect(screen.getByRole('button', { name: 'Recall 齉' })).toBeDisabled();
+  expect(screen.queryByRole('link', { name: 'Trace 齉' })).toBeNull();
+  expect(screen.getByRole('button', { name: 'Open details for 齉' })).toBeEnabled();
+});
+
+it.each(['decomposition', 'etymology'] as const)('hint %s is disabled when the exact destination has no content, including Current actions', section => {
+  const navigate = vi.fn();
+  const current = vi.fn();
+  const label = section === 'decomposition' ? 'Decomposition 齉' : 'Etymology 齉';
+  render(<HintRecordActions hanzi="齉" destination={{ id: 'Characters:齉', tab: 'Characters' }} onNavigate={navigate} onCurrentAction={current}/>);
+  const button = screen.getByRole('button', { name: label });
+  expect(button).toBeDisabled();
+  button.click();
+  expect(navigate).not.toHaveBeenCalled();
+  expect(current).not.toHaveBeenCalled();
+  expect(screen.queryByRole('link', { name: label })).toBeNull();
+});
+
+it.each(['decomposition', 'etymology'] as const)('hint %s remains linked to the exact family-qualified card when available', section => {
+  render(<HintRecordActions hanzi="⺮" destination={{ id: 'Radicals:竹', tab: 'Radicals', variant: 'v1' }} decomposition etymology onNavigate={vi.fn()}/>);
+  const label = section === 'decomposition' ? 'Decomposition ⺮' : 'Etymology ⺮';
+  const link = screen.getByRole('link', { name: label });
+  expect(link.getAttribute('href')).toContain('variant=v1');
+  expect(link.getAttribute('href')).toContain(`card=${section}`);
 });

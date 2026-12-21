@@ -15,10 +15,15 @@ export function parseCardView(value: unknown): CardView {
   return CARD_VIEWS.find(view => view === value) ?? 'details';
 }
 /** The face a card actually shows. A requested face with nothing recorded falls back to Usage
- *  (so an old or hand-typed link never opens an empty tab), and an empty Usage opens Practice. */
-export function resolveCardView(requested: CardView, available: { usageEmpty: boolean; decomposition: boolean; etymology: boolean }): CardView {
-  const view = (requested === 'decomposition' && !available.decomposition) || (requested === 'etymology' && !available.etymology) ? 'details' : requested;
-  return view === 'details' && available.usageEmpty ? 'practice' : view;
+ *  (so an old or hand-typed link never opens an empty tab), and an empty Usage opens Practice.
+ *  `draw: false` = no handwriting outline is recorded (stroke-availability.ts): Draw is then
+ *  never chosen; with nothing recorded on any face (齉) the card stays on Usage and its
+ *  empty "In a…" row, rather than an empty writing square with working-looking controls. */
+export function resolveCardView(requested: CardView, available: { usageEmpty: boolean; decomposition: boolean; etymology: boolean; draw?: boolean }): CardView {
+  const draw = available.draw !== false;
+  const view = (requested === 'decomposition' && !available.decomposition) || (requested === 'etymology' && !available.etymology) || (requested === 'practice' && !draw) ? 'details' : requested;
+  if (view !== 'details' || !available.usageEmpty) return view;
+  return draw ? 'practice' : available.decomposition ? 'decomposition' : available.etymology ? 'etymology' : 'details';
 }
 
 /**
@@ -87,13 +92,13 @@ export function useEmptyUsage(key: string) {
 /** Usage | Draw | Decomposition | Etymology switch under the card's heading, form selector
  *  and facts row. Those are the learner-facing labels; the Usage URL/state value stays `details`.
  *  `usageEmpty` disables Usage (the card then opens Practice). `decomposition` / `etymology` say
- *  whether the record has a breakdown / notes; a tab with nothing recorded is dimmed and struck
+ *  whether the record has a breakdown / notes, `draw` whether a handwriting outline exists; a tab with nothing recorded is dimmed and struck
  *  through the same way (styles.css .card-view-tabs [role='tab']:disabled), so the row keeps four fixed positions on every card. */
-export function CardViewTabs({ view, onChange, usageEmpty = false, decomposition = false, etymology = false }: { view: CardView; onChange: (view: CardView) => void; usageEmpty?: boolean; decomposition?: boolean; etymology?: boolean }) {
+export function CardViewTabs({ view, onChange, usageEmpty = false, decomposition = false, etymology = false, draw = true }: { view: CardView; onChange: (view: CardView) => void; usageEmpty?: boolean; decomposition?: boolean; etymology?: boolean; draw?: boolean }) {
   return <Tabs value={view} onValueChange={value => onChange(parseCardView(value))} className="practice-mode-tabs card-view-tabs">
     <TabsList aria-label="Card view" className="grid w-full grid-cols-4">
       <TabsTrigger value="details" disabled={usageEmpty} title={usageEmpty ? 'No usage examples recorded' : undefined}><TextQuote aria-hidden="true"/>Usage</TabsTrigger>
-      <TabsTrigger value="practice"><PracticeIcon aria-hidden="true"/>Draw</TabsTrigger>
+      <TabsTrigger value="practice" disabled={!draw} title={draw ? undefined : 'No stroke order recorded'}><PracticeIcon aria-hidden="true"/>Draw</TabsTrigger>
       <TabsTrigger value="decomposition" disabled={!decomposition} title={decomposition ? undefined : 'No breakdown recorded'}><GitBranch aria-hidden="true"/>Decomposition</TabsTrigger>
       <TabsTrigger value="etymology" disabled={!etymology} title={etymology ? undefined : 'No etymology notes recorded'}><EtymologyIcon aria-hidden="true"/>Etymology</TabsTrigger>
     </TabsList>

@@ -1,4 +1,5 @@
 # Current request
+- [x] Correct case-insensitive lowercase pronunciation headings and exact-tone recording lookup; 舍 retains separate surname/residence word entries under shè. Hint, residence All meanings and All readings verified at 1280/662px; 71 focused tests pass.
 - [x] Enable shared perfect-score confetti in the Preferences handwriting preview; real recorded 大 strokes verified in Trace/Recall and with the setting off, seven focused tests pass and build OK.
 - [x] Match Admin access to the four-state mockup; empty, typed, retained error, visibility, Enter and simulated unlocked/Lock states verified at 1280/1594/390px; 12 focused tests pass and build OK.
 - [x] Match Finder tile reading/audio spacing and speaker border to the shared small reference card; single/multiple readings measured at 1280/390px, Grid/List verified and 16 Finder tests pass.
