@@ -58,5 +58,6 @@ function WiktionaryTokens({ text, tiles, sourceReadings }: { text: string; tiles
     ? <span key={i} className="wiktionary-meaning"><WiktionaryGlyphs text={wiktionaryTranslationText(token.text)} tiles={tiles} sourceReadings={sourceReadings}/></span>
     : token.kind === 'glyph' ? <WiktionaryGlyphs key={i} text={token.text} tiles={tiles} sourceReadings={sourceReadings}/>
     : token.kind === 'arrow' ? <span key={i} className="howell-arrow">{token.text}</span>
+    : token.kind === 'reconstruction' ? <span key={i} className="wiktionary-reconstruction">{token.text}</span>
     : <Fragment key={i}>{token.text}</Fragment>)}</>;
 }

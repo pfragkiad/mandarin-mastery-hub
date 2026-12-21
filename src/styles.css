@@ -5906,11 +5906,12 @@ html:root .etymology-section .etymology-classical { font-size: 21px; }
 html:root .etymology-section .etymology-level-pill { font-size: 11px; letter-spacing: .5px; }
 html:root .etymology-section .etymology-advanced-note { font-size: 13px; }
 /* Wiktionary borrows Shuowen's large exact-character hint targets and Howell's
-   compound/path layout. Source reconstruction strings remain ordinary text. */
+   compound/path layout. Reconstructions retain exact source text, with Advanced ink. */
 .wiktionary-text { display: grid; gap: 8px; min-width: 0; }
 .wiktionary-compound { display: grid; gap: 6px; min-width: 0; }
 html:root .etymology-section .wiktionary-inline-glyph { font-family: var(--font-hanzi); font-size: var(--etymology-glyph-size); font-weight: 400; line-height: 1.2; vertical-align: middle; margin-inline: 2px; }
 .wiktionary-text .wiktionary-meaning { color: var(--foreground); }
+.wiktionary-text .wiktionary-reconstruction { color: var(--experimental); }
 .wiktionary-text .howell-step-text { line-height: 1.65; }
 
 
@@ -7655,7 +7656,8 @@ html:root .translation-qualifier.translation-qualifier .tile-speaker > svg.lucid
 .dictionary-example-sense { display: block; font-style: normal; }
 .meaning-parenthetical, .dictionary-example-lead { color: var(--muted-foreground); font-style: normal; }
 .dictionary-example-list { display: grid; gap: 10px; min-width: 0; margin-top: 8px; }
-.dictionary-example { display: grid; gap: 2px; min-width: 0; }
+/* Each recorded Hanzi/reading/translation unit uses the shared small-card border. */
+.dictionary-example { display: grid; gap: 2px; min-width: 0; padding: 6px 10px; border: 1px solid var(--border); border-radius: var(--control-radius); background: var(--card); }
 .dictionary-example-heading { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; min-width: 0; }
 .dictionary-example-hanzi { font-family: var(--font-hanzi); font-size: 1.5em; font-style: normal; line-height: 1.4; }
 html:root .dictionary-example-heading .meaning-reading.example-pinyin-row { display: inline-flex; align-items: center; column-gap: var(--pronunciation-group-gap); min-width: 0; font-style: normal; }

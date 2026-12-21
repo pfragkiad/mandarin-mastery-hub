@@ -1,14 +1,4 @@
 # Current request
-- [x] Investigate Wiktionary text patterns and exact compound-template evidence.
-- [x] Add lossless presentation parsing for explicit compound parts and quoted translations.
-- [x] Reuse larger Shuowen-style Hanzi hints and shared etymology styling.
-- [x] Test source preservation across all recorded Wiktionary entries and verify wide/narrow cards and hints.
-- [x] Suppress exact duplicate/contained Wiktionary passages in presentation while retaining all source records and links.
-- [x] Always place Mnemonic hint above Stroke count in the same Facts group.
-- [x] Match the gap before Wiktionary to the other Etymology source sections.
-- [x] Format source-recorded Mandarin pinyin with shared exact-reading audio; leave historical reconstructions unspoken.
-- [x] Use one shared Hanzi font size across Howell, Shuowen and Wiktionary body references.
-- [x] Match Wiktionary’s Mandarin pinyin size to Howell’s, preserving shared audio spacing.
-- [x] Display Wiktionary translations as ordinary foreground text without quotes; reserve green highlights for Howell’s marked Japanese meanings.
-- [x] Use Howell-style small bordered Hanzi tiles for Wiktionary’s explicit phonetic/semantic compound elements.
-- [x] Add recorded modern pinyin/audio after compound tiles when the source has no Mandarin reading; never duplicate explicit or word readings.
+- [x] Match OC reconstruction text to the Advanced pill colour and explain its notation.
+- [x] Wrap sequential Hanzi/pinyin/translation entries within meanings in small bordered cards (instead of dividers).
+- [x] Verify source preservation and the updated presentation in the browser.

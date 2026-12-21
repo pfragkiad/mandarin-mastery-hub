@@ -10,6 +10,14 @@ function fixture(glyph: string) {
   return shard.characters[glyph]!.entries[0]!;
 }
 describe('recorded Wiktionary presentation', () => {
+  it('marks OC reconstructions without changing symbols, quotes or Mandarin readings', () => {
+    const text = 'Phono-semantic (OC *baːs): phonetic 甫 (fǔ) (OC *paʔ), semantic 衣 (“clothes”).';
+    const tokens = wiktionaryInline(text);
+    expect(tokens.filter(token => token.kind === 'reconstruction').map(token => token.text)).toEqual(['OC *baːs', 'OC *paʔ']);
+    expect(tokens.map(token => token.text).join('')).toBe(text);
+    expect(tokens.find(token => token.kind === 'meaning')?.text).toBe('“clothes”');
+    expect(wiktionaryInline('OC *hljaːʔ, *hljaːs').filter(token => token.kind === 'reconstruction')).toEqual([{ kind: 'reconstruction', text: 'OC *hljaːʔ, *hljaːs' }]);
+  });
   it('舍: separates explicit phonetic/semantic elements and its three quoted meaning steps', () => {
     const entry = fixture('舍');
     const blocks = wiktionaryPresentation(entry.text, entry.glyphOriginEvidence);

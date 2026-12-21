@@ -10,7 +10,7 @@ export type WiktionaryBlock =
   | { kind: 'prose' | 'gap'; text: string }
   | { kind: 'compound'; header: string; parts: WiktionaryPiece[]; suffix: string }
   | { kind: 'path'; prefix: string; steps: WiktionaryPiece[] };
-export type WiktionaryToken = { kind: 'text' | 'meaning' | 'glyph' | 'arrow'; text: string };
+export type WiktionaryToken = { kind: 'text' | 'meaning' | 'glyph' | 'arrow' | 'reconstruction'; text: string };
 
 /** Positions outside paired quotes and parentheses. Unbalanced notation cannot authorize
  * splitting. Apostrophes are not quote delimiters (e.g. one's, Old Chinese *l'oːɡ). */
@@ -97,15 +97,17 @@ export function wiktionarySourceText(blocks: WiktionaryBlock[]): string {
     : block.kind === 'path' ? block.prefix + block.steps.map(step => step.sep + step.text).join('') : block.text).join('');
 }
 /** Paired quotes mark source translations, not dictionary senses. Reconstructions and
- * source pronunciation stay literal text; only exact written Han characters are targets. */
+ * source pronunciation stay literal text; OC spans only receive presentation colour.
+ * Only exact written Han characters are targets. */
 export function wiktionaryInline(text: string): WiktionaryToken[] {
   const tokens: WiktionaryToken[] = [];
   let start = 0;
-  for (const match of text.matchAll(/"[^"\r\n]+"|“[^”\r\n]+”|\p{Script=Han}|[→←]| > /gu)) {
+  for (const match of text.matchAll(/"[^"\r\n]+"|“[^”\r\n]+”|\bOC\s+\*[^()\r\n“”;"\p{Script=Han}]*|\p{Script=Han}|[→←]| > /gu)) {
     const at = match.index;
     if (at > start) tokens.push({ kind: 'text', text: text.slice(start, at) });
     const value = match[0];
     tokens.push({ kind: value.startsWith('"') || value.startsWith('“') ? 'meaning'
+      : value.startsWith('OC') ? 'reconstruction'
       : /^\p{Script=Han}$/u.test(value) ? 'glyph' : 'arrow', text: value });
     start = at + value.length;
   }
