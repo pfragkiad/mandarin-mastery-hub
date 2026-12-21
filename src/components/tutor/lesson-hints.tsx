@@ -33,6 +33,7 @@ import { DetailExampleReference } from './detail-example-reference';
 import { HintRecordActions } from './record-card-footer';
 import { externalExampleSources } from '@/lib/external-examples';
 import { openDetailsHint } from '@/lib/tile-hints';
+import { selectedViewKey } from './record-kind-switch';
 
 /**
  * Lesson character hints: every hanzi on a lesson page draws a thin ring on hover and,
@@ -221,22 +222,8 @@ function HintCard({ glyph, word, radicals, currentReading, currentMeaning, onClo
   const location = useLocation();
   const navigate = useNavigate();
   const currentSearch = location.search as Record<string, unknown>;
-  // Usage and Learn & Practice are faces of the SAME exact library record.
-  // The face/mode never changes whether its destination is already open.
-  const wordIsCurrent = (entry: HintWord) =>
-    location.pathname === '/vocabulary' && currentSearch['word'] === entry.search.word;
-  // A row whose destination is the card the detail window already shows must not navigate to a
-  // copy of itself: it is disabled and marked "Current" (owner rule 2026-12-05). Comparison is
-  // by exact URL identity only — the Characters record ID, the Vocabulary record ID, with its kind — never by shape, reading or translation, so any other record
-  // keeps its own link.
-  const glyphIsCurrent = (row: LessonGlyphHint) => {
-    // Compare the exact destination, including the family form key: a variant and its
-    // heading share an ID in the URL but remain distinct records.
-    if (location.pathname === '/characters') return currentSearch['id'] === row.search.id && currentSearch['variant'] === row.search.variant;
-    // Standalone writing has no open library record to mark as Current.
-
-    return false;
-  };
+  const hostWordKey = location.pathname === '/vocabulary' && typeof currentSearch['word'] === 'string'
+    ? `word:${currentSearch['word']}` : null;
   // Leaving the lesson for a full card records one Back step (like Practice does),
   // so the details window's Back returns here. Keyed by history entry, not URL.
   const rememberReturn = () => {
@@ -277,6 +264,20 @@ function HintCard({ glyph, word, radicals, currentReading, currentMeaning, onClo
   // List every exact single-character word entry (whether one like 我 or multiple like 地)
   // as its own "As a word" small card below, with its HSK pill and translation.
   const matchingWords = !word || (Array.from(word.hanzi).length === 1 && word.hanzi === glyph) ? (hints?.wordsMatching(glyph) ?? (word ? [word] : [])) : [];
+  // Usage and Learn & Practice are faces of the SAME exact library record. View as can replace
+  // the host's heading with another entry, so Current follows that selected entry, not merely
+  // the original word/id still retained in the URL to preserve Back and Close.
+  const hostGlyph = location.pathname === '/characters'
+    ? allHints.find(row => currentSearch['id'] === row.search.id && currentSearch['variant'] === row.search.variant)
+    : undefined;
+  const hostKey = hostWordKey ?? (hostGlyph ? `${hostGlyph.kind}:${hostGlyph.id}` : null);
+  const requestedKey = selectedViewKey(currentSearch['as'], hostKey);
+  const selectedKey = requestedKey && (allHints.some(row => `${row.kind}:${row.id}` === requestedKey)
+    || matchingWords.some(entry => `word:${entry.search.word}` === requestedKey)) ? requestedKey : null;
+  const currentKey = selectedKey ?? hostKey;
+  // Exact record identity only: never infer Current from shape, reading or translation.
+  const wordIsCurrent = (entry: HintWord) => currentKey === `word:${entry.search.word}`;
+  const glyphIsCurrent = (row: LessonGlyphHint) => currentKey === `${row.kind}:${row.id}`;
   // A one-character word that is itself a sourced radical (八) wears the same gold as its
   // Words card (card-ink.ts wordInk); other words keep the link colouring. Traditional
   // words are left to the row's own colour, so nothing new is implied for them.
@@ -415,7 +416,7 @@ function HintCard({ glyph, word, radicals, currentReading, currentMeaning, onClo
           {current
             ? <HintCloseTarget name={row.glyph} onClose={onClose}/>
             : <Link to="/characters" search={row.search} className="lesson-hint-word-target" title={rowLabel} aria-label={rowLabel} onClick={rememberReturn}/>}
-          <span className="lesson-hint-word-label"><span>{kindLabel(row.kind, row.search.variant)}</span>{row.rank != null && <UsageLabel rank={row.rank} kind={row.kind} source={kindRankSource(row.kind, hintRankSource)} glyph={row.glyph} includeTraditional={preferences.includeTraditional} compact/>}{current && <CurrentMarker/>}</span>
+          <span className="lesson-hint-word-label"><span>{kindLabel(row.kind, row.search.variant)}</span>{!current && row.rank != null && <UsageLabel rank={row.rank} kind={row.kind} source={kindRankSource(row.kind, hintRankSource)} glyph={row.glyph} includeTraditional={preferences.includeTraditional} compact/>}{current && <CurrentMarker/>}</span>
           {/* Same centred navigation mark as the other small reference cards. */}
           {!current && <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ChevronRight/></span>}
           <span className="lesson-hint-word-row">

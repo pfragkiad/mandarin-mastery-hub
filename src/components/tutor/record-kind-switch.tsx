@@ -41,6 +41,14 @@ type Option = { key: string; label: string; note: string; reading: string; curre
 const KIND_LABEL: Record<string, string> = { Characters: 'Character', Components: 'Component', Radicals: 'Radical', word: 'Word', idiom: 'Idiom', phrase: 'Phrase' };
 const AS_SEPARATOR = '~';
 
+/** Resolve the entry selected by View as only for the host that chose it. Other cards must
+ * ignore a leftover value, exactly as useGuestView does. */
+export function selectedViewKey(viewAs: unknown, hostKey: string | null): string | null {
+  if (!hostKey || typeof viewAs !== 'string') return null;
+  const prefix = `${hostKey}${AS_SEPARATOR}`;
+  return viewAs.startsWith(prefix) && viewAs.length > prefix.length ? viewAs.slice(prefix.length) : null;
+}
+
 /** Keep the recorded description intact: only the menu's two-line clamp may omit text. */
 export function kindOptionMeaning(meaning: string): string {
   return meaning.trim();
@@ -85,10 +93,11 @@ export function useGuestView(glyph: string, current: Current, enabled = true): G
   const viewAs: unknown = useSearch({ strict: false, select: search => (search as Record<string, unknown>)['as'] });
   return useMemo(() => {
     if (!enabled || typeof viewAs !== 'string') return null;
-    const hostKey = options.find(option => option.current)?.key;
-    const split = viewAs.indexOf(AS_SEPARATOR);
-    if (!hostKey || split < 0 || viewAs.slice(0, split) !== hostKey) return null;
-    const option = options.find(item => item.key === viewAs.slice(split + 1) && !item.current);
+    const hostKey = options.find(option => option.current)?.key ?? null;
+    if (!hostKey) return null;
+    const selectedKey = selectedViewKey(viewAs, hostKey);
+    if (!selectedKey) return null;
+    const option = options.find(item => item.key === selectedKey && !item.current);
     if (!option) return null;
     if (option.to === '/vocabulary') {
       const word = items.find(item => item.id === option.search['word']);

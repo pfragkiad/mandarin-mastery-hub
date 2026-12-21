@@ -15,6 +15,8 @@ import { HintGlyphs, LessonHintsProvider } from './lesson-hints';
 import { hydrateCatalog } from '@/lib/catalog-store';
 import { readCatalog } from '@/test/catalog-fixture';
 import { detailTrail } from '@/lib/detail-trail';
+import usage from '../../../public/data/usage-order.json';
+import { hydrateUsageOrder, type UsageOrderFile } from '@/lib/usage-frequency';
 
 // The route the popup sits on is what decides whether a row is "already open", so the
 // location is a mutable fixture: each test moves the popup onto a different detail window.
@@ -34,6 +36,7 @@ vi.mock('./workspace', () => ({
     items: [
       { id: 'jintian', hanzi: '今天', pinyin: 'jīntiān', meaning: 'today', collection: 'Time', level: 'Level 1', audio: { url: 'https://example.com/jintian.mp3', source: 'Test', license: 'Test' } },
       { id: 'ban', hanzi: '半', pinyin: 'bàn', meaning: 'half', collection: 'Numbers', level: 'Level 1', hskLevel: 1, hsk_index: 7, audio: null },
+      { id: 'mei', hanzi: '没', pinyin: 'méi', meaning: 'have not; not', collection: 'Basic', level: 'Level 1', hskLevel: 1, hsk_index: 8, audio: null },
     ],
     saved: [], toggleSaved: () => {},
     preferences: { includeTraditional: false, pinyin: true, slow: false, cardExamplesLinks: true },
@@ -43,6 +46,7 @@ vi.mock('./workspace', () => ({
 vi.mock('./use-pronunciation-availability', () => ({ usePronunciationAvailability: (recording: boolean, reading: string | null) => recording || Boolean(reading) }));
 
 hydrateCatalog(readCatalog());
+hydrateUsageOrder(usage as UsageOrderFile);
 
 function openPopupFor(hanzi: string, text = '今天') {
   render(<LessonHintsProvider enabled backLabel="Lesson"><HintGlyphs text={text}/></LessonHintsProvider>);
@@ -153,6 +157,32 @@ describe('quick-card rows for the record already open', () => {
     // The row names the record it stands for: the word 今天, not the clicked character.
     if (!row) throw new Error('Missing word row');
     expectClickHidesForm(row, '今天');
+  });
+
+  it('marks the selected Character, not the original word host, and replaces its Written rank with Current', () => {
+    route.pathname = '/vocabulary';
+    route.search = { tab: 'word', word: 'mei', as: 'word:mei~Characters:Characters:没' };
+    const card = openPopupFor('没', '没');
+    const character = rowByLabel(card, 'As a character');
+    const word = rowByLabel(card, 'As a word');
+    expectDisabledCurrentRow(character, 'As a character');
+    expect(character?.textContent).not.toContain('Written');
+    expect(word?.classList.contains('is-current')).toBe(false);
+    expect(word?.querySelector('.lesson-hint-pill.is-current')).toBeNull();
+    expect(word?.querySelector('a.lesson-hint-word-target')).not.toBeNull();
+    expect(word?.querySelector('.lesson-hint-word-arrow')).not.toBeNull();
+  });
+
+  it('marks the selected Word when a Character host switches in the other direction', () => {
+    route.pathname = '/characters';
+    route.search = { tab: 'Characters', id: 'Characters:没', as: 'Characters:Characters:没~word:mei' };
+    const card = openPopupFor('没', '没');
+    const character = rowByLabel(card, 'As a character');
+    const word = rowByLabel(card, 'As a word');
+    expectDisabledCurrentRow(word, 'As a word');
+    expect(character?.classList.contains('is-current')).toBe(false);
+    expect(character?.textContent).toContain('Written');
+    expect(character?.querySelector('a.lesson-hint-word-target')).not.toBeNull();
   });
 
   it('keeps the link when a different record is open', () => {
