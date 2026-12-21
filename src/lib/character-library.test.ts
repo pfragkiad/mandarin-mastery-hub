@@ -145,7 +145,7 @@ describe('Catalogue requirements', () => {
     }
   });
   it('imports all 1843 components', () => expect(libraryEntries('Components')).toHaveLength(1843));
-  it('imports 9536 character records after moving pure component forms to Components', () => expect(libraryEntries('Characters')).toHaveLength(9536));
+  it('imports 10127 character records after moving pure component forms to Components', () => expect(libraryEntries('Characters')).toHaveLength(10127));
   it('keeps dual radical forms as characters and never repeats pure component forms', () => {
     const characters = libraryEntries('Characters');
     expect(characters.find(entry => entry.hanzi === '门')?.pinyin).toBe('mén');
@@ -166,9 +166,9 @@ describe('Catalogue requirements', () => {
     const entries = [{ id: 'traditional', hanzi: '學', pinyin: 'xué', meaning: 'learn', note: '', script: 'Traditional' as const }];
     expect(filterLibrary(entries, '', '', false, true).map(e => e.hanzi)).toEqual(['學']);
   });
-  it('marks about 2,100 traditional characters from variant data', () => {
+  it('keeps existing Traditional metadata and adds only source-classified Traditional records', () => {
     const n = libraryEntries('Characters').filter(e => e.script === 'Traditional').length;
-    expect(n).toBe(2110); // 釒 is a pure component form (Unihan 167.0), listed only in Components
+    expect(n).toBe(2447); // 2,110 original + 336 app/corpus additions + one Pinyin-coverage addition.
     expect(libraryEntries('Characters').find(e => e.hanzi === '學')?.script).toBe('Traditional');
     expect(libraryEntries('Characters').find(e => e.hanzi === '学')?.script).toBe('Simplified');
   });

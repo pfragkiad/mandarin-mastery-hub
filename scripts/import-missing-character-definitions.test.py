@@ -18,7 +18,7 @@ class MissingDefinitionTests(unittest.TestCase):
         outputs = module.build()
         current = json.loads((module.ROOT / module.CATALOG).read_bytes())
         generated = json.loads(outputs[module.CATALOG])
-        self.assertEqual(len(generated['definitionSupplements']['records']), 35)
+        self.assertEqual(len(generated['definitionSupplements']['records']), 81)
         self.assertEqual(len(generated['readingMeanings']), len(current['readingMeanings']))
         self.assertEqual({k: v for k, v in generated.items() if k != 'definitionSupplements'},
                          {k: v for k, v in current.items() if k != 'definitionSupplements'})
@@ -30,6 +30,8 @@ class MissingDefinitionTests(unittest.TestCase):
         self.addCleanup(temp.cleanup)
         root = Path(temp.name)
         shutil.copytree(module.ROOT / module.INPUT, root / module.INPUT)
+        definitions = Path('importer/data/character-expansion/definitions')
+        shutil.copytree(module.ROOT / definitions, root / definitions)
         (root / 'public/data').mkdir(parents=True)
         for name in ['catalog.json', 'characters.json']:
             shutil.copyfile(module.ROOT / 'public/data' / name, root / 'public/data' / name)

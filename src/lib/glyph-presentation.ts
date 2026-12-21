@@ -1,4 +1,4 @@
-import { catalog, definitionSupplement, primaryReadings, readingMeanings } from './catalog-store';
+import { catalog, characterAddition, definitionSupplement, primaryReadings, readingMeanings } from './catalog-store';
 import { radicalIdentity, type RadicalLink } from './radical-identities';
 import { radicalForms } from './radical-strokes';
 import { componentFormMeaning, componentFormReference } from './component-form-references';
@@ -206,6 +206,7 @@ export function glyphPresentation(glyph: string, kind: string, pinyin = '', mean
   const formReference = componentFormReference(glyph);
   const normalization = !pureForm ? characterMeaningNormalization(glyph, pinyin, meaning, kind) : null;
   const definition = !pureForm ? definitionSupplement(glyph, pinyin, meaning) : undefined;
+  const addition = /^Characters?$/.test(kind) ? characterAddition(glyph) : undefined;
   const source = reviewed?.source ?? (reviewed?.unicodeName || supplement || kangxiSymbol
     ? `Unicode NamesList 17.0.0${reviewed?.unicodeName ? ` · ${reviewed.unicodeName}` : ''}`
     : 'Recorded exact Kangxi identity · see source records');
@@ -216,6 +217,6 @@ export function glyphPresentation(glyph: string, kind: string, pinyin = '', mean
     meaning: pureForm ? reviewed?.meaning ?? (identity.radicals.length ? variantMeaning(identity.radicals.map(item => item.glyph), glyph) : 'Component form; meaning not recorded') : cardMeaning(glyph, pinyin, meaning, kind),
     speech: pureForm ? componentName?.text ?? null : glyph,
     codePoint: codePoint === undefined ? '' : `U+${codePoint.toString(16).toUpperCase().padStart(4, '0')}`,
-    source: definition ? `English definition: ${definition.source} ${definition.note} Original imported English definition was empty.` : formReference ? `${formReference.evidence.source}. Meaning and reading of the linked ${formReference.target.glyph} record are shown with the original form note; this form's own recorded reading is retained.` : pureForm ? `${source}${componentName ? ` · ${componentName.source}` : ''}` : normalization ? `Reviewed English gloss shared by ${normalization.simplified} / ${normalization.traditional}. Original recorded definition: ${normalization.originalMeaning}` : null,
+    source: definition ? `English definition: ${definition.source} ${definition.note} Original imported English definition was empty.` : addition ? `${addition.source} ${addition.note} Script evidence: ${addition.scriptBasis}.` : formReference ? `${formReference.evidence.source}. Meaning and reading of the linked ${formReference.target.glyph} record are shown with the original form note; this form's own recorded reading is retained.` : pureForm ? `${source}${componentName ? ` · ${componentName.source}` : ''}` : normalization ? `Reviewed English gloss shared by ${normalization.simplified} / ${normalization.traditional}. Original recorded definition: ${normalization.originalMeaning}` : null,
   };
 }

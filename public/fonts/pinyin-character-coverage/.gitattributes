@@ -1,0 +1,3 @@
+*.woff2 -text
+# Preserve the upstream notice bytes, including its original spacing.
+OFL.txt -text whitespace=-blank-at-eol,cr-at-eol

@@ -2,6 +2,21 @@
 
 Files here are served directly below `/data/`. They are publicly downloadable from the deployed app. JSON is fetched at runtime rather than imported into page JavaScript bundles.
 
+The subsequent [Pinyin coverage batch](../../importer/data/pinyin-character-coverage/README.md)
+adds 20 exact Characters records, bringing the selectable total to 10,127, and
+supplies two compound-scoped readings through the existing review pipeline. Its
+separate provenance remains in `characterAdditions.batches`; the earlier frozen
+selection is unchanged. Shared Sound detail matching includes primary and
+secondary readings, subject to the learner's remembered Secondary entries switch.
+
+The [frozen 571-character expansion](../../importer/data/character-expansion/README.md)
+adds exact app/corpus gaps to `characters.json`, with tuple-bound `characterAdditions`
+in `catalog.json`. Shared indexes, source attribution and etymology routing resolve
+their own records. Dictionary radical assignments never become radical-form
+identities; raw English blanks and unavailable script/geometry stay preserved.
+Independent dictionary supplements now provide English for all 571. See [the catalogue
+contract](catalog.md#frozen-appcorpus-character-expansion).
+
 The complete glyph file layout and migration contract are in [catalog.md](catalog.md). Use the shared `loadCatalog()` in `src/lib/catalog-store.ts` instead of adding category fetches to individual components. It loads the catalogue files and required sidecars together, retains row-array identities, and publishes a new runtime version after loading succeeds.
 
 | File or directory | Purpose and consumer |

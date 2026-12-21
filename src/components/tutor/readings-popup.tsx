@@ -30,7 +30,7 @@ export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview,
   /** Original single-reading text can retain explicit Cantonese/CL metadata omitted by a later split. */
   sourceItems?: { reading: string; meaning: string }[] | undefined;
   /** Original character-wide Unihan definition, not a pronunciation-specific gloss. */
-  overview?: { readings: string[]; meaning: string } | undefined;
+  overview?: { readings: string[]; meaning: string; source?: string } | undefined;
   speaker: (reading: string) => ReactNode;
   /** The same form for one reading's further dictionary meanings (谢 "+3 meanings"): the pill
    * and title say meanings, and the single reading opens expanded. */
@@ -82,7 +82,7 @@ export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview,
   const overviewText = overview ? displayMeaning(supplementaryReadingUsage(overview.meaning).main).trim() : '';
   const content = !settled
     ? <SectionPlaceholder heading={null} label="Readings" shape="text" rows={Math.min(4, Math.max(2, count))}/>
-    : <><ReadingMeanings header={overviewText && overview ? <div className="reading-meaning readings-overview"><span className="readings-overview-label">Character overview (Unihan)</span><span lang="en" className="reading-first-sense reading-single-sense readings-overview-text"><span className="translation-sense-number" aria-hidden="true"/><span className="translation-sense-text"><MeaningText text={overviewText} notes/></span></span></div> : undefined} ownForms={scriptGroup(glyph)} items={items} sourceItems={sourceItems} speaker={speaker} translationPopup expandSingle={meanings} reviewed={reviewed?.entries[glyph]} primary={primary} currentReading={currentReading} currentMeaning={currentMeaning}/></>;
+    : <><ReadingMeanings header={overviewText && overview ? <div className="reading-meaning readings-overview"><span className="readings-overview-label">Character overview ({overview.source ?? 'Unihan'})</span><span lang="en" className="reading-first-sense reading-single-sense readings-overview-text"><span className="translation-sense-number" aria-hidden="true"/><span className="translation-sense-text"><MeaningText text={overviewText} notes/></span></span></div> : undefined} ownForms={scriptGroup(glyph)} items={items} sourceItems={sourceItems} speaker={speaker} translationPopup expandSingle={meanings} reviewed={reviewed?.entries[glyph]} primary={primary} currentReading={currentReading} currentMeaning={currentMeaning}/></>;
   if (narrow) return <Sheet open={open} onOpenChange={setOpen}>
     {/* A real Button keeps the same shared pill styling in both presentations. */}
     <Button variant="outline" size="sm" className="more-readings-badge" aria-label={`${title} of ${glyph}: ${label}`} onClick={event => { event.stopPropagation(); setOpen(true); }}>{label}</Button>

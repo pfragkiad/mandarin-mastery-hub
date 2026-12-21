@@ -24,10 +24,10 @@ test('the handoff includes every affected exact ID from both source sections wit
   }
   const actual = [...result.report.characterRecords, ...result.report.componentRecords].map(record => record.id);
   assert.deepEqual([...actual].sort(), expected.sort());
-  assert.equal(new Set(actual).size, 106);
+  assert.equal(new Set(actual).size, 152);
   assert(actual.includes('Characters:韰'));
   assert(actual.includes('Components:韰'));
-  assert.equal(result.report.summary.affectedDistinctGlyphs, 67);
+  assert.equal(result.report.summary.affectedDistinctGlyphs, 113);
 });
 
 test('all raw Character pinyin gaps stay excluded component-only records', () => {
@@ -39,14 +39,14 @@ test('all raw Character pinyin gaps stay excluded component-only records', () =>
     assert.match(record.disposition, /component-only/);
   }
   const characters = result.report.summary.characters;
-  assert.equal(characters.storedRecords, 9575);
-  assert.equal(characters.browsableCharacters, 9536);
-  assert.equal(characters.missingEnglish, 42);
-  assert.equal(characters.affectedBrowsableCharacters, 36);
+  assert.equal(characters.storedRecords, 10166);
+  assert.equal(characters.browsableCharacters, 10127);
+  assert.equal(characters.missingEnglish, 88);
+  assert.equal(characters.affectedBrowsableCharacters, 82);
   assert.equal(characters.affectedExcludedComponentRows, 10);
   assert.equal(characters.browsableMissingEnglishNow, 0);
   assert.equal(characters.browsableMissingPinyinNow, 0);
-  assert.equal(characters.visibleDefinitionSupplements, 34);
+  assert.equal(characters.visibleDefinitionSupplements, 80);
   assert.equal(characters.existingReadingReviewsReused, 2);
 });
 

@@ -1,5 +1,36 @@
 # Audit and review reports
 
+`.gitattributes` preserves byte-checked generated inputs/outputs across platforms,
+including the character expansion, pronunciation and translation-sense JSON audits.
+
+[Pinyin character coverage](pinyin-character-coverage.md) and its
+[JSON inventory](pinyin-character-coverage.json) record 22 filled sounds, the
+remaining gáng evidence gap and 200 neutral sounds without independent character
+readings. Generate/check with `node scripts/audit-pinyin-character-coverage.mjs
+--write` / `--check`; selection and evidence are in the
+[source guide](../importer/data/pinyin-character-coverage/README.md).
+
+[Missing character import](missing-character-import.md) and its
+[JSON summary](missing-character-import.json) record the completed
+571-character selection, preserved base count, source checksums and retained
+raw blanks/script/geometry gaps and the separately sourced English fills. Its frozen selection and source evidence live in
+[the importer guide](../importer/data/character-expansion/README.md), independent
+of the live missing-character audit below. Generate/check with
+`python scripts/import-missing-app-characters.py --write` / `--check`.
+
+[Missing character usage](missing-character-usage.md), its [CSV inventory](missing-character-usage.csv)
+and [JSON evidence](missing-character-usage.json) compare pinned CC-CEDICT Han
+headwords with the exact selectable Characters IDs. They separate forms already
+in other glyph sections, direct content/breakdown gaps, navigable etymology
+references, unused shipped source headwords and prose mentions. The JSON binds
+inputs by checksum and retains exact field pointers; frequency/geometry
+availability stays separate from content use. Generate/check with
+`python scripts/audit-missing-characters.py --write` / `--check`, after verifying
+`node scripts/export-catalog-ids.mjs --check`. Reports only; no runtime imports.
+The separate [frequency-gap CSV](missing-character-usage-frequency.csv) compares
+all recorded corpus characters, including forms outside CC-CEDICT's single-character
+headwords. Written, subtitle and podcast measurements retain their own ranks.
+
 [Component-only stroke audit](component-stroke-name-audit.md) and its
 [JSON evidence](component-stroke-name-audit.json) complete the 22 remaining
 non-character component records after the radical phase: exact source imports,

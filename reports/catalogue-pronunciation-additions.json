@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-14",
+  "date": "2026-12-21",
   "scope": "Only entries with source-reviewed additional pronunciations, pinyin and corresponding meanings applied in the owner-requested catalogue expansion. Unchanged entries and unreviewed candidates are excluded.",
   "verification": "AI-assisted source review; exact source entries and captured supplementary findings are individually identified. This does not claim independent external certification.",
   "sourceNotices": {
@@ -37,6 +37,14 @@
       "acquired": "2026-12-13",
       "captureMethod": "Browser-verified dictionary / pronunciation entries, short attributed English summaries, and explicitly labeled retained original imported annotations. Not full-page snapshots or independent historical certification."
     },
+    "pinyin-empty-character-review": {
+      "path": "importer/data/pinyin-character-coverage/reading-review.json",
+      "url": "https://www.zdic.net/",
+      "sha256": "05b8796350d2b4423fb9fe8765334b89ec9d57861664854dd3558b25efa713a2",
+      "sourceBytes": 1930,
+      "acquired": "2026-12-21",
+      "captureMethod": "Browser-verified exact character entries, short attributed excerpts and reading-specific scope; English adaptations are AI-assisted, not independent linguistic certification. Not full-page snapshots; direct download timed out."
+    },
     "pronunciation-note-selections": {
       "path": "importer/data/character-readings/pronunciation-note-selections.json",
       "sha256": "94bd342a03d4d34f4c553f69c085758c700d36659913c630bf0d4f8adc429fab",
@@ -66,8 +74,8 @@
       "note": "Retention is not independent linguistic verification and cannot authorize new readings or senses."
     }
   },
-  "entriesWithAdditionalInformation": 1486,
-  "additionalPronunciations": 1757,
+  "entriesWithAdditionalInformation": 1487,
+  "additionalPronunciations": 1759,
   "entries": [
     {
       "glyph": "了",
@@ -21770,20 +21778,23 @@
         ]
       },
       "reviewMethod": "exact-headword-reading-verification",
-      "displayPinyin": "hā / hǎ",
+      "displayPinyin": "hā / hǎ / hà",
       "additionalReadings": [
-        "hǎ"
+        "hǎ",
+        "hà"
       ],
       "additionalReadingsByRecord": {
         "Characters:哈": [
-          "hǎ"
+          "hǎ",
+          "hà"
         ]
       },
       "meaningsByReading": {
         "hā": "abbr. for 哈薩克斯坦 / 哈萨克斯坦 (Hā sà kè sī tǎn), Kazakhstan; abbr. for 哈爾濱 / 哈尔滨 (Hā ěr bīn), Harbin; (interj.) ha!; (onom. for laughter); (slang) to be infatuated with; to adore; (bound form) husky (dog) (abbr. for 哈士奇 (hā shì qí))",
-        "hǎ": "a Pekinese; a pug; (dialect) to scold"
+        "hǎ": "a Pekinese; a pug; (dialect) to scold",
+        "hà": "(historical compound reading, in 哈什蚂) a kind of frog, whose female body fat is used in traditional Chinese medicine"
       },
-      "qualification": "CC-CEDICT explicitly binds each displayed pronunciation to its own senses. Historical, literary, regional, name and compound labels retain their source scope. Original imported text and the existing historical sections remain preserved.",
+      "qualification": "CC-CEDICT explicitly binds each displayed pronunciation to its own senses. Historical, literary, regional, name and compound labels retain their source scope. Original imported text and the existing historical sections remain preserved. The hà addition is explicitly listed under 哈 in Han Dian for 哈什蚂; it is not inferred by splitting a word. This historical/source-specific reading does not replace hā/hǎ or adjudicate modern regional standards.",
       "sourcesByReading": {
         "hā": [
           {
@@ -21809,12 +21820,32 @@
             "sourceSha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
             "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%93%88"
           }
+        ],
+        "hà": [
+          {
+            "sourceId": "pinyin-empty-character-review",
+            "kind": "browser-verified-summary",
+            "exampleGlyph": "哈",
+            "summary": "(historical compound reading, in 哈什蚂) a kind of frog, whose female body fat is used in traditional Chinese medicine",
+            "references": [
+              {
+                "label": "Han Dian exact 哈 entry",
+                "url": "https://www.zdic.net/hans/%E5%93%88"
+              }
+            ],
+            "sourceFile": "importer/data/pinyin-character-coverage/reading-review.json",
+            "sourceSha256": "05b8796350d2b4423fb9fe8765334b89ec9d57861664854dd3558b25efa713a2"
+          }
         ]
       },
       "sourceLinksShownInApp": [
         {
           "label": "CC-CEDICT entry",
           "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%93%88"
+        },
+        {
+          "label": "Han Dian exact 哈 entry",
+          "url": "https://www.zdic.net/hans/%E5%93%88"
         }
       ],
       "sourceLicenses": [
@@ -21824,7 +21855,8 @@
         }
       ],
       "exactReadingAudioBindings": {
-        "hā": "cmn-syl-ha1"
+        "hā": "cmn-syl-ha1",
+        "hà": "cmn-syl-ha4"
       },
       "historicalMaterial": "Existing Howell/Shuowen text, source identities and historical sections are preserved. Historical dictionary senses are qualified in their own reading-specific glosses and notes.",
       "runtimeFormat": "catalog.readingMeanings plus exact-row catalog.readingRevisions"
@@ -127855,6 +127887,76 @@
       ],
       "exactReadingAudioBindings": {
         "gū": "cmn-syl-gu1"
+      },
+      "historicalMaterial": "Existing Howell/Shuowen text, source identities and historical sections are preserved. Historical dictionary senses are qualified in their own reading-specific glosses and notes.",
+      "runtimeFormat": "catalog.readingMeanings plus exact-row catalog.readingRevisions"
+    },
+    {
+      "glyph": "嚷",
+      "recordIds": [
+        "Characters:嚷"
+      ],
+      "originalRows": {
+        "Characters:嚷": [
+          "嚷",
+          "rǎng",
+          "shout, brawl, make uproar, cry",
+          "20 strokes · 口 radical",
+          "Common"
+        ]
+      },
+      "reviewMethod": "exact-character-entry-with-compound-scope",
+      "displayPinyin": "rǎng / rāng",
+      "additionalReadings": [
+        "rāng"
+      ],
+      "additionalReadingsByRecord": {
+        "Characters:嚷": [
+          "rāng"
+        ]
+      },
+      "meaningsByReading": {
+        "rǎng": "shout, brawl, make uproar, cry",
+        "rāng": "(bound form, in 嚷嚷) to shout; to make a noise; to spread word of something"
+      },
+      "qualification": "The imported rǎng gloss remains unchanged. Han Dian explicitly lists rāng under 嚷, restricted to 嚷嚷; the reading is not inferred from a word pronunciation. Raw rows, existing audio and historical text remain intact.",
+      "sourcesByReading": {
+        "rǎng": [
+          {
+            "sourceId": "pinyin-empty-character-review",
+            "kind": "retained-imported-reading",
+            "summary": "shout, brawl, make uproar, cry",
+            "verification": "original-import-retained-not-independently-reverified",
+            "sourceFile": "importer/data/pinyin-character-coverage/reading-review.json",
+            "sourceSha256": "05b8796350d2b4423fb9fe8765334b89ec9d57861664854dd3558b25efa713a2"
+          }
+        ],
+        "rāng": [
+          {
+            "sourceId": "pinyin-empty-character-review",
+            "kind": "browser-verified-summary",
+            "exampleGlyph": "嚷",
+            "summary": "(bound form, in 嚷嚷) to shout; to make a noise; to spread word of something",
+            "references": [
+              {
+                "label": "Han Dian exact 嚷 entry",
+                "url": "https://www.zdic.net/hans/%E5%9A%B7"
+              }
+            ],
+            "sourceFile": "importer/data/pinyin-character-coverage/reading-review.json",
+            "sourceSha256": "05b8796350d2b4423fb9fe8765334b89ec9d57861664854dd3558b25efa713a2"
+          }
+        ]
+      },
+      "sourceLinksShownInApp": [
+        {
+          "label": "Han Dian exact 嚷 entry",
+          "url": "https://www.zdic.net/hans/%E5%9A%B7"
+        }
+      ],
+      "sourceLicenses": [],
+      "exactReadingAudioBindings": {
+        "rāng": "cmn-syl-rang1"
       },
       "historicalMaterial": "Existing Howell/Shuowen text, source identities and historical sections are preserved. Historical dictionary senses are qualified in their own reading-specific glosses and notes.",
       "runtimeFormat": "catalog.readingMeanings plus exact-row catalog.readingRevisions"

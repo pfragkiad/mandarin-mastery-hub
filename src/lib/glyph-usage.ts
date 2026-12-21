@@ -7,6 +7,7 @@ import { sortByUsage } from './usage-frequency';
 import { breakdownUsesForm } from './radical-context';
 import { breakdownDisplayGlyph, radicalIdentity } from './radical-identities';
 import { glyphRadicalLinks } from './glyph-presentation';
+import { characterDictionaryRadicals } from './catalog-store';
 
 export type GlyphUsage = { word: Word; sentence: boolean; matchedGlyph: string };
 
@@ -90,7 +91,8 @@ const isMultiFormRadical = (entry: LibraryEntry) => entry.kangxiIndex !== undefi
 export function hasDeclaredRadical(parent: LibraryEntry, assigned: string): boolean {
   const own = glyphRadicalLinks(parent.hanzi);
   return own.length > 0 ? own.some(radical => radical.glyph === assigned)
-    : parent.note.match(/·\s*(.+?) radical$/)?.[1] === assigned;
+    : characterDictionaryRadicals(parent.hanzi).some(radical => radical.glyph === assigned)
+      || parent.note.match(/·\s*(.+?) radical$/)?.[1] === assigned;
 }
 
 /** Exact recorded relationships only; exclude the glyph's own radical family, hidden scripts

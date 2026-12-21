@@ -1,0 +1,6 @@
+# Supplemental web fonts
+
+[Pinyin character coverage](pinyin-character-coverage/README.md) contains a tiny
+original-WenKai web subset and its unchanged OFL license. The other existing
+font subsets and Google Fonts remain referenced by `src/styles.css`. Font loads
+follow exact `unicode-range` demand and do not enter JavaScript bundles.

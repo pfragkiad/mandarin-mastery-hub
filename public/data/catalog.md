@@ -30,7 +30,7 @@ Deploy the shared file and all section files together with the updated loader. C
 
 | File | Top-level content | Purpose |
 | --- | --- | --- |
-| `public/data/characters.json` | `{ "characters": [...] }` | 9,575 raw character rows at migration time. Presentation now excludes 39 pure component forms, including the reviewed 龶 fragment, leaving 9,536 Characters entries. |
+| `public/data/characters.json` | `{ "characters": [...] }` | 10,146 raw rows: 9,575 original rows plus the frozen 571-record app/corpus expansion. Presentation excludes the same 39 pure component forms, leaving 10,107 Characters entries. |
 | `public/data/components.json` | `{ "components": [...] }` | 1,843 raw component rows at migration time. |
 | `public/data/radicals.json` | `{ "radicals": [...] }` | Exactly 214 Kangxi heading rows; variants remain in their family sidecars. |
 | `public/data/strokes.json` | `{ "strokes": [...] }` | 38 stroke-type rows, including recorded symbols, readings, descriptions, and source notes. These are not handwriting paths. |
@@ -46,6 +46,7 @@ The shared `catalog.json` fields are:
 - `readingAudio`: exact glyph → exact reading → recording ID or null.
 - `audio`: recording ID → attachment, including CDN URL and source/license metadata. Media binaries remain outside the repository.
 - `componentRadicals`: exact component glyph → dictionary radical, sourced from Unihan kRSUnicode.
+- `characterAdditions`: separately source-bound metadata for the [571-record expansion](../../importer/data/character-expansion/README.md). Each record binds the complete original tuple, exact per-reading glosses, attributed source links, script evidence and all Unihan dictionary radical assignments. Hydration uses the existing versioned indexes and recorded-row guards; single-reading base rows remain unchanged while supported extra readings are overlaid. The shared reading adapter accepts source-bound single-reading glosses too. This is source coverage, not an editorial-sense approval. No new request or eager page import is added.
 - `readingRevisions`: owner-reviewed reading changes with their sources and approval metadata. An entry with a complete `recordedRow` additionally applies its preferred `reading` to Characters at hydration only while the exact original tuple still matches; legacy entries without that binding remain documentary. Optional `recordedSections` binds additional exact `radicals`/`components` tuples reviewed explicitly for the same correction; other sections never inherit it automatically. Optional `readingAudio` may add only an attachment already bound to the same exact reading elsewhere. The original on-disk row and audio remain untouched.
 - `readingMeanings`: per-reading meanings from owner-requested source review, guarded against the current recorded combined meaning and reading list. Records retain attribution, source URL, optional `sourceLinks` (label/URL pairs), and optional regional/historical `note`. Shared-meaning alternate pronunciations keep identical glosses so the existing renderer groups them with independent speakers. The source popup retains the original Unihan definition alongside the additional sources.
 - `meaningPointers`: owner-reviewed links from a recorded sense to the related character that owns it.
@@ -217,3 +218,42 @@ Tests that need a fresh logical catalogue use `readCatalog()` from `src/test/cat
 Run `npm test` and `npx tsc --noEmit` to validate changes. On Windows PowerShell use `npm.cmd` / `npx.cmd` when execution policy blocks the `.ps1` wrappers. If Node's experimental web storage shadows jsdom's storage, set `$env:NODE_OPTIONS = '--no-experimental-webstorage'` for the test process.
 
 When adding rows, also check the repository's font-subset coverage tests and the data provenance rules in `AGENTS.md`. Keep documented counts current if the underlying records change; counts above describe the migration, not a new classification rule.
+
+## Frozen app/corpus character expansion
+
+`python scripts/import-missing-app-characters.py --write` / `--check` imports the
+owner-selected 571 exact gaps without changing existing tuples or source ranks.
+525 have recorded source English and 46 have exact-tuple dictionary supplements;
+all 571 now display English. 98 have no established
+script classification and retain an absent optional script field. 46 records have
+additional exact-headword readings, and 秌 retains both recorded dictionary radicals.
+The original 214 Kangxi catalogue and exact radical-form identities are unchanged.
+These are ordinary Characters records, not newly inferred radical variants.
+
+All 571 lacked exact Make Me a Hanzi/Hanzi Writer Data records in the pinned
+sources. Their Finder missing list is refreshed; no outlines, decomposition trees
+or stroke names are inferred. Existing direct-G parent indexes already retain
+the exact tokens and now resolve them through the shared character lookup.
+Regenerate etymology and source-variant routing so formerly source-only headwords
+such as 爲 have their own exact `Characters:` target. Source etymology texts,
+English draft status and per-occurrence graphical evidence stay unchanged.
+
+## Pinyin character coverage expansion
+
+The subsequent [coverage batch](../../importer/data/pinyin-character-coverage/README.md)
+adds 20 exact-source characters, including 齉 nàng, without changing the frozen
+571 selection. Characters now has 10,166 raw rows and 10,127 selectable records.
+`characterAdditions.batches.pinyin-character-coverage` records the separate source
+and selection hashes; the existing tuple-bound adapter and shared in-memory
+indexes serve the new records. The earlier importer preserves later bound rows.
+
+哈 hà and 嚷 rāng use the established reading-review/revision pipeline with their
+explicit compound restrictions, preserving original tuples and previous senses.
+Exact Sound chart syllable CDN pointers retain speaker, license and source;
+neutral word pronunciations never create character readings. Sound detail lists
+already include validated secondary readings unless the learner disables
+Secondary entries. The coverage audit counts them regardless of that preference.
+
+Rare font points use the existing Kai/Serif/Sans families and exact demand-loaded
+ranges, including a tiny original-WenKai web subset under `public/fonts/`.
+No character geometry, decomposition or historical identity is inferred.

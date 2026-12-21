@@ -10,18 +10,18 @@ Full scans of all stored Characters and Components and all browsable Characters;
 
 | Scope | Records scanned | Raw empty English | Raw empty pinyin | Raw both empty | Exact records affected |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Stored Characters | 9575 | 42 | 9 | 5 | 46 |
+| Stored Characters | 10166 | 88 | 9 | 5 | 92 |
 | Components | 1843 | 56 | 30 | 26 | 60 |
 
-These are **106 separate record IDs across 67 glyphs**, not 106 distinct characters. Never merge Characters:<glyph> and Components:<glyph>.
+These are **152 separate record IDs across 113 glyphs**, not 152 distinct characters. Never merge Characters:<glyph> and Components:<glyph>.
 
-Characters presentation has **9536** browsable records; **39** pure component rows stay excluded. Of the 46 raw Character gaps, **36** are browsable Characters and **10** are excluded component-only rows. All 9 raw Character pinyin blanks belong to those excluded forms; there is no browsable Character with missing pinyin.
+Characters presentation has **10127** browsable records; **39** pure component rows stay excluded. Of the 92 raw Character gaps, **82** are browsable Characters and **10** are excluded component-only rows. All 9 raw Character pinyin blanks belong to those excluded forms; there is no browsable Character with missing pinyin.
 
 Outcome for the audited implementation: **0** missing English and **0** missing pinyin among browsable Characters. Components have **0** missing descriptions and **0** actionable pronunciation gaps. **1** unqualified pronunciation remains intentionally unrecorded: ⺀ receives ice/bīng only in the exact family-15 selection or validated owner context. **28** raw pinyin blanks receive family readings, and 龶 now has its attested component name. All four follow-ups are resolved within their documented scope.
 
 ## Completed implementation: frontend should reuse this
 
-- **35** sourced English supplements cover blank imported Character meanings: **34** are browsable Characters, while 氺 stays component-only. The other **2** browsable gaps, 牚 and 箢, reuse their existing reviewed per-reading definitions.
+- **81** sourced English supplements cover blank imported Character meanings: **80** are browsable Characters, while 氺 stays component-only. The other **2** browsable gaps, 牚 and 箢, reuse their existing reviewed per-reading definitions.
 - `public/data/catalog.json` has a new independent `definitionSupplements` object (`schemaVersion`, `reviewSha256`, `records`). Each record contains `recordedRow`, `meaning`, `source`, `sourceUrl`, `note`, `date`.
 - `catalog-store.ts` loads that metadata through the existing lazy catalogue request and exports `definitionSupplement(glyph, pinyin, meaning)`. Exact tuple/reading or caller-text changes invalidate it. Already-applied glosses are accepted for idempotent rendering. Missing metadata is cleared on rehydration.
 - Use the existing `glyphPresentation`, `cardMeaning` and `characterMeaning` adapters on cards, details, Practice, games, Finder, lessons and other Character surfaces. Do not render the raw empty row meaning directly or maintain a second frontend translation map.
@@ -43,7 +43,7 @@ The owner requested these four presentation resolutions. The original source tup
 
 ## Character English inventory: every recorded-pinyin/empty-English case
 
-All 37 original rows below retain their empty imported English. The shared layer supplies the current result. The visibility column prevents 氺 from being reintroduced into Characters.
+All 83 original rows below retain their empty imported English. The shared layer supplies the current result. The visibility column prevents 氺 from being reintroduced into Characters.
 
 | Exact Character record | Imported pinyin | Characters visibility | Current English/description | Outcome |
 | --- | --- | --- | --- | --- |
@@ -84,6 +84,52 @@ All 37 original rows below retain their empty imported English. The shared layer
 | Characters:韰 | xiè | Visible | narrow-minded; swift; surname Xie | completed: source-bound definition supplement |
 | Characters:鬳 | yàn | Visible | an ancient cooking vessel similar to 鬲 | completed: source-bound definition supplement |
 | Characters:魝 | jié | Visible | to cut open and dress fish (ancient Chu usage) | completed: source-bound definition supplement |
+| Characters:咘 | bù | Visible | phonetic character used in personal names and place names | completed: source-bound definition supplement |
+| Characters:哬 | hé | Visible | the sound of many voices (in 哬哬) | completed: source-bound definition supplement |
+| Characters:唦 | shā | Visible | onomatopoeia; to play a wind instrument; a sentence-final particle like 啊 (in literary usage) | completed: source-bound definition supplement |
+| Characters:啨 | yīng | Visible | to speak softly (in 啨呤) | completed: source-bound definition supplement |
+| Characters:喯 | pèn | Visible | to spit or spray (variant of 喷); a sudden sound (onomatopoeia) | completed: source-bound definition supplement |
+| Characters:嘙 | pó | Visible | phonetic character used to transcribe Sanskrit, with no independent lexical meaning | completed: source-bound definition supplement |
+| Characters:圡 | tǔ | Visible | earth; soil (variant of 土) | completed: source-bound definition supplement |
+| Characters:姃 | zhēng | Visible | a character used in women's names in antiquity | completed: source-bound definition supplement |
+| Characters:姛 | dòng | Visible | having a stiff, upright neck | completed: source-bound definition supplement |
+| Characters:婌 | shú | Visible | a female palace official in antiquity | completed: source-bound definition supplement |
+| Characters:婫 | kūn | Visible | a character used in women's names in antiquity | completed: source-bound definition supplement |
+| Characters:嬥 | tiǎo | Visible | upright and shapely in figure; lovely; an old form of song and dance from the Sichuan region | completed: source-bound definition supplement |
+| Characters:彵 | tuǒ | Visible | to walk calmly or at ease | completed: source-bound definition supplement |
+| Characters:慠 | ào | Visible | proud; arrogant (variant of 傲) | completed: source-bound definition supplement |
+| Characters:抷 | pī | Visible | to spread open | completed: source-bound definition supplement |
+| Characters:抺 | mèi | Visible | to touch; to feel with the hand | completed: source-bound definition supplement |
+| Characters:挕 | dié | Visible | to strike; to hit | completed: source-bound definition supplement |
+| Characters:挻 | shān | Visible | long; extended; to cause or bring about; to reach or extend to; to take; to knead or mix | completed: source-bound definition supplement |
+| Characters:朲 | rén | Visible | a wooden object or figure inside a room; an upper room (traditional dictionary wording; interpretation uncertain) | completed: source-bound definition supplement |
+| Characters:朷 | dāo | Visible | a kind of tree mentioned in old texts; heartwood | completed: source-bound definition supplement |
+| Characters:柆 | lā | Visible | to break wood; a wooden fence | completed: source-bound definition supplement |
+| Characters:柛 | shēn | Visible | a tree that dies and falls on its own | completed: source-bound definition supplement |
+| Characters:桖 | xuè | Visible | a reddish-wooded tree called 赤水木 in old texts | completed: source-bound definition supplement |
+| Characters:榚 | yǎo | Visible | tall or long in growth (of a tree) | completed: source-bound definition supplement |
+| Characters:汃 | bīn | Visible | name of an ancient watercourse in the far west | completed: source-bound definition supplement |
+| Characters:澪 | líng | Visible | name of a watercourse; also written 泠 | completed: source-bound definition supplement |
+| Characters:煫 | suì | Visible | a fire-producing implement (variant of 燧) | completed: source-bound definition supplement |
+| Characters:爀 | hè | Visible | fiery red (variant of 赫) | completed: source-bound definition supplement |
+| Characters:犳 | zhuó | Visible | a leopard-like beast without markings, described in old texts | completed: source-bound definition supplement |
+| Characters:痝 | máng | Visible | ill and exhausted; illness from drinking alcohol; swelling; swollen | completed: source-bound definition supplement |
+| Characters:盳 | wàng | Visible | to gaze into the distance (variant of 望) | completed: source-bound definition supplement |
+| Characters:磞 | pēng | Visible | a loud crashing sound (in 磞硠); to strike stone | completed: source-bound definition supplement |
+| Characters:礒 | yǐ | Visible | rocky crags; uneven rocks (in 碕礒) | completed: source-bound definition supplement |
+| Characters:祾 | líng | Visible | blessing; good fortune | completed: source-bound definition supplement |
+| Characters:筣 | lí | Visible | a climbing, vine-like bamboo mentioned in old texts; a fence (variant of 篱) | completed: source-bound definition supplement |
+| Characters:苖 | dí | Visible | a dock plant whose root is used medicinally | completed: source-bound definition supplement |
+| Characters:莐 | chén | Visible | used in 莐藩, an old name for 知母, a medicinal herb | completed: source-bound definition supplement |
+| Characters:莤 | sù | Visible | to pour sacrificial wine over a bundle of thatch in an ancient rite; a stopper for a wine vessel | completed: source-bound definition supplement |
+| Characters:菈 | lā | Visible | radish | completed: source-bound definition supplement |
+| Characters:萳 | nán | Visible | a kind of grass mentioned in old texts | completed: source-bound definition supplement |
+| Characters:蔢 | pó | Visible | lush vegetation; grass roots (in 蔢莎) | completed: source-bound definition supplement |
+| Characters:蛃 | bǐng | Visible | a campodeid insect (as in 蛃属) | completed: source-bound definition supplement |
+| Characters:蟃 | wàn | Visible | a caterpillar (螟蛉); a legendary beast (in 蟃蜒) | completed: source-bound definition supplement |
+| Characters:蟌 | cōng | Visible | dragonfly | completed: source-bound definition supplement |
+| Characters:鰎 | jiǎn | Visible | a fish mentioned in old texts; salted dried fish | completed: source-bound definition supplement |
+| Characters:鴅 | huān | Visible | a mythical bird with a human face and a bird's beak | completed: source-bound definition supplement |
 
 ## Raw Character gaps that belong only in Components
 
@@ -97,8 +143,8 @@ These exact stored Character rows are intentionally absent from the Characters b
 | Characters:⺌ | English, pinyin | Components:⺌ | Top-position component of 小 |
 | Characters:⺍ | English, pinyin | Components:⺍ | Top-position component of 小 |
 | Characters:⺗ | pinyin | Components:⺗ | Bottom-position heart component (心 family) |
-| Characters:⺳ | pinyin | Components:⺳ | net; network; component form of 网 |
-| Characters:⺼ | pinyin | Components:⺼ | flesh; meat; component form of 肉 |
+| Characters:⺳ | pinyin | Components:⺳ | net, network; component form of 网 |
+| Characters:⺼ | pinyin | Components:⺼ | meat, flesh; organic compound; component form of 肉 |
 | Characters:氺 | English | Components:氺 | water, liquid, lotion, juice; component form of 水 |
 | Characters:龶 | English, pinyin | Components:龶 | Top component of 青 (青字头) |
 
@@ -112,8 +158,8 @@ These exact stored Character rows are intentionally absent from the Characters b
 | Components:⺌ | English, pinyin | Top-position component of 小 | xiǎo | family-context | Covered in audited implementation |
 | Components:⺍ | English, pinyin | Top-position component of 小 | xiǎo | family-context | Covered in audited implementation |
 | Components:⺗ | pinyin | Bottom-position heart component (心 family) | xīn | family-context | Covered in audited implementation |
-| Components:⺳ | pinyin | net; network; component form of 网 | wǎng | family-context | Covered in audited implementation |
-| Components:⺼ | pinyin | flesh; meat; component form of 肉 | ròu | family-context | Covered in audited implementation |
+| Components:⺳ | pinyin | net, network; component form of 网 | wǎng | family-context | Covered in audited implementation |
+| Components:⺼ | pinyin | meat, flesh; organic compound; component form of 肉 | ròu | family-context | Covered in audited implementation |
 | Components:亀 | English, pinyin | turtle or tortoise; cuckold; component form of 龜 | guī | family-context | Covered in audited implementation |
 | Components:侌 | English | shade; the sun obscured by clouds (old variant of 陰) | yīn | lexical | Covered in audited implementation |
 | Components:倠 | English | ugly in appearance (in 仳倠 and 倠丑) | suī | lexical | Covered in audited implementation |

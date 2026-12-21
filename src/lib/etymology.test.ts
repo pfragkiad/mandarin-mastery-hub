@@ -49,13 +49,14 @@ describe('etymology adapter', () => {
   it('shows no inherited notes when the single related form is not Traditional', () => {
     expect(inheritableCounterpart(view({ recordId: 'Characters:师', glyph: '师' }), () => false)).toBeNull();
   });
-  it('routes source-only Unihan variant headwords (为/為 -> 爲) via sourceHeadwords', () => {
+  it('routes the newly imported 爲 headword through its own character record', () => {
     const simp = view({ recordId: 'Characters:为', glyph: '为' });
     const trad = view({ recordId: 'Characters:為', glyph: '為' });
-    expect(simp?.related.map(item => ({ glyph: item.glyph, recordId: item.recordId }))).toEqual([{ glyph: '爲', recordId: null }]);
-    expect(trad?.related.map(item => ({ glyph: item.glyph, recordId: item.recordId }))).toEqual([{ glyph: '爲', recordId: null }]);
+    expect(simp?.related.map(item => ({ glyph: item.glyph, recordId: item.recordId }))).toEqual([{ glyph: '爲', recordId: 'Characters:爲' }]);
+    expect(trad?.related.map(item => ({ glyph: item.glyph, recordId: item.recordId }))).toEqual([{ glyph: '爲', recordId: 'Characters:爲' }]);
     expect(inheritableCounterpart(simp, () => true)).toBeNull();
-    expect(index.sourceHeadwords?.['爲']).toBe('glyphs/0072.json');
+    expect(index.sourceHeadwords?.['爲']).toBeUndefined();
+    expect(index.records['Characters:爲']?.status).toBe('exact-headword');
   });
   it('blocks the standalone 王 notes on the #96 jade form, while Characters:王 keeps them', () => {
     const jade = view({ recordId: 'Radicals:玉:variant:96-1', glyph: '王', familyId: 96, formKey: '96-1' });

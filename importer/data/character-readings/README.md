@@ -1,5 +1,11 @@
 # Character reading and meaning sources
 
+The later [Pinyin coverage review](../pinyin-character-coverage/README.md) adds
+compound/historical hà to 哈 and compound-bound rāng to 嚷 from exact Han Dian
+character entries. Original rows and the earlier 哈 meanings remain preserved;
+the complete superseded 哈 decision/revision are retained in the review. Their
+browser-checked excerpts and exact tuple bindings live in that source directory.
+
 The ongoing [editorial sense review](senses/README.md) applies the owner's latest
 guidelines to every reading in the added-entry audit. It keeps dictionary wording,
 pronunciation evidence and recordings intact while recording explicit semantic

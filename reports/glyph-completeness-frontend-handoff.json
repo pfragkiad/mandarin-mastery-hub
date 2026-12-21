@@ -16,14 +16,14 @@
   },
   "scope": "Full scans of all stored Characters and Components and all browsable Characters; complete inventories below contain every affected exact record. Same glyphs in different sections keep separate IDs.",
   "inputs": {
-    "public/data/catalog.json": "d308b07029d344a9858db86f65f4d4ddc4b2709e0d15034183fe6fbbb7548b81",
-    "public/data/characters.json": "6b004580bd747e449aafc01646273487c2022bc18f3630fc57127f305d72e1bd",
+    "public/data/catalog.json": "7252d88fd4e6224568451f51bd529e6dde81bb84c4ed17cd20fd452ba61434fe",
+    "public/data/characters.json": "7c9410c36a0619f9a9634ced9b1dee579f16153979f6669ee457f861a7606ffb",
     "public/data/components.json": "6c90c52f84f7bf76965e467a6a5ee3783a007b62b0dcb120a31af4f372366b4a",
     "public/data/radicals.json": "9c4dde1e3561d968b051c5500b95ccf824a6c1774ba6a19d555c38d5fc43987a",
     "public/data/strokes.json": "8adff494f921822f232b6215b7f8404f6a9e0aa33f888da7ae80492036a7533f",
     "public/data/radical-identities.json": "02e539cd6ec6ced6cada48ece34893066e0b5e4c368ca9099ad3bfe20cecfaf7",
-    "public/data/radical-strokes.json": "396a0e058b8fd9cc58ed99756905c9b97866b8b92681f079cb41f2c22dc17077",
-    "public/data/character-variants-v1.4.0.json": "db57fc8c13118934a88f7c666fa6e72bff50bc718101d6b426658f188373fc73",
+    "public/data/radical-strokes.json": "d2a46841506d819c9e3c96bdfab2af04fa7b421507a031e6e6f09fc84fd9ed8a",
+    "public/data/character-variants-v1.4.0.json": "cb5a5dd2267f9cc5f1ea03fc9ea660413808059d7002c1091b049fab94ef4be4",
     "public/data/character-meaning-normalizations.json": "2f90add378a2e6ebcf0624c489f5bf5ee676e00390b88fdb695a8c99c063f5d7",
     "src/data/component-form-references.json": "3e1fb90c030dec10e58dd659d8aad1deb7bb3a89c812645a6547b78ff039c02a",
     "src/data/radical-contextual-identities.json": "2bd30e629c875c7512ee027b15a5ad9df35a6fe6edd6a27bbb934b2f5d9bca6b",
@@ -31,43 +31,43 @@
     "src/lib/component-presentation-review.ts": "f610b1a2707684295dc0f2de8e64564cfb0393dff9a3129073dc5d931d99eeca",
     "src/lib/radical-context.ts": "5e6493ffc0b3075b6fb558931ff522f8c88aea6d2dacebdb2c84c88ac48bb4f5",
     "scripts/import-component-presentation.mjs": "1ccecc0b92361aa71804290d7b3e09932aa7ef8f06101ec5cb11eaed20fc2d68",
-    "src/lib/catalog-store.ts": "80ad4a177a7bfbeb3396191e07b9d2afd8c641697a238ca64dbf646ac19594b6",
-    "src/lib/character-library.ts": "37daef84b8b5532e03dc25558637fc271108b18a2cea71814064f4480ffb81e3",
-    "src/lib/glyph-presentation.ts": "580f3aa934ad5d4494385367b803fb7c09b1f71a0b3ed00a91bdafc3df85a64d",
+    "src/lib/catalog-store.ts": "ef262561dca452a3342c50b9797a95459d123e0ab12f1907e2d1cfd51ad583e8",
+    "src/lib/character-library.ts": "52149d6936e254351ab2444d47ac37963bde588b7e454d55b32f2b8dbb262b6a",
+    "src/lib/glyph-presentation.ts": "695b8362c930ade48c0b800ba30e2b1b34f273842005ba7ac507f5ede7d3394c",
     "src/lib/radical-identities.ts": "faafcec257ecf64cccf6fb51b055ad4a189064b3fe4bbed65290f5326d281fe3",
     "src/lib/radical-strokes.ts": "5e76dba44ee5d2d1b54f694813cac0a20995612a0d03a37baf6c63fd0ac76379",
-    "src/lib/character-variants.ts": "8e8fa37fafd7ae0d3071594b0ee7821c62d7f23fe08bd721aaa40d8db3bafcad",
+    "src/lib/character-variants.ts": "7b5face4bf26404e18f18134532415c9d53e98320b39e7b6ed8483ae36197b37",
     "src/lib/character-meaning-normalization.ts": "cbff5f00429e32d95a3fc66f1858a54fac07ab3a88ce080bdba7436d44b57d96",
-    "src/lib/component-families.ts": "edc5dadbabaf733d7aa25facefcf26e33cb33e8b8ffea9ea637e07ecb7ce8f5e",
+    "src/lib/component-families.ts": "6e5a61936b6621db4d301d9b3c70e8629027f9ea0b581e97dd007c00294a1393",
     "src/lib/component-form-references.ts": "c2f4c84a76c0f2b33f4a2c9e2224fa56f1d99e72104567333b9837b6d15c4e3e",
     "src/lib/radical-contextual-identity.ts": "a530c8314e849e14832b123fe7429d8aae334c37447ab531da739c21a3dce1bf",
-    "src/lib/translation-senses.ts": "542a7154abfec7cd0b8ef8f7ff2665591a5f41ce23d2df72b94560b1823c7c35",
-    "src/lib/reviewed-translation-senses.ts": "d981489fec36cd5d66052761cd7b6cb671e278c662e5c8a565d0878d22c96f1a",
+    "src/lib/translation-senses.ts": "75ef51e44834e0d4351a46e196ff381749945c54ba329bb9d7b597391e97c23b",
+    "src/lib/reviewed-translation-senses.ts": "f94bea8451db5feb4cf2b7edccb8dbc5602958a92c209aa5bc0e00b893eba886",
     "importer/data/components/cjk_component_metadata_patch.md": "7d8e5e353cf712367aa3761586dcf4787712261907858b7ca8978be3ebd27d3b",
     "importer/data/components/component-completeness-review.json": "383389bc2e2bb0f93eb4507d9dcf37f14ffddfade2054d25ab4bdb6bc09e0b49",
     "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
     "scripts/audit-component-completeness.mjs": "de7b398a6c3a21cd8b0e56251920a72661f275cb74de246090ba1c72fb1f542a",
     "scripts/audit-glyph-completeness.mjs": "2bd908d1067584ac8e8876f28a21cebe6c24e8ac5b753b296ba9403daa964ebf",
-    "src/lib/vocabulary-meaning.ts": "d89e9cccc0c3601d306c18c82884e403f427a7a988a03571e10a4bce25445155",
-    "importer/data/character-meanings/missing-definitions-review.json": "1061224250d41305d878c561ea7e42d341921d6a1b22cf190afd0bdc14ba1d11",
-    "importer/data/character-meanings/missing-definitions-sources.json": "1fd8364b43471d66caca9d38dc40a6c6ac16883e65d66f1cc39b472ce4df26a1"
+    "src/lib/vocabulary-meaning.ts": "a3accd45cce03de53522077d6da402d996a722a28841ae4d71034ef507414e19",
+    "importer/data/character-meanings/missing-definitions-review.json": "e4f85bb83694ce2c1fb0c9ebef31beb09dc56f776fec99f6e2faf7559c8040ba",
+    "importer/data/character-meanings/missing-definitions-sources.json": "854ac29b900e1d3d3936acbd20aeb78e764c81c8f627bc75b5f78fff58439c8e"
   },
   "summary": {
     "characters": {
-      "storedRecords": 9575,
-      "missingEnglish": 42,
+      "storedRecords": 10166,
+      "missingEnglish": 88,
       "missingPinyin": 9,
       "missingBoth": 5,
-      "affectedRecords": 46,
-      "browsableCharacters": 9536,
+      "affectedRecords": 92,
+      "browsableCharacters": 10127,
       "componentOnlyRowsExcluded": 39,
-      "affectedBrowsableCharacters": 36,
+      "affectedBrowsableCharacters": 82,
       "affectedExcludedComponentRows": 10,
-      "browsableEmptyEnglishBeforeSupplements": 36,
+      "browsableEmptyEnglishBeforeSupplements": 82,
       "browsableMissingEnglishNow": 0,
       "browsableMissingPinyinNow": 0,
-      "definitionSupplements": 35,
-      "visibleDefinitionSupplements": 34,
+      "definitionSupplements": 81,
+      "visibleDefinitionSupplements": 80,
       "existingReadingReviewsReused": 2
     },
     "components": {
@@ -91,8 +91,8 @@
       "resolvedFollowups": 4,
       "suppliedProposalChecks": 10
     },
-    "affectedExactRecords": 106,
-    "affectedDistinctGlyphs": 67
+    "affectedExactRecords": 152,
+    "affectedDistinctGlyphs": 113
   },
   "completedBackend": {
     "definitions": "catalog.definitionSupplements; validated by catalog-store definitionSupplement against the complete original Characters tuple, pinyin and empty imported meaning; existing source rows remain unchanged.",
@@ -438,7 +438,7 @@
         "pinyin": true
       },
       "effectivePinyin": "",
-      "effectiveEnglish": "net; network; component form of 网",
+      "effectiveEnglish": "net, network; component form of 网",
       "missingVisibleEnglish": false,
       "missingVisiblePinyin": false,
       "disposition": "component-only; excluded from Characters",
@@ -466,7 +466,7 @@
         "pinyin": true
       },
       "effectivePinyin": "",
-      "effectiveEnglish": "flesh; meat; component form of 肉",
+      "effectiveEnglish": "meat, flesh; organic compound; component form of 肉",
       "missingVisibleEnglish": false,
       "missingVisiblePinyin": false,
       "disposition": "component-only; excluded from Characters",
@@ -1621,6 +1621,1342 @@
       "sourceNote": null,
       "reviewedDefinitions": null,
       "exactReadingAudioBindings": {}
+    },
+    {
+      "id": "Characters:咘",
+      "glyph": "咘",
+      "kind": "Characters",
+      "codePoint": "U+5498",
+      "originalRow": [
+        "咘",
+        "bù",
+        "",
+        "8 strokes · 口 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "bù",
+      "effectiveEnglish": "phonetic character used in personal names and place names",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E5%92%98",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "bù": "cmn-syl-bu4"
+      }
+    },
+    {
+      "id": "Characters:哬",
+      "glyph": "哬",
+      "kind": "Characters",
+      "codePoint": "U+54EC",
+      "originalRow": [
+        "哬",
+        "hé",
+        "",
+        "10 strokes · 口 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "hé",
+      "effectiveEnglish": "the sound of many voices (in 哬哬)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.shidianguji.com/character/%E5%93%AC",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification. Unihan and Shidian retain hé; Han Dian prints hè. This disagreement is disclosed without silently replacing the original reading.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "hé": "cmn-syl-he2"
+      }
+    },
+    {
+      "id": "Characters:唦",
+      "glyph": "唦",
+      "kind": "Characters",
+      "codePoint": "U+5526",
+      "originalRow": [
+        "唦",
+        "shā",
+        "",
+        "10 strokes · 口 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "shā",
+      "effectiveEnglish": "onomatopoeia; to play a wind instrument; a sentence-final particle like 啊 (in literary usage)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E5%94%A6",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "shā": "cmn-syl-sha1"
+      }
+    },
+    {
+      "id": "Characters:啨",
+      "glyph": "啨",
+      "kind": "Characters",
+      "codePoint": "U+5568",
+      "originalRow": [
+        "啨",
+        "yīng",
+        "",
+        "11 strokes · 口 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "yīng",
+      "effectiveEnglish": "to speak softly (in 啨呤)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E5%95%A8",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "yīng": "cmn-syl-ying1"
+      }
+    },
+    {
+      "id": "Characters:喯",
+      "glyph": "喯",
+      "kind": "Characters",
+      "codePoint": "U+55AF",
+      "originalRow": [
+        "喯",
+        "pèn",
+        "",
+        "11 strokes · 口 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "pèn",
+      "effectiveEnglish": "to spit or spray (variant of 喷); a sudden sound (onomatopoeia)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E5%96%AF",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "pèn": null
+      }
+    },
+    {
+      "id": "Characters:嘙",
+      "glyph": "嘙",
+      "kind": "Characters",
+      "codePoint": "U+5619",
+      "originalRow": [
+        "嘙",
+        "pó",
+        "",
+        "14 strokes · 口 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "pó",
+      "effectiveEnglish": "phonetic character used to transcribe Sanskrit, with no independent lexical meaning",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E5%98%99",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "pó": "cmn-syl-po2"
+      }
+    },
+    {
+      "id": "Characters:圡",
+      "glyph": "圡",
+      "kind": "Characters",
+      "codePoint": "U+5721",
+      "originalRow": [
+        "圡",
+        "tǔ",
+        "",
+        "4 strokes · 土 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "tǔ",
+      "effectiveEnglish": "earth; soil (variant of 土)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E5%9C%A1",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "tǔ": "cmn-syl-tu3"
+      }
+    },
+    {
+      "id": "Characters:姃",
+      "glyph": "姃",
+      "kind": "Characters",
+      "codePoint": "U+59C3",
+      "originalRow": [
+        "姃",
+        "zhēng",
+        "",
+        "8 strokes · 女 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "zhēng",
+      "effectiveEnglish": "a character used in women's names in antiquity",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E5%A7%83",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "zhēng": "cmn-syl-zheng1"
+      }
+    },
+    {
+      "id": "Characters:姛",
+      "glyph": "姛",
+      "kind": "Characters",
+      "codePoint": "U+59DB",
+      "originalRow": [
+        "姛",
+        "dòng",
+        "",
+        "9 strokes · 女 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "dòng",
+      "effectiveEnglish": "having a stiff, upright neck",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E5%A7%9B",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "dòng": "cmn-syl-dong4"
+      }
+    },
+    {
+      "id": "Characters:婌",
+      "glyph": "婌",
+      "kind": "Characters",
+      "codePoint": "U+5A4C",
+      "originalRow": [
+        "婌",
+        "shú",
+        "",
+        "11 strokes · 女 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "shú",
+      "effectiveEnglish": "a female palace official in antiquity",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=82337&la=0",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification. Taiwan MOE explicitly records shú; Han Dian lists shū for the same palace-official sense.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "shú": "cmn-syl-shu2"
+      }
+    },
+    {
+      "id": "Characters:婫",
+      "glyph": "婫",
+      "kind": "Characters",
+      "codePoint": "U+5A6B",
+      "originalRow": [
+        "婫",
+        "kūn",
+        "",
+        "11 strokes · 女 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "kūn",
+      "effectiveEnglish": "a character used in women's names in antiquity",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E5%A9%AB",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "kūn": "cmn-syl-kun1"
+      }
+    },
+    {
+      "id": "Characters:嬥",
+      "glyph": "嬥",
+      "kind": "Characters",
+      "codePoint": "U+5B25",
+      "originalRow": [
+        "嬥",
+        "tiǎo",
+        "",
+        "17 strokes · 女 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "tiǎo",
+      "effectiveEnglish": "upright and shapely in figure; lovely; an old form of song and dance from the Sichuan region",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E5%AC%A5",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "tiǎo": "cmn-syl-tiao3"
+      }
+    },
+    {
+      "id": "Characters:彵",
+      "glyph": "彵",
+      "kind": "Characters",
+      "codePoint": "U+5F75",
+      "originalRow": [
+        "彵",
+        "tuǒ",
+        "",
+        "6 strokes · 彳 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "tuǒ",
+      "effectiveEnglish": "to walk calmly or at ease",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E5%BD%B5",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "tuǒ": "cmn-syl-tuo3"
+      }
+    },
+    {
+      "id": "Characters:慠",
+      "glyph": "慠",
+      "kind": "Characters",
+      "codePoint": "U+6160",
+      "originalRow": [
+        "慠",
+        "ào",
+        "",
+        "13 strokes · 心 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "ào",
+      "effectiveEnglish": "proud; arrogant (variant of 傲)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E6%85%A0",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "ào": "cmn-syl-ao4"
+      }
+    },
+    {
+      "id": "Characters:抷",
+      "glyph": "抷",
+      "kind": "Characters",
+      "codePoint": "U+62B7",
+      "originalRow": [
+        "抷",
+        "pī",
+        "",
+        "8 strokes · 手 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "pī",
+      "effectiveEnglish": "to spread open",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E6%8A%B7",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "pī": "cmn-syl-pi1"
+      }
+    },
+    {
+      "id": "Characters:抺",
+      "glyph": "抺",
+      "kind": "Characters",
+      "codePoint": "U+62BA",
+      "originalRow": [
+        "抺",
+        "mèi",
+        "",
+        "8 strokes · 手 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "mèi",
+      "effectiveEnglish": "to touch; to feel with the hand",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E6%8A%BA",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "mèi": "cmn-syl-mei4"
+      }
+    },
+    {
+      "id": "Characters:挕",
+      "glyph": "挕",
+      "kind": "Characters",
+      "codePoint": "U+6315",
+      "originalRow": [
+        "挕",
+        "dié",
+        "",
+        "9 strokes · 手 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "dié",
+      "effectiveEnglish": "to strike; to hit",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E6%8C%95",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "dié": "cmn-syl-die2"
+      }
+    },
+    {
+      "id": "Characters:挻",
+      "glyph": "挻",
+      "kind": "Characters",
+      "codePoint": "U+633B",
+      "originalRow": [
+        "挻",
+        "shān",
+        "",
+        "9 strokes · 手 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "shān",
+      "effectiveEnglish": "long; extended; to cause or bring about; to reach or extend to; to take; to knead or mix",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E6%8C%BB",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "shān": "cmn-syl-shan1"
+      }
+    },
+    {
+      "id": "Characters:朲",
+      "glyph": "朲",
+      "kind": "Characters",
+      "codePoint": "U+6732",
+      "originalRow": [
+        "朲",
+        "rén",
+        "",
+        "6 strokes · 木 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "rén",
+      "effectiveEnglish": "a wooden object or figure inside a room; an upper room (traditional dictionary wording; interpretation uncertain)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E6%9C%B2",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification. Basic 木人 and the older 屋閒木 wording differ; the precise structural interpretation remains uncertain.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "rén": "cmn-syl-ren2"
+      }
+    },
+    {
+      "id": "Characters:朷",
+      "glyph": "朷",
+      "kind": "Characters",
+      "codePoint": "U+6737",
+      "originalRow": [
+        "朷",
+        "dāo",
+        "",
+        "6 strokes · 木 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "dāo",
+      "effectiveEnglish": "a kind of tree mentioned in old texts; heartwood",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E6%9C%B7",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "dāo": "cmn-syl-dao1"
+      }
+    },
+    {
+      "id": "Characters:柆",
+      "glyph": "柆",
+      "kind": "Characters",
+      "codePoint": "U+67C6",
+      "originalRow": [
+        "柆",
+        "lā",
+        "",
+        "9 strokes · 木 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "lā",
+      "effectiveEnglish": "to break wood; a wooden fence",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E6%9F%86",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "lā": "cmn-syl-la1"
+      }
+    },
+    {
+      "id": "Characters:柛",
+      "glyph": "柛",
+      "kind": "Characters",
+      "codePoint": "U+67DB",
+      "originalRow": [
+        "柛",
+        "shēn",
+        "",
+        "9 strokes · 木 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "shēn",
+      "effectiveEnglish": "a tree that dies and falls on its own",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E6%9F%9B",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "shēn": "cmn-syl-shen1"
+      }
+    },
+    {
+      "id": "Characters:桖",
+      "glyph": "桖",
+      "kind": "Characters",
+      "codePoint": "U+6856",
+      "originalRow": [
+        "桖",
+        "xuè",
+        "",
+        "10 strokes · 木 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "xuè",
+      "effectiveEnglish": "a reddish-wooded tree called 赤水木 in old texts",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E6%A1%96",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "xuè": "cmn-syl-xue4"
+      }
+    },
+    {
+      "id": "Characters:榚",
+      "glyph": "榚",
+      "kind": "Characters",
+      "codePoint": "U+699A",
+      "originalRow": [
+        "榚",
+        "yǎo",
+        "",
+        "14 strokes · 木 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "yǎo",
+      "effectiveEnglish": "tall or long in growth (of a tree)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E6%A6%9A",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "yǎo": "cmn-syl-yao3"
+      }
+    },
+    {
+      "id": "Characters:汃",
+      "glyph": "汃",
+      "kind": "Characters",
+      "codePoint": "U+6C43",
+      "originalRow": [
+        "汃",
+        "bīn",
+        "",
+        "5 strokes · 水 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "bīn",
+      "effectiveEnglish": "name of an ancient watercourse in the far west",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E6%B1%83",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "bīn": "cmn-syl-bin1"
+      }
+    },
+    {
+      "id": "Characters:澪",
+      "glyph": "澪",
+      "kind": "Characters",
+      "codePoint": "U+6FAA",
+      "originalRow": [
+        "澪",
+        "líng",
+        "",
+        "16 strokes · 水 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "líng",
+      "effectiveEnglish": "name of a watercourse; also written 泠",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E6%BE%AA",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "líng": "cmn-syl-ling2"
+      }
+    },
+    {
+      "id": "Characters:煫",
+      "glyph": "煫",
+      "kind": "Characters",
+      "codePoint": "U+716B",
+      "originalRow": [
+        "煫",
+        "suì",
+        "",
+        "13 strokes · 火 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "suì",
+      "effectiveEnglish": "a fire-producing implement (variant of 燧)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E7%85%AB",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "suì": "cmn-syl-sui4"
+      }
+    },
+    {
+      "id": "Characters:爀",
+      "glyph": "爀",
+      "kind": "Characters",
+      "codePoint": "U+7200",
+      "originalRow": [
+        "爀",
+        "hè",
+        "",
+        "18 strokes · 火 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "hè",
+      "effectiveEnglish": "fiery red (variant of 赫)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E7%88%80",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "hè": "cmn-syl-he4"
+      }
+    },
+    {
+      "id": "Characters:犳",
+      "glyph": "犳",
+      "kind": "Characters",
+      "codePoint": "U+72B3",
+      "originalRow": [
+        "犳",
+        "zhuó",
+        "",
+        "6 strokes · 犬 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "zhuó",
+      "effectiveEnglish": "a leopard-like beast without markings, described in old texts",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E7%8A%B3",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "zhuó": "cmn-syl-zhuo2"
+      }
+    },
+    {
+      "id": "Characters:痝",
+      "glyph": "痝",
+      "kind": "Characters",
+      "codePoint": "U+75DD",
+      "originalRow": [
+        "痝",
+        "máng",
+        "",
+        "12 strokes · 疒 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "máng",
+      "effectiveEnglish": "ill and exhausted; illness from drinking alcohol; swelling; swollen",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E7%97%9D",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "máng": "cmn-syl-mang2"
+      }
+    },
+    {
+      "id": "Characters:盳",
+      "glyph": "盳",
+      "kind": "Characters",
+      "codePoint": "U+76F3",
+      "originalRow": [
+        "盳",
+        "wàng",
+        "",
+        "8 strokes · 目 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "wàng",
+      "effectiveEnglish": "to gaze into the distance (variant of 望)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E7%9B%B3",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "wàng": "cmn-syl-wang4"
+      }
+    },
+    {
+      "id": "Characters:磞",
+      "glyph": "磞",
+      "kind": "Characters",
+      "codePoint": "U+78DE",
+      "originalRow": [
+        "磞",
+        "pēng",
+        "",
+        "16 strokes · 石 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "pēng",
+      "effectiveEnglish": "a loud crashing sound (in 磞硠); to strike stone",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E7%A3%9E",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "pēng": "cmn-syl-peng1"
+      }
+    },
+    {
+      "id": "Characters:礒",
+      "glyph": "礒",
+      "kind": "Characters",
+      "codePoint": "U+7912",
+      "originalRow": [
+        "礒",
+        "yǐ",
+        "",
+        "18 strokes · 石 radical",
+        "Traditional"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "yǐ",
+      "effectiveEnglish": "rocky crags; uneven rocks (in 碕礒)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E7%A4%92",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "yǐ": "cmn-syl-yi3"
+      }
+    },
+    {
+      "id": "Characters:祾",
+      "glyph": "祾",
+      "kind": "Characters",
+      "codePoint": "U+797E",
+      "originalRow": [
+        "祾",
+        "líng",
+        "",
+        "12 strokes · 示 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "líng",
+      "effectiveEnglish": "blessing; good fortune",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E7%A5%BE",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "líng": "cmn-syl-ling2"
+      }
+    },
+    {
+      "id": "Characters:筣",
+      "glyph": "筣",
+      "kind": "Characters",
+      "codePoint": "U+7B63",
+      "originalRow": [
+        "筣",
+        "lí",
+        "",
+        "13 strokes · 竹 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "lí",
+      "effectiveEnglish": "a climbing, vine-like bamboo mentioned in old texts; a fence (variant of 篱)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E7%AD%A3",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "lí": "cmn-syl-li2"
+      }
+    },
+    {
+      "id": "Characters:苖",
+      "glyph": "苖",
+      "kind": "Characters",
+      "codePoint": "U+82D6",
+      "originalRow": [
+        "苖",
+        "dí",
+        "",
+        "8 strokes · 艸 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "dí",
+      "effectiveEnglish": "a dock plant whose root is used medicinally",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E8%8B%96",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "dí": "cmn-syl-di2"
+      }
+    },
+    {
+      "id": "Characters:莐",
+      "glyph": "莐",
+      "kind": "Characters",
+      "codePoint": "U+8390",
+      "originalRow": [
+        "莐",
+        "chén",
+        "",
+        "10 strokes · 艸 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "chén",
+      "effectiveEnglish": "used in 莐藩, an old name for 知母, a medicinal herb",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E8%8E%90",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "chén": "cmn-syl-chen2"
+      }
+    },
+    {
+      "id": "Characters:莤",
+      "glyph": "莤",
+      "kind": "Characters",
+      "codePoint": "U+83A4",
+      "originalRow": [
+        "莤",
+        "sù",
+        "",
+        "10 strokes · 艸 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "sù",
+      "effectiveEnglish": "to pour sacrificial wine over a bundle of thatch in an ancient rite; a stopper for a wine vessel",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E8%8E%A4",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "sù": "cmn-syl-su4"
+      }
+    },
+    {
+      "id": "Characters:菈",
+      "glyph": "菈",
+      "kind": "Characters",
+      "codePoint": "U+83C8",
+      "originalRow": [
+        "菈",
+        "lā",
+        "",
+        "11 strokes · 艸 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "lā",
+      "effectiveEnglish": "radish",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E8%8F%88",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "lā": "cmn-syl-la1"
+      }
+    },
+    {
+      "id": "Characters:萳",
+      "glyph": "萳",
+      "kind": "Characters",
+      "codePoint": "U+8433",
+      "originalRow": [
+        "萳",
+        "nán",
+        "",
+        "12 strokes · 艸 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "nán",
+      "effectiveEnglish": "a kind of grass mentioned in old texts",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://chardb.iis.sinica.edu.tw/char/20618",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification. The retained nán has the grass-name sense; nǎn describes long, weak grass and is not merged into it.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "nán": "cmn-syl-nan2"
+      }
+    },
+    {
+      "id": "Characters:蔢",
+      "glyph": "蔢",
+      "kind": "Characters",
+      "codePoint": "U+8522",
+      "originalRow": [
+        "蔢",
+        "pó",
+        "",
+        "14 strokes · 艸 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "pó",
+      "effectiveEnglish": "lush vegetation; grass roots (in 蔢莎)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E8%94%A2",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "pó": "cmn-syl-po2"
+      }
+    },
+    {
+      "id": "Characters:蛃",
+      "glyph": "蛃",
+      "kind": "Characters",
+      "codePoint": "U+86C3",
+      "originalRow": [
+        "蛃",
+        "bǐng",
+        "",
+        "11 strokes · 虫 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "bǐng",
+      "effectiveEnglish": "a campodeid insect (as in 蛃属)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E8%9B%83",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification. The detailed source entry explicitly records bǐng and campodeid; its basic bīng/silverfish entry stays separate.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "bǐng": "cmn-syl-bing3"
+      }
+    },
+    {
+      "id": "Characters:蟃",
+      "glyph": "蟃",
+      "kind": "Characters",
+      "codePoint": "U+87C3",
+      "originalRow": [
+        "蟃",
+        "wàn",
+        "",
+        "17 strokes · 虫 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "wàn",
+      "effectiveEnglish": "a caterpillar (螟蛉); a legendary beast (in 蟃蜒)",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E8%9F%83",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "wàn": "cmn-syl-wan4"
+      }
+    },
+    {
+      "id": "Characters:蟌",
+      "glyph": "蟌",
+      "kind": "Characters",
+      "codePoint": "U+87CC",
+      "originalRow": [
+        "蟌",
+        "cōng",
+        "",
+        "17 strokes · 虫 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "cōng",
+      "effectiveEnglish": "dragonfly",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E8%9F%8C",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "cōng": "cmn-syl-cong1"
+      }
+    },
+    {
+      "id": "Characters:鰎",
+      "glyph": "鰎",
+      "kind": "Characters",
+      "codePoint": "U+9C0E",
+      "originalRow": [
+        "鰎",
+        "jiǎn",
+        "",
+        "19 strokes · 魚 radical"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "jiǎn",
+      "effectiveEnglish": "a fish mentioned in old texts; salted dried fish",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E9%B0%8E",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "jiǎn": "cmn-syl-jian3"
+      }
+    },
+    {
+      "id": "Characters:鴅",
+      "glyph": "鴅",
+      "kind": "Characters",
+      "codePoint": "U+9D05",
+      "originalRow": [
+        "鴅",
+        "huān",
+        "",
+        "15 strokes · 鳥 radical",
+        "Traditional"
+      ],
+      "visibleInCharacters": true,
+      "rawMissing": {
+        "english": true,
+        "pinyin": false
+      },
+      "effectivePinyin": "huān",
+      "effectiveEnglish": "a mythical bird with a human face and a bird's beak",
+      "missingVisibleEnglish": false,
+      "missingVisiblePinyin": false,
+      "disposition": "completed: source-bound definition supplement",
+      "componentDestinationId": null,
+      "dictionarySource": "https://www.zdic.net/hans/%E9%B4%85",
+      "sourceNote": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "reviewedDefinitions": null,
+      "exactReadingAudioBindings": {
+        "huān": "cmn-syl-huan1"
+      }
     }
   ],
   "componentRecords": [
@@ -2118,7 +3454,7 @@
         "familyFallback": {
           "headingGlyph": "心",
           "pinyin": "xīn",
-          "meaning": "heart; mind, intelligence; soul; 5th lunar mansion, determinative star α Scorpii (Antares)",
+          "meaning": "heart; mind; soul",
           "scope": "family context; not this component's standalone lexical pronunciation"
         }
       },
@@ -2179,7 +3515,7 @@
       "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
-        "description": "net; network; component form of 网",
+        "description": "net, network; component form of 网",
         "lexicalPinyin": "",
         "componentName": null,
         "source": "Unicode NamesList 17.0.0",
@@ -2188,7 +3524,7 @@
         "familyFallback": {
           "headingGlyph": "网",
           "pinyin": "wǎng",
-          "meaning": "net; network",
+          "meaning": "net, network",
           "scope": "family context; not this component's standalone lexical pronunciation"
         }
       },
@@ -2246,7 +3582,7 @@
       "pronunciationIntentionallyUnrecorded": false,
       "englishStatus": "component-description",
       "presentation": {
-        "description": "flesh; meat; component form of 肉",
+        "description": "meat, flesh; organic compound; component form of 肉",
         "lexicalPinyin": "",
         "componentName": null,
         "source": "Unicode NamesList 17.0.0",
@@ -2255,7 +3591,7 @@
         "familyFallback": {
           "headingGlyph": "肉",
           "pinyin": "ròu",
-          "meaning": "flesh; meat",
+          "meaning": "meat, flesh; organic compound",
           "scope": "family context; not this component's standalone lexical pronunciation"
         }
       },
@@ -5250,7 +6586,7 @@
     "characterReview": "importer/data/character-meanings/missing-definitions-review.json",
     "characterSourceManifest": "importer/data/character-meanings/missing-definitions-sources.json",
     "componentReview": "importer/data/components/component-completeness-review.json",
-    "characterSourceCount": 40,
+    "characterSourceCount": 89,
     "qualification": "AI-assisted dictionary source review and English adaptation, not independent linguistic certification. Exact source excerpts and original tuples are retained. Historical and compound restrictions remain explicit."
   }
 }

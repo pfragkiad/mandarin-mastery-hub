@@ -1,0 +1,3465 @@
+{
+  "schemaVersion": 1,
+  "id": "missing-app-characters-571-v1",
+  "date": "2026-12-21",
+  "selectionAuditSha256": "151ae5b9c03b6d30ddd3708e5bfefb24b9a173f8cb2c9f302a5887e1cc8646e7",
+  "baseCharactersSha256": "f1db684baeb28187efec27a667d1a86ceb7ac827e45d94e0e517b17ddf681fb7",
+  "baseCharacterCount": 9575,
+  "glyphs": [
+    {
+      "glyph": "㐄",
+      "reasons": [
+        "babelstone_g_part"
+      ]
+    },
+    {
+      "glyph": "㐅",
+      "reasons": [
+        "babelstone_g_part"
+      ]
+    },
+    {
+      "glyph": "㐫",
+      "reasons": [
+        "babelstone_g_part"
+      ]
+    },
+    {
+      "glyph": "㝉",
+      "reasons": [
+        "babelstone_g_part"
+      ]
+    },
+    {
+      "glyph": "㝛",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "㱃",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "㽞",
+      "reasons": [
+        "babelstone_g_part"
+      ]
+    },
+    {
+      "glyph": "䘏",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "䰟",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "丅",
+      "reasons": [
+        "babelstone_g_part"
+      ]
+    },
+    {
+      "glyph": "乀",
+      "reasons": [
+        "babelstone_g_part"
+      ]
+    },
+    {
+      "glyph": "乗",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "佀",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "佪",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "佷",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "侊",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "俬",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "俵",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "値",
+      "reasons": [
+        "etymology_routed_headword",
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "偺",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "傴",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "僊",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "僞",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "僨",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "儃",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "儐",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "儔",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "兎",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "冃",
+      "reasons": [
+        "babelstone_g_part"
+      ]
+    },
+    {
+      "glyph": "冇",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "冚",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "冧",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "凖",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "凢",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "剄",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "剴",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "劌",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "勱",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "匃",
+      "reasons": [
+        "babelstone_g_part"
+      ]
+    },
+    {
+      "glyph": "卍",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "卐",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "卝",
+      "reasons": [
+        "babelstone_g_part"
+      ]
+    },
+    {
+      "glyph": "卨",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "卪",
+      "reasons": [
+        "babelstone_g_part"
+      ]
+    },
+    {
+      "glyph": "厴",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "叅",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "吅",
+      "reasons": [
+        "babelstone_g_part"
+      ]
+    },
+    {
+      "glyph": "吔",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "吽",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "呡",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "呯",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "咍",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "咘",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "咲",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "咹",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "哬",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "唗",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "唘",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "唦",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "唻",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "啨",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "喒",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "喫",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "喯",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "嗙",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "嗞",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "嗱",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "嘙",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "嘠",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "嘵",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "噚",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "嚌",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "嚐",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "嚶",
+      "reasons": [
+        "etymology_routed_headword",
+        "idiom_headword"
+      ]
+    },
+    {
+      "glyph": "囁",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "囍",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "囙",
+      "reasons": [
+        "babelstone_g_part"
+      ]
+    },
+    {
+      "glyph": "囧",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "囬",
+      "reasons": [
+        "babelstone_g_part"
+      ]
+    },
+    {
+      "glyph": "圡",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "埳",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "堝",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "堺",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "塏",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "塒",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "塡",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "増",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "墠",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "壙",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "壚",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "夒",
+      "reasons": [
+        "babelstone_g_part"
+      ]
+    },
+    {
+      "glyph": "姃",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "姍",
+      "reasons": [
+        "etymology_routed_headword",
+        "idiom_headword"
+      ]
+    },
+    {
+      "glyph": "姛",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "婌",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "婫",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "媞",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "媼",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "嬀",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "嬅",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "嬙",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "嬥",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "嬭",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "孖",
+      "reasons": [
+        "babelstone_g_part",
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "孭",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "実",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "宼",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "対",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "尓",
+      "reasons": [
+        "babelstone_g_part",
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "岀",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "崁",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "嶋",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "嶠",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "巋",
+      "reasons": [
+        "idiom_headword"
+      ]
+    },
+    {
+      "glyph": "巜",
+      "reasons": [
+        "babelstone_g_part"
+      ]
+    },
+    {
+      "glyph": "巟",
+      "reasons": [
+        "babelstone_g_part"
+      ]
+    },
+    {
+      "glyph": "巻",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "帰",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "幘",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "広",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "廋",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "廹",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "彛",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "彵",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "彽",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "徬",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "徳",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "恵",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "悳",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "惇",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "惪",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "惲",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "愐",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "愨",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "愽",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "慇",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "慉",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "慠",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "憒",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "憮",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "懌",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "懍",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "戩",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "戸",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "戻",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "扞",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "扡",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "扽",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "抔",
+      "reasons": [
+        "idiom_headword"
+      ]
+    },
+    {
+      "glyph": "抷",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "抺",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "挌",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "挕",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "挻",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "捯",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "掟",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "揾",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "搤",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "搧",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "搾",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "摜",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "撘",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "撟",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "撡",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "擭",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "擳",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "斮",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "旂",
+      "reasons": [
+        "vocabulary_headword",
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "旻",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "旽",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "旾",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "昚",
+      "reasons": [
+        "babelstone_g_part"
+      ]
+    },
+    {
+      "glyph": "晙",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "晧",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "暏",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "暪",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "暸",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "暻",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "朲",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "朷",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "枱",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "柆",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "柛",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "柺",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "栃",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "桒",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "桖",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "桮",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "梘",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "梱",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "梶",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "棅",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "棊",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "棖",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "椌",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "椏",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "楯",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "楳",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "楽",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "榊",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "榎",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "榖",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "榚",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "槑",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "槕",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "様",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "槧",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "樋",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "樫",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "檉",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "檞",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "檣",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "櫈",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "櫝",
+      "reasons": [
+        "etymology_routed_headword",
+        "idiom_headword"
+      ]
+    },
+    {
+      "glyph": "櫨",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "櫬",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "櫳",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "歊",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "歟",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "歩",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "歿",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "殻",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "毎",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "毿",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "気",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "汃",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "汍",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "沢",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "沷",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "泚",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "浬",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "渋",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "渕",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "渼",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "湲",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "滝",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "潁",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "潵",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "潿",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "澪",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "澮",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "濼",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "瀦",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "瀬",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "瀲",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "灕",
+      "reasons": [
+        "idiom_headword"
+      ]
+    },
+    {
+      "glyph": "灝",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "煒",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "煫",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "燁",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "燄",
+      "reasons": [
+        "idiom_headword"
+      ]
+    },
+    {
+      "glyph": "燊",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "燿",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "爀",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "爲",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "犖",
+      "reasons": [
+        "etymology_routed_headword",
+        "idiom_headword"
+      ]
+    },
+    {
+      "glyph": "犳",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "獪",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "獫",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "獰",
+      "reasons": [
+        "etymology_routed_headword",
+        "idiom_headword",
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "獴",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "獺",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "玆",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "玥",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "珅",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "琺",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "琿",
+      "reasons": [
+        "etymology_routed_headword",
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "瑢",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "瓚",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "甁",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "畠",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "畳",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "痝",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "痩",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "瘆",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "瘈",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "瘍",
+      "reasons": [
+        "etymology_routed_headword",
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "瘞",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "瘻",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "癤",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "癭",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "皸",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "盳",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "眛",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "砳",
+      "reasons": [
+        "babelstone_g_part"
+      ]
+    },
+    {
+      "glyph": "硨",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "碁",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "碭",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "磑",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "磞",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "磧",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "磽",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "礒",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "礡",
+      "reasons": [
+        "idiom_headword"
+      ]
+    },
+    {
+      "glyph": "礪",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "礫",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "礱",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "祂",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "祐",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "祼",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "祾",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "秌",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "稲",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "稾",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "穂",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "窶",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "竪",
+      "reasons": [
+        "idiom_headword"
+      ]
+    },
+    {
+      "glyph": "笓",
+      "reasons": [
+        "babelstone_g_part"
+      ]
+    },
+    {
+      "glyph": "笹",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "筣",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "筧",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "筯",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "筴",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "箇",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "篠",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "簀",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "簍",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "簘",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "籚",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "籥",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "粧",
+      "reasons": [
+        "vocabulary_headword",
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "粿",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "糝",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "糴",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "糶",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "紝",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "紱",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "紲",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "紿",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "絃",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "絝",
+      "reasons": [
+        "etymology_routed_headword",
+        "idiom_headword"
+      ]
+    },
+    {
+      "glyph": "綃",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "綆",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "綈",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "綰",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "綾",
+      "reasons": [
+        "etymology_routed_headword",
+        "idiom_headword",
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "緇",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "緗",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "緡",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "緦",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "緶",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "緹",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "縋",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "縑",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "縲",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "縶",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "繅",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "繢",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "繮",
+      "reasons": [
+        "idiom_headword"
+      ]
+    },
+    {
+      "glyph": "纊",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "纘",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "缷",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "缾",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "罝",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "罣",
+      "reasons": [
+        "idiom_headword"
+      ]
+    },
+    {
+      "glyph": "聹",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "肏",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "脇",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "腘",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "臏",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "舘",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "舝",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "艤",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "艫",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "芚",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "苖",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "苺",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "茍",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "茖",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "荳",
+      "reasons": [
+        "vocabulary_headword",
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "莐",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "莙",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "莤",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "菈",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "菫",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "萇",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "萩",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "萳",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "葯",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "蓀",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "蓧",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "蓺",
+      "reasons": [
+        "babelstone_g_part"
+      ]
+    },
+    {
+      "glyph": "蔞",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "蔢",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "蔦",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "蔵",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "蕁",
+      "reasons": [
+        "etymology_routed_headword",
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "蕆",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "薙",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "薟",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "薫",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "薴",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "藎",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "藴",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "蘓",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "虯",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "蛃",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "蛌",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "蛗",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "蜆",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "蟃",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "蟌",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "蠏",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "袛",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "褔",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "覯",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "覿",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "觶",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "訐",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "詁",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "詎",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "詘",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "詵",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "誄",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "誥",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "誶",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "諍",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "諏",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "諗",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "諙",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "諞",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "諼",
+      "reasons": [
+        "etymology_routed_headword",
+        "idiom_headword"
+      ]
+    },
+    {
+      "glyph": "謖",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "譟",
+      "reasons": [
+        "idiom_headword"
+      ]
+    },
+    {
+      "glyph": "譲",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "讃",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "讎",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "讜",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "貛",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "貰",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "貺",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "賉",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "賕",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "賛",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "賡",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "賻",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "賾",
+      "reasons": [
+        "idiom_headword"
+      ]
+    },
+    {
+      "glyph": "贋",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "贐",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "跐",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "跩",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "蹓",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "蹕",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "軹",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "軺",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "輅",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "輇",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "輜",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "輳",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "轔",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "轢",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "辺",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "辻",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "迺",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "邐",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "郞",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "鄔",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鄕",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鄶",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "酈",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "釃",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鈁",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鈈",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "鈐",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鈑",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鈹",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鉈",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鉢",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鉦",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "銻",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鋏",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鋝",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鋟",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "錆",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "錟",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鍇",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鍍",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鍔",
+      "reasons": [
+        "etymology_routed_headword",
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "鍤",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鍰",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鎇",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "鎭",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鎰",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鏃",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鏇",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鏌",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鏑",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鏗",
+      "reasons": [
+        "etymology_routed_headword",
+        "idiom_headword"
+      ]
+    },
+    {
+      "glyph": "鏘",
+      "reasons": [
+        "etymology_routed_headword",
+        "idiom_headword"
+      ]
+    },
+    {
+      "glyph": "鏜",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鏝",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鏞",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鏤",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鏨",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鐃",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鐏",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "鐓",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鐔",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鐙",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鐧",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鐫",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鐸",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鑚",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "镮",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "閌",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "関",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "閽",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "闇",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "闋",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "闍",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "闐",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "闥",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "隠",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "靄",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "靨",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鞜",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "韉",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "韞",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "頼",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "頽",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "餠",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "餱",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "馿",
+      "reasons": [
+        "vocabulary_headword"
+      ]
+    },
+    {
+      "glyph": "駔",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "駘",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "騏",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "驁",
+      "reasons": [
+        "etymology_routed_headword",
+        "idiom_headword"
+      ]
+    },
+    {
+      "glyph": "驂",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "驃",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "驄",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "驍",
+      "reasons": [
+        "etymology_routed_headword",
+        "idiom_headword"
+      ]
+    },
+    {
+      "glyph": "骍",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "骻",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "髈",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "髏",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "髙",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "魟",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "魨",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "魴",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鮁",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鮎",
+      "reasons": [
+        "etymology_routed_headword",
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "鮐",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鮒",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鮚",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鮞",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鯀",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鯁",
+      "reasons": [
+        "etymology_routed_headword",
+        "idiom_headword",
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "鰉",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鰍",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鰎",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "鰐",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鰒",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鰤",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "鰨",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鰩",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鲀",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "鲹",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "鳮",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "鴅",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "鴝",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "鷳",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "麹",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "麺",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "黌",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "黒",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "黲",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "齔",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "齠",
+      "reasons": [
+        "etymology_routed_headword"
+      ]
+    },
+    {
+      "glyph": "齣",
+      "reasons": [
+        "corpus-character"
+      ]
+    },
+    {
+      "glyph": "𠈌",
+      "reasons": [
+        "babelstone_g_part"
+      ]
+    },
+    {
+      "glyph": "𠩺",
+      "reasons": [
+        "babelstone_g_part"
+      ]
+    }
+  ],
+  "sourcesSha256": "b1f5a99080c1eb0bb7c525cd77cc8d128e64d065be78562ef6c60a67cae50eb6",
+  "baseRowsSha256": "68b29c3596c3276b8c448bd0ff8f5fa185c150fa8092f59824583a33df63ad6c"
+}

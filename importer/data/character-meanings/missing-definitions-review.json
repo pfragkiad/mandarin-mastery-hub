@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-14",
-  "scope": "All 37 imported Characters rows with a recorded reading and empty English. No additional pronunciations, identities, etymology or geometry are assigned.",
+  "scope": "All 83 Characters rows with a recorded reading and empty imported English: the original 37 plus 46 from the frozen 571-character expansion. Exact original tuples remain intact; no additional pronunciations, identities, etymology or geometry are assigned.",
   "verification": "AI-assisted dictionary source review and English adaptation, not independent linguistic certification. Exact source excerpts and original tuples are retained. Historical and compound restrictions remain explicit.",
   "entries": {
     "侌": {
@@ -541,6 +541,955 @@
         "13 strokes · 魚 radical",
         "Traditional"
       ]
+    },
+    "咘": {
+      "recordedRow": [
+        "咘",
+        "bù",
+        "",
+        "8 strokes · 口 radical"
+      ],
+      "meaning": "phonetic character used in personal names and place names",
+      "evidence": [
+        "译音用字。人名。地名。"
+      ],
+      "readingEvidence": [
+        "bù"
+      ],
+      "sourceIds": [
+        "expansion-5498"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "哬": {
+      "recordedRow": [
+        "哬",
+        "hé",
+        "",
+        "10 strokes · 口 radical"
+      ],
+      "meaning": "the sound of many voices (in 哬哬)",
+      "evidence": [
+        "众声"
+      ],
+      "readingEvidence": [
+        "hé"
+      ],
+      "sourceIds": [
+        "expansion-54ec",
+        "expansion-54ec-shidian"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification. Unihan and Shidian retain hé; Han Dian prints hè. This disagreement is disclosed without silently replacing the original reading.",
+      "date": "2026-12-21"
+    },
+    "唦": {
+      "recordedRow": [
+        "唦",
+        "shā",
+        "",
+        "10 strokes · 口 radical"
+      ],
+      "meaning": "onomatopoeia; to play a wind instrument; a sentence-final particle like 啊 (in literary usage)",
+      "evidence": [
+        "象声词。",
+        "吹奏。",
+        "语尾助词"
+      ],
+      "readingEvidence": [
+        "shā"
+      ],
+      "sourceIds": [
+        "expansion-5526"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "啨": {
+      "recordedRow": [
+        "啨",
+        "yīng",
+        "",
+        "11 strokes · 口 radical"
+      ],
+      "meaning": "to speak softly (in 啨呤)",
+      "evidence": [
+        "小声说话"
+      ],
+      "readingEvidence": [
+        "yīng"
+      ],
+      "sourceIds": [
+        "expansion-5568"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "喯": {
+      "recordedRow": [
+        "喯",
+        "pèn",
+        "",
+        "11 strokes · 口 radical"
+      ],
+      "meaning": "to spit or spray (variant of 喷); a sudden sound (onomatopoeia)",
+      "evidence": [
+        "同“喷”",
+        "象声词。"
+      ],
+      "readingEvidence": [
+        "pèn"
+      ],
+      "sourceIds": [
+        "expansion-55af"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "嘙": {
+      "recordedRow": [
+        "嘙",
+        "pó",
+        "",
+        "14 strokes · 口 radical"
+      ],
+      "meaning": "phonetic character used to transcribe Sanskrit, with no independent lexical meaning",
+      "evidence": [
+        "梵语译音字，无实义。"
+      ],
+      "readingEvidence": [
+        "pó"
+      ],
+      "sourceIds": [
+        "expansion-5619"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "圡": {
+      "recordedRow": [
+        "圡",
+        "tǔ",
+        "",
+        "4 strokes · 土 radical"
+      ],
+      "meaning": "earth; soil (variant of 土)",
+      "evidence": [
+        "同“土”"
+      ],
+      "readingEvidence": [
+        "tǔ"
+      ],
+      "sourceIds": [
+        "expansion-5721"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "姃": {
+      "recordedRow": [
+        "姃",
+        "zhēng",
+        "",
+        "8 strokes · 女 radical"
+      ],
+      "meaning": "a character used in women's names in antiquity",
+      "evidence": [
+        "古女子人名用字。"
+      ],
+      "readingEvidence": [
+        "zhēng"
+      ],
+      "sourceIds": [
+        "expansion-59c3"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "姛": {
+      "recordedRow": [
+        "姛",
+        "dòng",
+        "",
+        "9 strokes · 女 radical"
+      ],
+      "meaning": "having a stiff, upright neck",
+      "evidence": [
+        "颈项僵直的样子。"
+      ],
+      "readingEvidence": [
+        "dòng"
+      ],
+      "sourceIds": [
+        "expansion-59db"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "婌": {
+      "recordedRow": [
+        "婌",
+        "shú",
+        "",
+        "11 strokes · 女 radical"
+      ],
+      "meaning": "a female palace official in antiquity",
+      "evidence": [
+        "古代宮中的女官名。"
+      ],
+      "readingEvidence": [
+        "shú"
+      ],
+      "sourceIds": [
+        "expansion-5a4c",
+        "expansion-5a4c-moe"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification. Taiwan MOE explicitly records shú; Han Dian lists shū for the same palace-official sense.",
+      "date": "2026-12-21"
+    },
+    "婫": {
+      "recordedRow": [
+        "婫",
+        "kūn",
+        "",
+        "11 strokes · 女 radical"
+      ],
+      "meaning": "a character used in women's names in antiquity",
+      "evidence": [
+        "古女子人名用字。"
+      ],
+      "readingEvidence": [
+        "kūn"
+      ],
+      "sourceIds": [
+        "expansion-5a6b"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "嬥": {
+      "recordedRow": [
+        "嬥",
+        "tiǎo",
+        "",
+        "17 strokes · 女 radical"
+      ],
+      "meaning": "upright and shapely in figure; lovely; an old form of song and dance from the Sichuan region",
+      "evidence": [
+        "身材直而美好。",
+        "娇艳。",
+        "古代中国四川一带的一种歌舞。"
+      ],
+      "readingEvidence": [
+        "tiǎo"
+      ],
+      "sourceIds": [
+        "expansion-5b25"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "彵": {
+      "recordedRow": [
+        "彵",
+        "tuǒ",
+        "",
+        "6 strokes · 彳 radical"
+      ],
+      "meaning": "to walk calmly or at ease",
+      "evidence": [
+        "安行。"
+      ],
+      "readingEvidence": [
+        "tuǒ"
+      ],
+      "sourceIds": [
+        "expansion-5f75"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "慠": {
+      "recordedRow": [
+        "慠",
+        "ào",
+        "",
+        "13 strokes · 心 radical"
+      ],
+      "meaning": "proud; arrogant (variant of 傲)",
+      "evidence": [
+        "同“傲”"
+      ],
+      "readingEvidence": [
+        "ào"
+      ],
+      "sourceIds": [
+        "expansion-6160"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "抷": {
+      "recordedRow": [
+        "抷",
+        "pī",
+        "",
+        "8 strokes · 手 radical"
+      ],
+      "meaning": "to spread open",
+      "evidence": [
+        "披。"
+      ],
+      "readingEvidence": [
+        "pī"
+      ],
+      "sourceIds": [
+        "expansion-62b7"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "抺": {
+      "recordedRow": [
+        "抺",
+        "mèi",
+        "",
+        "8 strokes · 手 radical"
+      ],
+      "meaning": "to touch; to feel with the hand",
+      "evidence": [
+        "摸。"
+      ],
+      "readingEvidence": [
+        "mèi"
+      ],
+      "sourceIds": [
+        "expansion-62ba"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "挕": {
+      "recordedRow": [
+        "挕",
+        "dié",
+        "",
+        "9 strokes · 手 radical"
+      ],
+      "meaning": "to strike; to hit",
+      "evidence": [
+        "打。"
+      ],
+      "readingEvidence": [
+        "dié"
+      ],
+      "sourceIds": [
+        "expansion-6315"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "挻": {
+      "recordedRow": [
+        "挻",
+        "shān",
+        "",
+        "9 strokes · 手 radical"
+      ],
+      "meaning": "long; extended; to cause or bring about; to reach or extend to; to take; to knead or mix",
+      "evidence": [
+        "长（与",
+        "引发；延及。",
+        "取。",
+        "揉和。"
+      ],
+      "readingEvidence": [
+        "shān"
+      ],
+      "sourceIds": [
+        "expansion-633b"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "朲": {
+      "recordedRow": [
+        "朲",
+        "rén",
+        "",
+        "6 strokes · 木 radical"
+      ],
+      "meaning": "a wooden object or figure inside a room; an upper room (traditional dictionary wording; interpretation uncertain)",
+      "evidence": [
+        "屋间木人。",
+        "屋上间。",
+        "屋閒木"
+      ],
+      "readingEvidence": [
+        "rén"
+      ],
+      "sourceIds": [
+        "expansion-6732"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification. Basic 木人 and the older 屋閒木 wording differ; the precise structural interpretation remains uncertain.",
+      "date": "2026-12-21"
+    },
+    "朷": {
+      "recordedRow": [
+        "朷",
+        "dāo",
+        "",
+        "6 strokes · 木 radical"
+      ],
+      "meaning": "a kind of tree mentioned in old texts; heartwood",
+      "evidence": [
+        "古书上说的一种树。",
+        "木心。"
+      ],
+      "readingEvidence": [
+        "dāo"
+      ],
+      "sourceIds": [
+        "expansion-6737"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "柆": {
+      "recordedRow": [
+        "柆",
+        "lā",
+        "",
+        "9 strokes · 木 radical"
+      ],
+      "meaning": "to break wood; a wooden fence",
+      "evidence": [
+        "折木。",
+        "木栅栏。"
+      ],
+      "readingEvidence": [
+        "lā"
+      ],
+      "sourceIds": [
+        "expansion-67c6"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "柛": {
+      "recordedRow": [
+        "柛",
+        "shēn",
+        "",
+        "9 strokes · 木 radical"
+      ],
+      "meaning": "a tree that dies and falls on its own",
+      "evidence": [
+        "树木自死而倒下。"
+      ],
+      "readingEvidence": [
+        "shēn"
+      ],
+      "sourceIds": [
+        "expansion-67db"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "桖": {
+      "recordedRow": [
+        "桖",
+        "xuè",
+        "",
+        "10 strokes · 木 radical"
+      ],
+      "meaning": "a reddish-wooded tree called 赤水木 in old texts",
+      "evidence": [
+        "古书上说的一种树，亦称赤水木"
+      ],
+      "readingEvidence": [
+        "xuè"
+      ],
+      "sourceIds": [
+        "expansion-6856"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "榚": {
+      "recordedRow": [
+        "榚",
+        "yǎo",
+        "",
+        "14 strokes · 木 radical"
+      ],
+      "meaning": "tall or long in growth (of a tree)",
+      "evidence": [
+        "木长的样子。"
+      ],
+      "readingEvidence": [
+        "yǎo"
+      ],
+      "sourceIds": [
+        "expansion-699a"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "汃": {
+      "recordedRow": [
+        "汃",
+        "bīn",
+        "",
+        "5 strokes · 水 radical"
+      ],
+      "meaning": "name of an ancient watercourse in the far west",
+      "evidence": [
+        "古代西极水名。"
+      ],
+      "readingEvidence": [
+        "bīn"
+      ],
+      "sourceIds": [
+        "expansion-6c43"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "澪": {
+      "recordedRow": [
+        "澪",
+        "líng",
+        "",
+        "16 strokes · 水 radical"
+      ],
+      "meaning": "name of a watercourse; also written 泠",
+      "evidence": [
+        "水名。",
+        "同“泠”"
+      ],
+      "readingEvidence": [
+        "líng"
+      ],
+      "sourceIds": [
+        "expansion-6faa"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "煫": {
+      "recordedRow": [
+        "煫",
+        "suì",
+        "",
+        "13 strokes · 火 radical"
+      ],
+      "meaning": "a fire-producing implement (variant of 燧)",
+      "evidence": [
+        "同“燧”"
+      ],
+      "readingEvidence": [
+        "suì"
+      ],
+      "sourceIds": [
+        "expansion-716b"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "爀": {
+      "recordedRow": [
+        "爀",
+        "hè",
+        "",
+        "18 strokes · 火 radical"
+      ],
+      "meaning": "fiery red (variant of 赫)",
+      "evidence": [
+        "火红。"
+      ],
+      "readingEvidence": [
+        "hè"
+      ],
+      "sourceIds": [
+        "expansion-7200"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "犳": {
+      "recordedRow": [
+        "犳",
+        "zhuó",
+        "",
+        "6 strokes · 犬 radical"
+      ],
+      "meaning": "a leopard-like beast without markings, described in old texts",
+      "evidence": [
+        "古书上说的一种兽，像豹，没有花纹。"
+      ],
+      "readingEvidence": [
+        "zhuó"
+      ],
+      "sourceIds": [
+        "expansion-72b3"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "痝": {
+      "recordedRow": [
+        "痝",
+        "máng",
+        "",
+        "12 strokes · 疒 radical"
+      ],
+      "meaning": "ill and exhausted; illness from drinking alcohol; swelling; swollen",
+      "evidence": [
+        "病困。",
+        "酒病。",
+        "肿起。"
+      ],
+      "readingEvidence": [
+        "máng"
+      ],
+      "sourceIds": [
+        "expansion-75dd"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "盳": {
+      "recordedRow": [
+        "盳",
+        "wàng",
+        "",
+        "8 strokes · 目 radical"
+      ],
+      "meaning": "to gaze into the distance (variant of 望)",
+      "evidence": [
+        "同“望”"
+      ],
+      "readingEvidence": [
+        "wàng"
+      ],
+      "sourceIds": [
+        "expansion-76f3"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "磞": {
+      "recordedRow": [
+        "磞",
+        "pēng",
+        "",
+        "16 strokes · 石 radical"
+      ],
+      "meaning": "a loud crashing sound (in 磞硠); to strike stone",
+      "evidence": [
+        "大声。",
+        "击石。"
+      ],
+      "readingEvidence": [
+        "pēng"
+      ],
+      "sourceIds": [
+        "expansion-78de"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "礒": {
+      "recordedRow": [
+        "礒",
+        "yǐ",
+        "",
+        "18 strokes · 石 radical",
+        "Traditional"
+      ],
+      "meaning": "rocky crags; uneven rocks (in 碕礒)",
+      "evidence": [
+        "石巖也。",
+        "石貌。"
+      ],
+      "readingEvidence": [
+        "yǐ"
+      ],
+      "sourceIds": [
+        "expansion-7912"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "祾": {
+      "recordedRow": [
+        "祾",
+        "líng",
+        "",
+        "12 strokes · 示 radical"
+      ],
+      "meaning": "blessing; good fortune",
+      "evidence": [
+        "福。"
+      ],
+      "readingEvidence": [
+        "líng"
+      ],
+      "sourceIds": [
+        "expansion-797e"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "筣": {
+      "recordedRow": [
+        "筣",
+        "lí",
+        "",
+        "13 strokes · 竹 radical"
+      ],
+      "meaning": "a climbing, vine-like bamboo mentioned in old texts; a fence (variant of 篱)",
+      "evidence": [
+        "古书上说的一种似藤的蔓生竹。",
+        "同“篱”"
+      ],
+      "readingEvidence": [
+        "lí"
+      ],
+      "sourceIds": [
+        "expansion-7b63"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "苖": {
+      "recordedRow": [
+        "苖",
+        "dí",
+        "",
+        "8 strokes · 艸 radical"
+      ],
+      "meaning": "a dock plant whose root is used medicinally",
+      "evidence": [
+        "羊蹄草，根可入药。"
+      ],
+      "readingEvidence": [
+        "dí"
+      ],
+      "sourceIds": [
+        "expansion-82d6"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "莐": {
+      "recordedRow": [
+        "莐",
+        "chén",
+        "",
+        "10 strokes · 艸 radical"
+      ],
+      "meaning": "used in 莐藩, an old name for 知母, a medicinal herb",
+      "evidence": [
+        "一种草本植物，根茎入药，即知母。"
+      ],
+      "readingEvidence": [
+        "chén"
+      ],
+      "sourceIds": [
+        "expansion-8390"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "莤": {
+      "recordedRow": [
+        "莤",
+        "sù",
+        "",
+        "10 strokes · 艸 radical"
+      ],
+      "meaning": "to pour sacrificial wine over a bundle of thatch in an ancient rite; a stopper for a wine vessel",
+      "evidence": [
+        "古代用酒灌注茅束以祭神。",
+        "酒器的塞子。"
+      ],
+      "readingEvidence": [
+        "sù"
+      ],
+      "sourceIds": [
+        "expansion-83a4"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "菈": {
+      "recordedRow": [
+        "菈",
+        "lā",
+        "",
+        "11 strokes · 艸 radical"
+      ],
+      "meaning": "radish",
+      "evidence": [
+        "萝卜。"
+      ],
+      "readingEvidence": [
+        "lā"
+      ],
+      "sourceIds": [
+        "expansion-83c8"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "萳": {
+      "recordedRow": [
+        "萳",
+        "nán",
+        "",
+        "12 strokes · 艸 radical"
+      ],
+      "meaning": "a kind of grass mentioned in old texts",
+      "evidence": [
+        "草名。"
+      ],
+      "readingEvidence": [
+        "nan2"
+      ],
+      "sourceIds": [
+        "expansion-8433",
+        "expansion-8433-sinica"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification. The retained nán has the grass-name sense; nǎn describes long, weak grass and is not merged into it.",
+      "date": "2026-12-21"
+    },
+    "蔢": {
+      "recordedRow": [
+        "蔢",
+        "pó",
+        "",
+        "14 strokes · 艸 radical"
+      ],
+      "meaning": "lush vegetation; grass roots (in 蔢莎)",
+      "evidence": [
+        "草木茂盛",
+        "草根。"
+      ],
+      "readingEvidence": [
+        "pó"
+      ],
+      "sourceIds": [
+        "expansion-8522"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "蛃": {
+      "recordedRow": [
+        "蛃",
+        "bǐng",
+        "",
+        "11 strokes · 虫 radical"
+      ],
+      "meaning": "a campodeid insect (as in 蛃属)",
+      "evidence": [
+        "蛃 bǐng",
+        "蛃属昆虫的通称"
+      ],
+      "readingEvidence": [
+        "bǐng"
+      ],
+      "sourceIds": [
+        "expansion-86c3"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification. The detailed source entry explicitly records bǐng and campodeid; its basic bīng/silverfish entry stays separate.",
+      "date": "2026-12-21"
+    },
+    "蟃": {
+      "recordedRow": [
+        "蟃",
+        "wàn",
+        "",
+        "17 strokes · 虫 radical"
+      ],
+      "meaning": "a caterpillar (螟蛉); a legendary beast (in 蟃蜒)",
+      "evidence": [
+        "古书上说的一种兽。",
+        "螟蛉。"
+      ],
+      "readingEvidence": [
+        "wàn"
+      ],
+      "sourceIds": [
+        "expansion-87c3"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "蟌": {
+      "recordedRow": [
+        "蟌",
+        "cōng",
+        "",
+        "17 strokes · 虫 radical"
+      ],
+      "meaning": "dragonfly",
+      "evidence": [
+        "蜻蜓。"
+      ],
+      "readingEvidence": [
+        "cōng"
+      ],
+      "sourceIds": [
+        "expansion-87cc"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "鰎": {
+      "recordedRow": [
+        "鰎",
+        "jiǎn",
+        "",
+        "19 strokes · 魚 radical"
+      ],
+      "meaning": "a fish mentioned in old texts; salted dried fish",
+      "evidence": [
+        "古书上说的一种鱼。",
+        "盐干鱼。"
+      ],
+      "readingEvidence": [
+        "jiǎn"
+      ],
+      "sourceIds": [
+        "expansion-9c0e"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
+    },
+    "鴅": {
+      "recordedRow": [
+        "鴅",
+        "huān",
+        "",
+        "15 strokes · 鳥 radical",
+        "Traditional"
+      ],
+      "meaning": "a mythical bird with a human face and a bird's beak",
+      "evidence": [
+        "古代传说中的一种人面鸟喙的怪鸟。"
+      ],
+      "readingEvidence": [
+        "huān"
+      ],
+      "sourceIds": [
+        "expansion-9d05"
+      ],
+      "note": "Only the recorded Mandarin reading is covered. Additional readings and non-Mandarin senses on the source page are not imported. English is an AI-assisted dictionary adaptation, not independent linguistic certification.",
+      "date": "2026-12-21"
     }
-  }
+  },
+  "updated": "2026-12-21"
 }

@@ -46,7 +46,7 @@ import { FrequencySources, FrequencySourcesLabel, WrittenRankBar } from './frequ
 import { parseRankRange, rankRangeLabel } from '@/lib/rank-range';
 import { formatStrokeRangeLabel } from '@/lib/stroke-range';
 import { libraryEntries, glyphDecomposition, filterLibrary, libraryPage, libraryDestination, glyphIndex, glyphScript, plannedCounts, radicalCardRecord, radicalVariantEntryFallback, radicalVariantFallback, radicalVariantMeaning, radicalVariantEntry, savedGlyphEntry, savedGlyphDestination, type LibraryKind, type LibraryEntry } from '@/lib/character-library';
-import { playCharacter, characterRecording, catalog, primaryReading, primaryReadings, readingMeanings } from '@/lib/catalog-store';
+import { playCharacter, characterRecording, catalog, characterAddition, characterDictionaryRadicals, primaryReading, primaryReadings, readingMeanings } from '@/lib/catalog-store';
 import { strokeSpeech } from '@/lib/stroke-names';
 import { useRecordScroll, focusRecordCard } from '@/lib/selection-scroll';
 import { CharacterWordIndicator } from './section-action-indicators';
@@ -284,7 +284,8 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource, gues
     : `In modern Chinese, ${entry.hanzi} is also an ordinary standalone character.`;
   const noteRadical = entry.note.match(/·\s*(.+?) radical$/)?.[1] ?? (kind === 'Components' ? catalog.componentRadicals[entry.hanzi] : undefined);
   const kangxiNumber = kind === 'Radicals' ? heading.kangxiIndex : radicalIdentity(entry.hanzi).radicals[0]?.number ?? info.characterRadical?.number;
-  const factRadicals = ownRadicals.length ? ownRadicals : noteRadical ? glyphRadicalLinks(noteRadical) : [];
+  const dictionaryRadicals = kind === 'Characters' ? characterDictionaryRadicals(entry.hanzi) : [];
+  const factRadicals = ownRadicals.length ? ownRadicals : dictionaryRadicals.length ? dictionaryRadicals : noteRadical ? glyphRadicalLinks(noteRadical) : [];
   const radicalFact = (() => {
     if (kind === 'Strokes') return null;
     // Keep the existing identity precedence; dictionary assignments use only the
@@ -396,12 +397,13 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource, gues
   // Original definitions are visible beside the readings; dictionary credits belong in
   // License Information, not a duplicate reading-source hint or technical release-date note.
   const componentSource = fallback?.sourceNote ? { note: fallback.sourceNote, sourceUrl: fallback.sourceUrl } : info.componentReview;
-  const sourceNote = info.definition ? <>{info.source}<br/><a href={info.definition.sourceUrl} target="_blank" rel="noreferrer">Dictionary source</a></> : componentSource ? <>{info.source}<br/>{componentSource.note}<br/><a href={componentSource.sourceUrl} target="_blank" rel="noreferrer">Component reading source</a></> : info.source || undefined;
+  const importedSource = kind === 'Characters' ? characterAddition(entry.hanzi) : undefined;
+  const sourceNote = info.definition ? <>{info.source}<br/><a href={info.definition.sourceUrl} target="_blank" rel="noreferrer">Dictionary source</a></> : importedSource ? <>{info.source}{importedSource.sourceLinks.map(link => <Fragment key={link.url}><br/><a href={link.url} target="_blank" rel="noreferrer">{link.label}</a></Fragment>)}</> : componentSource ? <>{info.source}<br/>{componentSource.note}<br/><a href={componentSource.sourceUrl} target="_blank" rel="noreferrer">Component reading source</a></> : info.source || undefined;
   const metadataSource = kind === 'Characters' ? rankSource ?? parseRankSource(preferences.rankSource) : 'written';
   const metadataRank = usageRank(heading, kind, preferences.includeTraditional, metadataSource);
   // Reuse the full fact's exact identity/dictionary precedence, never a graphical guess.
   // A form already identified as a radical has its heading pill; do not repeat it here.
-  const summaryRadicals = (kind === 'Characters' || kind === 'Components') && !ownRadicals.length && !kangxiNumber && noteRadical ? glyphRadicalLinks(noteRadical) : [];
+  const summaryRadicals = (kind === 'Characters' || kind === 'Components') && !ownRadicals.length && !kangxiNumber ? factRadicals : [];
   const metadataSummary = <>
     {kind !== 'Strokes' && usageOrder.loaded && metadataRank !== null && <span>{RANK_SOURCES.find(source => source.id === metadataSource)?.label} #{metadataRank.toLocaleString('en-US')}</span>}
     {(entry.strokes != null || kind === 'Strokes') && <span>{entry.strokes ?? 1} {entry.strokes === 1 || kind === 'Strokes' ? 'stroke' : 'strokes'}</span>}

@@ -194,7 +194,7 @@ def statistics(rows: list[dict], total: int, contexts: int) -> dict:
 def read_app() -> tuple[list[dict], list[dict], dict, dict]:
     """Read exact catalogue rows and vocabulary parts, without rewriting either."""
     chars = json.loads((ROOT / "public/data/characters.json").read_bytes())["characters"]
-    characters = [{"id": f"Characters:{r[0]}", "form": r[0], "script": r[4], "catalogRow": i + 1} for i, r in enumerate(chars)]
+    characters = [{"id": f"Characters:{r[0]}", "form": r[0], "script": r[4] if len(r) > 4 else None, "catalogRow": i + 1} for i, r in enumerate(chars)]
     vocab_dir = ROOT / "src/data/vocabulary"
     index = json.loads((vocab_dir / "index.json").read_bytes())
     words = []

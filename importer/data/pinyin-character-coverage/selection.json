@@ -1,0 +1,1209 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-21",
+  "baseCharacterCount": 10146,
+  "baseRowsSha256": "1811a26634a6657a15cc0e1c4836cd001adedc754c6a363175244a7fa7802979",
+  "sourcesSha256": "b9304be58ac406d059bd41ceca9922d196953f0ef5b3c6869ce1f4c72b272b78",
+  "inventorySha256": "f2a31598ce8bab4aaca11b4914a4214cb9741fef20d76c4f9ad457ba79ed8b00",
+  "policy": "At least one exact standalone-character reading for empty attested sounds. Word-internal neutral syllables do not authorize a character reading. Source disagreements remain explicit.",
+  "glyphs": [
+    {
+      "glyph": "䜙",
+      "soundId": "an2"
+    },
+    {
+      "glyph": "嫑",
+      "soundId": "biao2"
+    },
+    {
+      "glyph": "茝",
+      "soundId": "chai3"
+    },
+    {
+      "glyph": "膗",
+      "soundId": "chuai2"
+    },
+    {
+      "glyph": "龡",
+      "soundId": "chui4"
+    },
+    {
+      "glyph": "鞥",
+      "soundId": "eng1"
+    },
+    {
+      "glyph": "紑",
+      "soundId": "fou2"
+    },
+    {
+      "glyph": "齁",
+      "soundId": "hou1"
+    },
+    {
+      "glyph": "牤",
+      "soundId": "mang1"
+    },
+    {
+      "glyph": "齉",
+      "soundId": "nang4"
+    },
+    {
+      "glyph": "苶",
+      "soundId": "nie2"
+    },
+    {
+      "glyph": "㛂",
+      "soundId": "nuo3"
+    },
+    {
+      "glyph": "拤",
+      "soundId": "qia2"
+    },
+    {
+      "glyph": "芿",
+      "soundId": "reng4"
+    },
+    {
+      "glyph": "堧",
+      "soundId": "ruan2"
+    },
+    {
+      "glyph": "犉",
+      "soundId": "run2"
+    },
+    {
+      "glyph": "挼",
+      "soundId": "ruo2"
+    },
+    {
+      "glyph": "熥",
+      "soundId": "teng1"
+    },
+    {
+      "glyph": "伈",
+      "soundId": "xin3"
+    },
+    {
+      "glyph": "厜",
+      "soundId": "zui1"
+    }
+  ],
+  "missingBefore": [
+    {
+      "id": "ai5",
+      "base": "ai",
+      "tone": 5
+    },
+    {
+      "id": "an2",
+      "base": "an",
+      "tone": 2
+    },
+    {
+      "id": "bai5",
+      "base": "bai",
+      "tone": 5
+    },
+    {
+      "id": "ban5",
+      "base": "ban",
+      "tone": 5
+    },
+    {
+      "id": "bang5",
+      "base": "bang",
+      "tone": 5
+    },
+    {
+      "id": "bao5",
+      "base": "bao",
+      "tone": 5
+    },
+    {
+      "id": "bi5",
+      "base": "bi",
+      "tone": 5
+    },
+    {
+      "id": "biao2",
+      "base": "biao",
+      "tone": 2
+    },
+    {
+      "id": "bing5",
+      "base": "bing",
+      "tone": 5
+    },
+    {
+      "id": "bu5",
+      "base": "bu",
+      "tone": 5
+    },
+    {
+      "id": "cai5",
+      "base": "cai",
+      "tone": 5
+    },
+    {
+      "id": "ceng5",
+      "base": "ceng",
+      "tone": 5
+    },
+    {
+      "id": "cha5",
+      "base": "cha",
+      "tone": 5
+    },
+    {
+      "id": "chai3",
+      "base": "chai",
+      "tone": 3
+    },
+    {
+      "id": "chai5",
+      "base": "chai",
+      "tone": 5
+    },
+    {
+      "id": "chan5",
+      "base": "chan",
+      "tone": 5
+    },
+    {
+      "id": "chang5",
+      "base": "chang",
+      "tone": 5
+    },
+    {
+      "id": "chao5",
+      "base": "chao",
+      "tone": 5
+    },
+    {
+      "id": "che5",
+      "base": "che",
+      "tone": 5
+    },
+    {
+      "id": "chen5",
+      "base": "chen",
+      "tone": 5
+    },
+    {
+      "id": "cheng5",
+      "base": "cheng",
+      "tone": 5
+    },
+    {
+      "id": "chi5",
+      "base": "chi",
+      "tone": 5
+    },
+    {
+      "id": "chong5",
+      "base": "chong",
+      "tone": 5
+    },
+    {
+      "id": "chou5",
+      "base": "chou",
+      "tone": 5
+    },
+    {
+      "id": "chu5",
+      "base": "chu",
+      "tone": 5
+    },
+    {
+      "id": "chuai2",
+      "base": "chuai",
+      "tone": 2
+    },
+    {
+      "id": "chui4",
+      "base": "chui",
+      "tone": 4
+    },
+    {
+      "id": "chuo5",
+      "base": "chuo",
+      "tone": 5
+    },
+    {
+      "id": "cun5",
+      "base": "cun",
+      "tone": 5
+    },
+    {
+      "id": "cuo5",
+      "base": "cuo",
+      "tone": 5
+    },
+    {
+      "id": "dai5",
+      "base": "dai",
+      "tone": 5
+    },
+    {
+      "id": "dan5",
+      "base": "dan",
+      "tone": 5
+    },
+    {
+      "id": "dang5",
+      "base": "dang",
+      "tone": 5
+    },
+    {
+      "id": "dao5",
+      "base": "dao",
+      "tone": 5
+    },
+    {
+      "id": "dian5",
+      "base": "dian",
+      "tone": 5
+    },
+    {
+      "id": "die5",
+      "base": "die",
+      "tone": 5
+    },
+    {
+      "id": "ding5",
+      "base": "ding",
+      "tone": 5
+    },
+    {
+      "id": "dong5",
+      "base": "dong",
+      "tone": 5
+    },
+    {
+      "id": "dou5",
+      "base": "dou",
+      "tone": 5
+    },
+    {
+      "id": "du5",
+      "base": "du",
+      "tone": 5
+    },
+    {
+      "id": "duo5",
+      "base": "duo",
+      "tone": 5
+    },
+    {
+      "id": "eng1",
+      "base": "eng",
+      "tone": 1
+    },
+    {
+      "id": "fa5",
+      "base": "fa",
+      "tone": 5
+    },
+    {
+      "id": "fan5",
+      "base": "fan",
+      "tone": 5
+    },
+    {
+      "id": "fang5",
+      "base": "fang",
+      "tone": 5
+    },
+    {
+      "id": "fen5",
+      "base": "fen",
+      "tone": 5
+    },
+    {
+      "id": "feng5",
+      "base": "feng",
+      "tone": 5
+    },
+    {
+      "id": "fou2",
+      "base": "fou",
+      "tone": 2
+    },
+    {
+      "id": "fu5",
+      "base": "fu",
+      "tone": 5
+    },
+    {
+      "id": "ga5",
+      "base": "ga",
+      "tone": 5
+    },
+    {
+      "id": "gai5",
+      "base": "gai",
+      "tone": 5
+    },
+    {
+      "id": "gang2",
+      "base": "gang",
+      "tone": 2
+    },
+    {
+      "id": "gang5",
+      "base": "gang",
+      "tone": 5
+    },
+    {
+      "id": "gao5",
+      "base": "gao",
+      "tone": 5
+    },
+    {
+      "id": "ge5",
+      "base": "ge",
+      "tone": 5
+    },
+    {
+      "id": "gong5",
+      "base": "gong",
+      "tone": 5
+    },
+    {
+      "id": "gu5",
+      "base": "gu",
+      "tone": 5
+    },
+    {
+      "id": "gua5",
+      "base": "gua",
+      "tone": 5
+    },
+    {
+      "id": "guai5",
+      "base": "guai",
+      "tone": 5
+    },
+    {
+      "id": "guang5",
+      "base": "guang",
+      "tone": 5
+    },
+    {
+      "id": "gui5",
+      "base": "gui",
+      "tone": 5
+    },
+    {
+      "id": "ha4",
+      "base": "ha",
+      "tone": 4
+    },
+    {
+      "id": "ha5",
+      "base": "ha",
+      "tone": 5
+    },
+    {
+      "id": "hai5",
+      "base": "hai",
+      "tone": 5
+    },
+    {
+      "id": "han5",
+      "base": "han",
+      "tone": 5
+    },
+    {
+      "id": "hao5",
+      "base": "hao",
+      "tone": 5
+    },
+    {
+      "id": "he5",
+      "base": "he",
+      "tone": 5
+    },
+    {
+      "id": "hou1",
+      "base": "hou",
+      "tone": 1
+    },
+    {
+      "id": "hou5",
+      "base": "hou",
+      "tone": 5
+    },
+    {
+      "id": "hu5",
+      "base": "hu",
+      "tone": 5
+    },
+    {
+      "id": "hua5",
+      "base": "hua",
+      "tone": 5
+    },
+    {
+      "id": "huan5",
+      "base": "huan",
+      "tone": 5
+    },
+    {
+      "id": "huang5",
+      "base": "huang",
+      "tone": 5
+    },
+    {
+      "id": "hui5",
+      "base": "hui",
+      "tone": 5
+    },
+    {
+      "id": "hun5",
+      "base": "hun",
+      "tone": 5
+    },
+    {
+      "id": "huo5",
+      "base": "huo",
+      "tone": 5
+    },
+    {
+      "id": "ji5",
+      "base": "ji",
+      "tone": 5
+    },
+    {
+      "id": "jia5",
+      "base": "jia",
+      "tone": 5
+    },
+    {
+      "id": "jian5",
+      "base": "jian",
+      "tone": 5
+    },
+    {
+      "id": "jiang5",
+      "base": "jiang",
+      "tone": 5
+    },
+    {
+      "id": "jiao5",
+      "base": "jiao",
+      "tone": 5
+    },
+    {
+      "id": "jing5",
+      "base": "jing",
+      "tone": 5
+    },
+    {
+      "id": "jiu5",
+      "base": "jiu",
+      "tone": 5
+    },
+    {
+      "id": "ju5",
+      "base": "ju",
+      "tone": 5
+    },
+    {
+      "id": "kai5",
+      "base": "kai",
+      "tone": 5
+    },
+    {
+      "id": "kan5",
+      "base": "kan",
+      "tone": 5
+    },
+    {
+      "id": "ke5",
+      "base": "ke",
+      "tone": 5
+    },
+    {
+      "id": "keng5",
+      "base": "keng",
+      "tone": 5
+    },
+    {
+      "id": "kou5",
+      "base": "kou",
+      "tone": 5
+    },
+    {
+      "id": "ku5",
+      "base": "ku",
+      "tone": 5
+    },
+    {
+      "id": "kuai5",
+      "base": "kuai",
+      "tone": 5
+    },
+    {
+      "id": "kuang5",
+      "base": "kuang",
+      "tone": 5
+    },
+    {
+      "id": "lan5",
+      "base": "lan",
+      "tone": 5
+    },
+    {
+      "id": "lang5",
+      "base": "lang",
+      "tone": 5
+    },
+    {
+      "id": "lao5",
+      "base": "lao",
+      "tone": 5
+    },
+    {
+      "id": "leng5",
+      "base": "leng",
+      "tone": 5
+    },
+    {
+      "id": "lian5",
+      "base": "lian",
+      "tone": 5
+    },
+    {
+      "id": "liang5",
+      "base": "liang",
+      "tone": 5
+    },
+    {
+      "id": "liao5",
+      "base": "liao",
+      "tone": 5
+    },
+    {
+      "id": "ling5",
+      "base": "ling",
+      "tone": 5
+    },
+    {
+      "id": "liu5",
+      "base": "liu",
+      "tone": 5
+    },
+    {
+      "id": "long5",
+      "base": "long",
+      "tone": 5
+    },
+    {
+      "id": "mai5",
+      "base": "mai",
+      "tone": 5
+    },
+    {
+      "id": "man5",
+      "base": "man",
+      "tone": 5
+    },
+    {
+      "id": "mang1",
+      "base": "mang",
+      "tone": 1
+    },
+    {
+      "id": "mang5",
+      "base": "mang",
+      "tone": 5
+    },
+    {
+      "id": "mao5",
+      "base": "mao",
+      "tone": 5
+    },
+    {
+      "id": "mei5",
+      "base": "mei",
+      "tone": 5
+    },
+    {
+      "id": "mian5",
+      "base": "mian",
+      "tone": 5
+    },
+    {
+      "id": "ming5",
+      "base": "ming",
+      "tone": 5
+    },
+    {
+      "id": "mu5",
+      "base": "mu",
+      "tone": 5
+    },
+    {
+      "id": "nai5",
+      "base": "nai",
+      "tone": 5
+    },
+    {
+      "id": "nan5",
+      "base": "nan",
+      "tone": 5
+    },
+    {
+      "id": "nang4",
+      "base": "nang",
+      "tone": 4
+    },
+    {
+      "id": "nang5",
+      "base": "nang",
+      "tone": 5
+    },
+    {
+      "id": "nao5",
+      "base": "nao",
+      "tone": 5
+    },
+    {
+      "id": "nei5",
+      "base": "nei",
+      "tone": 5
+    },
+    {
+      "id": "nen5",
+      "base": "nen",
+      "tone": 5
+    },
+    {
+      "id": "nian5",
+      "base": "nian",
+      "tone": 5
+    },
+    {
+      "id": "niang5",
+      "base": "niang",
+      "tone": 5
+    },
+    {
+      "id": "nie2",
+      "base": "nie",
+      "tone": 2
+    },
+    {
+      "id": "nie5",
+      "base": "nie",
+      "tone": 5
+    },
+    {
+      "id": "niu5",
+      "base": "niu",
+      "tone": 5
+    },
+    {
+      "id": "nong5",
+      "base": "nong",
+      "tone": 5
+    },
+    {
+      "id": "nuo3",
+      "base": "nuo",
+      "tone": 3
+    },
+    {
+      "id": "nü5",
+      "base": "nü",
+      "tone": 5
+    },
+    {
+      "id": "pa5",
+      "base": "pa",
+      "tone": 5
+    },
+    {
+      "id": "pai5",
+      "base": "pai",
+      "tone": 5
+    },
+    {
+      "id": "pang5",
+      "base": "pang",
+      "tone": 5
+    },
+    {
+      "id": "pao5",
+      "base": "pao",
+      "tone": 5
+    },
+    {
+      "id": "pen5",
+      "base": "pen",
+      "tone": 5
+    },
+    {
+      "id": "peng5",
+      "base": "peng",
+      "tone": 5
+    },
+    {
+      "id": "pi5",
+      "base": "pi",
+      "tone": 5
+    },
+    {
+      "id": "qi5",
+      "base": "qi",
+      "tone": 5
+    },
+    {
+      "id": "qia2",
+      "base": "qia",
+      "tone": 2
+    },
+    {
+      "id": "qian5",
+      "base": "qian",
+      "tone": 5
+    },
+    {
+      "id": "qiao5",
+      "base": "qiao",
+      "tone": 5
+    },
+    {
+      "id": "qie5",
+      "base": "qie",
+      "tone": 5
+    },
+    {
+      "id": "qin5",
+      "base": "qin",
+      "tone": 5
+    },
+    {
+      "id": "qing5",
+      "base": "qing",
+      "tone": 5
+    },
+    {
+      "id": "qiu5",
+      "base": "qiu",
+      "tone": 5
+    },
+    {
+      "id": "quan5",
+      "base": "quan",
+      "tone": 5
+    },
+    {
+      "id": "rang1",
+      "base": "rang",
+      "tone": 1
+    },
+    {
+      "id": "rang5",
+      "base": "rang",
+      "tone": 5
+    },
+    {
+      "id": "ren5",
+      "base": "ren",
+      "tone": 5
+    },
+    {
+      "id": "reng4",
+      "base": "reng",
+      "tone": 4
+    },
+    {
+      "id": "ruan2",
+      "base": "ruan",
+      "tone": 2
+    },
+    {
+      "id": "run2",
+      "base": "run",
+      "tone": 2
+    },
+    {
+      "id": "ruo2",
+      "base": "ruo",
+      "tone": 2
+    },
+    {
+      "id": "sa5",
+      "base": "sa",
+      "tone": 5
+    },
+    {
+      "id": "san5",
+      "base": "san",
+      "tone": 5
+    },
+    {
+      "id": "sang5",
+      "base": "sang",
+      "tone": 5
+    },
+    {
+      "id": "sao5",
+      "base": "sao",
+      "tone": 5
+    },
+    {
+      "id": "se5",
+      "base": "se",
+      "tone": 5
+    },
+    {
+      "id": "shan5",
+      "base": "shan",
+      "tone": 5
+    },
+    {
+      "id": "shao5",
+      "base": "shao",
+      "tone": 5
+    },
+    {
+      "id": "she5",
+      "base": "she",
+      "tone": 5
+    },
+    {
+      "id": "shen5",
+      "base": "shen",
+      "tone": 5
+    },
+    {
+      "id": "sheng5",
+      "base": "sheng",
+      "tone": 5
+    },
+    {
+      "id": "shou5",
+      "base": "shou",
+      "tone": 5
+    },
+    {
+      "id": "shu5",
+      "base": "shu",
+      "tone": 5
+    },
+    {
+      "id": "shui5",
+      "base": "shui",
+      "tone": 5
+    },
+    {
+      "id": "shuo5",
+      "base": "shuo",
+      "tone": 5
+    },
+    {
+      "id": "si5",
+      "base": "si",
+      "tone": 5
+    },
+    {
+      "id": "song5",
+      "base": "song",
+      "tone": 5
+    },
+    {
+      "id": "sou5",
+      "base": "sou",
+      "tone": 5
+    },
+    {
+      "id": "su5",
+      "base": "su",
+      "tone": 5
+    },
+    {
+      "id": "sui5",
+      "base": "sui",
+      "tone": 5
+    },
+    {
+      "id": "suo5",
+      "base": "suo",
+      "tone": 5
+    },
+    {
+      "id": "tan5",
+      "base": "tan",
+      "tone": 5
+    },
+    {
+      "id": "tang5",
+      "base": "tang",
+      "tone": 5
+    },
+    {
+      "id": "tao5",
+      "base": "tao",
+      "tone": 5
+    },
+    {
+      "id": "teng1",
+      "base": "teng",
+      "tone": 1
+    },
+    {
+      "id": "teng5",
+      "base": "teng",
+      "tone": 5
+    },
+    {
+      "id": "ti5",
+      "base": "ti",
+      "tone": 5
+    },
+    {
+      "id": "tiao5",
+      "base": "tiao",
+      "tone": 5
+    },
+    {
+      "id": "tie5",
+      "base": "tie",
+      "tone": 5
+    },
+    {
+      "id": "ting5",
+      "base": "ting",
+      "tone": 5
+    },
+    {
+      "id": "tong5",
+      "base": "tong",
+      "tone": 5
+    },
+    {
+      "id": "tu5",
+      "base": "tu",
+      "tone": 5
+    },
+    {
+      "id": "tun5",
+      "base": "tun",
+      "tone": 5
+    },
+    {
+      "id": "tuo5",
+      "base": "tuo",
+      "tone": 5
+    },
+    {
+      "id": "wai5",
+      "base": "wai",
+      "tone": 5
+    },
+    {
+      "id": "wang5",
+      "base": "wang",
+      "tone": 5
+    },
+    {
+      "id": "wei5",
+      "base": "wei",
+      "tone": 5
+    },
+    {
+      "id": "wo5",
+      "base": "wo",
+      "tone": 5
+    },
+    {
+      "id": "wu5",
+      "base": "wu",
+      "tone": 5
+    },
+    {
+      "id": "xi5",
+      "base": "xi",
+      "tone": 5
+    },
+    {
+      "id": "xia5",
+      "base": "xia",
+      "tone": 5
+    },
+    {
+      "id": "xian5",
+      "base": "xian",
+      "tone": 5
+    },
+    {
+      "id": "xiang5",
+      "base": "xiang",
+      "tone": 5
+    },
+    {
+      "id": "xie5",
+      "base": "xie",
+      "tone": 5
+    },
+    {
+      "id": "xin3",
+      "base": "xin",
+      "tone": 3
+    },
+    {
+      "id": "xin5",
+      "base": "xin",
+      "tone": 5
+    },
+    {
+      "id": "xing5",
+      "base": "xing",
+      "tone": 5
+    },
+    {
+      "id": "xiong5",
+      "base": "xiong",
+      "tone": 5
+    },
+    {
+      "id": "xun5",
+      "base": "xun",
+      "tone": 5
+    },
+    {
+      "id": "yan5",
+      "base": "yan",
+      "tone": 5
+    },
+    {
+      "id": "yang5",
+      "base": "yang",
+      "tone": 5
+    },
+    {
+      "id": "yao5",
+      "base": "yao",
+      "tone": 5
+    },
+    {
+      "id": "yi5",
+      "base": "yi",
+      "tone": 5
+    },
+    {
+      "id": "yin5",
+      "base": "yin",
+      "tone": 5
+    },
+    {
+      "id": "ying5",
+      "base": "ying",
+      "tone": 5
+    },
+    {
+      "id": "yong5",
+      "base": "yong",
+      "tone": 5
+    },
+    {
+      "id": "you5",
+      "base": "you",
+      "tone": 5
+    },
+    {
+      "id": "yu5",
+      "base": "yu",
+      "tone": 5
+    },
+    {
+      "id": "yue5",
+      "base": "yue",
+      "tone": 5
+    },
+    {
+      "id": "zai5",
+      "base": "zai",
+      "tone": 5
+    },
+    {
+      "id": "zan5",
+      "base": "zan",
+      "tone": 5
+    },
+    {
+      "id": "zao5",
+      "base": "zao",
+      "tone": 5
+    },
+    {
+      "id": "zhan5",
+      "base": "zhan",
+      "tone": 5
+    },
+    {
+      "id": "zhang5",
+      "base": "zhang",
+      "tone": 5
+    },
+    {
+      "id": "zheng5",
+      "base": "zheng",
+      "tone": 5
+    },
+    {
+      "id": "zhi5",
+      "base": "zhi",
+      "tone": 5
+    },
+    {
+      "id": "zhong5",
+      "base": "zhong",
+      "tone": 5
+    },
+    {
+      "id": "zhou5",
+      "base": "zhou",
+      "tone": 5
+    },
+    {
+      "id": "zhu5",
+      "base": "zhu",
+      "tone": 5
+    },
+    {
+      "id": "zhuan5",
+      "base": "zhuan",
+      "tone": 5
+    },
+    {
+      "id": "zhuang5",
+      "base": "zhuang",
+      "tone": 5
+    },
+    {
+      "id": "zhui5",
+      "base": "zhui",
+      "tone": 5
+    },
+    {
+      "id": "zui1",
+      "base": "zui",
+      "tone": 1
+    },
+    {
+      "id": "zui5",
+      "base": "zui",
+      "tone": 5
+    },
+    {
+      "id": "zuo5",
+      "base": "zuo",
+      "tone": 5
+    }
+  ],
+  "audioManifestSha256": "87e2cf7dc5f98ac8f33d71b7e92dfa113d9ffb1bf0090398c338ae7b3533fa30"
+}

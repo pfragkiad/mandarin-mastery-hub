@@ -1,12 +1,12 @@
 # Character reading and meaning audit
 
-Audit date: 2026-12-14.
+Audit date: 2026-12-21.
 
 Every Characters row with more than one explicitly recorded reading, plus exact owner-requested missing-reading revisions.
 
 Editorial review requested by the project owner. Exact imported rows and existing reviewed meanings remain intact. Separate meanings only where cited dictionaries support the exact readings; identical meanings remain grouped. Explicit source-reviewed pronunciation choices are applied only to unchanged original tuples and disclose their original readings and source disagreement. Historical and regional context remains independent of etymology and geometry.
 
-1542 records scanned; 1542 have source-backed reading meanings: 4 existing, 1515 new distinct/overlapping senses, 23 new shared-meaning alternate pronunciations. Every recorded case now has a sourced disposition; source disagreements and overlapping uses remain disclosed.
+1543 records scanned; 1543 have source-backed reading meanings: 4 existing, 1516 new distinct/overlapping senses, 23 new shared-meaning alternate pronunciations. Every recorded case now has a sourced disposition; source disagreements and overlapping uses remain disclosed.
 
 ## Source and presentation boundaries
 
@@ -267,7 +267,7 @@ None. This describes the reviewed presentation, not universal agreement among di
 - **咽**: original `yàn` retained; card uses `yàn / yān / yè`. CC-CEDICT explicitly binds each displayed pronunciation to its own senses. Historical, literary, regional, name and compound labels retain their source scope. Original imported text and the existing historical sections remain preserved.
 - **哄**: original `hōng` retained; card uses `hōng / hǒng / hòng`. CC-CEDICT explicitly binds each displayed pronunciation to its own senses. Historical, literary, regional, name and compound labels retain their source scope. Original imported text and the existing historical sections remain preserved.
 - **哇**: original `wa` retained; card uses `wa / wā`. CC-CEDICT explicitly binds each displayed pronunciation to its own senses. Historical, literary, regional, name and compound labels retain their source scope. Original imported text and the existing historical sections remain preserved.
-- **哈**: original `hā` retained; card uses `hā / hǎ`. CC-CEDICT explicitly binds each displayed pronunciation to its own senses. Historical, literary, regional, name and compound labels retain their source scope. Original imported text and the existing historical sections remain preserved.
+- **哈**: original `hā` retained; card uses `hā / hǎ / hà`. CC-CEDICT explicitly binds each displayed pronunciation to its own senses. Historical, literary, regional, name and compound labels retain their source scope. Original imported text and the existing historical sections remain preserved. The hà addition is explicitly listed under 哈 in Han Dian for 哈什蚂; it is not inferred by splitting a word. This historical/source-specific reading does not replace hā/hǎ or adjudicate modern regional standards.
 - **哏**: original `gén` retained; card uses `gén / hěn`. CC-CEDICT explicitly binds each displayed pronunciation to its own senses. Historical, literary, regional, name and compound labels retain their source scope. Original imported text and the existing historical sections remain preserved.
 - **哑**: original `yǎ` retained; card uses `yǎ / yā`. CC-CEDICT explicitly binds each displayed pronunciation to its own senses. Historical, literary, regional, name and compound labels retain their source scope. Original imported text and the existing historical sections remain preserved.
 - **哕**: original `huì` retained; card uses `huì / yuě / yuē`. CC-CEDICT explicitly binds each displayed pronunciation to its own senses. Historical, literary, regional, name and compound labels retain their source scope. Original imported text and the existing historical sections remain preserved. Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading.
@@ -1512,6 +1512,7 @@ None. This describes the reviewed presentation, not universal agreement among di
 - **辙**: original `zhé` retained; card uses `zhé / chè`. Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading.
 - **鈷**: original `gǔ` retained; card uses `gǔ / gū`. Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading.
 - **钴**: original `gǔ` retained; card uses `gǔ / gū`. Added pronunciation notices retain their exact regional, historical, colloquial or compound scope. Existing meanings, imported tuples and historical sections remain preserved; no word reading or variant target supplies a character reading.
+- **嚷**: original `rǎng` retained; card uses `rǎng / rāng`. The imported rǎng gloss remains unchanged. Han Dian explicitly lists rāng under 嚷, restricted to 嚷嚷; the reading is not inferred from a word pronunciation. Raw rows, existing audio and historical text remain intact.
 
 ## Complete inventory
 
@@ -1814,7 +1815,7 @@ None. This describes the reviewed presentation, not universal agreement among di
 | 咽 | yàn | distinct | yàn: variant of 嚥 / 咽 (yàn); to swallow / yān: throat; pharynx; narrow pass / yè: to choke (in crying) |
 | 哄 | hōng | distinct | hōng: roar of laughter (onom.); hubbub; to roar (as a crowd) / hǒng: to deceive; to coax; to amuse (a child) / hòng: variant of 鬨 / 哄 (hòng); tumult; uproar; commotion; disturbance |
 | 哇 | wa | distinct | wa: replaces 啊 (a) when following the vowel "u" or "ao" / wā: Wow!; sound of a child's crying; sound of vomiting |
-| 哈 | hā | distinct | hā: abbr. for 哈薩克斯坦 / 哈萨克斯坦 (Hā sà kè sī tǎn), Kazakhstan; abbr. for 哈爾濱 / 哈尔滨 (Hā ěr bīn), Harbin; (interj.) ha!; (onom. for laughter); (slang) to be infatuated with; to adore; (bound form) husky (dog) (abbr. for 哈士奇 (hā shì qí)) / hǎ: a Pekinese; a pug; (dialect) to scold |
+| 哈 | hā | distinct | hā: abbr. for 哈薩克斯坦 / 哈萨克斯坦 (Hā sà kè sī tǎn), Kazakhstan; abbr. for 哈爾濱 / 哈尔滨 (Hā ěr bīn), Harbin; (interj.) ha!; (onom. for laughter); (slang) to be infatuated with; to adore; (bound form) husky (dog) (abbr. for 哈士奇 (hā shì qí)) / hǎ: a Pekinese; a pug; (dialect) to scold / hà: (historical compound reading, in 哈什蚂) a kind of frog, whose female body fat is used in traditional Chinese medicine |
 | 哏 | gén | distinct | gén: funny; amusing; sth comical / hěn: old variant of 狠 (hěn); old variant of 很 (hěn); also used as an exclamation of anger |
 | 哑 | yǎ | distinct | yǎ: mute; dumb; incapable of speech; (of a voice) hoarse; husky; (bound form) (of a bullet, bomb etc) dud / yā: (onom.) sound of cawing; sound of infant learning to talk; variant of 呀 (yā) |
 | 哕 | huì | distinct | huì: used in 噦噦 / 哕哕 (huì huì) / yuě: to puke; to hiccup; Taiwan pr. [yue1] / yuē: (Taiwan reading) to puke; (Taiwan reading) to hiccup |
@@ -3059,6 +3060,7 @@ None. This describes the reviewed presentation, not universal agreement among di
 | 辙 | zhé | distinct | zhé: wagon ruts, wheel tracks / chè: (Taiwan reading) rut; track of a wheel |
 | 鈷 | gǔ | distinct | gǔ: cobalt (Co) / gū: (Taiwan reading) (chemistry) cobalt |
 | 钴 | gǔ | distinct | gǔ: cobalt; household iron / gū: (Taiwan reading) (chemistry) cobalt |
+| 嚷 | rǎng | distinct | rǎng: shout, brawl, make uproar, cry / rāng: (bound form, in 嚷嚷) to shout; to make a noise; to spread word of something |
 
 Machine-readable evidence: [audit JSON](character-reading-meanings-audit.json).
 Preserved inputs, license and checks: [source guide](../importer/data/character-readings/README.md).

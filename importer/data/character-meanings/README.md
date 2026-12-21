@@ -9,7 +9,7 @@ from actual browsable Character gaps, with exact IDs and a combined spreadsheet.
 Generate/check with `node scripts/audit-glyph-completeness.mjs --write` / `--check`;
 the script writes reports only and does not change this review or runtime data.
 
-The independent `missing-definitions-review.json` covers all 37 imported Characters
+The independent `missing-definitions-review.json` originally covered 37 imported Characters
 tuples with pinyin but empty English. `missing-definitions-sources.json` pins the
 dictionary responses and explicitly labelled browser excerpts under
 [sources/](sources/README.md). English is an AI-assisted dictionary adaptation,
@@ -24,6 +24,15 @@ inside `public/data/catalog.json` and writes the
 [complete report](../../../reports/missing-character-definitions.md). `--check`
 validates source hashes, excerpts, exact tuples and exhaustive inventory offline.
 Run `python scripts/import-missing-character-definitions.test.py` for regression checks.
+
+The 2026-12-21 [571-character expansion](../character-expansion/README.md) adds
+46 exact blank-English tuples to that same review (83 total). Its independently
+preserved [alternative dictionary sources](../character-expansion/definitions/README.md)
+provide all 46 supplements, making 81 generated supplements in total. Original
+37-record decisions/dates remain intact. Han Dian, Taiwan MOE, Shidian and
+Academia Sinica evidence verifies the retained readings, with disagreements and
+reading-specific meanings explicitly scoped. The compiler checks pronunciation
+excerpts as well as definitions; no original reading is silently replaced.
 
 The other two blank rows, 牚 and 箢, already have reviewed per-reading definitions;
 the shared card adapter now exposes their primary definition when the imported

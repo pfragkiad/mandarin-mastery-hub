@@ -1260,38 +1260,38 @@
     "Complete word rankings remain offline; exact vocabulary word matches are separately exported to public/data/word-frequency.json. Character ranks are imported into usage-order.json. Source reuse notices remain attached and do not assert additional permissions."
   ],
   "applicationInputSha256": {
-    "public/data/characters.json": "f1db684baeb28187efec27a667d1a86ceb7ac827e45d94e0e517b17ddf681fb7",
+    "public/data/characters.json": "4ba5300b2d82e41f1405e715cc8277c762488aa049cfb12b703b8d8ae805ca24",
     "src/data/vocabulary/index.json": "35f8eb9b45901f9799fee2e8e3cd732d17b37f88a091eea13214af9d985a7d3f",
     "src/data/vocabulary/level-1.json": "c1e224fcce77cea332aeb47d59de9fb7f66bba32c667b0107a89619e9095069b",
     "src/data/vocabulary/unlevelled.json": "15ec1c138b76d812835f22b8d13ee2ae2b0e5800557c799ee91f16cb18b801e5",
     "src/data/vocabulary/level-2.json": "fee68fbb550ddd8020d70fed8bf9b434f1a261919d9257e049841a69ad5eedcc",
     "src/data/vocabulary/level-3.json": "6042381ba58d8b471931bd0beeb5fe65fceb00aa325702a186ca630226798e0c",
-    "src/data/vocabulary/level-4.json": "313d426e3691e96201fb7924ab7e85e7be52232bcd99524a77b1d265e43ce033",
-    "src/data/vocabulary/level-5.json": "7ccb766d259e9fe63e27067c11497824528e434dff664bdf620e0ba7f0158e56",
-    "src/data/vocabulary/level-6-part-1.json": "919ab033e69a35d9b44196dec6bcab46b872baf266b91928b4f5336cd15f6608",
-    "src/data/vocabulary/level-6-part-2.json": "776b5be4c4da719cabef3c2cda4e83cf8a0e49bedef1fda5f494def60deda1a9",
-    "src/data/vocabulary/level-7-part-1.json": "20dfc9eec72b5542062aff5ba9cbe2ad6e4728cf394b22173fe6e6a8fee25165",
-    "src/data/vocabulary/level-7-part-2.json": "cabd9ab71ec610fbccc6256f565c65813456b474c0f60b6b87c4d3b9ad636df0",
-    "src/data/vocabulary/level-7-part-3.json": "435105620d702b738f036f1676d1e2fc669646c0a81a28dad51c52388337505d",
+    "src/data/vocabulary/level-4.json": "d992c6194e23fa209587716da51bb25bec9f404d9ac96cce9579622a24d42304",
+    "src/data/vocabulary/level-5.json": "7cbdd31b496f00e747eb8595b47254da972f03c3ba6277895a500bab26e646aa",
+    "src/data/vocabulary/level-6-part-1.json": "f67f5af644343061470258991e605dddd41d7602bdacca8b926c74b5c1d45037",
+    "src/data/vocabulary/level-6-part-2.json": "9e7743267e65c2efc2eb144a664ea158db2e4c9507e65e6ba0fe68aeb188045d",
+    "src/data/vocabulary/level-7-part-1.json": "bba3f976444f4b99e9a0aa025b88241c0cb092e50da34b89b52808c6a97a79cb",
+    "src/data/vocabulary/level-7-part-2.json": "be2b1a641dac72a04a2f43ccb7f6744d5e2799c5b6304a0aaf45f1850b53d7e4",
+    "src/data/vocabulary/level-7-part-3.json": "e2711ab19b0ae8badf0d99a09e2b55b0643beadfe73ac1b037038259922af80e",
     "public/data/usage-order.json": "e7b4fe65a8dbea5478a845a587d46fe597c7128e613e4705ebd6c12119b189f7"
   },
   "applicationCoverage": {
     "characters": {
-      "recordIds": 9575,
-      "uniqueExactForms": 9575,
-      "bindingRows": 9575,
+      "recordIds": 10166,
+      "uniqueExactForms": 10166,
+      "bindingRows": 10166,
       "sources": {
         "subtlex": {
-          "exactFormMatches": 5683,
-          "unmatchedForms": 3892,
-          "matchedRecordIds": 5683,
-          "corpusTokenCoveragePercent": 99.99718623
+          "exactFormMatches": 5935,
+          "unmatchedForms": 4231,
+          "matchedRecordIds": 5935,
+          "corpusTokenCoveragePercent": 99.99998506
         },
         "chipola": {
-          "exactFormMatches": 4596,
-          "unmatchedForms": 4979,
-          "matchedRecordIds": 4596,
-          "corpusTokenCoveragePercent": 99.99953727
+          "exactFormMatches": 4613,
+          "unmatchedForms": 5553,
+          "matchedRecordIds": 4613,
+          "corpusTokenCoveragePercent": 100.0
         }
       }
     },
@@ -1628,12 +1628,12 @@
       "bytes": 9370290
     },
     "characters-comparison.csv": {
-      "sha256": "e47ab6fea4ab06a5a2692f196577ebda304fb614d7ec0d96e9795811595771b4",
-      "bytes": 820308
+      "sha256": "e437f9a4120b989c4cc3a9f5a6688a81e68ea71e1c71822a6705c838a8958bd5",
+      "bytes": 826870
     },
     "application-characters.csv": {
-      "sha256": "346c32cafccf1f1a193531666b9f0ce1197c87c557913f095e890dc22b657561",
-      "bytes": 1083650
+      "sha256": "31e44d3cdb91cd620b68ed884a553bd947c60ceab150c0f4bcd8325cf1749c6d",
+      "bytes": 1121644
     },
     "words-comparison.csv": {
       "sha256": "179e12b87f4bbf95273921b9efbff745e6fa7888b17c9fef8b906aa521ad6e93",

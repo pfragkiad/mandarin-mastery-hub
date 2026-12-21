@@ -69,6 +69,7 @@ describe('split catalogue loading', () => {
     for (const key of ['characters', 'radicals', 'components'] as const) {
       expect(store.catalog[key]).toBe(rows[key]);
       const revised = new Set(data.readingRevisions?.filter(revision => key === 'characters' ? revision.recordedRow : revision.recordedSections?.[key]).map(revision => revision.glyph));
+      if (key === 'characters') for (const glyph of Object.keys(data.characterAdditions?.records ?? {})) revised.add(glyph);
       expect(store.catalog[key]).toHaveLength(data[key].length);
       expect(store.catalog[key].filter(row => !revised.has(row[0]))).toEqual(data[key].filter(row => !revised.has(row[0])));
       expect(store.catalog[key].map(row => [row[0], ...row.slice(2)])).toEqual(data[key].map(row => [row[0], ...row.slice(2)]));

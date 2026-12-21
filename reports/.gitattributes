@@ -90,3 +90,9 @@ component-completeness.csv -text
 glyph-completeness-frontend-handoff.md -text
 glyph-completeness-frontend-handoff.json -text
 glyph-completeness-frontend-handoff.csv -text
+# Byte-checked character expansion and pronunciation/sense audit outputs.
+missing-character-import.json -text
+missing-character-usage.json -text
+pinyin-character-coverage.json -text
+catalogue-pronunciation-additions.json -text
+catalogue-translation-sense-review.json -text

@@ -1,0 +1,706 @@
+{
+  "schemaVersion": 1,
+  "unihan": {
+    "url": "https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip",
+    "version": "17.0.0",
+    "license": "Unicode License V3",
+    "archiveSha256": "f7a48b2b545acfaa77b2d607ae28747404ce02baefee16396c5d2d7a8ef34b5e",
+    "members": {
+      "Unihan_IRGSources.txt": {
+        "sha256": "d1c817dd7db84295dab0643c277d97c2fa742c245f8824e6736c2a0935095325",
+        "bytes": 13352717
+      },
+      "Unihan_Readings.txt": {
+        "sha256": "575e69c9ad85a4737a889a4f94cbd987042a90a1a6cc16dd3f4ed995c715b17c",
+        "bytes": 8843048
+      },
+      "Unihan_Variants.txt": {
+        "sha256": "3f23cd71872633f3350875d25bd388e83b60fa71807634c9a600ec26f38a68ab",
+        "bytes": 675169
+      }
+    }
+  },
+  "cedict": {
+    "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+    "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+    "date": "2026-11-24",
+    "url": "https://www.mdbg.net/chinese/dictionary?page=cedict",
+    "license": "CC BY-SA 4.0",
+    "attribution": "MDBG and community contributors; based on CEDICT by Paul Denisowski"
+  },
+  "records": {
+    "䜙": {
+      "unihan": {
+        "kRSUnicode": {
+          "value": "149.14",
+          "rawLine": "U+4719\tkRSUnicode\t149.14",
+          "member": "Unihan_IRGSources.txt",
+          "line": 27382
+        },
+        "kTotalStrokes": {
+          "value": "21",
+          "rawLine": "U+4719\tkTotalStrokes\t21",
+          "member": "Unihan_IRGSources.txt",
+          "line": 27383
+        },
+        "kDefinition": {
+          "value": "not clever, to make fun of; to poke fun at",
+          "rawLine": "U+4719\tkDefinition\tnot clever, to make fun of; to poke fun at",
+          "member": "Unihan_Readings.txt",
+          "line": 21896
+        },
+        "kMandarin": {
+          "value": "án",
+          "rawLine": "U+4719\tkMandarin\tán",
+          "member": "Unihan_Readings.txt",
+          "line": 21900
+        }
+      },
+      "cedict": []
+    },
+    "嫑": {
+      "unihan": {
+        "kRSUnicode": {
+          "value": "38.10",
+          "rawLine": "U+5AD1\tkRSUnicode\t38.10",
+          "member": "Unihan_IRGSources.txt",
+          "line": 62787
+        },
+        "kTotalStrokes": {
+          "value": "13",
+          "rawLine": "U+5AD1\tkTotalStrokes\t13",
+          "member": "Unihan_IRGSources.txt",
+          "line": 62788
+        },
+        "kMandarin": {
+          "value": "báo",
+          "rawLine": "U+5AD1\tkMandarin\tbáo",
+          "member": "Unihan_Readings.txt",
+          "line": 61676
+        }
+      },
+      "cedict": [
+        {
+          "rawLine": "嫑 嫑 [biao2] /(dialect) don't; must not (contracted form of 不要[bu4 yao4])/",
+          "line": 31130
+        }
+      ]
+    },
+    "茝": {
+      "unihan": {
+        "kRSUnicode": {
+          "value": "140.7",
+          "rawLine": "U+831D\tkRSUnicode\t140.7",
+          "member": "Unihan_IRGSources.txt",
+          "line": 143561
+        },
+        "kTotalStrokes": {
+          "value": "10",
+          "rawLine": "U+831D\tkTotalStrokes\t10",
+          "member": "Unihan_IRGSources.txt",
+          "line": 143562
+        },
+        "kDefinition": {
+          "value": "(archaic) an aromatic grass",
+          "rawLine": "U+831D\tkDefinition\t(archaic) an aromatic grass",
+          "member": "Unihan_Readings.txt",
+          "line": 153647
+        },
+        "kMandarin": {
+          "value": "chǎi",
+          "rawLine": "U+831D\tkMandarin\tchǎi",
+          "member": "Unihan_Readings.txt",
+          "line": 153655
+        }
+      },
+      "cedict": [
+        {
+          "rawLine": "茝 茝 [chai3] /aromatic plant, possibly Dahurian angelica 白芷[bai2 zhi3] (archaic)/",
+          "line": 94121
+        }
+      ]
+    },
+    "膗": {
+      "unihan": {
+        "kRSUnicode": {
+          "value": "130.11",
+          "rawLine": "U+8197\tkRSUnicode\t130.11",
+          "member": "Unihan_IRGSources.txt",
+          "line": 140470
+        },
+        "kTotalStrokes": {
+          "value": "15",
+          "rawLine": "U+8197\tkTotalStrokes\t15",
+          "member": "Unihan_IRGSources.txt",
+          "line": 140471
+        },
+        "kDefinition": {
+          "value": "ugly and fat; too fat to move",
+          "rawLine": "U+8197\tkDefinition\tugly and fat; too fat to move",
+          "member": "Unihan_Readings.txt",
+          "line": 149962
+        },
+        "kMandarin": {
+          "value": "chuái",
+          "rawLine": "U+8197\tkMandarin\tchuái",
+          "member": "Unihan_Readings.txt",
+          "line": 149966
+        }
+      },
+      "cedict": [
+        {
+          "rawLine": "膗 膗 [chuai2] /(dialect) grossly overweight; obese/",
+          "line": 91421
+        }
+      ]
+    },
+    "龡": {
+      "unihan": {
+        "kRSUnicode": {
+          "value": "214.4",
+          "rawLine": "U+9FA1\tkRSUnicode\t214.4",
+          "member": "Unihan_IRGSources.txt",
+          "line": 197091
+        },
+        "kTotalStrokes": {
+          "value": "21",
+          "rawLine": "U+9FA1\tkTotalStrokes\t21",
+          "member": "Unihan_IRGSources.txt",
+          "line": 197092
+        },
+        "kDefinition": {
+          "value": "to blow, exhale",
+          "rawLine": "U+9FA1\tkDefinition\tto blow, exhale",
+          "member": "Unihan_Readings.txt",
+          "line": 212304
+        },
+        "kMandarin": {
+          "value": "chuī",
+          "rawLine": "U+9FA1\tkMandarin\tchuī",
+          "member": "Unihan_Readings.txt",
+          "line": 212310
+        }
+      },
+      "cedict": [
+        {
+          "rawLine": "龡 龡 [chui4] /to blow (a flute)/archaic version of 吹/",
+          "line": 125472
+        }
+      ]
+    },
+    "鞥": {
+      "unihan": {
+        "kRSUnicode": {
+          "value": "177.9",
+          "rawLine": "U+97A5\tkRSUnicode\t177.9",
+          "member": "Unihan_IRGSources.txt",
+          "line": 182663
+        },
+        "kTotalStrokes": {
+          "value": "18",
+          "rawLine": "U+97A5\tkTotalStrokes\t18",
+          "member": "Unihan_IRGSources.txt",
+          "line": 182664
+        },
+        "kDefinition": {
+          "value": "reins",
+          "rawLine": "U+97A5\tkDefinition\treins",
+          "member": "Unihan_Readings.txt",
+          "line": 196702
+        },
+        "kMandarin": {
+          "value": "ēng",
+          "rawLine": "U+97A5\tkMandarin\tēng",
+          "member": "Unihan_Readings.txt",
+          "line": 196706
+        }
+      },
+      "cedict": [
+        {
+          "rawLine": "鞥 鞥 [eng1] /(literary) reins (for a horse)/",
+          "line": 118513
+        }
+      ]
+    },
+    "紑": {
+      "unihan": {
+        "kRSUnicode": {
+          "value": "120.4",
+          "rawLine": "U+7D11\tkRSUnicode\t120.4",
+          "member": "Unihan_IRGSources.txt",
+          "line": 131858
+        },
+        "kTotalStrokes": {
+          "value": "10",
+          "rawLine": "U+7D11\tkTotalStrokes\t10",
+          "member": "Unihan_IRGSources.txt",
+          "line": 131859
+        },
+        "kDefinition": {
+          "value": "fresh",
+          "rawLine": "U+7D11\tkDefinition\tfresh",
+          "member": "Unihan_Readings.txt",
+          "line": 139971
+        },
+        "kMandarin": {
+          "value": "fóu",
+          "rawLine": "U+7D11\tkMandarin\tfóu",
+          "member": "Unihan_Readings.txt",
+          "line": 139977
+        },
+        "kSimplifiedVariant": {
+          "value": "U+30AFD",
+          "rawLine": "U+7D11\tkSimplifiedVariant\tU+30AFD",
+          "member": "Unihan_Variants.txt",
+          "line": 6458
+        }
+      },
+      "cedict": [
+        {
+          "rawLine": "紑 紑 [fou2] /bright/glossy (of silk)/",
+          "line": 85162
+        }
+      ]
+    },
+    "齁": {
+      "unihan": {
+        "kRSUnicode": {
+          "value": "209.5",
+          "rawLine": "U+9F41\tkRSUnicode\t209.5",
+          "member": "Unihan_IRGSources.txt",
+          "line": 196392
+        },
+        "kTotalStrokes": {
+          "value": "19",
+          "rawLine": "U+9F41\tkTotalStrokes\t19",
+          "member": "Unihan_IRGSources.txt",
+          "line": 196393
+        },
+        "kDefinition": {
+          "value": "snore loudly; very, extremely",
+          "rawLine": "U+9F41\tkDefinition\tsnore loudly; very, extremely",
+          "member": "Unihan_Readings.txt",
+          "line": 211544
+        },
+        "kMandarin": {
+          "value": "hōu",
+          "rawLine": "U+9F41\tkMandarin\thōu",
+          "member": "Unihan_Readings.txt",
+          "line": 211550
+        }
+      },
+      "cedict": [
+        {
+          "rawLine": "齁 齁 [hou1] /to snore/thirsty from excessively salty or sweet food/(dialect) very/extremely/",
+          "line": 125098
+        }
+      ]
+    },
+    "牤": {
+      "unihan": {
+        "kRSUnicode": {
+          "value": "93.3",
+          "rawLine": "U+7264\tkRSUnicode\t93.3",
+          "member": "Unihan_IRGSources.txt",
+          "line": 110486
+        },
+        "kTotalStrokes": {
+          "value": "7",
+          "rawLine": "U+7264\tkTotalStrokes\t7",
+          "member": "Unihan_IRGSources.txt",
+          "line": 110487
+        },
+        "kDefinition": {
+          "value": "a bull",
+          "rawLine": "U+7264\tkDefinition\ta bull",
+          "member": "Unihan_Readings.txt",
+          "line": 116402
+        },
+        "kMandarin": {
+          "value": "māng",
+          "rawLine": "U+7264\tkMandarin\tmāng",
+          "member": "Unihan_Readings.txt",
+          "line": 116404
+        }
+      },
+      "cedict": [
+        {
+          "rawLine": "牤 牤 [mang1] /bull/see 牤牛[mang1 niu2]/",
+          "line": 71893
+        }
+      ]
+    },
+    "齉": {
+      "unihan": {
+        "kRSUnicode": {
+          "value": "209.22",
+          "rawLine": "U+9F49\tkRSUnicode\t209.22",
+          "member": "Unihan_IRGSources.txt",
+          "line": 196455
+        },
+        "kTotalStrokes": {
+          "value": "36",
+          "rawLine": "U+9F49\tkTotalStrokes\t36",
+          "member": "Unihan_IRGSources.txt",
+          "line": 196456
+        },
+        "kDefinition": {
+          "value": "stoppage of the nose; to speak with a nasal twang",
+          "rawLine": "U+9F49\tkDefinition\tstoppage of the nose; to speak with a nasal twang",
+          "member": "Unihan_Readings.txt",
+          "line": 211608
+        },
+        "kMandarin": {
+          "value": "nàng",
+          "rawLine": "U+9F49\tkMandarin\tnàng",
+          "member": "Unihan_Readings.txt",
+          "line": 211611
+        }
+      },
+      "cedict": [
+        {
+          "rawLine": "齉 齉 [nang4] /stuffy (nose)/nasal (voice)/",
+          "line": 125104
+        }
+      ]
+    },
+    "苶": {
+      "unihan": {
+        "kRSUnicode": {
+          "value": "140.5",
+          "rawLine": "U+82F6\tkRSUnicode\t140.5",
+          "member": "Unihan_IRGSources.txt",
+          "line": 143268
+        },
+        "kTotalStrokes": {
+          "value": "8",
+          "rawLine": "U+82F6\tkTotalStrokes\t8",
+          "member": "Unihan_IRGSources.txt",
+          "line": 143269
+        },
+        "kDefinition": {
+          "value": "weary; tired",
+          "rawLine": "U+82F6\tkDefinition\tweary; tired",
+          "member": "Unihan_Readings.txt",
+          "line": 153278
+        },
+        "kMandarin": {
+          "value": "nié",
+          "rawLine": "U+82F6\tkMandarin\tnié",
+          "member": "Unihan_Readings.txt",
+          "line": 153284
+        }
+      },
+      "cedict": [
+        {
+          "rawLine": "苶 苶 [nie2] /weary/tired/",
+          "line": 94020
+        }
+      ]
+    },
+    "㛂": {
+      "unihan": {
+        "kRSUnicode": {
+          "value": "38.6",
+          "rawLine": "U+36C2\tkRSUnicode\t38.6",
+          "member": "Unihan_IRGSources.txt",
+          "line": 3707
+        },
+        "kTotalStrokes": {
+          "value": "9",
+          "rawLine": "U+36C2\tkTotalStrokes\t9",
+          "member": "Unihan_IRGSources.txt",
+          "line": 3708
+        },
+        "kDefinition": {
+          "value": "weak and small",
+          "rawLine": "U+36C2\tkDefinition\tweak and small",
+          "member": "Unihan_Readings.txt",
+          "line": 2866
+        },
+        "kMandarin": {
+          "value": "nuǒ",
+          "rawLine": "U+36C2\tkMandarin\tnuǒ",
+          "member": "Unihan_Readings.txt",
+          "line": 2870
+        }
+      },
+      "cedict": [
+        {
+          "rawLine": "㛂 㛂 [nuo3] /graceful; frail and petite/",
+          "line": 210
+        }
+      ]
+    },
+    "拤": {
+      "unihan": {
+        "kRSUnicode": {
+          "value": "64.5",
+          "rawLine": "U+62E4\tkRSUnicode\t64.5",
+          "member": "Unihan_IRGSources.txt",
+          "line": 79046
+        },
+        "kTotalStrokes": {
+          "value": "8",
+          "rawLine": "U+62E4\tkTotalStrokes\t8",
+          "member": "Unihan_IRGSources.txt",
+          "line": 79047
+        },
+        "kMandarin": {
+          "value": "qiá",
+          "rawLine": "U+62E4\tkMandarin\tqiá",
+          "member": "Unihan_Readings.txt",
+          "line": 81208
+        }
+      },
+      "cedict": [
+        {
+          "rawLine": "拤 拤 [qia2] /to grip with both hands/to put one's hands on (one's hips)/",
+          "line": 46716
+        }
+      ]
+    },
+    "芿": {
+      "unihan": {
+        "kRSUnicode": {
+          "value": "140.5",
+          "rawLine": "U+82BF\tkRSUnicode\t140.5",
+          "member": "Unihan_IRGSources.txt",
+          "line": 142845
+        },
+        "kTotalStrokes": {
+          "value": "7",
+          "rawLine": "U+82BF\tkTotalStrokes\t7",
+          "member": "Unihan_IRGSources.txt",
+          "line": 142846
+        },
+        "kDefinition": {
+          "value": "grass which has been cut and regrown; wild grass",
+          "rawLine": "U+82BF\tkDefinition\tgrass which has been cut and regrown; wild grass",
+          "member": "Unihan_Readings.txt",
+          "line": 152776
+        },
+        "kMandarin": {
+          "value": "rèng",
+          "rawLine": "U+82BF\tkMandarin\trèng",
+          "member": "Unihan_Readings.txt",
+          "line": 152783
+        }
+      },
+      "cedict": [
+        {
+          "rawLine": "芿 芿 [reng4] /weeds that regrow from cut-down roots/",
+          "line": 93704
+        }
+      ]
+    },
+    "堧": {
+      "unihan": {
+        "kRSUnicode": {
+          "value": "32.9",
+          "rawLine": "U+5827\tkRSUnicode\t32.9",
+          "member": "Unihan_IRGSources.txt",
+          "line": 57575
+        },
+        "kTotalStrokes": {
+          "value": "12",
+          "rawLine": "U+5827\tkTotalStrokes\t12",
+          "member": "Unihan_IRGSources.txt",
+          "line": 57576
+        },
+        "kDefinition": {
+          "value": "adjoin",
+          "rawLine": "U+5827\tkDefinition\tadjoin",
+          "member": "Unihan_Readings.txt",
+          "line": 55550
+        },
+        "kMandarin": {
+          "value": "ruán",
+          "rawLine": "U+5827\tkMandarin\truán",
+          "member": "Unihan_Readings.txt",
+          "line": 55558
+        }
+      },
+      "cedict": [
+        {
+          "rawLine": "堧 堧 [ruan2] /adjoin/",
+          "line": 26129
+        }
+      ]
+    },
+    "犉": {
+      "unihan": {
+        "kRSUnicode": {
+          "value": "93.8",
+          "rawLine": "U+7289\tkRSUnicode\t93.8",
+          "member": "Unihan_IRGSources.txt",
+          "line": 110783
+        },
+        "kTotalStrokes": {
+          "value": "12",
+          "rawLine": "U+7289\tkTotalStrokes\t12",
+          "member": "Unihan_IRGSources.txt",
+          "line": 110784
+        },
+        "kDefinition": {
+          "value": "an ox with yellow hair and black lips",
+          "rawLine": "U+7289\tkDefinition\tan ox with yellow hair and black lips",
+          "member": "Unihan_Readings.txt",
+          "line": 116733
+        },
+        "kMandarin": {
+          "value": "chún",
+          "rawLine": "U+7289\tkMandarin\tchún",
+          "member": "Unihan_Readings.txt",
+          "line": 116738
+        }
+      },
+      "cedict": [
+        {
+          "rawLine": "犉 犉 [run2] /ox/",
+          "line": 72204
+        }
+      ]
+    },
+    "挼": {
+      "unihan": {
+        "kRSUnicode": {
+          "value": "64.7",
+          "rawLine": "U+633C\tkRSUnicode\t64.7",
+          "member": "Unihan_IRGSources.txt",
+          "line": 79724
+        },
+        "kTotalStrokes": {
+          "value": "10",
+          "rawLine": "U+633C\tkTotalStrokes\t10",
+          "member": "Unihan_IRGSources.txt",
+          "line": 79725
+        },
+        "kDefinition": {
+          "value": "rub, stroke with hands; crumple",
+          "rawLine": "U+633C\tkDefinition\trub, stroke with hands; crumple",
+          "member": "Unihan_Readings.txt",
+          "line": 81976
+        },
+        "kMandarin": {
+          "value": "ruá",
+          "rawLine": "U+633C\tkMandarin\truá",
+          "member": "Unihan_Readings.txt",
+          "line": 81982
+        }
+      },
+      "cedict": [
+        {
+          "rawLine": "挼 挼 [rua2] /(dialect) (of paper or cloth) wrinkled; crumpled/(dialect) (of clothes) worn out/(dialect) (of a fire's intensity, one's physical condition etc) weak; feeble/(dialect) (of skill) poor; inferior/",
+          "line": 47268
+        },
+        {
+          "rawLine": "挼 挼 [ruo2] /to rub/to crumple/Taiwan pr. [nuo2]/",
+          "line": 47269
+        }
+      ]
+    },
+    "熥": {
+      "unihan": {
+        "kRSUnicode": {
+          "value": "86.11",
+          "rawLine": "U+71A5\tkRSUnicode\t86.11",
+          "member": "Unihan_IRGSources.txt",
+          "line": 108964
+        },
+        "kTotalStrokes": {
+          "value": "14",
+          "rawLine": "U+71A5\tkTotalStrokes\t14",
+          "member": "Unihan_IRGSources.txt",
+          "line": 108965
+        },
+        "kDefinition": {
+          "value": "heat up by steaming",
+          "rawLine": "U+71A5\tkDefinition\theat up by steaming",
+          "member": "Unihan_Readings.txt",
+          "line": 114750
+        },
+        "kMandarin": {
+          "value": "tēng",
+          "rawLine": "U+71A5\tkMandarin\ttēng",
+          "member": "Unihan_Readings.txt",
+          "line": 114753
+        }
+      },
+      "cedict": [
+        {
+          "rawLine": "熥 熥 [teng1] /to heat up (cooked food) by baking or steaming/Taiwan pr. [tong1]/",
+          "line": 70837
+        }
+      ]
+    },
+    "伈": {
+      "unihan": {
+        "kRSUnicode": {
+          "value": "9.4",
+          "rawLine": "U+4F08\tkRSUnicode\t9.4",
+          "member": "Unihan_IRGSources.txt",
+          "line": 39279
+        },
+        "kTotalStrokes": {
+          "value": "6",
+          "rawLine": "U+4F08\tkTotalStrokes\t6",
+          "member": "Unihan_IRGSources.txt",
+          "line": 39280
+        },
+        "kDefinition": {
+          "value": "nervous, fearful",
+          "rawLine": "U+4F08\tkDefinition\tnervous, fearful",
+          "member": "Unihan_Readings.txt",
+          "line": 32544
+        },
+        "kMandarin": {
+          "value": "xǐn",
+          "rawLine": "U+4F08\tkMandarin\txǐn",
+          "member": "Unihan_Readings.txt",
+          "line": 32551
+        }
+      },
+      "cedict": [
+        {
+          "rawLine": "伈 伈 [xin3] /nervous/fearful/",
+          "line": 6732
+        }
+      ]
+    },
+    "厜": {
+      "unihan": {
+        "kRSUnicode": {
+          "value": "27.8",
+          "rawLine": "U+539C\tkRSUnicode\t27.8",
+          "member": "Unihan_IRGSources.txt",
+          "line": 48540
+        },
+        "kTotalStrokes": {
+          "value": "10",
+          "rawLine": "U+539C\tkTotalStrokes\t10",
+          "member": "Unihan_IRGSources.txt",
+          "line": 48541
+        },
+        "kDefinition": {
+          "value": "a mountain peak",
+          "rawLine": "U+539C\tkDefinition\ta mountain peak",
+          "member": "Unihan_Readings.txt",
+          "line": 44345
+        },
+        "kMandarin": {
+          "value": "zuī",
+          "rawLine": "U+539C\tkMandarin\tzuī",
+          "member": "Unihan_Readings.txt",
+          "line": 44350
+        }
+      },
+      "cedict": [
+        {
+          "rawLine": "厜 厜 [zui1] /a mountain peak/",
+          "line": 17932
+        }
+      ]
+    }
+  }
+}

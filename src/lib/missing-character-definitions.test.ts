@@ -13,9 +13,11 @@ describe('source-bound missing Character definitions', () => {
     const data = readCatalog();
     const before = JSON.stringify(data);
     hydrateCatalog(data);
-    const missing = data.characters.filter(row => row[1] && !row[2]);
+    // This review owns the original import's blanks; the later 571-record source
+    // expansion preserves 46 raw blanks with separately sourced supplements.
+    const missing = data.characters.filter(row => row[1] && !row[2] && !data.characterAdditions?.records[row[0]]);
     expect(missing).toHaveLength(37);
-    expect(Object.keys(catalog.definitionSupplements.records)).toHaveLength(35);
+    expect(Object.keys(catalog.definitionSupplements.records)).toHaveLength(81);
     for (const [glyph, , , note, script] of missing) {
       const current = catalog.characters.find(row => row[0] === glyph)!;
       expect(current[2], glyph).toBe('');

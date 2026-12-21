@@ -1,0 +1,21 @@
+{
+  "selected": 571,
+  "baseRows": 9575,
+  "newStoredRows": 10146,
+  "rawEnglishAvailable": 525,
+  "rawEnglishMissing": 46,
+  "sourceBoundSupplements": 46,
+  "englishAvailable": 571,
+  "englishMissing": 0,
+  "script": {
+    "Common": 128,
+    "Simplified": 9,
+    "Traditional": 336,
+    "unclassified": 98
+  },
+  "polyphones": 46,
+  "radicalAlternatives": 1,
+  "selectionSha256": "b117ef66a56820c1faf92c063f5814f3ad27e3090749045e1386e810e3119696",
+  "sourcesSha256": "b1f5a99080c1eb0bb7c525cd77cc8d128e64d065be78562ef6c60a67cae50eb6",
+  "geometry": "No inferred or substituted outlines; existing exact-source geometry remains lazy."
+}

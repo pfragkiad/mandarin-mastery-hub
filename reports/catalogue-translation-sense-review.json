@@ -4,18 +4,18 @@
   "scope": "Review every reading of every entry in the existing added-pronunciation audit against the latest owner-supplied editorial guidelines. Sense structure and display ordering preserve the complete current source-bound English. A separately audited exact-source pass appends missing qualified meanings/contexts to 110 existing readings while retaining their previous English as exact prefixes. Exact pinyin, original rows, historical text, geometry and audio identities remain unchanged.",
   "guidelinesSha256": "d60ef6199b0c171dfcd628243671bbd6cffddd6f036d97103b18c88ae264b55d",
   "reviewSha256": "12e9ef988c5a686a5d4ad55b3b089b2be242cc0b74a0e43cbf1067859359083f",
-  "sourceAuditSha256": "38d1b4a151c6f7517fa1953db57092e03d52b5148c78d7c672ab51d2ed1ccbae",
+  "sourceAuditSha256": "0b3f94d53954a8971309d99087d0b2c14c566616844781a7e0fefba107243f22",
   "summary": {
-    "glyphEntries": 1486,
-    "readingEntries": 3260,
+    "glyphEntries": 1487,
+    "readingEntries": 3263,
     "reviewedReadings": 3260,
-    "pendingReadings": 0,
+    "pendingReadings": 3,
     "benchmarkReadings": 50,
     "pendingAddedContextReviews": 0,
     "reviewedSenses": 6245,
     "lowConfidenceReviewedReadings": 38
   },
-  "status": "complete",
+  "status": "in-progress",
   "entries": [
     {
       "glyph": "了",
@@ -69885,6 +69885,22 @@
           "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%93%88"
         }
       ]
+    },
+    {
+      "glyph": "哈",
+      "pinyin": "hà",
+      "recordIds": [
+        "Characters:哈"
+      ],
+      "sourceMeaning": "(historical compound reading, in 哈什蚂) a kind of frog, whose female body fat is used in traditional Chinese medicine",
+      "sourceUnits": [
+        {
+          "text": "(historical compound reading, in 哈什蚂) a kind of frog, whose female body fat is used in traditional Chinese medicine",
+          "start": 0,
+          "end": 115
+        }
+      ],
+      "status": "pending-editorial-review"
     },
     {
       "glyph": "哏",
@@ -357094,6 +357110,48 @@
           "dictionaryUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E9%92%B4"
         }
       ]
+    },
+    {
+      "glyph": "嚷",
+      "pinyin": "rǎng",
+      "recordIds": [
+        "Characters:嚷"
+      ],
+      "sourceMeaning": "shout, brawl, make uproar, cry",
+      "sourceUnits": [
+        {
+          "text": "shout, brawl, make uproar, cry",
+          "start": 0,
+          "end": 30
+        }
+      ],
+      "status": "pending-editorial-review"
+    },
+    {
+      "glyph": "嚷",
+      "pinyin": "rāng",
+      "recordIds": [
+        "Characters:嚷"
+      ],
+      "sourceMeaning": "(bound form, in 嚷嚷) to shout; to make a noise; to spread word of something",
+      "sourceUnits": [
+        {
+          "text": "(bound form, in 嚷嚷) to shout",
+          "start": 0,
+          "end": 28
+        },
+        {
+          "text": "to make a noise",
+          "start": 30,
+          "end": 45
+        },
+        {
+          "text": "to spread word of something",
+          "start": 47,
+          "end": 74
+        }
+      ],
+      "status": "pending-editorial-review"
     }
   ]
 }

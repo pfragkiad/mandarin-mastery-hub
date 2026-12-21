@@ -1,5 +1,17 @@
 # Importer data
 
+The [Pinyin character coverage import](data/pinyin-character-coverage/README.md)
+adds 20 exact-source characters (including 齉) and supplies two existing-character
+readings, filling 22 empty toned sounds. Its separate frozen selection preserves
+the earlier 571 batch and all existing character tuples.
+
+The [571 missing app characters](data/character-expansion/README.md) freeze the
+owner-requested direct-use/corpus union, exact Unicode/CC-CEDICT evidence and
+pre-import catalogue identity. `scripts/import-missing-app-characters.py` appends
+only those records and separately binds their runtime source metadata; existing
+records, word data, source trees, radical families and corpus measurements remain
+independent. See [the import summary](../reports/missing-character-import.json).
+
 The [spoken-frequency snapshots](data/spoken-frequency/README.md) preserve separate
 SUBTLEX-CH and Chipola character/word tables for the [offline ranking comparison](../reports/spoken-frequency/README.md).
 The character-only import augments the existing `public/data/usage-order.json`

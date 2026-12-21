@@ -32,7 +32,17 @@ export type CatalogFile = {
   meaningPointers?: Record<string, import('./meaning-pointers').MeaningPointerRecord>;
   /** Source-bound definitions for otherwise empty Characters meanings; original rows stay intact. */
   definitionSupplements?: DefinitionSupplementFile;
+  /** Source-bound appended characters; lexical data and dictionary roles stay separate. */
+  characterAdditions?: CharacterAdditionFile;
 };
+
+export type CharacterAdditionRecord = {
+  recordedRow: CatalogRow; readings: Record<string, string>; definitionSource: 'unihan' | 'cc-cedict' | null;
+  source: string; sourceUrl: string; sourceLinks: { label: string; url: string }[]; note: string;
+  radicals: { number: number; glyph: string; residual: number; raw: string }[];
+  scriptBasis: string; unihanDefinition: string; unihanMandarin: string;
+};
+export type CharacterAdditionFile = { schemaVersion: number; selectionSha256: string; sourcesSha256: string; source: string; records: Record<string, CharacterAdditionRecord> };
 
 export type DefinitionSupplementRecord = {
   recordedRow: CatalogRow; meaning: string; source: string; sourceUrl: string; note: string; date: string;
@@ -83,6 +93,7 @@ export const catalog = {
   readingMeanings: {} as Record<string, ReadingMeaningRecord>,
   meaningPointers: {} as NonNullable<CatalogFile['meaningPointers']>,
   definitionSupplements: { schemaVersion: 1, reviewSha256: '', records: {} } as DefinitionSupplementFile,
+  characterAdditions: { schemaVersion: 1, selectionSha256: '', sourcesSha256: '', source: '', records: {} } as CharacterAdditionFile,
   meaningNormalizations: [] as NonNullable<CatalogData['meaningNormalizations']>,
   translationSenseLeads: { schemaVersion: 1, reviewSha256: '', entries: {} } as ReviewedTranslationSenseLeadFile,
   radicalIdentities: { schemaVersion: 1, sources: {}, identities: {} } as RadicalIdentityFile,
@@ -116,6 +127,21 @@ function catalogRowIndex() {
     primaryIndex = { version: catalog.version, rows, characters: new Map(catalog.characters.map(row => [row[0], row])) };
   }
   return primaryIndex;
+}
+
+/** Exact imported tuple binding, including edits to either original or runtime row.
+ * One cached lookup serves every surface; no source files enter page bundles. */
+export function characterAddition(glyph: string): CharacterAdditionRecord | undefined {
+  if (catalog.characterAdditions.schemaVersion !== 1) return undefined;
+  const record = catalog.characterAdditions.records[glyph];
+  const row = record ? catalogRowIndex().characters.get(glyph) : undefined;
+  const original = row && recordedCatalogRow(row);
+  return record && original && JSON.stringify(original) === JSON.stringify(record.recordedRow) ? record : undefined;
+}
+
+/** Dictionary classification only, independent of exact radical-form identities. */
+export function characterDictionaryRadicals(glyph: string) {
+  return characterAddition(glyph)?.radicals.map(radical => ({ id: `kangxi-${radical.number}`, number: radical.number, glyph: radical.glyph })) ?? [];
 }
 
 /** Fill only an exact source-bound empty definition. A different reading or edited
@@ -198,10 +224,25 @@ export function hydrateCatalog(data: CatalogData, identities?: RadicalIdentityFi
     revisions.push(revision);
     revisionsByGlyph.set(revision.glyph, revisions);
   }
+  const additions = data.characterAdditions ?? { schemaVersion: 1, selectionSha256: '', sourcesSha256: '', source: '', records: {} };
+  const addedMeanings: Record<string, ReadingMeaningRecord> = {};
   // Preserve array identities held by synchronous readers; the version increment
   // tells workspace consumers to recompute after all sidecars are installed.
   for (const key of ['characters', 'radicals', 'components'] as const) {
     const rows = data[key].map(row => {
+      const addition = key === 'characters' && additions.schemaVersion === 1 ? additions.records[row[0]] : undefined;
+      if (addition && JSON.stringify(addition.recordedRow) === JSON.stringify(row)) {
+        const readings = Object.keys(addition.readings);
+        // Empty definitions retain the original reading. Never invent a gloss or a
+        // pronunciation from the word containing this character or a related form.
+        if (readings.length && readings[0] === row[1] && readings.every(reading => reading && addition.readings[reading])) {
+          addedMeanings[row[0]] = { readings: addition.readings, combined: row[2], source: addition.source,
+            sourceUrl: addition.sourceUrl, sourceLinks: addition.sourceLinks, note: addition.note };
+          const displayed = [row[0], readings.join(' / '), ...row.slice(2)] as CatalogRow;
+          recordedRows.set(displayed, { source: row, sourceSnapshot: JSON.stringify(row), displaySnapshot: JSON.stringify(displayed) });
+          return displayed;
+        }
+      }
       const revision = matchingReadingRevision(row, revisionsByGlyph.get(row[0]), key);
       if (!revision) return row;
       const displayed = [row[0], revision.reading, ...row.slice(2)] as CatalogRow;
@@ -233,7 +274,8 @@ export function hydrateCatalog(data: CatalogData, identities?: RadicalIdentityFi
     if (Object.keys(additions).length) readingAudio[row[0]] = { ...readingAudio[row[0]], ...additions };
   }
   catalog.readingAudio = readingAudio;
-  catalog.readingMeanings = data.readingMeanings ?? {};
+  catalog.readingMeanings = { ...addedMeanings, ...data.readingMeanings };
+  catalog.characterAdditions = additions;
   catalog.meaningPointers = data.meaningPointers ?? {};
   catalog.definitionSupplements = data.definitionSupplements ?? { schemaVersion: 1, reviewSha256: '', records: {} };
   catalog.meaningNormalizations = data.meaningNormalizations ?? [];
@@ -253,9 +295,9 @@ export function hydrateCatalog(data: CatalogData, identities?: RadicalIdentityFi
 export function readingMeanings(glyph: string): { reading: string; meaning: string }[] | null {
   const record = catalog.readingMeanings[glyph];
   const row = record ? catalogRowIndex().characters.get(glyph) : undefined;
-  if (!record || !row || row[2] !== record.combined) return null;
+  if (!record || !row || row[2] !== record.combined || (catalog.characterAdditions.records[glyph] && !characterAddition(glyph))) return null;
   const readings = row[1].split('/').map(part => part.trim()).filter(Boolean);
-  if (readings.length < 2 || readings.length !== Object.keys(record.readings).length || readings.some(reading => !record.readings[reading])) return null;
+  if ((!catalog.characterAdditions.records[glyph] && readings.length < 2) || readings.length !== Object.keys(record.readings).length || readings.some(reading => !record.readings[reading])) return null;
   return readings.map(reading => ({ reading, meaning: record.readings[reading] as string }));
 }
 
@@ -281,7 +323,7 @@ export type ReadingPopupItem = { reading: string; meaning: string };
  * metadata may not be repeated in the later dictionary augmentation. A combined original row
  * with several readings is never assigned to one of them by guesswork. A single-reading record
  * without a reviewed split still gets a popup when it has same-pinyin usage entries. */
-export function readingPopupData(glyph: string, pinyin: string): { items: ReadingPopupItem[]; sourceItems: ReadingPopupItem[]; overview?: { readings: string[]; meaning: string } } | null {
+export function readingPopupData(glyph: string, pinyin: string): { items: ReadingPopupItem[]; sourceItems: ReadingPopupItem[]; overview?: { readings: string[]; meaning: string; source?: string } } | null {
   const row = [...catalog.characters, ...catalog.radicals, ...catalog.components].find(item => item[0] === glyph && item[1] === pinyin);
   if (!row) return null;
   const readings = pinyin.split('/').map(part => part.trim()).filter(Boolean);
@@ -297,7 +339,9 @@ export function readingPopupData(glyph: string, pinyin: string): { items: Readin
   // popup shows it as a separate overview above the per-reading rows (reviewed splits only).
   // It keeps the original row's own recorded reading(s), so the learner sees which
   // pronunciation that source leads with; nothing is re-assigned to a reviewed reading.
-  const overview = validReviewed && original[2].trim() ? { readings: originalReadings, meaning: original[2].trim() } : null;
+  const addition = characterAddition(glyph);
+  const overview = validReviewed && original[2].trim() ? { readings: originalReadings, meaning: original[2].trim(),
+    ...(addition?.definitionSource === 'cc-cedict' ? { source: 'CC-CEDICT' } : {}) } : null;
   return { items, sourceItems, ...(overview ? { overview } : {}) };
 }
 

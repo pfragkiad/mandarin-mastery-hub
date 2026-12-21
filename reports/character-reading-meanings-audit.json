@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-14",
+  "date": "2026-12-21",
   "scope": "Every Characters row with more than one explicitly recorded reading, plus exact owner-requested missing-reading revisions.",
   "policy": "Editorial review requested by the project owner. Exact imported rows and existing reviewed meanings remain intact. Separate meanings only where cited dictionaries support the exact readings; identical meanings remain grouped. Explicit source-reviewed pronunciation choices are applied only to unchanged original tuples and disclose their original readings and source disagreement. Historical and regional context remains independent of etymology and geometry.",
-  "charactersSha256": "f1db684baeb28187efec27a667d1a86ceb7ac827e45d94e0e517b17ddf681fb7",
-  "reviewSha256": "61bd643bdee3b56cff41c1512ba3c32ba908fdacee8bfc337b2a216a5dee607f",
+  "charactersSha256": "4ba5300b2d82e41f1405e715cc8277c762488aa049cfb12b703b8d8ae805ca24",
+  "reviewSha256": "fa105abc3710fb4463fc2249690dd23f105e47c633c6f23f8870bdd12c7385a5",
   "sources": {
     "卜": {
       "path": "importer/data/character-readings/sources/535c.html.gz",
@@ -259,13 +259,21 @@
       "format": "exact-source-notices-sense-scope-selections-and-preserved-prior-reviews",
       "acquired": "2026-12-13",
       "note": "CC-CEDICT notice selection and original review snapshots; not an independent primary dictionary. Current headword meanings are not indiscriminately assigned to every alternate reading."
+    },
+    "pinyin-empty-character-review": {
+      "path": "importer/data/pinyin-character-coverage/reading-review.json",
+      "url": "https://www.zdic.net/",
+      "sha256": "05b8796350d2b4423fb9fe8765334b89ec9d57861664854dd3558b25efa713a2",
+      "sourceBytes": 1930,
+      "acquired": "2026-12-21",
+      "captureMethod": "Browser-verified exact character entries, short attributed excerpts and reading-specific scope; English adaptations are AI-assisted, not independent linguistic certification. Not full-page snapshots; direct download timed out."
     }
   },
   "counts": {
-    "total": 1542,
-    "covered": 1542,
+    "total": 1543,
+    "covered": 1543,
     "existing": 4,
-    "distinct": 1515,
+    "distinct": 1516,
     "shared": 23,
     "unresolved": 0
   },
@@ -26141,7 +26149,7 @@
         "Common"
       ],
       "status": "distinct",
-      "note": "CC-CEDICT explicitly binds each displayed pronunciation to its own senses. Historical, literary, regional, name and compound labels retain their source scope. Original imported text and the existing historical sections remain preserved.",
+      "note": "CC-CEDICT explicitly binds each displayed pronunciation to its own senses. Historical, literary, regional, name and compound labels retain their source scope. Original imported text and the existing historical sections remain preserved. The hà addition is explicitly listed under 哈 in Han Dian for 哈什蚂; it is not inferred by splitting a word. This historical/source-specific reading does not replace hā/hǎ or adjudicate modern regional standards.",
       "ccCedictEntries": [
         "哈 哈 [Ha1] /abbr. for 哈薩克斯坦|哈萨克斯坦[Ha1 sa4 ke4 si1 tan3], Kazakhstan/abbr. for 哈爾濱|哈尔滨[Ha1 er3 bin1], Harbin/",
         "哈 哈 [ha1] /(interj.) ha!/(onom. for laughter)/(slang) to be infatuated with; to adore/(bound form) husky (dog) (abbr. for 哈士奇[ha1 shi4 qi2])/",
@@ -26151,6 +26159,10 @@
         {
           "label": "CC-CEDICT entry",
           "url": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%93%88"
+        },
+        {
+          "label": "Han Dian exact 哈 entry",
+          "url": "https://www.zdic.net/hans/%E5%93%88"
         },
         {
           "label": "CC BY-SA 4.0",
@@ -26163,12 +26175,15 @@
         ],
         "hǎ": [
           "cc-cedict"
+        ],
+        "hà": [
+          "pinyin-empty-character-review"
         ]
       },
       "readingRevision": {
         "glyph": "哈",
         "previous": "hā",
-        "reading": "hā / hǎ",
+        "reading": "hā / hǎ / hà",
         "recordedRow": [
           "哈",
           "hā",
@@ -26178,11 +26193,12 @@
         ],
         "recordedSections": {},
         "readingAudio": {
-          "hā": "cmn-syl-ha1"
+          "hā": "cmn-syl-ha1",
+          "hà": "cmn-syl-ha4"
         },
-        "source": "CC-CEDICT (MDBG), 24 November 2026 preserved release; exact single-glyph headword entries. English glosses adapted only for source-reference typography under CC BY-SA 4.0; source-derived import, not independent linguistic certification.",
+        "source": "CC-CEDICT (MDBG), 24 November 2026 preserved release; exact single-glyph headword entries. English glosses adapted only for source-reference typography under CC BY-SA 4.0; source-derived import, not independent linguistic certification. Han Dian separately supplies the historical compound-bound hà reading.",
         "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%93%88",
-        "date": "2026-12-13",
+        "date": "2026-12-21",
         "approvedBy": "project-owner-requested dictionary-source augmentation"
       },
       "additionalInformation": {
@@ -26207,14 +26223,29 @@
                 "哈 哈 [ha3] /a Pekinese; a pug/(dialect) to scold/"
               ]
             }
+          ],
+          "hà": [
+            {
+              "sourceId": "pinyin-empty-character-review",
+              "kind": "browser-verified-summary",
+              "exampleGlyph": "哈",
+              "summary": "(historical compound reading, in 哈什蚂) a kind of frog, whose female body fat is used in traditional Chinese medicine",
+              "references": [
+                {
+                  "label": "Han Dian exact 哈 entry",
+                  "url": "https://www.zdic.net/hans/%E5%93%88"
+                }
+              ]
+            }
           ]
         }
       },
       "readings": {
         "hā": "abbr. for 哈薩克斯坦 / 哈萨克斯坦 (Hā sà kè sī tǎn), Kazakhstan; abbr. for 哈爾濱 / 哈尔滨 (Hā ěr bīn), Harbin; (interj.) ha!; (onom. for laughter); (slang) to be infatuated with; to adore; (bound form) husky (dog) (abbr. for 哈士奇 (hā shì qí))",
-        "hǎ": "a Pekinese; a pug; (dialect) to scold"
+        "hǎ": "a Pekinese; a pug; (dialect) to scold",
+        "hà": "(historical compound reading, in 哈什蚂) a kind of frog, whose female body fat is used in traditional Chinese medicine"
       },
-      "source": "CC-CEDICT (MDBG), 24 November 2026 preserved release; exact single-glyph headword entries. English glosses adapted only for source-reference typography under CC BY-SA 4.0; source-derived import, not independent linguistic certification."
+      "source": "CC-CEDICT (MDBG), 24 November 2026 preserved release; exact single-glyph headword entries. English glosses adapted only for source-reference typography under CC BY-SA 4.0; source-derived import, not independent linguistic certification. Han Dian separately supplies the historical compound-bound hà reading."
     },
     {
       "glyph": "哏",
@@ -144668,6 +144699,88 @@
         "gū": "(Taiwan reading) (chemistry) cobalt"
       },
       "source": "Original imported reading and meaning retained without independent re-verification. Additional pronunciations: pinned CC-CEDICT (MDBG), 24 November 2026 release; exact, sense-scoped pronunciation notices, adapted under CC BY-SA 4.0. Source-derived verification, not independent linguistic certification."
+    },
+    {
+      "glyph": "嚷",
+      "id": "Characters:嚷",
+      "recorded": [
+        "嚷",
+        "rǎng",
+        "shout, brawl, make uproar, cry",
+        "20 strokes · 口 radical",
+        "Common"
+      ],
+      "status": "distinct",
+      "note": "The imported rǎng gloss remains unchanged. Han Dian explicitly lists rāng under 嚷, restricted to 嚷嚷; the reading is not inferred from a word pronunciation. Raw rows, existing audio and historical text remain intact.",
+      "ccCedictEntries": [
+        "嚷 嚷 [rang3] /to shout/to bellow/to make a big deal of sth/to make a fuss about sth/"
+      ],
+      "references": [
+        {
+          "label": "Han Dian exact 嚷 entry",
+          "url": "https://www.zdic.net/hans/%E5%9A%B7"
+        }
+      ],
+      "readingEvidence": {
+        "rǎng": [
+          "pinyin-empty-character-review"
+        ],
+        "rāng": [
+          "pinyin-empty-character-review"
+        ]
+      },
+      "readingRevision": {
+        "glyph": "嚷",
+        "previous": "rǎng",
+        "reading": "rǎng / rāng",
+        "recordedRow": [
+          "嚷",
+          "rǎng",
+          "shout, brawl, make uproar, cry",
+          "20 strokes · 口 radical",
+          "Common"
+        ],
+        "readingAudio": {
+          "rāng": "cmn-syl-rang1"
+        },
+        "source": "Han Dian exact-character entry; compound-scoped rāng, original rǎng preserved.",
+        "sourceUrl": "https://www.zdic.net/hans/%E5%9A%B7",
+        "date": "2026-12-21",
+        "approvedBy": "project-owner-requested dictionary-source augmentation"
+      },
+      "additionalInformation": {
+        "batch": "empty-pinyin-character-examples",
+        "reviewMethod": "exact-character-entry-with-compound-scope",
+        "sourcesByReading": {
+          "rǎng": [
+            {
+              "sourceId": "pinyin-empty-character-review",
+              "kind": "retained-imported-reading",
+              "summary": "shout, brawl, make uproar, cry",
+              "verification": "original-import-retained-not-independently-reverified"
+            }
+          ],
+          "rāng": [
+            {
+              "sourceId": "pinyin-empty-character-review",
+              "kind": "browser-verified-summary",
+              "exampleGlyph": "嚷",
+              "summary": "(bound form, in 嚷嚷) to shout; to make a noise; to spread word of something",
+              "references": [
+                {
+                  "label": "Han Dian exact 嚷 entry",
+                  "url": "https://www.zdic.net/hans/%E5%9A%B7"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "readings": {
+        "rǎng": "shout, brawl, make uproar, cry",
+        "rāng": "(bound form, in 嚷嚷) to shout; to make a noise; to spread word of something"
+      },
+      "source": "Retained original Unihan rǎng gloss; Han Dian exact-character rāng entry with its compound restriction. The added English is an AI-assisted adaptation, not independent linguistic certification."
     }
   ]
 }

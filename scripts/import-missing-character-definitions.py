@@ -34,6 +34,13 @@ def build(root=ROOT):
     review_bytes = (root / INPUT / 'missing-definitions-review.json').read_bytes()
     review = json.loads(review_bytes)
     manifest = json.loads((root / INPUT / 'missing-definitions-sources.json').read_bytes())
+    expansion = root / 'importer/data/character-expansion/definitions'
+    if (expansion / 'review.json').exists():
+        additions = json.loads((expansion / 'review.json').read_bytes())
+        require(hashlib.sha256((expansion / 'manifest.json').read_bytes()).hexdigest() == additions['manifestSha256'],
+                'Expansion dictionary source manifest changed')
+        for glyph, item in additions['entries'].items():
+            require(review['entries'].get(glyph) == item, f'{glyph}: expansion supplement review changed')
     require(review['schemaVersion'] == manifest['schemaVersion'] == 1, 'Unknown review/source schema')
     rows = json.loads((root / 'public/data/characters.json').read_bytes())['characters']
     missing = {row[0]: row for row in rows if row[1].strip() and not row[2].strip()}
@@ -73,14 +80,16 @@ def build(root=ROOT):
             evidence = [sources[key] for key in selected]
             for excerpt in item['evidence']:
                 require(any(''.join(excerpt.split()) in text for text in evidence), f'{glyph}: unsupported evidence excerpt {excerpt}')
+            for reading in item.get('readingEvidence', []):
+                require(any(''.join(reading.split()) in text for text in evidence), f'{glyph}: unsupported pronunciation evidence {reading}')
             primary = selected[-1]
-            name = 'Taiwan MOE dictionary' if primary.endswith('-moe') else 'Dong Chinese dictionary' if primary.endswith('-dong') else 'Han Dian dictionary'
+            name = manifest['sources'][primary].get('name') or ('Taiwan MOE dictionary' if primary.endswith('-moe') else 'Dong Chinese dictionary' if primary.endswith('-dong') else 'Han Dian dictionary')
             meaning = item['meaning']
             records[glyph] = {'recordedRow': row, 'meaning': meaning,
                               'source': name + '; AI-assisted English adaptation, not independently certified.',
                               'sourceUrl': manifest['sources'][primary]['url'],
                               'note': item.get('note', 'Only the recorded Mandarin reading is covered; historical and compound scope is retained.'),
-                              'date': review['date']}
+                              'date': item.get('date', review['date'])}
             outcome = 'Source-bound English supplement' + ('; uncertainty retained' if glyph == '隡' else '')
         lines.append(f'| {glyph} | {row[1]} | {outcome} | {meaning} |')
     payload = {'schemaVersion': 1, 'reviewSha256': hashlib.sha256(review_bytes).hexdigest(), 'records': records}

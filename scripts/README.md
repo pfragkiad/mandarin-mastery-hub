@@ -1,5 +1,42 @@
 # Importers and font builders
 
+`python scripts/import-pinyin-coverage-characters.py --write` / `--check` imports
+the [20 exact Pinyin-gap characters](../importer/data/pinyin-character-coverage/README.md)
+through the shared source compiler while preserving all earlier tuples and batches.
+It reuses the chart's exact recorded syllable CDN pointers with attribution. Two
+existing-character reading supplements use the regular reading importer. Rebuild
+the coverage report with `node scripts/audit-pinyin-character-coverage.mjs --write`
+and verify it with `--check`; no word-internal neutral tone creates a character
+reading. Run `python scripts/import-pinyin-coverage-characters.test.py` for source
+guard and coexistence checks.
+
+`python scripts/import-pinyin-coverage-fonts.py --write` / `--check` maintains the
+exact additional rare-glyph ranges for the existing three character styles.
+Its optional `--source-font` rebuilds the tiny original-WenKai web subset from a
+checksum-pinned v1.530 TTF (fonttools/brotli required). Source CSS, cmap coverage,
+byte hashes and unchanged OFL license stay attached to the coverage import.
+
+`python scripts/import-missing-app-characters.py --write` / `--check` imports the
+[owner-frozen 571-character selection](../importer/data/character-expansion/README.md),
+preserving all base rows and independent source data. Source-bound definitions,
+per-reading meanings, script evidence and dictionary radical alternatives live in
+`catalog.characterAdditions`; exact shared syllable recordings may be attached,
+while source blanks/script/geometry stay preserved. The shared missing-definition
+importer adds separately sourced English for all 46 new blanks. Rebuild catalogue IDs,
+etymology/source-variant routing, Finder missing coverage and affected offline
+audits after import. Its own check verifies exact appended tuples and source hashes.
+
+`python scripts/audit-missing-characters.py --write` / `--check` generates the
+[missing-character usage inventory](../reports/missing-character-usage.md), CSV
+and checksum-bound JSON evidence. It compares exact single-character CC-CEDICT
+Han headwords with selectable catalogue IDs, then audits canonical app content,
+etymology source/routing/text and recorded breakdown tokens. It separates direct
+gaps from prose mentions and unused source coverage, and measures current
+catalogue payload sizes without modifying runtime data. First run
+`node scripts/export-catalog-ids.mjs --check` to verify the shared adapter's ID export.
+Its separate frequency-gap CSV includes exact corpus-ranked forms without a
+CC-CEDICT headword, preserving the three source ranks/counts independently.
+
 `node scripts/audit-meaning-presentation.mjs --write` / `--check` scans every
 library translation, all recorded readings, vocabulary meanings and stored
 example translations using the exact browser `meaning-presentation.ts` policy.

@@ -1,0 +1,1689 @@
+{
+  "schemaVersion": 1,
+  "method": "All selectable Characters, all scripts, shared rowSearchText exact recorded readings; no word splitting, script normalization or pronunciation inference.",
+  "inventorySha256": "f2a31598ce8bab4aaca11b4914a4214cb9741fef20d76c4f9ad457ba79ed8b00",
+  "summary": {
+    "characters": 10127,
+    "sounds": 1531,
+    "emptyBefore": 223,
+    "filled": 22,
+    "emptyNow": 201,
+    "emptyToned": 1,
+    "emptyNeutral": 200
+  },
+  "resolved": [
+    {
+      "id": "an2",
+      "base": "an",
+      "tone": 2,
+      "characters": [
+        {
+          "id": "Characters:䜙",
+          "glyph": "䜙",
+          "reading": "án"
+        }
+      ]
+    },
+    {
+      "id": "biao2",
+      "base": "biao",
+      "tone": 2,
+      "characters": [
+        {
+          "id": "Characters:嫑",
+          "glyph": "嫑",
+          "reading": "biáo"
+        }
+      ]
+    },
+    {
+      "id": "chai3",
+      "base": "chai",
+      "tone": 3,
+      "characters": [
+        {
+          "id": "Characters:茝",
+          "glyph": "茝",
+          "reading": "chǎi"
+        }
+      ]
+    },
+    {
+      "id": "chuai2",
+      "base": "chuai",
+      "tone": 2,
+      "characters": [
+        {
+          "id": "Characters:膗",
+          "glyph": "膗",
+          "reading": "chuái"
+        }
+      ]
+    },
+    {
+      "id": "chui4",
+      "base": "chui",
+      "tone": 4,
+      "characters": [
+        {
+          "id": "Characters:龡",
+          "glyph": "龡",
+          "reading": "chuì"
+        }
+      ]
+    },
+    {
+      "id": "eng1",
+      "base": "eng",
+      "tone": 1,
+      "characters": [
+        {
+          "id": "Characters:鞥",
+          "glyph": "鞥",
+          "reading": "ēng"
+        }
+      ]
+    },
+    {
+      "id": "fou2",
+      "base": "fou",
+      "tone": 2,
+      "characters": [
+        {
+          "id": "Characters:紑",
+          "glyph": "紑",
+          "reading": "fóu"
+        }
+      ]
+    },
+    {
+      "id": "ha4",
+      "base": "ha",
+      "tone": 4,
+      "characters": [
+        {
+          "id": "Characters:哈",
+          "glyph": "哈",
+          "reading": "hà"
+        }
+      ]
+    },
+    {
+      "id": "hou1",
+      "base": "hou",
+      "tone": 1,
+      "characters": [
+        {
+          "id": "Characters:齁",
+          "glyph": "齁",
+          "reading": "hōu"
+        }
+      ]
+    },
+    {
+      "id": "mang1",
+      "base": "mang",
+      "tone": 1,
+      "characters": [
+        {
+          "id": "Characters:牤",
+          "glyph": "牤",
+          "reading": "māng"
+        }
+      ]
+    },
+    {
+      "id": "nang4",
+      "base": "nang",
+      "tone": 4,
+      "characters": [
+        {
+          "id": "Characters:齉",
+          "glyph": "齉",
+          "reading": "nàng"
+        }
+      ]
+    },
+    {
+      "id": "nie2",
+      "base": "nie",
+      "tone": 2,
+      "characters": [
+        {
+          "id": "Characters:苶",
+          "glyph": "苶",
+          "reading": "nié"
+        }
+      ]
+    },
+    {
+      "id": "nuo3",
+      "base": "nuo",
+      "tone": 3,
+      "characters": [
+        {
+          "id": "Characters:㛂",
+          "glyph": "㛂",
+          "reading": "nuǒ"
+        }
+      ]
+    },
+    {
+      "id": "qia2",
+      "base": "qia",
+      "tone": 2,
+      "characters": [
+        {
+          "id": "Characters:拤",
+          "glyph": "拤",
+          "reading": "qiá"
+        }
+      ]
+    },
+    {
+      "id": "rang1",
+      "base": "rang",
+      "tone": 1,
+      "characters": [
+        {
+          "id": "Characters:嚷",
+          "glyph": "嚷",
+          "reading": "rāng"
+        }
+      ]
+    },
+    {
+      "id": "reng4",
+      "base": "reng",
+      "tone": 4,
+      "characters": [
+        {
+          "id": "Characters:芿",
+          "glyph": "芿",
+          "reading": "rèng"
+        }
+      ]
+    },
+    {
+      "id": "ruan2",
+      "base": "ruan",
+      "tone": 2,
+      "characters": [
+        {
+          "id": "Characters:堧",
+          "glyph": "堧",
+          "reading": "ruán"
+        }
+      ]
+    },
+    {
+      "id": "run2",
+      "base": "run",
+      "tone": 2,
+      "characters": [
+        {
+          "id": "Characters:犉",
+          "glyph": "犉",
+          "reading": "rún"
+        }
+      ]
+    },
+    {
+      "id": "ruo2",
+      "base": "ruo",
+      "tone": 2,
+      "characters": [
+        {
+          "id": "Characters:挼",
+          "glyph": "挼",
+          "reading": "ruó"
+        }
+      ]
+    },
+    {
+      "id": "teng1",
+      "base": "teng",
+      "tone": 1,
+      "characters": [
+        {
+          "id": "Characters:熥",
+          "glyph": "熥",
+          "reading": "tēng"
+        }
+      ]
+    },
+    {
+      "id": "xin3",
+      "base": "xin",
+      "tone": 3,
+      "characters": [
+        {
+          "id": "Characters:伈",
+          "glyph": "伈",
+          "reading": "xǐn"
+        }
+      ]
+    },
+    {
+      "id": "zui1",
+      "base": "zui",
+      "tone": 1,
+      "characters": [
+        {
+          "id": "Characters:厜",
+          "glyph": "厜",
+          "reading": "zuī"
+        }
+      ]
+    }
+  ],
+  "missing": [
+    {
+      "id": "ai5",
+      "base": "ai",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "bai5",
+      "base": "bai",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "ban5",
+      "base": "ban",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "bang5",
+      "base": "bang",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "bao5",
+      "base": "bao",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "bi5",
+      "base": "bi",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "bing5",
+      "base": "bing",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "bu5",
+      "base": "bu",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "cai5",
+      "base": "cai",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "ceng5",
+      "base": "ceng",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "cha5",
+      "base": "cha",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "chai5",
+      "base": "chai",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "chan5",
+      "base": "chan",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "chang5",
+      "base": "chang",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "chao5",
+      "base": "chao",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "che5",
+      "base": "che",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "chen5",
+      "base": "chen",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "cheng5",
+      "base": "cheng",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "chi5",
+      "base": "chi",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "chong5",
+      "base": "chong",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "chou5",
+      "base": "chou",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "chu5",
+      "base": "chu",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "chuo5",
+      "base": "chuo",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "cun5",
+      "base": "cun",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "cuo5",
+      "base": "cuo",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "dai5",
+      "base": "dai",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "dan5",
+      "base": "dan",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "dang5",
+      "base": "dang",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "dao5",
+      "base": "dao",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "dian5",
+      "base": "dian",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "die5",
+      "base": "die",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "ding5",
+      "base": "ding",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "dong5",
+      "base": "dong",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "dou5",
+      "base": "dou",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "du5",
+      "base": "du",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "duo5",
+      "base": "duo",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "fa5",
+      "base": "fa",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "fan5",
+      "base": "fan",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "fang5",
+      "base": "fang",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "fen5",
+      "base": "fen",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "feng5",
+      "base": "feng",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "fu5",
+      "base": "fu",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "ga5",
+      "base": "ga",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "gai5",
+      "base": "gai",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "gang2",
+      "base": "gang",
+      "tone": 2,
+      "characters": [],
+      "reason": "No exact character reading established in pinned CC-CEDICT/Unihan or supplementary dictionary research."
+    },
+    {
+      "id": "gang5",
+      "base": "gang",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "gao5",
+      "base": "gao",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "ge5",
+      "base": "ge",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "gong5",
+      "base": "gong",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "gu5",
+      "base": "gu",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "gua5",
+      "base": "gua",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "guai5",
+      "base": "guai",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "guang5",
+      "base": "guang",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "gui5",
+      "base": "gui",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "ha5",
+      "base": "ha",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "hai5",
+      "base": "hai",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "han5",
+      "base": "han",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "hao5",
+      "base": "hao",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "he5",
+      "base": "he",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "hou5",
+      "base": "hou",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "hu5",
+      "base": "hu",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "hua5",
+      "base": "hua",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "huan5",
+      "base": "huan",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "huang5",
+      "base": "huang",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "hui5",
+      "base": "hui",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "hun5",
+      "base": "hun",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "huo5",
+      "base": "huo",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "ji5",
+      "base": "ji",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "jia5",
+      "base": "jia",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "jian5",
+      "base": "jian",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "jiang5",
+      "base": "jiang",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "jiao5",
+      "base": "jiao",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "jing5",
+      "base": "jing",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "jiu5",
+      "base": "jiu",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "ju5",
+      "base": "ju",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "kai5",
+      "base": "kai",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "kan5",
+      "base": "kan",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "ke5",
+      "base": "ke",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "keng5",
+      "base": "keng",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "kou5",
+      "base": "kou",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "ku5",
+      "base": "ku",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "kuai5",
+      "base": "kuai",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "kuang5",
+      "base": "kuang",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "lan5",
+      "base": "lan",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "lang5",
+      "base": "lang",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "lao5",
+      "base": "lao",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "leng5",
+      "base": "leng",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "lian5",
+      "base": "lian",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "liang5",
+      "base": "liang",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "liao5",
+      "base": "liao",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "ling5",
+      "base": "ling",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "liu5",
+      "base": "liu",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "long5",
+      "base": "long",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "mai5",
+      "base": "mai",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "man5",
+      "base": "man",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "mang5",
+      "base": "mang",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "mao5",
+      "base": "mao",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "mei5",
+      "base": "mei",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "mian5",
+      "base": "mian",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "ming5",
+      "base": "ming",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "mu5",
+      "base": "mu",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "nai5",
+      "base": "nai",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "nan5",
+      "base": "nan",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "nang5",
+      "base": "nang",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "nao5",
+      "base": "nao",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "nei5",
+      "base": "nei",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "nen5",
+      "base": "nen",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "nian5",
+      "base": "nian",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "niang5",
+      "base": "niang",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "nie5",
+      "base": "nie",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "niu5",
+      "base": "niu",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "nong5",
+      "base": "nong",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "nü5",
+      "base": "nü",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "pa5",
+      "base": "pa",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "pai5",
+      "base": "pai",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "pang5",
+      "base": "pang",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "pao5",
+      "base": "pao",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "pen5",
+      "base": "pen",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "peng5",
+      "base": "peng",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "pi5",
+      "base": "pi",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "qi5",
+      "base": "qi",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "qian5",
+      "base": "qian",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "qiao5",
+      "base": "qiao",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "qie5",
+      "base": "qie",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "qin5",
+      "base": "qin",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "qing5",
+      "base": "qing",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "qiu5",
+      "base": "qiu",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "quan5",
+      "base": "quan",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "rang5",
+      "base": "rang",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "ren5",
+      "base": "ren",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "sa5",
+      "base": "sa",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "san5",
+      "base": "san",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "sang5",
+      "base": "sang",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "sao5",
+      "base": "sao",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "se5",
+      "base": "se",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "shan5",
+      "base": "shan",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "shao5",
+      "base": "shao",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "she5",
+      "base": "she",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "shen5",
+      "base": "shen",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "sheng5",
+      "base": "sheng",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "shou5",
+      "base": "shou",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "shu5",
+      "base": "shu",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "shui5",
+      "base": "shui",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "shuo5",
+      "base": "shuo",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "si5",
+      "base": "si",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "song5",
+      "base": "song",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "sou5",
+      "base": "sou",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "su5",
+      "base": "su",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "sui5",
+      "base": "sui",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "suo5",
+      "base": "suo",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "tan5",
+      "base": "tan",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "tang5",
+      "base": "tang",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "tao5",
+      "base": "tao",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "teng5",
+      "base": "teng",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "ti5",
+      "base": "ti",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "tiao5",
+      "base": "tiao",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "tie5",
+      "base": "tie",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "ting5",
+      "base": "ting",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "tong5",
+      "base": "tong",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "tu5",
+      "base": "tu",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "tun5",
+      "base": "tun",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "tuo5",
+      "base": "tuo",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "wai5",
+      "base": "wai",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "wang5",
+      "base": "wang",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "wei5",
+      "base": "wei",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "wo5",
+      "base": "wo",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "wu5",
+      "base": "wu",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "xi5",
+      "base": "xi",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "xia5",
+      "base": "xia",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "xian5",
+      "base": "xian",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "xiang5",
+      "base": "xiang",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "xie5",
+      "base": "xie",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "xin5",
+      "base": "xin",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "xing5",
+      "base": "xing",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "xiong5",
+      "base": "xiong",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "xun5",
+      "base": "xun",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "yan5",
+      "base": "yan",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "yang5",
+      "base": "yang",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "yao5",
+      "base": "yao",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "yi5",
+      "base": "yi",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "yin5",
+      "base": "yin",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "ying5",
+      "base": "ying",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "yong5",
+      "base": "yong",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "you5",
+      "base": "you",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "yu5",
+      "base": "yu",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "yue5",
+      "base": "yue",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "zai5",
+      "base": "zai",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "zan5",
+      "base": "zan",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "zao5",
+      "base": "zao",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "zhan5",
+      "base": "zhan",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "zhang5",
+      "base": "zhang",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "zheng5",
+      "base": "zheng",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "zhi5",
+      "base": "zhi",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "zhong5",
+      "base": "zhong",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "zhou5",
+      "base": "zhou",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "zhu5",
+      "base": "zhu",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "zhuan5",
+      "base": "zhuan",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "zhuang5",
+      "base": "zhuang",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "zhui5",
+      "base": "zhui",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "zui5",
+      "base": "zui",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    },
+    {
+      "id": "zuo5",
+      "base": "zuo",
+      "tone": 5,
+      "characters": [],
+      "reason": "No separately sourced character reading; contextual neutral word tones are not lexical evidence."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-21",
+  "captureMethod": "Browser-verified exact character entries, short attributed excerpts and reading-specific scope; English adaptations are AI-assisted, not independent linguistic certification. Not full-page snapshots; direct download timed out.",
+  "recorded": {
+    "嚷": [
+      "嚷",
+      "rǎng",
+      "shout, brawl, make uproar, cry",
+      "20 strokes · 口 radical",
+      "Common"
+    ]
+  },
+  "examples": [
+    {
+      "glyph": "哈",
+      "recorded": {
+        "Characters:哈": [
+          "哈",
+          "hā",
+          "sound of laughter",
+          "9 strokes · 口 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "hà": {
+          "summary": "(historical compound reading, in 哈什蚂) a kind of frog, whose female body fat is used in traditional Chinese medicine",
+          "references": [
+            {
+              "label": "Han Dian exact 哈 entry",
+              "url": "https://www.zdic.net/hans/%E5%93%88"
+            }
+          ]
+        }
+      },
+      "excerpts": [
+        "哈 hà",
+        "〔～什蚂〕蛙的一种，雌的腹内有脂肪状物质，中医用作补品。"
+      ]
+    },
+    {
+      "glyph": "嚷",
+      "recorded": {
+        "Characters:嚷": [
+          "嚷",
+          "rǎng",
+          "shout, brawl, make uproar, cry",
+          "20 strokes · 口 radical",
+          "Common"
+        ]
+      },
+      "readingsReviewed": {
+        "rāng": {
+          "summary": "(bound form, in 嚷嚷) to shout; to make a noise; to spread word of something",
+          "references": [
+            {
+              "label": "Han Dian exact 嚷 entry",
+              "url": "https://www.zdic.net/hans/%E5%9A%B7"
+            }
+          ]
+        }
+      },
+      "excerpts": [
+        "嚷 rāng",
+        "〔～～〕①叫嚷；吵闹",
+        "声张，传扬"
+      ]
+    }
+  ]
+}

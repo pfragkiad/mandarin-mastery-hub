@@ -14,3 +14,5 @@ hanzi-writer-data/upstream-README.md -text
 supplementary-outlines/*.json -text whitespace=cr-at-eol
 # The recorded family definitions are raw-byte inputs to the stroke-name sidecar.
 radical-families-source.json -text whitespace=cr-at-eol
+# Keep the compact sense handoff byte-identical to its checked generator output.
+translation-sense-leads.json -text

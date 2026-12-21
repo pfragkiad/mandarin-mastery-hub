@@ -67,11 +67,10 @@ describe('Header search across the library', () => {
     expect(hit?.kind !== 'Word' ? hit?.script : undefined).toBe('Traditional');
     expect(searchAll([], '獅', false)).toEqual([]);
   });
-  it('finds 为 and 為 by their source-only variant form 爲, keeping each record its own reading', () => {
+  it('finds the newly imported 爲 record by its own exact written form', () => {
     const glyphs = (includeTraditional: boolean) => searchAll([], '爲', includeTraditional, Infinity).flatMap(hit => hit.kind === 'Character' ? [hit.hanzi] : []);
-    // The variant is a written form only: no record of its own and no borrowed reading.
-    expect(glyphs(true).sort()).toEqual(['为', '為'].sort());
-    expect(glyphs(false)).toEqual(['为']);
+    expect(glyphs(true)).toContain('爲');
+    expect(glyphs(false)).not.toContain('爲');
   });
   it('finds words by their English meaning', () => {
     const hits = searchAll(words, 'hello');

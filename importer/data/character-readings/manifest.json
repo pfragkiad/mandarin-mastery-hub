@@ -254,9 +254,17 @@
       "format": "exact-source-notices-sense-scope-selections-and-preserved-prior-reviews",
       "acquired": "2026-12-13",
       "note": "CC-CEDICT notice selection and original review snapshots; not an independent primary dictionary. Current headword meanings are not indiscriminately assigned to every alternate reading."
+    },
+    "pinyin-empty-character-review": {
+      "path": "importer/data/pinyin-character-coverage/reading-review.json",
+      "url": "https://www.zdic.net/",
+      "sha256": "05b8796350d2b4423fb9fe8765334b89ec9d57861664854dd3558b25efa713a2",
+      "sourceBytes": 1930,
+      "acquired": "2026-12-21",
+      "captureMethod": "Browser-verified exact character entries, short attributed excerpts and reading-specific scope; English adaptations are AI-assisted, not independent linguistic certification. Not full-page snapshots; direct download timed out."
     }
   },
-  "reviewSha256": "61bd643bdee3b56cff41c1512ba3c32ba908fdacee8bfc337b2a216a5dee607f",
+  "reviewSha256": "fa105abc3710fb4463fc2249690dd23f105e47c633c6f23f8870bdd12c7385a5",
   "coverageReviewSha256": "b118f12a29a9e5c5f91c25e5f0b0c89439c62ccf259adfbed943f278313f3a86",
   "expansionBatchesSha256": "b3bf0c658cf4b89ca0695814e77a7aa22e5115f614c0f9d45e4ec5142989f556"
 }
