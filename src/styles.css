@@ -7843,7 +7843,9 @@ html:root .translation-qualifier .meaning-reading.pinyin { margin-inline-start: 
 
 /* Narrow List rows keep additional forms below the content. Wide rows promote the same
    unchanged full-size tiles to their own column, so form count never adds a tall strip. */
-html:root .record-row-grid .record-row-card > .record-row-forms { grid-column: 1 / -1; grid-row: 4; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; min-width: 0; margin-top: 12px; padding-bottom: 6px; }
+html:root .record-row-grid .record-row-card > .record-row-forms { grid-column: 1 / -1; grid-row: 4; display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: start; gap: 8px; min-width: 0; margin-top: 12px; padding-bottom: 6px; }
+/* Stack upright caption letters beside the tiles, without changing tile dimensions. */
+html:root .record-row-grid .record-row-forms > .example-card-meta { writing-mode: vertical-rl; text-orientation: upright; font-size: var(--small-card-pill-size); line-height: var(--small-card-pill-line); color: var(--muted-foreground); text-transform: uppercase; white-space: nowrap; }
 html:root .record-row-grid .record-row-forms-tiles { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: var(--grid-card-inner-gap); width: auto; max-width: 100%; min-width: 0; height: auto; padding: 0; background: transparent; cursor: pointer; }
 html:root .record-row-grid .record-row-forms-tiles:is(:hover, :focus-visible) { background: transparent; }
 
@@ -7869,11 +7871,9 @@ html:root .record-row-grid .record-row-forms-tiles:is(:hover, :focus-visible) { 
   html:root .record-row-grid .record-row-card.is-row-expanded > .record-row-toggle:not([data-inline='true']) { margin-left: 0; }
   html:root .record-row-grid .record-row-card > .record-row-senses { grid-column: 3 / 5; grid-template-columns: subgrid; }
   html:root .record-row-grid .record-row-card > .record-row-senses > li { grid-template-columns: subgrid; }
-  /* The caption occupies the existing 18px top clearance; all form tiles therefore align
-     with the primary tile and closed rows retain one common, compact content height. */
-  html:root .record-row-grid .record-row-card > .record-row-forms { position: relative; grid-column: 5; grid-row: 1 / 4; display: block; align-self: start; margin: 0; padding: 0; }
+  /* Caption and form tiles share the primary tile's top edge and compact row height. */
+  html:root .record-row-grid .record-row-card > .record-row-forms { grid-column: 5; grid-row: 1 / 4; align-self: start; margin: 0; padding: 0; }
   html:root .record-row-grid .record-row-card:not(.is-row-expanded) > .record-row-forms { grid-row: 1; }
-  html:root .record-row-grid .record-row-forms > .example-card-meta { position: absolute; left: 0; bottom: calc(100% + 2px); font-size: var(--small-card-pill-size); line-height: var(--small-card-pill-line); color: var(--muted-foreground); text-transform: uppercase; white-space: nowrap; }
   html:root .record-row-grid .record-row-forms-tiles { flex-wrap: nowrap; }
   html:root .record-row-grid .dictionary-example-list { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; }
   html:root .record-row-grid .dictionary-example-list > .dictionary-example:last-child:nth-child(odd) { grid-column: 1 / -1; }
