@@ -202,3 +202,12 @@ describe('split catalogue loading', () => {
     expect(store.catalog[section === 'character-meaning-normalizations' ? 'meaningNormalizations' : section].length).toBeGreaterThan(0);
   });
 });
+
+it('ignores pinyin capitalisation without moving secondary meanings to the primary reading', () => {
+  store.hydrateCatalog(readCatalog());
+  expect(store.isPrimaryReading('舍', 'Shě')).toBe(true);
+  expect(store.isPrimaryReading('舍', 'Shè')).toBe(false);
+  expect(store.readingMeaning('舍', 'Shè')).toBe(store.readingMeaning('舍', 'shè'));
+  expect(store.readingMeaning('舍', 'Shè')).toContain('residence');
+  expect(store.readingMeaning('舍', 'Shě')).not.toContain('residence');
+});

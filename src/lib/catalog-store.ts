@@ -1,3 +1,4 @@
+import { readingKey } from './reading-groups';
 // Unified reference catalogue, assembled lazily from the shared catalog.json and
 // separate glyph row files (see public/data/catalog.md). Reference data stays out of page bundles.
 // Rows are mutated in place so synchronous readers retain their array references.
@@ -169,7 +170,7 @@ export function primaryReading(glyph: string): string | undefined {
 /** Compare exact recorded tones (NFC accepts canonically equivalent tone marks). */
 export function isPrimaryReading(glyph: string, reading: string): boolean {
   const primary = primaryReading(glyph);
-  return primary !== undefined && primary.normalize('NFC') === reading.trim().normalize('NFC');
+  return primary !== undefined && readingKey(primary) === readingKey(reading);
 }
 // Cheap gate for single-reading cards: only these glyphs can have additional same-pinyin
 // Cantonese/classifier entries, so ordinary cards never run the full usage/count adapter.
@@ -315,7 +316,7 @@ export function groupReadingMeanings<T extends { reading: string; meaning: strin
 
 /** Meaning for one exact reading (e.g. 了 liǎo), or undefined when no reviewed split applies. */
 export function readingMeaning(glyph: string, reading: string): string | undefined {
-  return readingMeanings(glyph)?.find(item => item.reading === reading.normalize('NFC'))?.meaning;
+  return readingMeanings(glyph)?.find(item => readingKey(item.reading) === readingKey(reading))?.meaning;
 }
 
 export type ReadingPopupItem = { reading: string; meaning: string };

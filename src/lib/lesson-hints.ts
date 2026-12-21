@@ -1,3 +1,4 @@
+import { readingKey } from './reading-groups';
 import { catalog } from './catalog-store';
 import { libraryEntries, radicalVariantEntry, radicalVariantEntryFallback, radicalVariantFallback, savedGlyphDestination, type LibraryKind } from './character-library';
 import { glyphPresentation, glyphRadicalLinks } from './glyph-presentation';
@@ -46,8 +47,8 @@ const ORDER: LibraryKind[] = ['Characters', 'Components', 'Radicals'];
 const KINDS = new Set<LibraryKind>(ORDER);
 
 /** Presentation comparison only: capitals do not change pronunciation; tones do.
- * Preserve source spelling for display and never rewrite recorded readings. */
-export const hintReadingKey = (reading: string): string => reading.trim().normalize('NFC').toLowerCase();
+ * Group headings use lowercase; never rewrite recorded entries. */
+export const hintReadingKey = readingKey;
 
 /** Only a single-character entry may reuse the hero's exact displayed reading/audio.
  * Different tones, missing readings and longer words retain their own controls. */
@@ -76,7 +77,7 @@ export function groupHintReadings<T>(items: T[], readingFor: (item: T) => string
     const key = hintReadingKey(reading);
     const group = groups.get(key);
     if (group) group.items.push(item);
-    else groups.set(key, { reading, items: [item] });
+    else groups.set(key, { reading: key, items: [item] });
   }
   return Array.from(groups.values());
 }

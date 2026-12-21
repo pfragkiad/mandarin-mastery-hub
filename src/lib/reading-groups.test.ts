@@ -13,3 +13,17 @@ describe('same-pinyin translation groups', () => {
     expect(groups[1]?.items.map(item => item.meaning)).toEqual(['blend']);
   });
 });
+// Proper nouns remain independent records under the same lowercase pronunciation.
+describe('proper-name reading groups', () => {
+  it('keeps surname She and residence under shè, not shě, without rewriting either entry', () => {
+    const items = [
+      { reading: 'shě', meaning: 'to give up' },
+      { reading: 'Shè', meaning: 'surname She' },
+      { reading: 'shè', meaning: 'residence; house' },
+    ];
+    const groups = samePinyinGroups(items);
+    expect(groups.map(group => group.reading)).toEqual(['shě', 'shè']);
+    expect(groups[1]?.items).toEqual([items[1], items[2]]);
+    expect(items[1]?.reading).toBe('Shè');
+  });
+});

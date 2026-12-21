@@ -25,7 +25,7 @@ import { TonePairLink } from './tone-pair-link';
 import { MeaningText, withoutRepeatedMeaningReading } from './meaning-text';
 import { PairedReadings } from './paired-readings';
 import { pairedReadingRows } from '@/lib/meaning-pointers';
-import { catalog, primaryReadings } from '@/lib/catalog-store';
+import { catalog, characterAudioRequest, primaryReadings } from '@/lib/catalog-store';
 import { glyphDecomposition, libraryEntries } from '@/lib/character-library';
 import { radicalFamily } from '@/lib/radical-strokes';
 import { decompositionHasContent } from '@/lib/character-enrichment';
@@ -296,7 +296,7 @@ function HintCard({ glyph, word, radicals, currentReading, currentMeaning, onClo
   // Reuse the grid capsule without borrowing a different word's recording or tone link.
   const wordAudio = (entry: HintWord) => {
     const exact = items?.find(item => item.id === entry.search.word && item.hanzi === entry.hanzi && item.pinyin === entry.pinyin);
-    return <AudioControlGroup><ExamplePronunciation request={{ text: entry.hanzi, reading: entry.pinyin, audio: entry.audio ?? null }} label={entry.hanzi}/>{preferences.soundChartLinks !== false && (Array.from(entry.hanzi).length === 1 ? <SoundChartLink reading={entry.pinyin} from={entry.hanzi} variant="header"/> : exact ? <TonePairLink word={exact} variant="header"/> : null)}</AudioControlGroup>;
+    return <AudioControlGroup><ExamplePronunciation request={{ ...characterAudioRequest(entry.hanzi, entry.pinyin), audio: entry.audio ?? null }} label={entry.hanzi}/>{preferences.soundChartLinks !== false && (Array.from(entry.hanzi).length === 1 ? <SoundChartLink reading={entry.pinyin} from={entry.hanzi} variant="header"/> : exact ? <TonePairLink word={exact} variant="header"/> : null)}</AudioControlGroup>;
   };
   const glyphAudio = (spoken: string, reading: string) => <AudioControlGroup><GlyphReadingSpeaker spoken={spoken} reading={reading} variant="example"/>{preferences.soundChartLinks !== false && <SoundChartLink reading={reading} from={glyph} variant="header"/>}</AudioControlGroup>;
   const headInk = wordLeads && wordHanziInk ? wordHanziInk : hint?.ink ?? '';
@@ -366,7 +366,7 @@ function HintCard({ glyph, word, radicals, currentReading, currentMeaning, onClo
           <div className="lesson-hint-group-meaning">
             {showWordReading && entry.pinyin && <span className="lesson-hint-word-pronunciation lesson-hint-translation-reading"><span className="pinyin">{entry.pinyin}</span>{wordAudio(entry)}</span>}
             <span className="lesson-hint-primary-meaning"><MeaningText text={withoutRepeatedMeaningReading(hintWordLead(entry).lead, entry.pinyin)} qualifierPills="senses"/></span>
-            {hintWordLead(entry).more > 0 && <span className="lesson-hint-meaning-counts"><WordMeaningsBadge hanzi={entry.hanzi} pinyin={entry.pinyin} meaning={entry.meaning} more={hintWordLead(entry).more} speaker={<ExamplePronunciation request={{ text: entry.hanzi, reading: entry.pinyin, audio: entry.audio ?? null }} label={entry.hanzi}/>}/></span>}
+            {hintWordLead(entry).more > 0 && <span className="lesson-hint-meaning-counts"><WordMeaningsBadge hanzi={entry.hanzi} pinyin={entry.pinyin} meaning={entry.meaning} more={hintWordLead(entry).more} speaker={<ExamplePronunciation request={{ ...characterAudioRequest(entry.hanzi, entry.pinyin), audio: entry.audio ?? null }} label={entry.hanzi}/>}/></span>}
           </div>
           <DetailExampleReference className={`lesson-hint-word lesson-hint-role${current ? ' is-current' : ''}`}>
           {current

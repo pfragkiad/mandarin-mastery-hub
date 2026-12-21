@@ -111,14 +111,14 @@ describe('quick-card translation groups', () => {
     expect(groups).toHaveLength(1);
     expect(groups[0]?.rows).toEqual(rows);
   });
-  it('separates the character translation from matching component and radical translations', () => {
+  it('keeps the radical-owned translation separate from matching character and component meanings', () => {
     const rows = lessonGlyphHints('几', false);
     const groups = groupHintTranslations(rows);
     expect(groups).toHaveLength(2);
     expect(groups[0]?.meaning).toBe('how many; how much');
-    expect(groups[0]?.rows.map(row => row.kind)).toEqual(['Characters']);
+    expect(groups[0]?.rows.map(row => row.kind)).toEqual(['Characters', 'Components']);
     expect(groups[1]?.meaning).toBe('small table');
-    expect(groups[1]?.rows.map(row => row.kind)).toEqual(['Components', 'Radicals']);
+    expect(groups[1]?.rows.map(row => row.kind)).toEqual(['Radicals']);
   });
   it('does not normalize similar text or replace independently recorded readings and destinations', () => {
     const rows = lessonGlyphHints('几', false);
@@ -133,16 +133,16 @@ describe('quick-card translation groups', () => {
 
 // Owner mockup: reading containers add structure without merging translation cards.
 describe('quick-card pronunciation groups', () => {
-  it('groups capitalised readings together, preserving their first displayed spelling', () => {
+  it('groups capitalised readings together, using lowercase phonetic headings while preserving entry spelling', () => {
     const items = ['Hǎo', 'hǎo', 'hào'];
     expect(groupHintReadings(items, item => item)).toEqual([
-      { reading: 'Hǎo', items: ['Hǎo', 'hǎo'] }, { reading: 'hào', items: ['hào'] },
+      { reading: 'hǎo', items: ['Hǎo', 'hǎo'] }, { reading: 'hào', items: ['hào'] },
     ]);
   });
   it('retains 好莱坞’s genuinely different final tones', () => {
     const items = ['Hǎo lái wù', 'hǎo lái wù', 'hǎo lái wū'];
     expect(groupHintReadings(items, item => item)).toEqual([
-      { reading: 'Hǎo lái wù', items: items.slice(0, 2) }, { reading: 'hǎo lái wū', items: [items[2]] },
+      { reading: 'hǎo lái wù', items: items.slice(0, 2) }, { reading: 'hǎo lái wū', items: [items[2]] },
     ]);
   });
   it('places the word, character and component under hǎo while keeping hào separate', () => {
@@ -161,4 +161,16 @@ describe('quick-card pronunciation groups', () => {
     const items = ['hǎo', '', 'hào'];
     expect(groupHintReadings(items, item => item).map(group => group.reading)).toEqual(items);
   });
+});
+
+it('keeps distinct 舍 entries under lowercase shè regardless of surname-first order', () => {
+  const items = [
+    { id: 'surname', pinyin: 'Shè', meaning: 'surname She' },
+    { id: 'residence', pinyin: 'shè', meaning: 'residence; house' },
+    { id: 'give-up', pinyin: 'shě', meaning: 'to give up' },
+  ];
+  const groups = groupHintReadings(items, item => item.pinyin);
+  expect(groups.map(group => group.reading)).toEqual(['shè', 'shě']);
+  expect(groups[0]?.items).toEqual([items[0], items[1]]);
+  expect(items[0]?.pinyin).toBe('Shè');
 });

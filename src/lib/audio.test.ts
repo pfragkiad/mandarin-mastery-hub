@@ -1,3 +1,4 @@
+import { readCatalog } from '@/test/catalog-fixture';
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { audioCandidates, pickMandarinVoice, clampRate, SLOW_RATE, pronunciationRate, pronunciationAvailable, playPronunciation } from './audio';
@@ -141,4 +142,14 @@ describe('Three pronunciation speeds', () => {
     expect(pronunciationRate('slowest')).toBe(0.5);
     expect(pronunciationRate('slowest')).toBeLessThan(pronunciationRate(true));
   });
+});
+
+it('matches capitalised surname readings to the same-tone recording, never the primary tone', () => {
+  const she3 = { ...char, glyph: '舍', reading: 'shě' };
+  const she4 = { ...char, glyph: '舍', reading: 'shè', url: '/she4.mp3' };
+  expect(audioCandidates({ text: '舍', reading: 'Shè', characterAudio: [she3, she4] })[0]).toMatchObject({ attachment: she4 });
+  expect(audioCandidates({ text: '舍', reading: 'Shè', characterAudio: [she3] }).map(c => c.kind)).toEqual(['tts']);
+  expect(audioCandidates({ text: '舍', reading: 'Shè', alternativeAudio: [she4] })[0]).toMatchObject({ attachment: she4 });
+  hydrateCatalog(readCatalog());
+  expect(audioCandidates(characterAudioRequest('舍', 'Shè'))[0]).toMatchObject({ kind: 'recording', tier: 'character-reading', attachment: { reading: 'shè' } });
 });
