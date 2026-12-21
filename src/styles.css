@@ -8272,3 +8272,7 @@ html:root .is-draw-unavailable .card-action-label, html:root .hint-record-action
 html:root .word-card .word-card-bottom:has(> .card-open-action) { display: flex; flex-wrap: nowrap; align-items: center; }
 html:root .word-card .word-card-bottom:has(> .card-open-action) > .card-labelled-actions { width: auto; flex: 1 1 0; }
 html:root .word-card.word-card.has-side-rail > .word-card-bottom:has(> .card-open-action) { margin-right: 0; padding-right: 14px; }
+/* Ten or fewer library results: the paging rows (and the bottom divider) are blank but keep
+   their space, so the first card stays where it is. A reshuffle action stays usable. */
+html:root .catalog-pagination.is-short-result { visibility: hidden; }
+html:root .catalog-pagination.is-short-result .catalog-pagination-mobile-action { visibility: visible; }
