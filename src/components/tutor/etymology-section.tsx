@@ -3,7 +3,8 @@ import { Fragment, useEffect, useId, useState } from 'react';
 import { glyphRadicalLinks } from '@/lib/glyph-presentation';
 import { requestDetailTab } from '@/lib/detail-tab-memory';
 import { Link } from '@tanstack/react-router';
-import { ArrowRight, ChevronDown, History, TriangleAlert } from 'lucide-react';
+import { ArrowRight, ChevronDown, TriangleAlert } from 'lucide-react';
+import { EtymologyIcon } from './etymology-icon';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { Button } from '@/components/ui/button';
 import { CardSourceAction, CardSourceUnavailable, type CardSourceDestination } from './record-card-footer';
@@ -359,6 +360,6 @@ export function EtymologyIndicator({ recordId, hanzi, relatedRecords = [], desti
   // Still resolving a shard: keep the slot empty rather than promise an absence.
   if (!current || (pendingKey && related?.key !== pendingKey)) return null;
   const has = owns || (pendingKey ? related?.key === pendingKey && related.has : false);
-  if (has) return destination ? <CardSourceAction destination={destination} label={`Open etymology for ${hanzi}`}><History className="catalog-source-icon" aria-hidden="true"/></CardSourceAction> : <span title="Etymology notes available"><History className="catalog-source-icon" aria-label="Etymology notes available"/></span>;
-  return unavailableLabel ? <CardSourceUnavailable label={unavailableLabel} text="Etymology"><History className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable> : null;
+  if (has) return destination ? <CardSourceAction destination={destination} label={`Open etymology for ${hanzi}`}><EtymologyIcon className="catalog-source-icon" aria-hidden="true"/></CardSourceAction> : <span title="Etymology notes available"><EtymologyIcon className="catalog-source-icon" aria-label="Etymology notes available"/></span>;
+  return unavailableLabel ? <CardSourceUnavailable label={unavailableLabel} text="Etymology"><EtymologyIcon className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable> : null;
 }

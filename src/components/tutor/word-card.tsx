@@ -6,7 +6,8 @@ import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNod
 import { RecallHeadword, recallHeadwordComplete } from './practice-header';
 import { RecallRevealTarget, recallHeroNeedsReveal, requestRecallReveal } from './recall-reveal';
 import { IdiomForms } from './script-forms';
-import { GitBranch, History, Quote } from 'lucide-react';
+import { GitBranch, Quote } from 'lucide-react';
+import { EtymologyIcon } from './etymology-icon';
 import { Link, useSearch } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
 import { vocabularyKind, wordCollections, words as vocabularyWords, type Word } from '@/lib/mandarin';
@@ -405,7 +406,7 @@ export function WordCard({ word, rowList = false, list = false, initiallyOpen = 
       : <CardSourceUnavailable label={`No decomposition recorded for ${word.hanzi}`} text="Decomposition"><GitBranch className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable>}
     {rowEtymology[0]
       ? <EtymologyIndicator recordId={rowEtymology[0].recordId} hanzi={rowEtymology[0].glyph} relatedRecords={rowEtymology.slice(1)} destination={{ to: '/vocabulary', word: word.id, tab: vocabularyKind(word), card: 'etymology' }} unavailableLabel={`No etymology recorded for ${word.hanzi}`}/>
-      : <CardSourceUnavailable label={`No etymology recorded for ${word.hanzi}`} text="Etymology"><History className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable>}
+      : <CardSourceUnavailable label={`No etymology recorded for ${word.hanzi}`} text="Etymology"><EtymologyIcon className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable>}
   </>;
   const cardHeader = header !== undefined ? header : <div className="word-card-top"><span className="word-level-wrap" ref={rowRef}>{levelLabel && <span className={`word-level ${missingMetadataClass(levelLabel)}`}>{levelLabel}</span>}{phraseTopicLabel && <CardTopMeta lead={!levelLabel}><span className={`card-top-pos ${missingMetadataClass(phraseTopicLabel)}`}>{phraseTopicLabel}</span></CardTopMeta>}{headword && wordFrequencyStore.loaded && (rowList ? <><span className="row-ranks-all">{WORD_RANK_SOURCES.map((source, index) => <span key={source.id}>{index > 0 && " / "}<UsageLabel rank={wordRank(word, source.id)} source={source.id} subject={word.hanzi} note="All meanings and readings of this written word are counted together." compact/></span>)}</span>{/* A row with no room for both source ranks keeps the grid's single label. */}<span className="row-rank-single"><UsageLabel rank={wordRank(word, activeWordSource)} source={activeWordSource} subject={word.hanzi} rankings={WORD_RANK_SOURCES.map(source => ({ label: source.label, rank: wordRank(word, source.id) }))} note="All meanings and readings of this written word are counted together." compact/></span></> : <UsageLabel rank={wordRank(word, activeWordSource)} source={activeWordSource} subject={word.hanzi} rankings={WORD_RANK_SOURCES.map(source => ({ label: source.label, rank: wordRank(word, source.id) }))} note="All meanings and readings of this written word are counted together." compact/>)}<WordIdentityPills word={word}/>{vocabularyKind(word) === 'idiom' && idiomTopicLabel && <CardTopMeta><span className={`card-top-pos ${missingMetadataClass(idiomTopicLabel)}`}>{idiomTopicLabel}</span></CardTopMeta>}</span></div>;
   const rowTools = <RecordRowTools

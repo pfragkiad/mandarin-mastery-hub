@@ -1,3 +1,4 @@
+import { EtymologyIcon } from './etymology-icon';
 import { HintPill } from './click-hint';
 import { AudioPlaybackIcon } from './audio-playback-icon';
 import { practiceOrigin } from '@/lib/practice-return';
@@ -14,7 +15,7 @@ import { accuracyGrade, type AccuracyGrade } from '@/lib/accuracy-grade';
 import { componentInk, practiceStrokeGroups, strokeGroupAt, strokeGroupRuns, DEFAULT_GROUPING_SOURCE, type PracticeStrokeGroup } from '@/lib/practice-stroke-groups';
 import { decompositionHasContent, type CharacterEnrichment } from '@/lib/character-enrichment';
 import { Link, useNavigate } from '@tanstack/react-router';
-import { Check, ChevronLeft, ChevronRight, ChevronUp, ChevronDown, GitBranch, History, Lock, PenTool, Pin, Play, Pause, RotateCcw, Eye, MoveUpRight, Volume2, StepForward, TriangleAlert } from 'lucide-react';
+import { Check, ChevronLeft, ChevronRight, ChevronUp, ChevronDown, GitBranch, Lock, PenTool, Pin, Play, Pause, RotateCcw, Eye, MoveUpRight, Volume2, StepForward, TriangleAlert } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { PracticeModeTabs, PracticeRowActions } from './practice-mode-tabs';
@@ -531,7 +532,7 @@ function StrokeGuide({ inspection, side, etymology = null, cardKey, embedded = f
             {showDecomposition && decomposition.info}
           </span>}
           {hasEtymology && <span className="stroke-tab-item">
-            <button type="button" role="tab" id={tabId('etymology')} className="stroke-tab" aria-selected={showEtymology} aria-controls={showEtymology ? drawerId : undefined} disabled={locked} title={locked ? 'Locked until you finish or reveal' : 'Show the etymology notes'} onClick={() => choose(showEtymology ? '' : 'etymology')}>{locked ? <Lock size={13} aria-hidden="true"/> : <History size={13} aria-hidden="true"/>}Etymology</button>
+            <button type="button" role="tab" id={tabId('etymology')} className="stroke-tab" aria-selected={showEtymology} aria-controls={showEtymology ? drawerId : undefined} disabled={locked} title={locked ? 'Locked until you finish or reveal' : 'Show the etymology notes'} onClick={() => choose(showEtymology ? '' : 'etymology')}>{locked ? <Lock size={13} aria-hidden="true"/> : <EtymologyIcon size={13} aria-hidden="true"/>}Etymology</button>
           </span>}
         </div>
         {locked && !open && <span className="stroke-lock-note">Locked until you finish or reveal</span>}

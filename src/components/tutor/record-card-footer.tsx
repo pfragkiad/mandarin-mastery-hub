@@ -1,4 +1,5 @@
-import { TextQuote, ArrowUpRight, Bookmark, Check, ScanSearch, Settings2, GitBranch, History } from 'lucide-react';
+import { TextQuote, ArrowUpRight, Bookmark, Check, ScanSearch, Settings2, GitBranch } from 'lucide-react';
+import { EtymologyIcon } from './etymology-icon';
 import { Children, Fragment, isValidElement, useEffect, useRef, useState } from 'react';
 import { Popover, PopoverAnchor, PopoverContent } from '@/components/ui/popover';
 import { useWorkspace, type BookmarkRangeSelection } from './workspace';
@@ -374,7 +375,7 @@ export function HintRecordActions({ hanzi, destination, onNavigate, onCurrentAct
     { action: 'trace', label: 'Trace', Icon: PracticeIcon },
     { action: 'recall', label: 'Recall', Icon: ExpertPracticeIcon },
     { action: 'decomposition', label: 'Decomposition', Icon: GitBranch },
-    { action: 'etymology', label: 'Etymology', Icon: History },
+    { action: 'etymology', label: 'Etymology', Icon: EtymologyIcon },
   ] as const;
   return <div className="word-detail-actions hint-record-actions">
     {destination && actions.map(({ action, label, Icon }) => {
