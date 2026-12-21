@@ -5186,6 +5186,9 @@ html:root .lesson-hint-word > .lesson-hint-word-arrow svg { width: 17px; height:
 .lesson-hint-more-readings .more-readings-badge, .lesson-hint-word-meaning .more-readings-badge { pointer-events: auto; }
 /* "+N meanings" follows the translation inline on cards, level with the text. */
 .word-meaning .more-readings-badge, .glyph-usage-meaning .more-readings-badge, .lesson-hint-word-meaning .more-readings-badge, .decomposition-meaning .more-readings-badge { display: inline-flex; vertical-align: middle; margin-left: 7px; }
+/* Full grid cards use collapsible text spacing before meanings pills: inline
+   separation remains, but a new line begins at the translation's left edge. */
+html:root .word-card .word-meaning > .more-readings-badge { margin-left: 0; }
 /* The detail heading's "+N meanings" pill follows the translation on its own line. */
 .catalog-detail-info h2 .more-readings-badge { display: inline-flex; vertical-align: middle; margin-left: 7px; }
 .lesson-hint-word-pronunciation { display: inline-flex; align-items: center; flex-wrap: wrap; min-width: 0; }
