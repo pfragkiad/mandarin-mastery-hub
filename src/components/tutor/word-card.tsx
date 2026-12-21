@@ -1,6 +1,5 @@
 import { AudioPlaybackIcon } from './audio-playback-icon';
 import { AudioControlGroup } from './audio-control-group';
-import { isPlainCardDoubleClick } from './card-peek';
 import { MeaningText, MeaningHanziHidden } from './meaning-text';
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { RecallHeadword, recallHeadwordComplete } from './practice-header';
@@ -420,7 +419,7 @@ export function WordCard({ word, rowList = false, list = false, initiallyOpen = 
           {!hideInternetSearch && !isPhrase && preferences.cardExamplesLinks === true && <DetailWebAction hanzi={word.hanzi} internetSearch={externalExampleSources(word.hanzi)[0]}/>}
         </>}
       />;
-  return <><article data-entry-id={word.id} className={`word-card ${rowList ? `record-row-card small-grid-content${rowOpen ? ' is-row-expanded' : ''}` : ''} ${hasSideRail ? 'has-side-rail' : ''} ${wordStyleTop ? 'headword-card' : ''} ${comfortableWord ? 'comfortable-word-card' : ''} ${list ? 'word-list-item' : ''} ${ink ? `${ink} card-ink` : ''} ${open ? 'is-selected' : ''} ${revealed ? 'is-revealed' : ''}`} onDoubleClick={event => { if (onDetails && isPlainCardDoubleClick(preferences.cardReveal, event.target)) onDetails(); }}>
+  return <><article data-entry-id={word.id} className={`word-card ${rowList ? `record-row-card small-grid-content${rowOpen ? ' is-row-expanded' : ''}` : ''} ${hasSideRail ? 'has-side-rail' : ''} ${wordStyleTop ? 'headword-card' : ''} ${comfortableWord ? 'comfortable-word-card' : ''} ${list ? 'word-list-item' : ''} ${ink ? `${ink} card-ink` : ''} ${open ? 'is-selected' : ''} ${revealed ? 'is-revealed' : ''}`}>
     {/* Word cards: the top row shows the HSK/identity pills on the left;
         lesson/sentence indicators sit in the right side rail above the bookmark. */}
     <RecordRowHeading enabled={rowList} header={cardHeader} tools={rowList && hasSideRail ? rowTools : null}/>

@@ -98,7 +98,7 @@ import { CollectionFilter, collectionFilterLabel, parseCollectionIds, type Colle
 import { DEFAULT_COLLECTION_ID } from '@/lib/collections';
 import { cardRevealClass } from './card-reveal-toggle';
 import { HintChar, LessonHintsProvider, useLessonHints } from './lesson-hints';
-import { useCardPeek, isPlainCardDoubleClick } from './card-peek';
+import { useCardPeek } from './card-peek';
 import { libraryFilterOptions } from '@/lib/library-filter-options';
 import { RadicalForms } from './radical-forms';
 import { ScriptForms, RelatedWrittenForms, cardFormRecords } from './script-forms';
@@ -737,7 +737,7 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
           {kind === 'Characters' && preferences.cardExamplesLinks === true && <DetailWebAction hanzi={entry.hanzi} internetSearch={externalExampleSources(entry.hanzi)[0]}/>}
         </>}
       />;
-  return <article data-entry-id={entry.id} className={`word-card catalog-card ${rowList ? `record-row-card small-grid-content${rowOpen ? ' is-row-expanded' : ''}` : ''} ${hasSideRail ? 'has-side-rail' : ''} ${kind === 'Radicals' ? 'radical-family-card' : ''} ${kind === 'Strokes' ? 'stroke-card' : ''} ${displayedForms.length <= 2 ? 'few-forms' : ''} ${entry.script === 'Traditional' ? 'is-traditional' : ''} ${cardInk} ${selected ? 'is-selected' : ''} ${revealed ? 'is-revealed' : ''}`} onDoubleClick={event => { if (onDetails && isPlainCardDoubleClick(preferences.cardReveal, event.target)) onDetails(entry.id); }}>
+  return <article data-entry-id={entry.id} className={`word-card catalog-card ${rowList ? `record-row-card small-grid-content${rowOpen ? ' is-row-expanded' : ''}` : ''} ${hasSideRail ? 'has-side-rail' : ''} ${kind === 'Radicals' ? 'radical-family-card' : ''} ${kind === 'Strokes' ? 'stroke-card' : ''} ${displayedForms.length <= 2 ? 'few-forms' : ''} ${entry.script === 'Traditional' ? 'is-traditional' : ''} ${cardInk} ${selected ? 'is-selected' : ''} ${revealed ? 'is-revealed' : ''}`}>
     {/* The library tab already names the kind, so the top row carries no category word: it opens with
         rank · strokes, then pills (a gold "Variant" pill replaces the old COMPONENT VARIANT label).
         Stroke cards have no metadata or indicators, so they drop the top row entirely. */}
