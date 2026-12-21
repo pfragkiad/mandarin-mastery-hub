@@ -2236,18 +2236,15 @@ html:root .catalog-detail .catalog-facts > .sound-meaning-fact { flex: 0 1 auto;
 .catalog-detail .word-detail-actions { margin: 14px 0 20px; }
 .catalog-detail .catalog-facts { padding-top: 20px; }
 .detail-sheet { position: fixed; z-index: 50; top: 24px; left: 50%; transform: translateX(-50%); width: min(var(--detail-sheet-width, var(--detail-sheet-default-width)), calc(100% - 32px)); max-height: calc(100dvh - 48px); padding: 0; display: flex; flex-direction: column; border: 1px solid var(--border); background: var(--card); color: var(--foreground); box-shadow: var(--shadow-soft); border-radius: var(--form-radius); gap: 0; overflow: visible; }
-/* Reuse the writing-square grip's appearance; the window stays centred, so a
-   right-edge drag changes both sides equally. Sitting just outside the right
-   border keeps the grip clear of .detail-sheet-body's vertical scrollbar while
-   staying inside the sheet's 16px viewport margin. */
-:is(.detail-sheet, .global-search) .detail-sheet-resize { right: -14px; top: 50%; bottom: auto; transform: translateY(-50%); width: 14px; height: 48px; cursor: ew-resize; border: 0; box-shadow: none; background: transparent; color: var(--muted-foreground); }
-:is(.detail-sheet, .global-search) .detail-sheet-resize:hover, :is(.detail-sheet, .global-search) .detail-sheet-resize:focus-visible { transform: translateY(-50%); color: var(--primary); }
-:is(.detail-sheet, .global-search) .detail-sheet-resize svg { width: 12px; height: 20px; }
-/* Like the shared detail window, keep the grip outside the form so it never covers
-   the body's scrollbar. The popup reserves viewport room for this bordered control. */
-:is(.readings-popover, .lesson-hint-card) .detail-sheet-resize { right: -18px; top: 50%; bottom: auto; transform: translateY(-50%); width: 16px; height: 56px; cursor: ew-resize; }
-:is(.readings-popover, .lesson-hint-card) .detail-sheet-resize:hover, :is(.readings-popover, .lesson-hint-card) .detail-sheet-resize:focus-visible { transform: translateY(-50%); }
-:is(.readings-popover, .lesson-hint-card) .detail-sheet-resize svg { width: 12px; height: 20px; }
+/* One shared width grip for detail and readings forms: the same bordered 16×56
+   writing-square control and icon, vertically centred outside the body's scrollbar.
+   Only the offset differs: centred sheets have a 16px viewport margin, while anchored
+   popovers reserve 24px. Their existing centred/anchored drag behavior stays unchanged. */
+:is(.detail-sheet, .global-search, .readings-popover, .lesson-hint-card) .detail-sheet-resize { top: 50%; bottom: auto; transform: translateY(-50%); width: 16px; height: 56px; cursor: ew-resize; }
+:is(.detail-sheet, .global-search, .readings-popover, .lesson-hint-card) .detail-sheet-resize:hover, :is(.detail-sheet, .global-search, .readings-popover, .lesson-hint-card) .detail-sheet-resize:focus-visible { transform: translateY(-50%); }
+:is(.detail-sheet, .global-search, .readings-popover, .lesson-hint-card) .detail-sheet-resize svg { width: 12px; height: 20px; }
+:is(.detail-sheet, .global-search) .detail-sheet-resize { right: -14px; }
+:is(.readings-popover, .lesson-hint-card) .detail-sheet-resize { right: -18px; }
 .global-search .detail-sheet-resize-corner { right: 4px; bottom: 4px; width: 20px; height: 20px; cursor: nwse-resize; border: 0; box-shadow: none; background: transparent; color: var(--muted-foreground); }
 .global-search .detail-sheet-resize-corner:hover, .global-search .detail-sheet-resize-corner:focus-visible { transform: none; color: var(--primary); }
 .global-search .detail-sheet-resize-corner svg { width: 12px; height: 12px; }

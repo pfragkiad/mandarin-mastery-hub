@@ -1,6 +1,6 @@
 # Current request
 - [x] Strip classification-only Kangxi wording from primary/fallback meanings and the Unihan overview while retaining exact source metadata; 鸟 verified live and 49 focused tests pass.
-- [ ] Use one shared visual resize-handle design for readings and detail forms, preserving their different positioning and drag behavior.
+- [x] Use one bordered 16×56 visual resize handle for readings and detail forms, preserving positioning and drag behavior; identical live styles at 1639/1280px and 71 focused tests pass.
 - [x] Match hint resizing to the readings grip: 90px drag adds 90px, left edge stays fixed including width limit; four screen sizes and 53 tests pass.
 - [x] Restore 400px hint default with a viewport-limited maximum and shared width grip; drag, keyboard resize, reset, reopen and fixed hero/footer verified at four screen sizes; 52 shared tests pass, build OK.
 - [x] Keep hint hero/X and footer actions fixed outside scrolling readings; verified stationary controls and dismissal at four screen sizes, with 24 hint tests passing.
