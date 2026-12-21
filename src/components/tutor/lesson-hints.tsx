@@ -16,7 +16,7 @@ import { vocabularyKind, type Word } from '@/lib/mandarin';
 import { wordInk } from '@/lib/card-ink';
 import { useSentenceWords } from './use-sentence-words';
 import { useWorkspace } from './workspace';
-import { CharacterMeaningsBadge, GlyphReadingSpeaker, MoreReadingsBadge, MultiReadingSpeakers, WordMeaningsBadge, hasMoreBadge, hasReadingOptions } from './reading-speakers';
+import { CharacterMeaningsBadge, GlyphReadingSpeaker, MultiReadingSpeakers, WordMeaningsBadge, hasReadingOptions } from './reading-speakers';
 import { exactReadingLead, wordEntryLead } from '@/lib/vocabulary-meaning';
 import { ExamplePronunciation } from './example-pronunciation';
 import { AudioControlGroup } from './audio-control-group';
@@ -385,7 +385,6 @@ function HintCard({ glyph, word, radicals, currentReading, currentMeaning, onClo
         const firstRecord = first && !first.componentName ? libraryEntries(first.kind).find(entry => entry.id === first.id && entry.hanzi === first.glyph) : undefined;
         // Related-character reading pairs keep their exact sense/audio bindings in
         // the shared heading, rather than repeating them inside each role row.
-        const groupPrimary = first ? primaryReadings(first.spoken, first.pinyin) : null;
         const groupPairs = first && firstRecord ? pairedReadingRows(first.glyph, firstRecord.pinyin, firstRecord.meaning, first.kind !== 'Radicals') : null;
         return <section className="lesson-hint-translation-group" key={first?.id}>
         <div className="lesson-hint-group-meaning">
@@ -396,12 +395,11 @@ function HintCard({ glyph, word, radicals, currentReading, currentMeaning, onClo
             return <span key={row.id} className="lesson-hint-word-pronunciation lesson-hint-translation-reading"><span className="pinyin">{reading}</span>{glyphAudio(row.spoken, reading)}</span>;
           })}
           {groupPairs && first ? <PairedReadings rows={groupPairs} plain className="lesson-hint-paired" speaker={reading => glyphAudio(first.spoken, reading)}/> : <span className="lesson-hint-primary-meaning"><MeaningText text={group.meaning} qualifierPills="senses"/></span>}
-          {/* Counts belong to the shared translation, not its individual role links. */}
+          {/* Meaning counts belong to the translation; the hero owns the readings count. */}
           {!groupPairs && first && <span className="lesson-hint-meaning-counts">
             {currentMeaning && group.rows.some(row => row.kind === 'Characters') && <span className="word-hsk-id phrase-style-pill translation-qualifier secondary-meaning-pill">Secondary meaning</span>}
             {firstRecord && <CharacterMeaningsBadge glyph={first.glyph} reading={firstRecord.pinyin} meaning={firstRecord.meaning} kind={first.kind} specificReading={first.kind === 'Characters' ? selectedReading : undefined} currentMeaning={first.kind === 'Characters' ? currentMeaning : undefined} chartFrom={preferences.soundChartLinks !== false ? glyph : undefined}/>}
             {currentReading && group.rows.some(row => row.kind === 'Characters') && <span className="word-hsk-id phrase-style-pill translation-qualifier sound-secondary-pill">Secondary reading</span>}
-            {groupPrimary && (first.kind === 'Characters' ? groupPrimary.added > 0 : hasMoreBadge(first.spoken, first.pinyin)) && <MoreReadingsBadge currentReading={currentReading} currentMeaning={group.rows.some(row => row.kind === 'Characters') ? currentMeaning : undefined} count={groupPrimary.added} spoken={first.spoken} reading={first.pinyin} chartFrom={preferences.soundChartLinks !== false ? glyph : undefined}/>}
           </span>}
         </div>
         {group.rows.map(row => {
