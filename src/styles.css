@@ -5156,39 +5156,19 @@ html:root .lesson-hint-body > .hint-record-actions > :is(a, button) { width: 100
 .lesson-hint-facts { font-size: 12px; color: var(--muted-foreground); margin: 0; }
 .lesson-hint-word { position: relative; display: flex; flex-direction: column; align-items: stretch; gap: 2px; height: auto; padding: 10px 32px 10px 12px; border: 1px solid transparent; border-radius: var(--control-radius); background: var(--secondary); color: var(--foreground); cursor: pointer; text-align: left; text-decoration: none; transition: border-color .12s ease; }
 .lesson-hint-word:is(:hover, :focus-visible) { border-color: var(--glyph-hint-ink); outline: none; }
-/* Each small card is one navigation target: an invisible link laid under the whole card,
-   the same pattern as .word-strip-select and .tone-matrix-cell-trigger. The card's text sits
-   above that link and ignores pointer events, while the speaker beside the pinyin keeps its
-   own — so hearing a record never navigates, and clicking anywhere else still opens it. */
-.lesson-hint-word-target { position: absolute; inset: 0; z-index: 0; border-radius: inherit; }
-/* The row for the record the detail window already shows (lesson-hints.tsx): it carries no
-   navigation target at all, so it is disabled — no hover feedback, no destination arrow and a
-   muted reading/translation, while the green "Current" pill in its label row stays at full
-   strength. The recorded identity colour and the reading's own speaker remain (hearing the card
-   you are on is not navigation), and the card keeps its exact box, so every row in the popup
-   still has the same height. */
+/* Quick-card text is inert. Only the circled chevron navigates, preventing a
+   dismissed readings popup from exposing a card-wide navigation target below it. */
 .lesson-hint-word.is-current { cursor: default; border-color: var(--primary); box-shadow: inset 0 0 0 1px var(--primary); }
-/* The disabled row's only action is hiding the popup, so the UA button chrome (fill, border,
-   padding, centred text) is stripped and the card looks exactly like its linked siblings. */
-button.lesson-hint-word-target { appearance: none; background: none; border: 0; margin: 0; padding: 0; font: inherit; color: inherit; text-align: left; cursor: default; }
 .lesson-hint-word.is-current:is(:hover, :focus-visible) { border-color: var(--primary); }
 .lesson-hint-word.is-current :is(.lesson-hint-word-label > span:first-child, .lesson-hint-word-hanzi, .lesson-hint-word-meaning, .pinyin) { opacity: .55; }
-.lesson-hint-word > :not(.lesson-hint-word-target) { position: relative; z-index: 1; pointer-events: none; }
-.lesson-hint-word .example-listen { pointer-events: auto; }
+.lesson-hint-word > :not(.lesson-hint-word-target) { position: relative; z-index: 1; }
 .lesson-hint-word:not(.is-current):has(.lesson-hint-word-target:focus-visible) { border-color: var(--glyph-hint-ink); outline: none; }
-/* Each small card marks where it goes with the shared detail arrow (.detail-arrow-link),
-   centred on the card's right edge, matching the detail sheets' small grid cards,
-   instead of beside the reading's speaker.
-   It is decoration only: the whole card is one link (.lesson-hint-word-target), so the mark
-   never takes pointer events and the card keeps a single accessible name. The card's own
-   right padding (above) keeps a long reading or translation clear of it.
-   These rules sit after `.lesson-hint-word > :not(.lesson-hint-word-target)` (same
-   specificity) so the arrow's absolute placement wins over that rule's `position: relative`. */
-.lesson-hint-word > .lesson-hint-word-arrow { position: absolute; top: 50%; transform: translateY(-50%); opacity: .5; }
-.lesson-hint-word:is(:hover, :focus-visible) > .lesson-hint-word-arrow, .lesson-hint-word:has(.lesson-hint-word-target:focus-visible) > .lesson-hint-word-arrow { opacity: 1; }
-html:root .lesson-hint-word { padding-right: 38px; }
-html:root .lesson-hint-word > .lesson-hint-word-arrow { right: 8px; width: 26px; height: 26px; }
-html:root .lesson-hint-word > .lesson-hint-word-arrow svg { width: 16px; height: 16px; }
+html:root .lesson-hint-word { cursor: default; padding-right: 68px; min-height: 68px; }
+html:root .lesson-hint-word > .lesson-hint-word-arrow {
+  position: absolute; right: var(--small-card-edge-gap); top: 50%; transform: translateY(-50%);
+  width: 44px; height: 44px; border: 1px solid var(--border); border-radius: 50%; z-index: 2;
+}
+html:root .lesson-hint-word > .lesson-hint-word-arrow svg { width: 17px; height: 17px; }
 .lesson-hint-word-label { display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: var(--hint-text-size); line-height: 16px; color: var(--muted-foreground); }
 /* Plain context/rank labels and bordered pills share one vertical centre and
    font size; plain items use an 18px box and only actual pills get pill padding. */

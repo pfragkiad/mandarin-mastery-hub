@@ -1,8 +1,7 @@
 // A quick card opened on a detail card offers a row for the very record already on screen
 // (要's own "As a character" row while 要's card is open). That row must be disabled: no
-// navigation, no destination arrow, a green "Current" marker saying why — and clicking it only
-// hides the hint form, never opening a copy of the card that is already open (owner rule
-// 2026-12-05). Every other row keeps its exact link and arrow, and no Back step is recorded for
+// navigation, no destination arrow, and a green "Current" marker saying why. Clicking
+// its text leaves the hint open; Close and footer actions stay explicit controls. Every other row keeps its exact link and arrow, and no Back step is recorded for
 // a row that cannot navigate.
 //
 // The destination comparison is by exact URL identity only — the Characters record ID, the
@@ -59,8 +58,7 @@ function rowByLabel(card: HTMLElement, label: string) {
     .find(row => row.querySelector('.lesson-hint-word-label > span:first-child')?.textContent === label);
 }
 
-/** The row for the record already open: disabled, marked "Current", and clicking it only
- *  hides the popup instead of navigating. */
+/** The row for the record already open is inert and marked "Current". */
 function expectDisabledCurrentRow(row: HTMLElement | undefined, name: string) {
   if (!row) throw new Error(`Missing the "${name}" row`);
   expect(row.classList.contains('is-current')).toBe(true);
@@ -70,13 +68,12 @@ function expectDisabledCurrentRow(row: HTMLElement | undefined, name: string) {
   expect(marker?.textContent).toBe('Current');
 }
 
-/** Clicking the disabled row hides the popup, changes no URL and records no Back step. */
-function expectClickHidesForm(row: HTMLElement, hanzi: string) {
-  const close = row.querySelector<HTMLButtonElement>('button.lesson-hint-word-target');
-  expect(close?.getAttribute('aria-label')).toBe(`Close the quick card — ${hanzi} is already open`);
+/** Current rows are inert too; only the explicit Close button dismisses the hint. */
+function expectClickKeepsForm(row: HTMLElement, hanzi: string) {
+  expect(row.querySelector('button.lesson-hint-word-target')).toBeNull();
   const before = window.location.href;
-  fireEvent.click(close!);
-  expect(screen.queryByRole('dialog', { name: `Quick card for ${hanzi}` })).not.toBeInTheDocument();
+  fireEvent.click(row);
+  expect(document.querySelector('.lesson-hint-card')).toBeInTheDocument();
   expect(window.location.href).toBe(before);
   expect(detailTrail.get()).toEqual([]);
 }
@@ -128,7 +125,7 @@ describe('quick-card rows for the record already open', () => {
     expect(card.querySelector('[aria-label^="Recall "]')).not.toBeNull();
     expect(card.querySelector('.detail-internet-action')).toBeNull();
     if (!row) throw new Error('Missing character row');
-    expectClickHidesForm(row, '今');
+    expectClickKeepsForm(row, '今');
   });
 
   it('keeps every other row linked, arrowed and unmarked from the same detail card', () => {
@@ -141,6 +138,12 @@ describe('quick-card rows for the record already open', () => {
     expect(row.querySelector('.lesson-hint-pill.is-current')).toBeNull();
     expect(row.querySelector('.lesson-hint-word-arrow')).not.toBeNull();
     const link = row.querySelector<HTMLAnchorElement>('a.lesson-hint-word-target');
+    expect(link?.classList.contains('lesson-hint-word-arrow')).toBe(true);
+    expect(link?.querySelector('svg')).not.toBeNull();
+    fireEvent.click(row.querySelector('.lesson-hint-word-label')!);
+    expect(detailTrail.get()).toEqual([]);
+    fireEvent.click(link!);
+    expect(detailTrail.get().length).toBeGreaterThan(0);
     expect(link?.getAttribute('data-to')).toBe('/vocabulary');
     expect(link?.getAttribute('data-search')).toContain('jintian');
   });
@@ -156,7 +159,7 @@ describe('quick-card rows for the record already open', () => {
     expect(card.querySelector('.detail-internet-action')).toBeNull();
     // The row names the record it stands for: the word 今天, not the clicked character.
     if (!row) throw new Error('Missing word row');
-    expectClickHidesForm(row, '今天');
+    expectClickKeepsForm(row, '今天');
   });
 
   it('marks the selected Character, not the original word host, and replaces its Written rank with Current', () => {

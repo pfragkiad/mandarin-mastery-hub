@@ -185,14 +185,6 @@ export function HintGlyphs({ text, focusable = true, wordHanzi }: { text: string
   return <>{out}</>;
 }
 
-/** The full-area target of a quick-card row whose record is the card already open. The row
- *  never navigates to a copy of itself, so this button only hides the popup (owner rule
- *  2026-12-05: the card is disabled and marked "Current", and clicking it closes the form). */
-function HintCloseTarget({ name, onClose }: { name: string; onClose: () => void }) {
-  const label = `Close the quick card — ${name} is already open`;
-  return <button type="button" className="lesson-hint-word-target" title={label} aria-label={label} onClick={onClose}/>;
-}
-
 /** The green marker on a quick-card row for the record the detail window already shows.
  *  It reuses the popup's own pill shape (.lesson-hint-pill, the same one the Traditional and
  *  Radical #N pills wear) in the app's character green (--primary), so "Current" never reads
@@ -207,12 +199,9 @@ function CurrentMarker() {
  *  all three of its cards. A row that points at the card the popup sits on (the same
  *  word or glyph record in the URL) is disabled and marked "Current" instead of linking
  *  to a copy of the card that is already open.
- *  Small cards are one navigation target each (an invisible link under the whole card,
- *  styles.css .lesson-hint-word-target) and carry the reading's own speaker beside the
- *  pinyin, so hearing a record never navigates. The card's own destination is marked by
- *  the shared detail arrow centred on its right edge (styles.css .lesson-hint-word-arrow),
- *  never beside the speaker: the arrow is decoration under the card link, so the speaker
- *  stays the only control inside the card.
+ *  Only the circled chevron navigates; row text is inert so dismissing a readings
+ *  popup above it cannot accidentally open another record. Audio and footer actions
+ *  remain independent controls. Current rows have no navigation or dismissal target.
  *  Glyph roles with identical displayed translations share one heading; their slim rows
  *  keep independent destinations, ranks and any differing readings. Word cards stay separate. The heading never repeats a translation (owner rule 2026-11-30): the cards
  *  below are the only place a meaning appears, so the head carries the reading, pills and
@@ -361,10 +350,9 @@ function HintCard({ glyph, word, radicals, currentReading, currentMeaning, onClo
           </div>
           <DetailExampleReference className={`lesson-hint-word lesson-hint-role${current ? ' is-current' : ''}`}>
           {current
-            ? <HintCloseTarget name={entry.hanzi} onClose={onClose}/>
-            : <Link to="/vocabulary" search={entry.search} className="lesson-hint-word-target" title={openDetailsHint(entry.hanzi, entry.search.tab)} aria-label={openDetailsHint(entry.hanzi, entry.search.tab)} onClick={rememberReturn}/>}
+            ? null
+            : <Link to="/vocabulary" search={entry.search} className="lesson-hint-word-target lesson-hint-word-arrow detail-arrow-link" title={openDetailsHint(entry.hanzi, entry.search.tab)} aria-label={openDetailsHint(entry.hanzi, entry.search.tab)} onClick={rememberReturn}><ChevronRight aria-hidden="true"/></Link>}
           <span className="lesson-hint-word-label"><span>As a word</span>{entry.hsk && <span className="word-hsk-id hsk-level-pill" title={entry.hsk.title}>{entry.hsk.label}</span>}{current && <CurrentMarker/>}</span>
-          {!current && <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ChevronRight/></span>}
           <span className="lesson-hint-word-row">
             {showWordHanzi && <span lang="zh-CN" className={`lesson-hint-word-hanzi ${entryInk}`.trim()}>{entry.hanzi}</span>}
             <span className="lesson-hint-word-facts">
@@ -408,22 +396,18 @@ function HintCard({ glyph, word, radicals, currentReading, currentMeaning, onClo
           : row.componentName ? <span className="pinyin">Name · {row.componentName}</span> : null;
         // A character whose senses belong to different related characters (发 → 發 / 髮) pairs
         // each reading with its own sense. Validated against the exact library record, never
-        // against the display-joined hint text; "→ 髮" stays unlinked (the row is one link).
+        // against the display-joined hint text; "→ 髮" stays unlinked.
         const record = row.componentName ? undefined : libraryEntries(row.kind).find(entry => entry.id === row.id && entry.hanzi === row.glyph);
         const paired = record ? pairedReadingRows(row.glyph, record.pinyin, record.meaning, row.kind !== 'Radicals') : null;
         const rowLabel = openDetailsHint(row.glyph, row.kind);
         const current = glyphIsCurrent(row);
         return <DetailExampleReference key={row.id} className={`lesson-hint-word lesson-hint-role${current ? ' is-current' : ''}`}>
-          {/* One invisible link under the whole card keeps the card a single navigation target,
-              so the speaker beside the pinyin is a sibling control, never a nested one. The row
-              for the card already open never navigates: disabled, marked "Current", no arrow,
-              and clicking it only hides the popup. */}
+          {/* Only the circle opens this exact record; its label and audio stay independent. */}
           {current
-            ? <HintCloseTarget name={row.glyph} onClose={onClose}/>
-            : <Link to="/characters" search={row.search} className="lesson-hint-word-target" title={rowLabel} aria-label={rowLabel} onClick={rememberReturn}/>}
+            ? null
+            : <Link to="/characters" search={row.search} className="lesson-hint-word-target lesson-hint-word-arrow detail-arrow-link" title={rowLabel} aria-label={rowLabel} onClick={rememberReturn}><ChevronRight aria-hidden="true"/></Link>}
           <span className="lesson-hint-word-label"><span>{kindLabel(row.kind, row.search.variant)}</span>{!current && row.rank != null && <UsageLabel rank={row.rank} kind={row.kind} source={kindRankSource(row.kind, hintRankSource)} glyph={row.glyph} includeTraditional={preferences.includeTraditional} compact/>}{current && <CurrentMarker/>}</span>
           {/* Same centred navigation mark as the other small reference cards. */}
-          {!current && <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ChevronRight/></span>}
           <span className="lesson-hint-word-row">
             <span className="lesson-hint-word-facts">
               {!paired && <>
@@ -498,18 +482,11 @@ function HintCard({ glyph, word, radicals, currentReading, currentMeaning, onClo
           </div>
         </div>
         <DetailExampleReference className={`lesson-hint-word lesson-hint-role${wordIsCurrent(word) ? ' is-current' : ''}`}>
-        {/* The card's own navigation sits under the whole card, so the word's speaker is a
-            sibling control above it (styles.css .lesson-hint-word-target): listening to the
-            containing word never opens the Vocabulary card, and clicking anywhere else still
-            does. The row for the card that is already open never navigates: it is disabled,
-            marked "Current", and clicking it only hides the popup. */}
+        {/* A containing word also opens only through its circled chevron. */}
         {wordIsCurrent(word)
-          ? <HintCloseTarget name={word.hanzi} onClose={onClose}/>
-          : <Link to="/vocabulary" search={word.search} className="lesson-hint-word-target" title={openDetailsHint(word.hanzi, word.search.tab)} aria-label={openDetailsHint(word.hanzi, word.search.tab)} onClick={rememberReturn}/>}
+          ? null
+          : <Link to="/vocabulary" search={word.search} className="lesson-hint-word-target lesson-hint-word-arrow detail-arrow-link" title={openDetailsHint(word.hanzi, word.search.tab)} aria-label={openDetailsHint(word.hanzi, word.search.tab)} onClick={rememberReturn}><ChevronRight aria-hidden="true"/></Link>}
         <span className="lesson-hint-word-label"><span>In the word</span>{word.hsk && <span className="word-hsk-id hsk-level-pill" title={word.hsk.title}>{word.hsk.label}</span>}{wordIsCurrent(word) && <CurrentMarker/>}</span>
-        {/* The card-wide link keeps this centred navigation mark decorative only; a disabled
-            row has no destination, so it shows no arrow. */}
-        {!wordIsCurrent(word) && <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ChevronRight/></span>}
       </DetailExampleReference></section>;
       })()}
       {groupByReading ? groupedCards.map(bucket => {

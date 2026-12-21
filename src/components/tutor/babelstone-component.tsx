@@ -41,9 +41,8 @@ function BabelStoneHintCard({ token, definition, glyph, relationshipQuery, onClo
     </div>
     <div className="lesson-hint-records">
       <DetailExampleReference className="lesson-hint-word">
-        <Link to="/characters" search={{ tab: 'Components', view: 'graphical', id: babelStoneId(id) }} resetScroll={false} className="lesson-hint-word-target" title={label} aria-label={label}/>
+        <Link to="/characters" search={{ tab: 'Components', view: 'graphical', id: babelStoneId(id) }} resetScroll={false} className="lesson-hint-word-target lesson-hint-word-arrow detail-arrow-link" title={label} aria-label={label}><ChevronRight aria-hidden="true"/></Link>
         <span className="lesson-hint-word-label">As a graphical component</span>
-        <span className="lesson-hint-word-arrow detail-arrow-link" aria-hidden="true"><ChevronRight/></span>
         <span className="lesson-hint-word-row">
           <span className="lesson-hint-word-hanzi"><span className={glyph ? 'babelstone-pua-glyph' : 'babelstone-component-id'}>{glyph ?? token}</span></span>
           <span className="lesson-hint-word-facts"><span className="lesson-hint-word-meaning">{babelStoneDescriptionText(definition?.description ?? null)}</span></span>
