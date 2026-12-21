@@ -8278,3 +8278,6 @@ html:root .word-card.word-card.has-side-rail > .word-card-bottom:has(> .card-ope
    their space, so the first card stays where it is. A reshuffle action stays usable. */
 html:root .catalog-pagination.is-short-result { visibility: hidden; }
 html:root .catalog-pagination.is-short-result .catalog-pagination-mobile-action { visibility: visible; }
+
+/* A floating form keeps wheel/touch scrolling to itself at its ends, never the form behind. */
+:is(.lesson-hint-scroll, .readings-form-body) { overscroll-behavior: contain; }

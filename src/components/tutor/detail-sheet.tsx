@@ -1,3 +1,4 @@
+import type { KeyboardEvent as ReactKeyboardEvent } from 'react';
 import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, type ReactNode } from 'react';
 import { ArrowLeft, ArrowRight, ChevronDown, LayoutGrid } from 'lucide-react';
 import { CloseButton } from '@/components/ui/close-button';
@@ -485,4 +486,27 @@ export function DetailSheet({ open, title, label, position = -1, total = 0, neig
       <DetailSheetResizeHandle resize={resize}/>
     </DialogPrimitive.Content></DialogPortal>
   </Dialog>;
+}
+
+/** Keeps scrolling keys inside a floating form (hint, readings) that sits above another
+ * scrollable form. Input: the CSS selector of the form's own scroll area. Arrow, Page,
+ * Home/End and Space keys move that area and never reach the form behind; editing
+ * widgets and the resize slider keep their own keys. */
+export function floatingFormScrollKeys(scrollSelector: string) {
+  return (event: ReactKeyboardEvent<HTMLElement>) => {
+    if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey) return;
+    const target = event.target as HTMLElement;
+    if (target.closest('input, textarea, select, [contenteditable="true"], [role="slider"]')) return;
+    const scroller = event.currentTarget.querySelector<HTMLElement>(scrollSelector);
+    if (!scroller) return;
+    const page = Math.max(40, scroller.clientHeight - 40);
+    const steps: Record<string, number> = { ArrowDown: 40, ArrowUp: -40, PageDown: page, PageUp: -page, Home: -scroller.scrollHeight, End: scroller.scrollHeight };
+    // Space activates a focused button or link; it pages only from inert content.
+    if (event.key === ' ' && !target.closest('button, a, [role="button"]')) steps[' '] = event.shiftKey ? -page : page;
+    const step = steps[event.key];
+    if (step === undefined) return;
+    event.preventDefault();
+    event.stopPropagation();
+    scroller.scrollBy({ top: step });
+  };
 }

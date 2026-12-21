@@ -8,7 +8,7 @@ import { stableContext } from '@/lib/stable-context';
 import { Link, useLocation, useNavigate } from '@tanstack/react-router';
 import { ChevronRight } from 'lucide-react';
 import { CloseButton } from '@/components/ui/close-button';
-import { DetailSheetResizeHandle, useDetailSheetResize, usePopoverLeftPin } from './detail-sheet';
+import { DetailSheetResizeHandle, floatingFormScrollKeys, useDetailSheetResize, usePopoverLeftPin } from './detail-sheet';
 import { Popover, PopoverAnchor, PopoverContent } from '@/components/ui/popover';
 import { detailTrail, historyEntry, rememberSoundDetail } from '@/lib/detail-trail';
 import { hintReadingKey, groupHintReadings, groupHintTranslations, hintReadingMatchesHero, lessonGlyphHint, lessonGlyphHintById, lessonGlyphHints, type LessonGlyphHint } from '@/lib/lesson-hints';
@@ -90,7 +90,7 @@ function ResizableHintContent({ children, anchor, ...props }: ComponentPropsWith
   const resize = useDetailSheetResize('tutor-hint-width', undefined, true, { anchored: true, keepLeftEdge: true, onBegin: leftPin.begin });
   // Another character reuses this mounted form: it is positioned afresh at its own anchor.
   useEffect(() => { leftPin.release(); }, [anchor]);
-  return <PopoverContent {...props} {...leftPin.props} ref={node => { sheetRef.current = node; resize.sheet.current = node; }} style={resize.style}>
+  return <PopoverContent {...props} {...leftPin.props} onKeyDown={floatingFormScrollKeys('.lesson-hint-scroll')} ref={node => { sheetRef.current = node; resize.sheet.current = node; }} style={resize.style}>
     {children}
     <DetailSheetResizeHandle resize={resize} label="Resize hint form"/>
   </PopoverContent>;
