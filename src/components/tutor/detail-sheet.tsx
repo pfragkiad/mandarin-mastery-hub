@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, type ReactNode } from 'react';
-import { ArrowLeft, ArrowRight, ChevronDown, GripVertical, LayoutGrid } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ChevronDown, LayoutGrid } from 'lucide-react';
 import { CloseButton } from '@/components/ui/close-button';
 import * as DialogPrimitive from '@radix-ui/react-dialog';
 import { Dialog, DialogPortal, DialogOverlay, DialogTitle, DialogDescription } from '@/components/ui/dialog';
@@ -172,9 +172,9 @@ export function useDetailSheetResize(storageKey = 'tutor-detail-width', heightSt
   };
 }
 
-/** Shared resize control for reference and search windows; `corner` switches to a bottom-right 2D grip. */
+/** Shared outside-pill resize control; `corner` retains search windows' two-axis drag behaviour. */
 export function DetailSheetResizeHandle({ resize, label = 'Resize detail window', corner = false }: { resize: ReturnType<typeof useDetailSheetResize>; label?: string; corner?: boolean }) {
-  return <Button variant="ghost" size="icon" className={`writer-resize-handle ${corner ? 'detail-sheet-resize-corner' : 'detail-sheet-resize'}`} role="slider" aria-label={label} aria-orientation={corner ? undefined : 'horizontal'} aria-valuemin={360} aria-valuenow={resize.width ?? undefined} title="Drag to resize · double-click to reset" onPointerDown={resize.start} onPointerMove={resize.move} onPointerUp={resize.end} onPointerCancel={resize.end} onDoubleClick={resize.reset} onKeyDown={resize.key}>{corner ? <svg aria-hidden="true" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"><path d="M10.5 3.5L3.5 10.5M10.5 7.5L7.5 10.5"/></svg> : <GripVertical aria-hidden="true"/>}</Button>;
+  return <Button variant="ghost" size="icon" className={`writer-resize-handle detail-sheet-resize${corner ? ' detail-sheet-resize-corner' : ''}`} role="slider" aria-label={label} aria-orientation={corner ? undefined : 'horizontal'} aria-valuemin={360} aria-valuenow={resize.width ?? undefined} title="Drag to resize · double-click to reset" onPointerDown={resize.start} onPointerMove={resize.move} onPointerUp={resize.end} onPointerCancel={resize.end} onDoubleClick={resize.reset} onKeyDown={resize.key}/>;
 }
 
 /** True below the width where the library's side detail column stacks under the cards. */

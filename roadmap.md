@@ -1,4 +1,5 @@
 # Current request
+- [x] Match all form resize handles to the outside solid-grey pill mockup, keeping internal scrollbars separate. Details/readings/hints/search/collections/sounds/Finder verified at 1594 and 1280px; hint 1:1 drag, fixed left edge and reset pass; 47 focused tests pass, build OK.
 - [x] Strip classification-only Kangxi wording from primary/fallback meanings and the Unihan overview while retaining exact source metadata; 鸟 verified live and 49 focused tests pass.
 - [x] Use one bordered 16×56 visual resize handle for readings and detail forms, preserving positioning and drag behavior; identical live styles at 1639/1280px and 71 focused tests pass.
 - [x] Match hint resizing to the readings grip: 90px drag adds 90px, left edge stays fixed including width limit; four screen sizes and 53 tests pass.
