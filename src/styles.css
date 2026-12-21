@@ -7552,6 +7552,11 @@ html:root button.more-readings-badge.more-readings-badge[data-ui-button] { heigh
    whole width; its padding puts the content back at the shared inset. */
 .readings-form-body { min-width: 0; overflow-x: hidden; margin-inline: calc(-1 * var(--readings-form-inset)); padding-inline: var(--readings-form-inset); }
 .readings-form.readings-popover > .readings-form-body { flex: 1; min-height: 0; overflow-y: auto; scrollbar-gutter: stable; }
+/* Long readings and hints always show their scrollbar: touch browsers otherwise hide it until
+   the content is dragged, so a form cut off at the bottom gave no sign that more follows. */
+:is(.readings-form-body, .lesson-hint-scroll)::-webkit-scrollbar { width: 8px; }
+:is(.readings-form-body, .lesson-hint-scroll)::-webkit-scrollbar-track { background: transparent; }
+:is(.readings-form-body, .lesson-hint-scroll)::-webkit-scrollbar-thumb { border-radius: 999px; background: color-mix(in oklab, var(--muted-foreground) 55%, transparent); }
 /* Only the form's own title is semibold. AccordionTrigger also wraps the first meaning
    in an h3, which must keep the shared body font, weight and alignment metrics.
    The gap below the title belongs to the heading row, not to the h3's own margin box: a

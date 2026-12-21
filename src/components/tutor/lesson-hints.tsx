@@ -8,7 +8,7 @@ import { stableContext } from '@/lib/stable-context';
 import { Link, useLocation, useNavigate } from '@tanstack/react-router';
 import { ChevronRight } from 'lucide-react';
 import { CloseButton } from '@/components/ui/close-button';
-import { DetailSheetResizeHandle, useDetailSheetResize } from './detail-sheet';
+import { DetailSheetResizeHandle, useDetailSheetResize, usePopoverLeftPin } from './detail-sheet';
 import { Popover, PopoverAnchor, PopoverContent } from '@/components/ui/popover';
 import { detailTrail, historyEntry, rememberSoundDetail } from '@/lib/detail-trail';
 import { hintReadingKey, groupHintReadings, groupHintTranslations, hintReadingMatchesHero, lessonGlyphHint, lessonGlyphHintById, lessonGlyphHints, type LessonGlyphHint } from '@/lib/lesson-hints';
@@ -77,10 +77,15 @@ let activeHintClose: (() => void) | null = null;
 
 /** Each opening starts compact. Shared display-only resizing keeps the exact
  * hint body mounted and lets Radix reposition it within the available screen. */
-function ResizableHintContent({ children, ...props }: ComponentPropsWithoutRef<typeof PopoverContent>) {
-  // Like the readings popup, this form grows from its anchored edge, never at 2x speed.
-  const resize = useDetailSheetResize('tutor-hint-width', undefined, true, { anchored: true, keepLeftEdge: true });
-  return <PopoverContent {...props} ref={resize.sheet} style={resize.style}>
+function ResizableHintContent({ children, anchor, ...props }: ComponentPropsWithoutRef<typeof PopoverContent> & { anchor: HTMLElement }) {
+  // Like the readings popup, this form grows from its anchored edge, never at 2x speed,
+  // and its left edge stays put when it is made narrower again.
+  const sheetRef = useRef<HTMLDivElement | null>(null);
+  const leftPin = usePopoverLeftPin(sheetRef, () => anchor);
+  const resize = useDetailSheetResize('tutor-hint-width', undefined, true, { anchored: true, keepLeftEdge: true, onBegin: leftPin.begin });
+  // Another character reuses this mounted form: it is positioned afresh at its own anchor.
+  useEffect(() => { leftPin.release(); }, [anchor]);
+  return <PopoverContent {...props} {...leftPin.props} ref={node => { sheetRef.current = node; resize.sheet.current = node; }} style={resize.style}>
     {children}
     <DetailSheetResizeHandle resize={resize} label="Resize hint form"/>
   </PopoverContent>;
@@ -118,7 +123,7 @@ export function LessonHintsProvider({ enabled, backLabel = 'Lesson', characterRe
     {children}
     <Popover open={Boolean(state)} onOpenChange={next => { if (!next) close(); }}>
       {state && <PopoverAnchor virtualRef={{ current: state.el }}/>}
-      {state && <ResizableHintContent side="bottom" align="start" sideOffset={8} collisionPadding={24} sticky="always" className="lesson-hint-card"
+      {state && <ResizableHintContent anchor={state.el} side="bottom" align="start" sideOffset={8} collisionPadding={24} sticky="always" className="lesson-hint-card"
         aria-label={`Quick card for ${state.glyph}`}
         // Clicking another character switches the card instead of closing then reopening it.
         onInteractOutside={e => { if ((e.target as Element | null)?.closest?.('[data-lesson-hint]')) e.preventDefault(); }}
