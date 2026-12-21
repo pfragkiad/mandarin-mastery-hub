@@ -2,7 +2,7 @@ import { AudioPlaybackIcon } from './audio-playback-icon';
 import { PronunciationSpeedControl } from './pronunciation-speed-control';
 import { SLOW_SPEED } from '@/lib/practice-speed';
 import { STRICTNESS_LEVELS, leniency } from '@/lib/handwriting-strictness';
-import { Info, Moon, Sun } from 'lucide-react';
+import { Eye, EyeOff, Info, LockKeyholeOpen, Moon, Sun } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Switch } from '@/components/ui/switch';
 import { useState } from 'react';
@@ -28,6 +28,21 @@ export function PreferencesPage() {
  const [adminCodeMessage, setAdminCodeMessage] = useState<string | null>(null);
  const adminAccess = useAdminAccess();
  const [checkingAdmin, setCheckingAdmin] = useState(false);
+ const [showAdminCode, setShowAdminCode] = useState(false);
+ // The four mockup states share one form; verification still belongs to unlockAdmin.
+ async function submitAdminCode() {
+  if (checkingAdmin || !adminCode) return;
+  setCheckingAdmin(true);
+  const message = await unlockAdmin(adminCode);
+  setCheckingAdmin(false);
+  setAdminCodeMessage(message === 'That admin access code is incorrect.' ? 'That code didn’t work. Check it and try again.' : message);
+  if (!message) {
+   setAdminCode('');
+   setShowAdminCode(false);
+   setTtsEngine('fish');
+   setPreferences({...preferences,ttsEngine:'fish'});
+  }
+ }
  return <div className="page-enter settings-layout">
   <div className="page-heading"><div><div className="eyebrow">WORKSPACE & STUDY PREFERENCES</div><h1>Preferences</h1><p>Adjust character display, frequency sources, study cards, handwriting and audio.</p></div></div>
   <div className="settings-notice"><Info size={16} className="shrink-0"/>Your preferences are saved in this browser and stay set when you come back.</div>
@@ -67,7 +82,14 @@ export function PreferencesPage() {
    <div className="settings-row"><div><label>Restore defaults</label><p>Restore the default preferences.</p></div><Button variant="outline" size="sm" onClick={() => setPreferences(defaultPreferences)}>Reset preferences</Button></div>
   </section>
   <section className="settings-section"><h2>Admin access</h2>
-   <div className="settings-row settings-row-stacked"><div><label htmlFor="admin-access-code">Admin access code</label><p>Enter your admin access code.</p>{adminCodeMessage && <p role="status">{adminCodeMessage}</p>}</div><div><Input id="admin-access-code" type="password" autoComplete="off" value={adminCode} onChange={event => setAdminCode(event.target.value)} placeholder="Admin access code"/><Button variant="outline" size="sm" disabled={checkingAdmin || !adminCode} onClick={async () => { setCheckingAdmin(true); const message = await unlockAdmin(adminCode); setCheckingAdmin(false); setAdminCode(''); setAdminCodeMessage(message ?? 'Admin access is unlocked for this tab.'); if (!message) { setTtsEngine('fish'); setPreferences({...preferences,ttsEngine:'fish'}); } }}>Unlock</Button>{adminAccess && <Button variant="ghost" size="sm" onClick={() => { try { lockAdmin(); setTtsEngine('fish'); setAdminCodeMessage('Admin access is locked.'); } catch { setAdminCodeMessage('Could not clear the access code from browser storage.'); } }}>Lock</Button>}</div></div>
+   <div className="settings-row admin-access-row"><div><label htmlFor={adminAccess ? undefined : 'admin-access-code'}>Access code</label><p>Turns on admin tools.</p></div>
+    {adminAccess ? <div className="admin-access-controls"><span className="admin-access-unlocked" role="status"><LockKeyholeOpen size={20} aria-hidden="true"/>Unlocked</span><Button variant="outline" type="button" onClick={() => { try { lockAdmin(); setTtsEngine('fish'); setAdminCodeMessage(null); } catch { setAdminCodeMessage('Could not clear the access code from browser storage.'); } }}>Lock</Button></div> :
+     <form className="admin-access-controls" onSubmit={event => { event.preventDefault(); void submitAdminCode(); }} aria-busy={checkingAdmin}>
+      <div className="admin-access-field"><Input id="admin-access-code" type={showAdminCode ? 'text' : 'password'} autoComplete="off" value={adminCode} disabled={checkingAdmin} aria-invalid={!!adminCodeMessage} aria-describedby={adminCodeMessage ? 'admin-access-message' : undefined} onChange={event => { setAdminCode(event.target.value); setAdminCodeMessage(null); }} placeholder="Enter code"/><Button type="button" variant="ghost" size="icon" className="admin-access-visibility" aria-label={showAdminCode ? 'Hide access code' : 'Show access code'} onClick={() => setShowAdminCode(!showAdminCode)}>{showAdminCode ? <EyeOff aria-hidden="true"/> : <Eye aria-hidden="true"/>}</Button></div>
+      <Button type="submit" className="admin-access-unlock" disabled={checkingAdmin || !adminCode}>{checkingAdmin ? 'Checking…' : 'Unlock'}</Button>
+      {adminCodeMessage && <p className="admin-access-message" id="admin-access-message" role="alert">{adminCodeMessage}</p>}
+     </form>}
+   </div>
   </section>
   {/* Licences and credits for every source, kept here instead of in hints. */}
   <LicenseInformation/>

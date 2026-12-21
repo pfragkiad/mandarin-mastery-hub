@@ -3946,6 +3946,20 @@ html:root .discovery-record-pinyin .sound-chart-link svg.sound-chart-link-arrow 
 /* Preferences Theme row: sun/moon icons inside the shared segmented buttons. */
 .settings-row .writer-speed-options button { gap: 6px; }
 .settings-row .writer-speed-options button > svg { width: 15px; height: 15px; }
+/* Admin mockup: aligned field/action, feedback beneath, and a separate unlocked state.
+   Flex wrapping responds to the available row width rather than device type. */
+html:root .admin-access-row { display: flex; flex-wrap: wrap; gap: 20px 32px; }
+.admin-access-row > div:first-child { flex: 1 1 200px; }
+.admin-access-controls { flex: 1 1 360px; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 8px 10px; min-width: 0; }
+.admin-access-field { position: relative; min-width: 0; }
+html:root .admin-access-field input { height: 44px; padding-right: 44px; border-radius: var(--control-radius); }
+html:root .admin-access-field input[aria-invalid='true'] { border-color: var(--destructive); }
+html:root .admin-access-visibility { position: absolute; right: 3px; top: 2px; width: 40px; height: 40px; padding: 0; color: var(--muted-foreground); }
+html:root .admin-access-controls > button { height: 44px; min-width: 90px; border-radius: var(--control-radius); }
+html:root .admin-access-unlock { background: var(--foreground); color: var(--background); }
+html:root .admin-access-unlock:disabled { background: var(--secondary); color: var(--muted-foreground); opacity: 1; }
+html:root .admin-access-message { grid-column: 1 / -1; margin: 0; color: var(--destructive); }
+.admin-access-unlocked { display: flex; align-items: center; gap: 10px; color: var(--primary); font-weight: 500; }
 /* Narrow phones: segmented Preferences choices sit under their explanation so the text keeps its width. */
 @media (max-width: 580px) { .settings-row:has(> .writer-speed-options, > .font-toggle) { grid-template-columns: minmax(0,1fr); gap: 12px; justify-items: start; } }
 
