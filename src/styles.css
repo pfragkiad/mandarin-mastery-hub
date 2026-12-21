@@ -7890,6 +7890,26 @@ html:root .record-row-grid .record-row-forms-tiles:is(:hover, :focus-visible) { 
    pills start a clear 12px beyond it instead of touching it (the row has the room). */
 @container library-record (max-width: 959px) {
   html:root .record-row-grid .record-row-card { column-gap: 24px; }
+  /* Keep forms beside the original tile even when meaning takes a full-width line.
+     A dedicated column reserves their space instead of overlaying reading or actions. */
+  html:root .record-row-grid .record-row-card:has(> .record-row-forms) { grid-template-columns: auto minmax(0, 1fr) auto auto; }
+  html:root .record-row-grid .record-row-card:has(> .record-row-forms) > .word-open.word-open { grid-column: 1 / -1; }
+  html:root .record-row-grid .record-row-card:has(> .record-row-forms) > .record-row-heading { grid-column: 4; }
+  html:root .record-row-grid .record-row-card:has(> .record-row-forms) .word-open > :is(.word-meaning, .catalog-entry-paired, .tile-absent) { grid-column: 1 / -1; }
+  html:root .record-row-grid .record-row-card > .record-row-forms { grid-column: 3; grid-row: 1; grid-template-rows: var(--reference-glyph-box-size); align-self: start; justify-self: end; margin: 0; padding: 0; }
+  html:root .record-row-grid .record-row-forms > .example-card-meta { align-self: center; }
+  html:root .record-row-grid .record-row-card:has(> .record-row-forms) > :is(.record-row-toggle, .record-row-senses) { grid-column: 1 / -1; }
+}
+@container library-record (max-width: 599px) {
+  /* When reading, forms and actions no longer fit together, move reading below;
+     keep the main tile and right-aligned forms in the same top track. */
+  html:root .record-row-grid .record-row-card:has(> .record-row-forms) { grid-template-columns: auto minmax(0, 1fr) auto; column-gap: 16px; }
+  html:root .record-row-grid .record-row-card:has(> .record-row-forms) > .record-row-heading { grid-column: 3; }
+  html:root .record-row-grid .record-row-card > .record-row-forms { grid-column: 2; max-width: 100%; }
+  html:root .record-row-grid .record-row-card:has(> .record-row-forms) > .word-open.word-open { grid-template-rows: auto auto auto; }
+  html:root .record-row-grid .record-row-card:has(> .record-row-forms) .word-character > .record-row-reading { grid-column: 1 / -1; grid-row: 2; }
+  html:root .record-row-grid .record-row-card:has(> .record-row-forms) .word-open > :is(.word-meaning, .catalog-entry-paired, .tile-absent) { grid-row: 3; }
+  html:root .record-row-grid .record-row-forms-tiles { justify-content: flex-end; }
 }
 
 /* ── Collections page and the bookmark collection menu ─────────────────────────────────
