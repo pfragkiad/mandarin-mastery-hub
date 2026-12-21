@@ -1,0 +1,5 @@
+/manifest.json text eol=lf
+/*.gz -text
+# Keep upstream notices verbatim, including their CRLFs and final blank lines.
+/CC-BY-SA-4.0.txt -text -whitespace
+/GPL-3.0.txt -text -whitespace

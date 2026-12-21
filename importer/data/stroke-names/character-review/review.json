@@ -1,0 +1,1073 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-21",
+  "scope": "All 64 Characters records missing from Hanzi Writer Data that have count-matched exact-code-point Mainland (svgsZhHans) AnimCJK outlines.",
+  "ownerApprovalsCreated": 0,
+  "entries": [
+    {
+      "recordId": "Characters:㐄",
+      "glyph": "㐄",
+      "recordedRow": [
+        "㐄",
+        "kuà",
+        "component in Chinese characters, mirror image of 夂 (zhǐ)",
+        "3 strokes · 丨 radical",
+        "Common"
+      ],
+      "strokeCount": 3,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/13316.svg",
+      "nameSource": {
+        "kind": "hanzilib",
+        "glyph": 0
+      },
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; complementary provisional stroke names come from pinned hanzilib 0.0.12 (C-locale glyph 0)."
+    },
+    {
+      "recordId": "Characters:㐅",
+      "glyph": "㐅",
+      "recordedRow": [
+        "㐅",
+        "wǔ",
+        "(ancient form of 五) five",
+        "2 strokes · 丿 radical",
+        "Common"
+      ],
+      "strokeCount": 2,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/13317.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:㐫",
+      "glyph": "㐫",
+      "recordedRow": [
+        "㐫",
+        "xiōng",
+        "(same as 凶) cruel, unfortunate, sad",
+        "6 strokes · 亠 radical",
+        "Common"
+      ],
+      "strokeCount": 6,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/13355.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:㝉",
+      "glyph": "㝉",
+      "recordedRow": [
+        "㝉",
+        "zhù",
+        "(same as 宁) space between the throne and the retiring room behind it, to store up; to save up, peaceful, used as a term of comparison",
+        "4 strokes · 宀 radical",
+        "Simplified"
+      ],
+      "strokeCount": 4,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/14153.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:丅",
+      "glyph": "丅",
+      "recordedRow": [
+        "丅",
+        "xià",
+        "under, underneath, below; down; inferior; bring down; used to transliterate the Latin letter 'T'",
+        "2 strokes · 一 radical",
+        "Common"
+      ],
+      "strokeCount": 2,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/19973.svg",
+      "nameSource": {
+        "kind": "hanzilib",
+        "glyph": 0
+      },
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; complementary provisional stroke names come from pinned hanzilib 0.0.12 (C-locale glyph 0)."
+    },
+    {
+      "recordId": "Characters:乀",
+      "glyph": "乀",
+      "recordedRow": [
+        "乀",
+        "fú",
+        "stretch",
+        "1 strokes · 丿 radical",
+        "Common"
+      ],
+      "strokeCount": 1,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/20032.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:俵",
+      "glyph": "俵",
+      "recordedRow": [
+        "俵",
+        "biào",
+        "divide, distribute",
+        "10 strokes · 人 radical",
+        "Common"
+      ],
+      "strokeCount": 10,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/20469.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:冃",
+      "glyph": "冃",
+      "recordedRow": [
+        "冃",
+        "mào",
+        "old variant of 帽 (mào); hat; cap",
+        "4 strokes · 冂 radical",
+        "Common"
+      ],
+      "strokeCount": 4,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/20867.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:匃",
+      "glyph": "匃",
+      "recordedRow": [
+        "匃",
+        "gài",
+        "beggar; beg; give",
+        "5 strokes · 勹 radical",
+        "Traditional"
+      ],
+      "strokeCount": 5,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/21251.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:卪",
+      "glyph": "卪",
+      "recordedRow": [
+        "卪",
+        "jié",
+        "kwukyel",
+        "3 strokes · 卩 radical",
+        "Common"
+      ],
+      "strokeCount": 3,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/21354.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:吅",
+      "glyph": "吅",
+      "recordedRow": [
+        "吅",
+        "xuān",
+        "variant of 喧 (xuān)",
+        "6 strokes · 口 radical",
+        "Common"
+      ],
+      "strokeCount": 6,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/21509.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:吽",
+      "glyph": "吽",
+      "recordedRow": [
+        "吽",
+        "hōng",
+        "'OM'; bellow; (Cant.) dull, stupid",
+        "7 strokes · 口 radical",
+        "Common"
+      ],
+      "strokeCount": 7,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/21565.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:嗞",
+      "glyph": "嗞",
+      "recordedRow": [
+        "嗞",
+        "zī",
+        "to consult about, to plan; to report in writing to an equal; a despatch",
+        "12 strokes · 口 radical",
+        "Common"
+      ],
+      "strokeCount": 12,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/21982.svg",
+      "nameSource": {
+        "kind": "cnchar-order-runtime"
+      },
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; stroke names come from cnchar-order at runtime."
+    },
+    {
+      "recordId": "Characters:嚐",
+      "glyph": "嚐",
+      "recordedRow": [
+        "嚐",
+        "cháng",
+        "taste",
+        "17 strokes · 口 radical",
+        "Traditional"
+      ],
+      "strokeCount": 17,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/22160.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:囙",
+      "glyph": "囙",
+      "recordedRow": [
+        "囙",
+        "yīn",
+        "old variant of 因 (yīn)",
+        "5 strokes · 囗 radical",
+        "Traditional"
+      ],
+      "strokeCount": 5,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/22233.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:囬",
+      "glyph": "囬",
+      "recordedRow": [
+        "囬",
+        "huí",
+        "to return to or from",
+        "7 strokes · 囗 radical",
+        "Common"
+      ],
+      "strokeCount": 7,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/22252.svg",
+      "nameSource": {
+        "kind": "hanzilib",
+        "glyph": 0
+      },
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; complementary provisional stroke names come from pinned hanzilib 0.0.12 (C-locale glyph 0)."
+    },
+    {
+      "recordId": "Characters:圡",
+      "glyph": "圡",
+      "recordedRow": [
+        "圡",
+        "tǔ",
+        "",
+        "4 strokes · 土 radical"
+      ],
+      "strokeCount": 4,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/22305.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:嬅",
+      "glyph": "嬅",
+      "recordedRow": [
+        "嬅",
+        "huà",
+        "beautiful; used in girls' names",
+        "13 strokes · 女 radical",
+        "Traditional"
+      ],
+      "strokeCount": 13,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/23301.svg",
+      "nameSource": {
+        "kind": "cnchar-order-runtime"
+      },
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; stroke names come from cnchar-order at runtime."
+    },
+    {
+      "recordId": "Characters:孖",
+      "glyph": "孖",
+      "recordedRow": [
+        "孖",
+        "mā",
+        "twins",
+        "6 strokes · 子 radical",
+        "Common"
+      ],
+      "strokeCount": 6,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/23382.svg",
+      "nameSource": {
+        "kind": "cnchar-order-runtime"
+      },
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; stroke names come from cnchar-order at runtime."
+    },
+    {
+      "recordId": "Characters:巜",
+      "glyph": "巜",
+      "recordedRow": [
+        "巜",
+        "kuài",
+        "old variant of 澮 / 浍 (kuài)",
+        "2 strokes · 巛 radical",
+        "Common"
+      ],
+      "strokeCount": 2,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/24028.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:巟",
+      "glyph": "巟",
+      "recordedRow": [
+        "巟",
+        "huāng",
+        "a watery waste; to reach",
+        "6 strokes · 巛 radical",
+        "Common"
+      ],
+      "strokeCount": 6,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/24031.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:廋",
+      "glyph": "廋",
+      "recordedRow": [
+        "廋",
+        "sōu",
+        "conceal, hide; search for, seek",
+        "12 strokes · 广 radical",
+        "Common"
+      ],
+      "strokeCount": 12,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/24267.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:惇",
+      "glyph": "惇",
+      "recordedRow": [
+        "惇",
+        "dūn",
+        "be kind, cordial, sincere",
+        "11 strokes · 心 radical",
+        "Common"
+      ],
+      "strokeCount": 11,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/24775.svg",
+      "nameSource": {
+        "kind": "cnchar-order-runtime"
+      },
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; stroke names come from cnchar-order at runtime."
+    },
+    {
+      "recordId": "Characters:抔",
+      "glyph": "抔",
+      "recordedRow": [
+        "抔",
+        "póu",
+        "take or hold up in both hands",
+        "7 strokes · 手 radical",
+        "Common"
+      ],
+      "strokeCount": 7,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/25236.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:拤",
+      "glyph": "拤",
+      "recordedRow": [
+        "拤",
+        "qiá",
+        "to grip with both hands; to put one's hands on (one's hips)",
+        "8 strokes · 手 radical",
+        "Common"
+      ],
+      "strokeCount": 8,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/25316.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:捯",
+      "glyph": "捯",
+      "recordedRow": [
+        "捯",
+        "dáo",
+        "pull back continuously on a rope or line with both hands",
+        "11 strokes · 手 radical",
+        "Common"
+      ],
+      "strokeCount": 11,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/25455.svg",
+      "nameSource": {
+        "kind": "cnchar-order-runtime"
+      },
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; stroke names come from cnchar-order at runtime."
+    },
+    {
+      "recordId": "Characters:揾",
+      "glyph": "揾",
+      "recordedRow": [
+        "揾",
+        "wèn",
+        "wipe off; press down with knuckle",
+        "12 strokes · 手 radical",
+        "Simplified"
+      ],
+      "strokeCount": 12,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/25598.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:旻",
+      "glyph": "旻",
+      "recordedRow": [
+        "旻",
+        "mín",
+        "heaven",
+        "8 strokes · 日 radical",
+        "Common"
+      ],
+      "strokeCount": 8,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/26107.svg",
+      "nameSource": {
+        "kind": "cnchar-order-runtime"
+      },
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; stroke names come from cnchar-order at runtime."
+    },
+    {
+      "recordId": "Characters:昚",
+      "glyph": "昚",
+      "recordedRow": [
+        "昚",
+        "shèn",
+        "to be cautious",
+        "9 strokes · 日 radical",
+        "Traditional"
+      ],
+      "strokeCount": 9,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/26138.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:楯",
+      "glyph": "楯",
+      "recordedRow": [
+        "楯",
+        "dùn",
+        "shield; horizontal bar",
+        "13 strokes · 木 radical",
+        "Common"
+      ],
+      "strokeCount": 13,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/26991.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:榖",
+      "glyph": "榖",
+      "recordedRow": [
+        "榖",
+        "gǔ",
+        "paper mulberry",
+        "14 strokes · 木 radical",
+        "Common"
+      ],
+      "strokeCount": 14,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/27030.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:櫝",
+      "glyph": "櫝",
+      "recordedRow": [
+        "櫝",
+        "dú",
+        "cabinet, wardrobe; closet",
+        "19 strokes · 木 radical",
+        "Traditional"
+      ],
+      "strokeCount": 19,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/27357.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:泚",
+      "glyph": "泚",
+      "recordedRow": [
+        "泚",
+        "cǐ",
+        "clear; bright and brilliant; sweat",
+        "9 strokes · 水 radical",
+        "Common"
+      ],
+      "strokeCount": 9,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/27866.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:湲",
+      "glyph": "湲",
+      "recordedRow": [
+        "湲",
+        "yuán",
+        "flow",
+        "12 strokes · 水 radical",
+        "Common"
+      ],
+      "strokeCount": 12,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/28274.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:潵",
+      "glyph": "潵",
+      "recordedRow": [
+        "潵",
+        "sǎ",
+        "a place in Hebei",
+        "15 strokes · 水 radical",
+        "Common"
+      ],
+      "strokeCount": 15,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/28533.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:熥",
+      "glyph": "熥",
+      "recordedRow": [
+        "熥",
+        "tēng",
+        "heat up by steaming",
+        "14 strokes · 火 radical",
+        "Common"
+      ],
+      "strokeCount": 14,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/29093.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:燊",
+      "glyph": "燊",
+      "recordedRow": [
+        "燊",
+        "shēn",
+        "luxuriant",
+        "16 strokes · 火 radical",
+        "Common"
+      ],
+      "strokeCount": 16,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/29130.svg",
+      "nameSource": {
+        "kind": "cnchar-order-runtime"
+      },
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; stroke names come from cnchar-order at runtime."
+    },
+    {
+      "recordId": "Characters:獴",
+      "glyph": "獴",
+      "recordedRow": [
+        "獴",
+        "měng",
+        "mongoose",
+        "16 strokes · 犬 radical",
+        "Common"
+      ],
+      "strokeCount": 16,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/29556.svg",
+      "nameSource": {
+        "kind": "cnchar-order-runtime"
+      },
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; stroke names come from cnchar-order at runtime."
+    },
+    {
+      "recordId": "Characters:玥",
+      "glyph": "玥",
+      "recordedRow": [
+        "玥",
+        "yuè",
+        "mysterious gem; pearl",
+        "8 strokes · 玉 radical",
+        "Common"
+      ],
+      "strokeCount": 8,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/29605.svg",
+      "nameSource": {
+        "kind": "cnchar-order-runtime"
+      },
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; stroke names come from cnchar-order at runtime."
+    },
+    {
+      "recordId": "Characters:瑢",
+      "glyph": "瑢",
+      "recordedRow": [
+        "瑢",
+        "róng",
+        "gem ornaments for belts",
+        "14 strokes · 玉 radical",
+        "Common"
+      ],
+      "strokeCount": 14,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/29794.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:瘆",
+      "glyph": "瘆",
+      "recordedRow": [
+        "瘆",
+        "shèn",
+        "to shiver; frightening",
+        "13 strokes · 疒 radical",
+        "Simplified"
+      ],
+      "strokeCount": 13,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/30214.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:砳",
+      "glyph": "砳",
+      "recordedRow": [
+        "砳",
+        "lè",
+        "rocky",
+        "10 strokes · 石 radical",
+        "Common"
+      ],
+      "strokeCount": 10,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/30771.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:祼",
+      "glyph": "祼",
+      "recordedRow": [
+        "祼",
+        "guàn",
+        "libation",
+        "12 strokes · 示 radical",
+        "Common"
+      ],
+      "strokeCount": 12,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/31100.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:祾",
+      "glyph": "祾",
+      "recordedRow": [
+        "祾",
+        "líng",
+        "",
+        "12 strokes · 示 radical"
+      ],
+      "strokeCount": 12,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/31102.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:罣",
+      "glyph": "罣",
+      "recordedRow": [
+        "罣",
+        "guà",
+        "hinder, disturb, obstruct",
+        "11 strokes · 网 radical",
+        "Common"
+      ],
+      "strokeCount": 11,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/32611.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:茝",
+      "glyph": "茝",
+      "recordedRow": [
+        "茝",
+        "chǎi",
+        "(archaic) an aromatic grass",
+        "10 strokes · 艸 radical",
+        "Common"
+      ],
+      "strokeCount": 10,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/33565.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:莙",
+      "glyph": "莙",
+      "recordedRow": [
+        "莙",
+        "jūn",
+        "species of water plant",
+        "10 strokes · 艸 radical",
+        "Common"
+      ],
+      "strokeCount": 10,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/33689.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:萩",
+      "glyph": "萩",
+      "recordedRow": [
+        "萩",
+        "qiū",
+        "scandent hop; tree",
+        "12 strokes · 艸 radical",
+        "Common"
+      ],
+      "strokeCount": 12,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/33833.svg",
+      "nameSource": {
+        "kind": "cnchar-order-runtime"
+      },
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; stroke names come from cnchar-order at runtime."
+    },
+    {
+      "recordId": "Characters:蓺",
+      "glyph": "蓺",
+      "recordedRow": [
+        "蓺",
+        "yì",
+        "art; talent, ability; craft",
+        "14 strokes · 艸 radical",
+        "Common"
+      ],
+      "strokeCount": 14,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/34042.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:貰",
+      "glyph": "貰",
+      "recordedRow": [
+        "貰",
+        "shì",
+        "borrow; pardon; loan",
+        "12 strokes · 貝 radical",
+        "Traditional"
+      ],
+      "strokeCount": 12,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/36016.svg",
+      "nameSource": {
+        "kind": "cnchar-trad"
+      },
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; complementary provisional stroke names come from pinned cnchar-trad 3.2.6."
+    },
+    {
+      "recordId": "Characters:跐",
+      "glyph": "跐",
+      "recordedRow": [
+        "跐",
+        "cī",
+        "to trample, to step, to walk on the ball of the foot",
+        "13 strokes · 足 radical",
+        "Common"
+      ],
+      "strokeCount": 13,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/36304.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:蹓",
+      "glyph": "蹓",
+      "recordedRow": [
+        "蹓",
+        "liū",
+        "stroll, take walk",
+        "17 strokes · 足 radical",
+        "Common"
+      ],
+      "strokeCount": 17,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/36435.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:驃",
+      "glyph": "驃",
+      "recordedRow": [
+        "驃",
+        "biāo",
+        "charger, steed; swift, valiant",
+        "21 strokes · 馬 radical",
+        "Traditional"
+      ],
+      "strokeCount": 21,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/39491.svg",
+      "nameSource": {
+        "kind": "cnchar-trad"
+      },
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; complementary provisional stroke names come from pinned cnchar-trad 3.2.6."
+    },
+    {
+      "recordId": "Characters:骍",
+      "glyph": "骍",
+      "recordedRow": [
+        "骍",
+        "xīng",
+        "red, brown, bay; neat, harmonious",
+        "10 strokes · 馬 radical",
+        "Simplified"
+      ],
+      "strokeCount": 10,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/39565.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:髏",
+      "glyph": "髏",
+      "recordedRow": [
+        "髏",
+        "lóu",
+        "skull; skeleton",
+        "20 strokes · 骨 radical",
+        "Traditional"
+      ],
+      "strokeCount": 20,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/39631.svg",
+      "nameSource": {
+        "kind": "cnchar-trad"
+      },
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; complementary provisional stroke names come from pinned cnchar-trad 3.2.6."
+    },
+    {
+      "recordId": "Characters:魴",
+      "glyph": "魴",
+      "recordedRow": [
+        "魴",
+        "fáng",
+        "bream",
+        "15 strokes · 魚 radical",
+        "Traditional"
+      ],
+      "strokeCount": 15,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/39796.svg",
+      "nameSource": {
+        "kind": "cnchar-trad"
+      },
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; complementary provisional stroke names come from pinned cnchar-trad 3.2.6."
+    },
+    {
+      "recordId": "Characters:鰒",
+      "glyph": "鰒",
+      "recordedRow": [
+        "鰒",
+        "fù",
+        "abalone",
+        "20 strokes · 魚 radical",
+        "Traditional"
+      ],
+      "strokeCount": 20,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/39954.svg",
+      "nameSource": {
+        "kind": "cnchar-trad"
+      },
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; complementary provisional stroke names come from pinned cnchar-trad 3.2.6."
+    },
+    {
+      "recordId": "Characters:鲀",
+      "glyph": "鲀",
+      "recordedRow": [
+        "鲀",
+        "tún",
+        "blowfish, globefish, Spheroides vermicular",
+        "12 strokes · 魚 radical",
+        "Simplified"
+      ],
+      "strokeCount": 12,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/40064.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:鲹",
+      "glyph": "鲹",
+      "recordedRow": [
+        "鲹",
+        "shēn",
+        "a horse mackerel",
+        "16 strokes · 魚 radical",
+        "Simplified"
+      ],
+      "strokeCount": 16,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/40121.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:鸛",
+      "glyph": "鸛",
+      "recordedRow": [
+        "鸛",
+        "guàn",
+        "crane, Grus japonensis; stork; Ciconia species (various)",
+        "28 strokes · 鳥 radical",
+        "Traditional"
+      ],
+      "strokeCount": 28,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/40475.svg",
+      "nameSource": {
+        "kind": "cnchar-trad"
+      },
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; complementary provisional stroke names come from pinned cnchar-trad 3.2.6."
+    },
+    {
+      "recordId": "Characters:齁",
+      "glyph": "齁",
+      "recordedRow": [
+        "齁",
+        "hōu",
+        "snore loudly; very, extremely",
+        "19 strokes · 鼻 radical",
+        "Common"
+      ],
+      "strokeCount": 19,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/40769.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:齉",
+      "glyph": "齉",
+      "recordedRow": [
+        "齉",
+        "nàng",
+        "stoppage of the nose; to speak with a nasal twang",
+        "36 strokes · 鼻 radical",
+        "Common"
+      ],
+      "strokeCount": 36,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/40777.svg",
+      "nameSource": {
+        "kind": "cnchar-order-runtime"
+      },
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; stroke names come from cnchar-order at runtime."
+    },
+    {
+      "recordId": "Characters:𠈌",
+      "glyph": "𠈌",
+      "recordedRow": [
+        "𠈌",
+        "yú",
+        "old variant of 虞 (yú); used in 人從眾𠈌 / 人从众𠈌 (rén cóng zhòng yú)",
+        "8 strokes · 人 radical",
+        "Common"
+      ],
+      "strokeCount": 8,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/131596.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    },
+    {
+      "recordId": "Characters:𠩺",
+      "glyph": "𠩺",
+      "recordedRow": [
+        "𠩺",
+        "xī",
+        "to split, rive, crack",
+        "11 strokes · 厂 radical",
+        "Common"
+      ],
+      "strokeCount": 11,
+      "decision": "import-exact-source",
+      "geometrySource": "importer/data/stroke-names/character-review/sources/svgsZhHans/133754.svg",
+      "nameSource": null,
+      "note": "Exact Mainland AnimCJK outline matching catalogue count; no detailed stroke-name table covers this character, so Practice uses basic estimated fallback names."
+    }
+  ]
+}

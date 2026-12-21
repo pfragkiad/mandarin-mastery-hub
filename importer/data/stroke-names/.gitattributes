@@ -5,3 +5,6 @@
 *.json -text whitespace=cr-at-eol
 hanzilib-COPYING -text -whitespace
 materials/*.json -text whitespace=cr-at-eol
+# Reused by the glyph-note importer; preserve full upstream licence bytes too.
+materials/raw/makemeahanzi-COPYING -text
+materials/raw/makemeahanzi-LGPL -text

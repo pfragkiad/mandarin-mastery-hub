@@ -5,6 +5,7 @@ import { z } from 'zod';
 import type { RadicalForm } from './radical-strokes';
 import type { StrokeName } from './stroke-names';
 import componentOutlines from '@/data/component-stroke-outlines.json';
+import characterOutlines from '@/data/character-stroke-outlines.json';
 
 const nameSchema = z.object({
   name: z.string().regex(/^[\u3400-\u9fff]+(?: \/ [\u3400-\u9fff]+)*$/u),
@@ -50,6 +51,7 @@ type SupplementalNames = z.infer<typeof fileSchema>;
 const pending = new Map<string, Promise<SupplementalNames | null>>();
 const originalUrl = '/data/stroke-names/supplements.json';
 const componentUrl = '/data/stroke-names/component-supplements.json';
+const characterUrl = '/data/stroke-names/character-supplements.json';
 
 function loadSupplements(url = originalUrl): Promise<SupplementalNames | null> {
   const hit = pending.get(url);
@@ -71,17 +73,21 @@ export async function supplementalStrokeNames(character: string, form?: RadicalF
   if ([...character].length !== 1 || (form && (form.character !== character || form.record.status !== 'unrecorded'))) return null;
   let file = await loadSupplements();
   let record = file?.records[character];
-  // The separate component source version is lazy and exact-indexed. Original
-  // records retain priority; no family selection can acquire these names.
+  // The separate component and character source versions are lazy and exact-indexed.
+  // Original records retain priority; no family selection can acquire these names.
   const component = (componentOutlines as Record<string, { recordedAs: string; style: string } | undefined>)[character];
-  const componentVersion = !record && !form && component?.recordedAs === character;
-  if (componentVersion) {
-    file = await loadSupplements(componentUrl);
+  const addedCharacter = (characterOutlines as Record<string, { recordedAs: string; style: string } | undefined>)[character];
+  const extraOutline = !record && !form
+    ? (component?.recordedAs === character ? { url: componentUrl, outline: component, isComponent: true }
+      : addedCharacter?.recordedAs === character ? { url: characterUrl, outline: addedCharacter, isComponent: false } : null)
+    : null;
+  if (extraOutline) {
+    file = await loadSupplements(extraOutline.url);
     record = file?.records[character];
   }
   if (!file || !record || record.character !== character) return null;
-  if (record.sourceId === 'kanjivg' && (!componentVersion || component?.style !== 'Japan (Ja)' || record.sourceRecord.region !== 'Japan (Ja)')) return null;
-  if (record.sourceRecord.evidence === 'unicode-equivalent-radical-table' && (!componentVersion || record.sourceRecord.equivalentGlyph !== character)) return null;
+  if (record.sourceId === 'kanjivg' && (!extraOutline?.isComponent || extraOutline.outline.style !== 'Japan (Ja)' || record.sourceRecord.region !== 'Japan (Ja)')) return null;
+  if (record.sourceRecord.evidence === 'unicode-equivalent-radical-table' && (!extraOutline?.isComponent || record.sourceRecord.equivalentGlyph !== character)) return null;
   // Attribution must point to this exact glyph, even when two websites agree.
   if (record.strokes.some(stroke => stroke.websiteEvidence?.some(item => item.url !==
     (item.source === 'dancihu' ? `https://www.dancihu.com/bishun/${character.codePointAt(0)!.toString(16)}.htm`
@@ -94,7 +100,7 @@ export async function supplementalStrokeNames(character: string, form?: RadicalF
   try {
     const { loadStrokeGeometry } = await import('./character-enrichment');
     const geometry = await loadStrokeGeometry(character);
-    if (componentVersion && (geometry.source?.recordedAs !== character || geometry.source.style !== component?.style)) return null;
+    if (extraOutline && (geometry.source?.recordedAs !== character || geometry.source.style !== extraOutline.outline.style)) return null;
     if (geometry.checksum !== record.geometrySha256 || geometry.data.strokes.length !== record.strokeCount) return null;
     return record.strokes.map(({ name, pinyin, alternatives, ambiguous, websiteEvidence, estimated, fallbackReason }) => ({ name, pinyin,
       source: websiteEvidence ? `${source}; website names: ${websiteEvidence.map(item =>

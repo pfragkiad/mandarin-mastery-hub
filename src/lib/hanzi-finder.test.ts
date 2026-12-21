@@ -177,8 +177,10 @@ describe('Find similar', () => {
   });
 
   it('never substitutes strokes for a glyph without recorded geometry', () => {
-    expect(referenceDrawing(index, '鸛')).toBeNull();
-    expect(finderCoversGlyph('鸛')).toBe(false);
+    expect(referenceDrawing(index, '䜙')).toBeNull();
+    expect(finderCoversGlyph('䜙')).toBe(false);
+    expect(finderCoversGlyph('齉')).toBe(true);
+    expect(finderCoversGlyph('鸛')).toBe(true);
   });
 
   it('offers Find similar exactly for glyphs the index holds', () => {

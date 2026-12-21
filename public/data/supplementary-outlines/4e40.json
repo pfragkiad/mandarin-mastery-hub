@@ -1,0 +1,41 @@
+{
+ "character": "乀",
+ "source": {
+  "name": "AnimCJK",
+  "url": "https://raw.githubusercontent.com/parsimonhi/animCJK/5bcfadee2ecdea8f87bea22fef6985017b116191/svgsZhHans/20032.svg",
+  "recordedAs": "乀",
+  "style": "Mainland (ZhHans)",
+  "license": "Arphic Public License",
+  "sha256": "98eece9c9e919ea660953a9c80fc093684553adde5a49ea20834c553dc12ad07",
+  "reviewStatus": "source-reviewed-exact-code-point",
+  "ownerApprovalCreated": false,
+  "reviewNote": "Exact recorded Mainland AnimCJK code point and catalogue count; no look-alike link or new owner approval."
+ },
+ "strokes": [
+  "M 132 627 C 157 611 177 615 206 624 C 228 631 254 643 277 642 C 345 641 356 623 576 270 C 601 229 657 130 703 120 C 755 110 782 107 888 109 C 928 111 930 126 904 141 C 734 238 707 237 682 270 C 399 633 360 696 277 696 C 251 696 190 680 146 677 C 78 672 99 649 132 627 Z"
+ ],
+ "medians": [
+  [
+   [
+    105.0,
+    660.0
+   ],
+   [
+    332.0,
+    655.0
+   ],
+   [
+    678.0,
+    204.0
+   ],
+   [
+    737.0,
+    168.0
+   ],
+   [
+    915.0,
+    126.0
+   ]
+  ]
+ ]
+}

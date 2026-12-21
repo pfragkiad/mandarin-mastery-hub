@@ -1,5 +1,24 @@
 # Importers and font builders
 
+`python scripts/import-glyph-notes.py --write` / `--check` generates independent
+Make Me a Hanzi **Facts** mnemonics and Wiktionary **Etymology** glyph-origin
+indexes/shards from pinned offline inputs and the shared exact identity adapter.
+No frontend integration or existing etymology regeneration is performed.
+Test: `python scripts/import-glyph-notes.test.py`. See the
+[source guide](../importer/data/glyph-notes/README.md) and
+[frontend handoff](../reports/glyph-notes-frontend-handoff.md).
+
+`node scripts/audit-missing-etymology.mjs --write` / `--check` audits all
+selectable `Characters` for completely missing etymology sources (excluding
+Simplified characters that inherit Traditional notes via `inheritableCounterpart`)
+and writes [missing-etymology.md](../reports/missing-etymology.md) and
+[missing-etymology.json](../reports/missing-etymology.json).
+
+`python scripts/import-character-stroke-supplements.py --write` / `--check` imports
+64 count-matched Mainland (`svgsZhHans`) AnimCJK outlines and 9 provisional
+`cnchar-trad`/`hanzilib` stroke-name sequences for Characters missing from Hanzi
+Writer Data (including `齉`). Test: `python scripts/import-character-stroke-supplements.test.py`.
+
 `python scripts/audit-missing-pronunciations.py --write` / `--check` reports the
 13 owner-approved post-expansion reading additions and the wider Unihan reading
 candidates, with exact source locators and no inferred translations. Run after

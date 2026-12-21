@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Complementary etymology association handoff v1",
-  "description": "Generated source notes and exact identities; all historical interpretations remain unreviewed. No catalogue, geometry or IDS mutation.",
+  "description": "Howell/Shuowen source notes and exact identities; all historical interpretations remain unreviewed. No catalogue, geometry or IDS mutation. The independent Wiktionary companion uses ../glyph-notes.schema.json; Facts mnemonics are a separate dataset.",
   "oneOf": [
     {
       "$ref": "#/$defs/index"

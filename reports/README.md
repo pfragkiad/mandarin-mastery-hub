@@ -1,7 +1,21 @@
 # Audit and review reports
 
+[Glyph-note frontend handoff](glyph-notes-frontend-handoff.md) documents the
+completed independent **Facts** mnemonic / **Etymology** Wiktionary import.
+[glyph-notes-import.json](glyph-notes-import.json) records source/exact-record
+coverage, contextual gates and every held Wiktionary row. Generate/check with
+`python scripts/import-glyph-notes.py --write` / `--check`; frontend integration
+remains separate from this data import.
+
 `.gitattributes` preserves byte-checked generated inputs/outputs across platforms,
 including the character expansion, pronunciation and translation-sense JSON audits.
+
+[Missing etymology sources](missing-etymology.md) and its
+[JSON breakdown](missing-etymology.json) track all selectable `Characters`
+records without Howell, Shuowen, or related-form etymology sources (`1,856`),
+explicitly excluding Simplified characters that inherit notes in place from their
+Traditional counterpart (`1,414`) and forms with related links (`473`).
+Generate/check with `node scripts/audit-missing-etymology.mjs --write` / `--check`.
 
 [Missing pronunciation cases](missing-pronunciation-corrections.md) and its
 [JSON evidence](missing-pronunciation-corrections.json) record 13 applied exact

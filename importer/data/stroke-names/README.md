@@ -1,5 +1,12 @@
 # Stroke-name source research
 
+The [character-expansion stroke review](character-review/README.md) adds 64
+count-matched Mainland (`svgsZhHans`) AnimCJK outlines for Characters missing
+from Hanzi Writer Data (including `齉`, `茝`, `齁`, `拤`, and `熥`), plus
+complementary provisional `cnchar-trad` / `hanzilib` name sequences for the 9
+characters covered by those tables (11 others use runtime `cnchar-order`, and 44
+use basic estimated fallback names).
+
 The subsequent [component-only audit](../../../reports/component-stroke-name-audit.md)
 covers all 22 records outside the Characters library and radical inventory. Its
 [source inputs](component-review/README.md) add eleven exact outlines and nine

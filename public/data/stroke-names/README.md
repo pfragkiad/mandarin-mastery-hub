@@ -1,5 +1,13 @@
 # Complementary stroke names and source versions
 
+`character-supplements.json` is a separate lazy addition for 9 Mainland
+AnimCJK-outlined Characters (`鸛`, `貰`, `驃`, `髏`, `魴`, `鰒`, `㐄`, `丅`,
+`囬`) whose `cnchar-order` lookup misses, built by
+`python scripts/import-character-stroke-supplements.py --write` / `--check` from
+[character-review inputs](../../../importer/data/stroke-names/character-review/README.md).
+Original runtime `cnchar-order` characters (such as `齉`) keep their existing
+names without duplicating them in this file.
+
 `component-supplements.json` is a separate lazy addition for nine exact component
 records whose original lookup misses. It retains source, region, raw geometry
 SHA-256/count and explicit provisional status. Four versions use recorded

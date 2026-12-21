@@ -36,6 +36,8 @@ radical-variant-audit.json -text
 radical-variant-audit.md -text
 component-stroke-name-audit.json -text
 component-stroke-name-audit.md -text
+missing-etymology.json -text
+missing-etymology.md -text
 # Keep the original CSV's supplied line endings without whitespace normalization.
 hsk-level1-lessons-classification-changes.csv -text -whitespace
 hsk-level1-lessons-source-example-discrepancies.json -text
@@ -100,3 +102,4 @@ catalogue-translation-sense-review.json -text
 # Byte-checked post-expansion pronunciation comparison.
 missing-pronunciation-corrections.json -text
 missing-pronunciation-corrections.md -text
+glyph-notes-import.json text eol=lf

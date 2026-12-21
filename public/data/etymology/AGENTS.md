@@ -1,5 +1,14 @@
 # Etymology handoff instructions
 
+- The independent [Wiktionary companion](wiktionary/README.md) is generated/checked
+  by `scripts/import-glyph-notes.py`, with `scripts/import-glyph-notes.test.py` and
+  [its own schema](../glyph-notes.schema.json). Preserve exact template evidence,
+  full text, additional-context scope and held source rows; no dialect/loanword
+  etymology is promoted solely because `etymology_text` exists. Its frontend
+  integration remains pending. Make Me a Hanzi annotations are a separate
+  [Facts mnemonic dataset](../character-mnemonics/README.md); never present those
+  hints as historical etymology. Follow the [handoff](../../../reports/glyph-notes-frontend-handoff.md).
+
 - Read [README.md](README.md) before frontend integration. It is the contract for
   exact-record lookup, status handling, source text and BabelStone evidence.
 - For Howell layout, follow [HOWELL_PRESENTATION.md](HOWELL_PRESENTATION.md).

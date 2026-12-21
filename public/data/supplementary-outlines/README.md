@@ -1,5 +1,13 @@
 # Supplementary handwriting outlines
 
+Sixty-four exact-code-point Mainland (`svgsZhHans`) character files for
+Characters missing from Hanzi Writer Data (including `齉`, `茝`, `齁`, `拤`,
+and `熥`) are generated independently by
+`python scripts/import-character-stroke-supplements.py --write` / `--check`
+from committed, checksum-pinned AnimCJK SVGs under
+[character-review](../../../importer/data/stroke-names/character-review/README.md)
+and indexed by `src/data/character-stroke-outlines.json`.
+
 Eleven additional exact component files are generated independently by
 `python scripts/import-component-stroke-supplements.py --write` / `--check` from
 committed, checksum-pinned AnimCJK SVGs. They are indexed by the small

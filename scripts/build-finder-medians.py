@@ -120,10 +120,11 @@ def main():
         families = json.load(open(os.path.join(ROOT, 'public', 'data', 'radical-strokes.json'), encoding='utf-8'))['families']
         glyphs += [form['character'] for family in families for form in family['forms']]
         manifest = json.load(open(os.path.join(ROOT, 'src', 'data', 'supplementary-outlines.json'), encoding='utf-8'))
-        # Source-reviewed component entries are exact code points, never owner
+        # Source-reviewed component and character entries are exact code points, never owner
         # look-alike approvals. Existing reviewed entries retain priority.
         components = json.load(open(os.path.join(ROOT, 'src', 'data', 'component-stroke-outlines.json'), encoding='utf-8'))
-        manifest = {**components, **manifest}
+        characters = json.load(open(os.path.join(ROOT, 'src', 'data', 'character-stroke-outlines.json'), encoding='utf-8'))
+        manifest = {**characters, **components, **manifest}
         index, sources, missing = {}, {}, []
         for glyph in dict.fromkeys(glyphs):
             if glyph in package:

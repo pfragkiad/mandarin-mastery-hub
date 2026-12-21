@@ -1,5 +1,12 @@
 # Etymology frontend handoff
 
+The separate owner-requested [Wiktionary glyph-origin source](wiktionary/README.md)
+is now available for future frontend integration. It has its own lazy index,
+source-specific schema/notices and conservative scope gate; it is not merged into
+the Howell/Shuowen index described below. Make Me a Hanzi hints belong to the
+independent [Facts mnemonic dataset](../character-mnemonics/README.md), not this
+historical-source list. See the [frontend handoff](../../../reports/glyph-notes-frontend-handoff.md).
+
 This is a complementary, file-based dataset. It adds source explanations and
 association evidence without changing `catalog.json`, any section rows, record
 IDs, readings, meanings, radical identities, IDS trees or handwriting geometry.

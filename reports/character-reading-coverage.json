@@ -74,7 +74,7 @@
     "public/data/radicals.json": "9c4dde1e3561d968b051c5500b95ccf824a6c1774ba6a19d555c38d5fc43987a",
     "public/data/components.json": "6c90c52f84f7bf76965e467a6a5ee3783a007b62b0dcb120a31af4f372366b4a",
     "public/data/strokes.json": "8adff494f921822f232b6215b7f8404f6a9e0aa33f888da7ae80492036a7533f",
-    "public/data/etymology/index.json": "35feeefdd8d77236bac7fd6aa029b3d3576a9f3689f597453e21319e4226d7c7",
+    "public/data/etymology/index.json": "9d7f2be32b4a00289b5c911657f1cdd87ca465b16ddabd1d3fff3e66a653738f",
     "scripts/audit-reading-coverage.mjs": "e7cfff49dfa22fe0a89f8ec9d164603100d72b7c5a4c78fc154c872d6901ab2c",
     "src/lib/catalog-store.ts": "187bf968da4627e829f252caca956957cec556ea4fd8cee8495fcabb5cd47f39",
     "src/lib/glyph-presentation.ts": "695b8362c930ade48c0b800ba30e2b1b34f273842005ba7ac507f5ede7d3394c",

@@ -1,5 +1,10 @@
 # Idiom translation and pronunciation reference inputs
 
+The acquired Kaikki archive also supplies the independent
+[glyph-origin source subset](../../glyph-notes/README.md). That lossless frozen
+subset supports offline glyph-note rebuilds without this full local archive;
+the existing idiom source subset and acquisition metadata remain unchanged.
+
 Original external reference bytes used to populate the owner's 8,519-row English
 review TSV. Files are offline importer inputs, never runtime vocabulary.
 

@@ -5,6 +5,7 @@ import { childOwner, sameContextualForm } from './radical-context';
 import { breakdownDisplayGlyph } from './radical-identities';
 import supplementaryOutlines from '@/data/supplementary-outlines.json';
 import componentOutlines from '@/data/component-stroke-outlines.json';
+import characterOutlines from '@/data/character-stroke-outlines.json';
 import { fetchHanziWriterData } from './hanzi-writer-data';
 
 const checksum = z.string().regex(/^[a-f0-9]{64}$/);
@@ -154,8 +155,9 @@ export function loadStrokeGeometry(character: string): Promise<BoundGeometry> {
   if (cached) return cached;
   const supplementary = (supplementaryOutlines as Record<string, { file: string } | undefined>)[character];
   const component = (componentOutlines as Record<string, { file: string } | undefined>)[character];
-  if (supplementary || component) {
-    const selected = supplementary ?? component!;
+  const addedCharacter = (characterOutlines as Record<string, { file: string } | undefined>)[character];
+  if (supplementary || component || addedCharacter) {
+    const selected = supplementary ?? component ?? addedCharacter!;
     const promise = loadSupplementaryGeometry(character, selected.file, !supplementary).catch(error => { geometries.delete(character); throw error; });
     geometries.set(character, promise);
     return promise;

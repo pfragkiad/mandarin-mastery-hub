@@ -4,6 +4,7 @@ Keep source files required only for offline data generation here, grouped by dat
 
 | Directory | Usage |
 | --- | --- |
+| [glyph-notes/](glyph-notes/README.md) | Pinned lossless Wiktionary character-row subset and reused Make Me a Hanzi dictionary, notices and original locators; generates separate Facts mnemonics and Etymology glyph-origin handoffs. |
 | [stroke-names/](stroke-names/README.md) | Pinned cnchar/order/Traditional archives and original hanzilib stroke/glyph tables for the offline stroke-name source audit; no runtime integration. |
 | [spoken-frequency/](spoken-frequency/README.md) | Checksum-pinned SUBTLEX-CH and Chipola character/word counts and transcript metadata; generates independent runtime character sources, exact Vocabulary word frequencies and offline comparison/import audits. |
 | [character-meanings/](character-meanings/README.md) | Supplied script-pair audit, exact source-bound English gloss decisions and deferred cases; generates the independent runtime meaning-normalization sidecar and full association audit. |

@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Independent glyph note handoffs: Facts mnemonics and Wiktionary glyph origins",
+  "oneOf": [{"$ref": "#/$defs/index"}, {"$ref": "#/$defs/shard"}],
+  "$defs": {
+    "checksum": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "glyph": {"type": "string", "minLength": 1, "maxLength": 1},
+    "sourceId": {"enum": ["makemeahanzi", "wiktionary"]},
+    "file": {"type": "string", "pattern": "^glyphs/[a-f0-9]{4,6}\\.json$"},
+    "notice": {
+      "type": "object", "additionalProperties": false,
+      "required": ["sourceId", "path", "sha256", "url", "text"],
+      "properties": {
+        "sourceId": {"$ref": "#/$defs/sourceId"}, "path": {"type": "string"},
+        "sha256": {"$ref": "#/$defs/checksum"}, "url": {"type": "string", "format": "uri"},
+        "text": {"type": "string", "minLength": 1}
+      }
+    },
+    "metadata": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source_id", "source_name", "label", "content_kind", "intended_ui_section", "version", "import_date", "review_status", "license", "license_url", "attribution", "source_urls", "changes", "disclaimer", "license_notices"],
+      "properties": {
+        "source_id": {"$ref": "#/$defs/sourceId"},
+        "source_name": {"type": "string"}, "label": {"type": "string"},
+        "content_kind": {"enum": ["pedagogical-mnemonic", "glyph-origin-explanation"]},
+        "intended_ui_section": {"enum": ["Facts", "Etymology"]},
+        "version": {"const": "1.0.0"}, "import_date": {"type": "string", "format": "date"},
+        "review_status": {"const": "unreviewed-source-material"},
+        "license": {"enum": ["LGPL-3.0-or-later", "CC-BY-SA-4.0"]},
+        "license_url": {"type": "string", "format": "uri"},
+        "attribution": {"type": "string"}, "changes": {"type": "string"}, "disclaimer": {"type": "string"},
+        "source_urls": {"type": "array", "minItems": 1, "items": {"type": "string", "format": "uri"}},
+        "license_notices": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/notice"}}
+      }
+    },
+    "template": {
+      "type": "object", "required": ["name", "args", "expansion"],
+      "properties": {"name": {"type": "string"}, "args": {"type": "object"}, "expansion": {"type": "string"}}
+    },
+    "sourceRecord": {
+      "type": "object", "additionalProperties": false,
+      "required": ["file", "sha256", "revision", "locator"],
+      "properties": {
+        "file": {"type": "string"}, "sha256": {"$ref": "#/$defs/checksum"}, "revision": {"type": "string"},
+        "locator": {
+          "type": "object", "additionalProperties": false, "required": ["rawLineSha256"],
+          "properties": {
+            "line": {"type": "integer", "minimum": 1}, "sourceLine": {"type": "integer", "minimum": 1},
+            "subsetLine": {"type": "integer", "minimum": 1}, "rawLineSha256": {"$ref": "#/$defs/checksum"}
+          },
+          "oneOf": [{"required": ["line"]}, {"required": ["sourceLine", "subsetLine"]}]
+        }
+      }
+    },
+    "entry": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "sourceId", "headword", "contentKind", "language", "text", "reviewStatus", "historicalRoleVerified", "sourceUrl", "sourceRecord"],
+      "properties": {
+        "id": {"type": "string"}, "sourceId": {"$ref": "#/$defs/sourceId"}, "headword": {"$ref": "#/$defs/glyph"},
+        "contentKind": {"enum": ["pedagogical-mnemonic", "glyph-origin-explanation"]},
+        "language": {"const": "en"}, "text": {"type": "string"},
+        "reviewStatus": {"const": "unreviewed-source-material"}, "historicalRoleVerified": {"const": false},
+        "sourceUrl": {"type": "string", "format": "uri"}, "historyUrl": {"type": "string", "format": "uri"},
+        "sourceRecord": {"$ref": "#/$defs/sourceRecord"},
+        "mnemonic": {"type": "object", "required": ["type"], "properties": {"type": {"type": "string"}, "hint": {"type": "string"}, "semantic": {"type": "string"}, "phonetic": {"type": "string"}}},
+        "textSha256": {"$ref": "#/$defs/checksum"},
+        "textScope": {"enum": ["glyph-origin-only", "origin-section-with-additional-context"]},
+        "sourceLanguage": {"const": "zh"}, "sourcePos": {"const": "character"},
+        "etymologyNumber": {"type": ["string", "integer", "null"]},
+        "etymologyTemplates": {"type": "array", "items": {"$ref": "#/$defs/template"}},
+        "glyphOriginEvidence": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/template"}}
+      },
+      "allOf": [
+        {"if": {"properties": {"sourceId": {"const": "makemeahanzi"}}}, "then": {"required": ["mnemonic"], "properties": {"contentKind": {"const": "pedagogical-mnemonic"}}}},
+        {"if": {"properties": {"sourceId": {"const": "wiktionary"}}}, "then": {"required": ["textSha256", "textScope", "sourceLanguage", "sourcePos", "etymologyNumber", "etymologyTemplates", "glyphOriginEvidence", "historyUrl"], "properties": {"contentKind": {"const": "glyph-origin-explanation"}}}}
+      ]
+    },
+    "target": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "kind", "glyph", "status", "entryIds", "candidateEntryIds", "historicalRoleVerified"],
+      "properties": {
+        "id": {"type": "string"}, "kind": {"enum": ["Characters", "Components", "Radicals", "RadicalVariant"]},
+        "glyph": {"$ref": "#/$defs/glyph"}, "file": {"$ref": "#/$defs/file"},
+        "familyId": {"type": "integer", "minimum": 1, "maximum": 214}, "formKey": {"type": "string"}, "headingId": {"type": "string"},
+        "contextualIdentity": {"type": ["object", "null"]},
+        "status": {"enum": ["exact-headword", "context-review-required", "blocked-contextual-identity", "no-exact-headword"]},
+        "entryIds": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+        "candidateEntryIds": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+        "historicalRoleVerified": {"const": false}
+      },
+      "allOf": [
+        {"if": {"properties": {"status": {"const": "exact-headword"}}}, "then": {"properties": {"kind": {"const": "Characters"}, "entryIds": {"minItems": 1}, "candidateEntryIds": {"maxItems": 0}}}, "else": {"properties": {"entryIds": {"maxItems": 0}}}},
+        {"if": {"properties": {"status": {"enum": ["context-review-required", "blocked-contextual-identity"]}}}, "then": {"properties": {"candidateEntryIds": {"minItems": 1}}}},
+        {"if": {"properties": {"status": {"const": "no-exact-headword"}}}, "then": {"properties": {"candidateEntryIds": {"maxItems": 0}}}},
+        {"if": {"properties": {"kind": {"const": "RadicalVariant"}}}, "then": {"required": ["headingId", "familyId", "formKey", "contextualIdentity"]}}
+      ]
+    },
+    "character": {
+      "type": "object", "additionalProperties": false,
+      "required": ["glyph", "entries", "associations", "radicalForms"],
+      "properties": {
+        "glyph": {"$ref": "#/$defs/glyph"}, "entries": {"type": "array", "items": {"$ref": "#/$defs/entry"}},
+        "associations": {"type": "array", "items": {"$ref": "#/$defs/target"}},
+        "radicalForms": {"type": "array", "items": {"$ref": "#/$defs/target"}}
+      }
+    },
+    "index": {
+      "type": "object", "additionalProperties": false,
+      "required": ["$schema", "format", "schemaVersion", "sourceId", "dataset_metadata", "inputs", "shards", "records", "radicalForms", "sourceHeadwords"],
+      "properties": {
+        "$schema": {"type": "string"}, "format": {"const": "mandarin-glyph-notes-index"}, "schemaVersion": {"const": 1},
+        "sourceId": {"$ref": "#/$defs/sourceId"}, "dataset_metadata": {"$ref": "#/$defs/metadata"},
+        "inputs": {"type": "object", "additionalProperties": {"$ref": "#/$defs/checksum"}},
+        "shards": {"type": "object", "additionalProperties": {"type": "object", "additionalProperties": false, "required": ["sha256", "bytes"], "properties": {"sha256": {"$ref": "#/$defs/checksum"}, "bytes": {"type": "integer", "minimum": 1}}}},
+        "records": {"type": "object", "additionalProperties": {"allOf": [{"$ref": "#/$defs/target"}, {"required": ["file"]}]}},
+        "radicalForms": {"type": "object", "additionalProperties": {"allOf": [{"$ref": "#/$defs/target"}, {"required": ["file"]}]}},
+        "sourceHeadwords": {"type": "object", "additionalProperties": {"$ref": "#/$defs/file"}}
+      }
+    },
+    "shard": {
+      "type": "object", "additionalProperties": false,
+      "required": ["$schema", "format", "schemaVersion", "sourceId", "dataset_metadata", "characters"],
+      "properties": {
+        "$schema": {"type": "string"}, "format": {"const": "mandarin-glyph-notes-shard"}, "schemaVersion": {"const": 1},
+        "sourceId": {"$ref": "#/$defs/sourceId"}, "dataset_metadata": {"$ref": "#/$defs/metadata"},
+        "characters": {"type": "object", "additionalProperties": {"$ref": "#/$defs/character"}}
+      }
+    }
+  }
+}
