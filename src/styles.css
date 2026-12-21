@@ -5163,12 +5163,13 @@ html:root .lesson-hint-body > .hint-record-actions > :is(a, button) { width: 100
 .lesson-hint-word.is-current :is(.lesson-hint-word-label > span:first-child, .lesson-hint-word-hanzi, .lesson-hint-word-meaning, .pinyin) { opacity: .55; }
 .lesson-hint-word > :not(.lesson-hint-word-target) { position: relative; z-index: 1; }
 .lesson-hint-word:not(.is-current):has(.lesson-hint-word-target:focus-visible) { border-color: var(--glyph-hint-ink); outline: none; }
-html:root .lesson-hint-word { cursor: default; padding-right: 68px; min-height: 68px; }
+/* Compact rows: a 32px circle (same as the grid card's open action) in a 44px row. */
+html:root .lesson-hint-word { cursor: default; padding-block: 6px; padding-right: 56px; min-height: 44px; }
 html:root .lesson-hint-word > .lesson-hint-word-arrow {
   position: absolute; right: var(--small-card-edge-gap); top: 50%; transform: translateY(-50%);
-  width: 44px; height: 44px; border: 1px solid var(--border); border-radius: 50%; z-index: 2;
+  width: 32px; height: 32px; border: 1px solid var(--border); border-radius: 50%; z-index: 2;
 }
-html:root .lesson-hint-word > .lesson-hint-word-arrow svg { width: 17px; height: 17px; }
+html:root .lesson-hint-word > .lesson-hint-word-arrow svg { width: 15px; height: 15px; }
 .lesson-hint-word-label { display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: var(--hint-text-size); line-height: 16px; color: var(--muted-foreground); }
 /* Plain context/rank labels and bordered pills share one vertical centre and
    font size; plain items use an 18px box and only actual pills get pill padding. */
