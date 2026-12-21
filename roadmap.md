@@ -1,9 +1,14 @@
 # Current request
-- [x] Add shared lazy, integrity-checked exact-record loading for mnemonic hints and Wiktionary glyph notes.
-- [x] Show Make Me a Hanzi hints in Facts and independent Wiktionary notes in Etymology, including availability and source credits.
-- [x] Test exact identities, contextual blocks, missing hints, full narrative scope and lazy loading; verify wide/narrow record cards.
-- [x] Put mnemonic source information inside the shared (i) hint and verify click/tap disclosure.
-- [x] Remove the unnecessary etymology warning from mnemonic hints; keep only source information behind (i).
-- [x] Remove the Wiktionary review label and put source links/context comments inside the heading’s shared (i).
-- [x] Place “Mnemonic hint” beside Stroke count; source-only (i), no unreviewed label.
-- [x] Keep Stroke count and Mnemonic hint together with content-driven wrapping below.
+- [x] Investigate Wiktionary text patterns and exact compound-template evidence.
+- [x] Add lossless presentation parsing for explicit compound parts and quoted translations.
+- [x] Reuse larger Shuowen-style Hanzi hints and shared etymology styling.
+- [x] Test source preservation across all recorded Wiktionary entries and verify wide/narrow cards and hints.
+- [x] Suppress exact duplicate/contained Wiktionary passages in presentation while retaining all source records and links.
+- [x] Always place Mnemonic hint above Stroke count in the same Facts group.
+- [x] Match the gap before Wiktionary to the other Etymology source sections.
+- [x] Format source-recorded Mandarin pinyin with shared exact-reading audio; leave historical reconstructions unspoken.
+- [x] Use one shared Hanzi font size across Howell, Shuowen and Wiktionary body references.
+- [x] Match Wiktionary’s Mandarin pinyin size to Howell’s, preserving shared audio spacing.
+- [x] Display Wiktionary translations as ordinary foreground text without quotes; reserve green highlights for Howell’s marked Japanese meanings.
+- [x] Use Howell-style small bordered Hanzi tiles for Wiktionary’s explicit phonetic/semantic compound elements.
+- [x] Add recorded modern pinyin/audio after compound tiles when the source has no Mandarin reading; never duplicate explicit or word readings.

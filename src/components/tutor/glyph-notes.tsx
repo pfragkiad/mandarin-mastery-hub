@@ -1,5 +1,8 @@
 import { useEffect, useState } from 'react';
 import { SourceInfo } from './source-info';
+import { LessonHintsProvider } from './lesson-hints';
+import { WiktionaryEntry } from './wiktionary-entry';
+import { wiktionaryPassages } from '@/lib/wiktionary-structure';
 import type { EtymologyRequest } from '@/lib/etymology';
 import { resolveGlyphNotes, type GlyphNotesView } from '@/lib/glyph-notes';
 
@@ -28,16 +31,17 @@ export function MnemonicHintFact({ request }: { request: EtymologyRequest }) {
  * individual attribution links. Never execute HTML or turn reconstruction into audio. */
 export function WiktionaryGlyphNotes({ view }: { view: GlyphNotesView }) {
   if (view.status !== 'exact-headword' || !view.entries.length) return null;
-  return <section className="etymology-entry etymology-entry-wiktionary" aria-label="Wiktionary glyph origin">
+  const passages = wiktionaryPassages(view.entries.filter(entry => entry.sourceId === 'wiktionary'));
+  return <LessonHintsProvider enabled backLabel={view.glyph}><section className="etymology-entry etymology-entry-wiktionary" aria-label="Wiktionary glyph origin">
     <div className="etymology-entry-head"><span className="etymology-source-name">Wiktionary glyph origin</span><SourceInfo inline className="detail-footnote" label="About Wiktionary glyph origin">
       {view.entries.map((entry, index) => entry.sourceId === 'wiktionary' && <span key={entry.id}>
-        {index > 0 && <br/>}{view.entries.length > 1 && <>Passage {index + 1}: </>}
+        {index > 0 && <br/>}{view.entries.length > 1 && <>Source record {index + 1}: </>}
         <a href={entry.sourceUrl} target="_blank" rel="noopener noreferrer">Wiktionary source</a> · <a href={entry.historyUrl} target="_blank" rel="noopener noreferrer">Page history and contributors</a>
         {entry.textScope === 'origin-section-with-additional-context' && <><br/>Wiktionary origin notes — includes additional word-history context</>}
       </span>)}
     </SourceInfo></div>
-    {view.entries.map(entry => entry.sourceId === 'wiktionary' && <div key={entry.id} className="glyph-note-passage">
-      <p className="glyph-usage-meaning glyph-note-text">{entry.text}</p>
+    {passages.map(({ entry }) => <div key={entry.id} className="glyph-note-passage" data-source-entry={entry.id}>
+      <WiktionaryEntry entry={entry} glyph={view.glyph}/>
     </div>)}
-  </section>;
+  </section></LessonHintsProvider>;
 }

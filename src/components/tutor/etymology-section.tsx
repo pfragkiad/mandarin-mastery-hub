@@ -318,10 +318,10 @@ function OriginalEtymologyPanel({ view, headless = false }: { view: EtymologyVie
   if (view.status === 'exact-headword') {
     const howell = view.entries.filter(entry => entry.sourceId === 'howell');
     const shuowen = view.entries.filter(entry => entry.sourceId === 'shuowen');
-    return <div className="etymology-entries">
+    return <>
       {howell.map(entry => <HowellBlock key={entry.id} entry={entry} glyph={view.glyph}/>)}
       {shuowen.length > 0 && <LessonHintsProvider enabled backLabel={view.glyph}><ShuowenSection entries={shuowen}/></LessonHintsProvider>}
-    </div>;
+    </>;
   }
   if (view.status === 'context-review-required') {
     return <StandaloneEtymology view={view}/>;
@@ -331,7 +331,7 @@ function OriginalEtymologyPanel({ view, headless = false }: { view: EtymologyVie
 
 /** Shared presentation adds Wiktionary independently; no source prose is merged. */
 export function EtymologyPanel({ view, headless = false }: { view: EtymologyView | null | undefined; headless?: boolean }) {
-  return <><OriginalEtymologyPanel view={view} headless={headless}/>{view?.wiktionary && <WiktionaryGlyphNotes view={view.wiktionary}/>}</>;
+  return <div className="etymology-entries"><OriginalEtymologyPanel view={view} headless={headless}/>{view?.wiktionary && <WiktionaryGlyphNotes view={view.wiktionary}/>}</div>;
 }
 
 // The index once loaded, so cards mounted later (paging, Start shuffles) mark at once.

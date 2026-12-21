@@ -38,3 +38,20 @@ Every envelope includes English Wiktionary contributor attribution, Kaikki /
 Wiktextract credit, CC BY-SA 4.0 terms and the full license notice. Every row has
 its own Wiktionary page/history links. Preserve attribution, change indication,
 license and share-alike terms when redistributing this source layer.
+
+## Presentation
+
+`src/lib/wiktionary-structure.ts` partitions only exact recorded Han-compound
+expansions, paired quoted translations and explicit quoted meaning paths. The
+renderer in `src/components/tutor/wiktionary-entry.tsx` uses shared source-section
+spacing, larger exact-character quick hints and source-recorded Mandarin pinyin
+with independent audio. Old Chinese/foreign reconstructions remain literal text.
+Tests reconstruct every source passage exactly. Identical/wholly contained
+passages display once; original records, templates and attribution remain intact.
+
+Wiktionary translations use ordinary foreground text without paired outer quotes;
+green meaning highlights remain exclusive to Howell’s marked Japanese meanings.
+
+Compound Hanzi tiles reuse Howell’s exact-identity tile renderer. Missing modern
+pronunciation uses the exact record’s pinyin/audio; existing source Mandarin and
+word readings remain exact and are not duplicated. Reconstructions stay unspoken.

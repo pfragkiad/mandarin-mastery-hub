@@ -2217,11 +2217,11 @@ html:root .catalog-detail .catalog-facts > .sound-meaning-fact { flex: 0 1 auto;
    plain text facts line up with the first line of taller cells (frequency rows, radical box). */
 .catalog-detail .catalog-facts { display: flex; flex-wrap: wrap; gap: 16px 28px; }
 .catalog-detail .catalog-facts > div { flex: none; display: flex; flex-direction: column; }
-/* Mnemonic prose sits beside Stroke count, wrapping only as the Facts row needs. */
-html:root .catalog-detail .catalog-facts > .catalog-stroke-mnemonic-fact { flex: 1 1 240px; max-width: 320px; min-width: 0; flex-direction: row; flex-wrap: wrap; gap: 12px 20px; align-content: flex-start; }
+/* The mnemonic always sits above Stroke count in their shared Facts column. */
+html:root .catalog-detail .catalog-facts > .catalog-stroke-mnemonic-fact { flex: 0 1 220px; max-width: 320px; min-width: 0; flex-direction: column; gap: 12px; }
 html:root .catalog-detail .catalog-facts > .catalog-stroke-mnemonic-fact:not(:has(.catalog-mnemonic-fact)) { flex: none; }
 .catalog-stroke-mnemonic-fact > div { display: flex; flex-direction: column; }
-.catalog-stroke-mnemonic-fact > .catalog-mnemonic-fact { flex: 1 1 160px; min-width: 0; }
+.catalog-stroke-mnemonic-fact > .catalog-mnemonic-fact { flex: none; min-width: 0; }
 html:root .catalog-detail .catalog-mnemonic-fact dd { display: block; }
 .glyph-note-text { white-space: pre-wrap; overflow-wrap: anywhere; }
 .glyph-note-passage + .glyph-note-passage { margin-top: 16px; }
@@ -5865,6 +5865,7 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-substitu
 /* Etymology section (etymology-section.tsx): each source is its own softly tinted block with a
    header row (source name, kind). Howell's note is laid out by howell-entry.tsx; the whole
    Shuowen subsection folds behind one Advanced toggle row, its Classical Chinese larger and airier. */
+:root { --etymology-glyph-size: 28px; --etymology-pinyin-size: 13px; }
 .etymology-section .etymology-entries { display: grid; gap: 10px; }
 .etymology-section .etymology-entry { display: grid; gap: 6px; padding: 12px 14px; border: 1px solid var(--border); border-radius: var(--form-radius); background: color-mix(in oklch, var(--muted) 45%, transparent); min-width: 0; }
 .etymology-section .etymology-entry-head { display: flex; flex-wrap: wrap; align-items: center; column-gap: 8px; row-gap: 4px; }
@@ -5888,7 +5889,7 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-substitu
 .etymology-section .etymology-translation-text { min-width: 0; }
 /* Shuowen references use the shared glyph-relative quick-card frame, with larger
    ink than the surrounding prose; source text and punctuation stay unchanged. */
-html:root .etymology-section .reference-glyph-target.shuowen-inline-glyph.lesson-hint-char { font-family: var(--font-hanzi); font-size: 28px; font-weight: 400; line-height: 1.2; vertical-align: middle; margin-inline: 2px; }
+html:root .etymology-section .reference-glyph-target:is(.shuowen-inline-glyph, .wiktionary-inline-glyph).lesson-hint-char { font-family: var(--font-hanzi); font-size: var(--etymology-glyph-size); font-weight: 400; line-height: 1.2; vertical-align: middle; margin-inline: 2px; }
 .etymology-section .etymology-uncertain-trigger { display: inline-flex; flex: 0 0 20px; align-items: flex-end; justify-content: center; width: 20px; height: 20px; margin-left: -3px; border-radius: 999px; color: var(--experimental); }
 /* The 14px triangle is centred in a 20px hover circle; the -3px margin lets the circle overhang so
    the triangle's own left edge lines up with the Advanced arrow below, and the 5px gap starts the
@@ -5904,6 +5905,14 @@ html:root .etymology-section .etymology-text { font-size: 15px; }
 html:root .etymology-section .etymology-classical { font-size: 21px; }
 html:root .etymology-section .etymology-level-pill { font-size: 11px; letter-spacing: .5px; }
 html:root .etymology-section .etymology-advanced-note { font-size: 13px; }
+/* Wiktionary borrows Shuowen's large exact-character hint targets and Howell's
+   compound/path layout. Source reconstruction strings remain ordinary text. */
+.wiktionary-text { display: grid; gap: 8px; min-width: 0; }
+.wiktionary-compound { display: grid; gap: 6px; min-width: 0; }
+html:root .etymology-section .wiktionary-inline-glyph { font-family: var(--font-hanzi); font-size: var(--etymology-glyph-size); font-weight: 400; line-height: 1.2; vertical-align: middle; margin-inline: 2px; }
+.wiktionary-text .wiktionary-meaning { color: var(--foreground); }
+.wiktionary-text .howell-step-text { line-height: 1.65; }
+
 
 /* Howell (howell-entry.tsx, HOWELL_PRESENTATION.md roles): context preface, "Elements in
    Howell's account" cards joined by +, the arrowed meaning path with indented (← …)
@@ -5952,8 +5961,8 @@ a.howell-glyph:hover, a.howell-glyph:focus-visible { border-color: var(--card-in
 .howell-glyph-reading button.example-listen svg { width: 12px; height: 12px; }
 html:root .howell { font-size: 15px; }
 html:root .howell-label { font-size: 11px; }
-html:root .howell-glyph { font-size: 23px; }
-html:root :is(.howell-glyph-reading, .howell-glyph-reading .pinyin) { font-size: 13px; }
+html:root .howell-glyph { font-size: var(--etymology-glyph-size); }
+html:root :is(.howell-glyph-reading, .howell-glyph-reading .pinyin, .etymology-section .wiktionary-text .meaning-reading.pinyin) { font-size: var(--etymology-pinyin-size); }
 .etymology-section .glyph-usage-reference { margin-top: 2px; }
 
 /* Loading placeholders for lazily filled detail sections (section-placeholder.tsx): soft

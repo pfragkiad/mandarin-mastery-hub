@@ -113,7 +113,7 @@ function HowellInline({ text, selfGlyph }: { text: string; selfGlyph: string }) 
  *  Following the link opens that card on its Etymology tab (requestDetailTab), so reading
  *  continues there and Back returns here. The speaker sits outside the link so listening never navigates; `marked` puts Howell's #
  *  right after the tile it was written after. */
-export function HowellGlyph({ glyph, self, marked, openTab = 'etymology' }: { glyph: string; self: boolean; marked: boolean; /** Tab the linked card opens on; null keeps that card's usual tab (facts row). */ openTab?: 'etymology' | null }) {
+export function HowellGlyph({ glyph, self, marked, openTab = 'etymology', showReading = true }: { glyph: string; self: boolean; marked: boolean; /** Tab the linked card opens on; null keeps that card's usual tab (facts row). */ openTab?: 'etymology' | null; /** Source-specific consumers may keep only their explicitly recorded pinyin. */ showReading?: boolean }) {
   const { preferences, catalogVersion } = useWorkspace();
   const hints = useLessonHints();
   const record = useMemo(() => {
@@ -136,10 +136,10 @@ export function HowellGlyph({ glyph, self, marked, openTab = 'etymology' }: { gl
     : record && !self
     ? <Link to="/characters" search={record.search} resetScroll={false} onClick={event => { if (event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey && openTab) requestDetailTab(openTab); }} className={tileClass} title={label} aria-label={label} lang="zh-CN">{glyph}</Link>
     : <span className={tileClass} lang="zh-CN">{glyph}</span>;
-  const pinyin = record?.hint.pinyin;
+  const pinyin = showReading ? record?.hint.pinyin : null;
   return <span className="howell-glyph-wrap">
     {tile}{marked && <HashMark/>}
-    {pinyin && <span className="howell-glyph-reading">(
+    {pinyin && record && <span className="howell-glyph-reading">(
       {/* Inline prose keeps the reading/audio only; additional readings belong in the record card. */}
       {hasReadingOptions(record.hint.spoken, pinyin)
         ? <MultiReadingSpeakers spoken={record.hint.spoken} reading={pinyin} variant="example" showMoreReadings={false}/>
