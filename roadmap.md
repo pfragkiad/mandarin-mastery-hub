@@ -1,4 +1,5 @@
 # Current request
+- [x] Enable shared perfect-score confetti in the Preferences handwriting preview; real recorded 大 strokes verified in Trace/Recall and with the setting off, seven focused tests pass and build OK.
 - [x] Match Admin access to the four-state mockup; empty, typed, retained error, visibility, Enter and simulated unlocked/Lock states verified at 1280/1594/390px; 12 focused tests pass and build OK.
 - [x] Match Finder tile reading/audio spacing and speaker border to the shared small reference card; single/multiple readings measured at 1280/390px, Grid/List verified and 16 Finder tests pass.
 - [x] Replace etymology History symbols with the shared two-handled, three-legged 鼎 icon; history icons retained, character/vocabulary rails and quick-card actions verified live; 17 focused tests pass.

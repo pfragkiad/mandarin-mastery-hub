@@ -6,6 +6,7 @@ import { loadStrokeGeometry } from '@/lib/character-enrichment';
 import { leniency } from '@/lib/handwriting-strictness';
 import { practiceModeOptions } from '@/lib/practice-mode';
 import { useWorkspace } from './workspace';
+import { usePerfectCelebration } from './perfect-celebration';
 
 /**
  * HandwritingTryPad — a small Preferences sandbox for feeling the current
@@ -35,6 +36,7 @@ function cssHex(token: string) {
 
 export function HandwritingTryPad() {
   const { preferences, theme } = useWorkspace();
+  const { celebrate, effect: celebration } = usePerfectCelebration(preferences.confetti !== false);
   const [mode, setMode] = useState<'trace' | 'recall'>('trace');
   const [attempt, setAttempt] = useState(0);
   const [state, setState] = useState<'loading' | 'drawing' | 'done' | 'unavailable'>('loading');
@@ -64,11 +66,16 @@ export function HandwritingTryPad() {
         onCorrectStroke: ({ strokeNum, mistakesOnStroke }) => {
           if (active) setResults(list => list.map((value, index) => index === strokeNum ? mistakesOnStroke === 0 : value));
         },
-        onComplete: () => { if (active) setState('done'); },
+        onComplete: ({ totalMistakes }) => {
+          if (!active) return;
+          setState('done');
+          // Only the native whole-attempt score triggers the shared celebration.
+          if (totalMistakes === 0) celebrate(100);
+        },
       });
     }).catch(() => { if (active) setState('unavailable'); });
     return () => { active = false; instance?.cancelQuiz(); node.innerHTML = ''; };
-  }, [mode, strictness, theme, attempt]);
+  }, [mode, strictness, theme, attempt, celebrate]);
 
   const passed = results.filter(value => value === true).length;
   const status = state === 'loading' ? 'Loading…' : state === 'unavailable' ? 'Writing data couldn’t load.'
@@ -79,7 +86,7 @@ export function HandwritingTryPad() {
     <div className="writer-speed-options try-pad-modes" role="group" aria-label="Strictness to test">
       {(['trace', 'recall'] as const).map(option => <button key={option} type="button" className={mode === option ? 'active' : ''} aria-pressed={mode === option} onClick={() => setMode(option)}>{option === 'trace' ? 'Trace' : 'Recall'}</button>)}
     </div>
-    <div className="writing-grid try-pad-grid"><div ref={target} className="hanzi-target" role="img" aria-label={`Try writing ${TRY_GLYPH}`}/></div>
+    <div className="writing-grid try-pad-grid"><div ref={target} className="hanzi-target" role="img" aria-label={`Try writing ${TRY_GLYPH}`}/>{celebration}</div>
     <ol className="try-pad-strokes" aria-label="Stroke results">
       {results.map((value, index) => <li key={index} className={value === undefined ? '' : value ? 'is-pass' : 'is-fail'} aria-label={`Stroke ${index + 1}${value === undefined ? ', not drawn yet' : value ? ', pass' : ', fail'}`}>
         <span aria-hidden="true">{index + 1}</span>
