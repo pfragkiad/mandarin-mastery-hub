@@ -18,6 +18,13 @@ describe('Audio fallback order', () => {
       } });
     }
   });
+  it('plays hái and huán for the two 还 words instead of the mis-bound Level 1 clip or browser speech', () => {
+    const reportedHai = { ...rec, url: '/__l5e/assets-v1/98dc819c-9845-4174-a9ed-d899133f5316/cmn-5d26e0f8d773.mp3' };
+    expect(audioCandidates({ text: '还', reading: 'hái', audio: reportedHai })[0]).toMatchObject({ kind: 'recording', attachment: { url: '/__l5e/assets-v1/135aa64d-113c-4f9e-8652-4e533967d799/pinyin-hai2.mp3', recordingKind: 'syllable' } });
+    expect(audioCandidates({ text: '还', reading: 'huán', audio: null })[0]).toMatchObject({ kind: 'recording', attachment: { url: '/__l5e/assets-v1/4f36e340-8ca2-4f45-afab-91bb84da2719/pinyin-huan2.mp3', recordingKind: 'syllable' } });
+    expect(audioCandidates({ text: '还', reading: 'huán', audio: rec })[0]).toMatchObject({ tier: 'attached', attachment: rec });
+    expect(audioCandidates({ text: '还', reading: 'hái', audio: rec })[0]).toMatchObject({ tier: 'attached', attachment: rec });
+  });
   it('preserves zhǐ and other exact attachments instead of overriding all readings of 只', () => {
     expect(audioCandidates({ text: '只', reading: 'zhǐ', audio: reportedZhi })[0]).toMatchObject({ tier: 'attached', attachment: reportedZhi });
     expect(audioCandidates({ text: '只', reading: 'zhī', audio: rec })[0]).toMatchObject({ tier: 'attached', attachment: rec });
