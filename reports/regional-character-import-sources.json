@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "scope": "Exact regional-table forms absent from raw Characters; offline field availability, not import approval or lexical reconciliation.",
   "summary": {
     "missingForms": 23,
@@ -89,6 +89,7 @@
           "traditional": "叄",
           "simplified": "叄",
           "pinyin": "san1",
+          "displayPinyin": "sān",
           "glosses": [
             "variant of 參|叁[san1]"
           ]
@@ -96,8 +97,66 @@
       ],
       "wiktionarySubsetMatches": [],
       "reviewFlags": [
-        "Unihan pairs cān with take part/ginseng; CC-CEDICT records sān as a variant of the numeral. Preserve these source-specific senses; do not attach one source’s gloss to the other reading."
-      ]
+        "Unihan records separate character-level fields cān and take part in, intervene; ginseng, not a per-reading sense split. CC-CEDICT records an exact sān variant entry. Do not infer that ginseng is pronounced cān or that cān means three.",
+        "Unihan kDefinition is a character-level overview, not an explicit mapping of each gloss to each reading."
+      ],
+      "reviewFinding": "The sources give different readings and lexical coverage: Unihan records cān plus a character-level take-part/ginseng overview; CC-CEDICT has an exact sān numeral-variant entry. This may reflect distinct uses, not proof that either source is wrong. The available fields do not justify cān = three or cān = ginseng.",
+      "currentApp": {
+        "exactCharactersRecord": null,
+        "sourceMentionedRecords": [
+          {
+            "recordId": "Characters:叁",
+            "glyph": "叁",
+            "recordedRow": [
+              "叁",
+              "sān",
+              "bank form of numeral 'three'",
+              "8 strokes · 厶 radical",
+              "Simplified"
+            ],
+            "currentPinyin": "sān",
+            "primaryPinyin": "sān",
+            "combinedMeaning": "bank form of numeral 'three'",
+            "readingMeanings": null,
+            "readingMeaningsSource": null,
+            "readingMeaningsSourceUrl": null
+          },
+          {
+            "recordId": "Characters:參",
+            "glyph": "參",
+            "recordedRow": [
+              "參",
+              "cān",
+              "take part in, intervene; ginseng",
+              "11 strokes · 厶 radical",
+              "Traditional"
+            ],
+            "currentPinyin": "cān / sān / cēn / shēn",
+            "primaryPinyin": "cān",
+            "combinedMeaning": "take part in, intervene; ginseng",
+            "readingMeanings": [
+              {
+                "reading": "cān",
+                "meaning": "to take part in; to participate; to join; to attend; to counsel; unequal; varied; irregular; uneven; not uniform; abbr. for 參議院 / 参议院 Senate, Upper House"
+              },
+              {
+                "reading": "sān",
+                "meaning": "three (banker's anti-fraud numeral)"
+              },
+              {
+                "reading": "cēn",
+                "meaning": "used in 參差 / 参差 (cēn cī)"
+              },
+              {
+                "reading": "shēn",
+                "meaning": "ginseng; one of the 28 constellations"
+              }
+            ],
+            "readingMeaningsSource": "CC-CEDICT (MDBG), 24 November 2026 preserved release; exact single-glyph headword entries. English glosses adapted only for source-reference typography under CC BY-SA 4.0; source-derived import, not independent linguistic certification.",
+            "readingMeaningsSourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%8F%83"
+          }
+        ]
+      }
     },
     {
       "glyph": "嫺",
@@ -152,6 +211,7 @@
           "traditional": "嫺",
           "simplified": "娴",
           "pinyin": "xian2",
+          "displayPinyin": "xián",
           "glosses": [
             "variant of 嫻|娴[xian2]"
           ]
@@ -159,8 +219,49 @@
       ],
       "wiktionarySubsetMatches": [],
       "reviewFlags": [
-        "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions."
-      ]
+        "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions.",
+        "Unihan kDefinition is a character-level overview, not an explicit mapping of each gloss to each reading."
+      ],
+      "reviewFinding": "Both sources record xián. Unihan supplies descriptive English; CC-CEDICT supplies a variant description. These are different kinds of definition, not an observed primary-reading conflict.",
+      "currentApp": {
+        "exactCharactersRecord": null,
+        "sourceMentionedRecords": [
+          {
+            "recordId": "Characters:娴",
+            "glyph": "娴",
+            "recordedRow": [
+              "娴",
+              "xián",
+              "elegant, refined; skillful",
+              "10 strokes · 女 radical",
+              "Simplified"
+            ],
+            "currentPinyin": "xián",
+            "primaryPinyin": "xián",
+            "combinedMeaning": "elegant, refined; skillful",
+            "readingMeanings": null,
+            "readingMeaningsSource": null,
+            "readingMeaningsSourceUrl": null
+          },
+          {
+            "recordId": "Characters:嫻",
+            "glyph": "嫻",
+            "recordedRow": [
+              "嫻",
+              "xián",
+              "elegant, refined; skillful",
+              "15 strokes · 女 radical",
+              "Traditional"
+            ],
+            "currentPinyin": "xián",
+            "primaryPinyin": "xián",
+            "combinedMeaning": "elegant, refined; skillful",
+            "readingMeanings": null,
+            "readingMeaningsSource": null,
+            "readingMeaningsSourceUrl": null
+          }
+        ]
+      }
     },
     {
       "glyph": "挩",
@@ -197,7 +298,12 @@
       "wiktionarySubsetMatches": [],
       "reviewFlags": [
         "Pinyin is available, but no English was found in the checked Unihan/CC-CEDICT sources. Another exact-headword source is needed."
-      ]
+      ],
+      "reviewFinding": "No English was found in the checked Unihan/CC-CEDICT sources. The recorded pinyin and any extra readings are shown below; no translation is borrowed from another form.",
+      "currentApp": {
+        "exactCharactersRecord": null,
+        "sourceMentionedRecords": []
+      }
     },
     {
       "glyph": "捝",
@@ -247,7 +353,12 @@
       "reviewFlags": [
         "Pinyin is available, but no English was found in the checked Unihan/CC-CEDICT sources. Another exact-headword source is needed.",
         "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions."
-      ]
+      ],
+      "reviewFinding": "No English was found in the checked Unihan/CC-CEDICT sources. The recorded pinyin and any extra readings are shown below; no translation is borrowed from another form.",
+      "currentApp": {
+        "exactCharactersRecord": null,
+        "sourceMentionedRecords": []
+      }
     },
     {
       "glyph": "搵",
@@ -296,6 +407,7 @@
           "traditional": "搵",
           "simplified": "揾",
           "pinyin": "wen3",
+          "displayPinyin": "wěn",
           "glosses": [
             "to look for (Cantonese)",
             "Mandarin equivalent: 找[zhao3]"
@@ -307,6 +419,7 @@
           "traditional": "搵",
           "simplified": "揾",
           "pinyin": "wen4",
+          "displayPinyin": "wèn",
           "glosses": [
             "(literary) to wipe away (tears)",
             "to press with one's fingers",
@@ -316,8 +429,58 @@
       ],
       "wiktionarySubsetMatches": [],
       "reviewFlags": [
-        "CC-CEDICT labels wěn to look for as Cantonese; keep that separate from the wèn literary Mandarin senses and do not infer a Mandarin secondary reading from it."
-      ]
+        "CC-CEDICT labels wěn to look for as Cantonese; keep that separate from the wèn literary Mandarin senses and do not infer a Mandarin secondary reading from it.",
+        "Unihan kDefinition is a character-level overview, not an explicit mapping of each gloss to each reading."
+      ],
+      "reviewFinding": "The wěn look-for entry is explicitly Cantonese-scoped. The wèn literary entry supplies its own wipe/press/soak senses. Unihan mixes Mandarin and marked Cantonese senses in its aggregate overview; do not merge all of them under wèn.",
+      "currentApp": {
+        "exactCharactersRecord": null,
+        "sourceMentionedRecords": [
+          {
+            "recordId": "Characters:找",
+            "glyph": "找",
+            "recordedRow": [
+              "找",
+              "zhǎo",
+              "search, seek, look for; find",
+              "7 strokes · 手 radical",
+              "Common"
+            ],
+            "currentPinyin": "zhǎo",
+            "primaryPinyin": "zhǎo",
+            "combinedMeaning": "search, seek, look for; find",
+            "readingMeanings": null,
+            "readingMeaningsSource": null,
+            "readingMeaningsSourceUrl": null
+          },
+          {
+            "recordId": "Characters:揾",
+            "glyph": "揾",
+            "recordedRow": [
+              "揾",
+              "wèn",
+              "wipe off; press down with knuckle",
+              "12 strokes · 手 radical",
+              "Simplified"
+            ],
+            "currentPinyin": "wèn / wěn",
+            "primaryPinyin": "wèn",
+            "combinedMeaning": "wipe off; press down with knuckle",
+            "readingMeanings": [
+              {
+                "reading": "wèn",
+                "meaning": "(literary) to wipe away (tears); to press with one's fingers; to soak"
+              },
+              {
+                "reading": "wěn",
+                "meaning": "to look for (Cantonese); Mandarin equivalent: 找 (zhǎo)"
+              }
+            ],
+            "readingMeaningsSource": "Unicode Unihan 17.0.0 (Unicode License V3); exact-headword CC-CEDICT, MDBG/community contributors, 2026-11-24 (CC BY-SA 4.0).",
+            "readingMeaningsSourceUrl": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=63FE"
+          }
+        ]
+      }
     },
     {
       "glyph": "敓",
@@ -359,6 +522,7 @@
           "traditional": "敓",
           "simplified": "敚",
           "pinyin": "duo2",
+          "displayPinyin": "duó",
           "glosses": [
             "old variant of 奪|夺[duo2]"
           ]
@@ -367,7 +531,47 @@
       "wiktionarySubsetMatches": [],
       "reviewFlags": [
         "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions."
-      ]
+      ],
+      "reviewFinding": "CC-CEDICT supplies duó and an old-variant description. Unihan supplies duó but no English definition. The source gives a variant description, not a separately worded direct translation for this form.",
+      "currentApp": {
+        "exactCharactersRecord": null,
+        "sourceMentionedRecords": [
+          {
+            "recordId": "Characters:夺",
+            "glyph": "夺",
+            "recordedRow": [
+              "夺",
+              "duó",
+              "take by force, rob, snatch",
+              "6 strokes · 大 radical",
+              "Simplified"
+            ],
+            "currentPinyin": "duó",
+            "primaryPinyin": "duó",
+            "combinedMeaning": "take by force, rob, snatch",
+            "readingMeanings": null,
+            "readingMeaningsSource": null,
+            "readingMeaningsSourceUrl": null
+          },
+          {
+            "recordId": "Characters:奪",
+            "glyph": "奪",
+            "recordedRow": [
+              "奪",
+              "duó",
+              "take by force, rob, snatch",
+              "14 strokes · 大 radical",
+              "Traditional"
+            ],
+            "currentPinyin": "duó",
+            "primaryPinyin": "duó",
+            "combinedMeaning": "take by force, rob, snatch",
+            "readingMeanings": null,
+            "readingMeaningsSource": null,
+            "readingMeaningsSourceUrl": null
+          }
+        ]
+      }
     },
     {
       "glyph": "敚",
@@ -416,13 +620,56 @@
           "traditional": "敓",
           "simplified": "敚",
           "pinyin": "duo2",
+          "displayPinyin": "duó",
           "glosses": [
             "old variant of 奪|夺[duo2]"
           ]
         }
       ],
       "wiktionarySubsetMatches": [],
-      "reviewFlags": []
+      "reviewFlags": [
+        "Unihan kDefinition is a character-level overview, not an explicit mapping of each gloss to each reading."
+      ],
+      "reviewFinding": "Both sources record duó. Unihan supplies take-by-force/rob; CC-CEDICT supplies an old-variant description. No primary-reading disagreement is shown.",
+      "currentApp": {
+        "exactCharactersRecord": null,
+        "sourceMentionedRecords": [
+          {
+            "recordId": "Characters:夺",
+            "glyph": "夺",
+            "recordedRow": [
+              "夺",
+              "duó",
+              "take by force, rob, snatch",
+              "6 strokes · 大 radical",
+              "Simplified"
+            ],
+            "currentPinyin": "duó",
+            "primaryPinyin": "duó",
+            "combinedMeaning": "take by force, rob, snatch",
+            "readingMeanings": null,
+            "readingMeaningsSource": null,
+            "readingMeaningsSourceUrl": null
+          },
+          {
+            "recordId": "Characters:奪",
+            "glyph": "奪",
+            "recordedRow": [
+              "奪",
+              "duó",
+              "take by force, rob, snatch",
+              "14 strokes · 大 radical",
+              "Traditional"
+            ],
+            "currentPinyin": "duó",
+            "primaryPinyin": "duó",
+            "combinedMeaning": "take by force, rob, snatch",
+            "readingMeanings": null,
+            "readingMeaningsSource": null,
+            "readingMeaningsSourceUrl": null
+          }
+        ]
+      }
     },
     {
       "glyph": "枴",
@@ -465,6 +712,7 @@
           "traditional": "枴",
           "simplified": "拐",
           "pinyin": "guai3",
+          "displayPinyin": "guǎi",
           "glosses": [
             "cane",
             "walking stick",
@@ -474,7 +722,54 @@
         }
       ],
       "wiktionarySubsetMatches": [],
-      "reviewFlags": []
+      "reviewFlags": [
+        "Unihan kDefinition is a character-level overview, not an explicit mapping of each gloss to each reading."
+      ],
+      "reviewFinding": "Both sources record guǎi. Unihan supplies cane; CC-CEDICT gives cane, walking stick, crutch and old man’s staff. The latter is more detailed, not an observed reading conflict.",
+      "currentApp": {
+        "exactCharactersRecord": null,
+        "sourceMentionedRecords": [
+          {
+            "recordId": "Characters:拐",
+            "glyph": "拐",
+            "recordedRow": [
+              "拐",
+              "guǎi",
+              "kidnap, abduct; turn",
+              "8 strokes · 手 radical",
+              "Common"
+            ],
+            "currentPinyin": "guǎi",
+            "primaryPinyin": "guǎi",
+            "combinedMeaning": "kidnap, abduct; turn",
+            "readingMeanings": null,
+            "readingMeaningsSource": null,
+            "readingMeaningsSourceUrl": null
+          },
+          {
+            "recordId": "Characters:柺",
+            "glyph": "柺",
+            "recordedRow": [
+              "柺",
+              "guǎi",
+              "an old man's staff",
+              "9 strokes · 木 radical",
+              "Traditional"
+            ],
+            "currentPinyin": "guǎi",
+            "primaryPinyin": "guǎi",
+            "combinedMeaning": "an old man's staff",
+            "readingMeanings": [
+              {
+                "reading": "guǎi",
+                "meaning": "variant of 枴 / 拐 (guǎi)"
+              }
+            ],
+            "readingMeaningsSource": "Unicode Unihan 17.0.0 (Unicode License V3); exact-headword CC-CEDICT, MDBG/community contributors, 2026-11-24 (CC BY-SA 4.0).",
+            "readingMeaningsSourceUrl": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=67FA"
+          }
+        ]
+      }
     },
     {
       "glyph": "梲",
@@ -523,6 +818,7 @@
           "traditional": "梲",
           "simplified": "梲",
           "pinyin": "zhuo2",
+          "displayPinyin": "zhuó",
           "glosses": [
             "club (weapon)",
             "small pillar"
@@ -531,8 +827,14 @@
       ],
       "wiktionarySubsetMatches": [],
       "reviewFlags": [
-        "The two forms have different recorded primary tones (梲 zhuó; 棁 zhuō). Regional table mapping does not authorize sharing pronunciation."
-      ]
+        "The two forms have different recorded primary tones (梲 zhuó; 棁 zhuō). Regional table mapping does not authorize sharing pronunciation.",
+        "Unihan kDefinition is a character-level overview, not an explicit mapping of each gloss to each reading."
+      ],
+      "reviewFinding": "Both sources record zhuó. Unihan lists joist/cane/club/king-post; CC-CEDICT lists club/small pillar. Their sense coverage differs. Regional counterpart 棁 has the different recorded primary tone zhuō.",
+      "currentApp": {
+        "exactCharactersRecord": null,
+        "sourceMentionedRecords": []
+      }
     },
     {
       "glyph": "棁",
@@ -599,6 +901,7 @@
           "traditional": "棁",
           "simplified": "棁",
           "pinyin": "zhuo1",
+          "displayPinyin": "zhuō",
           "glosses": [
             "(wooden) stick",
             "roof beam"
@@ -608,8 +911,14 @@
       "wiktionarySubsetMatches": [],
       "reviewFlags": [
         "The two forms have different recorded primary tones (梲 zhuó; 棁 zhuō). Regional table mapping does not authorize sharing pronunciation.",
-        "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions."
-      ]
+        "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions.",
+        "Unihan kDefinition is a character-level overview, not an explicit mapping of each gloss to each reading."
+      ],
+      "reviewFinding": "Unihan kMandarin and CC-CEDICT agree on zhuō. Unihan additionally records tuō and ruì in kHanyuPinyin, without per-reading English. Do not copy 梲 zhuó or distribute these glosses among the extra readings.",
+      "currentApp": {
+        "exactCharactersRecord": null,
+        "sourceMentionedRecords": []
+      }
     },
     {
       "glyph": "涗",
@@ -640,7 +949,12 @@
       "wiktionarySubsetMatches": [],
       "reviewFlags": [
         "Pinyin is available, but no English was found in the checked Unihan/CC-CEDICT sources. Another exact-headword source is needed."
-      ]
+      ],
+      "reviewFinding": "No English was found in the checked Unihan/CC-CEDICT sources. The recorded pinyin and any extra readings are shown below; no translation is borrowed from another form.",
+      "currentApp": {
+        "exactCharactersRecord": null,
+        "sourceMentionedRecords": []
+      }
     },
     {
       "glyph": "涚",
@@ -678,7 +992,12 @@
       "reviewFlags": [
         "Pinyin is available, but no English was found in the checked Unihan/CC-CEDICT sources. Another exact-headword source is needed.",
         "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions."
-      ]
+      ],
+      "reviewFinding": "No English was found in the checked Unihan/CC-CEDICT sources. The recorded pinyin and any extra readings are shown below; no translation is borrowed from another form.",
+      "currentApp": {
+        "exactCharactersRecord": null,
+        "sourceMentionedRecords": []
+      }
     },
     {
       "glyph": "溼",
@@ -733,6 +1052,7 @@
           "traditional": "溼",
           "simplified": "湿",
           "pinyin": "shi1",
+          "displayPinyin": "shī",
           "glosses": [
             "variant of 濕|湿[shi1]"
           ]
@@ -740,8 +1060,49 @@
       ],
       "wiktionarySubsetMatches": [],
       "reviewFlags": [
-        "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions."
-      ]
+        "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions.",
+        "Unihan kDefinition is a character-level overview, not an explicit mapping of each gloss to each reading."
+      ],
+      "reviewFinding": "Both sources record shī. Unihan supplies damp/moist/moisture; CC-CEDICT supplies a variant description. No primary-reading disagreement is shown.",
+      "currentApp": {
+        "exactCharactersRecord": null,
+        "sourceMentionedRecords": [
+          {
+            "recordId": "Characters:湿",
+            "glyph": "湿",
+            "recordedRow": [
+              "湿",
+              "shī",
+              "wet, moist, humid, damp; illness",
+              "12 strokes · 水 radical",
+              "Simplified"
+            ],
+            "currentPinyin": "shī",
+            "primaryPinyin": "shī",
+            "combinedMeaning": "wet, moist, humid, damp; illness",
+            "readingMeanings": null,
+            "readingMeaningsSource": null,
+            "readingMeaningsSourceUrl": null
+          },
+          {
+            "recordId": "Characters:濕",
+            "glyph": "濕",
+            "recordedRow": [
+              "濕",
+              "shī",
+              "wet, moist, humid, damp; an illness",
+              "17 strokes · 水 radical",
+              "Traditional"
+            ],
+            "currentPinyin": "shī",
+            "primaryPinyin": "shī",
+            "combinedMeaning": "wet, moist, humid, damp; an illness",
+            "readingMeanings": null,
+            "readingMeaningsSource": null,
+            "readingMeaningsSourceUrl": null
+          }
+        ]
+      }
     },
     {
       "glyph": "糭",
@@ -784,13 +1145,61 @@
           "traditional": "糭",
           "simplified": "糭",
           "pinyin": "zong4",
+          "displayPinyin": "zòng",
           "glosses": [
             "old variant of 粽[zong4]"
           ]
         }
       ],
       "wiktionarySubsetMatches": [],
-      "reviewFlags": []
+      "reviewFlags": [
+        "Unihan kDefinition is a character-level overview, not an explicit mapping of each gloss to each reading."
+      ],
+      "reviewFinding": "Both sources record zòng. Unihan supplies rice dumpling; CC-CEDICT identifies an old variant of 粽. No primary-reading disagreement is shown.",
+      "currentApp": {
+        "exactCharactersRecord": null,
+        "sourceMentionedRecords": [
+          {
+            "recordId": "Characters:粽",
+            "glyph": "粽",
+            "recordedRow": [
+              "粽",
+              "zòng",
+              "dumpling made of glutinous rice",
+              "14 strokes · 米 radical",
+              "Common"
+            ],
+            "currentPinyin": "zòng",
+            "primaryPinyin": "zòng",
+            "combinedMeaning": "dumpling made of glutinous rice",
+            "readingMeanings": null,
+            "readingMeaningsSource": null,
+            "readingMeaningsSourceUrl": null
+          },
+          {
+            "recordId": "Characters:糉",
+            "glyph": "糉",
+            "recordedRow": [
+              "糉",
+              "zòng",
+              "dumpling made of glutinous rice",
+              "15 strokes · 米 radical",
+              "Traditional"
+            ],
+            "currentPinyin": "zòng",
+            "primaryPinyin": "zòng",
+            "combinedMeaning": "dumpling made of glutinous rice",
+            "readingMeanings": [
+              {
+                "reading": "zòng",
+                "meaning": "variant of 粽 (zòng)"
+              }
+            ],
+            "readingMeaningsSource": "Unicode Unihan 17.0.0 (Unicode License V3); exact-headword CC-CEDICT, MDBG/community contributors (CC BY-SA 4.0); English Wiktionary contributors via the frozen Kaikki Chinese snapshot (see source notices).",
+            "readingMeaningsSourceUrl": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=7CC9"
+          }
+        ]
+      }
     },
     {
       "glyph": "蒀",
@@ -828,7 +1237,12 @@
       "reviewFlags": [
         "Pinyin is available, but no English was found in the checked Unihan/CC-CEDICT sources. Another exact-headword source is needed.",
         "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions."
-      ]
+      ],
+      "reviewFinding": "No English was found in the checked Unihan/CC-CEDICT sources. The recorded pinyin and any extra readings are shown below; no translation is borrowed from another form.",
+      "currentApp": {
+        "exactCharactersRecord": null,
+        "sourceMentionedRecords": []
+      }
     },
     {
       "glyph": "蒕",
@@ -859,7 +1273,12 @@
       "wiktionarySubsetMatches": [],
       "reviewFlags": [
         "Pinyin is available, but no English was found in the checked Unihan/CC-CEDICT sources. Another exact-headword source is needed."
-      ]
+      ],
+      "reviewFinding": "No English was found in the checked Unihan/CC-CEDICT sources. The recorded pinyin and any extra readings are shown below; no translation is borrowed from another form.",
+      "currentApp": {
+        "exactCharactersRecord": null,
+        "sourceMentionedRecords": []
+      }
     },
     {
       "glyph": "蔘",
@@ -908,6 +1327,7 @@
           "traditional": "蔘",
           "simplified": "蔘",
           "pinyin": "shen1",
+          "displayPinyin": "shēn",
           "glosses": [
             "ginseng"
           ]
@@ -915,8 +1335,49 @@
       ],
       "wiktionarySubsetMatches": [],
       "reviewFlags": [
-        "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions."
-      ]
+        "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions.",
+        "Unihan kDefinition is a character-level overview, not an explicit mapping of each gloss to each reading."
+      ],
+      "reviewFinding": "The primary field and CC-CEDICT agree on shēn, and both include ginseng. Unihan also has huge in its aggregate definition and sān/sǎn in kHanyuPinyin; those fields do not bind huge to any specific reading.",
+      "currentApp": {
+        "exactCharactersRecord": null,
+        "sourceMentionedRecords": [
+          {
+            "recordId": "Characters:參",
+            "glyph": "參",
+            "recordedRow": [
+              "參",
+              "cān",
+              "take part in, intervene; ginseng",
+              "11 strokes · 厶 radical",
+              "Traditional"
+            ],
+            "currentPinyin": "cān / sān / cēn / shēn",
+            "primaryPinyin": "cān",
+            "combinedMeaning": "take part in, intervene; ginseng",
+            "readingMeanings": [
+              {
+                "reading": "cān",
+                "meaning": "to take part in; to participate; to join; to attend; to counsel; unequal; varied; irregular; uneven; not uniform; abbr. for 參議院 / 参议院 Senate, Upper House"
+              },
+              {
+                "reading": "sān",
+                "meaning": "three (banker's anti-fraud numeral)"
+              },
+              {
+                "reading": "cēn",
+                "meaning": "used in 參差 / 参差 (cēn cī)"
+              },
+              {
+                "reading": "shēn",
+                "meaning": "ginseng; one of the 28 constellations"
+              }
+            ],
+            "readingMeaningsSource": "CC-CEDICT (MDBG), 24 November 2026 preserved release; exact single-glyph headword entries. English glosses adapted only for source-reference typography under CC BY-SA 4.0; source-derived import, not independent linguistic certification.",
+            "readingMeaningsSourceUrl": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdqb=%E5%8F%83"
+          }
+        ]
+      }
     },
     {
       "glyph": "輼",
@@ -964,6 +1425,7 @@
           "traditional": "輼",
           "simplified": "輼",
           "pinyin": "wen1",
+          "displayPinyin": "wēn",
           "glosses": [
             "variant of 轀|辒, hearse"
           ]
@@ -972,7 +1434,47 @@
       "wiktionarySubsetMatches": [],
       "reviewFlags": [
         "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions."
-      ]
+      ],
+      "reviewFinding": "CC-CEDICT supplies wēn and a variant/hearse description; Unihan has no English definition. Unihan also records yūn without reading-specific English. Do not assign hearse to yūn by inference.",
+      "currentApp": {
+        "exactCharactersRecord": null,
+        "sourceMentionedRecords": [
+          {
+            "recordId": "Characters:轀",
+            "glyph": "轀",
+            "recordedRow": [
+              "轀",
+              "wēn",
+              "hearse",
+              "17 strokes · 車 radical",
+              "Traditional"
+            ],
+            "currentPinyin": "wēn",
+            "primaryPinyin": "wēn",
+            "combinedMeaning": "hearse",
+            "readingMeanings": null,
+            "readingMeaningsSource": null,
+            "readingMeaningsSourceUrl": null
+          },
+          {
+            "recordId": "Characters:辒",
+            "glyph": "辒",
+            "recordedRow": [
+              "辒",
+              "wēn",
+              "hearse",
+              "13 strokes · 車 radical",
+              "Simplified"
+            ],
+            "currentPinyin": "wēn",
+            "primaryPinyin": "wēn",
+            "combinedMeaning": "hearse",
+            "readingMeanings": null,
+            "readingMeaningsSource": null,
+            "readingMeaningsSourceUrl": null
+          }
+        ]
+      }
     },
     {
       "glyph": "醖",
@@ -1033,6 +1535,7 @@
           "traditional": "醖",
           "simplified": "醖",
           "pinyin": "yun4",
+          "displayPinyin": "yùn",
           "glosses": [
             "variant of 醞|酝[yun4]"
           ]
@@ -1040,8 +1543,49 @@
       ],
       "wiktionarySubsetMatches": [],
       "reviewFlags": [
-        "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions."
-      ]
+        "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions.",
+        "Unihan kDefinition is a character-level overview, not an explicit mapping of each gloss to each reading."
+      ],
+      "reviewFinding": "Both sources record yùn. Unihan supplies liquor; CC-CEDICT supplies a variant description. Preserve those exact source choices rather than silently replacing one with an expanded target definition.",
+      "currentApp": {
+        "exactCharactersRecord": null,
+        "sourceMentionedRecords": [
+          {
+            "recordId": "Characters:酝",
+            "glyph": "酝",
+            "recordedRow": [
+              "酝",
+              "yùn",
+              "liquor, spirits, wine; ferment",
+              "11 strokes · 酉 radical",
+              "Simplified"
+            ],
+            "currentPinyin": "yùn",
+            "primaryPinyin": "yùn",
+            "combinedMeaning": "liquor, spirits, wine; ferment",
+            "readingMeanings": null,
+            "readingMeaningsSource": null,
+            "readingMeaningsSourceUrl": null
+          },
+          {
+            "recordId": "Characters:醞",
+            "glyph": "醞",
+            "recordedRow": [
+              "醞",
+              "yùn",
+              "liquor, spirits, wine; ferment",
+              "17 strokes · 酉 radical",
+              "Traditional"
+            ],
+            "currentPinyin": "yùn",
+            "primaryPinyin": "yùn",
+            "combinedMeaning": "liquor, spirits, wine; ferment",
+            "readingMeanings": null,
+            "readingMeaningsSource": null,
+            "readingMeaningsSourceUrl": null
+          }
+        ]
+      }
     },
     {
       "glyph": "鋭",
@@ -1091,8 +1635,49 @@
       "cedictEntries": [],
       "wiktionarySubsetMatches": [],
       "reviewFlags": [
-        "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions."
-      ]
+        "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions.",
+        "Unihan kDefinition is a character-level overview, not an explicit mapping of each gloss to each reading."
+      ],
+      "reviewFinding": "Unihan is the only checked English source: ruì plus the character-level definition sharp. Its additional duì/yuè readings are not supplied with per-reading definitions; no exact CC-CEDICT row was found.",
+      "currentApp": {
+        "exactCharactersRecord": null,
+        "sourceMentionedRecords": [
+          {
+            "recordId": "Characters:銳",
+            "glyph": "銳",
+            "recordedRow": [
+              "銳",
+              "ruì",
+              "sharp, keen, acute, pointed",
+              "15 strokes · 金 radical",
+              "Traditional"
+            ],
+            "currentPinyin": "ruì",
+            "primaryPinyin": "ruì",
+            "combinedMeaning": "sharp, keen, acute, pointed",
+            "readingMeanings": null,
+            "readingMeaningsSource": null,
+            "readingMeaningsSourceUrl": null
+          },
+          {
+            "recordId": "Characters:锐",
+            "glyph": "锐",
+            "recordedRow": [
+              "锐",
+              "ruì",
+              "sharp, keen, acute, pointed",
+              "12 strokes · 金 radical",
+              "Simplified"
+            ],
+            "currentPinyin": "ruì",
+            "primaryPinyin": "ruì",
+            "combinedMeaning": "sharp, keen, acute, pointed",
+            "readingMeanings": null,
+            "readingMeaningsSource": null,
+            "readingMeaningsSourceUrl": null
+          }
+        ]
+      }
     },
     {
       "glyph": "閲",
@@ -1142,8 +1727,49 @@
       "cedictEntries": [],
       "wiktionarySubsetMatches": [],
       "reviewFlags": [
-        "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions."
-      ]
+        "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions.",
+        "Unihan kDefinition is a character-level overview, not an explicit mapping of each gloss to each reading."
+      ],
+      "reviewFinding": "Unihan supplies yuè and examine. No exact CC-CEDICT row was found, so there is no second checked English entry to compare.",
+      "currentApp": {
+        "exactCharactersRecord": null,
+        "sourceMentionedRecords": [
+          {
+            "recordId": "Characters:閱",
+            "glyph": "閱",
+            "recordedRow": [
+              "閱",
+              "yuè",
+              "examine, inspect, review, read",
+              "15 strokes · 門 radical",
+              "Traditional"
+            ],
+            "currentPinyin": "yuè",
+            "primaryPinyin": "yuè",
+            "combinedMeaning": "examine, inspect, review, read",
+            "readingMeanings": null,
+            "readingMeaningsSource": null,
+            "readingMeaningsSourceUrl": null
+          },
+          {
+            "recordId": "Characters:阅",
+            "glyph": "阅",
+            "recordedRow": [
+              "阅",
+              "yuè",
+              "examine, inspect, review, read",
+              "10 strokes · 門 radical",
+              "Simplified"
+            ],
+            "currentPinyin": "yuè",
+            "primaryPinyin": "yuè",
+            "combinedMeaning": "examine, inspect, review, read",
+            "readingMeanings": null,
+            "readingMeaningsSource": null,
+            "readingMeaningsSourceUrl": null
+          }
+        ]
+      }
     },
     {
       "glyph": "鰛",
@@ -1198,6 +1824,7 @@
           "traditional": "鰛",
           "simplified": "鰛",
           "pinyin": "wen1",
+          "displayPinyin": "wēn",
           "glosses": [
             "variant of 鰮|鳁, sardine"
           ]
@@ -1205,8 +1832,14 @@
       ],
       "wiktionarySubsetMatches": [],
       "reviewFlags": [
-        "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions."
-      ]
+        "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions.",
+        "Unihan kDefinition is a character-level overview, not an explicit mapping of each gloss to each reading."
+      ],
+      "reviewFinding": "Both sources record wēn. Unihan supplies sardine; CC-CEDICT supplies a variant/sardine description. No primary-reading disagreement is shown.",
+      "currentApp": {
+        "exactCharactersRecord": null,
+        "sourceMentionedRecords": []
+      }
     },
     {
       "glyph": "鰮",
@@ -1255,13 +1888,21 @@
           "traditional": "鰮",
           "simplified": "鳁",
           "pinyin": "wen1",
+          "displayPinyin": "wēn",
           "glosses": [
             "sardine"
           ]
         }
       ],
       "wiktionarySubsetMatches": [],
-      "reviewFlags": []
+      "reviewFlags": [
+        "Unihan kDefinition is a character-level overview, not an explicit mapping of each gloss to each reading."
+      ],
+      "reviewFinding": "Both sources record wēn and sardine. No primary-reading disagreement is shown.",
+      "currentApp": {
+        "exactCharactersRecord": null,
+        "sourceMentionedRecords": []
+      }
     }
   ]
 }

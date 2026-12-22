@@ -45,7 +45,14 @@ checks missing exact forms against the pinned Unicode 17 archive, the reading
 manifest's CC-CEDICT export and the preserved Wiktionary subset. It writes the
 [lexical-source report](../../../reports/regional-character-import-sources.md) and
 [exact evidence](../../../reports/regional-character-import-sources.json), with
-independent readings/senses and conflicts retained. It requires the existing
+each source's actual readings/English, aggregate-vs-per-reading scope and review
+findings shown explicitly. Its read-only Node bridge,
+[`export-regional-review-context.mjs`](../../../scripts/export-regional-review-context.mjs),
+uses shared hydration/reading adapters to show existing source-mentioned Characters
+records with current readings and validated per-reading meanings. These records
+are context only, never borrowed definitions for a missing glyph. The editorial
+findings bind the unchanged Unihan archive and CC-CEDICT release; source changes
+require rechecking them. The audit requires the existing
 ignored Unicode archive at
 `../stroke-names/component-review/raw/Unihan-17.0.0.zip` and never imports records.
 

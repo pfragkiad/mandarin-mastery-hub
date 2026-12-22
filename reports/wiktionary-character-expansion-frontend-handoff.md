@@ -273,9 +273,15 @@ The [source-availability follow-up](regional-character-import-sources.md) checks
 the 23 exact forms absent from Characters: 17 have readings and English together
 in pinned Unihan or CC-CEDICT, while 挩、捝、涗、涚、蒀、蒕 have pinyin only in
 those sources. None has an exact headword in the preserved Wiktionary subset.
-Source conflicts remain explicit: 叄 has Unihan cān vs CC-CEDICT sān with different
-glosses; 搵's Cantonese wěn entry must remain separate from literary Mandarin wèn;
+Source differences remain explicit: 叄 has Unihan cān vs CC-CEDICT sān with different
+source coverage; its Unihan aggregate definition does not bind ginseng to cān.
+搵's Cantonese wěn entry must remain separate from literary Mandarin wèn;
 梲/棁 have different primary tones. This is an offline source review, not an import.
+Every candidate now has an explicit source-by-source reading/English comparison,
+the actual review finding and existing source-mentioned app records. The latter
+come through the shared hydration/reading adapters, so 參 shows its current
+cān/sān/cēn/shēn split rather than only the original combined tuple. The English
+and readings of those context records never become the missing form's own data.
 
 Audit portability: the earlier five cross-checkout checksum mismatches were caused
 by CRLF/LF differences in repository JSON/TypeScript. Their fingerprints now
