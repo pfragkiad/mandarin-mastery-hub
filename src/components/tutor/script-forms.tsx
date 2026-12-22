@@ -78,7 +78,8 @@ export function ScriptForms({ glyph, kind = 'Characters', destination = 'referen
   const family = grouping === 'card' && kind === 'Components' ? componentFamilyGroup(glyph) : undefined;
   const totalForms = forms.length + sourceVariants.length;
   if (totalForms < 2) return null;
-  const regionalTag = kind === 'Characters' && !family ? (hanzi: string) => regionalTraditionalTag(glyph, hanzi) : () => null;
+  const regionalTriple = kind === 'Characters' && !family ? regionalTraditionalTriple(glyph) : null;
+  const regionalTag = regionalTriple ? (hanzi: string) => regionalTraditionalTag(glyph, hanzi) : () => null;
   const formLabel = (hanzi: string, script: string | undefined) => {
     const tag = regionalTag(hanzi);
     if (tag) return `Traditional (${tag})`;
@@ -125,7 +126,7 @@ export function ScriptForms({ glyph, kind = 'Characters', destination = 'referen
   return <div className={`radical-family-section script-forms${layout === 'switch' ? ' form-switch' : ''}`}>
     {!hideLabel && <h3 className="eyebrow flex-wrap"><span>{family ? 'COMPONENT FORMS' : 'SCRIPT FORMS'}</span><SourceInfo inline className="detail-footnote"><ScriptFormsNote forms={forms} family={family}/></SourceInfo></h3>}
     {switchNote && !verifiedForm ? <div className="form-switch-row">{formList}<SourceInfo inline align="end" className="detail-footnote" label="About these forms">{switchNote}</SourceInfo></div> : formList}
-    {!family && <AssociationNotes forms={forms.map(entry => entry.hanzi)}/>}
+    {!family && !regionalTriple && <AssociationNotes forms={forms.map(entry => entry.hanzi)}/>}
   </div>;
 }
 

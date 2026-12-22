@@ -82,4 +82,12 @@ describe('Spelling notes drawer keeps its content and hides its evidence behind 
     expect(screen.getByText(EVIDENCE)).toBeVisible();
     expect(screen.getByRole('link', { name: 'Source' })).toHaveAttribute('href', SOURCE_URL);
   });
+
+  it('omits Spelling notes on clean regional Traditional (TW)/(HK) triples', () => {
+    for (const glyph of ['湿', '溼', '濕', '说', '卫']) {
+      const container = renderDetails(glyph);
+      expect(container.querySelector('.association-notes')).toBeNull();
+      cleanup();
+    }
+  });
 });
