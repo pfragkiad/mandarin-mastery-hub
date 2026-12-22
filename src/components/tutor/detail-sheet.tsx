@@ -182,14 +182,20 @@ export function useDetailSheetResize(storageKey = 'tutor-detail-width', heightSt
  * off; the width clamp (hintSheetWidth) keeps it inside the screen instead. Any title-drag
  * translate stays separate, so a moved form resizes from its new position. */
 export function usePopoverLeftPin(sheet: React.RefObject<HTMLDivElement | null>, anchor: () => Element | null | undefined) {
-  const [pin, setPin] = useState<{ alignOffset: number; side: 'top' | 'bottom' | 'left' | 'right' } | null>(null);
+  const [pin, setPin] = useState<{ alignOffset: number; sideOffset?: number; side: 'top' | 'bottom' } | null>(null);
   const begin = () => {
     const wrapper = sheet.current?.parentElement;
     const target = anchor();
     const side = sheet.current?.dataset['side'];
-    if (!wrapper || !target || (side !== 'top' && side !== 'bottom')) return;
+    if (!wrapper || !target || !side) return;
+    const wr = wrapper.getBoundingClientRect();
+    const tr = target.getBoundingClientRect();
     // The wrapper holds the positioner's own offset, without the form's drag translate.
-    setPin({ alignOffset: wrapper.getBoundingClientRect().left - target.getBoundingClientRect().left, side });
+    if (side === 'top' || side === 'bottom') {
+      setPin({ alignOffset: wr.left - tr.left, side });
+    } else if (side === 'left' || side === 'right') {
+      setPin({ alignOffset: wr.left - tr.left, sideOffset: wr.top - tr.bottom, side: 'bottom' });
+    }
   };
   return { begin, release: () => setPin(null), props: pin ? { ...pin, align: 'start' as const, avoidCollisions: false } : {} };
 }

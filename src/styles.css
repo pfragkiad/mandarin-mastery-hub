@@ -5092,7 +5092,7 @@ html:root .lesson-hints-toggle.is-toolbar strong { font-size: var(--ui-control-s
 .lesson-hint-card { --hint-text-size: 13px; --hint-text-line: 1.45; }
 /* Cap the actual positioned box, not its body: Radix measures this box when flipping
    and keeping it inside the viewport. Long/lazily loaded hint groups scroll intact. */
-.lesson-hint-card.lesson-hint-card { display: flex; flex-direction: column; width: min(var(--detail-sheet-width, 400px), calc(100vw - 48px)); min-width: min(320px, calc(100vw - 48px)); max-width: calc(100vw - 48px); max-height: min(calc(100dvh - 24px), var(--radix-popover-content-available-height, calc(100dvh - 24px))); overflow: visible; padding: 0; border-radius: var(--form-radius); border: 1px solid color-mix(in oklab, var(--border) 80%, var(--primary) 20%); background: var(--card); box-shadow: var(--shadow-popover); outline: none; }
+.lesson-hint-card.lesson-hint-card { display: flex; flex-direction: column; width: min(var(--detail-sheet-width, 400px), calc(100vw - 48px)); min-width: min(320px, calc(100vw - 48px)); max-width: calc(100vw - 48px); max-height: calc(100dvh - 48px); overflow: visible; padding: 0; border-radius: var(--form-radius); border: 1px solid color-mix(in oklab, var(--border) 80%, var(--primary) 20%); background: var(--card); box-shadow: var(--shadow-popover); outline: none; }
 /* Clip the content, not the shared outside grip; only the middle records scroll. */
 .lesson-hint-body { position: relative; display: flex; flex-direction: column; min-height: 0; width: 100%; overflow: hidden; border-radius: inherit; }
 /* Only records scroll; the hero/Close and footer retain their own fixed tracks. */
@@ -5101,7 +5101,8 @@ html:root .lesson-hints-toggle.is-toolbar strong { font-size: var(--ui-control-s
 .lesson-hint-body[aria-busy] > .section-placeholder { min-height: 0; overflow-y: auto; }
 .lesson-hint-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 /* The shared quick card groups translations, not records: each role retains its link. */
-.lesson-hint-header { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 12px; padding: 16px; flex: none; }
+.lesson-hint-header { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 12px; padding: 16px; flex: none; cursor: move; touch-action: none; user-select: none; }
+.lesson-hint-header :is(button, a) { cursor: pointer; }
 /* Shared pronunciation frames contain independent translation/role cards. */
 .lesson-hint-pronunciation-group { display: flex; flex-direction: column; gap: 10px; min-width: 0; padding: 12px; border: 1px solid var(--border); border-radius: var(--form-radius); }
 .lesson-hint-pronunciation-group > .lesson-hint-translation-reading { font-weight: 400; }

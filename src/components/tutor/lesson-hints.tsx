@@ -3,12 +3,13 @@ import { HintPill } from './click-hint';
 import { CopyHanzi } from './copy-hanzi';
 import { TileStampHint } from './tile-stamp-hint';
 import { glyphRadicalLinks } from '@/lib/glyph-presentation';
-import { useCallback, useContext, useEffect, useMemo, useRef, useState, type ComponentPropsWithoutRef, type HTMLAttributes, type KeyboardEvent, type MouseEvent, type ReactNode } from 'react';
+import { useCallback, useContext, useEffect, useLayoutEffect, useMemo, useRef, useState, type ComponentPropsWithoutRef, type HTMLAttributes, type KeyboardEvent, type MouseEvent, type ReactNode } from 'react';
 import { stableContext } from '@/lib/stable-context';
 import { Link, useLocation, useNavigate } from '@tanstack/react-router';
 import { ChevronRight } from 'lucide-react';
 import { CloseButton } from '@/components/ui/close-button';
 import { DetailSheetResizeHandle, floatingFormScrollKeys, floatingFormWheel, useDetailSheetResize, usePopoverLeftPin } from './detail-sheet';
+import { readingsDragDelta } from './readings-popup';
 import { Popover, PopoverAnchor, PopoverContent } from '@/components/ui/popover';
 import { detailTrail, historyEntry, rememberSoundDetail } from '@/lib/detail-trail';
 import { hintReadingKey, groupHintReadings, groupHintTranslations, hintReadingMatchesHero, lessonGlyphHint, lessonGlyphHintById, lessonGlyphHints, type LessonGlyphHint } from '@/lib/lesson-hints';
@@ -86,11 +87,66 @@ function ResizableHintContent({ children, anchor, ...props }: ComponentPropsWith
   // Like the readings popup, this form grows from its anchored edge, never at 2x speed,
   // and its left edge stays put when it is made narrower again.
   const sheetRef = useRef<HTMLDivElement | null>(null);
+  const [sheetNode, setSheetNode] = useState<HTMLDivElement | null>(null);
   const leftPin = usePopoverLeftPin(sheetRef, () => anchor);
   const resize = useDetailSheetResize('tutor-hint-width', undefined, true, { anchored: true, keepLeftEdge: true, onBegin: leftPin.begin });
+  const [position, setPosition] = useState({ x: 0, y: 0 });
+  const [clampY, setClampY] = useState(0);
+  const moving = useRef<{ x: number; y: number; left: number; top: number; width: number; height: number; offsetX: number; offsetY: number } | null>(null);
+  // Prefer placing the hint beside the anchor when 400px fits horizontally so it gets the
+  // full viewport height without covering the character or tone pair.
+  const placement = useMemo(() => {
+    if (typeof window === 'undefined') return { side: 'bottom' as const, align: 'start' as const };
+    const rect = anchor.getBoundingClientRect();
+    if (window.innerWidth - rect.right - 32 >= 400) return { side: 'right' as const, align: 'center' as const };
+    if (rect.left - 32 >= 400) return { side: 'left' as const, align: 'center' as const };
+    return { side: 'bottom' as const, align: 'start' as const };
+  }, [anchor]);
   // Another character reuses this mounted form: it is positioned afresh at its own anchor.
-  useEffect(() => { leftPin.release(); }, [anchor]);
-  return <PopoverContent {...props} {...leftPin.props} onKeyDown={floatingFormScrollKeys('.lesson-hint-scroll')} onWheel={floatingFormWheel('.lesson-hint-scroll')} ref={node => { sheetRef.current = node; resize.sheet.current = node; }} style={resize.style}>
+  useEffect(() => { leftPin.release(); setPosition({ x: 0, y: 0 }); setClampY(0); }, [anchor]);
+  // When a tall top/bottom hint uses the full viewport height, keep its outer box inside the
+  // 24px vertical margins instead of letting Radix clip it above or below the anchor.
+  useLayoutEffect(() => {
+    if (!sheetNode) return;
+    const adjust = () => {
+      if (moving.current) return;
+      const rect = sheetNode.getBoundingClientRect();
+      const margin = 24;
+      if (rect.height === 0) return;
+      if (rect.top < margin - 0.5) setClampY(prev => prev + Math.ceil(margin - rect.top));
+      else if (rect.bottom > window.innerHeight - margin + 0.5) setClampY(prev => prev - Math.ceil(rect.bottom - (window.innerHeight - margin)));
+    };
+    const frame = requestAnimationFrame(adjust);
+    const ro = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(adjust);
+    ro?.observe(sheetNode);
+    const wrapper = sheetNode.parentElement;
+    const mo = wrapper && typeof MutationObserver !== 'undefined' ? new MutationObserver(adjust) : null;
+    if (wrapper && mo) mo.observe(wrapper, { attributes: true, attributeFilter: ['style'] });
+    return () => { cancelAnimationFrame(frame); ro?.disconnect(); mo?.disconnect(); };
+  }, [sheetNode, anchor]);
+  const startDrag = (event: React.PointerEvent<HTMLDivElement>) => {
+    if (event.button !== 0 || !sheetRef.current) return;
+    const target = event.target as HTMLElement;
+    if (!target.closest('.lesson-hint-header') || target.closest('button, a, input, [role="button"]')) return;
+    event.preventDefault();
+    const rect = sheetRef.current.getBoundingClientRect();
+    moving.current = { x: event.clientX, y: event.clientY, left: rect.left, top: rect.top, width: rect.width, height: rect.height, offsetX: position.x, offsetY: position.y };
+    event.currentTarget.setPointerCapture(event.pointerId);
+  };
+  const moveDrag = (event: React.PointerEvent<HTMLDivElement>) => {
+    const drag = moving.current;
+    if (!drag) return;
+    setPosition({
+      x: drag.offsetX + readingsDragDelta(event.clientX - drag.x, drag.left, drag.width + 18, window.innerWidth),
+      y: drag.offsetY + readingsDragDelta(event.clientY - drag.y, drag.top, drag.height, window.innerHeight),
+    });
+  };
+  const endDrag = (event: React.PointerEvent<HTMLDivElement>) => {
+    if (!moving.current) return;
+    moving.current = null;
+    if (event.currentTarget.hasPointerCapture(event.pointerId)) event.currentTarget.releasePointerCapture(event.pointerId);
+  };
+  return <PopoverContent {...props} side={placement.side} align={placement.align} {...leftPin.props} onKeyDown={floatingFormScrollKeys('.lesson-hint-scroll')} onWheel={floatingFormWheel('.lesson-hint-scroll')} onPointerDown={startDrag} onPointerMove={moveDrag} onPointerUp={endDrag} onPointerCancel={() => { moving.current = null; }} ref={node => { sheetRef.current = node; resize.sheet.current = node; setSheetNode(node); }} style={{ ...resize.style, translate: `${position.x}px ${position.y + clampY}px` }}>
     {children}
     <DetailSheetResizeHandle resize={resize} label="Resize hint form"/>
   </PopoverContent>;
