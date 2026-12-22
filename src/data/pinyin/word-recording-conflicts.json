@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "generator": "scripts/audit-pronunciation-recordings.mjs",
+  "note": "Source-index label differs from the displayed reading; metadata evidence only, no listening review.",
+  "conflicts": [
+    {
+      "word": "歌",
+      "reading": "gē",
+      "file": "cmn-638fb020bd58.mp3",
+      "sourceReading": "gēge"
+    },
+    {
+      "word": "还",
+      "reading": "hái",
+      "file": "cmn-5d26e0f8d773.mp3",
+      "sourceReading": "huàn"
+    },
+    {
+      "word": "了",
+      "reading": "le",
+      "file": "missing-e2dafa559bf7224a.mp3",
+      "sourceReading": "liǎo"
+    },
+    {
+      "word": "哪",
+      "reading": "nǎ",
+      "file": "cmn-dd32c3731346.mp3",
+      "sourceReading": "na"
+    },
+    {
+      "word": "只",
+      "reading": "zhī",
+      "file": "cmn-97e234dd55bd.mp3",
+      "sourceReading": "zhǐ"
+    },
+    {
+      "word": "啊",
+      "reading": "a",
+      "file": "missing-863b8ff6668e7500.mp3",
+      "sourceReading": "ā"
+    },
+    {
+      "word": "长",
+      "reading": "cháng",
+      "file": "missing-e6d403dc4d33d39b.mp3",
+      "sourceReading": "zhǎng"
+    },
+    {
+      "word": "得",
+      "reading": "de",
+      "file": "missing-711fc4ac268c8e54.mp3",
+      "sourceReading": "děi"
+    },
+    {
+      "word": "地",
+      "reading": "de",
+      "file": "missing-c136e9608bba70f6.mp3",
+      "sourceReading": "dì"
+    },
+    {
+      "word": "得",
+      "reading": "dé",
+      "file": "missing-c051c5712c7cd822.mp3",
+      "sourceReading": "děi"
+    },
+    {
+      "word": "为",
+      "reading": "wéi",
+      "file": "missing-93ea13bff093b367.mp3",
+      "sourceReading": "wèi"
+    },
+    {
+      "word": "为",
+      "reading": "wéi",
+      "file": "missing-93ea13bff093b367.mp3",
+      "sourceReading": "wèi"
+    }
+  ]
+}

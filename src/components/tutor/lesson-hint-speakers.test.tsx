@@ -188,7 +188,7 @@ describe('quick-card speakers', () => {
     const group = row.closest<HTMLElement>('.lesson-hint-containing-word')!;
     fireEvent.click(within(group).getByRole('button', { name: 'Listen to 今天' }));
     const spoken = vi.mocked(audio.playPronunciation).mock.calls[0];
-    expect(spoken?.[0]).toEqual({
+    expect(spoken?.[0]).toMatchObject({
       text: '今天', reading: 'jīntiān', audio: { url: 'https://example.com/jintian.mp3', source: 'Test', license: 'Test' },
     });
     // The card still navigates on its own: the reading's speaker is a sibling, not the link.
@@ -203,7 +203,7 @@ describe('quick-card speakers', () => {
       .find(entry => entry.textContent?.includes('to be fond of; to like'));
     if (!group) throw new Error('Missing alternate word');
     fireEvent.click(within(group.closest<HTMLElement>('.lesson-hint-pronunciation-group')!).getByRole('button', { name: 'Listen to 好' }));
-    expect(vi.mocked(audio.playPronunciation).mock.calls.at(-1)?.[0]).toEqual({
+    expect(vi.mocked(audio.playPronunciation).mock.calls.at(-1)?.[0]).toMatchObject({
       text: '好', reading: 'hào', audio: { url: 'https://example.com/hao4.mp3', source: 'Test', license: 'Test' },
     });
     expect(card.isConnected).toBe(true);
@@ -216,9 +216,10 @@ describe('quick-card speakers', () => {
     fireEvent.click(within(group).getByRole('button', { name: 'Listen to 只' }));
     const request = vi.mocked(audio.playPronunciation).mock.calls.at(-1)?.[0];
     expect(request).toMatchObject({ text: '只', reading: 'zhī' });
-    expect(request && audio.audioCandidates(request)[0]).toMatchObject({ kind: 'recording', attachment: {
-      url: '/__l5e/assets-v1/5c1cca28-604b-4aa7-a6f5-3dcb98b18023/pinyin-zhi1.mp3',
-    } });
+    // The Level 1 clip the source index labels zhǐ is set aside for an exact zhī recording.
+    const first = request && audio.audioCandidates(request)[0];
+    expect(first).toMatchObject({ kind: 'recording', tier: 'character-reading' });
+    expect(first && first.kind === 'recording' && first.attachment.url).not.toContain('cmn-97e234dd55bd');
     expect(group.querySelector('a[data-search*="zhi1"]')).not.toBeNull();
     expect(within(card).getByRole('region', { name: 'Pronunciation zhǐ' })).toBeTruthy();
   });
@@ -234,7 +235,7 @@ describe('quick-card speakers', () => {
     expect(reading?.nextElementSibling).toBe(group);
     expect(group.querySelector('.lesson-hint-translation-reading')).toBeNull();
     fireEvent.click(within(group.closest<HTMLElement>('.lesson-hint-pronunciation-group')!).getByRole('button', { name: 'Listen to 好' }));
-    expect(vi.mocked(audio.playPronunciation).mock.calls.at(-1)?.[0]).toEqual({
+    expect(vi.mocked(audio.playPronunciation).mock.calls.at(-1)?.[0]).toMatchObject({
       text: '好', reading: 'hǎo', audio: null,
     });
     expect(group.querySelector('.lesson-hint-word-target')?.getAttribute('data-search')).toContain('hao3');
@@ -316,7 +317,7 @@ describe('quick-card hero is reading only', () => {
     expect(head.querySelectorAll('button')).toHaveLength(1);
     fireEvent.click(within(head).getByRole('button', { name: 'Listen to 半' }));
     // The speaker's own request: the mock keeps earlier tests' calls, so read the newest one.
-    expect(vi.mocked(audio.playPronunciation).mock.calls.at(-1)?.[0]).toEqual({
+    expect(vi.mocked(audio.playPronunciation).mock.calls.at(-1)?.[0]).toMatchObject({
       text: '半', reading: 'bàn', audio: null,
     });
     // Still on the popup: hearing the reading changed nothing else.

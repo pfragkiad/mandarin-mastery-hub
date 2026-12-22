@@ -3,7 +3,7 @@ import { readingKey } from './reading-groups';
 // separate glyph row files (see public/data/catalog.md). Reference data stays out of page bundles.
 // Rows are mutated in place so synchronous readers retain their array references.
 import type { CharacterScript } from './learning-preferences';
-import { playPronunciation, audioMessage, recordingCandidates, type AudioAttachment, type AudioRequest, type CharacterReadingAudio } from './audio';
+import { playPronunciation, audioMessage, recordingCandidates, quarantinedSyllables, type AudioAttachment, type AudioRequest, type CharacterReadingAudio } from './audio';
 // Tiny sidecar shared with the Sound chart: exact neutral-tone word recordings.
 import neutralAudio from '@/data/pinyin/neutral-audio.json';
 import type { DecompositionNode } from './character-library';
@@ -391,7 +391,7 @@ export function loadCatalog(): Promise<void> {
 // The legacy shared yán clip was reported to pronounce mén. Its 25 bindings have
 // been replaced by reviewed Yue Tan recordings; keep the old asset ID quarantined
 // defensively so stale data can never reintroduce it, and preserve raw provenance.
-const excludedCharacterRecordings = new Set(['cmn-syl-yan2']);
+const excludedCharacterRecordings = new Set([...quarantinedSyllables].map(id => `cmn-syl-${id}`));
 // Neutral-tone syllables (no tone mark, e.g. 吧 ba, 地 de) never play the catalogue's
 // syllable bindings: the imported tone-5 clips turned out to be unrelated French speech
 // and were removed. The only neutral recordings are the Sound chart's exact word

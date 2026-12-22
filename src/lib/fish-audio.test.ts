@@ -102,8 +102,9 @@ describe("Fish pronunciation", () => {
     fetchMock.mockClear();
     expect(fishEligible("和！")).toBe(false);
     expect(fishEligible("你好")).toBe(true);
-    expect(audioCandidates({ text: "和", reading: "hé" })[0]?.label).toBe("Browser TTS");
-    expect(await playPronunciation({ text: "和", reading: "hé" })).toMatchObject({ ok: true, candidate: { label: "Browser TTS" } });
+    // No reading: a known reading would play the exact Sound chart syllable instead of speech.
+    expect(audioCandidates({ text: "和" })[0]?.label).toBe("Browser TTS");
+    expect(await playPronunciation({ text: "和" })).toMatchObject({ ok: true, candidate: { label: "Browser TTS" } });
     expect(fetchMock).not.toHaveBeenCalled();
     expect(synth.speak).toHaveBeenCalledOnce();
     expect(ttsAvailable("和")).toBe(true);

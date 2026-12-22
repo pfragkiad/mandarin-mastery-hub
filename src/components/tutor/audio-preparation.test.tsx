@@ -35,8 +35,9 @@ it('waits for the browser voice start event, rather than treating queued speech 
   let utterance: SpeechSynthesisUtterance | undefined;
   vi.stubGlobal('speechSynthesis', { getVoices: () => [{ lang: 'zh-CN' }], speak: (value: SpeechSynthesisUtterance) => { utterance = value; }, cancel() {}, resume() {} });
   vi.stubGlobal('SpeechSynthesisUtterance', class { constructor(public text: string) {} });
-  render(<AudioPlaybackIcon text="唯" reading="wéi"/>);
-  await act(async () => { expect(await playPronunciation({ text: '唯', reading: 'wéi' })).toMatchObject({ ok: true }); });
+  // Multi-character text: a one-character reading would play its exact Sound chart syllable.
+  render(<AudioPlaybackIcon text="唯一" reading="wéiyī"/>);
+  await act(async () => { expect(await playPronunciation({ text: '唯一', reading: 'wéiyī' })).toMatchObject({ ok: true }); });
   expect(screen.getByRole('status', { name: 'Preparing audio' })).toBeInTheDocument();
   act(() => { utterance?.onstart?.call(utterance, {} as SpeechSynthesisEvent); });
   expect(audioPreparation()).toBeNull();

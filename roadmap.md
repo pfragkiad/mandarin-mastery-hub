@@ -1,4 +1,4 @@
 # Current request
-- [x] Add Print sheet and Find similar to the shared hint footer.
-- [x] Verify movable hints across regular and special layouts, including Sounds and Lessons.
-- [x] Check live print-sheet and similar-search navigation, and run focused tests.
+- [x] Replace per-word recording corrections with one generic rule driven by a generated source-label check.
+- [x] Fix remaining mismatched one-character words (长, 得, 为, 哪, 歌, 地).
+- [ ] 了 le and 啊 a: need the owner to listen; no other exact recording exists.

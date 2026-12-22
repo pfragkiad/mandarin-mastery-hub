@@ -1,41 +1,61 @@
 import { readCatalog } from '@/test/catalog-fixture';
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
-import { audioCandidates, pickMandarinVoice, clampRate, SLOW_RATE, pronunciationRate, pronunciationAvailable, playPronunciation } from './audio';
+import { audioCandidates, pickMandarinVoice, clampRate, SLOW_RATE, pronunciationRate, pronunciationAvailable, playPronunciation, loadSyllableRecordings } from './audio';
+import wordRecordingConflicts from '@/data/pinyin/word-recording-conflicts.json';
 import { characterAudioRequest, characterRecording, hydrateCatalog, isNeutralReading } from './catalog-store';
 const rec = { url: '/api/media/a.mp3', source: 'Shtooka', license: 'CC BY-SA 3.0 US', recordingKind: 'word' };
 const char = { url: '/api/media/zhong1.mp3', source: 'audio-cmn', license: 'CC BY-SA 3.0', recordingKind: 'syllable', glyph: '中', reading: 'zhōng' };
 describe('Audio fallback order', () => {
   const reportedZhi = { ...rec, url: '/__l5e/assets-v1/9c7c4d8f-ec3d-46b7-899a-a44aa7bf65c6/cmn-97e234dd55bd.mp3' };
-  it('plays the explicit zhī word reading instead of its reported zhǐ attachment, including hint requests', () => {
+  const reportedHai = { ...rec, url: '/__l5e/assets-v1/98dc819c-9845-4174-a9ed-d899133f5316/cmn-5d26e0f8d773.mp3' };
+  const syllable = (id: string) => ({ kind: 'recording', tier: 'character-reading', attachment: { url: expect.stringMatching(new RegExp(`/pinyin-${id}\\.mp3$`)), source: 'audio-cmn / Chen Wang', recordingKind: 'syllable' } });
+  it('keeps a source-conflicting clip until an exact recording of the reading is known', () => {
+    expect(audioCandidates({ text: '只', reading: 'zhī', audio: reportedZhi })[0]).toMatchObject({ tier: 'attached', attachment: reportedZhi });
+  });
+  it('sets aside every one-character word clip the source index labels with another reading', async () => {
+    await loadSyllableRecordings();
     for (const request of [
       { text: '只', reading: 'zhī', audio: reportedZhi },
       { text: '只', reading: 'zhī', audio: reportedZhi, characterAudio: [{ ...char, glyph: '只', reading: 'zhǐ' }] },
-    ]) {
-      expect(audioCandidates(request)[0]).toMatchObject({ kind: 'recording', tier: 'character-reading', attachment: {
-        url: '/__l5e/assets-v1/5c1cca28-604b-4aa7-a6f5-3dcb98b18023/pinyin-zhi1.mp3',
-        source: 'audio-cmn / Chen Wang', recordingKind: 'syllable',
-      } });
+    ]) expect(audioCandidates(request)[0]).toMatchObject(syllable('zhi1'));
+    expect(audioCandidates({ text: '还', reading: 'hái', audio: reportedHai })[0]).toMatchObject(syllable('hai2'));
+    // The generated list drives the rule: every tone 1–4 conflict resolves to its own syllable.
+    const tones: Record<string, string> = { 'gē': 'ge1', 'hái': 'hai2', 'nǎ': 'na3', 'zhī': 'zhi1', 'cháng': 'chang2', 'dé': 'de2', 'wéi': 'wei2' };
+    const toned = wordRecordingConflicts.conflicts.filter(c => !isNeutralReading(c.reading));
+    for (const c of toned) {
+      expect(tones[c.reading], `${c.word} ${c.reading}`).toBeDefined();
+      expect(audioCandidates({ text: c.word, reading: c.reading, audio: { ...rec, url: `/x/${c.file}` } })[0]).toMatchObject(syllable(tones[c.reading]!));
     }
   });
-  it('plays hái and huán for the two 还 words instead of the mis-bound Level 1 clip or browser speech', () => {
-    const reportedHai = { ...rec, url: '/__l5e/assets-v1/98dc819c-9845-4174-a9ed-d899133f5316/cmn-5d26e0f8d773.mp3' };
-    expect(audioCandidates({ text: '还', reading: 'hái', audio: reportedHai })[0]).toMatchObject({ kind: 'recording', attachment: { url: '/__l5e/assets-v1/135aa64d-113c-4f9e-8652-4e533967d799/pinyin-hai2.mp3', recordingKind: 'syllable' } });
-    expect(audioCandidates({ text: '还', reading: 'huán', audio: null })[0]).toMatchObject({ kind: 'recording', attachment: { url: '/__l5e/assets-v1/4f36e340-8ca2-4f45-afab-91bb84da2719/pinyin-huan2.mp3', recordingKind: 'syllable' } });
-    expect(audioCandidates({ text: '还', reading: 'huán', audio: rec })[0]).toMatchObject({ tier: 'attached', attachment: rec });
-    expect(audioCandidates({ text: '还', reading: 'hái', audio: rec })[0]).toMatchObject({ tier: 'attached', attachment: rec });
+  it('keeps a conflicting neutral-tone clip when no other exact recording exists, and swaps it when one does', async () => {
+    await loadSyllableRecordings();
+    const le = wordRecordingConflicts.conflicts.find(c => c.word === '了')!;
+    const attached = { ...rec, url: `/x/${le.file}` };
+    expect(audioCandidates({ text: '了', reading: 'le', audio: attached })[0]).toMatchObject({ tier: 'attached', attachment: attached });
+    const de = { ...char, glyph: '地', reading: 'de', url: '/x/de5.mp3' };
+    const di = wordRecordingConflicts.conflicts.find(c => c.word === '地')!;
+    expect(audioCandidates({ text: '地', reading: 'de', audio: { ...rec, url: `/x/${di.file}` }, characterAudio: [de] })[0]).toMatchObject({ tier: 'character-reading', attachment: de });
   });
-  it('preserves zhǐ and other exact attachments instead of overriding all readings of 只', () => {
+  it('plays the exact syllable for a one-character word without a recording instead of browser speech', async () => {
+    await loadSyllableRecordings();
+    expect(audioCandidates({ text: '还', reading: 'huán', audio: null })[0]).toMatchObject(syllable('huan2'));
+    expect(audioCandidates({ text: '还', reading: 'huán', audio: null, characterAudio: [{ ...char, glyph: '还', reading: 'hái' }] })[0]).toMatchObject(syllable('huan2'));
+  });
+  it('leaves unlisted attachments, multi-character words and toneless readings alone', async () => {
+    await loadSyllableRecordings();
+    expect(audioCandidates({ text: '还', reading: 'huán', audio: rec })[0]).toMatchObject({ tier: 'attached', attachment: rec });
     expect(audioCandidates({ text: '只', reading: 'zhǐ', audio: reportedZhi })[0]).toMatchObject({ tier: 'attached', attachment: reportedZhi });
-    expect(audioCandidates({ text: '只', reading: 'zhī', audio: rec })[0]).toMatchObject({ tier: 'attached', attachment: rec });
+    expect(audioCandidates({ text: '中国', reading: 'zhōngguó' }).map(c => c.kind)).toEqual(['tts']);
+    expect(audioCandidates({ text: '吗', reading: 'ma' }).map(c => c.kind)).toEqual(['tts']);
   });
   it('does not substitute a character primary recording for a different word reading', () => {
-    expect(audioCandidates({ text: '只', reading: 'zhī', characterAudio: [{ ...char, glyph: '只', reading: 'zhǐ' }] }).map(c => c.kind)).toEqual(['tts']);
+    expect(audioCandidates({ text: '只', reading: 'zhī', characterAudio: [{ ...char, glyph: '只', reading: 'zhǐ' }] }).some(c => c.kind === 'recording' && c.attachment.url === char.url)).toBe(false);
   });
   it('prefers the attached recording, then TTS', () => { expect(audioCandidates({ text: '中国', audio: rec }).map(c => c.kind)).toEqual(['recording', 'tts']); });
   it('uses a character recording only for the exact reading', () => {
     expect(audioCandidates({ text: '中', reading: 'zhōng', characterAudio: [char] })[0]).toMatchObject({ tier: 'character-reading' });
-    expect(audioCandidates({ text: '中', reading: 'zhòng', characterAudio: [char] }).map(c => c.kind)).toEqual(['tts']);
+    expect(audioCandidates({ text: '中', reading: 'zhòng', characterAudio: [char] }).some(c => c.kind === 'recording' && c.attachment.url === char.url)).toBe(false);
   });
   it('never builds a word from syllable recordings', () => { expect(audioCandidates({ text: '中国', reading: 'zhōng', characterAudio: [char] }).map(c => c.kind)).toEqual(['tts']); });
   it('labels TTS as Browser TTS', () => { expect(audioCandidates({ text: '水' })[0]?.label).toBe('Browser TTS'); });
@@ -83,9 +103,9 @@ describe('Character recording lookup', () => {
   });
   it('returns the exact-reading recording only when the reading is known', () => {
     expect(characterRecording('中', 'zhōng')?.url).toBe('/api/media/zhong1.mp3');
-    expect(characterRecording('中', 'zhòng')).toBeNull();
+    expect(characterRecording('中', 'zhòng')?.url).toMatch(/pinyin-zhong4\.mp3$/);
     expect(characterRecording('中')).toBeNull();
-    expect(characterRecording('水', 'shuǐ')).toBeNull();
+    expect(characterRecording('水', 'shuǐ')?.url).toMatch(/pinyin-shui3\.mp3$/);
   });
 });
 
@@ -126,14 +146,14 @@ describe('Neutral-tone character readings', () => {
     expect(characterRecording('著', 'zhe')?.url).toMatch(/hsk2-d0c1708fa56e7cbf\.mp3$/);
     // The toned reading keeps its own syllable clip.
     expect(characterRecording('地', 'dì')?.url).toBe('/di4.mp3');
-    // A toned reading never borrows the neutral recording.
-    expect(characterRecording('吧', 'bā')).toBeNull();
+    // A toned reading never borrows the neutral recording: it plays its own exact syllable.
+    expect(characterRecording('吧', 'bā')?.url).toMatch(/pinyin-ba1\.mp3$/);
     // Exact word recordings supply le / a / la / wa and the three newly reviewed neutral readings.
     expect(characterRecording('了', 'le')?.url).toMatch(/missing-e2dafa559bf7224a\.mp3$/);
     expect(characterRecording('啊', 'a')?.url).toMatch(/missing-863b8ff6668e7500\.mp3$/);
     expect(characterRecording('啦', 'la')?.url).toMatch(/hsk6-6ba151632e3cadb6\.mp3$/);
     expect(characterRecording('哇', 'wa')?.url).toMatch(/missing-8f80d73d89eea3e0\.mp3$/);
-    expect(characterRecording('哇', 'wā')).toBeNull();
+    expect(characterRecording('哇', 'wā')?.url).toMatch(/pinyin-wa1\.mp3$/);
     expect(characterRecording('过', 'guo')?.url).toMatch(/missing-9c307f8facc8ed33\.wav$/);
     expect(characterRecording('头', 'tou')?.url).toMatch(/missing-/);
     expect(characterRecording('子', 'zi')?.url).toMatch(/missing-/);
@@ -155,7 +175,7 @@ it('matches capitalised surname readings to the same-tone recording, never the p
   const she3 = { ...char, glyph: '舍', reading: 'shě' };
   const she4 = { ...char, glyph: '舍', reading: 'shè', url: '/she4.mp3' };
   expect(audioCandidates({ text: '舍', reading: 'Shè', characterAudio: [she3, she4] })[0]).toMatchObject({ attachment: she4 });
-  expect(audioCandidates({ text: '舍', reading: 'Shè', characterAudio: [she3] }).map(c => c.kind)).toEqual(['tts']);
+  expect(audioCandidates({ text: '舍', reading: 'Shè', characterAudio: [she3] }).some(c => c.kind === 'recording' && c.attachment.url === she3.url)).toBe(false);
   expect(audioCandidates({ text: '舍', reading: 'Shè', alternativeAudio: [she4] })[0]).toMatchObject({ attachment: she4 });
   hydrateCatalog(readCatalog());
   expect(audioCandidates(characterAudioRequest('舍', 'Shè'))[0]).toMatchObject({ kind: 'recording', tier: 'character-reading', attachment: { reading: 'shè' } });

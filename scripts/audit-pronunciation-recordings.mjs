@@ -86,6 +86,13 @@ for (const entry of words) {
   vocabulary.discrepancies.push({ id: entry.id, hskLevel: entry.hskLevel, hskIndex: entry.hsk_index, word: entry.simplified, displayed: entry.pinyinDisplay, sourceCandidates: candidates, coveredAlternates: covered, category, audio: entry.audio, listeningReviewed: false });
 }
 
+// Runtime sidecar for the generic audio rule: a one-character word whose attached clip the
+// pinned source index labels with another reading (no displayed alternative covered). The
+// app sets such a clip aside only where an exact recording of the displayed reading exists.
+const wordConflicts = { schemaVersion: 1, generator: 'scripts/audit-pronunciation-recordings.mjs', note: 'Source-index label differs from the displayed reading; metadata evidence only, no listening review.',
+  conflicts: vocabulary.discrepancies.filter(row => Array.from(row.word).length === 1 && row.sourceCandidates.length && !row.coveredAlternates.length)
+    .map(row => ({ word: row.word, reading: row.displayed, file: row.audio.url.split('/').pop(), sourceReading: row.sourceCandidates.map(item => item.reading).join(' / ') })) };
+
 const manifests = { matchedRows: 0, excludedRows: 0, attachedExcludedRows: [], changedIdentities: [] };
 const byId = new Map(words.map(entry => [entry.id, entry]));
 for (const level of [2, 3, 4, 5]) {
@@ -129,7 +136,7 @@ const lines = [
   'These are review candidates, not verified spoken errors. Source metadata itself can be wrong. Preserve IDs, source readings and recordings until the actual clips have been checked. Browser TTS is outside this recording audit.', '',
   'Evidence: [pinned source guide](../importer/data/hsk-audio/README.md), [exact JSON results](pronunciation-recording-audit.json).', '',
 ];
-for (const [name, value] of [['reports/pronunciation-recording-audit.json', `${JSON.stringify(report, null, 2)}\n`], ['reports/pronunciation-recording-audit.md', lines.join('\n')]]) {
+for (const [name, value] of [['src/data/pinyin/word-recording-conflicts.json', `${JSON.stringify(wordConflicts, null, 2)}\n`], ['reports/pronunciation-recording-audit.json', `${JSON.stringify(report, null, 2)}\n`], ['reports/pronunciation-recording-audit.md', lines.join('\n')]]) {
   if (args[0] === '--write') writeFileSync(new URL(name, root), value);
   if (args[0] === '--check') assert.equal(readFileSync(new URL(name, root), 'utf8').replaceAll('\r\n', '\n'), value, `${name} is stale`);
 }
