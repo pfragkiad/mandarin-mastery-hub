@@ -204,6 +204,12 @@ matching. Do not turn these into confirmed entries by inferring missing fields.
 
 ## Script-form wording review (2026-12-22)
 
+Current frontend status: synced `8e0d362bb`, which adds the separate `regionalForms`
+presentation layer, plain printed-shape notes and the printed-shape 1–1 marker.
+It supersedes the presentation gaps recorded in the earlier review below. The 23
+missing exact character entries are still pending import; the official-source
+follow-up at the end supplies concrete lexical proposals for the remaining gaps.
+
 Reviewed after syncing frontend commits through `53ddfdab0`. The latest commit
 changes 20 explanations (including 说), rather than 21. Its examples distinguish
 the mainland 2013 character list from the project's OpenCC regional conversion
@@ -217,7 +223,8 @@ The relationship data also keeps 数/數 in `verified1to1` (row 2999), records
 cards. The character-variant generator, reviewed meaning sidecar and etymology
 handoff all pass their current `--check` commands.
 
-Remaining frontend consistency work:
+Frontend consistency work identified at `53ddfdab0` (subsequently addressed by
+`8e0d362bb`):
 
 - **Visible wording:** 67 generated notes, including 兑/兌 and 温/溫, still start
   with the technical “8,105-character table without an Appendix 1 simplification
@@ -287,3 +294,14 @@ Audit portability: the earlier five cross-checkout checksum mismatches were caus
 by CRLF/LF differences in repository JSON/TypeScript. Their fingerprints now
 canonicalize CRLF to LF only; upstream source tables keep exact-byte SHA-256
 bindings. Both cases have regression coverage and a standing `AGENTS.md` rule.
+
+The later [official-source follow-up](regional-character-official-review.md)
+adds exact Taiwan MOE/CNS evidence and a qualified Hong Kong committee source for
+13 candidates. All six earlier description gaps now have direct official Chinese
+definitions or exact variant descriptions. These are concrete lexical proposals;
+translated English is labelled editorial and no character import is performed by
+the audit. 叄 has an exact MOE sān/formal-three entry; its Unihan overview stays
+preserved. 捝/涚/蒀 use explicit variant descriptions rather than borrowed full
+lexicons. 蒕 retains compound scope. Taiwan 梲 zhuó/tuō and Hong Kong 棁
+zhuō/tuō/ruì remain separate source statements; do not silently merge their tones
+or sense partitions. Unresolved 蔘 sǎn, 輼 yūn and 鋭 duì/yuè mappings remain held.

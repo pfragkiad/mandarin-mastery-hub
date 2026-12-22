@@ -51,6 +51,23 @@ def build():
     spec.loader.exec_module(audit)
     if coverage != audit.build_report():
         raise ValueError('Regional coverage inventory is stale; regenerate it first')
+    official_path = ROOT / 'importer/data/character-variants/official-lexical-review.json'
+    official_raw = official_path.read_bytes()
+    official = json.loads(official_raw)
+    if official['schemaVersion'] != 1:
+        raise ValueError('Unsupported official lexical review')
+    for record in official['records'].values():
+        if not record['primaryProposal'] or not record['englishProposal']:
+            raise ValueError('An official follow-up proposal is incomplete')
+        for source_id in record['sourceIds']:
+            if source_id not in official['sources']:
+                raise ValueError(f'Unbound official source: {source_id}')
+        for binding in record['sourceSenseBindings']:
+            if binding['sourceId'] not in record['sourceIds'] or any(source_id not in record['sourceIds'] for source_id in binding.get('contextSourceIds', [])):
+                raise ValueError('Sense proposal cites evidence outside its exact record review')
+            evidence = official['sources'][binding['sourceId']]
+            if binding['reading'] not in evidence.get('readings', []):
+                raise ValueError('Sense proposal lacks its recorded source reading')
     known = {row[0] for row in json.loads((ROOT / 'public/data/characters.json').read_text(encoding='utf-8'))['characters']}
     wanted = {glyph for entry in coverage['entries'] for glyph in [entry['sourceGlyph'], *entry['taiwan']['targets'], *entry['hongKong']['targets']]} - known
     archive_raw = ARCHIVE.read_bytes()
@@ -154,6 +171,7 @@ def build():
                         'completeSources': complete_sources, 'unihanFields': fields[glyph], 'cedictEntries': cc_rows[glyph],
                         'wiktionarySubsetMatches': wiki_rows[glyph], 'reviewFlags': flags,
                         'reviewFinding': FINDINGS.get(glyph, 'No English was found in the checked Unihan/CC-CEDICT sources. The recorded pinyin and any extra readings are shown below; no translation is borrowed from another form.'),
+                        'officialFollowup': official['records'].get(glyph),
                         'currentApp': {'exactCharactersRecord': context[glyph],
                                        'sourceMentionedRecords': [context[ref] for ref in references[glyph] if context[ref]]}})
     counts = Counter(entry['status'] for entry in entries)
@@ -161,11 +179,17 @@ def build():
             'scope': 'Exact regional-table forms absent from raw Characters; offline field availability, not import approval or lexical reconciliation.',
             'summary': {'missingForms': len(entries), 'withReadingAndEnglish': counts['reading-and-English-in-source'],
                         'pinyinOnlyInCheckedSources': counts['pinyin-only-in-checked-sources'],
-                        'withExactWiktionarySubsetRows': sum(bool(entry['wiktionarySubsetMatches']) for entry in entries)},
+                        'withExactWiktionarySubsetRows': sum(bool(entry['wiktionarySubsetMatches']) for entry in entries),
+                        'withOfficialFollowup': sum(bool(entry['officialFollowup']) for entry in entries),
+                        'previousEnglishGapsWithOfficialDescription': sum(not entry['completeSources'] and bool(entry['officialFollowup']) for entry in entries),
+                        'withoutEnglishOrOfficialDescription': sum(not entry['completeSources'] and not entry['officialFollowup'] for entry in entries)},
             'sources': {'unihan': {'path': ARCHIVE.relative_to(ROOT).as_posix(), 'sha256': ARCHIVE_SHA,
                                    'url': 'https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip', 'memberSha256': member_checksums},
                         'cedict': cc_source,
-                        'wiktionary': {key: wiki_source[key] for key in ['archive', 'subset', 'subsetSha256', 'rawSubsetSha256', 'records']}},
+                        'wiktionary': {key: wiki_source[key] for key in ['archive', 'subset', 'subsetSha256', 'rawSubsetSha256', 'records']},
+                        'officialReview': {'path': official_path.relative_to(ROOT).as_posix(), 'sha256': sha(official_raw),
+                                           'reviewDate': official['reviewDate'], 'captureMethod': official['captureMethod'],
+                                           'englishPolicy': official['englishPolicy'], 'sources': official['sources']}},
             'entries': entries}
 
 
@@ -180,6 +204,9 @@ def markdown(report):
              'CC-CEDICT text: MDBG and community contributors, based on CEDICT by Paul Denisowski, '
              '[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); preserved release 24 November 2026. '
              'Unihan: Unicode 17.0.0, Unicode License V3. Current app records retain their existing source attribution.', '',
+             f"**Official follow-up:** {s['withOfficialFollowup']} candidates now have alternative official evidence, covering all {s['previousEnglishGapsWithOfficialDescription']} previous English-description gaps through Chinese definitions or exact variant descriptions. "
+             'English proposals translated from those pages are editorial drafts, not official English. '
+             'See [the official-source review](regional-character-official-review.md). No character has been imported by this audit.', '',
              '## How to read the comparisons', '',
              '- **Unihan:** kMandarin and kDefinition are separate character-level fields. Their presence together does not assign every English sense to that reading. Extra kHanyuPinyin readings are reproduced without inventing sense splits.',
              '- **CC-CEDICT:** each displayed reading and definition belongs to that exact dictionary row. Tone-marked pinyin is a presentation of the retained numbered transcription. A reference such as `參|叁[san1]` names the dictionary’s traditional/simplified target forms and reading; it does not lend all of those records’ senses to the candidate.',
@@ -199,12 +226,29 @@ def markdown(report):
             lines.append(f"| CC-CEDICT line {row['line']} | {cell(row['displayPinyin'])} (`{row['pinyin']}`) | {cell('; '.join(row['glosses']))} | Exact entry `{row['traditional']} {row['simplified']}` |")
         if not entry['cedictEntries']:
             lines.append('| CC-CEDICT | no exact entry | no exact entry | No definition to compare |')
-        lines += ['', f"**Finding:** {entry['reviewFinding']}", '']
+        lines += ['', f"**Unihan/CC-CEDICT comparison:** {entry['reviewFinding']}", '']
         extras = [f"`{name}`: {fields[name]['value']}" for name in READING_FIELDS if name != 'kMandarin' and fields.get(name)]
         if extras:
             lines += ['Additional recorded reading fields: ' + '; '.join(extras) + '. Their English senses are not partitioned by these fields.', '']
         locators = [f"`{fields[name]['member']}:{fields[name]['line']}` ({name})" for name in ['kMandarin', 'kDefinition'] if fields.get(name)]
         lines += ['Unihan locators: ' + '; '.join(locators) + '.', '']
+        followup = entry.get('officialFollowup')
+        if followup:
+            lines += ['**Official-source follow-up:**', '',
+                      f"Proposed primary: **{followup['primaryProposal']}**. English: **{followup['englishProposal']}**. "
+                      f"Provenance: {followup['englishKind']}.", '',
+                      followup['resolution'], '']
+            for source_id in followup['sourceIds']:
+                source = report['sources']['officialReview']['sources'][source_id]
+                excerpt = ' / '.join(source.get('shortChinese', []))
+                lines.append(f"- [{source['publisher']}: {source['locator']}]({source['url']})" + (f". Short Chinese extract: {excerpt}." if excerpt else '.'))
+            if followup['sourceSenseBindings']:
+                lines += ['', '| Official source reading | English draft / scope |', '| --- | --- |']
+                for binding in followup['sourceSenseBindings']:
+                    lines.append(f"| {binding['reading']} | {cell(binding['englishDraft'])}" + (f" (only in {binding['scope']})" if binding.get('scope') else '') + ' |')
+            if followup['remaining']:
+                lines += ['', '**Scope still retained:**', *[f'- {item}' for item in followup['remaining']]]
+            lines.append('')
         records = entry['currentApp']['sourceMentionedRecords']
         if records:
             lines += ['**Existing source-mentioned app records** (each keeps its own data):', '',
@@ -231,6 +275,43 @@ def cell(value):
     return str(value).replace('\\', '\\\\').replace('|', '\\|').replace('\n', '<br>')
 
 
+def official_markdown(report):
+    summary = report['summary']
+    lines = ['# Official alternatives for regional character lexical gaps', '',
+             f"Checked official sources for **{summary['withOfficialFollowup']}** of the 23 missing forms. "
+             f"All **{summary['previousEnglishGapsWithOfficialDescription']}** previous description gaps now have an official Chinese definition or an exact official variant description. "
+             'The other ten candidates already have baseline lexical-source fields; this pass does not claim to have newly verified their definitions in official dictionaries.', '',
+             'The newly checked government pages provide Chinese, not English definitions. English proposals below are clearly labelled editorial translations/descriptions or unchanged earlier dictionary English. '
+             'These are concrete import proposals, not imported records. Existing source fields and unresolved secondary-reading scope remain unchanged.', '',
+             'Exact source comparisons, short Chinese evidence and current app definitions are in '
+             '[the per-character review](regional-character-import-sources.md); source locators and capture details are also in '
+             '[the pinned evidence](../importer/data/character-variants/official-lexical-review.json).', '',
+             '| Missing form | Proposed primary | English proposal | Evidence / English provenance |',
+             '| --- | --- | --- | --- |']
+    for entry in report['entries']:
+        record = entry['officialFollowup']
+        if not record:
+            continue
+        sources = report['sources']['officialReview']['sources']
+        links = ', '.join(f"[{source_id}]({sources[source_id]['url']})" for source_id in record['sourceIds'])
+        lines.append(f"| {entry['glyph']} | {record['primaryProposal']} | {cell(record['englishProposal'])} | {links}; {record['englishKind']} |")
+    lines += ['', '## Reading and scope decisions', '',
+              '- **叄:** an exact MOE headword supplies sān and the formal-numeral definition. Its additional variant indexing under 參 does not assign all 參 readings to 叄. Retain the original Unihan overview as source disagreement.',
+              '- **The six description gaps:** 挩 and 涗 have direct definitions; 蒕 has explicitly compound-scoped definitions. 捝, 涚 and 蒀 have exact official variant descriptions. These descriptions do not clone every meaning or pronunciation of their linked headword.',
+              '- **搵:** MOE directly binds wèn to immersion/pressing/wiping. The earlier CC-CEDICT wěn look-for entry keeps its Cantonese qualifier.',
+              '- **梲 / 棁:** Taiwan MOE distinguishes 梲 zhuó (pillar) and tuō (staff). The Hong Kong committee document quotes 棁 zhuō/tuō/ruì with aggregated meanings. Preserve regional/source distinctions and the exact CC-CEDICT tuples.',
+              '- **蔘:** MOE supplies shēn and compound-bound sān senses. The additional Unihan sǎn is not newly assigned an English definition.',
+              '- **Held secondary mappings:** 輼 yūn and 鋭 duì/yuè still lack a new exact-form English sense binding here. The Hong Kong 棁 inventory also does not partition each gloss by reading.', '',
+              '## Source and capture limits', '',
+              'Taiwan MOE dictionary entries establish their own regional dictionary evidence. CNS11643 supplies exact-codepoint readings, not English definitions. '
+              'The Hong Kong source is an April 2016 committee preliminary analysis quoting a character-query system, not a newly verified final standard. '
+              'Its applicant zhou1 transcription is kept separate from the query-system zhuo1 reading. The PDF browser text was checked; the screenshot tool returned no image and a direct download returned HTML, so no PDF-byte checksum or visual-check claim is made.', '',
+              'Short official-page extracts and factual summaries are preserved with individual URLs and locators, not complete page snapshots. '
+              'The collected JSON evidence is kept byte-exact with a Git attribute; its SHA-256 is recorded in the source audit. '
+              'No script role, radical identity, outline, pronunciation recording or lexical sense is inferred from appearance or a conversion table.', '']
+    return '\n'.join(lines)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group(required=True)
@@ -239,7 +320,8 @@ def main():
     args = parser.parse_args()
     report = build()
     outputs = {OUT.with_suffix('.json'): json.dumps(report, ensure_ascii=False, indent=2) + '\n',
-               OUT.with_suffix('.md'): markdown(report)}
+               OUT.with_suffix('.md'): markdown(report),
+               ROOT / 'reports/regional-character-official-review.md': official_markdown(report)}
     for path, content in outputs.items():
         if args.write:
             path.write_text(content, encoding='utf-8', newline='\n')

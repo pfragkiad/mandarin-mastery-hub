@@ -9,6 +9,7 @@ Offline primary-source files used by [`scripts/audit-character-variants.py`](../
 - `tghb-2013/characters.json` — Official 8,105-character list from `jaywcjlove/table-of-general-standard-chinese-characters` (`ea539bfb164946a7aa71048954ac2bd4833098e7`, `SHA-256: 7f160db9811a7eee5a6cb5dc0ad5284eaa116a3ef674771dec79309dfce943ea`).
 - `opencc-1.4.2/` — OpenCC `ver.1.4.2` dictionaries (`STCharacters.txt`, `TSCharacters.txt`, `STPhrases.txt`, `TSPhrases.txt`, `TWVariants.txt`, `TWVariantsRevPhrases.txt`, `HKVariants.txt`, `HKVariantsRevPhrases.txt`).
 - [`../etymology/unihan/Unihan_Variants.txt`](../etymology/unihan/Unihan_Variants.txt) — Unicode Unihan 17.0.0 variant properties (`SHA-256: faf4a6b7484ef85203fcabd41317af47003754da86e485171448561f4a59b97d`).
+- [`official-lexical-review.json`](official-lexical-review.json) — Browser-checked short extracts and factual summaries from exact Taiwan MOE/CNS11643 entries and a qualified Hong Kong committee document. Separates official Chinese/readings/variant identities from editorial English proposals and held secondary senses. Consumed by `audit-regional-character-import-sources.py`; its raw file hash is retained in the generated report. `.gitattributes` preserves these collected evidence bytes across checkouts. It contains no imported records, raw full-page snapshot claim or owner approvals.
 
 ## Regenerating / verifying
 
@@ -44,7 +45,8 @@ The separate
 checks missing exact forms against the pinned Unicode 17 archive, the reading
 manifest's CC-CEDICT export and the preserved Wiktionary subset. It writes the
 [lexical-source report](../../../reports/regional-character-import-sources.md) and
-[exact evidence](../../../reports/regional-character-import-sources.json), with
+[exact evidence](../../../reports/regional-character-import-sources.json), plus
+[the official alternatives review](../../../reports/regional-character-official-review.md), with
 each source's actual readings/English, aggregate-vs-per-reading scope and review
 findings shown explicitly. Its read-only Node bridge,
 [`export-regional-review-context.mjs`](../../../scripts/export-regional-review-context.mjs),
@@ -60,3 +62,11 @@ ignored Unicode archive at
 python scripts/audit-regional-character-import-sources.py --write
 python scripts/audit-regional-character-import-sources.py --check
 ```
+
+The official alternatives cover all six formerly missing descriptions using
+direct Chinese definitions or exact variant descriptions. English translated from
+those pages is labelled editorial, never official English. The Taiwan entries
+retain regional scope; the Hong Kong document is a preliminary analysis quoting
+a character-query system, not a final standard. Additional per-reading senses
+remain held where evidence is incomplete. This audit never imports records,
+rewrites a base source, assigns geometry or copies a related glyph's full lexicon.
