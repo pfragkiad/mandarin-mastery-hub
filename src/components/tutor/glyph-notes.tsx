@@ -29,6 +29,31 @@ export function MnemonicHintFact({ request }: { request: EtymologyRequest }) {
 
 type WiktionaryNoteEntry = Extract<GlyphNoteEntry, { sourceId: 'wiktionary' }>;
 
+/** Learner-facing names for the Chinese varieties Wiktionary tags in a note. Only
+ * these recorded codes are named; other languages and reference templates are skipped. */
+const CHINESE_VARIETIES: Record<string, string> = {
+  zh: 'Chinese', och: 'Old Chinese', ltc: 'Middle Chinese', cmn: 'Mandarin', yue: 'Cantonese',
+  nan: 'Min Nan', 'nan-hbl': 'Hokkien', wuu: 'Wu', hak: 'Hakka', gan: 'Gan', hsn: 'Xiang', cdo: 'Min Dong', lzh: 'Classical Chinese',
+};
+/** Templates whose first argument is the language the tagged form belongs to. */
+const LANGUAGE_ARG_TEMPLATES = new Set(['lang', 'lw', 'contraction', 'blend', 'der', 'inh', 'bor', 'obor', 'onomatopoeic', 'onom', 'unknown']);
+
+/** Which Chinese varieties a fallback note's recorded tags identify, e.g.
+ * "Chinese (zh), Middle Chinese (ltc)". Read only from exact template names/arguments. */
+export function wiktionaryVarietySummary(entries: WiktionaryNoteEntry[]): string {
+  const codes = new Set<string>();
+  for (const entry of entries) {
+    if (entry.sourceLanguage in CHINESE_VARIETIES) codes.add(entry.sourceLanguage);
+    for (const template of entry.etymologyTemplates) {
+      const prefix = /^(zh|och|ltc)-(l|m|see)$/.exec(template.name)?.[1];
+      const arg = LANGUAGE_ARG_TEMPLATES.has(template.name) ? (template.args as Record<string, string>)['1'] : undefined;
+      const code = prefix ?? arg;
+      if (code && code in CHINESE_VARIETIES) codes.add(code);
+    }
+  }
+  return Object.keys(CHINESE_VARIETIES).filter(code => codes.has(code)).map(code => `${CHINESE_VARIETIES[code]} (${code})`).join(', ');
+}
+
 /** Additional source: raw records retain their narrative and individual attribution;
  * the shared renderer omits owner-excluded context only from display. Never execute
  * HTML or turn reconstruction into audio. */
@@ -43,12 +68,12 @@ export function WiktionaryGlyphNotes({ view }: { view: GlyphNotesView }) {
         {index > 0 && <br/>}{wiktionaryEntries.length > 1 && <>Source record {index + 1}: </>}
         <a href={entry.sourceUrl} target="_blank" rel="noopener noreferrer">Wiktionary source</a> · <a href={entry.historyUrl} target="_blank" rel="noopener noreferrer">Page history and contributors</a>
         {entry.textScope === 'origin-section-with-additional-context' && <><br/>Wiktionary origin notes — includes additional word-history context</>}
-        {entry.textScope === 'chinese-etymology-without-glyph-template' && <><br/>* Wiktionary Chinese etymology note</>}
+        {entry.textScope === 'chinese-etymology-without-glyph-template' && <><br/>* Forms cited: {wiktionaryVarietySummary([entry])}</>}
       </span>)}
     </SourceInfo></div>
     {passages.map(({ entry }) => <div key={entry.id} className="glyph-note-passage" data-source-entry={entry.id}>
       <WiktionaryEntry entry={entry} glyph={view.glyph}/>
     </div>)}
-    {fallbackEntries.length > 0 && <p className="etymology-fallback-note">* From Wiktionary’s Chinese etymology section.</p>}
+    {fallbackEntries.length > 0 && <p className="etymology-fallback-note">* Forms cited: {wiktionaryVarietySummary(fallbackEntries)}</p>}
   </section></LessonHintsProvider>;
 }

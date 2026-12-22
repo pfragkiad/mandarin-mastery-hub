@@ -218,7 +218,7 @@ describe("Wiktionary fallback asterisk note", () => {
     metadata: { source_id: "wiktionary", source_name: "Wiktionary", label: "Wiktionary", content_kind: "glyph-origin-explanation", intended_ui_section: "Etymology", version: "1.0.0", import_date: "2026-01-01", review_status: "unreviewed-source-material", license: "CC-BY-SA-4.0", license_url: "https://example.test", attribution: "Wiktionary", changes: "none", disclaimer: "none", license_notices: [] },
   });
 
-  it("shows a plain Chinese-section footnote without technical template names on fallback notes", () => {
+  it("names the Chinese varieties cited by a fallback note instead of raw template names", () => {
     const { container } = render(<WorkspaceProvider><WiktionaryGlyphNotes view={makeView([{
       ...baseEntry,
       textScope: "chinese-etymology-without-glyph-template",
@@ -227,12 +227,12 @@ describe("Wiktionary fallback asterisk note", () => {
     }])} /></WorkspaceProvider>);
     expect(container.querySelector(".etymology-fallback-asterisk")).toHaveTextContent("*");
     const note = container.querySelector(".etymology-fallback-note");
-    expect(note).toHaveTextContent("* From Wiktionary’s Chinese etymology section.");
-    expect(note?.textContent).not.toMatch(/zh-l|ltc-l|template|Fallback|\(zh\)/i);
+    expect(note).toHaveTextContent("* Forms cited: Chinese (zh), Middle Chinese (ltc)");
+    expect(note?.textContent).not.toMatch(/zh-l|ltc-l|template|Fallback/i);
     fireEvent.click(screen.getByRole("button", { name: "About Wiktionary glyph origin" }));
-    const infoNote = screen.getByText(/\* Wiktionary Chinese etymology note/);
+    const infoNote = screen.getByText(/\* Forms cited: Chinese \(zh\), Middle Chinese \(ltc\)/, { selector: "span" });
     expect(infoNote).toBeVisible();
-    expect(infoNote.textContent).not.toMatch(/zh-l|ltc-l|template|Fallback|\(zh\)/i);
+    expect(infoNote.textContent).not.toMatch(/zh-l|ltc-l|template|Fallback/i);
   });
 
   it("omits the asterisk and footnote on standard templated glyph origins", () => {
@@ -244,7 +244,7 @@ describe("Wiktionary fallback asterisk note", () => {
       etymologyTemplates: [{ name: "zh-see", args: { "1": "燉" }, expansion: "For pronunciation and definitions of 炖 – see 燉." }],
       glyphOriginEvidence: [],
     }], "炖")} /></WorkspaceProvider>);
-    expect(container.querySelector(".etymology-fallback-note")).toHaveTextContent("* From Wiktionary’s Chinese etymology section.");
+    expect(container.querySelector(".etymology-fallback-note")).toHaveTextContent("* Forms cited: Chinese (zh)");
 
     rerender(<WorkspaceProvider><WiktionaryGlyphNotes view={makeView([{
       ...baseEntry,
