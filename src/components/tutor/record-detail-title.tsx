@@ -183,7 +183,12 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
       // badge): measure its own parts, or the group's wrapped width would always seem to fit.
       const group = reading?.children.length === 1 ? reading.querySelector<HTMLElement>(':scope > .multi-reading') : null;
       const measured = group ?? reading;
-      const parts = measured ? Array.from(measured.children).filter((c): c is HTMLElement => c instanceof HTMLElement) : [];
+      const allParts = measured ? Array.from(measured.children).filter((c): c is HTMLElement => c instanceof HTMLElement) : [];
+      // Only the pinyin and its audio controls must share the first line with the corner
+      // (owner 2026-12-22): the pills after them ("Secondary reading", "+N readings") may wrap
+      // onto their own line beside the hanzi, so they never push the block below it.
+      const lastAudio = allParts.reduce((last, part, index) => part.matches('.catalog-detail-audio-group') ? index : last, -1);
+      const parts = lastAudio >= 0 ? allParts.slice(0, lastAudio + 1) : allParts;
       const readingGap = measured ? parseFloat(getComputedStyle(measured).columnGap) || 0 : 0;
       const readingWidth = parts.reduce((sum, c) => sum + c.offsetWidth, 0) + readingGap * Math.max(0, parts.length - 1);
       const leadWidth = lead.reduce((sum, c) => sum + c.offsetWidth + gap, 0);
