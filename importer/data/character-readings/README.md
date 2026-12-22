@@ -12,12 +12,15 @@ initial reading order while its complete original tuple matches.
 
 The broader [missing-pronunciation audit](../../../reports/missing-pronunciation-corrections.md)
 keeps Unicode candidates separate from these approved additions. The preserved
-[Unihan 17 subset](sources/unihan-17-character-readings.json) holds exact
+[Unihan 17 subset](../wiktionary-character-expansion/unihan-reading-comparison.json.gz) holds exact
 `kMandarin` / `kHanyuPinyin` lines for the current raw Characters scope, with
 original archive/member checksums and line numbers. It supplies evidence for
 `scripts/audit-missing-pronunciations.py`, not runtime translations or guessed
 meanings. Eleven empty neutral sounds have transcription candidates pending
 reading-specific sense/context review; they are not imported by this pass.
+The earlier 10,166-character comparison snapshot remains byte-for-byte unchanged
+at `sources/unihan-17-character-readings.json`; the manifest now selects the
+expanded, compressed scope after the Wiktionary-related character import.
 
 After the shared reading and Pinyin coverage exports, generate/check this audit
 with `python scripts/audit-missing-pronunciations.py --write` / `--check`.

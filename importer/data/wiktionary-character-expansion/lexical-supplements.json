@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-22",
+  "records": {
+    "尛": {
+      "reading": "mó",
+      "meaning": "ancient form of 麼",
+      "source": "English Wiktionary contributors, Chinese Etymology 1 Definitions; 汉语国学 exact 尛 entry; checked 2026-12-22",
+      "sourceUrl": "https://en.wiktionary.org/wiki/%E5%B0%9B#Chinese",
+      "sourceLinks": [
+        {"label": "Wiktionary: 尛, ancient form", "url": "https://en.wiktionary.org/wiki/%E5%B0%9B#Chinese"},
+        {"label": "汉语国学: 尛 mó", "url": "https://www.hanyuguoxue.com/zidian/zi-23579"}
+      ],
+      "exactEnglishExcerpt": "This character is an ancient form of 麼",
+      "exactChineseExcerpt": "同“麼”。",
+      "scope": "Exact glyph lexical variant description only. Reading mó is independently recorded by Unihan 17 and 汉语国学. No target meanings, readings, script classification, identity or geometry are inherited. The separately recorded two-syllable Taiwan Internet slang reading sānxiǎo and its gloss remain offline, not assigned to mó.",
+      "reviewStatus": "source-checked variant description; not independent linguistic certification",
+      "licenseNotice": "English Wiktionary text is attributed to its contributors under its recorded CC BY-SA/GFDL notices; the short Chinese excerpt is individually attributed. See the preserved glyph-note source metadata."
+    }
+  }
+}

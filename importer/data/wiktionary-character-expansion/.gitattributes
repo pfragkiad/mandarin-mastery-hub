@@ -1,0 +1,4 @@
+*.json -text
+*.gz -text
+# Original upstream licence bytes retain their whitespace and CRLF exactly.
+*-license.txt -text -whitespace

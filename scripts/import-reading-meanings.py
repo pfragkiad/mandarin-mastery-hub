@@ -78,7 +78,19 @@ def build(root=ROOT):
 
     character_bytes = (root / 'public/data/characters.json').read_bytes()
     rows = json.loads(character_bytes)['characters']
-    multi = {row[0]: row for row in rows if len([part for part in row[1].split('/') if part.strip()]) > 1}
+    raw = (root / CATALOG).read_bytes()
+    catalog = json.loads(raw)
+    # Later source-bound batches may retain several readings with an unpartitioned
+    # character gloss. Their source primary is independent of editorial sense review.
+    # Exempt only exact tuples; every pre-existing reviewed row remains mandatory.
+    def unpartitioned_addition(row):
+        addition = catalog.get('characterAdditions', {}).get('records', {}).get(row[0], {})
+        return (catalog.get('characterAdditions', {}).get('schemaVersion') == 1
+                and addition.get('recordedRow') == row and not addition.get('readings')
+                and addition.get('primaryReading') in [value.strip() for value in row[1].split('/')]
+                and row[0] not in review['entries'])
+    multi = {row[0]: row for row in rows if len([part for part in row[1].split('/') if part.strip()]) > 1
+             and not unpartitioned_addition(row)}
     # Missing readings require an explicit exact-tuple revision; never discover or
     # attach dictionary polyphones automatically to other single-reading rows.
     additions = {glyph: item['recorded'] for glyph, item in review['entries'].items()
@@ -98,8 +110,6 @@ def build(root=ROOT):
             if glyph in evidence:
                 evidence[glyph].append(line)
 
-    raw = (root / CATALOG).read_bytes()
-    catalog = json.loads(raw)
     revisions = list(catalog.get('readingRevisions', []))
     records, cases = {}, []
     for glyph, row in multi.items():

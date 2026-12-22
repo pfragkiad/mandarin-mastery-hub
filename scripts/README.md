@@ -1,5 +1,17 @@
 # Importers and font builders
 
+`python scripts/import-wiktionary-gap-characters.py --write` / `--check` imports
+the [frozen 2,311 Wiktionary-related gaps](../importer/data/wiktionary-character-expansion/README.md)
+using the existing exact-row addition adapter. Per-reading English remains
+source-bound; unpartitioned multi-reading glosses retain an independent source
+primary. Earlier imports preserve later additions and all original recordings.
+Test: `python scripts/import-wiktionary-gap-characters.test.py`. Its one-time
+`--prepare-reading-comparison` retains the old Unicode source and freezes the
+expanded comparison snapshot. Refresh IDs, source routing, Finder and coverage
+audits afterward. `import-wiktionary-character-fonts.py --write` / `--check`
+checks 25 licensed, renamed, demand-loaded exact glyph subsets; rebuilding uses
+the documented original sources, fonttools 4.69.1 and brotli 1.2.0.
+
 `python scripts/audit-wiktionary-gap-lexical-sources.py --write` / `--check`
 generates the [missing-character lexical-source report](../reports/wiktionary-gap-lexical-sources.md)
 and available/remaining CSVs from the checked missing-entry inventory, frozen

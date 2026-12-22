@@ -1,6 +1,6 @@
 # Missing pronunciation cases
 
-Checked all **10,127** selectable Characters, including recorded secondary readings. No selectable Character has blank pinyin.
+Checked all **12,438** selectable Characters, including recorded secondary readings. No selectable Character has blank pinyin.
 
 ## Applied exact dictionary notices
 
@@ -22,7 +22,7 @@ All **13** owner-approved cases are applied. Taiwan readings lead the **8** expl
 | 挼 | ruá / ruó / nuó | nuó |
 | 熥 | tēng / tōng | tōng |
 
-Pinned CC-CEDICT comparison now has **0** missing exact-headword candidates and **0** missing explicit pronunciation notices. This does not claim completeness across every dictionary.
+Pinned CC-CEDICT comparison now has **0** missing exact-headword candidates and **9** missing explicit pronunciation notices. This does not claim completeness across every dictionary.
 
 One separate existing-reading meaning-scope question remains: 釃 shāi already exists, but its ‘also pronounced’ notice may cover additional meanings. It is retained for semantic review rather than silently borrowing another reading's senses.
 
@@ -30,7 +30,7 @@ One separate existing-reading meaning-scope question remains: 釃 shāi already 
 
 Unihan 17 kMandarin has **4** differences: 剖 and 伲 are previously documented source reconciliations; 唻 lài and 嫑 báo remain separate source-reading candidates. Their meanings/usage need review before any addition or primary change.
 
-The wider kHanyuPinyin dictionary index has **3,853** additional reading candidates on **2,701** characters. These can be historical, regional or compound-specific and are not bulk-approved readings. The JSON preserves exact source values and locators without borrowing an existing reading's translation.
+The wider kHanyuPinyin dictionary index has **4,357** additional reading candidates on **3,078** characters. These can be historical, regional or compound-specific and are not bulk-approved readings. The JSON preserves exact source values and locators without borrowing an existing reading's translation.
 
 **11** currently empty neutral sounds have exact Unihan transcription candidates, pending their own sense/context review:
 

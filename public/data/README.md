@@ -2,6 +2,12 @@
 
 Files here are served directly below `/data/`. They are publicly downloadable from the deployed app. JSON is fetched at runtime rather than imported into page JavaScript bundles.
 
+The [Wiktionary-related batch](../../importer/data/wiktionary-character-expansion/README.md)
+adds 2,311 source-backed entries, bringing the selectable Characters total to 12,438.
+It preserves previous tuples/recordings, exact identity, lazy loading, independent
+source routing and corpus measurements. Unpartitioned glosses keep source readings
+separate from sense review. Font fallback loads only for the exact displayed glyphs.
+
 The subsequent [Pinyin coverage batch](../../importer/data/pinyin-character-coverage/README.md)
 adds 20 exact Characters records, bringing the selectable total to 10,127, and
 supplies two compound-scoped readings through the existing review pipeline. Its

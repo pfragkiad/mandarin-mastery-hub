@@ -123,7 +123,9 @@ def source_records(chosen, sources, catalog, variants, headings):
         if evidence['cedict']:
             record['sourceLinks'].append({'label': 'CC-CEDICT', 'url': dictionary_url})
         records[glyph] = record
-        audio[glyph] = {reading: syllables.get(reading) for reading in dict.fromkeys([primary, *ordered]) if reading}
+        existing_audio = catalog['readingAudio'].get(glyph, {})
+        audio[glyph] = {reading: existing_audio[reading] if reading in existing_audio else syllables.get(reading)
+                        for reading in dict.fromkeys([primary, *ordered]) if reading}
     return rows, records, audio
 
 

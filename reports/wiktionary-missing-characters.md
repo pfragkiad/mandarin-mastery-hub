@@ -1,8 +1,8 @@
 # Missing library forms in Wiktionary glyph origins
 
-The selected Wiktionary handoff has **7,985** exact headwords. **5,665** already have Characters entries; **2,320** do not.
+The selected Wiktionary handoff has **7,985** exact headwords. **7,533** already have Characters entries; **452** do not.
 
-Of those, **4** already exist elsewhere in the library. **2,316** exact headword forms are absent from every section entry. These are candidates, not an approved character import.
+Of those, **4** already exist elsewhere in the library. **448** exact headword forms are absent from every section entry. These are candidates, not an approved character import.
 
 | Already available elsewhere | Exact destination |
 | --- | --- |
@@ -13,20 +13,20 @@ Of those, **4** already exist elsewhere in the library. **2,316** exact headword
 
 ## Source availability and novelty
 
-- **792** missing headwords have exact CC-CEDICT entries.
-- **1,794** have CC-CEDICT tuples or explicit Wiktionary Mandarin/Pinyin-tagged sound fields; **1,436** have recorded Wiktionary glosses. These still need source/sense/script review before import.
-- **1,525** were outside the earlier CC-CEDICT-only gap list.
-- **1,568** also lack an exact headword in the existing Howell/Shuowen shards.
+- **0** missing headwords have exact CC-CEDICT entries.
+- **107** have CC-CEDICT tuples or explicit Wiktionary Mandarin/Pinyin-tagged sound fields; **35** have recorded Wiktionary glosses. These still need source/sense/script review before import.
+- **448** were outside the earlier CC-CEDICT-only gap list.
+- **397** also lack an exact headword in the existing Howell/Shuowen shards.
 
 ## Characters mentioned in the new notes
 
-The full imported notes for characters already in the library reference **890** forms absent from all section entries, including **854** with exact one-character link targets or exact glyph-template arguments. Prose and template evidence do not establish lexical identity or historical correctness.
+The full imported notes for characters already in the library reference **404** forms absent from all section entries, including **384** with exact one-character link targets or exact glyph-template arguments. Prose and template evidence do not establish lexical identity or historical correctness.
 
-After the current frontend's passage deduplication and display omission, **863** missing forms remain in the displayed text for existing Characters. This uses the shared renderer helpers and stays separate from the broader raw-source reference counts.
+After the current frontend's passage deduplication and display omission, **398** missing forms remain in the displayed text for existing Characters. This uses the shared renderer helpers and stays separate from the broader raw-source reference counts.
 
-Across all selected notes, **923** missing referenced forms have no selected Wiktionary headword of their own. The union of absent headwords and absent referenced forms is **3,239**. These overlap the headword list and must not be added as separate counts.
+Across all selected notes, **480** missing referenced forms have no selected Wiktionary headword of their own. The union of absent headwords and absent referenced forms is **928**. These overlap the headword list and must not be added as separate counts.
 
-The **793** held-only headwords without Characters entries are separate diagnostics, not glyph-origin-approved candidates.
+The **721** held-only headwords without Characters entries are separate diagnostics, not glyph-origin-approved candidates.
 
 ## Examples referenced by notes for existing Characters
 
@@ -34,26 +34,26 @@ These are source reference-field counts, not corpus frequency or confirmed compo
 
 | Glyph | Code point | Explicit reference fields | Recorded pinyin evidence |
 | --- | --- | ---: | --- |
-| 㫃 | U+3AC3 | 47 | yǎn (yan³) / yǎn |
-| 〇 | U+3007 | 27 | ling2 |
-| 𧶠 | U+27DA0 | 24 | yù (yu⁴) / yù |
-| 皀 | U+7680 | 21 | bi1 |
-| 𠂤 | U+200A4 | 21 |  |
-| 𢦏 | U+2298F | 21 | zāi (zai¹) / zāi |
-| 丮 | U+4E2E | 18 | ji3 |
-| 𡈼 | U+2123C | 17 | tǐng (ting³) / tǐng |
-| 㚔 | U+3694 | 12 | niè (nie⁴) / niè |
-| 𥁕 | U+25055 | 11 | wēn (wen¹) / wēn |
-| 㕣 | U+3563 | 10 | yǎn (yan³) / yǎn |
-| 䖒 | U+4592 | 10 | xī (xi¹) / xī |
-| 幵 | U+5E75 | 10 | qian1 |
-| 豭 | U+8C6D | 10 | jia1 |
-| 辡 | U+8FA1 | 10 |  |
-| 𢑓 | U+22453 | 10 | xiá (xia²) / xiá |
-| 𦣞 | U+268DE | 9 |  |
-| 㗊 | U+35CA | 8 | jí (ji²) / jí |
-| 毐 | U+6BD0 | 8 | Ai3 |
-| 茻 | U+833B | 8 | mang3 |
+| 𦣞 | U+268DE | 13 |  |
+| 𠯸 | U+20BF8 | 3 |  |
+| 𧧧 | U+279E7 | 3 |  |
+| 𨳍 | U+28CCD | 3 |  |
+| 寉 | U+5BC9 | 2 | què / hè (que⁴, he⁴) |
+| 彣 | U+5F63 | 2 | wén (wen²) / wén |
+| 𠨎 | U+20A0E | 2 | zhuàn (zhuan⁴) / zhuàn |
+| 𤰈 | U+24C08 | 2 | bèi (bei⁴) / bèi |
+| 𤳳 | U+24CF3 | 2 |  |
+| 𦝠 | U+26760 | 2 | luó (luo²) / luó |
+| 𫲸 | U+2BCB8 | 2 |  |
+| 𬡤 | U+2C864 | 2 |  |
+| 㘯 | U+362F | 1 |  |
+| 賖 | U+8CD6 | 1 |  |
+| 𢻃 | U+22EC3 | 1 |  |
+| 𤤻 | U+2493B | 1 |  |
+| 𦋻 | U+262FB | 1 |  |
+| 𦤇 | U+26907 | 1 |  |
+| 𧙻 | U+2767B | 1 |  |
+| 𧶟 | U+27D9F | 1 |  |
 
 Frequency matches among the missing headwords: written: 0, subtlex: 0, chipola: 0. Unavailable source measurements remain null; this is not an inferred zero frequency.
 

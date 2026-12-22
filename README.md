@@ -11,6 +11,7 @@ Start with [catalog.md](public/data/catalog.md) for the split glyph catalogue, J
 | Directory | Usage guide |
 | --- | --- |
 | Glyph source-note handoffs | [Facts mnemonics](public/data/character-mnemonics/README.md), [Wiktionary glyph origins](public/data/etymology/wiktionary/README.md) and [frontend integration handoff](reports/glyph-notes-frontend-handoff.md) |
+| Wiktionary-related character additions | [Frozen 2,311-record import](importer/data/wiktionary-character-expansion/README.md), [import report](reports/wiktionary-character-import.md) and [demand-loaded fallback fonts](public/fonts/wiktionary-character-expansion/README.md) |
 | `public/data/` | [Public JSON datasets and lazy sidecars](public/data/README.md) |
 | `public/data/hanzi-writer-data/` | [Self-hosted stroke outlines, source checksums and regeneration](public/data/hanzi-writer-data/README.md) |
 | `public/data/word-frequency.json` | [Independent SUBTLEX/Chipola word-frequency handoff](public/data/WORD_FREQUENCY.md), separate from HSK curriculum metadata |

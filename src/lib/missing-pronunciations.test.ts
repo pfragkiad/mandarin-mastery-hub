@@ -16,7 +16,7 @@ describe('13 post-expansion missing pronunciations', () => {
   it('lets exact reviewed revisions extend character additions and preserves every earlier reading and meaning', () => {
     expect(selection.cases).toHaveLength(13);
     const entries = libraryEntries('Characters');
-    expect(entries).toHaveLength(10127);
+    expect(entries).toHaveLength(12438);
     for (const item of selection.cases as Case[]) {
       const { glyph } = item;
       expect(readCatalog().characters.find(row => row[0] === glyph)).toEqual(item.recordedRow);

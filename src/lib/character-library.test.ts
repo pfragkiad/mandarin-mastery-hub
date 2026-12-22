@@ -145,7 +145,7 @@ describe('Catalogue requirements', () => {
     }
   });
   it('imports all 1843 components', () => expect(libraryEntries('Components')).toHaveLength(1843));
-  it('imports 10127 character records after moving pure component forms to Components', () => expect(libraryEntries('Characters')).toHaveLength(10127));
+  it('imports 12438 character records after moving pure component forms to Components', () => expect(libraryEntries('Characters')).toHaveLength(12438));
   it('keeps dual radical forms as characters and never repeats pure component forms', () => {
     const characters = libraryEntries('Characters');
     expect(characters.find(entry => entry.hanzi === '门')?.pinyin).toBe('mén');
@@ -168,7 +168,7 @@ describe('Catalogue requirements', () => {
   });
   it('keeps existing Traditional metadata and adds only source-classified Traditional records', () => {
     const n = libraryEntries('Characters').filter(e => e.script === 'Traditional').length;
-    expect(n).toBe(2447); // 2,110 original + 336 app/corpus additions + one Pinyin-coverage addition.
+    expect(n).toBe(3119); // Original 2,447 plus 672 source-classified Wiktionary-related additions.
     expect(libraryEntries('Characters').find(e => e.hanzi === '學')?.script).toBe('Traditional');
     expect(libraryEntries('Characters').find(e => e.hanzi === '学')?.script).toBe('Simplified');
   });

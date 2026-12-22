@@ -5,11 +5,11 @@ Exact single-codepoint CJK unified/compatibility ideograph headwords in the pinn
 CC-CEDICT readings/glosses: MDBG and community contributors, based on CEDICT by Paul Denisowski, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); [source](https://www.mdbg.net/chinese/dictionary?page=cedict). Other source text retains its individual upstream notices.
 
 - CC-CEDICT Han forms: **14,376**.
-- Missing from Characters: **4,479**; **26** already have another glyph-section record.
-- Entirely absent from glyph sections: **4,453**.
-- Of those, **678** occur in the scanned app references; **1,992** have some shipped evidence, including unused source headwords.
+- Missing from Characters: **3,437**; **26** already have another glyph-section record.
+- Entirely absent from glyph sections: **3,411**.
+- Of those, **495** occur in the scanned app references; **1,381** have some shipped evidence, including unused source headwords.
 
-- **2 priority gaps** occur in Vocabulary/Idiom headwords, lesson/sentence content, parsed direct-G breakdowns or routed source-only etymology headwords. Narrative mentions remain a separate follow-up pool.
+- **1 priority gaps** occur in Vocabulary/Idiom headwords, lesson/sentence content, parsed direct-G breakdowns or routed source-only etymology headwords. Narrative mentions remain a separate follow-up pool.
 
 ## Where the entirely absent forms occur
 
@@ -17,26 +17,26 @@ Counts overlap. A text mention is not a recorded lexical identity or proof that 
 
 | Evidence | Unique missing forms |
 | --- | ---: |
-| Own Howell/Shuowen source headword in shipped shards | 1,804 |
-| Source-only headword routed by the etymology index | 2 |
-| Mention in original Howell/Shuowen text | 1,253 |
-| Mention in a Shuowen English draft | 588 |
-| Mention in original notes of a navigable etymology headword | 605 |
-| Mention in an English draft of a navigable etymology headword | 191 |
-| Recorded related-form suggestion | 2 |
+| Own Howell/Shuowen source headword in shipped shards | 1,231 |
+| Source-only headword routed by the etymology index | 1 |
+| Mention in original Howell/Shuowen text | 824 |
+| Mention in a Shuowen English draft | 381 |
+| Mention in original notes of a navigable etymology headword | 417 |
+| Mention in an English draft of a navigable etymology headword | 131 |
+| Recorded related-form suggestion | 1 |
 | Exact part in a recorded Make Me a Hanzi tree | 0 |
 | Exact token in an exported current direct-G tree | 0 |
 | Character in a Vocabulary word/phrase headword | 0 |
 | Character in a Vocabulary example's Chinese text | 0 |
-| Mention in Vocabulary meanings/notes | 1 |
+| Mention in Vocabulary meanings/notes | 0 |
 | Character in an Idioms headword | 0 |
 | Occurrence in an active lesson JSON string | 0 |
 | Occurrence in supplemental character sentence text | 0 |
-| Mention in recorded/reviewed catalogue meanings | 59 |
-| Occurrence in runtime script-association data | 35 |
+| Mention in recorded/reviewed catalogue meanings | 72 |
+| Occurrence in runtime script-association data | 22 |
 | Exact recorded radical family form or alias | 0 |
 | Mention in numbered-component source descriptions | 1 |
-| Occurrence in other small src/data JSON content | 2 |
+| Occurrence in other small src/data JSON content | 1 |
 
 ## Direct learner-content and breakdown gaps
 
@@ -59,9 +59,9 @@ These are exact code points, not substitute forms. Source-only traditional/ortho
 
 ### Routed source-only etymology headwords
 
-**2** exact forms already route to their own attributed source notes without a catalogue record:
+**1** exact forms already route to their own attributed source notes without a catalogue record:
 
-搵鐶
+搵
 
 ## Corpus-ranked characters absent from the catalogue
 
@@ -82,15 +82,15 @@ The independent spoken-source importer check verifies exact pinned source checks
 
 ## Etymology source headwords without catalogue entries
 
-**1,804** missing forms own source entries in the shipped shards. Only those in `sourceHeadwords` are routed as source-only variants; other headwords are stored source coverage, not currently selectable records.
+**1,231** missing forms own source entries in the shipped shards. Only those in `sourceHeadwords` are routed as source-only variants; other headwords are stored source coverage, not currently selectable records.
 
-㐺㒳㕯㠀㤅㥏㥦㩜㮚㯳㱾㷭㼝䅵䈰䒗䗥䞓䟆䠶䫏䲔䳘䵹丮丼亯仚伀伋伭伹佸佹佺侁侂侅侐侘侚侜侹俁俔俤俴俶倃倅倓倢倣倶偁偓偟偪偫偭偰偲偸傓傔傞傮僄僇働僎僔僤僩僰僾儁儗儜儦儳儵儹儽兪冄凅凊凓凔凥凴刌刓刜刱刲刵剉剗剟剸剺劀劒劖効勅勍勑勠勣勩匘匜匳匴匵卲卽厀厎厖厞叡吪呝呧呪呬呰呴咈咮咷咺哢哤唊唶唹啀啅啍啎啗喌喣喤喦喭喰嗀嗁嗃嗛嗹嗻嗿嘂嘐嘑嘒嘫嘷噀噂噉噏噞噭噳嚚嚬嚭嚵囮圅圛坋坰坱坿垍垎垗垜垝埆埦堨塓塙塼塿墐墝墦墫墺壎壒壔壜壻壼奡妘妬妭妵妸姁姅姉姞姤姱姶姸姺姽娀娒娸娿婐婞婤婥婬婼媁媄媅媊媟媢媮媰媻媿嫄嫈嫋嫐嫙嫺嫽嫿嬬嬹嬾嬿孅孼宂宍宧宬寀寁寎寑寔寖寘寠寪尐尒尟尠尩尲屖屝屩岨峯峱崚崟嵎嵾嶅嶔嶞嶢嶨嶮巇巉巓巘帗帟帣帬幇幋幏幑幠幦幩幭幰幵幷庉庤庱廏廕廙廞廱廻弢弨弸彄彉彫徧忂怗怚怞怲怳恇恉恔恟悁悆悊悑悰惄惎惏惔惷愃愊愒愓愙愬愯愼慁慅慆慙慥慽憀憃憖憙憪憭憯憸憺懃懆懱懽戁戄戣戭戹扐扠扤扱抈抌抴抶拏拕挐挶捄捗捘捥捼捽掍掔掤掫揃揅揕揗揜揫搆搉搢搣搥搨搯搰搳搵摎摛摦摲摴摷撆撚撝撢擖擣擧擩擸擽攈攐攩攲攷攺攽敂敇敍敎敓敔敜敳敹敿斁斄斝斞斠斨斸旐旛旝旟旣旤昄昒昦昪昳晄晅晛晞晢晩晻暍暘暵曀曈曏曐曑曓曡曨朅朏朓朙朢朶朾杅杇杕杗杙杝杶杸杽枊枌枏枲枴枹枻柅柎柤柮柲柶柷栔栘栞栟栫栭栵桋桯桹桺梐梜梠梡梲梴棁棃棐棨棪棫棬棳椀椄椉椑椓椳椵椶椷椸楀楅楋楎楘楢楥楬楰榦榰榼榾槢槥槩槮槹槻槾樕樠樲樴樻樿橁橃橎橚橜橧橿檇檍檟檥櫂櫌櫜櫡櫺欑欙欛欨欬欱欵歁歈歕歗歜歠歫歾殀殠殣殨殰毈毐毘毬毾氊氷汋汎汏汙汚汭汳汷沄沍沚沬沴沺泂泑泒泜泝泭泲洊洏洟洭洸洺洿浡浤浥涐涒涘涶涷淊淜淟淢淰渟渨渰湅湋湑湜湝湩湳溠溳溼滃滉滍滫漊漘漙漥漦漷漹潎潏潕潚潝潠澂澐澒澣澨澬澼濆濇濈濔濩瀁瀌瀞瀱瀳瀼灈灉灋灒灥灺炘炟炰烓烖焄焆焜焞焠煁煇煕煖煗煠煴熅熇熛熯熲燀燂燋燐燖燗燽爓爗爚爟爤牀牂牄牏牓牣牷牻牼犇犗犛犨犺狘狦猈獀獏獘獢獧獱獳玅玈玒玕玘玠玤玦玭玼珇珌珛珝珡珣珦珪珽琀琖琠琤琫琯琱琲瑀瑂瑑瑠瑲瑳璅璆璊璘璠璡璥璪璫璬璱璵璿瓘瓛瓧瓩瓬瓰瓱瓵瓸瓻甃甎甗甛甡甿畤畮畯畱畷疎疕疢疧痁痎痏痡痳痵瘉瘏瘖瘚瘨癅癈癎癙癪皀皜盇盉盋盌盦盩盬盭盻眂眅眊眕眞眣眴眹睅睆睊睍睎睒睟瞤瞫瞹矉矔矠矰矼砅砠砢砮硜硻硾碏碝碞碪碬磛磻礐礜礧礿祅祏祔祫祲禂禋禔禖禘禜禠禡禨禫秊秏秔秜秠秬稊稌稑稛稬稭稺穄穅穊穜穟穠穧穮穽窊窋窌窓窔窞窴窵窻竁竚竝竡竢笐笭笯笵筈筤筥筩筭筰筳箑箒箘箙箛箠箯箾篨篰簁簃簒簜簝簠簬籐籒籓籔籢籣籧籫籭籯籵籹粁粃粔粨粺粻糉糒糱紃紘紞紟紩紬紵紾絁絅絖絣絪絫絰絶絺絿綀綅綉綌綎綝綥綪綫綯緁緅緆緌緍緎緛緜緥緪緰縐縗縠縡縢縳縿繄繈繐繖繘繙繠繻纁纇纑纕纚罃罍罛罠罫罭罳罻罽罿羀羂羑羖羜羣羭羶翄翛翣翫翬翯翺翽翾翿耇耊耎耏耡耰耼聝聡肈肊肎肧肬肸胑胹胻胾脃脧脰腄腒腜腬腯膌膞膬膰膴膵臇臑臙臞舓艪艶芀芃芣芧芼苙苢苾茞茢茥茦茷茻荄荍荵莔莕莚莝莦菆菉菎菑菓菣菴菶菻萅萐萴萹葍葎葠葥葴葽蒢蓆蓏蓡蓱蓷蓸蔀蔆蔇蔎蔕蔘蕗蕝蕡蕣蕰薀薁薉薐薖薠薢薧薻薽薾薿藄藋藚藟藷藼蘀蘻虀虓虙虩蚔蚦蚳蛁蛅蛓蛕蛚蛣蛧蜋蜑蜙蜨蜺蜽蝀蝍蝑蝒蝘蝝蝡蝯蝱螘螣螾蟁蟅蟇蟨蟷蟺蠁蠉蠗蠜蠭蠰蠸蠽衁衋衎衞衭衵衺袗袚袪袺袿裀裋裛裯裲裵褌褎褕褘褢褧褭襃襋襌襚襛襜襡襭襮襴覂覇覗覜覰觝觡觭觵觷觼觿訄訏訒訧訬訹証詑詖詗詧詶詻誂誃誋誖誧説諆諕諝諟諴謍謑謷謼譁譆譈譊譌譒譔譞譱譶譸讇讋讘讙讟豅豑豝豣豨豭豵豶豷貆貙貜貤賨賮賵賸贇赩赬趒趡趫趮趹跅跧跲跼踆踒踖踠踡踤踦踧踰踼蹎蹏蹐蹜蹠蹢蹮蹻躄躙躛躣躧躩躳軏軖軘軜軝軥軨軭軶軷軿輈輗輣輭輮輶輹轏轑轒轖轙轜辠辤辿迆迋迣迻逌逴遉遝遡遯遰遶遹邅邎邧邲邽邿郃郈郔郕郙郚郠郪郰郳郹郿鄅鄈鄍鄎鄏鄐鄑鄗鄘鄚鄠鄩鄫鄬鄮鄻鄾酅酇酺醁醂醆醊醟醨醰醲醹醻釂釬釭釱釳鈇鈌鈒鉊鉋鉏鉥鉶銍銛鋂鋊鋺鋻錍錏錔錞錡錵鍠鍱鍼鎌鎗鎚鎡鏐鏠鏦鐶鑛鑯鑱鑴鑵钁镻閈閟閧闑闒闓闚闠闤阤阨阬阯阹陖陗陼陾隃隒隖隣隤隩隮隷雂雊雗雘雟雰霙霣霤霩靁靆靉靪靬靮靱靲靷靸鞀鞁鞃鞄鞌鞙鞚鞞鞨鞬鞵鞶鞹鞾韈韍韎韔韘韝韣韤頍頞頟頠頫頯頲顇顋顑顒顚顦颸颺颿飂飣飤飶餀餈餔餗餟餤餧餫餲餻餽饁饎饐饘饟馵馹駃駉駓駗駜駪駰駸駹駻駼駽駾騃騊騋騑騠騢騣騤騧騱騺驈驒驔驘驙驩驫骫骭骴骹骾髆髍髠髢髣髥髲髴髺髽鬀鬋鬐鬑鬗鬘鬪鬴鬵鬷魋魛魦魬魵魾鮀鮆鮊鮍鮓鮟鮡鮦鮸鮺鯈鯸鰅鰋鰕鰜鰫鰶鰼鱇鱓鱨鱮鱵鳠鳲鳽鴃鴗鴜鴠鴥鴳鵃鵩鵷鵺鵻鶡鶤鶪鶱鶲鶸鷁鷇鷖鷞鷟鷩鷭鷽鸇鸑麀麌麐麑麚麛麞麠麤麪麭麮麰黀黇黈黐黕黗黮黱黶鼃鼄鼇鼈鼏鼒鼖鼛鼪鼫齕齗齞齩齯齰齾龖龗龢龤
+㠀㥏㥦㩜㮚㯳㱾㷭㼝䅵䈰䒗䗥䞓䟆䠶䫏䲔䳘仚伀伋伭伹佸佺侂侅侘侚侜侹俁俤俴倃倢倶偁偓偟偫偸傓傔傞傮僄僩儁儗儜儦儳儹凅凥凴刌刓刜刲刵剉剗剟剸劀劒劖勍勑勣勩匴卲厎厞呝呪呰咈咷咺哢哤唊唶唹啀啅啍啗喣喤喭喰嗀嗃嗛嗹嗻嗿嘑嘒嘫嘷噀噉噞噭噳嚚嚭嚵坰坱坿垎垗垜垝埆埦堨塓塙塼塿墝墦壎壒壔壼妭妵妸姁姅姞姱姶姸姺姽娀娒娸娿婐婤婥婬媄媅媟媢媮媰媻嫄嫈嫙嫺嬬嬾嬿孅孼宂宍寀寁寎寑寔寖寪尒尟尠尩尲屝岨崚嵎嵾嶔嶞嶨嶮巇巉巓帗帟帣帬幋幏幑幦幩幭幰庉庱廏廕廞廻弢弨弸彉徧怗怚怞恉恔恟悁悆悑惄惎惏惔惷愃愓愙愬愯愼慁慅慆慽憀憃憖憙憪憯憸憺懆懱懽戁戄扐扤抈抌抶挶捄捥捼掍掤掫揕揗揜搉搢搣搥搨搯搰搳搵摛摦摲摴撚撝撢擩攈攐攩攷攺攽敂敇敎敓敳敹敿斄斞斠旣旤昄昒昪昳晄晛晞晢晩晻暍曀曈曓曨杕杗杝杸枌枏枲枴枻柅柤柮柶柷栘栞栟栫栭栵桋桯桹梐梜梠梡梲棁棃棨棪棫棬棳椄椳椵椷椸楀楅楋楎楢楥楬楰榰榼榾槢槥槩槮槹槾樕樠樲樻樿橁橃橎橚橜橧橿檇檍檟櫌櫜櫺欑欙欛欵歈歜歫歾殀殠殣殨毈毘毾氷汋汎汚汭汳汷沄沴泑泒泜泝泲洊洏洭洺洿浡浤涒涘涶淊淜淟渟渨湅湝湩湳溠溳溼滃滍滫漷漹潎潏潕潝潠澂澒澣澨澬澼濈濔濩瀁瀌瀞瀱瀳灉灒灥灺炘炟炰焄焆焠煁煇煗煠熛熯燀燐燗燽爓爗爟爤牂牄牏牓牣牷牻牼犺狘猈獀獏獘獢獧獱獳玅玒玕玘玤玦玭玼珇珌珛珝珣琀琖琠琤琫瑀瑂瑑瑲璅璊璘璠璡璥璪璫璬璱璵瓘瓛瓧瓬瓰瓱瓵瓸甃甿畤畷疢疧痁痎痏痡痳痵瘉瘏瘚瘨癅癈癪皜盉盌盦盩盬盭盻眂眅眊眕眣眴睅睆睊睍睒睟瞤瞫瞹矉矔矠砠砢硜硻硾碝碞碪碬磛磻礐礧礿祅祏祔祫祲禂禔禖禠禨禫秏秔秠秬稊稌稛稬稭穅穊穟穠穧穮穽窊窋窌窓窞窴窵竁竚竡笐笭笯筤筥筩筭筰箑箒箘箛箯箾篨篰簁簒簜簠簬籒籓籔籢籣籧籫籯籵籹粃粔粨粺粻糒糱紃紘紞紟紾絁絅絖絣絪絰絶綅綌綎綝綥綪綯緁緅緆緍緎緛緜緥緪縗縠縡縢縿繄繈繖繘繙繻纁纑纕纚罃罍罛罭罳罻罿羀羑翄翛翣翬翺翽翿耊耡耰耼聡肈肊肧肸胹胻腄腒腜膌膬膰膴膵臑臙艪艶芀芧苙苢苾茞茢茥茦茷荍荵莔莚莝莦菎菣菴菶萐萴葍葎葠葥葴葽蒢蓆蓏蓡蓱蓷蓸蔀蔇蔎蔘蕗蕝蕡蕣蕰薀薁薉薐薠薾薿藄藋藚藼蘀蘻虀虙虩蚔蚦蛁蛅蛕蛚蛣蛧蜋蜨蜺蜽蝍蝝蝯螘螣蟁蟅蟇蟨蟷蠁蠗蠜蠰蠸蠽衵袗袚袪袺袿裛裯裲裵褕褢褧襃襋襌襚襛襜襡襭襴覂覇覜觝觭觵觷觼訄訏訒訧訬証詧詶誂誋誖誧諆諕諝諴謍謑謼譁譈譌譒譔譸讇讋讘讙豅豑豣豶豷貆貙貜貤賨賮賵赩趡趫趮趹跅跧跲跼踒踖踠踡踤踦踧踰蹎蹏蹐蹠蹮躄躙躛躣躧躩躳軏軖軘軝軥軨軭軶軷軿輗輣輮輶輹轏轑轒轖轙轜辤辿迆迣迻逌逴遉遰遶邅邎邧邽邿郃郈郔郕郙郚郹鄅鄈鄍鄎鄏鄐鄑鄗鄘鄚鄠鄩鄫鄬鄮鄻鄾酺醁醂醆醊醟醨醰醹醻釂釬釭釱釳鈇鈌鈒鉊鉋鉏鉶銍鋂鋊鋺鋻錞鍠鍱鎚鎡鏦鑯鑱鑴鑵钁镻閟闒闚闠阨阯阹陖陼陾隃隖隤隩雂雊雘霤霩靆靪靮靱靲靷靸鞀鞁鞃鞌鞙鞚鞞鞨鞶鞾韈韍韎韘韝韤頍頟頠頯頲顇顋顑顒顚顦颿飂飣飶餀餈餗餟餤餧餫餻餽饁饘馵馹駃駉駓駗駜駰駸駹駻駼駽騃騊騋騑騠騢騣騤騧驈驒驔驙驩骫骭骴骾髍髠髣髥髲髴髽鬀鬋鬐鬑鬗鬘鬪鬴鬷魬魾鮆鮊鮍鮓鮡鮦鯈鯸鰅鰋鰜鰫鰶鰼鱇鱓鱨鱵鳠鳲鴃鴗鴜鴥鵃鵩鵷鵺鶡鶤鶪鶱鶸鷖鷟鷩鷽鸇鸑麌麑麛麞麠麭麮黀黇黈黕黗黱鼇鼖鼛鼫龗龤
 
 ## Entirely absent forms referenced elsewhere
 
 Complete per-character list; see CSV for categories and JSON for source lines and up to five exact file/JSON-pointer evidence samples per category.
 
-㐰㐺㑩㒳㕯㞞㠀㤅㥁㫺䅵䠶䩄䳘丗丮丼乕亝伇伋佹侚倅倢倣偁偓偟偪偫偰傒僇働僣僰儗儞兪冄冐凓凴刌刓剟劒効勅勍勑勠勣匄匘匴卆卽厀厔厠吥呪哋哢唶啅啎啗啲喭嗁嗛嘐嘑噀噉噏噭嚬嚭嚵囓囘囮垻埆埦墐墝墦墶壔壠壻壼奬妘妬姁姉姱姶娚婐婬媻嫋嫐嫺嬬嬾寀寕尒尟屖屩峯崄崏崐崘崟嵖巉帗帬幑幵幷庉庤廏廕弍彠彫従徧恇悁惏惷愊愒愬愼慙憭憯憺懃戼扱拏挶捄捓捥捽揃揗搢搨搰搵摎摷撝擣擸擽攲攷敍敎敺斄斝旐旛旣旤晅晞曏曡朏朢朶杇杙杸枌枏枲柎柮柲柶柷栢栫桹梠梡棃椀椑椓楅榠榦榼樲樻橜檍檥櫂櫺欀欝欬欵歁歠歫歮歴殀毘毬毾氊氌氷汎汏汙汭沍沚沺泂泜泝泲洸洿浤淟淸渰湅湑湝溼滃滉滙澁澂澣濬瀒瀞炗炰烓烗焜焞焠煁煇煑煕熅燐燗爚爟爤牀牁牂牣犗犛獁獢玕玦玭珌珓珡琫琲琹瑠瑳璘甃甎甗甛甡畱疎疢痎瘉癅皀皁皐皜盇盩盭眊眞眹睊睎瞏矠矼砕碪碯礆礧禖禜禝秊秏秔秬稊稌穉穊穜穟窓窻竚竝竢笭笵筥筩筭箘箙箠篭簁籐籒籢粃糉糒糱糺紘紞紩紵絏絖絪絫絰絶絺絿綉綌綫綳緁緜緤緥緪緫縗繋纻缞罍罎羑羖羜羣翄翫翬翺耎耡耼聝聡聦肈肎胷胻胾脃腄膓臞臯艢艪芔芣苾茦茻荄菆菎菑菣菶萐萵葍葎蓆蓱蔀蔆蔘蕣薀薉薐藷虡蛚蜋蜑蜨蜺蜽蝀蝄蝘蝲螘螾蟷蠆蠐衂衞衵衺袿裯褎褢襍襬襴覂覇覉覥覩觍觝觵觿訏訑訒証詶誋説諟謌謍謑謡譁譈譊譱譶譸讇讋讐讙豋豨豭貙賫贜跲跼踆踦踰踼蹎蹏蹠蹢躛躧躰躳軆軨軷軿輈輮輶輼轑辠辤迆迻逌逴逺遟遡遰遶遹邅鄠酇醖醻釕釭釱鉏鉼銍銛銱鋙鋺鍫鍼鎌鎗鎚鎡鏠鐶鑴閟闑闓闚阨阬阯陼隟隣隤隩隷雊雟雰霤靁靉靱鞀鞁鞞鞶韈韍韤韮頟頯顚飜飤飮餈餋餔餟餤餷饐饟駡駹騃騑驒驩骴骾髲鬬鮍鮟鮺鰕鲏鳠鳬鳻鵃鵖鵩鵷鶪鶸鷃鷞鷩鸇鸒鸼麌麐麑麞麠麤麪麰黕黶鼃鼇鼈鼏鼖齇齗齩齰龖龝龢𤆵𪨊𫐘𫶕𬘡𬞟𬧀𱌶𱌹
+㐰㑩㠀㧐㫺㱩䅵䗥䠶䩄䳘丗乕亝伇伋侚倢偁偓偟偫傜僣儗儞冐凴刌刓刲剟劒勍勑勣匴厔厠吥呪哋哢唶啀啅啗啲喭嗀嗛嘑噀噉噭嚭嚵囓坱埆埦塼墝墦壆壔壼奬姁姱姶娚婐婬媟媰媻嫺嬬嬾寀寕尒尟崄崏崐崘嵖巉帗帬幑庉廏廕徧悁惏惷愬愼慅慤憯憺懆戼挶捄捓捥揗搢搣搨搰搵撚撝攷敎敺斄旣旤晞晳杸枌枏枲柮柶柷栟栢栫桹梠梡棁棃棪楅楬榠榼槾樲樻橜檍櫺欀欑欝欵歈歫歴殀毘毾氷汎汭泜泝泲洿浤淟淸湅湝湢溼滃滙漨澁澂澣濬瀒瀞炰烗焠煁煇燐燗爟爤牂牣獢玕玤玦玭珌琖琫琹璘璢甃疢痎瘉瘏癅皐皜盩盭眊睊睒瞏矟矠砕碪碯礧禖禝秏秔秬稊稌穉穊穟穽窊窓竚笭筥筩筭箘篭簁籒籢粃糒糱糺紘紞紟絏絖絪絰絶綌綳緁緅緜緤緥緪緫縗缞罍罎羑翄翬翺耡耼聡聦肈胷胻腄膓臯舩艢艪苢苾茦菎菣菶萐萮葍葎蓆蓱蔀蔘蕝蕣薀薉薐虡虵蛚蛣蜋蜨蜺蜽蝲螘蟇蟷衂衵袿裯褏褢襬襴覂覇覉覥覩觍觝觵訏訒証詶誋謍謑謡譁譈譌譸讇讋讐讙豋貙賫跲跼踦踧踰蹎蹏蹠躛躣躧躳軆軨軷軿輮輶輼轑辤迆迻逌逴逺遟遰遶邅鄠醊醖醟醻釕釬釭釱釳鈃鉏銍銱鋺鍐鎚鎡鑴閟闒闚阨阯陖陼隟隤隩雊霤靆靱鞀鞁鞞鞶韈韍韤韮頟頯顚飮餈餋餟餤餷饁駡駹騃騑驒驩骴骾髲髳鬅鬬鮍鰋鱇鲏鳠鳬鳻鵃鵖鵙鵩鵮鵷鶪鶸鷃鷖鷩鷽鸇鸼麌麑麞麠黓黕鼇鼖齇龝𤆵𫐘𫔶𫶕𬘡𬞟𬧀𬸩𱉵𱌶𱌹
 
 ## Loading
 
@@ -98,8 +98,8 @@ Complete per-character list; see CSV for categories and JSON for source lines an
 
 | Initial catalogue file | Raw bytes | Local gzip bytes |
 | --- | ---: | ---: |
-| `public/data/catalog.json` | 5,249,683 | 497,495 |
-| `public/data/characters.json` | 900,856 | 196,101 |
+| `public/data/catalog.json` | 8,020,309 | 736,784 |
+| `public/data/characters.json` | 1,111,038 | 258,362 |
 | `public/data/radicals.json` | 20,789 | 6,034 |
 | `public/data/components.json` | 164,519 | 40,303 |
 | `public/data/radical-identities.json` | 198,452 | 11,726 |
@@ -108,10 +108,10 @@ Complete per-character list; see CSV for categories and JSON for source lines an
 | `public/data/character-variants-v1.4.0.json` | 572,766 | 69,676 |
 | `public/data/strokes.json` | 6,325 | 1,104 |
 | `public/data/character-meaning-normalizations.json` | 36,422 | 5,422 |
-| `public/data/translation-sense-leads.json` | 734,135 | 118,090 |
-| **Total** | **13,733,664** | **1,923,258** |
+| `public/data/translation-sense-leads.json` | 734,135 | 118,093 |
+| **Total** | **16,714,472** | **2,224,811** |
 
-A mechanical 4,453-row expansion adds 211,723 uncompressed compact JSON bytes. Current characters.json is 900,856 bytes (196,101 locally gzipped); the compact sample expansion is 1,055,117 bytes (268,726 locally gzipped).
+A mechanical 3,411-row expansion adds 161,375 uncompressed compact JSON bytes. Current characters.json is 1,111,038 bytes (258,362 locally gzipped); the compact sample expansion is 1,214,951 bytes (313,907 locally gzipped).
 
 Size illustration only, using numeric source readings and all source glosses. Not import-ready rows; excludes new provenance, reviewed meanings, trees and audio bindings. gzip sizes are local compression, not observed network transfers.
 

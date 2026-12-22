@@ -1,5 +1,11 @@
 # Importer data
 
+The [Wiktionary-related expansion](data/wiktionary-character-expansion/README.md)
+adds 2,311 exact source-backed Characters with separate lexical provenance,
+radical/count data and demand-loaded font coverage. Its frozen selection preserves
+the earlier 571/Pinyin batches and all original tuples. Live gap audits now track
+the 928 partial/unavailable cases independently of the imported batch.
+
 The [Pinyin character coverage import](data/pinyin-character-coverage/README.md)
 adds 20 exact-source characters (including 齉) and supplies two existing-character
 readings, filling 22 empty toned sounds. Its separate frozen selection preserves

@@ -1,0 +1,60 @@
+{
+  "selected": 2311,
+  "baseRawCharacters": 10166,
+  "importedRawCharacters": 12477,
+  "ownSelectedHeadwords": 1868,
+  "gapsInExistingNotes": 498,
+  "script": {
+    "Common": 531,
+    "unclassified": 944,
+    "Traditional": 672,
+    "Simplified": 164
+  },
+  "dictionaryRadicalAvailable": 2310,
+  "combinedMultiReadingRows": 289,
+  "perReadingMeaningsAvailable": 2022,
+  "readings": 2795,
+  "recordedSyllableBindings": 2766,
+  "unsupportedSourceTranscriptions": {
+    "兛": [
+      "qian1ke4",
+      "qiānkè"
+    ],
+    "圕": [
+      "túshūguǎn (tuan¹)",
+      "túshūguǎn"
+    ],
+    "尛": [
+      "sānxiǎo"
+    ],
+    "瓩": [
+      "qian1wa3",
+      "qiānwǎ"
+    ],
+    "釅": [
+      "ȵian⁴"
+    ]
+  },
+  "baselineBytes": {
+    "characters": {
+      "raw": 900856,
+      "gzip": 196101
+    },
+    "catalog": {
+      "raw": 5277678,
+      "gzip": 499596
+    }
+  },
+  "resultBytes": {
+    "characters": {
+      "raw": 1111038,
+      "gzip": 258362
+    },
+    "catalog": {
+      "raw": 8020309,
+      "gzip": 736784
+    }
+  },
+  "selectionSha256": "66d96659ec7513fb6f8e8893353836ab760069065121d22b484e0ec0726adc75",
+  "sourcesSha256": "2246eb7bfcf6d450b3dc816f47266d4236fc4c02bc0212962d6def9766b7e4c8"
+}

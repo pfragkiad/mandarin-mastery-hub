@@ -57,7 +57,7 @@ describe('exact character examples for previously empty sounds', () => {
       expect(syllableCharacters(entries, base, tone, true)).toEqual([]);
     }
     const coverage = JSON.parse(readFileSync('reports/pinyin-character-coverage.json', 'utf8'));
-    expect(coverage.summary).toMatchObject({ characters: 10127, sounds: 1531, emptyBefore: 223, filled: 22, emptyToned: 1, emptyNeutral: 200 });
+    expect(coverage.summary).toMatchObject({ characters: 12438, sounds: 1531, emptyBefore: 223, filled: 24, emptyToned: 1, emptyNeutral: 198 });
     expect(coverage.missing.filter((item: { tone: number }) => item.tone !== 5).map((item: { id: string }) => item.id)).toEqual(['gang2']);
   });
 

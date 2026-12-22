@@ -66,7 +66,10 @@ def build():
         position = raw.rfind(b']')
         generated = raw[:position] + b',' + source.compact(rows)[1:-1] + raw[position:]
     else:
-        source.require(current[len(base):] == rows, 'Pinyin addition tuples/scope changed')
+        source.require(current[len(base):len(base) + len(rows)] == rows, 'Pinyin addition tuples/scope changed')
+        for later in current[len(base) + len(rows):]:
+            source.require(catalog.get('characterAdditions', {}).get('records', {}).get(later[0], {}).get('recordedRow') == later,
+                           'Unbound later character addition')
         generated = raw
     additions = catalog['characterAdditions']
     updated = {**additions, 'records': {**additions['records'], **records},

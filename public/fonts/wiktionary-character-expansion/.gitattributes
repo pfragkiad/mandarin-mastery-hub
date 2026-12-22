@@ -1,0 +1,3 @@
+*.woff2 -text
+# Exact copies of the original upstream licences, including whitespace.
+*-license.txt -text -whitespace

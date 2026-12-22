@@ -1260,7 +1260,7 @@
     "Complete word rankings remain offline; exact vocabulary word matches are separately exported to public/data/word-frequency.json. Character ranks are imported into usage-order.json. Source reuse notices remain attached and do not assert additional permissions."
   ],
   "applicationInputSha256": {
-    "public/data/characters.json": "4ba5300b2d82e41f1405e715cc8277c762488aa049cfb12b703b8d8ae805ca24",
+    "public/data/characters.json": "58a27115039b334ddcc6fe8e7c66b6e475bb93f183dbe2a41f663c6e2d03a9dd",
     "src/data/vocabulary/index.json": "35f8eb9b45901f9799fee2e8e3cd732d17b37f88a091eea13214af9d985a7d3f",
     "src/data/vocabulary/level-1.json": "c1e224fcce77cea332aeb47d59de9fb7f66bba32c667b0107a89619e9095069b",
     "src/data/vocabulary/unlevelled.json": "15ec1c138b76d812835f22b8d13ee2ae2b0e5800557c799ee91f16cb18b801e5",
@@ -1277,19 +1277,19 @@
   },
   "applicationCoverage": {
     "characters": {
-      "recordIds": 10166,
-      "uniqueExactForms": 10166,
-      "bindingRows": 10166,
+      "recordIds": 12477,
+      "uniqueExactForms": 12477,
+      "bindingRows": 12477,
       "sources": {
         "subtlex": {
           "exactFormMatches": 5935,
-          "unmatchedForms": 4231,
+          "unmatchedForms": 6542,
           "matchedRecordIds": 5935,
           "corpusTokenCoveragePercent": 99.99998506
         },
         "chipola": {
           "exactFormMatches": 4613,
-          "unmatchedForms": 5553,
+          "unmatchedForms": 7864,
           "matchedRecordIds": 4613,
           "corpusTokenCoveragePercent": 100.0
         }
@@ -1628,12 +1628,12 @@
       "bytes": 9370290
     },
     "characters-comparison.csv": {
-      "sha256": "e437f9a4120b989c4cc3a9f5a6688a81e68ea71e1c71822a6705c838a8958bd5",
-      "bytes": 826870
+      "sha256": "92f1a343c402f2e4b5a842b496e8bcac2cbc9f009c11a19e496eaf1a28a37fb0",
+      "bytes": 873503
     },
     "application-characters.csv": {
-      "sha256": "31e44d3cdb91cd620b68ed884a553bd947c60ceab150c0f4bcd8325cf1749c6d",
-      "bytes": 1121644
+      "sha256": "954feaf02a1609e18c562736ce21349efd4d28e20b7de782a7351828ba0f6f40",
+      "bytes": 1231750
     },
     "words-comparison.csv": {
       "sha256": "179e12b87f4bbf95273921b9efbff745e6fa7888b17c9fef8b906aa521ad6e93",

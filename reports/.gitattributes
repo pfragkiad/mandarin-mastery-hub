@@ -110,3 +110,12 @@ wiktionary-missing-characters.csv -text
 wiktionary-gap-lexical-sources.md -text
 wiktionary-gap-lexical-sources-available.csv -text
 wiktionary-gap-lexical-sources-remaining.csv -text
+wiktionary-character-import.json -text
+character-reading-coverage.json -text
+character-reading-coverage.md -text
+character-reading-review-list.csv -text
+etymology-association-audit.json -text
+missing-character-usage.csv -text
+missing-character-usage.md -text
+missing-character-usage-frequency.csv -text
+pinyin-character-coverage.md -text

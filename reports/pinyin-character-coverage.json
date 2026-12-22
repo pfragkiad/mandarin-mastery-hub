@@ -3,13 +3,13 @@
   "method": "All selectable Characters, all scripts, shared rowSearchText exact recorded readings; no word splitting, script normalization or pronunciation inference.",
   "inventorySha256": "f2a31598ce8bab4aaca11b4914a4214cb9741fef20d76c4f9ad457ba79ed8b00",
   "summary": {
-    "characters": 10127,
+    "characters": 12438,
     "sounds": 1531,
     "emptyBefore": 223,
-    "filled": 22,
-    "emptyNow": 201,
+    "filled": 24,
+    "emptyNow": 199,
     "emptyToned": 1,
-    "emptyNeutral": 200
+    "emptyNeutral": 198
   },
   "resolved": [
     {
@@ -20,6 +20,11 @@
         {
           "id": "Characters:䜙",
           "glyph": "䜙",
+          "reading": "án"
+        },
+        {
+          "id": "Characters:儑",
+          "glyph": "儑",
           "reading": "án"
         }
       ]
@@ -93,6 +98,11 @@
           "id": "Characters:紑",
           "glyph": "紑",
           "reading": "fóu"
+        },
+        {
+          "id": "Characters:芣",
+          "glyph": "芣",
+          "reading": "fóu"
         }
       ]
     },
@@ -109,6 +119,18 @@
       ]
     },
     {
+      "id": "hai5",
+      "base": "hai",
+      "tone": 5,
+      "characters": [
+        {
+          "id": "Characters:嚡",
+          "glyph": "嚡",
+          "reading": "hai"
+        }
+      ]
+    },
+    {
       "id": "hou1",
       "base": "hou",
       "tone": 1,
@@ -116,6 +138,11 @@
         {
           "id": "Characters:齁",
           "glyph": "齁",
+          "reading": "hōu"
+        },
+        {
+          "id": "Characters:𩙡",
+          "glyph": "𩙡",
           "reading": "hōu"
         }
       ]
@@ -128,6 +155,11 @@
         {
           "id": "Characters:牤",
           "glyph": "牤",
+          "reading": "māng"
+        },
+        {
+          "id": "Characters:𩛲",
+          "glyph": "𩛲",
           "reading": "māng"
         }
       ]
@@ -273,6 +305,28 @@
           "id": "Characters:厜",
           "glyph": "厜",
           "reading": "zuī"
+        },
+        {
+          "id": "Characters:嗺",
+          "glyph": "嗺",
+          "reading": "zuī"
+        },
+        {
+          "id": "Characters:脧",
+          "glyph": "脧",
+          "reading": "zuī"
+        }
+      ]
+    },
+    {
+      "id": "zuo5",
+      "base": "zuo",
+      "tone": 5,
+      "characters": [
+        {
+          "id": "Characters:咗",
+          "glyph": "咗",
+          "reading": "zuo"
         }
       ]
     }
@@ -659,13 +713,6 @@
     {
       "id": "ha5",
       "base": "ha",
-      "tone": 5,
-      "characters": [],
-      "reason": "Not recorded as a character reading in the current catalogue. Independent character-reading and sense/context evidence must be reviewed; word pronunciation alone is insufficient."
-    },
-    {
-      "id": "hai5",
-      "base": "hai",
       "tone": 5,
       "characters": [],
       "reason": "Not recorded as a character reading in the current catalogue. Independent character-reading and sense/context evidence must be reviewed; word pronunciation alone is insufficient."
@@ -1674,13 +1721,6 @@
     {
       "id": "zui5",
       "base": "zui",
-      "tone": 5,
-      "characters": [],
-      "reason": "Not recorded as a character reading in the current catalogue. Independent character-reading and sense/context evidence must be reviewed; word pronunciation alone is insufficient."
-    },
-    {
-      "id": "zuo5",
-      "base": "zuo",
       "tone": 5,
       "characters": [],
       "reason": "Not recorded as a character reading in the current catalogue. Independent character-reading and sense/context evidence must be reviewed; word pronunciation alone is insufficient."

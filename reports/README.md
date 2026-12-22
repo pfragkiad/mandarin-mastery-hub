@@ -1,5 +1,11 @@
 # Audit and review reports
 
+[Imported Wiktionary-related characters](wiktionary-character-import.md) and
+[machine results](wiktionary-character-import.json) document the frozen 2,311
+additions, source coverage, retained uncertainties, exact font fallback and measured
+transfer sizes. The linked frozen selection retains the imported list; live gap
+audits below now track the 928 partial/unavailable forms.
+
 [Lexical sources for these missing characters](wiktionary-gap-lexical-sources.md)
 lists the exact forms with both Mandarin pinyin and English in a source entry,
 plus separate partial/unavailable cases. Its two CSVs retain CC-CEDICT tuples,

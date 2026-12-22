@@ -2,6 +2,7 @@
 // Fonts slice, so each character style needs its "Extras" face (scripts/build-supplement-fonts.py)
 // listed right after its Google family, or those parts fall back to the system font.
 import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { describe, expect, it } from 'vitest';
 
 const css = readFileSync('src/styles.css', 'utf8');
@@ -19,6 +20,20 @@ function coverage(family: string): Set<number> {
 }
 
 describe('extras font faces', () => {
+  it('covers the exact new character selection with disjoint, hash-bound fallback slices', () => {
+    const plan = JSON.parse(readFileSync('importer/data/wiktionary-character-expansion/selection.json', 'utf8')) as { glyphs: string[] };
+    const manifest = JSON.parse(readFileSync('importer/data/wiktionary-character-expansion/font-sources.json', 'utf8')) as {
+      chunks: { file: string; codepoints: number[]; sha256: string }[];
+    };
+    const points = manifest.chunks.flatMap(chunk => chunk.codepoints);
+    expect(new Set(points).size).toBe(points.length);
+    expect(coverage('Tutor Rare Han')).toEqual(new Set(plan.glyphs.map(glyph => glyph.codePointAt(0)!)));
+    for (const chunk of manifest.chunks) {
+      const raw = readFileSync(`public/fonts/wiktionary-character-expansion/${chunk.file}`);
+      expect(createHash('sha256').update(raw).digest('hex')).toBe(chunk.sha256);
+      expect(chunk.codepoints.length).toBeLessThanOrEqual(100);
+    }
+  });
   for (const family of ['Tutor Kai Extras', 'Tutor Serif Extras', 'Tutor Sans Extras']) {
     it(`${family} draws the moon radical form ⺝ and the Kangxi moon ⽉`, () => {
       const covered = coverage(family);
@@ -28,7 +43,7 @@ describe('extras font faces', () => {
   }
   it('each character style lists its extras face right after its Google family', () => {
     expect(css).toContain("--font-hanzi: 'Noto Sans SC', 'Tutor Sans Extras',");
-    expect(css).toContain("'LXGW WenKai TC', 'Tutor Kai Extras', serif; }");
+    expect(css).toContain("'LXGW WenKai TC', 'Tutor Kai Extras', 'Tutor Rare Han', serif; }");
     expect(css).toContain("'Noto Serif SC', 'Tutor Serif Extras',");
   });
 });

@@ -8,14 +8,14 @@ This broadens the earlier 76-record audit, which covered explicitly listed multi
 
 The existing shared renderer pairs each reviewed pinyin with its own translation and independent speaker. Consecutive readings with the same reviewed meaning share one translation while keeping one speaker per reading. Grid/search text prefixes meanings with their matching pinyin. Source popups retain the imported definition and linked dictionary evidence. A plain single-reading record with several senses keeps its semicolon-separated translation.
 
-- **Characters**: 10166 raw records; 10127 selectable records; 9897 have exact single-glyph headwords in the pinned source; 0 have additional dictionary-headword reading candidates (0 glyph/reading bindings).
+- **Characters**: 12477 raw records; 12438 selectable records; 10938 have exact single-glyph headwords in the pinned source; 0 have additional dictionary-headword reading candidates (0 glyph/reading bindings).
 - **Radicals**: 214 raw records; 214 selectable records; 214 have exact single-glyph headwords in the pinned source; 0 have additional dictionary-headword reading candidates (0 glyph/reading bindings).
 - **Components**: 1843 raw records; 1843 selectable records; 1710 have exact single-glyph headwords in the pinned source; 0 have additional dictionary-headword reading candidates (0 glyph/reading bindings).
 - **Strokes**: 38 raw records; 38 selectable records; 0 have exact single-glyph headwords in the pinned source; 0 have additional dictionary-headword reading candidates (0 glyph/reading bindings).
 
 The JSON records every reviewed display line and its exact-reading audio availability, plus all raw tuples and source matches. A missing dictionary match is unavailable evidence, never proof that the app is complete or incorrect.
 
-0 exact library records have missing explicit pronunciation-note readings; 0 wording flags remain unreviewed. Exact notices and source-bound manual dispositions are retained under pronunciationNoteReview and each inventory record's pronunciationNotes.
+9 exact library records have missing explicit pronunciation-note readings; 0 wording flags remain unreviewed. Exact notices and source-bound manual dispositions are retained under pronunciationNoteReview and each inventory record's pronunciationNotes.
 
 ## Existing augmentation and historical conventions
 
@@ -139,13 +139,13 @@ First 50 candidates in unchanged all-form written-source rank order. The JSON in
 ## Source exceptions and manual review dispositions
 
 - **Pronunciation wording reviewed (9 records)**: 0 unresolved. Exact source lines, sense indices and reasons are pinned in pronunciation-note-selections.json and attached to each inventory notice. Reviewed wording cites Taiwanese Tai-lo, already-recorded Mandarin readings, or the English noun reading; none authorizes another Mandarin pronunciation.
-- **Unsupported multi-syllable contracted glyphs (13 CC-CEDICT entries)**: 0 match current catalogue records. Exact source lines, exact record matches and dispositions remain in JSON; no syllable is inferred.
-- **Unavailable single-glyph headword evidence**: 230 Characters records and 100 lexical Components records have no exact headword in this pinned source. Their imported data is retained. This is a source-coverage limit, not a finding that other dictionaries contain no additional information.
+- **Unsupported multi-syllable contracted glyphs (13 CC-CEDICT entries)**: 2 match current catalogue records. Exact source lines, exact record matches and dispositions remain in JSON; no syllable is inferred.
+- **Unavailable single-glyph headword evidence**: 1500 Characters records and 100 lexical Components records have no exact headword in this pinned source. Their imported data is retained. This is a source-coverage limit, not a finding that other dictionaries contain no additional information.
 - **Components & Strokes scope**: 21 component-only rows carry no lexical reading; 39 pure component forms stay separate; 0 differing lexical tuples remain unreviewed. The exact narrower lexical tuples for 了 and 发 are explicitly bound to their reviewed reading splits. All 38 Strokes keep their recorded terminology.
 
 ## Completion of this source comparison
 
-Status: complete-for-pinned-source-comparison. All four catalogue sections inventoried. Exact lexical headwords and explicit Mandarin pronunciation notices in the pinned CC-CEDICT release are reconciled; supplemental dictionary findings retain individual evidence in the additions audit.
+Status: requires-review. All four catalogue sections inventoried. Exact lexical headwords and explicit Mandarin pronunciation notices in the pinned CC-CEDICT release are reconciled; supplemental dictionary findings retain individual evidence in the additions audit.
 
 Completion describes this reproducible source comparison and captured supplementary findings. Source absence does not establish that a glyph has no additional historical/regional readings or senses in other dictionaries.
 

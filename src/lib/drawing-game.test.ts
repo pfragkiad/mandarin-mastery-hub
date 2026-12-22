@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { drawingPool, drawingWordPool, drawingWordClues, drawingSearch, shuffledDrawingDeck } from './drawing-game';
 import { words } from './mandarin';
 import type { Word } from './mandarin';
-import { libraryEntries, type LibraryEntry } from './character-library';
+import { filterLibrary, libraryEntries, type LibraryEntry } from './character-library';
 import { hydrateUsageOrder, type UsageOrderFile } from './usage-frequency';
 import usageFile from '../../public/data/usage-order.json';
 
@@ -74,7 +74,10 @@ describe('drawing game rules', () => {
     hydrateUsageOrder(usageFile as UsageOrderFile);
     const chars: LibraryEntry[] = [{ id: 'Characters:人', hanzi: '人', pinyin: 'rén', meaning: 'person', note: '' }, { id: 'Characters:的', hanzi: '的', pinyin: 'de', meaning: 'of', note: '' }, { id: 'Characters:龘', hanzi: '龘', pinyin: 'dá', meaning: 'dragons', note: '' }];
     expect(drawingPool(chars, { kind: 'Characters', usage: '1-100' }, false).map(e => e.hanzi)).toEqual(['的', '人']);
-    expect(drawingPool(chars, { kind: 'Characters', usage: 'unranked' }, false).map(e => e.hanzi)).toEqual(['龘']);
+    expect(filterLibrary(chars, '', '', false, false, 'unranked').map(e => e.hanzi)).toEqual(['龘']);
+    // 龘 is now an imported unranked character with no recorded outline: it
+    // remains discoverable while the drawing game's availability guard excludes it.
+    expect(drawingPool(chars, { kind: 'Characters', usage: 'unranked' }, false)).toEqual([]);
     expect(drawingSearch({ kind: 'Characters', strokes: '1', usage: '1-100' })).toEqual({ kind: 'Characters', strokes: '1', usage: '1-100' });
     expect(drawingSearch({ kind: 'Radicals', usage: '1-100' })).toEqual({ kind: 'Radicals' });
   });

@@ -5,6 +5,7 @@ remain candidates without their own meanings/context; no word reading or variant
 target supplies a pronunciation. This generator writes reports only.
 """
 import argparse
+import gzip
 import hashlib
 import importlib.util
 import json
@@ -56,7 +57,7 @@ def build():
     source = manifest['sources']['unihan17-pronunciation-comparison']
     raw = (ROOT / source['path']).read_bytes()
     reading.require(sha(raw) == source['sha256'], 'Unihan comparison evidence changed')
-    unihan = json.loads(raw)
+    unihan = json.loads(gzip.decompress(raw) if source['path'].endswith('.gz') else raw)
     reading.require(sha((ROOT / 'public/data/characters.json').read_bytes()) == unihan['charactersSha256'], 'Unihan snapshot character scope changed')
     candidates = {'kMandarin': [], 'kHanyuPinyin': []}
     for glyph, fields in unihan['records'].items():

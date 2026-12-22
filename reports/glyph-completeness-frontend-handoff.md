@@ -10,12 +10,12 @@ Full scans of all stored Characters and Components and all browsable Characters;
 
 | Scope | Records scanned | Raw empty English | Raw empty pinyin | Raw both empty | Exact records affected |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Stored Characters | 10166 | 88 | 9 | 5 | 92 |
+| Stored Characters | 12477 | 88 | 9 | 5 | 92 |
 | Components | 1843 | 56 | 30 | 26 | 60 |
 
 These are **152 separate record IDs across 113 glyphs**, not 152 distinct characters. Never merge Characters:<glyph> and Components:<glyph>.
 
-Characters presentation has **10127** browsable records; **39** pure component rows stay excluded. Of the 92 raw Character gaps, **82** are browsable Characters and **10** are excluded component-only rows. All 9 raw Character pinyin blanks belong to those excluded forms; there is no browsable Character with missing pinyin.
+Characters presentation has **12438** browsable records; **39** pure component rows stay excluded. Of the 92 raw Character gaps, **82** are browsable Characters and **10** are excluded component-only rows. All 9 raw Character pinyin blanks belong to those excluded forms; there is no browsable Character with missing pinyin.
 
 Outcome for the audited implementation: **0** missing English and **0** missing pinyin among browsable Characters. Components have **0** missing descriptions and **0** actionable pronunciation gaps. **1** unqualified pronunciation remains intentionally unrecorded: ⺀ receives ice/bīng only in the exact family-15 selection or validated owner context. **28** raw pinyin blanks receive family readings, and 龶 now has its attested component name. All four follow-ups are resolved within their documented scope.
 

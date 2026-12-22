@@ -38,7 +38,9 @@ export type CatalogFile = {
 };
 
 export type CharacterAdditionRecord = {
-  recordedRow: CatalogRow; readings: Record<string, string>; definitionSource: 'unihan' | 'cc-cedict' | null;
+  recordedRow: CatalogRow; readings: Record<string, string>; definitionSource: 'unihan' | 'cc-cedict' | 'wiktionary' | null;
+  /** Source-selected pronunciation order, independent of an unpartitioned English gloss. */
+  primaryReading?: string;
   source: string; sourceUrl: string; sourceLinks: { label: string; url: string }[]; note: string;
   radicals: { number: number; glyph: string; residual: number; raw: string }[];
   scriptBasis: string; unihanDefinition: string; unihanMandarin: string;
@@ -158,12 +160,15 @@ export function definitionSupplement(glyph: string, pinyin: string, meaning: str
 
 /** First listed reviewed reading, independent of card presentation exceptions.
  * Single-reading Characters use their sole recorded reading. Missing/stale reviews
- * and unreviewed polyphones have no designated primary; never borrow a family reading. */
+ * and unreviewed polyphones have no designated primary unless an exact source-bound
+ * addition selects it independently of English sense partitioning. */
 export function primaryReading(glyph: string): string | undefined {
   const reviewed = readingMeanings(glyph);
   if (reviewed) return Object.keys(catalog.readingMeanings[glyph]!.readings)[0];
   if (catalog.readingMeanings[glyph]) return undefined;
   const readings = catalogRowIndex().characters.get(glyph)?.[1].split('/').map(part => part.trim()).filter(Boolean);
+  const sourced = characterAddition(glyph)?.primaryReading;
+  if (sourced && readings?.includes(sourced)) return sourced;
   return readings?.length === 1 ? readings[0] : undefined;
 }
 
@@ -329,7 +334,9 @@ export type ReadingPopupItem = { reading: string; meaning: string };
  * with several readings is never assigned to one of them by guesswork. A single-reading record
  * without a reviewed split still gets a popup when it has same-pinyin usage entries. */
 export function readingPopupData(glyph: string, pinyin: string): { items: ReadingPopupItem[]; sourceItems: ReadingPopupItem[]; overview?: { readings: string[]; meaning: string; source?: string } } | null {
-  const row = [...catalog.characters, ...catalog.radicals, ...catalog.components].find(item => item[0] === glyph && item[1] === pinyin);
+  // Search prepares every glyph's reading data. Reuse the versioned exact-glyph
+  // index instead of allocating/scanning the full catalogue for each result.
+  const row = catalogRowIndex().rows.get(glyph)?.find(item => item[0] === glyph && item[1] === pinyin);
   if (!row) return null;
   const readings = pinyin.split('/').map(part => part.trim()).filter(Boolean);
   const reviewed = readingMeanings(glyph);
@@ -345,8 +352,12 @@ export function readingPopupData(glyph: string, pinyin: string): { items: Readin
   // It keeps the original row's own recorded reading(s), so the learner sees which
   // pronunciation that source leads with; nothing is re-assigned to a reviewed reading.
   const addition = characterAddition(glyph);
+  const overviewSource = addition?.definitionSource === 'wiktionary' ? 'Wiktionary'
+    : addition?.definitionSource === 'cc-cedict'
+      ? addition.primaryReading && addition.sourceLinks.some(link => link.label === 'Wiktionary') ? 'CC-CEDICT / Wiktionary' : 'CC-CEDICT'
+      : undefined;
   const overview = validReviewed && original[2].trim() ? { readings: originalReadings, meaning: original[2].trim(),
-    ...(addition?.definitionSource === 'cc-cedict' ? { source: 'CC-CEDICT' } : {}) } : null;
+    ...(overviewSource ? { source: overviewSource } : {}) } : null;
   return { items, sourceItems, ...(overview ? { overview } : {}) };
 }
 
