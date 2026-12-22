@@ -101,4 +101,11 @@ describe('full 2013 & OpenCC variant audit coverage', () => {
     const stale = Object.values(characterVariants.notes).flatMap(forms => Object.values(forms)).filter(note => note.usageCaveat?.includes('Taiwan/Hong Kong conventions use the traditional glyph'));
     expect(stale).toEqual([]);
   });
+  it('explains shape pairs in plain words, naming each region and the mainland list', () => {
+    // Owner, 2026-12-22: no "Appendix 1", row numbers or OpenCC in the learner sentence.
+    expect(associationNote('说', '說')?.explanation).toBe('說 and 説 are two shapes of the same traditional character. Taiwan writes 說; Hong Kong writes 説, which is also the traditional form in mainland China’s official character list (2013).');
+    expect(associationNote('为', '為')?.explanation).toBe('為 and 爲 are two shapes of the same traditional character. Taiwan and Hong Kong write 為; mainland China’s official character list (2013) gives 爲 as the traditional form.');
+    const jargon = Object.values(characterVariants.notes).flatMap(forms => Object.values(forms)).filter(note => /Taiwan\/Hong Kong and OpenCC/.test(note.explanation ?? ''));
+    expect(jargon).toEqual([]);
+  });
 });

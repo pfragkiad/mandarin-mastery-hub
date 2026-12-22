@@ -332,13 +332,35 @@ def build_audited_data() -> dict:
 
             # 4. In 2013 Appendix 1, but t is neither in (...) nor [...] (regional printed glyph difference)
             if rows:
-                printed = ', '.join(trad_list or var_list)
+                # Learner wording (owner, 2026-12-22): name the regions and say plainly that the
+                # "2013 list" is mainland China's official character list; never cite the
+                # appendix, its row or the conversion software in the sentence. Regions come
+                # only from the pinned OpenCC tables (ST default, then TW/HK variants).
+                printed_list = trad_list or var_list
+                printed = ', '.join(printed_list)
+                mainland_list = 'mainland China’s official character list (2013)'
+                single = len(printed_list) == 1
+                lead = f'{t} and {printed} are two shapes of the same traditional character. ' if single else ''
+                caveat = 'A difference in written shape only, not in reading or meaning.'
+                if single and hk_diff == printed_list:
+                    # 說: Taiwan keeps t, Hong Kong writes the mainland list's shape.
+                    regions = f'Taiwan writes {t}; Hong Kong writes {printed}, which is also the traditional form in {mainland_list}.'
+                elif t in st_targets:
+                    regions = f'Taiwan and Hong Kong write {t}; {mainland_list} gives {printed} as the traditional form{"" if single else "s"}.'
+                    if not single:
+                        caveat = 'The mainland list’s traditional forms differ from the shape written in Taiwan and Hong Kong.'
+                elif single and tw_vars.get(printed) == [t] and hk_vars.get(printed) == [t]:
+                    regions = f'Taiwan and Hong Kong write {t}; {mainland_list} gives {printed} as the traditional form.'
+                else:
+                    # No regional table names t: state only what the mainland list records.
+                    lead = ''
+                    regions = f'{mainland_list[0].upper()}{mainland_list[1:]} gives {printed} as the traditional form of {s}; {t} is another shape of the same character.'
                 note = {
                     'classification': 'regional_variant',
                     'standardRelation2013': 'regional_traditional_form',
                     'standardRow2013': row_num,
-                    'explanation': f'{t} is the standard traditional form in Taiwan/Hong Kong and OpenCC ({", ".join(st_targets) if st_targets else t}); 2013 Appendix 1 (row {row_num}) prints {printed} instead.',
-                    'usageCaveat': 'Regional glyph standard differs from the glyph printed in the 2013 mainland appendix.',
+                    'explanation': lead + regions,
+                    'usageCaveat': caveat,
                     'sourceUrl': WIKISOURCE_URL,
                     'evidenceScope': f'2013 Appendix 1 row {row_num} and OpenCC 1.4.2 STCharacters verified.',
                     'audit2026': True,
