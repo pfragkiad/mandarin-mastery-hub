@@ -127,7 +127,9 @@ function ResizableHintContent({ children, anchor, ...props }: ComponentPropsWith
   const startDrag = (event: React.PointerEvent<HTMLDivElement>) => {
     if (event.button !== 0 || !sheetRef.current) return;
     const target = event.target as HTMLElement;
-    if (!target.closest('.lesson-hint-header') || target.closest('button, a, input, [role="button"]')) return;
+    // Source-only graphical and contextual radical hints have a head without the
+    // standard header wrapper; they must be movable through that same shell too.
+    if (!target.closest('.lesson-hint-header, .lesson-hint-head') || target.closest('button, a, input, [role="button"]')) return;
     event.preventDefault();
     const rect = sheetRef.current.getBoundingClientRect();
     moving.current = { x: event.clientX, y: event.clientY, left: rect.left, top: rect.top, width: rect.width, height: rect.height, offsetX: position.x, offsetY: position.y };
@@ -578,6 +580,7 @@ function HintCard({ glyph, word, radicals, currentReading, currentMeaning, onClo
     </div>
     </div>
     <HintRecordActions hanzi={actionHanzi} destination={actionGlyph?.search}
+      pinyin={actionGlyph?.pinyin} meaning={actionGlyph?.meaning}
       decomposition={actionDecompositionAvailable} etymology={actionEtymology === undefined || etymologyHasContent(actionEtymology)}
       onNavigate={() => { if (!currentGlyph) rememberReturn(); onClose(); }}
       onCurrentAction={currentGlyph ? switchCurrent : undefined}

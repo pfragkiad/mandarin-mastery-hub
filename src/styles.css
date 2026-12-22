@@ -5108,6 +5108,8 @@ html:root .lesson-hints-toggle.is-toolbar strong { font-size: var(--ui-control-s
 /* The shared quick card groups translations, not records: each role retains its link. */
 .lesson-hint-header { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 12px; padding: 16px; flex: none; cursor: move; touch-action: none; user-select: none; }
 .lesson-hint-header :is(button, a) { cursor: pointer; }
+.lesson-hint-body > .lesson-hint-head { cursor: move; touch-action: none; user-select: none; }
+.lesson-hint-body > .lesson-hint-head :is(button, a) { cursor: pointer; }
 /* Shared pronunciation frames contain independent translation/role cards. */
 .lesson-hint-pronunciation-group { display: flex; flex-direction: column; gap: 10px; min-width: 0; padding: 12px; border: 1px solid var(--border); border-radius: var(--form-radius); }
 .lesson-hint-pronunciation-group > .lesson-hint-translation-reading { font-weight: 400; }

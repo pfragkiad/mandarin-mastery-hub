@@ -1,6 +1,6 @@
-import { ChevronRight, ArrowUpRight, Bookmark, Check, ScanSearch, Settings2, GitBranch } from 'lucide-react';
+import { ChevronRight, ArrowUpRight, Bookmark, Check, ScanSearch, Settings2, GitBranch, Printer } from 'lucide-react';
 import { EtymologyIcon } from './etymology-icon';
-import { Children, Fragment, isValidElement, useEffect, useRef, useState } from 'react';
+import { Children, Fragment, isValidElement, lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { Popover, PopoverAnchor, PopoverContent } from '@/components/ui/popover';
 import { useWorkspace, type BookmarkRangeSelection } from './workspace';
 import { DEFAULT_COLLECTION_ID } from '@/lib/collections';
@@ -16,6 +16,9 @@ import type { PracticeMode } from '@/lib/practice-mode';
 import type { ReactElement, ReactNode, RefObject, SyntheticEvent } from 'react';
 
 type WebSearchSource = { name: string; url: string };
+
+// Printing code loads only on request, not when a quick hint opens.
+const HintPracticeSheet = lazy(() => import('./practice-sheet').then(module => ({ default: module.PracticeSheet })));
 
 /** Shared external action: exact supplied URL, new window, distinct purple ink. */
 function WebSearchAction({ source, hanzi, detail = false }: { source: WebSearchSource; hanzi: string; detail?: boolean }) {
@@ -367,11 +370,13 @@ export function DetailRecordActions({ practice, hanzi, onNavigate, onPractice, s
   </div>;
 }
 
-/** Quick-card actions share the existing button and section icons, but all four
+/** Quick-card actions share the existing button and section icons, but all six
  * target one exact glyph record, never a containing word or a separate writer.
  * Current targets switch the mounted card without adding a history entry. */
-export function HintRecordActions({ hanzi, destination, onNavigate, onCurrentAction, internetSearch, decomposition = false, etymology = false }: {
+export function HintRecordActions({ hanzi, pinyin, meaning, destination, onNavigate, onCurrentAction, internetSearch, decomposition = false, etymology = false }: {
   hanzi: string;
+  pinyin?: string | undefined;
+  meaning?: string | undefined;
   /** Availability belongs to the exact destination card, including radical form keys. */
   decomposition?: boolean;
   etymology?: boolean;
@@ -380,6 +385,7 @@ export function HintRecordActions({ hanzi, destination, onNavigate, onCurrentAct
   onCurrentAction?: ((action: 'trace' | 'recall' | 'decomposition' | 'etymology') => void) | undefined;
   internetSearch?: WebSearchSource | undefined;
 }) {
+  const [printing, setPrinting] = useState(false);
   const actions = [
     { action: 'trace', label: 'Trace', Icon: PracticeIcon },
     { action: 'recall', label: 'Recall', Icon: ExpertPracticeIcon },
@@ -396,7 +402,14 @@ export function HintRecordActions({ hanzi, destination, onNavigate, onCurrentAct
         ? <Button key={action} {...props} onClick={() => { onNavigate(); onCurrentAction(action); }}>{content}</Button>
         : <Button key={action} {...props} asChild><Link to="/characters" search={{ ...destination, card: action === 'trace' || action === 'recall' ? 'practice' : action, ...(action === 'recall' ? { mode: 'recall' as const } : {}) }} onClick={onNavigate}>{content}</Link></Button>;
     })}
+    {destination && <>
+      <Button variant="outline" size="sm" className={`practice-print-action${drawUnavailable(hanzi) ? ' is-draw-unavailable' : ''}`} disabled={drawUnavailable(hanzi)} aria-label="Print sheet" title={drawUnavailable(hanzi) ? `No stroke order recorded for ${hanzi}` : 'Print a handwriting sheet to practise on paper'} onClick={() => setPrinting(true)}><Printer aria-hidden="true"/><span>Print sheet</span></Button>
+      {drawUnavailable(hanzi)
+        ? <Button variant="outline" size="sm" className="detail-similar-action is-draw-unavailable" disabled aria-label="Find similar" title={`No stroke order recorded for ${hanzi}`}><ScanSearch aria-hidden="true"/><span>Find similar</span></Button>
+        : <FindSimilarAction similar={hanzi} onNavigate={onNavigate}/>}
+    </>}
     <DetailWebAction hanzi={hanzi} internetSearch={internetSearch}/>
+    {printing && destination && <Suspense fallback={<span role="status">Preparing print sheet…</span>}><HintPracticeSheet text={hanzi} pinyin={pinyin} meaning={meaning} kind={destination.tab} onClose={() => setPrinting(false)}/></Suspense>}
   </div>;
 }
 

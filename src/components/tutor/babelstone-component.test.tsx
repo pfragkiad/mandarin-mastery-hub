@@ -31,4 +31,18 @@ describe('Graphical decomposition quick cards', () => {
     expect(screen.getByRole('link', { name: 'BabelStone component #43' }).getAttribute('href')).toBe('/characters?tab=Components&view=graphical&id=BabelStone%3A43');
     expect(screen.queryByRole('button', { name: '{43}: quick card' })).not.toBeInTheDocument();
   });
+
+  it('allows dragging a source-only hint head through the shared movable shell', async () => {
+    render(<LessonHintsProvider enabled><BabelStoneComponent token="{43}"/></LessonHintsProvider>);
+    await screen.findByText('Graphical component (top-right of 巨)');
+    fireEvent.click(screen.getByRole('button', { name: '{43}: quick card' }));
+    const form = screen.getByLabelText('Quick card for {43}');
+    const head = form.querySelector<HTMLElement>('.lesson-hint-head')!;
+    const capture = vi.fn();
+    Object.defineProperty(form, 'setPointerCapture', { configurable: true, value: capture });
+    const down = new MouseEvent('pointerdown', { bubbles: true, button: 0, clientX: 100, clientY: 100 });
+    Object.defineProperty(down, 'pointerId', { value: 1 });
+    fireEvent(head, down);
+    expect(capture).toHaveBeenCalledWith(1);
+  });
 });

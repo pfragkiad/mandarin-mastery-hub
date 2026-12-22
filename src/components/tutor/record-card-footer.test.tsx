@@ -1,9 +1,10 @@
 import { afterEach, expect, it, vi } from 'vitest';
-import { cleanup, render, screen } from '@testing-library/react';
+import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { CardPracticeActions, CardSideRail, CardSourceAction, CardSourceUnavailable, DetailBookmark, DetailRecordActions, HintRecordActions, RecordCardFooter } from './record-card-footer';
 import { GitBranch } from 'lucide-react';
 
 const previousSearch = vi.hoisted(() => ({ value: {} as Record<string, unknown> }));
+vi.mock('./practice-sheet', () => ({ PracticeSheet: ({ text, pinyin, meaning, kind, onClose }: { text: string; pinyin?: string; meaning?: string; kind: string; onClose: () => void }) => <div role="dialog" aria-label="Handwriting practice sheet">{text} · {pinyin} · {meaning} · {kind}<button onClick={onClose}>Close print sheet</button></div> }));
 vi.mock('@tanstack/react-router', () => ({ Link: ({ to, search, children, ...rest }: { to: string; search: Record<string, unknown> | ((previous: Record<string, unknown>) => Record<string, unknown>); children: React.ReactNode }) => {
   const next = typeof search === 'function' ? search(previousSearch.value) : search;
   return <a {...rest} href={`${to}?${new URLSearchParams(Object.entries(next).map(([k, v]) => [k, String(v)]))}`}>{children}</a>;
@@ -93,11 +94,11 @@ it('a section with nothing recorded keeps its slot as an inert crossed-out icon'
 });
 
 it('a glyph with no recorded handwriting outline keeps Trace and Recall in place but disabled', () => {
-  render(<RecordCardFooter metadata="" hanzi="齉" bookmarked={false} onBookmark={vi.fn()} hideBookmark onDetails={vi.fn()}/>);
-  expect(screen.getByRole('button', { name: 'Trace 齉' })).toBeDisabled();
-  expect(screen.getByRole('button', { name: 'Recall 齉' })).toBeDisabled();
-  expect(screen.queryByRole('link', { name: 'Trace 齉' })).toBeNull();
-  expect(screen.getByRole('button', { name: 'Open details for 齉' })).toBeEnabled();
+  render(<RecordCardFooter metadata="" hanzi="㝛" bookmarked={false} onBookmark={vi.fn()} hideBookmark onDetails={vi.fn()}/>);
+  expect(screen.getByRole('button', { name: 'Trace 㝛' })).toBeDisabled();
+  expect(screen.getByRole('button', { name: 'Recall 㝛' })).toBeDisabled();
+  expect(screen.queryByRole('link', { name: 'Trace 㝛' })).toBeNull();
+  expect(screen.getByRole('button', { name: 'Open details for 㝛' })).toBeEnabled();
 });
 
 it.each(['decomposition', 'etymology'] as const)('hint %s is disabled when the exact destination has no content, including Current actions', section => {
@@ -119,4 +120,30 @@ it.each(['decomposition', 'etymology'] as const)('hint %s remains linked to the 
   const link = screen.getByRole('link', { name: label });
   expect(link.getAttribute('href')).toContain('variant=v1');
   expect(link.getAttribute('href')).toContain(`card=${section}`);
+});
+
+it('hint Print sheet opens the exact glyph sheet without navigating or closing the hint', async () => {
+  const navigate = vi.fn();
+  render(<HintRecordActions hanzi="做" pinyin="zuò" meaning="to do" destination={{ id: 'Characters:做', tab: 'Characters' }} onNavigate={navigate}/>);
+  fireEvent.click(screen.getByRole('button', { name: 'Print sheet' }));
+  expect(await screen.findByRole('dialog', { name: 'Handwriting practice sheet' })).toHaveTextContent('做 · zuò · to do · Characters');
+  expect(navigate).not.toHaveBeenCalled();
+  fireEvent.click(screen.getByRole('button', { name: 'Close print sheet' }));
+  expect(screen.queryByRole('dialog')).toBeNull();
+});
+
+it('hint Find similar preserves the exact displayed form and closes the hint on navigation', () => {
+  const navigate = vi.fn();
+  render(<HintRecordActions hanzi="⺮" destination={{ id: 'Radicals:竹', tab: 'Radicals', variant: 'v1' }} onNavigate={navigate}/>);
+  const link = screen.getByRole('link', { name: 'Find similar' });
+  expect(link.getAttribute('href')).toBe('/finder?similar=%E2%BA%AE');
+  link.addEventListener('click', event => event.preventDefault());
+  fireEvent.click(link);
+  expect(navigate).toHaveBeenCalledOnce();
+});
+
+it('hint print and similarity actions cannot use a glyph with confirmed missing outlines', () => {
+  render(<HintRecordActions hanzi="㝛" destination={{ id: 'Characters:㝛', tab: 'Characters' }} onNavigate={vi.fn()}/>);
+  expect(screen.getByRole('button', { name: 'Print sheet' })).toBeDisabled();
+  expect(screen.getByRole('button', { name: 'Find similar' })).toBeDisabled();
 });
