@@ -133,7 +133,7 @@ def markdown(report):
     summary = report['summary']
     lines = [
         '# Taiwan / Hong Kong character coverage audit', '',
-        '**Regional coverage is incomplete.** Checking all 2,006 existing script pairs does not cover regional forms outside those groups.', '',
+        'Checking all 2,006 existing script pairs does not cover regional forms outside those groups; this inventory lists every such difference.', '',
         'Generator: [`audit-regional-character-coverage.py`](../scripts/audit-regional-character-coverage.py). '
         'Exact source lines, ordered candidates, existing notes and checksums: [JSON report](taiwan-hong-kong-character-coverage.json).', '',
         f"The pinned tables contain **{summary['differingKeys']} differing keys**: **{summary['firstTargetDiffers']}** with a different first target and **{summary['alternativesOnlyDiffer']}** with the same first target but different alternatives. "
@@ -144,12 +144,12 @@ def markdown(report):
         'An associated group is only a way to locate existing notes; it does not establish that the difference is explained.', '',
         f"**{summary['missingExactCharacterForms']} exact forms** in this inventory are absent from Characters: "
         + '、'.join(report['missingExactCharacterForms']) + '. Their [lexical-source availability](regional-character-import-sources.md) is separate from regional relationship coverage.', '',
-        '## Confirmed presentation gaps', '',
-        '- **Unpaired regional forms:** 峰/峯, 群/羣, 檐/簷, 污/汙 and 泄/洩 have catalogue records but no association group connecting these forms.',
-        '- **Related notes lack the regional explanation:** 里/裏/裡 notes discuss inside vs distance, but do not name Taiwan 裡 and Hong Kong 裏. The 啓/啟 and 鉤/鈎 notes likewise do not identify their distinct regional table outputs.',
-        '- **Partial regional explanations:** 卫/衛 mentions Hong Kong 衞 without explicitly naming the Taiwan output. 嫺/嫻 and 溼/濕 are described as alternatives without identifying which regional table supplies each output.',
-        '- **Hidden evidence is not displayed coverage:** 台/檯 and 台/臺 retain regional caveats in `lexicalEvidence.additionalRegionalCaveat`, which `AssociationNoteRow` does not render.',
-        '- **Context and alternatives:** 着/著, 臺/台, 蔘/參 and 麪/麵 need sense/context qualifications. 只, 妝, 棱, 糉, 線, 纔, 覈 and 麼 have equal first targets but different alternative lists. These are not unconditional interchangeable pairs.', '',
+        '## Presentation status', '',
+        'The app now shows these differences through a separate exact-form layer (`regionalForms` in `character-variants-v1.4.0.json`, written by `audit-character-variants.py` from the same pinned tables; `RegionalForms` in `script-forms.tsx`). It adds one plain sentence per difference and links forms that have their own Characters record; no card, reading, meaning, rank or geometry is merged.', '',
+        '- **Unpaired regional forms** (峰/峯, 群/羣, 檐/簷, 污/汙, 泄/洩 …) link to each other under “Regional forms”.',
+        '- **Notes without the regional explanation** (里/裏/裡, 啓/啟, 鉤/鈎, 卫/衛, 嫺/嫻, 溼/濕, 台/檯, 台/臺) keep their reviewed text unchanged and gain the regional sentence beside it.',
+        '- **Context and alternatives** (臺/台, 蔘/參, 麪/麵; 只, 妝, 棱, 糉, 線, 纔, 覈, 麼) are worded from the side that keeps the form, or list every recorded candidate; none is presented as a one-to-one pair.',
+        '- **Still open:** the forms absent from Characters appear in sentences only and cannot be opened until imported.', '',
         '## Scope and limits', '',
         *[f'- {item}' for item in report['limitations']], '',
         'Source-table SHA-256 values bind exact upstream bytes. Repository JSON/TypeScript fingerprints '

@@ -20,6 +20,9 @@ export type AssociationNote = {
   unchangedSense?: string;
   sourceUrl?: string;
   evidenceScope?: string;
+  /** Present only on strictly one-to-one printed-shape pairs (兑 ↔ 兌): the plain sentence
+   *  naming which region writes which shape. Separate from verified1to1 (simplification pairs). */
+  oneToOneShape?: { regions: string };
   lexicalEvidence?: { examples?: { simplifiedInput: string; attestedTargets: { attestedForm: string }[] }[] };
 };
 
@@ -30,7 +33,12 @@ export type CharacterVariantFile = {
   revision?: { version?: string };
   verified1to1?: Record<string, Record<string, string>>;
   associationNotes?: Record<string, Record<string, AssociationNote>>;
+  regionalForms?: RegionalForm[];
 };
+
+/** One character whose recorded Taiwan and Hong Kong written shapes differ (targets in
+ *  source order; an unchanged side lists the character itself). Presentation only. */
+export type RegionalForm = { glyph: string; taiwan: string[]; hongKong: string[] };
 
 /** Classifications whose correspondence depends on meaning/context and so never share a card. */
 export const CONTEXT_DEPENDENT = 'context_dependent_not_error';
@@ -53,6 +61,8 @@ export const characterVariants = {
   notes: {} as Record<string, Record<string, AssociationNote>>,
   /** Simplified keys documented as staying unchanged in traditional writing for some meaning. */
   alsoTraditional: new Set<string>(),
+  /** Regional differences indexed by every exact form they mention. */
+  regional: new Map<string, RegionalForm[]>(),
 };
 
 /** True when a note documents the simplified key itself remaining unchanged in traditional
@@ -79,6 +89,10 @@ export function hydrateCharacterVariants(file: CharacterVariantFile) {
   characterVariants.related = {};
   characterVariants.relatedHead = {};
   characterVariants.alsoTraditional = new Set();
+  characterVariants.regional = new Map();
+  for (const entry of file.regionalForms ?? []) {
+    for (const form of new Set([entry.glyph, ...entry.taiwan, ...entry.hongKong])) characterVariants.regional.set(form, [...(characterVariants.regional.get(form) ?? []), entry]);
+  }
   for (const [simplified, forms] of Object.entries(file.groups)) {
     const keyNotes = notes[simplified] ?? {};
     const contextual = forms.some(form => keyNotes[form]?.classification === CONTEXT_DEPENDENT);
@@ -118,6 +132,43 @@ export const associationNote = (simplified: string, traditional: string) => char
 /** 2013 《通用规范汉字表》 Appendix 1 row number when the pair is verified 1-to-1 across
  *  Appendix 1 and OpenCC 1.4.2 (with no Taiwan/HK glyph divergence), or undefined. */
 export const verifiedOneToOneRow = (simplified: string, traditional: string) => characterVariants.verified1to1[simplified]?.[traditional];
+
+/** Hint for the 1-1 marker, or undefined when the exact pair is not one-to-one. Two separate
+ *  facts qualify: a verified simplification pair (书 ↔ 書) and a strict printed-shape pair
+ *  (兑 ↔ 兌), whose hint names the regions instead of promising one traditional form for
+ *  Taiwan and Hong Kong. Contextual, multi-form and unreviewed pairs never qualify. */
+export const VERIFIED_PAIR_HINT = 'These are a one-to-one simplified–traditional pair. The traditional form is the same in Taiwan and Hong Kong.';
+export function oneToOnePairHint(simplified: string, traditional: string) {
+  if (verifiedOneToOneRow(simplified, traditional)) return VERIFIED_PAIR_HINT;
+  const shape = associationNote(simplified, traditional)?.oneToOneShape;
+  return shape ? `These are a one-to-one pair: two printed shapes of the same character, not a simplification. ${shape.regions}` : undefined;
+}
+
+const listed = (forms: string[]) => forms.length > 1 ? `${forms.slice(0, -1).join(', ')} or ${forms[forms.length - 1]}` : forms[0] ?? '';
+/** Plain sentence for one regional difference, stated only from its recorded targets. When
+ *  one side keeps the character unchanged, that side anchors the sentence so a narrower form
+ *  (蔘) never reads as replacing every use of the other (參). */
+export function regionalFormSentence({ glyph, taiwan, hongKong }: RegionalForm) {
+  const keeps = (side: string[]) => side.length === 1 && side[0] === glyph;
+  if (keeps(taiwan) && !hongKong.includes(glyph)) return `Where Taiwan writes ${glyph}, Hong Kong writes ${listed(hongKong)}.`;
+  if (keeps(hongKong) && !taiwan.includes(glyph)) return `Where Hong Kong writes ${glyph}, Taiwan writes ${listed(taiwan)}.`;
+  return `For ${glyph}: Taiwan writes ${listed(taiwan)}; Hong Kong writes ${listed(hongKong)}.`;
+}
+
+/** Regional differences mentioning any form on the card of `glyph` (its script group and
+ *  related set). `explained` marks the ones a displayed pair note on that card already covers
+ *  by naming both regions and every form involved, so the sentence is not repeated; their
+ *  forms still link to each other. */
+export function regionalFormsFor(glyph: string): { entry: RegionalForm; explained: boolean }[] {
+  const related = relatedGroup(glyph);
+  const cardForms = [...new Set([...scriptGroup(glyph), ...related])];
+  const heads = [scriptHead(glyph), ...(related[0] ? [related[0]] : [])];
+  const explained = (entry: RegionalForm) => heads.some(head => Object.values(characterVariants.notes[head] ?? {}).some(note =>
+    /Taiwan/.test(note.explanation) && /Hong Kong/.test(note.explanation) && [entry.glyph, ...entry.taiwan, ...entry.hongKong].every(form => note.explanation.includes(form))));
+  return [...new Set(cardForms.flatMap(form => characterVariants.regional.get(form) ?? []))].map(entry => ({ entry, explained: explained(entry) }));
+}
+/** Sentences to show on that card: one per difference no pair note already explains. */
+export const regionalFormSentences = (glyph: string) => regionalFormsFor(glyph).filter(item => !item.explained).map(item => regionalFormSentence(item.entry));
 
 /** Collapse grouped traditional records into their simplified card, keeping first-seen order.
  * `all` resolves a head that the filtered list itself lacks (e.g. a search matching only 爺).

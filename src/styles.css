@@ -2045,6 +2045,9 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch .radical-form-cho
 .related-forms .radical-form-list { grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); }
 .related-form-choice { height: auto; min-height: 0; flex-direction: row; align-items: center; justify-content: flex-start; gap: 12px; padding: 8px 18px 8px 12px; }
 .related-form-choice strong { flex-shrink: 0; font-size: 34px; line-height: 1.1; }
+/* Regional forms: sentence lines sit under the heading; tiles (when any) follow. */
+.regional-forms .regional-form-line { margin: 6px 0 0; font-size: 14px; line-height: 1.45; }
+.regional-forms .radical-form-list { margin-top: 10px; }
 .association-notes { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 10px; }
 .association-note { font-size: 13px; line-height: 1.45; }
 .association-note p { margin: 0; }

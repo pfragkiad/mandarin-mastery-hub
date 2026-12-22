@@ -15,6 +15,11 @@ describe('Visible grid pair marker', () => {
     expect(screen.getByText('These are a one-to-one simplified–traditional pair. The traditional form is the same in Taiwan and Hong Kong.')).toBeTruthy();
     expect(selected).toBe(false);
   });
+  it('marks the printed-shape pair 兑/兌 with its own regional hint', () => {
+    render(<GridPairMarker forms={['兑', '兌']}/>);
+    fireEvent.click(screen.getByRole('button', { name: 'One-to-one pair: 兑 and 兌' }));
+    expect(screen.getByText('These are a one-to-one pair: two printed shapes of the same character, not a simplification. Mainland China and Hong Kong write 兑; Taiwan writes 兌.')).toBeTruthy();
+  });
   it('does not mark contextual 郁/鬱 forms', () => {
     render(<GridPairMarker forms={['郁', '鬱']}/>);
     expect(screen.queryByRole('button')).toBeNull();

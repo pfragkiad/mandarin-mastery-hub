@@ -26,6 +26,7 @@ const HOWELL_LICENSES = 'https://github.com/conscientiousCode/Etymological-Dicti
 export const LICENSE_GROUPS: LicenseGroup[] = [
   { id: 'dictionary', title: 'Dictionary and character data', entries: [
     { name: 'Unicode Unihan and Character Database 17.0.0', url: 'https://www.unicode.org/reports/tr38/', use: 'Character readings, meanings, radicals, stroke counts, simplified/traditional links and the list of basic strokes.', credits: ['© Unicode, Inc.'], license: 'Unicode License V3', licenseUrl: 'https://www.unicode.org/license.txt' },
+    { name: 'OpenCC 1.4.2', url: 'https://github.com/BYVoid/OpenCC', use: 'Which written shape of a character is recorded for Taiwan and for Hong Kong, and spelling notes for simplified/traditional pairs.', credits: ['Carbo Kuo (BYVoid) and contributors'], license: 'Apache License 2.0', licenseUrl: 'https://www.apache.org/licenses/LICENSE-2.0' },
     { name: 'CC-CEDICT (MDBG)', url: 'https://www.mdbg.net/chinese/dictionary?page=cc-cedict', use: 'Reading-specific meanings, variant-form glosses, idiom meanings and the pinyin syllable list. English glosses are adapted.', credits: ['CEDICT by Paul Denisowski and community contributors'], license: 'CC BY-SA 4.0', licenseUrl: CC('licenses/by-sa/4.0/') },
   ] },
   { id: 'vocabulary', title: 'Words, phrases and idioms', entries: [

@@ -421,7 +421,7 @@ def build_audited_data() -> dict:
                 note = {
                     'classification': 'context_dependent_not_error',
                     'standardRelation2013': 'regional_traditional_form',
-                    'explanation': '着 and 著 are both standard characters in the 2013 mainland 8,105-character table with different uses: 着 (zhe, zháo, zhuó, zhāo) and 著 (zhù, “to write; outstanding”). Taiwan’s standard writes 著 for both (OpenCC TWVariants 着 → 著); OpenCC HKVariants records no such merge for Hong Kong.',
+                    'explanation': 'On the mainland 着 and 著 are two separate characters with different uses: 着 (zhe, zháo, zhuó, zhāo) and 著 (zhù, “to write; outstanding”). Taiwan writes 著 for both. No such merge is recorded for Hong Kong.',
                     'example': '看着 → 看著 (Taiwan); 著名 → 著名',
                     'usageCaveat': 'Not a one-to-one pair: 著 replaces 着 only under Taiwan’s convention, and 著 zhù is never written 着.',
                     'sourceUrl': f'{OPENCC_BASE_URL}/TWVariants.txt',
@@ -439,17 +439,25 @@ def build_audited_data() -> dict:
                 # t → s means Hong Kong's standard shape is the mainland one, so "Taiwan/Hong
                 # Kong" is never asserted as one bloc.
                 hk_same_as_mainland = hk_vars.get(t) == [s]
+                # Learner wording (owner, 2026-12-22): plain sentences naming each region; the
+                # table names stay in evidenceScope behind the (i).
                 if hk_same_as_mainland:
-                    caveat = f'One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write {s}; Taiwan’s standard writes {t}.'
+                    regions = f'Mainland China and Hong Kong write {s}; Taiwan writes {t}.'
                     scope = '2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified.'
                 else:
-                    caveat = f'One-to-one printed-shape pair, not a simplification: the mainland standard writes {s}; Taiwan and Hong Kong conventions write {t}.'
+                    regions = f'Mainland China writes {s}; Taiwan and Hong Kong write {t}.'
                     scope = '2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.'
+                # The 1-1 marker needs the same strictness as verified simplification pairs:
+                # one form in the group, each table mapping only to the other form, and no
+                # phrase-level exception. It is a separate fact from verified1to1 (no
+                # Appendix 1 row) and never changes which meaning or card a form uses.
+                strict_shape_pair = ts == [t] and st_targets == [t] and ts_targets == [s] and not phrase_ex
                 note = {
                     'classification': 'regional_variant',
                     'standardRelation2013': 'regional_traditional_form',
-                    'explanation': f'{s} is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; {t} is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.',
-                    'usageCaveat': caveat,
+                    'explanation': f'{s} and {t} are two printed shapes of the same character, not a simplification. {regions}',
+                    'usageCaveat': 'A difference in written shape only, not in reading or meaning.',
+                    **({'oneToOneShape': {'regions': regions}} if strict_shape_pair else {}),
                     'sourceUrl': f'{OPENCC_BASE_URL}/STCharacters.txt',
                     'evidenceScope': scope,
                     'audit2026': True,
@@ -482,6 +490,18 @@ def build_audited_data() -> dict:
                 counts['regional_variant'] += 1
 
     data['verified1to1'] = {k: verified_1to1[k] for k in sorted(verified_1to1)}
+
+    # Regional layer (owner, 2026-12-22): every key whose pinned Taiwan and Hong Kong
+    # character-table outputs differ, targets in source order. A key absent from a table is
+    # unchanged there. This is presentation data only: it links exact forms and names the
+    # regions, and never merges cards, readings, meanings, ranks or strokes.
+    regional = []
+    for base in sorted(tw_vars.keys() | hk_vars.keys()):
+        taiwan = tw_vars.get(base, [base])
+        hong_kong = hk_vars.get(base, [base])
+        if taiwan != hong_kong:
+            regional.append({'glyph': base, 'taiwan': taiwan, 'hongKong': hong_kong})
+    data['regionalForms'] = regional
     data['associationNotes'] = {k: new_notes[k] for k in sorted(new_notes)}
 
     # Update revision metadata

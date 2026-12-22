@@ -3,10 +3,10 @@ import { useEffect, useId, useState, type CSSProperties } from 'react';
 import { openDetailsHint, practiceHint, switchFormHint } from '@/lib/tile-hints';
 import { formSwitchColumns } from '@/lib/form-switch-columns';
 import { Link } from '@tanstack/react-router';
-import { ArrowLeftRight, ChevronDown } from 'lucide-react';
+import { ArrowLeftRight, ChevronDown, Globe } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { SourceInfo } from '@/components/tutor/source-info';
-import { associationNote, characterVariants, CONTEXT_DEPENDENT, relatedGroup, scriptGroup, verifiedOneToOneRow, type AssociationNote } from '@/lib/character-variants';
+import { associationNote, characterVariants, CONTEXT_DEPENDENT, oneToOnePairHint, regionalFormSentence, regionalFormsFor, relatedGroup, scriptGroup, verifiedOneToOneRow, type AssociationNote } from '@/lib/character-variants';
 import { componentCardGlyphs, componentFamilyGroup } from '@/lib/component-families';
 import { resolveEtymology, type RelatedForm } from '@/lib/etymology';
 import { FormSwitchThumb } from './form-switch-thumb';
@@ -83,7 +83,7 @@ export function ScriptForms({ glyph, kind = 'Characters', destination = 'referen
   const switchNote = baseSwitchNote && sourceVariantNote ? <>{baseSwitchNote}<br/>{sourceVariantNote}</> : baseSwitchNote ?? sourceVariantNote;
   // Only a plain verified pair replaces its information icon; other notes stay intact.
   const verifiedForm = !family && !sourceVariants.length && forms.length === 2
-    ? forms.find(entry => entry.script === 'Traditional' && verifiedOneToOneRow(forms[0]?.hanzi ?? '', entry.hanzi)) : undefined;
+    ? forms.find(entry => entry.script === 'Traditional' && oneToOnePairHint(forms[0]?.hanzi ?? '', entry.hanzi)) : undefined;
   const formList = <div className={`radical-form-list${layout === 'switch' && totalForms > 2 ? ' is-multiple' : ''}`} role="group" aria-label={`Script forms of ${glyph}`} style={layout === 'switch' ? { '--form-switch-cols': formSwitchColumns(totalForms) } as CSSProperties : undefined}>
     {/* Practice's tray: one frame that slides to the chosen form instead of a border appearing. */}
     {layout === 'switch' && <FormSwitchThumb/>}
@@ -289,6 +289,46 @@ export function RelatedWrittenForms({ glyph, kind = 'Characters' }: { glyph: str
       })}
     </div>
     <AssociationNotes forms={[head, ...forms.map(entry => entry.hanzi).filter(form => form !== head)]}/>
+  </div>;
+}
+
+// Regional forms: characters whose recorded Taiwan and Hong Kong written shapes differ
+// (峰 / 峯, 裡 / 裏). A presentation layer only: it states the regions in one plain sentence
+// per difference and links the exact forms that have their own Characters record and are not
+// already offered by this card's Script forms or Related characters tiles. Each form keeps its
+// own card, reading, meaning, rank and strokes; nothing is merged. A difference a pair note on
+// this card already explains keeps its links but not a repeated sentence (regionalFormsFor). Tile switches replace the
+// history entry like the other form switches. Traditional tiles hide when Include
+// traditional is off, as in Related characters.
+export function RegionalForms({ glyph }: { glyph: string }) {
+  const { preferences } = useWorkspace();
+  const found = regionalFormsFor(glyph);
+  const entries = found.map(item => item.entry);
+  const sentences = found.filter(item => !item.explained).map(item => regionalFormSentence(item.entry));
+  const onCard = new Set([...scriptGroup(glyph), ...relatedGroup(glyph)]);
+  const records = new Map(libraryEntries('Characters').map(entry => [entry.hanzi, entry]));
+  const others = [...new Set(entries.flatMap(entry => [entry.glyph, ...entry.taiwan, ...entry.hongKong]))].filter(form => !onCard.has(form))
+    .flatMap(form => { const entry = records.get(form); return entry && (preferences.includeTraditional || entry.script !== 'Traditional') ? [entry] : []; });
+  const current = records.get(glyph);
+  const tiles = others.length && current ? [current, ...others] : [];
+  if (!sentences.length && !tiles.length) return null;
+  return <div className="radical-family-section script-forms related-forms regional-forms">
+    <h3 className="eyebrow flex-wrap"><Globe size={13} aria-hidden="true"/><span>REGIONAL FORMS</span><SourceInfo inline className="detail-footnote">Written shapes recorded for Taiwan and Hong Kong. Each form keeps its own card, reading, meaning, strokes and rank; a different shape does not mean every meaning matches.<br/>Regional shapes · OpenCC character tables</SourceInfo></h3>
+    {sentences.map(sentence => <p key={sentence} className="association-note-text regional-form-line">{sentence}</p>)}
+    {tiles.length > 0 && <div className="radical-form-list" role="group" aria-label={`Regional forms of ${glyph}`}>
+      {tiles.map(entry => {
+        const selected = entry.hanzi === glyph;
+        const rankSource = kindRankSource('Characters', preferences.rankSource);
+        const rankName = RANK_SOURCES.find(item => item.id === rankSource)?.label ?? 'Written';
+        const rank = usageOrder.loaded ? usageRank(entry, 'Characters', preferences.includeTraditional, rankSource) : null;
+        const content = <>{entry.script === 'Traditional' && <TileStampHint glyph={entry.hanzi} traditional/>}<strong lang="zh-CN">{entry.hanzi}</strong><span className="form-switch-text"><b>{entry.pinyin || 'Pinyin not recorded'}</b><small>{usageOrder.loaded ? rank === null ? 'Unranked' : `${rankName} #${rank.toLocaleString('en-US')}` : ''}</small></span></>;
+        return <Button key={entry.id} asChild variant="ghost" className={`radical-form-choice related-form-choice ${entry.script === 'Traditional' ? 'is-traditional' : ''} ${selected ? 'is-selected' : ''}`}>
+          {selected
+            ? <span aria-current="true" title={switchFormHint(entry.hanzi, true)}>{content}</span>
+            : <Link to="/characters" search={prev => { const { variant: _variant, ...rest } = prev as CharactersSearch; return { ...rest, tab: 'Characters', id: entry.id }; }} replace resetScroll={false} data-replace="true" title={openDetailsHint(entry.hanzi, 'Characters')} aria-label={openDetailsHint(entry.hanzi, 'Characters')}>{content}</Link>}
+        </Button>;
+      })}
+    </div>}
   </div>;
 }
 

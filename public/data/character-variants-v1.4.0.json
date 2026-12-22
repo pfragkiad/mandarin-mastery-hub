@@ -6253,8 +6253,11 @@
       "丟": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "丢 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 丟 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 丢; Taiwan and Hong Kong conventions write 丟.",
+        "explanation": "丢 and 丟 are two printed shapes of the same character, not a simplification. Mainland China writes 丢; Taiwan and Hong Kong write 丟.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 丢; Taiwan and Hong Kong write 丟."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -6454,8 +6457,11 @@
       "爭": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "争 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 爭 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 争; Taiwan and Hong Kong conventions write 爭.",
+        "explanation": "争 and 爭 are two printed shapes of the same character, not a simplification. Mainland China writes 争; Taiwan and Hong Kong write 爭.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 争; Taiwan and Hong Kong write 爭."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -6716,8 +6722,11 @@
       "侶": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "侣 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 侶 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 侣; Taiwan and Hong Kong conventions write 侶.",
+        "explanation": "侣 and 侶 are two printed shapes of the same character, not a simplification. Mainland China writes 侣; Taiwan and Hong Kong write 侶.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 侣; Taiwan and Hong Kong write 侶."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -6762,8 +6771,11 @@
       "兌": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "兑 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 兌 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 兑; Taiwan’s standard writes 兌.",
+        "explanation": "兑 and 兌 are two printed shapes of the same character, not a simplification. Mainland China and Hong Kong write 兑; Taiwan writes 兌.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China and Hong Kong write 兑; Taiwan writes 兌."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified.",
         "audit2026": true
@@ -6773,8 +6785,11 @@
       "兗": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "兖 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 兗 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 兖; Taiwan and Hong Kong conventions write 兗.",
+        "explanation": "兖 and 兗 are two printed shapes of the same character, not a simplification. Mainland China writes 兖; Taiwan and Hong Kong write 兗.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 兖; Taiwan and Hong Kong write 兗."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -6798,8 +6813,11 @@
       "茲": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "兹 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 茲 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 兹; Taiwan and Hong Kong conventions write 茲.",
+        "explanation": "兹 and 茲 are two printed shapes of the same character, not a simplification. Mainland China writes 兹; Taiwan and Hong Kong write 茲.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 兹; Taiwan and Hong Kong write 茲."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -6809,8 +6827,11 @@
       "內": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "内 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 內 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 内; Taiwan and Hong Kong conventions write 內.",
+        "explanation": "内 and 內 are two printed shapes of the same character, not a simplification. Mainland China writes 内; Taiwan and Hong Kong write 內.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 内; Taiwan and Hong Kong write 內."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -7065,8 +7086,11 @@
       "凜": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "凛 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 凜 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 凛; Taiwan and Hong Kong conventions write 凜.",
+        "explanation": "凛 and 凜 are two printed shapes of the same character, not a simplification. Mainland China writes 凛; Taiwan and Hong Kong write 凜.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 凛; Taiwan and Hong Kong write 凜."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -7246,8 +7270,11 @@
       "剎": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "刹 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 剎 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 刹; Taiwan and Hong Kong conventions write 剎.",
+        "explanation": "刹 and 剎 are two printed shapes of the same character, not a simplification. Mainland China writes 刹; Taiwan and Hong Kong write 剎.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 刹; Taiwan and Hong Kong write 剎."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -7257,8 +7284,11 @@
       "剝": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "剥 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 剝 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 剥; Taiwan and Hong Kong conventions write 剝.",
+        "explanation": "剥 and 剝 are two printed shapes of the same character, not a simplification. Mainland China writes 剥; Taiwan and Hong Kong write 剝.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 剥; Taiwan and Hong Kong write 剝."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -7280,8 +7310,11 @@
       "勻": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "匀 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 勻 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 匀; Taiwan and Hong Kong conventions write 勻.",
+        "explanation": "匀 and 勻 are two printed shapes of the same character, not a simplification. Mainland China writes 匀; Taiwan and Hong Kong write 勻.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 匀; Taiwan and Hong Kong write 勻."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -8421,8 +8454,11 @@
       "呂": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "吕 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 呂 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 吕; Taiwan and Hong Kong conventions write 呂.",
+        "explanation": "吕 and 呂 are two printed shapes of the same character, not a simplification. Mainland China writes 吕; Taiwan and Hong Kong write 呂.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 吕; Taiwan and Hong Kong write 呂."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -8481,8 +8517,11 @@
       "吳": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "吴 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 吳 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 吴; Taiwan and Hong Kong conventions write 吳.",
+        "explanation": "吴 and 吳 are two printed shapes of the same character, not a simplification. Mainland China writes 吴; Taiwan and Hong Kong write 吳.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 吴; Taiwan and Hong Kong write 吳."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -8492,8 +8531,11 @@
       "吶": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "呐 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 吶 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 呐; Taiwan and Hong Kong conventions write 吶.",
+        "explanation": "呐 and 吶 are two printed shapes of the same character, not a simplification. Mainland China writes 呐; Taiwan and Hong Kong write 吶.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 呐; Taiwan and Hong Kong write 吶."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -8553,8 +8595,11 @@
       "喚": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "唤 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 喚 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 唤; Taiwan and Hong Kong conventions write 喚.",
+        "explanation": "唤 and 喚 are two printed shapes of the same character, not a simplification. Mainland China writes 唤; Taiwan and Hong Kong write 喚.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 唤; Taiwan and Hong Kong write 喚."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -8576,8 +8621,11 @@
       "噓": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "嘘 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 噓 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 嘘; Taiwan and Hong Kong conventions write 噓.",
+        "explanation": "嘘 and 噓 are two printed shapes of the same character, not a simplification. Mainland China writes 嘘; Taiwan and Hong Kong write 噓.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 嘘; Taiwan and Hong Kong write 噓."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -8663,8 +8711,11 @@
       "囪": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "囱 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 囪 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 囱; Taiwan’s standard writes 囪.",
+        "explanation": "囱 and 囪 are two printed shapes of the same character, not a simplification. Mainland China and Hong Kong write 囱; Taiwan writes 囪.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China and Hong Kong write 囱; Taiwan writes 囪."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified.",
         "audit2026": true
@@ -8878,8 +8929,11 @@
       "奐": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "奂 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 奐 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 奂; Taiwan and Hong Kong conventions write 奐.",
+        "explanation": "奂 and 奐 are two printed shapes of the same character, not a simplification. Mainland China writes 奂; Taiwan and Hong Kong write 奐.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 奂; Taiwan and Hong Kong write 奐."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -8901,8 +8955,11 @@
       "奧": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "奥 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 奧 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 奥; Taiwan and Hong Kong conventions write 奧.",
+        "explanation": "奥 and 奧 are two printed shapes of the same character, not a simplification. Mainland China writes 奥; Taiwan and Hong Kong write 奧.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 奥; Taiwan and Hong Kong write 奧."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -8950,8 +9007,11 @@
       "奼": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "姹 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 奼 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 姹; Taiwan and Hong Kong conventions write 奼.",
+        "explanation": "姹 and 奼 are two printed shapes of the same character, not a simplification. Mainland China writes 姹; Taiwan and Hong Kong write 奼.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 姹; Taiwan and Hong Kong write 奼."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -8961,8 +9021,11 @@
       "娛": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "娱 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 娛 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 娱; Taiwan and Hong Kong conventions write 娛.",
+        "explanation": "娱 and 娛 are two printed shapes of the same character, not a simplification. Mainland China writes 娱; Taiwan and Hong Kong write 娛.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 娱; Taiwan and Hong Kong write 娛."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -8997,8 +9060,11 @@
       "宮": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "宫 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 宮 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 宫; Taiwan and Hong Kong conventions write 宮.",
+        "explanation": "宫 and 宮 are two printed shapes of the same character, not a simplification. Mainland China writes 宫; Taiwan and Hong Kong write 宮.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 宫; Taiwan and Hong Kong write 宮."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -9180,8 +9246,11 @@
       "屜": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "屉 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 屜 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 屉; Taiwan and Hong Kong conventions write 屜.",
+        "explanation": "屉 and 屜 are two printed shapes of the same character, not a simplification. Mainland China writes 屉; Taiwan and Hong Kong write 屜.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 屉; Taiwan and Hong Kong write 屜."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -9203,8 +9272,11 @@
       "崢": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "峥 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 崢 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 峥; Taiwan and Hong Kong conventions write 崢.",
+        "explanation": "峥 and 崢 are two printed shapes of the same character, not a simplification. Mainland China writes 峥; Taiwan and Hong Kong write 崢.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 峥; Taiwan and Hong Kong write 崢."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -9418,8 +9490,11 @@
       "廩": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "廪 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 廩 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 廪; Taiwan and Hong Kong conventions write 廩.",
+        "explanation": "廪 and 廩 are two printed shapes of the same character, not a simplification. Mainland China writes 廪; Taiwan and Hong Kong write 廩.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 廪; Taiwan and Hong Kong write 廩."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -9453,8 +9528,11 @@
       "弒": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "弑 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 弒 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 弑; Taiwan and Hong Kong conventions write 弒.",
+        "explanation": "弑 and 弒 are two printed shapes of the same character, not a simplification. Mainland China writes 弑; Taiwan and Hong Kong write 弒.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 弑; Taiwan and Hong Kong write 弒."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -9715,8 +9793,11 @@
       "彥": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "彦 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 彥 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 彦; Taiwan and Hong Kong conventions write 彥.",
+        "explanation": "彦 and 彥 are two printed shapes of the same character, not a simplification. Mainland China writes 彦; Taiwan and Hong Kong write 彥.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 彦; Taiwan and Hong Kong write 彥."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -9838,8 +9919,11 @@
       "悅": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "悦 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 悅 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 悦; Taiwan’s standard writes 悅.",
+        "explanation": "悦 and 悅 are two printed shapes of the same character, not a simplification. Mainland China and Hong Kong write 悦; Taiwan writes 悅.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China and Hong Kong write 悦; Taiwan writes 悅."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified.",
         "audit2026": true
@@ -9849,8 +9933,11 @@
       "慍": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "愠 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 慍 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 愠; Taiwan’s standard writes 慍.",
+        "explanation": "愠 and 慍 are two printed shapes of the same character, not a simplification. Mainland China and Hong Kong write 愠; Taiwan writes 慍.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China and Hong Kong write 愠; Taiwan writes 慍."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified.",
         "audit2026": true
@@ -9872,8 +9959,11 @@
       "戶": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "户 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 戶 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 户; Taiwan’s standard writes 戶.",
+        "explanation": "户 and 戶 are two printed shapes of the same character, not a simplification. Mainland China and Hong Kong write 户; Taiwan writes 戶.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China and Hong Kong write 户; Taiwan writes 戶."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified.",
         "audit2026": true
@@ -9907,8 +9997,11 @@
       "拋": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "抛 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 拋 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 抛; Taiwan and Hong Kong conventions write 拋.",
+        "explanation": "抛 and 拋 are two printed shapes of the same character, not a simplification. Mainland China writes 抛; Taiwan and Hong Kong write 拋.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 抛; Taiwan and Hong Kong write 拋."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -9930,8 +10023,11 @@
       "掙": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "挣 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 掙 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 挣; Taiwan and Hong Kong conventions write 掙.",
+        "explanation": "挣 and 掙 are two printed shapes of the same character, not a simplification. Mainland China writes 挣; Taiwan and Hong Kong write 掙.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 挣; Taiwan and Hong Kong write 掙."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -9953,8 +10049,11 @@
       "換": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "换 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 換 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 换; Taiwan and Hong Kong conventions write 換.",
+        "explanation": "换 and 換 are two printed shapes of the same character, not a simplification. Mainland China writes 换; Taiwan and Hong Kong write 換.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 换; Taiwan and Hong Kong write 換."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -10003,8 +10102,11 @@
       "搖": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "摇 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 搖 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 摇; Taiwan and Hong Kong conventions write 搖.",
+        "explanation": "摇 and 搖 are two printed shapes of the same character, not a simplification. Mainland China writes 摇; Taiwan and Hong Kong write 搖.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 摇; Taiwan and Hong Kong write 搖."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -10366,8 +10468,11 @@
       "榲": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "榅 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 榲 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 榅; Taiwan’s standard writes 榲.",
+        "explanation": "榅 and 榲 are two printed shapes of the same character, not a simplification. Mainland China and Hong Kong write 榅; Taiwan writes 榲.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China and Hong Kong write 榅; Taiwan writes 榲."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified.",
         "audit2026": true
@@ -10377,8 +10482,11 @@
       "橫": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "横 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 橫 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 横; Taiwan and Hong Kong conventions write 橫.",
+        "explanation": "横 and 橫 are two printed shapes of the same character, not a simplification. Mainland China writes 横; Taiwan and Hong Kong write 橫.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 横; Taiwan and Hong Kong write 橫."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -10388,8 +10496,11 @@
       "櫫": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "橥 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 櫫 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 橥; Taiwan and Hong Kong conventions write 櫫.",
+        "explanation": "橥 and 櫫 are two printed shapes of the same character, not a simplification. Mainland China writes 橥; Taiwan and Hong Kong write 櫫.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 橥; Taiwan and Hong Kong write 櫫."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -10423,8 +10534,11 @@
       "氳": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "氲 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 氳 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 氲; Taiwan’s standard writes 氳.",
+        "explanation": "氲 and 氳 are two printed shapes of the same character, not a simplification. Mainland China and Hong Kong write 氲; Taiwan writes 氳.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China and Hong Kong write 氲; Taiwan writes 氳."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified.",
         "audit2026": true
@@ -10478,8 +10592,11 @@
       "沒": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "没 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 沒 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 没; Taiwan and Hong Kong conventions write 沒.",
+        "explanation": "没 and 沒 are two printed shapes of the same character, not a simplification. Mainland China writes 没; Taiwan and Hong Kong write 沒.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 没; Taiwan and Hong Kong write 沒."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -10527,8 +10644,11 @@
       "渙": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "涣 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 渙 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 涣; Taiwan and Hong Kong conventions write 渙.",
+        "explanation": "涣 and 渙 are two printed shapes of the same character, not a simplification. Mainland China writes 涣; Taiwan and Hong Kong write 渙.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 涣; Taiwan and Hong Kong write 渙."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -10552,8 +10672,11 @@
       "淥": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "渌 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 淥 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 渌; Taiwan and Hong Kong conventions write 淥.",
+        "explanation": "渌 and 淥 are two printed shapes of the same character, not a simplification. Mainland China writes 渌; Taiwan and Hong Kong write 淥.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 渌; Taiwan and Hong Kong write 淥."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -10563,8 +10686,11 @@
       "溫": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "温 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 溫 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 温; Taiwan’s standard writes 溫.",
+        "explanation": "温 and 溫 are two printed shapes of the same character, not a simplification. Mainland China and Hong Kong write 温; Taiwan writes 溫.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China and Hong Kong write 温; Taiwan writes 溫."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified.",
         "audit2026": true
@@ -10586,8 +10712,11 @@
       "漵": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "溆 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 漵 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 溆; Taiwan and Hong Kong conventions write 漵.",
+        "explanation": "溆 and 漵 are two printed shapes of the same character, not a simplification. Mainland China writes 溆; Taiwan and Hong Kong write 漵.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 溆; Taiwan and Hong Kong write 漵."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -10597,8 +10726,11 @@
       "滾": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "滚 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 滾 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 滚; Taiwan and Hong Kong conventions write 滾.",
+        "explanation": "滚 and 滾 are two printed shapes of the same character, not a simplification. Mainland China writes 滚; Taiwan and Hong Kong write 滾.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 滚; Taiwan and Hong Kong write 滾."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -10668,8 +10800,11 @@
       "煥": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "焕 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 煥 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 焕; Taiwan and Hong Kong conventions write 煥.",
+        "explanation": "焕 and 煥 are two printed shapes of the same character, not a simplification. Mainland China writes 焕; Taiwan and Hong Kong write 煥.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 焕; Taiwan and Hong Kong write 煥."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -10691,8 +10826,11 @@
       "猙": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "狰 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 猙 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 狰; Taiwan and Hong Kong conventions write 猙.",
+        "explanation": "狰 and 猙 are two printed shapes of the same character, not a simplification. Mainland China writes 狰; Taiwan and Hong Kong write 猙.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 狰; Taiwan and Hong Kong write 猙."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -10738,8 +10876,11 @@
       "瑤": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "瑶 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 瑤 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 瑶; Taiwan and Hong Kong conventions write 瑤.",
+        "explanation": "瑶 and 瑤 are two printed shapes of the same character, not a simplification. Mainland China writes 瑶; Taiwan and Hong Kong write 瑤.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 瑶; Taiwan and Hong Kong write 瑤."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -10787,8 +10928,11 @@
       "瘓": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "痪 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 瘓 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 痪; Taiwan and Hong Kong conventions write 瘓.",
+        "explanation": "痪 and 瘓 are two printed shapes of the same character, not a simplification. Mainland China writes 痪; Taiwan and Hong Kong write 瘓.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 痪; Taiwan and Hong Kong write 瘓."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -10798,8 +10942,11 @@
       "盜": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "盗 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 盜 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 盗; Taiwan and Hong Kong conventions write 盜.",
+        "explanation": "盗 and 盜 are two printed shapes of the same character, not a simplification. Mainland China writes 盗; Taiwan and Hong Kong write 盜.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 盗; Taiwan and Hong Kong write 盜."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -10821,7 +10968,7 @@
       "著": {
         "classification": "context_dependent_not_error",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "着 and 著 are both standard characters in the 2013 mainland 8,105-character table with different uses: 着 (zhe, zháo, zhuó, zhāo) and 著 (zhù, “to write; outstanding”). Taiwan’s standard writes 著 for both (OpenCC TWVariants 着 → 著); OpenCC HKVariants records no such merge for Hong Kong.",
+        "explanation": "On the mainland 着 and 著 are two separate characters with different uses: 着 (zhe, zháo, zhuó, zhāo) and 著 (zhù, “to write; outstanding”). Taiwan writes 著 for both. No such merge is recorded for Hong Kong.",
         "example": "看着 → 看著 (Taiwan); 著名 → 著名",
         "usageCaveat": "Not a one-to-one pair: 著 replaces 着 only under Taiwan’s convention, and 著 zhù is never written 着.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/TWVariants.txt",
@@ -10833,8 +10980,11 @@
       "睜": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "睁 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 睜 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 睁; Taiwan and Hong Kong conventions write 睜.",
+        "explanation": "睁 and 睜 are two printed shapes of the same character, not a simplification. Mainland China writes 睁; Taiwan and Hong Kong write 睜.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 睁; Taiwan and Hong Kong write 睜."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -10881,8 +11031,11 @@
       "祿": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "禄 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 祿 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 禄; Taiwan and Hong Kong conventions write 祿.",
+        "explanation": "禄 and 祿 are two printed shapes of the same character, not a simplification. Mainland China writes 禄; Taiwan and Hong Kong write 祿.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 禄; Taiwan and Hong Kong write 祿."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -10892,8 +11045,11 @@
       "禿": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "秃 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 禿 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 秃; Taiwan and Hong Kong conventions write 禿.",
+        "explanation": "秃 and 禿 are two printed shapes of the same character, not a simplification. Mainland China writes 秃; Taiwan and Hong Kong write 禿.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 秃; Taiwan and Hong Kong write 禿."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -10940,8 +11096,11 @@
       "稅": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "税 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 稅 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 税; Taiwan’s standard writes 稅.",
+        "explanation": "税 and 稅 are two printed shapes of the same character, not a simplification. Mainland China and Hong Kong write 税; Taiwan writes 稅.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China and Hong Kong write 税; Taiwan writes 稅."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified.",
         "audit2026": true
@@ -11001,8 +11160,11 @@
       "箏": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "筝 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 箏 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 筝; Taiwan and Hong Kong conventions write 箏.",
+        "explanation": "筝 and 箏 are two printed shapes of the same character, not a simplification. Mainland China writes 筝; Taiwan and Hong Kong write 箏.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 筝; Taiwan and Hong Kong write 箏."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -11159,8 +11321,11 @@
       "粵": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "粤 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 粵 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 粤; Taiwan and Hong Kong conventions write 粵.",
+        "explanation": "粤 and 粵 are two printed shapes of the same character, not a simplification. Mainland China writes 粤; Taiwan and Hong Kong write 粵.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 粤; Taiwan and Hong Kong write 粵."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -11753,8 +11918,11 @@
       "脫": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "脱 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 脫 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 脱; Taiwan’s standard writes 脫.",
+        "explanation": "脱 and 脫 are two printed shapes of the same character, not a simplification. Mainland China and Hong Kong write 脱; Taiwan writes 脫.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China and Hong Kong write 脱; Taiwan writes 脫."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified.",
         "audit2026": true
@@ -11790,8 +11958,11 @@
       "膃": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "腽 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 膃 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 腽; Taiwan’s standard writes 膃.",
+        "explanation": "腽 and 膃 are two printed shapes of the same character, not a simplification. Mainland China and Hong Kong write 腽; Taiwan writes 膃.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China and Hong Kong write 腽; Taiwan writes 膃."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified.",
         "audit2026": true
@@ -11835,8 +12006,11 @@
       "羋": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "芈 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 羋 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 芈; Taiwan and Hong Kong conventions write 羋.",
+        "explanation": "芈 and 羋 are two printed shapes of the same character, not a simplification. Mainland China writes 芈; Taiwan and Hong Kong write 羋.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 芈; Taiwan and Hong Kong write 羋."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -11920,8 +12094,11 @@
       "荊": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "荆 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 荊 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 荆; Taiwan and Hong Kong conventions write 荊.",
+        "explanation": "荆 and 荊 are two printed shapes of the same character, not a simplification. Mainland China writes 荆; Taiwan and Hong Kong write 荊.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 荆; Taiwan and Hong Kong write 荊."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -12220,8 +12397,11 @@
       "櫱": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "蘖 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 櫱 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 蘖; Taiwan and Hong Kong conventions write 櫱.",
+        "explanation": "蘖 and 櫱 are two printed shapes of the same character, not a simplification. Mainland China writes 蘖; Taiwan and Hong Kong write 櫱.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 蘖; Taiwan and Hong Kong write 櫱."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -12231,8 +12411,11 @@
       "虛": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "虚 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 虛 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 虚; Taiwan and Hong Kong conventions write 虛.",
+        "explanation": "虚 and 虛 are two printed shapes of the same character, not a simplification. Mainland China writes 虚; Taiwan and Hong Kong write 虛.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 虚; Taiwan and Hong Kong write 虛."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -12254,8 +12437,11 @@
       "蛻": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "蜕 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 蛻 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 蜕; Taiwan’s standard writes 蛻.",
+        "explanation": "蜕 and 蛻 are two printed shapes of the same character, not a simplification. Mainland China and Hong Kong write 蜕; Taiwan writes 蛻.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China and Hong Kong write 蜕; Taiwan writes 蛻."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified.",
         "audit2026": true
@@ -12347,8 +12533,11 @@
       "袞": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "衮 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 袞 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 衮; Taiwan and Hong Kong conventions write 袞.",
+        "explanation": "衮 and 袞 are two printed shapes of the same character, not a simplification. Mainland China writes 衮; Taiwan and Hong Kong write 袞.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 衮; Taiwan and Hong Kong write 袞."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -12668,8 +12857,11 @@
       "遙": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "遥 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 遙 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 遥; Taiwan and Hong Kong conventions write 遙.",
+        "explanation": "遥 and 遙 are two printed shapes of the same character, not a simplification. Mainland China writes 遥; Taiwan and Hong Kong write 遙.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 遥; Taiwan and Hong Kong write 遙."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -13033,8 +13225,11 @@
       "隉": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "陧 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 隉 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 陧; Taiwan and Hong Kong conventions write 隉.",
+        "explanation": "陧 and 隉 are two printed shapes of the same character, not a simplification. Mainland China writes 陧; Taiwan and Hong Kong write 隉.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 陧; Taiwan and Hong Kong write 隉."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -13081,8 +13276,11 @@
       "靜": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "静 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 靜 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 静; Taiwan and Hong Kong conventions write 靜.",
+        "explanation": "静 and 靜 are two printed shapes of the same character, not a simplification. Mainland China writes 静; Taiwan and Hong Kong write 靜.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 静; Taiwan and Hong Kong write 靜."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -13639,8 +13837,11 @@
       "黃": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "黄 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 黃 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
-        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 黄; Taiwan and Hong Kong conventions write 黃.",
+        "explanation": "黄 and 黃 are two printed shapes of the same character, not a simplification. Mainland China writes 黄; Taiwan and Hong Kong write 黃.",
+        "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+        "oneToOneShape": {
+          "regions": "Mainland China writes 黄; Taiwan and Hong Kong write 黃."
+        },
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
         "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
@@ -18769,5 +18970,614 @@
     "龟": {
       "龜": "0808"
     }
-  }
+  },
+  "regionalForms": [
+    {
+      "glyph": "兌",
+      "taiwan": [
+        "兌"
+      ],
+      "hongKong": [
+        "兑"
+      ]
+    },
+    {
+      "glyph": "叄",
+      "taiwan": [
+        "叄"
+      ],
+      "hongKong": [
+        "叁"
+      ]
+    },
+    {
+      "glyph": "只",
+      "taiwan": [
+        "只"
+      ],
+      "hongKong": [
+        "只",
+        "衹"
+      ]
+    },
+    {
+      "glyph": "啓",
+      "taiwan": [
+        "啟"
+      ],
+      "hongKong": [
+        "啓",
+        "啟"
+      ]
+    },
+    {
+      "glyph": "囪",
+      "taiwan": [
+        "囪"
+      ],
+      "hongKong": [
+        "囱"
+      ]
+    },
+    {
+      "glyph": "妝",
+      "taiwan": [
+        "妝"
+      ],
+      "hongKong": [
+        "妝",
+        "粧"
+      ]
+    },
+    {
+      "glyph": "媼",
+      "taiwan": [
+        "媼"
+      ],
+      "hongKong": [
+        "媪"
+      ]
+    },
+    {
+      "glyph": "嫺",
+      "taiwan": [
+        "嫻"
+      ],
+      "hongKong": [
+        "嫺"
+      ]
+    },
+    {
+      "glyph": "峯",
+      "taiwan": [
+        "峰"
+      ],
+      "hongKong": [
+        "峯"
+      ]
+    },
+    {
+      "glyph": "幺",
+      "taiwan": [
+        "么"
+      ],
+      "hongKong": [
+        "幺"
+      ]
+    },
+    {
+      "glyph": "悅",
+      "taiwan": [
+        "悅"
+      ],
+      "hongKong": [
+        "悦"
+      ]
+    },
+    {
+      "glyph": "慍",
+      "taiwan": [
+        "慍"
+      ],
+      "hongKong": [
+        "愠"
+      ]
+    },
+    {
+      "glyph": "戶",
+      "taiwan": [
+        "戶"
+      ],
+      "hongKong": [
+        "户"
+      ]
+    },
+    {
+      "glyph": "挩",
+      "taiwan": [
+        "挩"
+      ],
+      "hongKong": [
+        "捝"
+      ]
+    },
+    {
+      "glyph": "搵",
+      "taiwan": [
+        "搵"
+      ],
+      "hongKong": [
+        "揾"
+      ]
+    },
+    {
+      "glyph": "敓",
+      "taiwan": [
+        "敓"
+      ],
+      "hongKong": [
+        "敚"
+      ]
+    },
+    {
+      "glyph": "敘",
+      "taiwan": [
+        "敘"
+      ],
+      "hongKong": [
+        "敍",
+        "敘"
+      ]
+    },
+    {
+      "glyph": "柺",
+      "taiwan": [
+        "柺"
+      ],
+      "hongKong": [
+        "枴"
+      ]
+    },
+    {
+      "glyph": "梲",
+      "taiwan": [
+        "梲"
+      ],
+      "hongKong": [
+        "棁"
+      ]
+    },
+    {
+      "glyph": "棱",
+      "taiwan": [
+        "稜"
+      ],
+      "hongKong": [
+        "稜",
+        "棱"
+      ]
+    },
+    {
+      "glyph": "榲",
+      "taiwan": [
+        "榲"
+      ],
+      "hongKong": [
+        "榅"
+      ]
+    },
+    {
+      "glyph": "樑",
+      "taiwan": [
+        "梁",
+        "樑"
+      ],
+      "hongKong": [
+        "樑"
+      ]
+    },
+    {
+      "glyph": "檐",
+      "taiwan": [
+        "簷"
+      ],
+      "hongKong": [
+        "檐"
+      ]
+    },
+    {
+      "glyph": "檯",
+      "taiwan": [
+        "檯"
+      ],
+      "hongKong": [
+        "枱"
+      ]
+    },
+    {
+      "glyph": "氳",
+      "taiwan": [
+        "氳"
+      ],
+      "hongKong": [
+        "氲"
+      ]
+    },
+    {
+      "glyph": "污",
+      "taiwan": [
+        "汙"
+      ],
+      "hongKong": [
+        "污"
+      ]
+    },
+    {
+      "glyph": "泄",
+      "taiwan": [
+        "洩"
+      ],
+      "hongKong": [
+        "泄"
+      ]
+    },
+    {
+      "glyph": "涗",
+      "taiwan": [
+        "涗"
+      ],
+      "hongKong": [
+        "涚"
+      ]
+    },
+    {
+      "glyph": "溫",
+      "taiwan": [
+        "溫"
+      ],
+      "hongKong": [
+        "温"
+      ]
+    },
+    {
+      "glyph": "溼",
+      "taiwan": [
+        "溼"
+      ],
+      "hongKong": [
+        "濕"
+      ]
+    },
+    {
+      "glyph": "熅",
+      "taiwan": [
+        "熅"
+      ],
+      "hongKong": [
+        "煴"
+      ]
+    },
+    {
+      "glyph": "牀",
+      "taiwan": [
+        "床"
+      ],
+      "hongKong": [
+        "牀"
+      ]
+    },
+    {
+      "glyph": "痹",
+      "taiwan": [
+        "痺"
+      ],
+      "hongKong": [
+        "痹"
+      ]
+    },
+    {
+      "glyph": "着",
+      "taiwan": [
+        "著"
+      ],
+      "hongKong": [
+        "着"
+      ]
+    },
+    {
+      "glyph": "睾",
+      "taiwan": [
+        "睪"
+      ],
+      "hongKong": [
+        "睾"
+      ]
+    },
+    {
+      "glyph": "稅",
+      "taiwan": [
+        "稅"
+      ],
+      "hongKong": [
+        "税"
+      ]
+    },
+    {
+      "glyph": "糉",
+      "taiwan": [
+        "粽"
+      ],
+      "hongKong": [
+        "粽",
+        "糉",
+        "糭"
+      ]
+    },
+    {
+      "glyph": "線",
+      "taiwan": [
+        "線"
+      ],
+      "hongKong": [
+        "線",
+        "綫"
+      ]
+    },
+    {
+      "glyph": "縕",
+      "taiwan": [
+        "縕"
+      ],
+      "hongKong": [
+        "緼"
+      ]
+    },
+    {
+      "glyph": "繮",
+      "taiwan": [
+        "韁"
+      ],
+      "hongKong": [
+        "繮"
+      ]
+    },
+    {
+      "glyph": "纔",
+      "taiwan": [
+        "才"
+      ],
+      "hongKong": [
+        "才",
+        "纔"
+      ]
+    },
+    {
+      "glyph": "羣",
+      "taiwan": [
+        "群"
+      ],
+      "hongKong": [
+        "羣"
+      ]
+    },
+    {
+      "glyph": "脫",
+      "taiwan": [
+        "脫"
+      ],
+      "hongKong": [
+        "脱"
+      ]
+    },
+    {
+      "glyph": "膃",
+      "taiwan": [
+        "膃"
+      ],
+      "hongKong": [
+        "腽"
+      ]
+    },
+    {
+      "glyph": "臥",
+      "taiwan": [
+        "臥"
+      ],
+      "hongKong": [
+        "卧"
+      ]
+    },
+    {
+      "glyph": "臺",
+      "taiwan": [
+        "臺"
+      ],
+      "hongKong": [
+        "台"
+      ]
+    },
+    {
+      "glyph": "菸",
+      "taiwan": [
+        "菸"
+      ],
+      "hongKong": [
+        "煙",
+        "菸"
+      ]
+    },
+    {
+      "glyph": "蒕",
+      "taiwan": [
+        "蒕"
+      ],
+      "hongKong": [
+        "蒀"
+      ]
+    },
+    {
+      "glyph": "蔘",
+      "taiwan": [
+        "參"
+      ],
+      "hongKong": [
+        "蔘"
+      ]
+    },
+    {
+      "glyph": "蔥",
+      "taiwan": [
+        "蔥"
+      ],
+      "hongKong": [
+        "葱"
+      ]
+    },
+    {
+      "glyph": "蘊",
+      "taiwan": [
+        "蘊"
+      ],
+      "hongKong": [
+        "藴"
+      ]
+    },
+    {
+      "glyph": "蛻",
+      "taiwan": [
+        "蛻"
+      ],
+      "hongKong": [
+        "蜕"
+      ]
+    },
+    {
+      "glyph": "衛",
+      "taiwan": [
+        "衛"
+      ],
+      "hongKong": [
+        "衞"
+      ]
+    },
+    {
+      "glyph": "裏",
+      "taiwan": [
+        "裡"
+      ],
+      "hongKong": [
+        "裏"
+      ]
+    },
+    {
+      "glyph": "覈",
+      "taiwan": [
+        "核"
+      ],
+      "hongKong": [
+        "核",
+        "覈"
+      ]
+    },
+    {
+      "glyph": "說",
+      "taiwan": [
+        "說"
+      ],
+      "hongKong": [
+        "説"
+      ]
+    },
+    {
+      "glyph": "轀",
+      "taiwan": [
+        "轀"
+      ],
+      "hongKong": [
+        "輼"
+      ]
+    },
+    {
+      "glyph": "醞",
+      "taiwan": [
+        "醞"
+      ],
+      "hongKong": [
+        "醖"
+      ]
+    },
+    {
+      "glyph": "鉤",
+      "taiwan": [
+        "鉤"
+      ],
+      "hongKong": [
+        "鈎"
+      ]
+    },
+    {
+      "glyph": "銳",
+      "taiwan": [
+        "銳"
+      ],
+      "hongKong": [
+        "鋭"
+      ]
+    },
+    {
+      "glyph": "閱",
+      "taiwan": [
+        "閱"
+      ],
+      "hongKong": [
+        "閲"
+      ]
+    },
+    {
+      "glyph": "鮎",
+      "taiwan": [
+        "鯰"
+      ],
+      "hongKong": [
+        "鮎"
+      ]
+    },
+    {
+      "glyph": "鰮",
+      "taiwan": [
+        "鰮"
+      ],
+      "hongKong": [
+        "鰛"
+      ]
+    },
+    {
+      "glyph": "麪",
+      "taiwan": [
+        "麵"
+      ],
+      "hongKong": [
+        "麪"
+      ]
+    },
+    {
+      "glyph": "麼",
+      "taiwan": [
+        "麼",
+        "么"
+      ],
+      "hongKong": [
+        "麼"
+      ]
+    },
+    {
+      "glyph": "齶",
+      "taiwan": [
+        "顎"
+      ],
+      "hongKong": [
+        "齶"
+      ]
+    }
+  ]
 }

@@ -90,7 +90,7 @@ describe('Radical grid card badges', () => {
     await waitFor(() => expect(card.querySelector('.tile-hanzi-row')?.textContent).toContain('鮮'));
     expect(screen.getByRole('button', { name: 'One-to-one pair: 鲜 and 鮮' })).toBeTruthy();
     const meaning = card.querySelector('.catalog-entry-meaning');
-    expect(meaning?.textContent).toBe('fresh+3 meanings');
+    expect(meaning?.textContent).toMatch(/^fresh\s?\+3 meanings$/);
     expect(meaning?.textContent).not.toContain('bright');
   });
 

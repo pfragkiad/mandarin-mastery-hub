@@ -1,7 +1,7 @@
 import { readCatalog } from '@/test/catalog-fixture';
 import { readFileSync } from 'node:fs';
 import { beforeAll, describe, expect, it } from 'vitest';
-import { associationNote, characterVariants, hydrateCharacterVariants, relatedGroup, scriptGroup, scriptHead, verifiedOneToOneRow, type CharacterVariantFile } from './character-variants';
+import { associationNote, characterVariants, hydrateCharacterVariants, oneToOnePairHint, regionalFormSentences, regionalFormsFor, relatedGroup, scriptGroup, scriptHead, VERIFIED_PAIR_HINT, verifiedOneToOneRow, type CharacterVariantFile } from './character-variants';
 import { splitReadings, isMultiReading } from '@/components/tutor/reading-speakers';
 
 beforeAll(() => hydrateCharacterVariants(JSON.parse(readFileSync('public/data/character-variants-v1.4.0.json', 'utf8')) as CharacterVariantFile));
@@ -96,8 +96,8 @@ describe('full 2013 & OpenCC variant audit coverage', () => {
   it('never groups Hong Kong with Taiwan for printed-shape pairs Hong Kong writes the mainland way', () => {
     const shared = associationNote('兑', '兌');
     expect(shared?.classification).toBe('regional_variant');
-    expect(shared?.usageCaveat).toBe('One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 兑; Taiwan’s standard writes 兌.');
-    expect(associationNote('黄', '黃')?.usageCaveat).toBe('One-to-one printed-shape pair, not a simplification: the mainland standard writes 黄; Taiwan and Hong Kong conventions write 黃.');
+    expect(shared?.explanation).toBe('兑 and 兌 are two printed shapes of the same character, not a simplification. Mainland China and Hong Kong write 兑; Taiwan writes 兌.');
+    expect(associationNote('黄', '黃')?.explanation).toBe('黄 and 黃 are two printed shapes of the same character, not a simplification. Mainland China writes 黄; Taiwan and Hong Kong write 黃.');
     const stale = Object.values(characterVariants.notes).flatMap(forms => Object.values(forms)).filter(note => note.usageCaveat?.includes('Taiwan/Hong Kong conventions use the traditional glyph'));
     expect(stale).toEqual([]);
   });
@@ -107,5 +107,38 @@ describe('full 2013 & OpenCC variant audit coverage', () => {
     expect(associationNote('为', '為')?.explanation).toBe('為 and 爲 are two shapes of the same traditional character. Taiwan and Hong Kong write 為; mainland China’s official character list (2013) gives 爲 as the traditional form.');
     const jargon = Object.values(characterVariants.notes).flatMap(forms => Object.values(forms)).filter(note => /Taiwan\/Hong Kong and OpenCC/.test(note.explanation ?? ''));
     expect(jargon).toEqual([]);
+  });
+  it('keeps printed-shape notes free of table and software names', () => {
+    const shapes = Object.values(characterVariants.notes).flatMap(forms => Object.values(forms)).filter(note => note.oneToOneShape);
+    expect(shapes).toHaveLength(67);
+    expect(shapes.filter(note => /OpenCC|Appendix|8,105|新旧字形/.test(`${note.explanation} ${note.usageCaveat}`))).toEqual([]);
+  });
+  it('gives the 1-1 marker separate hints for simplification and printed-shape pairs', () => {
+    expect(oneToOnePairHint('数', '數')).toBe(VERIFIED_PAIR_HINT);
+    expect(oneToOnePairHint('兑', '兌')).toBe('These are a one-to-one pair: two printed shapes of the same character, not a simplification. Mainland China and Hong Kong write 兑; Taiwan writes 兌.');
+    // A shape pair is never promoted to a verified simplification pair.
+    expect(verifiedOneToOneRow('兑', '兌')).toBeUndefined();
+    expect(oneToOnePairHint('着', '著')).toBeUndefined();
+    expect(oneToOnePairHint('说', '說')).toBeUndefined();
+  });
+  it('links unpaired regional forms without merging their cards', () => {
+    expect(regionalFormSentences('峰')).toEqual(['Where Hong Kong writes 峯, Taiwan writes 峰.']);
+    expect(regionalFormSentences('峯')).toEqual(['Where Hong Kong writes 峯, Taiwan writes 峰.']);
+    expect(scriptGroup('峰')).toEqual(['峰']);
+    expect(relatedGroup('峯')).toEqual([]);
+  });
+  it('states multiple candidates and narrower forms without claiming a one-to-one swap', () => {
+    expect(regionalFormSentences('梁')).toEqual(['For 樑: Taiwan writes 梁 or 樑; Hong Kong writes 樑.']);
+    expect(regionalFormSentences('参')).toContain('Where Hong Kong writes 蔘, Taiwan writes 參.');
+    expect(regionalFormSentences('里')).toEqual(['Where Hong Kong writes 裏, Taiwan writes 裡.']);
+  });
+  it('does not repeat a regional difference its pair note already explains', () => {
+    expect(regionalFormSentences('兑')).toEqual([]);
+    expect(regionalFormSentences('说')).toEqual([]);
+    expect(regionalFormSentences('着')).toEqual([]);
+    expect(regionalFormSentences('数')).toEqual([]);
+    // 説 has its own card, so 说 still links to it without repeating the sentence.
+    expect(regionalFormsFor('说').map(item => item.entry.glyph)).toEqual(['說']);
+    expect(regionalFormSentences('粽')).toEqual(['For 糉: Taiwan writes 粽; Hong Kong writes 粽, 糉 or 糭.']);
   });
 });

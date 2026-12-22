@@ -102,7 +102,7 @@ import { HintChar, LessonHintsProvider, useLessonHints } from './lesson-hints';
 import { useCardPeek } from './card-peek';
 import { libraryFilterOptions } from '@/lib/library-filter-options';
 import { RadicalForms } from './radical-forms';
-import { ScriptForms, RelatedWrittenForms, cardFormRecords } from './script-forms';
+import { ScriptForms, RelatedWrittenForms, RegionalForms, cardFormRecords } from './script-forms';
 import { sourceVariantForms, sourceVariantLabel } from '@/lib/source-variant-forms';
 import { CharacterMeaningsBadge, MoreReadingsBadge, MultiReadingSpeakers, hasReadingOptions, splitReadings } from './reading-speakers';
 import { SoundChartLink } from './sound-chart-link';
@@ -436,6 +436,8 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource, gues
     {unified && <div className="card-view-panel" ref={usage.ref} hidden={view !== 'details'}>
     {/* Context-dependent simplified/traditional associations keep separate cards; Related characters links them with the recorded explanation. */}
     {(kind === 'Characters' || kind === 'Components') && <RelatedWrittenForms glyph={entry.hanzi} kind={kind}/>}
+    {/* Taiwan / Hong Kong shape differences: a sentence per difference plus links to exact forms with their own card. */}
+    {kind === 'Characters' && <RegionalForms glyph={entry.hanzi}/>}
     {/* Etymology audit notes belong to radical variant cards only (below the facts), never the family's main form. */}
     {kind === 'Radicals' && form && heading.kangxiIndex && form.character !== heading.hanzi && <RadicalVariantEtymology familyId={heading.kangxiIndex} formKey={form.key} reading={fallback?.pinyin ?? info.reading}/>}
     {info.component && !fallback && <p className="catalog-record-note">{info.componentName ? `${info.componentName.text} is a component name, not a standalone character reading.` : info.characterPinyin ? dualCharacterNote : 'No standalone character pronunciation is assigned to this form.'}</p>}
