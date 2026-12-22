@@ -29,6 +29,14 @@ One-to-one correspondence, relationship type and regional preference are recorde
 
 ## Pinned primary sources
 
+Regional coverage is a separate scope: all 2,006 existing pairs being classified
+does not mean all Taiwan/Hong Kong differences are explained. The
+[complete regional-table inventory](taiwan-hong-kong-character-coverage.md)
+finds 66 differing source keys, 60 touching raw character rows; 18 of those have
+no associated group at all. Existing notes also have partial or hidden regional
+evidence. These are source-table differences, not independently verified official
+regional standards.
+
 1. **2013 《通用规范汉字表》 Appendix 1 (《规范字与繁体字、异体字对照表》)**
    - [`importer/data/character-variants/tghb-2013/appendix1.json`](../importer/data/character-variants/tghb-2013/appendix1.json) (`SHA-256: 219dea7796ad9f04f39556b1c4ff166805d214f4f0460fa25e562f18b6f3830f`), parsed from the Wikisource transcription of `gov.cn/tygfhzb.pdf` (`3,120` unique row numbers, `52` footnotes).
 2. **2013 《通用规范汉字表》 8,105-character list**

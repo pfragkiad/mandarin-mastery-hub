@@ -249,3 +249,22 @@ notes, pair badges, syllable-character grouping and own-character meanings pass.
 The spelling-note test's router mock was updated to supply `useLocation`, which
 the current detail card requires. Runtime wording and data were not changed by
 this review.
+
+### Wider regional coverage follow-up
+
+The [complete Taiwan/Hong Kong table audit](taiwan-hong-kong-character-coverage.md)
+now checks every key in the pinned regional character tables independently of
+the 2,006 app pairs. It finds 66 ordered-output differences: 58 first-target
+differences and eight alternative-list differences. Of these, 60 touch raw
+character rows and 18 of those have no associated pair in the group dataset.
+Examples include 峰/峯, 群/羣, 檐/簷, 污/汙 and 泄/洩.
+
+Existing notes also need review: 里/裏/裡 lacks named regional outputs, 卫/衛
+mentions only the Hong Kong alternative, and 台's regional caveats are held in
+unrendered `lexicalEvidence.additionalRegionalCaveat`. The JSON report preserves
+the exact table lines and currently displayed note fields for all 66 entries.
+The presence of an association note is not proof of complete coverage.
+
+Twelve keys have multiple candidates on at least one side. Preserve alternatives,
+sense scope and independent lexical records; these findings do not authorize
+new `verified1to1` entries, catalogue merges or reading/meaning inheritance.

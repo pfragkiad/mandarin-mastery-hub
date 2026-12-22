@@ -16,3 +16,20 @@ Offline primary-source files used by [`scripts/audit-character-variants.py`](../
 python scripts/audit-character-variants.py --write
 python scripts/audit-character-variants.py --check
 ```
+
+## Taiwan / Hong Kong coverage
+
+The pair audit covers only existing application groups. Regional forms outside
+those groups are inventoried separately by
+[`scripts/audit-regional-character-coverage.py`](../../../scripts/audit-regional-character-coverage.py).
+It compares every exact key from `TWVariants.txt` and `HKVariants.txt`, retaining
+ordered alternatives and source lines, then locates exact catalogue rows and
+related association notes. It writes the offline
+[coverage report](../../../reports/taiwan-hong-kong-character-coverage.md) and its
+[JSON evidence](../../../reports/taiwan-hong-kong-character-coverage.json).
+It does not change runtime data or certify regional standards or lexical equivalence.
+
+```bash
+python scripts/audit-regional-character-coverage.py --write
+python scripts/audit-regional-character-coverage.py --check
+```

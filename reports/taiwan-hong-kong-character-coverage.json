@@ -1,0 +1,2508 @@
+{
+  "schemaVersion": 1,
+  "scope": "Every exact key in the union of pinned OpenCC 1.4.2 TWVariants and HKVariants, compared once with ordered targets retained.",
+  "limitations": [
+    "An absent row means the input stays unchanged at this dictionary stage only; it is not evidence of an official regional standard.",
+    "First target means first recorded candidate, not an independently verified regional preference.",
+    "This does not execute full OpenCC configurations, phrase dictionaries, vocabulary substitutions or reverse conversion.",
+    "Catalogue matches are exact raw section rows, not selectable-library counts or script/reading/meaning equivalence.",
+    "Associated pairs are discovery links through any shared exact glyph, not a finding that the current notes fully or accurately explain the regional difference.",
+    "No character, relationship, pronunciation, meaning or geometry is imported or changed by this audit."
+  ],
+  "summary": {
+    "taiwanRows": 41,
+    "hongKongRows": 66,
+    "differingKeys": 66,
+    "firstTargetDiffers": 58,
+    "alternativesOnlyDiffer": 8,
+    "multipleCandidateKeys": 12,
+    "touchingRawCharacters": 60,
+    "touchingAnyRawSection": 60,
+    "withAssociatedPair": 42,
+    "withoutAssociatedPair": 24,
+    "touchingRawCharactersWithoutAssociatedPair": 18
+  },
+  "sourceChecksums": {
+    "importer/data/character-variants/opencc-1.4.2/TWVariants.txt": "e187278e119c427ca561180ac5da5b20e9f8681190458f35c327ce499e95a6a5",
+    "importer/data/character-variants/opencc-1.4.2/HKVariants.txt": "e5cd4345303224587102f2c9e4d2b67d2b7e349c6ce9152e4a118f4656cf7302",
+    "public/data/character-variants-v1.4.0.json": "270f4efc7c676af1c9d0f90899ff76f5ebe6edab160e804a631b0e29164dfb96",
+    "public/data/characters.json": "58a27115039b334ddcc6fe8e7c66b6e475bb93f183dbe2a41f663c6e2d03a9dd",
+    "public/data/components.json": "83b89c4ad36eefe6c0fb8013d835c5d6f549b647c29ba4e8f558fe8490fda0f6",
+    "public/data/radicals.json": "9c4dde1e3561d968b051c5500b95ccf824a6c1774ba6a19d555c38d5fc43987a",
+    "src/components/tutor/script-forms.tsx": "68820e907c9ce72f98c788f9b3109323305df8b0e8ad33405f21bfd4dd8f97f5",
+    "src/lib/character-variants.ts": "5ec470000485556fe673c98b732d789a2e7ce26cef7462fb51e34b7a782eb133"
+  },
+  "entries": [
+    {
+      "sourceGlyph": "兌",
+      "taiwan": {
+        "targets": [
+          "兌"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "兑"
+        ],
+        "recordedLine": 11
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "兌",
+          "兑"
+        ],
+        "components": [
+          "兌",
+          "兑"
+        ],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "兑",
+          "traditional": "兌",
+          "verifiedRow": null,
+          "classification": "regional_variant",
+          "shownNoteFields": {
+            "explanation": "兑 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 兌 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+            "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 兑; Taiwan’s standard writes 兌.",
+            "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "叄",
+      "taiwan": {
+        "targets": [
+          "叄"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "叁"
+        ],
+        "recordedLine": 12
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "叁"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [],
+      "hasAssociation": false
+    },
+    {
+      "sourceGlyph": "只",
+      "taiwan": {
+        "targets": [
+          "只"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "只",
+          "衹"
+        ],
+        "recordedLine": 13
+      },
+      "difference": "alternatives_only",
+      "multipleCandidates": true,
+      "catalogueForms": {
+        "characters": [
+          "只",
+          "衹"
+        ],
+        "components": [
+          "只"
+        ],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "只",
+          "traditional": "衹",
+          "verifiedRow": null,
+          "classification": "context_dependent_not_error",
+          "shownNoteFields": {
+            "explanation": "衹 is documented for the adverbial only/merely sense in historical or literary writing, including 衹要; the normal modern written form for this example is 只要.",
+            "example": "只要 → 只要 (ordinary modern spelling); 衹要 (attested literary alternative)",
+            "usageCaveat": "Do not convert 只要→衹要 as the normal modern rule. Attestation in literary transcriptions does not certify all original printed editions or all readings of 衹.",
+            "evidenceScope": "All examples in this note were individually reviewed against cited pinned OpenCC phrase records or identified supplementary sources. This does not establish unconditional character conversion, all regional spelling choices or full mainland-2013 certification."
+          },
+          "metadataOnlyRegionalCaveat": null
+        },
+        {
+          "simplified": "只",
+          "traditional": "隻",
+          "verifiedRow": null,
+          "classification": "context_dependent_not_error",
+          "shownNoteFields": {
+            "explanation": "measure word vs only",
+            "example": "一只猫 → 一隻貓; 只有 → 只有",
+            "evidenceScope": "All examples in this note were individually reviewed against cited pinned OpenCC phrase records or identified supplementary sources. This does not establish unconditional character conversion, all regional spelling choices or full mainland-2013 certification."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "啓",
+      "taiwan": {
+        "targets": [
+          "啟"
+        ],
+        "recordedLine": 11
+      },
+      "hongKong": {
+        "targets": [
+          "啓",
+          "啟"
+        ],
+        "recordedLine": 14
+      },
+      "difference": "first_target",
+      "multipleCandidates": true,
+      "catalogueForms": {
+        "characters": [
+          "啓",
+          "啟"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "启",
+          "traditional": "啓",
+          "verifiedRow": null,
+          "classification": "traditional",
+          "shownNoteFields": {
+            "explanation": "The 2013 mainland appendix lists 啓 in its traditional-character column for 启.",
+            "evidenceScope": "2013 appendix row directly checked for classification; lexical equivalence is not a context-free replacement."
+          },
+          "metadataOnlyRegionalCaveat": null
+        },
+        {
+          "simplified": "启",
+          "traditional": "啟",
+          "verifiedRow": null,
+          "classification": "orthographic_variant",
+          "shownNoteFields": {
+            "explanation": "Common regional traditional glyph for 启; the 2013 mainland appendix instead places 啟 in its orthographic-variant column.",
+            "evidenceScope": "2013 appendix row directly checked for classification; lexical equivalence is not a context-free replacement."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "囪",
+      "taiwan": {
+        "targets": [
+          "囪"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "囱"
+        ],
+        "recordedLine": 16
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "囪",
+          "囱"
+        ],
+        "components": [
+          "囱"
+        ],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "囱",
+          "traditional": "囪",
+          "verifiedRow": null,
+          "classification": "regional_variant",
+          "shownNoteFields": {
+            "explanation": "囱 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 囪 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+            "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 囱; Taiwan’s standard writes 囪.",
+            "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "妝",
+      "taiwan": {
+        "targets": [
+          "妝"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "妝",
+          "粧"
+        ],
+        "recordedLine": 17
+      },
+      "difference": "alternatives_only",
+      "multipleCandidates": true,
+      "catalogueForms": {
+        "characters": [
+          "妝",
+          "粧"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "妆",
+          "traditional": "妝",
+          "verifiedRow": null,
+          "classification": "traditional",
+          "shownNoteFields": {
+            "explanation": "2013 Appendix 1 (row 0512) and OpenCC STCharacters pair 妆 → 妝 1-to-1, with regional glyph preference noted (Hong Kong variant: 妝, 粧).",
+            "usageCaveat": "Regional traditional preference may differ (Hong Kong variant: 妝, 粧).",
+            "evidenceScope": "2013 Appendix 1 row 0512 and OpenCC 1.4.2 STCharacters/TWVariants/HKVariants verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "媼",
+      "taiwan": {
+        "targets": [
+          "媼"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "媪"
+        ],
+        "recordedLine": 18
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "媪",
+          "媼"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [],
+      "hasAssociation": false
+    },
+    {
+      "sourceGlyph": "嫺",
+      "taiwan": {
+        "targets": [
+          "嫻"
+        ],
+        "recordedLine": 13
+      },
+      "hongKong": {
+        "targets": [
+          "嫺"
+        ],
+        "recordedLine": null
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "嫻"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "娴",
+          "traditional": "嫻",
+          "verifiedRow": null,
+          "classification": "traditional",
+          "shownNoteFields": {
+            "explanation": "2013 Appendix 1 (row 4693) lists 嫻 as the traditional form of 娴; OpenCC STCharacters also records alternate traditional form(s) 嫺.",
+            "usageCaveat": "OpenCC records 嫺, 嫻 depending on compound or convention.",
+            "evidenceScope": "2013 Appendix 1 row 4693 and OpenCC 1.4.2 STCharacters verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "峯",
+      "taiwan": {
+        "targets": [
+          "峰"
+        ],
+        "recordedLine": 15
+      },
+      "hongKong": {
+        "targets": [
+          "峯"
+        ],
+        "recordedLine": null
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "峯",
+          "峰"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [],
+      "hasAssociation": false
+    },
+    {
+      "sourceGlyph": "幺",
+      "taiwan": {
+        "targets": [
+          "么"
+        ],
+        "recordedLine": 16
+      },
+      "hongKong": {
+        "targets": [
+          "幺"
+        ],
+        "recordedLine": null
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "么",
+          "幺"
+        ],
+        "components": [
+          "么",
+          "幺"
+        ],
+        "radicals": [
+          "幺"
+        ]
+      },
+      "associatedPairs": [
+        {
+          "simplified": "么",
+          "traditional": "麼",
+          "verifiedRow": null,
+          "classification": "regional_variant",
+          "shownNoteFields": {
+            "explanation": "麼 is an established regional traditional spelling for the me particle, especially in Taiwan/Hong Kong conventions. It is not the traditional-character glyph printed in the 2013 mainland appendix, which uses 麽.",
+            "example": "什么 → 什麼 (regional traditional spelling)",
+            "usageCaveat": "Retained from Unihan; not listed as the traditional glyph for 么 in the 2013 mainland appendix.",
+            "evidenceScope": "All examples in this note were individually reviewed against cited pinned OpenCC phrase records or identified supplementary sources. This does not establish unconditional character conversion, all regional spelling choices or full mainland-2013 certification."
+          },
+          "metadataOnlyRegionalCaveat": null
+        },
+        {
+          "simplified": "么",
+          "traditional": "麽",
+          "verifiedRow": null,
+          "classification": "context_dependent_not_error",
+          "shownNoteFields": {
+            "explanation": "The mainland 2013 appendix lists 麽 as the traditional counterpart for 么 in the me particle sense.",
+            "example": "什么 → 什麽",
+            "usageCaveat": "Not an unconditional replacement for 么 with other readings.",
+            "unchangedSense": "Independent use of 么 is not an instruction to replace every occurrence.",
+            "evidenceScope": "Targeted review of individual relationships against 2013 通用规范汉字表 Appendix 1; not a comprehensive audit of every Unihan pair."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "悅",
+      "taiwan": {
+        "targets": [
+          "悅"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "悦"
+        ],
+        "recordedLine": 20
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "悅",
+          "悦"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "悦",
+          "traditional": "悅",
+          "verifiedRow": null,
+          "classification": "regional_variant",
+          "shownNoteFields": {
+            "explanation": "悦 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 悅 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+            "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 悦; Taiwan’s standard writes 悅.",
+            "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "慍",
+      "taiwan": {
+        "targets": [
+          "慍"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "愠"
+        ],
+        "recordedLine": 21
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "愠",
+          "慍"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "愠",
+          "traditional": "慍",
+          "verifiedRow": null,
+          "classification": "regional_variant",
+          "shownNoteFields": {
+            "explanation": "愠 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 慍 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+            "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 愠; Taiwan’s standard writes 慍.",
+            "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "戶",
+      "taiwan": {
+        "targets": [
+          "戶"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "户"
+        ],
+        "recordedLine": 22
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "戶",
+          "户"
+        ],
+        "components": [
+          "戶",
+          "户"
+        ],
+        "radicals": [
+          "戶"
+        ]
+      },
+      "associatedPairs": [
+        {
+          "simplified": "户",
+          "traditional": "戶",
+          "verifiedRow": null,
+          "classification": "regional_variant",
+          "shownNoteFields": {
+            "explanation": "户 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 戶 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+            "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 户; Taiwan’s standard writes 戶.",
+            "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "挩",
+      "taiwan": {
+        "targets": [
+          "挩"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "捝"
+        ],
+        "recordedLine": 25
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [],
+      "hasAssociation": false
+    },
+    {
+      "sourceGlyph": "搵",
+      "taiwan": {
+        "targets": [
+          "搵"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "揾"
+        ],
+        "recordedLine": 26
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "揾"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [],
+      "hasAssociation": false
+    },
+    {
+      "sourceGlyph": "敓",
+      "taiwan": {
+        "targets": [
+          "敓"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "敚"
+        ],
+        "recordedLine": 27
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [],
+      "hasAssociation": false
+    },
+    {
+      "sourceGlyph": "敘",
+      "taiwan": {
+        "targets": [
+          "敘"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "敍",
+          "敘"
+        ],
+        "recordedLine": 28
+      },
+      "difference": "first_target",
+      "multipleCandidates": true,
+      "catalogueForms": {
+        "characters": [
+          "敍",
+          "敘"
+        ],
+        "components": [
+          "敘"
+        ],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "叙",
+          "traditional": "敘",
+          "verifiedRow": null,
+          "classification": "orthographic_variant",
+          "shownNoteFields": {
+            "explanation": "2013 Appendix 1 (row 1586) places 敘 in the orthographic-variant column [...] for 叙 (traditional column: none). OpenCC STCharacters maps 叙 → 敘.",
+            "usageCaveat": "Classified as an orthographic variant in the 2013 mainland standard; may be the standard traditional glyph in Taiwan/Hong Kong.",
+            "evidenceScope": "2013 Appendix 1 row 1586 and OpenCC 1.4.2 STCharacters verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "柺",
+      "taiwan": {
+        "targets": [
+          "柺"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "枴"
+        ],
+        "recordedLine": 29
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "柺"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [],
+      "hasAssociation": false
+    },
+    {
+      "sourceGlyph": "梲",
+      "taiwan": {
+        "targets": [
+          "梲"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "棁"
+        ],
+        "recordedLine": 32
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [],
+      "hasAssociation": false
+    },
+    {
+      "sourceGlyph": "棱",
+      "taiwan": {
+        "targets": [
+          "稜"
+        ],
+        "recordedLine": 19
+      },
+      "hongKong": {
+        "targets": [
+          "稜",
+          "棱"
+        ],
+        "recordedLine": 33
+      },
+      "difference": "alternatives_only",
+      "multipleCandidates": true,
+      "catalogueForms": {
+        "characters": [
+          "棱",
+          "稜"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [],
+      "hasAssociation": false
+    },
+    {
+      "sourceGlyph": "榲",
+      "taiwan": {
+        "targets": [
+          "榲"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "榅"
+        ],
+        "recordedLine": 34
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "榅",
+          "榲"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "榅",
+          "traditional": "榲",
+          "verifiedRow": null,
+          "classification": "regional_variant",
+          "shownNoteFields": {
+            "explanation": "榅 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 榲 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+            "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 榅; Taiwan’s standard writes 榲.",
+            "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "樑",
+      "taiwan": {
+        "targets": [
+          "梁",
+          "樑"
+        ],
+        "recordedLine": 20
+      },
+      "hongKong": {
+        "targets": [
+          "樑"
+        ],
+        "recordedLine": null
+      },
+      "difference": "first_target",
+      "multipleCandidates": true,
+      "catalogueForms": {
+        "characters": [
+          "梁",
+          "樑"
+        ],
+        "components": [
+          "梁"
+        ],
+        "radicals": []
+      },
+      "associatedPairs": [],
+      "hasAssociation": false
+    },
+    {
+      "sourceGlyph": "檐",
+      "taiwan": {
+        "targets": [
+          "簷"
+        ],
+        "recordedLine": 21
+      },
+      "hongKong": {
+        "targets": [
+          "檐"
+        ],
+        "recordedLine": null
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "檐",
+          "簷"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [],
+      "hasAssociation": false
+    },
+    {
+      "sourceGlyph": "檯",
+      "taiwan": {
+        "targets": [
+          "檯"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "枱"
+        ],
+        "recordedLine": 35
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "枱",
+          "檯"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "台",
+          "traditional": "檯",
+          "verifiedRow": null,
+          "classification": "context_dependent_not_error",
+          "shownNoteFields": {
+            "explanation": "table/counter context",
+            "example": "柜台 → 櫃檯; 台风 → 颱風",
+            "evidenceScope": "All examples in this note were individually reviewed against cited pinned OpenCC phrase records or identified supplementary sources. This does not establish unconditional character conversion, all regional spelling choices or full mainland-2013 certification."
+          },
+          "metadataOnlyRegionalCaveat": {
+            "note": "The source supports 櫃檯. HKVariants separately records 檯→枱, illustrating an additional regional spelling. This is dictionary evidence, not a native s2hk execution result.",
+            "openCCRecordId": "HKVariants.txt:檯"
+          }
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "氳",
+      "taiwan": {
+        "targets": [
+          "氳"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "氲"
+        ],
+        "recordedLine": 36
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "氲",
+          "氳"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "氲",
+          "traditional": "氳",
+          "verifiedRow": null,
+          "classification": "regional_variant",
+          "shownNoteFields": {
+            "explanation": "氲 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 氳 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+            "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 氲; Taiwan’s standard writes 氳.",
+            "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "污",
+      "taiwan": {
+        "targets": [
+          "汙"
+        ],
+        "recordedLine": 22
+      },
+      "hongKong": {
+        "targets": [
+          "污"
+        ],
+        "recordedLine": null
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "汙",
+          "污"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [],
+      "hasAssociation": false
+    },
+    {
+      "sourceGlyph": "泄",
+      "taiwan": {
+        "targets": [
+          "洩"
+        ],
+        "recordedLine": 23
+      },
+      "hongKong": {
+        "targets": [
+          "泄"
+        ],
+        "recordedLine": null
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "泄",
+          "洩"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [],
+      "hasAssociation": false
+    },
+    {
+      "sourceGlyph": "涗",
+      "taiwan": {
+        "targets": [
+          "涗"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "涚"
+        ],
+        "recordedLine": 37
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [],
+      "hasAssociation": false
+    },
+    {
+      "sourceGlyph": "溫",
+      "taiwan": {
+        "targets": [
+          "溫"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "温"
+        ],
+        "recordedLine": 38
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "温",
+          "溫"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "温",
+          "traditional": "溫",
+          "verifiedRow": null,
+          "classification": "regional_variant",
+          "shownNoteFields": {
+            "explanation": "温 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 溫 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+            "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 温; Taiwan’s standard writes 溫.",
+            "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "溼",
+      "taiwan": {
+        "targets": [
+          "溼"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "濕"
+        ],
+        "recordedLine": 39
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "濕"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "湿",
+          "traditional": "濕",
+          "verifiedRow": null,
+          "classification": "traditional",
+          "shownNoteFields": {
+            "explanation": "2013 Appendix 1 (row 2756) lists 濕 as the traditional form of 湿; OpenCC STCharacters also records alternate traditional form(s) 溼.",
+            "usageCaveat": "OpenCC records 溼 depending on compound or convention.",
+            "evidenceScope": "2013 Appendix 1 row 2756 and OpenCC 1.4.2 STCharacters verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "熅",
+      "taiwan": {
+        "targets": [
+          "熅"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "煴"
+        ],
+        "recordedLine": 44
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "煴",
+          "熅"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [],
+      "hasAssociation": false
+    },
+    {
+      "sourceGlyph": "牀",
+      "taiwan": {
+        "targets": [
+          "床"
+        ],
+        "recordedLine": 27
+      },
+      "hongKong": {
+        "targets": [
+          "牀"
+        ],
+        "recordedLine": null
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "床",
+          "牀"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [],
+      "hasAssociation": false
+    },
+    {
+      "sourceGlyph": "痹",
+      "taiwan": {
+        "targets": [
+          "痺"
+        ],
+        "recordedLine": 28
+      },
+      "hongKong": {
+        "targets": [
+          "痹"
+        ],
+        "recordedLine": null
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "痹",
+          "痺"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [],
+      "hasAssociation": false
+    },
+    {
+      "sourceGlyph": "着",
+      "taiwan": {
+        "targets": [
+          "著"
+        ],
+        "recordedLine": 31
+      },
+      "hongKong": {
+        "targets": [
+          "着"
+        ],
+        "recordedLine": null
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "着",
+          "著"
+        ],
+        "components": [
+          "著"
+        ],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "着",
+          "traditional": "著",
+          "verifiedRow": null,
+          "classification": "context_dependent_not_error",
+          "shownNoteFields": {
+            "explanation": "着 and 著 are both standard characters in the 2013 mainland 8,105-character table with different uses: 着 (zhe, zháo, zhuó, zhāo) and 著 (zhù, “to write; outstanding”). Taiwan’s standard writes 著 for both (OpenCC TWVariants 着 → 著); OpenCC HKVariants records no such merge for Hong Kong.",
+            "example": "看着 → 看著 (Taiwan); 著名 → 著名",
+            "usageCaveat": "Not a one-to-one pair: 著 replaces 着 only under Taiwan’s convention, and 著 zhù is never written 着.",
+            "evidenceScope": "2013 8,105 table (both forms listed, absent from Appendix 1) and OpenCC 1.4.2 STCharacters/TWVariants/HKVariants verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "睾",
+      "taiwan": {
+        "targets": [
+          "睪"
+        ],
+        "recordedLine": 32
+      },
+      "hongKong": {
+        "targets": [
+          "睾"
+        ],
+        "recordedLine": null
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "睪",
+          "睾"
+        ],
+        "components": [
+          "睪"
+        ],
+        "radicals": []
+      },
+      "associatedPairs": [],
+      "hasAssociation": false
+    },
+    {
+      "sourceGlyph": "稅",
+      "taiwan": {
+        "targets": [
+          "稅"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "税"
+        ],
+        "recordedLine": 49
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "稅",
+          "税"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "税",
+          "traditional": "稅",
+          "verifiedRow": null,
+          "classification": "regional_variant",
+          "shownNoteFields": {
+            "explanation": "税 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 稅 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+            "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 税; Taiwan’s standard writes 稅.",
+            "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "糉",
+      "taiwan": {
+        "targets": [
+          "粽"
+        ],
+        "recordedLine": 35
+      },
+      "hongKong": {
+        "targets": [
+          "粽",
+          "糉",
+          "糭"
+        ],
+        "recordedLine": 51
+      },
+      "difference": "alternatives_only",
+      "multipleCandidates": true,
+      "catalogueForms": {
+        "characters": [
+          "粽",
+          "糉"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [],
+      "hasAssociation": false
+    },
+    {
+      "sourceGlyph": "線",
+      "taiwan": {
+        "targets": [
+          "線"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "線",
+          "綫"
+        ],
+        "recordedLine": 52
+      },
+      "difference": "alternatives_only",
+      "multipleCandidates": true,
+      "catalogueForms": {
+        "characters": [
+          "綫",
+          "線"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "线",
+          "traditional": "線",
+          "verifiedRow": null,
+          "classification": "orthographic_variant",
+          "shownNoteFields": {
+            "explanation": "2013 Appendix 1 (row 1336) places 線 in the orthographic-variant column [...] for 线 (traditional column: 綫). OpenCC STCharacters maps 线 → 線.",
+            "usageCaveat": "Classified as an orthographic variant in the 2013 mainland standard; may be the standard traditional glyph in Taiwan/Hong Kong.",
+            "evidenceScope": "2013 Appendix 1 row 1336 and OpenCC 1.4.2 STCharacters verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "縕",
+      "taiwan": {
+        "targets": [
+          "縕"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "緼"
+        ],
+        "recordedLine": 53
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "緼",
+          "縕"
+        ],
+        "components": [
+          "縕"
+        ],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "缊",
+          "traditional": "縕",
+          "verifiedRow": null,
+          "classification": "regional_variant",
+          "shownNoteFields": {
+            "explanation": "縕 and 緼 are two shapes of the same traditional character. Taiwan writes 縕; Hong Kong writes 緼, which is also the traditional form in mainland China’s official character list (2013).",
+            "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+            "evidenceScope": "2013 Appendix 1 row 7458 and OpenCC 1.4.2 STCharacters verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "繮",
+      "taiwan": {
+        "targets": [
+          "韁"
+        ],
+        "recordedLine": 36
+      },
+      "hongKong": {
+        "targets": [
+          "繮"
+        ],
+        "recordedLine": null
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "繮",
+          "韁"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "缰",
+          "traditional": "韁",
+          "verifiedRow": null,
+          "classification": "orthographic_variant",
+          "shownNoteFields": {
+            "explanation": "2013 Appendix 1 (row 3386) places 韁 in the orthographic-variant column [...] for 缰 (traditional column: 繮).",
+            "usageCaveat": "Classified as an orthographic variant in the 2013 mainland standard; may be the standard traditional glyph in Taiwan/Hong Kong.",
+            "evidenceScope": "2013 Appendix 1 row 3386 and OpenCC 1.4.2 STCharacters verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "纔",
+      "taiwan": {
+        "targets": [
+          "才"
+        ],
+        "recordedLine": 37
+      },
+      "hongKong": {
+        "targets": [
+          "才",
+          "纔"
+        ],
+        "recordedLine": 54
+      },
+      "difference": "alternatives_only",
+      "multipleCandidates": true,
+      "catalogueForms": {
+        "characters": [
+          "才",
+          "纔"
+        ],
+        "components": [
+          "才"
+        ],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "才",
+          "traditional": "纔",
+          "verifiedRow": null,
+          "classification": "context_dependent_not_error",
+          "shownNoteFields": {
+            "explanation": "纔 is a differentiated traditional form for the adverb meaning just/only/recently; 才 meaning talent or ability remains 才.",
+            "example": "天才 → 天才; 刚才 → 剛纔 (differentiated spelling)",
+            "usageCaveat": "Traditional practice can also use 才 in adverbial contexts.",
+            "unchangedSense": "talent/ability",
+            "evidenceScope": "Targeted review of individual relationships against 2013 通用规范汉字表 Appendix 1; not a comprehensive audit of every Unihan pair."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "羣",
+      "taiwan": {
+        "targets": [
+          "群"
+        ],
+        "recordedLine": 38
+      },
+      "hongKong": {
+        "targets": [
+          "羣"
+        ],
+        "recordedLine": null
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "羣",
+          "群"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [],
+      "hasAssociation": false
+    },
+    {
+      "sourceGlyph": "脫",
+      "taiwan": {
+        "targets": [
+          "脫"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "脱"
+        ],
+        "recordedLine": 56
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "脫",
+          "脱"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "脱",
+          "traditional": "脫",
+          "verifiedRow": null,
+          "classification": "regional_variant",
+          "shownNoteFields": {
+            "explanation": "脱 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 脫 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+            "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 脱; Taiwan’s standard writes 脫.",
+            "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "膃",
+      "taiwan": {
+        "targets": [
+          "膃"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "腽"
+        ],
+        "recordedLine": 57
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "腽",
+          "膃"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "腽",
+          "traditional": "膃",
+          "verifiedRow": null,
+          "classification": "regional_variant",
+          "shownNoteFields": {
+            "explanation": "腽 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 膃 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+            "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 腽; Taiwan’s standard writes 膃.",
+            "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "臥",
+      "taiwan": {
+        "targets": [
+          "臥"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "卧"
+        ],
+        "recordedLine": 58
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "卧",
+          "臥"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [],
+      "hasAssociation": false
+    },
+    {
+      "sourceGlyph": "臺",
+      "taiwan": {
+        "targets": [
+          "臺"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "台"
+        ],
+        "recordedLine": 59
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "台",
+          "臺"
+        ],
+        "components": [
+          "台",
+          "臺"
+        ],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "台",
+          "traditional": "檯",
+          "verifiedRow": null,
+          "classification": "context_dependent_not_error",
+          "shownNoteFields": {
+            "explanation": "table/counter context",
+            "example": "柜台 → 櫃檯; 台风 → 颱風",
+            "evidenceScope": "All examples in this note were individually reviewed against cited pinned OpenCC phrase records or identified supplementary sources. This does not establish unconditional character conversion, all regional spelling choices or full mainland-2013 certification."
+          },
+          "metadataOnlyRegionalCaveat": {
+            "note": "The source supports 櫃檯. HKVariants separately records 檯→枱, illustrating an additional regional spelling. This is dictionary evidence, not a native s2hk execution result.",
+            "openCCRecordId": "HKVariants.txt:檯"
+          }
+        },
+        {
+          "simplified": "台",
+          "traditional": "臺",
+          "verifiedRow": null,
+          "classification": "context_dependent_not_error",
+          "shownNoteFields": {
+            "explanation": "platform/terrace context",
+            "example": "台湾 → 臺灣; 台风 → 颱風",
+            "evidenceScope": "All examples in this note were individually reviewed against cited pinned OpenCC phrase records or identified supplementary sources. This does not establish unconditional character conversion, all regional spelling choices or full mainland-2013 certification."
+          },
+          "metadataOnlyRegionalCaveat": {
+            "note": "The source supports 臺灣. HKVariants separately records 臺→台. Do not infer that every traditional region must replace 台 in the same way.",
+            "openCCRecordId": "HKVariants.txt:臺"
+          }
+        },
+        {
+          "simplified": "台",
+          "traditional": "颱",
+          "verifiedRow": null,
+          "classification": "context_dependent_not_error",
+          "shownNoteFields": {
+            "explanation": "typhoon only",
+            "example": "台风 → 颱風; 台湾 → 臺灣",
+            "evidenceScope": "All examples in this note were individually reviewed against cited pinned OpenCC phrase records or identified supplementary sources. This does not establish unconditional character conversion, all regional spelling choices or full mainland-2013 certification."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "菸",
+      "taiwan": {
+        "targets": [
+          "菸"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "煙",
+          "菸"
+        ],
+        "recordedLine": 60
+      },
+      "difference": "first_target",
+      "multipleCandidates": true,
+      "catalogueForms": {
+        "characters": [
+          "煙",
+          "菸"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "烟",
+          "traditional": "煙",
+          "verifiedRow": null,
+          "classification": "orthographic_variant",
+          "shownNoteFields": {
+            "explanation": "2013 Appendix 1 (row 2062) places 煙 in the orthographic-variant column [...] for 烟 (traditional column: none). OpenCC STCharacters maps 烟 → 煙, 菸.",
+            "usageCaveat": "Classified as an orthographic variant in the 2013 mainland standard; may be the standard traditional glyph in Taiwan/Hong Kong.",
+            "evidenceScope": "2013 Appendix 1 row 2062 and OpenCC 1.4.2 STCharacters verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "蒕",
+      "taiwan": {
+        "targets": [
+          "蒕"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "蒀"
+        ],
+        "recordedLine": 61
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [],
+      "hasAssociation": false
+    },
+    {
+      "sourceGlyph": "蔘",
+      "taiwan": {
+        "targets": [
+          "參"
+        ],
+        "recordedLine": 40
+      },
+      "hongKong": {
+        "targets": [
+          "蔘"
+        ],
+        "recordedLine": null
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "參"
+        ],
+        "components": [
+          "參"
+        ],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "参",
+          "traditional": "參",
+          "verifiedRow": null,
+          "classification": "context_dependent_not_error",
+          "shownNoteFields": {
+            "explanation": "2013 Appendix 1 (row 1334) lists (參), while OpenCC records context-sensitive usage: 参 maps to 蔘 in ginseng compounds (such as 人参 → 人蔘).",
+            "example": "人参 → 人蔘; 参加 → 參加",
+            "usageCaveat": "Convert only in the applicable word or sense.",
+            "evidenceScope": "2013 Appendix 1 row 1334 and OpenCC 1.4.2 STCharacters/STPhrases verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "蔥",
+      "taiwan": {
+        "targets": [
+          "蔥"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "葱"
+        ],
+        "recordedLine": 62
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "葱",
+          "蔥"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "葱",
+          "traditional": "蔥",
+          "verifiedRow": null,
+          "classification": "orthographic_variant",
+          "shownNoteFields": {
+            "explanation": "2013 Appendix 1 (row 2554) places 蔥 in the orthographic-variant column [...] for 葱 (traditional column: none). OpenCC STCharacters maps 葱 → 蔥.",
+            "usageCaveat": "Classified as an orthographic variant in the 2013 mainland standard; may be the standard traditional glyph in Taiwan/Hong Kong.",
+            "evidenceScope": "2013 Appendix 1 row 2554 and OpenCC 1.4.2 STCharacters verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "蘊",
+      "taiwan": {
+        "targets": [
+          "蘊"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "藴"
+        ],
+        "recordedLine": 64
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "藴",
+          "蘊"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "蕴",
+          "traditional": "蘊",
+          "verifiedRow": null,
+          "classification": "regional_variant",
+          "shownNoteFields": {
+            "explanation": "蘊 and 藴 are two shapes of the same traditional character. Taiwan writes 蘊; Hong Kong writes 藴, which is also the traditional form in mainland China’s official character list (2013).",
+            "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+            "evidenceScope": "2013 Appendix 1 row 3212 and OpenCC 1.4.2 STCharacters verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "蛻",
+      "taiwan": {
+        "targets": [
+          "蛻"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "蜕"
+        ],
+        "recordedLine": 65
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "蛻",
+          "蜕"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "蜕",
+          "traditional": "蛻",
+          "verifiedRow": null,
+          "classification": "regional_variant",
+          "shownNoteFields": {
+            "explanation": "蜕 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 蛻 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+            "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 蜕; Taiwan’s standard writes 蛻.",
+            "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "衛",
+      "taiwan": {
+        "targets": [
+          "衛"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "衞"
+        ],
+        "recordedLine": 67
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "衛",
+          "衞"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "卫",
+          "traditional": "衛",
+          "verifiedRow": null,
+          "classification": "traditional",
+          "shownNoteFields": {
+            "explanation": "2013 Appendix 1 (row 0065) and OpenCC STCharacters pair 卫 → 衛 1-to-1, with regional glyph preference noted (Hong Kong variant: 衞).",
+            "usageCaveat": "Regional traditional preference may differ (Hong Kong variant: 衞).",
+            "evidenceScope": "2013 Appendix 1 row 0065 and OpenCC 1.4.2 STCharacters/TWVariants/HKVariants verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "裏",
+      "taiwan": {
+        "targets": [
+          "裡"
+        ],
+        "recordedLine": 43
+      },
+      "hongKong": {
+        "targets": [
+          "裏"
+        ],
+        "recordedLine": null
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "裏",
+          "裡"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "里",
+          "traditional": "裏",
+          "verifiedRow": null,
+          "classification": "context_dependent_not_error",
+          "shownNoteFields": {
+            "explanation": "For inner/inside senses, the 2013 mainland appendix lists 裏 in the traditional-character column; 里 remains unchanged for distance unit and some names.",
+            "example": "里面 → 裏面; 公里 → 公里",
+            "evidenceScope": "Targeted review of individual relationships against 2013 通用规范汉字表 Appendix 1; not a comprehensive audit of every Unihan pair."
+          },
+          "metadataOnlyRegionalCaveat": null
+        },
+        {
+          "simplified": "里",
+          "traditional": "裡",
+          "verifiedRow": null,
+          "classification": "orthographic_variant",
+          "shownNoteFields": {
+            "explanation": "For inner/inside senses, the 2013 mainland appendix lists 裡 in the orthographic-variant column, not the traditional-character column. It is also widely used in regional traditional writing.",
+            "example": "里面 → 裡面; 公里 → 公里",
+            "usageCaveat": "Classification follows the 2013 mainland standard; regional orthographic conventions can treat 裡 as the normal written form.",
+            "evidenceScope": "Targeted review of individual relationships against 2013 通用规范汉字表 Appendix 1; not a comprehensive audit of every Unihan pair."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "覈",
+      "taiwan": {
+        "targets": [
+          "核"
+        ],
+        "recordedLine": 44
+      },
+      "hongKong": {
+        "targets": [
+          "核",
+          "覈"
+        ],
+        "recordedLine": 68
+      },
+      "difference": "alternatives_only",
+      "multipleCandidates": true,
+      "catalogueForms": {
+        "characters": [
+          "核",
+          "覈"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [],
+      "hasAssociation": false
+    },
+    {
+      "sourceGlyph": "說",
+      "taiwan": {
+        "targets": [
+          "說"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "説"
+        ],
+        "recordedLine": 69
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "說",
+          "説"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "说",
+          "traditional": "說",
+          "verifiedRow": null,
+          "classification": "regional_variant",
+          "shownNoteFields": {
+            "explanation": "說 and 説 are two shapes of the same traditional character. Taiwan writes 說; Hong Kong writes 説, which is also the traditional form in mainland China’s official character list (2013).",
+            "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+            "evidenceScope": "2013 Appendix 1 row 1717 and OpenCC 1.4.2 STCharacters verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "轀",
+      "taiwan": {
+        "targets": [
+          "轀"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "輼"
+        ],
+        "recordedLine": 71
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "轀"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "辒",
+          "traditional": "轀",
+          "verifiedRow": null,
+          "classification": "regional_variant",
+          "shownNoteFields": {
+            "explanation": "轀 and 輼 are two shapes of the same traditional character. Taiwan writes 轀; Hong Kong writes 輼, which is also the traditional form in mainland China’s official character list (2013).",
+            "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+            "evidenceScope": "2013 Appendix 1 row 7511 and OpenCC 1.4.2 STCharacters verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "醞",
+      "taiwan": {
+        "targets": [
+          "醞"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "醖"
+        ],
+        "recordedLine": 72
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "醞"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "酝",
+          "traditional": "醞",
+          "verifiedRow": null,
+          "classification": "regional_variant",
+          "shownNoteFields": {
+            "explanation": "醞 and 醖 are two shapes of the same traditional character. Taiwan writes 醞; Hong Kong writes 醖, which is also the traditional form in mainland China’s official character list (2013).",
+            "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+            "evidenceScope": "2013 Appendix 1 row 2236 and OpenCC 1.4.2 STCharacters verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "鉤",
+      "taiwan": {
+        "targets": [
+          "鉤"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "鈎"
+        ],
+        "recordedLine": 74
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "鈎",
+          "鉤"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "钩",
+          "traditional": "鈎",
+          "verifiedRow": null,
+          "classification": "traditional",
+          "shownNoteFields": {
+            "explanation": "The form printed in the mainland 2013 traditional-character column for 钩 (“hook”).",
+            "evidenceScope": "2013 appendix row directly checked for classification; lexical equivalence is not a context-free replacement."
+          },
+          "metadataOnlyRegionalCaveat": null
+        },
+        {
+          "simplified": "钩",
+          "traditional": "鉤",
+          "verifiedRow": null,
+          "classification": "orthographic_variant",
+          "shownNoteFields": {
+            "explanation": "Common traditional regional hook glyph; the 2013 mainland appendix places 鉤 in the orthographic-variant column.",
+            "evidenceScope": "2013 appendix row directly checked for classification; lexical equivalence is not a context-free replacement."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "銳",
+      "taiwan": {
+        "targets": [
+          "銳"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "鋭"
+        ],
+        "recordedLine": 75
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "銳"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "锐",
+          "traditional": "銳",
+          "verifiedRow": null,
+          "classification": "regional_variant",
+          "shownNoteFields": {
+            "explanation": "銳 and 鋭 are two shapes of the same traditional character. Taiwan writes 銳; Hong Kong writes 鋭, which is also the traditional form in mainland China’s official character list (2013).",
+            "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+            "evidenceScope": "2013 Appendix 1 row 2666 and OpenCC 1.4.2 STCharacters verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "閱",
+      "taiwan": {
+        "targets": [
+          "閱"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "閲"
+        ],
+        "recordedLine": 77
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "閱"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "阅",
+          "traditional": "閱",
+          "verifiedRow": null,
+          "classification": "regional_variant",
+          "shownNoteFields": {
+            "explanation": "閱 and 閲 are two shapes of the same traditional character. Taiwan writes 閱; Hong Kong writes 閲, which is also the traditional form in mainland China’s official character list (2013).",
+            "usageCaveat": "A difference in written shape only, not in reading or meaning.",
+            "evidenceScope": "2013 Appendix 1 row 2048 and OpenCC 1.4.2 STCharacters verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "鮎",
+      "taiwan": {
+        "targets": [
+          "鯰"
+        ],
+        "recordedLine": 48
+      },
+      "hongKong": {
+        "targets": [
+          "鮎"
+        ],
+        "recordedLine": null
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "鮎",
+          "鯰"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "鲶",
+          "traditional": "鯰",
+          "verifiedRow": null,
+          "classification": "regional_variant",
+          "shownNoteFields": {
+            "explanation": "鲶 is outside the 2013 mainland 8,105-character table; OpenCC STCharacters maps 鲶 → 鯰.",
+            "usageCaveat": "Outside the 2013 mainland 8,105-character table; verify domain or regional usage.",
+            "evidenceScope": "2013 8,105 table absence and OpenCC 1.4.2 STCharacters verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "鰮",
+      "taiwan": {
+        "targets": [
+          "鰮"
+        ],
+        "recordedLine": null
+      },
+      "hongKong": {
+        "targets": [
+          "鰛"
+        ],
+        "recordedLine": 78
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [],
+      "hasAssociation": false
+    },
+    {
+      "sourceGlyph": "麪",
+      "taiwan": {
+        "targets": [
+          "麵"
+        ],
+        "recordedLine": 49
+      },
+      "hongKong": {
+        "targets": [
+          "麪"
+        ],
+        "recordedLine": null
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "麪",
+          "麵"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "面",
+          "traditional": "麵",
+          "verifiedRow": null,
+          "classification": "context_dependent_not_error",
+          "shownNoteFields": {
+            "explanation": "The traditional noodle/flour form is 麵 in Taiwan standard writing (e.g. 麵條); the face/surface sense remains 面. 麪條 is a variant form seen in OpenCC's basic conversion.",
+            "example": "面条 → 麵條 (Taiwan writing uses 麵; 麪條 is a variant form seen in OpenCC's basic conversion); 面子 → 面子",
+            "usageCaveat": "Specify the regional orthography rather than attributing 麵條 directly to the OpenCC base STPhrases record.",
+            "evidenceScope": "All examples in this note were individually reviewed against cited pinned OpenCC phrase records or identified supplementary sources. This does not establish unconditional character conversion, all regional spelling choices or full mainland-2013 certification."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "麼",
+      "taiwan": {
+        "targets": [
+          "麼",
+          "么"
+        ],
+        "recordedLine": 54
+      },
+      "hongKong": {
+        "targets": [
+          "麼"
+        ],
+        "recordedLine": null
+      },
+      "difference": "alternatives_only",
+      "multipleCandidates": true,
+      "catalogueForms": {
+        "characters": [
+          "么",
+          "麼"
+        ],
+        "components": [
+          "么"
+        ],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "么",
+          "traditional": "麼",
+          "verifiedRow": null,
+          "classification": "regional_variant",
+          "shownNoteFields": {
+            "explanation": "麼 is an established regional traditional spelling for the me particle, especially in Taiwan/Hong Kong conventions. It is not the traditional-character glyph printed in the 2013 mainland appendix, which uses 麽.",
+            "example": "什么 → 什麼 (regional traditional spelling)",
+            "usageCaveat": "Retained from Unihan; not listed as the traditional glyph for 么 in the 2013 mainland appendix.",
+            "evidenceScope": "All examples in this note were individually reviewed against cited pinned OpenCC phrase records or identified supplementary sources. This does not establish unconditional character conversion, all regional spelling choices or full mainland-2013 certification."
+          },
+          "metadataOnlyRegionalCaveat": null
+        },
+        {
+          "simplified": "么",
+          "traditional": "麽",
+          "verifiedRow": null,
+          "classification": "context_dependent_not_error",
+          "shownNoteFields": {
+            "explanation": "The mainland 2013 appendix lists 麽 as the traditional counterpart for 么 in the me particle sense.",
+            "example": "什么 → 什麽",
+            "usageCaveat": "Not an unconditional replacement for 么 with other readings.",
+            "unchangedSense": "Independent use of 么 is not an instruction to replace every occurrence.",
+            "evidenceScope": "Targeted review of individual relationships against 2013 通用规范汉字表 Appendix 1; not a comprehensive audit of every Unihan pair."
+          },
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    },
+    {
+      "sourceGlyph": "齶",
+      "taiwan": {
+        "targets": [
+          "顎"
+        ],
+        "recordedLine": 55
+      },
+      "hongKong": {
+        "targets": [
+          "齶"
+        ],
+        "recordedLine": null
+      },
+      "difference": "first_target",
+      "multipleCandidates": false,
+      "catalogueForms": {
+        "characters": [
+          "顎",
+          "齶"
+        ],
+        "components": [],
+        "radicals": []
+      },
+      "associatedPairs": [
+        {
+          "simplified": "腭",
+          "traditional": "齶",
+          "verifiedRow": null,
+          "classification": "orthographic_variant",
+          "shownNoteFields": {
+            "explanation": "2013 Appendix 1 (row 5520) places 齶 in the orthographic-variant column [...] for 腭 (traditional column: none). OpenCC STCharacters maps 腭 → 齶.",
+            "usageCaveat": "Classified as an orthographic variant in the 2013 mainland standard; may be the standard traditional glyph in Taiwan/Hong Kong.",
+            "evidenceScope": "2013 Appendix 1 row 5520 and OpenCC 1.4.2 STCharacters verified."
+          },
+          "metadataOnlyRegionalCaveat": null
+        },
+        {
+          "simplified": "颚",
+          "traditional": "顎",
+          "verifiedRow": "5931",
+          "classification": null,
+          "shownNoteFields": {},
+          "metadataOnlyRegionalCaveat": null
+        }
+      ],
+      "hasAssociation": true
+    }
+  ]
+}
