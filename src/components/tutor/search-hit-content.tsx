@@ -15,7 +15,7 @@ import { CharacterMeaningsBadge, GlyphReadingSpeaker, MoreReadingsBadge, MultiRe
 function WordHitSpeaker({ word }: { word: Word }) {
   const { items } = useWorkspace();
   const audio = word.audio ?? items.find(item => item.id === word.id)?.audio ?? null;
-  return <ExamplePronunciation request={!audio && Array.from(word.hanzi).length === 1 ? characterAudioRequest(word.hanzi, word.pinyin) : { text: word.hanzi, reading: word.pinyin, audio }} label={word.hanzi}/>;
+  return <ExamplePronunciation request={{ ...characterAudioRequest(word.hanzi, word.pinyin), audio: audio ?? null }} label={word.hanzi}/>;
 }
 
 /** Shared result contents for Start and global search. Script is copied from

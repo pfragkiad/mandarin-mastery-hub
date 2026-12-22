@@ -554,7 +554,7 @@ function HintCard({ glyph, word, radicals, currentReading, currentMeaning, onClo
           <div className="lesson-hint-word-body">
             {word.pinyin && <span className="lesson-hint-word-pronunciation lesson-hint-translation-reading"><span className="pinyin">{word.pinyin}</span>{wordAudio(word)}</span>}
             <span className="lesson-hint-primary-meaning"><MeaningText text={withoutRepeatedMeaningReading(hintWordLead(word).lead, word.pinyin)} qualifierPills="senses"/></span>
-            {hintWordLead(word).more > 0 && <span className="lesson-hint-meaning-counts"><WordMeaningsBadge hanzi={word.hanzi} pinyin={word.pinyin} meaning={word.meaning} more={hintWordLead(word).more} speaker={<ExamplePronunciation request={{ text: word.hanzi, reading: word.pinyin, audio: word.audio ?? null }} label={word.hanzi}/>}/></span>}
+            {hintWordLead(word).more > 0 && <span className="lesson-hint-meaning-counts"><WordMeaningsBadge hanzi={word.hanzi} pinyin={word.pinyin} meaning={word.meaning} more={hintWordLead(word).more} speaker={<ExamplePronunciation request={{ ...characterAudioRequest(word.hanzi, word.pinyin), audio: word.audio ?? null }} label={word.hanzi}/>}/></span>}
           </div>
         </div>
         <DetailExampleReference className={`lesson-hint-word lesson-hint-role${wordIsCurrent(word) ? ' is-current' : ''}`}>

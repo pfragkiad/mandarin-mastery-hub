@@ -206,7 +206,7 @@ export function LessonSpeaker({ hanzi, pinyin }: { hanzi: string; pinyin: string
   if (!pinyin || !HAN_TEST.test(hanzi.replace(/[，。？！、\s]/gu, ''))) return null;
   // Same rule as LessonWord: the matched card's recording plays only under the card's own
   // reading; a different lesson reading falls back to speech for the lesson's pinyin.
-  const request: AudioRequest = target?.kind === 'word' ? { text: hanzi, reading: pinyin, audio: sameReading(target.reading, pinyin) ? target.audio ?? null : null }
+  const request: AudioRequest = target?.kind === 'word' ? { ...characterAudioRequest(hanzi, pinyin), audio: sameReading(target.reading, pinyin) ? target.audio ?? null : null }
     : Array.from(hanzi).length === 1 ? characterAudioRequest(hanzi, pinyin) : { text: hanzi, reading: pinyin, audio: null };
   return <ExamplePronunciation request={request} label={hanzi}/>;
 }
@@ -268,7 +268,7 @@ export function LessonWord({ hanzi, pinyin, meaning, record, tile = false, inkCl
   // A recording is borrowed only from a record read exactly as the lesson reads it, whether the
   // record was passed in or found by exact headword (谢谢你 never plays another reading's audio).
   const linkedReading = record ? record.pinyin : target?.kind === 'word' ? target.reading : undefined;
-  const request: AudioRequest = target?.kind === 'word' ? { text: hanzi, reading: pinyin, audio: sameReading(linkedReading, pinyin) ? target.audio ?? null : null }
+  const request: AudioRequest = target?.kind === 'word' ? { ...characterAudioRequest(hanzi, pinyin), audio: sameReading(linkedReading, pinyin) ? target.audio ?? null : null }
     : Array.from(hanzi).length === 1 ? characterAudioRequest(hanzi, pinyin) : { text: hanzi, reading: pinyin, audio: null };
   const head = segmented
     ? <span className={`lesson-hanzi lesson-word-segments${target ? ' is-recorded' : ''}`} lang="zh-CN">{pair.hanziBody}</span>
