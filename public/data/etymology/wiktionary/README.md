@@ -25,9 +25,16 @@ to this archive snapshot's original line, not a guessed modern sense/reading.
 `textScope=glyph-origin-only` means recorded glyph-template expansions account
 for the complete text apart from whitespace/punctuation. Otherwise the value is
 `origin-section-with-additional-context`: retain the entire narrative and make
-its broader source scope explicit. Do not silently call word/dialect origins
-Mandarin glyph origins. No source reconstruction or template argument becomes
-catalogue pinyin, a linked lexical component identity, IDS or stroke geometry.
+its broader source scope explicit. A third scope,
+`chinese-etymology-without-glyph-template`, admits cleaned non-`GLYPH_TEMPLATES`
+Chinese (`zh`) `pos=character` entries **only** when a `Characters` entry has
+no other etymologies at all (no Howell, Shuowen, templated Wiktionary, inherited
+Traditional counterpart, or related-form entry) and renders non-empty text
+under `wiktionaryDisplayText`; the UI marks these with an asterisk (`*`) and
+lists the recorded Wiktionary template(s) or plain Chinese prose. Do not silently
+call word/dialect origins Mandarin glyph origins. No source reconstruction or
+template argument becomes catalogue pinyin, a linked lexical component identity,
+IDS or stroke geometry.
 
 Use the common exact-identity gates described in the handoff. Only Characters
 with `exact-headword` may expose their `entryIds`; component/radical targets are

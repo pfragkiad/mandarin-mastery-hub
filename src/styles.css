@@ -5913,6 +5913,8 @@ html:root .etymology-section .etymology-text { font-size: 15px; }
 html:root .etymology-section .etymology-classical { font-size: 21px; }
 html:root .etymology-section .etymology-level-pill { font-size: 11px; letter-spacing: .5px; }
 html:root .etymology-section .etymology-advanced-note { font-size: 13px; }
+.etymology-section .etymology-fallback-asterisk { color: var(--muted-foreground); margin-left: 1px; font-weight: 600; }
+.etymology-section .etymology-fallback-note { margin: 2px 0 0; line-height: 1.5; color: var(--muted-foreground); font-size: 13px; }
 /* Wiktionary borrows Shuowen's large exact-character hint targets and Howell's
    compound/path layout. Reconstructions retain exact source text, with Advanced ink. */
 .wiktionary-text { display: grid; gap: 8px; min-width: 0; }

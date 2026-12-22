@@ -1,7 +1,10 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { ShuowenSection } from "./etymology-section";
+import { WiktionaryGlyphNotes } from "./glyph-notes";
+import { WorkspaceProvider } from "./workspace";
 import type { EtymologyEntry } from "@/lib/etymology";
+import type { GlyphNotesView } from "@/lib/glyph-notes";
 
 const entry: EtymologyEntry = {
   id: "shuowen:941",
@@ -179,5 +182,75 @@ describe("Shuowen source and English disclosure", () => {
     // No editorial reading on this entry, so the Advanced intro never points to one.
     fireEvent.click(screen.getByRole("button", { name: /Original Classical Chinese/ }));
     expect(screen.queryByText(/separate editorial reading/)).toBeNull();
+  });
+});
+
+describe("Wiktionary fallback asterisk note", () => {
+  beforeEach(() => {
+    const values = new Map<string, string>();
+    vi.stubGlobal("localStorage", {
+      getItem: (key: string) => values.get(key) ?? null,
+      setItem: (key: string, value: string) => values.set(key, value),
+    });
+  });
+  afterEach(() => { cleanup(); vi.unstubAllGlobals(); });
+  const baseEntry = {
+    id: "wiktionary:zh:505a:line-1",
+    sourceId: "wiktionary" as const,
+    headword: "做",
+    contentKind: "glyph-origin-explanation" as const,
+    language: "en" as const,
+    text: "Originally a vulgar variant of 作.",
+    textSha256: "a".repeat(64),
+    sourceLanguage: "zh" as const,
+    sourcePos: "character" as const,
+    etymologyNumber: null,
+    reviewStatus: "unreviewed-source-material" as const,
+    historicalRoleVerified: false as const,
+    sourceUrl: "https://en.wiktionary.org/wiki/%E5%81%9A#Chinese",
+    historyUrl: "https://en.wiktionary.org/wiki/%E5%81%9A?action=history",
+    sourceRecord: { file: "test", sha256: "b".repeat(64), revision: "sha256:" + "c".repeat(64), locator: { rawLineSha256: "d".repeat(64) } },
+  };
+  const makeView = (entries: GlyphNotesView["entries"], glyph = "做"): GlyphNotesView => ({
+    glyph,
+    status: "exact-headword",
+    entries,
+    metadata: { source_id: "wiktionary", source_name: "Wiktionary", label: "Wiktionary", content_kind: "glyph-origin-explanation", intended_ui_section: "Etymology", version: "1.0.0", import_date: "2026-01-01", review_status: "unreviewed-source-material", license: "CC-BY-SA-4.0", license_url: "https://example.test", attribution: "Wiktionary", changes: "none", disclaimer: "none", license_notices: [] },
+  });
+
+  it("shows asterisk marker and template-named footnote only on fallback Chinese notes", () => {
+    const { container } = render(<WorkspaceProvider><WiktionaryGlyphNotes view={makeView([{
+      ...baseEntry,
+      textScope: "chinese-etymology-without-glyph-template",
+      etymologyTemplates: [{ name: "zh-l", args: {}, expansion: "作" }, { name: "ltc-l", args: {}, expansion: "作" }],
+      glyphOriginEvidence: [],
+    }])} /></WorkspaceProvider>);
+    expect(container.querySelector(".etymology-fallback-asterisk")).toHaveTextContent("*");
+    expect(container.querySelector(".etymology-fallback-note")).toHaveTextContent(
+      "* Fallback Wiktionary Chinese (zh) etymology note — shown because no other etymology or structured glyph-origin template is recorded (source templates: zh-l, ltc-l).",
+    );
+    fireEvent.click(screen.getByRole("button", { name: "About Wiktionary glyph origin" }));
+    expect(screen.getByText(/\* Fallback Wiktionary Chinese \(zh\) note — source templates: zh-l, ltc-l/)).toBeVisible();
+  });
+
+  it("formats zh-see target and plain prose fallback notes cleanly, and omits asterisk on templated glyph origins", () => {
+    const { container, rerender } = render(<WorkspaceProvider><WiktionaryGlyphNotes view={makeView([{
+      ...baseEntry,
+      headword: "炖",
+      text: "For pronunciation and definitions of 炖 – see 燉 (“to stew”).",
+      textScope: "chinese-etymology-without-glyph-template",
+      etymologyTemplates: [{ name: "zh-see", args: { "1": "燉" }, expansion: "For pronunciation and definitions of 炖 – see 燉." }],
+      glyphOriginEvidence: [],
+    }], "炖")} /></WorkspaceProvider>);
+    expect(container.querySelector(".etymology-fallback-note")).toHaveTextContent("source template: zh-see → 燉");
+
+    rerender(<WorkspaceProvider><WiktionaryGlyphNotes view={makeView([{
+      ...baseEntry,
+      textScope: "glyph-origin-only",
+      etymologyTemplates: [{ name: "Han compound", args: {}, expansion: "A + B" }],
+      glyphOriginEvidence: [{ name: "Han compound", args: {}, expansion: "A + B" }],
+    }])} /></WorkspaceProvider>);
+    expect(container.querySelector(".etymology-fallback-asterisk")).toBeNull();
+    expect(container.querySelector(".etymology-fallback-note")).toBeNull();
   });
 });

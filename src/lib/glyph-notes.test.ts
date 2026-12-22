@@ -62,6 +62,25 @@ describe('independent exact glyph notes', () => {
     const index = indexFor('wiktionary'); const raw = rawFor(index, '齉'); raw.entries[0].text += 'changed';
     expect(await glyphNotesView(index, { recordId: 'Characters:齉', glyph: '齉' }, raw)).toBeNull();
   });
+  it('resolves fallback Chinese etymology notes without glyphOriginEvidence (做)', async () => {
+    const index = indexFor('wiktionary'); const raw = rawFor(index, '做');
+    const view = await glyphNotesView(index, { recordId: 'Characters:做', glyph: '做' }, raw);
+    expect(view?.status).toBe('exact-headword');
+    expect(view?.entries).toHaveLength(1);
+    expect(view?.entries[0]).toMatchObject({ textScope: 'chinese-etymology-without-glyph-template', glyphOriginEvidence: [] });
+  });
+  it('rejects missing glyphOriginEvidence on primary scope and non-empty evidence on fallback scope', () => {
+    const index = indexFor('wiktionary');
+    const primary = structuredClone(rawFor(index, '齉'));
+    primary.entries[0].glyphOriginEvidence = [];
+    expect(() => glyphNotesIndexSchema.parse(index)).not.toThrow();
+    const wrongFallback = structuredClone(rawFor(index, '做'));
+    wrongFallback.entries[0].glyphOriginEvidence = [{ name: 'Han compound', expansion: 'x' }];
+    return Promise.all([
+      glyphNotesView(index, { recordId: 'Characters:齉', glyph: '齉' }, primary),
+      glyphNotesView(index, { recordId: 'Characters:做', glyph: '做' }, wrongFallback),
+    ]).then(([a, b]) => { expect(a).toBeNull(); expect(b).toBeNull(); });
+  });
   it('keeps type-only mnemonic entries without manufacturing a hint', async () => {
     const index = indexFor('makemeahanzi');
     const record = Object.values(index.records).find(r => r.status === 'exact-headword' && rawFor(index, r.glyph).entries.some((e: { text: string }) => e.text === ''))!;

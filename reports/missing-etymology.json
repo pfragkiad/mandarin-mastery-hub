@@ -2,29 +2,29 @@
   "schemaVersion": 1,
   "method": "All selectable Characters evaluated through shared libraryEntries, etymologyView, glyphNotesView, and inheritableCounterpart adapters. Wiktionary exact notes count independently; mnemonic coverage is not historical etymology. Simplified records inheriting notes from a Traditional counterpart are excluded from completelyMissing.",
   "bindings": {
-    "etymologyIndexSha256": "9d7f2be32b4a00289b5c911657f1cdd87ca465b16ddabd1d3fff3e66a653738f",
-    "wiktionaryIndexSha256": "724dedcbc2c5a307eff348e0a26aeb32f268cf561ddab1d75e7a1c5e7c6d70c5",
-    "mnemonicIndexSha256": "492faf912d9e81f94f9fafc2f117b5cf56f58e5530c8852579a1bb9e369ae2b2",
-    "charactersSha256": "7c9410c36a0619f9a9634ced9b1dee579f16153979f6669ee457f861a7606ffb"
+    "etymologyIndexSha256": "38f9bded982c9a554e8d8ad30c74cce0b97f2d8bc99e80cac23bd9ac455056b0",
+    "wiktionaryIndexSha256": "f4815ce40a5be36f7df80f91a5dd50ed538ebe457c19829bc939f0122b28ce12",
+    "mnemonicIndexSha256": "0356a6aa3b545f46f88c96dacf8607e072a30c7af0c6e7f29a269c4caa7ca1c6",
+    "charactersSha256": "f095c7caba168b23ecfb5f109bc58c553ca7215be85b0d22d0a1be16bc170e31"
   },
   "summary": {
-    "selectableCharacters": 10127,
-    "exactHeadword": 7641,
-    "wiktionaryExactHeadword": 5665,
+    "selectableCharacters": 12461,
+    "exactHeadword": 9910,
+    "wiktionaryExactHeadword": 7674,
     "mnemonicExactHeadword": 9015,
     "inheritedFromTraditional": 810,
-    "relatedLinksOnly": 355,
-    "completelyMissing": 1321,
+    "relatedLinksOnly": 367,
+    "completelyMissing": 1374,
     "completelyMissingByScript": {
-      "Simplified": 337,
-      "Common": 725,
-      "Traditional": 195,
-      "unclassified": 64
+      "Simplified": 340,
+      "Common": 654,
+      "Traditional": 261,
+      "unclassified": 119
     },
-    "completelyMissingInHskVocabulary": 79,
-    "completelyMissingInSubtlex": 552,
-    "completelyMissingInChipola": 232,
-    "completelyMissingInWritten": 863
+    "completelyMissingInHskVocabulary": 50,
+    "completelyMissingInSubtlex": 487,
+    "completelyMissingInChipola": 188,
+    "completelyMissingInWritten": 786
   },
   "relatedLinksOnly": [
     {
@@ -4251,7 +4251,7 @@
       "related": [
         {
           "glyph": "搵",
-          "recordId": null,
+          "recordId": "Characters:搵",
           "classification": "unihan_variant"
         }
       ]
@@ -4351,6 +4351,150 @@
           "classification": "unihan_variant"
         }
       ]
+    },
+    {
+      "id": "Characters:礆",
+      "glyph": "礆",
+      "script": "Traditional",
+      "related": [
+        {
+          "glyph": "鹼",
+          "recordId": "Characters:鹼",
+          "classification": "unihan_variant"
+        }
+      ]
+    },
+    {
+      "id": "Characters:郷",
+      "glyph": "郷",
+      "script": null,
+      "related": [
+        {
+          "glyph": "鄕",
+          "recordId": "Characters:鄕",
+          "classification": "unihan_variant"
+        }
+      ]
+    },
+    {
+      "id": "Characters:𠃓",
+      "glyph": "𠃓",
+      "script": "Simplified",
+      "related": [
+        {
+          "glyph": "昜",
+          "recordId": "Characters:昜",
+          "classification": "unihan_variant"
+        }
+      ]
+    },
+    {
+      "id": "Characters:𠬤",
+      "glyph": "𠬤",
+      "script": "Simplified",
+      "related": [
+        {
+          "glyph": "睪",
+          "recordId": "Characters:睪",
+          "classification": "unihan_variant"
+        }
+      ]
+    },
+    {
+      "id": "Characters:𪲎",
+      "glyph": "𪲎",
+      "script": "Simplified",
+      "related": [
+        {
+          "glyph": "櫅",
+          "recordId": "Characters:櫅",
+          "classification": "unihan_variant"
+        }
+      ]
+    },
+    {
+      "id": "Characters:𬹣",
+      "glyph": "𬹣",
+      "script": "Simplified",
+      "related": [
+        {
+          "glyph": "鼄",
+          "recordId": "Characters:鼄",
+          "classification": "unihan_variant"
+        }
+      ]
+    },
+    {
+      "id": "Characters:𰀡",
+      "glyph": "𰀡",
+      "script": "Simplified",
+      "related": [
+        {
+          "glyph": "臤",
+          "recordId": "Characters:臤",
+          "classification": "unihan_variant"
+        }
+      ]
+    },
+    {
+      "id": "Characters:挩",
+      "glyph": "挩",
+      "script": "Traditional",
+      "related": [
+        {
+          "glyph": "捝",
+          "recordId": "Characters:捝",
+          "classification": "unihan_variant"
+        }
+      ]
+    },
+    {
+      "id": "Characters:敚",
+      "glyph": "敚",
+      "script": "Simplified",
+      "related": [
+        {
+          "glyph": "敓",
+          "recordId": "Characters:敓",
+          "classification": "unihan_variant"
+        }
+      ]
+    },
+    {
+      "id": "Characters:涚",
+      "glyph": "涚",
+      "script": null,
+      "related": [
+        {
+          "glyph": "涗",
+          "recordId": "Characters:涗",
+          "classification": "unihan_variant"
+        }
+      ]
+    },
+    {
+      "id": "Characters:輼",
+      "glyph": "輼",
+      "script": "Traditional",
+      "related": [
+        {
+          "glyph": "轀",
+          "recordId": "Characters:轀",
+          "classification": "unihan_variant"
+        }
+      ]
+    },
+    {
+      "id": "Characters:醖",
+      "glyph": "醖",
+      "script": "Traditional",
+      "related": [
+        {
+          "glyph": "醞",
+          "recordId": "Characters:醞",
+          "classification": "unihan_variant"
+        }
+      ]
     }
   ],
   "completelyMissing": [
@@ -4364,39 +4508,6 @@
       "subtlexRank": 33,
       "chipolaRank": 123,
       "writtenRank": 91
-    },
-    {
-      "id": "Characters:吧",
-      "glyph": "吧",
-      "pinyin": "ba / bā / biā",
-      "meaning": "(modal particle indicating suggestion or surmise); ...right?; ...OK?; ...I presume.",
-      "script": "Common",
-      "hskLevel": 1,
-      "subtlexRank": 40,
-      "chipolaRank": 109,
-      "writtenRank": 470
-    },
-    {
-      "id": "Characters:做",
-      "glyph": "做",
-      "pinyin": "zuò",
-      "meaning": "work, make; act",
-      "script": "Common",
-      "hskLevel": 1,
-      "subtlexRank": 56,
-      "chipolaRank": 63,
-      "writtenRank": 246
-    },
-    {
-      "id": "Characters:哪",
-      "glyph": "哪",
-      "pinyin": "nǎ / na / né / něi / nuó",
-      "meaning": "how; which",
-      "script": "Common",
-      "hskLevel": 1,
-      "subtlexRank": 142,
-      "chipolaRank": 251,
-      "writtenRank": 652
     },
     {
       "id": "Characters:嘿",
@@ -4432,50 +4543,6 @@
       "writtenRank": 538
     },
     {
-      "id": "Characters:另",
-      "glyph": "另",
-      "pinyin": "lìng",
-      "meaning": "another, separate, other",
-      "script": "Common",
-      "hskLevel": 4,
-      "subtlexRank": 501,
-      "chipolaRank": 345,
-      "writtenRank": 489
-    },
-    {
-      "id": "Characters:傻",
-      "glyph": "傻",
-      "pinyin": "shǎ",
-      "meaning": "foolish, silly, stupid; an imbecile",
-      "script": "Common",
-      "hskLevel": 5,
-      "subtlexRank": 760,
-      "chipolaRank": 1406,
-      "writtenRank": 1989
-    },
-    {
-      "id": "Characters:咱",
-      "glyph": "咱",
-      "pinyin": "zán / zá",
-      "meaning": "I or me; we (including both the speaker and the person spoken to)",
-      "script": "Common",
-      "hskLevel": 3,
-      "subtlexRank": 800,
-      "chipolaRank": 298,
-      "writtenRank": 1265
-    },
-    {
-      "id": "Characters:卫",
-      "glyph": "卫",
-      "pinyin": "wèi",
-      "meaning": "guard, protect, defend",
-      "script": "Simplified",
-      "hskLevel": 3,
-      "subtlexRank": 802,
-      "chipolaRank": 1011,
-      "writtenRank": 669
-    },
-    {
       "id": "Characters:举",
       "glyph": "举",
       "pinyin": "jǔ",
@@ -4509,17 +4576,6 @@
       "writtenRank": 1483
     },
     {
-      "id": "Characters:啥",
-      "glyph": "啥",
-      "pinyin": "shá / shà",
-      "meaning": "what?",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 1060,
-      "chipolaRank": 568,
-      "writtenRank": 2082
-    },
-    {
       "id": "Characters:痴",
       "glyph": "痴",
       "pinyin": "chī",
@@ -4542,17 +4598,6 @@
       "writtenRank": 2421
     },
     {
-      "id": "Characters:沉",
-      "glyph": "沉",
-      "pinyin": "chén",
-      "meaning": "sink, submerge; addicted to",
-      "script": "Common",
-      "hskLevel": 5,
-      "subtlexRank": 1192,
-      "chipolaRank": 954,
-      "writtenRank": 747
-    },
-    {
       "id": "Characters:砸",
       "glyph": "砸",
       "pinyin": "zá",
@@ -4562,17 +4607,6 @@
       "subtlexRank": 1193,
       "chipolaRank": 1870,
       "writtenRank": 2456
-    },
-    {
-      "id": "Characters:垃",
-      "glyph": "垃",
-      "pinyin": "lā / lè",
-      "meaning": "garbage, refuse, waste",
-      "script": "Common",
-      "hskLevel": 4,
-      "subtlexRank": 1206,
-      "chipolaRank": 1530,
-      "writtenRank": 2628
     },
     {
       "id": "Characters:圾",
@@ -4597,28 +4631,6 @@
       "writtenRank": 1377
     },
     {
-      "id": "Characters:乖",
-      "glyph": "乖",
-      "pinyin": "guāi",
-      "meaning": "rebel; crafty, shrewd",
-      "script": "Common",
-      "hskLevel": 7,
-      "subtlexRank": 1387,
-      "chipolaRank": 2327,
-      "writtenRank": 2470
-    },
-    {
-      "id": "Characters:耍",
-      "glyph": "耍",
-      "pinyin": "shuǎ",
-      "meaning": "frolic, play, amuse, play with",
-      "script": "Common",
-      "hskLevel": 7,
-      "subtlexRank": 1393,
-      "chipolaRank": 2405,
-      "writtenRank": 2260
-    },
-    {
       "id": "Characters:挖",
       "glyph": "挖",
       "pinyin": "wā",
@@ -4641,17 +4653,6 @@
       "writtenRank": 1944
     },
     {
-      "id": "Characters:唔",
-      "glyph": "唔",
-      "pinyin": "wú",
-      "meaning": "hold in mouth; bite",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 1518,
-      "chipolaRank": null,
-      "writtenRank": 3202
-    },
-    {
       "id": "Characters:坞",
       "glyph": "坞",
       "pinyin": "wù",
@@ -4663,21 +4664,10 @@
       "writtenRank": 3157
     },
     {
-      "id": "Characters:咒",
-      "glyph": "咒",
-      "pinyin": "zhòu",
-      "meaning": "curse, damn, incantation",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 1554,
-      "chipolaRank": 2006,
-      "writtenRank": 2286
-    },
-    {
       "id": "Characters:挣",
       "glyph": "挣",
       "pinyin": "zhēng / zhèng",
-      "meaning": "used in 掙扎 / 挣扎 (zhēng zhá)",
+      "meaning": "strive, endeavor, struggle",
       "script": "Simplified",
       "hskLevel": 5,
       "subtlexRank": 1568,
@@ -4694,28 +4684,6 @@
       "subtlexRank": 1581,
       "chipolaRank": 3153,
       "writtenRank": 3200
-    },
-    {
-      "id": "Characters:甩",
-      "glyph": "甩",
-      "pinyin": "shuǎi",
-      "meaning": "throw away, discard",
-      "script": "Common",
-      "hskLevel": 7,
-      "subtlexRank": 1606,
-      "chipolaRank": 2095,
-      "writtenRank": 2603
-    },
-    {
-      "id": "Characters:污",
-      "glyph": "污",
-      "pinyin": "wū",
-      "meaning": "filthy, dirty, impure, polluted",
-      "script": "Common",
-      "hskLevel": 4,
-      "subtlexRank": 1756,
-      "chipolaRank": 1921,
-      "writtenRank": 1405
     },
     {
       "id": "Characters:娅",
@@ -4773,17 +4741,6 @@
       "writtenRank": 3607
     },
     {
-      "id": "Characters:噩",
-      "glyph": "噩",
-      "pinyin": "è",
-      "meaning": "bad, ill-omened, unlucky",
-      "script": "Common",
-      "hskLevel": 7,
-      "subtlexRank": 2031,
-      "chipolaRank": 2656,
-      "writtenRank": 3408
-    },
-    {
       "id": "Characters:喽",
       "glyph": "喽",
       "pinyin": "lóu / lou",
@@ -4839,17 +4796,6 @@
       "writtenRank": 3041
     },
     {
-      "id": "Characters:歧",
-      "glyph": "歧",
-      "pinyin": "qí",
-      "meaning": "fork of road; branching off",
-      "script": "Common",
-      "hskLevel": 7,
-      "subtlexRank": 2165,
-      "chipolaRank": 1802,
-      "writtenRank": 2071
-    },
-    {
       "id": "Characters:垮",
       "glyph": "垮",
       "pinyin": "kuǎ",
@@ -4859,17 +4805,6 @@
       "subtlexRank": 2167,
       "chipolaRank": 2464,
       "writtenRank": 2674
-    },
-    {
-      "id": "Characters:碟",
-      "glyph": "碟",
-      "pinyin": "dié",
-      "meaning": "small dish, plate",
-      "script": "Common",
-      "hskLevel": 7,
-      "subtlexRank": 2186,
-      "chipolaRank": 2640,
-      "writtenRank": 2835
     },
     {
       "id": "Characters:颠",
@@ -4919,23 +4854,12 @@
       "id": "Characters:啰",
       "glyph": "啰",
       "pinyin": "luō / luó / luo",
-      "meaning": "used in 囉唆 / 啰唆 (luō suo) and 囉嗦 / 啰嗦 (luō suo)",
+      "meaning": "phonetic",
       "script": "Simplified",
       "hskLevel": 7,
       "subtlexRank": 2245,
       "chipolaRank": 3013,
       "writtenRank": null
-    },
-    {
-      "id": "Characters:棵",
-      "glyph": "棵",
-      "pinyin": "kē",
-      "meaning": "numerary adjunct for trees",
-      "script": "Common",
-      "hskLevel": 4,
-      "subtlexRank": 2245,
-      "chipolaRank": 2106,
-      "writtenRank": 2108
     },
     {
       "id": "Characters:捅",
@@ -4982,17 +4906,6 @@
       "writtenRank": 4252
     },
     {
-      "id": "Characters:皂",
-      "glyph": "皂",
-      "pinyin": "zào",
-      "meaning": "soap; black; menial servant",
-      "script": "Common",
-      "hskLevel": 7,
-      "subtlexRank": 2441,
-      "chipolaRank": 2937,
-      "writtenRank": 3087
-    },
-    {
       "id": "Characters:屉",
       "glyph": "屉",
       "pinyin": "tì",
@@ -5026,17 +4939,6 @@
       "writtenRank": 2299
     },
     {
-      "id": "Characters:羡",
-      "glyph": "羡",
-      "pinyin": "xiàn",
-      "meaning": "envy, admire; praise; covet",
-      "script": "Common",
-      "hskLevel": 4,
-      "subtlexRank": 2659,
-      "chipolaRank": 1638,
-      "writtenRank": 2732
-    },
-    {
       "id": "Characters:撬",
       "glyph": "撬",
       "pinyin": "qiào",
@@ -5051,7 +4953,7 @@
       "id": "Characters:蚂",
       "glyph": "蚂",
       "pinyin": "mǎ / mā / mà",
-      "meaning": "used in 螞蟥 / 蚂蟥 (mǎ huáng); used in 螞蟻 / 蚂蚁 (mǎ yǐ)",
+      "meaning": "ant; leech",
       "script": "Simplified",
       "hskLevel": 6,
       "subtlexRank": 2686,
@@ -5068,17 +4970,6 @@
       "subtlexRank": 2726,
       "chipolaRank": 2785,
       "writtenRank": 3308
-    },
-    {
-      "id": "Characters:嘟",
-      "glyph": "嘟",
-      "pinyin": "dū",
-      "meaning": "sound of horn tooting",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 2739,
-      "chipolaRank": 2951,
-      "writtenRank": 2838
     },
     {
       "id": "Characters:痪",
@@ -5114,17 +5005,6 @@
       "writtenRank": 3528
     },
     {
-      "id": "Characters:炖",
-      "glyph": "炖",
-      "pinyin": "dùn",
-      "meaning": "heat with fire; stew",
-      "script": "Common",
-      "hskLevel": 7,
-      "subtlexRank": 2786,
-      "chipolaRank": 2464,
-      "writtenRank": 3857
-    },
-    {
       "id": "Characters:蟑",
       "glyph": "蟑",
       "pinyin": "zhāng",
@@ -5158,17 +5038,6 @@
       "writtenRank": 3720
     },
     {
-      "id": "Characters:螃",
-      "glyph": "螃",
-      "pinyin": "páng",
-      "meaning": "crab",
-      "script": "Common",
-      "hskLevel": 7,
-      "subtlexRank": 2849,
-      "chipolaRank": 2320,
-      "writtenRank": 3938
-    },
-    {
       "id": "Characters:乓",
       "glyph": "乓",
       "pinyin": "pāng",
@@ -5191,17 +5060,6 @@
       "writtenRank": 3418
     },
     {
-      "id": "Characters:煞",
-      "glyph": "煞",
-      "pinyin": "shā / shà",
-      "meaning": "to terminate; to cut short; to bring to a stop; to squeeze; to tighten; to damage; variant of 殺 / 杀 (shā)",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 2887,
-      "chipolaRank": 3171,
-      "writtenRank": 2280
-    },
-    {
       "id": "Characters:哒",
       "glyph": "哒",
       "pinyin": "dā",
@@ -5222,17 +5080,6 @@
       "subtlexRank": 2915,
       "chipolaRank": 3826,
       "writtenRank": 5434
-    },
-    {
-      "id": "Characters:揪",
-      "glyph": "揪",
-      "pinyin": "jiū",
-      "meaning": "grasp with hand, pinch",
-      "script": "Common",
-      "hskLevel": 7,
-      "subtlexRank": 2915,
-      "chipolaRank": 2596,
-      "writtenRank": 3065
     },
     {
       "id": "Characters:虱",
@@ -5312,17 +5159,6 @@
       "writtenRank": 4087
     },
     {
-      "id": "Characters:粥",
-      "glyph": "粥",
-      "pinyin": "zhōu / yù",
-      "meaning": "congee; gruel; porridge",
-      "script": "Common",
-      "hskLevel": 6,
-      "subtlexRank": 2961,
-      "chipolaRank": 2456,
-      "writtenRank": 3021
-    },
-    {
       "id": "Characters:碱",
       "glyph": "碱",
       "pinyin": "jiǎn",
@@ -5381,7 +5217,7 @@
       "id": "Characters:嘀",
       "glyph": "嘀",
       "pinyin": "dí / dī",
-      "meaning": "used in 嘀咕 (dí gu)",
+      "meaning": "backbite",
       "script": "Common",
       "hskLevel": 7,
       "subtlexRank": 3043,
@@ -5464,17 +5300,6 @@
       "subtlexRank": 3114,
       "chipolaRank": null,
       "writtenRank": 3311
-    },
-    {
-      "id": "Characters:丐",
-      "glyph": "丐",
-      "pinyin": "gài",
-      "meaning": "beggar; beg; give",
-      "script": "Common",
-      "hskLevel": 7,
-      "subtlexRank": 3124,
-      "chipolaRank": 3165,
-      "writtenRank": 2606
     },
     {
       "id": "Characters:咔",
@@ -5631,28 +5456,6 @@
       "writtenRank": 3907
     },
     {
-      "id": "Characters:皖",
-      "glyph": "皖",
-      "pinyin": "wǎn",
-      "meaning": "Anhui province",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": null,
-      "chipolaRank": null,
-      "writtenRank": 3247
-    },
-    {
-      "id": "Characters:甭",
-      "glyph": "甭",
-      "pinyin": "béng / bèng",
-      "meaning": "contracted form of 不用 (bù yòng)",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 3249,
-      "chipolaRank": 2625,
-      "writtenRank": 3396
-    },
-    {
       "id": "Characters:胚",
       "glyph": "胚",
       "pinyin": "pēi",
@@ -5662,17 +5465,6 @@
       "subtlexRank": 3285,
       "chipolaRank": 3486,
       "writtenRank": 2928
-    },
-    {
-      "id": "Characters:晾",
-      "glyph": "晾",
-      "pinyin": "liàng",
-      "meaning": "air-dry; sun-dry",
-      "script": "Common",
-      "hskLevel": 6,
-      "subtlexRank": 3298,
-      "chipolaRank": 2724,
-      "writtenRank": 3909
     },
     {
       "id": "Characters:赣",
@@ -5730,17 +5522,6 @@
       "writtenRank": 3807
     },
     {
-      "id": "Characters:筷",
-      "glyph": "筷",
-      "pinyin": "kuài",
-      "meaning": "chopsticks",
-      "script": "Common",
-      "hskLevel": 3,
-      "subtlexRank": 3329,
-      "chipolaRank": 2603,
-      "writtenRank": 3110
-    },
-    {
       "id": "Characters:嘭",
       "glyph": "嘭",
       "pinyin": "pēng",
@@ -5761,28 +5542,6 @@
       "subtlexRank": 3333,
       "chipolaRank": 3318,
       "writtenRank": 3600
-    },
-    {
-      "id": "Characters:睿",
-      "glyph": "睿",
-      "pinyin": "ruì",
-      "meaning": "shrewd, astute, clever, keen",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 3333,
-      "chipolaRank": 3462,
-      "writtenRank": 3407
-    },
-    {
-      "id": "Characters:伢",
-      "glyph": "伢",
-      "pinyin": "yá",
-      "meaning": "child",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": null,
-      "chipolaRank": null,
-      "writtenRank": 3346
     },
     {
       "id": "Characters:烩",
@@ -5840,17 +5599,6 @@
       "writtenRank": 3922
     },
     {
-      "id": "Characters:刁",
-      "glyph": "刁",
-      "pinyin": "diāo",
-      "meaning": "tricky, sly, crafty, cunning",
-      "script": "Common",
-      "hskLevel": 7,
-      "subtlexRank": 3422,
-      "chipolaRank": 3068,
-      "writtenRank": 3635
-    },
-    {
       "id": "Characters:呣",
       "glyph": "呣",
       "pinyin": "ḿ / m̀",
@@ -5906,17 +5654,6 @@
       "writtenRank": 3801
     },
     {
-      "id": "Characters:仨",
-      "glyph": "仨",
-      "pinyin": "sā",
-      "meaning": "(coll.) three (cannot be followed by a measure word)",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 3470,
-      "chipolaRank": 2219,
-      "writtenRank": 4685
-    },
-    {
       "id": "Characters:镰",
       "glyph": "镰",
       "pinyin": "lián",
@@ -5948,17 +5685,6 @@
       "subtlexRank": 3482,
       "chipolaRank": 3436,
       "writtenRank": 3793
-    },
-    {
-      "id": "Characters:嗬",
-      "glyph": "嗬",
-      "pinyin": "hē",
-      "meaning": "(Cant.) interrogative particle",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 3494,
-      "chipolaRank": null,
-      "writtenRank": 4141
     },
     {
       "id": "Characters:掳",
@@ -6036,17 +5762,6 @@
       "subtlexRank": 3572,
       "chipolaRank": 3216,
       "writtenRank": 3090
-    },
-    {
-      "id": "Characters:咩",
-      "glyph": "咩",
-      "pinyin": "miē",
-      "meaning": "the bleating of sheep",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 3580,
-      "chipolaRank": 4320,
-      "writtenRank": 4752
     },
     {
       "id": "Characters:摁",
@@ -6247,17 +5962,6 @@
       "writtenRank": 4920
     },
     {
-      "id": "Characters:砷",
-      "glyph": "砷",
-      "pinyin": "shēn",
-      "meaning": "arsenic (element 33, As)",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 3756,
-      "chipolaRank": null,
-      "writtenRank": 4452
-    },
-    {
       "id": "Characters:嗖",
       "glyph": "嗖",
       "pinyin": "sōu",
@@ -6311,17 +6015,6 @@
       "subtlexRank": null,
       "chipolaRank": null,
       "writtenRank": 3796
-    },
-    {
-      "id": "Characters:牠",
-      "glyph": "牠",
-      "pinyin": "tā",
-      "meaning": "it; polled cattle",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 3796,
-      "chipolaRank": null,
-      "writtenRank": null
     },
     {
       "id": "Characters:琏",
@@ -6390,17 +6083,6 @@
       "writtenRank": 4167
     },
     {
-      "id": "Characters:煲",
-      "glyph": "煲",
-      "pinyin": "bāo",
-      "meaning": "to heat; to boil a saucepan",
-      "script": "Common",
-      "hskLevel": 7,
-      "subtlexRank": 3866,
-      "chipolaRank": 3702,
-      "writtenRank": 4865
-    },
-    {
       "id": "Characters:腼",
       "glyph": "腼",
       "pinyin": "miǎn",
@@ -6432,17 +6114,6 @@
       "subtlexRank": 3880,
       "chipolaRank": null,
       "writtenRank": 5056
-    },
-    {
-      "id": "Characters:搽",
-      "glyph": "搽",
-      "pinyin": "chá",
-      "meaning": "smear; rub, wipe; anoint",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 3880,
-      "chipolaRank": null,
-      "writtenRank": 4565
     },
     {
       "id": "Characters:攥",
@@ -6665,17 +6336,6 @@
       "writtenRank": 5207
     },
     {
-      "id": "Characters:醛",
-      "glyph": "醛",
-      "pinyin": "quán",
-      "meaning": "aldehyde",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 4025,
-      "chipolaRank": 4201,
-      "writtenRank": 4793
-    },
-    {
       "id": "Characters:搡",
       "glyph": "搡",
       "pinyin": "sǎng",
@@ -6764,17 +6424,6 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:漪",
-      "glyph": "漪",
-      "pinyin": "yī",
-      "meaning": "ripples on water; swirling",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 4106,
-      "chipolaRank": 3609,
-      "writtenRank": 3676
-    },
-    {
       "id": "Characters:鹃",
       "glyph": "鹃",
       "pinyin": "juān",
@@ -6830,17 +6479,6 @@
       "writtenRank": 4641
     },
     {
-      "id": "Characters:匝",
-      "glyph": "匝",
-      "pinyin": "zā",
-      "meaning": "full circle; encircle",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 4158,
-      "chipolaRank": null,
-      "writtenRank": 4170
-    },
-    {
       "id": "Characters:嗪",
       "glyph": "嗪",
       "pinyin": "qín",
@@ -6877,7 +6515,7 @@
       "id": "Characters:踉",
       "glyph": "踉",
       "pinyin": "liàng / liáng",
-      "meaning": "used in 踉蹌 / 踉跄 (liàng qiàng)",
+      "meaning": "hop, jump; hurriedly, urgently",
       "script": "Common",
       "hskLevel": null,
       "subtlexRank": 4177,
@@ -7215,17 +6853,6 @@
       "writtenRank": 5174
     },
     {
-      "id": "Characters:蚝",
-      "glyph": "蚝",
-      "pinyin": "háo",
-      "meaning": "oyster; hairy and poisonous caterpillars",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 4365,
-      "chipolaRank": 3194,
-      "writtenRank": 4882
-    },
-    {
       "id": "Characters:钡",
       "glyph": "钡",
       "pinyin": "bèi",
@@ -7325,17 +6952,6 @@
       "writtenRank": 4546
     },
     {
-      "id": "Characters:穂",
-      "glyph": "穂",
-      "pinyin": "suì",
-      "meaning": "ear of grain; tassel; Guangzhou",
-      "script": null,
-      "hskLevel": null,
-      "subtlexRank": 4428,
-      "chipolaRank": null,
-      "writtenRank": null
-    },
-    {
       "id": "Characters:菪",
       "glyph": "菪",
       "pinyin": "dàng",
@@ -7400,17 +7016,6 @@
       "subtlexRank": null,
       "chipolaRank": null,
       "writtenRank": 4440
-    },
-    {
-      "id": "Characters:伲",
-      "glyph": "伲",
-      "pinyin": "nì / nǐ",
-      "meaning": "we (Shanghai dialect)",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": null,
-      "chipolaRank": null,
-      "writtenRank": 4454
     },
     {
       "id": "Characters:壑",
@@ -7798,17 +7403,6 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:徳",
-      "glyph": "徳",
-      "pinyin": "dé",
-      "meaning": "virtue; ethics",
-      "script": null,
-      "hskLevel": null,
-      "subtlexRank": 4678,
-      "chipolaRank": null,
-      "writtenRank": null
-    },
-    {
       "id": "Characters:愫",
       "glyph": "愫",
       "pinyin": "sù",
@@ -7963,17 +7557,6 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:嵴",
-      "glyph": "嵴",
-      "pinyin": "jǐ / jí",
-      "meaning": "(Taiwan MOE dictionary reading) a mountain ridge",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 4747,
-      "chipolaRank": null,
-      "writtenRank": 5420
-    },
-    {
       "id": "Characters:徕",
       "glyph": "徕",
       "pinyin": "lái",
@@ -8038,17 +7621,6 @@
       "subtlexRank": 4747,
       "chipolaRank": null,
       "writtenRank": 5563
-    },
-    {
-      "id": "Characters:蝻",
-      "glyph": "蝻",
-      "pinyin": "nǎn",
-      "meaning": "immature locusts",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 4747,
-      "chipolaRank": null,
-      "writtenRank": 6301
     },
     {
       "id": "Characters:褡",
@@ -8120,7 +7692,7 @@
       "id": "Characters:忪",
       "glyph": "忪",
       "pinyin": "sōng / zhōng",
-      "meaning": "used in 惺忪 (xīng sōng)",
+      "meaning": "quiet, calm, tranquil, peaceful",
       "script": "Common",
       "hskLevel": null,
       "subtlexRank": 4847,
@@ -8159,17 +7731,6 @@
       "subtlexRank": 4847,
       "chipolaRank": 4091,
       "writtenRank": 4587
-    },
-    {
-      "id": "Characters:腈",
-      "glyph": "腈",
-      "pinyin": "jīng",
-      "meaning": "nitrile",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 4847,
-      "chipolaRank": null,
-      "writtenRank": 6461
     },
     {
       "id": "Characters:蔵",
@@ -8472,7 +8033,7 @@
       "id": "Characters:挲",
       "glyph": "挲",
       "pinyin": "sā / suō",
-      "meaning": "used in 摩挲 (mā sa)",
+      "meaning": "to feel or fondle with the fingers",
       "script": "Common",
       "hskLevel": null,
       "subtlexRank": 4969,
@@ -8577,17 +8138,6 @@
       "subtlexRank": 4969,
       "chipolaRank": null,
       "writtenRank": 5512
-    },
-    {
-      "id": "Characters:膦",
-      "glyph": "膦",
-      "pinyin": "lìn",
-      "meaning": "organophosphine",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 4969,
-      "chipolaRank": null,
-      "writtenRank": 7087
     },
     {
       "id": "Characters:蛳",
@@ -8788,17 +8338,6 @@
       "writtenRank": 5051
     },
     {
-      "id": "Characters:虼",
-      "glyph": "虼",
-      "pinyin": "gè",
-      "meaning": "a flea; species of beetle",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": null,
-      "chipolaRank": null,
-      "writtenRank": 5063
-    },
-    {
       "id": "Characters:珏",
       "glyph": "珏",
       "pinyin": "jué",
@@ -8863,28 +8402,6 @@
       "subtlexRank": null,
       "chipolaRank": null,
       "writtenRank": 5098
-    },
-    {
-      "id": "Characters:畲",
-      "glyph": "畲",
-      "pinyin": "shē",
-      "meaning": "to cultivate land by first setting fire to it",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": null,
-      "chipolaRank": null,
-      "writtenRank": 5102
-    },
-    {
-      "id": "Characters:乜",
-      "glyph": "乜",
-      "pinyin": "miē / niè",
-      "meaning": "used in 乜斜 (miē xie)",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 5105,
-      "chipolaRank": null,
-      "writtenRank": 5265
     },
     {
       "id": "Characters:凖",
@@ -8986,28 +8503,6 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:囡",
-      "glyph": "囡",
-      "pinyin": "nān",
-      "meaning": "one's daughter; to filch; to secrete",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 5105,
-      "chipolaRank": null,
-      "writtenRank": 4759
-    },
-    {
-      "id": "Characters:夯",
-      "glyph": "夯",
-      "pinyin": "hāng / bèn",
-      "meaning": "to ram; to tamp; a rammer; a tamper; excellent; exceptionally good; variant of ㄏㄤ (hāng)",
-      "script": "Common",
-      "hskLevel": 7,
-      "subtlexRank": 5105,
-      "chipolaRank": 3573,
-      "writtenRank": 4574
-    },
-    {
       "id": "Characters:尓",
       "glyph": "尓",
       "pinyin": "ěr",
@@ -9079,17 +8574,6 @@
       "pinyin": "dèn",
       "meaning": "to yank; to pull tight",
       "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 5105,
-      "chipolaRank": null,
-      "writtenRank": null
-    },
-    {
-      "id": "Characters:抷",
-      "glyph": "抷",
-      "pinyin": "pī",
-      "meaning": "to spread open",
-      "script": null,
       "hskLevel": null,
       "subtlexRank": 5105,
       "chipolaRank": null,
@@ -9314,17 +8798,6 @@
       "subtlexRank": 5105,
       "chipolaRank": null,
       "writtenRank": null
-    },
-    {
-      "id": "Characters:酐",
-      "glyph": "酐",
-      "pinyin": "gān",
-      "meaning": "anhydride",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 5105,
-      "chipolaRank": null,
-      "writtenRank": 5848
     },
     {
       "id": "Characters:鈈",
@@ -9745,28 +9218,6 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:冇",
-      "glyph": "冇",
-      "pinyin": "mǎo",
-      "meaning": "to not have (Cantonese) (Mandarin equivalent: 沒有 / 没有 (méi yǒu))",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 5356,
-      "chipolaRank": null,
-      "writtenRank": null
-    },
-    {
-      "id": "Characters:冧",
-      "glyph": "冧",
-      "pinyin": "lín",
-      "meaning": "(Cantonese) to topple; to collapse; to coax; flower bud",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 5356,
-      "chipolaRank": null,
-      "writtenRank": null
-    },
-    {
       "id": "Characters:冼",
       "glyph": "冼",
       "pinyin": "xiǎn",
@@ -9776,17 +9227,6 @@
       "subtlexRank": 5356,
       "chipolaRank": null,
       "writtenRank": 5800
-    },
-    {
-      "id": "Characters:匾",
-      "glyph": "匾",
-      "pinyin": "biǎn",
-      "meaning": "flat, round split-bamboo contain",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 5356,
-      "chipolaRank": 3619,
-      "writtenRank": 3501
     },
     {
       "id": "Characters:卐",
@@ -9853,17 +9293,6 @@
       "subtlexRank": 5356,
       "chipolaRank": null,
       "writtenRank": 6003
-    },
-    {
-      "id": "Characters:唵",
-      "glyph": "唵",
-      "pinyin": "ǎn",
-      "meaning": "used in Buddhist texts to transliterate non-Chinese sounds; to eat with the hand",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 5356,
-      "chipolaRank": null,
-      "writtenRank": null
     },
     {
       "id": "Characters:啶",
@@ -9959,17 +9388,6 @@
       "pinyin": "huà / huá",
       "meaning": "beautiful; used in girls' names",
       "script": "Traditional",
-      "hskLevel": null,
-      "subtlexRank": 5356,
-      "chipolaRank": null,
-      "writtenRank": null
-    },
-    {
-      "id": "Characters:孭",
-      "glyph": "孭",
-      "pinyin": "miē",
-      "meaning": "to carry on the back or shoulders (Cantonese)",
-      "script": "Common",
       "hskLevel": null,
       "subtlexRank": 5356,
       "chipolaRank": null,
@@ -10251,28 +9669,6 @@
       "writtenRank": 4910
     },
     {
-      "id": "Characters:樑",
-      "glyph": "樑",
-      "pinyin": "liáng",
-      "meaning": "bridge; beam",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 5356,
-      "chipolaRank": null,
-      "writtenRank": null
-    },
-    {
-      "id": "Characters:氹",
-      "glyph": "氹",
-      "pinyin": "dàng",
-      "meaning": "ditch; pool",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 5356,
-      "chipolaRank": null,
-      "writtenRank": null
-    },
-    {
       "id": "Characters:氽",
       "glyph": "氽",
       "pinyin": "tǔn",
@@ -10537,17 +9933,6 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:脲",
-      "glyph": "脲",
-      "pinyin": "niào",
-      "meaning": "urea",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 5356,
-      "chipolaRank": null,
-      "writtenRank": 5394
-    },
-    {
       "id": "Characters:艄",
       "glyph": "艄",
       "pinyin": "shāo",
@@ -10656,17 +10041,6 @@
       "subtlexRank": 5356,
       "chipolaRank": null,
       "writtenRank": 4976
-    },
-    {
-      "id": "Characters:蚵",
-      "glyph": "蚵",
-      "pinyin": "hé / kē / é",
-      "meaning": "(older catalogue reading) used in 蚵蠪, a lizard name",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": 5356,
-      "chipolaRank": 4320,
-      "writtenRank": 6215
     },
     {
       "id": "Characters:蛃",
@@ -11406,17 +10780,6 @@
       "writtenRank": 5500
     },
     {
-      "id": "Characters:佤",
-      "glyph": "佤",
-      "pinyin": "wǎ",
-      "meaning": "the Va (Wa) nationality, living in Yunnan",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": null,
-      "chipolaRank": null,
-      "writtenRank": 5502
-    },
-    {
       "id": "Characters:熳",
       "glyph": "熳",
       "pinyin": "màn",
@@ -11582,17 +10945,6 @@
       "writtenRank": 5594
     },
     {
-      "id": "Characters:聃",
-      "glyph": "聃",
-      "pinyin": "dān",
-      "meaning": "ears without rims; a personal name",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": null,
-      "chipolaRank": null,
-      "writtenRank": 5598
-    },
-    {
       "id": "Characters:罘",
       "glyph": "罘",
       "pinyin": "fú",
@@ -11618,23 +10970,12 @@
       "id": "Characters:渑",
       "glyph": "渑",
       "pinyin": "miǎn / shéng",
-      "meaning": "used in 澠池 / 渑池 (Miǎn chí) (the name of a place in Henan)",
+      "meaning": "name of a river in Shandong",
       "script": "Simplified",
       "hskLevel": null,
       "subtlexRank": null,
       "chipolaRank": null,
       "writtenRank": 5623
-    },
-    {
-      "id": "Characters:羰",
-      "glyph": "羰",
-      "pinyin": "tāng",
-      "meaning": "carbonyl group",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": null,
-      "chipolaRank": null,
-      "writtenRank": 5632
     },
     {
       "id": "Characters:芤",
@@ -11668,17 +11009,6 @@
       "subtlexRank": null,
       "chipolaRank": null,
       "writtenRank": 5648
-    },
-    {
-      "id": "Characters:亓",
-      "glyph": "亓",
-      "pinyin": "qí",
-      "meaning": "(archaic form) his, her, its, their; that",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": null,
-      "chipolaRank": null,
-      "writtenRank": 5651
     },
     {
       "id": "Characters:檩",
@@ -12198,28 +11528,6 @@
       "writtenRank": 5976
     },
     {
-      "id": "Characters:戥",
-      "glyph": "戥",
-      "pinyin": "děng",
-      "meaning": "a small steelyard for weighing money, etc.",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": null,
-      "chipolaRank": null,
-      "writtenRank": 5977
-    },
-    {
-      "id": "Characters:逄",
-      "glyph": "逄",
-      "pinyin": "páng",
-      "meaning": "a surname",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": null,
-      "chipolaRank": null,
-      "writtenRank": 5983
-    },
-    {
       "id": "Characters:桤",
       "glyph": "桤",
       "pinyin": "qī",
@@ -12377,7 +11685,7 @@
       "id": "Characters:漯",
       "glyph": "漯",
       "pinyin": "luò / tà",
-      "meaning": "used in 漯河 (Luò hé) (the name of a place in Henan)",
+      "meaning": "river in northern Shandong",
       "script": "Common",
       "hskLevel": null,
       "subtlexRank": null,
@@ -12803,17 +12111,6 @@
       "writtenRank": 6299
     },
     {
-      "id": "Characters:鵰",
-      "glyph": "鵰",
-      "pinyin": "diāo",
-      "meaning": "eagle, vulture; Aquila species (various)",
-      "script": "Traditional",
-      "hskLevel": null,
-      "subtlexRank": null,
-      "chipolaRank": null,
-      "writtenRank": 6302
-    },
-    {
       "id": "Characters:鹣",
       "glyph": "鹣",
       "pinyin": "jiān",
@@ -12957,17 +12254,6 @@
       "writtenRank": 6368
     },
     {
-      "id": "Characters:孓",
-      "glyph": "孓",
-      "pinyin": "jué",
-      "meaning": "beautiful",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": null,
-      "chipolaRank": null,
-      "writtenRank": 6370
-    },
-    {
       "id": "Characters:螋",
       "glyph": "螋",
       "pinyin": "sōu",
@@ -13076,17 +12362,6 @@
       "subtlexRank": null,
       "chipolaRank": null,
       "writtenRank": 6446
-    },
-    {
-      "id": "Characters:昝",
-      "glyph": "昝",
-      "pinyin": "zǎn",
-      "meaning": "a dual pronoun, I, you and me, we two",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": null,
-      "chipolaRank": null,
-      "writtenRank": 6447
     },
     {
       "id": "Characters:礅",
@@ -13595,17 +12870,6 @@
       "writtenRank": 6796
     },
     {
-      "id": "Characters:郄",
-      "glyph": "郄",
-      "pinyin": "qiè / xì",
-      "meaning": "surname Qie",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": null,
-      "chipolaRank": null,
-      "writtenRank": 6803
-    },
-    {
       "id": "Characters:薤",
       "glyph": "薤",
       "pinyin": "xiè",
@@ -13675,7 +12939,7 @@
       "id": "Characters:饹",
       "glyph": "饹",
       "pinyin": "le / gē",
-      "meaning": "used in 餄餎 / 饸饹 (hé le)",
+      "meaning": "(餄餎) buckwheat noodles",
       "script": "Simplified",
       "hskLevel": null,
       "subtlexRank": null,
@@ -13703,17 +12967,6 @@
       "subtlexRank": null,
       "chipolaRank": null,
       "writtenRank": 6843
-    },
-    {
-      "id": "Characters:汆",
-      "glyph": "汆",
-      "pinyin": "cuān",
-      "meaning": "to parboil; hot water kettle; to boil",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": null,
-      "chipolaRank": 4283,
-      "writtenRank": 6885
     },
     {
       "id": "Characters:堍",
@@ -14057,17 +13310,6 @@
       "writtenRank": 7229
     },
     {
-      "id": "Characters:滗",
-      "glyph": "滗",
-      "pinyin": "bì",
-      "meaning": "drain",
-      "script": "Simplified",
-      "hskLevel": null,
-      "subtlexRank": null,
-      "chipolaRank": null,
-      "writtenRank": 7237
-    },
-    {
       "id": "Characters:茺",
       "glyph": "茺",
       "pinyin": "chōng",
@@ -14143,17 +13385,6 @@
       "subtlexRank": null,
       "chipolaRank": null,
       "writtenRank": 7361
-    },
-    {
-      "id": "Characters:仉",
-      "glyph": "仉",
-      "pinyin": "zhǎng",
-      "meaning": "surname of the mother of Mencius",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": null,
-      "chipolaRank": null,
-      "writtenRank": 7373
     },
     {
       "id": "Characters:楱",
@@ -14522,7 +13753,7 @@
       "id": "Characters:沩",
       "glyph": "沩",
       "pinyin": "wéi / guī",
-      "meaning": "used in 沩水, a river in Hunan",
+      "meaning": "name of a river in Hunan",
       "script": "Simplified",
       "hskLevel": null,
       "subtlexRank": null,
@@ -14539,17 +13770,6 @@
       "subtlexRank": null,
       "chipolaRank": null,
       "writtenRank": 7924
-    },
-    {
-      "id": "Characters:沲",
-      "glyph": "沲",
-      "pinyin": "tuó",
-      "meaning": "float",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": null,
-      "chipolaRank": null,
-      "writtenRank": 7942
     },
     {
       "id": "Characters:踺",
@@ -14638,17 +13858,6 @@
       "subtlexRank": null,
       "chipolaRank": null,
       "writtenRank": 8004
-    },
-    {
-      "id": "Characters:佧",
-      "glyph": "佧",
-      "pinyin": "kǎ",
-      "meaning": "old name for the Wǎ (佤) ethnic group of Yúnnán and Myanmar",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": null,
-      "chipolaRank": null,
-      "writtenRank": 8012
     },
     {
       "id": "Characters:軃",
@@ -14816,17 +14025,6 @@
       "writtenRank": 8425
     },
     {
-      "id": "Characters:窾",
-      "glyph": "窾",
-      "pinyin": "kuǎn / cuàn",
-      "meaning": "crack; hollow; cavity; to excavate or hollow out; (onom.) water hitting rock; (old) variant of 款 (kuǎn)",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": null,
-      "chipolaRank": null,
-      "writtenRank": 8447
-    },
-    {
       "id": "Characters:縩",
       "glyph": "縩",
       "pinyin": "cài",
@@ -14935,17 +14133,6 @@
       "subtlexRank": null,
       "chipolaRank": null,
       "writtenRank": 8742
-    },
-    {
-      "id": "Characters:鋅",
-      "glyph": "鋅",
-      "pinyin": "xīn",
-      "meaning": "zinc (element 30, Zn)",
-      "script": "Traditional",
-      "hskLevel": null,
-      "subtlexRank": null,
-      "chipolaRank": null,
-      "writtenRank": 8778
     },
     {
       "id": "Characters:躉",
@@ -15344,17 +14531,6 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:㐅",
-      "glyph": "㐅",
-      "pinyin": "wǔ",
-      "meaning": "old variant of 五 (wǔ)",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": null,
-      "chipolaRank": null,
-      "writtenRank": null
-    },
-    {
       "id": "Characters:㐌",
       "glyph": "㐌",
       "pinyin": "yí / tā",
@@ -15388,11 +14564,165 @@
       "writtenRank": null
     },
     {
+      "id": "Characters:㒓",
+      "glyph": "㒓",
+      "pinyin": "tà",
+      "meaning": "to escape; to abscond; to flee, (interchangeable 達)",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:㒫",
+      "glyph": "㒫",
+      "pinyin": "jì",
+      "meaning": "(ancient form of 旡) choked and unable to breath",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:㓹",
+      "glyph": "㓹",
+      "pinyin": "ruì",
+      "meaning": "(same as 銳) a sharp-pointed weapon, acute; zealous; valiant, wound, minor injury",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:㔝",
+      "glyph": "㔝",
+      "pinyin": "liǎng",
+      "meaning": "strong resistance; lazy, reluctant",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
       "id": "Characters:㔾",
       "glyph": "㔾",
       "pinyin": "xiān / fàn / jié",
       "meaning": "surname Xian",
       "script": "Common",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:㖖",
+      "glyph": "㖖",
+      "pinyin": "niè",
+      "meaning": "(standard form) to spit out; to blame, name of an organic compounds",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:㖮",
+      "glyph": "㖮",
+      "pinyin": "lún",
+      "meaning": "an interjection used in poems and songs",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:㗿",
+      "glyph": "㗿",
+      "pinyin": "hé",
+      "meaning": "to laugh loudly, to blame; to reprimand, entrance to a cave or to a gorge",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:㘉",
+      "glyph": "㘉",
+      "pinyin": "zhì",
+      "meaning": "to make sound; to speak",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:㘓",
+      "glyph": "㘓",
+      "pinyin": "lán",
+      "meaning": "prolix speech, (same as 讕) to make a false charge; to lay a false accusation",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:㙔",
+      "glyph": "㙔",
+      "pinyin": "wěi",
+      "meaning": "(non-classical form of 韓) a fence, name of a star, a small feudal State, old name for Korea",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:㙯",
+      "glyph": "㙯",
+      "pinyin": "yì",
+      "meaning": "(same as 藝) skill, ability in handicraft, a craft, an art, a calling, a trade, an accomplishment",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:㜕",
+      "glyph": "㜕",
+      "pinyin": "lián",
+      "meaning": "(same as 連) relatives through marriage",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:㜰",
+      "glyph": "㜰",
+      "pinyin": "yuè",
+      "meaning": "exquisite; fine",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:㜽",
+      "glyph": "㜽",
+      "pinyin": "zǐ",
+      "meaning": "(ancient form of 子) child, seed, 1st terrestrial branch",
+      "script": null,
       "hskLevel": null,
       "subtlexRank": null,
       "chipolaRank": null,
@@ -15410,10 +14740,32 @@
       "writtenRank": null
     },
     {
+      "id": "Characters:㝊",
+      "glyph": "㝊",
+      "pinyin": "shǒu",
+      "meaning": "(same as 守) to guide; to watch, to wait, to keep",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
       "id": "Characters:㝛",
       "glyph": "㝛",
       "pinyin": "sù",
       "meaning": "old variant of 宿 (sù)",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:㝡",
+      "glyph": "㝡",
+      "pinyin": "zuì",
+      "meaning": "variant of 最 (zuì)",
       "script": "Traditional",
       "hskLevel": null,
       "subtlexRank": null,
@@ -15426,6 +14778,61 @@
       "pinyin": "dé / ài",
       "meaning": "to obtain (old variant of 得 (dé))",
       "script": "Common",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:㞋",
+      "glyph": "㞋",
+      "pinyin": "niǎn",
+      "meaning": "soft and meek, weak, to arrange, to regulate",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:㞑",
+      "glyph": "㞑",
+      "pinyin": "wěi",
+      "meaning": "(standard form of 尾) the tail; the rear, last; final",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:㞡",
+      "glyph": "㞡",
+      "pinyin": "zhǎn",
+      "meaning": "(same as 展) to open, to stretch, to unfold, to expand",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:㟺",
+      "glyph": "㟺",
+      "pinyin": "lóu",
+      "meaning": "mountain top; summit",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:㠘",
+      "glyph": "㠘",
+      "pinyin": "yǔ",
+      "meaning": "(same as 嶼) an island",
+      "script": null,
       "hskLevel": null,
       "subtlexRank": null,
       "chipolaRank": null,
@@ -15454,11 +14861,132 @@
       "writtenRank": null
     },
     {
+      "id": "Characters:㣺",
+      "glyph": "㣺",
+      "pinyin": "xīn",
+      "meaning": "(variant of 心) the heart, the moral nature, the mind, the affections, intention, the radical on left side of the character",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:㣼",
+      "glyph": "㣼",
+      "pinyin": "rěn",
+      "meaning": "(same as 忍) to endure; to bear; to forbear; to repress",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:㥁",
+      "glyph": "㥁",
+      "pinyin": "dé",
+      "meaning": "variant of 德 (dé)",
+      "script": "Common",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:㦡",
+      "glyph": "㦡",
+      "pinyin": "lè",
+      "meaning": "(non-classical form of 樂) happy; glad, joyful, cheerful; elated; content; delighted; pleased; willing, enjoyable",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
       "id": "Characters:㧜",
       "glyph": "㧜",
       "pinyin": "liè",
       "meaning": "(same as 擸) to hold, to grasp, to hold the hair; to pull at",
       "script": "Common",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:㪅",
+      "glyph": "㪅",
+      "pinyin": "gèng / gēng",
+      "meaning": "to change, to alter",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:㫷",
+      "glyph": "㫷",
+      "pinyin": "jī",
+      "meaning": "behind; the back of; afterwards; to come after (same as 期) period; time, to expect; to hope",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:㬅",
+      "glyph": "㬅",
+      "pinyin": "màn",
+      "meaning": "(non-classical form of 曼) long, extended, large",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:㴑",
+      "glyph": "㴑",
+      "pinyin": "sù",
+      "meaning": "(same as 泝) to trace up to a source, to go against the stream/water",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:㴝",
+      "glyph": "㴝",
+      "pinyin": "lí",
+      "meaning": "(variant of 黎) many; numerous, black; dark",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:㵒",
+      "glyph": "㵒",
+      "pinyin": "fèi",
+      "meaning": "(same as 沸) boiling (for example, water) to gush; bubbling up, (same as 湃) the roaring of billows, name of a person",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:㵘",
+      "glyph": "㵘",
+      "pinyin": "màn",
+      "meaning": "great currents",
+      "script": null,
       "hskLevel": null,
       "subtlexRank": null,
       "chipolaRank": null,
@@ -15487,11 +15015,110 @@
       "writtenRank": null
     },
     {
+      "id": "Characters:䆸",
+      "glyph": "䆸",
+      "pinyin": "zhēng",
+      "meaning": "spacious; capacious, sound (of the house), a picture (on silk) scroll",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:䊯",
+      "glyph": "䊯",
+      "pinyin": "kuàng",
+      "meaning": "(same as standard form 穬) grains with beard (rice plant, wheat, etc.) unripe rice plant",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:䋿",
+      "glyph": "䋿",
+      "pinyin": "wēi",
+      "meaning": "a decorative knot made of colorful silk (blue, yellow, red, white and black)",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:䏍",
+      "glyph": "䏍",
+      "pinyin": "yuàn",
+      "meaning": "(same as 肙 蜎) a small worm; larvae of mosquitoes, empty, to twist; to surround",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:䒑",
+      "glyph": "䒑",
+      "pinyin": "cǎo",
+      "meaning": "(non-classical form of 艸) grass; straw; herbs; weeds",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:䓣",
+      "glyph": "䓣",
+      "pinyin": "liǎng",
+      "meaning": "name of a variety of grass",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:䔈",
+      "glyph": "䔈",
+      "pinyin": "gòng",
+      "meaning": "lush growth of grass, trees and fruits",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
       "id": "Characters:䕭",
       "glyph": "䕭",
       "pinyin": "qián / xián",
       "meaning": "variant of 蕁 / 荨 (qián)",
       "script": "Common",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:䖝",
+      "glyph": "䖝",
+      "pinyin": "chóng",
+      "meaning": "(corrupted form of 虫 蟲) insects; worms",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:䗿",
+      "glyph": "䗿",
+      "pinyin": "níng",
+      "meaning": "a kind of insect; mole cricket",
+      "script": "Traditional",
       "hskLevel": null,
       "subtlexRank": null,
       "chipolaRank": null,
@@ -15520,11 +15147,66 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:䠀",
-      "glyph": "䠀",
-      "pinyin": "tāng / chǎng",
-      "meaning": "old variant of 趟 (tāng)",
-      "script": "Common",
+      "id": "Characters:䚩",
+      "glyph": "䚩",
+      "pinyin": "jiǎo",
+      "meaning": "high; curved; long horns",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:䝿",
+      "glyph": "䝿",
+      "pinyin": "guì",
+      "meaning": "(ancient form of 貴) honorable, expensive; costly, prized, high-class, to hold in honor",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:䠂",
+      "glyph": "䠂",
+      "pinyin": "chú",
+      "meaning": "(same as 楚) name of a powerful feudal state which existed 740-330 B.C.",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:䠩",
+      "glyph": "䠩",
+      "pinyin": "guì",
+      "meaning": "to urinate; to pass urine; to empty the bladder; to make water; weary, tired, fatigued",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:䡛",
+      "glyph": "䡛",
+      "pinyin": "yìn",
+      "meaning": "(corrupted form) name of a carriage",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:䬕",
+      "glyph": "䬕",
+      "pinyin": "xiāng",
+      "meaning": "sound of the wind, degenerate social customs and practices",
+      "script": null,
       "hskLevel": null,
       "subtlexRank": null,
       "chipolaRank": null,
@@ -15553,11 +15235,110 @@
       "writtenRank": null
     },
     {
+      "id": "Characters:䱀",
+      "glyph": "䱀",
+      "pinyin": "yāng",
+      "meaning": "a kind of small fish",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:䱽",
+      "glyph": "䱽",
+      "pinyin": "chāng",
+      "meaning": "the silvery pomfret, Stromateoides argenteus",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:䲅",
+      "glyph": "䲅",
+      "pinyin": "guī",
+      "meaning": "the globefish; blowfish; puffer",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:䲖",
+      "glyph": "䲖",
+      "pinyin": "chóu",
+      "meaning": "big fish",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
       "id": "Characters:䴉",
       "glyph": "䴉",
       "pinyin": "huán",
       "meaning": "general term for a group of bird (looks like egret), to fly in a circle",
       "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:䶕",
+      "glyph": "䶕",
+      "pinyin": "bà",
+      "meaning": "irregular and prominent teeth",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:䶪",
+      "glyph": "䶪",
+      "pinyin": "chà",
+      "meaning": "sharp teeth; to break something hard like a knife, sand (in food), ugly",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:䶱",
+      "glyph": "䶱",
+      "pinyin": "tóng",
+      "meaning": "a kind of turtle",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:丠",
+      "glyph": "丠",
+      "pinyin": "qiū",
+      "meaning": "old variant of 丘 (qiū)",
+      "script": "Common",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:丣",
+      "glyph": "丣",
+      "pinyin": "yǒu",
+      "meaning": "old variant of 酉 (yǒu)",
+      "script": "Common",
       "hskLevel": null,
       "subtlexRank": null,
       "chipolaRank": null,
@@ -15572,17 +15353,6 @@
       "hskLevel": null,
       "subtlexRank": null,
       "chipolaRank": null,
-      "writtenRank": null
-    },
-    {
-      "id": "Characters:乗",
-      "glyph": "乗",
-      "pinyin": "chéng",
-      "meaning": "ride, ascend; avail oneself of; numerary adjunct for vehicles",
-      "script": null,
-      "hskLevel": null,
-      "subtlexRank": null,
-      "chipolaRank": 4320,
       "writtenRank": null
     },
     {
@@ -15619,11 +15389,22 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:亠",
-      "glyph": "亠",
-      "pinyin": "tóu",
-      "meaning": "head",
+      "id": "Characters:亇",
+      "glyph": "亇",
+      "pinyin": "ma / gè",
+      "meaning": "kwukyel (old Korean hanja-based script) for “hammer”",
       "script": "Common",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:亜",
+      "glyph": "亜",
+      "pinyin": "yà",
+      "meaning": "Asia; second",
+      "script": null,
       "hskLevel": null,
       "subtlexRank": null,
       "chipolaRank": null,
@@ -15707,6 +15488,17 @@
       "writtenRank": null
     },
     {
+      "id": "Characters:俻",
+      "glyph": "俻",
+      "pinyin": "bèi",
+      "meaning": "variant of 備 / 备 (bèi)",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
       "id": "Characters:倻",
       "glyph": "倻",
       "pinyin": "yē",
@@ -15751,6 +15543,17 @@
       "writtenRank": null
     },
     {
+      "id": "Characters:儎",
+      "glyph": "儎",
+      "pinyin": "zài",
+      "meaning": "load; cargo; old variant of 載 / 载 (zài); to transport; to deliver; to bear; to support",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
       "id": "Characters:儸",
       "glyph": "儸",
       "pinyin": "luó",
@@ -15762,43 +15565,10 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:兗",
-      "glyph": "兗",
-      "pinyin": "yǎn",
-      "meaning": "establish; one of nine empire divisions",
-      "script": "Traditional",
-      "hskLevel": null,
-      "subtlexRank": null,
-      "chipolaRank": null,
-      "writtenRank": null
-    },
-    {
-      "id": "Characters:冋",
-      "glyph": "冋",
-      "pinyin": "jiōng",
-      "meaning": "a desert, a border",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": null,
-      "chipolaRank": null,
-      "writtenRank": null
-    },
-    {
       "id": "Characters:冝",
       "glyph": "冝",
       "pinyin": "yí",
       "meaning": "suitable, right, fitting, proper",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": null,
-      "chipolaRank": null,
-      "writtenRank": null
-    },
-    {
-      "id": "Characters:冫",
-      "glyph": "冫",
-      "pinyin": "bīng",
-      "meaning": "ice",
       "script": "Common",
       "hskLevel": null,
       "subtlexRank": null,
@@ -15822,6 +15592,17 @@
       "pinyin": "fán",
       "meaning": "variant of 凡 (fán)",
       "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:刄",
+      "glyph": "刄",
+      "pinyin": "rèn",
+      "meaning": "edged tool, cutlery, knife edge",
+      "script": null,
       "hskLevel": null,
       "subtlexRank": null,
       "chipolaRank": null,
@@ -15883,10 +15664,10 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:卌",
-      "glyph": "卌",
-      "pinyin": "xì",
-      "meaning": "forty, fortieth",
+      "id": "Characters:卆",
+      "glyph": "卆",
+      "pinyin": "zú",
+      "meaning": "variant of 卒 (zú), soldier; to die",
       "script": "Common",
       "hskLevel": null,
       "subtlexRank": null,
@@ -15927,10 +15708,10 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:厹",
-      "glyph": "厹",
-      "pinyin": "róu / qiú",
-      "meaning": "to trample",
+      "id": "Characters:厺",
+      "glyph": "厺",
+      "pinyin": "qù",
+      "meaning": "old variant of 去 (qù)",
       "script": "Common",
       "hskLevel": null,
       "subtlexRank": null,
@@ -15938,10 +15719,21 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:吂",
-      "glyph": "吂",
-      "pinyin": "máng",
-      "meaning": "a sound of refusal; unwilling to answer (archaic)",
+      "id": "Characters:叄",
+      "glyph": "叄",
+      "pinyin": "sān / cān",
+      "meaning": "formal written form of the numeral three",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:呿",
+      "glyph": "呿",
+      "pinyin": "qù / qū",
+      "meaning": "to yawn",
       "script": "Common",
       "hskLevel": null,
       "subtlexRank": null,
@@ -15993,6 +15785,17 @@
       "writtenRank": null
     },
     {
+      "id": "Characters:唓",
+      "glyph": "唓",
+      "pinyin": "chē",
+      "meaning": "(Cant.) interjection",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
       "id": "Characters:唘",
       "glyph": "唘",
       "pinyin": "qǐ",
@@ -16020,6 +15823,17 @@
       "pinyin": "hǒng / gòng",
       "meaning": "used in the title of an ancient song, 囉嗊曲 / 啰唝曲 (Luó hǒng Qǔ)",
       "script": "Simplified",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:唨",
+      "glyph": "唨",
+      "pinyin": "zǔ",
+      "meaning": "(Cant.) particle indicating past tense",
+      "script": null,
       "hskLevel": null,
       "subtlexRank": null,
       "chipolaRank": null,
@@ -16103,10 +15917,10 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:噠",
-      "glyph": "噠",
-      "pinyin": "dā / dá",
-      "meaning": "sound of hoofbeats or clattering; command to a horse",
+      "id": "Characters:嘺",
+      "glyph": "嘺",
+      "pinyin": "qiáo",
+      "meaning": "(Cant.) coincidental",
       "script": "Traditional",
       "hskLevel": null,
       "subtlexRank": null,
@@ -16114,11 +15928,55 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:囙",
-      "glyph": "囙",
-      "pinyin": "yīn",
-      "meaning": "old variant of 因 (yīn)",
+      "id": "Characters:噝",
+      "glyph": "噝",
+      "pinyin": "sī",
+      "meaning": "(onom.) to hiss; to whistle; to whiz; to fizz",
       "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:嚝",
+      "glyph": "嚝",
+      "pinyin": "hōng",
+      "meaning": "to sigh; sound of a drum",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:嚻",
+      "glyph": "嚻",
+      "pinyin": "xiāo",
+      "meaning": "be noisy; treat with contempt",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:囒",
+      "glyph": "囒",
+      "pinyin": "lán",
+      "meaning": "used in 囒噸 / 𪢠吨 (Lán dūn); variant of 讕 / 谰 (lán); variant of 㘓 / 𪢌 (lán)",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:囘",
+      "glyph": "囘",
+      "pinyin": "huí",
+      "meaning": "variant of 回 (huí)",
+      "script": "Common",
       "hskLevel": null,
       "subtlexRank": null,
       "chipolaRank": null,
@@ -16169,11 +16027,33 @@
       "writtenRank": null
     },
     {
+      "id": "Characters:圥",
+      "glyph": "圥",
+      "pinyin": "lù",
+      "meaning": "mushroom",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
       "id": "Characters:圼",
       "glyph": "圼",
       "pinyin": "niè",
       "meaning": "slime, black mud",
       "script": "Common",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:坣",
+      "glyph": "坣",
+      "pinyin": "táng",
+      "meaning": "hall, government office; (simplified form of 壆) stiff, hard clay; crack in a jar",
+      "script": null,
       "hskLevel": null,
       "subtlexRank": null,
       "chipolaRank": null,
@@ -16195,6 +16075,17 @@
       "glyph": "埄",
       "pinyin": "běng / fēng",
       "meaning": "variant of 埲 (běng)",
+      "script": "Common",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:埧",
+      "glyph": "埧",
+      "pinyin": "jù",
+      "meaning": "diked pond",
       "script": "Common",
       "hskLevel": null,
       "subtlexRank": null,
@@ -16235,10 +16126,10 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:堿",
-      "glyph": "堿",
-      "pinyin": "jiǎn",
-      "meaning": "salty",
+      "id": "Characters:堲",
+      "glyph": "堲",
+      "pinyin": "jí",
+      "meaning": "hate; to fire earth into brick; to hate",
       "script": "Common",
       "hskLevel": null,
       "subtlexRank": null,
@@ -16268,11 +16159,11 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:奩",
-      "glyph": "奩",
-      "pinyin": "lián",
-      "meaning": "lady's vanity case; trousseau",
-      "script": "Traditional",
+      "id": "Characters:妠",
+      "glyph": "妠",
+      "pinyin": "nà",
+      "meaning": "(Cant.) to collect, seize, grab",
+      "script": null,
       "hskLevel": null,
       "subtlexRank": null,
       "chipolaRank": null,
@@ -16312,11 +16203,22 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:嫑",
-      "glyph": "嫑",
-      "pinyin": "biáo",
-      "meaning": "(dialect) don't; must not (contracted form of 不要 (bù yào))",
+      "id": "Characters:媺",
+      "glyph": "媺",
+      "pinyin": "měi",
+      "meaning": "beautiful",
       "script": "Common",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:嬦",
+      "glyph": "嬦",
+      "pinyin": "chóu",
+      "meaning": "(archaic) used in ladies' names",
+      "script": "Traditional",
       "hskLevel": null,
       "subtlexRank": null,
       "chipolaRank": null,
@@ -16334,6 +16236,17 @@
       "writtenRank": null
     },
     {
+      "id": "Characters:孄",
+      "glyph": "孄",
+      "pinyin": "lǎn",
+      "meaning": "old variant of 懶 / 懒 (lǎn)",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
       "id": "Characters:実",
       "glyph": "実",
       "pinyin": "shí",
@@ -16342,6 +16255,28 @@
       "hskLevel": null,
       "subtlexRank": null,
       "chipolaRank": 4500,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:宩",
+      "glyph": "宩",
+      "pinyin": "shǐ",
+      "meaning": "old variant of 屎 (shǐ)",
+      "script": "Common",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:専",
+      "glyph": "専",
+      "pinyin": "zhuān",
+      "meaning": "monopolize, take sole possession",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
       "writtenRank": null
     },
     {
@@ -16372,6 +16307,28 @@
       "pinyin": "xì",
       "meaning": "gigantic strength",
       "script": "Common",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:屻",
+      "glyph": "屻",
+      "pinyin": "rèn",
+      "meaning": "(Cant.) sharp",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:嵼",
+      "glyph": "嵼",
+      "pinyin": "chǎn",
+      "meaning": "winding mountain path",
+      "script": "Traditional",
       "hskLevel": null,
       "subtlexRank": null,
       "chipolaRank": null,
@@ -16426,6 +16383,28 @@
       "glyph": "巵",
       "pinyin": "zhī",
       "meaning": "measuring cup; wine container",
+      "script": "Common",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:巺",
+      "glyph": "巺",
+      "pinyin": "xùn",
+      "meaning": "5th of the 8 trigrams; South-east; mild, modest, obedient",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:弍",
+      "glyph": "弍",
+      "pinyin": "èr",
+      "meaning": "archaic variant of 貳 / 贰, banker's anti-fraud numeral two",
       "script": "Common",
       "hskLevel": null,
       "subtlexRank": null,
@@ -16554,6 +16533,17 @@
       "writtenRank": null
     },
     {
+      "id": "Characters:憍",
+      "glyph": "憍",
+      "pinyin": "jiāo",
+      "meaning": "arrogant",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
       "id": "Characters:憹",
       "glyph": "憹",
       "pinyin": "náo",
@@ -16631,10 +16621,10 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:挼",
-      "glyph": "挼",
-      "pinyin": "ruá / ruó / nuó",
-      "meaning": "(dialect) (of paper or cloth) wrinkled; crumpled; (dialect) (of clothes) worn out; (dialect) (of a fire's intensity, one's physical condition etc) weak; feeble; (dialect) (of skill) poor; inferior",
+      "id": "Characters:掱",
+      "glyph": "掱",
+      "pinyin": "pá / shǒu",
+      "meaning": "variant of 扒 (pá) in 扒手 (pá shǒu)",
       "script": "Common",
       "hskLevel": null,
       "subtlexRank": null,
@@ -16642,11 +16632,11 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:掱",
-      "glyph": "掱",
-      "pinyin": "pá / shǒu",
-      "meaning": "variant of 扒 (pá) in 扒手 (pá shǒu)",
-      "script": "Common",
+      "id": "Characters:掽",
+      "glyph": "掽",
+      "pinyin": "pèng",
+      "meaning": "variant of 碰 (pèng)",
+      "script": "Traditional",
       "hskLevel": null,
       "subtlexRank": null,
       "chipolaRank": null,
@@ -16690,17 +16680,6 @@
       "glyph": "撾",
       "pinyin": "wō / zhuā",
       "meaning": "used 老撾 / 老挝 (Lǎo wō)",
-      "script": "Traditional",
-      "hskLevel": null,
-      "subtlexRank": null,
-      "chipolaRank": null,
-      "writtenRank": null
-    },
-    {
-      "id": "Characters:擄",
-      "glyph": "擄",
-      "pinyin": "lǔ",
-      "meaning": "capture, seize",
       "script": "Traditional",
       "hskLevel": null,
       "subtlexRank": null,
@@ -16774,6 +16753,17 @@
       "writtenRank": null
     },
     {
+      "id": "Characters:斵",
+      "glyph": "斵",
+      "pinyin": "zhuó",
+      "meaning": "variant of 斲 / 斫 (zhuó)",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
       "id": "Characters:旉",
       "glyph": "旉",
       "pinyin": "fū",
@@ -16790,6 +16780,17 @@
       "pinyin": "tái",
       "meaning": "daylight, sunlight",
       "script": "Common",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:旹",
+      "glyph": "旹",
+      "pinyin": "shí",
+      "meaning": "old variant of 時 / 时 (shí)",
+      "script": "Traditional",
       "hskLevel": null,
       "subtlexRank": null,
       "chipolaRank": null,
@@ -16862,10 +16863,43 @@
       "writtenRank": null
     },
     {
+      "id": "Characters:柂",
+      "glyph": "柂",
+      "pinyin": "yí",
+      "meaning": "(literary) (botany) (a species of linden whose timber was used to make coffins in ancient times)",
+      "script": "Common",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:柹",
+      "glyph": "柹",
+      "pinyin": "shì",
+      "meaning": "old variant of 柿 (shì)",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
       "id": "Characters:桒",
       "glyph": "桒",
       "pinyin": "sāng",
       "meaning": "old variant of 桑 (sāng)",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:梖",
+      "glyph": "梖",
+      "pinyin": "bèi",
+      "meaning": "a palm-tree",
       "script": "Traditional",
       "hskLevel": null,
       "subtlexRank": null,
@@ -16899,6 +16933,17 @@
       "glyph": "椪",
       "pinyin": "pèng",
       "meaning": "Machilus nanmu, variety of evergreen",
+      "script": "Common",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:楪",
+      "glyph": "楪",
+      "pinyin": "dié",
+      "meaning": "small dish; window",
       "script": "Common",
       "hskLevel": null,
       "subtlexRank": null,
@@ -17038,17 +17083,6 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:櫥",
-      "glyph": "櫥",
-      "pinyin": "chú",
-      "meaning": "cabinet, wardrobe, cupboard",
-      "script": "Traditional",
-      "hskLevel": null,
-      "subtlexRank": null,
-      "chipolaRank": null,
-      "writtenRank": null
-    },
-    {
       "id": "Characters:櫸",
       "glyph": "櫸",
       "pinyin": "jǔ",
@@ -17076,6 +17110,17 @@
       "pinyin": "jué",
       "meaning": "to hiccough; to dig out to expand",
       "script": "Common",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:歀",
+      "glyph": "歀",
+      "pinyin": "kuǎn",
+      "meaning": "(same as 款) an item, article; clause, fund",
+      "script": null,
       "hskLevel": null,
       "subtlexRank": null,
       "chipolaRank": null,
@@ -17148,10 +17193,10 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:洰",
-      "glyph": "洰",
-      "pinyin": "jù",
-      "meaning": "ditch, gutter; canal, channel",
+      "id": "Characters:洑",
+      "glyph": "洑",
+      "pinyin": "fú",
+      "meaning": "undercurrent eddy",
       "script": "Common",
       "hskLevel": null,
       "subtlexRank": null,
@@ -17203,11 +17248,11 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:滊",
-      "glyph": "滊",
-      "pinyin": "xì / xiē",
-      "meaning": "name of a river",
-      "script": "Common",
+      "id": "Characters:滺",
+      "glyph": "滺",
+      "pinyin": "yōu",
+      "meaning": "flow",
+      "script": null,
       "hskLevel": null,
       "subtlexRank": null,
       "chipolaRank": null,
@@ -17228,7 +17273,7 @@
       "id": "Characters:澠",
       "glyph": "澠",
       "pinyin": "miǎn / shéng",
-      "meaning": "used in 澠池 / 渑池 (Miǎn chí) (the name of a place in Henan)",
+      "meaning": "name of a river in Shandong",
       "script": "Traditional",
       "hskLevel": null,
       "subtlexRank": null,
@@ -17240,6 +17285,17 @@
       "glyph": "炏",
       "pinyin": "kài / yán",
       "meaning": "(historical) the same use as 烗; blazing fire",
+      "script": "Common",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:炗",
+      "glyph": "炗",
+      "pinyin": "guāng",
+      "meaning": "old variant of 光 (guāng)",
       "script": "Common",
       "hskLevel": null,
       "subtlexRank": null,
@@ -17263,6 +17319,17 @@
       "pinyin": "hōng / kòng",
       "meaning": "(archaic) angry appearance",
       "script": "Common",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:焫",
+      "glyph": "焫",
+      "pinyin": "ruò",
+      "meaning": "(Cantonese, Hakka) (of hot objects) to burn; to scald; to sear; (Cantonese, Hakka) very hot; scalding",
+      "script": null,
       "hskLevel": null,
       "subtlexRank": null,
       "chipolaRank": null,
@@ -17324,6 +17391,17 @@
       "writtenRank": null
     },
     {
+      "id": "Characters:牁",
+      "glyph": "牁",
+      "pinyin": "kē",
+      "meaning": "(used in place names); Taiwan pr. [ge1]",
+      "script": "Common",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
       "id": "Characters:牤",
       "glyph": "牤",
       "pinyin": "māng",
@@ -17339,17 +17417,6 @@
       "glyph": "牮",
       "pinyin": "jiàn",
       "meaning": "a prop, beam",
-      "script": "Common",
-      "hskLevel": null,
-      "subtlexRank": null,
-      "chipolaRank": null,
-      "writtenRank": null
-    },
-    {
-      "id": "Characters:犎",
-      "glyph": "犎",
-      "pinyin": "fēng",
-      "meaning": "the zebu, or humped-ox",
       "script": "Common",
       "hskLevel": null,
       "subtlexRank": null,
@@ -17423,6 +17490,17 @@
       "writtenRank": null
     },
     {
+      "id": "Characters:獼",
+      "glyph": "獼",
+      "pinyin": "mí",
+      "meaning": "macacus monkey",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
       "id": "Characters:玥",
       "glyph": "玥",
       "pinyin": "yuè",
@@ -17467,10 +17545,10 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:甪",
-      "glyph": "甪",
-      "pinyin": "lù",
-      "meaning": "to loose, take off, get rid of",
+      "id": "Characters:甽",
+      "glyph": "甽",
+      "pinyin": "zhèn / quǎn",
+      "meaning": "drain between fields, irrigation",
       "script": "Common",
       "hskLevel": null,
       "subtlexRank": null,
@@ -17489,11 +17567,33 @@
       "writtenRank": null
     },
     {
+      "id": "Characters:痯",
+      "glyph": "痯",
+      "pinyin": "guǎn",
+      "meaning": "ill-looking",
+      "script": "Common",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
       "id": "Characters:癟",
       "glyph": "癟",
       "pinyin": "biě",
       "meaning": "shrivelled up, dried up; vexed",
       "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:皁",
+      "glyph": "皁",
+      "pinyin": "zào",
+      "meaning": "black; police runners, from the black clothes formerly worn by them",
+      "script": "Common",
       "hskLevel": null,
       "subtlexRank": null,
       "chipolaRank": null,
@@ -17558,7 +17658,7 @@
       "id": "Characters:礡",
       "glyph": "礡",
       "pinyin": "bó",
-      "meaning": "used in 磅礡 / 磅礴 (páng bó)",
+      "meaning": "fill, extend",
       "script": "Traditional",
       "hskLevel": null,
       "subtlexRank": null,
@@ -17593,6 +17693,17 @@
       "pinyin": "biǎn",
       "meaning": "hyacinth bean, haricot",
       "script": "Common",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:穪",
+      "glyph": "穪",
+      "pinyin": "chēng",
+      "meaning": "to praise",
+      "script": null,
       "hskLevel": null,
       "subtlexRank": null,
       "chipolaRank": null,
@@ -17676,6 +17787,28 @@
       "writtenRank": null
     },
     {
+      "id": "Characters:粛",
+      "glyph": "粛",
+      "pinyin": "sù",
+      "meaning": "pay respects; reverently",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:糭",
+      "glyph": "糭",
+      "pinyin": "zòng",
+      "meaning": "rice dumpling",
+      "script": "Common",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
       "id": "Characters:紥",
       "glyph": "紥",
       "pinyin": "zā / zhā",
@@ -17709,6 +17842,28 @@
       "writtenRank": null
     },
     {
+      "id": "Characters:継",
+      "glyph": "継",
+      "pinyin": "jì",
+      "meaning": "continue, maintain, carry on",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:綞",
+      "glyph": "綞",
+      "pinyin": "duǒ",
+      "meaning": "a kind of thin silk",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
       "id": "Characters:綷",
       "glyph": "綷",
       "pinyin": "cuì",
@@ -17720,21 +17875,21 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:罓",
-      "glyph": "罓",
-      "pinyin": "gāng / wǎng",
-      "meaning": "(recorded component-name reading) net",
-      "script": "Common",
+      "id": "Characters:繂",
+      "glyph": "繂",
+      "pinyin": "lǜ",
+      "meaning": "to let down slowly",
+      "script": "Traditional",
       "hskLevel": null,
       "subtlexRank": null,
       "chipolaRank": null,
       "writtenRank": null
     },
     {
-      "id": "Characters:耂",
-      "glyph": "耂",
-      "pinyin": "lǎo",
-      "meaning": "old, aged; experienced; component form of 老",
+      "id": "Characters:繋",
+      "glyph": "繋",
+      "pinyin": "jì / xì",
+      "meaning": "attach, connect, unite, fasten",
       "script": "Common",
       "hskLevel": null,
       "subtlexRank": null,
@@ -17758,6 +17913,17 @@
       "pinyin": "huō / hé",
       "meaning": "till, dig",
       "script": "Common",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:聻",
+      "glyph": "聻",
+      "pinyin": "nǐ",
+      "meaning": "death of a disembodied spirit; depraved",
+      "script": "Traditional",
       "hskLevel": null,
       "subtlexRank": null,
       "chipolaRank": null,
@@ -17874,6 +18040,17 @@
       "writtenRank": null
     },
     {
+      "id": "Characters:蒀",
+      "glyph": "蒀",
+      "pinyin": "yūn",
+      "meaning": "variant of 蒕",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
       "id": "Characters:蒎",
       "glyph": "蒎",
       "pinyin": "pài",
@@ -17885,11 +18062,11 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:蕑",
-      "glyph": "蕑",
-      "pinyin": "jiān",
-      "meaning": "Valeriana villosa, climbing plant",
-      "script": "Traditional",
+      "id": "Characters:蒕",
+      "glyph": "蒕",
+      "pinyin": "yūn",
+      "meaning": "in 葐蒕: luxuriant growth; fragrance; plant name, also called 萬年青",
+      "script": null,
       "hskLevel": null,
       "subtlexRank": null,
       "chipolaRank": null,
@@ -17940,10 +18117,10 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:螄",
-      "glyph": "螄",
-      "pinyin": "sī",
-      "meaning": "snail",
+      "id": "Characters:虆",
+      "glyph": "虆",
+      "pinyin": "léi",
+      "meaning": "to entwine; creeper; bramble; (literary) basket for carrying soil",
       "script": "Traditional",
       "hskLevel": null,
       "subtlexRank": null,
@@ -17951,10 +18128,10 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:蟈",
-      "glyph": "蟈",
-      "pinyin": "guō",
-      "meaning": "small green frog; cicada",
+      "id": "Characters:螄",
+      "glyph": "螄",
+      "pinyin": "sī",
+      "meaning": "snail",
       "script": "Traditional",
       "hskLevel": null,
       "subtlexRank": null,
@@ -18039,10 +18216,43 @@
       "writtenRank": null
     },
     {
+      "id": "Characters:襍",
+      "glyph": "襍",
+      "pinyin": "zá",
+      "meaning": "variant of 雜 / 杂 (zá)",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
       "id": "Characters:訁",
       "glyph": "訁",
       "pinyin": "yán",
       "meaning": "words, speech; speak, say; component form of 言",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:訑",
+      "glyph": "訑",
+      "pinyin": "yí",
+      "meaning": "arrogant; mean",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:訩",
+      "glyph": "訩",
+      "pinyin": "xiōng",
+      "meaning": "noisily; uproarious; troublesome",
       "script": "Traditional",
       "hskLevel": null,
       "subtlexRank": null,
@@ -18094,6 +18304,17 @@
       "writtenRank": null
     },
     {
+      "id": "Characters:豓",
+      "glyph": "豓",
+      "pinyin": "yàn",
+      "meaning": "old variant of 豔 / 艳 (yàn)",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
       "id": "Characters:豙",
       "glyph": "豙",
       "pinyin": "yì",
@@ -18121,6 +18342,17 @@
       "pinyin": "kūn",
       "meaning": "to root, gnaw",
       "script": "Common",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:貟",
+      "glyph": "貟",
+      "pinyin": "yuán",
+      "meaning": "old variant of 員 / 员 (yuán)",
+      "script": "Traditional",
       "hskLevel": null,
       "subtlexRank": null,
       "chipolaRank": null,
@@ -18171,11 +18403,33 @@
       "writtenRank": null
     },
     {
+      "id": "Characters:贑",
+      "glyph": "贑",
+      "pinyin": "gàn",
+      "meaning": "variant of 贛 / 赣 (Gàn)",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
       "id": "Characters:赸",
       "glyph": "赸",
       "pinyin": "shàn",
       "meaning": "abuse, slander; vilify; ridicule",
       "script": "Common",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:躘",
+      "glyph": "躘",
+      "pinyin": "lóng",
+      "meaning": "to walk",
+      "script": "Traditional",
       "hskLevel": null,
       "subtlexRank": null,
       "chipolaRank": null,
@@ -18208,6 +18462,17 @@
       "glyph": "躪",
       "pinyin": "lìn",
       "meaning": "trample down, oppress, overrun",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:軤",
+      "glyph": "軤",
+      "pinyin": "hū",
+      "meaning": "surname Hu",
       "script": "Traditional",
       "hskLevel": null,
       "subtlexRank": null,
@@ -18270,6 +18535,17 @@
       "writtenRank": null
     },
     {
+      "id": "Characters:醓",
+      "glyph": "醓",
+      "pinyin": "tǎn",
+      "meaning": "brine of pickled meat",
+      "script": "Common",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
       "id": "Characters:釺",
       "glyph": "釺",
       "pinyin": "qiān",
@@ -18314,6 +18590,17 @@
       "writtenRank": null
     },
     {
+      "id": "Characters:鉝",
+      "glyph": "鉝",
+      "pinyin": "lì",
+      "meaning": "livermorium (chemistry); (old) (Italian) lira (loanword); (archaic) type of food vessel used in Funan 扶南 (Fú nán)",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
       "id": "Characters:鉧",
       "glyph": "鉧",
       "pinyin": "mǔ",
@@ -18336,11 +18623,11 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:銨",
-      "glyph": "銨",
-      "pinyin": "ǎn",
-      "meaning": "ammonium",
-      "script": "Traditional",
+      "id": "Characters:銕",
+      "glyph": "銕",
+      "pinyin": "tiě",
+      "meaning": "old variant of 鐵 / 铁 (tiě)",
+      "script": "Common",
       "hskLevel": null,
       "subtlexRank": null,
       "chipolaRank": null,
@@ -18391,6 +18678,17 @@
       "writtenRank": null
     },
     {
+      "id": "Characters:錀",
+      "glyph": "錀",
+      "pinyin": "lún / fān / luán",
+      "meaning": "(metal); roentgenium (chemistry)",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
       "id": "Characters:錒",
       "glyph": "錒",
       "pinyin": "ā",
@@ -18424,10 +18722,32 @@
       "writtenRank": null
     },
     {
+      "id": "Characters:鍶",
+      "glyph": "鍶",
+      "pinyin": "sōng / sī",
+      "meaning": "strontium (element 38, Sr); an iron utensil",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
       "id": "Characters:鎊",
       "glyph": "鎊",
       "pinyin": "bàng",
       "meaning": "pound sterling; to scrape",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:鐽",
+      "glyph": "鐽",
+      "pinyin": "dá",
+      "meaning": "darmstadtium (chemistry)",
       "script": "Traditional",
       "hskLevel": null,
       "subtlexRank": null,
@@ -18534,10 +18854,54 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:韃",
-      "glyph": "韃",
-      "pinyin": "dá",
-      "meaning": "the Tatars",
+      "id": "Characters:頕",
+      "glyph": "頕",
+      "pinyin": "dān",
+      "meaning": "(Cant.) to raise the head",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:頾",
+      "glyph": "頾",
+      "pinyin": "zī",
+      "meaning": "beard",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:颮",
+      "glyph": "颮",
+      "pinyin": "biāo",
+      "meaning": "whirlwind",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:飀",
+      "glyph": "飀",
+      "pinyin": "liú",
+      "meaning": "soughing of wind",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:飈",
+      "glyph": "飈",
+      "pinyin": "biāo",
+      "meaning": "variant of 飆 / 飙 (biāo)",
       "script": "Traditional",
       "hskLevel": null,
       "subtlexRank": null,
@@ -18570,7 +18934,7 @@
       "id": "Characters:餎",
       "glyph": "餎",
       "pinyin": "le / gē",
-      "meaning": "used in 餄餎 / 饸饹 (hé le)",
+      "meaning": "(餄餎) buckwheat noodles",
       "script": "Traditional",
       "hskLevel": null,
       "subtlexRank": null,
@@ -18582,6 +18946,17 @@
       "glyph": "餑",
       "pinyin": "bō",
       "meaning": "ferrule; cakes, biscuits",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:餳",
+      "glyph": "餳",
+      "pinyin": "táng / xíng",
+      "meaning": "sugar, syrup; malt sugar; sticky",
       "script": "Traditional",
       "hskLevel": null,
       "subtlexRank": null,
@@ -18655,6 +19030,83 @@
       "writtenRank": null
     },
     {
+      "id": "Characters:骽",
+      "glyph": "骽",
+      "pinyin": "tuǐ",
+      "meaning": "hip bone; old variant of 腿 (tuǐ)",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:髵",
+      "glyph": "髵",
+      "pinyin": "ér",
+      "meaning": "whiskers, bristles on the jaws of an animal",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:鬦",
+      "glyph": "鬦",
+      "pinyin": "dòu",
+      "meaning": "variant of 鬭 / 斗 (dòu)",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:魢",
+      "glyph": "魢",
+      "pinyin": "jǐ",
+      "meaning": "(bound form) fish of genus Girella",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:魺",
+      "glyph": "魺",
+      "pinyin": "hé",
+      "meaning": "(archaic) blowfish",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:鮿",
+      "glyph": "鮿",
+      "pinyin": "zhé",
+      "meaning": "(fresh-water fish)",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:鯄",
+      "glyph": "鯄",
+      "pinyin": "qiú",
+      "meaning": "Lepidotrigla strauchi",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
       "id": "Characters:鯧",
       "glyph": "鯧",
       "pinyin": "chāng",
@@ -18688,10 +19140,32 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:鰣",
-      "glyph": "鰣",
-      "pinyin": "shí",
-      "meaning": "Reeves' shad (Tenualosa reevesii); ilish, hilsa shad (Tenualosa ilisha)",
+      "id": "Characters:鰛",
+      "glyph": "鰛",
+      "pinyin": "wēn",
+      "meaning": "sardine",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:鰦",
+      "glyph": "鰦",
+      "pinyin": "zī",
+      "meaning": "(archaic) a kind of black fish; bad person (Cantonese slang)",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:鰮",
+      "glyph": "鰮",
+      "pinyin": "wēn",
+      "meaning": "sardine",
       "script": "Traditional",
       "hskLevel": null,
       "subtlexRank": null,
@@ -18714,6 +19188,17 @@
       "glyph": "鱠",
       "pinyin": "kuài",
       "meaning": "minced fish; hash",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:鱭",
+      "glyph": "鱭",
+      "pinyin": "jì",
+      "meaning": "Coilia nasus",
       "script": "Traditional",
       "hskLevel": null,
       "subtlexRank": null,
@@ -18776,10 +19261,10 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:鵾",
-      "glyph": "鵾",
-      "pinyin": "kūn",
-      "meaning": "a bird resembling the crane",
+      "id": "Characters:鶖",
+      "glyph": "鶖",
+      "pinyin": "qiū",
+      "meaning": "large waterfowl with naked head; Garrulus glandarius",
       "script": "Traditional",
       "hskLevel": null,
       "subtlexRank": null,
@@ -18787,10 +19272,10 @@
       "writtenRank": null
     },
     {
-      "id": "Characters:鶖",
-      "glyph": "鶖",
-      "pinyin": "qiū",
-      "meaning": "large waterfowl with naked head; Garrulus glandarius",
+      "id": "Characters:鶵",
+      "glyph": "鶵",
+      "pinyin": "chú",
+      "meaning": "variant of 雛 / 雏 (chú)",
       "script": "Traditional",
       "hskLevel": null,
       "subtlexRank": null,
@@ -18831,10 +19316,43 @@
       "writtenRank": null
     },
     {
+      "id": "Characters:麕",
+      "glyph": "麕",
+      "pinyin": "jūn",
+      "meaning": "variant of 麇 (jūn)",
+      "script": "Common",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:鼅",
+      "glyph": "鼅",
+      "pinyin": "zhī",
+      "meaning": "old variant of 蜘 (zhī)",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
       "id": "Characters:齙",
       "glyph": "齙",
       "pinyin": "bāo",
       "meaning": "projecting teeth",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:龎",
+      "glyph": "龎",
+      "pinyin": "páng",
+      "meaning": "variant of 龐 / 庞 (páng), huge; enormous",
       "script": "Traditional",
       "hskLevel": null,
       "subtlexRank": null,
@@ -18880,6 +19398,215 @@
       "pinyin": "gān",
       "meaning": "sunlight; the rays of the sun",
       "script": "Common",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:𠔉",
+      "glyph": "𠔉",
+      "pinyin": "juàn",
+      "meaning": "a roll",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:𠖥",
+      "glyph": "𠖥",
+      "pinyin": "chǒng",
+      "meaning": "kindness, grace, esteem",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:𠬶",
+      "glyph": "𠬶",
+      "pinyin": "jìn",
+      "meaning": "to invade",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:𠯑",
+      "glyph": "𠯑",
+      "pinyin": "guā",
+      "meaning": "tongue",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:𡍮",
+      "glyph": "𡍮",
+      "pinyin": "chuí",
+      "meaning": "to droop; descend",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:𡗗",
+      "glyph": "𡗗",
+      "pinyin": "pěng",
+      "meaning": "folded hands",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:𡨄",
+      "glyph": "𡨄",
+      "pinyin": "xià",
+      "meaning": "to stop up",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:𣪠",
+      "glyph": "𣪠",
+      "pinyin": "jī",
+      "meaning": "to attack",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:𤆍",
+      "glyph": "𤆍",
+      "pinyin": "chì",
+      "meaning": "red; communist, 'red'; bare",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:𥝢",
+      "glyph": "𥝢",
+      "pinyin": "lì",
+      "meaning": "to take advantage of; sharp (of weapons); profitable; profit",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:𧢝",
+      "glyph": "𧢝",
+      "pinyin": "lì",
+      "meaning": "(Cant.) to stare angrily",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:𨭎",
+      "glyph": "𨭎",
+      "pinyin": "xǐ",
+      "meaning": "seaborgium (chemistry)",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:𪘲",
+      "glyph": "𪘲",
+      "pinyin": "yá",
+      "meaning": "(Cant.) to grin, smile",
+      "script": "Traditional",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:𪨊",
+      "glyph": "𪨊",
+      "pinyin": "sóng",
+      "meaning": "(coll.) semen; (coll.) weak and incompetent",
+      "script": "Simplified",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:𬛸",
+      "glyph": "𬛸",
+      "pinyin": "niē",
+      "meaning": "to fill up; hole",
+      "script": null,
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:𬜯",
+      "glyph": "𬜯",
+      "pinyin": "liǎng",
+      "meaning": "name of a variety of grass",
+      "script": "Simplified",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:𬭸",
+      "glyph": "𬭸",
+      "pinyin": "lín",
+      "meaning": "phosphonium",
+      "script": "Simplified",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:𰃮",
+      "glyph": "𰃮",
+      "pinyin": "xué",
+      "meaning": "to learn",
+      "script": "Simplified",
+      "hskLevel": null,
+      "subtlexRank": null,
+      "chipolaRank": null,
+      "writtenRank": null
+    },
+    {
+      "id": "Characters:𰸊",
+      "glyph": "𰸊",
+      "pinyin": "guì",
+      "meaning": "to urinate; to pass urine; to empty the bladder; to make water; weary, tired, fatigued",
+      "script": "Simplified",
       "hskLevel": null,
       "subtlexRank": null,
       "chipolaRank": null,

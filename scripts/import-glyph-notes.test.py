@@ -77,8 +77,11 @@ class GlyphNotesTests(unittest.TestCase):
                 self.assertEqual(entry['textSha256'], importer.sha(original['etymology_text'].encode('utf-8')))
                 self.assertEqual(entry['etymologyTemplates'], original.get('etymology_templates', []))
                 self.assertEqual(entry['etymologyNumber'], original.get('etymology_number'))
-                self.assertTrue(entry['glyphOriginEvidence'])
-                self.assertTrue(all(template in original['etymology_templates'] for template in entry['glyphOriginEvidence']))
+                if entry['textScope'] == 'chinese-etymology-without-glyph-template':
+                    self.assertEqual(entry['glyphOriginEvidence'], [])
+                else:
+                    self.assertTrue(entry['glyphOriginEvidence'])
+                    self.assertTrue(all(template in original['etymology_templates'] for template in entry['glyphOriginEvidence']))
                 self.assertEqual(self.wiki_lines[locator['subsetLine'] - 1], line)
                 self.assertEqual(locator['rawLineSha256'], importer.sha(line))
                 self.assertNotIn(locator['sourceLine'], seen)
@@ -106,6 +109,27 @@ class GlyphNotesTests(unittest.TestCase):
         self.assertEqual(entries[0]['text'], 'Phono-semantic compound (形聲 /形声): semantic 鼻 + phonetic 囊 (OC *naːŋ).')
         self.assertEqual(entries[0]['textScope'], 'glyph-origin-only')
         self.assertEqual(self.indexes['makemeahanzi']['records']['Characters:齉']['status'], 'no-exact-headword')
+
+    def test_fallback_entries_apply_only_when_character_has_no_other_etymology(self):
+        index = self.indexes['wiktionary']
+        primary_glyphs = {
+            glyph for glyph, character in self.characters['wiktionary'].items()
+            if any(entry['textScope'] != 'chinese-etymology-without-glyph-template' for entry in character['entries'])
+        }
+        eligible_missing = importer.characters_with_no_etymology(primary_glyphs)
+        for glyph in ('做', '吧', '哪', '另', '傻', '咱', '卫', '啥', '沉', '炖', '羡'):
+            self.assertEqual(index['records'][f'Characters:{glyph}']['status'], 'exact-headword')
+            entries = self.characters['wiktionary'][glyph]['entries']
+            self.assertTrue(entries)
+            self.assertTrue(all(e['textScope'] == 'chinese-etymology-without-glyph-template' and e['glyphOriginEvidence'] == [] for e in entries))
+        for broken in ('啪', '妳', '砸', '肮'):
+            self.assertEqual(self.characters['wiktionary'][broken]['entries'], [])
+            self.assertEqual(index['records'][f'Characters:{broken}']['status'], 'no-exact-headword')
+        for glyph, character in self.characters['wiktionary'].items():
+            for entry in character['entries']:
+                if entry['textScope'] == 'chinese-etymology-without-glyph-template':
+                    self.assertIn(glyph, eligible_missing)
+                    self.assertEqual(index['records'][f'Characters:{glyph}']['status'], 'exact-headword')
 
     def test_every_identity_keeps_exact_scope_and_candidates_cannot_be_definitions(self):
         for source_id, index in self.indexes.items():

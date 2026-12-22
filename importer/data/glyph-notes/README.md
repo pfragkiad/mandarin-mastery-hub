@@ -43,11 +43,17 @@ license: LGPL-3.0-or-later, separate from the graphics' Arphic license.
 
 Wiktionary runtime rows must have exact one-code-point headwords, `lang_code=zh`,
 `pos=character`, nonempty text and an explicit recorded glyph-origin template
-from the importer's small allowlist. Plain `etymology_text`, `zh-see`, lexical
-borrowing and dialectal contraction alone do not qualify. All other subset rows
-stay available here and are listed with exact locators/reasons in the
-[offline audit](../../../reports/glyph-notes-import.json). This is a conservative
-scope gate, not a judgment that held prose lacks useful historical material.
+from the importer's small allowlist (`GLYPH_TEMPLATES`), except for a narrow
+fallback pass: when an existing `Characters` entry has **no etymologies at all**
+(no Howell, Shuowen, templated Wiktionary, inherited Traditional, or
+related-form entry), cleaned `pos=character` Chinese (`zh`) entries without
+`GLYPH_TEMPLATES` that produce non-empty display text are admitted under
+`textScope=chinese-etymology-without-glyph-template` and flagged with an
+asterisk (`*`) note in the UI. Broken scrapes (`zh-pron`, `q`, definition-only
+`;`-lines) and entries that filter empty under `wiktionaryDisplayText` stay
+held, as do all non-`GLYPH_TEMPLATES` rows for characters that already have any
+etymology. All held subset rows stay available here and are listed with exact
+locators/reasons in the [offline audit](../../../reports/glyph-notes-import.json).
 
 The full selected `etymology_text` and every `etymology_templates` record are
 unchanged. Templates qualifying a row are additionally identified as

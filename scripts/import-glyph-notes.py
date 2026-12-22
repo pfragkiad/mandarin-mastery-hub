@@ -134,6 +134,9 @@ def load_sources():
     return manifest, dictionary.splitlines(keepends=True), lines
 
 
+NOISE_TEMPLATES = frozenset({'zh-pron', 'q'})
+
+
 def wiktionary_selection(row):
     if row.get('lang_code') != 'zh':
         return [], 'not-Chinese-section'
@@ -142,6 +145,76 @@ def wiktionary_selection(row):
     evidence = [template for template in row.get('etymology_templates', [])
                 if template.get('name') in GLYPH_TEMPLATES and template.get('expansion', '').strip()]
     return evidence, None if evidence else 'no-explicit-glyph-origin-template'
+
+
+def wiktionary_fallback_eligible_text(row):
+    templates = {template.get('name') for template in row.get('etymology_templates', [])}
+    if templates & NOISE_TEMPLATES:
+        return False
+    lines = [line.strip() for line in row.get('etymology_text', '').splitlines() if line.strip()]
+    return any(not line.startswith(';') for line in lines)
+
+
+def displayable_wiktionary_texts(texts):
+    if not texts:
+        return []
+    import subprocess
+    script = (
+        "import { readFileSync } from 'node:fs';\n"
+        "import { pathToFileURL } from 'node:url';\n"
+        "import { createJiti } from 'jiti';\n"
+        "const root = process.cwd();\n"
+        "const jiti = createJiti(root + '/package.json', { alias: { '@': root + '/src' }, fsCache: false });\n"
+        "const { wiktionaryDisplayText } = await jiti.import(pathToFileURL(root + '/src/lib/wiktionary-structure.ts').href);\n"
+        "const items = JSON.parse(readFileSync(0, 'utf8'));\n"
+        "process.stdout.write(JSON.stringify(items.map(t => wiktionaryDisplayText(t).trim().length > 0)));\n"
+    )
+    return json.loads(subprocess.run(
+        ['node', '--input-type=module', '-e', script],
+        input=json.dumps(texts, ensure_ascii=False).encode('utf-8'),
+        stdout=subprocess.PIPE, stderr=subprocess.PIPE, cwd=ROOT, check=True,
+    ).stdout)
+
+
+def make_wiktionary_entry(wiki, number, subset_line, line, row, scope, evidence):
+    glyph, text = row['word'], row['etymology_text']
+    url = f'https://en.wiktionary.org/wiki/{quote(glyph, safe="")}#Chinese'
+    return {
+        'id': f'wiktionary:zh:{ord(glyph):x}:line-{number}', 'sourceId': 'wiktionary',
+        'headword': glyph, 'contentKind': 'glyph-origin-explanation', 'language': 'en', 'text': text,
+        'textSha256': sha(text.encode('utf-8')), 'textScope': scope,
+        'sourceLanguage': row['lang_code'], 'sourcePos': row['pos'],
+        'etymologyNumber': row.get('etymology_number'),
+        'etymologyTemplates': row.get('etymology_templates', []), 'glyphOriginEvidence': evidence,
+        'reviewStatus': 'unreviewed-source-material', 'historicalRoleVerified': False,
+        'sourceUrl': url, 'historyUrl': url.split('#')[0] + '?action=history',
+        'sourceRecord': {'file': wiki['subset'], 'sha256': wiki['subsetSha256'],
+                         'revision': 'sha256:' + wiki['archive']['sha256'],
+                         'locator': {'sourceLine': number, 'subsetLine': subset_line, 'rawLineSha256': sha(line)}},
+    }
+
+
+def characters_with_no_etymology(wiktionary_primary):
+    cat_chars = read_json(ROOT / 'public/data/catalog_ids.json')['characters']
+    etym_idx = read_json(ROOT / 'public/data/etymology/index.json')
+    shard_cache = {}
+    missing = set()
+    for glyph in cat_chars:
+        if glyph in wiktionary_primary:
+            continue
+        target = etym_idx['records'].get(f'Characters:{glyph}')
+        if target and target['glyph'] == glyph:
+            if target['status'] == 'exact-headword':
+                continue
+            if target['status'] == 'no-exact-headword':
+                rel = target['file']
+                if rel not in shard_cache:
+                    shard_cache[rel] = read_json(ROOT / 'public/data/etymology' / rel)['characters']
+                ch = shard_cache[rel].get(glyph, {})
+                if any(sug.get('entryIds') for sug in ch.get('relatedFormSuggestions', [])):
+                    continue
+        missing.add(glyph)
+    return missing
 
 
 def text_scope(text, evidence):
@@ -175,6 +248,7 @@ def source_entries(manifest, mmh_lines, wiki_lines):
                              'locator': {'line': number, 'rawLineSha256': sha(line)}},
         })
     wiki = manifest['wiktionary']
+    fallback_pool = []
     for subset_line, (number, line) in enumerate(zip(wiki['sourceLines'], wiki_lines), 1):
         row = json.loads(line)
         glyph, text = row['word'], row['etymology_text']
@@ -182,24 +256,29 @@ def source_entries(manifest, mmh_lines, wiki_lines):
             raise ValueError('Invalid frozen Wiktionary headword/text')
         evidence, reason = wiktionary_selection(row)
         if reason:
-            held.append({'headword': glyph, 'sourceLine': number, 'subsetLine': subset_line,
+            held_item = {'headword': glyph, 'sourceLine': number, 'subsetLine': subset_line,
                          'pos': row.get('pos'), 'etymologyNumber': row.get('etymology_number'),
-                         'reason': reason, 'textSha256': sha(text.encode('utf-8'))})
+                         'reason': reason, 'textSha256': sha(text.encode('utf-8'))}
+            if reason == 'no-explicit-glyph-origin-template' and wiktionary_fallback_eligible_text(row):
+                fallback_pool.append((number, subset_line, line, row, held_item))
+            else:
+                held.append(held_item)
             continue
-        url = f'https://en.wiktionary.org/wiki/{quote(glyph, safe="")}#Chinese'
-        by_source['wiktionary'][glyph].append({
-            'id': f'wiktionary:zh:{ord(glyph):x}:line-{number}', 'sourceId': 'wiktionary',
-            'headword': glyph, 'contentKind': 'glyph-origin-explanation', 'language': 'en', 'text': text,
-            'textSha256': sha(text.encode('utf-8')), 'textScope': text_scope(text, evidence),
-            'sourceLanguage': row['lang_code'], 'sourcePos': row['pos'],
-            'etymologyNumber': row.get('etymology_number'),
-            'etymologyTemplates': row.get('etymology_templates', []), 'glyphOriginEvidence': evidence,
-            'reviewStatus': 'unreviewed-source-material', 'historicalRoleVerified': False,
-            'sourceUrl': url, 'historyUrl': url.split('#')[0] + '?action=history',
-            'sourceRecord': {'file': wiki['subset'], 'sha256': wiki['subsetSha256'],
-                             'revision': 'sha256:' + wiki['archive']['sha256'],
-                             'locator': {'sourceLine': number, 'subsetLine': subset_line, 'rawLineSha256': sha(line)}},
-        })
+        by_source['wiktionary'][glyph].append(
+            make_wiktionary_entry(wiki, number, subset_line, line, row, text_scope(text, evidence), evidence))
+    missing_glyphs = characters_with_no_etymology(by_source['wiktionary'])
+    missing_pool = [item for item in fallback_pool if item[3]['word'] in missing_glyphs]
+    for item in fallback_pool:
+        if item[3]['word'] not in missing_glyphs:
+            held.append(item[4])
+    keep_flags = displayable_wiktionary_texts([item[3]['etymology_text'] for item in missing_pool])
+    for (number, subset_line, line, row, held_item), keep in zip(missing_pool, keep_flags):
+        if not keep:
+            held.append(held_item)
+            continue
+        by_source['wiktionary'][row['word']].append(
+            make_wiktionary_entry(wiki, number, subset_line, line, row, 'chinese-etymology-without-glyph-template', []))
+    held.sort(key=lambda item: item['sourceLine'])
     return by_source, held
 
 

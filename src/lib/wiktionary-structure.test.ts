@@ -94,10 +94,11 @@ describe('recorded Wiktionary presentation', () => {
         expect(wiktionarySourceText(blocks)).toBe(entry.text);
         expect(wiktionaryInline(entry.text).map(t => t.text).join('')).toBe(entry.text);
         expect(wiktionaryReadings(entry.text).map(t => t.text).join('')).toBe(entry.text);
+        expect(blocks.some(b => b.kind === 'compound' || b.kind === 'path' || (b.kind === 'prose' && wiktionaryDisplayText(b.text).trim().length > 0))).toBe(true);
         count++;
       }
     }
-    expect(count).toBe(9258);
+    expect(count).toBe(9425);
   });
 });
 
@@ -133,7 +134,7 @@ describe('presentation-only repeated passage suppression', () => {
         duplicates += character.entries.length - groups.length;
       }
     }
-    expect(duplicates).toBe(1241);
+    expect(duplicates).toBe(1248);
   });
 });
 
