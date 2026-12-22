@@ -75,5 +75,6 @@ use this frozen selection for the imported list, rather than the now-empty
 available-candidates CSV.
 
 See [the import report](../../../reports/wiktionary-character-import.md),
+[frontend handover](../../../reports/wiktionary-character-expansion-frontend-handoff.md),
 [runtime layout](../../../public/data/catalog.md) and
 [font guide](../../../public/fonts/wiktionary-character-expansion/README.md).

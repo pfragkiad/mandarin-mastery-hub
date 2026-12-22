@@ -1,5 +1,8 @@
 # Imported Wiktionary-related character gaps
 
+Frontend integration and acceptance details are in the
+[frontend handover](wiktionary-character-expansion-frontend-handoff.md).
+
 **2,311** exact Characters records were appended, preserving the previous 10,166
 raw tuples, existing recordings, IDs, trees and reviews. The library now has
 **12,438 selectable Characters** (12,477 raw rows, 39 pure components excluded).

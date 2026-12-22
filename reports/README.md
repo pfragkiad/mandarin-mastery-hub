@@ -1,5 +1,10 @@
 # Audit and review reports
 
+[Frontend handover for the character expansion](wiktionary-character-expansion-frontend-handoff.md)
+documents the shipped 2,311 additions, shared loading/lookup APIs, source and
+reading boundaries, etymology/usage behavior, exact font fallback, unavailable
+geometry, measured transfer sizes and frontend acceptance checks.
+
 [Imported Wiktionary-related characters](wiktionary-character-import.md) and
 [machine results](wiktionary-character-import.json) document the frozen 2,311
 additions, source coverage, retained uncertainties, exact font fallback and measured
