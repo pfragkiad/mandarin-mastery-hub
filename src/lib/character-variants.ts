@@ -43,6 +43,13 @@ export type RegionalForm = { glyph: string; taiwan: string[]; hongKong: string[]
 /** Classifications whose correspondence depends on meaning/context and so never share a card. */
 export const CONTEXT_DEPENDENT = 'context_dependent_not_error';
 
+/** Regional traditional pairs whose forms differ in meaning (顎 jaw vs 齶 palate),
+ *  so they must stay separate instead of sharing a Simplified / Traditional (TW) / (HK) selector. */
+const REGIONAL_TRADITIONAL_MEANING_DIFF = new Set(['腭', '顎', '齶']);
+
+/** One-to-one Simplified + Taiwan Traditional + Hong Kong Traditional triple with no meaning change. */
+export type RegionalTraditionalTriple = { simplified: string; taiwan: string; hongKong: string };
+
 /** Simplified-radical → Traditional Kangxi radical heading pairs that always share a card
  *  even when the simplified key also has a context-dependent form (卤 ↔ 鹵 are both Kangxi
  *  radical #197, while 滷 "gravy/brine" keeps its own card under Related characters). */
@@ -120,6 +127,49 @@ export function hydrateCharacterVariants(file: CharacterVariantFile) {
 export const scriptHead = (glyph: string) => characterVariants.head[glyph] ?? glyph;
 /** Simplified head first, then its recorded traditional forms; a lone glyph returns [glyph]. */
 export const scriptGroup = (glyph: string) => { const head = scriptHead(glyph); return [head, ...(characterVariants.groups[head] ?? [])]; };
+
+/** Clean Simplified + Traditional (TW) + Traditional (HK) triple when Taiwan and Hong Kong
+ *  record distinct one-to-one traditional shapes with no change of meaning (e.g. 湿 / 溼 / 濕).
+ *  Context-dependent sets (台/臺/檯, 参/參/蔘, 里/裏/裡), printed-shape pairs where HK uses the
+ *  simplified form (兑/兌), and meaning-differing pairs (腭/顎/齶) return null. */
+export function regionalTraditionalTriple(glyph: string): RegionalTraditionalTriple | null {
+  if (REGIONAL_TRADITIONAL_MEANING_DIFF.has(glyph)) return null;
+  const candidates = new Set<RegionalForm>();
+  for (const form of scriptGroup(glyph)) {
+    for (const entry of characterVariants.regional.get(form) ?? []) candidates.add(entry);
+  }
+  for (const entry of candidates) {
+    if (entry.taiwan.length !== 1 || entry.hongKong.length !== 1) continue;
+    const tw = entry.taiwan[0]!;
+    const hk = entry.hongKong[0]!;
+    if (tw === hk || REGIONAL_TRADITIONAL_MEANING_DIFF.has(tw) || REGIONAL_TRADITIONAL_MEANING_DIFF.has(hk)) continue;
+    if (characterVariants.relatedHead[tw] || characterVariants.relatedHead[hk] || characterVariants.related[tw] || characterVariants.related[hk]) continue;
+    const twHead = characterVariants.head[tw];
+    const hkHead = characterVariants.head[hk];
+    const simplified = twHead && hkHead ? (twHead === hkHead ? twHead : undefined) : (twHead ?? hkHead);
+    if (!simplified || simplified === tw || simplified === hk) continue;
+    if (glyph === simplified || glyph === tw || glyph === hk) return { simplified, taiwan: tw, hongKong: hk };
+  }
+  return null;
+}
+
+/** Forms offered in the Characters detail/practice form selector: adds the Taiwan/Hong Kong
+ *  traditional partner for clean one-to-one triples so all three switch directly at the top. */
+export function selectorScriptGroup(glyph: string): string[] {
+  const triple = regionalTraditionalTriple(glyph);
+  if (!triple) return scriptGroup(glyph);
+  const rest = (characterVariants.groups[triple.simplified] ?? []).filter(form => form !== triple.taiwan && form !== triple.hongKong);
+  return [triple.simplified, triple.taiwan, triple.hongKong, ...rest];
+}
+
+/** Region tag ('TW' or 'HK') for a traditional tile inside a clean three-form selector, else null. */
+export function regionalTraditionalTag(glyph: string, form: string): 'TW' | 'HK' | null {
+  const triple = regionalTraditionalTriple(glyph);
+  if (!triple) return null;
+  if (form === triple.taiwan) return 'TW';
+  if (form === triple.hongKong) return 'HK';
+  return null;
+}
 
 /** Context-dependent association set containing `glyph` (simplified key first), or [] when none. */
 export const relatedGroup = (glyph: string) => {

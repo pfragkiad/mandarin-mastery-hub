@@ -1,7 +1,7 @@
 import { readCatalog } from '@/test/catalog-fixture';
 import { readFileSync } from 'node:fs';
 import { beforeAll, describe, expect, it } from 'vitest';
-import { associationNote, characterVariants, hydrateCharacterVariants, oneToOnePairHint, regionalFormSentences, regionalFormsFor, relatedGroup, scriptGroup, scriptHead, VERIFIED_PAIR_HINT, verifiedOneToOneRow, type CharacterVariantFile } from './character-variants';
+import { associationNote, characterVariants, hydrateCharacterVariants, oneToOnePairHint, regionalFormSentences, regionalFormsFor, regionalTraditionalTag, regionalTraditionalTriple, relatedGroup, scriptGroup, scriptHead, selectorScriptGroup, VERIFIED_PAIR_HINT, verifiedOneToOneRow, type CharacterVariantFile } from './character-variants';
 import { splitReadings, isMultiReading } from '@/components/tutor/reading-speakers';
 
 beforeAll(() => hydrateCharacterVariants(JSON.parse(readFileSync('public/data/character-variants-v1.4.0.json', 'utf8')) as CharacterVariantFile));
@@ -140,5 +140,27 @@ describe('full 2013 & OpenCC variant audit coverage', () => {
     // 説 has its own card, so 说 still links to it without repeating the sentence.
     expect(regionalFormsFor('说').map(item => item.entry.glyph)).toEqual(['說']);
     expect(regionalFormSentences('粽')).toEqual(['For 糉: Taiwan writes 粽; Hong Kong writes 粽, 糉 or 糭.']);
+  });
+  it('surfaces clean Simplified + Traditional (TW)/(HK) triples in the selector without merging meaning-differing pairs', () => {
+    const cleanTriples: [string, string, string][] = [
+      ['湿', '溼', '濕'], ['说', '說', '説'], ['卫', '衛', '衞'], ['钩', '鉤', '鈎'],
+      ['娴', '嫻', '嫺'], ['缰', '韁', '繮'], ['蕴', '蘊', '藴'], ['酝', '醞', '醖'],
+      ['锐', '銳', '鋭'], ['阅', '閱', '閲'], ['缊', '縕', '緼'], ['辒', '轀', '輼'],
+      ['鲶', '鯰', '鮎'],
+    ];
+    for (const [simplified, tw, hk] of cleanTriples) {
+      for (const form of [simplified, tw, hk]) {
+        expect(regionalTraditionalTriple(form)).toEqual({ simplified, taiwan: tw, hongKong: hk });
+        expect(selectorScriptGroup(form).slice(0, 3)).toEqual([simplified, tw, hk]);
+        expect(regionalTraditionalTag(form, tw)).toBe('TW');
+        expect(regionalTraditionalTag(form, hk)).toBe('HK');
+        expect(regionalTraditionalTag(form, simplified)).toBeNull();
+      }
+    }
+    // Meaning-differing (顎 jaw vs 齶 palate), context-dependent, printed-shape and regional-only pairs stay out.
+    for (const excluded of ['腭', '顎', '齶', '台', '臺', '檯', '参', '參', '蔘', '里', '裏', '裡', '着', '著', '兑', '兌', '峰', '峯']) {
+      expect(regionalTraditionalTriple(excluded)).toBeNull();
+      expect(selectorScriptGroup(excluded)).toEqual(scriptGroup(excluded));
+    }
   });
 });

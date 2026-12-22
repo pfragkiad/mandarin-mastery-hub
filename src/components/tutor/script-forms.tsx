@@ -6,7 +6,7 @@ import { Link } from '@tanstack/react-router';
 import { ArrowLeftRight, ChevronDown, Globe } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { SourceInfo } from '@/components/tutor/source-info';
-import { associationNote, characterVariants, CONTEXT_DEPENDENT, oneToOnePairHint, regionalFormSentence, regionalFormsFor, relatedGroup, scriptGroup, verifiedOneToOneRow, type AssociationNote } from '@/lib/character-variants';
+import { associationNote, characterVariants, CONTEXT_DEPENDENT, oneToOnePairHint, regionalFormSentence, regionalFormsFor, regionalTraditionalTag, regionalTraditionalTriple, relatedGroup, scriptGroup, selectorScriptGroup, verifiedOneToOneRow, type AssociationNote, type RegionalForm } from '@/lib/character-variants';
 import { componentCardGlyphs, componentFamilyGroup } from '@/lib/component-families';
 import { resolveEtymology, type RelatedForm } from '@/lib/etymology';
 import { FormSwitchThumb } from './form-switch-thumb';
@@ -35,10 +35,11 @@ import type { CharactersSearch } from './characters-page';
 // form label and stroke count, no rank (Practice shows no ranks). `hideGlyph` (Recall) keeps
 // each tile's label and strokes but blurs the hanzi past reading so the answer never shows.
 export type ScriptFormKind = 'Characters' | 'Components';
-/** Library records of `kind` for each form in the glyph's script group (forms without a record drop out). */
+/** Library records of `kind` for each form in the glyph's selector script group (forms without a record drop out). */
 export function scriptFormRecords(glyph: string, kind: ScriptFormKind = 'Characters') {
   const records = new Map(libraryEntries(kind).map(entry => [entry.hanzi, entry]));
-  return scriptGroup(glyph).flatMap(form => { const entry = records.get(form); return entry ? [entry] : []; });
+  const group = kind === 'Characters' ? selectorScriptGroup(glyph) : scriptGroup(glyph);
+  return group.flatMap(form => { const entry = records.get(form); return entry ? [entry] : []; });
 }
 
 /** Records shown on one library card: Components use radical-family card groups
@@ -77,7 +78,12 @@ export function ScriptForms({ glyph, kind = 'Characters', destination = 'referen
   const family = grouping === 'card' && kind === 'Components' ? componentFamilyGroup(glyph) : undefined;
   const totalForms = forms.length + sourceVariants.length;
   if (totalForms < 2) return null;
-  const formLabel = (hanzi: string, script: string | undefined) => script === 'Traditional' ? 'Traditional' : family ? (hanzi === family.head ? 'Main form' : 'Variant') : 'Simplified';
+  const regionalTag = kind === 'Characters' && !family ? (hanzi: string) => regionalTraditionalTag(glyph, hanzi) : () => null;
+  const formLabel = (hanzi: string, script: string | undefined) => {
+    const tag = regionalTag(hanzi);
+    if (tag) return `Traditional (${tag})`;
+    return script === 'Traditional' ? 'Traditional' : family ? (hanzi === family.head ? 'Main form' : 'Variant') : 'Simplified';
+  };
   const baseSwitchNote = layout === 'switch' && hideLabel ? scriptFormsSwitchNote(forms, family) : null;
   const sourceVariantNote = sourceVariants.length > 0 ? <>Forms marked “Not in catalogue” are Unihan variants with etymology notes only — they have no character entry, stroke geometry or audio in the catalogue, so they cannot be opened.</> : null;
   const switchNote = baseSwitchNote && sourceVariantNote ? <>{baseSwitchNote}<br/>{sourceVariantNote}</> : baseSwitchNote ?? sourceVariantNote;
@@ -95,11 +101,12 @@ export function ScriptForms({ glyph, kind = 'Characters', destination = 'referen
       const rank = usageOrder.loaded ? usageRank(entry, kind, preferences.includeTraditional, rankSource) : null;
       const scriptName = formLabel(entry.hanzi, entry.script).toLowerCase();
       const strokes = entry.strokes !== undefined ? `${entry.strokes} ${entry.strokes === 1 ? 'stroke' : 'strokes'}` : 'Strokes not recorded';
-      const stamp = !hideGlyph && entry.script === 'Traditional' ? <TileStampHint glyph={entry.hanzi} traditional/> : null;
+      const isTraditionalTile = entry.script === 'Traditional' || Boolean(regionalTag(entry.hanzi));
+      const stamp = !hideGlyph && isTraditionalTile ? <TileStampHint glyph={entry.hanzi} traditional/> : null;
       const content = layout === 'switch'
         ? <>{stamp}<FormSwitchGlyph glyph={entry.hanzi} hidden={hideGlyph}/><span className="form-switch-text"><b>{formLabel(entry.hanzi, entry.script)}</b><small>{strokes}</small></span></>
         : <>{stamp}<strong lang="zh-CN">{entry.hanzi}</strong><span>{strokes}</span><small>{formLabel(entry.hanzi, entry.script)}{usageOrder.loaded && <> · {rank === null ? 'Unranked' : `${rankName} #${rank.toLocaleString('en-US')}`}</>}</small></>;
-      return <Button key={entry.id} asChild variant="ghost" className={`radical-form-choice ${entry.script === 'Traditional' ? 'is-traditional' : ''} ${selected ? 'is-selected' : ''}`}>
+      return <Button key={entry.id} asChild variant="ghost" className={`radical-form-choice ${isTraditionalTile ? 'is-traditional' : ''} ${selected ? 'is-selected' : ''}`}>
         {destination === 'practice'
           ? <Link to="/strokes" search={prev => { const { focus: _focus, family: _family, variant: _variant, ...rest } = prev as Record<string, unknown>; return { ...rest, character: entry.hanzi, ...(mode ? { mode } : {}) }; }} replace resetScroll={false} aria-current={selected ? 'true' : undefined} title={practiceHint(entry.hanzi, selected)} aria-label={`${scriptName} form · ${practiceHint(entry.hanzi, selected)}`}>{content}</Link>
           : <Link to="/characters" search={prev => { const { variant: _variant, ...rest } = prev as CharactersSearch; return { ...rest, id: entry.id }; }} replace resetScroll={false} data-replace="true" aria-current={selected ? 'true' : undefined} title={switchFormHint(entry.hanzi, selected)} aria-label={`${scriptName} form · ${switchFormHint(entry.hanzi, selected)}`}>{content}</Link>}
@@ -126,6 +133,10 @@ export function ScriptForms({ glyph, kind = 'Characters', destination = 'referen
  *  script pairs without a recorded usage qualification, verified 1-to-1 relationships,
  *  or component-family groups. */
 function scriptFormsSwitchNote(forms: LibraryEntry[], family: ReturnType<typeof componentFamilyGroup>) {
+  const triple = !family && forms[0] ? regionalTraditionalTriple(forms[0].hanzi) : null;
+  if (triple) {
+    return <>Taiwan’s standard traditional form is {triple.taiwan}; Hong Kong’s standard traditional form is {triple.hongKong}.</>;
+  }
   const missingQualification = forms.slice(1).some(entry =>
     !associationNote(forms[0]!.hanzi, entry.hanzi) && !verifiedOneToOneRow(forms[0]!.hanzi, entry.hanzi)
   );
@@ -303,9 +314,13 @@ export function RelatedWrittenForms({ glyph, kind = 'Characters' }: { glyph: str
 export function RegionalForms({ glyph }: { glyph: string }) {
   const { preferences } = useWorkspace();
   const found = regionalFormsFor(glyph);
+  const triple = preferences.includeTraditional ? regionalTraditionalTriple(glyph) : null;
+  const inSelector = triple ? new Set([triple.simplified, triple.taiwan, triple.hongKong]) : new Set<string>();
+  const coveredBySelector = (entry: RegionalForm) =>
+    inSelector.size > 0 && [entry.glyph, ...entry.taiwan, ...entry.hongKong].every(form => inSelector.has(form));
   const entries = found.map(item => item.entry);
-  const sentences = found.filter(item => !item.explained).map(item => regionalFormSentence(item.entry));
-  const onCard = new Set([...scriptGroup(glyph), ...relatedGroup(glyph)]);
+  const sentences = found.filter(item => !item.explained && !coveredBySelector(item.entry)).map(item => regionalFormSentence(item.entry));
+  const onCard = new Set([...(preferences.includeTraditional ? selectorScriptGroup(glyph) : scriptGroup(glyph)), ...relatedGroup(glyph)]);
   const records = new Map(libraryEntries('Characters').map(entry => [entry.hanzi, entry]));
   const others = [...new Set(entries.flatMap(entry => [entry.glyph, ...entry.taiwan, ...entry.hongKong]))].filter(form => !onCard.has(form))
     .flatMap(form => { const entry = records.get(form); return entry && (preferences.includeTraditional || entry.script !== 'Traditional') ? [entry] : []; });
