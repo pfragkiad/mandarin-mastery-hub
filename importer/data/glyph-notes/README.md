@@ -78,3 +78,12 @@ raw Mandarin/Pinyin-tagged sound fields and gloss availability separately from
 etymology. These are review candidates, not an authorized import or inferred
 reading-to-meaning mapping. Generate/check using
 `python scripts/audit-wiktionary-character-gaps.py --write` / `--check`.
+
+The follow-up [lexical-source report](../../../reports/wiktionary-gap-lexical-sources.md)
+uses this same preserved subset for explicit Mandarin sounds and English senses,
+including lexical rows held out of glyph-origin selection. It combines source
+availability with CC-CEDICT and the separately pinned Unicode 17 archive, while
+retaining exact source rows and leaving glyph-origin selection unchanged.
+Generate/check with
+`python scripts/audit-wiktionary-gap-lexical-sources.py --write` / `--check`;
+the report documents the required local Unihan input.

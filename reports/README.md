@@ -1,5 +1,14 @@
 # Audit and review reports
 
+[Lexical sources for these missing characters](wiktionary-gap-lexical-sources.md)
+lists the exact forms with both Mandarin pinyin and English in a source entry,
+plus separate partial/unavailable cases. Its two CSVs retain CC-CEDICT tuples,
+Wiktionary sound/sense rows (including lexical rows held out of glyph origins),
+and original Unihan field lines. Source availability does not verify a
+reading-to-sense pairing or authorize a character import. Generate/check using
+`python scripts/audit-wiktionary-gap-lexical-sources.py --write` / `--check`;
+the report documents the pinned local Unihan archive required for reproduction.
+
 [Missing Wiktionary character entries](wiktionary-missing-characters.md), its
 [CSV](wiktionary-missing-characters.csv) and [JSON evidence](wiktionary-missing-characters.json)
 compare the selected glyph-origin headwords and their exact written references

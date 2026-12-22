@@ -107,3 +107,6 @@ glyph-notes-import.json text eol=lf
 wiktionary-missing-characters.json -text
 wiktionary-missing-characters.md -text
 wiktionary-missing-characters.csv -text
+wiktionary-gap-lexical-sources.md -text
+wiktionary-gap-lexical-sources-available.csv -text
+wiktionary-gap-lexical-sources-remaining.csv -text

@@ -1,5 +1,15 @@
 # Importers and font builders
 
+`python scripts/audit-wiktionary-gap-lexical-sources.py --write` / `--check`
+generates the [missing-character lexical-source report](../reports/wiktionary-gap-lexical-sources.md)
+and available/remaining CSVs from the checked missing-entry inventory, frozen
+Wiktionary subset, pinned CC-CEDICT and original Unicode 17 Unihan archive.
+It includes explicit Mandarin lexical fields from held glyph-origin rows without
+promoting those rows to etymology. It retains raw sound/sense tags, dictionary
+locations and source lines; no runtime records or reading priorities change.
+The ignored local Unihan archive must be present, or supplied with
+`--unihan-archive PATH`; its archive/member hashes are verified before use.
+
 `python scripts/audit-wiktionary-character-gaps.py --write` / `--check` generates
 the [Wiktionary missing-entry inventory](../reports/wiktionary-missing-characters.md).
 It reuses the glyph-note importer's exact scope gate and checksum-pinned subset,
