@@ -392,14 +392,44 @@ def build_audited_data() -> dict:
                 counts['attested_alternate_form'] += 1
                 continue
 
+            # 着 and 著 are two separate standard characters on the mainland (both in the 8,105
+            # table, different readings/senses), while Taiwan writes 著 for both (OpenCC
+            # TWVariants 着 → 著). That is a split by sense, never a printed-shape difference.
+            if (s, t) == ('着', '著') and s in tghb_chars and t in tghb_chars and tw_vars.get(s) == [t]:
+                note = {
+                    'classification': 'context_dependent_not_error',
+                    'standardRelation2013': 'regional_traditional_form',
+                    'explanation': '着 and 著 are both standard characters in the 2013 mainland 8,105-character table with different uses: 着 (zhe, zháo, zhuó, zhāo) and 著 (zhù, “to write; outstanding”). Taiwan’s standard writes 著 for both (OpenCC TWVariants 着 → 著); OpenCC HKVariants records no such merge for Hong Kong.',
+                    'example': '看着 → 看著 (Taiwan); 著名 → 著名',
+                    'usageCaveat': 'Not a one-to-one pair: 著 replaces 着 only under Taiwan’s convention, and 著 zhù is never written 着.',
+                    'sourceUrl': f'{OPENCC_BASE_URL}/TWVariants.txt',
+                    'evidenceScope': '2013 8,105 table (both forms listed, absent from Appendix 1) and OpenCC 1.4.2 STCharacters/TWVariants/HKVariants verified.',
+                    'audit2026': True,
+                }
+                new_notes.setdefault(s, {})[t] = note
+                counts['context_dependent_not_error'] += 1
+                continue
+
             if s in tghb_chars:
+                # Printed-shape (新旧字形) pairs: one character, two regional print shapes, absent
+                # from Appendix 1 because the mainland form is not a simplification. Regional
+                # use is stated only from the pinned OpenCC tables: HKVariants recording
+                # t → s means Hong Kong's standard shape is the mainland one, so "Taiwan/Hong
+                # Kong" is never asserted as one bloc.
+                hk_same_as_mainland = hk_vars.get(t) == [s]
+                if hk_same_as_mainland:
+                    caveat = f'One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write {s}; Taiwan’s standard writes {t}.'
+                    scope = '2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified.'
+                else:
+                    caveat = f'One-to-one printed-shape pair, not a simplification: the mainland standard writes {s}; Taiwan and Hong Kong conventions write {t}.'
+                    scope = '2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.'
                 note = {
                     'classification': 'regional_variant',
                     'standardRelation2013': 'regional_traditional_form',
-                    'explanation': f'{s} is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; {t} is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.',
-                    'usageCaveat': 'Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.',
+                    'explanation': f'{s} is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; {t} is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.',
+                    'usageCaveat': caveat,
                     'sourceUrl': f'{OPENCC_BASE_URL}/STCharacters.txt',
-                    'evidenceScope': '2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.',
+                    'evidenceScope': scope,
                     'audit2026': True,
                 }
                 new_notes.setdefault(s, {})[t] = note

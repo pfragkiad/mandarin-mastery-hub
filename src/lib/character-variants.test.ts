@@ -80,4 +80,25 @@ describe('full 2013 & OpenCC variant audit coverage', () => {
     expect(scriptGroup('丰')).toEqual(['丰', '豐']);
     expect(scriptGroup('广')).toEqual(['广', '廣']);
   });
+
+  // Owner rule (2026-12-22): one-to-one correspondence, relationship type and regional
+  // preference are separate facts.
+  it('keeps 数/數 as a verified simplification pair', () => {
+    expect(verifiedOneToOneRow('数', '數')).toBe('2999');
+    expect(scriptGroup('数')).toEqual(['数', '數']);
+  });
+  it('treats 着/著 as context-dependent, on separate cards', () => {
+    expect(associationNote('着', '著')?.classification).toBe('context_dependent_not_error');
+    expect(scriptGroup('着')).toEqual(['着']);
+    expect(scriptGroup('著')).toEqual(['著']);
+    expect(relatedGroup('著')).toEqual(['着', '著']);
+  });
+  it('never groups Hong Kong with Taiwan for printed-shape pairs Hong Kong writes the mainland way', () => {
+    const shared = associationNote('兑', '兌');
+    expect(shared?.classification).toBe('regional_variant');
+    expect(shared?.usageCaveat).toBe('One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 兑; Taiwan’s standard writes 兌.');
+    expect(associationNote('黄', '黃')?.usageCaveat).toBe('One-to-one printed-shape pair, not a simplification: the mainland standard writes 黄; Taiwan and Hong Kong conventions write 黃.');
+    const stale = Object.values(characterVariants.notes).flatMap(forms => Object.values(forms)).filter(note => note.usageCaveat?.includes('Taiwan/Hong Kong conventions use the traditional glyph'));
+    expect(stale).toEqual([]);
+  });
 });

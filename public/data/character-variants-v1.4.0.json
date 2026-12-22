@@ -6150,10 +6150,10 @@
       "verified1to1": 1617,
       "newlyAddedAssociationNotes": 275,
       "breakdown": {
-        "context_dependent_not_error": 52,
+        "context_dependent_not_error": 53,
         "verified_1to1": 1617,
         "preserved_existing_note": 114,
-        "regional_variant": 103,
+        "regional_variant": 102,
         "traditional_with_note": 34,
         "orthographic_variant": 85,
         "attested_alternate_form": 1
@@ -6253,10 +6253,10 @@
       "丟": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "丢 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 丟 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "丢 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 丟 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 丢; Taiwan and Hong Kong conventions write 丟.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -6454,10 +6454,10 @@
       "爭": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "争 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 爭 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "争 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 爭 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 争; Taiwan and Hong Kong conventions write 爭.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -6716,10 +6716,10 @@
       "侶": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "侣 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 侶 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "侣 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 侶 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 侣; Taiwan and Hong Kong conventions write 侶.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -6762,10 +6762,10 @@
       "兌": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "兑 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 兌 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "兑 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 兌 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 兑; Taiwan’s standard writes 兌.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified.",
         "audit2026": true
       }
     },
@@ -6773,10 +6773,10 @@
       "兗": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "兖 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 兗 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "兖 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 兗 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 兖; Taiwan and Hong Kong conventions write 兗.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -6798,10 +6798,10 @@
       "茲": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "兹 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 茲 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "兹 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 茲 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 兹; Taiwan and Hong Kong conventions write 茲.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -6809,10 +6809,10 @@
       "內": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "内 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 內 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "内 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 內 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 内; Taiwan and Hong Kong conventions write 內.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -7065,10 +7065,10 @@
       "凜": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "凛 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 凜 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "凛 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 凜 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 凛; Taiwan and Hong Kong conventions write 凜.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -7246,10 +7246,10 @@
       "剎": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "刹 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 剎 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "刹 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 剎 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 刹; Taiwan and Hong Kong conventions write 剎.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -7257,10 +7257,10 @@
       "剝": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "剥 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 剝 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "剥 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 剝 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 剥; Taiwan and Hong Kong conventions write 剝.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -7280,10 +7280,10 @@
       "勻": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "匀 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 勻 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "匀 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 勻 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 匀; Taiwan and Hong Kong conventions write 勻.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -8421,10 +8421,10 @@
       "呂": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "吕 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 呂 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "吕 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 呂 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 吕; Taiwan and Hong Kong conventions write 呂.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -8481,10 +8481,10 @@
       "吳": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "吴 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 吳 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "吴 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 吳 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 吴; Taiwan and Hong Kong conventions write 吳.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -8492,10 +8492,10 @@
       "吶": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "呐 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 吶 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "呐 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 吶 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 呐; Taiwan and Hong Kong conventions write 吶.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -8553,10 +8553,10 @@
       "喚": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "唤 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 喚 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "唤 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 喚 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 唤; Taiwan and Hong Kong conventions write 喚.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -8576,10 +8576,10 @@
       "噓": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "嘘 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 噓 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "嘘 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 噓 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 嘘; Taiwan and Hong Kong conventions write 噓.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -8663,10 +8663,10 @@
       "囪": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "囱 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 囪 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "囱 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 囪 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 囱; Taiwan’s standard writes 囪.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified.",
         "audit2026": true
       }
     },
@@ -8878,10 +8878,10 @@
       "奐": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "奂 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 奐 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "奂 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 奐 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 奂; Taiwan and Hong Kong conventions write 奐.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -8901,10 +8901,10 @@
       "奧": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "奥 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 奧 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "奥 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 奧 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 奥; Taiwan and Hong Kong conventions write 奧.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -8950,10 +8950,10 @@
       "奼": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "姹 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 奼 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "姹 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 奼 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 姹; Taiwan and Hong Kong conventions write 奼.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -8961,10 +8961,10 @@
       "娛": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "娱 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 娛 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "娱 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 娛 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 娱; Taiwan and Hong Kong conventions write 娛.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -8997,10 +8997,10 @@
       "宮": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "宫 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 宮 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "宫 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 宮 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 宫; Taiwan and Hong Kong conventions write 宮.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -9180,10 +9180,10 @@
       "屜": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "屉 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 屜 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "屉 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 屜 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 屉; Taiwan and Hong Kong conventions write 屜.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -9203,10 +9203,10 @@
       "崢": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "峥 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 崢 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "峥 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 崢 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 峥; Taiwan and Hong Kong conventions write 崢.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -9418,10 +9418,10 @@
       "廩": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "廪 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 廩 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "廪 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 廩 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 廪; Taiwan and Hong Kong conventions write 廩.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -9453,10 +9453,10 @@
       "弒": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "弑 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 弒 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "弑 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 弒 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 弑; Taiwan and Hong Kong conventions write 弒.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -9715,10 +9715,10 @@
       "彥": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "彦 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 彥 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "彦 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 彥 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 彦; Taiwan and Hong Kong conventions write 彥.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -9838,10 +9838,10 @@
       "悅": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "悦 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 悅 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "悦 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 悅 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 悦; Taiwan’s standard writes 悅.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified.",
         "audit2026": true
       }
     },
@@ -9849,10 +9849,10 @@
       "慍": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "愠 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 慍 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "愠 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 慍 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 愠; Taiwan’s standard writes 慍.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified.",
         "audit2026": true
       }
     },
@@ -9872,10 +9872,10 @@
       "戶": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "户 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 戶 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "户 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 戶 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 户; Taiwan’s standard writes 戶.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified.",
         "audit2026": true
       }
     },
@@ -9907,10 +9907,10 @@
       "拋": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "抛 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 拋 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "抛 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 拋 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 抛; Taiwan and Hong Kong conventions write 拋.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -9930,10 +9930,10 @@
       "掙": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "挣 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 掙 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "挣 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 掙 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 挣; Taiwan and Hong Kong conventions write 掙.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -9953,10 +9953,10 @@
       "換": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "换 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 換 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "换 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 換 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 换; Taiwan and Hong Kong conventions write 換.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -10003,10 +10003,10 @@
       "搖": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "摇 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 搖 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "摇 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 搖 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 摇; Taiwan and Hong Kong conventions write 搖.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -10366,10 +10366,10 @@
       "榲": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "榅 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 榲 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "榅 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 榲 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 榅; Taiwan’s standard writes 榲.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified.",
         "audit2026": true
       }
     },
@@ -10377,10 +10377,10 @@
       "橫": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "横 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 橫 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "横 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 橫 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 横; Taiwan and Hong Kong conventions write 橫.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -10388,10 +10388,10 @@
       "櫫": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "橥 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 櫫 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "橥 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 櫫 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 橥; Taiwan and Hong Kong conventions write 櫫.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -10423,10 +10423,10 @@
       "氳": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "氲 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 氳 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "氲 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 氳 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 氲; Taiwan’s standard writes 氳.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified.",
         "audit2026": true
       }
     },
@@ -10478,10 +10478,10 @@
       "沒": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "没 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 沒 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "没 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 沒 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 没; Taiwan and Hong Kong conventions write 沒.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -10527,10 +10527,10 @@
       "渙": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "涣 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 渙 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "涣 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 渙 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 涣; Taiwan and Hong Kong conventions write 渙.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -10552,10 +10552,10 @@
       "淥": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "渌 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 淥 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "渌 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 淥 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 渌; Taiwan and Hong Kong conventions write 淥.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -10563,10 +10563,10 @@
       "溫": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "温 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 溫 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "温 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 溫 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 温; Taiwan’s standard writes 溫.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified.",
         "audit2026": true
       }
     },
@@ -10586,10 +10586,10 @@
       "漵": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "溆 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 漵 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "溆 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 漵 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 溆; Taiwan and Hong Kong conventions write 漵.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -10597,10 +10597,10 @@
       "滾": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "滚 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 滾 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "滚 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 滾 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 滚; Taiwan and Hong Kong conventions write 滾.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -10668,10 +10668,10 @@
       "煥": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "焕 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 煥 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "焕 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 煥 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 焕; Taiwan and Hong Kong conventions write 煥.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -10691,10 +10691,10 @@
       "猙": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "狰 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 猙 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "狰 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 猙 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 狰; Taiwan and Hong Kong conventions write 猙.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -10738,10 +10738,10 @@
       "瑤": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "瑶 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 瑤 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "瑶 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 瑤 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 瑶; Taiwan and Hong Kong conventions write 瑤.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -10787,10 +10787,10 @@
       "瘓": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "痪 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 瘓 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "痪 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 瘓 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 痪; Taiwan and Hong Kong conventions write 瘓.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -10798,10 +10798,10 @@
       "盜": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "盗 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 盜 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "盗 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 盜 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 盗; Taiwan and Hong Kong conventions write 盜.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -10819,12 +10819,13 @@
     },
     "着": {
       "著": {
-        "classification": "regional_variant",
+        "classification": "context_dependent_not_error",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "着 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 著 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
-        "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "explanation": "着 and 著 are both standard characters in the 2013 mainland 8,105-character table with different uses: 着 (zhe, zháo, zhuó, zhāo) and 著 (zhù, “to write; outstanding”). Taiwan’s standard writes 著 for both (OpenCC TWVariants 着 → 著); OpenCC HKVariants records no such merge for Hong Kong.",
+        "example": "看着 → 看著 (Taiwan); 著名 → 著名",
+        "usageCaveat": "Not a one-to-one pair: 著 replaces 着 only under Taiwan’s convention, and 著 zhù is never written 着.",
+        "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/TWVariants.txt",
+        "evidenceScope": "2013 8,105 table (both forms listed, absent from Appendix 1) and OpenCC 1.4.2 STCharacters/TWVariants/HKVariants verified.",
         "audit2026": true
       }
     },
@@ -10832,10 +10833,10 @@
       "睜": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "睁 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 睜 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "睁 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 睜 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 睁; Taiwan and Hong Kong conventions write 睜.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -10880,10 +10881,10 @@
       "祿": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "禄 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 祿 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "禄 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 祿 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 禄; Taiwan and Hong Kong conventions write 祿.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -10891,10 +10892,10 @@
       "禿": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "秃 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 禿 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "秃 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 禿 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 秃; Taiwan and Hong Kong conventions write 禿.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -10939,10 +10940,10 @@
       "稅": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "税 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 稅 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "税 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 稅 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 税; Taiwan’s standard writes 稅.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified.",
         "audit2026": true
       }
     },
@@ -11000,10 +11001,10 @@
       "箏": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "筝 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 箏 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "筝 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 箏 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 筝; Taiwan and Hong Kong conventions write 箏.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -11158,10 +11159,10 @@
       "粵": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "粤 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 粵 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "粤 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 粵 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 粤; Taiwan and Hong Kong conventions write 粵.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -11752,10 +11753,10 @@
       "脫": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "脱 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 脫 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "脱 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 脫 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 脱; Taiwan’s standard writes 脫.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified.",
         "audit2026": true
       }
     },
@@ -11789,10 +11790,10 @@
       "膃": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "腽 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 膃 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "腽 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 膃 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 腽; Taiwan’s standard writes 膃.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified.",
         "audit2026": true
       }
     },
@@ -11834,10 +11835,10 @@
       "羋": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "芈 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 羋 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "芈 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 羋 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 芈; Taiwan and Hong Kong conventions write 羋.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -11919,10 +11920,10 @@
       "荊": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "荆 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 荊 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "荆 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 荊 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 荆; Taiwan and Hong Kong conventions write 荊.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -12219,10 +12220,10 @@
       "櫱": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "蘖 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 櫱 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "蘖 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 櫱 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 蘖; Taiwan and Hong Kong conventions write 櫱.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -12230,10 +12231,10 @@
       "虛": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "虚 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 虛 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "虚 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 虛 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 虚; Taiwan and Hong Kong conventions write 虛.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -12253,10 +12254,10 @@
       "蛻": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "蜕 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 蛻 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "蜕 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 蛻 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland and Hong Kong standards write 蜕; Taiwan’s standard writes 蛻.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters/HKVariants/TWVariants verified.",
         "audit2026": true
       }
     },
@@ -12346,10 +12347,10 @@
       "袞": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "衮 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 袞 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "衮 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 袞 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 衮; Taiwan and Hong Kong conventions write 袞.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -12667,10 +12668,10 @@
       "遙": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "遥 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 遙 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "遥 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 遙 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 遥; Taiwan and Hong Kong conventions write 遙.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -13032,10 +13033,10 @@
       "隉": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "陧 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 隉 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "陧 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 隉 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 陧; Taiwan and Hong Kong conventions write 隉.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -13080,10 +13081,10 @@
       "靜": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "静 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 靜 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "静 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 靜 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 静; Taiwan and Hong Kong conventions write 靜.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
@@ -13638,10 +13639,10 @@
       "黃": {
         "classification": "regional_variant",
         "standardRelation2013": "regional_traditional_form",
-        "explanation": "黄 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 黃 is the corresponding traditional/regional glyph (新旧字形 / regional standard) in OpenCC STCharacters.",
-        "usageCaveat": "Mainland standard treats the modernized glyph as standard; Taiwan/Hong Kong conventions use the traditional glyph.",
+        "explanation": "黄 is in the 2013 mainland 8,105-character table without an Appendix 1 simplification entry; 黃 is the corresponding older printed shape (新旧字形) of the same character in OpenCC STCharacters.",
+        "usageCaveat": "One-to-one printed-shape pair, not a simplification: the mainland standard writes 黄; Taiwan and Hong Kong conventions write 黃.",
         "sourceUrl": "https://github.com/BYVoid/OpenCC/blob/ver.1.4.2/data/dictionary/STCharacters.txt",
-        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified.",
+        "evidenceScope": "2013 8,105 table, Appendix 1 absence, and OpenCC 1.4.2 STCharacters verified; HKVariants/TWVariants record no differing regional shape.",
         "audit2026": true
       }
     },
