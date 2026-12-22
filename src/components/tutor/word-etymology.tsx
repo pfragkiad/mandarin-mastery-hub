@@ -9,8 +9,7 @@ import { Button } from '@/components/ui/button';
 import { useWorkspace } from './workspace';
 import { ExamplePronunciation } from './example-pronunciation';
 import { MultiReadingSpeakers, hasReadingOptions } from './reading-speakers';
-import { EtymologyPanel, EtymologyRecordLink, ScriptPairArrow, etymologyHasContent, useInheritedEtymology } from './etymology-section';
-import type { InheritableRelatedForm } from '@/lib/etymology';
+import { EtymologyPanel, EtymologyRecordLink, ScriptPairArrow, etymologyHasContent, useInheritedEtymology, useSoftRedirectEtymology } from './etymology-section';
 
 /**
  * Etymology tab body for every word card (owner-requested: inherited from the word's
@@ -30,7 +29,7 @@ export function wordEtymologyRequests(glyphs: readonly string[]): EtymologyReque
 }
 
 /** Heading of one character block: tile link (to its notes when it has some), reading, meaning. */
-function CharacterHeading({ glyph, hasNotes, counterpart }: { glyph: string; hasNotes: boolean; counterpart?: InheritableRelatedForm | null | undefined }) {
+function CharacterHeading({ glyph, hasNotes, counterpart, pairLabel }: { glyph: string; hasNotes: boolean; counterpart?: { recordId: string; glyph: string } | null | undefined; pairLabel?: string | undefined }) {
   const { preferences } = useWorkspace();
   const facts = glyphIndex()[glyph];
   const reading = facts?.pinyin ?? '';
@@ -45,7 +44,7 @@ function CharacterHeading({ glyph, hasNotes, counterpart }: { glyph: string; has
   // tile, then reading + speaker over the meaning, so both tabs introduce a character alike.
   return <div className="decomposition-part">
     {/* With a traditional form's notes shown below, the pair reads "师 → 師" on one line. */}
-    {counterpart ? <span className="etymology-script-pair">{tile}<ScriptPairArrow form={counterpart}/></span> : tile}
+    {counterpart ? <span className="etymology-script-pair">{tile}<ScriptPairArrow form={counterpart} {...(pairLabel ? { label: pairLabel } : {})}/></span> : tile}
     <div className="vocabulary-part-facts">
       <span className="example-pinyin-row">{hasReadingOptions(glyph, reading)
         ? <MultiReadingSpeakers spoken={glyph} reading={reading} variant="example"/>
@@ -70,9 +69,11 @@ export function WordEtymologyPanel({ requests, views }: { requests: readonly Ety
 function WordEtymologyPart({ request, view }: { request: EtymologyRequest; view: EtymologyView | null }) {
   const hasNotes = etymologyHasContent(view);
   const { form, inherited } = useInheritedEtymology(view, true);
-  const counterpart = form && inherited !== null ? form : null;
+  // A Wiktionary soft redirect (丢 → 丟) forwards the same way, with its own arrow label.
+  const redirect = useSoftRedirectEtymology(view, true).target;
+  const counterpart = form && inherited !== null ? form : redirect;
   return <li className="etymology-word-part" aria-label={`Etymology of ${request.glyph}`}>
-    <CharacterHeading glyph={request.glyph} hasNotes={hasNotes && view?.status === 'exact-headword'} counterpart={counterpart}/>
+    <CharacterHeading glyph={request.glyph} hasNotes={hasNotes && view?.status === 'exact-headword'} counterpart={counterpart} pairLabel={counterpart === redirect && redirect ? 'Wiktionary soft redirect' : undefined}/>
     {hasNotes ? <EtymologyPanel view={view} headless={Boolean(counterpart)}/> : <p className="glyph-usage-meaning">No entry for <span lang="zh-CN">{request.glyph}</span> in Howell, Shuowen Jiezi or Wiktionary.</p>}
   </li>;
 }

@@ -1,5 +1,5 @@
 import { WiktionaryGlyphNotes } from './glyph-notes';
-import { hasGlyphNotes, loadGlyphNotesIndex, type GlyphNotesIndex } from '@/lib/glyph-notes';
+import { hasGlyphNotes, loadGlyphNotesIndex, softRedirectTarget, type GlyphNotesIndex } from '@/lib/glyph-notes';
 import { TileStampHint } from './tile-stamp-hint';
 import { Fragment, useEffect, useId, useState } from 'react';
 import { glyphRadicalLinks } from '@/lib/glyph-presentation';
@@ -233,8 +233,39 @@ export function useInheritedEtymology(view: EtymologyView | null | undefined, en
 
 /** "师 → 師" on one line: the simplified glyph (static, it is this record), an arrow and the
  *  traditional form's record link (opens its card on Etymology). */
-export function ScriptPairArrow({ form }: { form: RelatedForm & { recordId: string } }) {
-  return <><ArrowRight className="etymology-pair-arrow" aria-label="traditional form"/><EtymologyRecordLink id={form.recordId} glyph={form.glyph}/></>;
+export function ScriptPairArrow({ form, label = 'traditional form' }: { form: { recordId: string; glyph: string }; label?: string }) {
+  return <><ArrowRight className="etymology-pair-arrow" aria-label={label}/><EtymologyRecordLink id={form.recordId} glyph={form.glyph}/></>;
+}
+
+/**
+ * Wiktionary soft-redirect forwarding (owner-requested, same presentation as the
+ * simplified → traditional forwarding above). When a character's only etymology content is a
+ * Wiktionary soft redirect naming exactly one form (softRedirectTarget: 丢 → 丟), that form's
+ * own resolved notes are shown in place, attributed to it and marked with the soft-redirect
+ * asterisk note. Fails closed to the plain redirect line with links when the character has
+ * other content, the target has no exact record or notes, or the target is itself a redirect
+ * (no chains). Nothing is copied into the redirecting record. `undefined` = still loading.
+ */
+export function useSoftRedirectEtymology(view: EtymologyView | null | undefined, enabled: boolean): { target: { recordId: string; glyph: string } | null; forwarded: EtymologyView | null | undefined } {
+  const glyph = view && !etymologyHasContent({ ...view, wiktionary: null }) ? softRedirectTarget(view.wiktionary) : null;
+  const target = glyph ? { recordId: `Characters:${glyph}`, glyph } : null;
+  const resolved = useEtymologyView(target, enabled && Boolean(target));
+  const usable = resolved === undefined ? undefined : etymologyHasContent(resolved) && !softRedirectTarget(resolved.wiktionary) ? resolved : null;
+  return { target: target && usable !== null ? target : null, forwarded: target ? usable : null };
+}
+
+/** "丢 → 丟" row, the attribution sentence with its asterisk, the target form's own notes and
+ *  the asterisk note naming the Wiktionary soft redirect (linked to that redirect entry).
+ *  `headless`: the caller's heading already shows the pair (word cards). */
+function SoftRedirectEtymology({ view, target, forwarded, headless }: { view: EtymologyView; target: { recordId: string; glyph: string }; forwarded: EtymologyView; headless: boolean }) {
+  const traditional = glyphScript(target.glyph) === 'Traditional' ? 'traditional-character' : undefined;
+  const sourceUrl = view.wiktionary?.entries[0]?.sourceUrl;
+  return <div className="etymology-inherited">
+    {!headless && <div className="etymology-inherited-row"><span className="decomposition-glyph decomposition-glyph-static"><strong lang="zh-CN">{view.glyph}</strong></span><ScriptPairArrow form={target} label="Wiktionary soft redirect"/></div>}
+    <p className="glyph-usage-meaning etymology-inherited-note">No entry for <span lang="zh-CN">{view.glyph}</span> in Howell or Shuowen Jiezi. These notes are for <span lang="zh-CN" className={traditional}>{target.glyph}</span><sup className="etymology-fallback-asterisk" aria-hidden="true">*</sup>:</p>
+    <EtymologyPanel view={forwarded} forwardRedirect={false}/>
+    <p className="etymology-fallback-note">* {sourceUrl ? <a href={sourceUrl} target="_blank" rel="noopener noreferrer">Wiktionary soft redirect</a> : 'Wiktionary soft redirect'}: its Chinese (zh) entry for <span lang="zh-CN">{view.glyph}</span> points to <span lang="zh-CN" className={traditional}>{target.glyph}</span>.</p>
+  </div>;
 }
 
 /** Note + the traditional form's notes. `headless` drops the "师 → 師" row when the caller's own
@@ -330,7 +361,9 @@ function OriginalEtymologyPanel({ view, headless = false }: { view: EtymologyVie
 }
 
 /** Shared presentation adds Wiktionary independently; no source prose is merged. */
-export function EtymologyPanel({ view, headless = false }: { view: EtymologyView | null | undefined; headless?: boolean }) {
+export function EtymologyPanel({ view, headless = false, forwardRedirect = true }: { view: EtymologyView | null | undefined; headless?: boolean; forwardRedirect?: boolean }) {
+  const { target, forwarded } = useSoftRedirectEtymology(view, forwardRedirect);
+  if (forwardRedirect && view && target) return <div className="etymology-entries">{forwarded ? <SoftRedirectEtymology view={view} target={target} forwarded={forwarded} headless={headless}/> : <LoadingLines/>}</div>;
   return <div className="etymology-entries"><OriginalEtymologyPanel view={view} headless={headless}/>{view?.wiktionary && <WiktionaryGlyphNotes view={view.wiktionary}/>}</div>;
 }
 

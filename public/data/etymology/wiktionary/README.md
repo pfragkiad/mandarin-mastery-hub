@@ -36,7 +36,9 @@ scope, `chinese-soft-redirect-to-etymology`, admits Kaikki `zh`
 `pos=soft-redirect` entries (e.g. `丢 → 丟`, `净 → 淨`, `举 → 舉`) only when a
 `Characters` entry still has no other etymology and at least one redirect target
 has exact etymology, presenting clickable target character links alongside the
-`*` fallback disclosure. Do not silently
+`*` fallback disclosure. The frontend shows a single target's own notes in
+place (attributed to that form, with a `*` soft-redirect note); several targets
+keep the links. Do not silently
 call word/dialect origins Mandarin glyph origins. No source reconstruction or
 template argument becomes catalogue pinyin, a linked lexical component identity,
 IDS or stroke geometry.

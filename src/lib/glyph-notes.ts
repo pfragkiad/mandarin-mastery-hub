@@ -128,6 +128,20 @@ export async function glyphNotesView(index: GlyphNotesIndex, request: EtymologyR
   }
   return { ...base, entries };
 }
+/** The one form a view's Wiktionary soft-redirect notes point to (丢 → 丟), or null. Generic
+ * rule, no per-character list: every displayed entry must be a recorded soft redirect and
+ * together they must name exactly one target; "see 突 or 育" stays a pair of links because
+ * the source does not say which form's history applies. */
+export function softRedirectTarget(view: GlyphNotesView | null | undefined): string | null {
+  if (!view || view.status !== 'exact-headword' || !view.entries.length) return null;
+  const targets = new Set<string>();
+  for (const item of view.entries) {
+    if (item.sourceId !== 'wiktionary' || item.textScope !== 'chinese-soft-redirect-to-etymology') return null;
+    for (const glyph of item.redirectTargets ?? []) targets.add(glyph);
+  }
+  const [only] = targets;
+  return targets.size === 1 && only && only !== view.glyph ? only : null;
+}
 export async function resolveGlyphNotes(expected: GlyphNoteSource, request: EtymologyRequest): Promise<GlyphNotesView | null> {
   try {
     const index = await loadGlyphNotesIndex(expected);

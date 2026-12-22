@@ -1,7 +1,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { webcrypto } from 'node:crypto';
-import { glyphNotesIndexSchema, glyphNotesTarget, glyphNotesView, hasGlyphNotes, resolveGlyphNotes, type GlyphNoteSource, type GlyphNotesIndex } from './glyph-notes';
+import { glyphNotesIndexSchema, glyphNotesTarget, glyphNotesView, hasGlyphNotes, resolveGlyphNotes, softRedirectTarget, type GlyphNoteSource, type GlyphNotesIndex } from './glyph-notes';
 import { resolveDisplayEtymology, resolveEtymology } from './etymology';
 const base = (source: GlyphNoteSource) => `public/data/${source === 'wiktionary' ? 'etymology/wiktionary' : 'character-mnemonics'}/`;
 const indexFor = (source: GlyphNoteSource) => glyphNotesIndexSchema.parse(JSON.parse(readFileSync(`${base(source)}index.json`, 'utf8')));
@@ -74,6 +74,15 @@ describe('independent exact glyph notes', () => {
     const view = await glyphNotesView(index, { recordId: 'Characters:丢', glyph: '丢' }, raw);
     expect(view?.status).toBe('exact-headword');
     expect(view?.entries[0]).toMatchObject({ textScope: 'chinese-soft-redirect-to-etymology', sourcePos: 'soft-redirect', redirectTargets: ['丟'], glyphOriginEvidence: [] });
+  });
+  it('names a soft-redirect target only when the notes point to exactly one form', async () => {
+    const index = indexFor('wiktionary');
+    const viewOf = (glyph: string) => glyphNotesView(index, { recordId: `Characters:${glyph}`, glyph }, rawFor(index, glyph));
+    expect(softRedirectTarget(await viewOf('丢'))).toBe('丟');
+    expect(softRedirectTarget(await viewOf('㐬'))).toBeNull(); // "see 突 or 育"
+    expect(softRedirectTarget(await viewOf('㝉'))).toBeNull(); // two redirect rows, two forms
+    expect(softRedirectTarget(await viewOf('做'))).toBeNull(); // ordinary fallback note
+    expect(softRedirectTarget(null)).toBeNull();
   });
   it('rejects mismatched glyphOriginEvidence or sourcePos for primary, fallback, and soft-redirect scopes', () => {
     const index = indexFor('wiktionary');
