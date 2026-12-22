@@ -7413,6 +7413,9 @@ html:root .catalog-detail-top-row > .catalog-detail-pinyin-row { min-height: 36p
    together onto the next line, which spans the whole block (also under the corner), so
    "Secondary reading" and "+N readings" stay side by side. The reading wrappers dissolve so
    their parts become items of this one wrapping row. */
+/* With the pills on their own second line the translation starts on the third, already below
+   the view selector + bookmark: it uses the full width instead of stopping short of them. */
+html:root .catalog-detail-info:has(> .catalog-detail-top-row.is-reading-wrapped) > :not(.catalog-detail-top-row, .record-metadata-summary) { margin-right: 0; max-width: 100%; }
 html:root .catalog-detail-top-row.is-reading-wrapped { flex-wrap: wrap; column-gap: var(--pronunciation-group-gap); row-gap: 0; }
 html:root .catalog-detail-top-row.is-reading-wrapped > .catalog-detail-pinyin-row,
 html:root .catalog-detail-top-row.is-reading-wrapped .catalog-detail-reading,
