@@ -1,7 +1,7 @@
 import { readingKey } from './reading-groups';
 import { catalog } from './catalog-store';
 import { libraryEntries, radicalVariantEntry, radicalVariantEntryFallback, radicalVariantFallback, savedGlyphDestination, type LibraryKind } from './character-library';
-import { glyphPresentation, glyphRadicalLinks } from './glyph-presentation';
+import { glyphPresentation, glyphRadicalLinks, pureComponentForm } from './glyph-presentation';
 import { radicalForms } from './radical-strokes';
 import { glyphLead } from './vocabulary-meaning';
 import { kindRankSource, usageRank, type RankSource } from './usage-frequency';
@@ -90,7 +90,7 @@ function hintForEntry(kind: LibraryKind, entry: ReturnType<typeof libraryEntries
   const fallback = kind === 'Radicals' && entry.radicalVariant
     ? radicalVariantFallback(glyph, entry.pinyin, entry.kangxiIndex, entry.radicalVariant) ?? radicalVariantEntryFallback(entry)
     : kind === 'Components' && !entry.pinyin ? radicalVariantFallback(glyph, '') : null;
-  const meaning = !fallback && !info.component && row ? glyphLead(kind, glyph, row[1], row[2]).lead : fallback ? `${fallback.meaning}; component form of ${fallback.headingGlyph}` : entry.meaning;
+  const meaning = !fallback && !pureComponentForm(glyph) && row ? glyphLead(kind, glyph, row[1], row[2]).lead : fallback ? `${fallback.meaning}; component form of ${fallback.headingGlyph}` : entry.meaning;
   return {
     glyph, kind, id: entry.id,
     pinyin: fallback?.pinyin ?? entry.pinyin,

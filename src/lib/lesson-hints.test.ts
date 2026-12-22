@@ -120,6 +120,17 @@ describe('quick-card translation groups', () => {
     expect(groups[1]?.meaning).toBe('small table');
     expect(groups[1]?.rows.map(row => row.kind)).toEqual(['Radicals']);
   });
+  it('groups dual-character 么 Character and Component under one shared lead meaning', () => {
+    const rows = lessonGlyphHints('么', false);
+    const charRow = rows.find(row => row.kind === 'Characters');
+    const compRow = rows.find(row => row.kind === 'Components');
+    expect(charRow).toBeDefined();
+    expect(compRow).toBeDefined();
+    expect(compRow?.meaning).toBe(charRow?.meaning);
+    const groups = groupHintTranslations(rows);
+    const shared = groups.find(group => group.rows.some(row => row.kind === 'Characters'));
+    expect(shared?.rows.map(row => row.kind)).toEqual(['Characters', 'Components']);
+  });
   it('does not normalize similar text or replace independently recorded readings and destinations', () => {
     const rows = lessonGlyphHints('几', false);
     const first = rows[0];
