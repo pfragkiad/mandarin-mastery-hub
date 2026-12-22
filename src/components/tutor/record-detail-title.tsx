@@ -153,6 +153,10 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
     return () => observer.disconnect();
   });
   const [infoBelow, setInfoBelow] = useState(false);
+  // The pills after the audio controls don't all fit on the first line beside the corner: they
+  // then move together onto one line of their own under the reading (styles.css
+  // .is-reading-wrapped), spanning the full block width, instead of wrapping one by one.
+  const [readingWrapped, setReadingWrapped] = useState(false);
   const hasState = Boolean(category || stateControl);
   useLayoutEffect(() => {
     if (layout !== 'record' || !hasState) return;
@@ -202,7 +206,12 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
       const paired = Array.from(info.querySelectorAll<HTMLElement>('.paired-reading-label'));
       const pairedWidth = paired.reduce((width, label) => Math.max(width, label.scrollWidth), 0);
       const pairedNeeded = paired.length ? leadWidth + pairedWidth + 14 + 160 + gap + state.offsetWidth : 0;
-      setInfoBelow(labels.length > 1 || (hero.offsetHeight > 0 && Math.max(needed, readingNeeded, splitNeeded, pairedNeeded) > row.clientWidth + 0.5));
+      const below = labels.length > 1 || (hero.offsetHeight > 0 && Math.max(needed, readingNeeded, splitNeeded, pairedNeeded) > row.clientWidth + 0.5);
+      setInfoBelow(below);
+      // Summed from the parts' own widths, so the answer never depends on the current arrangement.
+      const audioGroups = allParts.filter(part => part.matches('.catalog-detail-audio-group')).length;
+      const allWidth = allParts.reduce((sum, c) => sum + c.offsetWidth, 0) + readingGap * Math.max(0, allParts.length - 1);
+      setReadingWrapped(!below && audioGroups === 1 && lastAudio < allParts.length - 1 && leadWidth + allWidth + gap + state.offsetWidth > row.clientWidth + 0.5);
     };
     measure();
     if (typeof ResizeObserver === 'undefined') return;
@@ -261,7 +270,7 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
         {glyphAside}
         {infoBelow && stateCorner}
         <div className="catalog-detail-info" ref={infoRef}>
-          {(!readingsInMeaning || identityPills || source || stateControl || category) && <div className="catalog-detail-top-row">
+          {(!readingsInMeaning || identityPills || source || stateControl || category) && <div className={`catalog-detail-top-row${readingWrapped && !infoBelow ? ' is-reading-wrapped' : ''}`}>
             {(!readingsInMeaning || identityPills || source) && <div className="catalog-detail-pinyin-row" ref={rowRef}>
               {/* Pinyin and its audio controls stay together, followed directly by identity pills and any record-specific source ⓘ. */}
               {!readingsInMeaning && <span className="catalog-detail-reading">{pinyinContent ?? <><span className="pinyin">{pinyin || pinyinFallback}</span>{audioControls}</>}</span>}

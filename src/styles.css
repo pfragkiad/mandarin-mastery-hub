@@ -7408,6 +7408,19 @@ html .catalog-detail-forms .idiom-forms .radical-form-choice strong { font-size:
 /* Once the content is below the Hanzi, the corner is on the preceding row: reserve nothing. */
 .catalog-detail-glyph-row.has-state-corner > .catalog-detail-info > :not(.catalog-detail-top-row) { margin-right: 0; max-width: 100%; }
 html:root .catalog-detail-top-row > .catalog-detail-pinyin-row { min-height: 36px; }
+/* Limited space (record-detail-title.tsx readingWrapped): pinyin + audio keep the first line with
+   the view selector + bookmark at its right end; every pill after the audio controls moves
+   together onto the next line, which spans the whole block (also under the corner), so
+   "Secondary reading" and "+N readings" stay side by side. The reading wrappers dissolve so
+   their parts become items of this one wrapping row. */
+html:root .catalog-detail-top-row.is-reading-wrapped { flex-wrap: wrap; column-gap: var(--pronunciation-group-gap); row-gap: 0; }
+html:root .catalog-detail-top-row.is-reading-wrapped > .catalog-detail-pinyin-row,
+html:root .catalog-detail-top-row.is-reading-wrapped .catalog-detail-reading,
+html:root .catalog-detail-top-row.is-reading-wrapped .catalog-detail-reading > .multi-reading { display: contents; }
+html:root .catalog-detail-top-row.is-reading-wrapped > .catalog-detail-state { order: 1; margin-left: auto; }
+html:root .catalog-detail-top-row.is-reading-wrapped::after { content: ""; order: 1; flex-basis: 100%; height: 0; }
+html:root .catalog-detail-top-row.is-reading-wrapped .catalog-detail-audio-group ~ *,
+html:root .catalog-detail-top-row.is-reading-wrapped > .catalog-detail-pinyin-row > :not(.catalog-detail-reading) { order: 2; margin-top: 4px; margin-bottom: 4px; }
 
 /* A heading with both a tag and the decorative hanzi mark keeps them side by side on wide screens. */
 @media (min-width: 851px) { .page-heading.has-heading-mark { grid-template-columns: minmax(0, 1fr) auto auto; } }
