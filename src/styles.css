@@ -1369,7 +1369,12 @@ html:root :is(.tile-form.traditional-character,
 .search-trigger:hover { color: var(--foreground); border-color: var(--primary); }
 .search-trigger>svg { width: 14px; }
 .search-trigger kbd { font-family: inherit; font-size: 9px; letter-spacing: .4px; border: 1px solid var(--border); border-radius: var(--control-radius); padding: 1px 5px; color: var(--muted-foreground); }
-.global-search { --detail-sheet-default-width: 560px; width: min(var(--detail-sheet-width, var(--detail-sheet-default-width)), calc(100% - 24px)); height: min(var(--detail-sheet-height), calc(100dvh - 32px)); max-width: none; max-height: calc(100dvh - 32px); gap: 13px; display: flex; flex-direction: column; }
+.global-search { --detail-sheet-default-width: 560px; width: min(var(--detail-sheet-width, var(--detail-sheet-default-width)), calc(100% - 24px)); height: auto; max-width: none; max-height: calc(100dvh - 32px); gap: 13px; display: flex; flex-direction: column; }
+/* Auto height is the default: the window grows with its own results up to the screen, so a
+   wide screen shows more rows instead of a short scrolled box. A dragged height (the inline
+   --detail-sheet-height the resize handle writes) takes over until double-click / Home
+   restores the automatic size. */
+.global-search[style*="--detail-sheet-height"] { height: min(var(--detail-sheet-height), calc(100dvh - 32px)); }
 .global-search > :not(.global-search-results) { flex-shrink: 0; }
 .global-search > .search-field { flex: 0 0 auto; }
 /* The typing box keeps a useful basis and the whole action group wraps below it when their
@@ -1383,7 +1388,7 @@ html:root :is(.tile-form.traditional-character,
 html .global-search.global-search-expanded { --detail-sheet-default-width: 1040px; width: min(var(--detail-sheet-width, var(--detail-sheet-default-width)), calc(100% - 24px)); max-width: none; top: 16px; --tw-translate-y: 0px; translate: -50% 0; transform: none; height: min(var(--detail-sheet-height, calc(100dvh - 32px)), calc(100dvh - 32px)); }
 .global-search:is(.global-search-expanded, [style*="--detail-sheet-height"]) .global-search-results { flex: 1; max-height: none; }
 .global-search .search-field input { height: 46px; font-size: 13px; }
-.global-search-results { min-height: 0; max-height: 316px; overflow-y: auto; scrollbar-gutter: stable; overscroll-behavior: contain; border: 1px solid var(--border); border-radius: var(--form-radius); }
+.global-search-results { min-height: 0; max-height: none; overflow-y: auto; scrollbar-gutter: stable; overscroll-behavior: contain; border: 1px solid var(--border); border-radius: var(--form-radius); }
 .incremental-list-sentinel { height: 1px; }
 .global-search-results .hero-search-hit { width: 100%; border: 0; border-bottom: 1px solid var(--border); border-radius: 0; background: transparent; cursor: pointer; text-align: left; }
 .global-search-results .hero-search-hit:last-child { border-bottom: 0; }
@@ -7770,7 +7775,8 @@ html:root .global-search-results .search-hit .hit-meaning { font-size: 15px; lin
 html:root .global-search { --detail-sheet-default-width: 720px; gap: 14px; }
 /* Result kind tabs reuse the example tab bar; the dialog's own gap spaces them. */
 .global-search > .example-tabs { margin: 0; padding: 0; border: 0; }
-html:root .global-search-results { max-height: min(560px, 60dvh); }
+/* No fixed result-box height: the window's own auto height (above) decides how many rows fit,
+   and the shared resize handle overrides it only while it holds a dragged size. */
 html:root :is(.global-search-hint, .global-search .hero-search-empty) { font-size: var(--small-card-meaning-size, 14px); }
 html:root .global-search-foot { font-size: var(--card-pill-size, 13px); }
 html:root .global-search-foot button { font-size: var(--ui-control-size, 14px); }
