@@ -1,0 +1,1267 @@
+{
+  "schemaVersion": 1,
+  "scope": "Exact regional-table forms absent from raw Characters; offline field availability, not import approval or lexical reconciliation.",
+  "summary": {
+    "missingForms": 23,
+    "withReadingAndEnglish": 17,
+    "pinyinOnlyInCheckedSources": 6,
+    "withExactWiktionarySubsetRows": 0
+  },
+  "sources": {
+    "unihan": {
+      "path": "importer/data/stroke-names/component-review/raw/Unihan-17.0.0.zip",
+      "sha256": "f7a48b2b545acfaa77b2d607ae28747404ce02baefee16396c5d2d7a8ef34b5e",
+      "url": "https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip",
+      "memberSha256": {
+        "Unihan_Readings.txt": "575e69c9ad85a4737a889a4f94cbd987042a90a1a6cc16dd3f4ed995c715b17c",
+        "Unihan_IRGSources.txt": "d1c817dd7db84295dab0643c277d97c2fa742c245f8824e6736c2a0935095325",
+        "Unihan_Variants.txt": "3f23cd71872633f3350875d25bd388e83b60fa71807634c9a600ec26f38a68ab"
+      }
+    },
+    "cedict": {
+      "path": "importer/data/character-readings/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+      "url": "https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+      "sha256": "dbb9d79208dec5149c73834c10ec7cb21cf3cd96d7f8b2a7b53d701a3bdcece8",
+      "release": "2026-11-24T00:04:08Z",
+      "acquired": "2026-11-25",
+      "license": "CC-BY-SA-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "wiktionary": {
+      "archive": {
+        "url": "https://kaikki.org/dictionary/Chinese/kaikki.org-dictionary-Chinese.jsonl.gz",
+        "lastModified": "Fri, 30 Oct 2026 23:19:26 GMT",
+        "downloadedAt": "2026-11-25T15:32:46.171412+00:00",
+        "bytes": 155996429,
+        "sha256": "9663c01322014cea417fbe4812cc073ca2d6a6998946edb244bf4f26853819c9"
+      },
+      "subset": "importer/data/glyph-notes/wiktionary-single-character.jsonl.gz",
+      "subsetSha256": "f7c0078ca4622e6b82d748f8e60fa4870217534ea6faa44be4c520ffc1d57e0e",
+      "rawSubsetSha256": "4b075e4142b1708353dbaee65e4fb0a25e96d484ec256ea167e2b9ead2f50c88",
+      "records": 11417
+    }
+  },
+  "entries": [
+    {
+      "glyph": "叄",
+      "codePoint": "U+53C4",
+      "status": "reading-and-English-in-source",
+      "completeSources": [
+        "Unihan",
+        "CC-CEDICT"
+      ],
+      "unihanFields": {
+        "kDefinition": {
+          "member": "Unihan_Readings.txt",
+          "line": 44707,
+          "value": "take part in, intervene; ginseng",
+          "rawLine": "U+53C4\tkDefinition\ttake part in, intervene; ginseng"
+        },
+        "kMandarin": {
+          "member": "Unihan_Readings.txt",
+          "line": 44712,
+          "value": "cān",
+          "rawLine": "U+53C4\tkMandarin\tcān"
+        },
+        "kRSUnicode": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 48835,
+          "value": "28.9",
+          "rawLine": "U+53C4\tkRSUnicode\t28.9"
+        },
+        "kTotalStrokes": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 48836,
+          "value": "11",
+          "rawLine": "U+53C4\tkTotalStrokes\t11"
+        },
+        "kSimplifiedVariant": {
+          "member": "Unihan_Variants.txt",
+          "line": 1841,
+          "value": "U+53C1",
+          "rawLine": "U+53C4\tkSimplifiedVariant\tU+53C1"
+        }
+      },
+      "cedictEntries": [
+        {
+          "line": 18234,
+          "rawLine": "叄 叄 [san1] /variant of 參|叁[san1]/",
+          "traditional": "叄",
+          "simplified": "叄",
+          "pinyin": "san1",
+          "glosses": [
+            "variant of 參|叁[san1]"
+          ]
+        }
+      ],
+      "wiktionarySubsetMatches": [],
+      "reviewFlags": [
+        "Unihan pairs cān with take part/ginseng; CC-CEDICT records sān as a variant of the numeral. Preserve these source-specific senses; do not attach one source’s gloss to the other reading."
+      ]
+    },
+    {
+      "glyph": "嫺",
+      "codePoint": "U+5AFA",
+      "status": "reading-and-English-in-source",
+      "completeSources": [
+        "Unihan",
+        "CC-CEDICT"
+      ],
+      "unihanFields": {
+        "kDefinition": {
+          "member": "Unihan_Readings.txt",
+          "line": 62029,
+          "value": "refined, elegant, gracious",
+          "rawLine": "U+5AFA\tkDefinition\trefined, elegant, gracious"
+        },
+        "kHanyuPinyin": {
+          "member": "Unihan_Readings.txt",
+          "line": 62032,
+          "value": "21082.180:xián",
+          "rawLine": "U+5AFA\tkHanyuPinyin\t21082.180:xián"
+        },
+        "kMandarin": {
+          "member": "Unihan_Readings.txt",
+          "line": 62037,
+          "value": "xián",
+          "rawLine": "U+5AFA\tkMandarin\txián"
+        },
+        "kXHC1983": {
+          "member": "Unihan_Readings.txt",
+          "line": 62039,
+          "value": "1247.051:xián",
+          "rawLine": "U+5AFA\tkXHC1983\t1247.051:xián"
+        },
+        "kRSUnicode": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 63102,
+          "value": "38.12",
+          "rawLine": "U+5AFA\tkRSUnicode\t38.12"
+        },
+        "kTotalStrokes": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 63103,
+          "value": "15",
+          "rawLine": "U+5AFA\tkTotalStrokes\t15"
+        }
+      },
+      "cedictEntries": [
+        {
+          "line": 31182,
+          "rawLine": "嫺 娴 [xian2] /variant of 嫻|娴[xian2]/",
+          "traditional": "嫺",
+          "simplified": "娴",
+          "pinyin": "xian2",
+          "glosses": [
+            "variant of 嫻|娴[xian2]"
+          ]
+        }
+      ],
+      "wiktionarySubsetMatches": [],
+      "reviewFlags": [
+        "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions."
+      ]
+    },
+    {
+      "glyph": "挩",
+      "codePoint": "U+6329",
+      "status": "pinyin-only-in-checked-sources",
+      "completeSources": [],
+      "unihanFields": {
+        "kMandarin": {
+          "member": "Unihan_Readings.txt",
+          "line": 81815,
+          "value": "tuō",
+          "rawLine": "U+6329\tkMandarin\ttuō"
+        },
+        "kRSUnicode": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 79561,
+          "value": "64.7",
+          "rawLine": "U+6329\tkRSUnicode\t64.7"
+        },
+        "kTotalStrokes": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 79562,
+          "value": "10",
+          "rawLine": "U+6329\tkTotalStrokes\t10"
+        },
+        "kSimplifiedVariant": {
+          "member": "Unihan_Variants.txt",
+          "line": 3637,
+          "value": "U+635D",
+          "rawLine": "U+6329\tkSimplifiedVariant\tU+635D"
+        }
+      },
+      "cedictEntries": [],
+      "wiktionarySubsetMatches": [],
+      "reviewFlags": [
+        "Pinyin is available, but no English was found in the checked Unihan/CC-CEDICT sources. Another exact-headword source is needed."
+      ]
+    },
+    {
+      "glyph": "捝",
+      "codePoint": "U+635D",
+      "status": "pinyin-only-in-checked-sources",
+      "completeSources": [],
+      "unihanFields": {
+        "kHanyuPinyin": {
+          "member": "Unihan_Readings.txt",
+          "line": 82304,
+          "value": "31887.070:tuō,shuì,yǎn",
+          "rawLine": "U+635D\tkHanyuPinyin\t31887.070:tuō,shuì,yǎn"
+        },
+        "kMandarin": {
+          "member": "Unihan_Readings.txt",
+          "line": 82307,
+          "value": "tuō",
+          "rawLine": "U+635D\tkMandarin\ttuō"
+        },
+        "kXHC1983": {
+          "member": "Unihan_Readings.txt",
+          "line": 82308,
+          "value": "1170.110:tuō",
+          "rawLine": "U+635D\tkXHC1983\t1170.110:tuō"
+        },
+        "kRSUnicode": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 80005,
+          "value": "64.7",
+          "rawLine": "U+635D\tkRSUnicode\t64.7"
+        },
+        "kTotalStrokes": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 80006,
+          "value": "10",
+          "rawLine": "U+635D\tkTotalStrokes\t10"
+        },
+        "kTraditionalVariant": {
+          "member": "Unihan_Variants.txt",
+          "line": 3657,
+          "value": "U+6329",
+          "rawLine": "U+635D\tkTraditionalVariant\tU+6329"
+        }
+      },
+      "cedictEntries": [],
+      "wiktionarySubsetMatches": [],
+      "reviewFlags": [
+        "Pinyin is available, but no English was found in the checked Unihan/CC-CEDICT sources. Another exact-headword source is needed.",
+        "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions."
+      ]
+    },
+    {
+      "glyph": "搵",
+      "codePoint": "U+6435",
+      "status": "reading-and-English-in-source",
+      "completeSources": [
+        "Unihan",
+        "CC-CEDICT"
+      ],
+      "unihanFields": {
+        "kDefinition": {
+          "member": "Unihan_Readings.txt",
+          "line": 84370,
+          "value": "wipe off; press down with knuckle; to immerse; (Cant.) to search, look for",
+          "rawLine": "U+6435\tkDefinition\twipe off; press down with knuckle; to immerse; (Cant.) to search, look for"
+        },
+        "kMandarin": {
+          "member": "Unihan_Readings.txt",
+          "line": 84375,
+          "value": "wèn",
+          "rawLine": "U+6435\tkMandarin\twèn"
+        },
+        "kRSUnicode": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 81748,
+          "value": "64.10",
+          "rawLine": "U+6435\tkRSUnicode\t64.10"
+        },
+        "kTotalStrokes": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 81749,
+          "value": "13",
+          "rawLine": "U+6435\tkTotalStrokes\t13"
+        },
+        "kSimplifiedVariant": {
+          "member": "Unihan_Variants.txt",
+          "line": 3753,
+          "value": "U+63FE",
+          "rawLine": "U+6435\tkSimplifiedVariant\tU+63FE"
+        }
+      },
+      "cedictEntries": [
+        {
+          "line": 48940,
+          "rawLine": "搵 揾 [wen3] /to look for (Cantonese)/Mandarin equivalent: 找[zhao3]/",
+          "traditional": "搵",
+          "simplified": "揾",
+          "pinyin": "wen3",
+          "glosses": [
+            "to look for (Cantonese)",
+            "Mandarin equivalent: 找[zhao3]"
+          ]
+        },
+        {
+          "line": 48941,
+          "rawLine": "搵 揾 [wen4] /(literary) to wipe away (tears)/to press with one's fingers/to soak/",
+          "traditional": "搵",
+          "simplified": "揾",
+          "pinyin": "wen4",
+          "glosses": [
+            "(literary) to wipe away (tears)",
+            "to press with one's fingers",
+            "to soak"
+          ]
+        }
+      ],
+      "wiktionarySubsetMatches": [],
+      "reviewFlags": [
+        "CC-CEDICT labels wěn to look for as Cantonese; keep that separate from the wèn literary Mandarin senses and do not infer a Mandarin secondary reading from it."
+      ]
+    },
+    {
+      "glyph": "敓",
+      "codePoint": "U+6553",
+      "status": "reading-and-English-in-source",
+      "completeSources": [
+        "CC-CEDICT"
+      ],
+      "unihanFields": {
+        "kHanyuPinyin": {
+          "member": "Unihan_Readings.txt",
+          "line": 86945,
+          "value": "21463.060:duó",
+          "rawLine": "U+6553\tkHanyuPinyin\t21463.060:duó"
+        },
+        "kMandarin": {
+          "member": "Unihan_Readings.txt",
+          "line": 86947,
+          "value": "duó",
+          "rawLine": "U+6553\tkMandarin\tduó"
+        },
+        "kRSUnicode": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 84052,
+          "value": "66.7",
+          "rawLine": "U+6553\tkRSUnicode\t66.7"
+        },
+        "kTotalStrokes": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 84053,
+          "value": "11",
+          "rawLine": "U+6553\tkTotalStrokes\t11"
+        }
+      },
+      "cedictEntries": [
+        {
+          "line": 50812,
+          "rawLine": "敓 敚 [duo2] /old variant of 奪|夺[duo2]/",
+          "traditional": "敓",
+          "simplified": "敚",
+          "pinyin": "duo2",
+          "glosses": [
+            "old variant of 奪|夺[duo2]"
+          ]
+        }
+      ],
+      "wiktionarySubsetMatches": [],
+      "reviewFlags": [
+        "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions."
+      ]
+    },
+    {
+      "glyph": "敚",
+      "codePoint": "U+655A",
+      "status": "reading-and-English-in-source",
+      "completeSources": [
+        "Unihan",
+        "CC-CEDICT"
+      ],
+      "unihanFields": {
+        "kDefinition": {
+          "member": "Unihan_Readings.txt",
+          "line": 87033,
+          "value": "take by force, rob",
+          "rawLine": "U+655A\tkDefinition\ttake by force, rob"
+        },
+        "kMandarin": {
+          "member": "Unihan_Readings.txt",
+          "line": 87035,
+          "value": "duó",
+          "rawLine": "U+655A\tkMandarin\tduó"
+        },
+        "kXHC1983": {
+          "member": "Unihan_Readings.txt",
+          "line": 87036,
+          "value": "0280.080:duó",
+          "rawLine": "U+655A\tkXHC1983\t0280.080:duó"
+        },
+        "kRSUnicode": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 84117,
+          "value": "66.7",
+          "rawLine": "U+655A\tkRSUnicode\t66.7"
+        },
+        "kTotalStrokes": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 84118,
+          "value": "11",
+          "rawLine": "U+655A\tkTotalStrokes\t11"
+        }
+      },
+      "cedictEntries": [
+        {
+          "line": 50812,
+          "rawLine": "敓 敚 [duo2] /old variant of 奪|夺[duo2]/",
+          "traditional": "敓",
+          "simplified": "敚",
+          "pinyin": "duo2",
+          "glosses": [
+            "old variant of 奪|夺[duo2]"
+          ]
+        }
+      ],
+      "wiktionarySubsetMatches": [],
+      "reviewFlags": []
+    },
+    {
+      "glyph": "枴",
+      "codePoint": "U+67B4",
+      "status": "reading-and-English-in-source",
+      "completeSources": [
+        "Unihan",
+        "CC-CEDICT"
+      ],
+      "unihanFields": {
+        "kDefinition": {
+          "member": "Unihan_Readings.txt",
+          "line": 92811,
+          "value": "cane",
+          "rawLine": "U+67B4\tkDefinition\tcane"
+        },
+        "kMandarin": {
+          "member": "Unihan_Readings.txt",
+          "line": 92815,
+          "value": "guǎi",
+          "rawLine": "U+67B4\tkMandarin\tguǎi"
+        },
+        "kRSUnicode": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 88959,
+          "value": "75.5",
+          "rawLine": "U+67B4\tkRSUnicode\t75.5"
+        },
+        "kTotalStrokes": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 88960,
+          "value": "9",
+          "rawLine": "U+67B4\tkTotalStrokes\t9"
+        }
+      },
+      "cedictEntries": [
+        {
+          "line": 57011,
+          "rawLine": "枴 拐 [guai3] /cane/walking stick/crutch/old man's staff/",
+          "traditional": "枴",
+          "simplified": "拐",
+          "pinyin": "guai3",
+          "glosses": [
+            "cane",
+            "walking stick",
+            "crutch",
+            "old man's staff"
+          ]
+        }
+      ],
+      "wiktionarySubsetMatches": [],
+      "reviewFlags": []
+    },
+    {
+      "glyph": "梲",
+      "codePoint": "U+68B2",
+      "status": "reading-and-English-in-source",
+      "completeSources": [
+        "Unihan",
+        "CC-CEDICT"
+      ],
+      "unihanFields": {
+        "kDefinition": {
+          "member": "Unihan_Readings.txt",
+          "line": 95112,
+          "value": "joist; cane, club; king-post",
+          "rawLine": "U+68B2\tkDefinition\tjoist; cane, club; king-post"
+        },
+        "kMandarin": {
+          "member": "Unihan_Readings.txt",
+          "line": 95117,
+          "value": "zhuó",
+          "rawLine": "U+68B2\tkMandarin\tzhuó"
+        },
+        "kRSUnicode": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 90967,
+          "value": "75.7",
+          "rawLine": "U+68B2\tkRSUnicode\t75.7"
+        },
+        "kTotalStrokes": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 90968,
+          "value": "11",
+          "rawLine": "U+68B2\tkTotalStrokes\t11"
+        },
+        "kSimplifiedVariant": {
+          "member": "Unihan_Variants.txt",
+          "line": 4292,
+          "value": "U+68C1",
+          "rawLine": "U+68B2\tkSimplifiedVariant\tU+68C1"
+        }
+      },
+      "cedictEntries": [
+        {
+          "line": 58163,
+          "rawLine": "梲 梲 [zhuo2] /club (weapon)/small pillar/",
+          "traditional": "梲",
+          "simplified": "梲",
+          "pinyin": "zhuo2",
+          "glosses": [
+            "club (weapon)",
+            "small pillar"
+          ]
+        }
+      ],
+      "wiktionarySubsetMatches": [],
+      "reviewFlags": [
+        "The two forms have different recorded primary tones (梲 zhuó; 棁 zhuō). Regional table mapping does not authorize sharing pronunciation."
+      ]
+    },
+    {
+      "glyph": "棁",
+      "codePoint": "U+68C1",
+      "status": "reading-and-English-in-source",
+      "completeSources": [
+        "Unihan",
+        "CC-CEDICT"
+      ],
+      "unihanFields": {
+        "kDefinition": {
+          "member": "Unihan_Readings.txt",
+          "line": 95220,
+          "value": "joist; cane",
+          "rawLine": "U+68C1\tkDefinition\tjoist; cane"
+        },
+        "kHanyuPinyin": {
+          "member": "Unihan_Readings.txt",
+          "line": 95222,
+          "value": "21219.070:tuō,zhuō,ruì",
+          "rawLine": "U+68C1\tkHanyuPinyin\t21219.070:tuō,zhuō,ruì"
+        },
+        "kMandarin": {
+          "member": "Unihan_Readings.txt",
+          "line": 95226,
+          "value": "zhuō",
+          "rawLine": "U+68C1\tkMandarin\tzhuō"
+        },
+        "kTGHZ2013": {
+          "member": "Unihan_Readings.txt",
+          "line": 95228,
+          "value": "489.120:zhuō",
+          "rawLine": "U+68C1\tkTGHZ2013\t489.120:zhuō"
+        },
+        "kXHC1983": {
+          "member": "Unihan_Readings.txt",
+          "line": 95229,
+          "value": "1526.020:zhuō",
+          "rawLine": "U+68C1\tkXHC1983\t1526.020:zhuō"
+        },
+        "kRSUnicode": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 91058,
+          "value": "75.7",
+          "rawLine": "U+68C1\tkRSUnicode\t75.7"
+        },
+        "kTotalStrokes": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 91059,
+          "value": "11",
+          "rawLine": "U+68C1\tkTotalStrokes\t11"
+        },
+        "kTraditionalVariant": {
+          "member": "Unihan_Variants.txt",
+          "line": 4299,
+          "value": "U+68B2",
+          "rawLine": "U+68C1\tkTraditionalVariant\tU+68B2"
+        }
+      },
+      "cedictEntries": [
+        {
+          "line": 58200,
+          "rawLine": "棁 棁 [zhuo1] /(wooden) stick/roof beam/",
+          "traditional": "棁",
+          "simplified": "棁",
+          "pinyin": "zhuo1",
+          "glosses": [
+            "(wooden) stick",
+            "roof beam"
+          ]
+        }
+      ],
+      "wiktionarySubsetMatches": [],
+      "reviewFlags": [
+        "The two forms have different recorded primary tones (梲 zhuó; 棁 zhuō). Regional table mapping does not authorize sharing pronunciation.",
+        "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions."
+      ]
+    },
+    {
+      "glyph": "涗",
+      "codePoint": "U+6D97",
+      "status": "pinyin-only-in-checked-sources",
+      "completeSources": [],
+      "unihanFields": {
+        "kMandarin": {
+          "member": "Unihan_Readings.txt",
+          "line": 106018,
+          "value": "shuì",
+          "rawLine": "U+6D97\tkMandarin\tshuì"
+        },
+        "kRSUnicode": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 100823,
+          "value": "85.7",
+          "rawLine": "U+6D97\tkRSUnicode\t85.7"
+        },
+        "kTotalStrokes": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 100824,
+          "value": "10",
+          "rawLine": "U+6D97\tkTotalStrokes\t10"
+        }
+      },
+      "cedictEntries": [],
+      "wiktionarySubsetMatches": [],
+      "reviewFlags": [
+        "Pinyin is available, but no English was found in the checked Unihan/CC-CEDICT sources. Another exact-headword source is needed."
+      ]
+    },
+    {
+      "glyph": "涚",
+      "codePoint": "U+6D9A",
+      "status": "pinyin-only-in-checked-sources",
+      "completeSources": [],
+      "unihanFields": {
+        "kHanyuPinyin": {
+          "member": "Unihan_Readings.txt",
+          "line": 106040,
+          "value": "31633.040:shuì",
+          "rawLine": "U+6D9A\tkHanyuPinyin\t31633.040:shuì"
+        },
+        "kMandarin": {
+          "member": "Unihan_Readings.txt",
+          "line": 106043,
+          "value": "shuì",
+          "rawLine": "U+6D9A\tkMandarin\tshuì"
+        },
+        "kRSUnicode": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 100844,
+          "value": "85.7",
+          "rawLine": "U+6D9A\tkRSUnicode\t85.7"
+        },
+        "kTotalStrokes": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 100845,
+          "value": "10",
+          "rawLine": "U+6D9A\tkTotalStrokes\t10"
+        }
+      },
+      "cedictEntries": [],
+      "wiktionarySubsetMatches": [],
+      "reviewFlags": [
+        "Pinyin is available, but no English was found in the checked Unihan/CC-CEDICT sources. Another exact-headword source is needed.",
+        "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions."
+      ]
+    },
+    {
+      "glyph": "溼",
+      "codePoint": "U+6EBC",
+      "status": "reading-and-English-in-source",
+      "completeSources": [
+        "Unihan",
+        "CC-CEDICT"
+      ],
+      "unihanFields": {
+        "kDefinition": {
+          "member": "Unihan_Readings.txt",
+          "line": 108619,
+          "value": "damp, moist; dampness, moisture",
+          "rawLine": "U+6EBC\tkDefinition\tdamp, moist; dampness, moisture"
+        },
+        "kHanyuPinyin": {
+          "member": "Unihan_Readings.txt",
+          "line": 108621,
+          "value": "31697.060:shī",
+          "rawLine": "U+6EBC\tkHanyuPinyin\t31697.060:shī"
+        },
+        "kMandarin": {
+          "member": "Unihan_Readings.txt",
+          "line": 108623,
+          "value": "shī",
+          "rawLine": "U+6EBC\tkMandarin\tshī"
+        },
+        "kXHC1983": {
+          "member": "Unihan_Readings.txt",
+          "line": 108625,
+          "value": "1031.022:shī",
+          "rawLine": "U+6EBC\tkXHC1983\t1031.022:shī"
+        },
+        "kRSUnicode": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 103117,
+          "value": "85.10",
+          "rawLine": "U+6EBC\tkRSUnicode\t85.10"
+        },
+        "kTotalStrokes": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 103118,
+          "value": "13",
+          "rawLine": "U+6EBC\tkTotalStrokes\t13"
+        }
+      },
+      "cedictEntries": [
+        {
+          "line": 67484,
+          "rawLine": "溼 湿 [shi1] /variant of 濕|湿[shi1]/",
+          "traditional": "溼",
+          "simplified": "湿",
+          "pinyin": "shi1",
+          "glosses": [
+            "variant of 濕|湿[shi1]"
+          ]
+        }
+      ],
+      "wiktionarySubsetMatches": [],
+      "reviewFlags": [
+        "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions."
+      ]
+    },
+    {
+      "glyph": "糭",
+      "codePoint": "U+7CED",
+      "status": "reading-and-English-in-source",
+      "completeSources": [
+        "Unihan",
+        "CC-CEDICT"
+      ],
+      "unihanFields": {
+        "kDefinition": {
+          "member": "Unihan_Readings.txt",
+          "line": 139636,
+          "value": "rice dumpling",
+          "rawLine": "U+7CED\tkDefinition\trice dumpling"
+        },
+        "kMandarin": {
+          "member": "Unihan_Readings.txt",
+          "line": 139637,
+          "value": "zòng",
+          "rawLine": "U+7CED\tkMandarin\tzòng"
+        },
+        "kRSUnicode": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 131555,
+          "value": "119.13",
+          "rawLine": "U+7CED\tkRSUnicode\t119.13"
+        },
+        "kTotalStrokes": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 131556,
+          "value": "19",
+          "rawLine": "U+7CED\tkTotalStrokes\t19"
+        }
+      },
+      "cedictEntries": [
+        {
+          "line": 84599,
+          "rawLine": "糭 糭 [zong4] /old variant of 粽[zong4]/",
+          "traditional": "糭",
+          "simplified": "糭",
+          "pinyin": "zong4",
+          "glosses": [
+            "old variant of 粽[zong4]"
+          ]
+        }
+      ],
+      "wiktionarySubsetMatches": [],
+      "reviewFlags": []
+    },
+    {
+      "glyph": "蒀",
+      "codePoint": "U+8480",
+      "status": "pinyin-only-in-checked-sources",
+      "completeSources": [],
+      "unihanFields": {
+        "kHanyuPinyin": {
+          "member": "Unihan_Readings.txt",
+          "line": 156655,
+          "value": "53248.010:yūn",
+          "rawLine": "U+8480\tkHanyuPinyin\t53248.010:yūn"
+        },
+        "kMandarin": {
+          "member": "Unihan_Readings.txt",
+          "line": 156657,
+          "value": "yūn",
+          "rawLine": "U+8480\tkMandarin\tyūn"
+        },
+        "kRSUnicode": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 146283,
+          "value": "140.9",
+          "rawLine": "U+8480\tkRSUnicode\t140.9"
+        },
+        "kTotalStrokes": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 146284,
+          "value": "12",
+          "rawLine": "U+8480\tkTotalStrokes\t12"
+        }
+      },
+      "cedictEntries": [],
+      "wiktionarySubsetMatches": [],
+      "reviewFlags": [
+        "Pinyin is available, but no English was found in the checked Unihan/CC-CEDICT sources. Another exact-headword source is needed.",
+        "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions."
+      ]
+    },
+    {
+      "glyph": "蒕",
+      "codePoint": "U+8495",
+      "status": "pinyin-only-in-checked-sources",
+      "completeSources": [],
+      "unihanFields": {
+        "kMandarin": {
+          "member": "Unihan_Readings.txt",
+          "line": 156788,
+          "value": "yūn",
+          "rawLine": "U+8495\tkMandarin\tyūn"
+        },
+        "kRSUnicode": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 146411,
+          "value": "140.10",
+          "rawLine": "U+8495\tkRSUnicode\t140.10"
+        },
+        "kTotalStrokes": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 146412,
+          "value": "13",
+          "rawLine": "U+8495\tkTotalStrokes\t13"
+        }
+      },
+      "cedictEntries": [],
+      "wiktionarySubsetMatches": [],
+      "reviewFlags": [
+        "Pinyin is available, but no English was found in the checked Unihan/CC-CEDICT sources. Another exact-headword source is needed."
+      ]
+    },
+    {
+      "glyph": "蔘",
+      "codePoint": "U+8518",
+      "status": "reading-and-English-in-source",
+      "completeSources": [
+        "Unihan",
+        "CC-CEDICT"
+      ],
+      "unihanFields": {
+        "kDefinition": {
+          "member": "Unihan_Readings.txt",
+          "line": 157851,
+          "value": "ginseng; huge",
+          "rawLine": "U+8518\tkDefinition\tginseng; huge"
+        },
+        "kHanyuPinyin": {
+          "member": "Unihan_Readings.txt",
+          "line": 157854,
+          "value": "53286.100:shēn,sān,sǎn",
+          "rawLine": "U+8518\tkHanyuPinyin\t53286.100:shēn,sān,sǎn"
+        },
+        "kMandarin": {
+          "member": "Unihan_Readings.txt",
+          "line": 157859,
+          "value": "shēn",
+          "rawLine": "U+8518\tkMandarin\tshēn"
+        },
+        "kRSUnicode": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 147423,
+          "value": "140.11",
+          "rawLine": "U+8518\tkRSUnicode\t140.11"
+        },
+        "kTotalStrokes": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 147424,
+          "value": "14",
+          "rawLine": "U+8518\tkTotalStrokes\t14"
+        }
+      },
+      "cedictEntries": [
+        {
+          "line": 95950,
+          "rawLine": "蔘 蔘 [shen1] /ginseng/",
+          "traditional": "蔘",
+          "simplified": "蔘",
+          "pinyin": "shen1",
+          "glosses": [
+            "ginseng"
+          ]
+        }
+      ],
+      "wiktionarySubsetMatches": [],
+      "reviewFlags": [
+        "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions."
+      ]
+    },
+    {
+      "glyph": "輼",
+      "codePoint": "U+8F3C",
+      "status": "reading-and-English-in-source",
+      "completeSources": [
+        "CC-CEDICT"
+      ],
+      "unihanFields": {
+        "kHanyuPinyin": {
+          "member": "Unihan_Readings.txt",
+          "line": 179266,
+          "value": "53544.070:wēn,yūn",
+          "rawLine": "U+8F3C\tkHanyuPinyin\t53544.070:wēn,yūn"
+        },
+        "kMandarin": {
+          "member": "Unihan_Readings.txt",
+          "line": 179268,
+          "value": "wēn",
+          "rawLine": "U+8F3C\tkMandarin\twēn"
+        },
+        "kRSUnicode": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 167114,
+          "value": "159.9",
+          "rawLine": "U+8F3C\tkRSUnicode\t159.9"
+        },
+        "kTotalStrokes": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 167115,
+          "value": "16",
+          "rawLine": "U+8F3C\tkTotalStrokes\t16"
+        },
+        "kSimplifiedVariant": {
+          "member": "Unihan_Variants.txt",
+          "line": 9278,
+          "value": "U+8F92",
+          "rawLine": "U+8F3C\tkSimplifiedVariant\tU+8F92"
+        }
+      },
+      "cedictEntries": [
+        {
+          "line": 106706,
+          "rawLine": "輼 輼 [wen1] /variant of 轀|辒, hearse/",
+          "traditional": "輼",
+          "simplified": "輼",
+          "pinyin": "wen1",
+          "glosses": [
+            "variant of 轀|辒, hearse"
+          ]
+        }
+      ],
+      "wiktionarySubsetMatches": [],
+      "reviewFlags": [
+        "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions."
+      ]
+    },
+    {
+      "glyph": "醖",
+      "codePoint": "U+9196",
+      "status": "reading-and-English-in-source",
+      "completeSources": [
+        "Unihan",
+        "CC-CEDICT"
+      ],
+      "unihanFields": {
+        "kDefinition": {
+          "member": "Unihan_Readings.txt",
+          "line": 184798,
+          "value": "liquor",
+          "rawLine": "U+9196\tkDefinition\tliquor"
+        },
+        "kHanyuPinyin": {
+          "member": "Unihan_Readings.txt",
+          "line": 184800,
+          "value": "63589.110:yùn",
+          "rawLine": "U+9196\tkHanyuPinyin\t63589.110:yùn"
+        },
+        "kMandarin": {
+          "member": "Unihan_Readings.txt",
+          "line": 184805,
+          "value": "yùn",
+          "rawLine": "U+9196\tkMandarin\tyùn"
+        },
+        "kXHC1983": {
+          "member": "Unihan_Readings.txt",
+          "line": 184807,
+          "value": "1434.011:yùn",
+          "rawLine": "U+9196\tkXHC1983\t1434.011:yùn"
+        },
+        "kRSUnicode": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 171706,
+          "value": "164.9",
+          "rawLine": "U+9196\tkRSUnicode\t164.9"
+        },
+        "kTotalStrokes": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 171707,
+          "value": "16",
+          "rawLine": "U+9196\tkTotalStrokes\t16"
+        },
+        "kSimplifiedVariant": {
+          "member": "Unihan_Variants.txt",
+          "line": 9609,
+          "value": "U+915D",
+          "rawLine": "U+9196\tkSimplifiedVariant\tU+915D"
+        }
+      },
+      "cedictEntries": [
+        {
+          "line": 110779,
+          "rawLine": "醖 醖 [yun4] /variant of 醞|酝[yun4]/",
+          "traditional": "醖",
+          "simplified": "醖",
+          "pinyin": "yun4",
+          "glosses": [
+            "variant of 醞|酝[yun4]"
+          ]
+        }
+      ],
+      "wiktionarySubsetMatches": [],
+      "reviewFlags": [
+        "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions."
+      ]
+    },
+    {
+      "glyph": "鋭",
+      "codePoint": "U+92ED",
+      "status": "reading-and-English-in-source",
+      "completeSources": [
+        "Unihan"
+      ],
+      "unihanFields": {
+        "kDefinition": {
+          "member": "Unihan_Readings.txt",
+          "line": 187557,
+          "value": "sharp",
+          "rawLine": "U+92ED\tkDefinition\tsharp"
+        },
+        "kHanyuPinyin": {
+          "member": "Unihan_Readings.txt",
+          "line": 187558,
+          "value": "64211.120:ruì,duì,yuè",
+          "rawLine": "U+92ED\tkHanyuPinyin\t64211.120:ruì,duì,yuè"
+        },
+        "kMandarin": {
+          "member": "Unihan_Readings.txt",
+          "line": 187563,
+          "value": "ruì",
+          "rawLine": "U+92ED\tkMandarin\truì"
+        },
+        "kRSUnicode": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 174425,
+          "value": "167.7",
+          "rawLine": "U+92ED\tkRSUnicode\t167.7"
+        },
+        "kTotalStrokes": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 174426,
+          "value": "15",
+          "rawLine": "U+92ED\tkTotalStrokes\t15"
+        },
+        "kSimplifiedVariant": {
+          "member": "Unihan_Variants.txt",
+          "line": 9883,
+          "value": "U+9510",
+          "rawLine": "U+92ED\tkSimplifiedVariant\tU+9510"
+        }
+      },
+      "cedictEntries": [],
+      "wiktionarySubsetMatches": [],
+      "reviewFlags": [
+        "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions."
+      ]
+    },
+    {
+      "glyph": "閲",
+      "codePoint": "U+95B2",
+      "status": "reading-and-English-in-source",
+      "completeSources": [
+        "Unihan"
+      ],
+      "unihanFields": {
+        "kDefinition": {
+          "member": "Unihan_Readings.txt",
+          "line": 192319,
+          "value": "examine",
+          "rawLine": "U+95B2\tkDefinition\texamine"
+        },
+        "kHanyuPinyin": {
+          "member": "Unihan_Readings.txt",
+          "line": 192320,
+          "value": "74301.070:yuè",
+          "rawLine": "U+95B2\tkHanyuPinyin\t74301.070:yuè"
+        },
+        "kMandarin": {
+          "member": "Unihan_Readings.txt",
+          "line": 192325,
+          "value": "yuè",
+          "rawLine": "U+95B2\tkMandarin\tyuè"
+        },
+        "kRSUnicode": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 178911,
+          "value": "169.7",
+          "rawLine": "U+95B2\tkRSUnicode\t169.7"
+        },
+        "kTotalStrokes": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 178912,
+          "value": "15",
+          "rawLine": "U+95B2\tkTotalStrokes\t15"
+        },
+        "kSimplifiedVariant": {
+          "member": "Unihan_Variants.txt",
+          "line": 10500,
+          "value": "U+9605",
+          "rawLine": "U+95B2\tkSimplifiedVariant\tU+9605"
+        }
+      },
+      "cedictEntries": [],
+      "wiktionarySubsetMatches": [],
+      "reviewFlags": [
+        "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions."
+      ]
+    },
+    {
+      "glyph": "鰛",
+      "codePoint": "U+9C1B",
+      "status": "reading-and-English-in-source",
+      "completeSources": [
+        "Unihan",
+        "CC-CEDICT"
+      ],
+      "unihanFields": {
+        "kDefinition": {
+          "member": "Unihan_Readings.txt",
+          "line": 205689,
+          "value": "sardine",
+          "rawLine": "U+9C1B\tkDefinition\tsardine"
+        },
+        "kHanyuPinyin": {
+          "member": "Unihan_Readings.txt",
+          "line": 205690,
+          "value": "74701.070:wēn",
+          "rawLine": "U+9C1B\tkHanyuPinyin\t74701.070:wēn"
+        },
+        "kMandarin": {
+          "member": "Unihan_Readings.txt",
+          "line": 205694,
+          "value": "wēn",
+          "rawLine": "U+9C1B\tkMandarin\twēn"
+        },
+        "kRSUnicode": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 190918,
+          "value": "195.9",
+          "rawLine": "U+9C1B\tkRSUnicode\t195.9"
+        },
+        "kTotalStrokes": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 190919,
+          "value": "20",
+          "rawLine": "U+9C1B\tkTotalStrokes\t20"
+        },
+        "kSimplifiedVariant": {
+          "member": "Unihan_Variants.txt",
+          "line": 11781,
+          "value": "U+9CC1",
+          "rawLine": "U+9C1B\tkSimplifiedVariant\tU+9CC1"
+        }
+      },
+      "cedictEntries": [
+        {
+          "line": 123056,
+          "rawLine": "鰛 鰛 [wen1] /variant of 鰮|鳁, sardine/",
+          "traditional": "鰛",
+          "simplified": "鰛",
+          "pinyin": "wen1",
+          "glosses": [
+            "variant of 鰮|鳁, sardine"
+          ]
+        }
+      ],
+      "wiktionarySubsetMatches": [],
+      "reviewFlags": [
+        "Additional kHanyuPinyin readings retain source scope; they are not automatically split into per-reading definitions."
+      ]
+    },
+    {
+      "glyph": "鰮",
+      "codePoint": "U+9C2E",
+      "status": "reading-and-English-in-source",
+      "completeSources": [
+        "Unihan",
+        "CC-CEDICT"
+      ],
+      "unihanFields": {
+        "kDefinition": {
+          "member": "Unihan_Readings.txt",
+          "line": 205840,
+          "value": "sardine",
+          "rawLine": "U+9C2E\tkDefinition\tsardine"
+        },
+        "kMandarin": {
+          "member": "Unihan_Readings.txt",
+          "line": 205846,
+          "value": "wēn",
+          "rawLine": "U+9C2E\tkMandarin\twēn"
+        },
+        "kRSUnicode": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 191065,
+          "value": "195.10",
+          "rawLine": "U+9C2E\tkRSUnicode\t195.10"
+        },
+        "kTotalStrokes": {
+          "member": "Unihan_IRGSources.txt",
+          "line": 191066,
+          "value": "21",
+          "rawLine": "U+9C2E\tkTotalStrokes\t21"
+        },
+        "kSimplifiedVariant": {
+          "member": "Unihan_Variants.txt",
+          "line": 11798,
+          "value": "U+9CC1",
+          "rawLine": "U+9C2E\tkSimplifiedVariant\tU+9CC1"
+        }
+      },
+      "cedictEntries": [
+        {
+          "line": 123074,
+          "rawLine": "鰮 鳁 [wen1] /sardine/",
+          "traditional": "鰮",
+          "simplified": "鳁",
+          "pinyin": "wen1",
+          "glosses": [
+            "sardine"
+          ]
+        }
+      ],
+      "wiktionarySubsetMatches": [],
+      "reviewFlags": []
+    }
+  ]
+}

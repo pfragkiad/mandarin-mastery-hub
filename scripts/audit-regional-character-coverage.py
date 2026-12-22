@@ -19,6 +19,15 @@ TABLES = ['TWVariants.txt', 'HKVariants.txt']
 SHOWN_FIELDS = ['explanation', 'example', 'usageCaveat', 'unchangedSense', 'evidenceScope']
 
 
+def input_checksum(raw, mode):
+    """Keep upstream bytes exact; ignore Git checkout newlines only for repo text."""
+    if mode == 'repository-text-lf':
+        raw = raw.replace(b'\r\n', b'\n')
+    elif mode != 'source-bytes':
+        raise ValueError(f'Unknown checksum mode: {mode}')
+    return hashlib.sha256(raw).hexdigest()
+
+
 def load_table(name):
     result = {}
     for number, line in enumerate((INPUT / name).read_text(encoding='utf-8').splitlines(), 1):
@@ -80,8 +89,16 @@ def build_report():
         ROOT / 'src/components/tutor/script-forms.tsx',
         ROOT / 'src/lib/character-variants.ts',
     ]
+    checksum_modes = {
+        path.relative_to(ROOT).as_posix(): 'source-bytes' if path.parent == INPUT else 'repository-text-lf'
+        for path in paths
+    }
+    missing_characters = sorted({
+        glyph for entry in entries
+        for glyph in [entry['sourceGlyph'], *entry['taiwan']['targets'], *entry['hongKong']['targets']]
+    } - inventory['characters'])
     return {
-        'schemaVersion': 1,
+        'schemaVersion': 2,
         'scope': 'Every exact key in the union of pinned OpenCC 1.4.2 TWVariants and HKVariants, compared once with ordered targets retained.',
         'limitations': [
             'An absent row means the input stays unchanged at this dictionary stage only; it is not evidence of an official regional standard.',
@@ -100,8 +117,14 @@ def build_report():
             'withAssociatedPair': sum(entry['hasAssociation'] for entry in entries),
             'withoutAssociatedPair': sum(not entry['hasAssociation'] for entry in entries),
             'touchingRawCharactersWithoutAssociatedPair': sum(bool(entry['catalogueForms']['characters']) and not entry['hasAssociation'] for entry in entries),
+            'missingExactCharacterForms': len(missing_characters),
         },
-        'sourceChecksums': {path.relative_to(ROOT).as_posix(): hashlib.sha256(path.read_bytes()).hexdigest() for path in paths},
+        'sourceChecksumModes': checksum_modes,
+        'sourceChecksums': {
+            path.relative_to(ROOT).as_posix(): input_checksum(path.read_bytes(), checksum_modes[path.relative_to(ROOT).as_posix()])
+            for path in paths
+        },
+        'missingExactCharacterForms': missing_characters,
         'entries': entries,
     }
 
@@ -119,6 +142,8 @@ def markdown(report):
         f"**{summary['touchingRawCharactersWithoutAssociatedPair']}** of those have no associated pair in the current group dataset. "
         f"Across all {summary['differingKeys']} keys, {summary['withAssociatedPair']} have an associated group and {summary['withoutAssociatedPair']} do not. "
         'An associated group is only a way to locate existing notes; it does not establish that the difference is explained.', '',
+        f"**{summary['missingExactCharacterForms']} exact forms** in this inventory are absent from Characters: "
+        + '、'.join(report['missingExactCharacterForms']) + '. Their [lexical-source availability](regional-character-import-sources.md) is separate from regional relationship coverage.', '',
         '## Confirmed presentation gaps', '',
         '- **Unpaired regional forms:** 峰/峯, 群/羣, 檐/簷, 污/汙 and 泄/洩 have catalogue records but no association group connecting these forms.',
         '- **Related notes lack the regional explanation:** 里/裏/裡 notes discuss inside vs distance, but do not name Taiwan 裡 and Hong Kong 裏. The 啓/啟 and 鉤/鈎 notes likewise do not identify their distinct regional table outputs.',
@@ -127,6 +152,9 @@ def markdown(report):
         '- **Context and alternatives:** 着/著, 臺/台, 蔘/參 and 麪/麵 need sense/context qualifications. 只, 妝, 棱, 糉, 線, 纔, 覈 and 麼 have equal first targets but different alternative lists. These are not unconditional interchangeable pairs.', '',
         '## Scope and limits', '',
         *[f'- {item}' for item in report['limitations']], '',
+        'Source-table SHA-256 values bind exact upstream bytes. Repository JSON/TypeScript fingerprints '
+        'normalize CRLF to LF only, so Windows and Unix checkouts agree. No glyph, Unicode normalization, '
+        'whitespace, source-row or target-order normalization is applied.', '',
         'Do not add these forms to `verified1to1` or merge their lexical data on the strength of this inventory. '
         'Preserve the existing reviewed notes and source bindings; regional annotations need a separate exact-form presentation layer or individually reviewed additions.', '',
         '## Complete character-table inventory', '',

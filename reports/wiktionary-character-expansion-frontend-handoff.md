@@ -268,3 +268,16 @@ The presence of an association note is not proof of complete coverage.
 Twelve keys have multiple candidates on at least one side. Preserve alternatives,
 sense scope and independent lexical records; these findings do not authorize
 new `verified1to1` entries, catalogue merges or reading/meaning inheritance.
+
+The [source-availability follow-up](regional-character-import-sources.md) checks
+the 23 exact forms absent from Characters: 17 have readings and English together
+in pinned Unihan or CC-CEDICT, while 挩、捝、涗、涚、蒀、蒕 have pinyin only in
+those sources. None has an exact headword in the preserved Wiktionary subset.
+Source conflicts remain explicit: 叄 has Unihan cān vs CC-CEDICT sān with different
+glosses; 搵's Cantonese wěn entry must remain separate from literary Mandarin wèn;
+梲/棁 have different primary tones. This is an offline source review, not an import.
+
+Audit portability: the earlier five cross-checkout checksum mismatches were caused
+by CRLF/LF differences in repository JSON/TypeScript. Their fingerprints now
+canonicalize CRLF to LF only; upstream source tables keep exact-byte SHA-256
+bindings. Both cases have regression coverage and a standing `AGENTS.md` rule.

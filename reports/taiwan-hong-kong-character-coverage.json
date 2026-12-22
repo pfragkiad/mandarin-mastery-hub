@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "scope": "Every exact key in the union of pinned OpenCC 1.4.2 TWVariants and HKVariants, compared once with ordered targets retained.",
   "limitations": [
     "An absent row means the input stays unchanged at this dictionary stage only; it is not evidence of an official regional standard.",
@@ -20,18 +20,54 @@
     "touchingAnyRawSection": 60,
     "withAssociatedPair": 42,
     "withoutAssociatedPair": 24,
-    "touchingRawCharactersWithoutAssociatedPair": 18
+    "touchingRawCharactersWithoutAssociatedPair": 18,
+    "missingExactCharacterForms": 23
+  },
+  "sourceChecksumModes": {
+    "importer/data/character-variants/opencc-1.4.2/TWVariants.txt": "source-bytes",
+    "importer/data/character-variants/opencc-1.4.2/HKVariants.txt": "source-bytes",
+    "public/data/character-variants-v1.4.0.json": "repository-text-lf",
+    "public/data/characters.json": "repository-text-lf",
+    "public/data/components.json": "repository-text-lf",
+    "public/data/radicals.json": "repository-text-lf",
+    "src/components/tutor/script-forms.tsx": "repository-text-lf",
+    "src/lib/character-variants.ts": "repository-text-lf"
   },
   "sourceChecksums": {
     "importer/data/character-variants/opencc-1.4.2/TWVariants.txt": "e187278e119c427ca561180ac5da5b20e9f8681190458f35c327ce499e95a6a5",
     "importer/data/character-variants/opencc-1.4.2/HKVariants.txt": "e5cd4345303224587102f2c9e4d2b67d2b7e349c6ce9152e4a118f4656cf7302",
-    "public/data/character-variants-v1.4.0.json": "270f4efc7c676af1c9d0f90899ff76f5ebe6edab160e804a631b0e29164dfb96",
-    "public/data/characters.json": "58a27115039b334ddcc6fe8e7c66b6e475bb93f183dbe2a41f663c6e2d03a9dd",
-    "public/data/components.json": "83b89c4ad36eefe6c0fb8013d835c5d6f549b647c29ba4e8f558fe8490fda0f6",
+    "public/data/character-variants-v1.4.0.json": "5727363f63fa5f4620638276690216ca9f1ff9783678871bc580b945a1ce52ef",
+    "public/data/characters.json": "9e28f3a201a02064076e82d2ac393e1abfb91596db44ef409b38207306ec5828",
+    "public/data/components.json": "6c90c52f84f7bf76965e467a6a5ee3783a007b62b0dcb120a31af4f372366b4a",
     "public/data/radicals.json": "9c4dde1e3561d968b051c5500b95ccf824a6c1774ba6a19d555c38d5fc43987a",
-    "src/components/tutor/script-forms.tsx": "68820e907c9ce72f98c788f9b3109323305df8b0e8ad33405f21bfd4dd8f97f5",
-    "src/lib/character-variants.ts": "5ec470000485556fe673c98b732d789a2e7ce26cef7462fb51e34b7a782eb133"
+    "src/components/tutor/script-forms.tsx": "3d490157a69b4cd9ce80c3dea372f5386bd9fb333b935b01cf24fbf7fd79fac4",
+    "src/lib/character-variants.ts": "7b5face4bf26404e18f18134532415c9d53e98320b39e7b6ed8483ae36197b37"
   },
+  "missingExactCharacterForms": [
+    "叄",
+    "嫺",
+    "挩",
+    "捝",
+    "搵",
+    "敓",
+    "敚",
+    "枴",
+    "梲",
+    "棁",
+    "涗",
+    "涚",
+    "溼",
+    "糭",
+    "蒀",
+    "蒕",
+    "蔘",
+    "輼",
+    "醖",
+    "鋭",
+    "閲",
+    "鰛",
+    "鰮"
+  ],
   "entries": [
     {
       "sourceGlyph": "兌",

@@ -33,3 +33,23 @@ It does not change runtime data or certify regional standards or lexical equival
 python scripts/audit-regional-character-coverage.py --write
 python scripts/audit-regional-character-coverage.py --check
 ```
+
+Upstream table checksums bind exact source bytes. The audit's JSON/TypeScript
+fingerprints use CRLF-to-LF canonicalization only, so Git checkout newlines do not
+produce false Windows/Unix mismatches. Other content changes still invalidate the
+audit. Regression checks: `python scripts/audit-regional-character-coverage.test.py`.
+
+The separate
+[`audit-regional-character-import-sources.py`](../../../scripts/audit-regional-character-import-sources.py)
+checks missing exact forms against the pinned Unicode 17 archive, the reading
+manifest's CC-CEDICT export and the preserved Wiktionary subset. It writes the
+[lexical-source report](../../../reports/regional-character-import-sources.md) and
+[exact evidence](../../../reports/regional-character-import-sources.json), with
+independent readings/senses and conflicts retained. It requires the existing
+ignored Unicode archive at
+`../stroke-names/component-review/raw/Unihan-17.0.0.zip` and never imports records.
+
+```bash
+python scripts/audit-regional-character-import-sources.py --write
+python scripts/audit-regional-character-import-sources.py --check
+```

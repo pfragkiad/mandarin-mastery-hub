@@ -8,6 +8,8 @@ The pinned tables contain **66 differing keys**: **58** with a different first t
 
 **60** differences touch an exact row in `characters.json`. **18** of those have no associated pair in the current group dataset. Across all 66 keys, 42 have an associated group and 24 do not. An associated group is only a way to locate existing notes; it does not establish that the difference is explained.
 
+**23 exact forms** in this inventory are absent from Characters: 叄、嫺、挩、捝、搵、敓、敚、枴、梲、棁、涗、涚、溼、糭、蒀、蒕、蔘、輼、醖、鋭、閲、鰛、鰮. Their [lexical-source availability](regional-character-import-sources.md) is separate from regional relationship coverage.
+
 ## Confirmed presentation gaps
 
 - **Unpaired regional forms:** 峰/峯, 群/羣, 檐/簷, 污/汙 and 泄/洩 have catalogue records but no association group connecting these forms.
@@ -24,6 +26,8 @@ The pinned tables contain **66 differing keys**: **58** with a different first t
 - Catalogue matches are exact raw section rows, not selectable-library counts or script/reading/meaning equivalence.
 - Associated pairs are discovery links through any shared exact glyph, not a finding that the current notes fully or accurately explain the regional difference.
 - No character, relationship, pronunciation, meaning or geometry is imported or changed by this audit.
+
+Source-table SHA-256 values bind exact upstream bytes. Repository JSON/TypeScript fingerprints normalize CRLF to LF only, so Windows and Unix checkouts agree. No glyph, Unicode normalization, whitespace, source-row or target-order normalization is applied.
 
 Do not add these forms to `verified1to1` or merge their lexical data on the strength of this inventory. Preserve the existing reviewed notes and source bindings; regional annotations need a separate exact-form presentation layer or individually reviewed additions.
 
