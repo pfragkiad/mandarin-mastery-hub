@@ -7652,6 +7652,12 @@ html:root button.reading-translation-trigger.reading-translation-trigger { displ
 /* Reuse the recorded-style pill. A pill is one atomic label: when the translation wraps, the
    whole pill moves to the next line instead of splitting its border across two lines. */
 html:root .translation-qualifier.word-hsk-id { display: inline-flex; align-items: center; white-space: nowrap; font-weight: 500; font-style: normal; letter-spacing: 0; }
+/* Pills inside a translation sit on the middle of their text line (owner 2026-12-22), never on
+   its baseline, where a small pill reads as dropped beside larger letters. In the large detail
+   heading the letters' visual middle is a little above the x-height middle, so the pill rises
+   by the difference there. */
+html:root .translation-qualifier.word-hsk-id { vertical-align: middle; }
+html:root .catalog-detail-info h2 .translation-qualifier.word-hsk-id { position: relative; top: -0.1em; }
 /* Regional usage keeps the shared pill shape, with the existing cyan ink. A short
    pronunciation annotation and its speaker stay together rather than splitting the border. */
 html:root .translation-qualifier.word-hsk-id.translation-region { display: inline-flex; align-items: center; white-space: nowrap; color: var(--sound-link); border-color: color-mix(in oklab, var(--sound-link) 40%, transparent); }
