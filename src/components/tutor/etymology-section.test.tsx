@@ -218,7 +218,7 @@ describe("Wiktionary fallback asterisk note", () => {
     metadata: { source_id: "wiktionary", source_name: "Wiktionary", label: "Wiktionary", content_kind: "glyph-origin-explanation", intended_ui_section: "Etymology", version: "1.0.0", import_date: "2026-01-01", review_status: "unreviewed-source-material", license: "CC-BY-SA-4.0", license_url: "https://example.test", attribution: "Wiktionary", changes: "none", disclaimer: "none", license_notices: [] },
   });
 
-  it("shows asterisk marker and template-named footnote only on fallback Chinese notes", () => {
+  it("shows a plain Chinese-section footnote without technical template names on fallback notes", () => {
     const { container } = render(<WorkspaceProvider><WiktionaryGlyphNotes view={makeView([{
       ...baseEntry,
       textScope: "chinese-etymology-without-glyph-template",
@@ -226,14 +226,16 @@ describe("Wiktionary fallback asterisk note", () => {
       glyphOriginEvidence: [],
     }])} /></WorkspaceProvider>);
     expect(container.querySelector(".etymology-fallback-asterisk")).toHaveTextContent("*");
-    expect(container.querySelector(".etymology-fallback-note")).toHaveTextContent(
-      "* Fallback Wiktionary Chinese (zh) etymology note — shown because no other etymology or structured glyph-origin template is recorded (source templates: zh-l, ltc-l).",
-    );
+    const note = container.querySelector(".etymology-fallback-note");
+    expect(note).toHaveTextContent("* From Wiktionary’s Chinese etymology section.");
+    expect(note?.textContent).not.toMatch(/zh-l|ltc-l|template|Fallback|\(zh\)/i);
     fireEvent.click(screen.getByRole("button", { name: "About Wiktionary glyph origin" }));
-    expect(screen.getByText(/\* Fallback Wiktionary Chinese \(zh\) note — source templates: zh-l, ltc-l/)).toBeVisible();
+    const infoNote = screen.getByText(/\* Wiktionary Chinese etymology note/);
+    expect(infoNote).toBeVisible();
+    expect(infoNote.textContent).not.toMatch(/zh-l|ltc-l|template|Fallback|\(zh\)/i);
   });
 
-  it("formats zh-see target and plain prose fallback notes cleanly, and omits asterisk on templated glyph origins", () => {
+  it("omits the asterisk and footnote on standard templated glyph origins", () => {
     const { container, rerender } = render(<WorkspaceProvider><WiktionaryGlyphNotes view={makeView([{
       ...baseEntry,
       headword: "炖",
@@ -242,7 +244,7 @@ describe("Wiktionary fallback asterisk note", () => {
       etymologyTemplates: [{ name: "zh-see", args: { "1": "燉" }, expansion: "For pronunciation and definitions of 炖 – see 燉." }],
       glyphOriginEvidence: [],
     }], "炖")} /></WorkspaceProvider>);
-    expect(container.querySelector(".etymology-fallback-note")).toHaveTextContent("source template: zh-see → 燉");
+    expect(container.querySelector(".etymology-fallback-note")).toHaveTextContent("* From Wiktionary’s Chinese etymology section.");
 
     rerender(<WorkspaceProvider><WiktionaryGlyphNotes view={makeView([{
       ...baseEntry,
