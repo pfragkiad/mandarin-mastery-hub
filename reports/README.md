@@ -1,5 +1,15 @@
 # Audit and review reports
 
+[Missing Wiktionary character entries](wiktionary-missing-characters.md), its
+[CSV](wiktionary-missing-characters.csv) and [JSON evidence](wiktionary-missing-characters.json)
+compare the selected glyph-origin headwords and their exact written references
+with the current catalogue. Headwords, other-section matches, references, held
+rows and lexical-source availability stay separate. The CSV's
+`displayRetainedForExistingCharacter` flag identifies gaps that remain after the
+current frontend's source display filters. Generate/check with
+`python scripts/audit-wiktionary-character-gaps.py --write` / `--check`; this
+audit imports no characters and changes no source or runtime data.
+
 [Glyph-note frontend handoff](glyph-notes-frontend-handoff.md) documents the
 completed independent **Facts** mnemonic / **Etymology** Wiktionary import.
 [glyph-notes-import.json](glyph-notes-import.json) records source/exact-record

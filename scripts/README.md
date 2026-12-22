@@ -1,5 +1,17 @@
 # Importers and font builders
 
+`python scripts/audit-wiktionary-character-gaps.py --write` / `--check` generates
+the [Wiktionary missing-entry inventory](../reports/wiktionary-missing-characters.md).
+It reuses the glyph-note importer's exact scope gate and checksum-pinned subset,
+keeps source headwords, exact link/template references and prose separate, and
+cross-checks other library sections, existing Howell/Shuowen heads and recorded
+lexical/frequency evidence. Run the catalogue ID exporter and glyph-note importer
+with `--check` first. The audit owns reports only; it creates no lexical identity,
+reading, translation, stroke binding or frontend integration.
+`export-wiktionary-display-characters.mjs` is its offline Node bridge over the
+shared presentation helpers: it keeps full source references separate from the
+exact characters retained by current passage deduplication and display omission.
+
 `python scripts/import-glyph-notes.py --write` / `--check` generates independent
 Make Me a Hanzi **Facts** mnemonics and Wiktionary **Etymology** glyph-origin
 indexes/shards from pinned offline inputs and the shared exact identity adapter.

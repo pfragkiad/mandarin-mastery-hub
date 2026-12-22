@@ -103,3 +103,7 @@ catalogue-translation-sense-review.json -text
 missing-pronunciation-corrections.json -text
 missing-pronunciation-corrections.md -text
 glyph-notes-import.json text eol=lf
+# Reproducible, source-bound Wiktionary missing-entry inventory.
+wiktionary-missing-characters.json -text
+wiktionary-missing-characters.md -text
+wiktionary-missing-characters.csv -text

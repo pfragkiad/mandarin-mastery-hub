@@ -55,3 +55,9 @@ green meaning highlights remain exclusive to Howell’s marked Japanese meanings
 Compound Hanzi tiles reuse Howell’s exact-identity tile renderer. Missing modern
 pronunciation uses the exact record’s pinyin/audio; existing source Mandarin and
 word readings remain exact and are not duplicated. Reconstructions stay unspoken.
+
+The [missing-entry audit](../../../../reports/wiktionary-missing-characters.md)
+compares this selected source with the actual catalogue. `sourceHeadwords` indexes
+all selected source headwords, including ones already in Characters; it is not
+itself a list of missing records. The audit subtracts exact library IDs and keeps
+other-section matches, explicit references, prose mentions and held rows separate.

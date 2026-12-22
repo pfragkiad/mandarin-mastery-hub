@@ -69,3 +69,12 @@ The generated [mnemonic dataset](../../../public/data/character-mnemonics/README
 [frontend handoff](../../../reports/glyph-notes-frontend-handoff.md) explain lazy
 lookup and contextual gates. Retain source-specific licenses and notices when
 redistributing; these sources do not inherit Howell's MIT license.
+
+The separate [missing-entry audit](../../../reports/wiktionary-missing-characters.md)
+uses this same frozen subset and scope gate to compare exact headwords and
+written references with library identities. It keeps held rows out of the selected
+origin universe, retains 〇 and newer ideographs without normalization, and records
+raw Mandarin/Pinyin-tagged sound fields and gloss availability separately from
+etymology. These are review candidates, not an authorized import or inferred
+reading-to-meaning mapping. Generate/check using
+`python scripts/audit-wiktionary-character-gaps.py --write` / `--check`.
