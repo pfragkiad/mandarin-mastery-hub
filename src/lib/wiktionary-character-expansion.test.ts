@@ -14,7 +14,7 @@ describe('Wiktionary character-gap import', () => {
     const characters = new Map(libraryEntries('Characters').map(entry => [entry.hanzi, entry]));
     const wiki = JSON.parse(readFileSync('public/data/etymology/wiktionary/index.json', 'utf8'));
     const howell = JSON.parse(readFileSync('public/data/etymology/index.json', 'utf8'));
-    expect(characters.size).toBe(12438);
+    expect(characters.size).toBe(12461);
     for (const glyph of plan.glyphs) {
       expect(characters.get(glyph)?.id, glyph).toBe(`Characters:${glyph}`);
       expect(characterAddition(glyph), glyph).toBeDefined();

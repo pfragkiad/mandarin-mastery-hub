@@ -47,12 +47,12 @@
   },
   "resultBytes": {
     "characters": {
-      "raw": 1101459,
-      "gzip": 256970
+      "raw": 1103355,
+      "gzip": 257536
     },
     "catalog": {
-      "raw": 8020308,
-      "gzip": 732114
+      "raw": 8047947,
+      "gzip": 736426
     }
   },
   "selectionSha256": "66d96659ec7513fb6f8e8893353836ab760069065121d22b484e0ec0726adc75",

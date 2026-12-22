@@ -6,9 +6,9 @@ Generator: [`audit-regional-character-coverage.py`](../scripts/audit-regional-ch
 
 The pinned tables contain **66 differing keys**: **58** with a different first target and **8** with the same first target but different alternatives. **12** have multiple candidates on at least one side; they must not automatically become one-to-one pairs.
 
-**60** differences touch an exact row in `characters.json`. **18** of those have no associated pair in the current group dataset. Across all 66 keys, 42 have an associated group and 24 do not. An associated group is only a way to locate existing notes; it does not establish that the difference is explained.
+**66** differences touch an exact row in `characters.json`. **24** of those have no associated pair in the current group dataset. Across all 66 keys, 42 have an associated group and 24 do not. An associated group is only a way to locate existing notes; it does not establish that the difference is explained.
 
-**23 exact forms** in this inventory are absent from Characters: 叄、嫺、挩、捝、搵、敓、敚、枴、梲、棁、涗、涚、溼、糭、蒀、蒕、蔘、輼、醖、鋭、閲、鰛、鰮. Their [lexical-source availability](regional-character-import-sources.md) is separate from regional relationship coverage.
+**0 exact forms** in this inventory are absent from Characters: . Their [lexical-source availability](regional-character-import-sources.md) is separate from regional relationship coverage.
 
 ## Presentation status
 
@@ -39,24 +39,24 @@ Targets retain source order. A singleton input with no row is unchanged at that 
 | Input | Taiwan targets | Hong Kong targets | Difference | Exact character rows | Existing pairs |
 | --- | --- | --- | --- | --- | --- |
 | 兌 | 兌 | 兑 | first target | 兌, 兑 | 兑/兌 |
-| 叄 | 叄 | 叁 | first target | 叁 | none |
+| 叄 | 叄 | 叁 | first target | 叁, 叄 | none |
 | 只 | 只 | 只, 衹 | alternatives only | 只, 衹 | 只/衹, 只/隻 |
 | 啓 | 啟 | 啓, 啟 | first target | 啓, 啟 | 启/啓, 启/啟 |
 | 囪 | 囪 | 囱 | first target | 囪, 囱 | 囱/囪 |
 | 妝 | 妝 | 妝, 粧 | alternatives only | 妝, 粧 | 妆/妝 |
 | 媼 | 媼 | 媪 | first target | 媪, 媼 | none |
-| 嫺 | 嫻 | 嫺 | first target | 嫻 | 娴/嫻 |
+| 嫺 | 嫻 | 嫺 | first target | 嫺, 嫻 | 娴/嫻 |
 | 峯 | 峰 | 峯 | first target | 峯, 峰 | none |
 | 幺 | 么 | 幺 | first target | 么, 幺 | 么/麼, 么/麽 |
 | 悅 | 悅 | 悦 | first target | 悅, 悦 | 悦/悅 |
 | 慍 | 慍 | 愠 | first target | 愠, 慍 | 愠/慍 |
 | 戶 | 戶 | 户 | first target | 戶, 户 | 户/戶 |
-| 挩 | 挩 | 捝 | first target | none | none |
-| 搵 | 搵 | 揾 | first target | 揾 | none |
-| 敓 | 敓 | 敚 | first target | none | none |
+| 挩 | 挩 | 捝 | first target | 挩, 捝 | none |
+| 搵 | 搵 | 揾 | first target | 揾, 搵 | none |
+| 敓 | 敓 | 敚 | first target | 敓, 敚 | none |
 | 敘 | 敘 | 敍, 敘 | first target | 敍, 敘 | 叙/敘 |
-| 柺 | 柺 | 枴 | first target | 柺 | none |
-| 梲 | 梲 | 棁 | first target | none | none |
+| 柺 | 柺 | 枴 | first target | 枴, 柺 | none |
+| 梲 | 梲 | 棁 | first target | 梲, 棁 | none |
 | 棱 | 稜 | 稜, 棱 | alternatives only | 棱, 稜 | none |
 | 榲 | 榲 | 榅 | first target | 榅, 榲 | 榅/榲 |
 | 樑 | 梁, 樑 | 樑 | first target | 梁, 樑 | none |
@@ -65,16 +65,16 @@ Targets retain source order. A singleton input with no row is unchanged at that 
 | 氳 | 氳 | 氲 | first target | 氲, 氳 | 氲/氳 |
 | 污 | 汙 | 污 | first target | 汙, 污 | none |
 | 泄 | 洩 | 泄 | first target | 泄, 洩 | none |
-| 涗 | 涗 | 涚 | first target | none | none |
+| 涗 | 涗 | 涚 | first target | 涗, 涚 | none |
 | 溫 | 溫 | 温 | first target | 温, 溫 | 温/溫 |
-| 溼 | 溼 | 濕 | first target | 濕 | 湿/濕 |
+| 溼 | 溼 | 濕 | first target | 溼, 濕 | 湿/濕 |
 | 熅 | 熅 | 煴 | first target | 煴, 熅 | none |
 | 牀 | 床 | 牀 | first target | 床, 牀 | none |
 | 痹 | 痺 | 痹 | first target | 痹, 痺 | none |
 | 着 | 著 | 着 | first target | 着, 著 | 着/著 |
 | 睾 | 睪 | 睾 | first target | 睪, 睾 | none |
 | 稅 | 稅 | 税 | first target | 稅, 税 | 税/稅 |
-| 糉 | 粽 | 粽, 糉, 糭 | alternatives only | 粽, 糉 | none |
+| 糉 | 粽 | 粽, 糉, 糭 | alternatives only | 粽, 糉, 糭 | none |
 | 線 | 線 | 線, 綫 | alternatives only | 綫, 線 | 线/線 |
 | 縕 | 縕 | 緼 | first target | 緼, 縕 | 缊/縕 |
 | 繮 | 韁 | 繮 | first target | 繮, 韁 | 缰/韁 |
@@ -85,8 +85,8 @@ Targets retain source order. A singleton input with no row is unchanged at that 
 | 臥 | 臥 | 卧 | first target | 卧, 臥 | none |
 | 臺 | 臺 | 台 | first target | 台, 臺 | 台/檯, 台/臺, 台/颱 |
 | 菸 | 菸 | 煙, 菸 | first target | 煙, 菸 | 烟/煙 |
-| 蒕 | 蒕 | 蒀 | first target | none | none |
-| 蔘 | 參 | 蔘 | first target | 參 | 参/參 |
+| 蒕 | 蒕 | 蒀 | first target | 蒀, 蒕 | none |
+| 蔘 | 參 | 蔘 | first target | 參, 蔘 | 参/參 |
 | 蔥 | 蔥 | 葱 | first target | 葱, 蔥 | 葱/蔥 |
 | 蘊 | 蘊 | 藴 | first target | 藴, 蘊 | 蕴/蘊 |
 | 蛻 | 蛻 | 蜕 | first target | 蛻, 蜕 | 蜕/蛻 |
@@ -94,13 +94,13 @@ Targets retain source order. A singleton input with no row is unchanged at that 
 | 裏 | 裡 | 裏 | first target | 裏, 裡 | 里/裏, 里/裡 |
 | 覈 | 核 | 核, 覈 | alternatives only | 核, 覈 | none |
 | 說 | 說 | 説 | first target | 說, 説 | 说/說 |
-| 轀 | 轀 | 輼 | first target | 轀 | 辒/轀 |
-| 醞 | 醞 | 醖 | first target | 醞 | 酝/醞 |
+| 轀 | 轀 | 輼 | first target | 輼, 轀 | 辒/轀 |
+| 醞 | 醞 | 醖 | first target | 醖, 醞 | 酝/醞 |
 | 鉤 | 鉤 | 鈎 | first target | 鈎, 鉤 | 钩/鈎, 钩/鉤 |
-| 銳 | 銳 | 鋭 | first target | 銳 | 锐/銳 |
-| 閱 | 閱 | 閲 | first target | 閱 | 阅/閱 |
+| 銳 | 銳 | 鋭 | first target | 銳, 鋭 | 锐/銳 |
+| 閱 | 閱 | 閲 | first target | 閱, 閲 | 阅/閱 |
 | 鮎 | 鯰 | 鮎 | first target | 鮎, 鯰 | 鲶/鯰 |
-| 鰮 | 鰮 | 鰛 | first target | none | none |
+| 鰮 | 鰮 | 鰛 | first target | 鰛, 鰮 | none |
 | 麪 | 麵 | 麪 | first target | 麪, 麵 | 面/麵 |
 | 麼 | 麼, 么 | 麼 | alternatives only | 么, 麼 | 么/麼, 么/麽 |
 | 齶 | 顎 | 齶 | first target | 顎, 齶 | 腭/齶, 颚/顎 |

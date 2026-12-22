@@ -38,7 +38,7 @@ export type CatalogFile = {
 };
 
 export type CharacterAdditionRecord = {
-  recordedRow: CatalogRow; readings: Record<string, string>; definitionSource: 'unihan' | 'cc-cedict' | 'wiktionary' | null;
+  recordedRow: CatalogRow; readings: Record<string, string>; definitionSource: 'unihan' | 'cc-cedict' | 'wiktionary' | 'official-review' | null;
   /** Source-selected pronunciation order, independent of an unpartitioned English gloss. */
   primaryReading?: string;
   source: string; sourceUrl: string; sourceLinks: { label: string; url: string }[]; note: string;
@@ -353,6 +353,7 @@ export function readingPopupData(glyph: string, pinyin: string): { items: Readin
   // pronunciation that source leads with; nothing is re-assigned to a reviewed reading.
   const addition = characterAddition(glyph);
   const overviewSource = addition?.definitionSource === 'wiktionary' ? 'Wiktionary'
+    : addition?.definitionSource === 'official-review' ? 'Taiwan MOE (editorial English)'
     : addition?.definitionSource === 'cc-cedict'
       ? addition.primaryReading && addition.sourceLinks.some(link => link.label === 'Wiktionary') ? 'CC-CEDICT / Wiktionary' : 'CC-CEDICT'
       : undefined;

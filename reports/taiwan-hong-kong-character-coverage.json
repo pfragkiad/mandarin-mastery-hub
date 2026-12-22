@@ -16,12 +16,12 @@
     "firstTargetDiffers": 58,
     "alternativesOnlyDiffer": 8,
     "multipleCandidateKeys": 12,
-    "touchingRawCharacters": 60,
-    "touchingAnyRawSection": 60,
+    "touchingRawCharacters": 66,
+    "touchingAnyRawSection": 66,
     "withAssociatedPair": 42,
     "withoutAssociatedPair": 24,
-    "touchingRawCharactersWithoutAssociatedPair": 18,
-    "missingExactCharacterForms": 23
+    "touchingRawCharactersWithoutAssociatedPair": 24,
+    "missingExactCharacterForms": 0
   },
   "sourceChecksumModes": {
     "importer/data/character-variants/opencc-1.4.2/TWVariants.txt": "source-bytes",
@@ -37,37 +37,13 @@
     "importer/data/character-variants/opencc-1.4.2/TWVariants.txt": "e187278e119c427ca561180ac5da5b20e9f8681190458f35c327ce499e95a6a5",
     "importer/data/character-variants/opencc-1.4.2/HKVariants.txt": "e5cd4345303224587102f2c9e4d2b67d2b7e349c6ce9152e4a118f4656cf7302",
     "public/data/character-variants-v1.4.0.json": "77d1544e819d758449cae1dd7303c8fc02138de0a7ea34230b67d6f1cf8ecfd4",
-    "public/data/characters.json": "9e28f3a201a02064076e82d2ac393e1abfb91596db44ef409b38207306ec5828",
+    "public/data/characters.json": "f095c7caba168b23ecfb5f109bc58c553ca7215be85b0d22d0a1be16bc170e31",
     "public/data/components.json": "6c90c52f84f7bf76965e467a6a5ee3783a007b62b0dcb120a31af4f372366b4a",
     "public/data/radicals.json": "9c4dde1e3561d968b051c5500b95ccf824a6c1774ba6a19d555c38d5fc43987a",
     "src/components/tutor/script-forms.tsx": "0cfcc4ee9608157296f99903c5bc5f68065e961cbf79f7ad2486d70cd8cc3cac",
     "src/lib/character-variants.ts": "7ab4f947c926b72c23e3b12971dd86e51fafa8cc374140db06046aea3cacf233"
   },
-  "missingExactCharacterForms": [
-    "叄",
-    "嫺",
-    "挩",
-    "捝",
-    "搵",
-    "敓",
-    "敚",
-    "枴",
-    "梲",
-    "棁",
-    "涗",
-    "涚",
-    "溼",
-    "糭",
-    "蒀",
-    "蒕",
-    "蔘",
-    "輼",
-    "醖",
-    "鋭",
-    "閲",
-    "鰛",
-    "鰮"
-  ],
+  "missingExactCharacterForms": [],
   "entries": [
     {
       "sourceGlyph": "兌",
@@ -130,7 +106,8 @@
       "multipleCandidates": false,
       "catalogueForms": {
         "characters": [
-          "叁"
+          "叁",
+          "叄"
         ],
         "components": [],
         "radicals": []
@@ -373,6 +350,7 @@
       "multipleCandidates": false,
       "catalogueForms": {
         "characters": [
+          "嫺",
           "嫻"
         ],
         "components": [],
@@ -623,7 +601,10 @@
       "difference": "first_target",
       "multipleCandidates": false,
       "catalogueForms": {
-        "characters": [],
+        "characters": [
+          "挩",
+          "捝"
+        ],
         "components": [],
         "radicals": []
       },
@@ -648,7 +629,8 @@
       "multipleCandidates": false,
       "catalogueForms": {
         "characters": [
-          "揾"
+          "揾",
+          "搵"
         ],
         "components": [],
         "radicals": []
@@ -673,7 +655,10 @@
       "difference": "first_target",
       "multipleCandidates": false,
       "catalogueForms": {
-        "characters": [],
+        "characters": [
+          "敓",
+          "敚"
+        ],
         "components": [],
         "radicals": []
       },
@@ -741,6 +726,7 @@
       "multipleCandidates": false,
       "catalogueForms": {
         "characters": [
+          "枴",
           "柺"
         ],
         "components": [],
@@ -766,7 +752,10 @@
       "difference": "first_target",
       "multipleCandidates": false,
       "catalogueForms": {
-        "characters": [],
+        "characters": [
+          "梲",
+          "棁"
+        ],
         "components": [],
         "radicals": []
       },
@@ -1052,7 +1041,10 @@
       "difference": "first_target",
       "multipleCandidates": false,
       "catalogueForms": {
-        "characters": [],
+        "characters": [
+          "涗",
+          "涚"
+        ],
         "components": [],
         "radicals": []
       },
@@ -1117,6 +1109,7 @@
       "multipleCandidates": false,
       "catalogueForms": {
         "characters": [
+          "溼",
           "濕"
         ],
         "components": [],
@@ -1352,7 +1345,8 @@
       "catalogueForms": {
         "characters": [
           "粽",
-          "糉"
+          "糉",
+          "糭"
         ],
         "components": [],
         "radicals": []
@@ -1793,7 +1787,10 @@
       "difference": "first_target",
       "multipleCandidates": false,
       "catalogueForms": {
-        "characters": [],
+        "characters": [
+          "蒀",
+          "蒕"
+        ],
         "components": [],
         "radicals": []
       },
@@ -1818,7 +1815,8 @@
       "multipleCandidates": false,
       "catalogueForms": {
         "characters": [
-          "參"
+          "參",
+          "蔘"
         ],
         "components": [
           "參"
@@ -2141,6 +2139,7 @@
       "multipleCandidates": false,
       "catalogueForms": {
         "characters": [
+          "輼",
           "轀"
         ],
         "components": [],
@@ -2180,6 +2179,7 @@
       "multipleCandidates": false,
       "catalogueForms": {
         "characters": [
+          "醖",
           "醞"
         ],
         "components": [],
@@ -2269,7 +2269,8 @@
       "multipleCandidates": false,
       "catalogueForms": {
         "characters": [
-          "銳"
+          "銳",
+          "鋭"
         ],
         "components": [],
         "radicals": []
@@ -2308,7 +2309,8 @@
       "multipleCandidates": false,
       "catalogueForms": {
         "characters": [
-          "閱"
+          "閱",
+          "閲"
         ],
         "components": [],
         "radicals": []
@@ -2386,7 +2388,10 @@
       "difference": "first_target",
       "multipleCandidates": false,
       "catalogueForms": {
-        "characters": [],
+        "characters": [
+          "鰛",
+          "鰮"
+        ],
         "components": [],
         "radicals": []
       },

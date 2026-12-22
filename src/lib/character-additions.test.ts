@@ -19,7 +19,7 @@ describe('571 exact source-bound character additions', () => {
     const raw = readCatalog();
     expect(createHash('sha256').update(JSON.stringify(raw.characters.slice(0, selection.baseCharacterCount))).digest('hex')).toBe(selection.baseRowsSha256);
     const entries = libraryEntries('Characters');
-    expect(entries).toHaveLength(12438);
+    expect(entries).toHaveLength(12461);
     const byGlyph = new Map(entries.map(entry => [entry.hanzi, entry]));
     for (const glyph of glyphs) {
       expect(byGlyph.get(glyph)?.id, glyph).toBe(`Characters:${glyph}`);
