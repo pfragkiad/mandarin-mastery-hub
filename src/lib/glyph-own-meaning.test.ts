@@ -5,7 +5,7 @@ import { readCatalog } from '@/test/catalog-fixture';
 import { hydrateCharacterVariants } from '@/lib/character-variants';
 import { displayMeaning } from '@/lib/glyph-presentation';
 import { libraryEntries, radicalVariantFallback } from '@/lib/character-library';
-import { glyphLead, glyphMeaning } from '@/lib/vocabulary-meaning';
+import { exactReadingLead, glyphLead, glyphMeaning } from '@/lib/vocabulary-meaning';
 
 // Owner rule (2026-12-14): radicals and components show their own translation; the same-glyph
 // character's dictionary meaning is used only when the record has no translation at all.
@@ -83,6 +83,19 @@ describe('radicals and components keep their own translation', () => {
 
   it('does not replace a distinct or changed component definition with lexical review', () => {
     expect(glyphMeaning('Components', '占', 'zhàn', 'component-specific description')).toBe('component-specific description');
+  });
+
+  it('乜 uses its own Unihan definition instead of a sole compound-use reference on cards and breakdowns', () => {
+    const record = entry('Characters', '乜');
+    expect(glyphLead('Characters', '乜', record.pinyin, record.meaning).lead).toBe('to squint');
+    expect(glyphMeaning('Characters', '乜', record.pinyin, record.meaning)).not.toMatch(/^used in/i);
+    expect(exactReadingLead('乜', 'miē', record.meaning).lead).toBe('to squint');
+    expect(catalog.readingMeanings['乜']?.readings['miē']).toBe('used in 乜斜 (miē xie); (Cantonese) what?');
+  });
+
+  it('retains real meanings even when they describe usage', () => {
+    expect(glyphMeaning('Components', '乜', 'miē', 'to squint; used in 乜斜')).toBe('to squint; used in 乜斜');
+    expect(glyphMeaning('Components', '呢', 'ne', '(sentence-final particle) used in questions')).toBe('(sentence-final particle) used in questions');
   });
 
   it('a component form with its own translation shows it; one without keeps its family\'s', () => {

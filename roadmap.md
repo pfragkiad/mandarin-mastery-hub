@@ -1,4 +1,3 @@
 # Current request
-- [x] Hide off-page Wiktionary references and other-language notes in presentation only, keeping Japanese as the sole exception.
-- [x] Preserve Chinese origin prose, historical readings, original source records and links.
-- [x] Test the filtering rules and check 的 plus other affected origins in the browser.
+- [x] Replace sole “used in …” card/decomposition translations with the exact character's Unihan definition.
+- [x] Preserve readings forms and original source text; test and verify both requested displays.

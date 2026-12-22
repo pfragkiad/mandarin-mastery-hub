@@ -1,4 +1,4 @@
-import { cardMeaning, recordedOverviewMeaning } from './glyph-presentation';
+import { cardMeaning, recordedOverviewMeaning, usageOnlyOverviewMeaning } from './glyph-presentation';
 import { catalog, primaryReadings, readingMeaning } from './catalog-store';
 import { vocabularyKind, type Word } from './mandarin';
 import { TRANSLATION_SEPARATOR } from './data-contract';
@@ -43,6 +43,8 @@ export function reviewedReadingSenses(glyph: string, reading: string): string[] 
 
 function reviewedReadingLead(glyph: string, reading: string): { lead: string; more: number } | null {
   const senses = reviewedReadingSenses(glyph, reading);
+  // A compact reviewed lead must not reintroduce the usage-only text replaced on cards.
+  if (senses && usageOnlyOverviewMeaning(glyph, senses.join('; ')) !== senses.join('; ')) return null;
   return senses?.[0] ? { lead: senses[0], more: senses.length - 1 } : null;
 }
 
@@ -62,7 +64,7 @@ export function characterLead(glyph: string, pinyin: string, meaning: string): {
  * primary reading. Sound chart cards use this for secondary sounds too (乐 under yuè shows
  * "music", never lè's "happy"); without a validated reading split, the record's own text stays. */
 export function exactReadingLead(glyph: string, reading: string, fallback: string): { lead: string; more: number; full: string } {
-  const full = orderedSenseText(readingMeaning(glyph, reading) ?? fallback);
+  const full = orderedSenseText(usageOnlyOverviewMeaning(glyph, readingMeaning(glyph, reading) ?? fallback));
   const reviewed = reviewedReadingLead(glyph, reading);
   return { ...(reviewed ?? leadingSense(full)), full };
 }

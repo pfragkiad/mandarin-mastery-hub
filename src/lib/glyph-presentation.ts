@@ -59,6 +59,16 @@ export function displayMeaning(meaning: string): string {
   return parts.length ? parts.join('; ') : meaning;
 }
 
+/** A compound-use reference alone is not a card translation. Use only the exact
+ * character's recorded Unihan overview; dictionary/readings source text stays intact.
+ * Genuine meanings mixed with a reference are deliberately left unchanged. */
+export function usageOnlyOverviewMeaning(glyph: string, meaning: string): string {
+  const parts = supplementaryReadingUsage(meaning).main.split(/;\s*/).map(part => part.trim()).filter(Boolean);
+  if (!parts.length || !parts.every(part => /^used in\s+\p{Script=Han}/iu.test(part))) return meaning;
+  const overview = catalog.readingMeanings[glyph]?.combined ?? catalog.characters.find(row => row[0] === glyph)?.[2];
+  return overview?.trim() ? displayMeaning(overview) : meaning;
+}
+
 /** Use the exact reviewed meaning of the displayed primary reading, including readings
  * added after a single-pinyin Unihan import. Character-wide definitions must not be paired
  * with one pronunciation. Keep paired related-character presentation and stale-review guards. */
@@ -103,7 +113,7 @@ export function cardMeaning(glyph: string, pinyin: string, meaning: string, kind
     const forms = part.match(/\p{Script=Han}/gu) ?? [];
     return !(/^(?:[a-z]+ )?variant of\b/i.test(part) && forms.length > 0 && forms.every(form => ownForms.includes(form)));
   });
-  return displayMeaning(kept.length ? kept.join('; ') : main);
+  return usageOnlyOverviewMeaning(glyph, displayMeaning(kept.length ? kept.join('; ') : main));
 }
 
 /** The reviewed per-reading split the Advanced drawer may show for this exact record, or null. */
