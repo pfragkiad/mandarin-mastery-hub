@@ -6,6 +6,7 @@ import { isValidStrokeFilter } from './stroke-range';
 import { ALL_SUBTOPICS, inSubtopic } from './vocabulary-subtopics';
 import { lessonCourseIds, lessonDeckIds } from './flashcard-lessons';
 import { defaultWordRankSource, parseWordRankSource, parseWordUsageFilter, wordFrequencyStore, wordRank, wordRankMatches } from './word-frequency';
+import { strokeOutlineMissing } from './stroke-availability';
 
 export const drawingKinds = ['Characters', 'Components', 'Radicals', 'Words'] as const;
 export type DrawingKind = typeof drawingKinds[number];
@@ -47,10 +48,10 @@ export function drawingPool(entries: LibraryEntry[], search: DrawingSearch, incl
   const filtered = search.kind !== 'Words';
   const inLesson = drawingLessonIds(search);
   return filterLibrary(entries, '', filtered ? search.strokes : '', false, includeTraditional, search.kind === 'Words' ? undefined : search.usage, search.saved ? savedIds : undefined, false, false, search.usageUpTo === '1', search.strokesUpTo === '1', kindRankSource(search.kind ?? 'Characters', search.rank ?? defaultRank))
-    .filter(entry => (!inLesson || inLesson.has(entry.id)) && Array.from(entry.hanzi).length === 1 && entry.pinyin.trim() && entry.meaning.trim());
+    .filter(entry => (!inLesson || inLesson.has(entry.id)) && Array.from(entry.hanzi).length === 1 && !strokeOutlineMissing(entry.hanzi) && entry.pinyin.trim() && entry.meaning.trim());
 }
 
-const wordCharacters = (word: Word) => Array.from(word.hanzi).flatMap((hanzi, index) => /\p{Unified_Ideograph}/u.test(hanzi) ? [{ hanzi, index }] : []);
+const wordCharacters = (word: Word) => Array.from(word.hanzi).flatMap((hanzi, index) => /\p{Unified_Ideograph}/u.test(hanzi) && !strokeOutlineMissing(hanzi) ? [{ hanzi, index }] : []);
 
 /** Mask the target even from accessible labels; pinyin comes from exact word tokens only. */
 export function drawingWordClues(card: DrawingCard) {

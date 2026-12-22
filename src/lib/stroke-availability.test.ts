@@ -4,15 +4,16 @@ import finderMissing from '@/data/finder-missing.json';
 import { drawUnavailable, strokeOutlineMissing } from './stroke-availability';
 
 describe('stroke outline availability', () => {
-  it('reports 齉 as undrawable and ordinary or supplemented glyphs as drawable', () => {
-    expect(drawUnavailable('齉')).toBe(true);
+  it('reports missing glyphs as undrawable and ordinary or supplemented glyphs as drawable', () => {
+    expect(drawUnavailable('㝛')).toBe(true);
+    expect(drawUnavailable('齉')).toBe(false);
     expect(drawUnavailable('好')).toBe(false);
     // ⺿ is in the finder's missing list but has a reviewed supplementary outline.
     expect(finderMissing.missing).toContain('⺿');
     expect(drawUnavailable('⺿')).toBe(false);
   });
   it('keeps Draw for a word while any of its characters can be written', () => {
-    expect(drawUnavailable('齉鼻')).toBe(false);
+    expect(drawUnavailable('㝛鼻')).toBe(false);
     expect(drawUnavailable('abc')).toBe(false);
   });
   it('never calls a glyph unavailable when its Hanzi Writer file exists', () => {

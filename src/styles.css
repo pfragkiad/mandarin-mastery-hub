@@ -2218,7 +2218,7 @@ html:root .catalog-detail .catalog-facts > .sound-meaning-fact { flex: 0 1 auto;
 .catalog-detail .catalog-facts { display: flex; flex-wrap: wrap; gap: 16px 28px; }
 .catalog-detail .catalog-facts > div { flex: none; display: flex; flex-direction: column; }
 /* The mnemonic always sits above Stroke count in their shared Facts column. */
-html:root .catalog-detail .catalog-facts > .catalog-stroke-mnemonic-fact { flex: 0 1 220px; max-width: 320px; min-width: 0; flex-direction: column; gap: 12px; }
+html:root .catalog-detail .catalog-facts > .catalog-stroke-mnemonic-fact { flex: 0 1 auto; width: fit-content; max-width: min(320px, 100%); min-width: 0; flex-direction: column; gap: 12px; }
 html:root .catalog-detail .catalog-facts > .catalog-stroke-mnemonic-fact:not(:has(.catalog-mnemonic-fact)) { flex: none; }
 .catalog-stroke-mnemonic-fact > div { display: flex; flex-direction: column; }
 .catalog-stroke-mnemonic-fact > .catalog-mnemonic-fact { flex: none; min-width: 0; }

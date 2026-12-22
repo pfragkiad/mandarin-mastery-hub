@@ -94,4 +94,17 @@ describe('drawing game rules', () => {
     expect(new Set(deck.map(entry => entry.id)).size).toBe(3);
     expect(entries).toEqual(before);
   });
+  it('excludes glyphs without recorded stroke outlines from character and word decks', () => {
+    const missingEntry: LibraryEntry = { id: 'missing', hanzi: '㝛', pinyin: 'sù', meaning: 'archaic variant', note: '', strokes: 11 };
+    expect(drawingPool([entries[0]!, missingEntry], { kind: 'Characters' }, false).map(entry => entry.hanzi)).toEqual(['一']);
+    const undrawableWord: Word = { ...word, id: 'word-missing', hanzi: '㝛', pinyin: 'sù', meaning: 'archaic variant' };
+    const mixedWord: Word = { ...word, id: 'word-mixed', hanzi: '㝛好', pinyin: 'sù hǎo', meaning: 'mixed' };
+    const pool = drawingWordPool([undrawableWord, mixedWord], { kind: 'Words' }, false);
+    expect(pool.map(card => card.id)).toEqual(['word-mixed']);
+    const original = Math.random;
+    try {
+      Math.random = () => 0;
+      expect(shuffledDrawingDeck(pool, 1)[0]).toMatchObject({ id: 'word-mixed', hanzi: '好', characterIndex: 1 });
+    } finally { Math.random = original; }
+  });
 });
