@@ -201,3 +201,51 @@ The remaining 928 absent forms are tracked in the
 [partial-source audit](wiktionary-gap-lexical-sources.md): 434 pinyin-only,
 65 English-only, 425 with neither and four requiring cross-source reading/sense
 matching. Do not turn these into confirmed entries by inferring missing fields.
+
+## Script-form wording review (2026-12-22)
+
+Reviewed after syncing frontend commits through `53ddfdab0`. The latest commit
+changes 20 explanations (including 说), rather than 21. Its examples distinguish
+the mainland 2013 character list from the project's OpenCC regional conversion
+tables. 说 names Taiwan 說 and Hong Kong 説 separately; 为 names Taiwan/Hong Kong
+為 and mainland-list 爲; 净 does not assign 凈 to an unsupported region.
+These are checks against the pinned project inputs, not fresh verification of
+each region's official orthographic standard.
+
+The relationship data also keeps 数/數 in `verified1to1` (row 2999), records
+兑/兌 as `regional_variant`, and splits context-dependent 着/著 onto separate
+cards. The character-variant generator, reviewed meaning sidecar and etymology
+handoff all pass their current `--check` commands.
+
+Remaining frontend consistency work:
+
+- **Visible wording:** 67 generated notes, including 兑/兌 and 温/溫, still start
+  with the technical “8,105-character table without an Appendix 1 simplification
+  entry” explanation. The plain-language change does not cover them. Their
+  `usageCaveat` also calls the OpenCC regional outputs regional “standards”;
+  conversion-table agreement alone should not be presented as an independent
+  check of official regional standards.
+- **Labels and badges:** `ScriptForms` still labels those regional shape pairs
+  “Simplified / Traditional”, and `VerifiedPairBadge` still requires
+  `verifiedOneToOneRow`. Consequently 数/數 has a 1–1 badge and 兑/兌 does not,
+  although the latter's note describes a one-to-one shape correspondence.
+  Relationship type, mapping cardinality and regional preference need separate
+  presentation decisions. Keep `verified1to1` unchanged: it also controls Sound
+  grouping and reviewed meaning behavior. A display-only correspondence must
+  not authorize shared lexical readings, meanings or recordings.
+- **Evidence popup:** keep the technical evidence and source link under the
+  spelling note's (i). The 说 evidence string currently names Appendix 1 and
+  `STCharacters` but omits `TWVariants`/`HKVariants`, despite using regional
+  table data in the explanation. If changing this string, update the generator
+  and regenerate its dependent handoffs rather than editing runtime JSON alone.
+
+The earlier overlapping regional-pair implementation was preserved in a named
+Git stash, “Preserve pre-sync regional pair draft; superseded in part by frontend
+wording work”. It was not reapplied over these frontend changes; inspect it
+before selectively reusing anything.
+
+Review validation: 53 tests across character variants, script forms, spelling
+notes, pair badges, syllable-character grouping and own-character meanings pass.
+The spelling-note test's router mock was updated to supply `useLocation`, which
+the current detail card requires. Runtime wording and data were not changed by
+this review.
