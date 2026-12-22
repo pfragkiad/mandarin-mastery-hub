@@ -32,11 +32,18 @@ const entry = z.discriminatedUnion('sourceId', [
   commonEntry.extend({ sourceId: z.literal('makemeahanzi'), contentKind: z.literal('pedagogical-mnemonic'),
     mnemonic: z.object({ type: z.string(), hint: z.string().optional(), phonetic: z.string().optional(), semantic: z.string().optional() }).passthrough() }),
   commonEntry.extend({ sourceId: z.literal('wiktionary'), contentKind: z.literal('glyph-origin-explanation'),
-    textSha256: hash, textScope: z.enum(['glyph-origin-only', 'origin-section-with-additional-context', 'chinese-etymology-without-glyph-template']),
-    sourceLanguage: z.literal('zh'), sourcePos: z.literal('character'), etymologyNumber: z.union([z.string(), z.number(), z.null()]),
-    etymologyTemplates: z.array(template), glyphOriginEvidence: z.array(template), historyUrl: z.string().url() })
-    .refine(value => value.textScope === 'chinese-etymology-without-glyph-template' ? value.glyphOriginEvidence.length === 0 : value.glyphOriginEvidence.length >= 1,
-      { message: 'glyphOriginEvidence must be non-empty unless textScope is chinese-etymology-without-glyph-template' }),
+    textSha256: hash, textScope: z.enum(['glyph-origin-only', 'origin-section-with-additional-context', 'chinese-etymology-without-glyph-template', 'chinese-soft-redirect-to-etymology']),
+    sourceLanguage: z.literal('zh'), sourcePos: z.enum(['character', 'soft-redirect']), etymologyNumber: z.union([z.string(), z.number(), z.null()]),
+    etymologyTemplates: z.array(template), glyphOriginEvidence: z.array(template), redirectTargets: z.array(z.string().min(1)).min(1).optional(), historyUrl: z.string().url() })
+    .refine(value => {
+      if (value.textScope === 'chinese-soft-redirect-to-etymology') {
+        return value.sourcePos === 'soft-redirect' && value.glyphOriginEvidence.length === 0 && (value.redirectTargets?.length ?? 0) >= 1;
+      }
+      if (value.textScope === 'chinese-etymology-without-glyph-template') {
+        return value.sourcePos === 'character' && value.glyphOriginEvidence.length === 0;
+      }
+      return value.sourcePos === 'character' && value.glyphOriginEvidence.length >= 1;
+    }, { message: 'Invalid Wiktionary textScope/sourcePos/glyphOriginEvidence combination' }),
 ]);
 export type GlyphNoteEntry = z.infer<typeof entry>;
 const character = z.object({ glyph: z.string(), entries: z.array(entry), associations: z.array(target), radicalForms: z.array(target) });

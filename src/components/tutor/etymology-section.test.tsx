@@ -235,8 +235,24 @@ describe("Wiktionary fallback asterisk note", () => {
     expect(infoNote.textContent).not.toMatch(/zh-l|ltc-l|template|Fallback/i);
   });
 
-  it("omits the asterisk and footnote on standard templated glyph origins", () => {
+  it("shows soft-redirect asterisk footnote and omits asterisk on standard templated glyph origins", () => {
     const { container, rerender } = render(<WorkspaceProvider><WiktionaryGlyphNotes view={makeView([{
+      ...baseEntry,
+      headword: "丢",
+      sourcePos: "soft-redirect",
+      text: "Wiktionary (zh) soft-redirect: see 丟.",
+      textScope: "chinese-soft-redirect-to-etymology",
+      etymologyTemplates: [],
+      glyphOriginEvidence: [],
+      redirectTargets: ["丟"],
+    }], "丢")} /></WorkspaceProvider>);
+    expect(container.querySelector(".etymology-fallback-asterisk")).toHaveTextContent("*");
+    expect(container.querySelector(".etymology-fallback-note")).toHaveTextContent("* Forms cited: Chinese (zh)");
+    fireEvent.click(screen.getByRole("button", { name: "About Wiktionary glyph origin" }));
+    expect(screen.getByText(/\* Forms cited: Chinese \(zh\)/, { selector: "span" })).toBeVisible();
+    fireEvent.keyDown(document.activeElement ?? document.body, { key: "Escape" });
+
+    rerender(<WorkspaceProvider><WiktionaryGlyphNotes view={makeView([{
       ...baseEntry,
       headword: "炖",
       text: "For pronunciation and definitions of 炖 – see 燉 (“to stew”).",

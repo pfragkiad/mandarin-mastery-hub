@@ -31,7 +31,12 @@ Chinese (`zh`) `pos=character` entries **only** when a `Characters` entry has
 no other etymologies at all (no Howell, Shuowen, templated Wiktionary, inherited
 Traditional counterpart, or related-form entry) and renders non-empty text
 under `wiktionaryDisplayText`; the UI marks these with an asterisk (`*`) and
-lists the recorded Wiktionary template(s) or plain Chinese prose. Do not silently
+lists the recorded Wiktionary template(s) or plain Chinese prose. A fourth
+scope, `chinese-soft-redirect-to-etymology`, admits Kaikki `zh`
+`pos=soft-redirect` entries (e.g. `丢 → 丟`, `净 → 淨`, `举 → 舉`) only when a
+`Characters` entry still has no other etymology and at least one redirect target
+has exact etymology, presenting clickable target character links alongside the
+`*` fallback disclosure. Do not silently
 call word/dialect origins Mandarin glyph origins. No source reconstruction or
 template argument becomes catalogue pinyin, a linked lexical component identity,
 IDS or stroke geometry.

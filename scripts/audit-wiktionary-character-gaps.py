@@ -148,7 +148,7 @@ def build():
         if rel not in fallback_shards:
             fallback_shards[rel] = json.loads((ROOT / 'public/data/etymology/wiktionary' / rel).read_bytes())['characters']
         entries = fallback_shards[rel][glyph]['entries']
-        assert entries and all(entry['textScope'] == 'chinese-etymology-without-glyph-template' for entry in entries), 'Unexpected non-fallback entry outside selected gate'
+        assert entries and all(entry['textScope'] in ('chinese-etymology-without-glyph-template', 'chinese-soft-redirect-to-etymology') for entry in entries), 'Unexpected non-fallback entry outside selected gate'
     for glyph in set(selected) & set(ids):
         target = index['records'][ids[glyph]]
         assert target['status'] == 'exact-headword' and target['entryIds'] == [entry['id'] for entry in selected[glyph]], 'Exact source row bindings differ'

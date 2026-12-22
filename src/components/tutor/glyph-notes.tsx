@@ -61,14 +61,16 @@ export function WiktionaryGlyphNotes({ view }: { view: GlyphNotesView }) {
   if (view.status !== 'exact-headword' || !view.entries.length) return null;
   const wiktionaryEntries = view.entries.filter((entry): entry is WiktionaryNoteEntry => entry.sourceId === 'wiktionary');
   const passages = wiktionaryPassages(wiktionaryEntries);
-  const fallbackEntries = wiktionaryEntries.filter(entry => entry.textScope === 'chinese-etymology-without-glyph-template');
+  const isFallbackScope = (scope: WiktionaryNoteEntry['textScope']) =>
+    scope === 'chinese-etymology-without-glyph-template' || scope === 'chinese-soft-redirect-to-etymology';
+  const fallbackEntries = wiktionaryEntries.filter(entry => isFallbackScope(entry.textScope));
   return <LessonHintsProvider enabled backLabel={view.glyph}><section className="etymology-entry etymology-entry-wiktionary" aria-label="Wiktionary glyph origin">
     <div className="etymology-entry-head"><span className="etymology-source-name">Wiktionary glyph origin{fallbackEntries.length > 0 && <sup className="etymology-fallback-asterisk" aria-hidden="true">*</sup>}</span><SourceInfo inline className="detail-footnote" label="About Wiktionary glyph origin">
       {wiktionaryEntries.map((entry, index) => <span key={entry.id}>
         {index > 0 && <br/>}{wiktionaryEntries.length > 1 && <>Source record {index + 1}: </>}
         <a href={entry.sourceUrl} target="_blank" rel="noopener noreferrer">Wiktionary source</a> · <a href={entry.historyUrl} target="_blank" rel="noopener noreferrer">Page history and contributors</a>
         {entry.textScope === 'origin-section-with-additional-context' && <><br/>Wiktionary origin notes — includes additional word-history context</>}
-        {entry.textScope === 'chinese-etymology-without-glyph-template' && <><br/>* Forms cited: {wiktionaryVarietySummary([entry])}</>}
+        {isFallbackScope(entry.textScope) && <><br/>* Forms cited: {wiktionaryVarietySummary([entry])}</>}
       </span>)}
     </SourceInfo></div>
     {passages.map(({ entry }) => <div key={entry.id} className="glyph-note-passage" data-source-entry={entry.id}>

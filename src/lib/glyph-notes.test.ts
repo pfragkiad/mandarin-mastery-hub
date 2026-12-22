@@ -69,17 +69,26 @@ describe('independent exact glyph notes', () => {
     expect(view?.entries).toHaveLength(1);
     expect(view?.entries[0]).toMatchObject({ textScope: 'chinese-etymology-without-glyph-template', glyphOriginEvidence: [] });
   });
-  it('rejects missing glyphOriginEvidence on primary scope and non-empty evidence on fallback scope', () => {
+  it('resolves soft-redirect Chinese notes to covered targets (丢 -> 丟)', async () => {
+    const index = indexFor('wiktionary'); const raw = rawFor(index, '丢');
+    const view = await glyphNotesView(index, { recordId: 'Characters:丢', glyph: '丢' }, raw);
+    expect(view?.status).toBe('exact-headword');
+    expect(view?.entries[0]).toMatchObject({ textScope: 'chinese-soft-redirect-to-etymology', sourcePos: 'soft-redirect', redirectTargets: ['丟'], glyphOriginEvidence: [] });
+  });
+  it('rejects mismatched glyphOriginEvidence or sourcePos for primary, fallback, and soft-redirect scopes', () => {
     const index = indexFor('wiktionary');
     const primary = structuredClone(rawFor(index, '齉'));
     primary.entries[0].glyphOriginEvidence = [];
     expect(() => glyphNotesIndexSchema.parse(index)).not.toThrow();
     const wrongFallback = structuredClone(rawFor(index, '做'));
     wrongFallback.entries[0].glyphOriginEvidence = [{ name: 'Han compound', expansion: 'x' }];
+    const wrongRedirect = structuredClone(rawFor(index, '丢'));
+    wrongRedirect.entries[0].sourcePos = 'character';
     return Promise.all([
       glyphNotesView(index, { recordId: 'Characters:齉', glyph: '齉' }, primary),
       glyphNotesView(index, { recordId: 'Characters:做', glyph: '做' }, wrongFallback),
-    ]).then(([a, b]) => { expect(a).toBeNull(); expect(b).toBeNull(); });
+      glyphNotesView(index, { recordId: 'Characters:丢', glyph: '丢' }, wrongRedirect),
+    ]).then(([a, b, c]) => { expect(a).toBeNull(); expect(b).toBeNull(); expect(c).toBeNull(); });
   });
   it('keeps type-only mnemonic entries without manufacturing a hint', async () => {
     const index = indexFor('makemeahanzi');

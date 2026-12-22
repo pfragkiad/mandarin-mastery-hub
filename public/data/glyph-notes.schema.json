@@ -64,17 +64,19 @@
         "sourceRecord": {"$ref": "#/$defs/sourceRecord"},
         "mnemonic": {"type": "object", "required": ["type"], "properties": {"type": {"type": "string"}, "hint": {"type": "string"}, "semantic": {"type": "string"}, "phonetic": {"type": "string"}}},
         "textSha256": {"$ref": "#/$defs/checksum"},
-        "textScope": {"enum": ["glyph-origin-only", "origin-section-with-additional-context", "chinese-etymology-without-glyph-template"]},
-        "sourceLanguage": {"const": "zh"}, "sourcePos": {"const": "character"},
+        "textScope": {"enum": ["glyph-origin-only", "origin-section-with-additional-context", "chinese-etymology-without-glyph-template", "chinese-soft-redirect-to-etymology"]},
+        "sourceLanguage": {"const": "zh"}, "sourcePos": {"enum": ["character", "soft-redirect"]},
         "etymologyNumber": {"type": ["string", "integer", "null"]},
         "etymologyTemplates": {"type": "array", "items": {"$ref": "#/$defs/template"}},
-        "glyphOriginEvidence": {"type": "array", "items": {"$ref": "#/$defs/template"}}
+        "glyphOriginEvidence": {"type": "array", "items": {"$ref": "#/$defs/template"}},
+        "redirectTargets": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/glyph"}}
       },
       "allOf": [
         {"if": {"properties": {"sourceId": {"const": "makemeahanzi"}}}, "then": {"required": ["mnemonic"], "properties": {"contentKind": {"const": "pedagogical-mnemonic"}}}},
         {"if": {"properties": {"sourceId": {"const": "wiktionary"}}}, "then": {"required": ["textSha256", "textScope", "sourceLanguage", "sourcePos", "etymologyNumber", "etymologyTemplates", "glyphOriginEvidence", "historyUrl"], "properties": {"contentKind": {"const": "glyph-origin-explanation"}}}},
-        {"if": {"properties": {"sourceId": {"const": "wiktionary"}, "textScope": {"const": "chinese-etymology-without-glyph-template"}}}, "then": {"properties": {"glyphOriginEvidence": {"maxItems": 0}}}},
-        {"if": {"properties": {"sourceId": {"const": "wiktionary"}, "textScope": {"enum": ["glyph-origin-only", "origin-section-with-additional-context"]}}}, "then": {"properties": {"glyphOriginEvidence": {"minItems": 1}}}}
+        {"if": {"properties": {"sourceId": {"const": "wiktionary"}, "textScope": {"const": "chinese-etymology-without-glyph-template"}}}, "then": {"properties": {"sourcePos": {"const": "character"}, "glyphOriginEvidence": {"maxItems": 0}}}},
+        {"if": {"properties": {"sourceId": {"const": "wiktionary"}, "textScope": {"const": "chinese-soft-redirect-to-etymology"}}}, "then": {"required": ["redirectTargets"], "properties": {"sourcePos": {"const": "soft-redirect"}, "glyphOriginEvidence": {"maxItems": 0}}}},
+        {"if": {"properties": {"sourceId": {"const": "wiktionary"}, "textScope": {"enum": ["glyph-origin-only", "origin-section-with-additional-context"]}}}, "then": {"properties": {"sourcePos": {"const": "character"}, "glyphOriginEvidence": {"minItems": 1}}}}
       ]
     },
     "target": {

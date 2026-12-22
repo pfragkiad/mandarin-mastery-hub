@@ -65,13 +65,32 @@ class GlyphNotesTests(unittest.TestCase):
     def test_wiktionary_rows_keep_full_exact_text_templates_and_original_locators(self):
         rows = {line_number: (line, json.loads(line)) for line_number, line in
                 zip(self.manifest['wiktionary']['sourceLines'], self.wiki_lines)}
-        seen = set()
+        redirect_lines = importer.load_wiktionary_redirects(self.manifest)
+        redirect_rows = {line_number: (line, json.loads(line)) for line_number, line in
+                         zip(self.manifest['wiktionaryRedirects']['sourceLines'], redirect_lines)}
+        seen, seen_redirects = set(), set()
         for character in self.characters['wiktionary'].values():
             for entry in character['entries']:
                 locator = entry['sourceRecord']['locator']
+                self.assertIn('?action=history', entry['historyUrl'])
+                if entry['textScope'] == 'chinese-soft-redirect-to-etymology':
+                    line, original = redirect_rows[locator['sourceLine']]
+                    self.assertEqual(original['lang_code'], 'zh')
+                    self.assertEqual(original['pos'], 'soft-redirect')
+                    self.assertEqual(entry['sourcePos'], 'soft-redirect')
+                    self.assertEqual(entry['headword'], original['word'])
+                    self.assertEqual(entry['glyphOriginEvidence'], [])
+                    self.assertTrue(entry['redirectTargets'])
+                    self.assertTrue(set(entry['redirectTargets']) <= set(original['redirects']))
+                    self.assertEqual(redirect_lines[locator['subsetLine'] - 1], line)
+                    self.assertEqual(locator['rawLineSha256'], importer.sha(line))
+                    self.assertNotIn(locator['sourceLine'], seen_redirects)
+                    seen_redirects.add(locator['sourceLine'])
+                    continue
                 line, original = rows[locator['sourceLine']]
                 self.assertEqual(original['lang_code'], 'zh')
                 self.assertEqual(original['pos'], 'character')
+                self.assertEqual(entry['sourcePos'], 'character')
                 self.assertEqual(entry['headword'], original['word'])
                 self.assertEqual(entry['text'], original['etymology_text'])
                 self.assertEqual(entry['textSha256'], importer.sha(original['etymology_text'].encode('utf-8')))
@@ -86,7 +105,6 @@ class GlyphNotesTests(unittest.TestCase):
                 self.assertEqual(locator['rawLineSha256'], importer.sha(line))
                 self.assertNotIn(locator['sourceLine'], seen)
                 seen.add(locator['sourceLine'])
-                self.assertIn('?action=history', entry['historyUrl'])
         held = {row['sourceLine'] for row in self.audit['wiktionaryHeld']}
         self.assertFalse(seen & held)
         self.assertEqual(seen | held, set(rows))
@@ -112,16 +130,26 @@ class GlyphNotesTests(unittest.TestCase):
 
     def test_fallback_entries_apply_only_when_character_has_no_other_etymology(self):
         index = self.indexes['wiktionary']
+        primary_and_prose = {
+            glyph for glyph, character in self.characters['wiktionary'].items()
+            if any(entry['textScope'] != 'chinese-soft-redirect-to-etymology' for entry in character['entries'])
+        }
         primary_glyphs = {
             glyph for glyph, character in self.characters['wiktionary'].items()
-            if any(entry['textScope'] != 'chinese-etymology-without-glyph-template' for entry in character['entries'])
+            if any(entry['textScope'] in ('glyph-origin-only', 'origin-section-with-additional-context') for entry in character['entries'])
         }
         eligible_missing = importer.characters_with_no_etymology(primary_glyphs)
+        eligible_for_redirects = importer.characters_with_no_etymology(primary_and_prose)
         for glyph in ('做', '吧', '哪', '另', '傻', '咱', '卫', '啥', '沉', '炖', '羡'):
             self.assertEqual(index['records'][f'Characters:{glyph}']['status'], 'exact-headword')
             entries = self.characters['wiktionary'][glyph]['entries']
             self.assertTrue(entries)
             self.assertTrue(all(e['textScope'] == 'chinese-etymology-without-glyph-template' and e['glyphOriginEvidence'] == [] for e in entries))
+        for glyph, expected_target in (('丢', '丟'), ('净', '淨'), ('举', '舉'), ('够', '夠'), ('嘿', '默'), ('圾', '岌')):
+            self.assertEqual(index['records'][f'Characters:{glyph}']['status'], 'exact-headword')
+            entries = self.characters['wiktionary'][glyph]['entries']
+            self.assertTrue(entries)
+            self.assertTrue(all(e['textScope'] == 'chinese-soft-redirect-to-etymology' and expected_target in e['redirectTargets'] for e in entries))
         for broken in ('啪', '妳', '砸', '肮'):
             self.assertEqual(self.characters['wiktionary'][broken]['entries'], [])
             self.assertEqual(index['records'][f'Characters:{broken}']['status'], 'no-exact-headword')
@@ -129,6 +157,9 @@ class GlyphNotesTests(unittest.TestCase):
             for entry in character['entries']:
                 if entry['textScope'] == 'chinese-etymology-without-glyph-template':
                     self.assertIn(glyph, eligible_missing)
+                    self.assertEqual(index['records'][f'Characters:{glyph}']['status'], 'exact-headword')
+                elif entry['textScope'] == 'chinese-soft-redirect-to-etymology':
+                    self.assertIn(glyph, eligible_for_redirects)
                     self.assertEqual(index['records'][f'Characters:{glyph}']['status'], 'exact-headword')
 
     def test_every_identity_keeps_exact_scope_and_candidates_cannot_be_definitions(self):

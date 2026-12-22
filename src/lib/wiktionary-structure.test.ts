@@ -98,7 +98,7 @@ describe('recorded Wiktionary presentation', () => {
         count++;
       }
     }
-    expect(count).toBe(9425);
+    expect(count).toBe(9750);
   });
 });
 

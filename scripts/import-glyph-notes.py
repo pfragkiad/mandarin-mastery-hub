@@ -115,6 +115,21 @@ def prepare():
     print(json.dumps({'preparedRecords': len(selected), 'compressedBytes': len(subset)}))
 
 
+def load_wiktionary_subset(section, label):
+    subset = verified(ROOT / section['subset'], section['subsetSha256'])
+    raw_subset = gzip.decompress(subset)
+    lines = raw_subset.splitlines(keepends=True)
+    if sha(raw_subset) != section['rawSubsetSha256'] or len(lines) != section['records']:
+        raise ValueError(f'Invalid decompressed {label} subset')
+    if len(section['sourceLines']) != len(lines) or section['sourceLines'] != sorted(set(section['sourceLines'])):
+        raise ValueError(f'Invalid original {label} line locators')
+    return lines
+
+
+def load_wiktionary_redirects(manifest):
+    return load_wiktionary_subset(manifest['wiktionaryRedirects'], 'Wiktionary redirects')
+
+
 def load_sources():
     manifest = read_json(SOURCE / 'manifest.json')
     if manifest.get('format') != 'mandarin-glyph-notes-sources' or manifest.get('schemaVersion') != 1:
@@ -123,14 +138,7 @@ def load_sources():
     dictionary = verified(ROOT / mmh['path'], mmh['sha256'])
     for notice in manifest['notices']:
         verified(ROOT / notice['path'], notice['sha256'])
-    wiki = manifest['wiktionary']
-    subset = verified(ROOT / wiki['subset'], wiki['subsetSha256'])
-    raw_subset = gzip.decompress(subset)
-    lines = raw_subset.splitlines(keepends=True)
-    if sha(raw_subset) != wiki['rawSubsetSha256'] or len(lines) != wiki['records']:
-        raise ValueError('Invalid decompressed Wiktionary subset')
-    if len(wiki['sourceLines']) != len(lines) or wiki['sourceLines'] != sorted(set(wiki['sourceLines'])):
-        raise ValueError('Invalid original Wiktionary line locators')
+    lines = load_wiktionary_subset(manifest['wiktionary'], 'Wiktionary')
     return manifest, dictionary.splitlines(keepends=True), lines
 
 
@@ -278,6 +286,37 @@ def source_entries(manifest, mmh_lines, wiki_lines):
             continue
         by_source['wiktionary'][row['word']].append(
             make_wiktionary_entry(wiki, number, subset_line, line, row, 'chinese-etymology-without-glyph-template', []))
+    still_missing = characters_with_no_etymology(by_source['wiktionary'])
+    etym_records = read_json(ROOT / 'public/data/etymology/index.json')['records']
+    own_etym_glyphs = {
+        *(t['glyph'] for k, t in etym_records.items() if k.startswith('Characters:') and t['status'] == 'exact-headword'),
+        *by_source['wiktionary'].keys(),
+    }
+    redir_meta = manifest['wiktionaryRedirects']
+    for subset_line, (number, line) in enumerate(zip(redir_meta['sourceLines'], load_wiktionary_redirects(manifest)), 1):
+        row = json.loads(line)
+        glyph = row['word']
+        if glyph not in still_missing or row.get('lang_code') != 'zh' or row.get('pos') != 'soft-redirect':
+            continue
+        targets = list(dict.fromkeys(t for t in row.get('redirects', []) if isinstance(t, str) and len(t) == 1 and t in own_etym_glyphs))
+        if not targets:
+            continue
+        joined = ' or '.join(targets)
+        text = f'Wiktionary (zh) soft-redirect: see {joined}.'
+        url = f'https://en.wiktionary.org/wiki/{quote(glyph, safe="")}#Chinese'
+        by_source['wiktionary'][glyph].append({
+            'id': f'wiktionary:zh:{ord(glyph):x}:line-{number}', 'sourceId': 'wiktionary',
+            'headword': glyph, 'contentKind': 'glyph-origin-explanation', 'language': 'en', 'text': text,
+            'textSha256': sha(text.encode('utf-8')), 'textScope': 'chinese-soft-redirect-to-etymology',
+            'sourceLanguage': row['lang_code'], 'sourcePos': row['pos'],
+            'etymologyNumber': row.get('etymology_number'),
+            'etymologyTemplates': [], 'glyphOriginEvidence': [], 'redirectTargets': targets,
+            'reviewStatus': 'unreviewed-source-material', 'historicalRoleVerified': False,
+            'sourceUrl': url, 'historyUrl': url.split('#')[0] + '?action=history',
+            'sourceRecord': {'file': redir_meta['subset'], 'sha256': redir_meta['subsetSha256'],
+                             'revision': 'sha256:' + redir_meta['archive']['sha256'],
+                             'locator': {'sourceLine': number, 'subsetLine': subset_line, 'rawLineSha256': sha(line)}},
+        })
     held.sort(key=lambda item: item['sourceLine'])
     return by_source, held
 
