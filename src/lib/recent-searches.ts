@@ -1,6 +1,6 @@
 /** Browser-only, first-party search history. Each grid owns an independent cookie;
  * reads happen after hydration and submitted terms alone enter the newest-first list. */
-export const RECENT_SEARCH_LIMIT = 10;
+export const RECENT_SEARCH_LIMIT = 8;
 export const recentSearchCookie = (scope: string) => `tutor-search-${encodeURIComponent(scope)}`;
 
 /** Remove only this search surface's history; other lists remain independent. */
@@ -11,28 +11,53 @@ export function clearRecentSearches(scope: string): void {
   } catch { /* Clearing the visible list still works when cookies are blocked. */ }
 }
 
-export function readRecentSearches(scope: string): string[] {
+export type RecentSearchMode = 'all' | 'pinyin' | 'exact';
+export type RecentSearchEntry = { term: string; mode: RecentSearchMode };
+
+/** Read older text-only history without pretending its original mode was recorded. */
+export function readRecentSearchEntries(scope: string): RecentSearchEntry[] {
   if (typeof document === 'undefined') return [];
   try {
     const prefix = `${recentSearchCookie(scope)}=`;
     const cookie = document.cookie.split(';').map(part => part.trim()).find(part => part.startsWith(prefix));
     if (!cookie) return [];
     const value: unknown = JSON.parse(decodeURIComponent(cookie.slice(prefix.length)));
-    return Array.isArray(value) ? value.filter((term): term is string => typeof term === 'string' && term.trim() !== '').slice(0, RECENT_SEARCH_LIMIT) : [];
+    if (!Array.isArray(value)) return [];
+    const entries: RecentSearchEntry[] = [];
+    for (const item of value) {
+      const term = typeof item === 'string' ? item : item?.term;
+      const mode: RecentSearchMode = item?.mode === 'pinyin' || item?.mode === 'exact' ? item.mode : 'all';
+      if (typeof term !== 'string' || !term.trim() || entries.some(entry => entry.term === term && entry.mode === mode)) continue;
+      entries.push({ term, mode });
+      if (entries.length === RECENT_SEARCH_LIMIT) break;
+    }
+    return entries;
   } catch { return []; }
 }
 
-export function rememberSearch(scope: string, query: string): string[] {
-  const previous = readRecentSearches(scope);
+/** Compatibility for search surfaces that still need only submitted text. */
+export function readRecentSearches(scope: string): string[] { return readRecentSearchEntries(scope).map(entry => entry.term); }
+
+function writeEntries(scope: string, entries: RecentSearchEntry[]): RecentSearchEntry[] {
+  while (encodeURIComponent(JSON.stringify(entries)).length > 3600) entries.pop();
+  try {
+    document.cookie = `${recentSearchCookie(scope)}=${encodeURIComponent(JSON.stringify(entries))}; Path=/; Max-Age=31536000; SameSite=Lax${location.protocol === 'https:' ? '; Secure' : ''}`;
+  } catch { /* Searches still work when the browser blocks cookies. */ }
+  return entries;
+}
+
+/** Exact text plus mode is the identity: the same query may have different results. */
+export function rememberSearchEntry(scope: string, query: string, mode: RecentSearchMode = 'all'): RecentSearchEntry[] {
+  const previous = readRecentSearchEntries(scope);
   const term = query.trim();
   if (!term || typeof document === 'undefined') return previous;
-  const next = [term, ...previous.filter(item => item !== term)].slice(0, RECENT_SEARCH_LIMIT);
-  // Stay under the browser's per-cookie ceiling. Never truncate a search term;
-  // unusually large pasted queries cannot displace the usable history.
-  if (encodeURIComponent(JSON.stringify([term])).length > 3600) return previous;
-  while (encodeURIComponent(JSON.stringify(next)).length > 3600) next.pop();
-  try {
-    document.cookie = `${recentSearchCookie(scope)}=${encodeURIComponent(JSON.stringify(next))}; Path=/; Max-Age=31536000; SameSite=Lax${location.protocol === 'https:' ? '; Secure' : ''}`;
-  } catch { /* Searches still work when the browser blocks cookies. */ }
-  return next;
+  const entry = { term, mode };
+  if (encodeURIComponent(JSON.stringify([entry])).length > 3600) return previous;
+  return writeEntries(scope, [entry, ...previous.filter(item => item.term !== term || item.mode !== mode)].slice(0, RECENT_SEARCH_LIMIT));
+}
+export function rememberSearch(scope: string, query: string): string[] { return rememberSearchEntry(scope, query).map(entry => entry.term); }
+
+/** Remove one exact search without disturbing other modes or search surfaces. */
+export function removeRecentSearch(scope: string, entry: RecentSearchEntry): RecentSearchEntry[] {
+  return writeEntries(scope, readRecentSearchEntries(scope).filter(item => item.term !== entry.term || item.mode !== entry.mode));
 }

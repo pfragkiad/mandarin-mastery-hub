@@ -2022,6 +2022,34 @@ p.source-note { color: var(--muted-foreground); font-size: 9px; line-height: 1.7
    never from a fixed pixel offset, so the two can't overlap at any zoom, font or display size. */
 .search-field .search-modes { position: absolute; top: 50%; right: 7px; transform: translateY(-50%); display: flex; align-items: center; gap: 6px; }
 html .search-field .search-modes .search-toggle { position: static; transform: none; }
+/* One search boundary owns text, history, modes and Apply. Never focus the form itself. */
+html:root .search-field.is-unified { display: flex; flex-wrap: wrap; align-items: center; flex: 1 1 100%; min-width: 0; max-width: none; width: 100%; gap: 8px; padding: 6px 8px 6px 0; border: 1px solid var(--border); border-radius: var(--control-radius); background: var(--card); }
+html:root .search-field.is-unified:focus-within { border-color: var(--ring); box-shadow: 0 0 0 2px color-mix(in oklab, var(--ring) 45%, transparent); }
+html:root .search-field.is-unified input { flex: 1; width: 0; min-width: 0; height: 44px; min-height: 44px; border: 0; border-radius: 0; background: transparent; padding: 0 8px 0 39px; box-shadow: none; outline: none; }
+html:root .library-page .filter-bar.shared-filter-form .search-field.is-unified input { padding: 0 8px 0 39px; }
+html:root .search-field.is-unified input:focus-visible { box-shadow: none; outline: none; }
+html:root .search-field.is-unified .search-modes { position: static; transform: none; flex: none; gap: 8px; max-width: 100%; }
+html:root .search-field.is-unified .search-toggle { position: static; transform: none; height: 40px; min-height: 40px; padding-inline: 14px; }
+html:root .search-field.is-unified .search-modes > button:not(.search-toggle) { flex-shrink: 0; height: 40px; }
+html:root .search-field.is-unified .recent-search-trigger { border: 0; background: transparent; color: var(--muted-foreground); }
+.recent-search-popover { padding: 8px; max-width: calc(100vw - 32px); z-index: 100; }
+.recent-search-popover.is-search-anchored { width: var(--radix-popover-trigger-width); animation: none; }
+.recent-search-row { display: flex; align-items: center; min-width: 0; }
+.recent-search-choice { flex: 1; min-width: 0; height: auto; min-height: 40px; justify-content: space-between; gap: 12px; text-align: left; white-space: normal; }
+.recent-search-choice > span:first-child { overflow-wrap: anywhere; }
+.recent-search-mode { flex: none; font-size: 12px; color: var(--muted-foreground); }
+.recent-search-remove { flex: none; color: var(--muted-foreground); }
+@media (hover: hover) and (pointer: fine) { .recent-search-remove { opacity: 0; } .recent-search-row:is(:hover, :focus-within) .recent-search-remove { opacity: 1; } }
+html:root .library-page .mobile-library-filters > form:has(.search-field.is-unified) { display: flex; width: 100%; min-width: 0; container-type: inline-size; }
+html:root .library-page .mobile-library-filters > form:has(.search-field.is-unified) > .mobile-search-actions { display: none; }
+html:root .global-search-bar:has(.search-field.is-unified) { container-type: inline-size; }
+html:root .global-search-bar > .search-field.is-unified { flex: 1 0 100%; }
+@container (max-width: 480px) {
+  html:root .search-field.is-unified input { flex: 1 0 calc(100% - 8px); }
+  html:root .search-field.is-unified > svg, html:root .library-page .mobile-library-filters .search-field.is-unified > svg { position: absolute; top: 28px; transform: translateY(-50%); left: 13px; }
+  html:root .search-field.is-unified .search-modes { margin-left: auto; flex-wrap: wrap; justify-content: flex-end; gap: 6px; }
+}
+
 .search-field .search-toggle:hover { color: var(--primary); background: var(--secondary); border-color: color-mix(in oklab, var(--primary) 45%, var(--border)); }
 .search-field .search-toggle.on { color: var(--primary); background: var(--secondary); border-color: color-mix(in oklab, var(--primary) 45%, var(--border)); }
 @media(max-width:580px) { .search-field .search-modes { right: 6px; } }

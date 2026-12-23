@@ -21,3 +21,6 @@
 - [x] Skip list filtering, sorting, counts and closed filter-panel choices on hide/blur switches; verify Vocabulary and Glyphs.
 
 - [x] Verify non-focusable Glyphs/Vocabulary containers with no persistent or temporary frame; keep the top fading notice and interactive control focus intact.
+
+- [x] Move library history, text clear and Apply inside the full-width search box; mode-aware eight-entry history, individual removal, Reset beside Filters; verify wide and narrow layouts.
+- [x] Apply the same embedded history and whole-box focus treatment to Search everything; preserve Enter-to-open behavior.

@@ -11,6 +11,7 @@ vi.mock('@/lib/site-search', () => ({ searchAll: (_items: unknown, query: string
 vi.mock('./search-hit-content', () => ({ SearchHitContent: () => <>水</> }));
 vi.mock('./incremental-list', () => ({ IncrementalList: ({ items, renderItem }: { items: unknown[]; renderItem: (item: unknown) => React.ReactNode }) => <>{items.map(renderItem)}</> }));
 
+import { rememberSearchEntry, clearRecentSearches } from '@/lib/recent-searches';
 import { GlobalSearch } from './global-search';
 
 afterEach(() => { cleanup(); detailTrail.clear(); vi.clearAllMocks(); });
@@ -39,4 +40,17 @@ it('restores applied results only when history returns to the exact Search entry
   expect(screen.getByRole('textbox', { name: 'Search everything' })).toHaveValue('water');
   expect(screen.getAllByRole('option')).toHaveLength(1);
   expect(screen.queryByRole('button', { name: 'Expand window' })).not.toBeInTheDocument();
+});
+it('restores global history text and mode as a draft, without running a search', () => {
+  clearRecentSearches('global');
+  rememberSearchEntry('global', 'he1', 'exact');
+  render(<SearchWindow/>);
+  fireEvent.click(screen.getByRole('button', { name: 'Recent searches' }));
+  fireEvent.click(screen.getByRole('button', { name: 'he1 · Exact' }));
+  expect(screen.getByRole('textbox', { name: 'Search everything' })).toHaveValue('he1');
+  expect(screen.getByRole('button', { name: 'Exact' })).toHaveAttribute('aria-pressed', 'true');
+  expect(screen.queryByRole('listbox')).not.toBeInTheDocument();
+  fireEvent.click(screen.getByRole('button', { name: 'Apply' }));
+  expect(screen.getByRole('listbox')).toBeInTheDocument();
+  clearRecentSearches('global');
 });

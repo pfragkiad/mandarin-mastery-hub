@@ -1,7 +1,7 @@
 import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { afterEach, expect, it, vi } from 'vitest';
-import { DraftFilterForm } from './filter-form';
-import { readRecentSearches, rememberSearch } from '@/lib/recent-searches';
+import { DraftFilterForm, PinyinSearchInput } from './filter-form';
+import { readRecentSearches, rememberSearch, rememberSearchEntry } from '@/lib/recent-searches';
 
 afterEach(() => { cleanup(); for (const part of document.cookie.split(';')) document.cookie = `${part.split('=')[0]?.trim() ?? ''}=; Path=/; Max-Age=0`; });
 
@@ -20,7 +20,7 @@ it('choosing a remembered query only drafts it until Apply', () => {
   const apply = vi.fn();
   render(<DraftFilterForm historyScope="word" searchKey="q" applied={{ q: '', level: '2' }} active={false} count={0} onApply={apply} onClear={() => ({ q: '', level: '2' })}>{({ draft, patch }) => <input aria-label="Query" value={draft.q} onChange={e => patch({ q: e.target.value })}/>}</DraftFilterForm>);
   fireEvent.click(screen.getByRole('button', { name: 'Recent searches' }));
-  fireEvent.click(screen.getByRole('button', { name: /^学生$/ }));
+  fireEvent.click(screen.getByRole('button', { name: '学生 · All text' }));
   expect(screen.getByRole('textbox')).toHaveValue('学生');
   expect(apply).not.toHaveBeenCalled();
 });
@@ -34,5 +34,19 @@ it('clears history without changing the query or applying filters', () => {
   expect(readRecentSearches('word')).toEqual([]);
   expect(screen.getByRole('button', { name: 'Recent searches' })).toBeDisabled();
   expect(screen.getByRole('textbox')).toHaveValue('hanyu');
+  expect(apply).not.toHaveBeenCalled();
+});
+it('restores an embedded history entry mode without applying and removes individual entries', () => {
+  rememberSearchEntry('Characters', 'he1', 'exact');
+  const apply = vi.fn();
+  render(<DraftFilterForm grouped historyScope="Characters" searchKey="q" searchModeKey="py" applied={{ q: '', py: undefined as 'pinyin' | 'exact' | undefined }} active={false} count={0} onApply={apply} onClear={() => ({ q: '', py: undefined })} filterFields={() => null}>{({ draft, patch }) => <PinyinSearchInput ariaLabel="Query" placeholder="Search" value={draft.q} onChange={q => patch({ q })} py={draft.py} onPyChange={py => patch({ py })}/>}</DraftFilterForm>);
+  fireEvent.click(screen.getByRole('button', { name: 'Recent searches' }));
+  fireEvent.click(screen.getByRole('button', { name: 'he1 · Exact' }));
+  expect(screen.getByRole('textbox')).toHaveValue('he1');
+  expect(screen.getByRole('button', { name: 'Exact' })).toHaveAttribute('aria-pressed', 'true');
+  expect(apply).not.toHaveBeenCalled();
+  fireEvent.click(screen.getByRole('button', { name: 'Recent searches' }));
+  fireEvent.click(screen.getByRole('button', { name: 'Remove he1 · exact from recent searches' }));
+  expect(readRecentSearches('Characters')).toEqual([]);
   expect(apply).not.toHaveBeenCalled();
 });

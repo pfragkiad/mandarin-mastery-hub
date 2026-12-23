@@ -11,7 +11,7 @@ import { ExampleTabBar } from './example-tabs';
 import { SECONDARY_RESULTS_KEY } from '@/lib/secondary-reading-results';
 import { SearchHitContent } from './search-hit-content';
 import { IncrementalList } from './incremental-list';
-import { PinyinSearchInput } from './filter-form';
+import { PinyinSearchInput, SearchBoxActionsContext } from './filter-form';
 import { defaultWordRankSource, wordFrequencyStore, wordRank } from '@/lib/word-frequency';
 import { DetailSheetResizeHandle, useDetailSheetResize } from './detail-sheet';
 import { useWorkspace } from './workspace';
@@ -19,7 +19,7 @@ import { detailTrail, historyEntry } from '@/lib/detail-trail';
 import { overviewWordDestination } from '@/lib/overview';
 import { CatalogPagination } from './catalog-pagination';
 import { useLibraryDensity } from './use-library-density';
-import { RecentSearches, useRecentSearches } from './recent-searches';
+import { useRecentSearches } from './recent-searches';
 
 /** Result tabs (owner order: words, then glyphs, then phrases and idioms). Each tab is one
  * record kind with its own learner-priority order and pages, like the sound card's tabs. */
@@ -92,7 +92,7 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
   const [applied, setApplied] = useState<{ query: string; py: GlobalPinyinMode }>({ query: '', py: 'any' });
   // A mode toggle alone filters nothing while the box is empty, so it never offers Apply.
   const changed = query.trim() !== '' && (query !== applied.query || py !== applied.py);
-  const apply = () => { if (changed) { history.remember(query); scrollTop.current = 0; setResultChunk(80); setPage(1); setTab(null); setApplied({ query, py }); } };
+  const apply = () => { if (changed) { history.remember(query, py === 'any' ? 'all' : py); scrollTop.current = 0; setResultChunk(80); setPage(1); setTab(null); setApplied({ query, py }); } };
   const editQuery = (value: string) => {
     setQuery(value);
     if (value.trim() === '') setApplied({ query: '', py });
@@ -150,14 +150,14 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
       navigate({ to: '/characters', search: { tab, id: `${tab}:${hit.hanzi}`, ...(hit.kind === 'Character' && (hit.matchedReading || hit.matchedMeaning) ? { q: applied.query, matchReading: hit.matchedReading } : {}) } });
     }
   };
-  return <Dialog open={open} onOpenChange={onOpenChange}><DialogContent ref={resize.sheet} style={resize.style} className="global-search"><DialogTitle className="font-display text-xl">Search everything</DialogTitle><DialogDescription>Words, characters, radicals, components, and phrases.</DialogDescription><form className="global-search-bar" onSubmit={e => { e.preventDefault(); apply(); }}><PinyinSearchInput autoFocus value={query} onChange={editQuery} py={py === 'any' ? undefined : py} onPyChange={next => setPy(next ?? 'any')} ariaLabel="Search everything" placeholder="Search Chinese, pinyin, or meaning…" onKeyDown={e => {
+  return <Dialog open={open} onOpenChange={onOpenChange}><DialogContent ref={resize.sheet} style={resize.style} className="global-search"><DialogTitle className="font-display text-xl">Search everything</DialogTitle><DialogDescription>Words, characters, radicals, components, and phrases.</DialogDescription><form className="global-search-bar" onSubmit={e => { e.preventDefault(); apply(); }}><SearchBoxActionsContext.Provider value={{ history, onSelect: (term, mode) => { editQuery(term); setPy(mode === 'pinyin' || mode === 'exact' ? mode : 'any'); }, clear: () => editQuery(''), apply: changed ? <Button type="submit"><Check/>Apply</Button> : null }}><PinyinSearchInput autoFocus value={query} onChange={editQuery} py={py === 'any' ? undefined : py} onPyChange={next => setPy(next ?? 'any')} ariaLabel="Search everything" placeholder="Search Chinese, pinyin, or meaning…" onKeyDown={e => {
       // Enter is handled here, not by form submission: browsers skip implicit
       // submission while the Apply button is disabled, which would stop Enter
       // from opening the first result of an already-applied search.
       if (e.key !== 'Enter') return;
       e.preventDefault();
       if (changed) apply(); else if (hits[0]) openHit(hits[0]);
-    }}/><div className="global-search-actions"><RecentSearches terms={history.terms} onClear={history.clear} onSelect={editQuery}/>{/* Apply appears only while there is something valid and new to search. */}{changed && <Button type="submit" variant="outline" className="global-search-apply"><Check/>Apply</Button>}{/* Can't type it? Draw it: opens the Hanzi finder. */}<Button type="button" variant="outline" className="global-search-draw" title="Draw a character to find it" aria-label="Draw a character to find it" onClick={() => { close(); navigate({ to: '/finder' }); }}><PenLine/><span className="sr-only sm:not-sr-only">Draw</span></Button></div></form>
+    }}/></SearchBoxActionsContext.Provider><div className="global-search-actions">{/* Can't type it? Draw it: opens the Hanzi finder. */}<Button type="button" variant="outline" className="global-search-draw" title="Draw a character to find it" aria-label="Draw a character to find it" onClick={() => { close(); navigate({ to: '/finder' }); }}><PenLine/><span className="sr-only sm:not-sr-only">Draw</span></Button></div></form>
     {applied.query.trim() !== '' && allHits.length > 0 && <ExampleTabBar sections={SEARCH_TABS.filter(item => groups[item.id].length > 0).map(item => ({ ...item, count: groups[item.id].length }))} active={active} panelId="global-search-panel" onSelect={selectTab} label="Result kinds" trailing={secondaryToggle}/>}
     {applied.query.trim() === '' ? <p className="global-search-hint">Type, then press Apply or Enter to search. Press Enter again to open the first result.</p> : hits.length ? <div ref={results} id="global-search-panel" className="global-search-results" role="listbox" aria-label="Search results"><IncrementalList items={hits} resetKey={`${applied.query}\0${applied.py}\0${active}\0${current}\0${density.size}`} chunk={resultChunk} renderItem={hit => <div key={hit.kind === 'Word' ? `w-${hit.word.id}` : `${hit.kind}-${hit.hanzi}${hit.matchedReading ? `-${hit.matchedReading}` : ''}`} className="hero-search-hit search-hit" role="option" tabIndex={0} aria-selected={false} onClick={event => { if (!rowControl(event.target, event.currentTarget)) openHit(hit); }} onKeyDown={event => { if (event.key === 'Enter' && event.target === event.currentTarget) openHit(hit); }}><SearchHitContent hit={hit} interactive/></div>}/></div> : <p className="hero-search-empty">No matches yet — try a character, pinyin, or English meaning.</p>}
     {applied.query.trim() !== '' && hits.length > 0 && <div className="global-search-foot global-search-pager"><CatalogPagination total={tabHits.length} current={current} pages={pages} range={`${(current - 1) * density.size + 1}–${Math.min(current * density.size, tabHits.length)}`} perPage={density.size} onPerPageChange={density.onPerPageChange} onPageChange={changePage} showShortcuts={false}/></div>}
