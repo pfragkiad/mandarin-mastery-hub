@@ -2,6 +2,13 @@ import { act, fireEvent, render, screen, waitFor } from '@testing-library/react'
 import { expect, it, vi } from 'vitest';
 import { DetailLoading, useDetailLoading } from './detail-loading';
 import { LibrarySort } from './library-sort';
+const preload = vi.hoisted(() => ({ geometry: vi.fn().mockResolvedValue(null), record: vi.fn().mockResolvedValue(null), etymology: vi.fn().mockResolvedValue(null), notes: vi.fn().mockResolvedValue(null) }));
+vi.mock('@/lib/character-enrichment', () => ({ loadStrokeGeometry: preload.geometry, loadRecord: preload.record }));
+vi.mock('@/lib/stroke-names', () => ({ strokeNames: vi.fn().mockResolvedValue(null) }));
+vi.mock('@/lib/etymology', () => ({ resolveEtymology: preload.etymology }));
+vi.mock('@/lib/glyph-notes', () => ({ resolveGlyphNotes: preload.notes }));
+vi.mock('@/lib/character-library', () => ({ savedGlyphEntry: (id: string) => id === 'Characters:興' ? { id, hanzi: '興' } : id === 'Radicals:言:variant:149-1' ? { id, hanzi: '讠', kangxiIndex: 149, radicalVariant: '149-1' } : undefined }));
+vi.mock('@/lib/radical-strokes', () => ({ radicalFamily: (id: number) => ({ id, forms: [] }) }));
 const router = vi.hoisted(() => ({ navigate: vi.fn() }));
 vi.mock('@tanstack/react-router', () => ({ useNavigate: () => router.navigate }));
 
@@ -101,4 +108,68 @@ it('preserves replace and resetScroll on form-switch links so history index and 
     replace: true,
     resetScroll: false,
   }));
+});
+
+
+it('warms only selectable forms on the open card without navigating or mounting a writer', async () => {
+  preload.geometry.mockClear(); preload.notes.mockClear();
+  const before = router.navigate.mock.calls.length;
+  const { container, rerender } = render(<DetailLoading loading={useTestLoading()}>
+    <a href="/characters?id=Characters%3A興" data-replace="true">Traditional</a>
+    <a href="/characters?id=Characters%3A興" data-replace="true">Same exact form</a>
+    <a href="/characters?id=Characters%3A他">Unrelated record</a>
+    <span aria-disabled="true">Source-only form</span>
+  </DetailLoading>);
+  await waitFor(() => expect(preload.geometry).toHaveBeenCalledExactlyOnceWith('興'));
+  expect(preload.notes).toHaveBeenCalledWith('wiktionary', { recordId: 'Characters:興', glyph: '興' });
+  expect(router.navigate.mock.calls.length).toBe(before);
+  expect(container.querySelector('.writing-tool')).toBeNull();
+  rerender(<DetailLoading loading={useTestLoading()}><a href="/characters?id=Characters%3A興" data-replace="true">Traditional</a></DetailLoading>);
+  await act(async () => { await new Promise(resolve => requestAnimationFrame(resolve)); });
+  expect(preload.geometry).toHaveBeenCalledTimes(1);
+});
+
+// Stable minimal store for background-only tests: no click feedback is requested.
+function useTestLoading() {
+  return { subscribe: () => () => {}, snapshot: () => false, run: async (_id: string, action: () => unknown) => { await action(); } };
+}
+
+it('keeps radical background notes qualified by their exact family and variant', async () => {
+  preload.notes.mockClear();
+  render(<DetailLoading loading={useTestLoading()}><a href="/characters?id=Radicals%3A言&variant=149-1" data-replace="true">Variant</a></DetailLoading>);
+  await waitFor(() => expect(preload.notes).toHaveBeenCalledWith('wiktionary', { recordId: 'Radicals:言:variant:149-1', glyph: '讠', familyId: 149, formKey: '149-1' }));
+});
+
+
+it('shows the main card while warming and shares an unfinished preload on an immediate switch', async () => {
+  let finish: (() => void) | undefined;
+  preload.geometry.mockClear();
+  preload.geometry.mockImplementationOnce(() => new Promise(resolve => { finish = () => resolve(null); }));
+  const before = router.navigate.mock.calls.length;
+  const { container } = render(<DetailLoading loading={useTestLoading()}><p>Main card</p><a href="/characters?id=Characters%3A興" data-replace="true">Switch to Traditional</a></DetailLoading>);
+  expect(screen.getByText('Main card')).toBeVisible();
+  expect(preload.geometry).not.toHaveBeenCalled();
+  await waitFor(() => expect(preload.geometry).toHaveBeenCalledExactlyOnceWith('興'));
+  fireEvent.click(screen.getByRole('link', { name: 'Switch to Traditional' }));
+  expect(router.navigate.mock.calls.length).toBe(before);
+  expect(screen.getByText('Main card')).toBeVisible();
+  expect(container.querySelector('.detail-loading-placeholder')).toBeNull();
+  await act(async () => { finish?.(); });
+  await waitFor(() => expect(router.navigate.mock.calls.length).toBe(before + 1));
+  expect(preload.geometry).toHaveBeenCalledTimes(1);
+});
+
+
+it('does not let an older pending form click replace a newer record selection', async () => {
+  let finish: (() => void) | undefined;
+  preload.geometry.mockClear();
+  preload.geometry.mockImplementationOnce(() => new Promise(resolve => { finish = () => resolve(null); }));
+  const before = router.navigate.mock.calls.length;
+  render(<DetailLoading loading={useTestLoading()}><a href="/characters?id=Characters%3A興" data-replace="true">Pending form</a><a href="/characters?id=Characters%3A他">Another record</a></DetailLoading>);
+  await waitFor(() => expect(preload.geometry).toHaveBeenCalledExactlyOnceWith('興'));
+  fireEvent.click(screen.getByRole('link', { name: 'Pending form' }));
+  fireEvent.click(screen.getByRole('link', { name: 'Another record' }));
+  await waitFor(() => expect(router.navigate.mock.calls.length).toBe(before + 1));
+  await act(async () => { finish?.(); });
+  expect(router.navigate.mock.calls.length).toBe(before + 1);
 });

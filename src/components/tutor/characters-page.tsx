@@ -20,7 +20,7 @@ import { DetailSheet } from './detail-sheet';
 import { usePracticeGrid } from './use-practice-grid';
 import { HintBody, SourceInfo } from '@/components/tutor/source-info';
 import { ComponentFormReference } from './component-form-reference';
-import { Fragment, memo, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
+import { Fragment, memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { useSideFit } from './use-side-fit';
 import { useSenseTrim } from './use-sense-trim';
 import { characterMeaning, exactReadingLead, glyphLead, uniqueFormSenses } from '@/lib/vocabulary-meaning';
@@ -521,7 +521,7 @@ function componentCardRank(entry: LibraryEntry, forms: string[], includeTraditio
  * own row (section link + shuffle), so Start shows the exact grid card body and footer; the
  * indicator lookups (BabelStone component parents) are skipped since nothing shows them.
  */
-export function CatalogTile({ entry, kind, selected, onSelect, revealed = false, onDetails, header, rowList = false, rankSource: gridRankSource }: { rowList?: boolean; entry: LibraryEntry; kind: LibraryKind; selected: boolean; onSelect: (id: string) => void; revealed?: boolean; onDetails?: (id: string) => void; header?: ReactNode; /** Characters grid: the source whose rank the card shows. */ rankSource?: RankSource | undefined }) {
+export function CatalogTile({ entry, kind, selected, onSelect, revealed = false, onDetails, header, rowList = false, rankSource: gridRankSource }: { rowList?: boolean; entry: LibraryEntry; kind: LibraryKind; selected: boolean; onSelect: (id: string) => void; revealed?: boolean; onDetails?: (id: string, matchReading?: string) => void; header?: ReactNode; /** Characters grid: the source whose rank the card shows. */ rankSource?: RankSource | undefined }) {
   const { preferences, saved, toggleSaved, catalogVersion } = useWorkspace();
   // Cards outside the Characters grid (Start, Saved…) have no grid choice: use the Preferences default.
   const rankSource = gridRankSource ?? kindRankSource(kind, preferences.rankSource);
@@ -754,7 +754,7 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
       <RecordRowToggle hanzi={entry.hanzi} open={rowOpen} onToggle={() => setRowOpen(value => !value)} senses={rowMore}/>
       {rowOpen && rowMore.length > 0 && <RecordRowSenses senses={rowMore}/>}
     </> : <>
-    <RecordCardFooter internetSearch={kind === 'Characters' && preferences.cardExamplesLinks === true ? externalExampleSources(entry.hanzi)[0] : undefined} footerRef={footerRef} practice={kind === 'Strokes' ? { stroke: entry.hanzi } : { character: entry.hanzi, ...(entry.radicalVariant ? { family: entry.kangxiIndex, variant: entry.radicalVariant } : {}) }} metadata={metadata} hanzi={entry.hanzi} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)} hideBookmark hidePractice={kind === 'Strokes' && !strokeWritable(entry.hanzi)} onDetails={onDetails ? () => onDetails(entry.id) : () => onSelect(entry.id)}/>
+    <RecordCardFooter internetSearch={kind === 'Characters' && preferences.cardExamplesLinks === true ? externalExampleSources(entry.hanzi)[0] : undefined} footerRef={footerRef} practice={kind === 'Strokes' ? { stroke: entry.hanzi } : { character: entry.hanzi, ...(entry.radicalVariant ? { family: entry.kangxiIndex, variant: entry.radicalVariant } : {}) }} metadata={metadata} hanzi={entry.hanzi} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)} hideBookmark hidePractice={kind === 'Strokes' && !strokeWritable(entry.hanzi)} onDetails={onDetails ? () => onDetails(entry.id, entry.matchedReading) : () => onSelect(entry.id)}/>
     {hasSideRail && <CardSideRail recordId={entry.id} hanzi={entry.hanzi} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)} indicators={railIndicators}/>}
     </>}
     {rowList && hasAdditionalForms && <div className="record-row-forms">
@@ -881,9 +881,11 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   const requestedHeading = entries.find(entry => entry.id === targetId);
   const requestedForm = requestedHeading?.kangxiIndex ? radicalForm(requestedHeading.kangxiIndex, search.variant) : undefined;
   const requestedId = requestedHeading && requestedForm ? radicalVariantEntry(requestedHeading, requestedForm).id : targetId;
-  const filteredRecords = filterLibrary(savedOnly ? entries : browsable, query, strokeCount, false, preferences.includeTraditional, usage, savedOnly ? saved : undefined, pinyinOnly, search.py === 'exact', usageUpTo, strokesUpTo, filterRankSource);
+  // Form selection changes the sheet, not the applied browsing pool. Keep the expensive
+  // catalogue scan cached until a real filter/source/catalogue change.
+  const filteredRecords = useMemo(() => filterLibrary(savedOnly ? entries : browsable, query, strokeCount, false, preferences.includeTraditional, usage, savedOnly ? saved : undefined, pinyinOnly, search.py === 'exact', usageUpTo, strokesUpTo, filterRankSource), [savedOnly, entries, browsable, query, strokeCount, preferences.includeTraditional, usage, saved, pinyinOnly, search.py, usageUpTo, strokesUpTo, filterRankSource, catalogVersion]);
   // The filter picked the cards by its own source; their order is always the shown source's.
-  const browsedRecords = filterRankSource === rankSource ? filteredRecords : sortByUsage(filteredRecords, kind, preferences.includeTraditional, rankSource);
+  const browsedRecords = useMemo(() => filterRankSource === rankSource ? filteredRecords : sortByUsage(filteredRecords, kind, preferences.includeTraditional, rankSource), [filterRankSource, rankSource, filteredRecords, kind, preferences.includeTraditional, catalogVersion]);
   // Grouped traditional records share their simplified card (a search hitting only 爺 shows 爷's card).
   // Saved browsing keeps exact bookmarked records, so a saved 爺 stays its own card there.
   // Applies to Characters and Components alike (each groups only within its own library).
@@ -894,20 +896,21 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   // "Hide radicals" removes whole cards, so it runs after the other filters and before grouping:
   // every form of a hidden card is dropped (radicalCardRecord looks at the card head, not just the
   // record), so collapsing cannot bring the card back through a head that is no longer listed.
-  const keptRecords = hideRadicals ? browsedRecords.filter(entry => !radicalCardRecord(entry, kind, entries, preferences.includeTraditional)) : browsedRecords;
-  const browsed = groupScripts ? collapseScriptForms(keptRecords, entries, cardHead) : keptRecords;
+  const keptRecords = useMemo(() => hideRadicals ? browsedRecords.filter(entry => !radicalCardRecord(entry, kind, entries, preferences.includeTraditional)) : browsedRecords, [hideRadicals, browsedRecords, kind, entries, preferences.includeTraditional, catalogVersion]);
+  const browsed = useMemo(() => groupScripts ? collapseScriptForms(keptRecords, entries, glyph => kind === 'Components' ? componentCardHead(glyph, preferences.includeTraditional) : scriptHead(glyph)) : keptRecords, [groupScripts, keptRecords, entries, kind, preferences.includeTraditional, catalogVersion]);
   // A selected traditional form is shown in the sheet, but its card, paging and arrows are the head's
   // (when the head exists in this library; otherwise the form keeps its own card).
   // A selected substitute is its own card, so paging, highlight and arrows follow that card.
   const cardSelectedId = requestedHeading && requestedForm && isRadicalSubstitute(requestedHeading.kangxiIndex, requestedForm.key) ? requestedId : groupScripts && targetId.startsWith(`${kind}:`) && entries.some(entry => entry.id === `${kind}:${cardHead(targetId.slice(kind.length + 1))}`) ? `${kind}:${cardHead(targetId.slice(kind.length + 1))}` : targetId;
-  const unordered = includeSelectedRecord(requestedHeading && requestedForm ? [...entries, radicalVariantEntry(requestedHeading, requestedForm)] : entries, browsed, savedOnly ? requestedId : cardSelectedId);
+  const unordered = useMemo(() => includeSelectedRecord(requestedHeading && requestedForm ? [...entries, radicalVariantEntry(requestedHeading, requestedForm)] : entries, browsed, savedOnly ? requestedId : cardSelectedId), [entries, browsed, requestedHeading, requestedForm, savedOnly, requestedId, cardSelectedId]);
   // Secondary-reading results (Characters only): a search that matches a character through a
   // reading other than its primary one lists a card for that exact reading; the remembered
   // "Secondary entries" pill hides them (secondary-reading-results.ts).
-  const ordered = orderLibrary(unordered, sort, seed);
-  const secondaryResults = kind === 'Characters'
-    ? expandSecondaryReadings(ordered, query, search.py === 'exact' ? 'exact' : pinyinOnly ? 'pinyin' : 'any', hideSecondary, savedOnly ? requestedId : cardSelectedId)
-    : { entries: ordered, count: 0 };
+  const ordered = useMemo(() => orderLibrary(unordered, sort, seed), [unordered, sort, seed]);
+  const secondaryKeepId = savedOnly ? requestedId : cardSelectedId;
+  const secondaryResults = useMemo(() => kind === 'Characters'
+    ? expandSecondaryReadings(ordered, query, search.py === 'exact' ? 'exact' : pinyinOnly ? 'pinyin' : 'any', hideSecondary, secondaryKeepId)
+    : { entries: ordered, count: 0 }, [kind, ordered, query, search.py, pinyinOnly, hideSecondary, secondaryKeepId, catalogVersion]);
   const filtered = secondaryResults.entries;
   const secondaryToggle = secondaryResults.count > 0 ? <Button variant="ghost" size="sm" className={`stroke-pill sound-secondary-toggle${hideSecondary ? '' : ' is-on'}`} aria-pressed={!hideSecondary} onClick={() => setHideSecondary(!hideSecondary)} title={hideSecondary ? 'Secondary readings are hidden. Click to also list characters that match this search only through a secondary reading.' : 'Click to hide cards for characters that match this search through a secondary reading.'}>Secondary entries</Button> : null;
   // Preserve explicitly selected records even when browsing filters exclude them;
@@ -934,6 +937,12 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   const peek = useCardPeek(preferences.cardReveal, `${kind}|${paged.current}|${filtered.length}|${savedOnly}|${JSON.stringify(appliedFilters)}|${sort}|${seed}|${rankSource}`, preferences.rememberCardReveals);
   // Clicks only toggle the peek in a Hide mode; the detail panel opens solely via the card's details button.
   const selectTile = (id: string) => peek.reveal(id);
+  // Keep grid handlers stable without retaining old URL filters or reveal state.
+  // Otherwise every form switch defeats MemoCatalogTile and remeasures all grid text.
+  const gridActions = useRef({ selectTile, setSelectedId });
+  useLayoutEffect(() => { gridActions.current = { selectTile, setSelectedId }; });
+  const selectGridTile = useCallback((id: string) => gridActions.current.selectTile(id), []);
+  const openGridDetails = useCallback((id: string, matchReading?: string) => gridActions.current.setSelectedId(id, matchReading), []);
   const pagingFeedback = useKeyboardPaging({ current: isGraphical ? graphicalPaged.current : paged.current, pages: isGraphical ? graphicalPaged.pages : paged.pages, onPageChange: setPage, disabled: selectedId !== '' });
   // Sticky strip label: on ranked tabs, name the frequency ranks visible on
   // the current page against the kind's ranked total; otherwise the page number.
@@ -1137,7 +1146,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
           <PinyinSearchInput value={draft.q} onChange={q => patch({ q })} py={draft.py} onPyChange={py => patch({ py })} ariaLabel="Search character library" placeholder="Search Chinese, pinyin or English…"/>
         </>}</DraftFilterForm>
         <LibraryTools layout={{ list: listChoice, onChange: setListChoice }} sort={sortControl} flashcards={k !== 'Strokes' ? { category: `Ref:${k.slice(0, -1)}`, ...playSaved } : undefined} drawing={k !== 'Strokes' ? { kind: k, ...playSaved } : undefined}/>
-        <div className={`catalog-workspace ${cardRevealClass(preferences.cardReveal)}`}>{/* Grid character hints (own `gridHints` switch, apart from lessons and detail cards, which sit outside this provider; disabled on Strokes). */}<LessonHintsProvider enabled={k !== 'Strokes' && preferences.gridHints === true} backLabel={k}><section className="catalog-results" aria-label={`${k} results`} aria-busy={!catalogReady}>{filtered.length > 0 && <StickyPagination key={`sticky-${k}`} label={stickyLabel} current={paged.current} pages={paged.pages} onPageChange={setPage} watchRef={topPaginationRef}/>}{filtered.length > 0 && <CatalogPagination top innerRef={topPaginationRef} {...paginationProps} totalExtra={traditionalTotalExtra} mobileAction={sort === 'random' ? <ReshuffleButton onReshuffle={reshuffle}/> : undefined} />}<DetailLoading loading={sortLoading} variant="grid" gridClassName={`catalog-entry-grid library-list-view${rowClass}`}><div data-bookmark-scope ref={gridFit} onClickCapture={capturePractice} className={`catalog-entry-grid library-list-view${rowClass}${catalogReady ? '' : ' is-loading'}`}>{!catalogReady && <GridCardPlaceholder/>}{paged.entries.map(entry => <MemoCatalogTile key={entry.matchedReading ? `${entry.id}|${entry.matchedReading}` : entry.id} entry={entry} kind={k} rowList={rowList} selected={selectedBookmarkId === entry.id} onSelect={selectTile} revealed={peek.revealed.has(entry.id)} onDetails={id => setSelectedId(id, entry.matchedReading)} rankSource={rankSource}/>)}</div></DetailLoading>{!filtered.length && catalogReady && <div className="empty-state"><Search/><h3>No matching records.</h3><Button variant="outline" onClick={clearFilters}>Clear filters</Button></div>}
+        <div className={`catalog-workspace ${cardRevealClass(preferences.cardReveal)}`}>{/* Grid character hints (own `gridHints` switch, apart from lessons and detail cards, which sit outside this provider; disabled on Strokes). */}<LessonHintsProvider enabled={k !== 'Strokes' && preferences.gridHints === true} backLabel={k}><section className="catalog-results" aria-label={`${k} results`} aria-busy={!catalogReady}>{filtered.length > 0 && <StickyPagination key={`sticky-${k}`} label={stickyLabel} current={paged.current} pages={paged.pages} onPageChange={setPage} watchRef={topPaginationRef}/>}{filtered.length > 0 && <CatalogPagination top innerRef={topPaginationRef} {...paginationProps} totalExtra={traditionalTotalExtra} mobileAction={sort === 'random' ? <ReshuffleButton onReshuffle={reshuffle}/> : undefined} />}<DetailLoading loading={sortLoading} variant="grid" gridClassName={`catalog-entry-grid library-list-view${rowClass}`}><div data-bookmark-scope ref={gridFit} onClickCapture={capturePractice} className={`catalog-entry-grid library-list-view${rowClass}${catalogReady ? '' : ' is-loading'}`}>{!catalogReady && <GridCardPlaceholder/>}{paged.entries.map(entry => <MemoCatalogTile key={entry.matchedReading ? `${entry.id}|${entry.matchedReading}` : entry.id} entry={entry} kind={k} rowList={rowList} selected={selectedBookmarkId === entry.id} onSelect={selectGridTile} revealed={peek.revealed.has(entry.id)} onDetails={openGridDetails} rankSource={rankSource}/>)}</div></DetailLoading>{!filtered.length && catalogReady && <div className="empty-state"><Search/><h3>No matching records.</h3><Button variant="outline" onClick={clearFilters}>Clear filters</Button></div>}
           <CatalogPagination {...paginationProps} />
         </section></LessonHintsProvider></div>
         </>}

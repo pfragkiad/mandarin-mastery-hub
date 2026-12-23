@@ -1,5 +1,11 @@
-import { useMemo, useRef, useSyncExternalStore, type ReactNode } from 'react';
+import { useEffect, useMemo, useRef, useSyncExternalStore, type ReactNode } from 'react';
 import { useNavigate } from '@tanstack/react-router';
+import { savedGlyphEntry } from '@/lib/character-library';
+import { radicalFamily } from '@/lib/radical-strokes';
+import { loadRecord, loadStrokeGeometry } from '@/lib/character-enrichment';
+import { strokeNames } from '@/lib/stroke-names';
+import { resolveEtymology } from '@/lib/etymology';
+import { resolveGlyphNotes } from '@/lib/glyph-notes';
 import { DetailCardPlaceholder, GridCardPlaceholder, SectionPlaceholder } from './section-placeholder';
 
 const painted = () => new Promise<void>(resolve => requestAnimationFrame(() => requestAnimationFrame(() => resolve())));
@@ -52,6 +58,46 @@ export function DetailLoading({ loading, children, variant = 'record', gridClass
   const navigate = useNavigate();
   const busy = useSyncExternalStore(loading.subscribe, loading.snapshot, () => false);
   const contentRef = useRef<HTMLDivElement>(null);
+  const warmed = useRef(new Map<string, Promise<unknown>>());
+  const formNavigation = useRef(0);
+  useEffect(() => () => { formNavigation.current++; }, []);
+  // Only this open card's selectable forms are warmed, never the entire library or
+  // source-only ghost tiles. Reuse the exact loaders so checksums and family identity
+  // still get validated by the destination; no hidden writer is mounted or started.
+  useEffect(() => {
+    if (variant !== 'record') return;
+    let cancelled = false;
+    const frame = requestAnimationFrame(() => {
+      const links = contentRef.current?.querySelectorAll<HTMLAnchorElement>('a[data-replace="true"]') ?? [];
+      const requests = new Map<string, ReturnType<typeof savedGlyphEntry>>();
+      for (const link of links) {
+        const url = new URL(link.href, window.location.href);
+        if (link.getAttribute('aria-current') === 'true' || url.origin !== window.location.origin || url.pathname !== '/characters') continue;
+        const id = url.searchParams.get('id');
+        if (!id) continue;
+        const form = url.searchParams.get('variant');
+        const key = form ? `${id}:variant:${form}` : id;
+        if (!warmed.current.has(key)) requests.set(key, savedGlyphEntry(key));
+      }
+      void (async () => {
+        // One form at a time bounds background work even for large radical families.
+        for (const [key, entry] of requests) {
+          if (cancelled) return;
+          if (!entry) continue;
+          const family = entry.kangxiIndex ? radicalFamily(entry.kangxiIndex) : undefined;
+          const formKey = entry.radicalVariant ?? family?.forms.find(form => form.character === entry.hanzi)?.key;
+          const request = { recordId: entry.id, glyph: entry.hanzi,
+            ...(family ? { familyId: family.id, formKey } : {}) };
+          const pending = Promise.allSettled([loadStrokeGeometry(entry.hanzi), loadRecord(entry.hanzi),
+            strokeNames(entry.hanzi, family?.forms.find(form => form.key === formKey)),
+            resolveEtymology(request), resolveGlyphNotes('wiktionary', request)]);
+          warmed.current.set(key, pending);
+          await pending;
+        }
+      })();
+    });
+    return () => { cancelled = true; cancelAnimationFrame(frame); };
+  }, [children, variant]);
   // Mirror any column override set by useFooterFitColumns on the underlying grid so
   // the single top-left placeholder card keeps the exact same column width while sorting.
   const gridColumns = busy && variant === 'grid'
@@ -71,7 +117,18 @@ export function DetailLoading({ loading, children, variant = 'record', gridClass
     // Preserve replace/resetScroll on same-card form switches (script, related, radical variants)
     // so history index stays put and the record card's drawer keeps the active tab (e.g. Etymology).
     const replace = link.dataset['replace'] === 'true';
-    void loading.run(id, () => navigate({ href: url.pathname + url.search, ...(replace ? { replace: true, resetScroll: false } : {}) }));
+    const revision = ++formNavigation.current;
+    if (replace && variant === 'record') {
+      const form = url.searchParams.get('variant');
+      const key = form ? `${id}:variant:${form}` : id;
+      // An early click shares the existing background promise; a warm click goes
+      // straight to the same card without the costly whole-card placeholder/paint cycle.
+      void Promise.resolve(warmed.current.get(key)).then(() => {
+        if (revision === formNavigation.current) return navigate({ href: url.pathname + url.search, replace: true, resetScroll: false });
+      });
+    } else {
+      void loading.run(id, () => navigate({ href: url.pathname + url.search, ...(replace ? { replace: true, resetScroll: false } : {}) }));
+    }
   }}>
     {/* Keep every nested badge/pseudo-element in one layer below the loading cover,
         without unmounting the current record or changing its retained dimensions. */}
