@@ -20,17 +20,17 @@ describe('modified-source duplicate presentation', () => {
     const gSource = screen.getByRole('list', { name: 'BabelStone G-source 1' });
     const hanzi = screen.getByRole('list', { name: 'Hanzi graphical structure' });
     const sourceText = [gSource.textContent, hanzi.textContent];
-    const switches = screen.getAllByRole('button', { name: 'Structure names' });
+    const switches = screen.getAllByRole('switch', { name: 'Structure names' });
     expect(switches).toHaveLength(2);
     fireEvent.click(switches[0]!);
-    for (const toggle of switches) expect(toggle).toHaveAttribute('aria-pressed', 'false');
+    for (const toggle of switches) expect(toggle).toHaveAttribute('aria-checked', 'false');
     expect(container.querySelector('.hide-structure-names')).toContainElement(gSource);
     expect(container.querySelector('.hide-structure-names')).toContainElement(hanzi);
     expect(screen.getByRole('list', { name: 'BabelStone G-source 1' })).toBe(gSource);
     expect([gSource.textContent, hanzi.textContent]).toEqual(sourceText);
     fireEvent.click(switches[1]!);
     expect(container.querySelector('.hide-structure-names')).toBeNull();
-    for (const toggle of switches) expect(toggle).toHaveAttribute('aria-pressed', 'true');
+    for (const toggle of switches) expect(toggle).toHaveAttribute('aria-checked', 'true');
   });
 
   it('expands and resets only the selected structure when both are visible', async () => {
@@ -46,10 +46,10 @@ describe('modified-source duplicate presentation', () => {
       const originalHanzi = hanzi.textContent;
       const heading = screen.getByRole('heading', { name: /Hanzi graphical structure/ });
       fireEvent.click(within(heading).getByRole('button', { name: 'Full depth' }));
-      await within(heading).findByRole('button', { name: 'Base depth' });
+      await within(heading).findByRole('button', { name: 'Full depth', pressed: true });
       expect(hanzi.textContent).toContain('"extension":true');
       expect(babelstone.textContent).toBe(originalG);
-      expect(screen.getAllByRole('button', { name: 'Base depth' })).toHaveLength(1);
+      expect(screen.getAllByRole('button', { name: 'Full depth', pressed: true })).toHaveLength(1);
       fireEvent.click(within(heading).getByRole('button', { name: 'Base depth' }));
       expect(hanzi.textContent).toBe(originalHanzi);
       expect(babelstone.textContent).toBe(originalG);
@@ -70,12 +70,12 @@ describe('modified-source duplicate presentation', () => {
       fireEvent.click(screen.getByRole('button', { name: 'Full depth' }));
       expect(screen.getByLabelText('Extending decomposition')).toBeInTheDocument();
       expect(screen.getByRole('list', { name: 'BabelStone G-source 1' })).toBe(mountedTree);
-      await screen.findAllByRole('button', { name: 'Base depth' });
+      await screen.findAllByRole('button', { name: 'Full depth', pressed: true });
       expect(screen.getByRole('list', { name: 'Hanzi graphical structure' })).toBeInTheDocument();
       fireEvent.click(screen.getAllByRole('button', { name: 'Base depth' })[0]!);
       // Once the completed sources diverge, each reset belongs to its own tree too.
       expect(screen.getByRole('list', { name: 'Hanzi graphical structure' })).toBeInTheDocument();
-      fireEvent.click(screen.getByRole('button', { name: 'Base depth' }));
+      fireEvent.click(screen.getByRole('button', { name: 'Base depth', pressed: false }));
       expect(screen.queryByRole('list', { name: 'Hanzi graphical structure' })).not.toBeInTheDocument();
     } finally {
       if (original) catalog.trees['巾'] = original;

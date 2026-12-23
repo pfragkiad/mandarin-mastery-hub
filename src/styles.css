@@ -1031,7 +1031,12 @@ html:root .decomposition-trees > p.enrichment-expression > small { font-size: va
 .decomposition-owning-root:not(.hide-structure-names *) > .decomposition-node:has(+ ul:not([hidden]))::after { content: ''; position: absolute; left: 12px; top: calc(50% + 16px); height: calc(50% - 16px + var(--record-tile-gap)); border-left: 1px solid var(--border); pointer-events: none; }
 .decomposition-owning-root > .decomposition-node { position: relative; }
 .decomposition-source-heading { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
-.decomposition-extension-tools { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.decomposition-extension-tools { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 8px 16px; }
+/* Depth selector (shared segmented look) and the separate Structure names switch. */
+.decomposition-depth-options { display: inline-flex; text-transform: none; letter-spacing: normal; }
+.decomposition-depth-options button { height: 26px; padding: 0 10px; font-size: 12px; }
+.decomposition-depth-options button:disabled { opacity: 1; }
+.decomposition-structure-switch { display: inline-flex; align-items: center; gap: 7px; font-size: 12px; font-weight: 400; text-transform: none; letter-spacing: normal; color: var(--muted-foreground); cursor: pointer; }
 /* Waiting never participates in layout. Delay feedback to avoid a cached-load flash. */
 .decomposition-loading-stage { position: relative; }
 .decomposition-wait-overlay { position: absolute; top: 40px; right: 0; width: 160px; z-index: 2; pointer-events: none; opacity: 0; animation: decomposition-wait-appear 120ms 200ms forwards; }

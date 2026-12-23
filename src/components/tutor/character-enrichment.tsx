@@ -5,6 +5,7 @@ import type { DecompositionNode } from '@/lib/character-library';
 import { visibleGSourceDecompositions, resolveEnrichment, recordedLayoutDifferences, type CharacterEnrichment } from '@/lib/character-enrichment';
 import { hasKnownDecomposition, modifiedIdsDisplayTree } from '@/lib/ids-tree';
 import { Button } from '@/components/ui/button';
+import { Switch } from '@/components/ui/switch';
 import { DecompositionTree } from './decomposition-tree';
 import { useHanziStandIns, useIdentifiedHanziForms } from './graphical-relationship';
 import { useSharedLabelColumn } from './decomposition-labels';
@@ -114,7 +115,15 @@ export function RecordedDecomposition({ character, tree, status, record }: { cha
   }
   function depthControls(target: 'hanzi' | number) {
     const expanded = combined ? Boolean(fullTree || Object.keys(fullAlternatives).length) : target === 'hanzi' ? Boolean(fullTree) : Boolean(fullAlternatives[target]);
-    return <span className="decomposition-extension-tools"><Button variant="outline" size="sm" disabled={loading !== null} onClick={() => { void changeDepth(target); }}>Full depth</Button>{expanded && <Button variant="ghost" size="sm" disabled={loading !== null} onClick={() => { void changeDepth(target, true); }}>Base depth</Button>}<Button variant="ghost" size="sm" className={`stroke-pill${structureNames ? ' is-on' : ''}`} aria-pressed={structureNames} title="Show or hide rows that only name the structure, such as Left–right or Top–bottom" onClick={() => setStructureNames(value => !value)}>Structure names</Button></span>;
+    // Depth is one two-choice selector (the shared segmented control); Structure names is a
+    // separate switch, so it never reads as a third depth choice.
+    return <span className="decomposition-extension-tools">
+      <span className="writer-speed-options decomposition-depth-options" role="group" aria-label="Decomposition depth">
+        <Button type="button" variant="ghost" size="sm" className={expanded ? '' : 'active'} aria-pressed={!expanded} disabled={loading !== null} onClick={() => { if (expanded) void changeDepth(target, true); }}>Base depth</Button>
+        <Button type="button" variant="ghost" size="sm" className={expanded ? 'active' : ''} aria-pressed={expanded} disabled={loading !== null} onClick={() => { if (!expanded) void changeDepth(target); }}>Full depth</Button>
+      </span>
+      <label className="decomposition-structure-switch" title="Show or hide rows that only name the structure, such as Left–right or Top–bottom"><Switch checked={structureNames} onCheckedChange={setStructureNames} aria-label="Structure names"/><span>Structure names</span></label>
+    </span>;
   }
   return <div ref={treesRef} className="decomposition-trees">
 
