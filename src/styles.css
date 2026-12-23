@@ -3347,6 +3347,7 @@ html:root {
 .library-sheet-fields .filter-select { width: 100%; min-width: 0; max-width: none; }
 /* Reserves one button row (h-9) even when no action is offered, so the sheet never grows on edit. */
 .library-sheet-actions { display: flex; flex-wrap: wrap; min-width: 0; justify-content: flex-end; align-items: center; gap: 8px; min-height: 2.25rem; }
+.library-sheet-submit-row { display: flex; flex-wrap: wrap; flex: 1 0 100%; min-width: 0; min-height: 40px; justify-content: flex-end; align-items: center; gap: 8px; }
 .library-study-section { display: grid; gap: 8px; }
 .library-study-section h3 { font-size: var(--ui-label-size, 13px); color: var(--muted-foreground); }
 /* Sort and Show share the same segmented-control language in the small-screen View sheet. */

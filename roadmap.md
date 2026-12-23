@@ -29,3 +29,5 @@
 - [x] Show one contextual Apply only: search edits in the search box, filter edits in Filters; never duplicate while the panel is open.
 
 - [x] Separate popover Clear filters from the search-box ×; preserve each other’s settings and verify both library pages.
+
+- [x] Give Hide radicals and Secondary entries matching separate switches; put Reset/Apply on their own line and verify wide/narrow Filters.
