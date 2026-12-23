@@ -125,6 +125,7 @@ export function DetailLoading({ loading, children, variant = 'record', gridClass
       // straight to the same card without the costly whole-card placeholder/paint cycle.
       void Promise.resolve(warmed.current.get(key)).then(() => {
         if (revision === formNavigation.current) return navigate({ href: url.pathname + url.search, replace: true, resetScroll: false });
+        return undefined;
       });
     } else {
       void loading.run(id, () => navigate({ href: url.pathname + url.search, ...(replace ? { replace: true, resetScroll: false } : {}) }));
