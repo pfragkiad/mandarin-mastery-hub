@@ -13,7 +13,7 @@ export const PracticeRowActions = createContext<ReactNode>(null);
  * writer; clicking the active mode leaves its progress and visible content unchanged. */
 export function PracticeModeTabs({ mode, onChange }: { mode: PracticeMode; onChange?: (mode: PracticeMode) => void }) {
   const actions = useContext(PracticeRowActions);
-  return <div className="stroke-guide practice-mode-tabs practice-mode-section">
+  return <div className="stroke-guide practice-mode-tabs practice-mode-section" data-practice-mode={mode}>
     <div className="stroke-tabs">
       <div className="stroke-tab-list" role="tablist" aria-label="Writing practice mode">
         {(['trace', 'recall'] as const).map(value => {

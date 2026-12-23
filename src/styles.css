@@ -2292,11 +2292,12 @@ html:root .catalog-detail .catalog-mnemonic-fact dd { display: block; }
 .catalog-detail .catalog-detail-title { margin-bottom: 0; }
 .catalog-detail .word-detail-actions { margin: 14px 0 20px; }
 .catalog-detail .catalog-facts { padding-top: 20px; }
-/* Reversible wide-screen trial: avoid repainting a large live blur during drawing.
-   Keep the same dimming/modal behaviour and leave smaller screens/other dialogs alone. */
-@media (min-width: 1920px) {
-  .detail-sheet-overlay { backdrop-filter: none; }
-}
+/* Keep record backdrops unblurred at every width for smooth drawing. Darken the
+   theme's existing scrim without changing the card itself or modal behaviour. */
+.detail-sheet-overlay { backdrop-filter: none; background: color-mix(in oklab, var(--overlay) 80%, black 20%); }
+/* A mounted but hidden writer must not mask Usage/Decomposition/Etymology. Only
+   the visible Recall face gets an opaque backdrop, preventing background clues. */
+.detail-sheet-overlay:has(~ .detail-sheet .writing-tool:not([hidden]) [data-practice-mode='recall']) { background: var(--background); }
 .detail-sheet { position: fixed; z-index: 50; top: 24px; left: 50%; transform: translateX(-50%); width: min(var(--detail-sheet-width, var(--detail-sheet-default-width)), calc(100% - 32px)); max-height: calc(100dvh - 48px); padding: 0; display: flex; flex-direction: column; border: 1px solid var(--border); background: var(--card); color: var(--foreground); box-shadow: var(--shadow-soft); border-radius: var(--form-radius); gap: 0; overflow: visible; }
 /* Universal mockup grip: a solid pill outside the frame, separate from the inside
    scrollbar. The transparent 16px hit area is wider than the visible 6px pill. */

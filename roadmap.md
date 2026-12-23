@@ -1,4 +1,6 @@
 # Current request
+- [x] Keep shared record backdrops unblurred at every width with stronger dimming.
+- [x] Hide the background grid completely while the visible writing mode is Recall.
 - [x] Add and verify the shared Structure names toggle for compact decomposition views.
 - [x] Show useful variant-only meanings in decomposition/cards and in the readings form; preserve recorded sources.
 - [x] Replace per-word recording corrections with one generic rule driven by a generated source-label check.
