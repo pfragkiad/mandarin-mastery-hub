@@ -12,3 +12,6 @@
 - [x] Reuse word and character lookups and measure example cards together, so a warm form switch redraws in about 0.2–0.4 seconds in the preview.
 
 - [x] Match main-grid Open buttons to footer action styling, with green background and right/final-row alignment.
+
+- [x] Tint main-grid Open buttons green; keep shape/alignment and use solid green on hover/focus.
+- [x] Remove grid hide/reveal blur animation, preserving blur and click cycles.
