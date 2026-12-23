@@ -6360,7 +6360,7 @@ html:root .tone-matrix { max-width: 1120px; }
 .tone-pair-digit.tone-5 { --tone-ink: var(--muted-foreground); }
 .tone-matrix-example { position: relative; z-index: 1; pointer-events: none; display: inline-flex; align-items: center; justify-content: center; gap: 8px; max-width: 100%; }
 .tone-matrix-word { font-family: var(--font-hanzi); line-height: 1.15; white-space: nowrap; }
-.tone-matrix-reading { display: inline-flex; align-items: center; gap: 3px; min-width: 0; }
+.tone-matrix-reading { display: inline-flex; align-items: center; gap: 3px var(--pronunciation-group-gap, 8px); min-width: 0; }
 .tone-matrix-reading .pinyin { line-height: 1.2; }
 .tone-matrix-audio { pointer-events: auto; display: inline-flex; align-items: center; }
 .tone-matrix-audio button { width: 24px; height: 24px; }
