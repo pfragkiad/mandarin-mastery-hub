@@ -34,8 +34,7 @@ function ViewShortcutHint() {
 /**
  * Glyphs/Vocabulary display controls: the shared Hanzi · Pinyin · EN buttons (FaceToggles,
  * the same row lessons use) write the universal saved `cardReveal`, plus the optional
- * "Remember revealed cards" toggle in any hidden mode. Grid pages collect Sort, Show and
- * Glyph quick cards behind one View button at every width (a popover on wide screens, a
+ * "Remember revealed cards" toggle in any hidden mode. Grid pages collect Sort and Show behind one View button at every width (a popover on wide screens, a
  * bottom sheet on small ones); Play remains a separate action in the shared toolbar.
  * Shortcuts use fixed presets, never flips, and leave text editing and open cards alone.
  * 0 resets View; 1/2 hide Hanzi without/with pinyin; 3/4 hide EN without/with pinyin.
@@ -50,14 +49,14 @@ export function CardRevealToggle({ study, sort, play, faceLabel }: { study?: boo
   const small = useSmallLibraryScreen();
   const current = preferences.cardReveal;
   // Drafts stay inside View: editing never rerenders or reorders the library.
-  const applied = { cardReveal: current, gridHints: preferences.gridHints === true, rememberCardReveals: Boolean(preferences.rememberCardReveals), sort: sort?.value ?? 'rank', source: sort?.frequencySource?.value, reshuffle: false };
+  const applied = { cardReveal: current, rememberCardReveals: Boolean(preferences.rememberCardReveals), sort: sort?.value ?? 'rank', source: sort?.frequencySource?.value, reshuffle: false };
   const { draft, patch, setDraft } = useDraftFilters(applied);
   const changed = JSON.stringify(draft) !== JSON.stringify(applied);
   const view = revealToFaceView(study ? draft.cardReveal : current);
   const setView = (next: FaceView) => { const reveal = faceViewToReveal(next); if (reveal) { if (study) patch({ cardReveal: reveal }); else setPreferences({ ...preferences, cardReveal: reveal }); } };
   // Reset view shares keyboard 0's applied reset; plain Reset only discards drafts.
   const resetView = () => {
-    setPreferences({ ...preferences, cardReveal: defaultPreferences.cardReveal, gridHints: defaultPreferences.gridHints === true, rememberCardReveals: false });
+    setPreferences({ ...preferences, cardReveal: defaultPreferences.cardReveal, rememberCardReveals: false });
     sort?.onChange('rank');
   };
 
@@ -91,7 +90,7 @@ export function CardRevealToggle({ study, sort, play, faceLabel }: { study?: boo
 
   const toggles = (size: 'sheet' | 'toolbar') => <FaceToggles view={view} onChange={setView} label="Show on cards" size={size} {...(size === 'toolbar' && faceLabel ? { visibleLabel: faceLabel } : {})}/>;
   // The universal Glyph quick cards switch (gridHints, absent = off), beside the face buttons as in lessons.
-  const hints = (size: 'sheet' | 'toolbar') => <CharacterHintsToggle checked={study ? draft.gridHints : preferences.gridHints === true} onChange={gridHints => study ? patch({ gridHints }) : setPreferences({ ...preferences, gridHints })} size={size}/>;
+  const hints = (size: 'sheet' | 'toolbar') => <CharacterHintsToggle checked={preferences.gridHints === true} onChange={gridHints => setPreferences({ ...preferences, gridHints })} size={size}/>;
   if (study) {
     const nonDefaultSort = (sort !== undefined && sort.value !== 'rank' && sort.value !== 'hsk');
     const trigger = <Button variant="outline" size="sm" aria-label="View" title={nonDefaultSort ? 'View — non-default sort active' : 'View and display settings'} {...(small ? { onClick: () => setOpen(true) } : {})}><Eye/>View{nonDefaultSort && <span className="view-state-dot" aria-hidden="true"/>}<ChevronDown/></Button>;
@@ -99,10 +98,9 @@ export function CardRevealToggle({ study, sort, play, faceLabel }: { study?: boo
     const body = <>
       {sort && <section className="library-study-section"><h3>Sort</h3><LibrarySort {...sort} value={draft.sort} onChange={next => patch({ sort: next })} onReshuffle={() => patch({ reshuffle: true })} frequencySource={sort.frequencySource ? { ...sort.frequencySource, value: draft.source ?? sort.frequencySource.value, onChange: source => patch({ source }) } : undefined} layout="sheet"/></section>}
       <section className="library-study-section"><h3 className="flex items-center gap-2">Show<ViewShortcutHint/></h3>{toggles('toolbar')}</section>
-      {hints('sheet')}
       {draft.cardReveal !== 'all' && <label className="library-remember-row">Remember revealed cards<Switch checked={draft.rememberCardReveals} onCheckedChange={rememberCardReveals => patch({ rememberCardReveals })}/></label>}
       <div className="library-sheet-actions"><div className="library-sheet-submit-row">{!changed && current !== defaultPreferences.cardReveal && <Button type="button" variant="ghost" onClick={resetView}><RotateCcw/>Reset view</Button>}{changed && <><Button type="button" variant="ghost" onClick={() => setDraft(applied)}><RotateCcw/>Reset</Button><ApplyButton onClick={() => {
-        setPreferences({ ...preferences, cardReveal: draft.cardReveal, gridHints: draft.gridHints, rememberCardReveals: draft.rememberCardReveals });
+        setPreferences({ ...preferences, cardReveal: draft.cardReveal, rememberCardReveals: draft.rememberCardReveals });
         if (sort && (draft.sort !== applied.sort || draft.source !== applied.source || draft.reshuffle)) {
           if (sort.onApply) sort.onApply(draft.sort, draft.source, draft.reshuffle);
           else { if (draft.sort !== applied.sort) sort.onChange(draft.sort); if (draft.source !== applied.source && draft.source) sort.frequencySource?.onChange(draft.source, false); if (draft.reshuffle && draft.sort === applied.sort) sort.onReshuffle(); }

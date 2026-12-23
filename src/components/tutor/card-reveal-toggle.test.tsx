@@ -77,34 +77,33 @@ describe('grid Hanzi · Pinyin · EN buttons', () => {
 });
 
 describe('phone View sheet', () => {
-  it('drafts Show and quick cards, and Reset restores applied values without saving', () => {
+  it('drafts Show, and Reset restores applied values without saving', () => {
     preferences.cardReveal = 'meaning';
     preferences.gridHints = false;
     render(<CardRevealToggle study/>);
     fireEvent.click(screen.getByRole('button', { name: 'View' }));
     expect(screen.queryByRole('button', { name: 'Apply' })).toBeNull();
     fireEvent.click(face('Pinyin'));
-    fireEvent.click(screen.getByRole('switch', { name: 'Glyph quick cards' }));
     expect(preferences.cardReveal).toBe('meaning');
     expect(setPreferences).not.toHaveBeenCalled();
     fireEvent.click(screen.getByRole('button', { name: 'Reset' }));
     expect(face('Pinyin')).toHaveAttribute('aria-pressed', 'true');
-    expect(screen.getByRole('switch', { name: 'Glyph quick cards' })).not.toBeChecked();
+    expect(screen.queryByRole('switch', { name: 'Glyph quick cards' })).toBeNull();
     expect(screen.queryByRole('button', { name: 'Apply' })).toBeNull();
     expect(setPreferences).not.toHaveBeenCalled();
   });
 
-  it('applies Show, quick cards and remembered reveals together, preserving unrelated preferences', () => {
+  it('applies Show and remembered reveals together, preserving unrelated preferences', () => {
     preferences.font = 'Print';
+    preferences.gridHints = false;
     render(<CardRevealToggle study/>);
     fireEvent.click(screen.getByRole('button', { name: 'View' }));
     fireEvent.click(face('Pinyin'));
-    fireEvent.click(screen.getByRole('switch', { name: 'Glyph quick cards' }));
     fireEvent.click(screen.getByRole('switch', { name: 'Remember revealed cards' }));
     expect(setPreferences).not.toHaveBeenCalled();
     fireEvent.click(screen.getByRole('button', { name: 'Apply' }));
     expect(setPreferences).toHaveBeenCalledTimes(1);
-    expect(preferences).toMatchObject({ cardReveal: 'pinyin', gridHints: true, rememberCardReveals: true, font: 'Print' });
+    expect(preferences).toMatchObject({ cardReveal: 'pinyin', gridHints: false, rememberCardReveals: true, font: 'Print' });
   });
 
   it('applies sort and frequency source once, while Reset never changes the library', () => {
@@ -164,7 +163,7 @@ describe('keyboard shortcuts', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Reset view' }));
     rerender(<CardRevealToggle study/>);
     expect(preferences.cardReveal).toBe('all');
-    expect(preferences.gridHints).toBe(true);
+    expect(preferences.gridHints).toBeUndefined();
     expect(preferences.rememberCardReveals).toBe(false);
     expect(screen.queryByRole('button', { name: 'Reset view' })).toBeNull();
     expect(face('Hanzi')).toHaveAttribute('aria-pressed', 'true');
@@ -204,7 +203,7 @@ describe('keyboard shortcuts', () => {
     render(<CardRevealToggle sort={sort}/>);
     fireEvent.keyDown(window, { key: '0' });
     expect(preferences.cardReveal).toBe('all');
-    expect(preferences.gridHints).toBe(true);
+    expect(preferences.gridHints).toBe(false);
     expect(preferences.rememberCardReveals).toBe(false);
     expect(sort.onChange).toHaveBeenCalledWith('rank');
   });

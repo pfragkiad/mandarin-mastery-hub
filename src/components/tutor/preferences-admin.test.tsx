@@ -3,8 +3,9 @@ import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { PreferencesPage } from './preferences';
 import { defaultPreferences } from '@/lib/learning-preferences';
 
+const preferenceActions = vi.hoisted(() => ({ save: vi.fn() }));
 const access = vi.hoisted(() => ({ unlocked: false, unlock: vi.fn(), lock: vi.fn() }));
-vi.mock('./workspace', () => ({ useWorkspace: () => ({ preferences: defaultPreferences, setPreferences: vi.fn(), theme: 'dark', setTheme: vi.fn() }) }));
+vi.mock('./workspace', () => ({ useWorkspace: () => ({ preferences: defaultPreferences, setPreferences: preferenceActions.save, theme: 'dark', setTheme: vi.fn() }) }));
 vi.mock('@/lib/admin-access', () => ({ useAdminAccess: () => access.unlocked, unlockAdmin: access.unlock, lockAdmin: access.lock }));
 vi.mock('@/lib/audio', () => ({ setTtsEngine: vi.fn(), audioMessage: vi.fn(), playPronunciation: vi.fn() }));
 vi.mock('./handwriting-try-pad', () => ({ HandwritingTryPad: () => null }));
@@ -48,5 +49,17 @@ describe('Admin access mockup interactions', () => {
   expect(screen.queryByRole('button', { name: /^Unlock$/ })).not.toBeInTheDocument();
   fireEvent.click(screen.getByRole('button', { name: /^Lock$/ }));
   expect(access.lock).toHaveBeenCalledOnce();
+ });
+});
+// The Preferences switch writes the same global value all hint surfaces read.
+describe('Global Glyph quick cards preference', () => {
+ afterEach(cleanup);
+ it('defaults on and saves an explicit global off choice without changing other preferences', () => {
+  preferenceActions.save.mockClear();
+  render(<PreferencesPage/>);
+  const toggle = screen.getByRole('switch', { name: 'Glyph quick cards' });
+  expect(toggle).toBeChecked();
+  fireEvent.click(toggle);
+  expect(preferenceActions.save).toHaveBeenCalledExactlyOnceWith({ ...defaultPreferences, gridHints: false });
  });
 });
