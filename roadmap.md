@@ -35,3 +35,6 @@
 - [x] Match Filters and View switch labels to the shared control font size; verified wide and narrow panels.
 
 - [x] Move Glyph quick cards out of View into Preferences; keep default on and verify the global choice survives View Apply/Reset.
+
+- [x] Add and verify immediate R/S filter shortcuts outside search typing; preserve manual draft behavior.
+- [x] Add click-open keyboard help in Filters for the R/S shortcuts.

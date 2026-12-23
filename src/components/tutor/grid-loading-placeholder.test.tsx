@@ -11,6 +11,7 @@ import type { Word } from '@/lib/mandarin';
 class NoopObserver {
   observe() {} unobserve() {} disconnect() {}
 }
+HTMLElement.prototype.scrollIntoView = vi.fn();
 globalThis.ResizeObserver = NoopObserver as unknown as typeof ResizeObserver;
 globalThis.IntersectionObserver = NoopObserver as unknown as typeof IntersectionObserver;
 
@@ -79,6 +80,67 @@ describe('Secondary entries filter draft', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Clear filters' }));
     await waitFor(() => expect(localStorage.getItem(SECONDARY_RESULTS_KEY)).toBe('0'));
     await waitFor(() => expect(cards()).toBe(before));
+  });
+});
+
+describe('Immediate glyph filter shortcuts', () => {
+  it('opens contextual R/S help from the Filters keyboard icon', () => {
+    render(<TooltipProvider><CharactersPage search={{}} onSearch={() => {}}/></TooltipProvider>);
+    fireEvent.click(screen.getByRole('button', { name: 'Filters' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Filter keyboard shortcuts' }));
+    expect(screen.getByText('Toggle Show radicals')).toBeInTheDocument();
+    expect(screen.getByText('Toggle Secondary entries')).toBeInTheDocument();
+    expect(screen.getByText(/Changes apply immediately/)).toBeInTheDocument();
+  });
+
+  it('R toggles the applied radical filter and preserves search and other filters', () => {
+    const change = vi.fn();
+    const search = { q: 'shi4', py: 'pinyin' as const, strokes: '5', page: 2 };
+    const { rerender } = render(<TooltipProvider><CharactersPage search={search} onSearch={change}/></TooltipProvider>);
+    fireEvent.keyDown(window, { key: 'r' });
+    expect(change).toHaveBeenLastCalledWith(expect.objectContaining({ q: 'shi4', py: 'pinyin', strokes: '5', hideRadicals: '1' }), false);
+    const applied = change.mock.calls[0]?.[0];
+    rerender(<TooltipProvider><CharactersPage search={applied} onSearch={change}/></TooltipProvider>);
+    fireEvent.keyDown(window, { key: 'r' });
+    expect(change).toHaveBeenLastCalledWith(expect.not.objectContaining({ hideRadicals: '1' }), false);
+  });
+
+  it('S immediately toggles the remembered secondary-entry choice both ways', () => {
+    const change = vi.fn();
+    render(<TooltipProvider><CharactersPage search={{ q: 'shi4', py: 'pinyin' }} onSearch={change}/></TooltipProvider>);
+    fireEvent.keyDown(window, { key: 's' });
+    expect(localStorage.getItem(SECONDARY_RESULTS_KEY)).toBe('1');
+    expect(change).toHaveBeenLastCalledWith(expect.objectContaining({ q: 'shi4', py: 'pinyin' }), false);
+    fireEvent.keyDown(window, { key: 's' });
+    expect(localStorage.getItem(SECONDARY_RESULTS_KEY)).toBe('0');
+  });
+
+  it.each(['input', 'textarea', 'editor'])('does not apply either shortcut while %s is focused', kind => {
+    const change = vi.fn();
+    render(<TooltipProvider><CharactersPage search={{}} onSearch={change}/></TooltipProvider>);
+    const editor = document.createElement(kind === 'editor' ? 'div' : kind);
+    if (kind === 'editor') { editor.contentEditable = 'true'; editor.setAttribute('contenteditable', 'true'); editor.tabIndex = 0; }
+    document.body.append(editor);
+    editor.focus();
+    for (const key of ['r', 's']) fireEvent.keyDown(window, { key });
+    expect(change).not.toHaveBeenCalled();
+    expect(localStorage.getItem(SECONDARY_RESULTS_KEY)).toBeNull();
+    editor.remove();
+  });
+
+  it('leaves modified, repeating and open-dialog keys alone', () => {
+    const change = vi.fn();
+    render(<TooltipProvider><CharactersPage search={{}} onSearch={change}/></TooltipProvider>);
+    for (const key of ['r', 's']) {
+      for (const modifier of ['ctrlKey', 'altKey', 'metaKey', 'shiftKey', 'repeat', 'isComposing']) fireEvent.keyDown(window, { key, [modifier]: true });
+    }
+    const dialog = document.createElement('div');
+    dialog.setAttribute('role', 'dialog');
+    document.body.append(dialog);
+    for (const key of ['r', 's']) fireEvent.keyDown(window, { key });
+    dialog.remove();
+    expect(change).not.toHaveBeenCalled();
+    expect(localStorage.getItem(SECONDARY_RESULTS_KEY)).toBeNull();
   });
 });
 

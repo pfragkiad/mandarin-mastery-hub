@@ -1,6 +1,6 @@
 import { MnemonicHintFact } from './glyph-notes';
 import { GridPairMarker } from './verified-pair-badge';
-import { HintPill } from './click-hint';
+import { ClickHint, HintPill } from './click-hint';
 import { AudioPlaybackIcon } from './audio-playback-icon';
 import { AudioControlGroup } from './audio-control-group';
 import { StrokePractice } from './stroke-practice';
@@ -35,7 +35,7 @@ import { useLibraryDensity } from './use-library-density';
 import { useFooterFitColumns } from './use-footer-fit-columns';
 import { useKeyboardPaging } from '@/lib/keyboard-paging';
 import { Link } from '@tanstack/react-router';
-import { Search, GitBranch, Puzzle } from 'lucide-react';
+import { Search, GitBranch, Puzzle, Keyboard } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Switch } from '@/components/ui/switch';
 import { babelStoneId, parseBabelStoneId, parseUnicodeGraphicalId, unicodeCodePointLabel, unicodeGraphicalId } from '@/lib/babelstone-components';
@@ -770,6 +770,19 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
 
 const MemoCatalogTile = memo(CatalogTile, (a, b) => a.entry === b.entry && a.kind === b.kind && a.selected === b.selected && a.onSelect === b.onSelect && a.revealed === b.revealed && a.pinyinRevealed === b.pinyinRevealed && a.onDetails === b.onDetails && a.rankSource === b.rankSource && a.rowList === b.rowList);
 
+/** Contextual filter help uses the same click-open keyboard icon as View. */
+function GlyphFilterShortcutHint({ kind }: { kind: LibraryKind }) {
+  if (kind !== 'Characters' && kind !== 'Components') return null;
+  return <ClickHint side="bottom" className="tile-tooltip w-80" content={<>
+    <p className="mb-2 flex items-center gap-2 text-sm font-semibold"><Keyboard className="size-4 text-muted-foreground" aria-hidden="true"/>Filter shortcuts</p>
+    <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 text-xs">
+      <dt className="font-mono text-muted-foreground">R</dt><dd>Toggle Show radicals</dd>
+      {kind === 'Characters' && <><dt className="font-mono text-muted-foreground">S</dt><dd>Toggle Secondary entries</dd></>}
+    </dl>
+    <p className="mt-2 border-t border-border pt-2 text-xs text-muted-foreground">Changes apply immediately. Shortcuts pause while you type or a detail or hint card is open.</p>
+  </>}><Button asChild variant="ghost" size="icon" className="size-6" aria-label="Filter keyboard shortcuts"><span><Keyboard className="size-4" aria-hidden="true"/></span></Button></ClickHint>;
+}
+
 export type CharactersSearch = { /** Exact secondary reading selected from the filtered cards; scoped to the open record. */ matchReading?: string | undefined; exampleFreq?: RankSource | undefined; exampleWordFreq?: 'subtlex' | 'chipola' | undefined; exampleList?: string | undefined; /** Kind switch: the open card viewed as another entry of the same character (record-kind-switch.tsx). */ as?: string | undefined; /** Unified record card: 'practice' shows the writing face; `mode` is its Trace/Recall tab. */ card?: 'practice' | 'decomposition' | 'etymology' | undefined; mode?: 'recall' | undefined; examples?: ExampleTabSearch | undefined; sort?: Sort | undefined; seed?: number | undefined; character?: string; tab?: LibraryKind; view?: 'graphical' | undefined; unicode?: '1' | undefined; q?: string; strokes?: string; usage?: string | undefined; page?: number; /** Exact grid record to reveal without opening a detail card. */ show?: string; id?: string; status?: 'saved' | undefined; /** Collection filter: comma-separated bookmark collection IDs (legacy `status=saved` means Default). */ col?: string | undefined; py?: 'pinyin' | 'exact' | undefined; variant?: string | undefined; /** '1' widens the rank group to rank 1..group end ("include lower ranks"). */ usageUpTo?: '1' | undefined; /** '1' widens the stroke count to 1..count ("include fewer strokes"). */ strokesUpTo?: '1' | undefined; /** '1' hides cards whose glyph is a Kangxi radical (Characters and Components tabs). */ hideRadicals?: '1' | undefined; /** Characters tab: the Rank filter's own frequency source (absent = follows `freq`). It only decides which cards pass the filter. */ rank?: 'written' | 'subtlex' | 'chipola' | undefined; /** Characters tab: frequency source of the Frequency order and the cards' rank label (absent = Preferences default). */ freq?: 'written' | 'subtlex' | 'chipola' | undefined };
 
 /** All library state lives in the URL so browser back/forward restores tab, filters, page and selection. */
@@ -832,6 +845,27 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   const rankSource: RankSource = kind === 'Characters' ? search.freq ?? defaultRankSource : 'written';
   const filterRankSource: RankSource = kind === 'Characters' ? search.rank ?? rankSource : 'written';
   const set = (patch: CharactersSearch, replace = false) => onSearch(clean({ ...base, ...patch }), replace);
+  // Direct filter shortcuts apply only their own choice, never pending search/form
+  // drafts. Editors and open cards keep their keys; held keys do not flip repeatedly.
+  useEffect(() => {
+    const onKey = (event: KeyboardEvent) => {
+      if (event.defaultPrevented || event.repeat || event.isComposing || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey || selectedId) return;
+      if (event.key !== 'r' && event.key !== 's') return;
+      const editing = 'input, textarea, select, [contenteditable]:not([contenteditable="false"]), [role="textbox"], [role="searchbox"], [role="combobox"]';
+      if ([event.target, document.activeElement].some(target => target instanceof Element && target.closest(editing))) return;
+      if (Array.from(document.querySelectorAll('[role="dialog"], [role="alertdialog"], [role="tooltip"], .lesson-hint-card')).some(card => !card.closest('[hidden], [aria-hidden="true"], [data-state="closed"]') && !(card.classList.contains('library-control-sheet') && (card.getAttribute('aria-label') === 'Filters' || card.querySelector('h2')?.textContent?.startsWith('Filters'))))) return;
+      if (event.key === 'r' && (kind === 'Characters' || kind === 'Components')) {
+        event.preventDefault();
+        set({ hideRadicals: hideRadicals ? undefined : '1', page: 1, id: '', variant: undefined });
+      } else if (event.key === 's' && kind === 'Characters') {
+        event.preventDefault();
+        setHideSecondary(!hideSecondary);
+        set({ page: 1, id: '', variant: undefined });
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [kind, hideRadicals, hideSecondary, selectedId, set, setHideSecondary]);
   const babelStone = useBabelStoneItems(catalogVersion, preferences.includeTraditional);
   const graphicalPool = useMemo<GraphicalItem[]>(() => (
     sortGraphicalItems(showUnicode ? [...babelStone.items, ...babelStone.unicodeItems] : babelStone.items)
@@ -1150,7 +1184,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
             <CatalogPagination {...graphicalPaginationProps}/>
           </section></div>
         </> : <>
-        <DraftFilterForm historyScope={k} showCount={false} searchKey="q" searchModeKey="py" grouped applied={appliedFilters} active={activeFilters} count={filtered.length} resetLabel="Reset" onApply={({ hideSecondary: nextHideSecondary, ...draft }) => { setHideSecondary(nextHideSecondary); set({ ...draft, status: undefined, page: 1, id: '', variant: undefined }); }} onClear={() => { clearFilters(); return { q: query, strokes: '', usage: undefined, py: search.py, usageUpTo: undefined, strokesUpTo: undefined, hideRadicals: undefined, hideSecondary: kind === 'Characters' ? false : hideSecondary, rank: appliedFilters.rank, col: undefined }; }} chips={[...(savedOnly ? [{ label: `Collection: ${collectionFilterLabel(collectionChoices, collectionIds)}`, clear: { col: undefined } }] : []), ...(appliedFilters.usage ? [{ label: (() => { const custom = parseRankRange(appliedFilters.usage); if (custom) return `Rank ${rankRangeLabel(custom)}`; return usageUpTo ? `Rank 1–${(usageGroups(kind).find(group => group.value === appliedFilters.usage)?.max ?? 0).toLocaleString('en-US')}` : usageGroups(kind).find(group => group.value === appliedFilters.usage)?.label ?? appliedFilters.usage; })(), clear: { usage: undefined, usageUpTo: undefined } }] : []), ...(appliedFilters.strokes ? [{ label: formatStrokeRangeLabel(appliedFilters.strokes, strokesUpTo), clear: { strokes: '', strokesUpTo: undefined } }] : []), ...(hideRadicals ? [{ label: 'Radicals hidden', clear: { hideRadicals: undefined } }] : [])]} filterFields={({ draft, patch }) => { const draftRankSource: RankSource = k === 'Characters' ? draft.rank ?? rankSource : 'written'; return <>
+        <DraftFilterForm headingActions={<GlyphFilterShortcutHint kind={k}/>} historyScope={k} showCount={false} searchKey="q" searchModeKey="py" grouped applied={appliedFilters} active={activeFilters} count={filtered.length} resetLabel="Reset" onApply={({ hideSecondary: nextHideSecondary, ...draft }) => { setHideSecondary(nextHideSecondary); set({ ...draft, status: undefined, page: 1, id: '', variant: undefined }); }} onClear={() => { clearFilters(); return { q: query, strokes: '', usage: undefined, py: search.py, usageUpTo: undefined, strokesUpTo: undefined, hideRadicals: undefined, hideSecondary: kind === 'Characters' ? false : hideSecondary, rank: appliedFilters.rank, col: undefined }; }} chips={[...(savedOnly ? [{ label: `Collection: ${collectionFilterLabel(collectionChoices, collectionIds)}`, clear: { col: undefined } }] : []), ...(appliedFilters.usage ? [{ label: (() => { const custom = parseRankRange(appliedFilters.usage); if (custom) return `Rank ${rankRangeLabel(custom)}`; return usageUpTo ? `Rank 1–${(usageGroups(kind).find(group => group.value === appliedFilters.usage)?.max ?? 0).toLocaleString('en-US')}` : usageGroups(kind).find(group => group.value === appliedFilters.usage)?.label ?? appliedFilters.usage; })(), clear: { usage: undefined, usageUpTo: undefined } }] : []), ...(appliedFilters.strokes ? [{ label: formatStrokeRangeLabel(appliedFilters.strokes, strokesUpTo), clear: { strokes: '', strokesUpTo: undefined } }] : []), ...(hideRadicals ? [{ label: 'Radicals hidden', clear: { hideRadicals: undefined } }] : [])]} filterFields={({ draft, patch }) => { const draftRankSource: RankSource = k === 'Characters' ? draft.rank ?? rankSource : 'written'; return <>
           <CollectionFilter collections={collectionChoices} value={parseCollectionIds(draft.col)} onChange={ids => patch({ col: ids.join(',') || undefined })}/>
           {hasUsage && <span className="filter-field-row"><FrequencyRangeControl labelled={false} source={k === 'Characters' ? { value: draftRankSource, defaultValue: rankSource, onChange: next => patch({ rank: next === rankSource ? undefined : next }) } : undefined} value={parseGameUsageFilter(kind, draft.usage) ?? ''} upTo={draft.usageUpTo === '1'} groups={(draftRankSource === filterRankSource ? rankGroups : usageGroups(kind)).map(group => ({ ...group, label: group.value === 'unranked' && compatibleFilters && draftRankSource === filterRankSource ? `Unranked · ${availableOptions.unrankedCount.toLocaleString('en-US')}` : usageGroupLabel(group, kind, preferences.includeTraditional, draftRankSource) }))} maxRank={draftRankSource === filterRankSource ? maxRank : usageRankMaximum(kind, preferences.includeTraditional, draftRankSource)} onChange={(nextUsage, upTo) => patch({ usage: nextUsage || undefined, usageUpTo: upTo ? '1' : undefined })}/></span>}
           {k !== 'Strokes' && <span className="filter-field-row"><StrokeRangeControl labelled={false} value={draft.strokes ?? ''} strokesUpTo={draft.strokesUpTo === '1'} minStrokes={strokeBounds.min} maxStrokes={strokeBounds.max} onChange={strokes => patch({ strokes, strokesUpTo: undefined })}/></span>}
