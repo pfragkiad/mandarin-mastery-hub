@@ -10,7 +10,7 @@
 
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
-import { HintGlyphs, LessonHintsProvider } from './lesson-hints';
+import { HintGlyphs, LessonHintsProvider, hintViewportCorrection } from './lesson-hints';
 import { hydrateCatalog } from '@/lib/catalog-store';
 import { readCatalog } from '@/test/catalog-fixture';
 import { detailTrail } from '@/lib/detail-trail';
@@ -46,6 +46,19 @@ vi.mock('./use-pronunciation-availability', () => ({ usePronunciationAvailabilit
 
 hydrateCatalog(readCatalog());
 hydrateUsageOrder(usage as UsageOrderFile);
+
+describe('quick hint viewport placement', () => {
+  it('ignores the initial offscreen placeholder and adds no offset beside a wide-screen anchor', () => {
+    expect(hintViewportCorrection(-870, 435, 1503, 'translate(0, -200%)')).toBe(0);
+    expect(hintViewportCorrection(300, 435, 1503, 'translate(1059px, 300px)')).toBe(0);
+  });
+  it('recomputes only the required edge correction when height or placement changes', () => {
+    expect(hintViewportCorrection(-100, 435, 1503, 'translate(1059px, -100px)')).toBe(124);
+    expect(hintViewportCorrection(1200, 435, 1503, 'translate(1059px, 1200px)')).toBe(-156);
+    expect(hintViewportCorrection(300, 435, 1503, 'translate(1059px, 300px)')).toBe(0);
+    expect(hintViewportCorrection(24, 1455, 1503, 'translate(1059px, 24px)')).toBe(0);
+  });
+});
 
 function openPopupFor(hanzi: string, text = '今天') {
   render(<LessonHintsProvider enabled backLabel="Lesson"><HintGlyphs text={text}/></LessonHintsProvider>);

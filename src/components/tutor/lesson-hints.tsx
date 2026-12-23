@@ -81,6 +81,14 @@ const HAN_CHAR = /^\p{Script=Han}$/u;
 // nested/sibling LessonHintsProviders (detail heading + In a word) coexist.
 let activeHintClose: (() => void) | null = null;
 
+/** Clamp the positioner's layout box, never its initial offscreen placeholder or
+ * the content's entrance animation/drag translate. Recompute rather than accumulate. */
+export function hintViewportCorrection(top: number, height: number, viewportHeight: number, transform: string): number {
+  if (height === 0 || transform.includes('%')) return 0;
+  const margin = 24;
+  return Math.max(margin, Math.min(top, viewportHeight - margin - height)) - top;
+}
+
 /** Each opening starts compact. Shared display-only resizing keeps the exact
  * hint body mounted and lets Radix reposition it within the available screen. */
 function ResizableHintContent({ children, anchor, ...props }: ComponentPropsWithoutRef<typeof PopoverContent> & { anchor: HTMLElement }) {
@@ -110,11 +118,11 @@ function ResizableHintContent({ children, anchor, ...props }: ComponentPropsWith
     if (!sheetNode) return;
     const adjust = () => {
       if (moving.current) return;
-      const rect = sheetNode.getBoundingClientRect();
-      const margin = 24;
-      if (rect.height === 0) return;
-      if (rect.top < margin - 0.5) setClampY(prev => prev + Math.ceil(margin - rect.top));
-      else if (rect.bottom > window.innerHeight - margin + 0.5) setClampY(prev => prev - Math.ceil(rect.bottom - (window.innerHeight - margin)));
+      const wrapper = sheetNode.parentElement;
+      if (!wrapper) return;
+      // Radix first parks its wrapper at translate(0, -200%). Measuring the animated
+      // content there used to leave a huge correction after the real placement arrived.
+      setClampY(hintViewportCorrection(wrapper.getBoundingClientRect().top, sheetNode.offsetHeight, window.innerHeight, wrapper.style.transform));
     };
     const frame = requestAnimationFrame(adjust);
     const ro = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(adjust);
@@ -122,7 +130,8 @@ function ResizableHintContent({ children, anchor, ...props }: ComponentPropsWith
     const wrapper = sheetNode.parentElement;
     const mo = wrapper && typeof MutationObserver !== 'undefined' ? new MutationObserver(adjust) : null;
     if (wrapper && mo) mo.observe(wrapper, { attributes: true, attributeFilter: ['style'] });
-    return () => { cancelAnimationFrame(frame); ro?.disconnect(); mo?.disconnect(); };
+    window.addEventListener('resize', adjust);
+    return () => { cancelAnimationFrame(frame); ro?.disconnect(); mo?.disconnect(); window.removeEventListener('resize', adjust); };
   }, [sheetNode, anchor]);
   const startDrag = (event: React.PointerEvent<HTMLDivElement>) => {
     if (event.button !== 0 || !sheetRef.current) return;
