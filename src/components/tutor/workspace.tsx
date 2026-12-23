@@ -16,7 +16,7 @@ export type BookmarkRangeSelection = { scope: object; order: readonly string[]; 
 type Workspace = { bookmarkLastRange: (id: string, selection: BookmarkRangeSelection | null) => void; bookmarkCard: (id: string, collectionId: string, selection: BookmarkRangeSelection | null) => void; items: Word[]; addWord: (word: Word) => void; /** The Default collection's record IDs: what every "saved" filter and count means. */ saved: string[]; /** Adds or removes a record in one collection (Default when none is named). */ toggleSaved: (id: string, collectionId?: string) => void; /** Every bookmark collection, Default first; remembered in this browser. */ bookmarkCollections: BookmarkCollection[]; collectionActions: CollectionActions; preferences: Preferences; setPreferences: (value: Preferences) => void; theme: 'light' | 'dark'; setTheme: (value: 'light' | 'dark') => void; catalogVersion: number; vocabularyVersion: number; wordFrequencyVersion: number; vocabularyReady: boolean; sentencePhrasesReady: boolean; vocabularySummary: VocabularySummary | null; ensureVocabulary: (levels?: readonly string[]) => void; ensureSentencePhrases: () => void; ensureWordFrequency: () => void; vocabularySearchWords: Word[] | null; ensureVocabularySearch: () => void };
 /** Independently subscribed, session-only reveals survive route unmounts without
  * rerendering the entire workspace or persisting record IDs in browser storage. */
-const CardRevealsContext = stableContext<{ revealed: ReadonlySet<string>; setRevealed: Dispatch<SetStateAction<ReadonlySet<string>>> } | null>('workspace.cardReveals', null);
+const CardRevealsContext = stableContext<{ stages: ReadonlyMap<string, 1 | 2>; setStages: Dispatch<SetStateAction<ReadonlyMap<string, 1 | 2>>> } | null>('workspace.cardReveals', null);
 export function useSessionCardReveals() { return useContext(CardRevealsContext); }
 // Shared session records, browser-remembered bookmark collections and display preferences live here;
 // page selections and applied filters belong to route search, not this context.
@@ -99,7 +99,7 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
     duplicate: (id, name) => { const newId = crypto.randomUUID(); updateCollections(duplicateCollection(collectionsRef.current, id, newId, name)); return newId; },
     merge: (sourceIds, target) => { const result = mergeCollections(collectionsRef.current, sourceIds, target, crypto.randomUUID()); updateCollections(result.collections); return { id: result.id, added: result.added }; },
   }), [updateCollections]);
-  const [revealed, setRevealed] = useState<ReadonlySet<string>>(() => new Set());
+  const [stages, setStages] = useState<ReadonlyMap<string, 1 | 2>>(() => new Map());
   const [preferences, setPreferences] = useState<Preferences>(defaultPreferences);
   const adminAccess = useAdminAccess();
   // All cards, hints, games and detail views receive the same effective preference.
@@ -160,7 +160,7 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
     const prev = revealResetRef.current;
     const mode = preferences.cardReveal;
     const remember = Boolean(preferences.rememberCardReveals);
-    if (prev.mode !== mode || (prev.remember && !remember)) setRevealed(set => set.size ? new Set() : set);
+    if (prev.mode !== mode || (prev.remember && !remember)) setStages(map => map.size ? new Map() : map);
     revealResetRef.current = { mode, remember };
   }, [preferences.cardReveal, preferences.rememberCardReveals]);
   const vocabularyReady = isVocabularyLoaded();
@@ -173,7 +173,7 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
   // object here would rerender every card, tile and menu that reads the workspace.
   const value = useMemo<Workspace>(() => ({ items: visibleItems, addWord, saved, toggleSaved, bookmarkCard, bookmarkLastRange, bookmarkCollections, collectionActions, preferences: effectivePreferences, setPreferences, theme, setTheme, catalogVersion, vocabularyVersion, wordFrequencyVersion, vocabularyReady, sentencePhrasesReady, vocabularySummary, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency, vocabularySearchWords, ensureVocabularySearch }),
     [visibleItems, addWord, saved, toggleSaved, bookmarkCard, bookmarkLastRange, bookmarkCollections, collectionActions, effectivePreferences, theme, catalogVersion, vocabularyVersion, wordFrequencyVersion, vocabularyReady, sentencePhrasesReady, vocabularySummary, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency, vocabularySearchWords, ensureVocabularySearch]);
-  const reveals = useMemo(() => ({ revealed, setRevealed }), [revealed]);
+  const reveals = useMemo(() => ({ stages, setStages }), [stages]);
   return <WorkspaceContext.Provider value={value}><CardRevealsContext.Provider value={reveals}><DrawingSessionProvider><FlashcardSessionProvider>{children}</FlashcardSessionProvider></DrawingSessionProvider></CardRevealsContext.Provider></WorkspaceContext.Provider>;
 }
 export function useWorkspace() { const value = useContext(WorkspaceContext); if (!value) throw new Error('WorkspaceProvider is required'); return value; }

@@ -309,7 +309,7 @@ export function wordTileFit(hanzi: string): { lines: 1 | 2; style: CSSProperties
 // with the caller's own row (section link + shuffle); body and footer stay the exact grid card.
 // `hideInternetSearch` (Start's random tone-pair card) drops the external example-search link
 // from the footer while leaving every other card action, including the preference, untouched.
-export function WordCard({ word, rowList = false, list = false, initiallyOpen = false, open: controlledOpen, onOpenChange, revealed = false, hidePractice = false, hideInternetSearch = false, onDetails, header, rankSource }: { word: Word; rowList?: boolean; list?: boolean; initiallyOpen?: boolean; open?: boolean; onOpenChange?: (open: boolean) => void; revealed?: boolean; hidePractice?: boolean; hideInternetSearch?: boolean; onDetails?: () => void; header?: ReactNode; /** Words grid: the source whose rank the card shows. */ rankSource?: WordRankSource | undefined }) {
+export function WordCard({ word, rowList = false, list = false, initiallyOpen = false, open: controlledOpen, onOpenChange, revealed = false, pinyinRevealed = false, hidePractice = false, hideInternetSearch = false, onDetails, header, rankSource }: { word: Word; rowList?: boolean; list?: boolean; initiallyOpen?: boolean; open?: boolean; onOpenChange?: (open: boolean) => void; revealed?: boolean; pinyinRevealed?: boolean; hidePractice?: boolean; hideInternetSearch?: boolean; onDetails?: () => void; header?: ReactNode; /** Words grid: the source whose rank the card shows. */ rankSource?: WordRankSource | undefined }) {
   const [internalOpen, setInternalOpen] = useState(initiallyOpen);
   const open = controlledOpen ?? internalOpen;
   const setOpen = onOpenChange ?? setInternalOpen;
@@ -419,7 +419,7 @@ export function WordCard({ word, rowList = false, list = false, initiallyOpen = 
           {!hideInternetSearch && !isPhrase && preferences.cardExamplesLinks === true && <DetailWebAction hanzi={word.hanzi} internetSearch={externalExampleSources(word.hanzi)[0]}/>}
         </>}
       />;
-  return <><article data-entry-id={word.id} className={`word-card ${rowList ? `record-row-card small-grid-content${rowOpen ? ' is-row-expanded' : ''}` : ''} ${hasSideRail ? 'has-side-rail' : ''} ${wordStyleTop ? 'headword-card' : ''} ${comfortableWord ? 'comfortable-word-card' : ''} ${list ? 'word-list-item' : ''} ${ink ? `${ink} card-ink` : ''} ${open ? 'is-selected' : ''} ${revealed ? 'is-revealed' : ''}`}>
+  return <><article data-entry-id={word.id} className={`word-card ${rowList ? `record-row-card small-grid-content${rowOpen ? ' is-row-expanded' : ''}` : ''} ${hasSideRail ? 'has-side-rail' : ''} ${wordStyleTop ? 'headword-card' : ''} ${comfortableWord ? 'comfortable-word-card' : ''} ${list ? 'word-list-item' : ''} ${ink ? `${ink} card-ink` : ''} ${open ? 'is-selected' : ''} ${revealed ? 'is-revealed' : pinyinRevealed ? 'is-pinyin-revealed' : ''}`}>
     {/* Word cards: the top row shows the HSK/identity pills on the left;
         lesson/sentence indicators sit in the right side rail above the bookmark. */}
     <RecordRowHeading enabled={rowList} header={cardHeader} tools={rowList && hasSideRail ? rowTools : null}/>

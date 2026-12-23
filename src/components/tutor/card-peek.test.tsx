@@ -7,11 +7,29 @@ import { render } from '@testing-library/react';
 vi.mock('@/lib/catalog-store', () => ({ loadCatalog: async () => {}, catalog: { version: 1 } }));
 
 describe('useCardPeek', () => {
-  it('combined hiding supports independent card reveals', () => {
-    const { result } = renderHook(() => useCardPeek('pinyin-meaning', 'p1'));
-    act(() => result.current.reveal('Characters:好'));
-    expect(result.current.hiding).toBe(true);
-    expect([...result.current.revealed]).toEqual(['Characters:好']);
+  it.each(['hanzi-pinyin', 'pinyin-meaning'] as const)('%s cycles pinyin, all, hidden independently per card', mode => {
+    const { result } = renderHook(() => useCardPeek(mode, 'p1'));
+    act(() => result.current.reveal('a'));
+    expect([...result.current.pinyinRevealed]).toEqual(['a']);
+    expect(result.current.revealed.size).toBe(0);
+    act(() => result.current.reveal('b'));
+    act(() => result.current.reveal('a'));
+    expect([...result.current.revealed]).toEqual(['a']);
+    expect([...result.current.pinyinRevealed]).toEqual(['b']);
+    act(() => result.current.reveal('a'));
+    expect(result.current.revealed.size).toBe(0);
+    expect([...result.current.pinyinRevealed]).toEqual(['b']);
+  });
+  it('remembering retains the pinyin-only stage across browsing and return reveals all', () => {
+    let peek: ReturnType<typeof useCardPeek> | undefined;
+    function Probe({ page }: { page: string }) { peek = useCardPeek('hanzi-pinyin', page, true); return null; }
+    const { rerender } = render(<WorkspaceProvider><Probe page="p1"/></WorkspaceProvider>);
+    act(() => peek?.reveal('a'));
+    rerender(<WorkspaceProvider><Probe page="p2"/></WorkspaceProvider>);
+    expect(peek?.pinyinRevealed.has('a')).toBe(true);
+    act(() => peek?.ensureRevealed('a'));
+    expect(peek?.revealed.has('a')).toBe(true);
+    expect(peek?.pinyinRevealed.has('a')).toBe(false);
   });
   it('remembered reveals survive page changes and library unmounts, until toggled off', () => {
     let peek: ReturnType<typeof useCardPeek> | undefined;

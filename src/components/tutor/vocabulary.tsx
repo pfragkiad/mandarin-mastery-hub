@@ -193,7 +193,7 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
       void sortLoading.run('', () => onFiltersChange?.({ freq: source === defaultWordSource ? undefined : source, ...(appliedWordRank && !rank ? { rank: wordRankSource } : {}), ...(alsoSort ? { sort: 'rank' as const, seed: undefined } : {}) }));
     } } } : {}),
   };
-  // Hide modes: a click toggles the card's peek (reveal, then click again to hide); reset on tab/page/filter change.
+  // Shared hide-mode cycle, with pinyin first in modes 2/4; reset on tab/page/filter change.
   const peek = useCardPeek(preferences.cardReveal, `${kind}|${paged.current}|${filtered.length}|${status}|${JSON.stringify(appliedFilters)}|${wordSort}|${seed}|${wordRankSource}`, preferences.rememberCardReveals);
   // An absent selection is an empty string, not undefined; block paging only
   // while the same conditions below actually render the floating reference.
@@ -287,7 +287,7 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
       : filtered.length ? <>
       <StickyPagination key={`sticky-${kind}`} label={`Page ${paged.current} / ${paged.pages}`} current={paged.current} pages={paged.pages} onPageChange={onPageChange ?? (() => undefined)} watchRef={topPaginationRef}/>
       <CatalogPagination top innerRef={topPaginationRef} {...paginationProps} mobileAction={wordSort === 'random' ? <ReshuffleButton onReshuffle={reshuffle}/> : undefined} />
-      <DetailLoading loading={sortLoading} variant="grid" gridClassName={`word-grid vocab-grid ${gridKindClass} list-view library-list-view${rowClass}`}><div data-bookmark-scope ref={gridFit} onClickCapture={capturePractice} className={`word-grid vocab-grid ${gridKindClass} list-view library-list-view${rowClass}`}>{paged.entries.map(w => <WordCard word={w} rowList={rowList} key={w.id} rankSource={kind === 'word' ? wordRankSource : undefined} initiallyOpen={w.id === initialWordId} revealed={peek.revealed.has(w.id)} {...(onWordOpen ? { open: w.id === selectedWord?.id, // Card clicks only peek in a Hide mode; the panel opens solely via the details button.
+      <DetailLoading loading={sortLoading} variant="grid" gridClassName={`word-grid vocab-grid ${gridKindClass} list-view library-list-view${rowClass}`}><div data-bookmark-scope ref={gridFit} onClickCapture={capturePractice} className={`word-grid vocab-grid ${gridKindClass} list-view library-list-view${rowClass}`}>{paged.entries.map(w => <WordCard word={w} rowList={rowList} key={w.id} rankSource={kind === 'word' ? wordRankSource : undefined} initiallyOpen={w.id === initialWordId} revealed={peek.revealed.has(w.id)} pinyinRevealed={peek.pinyinRevealed.has(w.id)} {...(onWordOpen ? { open: w.id === selectedWord?.id, // Card clicks only peek in a Hide mode; the panel opens solely via the details button.
         onOpenChange: next => { if (next) peek.reveal(w.id); else onWordOpen(null, paged.current); }, onDetails: () => void detailLoading.run(w.id, () => onWordOpen(w.id, paged.current)) } : {})}/>)}</div></DetailLoading>
       <CatalogPagination {...paginationProps} />
     </> : <div className="empty-state"><BookOpen size={32}/><h3>{status === 'Saved words' ? 'A place for your favorite words.' : `No ${label} found.`}</h3><p>{status === 'Saved words' ? 'Your bookmarked vocabulary will be right here.' : 'Try another meaning, Chinese character, or pinyin.'}</p><Button variant="outline" onClick={reset}>Clear filters</Button></div>}

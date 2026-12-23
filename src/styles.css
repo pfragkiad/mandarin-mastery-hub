@@ -2376,6 +2376,11 @@ html:root .detail-sheet-resize:focus-visible::before { outline: 2px solid var(--
    hidden (below), and a child set to visibility:visible would poke through its hidden
    parent, so the peeked-card unhide above must never reach the footer. */
 .word-card.is-revealed:not(.is-selected) { outline: 2px solid var(--reveal-ring); outline-offset: -2px; }
+/* First click in presets 2/4 reveals only pinyin and its independent audio controls.
+   Leave the Hanzi/translation filters in force until the second click. */
+:is(.reveal-hide-hanzi-pinyin, .reveal-hide-pinyin-meaning) .is-pinyin-revealed :is(.word-character .pinyin, .inline-reading-prefix) {
+  filter: none; pointer-events: auto; user-select: auto;
+}
 /* Card identity ink — one rule set for every inked card. The four identity classes
    (characters-page.tsx `cardInk`, word-card.tsx, writing-practice.tsx) set the ink token on
    whatever element carries them: purple traditional, gold sourced radicals, green Characters,
