@@ -1,3 +1,4 @@
+import { variantOnlyReadingMeaning } from '@/lib/glyph-presentation';
 import { Fragment, useLayoutEffect, useRef, type ReactNode } from 'react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import { samePinyinGroups } from '@/lib/reading-groups';
@@ -36,7 +37,7 @@ type DisplayReadingRow = {
 // Multiple exact reading entries may stay expanded independently.
 // Speakers stay outside the trigger so playback never changes expansion. No React state:
 // a DOM measurement publishes the widest pinyin + audio label so translations share one edge.
-export function ReadingMeanings({ items, sourceItems = [], speaker, className, translationPopup = false, reviewed, expandSingle = false, header, ownForms, primary, currentReading, currentMeaning }: { /** The card's own script forms (为 / 為). A "variant of 為 / 为" pointer naming only these is hidden: the form selector already shows them. */ ownForms?: readonly string[] | undefined; /** Optional first row sharing the popup list's columns (the Unihan character overview). */ header?: ReactNode; items: ReadingItem[]; sourceItems?: ReadingItem[] | undefined; speaker?: ((reading: string) => ReactNode) | undefined; className?: string | undefined; translationPopup?: boolean; reviewed?: Record<string, ReviewedTranslationReading> | undefined; /** Open the list when it holds one reading only (the meanings form). */ expandSingle?: boolean; /** Exact designated primary reading (catalog-store primaryReading); its row is marked. */ primary?: string | undefined; /** Secondary card reading that opened this form. */ currentReading?: string | undefined; currentMeaning?: MatchedMeaning | undefined }) {
+export function ReadingMeanings({ glyph, items, sourceItems = [], speaker, className, translationPopup = false, reviewed, expandSingle = false, header, ownForms, primary, currentReading, currentMeaning }: { glyph?: string | undefined; /** The card's own script forms (为 / 為). A "variant of 為 / 为" pointer naming only these is hidden: the form selector already shows them. */ ownForms?: readonly string[] | undefined; /** Optional first row sharing the popup list's columns (the Unihan character overview). */ header?: ReactNode; items: ReadingItem[]; sourceItems?: ReadingItem[] | undefined; speaker?: ((reading: string) => ReactNode) | undefined; className?: string | undefined; translationPopup?: boolean; reviewed?: Record<string, ReviewedTranslationReading> | undefined; /** Open the list when it holds one reading only (the meanings form). */ expandSingle?: boolean; /** Exact designated primary reading (catalog-store primaryReading); its row is marked. */ primary?: string | undefined; /** Secondary card reading that opened this form. */ currentReading?: string | undefined; currentMeaning?: MatchedMeaning | undefined }) {
   const ref = useRef<HTMLDivElement>(null);
   useLayoutEffect(() => {
     const element = ref.current;
@@ -162,8 +163,12 @@ export function ReadingMeanings({ items, sourceItems = [], speaker, className, t
             {labels?.filter(label => !isCantoneseUsage(label)).map(label => <Fragment key={label}><MeaningText text={`(${label})`} stackExamples/> </Fragment>)}
             {glosses.map(({ text, source, originalText }, index) => {
               const pointer = row.items[source]?.parts?.find(part => part.text === (originalText ?? text));
-              const shown = cantonese ? withoutCantoneseQualifier(text) : text;
-              return <Fragment key={index}>{index > 0 && '; '}{pointer ? <PointedParts parts={[{ ...pointer, text: shown }]} stackExamples/> : <MeaningText text={shown} stackExamples/>}</Fragment>;
+              // Only reference-only reading rows gain a target gloss; mixed lexical senses
+              // and exact reviewed source partitions remain unchanged.
+              const variantOnly = row.senses.every(sense => sense.glosses.every(gloss => /^(?:[a-z]+\s+)?variant of\s+\p{Script=Han}/iu.test(gloss.text.trim())));
+              const base = cantonese ? withoutCantoneseQualifier(text) : text;
+              const shown = glyph && variantOnly ? variantOnlyReadingMeaning(glyph, base) : base;
+              return <Fragment key={index}>{index > 0 && '; '}{<>{pointer ? <PointedParts parts={[{ ...pointer, text: shown.startsWith(base) ? base : shown }]} stackExamples/> : <MeaningText text={shown.startsWith(base) ? base : shown} stackExamples/>}{shown !== base && shown.startsWith(base) && <span>{shown.slice(base.length)}</span>}</>}</Fragment>;
             })}
             {currentSense(row, item) && <> <span lang="en" className="word-hsk-id phrase-style-pill translation-qualifier current-meaning-pill">Current</span></>}
             {notes.map((note, index) => <Fragment key={index}> <MeaningText text={`(${note})`} qualifierPills stackExamples/></Fragment>)}

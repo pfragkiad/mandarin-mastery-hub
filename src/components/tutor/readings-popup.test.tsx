@@ -131,3 +131,14 @@ it('does not mark or expand a meaning absent from the exact settled reading', as
   expect(screen.queryByText('Current')).toBeNull();
   expect(screen.getByRole('button', { name: 'Translations for lìng' })).toHaveAttribute('data-state', 'closed');
 });
+
+it('shows parenthetical target meanings for variant-only readings without changing their source text', async () => {
+  const { hydrateCatalog } = await import('@/lib/catalog-store');
+  const { readCatalog } = await import('@/test/catalog-fixture');
+  hydrateCatalog(readCatalog());
+  render(<ReadingsPopup count={1} glyph="厶" items={[{ reading: 'sī', meaning: 'old variant of 私 (sī)' }, { reading: 'mǒu', meaning: 'old variant of 某 (mǒu)' }]} speaker={() => null}/>);
+  fireEvent.click(screen.getByRole('button', { name: 'All readings of 厶: +1 reading' }));
+  pending.resolve?.(null);
+  await waitFor(() => expect(screen.getByText('(private, personal; secret)')).toBeTruthy());
+  expect(screen.getByText('(certain thing or person)')).toBeTruthy();
+});

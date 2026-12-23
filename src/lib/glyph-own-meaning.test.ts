@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import { catalog, hydrateCatalog } from '@/lib/catalog-store';
 import { readCatalog } from '@/test/catalog-fixture';
 import { hydrateCharacterVariants } from '@/lib/character-variants';
-import { displayMeaning } from '@/lib/glyph-presentation';
+import { displayMeaning, referenceOnlyOverviewMeaning, variantOnlyReadingMeaning } from '@/lib/glyph-presentation';
 import { libraryEntries, radicalVariantFallback } from '@/lib/character-library';
 import { exactReadingLead, glyphLead, glyphMeaning } from '@/lib/vocabulary-meaning';
 
@@ -96,6 +96,32 @@ describe('radicals and components keep their own translation', () => {
   it('retains real meanings even when they describe usage', () => {
     expect(glyphMeaning('Components', '乜', 'miē', 'to squint; used in 乜斜')).toBe('to squint; used in 乜斜');
     expect(glyphMeaning('Components', '呢', 'ne', '(sentence-final particle) used in questions')).toBe('(sentence-final particle) used in questions');
+  });
+
+  it('厶 uses its own Unihan definition instead of a sole old-variant reference across shared card kinds', () => {
+    for (const kind of ['Characters', 'Components', 'Radicals'] as const) {
+      const record = entry(kind, '厶');
+      expect(glyphMeaning(kind, '厶', record.pinyin, record.meaning)).toBe('private, secret');
+      expect(glyphLead(kind, '厶', record.pinyin, record.meaning).lead).toBe('private, secret');
+    }
+    expect(exactReadingLead('厶', 'sī', '').lead).toBe('private, secret');
+    expect(catalog.readingMeanings['厶']?.readings['sī']).toBe('old variant of 私 (sī)');
+    expect(catalog.readingMeanings['厶']?.readings['mǒu']).toBe('old variant of 某 (mǒu)');
+  });
+
+  it('applies the reference-only rule generically, without erasing mixed meanings or missing-overview notes', () => {
+    expect(referenceOnlyOverviewMeaning('厶', 'variant of 私')).toBe('private, secret');
+    expect(referenceOnlyOverviewMeaning('厶', 'old variant of 私; variant of 某')).toBe('private, secret');
+    expect(referenceOnlyOverviewMeaning('厶', 'private; old variant of 私')).toBe('private; old variant of 私');
+    expect(referenceOnlyOverviewMeaning('not-a-record', 'old variant of 私')).toBe('old variant of 私');
+    expect(referenceOnlyOverviewMeaning('厶', 'variant of Kangxi radical 28')).toBe('variant of Kangxi radical 28');
+  });
+
+  it('readings retain variant references with the exact target’s primary meaning in parentheses', () => {
+    expect(variantOnlyReadingMeaning('厶', 'old variant of 私 (sī)')).toBe('old variant of 私 (sī) (private, personal; secret)');
+    expect(variantOnlyReadingMeaning('厶', 'old variant of 某 (mǒu)')).toBe('old variant of 某 (mǒu) (certain thing or person)');
+    expect(variantOnlyReadingMeaning('厶', 'old variant of 𰻞')).toBe('private, secret');
+    expect(variantOnlyReadingMeaning('厶', 'private; old variant of 私')).toBe('private; old variant of 私');
   });
 
   it('a component form with its own translation shows it; one without keeps its family\'s', () => {

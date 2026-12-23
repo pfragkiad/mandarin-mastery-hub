@@ -3,7 +3,7 @@ import { radicalIdentity, type RadicalLink } from './radical-identities';
 import { radicalForms } from './radical-strokes';
 import { componentFormMeaning, componentFormReference } from './component-form-references';
 import { characterMeaningNormalization } from './character-meaning-normalization';
-import { supplementaryReadingUsage } from './translation-senses';
+import { leadingSense, supplementaryReadingUsage } from './translation-senses';
 import { componentPresentationReview } from './component-presentation-review';
 import { scriptGroup } from './character-variants';
 
@@ -59,14 +59,31 @@ export function displayMeaning(meaning: string): string {
   return parts.length ? parts.join('; ') : meaning;
 }
 
-/** A compound-use reference alone is not a card translation. Use only the exact
+/** A compound-use or variant reference alone is not a card translation. Use only the exact
  * character's recorded Unihan overview; dictionary/readings source text stays intact.
- * Genuine meanings mixed with a reference are deliberately left unchanged. */
-export function usageOnlyOverviewMeaning(glyph: string, meaning: string): string {
+ * Genuine meanings mixed with a reference are deliberately left unchanged. No target
+ * meaning or pronunciation is inherited, and absent overviews keep the original note. */
+export function referenceOnlyOverviewMeaning(glyph: string, meaning: string): string {
   const parts = supplementaryReadingUsage(meaning).main.split(/;\s*/).map(part => part.trim()).filter(Boolean);
-  if (!parts.length || !parts.every(part => /^used in\s+\p{Script=Han}/iu.test(part))) return meaning;
+  if (!parts.length || !parts.every(part => /^(?:used in|(?:[a-z]+\s+)?variant of)\s+\p{Script=Han}/iu.test(part))) return meaning;
   const overview = catalog.readingMeanings[glyph]?.combined ?? catalog.characters.find(row => row[0] === glyph)?.[2];
   return overview?.trim() ? displayMeaning(overview) : meaning;
+}
+
+/** Readings retain their explicit variant relationship, adding the exact target's primary
+ * meaning when recorded. This is one display hop, never recursive inheritance or a data edit. */
+export function variantOnlyReadingMeaning(glyph: string, meaning: string): string {
+  const match = meaning.trim().match(/^(?:[a-z]+\s+)?variant of\s+(\p{Script=Han})(?:\s*\([^)]*\)|\[[^\]]*\])?$/iu);
+  if (!match?.[1]) return meaning;
+  const target = catalog.characters.find(row => row[0] === match[1]);
+  if (target) {
+    const own = displayMeaning(primaryReadingMeaning(target[0], target[1] ?? '', target[2] ?? '') ?? target[2] ?? '');
+    // A second reference is not a meaning, and a cycle must never follow itself.
+    if (own.trim() && !/\b(?:variant of|used in)\b/i.test(own)) {
+      return `${meaning} (${leadingSense(own).lead})`;
+    }
+  }
+  return referenceOnlyOverviewMeaning(glyph, meaning);
 }
 
 /** Use the exact reviewed meaning of the displayed primary reading, including readings
@@ -113,7 +130,7 @@ export function cardMeaning(glyph: string, pinyin: string, meaning: string, kind
     const forms = part.match(/\p{Script=Han}/gu) ?? [];
     return !(/^(?:[a-z]+ )?variant of\b/i.test(part) && forms.length > 0 && forms.every(form => ownForms.includes(form)));
   });
-  return usageOnlyOverviewMeaning(glyph, displayMeaning(kept.length ? kept.join('; ') : main));
+  return referenceOnlyOverviewMeaning(glyph, displayMeaning(kept.length ? kept.join('; ') : main));
 }
 
 /** The reviewed per-reading split the Advanced drawer may show for this exact record, or null. */
