@@ -290,7 +290,8 @@ export function CardDetailsAction({ hanzi, onDetails, renderLink, className = ''
   hanzi: string;
   className?: string;
 } & ({ onDetails: () => void; renderLink?: never } | { renderLink: (content: ReactNode) => ReactElement; onDetails?: never })) {
-  const content = <ChevronRight aria-hidden="true"/>;
+  // Main grid footers expose the label; other shared placements keep their icon control.
+  const content = <><span className="card-open-label">Open</span><ChevronRight aria-hidden="true"/></>;
   return <Button asChild={Boolean(renderLink)} variant="outline" size="icon" className={`card-details-action card-open-action ${className}`} title={`Open details for ${hanzi}`} aria-label={`Open details for ${hanzi}`} onClick={onDetails}>{renderLink ? renderLink(content) : content}</Button>;
 }
 
@@ -328,8 +329,8 @@ export function CardPracticeActions({ hanzi, practice, onNavigate, onPractice }:
   return <><CardPracticeAction hanzi={hanzi} mode="trace" practice={practice} onNavigate={onNavigate} onPractice={onPractice}/><CardPracticeAction hanzi={hanzi} mode="recall" practice={practice} onNavigate={onNavigate} onPractice={onPractice}/></>;
 }
 
-/** Full record cards share Trace, Recall and optional Web in that order, then the circled
- * chevron at the bottom right, centred on the side rail's column and on this action row.
+/** Full record cards share Trace, Recall and optional Web in that order, then Open
+ * at the bottom right, aligned with the rail and the final wrapped action row.
  * onDetails opens the exact existing record; small reference/hint cards keep their own arrows.
  * The caller owns bookmark state, and hides the footer bookmark when a top rail/header owns it. */
 export function RecordCardFooter({ metadata, hanzi, bookmarked, onBookmark, practice, footerRef, internetSearch, hideBookmark = false, hidePractice = false, onDetails }: {
