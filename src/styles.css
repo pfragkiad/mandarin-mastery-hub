@@ -1318,10 +1318,11 @@ html .catalog-detail-glyph-row > strong > .tile-copy { --tile-copy-size: calc(va
    never crowds the divider or section underneath. */
 /* Reserve the right-hand overhang too: the shared row gap should start after the
    visible copy stamp, not at the tile border, keeping adjacent metadata clear. */
-html .catalog-detail-glyph-row > strong:has(> .tile-copy) { margin-bottom: calc((var(--reference-audio-size) - 6px) * .46 + 6px); margin-inline-end: calc((var(--reference-audio-size) - 6px) * .46); }
+/* Recall removes the control, not its reserved space: headings never jump. */
+html .catalog-detail-glyph-row > strong:is([data-copy-space], :has(> .tile-copy)) { margin-bottom: calc((var(--reference-audio-size) - 6px) * .46 + 6px); margin-inline-end: calc((var(--reference-audio-size) - 6px) * .46); }
 /* Detail heroes mirror the 14px upper inset below the visible stamp. The facts
    divider already contributes 16px; include the tile's 1px border in its overhang. */
-html .detail-sheet .catalog-detail-title:not(.is-practice) .catalog-detail-glyph-row > strong:has(> .tile-copy) {
+html .detail-sheet .catalog-detail-title:not(.is-practice) .catalog-detail-glyph-row > strong:is([data-copy-space], :has(> .tile-copy)) {
   margin-bottom: calc((var(--reference-audio-size) - 6px) * .46 + var(--detail-section-pad, 14px) - 17px);
 }
 /* In dark mode the card is already near-black, so a light purple tint of it is almost

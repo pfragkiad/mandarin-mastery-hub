@@ -86,7 +86,9 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
   // BabelStone tile shows either one private-use glyph or its `{id}` label.
   const singleGlyph = Array.from(typeof glyphContent === 'string' ? glyphContent : hanzi).length === 1;
   // Numbered BabelStone IDs/PUA drawings are not copyable lexical hanzi.
-  const copyStamp = !hideCopy && /[\p{Script=Han}]/u.test(hanzi) ? <CopyHanzi text={hanzi}/> : null;
+  // Keep the stamp's spacing even while Recall removes the clipboard control.
+  const copyable = /[\p{Script=Han}]/u.test(hanzi);
+  const copyStamp = !hideCopy && copyable ? <CopyHanzi text={hanzi}/> : null;
   // Pills-fit check (record layout): compares the reading line's free width with the pills'
   // one-line width, measured where they currently sit, so the decision is the same whether
   // they are beside the reading or already below the translation and never flips back and
@@ -247,7 +249,7 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
         {glyphAside}
       </div>
       <DetailExampleReference className="catalog-detail-glyph-row">
-        {forms ?? <strong lang="zh-CN" data-single-glyph={singleGlyph ? '' : undefined} className={[traditional ? 'traditional-character' : '', glyphClassName].filter(Boolean).join(' ') || undefined}>{glyphContent ?? hanzi}{copyStamp}</strong>}
+        {forms ?? <strong lang="zh-CN" data-single-glyph={singleGlyph ? '' : undefined} data-copy-space={copyable ? '' : undefined} className={[traditional ? 'traditional-character' : '', glyphClassName].filter(Boolean).join(' ') || undefined}>{glyphContent ?? hanzi}{copyStamp}</strong>}
         {source && <SourceInfo inline className="detail-footnote">{source}</SourceInfo>}
         <div className="glyph-usage-facts">
           {!readingsInMeaning && <span className="catalog-detail-pinyin-row">
@@ -266,7 +268,7 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
           identity pills (+ optional record-specific source ⓘ) consecutively on the top line, the
           bookmark alone at the far right, and the translation directly underneath. */}
       <div className={`catalog-detail-glyph-row${infoBelow && hasState ? ' has-state-corner' : ''}`} ref={heroRowRef}>
-        {forms ?? <strong lang="zh-CN" data-single-glyph={singleGlyph ? '' : undefined} className={[traditional ? 'traditional-character' : '', glyphClassName].filter(Boolean).join(' ') || undefined}>{glyphContent ?? hanzi}{copyStamp}</strong>}
+        {forms ?? <strong lang="zh-CN" data-single-glyph={singleGlyph ? '' : undefined} data-copy-space={copyable ? '' : undefined} className={[traditional ? 'traditional-character' : '', glyphClassName].filter(Boolean).join(' ') || undefined}>{glyphContent ?? hanzi}{copyStamp}</strong>}
         {glyphAside}
         {infoBelow && stateCorner}
         <div className="catalog-detail-info" ref={infoRef}>
