@@ -1024,10 +1024,11 @@ html:root .decomposition-trees > p.enrichment-expression > small { font-size: va
 .hide-structure-names .decomposition-tree li.decomposition-operator > .decomposition-node { display: none; }
 .hide-structure-names .decomposition-tree li.decomposition-operator::before { content: none; }
 /* With structure names shown, the owning tile's 24px chevron anchors the root
-   rail. Extend from its centre to the first branch instead of starting at the
-   next row's arbitrary top edge. Nested lists retain their relative indentation. */
+   rail horizontally: the rail sits on the chevron's centre line but starts just
+   below the chevron button (owner: aligned with it, never joined to the arrow).
+   Nested lists retain their relative indentation. */
 .decomposition-owning-root:not(.hide-structure-names *) > ul { margin-left: 12px; }
-.decomposition-owning-root:not(.hide-structure-names *) > .decomposition-node:has(+ ul:not([hidden]))::after { content: ''; position: absolute; left: 12px; top: 50%; height: calc(50% + var(--record-tile-gap)); border-left: 1px solid var(--border); pointer-events: none; }
+.decomposition-owning-root:not(.hide-structure-names *) > .decomposition-node:has(+ ul:not([hidden]))::after { content: ''; position: absolute; left: 12px; top: calc(50% + 16px); height: calc(50% - 16px + var(--record-tile-gap)); border-left: 1px solid var(--border); pointer-events: none; }
 .decomposition-owning-root > .decomposition-node { position: relative; }
 .decomposition-source-heading { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
 .decomposition-extension-tools { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 8px; }
