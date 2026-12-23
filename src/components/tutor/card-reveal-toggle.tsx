@@ -93,17 +93,18 @@ export function CardRevealToggle({ study, sort, play, faceLabel }: { study?: boo
     // Same content in both shells: a popover under View on wide screens, a bottom sheet on small ones.
     const body = <>
       {sort && <section className="library-study-section"><h3>Sort</h3><LibrarySort {...sort} layout="sheet"/></section>}
-      <section className="library-study-section"><h3 className="flex items-center gap-2">Show<ViewShortcutHint/></h3>{toggles('toolbar')}{hints('sheet')}</section>
+      <section className="library-study-section"><h3 className="flex items-center gap-2">Show<ViewShortcutHint/></h3>{toggles('toolbar')}</section>
+      {hints('sheet')}
       {current !== 'all' && <label className="library-remember-row">Remember revealed cards<Switch checked={Boolean(preferences.rememberCardReveals)} onCheckedChange={rememberCardReveals => setPreferences({ ...preferences, rememberCardReveals })}/></label>}
       <div className="library-sheet-actions library-view-actions"><Button type="button" variant="ghost" onClick={resetView}><RotateCcw/>Reset view</Button><Button type="button" variant="outline" onClick={() => setOpen(false)}>Done</Button></div>
     </>;
     if (small) return <>
       {feedback}
       <span className="study-mode-group">{trigger}</span>
-      <Sheet open={open} onOpenChange={setOpen}><SheetContent side="bottom" className="library-control-sheet" aria-describedby={undefined}><SheetTitle>View</SheetTitle>{body}</SheetContent></Sheet>
+      <Sheet open={open} onOpenChange={setOpen}><SheetContent side="bottom" className="library-control-sheet library-view-panel" aria-describedby={undefined}><SheetTitle>View</SheetTitle>{body}</SheetContent></Sheet>
     </>;
     return <>{feedback}<span className="study-mode-group"><Popover open={open} onOpenChange={setOpen}><PopoverTrigger asChild>{trigger}</PopoverTrigger>
-      <PopoverContent align="end" className="library-control-sheet library-control-popover" aria-label="View">
+      <PopoverContent align="end" className="library-control-sheet library-control-popover library-view-panel" aria-label="View">
         <div className="library-popover-head"><h2>View</h2><CloseButton aria-label="Close view settings" onClick={() => setOpen(false)}/></div>{body}
       </PopoverContent></Popover></span></>;
   }

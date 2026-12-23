@@ -8340,6 +8340,12 @@ html:root .library-control-popover { width: min(380px, calc(100vw - 24px)); max-
 .library-control-popover .filter-field-row { display: flex; width: 100%; min-width: 0; }
 .library-control-popover .filter-field-row > * { flex: 1 1 auto; min-width: 0; }
 .library-view-actions { justify-content: space-between; }
+/* View has one consistent section rhythm; headings stay closer to their controls. */
+html:root .library-view-panel { gap: 24px; }
+.library-view-panel .library-study-section { gap: 12px; }
+.library-view-panel .library-sort-source-row { margin-top: 16px; gap: 12px; }
+.library-view-panel > .lesson-hints-toggle.is-sheet { margin: 0; min-height: 24px; }
+
 /* Min-content tracks must not widen a bounded Filters/View popover when actions appear. */
 .library-control-sheet > * { min-width: 0; max-width: 100%; }
 .library-sheet-actions > * { max-width: 100%; }
