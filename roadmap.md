@@ -17,3 +17,5 @@
 - [x] Remove grid hide/reveal blur animation, preserving blur and click cycles.
 
 - [x] Skip reserved-space hide-mode fitting; zero layout reads on switches, unchanged grid geometry verified in Glyphs/Vocabulary.
+
+- [x] Skip list filtering, sorting, counts and closed filter-panel choices on hide/blur switches; verify Vocabulary and Glyphs.

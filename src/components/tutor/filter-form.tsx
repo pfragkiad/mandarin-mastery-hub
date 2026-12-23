@@ -156,7 +156,8 @@ export function DraftFilterForm<T extends object>({ applied, active, count, onAp
   // The same isolated drafts feed either desktop fields or a phone sheet.
   if ((small || grouped) && filterFields) {
     const filtersButton = <Button type="button" variant="outline" size="sm" {...(small ? { onClick: () => setSheetOpen(true) } : {})}><SlidersHorizontal/>Filters{chips.length > 0 && <span className="mobile-filter-count">{chips.length}</span>}</Button>;
-    const fields = <div className="library-sheet-fields">{filterFields(renderControls)}</div>;
+    // Build filter dropdowns and facet lists only while the Filters panel is open.
+    const fields = sheetOpen ? <div className="library-sheet-fields">{filterFields(renderControls)}</div> : null;
     /* The actions row is always rendered with a reserved button height, so Apply,
        Reset and Clear appearing after an edit never resize the panel or shift its fields. */
     const actions = <div className="library-sheet-actions">{trailingActions}{active && <Button variant="ghost" disabled={pending} onClick={() => { controls.setDraft(onClear()); setSheetOpen(false); }}><X/>Clear filters</Button>}{changed && resetLabel && <Button variant="ghost" disabled={pending} onClick={() => controls.setDraft(applied)}><RotateCcw/>{resetLabel}</Button>}{changed && <Button disabled={pending} onClick={() => { submit(controls.draft); setSheetOpen(false); }}><Check/>Apply</Button>}</div>;

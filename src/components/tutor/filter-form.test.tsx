@@ -5,6 +5,16 @@ import { DraftFilterForm, FilterFormClearButton } from './filter-form';
 afterEach(() => vi.unstubAllGlobals());
 
 describe('Phone filter sheet', () => {
+  it('does not calculate closed panel choices on unrelated updates', () => {
+    vi.stubGlobal('matchMedia', () => ({ matches: true, addEventListener: vi.fn(), removeEventListener: vi.fn() }));
+    const fields = vi.fn(() => <span>Choices</span>);
+    const props = { grouped: true, applied: { q: '' }, active: false, count: 10, onApply: vi.fn(), onClear: () => ({ q: '' }), filterFields: fields };
+    const { rerender } = render(<DraftFilterForm {...props}>{() => null}</DraftFilterForm>);
+    rerender(<DraftFilterForm {...props}>{() => null}</DraftFilterForm>);
+    expect(fields).not.toHaveBeenCalled();
+    fireEvent.click(screen.getByRole('button', { name: 'Filters' }));
+    expect(fields).toHaveBeenCalled();
+  });
   it('drafts sheet filters until Apply and removes only the selected applied chip', async () => {
     vi.stubGlobal('matchMedia', () => ({ matches: true, addEventListener: vi.fn(), removeEventListener: vi.fn() }));
     const apply = vi.fn();

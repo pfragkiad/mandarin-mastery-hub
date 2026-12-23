@@ -990,13 +990,21 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   // Count only sourced ranks in the applied pool; gaps remain original ranks,
   // not renumbered result positions, so the jump bounds preserve source identity.
   // Grouped Components cards rank by their best form, the same rank the card shows.
-  const rankOf = (entry: LibraryEntry) => kind === 'Components' && !savedOnly ? componentCardRank(entry, componentCardForms(entry, preferences.includeTraditional), preferences.includeTraditional) : usageRank(entry, kind, preferences.includeTraditional, rankSource);
-  const filteredRanks = filtered.flatMap(entry => {
-    const rank = hasUsage && usageOrder.loaded ? rankOf(entry) : null;
-    return rank === null ? [] : [rank];
-  });
-  const rankSummary = filteredRanks.length ? { count: filteredRanks.length, min: Math.min(...filteredRanks), max: Math.max(...filteredRanks) } : undefined;
-  const rankedTotal = filteredRanks.length;
+  const rankOf = useCallback((entry: LibraryEntry) => kind === 'Components' && !savedOnly ? componentCardRank(entry, componentCardForms(entry, preferences.includeTraditional), preferences.includeTraditional) : usageRank(entry, kind, preferences.includeTraditional, rankSource), [kind, savedOnly, preferences.includeTraditional, rankSource]);
+  const { rankSummary, rankedTotal } = useMemo(() => {
+    if (!hasUsage || !usageOrder.loaded) return { rankSummary: undefined, rankedTotal: 0 };
+    let count = 0;
+    let min = Infinity;
+    let max = -Infinity;
+    for (const entry of filtered) {
+      const rank = rankOf(entry);
+      if (rank === null) continue;
+      count += 1;
+      if (rank < min) min = rank;
+      if (rank > max) max = rank;
+    }
+    return { rankSummary: count ? { count, min, max } : undefined, rankedTotal: count };
+  }, [filtered, hasUsage, rankOf, catalogVersion]);
   // The top page counter repeats the kind's purple "+N" after the card total. Only on the unfiltered All view, where the
   // total equals the tab's card count the hint describes.
   const sharedHere = sharedTraditional[kind] ?? 0;

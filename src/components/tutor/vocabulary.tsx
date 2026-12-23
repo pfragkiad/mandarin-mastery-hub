@@ -1,7 +1,7 @@
 import { orderLibrary, orderVocabulary, newShuffleSeed, type LibrarySort as Sort } from '@/lib/library-order';
 import { ReshuffleButton, type LibrarySortControl } from './library-sort';
 import { DetailSheet } from './detail-sheet';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { CatalogPagination, StickyPagination } from './catalog-pagination';
 import { useLibraryDensity } from './use-library-density';
 import { useFooterFitColumns } from './use-footer-fit-columns';
@@ -15,7 +15,7 @@ import { FrequencyRangeControl } from './game-controls';
 import { parseRankRange, rankRangeLabel } from '@/lib/rank-range';
 import { useWorkspace } from './workspace';
 import { WordCard, WordDetailContent } from './word-card';
-import { ALL_VOCABULARY_LEVELS, collections, filterWords, isSentencePhrasesLoaded, isVocabularyLoaded, loadVocabulary, parseSelectedLevels, vocabularyFacetOptions, vocabularyKind } from '@/lib/mandarin';
+import { ALL_VOCABULARY_LEVELS, collections, filterWords, isSentencePhrasesLoaded, isVocabularyLoaded, loadVocabulary, parseSelectedLevels, vocabularyFacetOptions, vocabularyKind, type Word } from '@/lib/mandarin';
 import { ALL_IDIOM_BANDS, filterIdioms, loadIdioms, type IdiomDataset } from '@/lib/idioms';
 import { WORD_RANK_SOURCES, WORD_USAGE_GROUPS, defaultWordRankSource, filterWordsByRank, loadWordFrequency, parseWordUsageFilter, sortWordsByFrequency, wordFrequencyStore, wordRank, wordRankMaximum, wordUsageGroupLabel, type WordRankSource } from '@/lib/word-frequency';
 import { ALL_SUBTOPICS, inSubtopic, subtopicById } from '@/lib/vocabulary-subtopics';
@@ -48,6 +48,13 @@ type Filters = { /** Collection filter: comma-separated bookmark collection IDs.
 // Adding words is hidden: without storage or accounts, additions would vanish on reload.
 // The dialog and session-only addWord stay in place so it can return when storage exists.
 const ADD_WORD_ENABLED = false;
+const EMPTY_IDIOM_CLASSES: IdiomDataset['rankClasses'] = [];
+
+/** Memoised grid card wrapper: keeps per-card callbacks stable so hide-mode switches
+ * and unrelated page updates never re-render unchanged Vocabulary cards. */
+const MemoWordCard = memo(function GridWordCard({ word, rowList, rankSource, initiallyOpen, open, revealed, pinyinRevealed, onReveal, onClose, onOpenDetails }: { word: Word; rowList: boolean; rankSource: WordRankSource | undefined; initiallyOpen: boolean; open: boolean | undefined; revealed: boolean; pinyinRevealed: boolean; onReveal: ((id: string) => void) | undefined; onClose: (() => void) | undefined; onOpenDetails: ((id: string) => void) | undefined }) {
+  return <WordCard word={word} rowList={rowList} rankSource={rankSource} initiallyOpen={initiallyOpen} revealed={revealed} pinyinRevealed={pinyinRevealed} {...(onReveal && onClose && onOpenDetails ? { open: Boolean(open), onOpenChange: next => { if (next) onReveal(word.id); else onClose(); }, onDetails: () => onOpenDetails(word.id) } : {})}/>;
+});
 
 export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId = '', tab, page, sort, seed = 1, collection = 'All collections', subtopic = ALL_SUBTOPICS, level = 'All levels', status: legacyStatus = 'All words', col = undefined, py = undefined, pos = 'All types', style = 'All styles', band = ALL_IDIOM_BANDS, bandUpTo = undefined, rank = undefined, freq = undefined, onWordOpen, onPageChange, onFiltersChange }: { revealId?: string; initialQuery?: string; initialWordId?: string; sort?: Sort | undefined; seed?: number | undefined; tab?: 'word' | 'idiom' | 'phrase'; page?: number; collection?: string; subtopic?: string; level?: string; status?: string | undefined; col?: string | undefined; py?: 'pinyin' | 'exact' | undefined; pos?: string; style?: string; band?: string; bandUpTo?: '1' | undefined; rank?: WordRankSource | undefined; freq?: WordRankSource | undefined; onWordOpen?: (id: string | null, page?: number) => void; onPageChange?: (page: number) => void; onFiltersChange?: (filters: Filters, replace?: boolean) => void } = {}) {
   const [listChoice, setListChoice] = useState(false);
@@ -141,13 +148,16 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
   // choice, before any dropdown (style included). The dropdowns then narrow
   // each other from the form's current (draft) picks, so e.g. choosing a level
   // leaves only the styles and types recorded at that level.
-  const idiomRankClasses = idiomsState?.dataset.rankClasses ?? [];
+  const idiomRankClasses = idiomsState?.dataset.rankClasses ?? EMPTY_IDIOM_CLASSES;
   const idiomMaxRank = useMemo(() => kind === 'idiom' ? Math.max(0, ...kindItems.map(word => word.idiomMeta?.rank ?? 0)) : 0, [kind, kindItems]);
   const facetBase = useMemo(() => kind === 'idiom' ? [] : filterWords(kindItems, query, 'All collections', 'All levels', status, saved, Boolean(py), 'All types', py === 'exact'), [kind, kindItems, query, status, saved, py]);
   const appliedWordRank = kind === 'word' ? parseWordUsageFilter(band === ALL_IDIOM_BANDS ? '' : band) : undefined;
-  const unordered = kind === 'idiom'
+  // Memoised so display-only changes (hide/blur modes, per-card reveals) reuse the filtered
+  // and sorted list without rescanning or re-sorting the vocabulary.
+  const unordered = useMemo(() => kind === 'idiom'
     ? includeSelectedRecord(kindItems, filterIdioms(kindItems, idiomRankClasses, query, band, status, saved, Boolean(py), py === 'exact', bandUpTo === '1', collection, subtopic), initialWordId)
-    : includeSelectedRecord(categoryItems, filterWordsByRank(filterWords(categoryItems, query, collection, level, status, saved, Boolean(py), pos, py === 'exact').filter(w => inSubtopic(w, subtopic)), filterWordSource, appliedWordRank, bandUpTo === '1'), initialWordId);
+    : includeSelectedRecord(categoryItems, filterWordsByRank(filterWords(categoryItems, query, collection, level, status, saved, Boolean(py), pos, py === 'exact').filter(w => inSubtopic(w, subtopic)), filterWordSource, appliedWordRank, bandUpTo === '1'), initialWordId),
+    [kind, kindItems, idiomRankClasses, query, band, status, saved, py, bandUpTo, collection, subtopic, initialWordId, categoryItems, level, pos, filterWordSource, appliedWordRank, wordFrequencyVersion]);
   // Words: empirical word frequency is the default ('rank'), with HSK index ('hsk') beside it.
   // Phrases keep HSK index as 'rank' (no empirical phrase frequency); Idioms keep THUOCL rank.
   const wordSort = vocabularySort(sort, preferences.wordSort, kind);
@@ -161,7 +171,7 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
   // Keep a directly linked entry reachable even when old browsing filters would
   // exclude it; pagination uses that same pool for reference-window navigation.
   const density = useLibraryDensity(() => onPageChange?.(1));
-  const paged = vocabularyPage(filtered, kind, page, initialWordId || revealId, density.size);
+  const paged = useMemo(() => vocabularyPage(filtered, kind, page, initialWordId || revealId, density.size), [filtered, kind, page, initialWordId, revealId, density.size]);
   // `show` (from another page's grid shortcut, e.g. Practice opened from Flashcards): page to
   // that exact card and focus it, then fold the request into a plain page so details never open.
   useEffect(() => {
@@ -195,6 +205,12 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
   };
   // Shared hide-mode cycle, with pinyin first in modes 2/4; reset on tab/page/filter change.
   const peek = useCardPeek(preferences.cardReveal, `${kind}|${paged.current}|${filtered.length}|${status}|${JSON.stringify(appliedFilters)}|${wordSort}|${seed}|${wordRankSource}`, preferences.rememberCardReveals);
+  // Stable grid card callbacks: hide-mode switches and per-card peeks must not defeat MemoWordCard.
+  const gridActions = useRef({ reveal: peek.reveal, onWordOpen, detailLoading, currentPage: paged.current });
+  useLayoutEffect(() => { gridActions.current = { reveal: peek.reveal, onWordOpen, detailLoading, currentPage: paged.current }; });
+  const revealGridCard = useCallback((id: string) => gridActions.current.reveal(id), []);
+  const closeGridCard = useCallback(() => gridActions.current.onWordOpen?.(null, gridActions.current.currentPage), []);
+  const openGridCardDetails = useCallback((id: string) => { const { detailLoading: loader, onWordOpen: openWord, currentPage } = gridActions.current; if (openWord) void loader.run(id, () => openWord(id, currentPage)); }, []);
   // An absent selection is an empty string, not undefined; block paging only
   // while the same conditions below actually render the floating reference.
   const detailOpen = Boolean(onWordOpen && linkedWord);
@@ -222,7 +238,10 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
     topPaginationRef.current?.scrollIntoView({ block: 'start', behavior: 'instant' });
   }, [page, initialWordId]);
   // Collection filter choices: every bookmark collection with the number of its cards on this tab.
-  const collectionChoices: CollectionChoice[] = bookmarkCollections.map(c => ({ id: c.id, name: c.name, count: categoryItems.filter(w => c.itemIds.includes(w.id)).length }));
+  const collectionChoices: CollectionChoice[] = useMemo(() => bookmarkCollections.map(c => {
+    const ids = new Set(c.itemIds);
+    return { id: c.id, name: c.name, count: categoryItems.filter(w => ids.has(w.id)).length };
+  }), [bookmarkCollections, categoryItems]);
   const collectionField = (value: string | undefined, patch: (next: { col: string | undefined }) => void) => <CollectionFilter collections={collectionChoices} value={parseCollectionIds(value)} onChange={ids => patch({ col: ids.join(',') || undefined })}/>;
   // Games read one collection; only Default can be handed over as "saved".
   const playSaved = collectionIds.includes(DEFAULT_COLLECTION_ID) ? { saved: true } : {};
@@ -288,8 +307,7 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
       : filtered.length ? <>
       <StickyPagination key={`sticky-${kind}`} label={`Page ${paged.current} / ${paged.pages}`} current={paged.current} pages={paged.pages} onPageChange={onPageChange ?? (() => undefined)} watchRef={topPaginationRef}/>
       <CatalogPagination top innerRef={topPaginationRef} {...paginationProps} mobileAction={wordSort === 'random' ? <ReshuffleButton onReshuffle={reshuffle}/> : undefined} />
-      <DetailLoading loading={sortLoading} variant="grid" gridClassName={`word-grid vocab-grid ${gridKindClass} list-view library-list-view${rowClass}`}><div data-bookmark-scope ref={gridFit} onClickCapture={capturePractice} className={`word-grid vocab-grid ${gridKindClass} list-view library-list-view${rowClass}`}>{paged.entries.map(w => <WordCard word={w} rowList={rowList} key={w.id} rankSource={kind === 'word' ? wordRankSource : undefined} initiallyOpen={w.id === initialWordId} revealed={peek.revealed.has(w.id)} pinyinRevealed={peek.pinyinRevealed.has(w.id)} {...(onWordOpen ? { open: w.id === selectedWord?.id, // Card clicks only peek in a Hide mode; the panel opens solely via the details button.
-        onOpenChange: next => { if (next) peek.reveal(w.id); else onWordOpen(null, paged.current); }, onDetails: () => void detailLoading.run(w.id, () => onWordOpen(w.id, paged.current)) } : {})}/>)}</div></DetailLoading>
+      <DetailLoading loading={sortLoading} variant="grid" gridClassName={`word-grid vocab-grid ${gridKindClass} list-view library-list-view${rowClass}`}><div data-bookmark-scope ref={gridFit} onClickCapture={capturePractice} className={`word-grid vocab-grid ${gridKindClass} list-view library-list-view${rowClass}`}>{paged.entries.map(w => <MemoWordCard word={w} rowList={rowList} key={w.id} rankSource={kind === 'word' ? wordRankSource : undefined} initiallyOpen={w.id === initialWordId} open={onWordOpen ? w.id === selectedWord?.id : undefined} revealed={peek.revealed.has(w.id)} pinyinRevealed={peek.pinyinRevealed.has(w.id)} onReveal={onWordOpen ? revealGridCard : undefined} onClose={onWordOpen ? closeGridCard : undefined} onOpenDetails={onWordOpen ? openGridCardDetails : undefined}/>)}</div></DetailLoading>
       <CatalogPagination {...paginationProps} />
     </> : <div className="empty-state"><BookOpen size={32}/><h3>{status === 'Saved words' ? 'A place for your favorite words.' : `No ${label} found.`}</h3><p>{status === 'Saved words' ? 'Your bookmarked vocabulary will be right here.' : 'Try another meaning, Chinese character, or pinyin.'}</p><Button variant="outline" onClick={reset}>Clear filters</Button></div>}
     </section></LessonHintsProvider></div>{onWordOpen && linkedWord && (() => { const index = filtered.findIndex(w => w.id === linkedWord.id); const step = (i: number) => { const target = filtered[i]; if (target) void detailLoading.run(target.id, () => onWordOpen(target.id, Math.floor(i / paged.size) + 1)); }; return <DetailSheet open originFromHistory title={`Details for ${linkedWord.hanzi}`} label={linkedWord.hanzi} position={index} total={filtered.length} previousLabel={kind !== 'phrase' && index > 0 ? filtered[index - 1]?.hanzi : undefined} nextLabel={kind !== 'phrase' && index >= 0 ? filtered[index + 1]?.hanzi : undefined} gridAction={gridShortcut} onClose={() => { onWordOpen(null, paged.current); focusRecordCard(linkedWord.id); }} onPrevious={index > 0 ? () => step(index - 1) : undefined} onNext={index >= 0 && index < filtered.length - 1 ? () => step(index + 1) : undefined}><DetailLoading loading={detailLoading}><section className="catalog-detail word-detail-panel"><WordDetailContent key={linkedWord.id} word={linkedWord} rankSource={kind === 'word' ? wordRankSource : undefined}/></section></DetailLoading></DetailSheet>; })()}

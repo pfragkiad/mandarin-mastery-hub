@@ -1,14 +1,28 @@
 import { cleanup, fireEvent, render } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { words } from '@/lib/mandarin';
+import { filterWords, words } from '@/lib/mandarin';
+import { sortWordsByFrequency } from '@/lib/word-frequency';
+import type { CardReveal } from '@/lib/learning-preferences';
 import { VocabularyPage } from './vocabulary';
+
+const state = vi.hoisted(() => ({ mode: 'all' as CardReveal }));
+vi.mock('@/lib/mandarin', async importOriginal => {
+  const actual = await importOriginal<typeof import('@/lib/mandarin')>();
+  return { ...actual, filterWords: vi.fn(actual.filterWords) };
+});
+vi.mock('@/lib/word-frequency', async importOriginal => {
+  const actual = await importOriginal<typeof import('@/lib/word-frequency')>();
+  return { ...actual, sortWordsByFrequency: vi.fn(actual.sortWordsByFrequency) };
+});
+const pagingItems = [...words, ...Array.from({ length: 40 }, (_, index) => ({ ...words.find(word => word.entry?.entryKind === 'phrase')!, id: `paging-phrase-${index}` }))];
+const emptyIds: string[] = [];
 
 // Isolate the page's real keyboard wiring from data loading and card rendering;
 // URL callbacks and selected record identity remain the inputs under test.
 vi.mock('./workspace', () => ({ useSessionCardReveals: () => null, useWorkspace: () => ({
   // Keyboard pagination needs several pages independently of the imported phrase count.
-  items: [...words, ...Array.from({ length: 40 }, (_, index) => ({ ...words.find(word => word.entry?.entryKind === 'phrase')!, id: `paging-phrase-${index}` }))],
-  saved: [], bookmarkCollections: [], preferences: { cardReveal: 'all' }, addWord: vi.fn(),
+  items: pagingItems,
+  saved: emptyIds, bookmarkCollections: emptyIds, preferences: { cardReveal: state.mode }, addWord: vi.fn(),
 }) }));
 vi.mock('./use-library-density', () => ({ useLibraryDensity: () => ({ size: 12, onPerPageChange: vi.fn() }) }));
 vi.mock('@/lib/selection-scroll', () => ({ useRecordScroll: vi.fn() }));
@@ -24,9 +38,24 @@ vi.mock('./library-tools', () => ({ LibraryTools: () => null }));
 vi.mock('./card-reveal-toggle', () => ({ CardRevealToggle: () => null, cardRevealClass: () => '' }));
 vi.mock('./source-info', async () => { const actual = await vi.importActual<typeof import('./source-info')>('./source-info'); return { ...actual, SourceInfo: () => null }; });
 
-afterEach(cleanup);
+afterEach(() => { cleanup(); state.mode = 'all'; });
 
 describe('Vocabulary keyboard paging', () => {
+  it.each(['word', 'phrase'] as const)('hiding %s faces does not refilter or resort the list', tab => {
+    const props = { tab, page: 1, onWordOpen: vi.fn() };
+    const { rerender } = render(<VocabularyPage {...props}/>);
+    vi.mocked(filterWords).mockClear();
+    vi.mocked(sortWordsByFrequency).mockClear();
+    for (const mode of ['hanzi', 'hanzi-pinyin', 'pinyin-meaning', 'all'] as const) {
+      state.mode = mode;
+      rerender(<VocabularyPage {...props}/>);
+      expect(filterWords).not.toHaveBeenCalled();
+      expect(sortWordsByFrequency).not.toHaveBeenCalled();
+    }
+    // A real applied filter change must still rebuild the list.
+    rerender(<VocabularyPage {...props} initialQuery="学习"/>);
+    expect(filterWords).toHaveBeenCalled();
+  });
   it.each(['word', 'phrase'] as const)('pages %s records with no selection', tab => {
     const onPageChange = vi.fn();
     render(<VocabularyPage tab={tab} page={2} onPageChange={onPageChange} onWordOpen={vi.fn()}/>);

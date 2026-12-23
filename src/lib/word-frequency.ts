@@ -206,7 +206,8 @@ export function sortWordsByFrequency<T extends Pick<Word, 'id' | 'hanzi' | 'scri
   source: WordRankSource,
 ): T[] {
   if (!wordFrequencyStore.loaded) return [...entries];
-  const rankOf = (entry: T) => wordRank(entry, source) ?? Infinity;
-  const order = (a: number, b: number) => (a === b ? 0 : a < b ? -1 : 1);
-  return [...entries].sort((a, b) => order(rankOf(a), rankOf(b)));
+  // Pre-read each entry's rank once instead of repeating wordRank lookups inside the sort comparator.
+  const ranked = entries.map(entry => ({ entry, rank: wordRank(entry, source) ?? Infinity }));
+  ranked.sort((a, b) => (a.rank === b.rank ? 0 : a.rank < b.rank ? -1 : 1));
+  return ranked.map(item => item.entry);
 }
