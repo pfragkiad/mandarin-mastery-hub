@@ -1098,6 +1098,11 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
     value: sort,
     onChange: next => { if (next === sort && next !== 'random') return; void sortLoading.run('', () => set({ sort: next, seed: next === 'random' ? newShuffleSeed(seed) : undefined, page: 1, id: '', variant: undefined })); },
     onReshuffle: reshuffle,
+    onApply: (next, nextSource, shuffle) => {
+      const source = parseRankSource(nextSource ?? rankSource);
+      void sortLoading.run('', () => set({ sort: next, seed: next === 'random' ? (shuffle || next !== sort ? newShuffleSeed(seed) : seed) : undefined,
+        ...(kind === 'Characters' && source !== rankSource ? { freq: source === defaultRankSource ? undefined : source, ...(usage && !search.rank ? { rank: rankSource } : {}) } : {}), page: 1, id: '', variant: undefined }));
+    },
     // Characters only: the source that names each card's rank and orders the Frequency sort,
     // a URL value like Sort (absent = Preferences default). An applied rank filter that was
     // still following the shown source is pinned to it first, so changing what the cards show

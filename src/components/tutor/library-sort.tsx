@@ -9,7 +9,7 @@ import type { LibrarySort as Sort } from '@/lib/library-order';
  * current order alone (View sheet row). */
 export type SortFrequencySource = { value: string; sources: readonly { id: string; label: string; register: string }[]; onChange: (source: string, sort: boolean) => void };
 
-export type LibrarySortControl = { value: Sort; frequencySource?: SortFrequencySource | undefined; words?: boolean; /** Words tab: opens on empirical Frequency rank and keeps HSK index beside it. */ wordFrequency?: boolean; onChange: (sort: Sort) => void; onReshuffle: () => void };
+export type LibrarySortControl = { value: Sort; frequencySource?: SortFrequencySource | undefined; words?: boolean; /** Words tab: opens on empirical Frequency rank and keeps HSK index beside it. */ wordFrequency?: boolean; onChange: (sort: Sort) => void; onReshuffle: () => void; /** Commit View sort/source/reshuffle together in one URL update. */ onApply?: (sort: Sort, source: string | undefined, reshuffle: boolean) => void };
 
 /** The same whole-deck reshuffle action is shared by the desktop toolbar,
  * mobile View sheet and mobile pagination row. */

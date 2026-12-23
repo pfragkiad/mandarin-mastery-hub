@@ -194,6 +194,11 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
     wordFrequency: kind === 'word',
     onChange: next => { if (next === wordSort && next !== 'random') return; void sortLoading.run('', () => onFiltersChange?.({ sort: kind === 'word' ? next : next === 'rank' ? undefined : next, seed: next === 'random' ? newShuffleSeed(seed) : undefined })); },
     onReshuffle: reshuffle,
+    onApply: (next, nextSource, shuffle) => {
+      const source = defaultWordRankSource(nextSource ?? wordRankSource);
+      void sortLoading.run('', () => onFiltersChange?.({ sort: kind === 'word' ? next : next === 'rank' ? undefined : next, seed: next === 'random' ? (shuffle || next !== wordSort ? newShuffleSeed(seed) : seed) : undefined,
+        ...(kind === 'word' && source !== wordRankSource ? { freq: source === defaultWordSource ? undefined : source, ...(appliedWordRank && !rank ? { rank: wordRankSource } : {}) } : {}) }));
+    },
     // Words only: the source that names each card's rank and orders the Frequency sort (absent
     // = Preferences default). An applied rank filter still following the shown source is pinned
     // to it first, so changing what the cards show never changes which words the filter kept.

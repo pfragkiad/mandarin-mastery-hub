@@ -77,41 +77,64 @@ describe('grid Hanzi · Pinyin · EN buttons', () => {
 });
 
 describe('phone View sheet', () => {
-  it.each([false, true])('resets all View options while preserving unrelated preferences (words=%s)', words => {
-    preferences.cardReveal = 'hanzi-meaning';
-    preferences.gridHints = false;
-    preferences.rememberCardReveals = true;
-    preferences.font = 'Print';
-    const sort = { value: 'random' as const, words, onChange: vi.fn(), onReshuffle: vi.fn() };
-    render(<CardRevealToggle study sort={sort}/>);
-    fireEvent.click(screen.getByRole('button', { name: 'View' }));
-    fireEvent.click(screen.getByRole('button', { name: 'Reset view' }));
-    expect(preferences.cardReveal).toBe('all');
-    expect(preferences.gridHints).toBe(true);
-    expect(preferences.rememberCardReveals).toBe(false);
-    expect(sort.onChange).toHaveBeenCalledWith('rank');
-    expect(sort.onReshuffle).not.toHaveBeenCalled();
-    expect(preferences.font).toBe('Print');
-  });
-
-  it('resets Show options when no sort control is supplied', () => {
+  it('drafts Show and quick cards, and Reset restores applied values without saving', () => {
     preferences.cardReveal = 'meaning';
     preferences.gridHints = false;
     render(<CardRevealToggle study/>);
     fireEvent.click(screen.getByRole('button', { name: 'View' }));
-    fireEvent.click(screen.getByRole('button', { name: 'Reset view' }));
-    expect(preferences.cardReveal).toBe('all');
-    expect(preferences.gridHints).toBe(true);
+    expect(screen.queryByRole('button', { name: 'Apply' })).toBeNull();
+    fireEvent.click(face('Pinyin'));
+    fireEvent.click(screen.getByRole('switch', { name: 'Glyph quick cards' }));
+    expect(preferences.cardReveal).toBe('meaning');
+    expect(setPreferences).not.toHaveBeenCalled();
+    fireEvent.click(screen.getByRole('button', { name: 'Reset' }));
+    expect(face('Pinyin')).toHaveAttribute('aria-pressed', 'true');
+    expect(screen.getByRole('switch', { name: 'Glyph quick cards' })).not.toBeChecked();
+    expect(screen.queryByRole('button', { name: 'Apply' })).toBeNull();
+    expect(setPreferences).not.toHaveBeenCalled();
   });
 
-  it('uses the same buttons and offers remembered reveals once something is hidden', () => {
-    const { rerender } = render(<CardRevealToggle study/>);
+  it('applies Show, quick cards and remembered reveals together, preserving unrelated preferences', () => {
+    preferences.font = 'Print';
+    render(<CardRevealToggle study/>);
     fireEvent.click(screen.getByRole('button', { name: 'View' }));
     fireEvent.click(face('Pinyin'));
-    expect(preferences.cardReveal).toBe('pinyin');
-    rerender(<CardRevealToggle study/>);
+    fireEvent.click(screen.getByRole('switch', { name: 'Glyph quick cards' }));
     fireEvent.click(screen.getByRole('switch', { name: 'Remember revealed cards' }));
-    expect(preferences.rememberCardReveals).toBe(true);
+    expect(setPreferences).not.toHaveBeenCalled();
+    fireEvent.click(screen.getByRole('button', { name: 'Apply' }));
+    expect(setPreferences).toHaveBeenCalledTimes(1);
+    expect(preferences).toMatchObject({ cardReveal: 'pinyin', gridHints: true, rememberCardReveals: true, font: 'Print' });
+  });
+
+  it('applies sort and frequency source once, while Reset never changes the library', () => {
+    const sort = { value: 'rank' as const, onChange: vi.fn(), onReshuffle: vi.fn(), onApply: vi.fn(), frequencySource: { value: 'written', sources: [{ id: 'written', label: 'Written', register: 'Written' }, { id: 'subtlex', label: 'Subtitles', register: 'Subtitles' }], onChange: vi.fn() } };
+    render(<CardRevealToggle study sort={sort}/>);
+    fireEvent.click(screen.getByRole('button', { name: 'View' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Pinyin', pressed: false }));
+    fireEvent.click(screen.getByRole('button', { name: 'Subtitles' }));
+    expect(sort.onApply).not.toHaveBeenCalled();
+    fireEvent.click(screen.getByRole('button', { name: 'Reset' }));
+    expect(sort.onApply).not.toHaveBeenCalled();
+    fireEvent.click(screen.getByRole('button', { name: 'Shuffle' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Reshuffle' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Subtitles' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Apply' }));
+    expect(sort.onApply).toHaveBeenCalledExactlyOnceWith('random', 'subtlex', true);
+    expect(sort.onChange).not.toHaveBeenCalled();
+    expect(sort.onReshuffle).not.toHaveBeenCalled();
+    expect(sort.frequencySource.onChange).not.toHaveBeenCalled();
+  });
+
+  it('preserves unapplied choices when View closes and reopens', () => {
+    render(<CardRevealToggle study/>);
+    fireEvent.click(screen.getByRole('button', { name: 'View' }));
+    fireEvent.click(face('EN'));
+    fireEvent.click(screen.getByRole('button', { name: 'Close view settings' }));
+    expect(setPreferences).not.toHaveBeenCalled();
+    fireEvent.click(screen.getByRole('button', { name: 'View' }));
+    expect(face('EN')).toHaveAttribute('aria-pressed', 'false');
+    expect(screen.getByRole('button', { name: 'Apply' })).toBeInTheDocument();
   });
 
   it('keeps the compact toolbar free of a separate hidden-state chip', () => {
@@ -155,7 +178,7 @@ describe('keyboard shortcuts', () => {
     expect(preferences.cardReveal).toBe(expected);
   });
 
-  it('0 uses the same complete View reset as the button', () => {
+  it('0 keeps its immediate complete View reset', () => {
     preferences.cardReveal = 'meaning';
     preferences.gridHints = false;
     preferences.rememberCardReveals = true;
