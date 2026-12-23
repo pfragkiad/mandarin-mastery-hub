@@ -1018,6 +1018,13 @@ html:root .decomposition-trees > p.enrichment-expression > small { font-size: va
 .decomposition-expand svg { width: 16px; height: 16px; }
 .decomposition-expand .is-open { transform: rotate(90deg); }
 .decomposition-tree ul[hidden] { display: none; }
+/* Remove layout-only tracks and their indentation, without unmounting glyph rows or
+   changing source paths. Hidden operator branches remain readable while their own
+   collapse control is absent; restoring names restores that branch's prior state. */
+.hide-structure-names .decomposition-tree li.decomposition-operator,
+.hide-structure-names .decomposition-tree li.decomposition-operator > ul { display: contents; }
+.hide-structure-names .decomposition-tree li.decomposition-operator > .decomposition-node { display: none; }
+.hide-structure-names .decomposition-tree li.decomposition-operator::before { content: none; }
 .decomposition-source-heading { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
 .decomposition-extension-tools { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 8px; }
 /* Waiting never participates in layout. Delay feedback to avoid a cached-load flash. */

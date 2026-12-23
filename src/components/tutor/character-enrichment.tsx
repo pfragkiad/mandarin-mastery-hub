@@ -53,6 +53,8 @@ export function RecordedDecomposition({ character, tree, status, record }: { cha
   const [fullTree, setFullTree] = useState<ExtendedNode | null>(null);
   const [fullAlternatives, setFullAlternatives] = useState<Record<number, ExtendedNode>>({});
   const [loading, setLoading] = useState<string | null>(null);
+  // Presentation only: all recorded sources in this panel share the same choice.
+  const [structureNames, setStructureNames] = useState(true);
   const generation = useRef(0);
   useEffect(() => { generation.current++; setFullTree(null); setFullAlternatives({}); setLoading(null); }, [character, tree, record]);
   const displayTree = fullTree ?? tree;
@@ -112,7 +114,7 @@ export function RecordedDecomposition({ character, tree, status, record }: { cha
   }
   function depthControls(target: 'hanzi' | number) {
     const expanded = combined ? Boolean(fullTree || Object.keys(fullAlternatives).length) : target === 'hanzi' ? Boolean(fullTree) : Boolean(fullAlternatives[target]);
-    return <span className="decomposition-extension-tools"><Button variant="outline" size="sm" disabled={loading !== null} onClick={() => { void changeDepth(target); }}>Full depth</Button>{expanded && <Button variant="ghost" size="sm" disabled={loading !== null} onClick={() => { void changeDepth(target, true); }}>Base depth</Button>}</span>;
+    return <span className="decomposition-extension-tools"><Button variant="outline" size="sm" disabled={loading !== null} onClick={() => { void changeDepth(target); }}>Full depth</Button>{expanded && <Button variant="ghost" size="sm" disabled={loading !== null} onClick={() => { void changeDepth(target, true); }}>Base depth</Button>}<Button variant="ghost" size="sm" className={`stroke-pill${structureNames ? ' is-on' : ''}`} aria-pressed={structureNames} title="Show or hide rows that only name the structure, such as Left–right or Top–bottom" onClick={() => setStructureNames(value => !value)}>Structure names</Button></span>;
   }
   return <div ref={treesRef} className="decomposition-trees">
 
@@ -120,7 +122,7 @@ export function RecordedDecomposition({ character, tree, status, record }: { cha
         short delay, so cached expansion neither flashes nor shrinks the form. */}
     <div className="decomposition-loading-stage" aria-busy={loading !== null}>
     {loading && <div className="decomposition-wait-overlay"><SectionPlaceholder heading={null} label="Extending decomposition" shape="text" rows={2}/></div>}
-    <div className="decomposition-trees">
+    <div className={`decomposition-trees${structureNames ? '' : ' hide-structure-names'}`}>
     {alternatives.map((alternative, index) => <div key={`${alternative.expression}-${index}`}>
       <h4 className="library-note decomposition-source-heading"><span>BabelStone · G-source<SourceInfo inline className="detail-footnote">IDS source qualifiers · {alternative.qualifiers}<br/>Graphical structure only · not verified etymology or stroke geometry{!alternative.tree && alternative.displayTree && <><br/>Recorded with the 〾 source modifier; retained expression: {alternative.expression}</>}{index === 0 && sharedNote}</SourceInfo></span>{depthControls(index)}</h4>
       {/* Modified source trees are presentation only: duplicate display may be suppressed,

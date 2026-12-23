@@ -13,6 +13,26 @@ vi.mock('./source-info', () => ({ SourceInfo: () => null }));
 
 /** Verify the shared renderer hides duplicate display without changing strict source parsing. */
 describe('modified-source duplicate presentation', () => {
+  it('shares structure-name visibility across sources without replacing their trees', () => {
+    const tree = parseIdsTree('⿻一乙')!;
+    const record = JSON.parse(readFileSync('public/data/character-enrichment/4e03.json', 'utf8')).record as CharacterEnrichment;
+    const { container } = render(<RecordedDecomposition character="七" tree={tree} source="test" record={record}/>);
+    const gSource = screen.getByRole('list', { name: 'BabelStone G-source 1' });
+    const hanzi = screen.getByRole('list', { name: 'Hanzi graphical structure' });
+    const sourceText = [gSource.textContent, hanzi.textContent];
+    const switches = screen.getAllByRole('button', { name: 'Structure names' });
+    expect(switches).toHaveLength(2);
+    fireEvent.click(switches[0]!);
+    for (const toggle of switches) expect(toggle).toHaveAttribute('aria-pressed', 'false');
+    expect(container.querySelector('.hide-structure-names')).toContainElement(gSource);
+    expect(container.querySelector('.hide-structure-names')).toContainElement(hanzi);
+    expect(screen.getByRole('list', { name: 'BabelStone G-source 1' })).toBe(gSource);
+    expect([gSource.textContent, hanzi.textContent]).toEqual(sourceText);
+    fireEvent.click(switches[1]!);
+    expect(container.querySelector('.hide-structure-names')).toBeNull();
+    for (const toggle of switches) expect(toggle).toHaveAttribute('aria-pressed', 'true');
+  });
+
   it('expands and resets only the selected structure when both are visible', async () => {
     const original = catalog.trees['巾'];
     catalog.trees['巾'] = parseIdsTree('⿻冂丨')!;
