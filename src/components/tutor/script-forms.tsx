@@ -36,8 +36,17 @@ import type { CharactersSearch } from './characters-page';
 // each tile's label and strokes but blurs the hanzi past reading so the answer never shows.
 export type ScriptFormKind = 'Characters' | 'Components';
 /** Library records of `kind` for each form in the glyph's selector script group (forms without a record drop out). */
+// libraryEntries() returns one stable list per catalogue version, so its hanzi table is built
+// once per list rather than over the whole catalogue for every card and form switch.
+const recordTables = new WeakMap<LibraryEntry[], Map<string, LibraryEntry>>();
+function recordsByHanzi(kind: ScriptFormKind) {
+  const entries = libraryEntries(kind);
+  let table = recordTables.get(entries);
+  if (!table) { table = new Map(entries.map(entry => [entry.hanzi, entry])); recordTables.set(entries, table); }
+  return table;
+}
 export function scriptFormRecords(glyph: string, kind: ScriptFormKind = 'Characters') {
-  const records = new Map(libraryEntries(kind).map(entry => [entry.hanzi, entry]));
+  const records = recordsByHanzi(kind);
   const group = kind === 'Characters' ? selectorScriptGroup(glyph) : scriptGroup(glyph);
   return group.flatMap(form => { const entry = records.get(form); return entry ? [entry] : []; });
 }
@@ -47,7 +56,7 @@ export function scriptFormRecords(glyph: string, kind: ScriptFormKind = 'Charact
  * Characters use script groups only when Traditional is included. */
 export function cardFormRecords(glyph: string, kind: ScriptFormKind, includeTraditional: boolean) {
   if (kind === 'Characters') return includeTraditional ? scriptFormRecords(glyph, kind) : [];
-  const records = new Map(libraryEntries('Components').map(entry => [entry.hanzi, entry]));
+  const records = recordsByHanzi('Components');
   return componentCardGlyphs(glyph, includeTraditional).flatMap(form => { const entry = records.get(form); return entry ? [entry] : []; });
 }
 

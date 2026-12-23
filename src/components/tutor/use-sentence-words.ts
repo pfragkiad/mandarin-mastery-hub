@@ -26,22 +26,29 @@ export function toSentenceWord(w: Word): SentenceWord {
   return { hanzi: w.hanzi, pinyin: w.pinyin, meaning: w.meaning, search: { tab: vocabularyKind(w), word: w.id }, audio: w.audio ?? null, hsk: wordHskPill(w) };
 }
 
+/** Headword lookups for one word list, built once and shared by every card, hint and sentence
+ * that mounts (each used to rebuild both tables over the whole vocabulary on mount, which made
+ * switching a card's form slow). A new list gets its own tables; old ones are collected. */
+const headwordTables = new WeakMap<Word[], { unique: Map<string, Word | null>; all: Map<string, Word[]> }>();
+function headwordTable(items: Word[]) {
+  const hit = headwordTables.get(items);
+  if (hit) return hit;
+  const unique = new Map<string, Word | null>();
+  const all = new Map<string, Word[]>();
+  for (const w of items) {
+    unique.set(w.hanzi, unique.has(w.hanzi) ? null : w);
+    const list = all.get(w.hanzi);
+    if (list) list.push(w);
+    else all.set(w.hanzi, [w]);
+  }
+  const table = { unique, all };
+  headwordTables.set(items, table);
+  return table;
+}
+
 export function useSentenceWords() {
   const { items } = useWorkspace();
-  const words = useMemo(() => {
-    const map = new Map<string, Word | null>();
-    for (const w of items) map.set(w.hanzi, map.has(w.hanzi) ? null : w);
-    return map;
-  }, [items]);
-  const allByHanzi = useMemo(() => {
-    const map = new Map<string, Word[]>();
-    for (const w of items) {
-      const list = map.get(w.hanzi);
-      if (list) list.push(w);
-      else map.set(w.hanzi, [w]);
-    }
-    return map;
-  }, [items]);
+  const { unique: words, all: allByHanzi } = useMemo(() => headwordTable(items), [items]);
   const wordFor = useCallback((hanzi: string): SentenceWord | null => {
     const w = words.get(hanzi);
     return w ? toSentenceWord(w) : null;

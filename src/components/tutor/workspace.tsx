@@ -27,7 +27,18 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
   const [vocabularySummary, setVocabularySummary] = useState<VocabularySummary | null>(() => getVocabularySummary());
   // Any loaded part supersedes the Start seed, not just a complete all-level load.
   const baseWords = words.length > 0 ? words : (vocabularySummary?.seedWords ?? words);
-  const items = [...baseWords, ...sessionItems];
+  // `words` is filled and corrected in place, so the source is compared record by record on
+  // every render (cheap identity checks) and a corrected import is never left captured. While
+  // nothing changed, the same list is handed out again, so every consumer can reuse lookups
+  // built from it instead of rescanning the whole vocabulary on each navigation.
+  const itemsCache = useRef<Word[]>([]);
+  const cachedItems = itemsCache.current;
+  let itemsCurrent = cachedItems.length === baseWords.length + sessionItems.length;
+  for (let i = 0; itemsCurrent && i < cachedItems.length; i += 1) {
+    itemsCurrent = cachedItems[i] === (i < baseWords.length ? baseWords[i] : sessionItems[i - baseWords.length]);
+  }
+  if (!itemsCurrent) itemsCache.current = [...baseWords, ...sessionItems];
+  const items = itemsCache.current;
   // Bookmark collections (lib/collections.ts): Default first, restored from this browser
   // after hydration; writes wait for that restore so the empty first render never
   // overwrites what was saved. A ref mirrors the list so create/import can return the
@@ -154,8 +165,16 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
   }, [preferences.cardReveal, preferences.rememberCardReveals]);
   const vocabularyReady = isVocabularyLoaded();
   const sentencePhrasesReady = isSentencePhrasesLoaded();
-  const vocabularySearchWords = vocabularyReady && sentencePhrasesReady ? items : searchWords ? [...searchWords, ...sessionItems].filter(w => includeScript(w.script, preferences.includeTraditional)) : null;
-  return <WorkspaceContext.Provider value={{ items: items.filter(w => includeScript(w.script, preferences.includeTraditional)), addWord: w => setSessionItems(prev => [...prev, w]), saved, toggleSaved, bookmarkCard, bookmarkLastRange, bookmarkCollections, collectionActions, preferences: effectivePreferences, setPreferences, theme, setTheme, catalogVersion, vocabularyVersion, wordFrequencyVersion, vocabularyReady, sentencePhrasesReady, vocabularySummary, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency, vocabularySearchWords, ensureVocabularySearch }}><CardRevealsContext.Provider value={{ revealed, setRevealed }}><DrawingSessionProvider><FlashcardSessionProvider>{children}</FlashcardSessionProvider></DrawingSessionProvider></CardRevealsContext.Provider></WorkspaceContext.Provider>;
+  const includeTraditional = preferences.includeTraditional;
+  const visibleItems = useMemo(() => items.filter(w => includeScript(w.script, includeTraditional)), [items, includeTraditional]);
+  const vocabularySearchWords = useMemo(() => vocabularyReady && sentencePhrasesReady ? items : searchWords ? [...searchWords, ...sessionItems].filter(w => includeScript(w.script, includeTraditional)) : null, [vocabularyReady, sentencePhrasesReady, items, searchWords, sessionItems, includeTraditional]);
+  const addWord = useCallback((w: Word) => setSessionItems(prev => [...prev, w]), []);
+  // One stable value between real changes: the root rerenders on every navigation, and a fresh
+  // object here would rerender every card, tile and menu that reads the workspace.
+  const value = useMemo<Workspace>(() => ({ items: visibleItems, addWord, saved, toggleSaved, bookmarkCard, bookmarkLastRange, bookmarkCollections, collectionActions, preferences: effectivePreferences, setPreferences, theme, setTheme, catalogVersion, vocabularyVersion, wordFrequencyVersion, vocabularyReady, sentencePhrasesReady, vocabularySummary, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency, vocabularySearchWords, ensureVocabularySearch }),
+    [visibleItems, addWord, saved, toggleSaved, bookmarkCard, bookmarkLastRange, bookmarkCollections, collectionActions, effectivePreferences, theme, catalogVersion, vocabularyVersion, wordFrequencyVersion, vocabularyReady, sentencePhrasesReady, vocabularySummary, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency, vocabularySearchWords, ensureVocabularySearch]);
+  const reveals = useMemo(() => ({ revealed, setRevealed }), [revealed]);
+  return <WorkspaceContext.Provider value={value}><CardRevealsContext.Provider value={reveals}><DrawingSessionProvider><FlashcardSessionProvider>{children}</FlashcardSessionProvider></DrawingSessionProvider></CardRevealsContext.Provider></WorkspaceContext.Provider>;
 }
 export function useWorkspace() { const value = useContext(WorkspaceContext); if (!value) throw new Error('WorkspaceProvider is required'); return value; }
 export function useEnsureVocabulary(levels?: readonly string[]) {

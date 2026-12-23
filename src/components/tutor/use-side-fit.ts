@@ -146,9 +146,65 @@ function fitSelf({ el, shrinkText, fit }: FitCard): boolean {
  * tries to join the line above. A size that just saved the side layout is final.
  */
 function finishFit(el: HTMLElement) {
-  if (meaningElement(el)?.style.fontSize || pinyinElement(el)?.style.fontSize) return;
-  if (meaningClipped(el)) shrinkUntilUnclipped(el);
-  else shrinkTrailingLine(el);
+  finishFitAll([el]);
+}
+
+/**
+ * The finishing pass for a whole grid at once. Tricky logic: measuring one card at a time
+ * (write a size, read the lines, next card) makes the browser lay the page out again for every
+ * read, which took hundreds of milliseconds on a card with many examples. Here every card is
+ * read first, then every probe / size is written, then everything is read again, so the page
+ * is laid out a handful of times per grid. Each card still gets exactly the result of the
+ * one-card pass: a translation's line count depends only on its own width and size.
+ */
+function finishFitAll(els: readonly HTMLElement[]) {
+  const open = els.filter(el => !(meaningElement(el)?.style.fontSize || pinyinElement(el)?.style.fontSize));
+  // Read phase: nothing is written until every card has been measured.
+  const clipped = open.filter(el => meaningClipped(el));
+  const candidates = open.flatMap(el => clipped.includes(el) ? [] : trailingCandidate(el));
+  // Write the hidden one-line probes for every card, then read them all together.
+  for (const item of candidates) for (const probe of item.probes) document.body.appendChild(probe);
+  let unresolved = candidates.filter(item => {
+    const widths = item.probes.map(probe => probe.getBoundingClientRect().width);
+    return trailingWordCount(item.lastWidth, widths) <= MAX_TRAILING_WORDS;
+  });
+  for (const item of candidates) for (const probe of item.probes) probe.remove();
+  // Keep the first size that removes the short last line; each step starts from the view's size.
+  for (const step of MEANING_FONT_STEPS) {
+    const tried = unresolved.filter(item => {
+      const size = meaningFontSize(item.base, step);
+      if (size === null) { item.meaning.style.removeProperty('font-size'); return false; }
+      item.meaning.style.fontSize = `${size}px`;
+      return true;
+    });
+    const joined = new Set(tried.filter(item => lineCount(item.meaning) < item.lines));
+    unresolved = unresolved.filter(item => !joined.has(item));
+  }
+  for (const item of unresolved) item.meaning.style.removeProperty('font-size');
+  for (const el of clipped) shrinkUntilUnclipped(el);
+}
+
+type TrailingCandidate = { meaning: HTMLElement; lines: number; lastWidth: number; base: number; probes: HTMLElement[] };
+
+/** One card's measurements for the short-last-line check (reads only), or nothing when it has
+ *  a single line, a single word or no measurable layout. */
+function trailingCandidate(open: HTMLElement): TrailingCandidate[] {
+  const meaning = meaningElement(open);
+  if (!meaning) return [];
+  const lines = lineCount(meaning);
+  if (lines < 2) return [];
+  const words = (meaning.textContent ?? '').trim().split(/\s+/).filter(Boolean);
+  if (words.length < 2) return [];
+  const lastWidth = lastLineWidth(meaning);
+  if (lastWidth === null) return [];
+  try {
+    const style = getComputedStyle(meaning);
+    const probes: HTMLElement[] = [];
+    for (let count = 1; count <= MAX_TRAILING_WORDS && count <= words.length; count += 1) probes.push(inlineProbe(style, words.slice(-count).join(' ')));
+    return [{ meaning, lines, lastWidth, base: parseFloat(style.fontSize) || 0, probes }];
+  } catch {
+    return []; // measurement unavailable (tests)
+  }
 }
 
 /* ---- Row sync -------------------------------------------------------------------------------
@@ -222,7 +278,7 @@ function flushRows() {
     for (const [index, c] of cards.entries()) {
       if (!own.get(c) && stacked[index]) { c.el.dataset['stacked'] = ''; resetTextFonts(c.el); c.rowStacked = true; }
     }
-    for (const c of cards) if (!c.fit) finishFit(c.el);
+    finishFitAll(cards.filter(c => !c.fit).map(c => c.el));
     syncSmallCardHeadBands(cards.map(c => c.el));
   }
 }
@@ -393,42 +449,6 @@ function resetMeaningFont(open: HTMLElement) {
   meaningElement(open)?.style.removeProperty('font-size');
 }
 
-/**
- * Shrink the translation until a last line of one or two words joins the line above, keeping the
- * first size that removes it. The trigger is measured once, at the view's size, so the search
- * only ever aims at the line the user is asking about.
- */
-function shrinkTrailingLine(open: HTMLElement) {
-  const meaning = meaningElement(open);
-  if (!meaning) return;
-  resetMeaningFont(open);
-  const lines = lineCount(meaning);
-  if (lines < 2) return;
-  const trailing = trailingWordsOnLastLine(meaning);
-  if (trailing === null || trailing > MAX_TRAILING_WORDS) return;
-  for (const step of MEANING_FONT_STEPS) {
-    resetMeaningFont(open);
-    if (!applyMeaningFont(open, step)) continue;
-    if (lineCount(meaning) < lines) return;
-  }
-  resetMeaningFont(open);
-}
-
-/** Words on the translation's last line, or null when either measurement is unavailable. */
-function trailingWordsOnLastLine(el: HTMLElement): number | null {
-  const words = (el.textContent ?? '').trim().split(/\s+/).filter(Boolean);
-  if (words.length < 2) return null;
-  const lastWidth = lastLineWidth(el);
-  if (lastWidth === null) return null;
-  const widths: number[] = [];
-  for (let count = 1; count <= MAX_TRAILING_WORDS && count <= words.length; count += 1) {
-    const width = inlineWidth(el, words.slice(-count).join(' '));
-    if (width === null) return null;
-    widths.push(width);
-  }
-  return trailingWordCount(lastWidth, widths);
-}
-
 /** Width of the translation's lowest line box, or null when nothing is laid out. */
 function lastLineWidth(el: HTMLElement): number | null {
   try {
@@ -445,30 +465,23 @@ function lastLineWidth(el: HTMLElement): number | null {
   }
 }
 
-/** Width the same text would need on one line, in the translation's own font. */
-function inlineWidth(el: HTMLElement, text: string): number | null {
-  try {
-    const style = getComputedStyle(el);
-    const probe = document.createElement('span');
-    probe.style.fontFamily = style.fontFamily;
-    probe.style.fontSize = style.fontSize;
-    probe.style.fontWeight = style.fontWeight;
-    probe.style.fontStyle = style.fontStyle;
-    probe.style.fontVariant = style.fontVariant;
-    probe.style.letterSpacing = style.letterSpacing;
-    probe.style.textTransform = style.textTransform;
-    probe.style.whiteSpace = 'pre';
-    probe.style.position = 'absolute';
-    probe.style.visibility = 'hidden';
-    probe.style.left = '-9999px';
-    probe.textContent = text;
-    document.body.appendChild(probe);
-    const width = probe.getBoundingClientRect().width;
-    probe.remove();
-    return width;
-  } catch {
-    return null;
-  }
+/** Hidden probe holding the same text on one line, in the translation's own font; the caller
+ *  attaches it, reads its width and removes it again. */
+function inlineProbe(style: CSSStyleDeclaration, text: string): HTMLElement {
+  const probe = document.createElement('span');
+  probe.style.fontFamily = style.fontFamily;
+  probe.style.fontSize = style.fontSize;
+  probe.style.fontWeight = style.fontWeight;
+  probe.style.fontStyle = style.fontStyle;
+  probe.style.fontVariant = style.fontVariant;
+  probe.style.letterSpacing = style.letterSpacing;
+  probe.style.textTransform = style.textTransform;
+  probe.style.whiteSpace = 'pre';
+  probe.style.position = 'absolute';
+  probe.style.visibility = 'hidden';
+  probe.style.left = '-9999px';
+  probe.textContent = text;
+  return probe;
 }
 
 /** Rendered line count of an element's inline content (clusters line-box tops). */

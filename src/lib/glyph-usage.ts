@@ -19,13 +19,48 @@ export type GlyphUsage = { word: Word; sentence: boolean; matchedGlyph: string }
 export function characterWords(glyph: string, items: Word[], includeTraditional = false): Word[] {
   if (Array.from(glyph).length !== 1) return [];
   const seen = new Set<string>();
-  return items.filter(word => {
+  return wordsAt(items, wordGlyphIndex(items).headword.get(glyph)).filter(word => {
     if (vocabularyKind(word) !== 'word' || !includeScript(word.script, includeTraditional)
-      || (Array.from(word.hanzi).length < 2 && word.hskId == null)
-      || !word.hanzi.includes(glyph) || seen.has(word.id)) return false;
+      || (Array.from(word.hanzi).length < 2 && word.hskId == null) || seen.has(word.id)) return false;
     seen.add(word.id);
     return true;
   });
+}
+
+/* ---- Shared character index -------------------------------------------------------------------
+ * Every card, grid indicator and detail section asks "which records contain this character?".
+ * Scanning the whole vocabulary for each question made opening or switching a card slow, so the
+ * positions are indexed once per word list (WeakMap: a new list, e.g. after more vocabulary
+ * loads, gets its own index and the old one is collected). Positions are ascending, so results
+ * keep the list's recorded order exactly as the full scan did; matching stays exact code points
+ * of the recorded headword / sentence text, never script substitutes. */
+type GlyphIndex = { headword: Map<string, number[]>; sentence: Map<string, number[]> };
+const glyphIndexes = new WeakMap<Word[], GlyphIndex>();
+function wordGlyphIndex(items: Word[]): GlyphIndex {
+  const hit = glyphIndexes.get(items);
+  if (hit) return hit;
+  const index: GlyphIndex = { headword: new Map(), sentence: new Map() };
+  const add = (map: Map<string, number[]>, text: string | undefined, position: number) => {
+    if (!text) return;
+    for (const glyph of new Set(Array.from(text))) {
+      const list = map.get(glyph);
+      if (list) list.push(position);
+      else map.set(glyph, [position]);
+    }
+  };
+  items.forEach((word, position) => { add(index.headword, word.hanzi, position); add(index.sentence, word.sentence, position); });
+  glyphIndexes.set(items, index);
+  return index;
+}
+function wordsAt(items: Word[], positions: readonly number[] | undefined): Word[] {
+  return (positions ?? []).flatMap(position => { const word = items[position]; return word ? [word] : []; });
+}
+/** Records whose text contains any of `glyphs`, in the list's recorded order. */
+function wordsContaining(items: Word[], map: Map<string, number[]>, glyphs: ReadonlySet<string>): Word[] {
+  if (glyphs.size === 1) return wordsAt(items, map.get([...glyphs][0] ?? ''));
+  const positions = new Set<number>();
+  for (const glyph of glyphs) for (const position of map.get(glyph) ?? []) positions.add(position);
+  return wordsAt(items, [...positions].sort((a, b) => a - b));
 }
 const containsComponent = (node: DecompositionNode, glyph: string): boolean => node.glyph === glyph || Boolean(node.children?.some(child => containsComponent(child, glyph)));
 
@@ -176,14 +211,17 @@ export function glyphUsage(entry: LibraryEntry, kind: LibraryKind, items: Word[]
     for (const parent of glyphParentCharacters(entry, kind, characters, includeTraditional)) glyphs.add(parent.hanzi);
   }
   const seen = new Set<string>();
+  const used = new Set<string>();
   const results: GlyphUsage[] = [];
+  const index = wordGlyphIndex(items);
   for (const sentence of [true, false]) {
-    for (const word of items) {
+    for (const word of wordsContaining(items, sentence ? index.sentence : index.headword, glyphs)) {
       if (!includeScript(word.script, includeTraditional)) continue;
       const text = sentence ? word.sentence : word.hanzi;
       const matchedGlyph = Array.from(text).find(glyph => glyphs.has(glyph));
-      if (!text || !matchedGlyph || seen.has(text) || results.some(result => result.word.id === word.id)) continue;
+      if (!text || !matchedGlyph || seen.has(text) || used.has(word.id)) continue;
       seen.add(text);
+      used.add(word.id);
       results.push({ word, sentence, matchedGlyph });
       if (results.length >= limit) return results;
     }

@@ -8,4 +8,5 @@
 - [ ] 了 le and 啊 a: need the owner to listen; no other exact recording exists.
 
 - [x] Show the main card first, then preload its selectable forms; immediate switches reuse pending loads.
-- [x] Verify cached switching, exact identities, and retained Recall/filter state. Data is warm; the measured card redraw still takes about 1.1 seconds.
+- [x] Verify cached switching, exact identities, and retained Recall/filter state.
+- [x] Reuse word and character lookups and measure example cards together, so a warm form switch redraws in about 0.2–0.4 seconds in the preview.
