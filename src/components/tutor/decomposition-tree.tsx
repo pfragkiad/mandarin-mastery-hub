@@ -64,6 +64,42 @@ function LayoutIcon({ operator }: { operator: string }) {
   </svg>;
 }
 
+/** Which slot of its parent layout a part fills: the layout operator plus the child's
+ * recorded order. Sources name slots differently (outer/inner vs upper-left-enclosure/
+ * inside), but the operator and child order fix the slot, so the icon never parses names. */
+type LayoutSlot = { operator: string; index: number };
+const SPLIT_SLOTS: Record<string, readonly [number, number, number, number][]> = {
+  '⿰': [[3, 3, 8, 18], [13, 3, 8, 18]], '⿱': [[3, 3, 18, 8], [3, 13, 18, 8]],
+  '⿲': [[3, 3, 5, 18], [9.5, 3, 5, 18], [16, 3, 5, 18]], '⿳': [[3, 3, 18, 5], [3, 9.5, 18, 5], [3, 16, 18, 5]],
+  '⿻': [[3, 3, 13, 13], [8, 8, 13, 13]],
+};
+/** Compact stand-in for a position name (top, bottom, outer…) used when structure names
+ * are hidden: the parent's layout drawn faintly with this part's slot emphasised. Returns
+ * null for layouts without a drawable slot (mirrored, rotated, subtracted), whose
+ * recorded name then stays visible. */
+function positionIcon(slot: LayoutSlot | undefined, name: string): ReactNode {
+  if (!slot) return null;
+  const props = { className: 'decomposition-position-icon', viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', strokeWidth: 2, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const, role: 'img', 'aria-label': name };
+  const split = SPLIT_SLOTS[slot.operator];
+  if (split) {
+    if (!split[slot.index]) return null;
+    return <svg {...props}>{split.map(([x, y, width, height], i) => <rect key={i} x={x} y={y} width={width} height={height} rx="1.5" {...(i === slot.index ? { fill: 'currentColor' } : { opacity: 0.35 })}/>)}</svg>;
+  }
+  const frame = slot.operator === '⿴' ? 'M3 3H21V21H3Z' : enclosurePaths[slot.operator];
+  if (!frame || slot.index > 1) return null;
+  return <svg {...props}>
+    <path d={frame} {...(slot.index === 0 ? {} : { opacity: 0.35 })}/>
+    <rect x="9" y="9" width="6" height="6" rx="1" {...(slot.index === 1 ? { fill: 'currentColor' } : { opacity: 0.35 })}/>
+  </svg>;
+}
+/** A row's position label: the recorded name, plus its slot icon when one can be drawn.
+ * CSS shows the name normally and swaps to the icon while structure names are hidden;
+ * the name stays in the DOM so recorded text is unchanged. */
+function PositionLabel({ position, slot }: { position: string; slot?: LayoutSlot | undefined }) {
+  const icon = positionIcon(slot, position);
+  return <span className={`decomposition-position${icon ? ' has-icon' : ''}`} title={icon ? position : undefined}>{icon}<span className="decomposition-position-name">{position}</span></span>;
+}
+
 /** Speaker for a decomposition component's own pronunciation. A Kangxi variant form
  *  with no recorded name presents the family heading's name and reading, exactly like
  *  the radical cards; a form with nothing recorded keeps its control disabled. */
@@ -152,7 +188,7 @@ function useUnicodeGraphicalPseudoTranslation(glyph: string, enabled: boolean, i
 }
 
 const ROOT_PATH: readonly number[] = [];
-function DecompositionNodeRow({ node, owner, scope, identified, standIns, path, ancestors, prefix, after }: { prefix?: ReactNode; after?: ReactNode; ancestors: readonly string[]; node: ExtendedNode; owner?: string | undefined; scope?: DecompositionScope | undefined; identified?: IdentifiedForms | undefined; standIns?: StandIns | undefined; path: readonly number[] }) {
+function DecompositionNodeRow({ node, owner, scope, identified, standIns, path, ancestors, prefix, after, slot }: { slot?: LayoutSlot | undefined; prefix?: ReactNode; after?: ReactNode; ancestors: readonly string[]; node: ExtendedNode; owner?: string | undefined; scope?: DecompositionScope | undefined; identified?: IdentifiedForms | undefined; standIns?: StandIns | undefined; path: readonly number[] }) {
   const { preferences } = useWorkspace();
   const hints = useLessonHints();
   const resolve = useContext(ExtensionContext);
@@ -227,7 +263,7 @@ function DecompositionNodeRow({ node, owner, scope, identified, standIns, path, 
   const relationshipQuery: GraphicalRelationshipQuery | null = scope && (numbered || isUnlistedUnicode)
     ? { ...scope, token: node.glyph, path }
     : isUnlistedUnicode ? { partId: unicodeGraphicalId(node.glyph) } : null;
-  if (numbered) return <li className="decomposition-loading-stage"><div className="decomposition-node"><span>{node.position}</span><BabelStoneComponent token={node.glyph} relationshipQuery={scope ? relationshipQuery : undefined} structuralVariant={scope ? <GraphicalStructuralVariant query={relationshipQuery} parent={scope.parent} part={node.glyph} gTree={scope.gTree} structuralRadical={structuralRadicalAt(scope.parent, scope.hanziTree, scope.gTree, path)}/> : undefined}/></div></li>;
+  if (numbered) return <li className="decomposition-loading-stage"><div className="decomposition-node"><PositionLabel position={node.position} slot={slot}/><BabelStoneComponent token={node.glyph} relationshipQuery={scope ? relationshipQuery : undefined} structuralVariant={scope ? <GraphicalStructuralVariant query={relationshipQuery} parent={scope.parent} part={node.glyph} gTree={scope.gTree} structuralRadical={structuralRadicalAt(scope.parent, scope.hanziTree, scope.gTree, path)}/> : undefined}/></div></li>;
   // A bare ? (or ？) is a data gap in the recorded sources, not an error: give
   // the placeholder glyph a muted, dashed tile plus a tooltip saying so.
   const traditional = glyphScript(node.glyph) === 'Traditional';
@@ -312,5 +348,5 @@ function DecompositionNodeRow({ node, owner, scope, identified, standIns, path, 
     // outer span and the glyph-fit scale only ever touches the inner <strong>, so an
     // unlinked part (ノ in 丷) never grows its border and matches its linked siblings.
     : <span lang="zh-CN" className={`decomposition-glyph decomposition-glyph-static${traditional ? ' traditional-character' : ''}${isRadical ? ' is-radical' : ''}${unknownPart ? ' decomposition-glyph-unknown' : ''}`} title={unknownPart ? 'Part not recorded in the source data' : undefined} aria-label={unknownPart ? 'Unknown or missing part' : undefined}><strong ref={tileTextRef} style={glyphFitStyle}>{unknownPart ? <UnknownPartMark glyph={shownGlyph}/> : shownGlyph}</strong>{stamp}</span>;
-  return <li className={`decomposition-loading-stage${prefix ? " decomposition-owning-root" : ""}${IDS_LAYOUTS[node.glyph] ? " decomposition-operator" : ""}`}><div className="decomposition-node">{node.position ? <span>{node.position}</span> : null}{prefix}{(children?.length || candidate) ? <Button variant="ghost" size="icon" className="decomposition-expand" aria-expanded={Boolean(children?.length && !closed)} aria-label={`${children?.length && !closed ? 'Collapse' : 'Expand'} ${node.glyph} decomposition`} onClick={() => { void toggleNode(); }}><ChevronRight className={children?.length && !closed ? 'is-open' : ''}/></Button> : null}{IDS_LAYOUTS[node.glyph] ? <div className="decomposition-layout" aria-label={`${IDS_LAYOUTS[node.glyph]} structure`}><LayoutIcon operator={node.glyph}/><small>{IDS_LAYOUTS[node.glyph]}</small></div> : <div className="decomposition-part">{glyph}<small className="decomposition-facts"><span className="decomposition-facts-row">{/* Omit the empty pronunciation slot so its flex gap never indents a classification-only row. */}{(pinyin || spoken) ? <span className="decomposition-pronunciation">{spoken && reading && pinyin === reading && hasReadingOptions(spoken, reading) ? <MultiReadingSpeakers spoken={spoken} reading={reading} variant="inline"/> : <>{pinyin ? <span className="pinyin">{pinyin}</span> : null}{spoken ? <NodeAudio glyph={node.glyph} spoken={spoken} reading={reading} recording={Boolean(recording)} available={available}/> : null}</>}</span> : null}{standIn ? <span className="decomposition-classification">Modern shape</span> : context.radicals.length ? context.radicals.map(radical => <HintPill key={radical.id} className="word-hsk-id radical-tag" title={radicalTitle ?? `Kangxi radical #${radical.number}`}>Radical #{radical.number}</HintPill>) : !dictionary ? <span className="decomposition-classification">{classification}</span> : null}{traditional && <HintPill className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</HintPill>}</span>{standIn && <span className="decomposition-meaning"><StandInNote standIn={standIn}/></span>}{(dictionary || fallback?.meaning) ? <span className="decomposition-meaning"><MeaningText text={dictionary || fallback?.meaning || ''} qualifierPills="senses"/>{dictionary && exactRecord && card && !shared && !fallback && <CharacterMeaningsBadge glyph={node.glyph} reading={card.pinyin} meaning={card.meaning} kind={card.kind}/>}</span> : null}{isUnlistedUnicode && <GraphicalStructuralVariant query={relationshipQuery} parent={scope?.parent ?? null} part={scope ? node.glyph : null} gTree={scope?.gTree} structuralRadical={(scope ? structuralRadicalAt(scope.parent, scope.hanziTree, scope.gTree, path) : null)}/>}</small></div>}</div>{loading && <div className="decomposition-wait-overlay"><SectionPlaceholder heading={null} label="Extending decomposition" shape="text" rows={2}/></div>}{children?.length ? <ul hidden={closed}>{children.map((child, i) => <DecompositionNodeRow key={`${child.position}-${i}`} node={child} owner={graft ? node.glyph : childOwner(node, owner)} scope={graft ? undefined : scope} identified={graft ? undefined : identified} standIns={graft ? undefined : standIns} path={graft ? [] : [...path, i]} ancestors={graft ? [...ancestors, node.glyph] : ancestors}/> )}</ul> : null}{after}</li>;
+  return <li className={`decomposition-loading-stage${prefix ? " decomposition-owning-root" : ""}${IDS_LAYOUTS[node.glyph] ? " decomposition-operator" : ""}`}><div className="decomposition-node">{node.position ? <PositionLabel position={node.position} slot={slot}/> : null}{prefix}{(children?.length || candidate) ? <Button variant="ghost" size="icon" className="decomposition-expand" aria-expanded={Boolean(children?.length && !closed)} aria-label={`${children?.length && !closed ? 'Collapse' : 'Expand'} ${node.glyph} decomposition`} onClick={() => { void toggleNode(); }}><ChevronRight className={children?.length && !closed ? 'is-open' : ''}/></Button> : null}{IDS_LAYOUTS[node.glyph] ? <div className="decomposition-layout" aria-label={`${IDS_LAYOUTS[node.glyph]} structure`}><LayoutIcon operator={node.glyph}/><small>{IDS_LAYOUTS[node.glyph]}</small></div> : <div className="decomposition-part">{glyph}<small className="decomposition-facts"><span className="decomposition-facts-row">{/* Omit the empty pronunciation slot so its flex gap never indents a classification-only row. */}{(pinyin || spoken) ? <span className="decomposition-pronunciation">{spoken && reading && pinyin === reading && hasReadingOptions(spoken, reading) ? <MultiReadingSpeakers spoken={spoken} reading={reading} variant="inline"/> : <>{pinyin ? <span className="pinyin">{pinyin}</span> : null}{spoken ? <NodeAudio glyph={node.glyph} spoken={spoken} reading={reading} recording={Boolean(recording)} available={available}/> : null}</>}</span> : null}{standIn ? <span className="decomposition-classification">Modern shape</span> : context.radicals.length ? context.radicals.map(radical => <HintPill key={radical.id} className="word-hsk-id radical-tag" title={radicalTitle ?? `Kangxi radical #${radical.number}`}>Radical #{radical.number}</HintPill>) : !dictionary ? <span className="decomposition-classification">{classification}</span> : null}{traditional && <HintPill className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</HintPill>}</span>{standIn && <span className="decomposition-meaning"><StandInNote standIn={standIn}/></span>}{(dictionary || fallback?.meaning) ? <span className="decomposition-meaning"><MeaningText text={dictionary || fallback?.meaning || ''} qualifierPills="senses"/>{dictionary && exactRecord && card && !shared && !fallback && <CharacterMeaningsBadge glyph={node.glyph} reading={card.pinyin} meaning={card.meaning} kind={card.kind}/>}</span> : null}{isUnlistedUnicode && <GraphicalStructuralVariant query={relationshipQuery} parent={scope?.parent ?? null} part={scope ? node.glyph : null} gTree={scope?.gTree} structuralRadical={(scope ? structuralRadicalAt(scope.parent, scope.hanziTree, scope.gTree, path) : null)}/>}</small></div>}</div>{loading && <div className="decomposition-wait-overlay"><SectionPlaceholder heading={null} label="Extending decomposition" shape="text" rows={2}/></div>}{children?.length ? <ul hidden={closed}>{children.map((child, i) => <DecompositionNodeRow key={`${child.position}-${i}`} node={child} slot={IDS_LAYOUTS[node.glyph] ? { operator: node.glyph, index: i } : undefined} owner={graft ? node.glyph : childOwner(node, owner)} scope={graft ? undefined : scope} identified={graft ? undefined : identified} standIns={graft ? undefined : standIns} path={graft ? [] : [...path, i]} ancestors={graft ? [...ancestors, node.glyph] : ancestors}/> )}</ul> : null}{after}</li>;
 }

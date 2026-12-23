@@ -1048,6 +1048,14 @@ html:root .decomposition-trees > p.enrichment-expression > small { font-size: va
 .hide-structure-names .decomposition-tree li:not(.decomposition-operator) > ul:has(> li.decomposition-operator) { margin-left: 0; padding-left: 0; }
 .hide-structure-names .decomposition-tree li:not(.decomposition-operator) > ul > li.decomposition-operator > ul { margin-left: var(--decomposition-chevron-centre); }
 .hide-structure-names .decomposition-tree li:not(.decomposition-operator) > .decomposition-node:has(+ ul:not([hidden]) > li.decomposition-operator)::after { content: ''; position: absolute; left: var(--decomposition-chevron-centre); top: calc(50% + 16px); height: calc(50% - 16px + var(--record-tile-gap)); border-left: 1px solid var(--border); pointer-events: none; }
+/* Position names (top, bottom, outer…) are structure names too: while hidden, a
+   small grey slot icon replaces each one, so nested rows indent far less. Labels
+   without a drawable slot keep their recorded text and the shared label column. */
+.decomposition-position-icon { display: none; width: 22px; height: 22px; color: var(--muted-foreground); }
+.hide-structure-names .decomposition-node > .decomposition-position.has-icon { display: inline-flex; width: 22px; min-width: 22px; }
+.hide-structure-names .decomposition-position.has-icon > .decomposition-position-icon { display: block; }
+.hide-structure-names .decomposition-position.has-icon > .decomposition-position-name { display: none; }
+.hide-structure-names .decomposition-tree li:has(> .decomposition-node > .decomposition-position.has-icon) { --decomposition-chevron-centre: 44px; }
 @media (prefers-reduced-motion: reduce) { .decomposition-wait-overlay { animation-duration: 1ms; } }
 
 .decomposition-tree { min-width: 0; }
@@ -1062,6 +1070,7 @@ html:root .decomposition-trees > p.enrichment-expression > small { font-size: va
   .decomposition-node { flex-wrap: wrap; gap: 6px; }
   /* The row gap is 6px here, so the nested chevron centre sits 4px further left. */
   .hide-structure-names .decomposition-tree li:not(.decomposition-operator):not(.decomposition-owning-root) { --decomposition-chevron-centre: calc(max(42px, var(--decomposition-label-width, 0px)) + 18px); }
+  .hide-structure-names .decomposition-tree li:has(> .decomposition-node > .decomposition-position.has-icon) { --decomposition-chevron-centre: 40px; }
   .decomposition-node .decomposition-part { flex-wrap: wrap; }
 }
 
