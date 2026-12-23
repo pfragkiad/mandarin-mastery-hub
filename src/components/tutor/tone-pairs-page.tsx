@@ -28,7 +28,7 @@ import { wordRank } from '@/lib/word-frequency';
 //   selected pair/rule visible: a shadowing aid, not a scored quiz.
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from '@tanstack/react-router';
-import { ArrowDown, ChevronRight, BookOpen, Play } from 'lucide-react';
+import { ArrowDown, ArrowDownRight, ArrowDownToLine, ArrowUp, ChevronRight, BookOpen, Minus, Play } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { playRecordingAt, stopRecording, pronunciationRate, type RecordingSettle } from '@/lib/audio';
 import { words as vocabularyWords } from '@/lib/mandarin';
@@ -37,7 +37,7 @@ import { usePublishSections } from '@/lib/section-switch';
 import { hasRecording, loadPinyinData, recordingFor, soundId, toneMark, type PinyinData, type Tone } from '@/lib/pinyin-guide';
 import {
   DEFAULT_PAIR, DEFAULT_RULE, FIRST_TONES, RULE_ORDER, SECOND_TONES, TONE_RULES,
-  loadTonePairs, matrixPairOrder, neutralPitchNote, primarySpeakerOnly, pairLabel, pairPool, rulePool, resolveToneRule, selectedExample, toneLabel, tonesChanged, followingToneFilter, followingTonePool,
+  NEUTRAL_PITCH, loadTonePairs, matrixPairOrder, neutralPitchNote, primarySpeakerOnly, pairLabel, pairPool, rulePool, resolveToneRule, selectedExample, toneLabel, tonesChanged, followingToneFilter, followingTonePool,
   type TonePairData, type TonePairExample, type ToneRule, type ToneChangesSearch, type TonePairsSearch,
 } from '@/lib/tone-pairs';
 import { SourceInfo } from './source-info';
@@ -281,6 +281,15 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
   </div>;
 }
 
+/** Pitch symbol for a neutral ending, one per recorded description in NEUTRAL_PITCH
+ * (fairly low, in the middle, higher, at its lowest). It pictures the description only;
+ * no tone label changes. */
+const NEUTRAL_PITCH_ICON = { 1: ArrowDownRight, 2: Minus, 3: ArrowUp, 4: ArrowDownToLine } as const;
+function NeutralPitchMark({ first }: { first: 1 | 2 | 3 | 4 }) {
+  const Icon = NEUTRAL_PITCH_ICON[first];
+  return <span className="tone-pair-change tone-neutral-pitch" title={`Neutral syllable sits ${NEUTRAL_PITCH[first]}`}> → <Icon size={13} strokeWidth={2.4} aria-hidden="true"/></span>;
+}
+
 /** 4 × 5 grid of dictionary tone pairs; each cell shows its first word (hidden in Listen first). */
 export function PairMatrix({ data, pair, hidden, onPick }: { data: TonePairData; pair: string; hidden: boolean; onPick: (pair: string) => void }) {
   return <section className="tone-matrix-section" aria-label="Tone pairs">
@@ -299,14 +308,18 @@ export function PairMatrix({ data, pair, hidden, onPick }: { data: TonePairData;
           // and their tile header shows the change (3 + 3 → 2 + 3).
           const changedWord = words.find(tonesChanged);
           const changes = Boolean(changedWord);
-          return <div key={key} className={`tone-matrix-cell${pair === key ? ' is-selected' : ''}${changes ? ' is-tone-change' : ''}`} title={changes ? 'Changes tone in speech' : undefined}>
-            <button type="button" data-sound-group={key} className="tone-matrix-cell-trigger" aria-pressed={pair === key} aria-label={`${pairLabel(key)}; ${words.length} words${changes ? '; changes tone in speech' : ''}`} onClick={() => {
+          // Neutral endings change no tone label, but their pitch depends on the tone before:
+          // a fainter glow than 3 + 3, and the header pictures the recorded description.
+          const neutral = second === 5;
+          const pitch = neutral ? `Neutral syllable sits ${NEUTRAL_PITCH[first]}` : undefined;
+          return <div key={key} className={`tone-matrix-cell${pair === key ? ' is-selected' : ''}${changes ? ' is-tone-change' : neutral ? ' is-neutral-pitch' : ''}`} title={changes ? 'Changes tone in speech' : pitch}>
+            <button type="button" data-sound-group={key} className="tone-matrix-cell-trigger" aria-pressed={pair === key} aria-label={`${pairLabel(key)}; ${words.length} words${changes ? '; changes tone in speech' : pitch ? `; ${pitch.toLowerCase()}` : ''}`} onClick={() => {
               // A matrix click is a new grid-originated browsing session. An old word-detail
               // return step must not hide the pair arrows or send Close back to Vocabulary.
               detailTrail.clear();
               onPick(key);
             }}/>
-            <span className="tone-matrix-code"><ToneDigit tone={first} compact/> + <ToneDigit tone={second} compact/>{changedWord && <span className="tone-pair-change"> → <ToneDigit tone={changedWord.expectedSpokenTones[0] ?? first} compact/> + <ToneDigit tone={changedWord.expectedSpokenTones[1] ?? second} compact/></span>}</span>
+            <span className="tone-matrix-code"><ToneDigit tone={first} compact/> + <ToneDigit tone={second} compact/>{changedWord && <span className="tone-pair-change"> → <ToneDigit tone={changedWord.expectedSpokenTones[0] ?? first} compact/> + <ToneDigit tone={changedWord.expectedSpokenTones[1] ?? second} compact/></span>}{neutral && !changedWord && <NeutralPitchMark first={first}/>}</span>
             {sample && <span className="tone-matrix-example">
               <span className="tone-matrix-word" lang="zh-CN">{hidden ? '••' : sample.headword}</span>
               {!hidden && <span className="tone-matrix-reading">
