@@ -3730,6 +3730,9 @@ html:root .pinyin-sound-sheet { --detail-sheet-default-width: 720px; }
 .pinyin-parts dt { text-transform: uppercase; color: var(--muted-foreground); }
 .pinyin-parts dd { color: var(--foreground); }
 .pinyin-note { color: var(--foreground); }
+/* Keep the warning readable beside a non-shrinking triangle as the card narrows. */
+.pinyin-neutral-warning { display: flex; align-items: flex-start; gap: 8px; }
+.pinyin-neutral-warning > svg { flex: none; margin-top: .25em; color: var(--muted-foreground); }
 /* Sound chart alone has an Initial/Final facts boundary. Its first following section
    receives that line; later sections and tone-page word banks use the shared gap only. */
 .pinyin-alikes, .pinyin-characters:not(.tone-sounds-bank, .pinyin-alikes ~ .pinyin-characters) { border-top: 1px solid var(--border); padding-top: 12px; }

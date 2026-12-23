@@ -6,7 +6,7 @@
 // The chosen syllable always opens in the floating window (PinyinSoundSheet) — at every
 // width — so the grid below keeps its full width and the card only ever grows downward.
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
-import { ArrowLeft, ChevronDown, ListMusic, Square, Volume2, VolumeX } from 'lucide-react';
+import { ArrowLeft, ChevronDown, ListMusic, Square, TriangleAlert, Volume2, VolumeX } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { SoundPlaybackRow } from './sound-playback-row';
 import { FINAL_GROUPS, INITIAL_GROUPS, chartFilterOptions, TONE_HINTS, TONE_NAMES, directSoundMatch, findSyllable, hasRecording, neutralRecording, matchesFinal, matchesInitial, matchesSyllable, soundAlikes, soundId, syllableTonesHint, sortSyllables, toneMark, type PinyinData, type PinyinSyllable, type Tone } from '@/lib/pinyin-guide';
@@ -344,7 +344,10 @@ export function PinyinPlayerPanel({ data, player, syllable, tone, slow, onSlow, 
   const sequencePlaying = player.sequencing;
   // A neutral tone sounds through one word's own recording (吧 for ba): say which word is
   // heard and credit its speaker, so the clip never reads as a syllable-set recording.
-  const neutral = current === 5 ? neutralRecording(data, syllable.base) : null;
+  // Warn whenever this card offers an exact neutral recording, even before it is selected.
+  // The recording is one example, not a fixed pitch to copy in every word.
+  const availableNeutral = neutralRecording(data, syllable.base);
+  const neutral = current === 5 ? availableNeutral : null;
   const neutralNote = neutral && <> · <span title={neutral.source}>recorded in <span lang="zh-CN">{neutral.word}</span></span></>;
   return <aside className={`pinyin-player${inSheet ? ' in-sheet' : ''}`} aria-label="Selected syllable">
     {/* Head, laid out like the other details windows: Back at the top left (the small-screen
@@ -383,6 +386,10 @@ export function PinyinPlayerPanel({ data, player, syllable, tone, slow, onSlow, 
         <ToneContour tone={t} /><span lang="zh-Latn-pinyin">{toneMark(syllable.base, t)}</span><small>{t === 5 ? 'Neutral' : `Tone ${t}`}</small>
       </button>;
     })}</div>
+    {availableNeutral && <p className="pinyin-note pinyin-neutral-warning" role="note" aria-label="Neutral tone in speech">
+      <TriangleAlert size={18} aria-hidden="true"/>
+      <span>The neutral tone has no fixed pitch. In words, it is higher or lower depending on the preceding tone, so it may sound different from this recording. See the neutral-tone examples in Tone changes.</span>
+    </p>}
     <SoundPlaybackRow slow={slow} onSlow={onSlow} showSpeed={false}>
       {/* One button whose two labels share a grid cell: the hidden one still
           reserves its width, so switching Play all ⇄ Stop never resizes it. */}

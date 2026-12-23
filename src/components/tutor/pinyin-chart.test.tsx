@@ -56,6 +56,24 @@ function Harness({ tone, onSelect }: { tone: Tone | null; onSelect: (base: strin
 afterEach(() => { cleanup(); vi.clearAllMocks(); localStorage.clear(); });
 
 describe('Sound card sound-alike pills', () => {
+  it('warns about contextual pitch whenever an exact neutral recording is available, even on another selected tone', () => {
+    const withNeutral: PinyinData = { ...data, neutral: { ba5: {
+      url: 'https://cdn/ba5.mp3', ms: 400, word: '吧', reading: 'ba', entryId: null,
+      hskIndex: null, source: 'test recording', license: 'test', recordingKind: 'word',
+    } } };
+    const player = { playing: null, sequencing: false, error: '', play: vi.fn(async () => {}), sequence: vi.fn(async () => {}), stop: vi.fn(), clearError: vi.fn() };
+    render(<PinyinPlayerPanel data={withNeutral} player={player} syllable={{ ...data.syllables[0]!, tones: [1, 2, 3, 4, 5] }} tone={1}
+      slow={false} onSlow={() => {}} onTone={() => {}} onPlayAll={() => {}} onSelect={() => {}} onLeave={() => {}} />);
+    const note = screen.getByRole('note', { name: 'Neutral tone in speech' });
+    expect(note).toHaveTextContent('depending on the preceding tone');
+    expect(note.querySelector('svg')).not.toBeNull();
+  });
+
+  it('does not warn when there is no neutral recording', () => {
+    render(<Harness tone={1} onSelect={vi.fn()} />);
+    expect(screen.queryByRole('note', { name: 'Neutral tone in speech' })).toBeNull();
+  });
+
   it('gives every case a speaker that plays its own recording without navigating', () => {
     const onSelect = vi.fn();
     render(<Harness tone={1} onSelect={onSelect} />);
