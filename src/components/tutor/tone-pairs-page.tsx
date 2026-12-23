@@ -37,7 +37,7 @@ import { usePublishSections } from '@/lib/section-switch';
 import { hasRecording, loadPinyinData, recordingFor, soundId, toneMark, type PinyinData, type Tone } from '@/lib/pinyin-guide';
 import {
   DEFAULT_PAIR, DEFAULT_RULE, FIRST_TONES, RULE_ORDER, SECOND_TONES, TONE_RULES,
-  NEUTRAL_PITCH, loadTonePairs, matrixPairOrder, neutralPitchNote, primarySpeakerOnly, pairLabel, pairPool, rulePool, resolveToneRule, selectedExample, toneLabel, tonesChanged, followingToneFilter, followingTonePool,
+  NEUTRAL_PITCH, NEUTRAL_PITCH_LEVEL, neutralPitchFirst, loadTonePairs, matrixPairOrder, neutralPitchNote, primarySpeakerOnly, pairLabel, pairPool, rulePool, resolveToneRule, selectedExample, toneLabel, tonesChanged, followingToneFilter, followingTonePool,
   type TonePairData, type TonePairExample, type ToneRule, type ToneChangesSearch, type TonePairsSearch,
 } from '@/lib/tone-pairs';
 import { SourceInfo } from './source-info';
@@ -187,7 +187,8 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
     chipStop.current(); chipPlayer.clearError();
     const mine = ++generation.current;
     const rate = pronunciationRate(slow);
-    const changed = tonesChanged(row);
+    // Tone + neutral words share the Written → Spoken flow: no label changes, only the described pitch.
+    const changed = tonesChanged(row) || neutralPitchFirst(row) !== null;
     setStatus({ kind: 'loading', text: '' });
     const playClip = (url: string) => new Promise<RecordingSettle>(resolve => {
       void playRecordingAt(url, rate, resolve).then(ok => {
@@ -387,6 +388,9 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
   useEffect(() => { ensureWordFrequency?.(); }, [ensureWordFrequency]);
   useEffect(() => { ensureVocabulary?.(); }, [ensureVocabulary]);
   const changed = tonesChanged(row);
+  // Tone + neutral: the Spoken row repeats the dictionary tones and only places the neutral
+  // syllable at its described pitch height; no tone label or reading is rewritten.
+  const neutralFirst = neutralPitchFirst(row);
   const wordsById = useMemo(() => new Map(vocabularyWords.map(word => [word.id, word])), [vocabularyVersion]);
   const toneCaption = (t: Tone) => (t === 5 ? 'Neutral' : `Tone ${t}`);
   // Written and spoken rows stay aligned by syllable occurrence. Only the authored
@@ -398,14 +402,15 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
     const id = base ? soundId(base, t) : null;
     const recorded = Boolean(base && chips.data && hasRecording(chips.data, base, t));
     const on = Boolean(id && chips.player.playing === id);
+    const pitched = spoken && t === 5 && neutralFirst !== null;
     const playing = (activeCard !== null && activeCard.row === rowKind && (activeCard.index === 'all' || activeCard.index === i)) || on;
     const label = hidden ? toneCaption(t) : (base ? toneMark(base, t) : (syllables[i] ?? toneCaption(t)));
     return <button key={i} type="button" disabled={!recorded}
       aria-label={recorded ? `Play ${label}` : `No recording for ${label}`}
       title={recorded ? `Play ${label}` : `No recording for ${label}`}
-      className={`pinyin-tone-button tone-${t} tone-pair-tile${spoken && row.citationTones[i] !== t ? ' is-changed' : ''}${playing ? ' is-current' : ''}`}
+      className={`pinyin-tone-button tone-${t} tone-pair-tile${(spoken && row.citationTones[i] !== t) || pitched ? ' is-changed' : ''}${playing ? ' is-current' : ''}`}
       onClick={() => { if (base && recorded && !on) chips.onPlay(base, t); }}>
-      <ToneContour tone={t}/><small>{toneCaption(t)}</small>{!hidden && <span className="pinyin tone-row-reading" lang="zh-Latn-pinyin">{syllables[i]}</span>}
+      <ToneContour tone={t} neutralLevel={pitched && neutralFirst ? NEUTRAL_PITCH_LEVEL[neutralFirst] : undefined}/><small>{pitched && neutralFirst ? `Neutral · ${NEUTRAL_PITCH[neutralFirst]}` : toneCaption(t)}</small>{!hidden && <span className="pinyin tone-row-reading" lang="zh-Latn-pinyin">{syllables[i]}</span>}
     </button>;
   });
   const groupTitle = mode === 'changes' && row.rule && row.rule !== 'third'
@@ -506,10 +511,17 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
             <div className="tone-pair-hero-group">{toneTiles(row.expectedSpokenTones, row.expectedSpokenSyllables, true)}</div>
           </div>
         </>}
+        {!changed && neutralFirst && <>
+          <span className="tone-pair-spoken-sep"><ArrowDown size={12} aria-hidden="true"/>becomes</span>
+          <div className="tone-pair-contour-row" aria-label={`Expected in speech: neutral syllable ${NEUTRAL_PITCH[neutralFirst]}`}>
+            <span className="eyebrow">Spoken <SourceInfo inline className="detail-footnote">Expected in speech · draft. The tones keep their labels; only the height of the neutral syllable is described, and it is not listening-reviewed. Playback uses the selected word’s unchanged whole-word recording.</SourceInfo></span>
+            <div className="tone-pair-hero-group">{toneTiles(row.citationTones, row.citationSyllables, true)}</div>
+          </div>
+        </>}
       </div>
       <SoundPlaybackRow slow={slow} onSlow={onSlow} showSpeed={false}>
         <Button variant="outline" size="sm" className="pinyin-playall" aria-label={`Play ${hidden ? 'the recording' : row.headword}`} title={`Play word · ${row.audio.speaker}`} onClick={onPlay}>
-          <span><Play aria-hidden="true"/>{changed ? 'Written → Spoken' : 'Play word'}</span>
+          <span><Play aria-hidden="true"/>{changed || neutralFirst ? 'Written → Spoken' : 'Play word'}</span>
         </Button>
       </SoundPlaybackRow>
       {(chips.error || status.kind === 'error') && <p className="tone-sounds-status pinyin-audio-error" role="status" aria-live="polite">{chips.error || status.text}</p>}

@@ -57,6 +57,15 @@ export const RULE_ORDER: ToneRule[] = ['third', 'yi-2', 'yi-4', 'bu', 'neutral-1
 /** Where a neutral second syllable sits after each first tone (teaching description, Chao's
  * relative heights 2 / 3 / 4 / 1). It describes pitch only; no tone label is changed. */
 export const NEUTRAL_PITCH: Record<1 | 2 | 3 | 4, string> = { 1: 'fairly low', 2: 'in the middle', 3: 'higher', 4: 'at its lowest' };
+/** Chao's relative height (1 lowest … 4 highest) of the neutral syllable after each first tone,
+ * the same teaching description as NEUTRAL_PITCH; used only to place the Spoken tile's dot. */
+export const NEUTRAL_PITCH_LEVEL: Record<1 | 2 | 3 | 4, 1 | 2 | 3 | 4> = { 1: 2, 2: 3, 3: 4, 4: 1 };
+/** First tone of a tone + neutral pair, or null for every other word. */
+export function neutralPitchFirst(e: Pick<TonePairExample, 'citationTones'>): 1 | 2 | 3 | 4 | null {
+  const first = e.citationTones[0];
+  if (e.citationTones.length !== 2 || e.citationTones[1] !== 5 || first === undefined || first === 5) return null;
+  return first;
+}
 export function neutralPitchNote(e: Pick<TonePairExample, 'citationTones'>): string | null {
   const first = e.citationTones[0];
   if (e.citationTones.length !== 2 || e.citationTones[1] !== 5 || first === undefined || first === 5) return null;
