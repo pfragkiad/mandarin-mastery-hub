@@ -8383,6 +8383,9 @@ html:root .finder-hits-list .finder-hit-text > .hit-kind { margin: 0; }
    on their centre line; on library cards it is also centred under the side rail's column. */
 html:root .card-open-action { flex: none; width: 32px; min-width: 32px; height: 32px; padding: 0; margin-left: auto; border-radius: 50%; color: var(--primary); border: 1.5px solid color-mix(in oklch, var(--primary) 70%, transparent); background: color-mix(in oklch, var(--primary) 14%, transparent); }
 html:root .card-open-action svg { width: 18px; height: 18px; }
+/* Main grid cards get a slightly larger target; List and small reference cards stay unchanged. */
+html:root .word-card:not(.record-row-card) > .word-card-bottom > .card-open-action { width: 36px; min-width: 36px; height: 36px; }
+html:root .word-card:not(.record-row-card) > .word-card-bottom > .card-open-action svg { width: 20px; height: 20px; }
 html:root .card-open-action:hover, html:root .card-open-action:focus-visible { color: var(--primary); border-color: var(--primary); background: color-mix(in oklch, var(--primary) 26%, transparent); }
 /* No recorded handwriting outline: Trace/Recall keep their slot, dimmed and struck like the Draw tab. */
 html:root .is-draw-unavailable .card-action-label, html:root .hint-record-actions .is-draw-unavailable > span { text-decoration: line-through; text-decoration-thickness: 1.5px; }
@@ -8391,6 +8394,7 @@ html:root .is-draw-unavailable .card-action-label, html:root .hint-record-action
 html:root .word-card .word-card-bottom:has(> .card-open-action) { display: flex; flex-wrap: nowrap; align-items: center; }
 html:root .word-card .word-card-bottom:has(> .card-open-action) > .card-labelled-actions { width: auto; flex: 1 1 0; }
 html:root .word-card.word-card.has-side-rail > .word-card-bottom:has(> .card-open-action) { margin-right: 0; padding-right: 14px; }
+html:root .word-card.word-card.has-side-rail:not(.record-row-card) > .word-card-bottom:has(> .card-open-action) { padding-right: 12px; }
 /* Ten or fewer library results: the paging rows (and the bottom divider) are blank but keep
    their space, so the first card stays where it is. A reshuffle action stays usable. */
 html:root .catalog-pagination.is-short-result { visibility: hidden; }
