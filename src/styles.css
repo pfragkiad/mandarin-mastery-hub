@@ -2292,6 +2292,11 @@ html:root .catalog-detail .catalog-mnemonic-fact dd { display: block; }
 .catalog-detail .catalog-detail-title { margin-bottom: 0; }
 .catalog-detail .word-detail-actions { margin: 14px 0 20px; }
 .catalog-detail .catalog-facts { padding-top: 20px; }
+/* Reversible wide-screen trial: avoid repainting a large live blur during drawing.
+   Keep the same dimming/modal behaviour and leave smaller screens/other dialogs alone. */
+@media (min-width: 1920px) {
+  .detail-sheet-overlay { backdrop-filter: none; }
+}
 .detail-sheet { position: fixed; z-index: 50; top: 24px; left: 50%; transform: translateX(-50%); width: min(var(--detail-sheet-width, var(--detail-sheet-default-width)), calc(100% - 32px)); max-height: calc(100dvh - 48px); padding: 0; display: flex; flex-direction: column; border: 1px solid var(--border); background: var(--card); color: var(--foreground); box-shadow: var(--shadow-soft); border-radius: var(--form-radius); gap: 0; overflow: visible; }
 /* Universal mockup grip: a solid pill outside the frame, separate from the inside
    scrollbar. The transparent 16px hit area is wider than the visible 6px pill. */

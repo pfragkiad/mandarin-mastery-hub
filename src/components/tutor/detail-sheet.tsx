@@ -462,7 +462,7 @@ export function DetailSheet({ open, title, label, position = -1, total = 0, neig
   const inList = fromGrid && position >= 0 && total > 0;
   const closeLabel = target ? `Close and return to ${target.label ?? 'the previous page'}` : 'Close and show card in list';
   return <Dialog modal open={open} onOpenChange={value => { if (!value) close(); }}>
-    <DialogPortal><DialogOverlay/><DialogPrimitive.Content className="detail-sheet" ref={resize.sheet}
+    <DialogPortal><DialogOverlay className="detail-sheet-overlay"/><DialogPrimitive.Content className="detail-sheet" ref={resize.sheet}
       style={resize.width === null ? undefined : { ['--detail-sheet-width' as string]: `${resize.width}px` }}
       onOpenAutoFocus={() => { returnFocus.current = document.activeElement instanceof HTMLElement ? document.activeElement : null; }}
       onCloseAutoFocus={event => { event.preventDefault(); if (returnFocus.current?.isConnected) returnFocus.current.focus({ preventScroll: true }); }}
