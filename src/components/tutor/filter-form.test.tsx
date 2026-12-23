@@ -275,3 +275,41 @@ describe('One contextual library Apply', () => {
     await waitFor(() => expect(apply).toHaveBeenCalledWith({ q: 'shi4', py: undefined, strokes: '12' }));
   });
 });
+
+
+describe('Independent search clear', () => {
+  it('keeps pending popover edits when clearing an applied search', async () => {
+    vi.stubGlobal('matchMedia', () => ({ matches: false, addEventListener: vi.fn(), removeEventListener: vi.fn() }));
+    const apply = vi.fn();
+    const props = { grouped: true, searchKey: 'q' as const, searchModeKey: 'py' as const, active: true, count: 10, onApply: apply, onClear: () => ({ q: 'shi4', py: 'exact' as const, strokes: '' }), filterFields: ({ draft, patch }: { draft: { strokes: string }; patch: (next: { strokes: string }) => void }) => <input aria-label="Stroke filter" value={draft.strokes} onChange={e => patch({ strokes: e.target.value })}/> };
+    type ClearDraft = { q: string; py: 'pinyin' | 'exact' | undefined; strokes: string };
+    const children = ({ draft, patch }: { draft: ClearDraft; patch: (next: { q: string } | { py: 'pinyin' | 'exact' | undefined }) => void }) => <PinyinSearchInput ariaLabel="Query" placeholder="Search" value={draft.q} onChange={q => patch({ q })} py={draft.py} onPyChange={py => patch({ py })}/>;
+    const view = render(<DraftFilterForm<ClearDraft> {...props} applied={{ q: 'shi4', py: 'exact', strokes: '10' }}>{children}</DraftFilterForm>);
+    fireEvent.click(screen.getByRole('button', { name: 'Filters' }));
+    fireEvent.change(screen.getByLabelText('Stroke filter'), { target: { value: '5' } });
+    fireEvent.click(screen.getByRole('button', { name: 'Close filters' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Clear search' }));
+    await waitFor(() => expect(apply).toHaveBeenCalledExactlyOnceWith({ q: '', py: 'exact', strokes: '10' }));
+    view.rerender(<DraftFilterForm<ClearDraft> {...props} applied={{ q: '', py: 'exact', strokes: '10' }}>{children}</DraftFilterForm>);
+    expect(screen.getByLabelText('Query')).toHaveValue('');
+    fireEvent.click(screen.getByRole('button', { name: 'Filters' }));
+    expect(screen.getByLabelText('Stroke filter')).toHaveValue('5');
+  });
+});
+
+
+it('popover clear retains unapplied search text and mode across the URL update', async () => {
+  vi.stubGlobal('matchMedia', () => ({ matches: true, addEventListener: vi.fn(), removeEventListener: vi.fn() }));
+  const clear = vi.fn(() => ({ q: 'shi4', py: 'pinyin' as 'pinyin' | 'exact' | undefined, strokes: '' }));
+  const props = { grouped: true, searchKey: 'q' as const, searchModeKey: 'py' as const, active: true, count: 10, onApply: vi.fn(), onClear: clear, filterFields: () => <span>Choices</span> };
+  const children = ({ draft, patch }: { draft: { q: string; py: 'pinyin' | 'exact' | undefined; strokes: string }; patch: (next: { q: string } | { py: 'pinyin' | 'exact' | undefined }) => void }) => <PinyinSearchInput ariaLabel="Query" placeholder="Search" value={draft.q} onChange={q => patch({ q })} py={draft.py} onPyChange={py => patch({ py })}/>;
+  const view = render(<DraftFilterForm {...props} applied={{ q: 'shi4', py: 'pinyin' as 'pinyin' | 'exact' | undefined, strokes: '10' }}>{children}</DraftFilterForm>);
+  fireEvent.change(screen.getByLabelText('Query'), { target: { value: 'he1' } });
+  fireEvent.click(screen.getByRole('button', { name: 'Exact' }));
+  fireEvent.click(screen.getByRole('button', { name: 'Filters' }));
+  fireEvent.click(screen.getByRole('button', { name: 'Clear filters' }));
+  expect(clear).toHaveBeenCalledOnce();
+  view.rerender(<DraftFilterForm {...props} applied={{ q: 'shi4', py: 'pinyin' as 'pinyin' | 'exact' | undefined, strokes: '' }}>{children}</DraftFilterForm>);
+  await waitFor(() => expect(screen.getByLabelText('Query')).toHaveValue('he1'));
+  expect(screen.getByRole('button', { name: 'Exact' })).toHaveAttribute('aria-pressed', 'true');
+});

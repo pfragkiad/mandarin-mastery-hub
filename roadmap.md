@@ -27,3 +27,5 @@
 
 - [x] Unify every Apply button and prevent filter popup horizontal overflow after draft changes; verify Glyphs, Vocabulary and global/Start search.
 - [x] Show one contextual Apply only: search edits in the search box, filter edits in Filters; never duplicate while the panel is open.
+
+- [x] Separate popover Clear filters from the search-box ×; preserve each other’s settings and verify both library pages.

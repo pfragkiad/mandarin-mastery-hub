@@ -31,7 +31,7 @@ vi.mock('./detail-sheet', () => ({ DetailSheet: () => null }));
 vi.mock('./record-kind-switch', () => ({ useGuestView: () => null }));
 vi.mock('./word-card', () => ({ WordCard: () => null, WordDetailContent: () => null }));
 vi.mock('./catalog-pagination', () => ({ CatalogPagination: () => null, StickyPagination: () => null }));
-vi.mock('./filter-form', () => ({ DraftFilterForm: () => null }));
+vi.mock('./filter-form', () => ({ DraftFilterForm: ({ active, onClear }: { active: boolean; onClear: () => unknown }) => active ? <button onClick={onClear}>Clear popover filters</button> : null }));
 vi.mock('./library-play-menu', () => ({ LibraryPlayMenu: () => null }));
 // Library action links need a router; this test isolates paging, not navigation.
 vi.mock('./library-tools', () => ({ LibraryTools: () => null }));
@@ -41,6 +41,17 @@ vi.mock('./source-info', async () => { const actual = await vi.importActual<type
 afterEach(() => { cleanup(); state.mode = 'all'; });
 
 describe('Vocabulary keyboard paging', () => {
+  it.each(['word', 'phrase', 'idiom'] as const)('%s popover clear preserves search text and mode', tab => {
+    const change = vi.fn();
+    const { getByRole } = render(<VocabularyPage tab={tab} initialQuery="shi4" py="exact" level="HSK 1" onFiltersChange={change}/>);
+    fireEvent.click(getByRole('button', { name: 'Clear popover filters' }));
+    expect(change).toHaveBeenCalledWith(expect.objectContaining({ q: 'shi4', py: 'exact', level: 'All levels', col: undefined }));
+  });
+  it('search alone does not offer popover clear', () => {
+    const { queryByRole } = render(<VocabularyPage initialQuery="shi4" py="exact"/>);
+    expect(queryByRole('button', { name: 'Clear popover filters' })).not.toBeInTheDocument();
+    expect(queryByRole('button', { name: 'Clear filters' })).not.toBeInTheDocument();
+  });
   it.each(['word', 'phrase', 'idiom'] as const)('%s library container cannot take focus', tab => {
     const { getByRole } = render(<VocabularyPage tab={tab} onWordOpen={vi.fn()}/>);
     const panel = getByRole('tabpanel');

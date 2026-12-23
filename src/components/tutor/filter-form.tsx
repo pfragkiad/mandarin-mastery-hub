@@ -110,6 +110,13 @@ export function FilterForm({ children, onApply, onReset, onClear, count, changed
  * up before the next keystroke and the draft-sync effect never rolls typing back. */
 export function DraftFilterForm<T extends object>({ applied, active, count, onApply, onClear, autoApply: autoApplyProp = false, live = false, showCount = true, resetLabel, clearPlacement = 'actions', children, filterFields, chips = [], searchKey, searchModeKey, grouped = false, historyScope, trailingActions }: { applied: T; active: boolean; count: number; onApply: (draft: T) => void; onClear: () => T; autoApply?: boolean; live?: boolean; showCount?: boolean; resetLabel?: string; /** 'heading' lets a section heading (the games' "Filters" line) carry the clear-all instead of the action row. */ clearPlacement?: FilterClearPlacement; children: (controls: ReturnType<typeof useDraftFilters<T>>) => ReactNode; filterFields?: (controls: ReturnType<typeof useDraftFilters<T>>) => ReactNode; chips?: { label: string; clear: Partial<T> }[]; /** Text field cleared by the phone search-box X (only the text; other filters and search modes stay). */ searchKey?: keyof T; /** Search-mode field (Pinyin/Exact) that alone never offers Apply while the search text is empty. */ searchModeKey?: keyof T; /** Grid pages: every width keeps the search on its own row and groups the filter fields behind one Filters button; the panel is a popover under that button on wide screens and a bottom sheet on small ones. */ grouped?: boolean; /** Independent cookie identity for this grid's submitted searches. */ historyScope?: string; /** Control placed in the shared action row immediately before the labelled clear-all, and before it in the phone Filters sheet. */ trailingActions?: ReactNode }) {
   const controls = useDraftFilters(applied);
+  // Keep unrelated pending edits across the applied URL update caused by either clear.
+  const pendingClearDraft = useRef<{ appliedKey: string; draft: T } | null>(null);
+  useEffect(() => {
+    if (pendingClearDraft.current?.appliedKey !== JSON.stringify(applied)) return;
+    controls.setDraft(pendingClearDraft.current.draft);
+    pendingClearDraft.current = null;
+  }, [JSON.stringify(applied)]);
   const history = useRecentSearches(historyScope);
   const applyDraft = (draft: T) => { if (searchKey) history.remember(String(draft[searchKey] ?? ''), searchModeKey && (draft[searchModeKey] === 'pinyin' || draft[searchModeKey] === 'exact') ? draft[searchModeKey] as 'pinyin' | 'exact' : 'all'); onApply(draft); };
   const recent = historyScope && searchKey ? <RecentSearches terms={history.terms} entries={history.entries} onClear={history.clear} onRemove={history.remove} onSelect={(term, mode) => controls.setDraft(previous => ({ ...previous, [searchKey]: term, ...(searchModeKey ? { [searchModeKey]: mode === 'all' ? undefined : mode } : {}) }))}/> : null;
@@ -150,17 +157,26 @@ export function DraftFilterForm<T extends object>({ applied, active, count, onAp
   // Clear applies immediately and returns the cleared values to the local draft;
   // Apply alone submits edited values to the owning page's URL/filter state.
   const renderControls = { ...controls, patch, setDraft };
-  // Phone search-box X: phones hide the desktop clear-all X, so typed or applied search text
-  // needs its own one-tap clear. It clears only the text: an applied search re-applies the
-  // applied filters without it (discarding nothing else); unapplied typing just empties the draft.
+  // Search-box X clears only text. Apply the currently applied popover choices,
+  // never pending edits, while retaining those pending edits in the local draft.
   const draftSearch = searchKey ? String(controls.draft[searchKey] ?? '') : '';
   const appliedSearch = searchKey ? String(applied[searchKey] ?? '') : '';
   const clearSearch = () => {
     if (!searchKey) return;
-    if (appliedSearch) { const next = { ...applied, [searchKey]: '' } as T; controls.setDraft(next); submit(next); }
-    else controls.setDraft(previous => ({ ...previous, [searchKey]: '' }));
+    controls.setDraft(previous => ({ ...previous, [searchKey]: '' }));
+    if (appliedSearch) {
+      const next = { ...applied, [searchKey]: '' } as T;
+      pendingClearDraft.current = { appliedKey: JSON.stringify(next), draft: { ...controls.draft, [searchKey]: '' } as T };
+      submit(next);
+    }
     // Keep the keyboard on the search box so the next query can be typed straight away.
     formRef.current?.querySelector<HTMLInputElement>('.search-field input')?.focus();
+  };
+  const clearPopover = () => {
+    const next = onClear();
+    const draft = { ...next, ...(searchKey ? { [searchKey]: controls.draft[searchKey] } : {}), ...(searchModeKey ? { [searchModeKey]: controls.draft[searchModeKey] } : {}) } as T;
+    pendingClearDraft.current = { appliedKey: JSON.stringify(next), draft };
+    controls.setDraft(draft);
   };
   // The same isolated drafts feed either desktop fields or a phone sheet.
   if ((small || grouped) && filterFields) {
@@ -169,7 +185,7 @@ export function DraftFilterForm<T extends object>({ applied, active, count, onAp
     const fields = sheetOpen ? <div className="library-sheet-fields">{filterFields(renderControls)}</div> : null;
     /* The actions row is always rendered with a reserved button height, so Apply,
        Reset and Clear appearing after an edit never resize the panel or shift its fields. */
-    const actions = <div className="library-sheet-actions">{trailingActions}{active && <Button variant="ghost" disabled={pending} onClick={() => { controls.setDraft(onClear()); setSheetOpen(false); }}><X/>Clear filters</Button>}{changed && resetLabel && <Button variant="ghost" disabled={pending} onClick={() => controls.setDraft(applied)}><RotateCcw/>{resetLabel}</Button>}{changed && <ApplyButton disabled={pending} onClick={() => { submit(controls.draft); setSheetOpen(false); }}/>}</div>;
+    const actions = <div className="library-sheet-actions">{trailingActions}{active && <Button variant="ghost" disabled={pending} onClick={() => { clearPopover(); setSheetOpen(false); }}><X/>Clear filters</Button>}{changed && resetLabel && <Button variant="ghost" disabled={pending} onClick={() => controls.setDraft(applied)}><RotateCcw/>{resetLabel}</Button>}{changed && <ApplyButton disabled={pending} onClick={() => { submit(controls.draft); setSheetOpen(false); }}/>}</div>;
     return <div className={`mobile-library-filters${grouped ? ' is-grouped' : ''}`}>
       <form ref={formRef} className="filter-bar shared-filter-form" aria-label="Search filters" onSubmit={event => { event.preventDefault(); submit(controls.draft); }}><SearchBoxActionsContext.Provider value={{ ...(historyScope ? { history, onSelect: (term, mode) => controls.setDraft(previous => ({ ...previous, ...(searchKey ? { [searchKey]: term } : {}), ...(searchModeKey ? { [searchModeKey]: mode === 'all' ? undefined : mode } : {}) })) } : {}), clear: clearSearch, apply: changed && searchChanged && !sheetOpen && !autoApply ? <ApplyButton type="submit" disabled={pending}/> : null }}>{children(renderControls)}</SearchBoxActionsContext.Provider>{!grouped && !sheetOpen && (changed || draftSearch || appliedSearch) && <span className="mobile-search-actions">{changed && <ApplyButton type="submit" disabled={pending}/>}{(draftSearch || appliedSearch) && <Button type="button" variant="ghost" size="icon" className="close-x" disabled={pending} aria-label="Clear search" title="Clear search" onClick={clearSearch}><X/></Button>}</span>}</form>
       <div className="mobile-filter-actions">
