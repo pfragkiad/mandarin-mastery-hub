@@ -131,6 +131,20 @@ export function trimTranslationPeriod(text: string): string {
 }
 
 /**
+ * A dictionary note saying that no meaning is recorded for a form ("Note: meaning unattested in
+ * historical dictionaries (…)"). It is not a translation, so every surface shows it as a grey
+ * italic note: the "Note:" prefix goes, the first letter is capitalised and the generic
+ * "(only pronunciation recorded)" tail is dropped, while any other bracketed detail (a suspected
+ * variant, a reading scope) stays. The recorded text itself is unchanged in data, search and (i).
+ */
+export function unattestedMeaningNote(text: string): string | null {
+  const match = /^Note:\s*(meaning unattested\b.*)$/isu.exec(text.trim());
+  if (!match) return null;
+  const body = match[1]!.replace(/\s*[（(]only pronunciation recorded[）)]\s*$/iu, '').replace(/\.$/, '');
+  return body.charAt(0).toUpperCase() + body.slice(1);
+}
+
+/**
  * One category/explanation policy covers every reading and library. Compact categories
  * become pills even after lexical text; explanatory grammar stays italic with or without
  * parentheses. Surrounding translations remain upright and keep their recorded text.
@@ -144,6 +158,8 @@ export function MeaningText({ text, hideHanzi = false, sentence = false, qualifi
   const hidden = useMeaningHanziHidden() || hideHanzi;
   const safeText = hidden ? maskMeaningHanzi(text) : text;
   const displayed = sentence ? safeText : trimTranslationPeriod(safeText);
+  const unattested = sentence ? null : unattestedMeaningNote(safeText);
+  if (unattested !== null) return <span className="meaning-unattested">{unattested}</span>;
   // Recognise the complete reference before label/prose segmentation splits its pinyin
   // parentheses away from the Hanzi and quoted translation (e.g. 子 → 椅子).
   const completeExample = stackExamples && !sentence ? stackedDictionaryExamples(displayed) : null;

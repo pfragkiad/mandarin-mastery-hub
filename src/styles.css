@@ -519,6 +519,8 @@ html .workspace.is-collapsed .help-link svg:last-child { display: none; }
 .practice-meaning { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; }.practice-text { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 9px; }.practice-text .pinyin, .practice-text .practice-translation { align-self: baseline; }
 .practice-meaning .pinyin { font-size: 15px; }
 .practice-translation { font-size: 13px; font-weight: 500; color: var(--foreground); }
+/* "Meaning unattested…" dictionary notes: grey italics wherever a meaning is drawn, at that surface's own size. */
+.meaning-unattested { font-style: italic; font-weight: 400; color: var(--muted-foreground); }
 .meaning-missing { font-size: 11px; font-style: italic; color: var(--muted-foreground); }
 .practice-kind { display: inline-flex; align-items: center; line-height: 1; margin-left: auto; border: 1px solid var(--border); border-radius: 999px; padding: 3px 9px; font-size: 8px; letter-spacing: 1px; text-transform: uppercase; color: var(--muted-foreground); }.practice-listen { width: 28px; height: 28px; margin-left: -4px; color: var(--muted-foreground); }.practice-text .practice-listen { align-self: center; margin-left: -3px; transform: translateY(3px); }.practice-intro .practice-text .practice-listen { transform: translateY(1px); }.practice-listen:not(:disabled):hover { color: var(--primary); }.audio-tts-only { opacity: .55; }.audio-tts-only:disabled, .audio-tts-only:disabled:hover { opacity: .35; cursor: default; pointer-events: none; }
 .picker-group { margin-bottom: 4px; }

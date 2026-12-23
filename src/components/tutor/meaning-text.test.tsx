@@ -148,3 +148,12 @@ describe("structured references inside meanings", () => {
     expect(html).not.toContain('Listen to');
   });
 });
+
+describe('unattested meaning notes', () => {
+  it('shows the note without its prefix or generic tail, keeping specific detail', async () => {
+    const { unattestedMeaningNote } = await import('./meaning-text');
+    expect(unattestedMeaningNote('Note: meaning unattested in historical dictionaries (only pronunciation recorded)')).toBe('Meaning unattested in historical dictionaries');
+    expect(unattestedMeaningNote('Note: meaning unattested in classical dictionaries (suspected variant of 稾)')).toBe('Meaning unattested in classical dictionaries (suspected variant of 稾)');
+    expect(unattestedMeaningNote('sound of gnawing or biting bones')).toBeNull();
+  });
+});
