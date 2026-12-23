@@ -4489,6 +4489,26 @@ html :is(.decomposition-glyph.is-radical.traditional-character,
     .tile-form.is-radical.traditional-character,
     .radical-form-choice.is-radical.is-traditional,
     .tile-stamp-radical.tile-stamp-traditional)::after { transform: translate(calc(.46 * (1em + 8px)), -46%); }
+/* Centre the identity pin on the same vertical axis as the copy stamp, independently
+   of either stamp's width (including the combined 繁部 pin). Keep its existing height.
+   The cross-tile 1-1 marker is separate and deliberately excluded. */
+html :is(.tile-form, .decomposition-glyph, .pinyin-character-glyph,
+    .radical-form-choice, .tile-stamp-traditional, .tile-stamp-radical):has(> .tile-copy) {
+  --identity-pin-y: -46%;
+}
+html .tile-form:has(> .tile-copy):not(.is-radical.traditional-character) { --identity-pin-y: -58%; }
+html .glyph-parent-card :is(.decomposition-glyph, .pinyin-character-glyph, .tile-form,
+    .radical-form-choice).is-radical:not(.traditional-character):not(.is-traditional):has(> .tile-copy) { --identity-pin-y: -24%; }
+html:root :is(.tile-form, .decomposition-glyph, .pinyin-character-glyph,
+    .radical-form-choice, .tile-stamp-traditional, .tile-stamp-radical):has(> .tile-copy)::after {
+  right: calc(var(--grid-card-copy-size, 20px) * .04);
+  transform: translate(50%, var(--identity-pin-y));
+}
+/* The independent click target follows the visible pin, not its former corner offset. */
+html :has(> .tile-copy) > .tile-stamp-hint {
+  right: calc(var(--grid-card-copy-size, 20px) * .04);
+  transform: translateX(50%);
+}
 /* The pin's two characters keep their own identity colours — 繁 Traditional purple, 部 radical
    gold — through a text-clipped gradient layered above the pin fill. `text` is not a valid box
    in the background shorthand, so the override uses background-image + a background-clip list;
