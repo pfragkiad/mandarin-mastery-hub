@@ -22,7 +22,7 @@ describe('modified-source duplicate presentation', () => {
     const sourceText = [gSource.textContent, hanzi.textContent];
     const switches = screen.getAllByRole('switch', { name: 'Structure names' });
     expect(switches).toHaveLength(2);
-    fireEvent.click(switches[0]!);
+    // Structure names start off (compact default); the first assertions cover that default.
     for (const toggle of switches) expect(toggle).toHaveAttribute('aria-checked', 'false');
     expect(container.querySelector('.hide-structure-names')).toContainElement(gSource);
     expect(container.querySelector('.hide-structure-names')).toContainElement(hanzi);

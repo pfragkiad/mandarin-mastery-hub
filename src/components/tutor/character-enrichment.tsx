@@ -55,7 +55,7 @@ export function RecordedDecomposition({ character, tree, status, record }: { cha
   const [fullAlternatives, setFullAlternatives] = useState<Record<number, ExtendedNode>>({});
   const [loading, setLoading] = useState<string | null>(null);
   // Presentation only: all recorded sources in this panel share the same choice.
-  const [structureNames, setStructureNames] = useState(true);
+  const [structureNames, setStructureNames] = useState(false); // compact by default (owner, 2026-12-23)
   const generation = useRef(0);
   useEffect(() => { generation.current++; setFullTree(null); setFullAlternatives({}); setLoading(null); }, [character, tree, record]);
   const displayTree = fullTree ?? tree;
