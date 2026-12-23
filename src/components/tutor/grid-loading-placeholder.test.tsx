@@ -1,9 +1,10 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { act, cleanup, render, screen, waitFor } from '@testing-library/react';
+import { act, cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { CharactersPage } from './characters-page';
 import { VocabularyPage } from './vocabulary';
 import { TooltipProvider } from '@/components/ui/tooltip';
 import * as catalogStore from '@/lib/catalog-store';
+import { SECONDARY_RESULTS_KEY } from '@/lib/secondary-reading-results';
 import type { Word } from '@/lib/mandarin';
 
 // jsdom ships neither observer; the page's card measurement hooks only need them to exist.
@@ -18,6 +19,8 @@ globalThis.IntersectionObserver = NoopObserver as unknown as typeof Intersection
 vi.mock('@tanstack/react-router', () => ({
   Link: ({ children }: { children?: React.ReactNode }) => <a>{children}</a>,
   useNavigate: () => () => {},
+  useLocation: () => '/characters',
+  useSearch: () => undefined,
   useRouter: () => ({ history: { back: () => {} } }),
 }));
 vi.mock('hanzi-writer', () => ({ default: { create: vi.fn() } }));
@@ -43,10 +46,41 @@ vi.mock('./workspace', () => ({
 }));
 vi.mock('./use-pronunciation-availability', () => ({ usePronunciationAvailability: () => true }));
 
-afterEach(() => { cleanup(); workspace.version = 0; workspace.items = []; workspace.frequencyLoaded = true; workspace.loadFrequency = () => Promise.resolve(); workspace.loadVocabulary = () => Promise.resolve([]); });
+afterEach(() => { cleanup(); localStorage.clear(); workspace.version = 0; workspace.items = []; workspace.frequencyLoaded = true; workspace.loadFrequency = () => Promise.resolve(); workspace.loadVocabulary = () => Promise.resolve([]); });
 
 // The root shell supplies the tooltip provider the page's hints rely on.
 const page = () => <TooltipProvider><CharactersPage search={{}} onSearch={() => {}} /></TooltipProvider>;
+
+// Exercise the real page's switch and storage, not just the generic draft form.
+describe('Secondary entries filter draft', () => {
+  it('keeps results and the remembered choice unchanged until Apply; Reset discards edits', async () => {
+    workspace.version = 1;
+    localStorage.setItem(SECONDARY_RESULTS_KEY, '0');
+    const change = vi.fn();
+    const { container } = render(<TooltipProvider><CharactersPage search={{ q: 'shi4', py: 'pinyin' }} onSearch={change}/></TooltipProvider>);
+    const cards = () => Number(container.querySelector('.catalog-page-range')?.textContent?.match(/of ([\d,]+)/)?.[1]?.replaceAll(',', ''));
+    const before = cards();
+    fireEvent.click(screen.getByRole('button', { name: 'Filters' }));
+    fireEvent.click(screen.getByRole('switch', { name: 'Secondary entries' }));
+    expect(cards()).toBe(before);
+    expect(localStorage.getItem(SECONDARY_RESULTS_KEY)).toBe('0');
+    expect(change).not.toHaveBeenCalled();
+    expect(screen.getByRole('button', { name: 'Apply' })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Reset' }));
+    expect(screen.getByRole('switch', { name: 'Secondary entries' })).toBeChecked();
+    expect(screen.queryByRole('button', { name: 'Apply' })).not.toBeInTheDocument();
+    expect(localStorage.getItem(SECONDARY_RESULTS_KEY)).toBe('0');
+    fireEvent.click(screen.getByRole('switch', { name: 'Secondary entries' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Apply' }));
+    await waitFor(() => expect(localStorage.getItem(SECONDARY_RESULTS_KEY)).toBe('1'));
+    await waitFor(() => expect(cards()).toBeLessThan(before));
+    expect(change).toHaveBeenCalledWith(expect.not.objectContaining({ hideSecondary: true }), false);
+    fireEvent.click(screen.getByRole('button', { name: 'Filters' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Clear filters' }));
+    await waitFor(() => expect(localStorage.getItem(SECONDARY_RESULTS_KEY)).toBe('0'));
+    await waitFor(() => expect(cards()).toBe(before));
+  });
+});
 
 describe('library grid loading skeleton', () => {
   it('shows one card skeleton in the grid while the catalogue is still loading', () => {
@@ -126,3 +160,4 @@ describe('vocabulary grid loading skeleton', () => {
     expect(container.querySelector('.catalog-results')?.getAttribute('aria-busy')).toBe('false');
   });
 });
+
