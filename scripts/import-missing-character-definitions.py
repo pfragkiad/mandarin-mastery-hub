@@ -43,21 +43,35 @@ def build(root=ROOT):
             require(review['entries'].get(glyph) == item, f'{glyph}: expansion supplement review changed')
     require(review['schemaVersion'] == manifest['schemaVersion'] == 1, 'Unknown review/source schema')
     rows = json.loads((root / 'public/data/characters.json').read_bytes())['characters']
+    rows_by_glyph = {row[0]: row for row in rows}
     missing = {row[0]: row for row in rows if row[1].strip() and not row[2].strip()}
     require(set(missing) == set(review['entries']), 'Missing-definition inventory changed; review added/removed records')
+    wikt_dir = root / 'importer/data/wiktionary-character-expansion/definitions'
+    wikt_review_bytes = (wikt_dir / 'review.json').read_bytes() if (wikt_dir / 'review.json').exists() else None
+    wikt_review = json.loads(wikt_review_bytes) if wikt_review_bytes else None
+    if wikt_review:
+        wikt_manifest_bytes = (wikt_dir / 'manifest.json').read_bytes()
+        wikt_manifest = json.loads(wikt_manifest_bytes)
+        require(wikt_review['schemaVersion'] == wikt_manifest['schemaVersion'] == 1, 'Unknown Wiktionary review/source schema')
+        require(hashlib.sha256(wikt_manifest_bytes).hexdigest() == wikt_review['manifestSha256'],
+                'Wiktionary definition source manifest changed')
+        uncertain = {row[0] for row in rows if 'the meaning of this term is uncertain' in row[2].lower()}
+        require(uncertain == set(wikt_review['entries']), 'Wiktionary uncertain-meaning inventory changed; review added/removed records')
     sources = {}
-    for key, source in manifest['sources'].items():
-        raw = (root / source['path']).read_bytes()
-        require(hashlib.sha256(raw).hexdigest() == source['sha256'], f'{key}: changed evidence bytes')
-        if source['path'].endswith('.gz'):
-            original = gzip.decompress(raw)
-            require(hashlib.sha256(original).hexdigest() == source['sourceBytesSha256'], f'{key}: changed original source')
-            page = source_module.PageText()
-            page.feed(original.decode('utf8'))
-            text = ' '.join(page.parts)
-        else:
-            text = json.loads(raw)['text']
-        sources[key] = ''.join(text.split())
+    all_manifests = [('main', manifest)] + ([('wikt', wikt_manifest)] if wikt_review else [])
+    for _, src_manifest in all_manifests:
+        for key, source in src_manifest['sources'].items():
+            raw = (root / source['path']).read_bytes()
+            require(hashlib.sha256(raw).hexdigest() == source['sha256'], f'{key}: changed evidence bytes')
+            if source['path'].endswith('.gz'):
+                original = gzip.decompress(raw)
+                require(hashlib.sha256(original).hexdigest() == source['sourceBytesSha256'], f'{key}: changed original source')
+                page = source_module.PageText()
+                page.feed(original.decode('utf8'))
+                text = ' '.join(page.parts)
+            else:
+                text = json.loads(raw)['text']
+            sources[key] = ''.join(text.split())
     original = (root / CATALOG).read_bytes().decode('utf8')
     catalog = json.loads(original)
     records = {}
@@ -92,7 +106,39 @@ def build(root=ROOT):
                               'date': item.get('date', review['date'])}
             outcome = 'Source-bound English supplement' + ('; uncertainty retained' if glyph == '隡' else '')
         lines.append(f'| {glyph} | {row[1]} | {outcome} | {meaning} |')
-    payload = {'schemaVersion': 1, 'reviewSha256': hashlib.sha256(review_bytes).hexdigest(), 'records': records}
+    if wikt_review:
+        for glyph, item in wikt_review['entries'].items():
+            row = rows_by_glyph.get(glyph)
+            require(row is not None and item['recordedRow'] == row, f'{glyph}: exact source tuple changed')
+            require(item['meaning'].strip(), f'{glyph}: empty replacement meaning')
+            selected = item['sourceIds']
+            evidence = [sources[key] for key in selected]
+            for excerpt in item['evidence']:
+                require(any(''.join(excerpt.split()) in text for text in evidence), f'{glyph}: unsupported evidence excerpt {excerpt}')
+            for reading in item.get('readingEvidence', []):
+                require(any(''.join(reading.split()) in text for text in evidence), f'{glyph}: unsupported pronunciation evidence {reading}')
+            if 'readings' in item:
+                row_readings = [part.strip() for part in row[1].split('/')]
+                require(list(item['readings']) == row_readings and all(v.strip() for v in item['readings'].values()),
+                        f'{glyph}: per-reading definitions do not match recorded readings')
+            primary = selected[-1]
+            src_meta = wikt_manifest['sources'][primary]
+            name = src_meta['name']
+            entry = {'recordedRow': row, 'meaning': item['meaning'],
+                     'source': name + '; AI-assisted English adaptation, not independently certified.',
+                     'sourceUrl': src_meta['url'],
+                     'note': item['note'],
+                     'date': item.get('date', wikt_review['date'])}
+            if item.get('unattested'):
+                entry['unattested'] = True
+            if 'readings' in item:
+                entry['readings'] = item['readings']
+            records[glyph] = entry
+            outcome = 'Unattested in historical dictionaries (note)' if item.get('unattested') else 'Dictionary-backed English supplement (Wiktionary placeholder replaced)'
+            lines.append(f'| {glyph} | {row[1]} | {outcome} | {item["meaning"]} |')
+    payload = {'schemaVersion': 1, 'reviewSha256': hashlib.sha256(review_bytes).hexdigest(),
+               **({'wiktionaryReviewSha256': hashlib.sha256(wikt_review_bytes).hexdigest()} if wikt_review_bytes else {}),
+               'records': records}
     key = 'definitionSupplements'
     if key in catalog:
         marker = f'"{key}":'

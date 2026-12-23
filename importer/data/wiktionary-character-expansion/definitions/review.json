@@ -1,0 +1,559 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-23",
+  "manifestSha256": "b93f2adbb36ab7455f4c429cbb3fbf201cfb4d3b90ab47515d7646284dda9e87",
+  "scope": "All 25 Wiktionary-character-expansion Characters rows containing Wiktionary uncertain-meaning placeholder text (21 placeholder-only plus 4 partial). Exact imported tuples remain intact.",
+  "verification": "Dictionary-verified fallback definitions and explicit unattested notes, checked against Taiwan MOE, Han Dian (Kangxi/Zihui/Zihuibu), and pinned Wiktionary records.",
+  "entries": {
+    "𠌕": {
+      "recordedRow": [
+        "𠌕",
+        "gòng",
+        "The meaning of this term is uncertain.",
+        "12 strokes · 人 radical"
+      ],
+      "meaning": "Note: meaning unattested in historical dictionaries (only pronunciation recorded)",
+      "sourceIds": [
+        "20315-dict"
+      ],
+      "evidence": [
+        "𠌕 gòng",
+        "基本解释：义未详。"
+      ],
+      "readingEvidence": [
+        "gòng"
+      ],
+      "note": "Recorded in Kangxi Dictionary (citing Pianhai Dacheng) with sound gòng and no attested meaning (義未詳); absent from Taiwan MOE dictionaries.",
+      "date": "2026-12-23",
+      "unattested": true
+    },
+    "𠔻": {
+      "recordedRow": [
+        "𠔻",
+        "zhèng",
+        "The meaning of this term is uncertain.",
+        "64 strokes · 臼 radical"
+      ],
+      "meaning": "Note: meaning unattested in historical dictionaries (only pronunciation recorded)",
+      "sourceIds": [
+        "2053b-dict"
+      ],
+      "evidence": [
+        "𠔻 zhèng",
+        "基本解释：义未详。"
+      ],
+      "readingEvidence": [
+        "zhèng"
+      ],
+      "note": "Recorded in Kangxi Dictionary (citing Wuyin Pianhai) with sound zhèng and no attested meaning (義未詳); absent from Taiwan MOE dictionaries.",
+      "date": "2026-12-23",
+      "unattested": true
+    },
+    "𠨕": {
+      "recordedRow": [
+        "𠨕",
+        "jì",
+        "The meaning of this term is uncertain.",
+        "6 strokes · 卩 radical"
+      ],
+      "meaning": "Note: meaning unattested in historical dictionaries (only pronunciation recorded)",
+      "sourceIds": [
+        "20a15-dict"
+      ],
+      "evidence": [
+        "𠨕 jì",
+        "基本解释：义未详。"
+      ],
+      "readingEvidence": [
+        "jì"
+      ],
+      "note": "Recorded in Kangxi Dictionary (citing Zihuibu) with sound jì and no attested meaning (義未詳); absent from Taiwan MOE dictionaries.",
+      "date": "2026-12-23",
+      "unattested": true
+    },
+    "𡅘": {
+      "recordedRow": [
+        "𡅘",
+        "là",
+        "The meaning of this term is uncertain.",
+        "22 strokes · 口 radical",
+        "Traditional"
+      ],
+      "meaning": "sound of gnawing or biting bones (archaic, from Buddhist canon)",
+      "sourceIds": [
+        "21158-dict"
+      ],
+      "evidence": [
+        "𡅘",
+        "康熙字典：【丑集上】【口部】《篇海》盧盍切，音拉。《字彙》齧骨聲也。見釋藏。"
+      ],
+      "readingEvidence": [
+        "音拉"
+      ],
+      "note": "Kangxi Dictionary (citing Pianhai and Zihui) gives sound 拉 (lā/lá/là) and the sense sound of gnawing bones; the imported Unihan/Wiktionary reading là is retained.",
+      "date": "2026-12-23"
+    },
+    "𡙒": {
+      "recordedRow": [
+        "𡙒",
+        "tiān",
+        "The meaning of this term is uncertain.",
+        "12 strokes · 大 radical"
+      ],
+      "meaning": "Note: meaning unattested for reading tiān in historical dictionaries (same as 太 when read tài)",
+      "sourceIds": [
+        "21652-dict"
+      ],
+      "evidence": [
+        "𡙒 tiān、tài",
+        "基本解释：读 tiān 时：义未详。读 tài 时：同“太”。"
+      ],
+      "readingEvidence": [
+        "tiān"
+      ],
+      "note": "Han Dian records meaning unknown (义未详) for the imported reading tiān, while tài is noted as equivalent to 太. The imported reading tiān is retained without borrowing tài.",
+      "date": "2026-12-23",
+      "unattested": true
+    },
+    "𡦪": {
+      "recordedRow": [
+        "𡦪",
+        "jí",
+        "The meaning of this term is uncertain.",
+        "18 strokes · 子 radical"
+      ],
+      "meaning": "Note: meaning unattested in historical dictionaries (only pronunciation recorded)",
+      "sourceIds": [
+        "219aa-dict"
+      ],
+      "evidence": [
+        "𡦪 jí",
+        "基本解释：义未详。"
+      ],
+      "readingEvidence": [
+        "jí"
+      ],
+      "note": "Recorded in Kangxi Dictionary (citing Yuwen) with sound jí and no attested meaning (義未詳); absent from Taiwan MOE dictionaries.",
+      "date": "2026-12-23",
+      "unattested": true
+    },
+    "𡷈": {
+      "recordedRow": [
+        "𡷈",
+        "shì",
+        "The meaning of this term is uncertain. Possibilities include",
+        "9 strokes · 山 radical"
+      ],
+      "meaning": "used in place names (such as 𡷈屾山); rock (Dong dialect); alternative form of 澀 / 涩",
+      "sourceIds": [
+        "21dc8-dict"
+      ],
+      "evidence": [
+        "𡷈 shì、kā",
+        "基本解释：地名用字。如山东省沂源县有“𡷈屾（kā·chá）山”。侗语意为岩石。"
+      ],
+      "readingEvidence": [
+        "shì"
+      ],
+      "note": "Han Dian records place-name reading kā (in 𡷈屾山) and Dong dialect use, while Unihan/Wiktionary record shì and Wiktionary notes alternative form of 澀 (sè). The imported reading shì is retained.",
+      "date": "2026-12-23"
+    },
+    "𡿭": {
+      "recordedRow": [
+        "𡿭",
+        "kūn / shuǐ",
+        "The meaning of this term is uncertain.",
+        "6 strokes · 巛 radical"
+      ],
+      "meaning": "variant of 坤 (earth); variant of 水 (water)",
+      "sourceIds": [
+        "21fed-dict"
+      ],
+      "evidence": [
+        "教育部異體字字典 C03024 𡿭",
+        "kūn：同「坤」字之異體（《字彙補．巛部》）。"
+      ],
+      "readingEvidence": [
+        "kūn",
+        "shuǐ"
+      ],
+      "note": "Taiwan MOE Variant Dictionary (C03024) explicitly attests both recorded readings: kūn as a variant of 坤 and shuǐ as a variant of 水.",
+      "date": "2026-12-23",
+      "readings": {
+        "kūn": "variant of 坤",
+        "shuǐ": "variant of 水"
+      }
+    },
+    "𣡕": {
+      "recordedRow": [
+        "𣡕",
+        "yàn",
+        "The meaning of this term is uncertain.",
+        "24 strokes · 木 radical"
+      ],
+      "meaning": "Note: meaning unattested in historical dictionaries (only pronunciation recorded)",
+      "sourceIds": [
+        "23855-dict"
+      ],
+      "evidence": [
+        "𣡕 yàn",
+        "基本解释：义未详（据《五音篇海》音厌，又音其）。"
+      ],
+      "readingEvidence": [
+        "yàn"
+      ],
+      "note": "Recorded in Wuyin Pianhai / Zihuibu with sound yàn and no attested meaning (義未詳); absent from Taiwan MOE dictionaries.",
+      "date": "2026-12-23",
+      "unattested": true
+    },
+    "𣡽": {
+      "recordedRow": [
+        "𣡽",
+        "shā / qí",
+        "The meaning of this term is uncertain.",
+        "32 strokes · 木 radical"
+      ],
+      "meaning": "Note: meaning unattested in historical dictionaries (only pronunciation recorded)",
+      "sourceIds": [
+        "2387d-dict"
+      ],
+      "evidence": [
+        "𣡽 shā",
+        "基本解释：义未详（据《五音篇海》音杀，又音其，出《西江赋》）。"
+      ],
+      "readingEvidence": [
+        "shā",
+        "又音其"
+      ],
+      "note": "Recorded in Kangxi Dictionary (citing Wuyin Pianhai) with sounds shā and qí and no attested meaning (義未詳); absent from Taiwan MOE dictionaries.",
+      "date": "2026-12-23",
+      "unattested": true
+    },
+    "𣡾": {
+      "recordedRow": [
+        "𣡾",
+        "hū",
+        "The meaning of this term is uncertain.",
+        "32 strokes · 木 radical"
+      ],
+      "meaning": "Note: meaning unattested in historical dictionaries (only pronunciation recorded)",
+      "sourceIds": [
+        "2387e-dict"
+      ],
+      "evidence": [
+        "𣡾 hū",
+        "基本解释：义未详（据《字汇补》音呼）。"
+      ],
+      "readingEvidence": [
+        "hū"
+      ],
+      "note": "Recorded in Zihuibu with sound hū and no attested meaning (義未詳); absent from Taiwan MOE dictionaries.",
+      "date": "2026-12-23",
+      "unattested": true
+    },
+    "𤆁": {
+      "recordedRow": [
+        "𤆁",
+        "chéng",
+        "The meaning of this term is uncertain.",
+        "35 strokes · 水 radical"
+      ],
+      "meaning": "Note: meaning unattested in historical dictionaries (only pronunciation recorded)",
+      "sourceIds": [
+        "24181-dict"
+      ],
+      "evidence": [
+        "𤆁 xíng",
+        "基本解释：义未详。见《康熙字典·水部·补考》（《字彙補》载：“徐庚切”）。"
+      ],
+      "readingEvidence": [
+        "徐庚切"
+      ],
+      "note": "Recorded in Kangxi Dictionary (citing Zihuibu) with no attested meaning (義未詳); Han Dian lists reading xíng while Unihan kMandarin records chéng (retained). Absent from Taiwan MOE dictionaries.",
+      "date": "2026-12-23",
+      "unattested": true
+    },
+    "𤔙": {
+      "recordedRow": [
+        "𤔙",
+        "shuǎ",
+        "The meaning of this term is uncertain.",
+        "12 strokes · 爪 radical"
+      ],
+      "meaning": "Note: meaning unattested in historical dictionaries (only pronunciation recorded)",
+      "sourceIds": [
+        "24519-dict"
+      ],
+      "evidence": [
+        "𤔙 shuǎ、zhuā",
+        "基本解释：义未详。见《康熙字典·爪部·备注》（《龍龕手鑑》《字彙補》疏瓦切）。"
+      ],
+      "readingEvidence": [
+        "shuǎ"
+      ],
+      "note": "Recorded in Kangxi Dictionary (citing Longkan Shoujian and Zihuibu) with no attested meaning (義未詳); the imported reading shuǎ is retained. Absent from Taiwan MOE dictionaries.",
+      "date": "2026-12-23",
+      "unattested": true
+    },
+    "𤕇": {
+      "recordedRow": [
+        "𤕇",
+        "sǒu",
+        "The meaning of this term is uncertain.",
+        "21 strokes · 爪 radical"
+      ],
+      "meaning": "Note: meaning unattested in historical dictionaries (only pronunciation recorded)",
+      "sourceIds": [
+        "24547-dict"
+      ],
+      "evidence": [
+        "𤕇 sǒu",
+        "基本解释：义未详。见《康熙字典·爪部·备注》（《海篇》音叟）。"
+      ],
+      "readingEvidence": [
+        "sǒu"
+      ],
+      "note": "Recorded in Kangxi Dictionary (citing Haipian) with sound sǒu and no attested meaning (義未詳); absent from Taiwan MOE dictionaries.",
+      "date": "2026-12-23",
+      "unattested": true
+    },
+    "𥃣": {
+      "recordedRow": [
+        "𥃣",
+        "kǎi",
+        "The meaning of this term is uncertain.",
+        "33 strokes · 皿 radical"
+      ],
+      "meaning": "Note: meaning unattested in historical dictionaries (only pronunciation recorded)",
+      "sourceIds": [
+        "250e3-dict"
+      ],
+      "evidence": [
+        "𥃣 kǎi",
+        "基本解释：义未详。见《康熙字典·皿部·备注》（《海篇》音慨，《字彙補》孔改切）。"
+      ],
+      "readingEvidence": [
+        "kǎi"
+      ],
+      "note": "Recorded in Kangxi Dictionary (citing Haipian and Zihuibu) with sound kǎi and no attested meaning (義未詳); absent from Taiwan MOE dictionaries.",
+      "date": "2026-12-23",
+      "unattested": true
+    },
+    "𥥱": {
+      "recordedRow": [
+        "𥥱",
+        "chéng",
+        "The meaning of this term is uncertain.",
+        "11 strokes · 穴 radical"
+      ],
+      "meaning": "Note: meaning unattested in historical dictionaries (only pronunciation recorded)",
+      "sourceIds": [
+        "25971-dict"
+      ],
+      "evidence": [
+        "𥥱 chéng",
+        "基本解释：义未详。见《康熙字典·穴部·备注》（《字彙補》直耕切，音橙）。"
+      ],
+      "readingEvidence": [
+        "chéng"
+      ],
+      "note": "Recorded in Kangxi Dictionary (citing Zihuibu) with sound chéng and no attested meaning (義未詳); absent from Taiwan MOE dictionaries.",
+      "date": "2026-12-23",
+      "unattested": true
+    },
+    "𥷹": {
+      "recordedRow": [
+        "𥷹",
+        "sè",
+        "The meaning of this term is uncertain.",
+        "24 strokes · 竹 radical"
+      ],
+      "meaning": "Note: meaning unattested in historical dictionaries (only pronunciation recorded)",
+      "sourceIds": [
+        "25df9-dict"
+      ],
+      "evidence": [
+        "𥷹 sè、shā",
+        "基本解释：义未详（字见于《康熙字典》竹部备注等少数古籍）。"
+      ],
+      "readingEvidence": [
+        "sè"
+      ],
+      "note": "Recorded in Kangxi Dictionary (citing Wuyin Pianhai) with no attested meaning (義未詳); the imported reading sè is retained. Absent from Taiwan MOE dictionaries.",
+      "date": "2026-12-23",
+      "unattested": true
+    },
+    "𧜉": {
+      "recordedRow": [
+        "𧜉",
+        "gǎo",
+        "The meaning of this term is uncertain.",
+        "15 strokes · 衣 radical"
+      ],
+      "meaning": "Note: meaning unattested in classical dictionaries (suspected variant of 稾)",
+      "sourceIds": [
+        "27709-dict"
+      ],
+      "evidence": [
+        "𧜉 gǎo",
+        "基本解释：疑同“稾”。"
+      ],
+      "readingEvidence": [
+        "gǎo"
+      ],
+      "note": "Kangxi Dictionary (citing Yupian) records meaning missing (義闕); Han Dian notes it is suspected to be a variant of 稾. Absent from Taiwan MOE dictionaries.",
+      "date": "2026-12-23",
+      "unattested": true
+    },
+    "𨏿": {
+      "recordedRow": [
+        "𨏿",
+        "kē",
+        "The meaning of this term is uncertain.",
+        "28 strokes · 車 radical"
+      ],
+      "meaning": "sound of chariots or carts colliding (archaic)",
+      "sourceIds": [
+        "283ff-dict"
+      ],
+      "evidence": [
+        "𨏿 kē",
+        "基本解释：车相击也（两车相撞击的声音或状态）。"
+      ],
+      "readingEvidence": [
+        "kē"
+      ],
+      "note": "Han Dian (citing Gaibing Sisheng Pianhai / Zihuibu) defines 𨏿 as the sound or state of chariots colliding (车相击也); absent from Taiwan MOE dictionaries.",
+      "date": "2026-12-23"
+    },
+    "𨷾": {
+      "recordedRow": [
+        "𨷾",
+        "dàng",
+        "The meaning of this term is uncertain.",
+        "32 strokes · 門 radical"
+      ],
+      "meaning": "Note: meaning unattested in historical dictionaries (possibly a bustling gate/courtyard)",
+      "sourceIds": [
+        "28dfe-dict"
+      ],
+      "evidence": [
+        "𨷾 dàng",
+        "基本解释：义未详。疑为“门庭若市”之意。"
+      ],
+      "readingEvidence": [
+        "dàng"
+      ],
+      "note": "Kangxi Dictionary (citing Souzhen Yujing) records only pronunciation; Han Dian notes meaning unknown (义未详), possibly referring to a crowded/bustling courtyard (门庭若市). Absent from Taiwan MOE dictionaries.",
+      "date": "2026-12-23",
+      "unattested": true
+    },
+    "𪟧": {
+      "recordedRow": [
+        "𪟧",
+        "nào",
+        "The meaning of this term is uncertain.",
+        "21 strokes · 力 radical"
+      ],
+      "meaning": "Note: meaning unattested in historical dictionaries (only pronunciation recorded)",
+      "sourceIds": [
+        "2a7e7-dict"
+      ],
+      "evidence": [
+        "𪟧 nào",
+        "基本解释：义未详。字见《重订直音篇》。"
+      ],
+      "readingEvidence": [
+        "nào"
+      ],
+      "note": "Recorded in Chongding Zhiyin Pian with sound nào and no attested meaning (义未详); absent from Taiwan MOE dictionaries.",
+      "date": "2026-12-23",
+      "unattested": true
+    },
+    "𢦞": {
+      "recordedRow": [
+        "𢦞",
+        "guó",
+        "(alternative, rare) alternative form of 馘; The meaning of this term is uncertain. Possibilities include; The meaning of this term is uncertain. Possibilities include:; unable to proceed; tied up; fettered; The meaning of this term is uncertain. Possibilities include; (alternative) The meaning of this term is uncertain. Possibilities include:; (alternative) alternative form of 戩 /戬 (jiǎn, “blessing”)",
+        "8 strokes · 戈 radical"
+      ],
+      "meaning": "(rare) alternative form of 馘; unable to proceed; tied up; fettered; alternative form of 戩 / 戬 (jiǎn, “blessing”)",
+      "sourceIds": [
+        "2299e-dict"
+      ],
+      "evidence": [
+        "Wiktionary (𢦞 guó): (rare) alternative form of 馘; unable to proceed; tied up; fettered; alternative form of 戩 / 戬 (jiǎn, “blessing”).",
+        "Taiwan MOE B01236-001: 戩之異體。"
+      ],
+      "readingEvidence": [
+        "guó"
+      ],
+      "note": "Removed redundant Wiktionary uncertain-meaning placeholder headings while retaining all attested Wiktionary glosses; Taiwan MOE (B01236-001) also lists it as a variant of 戩.",
+      "date": "2026-12-23"
+    },
+    "𧂈": {
+      "recordedRow": [
+        "𧂈",
+        "jiǎo",
+        "(Classical) The meaning of this term is uncertain. Possibilities include:; (Classical) kind of grass resembling shepherd's purse (Capsella bursa-pastoris); (Classical) wood whitlow-grass (Draba nemorosa)",
+        "20 strokes · 艸 radical"
+      ],
+      "meaning": "(Classical) kind of grass resembling shepherd's purse (Capsella bursa-pastoris); wood whitlow-grass (Draba nemorosa)",
+      "sourceIds": [
+        "27088-dict"
+      ],
+      "evidence": [
+        "𧂈 jiǎo",
+        "基本解释：似芥菜的一种草本植物。"
+      ],
+      "readingEvidence": [
+        "jiǎo"
+      ],
+      "note": "Removed Wiktionary uncertain-meaning preamble while retaining both attested classical plant glosses (confirmed by Han Dian); Taiwan MOE (C12060) treats it as a variant of 藻.",
+      "date": "2026-12-23"
+    },
+    "𨥙": {
+      "recordedRow": [
+        "𨥙",
+        "jǐng",
+        "hydrazinium; The meaning of this term is uncertain.",
+        "12 strokes · 金 radical"
+      ],
+      "meaning": "hydrazinium (chemistry)",
+      "sourceIds": [
+        "28959-dict"
+      ],
+      "evidence": [
+        "Wiktionary: hydrazinium (chemistry).",
+        "𨥙 jǐng 基本解释：见于台湾人名；亦为喃字，同“𨩠”。"
+      ],
+      "readingEvidence": [
+        "jǐng"
+      ],
+      "note": "Removed Wiktionary historical-dictionary uncertain-meaning placeholder while retaining the modern chemical sense hydrazinium; Han Dian also notes Taiwanese personal-name and Vietnamese Nôm usage.",
+      "date": "2026-12-23"
+    },
+    "𨰻": {
+      "recordedRow": [
+        "𨰻",
+        "bǎo / yù",
+        "(archaic, rare) The meaning of this term is uncertain. Possibilities include:; (archaic, rare) treasure ⇒ 寶／宝 (bǎo); (archaic, rare) jade ⇒ 玉 (yù)",
+        "32 strokes · 金 radical"
+      ],
+      "meaning": "(archaic, rare) meaning uncertain in historical dictionaries; possibly treasure (see 寶 / 宝 bǎo) or jade (see 玉 yù)",
+      "sourceIds": [
+        "28c3b-dict"
+      ],
+      "evidence": [
+        "Wiktionary: (archaic, rare) treasure ⇒ 寶／宝 (bǎo); jade ⇒ 玉 (yù).",
+        "𨰻 yù、bǎo 基本解释：义未详。据《搜真玉镜》记载音“宝”或音“玉”。"
+      ],
+      "readingEvidence": [
+        "bǎo",
+        "yù"
+      ],
+      "note": "Replaced repeated Wiktionary uncertain-meaning bullet preambles with one clear historical note preserving both candidate glosses from Souzhen Yujing / Kangxi Dictionary.",
+      "date": "2026-12-23"
+    }
+  }
+}

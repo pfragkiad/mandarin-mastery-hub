@@ -1,5 +1,5 @@
 import { cardMeaning, recordedOverviewMeaning, referenceOnlyOverviewMeaning } from './glyph-presentation';
-import { catalog, primaryReadings, readingMeaning } from './catalog-store';
+import { catalog, definitionSupplement, primaryReadings, readingMeaning } from './catalog-store';
 import { vocabularyKind, type Word } from './mandarin';
 import { TRANSLATION_SEPARATOR } from './data-contract';
 import { isCantoneseUsage, leadingSense, orderedSenseText } from './translation-senses';
@@ -64,7 +64,7 @@ export function characterLead(glyph: string, pinyin: string, meaning: string): {
  * primary reading. Sound chart cards use this for secondary sounds too (乐 under yuè shows
  * "music", never lè's "happy"); without a validated reading split, the record's own text stays. */
 export function exactReadingLead(glyph: string, reading: string, fallback: string): { lead: string; more: number; full: string } {
-  const full = orderedSenseText(referenceOnlyOverviewMeaning(glyph, readingMeaning(glyph, reading) ?? fallback));
+  const full = orderedSenseText(referenceOnlyOverviewMeaning(glyph, readingMeaning(glyph, reading) ?? definitionSupplement(glyph, reading, fallback)?.meaning ?? fallback));
   const reviewed = reviewedReadingLead(glyph, reading);
   return { ...(reviewed ?? leadingSense(full)), full };
 }

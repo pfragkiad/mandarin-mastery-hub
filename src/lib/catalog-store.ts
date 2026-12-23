@@ -49,6 +49,10 @@ export type CharacterAdditionFile = { schemaVersion: number; selectionSha256: st
 
 export type DefinitionSupplementRecord = {
   recordedRow: CatalogRow; meaning: string; source: string; sourceUrl: string; note: string; date: string;
+  /** True when historical dictionaries record no meaning and `meaning` is an explanatory note. */
+  unattested?: boolean;
+  /** Optional source-bound per-reading definitions (e.g. Taiwan MOE C03024). */
+  readings?: Record<string, string>;
 };
 export type DefinitionSupplementFile = { schemaVersion: number; reviewSha256: string; records: Record<string, DefinitionSupplementRecord> };
 /** Logical catalogue passed to hydration after joining metadata with the three row files. */
@@ -147,14 +151,15 @@ export function characterDictionaryRadicals(glyph: string) {
   return characterAddition(glyph)?.radicals.map(radical => ({ id: `kangxi-${radical.number}`, number: radical.number, glyph: radical.glyph })) ?? [];
 }
 
-/** Fill only an exact source-bound empty definition. A different reading or edited
- * tuple never borrows it. Accept the applied gloss too for idempotent presentation. */
+/** Fill an exact source-bound empty or unattested-placeholder definition. A different reading
+ * or edited tuple never borrows it. Accept the applied gloss too for idempotent presentation. */
 export function definitionSupplement(glyph: string, pinyin: string, meaning: string): DefinitionSupplementRecord | undefined {
   const record = catalog.definitionSupplements.records[glyph];
   const row = record ? catalogRowIndex().characters.get(glyph) : undefined;
-  if (!record || !row || !record.meaning.trim() || record.recordedRow[2] !== '' ||
-      JSON.stringify(row) !== JSON.stringify(record.recordedRow) || pinyin !== row[1] ||
-      (meaning !== '' && meaning !== record.meaning)) return undefined;
+  const original = row ? recordedCatalogRow(row) : undefined;
+  if (!record || !row || !original || !record.meaning.trim() ||
+      JSON.stringify(original) !== JSON.stringify(record.recordedRow) || pinyin !== row[1] ||
+      (meaning !== '' && meaning !== record.recordedRow[2] && meaning !== record.meaning)) return undefined;
   return record;
 }
 
@@ -245,7 +250,22 @@ export function hydrateCatalog(data: CatalogData, identities?: RadicalIdentityFi
         return displayed;
       }
       const addition = key === 'characters' && additions.schemaVersion === 1 ? additions.records[row[0]] : undefined;
+      const supplement = key === 'characters' ? data.definitionSupplements?.records[row[0]] : undefined;
+      const supplementMatches = Boolean(supplement && supplement.meaning.trim() && JSON.stringify(supplement.recordedRow) === JSON.stringify(row));
       if (addition && JSON.stringify(addition.recordedRow) === JSON.stringify(row)) {
+        if (supplementMatches) {
+          const supReadings = supplement?.readings ? Object.keys(supplement.readings) : [];
+          const rowReadings = row[1].split('/').map(part => part.trim()).filter(Boolean);
+          if (supReadings.length && supReadings.length === rowReadings.length &&
+              supReadings.every((reading, index) => reading === rowReadings[index]?.normalize('NFC') && supplement?.readings?.[reading]?.trim())) {
+            addedMeanings[row[0]] = { readings: supplement!.readings!, combined: row[2], source: supplement!.source,
+              sourceUrl: supplement!.sourceUrl, note: supplement!.note };
+            const displayed = [row[0], supReadings.join(' / '), ...row.slice(2)] as CatalogRow;
+            recordedRows.set(displayed, { source: row, sourceSnapshot: JSON.stringify(row), displaySnapshot: JSON.stringify(displayed) });
+            return displayed;
+          }
+          return row;
+        }
         const readings = Object.keys(addition.readings);
         // Empty definitions retain the original reading. Never invent a gloss or a
         // pronunciation from the word containing this character or a related form.
@@ -341,11 +361,13 @@ export function readingPopupData(glyph: string, pinyin: string): { items: Readin
   const readings = pinyin.split('/').map(part => part.trim()).filter(Boolean);
   const reviewed = readingMeanings(glyph);
   const validReviewed = reviewed && reviewed.length === readings.length && reviewed.every((item, index) => item.reading === readings[index]?.normalize('NFC')) ? reviewed : null;
-  const items = validReviewed ?? (readings.length === 1 ? [{ reading: readings[0] as string, meaning: row[2] }] : null);
+  const singleSupplement = readings.length === 1 ? definitionSupplement(glyph, pinyin, row[2]) : undefined;
+  const items = validReviewed ?? (readings.length === 1 ? [{ reading: readings[0] as string, meaning: singleSupplement?.meaning ?? row[2] }] : null);
   if (!items) return null;
   const original = recordedCatalogRow(row) ?? row;
   const originalReadings = original[1].split('/').map(part => part.trim()).filter(Boolean);
-  const sourceItems = validReviewed && originalReadings.length === 1 && items.some(item => item.reading === originalReadings[0])
+  const replacedPlaceholder = Boolean(definitionSupplement(glyph, original[1], original[2]));
+  const sourceItems = validReviewed && !replacedPlaceholder && originalReadings.length === 1 && items.some(item => item.reading === originalReadings[0])
     ? [{ reading: originalReadings[0] as string, meaning: original[2] }] : [];
   // The original character-wide gloss is not owned by any single reviewed reading, so the
   // popup shows it as a separate overview above the per-reading rows (reviewed splits only).
@@ -357,7 +379,7 @@ export function readingPopupData(glyph: string, pinyin: string): { items: Readin
     : addition?.definitionSource === 'cc-cedict'
       ? addition.primaryReading && addition.sourceLinks.some(link => link.label === 'Wiktionary') ? 'CC-CEDICT / Wiktionary' : 'CC-CEDICT'
       : undefined;
-  const overview = validReviewed && original[2].trim() ? { readings: originalReadings, meaning: original[2].trim(),
+  const overview = validReviewed && !replacedPlaceholder && original[2].trim() ? { readings: originalReadings, meaning: original[2].trim(),
     ...(overviewSource ? { source: overviewSource } : {}) } : null;
   return { items, sourceItems, ...(overview ? { overview } : {}) };
 }

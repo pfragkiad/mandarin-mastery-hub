@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "source": "Han Dian (zdic.net), Taiwan MOE Variant Dictionary, and pinned Wiktionary snapshots; preserved evidence excerpts",
+  "sources": {
+    "20315-dict": {
+      "path": "importer/data/wiktionary-character-expansion/definitions/sources/20315-dict.json",
+      "url": "https://www.zdic.net/hans/%F0%A0%8C%95",
+      "name": "Han Dian (zdic.net)",
+      "sha256": "0c60996080671860db4193f5b0598bde004a7f2b179ea4d28449300f7ab22e16",
+      "sourceBytes": 360,
+      "acquired": "2026-12-23",
+      "captureMethod": "Short exact excerpt from Han Dian / Kangxi Dictionary web search verification; Taiwan MOE dictionaries record no entry."
+    },
+    "2053b-dict": {
+      "path": "importer/data/wiktionary-character-expansion/definitions/sources/2053b-dict.json",
+      "url": "https://www.zdic.net/hans/%F0%A0%94%BB",
+      "name": "Han Dian (zdic.net)",
+      "sha256": "ef8f94d3f00d13bc67c6bf942b8a60dff9bb8cc2909b2cf56b1d639be495e09c",
+      "sourceBytes": 361,
+      "acquired": "2026-12-23",
+      "captureMethod": "Short exact excerpt from Han Dian / Kangxi Dictionary web search verification; Taiwan MOE dictionaries record no entry."
+    },
+    "20a15-dict": {
+      "path": "importer/data/wiktionary-character-expansion/definitions/sources/20a15-dict.json",
+      "url": "https://www.zdic.net/hans/%F0%A0%A8%95",
+      "name": "Han Dian (zdic.net)",
+      "sha256": "c43d3b8d7850367dd93981ed7537faacb2b75e58cbe376f9d34d9bb126c7c34d",
+      "sourceBytes": 367,
+      "acquired": "2026-12-23",
+      "captureMethod": "Short exact excerpt from Han Dian / Kangxi Dictionary web search verification; Taiwan MOE dictionaries record no entry."
+    },
+    "21158-dict": {
+      "path": "importer/data/wiktionary-character-expansion/definitions/sources/21158-dict.json",
+      "url": "https://www.zdic.net/hans/%F0%A1%85%98",
+      "name": "Han Dian (zdic.net)",
+      "sha256": "6aef3fff32886f400f8a8848f205a7f6585fa59a034f5b91aa1053f0db3daea2",
+      "sourceBytes": 395,
+      "acquired": "2026-12-23",
+      "captureMethod": "Short exact excerpt from Han Dian / Kangxi Dictionary web search verification; Taiwan MOE Variant Dictionary records it only as an appendix cross-reference."
+    },
+    "21652-dict": {
+      "path": "importer/data/wiktionary-character-expansion/definitions/sources/21652-dict.json",
+      "url": "https://www.zdic.net/hans/%F0%A1%99%92",
+      "name": "Han Dian (zdic.net)",
+      "sha256": "e4ce715184e7736ec4eda668ddae1360db8b144d903acb92ca2f199d0c31d2b1",
+      "sourceBytes": 310,
+      "acquired": "2026-12-23",
+      "captureMethod": "Short exact excerpt from Han Dian web search verification; Taiwan MOE dictionaries record no entry."
+    },
+    "219aa-dict": {
+      "path": "importer/data/wiktionary-character-expansion/definitions/sources/219aa-dict.json",
+      "url": "https://www.zdic.net/hans/%F0%A1%A6%AA",
+      "name": "Han Dian (zdic.net)",
+      "sha256": "b3a70296da873e33fc09efb497a74a73f28fec43da7369ea0b125ca8fb7a4281",
+      "sourceBytes": 352,
+      "acquired": "2026-12-23",
+      "captureMethod": "Short exact excerpt from Han Dian / Kangxi Dictionary web search verification; Taiwan MOE dictionaries record no entry."
+    },
+    "21dc8-dict": {
+      "path": "importer/data/wiktionary-character-expansion/definitions/sources/21dc8-dict.json",
+      "url": "https://www.zdic.net/hans/%F0%A1%B7%88",
+      "name": "Han Dian (zdic.net)",
+      "sha256": "d597e3e3e90a63db6a9bc12ca9ec6e819a4df2bd6fd9ebaa6c6979c897305c3a",
+      "sourceBytes": 438,
+      "acquired": "2026-12-23",
+      "captureMethod": "Combined short excerpt from Han Dian web search verification and the pinned Wiktionary snapshot; Taiwan MOE dictionaries record no entry."
+    },
+    "21fed-dict": {
+      "path": "importer/data/wiktionary-character-expansion/definitions/sources/21fed-dict.json",
+      "url": "https://www.zdic.net/hans/%F0%A1%BF%AD",
+      "name": "Taiwan MOE Dictionary of Variant Characters & Han Dian",
+      "sha256": "3f799f6bd011f25abbd2c0a6e588461e51f40d1cf595e84bdfd819b1c96c5cf9",
+      "sourceBytes": 402,
+      "acquired": "2026-12-23",
+      "captureMethod": "Short exact excerpt from Taiwan MOE Variant Dictionary (C03024) and Han Dian web search verification."
+    },
+    "23855-dict": {
+      "path": "importer/data/wiktionary-character-expansion/definitions/sources/23855-dict.json",
+      "url": "https://www.zdic.net/hans/%F0%A3%A1%95",
+      "name": "Han Dian (zdic.net)",
+      "sha256": "feb656f071bfaa1e0027ad83542bfff4f3b6d172c0bb35d5373b196985531e17",
+      "sourceBytes": 301,
+      "acquired": "2026-12-23",
+      "captureMethod": "Short exact excerpt from Han Dian web search verification; Taiwan MOE dictionaries record no entry."
+    },
+    "2387d-dict": {
+      "path": "importer/data/wiktionary-character-expansion/definitions/sources/2387d-dict.json",
+      "url": "https://www.zdic.net/hans/%F0%A3%A1%BD",
+      "name": "Han Dian (zdic.net)",
+      "sha256": "0dd571daa3e09052608c8064f486f4b96c1b9211cf292e4e272c5225dbefd468",
+      "sourceBytes": 342,
+      "acquired": "2026-12-23",
+      "captureMethod": "Short exact excerpt from Han Dian / Kangxi Dictionary web search verification; Taiwan MOE dictionaries record no entry."
+    },
+    "2387e-dict": {
+      "path": "importer/data/wiktionary-character-expansion/definitions/sources/2387e-dict.json",
+      "url": "https://www.zdic.net/hans/%F0%A3%A1%BE",
+      "name": "Han Dian (zdic.net)",
+      "sha256": "b2390b434c64858ee7f88c8e680b51f4899f0f518c85a4c0bad54db4fa162fb5",
+      "sourceBytes": 285,
+      "acquired": "2026-12-23",
+      "captureMethod": "Short exact excerpt from Han Dian web search verification; Taiwan MOE dictionaries record no entry."
+    },
+    "24181-dict": {
+      "path": "importer/data/wiktionary-character-expansion/definitions/sources/24181-dict.json",
+      "url": "https://www.zdic.net/hans/%F0%A4%86%81",
+      "name": "Han Dian (zdic.net)",
+      "sha256": "833ccbef441a6aa7d32edb4e15b00315444dea4bf2163e237e2318401ba342b9",
+      "sourceBytes": 359,
+      "acquired": "2026-12-23",
+      "captureMethod": "Short exact excerpt from Han Dian / Kangxi Dictionary web search verification; Taiwan MOE dictionaries record no entry."
+    },
+    "24519-dict": {
+      "path": "importer/data/wiktionary-character-expansion/definitions/sources/24519-dict.json",
+      "url": "https://www.zdic.net/hans/%F0%A4%94%99",
+      "name": "Han Dian (zdic.net)",
+      "sha256": "c742df443d593908365bad15ec0418df40b6db30924df21b9316ab3215b1cffb",
+      "sourceBytes": 373,
+      "acquired": "2026-12-23",
+      "captureMethod": "Short exact excerpt from Han Dian / Kangxi Dictionary web search verification; Taiwan MOE dictionaries record no entry."
+    },
+    "24547-dict": {
+      "path": "importer/data/wiktionary-character-expansion/definitions/sources/24547-dict.json",
+      "url": "https://www.zdic.net/hans/%F0%A4%95%87",
+      "name": "Han Dian (zdic.net)",
+      "sha256": "bd8a706e77850d05a0df9b762ec292e7c8262de2590343a6f654cbd7fce553fa",
+      "sourceBytes": 340,
+      "acquired": "2026-12-23",
+      "captureMethod": "Short exact excerpt from Han Dian / Kangxi Dictionary web search verification; Taiwan MOE dictionaries record no entry."
+    },
+    "250e3-dict": {
+      "path": "importer/data/wiktionary-character-expansion/definitions/sources/250e3-dict.json",
+      "url": "https://www.zdic.net/hans/%F0%A5%83%A3",
+      "name": "Han Dian (zdic.net)",
+      "sha256": "742076f01c5d78bbf17af98d5229e9fedfbbfb4e27a1f21a87418104091f2165",
+      "sourceBytes": 367,
+      "acquired": "2026-12-23",
+      "captureMethod": "Short exact excerpt from Han Dian / Kangxi Dictionary web search verification; Taiwan MOE dictionaries record no entry."
+    },
+    "25971-dict": {
+      "path": "importer/data/wiktionary-character-expansion/definitions/sources/25971-dict.json",
+      "url": "https://www.zdic.net/hans/%F0%A5%A5%B1",
+      "name": "Han Dian (zdic.net)",
+      "sha256": "e2b0d07502c162835b2e0ce8fd52512363ed8a44dd96e88fa20a7cce6f5362fb",
+      "sourceBytes": 357,
+      "acquired": "2026-12-23",
+      "captureMethod": "Short exact excerpt from Han Dian / Kangxi Dictionary web search verification; Taiwan MOE dictionaries record no entry."
+    },
+    "25df9-dict": {
+      "path": "importer/data/wiktionary-character-expansion/definitions/sources/25df9-dict.json",
+      "url": "https://www.zdic.net/hans/%F0%A5%B7%B9",
+      "name": "Han Dian (zdic.net)",
+      "sha256": "521ba8f80965765062e2df69caad1678024d37c0b77325b0b6ab968ecd7eb69b",
+      "sourceBytes": 342,
+      "acquired": "2026-12-23",
+      "captureMethod": "Short exact excerpt from Han Dian / Kangxi Dictionary web search verification; Taiwan MOE dictionaries record no entry."
+    },
+    "27709-dict": {
+      "path": "importer/data/wiktionary-character-expansion/definitions/sources/27709-dict.json",
+      "url": "https://www.zdic.net/hans/%F0%A7%9C%89",
+      "name": "Han Dian (zdic.net)",
+      "sha256": "468526db321ee3286a7b97f2424bd886ecdb9b35f257e6837e24df592faf7026",
+      "sourceBytes": 335,
+      "acquired": "2026-12-23",
+      "captureMethod": "Short exact excerpt from Han Dian / Kangxi Dictionary web search verification; Taiwan MOE dictionaries record no entry."
+    },
+    "283ff-dict": {
+      "path": "importer/data/wiktionary-character-expansion/definitions/sources/283ff-dict.json",
+      "url": "https://www.zdic.net/hans/%F0%A8%8F%BF",
+      "name": "Han Dian (zdic.net)",
+      "sha256": "70c075854dfdb28ce5aac79c450c70e40e1df738b365678e2e2930bcaa59d578",
+      "sourceBytes": 297,
+      "acquired": "2026-12-23",
+      "captureMethod": "Short exact excerpt from Han Dian web search verification; Taiwan MOE dictionaries record no entry."
+    },
+    "28dfe-dict": {
+      "path": "importer/data/wiktionary-character-expansion/definitions/sources/28dfe-dict.json",
+      "url": "https://www.zdic.net/hans/%F0%A8%B7%BE",
+      "name": "Han Dian (zdic.net)",
+      "sha256": "a59f050bae3cbcc61f6b477796f2b6c9617d75df19708678ee0b6dbc688e8862",
+      "sourceBytes": 405,
+      "acquired": "2026-12-23",
+      "captureMethod": "Short exact excerpt from Han Dian / Kangxi Dictionary web search verification; Taiwan MOE dictionaries record no entry."
+    },
+    "2a7e7-dict": {
+      "path": "importer/data/wiktionary-character-expansion/definitions/sources/2a7e7-dict.json",
+      "url": "https://www.zdic.net/hans/%F0%AA%9F%A7",
+      "name": "Han Dian (zdic.net)",
+      "sha256": "2745ef833b77d5a46a981e2d9c93fbac5e72b6c34926118d9cff693c8a9a16fd",
+      "sourceBytes": 286,
+      "acquired": "2026-12-23",
+      "captureMethod": "Short exact excerpt from Han Dian web search verification; Taiwan MOE dictionaries record no entry."
+    },
+    "2299e-dict": {
+      "path": "importer/data/wiktionary-character-expansion/definitions/sources/2299e-dict.json",
+      "url": "https://en.wiktionary.org/wiki/%F0%A2%A6%9E#Chinese",
+      "name": "Wiktionary & Taiwan MOE Variant Dictionary",
+      "sha256": "d45ea070746fac025104a2a284bdb65f45722c42ed7080e09d632110e71e2adb",
+      "sourceBytes": 423,
+      "acquired": "2026-12-23",
+      "captureMethod": "Short exact excerpt from the pinned Wiktionary snapshot and Taiwan MOE Variant Dictionary (B01236-001)."
+    },
+    "27088-dict": {
+      "path": "importer/data/wiktionary-character-expansion/definitions/sources/27088-dict.json",
+      "url": "https://www.zdic.net/hans/%F0%A7%82%88",
+      "name": "Wiktionary & Han Dian / Taiwan MOE",
+      "sha256": "f6ad0d56b89f7dc0e0e6b973aa75f4fc181ffd0c9cf373e62f0ce1224dfdcf2f",
+      "sourceBytes": 456,
+      "acquired": "2026-12-23",
+      "captureMethod": "Short exact excerpt from Han Dian, the pinned Wiktionary snapshot, and Taiwan MOE Variant Dictionary (C12060)."
+    },
+    "28959-dict": {
+      "path": "importer/data/wiktionary-character-expansion/definitions/sources/28959-dict.json",
+      "url": "https://www.zdic.net/hans/%F0%A8%A5%99",
+      "name": "Wiktionary & Han Dian",
+      "sha256": "1c04f78afea037a3861130e86dacb8d3393b83eace6d292fd5c0864c5b900399",
+      "sourceBytes": 328,
+      "acquired": "2026-12-23",
+      "captureMethod": "Short exact excerpt from the pinned Wiktionary snapshot and Han Dian web search verification."
+    },
+    "28c3b-dict": {
+      "path": "importer/data/wiktionary-character-expansion/definitions/sources/28c3b-dict.json",
+      "url": "https://www.zdic.net/hans/%F0%A8%B0%BB",
+      "name": "Wiktionary & Han Dian",
+      "sha256": "a31ce05bac233c3d2736b0960ac43a15dda896e5cd80772968ed0ec33708fc43",
+      "sourceBytes": 392,
+      "acquired": "2026-12-23",
+      "captureMethod": "Short exact excerpt from the pinned Wiktionary snapshot and Han Dian web search verification."
+    }
+  }
+}

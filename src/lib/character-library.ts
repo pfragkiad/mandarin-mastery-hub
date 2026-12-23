@@ -80,11 +80,12 @@ const rowText = new WeakMap<object, RowSearchText>();
 export function rowSearchText(row: object, hanzi: string, pinyin: string, meaning: string, note: string): RowSearchText {
   const binding = entrySources.get(row);
   const original = binding && binding.row[0] === hanzi && binding.pinyin === pinyin && binding.meaning === meaning && binding.row[1] === pinyin ? binding.row : undefined;
+  const sup = definitionSupplement(hanzi, pinyin, original?.[2] ?? meaning);
   const reviewed = cardReadingSplit(hanzi, pinyin, original?.[2] ?? meaning) ?? [];
-  const originalMeaning = reviewed.length && original ? displayMeaning(original[2]) : '';
+  const originalMeaning = !sup && reviewed.length && original ? displayMeaning(original[2]) : '';
   const reviewedMeanings = reviewed.map(item => item.meaning).join(' ');
   const readings = [...new Set([...pinyin.split(/[,/;]/), ...reviewed.map(item => item.reading)].map(value => value.trim()).filter(Boolean))];
-  meaning = displayMeaning(definitionSupplement(hanzi, pinyin, meaning)?.meaning ?? componentFormMeaning(hanzi, pinyin, meaning) ?? meaning);
+  meaning = displayMeaning(sup?.meaning ?? componentFormMeaning(hanzi, pinyin, meaning) ?? meaning);
   const glyphs = radicalSearchGlyphs(hanzi).join(' ');
   // Source-only etymology variants (爲 for 为/為) are written forms only: Hanzi searches find the
   // linked record, while its reading, meaning and audio stay its own.

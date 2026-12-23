@@ -89,8 +89,33 @@ AI-assisted dictionary source review and English adaptation, not independent lin
 | 蟌 | cōng | Source-bound English supplement | dragonfly |
 | 鰎 | jiǎn | Source-bound English supplement | a fish mentioned in old texts; salted dried fish |
 | 鴅 | huān | Source-bound English supplement | a mythical bird with a human face and a bird's beak |
+| 𠌕 | gòng | Unattested in historical dictionaries (note) | Note: meaning unattested in historical dictionaries (only pronunciation recorded) |
+| 𠔻 | zhèng | Unattested in historical dictionaries (note) | Note: meaning unattested in historical dictionaries (only pronunciation recorded) |
+| 𠨕 | jì | Unattested in historical dictionaries (note) | Note: meaning unattested in historical dictionaries (only pronunciation recorded) |
+| 𡅘 | là | Dictionary-backed English supplement (Wiktionary placeholder replaced) | sound of gnawing or biting bones (archaic, from Buddhist canon) |
+| 𡙒 | tiān | Unattested in historical dictionaries (note) | Note: meaning unattested for reading tiān in historical dictionaries (same as 太 when read tài) |
+| 𡦪 | jí | Unattested in historical dictionaries (note) | Note: meaning unattested in historical dictionaries (only pronunciation recorded) |
+| 𡷈 | shì | Dictionary-backed English supplement (Wiktionary placeholder replaced) | used in place names (such as 𡷈屾山); rock (Dong dialect); alternative form of 澀 / 涩 |
+| 𡿭 | kūn / shuǐ | Dictionary-backed English supplement (Wiktionary placeholder replaced) | variant of 坤 (earth); variant of 水 (water) |
+| 𣡕 | yàn | Unattested in historical dictionaries (note) | Note: meaning unattested in historical dictionaries (only pronunciation recorded) |
+| 𣡽 | shā / qí | Unattested in historical dictionaries (note) | Note: meaning unattested in historical dictionaries (only pronunciation recorded) |
+| 𣡾 | hū | Unattested in historical dictionaries (note) | Note: meaning unattested in historical dictionaries (only pronunciation recorded) |
+| 𤆁 | chéng | Unattested in historical dictionaries (note) | Note: meaning unattested in historical dictionaries (only pronunciation recorded) |
+| 𤔙 | shuǎ | Unattested in historical dictionaries (note) | Note: meaning unattested in historical dictionaries (only pronunciation recorded) |
+| 𤕇 | sǒu | Unattested in historical dictionaries (note) | Note: meaning unattested in historical dictionaries (only pronunciation recorded) |
+| 𥃣 | kǎi | Unattested in historical dictionaries (note) | Note: meaning unattested in historical dictionaries (only pronunciation recorded) |
+| 𥥱 | chéng | Unattested in historical dictionaries (note) | Note: meaning unattested in historical dictionaries (only pronunciation recorded) |
+| 𥷹 | sè | Unattested in historical dictionaries (note) | Note: meaning unattested in historical dictionaries (only pronunciation recorded) |
+| 𧜉 | gǎo | Unattested in historical dictionaries (note) | Note: meaning unattested in classical dictionaries (suspected variant of 稾) |
+| 𨏿 | kē | Dictionary-backed English supplement (Wiktionary placeholder replaced) | sound of chariots or carts colliding (archaic) |
+| 𨷾 | dàng | Unattested in historical dictionaries (note) | Note: meaning unattested in historical dictionaries (possibly a bustling gate/courtyard) |
+| 𪟧 | nào | Unattested in historical dictionaries (note) | Note: meaning unattested in historical dictionaries (only pronunciation recorded) |
+| 𢦞 | guó | Dictionary-backed English supplement (Wiktionary placeholder replaced) | (rare) alternative form of 馘; unable to proceed; tied up; fettered; alternative form of 戩 / 戬 (jiǎn, “blessing”) |
+| 𧂈 | jiǎo | Dictionary-backed English supplement (Wiktionary placeholder replaced) | (Classical) kind of grass resembling shepherd's purse (Capsella bursa-pastoris); wood whitlow-grass (Draba nemorosa) |
+| 𨥙 | jǐng | Dictionary-backed English supplement (Wiktionary placeholder replaced) | hydrazinium (chemistry) |
+| 𨰻 | bǎo / yù | Dictionary-backed English supplement (Wiktionary placeholder replaced) | (archaic, rare) meaning uncertain in historical dictionaries; possibly treasure (see 寶 / 宝 bǎo) or jade (see 玉 yù) |
 
-81 source-bound supplements; 2 existing reading reviews reused.
+106 source-bound supplements; -23 existing reading reviews reused.
 
 Raw tuples and their empty imported English remain preserved, with no pronunciation, audio, identity, IDS or geometry changes.
 

@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it } from 'vitest';
 import { readCatalog } from '@/test/catalog-fixture';
-import { catalog, characterRecording, definitionSupplement, hydrateCatalog } from './catalog-store';
+import { catalog, characterRecording, definitionSupplement, hydrateCatalog, readingMeanings, readingPopupData } from './catalog-store';
 import { filterLibrary, libraryEntries } from './character-library';
 import { cardMeaning, glyphPresentation } from './glyph-presentation';
 import { characterMeaning } from './vocabulary-meaning';
@@ -17,7 +17,7 @@ describe('source-bound missing Character definitions', () => {
     // expansion preserves 46 raw blanks with separately sourced supplements.
     const missing = data.characters.filter(row => row[1] && !row[2] && !data.characterAdditions?.records[row[0]]);
     expect(missing).toHaveLength(37);
-    expect(Object.keys(catalog.definitionSupplements.records)).toHaveLength(81);
+    expect(Object.keys(catalog.definitionSupplements.records)).toHaveLength(106);
     for (const [glyph, , , note, script] of missing) {
       const current = catalog.characters.find(row => row[0] === glyph)!;
       expect(current[2], glyph).toBe('');
@@ -76,5 +76,37 @@ describe('source-bound missing Character definitions', () => {
     hydrateCatalog(data);
     expect(definitionSupplement('韰', 'xiè', '')).toBeUndefined();
     expect(cardMeaning('韰', 'xiè', '')).toBe('');
+  });
+
+  it('replaces Wiktionary uncertain-meaning placeholders with dictionary definitions or unattested notes', () => {
+    const entries = libraryEntries('Characters');
+    for (const entry of entries) {
+      expect(entry.meaning.toLowerCase(), entry.hanzi).not.toContain('the meaning of this term is uncertain');
+    }
+    const gong = glyphPresentation('𠌕', 'Characters', 'gòng', 'The meaning of this term is uncertain.');
+    expect(gong.unattested).toBe(true);
+    expect(gong.meaning).toBe('Note: meaning unattested in historical dictionaries (only pronunciation recorded)');
+    expect(gong.source).toContain('Dictionary note:');
+    expect(gong.source).toContain('Original imported text: "The meaning of this term is uncertain."');
+    expect(readingPopupData('𠌕', 'gòng')?.items).toEqual([
+      { reading: 'gòng', meaning: 'Note: meaning unattested in historical dictionaries (only pronunciation recorded)' },
+    ]);
+
+    const bone = entries.find(entry => entry.hanzi === '𡅘')!;
+    expect(bone.meaning).toContain('gnawing or biting bones');
+    expect(glyphPresentation('𡅘', 'Characters', 'là', bone.meaning).unattested).toBe(false);
+
+    const kunShui = entries.find(entry => entry.hanzi === '𡿭')!;
+    expect(kunShui.meaning).toContain('variant of 坤');
+    expect(readingMeanings('𡿭')).toEqual([
+      { reading: 'kūn', meaning: 'variant of 坤' },
+      { reading: 'shuǐ', meaning: 'variant of 水' },
+    ]);
+    expect(readingPopupData('𡿭', 'kūn / shuǐ')?.overview).toBeUndefined();
+
+    expect(searchAll([], 'The meaning of this term is uncertain', true, Infinity, 'english')
+      .filter(hit => hit.kind === 'Character')).toHaveLength(0);
+    expect(searchAll([], 'gnawing', true, Infinity, 'english')
+      .some(hit => hit.kind === 'Character' && hit.hanzi === '𡅘')).toBe(true);
   });
 });
