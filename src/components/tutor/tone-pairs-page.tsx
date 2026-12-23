@@ -287,7 +287,7 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
 const NEUTRAL_PITCH_ICON = { 1: ArrowDownRight, 2: Minus, 3: ArrowUp, 4: ArrowDownToLine } as const;
 function NeutralPitchMark({ first }: { first: 1 | 2 | 3 | 4 }) {
   const Icon = NEUTRAL_PITCH_ICON[first];
-  return <span className="tone-pair-change tone-neutral-pitch" title={`Neutral syllable sits ${NEUTRAL_PITCH[first]}`}> → <Icon size={13} strokeWidth={2.4} aria-hidden="true"/></span>;
+  return <span className="tone-pair-change tone-neutral-pitch" title={`Neutral syllable sits ${NEUTRAL_PITCH[first]}`}> → <ToneDigit tone={first} compact/> + <Icon size={13} strokeWidth={2.4} aria-hidden="true"/></span>;
 }
 
 /** 4 × 5 grid of dictionary tone pairs; each cell shows its first word (hidden in Listen first). */

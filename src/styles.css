@@ -6352,10 +6352,10 @@ html:root .tone-matrix { max-width: 1120px; }
 /* Pairs that change tone in speech (today only 3 + 3) glow, so the special case is visible before it is selected. */
 .tone-matrix-cell.is-tone-change { border-color: var(--primary); box-shadow: 0 0 10px color-mix(in oklch, var(--primary) 55%, transparent), inset 0 0 6px color-mix(in oklch, var(--primary) 25%, transparent); animation: tone-change-glow 2.4s ease-in-out infinite; }
 .tone-matrix-cell.is-tone-change.is-selected { box-shadow: 0 0 12px color-mix(in oklch, var(--primary) 65%, transparent), inset 0 0 0 1px var(--primary); }
-/* Tone + neutral: no label changes, only the neutral syllable's pitch, so a steady, fainter glow than 3 + 3. */
-.tone-matrix-cell.is-neutral-pitch { border-color: color-mix(in oklch, var(--primary) 45%, var(--border)); box-shadow: 0 0 6px color-mix(in oklch, var(--primary) 22%, transparent); }
-.tone-matrix-cell.is-neutral-pitch:hover { border-color: var(--primary); }
-.tone-matrix-cell.is-neutral-pitch.is-selected { border-color: var(--primary); box-shadow: 0 0 7px color-mix(in oklch, var(--primary) 30%, transparent), inset 0 0 0 1px var(--primary); }
+/* Tone + neutral: no label changes, only the neutral syllable's pitch. Its own cyan glow (not the 3 + 3 green), steady and still weaker than that pulsing one. */
+.tone-matrix-cell.is-neutral-pitch { --neutral-pitch-glow: oklch(0.8 0.13 205); border-color: color-mix(in oklch, var(--neutral-pitch-glow) 65%, var(--border)); box-shadow: 0 0 8px color-mix(in oklch, var(--neutral-pitch-glow) 38%, transparent), inset 0 0 4px color-mix(in oklch, var(--neutral-pitch-glow) 14%, transparent); }
+.tone-matrix-cell.is-neutral-pitch:hover { border-color: var(--neutral-pitch-glow); }
+.tone-matrix-cell.is-neutral-pitch.is-selected { border-color: var(--neutral-pitch-glow); box-shadow: 0 0 10px color-mix(in oklch, var(--neutral-pitch-glow) 48%, transparent), inset 0 0 0 1px var(--neutral-pitch-glow); }
 .tone-neutral-pitch svg { display: inline-block; vertical-align: -2px; }
 @keyframes tone-change-glow { 0%, 100% { box-shadow: 0 0 6px color-mix(in oklch, var(--primary) 40%, transparent), inset 0 0 4px color-mix(in oklch, var(--primary) 18%, transparent); } 50% { box-shadow: 0 0 14px color-mix(in oklch, var(--primary) 70%, transparent), inset 0 0 8px color-mix(in oklch, var(--primary) 32%, transparent); } }
 @media (prefers-reduced-motion: reduce) { .tone-matrix-cell.is-tone-change { animation: none; } }
