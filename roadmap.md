@@ -31,3 +31,5 @@
 - [x] Separate popover Clear filters from the search-box ×; preserve each other’s settings and verify both library pages.
 
 - [x] Give Hide radicals and Secondary entries matching separate switches; put Reset/Apply on their own line and verify wide/narrow Filters.
+
+- [x] Match Filters and View switch labels to the shared control font size; verified wide and narrow panels.

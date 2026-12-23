@@ -3353,7 +3353,7 @@ html:root {
 /* Sort and Show share the same segmented-control language in the small-screen View sheet. */
 .library-control-sheet .library-study-section .face-toggles.is-toolbar { width: 100%; height: 42px; box-shadow: none; }
 .library-control-sheet .library-study-section .face-toggles.is-toolbar > .face-toggle,
-html:root .library-control-sheet .library-study-section .face-toggles.is-toolbar > .face-toggle { flex: 1 1 0; min-width: 0; min-height: 40px; padding-inline: 8px; font-size: 14px; }
+html:root .library-control-sheet .library-study-section .face-toggles.is-toolbar > .face-toggle { flex: 1 1 0; min-width: 0; min-height: 40px; padding-inline: 8px; font-size: var(--ui-control-size); }
 .library-sort-toolbar { display: flex; align-items: center; flex-shrink: 0; gap: 8px; }
 .library-sort-segmented { display: grid; gap: 8px; }
 /* Frequency order with its source attached (library-sort.tsx): two buttons that read as one
@@ -8344,6 +8344,8 @@ html:root .library-control-popover { width: min(380px, calc(100vw - 24px)); max-
 .library-view-panel .library-study-section { gap: calc(var(--library-panel-gap) / 2); }
 .library-view-panel .library-sort-source-row { margin-top: calc(var(--library-panel-gap) - 8px); gap: calc(var(--library-panel-gap) / 2); }
 .library-view-panel > .lesson-hints-toggle.is-sheet { margin: 0; min-height: 24px; }
+/* Filters/View switches are peer controls, not small section captions. */
+.library-control-sheet :is(.lesson-hints-toggle.is-sheet strong, .library-remember-row) { font-size: var(--ui-control-size); font-weight: 400; line-height: 1.5; }
 
 /* Min-content tracks must not widen a bounded Filters/View popover when actions appear. */
 .library-control-sheet > * { min-width: 0; max-width: 100%; }
