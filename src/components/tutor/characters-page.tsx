@@ -1152,7 +1152,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
           {k !== 'Strokes' && <span className="filter-field-row"><StrokeRangeControl labelled={false} value={draft.strokes ?? ''} strokesUpTo={draft.strokesUpTo === '1'} minStrokes={strokeBounds.min} maxStrokes={strokeBounds.max} onChange={strokes => patch({ strokes, strokesUpTo: undefined })}/></span>}
           {/* Radicals are records of their own here, so the tab can hide them; the switch is a
               drafted filter like the others, applied with Apply/Enter and cleared by the X. */}
-          {(k === 'Characters' || k === 'Components') && <label className="library-remember-row" title="Hide records whose card is a Kangxi radical, such as 刀 or 木"><span>Hide radicals</span><Switch checked={draft.hideRadicals === '1'} onCheckedChange={checked => patch({ hideRadicals: checked ? '1' : undefined })} aria-label="Hide radicals"/></label>}
+          {(k === 'Characters' || k === 'Components') && <label className="library-remember-row" title="Include records whose card is a Kangxi radical, such as 刀 or 木"><span>Show radicals</span><Switch checked={draft.hideRadicals !== '1'} onCheckedChange={checked => patch({ hideRadicals: checked ? undefined : '1' })} aria-label="Show radicals"/></label>}
           {secondaryToggle}
         </>; }}>{({ draft, patch }) => <>
           <PinyinSearchInput value={draft.q} onChange={q => patch({ q })} py={draft.py} onPyChange={py => patch({ py })} ariaLabel="Search character library" placeholder="Search Chinese, pinyin or English…"/>
