@@ -45,3 +45,4 @@
 - Practice success checks are direct children of the progress/selector tile, absolutely pinned to its top-right with header clearance; never put them in the wrapping reading row, so narrow cards cannot drop them below pinyin.
 
 - Form-switch trays with more than two forms use available-width adaptive equal grid tracks with readable tile minimums and the recorded wide column cap; substitute hint wrappers fill their tracks. Never restore fixed narrow column counts or zero-basis squeezed forms, because labels and substitutes would overlap.
+- Whole-vocabulary and whole-catalogue lookups (character index, headword tables, records by hanzi) are built once per list in module-level WeakMaps keyed by the list itself, and the workspace hands out the same word list and context value until a record really changes; never rescan or rebuild them per card, hint or navigation. Grid finishing passes read all cards, then write, then read again, to avoid one page layout per card.
