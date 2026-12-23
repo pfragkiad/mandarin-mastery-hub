@@ -218,6 +218,16 @@ describe('Detail sheet scroll on form switches', () => {
     expect(panel().scrollTop).toBe(240);
     detailTrail.clear();
   });
+  it('lets a shorter form shrink immediately when already at the top', () => {
+    const view = render(sheet('Details for 这', true));
+    const inner = panel().firstElementChild as HTMLElement;
+    Object.defineProperty(inner, 'offsetHeight', { configurable: true, value: 1000 });
+    fireEvent.click(screen.getByText('Traditional'));
+    view.rerender(sheet('Details for 這', true));
+    expect(inner.style.minHeight).toBe('');
+    expect(panel().scrollTop).toBe(0);
+    detailTrail.clear();
+  });
   it('starts another card at the top', () => {
     const view = render(sheet('Details for 师', false));
     panel().scrollTop = 240;

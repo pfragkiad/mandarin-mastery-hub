@@ -372,8 +372,9 @@ export function DetailSheet({ open, title, label, position = -1, total = 0, neig
   // A form switch (simplified ↔ traditional, radical variants) is the same card: the reader
   // keeps their place. The click records the panel's scroll and content height; the new form
   // remounts its details, which are briefly shorter (notes and breakdowns load after mount),
-  // so before paint the content is pinned to the old height and the scroll put back. The pin
-  // lifts once the new content is at least as tall, or after HOLD_MS for a shorter form.
+  // so before paint the content is pinned only when needed to preserve a nonzero scroll.
+  // At the top there is no scroll to protect: let a shorter form shrink immediately.
+  // The pin lifts once the new content is at least as tall, or after HOLD_MS.
   // Stamped with the click time, so a click that never changed the card cannot affect a
   // much later, different card.
   const content = useRef<HTMLDivElement>(null);
@@ -382,6 +383,7 @@ export function DetailSheet({ open, title, label, position = -1, total = 0, neig
     const kept = formSwitch.current; formSwitch.current = null;
     const panel = body.current, inner = content.current;
     if (!kept || Date.now() - kept.at > 3000 || !panel || !inner) { panel?.scrollTo?.({ top: 0 }); return; }
+    if (kept.top <= 0) { panel.scrollTop = 0; return; }
     inner.style.minHeight = `${kept.height}px`;
     panel.scrollTop = kept.top;
     const release = () => { inner.style.minHeight = ''; observer?.disconnect(); clearTimeout(timer); };
