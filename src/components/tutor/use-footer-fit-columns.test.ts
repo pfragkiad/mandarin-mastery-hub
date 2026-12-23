@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { cardWidth, gridColumnsFor, syncRowHeaderHeights } from './use-footer-fit-columns';
+import { cardWidth, gridColumnsFor, gridMutationNeedsFit, syncRowHeaderHeights } from './use-footer-fit-columns';
 
 // Rule: when a card's Details/Trace/Recall buttons would wrap, the grid shows fewer cards per row.
 describe('gridColumnsFor', () => {
@@ -46,5 +46,28 @@ describe('syncRowHeaderHeights', () => {
     expect(row1Short.style.alignItems).toBe('start');
     expect(row2A.style.minHeight).toBe('');
     expect(row2B.style.minHeight).toBe('');
+  });
+});
+
+// Hide/reveal changes controls inside the reserved face, not the card geometry.
+describe('gridMutationNeedsFit', () => {
+  it('skips face hint/copy wrapper changes', () => {
+    const grid = document.createElement('div');
+    const face = document.createElement('div');
+    face.className = 'word-character';
+    grid.append(face);
+    expect(gridMutationNeedsFit(grid, { target: face, type: 'childList' })).toBe(false);
+  });
+  it('still fits new cards, changed measured rows and actual text updates', () => {
+    const grid = document.createElement('div');
+    const header = document.createElement('div');
+    header.className = 'word-card-top';
+    const footer = document.createElement('div');
+    footer.className = 'word-card-bottom';
+    grid.append(header, footer);
+    for (const target of [grid, header, footer]) {
+      expect(gridMutationNeedsFit(grid, { target, type: 'childList' })).toBe(true);
+    }
+    expect(gridMutationNeedsFit(grid, { target: document.createTextNode('new meaning'), type: 'characterData' })).toBe(true);
   });
 });

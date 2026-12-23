@@ -16,7 +16,7 @@ import { HEAD_FONT_STEPS, rowItemsWrap } from './use-card-top-row-fit';
  *
  * Inputs: `ref` — filled with the grid element (put the RETURNED callback on the grid's `ref`,
  * never this object); `deps` — whatever changes the cards' buttons or text
- * (display size, font, reveal mode); `choices` — optional allowed column counts (Start's six
+ * (record content, font, layout); `choices` — optional allowed column counts (Start's six
  * cards use 6/3/2/1 so no row is left with a lone card).
  * State: only an inline `grid-template-columns` on the grid while a cap applies, so measuring
  * never rerenders the cards.
@@ -81,7 +81,11 @@ export function useFooterFitColumns(ref: RefObject<HTMLElement | null>, deps: De
     document.fonts?.addEventListener('loadingdone', schedule);
     // Cards arriving or changing (paging, a shuffled Start card, lazily loaded text) change what
     // the buttons need, so the search starts again on the next frame, still before paint.
-    const mutations = typeof MutationObserver === 'undefined' ? null : new MutationObserver(schedule);
+    // Hint wrappers/copy controls can mount or unmount when blurring a face, without
+    // changing its reserved box. Only measured rows, new cards or real text need fitting.
+    const mutations = typeof MutationObserver === 'undefined' ? null : new MutationObserver(records => {
+      if (records.some(record => gridMutationNeedsFit(grid, record))) schedule();
+    });
     mutations?.observe(grid, { childList: true, subtree: true, characterData: true });
     const resize = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(() => measure());
     resize?.observe(grid);
@@ -183,4 +187,11 @@ export function syncRowHeaderHeights(grid: HTMLElement) {
       item.top.style.alignItems = 'start';
     }
   }
+}
+
+/** Ignore reserved-space face-control changes; keep real card/header/footer/text updates. */
+export function gridMutationNeedsFit(grid: HTMLElement, mutation: Pick<MutationRecord, 'target' | 'type'>): boolean {
+  if (mutation.target === grid || mutation.type === 'characterData') return true;
+  const target = mutation.target;
+  return target instanceof Element && Boolean(target.closest('.word-card-top, .word-card-bottom'));
 }

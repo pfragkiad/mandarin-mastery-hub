@@ -15,3 +15,5 @@
 
 - [x] Tint main-grid Open buttons green; keep shape/alignment and use solid green on hover/focus.
 - [x] Remove grid hide/reveal blur animation, preserving blur and click cycles.
+
+- [x] Skip reserved-space hide-mode fitting; zero layout reads on switches, unchanged grid geometry verified in Glyphs/Vocabulary.

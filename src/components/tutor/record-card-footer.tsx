@@ -261,8 +261,10 @@ export function CardSideRail({ hanzi, bookmarked, onBookmark, indicators, record
   indicators?: ReactNode;
 }) {
   const railRef = useRef<HTMLDivElement | null>(null);
-  useRailHanziTop(railRef, [hanzi, indicators]);
   const items = railIndicatorItems(indicators);
+  // New React elements do not mean a new layout. Resize/font observers handle real
+  // geometry changes; only the exact glyph and indicator count restart alignment.
+  useRailHanziTop(railRef, [hanzi, items.length]);
   // Two columns of as-equal-as-possible height, reading on down the bookmark's column first:
   // with six icons that is the bookmark plus the first two sections on the right and the last
   // three sections on the left, row-aligned with it. A rail of four icons or fewer stays a

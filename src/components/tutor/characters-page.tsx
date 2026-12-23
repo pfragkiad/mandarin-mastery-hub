@@ -658,7 +658,7 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
   // (use-card-top-row-fit.ts).
   const rowRef = useRef<HTMLSpanElement>(null);
   const footerRef = useRef<HTMLDivElement>(null);
-  useCardTopRowFit(rowRef, entry.kangxiIndex !== undefined || (componentRadical.length === 1 && Boolean(componentRadical[0])), [entry.id, entry.kangxiIndex, componentRadical.length, displayedForms.length, preferences.font, preferences.pinyin, preferences.meaning, preferences.includeTraditional, preferences.cardReveal, revealed]);
+  useCardTopRowFit(rowRef, entry.kangxiIndex !== undefined || (componentRadical.length === 1 && Boolean(componentRadical[0])), [entry.id, entry.kangxiIndex, componentRadical.length, displayedForms.length, preferences.font, preferences.pinyin, preferences.meaning, preferences.includeTraditional]);
   // The button row gets its own, independent attempt: a smaller button font before Recall and
   // the bookmark drop to a second line.
   useCardFooterFit(footerRef, [entry.id, entry.hanzi, Boolean(onDetails), preferences.font, preferences.pinyin, preferences.meaning]);
@@ -931,7 +931,8 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   // Fewer cards per row rather than wrapped Details/Trace/Recall buttons (use-footer-fit-columns.ts).
   const gridRef = useRef<HTMLDivElement>(null);
   // The returned callback goes on the grid's ref, so the column rule follows the mounted grid.
-  const gridFit = useFooterFitColumns(gridRef, [preferences.font, preferences.cardReveal, kind, catalogReady, rowList]);
+  // Blur preserves every reserved box; only content/font/layout changes need fitting.
+  const gridFit = useFooterFitColumns(gridRef, [preferences.font, kind, catalogReady, rowList]);
   // Hide modes use the shared peek cycle (pinyin first in modes 2 and 4);
   // reset on tab/page/filter change.
   const peek = useCardPeek(preferences.cardReveal, `${kind}|${paged.current}|${filtered.length}|${savedOnly}|${JSON.stringify(appliedFilters)}|${sort}|${seed}|${rankSource}`, preferences.rememberCardReveals);
