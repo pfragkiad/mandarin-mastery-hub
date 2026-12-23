@@ -1037,6 +1037,17 @@ html:root .decomposition-trees > p.enrichment-expression > small { font-size: va
 .decomposition-wait-overlay { position: absolute; top: 40px; right: 0; width: 160px; z-index: 2; pointer-events: none; opacity: 0; animation: decomposition-wait-appear 120ms 200ms forwards; }
 .decomposition-wait-overlay .section-placeholder { background: var(--card); border: 1px solid var(--border); border-radius: var(--control-radius); padding: 12px; }
 @keyframes decomposition-wait-appear { to { opacity: 1; } }
+/* With structure names hidden, a glyph's parts hang directly under that glyph.
+   Their shared rail moves onto the centre line of the chevron above them (the
+   owning root's chevron is the row's first item; nested rows have their position
+   label first), and starts just below that chevron, as in the names-shown view.
+   Parts therefore always sit further right than their parent. An operator nested
+   directly in another operator has no visible chevron and keeps the default inset. */
+.hide-structure-names .decomposition-tree li:not(.decomposition-operator) { --decomposition-chevron-centre: calc(max(42px, var(--decomposition-label-width, 0px)) + 22px); }
+.hide-structure-names .decomposition-tree li.decomposition-owning-root { --decomposition-chevron-centre: 12px; }
+.hide-structure-names .decomposition-tree li:not(.decomposition-operator) > ul:has(> li.decomposition-operator) { margin-left: 0; padding-left: 0; }
+.hide-structure-names .decomposition-tree li:not(.decomposition-operator) > ul > li.decomposition-operator > ul { margin-left: var(--decomposition-chevron-centre); }
+.hide-structure-names .decomposition-tree li:not(.decomposition-operator) > .decomposition-node:has(+ ul:not([hidden]) > li.decomposition-operator)::after { content: ''; position: absolute; left: var(--decomposition-chevron-centre); top: calc(50% + 16px); height: calc(50% - 16px + var(--record-tile-gap)); border-left: 1px solid var(--border); pointer-events: none; }
 @media (prefers-reduced-motion: reduce) { .decomposition-wait-overlay { animation-duration: 1ms; } }
 
 .decomposition-tree { min-width: 0; }
@@ -1049,6 +1060,8 @@ html:root .decomposition-trees > p.enrichment-expression > small { font-size: va
   .decomposition-tree ul > li > .decomposition-node::before { left: -10px; }
   .decomposition-tree ul > li > .decomposition-node::before { width: 8px; }
   .decomposition-node { flex-wrap: wrap; gap: 6px; }
+  /* The row gap is 6px here, so the nested chevron centre sits 4px further left. */
+  .hide-structure-names .decomposition-tree li:not(.decomposition-operator):not(.decomposition-owning-root) { --decomposition-chevron-centre: calc(max(42px, var(--decomposition-label-width, 0px)) + 18px); }
   .decomposition-node .decomposition-part { flex-wrap: wrap; }
 }
 
