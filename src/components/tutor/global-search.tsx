@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate, useRouter } from '@tanstack/react-router';
-import { Check, PenLine } from 'lucide-react';
+import { PenLine } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { ApplyButton } from './apply-button';
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/components/ui/dialog';
 import { searchAll, type GlobalPinyinMode, type SearchHit } from '@/lib/site-search';
 import { vocabularyKind, type Word } from '@/lib/mandarin';
@@ -150,7 +151,7 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
       navigate({ to: '/characters', search: { tab, id: `${tab}:${hit.hanzi}`, ...(hit.kind === 'Character' && (hit.matchedReading || hit.matchedMeaning) ? { q: applied.query, matchReading: hit.matchedReading } : {}) } });
     }
   };
-  return <Dialog open={open} onOpenChange={onOpenChange}><DialogContent ref={resize.sheet} style={resize.style} className="global-search"><DialogTitle className="font-display text-xl">Search everything</DialogTitle><DialogDescription>Words, characters, radicals, components, and phrases.</DialogDescription><form className="global-search-bar" onSubmit={e => { e.preventDefault(); apply(); }}><SearchBoxActionsContext.Provider value={{ history, onSelect: (term, mode) => { editQuery(term); setPy(mode === 'pinyin' || mode === 'exact' ? mode : 'any'); }, clear: () => editQuery(''), apply: changed ? <Button type="submit"><Check/>Apply</Button> : null }}><PinyinSearchInput autoFocus value={query} onChange={editQuery} py={py === 'any' ? undefined : py} onPyChange={next => setPy(next ?? 'any')} ariaLabel="Search everything" placeholder="Search Chinese, pinyin, or meaning…" onKeyDown={e => {
+  return <Dialog open={open} onOpenChange={onOpenChange}><DialogContent ref={resize.sheet} style={resize.style} className="global-search"><DialogTitle className="font-display text-xl">Search everything</DialogTitle><DialogDescription>Words, characters, radicals, components, and phrases.</DialogDescription><form className="global-search-bar" onSubmit={e => { e.preventDefault(); apply(); }}><SearchBoxActionsContext.Provider value={{ history, onSelect: (term, mode) => { editQuery(term); setPy(mode === 'pinyin' || mode === 'exact' ? mode : 'any'); }, clear: () => editQuery(''), apply: changed ? <ApplyButton type="submit"/> : null }}><PinyinSearchInput autoFocus value={query} onChange={editQuery} py={py === 'any' ? undefined : py} onPyChange={next => setPy(next ?? 'any')} ariaLabel="Search everything" placeholder="Search Chinese, pinyin, or meaning…" onKeyDown={e => {
       // Enter is handled here, not by form submission: browsers skip implicit
       // submission while the Apply button is disabled, which would stop Enter
       // from opening the first result of an already-applied search.

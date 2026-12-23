@@ -3342,11 +3342,11 @@ html:root {
 }
 
 /* One compact control vocabulary for small libraries, independent of display size. */
-.library-control-sheet { max-height: 85dvh; overflow-y: auto; display: grid; gap: 18px; padding: 20px; border-radius: var(--form-radius) var(--form-radius) 0 0; }
-.library-sheet-fields { display: grid; min-width: 0; gap: 12px; }
+.library-control-sheet { grid-template-columns: minmax(0, 1fr); max-height: 85dvh; overflow-y: auto; overflow-x: hidden; display: grid; gap: 18px; padding: 20px; border-radius: var(--form-radius) var(--form-radius) 0 0; }
+.library-sheet-fields { display: grid; grid-template-columns: minmax(0, 1fr); min-width: 0; gap: 12px; }
 .library-sheet-fields .filter-select { width: 100%; min-width: 0; max-width: none; }
 /* Reserves one button row (h-9) even when no action is offered, so the sheet never grows on edit. */
-.library-sheet-actions { display: flex; justify-content: flex-end; align-items: center; gap: 8px; min-height: 2.25rem; }
+.library-sheet-actions { display: flex; flex-wrap: wrap; min-width: 0; justify-content: flex-end; align-items: center; gap: 8px; min-height: 2.25rem; }
 .library-study-section { display: grid; gap: 8px; }
 .library-study-section h3 { font-size: var(--ui-label-size, 13px); color: var(--muted-foreground); }
 /* Sort and Show share the same segmented-control language in the small-screen View sheet. */
@@ -8339,6 +8339,14 @@ html:root .library-control-popover { width: min(380px, calc(100vw - 24px)); max-
 .library-control-popover .filter-field-row { display: flex; width: 100%; min-width: 0; }
 .library-control-popover .filter-field-row > * { flex: 1 1 auto; min-width: 0; }
 .library-view-actions { justify-content: space-between; }
+/* Min-content tracks must not widen a bounded Filters/View popover when actions appear. */
+.library-control-sheet > * { min-width: 0; max-width: 100%; }
+.library-sheet-actions > * { max-width: 100%; }
+.library-sheet-actions > button { white-space: normal; }
+html:root .shared-apply-button[data-ui-button] { height: 40px; min-height: 40px; flex-shrink: 0; padding: 0 16px; gap: 8px; border: 1px solid transparent; border-radius: var(--control-radius); background: var(--primary); color: var(--primary-foreground); font-size: var(--ui-control-size) !important; font-weight: 500; line-height: 1.5; }
+html:root .shared-apply-button[data-ui-button]:hover { background: color-mix(in oklab, var(--primary) 90%, transparent); }
+html:root .shared-apply-button[data-ui-button] > svg { width: 16px; height: 16px; }
+
 /* Collection filter (saved-filter.tsx): a folding section listing every bookmark collection,
    Default first, with the count of its cards on the open tab. */
 .collection-filter { display: grid; min-width: 0; border: 1px solid var(--border); border-radius: var(--control-radius); background: var(--card); }

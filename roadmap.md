@@ -24,3 +24,6 @@
 
 - [x] Move library history, text clear and Apply inside the full-width search box; mode-aware eight-entry history, individual removal, Reset beside Filters; verify wide and narrow layouts.
 - [x] Apply the same embedded history and whole-box focus treatment to Search everything; preserve Enter-to-open behavior.
+
+- [x] Unify every Apply button and prevent filter popup horizontal overflow after draft changes; verify Glyphs, Vocabulary and global/Start search.
+- [x] Show one contextual Apply only: search edits in the search box, filter edits in Filters; never duplicate while the panel is open.

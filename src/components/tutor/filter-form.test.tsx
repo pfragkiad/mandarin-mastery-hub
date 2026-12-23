@@ -1,6 +1,6 @@
 import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { DraftFilterForm, FilterFormClearButton } from './filter-form';
+import { DraftFilterForm, FilterFormClearButton, PinyinSearchInput } from './filter-form';
 
 afterEach(() => vi.unstubAllGlobals());
 
@@ -250,5 +250,28 @@ describe('Game filter heading clear-all', () => {
     expect(document.querySelector('.filter-submit')).not.toBeNull();
     expect(screen.queryByRole('button', { name: 'Apply' })).not.toBeInTheDocument();
     expect(screen.queryByRole('button', { name: 'Reset' })).not.toBeInTheDocument();
+  });
+});
+
+describe('One contextual library Apply', () => {
+  it('moves the one Apply between the search box and Filters without losing the shared draft', async () => {
+    vi.stubGlobal('matchMedia', () => ({ matches: false, addEventListener: vi.fn(), removeEventListener: vi.fn() }));
+    const apply = vi.fn();
+    render(<DraftFilterForm grouped searchKey="q" searchModeKey="py" applied={{ q: 'shi4', py: undefined as 'pinyin' | 'exact' | undefined, strokes: '' }} active count={10} onApply={apply} onClear={() => ({ q: '', py: undefined, strokes: '' })} filterFields={({ draft, patch }) => <input aria-label="Stroke filter" value={draft.strokes} onChange={e => patch({ strokes: e.target.value })}/>}>
+      {({ draft, patch }) => <PinyinSearchInput ariaLabel="Query" placeholder="Search" value={draft.q} onChange={q => patch({ q })} py={draft.py} onPyChange={py => patch({ py })}/>}
+    </DraftFilterForm>);
+    fireEvent.change(screen.getByRole('textbox', { name: 'Query' }), { target: { value: 'he1' } });
+    expect(screen.getAllByRole('button', { name: 'Apply' })).toHaveLength(1);
+    expect(screen.getByRole('button', { name: 'Apply' }).closest('.search-field')).not.toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: 'Filters' }));
+    fireEvent.change(screen.getByRole('textbox', { name: 'Stroke filter' }), { target: { value: '12' } });
+    expect(screen.getAllByRole('button', { name: 'Apply' })).toHaveLength(1);
+    expect(screen.getByRole('button', { name: 'Apply' }).closest('.library-sheet-actions')).not.toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: 'Close filters' }));
+    expect(screen.getAllByRole('button', { name: 'Apply' })).toHaveLength(1);
+    fireEvent.change(screen.getByRole('textbox', { name: 'Query' }), { target: { value: 'shi4' } });
+    expect(screen.getByRole('button', { name: 'Apply' }).closest('.mobile-filter-actions')).not.toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: 'Apply' }));
+    await waitFor(() => expect(apply).toHaveBeenCalledWith({ q: 'shi4', py: undefined, strokes: '12' }));
   });
 });

@@ -1,7 +1,8 @@
 import { createContext, useContext, useEffect, useRef, useState, useTransition, type KeyboardEvent, type ReactNode, type SetStateAction } from 'react';
 import { useWaitCursor } from './use-wait-cursor';
-import { Check, Search, X, SlidersHorizontal, RotateCcw } from 'lucide-react';
+import { Search, X, SlidersHorizontal, RotateCcw } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { ApplyButton } from './apply-button';
 import { Sheet, SheetContent, SheetTitle } from '@/components/ui/sheet';
 import { useSmallLibraryScreen } from './use-small-library-screen';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
@@ -85,7 +86,7 @@ export function FilterForm({ children, onApply, onReset, onClear, count, changed
     <FilterFormClearContext.Provider value={{ active, pending, clear: () => run(onClear) }}>{children}</FilterFormClearContext.Provider>
     {/* Auto-apply mode (games) never shows Apply: every edit submits itself; X still clears. */}
     {showActions && <div className="filter-submit">
-      {changed && !autoApply && <Button type="submit" size="sm" variant="outline" disabled={pending}><Check/>Apply</Button>}
+      {changed && !autoApply && <ApplyButton type="submit" disabled={pending}/>}
       {/* Reset only abandons unapplied edits. Applied filters and the result pool stay
           untouched; the separate X remains the explicit clear-all action. */}
       {changed && !autoApply && resetLabel && <Button type="button" size="sm" variant="ghost" disabled={pending} onClick={onReset}><RotateCcw/>{resetLabel}</Button>}
@@ -121,6 +122,9 @@ export function DraftFilterForm<T extends object>({ applied, active, count, onAp
   // mode stays in the draft and is applied together with the next typed text or filter.
   const comparable = (values: T) => searchKey && searchModeKey && !String(controls.draft[searchKey] ?? '') ? { ...values, [searchModeKey]: undefined } : values;
   const changed = JSON.stringify(comparable(controls.draft)) !== JSON.stringify(comparable(applied));
+  // Search and filters share one draft, but only one contextual Apply is visible.
+  // An open Filters panel owns submission; when closed, place it by what changed.
+  const searchChanged = Boolean(searchKey && (controls.draft[searchKey] !== applied[searchKey] || (String(controls.draft[searchKey] ?? '') && searchModeKey && controls.draft[searchModeKey] !== applied[searchModeKey])));
   const [pending, startTransition] = useTransition();
   useWaitCursor(autoApply && pending);
   // Auto-submit an edit with the same painted-wait-cursor pattern as FilterForm's Apply.
@@ -165,9 +169,9 @@ export function DraftFilterForm<T extends object>({ applied, active, count, onAp
     const fields = sheetOpen ? <div className="library-sheet-fields">{filterFields(renderControls)}</div> : null;
     /* The actions row is always rendered with a reserved button height, so Apply,
        Reset and Clear appearing after an edit never resize the panel or shift its fields. */
-    const actions = <div className="library-sheet-actions">{trailingActions}{active && <Button variant="ghost" disabled={pending} onClick={() => { controls.setDraft(onClear()); setSheetOpen(false); }}><X/>Clear filters</Button>}{changed && resetLabel && <Button variant="ghost" disabled={pending} onClick={() => controls.setDraft(applied)}><RotateCcw/>{resetLabel}</Button>}{changed && <Button disabled={pending} onClick={() => { submit(controls.draft); setSheetOpen(false); }}><Check/>Apply</Button>}</div>;
+    const actions = <div className="library-sheet-actions">{trailingActions}{active && <Button variant="ghost" disabled={pending} onClick={() => { controls.setDraft(onClear()); setSheetOpen(false); }}><X/>Clear filters</Button>}{changed && resetLabel && <Button variant="ghost" disabled={pending} onClick={() => controls.setDraft(applied)}><RotateCcw/>{resetLabel}</Button>}{changed && <ApplyButton disabled={pending} onClick={() => { submit(controls.draft); setSheetOpen(false); }}/>}</div>;
     return <div className={`mobile-library-filters${grouped ? ' is-grouped' : ''}`}>
-      <form ref={formRef} className="filter-bar shared-filter-form" aria-label="Search filters" onSubmit={event => { event.preventDefault(); submit(controls.draft); }}><SearchBoxActionsContext.Provider value={{ ...(historyScope ? { history, onSelect: (term, mode) => controls.setDraft(previous => ({ ...previous, ...(searchKey ? { [searchKey]: term } : {}), ...(searchModeKey ? { [searchModeKey]: mode === 'all' ? undefined : mode } : {}) })) } : {}), clear: clearSearch, apply: changed && !autoApply ? <Button type="submit" disabled={pending}><Check/>Apply</Button> : null }}>{children(renderControls)}</SearchBoxActionsContext.Provider>{(changed || draftSearch || appliedSearch) && <span className="mobile-search-actions">{changed && <Button type="submit" variant="ghost" size="sm" disabled={pending}><Check/>Apply</Button>}{(draftSearch || appliedSearch) && <Button type="button" variant="ghost" size="icon" className="close-x" disabled={pending} aria-label="Clear search" title="Clear search" onClick={clearSearch}><X/></Button>}</span>}</form>
+      <form ref={formRef} className="filter-bar shared-filter-form" aria-label="Search filters" onSubmit={event => { event.preventDefault(); submit(controls.draft); }}><SearchBoxActionsContext.Provider value={{ ...(historyScope ? { history, onSelect: (term, mode) => controls.setDraft(previous => ({ ...previous, ...(searchKey ? { [searchKey]: term } : {}), ...(searchModeKey ? { [searchModeKey]: mode === 'all' ? undefined : mode } : {}) })) } : {}), clear: clearSearch, apply: changed && searchChanged && !sheetOpen && !autoApply ? <ApplyButton type="submit" disabled={pending}/> : null }}>{children(renderControls)}</SearchBoxActionsContext.Provider>{!grouped && !sheetOpen && (changed || draftSearch || appliedSearch) && <span className="mobile-search-actions">{changed && <ApplyButton type="submit" disabled={pending}/>}{(draftSearch || appliedSearch) && <Button type="button" variant="ghost" size="icon" className="close-x" disabled={pending} aria-label="Clear search" title="Clear search" onClick={clearSearch}><X/></Button>}</span>}</form>
       <div className="mobile-filter-actions">
         {/* One panel, two shells: anchored under the Filters button where there is room,
             a bottom sheet where there is not. Drafts live above both, so closing the panel
@@ -176,7 +180,8 @@ export function DraftFilterForm<T extends object>({ applied, active, count, onAp
           <PopoverContent align="start" className="library-control-sheet library-control-popover" aria-label="Filters">
             <div className="library-popover-head"><h2>Filters</h2><CloseButton aria-label="Close filters" onClick={() => setSheetOpen(false)}/></div>{fields}{actions}
           </PopoverContent></Popover>}
-        {changed && resetLabel && <Button type="button" variant="ghost" size="sm" disabled={pending} onClick={() => controls.setDraft(applied)}><RotateCcw/>{resetLabel}</Button>}
+        {changed && !sheetOpen && resetLabel && <Button type="button" variant="ghost" size="sm" disabled={pending} onClick={() => controls.setDraft(applied)}><RotateCcw/>{resetLabel}</Button>}
+        {changed && !searchChanged && !sheetOpen && !autoApply && <ApplyButton disabled={pending} onClick={() => submit(controls.draft)}/>}
         {chips.map(chip => <Button key={chip.label} variant="ghost" size="sm" className="mobile-state-chip" aria-label={`Remove ${chip.label} filter`} onClick={() => { const next = { ...applied, ...chip.clear }; controls.setDraft(next); submit(next); }}>{chip.label}<X/></Button>)}
       </div>
       {small && <Sheet open={sheetOpen} onOpenChange={setSheetOpen}><SheetContent side="bottom" className="library-control-sheet" aria-describedby={undefined}><SheetTitle>Filters</SheetTitle>{fields}{actions}</SheetContent></Sheet>}
