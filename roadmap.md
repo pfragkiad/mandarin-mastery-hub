@@ -19,3 +19,5 @@
 - [x] Skip reserved-space hide-mode fitting; zero layout reads on switches, unchanged grid geometry verified in Glyphs/Vocabulary.
 
 - [x] Skip list filtering, sorting, counts and closed filter-panel choices on hide/blur switches; verify Vocabulary and Glyphs.
+
+- [x] Verify non-focusable Glyphs/Vocabulary containers with no persistent or temporary frame; keep the top fading notice and interactive control focus intact.

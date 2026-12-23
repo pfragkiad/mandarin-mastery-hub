@@ -41,6 +41,13 @@ vi.mock('./source-info', async () => { const actual = await vi.importActual<type
 afterEach(() => { cleanup(); state.mode = 'all'; });
 
 describe('Vocabulary keyboard paging', () => {
+  it.each(['word', 'phrase', 'idiom'] as const)('%s library container cannot take focus', tab => {
+    const { getByRole } = render(<VocabularyPage tab={tab} onWordOpen={vi.fn()}/>);
+    const panel = getByRole('tabpanel');
+    expect(panel.hasAttribute('tabindex')).toBe(false);
+    panel.focus();
+    expect(document.activeElement).not.toBe(panel);
+  });
   it.each(['word', 'phrase'] as const)('hiding %s faces does not refilter or resort the list', tab => {
     const props = { tab, page: 1, onWordOpen: vi.fn() };
     const { rerender } = render(<VocabularyPage {...props}/>);
