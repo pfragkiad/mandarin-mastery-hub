@@ -7294,6 +7294,8 @@ html:root :is(.example-pinyin-row, .sentence-pinyin, .lesson-hint-pinyin,
   column-gap: var(--pronunciation-group-gap);
 }
 html:root .word-character-picker .example-pinyin-row:has(> .word-character-picker-audio) { column-gap: var(--pronunciation-group-gap); }
+/* A speaker inside a click wrapper (tone-pair cards select their card on play) keeps the same shared gap. */
+html:root .example-pinyin-row:has(> span > .example-listen) { column-gap: var(--pronunciation-group-gap); }
 
 /* Phrase notes always occupy their own full-width row below Hanzi and translation. */
 html:root .detail-sentence-example > .sentence-note-footer { flex: 0 0 100%; min-width: 0; margin: 0; font-size: var(--small-card-meaning-size); line-height: var(--small-card-meaning-line); font-style: italic; color: var(--muted-foreground); overflow-wrap: anywhere; }
