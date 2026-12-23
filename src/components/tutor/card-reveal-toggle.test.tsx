@@ -154,6 +154,24 @@ describe('phone View sheet', () => {
 });
 
 describe('keyboard shortcuts', () => {
+  it.each(['1', '2', '3', '4'])('offers Reset view after shortcut %s without requiring a draft', key => {
+    const { rerender } = render(<CardRevealToggle study/>);
+    fireEvent.keyDown(window, { key });
+    rerender(<CardRevealToggle study/>);
+    fireEvent.click(screen.getByRole('button', { name: 'View' }));
+    expect(screen.queryByRole('button', { name: 'Apply' })).toBeNull();
+    expect(screen.queryByRole('button', { name: 'Reset' })).toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: 'Reset view' }));
+    rerender(<CardRevealToggle study/>);
+    expect(preferences.cardReveal).toBe('all');
+    expect(preferences.gridHints).toBe(true);
+    expect(preferences.rememberCardReveals).toBe(false);
+    expect(screen.queryByRole('button', { name: 'Reset view' })).toBeNull();
+    expect(face('Hanzi')).toHaveAttribute('aria-pressed', 'true');
+    expect(face('Pinyin')).toHaveAttribute('aria-pressed', 'true');
+    expect(face('EN')).toHaveAttribute('aria-pressed', 'true');
+  });
+
   it('restarts transient feedback on repeated shortcuts and removes it after the latest press', () => {
     vi.useFakeTimers();
     try {

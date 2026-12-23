@@ -55,7 +55,7 @@ export function CardRevealToggle({ study, sort, play, faceLabel }: { study?: boo
   const changed = JSON.stringify(draft) !== JSON.stringify(applied);
   const view = revealToFaceView(study ? draft.cardReveal : current);
   const setView = (next: FaceView) => { const reveal = faceViewToReveal(next); if (reveal) { if (study) patch({ cardReveal: reveal }); else setPreferences({ ...preferences, cardReveal: reveal }); } };
-  // Keyboard 0 keeps its immediate default reset; the panel Reset only discards drafts.
+  // Reset view shares keyboard 0's applied reset; plain Reset only discards drafts.
   const resetView = () => {
     setPreferences({ ...preferences, cardReveal: defaultPreferences.cardReveal, gridHints: defaultPreferences.gridHints === true, rememberCardReveals: false });
     sort?.onChange('rank');
@@ -101,7 +101,7 @@ export function CardRevealToggle({ study, sort, play, faceLabel }: { study?: boo
       <section className="library-study-section"><h3 className="flex items-center gap-2">Show<ViewShortcutHint/></h3>{toggles('toolbar')}</section>
       {hints('sheet')}
       {draft.cardReveal !== 'all' && <label className="library-remember-row">Remember revealed cards<Switch checked={draft.rememberCardReveals} onCheckedChange={rememberCardReveals => patch({ rememberCardReveals })}/></label>}
-      <div className="library-sheet-actions"><div className="library-sheet-submit-row">{changed && <><Button type="button" variant="ghost" onClick={() => setDraft(applied)}><RotateCcw/>Reset</Button><ApplyButton onClick={() => {
+      <div className="library-sheet-actions"><div className="library-sheet-submit-row">{!changed && current !== defaultPreferences.cardReveal && <Button type="button" variant="ghost" onClick={resetView}><RotateCcw/>Reset view</Button>}{changed && <><Button type="button" variant="ghost" onClick={() => setDraft(applied)}><RotateCcw/>Reset</Button><ApplyButton onClick={() => {
         setPreferences({ ...preferences, cardReveal: draft.cardReveal, gridHints: draft.gridHints, rememberCardReveals: draft.rememberCardReveals });
         if (sort && (draft.sort !== applied.sort || draft.source !== applied.source || draft.reshuffle)) {
           if (sort.onApply) sort.onApply(draft.sort, draft.source, draft.reshuffle);
