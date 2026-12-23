@@ -1023,6 +1023,12 @@ html:root .decomposition-trees > p.enrichment-expression > small { font-size: va
    Keep source paths and each branch's existing collapse state intact. */
 .hide-structure-names .decomposition-tree li.decomposition-operator > .decomposition-node { display: none; }
 .hide-structure-names .decomposition-tree li.decomposition-operator::before { content: none; }
+/* With structure names shown, the owning tile's 24px chevron anchors the root
+   rail. Extend from its centre to the first branch instead of starting at the
+   next row's arbitrary top edge. Nested lists retain their relative indentation. */
+.decomposition-owning-root:not(.hide-structure-names *) > ul { margin-left: 12px; }
+.decomposition-owning-root:not(.hide-structure-names *) > .decomposition-node:has(+ ul:not([hidden]))::after { content: ''; position: absolute; left: 12px; top: 50%; height: calc(50% + var(--record-tile-gap)); border-left: 1px solid var(--border); pointer-events: none; }
+.decomposition-owning-root > .decomposition-node { position: relative; }
 .decomposition-source-heading { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
 .decomposition-extension-tools { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 8px; }
 /* Waiting never participates in layout. Delay feedback to avoid a cached-load flash. */
