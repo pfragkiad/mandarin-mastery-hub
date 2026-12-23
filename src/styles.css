@@ -3598,9 +3598,10 @@ html:root .practice-intro .practice-meaning:has(> .practice-hanzi) > .practice-h
 .pinyin-tone-button.is-current { border-color: var(--primary); color: var(--primary); background: var(--secondary); }
 /* Recorded tone cards use their tone colour for the contour and spelling; hover and
    the selected (or now playing) card take a border and tint in that same colour. */
-.pinyin-tone-button:is(.tone-1, .tone-2, .tone-3, .tone-4):not(.is-unrecorded) { color: var(--tone-ink); }
-.pinyin-tone-button:is(.tone-1, .tone-2, .tone-3, .tone-4):not(.is-unrecorded):hover, .pinyin-tone-button:is(.tone-1, .tone-2, .tone-3, .tone-4):not(.is-unrecorded):focus-visible { border-color: var(--tone-ink); color: var(--tone-ink); }
-.pinyin-tone-button:is(.tone-1, .tone-2, .tone-3, .tone-4):not(.is-unrecorded).is-current { border-color: var(--tone-ink); color: var(--tone-ink); background: color-mix(in oklch, var(--tone-ink) 14%, transparent); }
+.pinyin-tone-button.tone-5 { --tone-ink: var(--muted-foreground); }
+.pinyin-tone-button:is(.tone-1, .tone-2, .tone-3, .tone-4, .tone-5):not(.is-unrecorded) { color: var(--tone-ink); }
+.pinyin-tone-button:is(.tone-1, .tone-2, .tone-3, .tone-4, .tone-5):not(.is-unrecorded):hover, .pinyin-tone-button:is(.tone-1, .tone-2, .tone-3, .tone-4, .tone-5):not(.is-unrecorded):focus-visible { border-color: var(--tone-ink); color: var(--tone-ink); }
+.pinyin-tone-button:is(.tone-1, .tone-2, .tone-3, .tone-4, .tone-5):not(.is-unrecorded).is-current { border-color: var(--tone-ink); color: var(--tone-ink); background: color-mix(in oklch, var(--tone-ink) 14%, transparent); }
 /* Unrecorded tone (neutral): selectable for its characters, never played; grey instead of the accent. */
 /* Draw the dashed outline at the tile's actual size: stretching an SVG mask scales
    horizontal and vertical strokes differently, making the bottom edge look thinner.
