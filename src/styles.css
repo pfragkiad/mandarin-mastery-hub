@@ -7536,6 +7536,12 @@ html .catalog-detail-forms .idiom-forms .radical-form-choice strong { font-size:
 /* The stacked block always takes its own full line, so it can never slip in beside the hanzi
    after the corner and drag the view selector + bookmark away from the top right. */
 .catalog-detail-glyph-row.has-state-corner > .catalog-detail-info { flex-basis: 100%; }
+/* Narrow single-glyph headings stack the corner above the data, not the data below
+   the tile. The measured content-width decision leaves long headwords unchanged. */
+.catalog-detail-glyph-row.has-corner-above-reading > .catalog-detail-info { flex-basis: 160px; }
+.has-corner-above-reading .catalog-detail-top-row { flex-direction: column; align-items: stretch; gap: 8px; }
+.has-corner-above-reading .catalog-detail-top-row > .catalog-detail-state { order: -1; align-self: flex-end; }
+html:root .catalog-detail-glyph-row.has-corner-above-reading > .catalog-detail-info > :not(.catalog-detail-top-row) { margin-right: 0; max-width: 100%; }
 /* Long phrases never shrink to unreadable hanzi to stay on one line: below 26px the hero wraps
    onto further lines instead, still leaving the reserved corner free. */
 .catalog-detail-title.is-compact-hero .catalog-detail-glyph-row > strong { font-size: clamp(26px, calc((100cqi - 64px - var(--detail-state-reserve, 0px)) / var(--detail-chars, 1)), var(--detail-hero-max)); max-width: calc(100% - var(--detail-state-reserve, 0px)); line-height: 1.25 !important; overflow-wrap: anywhere; }

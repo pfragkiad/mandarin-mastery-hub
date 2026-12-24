@@ -155,6 +155,7 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
     return () => observer.disconnect();
   });
   const [infoBelow, setInfoBelow] = useState(false);
+  const [cornerAboveReading, setCornerAboveReading] = useState(false);
   // The pills after the audio controls don't all fit on the first line beside the corner: they
   // then move together onto one line of their own under the reading (styles.css
   // .is-reading-wrapped), spanning the full block width, instead of wrapping one by one.
@@ -209,7 +210,14 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
       const pairedWidth = paired.reduce((width, label) => Math.max(width, label.scrollWidth), 0);
       const pairedNeeded = paired.length ? leadWidth + pairedWidth + 14 + 160 + gap + state.offsetWidth : 0;
       const below = labels.length > 1 || (hero.offsetHeight > 0 && Math.max(needed, readingNeeded, splitNeeded, pairedNeeded) > row.clientWidth + 0.5);
-      setInfoBelow(below);
+      // A single-glyph card can keep its data beside the tile by giving the corner
+      // its own first line. Measure both rows independently, not their combined width.
+      // Long headwords and split reading/meaning layouts retain the full-width fallback.
+      const cornerAbove = below && singleGlyph && !forms && !labels.length && !paired.length
+        && leadWidth + lead.reduce((width, item) => width + (parseFloat(getComputedStyle(item).marginInlineEnd) || 0), 0)
+          + Math.max(160, readingWidth, state.offsetWidth) <= row.clientWidth + 0.5;
+      setCornerAboveReading(cornerAbove);
+      setInfoBelow(below && !cornerAbove);
       // Summed from the parts' own widths, so the answer never depends on the current arrangement.
       const audioGroups = allParts.filter(part => part.matches('.catalog-detail-audio-group')).length;
       const allWidth = allParts.reduce((sum, c) => sum + c.offsetWidth, 0) + readingGap * Math.max(0, allParts.length - 1);
@@ -267,7 +275,7 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
       {/* Hero row: the main hanzi (with optional aside) on the left; beside it, pinyin + audio +
           identity pills (+ optional record-specific source ⓘ) consecutively on the top line, the
           bookmark alone at the far right, and the translation directly underneath. */}
-      <div className={`catalog-detail-glyph-row${infoBelow && hasState ? ' has-state-corner' : ''}`} ref={heroRowRef}>
+      <div className={`catalog-detail-glyph-row${infoBelow && hasState ? ' has-state-corner' : ''}${cornerAboveReading ? ' has-corner-above-reading' : ''}`} ref={heroRowRef}>
         {forms ?? <strong lang="zh-CN" data-single-glyph={singleGlyph ? '' : undefined} data-copy-space={copyable ? '' : undefined} className={[traditional ? 'traditional-character' : '', glyphClassName].filter(Boolean).join(' ') || undefined}>{glyphContent ?? hanzi}{copyStamp}</strong>}
         {glyphAside}
         {infoBelow && stateCorner}
