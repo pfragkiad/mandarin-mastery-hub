@@ -7373,14 +7373,15 @@ html:root :is(.example-pinyin-row, .sentence-pinyin, .lesson-hint-pinyin,
   .lesson-hint-word-pronunciation, .multi-reading-part, .reading-meaning-reading, .decomposition-pronunciation,
   .component-pronunciation, .graphical-structural-reading, .word-strip-reading,
   .daily-hero-pinyin, .discovery-record-pinyin, .flash-pinyin-row,
-  .practice-reading, .practice-reading-line, .lesson-term-reading, .finder-hit-pinyin):has(>
+  .practice-reading, .practice-reading-line, .lesson-term-reading, .finder-hit-pinyin, .howell-glyph-reading):has(>
   :is(.example-listen, .decomposition-listen, .practice-listen, .tile-speaker,
     .catalog-detail-audio-group, button:has(> .lucide-volume-2))) {
   column-gap: var(--pronunciation-group-gap);
 }
 html:root .word-character-picker .example-pinyin-row:has(> .word-character-picker-audio) { column-gap: var(--pronunciation-group-gap); }
-/* A speaker inside a click wrapper (tone-pair cards select their card on play) keeps the same shared gap. */
-html:root .example-pinyin-row:has(> span > .example-listen) { column-gap: var(--pronunciation-group-gap); }
+/* Wrapped speakers, including exact source readings and tone-pair click targets,
+   keep the same pinyin-to-audio gap as direct speakers. */
+html:root .example-pinyin-row:has(> span > :is(.example-listen, .tile-speaker)) { column-gap: var(--pronunciation-group-gap); }
 
 /* Phrase notes always occupy their own full-width row below Hanzi and translation. */
 html:root .detail-sentence-example > .sentence-note-footer { flex: 0 0 100%; min-width: 0; margin: 0; font-size: var(--small-card-meaning-size); line-height: var(--small-card-meaning-line); font-style: italic; color: var(--muted-foreground); overflow-wrap: anywhere; }
@@ -7823,7 +7824,7 @@ html:root .translation-qualifier.translation-qualifier .tile-speaker > svg.lucid
 .dictionary-example { display: grid; gap: 2px; min-width: 0; padding: 6px 10px; border: 1px solid var(--border); border-radius: var(--control-radius); background: var(--card); }
 .dictionary-example-heading { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; min-width: 0; }
 .dictionary-example-hanzi { font-family: var(--font-hanzi); font-size: 1.5em; font-style: normal; line-height: 1.4; }
-html:root .dictionary-example-heading .meaning-reading.example-pinyin-row { display: inline-flex; align-items: center; column-gap: var(--pronunciation-group-gap); min-width: 0; font-style: normal; }
+html:root .meaning-reading.example-pinyin-row { display: inline-flex; align-items: center; column-gap: var(--pronunciation-group-gap); min-width: 0; font-style: normal; }
 .dictionary-example-heading .meaning-reading-control { display: inline-flex; align-items: center; }
 .dictionary-example-translation { min-width: 0; overflow-wrap: anywhere; }
 
