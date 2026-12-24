@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import type { CharacterEnrichment } from './character-enrichment';
-import { practiceStrokeGroups, strokeGroupRuns } from './practice-stroke-groups';
+import { practiceStrokeGroups, strokeGroupRuns, revealStrokeGroup } from './practice-stroke-groups';
 
 const record = JSON.parse(readFileSync('public/data/character-enrichment/5b66.json', 'utf8')).record as CharacterEnrichment;
 describe('component stroke grouping', () => {
@@ -37,5 +37,23 @@ describe('component stroke grouping', () => {
   it('preserves writing order for noncontiguous components', () => {
     const runs = strokeGroupRuns([{ id: 'a', glyph: '衣', strokeIndices: [0, 2], palette: 0 }, { id: 'b', glyph: '果', strokeIndices: [1], palette: 1 }], 3);
     expect(runs.map(run => [run.group.id, run.indices])).toEqual([['a', [0]], ['b', [1]], ['a', [2]]]);
+  });
+});
+
+describe('current stroke group visibility', () => {
+  const groups = [{ id: 'a', glyph: '衣', strokeIndices: [0, 2], palette: 0 }, { id: 'b', glyph: '果', strokeIndices: [1], palette: 1 }];
+  it('opens only the current stroke run during visible playback or drawing', () => {
+    const collapsed = new Set(['a-0', 'b-1', 'a-2']);
+    expect([...revealStrokeGroup(collapsed, groups, 3, 2, true)]).toEqual(['a-0', 'b-1']);
+    expect([...collapsed]).toEqual(['a-0', 'b-1', 'a-2']);
+  });
+  it('does not open groups while the stroke panel is hidden or locked', () => {
+    const collapsed = new Set(['a-0']);
+    expect(revealStrokeGroup(collapsed, groups, 3, 0, false)).toBe(collapsed);
+  });
+  it('leaves folds unchanged without a current recorded stroke', () => {
+    const collapsed = new Set(['a-0']);
+    expect(revealStrokeGroup(collapsed, groups, 3, null, true)).toBe(collapsed);
+    expect(revealStrokeGroup(collapsed, groups, 3, 3, true)).toBe(collapsed);
   });
 });

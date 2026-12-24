@@ -12,7 +12,7 @@ import { characterScore, completionWord, finishedResult, mistakeNote, strokeScor
 import { Fragment, useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type PointerEvent as ReactPointerEvent, type ReactNode } from 'react';
 import { practiceCanvasSize, practiceCanvasMinimum } from '@/lib/learning-preferences';
 import { accuracyGrade, type AccuracyGrade } from '@/lib/accuracy-grade';
-import { componentInk, practiceStrokeGroups, strokeGroupAt, strokeGroupRuns, DEFAULT_GROUPING_SOURCE, type PracticeStrokeGroup } from '@/lib/practice-stroke-groups';
+import { componentInk, practiceStrokeGroups, strokeGroupAt, strokeGroupRuns, revealStrokeGroup, DEFAULT_GROUPING_SOURCE, type PracticeStrokeGroup } from '@/lib/practice-stroke-groups';
 import { decompositionHasContent, type CharacterEnrichment } from '@/lib/character-enrichment';
 import { Link, useNavigate } from '@tanstack/react-router';
 import { Check, ChevronLeft, ChevronRight, ChevronUp, ChevronDown, GitBranch, Lock, PenTool, Pin, Play, Pause, RotateCcw, Eye, MoveUpRight, Volume2, StepForward, TriangleAlert } from 'lucide-react';
@@ -401,21 +401,10 @@ export type PanelDrawer = { info: ReactNode; body: ReactNode };
 export type PracticePanel = '' | 'strokes' | 'decomposition' | 'etymology';
 type StrokeSidePanel = { floating: boolean; onFloatingChange: (floating: boolean) => void; onClose: () => void };
 type StrokeInspection = { index: number };
-function StrokeGuide({ inspection, side, etymology = null, cardKey, embedded = false, decomposition = null, panel, onPanelChange, locked = false, derivedSource = null, strokes, onPlay, activeStroke, componentIndices = [], scores = [], groups, selectedGroup, onGroupSelect, mapped = false, playing = false, interactive = true, mode = 'watch', outlineSource }: { inspection?: StrokeInspection | null; decomposition?: PanelDrawer | null; panel: PracticePanel; onPanelChange: (panel: PracticePanel) => void; locked?: boolean; derivedSource?: string | null; outlineSource?: OutlineSource | undefined; selectedGroup: string; onGroupSelect: (id: string) => void; mapped?: boolean; strokes: StrokeInfo[]; onPlay: (index: number) => void; activeStroke: number | null; componentIndices?: number[]; scores?: (number | null)[]; groups: PracticeStrokeGroup[]; playing?: boolean; interactive?: boolean; mode?: PracticeMode; /** Unified record card: the exact etymology request(s) for the Etymology tab (a list = one block per character of a word). */ etymology?: EtymologyRequest | EtymologyRequest[] | null; /** The card's identity, so an Etymology tile link can ask the next card to open on Etymology. */ cardKey?: string | undefined; /** Rendered as the record card's shared drawer (below Details or Practice) rather than inside the writing card. */ embedded?: boolean; /** Record card only: the guide is the side stroke panel (Strokes only, no tabs). The caller mounts it only while it is shown; `floating` lays it over the writing square instead of its own column, and `onClose` hides it. */ side?: StrokeSidePanel | undefined }) {
+function StrokeGuide({ inspection, strokeActivity = 0, side, etymology = null, cardKey, embedded = false, decomposition = null, panel, onPanelChange, locked = false, derivedSource = null, strokes, onPlay, activeStroke, componentIndices = [], scores = [], groups, selectedGroup, onGroupSelect, mapped = false, playing = false, interactive = true, mode = 'watch', outlineSource }: { inspection?: StrokeInspection | null; strokeActivity?: number; decomposition?: PanelDrawer | null; panel: PracticePanel; onPanelChange: (panel: PracticePanel) => void; locked?: boolean; derivedSource?: string | null; outlineSource?: OutlineSource | undefined; selectedGroup: string; onGroupSelect: (id: string) => void; mapped?: boolean; strokes: StrokeInfo[]; onPlay: (index: number) => void; activeStroke: number | null; componentIndices?: number[]; scores?: (number | null)[]; groups: PracticeStrokeGroup[]; playing?: boolean; interactive?: boolean; mode?: PracticeMode; /** Unified record card: the exact etymology request(s) for the Etymology tab (a list = one block per character of a word). */ etymology?: EtymologyRequest | EtymologyRequest[] | null; /** The card's identity, so an Etymology tile link can ask the next card to open on Etymology. */ cardKey?: string | undefined; /** Rendered as the record card's shared drawer (below Details or Practice) rather than inside the writing card. */ embedded?: boolean; /** Record card only: the guide is the side stroke panel (Strokes only, no tabs). The caller mounts it only while it is shown; `floating` lays it over the writing square instead of its own column, and `onClose` hides it. */ side?: StrokeSidePanel | undefined }) {
   const drawerId = `stroke-drawer-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
   // Folding affects only tile visibility, never selection, playback or accuracy.
   const [collapsedGroups, setCollapsedGroups] = useState<Set<string>>(() => new Set());
-  useEffect(() => {
-    if (!inspection) return;
-    const runIndex = strokeGroupRuns(groups, strokes.length).findIndex(run => run.indices.includes(inspection.index));
-    const run = strokeGroupRuns(groups, strokes.length)[runIndex];
-    if (!run) return;
-    const key = `${run.group.id}-${runIndex}`;
-    setCollapsedGroups(current => {
-      if (!current.has(key)) return current;
-      const next = new Set(current); next.delete(key); return next;
-    });
-  }, [inspection, groups, strokes.length]);
   // Select the tab immediately, then yield a painted placeholder before mounting its
   // potentially expensive trees/tiles. Two frames avoid doing the work before paint.
   // Changing tabs or closing cancels the previous request; Recall never mounts answers.
@@ -437,6 +426,17 @@ function StrokeGuide({ inspection, side, etymology = null, cardKey, embedded = f
   // so the page and the writing canvas above stay exactly where they are.
   const tilesRef = useRef<HTMLDivElement | null>(null);
   const tilesOpen = !locked && panelReady && panel === 'strokes';
+  // A new stroke/drag reopens only its run. Folding it at rest remains possible.
+  // Inspection follows the same exact-run rule, without starting playback.
+  useEffect(() => {
+    const visible = tilesOpen && Boolean(tilesRef.current?.getClientRects().length);
+    setCollapsedGroups(current => revealStrokeGroup(current, groups, strokes.length, activeStroke, visible));
+  }, [activeStroke, strokeActivity, playing, tilesOpen, groups, strokes.length]);
+  useEffect(() => {
+    if (!inspection) return;
+    const visible = tilesOpen && Boolean(tilesRef.current?.getClientRects().length);
+    setCollapsedGroups(current => revealStrokeGroup(current, groups, strokes.length, inspection.index, visible));
+  }, [inspection, tilesOpen, groups, strokes.length]);
   useEffect(() => {
     const box = tilesRef.current;
     if (!tilesOpen || !box || typeof ResizeObserver === 'undefined') return;
@@ -466,7 +466,7 @@ function StrokeGuide({ inspection, side, etymology = null, cardKey, embedded = f
     const top = area.top - frame.top + box.scrollTop - pad;
     const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     box.scrollTo({ top: Math.max(0, top), behavior: calm ? 'auto' : 'smooth' });
-  }, [activeStroke, tilesOpen]);
+  }, [activeStroke, tilesOpen, collapsedGroups]);
   // Inspection scrolls only the panel, never plays a stroke or changes the quiz position.
   // A fresh request object also lets repeated taps bring the same tile back into view.
   useEffect(() => {
@@ -784,6 +784,7 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
   const [retry, setRetry] = useState(0);
   const [strokes, setStrokes] = useState<StrokeInfo[]>([]);
   const [activeStroke, setActiveStroke] = useState<number | null>(null);
+  const [strokeActivity, setStrokeActivity] = useState(0);
   const [scores, setScores] = useState<(number | null)[]>([]);
   // Mistakes made on each hand-drawn stroke (null when shown/clicked), kept beside `scores` so a
   // finished tile can say "(1 mistake)" exactly instead of working it back from a percentage.
@@ -906,6 +907,7 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
       // if no quiz is listening (Play running/paused or a cancelled run),
       // stop the animation and arm the quiz at the next undrawn stroke.
       const rearmOnDrag = () => {
+        setStrokeActivity(n => n + 1);
         if (needsRearm.current) { quizRef.current(0); return; }
         const live = writer.current as unknown as { _quiz?: unknown } | null;
         if (live && !live._quiz) quizRef.current(tracePos.current < strokesRef.current ? tracePos.current : 0);
@@ -1288,7 +1290,7 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
   const sideReveal = sidePanel && !sideOpen && !recallLock && ready && strokes.length > 0
     ? <button type="button" className="stroke-side-reveal" aria-label={`Show strokes, ${Math.min(nextStroke, strokes.length)} of ${strokes.length} drawn`} title="Show the stroke tiles" onClick={() => setSidePanelOpen(true)}><ChevronLeft size={18} className="stroke-side-reveal-aside" aria-hidden="true"/><ChevronDown size={18} className="stroke-side-reveal-stacked" aria-hidden="true"/><span className="stroke-side-reveal-label">Strokes</span><span className="stroke-side-reveal-count">{Math.min(nextStroke, strokes.length)}/{strokes.length}</span></button>
     : null;
-  const guide = sidePanel && !sideOpen ? sideReveal : <StrokeGuide inspection={inspection} side={sidePanel ? { floating: panelFloating, onFloatingChange: setPanelFloating, onClose: () => setSidePanelOpen(false) } : undefined} etymology={view === undefined ? etymology : null} cardKey={view === undefined ? cardKey : undefined} embedded={view !== undefined} decomposition={view === undefined ? decomposition : null} panel={panel} onPanelChange={setPanel} locked={recallLock} outlineSource={outlineSource} derivedSource={derivedSource} selectedGroup={selectedGroup} onGroupSelect={selectGroup} mapped={groups.some(group => group.id !== 'whole')} key={mode} strokes={strokes} onPlay={playStroke} activeStroke={activeStroke} componentIndices={mode === 'trace' ? strokes.flatMap((_, i) => i < tracePrefix || scores[i] != null ? [i] : []) : highlighted} scores={scores} groups={groups} playing={playing} interactive={mode !== 'recall' && (view === undefined || view === 'practice')} mode={mode}/>;
+  const guide = sidePanel && !sideOpen ? sideReveal : <StrokeGuide strokeActivity={strokeActivity} inspection={inspection} side={sidePanel ? { floating: panelFloating, onFloatingChange: setPanelFloating, onClose: () => setSidePanelOpen(false) } : undefined} etymology={view === undefined ? etymology : null} cardKey={view === undefined ? cardKey : undefined} embedded={view !== undefined} decomposition={view === undefined ? decomposition : null} panel={panel} onPanelChange={setPanel} locked={recallLock} outlineSource={outlineSource} derivedSource={derivedSource} selectedGroup={selectedGroup} onGroupSelect={selectGroup} mapped={groups.some(group => group.id !== 'whole')} key={mode} strokes={strokes} onPlay={playStroke} activeStroke={activeStroke} componentIndices={mode === 'trace' ? strokes.flatMap((_, i) => i < tracePrefix || scores[i] != null ? [i] : []) : highlighted} scores={scores} groups={groups} playing={playing} interactive={mode !== 'recall' && (view === undefined || view === 'practice')} mode={mode}/>;
   // Layout: the canvas switches float in the square's top-right corner; Play/Reset stay
   // under the square. `.practice-body` is the grid that styles.css turns into two columns on a
   // record card: card + square on the left with the stroke tiles beside them on wide cards,

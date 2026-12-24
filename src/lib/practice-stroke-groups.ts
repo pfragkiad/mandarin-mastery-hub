@@ -26,6 +26,19 @@ export function strokeGroupAt(groups: PracticeStrokeGroup[], index: number) {
 }
 export function componentInk(palette = 0): string { return `var(--component-ink-${palette % 8})`; }
 
+/** Reveal only the exact writing-order run containing the current stroke, and only
+ * while its panel is visible. Unrelated folds and the source grouping stay intact. */
+export function revealStrokeGroup(collapsed: Set<string>, groups: PracticeStrokeGroup[], count: number, index: number | null, visible: boolean): Set<string> {
+  if (!visible || index === null) return collapsed;
+  const runs = strokeGroupRuns(groups, count);
+  const runIndex = runs.findIndex(run => run.indices.includes(index));
+  const run = runs[runIndex];
+  if (!run) return collapsed;
+  const key = `${run.group.id}-${runIndex}`;
+  if (!collapsed.has(key)) return collapsed;
+  const next = new Set(collapsed); next.delete(key); return next;
+}
+
 /** Split only at writing-order boundaries; noncontiguous occurrences retain the same identity/color. */
 export function strokeGroupRuns(groups: PracticeStrokeGroup[], count: number) {
   const runs: { group: PracticeStrokeGroup; indices: number[] }[] = [];
