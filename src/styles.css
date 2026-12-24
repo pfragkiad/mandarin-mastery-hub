@@ -7912,6 +7912,12 @@ html:root .global-search-results .search-hit .hit-meaning { font-size: 15px; lin
 html:root .global-search { --detail-sheet-default-width: 720px; gap: 14px; }
 /* Result kind tabs reuse the example tab bar; the dialog's own gap spaces them. */
 .global-search > .example-tabs { margin: 0; padding: 0; border: 0; }
+/* Search has six result kinds: keep one scrollable tab row instead of consuming
+   the result viewport with wrapped labels. Other record-card tabs stay unchanged. */
+.global-search > .example-tabs .stroke-tabs { flex-wrap: wrap; min-width: 0; }
+.global-search > .example-tabs .stroke-tab-list { flex: 1 0 100%; width: 0; flex-wrap: nowrap; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; padding-block: 2px; }
+.global-search > .example-tabs .stroke-tab-item { flex-shrink: 0; }
+.global-search > .example-tabs .stroke-tabs > .stroke-pill { margin-inline-start: auto; }
 /* No fixed result-box height: the window's own auto height (above) decides how many rows fit,
    and the shared resize handle overrides it only while it holds a dragged size. */
 html:root :is(.global-search-hint, .global-search .hero-search-empty) { font-size: var(--small-card-meaning-size, 14px); }
