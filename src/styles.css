@@ -6077,7 +6077,10 @@ html:root .etymology-section .wiktionary-inline-glyph { font-family: var(--font-
 .etymology-mini-card > .howell-glyph-reading { grid-column: 2; grid-row: 1; align-self: start; min-width: 0; }
 .etymology-mini-card > .etymology-part-description { grid-column: 2; grid-row: 2; align-self: end; min-width: 0; font-size: var(--etymology-pinyin-size); line-height: 1.4; overflow-wrap: anywhere; }
 .howell-part:has(> .etymology-mini-card) { padding: 4px 8px 4px 6px; }
-.etymology-part-preface { display: block; margin-bottom: 3px; font-size: var(--etymology-pinyin-size); line-height: 1.4; }
+/* Keep source prefaces beside their exact-form card, centred on the tile. */
+.howell-part:has(> .etymology-part-preface) { display: inline-flex; align-items: center; gap: var(--pronunciation-group-gap); }
+.howell-part:has(> .etymology-part-preface) > .etymology-mini-card { flex-shrink: 0; }
+.etymology-part-preface { min-width: 0; font-size: var(--etymology-pinyin-size); line-height: 1.4; }
 .howell-glyph { display: inline-flex; align-items: center; justify-content: center; min-width: 1.75em; height: 1.75em; padding: 0 2px; font-family: var(--font-hanzi); line-height: 1; border: 1px solid var(--border); border-radius: var(--control-radius); background: var(--card); color: var(--card-ink, var(--foreground)); text-decoration: none; transition: border-color .15s ease, background .15s ease; }
 a.howell-glyph:hover, a.howell-glyph:focus-visible { border-color: var(--card-ink, var(--primary)); background: color-mix(in oklch, var(--card-ink, var(--primary)) 12%, var(--card)); outline: none; }
 .howell-glyph.is-self { border-style: dashed; }
