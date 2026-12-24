@@ -7918,6 +7918,22 @@ html:root .global-search { --detail-sheet-default-width: 720px; gap: 14px; }
 .global-search > .example-tabs .stroke-tab-list { flex: 1 0 100%; width: 0; flex-wrap: nowrap; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; padding-block: 2px; }
 .global-search > .example-tabs .stroke-tab-item { flex-shrink: 0; }
 .global-search > .example-tabs .stroke-tabs > .stroke-pill { margin-inline-start: auto; }
+/* Limited vertical space belongs to the results, not the introductory copy.
+   Keep title, search, tabs and paging visible; only the results scroll. */
+@media (max-height: 760px) {
+  html:root .global-search:has(.global-search-results) { padding: 16px; gap: 12px; }
+  html:root .global-search:has(.global-search-results):not([style*="--detail-sheet-height"]) { height: calc(100dvh - 32px); }
+  .global-search:has(.global-search-results) > h2 { padding-inline-end: 80px; }
+  .global-search:has(.global-search-results) .global-search-actions { position: absolute; top: 16px; right: 52px; }
+  .global-search:has(.global-search-results) .global-search-draw { width: 32px; height: 32px; padding: 0; }
+  .global-search:has(.global-search-results) .global-search-draw > span { display: none; }
+  .global-search:has(.global-search-results) > p { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .global-search:has(.global-search-results) > .global-search-results { flex: 1 1 0; }
+}
+@media (max-height: 600px) {
+  html:root .global-search:has(.global-search-results) { padding-block: 8px; gap: 4px; }
+  .global-search > .example-tabs .stroke-tab { padding-block: 6px; }
+}
 /* No fixed result-box height: the window's own auto height (above) decides how many rows fit,
    and the shared resize handle overrides it only while it holds a dragged size. */
 html:root :is(.global-search-hint, .global-search .hero-search-empty) { font-size: var(--small-card-meaning-size, 14px); }
