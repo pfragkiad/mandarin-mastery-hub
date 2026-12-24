@@ -1119,7 +1119,9 @@ html:root .decomposition-trees > p.enrichment-expression > small { font-size: va
 .stroke-component-group { flex: 1 1 auto; min-width: 0; max-width: 100%; border: 1px solid var(--border); border-radius: var(--form-radius); padding: 10px 12px 6px; }
 :root { --stroke-selection-ink: oklch(.36 .02 200); --stroke-selection-surface: oklch(.91 .01 200); --stroke-selection-border: oklch(.5 .03 200); --stroke-selection-glow: oklch(.6 .07 200 / .4); }
 .component-pronunciation { display: inline-flex; align-items: center; gap: 6px; }
-.stroke-component-heading { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 12px; min-height: 32px; contain: inline-size; }
+.stroke-component-heading { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 12px; min-height: 32px; contain: inline-size; }
+.stroke-group-collapse { grid-column: 3; justify-self: end; }
+.stroke-group-collapse[data-state='open'] svg { transform: rotate(180deg); }
 /* Pronunciation sits at the group box's right edge, so readings form one scannable column. */
 .stroke-component-heading > .component-pronunciation { margin-left: auto; gap: 6px; }
 /* Meanings use the whole existing group width without widening its stroke-tile box.

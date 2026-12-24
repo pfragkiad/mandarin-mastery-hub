@@ -17,6 +17,7 @@ import { decompositionHasContent, type CharacterEnrichment } from '@/lib/charact
 import { Link, useNavigate } from '@tanstack/react-router';
 import { Check, ChevronLeft, ChevronRight, ChevronUp, ChevronDown, GitBranch, Lock, PenTool, Pin, Play, Pause, RotateCcw, Eye, MoveUpRight, Volume2, StepForward, TriangleAlert } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { PracticeModeTabs, PracticeRowActions } from './practice-mode-tabs';
 import { practiceModeOptions, type PracticeMode } from '@/lib/practice-mode';
@@ -402,6 +403,19 @@ type StrokeSidePanel = { floating: boolean; onFloatingChange: (floating: boolean
 type StrokeInspection = { index: number };
 function StrokeGuide({ inspection, side, etymology = null, cardKey, embedded = false, decomposition = null, panel, onPanelChange, locked = false, derivedSource = null, strokes, onPlay, activeStroke, componentIndices = [], scores = [], groups, selectedGroup, onGroupSelect, mapped = false, playing = false, interactive = true, mode = 'watch', outlineSource }: { inspection?: StrokeInspection | null; decomposition?: PanelDrawer | null; panel: PracticePanel; onPanelChange: (panel: PracticePanel) => void; locked?: boolean; derivedSource?: string | null; outlineSource?: OutlineSource | undefined; selectedGroup: string; onGroupSelect: (id: string) => void; mapped?: boolean; strokes: StrokeInfo[]; onPlay: (index: number) => void; activeStroke: number | null; componentIndices?: number[]; scores?: (number | null)[]; groups: PracticeStrokeGroup[]; playing?: boolean; interactive?: boolean; mode?: PracticeMode; /** Unified record card: the exact etymology request(s) for the Etymology tab (a list = one block per character of a word). */ etymology?: EtymologyRequest | EtymologyRequest[] | null; /** The card's identity, so an Etymology tile link can ask the next card to open on Etymology. */ cardKey?: string | undefined; /** Rendered as the record card's shared drawer (below Details or Practice) rather than inside the writing card. */ embedded?: boolean; /** Record card only: the guide is the side stroke panel (Strokes only, no tabs). The caller mounts it only while it is shown; `floating` lays it over the writing square instead of its own column, and `onClose` hides it. */ side?: StrokeSidePanel | undefined }) {
   const drawerId = `stroke-drawer-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
+  // Folding affects only tile visibility, never selection, playback or accuracy.
+  const [collapsedGroups, setCollapsedGroups] = useState<Set<string>>(() => new Set());
+  useEffect(() => {
+    if (!inspection) return;
+    const runIndex = strokeGroupRuns(groups, strokes.length).findIndex(run => run.indices.includes(inspection.index));
+    const run = strokeGroupRuns(groups, strokes.length)[runIndex];
+    if (!run) return;
+    const key = `${run.group.id}-${runIndex}`;
+    setCollapsedGroups(current => {
+      if (!current.has(key)) return current;
+      const next = new Set(current); next.delete(key); return next;
+    });
+  }, [inspection, groups, strokes.length]);
   // Select the tab immediately, then yield a painted placeholder before mounting its
   // potentially expensive trees/tiles. Two frames avoid doing the work before paint.
   // Changing tabs or closing cancels the previous request; Recall never mounts answers.
@@ -462,7 +476,7 @@ function StrokeGuide({ inspection, side, etymology = null, cardKey, embedded = f
     if (!tile) return;
     const top = tile.getBoundingClientRect().top - box.getBoundingClientRect().top + box.scrollTop;
     box.scrollTo({ top: Math.max(0, top), behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
-  }, [inspection, tilesOpen]);
+  }, [inspection, tilesOpen, collapsedGroups]);
   // One shared glow filter for every tile's current stroke (ids must be valid in url(#…)).
   const glowId = `stroke-glow-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
   const hasStrokes = strokes.length > 0;
@@ -544,9 +558,9 @@ function StrokeGuide({ inspection, side, etymology = null, cardKey, embedded = f
       {panelReady && showStrokes && (
         <div className="stroke-drawer" id={drawerId} role={side ? 'group' : 'tabpanel'} aria-labelledby={tabId('strokes')}>
           <div className="stroke-component-groups" ref={tilesRef}>
-          {strokeGroupRuns(groups, strokes.length).map((run, runIndex) => <div className="stroke-component-group" key={`${run.group.id}-${runIndex}`} data-component-group={run.group.id}>
-            <div className="stroke-component-heading"><Button variant="ghost" size="sm" className="stroke-component-label" disabled={mode === 'recall' || playing} aria-label={`Highlight ${run.group.glyph ?? 'unrecorded part'} strokes ${run.group.strokeIndices.map(i => i + 1).join(', ')}`} aria-pressed={mode === 'trace' ? run.group.strokeIndices.every(i => componentIndices.includes(i)) : selectedGroup === run.group.id} onClick={() => onGroupSelect(mode === 'watch' && selectedGroup === run.group.id ? '' : run.group.id)}><span className="component-color-marker" style={{ background: componentInk(run.group.palette) }}/><span lang="zh-CN">{run.group.glyph ?? '—'}</span><span className="stroke-component-indices">{formatStrokeIndices(run.indices)}</span></Button>{run.group.glyph && <ComponentPronunciation glyph={run.group.glyph} position={run.group.position} owner={run.group.owner} showMeaning/>}</div>
-            <ol className="stroke-guide-strip">
+          {strokeGroupRuns(groups, strokes.length).map((run, runIndex) => <Collapsible className="stroke-component-group" key={`${run.group.id}-${runIndex}`} data-component-group={run.group.id} open={!collapsedGroups.has(`${run.group.id}-${runIndex}`)} onOpenChange={open => setCollapsedGroups(current => { const next = new Set(current); const key = `${run.group.id}-${runIndex}`; if (open) next.delete(key); else next.add(key); return next; })}>
+            <div className="stroke-component-heading"><Button variant="ghost" size="sm" className="stroke-component-label" disabled={mode === 'recall' || playing} aria-label={`Highlight ${run.group.glyph ?? 'unrecorded part'} strokes ${run.group.strokeIndices.map(i => i + 1).join(', ')}`} aria-pressed={mode === 'trace' ? run.group.strokeIndices.every(i => componentIndices.includes(i)) : selectedGroup === run.group.id} onClick={() => onGroupSelect(mode === 'watch' && selectedGroup === run.group.id ? '' : run.group.id)}><span className="component-color-marker" style={{ background: componentInk(run.group.palette) }}/><span lang="zh-CN">{run.group.glyph ?? '—'}</span><span className="stroke-component-indices">{formatStrokeIndices(run.indices)}</span></Button>{run.group.glyph && <ComponentPronunciation glyph={run.group.glyph} position={run.group.position} owner={run.group.owner} showMeaning/>}<CollapsibleTrigger asChild><Button variant="ghost" size="icon" className="stroke-group-collapse" aria-label={`Toggle ${run.group.glyph ?? 'unrecorded part'} stroke group ${formatStrokeIndices(run.indices)}`}><ChevronDown size={18} aria-hidden="true"/></Button></CollapsibleTrigger></div>
+            <CollapsibleContent asChild><ol className="stroke-guide-strip">
             {run.indices.map(i => { const stroke = strokes[i]; if (!stroke) return null; return (
               <li key={i} data-stroke-index={i} data-inspected={inspection?.index === i || undefined} className={strokeAccuracyGrade(scores[i]) ? `stroke-grade-${strokeAccuracyGrade(scores[i])}` : undefined}>
                 <Button variant="ghost"
@@ -574,7 +588,7 @@ function StrokeGuide({ inspection, side, etymology = null, cardKey, embedded = f
                 </Button>
               </li>
             ); })}
-          </ol></div>)}
+          </ol></CollapsibleContent></Collapsible>)}
           </div>
         </div>
       )}
