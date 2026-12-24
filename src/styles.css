@@ -7910,6 +7910,21 @@ html:root .global-search-results .search-hit .hit-meaning { font-size: 15px; lin
 /* Search everything uses the app's standard (one display size) text and control sizes: the
    older rules above were drawn for the retired Compact size. */
 html:root .global-search { --detail-sheet-default-width: 720px; gap: 14px; }
+/* Search everything keeps its text and actions on one line, even when the
+   shared library search would wrap. The input uses the remaining width. */
+html:root .global-search .search-field.is-unified { flex-wrap: nowrap; gap: 4px; }
+html:root .global-search .search-field.is-unified input { flex: 1 1 0; }
+html:root .global-search .search-field.is-unified > svg { top: 50%; }
+html:root .global-search .search-field.is-unified .search-modes { flex-wrap: nowrap; gap: 4px; margin-left: 0; }
+@container (max-width: 480px) {
+  html:root .global-search .search-field.is-unified > svg { display: none; }
+  html:root .global-search .search-field.is-unified input { padding-inline: 10px 2px; }
+  html:root .global-search .search-field.is-unified .search-toggle { padding-inline: 4px; letter-spacing: 0; text-transform: none; }
+  html:root .global-search .search-field.is-unified .search-modes { gap: 2px; }
+  html:root .global-search .search-field.is-unified .search-modes > button:not(.search-toggle):not(.shared-apply-button) { width: 28px; }
+  html:root .global-search .search-field.is-unified .shared-apply-button { padding-inline: 8px; gap: 0; }
+  html:root .global-search .search-field.is-unified .shared-apply-button > svg { display: none; }
+}
 /* Result kind tabs reuse the example tab bar; the dialog's own gap spaces them. */
 .global-search > .example-tabs { margin: 0; padding: 0; border: 0; }
 /* Search has six result kinds: keep one scrollable tab row instead of consuming
@@ -7917,7 +7932,7 @@ html:root .global-search { --detail-sheet-default-width: 720px; gap: 14px; }
 .global-search > .example-tabs .stroke-tabs { flex-wrap: wrap; min-width: 0; }
 .global-search > .example-tabs .stroke-tab-list { flex: 1 0 100%; width: 0; flex-wrap: nowrap; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; padding-block: 2px; }
 .global-search > .example-tabs .stroke-tab-item { flex-shrink: 0; }
-.global-search > .example-tabs .stroke-tabs > .stroke-pill { margin-inline-start: auto; }
+.global-search > .example-tabs .stroke-tabs > .stroke-pill { margin: 10px 0 12px auto; }
 /* Limited vertical space belongs to the results, not the introductory copy.
    Keep title, search, tabs and paging visible; only the results scroll. */
 @media (max-height: 760px) {
@@ -7931,7 +7946,7 @@ html:root .global-search { --detail-sheet-default-width: 720px; gap: 14px; }
   .global-search:has(.global-search-results) > .global-search-results { flex: 1 1 0; }
 }
 @media (max-height: 600px) {
-  html:root .global-search:has(.global-search-results) { padding-block: 8px; gap: 4px; }
+  html:root .global-search:has(.global-search-results) { padding-block: 12px; gap: 8px; }
   .global-search > .example-tabs .stroke-tab { padding-block: 6px; }
 }
 /* No fixed result-box height: the window's own auto height (above) decides how many rows fit,
