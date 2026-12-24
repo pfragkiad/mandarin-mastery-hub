@@ -4,7 +4,7 @@ import { wiktionaryInline, wiktionaryPresentation, wiktionaryReadings, wiktionar
 import { HintChar, useLessonHints } from './lesson-hints';
 import { SentenceHints } from './sentence-section';
 import { MeaningReading } from './meaning-reading';
-import { HowellGlyph } from './howell-entry';
+import { EtymologyPart, HowellGlyph } from './howell-entry';
 
 /** A source-owned Wiktionary passage with display-only omission of off-page and
  * non-Japanese foreign context; original records and compound evidence stay intact.
@@ -20,7 +20,7 @@ export function WiktionaryEntry({ entry, glyph }: { entry: Extract<GlyphNoteEntr
         <p className="etymology-text"><WiktionaryInline text={block.header}/></p>
         <div className="howell-parts">{block.parts.map((part, j) => <span key={j} className="howell-unit">
           {j > 0 && <span className="howell-plus" aria-label="plus">+</span>}
-          <span className="howell-part"><WiktionaryInline tiles text={part.text + (j === block.parts.length - 1 ? block.suffix : '')}/></span>
+          <span className="howell-part"><WiktionaryPart text={part.text + (j === block.parts.length - 1 ? block.suffix : '')}/></span>
         </span>)}</div>
       </div>;
       if (block.kind === 'path') return <div key={i} className="howell-path-block">
@@ -34,6 +34,16 @@ export function WiktionaryEntry({ entry, glyph }: { entry: Extract<GlyphNoteEntr
       return displayText.trim() ? <p key={i} className="etymology-text"><WiktionaryInline text={displayText}/></p> : null;
     })}
   </div></SentenceHints>;
+}
+/** Reuse the Howell part layout without borrowing its glosses or pronunciation.
+ * Only an entire, validated source Mandarin parenthesis moves into the reading row. */
+function WiktionaryPart({ text }: { text: string }) {
+  const head = text.match(/^\s*(\p{Script=Han})\s*(\([^()]+\))/u);
+  const reading = head?.[2] ? wiktionaryReadings(`${head[1]} ${head[2]}`).find(piece => piece.reading && piece.glyph === head[1]) : undefined;
+  // A parenthesis carrying additional source context is not just a reading row.
+  if (reading?.reading && head?.[2]?.includes(',')) return <WiktionaryInline tiles text={text}/>;
+  const explicit = reading?.reading && head?.[2] && !head[2].includes(',') ? { sourceReading: reading.reading, readingText: head[2] } : {};
+  return <EtymologyPart text={text} selfGlyph="" openTab={null} {...explicit} renderDescription={description => <WiktionaryInline tiles text={description}/>}/>;
 }
 /** Shared hint targets have Shuowen's 28px ink even with hints off. A quoted source
  * translation is ordinary foreground text without its outer quotes; no Japanese/modern-definition marker is borrowed. */

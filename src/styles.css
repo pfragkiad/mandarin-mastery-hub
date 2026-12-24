@@ -6070,6 +6070,13 @@ html:root .etymology-section .wiktionary-inline-glyph { font-family: var(--font-
 .howell-key { font-size: 12px; line-height: 1.5; color: var(--muted-foreground); }
 .howell-inline-glyph { display: inline; white-space: nowrap; }
 .howell-glyph-wrap { display: inline-flex; align-items: center; gap: 3px; vertical-align: middle; white-space: nowrap; }
+/* Shared tiny source-part card: the existing exact tile spans both lines;
+   pronunciation and source explanation sit beside it, not in one long sentence. */
+.etymology-mini-card.howell-glyph-wrap { display: inline-grid; grid-template-columns: auto minmax(0, 1fr); grid-template-rows: auto auto; column-gap: var(--pronunciation-group-gap); row-gap: 0; white-space: normal; max-width: 100%; align-items: start; }
+.etymology-mini-card > .etymology-part-tile { grid-column: 1; grid-row: 1 / 3; align-self: center; display: inline-flex; align-items: baseline; }
+.etymology-mini-card > .howell-glyph-reading { grid-column: 2; grid-row: 1; align-self: start; min-width: 0; }
+.etymology-mini-card > .etymology-part-description { grid-column: 2; grid-row: 2; align-self: end; min-width: 0; font-size: var(--etymology-pinyin-size); line-height: 1.4; overflow-wrap: anywhere; }
+.howell-part:has(> .etymology-mini-card) { padding: 4px 8px 4px 6px; }
 .howell-glyph { display: inline-flex; align-items: center; justify-content: center; min-width: 1.75em; height: 1.75em; padding: 0 2px; font-family: var(--font-hanzi); line-height: 1; border: 1px solid var(--border); border-radius: var(--control-radius); background: var(--card); color: var(--card-ink, var(--foreground)); text-decoration: none; transition: border-color .15s ease, background .15s ease; }
 a.howell-glyph:hover, a.howell-glyph:focus-visible { border-color: var(--card-ink, var(--primary)); background: color-mix(in oklch, var(--card-ink, var(--primary)) 12%, var(--card)); outline: none; }
 .howell-glyph.is-self { border-style: dashed; }

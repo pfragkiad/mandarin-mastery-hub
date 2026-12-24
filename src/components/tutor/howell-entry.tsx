@@ -1,4 +1,4 @@
-import { Fragment, useMemo } from 'react';
+import { Fragment, useMemo, type ReactNode } from 'react';
 import { Link } from '@tanstack/react-router';
 import { Info } from 'lucide-react';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
@@ -13,6 +13,7 @@ import { requestDetailTab } from '@/lib/detail-tab-memory';
 import { GlyphReadingSpeaker, MultiReadingSpeakers, hasReadingOptions } from './reading-speakers';
 import { HintChar, useLessonHints } from './lesson-hints';
 import { SentenceHints } from './sentence-section';
+import { MeaningReading } from './meaning-reading';
 
 /**
  * Howell's interpretation inside the Etymology tab, laid out by the visual roles of
@@ -46,7 +47,7 @@ export function HowellEntry({ text, selfGlyph }: { text: string; selfGlyph: stri
         <span className="howell-label">Elements in Howell’s account</span>
         <div className="howell-parts">{block.parts.map((part, j) => <span key={j} className="howell-unit">
           {j > 0 && <span className="howell-plus" aria-label="plus">+</span>}
-          <span className="howell-part"><HowellInline text={part.text} selfGlyph={selfGlyph}/></span>
+          <span className="howell-part"><EtymologyPart text={part.text} selfGlyph={selfGlyph} renderDescription={text => <HowellInline text={text} selfGlyph={selfGlyph}/>}/></span>
         </span>)}</div>
       </div>;
       return <div key={i} className="howell-path-block">
@@ -113,7 +114,7 @@ function HowellInline({ text, selfGlyph }: { text: string; selfGlyph: string }) 
  *  Following the link opens that card on its Etymology tab (requestDetailTab), so reading
  *  continues there and Back returns here. The speaker sits outside the link so listening never navigates; `marked` puts Howell's #
  *  right after the tile it was written after. */
-export function HowellGlyph({ glyph, self, marked, openTab = 'etymology', showReading = true }: { glyph: string; self: boolean; marked: boolean; /** Tab the linked card opens on; null keeps that card's usual tab (facts row). */ openTab?: 'etymology' | null; /** Source-specific consumers may keep only their explicitly recorded pinyin. */ showReading?: boolean }) {
+export function HowellGlyph({ glyph, self, marked, openTab = 'etymology', showReading = true, description, sourceReading }: { glyph: string; self: boolean; marked: boolean; /** Tab the linked card opens on; null keeps that card's usual tab (facts row). */ openTab?: 'etymology' | null; /** Source-specific consumers may keep only their explicitly recorded pinyin. */ showReading?: boolean; description?: ReactNode; sourceReading?: string }) {
   const { preferences, catalogVersion } = useWorkspace();
   const hints = useLessonHints();
   const record = useMemo(() => {
@@ -137,13 +138,30 @@ export function HowellGlyph({ glyph, self, marked, openTab = 'etymology', showRe
     ? <Link to="/characters" search={record.search} resetScroll={false} onClick={event => { if (event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey && openTab) requestDetailTab(openTab); }} className={tileClass} title={label} aria-label={label} lang="zh-CN">{glyph}</Link>
     : <span className={tileClass} lang="zh-CN">{glyph}</span>;
   const pinyin = showReading ? record?.hint.pinyin : null;
-  return <span className="howell-glyph-wrap">
-    {tile}{marked && <HashMark/>}
-    {pinyin && record && <span className="howell-glyph-reading">(
+  const compact = description !== undefined;
+  return <span className={`howell-glyph-wrap${compact ? ' etymology-mini-card' : ''}`}>
+    {compact ? <span className="etymology-part-tile">{tile}{marked && <HashMark/>}</span> : <>{tile}{marked && <HashMark/>}</>}
+    {sourceReading ? <span className="howell-glyph-reading"><MeaningReading reading={sourceReading} glyph={glyph} stacked bare/></span> : pinyin && record && <span className="howell-glyph-reading">{!compact && '('}
       {/* Inline prose keeps the reading/audio only; additional readings belong in the record card. */}
       {hasReadingOptions(record.hint.spoken, pinyin)
         ? <MultiReadingSpeakers spoken={record.hint.spoken} reading={pinyin} variant="example" showMoreReadings={false}/>
         : <><span className="pinyin">{pinyin}</span><GlyphReadingSpeaker spoken={record.hint.spoken} reading={pinyin} variant="example"/></>}
-    )</span>}
+    {!compact && ')'}</span>}
+    {compact && <span className="etymology-part-description">{description}</span>}
   </span>;
+}
+
+/** Only a leading exact Hanzi gets the two-column part layout. Described elements
+ * and nested references remain faithful prose; explicit source readings stay exact. */
+export function EtymologyPart({ text, selfGlyph, renderDescription, sourceReading, readingText, openTab = 'etymology' }: {
+  text: string; selfGlyph: string; renderDescription: (text: string) => ReactNode;
+  sourceReading?: string; readingText?: string; openTab?: 'etymology' | null;
+}) {
+  const match = text.match(/^\s*(\p{Script=Han})(#?)(\s*[\s\S]*)$/u);
+  if (!match?.[1]) return renderDescription(text);
+  let description = match[3] ?? '';
+  if (sourceReading && readingText && description.trimStart().startsWith(readingText))
+    description = description.trimStart().slice(readingText.length);
+  return <HowellGlyph glyph={match[1]} self={match[1] === selfGlyph} marked={match[2] === '#'} openTab={openTab}
+    {...(sourceReading ? { sourceReading } : {})} description={renderDescription(description)}/>;
 }

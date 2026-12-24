@@ -42,3 +42,5 @@
 - [x] Add T for immediate Traditional toggling with typing protection, matching draft Filters switch and keyboard help; verify shared Preferences and wide/narrow panels.
 
 - [x] Allow 0–4 and R/S/T in both Filters/View shells; verified wide/narrow panels, typing and nested-card protection.
+
+- [x] Compact Howell and Wiktionary etymology parts into minimal tile-left, reading/translation-right cards; verified 此 at wide and narrow widths.
