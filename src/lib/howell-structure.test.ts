@@ -1,7 +1,7 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { howellInline, howellPresentation, howellSourceText, howellTokenText, type HowellBlock } from './howell-structure';
+import { etymologyCardTranslation, howellInline, howellPresentation, howellSourceText, howellTokenText, type HowellBlock } from './howell-structure';
 
 /** Fixture texts copied verbatim from the recorded Howell entries the guide names. */
 const FIX = {
@@ -81,6 +81,15 @@ describe('fallback notation (synthetic grammar cases, not records)', () => {
   it('never splits inside quotes or after an abbreviation', () => {
     expect(howellPresentation('He said "stop. Now go" fast.').blocks).toHaveLength(1);
     expect(howellPresentation('Dogs, cats etc. Then more.').blocks).toHaveLength(1);
+  });
+});
+
+describe('small etymology card translations', () => {
+  it.each([[' (leg/foot)', 'leg/foot'], [' (line up)', 'line up'], [' (feet).', 'feet.'], ['(a foot (extended))', 'a foot (extended)']])('omits only enclosing parentheses in %s', (text, expected) => {
+    expect(etymologyCardTranslation(text)).toBe(expected);
+  });
+  it.each(['(← stand straight)', '(foot) beside a person', '(unfinished', 'line (up)'])('preserves scoped or internal parentheses in %s', text => {
+    expect(etymologyCardTranslation(text)).toBe(text);
   });
 });
 

@@ -209,3 +209,19 @@ export function howellTokenText(tokens: HowellToken[]): string {
     : token.kind === 'glyph' ? token.glyph + (token.phonosemantic ? '#' : '')
     : token.kind === 'marker' ? '#' : token.text).join('');
 }
+
+/** Card-only display cleanup: remove one complete enclosing translation pair,
+ * never internal parentheses, adjacent clauses, or a local reason branch. */
+export function etymologyCardTranslation(text: string): string {
+  const trimmed = text.trim();
+  if (!trimmed.startsWith('(') || trimmed.startsWith('(←')) return text;
+  let depth = 0;
+  for (let i = 0; i < trimmed.length; i++) {
+    if (trimmed[i] === '(') depth++;
+    else if (trimmed[i] === ')' && --depth === 0) {
+      const tail = trimmed.slice(i + 1);
+      return /^[\s.,;]*$/.test(tail) ? trimmed.slice(1, i) + tail : text;
+    }
+  }
+  return text;
+}

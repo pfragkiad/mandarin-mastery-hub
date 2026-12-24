@@ -44,3 +44,5 @@
 - [x] Allow 0–4 and R/S/T in both Filters/View shells; verified wide/narrow panels, typing and nested-card protection.
 
 - [x] Compact Howell and Wiktionary etymology parts into minimal tile-left, reading/translation-right cards; verified 此 at wide and narrow widths.
+
+- [x] Remove outer translation parentheses inside etymology part cards and compact prefaced text parts such as “line up”; source scope preserved and 此 verified wide/narrow.

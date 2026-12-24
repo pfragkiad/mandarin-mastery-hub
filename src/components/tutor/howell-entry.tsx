@@ -5,7 +5,7 @@ import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover
 import { HintBody } from './source-info';
 import { libraryDestination, libraryEntries } from '@/lib/character-library';
 import { glyphCardInk, isRadicalGlyph } from '@/lib/card-ink';
-import { howellInline, howellPresentation, type HowellToken } from '@/lib/howell-structure';
+import { etymologyCardTranslation, howellInline, howellPresentation, type HowellToken } from '@/lib/howell-structure';
 import { lessonGlyphHint } from '@/lib/lesson-hints';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { useWorkspace } from './workspace';
@@ -151,17 +151,18 @@ export function HowellGlyph({ glyph, self, marked, openTab = 'etymology', showRe
   </span>;
 }
 
-/** Only a leading exact Hanzi gets the two-column part layout. Described elements
- * and nested references remain faithful prose; explicit source readings stay exact. */
+/** A leading or prefaced exact Hanzi gets the same two-column part layout.
+ * Prefaces retain their own markers; nested reasons stay prose and source readings stay exact. */
 export function EtymologyPart({ text, selfGlyph, renderDescription, sourceReading, readingText, openTab = 'etymology' }: {
   text: string; selfGlyph: string; renderDescription: (text: string) => ReactNode;
   sourceReading?: string; readingText?: string; openTab?: 'etymology' | null;
 }) {
-  const match = text.match(/^\s*(\p{Script=Han})(#?)(\s*[\s\S]*)$/u);
-  if (!match?.[1]) return renderDescription(text);
-  let description = match[3] ?? '';
+  const match = text.match(/^([^\p{Script=Han}()←→]*)(\p{Script=Han})(#?)(\s*[\s\S]*)$/u);
+  if (!match?.[2]) return renderDescription(text);
+  let description = match[4] ?? '';
   if (sourceReading && readingText && description.trimStart().startsWith(readingText))
     description = description.trimStart().slice(readingText.length);
-  return <HowellGlyph glyph={match[1]} self={match[1] === selfGlyph} marked={match[2] === '#'} openTab={openTab}
-    {...(sourceReading ? { sourceReading } : {})} description={renderDescription(description)}/>;
+  return <>{match[1]?.trim() && <span className="etymology-part-preface">{renderDescription(match[1])}</span>}
+    <HowellGlyph glyph={match[2]} self={match[2] === selfGlyph} marked={match[3] === '#'} openTab={openTab}
+      {...(sourceReading ? { sourceReading } : {})} description={renderDescription(etymologyCardTranslation(description))}/></>;
 }
