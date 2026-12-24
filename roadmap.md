@@ -38,3 +38,5 @@
 
 - [x] Add and verify immediate R/S filter shortcuts outside search typing; preserve manual draft behavior.
 - [x] Add click-open keyboard help in Filters for the R/S shortcuts.
+
+- [x] Add T for immediate Traditional toggling with typing protection, matching draft Filters switch and keyboard help; verify shared Preferences and wide/narrow panels.

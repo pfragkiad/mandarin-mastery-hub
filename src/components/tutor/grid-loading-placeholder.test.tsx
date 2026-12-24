@@ -26,7 +26,7 @@ vi.mock('@tanstack/react-router', () => ({
 }));
 vi.mock('hanzi-writer', () => ({ default: { create: vi.fn() } }));
 
-const workspace = vi.hoisted(() => ({ version: 0, items: [] as Word[], frequencyLoaded: true, loadFrequency: () => Promise.resolve(), loadVocabulary: () => Promise.resolve([]) }));
+const workspace = vi.hoisted(() => ({ includeTraditional: false, setPreferences: vi.fn(), version: 0, items: [] as Word[], frequencyLoaded: true, loadFrequency: () => Promise.resolve(), loadVocabulary: () => Promise.resolve([]) }));
 vi.mock('@/lib/mandarin', async importOriginal => ({
   ...await importOriginal<typeof import('@/lib/mandarin')>(),
   loadVocabulary: () => workspace.loadVocabulary(),
@@ -39,7 +39,8 @@ vi.mock('@/lib/word-frequency', async importOriginal => ({
 vi.mock('./workspace', () => ({
   useWorkspace: () => ({
     items: workspace.items, saved: [], bookmarkCollections: [], toggleSaved: () => {}, addWord: () => {},
-    preferences: { includeTraditional: false, pinyin: true, slow: false, cardReveal: 'none', font: 'Kai' },
+    setPreferences: workspace.setPreferences,
+    preferences: { includeTraditional: workspace.includeTraditional, pinyin: true, slow: false, cardReveal: 'none', font: 'Kai' },
     catalogVersion: workspace.version, theme: 'light',
   }),
   // The page's peek hook reads session reveals; with no provider in the test it gets none.
@@ -47,7 +48,7 @@ vi.mock('./workspace', () => ({
 }));
 vi.mock('./use-pronunciation-availability', () => ({ usePronunciationAvailability: () => true }));
 
-afterEach(() => { cleanup(); localStorage.clear(); workspace.version = 0; workspace.items = []; workspace.frequencyLoaded = true; workspace.loadFrequency = () => Promise.resolve(); workspace.loadVocabulary = () => Promise.resolve([]); });
+afterEach(() => { cleanup(); workspace.includeTraditional = false; workspace.setPreferences.mockReset(); localStorage.clear(); workspace.version = 0; workspace.items = []; workspace.frequencyLoaded = true; workspace.loadFrequency = () => Promise.resolve(); workspace.loadVocabulary = () => Promise.resolve([]); });
 
 // The root shell supplies the tooltip provider the page's hints rely on.
 const page = () => <TooltipProvider><CharactersPage search={{}} onSearch={() => {}} /></TooltipProvider>;
@@ -83,12 +84,54 @@ describe('Secondary entries filter draft', () => {
   });
 });
 
+describe('Traditional filter', () => {
+  it('drafts without saving, Reset restores, and Apply updates the shared preference', async () => {
+    const change = vi.fn();
+    render(<TooltipProvider><CharactersPage search={{ q: 'shi4', py: 'pinyin' }} onSearch={change}/></TooltipProvider>);
+    fireEvent.click(screen.getByRole('button', { name: 'Filters' }));
+    fireEvent.click(screen.getByRole('switch', { name: 'Show Traditional' }));
+    expect(workspace.setPreferences).not.toHaveBeenCalled();
+    expect(change).not.toHaveBeenCalled();
+    fireEvent.click(screen.getByRole('button', { name: 'Reset' }));
+    expect(screen.getByRole('switch', { name: 'Show Traditional' })).not.toBeChecked();
+    expect(screen.queryByRole('button', { name: 'Apply' })).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole('switch', { name: 'Show Traditional' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Apply' }));
+    await waitFor(() => expect(workspace.setPreferences).toHaveBeenCalledWith(expect.objectContaining({ includeTraditional: true })));
+    expect(change).toHaveBeenCalledWith(expect.objectContaining({ q: 'shi4', py: 'pinyin' }), false);
+    expect(change.mock.calls.at(-1)?.[0]).not.toHaveProperty('includeTraditional');
+  });
+
+  it('Clear filters restores Traditional on without clearing the search', async () => {
+    const change = vi.fn();
+    render(<TooltipProvider><CharactersPage search={{ q: 'shi4', py: 'pinyin' }} onSearch={change}/></TooltipProvider>);
+    fireEvent.click(screen.getByRole('button', { name: 'Filters' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Clear filters' }));
+    await waitFor(() => expect(workspace.setPreferences).toHaveBeenCalledWith(expect.objectContaining({ includeTraditional: true })));
+    expect(change).toHaveBeenCalledWith(expect.objectContaining({ q: 'shi4', py: 'pinyin' }), false);
+  });
+});
+
 describe('Immediate glyph filter shortcuts', () => {
-  it('opens contextual R/S help from the Filters keyboard icon', () => {
+  it('T immediately toggles Traditional both ways and preserves unrelated filters', () => {
+    const change = vi.fn();
+    const search = { q: 'shi4', py: 'pinyin' as const, strokes: '5' };
+    const { rerender } = render(<TooltipProvider><CharactersPage search={search} onSearch={change}/></TooltipProvider>);
+    fireEvent.keyDown(window, { key: 't' });
+    expect(workspace.setPreferences).toHaveBeenLastCalledWith(expect.objectContaining({ includeTraditional: true, font: 'Kai' }));
+    expect(change).toHaveBeenLastCalledWith(expect.objectContaining(search), false);
+    workspace.includeTraditional = true;
+    rerender(<TooltipProvider><CharactersPage search={search} onSearch={change}/></TooltipProvider>);
+    fireEvent.keyDown(window, { key: 't' });
+    expect(workspace.setPreferences).toHaveBeenLastCalledWith(expect.objectContaining({ includeTraditional: false }));
+  });
+
+  it('opens contextual R/S/T help from the Filters keyboard icon', () => {
     render(<TooltipProvider><CharactersPage search={{}} onSearch={() => {}}/></TooltipProvider>);
     fireEvent.click(screen.getByRole('button', { name: 'Filters' }));
     fireEvent.click(screen.getByRole('button', { name: 'Filter keyboard shortcuts' }));
     expect(screen.getByText('Toggle Show radicals')).toBeInTheDocument();
+    expect(screen.getByText('Toggle Show Traditional')).toBeInTheDocument();
     expect(screen.getByText('Toggle Secondary entries')).toBeInTheDocument();
     expect(screen.getByText(/Changes apply immediately/)).toBeInTheDocument();
   });
@@ -122,8 +165,9 @@ describe('Immediate glyph filter shortcuts', () => {
     if (kind === 'editor') { editor.contentEditable = 'true'; editor.setAttribute('contenteditable', 'true'); editor.tabIndex = 0; }
     document.body.append(editor);
     editor.focus();
-    for (const key of ['r', 's']) fireEvent.keyDown(window, { key });
+    for (const key of ['r', 's', 't']) fireEvent.keyDown(window, { key });
     expect(change).not.toHaveBeenCalled();
+    expect(workspace.setPreferences).not.toHaveBeenCalled();
     expect(localStorage.getItem(SECONDARY_RESULTS_KEY)).toBeNull();
     editor.remove();
   });
@@ -131,15 +175,16 @@ describe('Immediate glyph filter shortcuts', () => {
   it('leaves modified, repeating and open-dialog keys alone', () => {
     const change = vi.fn();
     render(<TooltipProvider><CharactersPage search={{}} onSearch={change}/></TooltipProvider>);
-    for (const key of ['r', 's']) {
+    for (const key of ['r', 's', 't']) {
       for (const modifier of ['ctrlKey', 'altKey', 'metaKey', 'shiftKey', 'repeat', 'isComposing']) fireEvent.keyDown(window, { key, [modifier]: true });
     }
     const dialog = document.createElement('div');
     dialog.setAttribute('role', 'dialog');
     document.body.append(dialog);
-    for (const key of ['r', 's']) fireEvent.keyDown(window, { key });
+    for (const key of ['r', 's', 't']) fireEvent.keyDown(window, { key });
     dialog.remove();
     expect(change).not.toHaveBeenCalled();
+    expect(workspace.setPreferences).not.toHaveBeenCalled();
     expect(localStorage.getItem(SECONDARY_RESULTS_KEY)).toBeNull();
   });
 });
