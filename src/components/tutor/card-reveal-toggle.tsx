@@ -11,7 +11,7 @@ import { LibrarySort, type LibrarySortControl } from './library-sort';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { CloseButton } from '@/components/ui/close-button';
 import { useSmallLibraryScreen } from './use-small-library-screen';
-import { useShortcutNotice } from '@/lib/shortcut-notice';
+import { libraryShortcutBlocked, useShortcutNotice } from '@/lib/shortcut-notice';
 import { ClickHint } from './click-hint';
 import { ApplyButton } from './apply-button';
 import { useDraftFilters } from './filter-form';
@@ -27,7 +27,7 @@ function ViewShortcutHint() {
       <dt className="font-mono text-muted-foreground">3</dt><dd>Hide translation only</dd>
       <dt className="font-mono text-muted-foreground">4</dt><dd>Hide translation and pinyin</dd>
     </dl>
-    <p className="mt-2 border-t border-border pt-2 text-xs text-muted-foreground">Close View to use these shortcuts. They pause while you type or a detail or hint card is open.</p>
+    <p className="mt-2 border-t border-border pt-2 text-xs text-muted-foreground">Shortcuts work with Filters or View open. They pause while you type or a detail or hint card is open.</p>
   </>}><Button asChild variant="ghost" size="icon" className="size-6" aria-label="View keyboard shortcuts"><span><Keyboard className="size-4" aria-hidden="true"/></span></Button></ClickHint>;
 }
 
@@ -64,14 +64,7 @@ export function CardRevealToggle({ study, sort, play, faceLabel }: { study?: boo
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.defaultPrevented || event.isComposing || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
       if (event.key !== '0' && !VIEW_KEYS[event.key]) return;
-      // Check focus as well as the event target: programmatic/window events must not
-      // bypass an editor, and nested contenteditable/textbox children count as typing.
-      const editing = 'input, textarea, select, [contenteditable]:not([contenteditable="false"]), [role="textbox"], [role="searchbox"], [role="combobox"]';
-      if ([event.target, document.activeElement].some(target => target instanceof Element && target.closest(editing))) return;
-      // Record and quick-card portals live outside the toolbar. Inspect the shared
-      // dialog semantics, not just focus: non-modal hints deliberately keep grid focus.
-      const cards = document.querySelectorAll('[role="dialog"], [role="alertdialog"], [role="tooltip"], .lesson-hint-card');
-      if (Array.from(cards).some(card => !card.closest('[hidden], [aria-hidden="true"], [data-state="closed"]'))) return;
+      if (libraryShortcutBlocked(event)) return;
       event.preventDefault();
       if (event.key === '0') resetView();
       else {
@@ -112,10 +105,10 @@ export function CardRevealToggle({ study, sort, play, faceLabel }: { study?: boo
     if (small) return <>
       {feedback}
       <span className="study-mode-group">{trigger}</span>
-      <Sheet open={open} onOpenChange={setOpen}><SheetContent side="bottom" className="library-control-sheet library-view-panel" aria-describedby={undefined}><SheetTitle>View</SheetTitle>{body}</SheetContent></Sheet>
+      <Sheet open={open} onOpenChange={setOpen}><SheetContent side="bottom" className="library-control-sheet library-view-panel" data-library-shortcuts="" aria-describedby={undefined}><SheetTitle>View</SheetTitle>{body}</SheetContent></Sheet>
     </>;
     return <>{feedback}<span className="study-mode-group"><Popover open={open} onOpenChange={setOpen}><PopoverTrigger asChild>{trigger}</PopoverTrigger>
-      <PopoverContent align="end" className="library-control-sheet library-control-popover library-view-panel" aria-label="View">
+      <PopoverContent align="end" className="library-control-sheet library-control-popover library-view-panel" data-library-shortcuts="" aria-label="View">
         <div className="library-popover-head"><h2>View</h2><CloseButton aria-label="Close view settings" onClick={() => setOpen(false)}/></div>{body}
       </PopoverContent></Popover></span></>;
   }

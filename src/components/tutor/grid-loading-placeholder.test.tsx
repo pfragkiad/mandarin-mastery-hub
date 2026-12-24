@@ -113,6 +113,32 @@ describe('Traditional filter', () => {
 });
 
 describe('Immediate glyph filter shortcuts', () => {
+  it.each(['Filters', 'View'])('applies R/S/T with the real %s popup open', panel => {
+    const change = vi.fn();
+    render(<TooltipProvider><CharactersPage search={{ q: 'shi4', py: 'pinyin' }} onSearch={change}/></TooltipProvider>);
+    fireEvent.click(screen.getByRole('button', { name: panel }));
+    const shell = document.querySelector('[data-library-shortcuts]');
+    expect(shell).not.toBeNull();
+    fireEvent.keyDown(shell!, { key: 'r' });
+    expect(change).toHaveBeenLastCalledWith(expect.objectContaining({ hideRadicals: '1', q: 'shi4' }), false);
+    fireEvent.keyDown(shell!, { key: 's' });
+    expect(localStorage.getItem(SECONDARY_RESULTS_KEY)).toBe('1');
+    fireEvent.keyDown(shell!, { key: 't' });
+    expect(workspace.setPreferences).toHaveBeenLastCalledWith(expect.objectContaining({ includeTraditional: true }));
+    expect(shell).toBeInTheDocument();
+    change.mockClear();
+    workspace.setPreferences.mockClear();
+    const hint = document.createElement('div');
+    hint.setAttribute('role', 'tooltip');
+    shell!.append(hint);
+    try {
+      for (const key of ['r', 's', 't']) fireEvent.keyDown(shell!, { key });
+      expect(change).not.toHaveBeenCalled();
+      expect(workspace.setPreferences).not.toHaveBeenCalled();
+      expect(localStorage.getItem(SECONDARY_RESULTS_KEY)).toBe('1');
+    } finally { hint.remove(); }
+  });
+
   it('T immediately toggles Traditional both ways and preserves unrelated filters', () => {
     const change = vi.fn();
     const search = { q: 'shi4', py: 'pinyin' as const, strokes: '5' };

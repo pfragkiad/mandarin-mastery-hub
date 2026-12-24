@@ -40,3 +40,5 @@
 - [x] Add click-open keyboard help in Filters for the R/S shortcuts.
 
 - [x] Add T for immediate Traditional toggling with typing protection, matching draft Filters switch and keyboard help; verify shared Preferences and wide/narrow panels.
+
+- [x] Allow 0–4 and R/S/T in both Filters/View shells; verified wide/narrow panels, typing and nested-card protection.

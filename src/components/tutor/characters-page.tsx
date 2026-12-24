@@ -33,6 +33,7 @@ import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover
 import { nearestRecordedRank } from '@/lib/rank-jump';
 import { useLibraryDensity } from './use-library-density';
 import { useFooterFitColumns } from './use-footer-fit-columns';
+import { libraryShortcutBlocked } from '@/lib/shortcut-notice';
 import { useKeyboardPaging } from '@/lib/keyboard-paging';
 import { Link } from '@tanstack/react-router';
 import { Search, GitBranch, Puzzle, Keyboard } from 'lucide-react';
@@ -780,7 +781,7 @@ function GlyphFilterShortcutHint({ kind }: { kind: LibraryKind }) {
       <dt className="font-mono text-muted-foreground">T</dt><dd>Toggle Show Traditional</dd>
       {kind === 'Characters' && <><dt className="font-mono text-muted-foreground">S</dt><dd>Toggle Secondary entries</dd></>}
     </dl>
-    <p className="mt-2 border-t border-border pt-2 text-xs text-muted-foreground">Changes apply immediately. Shortcuts pause while you type or a detail or hint card is open.</p>
+    <p className="mt-2 border-t border-border pt-2 text-xs text-muted-foreground">Changes apply immediately, including with Filters or View open. Shortcuts pause while you type or a detail or hint card is open.</p>
   </>}><Button asChild variant="ghost" size="icon" className="size-6" aria-label="Filter keyboard shortcuts"><span><Keyboard className="size-4" aria-hidden="true"/></span></Button></ClickHint>;
 }
 
@@ -852,9 +853,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
     const onKey = (event: KeyboardEvent) => {
       if (event.defaultPrevented || event.repeat || event.isComposing || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey || selectedId) return;
       if (event.key !== 'r' && event.key !== 's' && event.key !== 't') return;
-      const editing = 'input, textarea, select, [contenteditable]:not([contenteditable="false"]), [role="textbox"], [role="searchbox"], [role="combobox"]';
-      if ([event.target, document.activeElement].some(target => target instanceof Element && target.closest(editing))) return;
-      if (Array.from(document.querySelectorAll('[role="dialog"], [role="alertdialog"], [role="tooltip"], .lesson-hint-card')).some(card => !card.closest('[hidden], [aria-hidden="true"], [data-state="closed"]') && !(card.classList.contains('library-control-sheet') && (card.getAttribute('aria-label') === 'Filters' || card.querySelector('h2')?.textContent?.startsWith('Filters'))))) return;
+      if (libraryShortcutBlocked(event)) return;
       if (event.key === 'r' && (kind === 'Characters' || kind === 'Components')) {
         event.preventDefault();
         set({ hideRadicals: hideRadicals ? undefined : '1', page: 1, id: '', variant: undefined });

@@ -153,6 +153,43 @@ describe('phone View sheet', () => {
 });
 
 describe('keyboard shortcuts', () => {
+  it.each(['Filters', 'View'])('accepts 0–4 through %s while still blocking nested hints and typing', panel => {
+    render(<CardRevealToggle/>);
+    const shell = document.createElement('div');
+    shell.setAttribute('role', 'dialog');
+    shell.setAttribute('data-library-shortcuts', '');
+    shell.setAttribute('aria-label', panel);
+    document.body.append(shell);
+    try {
+      for (const [key, expected] of [['1', 'hanzi'], ['2', 'hanzi-pinyin'], ['3', 'meaning'], ['4', 'pinyin-meaning'], ['0', 'all']]) {
+        fireEvent.keyDown(shell, { key });
+        expect(preferences.cardReveal).toBe(expected);
+      }
+      setPreferences.mockClear();
+      const input = document.createElement('input');
+      shell.append(input);
+      input.focus();
+      fireEvent.keyDown(window, { key: '1' });
+      expect(setPreferences).not.toHaveBeenCalled();
+      input.remove();
+      const hint = document.createElement('div');
+      hint.setAttribute('role', 'dialog');
+      shell.append(hint);
+      fireEvent.keyDown(shell, { key: '1' });
+      expect(setPreferences).not.toHaveBeenCalled();
+    } finally { shell.remove(); }
+  });
+
+  it('accepts presets in the real View popup without closing it', () => {
+    const { rerender } = render(<CardRevealToggle study/>);
+    fireEvent.click(screen.getByRole('button', { name: 'View' }));
+    fireEvent.keyDown(screen.getByRole('button', { name: 'View keyboard shortcuts' }), { key: '2' });
+    expect(preferences.cardReveal).toBe('hanzi-pinyin');
+    rerender(<CardRevealToggle study/>);
+    expect(face('Hanzi')).toHaveAttribute('aria-pressed', 'false');
+    expect(screen.getByRole('button', { name: 'Reset view' })).toBeInTheDocument();
+  });
+
   it.each(['1', '2', '3', '4'])('offers Reset view after shortcut %s without requiring a draft', key => {
     const { rerender } = render(<CardRevealToggle study/>);
     fireEvent.keyDown(window, { key });

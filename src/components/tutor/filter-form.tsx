@@ -193,14 +193,14 @@ export function DraftFilterForm<T extends object>({ applied, active, count, onAp
             a bottom sheet where there is not. Drafts live above both, so closing the panel
             keeps unapplied edits. */}
         {small ? filtersButton : <Popover open={sheetOpen} onOpenChange={setSheetOpen}><PopoverTrigger asChild>{filtersButton}</PopoverTrigger>
-          <PopoverContent align="start" className="library-control-sheet library-control-popover" aria-label="Filters">
+          <PopoverContent align="start" className="library-control-sheet library-control-popover" data-library-shortcuts="" aria-label="Filters">
             <div className="library-popover-head"><h2 className="flex items-center gap-2">Filters{headingActions}</h2><CloseButton aria-label="Close filters" onClick={() => setSheetOpen(false)}/></div>{fields}{actions}
           </PopoverContent></Popover>}
         {changed && !sheetOpen && resetLabel && <Button type="button" variant="ghost" size="sm" disabled={pending} onClick={() => controls.setDraft(applied)}><RotateCcw/>{resetLabel}</Button>}
         {changed && !searchChanged && !sheetOpen && !autoApply && <ApplyButton disabled={pending} onClick={() => submit(controls.draft)}/>}
         {chips.map(chip => <Button key={chip.label} variant="ghost" size="sm" className="mobile-state-chip" aria-label={`Remove ${chip.label} filter`} onClick={() => { const next = { ...applied, ...chip.clear }; controls.setDraft(next); submit(next); }}>{chip.label}<X/></Button>)}
       </div>
-      {small && <Sheet open={sheetOpen} onOpenChange={setSheetOpen}><SheetContent side="bottom" className="library-control-sheet" aria-describedby={undefined}><SheetTitle className="flex items-center gap-2">Filters{headingActions}</SheetTitle>{fields}{actions}</SheetContent></Sheet>}
+      {small && <Sheet open={sheetOpen} onOpenChange={setSheetOpen}><SheetContent side="bottom" className="library-control-sheet" data-library-shortcuts="" aria-describedby={undefined}><SheetTitle className="flex items-center gap-2">Filters{headingActions}</SheetTitle>{fields}{actions}</SheetContent></Sheet>}
     </div>;
   }
   return <FilterForm count={count} showCount={showCount} {...(resetLabel ? { resetLabel } : {})} clearPlacement={clearPlacement} active={active} changed={changed} autoApply={autoApply} trailingActions={trailingActions} onApply={() => applyDraft(controls.draft)} onReset={() => controls.setDraft(applied)} onClear={() => controls.setDraft(onClear())}>{children(renderControls)}{recent}{filterFields?.(renderControls)}</FilterForm>;
