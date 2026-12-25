@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Bookmark, Check, ChevronDown } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Checkbox } from '@/components/ui/checkbox';
@@ -48,9 +48,31 @@ export function collectionFilterLabel(collections: readonly CollectionChoice[], 
 export function CollectionFilter({ collections, value, onChange }: { collections: readonly CollectionChoice[]; value: readonly string[]; onChange: (ids: string[]) => void }) {
   const [open, setOpen] = useState(value.length > 0);
   const label = collectionFilterLabel(collections, value);
+  const selected = collections.filter(collection => value.includes(collection.id));
+  const titleRef = useRef<HTMLSpanElement>(null);
+  const probeRef = useRef<HTMLSpanElement>(null);
+  const [overflow, setOverflow] = useState(false);
+  // Measure the full summary independently of the displayed one. The title fills a fixed
+  // flex track, so shortening names cannot change the measurement or move the chevron.
+  useEffect(() => {
+    const title = titleRef.current;
+    const probe = probeRef.current;
+    if (!title || !probe) return;
+    const measure = () => setOverflow(probe.scrollWidth > title.clientWidth);
+    measure();
+    let frame = 0;
+    const observer = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(() => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(measure);
+    });
+    observer?.observe(title);
+    observer?.observe(probe);
+    return () => { observer?.disconnect(); cancelAnimationFrame(frame); };
+  }, [label]);
+  const summary = overflow && selected.length > 1 ? `${selected[0]?.name} +${selected.length - 1}` : label;
   return <section className="collection-filter" data-active={value.length > 0 || undefined}>
-    <button type="button" className="collection-filter-head" aria-expanded={open} onClick={() => setOpen(previous => !previous)}>
-      <Bookmark aria-hidden="true" fill={value.length ? 'currentColor' : 'none'}/><span className="collection-filter-title">Collection: <span className="collection-filter-value">{label}</span></span><ChevronDown aria-hidden="true"/>
+    <button type="button" className="collection-filter-head" aria-label={`Collection: ${label}`} title={`Collection: ${label}`} aria-expanded={open} onClick={() => setOpen(previous => !previous)}>
+      <Bookmark aria-hidden="true" fill={value.length ? 'currentColor' : 'none'}/><span ref={titleRef} className="collection-filter-title">Collection: <span className="collection-filter-value">{summary}</span><span ref={probeRef} className="collection-filter-probe" aria-hidden="true">Collection: {label}</span></span><ChevronDown aria-hidden="true"/>
     </button>
     {open && <div className="collection-filter-list" role="group" aria-label="Collections">
       {collections.map(collection => {
