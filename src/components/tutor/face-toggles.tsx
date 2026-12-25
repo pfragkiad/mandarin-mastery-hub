@@ -15,7 +15,7 @@ import { isLastShownFace, nextFaceView, type Face, type FaceView } from '@/lib/f
 const FACES: { key: Face; mark: string; label: string; name: string }[] = [
   { key: 'hanzi', mark: '汉', label: 'Hanzi', name: 'hanzi' },
   { key: 'translations', mark: '', label: 'EN', name: 'translation' },
-  { key: 'pinyin', mark: 'pīn', label: '', name: 'pinyin' },
+  { key: 'pinyin', mark: '', label: 'Pinyin', name: 'pinyin' },
 ];
 
 export function FaceToggles({ view, onChange, label, size = 'sheet', visibleLabel }: { view: FaceView; onChange: (next: FaceView) => void; label: string; size?: 'sheet' | 'toolbar'; /** Purpose word shown beside the row on desktop toolbars (e.g. "View"), so a value like "Pinyin" never reads as a sort choice. */ visibleLabel?: string }) {
