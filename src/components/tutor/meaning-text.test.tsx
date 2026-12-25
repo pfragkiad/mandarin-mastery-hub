@@ -52,6 +52,17 @@ describe("shared meaning renderer", () => {
     expect(renderToStaticMarkup(<MeaningText text="a fig. tree; literally a target" sentence/>)).not.toContain('translation-qualifier');
   });
 
+  it('pills bracketed idiom labels from the screenshot just like plain prefixes', () => {
+    const text = '(lit.) a warning taken from the overturned cart ahead; (fig.) lesson learned from past mistakes or failures';
+    for (const sentence of [false, true]) {
+      const html = renderToStaticMarkup(<MeaningText text={text} sentence={sentence}/>);
+      expect(html.match(/translation-qualifier/g)).toHaveLength(2);
+      expect(html).toContain('>lit.</span> a warning taken from the overturned cart ahead; ');
+      expect(html).toContain('>fig.</span> lesson learned from past mistakes or failures');
+    }
+    expect(renderToStaticMarkup(<MeaningText text="(of an official) to travel with little luggage" sentence/>)).not.toContain('translation-qualifier');
+  });
+
   it("pills an embedded possessive category without a source-reviewed-label gate", () => {
     const html = renderToStaticMarkup(<MeaningText text="of; ~'s (possessive particle)" />);
     expect(html).toContain("translation-qualifier");

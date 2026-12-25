@@ -121,13 +121,16 @@ export function meaningSegments(text: string, sentence = false): MeaningSegment[
     plain(start, bracket.start);
     const part = text.slice(bracket.start, bracket.end);
     const content = part.slice(1, -1);
-    const category = sentence ? null : usageLabelCategory(content);
+    // Idiom cards retain sentence punctuation but their explicit lit./fig. labels
+    // must match unbracketed gloss prefixes. Other sentence context stays prose.
+    const glossLabel = /^(?:lit\.|fig\.)$/i.test(content.trim());
+    const category = sentence && !glossLabel ? null : usageLabelCategory(content);
     segments.push({
       text: part,
       ...bracket,
       style: category ? "pill" : "prose",
       reason:
-        category ??
+        (glossLabel ? "literal or figurative gloss label" : category) ??
         (Array.from(content.trim()).length > MAX_USAGE_LABEL_PILL_LENGTH
           ? "long explanation (over 40 characters)"
           : "explanation, reference or lexical context"),
