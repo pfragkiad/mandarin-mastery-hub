@@ -1287,6 +1287,9 @@ html:root .catalog-detail-state > .detail-bookmark-action > svg { width: 24px; h
 .tile-stamp-tooltip-row strong.is-radical { color: var(--hsk-id); }
 .tile-stamp-tooltip-row strong.is-traditional { color: var(--traditional); }
 .tile-stamp-tooltip-row span { color: var(--muted-foreground); }
+/* Counterpart glyphs need the same readable inline size as other small hints,
+   not the surrounding prose size, especially for sparse component forms. */
+.tile-stamp-tooltip-row [lang='zh-CN'] { display: inline-block; font-family: var(--font-hanzi); font-size: 24px; line-height: 1.2; vertical-align: middle; margin-inline: 2px; color: var(--foreground); }
 /* Copy stamp (CopyHanzi): a small clickable chip straddling the bottom-right corner of a hanzi
    tile, mirroring the 繁/部 stamps on the top-right, so it never covers the glyph. One per tile:
    a multi-character word or phrase box carries a single stamp for the whole headword. :where()
