@@ -8455,6 +8455,8 @@ html:root .collections-page .collections-section .glyph-usage-parents:not(.examp
 /* Popover shell of the shared Filters / View panel: same fields and spacing as the bottom
    sheet (.library-control-sheet), sized to its button instead of the screen. */
 html:root .library-control-popover { width: min(380px, calc(100vw - 24px)); max-height: min(80dvh, var(--radix-popover-content-available-height, 80dvh)); padding: 16px; gap: var(--library-panel-gap); border-radius: var(--form-radius); }
+/* Fixed-width control panels need no empty scrollbar lane beside their right padding. */
+html:root .library-control-sheet { scrollbar-gutter: auto; }
 .library-popover-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .library-popover-head h2 { font-size: 16px; font-weight: 600; }
 /* Align the visible X with the controls, not the inset centre of its hit area. */
