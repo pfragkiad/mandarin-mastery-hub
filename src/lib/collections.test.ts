@@ -1,10 +1,16 @@
 import { describe, expect, it } from 'vitest';
-import { collectionSelectionCounts, addCollectionItems, bookmarkRangeIds, clearCollection, collectionFile, createCollection, DEFAULT_COLLECTION_ID, deleteCollection, importCollection, importWorkspace, parseCollectionFile, renameCollection, restoreCollections, toggleCollectionItem, withDefaultFirst, duplicateCollection, mergeCollections } from './collections';
+import { collectionPreviewCounts, collectionSelectionCounts, addCollectionItems, bookmarkRangeIds, clearCollection, collectionFile, createCollection, DEFAULT_COLLECTION_ID, deleteCollection, importCollection, importWorkspace, parseCollectionFile, renameCollection, restoreCollections, toggleCollectionItem, withDefaultFirst, duplicateCollection, mergeCollections } from './collections';
 
 const NOW = '2026-12-17T00:00:00.000Z';
 const start = () => restoreCollections(null, NOW);
 
 describe('bookmark collections', () => {
+  it('preview counts distinguish already-present exact records and follow the destination', () => {
+    const ids = ['word-1', 'Characters:是', 'own:1', 'word-1'];
+    expect(collectionPreviewCounts(ids, new Set(['word-1', 'own:1']))).toEqual({ added: 1, already: 2 });
+    expect(collectionPreviewCounts(ids, new Set(['Characters:是']))).toEqual({ added: 2, already: 1 });
+    expect(collectionPreviewCounts(ids, new Set())).toEqual({ added: 3, already: 0 });
+  });
   it('counts added cards and duplicates against the destination by exact ID', () => {
     const sources = restoreCollections({ collections: [{ id: 'a', name: 'A', itemIds: ['one', 'two'] }, { id: 'b', name: 'B', itemIds: ['two', 'three'] }] }, NOW).slice(1);
     expect(collectionSelectionCounts(sources, ['one', 'old'])).toEqual({ total: 4, selected: 4, existing: 2, added: 2, duplicates: 2 });

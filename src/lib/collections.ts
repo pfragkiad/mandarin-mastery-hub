@@ -45,6 +45,13 @@ export function collectionSelectionCounts(sources: readonly BookmarkCollection[]
   return { total, selected: selected.length, existing: existing.length, added: total - existing.length, duplicates: existing.length + selected.length - total };
 }
 
+/** Import previews count exact IDs, not written forms; a new destination passes no IDs. */
+export function collectionPreviewCounts(ids: readonly string[], existing: ReadonlySet<string>) {
+  const selected = [...new Set(ids)];
+  const already = selected.filter(id => existing.has(id)).length;
+  return { added: selected.length - already, already };
+}
+
 const emptyDefault = (now: string): BookmarkCollection => ({ id: DEFAULT_COLLECTION_ID, name: DEFAULT_COLLECTION_NAME, itemIds: [], createdAt: now, updatedAt: now });
 const cleanName = (name: string) => name.replace(/\s+/g, ' ').trim().slice(0, NAME_MAX);
 const unique = (ids: readonly string[]) => [...new Set(ids)];

@@ -8339,6 +8339,9 @@ html:root .collections-load-segments > button[aria-pressed="true"] { background:
 .collections-load-rows .search-hit { cursor: default; }
 .collections-load-row + .collections-load-row { border-top: 1px solid var(--border); }
 .collections-load-row.is-left-out { color: var(--muted-foreground); }
+.collections-load-row.is-already-added { background: color-mix(in srgb, var(--primary) 6%, transparent); }
+.collections-load-existing { display: flex; align-items: center; gap: 6px; margin-top: 6px; color: var(--primary); font-size: 12px; }
+.collections-load-existing svg { width: 13px; height: 13px; fill: currentColor; }
 html:root .collections-load-row.is-left-out .hit-meaning { color: var(--destructive); }
 .collections-dialog-form { display: grid; gap: 8px; margin-top: 6px; }
 /* "New collection from library": wide enough for the Flashcards filter panel, scrolling inside the window. */

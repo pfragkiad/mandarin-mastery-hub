@@ -75,3 +75,4 @@
 ## Collection preview and search tabs
 - [x] Match add-form preview rows to shared Search everything results.
 - [x] Replace Search everything’s tab scrollbar with chevron controls; both changes verified wide/narrow, 15 tests passed.
+- [x] Mark exact records already in the destination in both add previews; separate new-card counts, disable all-existing imports, and verify pasted lists plus destination switching.

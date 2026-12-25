@@ -13,7 +13,7 @@ import { Checkbox } from '@/components/ui/checkbox';
 import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from '@/components/ui/dialog';
 import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle } from '@/components/ui/alert-dialog';
-import { collectionSelectionCounts, COLLECTION_FILE_MAX_BYTES, DEFAULT_COLLECTION_ID, uniqueCollectionName, type BookmarkCollection, type CollectionFileItem, type CollectionItemInfo, type WorkspaceImportMode } from '@/lib/collections';
+import { collectionPreviewCounts, collectionSelectionCounts, COLLECTION_FILE_MAX_BYTES, DEFAULT_COLLECTION_ID, uniqueCollectionName, type BookmarkCollection, type CollectionFileItem, type CollectionItemInfo, type WorkspaceImportMode } from '@/lib/collections';
 import { deliverFile } from '@/lib/download-file';
 import { collectionArchive, compilationFilename, compilationText, readCompilation } from '@/lib/collection-archive';
 import { libraryEntries, savedGlyphEntry, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
@@ -139,17 +139,21 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
   // Preview the exact selected record through the same contents as Search everything.
   // Completed own-word lines are not persisted until submission; their temporary record
   // supplies only the learner's fields, never borrowed library metadata.
-  const previewRow = (text: string, id: string | undefined, kind: string | undefined, fallback?: { pinyin: string; meaning: string }, own?: OwnEntryDraft) => {
+  const previewRow = (text: string, id: string | undefined, kind: string | undefined, fallback?: { pinyin: string; meaning: string }, own?: OwnEntryDraft, existing: ReadonlySet<string> = new Set()) => {
     const record = id ? resolve(id) : undefined;
     const word: Word | undefined = record?.word ?? (own ? { id: `preview:${text}`, hanzi: text, pinyin: own.pinyin, meaning: own.meaning, type: 'Unspecified', collection: '', level: '', sentence: '', translation: '', entryKind: 'word' } : undefined);
     const referenceKind = kind === 'Characters' ? 'Character' : kind === 'Components' ? 'Component' : kind === 'Radicals' ? 'Radical' : undefined;
     const hit: SearchHit | undefined = word ? { kind: 'Word', word } : referenceKind && (record?.entry || fallback) ? { kind: referenceKind, hanzi: text, pinyin: record?.entry?.pinyin ?? fallback?.pinyin ?? '', meaning: record?.entry?.meaning ?? fallback?.meaning ?? '', note: record?.entry?.note ?? '', ...(record?.entry?.script ? { script: record.entry.script } : {}) } : undefined;
-    return <div className={`hero-search-hit search-hit collections-load-row${id || own ? '' : ' is-left-out'}`} key={id ?? text}>{hit ? <SearchHitContent hit={hit} interactive/> : <><span className="search-hit-badges"><span className="word-hsk-id hit-kind">{id ? (kind ?? 'Card').replace(/s$/, '') : 'Left out'}</span></span><strong lang="zh-CN">{text}</strong><span className="pinyin">{id ? fallback?.pinyin : null}</span><span className="hit-meaning">{id ? fallback?.meaning : 'Not in the library, left out'}</span></>}</div>;
+    const already = Boolean(id && existing.has(id));
+    return <div className={`hero-search-hit search-hit collections-load-row${id || own ? '' : ' is-left-out'}${already ? ' is-already-added' : ''}`} key={id ?? text}>{hit ? <SearchHitContent hit={hit} interactive/> : <><span className="search-hit-badges"><span className="word-hsk-id hit-kind">{id ? (kind ?? 'Card').replace(/s$/, '') : 'Left out'}</span></span><strong lang="zh-CN">{text}</strong><span className="pinyin">{id ? fallback?.pinyin : null}</span><span className="hit-meaning">{id ? fallback?.meaning : 'Not in the library, left out'}</span></>}{already && <span className="collections-load-existing"><Bookmark aria-hidden="true"/>Already in collection</span>}</div>;
   };
   const describe = (id: string): CollectionItemInfo | undefined => { const found = resolve(id); return found ? { kind: found.group, hanzi: found.hanzi } : undefined; };
 
   const current = bookmarkCollections.find(collection => collection.id === selected) ?? bookmarkCollections[0]!;
   const isDefault = current.id === DEFAULT_COLLECTION_ID;
+  // Membership always follows the chosen destination, never the currently viewed collection.
+  const listExisting = useMemo(() => new Set(listInto === 'current' ? (bookmarkCollections.find(collection => collection.id === listTarget) ?? current).itemIds : []), [bookmarkCollections, current, listInto, listTarget]);
+  const libraryExisting = useMemo(() => new Set(libraryInto === 'current' ? (bookmarkCollections.find(collection => collection.id === libraryTarget) ?? current).itemIds : []), [bookmarkCollections, current, libraryInto, libraryTarget]);
   const { groups, missing } = useMemo(() => {
     const byGroup = new Map<GroupName, Resolved[]>();
     const unmatched: string[] = [];
@@ -192,6 +196,8 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
     return { allowOwn, rows, drafts: new Map(rows.flatMap(({ row, draft }) => draft ? [[row.hanzi, draft] as const] : [])) };
   }, [listParsed, listResolved, listMode]);
   const listCardCount = (listResolved?.items.length ?? 0) + listOwn.drafts.size;
+  const listPreview = collectionPreviewCounts(listResolved?.items.map(item => item.id) ?? [], listExisting);
+  const listNewCount = listPreview.added + listOwn.drafts.size;
   const editListLine = (line: number, next: MissingEntryValue) => setListText(text => replaceHanziListLine(text, line, next));
   const openList = (into: 'new' | 'current') => { setListText(''); setListName(''); setListInto(into); setListTarget(current.id); setListMode('auto'); setListOpen(true); };
   const readListFile = async (file: File | undefined) => {
@@ -481,19 +487,21 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
       <DialogTitle>{libraryInto === 'new' ? 'New collection from library' : 'Add from library'}</DialogTitle>
       <DialogDescription>Choose what to include with the same filters as Flashcards. Every card that matches {libraryInto === 'new' ? 'goes into a new collection' : 'is added to the collection you choose'}; the library itself is not changed.</DialogDescription>
       {/* Same closing block as the pasted-list form: name or "Add them to" destination, then Cancel and the counted action. */}
-      {libraryOpen && <FlashcardsPage picker={{ footer: (cards, selection, ready) => <form className="collections-dialog-form collections-load-form collections-library-footer" onSubmit={event => { event.preventDefault(); createFromLibrary(cards, selection); }}>
+      {libraryOpen && <FlashcardsPage picker={{ footer: (cards, selection, ready) => {
+        const preview = collectionPreviewCounts(cards.map(card => card.id), libraryExisting);
+        return <form className="collections-dialog-form collections-load-form collections-library-footer" onSubmit={event => { event.preventDefault(); createFromLibrary(cards, selection); }}>
         <section className="collections-load-preview" aria-label="Selection preview">
-          <div className="collections-export-caption"><span>Preview</span><span role="status">{!ready && !cards.length ? 'No cards match' : !ready ? 'Loading cards…' : `${plural(cards.length, 'card')} will be added`}</span></div>
+          <div className="collections-export-caption"><span>Preview</span><span role="status">{!ready && !cards.length ? 'No cards match' : !ready ? 'Loading cards…' : `${plural(preview.added, 'card')} will be added${preview.already ? ` · ${preview.already} already in collection` : ''}`}</span></div>
           {/* Same rows as the pasted-list preview; a large selection lists its first cards only. */}
-          {cards.length > 0 && <div className="collections-load-rows">{cards.slice(0, LIBRARY_PREVIEW_ROWS).map(card => previewRow(card.hanzi, card.id, card.libraryKind, card))}
+          {cards.length > 0 && <div className="collections-load-rows">{cards.slice(0, LIBRARY_PREVIEW_ROWS).map(card => previewRow(card.hanzi, card.id, card.libraryKind, card, undefined, libraryExisting))}
             {cards.length > LIBRARY_PREVIEW_ROWS && <div className="collections-load-row collections-load-more"><span/><span>and {plural(cards.length - LIBRARY_PREVIEW_ROWS, 'more card')}</span><span/></div>}</div>}
         </section>
         {libraryInto === 'new' && <div><label htmlFor="library-collection-name">Collection name</label><Input id="library-collection-name" maxLength={60} value={libraryName} onChange={event => setLibraryName(event.target.value)} placeholder={uniqueCollectionName(bookmarkCollections, selection || 'From library')}/></div>}
         {libraryInto === 'current' && <fieldset className="collections-merge-group"><legend>Add them to</legend>
           <FilterSelect value={libraryTarget} onValueChange={setLibraryTarget} label="Collection" ariaLabel="Destination collection" items={bookmarkCollections.map(collection => ({ value: collection.id, label: collection.name }))}/>
         </fieldset>}
-        <div className="collections-dialog-actions"><Button type="button" variant="outline" onClick={() => setLibraryOpen(false)}>Cancel</Button><Button type="submit" disabled={!ready}>{libraryInto === 'new' ? 'Create collection' : 'Add to collection'}{ready ? ` · ${plural(cards.length, 'card')}` : ''}</Button></div>
-      </form> }}/>}
+        <div className="collections-dialog-actions"><Button type="button" variant="outline" onClick={() => setLibraryOpen(false)}>Cancel</Button><Button type="submit" disabled={!ready || !preview.added}>{libraryInto === 'new' ? 'Create collection' : 'Add to collection'}{ready ? ` · ${plural(preview.added, 'card')}` : ''}</Button></div>
+      </form>; } }}/>}
     </div><DetailSheetResizeHandle resize={addResize} label="Resize form width"/>
     </DialogContent></Dialog>
 
@@ -517,18 +525,18 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
           <div className="collections-load-rows missing-entry-rows">{listOwn.rows.map(({ row, draft, error }) => <MissingEntryRow key={row.line} value={row} allowOwn={listOwn.allowOwn} ready={Boolean(draft)} error={error} onCommit={next => editListLine(row.line, next)}/>)}</div>
         </section>}
         <section className="collections-load-preview" aria-label="List preview">
-          <div className="collections-export-caption"><span>Preview</span><span role="status">{!listText.trim() ? 'Nothing entered yet' : !listResolved ? 'Loading cards…' : `${plural(listCardCount, 'card')} will be added · ${listResolved.missing.length - listOwn.drafts.size + listParsed.skipped} left out`}</span></div>
+          <div className="collections-export-caption"><span>Preview</span><span role="status">{!listText.trim() ? 'Nothing entered yet' : !listResolved ? 'Loading cards…' : `${plural(listNewCount, 'card')} will be added${listPreview.already ? ` · ${listPreview.already} already in collection` : ''} · ${listResolved.missing.length - listOwn.drafts.size + listParsed.skipped} left out`}</span></div>
           {listResolved && listText.trim() && <div className="collections-load-rows">{[...new Set(listText.replace(/^\uFEFF/, '').split(/\r\n|\r|\n/).map(hanziListCell).filter(Boolean))].slice(0, 5000).map(text => {
             // Preview uses the resolver's exact ID, never a second independently chosen match.
             const item = listResolved.items.find(item => item.hanzi === text);
-            return previewRow(text, item?.id, item?.kind, undefined, listOwn.drafts.get(text));
+            return previewRow(text, item?.id, item?.kind, undefined, listOwn.drafts.get(text), listExisting);
           })}</div>}
         </section>
         {listInto === 'new' && <div><label htmlFor="hanzi-list-name">Collection name</label><Input id="hanzi-list-name" maxLength={60} value={listName} onChange={event => setListName(event.target.value)} placeholder={uniqueCollectionName(bookmarkCollections, 'Loaded list')}/></div>}
         {listInto === 'current' && <fieldset className="collections-merge-group"><legend>Add them to</legend>
           <FilterSelect value={listTarget} onValueChange={setListTarget} label="Collection" ariaLabel="Destination collection" items={bookmarkCollections.map(collection => ({ value: collection.id, label: collection.name }))}/>
         </fieldset>}
-        <div className="collections-dialog-actions"><Button type="button" variant="outline" onClick={() => setListOpen(false)}>Cancel</Button><Button type="submit" disabled={!listCardCount}>{listInto === 'new' ? 'Create collection' : 'Add to collection'}{listCardCount ? ` · ${plural(listCardCount, 'card')}` : ''}</Button></div>
+        <div className="collections-dialog-actions"><Button type="button" variant="outline" onClick={() => setListOpen(false)}>Cancel</Button><Button type="submit" disabled={!listNewCount}>{listInto === 'new' ? 'Create collection' : 'Add to collection'}{listCardCount ? ` · ${plural(listNewCount, 'card')}` : ''}</Button></div>
       </form>
     </div><DetailSheetResizeHandle resize={addResize} label="Resize form width"/>
     </DialogContent></Dialog>
