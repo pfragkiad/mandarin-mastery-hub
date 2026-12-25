@@ -53,7 +53,7 @@ export function GlyphReadingSpeaker({ spoken, reading, variant, onError }: { spo
   const title = available ? recording ? `Listen to ${reading} · Recording` : `${reading} · Mandarin speech · no recording` : undefined;
   const control = variant === 'tile'
     ? <TileSpeaker available={available} hasRecording={Boolean(recording)} label={label} unavailableLabel={`No audio available for ${spoken} ${reading}`} {...(title ? { title } : {})} onActivate={() => { void play(); }}/>
-    : <Button variant="ghost" size="icon" className={`${buttonClass[variant]}${recording ? '' : ' audio-tts-only'}`} disabled={!available} aria-label={available ? label : `No audio available for ${spoken} ${reading}`} title={title} onClick={() => void play()}><AudioPlaybackIcon text={spoken} reading={reading} {...(variant === 'inline' ? { size: 13 } : {})}/></Button>;
+    : <Button type="button" variant="ghost" size="icon" className={`${buttonClass[variant]}${recording ? '' : ' audio-tts-only'}`} disabled={!available} aria-label={available ? label : `No audio available for ${spoken} ${reading}`} title={title} onClick={() => void play()}><AudioPlaybackIcon text={spoken} reading={reading} {...(variant === 'inline' ? { size: 13 } : {})}/></Button>;
   return <>{control}{!onError && error && <span role="status" className="example-audio-error">{error}</span>}</>;
 }
 
