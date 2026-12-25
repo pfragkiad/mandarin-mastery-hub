@@ -20,15 +20,18 @@ import { useDraftFilters } from './filter-form';
 function ViewShortcutHint() {
   return <ClickHint className="tile-tooltip w-80" side="bottom" content={<>
     <p className="mb-2 flex items-center gap-2 text-sm font-semibold"><Keyboard className="size-4 text-muted-foreground" aria-hidden="true"/>View shortcuts</p>
+    <p className="mb-2 text-xs text-muted-foreground">Hanzi/EN/Pinyin</p>
     <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 text-xs">
       <dt className="font-mono text-muted-foreground">0</dt><dd>Reset view</dd>
       <dt className="font-mono text-muted-foreground">1</dt><dd>Hide Hanzi only</dd>
       <dt className="font-mono text-muted-foreground">2</dt><dd>Hide Hanzi and pinyin</dd>
       <dt className="font-mono text-muted-foreground">3</dt><dd>Hide translation only</dd>
       <dt className="font-mono text-muted-foreground">4</dt><dd>Hide translation and pinyin</dd>
+    </dl>
+    <p className="mb-2 mt-3 text-xs text-muted-foreground">Pills</p>
+    <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 text-xs">
       <dt className="font-mono text-muted-foreground">M</dt><dd>Toggle Minimal (hide Radical, Traditional and extra reading/meaning pills)</dd>
     </dl>
-    <p className="mt-2 border-t border-border pt-2 text-xs text-muted-foreground">Shortcuts work with Filters or View open. They pause while you type or a detail or hint card is open.</p>
   </>}><Button asChild variant="ghost" size="icon" className="size-6" aria-label="View keyboard shortcuts"><span><Keyboard className="size-4" aria-hidden="true"/></span></Button></ClickHint>;
 }
 
