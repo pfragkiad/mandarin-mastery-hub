@@ -5,7 +5,7 @@ import { sortWordsByFrequency } from '@/lib/word-frequency';
 import type { CardReveal } from '@/lib/learning-preferences';
 import { VocabularyPage } from './vocabulary';
 
-const state = vi.hoisted(() => ({ mode: 'all' as CardReveal }));
+const state = vi.hoisted(() => ({ mode: 'all' as CardReveal, minimal: false }));
 vi.mock('@/lib/mandarin', async importOriginal => {
   const actual = await importOriginal<typeof import('@/lib/mandarin')>();
   return { ...actual, filterWords: vi.fn(actual.filterWords) };
@@ -22,7 +22,7 @@ const emptyIds: string[] = [];
 vi.mock('./workspace', () => ({ useSessionCardReveals: () => null, useWorkspace: () => ({
   // Keyboard pagination needs several pages independently of the imported phrase count.
   items: pagingItems,
-  saved: emptyIds, bookmarkCollections: emptyIds, preferences: { cardReveal: state.mode }, addWord: vi.fn(),
+  saved: emptyIds, bookmarkCollections: emptyIds, preferences: { cardReveal: state.mode, gridMinimal: state.minimal }, addWord: vi.fn(),
 }) }));
 vi.mock('./use-library-density', () => ({ useLibraryDensity: () => ({ size: 12, onPerPageChange: vi.fn() }) }));
 vi.mock('@/lib/selection-scroll', () => ({ useRecordScroll: vi.fn() }));
@@ -38,7 +38,7 @@ vi.mock('./library-tools', () => ({ LibraryTools: () => null }));
 vi.mock('./card-reveal-toggle', () => ({ CardRevealToggle: () => null, cardRevealClass: () => '' }));
 vi.mock('./source-info', async () => { const actual = await vi.importActual<typeof import('./source-info')>('./source-info'); return { ...actual, SourceInfo: () => null }; });
 
-afterEach(() => { cleanup(); state.mode = 'all'; });
+afterEach(() => { cleanup(); state.mode = 'all'; state.minimal = false; });
 
 describe('Vocabulary keyboard paging', () => {
   it.each(['word', 'phrase', 'idiom'] as const)('%s popover clear preserves search text and mode', tab => {
@@ -74,6 +74,21 @@ describe('Vocabulary keyboard paging', () => {
     rerender(<VocabularyPage {...props} initialQuery="学习"/>);
     expect(filterWords).toHaveBeenCalled();
   });
+  it.each(['word', 'phrase'] as const)('Minimal reuses the applied %s filter and sorted results', tab => {
+    const props = { tab, page: 1, band: '1-500', level: 'Level 1', onWordOpen: vi.fn() };
+    const { rerender } = render(<VocabularyPage {...props}/>);
+    vi.mocked(filterWords).mockClear();
+    vi.mocked(sortWordsByFrequency).mockClear();
+    for (const minimal of [true, false, true]) {
+      state.minimal = minimal;
+      rerender(<VocabularyPage {...props}/>);
+      expect(filterWords).not.toHaveBeenCalled();
+      expect(sortWordsByFrequency).not.toHaveBeenCalled();
+    }
+    rerender(<VocabularyPage {...props} initialQuery="学习"/>);
+    expect(filterWords).toHaveBeenCalled();
+  });
+
   it.each(['word', 'phrase'] as const)('pages %s records with no selection', tab => {
     const onPageChange = vi.fn();
     render(<VocabularyPage tab={tab} page={2} onPageChange={onPageChange} onWordOpen={vi.fn()}/>);

@@ -5,6 +5,7 @@ import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover
 import { translationSenses } from '@/lib/translation-senses';
 import { MeaningText } from './meaning-text';
 import { useWorkspace } from './workspace';
+import { useLibraryMinimal } from './library-minimal';
 
 /**
  * Shared parts of a library List row (Glyphs and Vocabulary), so both libraries keep one row:
@@ -141,6 +142,7 @@ export function RecordRowHeading({ enabled, header, tools }: { enabled: boolean;
  * so destinations, accessible names, missing-section markers and bookmarks never diverge. */
 export function RecordRowTools({ hanzi, bookmark, pinned, rest }: { hanzi: string; bookmark: ReactNode; pinned: ReactNode; rest: ReactNode }) {
   const { preferences } = useWorkspace();
+  const gridMinimal = useLibraryMinimal(preferences.gridMinimal);
   const ref = useRef<HTMLDivElement>(null);
   const [open, setOpen] = useState(false);
   const [compact, setCompact] = useState(false);
@@ -169,7 +171,7 @@ export function RecordRowTools({ hanzi, bookmark, pinned, rest }: { hanzi: strin
       <Popover open={open} onOpenChange={setOpen}>
         <PopoverTrigger asChild><Button variant="ghost" size="icon" className="card-rail-bookmark record-row-menu-trigger" aria-label={`More actions for ${hanzi}`} title="More actions"><MoreHorizontal aria-hidden="true"/></Button></PopoverTrigger>
         {/* Any chosen action navigates or opens a card, so the menu closes behind it. */}
-        <PopoverContent className={`record-row-menu${preferences.gridMinimal ? ' library-minimal' : ''}`} align="end" aria-label={`More actions for ${hanzi}`} onClick={() => setOpen(false)}>{pinned}{rest}</PopoverContent>
+        <PopoverContent className={`record-row-menu${gridMinimal ? ' library-minimal' : ''}`} align="end" aria-label={`More actions for ${hanzi}`} onClick={() => setOpen(false)}>{pinned}{rest}</PopoverContent>
       </Popover>
     </> : <>{pinned}{rest}{bookmark}</>}
   </div>;

@@ -59,6 +59,7 @@ import { includeSelectedRecord } from '@/lib/record-selection';
 
 import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { useWorkspace } from './workspace';
+import { useLibraryMinimal } from './library-minimal';
 import { DetailCardPlaceholder } from './section-placeholder';
 import { GuestTop, RadicalKindSwitch, RecordKindSwitch, useGuestView, type GuestFaces } from './record-kind-switch';
 import { RecordRowHeading, RecordRowReading, RecordRowPrimary, RecordRowSenses, RecordRowToggle, RecordRowTools, rowSenses, useClampedMeaning } from './record-row';
@@ -793,6 +794,7 @@ export type CharactersSearch = { /** Exact secondary reading selected from the f
 /** All library state lives in the URL so browser back/forward restores tab, filters, page and selection. */
 export function CharactersPage({ search, onSearch }: { search: CharactersSearch; onSearch: (next: CharactersSearch, replace?: boolean) => void }) {
   const { preferences, setPreferences, catalogVersion, bookmarkCollections } = useWorkspace();
+  const gridMinimal = useLibraryMinimal(preferences.gridMinimal);
   const [listChoice, setListChoice] = useState(false);
   // List is a layout choice, not a wide-screen mode: once chosen it stays a list at every width.
   const rowList = listChoice;
@@ -974,7 +976,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   const gridRef = useRef<HTMLDivElement>(null);
   // The returned callback goes on the grid's ref, so the column rule follows the mounted grid.
   // Blur preserves every reserved box; only content/font/layout changes need fitting.
-  const gridFit = useFooterFitColumns(gridRef, [preferences.font, preferences.gridMinimal, kind, catalogReady, rowList]);
+  const gridFit = useFooterFitColumns(gridRef, [preferences.font, gridMinimal, kind, catalogReady, rowList]);
   // Hide modes use the shared peek cycle (pinyin first in modes 2 and 4);
   // reset on tab/page/filter change.
   const peek = useCardPeek(preferences.cardReveal, `${kind}|${paged.current}|${filtered.length}|${savedOnly}|${JSON.stringify(appliedFilters)}|${sort}|${seed}|${rankSource}`, preferences.rememberCardReveals);
@@ -1208,7 +1210,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
         </>}</DraftFilterForm>
         <LibraryTools layout={{ list: listChoice, onChange: setListChoice }} sort={sortControl} flashcards={k !== 'Strokes' ? { category: `Ref:${k.slice(0, -1)}`, ...playSaved } : undefined} drawing={k !== 'Strokes' ? { kind: k, ...playSaved } : undefined}/>
         <PronunciationSearchNote search={pronunciationSearch}/>
-        <div className={`catalog-workspace ${cardRevealClass(preferences.cardReveal, preferences.gridMinimal)}`}>{/* Grid character hints (own `gridHints` switch, apart from lessons and detail cards, which sit outside this provider; disabled on Strokes). */}<LessonHintsProvider enabled={k !== 'Strokes' && preferences.gridHints === true} backLabel={k}><section className="catalog-results" aria-label={`${k} results`} aria-busy={!catalogReady}>{filtered.length > 0 && <StickyPagination key={`sticky-${k}`} label={stickyLabel} current={paged.current} pages={paged.pages} onPageChange={setPage} watchRef={topPaginationRef}/>}{filtered.length > 0 && <CatalogPagination top innerRef={topPaginationRef} {...paginationProps} totalExtra={traditionalTotalExtra} mobileAction={sort === 'random' ? <ReshuffleButton onReshuffle={reshuffle}/> : undefined} />}<DetailLoading loading={sortLoading} variant="grid" gridClassName={`catalog-entry-grid library-list-view${rowClass}`}><div data-bookmark-scope ref={gridFit} onClickCapture={capturePractice} className={`catalog-entry-grid library-list-view${rowClass}${catalogReady ? '' : ' is-loading'}`}>{!catalogReady && <GridCardPlaceholder/>}{paged.entries.map((entry, index) => <Fragment key={entry.matchedReading ? `${entry.id}|${entry.matchedReading}` : entry.id}><PronunciationSearchLabel search={pronunciationSearch} record={entry} previous={paged.entries[index - 1]}/><MemoCatalogTile entry={entry} kind={k} rowList={rowList} selected={selectedBookmarkId === entry.id} onSelect={selectGridTile} revealed={peek.revealed.has(entry.id)} pinyinRevealed={peek.pinyinRevealed.has(entry.id)} onDetails={openGridDetails} rankSource={rankSource}/></Fragment>)}</div></DetailLoading>{!filtered.length && catalogReady && <div className="empty-state"><Search/><h3>No matching records.</h3>{activeFilters && <Button variant="outline" onClick={clearFilters}>Clear filters</Button>}</div>}
+        <div className={`catalog-workspace ${cardRevealClass(preferences.cardReveal, gridMinimal)}`}>{/* Grid character hints (own `gridHints` switch, apart from lessons and detail cards, which sit outside this provider; disabled on Strokes). */}<LessonHintsProvider enabled={k !== 'Strokes' && preferences.gridHints === true} backLabel={k}><section className="catalog-results" aria-label={`${k} results`} aria-busy={!catalogReady}>{filtered.length > 0 && <StickyPagination key={`sticky-${k}`} label={stickyLabel} current={paged.current} pages={paged.pages} onPageChange={setPage} watchRef={topPaginationRef}/>}{filtered.length > 0 && <CatalogPagination top innerRef={topPaginationRef} {...paginationProps} totalExtra={traditionalTotalExtra} mobileAction={sort === 'random' ? <ReshuffleButton onReshuffle={reshuffle}/> : undefined} />}<DetailLoading loading={sortLoading} variant="grid" gridClassName={`catalog-entry-grid library-list-view${rowClass}`}><div data-bookmark-scope ref={gridFit} onClickCapture={capturePractice} className={`catalog-entry-grid library-list-view${rowClass}${catalogReady ? '' : ' is-loading'}`}>{!catalogReady && <GridCardPlaceholder/>}{paged.entries.map((entry, index) => <Fragment key={entry.matchedReading ? `${entry.id}|${entry.matchedReading}` : entry.id}><PronunciationSearchLabel search={pronunciationSearch} record={entry} previous={paged.entries[index - 1]}/><MemoCatalogTile entry={entry} kind={k} rowList={rowList} selected={selectedBookmarkId === entry.id} onSelect={selectGridTile} revealed={peek.revealed.has(entry.id)} pinyinRevealed={peek.pinyinRevealed.has(entry.id)} onDetails={openGridDetails} rankSource={rankSource}/></Fragment>)}</div></DetailLoading>{!filtered.length && catalogReady && <div className="empty-state"><Search/><h3>No matching records.</h3>{activeFilters && <Button variant="outline" onClick={clearFilters}>Clear filters</Button>}</div>}
           <CatalogPagination {...paginationProps} />
         </section></LessonHintsProvider></div>
         </>}

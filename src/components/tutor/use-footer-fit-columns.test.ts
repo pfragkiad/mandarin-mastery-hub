@@ -22,6 +22,19 @@ describe('gridColumnsFor', () => {
 
 // Rule: cards in the same visual row share the tallest header height so their top hanzi align.
 describe('syncRowHeaderHeights', () => {
+  it('skips hidden header geometry in Minimal', () => {
+    const workspace = document.createElement('div');
+    workspace.className = 'library-minimal';
+    const grid = document.createElement('div');
+    const card = document.createElement('article');
+    card.className = 'word-card';
+    const top = document.createElement('div');
+    top.className = 'word-card-top';
+    card.append(top); grid.append(card); workspace.append(grid);
+    card.getBoundingClientRect = () => { throw new Error('Hidden header does not need measuring'); };
+    syncRowHeaderHeights(grid);
+    expect(top.style.minHeight).toBe('');
+  });
   it('matches header min-height across cards in the same visual row and leaves other rows untouched', () => {
     const grid = document.createElement('div');
     const makeCard = (cardTop: number, headerHeight: number) => {

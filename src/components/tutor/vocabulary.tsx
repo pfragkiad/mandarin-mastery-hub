@@ -16,6 +16,7 @@ import { topicSelectionFacets } from '@/lib/topic-selection';
 import { FrequencyRangeControl } from './game-controls';
 import { parseRankRange, rankRangeLabel } from '@/lib/rank-range';
 import { useWorkspace } from './workspace';
+import { useLibraryMinimal } from './library-minimal';
 import { WordCard, WordDetailContent } from './word-card';
 import { ALL_VOCABULARY_LEVELS, collections, filterWords, isSentencePhrasesLoaded, isVocabularyLoaded, loadVocabulary, parseSelectedLevels, vocabularyFacetOptions, vocabularyKind, type Word } from '@/lib/mandarin';
 import { ALL_IDIOM_BANDS, filterIdioms, loadIdioms, type IdiomDataset } from '@/lib/idioms';
@@ -66,6 +67,7 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
   const wantedLevels = !initialWordId && tab !== 'phrase' && level !== 'All levels' ? parseSelectedLevels(level) : undefined;
   const wantedKey = wantedLevels?.join(',') ?? '';
   const { items, bookmarkCollections, addWord, preferences, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency, wordFrequencyVersion, vocabularySummary, catalogVersion } = useWorkspace();
+  const gridMinimal = useLibraryMinimal(preferences.gridMinimal);
   // Wait for the requested level pool and frequency sidecar before mounting cards:
   // seed/partial records otherwise briefly display HSK order before frequency arrives.
   const [loadedPool, setLoadedPool] = useState<string | null>(null);
@@ -237,7 +239,7 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
       && (kind !== 'word' || wordFrequencyStore.loaded || frequencyError)));
   // The returned callback goes on the grid's ref, so the column rule follows the mounted grid.
   // Hide modes preserve card geometry, so they must not restart column fitting.
-  const gridFit = useFooterFitColumns(gridRef, [preferences.font, preferences.gridMinimal, kind, resultsReady, filtered.length > 0, rowList]);
+  const gridFit = useFooterFitColumns(gridRef, [preferences.font, gridMinimal, kind, resultsReady, filtered.length > 0, rowList]);
   const lastPageRef = useRef<number | null>(null);
   useEffect(() => {
     const previous = lastPageRef.current;
@@ -310,7 +312,7 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
     </>}</DraftFilterForm>
     <LibraryTools layout={{ list: listChoice, onChange: setListChoice }} sort={sortControl} flashcards={kind === 'idiom' ? { category: 'Idioms', ...playSaved, ...(collection !== 'All collections' ? { collection } : {}), ...(subtopic !== ALL_SUBTOPICS ? { subtopic } : {}), ...(band !== ALL_IDIOM_BANDS ? { usage: band } : {}), ...(band !== ALL_IDIOM_BANDS && bandUpTo === '1' ? { usageUpTo: '1' as const } : {}) } : { category: kind === 'phrase' ? 'Phrases' : 'Words', ...playSaved, ...(collection !== 'All collections' ? { collection } : {}), ...(subtopic !== ALL_SUBTOPICS ? { subtopic } : {}), ...(level !== 'All levels' ? { level } : {}), ...(pos !== 'All types' ? { pos } : {}), ...(kind === 'word' && appliedWordRank ? { usage: appliedWordRank, ...(bandUpTo === '1' ? { usageUpTo: '1' as const } : {}) } : {}), ...(kind === 'word' && appliedWordRank ? { rank: filterWordSource } : {}), ...(kind === 'phrase' && style && style !== 'All styles' ? { style } : {}) }} drawing={kind === 'word' ? { kind: 'Words', ...playSaved, ...(collection !== 'All collections' ? { collection } : {}), ...(level !== 'All levels' ? { level } : {}), ...(pos !== 'All types' ? { pos } : {}), ...(appliedWordRank ? { usage: appliedWordRank, ...(bandUpTo === '1' ? { usageUpTo: '1' as const, rank: filterWordSource } : { rank: filterWordSource }) } : {}) } : undefined}/>
     <PronunciationSearchNote search={pronunciationSearch}/>
-    <div className={`vocabulary-workspace ${cardRevealClass(preferences.cardReveal, preferences.gridMinimal)}`}>{/* Grid character hints (own `gridHints` switch, apart from lessons and detail cards, which sit outside this provider). */}<LessonHintsProvider enabled={preferences.gridHints === true} backLabel={label}><section className="catalog-results" aria-label={`${label} results`} aria-busy={!resultsReady}>
+    <div className={`vocabulary-workspace ${cardRevealClass(preferences.cardReveal, gridMinimal)}`}>{/* Grid character hints (own `gridHints` switch, apart from lessons and detail cards, which sit outside this provider). */}<LessonHintsProvider enabled={preferences.gridHints === true} backLabel={label}><section className="catalog-results" aria-label={`${label} results`} aria-busy={!resultsReady}>
       {!resultsReady ? <div ref={gridFit} className={`word-grid vocab-grid ${gridKindClass} list-view library-list-view${rowClass} is-loading`}><GridCardPlaceholder/></div>
       : kind !== 'idiom' && gridError ? <div className="empty-state"><BookOpen size={32}/><h3>Could not load {label}.</h3><p>Please try opening Vocabulary again.</p></div>
       : kind === 'idiom' && idiomsError ? <div className="empty-state"><BookOpen size={32}/><h3>Could not load idioms.</h3><p>{idiomsError}</p></div>

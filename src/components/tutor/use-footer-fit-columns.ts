@@ -133,22 +133,20 @@ function resolvedColumnCount(grid: HTMLElement): number {
 function widestWrappedCard(grid: HTMLElement): number {
   let widest = 0;
   const maxHeadStep = String(HEAD_FONT_STEPS[HEAD_FONT_STEPS.length - 1] ?? 2);
-  for (const row of grid.querySelectorAll<HTMLElement>('.word-card-top .word-level-wrap')) {
-    const card = row.closest<HTMLElement>('.word-card');
-    if (!card) continue;
-    const step = card.dataset['cardHeadStep'];
-    card.dataset['cardHeadStep'] = maxHeadStep;
-    if (rowItemsWrap(row)) widest = Math.max(widest, card.getBoundingClientRect().width);
+  // Batch writes, then reads, then restores: alternating per-card mutations and
+  // geometry reads forces a full grid layout for every card on each Minimal toggle.
+  const headers = (grid.closest('.library-minimal') ? [] : [...grid.querySelectorAll<HTMLElement>('.word-card-top .word-level-wrap')])
+    .flatMap(row => { const card = row.closest<HTMLElement>('.word-card'); return card ? [{ row, card, step: card.dataset['cardHeadStep'] }] : []; });
+  const footers = [...grid.querySelectorAll<HTMLElement>('.word-card-bottom')]
+    .flatMap(footer => { const card = footer.closest<HTMLElement>('.word-card'); return card ? [{ footer, card, step: card.dataset['cardFootStep'] }] : []; });
+  for (const { card } of headers) card.dataset['cardHeadStep'] = maxHeadStep;
+  for (const { card, step } of footers) if (step) delete card.dataset['cardFootStep'];
+  for (const { row, card } of headers) if (rowItemsWrap(row)) widest = Math.max(widest, card.getBoundingClientRect().width);
+  for (const { footer, card } of footers) if (footerItemsWrap(footer)) widest = Math.max(widest, card.getBoundingClientRect().width);
+  for (const { card, step } of headers) {
     if (step) card.dataset['cardHeadStep'] = step; else delete card.dataset['cardHeadStep'];
   }
-  for (const footer of grid.querySelectorAll<HTMLElement>('.word-card-bottom')) {
-    const card = footer.closest<HTMLElement>('.word-card');
-    if (!card) continue;
-    const step = card.dataset['cardFootStep'];
-    if (step) delete card.dataset['cardFootStep'];
-    if (footerItemsWrap(footer)) widest = Math.max(widest, card.getBoundingClientRect().width);
-    if (step) card.dataset['cardFootStep'] = step;
-  }
+  for (const { card, step } of footers) if (step) card.dataset['cardFootStep'] = step;
   return widest;
 }
 
@@ -167,6 +165,8 @@ function clearRowHeaderHeights(grid: HTMLElement) {
  */
 export function syncRowHeaderHeights(grid: HTMLElement) {
   clearRowHeaderHeights(grid);
+  // Minimal removes these headers altogether, so there is no row height to align.
+  if (grid.closest('.library-minimal')) return;
   const rows = new Map<number, { top: HTMLElement; height: number }[]>();
   for (const card of grid.querySelectorAll<HTMLElement>('.word-card')) {
     const top = card.querySelector<HTMLElement>(':scope > .word-card-top');

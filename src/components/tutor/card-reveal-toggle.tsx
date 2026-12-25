@@ -2,6 +2,7 @@ import { useEffect, useState, type ReactNode } from 'react';
 import { ChevronDown, Eye, Info, Keyboard, Pin, RotateCcw } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useWorkspace } from './workspace';
+import { useLibraryMinimal } from './library-minimal';
 import { defaultPreferences, type CardReveal } from '@/lib/learning-preferences';
 import { Sheet, SheetContent, SheetTitle } from '@/components/ui/sheet';
 import { Switch } from '@/components/ui/switch';
@@ -45,7 +46,9 @@ const VIEW_KEYS: Record<string, CardReveal> = { '1': 'hanzi', '2': 'hanzi-pinyin
 
 /** Shared hidden-face buttons and optional remembered-reveal toggle for both libraries. */
 export function CardRevealToggle({ study, sort, play, faceLabel }: { study?: boolean; sort?: LibrarySortControl | undefined; play?: ReactNode; /** Purpose word shown before the Hanzi · Pinyin · EN row on desktop toolbars. */ faceLabel?: string } = {}) {
-  const { preferences, setPreferences } = useWorkspace();
+  const { preferences: sharedPreferences, setPreferences } = useWorkspace();
+  const gridMinimal = useLibraryMinimal(sharedPreferences.gridMinimal);
+  const preferences = { ...sharedPreferences, gridMinimal };
   const [open, setOpen] = useState(false);
   const { showNotice, feedback } = useShortcutNotice();
   const small = useSmallLibraryScreen();

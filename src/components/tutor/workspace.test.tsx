@@ -1,6 +1,8 @@
 import { act, cleanup, render } from '@testing-library/react';
 import { afterEach, expect, it, vi } from 'vitest';
 import { getVocabularySearchWords, getVocabularySummary, isSentencePhrasesLoaded, isVocabularyLoaded, loadSentencePhrases, loadVocabularySearchIndex, words, type Word } from '@/lib/mandarin';
+import { defaultPreferences } from '@/lib/learning-preferences';
+import { useLibraryMinimal } from './library-minimal';
 import { WorkspaceProvider, useWorkspace } from './workspace';
 
 vi.mock('@/lib/catalog-store', () => ({ loadCatalog: () => Promise.resolve(), catalog: { version: 1 } }));
@@ -125,4 +127,28 @@ it('disables every shared Web search preference for a non-admin with an old enab
     await act(async () => { if (workspace) workspace.setPreferences({ ...workspace.preferences, cardExamplesLinks: true }); });
     expect(workspace?.preferences.cardExamplesLinks).toBe(false);
   } finally { localStorage.removeItem('tutor-preferences'); }
+});
+
+
+it('Minimal updates only display subscribers and preserves unrelated preference changes', async () => {
+  let workspace: ReturnType<typeof useWorkspace> | undefined;
+  let dataRenders = 0;
+  let minimal = false;
+  function DataProbe() { workspace = useWorkspace(); dataRenders++; return null; }
+  function ViewProbe() { minimal = useLibraryMinimal(); return null; }
+  await act(async () => { render(<WorkspaceProvider><DataProbe/><ViewProbe/></WorkspaceProvider>); });
+  const renders = dataRenders;
+  const items = workspace!.items;
+  await act(async () => { workspace!.setPreferences({ ...workspace!.preferences, gridMinimal: true }); });
+  expect(minimal).toBe(true);
+  expect(dataRenders).toBe(renders);
+  expect(workspace!.items).toBe(items);
+  await act(async () => { workspace!.setPreferences({ ...workspace!.preferences, font: 'Serif' }); });
+  expect(minimal).toBe(true);
+  expect(workspace!.preferences.font).toBe('Serif');
+  await act(async () => { workspace!.setPreferences({ ...workspace!.preferences, gridMinimal: false }); });
+  expect(minimal).toBe(false);
+  await act(async () => { workspace!.setPreferences({ ...workspace!.preferences, gridMinimal: true }); });
+  await act(async () => { workspace!.setPreferences(defaultPreferences); });
+  expect(minimal).toBe(false);
 });

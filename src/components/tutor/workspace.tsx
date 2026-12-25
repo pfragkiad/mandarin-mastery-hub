@@ -1,5 +1,6 @@
 import { useCallback, useContext, useEffect, useRef, useState, useMemo, type ReactNode, type Dispatch, type SetStateAction } from 'react';
 import { stableContext } from '@/lib/stable-context';
+import { LibraryMinimalContext } from './library-minimal';
 import { getVocabularySearchWords, getVocabularySummary, isSentencePhrasesLoaded, isVocabularyLoaded, loadSentencePhrases, loadVocabulary, loadVocabularySearchIndex, loadVocabularySummary, words, type VocabularySummary, type Word } from '@/lib/mandarin';
 import { DrawingSessionProvider } from './drawing-session';
 import { FlashcardSessionProvider } from './flashcard-session';
@@ -129,10 +130,22 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
     },
   }), [updateOwn, updateCollections]);
   const [stages, setStages] = useState<ReadonlyMap<string, 1 | 2>>(() => new Map());
-  const [preferences, setPreferences] = useState<Preferences>(defaultPreferences);
+  const [preferences, setPreferencesState] = useState<Preferences>(defaultPreferences);
+  // Read-only card consumers do not receive Minimal. Preserve it when another
+  // preference control spreads those shared preferences to update its own setting.
+  const setPreferences = useCallback((value: SetStateAction<Preferences>) => {
+    setPreferencesState(previous => {
+      const next = typeof value === 'function' ? value(previous) : value;
+      return next !== defaultPreferences && !Object.prototype.hasOwnProperty.call(next, 'gridMinimal') && previous.gridMinimal !== undefined
+        ? { ...next, gridMinimal: previous.gridMinimal } : next;
+    });
+  }, []);
   const adminAccess = useAdminAccess();
-  // All cards, hints, games and detail views receive the same effective preference.
-  const effectivePreferences = useMemo(() => ({ ...preferences, cardReveal: learningCardReveal(preferences.cardReveal), cardExamplesLinks: webSearchLinksEnabled(preferences.cardExamplesLinks, adminAccess) }), [preferences, adminAccess]);
+  // Minimal is CSS-only for cards: keep their context identity stable when it changes.
+  const { gridMinimal, ...sharedPreferences } = preferences;
+  const sharedPreferenceKey = JSON.stringify(sharedPreferences);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const effectivePreferences = useMemo(() => ({ ...sharedPreferences, cardReveal: learningCardReveal(sharedPreferences.cardReveal), cardExamplesLinks: webSearchLinksEnabled(sharedPreferences.cardExamplesLinks, adminAccess) }), [sharedPreferenceKey, adminAccess]);
   const [loaded, setLoaded] = useState(false);
   // Restore browser preferences after hydration. Gate writes until restoration
   // finishes so first-render defaults cannot overwrite a saved preference.
@@ -203,7 +216,7 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
   const value = useMemo<Workspace>(() => ({ ownEntries, ownEntryActions, items: visibleItems, addWord, saved, toggleSaved, bookmarkCard, bookmarkLastRange, bookmarkCollections, collectionActions, preferences: effectivePreferences, setPreferences, theme, setTheme, catalogVersion, vocabularyVersion, wordFrequencyVersion, vocabularyReady, sentencePhrasesReady, vocabularySummary, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency, vocabularySearchWords, ensureVocabularySearch }),
     [ownEntries, ownEntryActions, visibleItems, addWord, saved, toggleSaved, bookmarkCard, bookmarkLastRange, bookmarkCollections, collectionActions, effectivePreferences, theme, catalogVersion, vocabularyVersion, wordFrequencyVersion, vocabularyReady, sentencePhrasesReady, vocabularySummary, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency, vocabularySearchWords, ensureVocabularySearch]);
   const reveals = useMemo(() => ({ stages, setStages }), [stages]);
-  return <WorkspaceContext.Provider value={value}><CardRevealsContext.Provider value={reveals}><DrawingSessionProvider><FlashcardSessionProvider>{children}</FlashcardSessionProvider></DrawingSessionProvider></CardRevealsContext.Provider></WorkspaceContext.Provider>;
+  return <LibraryMinimalContext.Provider value={gridMinimal === true}><WorkspaceContext.Provider value={value}><CardRevealsContext.Provider value={reveals}><DrawingSessionProvider><FlashcardSessionProvider>{children}</FlashcardSessionProvider></DrawingSessionProvider></CardRevealsContext.Provider></WorkspaceContext.Provider></LibraryMinimalContext.Provider>;
 }
 export function useWorkspace() { const value = useContext(WorkspaceContext); if (!value) throw new Error('WorkspaceProvider is required'); return value; }
 export function useEnsureVocabulary(levels?: readonly string[]) {
