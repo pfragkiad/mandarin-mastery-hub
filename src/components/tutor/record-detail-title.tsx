@@ -199,13 +199,16 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
       const paired = Array.from(info.querySelectorAll<HTMLElement>('.paired-reading-label'));
       const pairedWidth = paired.reduce((width, label) => Math.max(width, label.scrollWidth), 0);
       const pairedNeeded = paired.length ? leadWidth + pairedWidth + 14 + 160 + gap + state.offsetWidth : 0;
-      const below = labels.length > 1 || (hero.offsetHeight > 0 && Math.max(needed, readingNeeded, splitNeeded, pairedNeeded) > row.clientWidth + 0.5);
+      // Include the atomic facts row in the existing whole-block fit decision,
+      // rather than giving its disclosure a separate wrap or relocation rule.
+      const summaryWidth = info.querySelector<HTMLElement>('.record-metadata-summary')?.scrollWidth ?? 0;
+      const below = labels.length > 1 || (hero.offsetHeight > 0 && Math.max(needed, readingNeeded, splitNeeded, pairedNeeded, leadWidth + summaryWidth) > row.clientWidth + 0.5);
       // A single-glyph card can keep its data beside the tile by giving the corner
       // its own first line. Measure both rows independently, not their combined width.
       // Long headwords and split reading/meaning layouts retain the full-width fallback.
       const cornerAbove = below && singleGlyph && !forms && !labels.length && !paired.length
         && leadWidth + lead.reduce((width, item) => width + (parseFloat(getComputedStyle(item).marginInlineEnd) || 0), 0)
-          + Math.max(160, readingWidth, state.offsetWidth) <= row.clientWidth + 0.5;
+          + Math.max(160, readingWidth, state.offsetWidth, summaryWidth) <= row.clientWidth + 0.5;
       setCornerAboveReading(cornerAbove);
       setInfoBelow(below && !cornerAbove);
       // Summed from the parts' own widths, so the answer never depends on the current arrangement.
