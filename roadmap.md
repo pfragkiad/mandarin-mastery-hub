@@ -107,3 +107,6 @@
 ## Five/six-icon List rows
 - [x] Six icons: Trace, Recall, Bookmark above Usage, Decomposition, Etymology; verify standard and Minimal layouts.
 - [x] Five icons: Trace, Recall, Bookmark above Decomposition and Etymology; verified Radicals, six-icon Characters and unchanged single-row Minimal.
+
+## List wrapping clarification
+- [x] Restore non-Minimal wrapped actions; Minimal remains space-based. Verified Characters, Radicals and Vocabulary in both modes, narrowing and widening.

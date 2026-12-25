@@ -8195,9 +8195,16 @@ html:root .record-row-grid .record-row-forms-tiles:is(:hover, :focus-visible) { 
   /* Closed rows have no sense tracks: keep actions and Forms in the body row so they
      cannot allocate empty second/third tracks. */
   html:root .record-row-grid .record-row-card:not(.is-row-expanded) > .record-row-heading { grid-row: 1; }
-  /* Roomy rows keep every visible action on one line, bookmark last. Grid display
-     preserves the shared narrow-menu detection; Minimal only hides its own actions. */
+  /* Minimal keeps surviving actions on one line when roomy; standard rows retain
+     their wrapped layout. Grid display preserves the shared narrow-menu detection. */
   html:root .record-row-grid .record-row-heading > .record-row-tools { display: grid; grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 32px; align-items: center; }
+  html:root .record-row-grid .record-row-heading > .record-row-tools:where(:not(.library-minimal *)) { grid-template-columns: repeat(4, 32px); grid-auto-flow: row; }
+  /* Five/six standard actions keep writing and bookmark above reference sections. */
+  html:root .record-row-grid .record-row-heading > .record-row-tools:not(.library-minimal *):has(> :is(:nth-child(5), :nth-child(6)):last-child) { grid-template-columns: repeat(3, 32px); }
+  html:root .record-row-grid .record-row-heading > .record-row-tools:not(.library-minimal *):has(> :is(:nth-child(5), :nth-child(6)):last-child) > * { order: 4; }
+  html:root .record-row-grid .record-row-heading > .record-row-tools:not(.library-minimal *):has(> :is(:nth-child(5), :nth-child(6)):last-child) > :nth-child(1) { order: 1; }
+  html:root .record-row-grid .record-row-heading > .record-row-tools:not(.library-minimal *):has(> :is(:nth-child(5), :nth-child(6)):last-child) > :nth-child(2) { order: 2; }
+  html:root .record-row-grid .record-row-heading > .record-row-tools:not(.library-minimal *):has(> :is(:nth-child(5), :nth-child(6)):last-child) > :last-child { order: 3; }
   /* Centre on the primary tile, not on expanded senses or invisible metadata tracks. */
   html:root .library-minimal .record-row-grid .record-row-heading { min-height: var(--reference-glyph-box-size); align-items: center; }
   html:root .library-minimal .record-row-grid .record-row-card .word-character > :is(.pinyin, .record-row-reading) { grid-row: 1 / 3; min-height: var(--reference-glyph-box-size); align-self: start; justify-content: center; }
