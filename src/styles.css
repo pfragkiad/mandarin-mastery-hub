@@ -7450,10 +7450,10 @@ html:root .practice-kind.practice-kind {
 html:root .catalog-detail-state > .detail-bookmark-action { width: 36px; height: 36px; border: 1px solid var(--border); }
 html:root .catalog-detail-state > .detail-bookmark-action > svg { width: 20px; height: 20px; }
 .detail-bookmark-action, .card-rail-bookmark, .tile-bookmark, .discovery-bookmark { position: relative; }
-.bookmark-count { position: absolute; top: -5px; right: -3px; color: var(--primary); background: var(--card); padding: 0 2px; border-radius: 3px; font-size: 10px; font-weight: 600; line-height: 12px; pointer-events: none; }
+.bookmark-count { position: absolute; top: 0; right: 0; transform: translate(46%, -46%); display: grid; place-items: center; min-width: 16px; height: 16px; box-sizing: border-box; color: var(--primary); background: color-mix(in oklab, var(--primary) 15%, var(--card)); border: 1px solid var(--primary); padding: 0 3px; border-radius: 999px; font-size: 10px; font-weight: 600; line-height: 1; pointer-events: none; }
 /* Small reference bookmarks have a padded header hit area: anchor to their icon,
    not the top of the card, while retaining the existing absolute button placement. */
-.small-card-bookmark > .bookmark-count { top: calc(var(--small-card-edge-gap) - 5px); right: 10px; }
+.small-card-bookmark > .bookmark-count { top: var(--small-card-edge-gap); right: 18px; }
 
 /* Kind label as a menu (record-kind-switch.tsx): the same squared tag, now a button with a
    small chevron, shown only when this written form has other entries to switch to. */

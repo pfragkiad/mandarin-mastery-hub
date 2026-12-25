@@ -126,7 +126,7 @@ export function useBookmarkTarget(recordId: string | undefined, bookmarked: bool
       setOpen(!open);
     },
     title: `${where} · choose collections · ${rangeHint}`,
-    label: `${hanzi ? `${bookmarkLabel(false, hanzi)}: ` : ''}choose collections${inAny ? ` (in ${held.map(collection => collection.name).join(', ')})` : ''}`,
+    label: `${hanzi ? `${bookmarkLabel(false, hanzi)}: ` : ''}choose collections${inAny ? ` (in ${held.map(collection => collection.name).join(', ')})` : ''}${held.length > 1 ? ` · Saved in ${held.length} collections` : ''}`,
     menuProps: { 'data-bookmark-id': recordId, 'aria-haspopup': 'menu' as const, 'aria-expanded': open, 'data-bookmark-menu': open ? 'open' : 'closed' },
     wrap: (button: ReactElement) => <Popover open={open} onOpenChange={setOpen}>
       <PopoverAnchor asChild>{button}</PopoverAnchor>
@@ -160,7 +160,7 @@ export function useBookmarkTarget(recordId: string | undefined, bookmarked: bool
  */
 /** Shared noninteractive overlay: exact collection memberships, visible only above one. */
 export function BookmarkCount({ count }: { count: number }) {
-  return count > 1 ? <span className="bookmark-count" aria-hidden="true">×{count}</span> : null;
+  return count > 1 ? <span className="bookmark-count" aria-hidden="true">{count}</span> : null;
 }
 
 export function TileBookmark({ hanzi, bookmarked, onBookmark, recordId }: { hanzi: string; bookmarked: boolean; onBookmark: () => void; /** Exact record ID: enables the collection menu. */ recordId?: string | undefined }) {
