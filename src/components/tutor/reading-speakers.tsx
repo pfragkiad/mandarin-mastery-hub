@@ -9,7 +9,7 @@ import { usePronunciationAvailability } from './use-pronunciation-availability';
 import { TileSpeaker } from './tile-speaker';
 import { SoundChartLink } from './sound-chart-link';
 import { ReadingsPopup } from './readings-popup';
-import { exactReadingLead, glyphLead } from '@/lib/vocabulary-meaning';
+import { exactReadingLead, glyphLead, glyphMeaningsPopup } from '@/lib/vocabulary-meaning';
 import type { ReactNode } from 'react';
 
 // One speaker per recorded reading of a glyph ("liào / liǎo" → liào 🔊 / liǎo 🔊).
@@ -109,7 +109,7 @@ export function CharacterMeaningsBadge({ glyph, reading, meaning, kind = 'Charac
   if (isMultiReading(primary)) return null;
   const speaker = (each: string) => <AudioControlGroup><GlyphReadingSpeaker spoken={glyph} reading={each} variant="tile" onError={onError}/>{soundFrom && <SoundChartLink reading={each} from={soundFrom} variant="tile"/>}</AudioControlGroup>;
   const lead = specificReading ? exactReadingLead(glyph, specificReading, meaning) : glyphLead(kind, glyph, reading, meaning);
-  return lead.more > 0 ? <ReadingsPopup currentMeaning={currentMeaning} meanings count={lead.more} glyph={glyph} items={[{ reading: primary, meaning: lead.full }]} speaker={speaker}/> : null;
+  return lead.more > 0 ? <ReadingsPopup currentMeaning={currentMeaning} meanings count={lead.more} glyph={glyph} {...glyphMeaningsPopup(kind, glyph, reading, meaning, specificReading)} speaker={speaker}/> : null;
 }
 
 /** "+N meanings" for one vocabulary word entry whose card leads with its first sense only.

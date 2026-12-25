@@ -5,7 +5,7 @@ import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover
 import { Sheet, SheetContent, SheetTitle } from '@/components/ui/sheet';
 import { DetailSheetResizeHandle, floatingFormScrollKeys, floatingFormWheel, useDetailSheetResize, usePopoverLeftPin } from './detail-sheet';
 import { ReadingMeanings } from './reading-meanings';
-import { loadReviewedTranslationSenses, type MatchedMeaning, type ReviewedTranslationFile } from '@/lib/reviewed-translation-senses';
+import { loadReviewedTranslationSenses, type MatchedMeaning, type ReviewedTranslationFile, type ReviewedTranslationReading } from '@/lib/reviewed-translation-senses';
 import { SectionPlaceholder } from './section-placeholder';
 import { MeaningText } from './meaning-text';
 import { scriptGroup } from '@/lib/character-variants';
@@ -20,9 +20,12 @@ export function readingsDragDelta(delta: number, start: number, size: number, vi
 /** Shared +N readings form. Exact rows and speakers are supplied by the caller; it owns
  * visibility and lazy editorial-partition loading. A bottom sheet replaces the anchored popup when its readable width
  * no longer fits, not based on device type. Neither presentation changes library history. */
-export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview, speaker, meanings = false, primary, currentReading, currentMeaning }: {
+export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview, speaker, meanings = false, primary, currentReading, currentMeaning, recordReviews }: {
   count: number; glyph: string;
   items: { reading: string; meaning: string }[];
+  /** Exact section-owned partitions, already source-bound by the shared meaning adapter.
+   * Never merge these with the character's same-glyph lexical review. */
+  recordReviews?: Record<string, ReviewedTranslationReading> | undefined;
   /** Exact designated primary reading; its row gets the shared green "Primary" mark. */
   primary?: string | undefined;
   /** Exact secondary reading of the card that opened this form, separate from primary. */
@@ -62,13 +65,13 @@ export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview,
   const [reviewed, setReviewed] = useState<ReviewedTranslationFile | null>(null);
   const [settled, setSettled] = useState(false);
   useEffect(() => {
-    if (!open || settled) return;
+    if (!open || settled || recordReviews) return;
     let active = true;
     // Do not paint heuristic/fallback rows and then replace them with reviewed senses.
     // The shared placeholder stays until loading and exact-text validation can proceed.
     void loadReviewedTranslationSenses().then(data => { if (active) { setReviewed(data); setSettled(true); } });
     return () => { active = false; };
-  }, [open, settled]);
+  }, [open, settled, recordReviews]);
   useEffect(() => {
     // 560px readable form + its normal 16px edges: use a sheet if it cannot fit.
     const update = () => setNarrow(window.innerWidth < 592);
@@ -85,9 +88,9 @@ export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview,
   // The overview is learner-facing too: remove classification-only index notes just like
   // card translations, without altering the original row retained in source metadata.
   const overviewText = overview ? displayMeaning(supplementaryReadingUsage(overview.meaning).main).trim() : '';
-  const content = !settled
+  const content = !settled && !recordReviews
     ? <SectionPlaceholder heading={null} label="Readings" shape="text" rows={Math.min(4, Math.max(2, count))}/>
-    : <><ReadingMeanings glyph={glyph} header={overviewText && overview ? <div className="reading-meaning readings-overview"><span className="readings-overview-label">Character overview ({overview.source ?? 'Unihan'})</span><span lang="en" className="reading-first-sense reading-single-sense readings-overview-text"><span className="translation-sense-number" aria-hidden="true"/><span className="translation-sense-text"><MeaningText text={overviewText} notes/></span></span></div> : undefined} ownForms={scriptGroup(glyph)} items={items} sourceItems={sourceItems} speaker={speaker} translationPopup expandSingle={meanings} reviewed={reviewed?.entries[glyph]} primary={primary} currentReading={currentReading} currentMeaning={currentMeaning}/></>;
+    : <><ReadingMeanings glyph={glyph} header={overviewText && overview ? <div className="reading-meaning readings-overview"><span className="readings-overview-label">Character overview ({overview.source ?? 'Unihan'})</span><span lang="en" className="reading-first-sense reading-single-sense readings-overview-text"><span className="translation-sense-number" aria-hidden="true"/><span className="translation-sense-text"><MeaningText text={overviewText} notes/></span></span></div> : undefined} ownForms={scriptGroup(glyph)} items={items} sourceItems={sourceItems} speaker={speaker} translationPopup expandSingle={meanings} reviewed={recordReviews ?? reviewed?.entries[glyph]} primary={primary} currentReading={currentReading} currentMeaning={currentMeaning}/></>;
   if (narrow) return <Sheet open={open} onOpenChange={setOpen}>
     {/* A real Button keeps the same shared pill styling in both presentations. */}
     <Button variant="outline" size="sm" className="more-readings-badge" aria-label={`${title} of ${glyph}: ${label}`} onClick={event => { event.stopPropagation(); setOpen(true); }}>{label}</Button>

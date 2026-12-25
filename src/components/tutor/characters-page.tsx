@@ -23,7 +23,7 @@ import { ComponentFormReference } from './component-form-reference';
 import { Fragment, memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { useSideFit } from './use-side-fit';
 import { useSenseTrim } from './use-sense-trim';
-import { characterMeaning, exactReadingLead, glyphLead, uniqueFormSenses } from '@/lib/vocabulary-meaning';
+import { exactReadingLead, glyphLead, glyphMeaning, uniqueFormSenses } from '@/lib/vocabulary-meaning';
 import { expandSecondaryReadings, secondaryMeaningMatch, SECONDARY_RESULTS_KEY } from '@/lib/secondary-reading-results';
 import { useCardTopRowFit } from './use-card-top-row-fit';
 import { useCardFooterFit } from './use-card-footer-fit';
@@ -340,9 +340,10 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource, gues
   // row of readings above one joined translation. Radical cards pair the lines without links.
   const pairedReadings = !selectedReading && perReading && spoken && reading && !(!fallback && info.componentName) ? pairedReadingRows(entry.hanzi, entry.pinyin, entry.meaning, kind !== 'Radicals') : null;
   const pointedMeaning = !selectedReading && (kind === 'Characters' || kind === 'Components') && !fallback ? meaningPointers(entry.hanzi, entry.meaning) : null;
-  // A Characters heading shows the character's own primary meaning in the readings form's
-  // order (surnames and variant notes last); related-character pointers keep their own presentation.
-  const shownMeaning = kind === 'Characters' && !fallback && !pointedMeaning ? characterMeaning(entry.hanzi, entry.pinyin, info.meaning) : info.meaning;
+  // Exact lexical records use the same sense order as their cards, including dual forms
+  // presented as Components. Pure form descriptions and related-character pointers stay intact.
+  const ownMeaningEligible = !info.component || Boolean(info.characterPinyin);
+  const shownMeaning = kind !== 'Strokes' && ownMeaningEligible && !fallback && !pointedMeaning ? glyphMeaning(kind, entry.hanzi, entry.pinyin, info.meaning) : info.meaning;
   // The detail heading leads with the record's primary sense, exactly like its own card
   // (vocabulary-meaning.ts glyphLead), and the further senses sit behind the same "+N meanings"
   // pill at the end of the translation. Composed texts (a radical form's component-form note, a
@@ -356,9 +357,9 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource, gues
       : kind === 'Components' && fallback?.meaning
         ? (/component form of/i.test(info.meaning) ? info.meaning : `${fallback.meaning}; ${info.meaning}`)
         : kind === 'Components'
-          ? stripKangxiLabel(info.meaning)
+          ? stripKangxiLabel(shownMeaning)
           : shownMeaning;
-  const detailLeadSource = kind !== 'Strokes' && !info.component && !fallback && !pairedReadings && !pointedMeaning
+  const detailLeadSource = kind !== 'Strokes' && ownMeaningEligible && !fallback && !pairedReadings && !pointedMeaning
     ? glyphLead(kind, entry.hanzi, entry.pinyin, info.meaning)
     : null;
   const detailLead = detailLeadSource && detailLeadSource.more > 0 && detailLeadSource.full === detailMeaning ? detailLeadSource : null;
@@ -554,10 +555,10 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
   // Characters use the authored primary meaning of their primary reading (vocabulary-meaning.ts).
   // Cards show that first sense of the record's own translation; "+N meanings" follows it.
   // Radicals and Components read their own text, never the same-glyph character's (glyphLead).
-  const leadOnly = kind !== 'Strokes' && !info.component && !fallback;
+  const leadOnly = kind !== 'Strokes' && (!info.component || Boolean(info.characterPinyin)) && !fallback;
   // Grid cards and List rows both lead with the authored first meaning; List's fold-out lists the rest.
   const ownMeaning = glyphLead(kind, entry.hanzi, entry.pinyin, entry.meaning);
-  const splitMeaning = !info.component && !fallback ? ownMeaning.lead : info.meaning;
+  const splitMeaning = leadOnly ? ownMeaning.lead : info.meaning;
   const tileMeaning = matchedMeaning ? matchedMeaning.text : matchedLead ? matchedLead.lead : kind === 'Components' && fallback?.meaning ? (/component form of/i.test(info.meaning) ? info.meaning : `${fallback.meaning}; ${info.meaning}`) : kind === 'Radicals' || kind === 'Components' ? stripKangxiLabel(splitMeaning) : splitMeaning;
   const componentRadical = kind === 'Components' ? radicalIdentity(entry.hanzi).radicals : info.characterRadical ? [info.characterRadical] : [];
   const hasPinyin = Boolean(info.reading || fallback?.pinyin);

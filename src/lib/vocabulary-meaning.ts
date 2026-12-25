@@ -2,9 +2,11 @@ import { cardMeaning, recordedOverviewMeaning, referenceOnlyOverviewMeaning } fr
 import { catalog, definitionSupplement, primaryReadings, readingMeaning } from './catalog-store';
 import { vocabularyKind, type Word } from './mandarin';
 import { TRANSLATION_SEPARATOR } from './data-contract';
-import { isCantoneseUsage, leadingSense, orderedSenseText } from './translation-senses';
+import { groupedTranslationSenses, isCantoneseUsage, leadingSense, orderedSenseText } from './translation-senses';
 import { matchingReviewedSenseLead } from './reviewed-translation-senses';
 import { scriptGroup } from './character-variants';
+import { ownGlyphMeaningReview } from './glyph-meaning-review';
+import type { ReviewedTranslationReading } from './reviewed-translation-senses';
 
 /**
  * Character translations. Owner rule (2026-12-14): a Characters record never inherits a
@@ -48,6 +50,15 @@ function reviewedReadingLead(glyph: string, reading: string): { lead: string; mo
   return senses?.[0] ? { lead: senses[0], more: senses.length - 1 } : null;
 }
 
+/** Match only the exact validated reading after applying the same display cleanup to both
+ * texts. Keep its original English for popup validation: removing CL/index notes or moving
+ * surnames on a card must not discard an already authored semantic partition. */
+function reviewedMeaningSource(kind: string, glyph: string, reading: string, full: string): string | null {
+  const recorded = readingMeaning(glyph, reading);
+  if (recorded === undefined || !reviewedReadingLead(glyph, reading)) return null;
+  return full === orderedSenseText(recorded) || full === orderedSenseText(cardMeaning(glyph, reading, recorded, kind)) ? recorded : null;
+}
+
 /**
  * What a Characters record leads with on every grid, small, hint and search card, and on its
  * detail heading: the authored primary sense of its primary reading, plus the number of further
@@ -83,13 +94,32 @@ export function glyphMeaning(kind: string, glyph: string, pinyin: string, meanin
 export function glyphLead(kind: string, glyph: string, pinyin: string, meaning: string): { lead: string; more: number; full: string } {
   if (/^Characters?$/.test(kind)) return characterLead(glyph, pinyin, meaning);
   const full = glyphMeaning(kind, glyph, pinyin, meaning);
+  const ownReview = ownGlyphMeaningReview(kind, glyph, pinyin, full);
+  if (ownReview) {
+    const senses = groupedTranslationSenses([ownReview.originalText], ownReview, ownReview.pinyin);
+    return { lead: senses[0]!.glosses.map(gloss => gloss.text).join('; '), more: senses.length - 1, full };
+  }
   const primary = primaryReadings(glyph, pinyin).pinyin;
-  const recorded = readingMeaning(glyph, primary);
   // Components/radicals also lead with the primary meaning of their primary reading, but
-  // only when their displayed own/fallback text exactly matches that validated reading.
+  // only when their own text exactly matches the same display of that validated reading.
   // A distinct record such as radical 几 ("small table") can never inherit 几's lexical senses.
-  const reviewed = recorded !== undefined && full === orderedSenseText(recorded) ? reviewedReadingLead(glyph, primary) : null;
+  const reviewed = reviewedMeaningSource(kind, glyph, primary, full) !== null ? reviewedReadingLead(glyph, primary) : null;
   return { ...(reviewed ?? leadingSense(full)), full };
+}
+
+/** Source rows for the shared All meanings form. Use the same eligibility as glyphLead,
+ * retaining original English for the lazy review's exact-text guard. A section's own review
+ * travels explicitly and cannot fall through to a character's same-glyph partition. */
+export function glyphMeaningsPopup(kind: string, glyph: string, pinyin: string, meaning: string, specificReading?: string): {
+  items: { reading: string; meaning: string }[];
+  recordReviews?: Record<string, ReviewedTranslationReading>;
+} {
+  const full = specificReading ? exactReadingLead(glyph, specificReading, meaning).full : glyphMeaning(kind, glyph, pinyin, meaning);
+  const ownReview = !specificReading ? ownGlyphMeaningReview(kind, glyph, pinyin, full) : null;
+  if (ownReview) return { items: [{ reading: ownReview.pinyin, meaning: ownReview.originalText }], recordReviews: { [ownReview.pinyin]: ownReview } };
+  const reading = specificReading ?? primaryReadings(glyph, pinyin).pinyin;
+  const original = reviewedMeaningSource(kind, glyph, reading, full);
+  return { items: [{ reading, meaning: original ?? full }] };
 }
 
 /** Split at separators outside brackets, trimming parts and dropping empty ones. */

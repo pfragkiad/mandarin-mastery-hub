@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "description": "Presentation-only sense partitions for exact section records. These do not supply lexical meanings or readings to other records.",
+  "records": {
+    "Radicals:車": {
+      "recordedRow": ["車", "chē", "cart, vehicle; carry in a cart; Kangxi radical 159", "7 strokes · Radical #159", "Common"],
+      "rationale": "Keep the noun glosses cart/vehicle together as primary; the verb carry in a cart is a separate secondary sense. The radical index remains metadata. No character or component dictionary senses are inherited.",
+      "reading": {
+        "pinyin": "chē",
+        "originalText": "cart, vehicle; carry in a cart; Kangxi radical 159",
+        "region": null,
+        "sourceUnits": [
+          { "text": "cart, vehicle", "start": 0, "end": 13 },
+          { "text": "carry in a cart", "start": 15, "end": 30 },
+          { "text": "Kangxi radical 159", "start": 32, "end": 50 }
+        ],
+        "senses": [
+          { "kind": "meaning", "labels": [], "glosses": ["cart, vehicle"], "sourceUnits": [0], "notes": [] },
+          { "kind": "meaning", "labels": [], "glosses": ["carry in a cart"], "sourceUnits": [1], "notes": [] }
+        ],
+        "measure_words": [],
+        "pronunciationNotes": [],
+        "catalogueNotes": [{ "text": "Kangxi radical 159", "sourceUnit": 2 }],
+        "confidence": "high",
+        "review": false
+      }
+    }
+  }
+}

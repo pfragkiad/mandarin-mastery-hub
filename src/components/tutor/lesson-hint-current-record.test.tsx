@@ -93,6 +93,17 @@ function expectClickKeepsForm(row: HTMLElement, hanzi: string) {
 
 afterEach(() => { cleanup(); detailTrail.clear(); route.pathname = '/lessons'; route.search = {}; loading.vocabularyReady = true; loading.catalogVersion = 1; loading.ensureVocabulary.mockClear(); });
 
+it('keeps 車’s compact lexical and radical meanings separate in the actual hint form', () => {
+  const card = openPopupFor('車', '車');
+  expect(Array.from(card.querySelectorAll('.lesson-hint-primary-meaning')).map(node => node.textContent))
+    .toEqual(['car; vehicle', 'cart, vehicle']);
+  expect(Array.from(card.querySelectorAll('.lesson-hint-meaning-counts button')).map(node => node.getAttribute('aria-label')))
+    .toEqual(['All meanings of 車: +3 meanings', 'All meanings of 車: +1 meaning']);
+  expect(rowByLabel(card, 'As a character')).toBeDefined();
+  expect(rowByLabel(card, 'As a component')).toBeDefined();
+  expect(rowByLabel(card, 'As a radical')).toBeDefined();
+});
+
 describe('quick-card loading', () => {
   it('waits for full vocabulary before exposing any record destinations', () => {
     loading.vocabularyReady = false;

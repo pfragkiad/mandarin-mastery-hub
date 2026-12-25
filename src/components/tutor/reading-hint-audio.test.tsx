@@ -12,7 +12,7 @@ vi.mock('@/lib/catalog-store', () => ({
   primaryReadings: () => ({ pinyin: 'zhān', added: 1 }),
   readingPopupData: () => ({ items: [{ reading: 'zhān', meaning: 'divine' }, { reading: 'zhàn', meaning: 'occupy' }], sourceItems: [] }),
 }));
-vi.mock('@/lib/vocabulary-meaning', () => ({ glyphLead: () => ({ more: 1, full: 'divine; observe' }) }));
+vi.mock('@/lib/vocabulary-meaning', () => ({ glyphLead: () => ({ more: 1, full: 'divine; observe' }), glyphMeaningsPopup: () => ({ items: [{ reading: 'zhān', meaning: 'divine; observe' }] }) }));
 afterEach(() => { cleanup(); prefs.soundChartLinks = true; });
 
 it.each(['readings', 'meanings'])('adds each exact sound link inside the existing bordered %s capsule without a caller-supplied origin', kind => {

@@ -5,7 +5,10 @@ import { readCatalog } from '@/test/catalog-fixture';
 import { hydrateCharacterVariants } from '@/lib/character-variants';
 import { displayMeaning, referenceOnlyOverviewMeaning, variantOnlyReadingMeaning } from '@/lib/glyph-presentation';
 import { libraryEntries, radicalVariantFallback } from '@/lib/character-library';
-import { exactReadingLead, glyphLead, glyphMeaning } from '@/lib/vocabulary-meaning';
+import { exactReadingLead, glyphLead, glyphMeaning, glyphMeaningsPopup } from '@/lib/vocabulary-meaning';
+import { groupedTranslationSenses } from '@/lib/translation-senses';
+import { matchingReviewedTranslation, type ReviewedTranslationFile } from '@/lib/reviewed-translation-senses';
+import { ownGlyphMeaningReview } from '@/lib/glyph-meaning-review';
 
 // Owner rule (2026-12-14): radicals and components show their own translation; the same-glyph
 // character's dictionary meaning is used only when the record has no translation at all.
@@ -45,6 +48,79 @@ describe('radicals and components keep their own translation', () => {
     expect(glyphLead('Components', '一', one.pinyin, one.meaning)).toEqual({
       lead: 'one', more: 2, full: 'one; a, an; alone',
     });
+  });
+
+  it.each(['車', '车'])('retains the authored lexical partition for character and component %s after display cleanup', glyph => {
+    const reviews = JSON.parse(readFileSync('public/data/translation-senses.json', 'utf8')) as ReviewedTranslationFile;
+    for (const kind of ['Characters', 'Components'] as const) {
+      const record = entry(kind, glyph);
+      const before = JSON.stringify(record);
+      const lead = glyphLead(kind, glyph, record.pinyin, record.meaning);
+      expect(lead.lead).toBe('car; vehicle');
+      expect(lead.more).toBe(3);
+      const popup = glyphMeaningsPopup(kind, glyph, record.pinyin, record.meaning);
+      const item = popup.items[0]!;
+      const review = matchingReviewedTranslation(reviews.entries[glyph]?.[item.reading], item.reading, [item.meaning]);
+      expect(review).not.toBeNull();
+      expect(groupedTranslationSenses([item.meaning], review!, item.reading).map(sense => sense.glosses.map(gloss => gloss.text).join('; ')))
+        .toEqual(['car; vehicle', 'machine', 'to shape with a lathe', 'surname Che']);
+      expect(popup.recordReviews).toBeUndefined();
+      expect(JSON.stringify(record)).toBe(before);
+    }
+  });
+
+  it('partitions only radical 車’s own noun/verb senses, retaining its exact source and reading', () => {
+    const record = entry('Radicals', '車');
+    expect(glyphLead('Radicals', '車', record.pinyin, record.meaning)).toEqual({
+      lead: 'cart, vehicle', more: 1, full: 'cart, vehicle; carry in a cart',
+    });
+    const popup = glyphMeaningsPopup('Radicals', '車', record.pinyin, record.meaning);
+    const item = popup.items[0]!;
+    const review = matchingReviewedTranslation(popup.recordReviews?.[item.reading], item.reading, [item.meaning]);
+    expect(item.reading).toBe('chē');
+    expect(item.meaning).toBe('cart, vehicle; carry in a cart; Kangxi radical 159');
+    expect(review).not.toBeNull();
+    expect(groupedTranslationSenses([item.meaning], review!, item.reading).map(sense => sense.glosses.map(gloss => gloss.text).join('; ')))
+      .toEqual(['cart, vehicle', 'carry in a cart']);
+    expect(item.meaning).not.toMatch(/machine|lathe|surname/);
+    expect(ownGlyphMeaningReview('Components', '車', record.pinyin, record.meaning)).toBeNull();
+    expect(ownGlyphMeaningReview('Radicals', '车', record.pinyin, record.meaning)).toBeNull();
+  });
+
+  it('rejects stale section-owned partitions after any source tuple, reading or text edit', () => {
+    const record = entry('Radicals', '車');
+    const row = catalog.radicals.find(item => item[0] === '車')!;
+    expect(ownGlyphMeaningReview('Radicals', '車', record.pinyin, record.meaning)).not.toBeNull();
+    for (const index of [1, 2, 3, 4]) {
+      const original = row[index]!;
+      try {
+        row[index] = `${original} changed`;
+        expect(ownGlyphMeaningReview('Radicals', '車', record.pinyin, record.meaning)).toBeNull();
+      } finally { row[index] = original; }
+    }
+    expect(ownGlyphMeaningReview('Radicals', '車', 'jū', record.meaning)).toBeNull();
+    expect(ownGlyphMeaningReview('Radicals', '車', record.pinyin, `${record.meaning}; changed`)).toBeNull();
+  });
+
+  it('does not use a lexical partition for distinct component or radical text', () => {
+    const reading = entry('Components', '車').pinyin;
+    expect(glyphLead('Components', '車', reading, 'component-specific description').lead).toBe('component-specific description');
+    expect(glyphMeaningsPopup('Components', '車', reading, 'component-specific description').items[0]?.meaning).toBe('component-specific description');
+    const smallTable = entry('Radicals', '几');
+    expect(glyphMeaningsPopup('Radicals', '几', smallTable.pinyin, smallTable.meaning).items[0]?.meaning).toBe('small table');
+  });
+
+  it('keeps the existing secondary jū reading attached to its own authored senses', () => {
+    const record = entry('Characters', '車');
+    const lead = exactReadingLead('車', 'jū', record.meaning);
+    expect(lead.lead).toBe('rook (in Chinese chess); rook (in chess)');
+    expect(lead.more).toBe(1);
+    const popup = glyphMeaningsPopup('Characters', '車', record.pinyin, record.meaning, 'jū');
+    const item = popup.items[0]!;
+    const reviews = JSON.parse(readFileSync('public/data/translation-senses.json', 'utf8')) as ReviewedTranslationFile;
+    expect(item.reading).toBe('jū');
+    expect(matchingReviewedTranslation(reviews.entries['車']?.['jū'], item.reading, [item.meaning])).not.toBeNull();
+    expect(item.meaning).not.toContain('car; vehicle');
   });
 
   it('丨 uses its recorded Unihan translation, not radical or stroke descriptions, in every shared card kind', () => {
