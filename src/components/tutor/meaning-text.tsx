@@ -1,7 +1,7 @@
 import { vocabularyData } from '@/lib/data-contract';
 import { parsePinyin, toneMark } from '@/lib/pinyin-guide';
 import { MeaningReading } from './meaning-reading';
-import { createContext, Fragment, useContext } from 'react';
+import { createContext, Fragment, useContext, type ReactNode } from 'react';
 import { isCantoneseUsage, pronunciationNote } from '@/lib/translation-senses';
 import { meaningSegments } from '@/lib/meaning-presentation';
 
@@ -154,21 +154,33 @@ export function unattestedMeaningNote(text: string): string | null {
  * bracket pair. Without it (cards, details, hints) prose stays italic as recorded.
  * Either way the label/prose decision is the same shared policy; only the ink differs.
  */
-export function MeaningText({ text, hideHanzi = false, sentence = false, qualifierPills = true, stackExamples = false, notes = stackExamples }: { text: string; hideHanzi?: boolean; sentence?: boolean; qualifierPills?: boolean | 'senses'; /** Grey upright explanations, as in reading forms, meaning forms and List rows. */ notes?: boolean; /** Readings forms retain stacked dictionary examples and grey explanatory notes. */ stackExamples?: boolean }) {
+/** Keeps `tail` (a "+N meanings" pill) on the line of the translation's last word: the last
+ *  word and the pill share one unbreakable span, so the pill can never start a line alone.
+ *  Only the final word is bound, so a long translation still wraps normally before it. */
+function withTail(content: ReactNode[], tail: ReactNode): ReactNode[] {
+  const last = content[content.length - 1];
+  if (typeof last !== 'string') return [...content.slice(0, -1), <span key="tail" className="meaning-tail">{last}{tail}</span>];
+  const cut = last.search(/\S+\s*$/u);
+  return [...content.slice(0, -1), last.slice(0, Math.max(0, cut)), <span key="tail" className="meaning-tail">{last.slice(Math.max(0, cut)).trimEnd()}{tail}</span>];
+}
+
+export function MeaningText({ text, hideHanzi = false, sentence = false, qualifierPills = true, stackExamples = false, notes = stackExamples, tail }: { /** Shown directly after the text and kept on its last line (see withTail). */ tail?: ReactNode; text: string; hideHanzi?: boolean; sentence?: boolean; qualifierPills?: boolean | 'senses'; /** Grey upright explanations, as in reading forms, meaning forms and List rows. */ notes?: boolean; /** Readings forms retain stacked dictionary examples and grey explanatory notes. */ stackExamples?: boolean }) {
   const hidden = useMeaningHanziHidden() || hideHanzi;
   const safeText = hidden ? maskMeaningHanzi(text) : text;
   const displayed = sentence ? safeText : trimTranslationPeriod(safeText);
   const unattested = sentence ? null : unattestedMeaningNote(safeText);
-  if (unattested !== null) return <span className="meaning-unattested">{unattested}</span>;
+  if (unattested !== null) return <><span className="meaning-unattested">{unattested}</span>{tail}</>;
   // Recognise the complete reference before label/prose segmentation splits its pinyin
   // parentheses away from the Hanzi and quoted translation (e.g. 子 → 椅子).
   const completeExample = stackExamples && !sentence ? stackedDictionaryExamples(displayed) : null;
-  if (completeExample) return <DictionaryExamples value={completeExample}/>;
+  if (completeExample) return <><DictionaryExamples value={completeExample}/>{tail}</>;
   const parts = meaningSegments(displayed, sentence);
+  if (!parts.length) return <>{tail}</>;
   return <>{parts.map((segment, index) => {
     const part = segment.text;
     const stacked = stackExamples ? stackedDictionaryExamples(part) : null;
-    if (stacked) return <DictionaryExamples key={index} value={stacked}/>;
+    const final = tail != null && tail !== false && index === parts.length - 1;
+    if (stacked) return <Fragment key={index}><DictionaryExamples value={stacked}/>{final ? tail : null}</Fragment>;
     // Recorded pronunciation notes keep their separate audio-capable presentation.
     // Categories inside an explanatory outer bracket never escape that context.
     const pronunciation = !sentence && qualifierPills && segment.reason !== 'unbalanced parentheses' ? pronunciationNote(part) : null;
@@ -182,9 +194,12 @@ export function MeaningText({ text, hideHanzi = false, sentence = false, qualifi
     // Translation-internal parentheses are ordinary translation text and stay untouched.
     const proseNotes = notes || stackExamples;
     const note = proseNotes && !sentence && qualifier === null && /^[（(].*[）)]$/su.test(part.trim()) ? part.trim().slice(1, -1) : null;
-    const content = meaningReadings(note ?? label, parts.slice(0, index).map(part => part.text).join('')).map((piece, i) => piece.reading
+    const pieces: ReactNode[] = meaningReadings(note ?? label, parts.slice(0, index).map(part => part.text).join('')).map((piece, i) => piece.reading
       ? <MeaningReading key={i} reading={piece.reading} glyph={piece.glyph ?? ''} bare={proseNotes || qualifier !== null}/>
       : piece.text);
+    // A qualifier pill is already unbreakable: the tail joins it from outside the pill.
+    const content = final && qualifier === null ? withTail(pieces, tail) : pieces;
+    if (qualifier !== null && final) return <span key={index} className="meaning-tail"><span className={`word-hsk-id phrase-style-pill translation-qualifier${regional ? ' translation-region' : ''}${cantonese ? ' translation-cantonese' : ''}`}>{content}</span>{tail}</span>;
     if (qualifier !== null) return <span key={index} className={`word-hsk-id phrase-style-pill translation-qualifier${regional ? ' translation-region' : ''}${cantonese ? ' translation-cantonese' : ''}`}>{content}</span>;
     if (note !== null) return <span key={index} className="meaning-parenthetical">{content}</span>;
     // An unbracketed explanation ("structural particle marking an adverbial") is the same

@@ -8629,3 +8629,8 @@ html:root .catalog-pagination.is-short-result .catalog-pagination-mobile-action 
    move to the next line together (owner 2026-12-25). The group takes its row's own spacing. */
 .identity-pill-group { display: inline-flex; flex-wrap: nowrap; align-items: center; gap: inherit; flex: none; min-width: max-content; }
 .identity-pill-group:empty { display: none; }
+
+/* A translation's last word and its "+N meanings" pill are one unbreakable unit (MeaningText
+   `tail`): the pill never starts a line alone. The pill keeps its own upright style. */
+.meaning-tail { white-space: nowrap; }
+.meaning-tail > .more-readings-badge { font-style: normal; }

@@ -240,8 +240,8 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
           {!readingsInMeaning && <span className="catalog-detail-pinyin-row">
             <span className="catalog-detail-reading">{pinyinContent ?? <><span className="pinyin">{pinyin || pinyinFallback}</span>{audio}{chartLink}</>}</span>
           </span>}
-          {!meaningContent && <h2><MeaningText text={meaning || meaningFallback} qualifierPills="senses"/>{meaningExtra}</h2>}
-          {(meaningContent || readingsInMeaning) && (meaningContent ?? <h2><MeaningText text={meaning || meaningFallback} qualifierPills="senses"/>{meaningExtra}</h2>)}
+          {!meaningContent && <h2><MeaningText text={meaning || meaningFallback} qualifierPills="senses" tail={meaningExtra}/></h2>}
+          {(meaningContent || readingsInMeaning) && (meaningContent ?? <h2><MeaningText text={meaning || meaningFallback} qualifierPills="senses" tail={meaningExtra}/></h2>)}
         </div>
       </DetailExampleReference>
     </div>
@@ -266,9 +266,8 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
             </div>}
             {!infoBelow && stateCorner}
           </div>}
-          {/* U+2060 (word joiner) forbids a line break before the meanings pill: the pill
-              always stays on the line of the translation's last word. */}
-          {meaningContent ?? <h2><MeaningText text={meaning || meaningFallback} qualifierPills="senses"/>{meaningExtra ? <>{'\u2060'}{meaningExtra}</> : null}</h2>}
+          {/* The meanings pill is MeaningText's tail: bound to the translation's last word. */}
+          {meaningContent ?? <h2><MeaningText text={meaning || meaningFallback} qualifierPills="senses" tail={meaningExtra}/></h2>}
           {/* Facts follow the translation block at every width; they wrap in place,
               never relocate independently to the tile’s left edge. */}
           {summary}

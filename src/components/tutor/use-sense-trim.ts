@@ -1,6 +1,6 @@
 import { useLayoutEffect, useMemo, useState, type RefObject } from 'react';
 import { flushSync } from 'react-dom';
-import { lineCount } from './use-side-fit';
+import { lineCount, sideFitSession } from './use-side-fit';
 import { splitTopLevel } from '@/lib/vocabulary-meaning';
 
 /**
@@ -41,7 +41,19 @@ export function useSenseTrim(ref: RefObject<HTMLElement | null>, text: string, m
       const next = body.getBoundingClientRect().width;
       if (Math.abs(next - width) < 0.5) return;
       width = next;
+      // One fixed order for a resize, so the same width always ends the same way: judge every
+      // sense in the side layout first (as on first render), trim there, then let the row
+      // decide side or stacked with the text that remains. Left to observer timing, a card
+      // that was stacked kept every sense and stayed stacked, while one arriving from a
+      // narrower width trimmed and sat side by side.
+      const session = sideFitSession(body);
+      session?.unstack();
       flushSync(() => setShown(senses.length));
+      // Already showing every sense means no render happened, so measure here; the render this
+      // starts continues trimming through the layout effect above.
+      const meaning = meaningOf(body);
+      if (meaning && overLimit(meaning, maxLines)) flushSync(() => setShown(count => Math.max(1, count - 1)));
+      session?.refit();
     });
     const meaningObserver = new ResizeObserver(() => {
       const meaning = meaningOf(body);

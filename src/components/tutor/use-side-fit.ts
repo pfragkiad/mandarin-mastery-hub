@@ -248,6 +248,22 @@ function gridOf(el: HTMLElement): Element {
   return el.closest('.overview-discovery-row') ?? el.closest('.expandable-character-grid') ?? el.closest('.kangxi-identity-rows') ?? el.closest('.lesson-hint-records') ?? el.closest('.word-card')?.parentElement ?? el;
 }
 
+/**
+ * Lets a text-changing fitter (use-sense-trim) measure a row-synced card in its side layout
+ * and then have the row laid out again. Returns null for cards this module does not row-sync.
+ * Why: the stack decision and the sense trim each react to the same resize; without one fixed
+ * order the card ended stacked with every sense, or side by side with fewer, depending on
+ * whether the window had just been narrowed or widened.
+ */
+export function sideFitSession(el: HTMLElement): { unstack: () => void; refit: () => void } | null {
+  const card = Array.from(rowCards).find(c => c.el === el);
+  if (!card || card.fit) return null;
+  return {
+    unstack: () => { delete el.dataset['stacked']; resetTextFonts(el); },
+    refit: () => { card.dirty = true; scheduleRow(card); },
+  };
+}
+
 function scheduleRow(card: FitCard) {
   pendingGrids.add(gridOf(card.el));
   if (flushQueued) return;

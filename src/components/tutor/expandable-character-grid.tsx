@@ -180,7 +180,13 @@ function CharacterGrid({ cards, initialCount, totalCount = cards.length, default
         // including Show fewer, without making those controls part of its scroll.
         const bodyRect = body.getBoundingClientRect();
         const before = rect.top - bodyRect.top + body.scrollTop;
-        const after = body.scrollHeight - before - element.offsetHeight;
+        // Space the content really takes after the grid, from the last content element's
+        // bottom. The scroll height cannot be used: when the card is taller than its content
+        // it also counts the empty space, which made the limit depend on the grid's current
+        // height and drift with every resize.
+        const last = body.lastElementChild;
+        const contentBottom = last ? last.getBoundingClientRect().bottom + (parseFloat(getComputedStyle(body).paddingBottom) || 0) : rect.bottom;
+        const after = Math.max(0, contentBottom - rect.bottom);
         // A full-screen card has no max-height: its own height is the limit. Without this
         // the calculation gave no answer there and the list kept whatever limit it had at
         // the previous width.

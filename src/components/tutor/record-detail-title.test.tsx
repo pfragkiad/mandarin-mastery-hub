@@ -107,7 +107,7 @@ describe('Record detail heading', () => {
   it('puts the meanings pill at the end of the translation, on the same line', () => {
     const { container } = render(<RecordDetailTitle hanzi="要" pinyin="yào" meaning="to want" meaningExtra={<button type="button" className="more-readings-badge">+8 meanings</button>}/>);
     const h2 = head(container).querySelector('h2') as HTMLElement;
-    expect(h2.textContent).toBe('to want\u2060+8 meanings');
+    expect(h2.textContent).toBe('to want+8 meanings');
     expect(h2.querySelector('.more-readings-badge')).not.toBeNull();
   });
 
