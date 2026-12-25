@@ -8468,6 +8468,9 @@ html:root .library-control-sheet { scrollbar-gutter: auto; }
 .library-control-sheet > .close-x { right: 20px; }
 .library-control-popover .filter-field-row { display: flex; width: 100%; min-width: 0; }
 .library-control-popover .filter-field-row > * { flex: 1 1 auto; min-width: 0; }
+/* Range summaries follow Collection's left-to-right layout in both panel shells. */
+.library-control-sheet .game-range-trigger.filter-select { justify-content: space-between; padding-inline: 12px; text-align: left; }
+.library-control-sheet .game-range-trigger > svg { flex-shrink: 0; width: 18px; height: 18px; }
 .library-view-actions { justify-content: space-between; }
 /* View has one consistent section rhythm; headings stay closer to their controls. */
 .library-view-panel .library-study-section { gap: calc(var(--library-panel-gap) / 2); }
