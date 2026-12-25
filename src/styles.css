@@ -2392,6 +2392,10 @@ html:root .library-minimal .word-card :is(.radical-tag, .word-hsk-id:has(.radica
    Grid body and vertical actions now share row 1; List retains its action heading. */
 html:root .library-minimal .word-card .usage-strokes,
 html:root .library-minimal .word-card > .word-card-top { display: none; }
+/* With the header gone there are only two tracks. Leaving the old auto/1fr/auto
+   tracks makes the footer stretch in row 2, misaligning Open with Trace/Recall;
+   the shared fitter then mistakes that vertical slack for wrapped buttons. */
+html:root .library-minimal .word-card.has-side-rail:not(.record-row-card) { grid-template-rows: 1fr auto; }
 html:root .library-minimal .word-card.has-side-rail:not(.record-row-card) > .word-open { grid-row: 1; }
 html:root .library-minimal .word-card.has-side-rail:not(.record-row-card) > .card-side-rail { grid-row: 1; }
 html:root .library-minimal .word-card.has-side-rail:not(.record-row-card) > .word-card-bottom { grid-row: 2; }

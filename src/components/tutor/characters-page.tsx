@@ -974,7 +974,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   const gridRef = useRef<HTMLDivElement>(null);
   // The returned callback goes on the grid's ref, so the column rule follows the mounted grid.
   // Blur preserves every reserved box; only content/font/layout changes need fitting.
-  const gridFit = useFooterFitColumns(gridRef, [preferences.font, kind, catalogReady, rowList]);
+  const gridFit = useFooterFitColumns(gridRef, [preferences.font, preferences.gridMinimal, kind, catalogReady, rowList]);
   // Hide modes use the shared peek cycle (pinyin first in modes 2 and 4);
   // reset on tab/page/filter change.
   const peek = useCardPeek(preferences.cardReveal, `${kind}|${paged.current}|${filtered.length}|${savedOnly}|${JSON.stringify(appliedFilters)}|${sort}|${seed}|${rankSource}`, preferences.rememberCardReveals);

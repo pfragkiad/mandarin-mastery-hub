@@ -237,7 +237,7 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
       && (kind !== 'word' || wordFrequencyStore.loaded || frequencyError)));
   // The returned callback goes on the grid's ref, so the column rule follows the mounted grid.
   // Hide modes preserve card geometry, so they must not restart column fitting.
-  const gridFit = useFooterFitColumns(gridRef, [preferences.font, kind, resultsReady, filtered.length > 0, rowList]);
+  const gridFit = useFooterFitColumns(gridRef, [preferences.font, preferences.gridMinimal, kind, resultsReady, filtered.length > 0, rowList]);
   const lastPageRef = useRef<number | null>(null);
   useEffect(() => {
     const previous = lastPageRef.current;
