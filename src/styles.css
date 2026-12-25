@@ -7449,8 +7449,11 @@ html:root .practice-kind.practice-kind {
 /* The detail bookmark wears the same thin border as the audio capsule and the card-side buttons. */
 html:root .catalog-detail-state > .detail-bookmark-action { width: 36px; height: 36px; border: 1px solid var(--border); }
 html:root .catalog-detail-state > .detail-bookmark-action > svg { width: 20px; height: 20px; }
-.detail-bookmark-action { position: relative; }
-.detail-bookmark-count { position: absolute; top: -5px; right: -3px; color: var(--primary); background: var(--card); padding: 0 2px; border-radius: 3px; font-size: 10px; font-weight: 600; line-height: 12px; pointer-events: none; }
+.detail-bookmark-action, .card-rail-bookmark, .tile-bookmark, .discovery-bookmark { position: relative; }
+.bookmark-count { position: absolute; top: -5px; right: -3px; color: var(--primary); background: var(--card); padding: 0 2px; border-radius: 3px; font-size: 10px; font-weight: 600; line-height: 12px; pointer-events: none; }
+/* Small reference bookmarks have a padded header hit area: anchor to their icon,
+   not the top of the card, while retaining the existing absolute button placement. */
+.small-card-bookmark > .bookmark-count { top: calc(var(--small-card-edge-gap) - 5px); right: 10px; }
 
 /* Kind label as a menu (record-kind-switch.tsx): the same squared tag, now a button with a
    small chevron, shown only when this written form has other entries to switch to. */

@@ -1,5 +1,5 @@
 import { AudioControlGroup } from './audio-control-group';
-import { RailBookmark, useBookmarkTarget, CardDetailsAction, CardPracticeActions } from './record-card-footer';
+import { BookmarkCount, RailBookmark, useBookmarkTarget, CardDetailsAction, CardPracticeActions } from './record-card-footer';
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate } from '@tanstack/react-router';
 import { CatalogTile } from './characters-page';
@@ -198,7 +198,7 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
   const bookmarked = bookmarkId ? saved.includes(bookmarkId) : false;
   // The shared target hook keeps this button's own Start styling while offering the collection menu.
   const bookmarkTarget = useBookmarkTarget(bookmarkId, bookmarked, () => { if (bookmarkId) toggleSaved(bookmarkId); }, word ? word.hanzi : entry?.hanzi ?? '');
-  const bookmarkButton = bookmarkId && bookmarkTarget.wrap(<Button {...bookmarkTarget.menuProps} variant="ghost" size="icon" className="discovery-bookmark" title={bookmarkTarget.title} aria-label={bookmarkTarget.label} aria-pressed={bookmarkTarget.bookmarked} onClick={bookmarkTarget.onBookmark}><Bookmark className={bookmarkTarget.bookmarked ? 'bookmark-saved' : ''}/></Button>);
+  const bookmarkButton = bookmarkId && bookmarkTarget.wrap(<Button {...bookmarkTarget.menuProps} variant="ghost" size="icon" className="discovery-bookmark" title={bookmarkTarget.title} aria-label={bookmarkTarget.label} aria-pressed={bookmarkTarget.bookmarked} onClick={bookmarkTarget.onBookmark}><Bookmark className={bookmarkTarget.bookmarked ? 'bookmark-saved' : ''}/><BookmarkCount count={bookmarkTarget.collectionCount}/></Button>);
   const chartLinks = preferences.soundChartLinks !== false;
   const hanzi = word ? word.hanzi : entry?.hanzi;
   const pinyin = word ? word.pinyin : entry?.pinyin || '—';

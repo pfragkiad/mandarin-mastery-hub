@@ -158,6 +158,11 @@ export function useBookmarkTarget(recordId: string | undefined, bookmarked: bool
  * role="button" span that swallows activation (the card neither opens nor reveals).
  * Inputs: the record's hanzi (for the label), its saved state and the toggle callback.
  */
+/** Shared noninteractive overlay: exact collection memberships, visible only above one. */
+export function BookmarkCount({ count }: { count: number }) {
+  return count > 1 ? <span className="bookmark-count" aria-hidden="true">×{count}</span> : null;
+}
+
 export function TileBookmark({ hanzi, bookmarked, onBookmark, recordId }: { hanzi: string; bookmarked: boolean; onBookmark: () => void; /** Exact record ID: enables the collection menu. */ recordId?: string | undefined }) {
   const target = useBookmarkTarget(recordId, bookmarked, onBookmark, hanzi);
   const activate = (event: SyntheticEvent) => {
@@ -175,16 +180,16 @@ export function TileBookmark({ hanzi, bookmarked, onBookmark, recordId }: { hanz
     className="tile-speaker tile-bookmark"
     onClick={activate}
     onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') activate(event); }}
-  ><Bookmark className={target.bookmarked ? 'bookmark-saved' : ''}/></span>);
+  ><Bookmark className={target.bookmarked ? 'bookmark-saved' : ''}/><BookmarkCount count={target.collectionCount}/></span>);
 }
 
 /** Entry-owned saved state for detail headers; callers retain the exact record/form ID
  * and supply its current state and toggle, independent of navigation or Practice actions. */
 export function DetailBookmark({ hanzi, bookmarked, onBookmark, recordId }: { hanzi: string; bookmarked: boolean; onBookmark: () => void; /** Exact record ID: enables the collection menu. */ recordId?: string | undefined }) {
   const target = useBookmarkTarget(recordId, bookmarked, onBookmark, hanzi);
-  // Only details show the exact record's collection count; the overlay never adds a
+  // The shared overlay shows the exact record's collection count; it never adds a
   // separate click target or changes the bookmark's size and menu behavior.
-  return target.wrap(<Button {...target.menuProps} variant="ghost" size="icon" className="card-bookmark-action detail-bookmark-action" title={target.title} aria-label={target.label} aria-pressed={target.bookmarked} onClick={target.onBookmark}><Bookmark aria-hidden="true" className={target.bookmarked ? 'bookmark-saved' : ''}/>{target.collectionCount > 1 && <span className="detail-bookmark-count" aria-hidden="true">×{target.collectionCount}</span>}</Button>);
+  return target.wrap(<Button {...target.menuProps} variant="ghost" size="icon" className="card-bookmark-action detail-bookmark-action" title={target.title} aria-label={target.label} aria-pressed={target.bookmarked} onClick={target.onBookmark}><Bookmark aria-hidden="true" className={target.bookmarked ? 'bookmark-saved' : ''}/><BookmarkCount count={target.collectionCount}/></Button>);
 }
 
 export type CardSourceDestination = ({ to: '/vocabulary'; word: string; tab: 'word' | 'phrase' | 'idiom' } | { to: '/characters'; id: string; tab: LibraryKind; variant?: string }) & { examples?: ExampleTab; card?: 'decomposition' | 'etymology' };
@@ -230,7 +235,7 @@ export function CardSourceUnavailable({ label, text, children }: { label: string
  *  pressed state. */
 export function RailBookmark({ hanzi, bookmarked, onBookmark, className = '', recordId }: { hanzi: string; bookmarked: boolean; onBookmark: () => void; className?: string; /** Exact record ID: enables the collection menu once several collections exist. */ recordId?: string | undefined }) {
   const target = useBookmarkTarget(recordId, bookmarked, onBookmark, hanzi);
-  return target.wrap(<Button {...target.menuProps} variant="ghost" size="icon" className={`card-bookmark-action card-rail-bookmark${className ? ` ${className}` : ''}`} title={target.title} aria-label={target.label} aria-pressed={target.bookmarked} onClick={target.onBookmark}><Bookmark className={target.bookmarked ? 'bookmark-saved' : ''} aria-hidden="true"/></Button>);
+  return target.wrap(<Button {...target.menuProps} variant="ghost" size="icon" className={`card-bookmark-action card-rail-bookmark${className ? ` ${className}` : ''}`} title={target.title} aria-label={target.label} aria-pressed={target.bookmarked} onClick={target.onBookmark}><Bookmark className={target.bookmarked ? 'bookmark-saved' : ''} aria-hidden="true"/><BookmarkCount count={target.collectionCount}/></Button>);
 }
 
 /** Flatten a caller's indicator fragment into its individual section controls.

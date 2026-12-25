@@ -27,10 +27,12 @@ describe('Detail bookmark collection count', () => {
       const unrelated = workspace.collectionActions.create('Unrelated');
       workspace.toggleSaved('Characters:林', unrelated);
     });
-    const overlay = container.querySelector('.detail-bookmark-count');
+    const overlay = container.querySelector('.detail-bookmark-action .bookmark-count');
     if (count > 1) expect(overlay).toHaveTextContent(`×${count}`);
     else expect(overlay).toBeNull();
-    expect(container.querySelector('.card-rail-bookmark .detail-bookmark-count')).toBeNull();
+    const gridOverlay = container.querySelector('.card-rail-bookmark .bookmark-count');
+    if (count > 1) expect(gridOverlay).toHaveTextContent(`×${count}`);
+    else expect(gridOverlay).toBeNull();
   });
 });
 
