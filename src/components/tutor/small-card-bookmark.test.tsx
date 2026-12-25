@@ -6,6 +6,7 @@ import { WordSmallCard } from './word-small-card';
 import { WorkspaceProvider, useWorkspace } from './workspace';
 import { TooltipProvider } from '@/components/ui/tooltip';
 import { libraryEntries } from '@/lib/character-library';
+import { radicalSubstituteEntries } from '@/lib/radical-substitute';
 import type { Word } from '@/lib/mandarin';
 import { readFileSync } from 'node:fs';
 import { hydrateCharacterVariants, type CharacterVariantFile } from '@/lib/character-variants';
@@ -35,6 +36,19 @@ const word: Word = {
 afterEach(() => { cleanup(); localStorage.clear(); });
 
 describe('Small grid card bookmark', () => {
+  it('keeps a family-qualified substitute hint on its own stamp, but not on ordinary 西', async () => {
+    const entry = radicalSubstituteEntries().find(item => item.hanzi === '西');
+    if (!entry) throw new Error('Missing substitute 西');
+    render(<TooltipProvider><WorkspaceProvider><CharacterSmallCard entry={entry} kind="Radicals"/></WorkspaceProvider></TooltipProvider>);
+    fireEvent.click(screen.getByRole('button', { name: 'Substitute · 代 (dài)' }));
+    expect(await screen.findByRole('dialog')).toHaveTextContent('own reading and meaning');
+    cleanup();
+    const character = libraryEntries('Characters').find(item => item.hanzi === '西');
+    if (!character) throw new Error('Missing character 西');
+    render(<TooltipProvider><WorkspaceProvider><CharacterSmallCard entry={character} kind="Characters"/></WorkspaceProvider></TooltipProvider>);
+    expect(screen.queryByRole('button', { name: 'Substitute · 代 (dài)' })).toBeNull();
+  });
+
   it('shows the shared pair marker only while both verified forms are visible', () => {
     hydrateCharacterVariants(JSON.parse(readFileSync('public/data/character-variants-v1.4.0.json', 'utf8')) as CharacterVariantFile);
     const entry = libraryEntries('Characters').find(item => item.hanzi === '东')!;

@@ -97,3 +97,8 @@
 ## Radical badge hints
 - [x] Use “Component form of <family Hanzi>” for non-character radical variants across shared stamp hints; reserve dictionary-character wording for exact Characters.
 - [x] Verify variant and actual-character hints in tests and the Radicals library; 28 tests passed, 忄/心 live checks passed.
+
+## Substitute stamps and word-internal parentheses
+- [x] Preserve word-internal parentheses such as west(ern) as ordinary translation text across shared meanings.
+- [x] Replace the separate Substitute pill hint with click-open 代 corner badges on substitute Grid/List and small cards, detail glyphs and form selectors; standalone Practice uses the same stamp.
+- [x] Verify translation and badge behavior: 80 focused tests passed; Grid/List, detail glyph and selector verified in the running app.

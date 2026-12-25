@@ -12,12 +12,12 @@ import { RecallRevealTarget, requestRecallReveal } from './recall-reveal';
 // with the same ratio (see FormSwitchGlyph).
 // The heading carries no top-right arrow: Practice is already the practised record's own
 // writing card, so leaving it happens through the sheet's Back/Close only.
-export function PracticeHeader({ glyph, glyphNode, glyphClassName = '', hideGlyph = false, revealed, reading, meaning, pills, forms, after }: { glyph: string; glyphNode?: ReactNode; glyphClassName?: string; hideGlyph?: boolean; revealed?: string | undefined; reading: ReactNode; meaning: ReactNode; pills?: ReactNode; forms?: ReactNode; after?: ReactNode }) {
+export function PracticeHeader({ glyph, glyphNode, glyphBadge, glyphClassName = '', hideGlyph = false, revealed, reading, meaning, pills, forms, after }: { glyph: string; glyphNode?: ReactNode; glyphBadge?: ReactNode; glyphClassName?: string; hideGlyph?: boolean; revealed?: string | undefined; reading: ReactNode; meaning: ReactNode; pills?: ReactNode; forms?: ReactNode; after?: ReactNode }) {
   return <header className={`practice-header${forms ? ' has-forms' : ''}`}>
     <h1 className="practice-title sr-only">Write{' '}<span className={`practice-title-glyph${hideGlyph ? ' sr-only' : ''}`}>{glyph}</span></h1>
     {/* Reuse the record heading and selector, rather than maintaining another visible
         Write-heading layout. Recall retains an empty glyph box, never the answer. */}
-    <RecordDetailTitle hanzi={glyph}
+    <RecordDetailTitle hanzi={glyph} glyphBadge={!hideGlyph ? glyphBadge : undefined}
       glyphContent={hideGlyph ? <RecallRevealTarget multiCharacter={Array.from(glyph).filter(char => /\p{Script=Han}/u.test(char)).length > 1} onReveal={() => requestRecallReveal('standalone-practice')}>{glyphNode ? <span className="practice-title-glyph is-blurred" aria-hidden="true">{glyphNode}</span> : <RecallHeadword text={glyph} revealed={revealed ?? ''}/>}</RecallRevealTarget> : <span className="practice-title-glyph">{glyphNode ?? glyph}</span>}
       glyphClassName={hideGlyph ? '' : glyphClassName}
       pinyinContent={reading}

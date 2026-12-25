@@ -193,7 +193,7 @@ export function MeaningText({ text, hideHanzi = false, sentence = false, qualifi
     // Readings-form notes keep their source text but drop only the outer bracket pair.
     // Translation-internal parentheses are ordinary translation text and stay untouched.
     const proseNotes = notes || stackExamples;
-    const note = proseNotes && !sentence && qualifier === null && /^[（(].*[）)]$/su.test(part.trim()) ? part.trim().slice(1, -1) : null;
+    const note = proseNotes && !sentence && segment.parenthesized && qualifier === null && /^[（(].*[）)]$/su.test(part.trim()) ? part.trim().slice(1, -1) : null;
     const pieces: ReactNode[] = meaningReadings(note ?? label, parts.slice(0, index).map(part => part.text).join('')).map((piece, i) => piece.reading
       ? <MeaningReading key={i} reading={piece.reading} glyph={piece.glyph ?? ''} bare={proseNotes || qualifier !== null}/>
       : piece.text);

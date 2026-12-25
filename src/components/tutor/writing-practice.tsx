@@ -38,6 +38,7 @@ import { formatStrokeIndices, strokeNames, type StrokeName } from '@/lib/stroke-
 import { strokeLabelsForGeometry, type StrokeLabel } from '@/lib/stroke-name-fallback';
 import { historicalRadicalHeading, orderedRadicalForms, practiceStrokeNames, radicalFamily, radicalForm, radicalForms, radicalStrokes, type RadicalForm } from '@/lib/radical-strokes';
 import { RadicalForms } from './radical-forms';
+import { RadicalSubstituteHint } from './radical-substitute-hint';
 import { isRadicalSubstitute } from '@/lib/radical-substitute';
 import { ScriptForms, scriptFormRecords, cardFormRecords } from './script-forms';
 import { audioCandidates, audioMessage, playPronunciation, speakTts, stopAllAudio } from '@/lib/audio';
@@ -1608,7 +1609,7 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus: request
   </PracticeRowActions.Provider>;
   return <PracticeRowActions.Provider value={rowActions}><div className="page-enter practice-page-content">
     <SentenceHints backLabel={recall ? 'Practice' : `Practice (${isWord ? initialCharacter : character})`}>
-      <PracticeHeader glyph={titleText} glyphNode={recall && !recallComplete ? undefined : <PracticeTitleGlyphs text={titleText} word={wordFact} pairing={pairing} isWord={isWord}/>} glyphClassName={isWord ? 'card-ink-character' : `${practiceInk}${script === 'Traditional' ? ' traditional-character' : ''}`} hideGlyph={recall && !recallComplete} revealed={recallRevealed}
+      <PracticeHeader glyphBadge={!isWord && substituteInk && !recall ? <RadicalSubstituteHint/> : undefined} glyph={titleText} glyphNode={recall && !recallComplete ? undefined : <PracticeTitleGlyphs text={titleText} word={wordFact} pairing={pairing} isWord={isWord}/>} glyphClassName={isWord ? 'card-ink-character' : `${practiceInk}${script === 'Traditional' ? ' traditional-character' : ''}`} hideGlyph={recall && !recallComplete} revealed={recallRevealed}
         reading={isWord ? <WordReading word={wordFact} pinyin={pairing.pinyinText} onError={setAudioError}/> : characterReading}
         meaning={isWord ? wordFact?.meaning || <span className="meaning-missing">Word practice</span> : fact?.word && fact.word.meaning !== info.meaning && !wordReadingShown ? <>{practiceMeaning ? <MeaningText text={practiceMeaning}/> : <span className="meaning-missing">No English meaning recorded yet</span>}<span className="practice-hsk-word">HSK word{fact.word.pinyin !== info.reading ? <> (<span className="pinyin">{fact.word.pinyin}</span>)</> : null}: {fact.word.meaning}</span></> : practiceMeaning || <span className="meaning-missing">No English meaning recorded yet</span>}
         pills={isWord ? wordPills : characterPills} forms={forms}

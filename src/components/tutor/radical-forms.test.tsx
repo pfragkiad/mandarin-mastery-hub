@@ -11,6 +11,13 @@ vi.mock('@tanstack/react-router', () => ({
 afterEach(() => { cleanup(); navigate.mockClear(); });
 
 describe('Radical form destinations', () => {
+  it('opens the 代 substitute stamp without selecting 西', async () => {
+    render(<RadicalForms familyId={146}/>);
+    fireEvent.click(screen.getByRole('button', { name: 'Substitute · 代 (dài)' }));
+    expect(await screen.findByRole('dialog')).toHaveTextContent('A separate character grouped with this radical family');
+    expect(navigate).not.toHaveBeenCalled();
+  });
+
   it('keeps Trace when selecting an exact radical variant', () => {
     render(<RadicalForms familyId={85} destination="practice" mode="trace"/>);
     fireEvent.click(screen.getByRole('link', { name: 'Practice radical form 氵, 3 strokes' }));

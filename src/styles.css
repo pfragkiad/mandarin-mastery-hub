@@ -6018,6 +6018,12 @@ button.finder-similar-glyph:is(:hover, :focus-visible) { border-color: var(--car
 :root.dark { --substitute: oklch(.57 .17 16); --substitute-ink: oklch(.78 .13 16); }
 .card-ink-substitute { --card-ink: var(--substitute); }
 .word-hsk-id.substitute-pill { color: var(--substitute-ink); border-color: color-mix(in oklab, var(--substitute) 55%, transparent); }
+/* Substitute identity uses the same independent corner target as 部 / 繁, but
+   carries its own visible 代 stamp. It never replaces the glyph or its reading. */
+.tile-substitute-badge { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 20px; font-family: var(--font-hanzi); font-size: 13px; font-weight: 400; line-height: 1; color: var(--substitute-ink); border: 1px solid color-mix(in oklab, var(--substitute) 55%, transparent); background: color-mix(in oklab, var(--substitute) 16%, var(--card)); }
+.substitute-hint-heading { color: var(--substitute-ink); }
+html .decomposition-glyph.card-ink-substitute strong { color: var(--substitute); }
+.radical-form-choice.is-substitute { position: relative; }
 .catalog-detail-glyph-row > strong.card-ink-substitute { color: var(--card-ink); }
 .radical-form-choice.is-substitute strong { color: var(--substitute); }
 html :is(.practice-header, .catalog-detail-forms) .form-switch .radical-form-choice.is-substitute:not(.is-traditional):not(.is-radical) strong { color: var(--substitute); }

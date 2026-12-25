@@ -118,6 +118,11 @@ export function meaningSegments(text: string, sentence = false): MeaningSegment[
   };
   let start = 0;
   for (const bracket of brackets) {
+    // Word-internal optional letters (west(ern), colo(u)r) are lexical text,
+    // not explanation labels. Keep their brackets and ink in every shared renderer.
+    const internal = /[\p{L}]$/u.test(text.slice(0, bracket.start))
+      && /^[\p{L}]+$/u.test(text.slice(bracket.start + 1, bracket.end - 1));
+    if (internal) continue;
     plain(start, bracket.start);
     const part = text.slice(bracket.start, bracket.end);
     const content = part.slice(1, -1);

@@ -39,7 +39,7 @@ export function detailInlineWidth(element: HTMLElement): number {
  *  When the identity pills no longer fit on the reading line (they would wrap under the
  *  pinyin, above the translation), they move as one group below the translation instead.
  *  Usage notes follow the entire hero row, below both the hanzi and any wrapped pills. */
-export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, metadataCollapsed = true, hideCopy = false, glyphContent, pinyin, meaning, meaningNote, script, audio, chartLink, pinyinContent, meaningExtra, meaningContent, readingsInMeaning = false, pinyinFallback = 'Pinyin not recorded', meaningFallback = 'No English meaning recorded yet', forms, formSwitch, glyphClassName = '', pill, source, glyphAside, stateControl, category, compactHero = false, layout = 'record' }: {
+export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, metadataCollapsed = true, hideCopy = false, glyphContent, glyphBadge, pinyin, meaning, meaningNote, script, audio, chartLink, pinyinContent, meaningExtra, meaningContent, readingsInMeaning = false, pinyinFallback = 'Pinyin not recorded', meaningFallback = 'No English meaning recorded yet', forms, formSwitch, glyphClassName = '', pill, source, glyphAside, stateControl, category, compactHero = false, layout = 'record' }: {
   /** Compact sourced facts without topics; the full existing facts remain in the disclosure. */
   metadataSummary?: ReactNode;
   metadataDetails?: ReactNode;
@@ -86,6 +86,8 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
   hanzi: string;
   /** Replaces the plain hanzi text inside the main glyph (e.g. phrase characters wrapped for hover pairing). */
   glyphContent?: ReactNode;
+  /** Independent corner identity hint; never part of the glyph quick-card target. */
+  glyphBadge?: ReactNode;
   pinyin?: string | null;
   meaning?: string | null;
   /** Grey italic usage/grammar note spanning the heading below the hero and wrapped pills. */
@@ -234,7 +236,7 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
         {glyphAside}
       </div>
       <DetailExampleReference className="catalog-detail-glyph-row">
-        {forms ?? <strong lang="zh-CN" data-single-glyph={singleGlyph ? '' : undefined} data-copy-space={copyable ? '' : undefined} className={[traditional ? 'traditional-character' : '', glyphClassName].filter(Boolean).join(' ') || undefined}>{glyphContent ?? hanzi}{copyStamp}</strong>}
+        {forms ?? <strong lang="zh-CN" data-single-glyph={singleGlyph ? '' : undefined} data-copy-space={copyable ? '' : undefined} className={[traditional ? 'traditional-character' : '', glyphClassName].filter(Boolean).join(' ') || undefined}>{glyphContent ?? hanzi}{copyStamp}{glyphBadge}</strong>}
         {source && <SourceInfo inline className="detail-footnote">{source}</SourceInfo>}
         <div className="glyph-usage-facts">
           {!readingsInMeaning && <span className="catalog-detail-pinyin-row">
@@ -253,7 +255,7 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
           identity pills (+ optional record-specific source ⓘ) consecutively on the top line, the
           bookmark alone at the far right, and the translation directly underneath. */}
       <div className={`catalog-detail-glyph-row${infoBelow && hasState ? ' has-state-corner' : ''}${cornerAboveReading ? ' has-corner-above-reading' : ''}`} ref={heroRowRef}>
-        {forms ?? <strong lang="zh-CN" data-single-glyph={singleGlyph ? '' : undefined} data-copy-space={copyable ? '' : undefined} className={[traditional ? 'traditional-character' : '', glyphClassName].filter(Boolean).join(' ') || undefined}>{glyphContent ?? hanzi}{copyStamp}</strong>}
+        {forms ?? <strong lang="zh-CN" data-single-glyph={singleGlyph ? '' : undefined} data-copy-space={copyable ? '' : undefined} className={[traditional ? 'traditional-character' : '', glyphClassName].filter(Boolean).join(' ') || undefined}>{glyphContent ?? hanzi}{copyStamp}{glyphBadge}</strong>}
         {glyphAside}
         {infoBelow && stateCorner}
         <div className="catalog-detail-info" ref={infoRef}>

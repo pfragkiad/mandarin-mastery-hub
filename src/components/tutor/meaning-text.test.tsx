@@ -95,6 +95,11 @@ describe("shared meaning renderer", () => {
 describe("label and prose styling in reading forms, meaning forms and List rows", () => {
   const note = '<span class="meaning-parenthetical">';
 
+  it.each([{}, { notes: true }, { stackExamples: true }])('keeps optional word letters upright and bracketed (%j)', props => {
+    expect(renderToStaticMarkup(<MeaningText text="west(ern); westward; occident" {...props}/>)).toBe('west(ern); westward; occident');
+    expect(renderToStaticMarkup(<MeaningText text="colo(u)r" {...props}/>)).toBe('colo(u)r');
+  });
+
   it("keeps a recognised label a pill and its translation unchanged", () => {
     const html = renderToStaticMarkup(<MeaningText text="of; ~'s (possessive particle)" notes />);
     expect(html).toContain("of; ~&#x27;s ");
