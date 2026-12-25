@@ -2388,9 +2388,11 @@ html:root .detail-sheet-resize:focus-visible::before { outline: 2px solid var(--
 /* Library Minimal hides only redundant text pills, never glyph stamps, pronunciation,
    meaning text or detail/hint content (those live outside the library results wrapper). */
 html:root .library-minimal .word-card :is(.radical-tag, .word-hsk-id:has(.radical-pill-full), .traditional-pill:not([aria-label^="One-to-one pair:"]), .more-readings-badge, .component-reuse-label, .hsk-level-pill, .row-ranks-all, .row-rank-single) { display: none; }
-/* Minimal removes usage shortcuts only on library Grid cards. Both recorded and absent
+/* Minimal removes usage shortcuts in Grid, List and the portalled narrow List menu. Both recorded and absent
    slots carry their section identity; drawing, breakdown, etymology and tile stamps stay. */
-html:root .library-minimal .word-card:not(.record-row-card) .card-source-action:not([data-card-section='decomposition'], [data-card-section='etymology']) { display: none; }
+html:root .library-minimal .word-card .card-source-action:not([data-card-section='decomposition'], [data-card-section='etymology']),
+html:root .record-row-menu.library-minimal .card-source-action:not([data-card-section='decomposition'], [data-card-section='etymology']),
+html:root .library-minimal .card-rail-usage { display: none; }
 
 /* Tone-change descriptions need more than the glyph navigator's five-em cap.
    Let the middle track shrink and the labels wrap only when space runs out. */
@@ -5723,13 +5725,13 @@ html:root .word-card[data-card-foot-step] .word-card-bottom [data-ui-button] { f
 .word-card.has-side-rail > .word-card-top { padding-right: 6px; }
 .word-card.has-side-rail > .word-open { padding-right: 6px; }
 .word-card.has-side-rail > .word-card-bottom { grid-column: 1 / span 2; }
-/* The rail is a two-column grid: the bookmark keeps the card's top-right corner (right column,
-   first row) and the last three section icons form the left column, row-aligned with it. Any
-   earlier section icon stays in the bookmark's own column below it. */
+/* Fixed columns: bookmark at top right, Decomposition/Etymology below it; usage and
+   Lessons always on the left. Minimal removes only the left column, never rebalances. */
 .card-side-rail { grid-column: 2; grid-row: 1 / 3; display: grid; grid-template-columns: auto auto; justify-content: end; align-content: start; align-items: start; column-gap: 8px; row-gap: 8px; padding: var(--grid-card-edge-gap) 10px var(--grid-card-edge-gap) 0; }
 .card-rail-slot { align-self: center; }
 .card-rail-slot-left { grid-column: 1; }
 .card-rail-slot-right { grid-column: 2; }
+.card-rail-usage { grid-row: 1 / 3; display: flex; flex-direction: column; align-items: center; gap: 10px; }
 .card-side-rail .catalog-card-indicators { align-self: start; display: flex; flex-direction: column; align-items: center; margin: var(--rail-indicator-gap, 0px) 0 0; min-height: 0; }
 .card-side-rail .catalog-card-indicators > span { display: grid; place-items: center; flex: none; }
 .card-open-arrow { padding: 0; color: var(--record-arrow-ink); opacity: .9; }

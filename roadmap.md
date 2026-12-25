@@ -89,3 +89,7 @@
 - [x] Add a shared click-open Minimal hint naming hidden pills and section buttons, and preserved audio/badges.
 - [x] Keep collection-count corner badges fully visible on Grid and List bookmarks; verify two-collection cards.
 - [x] Minimal also hides frequency ranks and HSK pills, with updated explanatory hint.
+
+## Fixed card section columns
+- [x] Keep Decomposition and Etymology below bookmark; other section actions always left; verified Minimal on/off in the browser.
+- [x] Extend Minimal section-action hiding to List and its narrow menus; updated hint and verified both layouts.

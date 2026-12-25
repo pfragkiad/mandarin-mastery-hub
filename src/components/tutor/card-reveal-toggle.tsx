@@ -28,7 +28,7 @@ function ViewShortcutHint() {
     </dl>
     <p className="mb-2 mt-3 text-xs text-muted-foreground">Pills</p>
     <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 text-xs">
-      <dt className="font-mono text-muted-foreground">M</dt><dd>Toggle Minimal (hide extra pills and grid usage buttons)</dd>
+      <dt className="font-mono text-muted-foreground">M</dt><dd>Toggle Minimal (hide extra pills and usage buttons)</dd>
     </dl>
   </>}><Button asChild variant="ghost" size="icon" className="size-6" aria-label="View keyboard shortcuts"><span><Keyboard className="size-4" aria-hidden="true"/></span></Button></ClickHint>;
 }
@@ -104,7 +104,7 @@ export function CardRevealToggle({ study, sort, play, faceLabel }: { study?: boo
     const body = <>
       {sort && <section className="library-study-section"><h3>Sort</h3><LibrarySort {...sort} layout="sheet"/></section>}
       <section className="library-study-section"><h3>Show</h3>{toggles('toolbar')}</section>
-      <div className="library-remember-row"><span className="flex items-center gap-2">Minimal<ClickHint side="bottom" content={<p className="text-sm">Hides frequency ranks, HSK, Radical and Traditional text pills, extra reading and meaning pills, and grid-card “In a…” and Lessons buttons. Keeps Hanzi, pinyin, translations, audio, tile badges, bookmarks, Open, Trace/Recall, Decomposition and Etymology.</p>}><span className="inline-flex size-6 items-center justify-center text-muted-foreground" aria-label="About Minimal view"><Info className="size-4" aria-hidden="true"/></span></ClickHint></span><Switch aria-label="Minimal" checked={preferences.gridMinimal === true} onCheckedChange={gridMinimal => setPreferences({ ...preferences, gridMinimal })}/></div>
+      <div className="library-remember-row"><span className="flex items-center gap-2">Minimal<ClickHint side="bottom" content={<p className="text-sm">Hides frequency ranks, HSK, Radical and Traditional text pills, extra reading and meaning pills, and “In a…” and Lessons buttons in Grid and List. Keeps Hanzi, pinyin, translations, audio, tile badges, bookmarks, Open, Trace/Recall, Decomposition and Etymology.</p>}><span className="inline-flex size-6 items-center justify-center text-muted-foreground" aria-label="About Minimal view"><Info className="size-4" aria-hidden="true"/></span></ClickHint></span><Switch aria-label="Minimal" checked={preferences.gridMinimal === true} onCheckedChange={gridMinimal => setPreferences({ ...preferences, gridMinimal })}/></div>
       {current !== 'all' && <label className="library-remember-row">Remember revealed cards<Switch checked={Boolean(preferences.rememberCardReveals)} onCheckedChange={rememberCardReveals => setPreferences({ ...preferences, rememberCardReveals })}/></label>}
       <div className="library-sheet-actions"><div className="library-sheet-submit-row"><Button type="button" variant="ghost" disabled={!canReset} onClick={resetPanel}><RotateCcw/>Reset</Button></div></div>
     </>;

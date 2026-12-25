@@ -284,11 +284,8 @@ function railIndicatorItems(indicators: ReactNode): ReactNode[] {
  * a visible word — so List rows keep their reference actions compact beside the labelled
  * Usage / Trace / Recall / Web column.
  *
- * Shape (owner's choice): the rail splits into two columns of as-equal-as-possible height,
- * reading on down the bookmark's own column first. The bookmark keeps the card's top-right
- * corner and the later section icons form a second column to its LEFT, row-aligned with it,
- * instead of one long single column. Nothing else on the card shifts. A rail of four icons or
- * fewer stays a single column. */
+ * Fixed section columns: bookmark, Decomposition and Etymology stay on the right;
+ * usage and Lessons stay on the left even when Minimal hides that whole column. */
 export function CardSideRail({ hanzi, bookmarked, onBookmark, indicators, recordId }: {
   hanzi: string;
   /** Exact record ID: enables the collection menu once several collections exist. */
@@ -302,21 +299,21 @@ export function CardSideRail({ hanzi, bookmarked, onBookmark, indicators, record
   // New React elements do not mean a new layout. Resize/font observers handle real
   // geometry changes; only the exact glyph and indicator count restart alignment.
   useRailHanziTop(railRef, [hanzi, items.length]);
-  // Two columns of as-equal-as-possible height, reading on down the bookmark's column first:
-  // with six icons that is the bookmark plus the first two sections on the right and the last
-  // three sections on the left, row-aligned with it. A rail of four icons or fewer stays a
-  // single column (owner choice), so short cards never gain an orphan slot beside the bookmark.
-  const total = items.length + 1;
-  const split = total > 4 ? Math.ceil(total / 2) - 1 : items.length;
-  const leading = items.slice(0, split);
-  const trailing = items.slice(split);
+  // Read exact section props, not icon count or loading/visibility. Lazy indicators also
+  // carry their destination, so an unresolved Etymology slot keeps its right column.
+  const sectionOf = (item: ReactNode) => {
+    if (!isValidElement(item)) return '';
+    const props = item.props as { destination?: { card?: string }; text?: string };
+    return props.destination?.card ?? props.text?.toLowerCase() ?? '';
+  };
+  const right = items.filter(item => ['decomposition', 'etymology'].includes(sectionOf(item)));
+  const left = items.filter(item => !['decomposition', 'etymology'].includes(sectionOf(item)));
   return <div className="card-side-rail" ref={railRef}>
-    {trailing[0] && <span className="card-rail-slot card-rail-slot-left">{trailing[0]}</span>}
+    {left.length > 0 && <span className="card-rail-usage card-rail-slot-left">{left}</span>}
     <span className="card-rail-slot card-rail-slot-right">
       <RailBookmark recordId={recordId} hanzi={hanzi} bookmarked={bookmarked} onBookmark={onBookmark}/>
     </span>
-    {trailing.length > 1 && <span className="catalog-card-indicators card-rail-slot-left">{trailing.slice(1)}</span>}
-    {leading.length > 0 && <span className="catalog-card-indicators card-rail-slot-right">{leading}</span>}
+    {right.length > 0 && <span className="catalog-card-indicators card-rail-slot-right">{right}</span>}
   </div>;
 }
 
