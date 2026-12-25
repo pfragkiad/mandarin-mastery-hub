@@ -14,6 +14,7 @@ vi.mock('./workspace', () => ({ useWorkspace: () => ({ preferences, setPreferenc
 
 beforeEach(() => {
   preferences.cardReveal = 'all';
+  delete preferences.gridMinimal;
   preferences.rememberCardReveals = false;
   delete preferences.lessonFaces;
   delete preferences.gridHints;
@@ -307,5 +308,49 @@ describe('cardRevealClass', () => {
     expect(cardRevealClass('all')).toBe('');
     expect(cardRevealClass('pinyin-meaning')).toBe('reveal-hide-pinyin-meaning');
     expect(cardRevealClass('hanzi-meaning')).toBe('reveal-hide-hanzi-meaning');
+  });
+});
+
+
+describe('library Minimal', () => {
+  it('drafts Minimal until Apply and resets unapplied changes', () => {
+    render(<CardRevealToggle study/>);
+    fireEvent.click(screen.getByRole('button', { name: 'View' }));
+    fireEvent.click(screen.getByRole('switch', { name: 'Minimal' }));
+    expect(preferences.gridMinimal).toBeUndefined();
+    fireEvent.click(screen.getByRole('button', { name: /^Reset$/ }));
+    expect(screen.getByRole('switch', { name: 'Minimal' })).toHaveAttribute('aria-checked', 'false');
+    fireEvent.click(screen.getByRole('switch', { name: 'Minimal' }));
+    fireEvent.click(screen.getByRole('button', { name: /^Apply$/ }));
+    expect(preferences.gridMinimal).toBe(true);
+    expect(preferences.cardReveal).toBe('all');
+  });
+
+  it('M toggles immediately without changing hidden faces; 0 preserves Minimal', () => {
+    const { rerender } = render(<CardRevealToggle study/>);
+    fireEvent.keyDown(window, { key: 'm' });
+    expect(preferences.gridMinimal).toBe(true);
+    expect(preferences.cardReveal).toBe('all');
+    rerender(<CardRevealToggle study/>);
+    fireEvent.keyDown(window, { key: '0' });
+    expect(preferences.gridMinimal).toBe(true);
+    rerender(<CardRevealToggle study/>);
+    fireEvent.keyDown(window, { key: 'm' });
+    expect(preferences.gridMinimal).toBe(false);
+  });
+
+  it('does not toggle while typing or a detail card is open', () => {
+    render(<><CardRevealToggle study/><input aria-label="Search test"/></>);
+    const input = screen.getByRole('textbox', { name: 'Search test' });
+    input.focus();
+    fireEvent.keyDown(input, { key: 'm' });
+    expect(setPreferences).not.toHaveBeenCalled();
+    input.blur();
+    const dialog = document.createElement('div');
+    dialog.setAttribute('role', 'dialog');
+    document.body.append(dialog);
+    fireEvent.keyDown(window, { key: 'm' });
+    expect(setPreferences).not.toHaveBeenCalled();
+    dialog.remove();
   });
 });

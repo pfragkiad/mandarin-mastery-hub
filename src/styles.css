@@ -2382,6 +2382,10 @@ html:root .detail-sheet-resize:focus-visible::before { outline: 2px solid var(--
 .detail-sheet-nav { min-width: 0; max-width: 100%; }
 .detail-sheet-nav .detail-neighbour-button { width: auto; min-width: 0; flex-shrink: 1; gap: 4px; padding-inline: 6px; }
 .detail-sheet-nav .detail-neighbour-button > svg { flex: none; }
+/* Library Minimal hides only redundant text pills, never glyph stamps, pronunciation,
+   meaning text or detail/hint content (those live outside the library results wrapper). */
+html:root .library-minimal .word-card :is(.radical-tag, .word-hsk-id:has(.radical-pill-full), .traditional-pill:not([aria-label^="One-to-one pair:"]), .more-readings-badge) { display: none; }
+
 /* Tone-change descriptions need more than the glyph navigator's five-em cap.
    Let the middle track shrink and the labels wrap only when space runs out. */
 .detail-sheet-bar:has([aria-label='Neighbouring tone changes in this list']) { grid-template-columns: minmax(0, 1fr) minmax(0, auto) minmax(36px, 1fr); }

@@ -57,3 +57,5 @@
 - [x] Decomposition and similar tiles: Traditional + Radical pills break onto the next line together, never one alone (owner 2026-12-25)
 - [x] Add Minimal decomposition switch with small-space default; verified independent manual overrides and widening.
 - [x] Confirm decomposition tiles show the primary meaning through the shared glyph lead; checked visible text with Minimal on.
+- [x] Add shared grid Minimal View switch and M shortcut; hide only the requested pills and verify typing/open-card guards in both libraries.
+- [x] Preserve all tile badges (including 1–1) in Minimal; hide only the requested text pills.

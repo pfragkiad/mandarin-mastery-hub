@@ -26,6 +26,7 @@ function ViewShortcutHint() {
       <dt className="font-mono text-muted-foreground">2</dt><dd>Hide Hanzi and pinyin</dd>
       <dt className="font-mono text-muted-foreground">3</dt><dd>Hide translation only</dd>
       <dt className="font-mono text-muted-foreground">4</dt><dd>Hide translation and pinyin</dd>
+      <dt className="font-mono text-muted-foreground">M</dt><dd>Toggle Minimal (hide Radical, Traditional and extra reading/meaning pills)</dd>
     </dl>
     <p className="mt-2 border-t border-border pt-2 text-xs text-muted-foreground">Shortcuts work with Filters or View open. They pause while you type or a detail or hint card is open.</p>
   </>}><Button asChild variant="ghost" size="icon" className="size-6" aria-label="View keyboard shortcuts"><span><Keyboard className="size-4" aria-hidden="true"/></span></Button></ClickHint>;
@@ -49,7 +50,7 @@ export function CardRevealToggle({ study, sort, play, faceLabel }: { study?: boo
   const small = useSmallLibraryScreen();
   const current = preferences.cardReveal;
   // Drafts stay inside View: editing never rerenders or reorders the library.
-  const applied = { cardReveal: current, rememberCardReveals: Boolean(preferences.rememberCardReveals), sort: sort?.value ?? 'rank', source: sort?.frequencySource?.value, reshuffle: false };
+  const applied = { gridMinimal: preferences.gridMinimal === true, cardReveal: current, rememberCardReveals: Boolean(preferences.rememberCardReveals), sort: sort?.value ?? 'rank', source: sort?.frequencySource?.value, reshuffle: false };
   const { draft, patch, setDraft } = useDraftFilters(applied);
   const changed = JSON.stringify(draft) !== JSON.stringify(applied);
   const view = revealToFaceView(study ? draft.cardReveal : current);
@@ -63,9 +64,16 @@ export function CardRevealToggle({ study, sort, play, faceLabel }: { study?: boo
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.defaultPrevented || event.isComposing || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
-      if (event.key !== '0' && !VIEW_KEYS[event.key]) return;
+      const minimalKey = study && event.key.toLowerCase() === 'm';
+      if (!minimalKey && event.key !== '0' && !VIEW_KEYS[event.key]) return;
       if (libraryShortcutBlocked(event)) return;
       event.preventDefault();
+      if (minimalKey) {
+        const gridMinimal = preferences.gridMinimal !== true;
+        setPreferences({ ...preferences, gridMinimal });
+        showNotice(`Minimal ${gridMinimal ? 'on' : 'off'}`);
+        return;
+      }
       if (event.key === '0') resetView();
       else {
         const reveal = VIEW_KEYS[event.key];
@@ -79,7 +87,7 @@ export function CardRevealToggle({ study, sort, play, faceLabel }: { study?: boo
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [preferences, setPreferences, sort]);
+  }, [preferences, setPreferences, sort, study]);
 
   const toggles = (size: 'sheet' | 'toolbar') => <FaceToggles view={view} onChange={setView} label="Show on cards" size={size} {...(size === 'toolbar' && faceLabel ? { visibleLabel: faceLabel } : {})}/>;
   // The universal Glyph quick cards switch (gridHints, absent = off), beside the face buttons as in lessons.
@@ -91,9 +99,10 @@ export function CardRevealToggle({ study, sort, play, faceLabel }: { study?: boo
     const body = <>
       {sort && <section className="library-study-section"><h3>Sort</h3><LibrarySort {...sort} value={draft.sort} onChange={next => patch({ sort: next })} onReshuffle={() => patch({ reshuffle: true })} frequencySource={sort.frequencySource ? { ...sort.frequencySource, value: draft.source ?? sort.frequencySource.value, onChange: source => patch({ source }) } : undefined} layout="sheet"/></section>}
       <section className="library-study-section"><h3 className="flex items-center gap-2">Show<ViewShortcutHint/></h3>{toggles('toolbar')}</section>
+      <label className="library-remember-row">Minimal<Switch aria-label="Minimal" checked={draft.gridMinimal} onCheckedChange={gridMinimal => patch({ gridMinimal })}/></label>
       {draft.cardReveal !== 'all' && <label className="library-remember-row">Remember revealed cards<Switch checked={draft.rememberCardReveals} onCheckedChange={rememberCardReveals => patch({ rememberCardReveals })}/></label>}
       <div className="library-sheet-actions"><div className="library-sheet-submit-row">{!changed && current !== defaultPreferences.cardReveal && <Button type="button" variant="ghost" onClick={resetView}><RotateCcw/>Reset view</Button>}{changed && <><Button type="button" variant="ghost" onClick={() => setDraft(applied)}><RotateCcw/>Reset</Button><ApplyButton onClick={() => {
-        setPreferences({ ...preferences, cardReveal: draft.cardReveal, rememberCardReveals: draft.rememberCardReveals });
+        setPreferences({ ...preferences, gridMinimal: draft.gridMinimal, cardReveal: draft.cardReveal, rememberCardReveals: draft.rememberCardReveals });
         if (sort && (draft.sort !== applied.sort || draft.source !== applied.source || draft.reshuffle)) {
           if (sort.onApply) sort.onApply(draft.sort, draft.source, draft.reshuffle);
           else { if (draft.sort !== applied.sort) sort.onChange(draft.sort); if (draft.source !== applied.source && draft.source) sort.frequencySource?.onChange(draft.source, false); if (draft.reshuffle && draft.sort === applied.sort) sort.onReshuffle(); }
@@ -116,6 +125,6 @@ export function CardRevealToggle({ study, sort, play, faceLabel }: { study?: boo
 }
 
 /** Grid container class for the active reveal mode ('' shows everything). */
-export function cardRevealClass(reveal: CardReveal) {
-  return reveal === 'all' ? '' : `reveal-hide-${reveal}`;
+export function cardRevealClass(reveal: CardReveal, minimal = false) {
+  return [reveal === 'all' ? '' : `reveal-hide-${reveal}`, minimal ? 'library-minimal' : ''].filter(Boolean).join(' ');
 }
