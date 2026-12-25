@@ -41,7 +41,7 @@ describe('Small grid card bookmark', () => {
     if (!entry) throw new Error('Missing substitute 西');
     render(<TooltipProvider><WorkspaceProvider><CharacterSmallCard entry={entry} kind="Radicals"/></WorkspaceProvider></TooltipProvider>);
     fireEvent.click(screen.getByRole('button', { name: 'Substitute · 代 (dài)' }));
-    expect(await screen.findByRole('dialog')).toHaveTextContent('own reading and meaning');
+    expect(await screen.findByRole('dialog')).toHaveTextContent('Substitute form of 襾.');
     cleanup();
     const character = libraryEntries('Characters').find(item => item.hanzi === '西');
     if (!character) throw new Error('Missing character 西');

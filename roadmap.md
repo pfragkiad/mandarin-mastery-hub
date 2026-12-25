@@ -102,3 +102,4 @@
 - [x] Preserve word-internal parentheses such as west(ern) as ordinary translation text across shared meanings.
 - [x] Replace the separate Substitute pill hint with click-open 代 corner badges on substitute Grid/List and small cards, detail glyphs and form selectors; standalone Practice uses the same stamp.
 - [x] Verify translation and badge behavior: 80 focused tests passed; Grid/List, detail glyph and selector verified in the running app.
+- [x] Match substitute hints to the radical badge format: “Substitute form of <family>.”, one divider and only the variant/interchangeability clarification; verified Grid/List and detail stamps, 22 focused tests passed.

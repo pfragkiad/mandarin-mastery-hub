@@ -66,7 +66,7 @@ export function CharacterSmallCard({ entry, kind, sameLabel, headerNote, masked 
     const ink = inkOf(form);
     const formHint = openDetailsHint(form.hanzi, kind);
     // Strokes carry no radical or script stamp.
-    const stamp = masked || kind === 'Strokes' ? null : substituteOf(form) ? <RadicalSubstituteHint/> : <TileStampHint radicals={glyphRadicalLinks(form.hanzi).map(radical => radical.number)} traditional={form.script === 'Traditional'} glyph={form.hanzi} kind={kind}/>;
+    const stamp = masked || kind === 'Strokes' ? null : substituteOf(form) ? <RadicalSubstituteHint familyId={form.kangxiIndex}/> : <TileStampHint radicals={glyphRadicalLinks(form.hanzi).map(radical => radical.number)} traditional={form.script === 'Traditional'} glyph={form.hanzi} kind={kind}/>;
     return <SoundExampleGlyph key={form.id} glyph={form.hanzi} className={ink.trim()} copy stamp={stamp} fallback={!navigable ? <span className={`decomposition-glyph${ink}`}><strong lang="zh-CN">{form.hanzi}</strong><CopyHanzi text={form.hanzi}/>{stamp}</span> : <Button asChild variant="ghost" className={`decomposition-glyph${ink}`}><Link to="/characters" search={{ tab: kind, id: form.id }} resetScroll={false} title={formHint} aria-label={formHint}><strong lang="zh-CN">{form.hanzi}</strong><CopyHanzi text={form.hanzi}/>{stamp}</Link></Button>}/>;
   };
   return <div className={`glyph-usage-example glyph-parent-card small-grid-content${sameLabel ? ' is-exact-glyph' : ''}${masked ? ' is-masked' : ''}${className ? ` ${className}` : ''}`}>

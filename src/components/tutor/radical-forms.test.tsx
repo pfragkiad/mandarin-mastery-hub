@@ -14,7 +14,7 @@ describe('Radical form destinations', () => {
   it('opens the 代 substitute stamp without selecting 西', async () => {
     render(<RadicalForms familyId={146}/>);
     fireEvent.click(screen.getByRole('button', { name: 'Substitute · 代 (dài)' }));
-    expect(await screen.findByRole('dialog')).toHaveTextContent('A separate character grouped with this radical family');
+    expect(await screen.findByRole('dialog')).toHaveTextContent('Substitute form of 襾.');
     expect(navigate).not.toHaveBeenCalled();
   });
 
