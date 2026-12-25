@@ -2087,9 +2087,12 @@ html:root .global-search-bar > .search-field.is-unified { flex: 1 0 100%; }
 .word-open { user-select: text; -webkit-user-select: text; }
 
 /* Header and content share one bounded workspace, including wide screens. */
-.workspace { --workspace-width: 1580px; --workspace-gutter: 42px; }
+.workspace { --workspace-width: 1580px; --workspace-gutter: 42px; --record-library-width: 1400px; }
 .main-content { max-width: var(--workspace-width); padding-inline: var(--workspace-gutter); }
 .topbar { padding-inline: max(var(--workspace-gutter), calc((100% - var(--workspace-width)) / 2 + var(--workspace-gutter))); }
+/* Record libraries have an additional inner width cap; match both header edges
+   to that same cap without widening or repacking the results below. */
+.main-shell:has(.main-content > .record-library-page) > .topbar { padding-inline: max(var(--workspace-gutter), calc((100% - min(var(--record-library-width), var(--workspace-width) - 2 * var(--workspace-gutter))) / 2)); }
 @media (max-width: 1150px) { .workspace { --workspace-gutter: 27px; } }
 @media (max-width: 580px) { .workspace { --workspace-gutter: 20px; } }
 .stroke-grade-high { --stroke-grade: var(--grade-high); }
@@ -2533,7 +2536,7 @@ html:root .library-minimal .card-rail-usage { display: none; }
 /* Glyphs and Vocabulary stop widening together on large monitors: the heading, filters,
    view controls, pagination and records keep one aligned 1400px content column. The outer
    workspace still owns the responsive gutter, so this adds no second horizontal inset. */
-.library-page.record-library-page { width: 100%; max-width: 1400px; margin-inline: auto; }
+.library-page.record-library-page { width: 100%; max-width: var(--record-library-width); margin-inline: auto; }
 .library-heading { margin-bottom: 6px; min-height: 70px; }
 .library-heading h1 { margin-top: 0; }
 .library-source-note { color: var(--muted-foreground); font-size: 10px; text-transform: uppercase; letter-spacing: 1.2px; line-height: 1.6; margin-top: 5px; }
@@ -4089,7 +4092,7 @@ html:root .discovery-record-pinyin .sound-chart-link svg.sound-chart-link-arrow 
   .sticky-pagination { top: 60px; }
   .topbar .breadcrumbs > :not(.topbar-title) { display: none; }
   .topbar .topbar-title { display: block; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-family: var(--font-display); font-size: 22px; font-weight: 500; line-height: 1.2; color: var(--foreground); }
-  .topbar .topbar-actions { gap: 4px; margin-right: -10px; }
+  .topbar .topbar-actions { gap: 4px; margin-right: 0; }
   .topbar-actions .search-trigger { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: var(--control-radius); background: transparent; color: var(--muted-foreground); }
   .topbar-actions .search-trigger:hover { color: var(--primary); }
   .topbar-actions .search-trigger > svg { width: 21px; height: 21px; }
