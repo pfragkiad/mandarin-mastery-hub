@@ -8193,6 +8193,13 @@ html:root .record-row-grid .record-row-forms-tiles:is(:hover, :focus-visible) { 
      cannot allocate empty second/third tracks. */
   html:root .record-row-grid .record-row-card:not(.is-row-expanded) > .record-row-heading { grid-row: 1; }
   html:root .record-row-grid .record-row-heading > .record-row-tools { display: grid; grid-template-columns: repeat(4, 32px); align-items: start; }
+  /* Five/six standard actions form two rows: writing and bookmark above the
+     reference sections. Keep DOM/menu order and Minimal's single row unchanged. */
+  html:root .record-row-grid .record-row-heading > .record-row-tools:not(.library-minimal *):has(> :is(:nth-child(5), :nth-child(6)):last-child) { grid-template-columns: repeat(3, 32px); }
+  html:root .record-row-grid .record-row-heading > .record-row-tools:not(.library-minimal *):has(> :is(:nth-child(5), :nth-child(6)):last-child) > :last-child { grid-column: 3; grid-row: 1; }
+  html:root .record-row-grid .record-row-heading > .record-row-tools:not(.library-minimal *):has(> :is(:nth-child(5), :nth-child(6)):last-child) > :nth-child(3) { grid-column: 1; grid-row: 2; }
+  html:root .record-row-grid .record-row-heading > .record-row-tools:not(.library-minimal *):has(> :is(:nth-child(5), :nth-child(6)):last-child) > :nth-child(4) { grid-column: 2; grid-row: 2; }
+  html:root .record-row-grid .record-row-heading > .record-row-tools:not(.library-minimal *):has(> :nth-child(6):last-child) > :nth-child(5) { grid-column: 3; grid-row: 2; }
   /* Minimal removes usage slots, so surviving actions fit one horizontal row, bookmark
      last in DOM order. Keep grid display for the shared narrow-menu detection. */
   html:root .library-minimal .record-row-grid .record-row-heading > .record-row-tools { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 32px; align-items: center; }
