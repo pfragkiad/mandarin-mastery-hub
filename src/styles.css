@@ -8457,8 +8457,12 @@ html:root .collections-page .collections-section .glyph-usage-parents:not(.examp
 html:root .library-control-popover { width: min(380px, calc(100vw - 24px)); max-height: min(80dvh, var(--radix-popover-content-available-height, 80dvh)); padding: 16px; gap: var(--library-panel-gap); border-radius: var(--form-radius); }
 /* Fixed-width control panels need no empty scrollbar lane beside their right padding. */
 html:root .library-control-sheet { scrollbar-gutter: auto; }
-.library-popover-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.library-popover-head { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-right: 40px; }
+/* The title, not the taller X hit area, defines the header band. The shared panel
+   gap then separates both Filters/View headings from their first section. */
+.library-popover-head h2, .library-control-sheet > h2 { margin: 0; line-height: 24px; }
 .library-popover-head h2 { font-size: 16px; font-weight: 600; }
+.library-popover-head > .close-x { position: absolute; top: -8px; right: 0; }
 /* Align the visible X with the controls, not the inset centre of its hit area. */
 .library-popover-head > .close-x, .library-control-sheet > .close-x { justify-content: flex-end; padding-inline: 0; }
 .library-control-sheet > .close-x { right: 20px; }
