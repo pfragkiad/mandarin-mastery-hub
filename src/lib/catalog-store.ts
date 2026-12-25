@@ -177,6 +177,15 @@ export function primaryReading(glyph: string): string | undefined {
   return readings?.length === 1 ? readings[0] : undefined;
 }
 
+/** Exact recorded search readings, Characters first; never a related form or family alias. */
+export function searchReadings(glyph: string): string[] {
+  const index = catalogRowIndex();
+  const row = index.characters.get(glyph) ?? index.rows.get(glyph)?.[0];
+  const readings = row?.[1].split('/').map(value => value.trim().normalize('NFC')).filter(Boolean) ?? [];
+  const primary = primaryReading(glyph)?.normalize('NFC');
+  return [...new Set(primary && readings.includes(primary) ? [primary, ...readings] : readings)];
+}
+
 /** Compare exact recorded tones (NFC accepts canonically equivalent tone marks). */
 export function isPrimaryReading(glyph: string, reading: string): boolean {
   const primary = primaryReading(glyph);

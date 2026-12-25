@@ -1,6 +1,7 @@
 import type { CharacterScript } from "./learning-preferences";
 import { normalizeHanziWhitespace } from './hanzi-whitespace';
 import { pinyinReadingMatches } from "./pinyin-tones";
+import { hanziPronunciationSearch, pronunciationTier, orderPronunciationMatches } from './hanzi-pronunciation-search';
 import { speakTts, pronunciationRate, type PronunciationSpeed, type AudioAttachment } from "./audio";
 import { ALL_VOCABULARY_LEVELS, entryToWord, categoryName, loadVocabularyData, sentencePhraseEntries, phraseStyle, PHRASE_STYLES, vocabularyData, vocabularyPartsForLevels, type Entry } from "./data-contract";
 export { ALL_VOCABULARY_LEVELS };
@@ -240,21 +241,22 @@ export function filterWords(
       .toLowerCase();
   query = normalizeHanziWhitespace(query);
   const q = normalize(query.trim());
+  const pronunciation = hanziPronunciationSearch(query, pinyinOnly, items);
   // Plain mode keeps the free-text match and adds the same pinyin fallback as
   // global search, so tone-number input ("shi4") still finds 是 (shì).
   const matches = (w: Word) =>
-    pinyinOnly
+    pronunciation ? Number.isFinite(pronunciationTier(pronunciation, w)) : pinyinOnly
       ? pinyinReadingMatches(w.pinyin, query, pinyinExact)
       : normalize(`${w.hanzi} ${w.idiomMeta?.traditional ?? ""} ${w.pinyin} ${w.meaning} ${w.type}`).includes(q) ||
         pinyinReadingMatches(w.pinyin, query, false);
-  return items.filter(
+  return orderPronunciationMatches(items.filter(
     (w) =>
       matches(w) &&
       matchesTopic(w, collection) &&
       matchesLevel(w.level, level) &&
       (status === "All words" || saved.includes(w.id)) &&
       (pos === "All types" || partOfSpeechList(w).includes(pos)),
-  );
+  ), pronunciation);
 }
 /** Dropdown choices for the vocabulary filters (libraries and games). Every
  * dropdown is narrowed by all the *other* current picks (never by its own, so

@@ -15,6 +15,7 @@ import { sourceVariantGlyphs } from './source-variant-forms';
 import { glyphCardInk, isRadicalGlyph } from './card-ink';
 import { matchesStrokeFilter } from './stroke-range';
 import { normalizeHanziWhitespace } from './hanzi-whitespace';
+import { hanziPronunciationSearch, pronunciationTier, orderPronunciationMatches } from './hanzi-pronunciation-search';
 
 export type LibraryKind = 'Characters' | 'Radicals' | 'Components' | 'Strokes';
 export type DecompositionNode = { glyph: string; position: string; children?: DecompositionNode[] };
@@ -33,7 +34,7 @@ const strokeSamples = [ ['丶', 'diǎn', 'Dot'], ['一', 'héng', 'Horizontal'],
 const cache = new Map<LibraryKind, { version: number; entries: LibraryEntry[] }>();
 // Card meanings may lead with one reading. Search retains the exact source tuple
 // behind each generated entry, without lending that tuple to contextual variants.
-const entrySources = new WeakMap<object, { row: CatalogRow; pinyin: string; meaning: string }>();
+const entrySources = new WeakMap<object, { row: CatalogRow; snapshot: string; pinyin: string; meaning: string }>();
 export const TREE_SOURCE = 'Make Me a Hanzi IDS (bddc96d)';
 /** The recorded Make Me a Hanzi tree of exactly this glyph, as a spreadable `decomposition` field
  *  (empty when none is recorded). Radical variant forms take their own glyph's tree through this,
@@ -64,7 +65,7 @@ export function libraryEntries(kind: LibraryKind): LibraryEntry[] {
     const kangxiIndex = kind === 'Radicals' ? Number(note.match(/\bRadical #(\d+)\b/i)?.[1]) : NaN;
     const entry = { id: `${kind}:${hanzi}`, hanzi, pinyin: presentation.characterPinyin, meaning: presentation.meaning, note, ...(Number.isInteger(kangxiIndex) && kangxiIndex >= 1 && kangxiIndex <= 214 ? { kangxiIndex } : {}), ...(script ? { script: script as CharacterScript } : {}), strokes: kind === 'Strokes' ? undefined : Number(note.match(/^(\d+) strokes?/)?.[1]) || (kind === 'Components' ? radicalFormStrokeCount(hanzi) : undefined),
       ...glyphDecomposition(tree ? hanzi : '') };
-    entrySources.set(entry, { row: row as CatalogRow, pinyin: entry.pinyin, meaning: entry.meaning });
+    entrySources.set(entry, { row: row as CatalogRow, snapshot: JSON.stringify(row), pinyin: entry.pinyin, meaning: entry.meaning });
     return entry;
   });
   cache.set(kind, { version: catalog.version, entries });
@@ -79,12 +80,14 @@ const rowText = new WeakMap<object, RowSearchText>();
  * Keep written forms separate so Hanzi searches cannot match characters mentioned in glosses. */
 export function rowSearchText(row: object, hanzi: string, pinyin: string, meaning: string, note: string): RowSearchText {
   const binding = entrySources.get(row);
-  const original = binding && binding.row[0] === hanzi && binding.pinyin === pinyin && binding.meaning === meaning && binding.row[1] === pinyin ? binding.row : undefined;
+  // Presentation may shorten readings/meanings; bind the untouched full source tuple instead
+  // of requiring its reading string to equal the card's primary-reading presentation.
+  const original = binding && binding.row[0] === hanzi && binding.pinyin === pinyin && binding.meaning === meaning && JSON.stringify(binding.row) === binding.snapshot ? binding.row : undefined;
   const sup = definitionSupplement(hanzi, pinyin, original?.[2] ?? meaning);
   const reviewed = cardReadingSplit(hanzi, pinyin, original?.[2] ?? meaning) ?? [];
-  const originalMeaning = !sup && reviewed.length && original ? displayMeaning(original[2]) : '';
+  const originalMeaning = reviewed.length && original ? displayMeaning(original[2]) : '';
   const reviewedMeanings = reviewed.map(item => item.meaning).join(' ');
-  const readings = [...new Set([...pinyin.split(/[,/;]/), ...reviewed.map(item => item.reading)].map(value => value.trim()).filter(Boolean))];
+  const readings = [...new Set([...pinyin.split(/[,/;]/), ...(original?.[1].split(/[,/;]/) ?? []), ...reviewed.map(item => item.reading)].map(value => value.trim()).filter(Boolean))];
   meaning = displayMeaning(sup?.meaning ?? componentFormMeaning(hanzi, pinyin, meaning) ?? meaning);
   const glyphs = radicalSearchGlyphs(hanzi).join(' ');
   // Source-only etymology variants (爲 for 为/為) are written forms only: Hanzi searches find the
@@ -166,6 +169,7 @@ export function filterLibrary(entries: LibraryEntry[], query: string, strokeCoun
   const variants = kind === 'Radicals' && savedIds ? savedIds.flatMap(id => { const entry = id.includes(':variant:') ? savedGlyphEntry(id) : undefined; return entry && entries.some(heading => heading.id === entry.radicalHeadingId) ? [entry] : []; }) : [];
   const q = normalize(query);
   const hanQuery = /\p{Script=Han}/u.test(query);
+  const pronunciation = hanziPronunciationSearch(query, pinyinOnly);
   const matchesQuery = (entry: LibraryEntry) => {
     if (!q) return true;
     // Plain (non-Pinyin) mode still honours pinyin input exactly like global
@@ -179,6 +183,7 @@ export function filterLibrary(entries: LibraryEntry[], query: string, strokeCoun
     // written forms of one recorded association set, so they still find each other.
     if (hanQuery && !pinyinOnly) return [entry.hanzi, ...relatedGroup(entry.hanzi), ...(kind === 'Characters' || kind === 'Components' ? sourceVariantGlyphs(entry.hanzi) : []), ...(kind === 'Strokes' ? [entry.note ?? ''] : []), ...radicalSearchGlyphs(entry.hanzi), ...(entry.kangxiIndex ? radicalFamily(entry.kangxiIndex)?.forms.flatMap(form => [form.character, ...form.aliases]) ?? [] : [])].join(' ').includes(normalizeHanziWhitespace(query).trim());
     const text = rowSearchText(entry, entry.hanzi, entry.pinyin, entry.meaning, entry.note);
+    if (pronunciation) return Number.isFinite(pronunciationTier(pronunciation, { hanzi: entry.hanzi, pinyin: text.readings.join('/') }));
     if (pinyinOnly) return text.readings.some(reading => pinyinReadingMatches(reading, query, pinyinExact));
     return text.text.includes(q) || text.readings.some(reading => pinyinReadingMatches(reading, query, false)) || Boolean(entry.kangxiIndex && normalize(radicalFamily(entry.kangxiIndex)?.forms.flatMap(form => [form.character, ...form.aliases]).join(' ') ?? '').includes(q));
   };
@@ -188,7 +193,7 @@ export function filterLibrary(entries: LibraryEntry[], query: string, strokeCoun
   // "Include fewer strokes" widens an exact stroke count into 1..count.
   const matchesStrokes = (entry: LibraryEntry) => matchesStrokeFilter(entry.strokes, strokeCount, strokesUpTo);
   const matched = [...entries, ...variants].filter(entry => (!saved || saved.has(entry.id)) && includeScript(entry.script, includeTraditional) && matchesQuery(entry) && matchesStrokes(entry) && (!sourceOnly || Boolean(entry.decomposition)) && matchesUsage(entry));
-  return kind ? sortByUsage(matched, kind, includeTraditional, rankSource) : matched;
+  return orderPronunciationMatches(kind ? sortByUsage(matched, kind, includeTraditional, rankSource) : matched, pronunciation);
 }
 export const LIBRARY_PAGE_SIZE = 48;
 export function libraryPage<T extends { id: string | number }>(entries: T[], page: number, size = LIBRARY_PAGE_SIZE, selectedId: string | number = '') {

@@ -59,7 +59,7 @@ describe('Header search across the library', () => {
     for (const query of ['有\n\n的\n\n放\n\n矢', '有 的 放 矢']) {
       expect(searchAll([word], query)).toContainEqual({ kind: 'Word', word });
       expect(searchAll([word], query, false, 20, 'hanzi')).toContainEqual({ kind: 'Word', word });
-      expect(searchAll([word], query, false, 20, 'pinyin')).toEqual([]);
+      expect(searchAll([word], query, false, 20, 'pinyin')).toContainEqual({ kind: 'Word', word });
     }
   });
   it('retains Traditional metadata on the exact lion search result', () => {

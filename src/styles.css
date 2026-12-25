@@ -1454,6 +1454,9 @@ html .global-search.global-search-expanded { --detail-sheet-default-width: 1040p
 .global-search-results .hero-search-hit { width: 100%; border: 0; border-bottom: 1px solid var(--border); border-radius: 0; background: transparent; cursor: pointer; text-align: left; }
 .global-search-results .hero-search-hit:last-child { border-bottom: 0; }
 .global-search-hint, .global-search .hero-search-empty { margin: 0; font-size: 11px; color: var(--muted-foreground); }
+.pronunciation-search-note { flex: 1 0 100%; width: 100%; min-width: 0; margin: 0; font-size: var(--hint-text-size); color: var(--muted-foreground); line-height: 1.6; }
+.pronunciation-search-group { grid-column: 1 / -1; min-width: 0; padding-block: 4px; font-size: var(--hint-text-size); font-weight: 600; color: var(--foreground); }
+.global-search-results > .pronunciation-search-group { padding: 8px 14px; background: var(--muted); border-bottom: 1px solid var(--border); }
 .global-search-foot { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-size: 10px; color: var(--muted-foreground); }
 /* Inside the Start page results box the count lines up with the result rows (14px inset), not the box edge. */
 .hero-search-results .global-search-foot { padding: 4px 4px 4px 14px; border-bottom: 1px solid var(--border); }

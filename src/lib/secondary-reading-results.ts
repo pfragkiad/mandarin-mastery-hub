@@ -2,6 +2,7 @@ import { reviewedReadingSenses } from './vocabulary-meaning';
 import type { MatchedMeaning } from './reviewed-translation-senses';
 import { primaryReading, readingMeaning } from './catalog-store';
 import { pinyinReadingMatches } from './pinyin-tones';
+import { hanziPronunciationSearch, pronunciationTier } from './hanzi-pronunciation-search';
 
 /**
  * Search results for secondary readings (owner rule, 2026-12-15; browser-safe).
@@ -25,11 +26,12 @@ const HAN = /\p{Script=Han}/u;
 export function secondaryReadingMatches(glyph: string, pinyin: string, query: string, mode: SecondaryMode = 'any'): { primary: boolean; secondary: string[] } {
   const none = { primary: true, secondary: [] as string[] };
   const q = normalize(query);
-  if (!q || HAN.test(query)) return none;
+  const pronunciation = hanziPronunciationSearch(query, mode === 'pinyin' || mode === 'exact');
+  if (!q || (HAN.test(query) && !pronunciation) || pronunciation && glyph.includes(pronunciation.written)) return none;
   const readings = (pinyin ?? '').split('/').map(part => part.trim().normalize('NFC')).filter(Boolean);
   const primary = primaryReading(glyph)?.normalize('NFC');
   if (readings.length < 2 || !primary || !readings.includes(primary)) return none;
-  const hit = (reading: string) => (mode !== 'english' && pinyinReadingMatches(reading, query, mode === 'exact'))
+  const hit = (reading: string) => pronunciation ? Number.isFinite(pronunciationTier(pronunciation, { hanzi: glyph, pinyin: reading })) : (mode !== 'english' && pinyinReadingMatches(reading, query, mode === 'exact'))
     || ((mode === 'any' || mode === 'english') && normalize(readingMeaning(glyph, reading) ?? '').includes(q));
   const secondary = readings.filter((reading, index) => reading !== primary && readings.indexOf(reading) === index && hit(reading));
   return secondary.length ? { primary: hit(primary), secondary } : none;

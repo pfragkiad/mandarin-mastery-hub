@@ -9,6 +9,7 @@ import { pinyinReadingMatches } from './pinyin-tones';
 import { normalizeHanziWhitespace } from './hanzi-whitespace';
 import { primaryReading, readingMeaning } from './catalog-store';
 import { secondaryReadingMatches, secondaryMeaningMatch } from './secondary-reading-results';
+import { hanziPronunciationSearch, pronunciationTier } from './hanzi-pronunciation-search';
 
 const normalize = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
@@ -119,6 +120,20 @@ export function searchAll(items: Word[], query: string, includeTraditional = fal
   query = normalizeHanziWhitespace(query);
   const q = normalize(query.trim());
   if (!q) return [];
+  const pronunciation = hanziPronunciationSearch(query, pinyinMode === 'pinyin' || pinyinMode === 'exact', items);
+  if (pronunciation) {
+    // Reuse the exact-reading search and its per-reading cards/ranks. Only the typed form
+    // receives containing-word expansion; a homophone never expands to its containing words.
+    const writtenHits = searchAll(items, pronunciation.written, includeTraditional, Infinity, 'hanzi', options)
+      .filter(hit => (hit.kind === 'Word' ? hit.word.hanzi : hit.hanzi).includes(pronunciation.written));
+    const soundHits = pronunciation.readings.flatMap(reading => searchAll(items, reading, includeTraditional, Infinity, 'exact', options));
+    const seen = new Set<string>();
+    return [...writtenHits, ...soundHits].filter(hit => {
+      const key = hit.kind === 'Word' ? `Word:${hit.word.id}` : `${hit.kind}:${hit.hanzi}:${hit.matchedReading ?? ''}`;
+      if (seen.has(key)) return false;
+      seen.add(key); return true;
+    }).sort((a, b) => pronunciationTier(pronunciation, a.kind === 'Word' ? a.word : a) - pronunciationTier(pronunciation, b.kind === 'Word' ? b.word : b)).slice(0, limit);
+  }
   // In pinyin modes the hanzi/meaning free text is dropped so only readings decide.
   const written = query.trim();
   // A query holding hanzi matches written forms only (the glyph and its sourced radical

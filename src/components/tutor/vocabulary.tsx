@@ -1,7 +1,9 @@
+import { hanziPronunciationSearch, orderPronunciationMatches } from '@/lib/hanzi-pronunciation-search';
+import { PronunciationSearchNote, PronunciationSearchLabel } from './pronunciation-search-label';
 import { orderLibrary, orderVocabulary, newShuffleSeed, type LibrarySort as Sort } from '@/lib/library-order';
 import { ReshuffleButton, type LibrarySortControl } from './library-sort';
 import { DetailSheet } from './detail-sheet';
-import { memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { Fragment, memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { CatalogPagination, StickyPagination } from './catalog-pagination';
 import { useLibraryDensity } from './use-library-density';
 import { useFooterFitColumns } from './use-footer-fit-columns';
@@ -63,7 +65,7 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
   const rowClass = rowList ? ' record-row-grid' : '';
   const wantedLevels = !initialWordId && tab !== 'phrase' && level !== 'All levels' ? parseSelectedLevels(level) : undefined;
   const wantedKey = wantedLevels?.join(',') ?? '';
-  const { items, bookmarkCollections, addWord, preferences, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency, wordFrequencyVersion, vocabularySummary } = useWorkspace();
+  const { items, bookmarkCollections, addWord, preferences, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency, wordFrequencyVersion, vocabularySummary, catalogVersion } = useWorkspace();
   // Wait for the requested level pool and frequency sidecar before mounting cards:
   // seed/partial records otherwise briefly display HSK order before frequency arrives.
   const [loadedPool, setLoadedPool] = useState<string | null>(null);
@@ -161,11 +163,12 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
   // Words: empirical word frequency is the default ('rank'), with HSK index ('hsk') beside it.
   // Phrases keep HSK index as 'rank' (no empirical phrase frequency); Idioms keep THUOCL rank.
   const wordSort = vocabularySort(sort, preferences.wordSort, kind);
+  const pronunciationSearch = useMemo(() => hanziPronunciationSearch(query, Boolean(py), kindItems), [query, py, kindItems, catalogVersion]);
   const filtered = useMemo(() => {
-    if (kind === 'idiom') return orderLibrary(unordered, wordSort, seed);
-    if (kind === 'word' && wordSort === 'rank') return sortWordsByFrequency(orderVocabulary(unordered, 'rank', seed), wordRankSource);
-    return orderVocabulary(unordered, wordSort === 'hsk' ? 'rank' : wordSort, seed);
-  }, [kind, unordered, wordSort, seed, wordRankSource, wordFrequencyVersion]);
+    if (kind === 'idiom') return orderPronunciationMatches(orderLibrary(unordered, wordSort, seed), pronunciationSearch);
+    if (kind === 'word' && wordSort === 'rank') return orderPronunciationMatches(sortWordsByFrequency(orderVocabulary(unordered, 'rank', seed), wordRankSource), pronunciationSearch);
+    return orderPronunciationMatches(orderVocabulary(unordered, wordSort === 'hsk' ? 'rank' : wordSort, seed), pronunciationSearch);
+  }, [kind, unordered, wordSort, seed, wordRankSource, wordFrequencyVersion, pronunciationSearch]);
   // Subtopic dropdown wherever this tab's records carry subtopics (Words, Idioms, and derived Phrases).
   const appliedSubtopic = subtopicById(subtopic);
   // Keep a directly linked entry reachable even when old browsing filters would
@@ -306,6 +309,7 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
       <PinyinSearchInput value={draft.q} onChange={q => patch({ q })} py={draft.py} onPyChange={py => patch({ py })} ariaLabel="Search vocabulary" placeholder="Search Chinese, pinyin, or meaning…"/>
     </>}</DraftFilterForm>
     <LibraryTools layout={{ list: listChoice, onChange: setListChoice }} sort={sortControl} flashcards={kind === 'idiom' ? { category: 'Idioms', ...playSaved, ...(collection !== 'All collections' ? { collection } : {}), ...(subtopic !== ALL_SUBTOPICS ? { subtopic } : {}), ...(band !== ALL_IDIOM_BANDS ? { usage: band } : {}), ...(band !== ALL_IDIOM_BANDS && bandUpTo === '1' ? { usageUpTo: '1' as const } : {}) } : { category: kind === 'phrase' ? 'Phrases' : 'Words', ...playSaved, ...(collection !== 'All collections' ? { collection } : {}), ...(subtopic !== ALL_SUBTOPICS ? { subtopic } : {}), ...(level !== 'All levels' ? { level } : {}), ...(pos !== 'All types' ? { pos } : {}), ...(kind === 'word' && appliedWordRank ? { usage: appliedWordRank, ...(bandUpTo === '1' ? { usageUpTo: '1' as const } : {}) } : {}), ...(kind === 'word' && appliedWordRank ? { rank: filterWordSource } : {}), ...(kind === 'phrase' && style && style !== 'All styles' ? { style } : {}) }} drawing={kind === 'word' ? { kind: 'Words', ...playSaved, ...(collection !== 'All collections' ? { collection } : {}), ...(level !== 'All levels' ? { level } : {}), ...(pos !== 'All types' ? { pos } : {}), ...(appliedWordRank ? { usage: appliedWordRank, ...(bandUpTo === '1' ? { usageUpTo: '1' as const, rank: filterWordSource } : { rank: filterWordSource }) } : {}) } : undefined}/>
+    <PronunciationSearchNote search={pronunciationSearch}/>
     <div className={`vocabulary-workspace ${cardRevealClass(preferences.cardReveal, preferences.gridMinimal)}`}>{/* Grid character hints (own `gridHints` switch, apart from lessons and detail cards, which sit outside this provider). */}<LessonHintsProvider enabled={preferences.gridHints === true} backLabel={label}><section className="catalog-results" aria-label={`${label} results`} aria-busy={!resultsReady}>
       {!resultsReady ? <div ref={gridFit} className={`word-grid vocab-grid ${gridKindClass} list-view library-list-view${rowClass} is-loading`}><GridCardPlaceholder/></div>
       : kind !== 'idiom' && gridError ? <div className="empty-state"><BookOpen size={32}/><h3>Could not load {label}.</h3><p>Please try opening Vocabulary again.</p></div>
@@ -313,7 +317,7 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
       : filtered.length ? <>
       <StickyPagination key={`sticky-${kind}`} label={`Page ${paged.current} / ${paged.pages}`} current={paged.current} pages={paged.pages} onPageChange={onPageChange ?? (() => undefined)} watchRef={topPaginationRef}/>
       <CatalogPagination top innerRef={topPaginationRef} {...paginationProps} mobileAction={wordSort === 'random' ? <ReshuffleButton onReshuffle={reshuffle}/> : undefined} />
-      <DetailLoading loading={sortLoading} variant="grid" gridClassName={`word-grid vocab-grid ${gridKindClass} list-view library-list-view${rowClass}`}><div data-bookmark-scope ref={gridFit} onClickCapture={capturePractice} className={`word-grid vocab-grid ${gridKindClass} list-view library-list-view${rowClass}`}>{paged.entries.map(w => <MemoWordCard word={w} rowList={rowList} key={w.id} rankSource={kind === 'word' ? wordRankSource : undefined} initiallyOpen={w.id === initialWordId} open={onWordOpen ? w.id === selectedWord?.id : undefined} revealed={peek.revealed.has(w.id)} pinyinRevealed={peek.pinyinRevealed.has(w.id)} onReveal={onWordOpen ? revealGridCard : undefined} onClose={onWordOpen ? closeGridCard : undefined} onOpenDetails={onWordOpen ? openGridCardDetails : undefined}/>)}</div></DetailLoading>
+      <DetailLoading loading={sortLoading} variant="grid" gridClassName={`word-grid vocab-grid ${gridKindClass} list-view library-list-view${rowClass}`}><div data-bookmark-scope ref={gridFit} onClickCapture={capturePractice} className={`word-grid vocab-grid ${gridKindClass} list-view library-list-view${rowClass}`}>{paged.entries.map((w, index) => <Fragment key={w.id}><PronunciationSearchLabel search={pronunciationSearch} record={w} previous={paged.entries[index - 1]}/><MemoWordCard word={w} rowList={rowList} key={w.id} rankSource={kind === 'word' ? wordRankSource : undefined} initiallyOpen={w.id === initialWordId} open={onWordOpen ? w.id === selectedWord?.id : undefined} revealed={peek.revealed.has(w.id)} pinyinRevealed={peek.pinyinRevealed.has(w.id)} onReveal={onWordOpen ? revealGridCard : undefined} onClose={onWordOpen ? closeGridCard : undefined} onOpenDetails={onWordOpen ? openGridCardDetails : undefined}/></Fragment>)}</div></DetailLoading>
       <CatalogPagination {...paginationProps} />
     </> : <div className="empty-state"><BookOpen size={32}/><h3>{status === 'Saved words' ? 'A place for your favorite words.' : `No ${label} found.`}</h3><p>{status === 'Saved words' ? 'Your bookmarked vocabulary will be right here.' : 'Try another meaning, Chinese character, or pinyin.'}</p>{activeFilters && <Button variant="outline" onClick={reset}>Clear filters</Button>}</div>}
     </section></LessonHintsProvider></div>{onWordOpen && linkedWord && (() => { const index = filtered.findIndex(w => w.id === linkedWord.id); const step = (i: number) => { const target = filtered[i]; if (target) void detailLoading.run(target.id, () => onWordOpen(target.id, Math.floor(i / paged.size) + 1)); }; return <DetailSheet open originFromHistory title={`Details for ${linkedWord.hanzi}`} label={linkedWord.hanzi} position={index} total={filtered.length} previousLabel={kind !== 'phrase' && index > 0 ? filtered[index - 1]?.hanzi : undefined} nextLabel={kind !== 'phrase' && index >= 0 ? filtered[index + 1]?.hanzi : undefined} gridAction={gridShortcut} onClose={() => { onWordOpen(null, paged.current); focusRecordCard(linkedWord.id); }} onPrevious={index > 0 ? () => step(index - 1) : undefined} onNext={index >= 0 && index < filtered.length - 1 ? () => step(index + 1) : undefined}><DetailLoading loading={detailLoading}><section className="catalog-detail word-detail-panel"><WordDetailContent key={linkedWord.id} word={linkedWord} rankSource={kind === 'word' ? wordRankSource : undefined}/></section></DetailLoading></DetailSheet>; })()}

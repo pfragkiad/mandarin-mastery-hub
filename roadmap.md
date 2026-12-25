@@ -61,3 +61,8 @@
 - [x] Preserve all tile badges (including 1–1) in Minimal; hide only the requested text pills.
 - [x] Keep Filters Reset/Apply visible with default, draft and applied-state eligibility; verify quiet disabled Apply.
 - [x] Make View controls immediate with a persistent Reset-to-defaults button; verify both libraries and panel sizes.
+
+## Hanzi input in Pinyin search
+- [x] Share exact recorded-reading matching across Glyphs, Vocabulary and Search everything; containing words only for the typed Hanzi.
+- [x] Keep typed forms first, then containing words, then primary and other same-tone reading groups with clear labels.
+- [x] Test ordering, tone discrimination, other readings and missing readings; 163 focused tests passed and both grids/global search verified wide and narrow.

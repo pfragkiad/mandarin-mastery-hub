@@ -1,4 +1,6 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { hanziPronunciationSearch } from '@/lib/hanzi-pronunciation-search';
+import { PronunciationSearchNote, PronunciationSearchLabel } from './pronunciation-search-label';
+import { Fragment, useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate, useRouter } from '@tanstack/react-router';
 import { PenLine } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -122,7 +124,8 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
     return { ...byTab, secondaryCount };
   }, [allHits, applied, hideSecondary]);
   const secondaryToggle = groups.secondaryCount > 0 ? <Button type="button" variant="ghost" size="sm" className={`stroke-pill sound-secondary-toggle${hideSecondary ? '' : ' is-on'}`} aria-pressed={!hideSecondary} onClick={() => setHideSecondary(!hideSecondary)} title={hideSecondary ? 'Secondary readings are hidden. Click to also list characters that match this search only through a secondary reading.' : 'Click to hide rows for characters that match this search through a secondary reading.'}>Secondary entries</Button> : null;
-  const active = tab && groups[tab].length ? tab : SEARCH_TABS.find(item => groups[item.id].length)?.id;
+  const pronunciationSearch = useMemo(() => hanziPronunciationSearch(applied.query, applied.py !== 'any', searchItems), [applied, searchItems, catalogVersion]);
+  const active = tab && groups[tab].length ? tab : pronunciationSearch && groups.character.some(hit => hit.kind !== 'Word' && hit.hanzi === pronunciationSearch.written) ? 'character' : SEARCH_TABS.find(item => groups[item.id].length)?.id;
   const tabHits = active ? groups[active] : [];
   const pages = Math.max(1, Math.ceil(tabHits.length / density.size));
   const current = Math.min(page, pages);
@@ -159,8 +162,9 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
       e.preventDefault();
       if (changed) apply(); else if (hits[0]) openHit(hits[0]);
     }}/></SearchBoxActionsContext.Provider><div className="global-search-actions">{/* Can't type it? Draw it: opens the Hanzi finder. */}<Button type="button" variant="outline" className="global-search-draw" title="Draw a character to find it" aria-label="Draw a character to find it" onClick={() => { close(); navigate({ to: '/finder' }); }}><PenLine/><span className="sr-only sm:not-sr-only">Draw</span></Button></div></form>
+    <PronunciationSearchNote search={pronunciationSearch}/>
     {applied.query.trim() !== '' && allHits.length > 0 && <ExampleTabBar sections={SEARCH_TABS.filter(item => groups[item.id].length > 0).map(item => ({ ...item, count: groups[item.id].length }))} active={active} panelId="global-search-panel" onSelect={selectTab} label="Result kinds" trailing={secondaryToggle}/>}
-    {applied.query.trim() === '' ? <p className="global-search-hint">Type, then press Apply or Enter to search. Press Enter again to open the first result.</p> : hits.length ? <div ref={results} id="global-search-panel" className="global-search-results" role="listbox" aria-label="Search results"><IncrementalList items={hits} resetKey={`${applied.query}\0${applied.py}\0${active}\0${current}\0${density.size}`} chunk={resultChunk} renderItem={hit => <div key={hit.kind === 'Word' ? `w-${hit.word.id}` : `${hit.kind}-${hit.hanzi}${hit.matchedReading ? `-${hit.matchedReading}` : ''}`} className="hero-search-hit search-hit" role="option" tabIndex={0} aria-selected={false} onClick={event => { if (!rowControl(event.target, event.currentTarget)) openHit(hit); }} onKeyDown={event => { if (event.key === 'Enter' && event.target === event.currentTarget) openHit(hit); }}><SearchHitContent hit={hit} interactive/></div>}/></div> : <p className="hero-search-empty">No matches yet — try a character, pinyin, or English meaning.</p>}
+    {applied.query.trim() === '' ? <p className="global-search-hint">Type, then press Apply or Enter to search. Press Enter again to open the first result.</p> : hits.length ? <div ref={results} id="global-search-panel" className="global-search-results" role="listbox" aria-label="Search results"><IncrementalList items={hits} resetKey={`${applied.query}\0${applied.py}\0${active}\0${current}\0${density.size}`} chunk={resultChunk} renderItem={hit => <Fragment key={hit.kind === 'Word' ? `w-${hit.word.id}` : `${hit.kind}-${hit.hanzi}${hit.matchedReading ? `-${hit.matchedReading}` : ''}`}><PronunciationSearchLabel search={pronunciationSearch} record={hit.kind === 'Word' ? hit.word : hit} previous={(() => { const previous = hits[hits.indexOf(hit) - 1]; return previous?.kind === 'Word' ? previous.word : previous; })()}/><div className="hero-search-hit search-hit" role="option" tabIndex={0} aria-selected={false} onClick={event => { if (!rowControl(event.target, event.currentTarget)) openHit(hit); }} onKeyDown={event => { if (event.key === 'Enter' && event.target === event.currentTarget) openHit(hit); }}><SearchHitContent hit={hit} interactive/></div></Fragment>}/></div> : <p className="hero-search-empty">No matches yet — try a character, pinyin, or English meaning.</p>}
     {applied.query.trim() !== '' && hits.length > 0 && <div className="global-search-foot global-search-pager"><CatalogPagination total={tabHits.length} current={current} pages={pages} range={`${(current - 1) * density.size + 1}–${Math.min(current * density.size, tabHits.length)}`} perPage={density.size} onPerPageChange={density.onPerPageChange} onPageChange={changePage} showShortcuts={false}/></div>}
     <DetailSheetResizeHandle resize={resize} label="Resize search window" corner/>
   </DialogContent></Dialog>;
