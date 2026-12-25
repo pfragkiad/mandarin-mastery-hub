@@ -7630,12 +7630,11 @@ html:root .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-p
 .stroke-side-pin[aria-pressed='true'] { color: var(--primary); }
 .stroke-side-close { border: 1px solid color-mix(in srgb, var(--primary) 35%, var(--border)); background: color-mix(in srgb, var(--primary) 12%, transparent); color: var(--primary); }
 .stroke-side-close > .stroke-side-close-aside { display: none; }
-/* Collapsed/floating layout: follow the actual canvas, not its containing column.
-   Estimated readable floor: 340px with the 104px thumbnail and nine stroke segments.
-   The minimum is tentative, not a mockup constraint; review with longer readings/statuses.
-   The container cap always wins on narrow screens. Docked cards remain independent. */
+/* Fill the writing column: stacked layouts give the progress card the available
+   width, while wide layouts constrain it to their fixed left track. Canvas size
+   and Strokes visibility remain independent of the progress card's width. */
 .practice-embedded .practice-body > .practice-progress-row {
-  width: min(100%, max(var(--practice-canvas-width, 380px), 340px));
+  width: 100%;
   max-width: 100%;
   margin-inline: auto;
   justify-self: center;
