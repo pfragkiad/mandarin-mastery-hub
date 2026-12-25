@@ -8074,6 +8074,8 @@ html:root .search-hit .hit-meaning .meaning-reading .tile-speaker { width: 26px;
    button that quietly disappeared. */
 .card-source-unavailable { display: inline-flex; align-items: center; justify-content: center; gap: 10px; cursor: default; color: var(--muted-foreground); border-radius: var(--control-radius); }
 .card-source-icon-frame { position: relative; display: inline-grid; place-items: center; }
+/* Two diagonals keep the unavailable mark distinct from a diagonal pen icon. */
+.card-source-icon-frame::before,
 .card-source-icon-frame::after {
   content: '';
   position: absolute;
@@ -8086,6 +8088,7 @@ html:root .search-hit .hit-meaning .meaning-reading .tile-speaker { width: 26px;
   transform: translate(-50%, -50%) rotate(-45deg);
   pointer-events: none;
 }
+.card-source-icon-frame::before { transform: translate(-50%, -50%) rotate(45deg); }
 html:root .card-side-rail .card-source-unavailable { opacity: .6; }
 /* The rail's generic indicator-span rule would size this slot to the bare icon; keep it the
    same box as the enabled section buttons beside it. */
