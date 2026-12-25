@@ -1,4 +1,6 @@
 # Current request
+- [x] Keep detail-heading identity pills clear of translations; shared heading regression tests and narrow/wide browser checks pass.
+- [x] Move identity pills directly from the pinyin line to below the translation; checked 922 actual pointer resizes pixel by pixel in both directions and optimized-CSS transitions.
 - [x] Keep shared record backdrops unblurred at every width with stronger dimming.
 - [x] Hide the background grid completely while the visible writing mode is Recall.
 - [x] Add and verify the shared Structure names toggle for compact decomposition views.

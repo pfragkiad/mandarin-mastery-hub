@@ -1211,6 +1211,9 @@ this keeps the number right beside the stroke tile. */
 /* Detail heading pills sit consecutively right after the pinyin + audio controls; only the
    bookmark (.catalog-detail-state) pins to the far right. */
 .catalog-detail-pills { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; flex-shrink: 0; }
+/* The whole identity group leaves the reading line at once; never create an
+   intermediate identity-only line above the translation. */
+.catalog-detail-pinyin-row > .catalog-detail-pills { flex-wrap: nowrap; }
 .catalog-detail-pills.has-state-control { flex-wrap: wrap; justify-content: flex-end; max-width: 100%; }
 .catalog-detail-state { margin-left: auto; flex: none; display: inline-flex; align-items: center; gap: 8px; }
 /* Prominent top-right bookmark on detail forms, top-aligned with the pinyin + pills row. */
@@ -2745,7 +2748,9 @@ html :is(.game-setup, .game-range-popover) .game-range-done[data-ui-button]:hove
 /* Title hero row: main hanzi (with optional source ⓘ / aside) on the left and the reading +
    pills + translation column beside it; wraps cleanly below for long phrases or narrow cards. */
 .catalog-detail-glyph-row { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 10px 14px; width: 100%; max-width: 100%; }
-.catalog-detail-info { flex: 1 1 200px; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+/* Reading, translation and any relocated identity pills own content-sized rows.
+   Never shrink a row's reserved height while its wrapped contents remain visible. */
+.catalog-detail-info { flex: 1 1 200px; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr); grid-auto-rows: max-content; align-content: start; gap: 3px; }
 .catalog-detail-top-row { display: flex; align-items: center; gap: 8px; width: 100%; min-width: 0; }
 .catalog-detail-info > h2 { margin-top: 0; max-width: none; }
 /* Source ⓘ stays snug against the glyph box rather than taking the full info-column gap. */
@@ -7420,7 +7425,7 @@ html:root .practice-kind.practice-kind {
 
 /* Identity pills that no longer fit beside the reading sit below the translation
    (record-detail-title.tsx), keeping pinyin + audio directly above the meaning. */
-.catalog-detail-info > .catalog-detail-pills.is-below { align-self: flex-start; flex-shrink: 1; max-width: 100%; margin-top: 6px; }
+.catalog-detail-info > .catalog-detail-pills.is-below { align-self: start; justify-self: start; min-width: 0; max-width: 100%; margin-top: 6px; }
 /* The detail bookmark wears the same thin border as the audio capsule and the card-side buttons. */
 html:root .catalog-detail-state > .detail-bookmark-action { width: 36px; height: 36px; border: 1px solid var(--border); }
 html:root .catalog-detail-state > .detail-bookmark-action > svg { width: 20px; height: 20px; }

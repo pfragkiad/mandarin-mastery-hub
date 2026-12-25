@@ -1,10 +1,48 @@
 import { fireEvent, render, waitFor } from '@testing-library/react';
 import { describe, expect, it, vi } from 'vitest';
-import { RecordDetailTitle } from './record-detail-title';
+import { detailInlineWidth, RecordDetailTitle } from './record-detail-title';
 
 const head = (container: HTMLElement) => container.querySelector('.catalog-detail-head') as HTMLElement;
 
 describe('Record detail heading', () => {
+  it('measures the full reading line even when its wrappers are already narrowed or have no box', () => {
+    const { container } = render(<span className="catalog-detail-reading"><span className="multi-reading"><span className="multi-reading-part"><span>chē</span><button>Audio</button></span><button>+1 reading</button></span></span>);
+    const reading = container.querySelector<HTMLElement>('.catalog-detail-reading')!;
+    const group = reading.querySelector<HTMLElement>('.multi-reading')!;
+    const part = reading.querySelector<HTMLElement>('.multi-reading-part')!;
+    reading.style.columnGap = '8px';
+    group.style.columnGap = '8px';
+    part.style.columnGap = '8px';
+    for (const wrapper of [reading, group, part]) Object.defineProperty(wrapper, 'offsetWidth', { configurable: true, value: 0 });
+    for (const [element, width] of [[part.children[0], 32.25], [part.children[1], 70.5], [group.children[1], 84.5]] as const) {
+      Object.defineProperty(element, 'offsetWidth', { value: Math.round(width) });
+      vi.spyOn(element!, 'getBoundingClientRect').mockReturnValue({ width } as DOMRect);
+    }
+    expect(detailInlineWidth(reading)).toBe(203.25);
+  });
+  it('moves identity pills straight below the translation when fractional widths exceed the reading row', () => {
+    const width = (element: HTMLElement) => element.matches('.catalog-detail-pinyin-row') ? 247.5
+      : element.matches('.pinyin') ? 32.25
+      : element.matches('.catalog-detail-audio-group') ? 70.5
+      : element.matches('.more-readings-badge') ? 84.5
+      : element.matches('.catalog-detail-pill') ? 60.375 : 0;
+    const bounds = vi.spyOn(HTMLElement.prototype, 'getBoundingClientRect').mockImplementation(function (this: HTMLElement) {
+      return { width: width(this) } as DOMRect;
+    });
+    const rounded = vi.spyOn(HTMLElement.prototype, 'offsetWidth', 'get').mockImplementation(function (this: HTMLElement) {
+      return Math.round(width(this));
+    });
+    try {
+      const { container } = render(<RecordDetailTitle hanzi="车" meaning="car; vehicle" pill={<span>Radical #159</span>} pinyinContent={<span className="multi-reading"><span className="multi-reading-part"><span className="pinyin">chē</span><span className="catalog-detail-audio-group">Audio</span></span><button className="more-readings-badge">+1 reading</button></span>}/>);
+      const info = container.querySelector('.catalog-detail-info')!;
+      expect(info.querySelector(':scope > .catalog-detail-pills.is-below')).not.toBeNull();
+      expect(info.querySelector('.catalog-detail-pinyin-row > .catalog-detail-pills')).toBeNull();
+      expect(info.querySelector('h2')?.nextElementSibling).toHaveClass('catalog-detail-pills');
+    } finally {
+      bounds.mockRestore();
+      rounded.mockRestore();
+    }
+  });
   it('starts full facts folded by default and toggles them without changing the card face', () => {
     const { getByRole, queryByText } = render(<RecordDetailTitle hanzi="很" metadataSummary={<span>Written #88</span>} metadataDetails={<dl><dt>Stroke count</dt><dd>9</dd></dl>}/>);
     expect(queryByText('Stroke count')).toBeNull();

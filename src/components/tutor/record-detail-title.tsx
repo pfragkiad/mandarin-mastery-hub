@@ -10,6 +10,17 @@ import { MeaningText } from './meaning-text';
 import { SourceInfo } from './source-info';
 import { CopyHanzi } from './copy-hanzi';
 
+/** Reading wrappers may already be wrapped or display:contents. Their current box width
+ * is not their one-line requirement: sum the actual reading/audio/badge parts instead. */
+export function detailInlineWidth(element: HTMLElement): number {
+  // Keep fractional CSS pixels: rounding each item separately can accept a line
+  // that is a fraction too wide, creating the unwanted intermediate pill row.
+  if (!element.matches('.catalog-detail-reading, .multi-reading, .multi-reading-part')) return element.getBoundingClientRect().width;
+  const children = Array.from(element.children).filter((child): child is HTMLElement => child instanceof HTMLElement);
+  const gap = parseFloat(getComputedStyle(element).columnGap) || 0;
+  return children.reduce((width, child) => width + detailInlineWidth(child), 0) + gap * Math.max(0, children.length - 1);
+}
+
 /** Shared heading for every detail form: the main hanzi hero on the left, with pinyin, audio
  *  controls and identity pills consecutively along its top-right line, the bookmark alone at
  *  the far right, and the translation directly below (wrapping cleanly without the pinyin).
@@ -105,11 +116,16 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
       const gapOf = (el: Element) => parseFloat(getComputedStyle(el).columnGap) || 0;
       const lineWidth = (el: Element, skip?: Element) => {
         const items = Array.from(el.children).filter((c): c is HTMLElement => c instanceof HTMLElement && c !== skip);
-        return items.reduce((sum, c) => sum + c.offsetWidth, 0) + gapOf(el) * Math.max(0, items.length - 1);
+        return items.reduce((sum, c) => sum + detailInlineWidth(c), 0) + gapOf(el) * Math.max(0, items.length - 1);
       };
       const others = lineWidth(row, pills);
       const needed = others + (others > 0 ? gapOf(row) : 0) + lineWidth(pills);
-      setPillsBelow(needed > row.clientWidth + 0.5);
+      const style = getComputedStyle(row);
+      const available = row.getBoundingClientRect().width - (parseFloat(style.paddingLeft) || 0) - (parseFloat(style.paddingRight) || 0) - (parseFloat(style.borderLeftWidth) || 0) - (parseFloat(style.borderRightWidth) || 0);
+      // Narrow layouts give the corner its own row (or put all data under the tile).
+      // Do not use that newly freed space to move identity pills back above the
+      // translation: narrowing has one transition, not a second reversal.
+      setPillsBelow(cornerAboveReading || infoBelow || needed > available);
     };
     measure();
     if (typeof ResizeObserver === 'undefined') return;
