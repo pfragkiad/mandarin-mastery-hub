@@ -142,34 +142,8 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
   const heroRowRef = useRef<HTMLDivElement>(null);
   const infoRef = useRef<HTMLDivElement>(null);
   const stateRef = useRef<HTMLSpanElement>(null);
-  const summaryRef = useRef<HTMLDivElement>(null);
-  const [summaryBelow, setSummaryBelow] = useState(false);
   const [metadataOpen, setMetadataOpen] = useState(!metadataCollapsed);
   useEffect(() => { setMetadataOpen(!metadataCollapsed); }, [metadataCollapsed, hanzi]);
-  // Move only the lowest-priority summary first, not the reading/translation. Measure the
-  // actual translation lines and intrinsic summary width independently of its current slot.
-  useLayoutEffect(() => {
-    if (!metadataDetails) return;
-    const measure = () => {
-      const info = infoRef.current; const summary = summaryRef.current;
-      if (!info || !summary) return;
-      const translation = info.querySelector<HTMLElement>('h2, .reading-meanings');
-      const lineHeight = translation ? parseFloat(getComputedStyle(translation).lineHeight) : 0;
-      const twoLines = Boolean(translation && lineHeight > 0 && translation.offsetHeight > lineHeight * 1.5);
-      const items = Array.from(summary.children).filter((item): item is HTMLElement => item instanceof HTMLElement);
-      const gap = parseFloat(getComputedStyle(summary).columnGap) || 0;
-      const needed = items.reduce((width, item) => width + item.scrollWidth, 0) + gap * Math.max(0, items.length - 1);
-      // The summary is below the reading/translation rows, so it may use the
-      // full info width beneath the view selector and bookmark's reserved column.
-      setSummaryBelow(infoBelow || twoLines || needed > info.clientWidth);
-    };
-    measure();
-    if (typeof ResizeObserver === 'undefined') return;
-    const observer = new ResizeObserver(measure);
-    for (const element of [infoRef.current, summaryRef.current, infoRef.current?.querySelector('h2, .reading-meanings')]) if (element) observer.observe(element);
-    void document.fonts?.ready.then(measure);
-    return () => observer.disconnect();
-  });
   const [infoBelow, setInfoBelow] = useState(false);
   const [cornerAboveReading, setCornerAboveReading] = useState(false);
   // The pills after the audio controls don't all fit on the first line beside the corner: they
@@ -253,7 +227,7 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
     {pill && <span className="catalog-detail-pill">{pill}</span>}
   </span>;
   const audioControls = (audio || chartLink) && <AudioControlGroup>{audio}{chartLink}</AudioControlGroup>;
-  const summary = metadataDetails && <div ref={summaryRef} className="record-metadata-summary">
+  const summary = metadataDetails && <div className="record-metadata-summary">
     {metadataSummary}
     {metadataDetails && <CollapsibleTrigger asChild><Button variant="ghost" size="sm" className="record-metadata-trigger">Facts<ChevronDown className={metadataOpen ? 'is-open' : ''}/></Button></CollapsibleTrigger>}
   </div>;
@@ -307,10 +281,11 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
           </div>}
           {meaningContent ?? <h2><MeaningText text={meaning || meaningFallback} qualifierPills="senses"/>{meaningExtra}</h2>}
           {pillsBelow && canMovePills && identityPills}
-          {!summaryBelow && summary}
+          {/* Facts follow the translation block at every width; they wrap in place,
+              never relocate independently to the tile’s left edge. */}
+          {summary}
         </div>
       </div>
-      {summaryBelow && summary}
       {meaningNote && <p className="catalog-detail-meaning-note">{meaningNote}</p>}
     </div>
     {metadataDetails && <CollapsibleContent className="record-metadata-drawer">{metadataDetails}</CollapsibleContent>}
