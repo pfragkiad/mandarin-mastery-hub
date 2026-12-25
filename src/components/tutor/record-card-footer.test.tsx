@@ -56,6 +56,16 @@ it('shared writing actions retain an exact stroke target rather than substitutin
   expect(screen.getByRole('link', { name: 'Trace ㇐' }).getAttribute('href')).toBe('/strokes?stroke=%E3%87%90&mode=trace');
   expect(screen.getByRole('link', { name: 'Recall ㇐' }).getAttribute('href')).toBe('/strokes?stroke=%E3%87%90&mode=recall');
 });
+it('stroke cards without a recorded representative keep disabled slashed writing actions', () => {
+  render(<RecordCardFooter metadata="" hanzi="㇘" practice={{ stroke: '㇘' }} bookmarked={false} onBookmark={vi.fn()} hideBookmark onDetails={vi.fn()}/>);
+  for (const mode of ['Trace', 'Recall']) {
+    const button = screen.getByRole('button', { name: `${mode} ㇘` });
+    expect(button).toBeDisabled();
+    expect(button.querySelector('.card-source-icon-frame > svg')).not.toBeNull();
+    expect(screen.queryByRole('link', { name: `${mode} ㇘` })).toBeNull();
+  }
+  expect(screen.getByRole('button', { name: 'Open details for ㇘' })).toBeEnabled();
+});
 it('full cards open their exact detail through the primary action and keep practice destinations', () => {
   const open = vi.fn();
   render(<RecordCardFooter metadata="" hanzi="好" bookmarked={false} onBookmark={vi.fn()} hideBookmark onDetails={open}/>);

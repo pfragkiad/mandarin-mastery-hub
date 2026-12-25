@@ -740,7 +740,7 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
   const rowTools = <RecordRowTools
         hanzi={entry.hanzi}
         bookmark={<RailBookmark recordId={entry.id} hanzi={entry.hanzi} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)}/>}
-        pinned={!(kind === 'Strokes' && !strokeWritable(entry.hanzi)) && <CardPracticeActions hanzi={entry.hanzi} practice={kind === 'Strokes' ? { stroke: entry.hanzi } : { character: entry.hanzi, ...(entry.radicalVariant ? { family: entry.kangxiIndex, variant: entry.radicalVariant } : {}) }}/>}
+        pinned={<CardPracticeActions hanzi={entry.hanzi} practice={kind === 'Strokes' ? { stroke: entry.hanzi } : { character: entry.hanzi, ...(entry.radicalVariant ? { family: entry.kangxiIndex, variant: entry.radicalVariant } : {}) }}/>}
         rest={<>
           {railIndicators}
           {kind === 'Characters' && preferences.cardExamplesLinks === true && <DetailWebAction hanzi={entry.hanzi} internetSearch={externalExampleSources(entry.hanzi)[0]}/>}
@@ -760,7 +760,7 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
       <RecordRowToggle hanzi={entry.hanzi} open={rowOpen} onToggle={() => setRowOpen(value => !value)} senses={rowMore}/>
       {rowOpen && rowMore.length > 0 && <RecordRowSenses senses={rowMore}/>}
     </> : <>
-    <RecordCardFooter internetSearch={kind === 'Characters' && preferences.cardExamplesLinks === true ? externalExampleSources(entry.hanzi)[0] : undefined} footerRef={footerRef} practice={kind === 'Strokes' ? { stroke: entry.hanzi } : { character: entry.hanzi, ...(entry.radicalVariant ? { family: entry.kangxiIndex, variant: entry.radicalVariant } : {}) }} metadata={metadata} hanzi={entry.hanzi} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)} hideBookmark hidePractice={kind === 'Strokes' && !strokeWritable(entry.hanzi)} onDetails={onDetails ? () => onDetails(entry.id, entry.matchedReading) : () => onSelect(entry.id)}/>
+    <RecordCardFooter internetSearch={kind === 'Characters' && preferences.cardExamplesLinks === true ? externalExampleSources(entry.hanzi)[0] : undefined} footerRef={footerRef} practice={kind === 'Strokes' ? { stroke: entry.hanzi } : { character: entry.hanzi, ...(entry.radicalVariant ? { family: entry.kangxiIndex, variant: entry.radicalVariant } : {}) }} metadata={metadata} hanzi={entry.hanzi} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)} hideBookmark onDetails={onDetails ? () => onDetails(entry.id, entry.matchedReading) : () => onSelect(entry.id)}/>
     {hasSideRail && <CardSideRail recordId={entry.id} hanzi={entry.hanzi} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)} indicators={railIndicators}/>}
     </>}
     {rowList && hasAdditionalForms && <div className="record-row-forms">

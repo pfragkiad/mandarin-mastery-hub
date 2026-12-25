@@ -9,6 +9,7 @@ import { DEFAULT_COLLECTION_ID } from '@/lib/collections';
 import { ExpertPracticeIcon, PracticeIcon } from './practice-icons';
 import { useRailHanziTop } from './use-rail-hanzi-top';
 import { drawUnavailable } from '@/lib/stroke-availability';
+import { strokeWritable } from '@/lib/stroke-examples';
 import { requestDetailSectionScroll } from '@/lib/detail-section-scroll';
 import { Link } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
@@ -345,9 +346,10 @@ export function CardPracticeAction({ hanzi, mode, practice, onNavigate, onPracti
   const recall = mode === 'recall';
   const label = recall ? 'Recall' : 'Trace';
   const Icon = recall ? ExpertPracticeIcon : PracticeIcon;
-  // Confirmed absence of a handwriting outline (never for strokes, which have their own
-  // rule): the action stays in its place, disabled and struck through like the Draw tab.
-  if (!practice?.stroke && drawUnavailable(practice?.character ?? hanzi)) return <Button variant="outline" size="sm" disabled className={`${recall ? 'card-expert-action' : 'card-practice-action'} is-draw-unavailable`} aria-label={`${label} ${hanzi}`} title={`No stroke order recorded for ${hanzi}`}><span className="card-source-icon-frame"><Icon aria-hidden="true"/></span><span className="card-action-label">{label}</span></Button>;
+  // Strokes require an exact recorded representative occurrence; characters use their
+  // own outline availability. Both retain disabled, slashed actions rather than hiding them.
+  const unavailable = practice?.stroke ? !strokeWritable(practice.stroke) : drawUnavailable(practice?.character ?? hanzi);
+  if (unavailable) return <Button variant="outline" size="sm" disabled className={`${recall ? 'card-expert-action' : 'card-practice-action'} is-draw-unavailable`} aria-label={`${label} ${hanzi}`} title={practice?.stroke ? `No representative brush outline recorded for ${hanzi}` : `No stroke order recorded for ${hanzi}`}><span className="card-source-icon-frame"><Icon aria-hidden="true"/></span><span className="card-action-label">{label}</span></Button>;
   if (onPractice) return <Button variant="outline" size="sm" className={recall ? 'card-expert-action' : 'card-practice-action'} aria-label={`${label} ${hanzi}`} title={`${label} ${hanzi}`} onClick={() => { onNavigate?.(); onPractice(mode); }}><Icon aria-hidden="true"/><span className="card-action-label">{label}</span></Button>;
   // Hints know the exact containing vocabulary record; bypass headword resolution
   // so duplicate spellings retain their identity and the tapped character's position.
