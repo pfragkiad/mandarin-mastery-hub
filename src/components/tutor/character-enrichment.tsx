@@ -60,6 +60,8 @@ export function RecordedDecomposition({ character, tree, status, record }: { cha
   // Every source starts Minimal at every width; an explicit choice remains
   // independent of the other sources, without changing depth or data.
   const [minimal, setMinimal] = useState<Record<string, boolean>>({});
+  // Hanzi only hides row facts, not the tiles, their badges or source-bound trees.
+  const [hanziOnly, setHanziOnly] = useState<Record<string, boolean>>({});
   const generation = useRef(0);
   useEffect(() => { generation.current++; setFullTree(null); setFullAlternatives({}); setLoading(null); }, [character, tree, record]);
   const displayTree = fullTree ?? tree;
@@ -79,7 +81,7 @@ export function RecordedDecomposition({ character, tree, status, record }: { cha
   // A look-alike that only stands in for another shape (王 in 聽) drops its own reading and meaning.
   const standIns = useHanziStandIns(character, hasHanziStructure && !matchesGSource ? tree : undefined, alternatives);
   const treesRef = useRef<HTMLDivElement | null>(null);
-  const presentationClass = (target: 'hanzi' | number) => [structureNames[target] ? '' : 'hide-structure-names', (minimal[target] ?? true) ? 'decomposition-minimal' : ''].filter(Boolean).join(' ');
+  const presentationClass = (target: 'hanzi' | number) => [structureNames[target] ? '' : 'hide-structure-names', (minimal[target] ?? true) ? 'decomposition-minimal' : '', hanziOnly[target] ? 'decomposition-hanzi-only' : ''].filter(Boolean).join(' ');
   useSharedLabelColumn(treesRef, `${character}|${record ? 'enriched' : 'plain'}|${alternatives.length}|${matchesGSource}|${Boolean(fullTree)}|${Object.keys(fullAlternatives).join(",")}`);
   if (!hasHanziStructure && !alternatives.length) return null;
   // One (i) per breakdown (owner-requested merge): the first heading's note also carries what
@@ -129,6 +131,7 @@ export function RecordedDecomposition({ character, tree, status, record }: { cha
       </span>
       <label className="decomposition-structure-switch" title="Show or hide rows that only name the structure, such as Left–right or Top–bottom"><Switch checked={structureNames[target] ?? false} onCheckedChange={checked => setStructureNames(previous => ({ ...previous, [target]: checked }))} aria-label="Structure names"/><span>Structure names</span></label>
       <label className="decomposition-structure-switch" title="Hide extra reading, meaning, Radical and Traditional pills; keep text, audio and corner badges"><Switch checked={minimal[target] ?? true} onCheckedChange={checked => setMinimal(previous => ({ ...previous, [target]: checked }))} aria-label="Minimal"/><span>Minimal</span></label>
+      <label className="decomposition-structure-switch" title="Hide pinyin and translations; keep Hanzi tiles and clickable corner badges"><Switch checked={hanziOnly[target] ?? false} onCheckedChange={checked => setHanziOnly(previous => ({ ...previous, [target]: checked }))} aria-label="Hanzi only"/><span>Hanzi only</span></label>
     </span>;
   }
   return <div ref={treesRef} className="decomposition-trees">

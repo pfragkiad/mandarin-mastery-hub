@@ -13,6 +13,26 @@ vi.mock('./source-info', () => ({ SourceInfo: () => null }));
 
 /** Verify the shared renderer hides duplicate display without changing strict source parsing. */
 describe('modified-source duplicate presentation', () => {
+  it('toggles Hanzi only independently without changing Minimal or source trees', () => {
+    const tree = parseIdsTree('⿻一乙')!;
+    const record = JSON.parse(readFileSync('public/data/character-enrichment/4e03.json', 'utf8')).record as CharacterEnrichment;
+    render(<RecordedDecomposition character="七" tree={tree} source="test" record={record}/>);
+    const toggles = screen.getAllByRole('switch', { name: 'Hanzi only' });
+    expect(toggles).toHaveLength(2);
+    for (const toggle of toggles) expect(toggle).toHaveAttribute('aria-checked', 'false');
+    const gSource = screen.getByRole('list', { name: 'BabelStone G-source 1' });
+    const hanzi = screen.getByRole('list', { name: 'Hanzi graphical structure' });
+    const original = [gSource.textContent, hanzi.textContent];
+    fireEvent.click(toggles[0]!);
+    expect(toggles[0]).toHaveAttribute('aria-checked', 'true');
+    expect(toggles[1]).toHaveAttribute('aria-checked', 'false');
+    expect(gSource.closest('.decomposition-hanzi-only')).not.toBeNull();
+    expect(hanzi.closest('.decomposition-hanzi-only')).toBeNull();
+    for (const toggle of screen.getAllByRole('switch', { name: 'Minimal' })) expect(toggle).toHaveAttribute('aria-checked', 'true');
+    fireEvent.click(toggles[0]!);
+    expect(gSource.closest('.decomposition-hanzi-only')).toBeNull();
+    expect([gSource.textContent, hanzi.textContent]).toEqual(original);
+  });
   it.each([320, 800])('defaults Minimal on at width %s and keeps source choices independent', (width) => {
     const expected = true;
     const bounds = vi.spyOn(HTMLElement.prototype, 'getBoundingClientRect').mockReturnValue({ width } as DOMRect);

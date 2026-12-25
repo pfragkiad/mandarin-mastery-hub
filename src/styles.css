@@ -1067,10 +1067,13 @@ html:root .decomposition-trees > p.enrichment-expression > small { font-size: va
 
 .decomposition-tree { min-width: 0; }
 .decomposition-node .decomposition-part { min-width: 0; }
-/* Minimal is source-local and explicit choices override the small-space default.
+/* Minimal is source-local and defaults on at every width.
    Keep pronunciation, meanings and independent clickable glyph stamps intact. */
 .decomposition-minimal .decomposition-tree .decomposition-facts :is(.more-readings-badge, .word-hsk-id) { display: none; }
 .decomposition-minimal .decomposition-facts-row > .identity-pill-group:not(:has(.decomposition-classification)) { display: none; }
+/* Hanzi only removes inline facts (including graphical descriptions), never tile badges
+   or the independently opened hints containing the full recorded information. */
+.decomposition-hanzi-only .decomposition-tree .decomposition-facts { display: none; }
 .decomposition-node .decomposition-facts { min-width: 0; overflow-wrap: anywhere; }
 .decomposition-tree { container-type: inline-size; }
 @container (max-width: 400px) {
