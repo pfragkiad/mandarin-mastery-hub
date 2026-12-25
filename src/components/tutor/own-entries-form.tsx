@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState, type FormEvent, type KeyboardEvent } from 'react';
-import { Pencil, Trash2 } from 'lucide-react';
+import { Check, Pencil, Trash2, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
@@ -21,7 +21,7 @@ import { numberedPinyin, ownEntryDraft, parseOwnEntryList, PINYIN_NUMBER_HELP, t
  *
  * MissingEntryRow — one line of a pasted list that no library holds, editable in place: fix
  * the Hanzi, or give a pinyin and translation so it is added as an own word. Fields are
- * drafts committed on blur or Enter, so a half-typed form never re-matches mid-keystroke.
+ * drafts committed only by the checkmark; leaving a field never changes the pasted list.
  */
 const NONE = 'none';
 const plural = (count: number, word: string) => `${count.toLocaleString('en-US')} ${word}${count === 1 ? '' : 's'}`;
@@ -110,16 +110,21 @@ export function MissingEntryRow({ value, allowOwn, error, ready, onCommit }: {
 }) {
   const [draft, setDraft] = useState(value);
   useEffect(() => { setDraft(value); }, [value.hanzi, value.pinyin, value.meaning]);
-  const commit = () => { if (draft.hanzi !== value.hanzi || draft.pinyin !== value.pinyin || draft.meaning !== value.meaning) onCommit(draft); };
-  // Enter applies the row instead of submitting the whole list.
-  const onKeyDown = (event: KeyboardEvent<HTMLInputElement>) => { if (event.key === 'Enter') { event.preventDefault(); commit(); } };
+  const changed = draft.hanzi !== value.hanzi || draft.pinyin !== value.pinyin || draft.meaning !== value.meaning;
+  const commit = () => { if (changed) onCommit(draft); };
+  // Neither Enter nor leaving a field may accidentally submit the containing import form.
+  const onKeyDown = (event: KeyboardEvent<HTMLInputElement>) => { if (event.key === 'Enter') event.preventDefault(); };
   const field = (key: keyof MissingEntryValue, label: string, placeholder: string, extra: Record<string, unknown> = {}) =>
-    <Input aria-label={`${label} for ${value.hanzi}`} placeholder={placeholder} value={draft[key]} onChange={event => setDraft({ ...draft, [key]: event.target.value })} onBlur={commit} onKeyDown={onKeyDown} {...extra}/>;
+    <Input aria-label={`${label} for ${value.hanzi}`} placeholder={placeholder} value={draft[key]} onChange={event => setDraft({ ...draft, [key]: event.target.value })} onKeyDown={onKeyDown} {...extra}/>;
   return <div className={`missing-entry-row${ready ? ' is-ready' : ''}`}>
     <div className="missing-entry-fields">
       {field('hanzi', 'Hanzi', 'Hanzi', { lang: 'zh-CN', className: 'missing-entry-hanzi' })}
       {allowOwn && field('pinyin', 'Pinyin with tone numbers', 'pinyin: da3 ka3', { autoCapitalize: 'none', autoCorrect: 'off', spellCheck: false, className: 'missing-entry-pinyin' })}
       {allowOwn && field('meaning', 'Translation', 'translation', { className: 'missing-entry-meaning' })}
+      {changed && <span className="own-entry-row-actions" role="group" aria-label={`Edit actions for ${value.hanzi}`}>
+        <Button type="button" variant="ghost" size="icon" aria-label={`Confirm edit for ${value.hanzi}`} onClick={commit}><Check aria-hidden="true"/></Button>
+        <Button type="button" variant="ghost" size="icon" aria-label={`Discard edit for ${value.hanzi}`} onClick={() => setDraft(value)}><X aria-hidden="true"/></Button>
+      </span>}
       <span className="collections-load-kind">{ready ? 'Own word' : 'Left out'}</span>
     </div>
     {error && <p className="missing-entry-error">{error}</p>}
