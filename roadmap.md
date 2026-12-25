@@ -49,3 +49,9 @@
 - [x] Compact Howell and Wiktionary etymology parts into minimal tile-left, reading/translation-right cards; verified 此 at wide and narrow widths.
 
 - [x] Remove outer translation parentheses inside etymology part cards and compact prefaced text parts such as “line up”; source scope preserved and 此 verified wide/narrow.
+- [ ] Detail heading: three unbreakable blocks — pinyin + reading pill, translation + meanings pill, Traditional + Radical pills (owner 2026-12-25)
+- [ ] Detail heading: unbreakable blocks must never overlap each other or the top-right corner (audio / reading pill overlay, owner 2026-12-25)
+- [ ] Detail heading: same arrangement at the same width when narrowing and widening (corner-above state differs around 520–550px)
+- [ ] Detail heading: Traditional + Radical pills sit below the pinyin (above the translation), like decomposition tiles (owner 2026-12-25, replaces "below the translation")
+- [ ] Same layout narrowing and widening elsewhere: Usage list height on full-screen cards, glyph grid at ~1000px, lessons fold title at ~900px
+- [ ] Decomposition and similar tiles: Traditional + Radical pills break onto the next line together, never one alone (owner 2026-12-25)

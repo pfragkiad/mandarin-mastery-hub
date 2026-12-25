@@ -20,27 +20,37 @@ describe('Record detail heading', () => {
     }
     expect(detailInlineWidth(reading)).toBe(203.25);
   });
-  it('moves identity pills straight below the translation when fractional widths exceed the reading row', () => {
-    const width = (element: HTMLElement) => element.matches('.catalog-detail-pinyin-row') ? 247.5
-      : element.matches('.pinyin') ? 32.25
-      : element.matches('.catalog-detail-audio-group') ? 70.5
-      : element.matches('.more-readings-badge') ? 84.5
-      : element.matches('.catalog-detail-pill') ? 60.375 : 0;
-    const bounds = vi.spyOn(HTMLElement.prototype, 'getBoundingClientRect').mockImplementation(function (this: HTMLElement) {
-      return { width: width(this) } as DOMRect;
-    });
-    const rounded = vi.spyOn(HTMLElement.prototype, 'offsetWidth', 'get').mockImplementation(function (this: HTMLElement) {
-      return Math.round(width(this));
-    });
+  it('keeps identity pills inside the pinyin row, before the translation, with no measured relocation', () => {
+    const { container } = render(<RecordDetailTitle hanzi="車" pinyin="chē" meaning="car; vehicle" script="Traditional" pill={<span>Radical #159</span>}/>);
+    const info = container.querySelector('.catalog-detail-info')!;
+    const pills = info.querySelector('.catalog-detail-pinyin-row > .catalog-detail-pills');
+    expect(pills).not.toBeNull();
+    expect(pills!.previousElementSibling).toHaveClass('catalog-detail-reading');
+    expect(info.querySelector(':scope > .catalog-detail-pills')).toBeNull();
+    expect(info.querySelector('h2')!.compareDocumentPosition(pills!) & Node.DOCUMENT_POSITION_PRECEDING).toBeTruthy();
+  });
+  it('returns the information beside the hanzi when the card is wide again, whatever width the stretched facts row reports', () => {
+    // The facts row stretches to its block: once stacked it is as wide as the whole row.
+    // Only its own items may count, or narrowing would never be undone by widening.
+    const width = (element: HTMLElement) => element.matches('.catalog-detail-glyph-row') ? 900
+      : element.matches('.record-metadata-summary') ? 900
+      : element.tagName === 'STRONG' ? 100
+      : element.matches('.catalog-detail-state') ? 120
+      : element.closest('.record-metadata-summary') ? 90 : 0;
+    const spies = [
+      vi.spyOn(HTMLElement.prototype, 'getBoundingClientRect').mockImplementation(function (this: HTMLElement) { return { width: width(this) } as DOMRect; }),
+      vi.spyOn(HTMLElement.prototype, 'offsetWidth', 'get').mockImplementation(function (this: HTMLElement) { return width(this); }),
+      vi.spyOn(HTMLElement.prototype, 'clientWidth', 'get').mockImplementation(function (this: HTMLElement) { return width(this); }),
+      vi.spyOn(HTMLElement.prototype, 'scrollWidth', 'get').mockImplementation(function (this: HTMLElement) { return width(this); }),
+      vi.spyOn(HTMLElement.prototype, 'offsetHeight', 'get').mockReturnValue(100),
+    ];
     try {
-      const { container } = render(<RecordDetailTitle hanzi="车" meaning="car; vehicle" pill={<span>Radical #159</span>} pinyinContent={<span className="multi-reading"><span className="multi-reading-part"><span className="pinyin">chē</span><span className="catalog-detail-audio-group">Audio</span></span><button className="more-readings-badge">+1 reading</button></span>}/>);
-      const info = container.querySelector('.catalog-detail-info')!;
-      expect(info.querySelector(':scope > .catalog-detail-pills.is-below')).not.toBeNull();
-      expect(info.querySelector('.catalog-detail-pinyin-row > .catalog-detail-pills')).toBeNull();
-      expect(info.querySelector('h2')?.nextElementSibling).toHaveClass('catalog-detail-pills');
+      const { container } = render(<RecordDetailTitle hanzi="车" pinyin="chē" meaning="car; vehicle" stateControl={<button>Bookmark</button>} metadataSummary={<span>Written #361</span>} metadataDetails={<dl><dt>Stroke count</dt><dd>4</dd></dl>}/>);
+      const row = container.querySelector('.catalog-detail-glyph-row')!;
+      expect(row).not.toHaveClass('has-state-corner');
+      expect(row).not.toHaveClass('has-corner-above-reading');
     } finally {
-      bounds.mockRestore();
-      rounded.mockRestore();
+      for (const spy of spies) spy.mockRestore();
     }
   });
   it('starts full facts folded by default and toggles them without changing the card face', () => {
@@ -97,7 +107,7 @@ describe('Record detail heading', () => {
   it('puts the meanings pill at the end of the translation, on the same line', () => {
     const { container } = render(<RecordDetailTitle hanzi="要" pinyin="yào" meaning="to want" meaningExtra={<button type="button" className="more-readings-badge">+8 meanings</button>}/>);
     const h2 = head(container).querySelector('h2') as HTMLElement;
-    expect(h2.textContent).toBe('to want+8 meanings');
+    expect(h2.textContent).toBe('to want\u2060+8 meanings');
     expect(h2.querySelector('.more-readings-badge')).not.toBeNull();
   });
 

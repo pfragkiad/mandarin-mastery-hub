@@ -23,11 +23,17 @@ export function WordIdentityPills({ word, traditional = true, hsk = true }: { wo
   const radicalNumber = wordRadicalNumber(word.hanzi);
   const isPhrase = vocabularyKind(word) === 'phrase';
   const idiomRank = word.idiomMeta?.rank;
+  const showTraditional = traditional && word.script === 'Traditional';
+  const radicalPill = radicalNumber !== undefined ? <RadicalPill number={radicalNumber} title="Sourced Kangxi radical identity of this character"/> : null;
+  const traditionalPill = <HintPill className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</HintPill>;
   return <>
     {hskIdentity && <HintPill className="word-hsk-id hsk-level-pill" title={hskIdentity.title}>{hskIdentity.label}</HintPill>}
     {idiomRank != null && <UsageLabel rank={idiomRank} scale="idiom" compact title={`How often ${word.hanzi} appears in the THUOCL chengyu corpus.`}/>}
-    {radicalNumber !== undefined && <RadicalPill number={radicalNumber} title="Sourced Kangxi radical identity of this character"/>}
-    {traditional && word.script === 'Traditional' && <HintPill className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</HintPill>}
+    {/* Radical + Traditional are one group (styles.css .identity-pill-group): they move to
+        the next line together, never one alone. */}
+    {radicalNumber !== undefined && showTraditional
+      ? <span className="identity-pill-group">{radicalPill}{traditionalPill}</span>
+      : <>{radicalNumber !== undefined && radicalPill}{showTraditional && traditionalPill}</>}
     {isPhrase && <PhraseStylePill word={word}/>}
   </>;
 }

@@ -181,7 +181,11 @@ function CharacterGrid({ cards, initialCount, totalCount = cards.length, default
         const bodyRect = body.getBoundingClientRect();
         const before = rect.top - bodyRect.top + body.scrollTop;
         const after = body.scrollHeight - before - element.offsetHeight;
-        const sheetLimit = Number.parseFloat(getComputedStyle(sheet).maxHeight);
+        // A full-screen card has no max-height: its own height is the limit. Without this
+        // the calculation gave no answer there and the list kept whatever limit it had at
+        // the previous width.
+        const declaredLimit = Number.parseFloat(getComputedStyle(sheet).maxHeight);
+        const sheetLimit = Number.isFinite(declaredLimit) ? declaredLimit : sheet.getBoundingClientRect().height;
         height = sheetLimit - (bodyRect.top - sheet.getBoundingClientRect().top) - before - after - 2;
       } else {
         height -= element.nextElementSibling?.getBoundingClientRect().height ?? 0;
@@ -192,6 +196,12 @@ function CharacterGrid({ cards, initialCount, totalCount = cards.length, default
     measure();
     const observer = typeof ResizeObserver === 'undefined' ? undefined : new ResizeObserver(measure);
     observer?.observe(body ?? element.parentElement ?? element);
+    // The card's content (heading, tabs, rows after the grid) can re-wrap after the window
+    // itself has resized, without changing the scroll body's own box. Watch that content too,
+    // or the limit keeps the space of the previous arrangement and the same width ends with
+    // different heights when narrowing and widening. The result never depends on the grid's
+    // own height, so its growth cannot retrigger a different answer.
+    if (body) for (const child of Array.from(body.children)) observer?.observe(child);
     const stopResizeEnd = onDetailResizeEnd(element, measure);
     window.addEventListener('resize', measure);
     return () => { observer?.disconnect(); stopResizeEnd(); window.removeEventListener('resize', measure); };

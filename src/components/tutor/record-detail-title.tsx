@@ -15,7 +15,17 @@ import { CopyHanzi } from './copy-hanzi';
 export function detailInlineWidth(element: HTMLElement): number {
   // Keep fractional CSS pixels: rounding each item separately can accept a line
   // that is a fraction too wide, creating the unwanted intermediate pill row.
-  if (!element.matches('.catalog-detail-reading, .multi-reading, .multi-reading-part')) return element.getBoundingClientRect().width;
+  if (!element.matches('.catalog-detail-reading, .multi-reading, .multi-reading-part')) {
+    // Pinyin is the one part that may wrap (a sentence reading below the hanzi). Its
+    // one-line width is read with wrapping switched off for the measurement only, so the
+    // answer is the same whichever arrangement is currently shown.
+    if (!element.matches('.pinyin')) return element.getBoundingClientRect().width;
+    const saved = element.getAttribute('style');
+    element.style.cssText += ';white-space:nowrap;flex:none;width:max-content;max-width:none';
+    const width = element.getBoundingClientRect().width;
+    if (saved === null) element.removeAttribute('style'); else element.setAttribute('style', saved);
+    return width;
+  }
   const children = Array.from(element.children).filter((child): child is HTMLElement => child instanceof HTMLElement);
   const gap = parseFloat(getComputedStyle(element).columnGap) || 0;
   return children.reduce((width, child) => width + detailInlineWidth(child), 0) + gap * Math.max(0, children.length - 1);
@@ -100,39 +110,11 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
   // Keep the stamp's spacing even while Recall removes the clipboard control.
   const copyable = /[\p{Script=Han}]/u.test(hanzi);
   const copyStamp = !hideCopy && copyable ? <CopyHanzi text={hanzi}/> : null;
-  // Pills-fit check (record layout): compares the reading line's free width with the pills'
-  // one-line width, measured where they currently sit, so the decision is the same whether
-  // they are beside the reading or already below the translation and never flips back and
-  // forth. Re-measured on every render and whenever the line, reading or pills resize.
-  const rowRef = useRef<HTMLDivElement>(null);
-  const pillsRef = useRef<HTMLSpanElement>(null);
-  const [pillsBelow, setPillsBelow] = useState(false);
-  const canMovePills = layout === 'record' && !readingsInMeaning && Boolean(traditional || pill);
-  useLayoutEffect(() => {
-    if (!canMovePills) { setPillsBelow(false); return; }
-    const measure = () => {
-      const row = rowRef.current; const pills = pillsRef.current;
-      if (!row || !pills) return;
-      const gapOf = (el: Element) => parseFloat(getComputedStyle(el).columnGap) || 0;
-      const lineWidth = (el: Element, skip?: Element) => {
-        const items = Array.from(el.children).filter((c): c is HTMLElement => c instanceof HTMLElement && c !== skip);
-        return items.reduce((sum, c) => sum + detailInlineWidth(c), 0) + gapOf(el) * Math.max(0, items.length - 1);
-      };
-      const others = lineWidth(row, pills);
-      const needed = others + (others > 0 ? gapOf(row) : 0) + lineWidth(pills);
-      const style = getComputedStyle(row);
-      const available = row.getBoundingClientRect().width - (parseFloat(style.paddingLeft) || 0) - (parseFloat(style.paddingRight) || 0) - (parseFloat(style.borderLeftWidth) || 0) - (parseFloat(style.borderRightWidth) || 0);
-      // Narrow layouts give the corner its own row (or put all data under the tile).
-      // Do not use that newly freed space to move identity pills back above the
-      // translation: narrowing has one transition, not a second reversal.
-      setPillsBelow(cornerAboveReading || infoBelow || needed > available);
-    };
-    measure();
-    if (typeof ResizeObserver === 'undefined') return;
-    const observer = new ResizeObserver(measure);
-    for (const el of [rowRef.current, pillsRef.current, ...(rowRef.current ? Array.from(rowRef.current.children) : [])]) if (el) observer.observe(el);
-    return () => observer.disconnect();
-  });
+  // Identity pills (Traditional + Radical) always follow the reading inside the pinyin row:
+  // beside it when the line has room, otherwise on the next line directly below the pinyin
+  // and above the translation, exactly like a decomposition tile. The row's own wrapping
+  // decides (owner 2026-12-25), so there is no measured state that could differ between
+  // narrowing and widening.
   // Reserved top-right corner: the category tag + bookmark always sit on the hero's first line.
   // While the reading block fits beside the hanzi they end its top line; once that block has
   // wrapped underneath (long phrase, narrow card) they are rendered in the hero row itself,
@@ -146,10 +128,6 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
   useEffect(() => { setMetadataOpen(!metadataCollapsed); }, [metadataCollapsed, hanzi]);
   const [infoBelow, setInfoBelow] = useState(false);
   const [cornerAboveReading, setCornerAboveReading] = useState(false);
-  // The pills after the audio controls don't all fit on the first line beside the corner: they
-  // then move together onto one line of their own under the reading (styles.css
-  // .is-reading-wrapped), spanning the full block width, instead of wrapping one by one.
-  const [readingWrapped, setReadingWrapped] = useState(false);
   const hasState = Boolean(category || stateControl);
   useLayoutEffect(() => {
     if (layout !== 'record' || !hasState) return;
@@ -161,16 +139,12 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
       const gap = parseFloat(getComputedStyle(row).columnGap) || 0;
       head.style.setProperty('--detail-state-reserve', `${Math.min(160, state.offsetWidth + gap)}px`);
       head.style.setProperty('--detail-hero-height', `${hero.offsetHeight}px`);
-      // Uncapped corner width: translation and identity pills stop short of it;
-      // the lower metadata summary is deliberately exempt from that reservation.
-      head.style.setProperty('--detail-state-column', `${state.offsetWidth + gap}px`);
       // One rule for both arrangements: the reading block sits beside the hanzi exactly when
       // the hanzi (and any aside) leave it its 200px starting width, as the row's own wrapping
       // decides while the corner is inside that block. Never read back from where the block
       // currently sits, or the heading could stay stacked after the card has grown wider.
       const lead = Array.from(row.children).filter((c): c is HTMLElement => c instanceof HTMLElement && c !== info && c !== state);
       const infoBasis = parseFloat(getComputedStyle(info).flexBasis) || 200;
-      const needed = lead.reduce((sum, c) => sum + c.offsetWidth + gap, 0) + infoBasis;
       // The reading and its audio controls must also stay on one line beside the hanzi, next to
       // the reserved corner: if the audio group would wrap under the pinyin, the whole block
       // (reading, translation, pills) goes below the hanzi instead. Summed from the parts' own
@@ -181,15 +155,22 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
       const group = reading?.children.length === 1 ? reading.querySelector<HTMLElement>(':scope > .multi-reading') : null;
       const measured = group ?? reading;
       const allParts = measured ? Array.from(measured.children).filter((c): c is HTMLElement => c instanceof HTMLElement) : [];
-      // Only the pinyin and its audio controls must share the first line with the corner
-      // (owner 2026-12-22): the pills after them ("Secondary reading", "+N readings") may wrap
-      // onto their own line beside the hanzi, so they never push the block below it.
-      const lastAudio = allParts.reduce((last, part, index) => part.matches('.catalog-detail-audio-group') ? index : last, -1);
-      const parts = lastAudio >= 0 ? allParts.slice(0, lastAudio + 1) : allParts;
-      const readingGap = measured ? parseFloat(getComputedStyle(measured).columnGap) || 0 : 0;
-      const readingWidth = parts.reduce((sum, c) => sum + c.offsetWidth, 0) + readingGap * Math.max(0, parts.length - 1);
-      const leadWidth = lead.reduce((sum, c) => sum + c.offsetWidth + gap, 0);
-      const readingNeeded = parts.length > 1 ? leadWidth + readingWidth + gap + state.offsetWidth : 0;
+      // Pinyin, audio and the reading pills ("Secondary reading", "+N readings") are one
+      // unbreakable block (owner 2026-12-25): the whole block is what must fit, so there is
+      // no intermediate arrangement where only its pills wrap.
+      // Natural one-line widths (detailInlineWidth), never the boxes as currently laid out:
+      // the same width must give the same arrangement while narrowing and while widening.
+      const readingWidth = measured && allParts.length ? detailInlineWidth(measured) : 0;
+      // The hanzi tile's own margin (room for its copy stamp) is part of what it occupies.
+      const leadWidth = lead.reduce((sum, c) => sum + c.offsetWidth + gap + (parseFloat(getComputedStyle(c).marginInlineEnd) || 0), 0);
+      const needed = leadWidth + infoBasis;
+      const readingNeeded = readingWidth ? leadWidth + readingWidth + gap + state.offsetWidth : 0;
+      // Traditional + Radical pills are one unbreakable block too: wherever it sits, the
+      // column beside the hanzi must be able to hold it whole.
+      const pillGroup = info.querySelector<HTMLElement>('.catalog-detail-pills');
+      const pillItems = pillGroup ? Array.from(pillGroup.children).filter((c): c is HTMLElement => c instanceof HTMLElement) : [];
+      const pillsWidth = pillItems.reduce((sum, item) => sum + item.getBoundingClientRect().width, 0)
+        + (pillGroup ? parseFloat(getComputedStyle(pillGroup).columnGap) || 0 : 0) * Math.max(0, pillItems.length - 1);
       // Split senses need room for their audio label AND readable translation, not just the 200px basis.
       const labels = Array.from(info.querySelectorAll<HTMLElement>('.reading-meaning-label'));
       const labelWidth = labels.reduce((width, label) => Math.max(width, label.scrollWidth), 0);
@@ -208,19 +189,16 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
       const summaryItems = summary ? Array.from(summary.children).filter((c): c is HTMLElement => c instanceof HTMLElement) : [];
       const summaryWidth = summaryItems.reduce((sum, item) => sum + item.getBoundingClientRect().width, 0)
         + (summary ? parseFloat(getComputedStyle(summary).columnGap) || 0 : 0) * Math.max(0, summaryItems.length - 1);
-      const below = labels.length > 1 || (hero.offsetHeight > 0 && Math.max(needed, readingNeeded, splitNeeded, pairedNeeded, leadWidth + summaryWidth) > row.clientWidth + 0.5);
+      // Wrapped under the pinyin the pills share that line with the corner's column.
+      const pillsNeeded = pillsWidth ? leadWidth + pillsWidth + gap + state.offsetWidth : 0;
+      const below = labels.length > 1 || (hero.offsetHeight > 0 && Math.max(needed, readingNeeded, splitNeeded, pairedNeeded, leadWidth + summaryWidth, pillsNeeded) > row.clientWidth + 0.5);
       // A single-glyph card can keep its data beside the tile by giving the corner
       // its own first line. Measure both rows independently, not their combined width.
       // Long headwords and split reading/meaning layouts retain the full-width fallback.
       const cornerAbove = below && singleGlyph && !forms && !labels.length && !paired.length
-        && leadWidth + lead.reduce((width, item) => width + (parseFloat(getComputedStyle(item).marginInlineEnd) || 0), 0)
-          + Math.max(160, readingWidth, state.offsetWidth, summaryWidth) <= row.clientWidth + 0.5;
+        && leadWidth + Math.max(160, readingWidth, state.offsetWidth, summaryWidth, pillsWidth) <= row.clientWidth + 0.5;
       setCornerAboveReading(cornerAbove);
       setInfoBelow(below && !cornerAbove);
-      // Summed from the parts' own widths, so the answer never depends on the current arrangement.
-      const audioGroups = allParts.filter(part => part.matches('.catalog-detail-audio-group')).length;
-      const allWidth = allParts.reduce((sum, c) => sum + c.offsetWidth, 0) + readingGap * Math.max(0, allParts.length - 1);
-      setReadingWrapped(!below && audioGroups === 1 && lastAudio < allParts.length - 1 && leadWidth + allWidth + gap + state.offsetWidth > row.clientWidth + 0.5);
     };
     measure();
     if (typeof ResizeObserver === 'undefined') return;
@@ -231,7 +209,7 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
   const stateCorner = hasState && <span ref={stateRef} className="catalog-detail-state">{category}{stateControl}</span>;
   // Identity pills sit immediately after the pinyin + audio controls; the bookmark stays alone
   // at the far right of the top row.
-  const identityPills = (traditional || pill) && <span ref={pillsRef} className={`catalog-detail-pills${pillsBelow && canMovePills ? ' is-below' : ''}`}>
+  const identityPills = (traditional || pill) && <span className="catalog-detail-pills">
     {traditional && <HintPill className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</HintPill>}
     {pill && <span className="catalog-detail-pill">{pill}</span>}
   </span>;
@@ -279,17 +257,18 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
         {glyphAside}
         {infoBelow && stateCorner}
         <div className="catalog-detail-info" ref={infoRef}>
-          {(!readingsInMeaning || identityPills || source || stateControl || category) && <div className={`catalog-detail-top-row${readingWrapped && !infoBelow ? ' is-reading-wrapped' : ''}`}>
-            {(!readingsInMeaning || identityPills || source) && <div className="catalog-detail-pinyin-row" ref={rowRef}>
+          {(!readingsInMeaning || identityPills || source || stateControl || category) && <div className="catalog-detail-top-row">
+            {(!readingsInMeaning || identityPills || source) && <div className="catalog-detail-pinyin-row">
               {/* Pinyin and its audio controls stay together, followed directly by identity pills and any record-specific source ⓘ. */}
               {!readingsInMeaning && <span className="catalog-detail-reading">{pinyinContent ?? <><span className="pinyin">{pinyin || pinyinFallback}</span>{audioControls}</>}</span>}
-              {!(pillsBelow && canMovePills) && identityPills}
+              {identityPills}
               {source && <SourceInfo inline className="detail-footnote">{source}</SourceInfo>}
             </div>}
             {!infoBelow && stateCorner}
           </div>}
-          {meaningContent ?? <h2><MeaningText text={meaning || meaningFallback} qualifierPills="senses"/>{meaningExtra}</h2>}
-          {pillsBelow && canMovePills && identityPills}
+          {/* U+2060 (word joiner) forbids a line break before the meanings pill: the pill
+              always stays on the line of the translation's last word. */}
+          {meaningContent ?? <h2><MeaningText text={meaning || meaningFallback} qualifierPills="senses"/>{meaningExtra ? <>{'\u2060'}{meaningExtra}</> : null}</h2>}
           {/* Facts follow the translation block at every width; they wrap in place,
               never relocate independently to the tile’s left edge. */}
           {summary}

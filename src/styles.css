@@ -1211,9 +1211,19 @@ this keeps the number right beside the stroke tile. */
 /* Detail heading pills sit consecutively right after the pinyin + audio controls; only the
    bookmark (.catalog-detail-state) pins to the far right. */
 .catalog-detail-pills { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; flex-shrink: 0; }
-/* The whole identity group leaves the reading line at once; never create an
-   intermediate identity-only line above the translation. */
-.catalog-detail-pinyin-row > .catalog-detail-pills { flex-wrap: nowrap; }
+/* The identity group stays whole: beside the reading when the line has room, otherwise
+   on its own line directly below the pinyin and above the translation (owner 2026-12-25),
+   as in decomposition tiles. */
+/* Equal air above and below a wrapped pill line (6px to the pinyin, 6px to the translation);
+   symmetric margins leave the pills centred when they sit beside the pinyin. */
+.catalog-detail-pinyin-row > .catalog-detail-pills { flex-wrap: nowrap; margin-block: 3px; }
+html:root .catalog-detail-top-row > .catalog-detail-pinyin-row { row-gap: 3px; }
+/* With the corner on its own line the top row is a column: the pinyin row must keep its
+   full wrapped height there, or its second line (the pills) would sit on the translation. */
+.has-corner-above-reading .catalog-detail-top-row > .catalog-detail-pinyin-row { flex: none; }
+/* One direction only: once the heading has left its widest arrangement the pills stay on
+   their own line below the pinyin, instead of hopping back beside it at narrower widths. */
+.catalog-detail-glyph-row:is(.has-corner-above-reading, .has-state-corner) .catalog-detail-pinyin-row > .catalog-detail-pills { flex-basis: 100%; min-width: 0; }
 .catalog-detail-pills.has-state-control { flex-wrap: wrap; justify-content: flex-end; max-width: 100%; }
 .catalog-detail-state { margin-left: auto; flex: none; display: inline-flex; align-items: center; gap: 8px; }
 /* Prominent top-right bookmark on detail forms, top-aligned with the pinyin + pills row. */
@@ -5270,7 +5280,8 @@ html:root .lesson-hint-body > .hint-record-actions > :is(a, button) { width: 100
 .lesson-hint-glyph:is(.card-ink-radical, .card-ink-character, .card-ink-component, .card-ink-substitute):not(.traditional-character) { color: var(--card-ink); }
 :is(.lesson-hint-word-hanzi, .lesson-hint-word-tile):is(.card-ink-radical, .card-ink-character, .card-ink-component, .card-ink-substitute, .is-traditional) { color: var(--card-ink); }
 .lesson-hint-reading { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
-.lesson-hint-pills { display: flex; flex-wrap: wrap; gap: 4px; }
+/* Traditional + Radical stay one group in hints too. */
+.lesson-hint-pills { display: flex; flex-wrap: nowrap; gap: 4px; }
 /* Hero reading line: pinyin + speaker, then the Traditional / Radical #N pills beside the
    speaker (as in decomposition rows); the pills wrap below only when the card is too narrow. */
 .lesson-hint-reading-row { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; min-width: 0; }
@@ -7425,7 +7436,6 @@ html:root .practice-kind.practice-kind {
 
 /* Identity pills that no longer fit beside the reading sit below the translation
    (record-detail-title.tsx), keeping pinyin + audio directly above the meaning. */
-.catalog-detail-info > .catalog-detail-pills.is-below { align-self: start; justify-self: start; min-width: 0; max-width: 100%; margin-top: 6px; }
 /* The detail bookmark wears the same thin border as the audio capsule and the card-side buttons. */
 html:root .catalog-detail-state > .detail-bookmark-action { width: 36px; height: 36px; border: 1px solid var(--border); }
 html:root .catalog-detail-state > .detail-bookmark-action > svg { width: 20px; height: 20px; }
@@ -7553,28 +7563,27 @@ html:root .catalog-detail-glyph-row.has-corner-above-reading > .catalog-detail-i
 /* The corner stays on the reading's first line when the pinyin wraps; equal heights keep a
    one-line reading and the corner on one centre. */
 .catalog-detail-top-row > .catalog-detail-state { align-self: flex-start; }
-/* Reserved corner column spans reading + translation/identity pills only. The lower
-   metadata summary may flow beneath the view selector and bookmark at full width. */
-.catalog-detail-info:has(> .catalog-detail-top-row > .catalog-detail-state) > :not(.catalog-detail-top-row, .record-metadata-summary) { margin-right: var(--detail-state-column, 0px); max-width: calc(100% - var(--detail-state-column, 0px)); }
+/* The translation and identity pills start below the corner's line, so they use the
+   block's full width: reserving the corner's column there only forced extra line breaks. */
 /* Once the content is below the Hanzi, the corner is on the preceding row: reserve nothing. */
 .catalog-detail-glyph-row.has-state-corner > .catalog-detail-info > :not(.catalog-detail-top-row) { margin-right: 0; max-width: 100%; }
 html:root .catalog-detail-top-row > .catalog-detail-pinyin-row { min-height: 36px; }
-/* Limited space (record-detail-title.tsx readingWrapped): pinyin + audio keep the first line with
-   the view selector + bookmark at its right end; every pill after the audio controls moves
-   together onto the next line, which spans the whole block (also under the corner), so
-   "Secondary reading" and "+N readings" stay side by side. The reading wrappers dissolve so
-   their parts become items of this one wrapping row. */
-/* With the pills on their own second line the translation starts on the third, already below
-   the view selector + bookmark: it uses the full width instead of stopping short of them. */
-html:root .catalog-detail-info:has(> .catalog-detail-top-row.is-reading-wrapped) > :not(.catalog-detail-top-row, .record-metadata-summary) { margin-right: 0; max-width: 100%; }
-html:root .catalog-detail-top-row.is-reading-wrapped { flex-wrap: wrap; column-gap: var(--pronunciation-group-gap); row-gap: 0; }
-html:root .catalog-detail-top-row.is-reading-wrapped > .catalog-detail-pinyin-row,
-html:root .catalog-detail-top-row.is-reading-wrapped .catalog-detail-reading,
-html:root .catalog-detail-top-row.is-reading-wrapped .catalog-detail-reading > .multi-reading { display: contents; }
-html:root .catalog-detail-top-row.is-reading-wrapped > .catalog-detail-state { order: 1; margin-left: auto; }
-html:root .catalog-detail-top-row.is-reading-wrapped::after { content: ""; order: 1; flex-basis: 100%; height: 0; }
-html:root .catalog-detail-top-row.is-reading-wrapped .catalog-detail-audio-group ~ *,
-html:root .catalog-detail-top-row.is-reading-wrapped > .catalog-detail-pinyin-row > :not(.catalog-detail-reading) { order: 2; margin-top: 4px; margin-bottom: 4px; }
+/* Three unbreakable blocks (owner 2026-12-25), so the heading has few arrangements:
+   1. pinyin + audio + reading pills, 2. translation + its meanings pill (glued to the last
+   word in record-detail-title.tsx), 3. Traditional + Radical pills. A block moves whole or
+   not at all; a reading list with several readings may still break between readings.
+   Nothing inside a block shrinks, so its parts can never be drawn over each other or over
+   View as + bookmark; record-detail-title.tsx measures the same natural widths and moves the
+   whole information block when a block would not fit. */
+.catalog-detail-top-row .catalog-detail-reading,
+.catalog-detail-top-row .multi-reading:not(:has(> .multi-reading-part ~ .multi-reading-part)),
+.catalog-detail-top-row .multi-reading-part,
+.catalog-detail-info .catalog-detail-pills:not(.has-state-control) { flex-wrap: nowrap; flex-shrink: 0; min-width: max-content; max-width: none; }
+.catalog-detail-top-row :is(.catalog-detail-reading, .multi-reading, .multi-reading-part) > *, .catalog-detail-info .catalog-detail-pills:not(.has-state-control) > * { flex-shrink: 0; white-space: nowrap; }
+/* Below the hanzi the block has the card's full width: only there a sentence-long pinyin
+   wraps inside it, with its audio and pills still beside it. */
+.catalog-detail-glyph-row.has-state-corner .catalog-detail-top-row :is(.catalog-detail-reading, .multi-reading, .multi-reading-part) { min-width: 0; max-width: 100%; flex-shrink: 1; }
+.catalog-detail-glyph-row.has-state-corner .catalog-detail-top-row :is(.catalog-detail-reading, .multi-reading-part) > .pinyin { flex-shrink: 1; min-width: 0; white-space: normal; }
 
 /* A heading with both a tag and the decorative hanzi mark keeps them side by side on wide screens. */
 @media (min-width: 851px) { .page-heading.has-heading-mark { grid-template-columns: minmax(0, 1fr) auto auto; } }
@@ -8614,3 +8623,9 @@ html:root .catalog-pagination.is-short-result .catalog-pagination-mobile-action 
 @font-face { font-family: 'Tutor Rare Han'; src: url('/fonts/wiktionary-character-expansion/rare-24.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+20053, U+206BA, U+208D8, U+20A2D, U+2120A, U+21281, U+212B6, U+21D59, U+21DF4, U+22152, U+2234F, U+223F3, U+22453, U+224CB, U+225B7, U+228E9, U+2299E, U+23620, U+239D6, U+23C67, U+23E03, U+244B6, U+24957, U+24DC7, U+24EF1, U+251CC, U+2541E, U+25971, U+25B14, U+25B58, U+265D4, U+26FAE, U+27241, U+27244, U+27306, U+27526, U+27FEB, U+28125, U+28181, U+282F0, U+28A5D, U+28EF2, U+28F63, U+291B7, U+293E9, U+29700, U+29A11, U+29E02, U+2AA2B, U+2AB74, U+2DBF9; }
 @font-face { font-family: 'Tutor Rare Han'; src: url('/fonts/wiktionary-character-expansion/rare-25.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+321B1, U+321B3, U+323BF, U+32407, U+32806, U+32916, U+32969, U+32C3C, U+33366; }
 /* Wiktionary character fallback fonts: end */
+
+/* Identity pills (Traditional + Radical) are one group on every tile — decomposition rows,
+   Practice progress tiles, word cards: when one no longer fits on the reading line, both
+   move to the next line together (owner 2026-12-25). The group takes its row's own spacing. */
+.identity-pill-group { display: inline-flex; flex-wrap: nowrap; align-items: center; gap: inherit; flex: none; min-width: max-content; }
+.identity-pill-group:empty { display: none; }

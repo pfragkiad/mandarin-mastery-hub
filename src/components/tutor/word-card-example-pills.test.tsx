@@ -35,7 +35,7 @@ vi.mock('./word-etymology', () => ({ wordEtymologyRequests: () => [] }));
 vi.mock('./use-pronunciation-availability', () => ({
   usePronunciationAvailability: () => ({ available: false, canTts: false }),
 }));
-vi.mock('./source-info', () => ({ SourceInfo: () => null }));
+vi.mock('./source-info', async importOriginal => ({ ...(await importOriginal<typeof import('./source-info')>()), SourceInfo: () => null }));
 // Only playback is stubbed: the real module still answers which recordings exist.
 vi.mock('@/lib/audio', async () => {
   const actual = await vi.importActual<typeof import('@/lib/audio')>('@/lib/audio');

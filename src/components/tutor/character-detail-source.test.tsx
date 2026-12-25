@@ -10,6 +10,7 @@ vi.mock('@tanstack/react-router', () => ({
   Link: ({ children }: { children?: ReactNode }) => <a>{children}</a>,
   useNavigate: () => () => {},
   useSearch: () => ({}),
+  useLocation: ({ select }: { select?: (location: { pathname: string }) => unknown } = {}) => select ? select({ pathname: '/characters' }) : { pathname: '/characters' },
 }));
 vi.mock('@/lib/character-enrichment', async importOriginal => ({
   ...(await importOriginal<typeof import('@/lib/character-enrichment')>()),
