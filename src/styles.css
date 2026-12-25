@@ -7304,6 +7304,8 @@ html:root .small-card-layout .small-card-list > :is(.glyph-parent-card, .glyph-u
   border: 0; border-top: 1px solid var(--border); border-radius: 0;
   background: transparent; padding-top: var(--small-card-edge-gap);
 }
+/* Dividers separate List items only; leave both outer edges clean. */
+html:root .small-card-layout .small-card-list > :is(.glyph-parent-card, .glyph-usage-example, .lesson-card):first-child { border-top: 0; }
 /* List rows touch: keep the selection ring inside its own row so the next
    divider cannot cover it. Draw over the reserved top divider, not inside
    that border's padding edge, so the top is no thicker than the other sides. */
@@ -8062,6 +8064,7 @@ html:root .small-grid-content.small-grid-content .glyph-usage-reference .pinyin-
    and all following numbered meanings on exactly the same left text edge. */
 html:root .record-row-grid .record-row-card { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; grid-template-rows: auto auto auto; min-height: 0; height: auto; gap: 0 var(--grid-card-inner-gap); padding: 18px 0 12px; align-items: start; border: 0; border-top: 1px solid var(--border); border-radius: 0; background: transparent; box-shadow: none; transform: none; }
 html:root .record-row-grid .record-row-card:is(:hover, :focus-within, .is-selected) { border-color: var(--border); background: transparent; box-shadow: none; transform: none; }
+html:root .record-row-grid .record-row-card:first-child { border-top: 0; }
 /* Designer layout: roomy rows use Hanzi/reading, a flexible middle meaning and a compact
    right action grid. Narrower rows keep Hanzi/reading + bookmark/menu above and put the
    meaning below. Only the arrangement changes: shared small-card fonts, colours and pills. */
@@ -8531,6 +8534,7 @@ html:root .finder-sheet { --detail-sheet-default-width: 960px; }
 .finder-sheet .finder-results > .example-tabs .finder-count { text-align: right; }
 .finder-hits-list { grid-template-columns: minmax(0, 1fr); gap: 0; container: finder-list / inline-size; }
 html:root .finder-hits-list .finder-hit { display: grid; grid-template-columns: 56px 64px minmax(0, 1fr) 48px 34px; gap: 12px; padding: 12px 4px; border-radius: 0; border: 0; border-top: 1px solid var(--border); background: transparent; text-align: left; }
+html:root .finder-hits-list .finder-hit:first-child { border-top: 0; }
 html:root .finder-hits-list .finder-hit-rank { position: static; grid-column: 1; grid-row: 1; }
 html:root .finder-hits-list .finder-hit-glyph-open { grid-column: 2; grid-row: 1; }
 html:root .finder-hits-list .finder-hit-glyph { width: 64px; height: 64px; }
