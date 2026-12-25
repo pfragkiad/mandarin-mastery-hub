@@ -8483,6 +8483,9 @@ html:root .library-control-sheet { scrollbar-gutter: auto; }
 .library-control-sheet > * { min-width: 0; max-width: 100%; }
 .library-sheet-actions > * { max-width: 100%; }
 .library-sheet-actions > button { white-space: normal; }
+/* Reset stays visible but reads as inactive at defaults in both Filters and View.
+   Apply retains its separate readable outline treatment below. */
+html:root .library-sheet-actions button[data-ui-button]:disabled:not(.shared-apply-button) { color: var(--muted-foreground); opacity: .5; background: transparent; cursor: default; }
 html:root .shared-apply-button[data-ui-button] { height: 40px; min-height: 40px; flex-shrink: 0; padding: 0 16px; gap: 8px; border: 1px solid transparent; border-radius: var(--control-radius); background: var(--primary); color: var(--primary-foreground); font-size: var(--ui-control-size) !important; font-weight: 500; line-height: 1.5; }
 html:root .shared-apply-button[data-ui-button]:hover { background: color-mix(in oklab, var(--primary) 90%, transparent); }
 html:root .shared-apply-button[data-ui-button]:disabled { opacity: 1; background: transparent; border-color: var(--border); color: var(--muted-foreground); cursor: default; }
