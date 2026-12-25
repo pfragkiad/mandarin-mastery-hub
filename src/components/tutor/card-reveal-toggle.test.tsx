@@ -147,6 +147,33 @@ describe('phone View sheet', () => {
 });
 
 describe('keyboard shortcuts', () => {
+  it('V toggles Grid/List independently of filters and face preferences', () => {
+    const onChange = vi.fn();
+    const { rerender } = render(<CardRevealToggle study layout={{ list: false, onChange }}/>);
+    fireEvent.keyDown(window, { key: 'v' });
+    expect(onChange).toHaveBeenLastCalledWith(true);
+    rerender(<CardRevealToggle study layout={{ list: true, onChange }}/>);
+    fireEvent.keyDown(window, { key: 'v' });
+    expect(onChange).toHaveBeenLastCalledWith(false);
+    expect(setPreferences).not.toHaveBeenCalled();
+  });
+
+  it('blocks V while typing, viewing a detail card or holding modifiers', () => {
+    const onChange = vi.fn();
+    render(<><CardRevealToggle study layout={{ list: false, onChange }}/><input aria-label="Layout search"/></>);
+    const input = screen.getByRole('textbox', { name: 'Layout search' });
+    input.focus();
+    fireEvent.keyDown(input, { key: 'v' });
+    input.blur();
+    for (const modifier of ['ctrlKey', 'altKey', 'metaKey', 'shiftKey', 'isComposing']) fireEvent.keyDown(window, { key: 'v', [modifier]: true });
+    const dialog = document.createElement('div');
+    dialog.setAttribute('role', 'dialog');
+    document.body.append(dialog);
+    fireEvent.keyDown(window, { key: 'v' });
+    dialog.remove();
+    expect(onChange).not.toHaveBeenCalled();
+  });
+
   it.each(['Filters', 'View'])('accepts 0–4 through %s while still blocking nested hints and typing', panel => {
     render(<CardRevealToggle/>);
     const shell = document.createElement('div');

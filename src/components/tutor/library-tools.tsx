@@ -17,7 +17,7 @@ export function LibraryTools({ flashcards, drawing, sort, layout }: { flashcards
       ? <Button asChild variant="outline" size="icon"><Link to="/flashcards" search={flashcards} aria-label="Play Flashcards" title="Practice these items with flashcards"><Play/></Link></Button>
       : null;
   return <div className="catalog-tools-row">
-    <CardRevealToggle study sort={sort}/>{play}
+    <CardRevealToggle study sort={sort} layout={layout}/>{play}
     {/* The layout choice belongs to the library, not to a screen size: it stays available
         everywhere so a chosen List never silently turns back into cards. */}
     {layout && <RecordLayoutToggle {...layout}/>}

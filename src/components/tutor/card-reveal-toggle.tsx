@@ -31,6 +31,10 @@ function ViewShortcutHint() {
     <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 text-xs">
       <dt className="font-mono text-muted-foreground">M</dt><dd>Toggle Minimal (hide extra pills and usage buttons)</dd>
     </dl>
+    <p className="mb-2 mt-3 text-xs text-muted-foreground">Layout</p>
+    <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 text-xs">
+      <dt className="font-mono text-muted-foreground">V</dt><dd>Toggle Grid/List view</dd>
+    </dl>
   </>}><Button asChild variant="ghost" size="icon" className="size-6" aria-label="View keyboard shortcuts"><span><Keyboard className="size-4" aria-hidden="true"/></span></Button></ClickHint>;
 }
 
@@ -45,7 +49,7 @@ function ViewShortcutHint() {
 const VIEW_KEYS: Record<string, CardReveal> = { '1': 'hanzi', '2': 'hanzi-pinyin', '3': 'meaning', '4': 'pinyin-meaning' };
 
 /** Shared hidden-face buttons and optional remembered-reveal toggle for both libraries. */
-export function CardRevealToggle({ study, sort, play, faceLabel }: { study?: boolean; sort?: LibrarySortControl | undefined; play?: ReactNode; /** Purpose word shown before the Hanzi · Pinyin · EN row on desktop toolbars. */ faceLabel?: string } = {}) {
+export function CardRevealToggle({ study, sort, play, faceLabel, layout }: { study?: boolean; sort?: LibrarySortControl | undefined; play?: ReactNode; layout?: { list: boolean; onChange: (list: boolean) => void } | undefined; /** Purpose word shown before the Hanzi · Pinyin · EN row on desktop toolbars. */ faceLabel?: string } = {}) {
   const { preferences: sharedPreferences, setPreferences } = useWorkspace();
   const gridMinimal = useLibraryMinimal(sharedPreferences.gridMinimal);
   const preferences = { ...sharedPreferences, gridMinimal };
@@ -66,9 +70,15 @@ export function CardRevealToggle({ study, sort, play, faceLabel }: { study?: boo
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.defaultPrevented || event.isComposing || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
       const minimalKey = study && event.key.toLowerCase() === 'm';
-      if (!minimalKey && event.key !== '0' && !VIEW_KEYS[event.key]) return;
+      const layoutKey = study && layout && event.key.toLowerCase() === 'v';
+      if (!minimalKey && !layoutKey && event.key !== '0' && !VIEW_KEYS[event.key]) return;
       if (libraryShortcutBlocked(event)) return;
       event.preventDefault();
+      if (layoutKey && layout) {
+        layout.onChange(!layout.list);
+        showNotice(layout.list ? 'Grid view' : 'List view');
+        return;
+      }
       if (minimalKey) {
         const gridMinimal = preferences.gridMinimal !== true;
         setPreferences({ ...preferences, gridMinimal });
@@ -88,7 +98,7 @@ export function CardRevealToggle({ study, sort, play, faceLabel }: { study?: boo
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [preferences, setPreferences, sort, study]);
+  }, [preferences, setPreferences, sort, study, layout]);
 
   const toggles = (size: 'sheet' | 'toolbar') => <FaceToggles view={view} onChange={setView} label="Show on cards" size={size} {...(size === 'toolbar' && faceLabel ? { visibleLabel: faceLabel } : {})}/>;
   // The universal Glyph quick cards switch (gridHints, absent = off), beside the face buttons as in lessons.
