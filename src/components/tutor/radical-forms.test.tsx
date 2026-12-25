@@ -15,6 +15,7 @@ describe('Radical form destinations', () => {
     render(<RadicalForms familyId={146}/>);
     fireEvent.click(screen.getByRole('button', { name: 'Substitute · 代 (dài)' }));
     expect(await screen.findByRole('dialog')).toHaveTextContent('Substitute form of 襾.');
+    expect(screen.getByRole('dialog')).toHaveTextContent('Substitute of radical #146');
     expect(navigate).not.toHaveBeenCalled();
   });
 
