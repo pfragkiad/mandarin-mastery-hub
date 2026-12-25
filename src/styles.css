@@ -8672,3 +8672,24 @@ html:root .catalog-pagination.is-short-result .catalog-pagination-mobile-action 
    `tail`): the pill never starts a line alone. The pill keeps its own upright style. */
 .meaning-tail { white-space: nowrap; }
 .meaning-tail > .more-readings-badge { font-style: normal; }
+
+/* Own words (own-entries-form.tsx): the three-field form, its list of existing words and the
+   editable "Not in the library" rows of a pasted list. Fields wrap as whole blocks. */
+.own-entry-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; }
+.own-entry-fields > div { display: grid; gap: 8px; min-width: 0; }
+.own-entry-fields > .own-entry-meaning { grid-column: 1 / -1; }
+.own-entry-fields input[lang="zh-CN"], .missing-entry-hanzi { font-family: var(--font-hanzi); font-size: 18px; }
+.own-entry-row-actions { display: flex; gap: 2px; }
+html:root .own-entry-row-actions > button { width: 32px; height: 32px; color: var(--muted-foreground); }
+html:root .own-entry-row-actions > button:hover { color: var(--foreground); }
+.own-entry-row-actions svg { width: 15px; height: 15px; }
+.missing-entry-row { padding: 10px 14px; }
+.missing-entry-row + .missing-entry-row { border-top: 1px solid var(--border); }
+.missing-entry-fields { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.missing-entry-fields > input { height: 36px; min-width: 0; font-size: 13px; }
+.missing-entry-fields > .missing-entry-hanzi { flex: 0 1 96px; font-size: 18px; }
+.missing-entry-fields > .missing-entry-pinyin { flex: 1 1 130px; }
+.missing-entry-fields > .missing-entry-meaning { flex: 2 1 170px; }
+.missing-entry-fields > .collections-load-kind { margin-left: auto; color: var(--destructive); }
+.missing-entry-row.is-ready .collections-load-kind { color: var(--primary); }
+.missing-entry-error { margin-top: 6px; color: var(--destructive); font-size: 12px; }

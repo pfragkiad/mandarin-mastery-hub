@@ -66,3 +66,8 @@
 - [x] Share exact recorded-reading matching across Glyphs, Vocabulary and Search everything; containing words only for the typed Hanzi.
 - [x] Keep typed forms first, then containing words, then primary and other same-tone reading groups with clear labels.
 - [x] Test ordering, tone discrimination, other readings and missing readings; 163 focused tests passed and both grids/global search verified wide and narrow.
+
+## Own words and list entries the library lacks
+- [x] Own-words form (Hanzi, numbered pinyin, translation; single or `Hanzi | pinyin | translation` list), kept in this browser and in the workspace file.
+- [x] Pasted lists: barred lines add own words; "Not in the library" block edits failed lines in place.
+- [x] Verified both forms in the running app, including reload.

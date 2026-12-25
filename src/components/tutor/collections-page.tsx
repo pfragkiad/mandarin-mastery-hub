@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { Link } from '@tanstack/react-router';
-import { Bookmark, Copy, Download, FolderPlus, Layers, Pencil, Printer, Trash2, Upload, Eraser, CircleHelp, ListPlus, Library, MoreHorizontal, Search, FileText, ChevronDown, Plus } from 'lucide-react';
+import { Bookmark, Copy, Download, FolderPlus, Layers, Pencil, Printer, Trash2, Upload, Eraser, CircleHelp, ListPlus, Library, PenLine, MoreHorizontal, Search, FileText, ChevronDown, Plus } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { DropdownMenu, DropdownMenuTrigger, DropdownMenuContent, DropdownMenuItem, DropdownMenuLabel } from '@/components/ui/dropdown-menu';
 import { FilterSelect } from './filter-select';
@@ -17,7 +17,9 @@ import { collectionSelectionCounts, COLLECTION_FILE_MAX_BYTES, DEFAULT_COLLECTIO
 import { deliverFile } from '@/lib/download-file';
 import { collectionArchive, compilationFilename, compilationText, readCompilation } from '@/lib/collection-archive';
 import { libraryEntries, savedGlyphEntry, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
-import { HANZI_LIST_MODES, parseHanziList, resolveHanziList, type HanziListKind, type HanziListMode } from '@/lib/hanzi-list';
+import { HANZI_LIST_MODES, hanziListCell, parseHanziList, replaceHanziListLine, resolveHanziList, type HanziListKind, type HanziListMode } from '@/lib/hanzi-list';
+import { ownEntryDraft, PINYIN_NUMBER_HELP, type OwnEntry, type OwnEntryDraft } from '@/lib/own-entries';
+import { MissingEntryRow, OwnEntriesDialog, type MissingEntryValue } from './own-entries-form';
 import { loadIdioms } from '@/lib/idioms';
 import { vocabularyKind, type Word } from '@/lib/mandarin';
 import { sectionIcons } from '@/lib/section-icons';
@@ -68,7 +70,7 @@ type Resolved = { id: string; group: GroupName; hanzi: string; word?: Word; entr
 type NameDialog = { mode: 'create' } | { mode: 'rename' | 'duplicate'; id: string; name: string };
 export type CollectionsTab = 'cards' | 'print';
 type Confirm = { action: 'delete' | 'clear'; id: string; name: string; count: number };
-type PendingImport = { fileName: string; collections: { name: string; items: CollectionFileItem[] }[] };
+type PendingImport = { fileName: string; collections: { name: string; items: CollectionFileItem[] }[]; ownEntries: OwnEntry[] };
 
 /** Rows listed in the library selection preview before the remainder is summarised. */
 const LIBRARY_PREVIEW_ROWS = 200;
@@ -76,7 +78,7 @@ const glyphKind = (id: string): LibraryKind | undefined => (['Characters', 'Comp
 const plural = (count: number, word: string) => `${count.toLocaleString('en-US')} ${word}${count === 1 ? '' : 's'}`;
 
 export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, onSelect }: { query?: string; onQuery?: (query: string) => void; selected?: string | undefined; tab?: CollectionsTab; onSelect: (id: string | undefined, options?: { replace?: boolean; tab?: CollectionsTab; clearQuery?: boolean }) => void }) {
-  const { bookmarkCollections, collectionActions, toggleSaved, items, catalogVersion, vocabularyReady, sentencePhrasesReady, ensureVocabulary, ensureSentencePhrases } = useWorkspace();
+  const { ownEntries, ownEntryActions, bookmarkCollections, collectionActions, toggleSaved, items, catalogVersion, vocabularyReady, sentencePhrasesReady, ensureVocabulary, ensureSentencePhrases } = useWorkspace();
   const [listView, setListView] = useState(false);
   const [searchDraft, setSearchDraft] = useState(query);
   useEffect(() => { setSearchDraft(query); }, [query]);
@@ -103,6 +105,8 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
   const [listTarget, setListTarget] = useState('');
   const [listName, setListName] = useState('');
   const [listMode, setListMode] = useState<HanziListMode>('auto');
+  // The independent own-words form (own-entries-form.tsx), opened from either Add menu.
+  const [ownOpen, setOwnOpen] = useState(false);
   // Shared library picker fixes creation versus adding, without changing the Flashcards session.
   // Both "add cards" windows share one remembered width; only one is ever open.
   const addResize = useDetailSheetResize('tutor-collections-add-width');
@@ -132,7 +136,9 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
   }, [vocabulary, catalogVersion]);
   // One preview row for every "add cards" form (pasted list and library selection): written form,
   // primary reading + lead meaning from the exact record, and its kind; unmatched lines read "Left out".
-  const previewRow = (text: string, id: string | undefined, kind: string | undefined, fallback?: { pinyin: string; meaning: string }) => {
+  const previewRow = (text: string, id: string | undefined, kind: string | undefined, fallback?: { pinyin: string; meaning: string }, own?: OwnEntryDraft) => {
+    // A line the learner completed themselves: their reading and translation, marked as their own word.
+    if (own) return <div className="collections-load-row" key={`own:${text}`}><span lang="zh-CN">{text}</span><span><span className="pinyin">{own.pinyin}</span> {own.meaning}</span><span className="collections-load-kind">Own word</span></div>;
     const record = id ? resolve(id) : undefined;
     const reading = record?.word?.pinyin ?? record?.entry?.pinyin ?? fallback?.pinyin;
     const meaning = record?.word ? wordLead(record.word).lead : record?.entry ? glyphLead(record.group, record.hanzi, record.entry.pinyin, record.entry.meaning).lead : fallback?.meaning ?? '';
@@ -168,6 +174,23 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
   }, [listOpen, librariesReady, vocabulary]);
   const listParsed = useMemo(() => parseHanziList(listText), [listText]);
   const listResolved = useMemo(() => listLookup ? resolveHanziList(listParsed.entries, listLookup, HANZI_LIST_MODES[listMode]) : null, [listParsed, listLookup, listMode]);
+  // Lines no library holds, each with what the learner wrote for it. A line with a valid
+  // numbered pinyin and a translation becomes an own word instead of being left out; the
+  // "Characters only" reading never makes one, since an own entry is always a word card.
+  const listOwn = useMemo(() => {
+    const allowOwn = listMode !== 'characters';
+    const byHanzi = new Map(listParsed.rows.map(row => [row.hanzi, row] as const));
+    const rows = (listResolved?.missing ?? []).flatMap(hanzi => {
+      const row = byHanzi.get(hanzi);
+      if (!row) return [];
+      const offered = allowOwn && Boolean(row.pinyin || row.meaning);
+      const result = offered ? ownEntryDraft(row.hanzi, row.pinyin, row.meaning) : undefined;
+      return [{ row, draft: result?.ok ? result.draft : undefined, error: result && !result.ok ? result.error : undefined }];
+    });
+    return { allowOwn, rows, drafts: new Map(rows.flatMap(({ row, draft }) => draft ? [[row.hanzi, draft] as const] : [])) };
+  }, [listParsed, listResolved, listMode]);
+  const listCardCount = (listResolved?.items.length ?? 0) + listOwn.drafts.size;
+  const editListLine = (line: number, next: MissingEntryValue) => setListText(text => replaceHanziListLine(text, line, next));
   const openList = (into: 'new' | 'current') => { setListText(''); setListName(''); setListInto(into); setListTarget(current.id); setListMode('auto'); setListOpen(true); };
   const readListFile = async (file: File | undefined) => {
     if (listInput.current) listInput.current.value = '';
@@ -177,18 +200,30 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
     if (!listName.trim()) setListName(file.name.replace(/\.[^.]+$/, ''));
   };
   const loadList = () => {
-    if (!listResolved?.items.length) return;
+    if (!listResolved || !listCardCount) return;
     const destination = bookmarkCollections.find(collection => collection.id === listTarget) ?? current;
     const name = listInto === 'current' ? destination.name : listName.trim() || 'Loaded list';
-    const result = collectionActions.importFile({ name, items: listResolved.items }, listInto === 'current' ? 'merge' : 'copy', name);
-    const { missing: notFound } = listResolved;
+    // Own words are created first so the collection receives their card IDs with the rest.
+    const ownDrafts = [...listOwn.drafts.values()];
+    const ownIds = ownDrafts.length ? ownEntryActions.add(ownDrafts) : [];
+    const items = [...listResolved.items, ...ownIds.map((id, index) => ({ id, kind: 'Words', hanzi: ownDrafts[index]!.hanzi }))];
+    const result = collectionActions.importFile({ name, items }, listInto === 'current' ? 'merge' : 'copy', name);
+    const notFound = listResolved.missing.filter(hanzi => !listOwn.drafts.has(hanzi));
     const target = listInto === 'current' ? destination.name : uniqueCollectionName(bookmarkCollections, name);
-    setStatus({ tone: 'ok', lines: [`Loaded ${listResolved.counts.map(({ kind, count }) => `${count.toLocaleString('en-US')} ${count === 1 ? kind.slice(0, -1).toLowerCase() : kind.toLowerCase()}`).join(', ')} into “${target}”${result.added < listResolved.items.length ? ` (${plural(result.added, 'new item')}, the rest were already there)` : ''}.`,
+    setStatus({ tone: 'ok', lines: [`Loaded ${listResolved.counts.map(({ kind, count }) => `${count.toLocaleString('en-US')} ${count === 1 ? kind.slice(0, -1).toLowerCase() : kind.toLowerCase()}`).join(', ')} into “${target}”${ownIds.length ? `${listResolved.counts.length ? ' and ' : ''}${plural(ownIds.length, 'own word')}` : ''}${result.added < items.length ? ` (${plural(result.added, 'new item')}, the rest were already there)` : ''}.`,
       ...(notFound.length ? [`Not found, so not added (${notFound.length.toLocaleString('en-US')}): ${notFound.slice(0, 40).join('、')}${notFound.length > 40 ? '…' : ''}`] : [])] });
     setListOpen(false);
     onSelect(result.id === DEFAULT_COLLECTION_ID ? undefined : result.id, { tab: 'cards' });
   };
 
+  const addOwnWords = (drafts: OwnEntryDraft[], collectionId: string | undefined) => {
+    const ids = ownEntryActions.add(drafts);
+    const destination = bookmarkCollections.find(collection => collection.id === collectionId);
+    if (destination) collectionActions.importFile({ name: destination.name, items: ids.map((id, index) => ({ id, kind: 'Words', hanzi: drafts[index]!.hanzi })) }, 'merge');
+    setStatus({ tone: 'ok', lines: [`Added ${plural(ids.length, 'own word')}${destination ? ` to “${destination.name}”` : ' to Vocabulary'}.`] });
+    setOwnOpen(false);
+    if (destination) onSelect(destination.id === DEFAULT_COLLECTION_ID ? undefined : destination.id, { tab: 'cards' });
+  };
   // The Flashcards filters hand over their whole matching pool; card IDs are the exact record
   // IDs bookmarks use, so the new collection behaves like any hand-made one.
   const openLibrary = (into: 'new' | 'current') => { setLibraryInto(into); setLibraryTarget(current.id); setLibraryName(''); setLibraryOpen(true); };
@@ -207,7 +242,7 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
   const exportCollections = (collections: BookmarkCollection[], zipped: boolean) => {
     if (!collections.length) return;
     try {
-      const text = compilationText(collections, describe);
+      const text = compilationText(collections, describe, undefined, ownEntries);
       const date = exportOpen && exportDate ? exportDate : new Date();
       const blob = new Blob([zipped ? collectionArchive(text, compilationFilename(false, date)) : text], { type: zipped ? 'application/zip' : 'application/json' });
       void deliverFile(blob, compilationFilename(zipped, date)).then(() => {
@@ -237,13 +272,13 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
       if (!parsed.ok) { setStatus({ tone: 'error', lines: [`${file.name}: ${parsed.error}`] }); return; }
       setStatus(null);
       setImportMode('merge');
-      setPending({ fileName: file.name, collections: parsed.collections });
+      setPending({ fileName: file.name, collections: parsed.collections, ownEntries: parsed.ownEntries });
     } catch { setStatus({ tone: 'error', lines: [`${file.name}: could not read this workspace file.`] }); }
   };
   const applyWorkspaceImport = () => {
     if (!pending) return;
-    collectionActions.importWorkspace(pending.collections, importMode);
-    const unmatched = librariesReady ? pending.collections.reduce((count, collection) => count + collection.items.filter(item => !resolve(item.id)).length, 0) : 0;
+    collectionActions.importWorkspace(pending.collections, importMode, pending.ownEntries);
+    const unmatched = librariesReady ? pending.collections.reduce((count, collection) => count + collection.items.filter(item => !resolve(item.id) && !pending.ownEntries.some(entry => entry.id === item.id)).length, 0) : 0;
     setStatus({ tone: 'ok', lines: [`${importMode === 'replace' ? 'Replaced the workspace' : 'Merged into the workspace'} from ${pending.fileName} · ${plural(pending.collections.length, 'collection')}${unmatched ? ` · ${plural(unmatched, 'unmatched item')} kept` : ''}.`] });
     setPending(null);
     setWorkspaceConfirm(null);
@@ -335,6 +370,7 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
                 <DropdownMenuItem onSelect={() => openCombine('current')}><Layers aria-hidden="true"/><span className="collections-menu-copy"><strong>From other collections</strong><small>Add their cards; keep the originals unchanged</small></span></DropdownMenuItem>
                 <DropdownMenuItem onSelect={() => openLibrary('current')}><Library aria-hidden="true"/><span className="collections-menu-copy"><strong>From library</strong><small>Pick entries by course or filters</small></span></DropdownMenuItem>
                 <DropdownMenuItem onSelect={() => openList('current')}><ListPlus aria-hidden="true"/><span className="collections-menu-copy"><strong>From list of characters or words</strong><small>Paste a list or choose a file</small></span></DropdownMenuItem>
+                <DropdownMenuItem onSelect={() => setOwnOpen(true)}><PenLine aria-hidden="true"/><span className="collections-menu-copy"><strong>Your own words</strong><small>Type words the library does not have</small></span></DropdownMenuItem>
               </DropdownMenuContent>
             </DropdownMenu>
             {current.itemIds.length > 0 && <Button asChild size="sm"><Link to="/flashcards" search={{ category: 'Saved', ...(isDefault ? {} : { savedCollection: current.id }) }} title={`Practise “${current.name}” with flashcards`}><FlashcardsIcon/>Play Flashcards</Link></Button>}
@@ -459,30 +495,38 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
     </div><DetailSheetResizeHandle resize={addResize} label="Resize form width"/>
     </DialogContent></Dialog>
 
+    <OwnEntriesDialog open={ownOpen} onOpenChange={setOwnOpen} entries={ownEntries} collections={bookmarkCollections} target={current.id} known={hanzi => [...vocabulary.values()].some(word => word.hanzi === hanzi && !ownEntries.some(entry => entry.id === word.id))} onAdd={addOwnWords} onUpdate={ownEntryActions.update} onRemove={ownEntryActions.remove}/>
+
     <Dialog open={listOpen} onOpenChange={setListOpen}><DialogContent ref={addResize.sheet} style={addResize.style} className="collections-dialog collections-list-dialog"><div className="collections-list-scroll">
       <DialogTitle>{listInto === 'new' ? 'New collection from characters/words' : 'Load characters/words'}</DialogTitle>
-      <DialogDescription>Type or paste Hanzi, one entry per line, or choose a .txt or .csv file (only its first column is read). Each line becomes a card with exactly that written form{listInto === 'new' ? ', in a new collection.' : ', added to the collection you choose.'}</DialogDescription>
+      <DialogDescription>Type or paste Hanzi, one entry per line, or choose a .txt or .csv file (only its first column is read). Each line becomes a card with exactly that written form{listInto === 'new' ? ', in a new collection.' : ', added to the collection you choose.'} For a word the library does not have, write the line as Hanzi | pinyin | translation to add it as your own word.</DialogDescription>
       <form className="collections-dialog-form collections-load-form" onSubmit={event => { event.preventDefault(); loadList(); }}>
-        <div><label htmlFor="hanzi-list-text">Hanzi list</label><Textarea id="hanzi-list-text" lang="zh-CN" rows={4} autoFocus value={listText} onChange={event => setListText(event.target.value)} placeholder={'他们\n其他\n木'}/></div>
+        <div><label htmlFor="hanzi-list-text">Hanzi list</label><Textarea id="hanzi-list-text" lang="zh-CN" rows={4} autoFocus value={listText} onChange={event => setListText(event.target.value)} placeholder={'他们\n其他\n打卡 | da3 ka3 | to clock in'}/></div>
         <div className="collections-load-file"><Button type="button" variant="outline" size="sm" onClick={() => listInput.current?.click()}><Upload aria-hidden="true"/>Choose a file</Button><span>{plural(listText.split(/\r\n|\r|\n/).filter(line => line.trim()).length, 'line')}</span></div>
         <input ref={listInput} type="file" accept=".txt,.csv,.tsv,text/plain,text/csv" hidden aria-label="Hanzi list file to load" onChange={event => { void readListFile(event.target.files?.[0]); }}/>
         <fieldset className="collections-merge-group"><legend>Read each line as</legend>
           <div className="collections-load-segments" role="group" aria-label="Read each line as">{([['auto', 'Best match'], ['words', 'Words only'], ['characters', 'Characters only']] as const).map(([mode, label]) => <Button type="button" variant="ghost" key={mode} aria-pressed={listMode === mode} onClick={() => setListMode(mode)}>{label}</Button>)}</div>
           <p className="collections-load-help">{listMode === 'auto' ? 'Tries a word first, then a character, component, then radical.' : listMode === 'words' ? 'Matches words, idioms and phrases only.' : 'Matches exact character cards only.'}</p>
         </fieldset>
+        {/* Every line no library holds, gathered here so it can be fixed without hunting through the list. */}
+        {listOwn.rows.length > 0 && <section className="collections-load-preview missing-entries" aria-label="Not in the library">
+          <div className="collections-export-caption"><span>Not in the library</span><span role="status">{plural(listOwn.rows.length, 'line')}{listOwn.drafts.size ? ` · ${plural(listOwn.drafts.size, 'own word')}` : ''}</span></div>
+          <p className="collections-load-help">{listOwn.allowOwn ? `Correct the Hanzi, or give its pinyin and a translation to add it as your own word. ${PINYIN_NUMBER_HELP}` : 'Correct the Hanzi. Own words can be added with Best match or Words only.'}</p>
+          <div className="collections-load-rows missing-entry-rows">{listOwn.rows.map(({ row, draft, error }) => <MissingEntryRow key={row.line} value={row} allowOwn={listOwn.allowOwn} ready={Boolean(draft)} error={error} onCommit={next => editListLine(row.line, next)}/>)}</div>
+        </section>}
         <section className="collections-load-preview" aria-label="List preview">
-          <div className="collections-export-caption"><span>Preview</span><span role="status">{!listText.trim() ? 'Nothing entered yet' : !listResolved ? 'Loading cards…' : `${plural(listResolved.items.length, 'card')} will be added · ${listResolved.missing.length + listParsed.skipped} left out`}</span></div>
-          {listResolved && listText.trim() && <div className="collections-load-rows">{[...new Set(listText.replace(/^\uFEFF/, '').split(/\r\n|\r|\n/).map(line => (line.split(/[,;\t]/)[0] ?? '').trim().replace(/^["']+|["']+$/g, '').trim()).filter(Boolean))].slice(0, 5000).map(text => {
+          <div className="collections-export-caption"><span>Preview</span><span role="status">{!listText.trim() ? 'Nothing entered yet' : !listResolved ? 'Loading cards…' : `${plural(listCardCount, 'card')} will be added · ${listResolved.missing.length - listOwn.drafts.size + listParsed.skipped} left out`}</span></div>
+          {listResolved && listText.trim() && <div className="collections-load-rows">{[...new Set(listText.replace(/^\uFEFF/, '').split(/\r\n|\r|\n/).map(hanziListCell).filter(Boolean))].slice(0, 5000).map(text => {
             // Preview uses the resolver's exact ID, never a second independently chosen match.
             const item = listResolved.items.find(item => item.hanzi === text);
-            return previewRow(text, item?.id, item?.kind);
+            return previewRow(text, item?.id, item?.kind, undefined, listOwn.drafts.get(text));
           })}</div>}
         </section>
         {listInto === 'new' && <div><label htmlFor="hanzi-list-name">Collection name</label><Input id="hanzi-list-name" maxLength={60} value={listName} onChange={event => setListName(event.target.value)} placeholder={uniqueCollectionName(bookmarkCollections, 'Loaded list')}/></div>}
         {listInto === 'current' && <fieldset className="collections-merge-group"><legend>Add them to</legend>
           <FilterSelect value={listTarget} onValueChange={setListTarget} label="Collection" ariaLabel="Destination collection" items={bookmarkCollections.map(collection => ({ value: collection.id, label: collection.name }))}/>
         </fieldset>}
-        <div className="collections-dialog-actions"><Button type="button" variant="outline" onClick={() => setListOpen(false)}>Cancel</Button><Button type="submit" disabled={!listResolved?.items.length}>{listInto === 'new' ? 'Create collection' : 'Add to collection'}{listResolved?.items.length ? ` · ${plural(listResolved.items.length, 'card')}` : ''}</Button></div>
+        <div className="collections-dialog-actions"><Button type="button" variant="outline" onClick={() => setListOpen(false)}>Cancel</Button><Button type="submit" disabled={!listCardCount}>{listInto === 'new' ? 'Create collection' : 'Add to collection'}{listCardCount ? ` · ${plural(listCardCount, 'card')}` : ''}</Button></div>
       </form>
     </div><DetailSheetResizeHandle resize={addResize} label="Resize form width"/>
     </DialogContent></Dialog>

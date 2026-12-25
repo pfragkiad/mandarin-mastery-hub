@@ -8,12 +8,15 @@ import { loadWordFrequency, wordFrequencyStore } from '@/lib/word-frequency';
 import { defaultPreferences, learningCardReveal, defaultTheme, restoredTheme, includeScript, type Preferences } from '@/lib/learning-preferences';
 import { setTtsEngine } from '@/lib/audio';
 import { useAdminAccess, webSearchLinksEnabled } from '@/lib/admin-access';
+import { addOwnEntries, mergeOwnEntries, OWN_ENTRIES_STORAGE_KEY, ownEntryWord, removeOwnEntry, restoreOwnEntries, storedOwnEntries, updateOwnEntry, type OwnEntry, type OwnEntryDraft } from '@/lib/own-entries';
 import { addCollectionItems, bookmarkRangeIds, clearCollection, COLLECTIONS_STORAGE_KEY, createCollection, DEFAULT_COLLECTION_ID, deleteCollection, duplicateCollection, importCollection, importWorkspace, mergeCollections, renameCollection, restoreCollections, storedCollections, toggleCollectionItem, type BookmarkCollection, type CollectionFileItem, type ImportMode, type MergeTarget, type WorkspaceImportMode } from '@/lib/collections';
 /** Collection management for the Collections page and the bookmark menu. Every action keeps
  * the built-in Default collection first; `create` and `importFile` return the collection's ID. */
-export type CollectionActions = { /** Apply an entire validated workspace in one state update. */ importWorkspace: (collections: readonly { name: string; items: readonly CollectionFileItem[] }[], mode: WorkspaceImportMode) => void; newWorkspace: () => void; create: (name: string) => string; rename: (id: string, name: string) => void; remove: (id: string) => void; clear: (id: string) => void; /** `copyName` names the new collection when mode is 'copy'. */ importFile: (file: { name: string; items: readonly CollectionFileItem[] }, mode: ImportMode, copyName?: string) => { id: string; added: number }; /** Copies a collection under a new name; returns the copy's ID. */ duplicate: (id: string, name: string) => string; /** Combines the named collections into an existing or a new one; sources stay as they are. */ merge: (sourceIds: readonly string[], target: MergeTarget) => { id: string; added: number } };
+export type CollectionActions = { /** Apply an entire validated workspace in one state update. */ importWorkspace: (collections: readonly { name: string; items: readonly CollectionFileItem[] }[], mode: WorkspaceImportMode, ownEntries?: readonly OwnEntry[]) => void; newWorkspace: () => void; create: (name: string) => string; rename: (id: string, name: string) => void; remove: (id: string) => void; clear: (id: string) => void; /** `copyName` names the new collection when mode is 'copy'. */ importFile: (file: { name: string; items: readonly CollectionFileItem[] }, mode: ImportMode, copyName?: string) => { id: string; added: number }; /** Copies a collection under a new name; returns the copy's ID. */ duplicate: (id: string, name: string) => string; /** Combines the named collections into an existing or a new one; sources stay as they are. */ merge: (sourceIds: readonly string[], target: MergeTarget) => { id: string; added: number } };
+/** The learner's own words (lib/own-entries.ts). `add` returns each draft's card ID; `remove` also takes the card out of every collection. */
+export type OwnEntryActions = { add: (drafts: readonly OwnEntryDraft[]) => string[]; update: (id: string, draft: OwnEntryDraft) => void; remove: (id: string) => void };
 export type BookmarkRangeSelection = { scope: object; order: readonly string[]; shift: boolean };
-type Workspace = { bookmarkLastRange: (id: string, selection: BookmarkRangeSelection | null) => void; bookmarkCard: (id: string, collectionId: string, selection: BookmarkRangeSelection | null) => void; items: Word[]; addWord: (word: Word) => void; /** The Default collection's record IDs: what every "saved" filter and count means. */ saved: string[]; /** Adds or removes a record in one collection (Default when none is named). */ toggleSaved: (id: string, collectionId?: string) => void; /** Every bookmark collection, Default first; remembered in this browser. */ bookmarkCollections: BookmarkCollection[]; collectionActions: CollectionActions; preferences: Preferences; setPreferences: (value: Preferences) => void; theme: 'light' | 'dark'; setTheme: (value: 'light' | 'dark') => void; catalogVersion: number; vocabularyVersion: number; wordFrequencyVersion: number; vocabularyReady: boolean; sentencePhrasesReady: boolean; vocabularySummary: VocabularySummary | null; ensureVocabulary: (levels?: readonly string[]) => void; ensureSentencePhrases: () => void; ensureWordFrequency: () => void; vocabularySearchWords: Word[] | null; ensureVocabularySearch: () => void };
+type Workspace = { /** Words the learner added themselves, kept in this browser with the collections. */ ownEntries: OwnEntry[]; ownEntryActions: OwnEntryActions; bookmarkLastRange: (id: string, selection: BookmarkRangeSelection | null) => void; bookmarkCard: (id: string, collectionId: string, selection: BookmarkRangeSelection | null) => void; items: Word[]; addWord: (word: Word) => void; /** The Default collection's record IDs: what every "saved" filter and count means. */ saved: string[]; /** Adds or removes a record in one collection (Default when none is named). */ toggleSaved: (id: string, collectionId?: string) => void; /** Every bookmark collection, Default first; remembered in this browser. */ bookmarkCollections: BookmarkCollection[]; collectionActions: CollectionActions; preferences: Preferences; setPreferences: (value: Preferences) => void; theme: 'light' | 'dark'; setTheme: (value: 'light' | 'dark') => void; catalogVersion: number; vocabularyVersion: number; wordFrequencyVersion: number; vocabularyReady: boolean; sentencePhrasesReady: boolean; vocabularySummary: VocabularySummary | null; ensureVocabulary: (levels?: readonly string[]) => void; ensureSentencePhrases: () => void; ensureWordFrequency: () => void; vocabularySearchWords: Word[] | null; ensureVocabularySearch: () => void };
 /** Independently subscribed, session-only reveals survive route unmounts without
  * rerendering the entire workspace or persisting record IDs in browser storage. */
 const CardRevealsContext = stableContext<{ stages: ReadonlyMap<string, 1 | 2>; setStages: Dispatch<SetStateAction<ReadonlyMap<string, 1 | 2>>> } | null>('workspace.cardReveals', null);
@@ -23,7 +26,21 @@ export function useSessionCardReveals() { return useContext(CardRevealsContext);
 const WorkspaceContext = stableContext<Workspace | null>('workspace', null);
 export function WorkspaceProvider({ children }: { children: ReactNode }) {
   // Imported records must stay live when corrected; only session additions belong in state.
-  const [sessionItems, setSessionItems] = useState<Word[]>([]);
+  const [sessionOnly, setSessionItems] = useState<Word[]>([]);
+  // The learner's own words are part of the workspace: restored from this browser after
+  // hydration (writes wait for that restore) and shown as ordinary word cards everywhere.
+  const [ownEntries, setOwnEntries] = useState<OwnEntry[]>([]);
+  const ownRef = useRef(ownEntries);
+  const [ownLoaded, setOwnLoaded] = useState(false);
+  const updateOwn = useCallback((next: OwnEntry[]) => { ownRef.current = next; setOwnEntries(next); }, []);
+  useEffect(() => {
+    let raw: unknown = null;
+    try { const text = localStorage.getItem(OWN_ENTRIES_STORAGE_KEY); if (text) raw = JSON.parse(text); } catch { /* unavailable or invalid storage starts without own words */ }
+    updateOwn(mergeOwnEntries(restoreOwnEntries(raw), ownRef.current));
+    setOwnLoaded(true);
+  }, [updateOwn]);
+  useEffect(() => { if (ownLoaded) { try { localStorage.setItem(OWN_ENTRIES_STORAGE_KEY, JSON.stringify(storedOwnEntries(ownEntries))); } catch { /* storage full or unavailable: keep for this visit */ } } }, [ownEntries, ownLoaded]);
+  const sessionItems = useMemo(() => [...ownEntries.map(ownEntryWord), ...sessionOnly], [ownEntries, sessionOnly]);
   const [vocabularySummary, setVocabularySummary] = useState<VocabularySummary | null>(() => getVocabularySummary());
   // Any loaded part supersedes the Start seed, not just a complete all-level load.
   const baseWords = words.length > 0 ? words : (vocabularySummary?.seedWords ?? words);
@@ -86,11 +103,13 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
     else updateCollections(addCollectionItems(collectionsRef.current, targetId, [id]));
   }, [bookmarkCard, updateCollections]);
   const collectionActions = useMemo<CollectionActions>(() => ({
-    importWorkspace: (incoming, mode) => {
+    importWorkspace: (incoming, mode, own = []) => {
+      // Replace starts the whole workspace again, own words included; Merge keeps local ones.
+      updateOwn(mode === 'replace' ? [...own] : mergeOwnEntries(ownRef.current, own));
       updateCollections(importWorkspace(collectionsRef.current, incoming, mode, () => crypto.randomUUID()));
       if (mode === 'replace') { bookmarkAnchors.current = new WeakMap(); lastBookmarkTarget.current = DEFAULT_COLLECTION_ID; }
     },
-    newWorkspace: () => { updateCollections(restoreCollections(null)); bookmarkAnchors.current = new WeakMap(); lastBookmarkTarget.current = DEFAULT_COLLECTION_ID; },
+    newWorkspace: () => { updateOwn([]); updateCollections(restoreCollections(null)); bookmarkAnchors.current = new WeakMap(); lastBookmarkTarget.current = DEFAULT_COLLECTION_ID; },
     create: name => { const id = crypto.randomUUID(); updateCollections(createCollection(collectionsRef.current, id, name)); return id; },
     rename: (id, name) => updateCollections(renameCollection(collectionsRef.current, id, name)),
     remove: id => updateCollections(deleteCollection(collectionsRef.current, id)),
@@ -98,7 +117,17 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
     importFile: (file, mode, copyName) => { const result = importCollection(collectionsRef.current, file, mode, crypto.randomUUID(), undefined, copyName); updateCollections(result.collections); return { id: result.id, added: result.added }; },
     duplicate: (id, name) => { const newId = crypto.randomUUID(); updateCollections(duplicateCollection(collectionsRef.current, id, newId, name)); return newId; },
     merge: (sourceIds, target) => { const result = mergeCollections(collectionsRef.current, sourceIds, target, crypto.randomUUID()); updateCollections(result.collections); return { id: result.id, added: result.added }; },
-  }), [updateCollections]);
+  }), [updateCollections, updateOwn]);
+  const ownEntryActions = useMemo<OwnEntryActions>(() => ({
+    add: drafts => { const result = addOwnEntries(ownRef.current, drafts, () => crypto.randomUUID()); updateOwn(result.entries); return result.ids; },
+    update: (id, draft) => updateOwn(updateOwnEntry(ownRef.current, id, draft)),
+    remove: id => {
+      updateOwn(removeOwnEntry(ownRef.current, id));
+      let next = collectionsRef.current;
+      for (const collection of next) if (collection.itemIds.includes(id)) next = toggleCollectionItem(next, collection.id, id);
+      if (next !== collectionsRef.current) updateCollections(next);
+    },
+  }), [updateOwn, updateCollections]);
   const [stages, setStages] = useState<ReadonlyMap<string, 1 | 2>>(() => new Map());
   const [preferences, setPreferences] = useState<Preferences>(defaultPreferences);
   const adminAccess = useAdminAccess();
@@ -171,8 +200,8 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
   const addWord = useCallback((w: Word) => setSessionItems(prev => [...prev, w]), []);
   // One stable value between real changes: the root rerenders on every navigation, and a fresh
   // object here would rerender every card, tile and menu that reads the workspace.
-  const value = useMemo<Workspace>(() => ({ items: visibleItems, addWord, saved, toggleSaved, bookmarkCard, bookmarkLastRange, bookmarkCollections, collectionActions, preferences: effectivePreferences, setPreferences, theme, setTheme, catalogVersion, vocabularyVersion, wordFrequencyVersion, vocabularyReady, sentencePhrasesReady, vocabularySummary, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency, vocabularySearchWords, ensureVocabularySearch }),
-    [visibleItems, addWord, saved, toggleSaved, bookmarkCard, bookmarkLastRange, bookmarkCollections, collectionActions, effectivePreferences, theme, catalogVersion, vocabularyVersion, wordFrequencyVersion, vocabularyReady, sentencePhrasesReady, vocabularySummary, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency, vocabularySearchWords, ensureVocabularySearch]);
+  const value = useMemo<Workspace>(() => ({ ownEntries, ownEntryActions, items: visibleItems, addWord, saved, toggleSaved, bookmarkCard, bookmarkLastRange, bookmarkCollections, collectionActions, preferences: effectivePreferences, setPreferences, theme, setTheme, catalogVersion, vocabularyVersion, wordFrequencyVersion, vocabularyReady, sentencePhrasesReady, vocabularySummary, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency, vocabularySearchWords, ensureVocabularySearch }),
+    [ownEntries, ownEntryActions, visibleItems, addWord, saved, toggleSaved, bookmarkCard, bookmarkLastRange, bookmarkCollections, collectionActions, effectivePreferences, theme, catalogVersion, vocabularyVersion, wordFrequencyVersion, vocabularyReady, sentencePhrasesReady, vocabularySummary, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency, vocabularySearchWords, ensureVocabularySearch]);
   const reveals = useMemo(() => ({ stages, setStages }), [stages]);
   return <WorkspaceContext.Provider value={value}><CardRevealsContext.Provider value={reveals}><DrawingSessionProvider><FlashcardSessionProvider>{children}</FlashcardSessionProvider></DrawingSessionProvider></CardRevealsContext.Provider></WorkspaceContext.Provider>;
 }

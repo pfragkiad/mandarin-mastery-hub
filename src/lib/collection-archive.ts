@@ -1,4 +1,5 @@
 import { strFromU8, strToU8, unzipSync, zipSync } from 'fflate';
+import { restoreOwnEntries, type OwnEntry } from './own-entries';
 import { COLLECTION_FILE_FORMAT, COLLECTION_FILE_MAX_BYTES, COLLECTION_FILE_VERSION, collectionFile, parseCollectionFile, type BookmarkCollection, type CollectionFileItem, type CollectionItemInfo } from './collections';
 
 export const COMPILATION_FORMAT = 'mandarin-tutor-compilation';
@@ -10,15 +11,18 @@ export function compilationFilename(zipped = false, date = new Date()): string {
   return `workspace-${day}.${zipped ? 'zip' : 'json'}`;
 }
 export type CompilationCollection = { name: string; items: CollectionFileItem[] };
-export type ParsedCompilation = { ok: true; collections: CompilationCollection[] } | { ok: false; error: string };
+export type ParsedCompilation = { ok: true; collections: CompilationCollection[]; /** The learner's own words these collections hold (lib/own-entries.ts); empty in older files. */ ownEntries: OwnEntry[] } | { ok: false; error: string };
 
 /** One document preserves topic collections separately, without leaking local IDs.
  * Both export paths use it; ZIP is only an optional envelope for this one document. */
-export function compilationText(collections: readonly BookmarkCollection[], describe: (id: string) => CollectionItemInfo | undefined, now = new Date().toISOString()): string {
+export function compilationText(collections: readonly BookmarkCollection[], describe: (id: string) => CollectionItemInfo | undefined, now = new Date().toISOString(), ownEntries: readonly OwnEntry[] = []): string {
+  // Own words travel with the collections that hold them, so they open as cards elsewhere too.
+  const held = new Set(collections.flatMap(collection => collection.itemIds));
+  const own = ownEntries.filter(entry => held.has(entry.id)).map(({ id, hanzi, pinyin, numbered, meaning, createdAt }) => ({ id, hanzi, pinyin, numbered, meaning, createdAt }));
   return `${JSON.stringify({ format: WORKSPACE_FORMAT, version: 1, exportedAt: now, collections: collections.map(collection => {
     const { name, items } = collectionFile(collection, describe, now);
     return { name, items };
-  }) }, null, 2)}\n`;
+  }), ...(own.length ? { ownEntries: own } : {}) }, null, 2)}\n`;
 }
 
 /** Synchronous compression retains the download button's browser gesture. */
@@ -47,7 +51,7 @@ export function parseCompilation(text: string): ParsedCompilation {
     if (!parsed.ok) return parsed;
     collections.push({ name: parsed.name, items: parsed.items });
   }
-  return { ok: true, collections };
+  return { ok: true, collections, ownEntries: restoreOwnEntries(value['ownEntries']) };
 }
 
 /** Validate the archive before extraction; never expand oversized entries or read paths.

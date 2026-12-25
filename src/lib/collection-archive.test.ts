@@ -29,7 +29,7 @@ describe('workspace export/import', () => {
     expect(parsed).toEqual({ ok: true, collections: [
       { name: 'Default', items: [] },
       { name: '学习', items: [{ id: 'Characters:木', kind: 'Characters', hanzi: '木' }] },
-    ] });
+    ], ownEntries: [] });
   });
   it('exports only selected collections without injecting Default', () => {
     const selected = fixtures().filter(collection => collection.id === 'a');
@@ -71,5 +71,13 @@ describe('workspace export/import', () => {
       { '../compilation.json': strToU8(text) },
     ]) expect(readCompilation(zipSync(files), true).ok).toBe(false);
     expect(readCompilation(strToU8('not a zip'), true).ok).toBe(false);
+  });
+  it('carries own words with the collections that hold them', () => {
+    const own = [{ id: 'own:a', hanzi: '唛', pinyin: 'mài', numbered: 'mai4', meaning: 'mark', createdAt: 'now' }, { id: 'own:b', hanzi: '卡', pinyin: 'kǎ', numbered: 'ka3', meaning: 'card', createdAt: 'now' }];
+    const text = compilationText([{ id: 'c', name: 'Mine', itemIds: ['own:a'], createdAt: 'now', updatedAt: 'now' }], id => id === 'own:a' ? { kind: 'Words', hanzi: '唛' } : undefined, 'now', own);
+    const parsed = parseCompilation(text);
+    expect(parsed.ok && parsed.ownEntries).toEqual([own[0]]);
+    const older = parseCompilation(compilationText([{ id: 'c', name: 'Mine', itemIds: ['x'], createdAt: 'now', updatedAt: 'now' }], () => undefined, 'now'));
+    expect(older.ok && older.ownEntries).toEqual([]);
   });
 });

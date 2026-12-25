@@ -10,8 +10,13 @@
  *
  * Matching is by the exact written form only (no script conversion, no partial matches);
  * a line nothing holds is reported back and never added. Pure: the caller supplies lookups.
+ *
+ * A line may also be written `Hanzi | pinyin | translation` (lib/own-entries.ts). Its extra
+ * cells never change which card matches; they are only what the learner offers for a form
+ * no library holds, so the caller can add it as their own word instead of leaving it out.
  */
 import type { CollectionFileItem } from './collections';
+import { splitOwnEntryLine } from './own-entries';
 
 export const HANZI_LIST_ORDER = ['Words', 'Idioms', 'Phrases', 'Characters', 'Components', 'Radicals', 'Strokes'] as const;
 export type HanziListKind = typeof HANZI_LIST_ORDER[number];
@@ -33,16 +38,31 @@ const HANZI = /[\p{Script=Han}\u31C0-\u31EF]/u;
  * Lines whose first cell holds no Hanzi (a header such as "hanzi", blank lines, notes) are
  * counted in `skipped`; a repeated entry is kept once, in first-seen order.
  */
-export function parseHanziList(text: string): { entries: string[]; skipped: number } {
-  const seen = new Set<string>();
+export type HanziListRow = { hanzi: string; /** Index of the line in the text, for editing it in place. */ line: number; pinyin: string; meaning: string };
+/** The written form of one line: its first cell, without quotes or outer spaces. */
+export const hanziListCell = (line: string) => (line.split(/[|｜,;\t]/)[0] ?? '').trim().replace(/^["']+|["']+$/g, '').trim();
+export function parseHanziList(text: string): { entries: string[]; skipped: number; rows: HanziListRow[] } {
+  const rows = new Map<string, HanziListRow>();
   let skipped = 0;
-  for (const line of text.replace(/^\uFEFF/, '').split(/\r\n|\r|\n/)) {
-    const cell = (line.split(/[,;\t]/)[0] ?? '').trim().replace(/^["']+|["']+$/g, '').trim();
-    if (!cell) continue;
-    if (!HANZI.test(cell)) { skipped += 1; continue; }
-    if (seen.size < HANZI_LIST_MAX_ENTRIES) seen.add(cell);
-  }
-  return { entries: [...seen], skipped };
+  text.replace(/^\uFEFF/, '').split(/\r\n|\r|\n/).forEach((line, index) => {
+    const cell = hanziListCell(line);
+    if (!cell) return;
+    if (!HANZI.test(cell)) { skipped += 1; return; }
+    if (rows.size >= HANZI_LIST_MAX_ENTRIES || rows.has(cell)) return;
+    // Only a barred line carries the learner's own reading and translation.
+    const own = /[|｜]/.test(line) ? splitOwnEntryLine(line) : undefined;
+    rows.set(cell, { hanzi: cell, line: index, pinyin: own?.pinyin ?? '', meaning: own?.meaning ?? '' });
+  });
+  return { entries: [...rows.keys()], skipped, rows: [...rows.values()] };
+}
+/** Rewrite one line of the list (line endings kept): the bare form, or `Hanzi | pinyin | translation` once either is given. */
+export function replaceHanziListLine(text: string, line: number, row: { hanzi: string; pinyin: string; meaning: string }): string {
+  const parts = text.split(/(\r\n|\r|\n)/);
+  if (parts[line * 2] === undefined) return text;
+  const clean = (value: string) => value.replace(/[\r\n]+/g, ' ').trim();
+  const [hanzi, pinyin, meaning] = [clean(row.hanzi), clean(row.pinyin), clean(row.meaning)];
+  parts[line * 2] = pinyin || meaning ? `${hanzi} | ${pinyin} | ${meaning}` : hanzi;
+  return parts.join('');
 }
 
 export type HanziListLookup = (kind: HanziListKind, hanzi: string) => string | undefined;
