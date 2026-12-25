@@ -1067,6 +1067,14 @@ html:root .decomposition-trees > p.enrichment-expression > small { font-size: va
 
 .decomposition-tree { min-width: 0; }
 .decomposition-node .decomposition-part { min-width: 0; }
+.decomposition-node > .decomposition-part { container: decomposition-tile / inline-size; }
+/* Use each tile's remaining width, including its nesting indentation, not the screen.
+   Cramped tiles retain the clickable Radical/Traditional corner stamps; only their
+   redundant text pills disappear. CSS containment makes widening reversible. */
+@container decomposition-tile (max-width: 300px) {
+  .decomposition-facts-row > .identity-pill-group > :is(.radical-tag, .traditional-pill) { display: none; }
+  .decomposition-facts-row > .identity-pill-group:not(:has(.decomposition-classification)) { display: none; }
+}
 .decomposition-node .decomposition-facts { min-width: 0; overflow-wrap: anywhere; }
 .decomposition-tree { container-type: inline-size; }
 @container (max-width: 400px) {
