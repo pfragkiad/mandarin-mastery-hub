@@ -20,7 +20,7 @@ function ViewShortcutHint() {
     <p className="mb-2 flex items-center gap-2 text-sm font-semibold"><Keyboard className="size-4 text-muted-foreground" aria-hidden="true"/>View shortcuts</p>
     <p className="mb-2 text-xs text-muted-foreground">Hanzi/EN/Pinyin</p>
     <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 text-xs">
-      <dt className="font-mono text-muted-foreground">0</dt><dd>Reset view</dd>
+      <dt className="font-mono text-muted-foreground">0</dt><dd>Show Hanzi, translation and pinyin</dd>
       <dt className="font-mono text-muted-foreground">1</dt><dd>Hide Hanzi only</dd>
       <dt className="font-mono text-muted-foreground">2</dt><dd>Hide Hanzi and pinyin</dd>
       <dt className="font-mono text-muted-foreground">3</dt><dd>Hide translation only</dd>
