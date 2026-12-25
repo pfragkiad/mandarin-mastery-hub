@@ -25,7 +25,7 @@ describe('Detail bookmark collection count', () => {
       workspace.toggleSaved('Characters:木', travel);
     });
     const button = screen.getByRole('button', { name: /Saved in 2 collections/ });
-    expect(button.getAttribute('title')).toBe('Choose collections\nSaved in collections:\n• Default\n• Travel');
+    expect(button).not.toHaveAttribute('title');
     fireEvent.click(button, { shiftKey: true });
     expect(screen.getByRole('menu', { name: 'Collections for 木' })).toBeTruthy();
     expect(workspace.bookmarkCollections.map(c => c.itemIds)).toEqual([['Characters:木'], ['Characters:木']]);
@@ -102,7 +102,7 @@ describe('Shift-click bookmark controls', () => {
   it('adds the inclusive range and never removes an already saved endpoint', () => {
     render(<WorkspaceProvider><Probe/><RangeCards ids={['c', 'a', 'd', 'b']}/></WorkspaceProvider>);
     fireEvent.click(screen.getByRole('button', { name: 'Bookmark c' }));
-    expect(screen.getByRole('button', { name: 'Remove bookmark c' }).getAttribute('title')).toBe('Remove bookmark\nSaved in collection:\n• Default\n\nShift-click to add consecutive cards to the last chosen collection');
+    expect(screen.getByRole('button', { name: 'Remove bookmark c' })).not.toHaveAttribute('title');
     fireEvent.click(screen.getByRole('button', { name: 'Bookmark d' }), { shiftKey: true });
     expect(workspace.saved).toEqual(['c', 'a', 'd']);
     fireEvent.click(screen.getByRole('button', { name: 'Remove bookmark c' }), { shiftKey: true });

@@ -1,7 +1,9 @@
 import { ChevronRight, ArrowUpRight, Bookmark, Check, ScanSearch, Settings2, GitBranch, Printer } from 'lucide-react';
 import { EtymologyIcon } from './etymology-icon';
-import { Children, Fragment, isValidElement, lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react';
+import { Children, Fragment, cloneElement, isValidElement, lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react';
 import { Popover, PopoverAnchor, PopoverContent } from '@/components/ui/popover';
+import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip';
+import { HintBody } from './source-info';
 import { useWorkspace, type BookmarkRangeSelection } from './workspace';
 import { DEFAULT_COLLECTION_ID } from '@/lib/collections';
 import { ExpertPracticeIcon, PracticeIcon } from './practice-icons';
@@ -119,8 +121,23 @@ export function useBookmarkTarget(recordId: string | undefined, bookmarked: bool
     names.length ? `Saved in ${names.length === 1 ? 'collection' : 'collections'}:\n${names.map(name => `• ${name}`).join('\n')}` : 'Not saved in any collection',
     ...(rangeAvailable ? ['', rangeHint] : []),
   ].join('\n');
+  // Reuse the app's bordered, divided hint card, not the browser's native title.
+  // Keep the save menu as the click target and suppress its hover hint while open.
+  const withHint = (button: ReactElement, anchor = false) => {
+    const trigger = cloneElement(button as ReactElement<{ title?: string | undefined }>, { title: undefined });
+    return <TooltipProvider><Tooltip delayDuration={250} {...(open ? { open: false } : {})}>
+    <TooltipTrigger asChild>{anchor ? <PopoverAnchor asChild>{trigger}</PopoverAnchor> : trigger}</TooltipTrigger>
+    <TooltipContent side="bottom" align="end" collisionPadding={12} className="source-info-popover count-hint w-auto">
+      <HintBody>
+        <strong className="count-hint-title">{title.split('\n')[0]}</strong><br/>
+        <span>{names.length ? <>{`Saved in ${names.length === 1 ? 'collection' : 'collections'}:`}{names.map(name => <Fragment key={name}><br/>• {name}</Fragment>)}</> : 'Not saved in any collection'}</span>
+        {rangeAvailable && <><br/>{rangeHint}</>}
+      </HintBody>
+    </TooltipContent>
+  </Tooltip></TooltipProvider>;
+  };
   if (!workspace || !recordId || !collections || collections.length < 2) {
-    return { bookmarked, collectionCount: bookmarked ? 1 : 0, onBookmark: singleClick, title, label: bookmarkLabel(bookmarked, hanzi || undefined), menuProps: { ref: bookmarkRef, 'data-bookmark-id': recordId }, wrap: (button: ReactElement) => button };
+    return { bookmarked, collectionCount: bookmarked ? 1 : 0, onBookmark: singleClick, title, label: bookmarkLabel(bookmarked, hanzi || undefined), menuProps: { ref: bookmarkRef, 'data-bookmark-id': recordId }, wrap: withHint };
   }
   const inAny = held.length > 0;
   return {
@@ -141,7 +158,7 @@ export function useBookmarkTarget(recordId: string | undefined, bookmarked: bool
     label: `${hanzi ? `${bookmarkLabel(false, hanzi)}: ` : ''}choose collections${inAny ? ` (in ${held.map(collection => collection.name).join(', ')})` : ''}${held.length > 1 ? ` · Saved in ${held.length} collections` : ''}`,
     menuProps: { ref: bookmarkRef, 'data-bookmark-id': recordId, 'aria-haspopup': 'menu' as const, 'aria-expanded': open, 'data-bookmark-menu': open ? 'open' : 'closed' },
     wrap: (button: ReactElement) => <Popover open={open} onOpenChange={setOpen}>
-      <PopoverAnchor asChild>{button}</PopoverAnchor>
+      {withHint(button, true)}
       {/* The menu is portalled but React events still bubble to the card around the button,
           so activation is stopped here: ticking a collection never opens or reveals a card.
           A press on the button itself is left to its own toggle instead of closing first. */}
