@@ -114,7 +114,7 @@ export function useBookmarkTarget(recordId: string | undefined, bookmarked: bool
   const rangeHint = 'Shift-click to add consecutive cards to the last chosen collection';
   const held = collections?.filter(collection => recordId && collection.itemIds.includes(recordId)) ?? [];
   const names = held.length ? held.map(collection => collection.name) : bookmarked ? ['Default'] : [];
-  // Native hover hints use separate action, membership and shortcut lines so long
+  // Hover hints use separate action, membership and shortcut lines so long
   // collection names remain readable without mixing them into one sentence.
   const title = [
     collections && collections.length > 1 && recordId ? 'Choose collections' : bookmarkHint(bookmarked),
@@ -130,7 +130,7 @@ export function useBookmarkTarget(recordId: string | undefined, bookmarked: bool
     <TooltipContent side="bottom" align="end" collisionPadding={12} className="source-info-popover count-hint w-auto">
       <HintBody>
         <strong className="count-hint-title">{title.split('\n')[0]}</strong><br/>
-        <span>{names.length ? <>{`Saved in ${names.length === 1 ? 'collection' : 'collections'}:`}{names.map(name => <Fragment key={name}><br/>• {name}</Fragment>)}</> : 'Not saved in any collection'}</span>
+        <span className="text-foreground">{names.length ? <>{`Saved in ${names.length === 1 ? 'collection' : 'collections'}:`}{names.map(name => <Fragment key={name}><br/>• {name}</Fragment>)}</> : 'Not saved in any collection'}</span>
         {rangeAvailable && <><br/>{rangeHint}</>}
       </HintBody>
     </TooltipContent>
