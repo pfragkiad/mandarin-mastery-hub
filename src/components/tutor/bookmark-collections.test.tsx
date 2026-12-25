@@ -1,6 +1,6 @@
 import { describe, expect, it, vi, beforeEach } from 'vitest';
 import { act, fireEvent, render, screen } from '@testing-library/react';
-import { RailBookmark } from './record-card-footer';
+import { DetailBookmark, RailBookmark } from './record-card-footer';
 import { useWorkspace, WorkspaceProvider } from './workspace';
 import { COLLECTIONS_STORAGE_KEY } from '@/lib/collections';
 
@@ -14,6 +14,25 @@ function Card() {
   return <RailBookmark recordId="Characters:木" hanzi="木" bookmarked={saved.includes('Characters:木')} onBookmark={() => toggleSaved('Characters:木')}/>;
 }
 const mount = () => render(<WorkspaceProvider><Probe/><Card/></WorkspaceProvider>);
+
+describe('Detail bookmark collection count', () => {
+  it.each([0, 1, 2, 3])('shows an overlap count only for multiple collections (%i)', count => {
+    localStorage.clear();
+    const { container } = render(<WorkspaceProvider><Probe/><DetailBookmark recordId="Characters:木" hanzi="木" bookmarked={false} onBookmark={vi.fn()}/><Card/></WorkspaceProvider>);
+    act(() => {
+      for (let i = 0; i < count; i++) {
+        const id = i === 0 ? 'default' : workspace.collectionActions.create(`Collection ${i}`);
+        workspace.toggleSaved('Characters:木', id);
+      }
+      const unrelated = workspace.collectionActions.create('Unrelated');
+      workspace.toggleSaved('Characters:林', unrelated);
+    });
+    const overlay = container.querySelector('.detail-bookmark-count');
+    if (count > 1) expect(overlay).toHaveTextContent(`×${count}`);
+    else expect(overlay).toBeNull();
+    expect(container.querySelector('.card-rail-bookmark .detail-bookmark-count')).toBeNull();
+  });
+});
 
 describe('bookmark target collection', () => {
   beforeEach(() => { localStorage.clear(); });

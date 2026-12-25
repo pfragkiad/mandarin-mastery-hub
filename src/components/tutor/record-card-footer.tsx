@@ -106,13 +106,14 @@ export function useBookmarkTarget(recordId: string | undefined, bookmarked: bool
   };
   const rangeHint = 'Shift-click to add consecutive cards to the last chosen collection';
   if (!workspace || !recordId || !collections || collections.length < 2) {
-    return { bookmarked, onBookmark: singleClick, title: `${bookmarkHint(bookmarked)} · ${rangeHint}`, label: bookmarkLabel(bookmarked, hanzi || undefined), menuProps: { 'data-bookmark-id': recordId }, wrap: (button: ReactElement) => button };
+    return { bookmarked, collectionCount: bookmarked ? 1 : 0, onBookmark: singleClick, title: `${bookmarkHint(bookmarked)} · ${rangeHint}`, label: bookmarkLabel(bookmarked, hanzi || undefined), menuProps: { 'data-bookmark-id': recordId }, wrap: (button: ReactElement) => button };
   }
   const held = collections.filter(collection => collection.itemIds.includes(recordId));
   const inAny = held.length > 0;
   const where = inAny ? `In ${held.map(collection => collection.name).join(', ')}` : 'Bookmark';
   return {
     bookmarked: inAny,
+    collectionCount: held.length,
     onBookmark: (event?: SyntheticEvent) => {
       pendingSelection.current = bookmarkSelection(event);
       if (event && 'shiftKey' in event && event.shiftKey) {
@@ -181,7 +182,9 @@ export function TileBookmark({ hanzi, bookmarked, onBookmark, recordId }: { hanz
  * and supply its current state and toggle, independent of navigation or Practice actions. */
 export function DetailBookmark({ hanzi, bookmarked, onBookmark, recordId }: { hanzi: string; bookmarked: boolean; onBookmark: () => void; /** Exact record ID: enables the collection menu. */ recordId?: string | undefined }) {
   const target = useBookmarkTarget(recordId, bookmarked, onBookmark, hanzi);
-  return target.wrap(<Button {...target.menuProps} variant="ghost" size="icon" className="card-bookmark-action detail-bookmark-action" title={target.title} aria-label={target.label} aria-pressed={target.bookmarked} onClick={target.onBookmark}><Bookmark aria-hidden="true" className={target.bookmarked ? 'bookmark-saved' : ''}/></Button>);
+  // Only details show the exact record's collection count; the overlay never adds a
+  // separate click target or changes the bookmark's size and menu behavior.
+  return target.wrap(<Button {...target.menuProps} variant="ghost" size="icon" className="card-bookmark-action detail-bookmark-action" title={target.title} aria-label={target.label} aria-pressed={target.bookmarked} onClick={target.onBookmark}><Bookmark aria-hidden="true" className={target.bookmarked ? 'bookmark-saved' : ''}/>{target.collectionCount > 1 && <span className="detail-bookmark-count" aria-hidden="true">×{target.collectionCount}</span>}</Button>);
 }
 
 export type CardSourceDestination = ({ to: '/vocabulary'; word: string; tab: 'word' | 'phrase' | 'idiom' } | { to: '/characters'; id: string; tab: LibraryKind; variant?: string }) & { examples?: ExampleTab; card?: 'decomposition' | 'etymology' };
