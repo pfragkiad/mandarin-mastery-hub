@@ -1,5 +1,5 @@
-import { Switch } from '@/components/ui/switch';
-import { isLastShownFace, nextFaceView, type Face, type FaceView } from '@/lib/face-view';
+import { Switch } from "@/components/ui/switch";
+import { isLastShownFace, nextFaceView, type Face, type FaceView } from "@/lib/face-view";
 
 /**
  * The one Hanzi · Pinyin · EN button row (on = shown) used wherever a learner hides study
@@ -13,28 +13,65 @@ import { isLastShownFace, nextFaceView, type Face, type FaceView } from '@/lib/f
  * button stays focusable and says why in its title.
  */
 const FACES: { key: Face; mark: string; label: string; name: string }[] = [
-  { key: 'hanzi', mark: '汉', label: 'Hanzi', name: 'hanzi' },
-  { key: 'translations', mark: '', label: 'EN', name: 'translation' },
-  { key: 'pinyin', mark: '', label: 'Pinyin', name: 'pinyin' },
+  { key: "hanzi", mark: "", label: "Hanzi", name: "hanzi" },
+  { key: "translations", mark: "", label: "EN", name: "translation" },
+  { key: "pinyin", mark: "", label: "Pinyin", name: "pinyin" },
 ];
 
-export function FaceToggles({ view, onChange, label, size = 'sheet', visibleLabel }: { view: FaceView; onChange: (next: FaceView) => void; label: string; size?: 'sheet' | 'toolbar'; /** Purpose word shown beside the row on desktop toolbars (e.g. "View"), so a value like "Pinyin" never reads as a sort choice. */ visibleLabel?: string }) {
+export function FaceToggles({
+  view,
+  onChange,
+  label,
+  size = "sheet",
+  visibleLabel,
+}: {
+  view: FaceView;
+  onChange: (next: FaceView) => void;
+  label: string;
+  size?: "sheet" | "toolbar";
+  /** Purpose word shown beside the row on desktop toolbars (e.g. "View"), so a value like "Pinyin" never reads as a sort choice. */ visibleLabel?: string;
+}) {
   // Identifying prompts share a frame; the optional pronunciation helper has its own.
-  const buttons = FACES.map(f => {
-      const locked = isLastShownFace(view, f.key);
-      return <button key={f.key} type="button" className="face-toggle" aria-label={f.key === 'pinyin' ? 'Pinyin' : undefined} aria-pressed={view[f.key]} aria-disabled={locked || undefined}
+  const buttons = FACES.map((f) => {
+    const locked = isLastShownFace(view, f.key);
+    return (
+      <button
+        key={f.key}
+        type="button"
+        className="face-toggle"
+        aria-label={f.key === "pinyin" ? "Pinyin" : undefined}
+        aria-pressed={view[f.key]}
+        aria-disabled={locked || undefined}
         title={locked ? `Keep Hanzi or EN shown` : view[f.key] ? `Hide ${f.name}` : `Show ${f.name}`}
-        onClick={() => { const next = nextFaceView(view, f.key); if (next !== view) onChange(next); }}>
-        {f.mark && <span className="face-toggle-mark" lang={f.key === 'hanzi' ? 'zh-CN' : undefined} aria-hidden="true">{f.mark}</span>}{f.label}
-      </button>;
-    });
-  const group = <div className={`face-toggle-row is-${size}`} role="group" aria-label={label}>
-    <div className={`face-toggles is-${size}`}>{buttons.slice(0, 2)}</div>
-    <div className={`face-toggles is-${size} face-pinyin-helper`}>{buttons.slice(2)}</div>
-  </div>;
+        onClick={() => {
+          const next = nextFaceView(view, f.key);
+          if (next !== view) onChange(next);
+        }}
+      >
+        {f.mark && (
+          <span className="face-toggle-mark" lang={f.key === "hanzi" ? "zh-CN" : undefined} aria-hidden="true">
+            {f.mark}
+          </span>
+        )}
+        {f.label}
+      </button>
+    );
+  });
+  const group = (
+    <div className={`face-toggle-row is-${size}`} role="group" aria-label={label}>
+      <div className={`face-toggles is-${size}`}>{buttons.slice(0, 2)}</div>
+      <div className={`face-toggles is-${size} face-pinyin-helper`}>{buttons.slice(2)}</div>
+    </div>
+  );
   // The toolbar row carries no heading of its own, so the purpose word sits outside the
   // framed group: the frame stays the control, the word stays its name.
-  if (visibleLabel) return <><span className="library-tool-label">{visibleLabel}</span>{group}</>;
+  if (visibleLabel)
+    return (
+      <>
+        <span className="library-tool-label">{visibleLabel}</span>
+        {group}
+      </>
+    );
   return group;
 }
 
@@ -48,9 +85,24 @@ export function FaceToggles({ view, onChange, label, size = 'sheet', visibleLabe
  * characters. The label names the payoff (a quick card opens), not the gesture, because the
  * switch also decides whether a tapped glyph reveals its other records (character / component / radical).
  */
-export function CharacterHintsToggle({ checked, onChange, size = 'toolbar' }: { checked: boolean; onChange: (on: boolean) => void; size?: 'sheet' | 'toolbar' }) {
-  const control = <Switch checked={checked} onCheckedChange={onChange} aria-label="Glyph quick cards"/>;
-  return <label className={`lesson-hints-toggle is-${size}`} title="Hover a glyph for a ring; click or tap it for a quick card with its reading, meaning and other records">
-    {size === 'toolbar' && control}<strong>Glyph quick cards</strong>{size === 'sheet' && control}
-  </label>;
+export function CharacterHintsToggle({
+  checked,
+  onChange,
+  size = "toolbar",
+}: {
+  checked: boolean;
+  onChange: (on: boolean) => void;
+  size?: "sheet" | "toolbar";
+}) {
+  const control = <Switch checked={checked} onCheckedChange={onChange} aria-label="Glyph quick cards" />;
+  return (
+    <label
+      className={`lesson-hints-toggle is-${size}`}
+      title="Hover a glyph for a ring; click or tap it for a quick card with its reading, meaning and other records"
+    >
+      {size === "toolbar" && control}
+      <strong>Glyph quick cards</strong>
+      {size === "sheet" && control}
+    </label>
+  );
 }
