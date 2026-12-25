@@ -76,3 +76,8 @@
 - [x] Match add-form preview rows to shared Search everything results.
 - [x] Replace Search everything’s tab scrollbar with chevron controls; both changes verified wide/narrow, 15 tests passed.
 - [x] Mark exact records already in the destination in both add previews; separate new-card counts, disable all-existing imports, and verify pasted lists plus destination switching.
+
+## Exclude cards held by selected workspace collections
+- [x] Share switch and multiselection before pasted-list and library previews, for new/existing destinations.
+- [x] Keep excluded rows visible with collection names; ensure counts and submissions omit them.
+- [x] Test exact-ID exclusion and verify both destination paths in the running app; 26 focused tests passed.

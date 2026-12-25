@@ -52,6 +52,23 @@ export function collectionPreviewCounts(ids: readonly string[], existing: Readon
   return { added: selected.length - already, already };
 }
 
+/** Union exact IDs in the selected workspace collections, retaining every matching name
+ * for visible exclusion explanations. Never match by written form or change sources. */
+export function collectionExclusionNames(collections: readonly BookmarkCollection[], selected: readonly string[]) {
+  const names = new Map<string, string[]>();
+  for (const collection of collections) if (selected.includes(collection.id)) {
+    for (const id of collection.itemIds) names.set(id, [...(names.get(id) ?? []), collection.name]);
+  }
+  return names;
+}
+
+/** Exclusion takes precedence over destination duplicates; counts never overlap. */
+export function collectionImportPreview(ids: readonly string[], existing: ReadonlySet<string>, excluded: ReadonlyMap<string, readonly string[]>) {
+  const selected = [...new Set(ids)];
+  const included = selected.filter(id => !excluded.has(id));
+  return { ...collectionPreviewCounts(included, existing), excluded: selected.length - included.length, ids: included };
+}
+
 const emptyDefault = (now: string): BookmarkCollection => ({ id: DEFAULT_COLLECTION_ID, name: DEFAULT_COLLECTION_NAME, itemIds: [], createdAt: now, updatedAt: now });
 const cleanName = (name: string) => name.replace(/\s+/g, ' ').trim().slice(0, NAME_MAX);
 const unique = (ids: readonly string[]) => [...new Set(ids)];

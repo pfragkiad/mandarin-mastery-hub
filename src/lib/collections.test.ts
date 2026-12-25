@@ -1,10 +1,25 @@
 import { describe, expect, it } from 'vitest';
+import { collectionExclusionNames, collectionImportPreview } from './collections';
 import { collectionPreviewCounts, collectionSelectionCounts, addCollectionItems, bookmarkRangeIds, clearCollection, collectionFile, createCollection, DEFAULT_COLLECTION_ID, deleteCollection, importCollection, importWorkspace, parseCollectionFile, renameCollection, restoreCollections, toggleCollectionItem, withDefaultFirst, duplicateCollection, mergeCollections } from './collections';
 
 const NOW = '2026-12-17T00:00:00.000Z';
 const start = () => restoreCollections(null, NOW);
 
 describe('bookmark collections', () => {
+  it('excludes the union of selected collections and retains all names by exact ID', () => {
+    const sources = restoreCollections({ collections: [{ id: 'a', name: 'A', itemIds: ['word-1', 'shared'] }, { id: 'b', name: 'B', itemIds: ['shared', 'own:1'] }, { id: 'c', name: 'C', itemIds: ['other'] }] }, NOW);
+    const excluded = collectionExclusionNames(sources, ['a', 'b']);
+    expect(excluded.get('shared')).toEqual(['A', 'B']);
+    expect(excluded.has('other')).toBe(false);
+    expect(excluded.has('Characters:word-1')).toBe(false);
+    expect(collectionImportPreview(['word-1', 'shared', 'own:1', 'new', 'new'], new Set(), excluded)).toEqual({ ids: ['new'], added: 1, already: 0, excluded: 3 });
+  });
+  it('excludes from existing destinations without counting destination overlap twice', () => {
+    const excluded = new Map([['one', ['A']]]);
+    expect(collectionImportPreview(['one', 'two', 'new'], new Set(['one', 'two']), excluded)).toEqual({ ids: ['two', 'new'], added: 1, already: 1, excluded: 1 });
+    expect(collectionImportPreview(['one'], new Set(), excluded).added).toBe(0);
+    expect(collectionImportPreview(['one', 'two'], new Set(['two']), new Map())).toEqual({ ids: ['one', 'two'], added: 1, already: 1, excluded: 0 });
+  });
   it('preview counts distinguish already-present exact records and follow the destination', () => {
     const ids = ['word-1', 'Characters:是', 'own:1', 'word-1'];
     expect(collectionPreviewCounts(ids, new Set(['word-1', 'own:1']))).toEqual({ added: 1, already: 2 });

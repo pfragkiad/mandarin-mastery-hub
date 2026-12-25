@@ -9,11 +9,13 @@ import { RecordLayoutToggle } from './library-tools';
 import { exampleSearchMatches } from '@/lib/example-search';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
+import { Switch } from '@/components/ui/switch';
+import { CollectionFilter } from './saved-filter';
 import { Checkbox } from '@/components/ui/checkbox';
 import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from '@/components/ui/dialog';
 import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle } from '@/components/ui/alert-dialog';
-import { collectionPreviewCounts, collectionSelectionCounts, COLLECTION_FILE_MAX_BYTES, DEFAULT_COLLECTION_ID, uniqueCollectionName, type BookmarkCollection, type CollectionFileItem, type CollectionItemInfo, type WorkspaceImportMode } from '@/lib/collections';
+import { collectionExclusionNames, collectionImportPreview, collectionSelectionCounts, COLLECTION_FILE_MAX_BYTES, DEFAULT_COLLECTION_ID, uniqueCollectionName, type BookmarkCollection, type CollectionFileItem, type CollectionItemInfo, type WorkspaceImportMode } from '@/lib/collections';
 import { deliverFile } from '@/lib/download-file';
 import { collectionArchive, compilationFilename, compilationText, readCompilation } from '@/lib/collection-archive';
 import { libraryEntries, savedGlyphEntry, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
@@ -107,6 +109,14 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
   const [listTarget, setListTarget] = useState('');
   const [listName, setListName] = useState('');
   const [listMode, setListMode] = useState<HanziListMode>('auto');
+  // Shared by both add paths: selection is a workspace union, never a form/glyph match.
+  const [excludeSaved, setExcludeSaved] = useState(false);
+  const [excludeCollections, setExcludeCollections] = useState<string[]>([]);
+  const excludedNames = useMemo(() => collectionExclusionNames(bookmarkCollections, excludeSaved ? excludeCollections : []), [bookmarkCollections, excludeSaved, excludeCollections]);
+  const exclusionControls = <fieldset className="collections-merge-group"><label className="library-remember-row">Exclude entries already in collections<Switch aria-label="Exclude entries already in collections" checked={excludeSaved} onCheckedChange={setExcludeSaved}/></label>
+    {excludeSaved && <CollectionFilter collections={bookmarkCollections.map(collection => ({ id: collection.id, name: collection.name, count: collection.itemIds.length }))} value={excludeCollections} onChange={setExcludeCollections}/>}
+    <p className="collections-load-help">{excludeSaved ? 'Choose one or more collections. Matching entries stay in the preview, but will not be added.' : 'Optionally skip entries held by other collections in this workspace.'}</p>
+  </fieldset>;
   // The independent own-words form (own-entries-form.tsx), opened from either Add menu.
   const [ownOpen, setOwnOpen] = useState(false);
   // Shared library picker fixes creation versus adding, without changing the Flashcards session.
@@ -144,8 +154,11 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
     const word: Word | undefined = record?.word ?? (own ? { id: `preview:${text}`, hanzi: text, pinyin: own.pinyin, meaning: own.meaning, type: 'Unspecified', collection: '', level: '', sentence: '', translation: '', entryKind: 'word' } : undefined);
     const referenceKind = kind === 'Characters' ? 'Character' : kind === 'Components' ? 'Component' : kind === 'Radicals' ? 'Radical' : undefined;
     const hit: SearchHit | undefined = word ? { kind: 'Word', word } : referenceKind && (record?.entry || fallback) ? { kind: referenceKind, hanzi: text, pinyin: record?.entry?.pinyin ?? fallback?.pinyin ?? '', meaning: record?.entry?.meaning ?? fallback?.meaning ?? '', note: record?.entry?.note ?? '', ...(record?.entry?.script ? { script: record.entry.script } : {}) } : undefined;
+    const excluded = id ? excludedNames.get(id) : undefined;
     const already = Boolean(id && existing.has(id));
-    return <div className={`hero-search-hit search-hit collections-load-row${id || own ? '' : ' is-left-out'}${already ? ' is-already-added' : ''}`} key={id ?? text}>{hit ? <SearchHitContent hit={hit} interactive/> : <><span className="search-hit-badges"><span className="word-hsk-id hit-kind">{id ? (kind ?? 'Card').replace(/s$/, '') : 'Left out'}</span></span><strong lang="zh-CN">{text}</strong><span className="pinyin">{id ? fallback?.pinyin : null}</span><span className="hit-meaning">{id ? fallback?.meaning : 'Not in the library, left out'}</span></>}{already && <span className="collections-load-existing"><Bookmark aria-hidden="true"/>Already in collection</span>}</div>;
+    const destinationId = listOpen ? listTarget : libraryTarget;
+    const membership = excluded ?? (already ? [(bookmarkCollections.find(collection => collection.id === destinationId) ?? current).name] : []);
+    return <div className={`hero-search-hit search-hit collections-load-row${id || own ? '' : ' is-left-out'}${already || excluded ? ' is-already-added' : ''}`} key={id ?? text}>{hit ? <SearchHitContent hit={hit} interactive/> : <><span className="search-hit-badges"><span className="word-hsk-id hit-kind">{id ? (kind ?? 'Card').replace(/s$/, '') : 'Left out'}</span></span><strong lang="zh-CN">{text}</strong><span className="pinyin">{id ? fallback?.pinyin : null}</span><span className="hit-meaning">{id ? fallback?.meaning : 'Not in the library, left out'}</span></>}{(already || excluded) && <span className="collections-load-existing"><Bookmark aria-hidden="true"/>{excluded ? 'Excluded — ' : ''}Already in collection{membership.length ? ` ${membership.map(name => `“${name}”`).join(', ')}` : ''}</span>}</div>;
   };
   const describe = (id: string): CollectionItemInfo | undefined => { const found = resolve(id); return found ? { kind: found.group, hanzi: found.hanzi } : undefined; };
 
@@ -196,10 +209,10 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
     return { allowOwn, rows, drafts: new Map(rows.flatMap(({ row, draft }) => draft ? [[row.hanzi, draft] as const] : [])) };
   }, [listParsed, listResolved, listMode]);
   const listCardCount = (listResolved?.items.length ?? 0) + listOwn.drafts.size;
-  const listPreview = collectionPreviewCounts(listResolved?.items.map(item => item.id) ?? [], listExisting);
+  const listPreview = collectionImportPreview(listResolved?.items.map(item => item.id) ?? [], listExisting, excludedNames);
   const listNewCount = listPreview.added + listOwn.drafts.size;
   const editListLine = (line: number, next: MissingEntryValue) => setListText(text => replaceHanziListLine(text, line, next));
-  const openList = (into: 'new' | 'current') => { setListText(''); setListName(''); setListInto(into); setListTarget(current.id); setListMode('auto'); setListOpen(true); };
+  const openList = (into: 'new' | 'current') => { setListText(''); setListName(''); setListInto(into); setListTarget(current.id); setListMode('auto'); setExcludeSaved(false); setExcludeCollections([]); setListOpen(true); };
   const readListFile = async (file: File | undefined) => {
     if (listInput.current) listInput.current.value = '';
     if (!file) return;
@@ -208,17 +221,17 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
     if (!listName.trim()) setListName(file.name.replace(/\.[^.]+$/, ''));
   };
   const loadList = () => {
-    if (!listResolved || !listCardCount) return;
+    if (!listResolved || !listNewCount) return;
     const destination = bookmarkCollections.find(collection => collection.id === listTarget) ?? current;
     const name = listInto === 'current' ? destination.name : listName.trim() || 'Loaded list';
     // Own words are created first so the collection receives their card IDs with the rest.
     const ownDrafts = [...listOwn.drafts.values()];
     const ownIds = ownDrafts.length ? ownEntryActions.add(ownDrafts) : [];
-    const items = [...listResolved.items, ...ownIds.map((id, index) => ({ id, kind: 'Words', hanzi: ownDrafts[index]!.hanzi }))];
+    const items = [...listResolved.items.filter(item => !excludedNames.has(item.id)), ...ownIds.map((id, index) => ({ id, kind: 'Words', hanzi: ownDrafts[index]!.hanzi }))];
     const result = collectionActions.importFile({ name, items }, listInto === 'current' ? 'merge' : 'copy', name);
     const notFound = listResolved.missing.filter(hanzi => !listOwn.drafts.has(hanzi));
     const target = listInto === 'current' ? destination.name : uniqueCollectionName(bookmarkCollections, name);
-    setStatus({ tone: 'ok', lines: [`Loaded ${listResolved.counts.map(({ kind, count }) => `${count.toLocaleString('en-US')} ${count === 1 ? kind.slice(0, -1).toLowerCase() : kind.toLowerCase()}`).join(', ')} into “${target}”${ownIds.length ? `${listResolved.counts.length ? ' and ' : ''}${plural(ownIds.length, 'own word')}` : ''}${result.added < items.length ? ` (${plural(result.added, 'new item')}, the rest were already there)` : ''}.`,
+    setStatus({ tone: 'ok', lines: [`Added ${plural(result.added, 'new card')} to “${target}”${listPreview.excluded ? ` · ${plural(listPreview.excluded, 'card')} excluded` : ''}.`,
       ...(notFound.length ? [`Not found, so not added (${notFound.length.toLocaleString('en-US')}): ${notFound.slice(0, 40).join('、')}${notFound.length > 40 ? '…' : ''}`] : [])] });
     setListOpen(false);
     onSelect(result.id === DEFAULT_COLLECTION_ID ? undefined : result.id, { tab: 'cards' });
@@ -234,9 +247,10 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
   };
   // The Flashcards filters hand over their whole matching pool; card IDs are the exact record
   // IDs bookmarks use, so the new collection behaves like any hand-made one.
-  const openLibrary = (into: 'new' | 'current') => { setLibraryInto(into); setLibraryTarget(current.id); setLibraryName(''); setLibraryOpen(true); };
+  const openLibrary = (into: 'new' | 'current') => { setLibraryInto(into); setLibraryTarget(current.id); setLibraryName(''); setExcludeSaved(false); setExcludeCollections([]); setLibraryOpen(true); };
   const createFromLibrary = (cards: FlashCard[], selection: string) => {
-    if (!cards.length) return;
+    cards = cards.filter(card => !excludedNames.has(card.id));
+    if (!collectionImportPreview(cards.map(card => card.id), libraryExisting, excludedNames).added) return;
     const destination = bookmarkCollections.find(collection => collection.id === libraryTarget) ?? current;
     const name = libraryInto === 'current' ? destination.name : libraryName.trim() || selection || 'From library';
     const shown = libraryInto === 'current' ? name : uniqueCollectionName(bookmarkCollections, name);
@@ -488,10 +502,11 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
       <DialogDescription>Choose what to include with the same filters as Flashcards. Every card that matches {libraryInto === 'new' ? 'goes into a new collection' : 'is added to the collection you choose'}; the library itself is not changed.</DialogDescription>
       {/* Same closing block as the pasted-list form: name or "Add them to" destination, then Cancel and the counted action. */}
       {libraryOpen && <FlashcardsPage picker={{ footer: (cards, selection, ready) => {
-        const preview = collectionPreviewCounts(cards.map(card => card.id), libraryExisting);
+        const preview = collectionImportPreview(cards.map(card => card.id), libraryExisting, excludedNames);
         return <form className="collections-dialog-form collections-load-form collections-library-footer" onSubmit={event => { event.preventDefault(); createFromLibrary(cards, selection); }}>
+        {exclusionControls}
         <section className="collections-load-preview" aria-label="Selection preview">
-          <div className="collections-export-caption"><span>Preview</span><span role="status">{!ready && !cards.length ? 'No cards match' : !ready ? 'Loading cards…' : `${plural(preview.added, 'card')} will be added${preview.already ? ` · ${preview.already} already in collection` : ''}`}</span></div>
+          <div className="collections-export-caption"><span>Preview</span><span role="status">{!ready && !cards.length ? 'No cards match' : !ready ? 'Loading cards…' : `${plural(preview.added, 'card')} will be added${preview.already ? ` · ${preview.already} already in collection` : ''}${preview.excluded ? ` · ${preview.excluded} excluded` : ''}`}</span></div>
           {/* Same rows as the pasted-list preview; a large selection lists its first cards only. */}
           {cards.length > 0 && <div className="collections-load-rows">{cards.slice(0, LIBRARY_PREVIEW_ROWS).map(card => previewRow(card.hanzi, card.id, card.libraryKind, card, undefined, libraryExisting))}
             {cards.length > LIBRARY_PREVIEW_ROWS && <div className="collections-load-row collections-load-more"><span/><span>and {plural(cards.length - LIBRARY_PREVIEW_ROWS, 'more card')}</span><span/></div>}</div>}
@@ -524,8 +539,9 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
           <p className="collections-load-help">{listOwn.allowOwn ? `Correct the Hanzi, or give its pinyin and a translation to add it as your own word. ${PINYIN_NUMBER_HELP}` : 'Correct the Hanzi. Own words can be added with Best match or Words only.'}</p>
           <div className="collections-load-rows missing-entry-rows">{listOwn.rows.map(({ row, draft, error }) => <MissingEntryRow key={row.line} value={row} allowOwn={listOwn.allowOwn} ready={Boolean(draft)} error={error} onCommit={next => editListLine(row.line, next)}/>)}</div>
         </section>}
+        {exclusionControls}
         <section className="collections-load-preview" aria-label="List preview">
-          <div className="collections-export-caption"><span>Preview</span><span role="status">{!listText.trim() ? 'Nothing entered yet' : !listResolved ? 'Loading cards…' : `${plural(listNewCount, 'card')} will be added${listPreview.already ? ` · ${listPreview.already} already in collection` : ''} · ${listResolved.missing.length - listOwn.drafts.size + listParsed.skipped} left out`}</span></div>
+          <div className="collections-export-caption"><span>Preview</span><span role="status">{!listText.trim() ? 'Nothing entered yet' : !listResolved ? 'Loading cards…' : `${plural(listNewCount, 'card')} will be added${listPreview.already ? ` · ${listPreview.already} already in collection` : ''}${listPreview.excluded ? ` · ${listPreview.excluded} excluded` : ''} · ${listResolved.missing.length - listOwn.drafts.size + listParsed.skipped} left out`}</span></div>
           {listResolved && listText.trim() && <div className="collections-load-rows">{[...new Set(listText.replace(/^\uFEFF/, '').split(/\r\n|\r|\n/).map(hanziListCell).filter(Boolean))].slice(0, 5000).map(text => {
             // Preview uses the resolver's exact ID, never a second independently chosen match.
             const item = listResolved.items.find(item => item.hanzi === text);
