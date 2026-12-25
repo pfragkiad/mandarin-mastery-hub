@@ -60,7 +60,7 @@ export function RecordedDecomposition({ character, tree, status, record }: { cha
   // Every source starts Minimal at every width; an explicit choice remains
   // independent of the other sources, without changing depth or data.
   const [minimal, setMinimal] = useState<Record<string, boolean>>({});
-  // Hanzi only hides row facts, not the tiles, their badges or source-bound trees.
+  // Blur readings/audio and meanings in place; retain tiles, badges and source-bound trees.
   const [hanziOnly, setHanziOnly] = useState<Record<string, boolean>>({});
   const generation = useRef(0);
   useEffect(() => { generation.current++; setFullTree(null); setFullAlternatives({}); setLoading(null); }, [character, tree, record]);
@@ -131,7 +131,7 @@ export function RecordedDecomposition({ character, tree, status, record }: { cha
       </span>
       <label className="decomposition-structure-switch" title="Show or hide rows that only name the structure, such as Left–right or Top–bottom"><Switch checked={structureNames[target] ?? false} onCheckedChange={checked => setStructureNames(previous => ({ ...previous, [target]: checked }))} aria-label="Structure names"/><span>Structure names</span></label>
       <label className="decomposition-structure-switch" title="Hide extra reading, meaning, Radical and Traditional pills; keep text, audio and corner badges"><Switch checked={minimal[target] ?? true} onCheckedChange={checked => setMinimal(previous => ({ ...previous, [target]: checked }))} aria-label="Minimal"/><span>Minimal</span></label>
-      <label className="decomposition-structure-switch" title="Hide pinyin and translations; keep Hanzi tiles and clickable corner badges"><Switch checked={hanziOnly[target] ?? false} onCheckedChange={checked => setHanziOnly(previous => ({ ...previous, [target]: checked }))} aria-label="Hanzi only"/><span>Hanzi only</span></label>
+      <label className="decomposition-structure-switch" title="Blur translations, pinyin and audio in place; keep Hanzi tiles and clickable corner badges"><Switch checked={hanziOnly[target] ?? false} onCheckedChange={checked => setHanziOnly(previous => ({ ...previous, [target]: checked }))} aria-label="Hide translation and pinyin"/><span>Hide translation and pinyin</span></label>
     </span>;
   }
   return <div ref={treesRef} className="decomposition-trees">

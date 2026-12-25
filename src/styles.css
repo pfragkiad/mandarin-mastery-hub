@@ -1071,9 +1071,8 @@ html:root .decomposition-trees > p.enrichment-expression > small { font-size: va
    Keep pronunciation, meanings and independent clickable glyph stamps intact. */
 .decomposition-minimal .decomposition-tree .decomposition-facts :is(.more-readings-badge, .word-hsk-id) { display: none; }
 .decomposition-minimal .decomposition-facts-row > .identity-pill-group:not(:has(.decomposition-classification)) { display: none; }
-/* Hanzi only removes inline facts (including graphical descriptions), never tile badges
-   or the independently opened hints containing the full recorded information. */
-.decomposition-hanzi-only .decomposition-tree .decomposition-facts { display: none; }
+/* Source-local text hiding shares the grid's in-place blur below; keep facts mounted
+   so switching visibility never removes the space for readings and translations. */
 .decomposition-node .decomposition-facts { min-width: 0; overflow-wrap: anywhere; }
 .decomposition-tree { container-type: inline-size; }
 @container (max-width: 400px) {
@@ -2449,7 +2448,7 @@ html:root .library-minimal .card-rail-usage { display: none; }
 /* Hidden faces on grid cards blur in place (owner's choice, like lessons), so card sizes never
    change between modes. A blurred face takes no pointer or selection, so its speaker can't play
    and a click falls through to the card, which reveals it (card-peek.ts). */
-:is(.reveal-hide-meaning, .reveal-hide-pinyin-meaning, .reveal-hide-hanzi-meaning) .word-meaning, :is(.reveal-hide-meaning, .reveal-hide-pinyin-meaning, .reveal-hide-hanzi-meaning) .catalog-entry-meaning, :is(.reveal-hide-hanzi, .reveal-hide-hanzi-pinyin, .reveal-hide-hanzi-meaning) .word-character > span[lang="zh-CN"], :is(.reveal-hide-hanzi, .reveal-hide-hanzi-pinyin, .reveal-hide-hanzi-meaning) :is(.tile-hanzi-row, .record-row-forms-tiles), :is(.reveal-hide-hanzi, .reveal-hide-hanzi-pinyin, .reveal-hide-hanzi-meaning) .usage-strokes, :is(.reveal-hide-pinyin, .reveal-hide-pinyin-meaning, .reveal-hide-hanzi-pinyin) .word-character .pinyin, :is(.reveal-hide-pinyin, .reveal-hide-pinyin-meaning, .reveal-hide-hanzi-pinyin) .inline-reading-prefix { filter: blur(6px); pointer-events: none; user-select: none; transition: none; }
+.decomposition-hanzi-only .decomposition-tree :is(.decomposition-pronunciation, .decomposition-meaning), :is(.reveal-hide-meaning, .reveal-hide-pinyin-meaning, .reveal-hide-hanzi-meaning) .word-meaning, :is(.reveal-hide-meaning, .reveal-hide-pinyin-meaning, .reveal-hide-hanzi-meaning) .catalog-entry-meaning, :is(.reveal-hide-hanzi, .reveal-hide-hanzi-pinyin, .reveal-hide-hanzi-meaning) .word-character > span[lang="zh-CN"], :is(.reveal-hide-hanzi, .reveal-hide-hanzi-pinyin, .reveal-hide-hanzi-meaning) :is(.tile-hanzi-row, .record-row-forms-tiles), :is(.reveal-hide-hanzi, .reveal-hide-hanzi-pinyin, .reveal-hide-hanzi-meaning) .usage-strokes, :is(.reveal-hide-pinyin, .reveal-hide-pinyin-meaning, .reveal-hide-hanzi-pinyin) .word-character .pinyin, :is(.reveal-hide-pinyin, .reveal-hide-pinyin-meaning, .reveal-hide-hanzi-pinyin) .inline-reading-prefix { filter: blur(6px); pointer-events: none; user-select: none; transition: none; }
 /* Hanzi are drawn far larger than text lines, so 6px still left simple characters (人, 了, 不)
    readable: hidden hanzi get a much stronger blur and a slight fade (owner request). */
 :is(.reveal-hide-hanzi, .reveal-hide-hanzi-pinyin, .reveal-hide-hanzi-meaning) .word-character > span[lang="zh-CN"], :is(.reveal-hide-hanzi, .reveal-hide-hanzi-pinyin, .reveal-hide-hanzi-meaning) :is(.tile-hanzi-row, .record-row-forms-tiles), :is(.reveal-hide-hanzi, .reveal-hide-hanzi-pinyin, .reveal-hide-hanzi-meaning) .usage-strokes { filter: blur(16px) opacity(.75); }

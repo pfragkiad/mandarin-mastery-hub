@@ -110,3 +110,6 @@
 
 ## List wrapping clarification
 - [x] Restore non-Minimal wrapped actions; Minimal remains space-based. Verified Characters, Radicals and Vocabulary in both modes, narrowing and widening.
+
+## Decomposition text visibility
+- [x] Rename the switch to “Hide translation and pinyin”; verified grid-style text/audio blur, unchanged tree dimensions and restoration in the app; 33 focused tests pass.

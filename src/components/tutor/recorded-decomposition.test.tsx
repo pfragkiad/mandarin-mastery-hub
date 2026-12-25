@@ -13,11 +13,11 @@ vi.mock('./source-info', () => ({ SourceInfo: () => null }));
 
 /** Verify the shared renderer hides duplicate display without changing strict source parsing. */
 describe('modified-source duplicate presentation', () => {
-  it('toggles Hanzi only independently without changing Minimal or source trees', () => {
+  it('toggles Hide translation and pinyin independently without changing Minimal or source trees', () => {
     const tree = parseIdsTree('⿻一乙')!;
     const record = JSON.parse(readFileSync('public/data/character-enrichment/4e03.json', 'utf8')).record as CharacterEnrichment;
     render(<RecordedDecomposition character="七" tree={tree} source="test" record={record}/>);
-    const toggles = screen.getAllByRole('switch', { name: 'Hanzi only' });
+    const toggles = screen.getAllByRole('switch', { name: 'Hide translation and pinyin' });
     expect(toggles).toHaveLength(2);
     for (const toggle of toggles) expect(toggle).toHaveAttribute('aria-checked', 'false');
     const gSource = screen.getByRole('list', { name: 'BabelStone G-source 1' });
