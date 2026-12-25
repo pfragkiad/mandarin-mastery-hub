@@ -7928,14 +7928,14 @@ html:root .library-page .word-card .word-open:has(> .word-character > .pinyin) .
 
 /* Search everything rows: card-like sizes, with the reading, its speaker and the
    "+N meanings / +N readings" pill kept together as one inline group. */
-.global-search-results .search-hit { --search-hit-hanzi-size: 26px; --search-hit-line-height: 1.55; cursor: pointer; padding: 12px 16px; line-height: var(--search-hit-line-height); }
-.global-search-results .search-hit:focus-visible { outline: 2px solid var(--ring); outline-offset: -2px; }
-html:root .global-search-results .search-hit strong { font-size: var(--search-hit-hanzi-size); margin-right: 12px; vertical-align: middle; }
+:is(.global-search-results, .collections-load-rows) .search-hit { --search-hit-hanzi-size: 26px; --search-hit-line-height: 1.55; cursor: pointer; padding: 12px 16px; line-height: var(--search-hit-line-height); }
+:is(.global-search-results, .collections-load-rows) .search-hit:focus-visible { outline: 2px solid var(--ring); outline-offset: -2px; }
+html:root :is(.global-search-results, .collections-load-rows) .search-hit strong { font-size: var(--search-hit-hanzi-size); margin-right: 12px; vertical-align: middle; }
 /* Float only across the first Hanzi line, centring its badges with that line rather
    than the full result (whose translation can wrap to several lines). */
-.global-search-results .search-hit .search-hit-badges { margin-top: 0; min-height: calc(var(--search-hit-hanzi-size) * var(--search-hit-line-height)); }
-html:root .global-search-results .search-hit :is(.pinyin, .pinyin-text) { font-size: 16px; margin-right: 0; }
-html:root .global-search-results .search-hit .hit-meaning { font-size: 15px; line-height: 1.5; color: var(--foreground); vertical-align: middle; }
+:is(.global-search-results, .collections-load-rows) .search-hit .search-hit-badges { margin-top: 0; min-height: calc(var(--search-hit-hanzi-size) * var(--search-hit-line-height)); }
+html:root :is(.global-search-results, .collections-load-rows) .search-hit :is(.pinyin, .pinyin-text) { font-size: 16px; margin-right: 0; }
+html:root :is(.global-search-results, .collections-load-rows) .search-hit .hit-meaning { font-size: 15px; line-height: 1.5; color: var(--foreground); vertical-align: middle; }
 .search-hit-reading { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 2px var(--pronunciation-group-gap, 8px); margin-right: 12px; vertical-align: middle; max-width: 100%; }
 .search-hit-reading .multi-reading { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 2px var(--pronunciation-group-gap, 8px); }
 
@@ -7962,7 +7962,10 @@ html:root .global-search .search-field.is-unified .search-modes { flex-wrap: now
 /* Search has six result kinds: keep one scrollable tab row instead of consuming
    the result viewport with wrapped labels. Other record-card tabs stay unchanged. */
 .global-search > .example-tabs .stroke-tabs { flex-wrap: wrap; min-width: 0; }
-.global-search > .example-tabs .stroke-tab-list { flex: 1 0 100%; width: 0; flex-wrap: nowrap; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; padding-block: 2px; }
+.global-search > .example-tabs .example-tab-strip { flex: 1 0 100%; width: 0; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; }
+.global-search > .example-tabs .example-tab-strip.is-overflowing { grid-template-columns: 32px minmax(0, 1fr) 32px; }
+.global-search > .example-tabs .stroke-tab-list { flex-wrap: nowrap; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; padding-block: 2px; }
+.example-tab-arrow { width: 32px; height: 32px; align-self: center; }
 .global-search > .example-tabs .stroke-tab-item { flex-shrink: 0; }
 .global-search > .example-tabs .stroke-tabs > .stroke-pill { margin: 10px 0 12px auto; }
 /* Limited vertical space belongs to the results, not the introductory copy.
@@ -8333,14 +8336,10 @@ html:root .collections-load-segments > button { flex: 1; min-width: 0; height: a
 html:root .collections-load-segments > button[aria-pressed="true"] { background: var(--accent); box-shadow: inset 0 0 0 1px var(--border); }
 .collections-load-preview { display: grid; gap: 8px; }
 .collections-load-rows { border: 1px solid var(--border); border-radius: var(--control-radius); max-height: 220px; overflow-y: auto; scrollbar-gutter: stable; }
-.collections-load-row { display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; gap: 12px; padding: 12px 14px; align-items: center; font-size: 13px; }
+.collections-load-rows .search-hit { cursor: default; }
 .collections-load-row + .collections-load-row { border-top: 1px solid var(--border); }
-.collections-load-row > span:first-child { font-family: var(--font-hanzi); font-size: 18px; overflow-wrap: anywhere; }
-.collections-load-row > span:nth-child(2) { overflow-wrap: anywhere; }
-.collections-load-row .pinyin { font-size: 13px; }
-.collections-load-kind { border: 1px solid var(--border); border-radius: 999px; padding: 2px 8px; font-size: 11px; white-space: nowrap; color: var(--primary); }
 .collections-load-row.is-left-out { color: var(--muted-foreground); }
-.collections-load-row.is-left-out > span:nth-child(2), .collections-load-row.is-left-out .collections-load-kind { color: var(--destructive); }
+html:root .collections-load-row.is-left-out .hit-meaning { color: var(--destructive); }
 .collections-dialog-form { display: grid; gap: 8px; margin-top: 6px; }
 /* "New collection from library": wide enough for the Flashcards filter panel, scrolling inside the window. */
 /* Library picker shares the pasted-list window: plain filter fields, then the same Preview,

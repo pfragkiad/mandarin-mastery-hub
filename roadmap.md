@@ -71,3 +71,7 @@
 - [x] Own-words form (Hanzi, numbered pinyin, translation; single or `Hanzi | pinyin | translation` list), kept in this browser and in the workspace file.
 - [x] Pasted lists: barred lines add own words; "Not in the library" block edits failed lines in place.
 - [x] Verified both forms in the running app, including reload.
+
+## Collection preview and search tabs
+- [x] Match add-form preview rows to shared Search everything results.
+- [x] Replace Search everything’s tab scrollbar with chevron controls; both changes verified wide/narrow, 15 tests passed.

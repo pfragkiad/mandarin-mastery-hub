@@ -35,6 +35,8 @@ import type { FlashCard } from './flashcard-session';
 import { trimTranslationPeriod } from './meaning-text';
 import { glyphLead, wordLead } from '@/lib/vocabulary-meaning';
 import { primaryReading } from '@/lib/catalog-store';
+import { SearchHitContent } from './search-hit-content';
+import type { SearchHit } from '@/lib/site-search';
 import type { SheetGroup } from '@/lib/collection-sheet';
 
 /**
@@ -134,15 +136,15 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
     const word = vocabulary.get(id);
     return word ? { id, group: VOCABULARY_GROUP[vocabularyKind(word)], hanzi: word.hanzi, word } : undefined;
   }, [vocabulary, catalogVersion]);
-  // One preview row for every "add cards" form (pasted list and library selection): written form,
-  // primary reading + lead meaning from the exact record, and its kind; unmatched lines read "Left out".
+  // Preview the exact selected record through the same contents as Search everything.
+  // Completed own-word lines are not persisted until submission; their temporary record
+  // supplies only the learner's fields, never borrowed library metadata.
   const previewRow = (text: string, id: string | undefined, kind: string | undefined, fallback?: { pinyin: string; meaning: string }, own?: OwnEntryDraft) => {
-    // A line the learner completed themselves: their reading and translation, marked as their own word.
-    if (own) return <div className="collections-load-row" key={`own:${text}`}><span lang="zh-CN">{text}</span><span><span className="pinyin">{own.pinyin}</span> {own.meaning}</span><span className="collections-load-kind">Own word</span></div>;
     const record = id ? resolve(id) : undefined;
-    const reading = record?.word?.pinyin ?? record?.entry?.pinyin ?? fallback?.pinyin;
-    const meaning = record?.word ? wordLead(record.word).lead : record?.entry ? glyphLead(record.group, record.hanzi, record.entry.pinyin, record.entry.meaning).lead : fallback?.meaning ?? '';
-    return <div className={`collections-load-row${id ? '' : ' is-left-out'}`} key={id ?? text}><span lang={id ? 'zh-CN' : undefined}>{text}</span><span>{id ? <><span className="pinyin">{reading}</span> {meaning}</> : 'Not in the library, left out'}</span><span className="collections-load-kind">{id ? (kind ?? record?.group ?? 'Card').replace(/s$/, '') : 'Left out'}</span></div>;
+    const word: Word | undefined = record?.word ?? (own ? { id: `preview:${text}`, hanzi: text, pinyin: own.pinyin, meaning: own.meaning, type: 'Unspecified', collection: '', level: '', sentence: '', translation: '', entryKind: 'word' } : undefined);
+    const referenceKind = kind === 'Characters' ? 'Character' : kind === 'Components' ? 'Component' : kind === 'Radicals' ? 'Radical' : undefined;
+    const hit: SearchHit | undefined = word ? { kind: 'Word', word } : referenceKind && (record?.entry || fallback) ? { kind: referenceKind, hanzi: text, pinyin: record?.entry?.pinyin ?? fallback?.pinyin ?? '', meaning: record?.entry?.meaning ?? fallback?.meaning ?? '', note: record?.entry?.note ?? '', ...(record?.entry?.script ? { script: record.entry.script } : {}) } : undefined;
+    return <div className={`hero-search-hit search-hit collections-load-row${id || own ? '' : ' is-left-out'}`} key={id ?? text}>{hit ? <SearchHitContent hit={hit} interactive/> : <><span className="search-hit-badges"><span className="word-hsk-id hit-kind">{id ? (kind ?? 'Card').replace(/s$/, '') : 'Left out'}</span></span><strong lang="zh-CN">{text}</strong><span className="pinyin">{id ? fallback?.pinyin : null}</span><span className="hit-meaning">{id ? fallback?.meaning : 'Not in the library, left out'}</span></>}</div>;
   };
   const describe = (id: string): CollectionItemInfo | undefined => { const found = resolve(id); return found ? { kind: found.group, hanzi: found.hanzi } : undefined; };
 

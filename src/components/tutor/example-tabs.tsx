@@ -1,6 +1,6 @@
-import { useContext, useEffect, useId, useMemo, useState, type ReactNode, type Ref } from 'react';
+import { useContext, useEffect, useId, useMemo, useRef, useState, type ReactNode, type Ref } from 'react';
 import { useNavigate, useSearch } from '@tanstack/react-router';
-import { type LucideIcon } from 'lucide-react';
+import { ChevronLeft, ChevronRight, type LucideIcon } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { stableContext } from '@/lib/stable-context';
 import { exampleTabSearch, type ExampleTab } from '@/lib/detail-example-tabs';
@@ -21,10 +21,29 @@ const formatTabLabel = (label: string, count?: number) => typeof count === 'numb
  * whose tabs are window state (a dialog over any page must not write the page's URL).
  * Inputs: the sections with their counts (0 = disabled, undefined = still loading), the
  * active id, the controlled panel id, and the selection callback. */
-export function ExampleTabBar<Id extends string>({ sections, active, panelId, waiting = false, onSelect, trailing, label = 'Examples' }: { sections: { id: Id; label: string; icon: LucideIcon; count?: number | undefined; emphasized?: boolean; hint?: string | undefined }[]; active: Id | undefined; panelId: string; waiting?: boolean; onSelect: (id: Id) => void; trailing?: ReactNode; label?: string }) {
+export function ExampleTabBar<Id extends string>({ sections, active, panelId, waiting = false, onSelect, trailing, label = 'Examples', scrollable = false }: { sections: { id: Id; label: string; icon: LucideIcon; count?: number | undefined; emphasized?: boolean; hint?: string | undefined }[]; active: Id | undefined; panelId: string; waiting?: boolean; onSelect: (id: Id) => void; trailing?: ReactNode; label?: string; scrollable?: boolean }) {
+  const strip = useRef<HTMLDivElement>(null);
+  const list = useRef<HTMLDivElement>(null);
+  const [edges, setEdges] = useState({ overflow: false, left: false, right: false });
+  // Measure against the full strip, not the arrow-reduced viewport, so narrowing and
+  // widening have the same overflow threshold. Scrolling never selects another tab.
+  useEffect(() => {
+    if (!scrollable || !strip.current || !list.current) return;
+    const viewport = list.current, frame = strip.current;
+    const measure = () => setEdges({ overflow: viewport.scrollWidth > frame.clientWidth + 1, left: viewport.scrollLeft > 1, right: viewport.scrollLeft + viewport.clientWidth < viewport.scrollWidth - 1 });
+    measure();
+    const observer = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(measure);
+    observer?.observe(frame); observer?.observe(viewport);
+    for (const child of viewport.children) observer?.observe(child);
+    viewport.addEventListener('scroll', measure);
+    return () => { observer?.disconnect(); viewport.removeEventListener('scroll', measure); };
+  }, [scrollable, sections]);
+  const move = (direction: number) => { const viewport = list.current; if (viewport) viewport.scrollBy({ left: direction * viewport.clientWidth * .75 }); };
   return <div className={`stroke-guide example-tabs${active ? ' is-open' : ''}`}>
     <div className="stroke-tabs">
-      <div className="stroke-tab-list" role="tablist" aria-label={label}>
+      <div ref={strip} className={scrollable ? `example-tab-strip${edges.overflow ? ' is-overflowing' : ''}` : 'contents'}>
+      {scrollable && edges.overflow && <Button variant="ghost" size="icon" className="stroke-tabs-collapse example-tab-arrow" aria-label="Scroll tabs left" disabled={!edges.left} onClick={() => move(-1)}><ChevronLeft size={18} aria-hidden="true"/></Button>}
+      <div ref={list} className="stroke-tab-list" role="tablist" aria-label={label}>
         {sections.map(({ id, label: name, icon: Icon, count, emphasized, hint }) => {
           const disabled = waiting || count === 0;
           const item = <span className="stroke-tab-item" key={id}>
@@ -33,6 +52,8 @@ export function ExampleTabBar<Id extends string>({ sections, active, panelId, wa
           </span>;
           return item;
         })}
+      </div>
+      {scrollable && edges.overflow && <Button variant="ghost" size="icon" className="stroke-tabs-collapse example-tab-arrow" aria-label="Scroll tabs right" disabled={!edges.right} onClick={() => move(1)}><ChevronRight size={18} aria-hidden="true"/></Button>}
       </div>
       {trailing}
     </div>
