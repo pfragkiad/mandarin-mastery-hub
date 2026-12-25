@@ -7949,25 +7949,33 @@ html:root .global-search .search-field.is-unified .search-modes { flex-wrap: now
   html:root .global-search:has(.global-search-results) { padding-block: 12px; gap: 8px; }
   .global-search > .example-tabs .stroke-tab { padding-block: 6px; }
 }
-/* When the standard 720px search window plus its gutters no longer fits,
-   use the whole viewport. Keep the same dialog, state and close behavior;
-   remembered desktop resize dimensions must not constrain this layout. */
+/* Full-screen windows: when a standard floating window plus its gutters no longer
+   fits, Search everything and every detail window (record cards, Sound card, Hanzi
+   Finder, tone cards) use the whole viewport through this ONE shared shell rule.
+   Same dialog, state, Back/Close and scrolling; remembered desktop resize sizes must
+   not constrain it. Hint and readings/meanings forms stay small floating forms. */
 @media (max-width: 744px) {
-  html:root .global-search,
-  html:root .global-search:has(.global-search-results) {
+  html:root :is(.detail-sheet, .global-search, .global-search:has(.global-search-results)) {
     inset: 0;
     width: 100%;
     height: 100dvh;
     max-height: 100dvh;
     max-width: none;
-    /* Never pair this with `transform`: the published build folds the two into one
-       transform and drops `translate`, leaving the dialog's own -50% offset in place. */
-    translate: none;
     border: 0;
     border-radius: 0;
     box-shadow: none;
-    overflow: hidden;
     animation: none;
+  }
+  :is(.detail-sheet, .global-search) :is(.detail-sheet-resize, .detail-sheet-resize-corner) { display: none; }
+  /* The two windows are centred differently (search: `translate`, detail: `transform`).
+     Cancel each in its own rule and never pair the two properties: the published build
+     folds them into one transform and drops `translate`, leaving a -50% offset. */
+  html:root .detail-sheet { transform: none; padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+  .detail-sheet > .detail-sheet-body { flex: 1 1 0; }
+  html:root .global-search,
+  html:root .global-search:has(.global-search-results) {
+    translate: none;
+    overflow: hidden;
     gap: 12px;
     padding: max(16px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
   }
@@ -7978,7 +7986,6 @@ html:root .global-search .search-field.is-unified .search-modes { flex-wrap: now
   .global-search .global-search-draw > span { display: none; }
   .global-search > .close-x { top: max(16px, env(safe-area-inset-top)); right: max(12px, env(safe-area-inset-right)); }
   .global-search > .global-search-results { flex: 1 1 0; }
-  .global-search .detail-sheet-resize { display: none; }
 }
 /* No fixed result-box height: the window's own auto height (above) decides how many rows fit,
    and the shared resize handle overrides it only while it holds a dragged size. */
