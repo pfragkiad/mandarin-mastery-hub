@@ -2387,7 +2387,7 @@ html:root .detail-sheet-resize:focus-visible::before { outline: 2px solid var(--
 .detail-sheet-nav .detail-neighbour-button > svg { flex: none; }
 /* Library Minimal hides only redundant text pills, never glyph stamps, pronunciation,
    meaning text or detail/hint content (those live outside the library results wrapper). */
-html:root .library-minimal .word-card :is(.radical-tag, .word-hsk-id:has(.radical-pill-full), .traditional-pill:not([aria-label^="One-to-one pair:"]), .more-readings-badge) { display: none; }
+html:root .library-minimal .word-card :is(.radical-tag, .word-hsk-id:has(.radical-pill-full), .traditional-pill:not([aria-label^="One-to-one pair:"]), .more-readings-badge, .component-reuse-label, .hsk-level-pill, .row-ranks-all, .row-rank-single) { display: none; }
 /* Minimal removes usage shortcuts only on library Grid cards. Both recorded and absent
    slots carry their section identity; drawing, breakdown, etymology and tile stamps stay. */
 html:root .library-minimal .word-card:not(.record-row-card) .card-source-action:not([data-card-section='decomposition'], [data-card-section='etymology']) { display: none; }
@@ -7455,7 +7455,7 @@ html:root .practice-kind.practice-kind {
 /* The detail bookmark wears the same thin border as the audio capsule and the card-side buttons. */
 html:root .catalog-detail-state > .detail-bookmark-action { width: 36px; height: 36px; border: 1px solid var(--border); }
 html:root .catalog-detail-state > .detail-bookmark-action > svg { width: 20px; height: 20px; }
-.detail-bookmark-action, .card-rail-bookmark, .tile-bookmark, .discovery-bookmark { position: relative; }
+.detail-bookmark-action, .card-rail-bookmark, .tile-bookmark, .discovery-bookmark { position: relative; overflow: visible; }
 .bookmark-count { position: absolute; top: 0; right: 0; transform: translate(46%, -46%); display: grid; place-items: center; min-width: 16px; height: 16px; box-sizing: border-box; color: var(--primary); background: color-mix(in oklab, var(--primary) 15%, var(--card)); border: 1px solid var(--primary); padding: 0 3px; border-radius: 999px; font-size: 10px; font-weight: 600; line-height: 1; pointer-events: none; }
 /* Small reference bookmarks have a padded header hit area: anchor to their icon,
    not the top of the card, while retaining the existing absolute button placement. */
@@ -8081,7 +8081,9 @@ html:root .small-grid-content.small-grid-content .glyph-usage-reference .glyph-u
 html:root .small-grid-content.small-grid-content .glyph-usage-reference .pinyin-text { font-size: inherit; font-weight: inherit; line-height: inherit; }
 /* List rows use SMALL reference-card roles. Subgrid tracks keep the expanded lead
    and all following numbered meanings on exactly the same left text edge. */
-html:root .record-row-grid .record-row-card { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; grid-template-rows: auto auto auto; min-height: 0; height: auto; gap: 0 var(--grid-card-inner-gap); padding: 18px 0 12px; align-items: start; border: 0; border-top: 1px solid var(--border); border-radius: 0; background: transparent; box-shadow: none; transform: none; }
+/* Unframed List rows must not inherit Grid's rounded-card clipping: the count stamp
+   intentionally overlaps the bookmark's top-right corner beyond the row's right edge. */
+html:root .record-row-grid .record-row-card { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; grid-template-rows: auto auto auto; min-height: 0; height: auto; gap: 0 var(--grid-card-inner-gap); padding: 18px 0 12px; align-items: start; border: 0; border-top: 1px solid var(--border); border-radius: 0; background: transparent; box-shadow: none; transform: none; overflow: visible; }
 html:root .record-row-grid .record-row-card:is(:hover, :focus-within, .is-selected) { border-color: var(--border); background: transparent; box-shadow: none; transform: none; }
 html:root .record-row-grid .record-row-card:first-child { border-top: 0; }
 /* Designer layout: roomy rows use Hanzi/reading, a flexible middle meaning and a compact

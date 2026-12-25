@@ -87,3 +87,5 @@
 - [x] Minimal hides grid usage/phrase/idiom/lesson section buttons, preserving other actions and badges.
 - [x] Move keyboard help beside the View popover heading; verify wide and narrow panels.
 - [x] Add a shared click-open Minimal hint naming hidden pills and section buttons, and preserved audio/badges.
+- [x] Keep collection-count corner badges fully visible on Grid and List bookmarks; verify two-collection cards.
+- [x] Minimal also hides frequency ranks and HSK pills, with updated explanatory hint.
