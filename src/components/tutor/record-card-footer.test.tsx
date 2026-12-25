@@ -97,6 +97,9 @@ it('a glyph with no recorded handwriting outline keeps Trace and Recall in place
   render(<RecordCardFooter metadata="" hanzi="㝛" bookmarked={false} onBookmark={vi.fn()} hideBookmark onDetails={vi.fn()}/>);
   expect(screen.getByRole('button', { name: 'Trace 㝛' })).toBeDisabled();
   expect(screen.getByRole('button', { name: 'Recall 㝛' })).toBeDisabled();
+  for (const label of ['Trace 㝛', 'Recall 㝛']) {
+    expect(screen.getByRole('button', { name: label }).querySelector('.card-source-icon-frame > svg')).not.toBeNull();
+  }
   expect(screen.queryByRole('link', { name: 'Trace 㝛' })).toBeNull();
   expect(screen.getByRole('button', { name: 'Open details for 㝛' })).toBeEnabled();
 });

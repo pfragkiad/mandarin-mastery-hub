@@ -347,7 +347,7 @@ export function CardPracticeAction({ hanzi, mode, practice, onNavigate, onPracti
   const Icon = recall ? ExpertPracticeIcon : PracticeIcon;
   // Confirmed absence of a handwriting outline (never for strokes, which have their own
   // rule): the action stays in its place, disabled and struck through like the Draw tab.
-  if (!practice?.stroke && drawUnavailable(practice?.character ?? hanzi)) return <Button variant="outline" size="sm" disabled className={`${recall ? 'card-expert-action' : 'card-practice-action'} is-draw-unavailable`} aria-label={`${label} ${hanzi}`} title={`No stroke order recorded for ${hanzi}`}><Icon aria-hidden="true"/><span className="card-action-label">{label}</span></Button>;
+  if (!practice?.stroke && drawUnavailable(practice?.character ?? hanzi)) return <Button variant="outline" size="sm" disabled className={`${recall ? 'card-expert-action' : 'card-practice-action'} is-draw-unavailable`} aria-label={`${label} ${hanzi}`} title={`No stroke order recorded for ${hanzi}`}><span className="card-source-icon-frame"><Icon aria-hidden="true"/></span><span className="card-action-label">{label}</span></Button>;
   if (onPractice) return <Button variant="outline" size="sm" className={recall ? 'card-expert-action' : 'card-practice-action'} aria-label={`${label} ${hanzi}`} title={`${label} ${hanzi}`} onClick={() => { onNavigate?.(); onPractice(mode); }}><Icon aria-hidden="true"/><span className="card-action-label">{label}</span></Button>;
   // Hints know the exact containing vocabulary record; bypass headword resolution
   // so duplicate spellings retain their identity and the tapped character's position.
@@ -431,7 +431,8 @@ export function HintRecordActions({ hanzi, pinyin, meaning, destination, onNavig
   ] as const;
   return <div className="word-detail-actions hint-record-actions">
     {destination && actions.map(({ action, label, Icon }) => {
-      const content = <><Icon aria-hidden="true"/><span>{label}</span></>;
+      const unavailable = action === 'trace' || action === 'recall' ? drawUnavailable(hanzi) : action === 'decomposition' ? !decomposition : !etymology;
+      const content = <>{unavailable ? <span className="card-source-icon-frame"><Icon aria-hidden="true"/></span> : <Icon aria-hidden="true"/>}<span>{label}</span></>;
       const props = { variant: 'outline' as const, size: 'sm' as const, className: action === 'recall' ? 'card-expert-action' : 'card-practice-action', title: `${label} ${hanzi}`, 'aria-label': `${label} ${hanzi}` };
       if ((action === 'trace' || action === 'recall') && drawUnavailable(hanzi)) return <Button key={action} {...props} disabled className={`${props.className} is-draw-unavailable`} title={`No stroke order recorded for ${hanzi}`}>{content}</Button>;
       if ((action === 'decomposition' && !decomposition) || (action === 'etymology' && !etymology)) return <Button key={action} {...props} disabled className={`${props.className} is-draw-unavailable`} title={action === 'decomposition' ? `No breakdown recorded for ${hanzi}` : `No etymology notes recorded for ${hanzi}`}>{content}</Button>;
