@@ -8478,6 +8478,7 @@ html:root .library-control-sheet { scrollbar-gutter: auto; }
 .library-sheet-actions > button { white-space: normal; }
 html:root .shared-apply-button[data-ui-button] { height: 40px; min-height: 40px; flex-shrink: 0; padding: 0 16px; gap: 8px; border: 1px solid transparent; border-radius: var(--control-radius); background: var(--primary); color: var(--primary-foreground); font-size: var(--ui-control-size) !important; font-weight: 500; line-height: 1.5; }
 html:root .shared-apply-button[data-ui-button]:hover { background: color-mix(in oklab, var(--primary) 90%, transparent); }
+html:root .shared-apply-button[data-ui-button]:disabled { opacity: 1; background: transparent; border-color: var(--border); color: var(--muted-foreground); cursor: default; }
 html:root .shared-apply-button[data-ui-button] > svg { width: 16px; height: 16px; }
 
 /* Collection filter (saved-filter.tsx): a folding section listing every bookmark collection,

@@ -13,8 +13,6 @@ import { CloseButton } from '@/components/ui/close-button';
 import { useSmallLibraryScreen } from './use-small-library-screen';
 import { libraryShortcutBlocked, useShortcutNotice } from '@/lib/shortcut-notice';
 import { ClickHint } from './click-hint';
-import { ApplyButton } from './apply-button';
-import { useDraftFilters } from './filter-form';
 
 /** Click-open help beside Show, shared by the View popover and small-screen sheet. */
 function ViewShortcutHint() {
@@ -52,13 +50,10 @@ export function CardRevealToggle({ study, sort, play, faceLabel }: { study?: boo
   const { showNotice, feedback } = useShortcutNotice();
   const small = useSmallLibraryScreen();
   const current = preferences.cardReveal;
-  // Drafts stay inside View: editing never rerenders or reorders the library.
-  const applied = { gridMinimal: preferences.gridMinimal === true, cardReveal: current, rememberCardReveals: Boolean(preferences.rememberCardReveals), sort: sort?.value ?? 'rank', source: sort?.frequencySource?.value, reshuffle: false };
-  const { draft, patch, setDraft } = useDraftFilters(applied);
-  const changed = JSON.stringify(draft) !== JSON.stringify(applied);
-  const view = revealToFaceView(study ? draft.cardReveal : current);
-  const setView = (next: FaceView) => { const reveal = faceViewToReveal(next); if (reveal) { if (study) patch({ cardReveal: reveal }); else setPreferences({ ...preferences, cardReveal: reveal }); } };
-  // Reset view shares keyboard 0's applied reset; plain Reset only discards drafts.
+  // Cheap, reversible View controls always update the shared applied choice immediately.
+  const view = revealToFaceView(current);
+  const setView = (next: FaceView) => { const reveal = faceViewToReveal(next); if (reveal) setPreferences({ ...preferences, cardReveal: reveal }); };
+  // Keyboard 0 preserves independent Minimal; the panel's Reset restores all View defaults.
   const resetView = () => {
     setPreferences({ ...preferences, cardReveal: defaultPreferences.cardReveal, rememberCardReveals: false });
     sort?.onChange('rank');
@@ -97,22 +92,21 @@ export function CardRevealToggle({ study, sort, play, faceLabel }: { study?: boo
   const hints = (size: 'sheet' | 'toolbar') => <CharacterHintsToggle checked={preferences.gridHints === true} onChange={gridHints => setPreferences({ ...preferences, gridHints })} size={size}/>;
   if (study) {
     const nonDefaultSort = (sort !== undefined && sort.value !== 'rank' && sort.value !== 'hsk');
+    const defaultSource = sort?.frequencySource?.sources[0]?.id;
+    const canReset = current !== defaultPreferences.cardReveal || preferences.gridMinimal === true || Boolean(preferences.rememberCardReveals) || Boolean(sort && sort.value !== 'rank') || Boolean(defaultSource && sort?.frequencySource?.value !== defaultSource);
+    const resetPanel = () => {
+      setPreferences({ ...preferences, cardReveal: defaultPreferences.cardReveal, gridMinimal: false, rememberCardReveals: false });
+      if (sort?.onApply) sort.onApply('rank', defaultSource, false);
+      else { sort?.onChange('rank'); if (defaultSource) sort?.frequencySource?.onChange(defaultSource, false); }
+    };
     const trigger = <Button variant="outline" size="sm" aria-label="View" title={nonDefaultSort ? 'View — non-default sort active' : 'View and display settings'} {...(small ? { onClick: () => setOpen(true) } : {})}><Eye/>View{nonDefaultSort && <span className="view-state-dot" aria-hidden="true"/>}<ChevronDown/></Button>;
     // Same content in both shells: a popover under View on wide screens, a bottom sheet on small ones.
     const body = <>
-      {sort && <section className="library-study-section"><h3>Sort</h3><LibrarySort {...sort} value={draft.sort} onChange={next => patch({ sort: next })} onReshuffle={() => patch({ reshuffle: true })} frequencySource={sort.frequencySource ? { ...sort.frequencySource, value: draft.source ?? sort.frequencySource.value, onChange: source => patch({ source }) } : undefined} layout="sheet"/></section>}
+      {sort && <section className="library-study-section"><h3>Sort</h3><LibrarySort {...sort} layout="sheet"/></section>}
       <section className="library-study-section"><h3 className="flex items-center gap-2">Show<ViewShortcutHint/></h3>{toggles('toolbar')}</section>
-      <label className="library-remember-row">Minimal<Switch aria-label="Minimal" checked={draft.gridMinimal} onCheckedChange={gridMinimal => patch({ gridMinimal })}/></label>
-      {draft.cardReveal !== 'all' && <label className="library-remember-row">Remember revealed cards<Switch checked={draft.rememberCardReveals} onCheckedChange={rememberCardReveals => patch({ rememberCardReveals })}/></label>}
-      <div className="library-sheet-actions"><div className="library-sheet-submit-row">{!changed && current !== defaultPreferences.cardReveal && <Button type="button" variant="ghost" onClick={resetView}><RotateCcw/>Reset view</Button>}{changed && <><Button type="button" variant="ghost" onClick={() => setDraft(applied)}><RotateCcw/>Reset</Button><ApplyButton onClick={() => {
-        setPreferences({ ...preferences, gridMinimal: draft.gridMinimal, cardReveal: draft.cardReveal, rememberCardReveals: draft.rememberCardReveals });
-        if (sort && (draft.sort !== applied.sort || draft.source !== applied.source || draft.reshuffle)) {
-          if (sort.onApply) sort.onApply(draft.sort, draft.source, draft.reshuffle);
-          else { if (draft.sort !== applied.sort) sort.onChange(draft.sort); if (draft.source !== applied.source && draft.source) sort.frequencySource?.onChange(draft.source, false); if (draft.reshuffle && draft.sort === applied.sort) sort.onReshuffle(); }
-        }
-        patch({ reshuffle: false });
-        setOpen(false);
-      }}/></>}</div></div>
+      <label className="library-remember-row">Minimal<Switch aria-label="Minimal" checked={preferences.gridMinimal === true} onCheckedChange={gridMinimal => setPreferences({ ...preferences, gridMinimal })}/></label>
+      {current !== 'all' && <label className="library-remember-row">Remember revealed cards<Switch checked={Boolean(preferences.rememberCardReveals)} onCheckedChange={rememberCardReveals => setPreferences({ ...preferences, rememberCardReveals })}/></label>}
+      <div className="library-sheet-actions"><div className="library-sheet-submit-row"><Button type="button" variant="ghost" disabled={!canReset} onClick={resetPanel}><RotateCcw/>Reset</Button></div></div>
     </>;
     if (small) return <>
       {feedback}

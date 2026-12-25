@@ -59,3 +59,5 @@
 - [x] Confirm decomposition tiles show the primary meaning through the shared glyph lead; checked visible text with Minimal on.
 - [x] Add shared grid Minimal View switch and M shortcut; hide only the requested pills and verify typing/open-card guards in both libraries.
 - [x] Preserve all tile badges (including 1–1) in Minimal; hide only the requested text pills.
+- [x] Keep Filters Reset/Apply visible with default, draft and applied-state eligibility; verify quiet disabled Apply.
+- [x] Make View controls immediate with a persistent Reset-to-defaults button; verify both libraries and panel sizes.

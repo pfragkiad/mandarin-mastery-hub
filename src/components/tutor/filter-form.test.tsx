@@ -298,18 +298,29 @@ describe('Independent search clear', () => {
 });
 
 
-it('popover clear retains unapplied search text and mode across the URL update', async () => {
-  vi.stubGlobal('matchMedia', () => ({ matches: true, addEventListener: vi.fn(), removeEventListener: vi.fn() }));
-  const clear = vi.fn(() => ({ q: 'shi4', py: 'pinyin' as 'pinyin' | 'exact' | undefined, strokes: '' }));
-  const props = { grouped: true, searchKey: 'q' as const, searchModeKey: 'py' as const, active: true, count: 10, onApply: vi.fn(), onClear: clear, filterFields: () => <span>Choices</span> };
-  const children = ({ draft, patch }: { draft: { q: string; py: 'pinyin' | 'exact' | undefined; strokes: string }; patch: (next: { q: string } | { py: 'pinyin' | 'exact' | undefined }) => void }) => <PinyinSearchInput ariaLabel="Query" placeholder="Search" value={draft.q} onChange={q => patch({ q })} py={draft.py} onPyChange={py => patch({ py })}/>;
-  const view = render(<DraftFilterForm {...props} applied={{ q: 'shi4', py: 'pinyin' as 'pinyin' | 'exact' | undefined, strokes: '10' }}>{children}</DraftFilterForm>);
+it('panel Reset discards drafts first, then clears applied filters while preserving applied search', () => {
+  vi.stubGlobal('matchMedia', () => ({ matches: false, addEventListener: vi.fn(), removeEventListener: vi.fn() }));
+  const clear = vi.fn(() => ({ q: 'shi4', strokes: '' }));
+  render(<DraftFilterForm grouped searchKey="q" applied={{ q: 'shi4', strokes: '10' }} active count={10} onApply={vi.fn()} onClear={clear} filterFields={() => <span>Choices</span>}>
+    {({ draft, patch }) => <input aria-label="Query" value={draft.q} onChange={e => patch({ q: e.target.value })}/>}
+  </DraftFilterForm>);
   fireEvent.change(screen.getByLabelText('Query'), { target: { value: 'he1' } });
-  fireEvent.click(screen.getByRole('button', { name: 'Exact' }));
   fireEvent.click(screen.getByRole('button', { name: 'Filters' }));
-  fireEvent.click(screen.getByRole('button', { name: 'Clear filters' }));
+  fireEvent.click(screen.getByRole('button', { name: 'Reset' }));
+  expect(clear).not.toHaveBeenCalled();
+  expect(screen.getByLabelText('Query')).toHaveValue('shi4');
+  fireEvent.click(screen.getByRole('button', { name: 'Reset' }));
   expect(clear).toHaveBeenCalledOnce();
-  view.rerender(<DraftFilterForm {...props} applied={{ q: 'shi4', py: 'pinyin' as 'pinyin' | 'exact' | undefined, strokes: '' }}>{children}</DraftFilterForm>);
-  await waitFor(() => expect(screen.getByLabelText('Query')).toHaveValue('he1'));
-  expect(screen.getByRole('button', { name: 'Exact' })).toHaveAttribute('aria-pressed', 'true');
+  expect(screen.getByLabelText('Query')).toHaveValue('shi4');
+});
+
+it.each([[false, false, false], [false, true, true], [true, false, true]] as const)('Filters active=%s edited=%s gives the requested action states', (active, edited, resetEnabled) => {
+  vi.stubGlobal('matchMedia', () => ({ matches: false, addEventListener: vi.fn(), removeEventListener: vi.fn() }));
+  render(<DraftFilterForm grouped applied={{ strokes: active ? '1-25' : '' }} active={active} count={10} onApply={vi.fn()} onClear={() => ({ strokes: '' })} filterFields={({ draft, patch }) => <input aria-label="Strokes" value={draft.strokes} onChange={e => patch({ strokes: e.target.value })}/>}>
+    {() => null}
+  </DraftFilterForm>);
+  fireEvent.click(screen.getByRole('button', { name: 'Filters' }));
+  if (edited) fireEvent.change(screen.getByLabelText('Strokes'), { target: { value: '1-25' } });
+  expect(screen.getByRole('button', { name: 'Reset' }).hasAttribute('disabled')).toBe(!resetEnabled);
+  expect(screen.getByRole('button', { name: 'Apply' }).hasAttribute('disabled')).toBe(!edited);
 });
