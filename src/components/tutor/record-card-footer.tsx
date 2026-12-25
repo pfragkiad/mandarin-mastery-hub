@@ -1,6 +1,6 @@
 import { ChevronRight, ArrowUpRight, Bookmark, Check, ScanSearch, Settings2, GitBranch, Printer } from 'lucide-react';
 import { EtymologyIcon } from './etymology-icon';
-import { Children, Fragment, isValidElement, lazy, Suspense, useEffect, useRef, useState } from 'react';
+import { Children, Fragment, isValidElement, lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react';
 import { Popover, PopoverAnchor, PopoverContent } from '@/components/ui/popover';
 import { useWorkspace, type BookmarkRangeSelection } from './workspace';
 import { DEFAULT_COLLECTION_ID } from '@/lib/collections';
@@ -85,9 +85,14 @@ function bookmarkSelection(event?: SyntheticEvent): BookmarkRangeSelection | nul
  * (not a Radix trigger) and toggled from `onBookmark`, so in-card buttons that must swallow
  * their click (TileBookmark) work the same way as ordinary ones.
  */
-export function useBookmarkTarget(recordId: string | undefined, bookmarked: boolean, onBookmark: () => void, hanzi = '') {
+export function useBookmarkTarget(recordId: string | undefined, bookmarked: boolean, onBookmark: () => void, hanzi = '', allowRange = true) {
   const workspace = useOptionalWorkspace();
   const [open, setOpen] = useState(false);
+  // Only displayed card lists support consecutive selection; detail headers do not.
+  const [rangeAvailable, setRangeAvailable] = useState(false);
+  const bookmarkRef = useCallback((element: HTMLElement | null) => {
+    setRangeAvailable(Boolean(allowRange && element?.closest('[data-bookmark-scope]')));
+  }, [allowRange]);
   // Menus stay locally subscribed: opening another closes this one without
   // rerendering the library owner or its card list for menu feedback.
   useEffect(() => {
@@ -99,24 +104,31 @@ export function useBookmarkTarget(recordId: string | undefined, bookmarked: bool
   const pendingSelection = useRef<BookmarkRangeSelection | null>(null);
   const collections = workspace?.bookmarkCollections;
   const singleClick = (event?: SyntheticEvent) => {
-    const selection = bookmarkSelection(event);
-    if (workspace && collections && recordId && event && 'shiftKey' in event && event.shiftKey) workspace.bookmarkLastRange(recordId, selection);
+    const selection = allowRange ? bookmarkSelection(event) : null;
+    if (workspace && collections && recordId && selection?.shift) workspace.bookmarkLastRange(recordId, selection);
     else if (workspace && collections && recordId && selection) workspace.bookmarkCard(recordId, DEFAULT_COLLECTION_ID, selection);
     else onBookmark();
   };
   const rangeHint = 'Shift-click to add consecutive cards to the last chosen collection';
+  const held = collections?.filter(collection => recordId && collection.itemIds.includes(recordId)) ?? [];
+  const names = held.length ? held.map(collection => collection.name) : bookmarked ? ['Default'] : [];
+  // Native hover hints use separate action, membership and shortcut lines so long
+  // collection names remain readable without mixing them into one sentence.
+  const title = [
+    collections && collections.length > 1 && recordId ? 'Choose collections' : bookmarkHint(bookmarked),
+    names.length ? `Saved in ${names.length === 1 ? 'collection' : 'collections'}:\n${names.map(name => `• ${name}`).join('\n')}` : 'Not saved in any collection',
+    ...(rangeAvailable ? ['', rangeHint] : []),
+  ].join('\n');
   if (!workspace || !recordId || !collections || collections.length < 2) {
-    return { bookmarked, collectionCount: bookmarked ? 1 : 0, onBookmark: singleClick, title: `${bookmarkHint(bookmarked)} · ${rangeHint}`, label: bookmarkLabel(bookmarked, hanzi || undefined), menuProps: { 'data-bookmark-id': recordId }, wrap: (button: ReactElement) => button };
+    return { bookmarked, collectionCount: bookmarked ? 1 : 0, onBookmark: singleClick, title, label: bookmarkLabel(bookmarked, hanzi || undefined), menuProps: { ref: bookmarkRef, 'data-bookmark-id': recordId }, wrap: (button: ReactElement) => button };
   }
-  const held = collections.filter(collection => collection.itemIds.includes(recordId));
   const inAny = held.length > 0;
-  const where = inAny ? `In ${held.map(collection => collection.name).join(', ')}` : 'Bookmark';
   return {
     bookmarked: inAny,
     collectionCount: held.length,
     onBookmark: (event?: SyntheticEvent) => {
-      pendingSelection.current = bookmarkSelection(event);
-      if (event && 'shiftKey' in event && event.shiftKey) {
+      pendingSelection.current = allowRange ? bookmarkSelection(event) : null;
+      if (pendingSelection.current?.shift) {
         document.dispatchEvent(new Event('bookmark-collection-menu-open'));
         setOpen(false);
         workspace.bookmarkLastRange(recordId, pendingSelection.current);
@@ -125,9 +137,9 @@ export function useBookmarkTarget(recordId: string | undefined, bookmarked: bool
       if (!open) document.dispatchEvent(new Event('bookmark-collection-menu-open'));
       setOpen(!open);
     },
-    title: `${where} · choose collections · ${rangeHint}`,
+    title,
     label: `${hanzi ? `${bookmarkLabel(false, hanzi)}: ` : ''}choose collections${inAny ? ` (in ${held.map(collection => collection.name).join(', ')})` : ''}${held.length > 1 ? ` · Saved in ${held.length} collections` : ''}`,
-    menuProps: { 'data-bookmark-id': recordId, 'aria-haspopup': 'menu' as const, 'aria-expanded': open, 'data-bookmark-menu': open ? 'open' : 'closed' },
+    menuProps: { ref: bookmarkRef, 'data-bookmark-id': recordId, 'aria-haspopup': 'menu' as const, 'aria-expanded': open, 'data-bookmark-menu': open ? 'open' : 'closed' },
     wrap: (button: ReactElement) => <Popover open={open} onOpenChange={setOpen}>
       <PopoverAnchor asChild>{button}</PopoverAnchor>
       {/* The menu is portalled but React events still bubble to the card around the button,
@@ -186,7 +198,7 @@ export function TileBookmark({ hanzi, bookmarked, onBookmark, recordId }: { hanz
 /** Entry-owned saved state for detail headers; callers retain the exact record/form ID
  * and supply its current state and toggle, independent of navigation or Practice actions. */
 export function DetailBookmark({ hanzi, bookmarked, onBookmark, recordId }: { hanzi: string; bookmarked: boolean; onBookmark: () => void; /** Exact record ID: enables the collection menu. */ recordId?: string | undefined }) {
-  const target = useBookmarkTarget(recordId, bookmarked, onBookmark, hanzi);
+  const target = useBookmarkTarget(recordId, bookmarked, onBookmark, hanzi, false);
   // The shared overlay shows the exact record's collection count; it never adds a
   // separate click target or changes the bookmark's size and menu behavior.
   return target.wrap(<Button {...target.menuProps} variant="ghost" size="icon" className="card-bookmark-action detail-bookmark-action" title={target.title} aria-label={target.label} aria-pressed={target.bookmarked} onClick={target.onBookmark}><Bookmark aria-hidden="true" className={target.bookmarked ? 'bookmark-saved' : ''}/><BookmarkCount count={target.collectionCount}/></Button>);

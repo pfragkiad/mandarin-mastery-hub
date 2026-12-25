@@ -16,6 +16,20 @@ function Card() {
 const mount = () => render(<WorkspaceProvider><Probe/><Card/></WorkspaceProvider>);
 
 describe('Detail bookmark collection count', () => {
+  it('keeps Shift-click as an ordinary detail-menu click and lists saved collections in its hint', () => {
+    localStorage.clear();
+    render(<WorkspaceProvider><Probe/><DetailBookmark recordId="Characters:木" hanzi="木" bookmarked={false} onBookmark={vi.fn()}/></WorkspaceProvider>);
+    act(() => {
+      const travel = workspace.collectionActions.create('Travel');
+      workspace.toggleSaved('Characters:木', 'default');
+      workspace.toggleSaved('Characters:木', travel);
+    });
+    const button = screen.getByRole('button', { name: /Saved in 2 collections/ });
+    expect(button.getAttribute('title')).toBe('Choose collections\nSaved in collections:\n• Default\n• Travel');
+    fireEvent.click(button, { shiftKey: true });
+    expect(screen.getByRole('menu', { name: 'Collections for 木' })).toBeTruthy();
+    expect(workspace.bookmarkCollections.map(c => c.itemIds)).toEqual([['Characters:木'], ['Characters:木']]);
+  });
   it.each([0, 1, 2, 3])('shows an overlap count only for multiple collections (%i)', count => {
     localStorage.clear();
     const { container } = render(<WorkspaceProvider><Probe/><DetailBookmark recordId="Characters:木" hanzi="木" bookmarked={false} onBookmark={vi.fn()}/><Card/></WorkspaceProvider>);
@@ -88,6 +102,7 @@ describe('Shift-click bookmark controls', () => {
   it('adds the inclusive range and never removes an already saved endpoint', () => {
     render(<WorkspaceProvider><Probe/><RangeCards ids={['c', 'a', 'd', 'b']}/></WorkspaceProvider>);
     fireEvent.click(screen.getByRole('button', { name: 'Bookmark c' }));
+    expect(screen.getByRole('button', { name: 'Remove bookmark c' }).getAttribute('title')).toBe('Remove bookmark\nSaved in collection:\n• Default\n\nShift-click to add consecutive cards to the last chosen collection');
     fireEvent.click(screen.getByRole('button', { name: 'Bookmark d' }), { shiftKey: true });
     expect(workspace.saved).toEqual(['c', 'a', 'd']);
     fireEvent.click(screen.getByRole('button', { name: 'Remove bookmark c' }), { shiftKey: true });
