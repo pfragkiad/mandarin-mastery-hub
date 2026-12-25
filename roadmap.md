@@ -93,3 +93,7 @@
 ## Fixed card section columns
 - [x] Keep Decomposition and Etymology below bookmark; other section actions always left; verified Minimal on/off in the browser.
 - [x] Extend Minimal section-action hiding to List and its narrow menus; updated hint and verified both layouts.
+
+## Radical badge hints
+- [x] Use “Component form of <family Hanzi>” for non-character radical variants across shared stamp hints; reserve dictionary-character wording for exact Characters.
+- [x] Verify variant and actual-character hints in tests and the Radicals library; 28 tests passed, 忄/心 live checks passed.

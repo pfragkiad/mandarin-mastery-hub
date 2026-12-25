@@ -136,6 +136,12 @@ function catalogRowIndex() {
   return primaryIndex;
 }
 
+/** Exact imported Characters membership, cached with the other glyph lookups.
+ * Presentation must still exclude pure component forms, as the Characters library does. */
+export function hasCharacterRow(glyph: string): boolean {
+  return catalogRowIndex().characters.has(glyph);
+}
+
 /** Exact imported tuple binding, including edits to either original or runtime row.
  * One cached lookup serves every surface; no source files enter page bundles. */
 export function characterAddition(glyph: string): CharacterAdditionRecord | undefined {

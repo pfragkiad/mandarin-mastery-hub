@@ -34,7 +34,7 @@ describe('shared explanatory hints', () => {
 
   it('a tile stamp shares click-only behavior and keeps the surrounding link inactive', async () => {
     const select = vi.fn();
-    render(<a href="/characters" onClick={select}><TileStampHint radicals={[93]}/></a>);
+    render(<a href="/characters" onClick={select}><TileStampHint glyph="牛" radicals={[93]}/></a>);
     const target = screen.getByRole('button', { name: 'Radical #93' });
     fireEvent.pointerMove(target);
     expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
