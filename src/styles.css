@@ -5410,9 +5410,8 @@ html:root .word-card .word-meaning > .more-readings-badge { margin-left: 0; }
 .sentence-copy-text { min-width: 0; }
 .sentence-copy { display: inline-flex; flex: none; }
 .sentence-copy > .tile-copy { position: relative; inset: auto; transform: none; flex: none; }
-/* Boxed sentence examples also centre their copy control; other tiles retain corner stamps. */
-html:root .sentence-hanzi-row.sentence-example-glyphs:has(> .tile-copy) { padding-inline-end: 36px; }
-.sentence-hanzi-row.sentence-example-glyphs > .tile-copy { top: 50%; bottom: auto; right: 8px; transform: translateY(-50%); }
+/* Boxed In a phrase / In an idiom tiles use the shared bottom-right copy stamp.
+   Only ordinary unboxed sentence lines keep the centred copy control above. */
 .lesson-turn { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 12px; align-items: start; }
 .lesson-turn-speaker { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 999px; border: 1px solid var(--border); font-size: 12px; font-weight: 600; color: var(--primary); }
 .lesson-formula { display: inline-block; font-size: 13px; padding: 3px 10px; border: 1px solid color-mix(in oklab, var(--primary) 35%, transparent); border-radius: 999px; color: var(--primary); margin: 0 0 10px; }
