@@ -13,7 +13,8 @@ vi.mock('./source-info', () => ({ SourceInfo: () => null }));
 
 /** Verify the shared renderer hides duplicate display without changing strict source parsing. */
 describe('modified-source duplicate presentation', () => {
-  it.each([[320, true], [800, false]])('defaults Minimal by available width %s and keeps source choices independent', (width, expected) => {
+  it.each([320, 800])('defaults Minimal on at width %s and keeps source choices independent', (width) => {
+    const expected = true;
     const bounds = vi.spyOn(HTMLElement.prototype, 'getBoundingClientRect').mockReturnValue({ width } as DOMRect);
     try {
       const tree = parseIdsTree('⿻一乙')!;
