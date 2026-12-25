@@ -55,3 +55,5 @@
 - [x] Detail heading: Traditional + Radical pills sit below the pinyin (above the translation), like decomposition tiles (owner 2026-12-25, replaces "below the translation")
 - [x] Same layout narrowing and widening elsewhere: Usage list height on full-screen cards, glyph grid at ~1000px, lessons fold title at ~900px
 - [x] Decomposition and similar tiles: Traditional + Radical pills break onto the next line together, never one alone (owner 2026-12-25)
+- [x] Add Minimal decomposition switch with small-space default; verified independent manual overrides and widening.
+- [x] Confirm decomposition tiles show the primary meaning through the shared glyph lead; checked visible text with Minimal on.

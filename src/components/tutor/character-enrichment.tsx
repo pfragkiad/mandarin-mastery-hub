@@ -57,6 +57,10 @@ export function RecordedDecomposition({ character, tree, status, record }: { cha
   // Presentation only: each source owns its switch, independently of every other tree
   // and its depth. Missing keys keep the compact default, including newly revealed sources.
   const [structureNames, setStructureNames] = useState<Record<string, boolean>>({});
+  // Untouched switches follow the available breakdown width; an explicit choice
+  // belongs to its own source and survives resizes, without changing depth or data.
+  const [minimal, setMinimal] = useState<Record<string, boolean>>({});
+  const [smallSpace, setSmallSpace] = useState(false);
   const generation = useRef(0);
   useEffect(() => { generation.current++; setFullTree(null); setFullAlternatives({}); setLoading(null); }, [character, tree, record]);
   const displayTree = fullTree ?? tree;
@@ -76,6 +80,21 @@ export function RecordedDecomposition({ character, tree, status, record }: { cha
   // A look-alike that only stands in for another shape (王 in 聽) drops its own reading and meaning.
   const standIns = useHanziStandIns(character, hasHanziStructure && !matchesGSource ? tree : undefined, alternatives);
   const treesRef = useRef<HTMLDivElement | null>(null);
+  useEffect(() => {
+    const list = treesRef.current?.querySelector<HTMLElement>('.decomposition-tree');
+    if (!list) return;
+    const measure = () => setSmallSpace(list.getBoundingClientRect().width <= 400);
+    measure();
+    // Commit after observer delivery, never mutate a measured tree during delivery.
+    let frame = 0;
+    const observer = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(() => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(measure);
+    });
+    observer?.observe(list);
+    return () => { observer?.disconnect(); cancelAnimationFrame(frame); };
+  }, [character, record, alternatives.length, matchesGSource]);
+  const presentationClass = (target: 'hanzi' | number) => [structureNames[target] ? '' : 'hide-structure-names', (minimal[target] ?? smallSpace) ? 'decomposition-minimal' : ''].filter(Boolean).join(' ');
   useSharedLabelColumn(treesRef, `${character}|${record ? 'enriched' : 'plain'}|${alternatives.length}|${matchesGSource}|${Boolean(fullTree)}|${Object.keys(fullAlternatives).join(",")}`);
   if (!hasHanziStructure && !alternatives.length) return null;
   // One (i) per breakdown (owner-requested merge): the first heading's note also carries what
@@ -124,6 +143,7 @@ export function RecordedDecomposition({ character, tree, status, record }: { cha
         <Button type="button" variant="ghost" size="sm" className={expanded ? 'active' : ''} aria-pressed={expanded} disabled={loading !== null} onClick={() => { if (!expanded) void changeDepth(target); }}>Full depth</Button>
       </span>
       <label className="decomposition-structure-switch" title="Show or hide rows that only name the structure, such as Left–right or Top–bottom"><Switch checked={structureNames[target] ?? false} onCheckedChange={checked => setStructureNames(previous => ({ ...previous, [target]: checked }))} aria-label="Structure names"/><span>Structure names</span></label>
+      <label className="decomposition-structure-switch" title="Hide extra reading, meaning, Radical and Traditional pills; keep text, audio and corner badges"><Switch checked={minimal[target] ?? smallSpace} onCheckedChange={checked => setMinimal(previous => ({ ...previous, [target]: checked }))} aria-label="Minimal"/><span>Minimal</span></label>
     </span>;
   }
   return <div ref={treesRef} className="decomposition-trees">
@@ -133,7 +153,7 @@ export function RecordedDecomposition({ character, tree, status, record }: { cha
     <div className="decomposition-loading-stage" aria-busy={loading !== null}>
     {loading && <div className="decomposition-wait-overlay"><SectionPlaceholder heading={null} label="Extending decomposition" shape="text" rows={2}/></div>}
     <div className="decomposition-trees">
-    {alternatives.map((alternative, index) => <div key={`${alternative.expression}-${index}`} className={structureNames[index] ? '' : 'hide-structure-names'}>
+    {alternatives.map((alternative, index) => <div key={`${alternative.expression}-${index}`} className={presentationClass(index)}>
       <h4 className="library-note decomposition-source-heading"><span>BabelStone · G-source<SourceInfo inline className="detail-footnote">IDS source qualifiers · {alternative.qualifiers}<br/>Graphical structure only · not verified etymology or stroke geometry{!alternative.tree && alternative.displayTree && <><br/>Recorded with the 〾 source modifier; retained expression: {alternative.expression}</>}{index === 0 && sharedNote}</SourceInfo></span>{depthControls(index)}</h4>
       {/* Modified source trees are presentation only: duplicate display may be suppressed,
           but no contextual identity propagation, strict source agreement or geometry is established. */}
@@ -141,7 +161,7 @@ export function RecordedDecomposition({ character, tree, status, record }: { cha
     </div>)}
     {hasHanziStructure && (matchesGSource
       ? <p className="enrichment-expression"><small>The recorded graphical structure matches the G-source breakdown above.</small></p>
-      : <div className={structureNames['hanzi'] ? '' : 'hide-structure-names'}>
+      : <div className={presentationClass('hanzi')}>
         <h4 className="library-note decomposition-source-heading"><span>Hanzi graphical structure<SourceInfo inline className="detail-footnote">{status ?? 'Imported graphical structure · not verified etymology'}{!alternatives.length && sharedNote}</SourceInfo></span>{depthControls('hanzi')}</h4>
         <ul className="decomposition-tree" aria-label="Hanzi graphical structure"><DecompositionTree key={fullTree ? 'full' : 'base'} node={displayTree} resolve={hanziResolve} owner={character} identified={identified} standIns={standIns}/></ul>
       </div>)}
