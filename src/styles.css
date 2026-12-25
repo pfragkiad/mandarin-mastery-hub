@@ -2380,6 +2380,8 @@ html:root .detail-sheet-resize:focus-visible::before { outline: 2px solid var(--
    ‹ n of N › navigation is absent (e.g. a card opened outside the current filter). */
 .detail-sheet-end { display: flex; justify-content: flex-end; align-items: center; gap: 4px; grid-column: 3; }
 .detail-sheet-back { gap: 6px; font-size: 15px; min-width: 0; overflow: hidden; }
+/* The bar already supplies the body's inset: do not inset Back's arrow again. */
+html:root .detail-sheet-start .detail-sheet-back { padding-left: 0; }
 /* A trail label ("Practice (吃)", "Vocabulary (…)") is only ever as long as the row allows:
    the label gives way with an ellipsis rather than sliding under the neighbour pill. */
 .detail-sheet-back > span { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
