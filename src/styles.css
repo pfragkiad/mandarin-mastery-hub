@@ -2388,6 +2388,9 @@ html:root .detail-sheet-resize:focus-visible::before { outline: 2px solid var(--
 /* Library Minimal hides only redundant text pills, never glyph stamps, pronunciation,
    meaning text or detail/hint content (those live outside the library results wrapper). */
 html:root .library-minimal .word-card :is(.radical-tag, .word-hsk-id:has(.radical-pill-full), .traditional-pill:not([aria-label^="One-to-one pair:"]), .more-readings-badge) { display: none; }
+/* Minimal removes usage shortcuts only on library Grid cards. Both recorded and absent
+   slots carry their section identity; drawing, breakdown, etymology and tile stamps stay. */
+html:root .library-minimal .word-card:not(.record-row-card) .card-source-action:not([data-card-section='decomposition'], [data-card-section='etymology']) { display: none; }
 
 /* Tone-change descriptions need more than the glyph navigator's five-em cap.
    Let the middle track shrink and the labels wrap only when space runs out. */
@@ -8066,6 +8069,7 @@ html:root .card-side-rail .catalog-card-indicators > span.card-source-unavailabl
 
 /* The grid, not the row, carries the named container: an element can never be its own query
    container, so a rule that changes the row's own tracks has to measure the grid instead. */
+html:root .catalog-results { container: library-layout / inline-size; }
 html:root .catalog-results .record-row-grid { container: library-record / inline-size; grid-template-columns: minmax(0, 1fr) !important; gap: 0; }
 /* The actual small-grid cards and List rows share one content style, including header
    ranks/pill weight and idle/hover translation ink. Repeated scope outranks legacy main-grid
@@ -8147,15 +8151,22 @@ html:root .record-row-grid .record-row-forms > .example-card-meta { writing-mode
 html:root .record-row-grid .record-row-forms-tiles { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: var(--grid-card-inner-gap); width: auto; max-width: 100%; min-width: 0; height: auto; padding: 0; background: transparent; cursor: pointer; }
 html:root .record-row-grid .record-row-forms-tiles:is(:hover, :focus-visible) { background: transparent; }
 
-/* Enough room for the record, Forms and action columns: fix only reading/actions and let
-   meanings take the actual middle. Subgrid preserves the 24px number/text alignment. */
+/* Share horizontal tracks across the whole results page, not independently per record:
+   different Hanzi widths must never move the translation's left edge. The outer container
+   chooses these tracks; the inner container still controls each row's stacked layout. */
+@container library-layout (min-width: 960px) {
+  html:root .catalog-results .record-row-grid { grid-template-columns: auto minmax(140px, 220px) 24px minmax(0, 1fr) auto auto !important; column-gap: 18px; }
+  html:root .record-row-grid > :not(.record-row-card) { grid-column: 1 / -1; }
+}
+/* Enough room for the record, Forms and action columns. Subgrid preserves both the
+   page-wide meaning edge and the 24px number/text alignment on expanded meanings. */
 @container library-record (min-width: 960px) {
-  html:root .record-row-grid .record-row-card { grid-template-columns: auto minmax(140px, 220px) 24px minmax(0, 1fr) auto auto; column-gap: 18px; }
+  html:root .record-row-grid .record-row-card { grid-column: 1 / -1; grid-template-columns: subgrid; column-gap: 18px; }
   html:root .record-row-grid .record-row-heading { grid-column: 6; grid-row: 1 / 4; }
   /* Closed rows have no sense tracks: keep actions and Forms in the body row so they
      cannot allocate empty second/third tracks. */
   html:root .record-row-grid .record-row-card:not(.is-row-expanded) > .record-row-heading { grid-row: 1; }
-  html:root .record-row-grid .record-row-heading > .record-row-tools { display: grid; grid-template-columns: repeat(3, 32px); align-items: start; }
+  html:root .record-row-grid .record-row-heading > .record-row-tools { display: grid; grid-template-columns: repeat(4, 32px); align-items: start; }
   html:root .record-row-grid .record-row-card > .word-open.word-open { grid-column: 1 / 5; row-gap: 2px; }
   html:root .record-row-grid .record-row-card :is(.tile-hanzi-row, .word-character > .word-hanzi-tile) { grid-row: 1 / 3; }
   /* Centre the translation on the main tile, not on reading/pill tracks that may grow. */

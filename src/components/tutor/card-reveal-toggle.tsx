@@ -1,5 +1,5 @@
 import { useEffect, useState, type ReactNode } from 'react';
-import { ChevronDown, Eye, Keyboard, Pin, RotateCcw } from 'lucide-react';
+import { ChevronDown, Eye, Info, Keyboard, Pin, RotateCcw } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useWorkspace } from './workspace';
 import { defaultPreferences, type CardReveal } from '@/lib/learning-preferences';
@@ -14,7 +14,7 @@ import { useSmallLibraryScreen } from './use-small-library-screen';
 import { libraryShortcutBlocked, useShortcutNotice } from '@/lib/shortcut-notice';
 import { ClickHint } from './click-hint';
 
-/** Click-open help beside Show, shared by the View popover and small-screen sheet. */
+/** Click-open help beside View, shared by the popover and small-screen sheet. */
 function ViewShortcutHint() {
   return <ClickHint className="tile-tooltip w-80" side="bottom" content={<>
     <p className="mb-2 flex items-center gap-2 text-sm font-semibold"><Keyboard className="size-4 text-muted-foreground" aria-hidden="true"/>View shortcuts</p>
@@ -28,7 +28,7 @@ function ViewShortcutHint() {
     </dl>
     <p className="mb-2 mt-3 text-xs text-muted-foreground">Pills</p>
     <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 text-xs">
-      <dt className="font-mono text-muted-foreground">M</dt><dd>Toggle Minimal (hide Radical, Traditional and extra reading/meaning pills)</dd>
+      <dt className="font-mono text-muted-foreground">M</dt><dd>Toggle Minimal (hide extra pills and grid usage buttons)</dd>
     </dl>
   </>}><Button asChild variant="ghost" size="icon" className="size-6" aria-label="View keyboard shortcuts"><span><Keyboard className="size-4" aria-hidden="true"/></span></Button></ClickHint>;
 }
@@ -103,19 +103,19 @@ export function CardRevealToggle({ study, sort, play, faceLabel }: { study?: boo
     // Same content in both shells: a popover under View on wide screens, a bottom sheet on small ones.
     const body = <>
       {sort && <section className="library-study-section"><h3>Sort</h3><LibrarySort {...sort} layout="sheet"/></section>}
-      <section className="library-study-section"><h3 className="flex items-center gap-2">Show<ViewShortcutHint/></h3>{toggles('toolbar')}</section>
-      <label className="library-remember-row">Minimal<Switch aria-label="Minimal" checked={preferences.gridMinimal === true} onCheckedChange={gridMinimal => setPreferences({ ...preferences, gridMinimal })}/></label>
+      <section className="library-study-section"><h3>Show</h3>{toggles('toolbar')}</section>
+      <div className="library-remember-row"><span className="flex items-center gap-2">Minimal<ClickHint side="bottom" content={<p className="text-sm">Hides Radical and Traditional text pills, extra reading and meaning pills, and grid-card “In a…” and Lessons buttons. Keeps Hanzi, pinyin, translations, audio, tile badges, bookmarks, Open, Trace/Recall, Decomposition and Etymology.</p>}><span className="inline-flex size-6 items-center justify-center text-muted-foreground" aria-label="About Minimal view"><Info className="size-4" aria-hidden="true"/></span></ClickHint></span><Switch aria-label="Minimal" checked={preferences.gridMinimal === true} onCheckedChange={gridMinimal => setPreferences({ ...preferences, gridMinimal })}/></div>
       {current !== 'all' && <label className="library-remember-row">Remember revealed cards<Switch checked={Boolean(preferences.rememberCardReveals)} onCheckedChange={rememberCardReveals => setPreferences({ ...preferences, rememberCardReveals })}/></label>}
       <div className="library-sheet-actions"><div className="library-sheet-submit-row"><Button type="button" variant="ghost" disabled={!canReset} onClick={resetPanel}><RotateCcw/>Reset</Button></div></div>
     </>;
     if (small) return <>
       {feedback}
       <span className="study-mode-group">{trigger}</span>
-      <Sheet open={open} onOpenChange={setOpen}><SheetContent side="bottom" className="library-control-sheet library-view-panel" data-library-shortcuts="" aria-describedby={undefined}><SheetTitle>View</SheetTitle>{body}</SheetContent></Sheet>
+      <Sheet open={open} onOpenChange={setOpen}><SheetContent side="bottom" className="library-control-sheet library-view-panel" data-library-shortcuts="" aria-describedby={undefined}><SheetTitle className="flex items-center gap-2">View<ViewShortcutHint/></SheetTitle>{body}</SheetContent></Sheet>
     </>;
     return <>{feedback}<span className="study-mode-group"><Popover open={open} onOpenChange={setOpen}><PopoverTrigger asChild>{trigger}</PopoverTrigger>
       <PopoverContent align="end" className="library-control-sheet library-control-popover library-view-panel" data-library-shortcuts="" aria-label="View">
-        <div className="library-popover-head"><h2>View</h2><CloseButton aria-label="Close view settings" onClick={() => setOpen(false)}/></div>{body}
+        <div className="library-popover-head"><h2 className="flex items-center gap-2">View<ViewShortcutHint/></h2><CloseButton aria-label="Close view settings" onClick={() => setOpen(false)}/></div>{body}
       </PopoverContent></Popover></span></>;
   }
   return <>{feedback}{toggles('toolbar')}{play}{hints('toolbar')}{current !== 'all' && <Button variant="outline" size="sm" aria-pressed={Boolean(preferences.rememberCardReveals)} title="Remember revealed cards" className={preferences.rememberCardReveals ? 'selected' : ''} onClick={() => setPreferences({ ...preferences, rememberCardReveals: !preferences.rememberCardReveals })}><Pin/>Remember revealed cards</Button>}</>;

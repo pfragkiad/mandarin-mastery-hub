@@ -233,7 +233,7 @@ export function CardSourceAction({ destination, label, children }: { destination
   const text = card === 'etymology' ? 'Etymology' : card === 'decomposition' ? 'Decomposition' : examples ? sectionLabels[examples] : 'Phrases';
   const content = <>{children}<span className="card-source-label">{text}</span></>;
   const section = { ...(examples ? { examples } : {}), ...(card ? { card } : {}) };
-  return <Button asChild variant="ghost" size="icon" className="card-source-action" title={label} aria-label={label} onClick={event => {
+  return <Button asChild variant="ghost" size="icon" className="card-source-action" data-card-section={card ?? examples ?? 'phrase'} title={label} aria-label={label} onClick={event => {
     if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
     const href = event.currentTarget.getAttribute('href');
     if (href) requestDetailSectionScroll(href, card ? '.card-face' : '.example-tabs');
@@ -252,7 +252,7 @@ export function CardSourceAction({ destination, label, children }: { destination
  * menu shows, and the section's own icon.
  */
 export function CardSourceUnavailable({ label, text, children }: { label: string; text: string; children: ReactNode }) {
-  return <span className="card-source-action card-source-unavailable" title={label}>
+  return <span className="card-source-action card-source-unavailable" data-card-section={text.toLowerCase()} title={label}>
     <span className="card-source-icon-frame" role="img" aria-label={label}>{children}</span>
     <span className="card-source-label">{text}</span>
   </span>;

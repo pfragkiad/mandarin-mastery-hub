@@ -81,3 +81,9 @@
 - [x] Share switch and multiselection before pasted-list and library previews, for new/existing destinations.
 - [x] Keep excluded rows visible with collection names; ensure counts and submissions omit them.
 - [x] Test exact-ID exclusion and verify both destination paths in the running app; 26 focused tests passed.
+
+## List alignment and Minimal controls
+- [x] Align List translations across each page and use four wide action columns; verify shared Glyphs/Vocabulary layouts.
+- [x] Minimal hides grid usage/phrase/idiom/lesson section buttons, preserving other actions and badges.
+- [x] Move keyboard help beside the View popover heading; verify wide and narrow panels.
+- [x] Add a shared click-open Minimal hint naming hidden pills and section buttons, and preserved audio/badges.
