@@ -8457,6 +8457,9 @@ html:root .collections-page .collections-section .glyph-usage-parents:not(.examp
 html:root .library-control-popover { width: min(380px, calc(100vw - 24px)); max-height: min(80dvh, var(--radix-popover-content-available-height, 80dvh)); padding: 16px; gap: var(--library-panel-gap); border-radius: var(--form-radius); }
 .library-popover-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .library-popover-head h2 { font-size: 16px; font-weight: 600; }
+/* Align the visible X with the controls, not the inset centre of its hit area. */
+.library-popover-head > .close-x, .library-control-sheet > .close-x { justify-content: flex-end; padding-inline: 0; }
+.library-control-sheet > .close-x { right: 20px; }
 .library-control-popover .filter-field-row { display: flex; width: 100%; min-width: 0; }
 .library-control-popover .filter-field-row > * { flex: 1 1 auto; min-width: 0; }
 .library-view-actions { justify-content: space-between; }
