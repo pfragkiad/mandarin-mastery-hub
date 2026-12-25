@@ -201,7 +201,13 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
       const pairedNeeded = paired.length ? leadWidth + pairedWidth + 14 + 160 + gap + state.offsetWidth : 0;
       // Include the atomic facts row in the existing whole-block fit decision,
       // rather than giving its disclosure a separate wrap or relocation rule.
-      const summaryWidth = info.querySelector<HTMLElement>('.record-metadata-summary')?.scrollWidth ?? 0;
+      // Summed from the row's own items: the row itself stretches to the block's width, so its
+      // box (or scrollWidth) would report the stacked full-width arrangement and keep the block
+      // below the hanzi after the card has grown wide again.
+      const summary = info.querySelector<HTMLElement>('.record-metadata-summary');
+      const summaryItems = summary ? Array.from(summary.children).filter((c): c is HTMLElement => c instanceof HTMLElement) : [];
+      const summaryWidth = summaryItems.reduce((sum, item) => sum + item.getBoundingClientRect().width, 0)
+        + (summary ? parseFloat(getComputedStyle(summary).columnGap) || 0 : 0) * Math.max(0, summaryItems.length - 1);
       const below = labels.length > 1 || (hero.offsetHeight > 0 && Math.max(needed, readingNeeded, splitNeeded, pairedNeeded, leadWidth + summaryWidth) > row.clientWidth + 0.5);
       // A single-glyph card can keep its data beside the tile by giving the corner
       // its own first line. Measure both rows independently, not their combined width.
