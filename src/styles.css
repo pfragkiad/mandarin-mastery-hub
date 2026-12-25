@@ -2388,6 +2388,13 @@ html:root .detail-sheet-resize:focus-visible::before { outline: 2px solid var(--
 /* Library Minimal hides only redundant text pills, never glyph stamps, pronunciation,
    meaning text or detail/hint content (those live outside the library results wrapper). */
 html:root .library-minimal .word-card :is(.radical-tag, .word-hsk-id:has(.radical-pill-full), .traditional-pill:not([aria-label^="One-to-one pair:"]), .more-readings-badge, .component-reuse-label, .hsk-level-pill, .row-ranks-all, .row-rank-single) { display: none; }
+/* Remove the metadata header itself, not just its text: no reserved empty row.
+   Grid body and vertical actions now share row 1; List retains its action heading. */
+html:root .library-minimal .word-card .usage-strokes,
+html:root .library-minimal .word-card > .word-card-top { display: none; }
+html:root .library-minimal .word-card.has-side-rail:not(.record-row-card) > .word-open { grid-row: 1; }
+html:root .library-minimal .word-card.has-side-rail:not(.record-row-card) > .card-side-rail { grid-row: 1; }
+html:root .library-minimal .word-card.has-side-rail:not(.record-row-card) > .word-card-bottom { grid-row: 2; }
 /* Minimal removes usage shortcuts in Grid, List and the portalled narrow List menu. Both recorded and absent
    slots carry their section identity; drawing, breakdown, etymology and tile stamps stay. */
 html:root .library-minimal .word-card .card-source-action:not([data-card-section='decomposition'], [data-card-section='etymology']),
