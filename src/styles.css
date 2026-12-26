@@ -8002,6 +8002,12 @@ html:root .global-search .search-field.is-unified .search-modes { flex-wrap: now
 .example-tab-strip .stroke-tab-item { flex-shrink: 0; white-space: nowrap; }
 .example-tab-arrow { width: 32px; height: 32px; align-self: center; }
 .global-search > .example-tabs .stroke-tabs > .stroke-pill { margin: 10px 0 12px auto; }
+/* Search's divider belongs to the tabs, not the trailing secondary-reading control.
+   An inset rule shares the selected underline's baseline without adding height. */
+.global-search > .example-tabs .stroke-tabs { border-bottom: 0; }
+.global-search > .example-tabs .example-tab-strip { box-shadow: inset 0 -1px var(--border); }
+.global-search > .example-tabs .example-tab-viewport { padding-bottom: 0; }
+.global-search > .example-tabs .stroke-tab[aria-selected='true']::after { bottom: 0; }
 /* Limited vertical space belongs to the results, not the introductory copy.
    Keep title, search, tabs and paging visible; only the results scroll. */
 @media (max-height: 760px) {
