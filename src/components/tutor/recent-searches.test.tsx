@@ -1,6 +1,6 @@
 import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { afterEach, expect, it, vi } from 'vitest';
-import { DraftFilterForm, PinyinSearchInput } from './filter-form';
+import { DraftFilterForm, PinyinSearchInput, SearchInput } from './filter-form';
 import { readRecentSearches, rememberSearch, rememberSearchEntry } from '@/lib/recent-searches';
 
 afterEach(() => { cleanup(); for (const part of document.cookie.split(';')) document.cookie = `${part.split('=')[0]?.trim() ?? ''}=; Path=/; Max-Age=0`; });
@@ -49,4 +49,20 @@ it('restores an embedded history entry mode without applying and removes individ
   fireEvent.click(screen.getByRole('button', { name: 'Remove he1 · exact from recent searches' }));
   expect(readRecentSearches('Characters')).toEqual([]);
   expect(apply).not.toHaveBeenCalled();
+});
+
+
+it('embeds Sound chart history and immediately applies a selected entry with current filters', () => {
+  rememberSearch('sound-chart', 'ren');
+  const apply = vi.fn();
+  render(<DraftFilterForm live embeddedSearch historyScope="sound-chart" searchKey="q" applied={{ q: '', initial: 'r' }} active count={2} onApply={apply} onClear={() => ({ q: '', initial: '' })}>
+    {({ draft, patch }) => <SearchInput ariaLabel="Search syllables" placeholder="Search" value={draft.q} onChange={q => patch({ q })}/>}
+  </DraftFilterForm>);
+  const trigger = screen.getByRole('button', { name: 'Recent searches' });
+  expect(trigger.closest('.search-field')).not.toBeNull();
+  fireEvent.click(trigger);
+  fireEvent.click(screen.getByRole('button', { name: 'ren · All text' }));
+  expect(apply).toHaveBeenLastCalledWith({ q: 'ren', initial: 'r' });
+  expect(screen.getByRole('searchbox', { name: 'Search syllables' })).toHaveValue('ren');
+  expect(screen.queryByRole('button', { name: 'Apply' })).not.toBeInTheDocument();
 });

@@ -324,3 +324,20 @@ it.each([[false, false, false], [false, true, true], [true, false, true]] as con
   expect(screen.getByRole('button', { name: 'Reset' }).hasAttribute('disabled')).toBe(!resetEnabled);
   expect(screen.getByRole('button', { name: 'Apply' }).hasAttribute('disabled')).toBe(!edited);
 });
+
+/** Sound chart's live exception reuses the same field in both filter shells. */
+describe('Live Sound chart filters', () => {
+  it.each([false, true])('applies typing and dropdown edits without Apply (small=%s)', small => {
+    vi.stubGlobal('matchMedia', () => ({ matches: small, addEventListener: vi.fn(), removeEventListener: vi.fn() }));
+    const apply = vi.fn();
+    render(<DraftFilterForm live embeddedSearch searchKey="q" applied={{ q: '', initial: '' }} active={false} count={2} onApply={apply} onClear={() => ({ q: '', initial: '' })} filterFields={({ draft, patch }) => <select aria-label="Initial" value={draft.initial} onChange={e => patch({ initial: e.target.value })}><option value="">All</option><option value="b">b</option></select>}>
+      {({ draft, patch }) => <input aria-label="Syllable query" value={draft.q} onChange={e => patch({ q: e.target.value })}/>}
+    </DraftFilterForm>);
+    fireEvent.change(screen.getByLabelText('Syllable query'), { target: { value: 'ba' } });
+    expect(apply).toHaveBeenLastCalledWith({ q: 'ba', initial: '' });
+    if (small) fireEvent.click(screen.getByRole('button', { name: 'Filters' }));
+    fireEvent.change(screen.getByLabelText('Initial'), { target: { value: 'b' } });
+    expect(apply).toHaveBeenLastCalledWith({ q: 'ba', initial: 'b' });
+    expect(screen.queryByRole('button', { name: 'Apply' })).not.toBeInTheDocument();
+  });
+});

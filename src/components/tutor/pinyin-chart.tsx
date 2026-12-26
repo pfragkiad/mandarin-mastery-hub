@@ -10,7 +10,7 @@ import { ArrowLeft, ChevronDown, ListMusic, Square, TriangleAlert, Volume2, Volu
 import { Button } from '@/components/ui/button';
 import { SoundPlaybackRow } from './sound-playback-row';
 import { FINAL_GROUPS, INITIAL_GROUPS, chartFilterOptions, TONE_HINTS, TONE_NAMES, directSoundMatch, findSyllable, hasRecording, neutralRecording, matchesFinal, matchesInitial, matchesSyllable, soundAlikes, soundId, syllableTonesHint, sortSyllables, toneMark, type PinyinData, type PinyinSyllable, type Tone } from '@/lib/pinyin-guide';
-import { DraftFilterForm } from './filter-form';
+import { DraftFilterForm, SearchInput } from './filter-form';
 import { FilterSelect, type FilterSelectItem } from './filter-select';
 import { ToneContour, sound, type PinyinPlayer } from './pinyin-shared';
 import { SyllableCharacters } from './pinyin-characters';
@@ -20,7 +20,6 @@ import { backTrailSteps } from './detail-sheet';
 import { SoundDetailHeading } from './sound-detail-heading';
 import { focusRecordCard, soundOrigin } from '@/lib/selection-scroll';
 import { historyEntry, historyPosition, rememberSoundDetail, soundTrail, visitAt } from '@/lib/detail-trail';
-import { Search } from 'lucide-react';
 import { soundChartGroups, type SoundGrouping } from '@/lib/pinyin-chart-groups';
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible';
 import type { ReactNode } from 'react';
@@ -243,12 +242,11 @@ export function PinyinChart({ data, player, filters, selected, tone: requestedTo
 
   return <div className="pinyin-chart-host"><div className="pinyin-chart-layout" ref={chartRef}>
     <div className="pinyin-chart-main">
-      {/* Same explicit Apply as the libraries: edits stay in the draft until Apply/Enter, X clears
-          at once. Dropdowns offer only choices that still have syllables under the applied search
-          and the other dropdown (chartFilterOptions over 407 syllables, cheap to recompute). */}
+      {/* The small syllable pool filters live through the shared form; dropdown facets
+          stay scoped to the current search and the other selected dropdown. */}
       {/* Applying a toned search (ma1) that leaves one exact tile also selects that syllable
           and tone, as a grid click would (fresh Back trail, no sound plays by itself). */}
-      <DraftFilterForm historyScope="sound-chart" searchKey="q" applied={filters} active={active} count={visible.length} onApply={f => {
+      <DraftFilterForm live embeddedSearch historyScope="sound-chart" searchKey="q" applied={filters} active={active} count={visible.length} onApply={f => {
         const next = sorted.filter(s => matchesSyllable(s, f.q) && matchesInitial(s, f.initial) && matchesFinal(s, f.final));
         const pick = directSoundMatch(next, f.q) ?? undefined;
         if (pick && (pick.base !== selected || pick.tone !== tone)) { player.stop(); soundTrail.clear(); }
@@ -256,7 +254,7 @@ export function PinyinChart({ data, player, filters, selected, tone: requestedTo
       }} onClear={() => { const empty = { q: '', initial: '', final: '' }; onFilters(empty); return empty; }}
         chips={[...(filters.initial ? [{ label: filters.initial === 'none' ? 'No initial' : filters.initial.startsWith('group:') ? INITIAL_GROUPS[Number(filters.initial.slice(6))]?.label ?? '' : filters.initial, clear: { initial: '' } }] : []), ...(filters.final ? [{ label: filters.final.startsWith('group:') ? `Finals with ${FINAL_GROUPS[Number(filters.final.slice(6))]?.label}` : filters.final, clear: { final: '' } }] : [])]}
         filterFields={({ draft, patch }) => { const options = chartFilterOptions(sorted, filters.q, draft.initial, draft.final); return <><InitialSelect value={draft.initial} available={options.initials} onChange={initial => patch({ initial })} /><FinalSelect value={draft.final} available={options.finals} onChange={final => patch({ final })} /></>; }}>
-        {({ draft, patch }) => <div className="search-field"><Search /><input type="search" aria-label="Search syllables" placeholder="Find a syllable: rén, ren2, ren…" value={draft.q} onChange={e => patch({ q: e.target.value })} /></div>}
+        {({ draft, patch }) => <SearchInput ariaLabel="Search syllables" placeholder="Find a syllable: rén, ren2, ren…" value={draft.q} onChange={q => patch({ q })}/>}
       </DraftFilterForm>
       {onGrouping && <div className="lesson-view-switch writer-speed-options" role="group" aria-label="Organise sounds">
         <Button variant="ghost" size="sm" type="button" className={grouping === 'initials' ? 'active' : ''} aria-pressed={grouping === 'initials'} onClick={() => onGrouping('initials')}>By initials</Button>

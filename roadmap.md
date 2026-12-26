@@ -135,3 +135,7 @@
 - [x] Add U/T/R/D/E detail shortcuts; verified character/word modes, offscreen scrolling, typing, modifiers, IME and modal guards.
 - [x] Share muted Search-style keycaps across View, Filter and navigation hints; verified View/Filter appearance and hidden inline keys on touch.
 - [x] Give all single-character keycaps identical centred 18 × 18 boxes, including “1”; browser dimensions verified.
+
+## Sound chart immediate filtering
+- [x] Apply Sound chart search and dropdown filters immediately, keeping URL/history and exact-tone selection.
+- [x] Embed recent searches in the Sound chart search bar; verified wide and narrow screens, with 38 focused tests passing.

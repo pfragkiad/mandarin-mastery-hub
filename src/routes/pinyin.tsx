@@ -38,8 +38,7 @@ function PinyinRoute() {
     // tone only replaces the current entry, so tone clicks never pile up history steps.
     onSelect={(s, t) => navigate({ search: prev => ({ ...prev, s, t: s ? t : undefined, focus: undefined }), resetScroll: false, replace: !s })}
     onTone={t => navigate({ search: prev => ({ ...prev, t, focus: undefined }), resetScroll: false, replace: true })}
-    // Chart filters apply only on Apply/Enter, X or a chip, so each submission pushes one
-    // history step (Back restores the previous filters), as in the libraries.
+    // Chart edits apply immediately and push history so Back restores prior filters.
     // A toned search naming one exact sound (ma1) also selects it in the same step.
     onFilters={(f, pick) => navigate({ search: prev => ({ ...prev, q: f.q || undefined, initial: f.initial || undefined, final: f.final || undefined, ...(pick ? { s: pick.base, t: pick.tone } : {}) }), resetScroll: false })}
   />;
