@@ -64,12 +64,13 @@ describe('Sound card sound-alike pills', () => {
     const player = { playing: null, sequencing: false, error: '', play: vi.fn(async () => {}), sequence: vi.fn(async () => {}), stop: vi.fn(), clearError: vi.fn() };
     render(<PinyinPlayerPanel data={withNeutral} player={player} syllable={{ ...data.syllables[0]!, tones: [1, 2, 3, 4, 5] }} tone={1}
       slow={false} onSlow={() => {}} onTone={() => {}} onPlayAll={() => {}} onSelect={() => {}} onLeave={() => {}} />);
-    const note = screen.getByRole('note', { name: 'Neutral tone in speech' });
-    expect(note).toHaveTextContent('depending on the preceding tone');
-    expect(note.querySelector('svg')).not.toBeNull();
+    const warning = screen.getByRole('button', { name: 'Neutral tone in speech' });
     const neutralTile = screen.getByRole('button', { name: 'Neutral tone: ba' });
-    expect(neutralTile.querySelector('.pinyin-tone-neutral-warning')).not.toBeNull();
-    expect(neutralTile.querySelector('.pinyin-tone-neutral-warning')).toHaveAttribute('title', expect.stringContaining('preceding tone'));
+    expect(neutralTile.contains(warning)).toBe(true);
+    expect(screen.queryByRole('note', { name: 'Neutral tone in speech' })).toBeNull();
+    fireEvent.click(warning);
+    expect(screen.getByRole('dialog')).toHaveTextContent('depending on the preceding tone');
+    expect(screen.getByRole('dialog').querySelector('.hint-rows')).not.toBeNull();
     expect(screen.getByRole('button', { name: '1st tone: bā' }).querySelector('.pinyin-tone-neutral-warning')).toBeNull();
   });
 

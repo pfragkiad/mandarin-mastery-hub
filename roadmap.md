@@ -143,3 +143,8 @@
 ## Neutral warning placement
 - [x] Show triangle on the Neutral tone tile inside the sound detail card, including while another tone is selected.
 - [x] Remove triangles from the small grid tiles; verified detail warning with tone 2/neutral selected and at narrow width.
+
+## Sound card hint and tabs
+- [x] Replace native neutral-warning title with the shared formatted click hint; remove repeated text below tiles.
+- [x] Keep Secondary entries at the right of the shared single-line tab row with overflow arrows.
+- [x] Verified hint interaction and tab placement wide, narrow and back to wide.

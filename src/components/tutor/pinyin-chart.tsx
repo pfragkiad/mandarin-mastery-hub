@@ -8,6 +8,8 @@
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { ArrowLeft, ChevronDown, ListMusic, Square, TriangleAlert, Volume2, VolumeX } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { ClickHint } from './click-hint';
+import { HintBody } from './source-info';
 import { SoundPlaybackRow } from './sound-playback-row';
 import { FINAL_GROUPS, INITIAL_GROUPS, chartFilterOptions, TONE_HINTS, TONE_NAMES, directSoundMatch, findSyllable, hasRecording, neutralRecording, matchesFinal, matchesInitial, matchesSyllable, soundAlikes, soundId, syllableTonesHint, sortSyllables, toneMark, type PinyinData, type PinyinSyllable, type Tone } from '@/lib/pinyin-guide';
 import { DraftFilterForm, SearchInput } from './filter-form';
@@ -24,7 +26,7 @@ import { soundChartGroups, type SoundGrouping } from '@/lib/pinyin-chart-groups'
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible';
 import type { ReactNode } from 'react';
 
-const NEUTRAL_RECORDING_WARNING = 'The neutral tone has no fixed pitch. In words, it is higher or lower depending on the preceding tone, so it may sound different from this recording. See the neutral-tone examples in Tone changes.';
+const neutralRecordingHint = <HintBody><strong>Neutral tone in speech</strong><br/>The neutral tone has no fixed pitch. In words, it is higher or lower depending on the preceding tone, so it may sound different from this recording.<br/>See the neutral-tone examples in Tone changes.</HintBody>;
 
 /** Main sound drawer: starts open, keeps its own fold state, and reopens when
  * navigation selects one of its sounds. Folding never changes the sound sequence. */
@@ -383,15 +385,11 @@ export function PinyinPlayerPanel({ data, player, syllable, tone, slow, onSlow, 
             The parent retains the no-recording hint and accessible name; this decorative
             pill never intercepts selection or changes the fixed tone-slot dimensions. */}
         {/* Recorded neutral pitch is contextual even when another tone is selected. */}
-        {t === 5 && availableNeutral && <span className="pinyin-tone-neutral-warning" role="img" aria-label="Neutral recording: pitch varies with the preceding tone" title={NEUTRAL_RECORDING_WARNING}><TriangleAlert size={18} aria-hidden="true"/></span>}
+        {t === 5 && availableNeutral && <ClickHint content={neutralRecordingHint}><span className="pinyin-tone-neutral-warning" aria-label="Neutral tone in speech"><TriangleAlert size={18} aria-hidden="true"/></span></ClickHint>}
         {!playable && <span className="pinyin-tone-norec" aria-hidden="true"><VolumeX /></span>}
         <ToneContour tone={t} /><span lang="zh-Latn-pinyin">{toneMark(syllable.base, t)}</span><small>{t === 5 ? 'Neutral' : `Tone ${t}`}</small>
       </button>;
     })}</div>
-    {availableNeutral && <p className="pinyin-note pinyin-neutral-warning" role="note" aria-label="Neutral tone in speech">
-      <TriangleAlert size={18} aria-hidden="true"/>
-      <span>{NEUTRAL_RECORDING_WARNING}</span>
-    </p>}
     <SoundPlaybackRow slow={slow} onSlow={onSlow} showSpeed={false}>
       {/* One button whose two labels share a grid cell: the hidden one still
           reserves its width, so switching Play all ⇄ Stop never resizes it. */}

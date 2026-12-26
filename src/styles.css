@@ -8001,9 +8001,9 @@ html:root .global-search .search-field.is-unified .search-modes { flex-wrap: now
 /* Result kind tabs reuse the example tab bar; the dialog's own gap spaces them. */
 .global-search > .example-tabs { margin: 0; padding: 0; border: 0; }
 /* Search and detail forms share one natural-width row with overflow chevrons. */
-.example-tabs .stroke-tabs { flex-wrap: wrap; min-width: 0; }
+.example-tabs .stroke-tabs { flex-wrap: nowrap; min-width: 0; }
 .example-tab-strip { width: 100%; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; }
-.example-tabs .example-tab-strip { flex: 1 0 100%; width: 0; }
+.example-tabs .example-tab-strip { flex: 1 1 0; width: 0; }
 .example-tab-strip.is-overflowing { grid-template-columns: var(--tab-left-width, 0px) minmax(0, 1fr) var(--tab-right-width, 0px); }
 .example-tab-strip.has-left { --tab-left-width: 32px; }
 .example-tab-strip.has-right { --tab-right-width: 32px; }
@@ -8017,7 +8017,8 @@ html:root .global-search .search-field.is-unified .search-modes { flex-wrap: now
 .global-search > .example-tabs .stroke-tabs > .stroke-pill { margin: 10px 0 12px auto; }
 /* Search's divider belongs to the tabs, not the trailing secondary-reading control.
    An inset rule shares the selected underline's baseline without adding height. */
-.global-search > .example-tabs .stroke-tabs { border-bottom: 0; }
+.global-search > .example-tabs .stroke-tabs { border-bottom: 0; flex-wrap: wrap; }
+.global-search > .example-tabs .example-tab-strip { flex-basis: 100%; }
 .global-search > .example-tabs .example-tab-strip { box-shadow: inset 0 -1px var(--border); }
 .global-search > .example-tabs .example-tab-viewport { padding-bottom: 0; }
 .global-search > .example-tabs .stroke-tab[aria-selected='true']::after { bottom: 0; }
