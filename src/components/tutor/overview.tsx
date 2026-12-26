@@ -4,7 +4,7 @@ import { Search, Maximize2, Minimize2, Library, BookOpen, AudioLines } from 'luc
 import { Button } from '@/components/ui/button';
 import { ApplyButton } from './apply-button';
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/components/ui/dialog';
-import { useSearchWindowHeight } from './global-search';
+import { SEARCH_HEIGHT_KEY, useSearchWindowHeight } from './global-search';
 import { useWorkspace } from './workspace';
 import { SearchHitContent } from './search-hit-content';
 import { IncrementalList } from './incremental-list';
@@ -77,7 +77,7 @@ export function OverviewSearch({ items, includeTraditional, catalogVersion }: { 
   const [applied, setApplied] = useState<{ query: string; py: SearchMode }>({ query: '', py: 'english' });
   const [open, setOpen] = useState(false);
   const [expanded, setExpanded] = useState(true);
-  const resize = useDetailSheetResize('tutor-search-width', 'tutor-search-height', expanded);
+  const resize = useDetailSheetResize('tutor-search-width', SEARCH_HEIGHT_KEY, expanded);
   // A mode toggle alone filters nothing while the box is empty, so it never offers Apply.
   const searchable = isSearchableQuery(query);
   const changed = searchable && (query !== applied.query || py !== applied.py);

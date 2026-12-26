@@ -54,6 +54,12 @@ const rowControl = (target: EventTarget, row: HTMLElement) => !(target instanceo
  * results at once, like the libraries' X. Apply appears only while there is
  * something valid and new to apply, exactly like the library filter bars.
  */
+/** Where a dragged Search height is remembered. The earlier key is retired: heights
+ * saved under it predate content-based sizing and pinned long result lists to the
+ * four-row floor, so they are discarded rather than migrated. */
+export const SEARCH_HEIGHT_KEY = 'tutor-search-height-v2';
+if (typeof window !== 'undefined') { try { localStorage.removeItem('tutor-search-height'); } catch { /* storage unavailable */ } }
+
 /** Shared content sizing for header Search and the legacy inline-search window. */
 export function useSearchWindowHeight(sheetRef: { current: HTMLDivElement | null }, open: boolean, resetKey: string) {
   const [sheet, setSheet] = useState<HTMLDivElement | null>(null);
@@ -127,7 +133,7 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
   const [page, setPage] = useState(1);
   // Search shares the libraries' remembered 10/20/50 record count, not their grid density.
   const density = useLibraryDensity(() => setPage(1));
-  const resize = useDetailSheetResize('tutor-search-width', 'tutor-search-height', false);
+  const resize = useDetailSheetResize('tutor-search-width', SEARCH_HEIGHT_KEY, false);
   useEffect(() => {
     if (open) { ensureVocabularySearch(); ensureWordFrequency?.(); }
   }, [open, ensureVocabularySearch, ensureWordFrequency]);
