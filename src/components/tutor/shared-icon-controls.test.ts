@@ -47,7 +47,7 @@ const shaped = (name: string) => rules.filter(rule => endsWith(rule.selector, na
  * inline speakers inside running text. Adding a surface-specific size fails here. */
 const SPEAKER_RULES: string[] = [
   // Speakers inside a bordered capsule: borderless 26px, the capsule owns the frame.
-  'html:root .catalog-detail-audio-group > :is(button, a, .tile-speaker)',
+  'html:root .catalog-detail-audio-group > :is(button, a, .tile-speaker, .sound-chart-link)',
   'html:root .finder-hit-pinyin .catalog-detail-audio-group.catalog-detail-audio-group > .tile-speaker',
   // The one standalone circle: size from --pronunciation-control-size, then its border.
   'html:root :is(.tile-speaker, .example-listen, .decomposition-listen, .practice-listen, .catalog-detail-reading > button:has(> .lucide-volume-2), .reading-meaning-reading > button:has(> .lucide-volume-2), .catalog-detail-pinyin-row > button:has(> .lucide-volume-2), .daily-hero-pinyin > button:has(> .lucide-volume-2), .flash-pinyin-row > button:has(> .lucide-volume-2))',

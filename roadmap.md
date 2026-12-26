@@ -182,3 +182,7 @@
 - [x] Start shuffle button reuses the same quiet circle so it matches the bookmark beside it.
 - [x] Removed overridden/dead audio size rules; standalone speakers measure 32px everywhere checked; guard test lists the only permitted size rules.
 - [ ] Not checked in the browser: game result rows (Flashcards/Drawing) and hint popups.
+
+## Sounds alike and audio capsule spacing
+- [x] Remove the speaker-only hover fill; checked the pictured piāo control at 1280px and 482px.
+- [x] Centralize audio-line target spacing for both links and card-internal spans; measured equal 11.5px outer clearance in Grid, List and details, with narrow/wide restoration.

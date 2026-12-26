@@ -3835,9 +3835,8 @@ html:root :is(.pinyin-alikes, .pinyin-characters:not(.tone-sounds-bank, .pinyin-
 .pinyin-alike-audio { display: inline-flex; align-items: center; border: 0; background: transparent; color: var(--foreground); cursor: pointer; border-radius: 999px; }
 .pinyin-alike:hover, .pinyin-alike:focus-within { border-color: var(--primary); color: var(--primary); }
 .pinyin-alike-say:hover, .pinyin-alike-say:focus-visible { outline: none; color: var(--primary); }
-/* The speaker keeps the white recording colour even under the pointer: only a soft round
-   tint marks it, so the accent never paints an audio icon. */
-.pinyin-alike-audio:hover, .pinyin-alike-audio:focus-visible { outline: none; background: color-mix(in oklch, var(--foreground) 12%, transparent); }
+/* Hover/focus belongs to the whole pill, never an asymmetric fill behind one half. */
+.pinyin-alike-audio:focus-visible { outline: none; }
 /* The clip now sounding keeps its pill lit; nothing else on the card changes. */
 .pinyin-alike.is-playing { border-color: var(--primary); background: color-mix(in oklch, var(--primary) 12%, transparent); }
 
@@ -5022,8 +5021,12 @@ html:root .catalog-detail-pinyin-row { min-height: 32px; }
    pinyin-to-border gap outside the pill keeps the shared --pronunciation-group-gap. */
 .catalog-detail-audio-group { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--border); border-radius: 999px; flex-shrink: 0; }
 html:root .catalog-detail-audio-group { height: 32px; padding: 0 6px; }
-.catalog-detail-audio-group > :is(button, a, .tile-speaker) { padding: 0; margin: 0; flex-shrink: 0; }
-html:root .catalog-detail-audio-group > :is(button, a, .tile-speaker) { width: 26px; min-width: 26px; height: 26px; }
+html:root .catalog-detail-audio-group > :is(button, a, .tile-speaker, .sound-chart-link) { width: 26px; min-width: 26px; height: 26px; padding: 0; margin: 0; flex-shrink: 0; }
+/* The wave + chevron occupy 8px more than the speaker. Equal extra target width keeps
+   both outer ink clearances equal, for real links and card-internal role="link" spans. */
+html:root .catalog-detail-audio-group > .sound-chart-link { width: 34px; min-width: 34px; }
+html:root .catalog-detail-audio-group > .sound-chart-link svg { width: 16px; height: 16px; }
+html:root .catalog-detail-audio-group > .sound-chart-link svg.sound-chart-link-arrow { width: 11px; height: 11px; }
 html:root .catalog-detail-audio-group > :is(button, .tile-speaker) > svg.lucide-volume-2 { width: 17px; height: 17px; }
 .catalog-detail-info > h2 { text-wrap: pretty; }
 
