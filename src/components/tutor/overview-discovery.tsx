@@ -70,7 +70,7 @@ export function DiscoveryRowToggle({ open, onToggle, controls, icon, label, coun
  * the row opens, sharing the name toggle's state and controlled body. It only expands the row —
  * opening a record stays on the row's Details button.
  */
-export const DiscoveryRowChevron = ({ open, onToggle, controls }: { open: boolean; onToggle: () => void; controls: string }) => <Button variant="ghost" size="icon" className="discovery-row-chevron" aria-expanded={open} aria-controls={controls} aria-label={open ? 'Hide this row' : 'Show this row'} title={open ? 'Hide' : 'Show'} onClick={onToggle}><ChevronDown aria-hidden="true"/></Button>;
+export const DiscoveryRowChevron = ({ open, onToggle, controls }: { open: boolean; onToggle: () => void; controls: string }) => <Button variant="link" size="icon" className="discovery-row-chevron" aria-expanded={open} aria-controls={controls} aria-label={open ? 'Hide this row' : 'Show this row'} title={open ? 'Hide' : 'Show'} onClick={onToggle}><ChevronDown aria-hidden="true"/></Button>;
 
 /** Shared random-pick action for every Start card. Callers own the pick and loading
  * state; this independent control neither expands the row nor opens a record. */
