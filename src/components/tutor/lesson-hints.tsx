@@ -588,11 +588,12 @@ function HintCard({ glyph, word, radicals, currentReading, currentMeaning, onClo
       }) : pronunciationCards.map(card => card.node)}
     </div>
     </div>
-    <HintRecordActions hanzi={actionHanzi} destination={actionGlyph?.search}
+    {/* Stroke hints keep their exact-card chevron but no action footer, like graphical hints. */}
+    {hint?.kind !== 'Strokes' && <HintRecordActions hanzi={actionHanzi} destination={actionGlyph?.search}
       pinyin={actionGlyph?.pinyin} meaning={actionGlyph?.meaning}
       decomposition={actionDecompositionAvailable} etymology={actionEtymology === undefined || etymologyHasContent(actionEtymology)}
       onNavigate={() => { if (!currentGlyph) rememberReturn(); onClose(); }}
       onCurrentAction={currentGlyph ? switchCurrent : undefined}
-      internetSearch={!hasCurrent && preferences.cardExamplesLinks === true ? externalExampleSources(actionHanzi)[0] : undefined}/>
+      internetSearch={!hasCurrent && preferences.cardExamplesLinks === true ? externalExampleSources(actionHanzi)[0] : undefined}/>}
   </div>;
 }
