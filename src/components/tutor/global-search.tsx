@@ -9,7 +9,7 @@ import { searchAll, type GlobalPinyinMode, type SearchHit } from '@/lib/site-sea
 import { vocabularyKind, type Word } from '@/lib/mandarin';
 import { loadIdioms } from '@/lib/idioms';
 import { sectionIcons } from '@/lib/section-icons';
-import { ExampleTabBar } from './example-tabs';
+import { ExampleTabBar, SecondaryEntriesToggle } from './example-tabs';
 import { SECONDARY_RESULTS_KEY } from '@/lib/secondary-reading-results';
 import { SearchHitContent } from './search-hit-content';
 import { IncrementalList } from './incremental-list';
@@ -177,7 +177,7 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
     if (hideSecondary) byTab.character = byTab.character.filter(hit => hit.kind === 'Word' || !hit.matchedReading);
     return { ...byTab, secondaryCount };
   }, [allHits, applied, hideSecondary]);
-  const secondaryToggle = groups.secondaryCount > 0 ? <Button type="button" variant="ghost" size="sm" className={`stroke-pill sound-secondary-toggle${hideSecondary ? '' : ' is-on'}`} aria-pressed={!hideSecondary} onClick={() => setHideSecondary(!hideSecondary)} title={hideSecondary ? 'Secondary readings are hidden. Click to also list characters that match this search only through a secondary reading.' : 'Click to hide rows for characters that match this search through a secondary reading.'}>Secondary entries</Button> : null;
+  const secondaryToggle = groups.secondaryCount > 0 ? <SecondaryEntriesToggle checked={!hideSecondary} onCheckedChange={checked => setHideSecondary(!checked)} title={hideSecondary ? 'Secondary readings are hidden. Click to also list characters that match this search only through a secondary reading.' : 'Click to hide rows for characters that match this search through a secondary reading.'}/> : null;
   const pronunciationSearch = useMemo(() => hanziPronunciationSearch(applied.query, applied.py !== 'any', searchItems), [applied, searchItems, catalogVersion]);
   const active = tab && groups[tab].length ? tab : pronunciationSearch && groups.character.some(hit => hit.kind !== 'Word' && hit.hanzi === pronunciationSearch.written) ? 'character' : SEARCH_TABS.find(item => groups[item.id].length)?.id;
   const tabHits = active ? groups[active] : [];

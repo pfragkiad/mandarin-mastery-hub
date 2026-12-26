@@ -17,6 +17,12 @@ export const useExampleTab = () => useContext(Context)?.active;
 
 const formatTabLabel = (label: string, count?: number) => typeof count === 'number' ? `${label} (${count})` : label;
 
+/** One controlled Secondary entries pill for every In a… tab bar. Callers retain
+ * their exact matching and remembered choice; presentation and activation stay shared. */
+export function SecondaryEntriesToggle({ checked, onCheckedChange, title }: { checked: boolean; onCheckedChange: (checked: boolean) => void; title: string }) {
+  return <Button type="button" variant="ghost" size="sm" className={`stroke-pill sound-secondary-toggle${checked ? ' is-on' : ''}`} aria-pressed={checked} onClick={() => onCheckedChange(!checked)} title={title}>Secondary entries</Button>;
+}
+
 /** Shared horizontal viewport for Search and every detail tab row. Arrows only scroll;
  * the original tab controls retain selection, disabled states and keyboard behaviour. */
 export function ScrollableTabStrip({ children }: { children: ReactNode }) {
