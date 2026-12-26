@@ -1,4 +1,6 @@
 # Current request
+- [x] Make Grid rail icon buttons equal 32×32 squares, including unavailable sections.
+- [x] Match Minimal card top bookmark clearance and bottom Trace/Recall/Open clearance; measured equal 14px at wide/narrow widths.
 - [x] Space named Hanzi references from parenthesized pinyin/audio in shared meanings; verified the pictured 是的 popup wide and narrow.
 - [x] Keep meanings audio circles fully visible; measured complete circle clearance within the expanded accordion and checked the narrow form.
 - [x] Remove the independent facts/rank relocation; verified 462 actual resizes, narrow/wide viewports, Vocabulary and optimized CSS with Facts disclosure intact.

@@ -2425,6 +2425,7 @@ html:root .library-minimal .word-card.has-side-rail:not(.record-row-card) > .car
 /* Without the metadata header, match the body's shared Hanzi top inset. */
 html:root .library-minimal .word-card.has-side-rail:not(.record-row-card) > .card-side-rail { padding-top: var(--grid-card-inner-gap); }
 html:root .library-minimal .word-card.has-side-rail:not(.record-row-card) > .word-card-bottom { grid-row: 2; }
+html:root .library-minimal .word-card:not(.record-row-card) > .word-card-bottom { padding-bottom: var(--grid-card-inner-gap); }
 /* Minimal removes usage, Decomposition and Etymology on Grid and List rows,
    including unavailable slots. Narrow menus retain all options. Only Find similar survives among the
    section actions; Trace/Recall, bookmark and the primary Open action stay untouched. */
@@ -5786,7 +5787,7 @@ html:root .word-card[data-card-foot-step] .word-card-bottom [data-ui-button] { f
 html:root .card-side-rail { padding-right: 14px; gap: 10px; }
 html:root .card-side-rail .catalog-card-indicators { gap: 8px; }
 html:root .card-side-rail .catalog-card-indicators > span { width: 28px; height: 20px; }
-html:root .card-side-rail .card-source-action { width: 32px; height: 28px; padding: 0; border: 1px solid var(--border); color: var(--muted-foreground); flex-shrink: 0; }
+html:root .card-side-rail .card-source-action { width: 32px; height: 32px; aspect-ratio: 1; padding: 0; border: 1px solid var(--border); color: var(--muted-foreground); flex-shrink: 0; }
 html:root .card-side-rail .card-source-action .catalog-source-icon { position: static; width: 17px; height: 17px; color: inherit; }
 html:root .card-side-rail .card-source-action:hover,
 html:root .card-side-rail .card-source-action:focus-visible { color: var(--foreground); background: var(--accent); }
@@ -8132,7 +8133,7 @@ html:root .search-hit .hit-meaning .meaning-reading .tile-speaker { width: 26px;
 html:root .card-side-rail .card-source-unavailable { opacity: .6; }
 /* The rail's generic indicator-span rule would size this slot to the bare icon; keep it the
    same box as the enabled section buttons beside it. */
-html:root .card-side-rail .catalog-card-indicators > span.card-source-unavailable { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; width: 32px; height: 28px; }
+html:root .card-side-rail .catalog-card-indicators > span.card-source-unavailable { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; width: 32px; height: 32px; aspect-ratio: 1; }
 
 /* The grid, not the row, carries the named container: an element can never be its own query
    container, so a rule that changes the row's own tracks has to measure the grid instead. */
