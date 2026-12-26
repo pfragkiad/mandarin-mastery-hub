@@ -24,6 +24,8 @@ import { soundChartGroups, type SoundGrouping } from '@/lib/pinyin-chart-groups'
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible';
 import type { ReactNode } from 'react';
 
+const NEUTRAL_RECORDING_WARNING = 'The neutral tone has no fixed pitch. In words, it is higher or lower depending on the preceding tone, so it may sound different from this recording. See the neutral-tone examples in Tone changes.';
+
 /** Main sound drawer: starts open, keeps its own fold state, and reopens when
  * navigation selects one of its sounds. Folding never changes the sound sequence. */
 function SoundChartSection({ label, summary, selected, children }: { label: string; summary: string; selected: boolean; children: ReactNode }) {
@@ -276,6 +278,9 @@ export function PinyinChart({ data, player, filters, selected, tone: requestedTo
             // A grid card starts a fresh Back trail, like Previous/Next in the details window.
             onClick={() => { setRecent(null); player.stop(); soundTrail.clear(); onSelect(s.base === selected ? undefined : s.base); }}>
             <span className="pinyin-tile-base" lang="zh-Latn-pinyin">{s.base}</span>
+            {/* Same exact-recording eligibility as the detail warning; a corner mark
+                keeps the five fixed tone slots and tile selection untouched. */}
+            {neutralRecording(data, s.base) && <span className="pinyin-tile-neutral-warning" role="img" aria-label="Neutral recording: pitch varies with the preceding tone" title={NEUTRAL_RECORDING_WARNING}><TriangleAlert size={12} aria-hidden="true"/></span>}
             <TileTones data={data} syllable={s} />
           </button>;
         })}</div>
@@ -386,7 +391,7 @@ export function PinyinPlayerPanel({ data, player, syllable, tone, slow, onSlow, 
     })}</div>
     {availableNeutral && <p className="pinyin-note pinyin-neutral-warning" role="note" aria-label="Neutral tone in speech">
       <TriangleAlert size={18} aria-hidden="true"/>
-      <span>The neutral tone has no fixed pitch. In words, it is higher or lower depending on the preceding tone, so it may sound different from this recording. See the neutral-tone examples in Tone changes.</span>
+      <span>{NEUTRAL_RECORDING_WARNING}</span>
     </p>}
     <SoundPlaybackRow slow={slow} onSlow={onSlow} showSpeed={false}>
       {/* One button whose two labels share a grid cell: the hidden one still

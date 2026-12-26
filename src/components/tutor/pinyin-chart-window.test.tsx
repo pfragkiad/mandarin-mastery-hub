@@ -68,6 +68,20 @@ function Harness({ selected = 'ba', tone = 1, onTone = () => {} }: { selected?: 
 afterEach(() => { cleanup(); vi.clearAllMocks(); localStorage.clear(); soundTrail.clear(); });
 
 describe('Sound chart selected-syllable window', () => {
+  it('marks only tiles with an exact neutral recording, not merely an attested neutral tone', () => {
+    const withNeutral: PinyinData = { ...data, neutral: { ba5: {
+      url: 'https://cdn/ba5.mp3', ms: 400, word: '吧', reading: 'ba', entryId: null,
+      hskIndex: null, source: 'test recording', license: 'test', recordingKind: 'word',
+    } } };
+    const player = { playing: null, sequencing: false, error: '', play: vi.fn(async () => {}), sequence: vi.fn(async () => {}), stop: vi.fn(), clearError: vi.fn() };
+    render(<PinyinChart data={withNeutral} player={player} filters={{ q: '', initial: '', final: '' }} tone={null} slow={false} onSlow={() => {}} onSelect={() => {}} onTone={() => {}} onFilters={() => {}}/>);
+    const warning = screen.getByRole('img', { name: 'Neutral recording: pitch varies with the preceding tone' });
+    expect(warning.closest('button')).toHaveAttribute('data-base', 'ba');
+    expect(warning).toHaveAttribute('title', expect.stringContaining('preceding tone'));
+    expect(document.querySelector('.pinyin-tile[data-base="pa"] .pinyin-tile-neutral-warning')).toBeNull();
+    expect(document.querySelectorAll('.pinyin-tile[data-base="ba"] .pinyin-tile-badge')).toHaveLength(5);
+  });
+
   it('reserves all five tone positions whether or not a syllable has neutral tone', () => {
     render(<Harness />);
     const slots = (base: string) => [...document.querySelectorAll(`.pinyin-tile[data-base="${base}"] .pinyin-tile-badge`)]
