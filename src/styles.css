@@ -1488,7 +1488,11 @@ html .global-search.global-search-expanded { --detail-sheet-default-width: 1040p
 .tile-speaker:focus-visible { outline: 2px solid var(--primary); outline-offset: 1px; }
 /* Source readings remain an inline part of the translation, at its text size. */
 html .meaning-reading.pinyin { display: inline; font-size: inherit; font-style: normal; white-space: nowrap; }
-.meaning-reading .tile-speaker { vertical-align: middle; }
+/* Inline meaning rows must reserve the full circle height inside clipped accordions. */
+.meaning-reading .tile-speaker { vertical-align: middle; margin-block: 0; }
+html .meaning-reading.meaning-reading-inline { display: inline-flex; align-items: center; column-gap: var(--pronunciation-gap); vertical-align: baseline; }
+.meaning-reading-parenthesized { margin-inline-start: var(--pronunciation-group-gap); }
+.meaning-reading .meaning-reading-control { display: inline-flex; align-items: center; }
 .tile-tooltip { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; max-width: 290px; padding: 10px 12px; border: 1px solid var(--border); border-radius: var(--form-radius); background: var(--card); box-shadow: var(--shadow-popover); color: var(--foreground); text-align: left; }
 .tile-tooltip-head { display: flex; align-items: baseline; gap: 9px; }
 .tile-tooltip-head strong { font-family: var(--font-hanzi); font-size: 21px; font-weight: 400; line-height: 1.2; }
@@ -7909,7 +7913,7 @@ html:root .translation-qualifier.translation-qualifier .tile-speaker > svg.lucid
 .dictionary-example-list { display: grid; gap: 10px; min-width: 0; margin-top: 8px; }
 /* Each recorded Hanzi/reading/translation unit uses the shared small-card border. */
 .dictionary-example { display: grid; gap: 2px; min-width: 0; padding: 6px 10px; border: 1px solid var(--border); border-radius: var(--control-radius); background: var(--card); }
-.dictionary-example-heading { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; min-width: 0; }
+.dictionary-example-heading { display: flex; flex-wrap: wrap; align-items: center; gap: var(--pronunciation-group-gap); min-width: 0; }
 .dictionary-example-hanzi { font-family: var(--font-hanzi); font-size: 1.5em; font-style: normal; line-height: 1.4; }
 html:root .meaning-reading.example-pinyin-row { display: inline-flex; align-items: center; column-gap: var(--pronunciation-group-gap); min-width: 0; font-style: normal; }
 .dictionary-example-heading .meaning-reading-control { display: inline-flex; align-items: center; }

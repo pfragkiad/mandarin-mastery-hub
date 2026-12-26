@@ -83,7 +83,7 @@ export function stackedDictionaryExamples(text: string): { lead: string; example
 /** Shared structured example presentation; the source reading owns its independent audio. */
 function DictionaryExamples({ value }: { value: NonNullable<ReturnType<typeof stackedDictionaryExamples>> }) {
   return <span className="dictionary-example-sense"><span className="dictionary-example-lead"><MeaningText text={value.tail.trim() === ')' ? value.lead.replace(/^[（(]/u, '') : value.lead} notes/></span><span className="dictionary-example-list">{value.examples.map(example => <span className="dictionary-example" key={`${example.hanzi}-${example.reading}`}>
-    <span className="dictionary-example-heading"><span lang="zh-CN" className="dictionary-example-hanzi">{example.hanzi}</span><MeaningReading reading={example.reading} glyph={example.spoken} stacked bare/></span>
+    <span className="dictionary-example-heading"><span lang="zh-CN" className="dictionary-example-hanzi">{example.hanzi}</span><MeaningReading reading={example.reading} glyph={example.spoken} stacked/></span>
     <span lang="en" className="dictionary-example-translation">{example.translation}</span>
   </span>)}</span></span>;
 }
@@ -196,7 +196,7 @@ export function MeaningText({ text, hideHanzi = false, sentence = false, qualifi
     const proseNotes = notes || stackExamples;
     const note = proseNotes && !sentence && segment.parenthesized && qualifier === null && /^[（(].*[）)]$/su.test(part.trim()) ? part.trim().slice(1, -1) : null;
     const pieces: ReactNode[] = meaningReadings(note ?? label, parts.slice(0, index).map(part => part.text).join('')).map((piece, i) => piece.reading
-      ? <MeaningReading key={i} reading={piece.reading} glyph={piece.glyph ?? ''} bare={proseNotes || qualifier !== null}/>
+      ? <MeaningReading key={i} reading={piece.reading} glyph={piece.glyph ?? ''} bare={qualifier !== null || (proseNotes && !piece.glyph)}/>
       : piece.text);
     // A qualifier pill is already unbreakable: the tail joins it from outside the pill.
     const content = final && qualifier === null ? withTail(pieces, tail) : pieces;

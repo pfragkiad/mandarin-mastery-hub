@@ -21,10 +21,12 @@ export function MeaningReading({ reading, glyph, bare = false, stacked = false }
     available={available} hasRecording={hasRecording} label={`Listen to ${glyph ? `${glyph} ${reading}` : reading}`}
     unavailableLabel={`No audio available for ${reading}`} title={hasRecording ? 'Listen · Recording' : 'Mandarin speech · no recording'}
     onActivate={() => { void playPronunciation(request, preferences.slow).then(result => setError(audioMessage(result))); }}/>;
-  return <span className={`meaning-reading pinyin${stacked ? ' example-pinyin-row' : ''}`}>
+  // Keep the exact reading and its independent speaker inside one parenthesis pair.
+  // Inline references reserve a gap from the preceding Hanzi even when the source has none.
+  return <span className={`meaning-reading pinyin${stacked ? ' example-pinyin-row' : ' meaning-reading-inline'}${!bare && !stacked ? ' meaning-reading-parenthesized' : ''}`}>
     {stacked
       ? <><span>{!bare && '('}{reading}</span><span className="meaning-reading-control">{control}{!bare && ')'}</span></>
-      : <>{!bare && ' ('}{reading}{control}{!bare && ')'}</>}
+      : <><span>{!bare && '('}{reading}</span><span className="meaning-reading-control">{control}{!bare && ')'}</span></>}
     {error && <span role="status" className="example-audio-error">{error}</span>}
   </span>;
 }

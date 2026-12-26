@@ -1,4 +1,6 @@
 # Current request
+- [x] Space named Hanzi references from parenthesized pinyin/audio in shared meanings; verified the pictured 是的 popup wide and narrow.
+- [x] Keep meanings audio circles fully visible; measured complete circle clearance within the expanded accordion and checked the narrow form.
 - [x] Remove the independent facts/rank relocation; verified 462 actual resizes, narrow/wide viewports, Vocabulary and optimized CSS with Facts disclosure intact.
 - [x] Keep detail-heading identity pills clear of translations; shared heading regression tests and narrow/wide browser checks pass.
 - [x] Move identity pills directly from the pinyin line to below the translation; checked 922 actual pointer resizes pixel by pixel in both directions and optimized-CSS transitions.
