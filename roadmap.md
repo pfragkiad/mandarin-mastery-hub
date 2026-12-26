@@ -113,3 +113,6 @@
 
 ## Decomposition text visibility
 - [x] Rename the switch to “Hide translation and pinyin”; verified grid-style text/audio blur, unchanged tree dimensions and restoration in the app; 33 focused tests pass.
+
+## Detail card container gaps
+- [x] Make the detail card's right gap equal to its left gap and the bottom gap the same; verified wide, narrow and back to wide.

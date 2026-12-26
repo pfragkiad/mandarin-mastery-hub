@@ -2367,7 +2367,7 @@ html:root .detail-sheet-resize:hover::before, html:root .detail-sheet-resize:foc
 html:root .detail-sheet-resize:focus-visible::before { outline: 2px solid var(--primary); outline-offset: 3px; }
 /* Match the body's content edge, including its reserved native scrollbar gutter,
    so Close sits directly above the heading bookmark without a guessed offset. */
-.detail-sheet-bar { position: relative; display: flex; align-items: center; justify-content: space-between; padding: 8px 24px; overflow: hidden; scrollbar-gutter: stable; flex-shrink: 0; border-bottom: 1px solid var(--border); border-top-left-radius: inherit; border-top-right-radius: inherit; }
+.detail-sheet-bar { position: relative; display: flex; align-items: center; justify-content: space-between; padding: 8px calc(24px - var(--scrollbar-gutter, 0px)) 8px 24px; overflow: hidden; scrollbar-gutter: stable; flex-shrink: 0; border-bottom: 1px solid var(--border); border-top-left-radius: inherit; border-top-right-radius: inherit; }
 .detail-sheet-bar { display: grid; grid-template-columns: 1fr auto 1fr; }
 .detail-sheet-start { display: flex; justify-content: flex-start; align-items: center; min-width: 0; }
 .detail-sheet-back-group { display: inline-flex; align-items: center; min-width: 0; max-width: 100%; }
@@ -2429,7 +2429,7 @@ html:root .library-minimal .card-rail-usage { display: none; }
    breakpoint, a transient scrollbar otherwise narrows the grid, making it taller and
    restoring the scrollbar every frame (two columns ↔ three columns). This one body is
    shared by every record and sound detail card; variants must never reset the gutter. */
-.detail-sheet-body { min-height: 0; overflow-y: auto; scrollbar-gutter: stable; padding: 20px 24px 24px; overscroll-behavior: auto; border-bottom-left-radius: inherit; border-bottom-right-radius: inherit; }
+.detail-sheet-body { min-height: 0; overflow-y: auto; scrollbar-gutter: stable; padding: 20px calc(24px - var(--scrollbar-gutter, 0px)) 24px 24px; overscroll-behavior: auto; border-bottom-left-radius: inherit; border-bottom-right-radius: inherit; }
 .detail-sheet .catalog-detail { border: 0; padding: 0; position: static; }
 /* Bottom Close: mirrors the top-bar X so a long card never needs a scroll back up. */
 /* Deliberately not gated by (pointer: coarse): pinch/trackpad zoom happens on
@@ -2518,12 +2518,12 @@ html:root .library-minimal .card-rail-usage { display: none; }
 @media(max-width:580px) {
   .library-page .catalog-entry-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
   .detail-sheet { top: 16px; width: calc(100% - 24px); max-height: calc(100dvh - 32px); }
-  .detail-sheet-body { padding: 16px 16px 20px; }
+  .detail-sheet-body { padding: 16px calc(16px - var(--scrollbar-gutter, 0px)) 16px 16px; }
   :is(.detail-sheet, .global-search, .readings-popover) :is(.detail-sheet-resize, .detail-sheet-resize-corner) { display: none; }
   /* The sheet is full width here, so the header row is the tight one: the neighbour pill
      shrinks (smaller arrows, tighter position text) and the row stops centring it, so the
      back label, the pill and the close control each get the width they need in turn. */
-  .detail-sheet-bar { padding: 6px 16px; grid-template-columns: minmax(0,auto) auto minmax(0,1fr); }
+  .detail-sheet-bar { padding: 6px calc(16px - var(--scrollbar-gutter, 0px)) 6px 16px; grid-template-columns: minmax(0,auto) auto minmax(0,1fr); }
   .detail-sheet-back { font-size: 13px; gap: 4px; padding-inline: 6px; }
   .detail-sheet-nav { gap: 0; padding: 0 1px; }
   .detail-sheet-nav button { width: 28px; height: 28px; }

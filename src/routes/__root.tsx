@@ -11,6 +11,7 @@ import {
 import { useEffect, type ReactNode } from "react";
 import { watchClipPaths } from "@/lib/svg-clip-paths";
 import { recordVisit } from "@/lib/detail-trail";
+import { publishScrollbarGutter } from "@/lib/scrollbar-gutter";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
@@ -140,6 +141,9 @@ function RootShell({ children }: { children: ReactNode }) {
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
   useEffect(() => watchClipPaths(), []);
+  // Publish the scrollbar's layout width once so scroll panels can keep their
+  // inline-end padding equal to their inline-start padding (scrollbar-gutter.ts).
+  useEffect(() => { publishScrollbarGutter(); }, []);
   // Remember which page each history entry shows, so a details window's Close can
   // return to the page it was opened from (detail-trail.ts visits).
   const router = useRouter();
