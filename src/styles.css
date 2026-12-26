@@ -2422,6 +2422,8 @@ html:root .library-minimal .word-card > .word-card-top { display: none; }
 html:root .library-minimal .word-card.has-side-rail:not(.record-row-card) { grid-template-rows: 1fr auto; }
 html:root .library-minimal .word-card.has-side-rail:not(.record-row-card) > .word-open { grid-row: 1; }
 html:root .library-minimal .word-card.has-side-rail:not(.record-row-card) > .card-side-rail { grid-row: 1; }
+/* Without the metadata header, match the body's shared Hanzi top inset. */
+html:root .library-minimal .word-card.has-side-rail:not(.record-row-card) > .card-side-rail { padding-top: var(--grid-card-inner-gap); }
 html:root .library-minimal .word-card.has-side-rail:not(.record-row-card) > .word-card-bottom { grid-row: 2; }
 /* Minimal removes usage, Decomposition and Etymology on Grid and List rows,
    including unavailable slots. Narrow menus retain all options. Only Find similar survives among the
