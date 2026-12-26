@@ -132,7 +132,7 @@ describe('Radical grid card badges', () => {
     expect(more?.textContent).not.toContain('particle');
   });
 
-  // Grid drops the usage shortcut; List keeps the same exact-record action.
+  // Both Grid and List drop the In a word / In a character usage shortcuts on glyph cards.
   it('replaces In a word with Find similar on a character Grid card', async () => {
     const entry = libraryEntries('Characters').find(item => item.hanzi === '一');
     if (!entry) throw new Error('Missing character 一');
@@ -163,13 +163,22 @@ describe('Radical grid card badges', () => {
     expect(await screen.findByRole('button', { name: 'Find similar: choose a form of 刀' })).toBeTruthy();
   });
 
-  it('keeps In a word and adds Find similar in List view', async () => {
+  it('omits In a word and shows Find similar in character List view', async () => {
     const entry = libraryEntries('Characters').find(item => item.hanzi === '一');
     if (!entry) throw new Error('Missing character 一');
     await shown(entry, 'Characters', true);
     fireEvent.click(screen.getByRole('button', { name: 'More actions for 一' }));
-    await waitFor(() => expect(screen.getByRole('link', { name: 'Open words for 一' })).toBeTruthy());
-    expect(screen.getByRole('link', { name: 'Find similar to 一' }).getAttribute('href')).toBe('/finder?similar=%E4%B8%80');
+    await waitFor(() => expect(screen.getByRole('link', { name: 'Find similar to 一' }).getAttribute('href')).toBe('/finder?similar=%E4%B8%80'));
+    expect(screen.queryByRole('link', { name: 'Open words for 一' })).toBeNull();
+  });
+
+  it('omits In a character and shows Find similar in component List view', async () => {
+    const entry = libraryEntries('Components').find(item => item.hanzi === '刀');
+    if (!entry) throw new Error('Missing component 刀');
+    await shown(entry, 'Components', true);
+    fireEvent.click(screen.getByRole('button', { name: 'More actions for 刀' }));
+    expect(await screen.findByRole('button', { name: 'Find similar: choose a form of 刀' })).toBeTruthy();
+    expect(screen.queryByRole('link', { name: 'Open parent characters for 刀' })).toBeNull();
   });
 
   // Rail order (owner choice): usage first, then the breakdown, then etymology — the same
