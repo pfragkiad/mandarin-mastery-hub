@@ -3660,8 +3660,6 @@ html:root .practice-intro .practice-meaning:has(> .practice-hanzi) > .practice-h
 .pinyin-tile:hover, .pinyin-tile:focus-visible, .pinyin-tile.is-recent { border-color: var(--primary); color: var(--primary); transform: translateY(-1px); outline: none; }
 .pinyin-tile.is-selected { border-color: var(--primary); box-shadow: inset 0 0 0 1px var(--primary); color: var(--primary); }
 .pinyin-tile-base { line-height: 1.1; }
-/* Context warning sits outside the fixed five-tone row and never intercepts selection. */
-.pinyin-tile-neutral-warning { position: absolute; top: 3px; right: 3px; display: flex; color: var(--muted-foreground); }
 /* Five equal, fixed columns keep every tone on the same horizontal axis; unavailable
    tones are bare crosses rendered by TileTones, not removed from the layout. */
 .pinyin-tile-tones { display: grid; grid-template-columns: repeat(5, 10px); }
@@ -3703,6 +3701,7 @@ html:root .practice-intro .practice-meaning:has(> .practice-hanzi) > .practice-h
 .pinyin-tone-spacer { display: contents; visibility: hidden; }
 .pinyin-tone-button { position: relative; display: flex; flex-direction: column; align-items: center; border: 1px solid var(--border); border-radius: var(--control-radius); background: transparent; color: var(--foreground); cursor: pointer; transition: border-color .15s, color .15s; }
 .pinyin-tone-button small { color: var(--muted-foreground); }
+.pinyin-tone-neutral-warning { position: absolute; top: 6px; right: 6px; display: flex; color: var(--muted-foreground); }
 .pinyin-tone-button:hover:not(:disabled), .pinyin-tone-button:focus-visible { border-color: var(--primary); color: var(--primary); outline: none; }
 .pinyin-tone-button.is-current { border-color: var(--primary); color: var(--primary); background: var(--secondary); }
 /* Recorded tone cards use their tone colour for the contour and spelling; hover and

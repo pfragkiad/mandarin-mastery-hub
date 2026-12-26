@@ -67,11 +67,16 @@ describe('Sound card sound-alike pills', () => {
     const note = screen.getByRole('note', { name: 'Neutral tone in speech' });
     expect(note).toHaveTextContent('depending on the preceding tone');
     expect(note.querySelector('svg')).not.toBeNull();
+    const neutralTile = screen.getByRole('button', { name: 'Neutral tone: ba' });
+    expect(neutralTile.querySelector('.pinyin-tone-neutral-warning')).not.toBeNull();
+    expect(neutralTile.querySelector('.pinyin-tone-neutral-warning')).toHaveAttribute('title', expect.stringContaining('preceding tone'));
+    expect(screen.getByRole('button', { name: '1st tone: bā' }).querySelector('.pinyin-tone-neutral-warning')).toBeNull();
   });
 
   it('does not warn when there is no neutral recording', () => {
     render(<Harness tone={1} onSelect={vi.fn()} />);
     expect(screen.queryByRole('note', { name: 'Neutral tone in speech' })).toBeNull();
+    expect(document.querySelector('.pinyin-tone-neutral-warning')).toBeNull();
   });
 
   it('gives every case a speaker that plays its own recording without navigating', () => {

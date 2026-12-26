@@ -139,3 +139,7 @@
 ## Sound chart immediate filtering
 - [x] Apply Sound chart search and dropdown filters immediately, keeping URL/history and exact-tone selection.
 - [x] Embed recent searches in the Sound chart search bar; verified wide and narrow screens, with 38 focused tests passing.
+
+## Neutral warning placement
+- [x] Show triangle on the Neutral tone tile inside the sound detail card, including while another tone is selected.
+- [x] Remove triangles from the small grid tiles; verified detail warning with tone 2/neutral selected and at narrow width.

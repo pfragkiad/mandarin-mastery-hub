@@ -278,9 +278,6 @@ export function PinyinChart({ data, player, filters, selected, tone: requestedTo
             // A grid card starts a fresh Back trail, like Previous/Next in the details window.
             onClick={() => { setRecent(null); player.stop(); soundTrail.clear(); onSelect(s.base === selected ? undefined : s.base); }}>
             <span className="pinyin-tile-base" lang="zh-Latn-pinyin">{s.base}</span>
-            {/* Same exact-recording eligibility as the detail warning; a corner mark
-                keeps the five fixed tone slots and tile selection untouched. */}
-            {neutralRecording(data, s.base) && <span className="pinyin-tile-neutral-warning" role="img" aria-label="Neutral recording: pitch varies with the preceding tone" title={NEUTRAL_RECORDING_WARNING}><TriangleAlert size={12} aria-hidden="true"/></span>}
             <TileTones data={data} syllable={s} />
           </button>;
         })}</div>
@@ -385,6 +382,8 @@ export function PinyinPlayerPanel({ data, player, syllable, tone, slow, onSlow, 
         {/* Audio-off corner stamp marks a missing recording, not a mute toggle.
             The parent retains the no-recording hint and accessible name; this decorative
             pill never intercepts selection or changes the fixed tone-slot dimensions. */}
+        {/* Recorded neutral pitch is contextual even when another tone is selected. */}
+        {t === 5 && availableNeutral && <span className="pinyin-tone-neutral-warning" role="img" aria-label="Neutral recording: pitch varies with the preceding tone" title={NEUTRAL_RECORDING_WARNING}><TriangleAlert size={18} aria-hidden="true"/></span>}
         {!playable && <span className="pinyin-tone-norec" aria-hidden="true"><VolumeX /></span>}
         <ToneContour tone={t} /><span lang="zh-Latn-pinyin">{toneMark(syllable.base, t)}</span><small>{t === 5 ? 'Neutral' : `Tone ${t}`}</small>
       </button>;
