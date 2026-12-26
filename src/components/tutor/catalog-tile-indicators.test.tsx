@@ -142,6 +142,18 @@ describe('Radical grid card badges', () => {
     expect(screen.queryByRole('link', { name: 'Open phrases for 一' })).toBeNull();
   });
 
+  it('keeps Trace, Recall, bookmark and Find similar visible in Minimal', async () => {
+    localStorage.setItem('tutor-preferences', JSON.stringify({ gridMinimal: true }));
+    const entry = libraryEntries('Characters').find(item => item.hanzi === '一');
+    if (!entry) throw new Error('Missing character 一');
+    await shown(entry, 'Characters');
+    expect(screen.getByRole('link', { name: 'Trace 一' })).toBeVisible();
+    expect(screen.getByRole('link', { name: 'Recall 一' })).toBeVisible();
+    expect(screen.getByRole('button', { name: 'Bookmark 一' })).toBeVisible();
+    expect(screen.getByRole('link', { name: 'Find similar to 一' })).toBeVisible();
+    expect(screen.queryByRole('link', { name: 'Open words for 一' })).toBeNull();
+  });
+
   it('removes In a character from a component Grid card', async () => {
     const entry = libraryEntries('Components').find(item => item.hanzi === '刀');
     if (!entry) throw new Error('Missing component 刀');
