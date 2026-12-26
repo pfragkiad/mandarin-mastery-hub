@@ -710,8 +710,8 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
     return record ? [{ recordId: record.id, glyph: record.hanzi }] : [];
   }) : [];
   const sourceDestination = { to: '/characters' as const, id: entry.id, tab: kind, ...(entry.radicalVariant ? { variant: entry.radicalVariant } : {}) };
-  // List retains the type-specific usage shortcuts. Grid replaces them with Find similar,
-  // placed after Etymology in the same single right-hand column (owner 2026-12-26).
+  // List retains the type-specific usage shortcuts; both Grid and List include Find similar
+  // directly after Etymology (Grid uses a single right-hand column without usage shortcuts).
   const usageIndicators = kind !== 'Strokes' ? [
     kind === 'Characters' ? <CharacterWordIndicator key="words" hanzi={entry.hanzi} destination={{ ...sourceDestination, examples: 'word' }}/> : null,
     kind === 'Components' ? (hasExample
@@ -721,10 +721,11 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
   const sectionIndicators = kind !== 'Strokes' ? [
     hasBreakdown ? <CardSourceAction key="decomposition" destination={{ ...sourceDestination, card: 'decomposition' }} label={`Open decomposition for ${entry.hanzi}`}><GitBranch className="catalog-source-icon" aria-hidden="true"/></CardSourceAction> : <CardSourceUnavailable key="decomposition" label={`No decomposition recorded for ${entry.hanzi}`} text="Decomposition"><GitBranch className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable>,
     <EtymologyIndicator key="etymology" recordId={entry.id} hanzi={entry.hanzi} relatedRecords={relatedEtymologyRecords} familyId={entry.kangxiIndex} formKey={entry.radicalVariant} destination={{ ...sourceDestination, card: 'etymology' }} unavailableLabel={`No etymology recorded for ${entry.hanzi}`}/>,
+    <GridFindSimilarAction key="similar" section="similar" hanzi={entry.hanzi} forms={displayedForms}/>,
   ] : [];
   // Arrays, not nested fragments: CardSideRail flattens these controls and needs unique keys.
   const railIndicators = [...usageIndicators, ...sectionIndicators];
-  const gridRailIndicators = [...sectionIndicators, <GridFindSimilarAction key="similar" section="similar" hanzi={entry.hanzi} forms={displayedForms}/>];
+  const gridRailIndicators = sectionIndicators;
   const cardHeader = header !== undefined ? header : kind !== 'Strokes' && <div className="word-card-top"><span className="word-level-wrap" ref={rowRef}>{rowList ? usageOrder.loaded && <CardTopMeta lead>{singleRank}</CardTopMeta> : metadata !== null && <CardTopMeta lead>{metadata}</CardTopMeta>}{entry.kangxiIndex !== undefined && <RadicalPill number={entry.kangxiIndex} title="Official Kangxi radical index"/>}{componentRadical.length === 1 && componentRadical[0] && <RadicalPill number={componentRadical[0].number} title="Sourced Kangxi radical identity"/>}{!substitute && info.label === 'Component variant' && <HintPill className="word-hsk-id" title="Component variant form">Variant</HintPill>}{entry.script === 'Traditional' && <HintPill className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</HintPill>}{matchedMeaning && <span className="word-hsk-id phrase-style-pill secondary-meaning-pill">Secondary meaning</span>}{matched && <HintPill className="word-hsk-id phrase-style-pill sound-secondary-pill" title={`${matched} is a secondary reading of ${entry.hanzi}; its primary reading is ${primaryReading(entry.hanzi)}.`}>Secondary reading</HintPill>}</span></div>;
   // Reuse the exact form boxes in both layouts: wide List gives them their own column,
   // narrow List wraps them below, and Grid keeps its original strip. Source-only forms stay inert.

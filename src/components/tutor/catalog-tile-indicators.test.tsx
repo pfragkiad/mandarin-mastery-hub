@@ -163,13 +163,13 @@ describe('Radical grid card badges', () => {
     expect(await screen.findByRole('button', { name: 'Find similar: choose a form of 刀' })).toBeTruthy();
   });
 
-  it('keeps In a word in List without adding the Grid-only Find similar action', async () => {
+  it('keeps In a word and adds Find similar in List view', async () => {
     const entry = libraryEntries('Characters').find(item => item.hanzi === '一');
     if (!entry) throw new Error('Missing character 一');
     await shown(entry, 'Characters', true);
     fireEvent.click(screen.getByRole('button', { name: 'More actions for 一' }));
     await waitFor(() => expect(screen.getByRole('link', { name: 'Open words for 一' })).toBeTruthy());
-    expect(screen.queryByRole('link', { name: 'Find similar to 一' })).toBeNull();
+    expect(screen.getByRole('link', { name: 'Find similar to 一' }).getAttribute('href')).toBe('/finder?similar=%E4%B8%80');
   });
 
   // Rail order (owner choice): usage first, then the breakdown, then etymology — the same
