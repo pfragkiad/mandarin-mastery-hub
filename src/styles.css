@@ -8168,6 +8168,13 @@ html:root .record-row-grid .record-row-heading > .record-row-tools { flex: none;
 /* Separation belongs to the layout, never a second border around Open. */
 html:root .record-row-open { display: flex; align-items: center; padding-inline-start: 12px; margin-inline-start: 6px; border-inline-start: 1px solid var(--border); }
 html:root .record-row-open > .card-open-action { margin-left: 0; }
+/* Narrow List tools keep Bookmark at the outer top corner and the same shared
+   Open circle directly below it. Only layout changes; roomy rows retain their divider. */
+@container library-record (max-width: 959px) {
+  /* Retain flex: the shared fitter uses the roomy grid display to unfold tools. */
+  html:root .record-row-grid .record-row-heading > .record-row-tools { display: flex; width: 70px; flex-wrap: wrap; align-items: start; gap: 8px 6px; }
+  html:root .record-row-tools > .record-row-open { width: 32px; padding: 0; margin: 0 0 0 38px; border: 0; }
+}
 /* The cards' own shared action buttons stay icon-only outside the menu. */
 html:root .record-row-tools :is(.card-action-label, .card-source-label, .practice-row-action-label) { display: none; }
 html:root :is(.record-row-tools, .record-row-actions) > :is(button, a, .card-source-unavailable) { width: 32px; height: 32px; min-width: 0; padding: 0; justify-content: center; gap: 0; border: 1px solid var(--border); border-radius: var(--form-radius); background: transparent; box-shadow: none; color: var(--muted-foreground); }

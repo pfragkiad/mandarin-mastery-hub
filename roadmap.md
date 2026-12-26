@@ -164,3 +164,7 @@
 ## Consistent Minimal card edge gaps
 - [x] Match left Hanzi/Trace clearance to right Bookmark/Open clearance using the shared spacing token.
 - [x] Verify all four edges are 14px on Characters, Components, Radicals and Vocabulary at 1368px, 630px, 390px and restored 1368px widths.
+
+## Narrow List chevron placement
+- [x] Place the shared Open circle directly below Bookmark in narrow List rows; preserve roomy layouts.
+- [x] Checked Characters, Components, Radicals and Words/Phrases/Idioms at 833px, 390px and restored roomy widths in both modes; verified shared circle styling, complete menus and Open navigation.
