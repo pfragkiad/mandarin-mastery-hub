@@ -1,6 +1,6 @@
 import { fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { CardViewTabs, useStrokesShortcut } from './card-view';
+import { CardViewTabs, useStrokesShortcut, useTracePlaybackShortcut } from './card-view';
 import { useRef, useState } from 'react';
 
 /** Letter shortcuts belong to the active detail card, never its editors or browser commands. */
@@ -101,5 +101,46 @@ describe('Draw Strokes shortcut', () => {
     render(<div role="dialog">Popup</div>);
     fireEvent.keyDown(screen.getByRole('button'), { key: 's' });
     expect(screen.getByText('Closed')).toBeInTheDocument();
+  });
+});
+
+function PlaybackHarness({ enabled = true, disabled = false, hidden = false }: { enabled?: boolean; disabled?: boolean; hidden?: boolean }) {
+  const root = useRef<HTMLElement>(null);
+  const [playing, setPlaying] = useState(false);
+  useTracePlaybackShortcut(root, enabled);
+  return <div role="dialog"><section ref={root} hidden={hidden}><div data-testid="canvas"/><button data-trace-playback disabled={disabled} onClick={() => setPlaying(value => !value)}>{playing ? 'Pause' : 'Play'}</button><button>Reset</button><input aria-label="Edit"/></section></div>;
+}
+
+describe('Trace Space playback shortcut', () => {
+  beforeEach(() => vi.spyOn(Element.prototype, 'getClientRects').mockReturnValue([{ top: 0 }] as unknown as DOMRectList));
+  afterEach(() => vi.restoreAllMocks());
+  it('activates the playback control without scrolling or double activation', () => {
+    render(<PlaybackHarness/>);
+    expect(fireEvent.keyDown(screen.getByTestId('canvas'), { key: ' ' })).toBe(false);
+    expect(screen.getByRole('button', { name: 'Pause' })).toBeInTheDocument();
+    expect(fireEvent.keyDown(screen.getByRole('button', { name: 'Pause' }), { key: ' ' })).toBe(false);
+    expect(screen.getByRole('button', { name: 'Play' })).toBeInTheDocument();
+  });
+  it.each(['ctrlKey', 'metaKey', 'altKey', 'isComposing', 'repeat'])('ignores %s', modifier => {
+    render(<PlaybackHarness/>);
+    expect(fireEvent.keyDown(screen.getByTestId('canvas'), { key: ' ', [modifier]: true })).toBe(true);
+    expect(screen.getByRole('button', { name: 'Play' })).toBeInTheDocument();
+  });
+  it('preserves typing, IME and native activation of other controls', () => {
+    render(<PlaybackHarness/>);
+    for (const target of [screen.getByLabelText('Edit'), screen.getByRole('button', { name: 'Reset' })]) expect(fireEvent.keyDown(target, { key: ' ' })).toBe(true);
+    fireEvent.keyDown(screen.getByTestId('canvas'), { key: ' ', keyCode: 229 });
+    expect(screen.getByRole('button', { name: 'Play' })).toBeInTheDocument();
+  });
+  it.each([{ enabled: false }, { disabled: true }, { hidden: true }])('respects inactive, unavailable or hidden playback: %j', props => {
+    render(<PlaybackHarness {...props}/>);
+    expect(fireEvent.keyDown(screen.getByTestId('canvas'), { key: ' ' })).toBe(true);
+    expect(screen.getByText('Play')).toBeInTheDocument();
+  });
+  it('does not play behind a popup', () => {
+    render(<PlaybackHarness/>);
+    render(<div role="dialog">Popup</div>);
+    fireEvent.keyDown(screen.getByTestId('canvas'), { key: ' ' });
+    expect(screen.getByRole('button', { name: 'Play' })).toBeInTheDocument();
   });
 });

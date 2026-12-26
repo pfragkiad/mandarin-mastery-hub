@@ -1436,7 +1436,7 @@ html:root :is(.tile-form.traditional-character,
 .search-trigger>svg { width: 14px; }
 .search-trigger kbd, .keyboard-keycap, .detail-shortcut-key { font-family: inherit; font-size: 9px; letter-spacing: .4px; border: 1px solid var(--border); border-radius: var(--control-radius); padding: 1px 5px; color: var(--muted-foreground); }
 .keyboard-keycap-single, .detail-shortcut-key { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; width: 18px; height: 18px; padding: 0; flex-shrink: 0; line-height: 1; letter-spacing: 0; vertical-align: middle; }
-@media (hover: none), (pointer: coarse) { .detail-shortcut-key { display: none; } }
+@media (hover: none), (pointer: coarse) { .detail-shortcut-key, .detail-playback-key { display: none; } }
 /* Top-aligned like the record detail forms (same 24px / 16px offsets), never
    vertically centred, so the window grows downward as results arrive. */
 .global-search { --detail-sheet-default-width: 560px; width: min(var(--detail-sheet-width, var(--detail-sheet-default-width)), calc(100% - 24px)); top: 24px; --tw-translate-y: 0px; translate: -50% 0; height: min(var(--search-auto-height), calc(100dvh - 48px)); max-width: none; max-height: calc(100dvh - 48px); gap: 13px; display: flex; flex-direction: column; }

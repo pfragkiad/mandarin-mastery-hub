@@ -116,6 +116,24 @@ export function useStrokesShortcut(root: { current: HTMLElement | null }, enable
   }, [root, enabled, toggle]);
 }
 
+/** Space activates Trace's actual playback button, so Pause/Resume and disabled states
+ * stay identical to clicking. Other focused controls keep native Space activation. */
+export function useTracePlaybackShortcut(root: { current: HTMLElement | null }, enabled: boolean) {
+  useEffect(() => {
+    const onKey = (event: KeyboardEvent) => {
+      if (!enabled || event.key !== ' ' || !ownsDetailShortcut(event, root.current)) return;
+      const target = event.target;
+      if (target instanceof Element && target.closest('button, a, [role="button"], [role="tab"], [role="slider"], [role="switch"], [role="checkbox"]') && !target.closest('[data-trace-playback]')) return;
+      const button = root.current?.querySelector<HTMLButtonElement>('[data-trace-playback]');
+      if (!button || button.disabled) return;
+      event.preventDefault();
+      button.click();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [root, enabled]);
+}
+
 /** Usage | Draw | Decomposition | Etymology switch under the card's heading, form selector
  *  and facts row. Those are the learner-facing labels; the Usage URL/state value stays `details`.
  *  `usageEmpty` disables Usage (the card then opens Practice). `decomposition` / `etymology` say

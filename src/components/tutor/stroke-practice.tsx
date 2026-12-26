@@ -1,4 +1,5 @@
 import { AudioPlaybackIcon } from './audio-playback-icon';
+import { useTracePlaybackShortcut } from './card-view';
 import { useEffect, useRef, useState } from 'react';
 import { Check, MoveUpRight, Pause, Play, RotateCcw } from 'lucide-react';
 import { PracticeHeader } from './practice-header';
@@ -46,6 +47,8 @@ export function StrokePractice({ glyph, mode: selectedMode, onModeChange, embedd
   const listen = async () => setAudioError(strokeName ? Boolean(await playCharacter(strokeName, preferences.slow, reading)) : true);
   const example = strokeExamples[glyph];
   const target = useRef<HTMLDivElement>(null);
+  const practiceRoot = useRef<HTMLElement>(null);
+  useTracePlaybackShortcut(practiceRoot, practiceMode === 'trace');
   const writer = useRef<HanziWriter | null>(null);
   const [ready, setReady] = useState(false);
   const [mode, setMode] = useState<'idle' | 'watch' | 'paused' | 'trace' | 'memory'>('idle');
@@ -141,12 +144,12 @@ export function StrokePractice({ glyph, mode: selectedMode, onModeChange, embedd
   const writing = <>
   {/* One centred column like character Practice: the writing card holds the canvas and the
       Play/Reset row with the Arrows switch beside them, and nothing below that row. */}
-  <section className="writing-tool writing-tool-tabbed"><PracticeModeTabs mode={practiceMode} onChange={changeMode}/>
+  <section ref={practiceRoot} className="writing-tool writing-tool-tabbed"><PracticeModeTabs mode={practiceMode} onChange={changeMode}/>
     {example ? <>
       <div className="writer-board"><div className="writing-grid"><div ref={target} className="hanzi-target" aria-label={`Stroke ${glyph} writing area`}/>{ready && arrows && <StrokeDirectionHints medians={[median]}/>}</div></div>
       <p className="writer-status" role="status">{message}</p>
       <div className="writer-controls writer-controls-arranged"><div className="writer-playback">
-        {practiceMode !== 'recall' && <Button disabled={!ready} onClick={mode === 'watch' ? () => { void writer.current?.pauseAnimation(); setMode('paused'); setMessage('Paused. Resume to continue this stroke.'); } : watch}>{mode === 'watch' ? <Pause/> : <Play/>}<span className="writer-play-label">{mode === 'watch' ? 'Pause' : mode === 'paused' ? 'Resume' : 'Play'}</span></Button>}
+        {practiceMode !== 'recall' && <Button data-trace-playback aria-keyshortcuts={practiceMode === 'trace' ? 'Space' : undefined} title={practiceMode === 'trace' ? 'Play / Pause / Resume (Space)' : undefined} disabled={!ready} onClick={mode === 'watch' ? () => { void writer.current?.pauseAnimation(); setMode('paused'); setMessage('Paused. Resume to continue this stroke.'); } : watch}>{mode === 'watch' ? <Pause/> : <Play/>}<span className="writer-play-label">{mode === 'watch' ? 'Pause' : mode === 'paused' ? 'Resume' : 'Play'}</span>{practiceMode === 'trace' && <kbd className="keyboard-keycap detail-playback-key" aria-hidden="true">Space</kbd>}</Button>}
         <Button disabled={!ready} variant="outline" title="Reset stroke" aria-label="Reset stroke" onClick={reset}><RotateCcw/>Reset</Button>
         {practiceMode === 'watch' && <AnimationSpeedControl speed={speed} onChange={setSpeedValue}/>}</div>
         {/* Arrows is the only switch that applies to one stroke: Next stroke and Names describe
