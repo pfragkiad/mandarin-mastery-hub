@@ -118,5 +118,7 @@ export function CharacterMeaningsBadge({ glyph, reading, meaning, kind = 'Charac
  * The form is the shared readings popup in meanings mode (numbered senses, already open). */
 export function WordMeaningsBadge({ hanzi, pinyin, meaning, more, speaker }: { hanzi: string; pinyin: string; meaning: string; /** Further senses, from wordLead / wordEntryLead. */ more: number; speaker: ReactNode }) {
   if (!more) return null;
-  return <ReadingsPopup meanings count={more} glyph={hanzi} items={[{ reading: pinyin, meaning }]} speaker={() => <AudioControlGroup>{speaker}</AudioControlGroup>}/>;
+  // Reuse the caller's shared speaker unchanged: it already owns its circular
+  // border (or its speaker/navigation capsule). Another group distorts that border.
+  return <ReadingsPopup meanings count={more} glyph={hanzi} items={[{ reading: pinyin, meaning }]} speaker={() => speaker}/>;
 }
