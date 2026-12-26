@@ -186,3 +186,9 @@
 ## Sounds alike and audio capsule spacing
 - [x] Remove the speaker-only hover fill; checked the pictured piāo control at 1280px and 482px.
 - [x] Centralize audio-line target spacing for both links and card-internal spans; measured equal 11.5px outer clearance in Grid, List and details, with narrow/wide restoration.
+
+## Character of the day Open
+- [x] Reuse the main-grid labelled Open styling with the existing shared action; verified wide/narrow appearance and record navigation.
+
+## Random phrase and idiom audio
+- [x] Single-speaker capsules use the shared 32px circle and 16px icon; verified Phrases and Idioms wide/narrow/restored wide, with balanced two-control capsules retained.

@@ -48,7 +48,6 @@ const shaped = (name: string) => rules.filter(rule => endsWith(rule.selector, na
 const SPEAKER_RULES: string[] = [
   // Speakers inside a bordered capsule: borderless 26px, the capsule owns the frame.
   'html:root .catalog-detail-audio-group > :is(button, a, .tile-speaker, .sound-chart-link)',
-  'html:root .finder-hit-pinyin .catalog-detail-audio-group.catalog-detail-audio-group > .tile-speaker',
   // The one standalone circle: size from --pronunciation-control-size, then its border.
   'html:root :is(.tile-speaker, .example-listen, .decomposition-listen, .practice-listen, .catalog-detail-reading > button:has(> .lucide-volume-2), .reading-meaning-reading > button:has(> .lucide-volume-2), .catalog-detail-pinyin-row > button:has(> .lucide-volume-2), .daily-hero-pinyin > button:has(> .lucide-volume-2), .flash-pinyin-row > button:has(> .lucide-volume-2))',
   'html:root :is(.example-listen, .decomposition-listen, .practice-listen, .tile-speaker, .flash-pinyin-row > button:has(> .lucide-volume-2))',
@@ -90,6 +89,9 @@ describe('shared icon controls keep one look', () => {
       'html:root .card-open-action:focus-visible',
       // Documented exception (card-actions.md, 2026-12-23): main Grid cards show a labelled Open.
       'html:root .word-card:not(.record-row-card) > .word-card-bottom > .card-open-action',
+      'html:root .daily-hero-actions > .card-open-action',
+      'html:root .word-card:not(.record-row-card) > .word-card-bottom > .card-open-action:is(:hover, :focus-visible)',
+      'html:root .daily-hero-actions > .card-open-action:is(:hover, :focus-visible)',
     ];
     expect(shaped('card-open-action').filter(selector => !allowed.includes(selector))).toEqual([]);
     // Small reference cards only place the shared circle; lesson strips are a separate control.

@@ -5021,13 +5021,15 @@ html:root .catalog-detail-pinyin-row { min-height: 32px; }
    pinyin-to-border gap outside the pill keeps the shared --pronunciation-group-gap. */
 .catalog-detail-audio-group { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--border); border-radius: 999px; flex-shrink: 0; }
 html:root .catalog-detail-audio-group { height: 32px; padding: 0 6px; }
+/* A lone speaker is the standard circle, not an empty two-control capsule. */
+html:root .catalog-detail-audio-group:has(> :only-child) { width: var(--pronunciation-control-size); padding: 0; justify-content: center; }
 html:root .catalog-detail-audio-group > :is(button, a, .tile-speaker, .sound-chart-link) { width: 26px; min-width: 26px; height: 26px; padding: 0; margin: 0; flex-shrink: 0; }
-/* The wave + chevron occupy 8px more than the speaker. Equal extra target width keeps
+/* The wave + chevron occupy 9px more than the speaker. Equal extra target width keeps
    both outer ink clearances equal, for real links and card-internal role="link" spans. */
-html:root .catalog-detail-audio-group > .sound-chart-link { width: 34px; min-width: 34px; }
+html:root .catalog-detail-audio-group > .sound-chart-link { width: 35px; min-width: 35px; }
 html:root .catalog-detail-audio-group > .sound-chart-link svg { width: 16px; height: 16px; }
 html:root .catalog-detail-audio-group > .sound-chart-link svg.sound-chart-link-arrow { width: 11px; height: 11px; }
-html:root .catalog-detail-audio-group > :is(button, .tile-speaker) > svg.lucide-volume-2 { width: 17px; height: 17px; }
+html:root .catalog-detail-audio-group > :is(button, .tile-speaker) > svg.lucide-volume-2 { width: var(--pronunciation-icon-size); height: var(--pronunciation-icon-size); }
 .catalog-detail-info > h2 { text-wrap: pretty; }
 
 .game-setup .shared-filter-form { flex-wrap: wrap; }
@@ -5882,10 +5884,6 @@ html:root .finder-hit-glyph-open > .tile-copy { --tile-copy-size: 22px; --tile-c
 .finder-hit-open > .pinyin { max-width: 100%; overflow-wrap: anywhere; }
 .finder-hit-pinyin { display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 3px; }
 .finder-hit-pinyin .pinyin-text { min-width: 0; }
-/* Finder's embedded speakers keep independent activation, but their one-control
-   capsules use the same outer size as the small reference card's speaker. */
-html:root .finder-hit-pinyin .catalog-detail-audio-group { box-sizing: border-box; width: var(--pronunciation-control-size); height: var(--pronunciation-control-size); justify-content: center; }
-html:root .finder-hit-pinyin .catalog-detail-audio-group.catalog-detail-audio-group > .tile-speaker { width: calc(var(--pronunciation-control-size) - 2px); min-width: calc(var(--pronunciation-control-size) - 2px); height: calc(var(--pronunciation-control-size) - 2px); }
 .finder-hit-meaning { color: var(--foreground); line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; max-width: 100%; }
 .finder-hit-open > .hit-kind { color: var(--muted-foreground); text-transform: uppercase; letter-spacing: .8px; margin-top: 2px; }
 /* Comfortable: match tiles grow like the library cards (Compact 11px → Comfortable 15px text, about
@@ -6975,13 +6973,13 @@ html:root .overview-discovery-row :is(.discovery-tile-count > span, .discovery-r
    supporting roles change here, plus the greeting's reading and the section's intro line.
    The :is(a, button) suffix lifts this selector above the Comfortable button rule near the top
    of the file, which otherwise forces its own !important size on every button. */
-html:root .daily-hero-card .daily-hero-actions :is(a, button)[data-ui-button] {
+html:root .daily-hero-card .daily-hero-actions :is(a, button)[data-ui-button]:not(.card-open-action) {
   font-size: var(--grid-card-action-size) !important;
   height: var(--grid-card-action-height);
   min-height: 0;
   padding-block: 0;
 }
-html:root .daily-hero-card .daily-hero-actions :is(a, button)[data-ui-button] svg {
+html:root .daily-hero-card .daily-hero-actions :is(a, button)[data-ui-button]:not(.card-open-action) svg {
   width: var(--grid-card-action-icon-size);
   height: var(--grid-card-action-icon-size);
 }
@@ -8676,9 +8674,10 @@ html:root .finder-hits-list .finder-hit-text > .hit-kind { margin: 0; }
 html:root .card-open-action { flex: none; width: 32px; min-width: 32px; height: 32px; padding: 0; margin-left: auto; border-radius: 50%; color: var(--primary); border: 1.5px solid color-mix(in oklch, var(--primary) 70%, transparent); background: color-mix(in oklch, var(--primary) 14%, transparent); }
 html:root .card-open-action svg { width: 18px; height: 18px; }
 .card-open-label { display: none; }
-/* Main grid Open stays quiet until hover/focus, keeping attention on Hanzi.
+/* Main grid and Character of the day Open stay quiet until hover/focus, keeping attention on Hanzi.
    List and small reference cards stay unchanged. */
-html:root .word-card:not(.record-row-card) > .word-card-bottom > .card-open-action {
+html:root .word-card:not(.record-row-card) > .word-card-bottom > .card-open-action,
+html:root .daily-hero-actions > .card-open-action {
   width: auto; min-width: 0; height: 32px;
   padding: 0 12px; gap: 8px; border-radius: var(--control-radius);
   border: 1px solid color-mix(in oklch, var(--primary) 70%, transparent);
@@ -8686,13 +8685,16 @@ html:root .word-card:not(.record-row-card) > .word-card-bottom > .card-open-acti
   font-size: var(--card-foot-size) !important;
   align-self: flex-end;
 }
-html:root .word-card:not(.record-row-card) > .word-card-bottom > .card-open-action .card-open-label { display: inline; }
-html:root .word-card:not(.record-row-card) > .word-card-bottom > .card-open-action svg { width: 16px; height: 16px; }
+html:root .word-card:not(.record-row-card) > .word-card-bottom > .card-open-action .card-open-label,
+html:root .daily-hero-actions > .card-open-action .card-open-label { display: inline; }
+html:root .word-card:not(.record-row-card) > .word-card-bottom > .card-open-action svg,
+html:root .daily-hero-actions > .card-open-action svg { width: 16px; height: 16px; }
 @media (max-width: 500px) {
   html:root .library-page .word-card:not(.record-row-card) > .word-card-bottom > .card-open-action { padding-inline: 9px; gap: 5px; }
 }
 html:root .card-open-action:hover, html:root .card-open-action:focus-visible { color: var(--primary); border-color: var(--primary); background: color-mix(in oklch, var(--primary) 26%, transparent); }
-html:root .word-card:not(.record-row-card) > .word-card-bottom > .card-open-action:is(:hover, :focus-visible) { color: var(--primary-foreground); background: var(--primary); }
+html:root .word-card:not(.record-row-card) > .word-card-bottom > .card-open-action:is(:hover, :focus-visible),
+html:root .daily-hero-actions > .card-open-action:is(:hover, :focus-visible) { color: var(--primary-foreground); background: var(--primary); border-color: color-mix(in oklch, var(--primary) 70%, transparent); }
 /* No recorded handwriting outline: Trace/Recall keep their slot, dimmed and struck like the Draw tab. */
 html:root .is-draw-unavailable .card-action-label, html:root .hint-record-actions .is-draw-unavailable > span { text-decoration: line-through; text-decoration-thickness: 1.5px; }
 /* Library cards: the chevron shares the action row (never a line of its own) and is centred
