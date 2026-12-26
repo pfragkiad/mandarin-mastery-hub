@@ -18,7 +18,7 @@ import { HintPill } from './click-hint';
 // its own record and different ranks are listed per box.
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { glyphRadicalLinks } from '@/lib/glyph-presentation';
-import { ChevronRight, Puzzle, type LucideIcon } from 'lucide-react';
+import { Puzzle, type LucideIcon } from 'lucide-react';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { Link, useSearch } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
@@ -41,7 +41,7 @@ import { TileStampHint } from './tile-stamp-hint';
 import { useWorkspace } from './workspace';
 import { ExpandableCharacterGrid } from './expandable-character-grid';
 import { DetailExampleReference } from './detail-example-reference';
-import { RailBookmark } from './record-card-footer';
+import { RailBookmark, CardDetailsAction } from './record-card-footer';
 import { SmallGridMeaning } from './small-grid-meaning';
 import { ExampleSection, ExampleTabs, SecondaryEntriesToggle, useExampleTab } from './example-tabs';
 
@@ -182,10 +182,8 @@ function SoundKindSection({ kind, id, label, noun, icon, base, tone, backLabel, 
           const otherReadings = splitReadings(first.pinyin).length - 1;
           const primaryKind = tileKind(first.hanzi);
           const primaryHint = openDetailsHint(first.hanzi, primaryKind);
-          const arrow = <Link to="/characters" search={destinationFor(first)} resetScroll={false} className="detail-arrow-link small-card-target" title={primaryHint} aria-label={primaryHint}
-            onClick={() => { onLeave(); rememberSoundDetail(backLabel); }}>
-            <ChevronRight aria-hidden="true"/>
-          </Link>;
+          const arrow = <CardDetailsAction hanzi={first.hanzi} className="small-card-target" renderLink={content => <Link to="/characters" search={destinationFor(first)} resetScroll={false} title={primaryHint} aria-label={primaryHint}
+            onClick={() => { onLeave(); rememberSoundDetail(backLabel); }}>{content}</Link>}/>;
           return <SoundCharacterCard key={key} selected={key === selectedKey}>
           {/* The shared bookmark sits in the card's header band, above the round chevron, and
               writes the exact record the card's own arrow opens (its primary form). */}

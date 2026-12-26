@@ -1,5 +1,4 @@
 import { Link } from '@tanstack/react-router';
-import { ChevronRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { radicalVariantEntryFallback, savedGlyphDestination, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
 import { glyphRadicalLinks } from '@/lib/glyph-presentation';
@@ -21,7 +20,7 @@ import { TileStampHint } from './tile-stamp-hint';
 import { isRadicalSubstitute } from '@/lib/radical-substitute';
 import { RadicalSubstituteHint } from './radical-substitute-hint';
 import { DetailExampleReference } from './detail-example-reference';
-import { RailBookmark } from './record-card-footer';
+import { RailBookmark, CardDetailsAction } from './record-card-footer';
 import { GridPairMarker } from './verified-pair-badge';
 
 /** The small grid card for one exact glyph record: rank and the open-details arrow in the
@@ -75,7 +74,7 @@ export function CharacterSmallCard({ entry, kind, sameLabel, headerNote, masked 
     {!masked && navigable && <RailBookmark className="small-card-bookmark" hanzi={entry.hanzi} recordId={entry.id} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)}/>}
     <ExampleCardMeta
       identity={<><UsageLabel rank={rank} kind={kind} source={rankSource} glyph={ranked.hanzi} includeTraditional={preferences.includeTraditional} compact/>{sameLabel && <span className="example-card-topic exact-glyph-label">{sameLabel}</span>}{headerNote && <span className="example-card-topic"><span aria-hidden="true">· </span>{headerNote}</span>}</>}
-      link={masked || !navigable ? undefined : <Link to="/characters" search={entry.radicalVariant ? savedGlyphDestination(entry) : { tab: kind, id: entry.id }} resetScroll={false} className="detail-arrow-link small-card-target" title={hint} aria-label={hint}><ChevronRight aria-hidden="true"/></Link>}/>
+      link={masked || !navigable ? undefined : <CardDetailsAction hanzi={entry.hanzi} className="small-card-target" renderLink={content => <Link to="/characters" search={entry.radicalVariant ? savedGlyphDestination(entry) : { tab: kind, id: entry.id }} resetScroll={false} title={hint} aria-label={hint}>{content}</Link>}/>}/>
     <DetailExampleReference>
       {masked
         ? <span className="decomposition-glyph small-card-masked-glyph" aria-hidden="true"><strong lang="zh-CN" className="is-blurred">{entry.hanzi}</strong></span>

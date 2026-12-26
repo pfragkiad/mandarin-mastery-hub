@@ -28,7 +28,7 @@ import { wordRank } from '@/lib/word-frequency';
 //   selected pair/rule visible: a shadowing aid, not a scored quiz.
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from '@tanstack/react-router';
-import { ArrowDown, ArrowDownRight, ArrowDownToLine, ArrowUp, ChevronRight, BookOpen, Minus, Play } from 'lucide-react';
+import { ArrowDown, ArrowDownRight, ArrowDownToLine, ArrowUp, BookOpen, Minus, Play } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { playRecordingAt, stopRecording, pronunciationRate, type RecordingSettle } from '@/lib/audio';
 import { words as vocabularyWords } from '@/lib/mandarin';
@@ -61,7 +61,7 @@ import { SoundDetailHeading } from './sound-detail-heading';
 import { ExampleSection, ExampleTabs } from './example-tabs';
 import { SoundPlaybackRow } from './sound-playback-row';
 import { toSentenceWord } from './use-sentence-words';
-import { RailBookmark } from './record-card-footer';
+import { RailBookmark, CardDetailsAction } from './record-card-footer';
 import { useAdminAccess } from '@/lib/admin-access';
 
 export type ToneSoundsMode = 'pairs' | 'changes';
@@ -453,7 +453,7 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
       // selected row's. The shared card-wide link leaves inner listening/selection controls independent.
       const ownHint = record ? openDetailsHint(record.hanzi, 'word') : '';
       const ownLink = !hidden && record
-        ? <Link to="/vocabulary" search={{ word: record.id }} className="detail-arrow-link small-card-target" title={ownHint} aria-label={ownHint}><ChevronRight aria-hidden="true"/></Link>
+        ? <CardDetailsAction hanzi={record.hanzi} className="small-card-target" renderLink={content => <Link to="/vocabulary" search={{ word: record.id }} title={ownHint} aria-label={ownHint}>{content}</Link>}/>
         : undefined;
       const coloredPinyin = example.citationSyllables.map((syl, sylIndex) => (
         <span key={sylIndex} className={`tone-pair-syllable tone-${example.citationTones[sylIndex] ?? 5}`}>{sylIndex > 0 ? ' ' : ''}{syl}</span>

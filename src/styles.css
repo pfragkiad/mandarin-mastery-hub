@@ -679,7 +679,7 @@ html:root .example-card-meta > .detail-arrow-link svg { width: 17px; height: 17p
    scrolling across a list never triggers an accidental tap on the card body. Keep this
    reservation above the shared card padding shorthand, including phrase/idiom cards,
    so every header, tile, reading and meaning stays out of the bookmark/chevron column. */
-html:root .glyph-usage-example:has(> .example-card-meta > .small-card-target) { position: relative; padding-right: calc(var(--small-card-edge-gap) + 52px); transition: border-color .12s ease; }
+html:root .glyph-usage-example:has(> .example-card-meta > .small-card-target) { position: relative; padding-right: calc(var(--small-card-edge-gap) + 32px + var(--small-card-edge-gap)); transition: border-color .12s ease; }
 /* The arrow's hit area is one vertical strip pinned to the card's right edge, as tall as the
    card itself: the link covers the whole strip so a thumb anywhere along that edge opens the
    record, while the chevron glyph stays small (16px compact / 18px comfortable, centred by
@@ -691,8 +691,6 @@ html:root .glyph-usage-example:has(> .example-card-meta > .small-card-target) { 
 .lesson-link > .detail-arrow-link.small-card-target,
 .lesson-index-item > .detail-arrow-link.small-card-target { position: absolute; right: 0; top: 0; bottom: 0; height: auto; transform: none; margin: 0; align-self: stretch; width: 52px; border-radius: 0 var(--form-radius) var(--form-radius) 0; }
 .lesson-link > .detail-arrow-link.small-card-target { border-radius: 0 var(--control-radius) var(--control-radius) 0; }
-.glyph-usage-example .example-card-meta > .detail-arrow-link.small-card-target:hover,
-.glyph-usage-example .example-card-meta > .detail-arrow-link.small-card-target:focus-visible,
 .lesson-index-item > .detail-arrow-link.small-card-target:hover,
 .lesson-index-item > .detail-arrow-link.small-card-target:focus-visible,
 .lesson-link > .detail-arrow-link.small-card-target:hover,
@@ -707,40 +705,21 @@ html:root .glyph-usage-example:has(> .example-card-meta > .small-card-target) { 
    ends exactly where the header does. */
 .glyph-parent-card { --small-card-meta-height: calc(var(--card-pill-line) + 2 * var(--card-pill-pad-y) + 2px); }
 .glyph-usage-example:has(> .small-card-bookmark) { --small-card-head-band: calc(var(--small-card-edge-gap) + var(--small-card-meta-height)); }
-html:root .glyph-usage-example > .small-card-bookmark {
-  position: absolute;
-  right: calc(var(--small-card-edge-gap) - 4px);
-  top: 0;
-  width: 52px;
-  height: var(--small-card-head-band);
-  display: grid;
-  place-items: center;
-  padding: var(--small-card-edge-gap) 0 0;
-  box-sizing: border-box;
-  border: 0;
-  background: transparent;
-  color: var(--muted-foreground);
-  z-index: 1;
-}
-html:root .glyph-usage-example > .small-card-bookmark:hover,
-html:root .glyph-usage-example > .small-card-bookmark:focus-visible { background: transparent; color: var(--foreground); }
-html:root .glyph-usage-example > .small-card-bookmark svg { width: 16px; height: 16px; }
+/* Placement only: size, circle and border come from the shared .card-rail-bookmark rule,
+   so this bookmark is the very same control as on List rows and Grid cards. */
+html:root .glyph-usage-example > .small-card-bookmark { position: absolute; right: var(--small-card-edge-gap); top: var(--small-card-bookmark-top, 8px); z-index: 1; }
 /* Small record cards use the owner's round-button mockup, not a full-height strip.
    Reserve the circle plus the shared card-edge inset; keep the bookmark on its centreline.
    centre the circle on the measured Hanzi tile row, independently of footers. Lesson
    index/link strips above remain independent of these shared record cards. */
-.glyph-usage-example .example-card-meta > .detail-arrow-link.small-card-target {
+/* Placement only: the circle itself is the shared Open action (.card-open-action). */
+html:root .glyph-usage-example .example-card-meta > .small-card-target {
   position: absolute;
   right: var(--small-card-edge-gap);
   top: var(--small-card-tile-center, calc(50% + var(--small-card-head-band, 0px) / 2));
   bottom: auto;
-  width: 44px;
-  height: 44px;
   transform: translateY(-50%);
   margin: 0;
-  align-self: center;
-  border: 1px solid var(--border);
-  border-radius: 50%;
 }
 /* Metadata belongs above its example; the quieter inner rule distinguishes examples
    from the full-weight dividers between different detail sections. */
@@ -5790,8 +5769,8 @@ html:root .word-card[data-card-foot-step] .word-card-bottom [data-ui-button] { f
 html:root .card-side-rail { padding-right: 14px; gap: 10px; }
 html:root .card-side-rail .catalog-card-indicators { gap: 8px; }
 html:root .card-side-rail .catalog-card-indicators > span { width: 28px; height: 20px; }
-html:root .card-side-rail .card-source-action { width: 32px; height: 32px; aspect-ratio: 1; padding: 0; border: 1px solid var(--border); color: var(--muted-foreground); flex-shrink: 0; }
-html:root .card-side-rail .card-source-action .catalog-source-icon { position: static; width: 17px; height: 17px; color: inherit; }
+html:root .card-side-rail .card-source-action { width: 32px; height: 32px; aspect-ratio: 1; padding: 0; border: 1px solid var(--border); border-radius: 50%; color: var(--muted-foreground); flex-shrink: 0; }
+html:root .card-side-rail .card-source-action .catalog-source-icon { position: static; width: 16px; height: 16px; color: inherit; }
 html:root .card-side-rail .card-source-action:hover,
 html:root .card-side-rail .card-source-action:focus-visible { color: var(--foreground); background: var(--accent); }
 /* Multi-form Find similar uses large exact-Hanzi choices rather than small text labels. */
@@ -5801,8 +5780,11 @@ html:root .card-similar-menu .card-similar-form-option { min-width: 64px; min-he
 .card-similar-form-glyph { font-family: var(--font-hanzi); font-size: 32px; font-weight: 400; line-height: 1; }
 html:root .card-open-arrow { width: 32px; height: 32px; }
 html:root .card-open-arrow svg { width: 20px; height: 20px; }
-html:root .card-rail-bookmark { width: 32px; height: 32px; border: 1px solid var(--border); }
-html:root .card-rail-bookmark svg { width: 18px; height: 18px; }
+/* One quiet icon circle for every record surface (owner 2026-12-26): Grid rail, List rows and
+   small reference cards share this size, border and shape; surfaces only place it. */
+html:root .card-rail-bookmark { width: 32px; min-width: 32px; height: 32px; padding: 0; border: 1px solid var(--border); border-radius: 50%; background: transparent; }
+html:root .card-rail-bookmark:is(:hover, :focus-visible) { color: var(--foreground); background: var(--accent); }
+html:root .card-rail-bookmark svg { width: 16px; height: 16px; }
 .word-card .word-level-wrap[data-radical-short] .radical-pill-short { display: inline; }
 
 /* Comfortable libraries (Glyphs, Words, Phrases): from 700px up, two cards per row, and a
@@ -7514,7 +7496,6 @@ html:root .catalog-detail-state > .detail-bookmark-action > svg { width: 20px; h
 .bookmark-count { position: absolute; top: 0; right: 0; transform: translate(46%, -46%); display: grid; place-items: center; min-width: 16px; height: 16px; box-sizing: border-box; color: var(--primary); background: color-mix(in oklab, var(--primary) 15%, var(--card)); border: 1px solid var(--primary); padding: 0 3px; border-radius: 999px; font-size: 10px; font-weight: 600; line-height: 1; pointer-events: none; }
 /* Small reference bookmarks have a padded header hit area: anchor to their icon,
    not the top of the card, while retaining the existing absolute button placement. */
-.small-card-bookmark > .bookmark-count { top: var(--small-card-edge-gap); right: 18px; }
 
 /* Kind label as a menu (record-kind-switch.tsx): the same squared tag, now a button with a
    small chevron, shown only when this written form has other entries to switch to. */
@@ -8136,7 +8117,7 @@ html:root .search-hit .hit-meaning .meaning-reading .tile-speaker { width: 26px;
 html:root .card-side-rail .card-source-unavailable { opacity: .6; }
 /* The rail's generic indicator-span rule would size this slot to the bare icon; keep it the
    same box as the enabled section buttons beside it. */
-html:root .card-side-rail .catalog-card-indicators > span.card-source-unavailable { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; width: 32px; height: 32px; aspect-ratio: 1; }
+html:root .card-side-rail .catalog-card-indicators > span.card-source-unavailable { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; width: 32px; height: 32px; aspect-ratio: 1; border-radius: 50%; }
 
 /* The grid, not the row, carries the named container: an element can never be its own query
    container, so a rule that changes the row's own tracks has to measure the grid instead. */
@@ -8177,7 +8158,7 @@ html:root .record-row-open > .card-open-action { margin-left: 0; }
 }
 /* The cards' own shared action buttons stay icon-only outside the menu. */
 html:root .record-row-tools :is(.card-action-label, .card-source-label, .practice-row-action-label) { display: none; }
-html:root :is(.record-row-tools, .record-row-actions) > :is(button, a, .card-source-unavailable) { width: 32px; height: 32px; min-width: 0; padding: 0; justify-content: center; gap: 0; border: 1px solid var(--border); border-radius: var(--form-radius); background: transparent; box-shadow: none; color: var(--muted-foreground); }
+html:root :is(.record-row-tools, .record-row-actions) > :is(button, a, .card-source-unavailable) { width: 32px; height: 32px; min-width: 0; padding: 0; justify-content: center; gap: 0; border: 1px solid var(--border); border-radius: 50%; background: transparent; box-shadow: none; color: var(--muted-foreground); }
 html:root :is(.record-row-tools, .record-row-actions) > :is(button, a):is(:hover, :focus-visible) { color: var(--foreground); background: var(--accent); }
 html:root .record-row-actions > .card-source-unavailable { opacity: .6; }
 html:root .record-row-tools :is(.record-row-actions, .card-rail-bookmark) svg { width: 16px; height: 16px; flex: none; }

@@ -172,3 +172,7 @@
 ## Wrapped List pronunciation pairs
 - [x] Stack each translation below its own pinyin/audio when pairs move below Hanzi (owner’s revised choice), retaining roomy aligned columns.
 - [x] Reduce within-record divider opacity to 30%; verified 发 and 干 at 959px, 390px and restored roomy widths in Minimal and non-Minimal.
+
+## One bookmark circle and one Open circle everywhere
+- [x] Small Grid/List cards reuse the shared Open action and bookmark circle; Grid rail icons use the same circle as List rows.
+- [x] Measured identical size, border, shape and icon size on List (1280/833), Grid (1017) and "In a word" small Grid (1017/390/1017) and small List; added a stylesheet guard test.

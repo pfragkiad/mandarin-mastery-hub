@@ -276,7 +276,7 @@ describe('Traditional parent characters', () => {
     render(<TooltipProvider><GlyphUsageExamples entry={radical} kind="Radicals" familyGlyph="魚" /></TooltipProvider>);
     const card = (await screen.findByText('鮮')).closest('.glyph-parent-card');
     // The arrow is the shared no-background detail link, and it names the exact record it opens.
-    const arrow = card?.querySelector('.example-card-meta > a.detail-arrow-link');
+    const arrow = card?.querySelector('.example-card-meta > a.card-open-action.small-card-target');
     expect(arrow).not.toBeNull();
     expect(arrow).toHaveAttribute('title', "Click to open 鮮's character usage");
     // The router's own encoding keeps the record-id colon as %3A, so compare the exact href.
