@@ -17,18 +17,16 @@ export const useExampleTab = () => useContext(Context)?.active;
 
 const formatTabLabel = (label: string, count?: number) => typeof count === 'number' ? `${label} (${count})` : label;
 
-/** The tab bar itself, shared by the URL-backed example drawers and by Search everything,
- * whose tabs are window state (a dialog over any page must not write the page's URL).
- * Inputs: the sections with their counts (0 = disabled, undefined = still loading), the
- * active id, the controlled panel id, and the selection callback. */
-export function ExampleTabBar<Id extends string>({ sections, active, panelId, waiting = false, onSelect, trailing, label = 'Examples', scrollable = false }: { sections: { id: Id; label: string; icon: LucideIcon; count?: number | undefined; emphasized?: boolean; hint?: string | undefined }[]; active: Id | undefined; panelId: string; waiting?: boolean; onSelect: (id: Id) => void; trailing?: ReactNode; label?: string; scrollable?: boolean }) {
+/** Shared horizontal viewport for Search and every detail tab row. Arrows only scroll;
+ * the original tab controls retain selection, disabled states and keyboard behaviour. */
+export function ScrollableTabStrip({ children }: { children: ReactNode }) {
   const strip = useRef<HTMLDivElement>(null);
   const list = useRef<HTMLDivElement>(null);
   const [edges, setEdges] = useState({ overflow: false, left: false, right: false });
   // Measure against the full strip, not the arrow-reduced viewport, so narrowing and
   // widening have the same overflow threshold. Scrolling never selects another tab.
   useEffect(() => {
-    if (!scrollable || !strip.current || !list.current) return;
+    if (!strip.current || !list.current) return;
     const viewport = list.current, frame = strip.current;
     const measure = () => setEdges({ overflow: viewport.scrollWidth > frame.clientWidth + 1, left: viewport.scrollLeft > 1, right: viewport.scrollLeft + viewport.clientWidth < viewport.scrollWidth - 1 });
     measure();
@@ -37,24 +35,28 @@ export function ExampleTabBar<Id extends string>({ sections, active, panelId, wa
     for (const child of viewport.children) observer?.observe(child);
     viewport.addEventListener('scroll', measure);
     return () => { observer?.disconnect(); viewport.removeEventListener('scroll', measure); };
-  }, [scrollable, sections]);
+  }, [children]);
   const move = (direction: number) => { const viewport = list.current; if (viewport) viewport.scrollBy({ left: direction * viewport.clientWidth * .75 }); };
+  return <div ref={strip} className={`example-tab-strip${edges.overflow ? ' is-overflowing' : ''}${edges.overflow && edges.left ? ' has-left' : ''}${edges.overflow && edges.right ? ' has-right' : ''}`}>
+    {edges.overflow && edges.left && <Button type="button" variant="ghost" size="icon" className="stroke-tabs-collapse example-tab-arrow example-tab-arrow-left" aria-label="Scroll tabs left" onClick={() => move(-1)}><ChevronLeft size={18} aria-hidden="true"/></Button>}
+    <div ref={list} className="example-tab-viewport">{children}</div>
+    {edges.overflow && edges.right && <Button type="button" variant="ghost" size="icon" className="stroke-tabs-collapse example-tab-arrow example-tab-arrow-right" aria-label="Scroll tabs right" onClick={() => move(1)}><ChevronRight size={18} aria-hidden="true"/></Button>}
+  </div>;
+}
+
+export function ExampleTabBar<Id extends string>({ sections, active, panelId, waiting = false, onSelect, trailing, label = 'Examples', scrollable = true }: { sections: { id: Id; label: string; icon: LucideIcon; count?: number | undefined; emphasized?: boolean; hint?: string | undefined }[]; active: Id | undefined; panelId: string; waiting?: boolean; onSelect: (id: Id) => void; trailing?: ReactNode; label?: string; scrollable?: boolean }) {
+  const tabs = <div className="stroke-tab-list" role="tablist" aria-label={label}>
+    {sections.map(({ id, label: name, icon: Icon, count, emphasized, hint }) => {
+      const disabled = waiting || count === 0;
+      return <span className="stroke-tab-item" key={id}>
+        <Button type="button" variant="ghost" role="tab" id={`${panelId}-${id}`} className={`stroke-tab${emphasized ? ' record-parent-emphasis' : ''}`} disabled={disabled} aria-disabled={disabled || undefined} aria-selected={active === id} aria-controls={active === id ? panelId : undefined} onClick={() => { if (!disabled && active !== id) onSelect(id); }}><Icon size={13} aria-hidden="true"/>{formatTabLabel(name, count)}</Button>
+        {hint && <SourceInfo inline className="detail-footnote" label={`About ${name.toLowerCase()}`}>{hint}</SourceInfo>}
+      </span>;
+    })}
+  </div>;
   return <div className={`stroke-guide example-tabs${active ? ' is-open' : ''}`}>
     <div className="stroke-tabs">
-      <div ref={strip} className={scrollable ? `example-tab-strip${edges.overflow ? ' is-overflowing' : ''}` : 'contents'}>
-      {scrollable && edges.overflow && <Button variant="ghost" size="icon" className="stroke-tabs-collapse example-tab-arrow" aria-label="Scroll tabs left" disabled={!edges.left} onClick={() => move(-1)}><ChevronLeft size={18} aria-hidden="true"/></Button>}
-      <div ref={list} className="stroke-tab-list" role="tablist" aria-label={label}>
-        {sections.map(({ id, label: name, icon: Icon, count, emphasized, hint }) => {
-          const disabled = waiting || count === 0;
-          const item = <span className="stroke-tab-item" key={id}>
-            <Button variant="ghost" role="tab" id={`${panelId}-${id}`} className={`stroke-tab${emphasized ? ' record-parent-emphasis' : ''}`} disabled={disabled} aria-disabled={disabled || undefined} aria-selected={active === id} aria-controls={active === id ? panelId : undefined} onClick={() => { if (!disabled && active !== id) onSelect(id); }}><Icon size={13} aria-hidden="true"/>{formatTabLabel(name, count)}</Button>
-            {hint && <SourceInfo inline className="detail-footnote" label={`About ${name.toLowerCase()}`}>{hint}</SourceInfo>}
-          </span>;
-          return item;
-        })}
-      </div>
-      {scrollable && edges.overflow && <Button variant="ghost" size="icon" className="stroke-tabs-collapse example-tab-arrow" aria-label="Scroll tabs right" disabled={!edges.right} onClick={() => move(1)}><ChevronRight size={18} aria-hidden="true"/></Button>}
-      </div>
+      {scrollable ? <ScrollableTabStrip>{tabs}</ScrollableTabStrip> : tabs}
       {trailing}
     </div>
   </div>;

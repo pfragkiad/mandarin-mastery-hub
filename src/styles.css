@@ -7152,18 +7152,13 @@ html:root .daily-hero-copy > p {
 .card-face-info { float: right; margin-left: 10px; }
 .card-face-selector { display: flex; width: calc(100% - 34px); min-width: 0; margin-bottom: var(--detail-section-gap, 16px); }
 .card-face .decomposition-section, .card-face .etymology-section { margin-top: 0; }
-/* Wrap whole tabs when their labels no longer fit; never squeeze neighbouring names together. */
+/* Detail tabs keep their natural label widths inside the shared chevron viewport. */
 .card-view-tabs [role='tab'] { min-width: 0; padding-inline: 6px; gap: 6px; }
 .card-view-tabs [role='tab'] > svg { width: 16px; height: 16px; flex-shrink: 0; }
-/* All four tabs share the row equally wherever the longest label (Decomposition) fits an equal
-   share; a narrower row gives that label a wider share instead, so no label is ever cut. The row
-   measures itself (container query), so a narrowed detail card behaves like a small screen. */
+/* Fill roomy rows evenly while preserving natural label widths in narrower cards. */
 .card-view-tabs { container-type: inline-size; }
-.card-view-tabs [role='tablist'] { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.45fr) minmax(0, 1fr); }
-@container (min-width: 560px) { .card-view-tabs [role='tablist'] { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-@container (max-width: 559px) {
-  .card-view-tabs [role='tablist'] { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; }
-}
+.card-view-tabs [role='tablist'] { display: flex; width: max-content; min-width: 100%; }
+.card-view-tabs [role='tab'] { flex: 1 0 auto; white-space: nowrap; }
 @media (max-width: 460px) { .card-view-tabs [role='tab'], html:root .card-view-tabs [role='tab'] { font-size: 12px; padding-inline: 2px; letter-spacing: 0; } }
 .practice-embedded { min-width: 0; }
 .practice-embedded .writing-tool[hidden] { display: none; }
@@ -7992,14 +7987,20 @@ html:root .global-search .search-field.is-unified .search-modes { flex-wrap: now
 }
 /* Result kind tabs reuse the example tab bar; the dialog's own gap spaces them. */
 .global-search > .example-tabs { margin: 0; padding: 0; border: 0; }
-/* Search has six result kinds: keep one scrollable tab row instead of consuming
-   the result viewport with wrapped labels. Other record-card tabs stay unchanged. */
-.global-search > .example-tabs .stroke-tabs { flex-wrap: wrap; min-width: 0; }
-.global-search > .example-tabs .example-tab-strip { flex: 1 0 100%; width: 0; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; }
-.global-search > .example-tabs .example-tab-strip.is-overflowing { grid-template-columns: 32px minmax(0, 1fr) 32px; }
-.global-search > .example-tabs .stroke-tab-list { flex-wrap: nowrap; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; padding-block: 2px; }
+/* Search and detail forms share one natural-width row with overflow chevrons. */
+.example-tabs .stroke-tabs { flex-wrap: wrap; min-width: 0; }
+.example-tab-strip { width: 100%; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; }
+.example-tabs .example-tab-strip { flex: 1 0 100%; width: 0; }
+.example-tab-strip.is-overflowing { grid-template-columns: var(--tab-left-width, 0px) minmax(0, 1fr) var(--tab-right-width, 0px); }
+.example-tab-strip.has-left { --tab-left-width: 32px; }
+.example-tab-strip.has-right { --tab-right-width: 32px; }
+.example-tab-strip.is-overflowing > .example-tab-viewport { grid-column: 2; grid-row: 1; }
+.example-tab-arrow-left { grid-column: 1; grid-row: 1; }
+.example-tab-arrow-right { grid-column: 3; grid-row: 1; }
+.example-tab-viewport { min-width: 0; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; padding-block: 2px; }
+.example-tab-strip .stroke-tab-list { width: max-content; min-width: 100%; flex-wrap: nowrap; }
+.example-tab-strip .stroke-tab-item { flex-shrink: 0; white-space: nowrap; }
 .example-tab-arrow { width: 32px; height: 32px; align-self: center; }
-.global-search > .example-tabs .stroke-tab-item { flex-shrink: 0; }
 .global-search > .example-tabs .stroke-tabs > .stroke-pill { margin: 10px 0 12px auto; }
 /* Limited vertical space belongs to the results, not the introductory copy.
    Keep title, search, tabs and paging visible; only the results scroll. */

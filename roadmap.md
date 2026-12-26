@@ -116,3 +116,7 @@
 
 ## Detail card container gaps
 - [x] Make the detail card's right gap equal to its left gap and the bottom gap the same; verified wide, narrow and back to wide.
+
+## Single-line detail tabs
+- [x] Reuse Search chevron scrolling for main detail and shared example tabs; verified 𠂆 and 他 at narrow/wide widths, scrolling without selection changes, and 25 focused tests.
+- [x] Hide the left chevron at the start and right chevron at the end, globally; verified both edges on the exact 𠂆 card and Search, with 26 focused tests passing.
