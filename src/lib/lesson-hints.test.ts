@@ -35,11 +35,18 @@ describe('lessonGlyphHint', () => {
     expect(hint.pinyin).toBe('cì');
     expect(hint.strokes).toBe(6);
   });
-  it('gives a stroke symbol no quick card', () => {
-    expect(lessonGlyphHint('㇐', false)).toBeNull();
+  it('opens exact stroke symbols with their recorded name reading and identity', () => {
+    const hint = lessonGlyphHint('㇇', false);
+    expect(hint?.search).toEqual({ tab: 'Strokes', id: 'Strokes:㇇' });
+    expect(hint?.pinyin).toBe('héng piě');
+    expect(hint?.spoken).toBe('横撇');
+    expect(hint?.meaning).toBe('Horizontal followed by a left-falling segment.');
+    expect(lessonGlyphHintById('Strokes:㇇', false)).toEqual(hint);
+    expect(lessonGlyphHints('㇇', false).map(row => row.id)).toEqual(['Strokes:㇇']);
   });
   it('keeps the lexical record as the head for a form that is also a stroke sample', () => {
     expect(lessonGlyphHint('一', false)!.kind).toBe('Characters');
+    expect(lessonGlyphHints('一', false).some(row => row.kind === 'Strokes')).toBe(false);
   });
 });
 
@@ -51,7 +58,7 @@ describe('lessonGlyphHintById', () => {
     expect(hint.search).toEqual({ tab: 'Characters', id: 'Characters:次' });
   });
   it('fails closed on a mismatched glyph, unknown kind or missing record', () => {
-    expect(lessonGlyphHintById('Characters:龘', false)).toBeNull();
+    expect(lessonGlyphHintById('Characters:A', false)).toBeNull();
     expect(lessonGlyphHintById('Words:次', false)).toBeNull();
     expect(lessonGlyphHintById('Characters', false)).toBeNull();
     expect(lessonGlyphHintById('Characters:次第', false)).toBeNull();

@@ -351,7 +351,7 @@ function HintCard({ glyph, word, radicals, currentReading, currentMeaning, onClo
   // Word rows lead with the entry's first sense; the rest sit behind its own "+N meanings" pill
   // (an HSK pill marks an assigned translation, which stays whole).
   const hintWordLead = (entry: HintWord) => wordEntryLead({ meaning: entry.meaning, kind: entry.search.tab, hsk: Boolean(entry.hsk) });
-  const kindLabel = (kind: string, variant?: string) => kind === 'Components' ? 'As a component' : kind === 'Radicals' ? variant ? 'As a radical variant' : 'As a radical' : 'As a character';
+  const kindLabel = (kind: string, variant?: string) => kind === 'Strokes' ? 'As a stroke' : kind === 'Components' ? 'As a component' : kind === 'Radicals' ? variant ? 'As a radical variant' : 'As a radical' : 'As a character';
   // Words first: when the tapped glyph is itself a one-character word (我), the word is the
   // popup's main entry — its reading, recording and HSK translation lead, and the separate
   // "As a word" row folds into the head. Multi-character words keep the glyph head and an
@@ -391,7 +391,7 @@ function HintCard({ glyph, word, radicals, currentReading, currentMeaning, onClo
     recordId: actionGlyph.id, glyph: actionHanzi,
     familyId: actionFamily?.id, formKey: actionFormKey,
   } : null, Boolean(actionGlyph));
-  const actionDecompositionAvailable = Boolean(actionTree && decompositionHasContent(actionTree.root, actionEnrichment));
+  const actionDecompositionAvailable = actionGlyph?.kind !== 'Strokes' && Boolean(actionTree && decompositionHasContent(actionTree.root, actionEnrichment));
   const hasCurrent = Boolean(currentGlyph || currentWord);
   // Replacing only the face/mode preserves the exact record, filters, variant and
   // history entry; the hint closes before the same card's writer is shown.

@@ -8,6 +8,7 @@ import { kindRankSource, usageRank, type RankSource } from './usage-frequency';
 import { glyphRecordInk } from './record-ink';
 import type { CardInk } from './card-ink';
 import type { CharacterScript } from './learning-preferences';
+import { strokeSpeech } from './stroke-names';
 
 /**
  * Data for the lesson hint card (components/tutor/lesson-hints.tsx): the short facts a
@@ -41,9 +42,9 @@ export type LessonGlyphHint = {
   ink: CardInk;
 };
 
-// Strokes never get a quick card (owner rule 2026-12-08): a stroke symbol resolves to nothing,
-// and a form shared with a stroke sample (一) lists only its lexical records.
-const ORDER: LibraryKind[] = ['Characters', 'Components', 'Radicals'];
+// Exact recorded stroke symbols are eligible too; lexical records keep priority for
+// shared forms such as 一, which must never inherit stroke-name pronunciation.
+const ORDER: LibraryKind[] = ['Characters', 'Components', 'Radicals', 'Strokes'];
 const KINDS = new Set<LibraryKind>(ORDER);
 
 /** Presentation comparison only: capitals do not change pronunciation; tones do.
@@ -84,6 +85,14 @@ export function groupHintReadings<T>(items: T[], readingFor: (item: T) => string
 
 function hintForEntry(kind: LibraryKind, entry: ReturnType<typeof libraryEntries>[number], includeTraditional: boolean, rankSource: RankSource = 'written'): LessonGlyphHint {
   const glyph = entry.hanzi;
+  if (kind === 'Strokes') {
+    const speech = strokeSpeech(entry);
+    return {
+      glyph, kind, id: entry.id, pinyin: speech.reading ?? entry.pinyin,
+      spoken: speech.name ?? '', meaning: entry.meaning, rank: null,
+      search: { tab: kind, id: entry.id }, ink: glyphRecordInk(entry, kind),
+    };
+  }
   const row = (kind === 'Characters' ? catalog.characters : kind === 'Components' ? catalog.components : catalog.radicals).find(item => item[0] === glyph);
   const info = glyphPresentation(glyph, kind, row?.[1] ?? '', row?.[2] ?? '');
   // Components with no own reading inherit their radical family's reading, as in reference cards.
@@ -136,6 +145,7 @@ export function lessonGlyphHints(glyph: string, includeTraditional: boolean, ran
   if (Array.from(glyph).length !== 1) return [];
   const out: LessonGlyphHint[] = [];
   for (const kind of ORDER) {
+    if (kind === 'Strokes' && out.length > 0) continue;
     const entry = libraryEntries(kind).find(item => item.hanzi === glyph);
     if (entry) out.push(hintForEntry(kind, entry, includeTraditional, rankSource));
   }
