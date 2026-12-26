@@ -152,6 +152,7 @@ describe('Radical grid card badges', () => {
     expect(screen.getByRole('button', { name: 'Bookmark 一' })).toBeVisible();
     expect(screen.getByRole('link', { name: 'Find similar to 一' })).toBeVisible();
     expect(screen.queryByRole('link', { name: 'Open words for 一' })).toBeNull();
+    // Section hiding is CSS-only; the browser check covers Grid and List.
   });
 
   it('removes In a character from a component Grid card', async () => {

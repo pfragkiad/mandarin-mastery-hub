@@ -2419,10 +2419,11 @@ html:root .library-minimal .word-card.has-side-rail:not(.record-row-card) { grid
 html:root .library-minimal .word-card.has-side-rail:not(.record-row-card) > .word-open { grid-row: 1; }
 html:root .library-minimal .word-card.has-side-rail:not(.record-row-card) > .card-side-rail { grid-row: 1; }
 html:root .library-minimal .word-card.has-side-rail:not(.record-row-card) > .word-card-bottom { grid-row: 2; }
-/* Minimal removes usage shortcuts in Grid, List and the portalled narrow List menu. Both recorded and absent
-   slots carry their section identity; drawing, breakdown, etymology and tile stamps stay. */
-html:root .library-minimal .word-card .card-source-action:not([data-card-section='decomposition'], [data-card-section='etymology'], [data-card-section='similar']),
-html:root .record-row-menu.library-minimal .card-source-action:not([data-card-section='decomposition'], [data-card-section='etymology'], [data-card-section='similar']),
+/* Minimal removes usage, Decomposition and Etymology in Grid, List and the portalled
+   narrow List menu, including unavailable slots. Only Find similar survives among the
+   section actions; Trace/Recall, bookmark and the primary Open action stay untouched. */
+html:root .library-minimal .word-card :is(.card-source-action, .card-source-unavailable):not([data-card-section='similar']),
+html:root .record-row-menu.library-minimal :is(.card-source-action, .card-source-unavailable):not([data-card-section='similar']),
 html:root .library-minimal .card-rail-usage { display: none; }
 
 /* Tone-change descriptions need more than the glyph navigator's five-em cap.
