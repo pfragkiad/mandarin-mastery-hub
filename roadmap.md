@@ -168,3 +168,7 @@
 ## Narrow List chevron placement
 - [x] Place the shared Open circle directly below Bookmark in narrow List rows; preserve roomy layouts.
 - [x] Checked Characters, Components, Radicals and Words/Phrases/Idioms at 833px, 390px and restored roomy widths in both modes; verified shared circle styling, complete menus and Open navigation.
+
+## Wrapped List pronunciation pairs
+- [x] Stack each translation below its own pinyin/audio when pairs move below Hanzi (owner’s revised choice), retaining roomy aligned columns.
+- [x] Reduce within-record divider opacity to 30%; verified 发 and 干 at 959px, 390px and restored roomy widths in Minimal and non-Minimal.

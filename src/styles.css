@@ -7987,7 +7987,7 @@ html:root .small-card-list .small-card-paired { display: grid; grid-template-col
 html:root .small-card-list .small-card-paired .paired-reading { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; align-items: center; row-gap: 0; padding-block: 5px; }
 html:root .small-card-list .small-card-paired .paired-reading:first-child { padding-top: 0; }
 html:root .small-card-list .small-card-paired .paired-reading:last-child { padding-bottom: 0; }
-html:root .small-card-list .small-card-paired .paired-reading + .paired-reading { border-top: 1px solid color-mix(in oklch, var(--border) 65%, transparent); }
+html:root .small-card-list .small-card-paired .paired-reading + .paired-reading { border-top: 1px solid color-mix(in oklch, var(--border) 30%, transparent); }
 html:root .small-card-list .small-card-paired .paired-reading-label { grid-column: 1; flex-wrap: wrap; }
 html:root .small-card-list .small-card-paired .paired-reading-meaning { grid-column: 2; }
 /* Quick card rows keep the row's own translation type (.lesson-hint-word-meaning). */
@@ -8221,9 +8221,16 @@ html:root .record-row-grid .record-row-card .catalog-entry-paired { display: gri
 html:root .record-row-grid .record-row-card .catalog-entry-paired .paired-reading { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; align-items: center; row-gap: 0; padding-block: 6px; }
 html:root .record-row-grid .record-row-card .catalog-entry-paired .paired-reading:first-child { padding-top: 0; }
 html:root .record-row-grid .record-row-card .catalog-entry-paired .paired-reading:last-child { padding-bottom: 0; }
-html:root .record-row-grid .record-row-card .catalog-entry-paired .paired-reading + .paired-reading { border-top: 1px solid color-mix(in oklch, var(--border) 65%, transparent); }
+html:root .record-row-grid .record-row-card .catalog-entry-paired .paired-reading + .paired-reading { border-top: 1px solid color-mix(in oklch, var(--border) 30%, transparent); }
 html:root .record-row-grid .record-row-card .catalog-entry-paired .paired-reading-label { grid-column: 1; flex-wrap: wrap; }
 html:root .record-row-grid .record-row-card .catalog-entry-paired .paired-reading-meaning { grid-column: 2; }
+/* Below Hanzi there is no page-wide reading column to align with. Keep each
+   translation directly below its own pronunciation using the shared pair elements. */
+@container library-record (max-width: 959px) {
+  html:root .record-row-grid .record-row-card .catalog-entry-paired { grid-template-columns: minmax(0, 1fr); }
+  html:root .record-row-grid .record-row-card .catalog-entry-paired .paired-reading { display: flex; flex-direction: column; align-items: flex-start; row-gap: 2px; }
+  html:root .record-row-grid .record-row-card .catalog-entry-paired .paired-reading-meaning { flex: 0 1 auto; }
+}
 html:root .record-row-grid .record-row-card:not(.is-row-expanded) .word-meaning > .translation-sense-text { display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; -webkit-line-clamp: 2; }
 html:root .record-row-grid .record-row-card.is-row-expanded .word-open > .word-meaning { display: grid; grid-template-columns: 24px minmax(0, 1fr); }
 html:root .record-row-grid .record-row-card .pinyin :is(.tile-speaker, .example-listen) svg { width: 16px; height: 16px; }
