@@ -120,3 +120,7 @@
 ## Single-line detail tabs
 - [x] Reuse Search chevron scrolling for main detail and shared example tabs; verified 𠂆 and 他 at narrow/wide widths, scrolling without selection changes, and 25 focused tests.
 - [x] Hide the left chevron at the start and right chevron at the end, globally; verified both edges on the exact 𠂆 card and Search, with 26 focused tests passing.
+
+## Search short-results layout
+- [x] Prevent remembered short heights from clipping results or pushing the pager outside the form; verified a 280px remembered height with one result and a larger result set.
+- [x] Match record forms' unblurred dimmed backdrop; verified auto/remembered height, narrow/wide and short viewports, including widening again; all seven Search tests pass.

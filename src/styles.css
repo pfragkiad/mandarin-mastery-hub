@@ -1440,7 +1440,7 @@ html:root :is(.tile-form.traditional-character,
    wide screen shows more rows instead of a short scrolled box. A dragged height (the inline
    --detail-sheet-height the resize handle writes) takes over until double-click / Home
    restores the automatic size. */
-.global-search[style*="--detail-sheet-height"] { height: min(var(--detail-sheet-height), calc(100dvh - 32px)); }
+.global-search[style*="--detail-sheet-height"] { height: min(max(var(--detail-sheet-height), var(--search-min-height, 0px)), calc(100dvh - 32px)); }
 .global-search > :not(.global-search-results) { flex-shrink: 0; }
 .global-search > .search-field { flex: 0 0 auto; }
 /* The typing box keeps a useful basis and the whole action group wraps below it when their

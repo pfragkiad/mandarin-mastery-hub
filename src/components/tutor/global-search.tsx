@@ -130,6 +130,37 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
   const pages = Math.max(1, Math.ceil(tabHits.length / density.size));
   const current = Math.min(page, pages);
   const hits = tabHits.slice((current - 1) * density.size, current * density.size);
+  // A remembered dragged height may predate today's controls or result wrapping.
+  // Reserve those controls plus one complete result, without changing matching,
+  // paging, or the learner's stored size. Observe real content, not fixed breakpoints.
+  useEffect(() => {
+    const sheet = resize.sheet.current;
+    if (!open || !sheet) return;
+    const measure = () => {
+      const style = getComputedStyle(sheet);
+      const flow = Array.from(sheet.children).filter((child): child is HTMLElement => child instanceof HTMLElement && getComputedStyle(child).position !== 'absolute' && getComputedStyle(child).display !== 'none');
+      const first = results.current?.querySelector<HTMLElement>('[role="option"]');
+      let resultMinimum = 0;
+      if (first && results.current) {
+        for (const child of Array.from(results.current.children)) {
+          if (child instanceof HTMLElement) resultMinimum += child.offsetHeight;
+          if (child === first) break;
+        }
+        resultMinimum += 2; // Result-box border; source grouping before the row stays visible.
+      }
+      const controls = flow.filter(child => child !== results.current).reduce((height, child) => height + child.offsetHeight, 0);
+      const minimum = controls + resultMinimum + Math.max(0, flow.length - 1) * parseFloat(style.rowGap) + parseFloat(style.paddingTop) + parseFloat(style.paddingBottom) + parseFloat(style.borderTopWidth) + parseFloat(style.borderBottomWidth);
+      sheet.style.setProperty('--search-min-height', `${Math.ceil(minimum)}px`);
+    };
+    measure();
+    if (typeof ResizeObserver === 'undefined') return;
+    const observer = new ResizeObserver(measure);
+    observer.observe(sheet);
+    for (const child of Array.from(sheet.children)) observer.observe(child);
+    const first = results.current?.querySelector('[role="option"]');
+    if (first) observer.observe(first);
+    return () => observer.disconnect();
+  }, [open, applied.query, active, hits.length, catalogVersion, resize.sheet]);
   useEffect(() => { if (page > pages) setPage(pages); }, [page, pages]);
   const changePage = (next: number) => {
     setPage(next);
@@ -154,7 +185,7 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
       navigate({ to: '/characters', search: { tab, id: `${tab}:${hit.hanzi}`, ...(hit.kind === 'Character' && (hit.matchedReading || hit.matchedMeaning) ? { q: applied.query, matchReading: hit.matchedReading } : {}) } });
     }
   };
-  return <Dialog open={open} onOpenChange={onOpenChange}><DialogContent ref={resize.sheet} style={resize.style} className="global-search"><DialogTitle className="font-display text-xl">Search everything</DialogTitle><DialogDescription>Words, characters, radicals, components, and phrases.</DialogDescription><form className="global-search-bar" onSubmit={e => { e.preventDefault(); apply(); }}><SearchBoxActionsContext.Provider value={{ history, onSelect: (term, mode) => { editQuery(term); setPy(mode === 'pinyin' || mode === 'exact' ? mode : 'any'); }, clear: () => editQuery(''), apply: changed ? <ApplyButton type="submit"/> : null }}><PinyinSearchInput autoFocus value={query} onChange={editQuery} py={py === 'any' ? undefined : py} onPyChange={next => setPy(next ?? 'any')} ariaLabel="Search everything" placeholder="Search Chinese, pinyin, or meaning…" onKeyDown={e => {
+  return <Dialog open={open} onOpenChange={onOpenChange}><DialogContent ref={resize.sheet} style={resize.style} className="global-search" overlayClassName="detail-sheet-overlay"><DialogTitle className="font-display text-xl">Search everything</DialogTitle><DialogDescription>Words, characters, radicals, components, and phrases.</DialogDescription><form className="global-search-bar" onSubmit={e => { e.preventDefault(); apply(); }}><SearchBoxActionsContext.Provider value={{ history, onSelect: (term, mode) => { editQuery(term); setPy(mode === 'pinyin' || mode === 'exact' ? mode : 'any'); }, clear: () => editQuery(''), apply: changed ? <ApplyButton type="submit"/> : null }}><PinyinSearchInput autoFocus value={query} onChange={editQuery} py={py === 'any' ? undefined : py} onPyChange={next => setPy(next ?? 'any')} ariaLabel="Search everything" placeholder="Search Chinese, pinyin, or meaning…" onKeyDown={e => {
       // Enter is handled here, not by form submission: browsers skip implicit
       // submission while the Apply button is disabled, which would stop Enter
       // from opening the first result of an already-applied search.
