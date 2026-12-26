@@ -35,6 +35,15 @@ const radical = (index: number) => {
 };
 
 describe('Radical grid card badges', () => {
+  it('opens the exact List record through its shared Open action, independently of the face', async () => {
+    const entry = radical(85);
+    const details = vi.fn();
+    const select = vi.fn();
+    render(<TooltipProvider><WorkspaceProvider><CatalogTile entry={entry} kind="Radicals" rowList selected={false} onSelect={select} onDetails={details}/></WorkspaceProvider></TooltipProvider>);
+    fireEvent.click(await screen.findByRole('button', { name: `Open details for ${entry.hanzi}` }));
+    expect(details).toHaveBeenCalledWith(entry.id, entry.matchedReading);
+    expect(select).not.toHaveBeenCalled();
+  });
   // Every Kangxi family has at least one character in the catalogue, so the "In a character"
   // badge said nothing on radical cards (owner choice) while the breakdown badge stays.
   it.each([undefined, <span key="start">Radicals</span>])('uses a click-only radical stamp in library and Start cards (header=%s)', async header => {
@@ -109,15 +118,15 @@ describe('Radical grid card badges', () => {
     expect(more?.textContent).not.toContain('rare');
     // The lead is complete (not cut), so the fold-out continues after it instead of repeating it.
     expect(more?.querySelector('li')?.textContent?.startsWith('2')).toBe(true);
-    // The narrow row keeps bookmark + menu outside; every action, including Trace/Recall,
-    // is available inside the menu. The old right-edge Details chevron is gone.
-    expect(screen.queryByRole('button', { name: 'Open details for 鲜' })).toBeNull();
+    // The narrow row keeps Open and bookmark outside; every secondary action stays
+    // inside the menu, independently of the row's Minimal presentation.
+    expect(screen.getByRole('button', { name: 'Open details for 鲜' })).toBeTruthy();
     expect(screen.queryByRole('link', { name: 'Trace 鲜' })).toBeNull();
     fireEvent.click(screen.getByRole('button', { name: 'More actions for 鲜' }));
     expect(screen.getByRole('link', { name: 'Trace 鲜' })).toBeTruthy();
     expect(screen.getByRole('link', { name: 'Recall 鲜' })).toBeTruthy();
     expect(screen.getByRole('button', { name: 'Bookmark 鲜' })).toBeTruthy();
-    expect(screen.queryByRole('button', { name: 'Open details for 鲜' })).toBeNull();
+    expect(screen.getByRole('button', { name: 'Open details for 鲜' })).toBeTruthy();
   });
 
   it('List search result for 了 liǎo leads with and folds out that secondary reading’s meanings, not le’s', async () => {

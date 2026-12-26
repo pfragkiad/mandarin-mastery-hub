@@ -4,8 +4,7 @@ import { Button } from '@/components/ui/button';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { translationSenses } from '@/lib/translation-senses';
 import { MeaningText } from './meaning-text';
-import { useWorkspace } from './workspace';
-import { useLibraryMinimal } from './library-minimal';
+import { CardDetailsAction } from './record-card-footer';
 
 /**
  * Shared parts of a library List row (Glyphs and Vocabulary), so both libraries keep one row:
@@ -135,14 +134,12 @@ export function RecordRowHeading({ enabled, header, tools }: { enabled: boolean;
   return enabled ? tools && <div className="record-row-heading">{tools}</div> : <>{header}</>;
 }
 
-/** List actions: a compact right-hand grid on roomy rows, bookmark + "⋯" on narrower ones.
+/** List actions: a compact right-hand grid on roomy rows, "⋯" + bookmark on narrower ones.
  * CSS chooses the layout from the results container's own width, never a device class. The
  * measured overflow guard still folds an overfull wide group. Narrow menus include Trace and
  * Recall as well as every section action; both branches reuse the cards' exact shared buttons,
  * so destinations, accessible names, missing-section markers and bookmarks never diverge. */
-export function RecordRowTools({ hanzi, bookmark, pinned, rest }: { hanzi: string; bookmark: ReactNode; pinned: ReactNode; rest: ReactNode }) {
-  const { preferences } = useWorkspace();
-  const gridMinimal = useLibraryMinimal(preferences.gridMinimal);
+export function RecordRowTools({ hanzi, bookmark, pinned, rest, onDetails }: { hanzi: string; bookmark: ReactNode; pinned: ReactNode; rest: ReactNode; onDetails: () => void }) {
   const ref = useRef<HTMLDivElement>(null);
   const [open, setOpen] = useState(false);
   const [compact, setCompact] = useState(false);
@@ -167,12 +164,15 @@ export function RecordRowTools({ hanzi, bookmark, pinned, rest }: { hanzi: strin
   }, [compact]);
   return <div className="record-row-tools" ref={ref}>
     {compact ? <>
-      {bookmark}
       <Popover open={open} onOpenChange={setOpen}>
         <PopoverTrigger asChild><Button variant="ghost" size="icon" className="card-rail-bookmark record-row-menu-trigger" aria-label={`More actions for ${hanzi}`} title="More actions"><MoreHorizontal aria-hidden="true"/></Button></PopoverTrigger>
         {/* Any chosen action navigates or opens a card, so the menu closes behind it. */}
-        <PopoverContent className={`record-row-menu${gridMinimal ? ' library-minimal' : ''}`} align="end" aria-label={`More actions for ${hanzi}`} onClick={() => setOpen(false)}>{pinned}{rest}</PopoverContent>
+        <PopoverContent className="record-row-menu" align="end" aria-label={`More actions for ${hanzi}`} onClick={() => setOpen(false)}>{pinned}{rest}</PopoverContent>
       </Popover>
-    </> : <>{pinned}{rest}{bookmark}</>}
+    </> : <div className="record-row-actions">{pinned}{rest}</div>}
+    {bookmark}
+    {/* Reuse the existing green circle unchanged; the slot supplies separation only.
+        Open stays outside the narrow menu and retains the caller's exact record callback. */}
+    <div className="record-row-open"><CardDetailsAction hanzi={hanzi} onDetails={onDetails}/></div>
   </div>;
 }

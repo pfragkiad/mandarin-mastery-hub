@@ -154,3 +154,7 @@
 ## Shared readings audio alignment
 - [x] Align All readings capsules after a shared pinyin column; verified identical left edges in wide and narrow forms.
 - [x] Preserve the shared 8px inline pinyin/audio gap in meanings and etymology; verified 的, 是的 and 此.
+
+## List Open action
+- [x] Reuse the shared circled Open control at the far edge with a wider gap/divider; exact record navigation verified.
+- [x] Keep all options in narrow ⋯ menus even in Minimal; verified all four glyph libraries and Words/Phrases/Idioms, roomy and narrow, both modes.

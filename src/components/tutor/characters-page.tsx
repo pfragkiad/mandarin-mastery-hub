@@ -736,6 +736,7 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
   const hasGridSideRail = hasSideRail && kind !== 'Strokes';
   const rowTools = <RecordRowTools
         hanzi={entry.hanzi}
+        onDetails={onDetails ? () => onDetails(entry.id, entry.matchedReading) : () => onSelect(entry.id)}
         bookmark={cardBookmark}
         pinned={<CardPracticeActions hanzi={entry.hanzi} practice={kind === 'Strokes' ? { stroke: entry.hanzi } : { character: entry.hanzi, ...(entry.radicalVariant ? { family: entry.kangxiIndex, variant: entry.radicalVariant } : {}) }}/>}
         rest={<>
