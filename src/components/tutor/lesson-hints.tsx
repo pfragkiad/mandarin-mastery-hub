@@ -522,7 +522,7 @@ function HintCard({ glyph, word, radicals, currentReading, currentMeaning, onClo
     <div className="lesson-hint-head">
       {/* The glyph wears its record's identity ink (record-ink.ts), the same as its library card:
           八 is gold whichever record the popup describes. */}
-      <span lang="zh-CN" className={`lesson-hint-glyph${traditional ? ' traditional-character' : ''} ${headInk}`.trim()}>{glyph}<CopyHanzi text={glyph}/></span>
+      <span lang="zh-CN" className={`lesson-hint-glyph${hint?.kind === 'Strokes' ? ' stroke-glyph-tile' : ''}${traditional ? ' traditional-character' : ''} ${headInk}`.trim()}>{glyph}<CopyHanzi text={glyph}/></span>
       <div className="lesson-hint-reading">
         {/* Reading + speaker, then the identity pills on the same line (as in decomposition
             rows) to save a row; the pills wrap below only when the line is too narrow. */}

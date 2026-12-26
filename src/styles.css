@@ -2128,7 +2128,8 @@ html:root .global-search-bar > .search-field.is-unified { flex: 1 0 100%; }
 .tile-hanzi-row { display: flex; align-items: center; flex-wrap: wrap; gap: 9px; min-width: 0; }
 .tile-form { display: inline-flex; align-items: center; justify-content: center; width: 1.34em; height: 1.34em; line-height: 1; border: 1px solid var(--border); border-radius: var(--form-radius); }
 /* Strokes grid cards: first tile wears Hanzi Writer stroke colour 0 (cyan); second tile draws the realistic brush outline. */
-.tile-form.stroke-glyph-tile { color: var(--component-ink-0); }
+/* Recorded stroke hint heroes share the library stroke tile's ink. */
+:is(.tile-form, .lesson-hint-glyph).stroke-glyph-tile { color: var(--component-ink-0); }
 .tile-form.stroke-drawing-tile { padding: 0.08em; color: var(--foreground); }
 .stroke-drawing-svg { width: 100%; height: 100%; display: block; fill: currentColor; }
 .radical-tile-forms { display: flex; align-items: center; flex-wrap: wrap; gap: 9px; min-width: 0; pointer-events: none; color: var(--muted-foreground); opacity: .7; }
