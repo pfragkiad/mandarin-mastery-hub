@@ -176,3 +176,9 @@
 ## One bookmark circle and one Open circle everywhere
 - [x] Small Grid/List cards reuse the shared Open action and bookmark circle; Grid rail icons use the same circle as List rows.
 - [x] Measured identical size, border, shape and icon size on List (1280/833), Grid (1017) and "In a word" small Grid (1017/390/1017) and small List; added a stylesheet guard test.
+
+## Central icon controls (bookmarks, audio circles)
+- [x] Detail heading, Start cards/rows, game result rows use the shared bookmark circle; old footer bookmark, game-row toggle and their styles deleted.
+- [x] Start shuffle button reuses the same quiet circle so it matches the bookmark beside it.
+- [x] Removed overridden/dead audio size rules; standalone speakers measure 32px everywhere checked; guard test lists the only permitted size rules.
+- [ ] Not checked in the browser: game result rows (Flashcards/Drawing) and hint popups.

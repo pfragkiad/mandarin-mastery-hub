@@ -29,7 +29,7 @@ import { TopicSelect } from "./topic-select";
 import { topicSelectionFacets } from '@/lib/topic-selection';
 import { formatStrokeRangeLabel } from "@/lib/stroke-range";
 import { GamePlayBar, GameResults, MissedTick, ReviewReason, toggleSkipped, useRoundEnd } from "./game-round";
-import { TileBookmark } from "./record-card-footer";
+import { RailBookmark } from "./record-card-footer";
 import { ExamplePronunciation } from "./example-pronunciation";
 import { MeaningText } from "./meaning-text";
 import { characterAudioRequest } from "@/lib/catalog-store";
@@ -525,7 +525,7 @@ export function DrawingGamePage({
                   <MeaningText text={prompt.meaning} />
                 </span>
                 <ReviewReason reason={reasons.get(entry.id) ?? "passed"} />
-                <TileBookmark recordId={entry.id} hanzi={prompt.hanzi} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)} />
+                <RailBookmark recordId={entry.id} hanzi={prompt.hanzi} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)} />
               </MissedTick>
             );
           })}

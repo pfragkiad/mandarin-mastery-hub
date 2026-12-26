@@ -256,7 +256,7 @@ export function BabelStoneCard({ item, selected, charMap, onDetails }: {
         <span className="word-meaning catalog-entry-meaning babelstone-variant-lines"><GraphicalRelationshipNotes query={{ partId: detailId }} limit={2} compact showReading={preferences.pinyin}/></span>
       </SentenceHints>
     </div>
-    <RecordCardFooter metadata={countLabel} hanzi={ariaGlyphLabel} bookmarked={false} onBookmark={() => undefined} footerRef={footerRef} hideBookmark hidePractice onDetails={() => onDetails(detailId)}/>
+    <RecordCardFooter metadata={countLabel} hanzi={ariaGlyphLabel} footerRef={footerRef} hidePractice onDetails={() => onDetails(detailId)}/>
   </article>;
 }
 

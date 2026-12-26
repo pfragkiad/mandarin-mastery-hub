@@ -44,11 +44,11 @@ it('shared writing actions retain the exact family-qualified variant and caller 
 });
 
 it('the card practice brush opens Practice in Trace', () => {
-  render(<RecordCardFooter metadata="" hanzi="好" bookmarked={false} onBookmark={vi.fn()}/>);
+  render(<RecordCardFooter metadata="" hanzi="好"/>);
   expect(screen.getByRole('link', { name: 'Trace 好' }).getAttribute('href')).toBe('/strokes?character=%E5%A5%BD&mode=trace');
 });
 it('the Expert action still opens Practice in Recall', () => {
-  render(<RecordCardFooter metadata="" hanzi="好" bookmarked={false} onBookmark={vi.fn()}/>);
+  render(<RecordCardFooter metadata="" hanzi="好"/>);
   expect(screen.getByRole('link', { name: 'Recall 好' }).getAttribute('href')).toBe('/strokes?character=%E5%A5%BD&mode=recall');
 });
 it('shared writing actions retain an exact stroke target rather than substituting a character', () => {
@@ -57,7 +57,7 @@ it('shared writing actions retain an exact stroke target rather than substitutin
   expect(screen.getByRole('link', { name: 'Recall ㇐' }).getAttribute('href')).toBe('/strokes?stroke=%E3%87%90&mode=recall');
 });
 it('stroke cards without a recorded representative keep disabled slashed writing actions', () => {
-  render(<RecordCardFooter metadata="" hanzi="㇘" practice={{ stroke: '㇘' }} bookmarked={false} onBookmark={vi.fn()} hideBookmark onDetails={vi.fn()}/>);
+  render(<RecordCardFooter metadata="" hanzi="㇘" practice={{ stroke: '㇘' }} onDetails={vi.fn()}/>);
   for (const mode of ['Trace', 'Recall']) {
     const button = screen.getByRole('button', { name: `${mode} ㇘` });
     expect(button).toBeDisabled();
@@ -68,7 +68,7 @@ it('stroke cards without a recorded representative keep disabled slashed writing
 });
 it('full cards open their exact detail through the primary action and keep practice destinations', () => {
   const open = vi.fn();
-  render(<RecordCardFooter metadata="" hanzi="好" bookmarked={false} onBookmark={vi.fn()} hideBookmark onDetails={open}/>);
+  render(<RecordCardFooter metadata="" hanzi="好" onDetails={open}/>);
   expect(screen.getByRole('link', { name: 'Trace 好' }).getAttribute('href')).toBe('/strokes?character=%E5%A5%BD&mode=trace');
   expect(screen.getByRole('link', { name: 'Recall 好' }).getAttribute('href')).toBe('/strokes?character=%E5%A5%BD&mode=recall');
   screen.getByRole('button', { name: 'Open details for 好' }).click();
@@ -104,7 +104,7 @@ it('a section with nothing recorded keeps its slot as an inert crossed-out icon'
 });
 
 it('a glyph with no recorded handwriting outline keeps Trace and Recall in place but disabled', () => {
-  render(<RecordCardFooter metadata="" hanzi="㝛" bookmarked={false} onBookmark={vi.fn()} hideBookmark onDetails={vi.fn()}/>);
+  render(<RecordCardFooter metadata="" hanzi="㝛" onDetails={vi.fn()}/>);
   expect(screen.getByRole('button', { name: 'Trace 㝛' })).toBeDisabled();
   expect(screen.getByRole('button', { name: 'Recall 㝛' })).toBeDisabled();
   for (const label of ['Trace 㝛', 'Recall 㝛']) {

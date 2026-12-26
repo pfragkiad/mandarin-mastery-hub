@@ -522,7 +522,7 @@ html .workspace.is-collapsed .help-link svg:last-child { display: none; }
 /* "Meaning unattested…" dictionary notes: grey italics wherever a meaning is drawn, at that surface's own size. */
 .meaning-unattested { font-style: italic; font-weight: 400; color: var(--muted-foreground); }
 .meaning-missing { font-size: 11px; font-style: italic; color: var(--muted-foreground); }
-.practice-kind { display: inline-flex; align-items: center; line-height: 1; margin-left: auto; border: 1px solid var(--border); border-radius: 999px; padding: 3px 9px; font-size: 8px; letter-spacing: 1px; text-transform: uppercase; color: var(--muted-foreground); }.practice-listen { width: 28px; height: 28px; margin-left: -4px; color: var(--muted-foreground); }.practice-text .practice-listen { align-self: center; margin-left: -3px; transform: translateY(3px); }.practice-intro .practice-text .practice-listen { transform: translateY(1px); }.practice-listen:not(:disabled):hover { color: var(--primary); }.audio-tts-only { opacity: .55; }.audio-tts-only:disabled, .audio-tts-only:disabled:hover { opacity: .35; cursor: default; pointer-events: none; }
+.practice-kind { display: inline-flex; align-items: center; line-height: 1; margin-left: auto; border: 1px solid var(--border); border-radius: 999px; padding: 3px 9px; font-size: 8px; letter-spacing: 1px; text-transform: uppercase; color: var(--muted-foreground); }.practice-listen { color: var(--muted-foreground); }.practice-text .practice-listen { align-self: center; margin-left: -3px; transform: translateY(3px); }.practice-intro .practice-text .practice-listen { transform: translateY(1px); }.practice-listen:not(:disabled):hover { color: var(--primary); }.audio-tts-only { opacity: .55; }.audio-tts-only:disabled, .audio-tts-only:disabled:hover { opacity: .35; cursor: default; pointer-events: none; }
 .picker-group { margin-bottom: 4px; }
 .picker-label { display: block; font-size: 9px; letter-spacing: 1px; text-transform: uppercase; color: var(--muted-foreground); margin-bottom: 9px; }
 .character-picker.compact { gap: 6px; }
@@ -732,7 +732,7 @@ html:root .glyph-usage-example .example-card-meta > .small-card-target {
 .glyph-usage-reference .glyph-usage-meaning { min-width: 0; overflow-wrap: anywhere; }
 .glyph-usage-reference > a { font-size: 18px; color: var(--primary); }
 .example-pinyin-row, .sentence-pinyin:has(.example-listen) { display: flex; align-items: center; gap: 10px; }
-.example-listen { width: 32px; height: 32px; flex: none; }
+.example-listen { flex: none; }
 .example-listen svg { width: 14px; height: 14px; }
 .example-audio-error { font-size: 11px; color: var(--foreground); }
 .glyph-usage-reference .pinyin { font-size: 13px; }
@@ -1211,11 +1211,6 @@ html:root .catalog-detail-top-row > .catalog-detail-pinyin-row { row-gap: 3px; }
 .catalog-detail-glyph-row:is(.has-corner-above-reading, .has-state-corner) .catalog-detail-pinyin-row > .catalog-detail-pills { flex-basis: 100%; min-width: 0; }
 .catalog-detail-pills.has-state-control { flex-wrap: wrap; justify-content: flex-end; max-width: 100%; }
 .catalog-detail-state { margin-left: auto; flex: none; display: inline-flex; align-items: center; gap: 8px; }
-/* Prominent top-right bookmark on detail forms, top-aligned with the pinyin + pills row. */
-html .catalog-detail-state > .detail-bookmark-action { flex: none; width: 30px; height: 28px; padding: 0; }
-html .catalog-detail-state > .detail-bookmark-action > svg { width: 22px; height: 22px; }
-html:root .catalog-detail-state > .detail-bookmark-action { width: 34px; height: 32px; }
-html:root .catalog-detail-state > .detail-bookmark-action > svg { width: 24px; height: 24px; }
 .tile-traditional-badge { position: absolute; top: 6px; right: 32px; font-size: 9px; line-height: 14px; padding: 0 5px; letter-spacing: .2px; border-radius: 999px; border: 1px solid color-mix(in oklch, var(--traditional) 45%, transparent); background: var(--card); z-index: 1; }
 .catalog-entry:has(.tile-traditional-badge) > strong { margin-top: 10px; }
 .catalog-entry:not(:has(.catalog-source-icon)) .tile-traditional-badge { right: 10px; }
@@ -1460,7 +1455,7 @@ html .global-search.global-search-expanded { --detail-sheet-default-width: 1040p
    "héng piě wān gōu") must be pinned left explicitly. */
 .word-character .pinyin { display: flex; align-items: center; gap: 8px; min-width: 0; text-align: left; }
 .word-character .pinyin-text { min-width: 0; }
-.tile-speaker { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; margin-block: -4px; flex: none; border-radius: var(--control-radius); color: var(--foreground); cursor: pointer; }
+.tile-speaker { display: inline-flex; align-items: center; justify-content: center; margin-block: -4px; flex: none; color: var(--foreground); cursor: pointer; }
 .tile-speaker svg { width: 11px; height: 11px; }
 .tile-speaker:not([aria-disabled='true']):hover { color: var(--primary); background: color-mix(in oklab, var(--primary) 10%, transparent); }
 .tile-speaker[aria-disabled='true'] { color: var(--muted-foreground); cursor: default; }
@@ -1608,7 +1603,7 @@ html:root .kangxi-identity-rows { margin-top: 8px; }
 .kangxi-identity-item .pinyin { min-width: 0; overflow-wrap: anywhere; }
 .kangxi-identity-meaning { font-size: 13px; color: var(--foreground); }
 .kangxi-identity-badge { font-size: 8px; }
-.decomposition-facts { flex: 1; min-width: 0; font-size: 0.78rem; color: var(--muted-foreground); line-height: 1.4; display: flex; flex-direction: column; gap: 2px; align-items: flex-start; }.decomposition-facts-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }.decomposition-facts .pinyin { font-size: inherit; color: var(--terracotta); }.decomposition-facts .decomposition-meaning { color: var(--foreground); }.decomposition-pronunciation { display: inline-flex; align-items: center; gap: 8px; vertical-align: baseline; white-space: nowrap; }.decomposition-pronunciation .decomposition-listen { transform: translateY(-1px); }.decomposition-listen { width: 30px; height: 30px; min-width: 30px; margin-left: 0; color: var(--foreground); }.decomposition-listen svg { width: 13px; height: 13px; }.decomposition-listen:not(:disabled):hover { color: var(--primary); }
+.decomposition-facts { flex: 1; min-width: 0; font-size: 0.78rem; color: var(--muted-foreground); line-height: 1.4; display: flex; flex-direction: column; gap: 2px; align-items: flex-start; }.decomposition-facts-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }.decomposition-facts .pinyin { font-size: inherit; color: var(--terracotta); }.decomposition-facts .decomposition-meaning { color: var(--foreground); }.decomposition-pronunciation { display: inline-flex; align-items: center; gap: 8px; vertical-align: baseline; white-space: nowrap; }.decomposition-pronunciation .decomposition-listen { transform: translateY(-1px); }.decomposition-listen { color: var(--foreground); }.decomposition-listen svg { width: 13px; height: 13px; }.decomposition-listen:not(:disabled):hover { color: var(--primary); }
 /* Slash-separated Hanzi names for strokes the source records with two alternatives (心's 斜钩 / 卧钩). */
 .decomposition-ambiguous-glyphs { display: inline-flex; align-items: center; gap: 4px; }
 .decomposition-ambiguous-alt { display: inline-flex; align-items: center; gap: 4px; }
@@ -1648,7 +1643,7 @@ html:root .kangxi-identity-rows { margin-top: 8px; }
 /* Start card header: category identity on the left, independent reroll and Save
    on the right. Record navigation stays on the footer Details action. */
 .discovery-card-top { justify-content: flex-start; }
-.discovery-card-top > .discovery-shuffle { margin-left: auto; border: 1px solid var(--border); border-radius: var(--control-radius); }
+.discovery-card-top > .discovery-shuffle { margin-left: auto; }
 .discovery-tile-heading { display: flex; align-items: center; gap: 10px; min-width: 0; color: var(--foreground); }
 .discovery-tile-heading .stat-icon { width: 34px; height: 34px; font-size: 20px; transition: background-color .2s ease, transform .2s ease; }
 /* Start random cards wear the sidebar's section icons (section-icons.ts); size the
@@ -1675,7 +1670,6 @@ html:root .kangxi-identity-rows { margin-top: 8px; }
 /* Start random cards: the Save toggle sits at the far right of the pinyin line, like the
    bookmark on Comfortable library cards. */
 .discovery-record-pinyin > .discovery-bookmark { margin-left: auto; }
-.discovery-bookmark svg { width: 22px; height: 22px; }
 /* Phone row parts (see "Start random rows" below) stay mounted in both layouts, but only the
    small-screen media query reveals them; otherwise the full card repeats its section heading,
    count and sampled glyph beside its own header. The small-screen rules below restore display. */
@@ -3220,7 +3214,7 @@ html:root .discovery-tile { padding: 20px; row-gap: 12px; }
 html:root .discovery-tile-count strong { font-size: 24px; }
 html:root .discovery-tile-count span { font-size: var(--ui-label-size); }
 html:root .discovery-record-pinyin .pinyin { font-size: var(--ui-control-size); line-height: 1.6; }
-html:root :is(.discovery-tile-top, .discovery-record-pinyin) > button { width: 40px; height: 40px; }
+html:root :is(.discovery-tile-top, .discovery-record-pinyin) > button:not(.card-rail-bookmark) { width: 40px; height: 40px; }
 html:root .discovery-tile-record .overview-record-link > strong { font-size: 48px; min-height: 76px; }
 html:root .discovery-tile-record .overview-record-link > strong.is-long { font-size: 32px; }
 html:root .discovery-tile-record .overview-record-link h2 { font-size: var(--ui-control-size); line-height: 1.6; display: block; overflow: visible; }
@@ -3294,8 +3288,7 @@ html:root .filter-bar .reuse-filter { flex-shrink: 1; min-width: 0; }
 .library-list-view .word-card .word-card-bottom { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 12px; margin: 0 24px; height: auto; min-height: 62px; font-size: 12px; }
 .library-list-view .word-card .word-card-bottom > span { white-space: normal; overflow: visible; }
 .library-list-view .word-card .component-reuse-label { font-size: 12px; }
-.library-list-view .tile-speaker { width: 34px; height: 34px; margin-block: 0; }
-.library-list-view .tile-speaker svg { width: 17px; height: 17px; }
+.library-list-view .tile-speaker { margin-block: 0; }
 .library-list-view .catalog-card .catalog-source-icon { width: 17px; height: 17px; }
 @media (max-width: 850px) {
   .library-list-view .word-card .word-meaning { font-size: 18px; }
@@ -3379,9 +3372,6 @@ html:root {
 /* Match hit targets and actual SVG sizes; preserve each control's availability,
    colours and recorded pronunciation pipeline. */
 :is(.sentence, .glyph-usage-reference, .kangxi-identity-item, .decomposition-part, .vocabulary-part-facts, .stroke-component-heading) :is(.example-listen, .decomposition-listen) {
-  width: var(--reference-audio-size);
-  height: var(--reference-audio-size);
-  min-width: var(--reference-audio-size);
   margin: 0;
   transform: none;
 }
@@ -4171,10 +4161,6 @@ button.recall-reveal-hit:hover { background: transparent; }
 /* Radical + Traditional forms use the merged identity ink, like their form tiles. */
 html .practice-title-glyph.is-radical.is-traditional { color: var(--trad-radical); }
 .practice-reading-line { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 0; }
-/* The reading line's speaker is the standard audio control: same plain icon, same
-   muted colour and hover-to-primary behaviour as every other .practice-listen. Only the
-   hit target grows here because the reading line sets 18px text. */
-.practice-reading-line .practice-listen { width: 32px; height: 32px; }
 .practice-reading-dot { color: var(--muted-foreground); }
 .practice-reading-line .practice-translation { display: inline; width: auto; margin: 0; line-height: 1.5; font-weight: 400; color: var(--foreground); overflow-wrap: anywhere; }
 .practice-reading-line .practice-pills { margin-left: auto; }
@@ -4307,12 +4293,9 @@ html:root .practice-progress-row .stroke-progress-tile .stroke-pinyin { font-siz
   html .stroke-progress-sep { display: none; }
   /* The rank and word position take their own line under the reading, left-aligned. */
   html:root .practice-progress-row .stroke-progress-tile .stroke-pinyin { font-size: 12px; white-space: normal; text-overflow: clip; }
-  .practice-progress-row :is(.word-strip-tile, .stroke-progress-tile) .tile-speaker { width: 20px; height: 20px; }
 }
 /* The strip's speaker is the shared embedded-tile speaker (.tile-speaker), sized to sit beside
    the reading without crowding it; Comfortable gives it a little more room. */
-html:root .word-strip-tile .tile-speaker, html:root .stroke-progress-tile .tile-speaker { width: 26px; height: 26px; }
-html:root .word-strip-tile .tile-speaker svg, html:root .stroke-progress-tile .tile-speaker svg { width: 16px; height: 16px; }
 /* Unfocused strip tiles: the frame is a box, and the whole tile stays the select target through
    an invisible button underneath it. The head sits above that button but lets clicks fall
    through, except on the speaker — so hearing a character never selects it. */
@@ -4650,8 +4633,6 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-radical.
    give them a readable 6px separation instead. */
 /* Compact footers carry the same labelled Details/Trace/Recall buttons as Comfortable,
    shrunk to Compact scale; the bookmark stays an icon at the row's right end. */
-.library-page .word-card .card-footer-bookmark { width: 25px; height: 25px; margin-left: auto; }
-.library-page .word-card .card-footer-bookmark svg { width: 12px; height: 12px; }
 /* Whenever a card is too narrow for Details / Trace / Recall plus the bookmark on one line
    (two-column phone cards, or a font that draws the labels wider than expected), the
    buttons wrap onto a second line (6px between lines too) instead of squeezing the
@@ -4660,12 +4641,8 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-radical.
 /* The actions take the row's remaining width (flex-basis 0) so the bookmark never drops
    onto a line of its own: it stays beside the last line of buttons, bottom-aligned. */
 .library-page .word-card .word-card-bottom { flex-wrap: nowrap; }
-.library-page .word-card .card-footer-bookmark { flex-shrink: 0; align-self: flex-end; }
 /* Up to 640px Compact cards sit two per row at 250–285px, so the buttons tighten enough
    for Details / Trace / Recall and the bookmark to share one line there. */
-@media (max-width: 640px) {
-  .library-page .word-card .card-footer-bookmark { width: 22px; }
-}
 /* Metadata that opens the label row (no category word before it) needs no dot offset. */
 .word-card .word-level-wrap > .card-top-meta.is-lead { margin-left: 0; }
 /* Compact cards: the top row is only as tall as its labels and any extra row height goes
@@ -4746,10 +4723,8 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-radical.
 .game-missed-reason { justify-self: end; padding: 2px 10px; border-radius: 999px; font-size: 12px; white-space: nowrap; }
 .game-missed-reason.is-passed { color: var(--grade-low); background: color-mix(in oklab, var(--grade-low) 16%, transparent); }
 .game-missed-reason.is-guided { color: var(--grade-good); background: color-mix(in oklab, var(--grade-good) 16%, transparent); }
-/* Results-row Save matches the library cards' bookmark: a 36px box with a 22px
-   icon, large enough to read and tap beside the missed-entry rows. */
-.game-missed .tile-bookmark { justify-self: end; width: 36px; height: 36px; }
-.game-missed .tile-bookmark svg { width: 22px; height: 22px; }
+/* Results rows only place the shared bookmark circle at the row's right end. */
+.game-missed .card-rail-bookmark { justify-self: end; }
 .game-missed li { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; align-items: center; column-gap: 16px; padding: 10px 16px; }
 .game-missed li + li { border-top: 1px solid var(--border); }
 .game-missed li.is-skipped > :not(button[role='checkbox']) { opacity: .45; }
@@ -4773,7 +4748,7 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-radical.
   .game-missed.is-sounds { grid-template-columns: auto minmax(0, 1fr); }
   .game-missed:is(.is-cards, .is-drawn) { grid-template-columns: auto auto minmax(0, 1fr) auto; }
   .game-missed:is(.is-cards, .is-drawn) .game-missed-reading { grid-column: 3; }
-  .game-missed:is(.is-cards, .is-drawn) .tile-bookmark { grid-column: 4; grid-row: 1; }
+  .game-missed:is(.is-cards, .is-drawn) .card-rail-bookmark { grid-column: 4; grid-row: 1; }
   .game-missed.is-drawn .game-missed-reason { grid-column: 3; justify-self: start; }
   .game-missed li { row-gap: 2px; column-gap: 12px; padding: 10px 12px; }
   .game-missed.is-sounds :is(.game-missed-note, .game-missed-correct) { grid-column: 2; text-align: left; }
@@ -4829,7 +4804,7 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-radical.
      end at the row's right edge, but their visible marks sat at three different insets because each
      box centres its own icon while the filled Details button shows its own box. Flex-end puts every
      right-edge glyph flush on that same edge, so arrow, bookmark and Details read as one column. */
-  html:root .overview-discovery-row :is(.discovery-row-chevron, .discovery-record-pinyin > .discovery-bookmark) { justify-content: flex-end; }
+  html:root .overview-discovery-row .discovery-row-chevron { justify-content: flex-end; }
   /* Open row: the detail sits under the row text (icon 54px + 14px gap); the hanzi is
      already on the row line, so the card's big hanzi and the sound syllable are hidden. */
   html:root .overview-discovery-row .discovery-tile-body { display: none; }
@@ -4862,7 +4837,6 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-radical.
   @container (max-width: 340px) {
     html:root .overview-discovery-row .discovery-row-main .stat-icon { display: none; }
     html:root .overview-discovery-row .discovery-tile-top { gap: 6px; }
-    html:root .overview-discovery-row .discovery-tile-top > .discovery-shuffle { width: 36px; height: 36px; }
     html:root .overview-discovery-row .discovery-row-chevron { width: 36px; height: 36px; }
   }
   /* The Start games rows below share these row sizes in both display sizes (icon tile, name,
@@ -5015,14 +4989,12 @@ html .game-setup :is(.filter-select, .saved-filter-toggle) { height: var(--game-
 /* Recall + bookmark (.card-actions-tail) never split: the group takes the rest of the row,
    so the bookmark stays at its right end on one line or beside Recall on the second. */
 .library-page .word-card .card-labelled-actions .card-actions-tail { display: flex; flex: 1 0 auto; align-items: center; gap: inherit; min-width: 0; }
-.library-page .word-card .card-labelled-actions .card-bookmark-icon { margin-left: auto; width: 40px; min-width: 40px; padding: 0; }
-.library-page .word-card .card-labelled-actions .card-bookmark-icon svg { width: 19px; height: 19px; }
 /* A stacked Comfortable body has the whole card width, so its translation is never clamped. */
 .library-page .library-list-view .word-card .word-open[data-stacked] .catalog-entry-meaning { display: block; -webkit-line-clamp: unset; overflow: visible; }
 /* Phones: tighter labelled buttons so Details / Trace / Recall and the bookmark share one row. */
 @media (max-width: 500px) {
   .library-page .word-card .card-labelled-actions { flex-wrap: nowrap; gap: 6px; }
-  .library-page .word-card .card-labelled-actions [data-ui-button]:not(.card-bookmark-icon) { padding-inline: 9px; gap: 5px; min-width: 0; }
+  .library-page .word-card .card-labelled-actions [data-ui-button] { padding-inline: 9px; gap: 5px; min-width: 0; }
 }
 
 /* Detail facts: the rank value is a stat value like Strokes/Radical, so it takes the dd's size
@@ -5336,8 +5308,6 @@ html:root .lesson-hint-body > .hint-record-actions > :is(a, button) { width: 100
 .lesson-hint-pill.is-current { color: var(--primary); border-color: color-mix(in oklab, var(--primary) 40%, transparent); }
 .lesson-hint-pinyin { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0 2px; white-space: nowrap; }
 .lesson-hint-card .lesson-hint-head .lesson-hint-pinyin .pinyin { font-size: 17px; line-height: 1.3; }
-.lesson-hint-pinyin .example-listen { width: 30px; height: 30px; }
-.lesson-hint-pinyin .example-listen svg { width: 18px; height: 18px; }
 .lesson-hint-meaning { font-size: var(--hint-text-size); line-height: var(--hint-text-line); margin: 0; overflow-wrap: anywhere; }
 .lesson-hint-meaning.is-absent { color: var(--muted-foreground); }
 .lesson-hint-facts { font-size: 12px; color: var(--muted-foreground); margin: 0; }
@@ -5400,8 +5370,6 @@ html:root .word-card .word-meaning > .more-readings-badge { margin-left: 0; }
 .lesson-hint-word[data-meaning-below] .lesson-hint-word-meaning { grid-area: meaning; }
 .lesson-hint-word-hanzi { font-family: var(--font-hanzi); font-size: 20px; line-height: 1.2; border-radius: var(--control-radius); padding: 0 2px; }
 .lesson-hint-word-row .pinyin { font-size: 13px; }
-.lesson-hint-word-row .example-listen { width: 28px; height: 28px; }
-.lesson-hint-word-row .example-listen svg { width: 15px; height: 15px; }
 .lesson-hint-word-meaning { min-width: 0; font-size: 13px; font-weight: 400; line-height: var(--hint-text-line); overflow-wrap: anywhere; }
 .lesson-hint-open { align-self: flex-end; display: inline-flex; align-items: center; gap: 4px; font-size: var(--hint-text-size); font-weight: 600; color: var(--primary); text-decoration: none; padding: 4px 10px; border-radius: 999px; transition: background .12s ease; }
 .lesson-hint-open:hover, .lesson-hint-open:focus-visible { background: color-mix(in oklch, var(--primary) 12%, transparent); outline: none; }
@@ -5410,7 +5378,6 @@ html:root .word-card .word-meaning > .more-readings-badge { margin-left: 0; }
 .lesson-term.is-lg .lesson-hanzi { font-size: 32px; }
 .lesson-term-reading { display: inline-flex; align-items: center; white-space: nowrap; }
 .lesson-term-reading .pinyin { font-size: 14px; }
-.lesson-term-reading .example-listen { width: 32px; height: 32px; }
 .lesson-term-meaning { flex-basis: 100%; font-size: 14px; line-height: 1.5; }
 .lesson-priority { min-width: 24px; height: 24px; display: grid; place-items: center; border-radius: 999px; font-size: 12px; font-weight: 600; border: 1px solid var(--border); color: var(--muted-foreground); }
 .lesson-priority.is-a { color: var(--primary); border-color: color-mix(in oklab, var(--primary) 45%, transparent); }
@@ -6160,9 +6127,6 @@ a.howell-glyph:hover, a.howell-glyph:focus-visible { border-color: var(--card-in
 .howell-glyph.is-self { border-style: dashed; }
 .howell-glyph-reading { display: inline-flex; align-items: center; gap: 1px; font-size: 11px; color: var(--muted-foreground); }
 .howell-glyph-reading .pinyin { font-size: 11px; }
-/* Size only inline speakers, never other controls inside a reading wrapper. */
-.howell-glyph-reading button.example-listen { width: 20px; height: 20px; }
-.howell-glyph-reading button.example-listen svg { width: 12px; height: 12px; }
 html:root .howell { font-size: 15px; }
 html:root .howell-label { font-size: 11px; }
 html:root .howell-glyph { font-size: var(--etymology-glyph-size); }
@@ -7214,13 +7178,7 @@ html :is(.practice-progress-row > .stroke-progress-tile, .word-strip-picker > :i
 html .practice-progress-row .stroke-progress-head { flex-wrap: wrap; row-gap: 0; }
 /* One shared reading rhythm for decomposition, radical metadata and practice cards. */
 .decomposition-facts-row, .decomposition-pronunciation { gap: var(--decomposition-reading-gap); }
-html .practice-progress-row .stroke-progress-head .tile-speaker {
-  width: var(--reference-audio-size); height: var(--reference-audio-size);
-  min-width: var(--reference-audio-size); margin: 0;
-}
-html .practice-progress-row .stroke-progress-head .tile-speaker svg {
-  width: var(--reference-audio-icon-size); height: var(--reference-audio-icon-size);
-}
+html .practice-progress-row .stroke-progress-head .tile-speaker { margin: 0; }
 /* Only a word position needs the optional top row; rank follows the speaker below. */
 .word-strip-tile, .stroke-progress-tile { grid-template-areas: "meta meta" "pic head" "pic mean" "pic sub" "pic bar"; grid-template-rows: auto auto auto auto auto; }
 .stroke-progress-meta { grid-area: meta; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; min-width: 0; margin-bottom: 4px; font-weight: 400; }
@@ -7425,8 +7383,6 @@ html:root :is(.tile-speaker, .example-listen, .decomposition-listen, .practice-l
 
 /* Bordered audio groups need the detail heading's breathing room, not the bare speaker gap. */
 html:root :is(.word-character .pinyin, .multi-reading-part):has(> .catalog-detail-audio-group) { column-gap: var(--pronunciation-group-gap); }
-/* Embedded speakers share the capsule's interior geometry, not the standalone target. */
-html:root .catalog-detail-audio-group > .tile-speaker { width: 26px; min-width: 26px; height: 26px; margin: 0; }
 
 /* Standalone pronunciation controls share one border everywhere: Start greetings,
    examples, Practice and game reviews. Capsules own the border for grouped controls,
@@ -7489,10 +7445,7 @@ html:root .practice-kind.practice-kind {
 
 /* Identity pills that no longer fit beside the reading sit below the translation
    (record-detail-title.tsx), keeping pinyin + audio directly above the meaning. */
-/* The detail bookmark wears the same thin border as the audio capsule and the card-side buttons. */
-html:root .catalog-detail-state > .detail-bookmark-action { width: 36px; height: 36px; border: 1px solid var(--border); }
-html:root .catalog-detail-state > .detail-bookmark-action > svg { width: 20px; height: 20px; }
-.detail-bookmark-action, .card-rail-bookmark, .tile-bookmark, .discovery-bookmark { position: relative; overflow: visible; }
+.card-rail-bookmark { position: relative; overflow: visible; }
 .bookmark-count { position: absolute; top: 0; right: 0; transform: translate(46%, -46%); display: grid; place-items: center; min-width: 16px; height: 16px; box-sizing: border-box; color: var(--primary); background: color-mix(in oklab, var(--primary) 15%, var(--card)); border: 1px solid var(--primary); padding: 0 3px; border-radius: 999px; font-size: 10px; font-weight: 600; line-height: 1; pointer-events: none; }
 /* Small reference bookmarks have a padded header hit area: anchor to their icon,
    not the top of the card, while retaining the existing absolute button placement. */
@@ -8214,7 +8167,6 @@ html:root .record-row-grid .record-row-card .catalog-entry-paired .paired-readin
 }
 html:root .record-row-grid .record-row-card:not(.is-row-expanded) .word-meaning > .translation-sense-text { display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; -webkit-line-clamp: 2; }
 html:root .record-row-grid .record-row-card.is-row-expanded .word-open > .word-meaning { display: grid; grid-template-columns: 24px minmax(0, 1fr); }
-html:root .record-row-grid .record-row-card .pinyin :is(.tile-speaker, .example-listen) svg { width: 16px; height: 16px; }
 html:root .record-row-grid .record-row-card > .record-row-toggle:is(:hover, :focus-visible) { color: var(--primary); }
 html:root .record-row-grid .record-row-card > .catalog-card-audio-error { grid-column: 1 / -1; }
 html:root .record-row-grid .record-row-card > .record-row-senses { grid-column: 1 / 4; grid-row: 3; list-style: none; margin: 0; padding: 0 0 2px; display: grid; grid-template-columns: 24px minmax(0, 1fr); row-gap: 6px; font-size: var(--small-card-meaning-size); font-weight: var(--small-card-meaning-weight); line-height: var(--small-card-meaning-line); color: var(--foreground); }

@@ -436,7 +436,7 @@ export function WordCard({ word, rowList = false, list = false, initiallyOpen = 
       <RecordRowToggle hanzi={word.hanzi} open={rowOpen} onToggle={() => setRowOpen(value => !value)} senses={rowMore}/>
       {rowOpen && rowMore.length > 0 && <RecordRowSenses senses={rowMore}/>}
     </> : <>
-    <RecordCardFooter internetSearch={!hideInternetSearch && !isPhrase && preferences.cardExamplesLinks === true ? externalExampleSources(word.hanzi)[0] : undefined} footerRef={footerRef} metadata={isPhrase ? '' : <span className={missingMetadataClass(word.type)}>{word.type}</span>} hanzi={word.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(word.id)} hideBookmark hidePractice={hidePractice} onDetails={onDetails ?? (() => setOpen(true))}/>
+    <RecordCardFooter internetSearch={!hideInternetSearch && !isPhrase && preferences.cardExamplesLinks === true ? externalExampleSources(word.hanzi)[0] : undefined} footerRef={footerRef} metadata={isPhrase ? '' : <span className={missingMetadataClass(word.type)}>{word.type}</span>} hanzi={word.hanzi} hidePractice={hidePractice} onDetails={onDetails ?? (() => setOpen(true))}/>
     {hasSideRail && <CardSideRail recordId={word.id} hanzi={word.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(word.id)} indicators={railIndicators}/>}
     </>}
   </article></>;

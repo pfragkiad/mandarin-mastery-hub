@@ -86,7 +86,7 @@ function bookmarkSelection(event?: SyntheticEvent): BookmarkRangeSelection | nul
  * Returns the state, hint and accessible name the button should show, extra menu attributes
  * to spread on it, and `wrap`, which anchors the menu to the button. The menu is anchored
  * (not a Radix trigger) and toggled from `onBookmark`, so in-card buttons that must swallow
- * their click (TileBookmark) work the same way as ordinary ones.
+ * their click work the same way as ordinary ones.
  */
 export function useBookmarkTarget(recordId: string | undefined, bookmarked: boolean, onBookmark: () => void, hanzi = '', allowRange = true) {
   const workspace = useOptionalWorkspace();
@@ -182,35 +182,9 @@ export function useBookmarkTarget(recordId: string | undefined, bookmarked: bool
   };
 }
 
-/**
- * Bookmark toggle embedded in a clickable card face (Start's random cards), at the far
- * right of the pinyin line. The face is a real <button>, so like TileSpeaker this is a
- * role="button" span that swallows activation (the card neither opens nor reveals).
- * Inputs: the record's hanzi (for the label), its saved state and the toggle callback.
- */
 /** Shared noninteractive overlay: exact collection memberships, visible only above one. */
 export function BookmarkCount({ count }: { count: number }) {
   return count > 1 ? <span className="bookmark-count" aria-hidden="true">{count}</span> : null;
-}
-
-export function TileBookmark({ hanzi, bookmarked, onBookmark, recordId }: { hanzi: string; bookmarked: boolean; onBookmark: () => void; /** Exact record ID: enables the collection menu. */ recordId?: string | undefined }) {
-  const target = useBookmarkTarget(recordId, bookmarked, onBookmark, hanzi);
-  const activate = (event: SyntheticEvent) => {
-    event.stopPropagation();
-    event.preventDefault();
-    target.onBookmark(event);
-  };
-  return target.wrap(<span
-    {...target.menuProps}
-    role="button"
-    tabIndex={0}
-    aria-label={target.label}
-    aria-pressed={target.bookmarked}
-    title={target.title}
-    className="tile-speaker tile-bookmark"
-    onClick={activate}
-    onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') activate(event); }}
-  ><Bookmark className={target.bookmarked ? 'bookmark-saved' : ''}/><BookmarkCount count={target.collectionCount}/></span>);
 }
 
 /** Entry-owned saved state for detail headers; callers retain the exact record/form ID
@@ -219,7 +193,7 @@ export function DetailBookmark({ hanzi, bookmarked, onBookmark, recordId }: { ha
   const target = useBookmarkTarget(recordId, bookmarked, onBookmark, hanzi, false);
   // The shared overlay shows the exact record's collection count; it never adds a
   // separate click target or changes the bookmark's size and menu behavior.
-  return target.wrap(<Button {...target.menuProps} variant="ghost" size="icon" className="card-bookmark-action detail-bookmark-action" title={target.title} aria-label={target.label} aria-pressed={target.bookmarked} onClick={target.onBookmark}><Bookmark aria-hidden="true" className={target.bookmarked ? 'bookmark-saved' : ''}/><BookmarkCount count={target.collectionCount}/></Button>);
+  return target.wrap(<Button {...target.menuProps} variant="ghost" size="icon" className="card-bookmark-action card-rail-bookmark detail-bookmark-action" title={target.title} aria-label={target.label} aria-pressed={target.bookmarked} onClick={target.onBookmark}><Bookmark aria-hidden="true" className={target.bookmarked ? 'bookmark-saved' : ''}/><BookmarkCount count={target.collectionCount}/></Button>);
 }
 
 export type CardSourceDestination = ({ to: '/vocabulary'; word: string; tab: 'word' | 'phrase' | 'idiom' } | { to: '/characters'; id: string; tab: LibraryKind; variant?: string }) & { examples?: ExampleTab; card?: 'decomposition' | 'etymology' };
@@ -372,15 +346,12 @@ export function CardPracticeActions({ hanzi, practice, onNavigate, onPractice }:
  * at the bottom right, aligned with the rail and the final wrapped action row.
  * onDetails opens the exact existing record; small reference/hint cards keep their own arrows.
  * The caller owns bookmark state, and hides the footer bookmark when a top rail/header owns it. */
-export function RecordCardFooter({ metadata, hanzi, bookmarked, onBookmark, practice, footerRef, internetSearch, hideBookmark = false, hidePractice = false, onDetails }: {
+export function RecordCardFooter({ metadata, hanzi, practice, footerRef, internetSearch, hidePractice = false, onDetails }: {
   internetSearch?: WebSearchSource | undefined;
   metadata: ReactNode;
   hanzi: string;
-  bookmarked: boolean;
-  onBookmark: () => void;
   practice?: PracticeSearch;
   footerRef?: RefObject<HTMLDivElement | null>;
-  hideBookmark?: boolean;
   /** Listening-only cards retain this footer without offering writing navigation. */
   hidePractice?: boolean;
   onDetails?: () => void;
@@ -388,7 +359,7 @@ export function RecordCardFooter({ metadata, hanzi, bookmarked, onBookmark, prac
   return <div className="word-card-bottom" ref={footerRef}><span>{metadata}</span><div className="daily-hero-actions card-labelled-actions">
     {!hidePractice && <CardPracticeActions hanzi={hanzi} practice={practice}/>}
     {internetSearch && <WebSearchAction source={internetSearch} hanzi={hanzi}/>}
-  </div>{onDetails && <CardDetailsAction hanzi={hanzi} onDetails={onDetails}/>}{!hideBookmark && <Button variant="ghost" size="icon" className="card-bookmark-action card-footer-bookmark" title={bookmarkHint(bookmarked)} aria-label={bookmarkLabel(bookmarked, hanzi)} aria-pressed={bookmarked} onClick={onBookmark}><Bookmark className={bookmarked ? 'bookmark-saved' : ''}/></Button>}</div>;
+  </div>{onDetails && <CardDetailsAction hanzi={hanzi} onDetails={onDetails}/>}</div>;
 }
 
 /**

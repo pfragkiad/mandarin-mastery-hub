@@ -13,7 +13,7 @@ import { parseRankRange, rankRangeLabel } from '@/lib/rank-range';
 import { formatStrokeRangeLabel, matchesStrokeFilter } from '@/lib/stroke-range';
 import { GamePlayBar, GameResults, MissedTick, toggleSkipped, useRoundEnd } from './game-round';
 import { ExamplePronunciation } from './example-pronunciation';
-import { TileBookmark, CardDetailsAction } from './record-card-footer';
+import { RailBookmark, CardDetailsAction } from './record-card-footer';
 import { HintGlyphs, LessonHintsProvider } from './lesson-hints';
 import { ROUND_SIZES, mixedRound } from '@/lib/pinyin-round';
 import { MeaningText } from './meaning-text';
@@ -469,7 +469,7 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
             ? <MultiReadingSpeakers spoken={m.hanzi} reading={m.pinyin} variant="header" textClassName="pinyin"/>
             : <><span className="pinyin">{m.pinyin}</span><ExamplePronunciation request={missedRequest} label={m.hanzi}/></>}</span>
           <span className="game-missed-note"><MeaningText text={m.meaning}/></span>
-          <TileBookmark recordId={m.id} hanzi={m.hanzi} bookmarked={saved.includes(m.id)} onBookmark={() => toggleSaved(m.id)}/>
+          <RailBookmark recordId={m.id} hanzi={m.hanzi} bookmarked={saved.includes(m.id)} onBookmark={() => toggleSaved(m.id)}/>
         </MissedTick>;
       })}
     </GameResults>}

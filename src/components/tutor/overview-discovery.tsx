@@ -1,12 +1,12 @@
 import { AudioControlGroup } from './audio-control-group';
-import { BookmarkCount, RailBookmark, useBookmarkTarget, CardDetailsAction, CardPracticeActions } from './record-card-footer';
+import { RailBookmark, CardDetailsAction, CardPracticeActions } from './record-card-footer';
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate } from '@tanstack/react-router';
 import { CatalogTile } from './characters-page';
 import { WordCard } from './word-card';
 import { LessonHintsProvider } from './lesson-hints';
 import { openDetailsHint } from '@/lib/tile-hints';
-import { Bookmark, ChevronDown, ChevronRight, Dice5 } from 'lucide-react';
+import { ChevronDown, ChevronRight, Dice5 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useWorkspace } from './workspace';
 import { isSentencePhrasesLoaded, isVocabularyLoaded, vocabularyKind, type Word } from '@/lib/mandarin';
@@ -75,7 +75,7 @@ export const DiscoveryRowChevron = ({ open, onToggle, controls }: { open: boolea
 /** Shared random-pick action for every Start card. Callers own the pick and loading
  * state; this independent control neither expands the row nor opens a record. */
 export function DiscoveryReroll({ label, disabled, onClick }: { label: string; disabled: boolean; onClick: () => void }) {
-  return <Button variant="ghost" size="icon" className="discovery-shuffle" title={label} aria-label={label} disabled={disabled} onClick={onClick}><Dice5 aria-hidden="true"/></Button>;
+  return <Button variant="ghost" size="icon" className="card-rail-bookmark discovery-shuffle" title={label} aria-label={label} disabled={disabled} onClick={onClick}><Dice5 aria-hidden="true"/></Button>;
 }
 
 /** Shared expansion identities for library records, syllables and tone pairs. */
@@ -196,9 +196,8 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
   // (exact Vocabulary word id or exact Glyphs record id), so the pick appears in that section's Saved view.
   const bookmarkId = record?.id;
   const bookmarked = bookmarkId ? saved.includes(bookmarkId) : false;
-  // The shared target hook keeps this button's own Start styling while offering the collection menu.
-  const bookmarkTarget = useBookmarkTarget(bookmarkId, bookmarked, () => { if (bookmarkId) toggleSaved(bookmarkId); }, word ? word.hanzi : entry?.hanzi ?? '');
-  const bookmarkButton = bookmarkId && bookmarkTarget.wrap(<Button {...bookmarkTarget.menuProps} variant="ghost" size="icon" className="discovery-bookmark" title={bookmarkTarget.title} aria-label={bookmarkTarget.label} aria-pressed={bookmarkTarget.bookmarked} onClick={bookmarkTarget.onBookmark}><Bookmark className={bookmarkTarget.bookmarked ? 'bookmark-saved' : ''}/><BookmarkCount count={bookmarkTarget.collectionCount}/></Button>);
+  // Placement only: the toggle is the shared RailBookmark circle, never a Start-specific button.
+  const bookmarkButton = bookmarkId && <RailBookmark className="discovery-bookmark" recordId={bookmarkId} hanzi={word ? word.hanzi : entry?.hanzi ?? ''} bookmarked={bookmarked} onBookmark={() => toggleSaved(bookmarkId)}/>;
   const chartLinks = preferences.soundChartLinks !== false;
   const hanzi = word ? word.hanzi : entry?.hanzi;
   const pinyin = word ? word.pinyin : entry?.pinyin || '—';
