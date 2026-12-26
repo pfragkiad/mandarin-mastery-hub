@@ -1,6 +1,7 @@
 import { fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { CardViewTabs } from './card-view';
+import { CardViewTabs, useStrokesShortcut } from './card-view';
+import { useRef, useState } from 'react';
 
 /** Letter shortcuts belong to the active detail card, never its editors or browser commands. */
 describe('detail card letter shortcuts', () => {
@@ -55,5 +56,50 @@ describe('detail card letter shortcuts', () => {
   it('has no shortcut for Draw itself', () => {
     expect(fireEvent.keyDown(setup(), { key: 'a' })).toBe(true);
     expect(change).not.toHaveBeenCalled(); expect(practice).not.toHaveBeenCalled();
+  });
+});
+
+/** Uses the same hook as Draw, including its ready/unlocked enable condition. */
+function StrokesHarness({ enabled = true, hidden = false }: { enabled?: boolean; hidden?: boolean }) {
+  const root = useRef<HTMLElement>(null);
+  const [open, setOpen] = useState(false);
+  useStrokesShortcut(root, enabled, () => setOpen(value => !value));
+  return <div role="dialog"><section ref={root} hidden={hidden}><button>Draw area</button><input aria-label="Edit"/><output>{open ? 'Open' : 'Closed'}</output></section></div>;
+}
+
+describe('Draw Strokes shortcut', () => {
+  beforeEach(() => vi.spyOn(Element.prototype, 'getClientRects').mockReturnValue([{ top: 0 }] as unknown as DOMRectList));
+  afterEach(() => vi.restoreAllMocks());
+  it('S opens and closes the Strokes panel', () => {
+    render(<StrokesHarness/>);
+    fireEvent.keyDown(screen.getByRole('button'), { key: 's' });
+    expect(screen.getByText('Open')).toBeInTheDocument();
+    fireEvent.keyDown(screen.getByRole('button'), { key: 'S' });
+    expect(screen.getByText('Closed')).toBeInTheDocument();
+  });
+  it.each(['ctrlKey', 'metaKey', 'altKey', 'isComposing', 'repeat'])('ignores %s', modifier => {
+    render(<StrokesHarness/>);
+    expect(fireEvent.keyDown(screen.getByRole('button'), { key: 's', [modifier]: true })).toBe(true);
+    expect(screen.getByText('Closed')).toBeInTheDocument();
+  });
+  it('ignores typing and IME process events', () => {
+    render(<StrokesHarness/>);
+    expect(fireEvent.keyDown(screen.getByLabelText('Edit'), { key: 's' })).toBe(true);
+    fireEvent.keyDown(screen.getByRole('button'), { key: 's', keyCode: 229 });
+    expect(screen.getByText('Closed')).toBeInTheDocument();
+  });
+  it('does not open locked or unready Draw', () => {
+    render(<StrokesHarness enabled={false}/>);
+    fireEvent.keyDown(screen.getByRole('button'), { key: 's' });
+    expect(screen.getByText('Closed')).toBeInTheDocument();
+  });
+  it('does not act on hidden Draw or behind a popup', () => {
+    const { rerender } = render(<StrokesHarness hidden/>);
+    fireEvent.keyDown(screen.getByText('Draw area'), { key: 's' });
+    expect(screen.getByText('Closed')).toBeInTheDocument();
+    rerender(<StrokesHarness/>);
+    render(<div role="dialog">Popup</div>);
+    fireEvent.keyDown(screen.getByRole('button'), { key: 's' });
+    expect(screen.getByText('Closed')).toBeInTheDocument();
   });
 });

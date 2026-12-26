@@ -92,6 +92,30 @@ export function useEmptyUsage(key: string) {
   return { ref: setNode, empty };
 }
 
+/** Shared letter-key ownership for detail tabs and the mounted Draw panel. */
+function ownsDetailShortcut(event: KeyboardEvent, node: HTMLElement | null): boolean {
+  if (event.defaultPrevented || event.repeat || event.isComposing || event.keyCode === 229 || event.ctrlKey || event.metaKey || event.altKey) return false;
+  const dialog = node?.closest('[role="dialog"]');
+  if (!node || !dialog || node.closest('[hidden]')) return false;
+  const dialogs = Array.from(document.querySelectorAll('[role="dialog"], [role="alertdialog"]')).filter(item => !item.closest('[hidden]') && item.getClientRects().length);
+  if (dialogs.at(-1) !== dialog) return false;
+  const target = event.target;
+  return !(target instanceof Element && (target.closest('input, textarea, select, [contenteditable]:not([contenteditable="false"]), [role="combobox"], [role="menu"], [role="listbox"]') || !dialog.contains(target)));
+}
+
+/** S belongs only to visible, ready Draw content; callers preserve Recall's answer lock. */
+export function useStrokesShortcut(root: { current: HTMLElement | null }, enabled: boolean, toggle: () => void) {
+  useEffect(() => {
+    const onKey = (event: KeyboardEvent) => {
+      if (!enabled || event.key.toLowerCase() !== 's' || !ownsDetailShortcut(event, root.current)) return;
+      event.preventDefault();
+      toggle();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [root, enabled, toggle]);
+}
+
 /** Usage | Draw | Decomposition | Etymology switch under the card's heading, form selector
  *  and facts row. Those are the learner-facing labels; the Usage URL/state value stays `details`.
  *  `usageEmpty` disables Usage (the card then opens Practice). `decomposition` / `etymology` say
@@ -105,14 +129,8 @@ export function CardViewTabs({ view, onChange, onPractice, usageEmpty = false, d
   useEffect(() => {
     let frame = 0;
     const onKey = (event: KeyboardEvent) => {
-      if (event.defaultPrevented || event.repeat || event.isComposing || event.keyCode === 229 || event.ctrlKey || event.metaKey || event.altKey) return;
       const node = root.current;
-      const dialog = node?.closest('[role="dialog"]');
-      if (!node || !dialog || node.closest('[hidden]')) return;
-      const dialogs = Array.from(document.querySelectorAll('[role="dialog"], [role="alertdialog"]')).filter(item => !item.closest('[hidden]') && item.getClientRects().length);
-      if (dialogs.at(-1) !== dialog) return;
-      const target = event.target;
-      if (target instanceof Element && (target.closest('input, textarea, select, [contenteditable]:not([contenteditable="false"]), [role="combobox"], [role="menu"], [role="listbox"]') || !dialog.contains(target))) return;
+      if (!node || !ownsDetailShortcut(event, node)) return;
       const key = event.key.toLowerCase();
       const next = key === 'u' ? 'details' : key === 'd' ? 'decomposition' : key === 'e' ? 'etymology' : null;
       if (next ? (next === 'details' ? usageEmpty : next === 'decomposition' ? !decomposition : !etymology) : !((key === 't' || key === 'r') && draw && onPractice)) return;

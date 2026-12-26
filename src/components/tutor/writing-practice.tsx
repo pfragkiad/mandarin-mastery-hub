@@ -1,4 +1,5 @@
 import { EtymologyIcon } from './etymology-icon';
+import { useStrokesShortcut } from './card-view';
 import { HintPill } from './click-hint';
 import { AudioPlaybackIcon } from './audio-playback-icon';
 import { practiceOrigin } from '@/lib/practice-return';
@@ -530,9 +531,9 @@ function StrokeGuide({ inspection, strokeActivity = 0, side, etymology = null, c
           panel's own column and floating over the square (hidden where the panel stacks below);
           the arrow hides the panel without changing the Next stroke switch. */}
       {side && <div className="stroke-tabs stroke-side-head">
-        <span className="stroke-tab-item"><span role="heading" aria-level={3} id={tabId('strokes')} className="stroke-tab stroke-side-title"><PenTool size={13} aria-hidden="true"/>Strokes</span>{/* The pin sits where the tab's (i) note would be; this title carries no hint. */}<Button variant="ghost" size="icon" className="stroke-tabs-collapse stroke-side-pin" aria-pressed={!side.floating} aria-label="Pin strokes beside the square" title={side.floating ? 'Pin beside the square' : 'Float over the square'} onClick={() => side.onFloatingChange(!side.floating)}><Pin size={16} aria-hidden="true" className="stroke-pin-icon" fill={side.floating ? 'none' : 'currentColor'}/></Button>{derivedSource && <span className="stroke-derived-pill" title={`Stroke names assembled from this form's parts by ${derivedSource}; not checked against the official standard`}>Derived · unverified</span>}</span>
+        <span className="stroke-tab-item"><span role="heading" aria-level={3} id={tabId('strokes')} className="stroke-tab stroke-side-title"><PenTool size={13} aria-hidden="true"/>Strokes<kbd className="detail-shortcut-key" aria-hidden="true">S</kbd></span>{/* The pin sits where the tab's (i) note would be; this title carries no hint. */}<Button variant="ghost" size="icon" className="stroke-tabs-collapse stroke-side-pin" aria-pressed={!side.floating} aria-label="Pin strokes beside the square" title={side.floating ? 'Pin beside the square' : 'Float over the square'} onClick={() => side.onFloatingChange(!side.floating)}><Pin size={16} aria-hidden="true" className="stroke-pin-icon" fill={side.floating ? 'none' : 'currentColor'}/></Button>{derivedSource && <span className="stroke-derived-pill" title={`Stroke names assembled from this form's parts by ${derivedSource}; not checked against the official standard`}>Derived · unverified</span>}</span>
         <span className="stroke-side-actions">
-          <Button variant="ghost" size="icon" className="stroke-tabs-collapse stroke-side-close" aria-label="Hide strokes" title="Hide strokes" onClick={side.onClose}><ChevronRight size={18} className="stroke-side-close-aside" aria-hidden="true"/><ChevronUp size={18} className="stroke-side-close-stacked" aria-hidden="true"/></Button>
+          <Button variant="ghost" size="icon" className="stroke-tabs-collapse stroke-side-close" aria-label="Hide strokes" aria-keyshortcuts="S" title="Hide strokes (S)" onClick={side.onClose}><ChevronRight size={18} className="stroke-side-close-aside" aria-hidden="true"/><ChevronUp size={18} className="stroke-side-close-stacked" aria-hidden="true"/></Button>
         </span>
       </div>}
       {!side && <div className="stroke-tabs">
@@ -1238,6 +1239,7 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
     else setPanel('strokes');
   };
   const sideOpen = sidePanel && sidePanelOpen && !recallLock;
+  useStrokesShortcut(practiceRoot, view === 'practice' && ready && strokes.length > 0 && !recallLock, () => setSidePanelOpen(!sidePanelOpen));
   const nextSwitchOn = sidePanel ? nextPref && !recallLock : nextPreview;
   const panel = sidePanel ? 'strokes' : panelOverride ?? panelPref;
   const setPanel = sidePanel ? () => {} : onPanelChange ?? setPanelPref;
@@ -1289,7 +1291,7 @@ export function WritingPractice({ view, etymology = null, cardKey, decomposition
   // the stroke tiles exist and opens them without changing the Next stroke switch. It floats on the
   // body's right edge, so it reserves no column. Recall shows it only once the round is unlocked.
   const sideReveal = sidePanel && !sideOpen && !recallLock && ready && strokes.length > 0
-    ? <button type="button" className="stroke-side-reveal" aria-label={`Show strokes, ${Math.min(nextStroke, strokes.length)} of ${strokes.length} drawn`} title="Show the stroke tiles" onClick={() => setSidePanelOpen(true)}><ChevronLeft size={18} className="stroke-side-reveal-aside" aria-hidden="true"/><ChevronDown size={18} className="stroke-side-reveal-stacked" aria-hidden="true"/><span className="stroke-side-reveal-label">Strokes</span><span className="stroke-side-reveal-count">{Math.min(nextStroke, strokes.length)}/{strokes.length}</span></button>
+    ? <button type="button" className="stroke-side-reveal" aria-keyshortcuts="S" aria-label={`Show strokes, ${Math.min(nextStroke, strokes.length)} of ${strokes.length} drawn`} title="Show the stroke tiles (S)" onClick={() => setSidePanelOpen(true)}><ChevronLeft size={18} className="stroke-side-reveal-aside" aria-hidden="true"/><ChevronDown size={18} className="stroke-side-reveal-stacked" aria-hidden="true"/><span className="stroke-side-reveal-label">Strokes<kbd className="detail-shortcut-key" aria-hidden="true">S</kbd></span><span className="stroke-side-reveal-count">{Math.min(nextStroke, strokes.length)}/{strokes.length}</span></button>
     : null;
   const guide = sidePanel && !sideOpen ? sideReveal : <StrokeGuide strokeActivity={strokeActivity} inspection={inspection} side={sidePanel ? { floating: panelFloating, onFloatingChange: setPanelFloating, onClose: () => setSidePanelOpen(false) } : undefined} etymology={view === undefined ? etymology : null} cardKey={view === undefined ? cardKey : undefined} embedded={view !== undefined} decomposition={view === undefined ? decomposition : null} panel={panel} onPanelChange={setPanel} locked={recallLock} outlineSource={outlineSource} derivedSource={derivedSource} selectedGroup={selectedGroup} onGroupSelect={selectGroup} mapped={groups.some(group => group.id !== 'whole')} key={mode} strokes={strokes} onPlay={playStroke} activeStroke={activeStroke} componentIndices={mode === 'trace' ? strokes.flatMap((_, i) => i < tracePrefix || scores[i] != null ? [i] : []) : highlighted} scores={scores} groups={groups} playing={playing} interactive={mode !== 'recall' && (view === undefined || view === 'practice')} mode={mode}/>;
   // Layout: the canvas switches float in the square's top-right corner; Play/Reset stay
