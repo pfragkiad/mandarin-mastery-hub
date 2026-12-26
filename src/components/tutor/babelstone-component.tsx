@@ -34,11 +34,14 @@ function BabelStoneHintCard({ token, definition, glyph, relationshipQuery, onClo
   const id = definition?.id ?? token.slice(1, -1);
   const label = `Open BabelStone component #${id}`;
   return <div className="lesson-hint-body">
-    <CloseButton className="lesson-hint-close" onClick={onClose}/>
+    <div className="lesson-hint-header">
     <div className="lesson-hint-head">
       <span className="lesson-hint-glyph"><span className={glyph ? 'babelstone-pua-glyph' : 'babelstone-component-id'}>{glyph ?? token}</span></span>
       <div className="lesson-hint-reading"><span className="lesson-hint-pills"><span className="lesson-hint-pill babelstone-id-pill">BabelStone/#{id}</span></span></div>
     </div>
+    <CloseButton className="lesson-hint-close" onClick={onClose}/>
+    </div>
+    <div className="lesson-hint-scroll">
     <div className="lesson-hint-records">
       <DetailExampleReference className="lesson-hint-word">
         <Link to="/characters" search={{ tab: 'Components', view: 'graphical', id: babelStoneId(id) }} resetScroll={false} className="lesson-hint-word-target lesson-hint-word-arrow detail-arrow-link" title={label} aria-label={label}><ChevronRight aria-hidden="true"/></Link>
@@ -49,6 +52,7 @@ function BabelStoneHintCard({ token, definition, glyph, relationshipQuery, onClo
         </span>
       </DetailExampleReference>
       <GraphicalRelationshipNotes query={relationshipQuery} limit={3}/>
+    </div>
     </div>
   </div>;
 }

@@ -290,7 +290,7 @@ function DecompositionNodeRow({ node, owner, scope, identified, standIns, path, 
             const radical = context.radicals[0]!;
             const label = `Open Kangxi radical #${radical.number} ${resolvedHeading}`;
             return <div className="lesson-hint-body">
-              <CloseButton className="lesson-hint-close" onClick={onClose}/>
+              <div className="lesson-hint-header">
               <div className="lesson-hint-head">
                 <span lang="zh-CN" className="lesson-hint-glyph card-ink-radical">{shownGlyph}<CopyHanzi text={shownGlyph}/></span>
                 <div className="lesson-hint-reading">
@@ -300,6 +300,9 @@ function DecompositionNodeRow({ node, owner, scope, identified, standIns, path, 
                   </span>
                 </div>
               </div>
+              <CloseButton className="lesson-hint-close" onClick={onClose}/>
+              </div>
+              <div className="lesson-hint-scroll">
               <div className="lesson-hint-records">
                 <DetailExampleReference className="lesson-hint-word">
                   <Link to="/characters" search={shared.destination!} resetScroll={false} className="lesson-hint-word-target lesson-hint-word-arrow detail-arrow-link" title={label} aria-label={label}><ChevronRight aria-hidden="true"/></Link>
@@ -309,6 +312,7 @@ function DecompositionNodeRow({ node, owner, scope, identified, standIns, path, 
                     <span className="lesson-hint-word-facts"><span className="lesson-hint-word-meaning"><MeaningText text={shared.meaning}/></span></span>
                   </span>
                 </DetailExampleReference>
+              </div>
               </div>
             </div>;
           }}><strong ref={tileTextRef} style={glyphFitStyle}>{shownGlyph}</strong></HintChar>
@@ -325,11 +329,14 @@ function DecompositionNodeRow({ node, owner, scope, identified, standIns, path, 
             const pillLabel = unicodeGraphicalPillLabel(node.glyph);
             const label = `Open Unicode graphical component ${node.glyph} (${cpLabel})`;
             return <div className="lesson-hint-body">
-              <CloseButton className="lesson-hint-close" onClick={onClose}/>
+              <div className="lesson-hint-header">
               <div className="lesson-hint-head">
                 <span className="lesson-hint-glyph graphical-glyph">{node.glyph}</span>
                 <div className="lesson-hint-reading"><span className="lesson-hint-pills"><span className="lesson-hint-pill babelstone-id-pill">{pillLabel}</span></span></div>
               </div>
+              <CloseButton className="lesson-hint-close" onClick={onClose}/>
+              </div>
+              <div className="lesson-hint-scroll">
               <div className="lesson-hint-records">
                 <DetailExampleReference className="lesson-hint-word">
                   <Link to="/characters" search={{ tab: 'Components', view: 'graphical', unicode: '1', id: unicodeGraphicalId(node.glyph) }} resetScroll={false} className="lesson-hint-word-target lesson-hint-word-arrow detail-arrow-link" title={label} aria-label={label}><ChevronRight aria-hidden="true"/></Link>
@@ -340,6 +347,7 @@ function DecompositionNodeRow({ node, owner, scope, identified, standIns, path, 
                   </span>
                 </DetailExampleReference>
                 <GraphicalRelationshipNotes query={relationshipQuery} limit={3}/>
+              </div>
               </div>
             </div>;
           }}><strong ref={tileTextRef} style={glyphFitStyle}>{shownGlyph}</strong></HintChar>
