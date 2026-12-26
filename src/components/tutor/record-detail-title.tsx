@@ -240,7 +240,7 @@ export function RecordDetailTitle({ hanzi, metadataSummary, metadataDetails, met
         {source && <SourceInfo inline className="detail-footnote">{source}</SourceInfo>}
         <div className="glyph-usage-facts">
           {!readingsInMeaning && <span className="catalog-detail-pinyin-row">
-            <span className="catalog-detail-reading">{pinyinContent ?? <><span className="pinyin">{pinyin || pinyinFallback}</span>{audio}{chartLink}</>}</span>
+            <span className="catalog-detail-reading">{pinyinContent ?? <><span className="pinyin">{pinyin || pinyinFallback}</span>{audioControls}</>}</span>
           </span>}
           {!meaningContent && <h2><MeaningText text={meaning || meaningFallback} qualifierPills="senses" tail={meaningExtra}/></h2>}
           {(meaningContent || readingsInMeaning) && (meaningContent ?? <h2><MeaningText text={meaning || meaningFallback} qualifierPills="senses" tail={meaningExtra}/></h2>)}
