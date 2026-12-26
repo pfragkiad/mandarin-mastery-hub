@@ -210,9 +210,12 @@ export function howellTokenText(tokens: HowellToken[]): string {
     : token.kind === 'marker' ? '#' : token.text).join('');
 }
 
-/** Card-only display cleanup: remove one complete enclosing translation pair,
- * never internal parentheses, adjacent clauses, or a local reason branch. */
+/** Card-only display cleanup: omit a final period and one complete enclosing
+ * translation pair, never internal parentheses, adjacent clauses, or a local reason branch.
+ * The recorded source and the lossless Howell parser remain unchanged. */
 export function etymologyCardTranslation(text: string): string {
+  const withoutPeriod = (value: string) => value.replace(/\.(\s*)$/, '$1');
+  text = withoutPeriod(text);
   const trimmed = text.trim();
   if (!trimmed.startsWith('(') || trimmed.startsWith('(←')) return text;
   let depth = 0;
@@ -220,7 +223,7 @@ export function etymologyCardTranslation(text: string): string {
     if (trimmed[i] === '(') depth++;
     else if (trimmed[i] === ')' && --depth === 0) {
       const tail = trimmed.slice(i + 1);
-      return /^[\s.,;]*$/.test(tail) ? trimmed.slice(1, i) + tail : text;
+      return /^[\s.,;]*$/.test(tail) ? withoutPeriod(trimmed.slice(1, i) + tail) : text;
     }
   }
   return text;

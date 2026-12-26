@@ -85,7 +85,10 @@ describe('fallback notation (synthetic grammar cases, not records)', () => {
 });
 
 describe('small etymology card translations', () => {
-  it.each([[' (leg/foot)', 'leg/foot'], [' (line up)', 'line up'], [' (feet).', 'feet.'], ['(a foot (extended))', 'a foot (extended)']])('omits only enclosing parentheses in %s', (text, expected) => {
+  it.each([[' (leg/foot)', 'leg/foot'], [' (line up)', 'line up'], [' (feet).', 'feet'], ['(a foot (extended))', 'a foot (extended)']])('omits enclosing parentheses and a final period in %s', (text, expected) => {
+    expect(etymologyCardTranslation(text)).toBe(expected);
+  });
+  it.each([['hand.', 'hand'], ['hand.  ', 'hand  '], ['(hand.)', 'hand'], ['hand. Also a tool.', 'hand. Also a tool'], ['hand;', 'hand;'], ['hand?', 'hand?']])('removes only the trailing period from %s', (text, expected) => {
     expect(etymologyCardTranslation(text)).toBe(expected);
   });
   it.each(['(← stand straight)', '(foot) beside a person', '(unfinished', 'line (up)'])('preserves scoped or internal parentheses in %s', text => {
