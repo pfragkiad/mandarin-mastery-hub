@@ -5797,9 +5797,7 @@ html:root .card-rail-bookmark svg { width: 16px; height: 16px; }
   :is(html) .overview-discovery-row .discovery-sound-open .discovery-sound-tones { grid-column: 2; grid-row: 2; align-self: start; margin-top: 2px; }
   /* Stacked with its row (use-side-fit row sync): box, then count + speaker, then the chips. */
   :is(html) .overview-discovery-row .discovery-sound-open[data-stacked] .discovery-sound-tones { grid-column: 1; grid-row: 3; }
-  :is(html) .overview-discovery-row .discovery-sound-open .pinyin { display: flex; align-items: center; gap: 4px; color: var(--muted-foreground); }
-  :is(html) .overview-discovery-row .discovery-sound-open .pinyin > button { width: 24px; height: 24px; }
-  html:root .overview-discovery-row .discovery-sound-open .pinyin > button { width: 32px; height: 32px; }
+  :is(html) .overview-discovery-row .discovery-sound-open .pinyin { display: flex; align-items: center; color: var(--muted-foreground); }
   :is(html) .overview-discovery-row .discovery-card-host .tile-form.discovery-syllable-form { width: auto; min-width: 1.34em; padding: 0 .2em; color: var(--foreground); text-decoration: none; transition: border-color .18s ease, color .18s ease; }
   :is(html) .overview-discovery-row .discovery-card-host .tile-form.discovery-syllable-form > span { font-family: var(--font-display); font-size: .5em; line-height: 1; }
   .overview-discovery-row .discovery-syllable-form:is(:hover, :focus-visible) { border-color: var(--primary); color: var(--primary); }
@@ -7395,7 +7393,7 @@ html:root :is(.example-listen, .decomposition-listen, .practice-listen, .tile-sp
 html:root .catalog-detail-audio-group.catalog-detail-audio-group > :is(button, .tile-speaker, .example-listen, .decomposition-listen, .practice-listen) {
   border: 0; width: 26px; min-width: 26px; height: 26px;
 }
-html:root :is(.example-pinyin-row, .sentence-pinyin, .lesson-hint-pinyin,
+html:root :is(.word-character .pinyin, .example-pinyin-row, .sentence-pinyin, .lesson-hint-pinyin,
   .lesson-hint-word-pronunciation, .multi-reading-part, .reading-meaning-reading, .decomposition-pronunciation,
   .component-pronunciation, .graphical-structural-reading, .word-strip-reading,
   .daily-hero-pinyin, .discovery-record-pinyin, .flash-pinyin-row,

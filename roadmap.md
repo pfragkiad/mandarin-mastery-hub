@@ -192,3 +192,6 @@
 
 ## Random phrase and idiom audio
 - [x] Single-speaker capsules use the shared 32px circle and 16px icon; verified Phrases and Idioms wide/narrow/restored wide, with balanced two-control capsules retained.
+
+## Random Sounds card audio spacing
+- [x] Give the recorded-tones label the shared 8px gap before its audio circle; measured wide/restored wide and preserved the compact layout’s hidden count and shared 32px speaker.

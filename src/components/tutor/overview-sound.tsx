@@ -100,7 +100,7 @@ export function SoundDiscoveryTile({ open = false, onToggle = () => {} }: { open
         <div className="discovery-tile-record" aria-live="polite">
           <div className="discovery-record-pinyin">
             <span className="discovery-sound-count">{countText}</span>
-            <Button variant="ghost" size="icon" aria-label={`Play every recorded tone of ${syllable.base}`} title="Play all tones · Recording" onClick={player.sequencing ? player.stop : playAll}>
+            <Button variant="ghost" size="icon" className="tile-speaker" aria-label={`Play every recorded tone of ${syllable.base}`} title="Play all tones · Recording" onClick={player.sequencing ? player.stop : playAll}>
               <Volume2 />
             </Button>
           </div>
