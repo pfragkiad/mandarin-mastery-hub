@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { GitBranch, TextQuote } from 'lucide-react';
 import { PracticeIcon } from './practice-icons';
 import { EtymologyIcon } from './etymology-icon';
@@ -50,6 +50,8 @@ export function useCardView() {
     // The word position and chosen mode stay: Practice keeps them across face switches.
     setView: (next: CardView) => patch({ card: next === 'details' ? undefined : next }),
     setMode: (next: PracticeMode) => patch({ mode: next === 'recall' ? 'recall' : undefined }),
+    // One navigation prevents the face and mode updates from overwriting each other.
+    openPractice: (next: PracticeMode) => patch({ card: 'practice', mode: next === 'recall' ? 'recall' : undefined }),
     setFocus: (index: number) => patch({ focus: index > 0 ? index : undefined }),
   };
 }
@@ -96,13 +98,50 @@ export function useEmptyUsage(key: string) {
  *  whether the record has a breakdown / notes, `draw` whether a handwriting outline exists; a tab with nothing recorded is dimmed and struck
  *  through the same way (styles.css .card-view-tabs [role='tab']:disabled). All four labels
  *  remain on one line; the shared viewport adds chevrons only when they no longer fit. */
-export function CardViewTabs({ view, onChange, usageEmpty = false, decomposition = false, etymology = false, draw = true }: { view: CardView; onChange: (view: CardView) => void; usageEmpty?: boolean; decomposition?: boolean; etymology?: boolean; draw?: boolean }) {
-  return <Tabs value={view} onValueChange={value => onChange(parseCardView(value))} className="practice-mode-tabs card-view-tabs">
+export function CardViewTabs({ view, onChange, onPractice, usageEmpty = false, decomposition = false, etymology = false, draw = true }: { view: CardView; onChange: (view: CardView) => void; onPractice?: (mode: PracticeMode) => void; usageEmpty?: boolean; decomposition?: boolean; etymology?: boolean; draw?: boolean }) {
+  const root = useRef<HTMLDivElement>(null);
+  // Only the visible, topmost detail window owns letter keys. Popup editors, IME,
+  // browser commands and unavailable faces must retain their normal behavior.
+  useEffect(() => {
+    let frame = 0;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.defaultPrevented || event.repeat || event.isComposing || event.keyCode === 229 || event.ctrlKey || event.metaKey || event.altKey) return;
+      const node = root.current;
+      const dialog = node?.closest('[role="dialog"]');
+      if (!node || !dialog || node.closest('[hidden]')) return;
+      const dialogs = Array.from(document.querySelectorAll('[role="dialog"], [role="alertdialog"]')).filter(item => !item.closest('[hidden]') && item.getClientRects().length);
+      if (dialogs.at(-1) !== dialog) return;
+      const target = event.target;
+      if (target instanceof Element && (target.closest('input, textarea, select, [contenteditable]:not([contenteditable="false"]), [role="combobox"], [role="menu"], [role="listbox"]') || !dialog.contains(target))) return;
+      const key = event.key.toLowerCase();
+      const next = key === 'u' ? 'details' : key === 'd' ? 'decomposition' : key === 'e' ? 'etymology' : null;
+      if (next ? (next === 'details' ? usageEmpty : next === 'decomposition' ? !decomposition : !etymology) : !((key === 't' || key === 'r') && draw && onPractice)) return;
+      event.preventDefault();
+      if (next) onChange(next);
+      else onPractice?.(key === 'r' ? 'recall' : 'trace');
+      // Bring an offscreen tab header/content start back into the body's viewport,
+      // never scroll the page or disturb an already-visible heading.
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        if (root.current !== node) return;
+        const body = node.closest<HTMLElement>('.detail-sheet-body');
+        if (!body) return;
+        const top = node.getBoundingClientRect().top - body.getBoundingClientRect().top;
+        const padding = parseFloat(getComputedStyle(body).paddingTop) || 0;
+        if (top < padding) body.scrollTop = Math.max(0, body.scrollTop + top - padding);
+      });
+    };
+    window.addEventListener('keydown', onKey);
+    // A URL commit can replace callback identities before the scroll frame runs;
+    // keep that frame, with the mounted-node guard above, across such commits.
+    return () => { window.removeEventListener('keydown', onKey); };
+  }, [onChange, onPractice, usageEmpty, decomposition, etymology, draw]);
+  return <Tabs ref={root} value={view} onValueChange={value => onChange(parseCardView(value))} className="practice-mode-tabs card-view-tabs">
     <ScrollableTabStrip><TabsList aria-label="Card view">
-      <TabsTrigger value="details" disabled={usageEmpty} title={usageEmpty ? 'No usage examples recorded' : undefined}><TextQuote aria-hidden="true"/>Usage</TabsTrigger>
+      <TabsTrigger value="details" disabled={usageEmpty} aria-keyshortcuts="U" title={usageEmpty ? 'No usage examples recorded' : 'Usage (U)'}><TextQuote aria-hidden="true"/>Usage<kbd className="detail-shortcut-key" aria-hidden="true">U</kbd></TabsTrigger>
       <TabsTrigger value="practice" disabled={!draw} title={draw ? undefined : 'No stroke order recorded'}><PracticeIcon aria-hidden="true"/>Draw</TabsTrigger>
-      <TabsTrigger value="decomposition" disabled={!decomposition} title={decomposition ? undefined : 'No breakdown recorded'}><GitBranch aria-hidden="true"/>Decomposition</TabsTrigger>
-      <TabsTrigger value="etymology" disabled={!etymology} title={etymology ? undefined : 'No etymology notes recorded'}><EtymologyIcon aria-hidden="true"/>Etymology</TabsTrigger>
+      <TabsTrigger value="decomposition" disabled={!decomposition} aria-keyshortcuts="D" title={decomposition ? 'Decomposition (D)' : 'No breakdown recorded'}><GitBranch aria-hidden="true"/>Decomposition<kbd className="detail-shortcut-key" aria-hidden="true">D</kbd></TabsTrigger>
+      <TabsTrigger value="etymology" disabled={!etymology} aria-keyshortcuts="E" title={etymology ? 'Etymology (E)' : 'No etymology notes recorded'}><EtymologyIcon aria-hidden="true"/>Etymology<kbd className="detail-shortcut-key" aria-hidden="true">E</kbd></TabsTrigger>
     </TabsList></ScrollableTabStrip>
   </Tabs>;
 }

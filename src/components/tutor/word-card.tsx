@@ -238,7 +238,7 @@ export function WordDetailContent({ word, onNavigate, rankSource, guest }: { wor
     {audioError && <p role="status" className="library-note">{audioError}{canTts && <> <Button variant="link" size="sm" className="h-auto p-0" onClick={() => listen(true)}>Use Browser TTS</Button></>}</p>}
     {/* HSK level/index is plain metadata immediately before Part of speech; only its value is red. */}
     {/* Usage | Practice: the same card, heading and facts; switching replaces the history entry. */}
-    <CardViewTabs view={view} onChange={card.setView} usageEmpty={usageEmpty} decomposition etymology={cardEtymology.available} draw={canDraw}/>
+    <CardViewTabs view={view} onChange={card.setView} onPractice={card.openPractice} usageEmpty={usageEmpty} decomposition etymology={cardEtymology.available} draw={canDraw}/>
     {/* Usage face only (Practice shows the writing card instead), framed like the Practice
         face so the shared character drawer below clearly sits outside both tabs. */}
     {/* Availability must keep observing the same panel while other faces are selected. */}

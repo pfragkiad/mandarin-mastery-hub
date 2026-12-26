@@ -20,7 +20,7 @@ export function PracticeModeTabs({ mode, onChange }: { mode: PracticeMode; onCha
           const Icon = value === 'recall' ? ExpertPracticeIcon : PracticeIcon;
           const open = mode === value;
           return <span className="stroke-tab-item" key={value}>
-            <Button type="button" variant="ghost" role="tab" className="stroke-tab" aria-selected={open} onClick={() => { if (!open) onChange?.(value); }}><Icon size={13} aria-hidden="true"/>{value === 'trace' ? 'Trace' : 'Recall'}</Button>
+            <Button type="button" variant="ghost" role="tab" className="stroke-tab" aria-selected={open} aria-keyshortcuts={value === 'trace' ? 'T' : 'R'} title={value === 'trace' ? 'Trace (T)' : 'Recall (R)'} onClick={() => { if (!open) onChange?.(value); }}><Icon size={13} aria-hidden="true"/>{value === 'trace' ? 'Trace' : 'Recall'}<kbd className="detail-shortcut-key" aria-hidden="true">{value === 'trace' ? 'T' : 'R'}</kbd></Button>
           </span>;
         })}
       </div>

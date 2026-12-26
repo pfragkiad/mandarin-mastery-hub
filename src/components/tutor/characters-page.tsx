@@ -432,8 +432,8 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource, gues
     {/* Facts follow the title's variant selector; exact Kangxi provenance lives on
         the Radical label above its card. All script forms share this template. */}
     {/* Usage | Practice: the same card, heading and facts; switching replaces the history entry. */}
-    {unified && <CardViewTabs view={view} onChange={card.setView} usageEmpty={usageEmpty} decomposition={cardDecomposition !== null} etymology={cardEtymology.available} draw={canDraw}/>}
-    {strokePractice && <CardViewTabs view="practice" onChange={() => undefined} usageEmpty/>}
+    {unified && <CardViewTabs view={view} onChange={card.setView} onPractice={card.openPractice} usageEmpty={usageEmpty} decomposition={cardDecomposition !== null} etymology={cardEtymology.available} draw={canDraw}/>}
+    {strokePractice && <CardViewTabs view="practice" onChange={() => undefined} onPractice={card.setMode} usageEmpty/>}
     {(kind === 'Characters' || kind === 'Components') && !recall && <ComponentFormReference glyph={entry.hanzi}/>}
     {/* Usage face only (Practice shows the writing card instead), framed like the Practice
         face so the shared drawer below clearly sits outside both tabs. */}
@@ -781,9 +781,9 @@ function GlyphFilterShortcutHint({ kind }: { kind: LibraryKind }) {
   return <ClickHint side="bottom" className="tile-tooltip w-80" content={<>
     <p className="mb-2 flex items-center gap-2 text-sm font-semibold"><Keyboard className="size-4 text-muted-foreground" aria-hidden="true"/>Filter shortcuts</p>
     <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 text-xs">
-      {(kind === 'Characters' || kind === 'Components') && <><dt className="font-mono text-muted-foreground">R</dt><dd>Toggle Show radicals</dd></>}
-      <dt className="font-mono text-muted-foreground">T</dt><dd>Toggle Show Traditional</dd>
-      {kind === 'Characters' && <><dt className="font-mono text-muted-foreground">S</dt><dd>Toggle Secondary entries</dd></>}
+      {(kind === 'Characters' || kind === 'Components') && <><dt><kbd className="keyboard-keycap keyboard-keycap-single">R</kbd></dt><dd>Toggle Show radicals</dd></>}
+      <dt><kbd className="keyboard-keycap keyboard-keycap-single">T</kbd></dt><dd>Toggle Show Traditional</dd>
+      {kind === 'Characters' && <><dt><kbd className="keyboard-keycap keyboard-keycap-single">S</kbd></dt><dd>Toggle Secondary entries</dd></>}
     </dl>
     <p className="mt-2 border-t border-border pt-2 text-xs text-muted-foreground">Changes apply immediately, including with Filters or View open. Shortcuts pause while you type or a detail or hint card is open.</p>
   </>}><Button asChild variant="ghost" size="icon" className="size-6" aria-label="Filter keyboard shortcuts"><span><Keyboard className="size-4" aria-hidden="true"/></span></Button></ClickHint>;

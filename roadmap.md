@@ -130,3 +130,8 @@
 - [x] Verify empty, one/two/many results, tab switches, clearing and narrow/wide resizing with unblurred background; shared legacy Search sizing also checked in code.
 - [x] Remove Draw from Search everything; verified recalculated controls, exact bottom padding, and all seven Search tests.
 - [x] Search everything: four rows is only the minimum; longer results keep the earlier height behaviour (auto up to the screen, dragged height remembered); top-align the window like other detail forms.
+
+## Detail shortcuts and shared keyboard keycaps
+- [x] Add U/T/R/D/E detail shortcuts; verified character/word modes, offscreen scrolling, typing, modifiers, IME and modal guards.
+- [x] Share muted Search-style keycaps across View, Filter and navigation hints; verified View/Filter appearance and hidden inline keys on touch.
+- [x] Give all single-character keycaps identical centred 18 × 18 boxes, including “1”; browser dimensions verified.

@@ -15,7 +15,7 @@ export function NavigationShortcuts({ context, enabled = true, lead, children }:
   children: ReactElement;
 }) {
   if (!enabled) return children;
-  const shortcuts = context === 'pages'
+  const shortcuts: readonly (readonly [string, string])[] = context === 'pages'
     ? [['← / →', 'Previous / next page'], ['Home / End', 'First / last page']]
     : [['← / →', 'Previous / next record'], ['Esc', 'Close']];
   return <HoverCard openDelay={350} closeDelay={80}>
@@ -29,7 +29,7 @@ export function NavigationShortcuts({ context, enabled = true, lead, children }:
       {/* Two-column grid keeps every key label and description in fixed columns,
           so wrapped rows stay vertically aligned instead of drifting apart. */}
       <dl className="grid grid-cols-[minmax(7.5rem,auto)_1fr] gap-x-5 gap-y-2 text-xs">
-        {shortcuts.map(([keys, action]) => <Fragment key={keys}><dt className="whitespace-nowrap font-mono text-muted-foreground">{keys}</dt><dd className="self-center">{action}</dd></Fragment>)}
+        {shortcuts.map(([keys, action]) => <Fragment key={keys}><dt className="whitespace-nowrap"><span className="inline-flex items-center gap-1">{keys.split(' / ').map((key, index) => <Fragment key={key}>{index > 0 && <span className="text-muted-foreground">/</span>}<kbd className={`keyboard-keycap${Array.from(key).length === 1 ? ' keyboard-keycap-single' : ''}`}>{key}</kbd></Fragment>)}</span></dt><dd className="self-center">{action}</dd></Fragment>)}
       </dl>
     </HoverCardContent>
   </HoverCard>;
