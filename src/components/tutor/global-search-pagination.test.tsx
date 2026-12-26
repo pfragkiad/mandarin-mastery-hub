@@ -47,6 +47,7 @@ describe('Search everything pagination', () => {
 
   it('pages ten results at a time, shares the page-size preference, and resets after a size change', () => {
     render(<GlobalSearch open onOpenChange={vi.fn()}/>);
+    expect(screen.queryByRole('button', { name: 'Draw a character to find it' })).not.toBeInTheDocument();
     fireEvent.change(screen.getByRole('textbox', { name: 'Search everything' }), { target: { value: 'test' } });
     fireEvent.click(screen.getByRole('button', { name: 'Apply' }));
 

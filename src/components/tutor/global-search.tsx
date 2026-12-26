@@ -1,8 +1,7 @@
 import { hanziPronunciationSearch } from '@/lib/hanzi-pronunciation-search';
 import { PronunciationSearchNote, PronunciationSearchLabel } from './pronunciation-search-label';
-import { Fragment, useEffect, useMemo, useRef, useState } from 'react';
+import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate, useRouter } from '@tanstack/react-router';
-import { PenLine } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { ApplyButton } from './apply-button';
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/components/ui/dialog';
@@ -55,6 +54,47 @@ const rowControl = (target: EventTarget, row: HTMLElement) => !(target instanceo
  * results at once, like the libraries' X. Apply appears only while there is
  * something valid and new to apply, exactly like the library filter bars.
  */
+/** Shared content sizing for header Search and the legacy inline-search window. */
+export function useSearchWindowHeight(sheetRef: { current: HTMLDivElement | null }, open: boolean, resetKey: string) {
+  const [sheet, setSheet] = useState<HTMLDivElement | null>(null);
+  const ref = useCallback((node: HTMLDivElement | null) => { sheetRef.current = node; setSheet(node); }, [sheetRef]);
+  // Calculate the whole window from its live controls and rows, including gaps.
+  // Empty/short searches get at least four rows of breathing room, not a stored
+  // oversized height. Longer pages retain resizing above the same four-row floor.
+  useEffect(() => {
+    if (!open || !sheet) return;
+    const resultBox = sheet.querySelector<HTMLElement>('.global-search-results');
+    const measure = () => {
+      const style = getComputedStyle(sheet);
+      const flow = Array.from(sheet.children).filter((child): child is HTMLElement => child instanceof HTMLElement && getComputedStyle(child).position !== 'absolute' && getComputedStyle(child).display !== 'none');
+      const rows = Array.from(resultBox?.querySelectorAll<HTMLElement>('[role="option"]') ?? []);
+      sheet.dataset['searchShort'] = String(rows.length <= 4);
+      const rowTotal = rows.reduce((height, row) => height + row.offsetHeight, 0);
+      // Before results exist, use the shared row's two text lines and 12px
+      // top/bottom inset; once present, actual wrapped row heights replace this.
+      const textSize = parseFloat(style.getPropertyValue('--small-card-meaning-size')) || 15;
+      const averageRow = rows.length ? rowTotal / rows.length : Math.ceil(textSize * 1.55 * 2 + 24);
+      const groupsHeight = Array.from(resultBox?.children ?? []).reduce((height, child) => height + (child instanceof HTMLElement && child.getAttribute('role') !== 'option' ? child.offsetHeight : 0), 0);
+      const resultMinimum = averageRow * 4 + groupsHeight + 2;
+      const resultHeight = Math.max(rowTotal, averageRow * 4) + groupsHeight + 2;
+      const controls = flow.filter(child => child !== resultBox).reduce((height, child) => height + child.offsetHeight, 0);
+      const spacing = Math.max(0, flow.length - 1) * parseFloat(style.rowGap) + parseFloat(style.paddingTop) + parseFloat(style.paddingBottom) + parseFloat(style.borderTopWidth) + parseFloat(style.borderBottomWidth);
+      // Empty-state copy is already included in controls; four rows below it
+      // keep the pre-search window comfortable without adding fake result rows.
+      sheet.style.setProperty('--search-min-height', `${Math.ceil(controls + resultMinimum + spacing)}px`);
+      sheet.style.setProperty('--search-auto-height', `${Math.ceil(controls + resultHeight + spacing)}px`);
+    };
+    measure();
+    if (typeof ResizeObserver === 'undefined') return;
+    const observer = new ResizeObserver(measure);
+    observer.observe(sheet);
+    for (const child of Array.from(sheet.children)) observer.observe(child);
+    for (const row of Array.from(resultBox?.children ?? [])) observer.observe(row);
+    return () => observer.disconnect();
+  }, [open, resetKey, sheet]);
+  return ref;
+}
+
 export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChange: (open: boolean) => void }) {
   const navigate = useNavigate();
   const router = useRouter();
@@ -130,37 +170,7 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
   const pages = Math.max(1, Math.ceil(tabHits.length / density.size));
   const current = Math.min(page, pages);
   const hits = tabHits.slice((current - 1) * density.size, current * density.size);
-  // A remembered dragged height may predate today's controls or result wrapping.
-  // Reserve those controls plus one complete result, without changing matching,
-  // paging, or the learner's stored size. Observe real content, not fixed breakpoints.
-  useEffect(() => {
-    const sheet = resize.sheet.current;
-    if (!open || !sheet) return;
-    const measure = () => {
-      const style = getComputedStyle(sheet);
-      const flow = Array.from(sheet.children).filter((child): child is HTMLElement => child instanceof HTMLElement && getComputedStyle(child).position !== 'absolute' && getComputedStyle(child).display !== 'none');
-      const first = results.current?.querySelector<HTMLElement>('[role="option"]');
-      let resultMinimum = 0;
-      if (first && results.current) {
-        for (const child of Array.from(results.current.children)) {
-          if (child instanceof HTMLElement) resultMinimum += child.offsetHeight;
-          if (child === first) break;
-        }
-        resultMinimum += 2; // Result-box border; source grouping before the row stays visible.
-      }
-      const controls = flow.filter(child => child !== results.current).reduce((height, child) => height + child.offsetHeight, 0);
-      const minimum = controls + resultMinimum + Math.max(0, flow.length - 1) * parseFloat(style.rowGap) + parseFloat(style.paddingTop) + parseFloat(style.paddingBottom) + parseFloat(style.borderTopWidth) + parseFloat(style.borderBottomWidth);
-      sheet.style.setProperty('--search-min-height', `${Math.ceil(minimum)}px`);
-    };
-    measure();
-    if (typeof ResizeObserver === 'undefined') return;
-    const observer = new ResizeObserver(measure);
-    observer.observe(sheet);
-    for (const child of Array.from(sheet.children)) observer.observe(child);
-    const first = results.current?.querySelector('[role="option"]');
-    if (first) observer.observe(first);
-    return () => observer.disconnect();
-  }, [open, applied.query, active, hits.length, catalogVersion, resize.sheet]);
+  const searchRef = useSearchWindowHeight(resize.sheet, open, `${applied.query}\0${active}\0${current}\0${hits.length}\0${catalogVersion}\0${hideSecondary}`);
   useEffect(() => { if (page > pages) setPage(pages); }, [page, pages]);
   const changePage = (next: number) => {
     setPage(next);
@@ -169,7 +179,6 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
     if (results.current) results.current.scrollTop = 0;
   };
   const selectTab = (next: SearchTab) => { setTab(next); changePage(1); };
-  const close = () => { returnEntry.current = null; scrollTop.current = 0; setResultChunk(80); setPage(1); setTab(null); onOpenChange(false); setQuery(''); setApplied({ query: '', py }); };
   const openHit = (hit: (typeof hits)[number]) => {
     returnEntry.current = historyEntry();
     scrollTop.current = results.current?.scrollTop ?? 0;
@@ -185,14 +194,14 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
       navigate({ to: '/characters', search: { tab, id: `${tab}:${hit.hanzi}`, ...(hit.kind === 'Character' && (hit.matchedReading || hit.matchedMeaning) ? { q: applied.query, matchReading: hit.matchedReading } : {}) } });
     }
   };
-  return <Dialog open={open} onOpenChange={onOpenChange}><DialogContent ref={resize.sheet} style={resize.style} className="global-search" overlayClassName="detail-sheet-overlay"><DialogTitle className="font-display text-xl">Search everything</DialogTitle><DialogDescription>Words, characters, radicals, components, and phrases.</DialogDescription><form className="global-search-bar" onSubmit={e => { e.preventDefault(); apply(); }}><SearchBoxActionsContext.Provider value={{ history, onSelect: (term, mode) => { editQuery(term); setPy(mode === 'pinyin' || mode === 'exact' ? mode : 'any'); }, clear: () => editQuery(''), apply: changed ? <ApplyButton type="submit"/> : null }}><PinyinSearchInput autoFocus value={query} onChange={editQuery} py={py === 'any' ? undefined : py} onPyChange={next => setPy(next ?? 'any')} ariaLabel="Search everything" placeholder="Search Chinese, pinyin, or meaning…" onKeyDown={e => {
+  return <Dialog open={open} onOpenChange={onOpenChange}><DialogContent ref={searchRef} style={resize.style} className="global-search" overlayClassName="detail-sheet-overlay"><DialogTitle className="font-display text-xl">Search everything</DialogTitle><DialogDescription>Words, characters, radicals, components, and phrases.</DialogDescription><form className="global-search-bar" onSubmit={e => { e.preventDefault(); apply(); }}><SearchBoxActionsContext.Provider value={{ history, onSelect: (term, mode) => { editQuery(term); setPy(mode === 'pinyin' || mode === 'exact' ? mode : 'any'); }, clear: () => editQuery(''), apply: changed ? <ApplyButton type="submit"/> : null }}><PinyinSearchInput autoFocus value={query} onChange={editQuery} py={py === 'any' ? undefined : py} onPyChange={next => setPy(next ?? 'any')} ariaLabel="Search everything" placeholder="Search Chinese, pinyin, or meaning…" onKeyDown={e => {
       // Enter is handled here, not by form submission: browsers skip implicit
       // submission while the Apply button is disabled, which would stop Enter
       // from opening the first result of an already-applied search.
       if (e.key !== 'Enter') return;
       e.preventDefault();
       if (changed) apply(); else if (hits[0]) openHit(hits[0]);
-    }}/></SearchBoxActionsContext.Provider><div className="global-search-actions">{/* Can't type it? Draw it: opens the Hanzi finder. */}<Button type="button" variant="outline" className="global-search-draw" title="Draw a character to find it" aria-label="Draw a character to find it" onClick={() => { close(); navigate({ to: '/finder' }); }}><PenLine/><span className="sr-only sm:not-sr-only">Draw</span></Button></div></form>
+    }}/></SearchBoxActionsContext.Provider></form>
     <PronunciationSearchNote search={pronunciationSearch}/>
     {applied.query.trim() !== '' && allHits.length > 0 && <ExampleTabBar scrollable sections={SEARCH_TABS.filter(item => groups[item.id].length > 0).map(item => ({ ...item, count: groups[item.id].length }))} active={active} panelId="global-search-panel" onSelect={selectTab} label="Result kinds" trailing={secondaryToggle}/>}
     {applied.query.trim() === '' ? <p className="global-search-hint">Type, then press Apply or Enter to search. Press Enter again to open the first result.</p> : hits.length ? <div ref={results} id="global-search-panel" className="global-search-results" role="listbox" aria-label="Search results"><IncrementalList items={hits} resetKey={`${applied.query}\0${applied.py}\0${active}\0${current}\0${density.size}`} chunk={resultChunk} renderItem={hit => <Fragment key={hit.kind === 'Word' ? `w-${hit.word.id}` : `${hit.kind}-${hit.hanzi}${hit.matchedReading ? `-${hit.matchedReading}` : ''}`}><PronunciationSearchLabel search={pronunciationSearch} record={hit.kind === 'Word' ? hit.word : hit} previous={(() => { const previous = hits[hits.indexOf(hit) - 1]; return previous?.kind === 'Word' ? previous.word : previous; })()}/><div className="hero-search-hit search-hit" role="option" tabIndex={0} aria-selected={false} onClick={event => { if (!rowControl(event.target, event.currentTarget)) openHit(hit); }} onKeyDown={event => { if (event.key === 'Enter' && event.target === event.currentTarget) openHit(hit); }}><SearchHitContent hit={hit} interactive/></div></Fragment>}/></div> : <p className="hero-search-empty">No matches yet — try a character, pinyin, or English meaning.</p>}
