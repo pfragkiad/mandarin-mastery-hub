@@ -1661,7 +1661,6 @@ html:root .kangxi-identity-rows { margin-top: 8px; }
 .discovery-tile-record { display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 3px; min-width: 0; }
 .discovery-record-pinyin { display: flex; align-items: center; gap: 8px; min-width: 0; }
 .discovery-record-pinyin .pinyin { overflow-wrap: anywhere; }
-.discovery-record-pinyin > button { flex-shrink: 0; width: 28px; height: 28px; }
 .discovery-tile-record .overview-record-link { display: grid; grid-row: span 2; grid-template-rows: subgrid; row-gap: 3px; }
 .discovery-tile-record .overview-record-link > strong { line-height: 1.25; font-weight: 400; overflow-wrap: anywhere; display: flex; align-items: center; }
 .discovery-tile-record .overview-record-link > strong.is-long { line-height: 1.35; }
@@ -3214,7 +3213,7 @@ html:root .discovery-tile { padding: 20px; row-gap: 12px; }
 html:root .discovery-tile-count strong { font-size: 24px; }
 html:root .discovery-tile-count span { font-size: var(--ui-label-size); }
 html:root .discovery-record-pinyin .pinyin { font-size: var(--ui-control-size); line-height: 1.6; }
-html:root :is(.discovery-tile-top, .discovery-record-pinyin) > button:not(.card-rail-bookmark) { width: 40px; height: 40px; }
+html:root .discovery-tile-top > button:not(.card-rail-bookmark) { width: 40px; height: 40px; }
 html:root .discovery-tile-record .overview-record-link > strong { font-size: 48px; min-height: 76px; }
 html:root .discovery-tile-record .overview-record-link > strong.is-long { font-size: 32px; }
 html:root .discovery-tile-record .overview-record-link h2 { font-size: var(--ui-control-size); line-height: 1.6; display: block; overflow: visible; }
@@ -4057,12 +4056,6 @@ html:not(.dark) { --examples-link: oklch(.48 .18 278); }
 
 /* Start page: the Character of the day's speaker is 40px with a 24px icon, so its Sound chart link
    matches that size; margins keep the speaker midway between the pinyin and the link. */
-.daily-hero-pinyin .sound-chart-link { min-width: 44px; height: 40px; padding-inline: 6px; margin-left: -4px; border-radius: var(--control-radius); }
-.daily-hero-pinyin .sound-chart-link svg { width: 24px; height: 24px; }
-.daily-hero-pinyin .sound-chart-link svg.sound-chart-link-arrow { width: 15px; height: 15px; margin-left: -3px; }
-html:root .discovery-record-pinyin .sound-chart-link { min-width: 40px; height: 40px; margin-left: -7.5px; }
-html:root .discovery-record-pinyin .sound-chart-link svg { width: 16px; height: 16px; }
-html:root .discovery-record-pinyin .sound-chart-link svg.sound-chart-link-arrow { width: 11px; height: 11px; }
 
 /* Preferences → Character style: the 永 picker at a comfortable tap size, with the
    preview line tucked directly under its row so each tap shows the new face. */
