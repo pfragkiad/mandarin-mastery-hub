@@ -3,7 +3,7 @@ import { parsePinyin, toneMark } from '@/lib/pinyin-guide';
 import { MeaningReading } from './meaning-reading';
 import { createContext, Fragment, useContext, type ReactNode } from 'react';
 import { isCantoneseUsage, pronunciationNote } from '@/lib/translation-senses';
-import { meaningSegments } from '@/lib/meaning-presentation';
+import { meaningSegments, regionalMeaningLabel } from '@/lib/meaning-presentation';
 
 /** Recall/Drawing scope: mask written references before parsing them, so neither
  * visible translations nor inline reference speakers expose the hidden answer.
@@ -187,9 +187,10 @@ export function MeaningText({ text, hideHanzi = false, sentence = false, qualifi
     const qualifier = qualifierPills && (!sentence || segment.reason === 'literal or figurative gloss label')
       ? pronunciation ?? (segment.style === 'pill' ? (segment.parenthesized ? part.slice(1, -1) : part).trim() : null)
       : null;
-    const regional = qualifier !== null && /^Taiwan(?:\s|$)/i.test(qualifier);
-    const cantonese = qualifier !== null && isCantoneseUsage(qualifier);
-    const label = qualifier === 'Taiwan reading' ? 'Taiwan' : cantonese ? 'Cantonese' : qualifier ?? part;
+    const regionalLabel = qualifier === null ? null : regionalMeaningLabel(qualifier);
+    const regional = regionalLabel === 'Taiwan' || (qualifier !== null && /^Taiwan(?:\s|$)/i.test(qualifier));
+    const cantonese = regionalLabel === 'Cantonese' || (qualifier !== null && isCantoneseUsage(qualifier));
+    const label = regionalLabel ?? (cantonese ? 'Cantonese' : qualifier ?? part);
     // Readings-form notes keep their source text but drop only the outer bracket pair.
     // Translation-internal parentheses are ordinary translation text and stay untouched.
     const proseNotes = notes || stackExamples;

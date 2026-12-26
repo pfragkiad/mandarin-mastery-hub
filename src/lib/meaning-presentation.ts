@@ -9,6 +9,15 @@ const GRAMMAR =
   /^(?:(?:bound|free) form|(?:(?:possessive|structural|modal|aspect|aspectual|sentence|sentence-final|final|initial|exclamatory|discourse|dialectal|interrogative|question|emphatic|adverbial|nominal|verbal|negative|noun|verb|directional|resultative|potential|degree) )*(?:particle|complement|prefix|suffix|intensifier|classifier|interjection|pronoun|noun|verb|adjective|adverb|conjunction|preposition|determiner|specifier|auxiliary|numeral)|negative prefix for verbs|onomatopoeia|abbreviation|loanword|idiom|plural|attributive|imperative|superlative|reduplicated|(?:adj|adv|interj|n|v|onom)\.)$/i;
 const REGISTER =
   /^(?:archaic|arch\.|classical|Classical Chinese|colloquial|coll\.|formal|informal|literary|historical|figurative|fig\.|literal|lit\.|metonym|slang|(?:Internet|fandom) slang|polite|courteous|honorific|humble|respectful|derogatory|derog\.|disparaging|vulgar|jocular|euphemism|neologism|spoken|written)$/i;
+/** Exact language-label aliases only: a Taiwan dictionary citation or Hokkien label
+ * is not Taiwan Mandarin. Keep source text/offsets intact; normalize only pill display. */
+export function regionalMeaningLabel(label: string): "Taiwan" | "Cantonese" | null {
+  const text = label.trim();
+  if (/^(?:Taiwan(?: reading)?|Taiwanese[- ]Mandarin|Taiwan[- ]Mandarin|Guoyu\/Taiwan reading)$/i.test(text)) return "Taiwan";
+  if (/^(?:Cant\.?|Cantonese)$/i.test(text)) return "Cantonese";
+  return null;
+}
+
 const REGION =
   /^(?:Taiwan(?: reading)?|mainland reading|Cantonese|Cant\.|dialect(?:al)?|(?:Sichuan|Wu|Shanghai|Northeastern|northern) dialect)$/i;
 // Subject vocabulary describes categories, never record-specific exceptions. References
@@ -31,7 +40,7 @@ export function usageLabelCategory(label: string): string | null {
   if (!text || Array.from(text).length > MAX_USAGE_LABEL_PILL_LENGTH) return null;
   if (GRAMMAR.test(text)) return "grammatical category";
   if (REGISTER.test(text)) return "register or usage category";
-  if (REGION.test(text)) return "regional or language category";
+  if (regionalMeaningLabel(text) || REGION.test(text)) return "regional or language category";
   if (SUBJECT.test(text)) return "subject category";
   return null;
 }

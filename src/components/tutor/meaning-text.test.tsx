@@ -173,3 +173,31 @@ describe('unattested meaning notes', () => {
     expect(unattestedMeaningNote('sound of gnawing or biting bones')).toBeNull();
   });
 });
+
+
+describe('regional translation label aliases', () => {
+  it.each(['Taiwanese-Mandarin', 'Taiwanese Mandarin', 'Taiwan Mandarin', 'Taiwan-Mandarin', 'Guoyu/Taiwan reading', 'Taiwan reading', 'Taiwan'])('uses the Taiwan pill for the complete label %s', label => {
+    for (const props of [{}, { notes: true }, { stackExamples: true }]) {
+      const html = renderToStaticMarkup(<MeaningText text={`(${label}) Used in personal names`} {...props}/>);
+      expect(html).toContain('translation-region');
+      expect(html).toContain('>Taiwan</span> Used in personal names');
+      expect(html).not.toContain('<em');
+    }
+  });
+  it.each(['Cant.', 'Cant', 'Cantonese', 'cant.'])('uses the red Cantonese pill for %s', label => {
+    const html = renderToStaticMarkup(<MeaningText text={`(${label}) to stare angrily`}/>);
+    expect(html).toContain('translation-cantonese');
+    expect(html).toContain('>Cantonese</span> to stare angrily');
+  });
+  it.each(['Taiwanese-Hokkien', 'Taiwan: column', 'Taiwan MOE historical reading', 'from Taiwanese, Tai-lo pr. [ô]', 'Cantonese, Hakka'])('does not collapse distinct languages or scoped explanations: %s', label => {
+    const html = renderToStaticMarkup(<MeaningText text={`(${label}) recorded meaning`}/>);
+    expect(html).not.toContain('translation-region');
+    expect(html).not.toContain('translation-cantonese');
+    expect(html).toContain(label);
+  });
+  it('retains pronunciation and sentence context rather than replacing them with a regional label', () => {
+    const html = renderToStaticMarkup(<MeaningText text="a move (Taiwan pr. [huo4])"/>);
+    expect(html).toContain('huò');
+    expect(renderToStaticMarkup(<MeaningText text="He speaks (Taiwanese-Mandarin)." sentence/>)).not.toContain('translation-region');
+  });
+});
