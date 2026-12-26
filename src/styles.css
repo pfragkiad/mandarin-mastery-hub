@@ -2425,7 +2425,10 @@ html:root .library-minimal .word-card.has-side-rail:not(.record-row-card) > .car
 /* Without the metadata header, match the body's shared Hanzi top inset. */
 html:root .library-minimal .word-card.has-side-rail:not(.record-row-card) > .card-side-rail { padding-top: var(--grid-card-inner-gap); }
 html:root .library-minimal .word-card.has-side-rail:not(.record-row-card) > .word-card-bottom { grid-row: 2; }
-html:root .library-minimal .word-card:not(.record-row-card) > .word-card-bottom { padding-bottom: var(--grid-card-inner-gap); }
+/* Minimal has no header: give Hanzi and footer actions the same shared inset
+   as the bookmark/Open edge, instead of inherited width-dependent body margins. */
+html:root .library-minimal .word-card:not(.record-row-card) > .word-open { padding-left: var(--grid-card-inner-gap); }
+html:root .library-minimal .word-card:not(.record-row-card) > .word-card-bottom { margin-left: 0; padding-left: var(--grid-card-inner-gap); padding-bottom: var(--grid-card-inner-gap); }
 /* Minimal removes usage, Decomposition and Etymology on Grid and List rows,
    including unavailable slots. Narrow menus retain all options. Only Find similar survives among the
    section actions; Trace/Recall, bookmark and the primary Open action stay untouched. */

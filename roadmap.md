@@ -160,3 +160,7 @@
 ## List Open action
 - [x] Reuse the shared circled Open control at the far edge with a wider gap/divider; exact record navigation verified.
 - [x] Keep all options in narrow ⋯ menus even in Minimal; verified all four glyph libraries and Words/Phrases/Idioms, roomy and narrow, both modes.
+
+## Consistent Minimal card edge gaps
+- [x] Match left Hanzi/Trace clearance to right Bookmark/Open clearance using the shared spacing token.
+- [x] Verify all four edges are 14px on Characters, Components, Radicals and Vocabulary at 1368px, 630px, 390px and restored 1368px widths.
