@@ -129,3 +129,4 @@
 - [x] Calculate height before/after search from controls, at least four rows, section gaps and bottom padding; verified oversized remembered height is ignored for short results.
 - [x] Verify empty, one/two/many results, tab switches, clearing and narrow/wide resizing with unblurred background; shared legacy Search sizing also checked in code.
 - [x] Remove Draw from Search everything; verified recalculated controls, exact bottom padding, and all seven Search tests.
+- [x] Search everything: four rows is only the minimum; longer results keep the earlier height behaviour (auto up to the screen, dragged height remembered); top-align the window like other detail forms.

@@ -63,8 +63,10 @@ export function useSearchWindowHeight(sheetRef: { current: HTMLDivElement | null
   // oversized height. Longer pages retain resizing above the same four-row floor.
   useEffect(() => {
     if (!open || !sheet) return;
-    const resultBox = sheet.querySelector<HTMLElement>('.global-search-results');
     const measure = () => {
+      // Look the list up on every pass: paging, the per-page choice and late
+      // results replace rows (or the list itself) without changing the reset key.
+      const resultBox = sheet.querySelector<HTMLElement>('.global-search-results');
       const style = getComputedStyle(sheet);
       const flow = Array.from(sheet.children).filter((child): child is HTMLElement => child instanceof HTMLElement && getComputedStyle(child).position !== 'absolute' && getComputedStyle(child).display !== 'none');
       const rows = Array.from(resultBox?.querySelectorAll<HTMLElement>('[role="option"]') ?? []);
@@ -85,12 +87,18 @@ export function useSearchWindowHeight(sheetRef: { current: HTMLDivElement | null
       sheet.style.setProperty('--search-auto-height', `${Math.ceil(controls + resultHeight + spacing)}px`);
     };
     measure();
-    if (typeof ResizeObserver === 'undefined') return;
-    const observer = new ResizeObserver(measure);
-    observer.observe(sheet);
-    for (const child of Array.from(sheet.children)) observer.observe(child);
-    for (const row of Array.from(resultBox?.children ?? [])) observer.observe(row);
-    return () => observer.disconnect();
+    // Four rows is only the floor. Rows added or removed inside a fixed-height
+    // list resize nothing, so watch the tree as well as sizes; otherwise a
+    // longer page would stay at the short height it was first measured with.
+    // One measurement per frame, however many rows a page change replaces.
+    let frame = 0;
+    const schedule = () => { if (!frame) frame = requestAnimationFrame(() => { frame = 0; measure(); }); };
+    const mutations = typeof MutationObserver === 'undefined' ? null : new MutationObserver(schedule);
+    mutations?.observe(sheet, { childList: true, subtree: true });
+    const observer = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(schedule);
+    observer?.observe(sheet);
+    for (const child of Array.from(sheet.children)) observer?.observe(child);
+    return () => { cancelAnimationFrame(frame); mutations?.disconnect(); observer?.disconnect(); };
   }, [open, resetKey, sheet]);
   return ref;
 }

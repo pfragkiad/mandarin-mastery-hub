@@ -1435,13 +1435,16 @@ html:root :is(.tile-form.traditional-character,
 .search-trigger:hover { color: var(--foreground); border-color: var(--primary); }
 .search-trigger>svg { width: 14px; }
 .search-trigger kbd { font-family: inherit; font-size: 9px; letter-spacing: .4px; border: 1px solid var(--border); border-radius: var(--control-radius); padding: 1px 5px; color: var(--muted-foreground); }
-.global-search { --detail-sheet-default-width: 560px; width: min(var(--detail-sheet-width, var(--detail-sheet-default-width)), calc(100% - 24px)); height: min(var(--search-auto-height), calc(100dvh - 32px)); max-width: none; max-height: calc(100dvh - 32px); gap: 13px; display: flex; flex-direction: column; }
+/* Top-aligned like the record detail forms (same 24px / 16px offsets), never
+   vertically centred, so the window grows downward as results arrive. */
+.global-search { --detail-sheet-default-width: 560px; width: min(var(--detail-sheet-width, var(--detail-sheet-default-width)), calc(100% - 24px)); top: 24px; --tw-translate-y: 0px; translate: -50% 0; height: min(var(--search-auto-height), calc(100dvh - 48px)); max-width: none; max-height: calc(100dvh - 48px); gap: 13px; display: flex; flex-direction: column; }
 /* Measured controls, rows and gaps own automatic height. Longer pages may use a
    dragged height above the four-row floor; short pages always use their calculated
    height so old sizes cannot leave a huge empty area. */
-.global-search[style*="--detail-sheet-height"] { height: min(max(var(--detail-sheet-height), var(--search-min-height, 0px)), calc(100dvh - 32px)); }
+.global-search[style*="--detail-sheet-height"] { height: min(max(var(--detail-sheet-height), var(--search-min-height, 0px)), calc(100dvh - 48px)); }
 /* Empty and <=4-row pages use their measured height, never stale dragged height. */
-html:root .global-search[data-search-short='true'] { height: min(var(--search-auto-height), calc(100dvh - 32px)); }
+html:root .global-search[data-search-short='true'] { height: min(var(--search-auto-height), calc(100dvh - 48px)); }
+@media (max-width: 580px) { .global-search { top: 16px; } }
 .global-search > .global-search-results { flex: 1 1 auto; }
 .global-search-pager:has(.is-short-result) { display: none; }
 .global-search > :not(.global-search-results) { flex-shrink: 0; }
