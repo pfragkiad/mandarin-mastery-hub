@@ -150,3 +150,7 @@
 - [x] Replace native neutral-warning title with the shared formatted click hint; remove repeated text below tiles.
 - [x] Keep Secondary entries at the right of the shared single-line tab row with overflow arrows.
 - [x] Verified hint interaction and tab placement wide, narrow and back to wide.
+
+## Shared readings audio alignment
+- [x] Align All readings capsules after a shared pinyin column; verified identical left edges in wide and narrow forms.
+- [x] Preserve the shared 8px inline pinyin/audio gap in meanings and etymology; verified 的, 是的 and 此.

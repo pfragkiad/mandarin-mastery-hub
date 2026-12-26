@@ -45,6 +45,16 @@ export function ReadingMeanings({ glyph, items, sourceItems = [], speaker, class
     const readings = Array.from(element.querySelectorAll<HTMLElement>('.reading-meaning-reading'));
     // A reading stretches to the shared column, so sum its parts rather than its own width.
     const measure = () => {
+      // Align every popup speaker after the widest exact pinyin, not each word's
+      // individual width. Measure text rather than the already sized column.
+      const pinyinWidth = Math.max(0, ...readings.map(reading => {
+        const pinyin = reading.querySelector(':scope > .pinyin');
+        if (!pinyin) return 0;
+        const range = document.createRange();
+        range.selectNodeContents(pinyin);
+        return range.getBoundingClientRect?.().width ?? 0;
+      }));
+      element.style.setProperty('--reading-pinyin-width', `${Math.ceil(pinyinWidth)}px`);
       const width = Math.max(0, ...Array.from(element.querySelectorAll<HTMLElement>('.reading-meaning-label')).map(label => {
         const gap = parseFloat(getComputedStyle(label).columnGap) || 0;
         const children = Array.from(label.children) as HTMLElement[];
@@ -143,7 +153,7 @@ export function ReadingMeanings({ glyph, items, sourceItems = [], speaker, class
     const currentSense = (row: DisplayReadingRow, sense: TranslationSense) => currentMeaning !== undefined
       && row.reading === currentMeaning.reading && senseText(sense) === currentMeaning.text;
     const expanded = rows.filter(row => expandSingle && rows.length === 1 || row.senses.some((sense, index) => index > 0 && currentSense(row, sense))).map(row => row.id);
-    return <Accordion type="multiple" defaultValue={expanded} className="reading-meanings readings-popup-list">
+    return <Accordion ref={ref} type="multiple" defaultValue={expanded} className="reading-meanings readings-popup-list">
       {header}
       {rows.map((row, rowIndex) => {
         // Senses are a display grouping of the recorded glosses; each gloss keeps its own
