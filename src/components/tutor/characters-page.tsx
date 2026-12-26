@@ -117,6 +117,7 @@ import { usePublishSections } from '@/lib/section-switch';
 import { useOneLineTitle } from './one-line-title';
 import { shownGlyph } from '@/lib/radical-display-glyph';
 import { CardViewTabs, resolveCardView, useCardView, useEmptyUsage } from './card-view';
+import { GridFindSimilarAction } from './find-similar-grid-action';
 import { CardFaces, useCardEtymology, useRequestedCardTab } from './card-faces';
 import { StrokesPage } from './writing-practice';
 
@@ -709,16 +710,21 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
     return record ? [{ recordId: record.id, glyph: record.hanzi }] : [];
   }) : [];
   const sourceDestination = { to: '/characters' as const, id: entry.id, tab: kind, ...(entry.radicalVariant ? { variant: entry.radicalVariant } : {}) };
-  // One section fragment for both layouts: type-specific usage, then the common
-  // decomposition/etymology slots. Unsupported usage kinds never get placeholders.
-  const railIndicators = kind !== 'Strokes' ? <>
-    {kind === 'Characters' && <CharacterWordIndicator hanzi={entry.hanzi} destination={{ ...sourceDestination, examples: 'word' }}/>}
-    {kind === 'Components' && (hasExample
-      ? <CardSourceAction destination={{ ...sourceDestination, examples: 'character' }} label={`Open parent characters for ${entry.hanzi}`}><Puzzle className="catalog-source-icon" aria-hidden="true"/></CardSourceAction>
-      : gSourceParents !== null && <CardSourceUnavailable label={`No parent characters recorded for ${entry.hanzi}`} text="Characters"><Puzzle className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable>)}
-    {hasBreakdown ? <CardSourceAction destination={{ ...sourceDestination, card: 'decomposition' }} label={`Open decomposition for ${entry.hanzi}`}><GitBranch className="catalog-source-icon" aria-hidden="true"/></CardSourceAction> : <CardSourceUnavailable label={`No decomposition recorded for ${entry.hanzi}`} text="Decomposition"><GitBranch className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable>}
-    <EtymologyIndicator recordId={entry.id} hanzi={entry.hanzi} relatedRecords={relatedEtymologyRecords} familyId={entry.kangxiIndex} formKey={entry.radicalVariant} destination={{ ...sourceDestination, card: 'etymology' }} unavailableLabel={`No etymology recorded for ${entry.hanzi}`}/>
-  </> : null;
+  // List retains the type-specific usage shortcuts. Grid replaces them with Find similar,
+  // placed after Etymology in the same single right-hand column (owner 2026-12-26).
+  const usageIndicators = kind !== 'Strokes' ? [
+    kind === 'Characters' ? <CharacterWordIndicator key="words" hanzi={entry.hanzi} destination={{ ...sourceDestination, examples: 'word' }}/> : null,
+    kind === 'Components' ? (hasExample
+      ? <CardSourceAction key="characters" destination={{ ...sourceDestination, examples: 'character' }} label={`Open parent characters for ${entry.hanzi}`}><Puzzle className="catalog-source-icon" aria-hidden="true"/></CardSourceAction>
+      : gSourceParents !== null ? <CardSourceUnavailable key="characters" label={`No parent characters recorded for ${entry.hanzi}`} text="Characters"><Puzzle className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable> : null) : null,
+  ] : [];
+  const sectionIndicators = kind !== 'Strokes' ? [
+    hasBreakdown ? <CardSourceAction key="decomposition" destination={{ ...sourceDestination, card: 'decomposition' }} label={`Open decomposition for ${entry.hanzi}`}><GitBranch className="catalog-source-icon" aria-hidden="true"/></CardSourceAction> : <CardSourceUnavailable key="decomposition" label={`No decomposition recorded for ${entry.hanzi}`} text="Decomposition"><GitBranch className="catalog-source-icon" aria-hidden="true"/></CardSourceUnavailable>,
+    <EtymologyIndicator key="etymology" recordId={entry.id} hanzi={entry.hanzi} relatedRecords={relatedEtymologyRecords} familyId={entry.kangxiIndex} formKey={entry.radicalVariant} destination={{ ...sourceDestination, card: 'etymology' }} unavailableLabel={`No etymology recorded for ${entry.hanzi}`}/>,
+  ] : [];
+  // Arrays, not nested fragments: CardSideRail flattens these controls and needs unique keys.
+  const railIndicators = [...usageIndicators, ...sectionIndicators];
+  const gridRailIndicators = [...sectionIndicators, <GridFindSimilarAction key="similar" section="similar" hanzi={entry.hanzi} forms={displayedForms}/>];
   const cardHeader = header !== undefined ? header : kind !== 'Strokes' && <div className="word-card-top"><span className="word-level-wrap" ref={rowRef}>{rowList ? usageOrder.loaded && <CardTopMeta lead>{singleRank}</CardTopMeta> : metadata !== null && <CardTopMeta lead>{metadata}</CardTopMeta>}{entry.kangxiIndex !== undefined && <RadicalPill number={entry.kangxiIndex} title="Official Kangxi radical index"/>}{componentRadical.length === 1 && componentRadical[0] && <RadicalPill number={componentRadical[0].number} title="Sourced Kangxi radical identity"/>}{!substitute && info.label === 'Component variant' && <HintPill className="word-hsk-id" title="Component variant form">Variant</HintPill>}{entry.script === 'Traditional' && <HintPill className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</HintPill>}{matchedMeaning && <span className="word-hsk-id phrase-style-pill secondary-meaning-pill">Secondary meaning</span>}{matched && <HintPill className="word-hsk-id phrase-style-pill sound-secondary-pill" title={`${matched} is a secondary reading of ${entry.hanzi}; its primary reading is ${primaryReading(entry.hanzi)}.`}>Secondary reading</HintPill>}</span></div>;
   // Reuse the exact form boxes in both layouts: wide List gives them their own column,
   // narrow List wraps them below, and Grid keeps its original strip. Source-only forms stay inert.
@@ -765,7 +771,7 @@ export function CatalogTile({ entry, kind, selected, onSelect, revealed = false,
       {rowOpen && rowMore.length > 0 && <RecordRowSenses senses={rowMore}/>}
     </> : <>
     <RecordCardFooter internetSearch={kind === 'Characters' && preferences.cardExamplesLinks === true ? externalExampleSources(entry.hanzi)[0] : undefined} footerRef={footerRef} practice={kind === 'Strokes' ? { stroke: entry.hanzi } : { character: entry.hanzi, ...(entry.radicalVariant ? { family: entry.kangxiIndex, variant: entry.radicalVariant } : {}) }} metadata={metadata} hanzi={entry.hanzi} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)} hideBookmark onDetails={onDetails ? () => onDetails(entry.id, entry.matchedReading) : () => onSelect(entry.id)}/>
-    {hasGridSideRail && <CardSideRail recordId={entry.id} hanzi={entry.hanzi} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)} indicators={railIndicators}/>}
+    {hasGridSideRail && <CardSideRail recordId={entry.id} hanzi={entry.hanzi} bookmarked={saved.includes(entry.id)} onBookmark={() => toggleSaved(entry.id)} indicators={gridRailIndicators}/>}
     </>}
     {rowList && hasAdditionalForms && <div className="record-row-forms">
       <span className="example-card-meta">Forms</span>

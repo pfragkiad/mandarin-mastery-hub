@@ -132,13 +132,31 @@ describe('Radical grid card badges', () => {
     expect(more?.textContent).not.toContain('particle');
   });
 
-  // Characters advertise their word section, not the phrase or parent-character sections.
-  it('uses only In a word on character cards', async () => {
+  // Grid drops the usage shortcut; List keeps the same exact-record action.
+  it('replaces In a word with Find similar on a character Grid card', async () => {
     const entry = libraryEntries('Characters').find(item => item.hanzi === '一');
     if (!entry) throw new Error('Missing character 一');
     await shown(entry, 'Characters');
-    await waitFor(() => expect(screen.getByRole('link', { name: 'Open words for 一' })).toBeTruthy());
+    expect(screen.queryByRole('link', { name: 'Open words for 一' })).toBeNull();
+    expect(screen.getByRole('link', { name: 'Find similar to 一' }).getAttribute('href')).toBe('/finder?similar=%E4%B8%80');
     expect(screen.queryByRole('link', { name: 'Open phrases for 一' })).toBeNull();
+  });
+
+  it('removes In a character from a component Grid card', async () => {
+    const entry = libraryEntries('Components').find(item => item.hanzi === '刀');
+    if (!entry) throw new Error('Missing component 刀');
+    await shown(entry, 'Components');
+    expect(screen.queryByRole('link', { name: 'Open parent characters for 刀' })).toBeNull();
+    expect(await screen.findByRole('button', { name: 'Find similar: choose a form of 刀' })).toBeTruthy();
+  });
+
+  it('keeps In a word in List without adding the Grid-only Find similar action', async () => {
+    const entry = libraryEntries('Characters').find(item => item.hanzi === '一');
+    if (!entry) throw new Error('Missing character 一');
+    await shown(entry, 'Characters', true);
+    fireEvent.click(screen.getByRole('button', { name: 'More actions for 一' }));
+    await waitFor(() => expect(screen.getByRole('link', { name: 'Open words for 一' })).toBeTruthy());
+    expect(screen.queryByRole('link', { name: 'Find similar to 一' })).toBeNull();
   });
 
   // Rail order (owner choice): usage first, then the breakdown, then etymology — the same
@@ -155,7 +173,7 @@ describe('Radical grid card badges', () => {
     expect(screen.queryByRole('link', { name: 'Open decomposition for 一' })).toBeNull();
   });
 
-  it('orders the grid card rail usage, then decomposition, then etymology', async () => {
+  it('orders the Grid rail decomposition, etymology, then Find similar in one column', async () => {
     const index = JSON.parse(readFileSync('public/data/etymology/index.json', 'utf8'));
     const originalFetch = globalThis.fetch;
     globalThis.fetch = (async (input: RequestInfo | URL) =>
@@ -167,18 +185,31 @@ describe('Radical grid card badges', () => {
       if (!entry) throw new Error('Missing character 好');
       await shown(entry, 'Characters');
       await waitFor(() => expect(screen.getByRole('link', { name: 'Open etymology for 好' })).toBeTruthy());
-      await waitFor(() => expect(screen.getByRole('link', { name: 'Open words for 好' })).toBeTruthy());
+      expect(screen.queryByRole('link', { name: 'Open words for 好' })).toBeNull();
       const labels = Array.from(document.querySelectorAll('.card-side-rail [aria-label]'))
         .map(el => el.getAttribute('aria-label') ?? '');
       const usage = labels.findIndex(label => label === 'Open words for 好');
       const decomposition = labels.findIndex(label => label === 'Open decomposition for 好');
       const etymology = labels.findIndex(label => label === 'Open etymology for 好');
-      expect(usage).toBeGreaterThanOrEqual(0);
-      expect(decomposition).toBeGreaterThan(usage);
+      const similar = labels.findIndex(label => label === 'Find similar to 好');
+      expect(usage).toBe(-1);
+      expect(decomposition).toBeGreaterThanOrEqual(0);
       expect(etymology).toBeGreaterThan(decomposition);
+      expect(similar).toBeGreaterThan(etymology);
+      expect(document.querySelector('.card-side-rail')?.classList.contains('is-single-column')).toBe(true);
+      expect(document.querySelector('.card-rail-usage')).toBeNull();
     } finally {
       globalThis.fetch = originalFetch;
     }
+  });
+
+  it('uses large exact-Hanzi menu entries for a multi-form Grid card', async () => {
+    await shown(radical(85), 'Radicals');
+    fireEvent.keyDown(await screen.findByRole('button', { name: 'Find similar: choose a form of 水' }), { key: 'Enter' });
+    const choice = await screen.findByRole('menuitem', { name: 'Find similar to 氵' });
+    expect(choice.getAttribute('href')).toBe('/finder?similar=%E6%B0%B5');
+    expect(choice.querySelector('.card-similar-form-glyph')?.textContent).toBe('氵');
+    expect(screen.getAllByRole('menuitem').length).toBeGreaterThan(1);
   });
 });
 

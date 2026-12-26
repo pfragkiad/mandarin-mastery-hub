@@ -252,8 +252,8 @@ export function CardSourceAction({ destination, label, children }: { destination
  * Inputs: the accessible name (names the record and its section), the section word the "⋯"
  * menu shows, and the section's own icon.
  */
-export function CardSourceUnavailable({ label, text, children }: { label: string; text: string; children: ReactNode }) {
-  return <span className="card-source-action card-source-unavailable" data-card-section={text.toLowerCase()} title={label}>
+export function CardSourceUnavailable({ label, text, section, children }: { label: string; text: string; section?: string | undefined; children: ReactNode }) {
+  return <span className="card-source-action card-source-unavailable" data-card-section={section ?? text.toLowerCase()} title={label}>
     <span className="card-source-icon-frame" role="img" aria-label={label}>{children}</span>
     <span className="card-source-label">{text}</span>
   </span>;
@@ -285,8 +285,9 @@ function railIndicatorItems(indicators: ReactNode): ReactNode[] {
  * a visible word — so List rows keep their reference actions compact beside the labelled
  * Usage / Trace / Recall / Web column.
  *
- * Fixed section columns: bookmark, Decomposition and Etymology stay on the right;
- * usage and Lessons stay on the left even when Minimal hides that whole column. */
+ * Fixed section columns: bookmark, Decomposition, Etymology and grid Find similar stay
+ * on the right; usage and Lessons stay on the left even when Minimal hides that column.
+ * With no left-hand actions (the Glyph grid), the rail collapses to one real column. */
 export function CardSideRail({ hanzi, bookmarked, onBookmark, indicators, recordId }: {
   hanzi: string;
   /** Exact record ID: enables the collection menu once several collections exist. */
@@ -304,12 +305,12 @@ export function CardSideRail({ hanzi, bookmarked, onBookmark, indicators, record
   // carry their destination, so an unresolved Etymology slot keeps its right column.
   const sectionOf = (item: ReactNode) => {
     if (!isValidElement(item)) return '';
-    const props = item.props as { destination?: { card?: string }; text?: string };
-    return props.destination?.card ?? props.text?.toLowerCase() ?? '';
+    const props = item.props as { destination?: { card?: string }; section?: string; text?: string };
+    return props.destination?.card ?? props.section ?? props.text?.toLowerCase() ?? '';
   };
-  const right = items.filter(item => ['decomposition', 'etymology'].includes(sectionOf(item)));
-  const left = items.filter(item => !['decomposition', 'etymology'].includes(sectionOf(item)));
-  return <div className="card-side-rail" ref={railRef}>
+  const right = items.filter(item => ['decomposition', 'etymology', 'similar'].includes(sectionOf(item)));
+  const left = items.filter(item => !['decomposition', 'etymology', 'similar'].includes(sectionOf(item)));
+  return <div className={`card-side-rail${left.length === 0 ? ' is-single-column' : ''}`} ref={railRef}>
     {left.length > 0 && <span className="card-rail-usage card-rail-slot-left">{left}</span>}
     <span className="card-rail-slot card-rail-slot-right">
       <RailBookmark recordId={recordId} hanzi={hanzi} bookmarked={bookmarked} onBookmark={onBookmark}/>
