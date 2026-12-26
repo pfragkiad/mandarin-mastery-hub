@@ -2401,10 +2401,10 @@ html:root .library-minimal .word-card.has-side-rail:not(.record-row-card) > .wor
    as the bookmark/Open edge, instead of inherited width-dependent body margins. */
 html:root .library-minimal .word-card:not(.record-row-card) > .word-open { padding-left: var(--grid-card-inner-gap); }
 html:root .library-minimal .word-card:not(.record-row-card) > .word-card-bottom { margin-left: 0; padding-left: var(--grid-card-inner-gap); padding-bottom: var(--grid-card-inner-gap); }
-/* Minimal removes usage, Decomposition and Etymology on Grid and List rows,
-   including unavailable slots. Narrow menus retain all options. Only Find similar survives among the
-   section actions; Trace/Recall, bookmark and the primary Open action stay untouched. */
-html:root .library-minimal .word-card :is(.card-source-action, .card-source-unavailable):not([data-card-section='similar']),
+/* Minimal retains Decomposition and Find similar, including unavailable slots.
+   Usage and Etymology stay hidden on direct Grid/List actions; narrow menus retain
+   all options. Existing bookmark and Open placement stays untouched. */
+html:root .library-minimal .word-card :is(.card-source-action, .card-source-unavailable):not([data-card-section='similar'], [data-card-section='decomposition']),
 html:root .library-minimal .card-rail-usage { display: none; }
 
 /* Tone-change descriptions need more than the glyph navigator's five-em cap.

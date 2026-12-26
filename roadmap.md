@@ -195,3 +195,7 @@
 
 ## Random Sounds card audio spacing
 - [x] Give the recorded-tones label the shared 8px gap before its audio circle; measured wide/restored wide and preserved the compact layout’s hidden count and shared 32px speaker.
+
+## Restore Minimal Decomposition
+- [x] Restore the existing Decomposition action in Minimal Grid and List; keep Etymology hidden.
+- [x] Verify Bookmark remains on the right at roomy and narrow widths (1867/390/1867); narrow List menu retains Decomposition.
