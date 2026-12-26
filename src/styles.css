@@ -8189,12 +8189,13 @@ html:root .record-row-grid .record-row-card .word-open > .word-meaning { display
 /* List reading/meaning pairs: each reading and its audio stay in the left column while
    its translation wraps only in the right column. A light line between pairs keeps
    multi-line translations attached to the correct reading. Grid and details stay unchanged. */
-html:root .record-row-grid .record-row-card .catalog-entry-paired { row-gap: 0; }
-html:root .record-row-grid .record-row-card .catalog-entry-paired .paired-reading { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; column-gap: 12px; row-gap: 0; padding-block: 6px; }
+html:root .record-row-grid .record-row-card .catalog-entry-paired { display: grid; grid-template-columns: minmax(0, min(220px, 46%)) minmax(0, 1fr); column-gap: 12px; row-gap: 0; }
+html:root .record-row-grid .record-row-card .catalog-entry-paired .paired-reading { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; align-items: center; row-gap: 0; padding-block: 6px; }
 html:root .record-row-grid .record-row-card .catalog-entry-paired .paired-reading:first-child { padding-top: 0; }
 html:root .record-row-grid .record-row-card .catalog-entry-paired .paired-reading:last-child { padding-bottom: 0; }
 html:root .record-row-grid .record-row-card .catalog-entry-paired .paired-reading + .paired-reading { border-top: 1px solid color-mix(in oklch, var(--border) 65%, transparent); }
-html:root .record-row-grid .record-row-card .catalog-entry-paired .paired-reading-label { flex-wrap: nowrap; }
+html:root .record-row-grid .record-row-card .catalog-entry-paired .paired-reading-label { grid-column: 1; flex-wrap: wrap; }
+html:root .record-row-grid .record-row-card .catalog-entry-paired .paired-reading-meaning { grid-column: 2; }
 html:root .record-row-grid .record-row-card:not(.is-row-expanded) .word-meaning > .translation-sense-text { display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; -webkit-line-clamp: 2; }
 html:root .record-row-grid .record-row-card.is-row-expanded .word-open > .word-meaning { display: grid; grid-template-columns: 24px minmax(0, 1fr); }
 html:root .record-row-grid .record-row-card .pinyin :is(.tile-speaker, .example-listen) svg { width: 16px; height: 16px; }
@@ -8249,8 +8250,17 @@ html:root .record-row-grid .record-row-forms-tiles:is(:hover, :focus-visible) { 
   html:root .record-row-grid .record-row-card > .word-open.word-open { grid-column: 1 / 5; row-gap: 2px; }
   html:root .record-row-grid .record-row-card :is(.tile-hanzi-row, .word-character > .word-hanzi-tile) { grid-row: 1 / 3; }
   /* Centre the translation on the main tile, not on reading/pill tracks that may grow. */
-  html:root .record-row-grid .record-row-card:not(.is-row-expanded) .word-open > :is(.word-meaning, .catalog-entry-paired, .tile-absent) { grid-column: 4; grid-row: 1 / 3; align-self: start; min-height: var(--reference-glyph-box-size); display: flex; flex-direction: column; justify-content: center; }
-  html:root .record-row-grid .record-row-card.is-row-expanded .word-open > :is(.word-meaning, .catalog-entry-paired) { grid-column: 3 / 5; grid-row: 1; }
+  html:root .record-row-grid .record-row-card:not(.is-row-expanded) .word-open > :is(.word-meaning, .tile-absent) { grid-column: 4; grid-row: 1 / 3; align-self: start; min-height: var(--reference-glyph-box-size); display: flex; flex-direction: column; justify-content: center; }
+  html:root .record-row-grid .record-row-card.is-row-expanded .word-open > .word-meaning { grid-column: 3 / 5; grid-row: 1; }
+  /* Paired readings share the page-wide reading column (col 2) and translation column (col 4),
+     so multi-reading rows align with single-reading rows instead of leaving col 2 blank. */
+  html:root .record-row-grid .record-row-card .word-open > .catalog-entry-paired { grid-column: 2 / 5; grid-row: 1; display: grid; grid-template-columns: subgrid; column-gap: normal; align-self: start; align-content: center; min-height: var(--reference-glyph-box-size); }
+  html:root .record-row-grid .record-row-card .word-open > .catalog-entry-paired .paired-reading { grid-column: 1 / -1; grid-template-columns: subgrid; column-gap: normal; }
+  html:root .record-row-grid .record-row-card .word-open > .catalog-entry-paired .paired-reading-label { grid-column: 1; }
+  html:root .record-row-grid .record-row-card .word-open > .catalog-entry-paired .paired-reading-meaning { grid-column: 3; }
+  html:root .record-row-grid .record-row-card .word-open:has(> .catalog-entry-paired) .record-row-reading,
+  html:root .library-minimal .record-row-grid .record-row-card .word-open:has(> .catalog-entry-paired) .record-row-reading { grid-row: 2; min-height: 0; }
+  html:root .record-row-grid .record-row-card .word-open:has(> .catalog-entry-paired) .record-row-reading > .word-card-top { margin-top: 6px; }
   html:root .record-row-grid .record-row-card.is-row-expanded .word-open > .word-meaning { grid-template-columns: subgrid; }
   /* Share the parent's vertical tracks: tile, reading, Forms and actions span the complete
      expansion, so none of them can force blank space after primary meaning 1. */
