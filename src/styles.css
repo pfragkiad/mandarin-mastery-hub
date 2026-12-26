@@ -8186,6 +8186,15 @@ html:root .record-row-grid .record-row-reading .word-level-wrap { display: flex;
 html:root .record-row-grid .record-row-card .multi-reading-part { flex-wrap: nowrap; }
 html:root .record-row-grid .record-row-card .word-open > :is(.word-meaning, .catalog-entry-paired, .tile-absent) { grid-column: 1 / 4; grid-row: 2; width: auto; min-width: 0; text-align: left; align-self: start; }
 html:root .record-row-grid .record-row-card .word-open > .word-meaning { display: block; overflow: visible; white-space: normal; }
+/* List reading/meaning pairs: each reading and its audio stay in the left column while
+   its translation wraps only in the right column. A light line between pairs keeps
+   multi-line translations attached to the correct reading. Grid and details stay unchanged. */
+html:root .record-row-grid .record-row-card .catalog-entry-paired { row-gap: 0; }
+html:root .record-row-grid .record-row-card .catalog-entry-paired .paired-reading { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; column-gap: 12px; row-gap: 0; padding-block: 6px; }
+html:root .record-row-grid .record-row-card .catalog-entry-paired .paired-reading:first-child { padding-top: 0; }
+html:root .record-row-grid .record-row-card .catalog-entry-paired .paired-reading:last-child { padding-bottom: 0; }
+html:root .record-row-grid .record-row-card .catalog-entry-paired .paired-reading + .paired-reading { border-top: 1px solid color-mix(in oklch, var(--border) 65%, transparent); }
+html:root .record-row-grid .record-row-card .catalog-entry-paired .paired-reading-label { flex-wrap: nowrap; }
 html:root .record-row-grid .record-row-card:not(.is-row-expanded) .word-meaning > .translation-sense-text { display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; -webkit-line-clamp: 2; }
 html:root .record-row-grid .record-row-card.is-row-expanded .word-open > .word-meaning { display: grid; grid-template-columns: 24px minmax(0, 1fr); }
 html:root .record-row-grid .record-row-card .pinyin :is(.tile-speaker, .example-listen) svg { width: 16px; height: 16px; }
