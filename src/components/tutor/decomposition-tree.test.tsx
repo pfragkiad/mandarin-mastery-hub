@@ -36,6 +36,24 @@ vi.mock('./use-pronunciation-availability', () => ({
 }));
 
 describe('Decomposition component audio', () => {
+  it('reveals radical 2 with the displayed gǔn reading, exactly like its visible speaker, not secondary shù', () => {
+    vi.mocked(playCharacter).mockClear();
+    render(<RecordedDecomposition tree={{ glyph: '⿰', position: '', children: [{ glyph: '丨', position: 'right' }] }} source="test" record={null}/>);
+    fireEvent.click(screen.getByRole('switch', { name: 'Hide translation and pinyin' }));
+    fireEvent.click(screen.getByRole('switch', { name: 'Audio on reveal' }));
+    const tile = screen.getByRole('button', { name: 'Reveal 丨 translation and pinyin' });
+    fireEvent.click(tile);
+    expect(tile.querySelector('.pinyin')).toHaveTextContent('gǔn');
+    expect(playCharacter).toHaveBeenCalledExactlyOnceWith('丨', false, 'gǔn');
+    fireEvent.click(screen.getByRole('button', { name: 'Listen to 丨 gǔn' }));
+    expect(playCharacter).toHaveBeenCalledTimes(2);
+    expect(playCharacter).toHaveBeenLastCalledWith('丨', false, 'gǔn');
+    fireEvent.click(tile);
+    expect(playCharacter).toHaveBeenCalledTimes(2);
+    fireEvent.keyDown(tile, { key: 'Enter' });
+    expect(playCharacter).toHaveBeenCalledTimes(3);
+    expect(playCharacter).toHaveBeenLastCalledWith('丨', false, 'gǔn');
+  });
   it('disables hidden occurrence hints and restores them only after that tile is revealed', () => {
     hints.enabled = true;
     hints.open.mockClear();
