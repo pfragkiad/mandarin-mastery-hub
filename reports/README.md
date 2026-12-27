@@ -12,6 +12,14 @@ frontend agent, explicitly enabling native Trace/Recall for the derived forms.
 No original recorded geometry, catalogue or mappings change. Generate/check with
 `python scripts/audit-babelstone-stroke-candidates.py --write` / `--check`.
 
+[Source-attested stroke constructions](source-derived-strokes/README.md) add
+70 more drawable Characters: 69 repeated forms and 冇 from 有 minus its inner
+horizontals. Exact source entries, recorded curves, reviewed layouts and the
+owner's top-to-bottom/left-to-right part order produce native Trace/Recall
+geometry. Count and cnchar-order alternatives remain explicit. This brings
+the combined runtime handoff to **123 inferred glyphs** (122 Characters and
+one Components record). Its paired geometry viewer covers every new form.
+
 [Frontend handover for the character expansion](wiktionary-character-expansion-frontend-handoff.md)
 documents the shipped 2,311 additions, shared loading/lookup APIs, source and
 reading boundaries, etymology/usage behavior, exact font fallback, unavailable

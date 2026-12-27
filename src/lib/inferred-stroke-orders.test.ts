@@ -1,10 +1,11 @@
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { webcrypto } from 'node:crypto';
 import { beforeAll, describe, expect, it, vi } from 'vitest';
 import { catalog } from './catalog-store';
 import * as evidence from './character-enrichment';
 import { sha256, type BoundGeometry, type CharacterEnrichment } from './character-enrichment';
 import { inferredEnvelopeSchema, inferredOrderSchema, loadPracticeGeometry, matchesInferredIdentity, validateInferredGeometry, validateInferredOrder, type InferredStrokeOrder } from './inferred-stroke-orders';
+import { glyphNotesIndexSchema, glyphNotesView } from './glyph-notes';
 
 beforeAll(() => vi.stubGlobal('crypto', webcrypto));
 const exported = JSON.parse(readFileSync('public/data/inferred-stroke-orders.json', 'utf8'));
@@ -15,6 +16,20 @@ async function parent(glyph: string) {
   const geometry: BoundGeometry = { data: JSON.parse(bytes.toString()), checksum: await sha256(new Uint8Array(bytes)) };
   const enrichment: CharacterEnrichment = JSON.parse(readFileSync(`public/data/character-enrichment/${hex}.json`, 'utf8')).record;
   return { tree: catalog.trees[glyph], geometry, enrichment };
+}
+const parsedConstructionOrders = Object.values(exported.records).map(raw => inferredOrderSchema.parse(raw)).filter(row => row.sourceDerivation);
+const constructionOrders = () => parsedConstructionOrders;
+const notesIndex = glyphNotesIndexSchema.parse(JSON.parse(readFileSync('public/data/etymology/wiktionary/index.json', 'utf8')));
+async function constructionNotes(record: InferredStrokeOrder) {
+  const index = notesIndex;
+  const file = index.records[record.recordId]!.file;
+  const shard = JSON.parse(readFileSync(`public/data/etymology/wiktionary/${file}`, 'utf8'));
+  return glyphNotesView(index, { recordId: record.recordId, glyph: record.glyph }, shard.characters[record.glyph]);
+}
+async function constructionParent(glyph: string) {
+  const part = constructionOrders().flatMap(row => row.sourceParts ?? []).find(part => part.parent === glyph)!;
+  const bytes = readFileSync(part.geometryFile);
+  return { tree: catalog.trees[glyph], geometry: { data: JSON.parse(bytes.toString()), checksum: await sha256(new Uint8Array(bytes)) }, enrichment: null };
 }
 describe('validated inferred practice geometry', () => {
   it('accepts the schema-v2 native practice policy, not the obsolete read-only policy', () => {
@@ -100,5 +115,59 @@ describe('validated inferred practice geometry', () => {
     const record = order();
     record.sequence[0]!.name = null;
     expect(inferredOrderSchema.parse(record).sequence[0]?.name).toBeNull();
+  });
+  it('validates all source-attested constructions against their exact local entries and original outlines', async () => {
+    const records = constructionOrders();
+    expect(records).toHaveLength(70);
+    for (const record of records) {
+      expect(await validateInferredOrder(record, constructionParent, () => constructionNotes(record)), record.glyph).toBe(true);
+    }
+  });
+  it('keeps 冇 removal separate from a direct-G occurrence claim', async () => {
+    const record = inferredOrderSchema.parse(exported.records['Characters:冇']);
+    expect(record.sourceParts?.[0]?.strokeIndices).toEqual([0, 1, 2, 3]);
+    expect(record.parentOccurrences[0]?.directG).toBe(false);
+    expect(record.sequence.map(stroke => stroke.name)).toEqual(['横', '撇', '竖', '横折钩']);
+    record.parentOccurrences[0]!.directG = true;
+    expect(await validateInferredOrder(record, constructionParent, () => constructionNotes(record))).toBe(false);
+  });
+  it('rejects stale source text, foreign source headwords and unavailable notes', async () => {
+    const record = inferredOrderSchema.parse(exported.records['Characters:囍']);
+    const notes = (await constructionNotes(record))!;
+    expect(await validateInferredOrder(record, constructionParent, async () => null)).toBe(false);
+    expect(await validateInferredOrder(record, constructionParent, async () => ({ ...notes, glyph: '喜' }))).toBe(false);
+    record.sourceDerivation!.textSha256 = '0'.repeat(64);
+    expect(await validateInferredOrder(record, constructionParent, async () => notes)).toBe(false);
+  });
+  it('rejects changed source indices and original geometry in a repetition', async () => {
+    const record = inferredOrderSchema.parse(exported.records['Characters:驫']);
+    expect(await validateInferredOrder(record, async glyph => {
+      const source = await constructionParent(glyph);
+      return { ...source, geometry: { ...source.geometry, checksum: '0'.repeat(64) } };
+    }, () => constructionNotes(record))).toBe(false);
+    record.sourceParts![0]!.strokeIndices = [0];
+    expect(await validateInferredOrder(record, constructionParent, () => constructionNotes(record))).toBe(false);
+  });
+  it('rejects a changed composition source even with a refreshed asset checksum', async () => {
+    const record = inferredOrderSchema.parse(exported.records['Characters:囍']);
+    const asset = JSON.parse(readFileSync(`public${record.geometry.file}`, 'utf8'));
+    asset.parts[0].parent = '吉';
+    const bytes = new TextEncoder().encode(JSON.stringify(asset));
+    record.geometry.sha256 = await sha256(bytes);
+    await expect(validateInferredGeometry(record, bytes.buffer)).rejects.toThrow('Invalid derived geometry');
+  });
+  it('loads real source-composed data through the complete missing-outline practice fallback', async () => {
+    const fetcher = vi.spyOn(globalThis, 'fetch').mockImplementation(async input => {
+      const file = `public${String(input)}`;
+      return existsSync(file) ? new Response(new Uint8Array(readFileSync(file)).buffer) : new Response(null, { status: 404 });
+    });
+    try {
+      for (const [glyph, count] of [['冇', 4], ['囍', 24], ['𠆧', 4]] as const) {
+        const geometry = await loadPracticeGeometry(glyph, { recordId: `Characters:${glyph}`, glyph });
+        expect(geometry.data.strokes).toHaveLength(count);
+        expect(geometry.inferredOrder?.sourceDerivation?.sourceId).toBe('wiktionary');
+        expect(geometry.inferredOrder?.practice.recallAllowed).toBe(true);
+      }
+    } finally { fetcher.mockRestore(); }
   });
 });

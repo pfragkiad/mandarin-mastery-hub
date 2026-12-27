@@ -52,4 +52,4 @@ for (const record of Object.values(index.records)) {
   }
 }
 dom.window.close();
-console.log(`Passed ${rounds} native Trace/Recall rounds for ${index.recordCount} extracted glyph forms.`);
+console.log(`Passed ${rounds} native Trace/Recall rounds for ${index.recordCount} inferred glyph forms.`);

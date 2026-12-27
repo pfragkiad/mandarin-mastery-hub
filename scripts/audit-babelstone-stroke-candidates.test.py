@@ -136,9 +136,10 @@ class AuditTests(unittest.TestCase):
         runtime = json.loads(audit.RUNTIME.read_bytes())
         expected = {identity['recordId'] for row in report['records'] if row['candidateSequence'] is not None
                     for identity in row['recordIdentities']}
-        self.assertEqual(set(runtime['records']), expected)
-        self.assertEqual(runtime['recordCount'], len(expected))
-        self.assertEqual(runtime['inferredGlyphCount'], report['summary']['candidateRecords'])
+        direct_records = {key for key, row in runtime['records'].items() if not row.get('sourceDerivation')}
+        self.assertEqual(direct_records, expected)
+        self.assertEqual(len(direct_records), report['summary']['candidateRecords'])
+        self.assertEqual(runtime['recordCount'], len(runtime['records']))
         self.assertEqual(runtime['glyphs']['𠂆'], ['Characters:𠂆'])
         self.assertNotIn('Characters:厂', runtime['records'])
         self.assertNotIn('Characters:尓', runtime['records'])
@@ -155,6 +156,8 @@ class AuditTests(unittest.TestCase):
         self.assertTrue(runtime['consumerPolicy']['scoringAllowed'])
         self.assertEqual(runtime['schemaVersion'], 2)
         for record_id, record in runtime['records'].items():
+            if record.get('sourceDerivation'):
+                continue  # Separately source-bound and tested in source-derived-strokes.test.py.
             with self.subTest(record_id=record_id):
                 self.assertTrue(record['inferred'])
                 self.assertIn('Derived from character occurrences (unverified)', record['inferenceNote'])
@@ -181,6 +184,8 @@ class AuditTests(unittest.TestCase):
     def test_extracted_paths_preserve_every_source_command_point_and_order(self):
         runtime = json.loads(audit.RUNTIME.read_bytes())
         for record_id, record in runtime['records'].items():
+            if record.get('sourceDerivation'):
+                continue
             geometry = json.loads((audit.ROOT / ('public' + record['geometry']['file'])).read_bytes())
             source = geometry['source']
             parent_raw = (audit.ROOT / source['parentGeometryFile']).read_bytes()
@@ -207,7 +212,7 @@ class AuditTests(unittest.TestCase):
 
     def test_catalogue_count_differences_are_notes_on_the_derived_form(self):
         runtime = json.loads(audit.RUNTIME.read_bytes())
-        differences = [row for row in runtime['records'].values() if row['countDifference']]
+        differences = [row for row in runtime['records'].values() if row['countDifference'] and not row.get('sourceDerivation')]
         self.assertEqual(len(differences), 6)
         for row in differences:
             self.assertNotEqual(row['strokeCount'], row['recordedStrokeCount'])

@@ -24,7 +24,7 @@ Start with [catalog.md](public/data/catalog.md) for the split glyph catalogue, J
 | `importer/hsk/` | [HSK Level 1–6 handoffs, official 7–9 seed and import commands](importer/hsk/README.md) |
 | `reports/` | [Offline audits, reports, and notes](reports/README.md) |
 | `reports/babelstone-stroke-candidates/` | [Unverified compound-occurrence stroke candidates and the 𠂆/厂 audit](reports/babelstone-stroke-candidates/README.md) |
-| `public/data/inferred-stroke-orders.json` | [Inferred stroke-order data handoff for frontend integration](public/data/INFERRED_STROKE_ORDERS.md) |
+| `public/data/inferred-stroke-orders.json` | [123 inferred glyph forms with actual Draw/Trace/Recall geometry and evidence](public/data/INFERRED_STROKE_ORDERS.md) |
 | `scripts/` | [Importers and font builders](scripts/README.md) |
 
 ## Build with Lovable

@@ -3,17 +3,34 @@ import { catalog } from './catalog-store';
 import { loadRecord, loadStrokeGeometry, sha256, StrokeDataUnavailable, treeChecksum, type BoundGeometry, type CharacterEnrichment } from './character-enrichment';
 import type { DecompositionNode } from './character-library';
 import { parseIdsTree } from './ids-tree';
+import { resolveGlyphNotes, type GlyphNotesView } from './glyph-notes';
 
 // Exact parent-extracted practice forms, kept separate from recorded standalone outlines.
 const checksum = z.string().regex(/^[a-f0-9]{64}$/);
 const familySchema = z.object({ family: z.number().int(), formKey: z.string() });
 const occurrenceSchema = z.object({ parent: z.string(), expression: z.string(), qualifiers: z.string(),
-  occurrencePath: z.array(z.number().int().nonnegative()), directG: z.literal(true),
-  treeChecksum: checksum, geometryChecksum: checksum, strokeCount: z.number().int().positive(),
+  occurrencePath: z.array(z.number().int().nonnegative()), directG: z.boolean(),
+  evidenceKind: z.literal('source-described-construction').optional(),
+  treeChecksum: checksum.nullable(), geometryChecksum: checksum, strokeCount: z.number().int().positive(),
   strokeIndices: z.array(z.number().int().nonnegative()).nullable(), boundaryStatus: z.string(),
   agreesWithCandidate: z.union([z.boolean(), z.literal('unclear')]),
   strokeNames: z.array(z.string().nullable()).nullable(), notes: z.array(z.string()),
 }).passthrough();
+const sourceRecordSchema = z.object({ file: z.string(), sha256: checksum, revision: z.string(),
+  locator: z.object({ rawLineSha256: checksum }).passthrough() }).passthrough();
+const constructionSchema = z.object({ kind: z.enum(['source-attested-removal', 'source-attested-repetition']),
+  sourceId: z.literal('wiktionary'), entryId: z.string(), textSha256: checksum, sourceRecord: sourceRecordSchema,
+  evidenceText: z.string().min(1), sourceUrl: z.string().url(), historyUrl: z.string().url(),
+  license: z.string(), attribution: z.string(), layout: z.string(), partCount: z.number().int().positive(),
+  layoutNote: z.string(), orderPolicy: z.literal('top-to-bottom-then-left-to-right'), reviewStatus: z.string(),
+}).passthrough();
+const sourcePartSchema = z.object({ parent: z.string(), geometryFile: z.string(), geometryChecksum: checksum,
+  strokeCount: z.number().int().positive(), strokeIndices: z.array(z.number().int().nonnegative()).min(1),
+  transform: z.object({ kind: z.literal('scale-and-translate'), scale: z.tuple([z.number().positive(), z.number().positive()]),
+    translate: z.tuple([z.number(), z.number()]), sourceBounds: z.array(z.number()).length(4), layoutBox: z.array(z.number()).length(4) }),
+  name: z.string(), license: z.string(),
+  contextualFamilyForm: z.object({ family: z.number().int(), formKey: z.string(), canonical: z.string() }).nullable(),
+});
 export const inferredOrderSchema = z.object({ recordId: z.string(), recordKind: z.enum(['Characters', 'Components', 'Radicals']),
   glyph: z.string(), familyForms: z.array(familySchema), inferred: z.literal(true),
   status: z.enum(['derived-candidate-single-parent', 'derived-candidate-unanimous', 'derived-candidate-with-exceptions']),
@@ -23,6 +40,8 @@ export const inferredOrderSchema = z.object({ recordId: z.string(), recordKind: 
   sequence: z.array(z.object({ name: z.string().nullable(), recordedName: z.string().nullable(), nameAlignment: z.string(),
     direction: z.string(), start: z.tuple([z.number(), z.number()]).nullable(), end: z.tuple([z.number(), z.number()]).nullable() })),
   parentOccurrences: z.array(occurrenceSchema).min(1),
+  sourceDerivation: constructionSchema.optional(), sourceParts: z.array(sourcePartSchema).min(1).optional(),
+  recordedAlternativeStrokeNames: z.array(z.string()).nullable().optional(), recordedAlternativeDiffers: z.boolean().optional(),
 }).passthrough();
 export const inferredEnvelopeSchema = z.object({ format: z.literal('mandarin-inferred-stroke-orders'), schemaVersion: z.literal(2),
   inferredGlyphCount: z.number().int(), recordCount: z.number().int(), glyphs: z.record(z.string(), z.array(z.string())),
@@ -50,11 +69,40 @@ export function matchesInferredIdentity(record: InferredStrokeOrder, query: Infe
 }
 /** Every included occurrence, including conflicting evidence, must still match. Never
  * drop a changed parent and recompute agreement from the remaining occurrences. */
-export async function validateInferredOrder(record: InferredStrokeOrder, getParent: (glyph: string) => Promise<ParentEvidence>): Promise<boolean> {
+export async function validateInferredOrder(record: InferredStrokeOrder, getParent: (glyph: string) => Promise<ParentEvidence>,
+  getNotes: () => Promise<GlyphNotesView | null> = () => resolveGlyphNotes('wiktionary', { recordId: record.recordId, glyph: record.glyph })): Promise<boolean> {
   if (record.sequence.length !== record.strokeCount || !record.parentOccurrences.length) return false;
+  if (record.sourceDerivation) {
+    const proof = record.sourceDerivation;
+    const notes = await getNotes();
+    const entry = notes?.entries.find(row => row.sourceId === 'wiktionary' && row.id === proof.entryId && row.headword === record.glyph);
+    if (record.recordKind !== 'Characters' || record.recordId !== `Characters:${record.glyph}`
+      || notes?.glyph !== record.glyph || notes.status !== 'exact-headword' || entry?.sourceId !== 'wiktionary'
+      || entry.textSha256 !== proof.textSha256 || !entry.text.includes(proof.evidenceText)
+      || JSON.stringify(entry.sourceRecord) !== JSON.stringify(proof.sourceRecord)
+      || entry.sourceUrl !== proof.sourceUrl || entry.historyUrl !== proof.historyUrl
+      || !record.sourceParts || record.sourceParts.length !== proof.partCount
+      || record.parentOccurrences.length !== proof.partCount
+      || record.sourceParts.reduce((count, part) => count + part.strokeIndices.length, 0) !== record.strokeCount) return false;
+    for (const [index, part] of record.sourceParts.entries()) {
+      const occurrence = record.parentOccurrences[index]!;
+      // These parts have a source-text construction proof, never a fabricated
+      // direct-G target occurrence. Original recorded outlines are loaded here.
+      const { tree, geometry } = await getParent(part.parent);
+      if (occurrence.directG || occurrence.evidenceKind !== 'source-described-construction'
+        || occurrence.parent !== part.parent || occurrence.geometryChecksum !== part.geometryChecksum
+        || occurrence.strokeCount !== part.strokeCount || JSON.stringify(occurrence.occurrencePath) !== JSON.stringify([index])
+        || JSON.stringify(occurrence.strokeIndices) !== JSON.stringify(part.strokeIndices)
+        || geometry.source?.exact === false || geometry.checksum !== part.geometryChecksum
+        || geometry.data.strokes.length !== part.strokeCount || geometry.data.medians.length !== part.strokeCount
+        || (occurrence.treeChecksum !== null && (!tree || await treeChecksum(tree) !== occurrence.treeChecksum))
+        || part.strokeIndices.some((stroke, i, indices) => stroke >= part.strokeCount || (i > 0 && stroke <= indices[i - 1]!))) return false;
+    }
+    return true;
+  }
   for (const occurrence of record.parentOccurrences) {
     const { tree, geometry, enrichment } = await getParent(occurrence.parent);
-    if (!tree || !enrichment || geometry.source?.exact === false
+    if (!occurrence.directG || !tree || !enrichment || geometry.source?.exact === false
       || geometry.checksum !== occurrence.geometryChecksum || geometry.data.strokes.length !== occurrence.strokeCount
       || await treeChecksum(tree) !== occurrence.treeChecksum
       || enrichment.bindings.treeChecksum !== occurrence.treeChecksum
@@ -96,11 +144,27 @@ const extractedSchema = z.object({ format: z.literal('mandarin-parent-extracted-
     name: z.string(), license: z.string() }),
   transform: z.object({ kind: z.literal('uniform-scale-and-translate'), scale: z.number().positive(), translate: z.tuple([z.number(), z.number()]) }),
 });
+const composedSchema = z.object({ format: z.literal('mandarin-source-composed-strokes'), schemaVersion: z.literal(1),
+  recordId: z.string(), character: z.string(), derived: z.literal(true), sourceDerivation: constructionSchema,
+  parts: z.array(sourcePartSchema).min(1), strokes: z.array(z.string().min(1)).min(1),
+  medians: z.array(z.array(z.tuple([z.number(), z.number()])).min(2)),
+});
 /** Raw-byte binding and exact selected occurrence are checked before handing real paths to
  * Hanzi Writer. Direction summaries never produce outlines or quiz acceptance. */
 export async function validateInferredGeometry(record: InferredStrokeOrder, bytes: ArrayBuffer): Promise<BoundGeometry> {
   if (await sha256(bytes) !== record.geometry.sha256) throw new Error('Changed derived geometry');
-  const asset = extractedSchema.parse(JSON.parse(new TextDecoder().decode(bytes)));
+  const raw: unknown = JSON.parse(new TextDecoder().decode(bytes));
+  if (record.sourceDerivation) {
+    const asset = composedSchema.parse(raw);
+    if (asset.recordId !== record.recordId || asset.character !== record.glyph || asset.strokes.length !== record.strokeCount
+      || asset.medians.length !== record.strokeCount || !record.sourceParts
+      || JSON.stringify(asset.sourceDerivation) !== JSON.stringify(record.sourceDerivation)
+      || JSON.stringify(asset.parts) !== JSON.stringify(record.sourceParts)) throw new Error('Invalid derived geometry identity or source');
+    return { data: { strokes: asset.strokes, medians: asset.medians }, checksum: record.geometry.sha256,
+      source: { name: [...new Set(asset.parts.map(part => part.name))].join('; '), recordedAs: record.glyph,
+        style: 'Source-attested reconstructed practice form', license: [...new Set(asset.parts.map(part => part.license))].join('; '), exact: true } };
+  }
+  const asset = extractedSchema.parse(raw);
   const source = asset.source;
   const same = (a: number[], b: number[]) => JSON.stringify(a) === JSON.stringify(b);
   if (asset.recordId !== record.recordId || asset.character !== record.glyph || asset.strokes.length !== record.strokeCount

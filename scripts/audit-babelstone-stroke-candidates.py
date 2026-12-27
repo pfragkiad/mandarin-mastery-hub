@@ -15,6 +15,7 @@ import math
 from pathlib import Path
 import re
 import subprocess
+import sys
 import tarfile
 import unicodedata
 
@@ -842,6 +843,8 @@ def main():
     audit, inspection = collect()
     geometry_outputs = {}
     runtime = runtime_data(audit, geometry_outputs)
+    from source_derived_strokes import extend_runtime
+    construction_report = extend_runtime(sys.modules[__name__], runtime, geometry_outputs)
     candidates = {'schemaVersion': 1, 'displayLabel': audit['displayLabel'], 'limitations': LIMITATION,
                   'records': [row for row in audit['records'] if row['candidateSequence'] is not None]}
     outputs = {OUT / 'audit.json': encoded(audit, compact=True), OUT / 'candidates.json': encoded(candidates, compact=True),
@@ -858,11 +861,13 @@ def main():
             path.write_bytes(raw)
     elif args.check:
         for path, expected in outputs.items():
-            if not path.exists() or fingerprint(path.read_bytes()) != fingerprint(expected):
+            mode = 'source-bytes' if path.parent == OUTLINES else 'repository-text-lf'
+            if not path.exists() or fingerprint(path.read_bytes(), mode) != fingerprint(expected, mode):
                 raise ValueError(f'Generated output differs: {path.relative_to(ROOT).as_posix()}')
     else:
         parser.error('Choose --write, --check or --inspect')
-    print(json.dumps(audit['summary'], ensure_ascii=True))
+    print(json.dumps({'babelStone': audit['summary'], 'sourceConstructions': construction_report['summary'],
+                      'totalDrawableInferredGlyphs': runtime['drawableGlyphCount']}, ensure_ascii=True))
 
 
 if __name__ == '__main__':

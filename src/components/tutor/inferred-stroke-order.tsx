@@ -22,14 +22,20 @@ export function useInferredStrokeOrder(query: InferredOrderQuery, enabled: boole
 export function InferredStrokeOrderPanel({ order }: { order: InferredStrokeOrder }) {
   const supporting = order.parentOccurrences.filter(parent => parent.agreesWithCandidate === true);
   return <div className="record-gap" aria-label="Derived practice context">
-    <p className="library-note">Derived from character occurrences · {order.strokeCount} practice strokes</p>
+    <p className="library-note">{order.sourceDerivation ? 'Source-attested inferred form' : 'Derived from character occurrences'} · {order.strokeCount} practice strokes</p>
     <details><summary>Evidence details</summary>
       <p className="library-note">{derivedDisplayText(order.inferenceNote)}</p>
+      {order.recordedAlternativeDiffers && <p className="library-note">Recorded cnchar-order alternative: {order.recordedAlternativeStrokeNames?.join(' → ')}</p>}
+      {order.sourceDerivation && <p className="library-note">
+        {order.sourceDerivation.evidenceText} {' '}
+        <a href={order.sourceDerivation.sourceUrl} target="_blank" rel="noreferrer">Wiktionary source</a>
+        {' · '}{order.sourceDerivation.attribution} ({order.sourceDerivation.license})
+      </p>}
       <div className="record-gap"><strong>Supporting characters</strong><div className="record-gap"><SourceGlyphs text={supporting.map(parent => parent.parent).join('、')}/></div></div>
       {order.parentOccurrences.map((parent, index) => <div className="record-gap" key={index}>
-        <div><SourceGlyphs text={parent.parent}/> · {parent.agreesWithCandidate === true ? 'Supporting occurrence' : 'Exception or unresolved occurrence'} · {parent.boundaryStatus.replaceAll('-', ' ')}</div>
+        <div><SourceGlyphs text={parent.parent}/> · {parent.evidenceKind === 'source-described-construction' ? 'Recorded source part' : parent.agreesWithCandidate === true ? 'Supporting occurrence' : 'Exception or unresolved occurrence'} · {parent.boundaryStatus.replaceAll('-', ' ')}</div>
         <p className="library-note">{parent.strokeNames?.join(' → ')}{parent.strokeIndices ? ` · Parent strokes: ${parent.strokeIndices.map(i => i + 1).join(', ')}` : ' · Stroke boundary unresolved'}</p>
-        <p className="library-note">{parent.expression} · {parent.qualifiers} · Occurrence: [{parent.occurrencePath.join(', ')}]</p>
+        {parent.directG && <p className="library-note">{parent.expression} · {parent.qualifiers} · Occurrence: [{parent.occurrencePath.join(', ')}]</p>}
         <p className="library-note">{parent.notes.join(' ')}</p>
       </div>)}
       <div className="record-gap"><HintBody>{order.limitations.map((limitation, index) => <div key={index}>{limitation}</div>)}</HintBody></div>

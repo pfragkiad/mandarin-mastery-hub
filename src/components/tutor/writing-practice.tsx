@@ -882,7 +882,7 @@ export function WritingPractice({ inferredQuery, view, etymology = null, cardKey
           setStrokes(strokeLabelsForGeometry(data, null).map((stroke, index) => {
             const name = derived.sequence[index]?.name;
             const speech = libraryEntries('Strokes').map(strokeSpeech).find(item => item.name === name && item.reading);
-            return name && speech?.reading ? { ...stroke, name, pinyin: speech.reading, estimated: false, source: 'Derived from character occurrences' } : stroke;
+            return name && speech?.reading ? { ...stroke, name, pinyin: speech.reading, estimated: false, source: derived.sourceDerivation ? 'Source-attested inferred form' : 'Derived from character occurrences' } : stroke;
           }));
           return;
         }
