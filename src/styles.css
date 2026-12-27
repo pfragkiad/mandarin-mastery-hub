@@ -6445,7 +6445,8 @@ button.lesson-sheet-row { padding: 0; border: 0; border-top: 1px solid var(--bor
 .tone-sounds-helper strong { color: var(--foreground); font-weight: 600; }
 .tone-matrix-section .tone-sounds-helper:last-child { margin: 12px 0 0; }
 
-/* Matrix: an axis column, then five second-tone columns; cells are equal boxes. */
+/* Matrix: an axis column, then five second-tone columns; cells are equal boxes.
+   Stacked cards retain the full matrix's maximum cell width: (1120 - 40 - 6*5) / 5. */
 .tone-matrix { display: grid; grid-template-columns: var(--tone-matrix-columns, 40px repeat(5, minmax(0, 1fr))); gap: 6px; }
 html:root .tone-matrix { max-width: 1120px; }
 .tone-following-filter.tone-matrix-filter { display: var(--tone-matrix-filter-display, none); }
@@ -6456,10 +6457,10 @@ html:root .tone-matrix { max-width: 1120px; }
    At NAV_PHONE_MAX the sidebar gives width back; that must not restore the full matrix.
    Only layout state is repeated here; card and control styles remain shared below. */
 @container tone-sounds (max-width: 760px) {
-  .tone-matrix-section { --tone-matrix-columns: minmax(0, 1fr); --tone-matrix-filter-display: flex; --tone-matrix-hidden-display: none; }
+  .tone-matrix-section { --tone-matrix-columns: minmax(0, 210px); --tone-matrix-filter-display: flex; --tone-matrix-hidden-display: none; }
 }
 @media (max-width: 850px) {
-  .tone-matrix-section { --tone-matrix-columns: minmax(0, 1fr); --tone-matrix-filter-display: flex; --tone-matrix-hidden-display: none; }
+  .tone-matrix-section { --tone-matrix-columns: minmax(0, 210px); --tone-matrix-filter-display: flex; --tone-matrix-hidden-display: none; }
 }
 .tone-matrix-axis { display: var(--tone-matrix-hidden-display, flex); flex-direction: column; align-items: center; justify-content: center; gap: 2px; font-size: 11px; color: var(--tone-ink, var(--muted-foreground)); font-weight: 600; }
 .tone-matrix-axis .tone-contour { width: 26px; height: 16px; }
