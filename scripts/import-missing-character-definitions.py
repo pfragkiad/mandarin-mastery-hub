@@ -146,14 +146,16 @@ def build(root=ROOT):
         practical_spec = importlib.util.spec_from_file_location('practical_glosses', Path(__file__).with_name('practical_character_glosses.py'))
         practical_module = importlib.util.module_from_spec(practical_spec)
         practical_spec.loader.exec_module(practical_module)
-        practical_records, practical_hash, practical_report = practical_module.build(root, catalog, rows_by_glyph, records)
+        practical_records, practical_hashes, practical_report = practical_module.build(root, catalog, rows_by_glyph, records)
         records.update(practical_records)
-        payload['practicalReviewSha256'] = practical_hash
+        payload.update(practical_hashes)
         practical_review = json.loads(practical_path.read_bytes())
         inventory = practical_review['inventory']
         practical_lines = ['# Practical English before character usage notes', '',
             f'{len(practical_report)} reading-specific English leads on {len(practical_records)} exact Characters records. '
-            f'The review covers {len(inventory)} usage-leading senses on {len(set(item["glyph"] for item in inventory))} characters.', '',
+            f'The initial review covers {len(inventory)} usage-leading senses on {len(set(item["glyph"] for item in inventory))} characters. '
+            'The independently bound follow-up also reviews qualified usage and dictionary/variant references; '
+            'see [the complete current coverage audit](character-translation-coverage.md).', '',
             'Each lead is followed by the unchanged original usage text. Other readings and meanings remain intact. '
             'Compound translations stay scoped to the named compound; no word reading is imported as a new character reading. '
             'English adaptations are AI-assisted and source-bound, not independent linguistic certification.', '',

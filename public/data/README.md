@@ -3,7 +3,7 @@
 Files here are served directly below `/data/`. They are publicly downloadable from the deployed app. JSON is fetched at runtime rather than imported into page JavaScript bundles.
 
 The [practical English review](../../importer/data/character-meanings/practical-glosses/README.md)
-prepends 526 source-bound English translations on 478 Characters while retaining
+prepends 638 source-bound English translations on 564 Characters while retaining
 the exact original usage notes and other readings. It uses the existing lazy
 catalogue `definitionSupplements` layer, with original-tuple and complete-reading-map
 guards. Sources are credited in Preferences → Sources and licenses. Generate/check

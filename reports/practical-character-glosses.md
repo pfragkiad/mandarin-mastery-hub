@@ -1,6 +1,6 @@
 # Practical English before character usage notes
 
-526 reading-specific English leads on 478 exact Characters records. The review covers 588 usage-leading senses on 540 characters.
+638 reading-specific English leads on 564 exact Characters records. The initial review covers 588 usage-leading senses on 540 characters. The independently bound follow-up also reviews qualified usage and dictionary/variant references; see [the complete current coverage audit](character-translation-coverage.md).
 
 Each lead is followed by the unchanged original usage text. Other readings and meanings remain intact. Compound translations stay scoped to the named compound; no word reading is imported as a new character reading. English adaptations are AI-assisted and source-bound, not independent linguistic certification.
 
@@ -44,6 +44,7 @@ Source data: [review and licences](../importer/data/character-meanings/practical
 | 匙 | shi | key (in 鑰匙) | used in 鑰匙 / 钥匙 (yào shi) |
 | 单 | chán | king of the Xiongnu 匈奴 (Xiōng nú) (in 单于) | used in 單于 / 单于 (chán yú) |
 | 南 | nā | Buddhist salutation or expression of faith (loanword from Sanskrit) (in 南無) | used in 南無 / 南无 (nā mó); Taiwan pr. [na2] |
+| 南 | ná | Buddhist salutation or expression of faith (in 南無, Taiwan reading) | (Taiwan reading) used in 南無 / 南无 (nā mó) |
 | 卜 | bo | radish (Raphanus sativus), esp. daikon (in 萝卜) | used in 萝卜 / 蘿蔔 (radish) |
 | 卜 | bó | radish (in 蘿蔔) | used in 蘿蔔 / 萝卜 (luó bo) |
 | 压 | yà | see-saw (in 压板) | used in 壓根兒 / 压根儿[ya4 gen1 r5]; used in 壓馬路 / 压马路 (yà mǎ lù); used in 壓板 / 压板 (yà bǎn) |
@@ -60,6 +61,7 @@ Source data: [review and licences](../importer/data/character-meanings/practical
 | 呫 | chè | to whisper (in 呫嚅) | used in 呫嚅 (chè rú) |
 | 呱 | gū | (onom.) the crying of a baby (in 呱呱) | used in 呱呱 (gū gū); Taiwan pr. [wa1] |
 | 呱 | guā | (onom.) sound made by frogs, ducks etc (in 呱呱) | used in 呱呱 (guā guā) |
+| 呱 | wā | the crying of a baby (in 呱呱, Taiwan reading) | (Taiwan reading) used in 呱呱 (gū gū) |
 | 呷 | gā | (onom.) quack; honk (in 呷呷) | used in 呷呷 (gā gā) |
 | 咋 | zhā | bluster (in 咋呼) | used in 咋呼 (zhā hu); Taiwan pr. [ze2] |
 | 咖 | gā | (loanword) curry (in 咖喱) | used in 咖喱 (gā lí) |
@@ -101,6 +103,7 @@ Source data: [review and licences](../importer/data/character-meanings/practical
 | 姆 | m̄ | (dialect) mom; mother (in 姆媽) | used in 姆媽 / 姆妈 (m̄ mā) |
 | 媛 | yuán | (literary) (of a woman) graceful (in 嬋媛) | used in 嬋媛 / 婵媛 (chán yuán); (common reading; in practice) (bound form) beautiful woman |
 | 嬛 | xuān | (old) graceful (in 便嬛) | used in 便嬛 (pián xuān) |
+| 嬛 | qióng | alone; desolate | variant of 煢 / 茕 (qióng) |
 | 孱 | càn | (dialect) weakling; coward (in 孱頭) | used in 孱頭 / 孱头 (càn tou) |
 | 寫 | xiè | comfortable (in 寫意) | used in 寫意 / 写意 (xiè yì) |
 | 尉 | yù | two-character surname Yuchi (in 尉遲) | used in 尉遲 / 尉迟 (Yù chí); used in 尉犁 (Yù lí) (the name of a place in Xinjiang) |
@@ -112,10 +115,12 @@ Source data: [review and licences](../importer/data/character-meanings/practical
 | 忪 | sōng | drowsy-eyed (in 惺忪) | used in 惺忪 (xīng sōng) |
 | 忪 | zhōng | frightened (in 怔忪) | used in 怔忪 (zhēng zhōng) |
 | 怂 | sǒng | to instigate; to incite; to urge; to encourage (in 怂恿) | used in 慫恿 / 怂恿 (sǒng yǒng); (literary) terrified |
+| 怂 | sóng | weak and incompetent (colloquial) | variant of 㞞 / 𪨊 (sóng) |
 | 恶 | ě | nausea (in 恶心) | used in 惡心 / 恶心 (ě xīn) |
 | 悄 | qiāo | quiet; making little or no noise (in 悄悄) | used in 悄悄 (qiāo qiāo) |
 | 惡 | ě | nausea (in 惡心) | used in 惡心 / 恶心 (ě xīn) |
 | 慫 | sǒng | to instigate; to incite; to urge; to encourage (in 慫恿) | used in 慫恿 / 怂恿 (sǒng yǒng); (literary) terrified |
+| 慫 | sóng | weak and incompetent (colloquial) | variant of 㞞 / 𪨊 (sóng) |
 | 戌 | qu | staple (used with a hasp) (in 屈戌兒) | used in 屈戌兒 / 屈戌儿[qu1 qu5 r5] |
 | 戛 | gā | Cannes (France) (in 戛納) | used in 戛納 / 戛纳 (Gā nà) |
 | 扎 | zhá | to struggle (in 掙扎) | used in 掙扎 / 挣扎 (zhēng zhá); (Taiwan reading) to tie; (Taiwan reading) to bind; (Taiwan reading) classifier for flowers, banknotes etc: bundle; (Taiwan reading) (of troops) to be stationed (at) |
@@ -134,6 +139,7 @@ Source data: [review and licences](../importer/data/character-meanings/practical
 | 栖 | xī | (literary) restless; unsettled (in 栖栖) | used in 棲棲 / 栖栖 (xī xī) |
 | 桄 | guāng | arenga or sugar palm (Arenga pinnata) (in 桄榔) | used in 桄榔 (guāng láng) |
 | 桔 | jié | Chinese bellflower; balloon flower (Platycodon grandiflorus) (in 桔梗) | used in 桔梗 (jié gěng); used in 桔槔 (jié gāo) |
+| 桔 | jú | mandarin orange; tangerine | variant of 橘 (jú) |
 | 桧 | huì | Qin Hui (1090-1155 AD), Song Dynasty official said to have betrayed General Yue Fei 岳飛 / 岳飞 (Yuè Fēi) (in 秦桧) | used in 秦檜 / 秦桧 (Qín Huì); Taiwan pr. [Kuai4] |
 | 桲 | po | quince (Cydonia oblonga) (in 榲桲) | used in 榲桲 / 榅桲 (wēn po); Taiwan pr. [bo2] |
 | 棱 | lēng | (onom.) sound of quick movement (in 刺棱) | used in 刺棱 (cī lēng); used in 花不棱登 (huā bu lēng dēng); used in 撲棱 / 扑棱 (pū lēng) |
@@ -170,6 +176,7 @@ Source data: [review and licences](../importer/data/character-meanings/practical
 | 碌 | lù | to work hard (in 勞碌) | used in 勞碌 / 劳碌 (láo lù), 忙碌 (máng lù) and 碌碌 (lù lù); used in 庸碌 (yōng lù) and 碌碌 (lù lù); used in 骨碌 (gū lu); (Taiwan reading) used in 碌碡 (liù zhou) |
 | 碌 | liù | stone roller (for threshing grain, leveling ground etc) (in 碌碡) | used in 碌碡 (liù zhou); Taiwan pr. [lu4]; variant of 碌 (liù) |
 | 磅 | páng | majestic; boundless (in 磅礡) | used in 磅礡 / 磅礴 (páng bó); Taiwan pr. [pang1] |
+| 磅 | pāng | majestic; boundless (in 磅礡, Taiwan reading) | (Taiwan reading) used in 磅礡 / 磅礴 (páng bó) |
 | 稍 | shào | (military) Stand at ease! (in 稍息) | used in 稍息 (shào xī) |
 | 箢 | yuān | (dialect) scoop-shaped woven bamboo basket (in 箢箕) | used in 箢箕 (yuān jī) and 箢篼 (yuān dōu); Taiwan pr. [wan3] |
 | 節 | jiē | (dialect) critical juncture (in 節骨眼) | used in 節骨眼 / 节骨眼 (colloquial compound) |
@@ -178,16 +185,20 @@ Source data: [review and licences](../importer/data/character-meanings/practical
 | 紅 | gōng | (literary) the feminine arts (e.g. needlework) (in 女紅) | used in 女紅 / 女红[nu : 3 gong1] |
 | 累 | léi | (literary) (of fruit, achievements etc) clusters of; piles of; heaps of (in 累累) | used in 累累 (léi léi); used in 累贅 / 累赘 (léi zhui) and 累墜 / 累坠 (léi zhui); used in 纍纍 / 累累 (léi léi) |
 | 繆 | móu | to be sentimentally attached to sb or sth (in 綢繆) | used in 綢繆 / 绸缪 (chóu móu) |
+| 繆 | miù | false; erroneous; absurd | variant of 謬 / 谬 (miù) |
 | 红 | gōng | (literary) the feminine arts (e.g. needlework) (in 女红) | used in 女紅 / 女红[nu : 3 gong1] |
 | 缪 | móu | to be sentimentally attached to sb or sth (in 绸缪) | used in 綢繆 / 绸缪 (chóu móu) |
+| 缪 | miù | false; erroneous; absurd | variant of 謬 / 谬 (miù) |
 | 胳 | gā | armpit (in 胳肢窩) | used in 胳肢窩 / 胳肢窝 (gā zhi wō) |
 | 胳 | gé | (dialect) to tickle (in 胳肢) | used in 胳肢 (gé zhi) |
 | 腌 | ā | dirty (in 腌臢) | used in 腌臢 / 腌臜 (ā zā); Taiwan pr. [ang1] |
+| 腌 | āng | dirty; filthy (in 腌臢, Taiwan reading) | (Taiwan reading) used in 腌臢 / 腌臜 (ā zā) |
 | 膀 | bàng | (dialect) to flirt (derog.) (in 吊膀子) | used in 吊膀子 (diào bàng zi) |
 | 膀 | páng | urinary bladder (in 膀胱) | used in 膀胱 (páng guāng) |
 | 膈 | gè | (coll.) objectionable (in 膈應) | used in 膈應 / 膈应 (gè ying) |
 | 舌 | jī | (Tw) French kissing; to waggle one's tongue around (from Taiwanese 抐舌, Tai-lo pr. [lā-tsi̍h]) (in 喇舌) | used in 喇舌 (lǎ jī) to transcribe the Taiwanese word for "tongue" |
 | 般 | bō | (Buddhism) wisdom; insight into the true nature of reality (from Sanskrit prajñā) (in 般若) | used in 般若 (bō rě) |
+| 般 | pán | to play; to amuse oneself (in 般樂) | see 般樂 / 般乐 (pán lè) |
 | 节 | jiē | (dialect) critical juncture (in 节骨眼) | used in 节骨眼 / 節骨眼 (colloquial compound) |
 | 芍 | què | Quebei, the ancient name of an irrigation reservoir constructed during the Spring and Autumn period in present-day Anhui, still operational and now known as 安豐塘 / 安丰塘 (Ān fēng Táng) (in 芍陂) | used in 芍陂 (Què bēi) |
 | 芫 | yán | coriander (Coriandrum sativum) (in 芫荽) | used in 芫荽 (yán sui) |
@@ -199,11 +210,13 @@ Source data: [review and licences](../importer/data/character-meanings/practical
 | 若 | rě | (Buddhism) wisdom; insight into the true nature of reality (from Sanskrit prajñā) (in 般若) | used in 般若 (bō rě); used in 蘭若 / 兰若 (lán rě) |
 | 茲 | cí | Kucha, ancient Silk Road kingdom and Buddhist center on the northern rim of the Taklamakan Desert (Han-Tang period), in present-day Aksu, Xinjiang (in 龜茲) | used in 龜茲 / 龟兹 (Qiū cí) |
 | 荠 | qí | Chinese water chestnut (Eleocharis dulcis) (in 荸荠) | used in 荸薺 / 荸荠 (bí qí) |
+| 荠 | jì | shepherd’s purse (Capsella bursa-pastoris) (in 荠菜) | see 薺菜 / 荠菜 (jì cài) |
 | 荤 | xūn | Xunyu, an ethnic group of northern China in ancient times (in 荤粥) | used in 葷粥 / 荤粥 (Xūn yù) |
 | 荨 | xún | urticaria; nettle rash; hives (in 荨麻疹) | used in 荨麻疹 (xúnmázhěn), hives or urticaria; also an alternate reading for nettle in CC-CEDICT |
 | 莎 | suō | coco-grass; nut sedge (Cyperus rotundus) (in 莎草) | used in 莎草 (suō cǎo) |
 | 莳 | shí | dill (herb, Anethum graveolens) (in 莳萝) | used in 蒔蘿 / 莳萝 (shí luó); (Taiwan reading) (literary) to grow; (Taiwan reading) (literary) to transplant |
 | 莶 | xiān | common St. Paul's wort; Indian weed (Sigesbeckia orientalis) (in 豨莶) | used in 豨薟 / 豨莶 (xī xiān); Taiwan pr. [lian4] |
+| 莶 | liǎn | creeping or trailing vine | variant of 蘞 / 蔹 (liǎn); Taiwan pr. [lian4] |
 | 菀 | wǎn | (botany) aster (Aster tataricus) (in 紫菀) | used in 紫菀 (zǐ wǎn) |
 | 葚 | shèn | mulberry fruit (Fructus mori) (in 桑葚) | used in 桑葚 (sāng shèn); also pr. [ren4] |
 | 葷 | xūn | Xunyu, an ethnic group of northern China in ancient times (in 葷粥) | used in 葷粥 / 荤粥 (Xūn yù) |
@@ -215,6 +228,7 @@ Source data: [review and licences](../importer/data/character-meanings/practical
 | 蕃 | bō | Tubo or Tufan, old name for Tibet (in 吐蕃) | used in 吐蕃, the historical Tibetan kingdom |
 | 蕻 | hóng | potherb mustard (Brassica juncea var. crispifolia) (in 雪裡蕻) | used in 雪裡蕻 / 雪里蕻 (xuě lǐ hóng); Taiwan pr. [hong4] |
 | 薺 | qí | Chinese water chestnut (Eleocharis dulcis) (in 荸薺) | used in 荸薺 / 荸荠 (bí qí) |
+| 薺 | jì | shepherd’s purse (Capsella bursa-pastoris) (in 薺菜) | see 薺菜 / 荠菜 (jì cài) |
 | 藨 | biāo | Schoenoplectus triqueter (in 藨草) | used in 藨草 (biāo cǎo) |
 | 藨 | pāo | an edible berry plant | used in the names of various berries |
 | 蘋 | píng | Apple (American tech company) (in 蘋果) | used in 蘋果 / 苹果 (píng guǒ) |
@@ -222,6 +236,7 @@ Source data: [review and licences](../importer/data/character-meanings/practical
 | 蚂 | mā | dragonfly (in 蚂螂) | used in 螞螂 / 蚂螂 (mā láng) |
 | 蚂 | mà | (dialect) locust (in 蚂蚱) | used in 螞蚱 / 蚂蚱 (mà zha) |
 | 蛄 | gǔ | crayfish (in 蝲蛄) | used in 蝲蛄 (là gǔ); used in 蝲蝲蛄 (là là gǔ) |
+| 蛄 | gū | mole cricket (in 螻蛄) | see 螻蛄 / 蝼蛄 (lóu gū) |
 | 蛤 | há | frog; toad (in 蛤蟆) | used in 蛤蟆 (há ma) |
 | 蛸 | xiāo | ootheca, i.e. eggs in their capsule, of a praying mantis (used in TCM) (in 螵蛸) | used in 螵蛸 (piāo xiāo) |
 | 蜇 | zhé | Rhopilema esculenta, an edible jellyfish (in 海蜇) | used in 海蜇 (hǎi zhé) |
@@ -240,9 +255,11 @@ Source data: [review and licences](../importer/data/character-meanings/practical
 | 軸 | zhòu | final and most important item (on a program, schedule etc); grand finale; (attributive) final; climactic (in 壓軸) | used in 壓軸 / 压轴 (yā zhòu); Taiwan pr. [zhou2] |
 | 軻 | kě | rough or bumpy (in 轗軻) | used in 轗軻 / 𫐘轲 (kǎn kě) |
 | 輾 | zhǎn | to toss about in bed (in 輾轉) | used in 輾轉 / 辗转 (zhǎn zhuǎn) |
+| 輾 | niǎn | to grind; to crush | variant of 碾 (niǎn) |
 | 轲 | kě | rough or bumpy (in 𫐘轲) | used in 轗軻 / 𫐘轲 (kǎn kě) |
 | 轴 | zhòu | final and most important item (on a program, schedule etc); grand finale; (attributive) final; climactic (in 压轴) | used in 壓軸 / 压轴 (yā zhòu); Taiwan pr. [zhou2] |
 | 辗 | zhǎn | to toss about in bed (in 辗转) | used in 輾轉 / 辗转 (zhǎn zhuǎn) |
+| 辗 | niǎn | to grind; to crush | variant of 碾 (niǎn) |
 | 迤 | yí | (literary) (of roads, rivers, mountain ranges etc) long and winding; meandering (in 逶迤) | used in 逶迤 (wēi yí) |
 | 迫 | pǎi | mortar (weapon) (in 迫擊炮) | used in 迫擊炮 / 迫击炮 (pǎi jī pào) |
 | 适 | kuò | Li Kuo, personal name of tenth Tang emperor Dezong 德宗 (Dé Zōng), (742-805), reigned 779-805 (in 李适) | used in the personal name 李适 (Li Kuo) |
@@ -275,7 +292,9 @@ Source data: [review and licences](../importer/data/character-meanings/practical
 | 麗 | lí | Korean Goryeo dynasty, 918-1392 (in 高麗) | used in place names, notably 高麗 / 高丽 (Gāo lí) and 麗水 / 丽水 (Lí shuǐ) |
 | 齵 | yú | (archaic) uneven teeth; buckteeth (in 齱齵) | used in 齱齵 / 𱌶𱌹 (zōu yú) |
 | 龜 | qiū | Kucha, ancient Silk Road kingdom and Buddhist center on the northern rim of the Taklamakan Desert (Han-Tang period), in present-day Aksu, Xinjiang (in 龜茲) | used in 龜茲 / 龟兹 (Qiū cí) |
+| 龜 | jūn | to chap (of skin) | variant of 皸 / 皲 (jūn) |
 | 龟 | qiū | Kucha, ancient Silk Road kingdom and Buddhist center on the northern rim of the Taklamakan Desert (Han-Tang period), in present-day Aksu, Xinjiang (in 龟兹) | used in 龜茲 / 龟兹 (Qiū cí) |
+| 龟 | jūn | to chap (of skin) | variant of 皸 / 皲 (jūn) |
 | 剴 | kǎi | cogent; to the point (in 剴切) | used in 剴切 / 剀切 (kǎi qiè) |
 | 吽 | óu | (onom.) the barking of dogs fighting (in 吽牙) | used in 吽牙 (óu yá) |
 | 姍 | shān | (of gait) unhurried; leisurely (in 姍姍) | used in 姍姍 / 姗姗 (shān shān) |
@@ -287,7 +306,9 @@ Source data: [review and licences](../importer/data/character-meanings/practical
 | 礡 | bó | majestic; boundless (in 磅礡) | used in 磅礡 / 磅礴 (páng bó) |
 | 聹 | níng | earwax; cerumen (in 耵聹) | used in 耵聹 / 耵聍 (dīng níng) |
 | 蕁 | qián | nettle (in 蕁麻) | used in 蕁麻 / 荨麻 (qián má); also pr. [xun2] |
+| 蕁 | xún | nettle (in 蕁麻, alternative reading) | (alternative reading) used in 蕁麻 / 荨麻 (qián má) |
 | 薟 | xiān | common St. Paul's wort; Indian weed (Sigesbeckia orientalis) (in 豨薟) | used in 豨薟 / 豨莶 (xī xiān); Taiwan pr. [lian4] |
+| 薟 | liǎn | creeping or trailing vine | variant of 蘞 / 蔹 (liǎn); Taiwan pr. [lian4] |
 | 鏌 | mò | Moye, the name of a legendary double-edged sword (in 鏌鋣) | used in 鏌鋣 / 镆铘 (Mò yé); (chemistry) moscovium |
 | 閌 | kāng | (dialect) open space within a structure (in 閌閬) | used in 閌閬 / 闶阆 (kāng láng); Taiwan pr. [kang4] |
 | 髏 | lóu | (literary) skull (of a dead person) (in 髑髏) | used in 髑髏 / 髑髅 (dú lóu) and 骷髏 / 骷髅 (kū lóu) |
@@ -365,6 +386,7 @@ Source data: [review and licences](../importer/data/character-meanings/practical
 | 莞 | guǎn | Dongguan (a prefecture-level city of Guangdong, China) (in 東莞) | used in 東莞 / 东莞 (Dōng guǎn) (the name of a place in Guangdong) |
 | 蛇 | yí | (literary, ideophonic) calm and contented; leisurely; graceful (in 委蛇) | used in 委蛇 (wēi yí) |
 | 謦 | qǐng | (literary, onomatopoeia) to cough (in 謦欬) | used in 謦欬 (qǐngkài), to cough lightly; also conversation or laughter |
+| 謦 | qìng | to cough; to chat pleasantly (in 謦欬, Guoyu reading) | (Guoyu reading) used in 謦欬 |
 | 轂 | gū | wheel (in 轂轆) | used in 轂轆 / 毂辘 (gū lu) |
 | 轘 | huán | Huanyuan Mountain (in 轘轅) | used in the place name 轘轅 / 轘辕 (Huányuán) |
 | 鉛 | yán | Yanshan County (a county of Jiangxi, China) (in 鉛山) | used in 鉛山 / 铅山 (Yán shān) (the name of a place in Jiangxi) |
@@ -407,6 +429,7 @@ Source data: [review and licences](../importer/data/character-meanings/practical
 | 劥 | kēng | strong or powerful (in 劥㔞) | only used in 劥㔞 |
 | 厊 | yǎ | incompatible or at odds (in 厏厊) | only used in 厏厊 |
 | 埫 | chǒng | uneasy or unsettled (in 埫塎) | only used in 埫塎 |
+| 埫 | shǎng | shang, a traditional Chinese unit of land area | variant of 垧 (shǎng); Taiwan pr. [chong3] |
 | 寠 | lóu | a small patch of raised ground (in 甌寠) | only used in 甌寠／瓯𪧘 |
 | 岦 | lì | mountainous appearance (in 岦岌) | only used in 岦岌 |
 | 嶁 | lōu | Goulou mountain peak on Mount Heng (in 岣嶁) | only used in 岣嶁／岣嵝 |
@@ -434,6 +457,7 @@ Source data: [review and licences](../importer/data/character-meanings/practical
 | 鳪 | bú | golden pheasant (in 鳪雉) | only used in 鳪雉 (bǔzhì) |
 | 鵱 | lù | wild goose (in 鵱鷜) | only used in 鵱鷜／𱊀𬸞 |
 | 鷞 | shuǎng | hawk (in 鷞鳩) | only used in 鷞鳩 |
+| 鷞 | shuāng | a wild goose-like bird; a legendary bird of the west (in 鷫鷞) | variant of 鸘 / 鹴 (shuāng); only used in 鷫鷞／鹔𮭪 (sùshuāng) |
 | 鿃 | shǎn | blinking repeatedly (in 鿃鿃) | only used in 鿃鿃 |
 | 𡴆 | lù | ground-growing mushrooms (in 菌𡴆) | only used in 菌𡴆 |
 | 𢓋 | àng | an unsteady or improper gait (in 𧇠𢓋) | only used in 𧇠𢓋 |
@@ -451,6 +475,7 @@ Source data: [review and licences](../importer/data/character-meanings/practical
 | 廁 | sì | toilet or latrine (in 茅廁) | used in 茅廁 / 茅厕 (máo si) |
 | 拉 | là | mole cricket (in 拉拉蛄) | used in 拉拉蛄 (là là gǔ); variant of 落 (là) |
 | 挲 | sā | to rub or stroke (in 摩挲) | used in 摩挲 (mā sa) |
+| 挲 | suō | to stroke; to caress (in 摩挲) | variant of 挲 (suō); used in 摩挲 (mó suō) |
 | 摻 | càn | a historical drum performance (in 漁陽摻撾) | used in 漁陽摻撾, the name of a historical drum performance |
 | 摻 | shān | slender or delicate hands (in 摻摻) | used in 摻摻 (shānshān), slender or delicate hands (Guoyu reading) |
 | 枒 | yā | branches spreading irregularly (in 杈枒) | used in 杈枒, branches extending irregularly in different directions |
@@ -470,6 +495,7 @@ Source data: [review and licences](../importer/data/character-meanings/practical
 | 荥 | yíng | Yingjing, a place in Sichuan (in 荥经) | used in 滎經 / 荥经 (Yíng jīng) (the name of a place in Sichuan) |
 | 虾 | há | frog or toad (in 虾蟆) | used in 蝦蟆 / 虾蟆 (há ma) |
 | 蚵 | kē | dung beetle (in 屎蚵蜋) | used in 屎蚵蜋, dung beetle |
+| 蚵 | hé | lizard (in 蚵蠪, older catalogue reading) | (older catalogue reading) used in 蚵蠪, a lizard name |
 | 蝦 | há | frog or toad (in 蝦蟆) | used in 蝦蟆 / 虾蟆 (há ma) |
 | 袮 | mi | Japanese place-name element | used in rare Japanese place names such as 袮宜町 Minorimachi and 袮宜田 Minorita |
 | 賁 | lù | an ancient place name (in 賁渾) | used in 賁渾, an ancient place name |
@@ -534,6 +560,92 @@ Source data: [review and licences](../importer/data/character-meanings/practical
 | 阙 | quē | (historical) mistake | used in place of 缺 (old); mistake |
 | 裇 | xū | (Cantonese loanword) T-shirt (in T裇) | used in T裇, T-shirt; a Chinese dictionary transcription of a Cantonese English loanword |
 | 裇 | xù | (Cantonese loanword) T-shirt (in T裇) | used in T裇[T xu4] |
+| 大 | dài | doctor; physician (in 大夫) | see 大夫 (dài fu) |
+| 嵌 | kǎn | Chihkan Tower in Tainan, Taiwan (in 赤嵌樓) | see 赤嵌樓 / 赤嵌楼 (Chì kǎn lóu) |
+| 崁 | kǎn | Chihkan Tower in Tainan, Taiwan (in 赤崁樓) | see 赤崁樓 / 赤崁楼 (Chì kǎn lóu) |
+| 挝 | wō | Laos (in 老挝) | used 老撾 / 老挝 (Lǎo wō) |
+| 撾 | wō | Laos (in 老撾) | used 老撾 / 老挝 (Lǎo wō) |
+| 汗 | hán | khan (a ruler’s title) (in 可汗) | see 可汗 (kè hán), 汗國 / 汗国 (hán guó) |
+| 爌 | kòng | slow-braised pork belly (in 爌肉) | see 爌肉 (kòng ròu) |
+| 秘 | bì | Peru (in 秘魯) | see 秘魯 / 秘鲁 (Bì lǔ) |
+| 絛 | dí | polyester (in 絛綸) | see 絛綸 / 绦纶 (dí lún) |
+| 绦 | dí | polyester (in 绦纶) | see 絛綸 / 绦纶 (dí lún) |
+| 脈 | mò | affectionate; loving (in 脈脈) | see 脈脈 / 脉脉 (mò mò) |
+| 脉 | mò | affectionate; loving (in 脉脉) | see 脈脈 / 脉脉 (mò mò) |
+| 芥 | gài | Chinese broccoli; Chinese kale (in 芥藍) | see 芥藍 / 芥蓝 (gài lán) |
+| 芾 | fèi | lush; luxuriant (in 蔽芾) | see 蔽芾 (bì fèi) |
+| 蕉 | qiáo | wan; haggard; emaciated (in 蕉萃) | see 蕉萃 (qiáo cuì) |
+| 薄 | bò | mint (the plant) (in 薄荷) | see 薄荷 (bò he) |
+| 蛵 | xíng | dragonfly (in 虰蛵) | see 虰蛵 (dīng xíng) |
+| 跂 | zhī | overconfident and conceited mannerisms (in 踶跂) | see 踶跂 (dì zhī) |
+| 踏 | tā | steady; steadfast; free from anxiety (in 踏實) | see 踏實 / 踏实 (tā shi) |
+| 蹶 | juě | to kick backward (of a horse or mule) (in 尥蹶子) | see 尥蹶子 (liào juě zi) |
+| 轉 | zhuǎi | to show off literary allusions in speech or writing (in 轉文) | see 轉文 / 转文 (zhuǎi wén) |
+| 转 | zhuǎi | to show off literary allusions in speech or writing (in 转文) | see 轉文 / 转文 (zhuǎi wén) |
+| 钌 | liào | hasp (in 钌铞儿) | see 釕銱兒 / 钌铞儿[liao4 diao4 r5]; Taiwan pr. [liao3] |
+| 哳 | zhá | clamorous noise (in 嘲哳, Taiwan reading) | (Taiwan reading) used in 嘲哳 (zhāo zhā) and 啁哳 (zhāo zhā) |
+| 圾 | sè | garbage; trash (in 垃圾, Taiwan reading) | (Taiwan reading) used in 垃圾 (lā jī) |
+| 垃 | lè | garbage; trash (in 垃圾, Taiwan reading) | (Taiwan reading) used in 垃圾 (lā jī) |
+| 幞 | pú | an ancient men’s headscarf (in 幞頭, Taiwan reading) | (Taiwan reading) used in 幞頭 / 幞头 (fú tóu); (Taiwan reading) variant of 袱 (fú) |
+| 澎 | pēng | surging; tempestuous (in 澎湃, Taiwan reading) | (Taiwan reading) used in 澎湃 (péng pài) |
+| 犸 | mà | mammoth (in 猛犸, Taiwan reading) | (Taiwan reading) used in 猛獁 / 猛犸 (měng mǎ) |
+| 猞 | shè | lynx (in 猞猁, Taiwan reading) | (Taiwan reading) used in 猞猁 (shē lì) |
+| 瘛 | qì | clonic convulsions (traditional Chinese medicine) (in 瘛瘲, Taiwan reading) | (Taiwan reading) used in 瘛瘲 / 瘛疭 (chì zòng) |
+| 睥 | bì | to look askance; to look disdainfully (in 睥睨, Taiwan reading) | (Taiwan reading) used in 睥睨 (pì nì) |
+| 矻 | kù | assiduously; diligently (in 矻矻, Taiwan reading) | (Taiwan reading) used in 矻矻 (kū kū) |
+| 窣 | sù | a rustling noise (in 窸窣, Taiwan reading) | (Taiwan reading) used in 窸窣 (xī sū) |
+| 耵 | dǐng | earwax; cerumen (in 耵聹, Taiwan reading) | (Taiwan reading) used in 耵聹 / 耵聍 (dīng níng) |
+| 臜 | zāng | dirty; filthy (in 腌臜, Taiwan reading) | (Taiwan reading) used in 腌臢 / 腌臜 (ā zā) |
+| 臢 | zāng | dirty; filthy (in 腌臢, Taiwan reading) | (Taiwan reading) used in 腌臢 / 腌臜 (ā zā) |
+| 艟 | tóng | an ancient leather-clad warship (in 艨艟, Taiwan reading) | (Taiwan reading) used in 艨艟 (méng chōng) |
+| 芏 | tǔ | Cyperus malaccensis (in 茳芏, Taiwan reading) | (Taiwan reading) used in 茳芏 (jiāng dù) |
+| 蹒 | mán | to stagger; to walk unsteadily (in 蹒跚, Taiwan reading) | (Taiwan reading) used in 蹣跚 / 蹒跚 (pán shān) |
+| 霢 | mò | light rain; drizzle (in 霢霂, Taiwan reading) | (Taiwan reading) used in 霢霂 (mài mù) |
+| 飩 | dùn | wonton (Chinese filled dumpling) (in 餛飩, Taiwan reading) | (Taiwan reading) used in 餛飩 / 馄饨 (hún tun) |
+| 饨 | dùn | wonton (Chinese filled dumpling) (in 馄饨, Taiwan reading) | (Taiwan reading) used in 餛飩 / 馄饨 (hún tun) |
+| 劐 | huò | to reap; to harvest | (literary) variant of 穫 / 获 (huò) |
+| 椎 | chuí | mallet; pestle | (literary) variant of 槌 (chuí); (literary) variant of 捶 (chuí) |
+| 吅 | xuān | clamor; noise | variant of 喧 (xuān) |
+| 唘 | qǐ | to open; to start; to enlighten | variant of 啟 / 启 (qǐ) |
+| 囙 | yīn | cause; reason; because | old variant of 因 (yīn) |
+| 巜 | kuài | drain; stream | old variant of 澮 / 浍 (kuài) |
+| 撡 | cāo | to grasp; to hold; to operate | old variant of 操 (cāo) |
+| 桒 | sāng | mulberry tree | old variant of 桑 (sāng) |
+| 諙 | huà | speech; talk; conversation | old variant of 話 / 话 (huà) |
+| 䛻 | yòu | to induce; to entice | (alternative) alternative form of 誘 /诱 (yòu) |
+| 䥝 | áo | fierce fighting | (alternative) alternative form of 鏖 (áo) |
+| 嚞 | zhé | wise; a sage | old variant of 哲 (zhé) |
+| 孄 | lǎn | lazy | old variant of 懶 / 懒 (lǎn) |
+| 宩 | shǐ | feces; excrement | old variant of 屎 (shǐ) |
+| 尛 | mó | tiny; insignificant | ancient form of 麼 |
+| 揅 | yán | to grind; to study; to research | (literary) variant of 研 (yán) |
+| 昦 | hào | the vast sky; vast and limitless | variant of 昊 (hào); (alternative) alternative form of 昊 (hào) |
+| 曐 | xīng | star | old variant of 星 (xīng) |
+| 椉 | chéng | to ride; to mount | old variant of 乘 (chéng) |
+| 歮 | sè | astringent; rough | old variant of 澀 / 涩 (sè) |
+| 炗 | guāng | light; bright | old variant of 光 (guāng) |
+| 燇 | jùn | to ignite; to set fire to | old variant of 焌 (jùn) |
+| 瑬 | liú | tassel | (alternative, literary) alternative form of 旒 (liú) |
+| 璝 | guī | semiprecious stone; extraordinary | variant of 瑰 (guī) |
+| 畮 | mǔ | mu, a Chinese unit of land area (about 667 square meters) | old variant of 畝 / 亩 (mǔ) |
+| 皢 | xiǎo | dawn; daybreak; to know | (alternative) alternative form of 曉 /晓 (xiǎo) |
+| 稧 | xì | a semiannual purification ceremony | (alternative) alternative form of 禊 (xì) |
+| 薻 | zǎo | aquatic plants | old variant of 藻 (zǎo) |
+| 衟 | dào | road; path; way | old variant of 道 (dào) |
+| 譡 | dǎng | honest; straightforward | old variant of 讜 / 谠 (dǎng) |
+| 譱 | shàn | good; benevolent | old variant of 善 (shàn) |
+| 賸 | shèng | to remain; to be left over | variant of 剩 (shèng); (alternative) alternative form of 剩 (shèng) |
+| 跀 | yuè | to amputate the feet (an ancient punishment) | (alternative) alternative form of 刖 (yuè) |
+| 鈅 | yuè | battle-ax | (alternative) alternative form of 鉞 /钺 (yuè) |
+| 鏠 | fēng | spear point; cutting edge | old variant of 鋒 / 锋 (fēng) |
+| 餴 | fēn | to steam rice | (alternative) alternative form of 饙 /𱄀 (fēn) |
+| 饄 | táng | sugar; sweets; candy | old variant of 糖 (táng) |
+| 鵄 | chī | scops owl | (alternative) alternative form of 鴟 /鸱 (chī) |
+| 鶾 | hàn | writing brush; writing | (alternative) alternative form of 翰 (hàn) |
+| 𡈊 | zhí | to tie up; to connect | (alternative) alternative form of 縶 /絷 (zhí) |
+| 𣄸 | huò | disaster; misfortune | (alternative) alternative form of 禍 /祸 (huò) |
+| 敓 | duó | to seize; to take away forcibly | old variant of 奪 / 夺 (duó) |
+| 𧊭 | yīn | a kind of wasp (in 𧊭䗸) | (Classical) only used in 𧊭䗸 |
 
 ## Retained naming, transcription and already meaningful entries
 

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "sources": {
+    "kaikki-followup-9deb-9dde": {
+      "path": "importer/data/character-meanings/practical-glosses/sources/kaikki-followup-9deb-9dde.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/Chinese/meaning/%E9%B7%AB/%E9%B7%AB%E9%B7%9E/%E9%B7%AB%E9%B7%9E.jsonl",
+      "format": "wiktextract-jsonl-gzip",
+      "sha256": "4ea44d4ffc2973a75fce736b000c4dceae0551c9b46cfb913e5d502fb21cc1bf",
+      "sourceBytesSha256": "6b22fefcb6eba5670f01b1d4334822b13e8c3a8ec67313f820e1116b52d73a8d",
+      "name": "English Wiktionary contributors via Kaikki / Wiktextract (Tatu Ylonen)",
+      "acquired": "2026-12-28",
+      "license": "CC BY-SA 4.0; source notices retained",
+      "licenseUrl": "https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
+      "pageUrl": "https://kaikki.org/dictionary/Chinese/meaning/%E9%B7%AB/%E9%B7%AB%E9%B7%9E/%E9%B7%AB%E9%B7%9E.html"
+    },
+    "kaikki-followup-8b26-6b2c": {
+      "path": "importer/data/character-meanings/practical-glosses/sources/kaikki-followup-8b26-6b2c.jsonl.gz",
+      "url": "https://kaikki.org/dictionary/Chinese/meaning/%E8%AC%A6/%E8%AC%A6%E6%AC%AC/%E8%AC%A6%E6%AC%AC.jsonl",
+      "format": "wiktextract-jsonl-gzip",
+      "sha256": "9b867d019d79bbf5066c56b1f55205b0d7431805b329c2ac3173364dc5d5cfc6",
+      "sourceBytesSha256": "5909518c5c06d63c976e99340701650f2c983670e83ed102b59a4bcf83db95f1",
+      "name": "English Wiktionary contributors via Kaikki / Wiktextract (Tatu Ylonen)",
+      "acquired": "2026-12-28",
+      "license": "CC BY-SA 4.0; source notices retained",
+      "licenseUrl": "https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
+      "pageUrl": "https://kaikki.org/dictionary/Chinese/meaning/%E8%AC%A6/%E8%AC%A6%E6%AC%AC/%E8%AC%A6%E6%AC%AC.html"
+    },
+    "zdic-followup-272ad": {
+      "path": "importer/data/character-meanings/practical-glosses/sources/zdic-followup-272ad.html.gz",
+      "url": "https://www.zdic.net/hans/%F0%A7%8A%AD",
+      "format": "html-gzip",
+      "sha256": "2ccd7c8ffa9ab52d54f841ee353e74d36f0b1dc5ba9f8f3c4cef5e5b6b3e54e9",
+      "sourceBytesSha256": "5b2988848d639c5865d0fbe158cdd862ff9f27e6c3be3ab34358a105cba3102b",
+      "name": "Han Dian (zdic.net), citing the named historical dictionaries",
+      "acquired": "2026-12-28",
+      "license": "CC0 1.0 for rights held by Han Dian; third-party rights excluded",
+      "licenseUrl": "https://zdic.net/terms/"
+    },
+    "zdic-followup-86b5": {
+      "path": "importer/data/character-meanings/practical-glosses/sources/zdic-followup-86b5.html.gz",
+      "url": "https://www.zdic.net/hans/%E8%9A%B5",
+      "format": "html-gzip",
+      "sha256": "17fa7a2c74fc7d7ad5d5399fad5ec9495f419308c4b203a2216638ce9d2cb798",
+      "sourceBytesSha256": "2801836e8bfd9527a600a4222d750525a59b3ff1e7b18f2d099f1e1fc621c434",
+      "name": "Han Dian (zdic.net), citing the named historical dictionaries",
+      "acquired": "2026-12-28",
+      "license": "CC0 1.0 for rights held by Han Dian; third-party rights excluded",
+      "licenseUrl": "https://zdic.net/terms/"
+    }
+  },
+  "reuse": "The first manifest and its pinned CC-CEDICT archive are reused without changing their original bytes or hashes. New Kaikki records use the same advertised dump/extraction notices; see manifest.json. Han Dian licence scope remains unchanged."
+}

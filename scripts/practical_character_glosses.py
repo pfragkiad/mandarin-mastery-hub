@@ -1,4 +1,4 @@
-"""Compile reviewed English leads for usage-only character senses.
+"""Compile reviewed English leads for character usage and reference notes.
 
 Original usage wording and complete reading maps remain intact. Compound glosses
 are explicitly scoped to that compound; they do not establish free-standing senses.
@@ -71,8 +71,39 @@ def build(root, catalog, rows, base_supplements):
     manifest = json.loads(manifest_raw)
     if review['schemaVersion'] != 1 or fingerprint(manifest_raw) != review['manifestSha256']:
         raise ValueError('Practical gloss source manifest changed')
+    hashes = {'practicalReviewSha256': fingerprint(review_raw)}
+    entries = json.loads(json.dumps(review['entries']))
+    for item in entries.values():
+        item['date'] = review['date']
+    source_metadata = dict(manifest['sources'])
+    # The follow-up is independently bound, so the first review and its original
+    # source snapshots remain unchanged. Overlapping glyphs may add other readings
+    # but must agree on every original meaning and cannot replace a reviewed lead.
+    followup_path = folder / 'followup-review.json'
+    if followup_path.exists():
+        followup_raw = followup_path.read_bytes()
+        followup = json.loads(followup_raw)
+        followup_manifest_raw = (folder / 'followup-manifest.json').read_bytes()
+        followup_manifest = json.loads(followup_manifest_raw)
+        if followup['schemaVersion'] != 1 or fingerprint(followup_manifest_raw) != followup['manifestSha256'] or fingerprint(review_raw) != followup['baseReviewSha256']:
+            raise ValueError('Practical follow-up source/review binding changed')
+        hashes['practicalFollowupReviewSha256'] = fingerprint(followup_raw)
+        for key, source in followup_manifest['sources'].items():
+            if key in source_metadata:
+                raise ValueError('Practical follow-up source ID collision: ' + key)
+            source_metadata[key] = source
+        for glyph, item in followup['entries'].items():
+            previous = entries.get(glyph)
+            if previous:
+                if previous['recordedRow'] != item['recordedRow'] or previous['recordedReadings'] != item['recordedReadings'] or previous['changes'].keys() & item['changes'].keys():
+                    raise ValueError('Practical follow-up conflicts with the original review: ' + glyph)
+                previous['changes'].update(item['changes'])
+                previous['note'] += ' Follow-up: ' + item['note']
+                previous['date'] = followup['date']
+            else:
+                entries[glyph] = {**item, 'date': followup['date']}
     sources = {}
-    for key, source in manifest['sources'].items():
+    for key, source in source_metadata.items():
         raw = (root / source['path']).read_bytes()
         if hashlib.sha256(raw).hexdigest() != source['sha256']:
             raise ValueError('Practical gloss evidence bytes changed: ' + key)
@@ -98,7 +129,7 @@ def build(root, catalog, rows, base_supplements):
                     raise ValueError('Unresolved only-used-in sense: ' + row[0])
     if inventory != review['inventory']:
         raise ValueError('Practical gloss usage inventory changed; review its exact scope')
-    for glyph, item in review['entries'].items():
+    for glyph, item in entries.items():
         row = rows.get(glyph)
         if row != item['recordedRow']:
             raise ValueError('Practical gloss exact source tuple changed: ' + glyph)
@@ -126,6 +157,20 @@ def build(root, catalog, rows, base_supplements):
                 syllables = match[3].lower().split()
                 if len(syllables) != len(proof['term']) or proof['term'][index] != glyph or syllables[index] != numbered(reading):
                     raise ValueError('Compound does not attest this exact character reading: ' + glyph)
+            if change.get('recordedCompound'):
+                proof = change['recordedCompound']
+                match = re.fullmatch(r'(\S+) (\S+) \[([^]]+)\] /(.*)/', proof['rawLine'])
+                index = proof['occurrenceIndex']
+                if not match or proof['term'] not in match.group(1, 2) or proof['term'] not in before[reading] or proof['term'][index] != glyph or not before[reading].startswith(proof['qualifier']) or proof['qualifier'] not in ('(Taiwan reading)', '(Guoyu reading)', '(alternative reading)', '(Guoyu/basic-entry reading)'):
+                    raise ValueError('Recorded regional compound context changed: ' + glyph)
+                if proof['rawLine'] not in sources['cedict'] or len(match[3].split()) != len(proof['term']) or 'reading' not in change['prefix']:
+                    raise ValueError('Regional compound requires its recorded qualifier and source: ' + glyph)
+            if change.get('linkedVariant'):
+                proof = change['linkedVariant']
+                match = re.fullmatch(r'(\S+) (\S+) \[([^]]+)\] /(.*)/', proof['rawLine'])
+                relationship = re.search(r'(?:variant of|form of|same as)\s+([^;()]+)', before[reading], re.I)
+                if not match or not relationship or proof['target'] not in relationship[1] or proof['target'] not in match.group(1, 2) or match[3].lower() != numbered(reading) or proof['rawLine'] not in sources['cedict']:
+                    raise ValueError('Explicit same-reading variant evidence changed: ' + glyph)
             if change.get('wiktionary'):
                 proof = change['wiktionary']
                 entry = json.loads(sources[proof['sourceId']].splitlines()[proof['entryIndex']])
@@ -141,15 +186,15 @@ def build(root, catalog, rows, base_supplements):
             report.append((glyph, reading, change['prefix'], before[reading]))
         primary = next(iter(after))
         sources_used = list(dict.fromkeys(e['sourceId'] for change in item['changes'].values() for e in change['evidence'] if e['sourceId'] != 'original-meaning'))
-        primary_source = manifest['sources'][sources_used[-1]] if sources_used else None
+        primary_source = source_metadata[sources_used[-1]] if sources_used else None
         record = {'recordedRow': row, 'recordedReadings': before, 'practicalUsageLead': True,
             'meaning': after[primary], 'source': (primary_source['name'] if primary_source else 'Original recorded lexical source') + '; practical English lead, original usage retained. AI-assisted dictionary adaptation.',
             'sourceUrl': primary_source.get('pageUrl', primary_source['url']) if primary_source else
                 (catalog.get('readingMeanings', {}).get(glyph, {}).get('sourceUrl') or 'https://en.wiktionary.org/wiki/' + glyph + '#Chinese'),
-            'note': item['note'], 'date': review['date']}
+            'note': item['note'], 'date': item['date']}
         # A combined unpartitioned polyphone remains combined; no reading split is
         # inferred from a character-wide translation or a compound's sound.
         if all('/' not in reading for reading in before):
             record['readings'] = after
         records[glyph] = record
-    return records, fingerprint(review_raw), report
+    return records, hashes, report

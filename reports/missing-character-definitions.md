@@ -115,9 +115,9 @@ AI-assisted dictionary source review and English adaptation, not independent lin
 | 𨥙 | jǐng | Dictionary-backed English supplement (Wiktionary placeholder replaced) | hydrazinium (chemistry) |
 | 𨰻 | bǎo / yù | Dictionary-backed English supplement (Wiktionary placeholder replaced) | (archaic, rare) meaning uncertain in historical dictionaries; possibly treasure (see 寶 / 宝 bǎo) or jade (see 玉 yù) |
 
-526 additional practical English leads: [complete review](practical-character-glosses.md).
+638 additional practical English leads: [complete review](practical-character-glosses.md).
 
-584 source-bound supplements; 1 existing blank-definition reading reviews reused.
+670 source-bound supplements; 1 existing blank-definition reading reviews reused.
 
 Raw tuples and their empty imported English remain preserved, with no pronunciation, audio, identity, IDS or geometry changes.
 

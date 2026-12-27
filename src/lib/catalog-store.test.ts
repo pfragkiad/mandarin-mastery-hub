@@ -223,9 +223,15 @@ describe('source-bound practical English before usage notes', () => {
   });
 
   it('applies every reviewed English lead without changing other reading meanings', () => {
-    const review = JSON.parse(readFileSync('importer/data/character-meanings/practical-glosses/review.json', 'utf8')) as {
+    type Review = {
       entries: Record<string, { recordedReadings: Record<string, string>; changes: Record<string, { prefix: string; meaning: string }> }>;
     };
+    const review = JSON.parse(readFileSync('importer/data/character-meanings/practical-glosses/review.json', 'utf8')) as Review;
+    const followup = JSON.parse(readFileSync('importer/data/character-meanings/practical-glosses/followup-review.json', 'utf8')) as Review;
+    for (const [glyph, record] of Object.entries(followup.entries)) {
+      const previous = review.entries[glyph];
+      review.entries[glyph] = { ...record, changes: { ...previous?.changes, ...record.changes } };
+    }
     store.hydrateCatalog(readCatalog());
     for (const [glyph, record] of Object.entries(review.entries)) {
       for (const [reading, before] of Object.entries(record.recordedReadings)) {
@@ -238,6 +244,19 @@ describe('source-bound practical English before usage notes', () => {
         }
       }
     }
+  });
+
+  it('shows a direct English lead for a variant and preserves secondary compound readings', async () => {
+    store.hydrateCatalog(readCatalog());
+    const { glyphLead } = await import('./vocabulary-meaning');
+    const small = store.catalog.characters.find(row => row[0] === '尛')!;
+    expect(glyphLead('Characters', small[0], small[1], small[2]).lead.startsWith('tiny; insignificant')).toBe(true);
+    expect(store.readingMeaning('薄', 'bò')).toBe('mint (the plant) (in 薄荷); see 薄荷 (bò he)');
+    expect(store.readingMeaning('薄', 'báo')).toContain('thin');
+    expect(store.readingMeaning('薄', 'báo')).not.toContain('mint');
+    expect(store.readingMeaning('垃', 'lè')).toContain('Taiwan reading');
+    expect(store.catalog.characters.find(row => row[0] === '垃')?.[1]).toBe('lā / lè');
+    expect(store.readingMeaning('𧊭', 'yīn')).toBe('a kind of wasp (in 𧊭䗸); (Classical) only used in 𧊭䗸');
   });
 
   it('rejects a practical lead after its original meaning map changes', () => {

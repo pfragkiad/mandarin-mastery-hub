@@ -19,7 +19,8 @@ class MissingDefinitionTests(unittest.TestCase):
         current = json.loads((module.ROOT / module.CATALOG).read_bytes())
         generated = json.loads(outputs[module.CATALOG])
         practical = json.loads((module.ROOT / 'importer/data/character-meanings/practical-glosses/review.json').read_bytes())
-        self.assertEqual(len(generated['definitionSupplements']['records']), 106 + len(practical['entries']))
+        followup = json.loads((module.ROOT / 'importer/data/character-meanings/practical-glosses/followup-review.json').read_bytes())
+        self.assertEqual(len(generated['definitionSupplements']['records']), 106 + len(practical['entries'].keys() | followup['entries'].keys()))
         self.assertEqual(len(generated['readingMeanings']), len(current['readingMeanings']))
         self.assertEqual({k: v for k, v in generated.items() if k != 'definitionSupplements'},
                          {k: v for k, v in current.items() if k != 'definitionSupplements'})
@@ -78,6 +79,7 @@ class MissingDefinitionTests(unittest.TestCase):
         outputs = module.build()
         records = json.loads(outputs[module.CATALOG])['definitionSupplements']['records']
         review = json.loads((module.ROOT / 'importer/data/character-meanings/practical-glosses/review.json').read_bytes())
+        followup = json.loads((module.ROOT / 'importer/data/character-meanings/practical-glosses/followup-review.json').read_bytes())
         self.assertEqual(records['䖃']['meaning'], 'water rippling in the wind; only used in 䖃䖃')
         self.assertEqual(records['𥴒']['readings']['zhì'], 'lush or luxuriant bamboo (in 𥴒𥴒); only used in 𥴒𥴒')
         for glyph, item in review['entries'].items():
@@ -86,7 +88,8 @@ class MissingDefinitionTests(unittest.TestCase):
             if record.get('readings'):
                 self.assertEqual(list(record['readings']), list(item['recordedReadings']))
                 for reading, before in item['recordedReadings'].items():
-                    expected = item['changes'][reading]['prefix'] + '; ' + before if reading in item['changes'] else before
+                    change = followup['entries'].get(glyph, {}).get('changes', {}).get(reading) or item['changes'].get(reading)
+                    expected = change['meaning'] if change else before
                     self.assertEqual(record['readings'][reading], expected)
         self.assertTrue(all(item['outcome'] == 'practical-lead-added' for item in review['inventory'] if item['meaning'].lower().startswith('only used in')))
 
@@ -97,8 +100,42 @@ class MissingDefinitionTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'Practical gloss evidence bytes changed'):
             module.build(root)
 
+    def test_followup_preserves_every_original_meaning_and_checks_context(self):
+        records = json.loads(module.build()[module.CATALOG])['definitionSupplements']['records']
+        followup = json.loads((module.ROOT / 'importer/data/character-meanings/practical-glosses/followup-review.json').read_bytes())
+        for glyph, item in followup['entries'].items():
+            for reading, change in item['changes'].items():
+                self.assertEqual(records[glyph]['readings'][reading], change['prefix'] + '; ' + item['recordedReadings'][reading])
+        self.assertEqual(records['薄']['readings']['bò'], 'mint (the plant) (in 薄荷); see 薄荷 (bò he)')
+        self.assertTrue(records['垃']['readings']['lè'].startswith('garbage; trash (in 垃圾, Taiwan reading)'))
+        root = self.fixture()
+        path = root / 'importer/data/character-meanings/practical-glosses/followup-review.json'
+        review = json.loads(path.read_bytes())
+        review['entries']['垃']['changes']['lè']['recordedCompound']['qualifier'] = '(Guoyu reading)'
+        path.write_bytes((json.dumps(review, ensure_ascii=False) + '\n').encode())
+        with self.assertRaisesRegex(ValueError, 'Recorded regional compound context changed'):
+            module.build(root)
+
+    def test_followup_cannot_replace_an_earlier_reviewed_reading_or_a_variant_identity(self):
+        root = self.fixture()
+        path = root / 'importer/data/character-meanings/practical-glosses/followup-review.json'
+        review = json.loads(path.read_bytes())
+        review['entries']['尛']['changes']['mó']['linkedVariant']['target'] = '大'
+        path.write_bytes((json.dumps(review, ensure_ascii=False) + '\n').encode())
+        with self.assertRaisesRegex(ValueError, 'Explicit same-reading variant evidence changed'):
+            module.build(root)
+        review = json.loads((module.ROOT / 'importer/data/character-meanings/practical-glosses/followup-review.json').read_bytes())
+        initial = json.loads((module.ROOT / 'importer/data/character-meanings/practical-glosses/review.json').read_bytes())
+        review['entries']['䖃'] = initial['entries']['䖃']
+        path.write_bytes((json.dumps(review, ensure_ascii=False) + '\n').encode())
+        with self.assertRaisesRegex(ValueError, 'conflicts with the original review'):
+            module.build(root)
+
     def test_practical_review_rejects_erasing_the_original_usage(self):
         root = self.fixture()
+        # Isolate the original prefix guard. The follow-up's cross-review binding
+        # would correctly reject this edited review before reaching that guard.
+        (root / 'importer/data/character-meanings/practical-glosses/followup-review.json').unlink()
         path = root / 'importer/data/character-meanings/practical-glosses/review.json'
         review = json.loads(path.read_bytes())
         review['entries']['䖃']['changes']['yuè']['meaning'] = 'water rippling in the wind'
@@ -121,7 +158,7 @@ class MissingDefinitionTests(unittest.TestCase):
         practical = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(practical)
         folder = module.ROOT / practical.FOLDER
-        for name in ['review.json', 'manifest.json']:
+        for name in ['review.json', 'manifest.json', 'followup-review.json', 'followup-manifest.json']:
             raw = (folder / name).read_bytes().replace(b'\r\n', b'\n')
             self.assertEqual(practical.fingerprint(raw), practical.fingerprint(raw.replace(b'\n', b'\r\n')))
         self.assertNotEqual(practical.fingerprint('䖃\n'.encode()), practical.fingerprint('䖃 \n'.encode()))

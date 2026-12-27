@@ -2,11 +2,17 @@
 
 ## Practical English before usage notes
 
-The owner's [practical-gloss review](practical-glosses/README.md) adds **526
-reading-specific English leads on 478 Characters**, keeping the exact original
+The owner's [practical-gloss review](practical-glosses/README.md) adds **638
+reading-specific English leads on 564 Characters**, keeping the exact original
 usage afterward. All 81 “only used in…” senses are covered. The review audits
 588 usage-leading senses on 540 characters; naming/transcription functions and
 already meaningful entries retain their scope.
+
+The first batch supplied 526 leads on 478 Characters. The independently bound
+follow-up supplies 112 more, including qualified usage notes, compound pointers
+and selected explicit variants. The [full runtime audit](../../../reports/character-translation-coverage.md)
+checks all browsable Characters and secondary reading meanings and lists
+unattested, name-only and remaining reference/usage cases separately.
 
 `scripts/practical_character_glosses.py` runs inside the existing missing-definition
 compiler. Its generated `definitionSupplements` records bind both the original

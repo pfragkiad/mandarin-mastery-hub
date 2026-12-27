@@ -1,0 +1,3897 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-28",
+  "scope": "Follow-up of qualified usage-only senses, see-compound pointers, and individually reviewed explicit same-reading variants. Full current runtime coverage is audited separately; names, unattested meanings and other variants are not automatically expanded.",
+  "baseReviewSha256": "cf7ea6ce1bee3129da1c47f7fcc5cb8b90f3a3ca3cf649d5d05737ac2132468e",
+  "manifestSha256": "fb98eb3eb5b3f78c608e5d1aae0819ad73e17c304680f170d65e0abc23d73b25",
+  "entries": {
+    "大": {
+      "recordedRow": [
+        "大",
+        "dà",
+        "big, great, vast, large, high",
+        "3 strokes · 大 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "dà": "big; large; great; older (than another person); eldest (as in 大姐 (dà jiě)); greatly; freely; fully; (dialect) father; (dialect) uncle (father's brother)",
+        "dài": "see 大夫 (dài fu)"
+      },
+      "changes": {
+        "dài": {
+          "prefix": "doctor; physician (in 大夫)",
+          "meaning": "doctor; physician (in 大夫); see 大夫 (dài fu)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "see 大夫 (dài fu)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "大夫 大夫 [dai4 fu5] /doctor; physician/"
+            }
+          ],
+          "cedict": {
+            "term": "大夫",
+            "occurrenceIndex": 0,
+            "rawLine": "大夫 大夫 [dai4 fu5] /doctor; physician/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "嵌": {
+      "recordedRow": [
+        "嵌",
+        "qiàn",
+        "inlay, set in; fall into; rugged",
+        "12 strokes · 山 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "qiàn": "to inlay; to embed; Taiwan pr. [qian1]",
+        "kǎn": "see 赤嵌樓 / 赤嵌楼 (Chì kǎn lóu)",
+        "qiān": "(Taiwan reading) to inlay; (Taiwan reading) to embed"
+      },
+      "changes": {
+        "kǎn": {
+          "prefix": "Chihkan Tower in Tainan, Taiwan (in 赤嵌樓)",
+          "meaning": "Chihkan Tower in Tainan, Taiwan (in 赤嵌樓); see 赤嵌樓 / 赤嵌楼 (Chì kǎn lóu)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "see 赤嵌樓 / 赤嵌楼 (Chì kǎn lóu)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "赤嵌樓 赤嵌楼 [Chi4 kan3 lou2] /Chihkan Tower (formerly Fort Provintia) in Tainan, Taiwan (also written 赤崁樓|赤崁楼[Chi4 kan3 lou2])/"
+            }
+          ],
+          "cedict": {
+            "term": "赤嵌樓",
+            "occurrenceIndex": 1,
+            "rawLine": "赤嵌樓 赤嵌楼 [Chi4 kan3 lou2] /Chihkan Tower (formerly Fort Provintia) in Tainan, Taiwan (also written 赤崁樓|赤崁楼[Chi4 kan3 lou2])/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "崁": {
+      "recordedRow": [
+        "崁",
+        "kàn",
+        "a place in Taiwan Tainan",
+        "10 strokes · 山 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "kàn": "a place in Taiwan Tainan",
+        "kǎn": "see 赤崁樓 / 赤崁楼 (Chì kǎn lóu)"
+      },
+      "changes": {
+        "kǎn": {
+          "prefix": "Chihkan Tower in Tainan, Taiwan (in 赤崁樓)",
+          "meaning": "Chihkan Tower in Tainan, Taiwan (in 赤崁樓); see 赤崁樓 / 赤崁楼 (Chì kǎn lóu)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "see 赤崁樓 / 赤崁楼 (Chì kǎn lóu)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "赤崁樓 赤崁楼 [Chi4 kan3 lou2] /Chihkan Tower (formerly Fort Provintia) in Tainan, Taiwan (also written 赤嵌樓|赤嵌楼[Chi4 kan3 lou2])/"
+            }
+          ],
+          "cedict": {
+            "term": "赤崁樓",
+            "occurrenceIndex": 1,
+            "rawLine": "赤崁樓 赤崁楼 [Chi4 kan3 lou2] /Chihkan Tower (formerly Fort Provintia) in Tainan, Taiwan (also written 赤嵌樓|赤嵌楼[Chi4 kan3 lou2])/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "挝": {
+      "recordedRow": [
+        "挝",
+        "wō",
+        "to beat; to strike",
+        "9 strokes · 手 radical",
+        "Simplified"
+      ],
+      "recordedReadings": {
+        "wō": "used 老撾 / 老挝 (Lǎo wō)",
+        "zhuā": "ancient weapon with a tip shaped like a hand or claw; old variant of 抓 (zhuā); to strike; to beat"
+      },
+      "changes": {
+        "wō": {
+          "prefix": "Laos (in 老挝)",
+          "meaning": "Laos (in 老挝); used 老撾 / 老挝 (Lǎo wō)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "used 老撾 / 老挝 (Lǎo wō)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "老撾 老挝 [Lao3 wo1] /Laos/"
+            }
+          ],
+          "cedict": {
+            "term": "老挝",
+            "occurrenceIndex": 1,
+            "rawLine": "老撾 老挝 [Lao3 wo1] /Laos/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "撾": {
+      "recordedRow": [
+        "撾",
+        "wō",
+        "to beat; to strike",
+        "14 strokes · 手 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "wō": "used 老撾 / 老挝 (Lǎo wō)",
+        "zhuā": "ancient weapon with a tip shaped like a hand or claw; old variant of 抓 (zhuā); to strike; to beat"
+      },
+      "changes": {
+        "wō": {
+          "prefix": "Laos (in 老撾)",
+          "meaning": "Laos (in 老撾); used 老撾 / 老挝 (Lǎo wō)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "used 老撾 / 老挝 (Lǎo wō)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "老撾 老挝 [Lao3 wo1] /Laos/"
+            }
+          ],
+          "cedict": {
+            "term": "老撾",
+            "occurrenceIndex": 1,
+            "rawLine": "老撾 老挝 [Lao3 wo1] /Laos/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "挲": {
+      "recordedRow": [
+        "挲",
+        "sā",
+        "to feel or fondle with the fingers",
+        "11 strokes · 手 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "sā": "used in 摩挲 (mā sa)",
+        "suō": "variant of 挲 (suō); used in 摩挲 (mó suō)"
+      },
+      "changes": {
+        "suō": {
+          "prefix": "to stroke; to caress (in 摩挲)",
+          "meaning": "to stroke; to caress (in 摩挲); variant of 挲 (suō); used in 摩挲 (mó suō)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "variant of 挲 (suō); used in 摩挲 (mó suō)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "摩挲 摩挲 [mo2 suo1] /to stroke; to caress/"
+            }
+          ],
+          "cedict": {
+            "term": "摩挲",
+            "occurrenceIndex": 1,
+            "rawLine": "摩挲 摩挲 [mo2 suo1] /to stroke; to caress/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "汗": {
+      "recordedRow": [
+        "汗",
+        "hàn",
+        "perspiration, sweat",
+        "6 strokes · 水 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "hàn": "perspiration; sweat; CL:滴 (dī),頭 / 头 (tóu),身 (shēn); to be speechless (out of helplessness, embarrassment etc) (Internet slang used as an interjection)",
+        "hán": "see 可汗 (kè hán), 汗國 / 汗国 (hán guó)"
+      },
+      "changes": {
+        "hán": {
+          "prefix": "khan (a ruler’s title) (in 可汗)",
+          "meaning": "khan (a ruler’s title) (in 可汗); see 可汗 (kè hán), 汗國 / 汗国 (hán guó)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "see 可汗 (kè hán), 汗國 / 汗国 (hán guó)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "可汗 可汗 [ke4 han2] /khan (loanword)/"
+            }
+          ],
+          "cedict": {
+            "term": "可汗",
+            "occurrenceIndex": 1,
+            "rawLine": "可汗 可汗 [ke4 han2] /khan (loanword)/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "爌": {
+      "recordedRow": [
+        "爌",
+        "kuàng",
+        "bright",
+        "18 strokes · 火 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "kuàng": "old variant of 曠 / 旷 (kuàng); bright and spacious",
+        "huǎng": "old variant of 晃 (huǎng); bright",
+        "kòng": "see 爌肉 (kòng ròu)",
+        "kuǎng": "flame light"
+      },
+      "changes": {
+        "kòng": {
+          "prefix": "slow-braised pork belly (in 爌肉)",
+          "meaning": "slow-braised pork belly (in 爌肉); see 爌肉 (kòng ròu)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "see 爌肉 (kòng ròu)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "爌肉 爌肉 [kong4 rou4] /slow-braised pork belly (Tw)/"
+            }
+          ],
+          "cedict": {
+            "term": "爌肉",
+            "occurrenceIndex": 0,
+            "rawLine": "爌肉 爌肉 [kong4 rou4] /slow-braised pork belly (Tw)/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "秘": {
+      "recordedRow": [
+        "秘",
+        "mì",
+        "secret, mysterious, abstruse",
+        "10 strokes · 禾 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "mì": "variant of 秘 (mì); secret; secretary",
+        "bì": "see 秘魯 / 秘鲁 (Bì lǔ)"
+      },
+      "changes": {
+        "bì": {
+          "prefix": "Peru (in 秘魯)",
+          "meaning": "Peru (in 秘魯); see 秘魯 / 秘鲁 (Bì lǔ)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "see 秘魯 / 秘鲁 (Bì lǔ)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "秘魯 秘鲁 [Bi4 lu3] /Peru/"
+            }
+          ],
+          "cedict": {
+            "term": "秘魯",
+            "occurrenceIndex": 0,
+            "rawLine": "秘魯 秘鲁 [Bi4 lu3] /Peru/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "絛": {
+      "recordedRow": [
+        "絛",
+        "tāo",
+        "silk braid, sash",
+        "12 strokes · 糸 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "tāo": "braid; cord; sash",
+        "dí": "see 絛綸 / 绦纶 (dí lún)"
+      },
+      "changes": {
+        "dí": {
+          "prefix": "polyester (in 絛綸)",
+          "meaning": "polyester (in 絛綸); see 絛綸 / 绦纶 (dí lún)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "see 絛綸 / 绦纶 (dí lún)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "絛綸 绦纶 [di2 lun2] /variant of 滌綸|涤纶[di2 lun2]/"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "滌綸 涤纶 [di2 lun2] /polyester fiber/"
+            }
+          ],
+          "cedict": {
+            "term": "絛綸",
+            "occurrenceIndex": 0,
+            "rawLine": "絛綸 绦纶 [di2 lun2] /variant of 滌綸|涤纶[di2 lun2]/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "绦": {
+      "recordedRow": [
+        "绦",
+        "tāo",
+        "silk cord, ribbon",
+        "10 strokes · 糸 radical",
+        "Simplified"
+      ],
+      "recordedReadings": {
+        "tāo": "braid; cord; sash; variant of 絛 / 绦 (tāo)",
+        "dí": "see 絛綸 / 绦纶 (dí lún)"
+      },
+      "changes": {
+        "dí": {
+          "prefix": "polyester (in 绦纶)",
+          "meaning": "polyester (in 绦纶); see 絛綸 / 绦纶 (dí lún)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "see 絛綸 / 绦纶 (dí lún)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "絛綸 绦纶 [di2 lun2] /variant of 滌綸|涤纶[di2 lun2]/"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "滌綸 涤纶 [di2 lun2] /polyester fiber/"
+            }
+          ],
+          "cedict": {
+            "term": "绦纶",
+            "occurrenceIndex": 0,
+            "rawLine": "絛綸 绦纶 [di2 lun2] /variant of 滌綸|涤纶[di2 lun2]/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "脈": {
+      "recordedRow": [
+        "脈",
+        "mài",
+        "blood vessels, veins, arteries",
+        "10 strokes · 肉 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "mài": "arteries and veins; vein (on a leaf, insect wing etc)",
+        "mò": "see 脈脈 / 脉脉 (mò mò)"
+      },
+      "changes": {
+        "mò": {
+          "prefix": "affectionate; loving (in 脈脈)",
+          "meaning": "affectionate; loving (in 脈脈); see 脈脈 / 脉脉 (mò mò)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "see 脈脈 / 脉脉 (mò mò)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "脈脈 脉脉 [mo4 mo4] /affectionate/loving/"
+            }
+          ],
+          "cedict": {
+            "term": "脈脈",
+            "occurrenceIndex": 0,
+            "rawLine": "脈脈 脉脉 [mo4 mo4] /affectionate/loving/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "脉": {
+      "recordedRow": [
+        "脉",
+        "mài",
+        "blood vessels, veins, arteries",
+        "9 strokes · 肉 radical",
+        "Simplified"
+      ],
+      "recordedReadings": {
+        "mài": "old variant of 脈 / 脉 (mài); arteries and veins; vein (on a leaf, insect wing etc); variant of 脈 / 脉 (mài)",
+        "mò": "see 脈脈 / 脉脉 (mò mò)"
+      },
+      "changes": {
+        "mò": {
+          "prefix": "affectionate; loving (in 脉脉)",
+          "meaning": "affectionate; loving (in 脉脉); see 脈脈 / 脉脉 (mò mò)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "see 脈脈 / 脉脉 (mò mò)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "脈脈 脉脉 [mo4 mo4] /affectionate/loving/"
+            }
+          ],
+          "cedict": {
+            "term": "脉脉",
+            "occurrenceIndex": 0,
+            "rawLine": "脈脈 脉脉 [mo4 mo4] /affectionate/loving/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "般": {
+      "recordedRow": [
+        "般",
+        "bān",
+        "sort, manner, kind, category",
+        "10 strokes · 舟 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "bān": "sort; kind; class; way; manner",
+        "bō": "used in 般若 (bō rě)",
+        "pán": "see 般樂 / 般乐 (pán lè)"
+      },
+      "changes": {
+        "pán": {
+          "prefix": "to play; to amuse oneself (in 般樂)",
+          "meaning": "to play; to amuse oneself (in 般樂); see 般樂 / 般乐 (pán lè)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "see 般樂 / 般乐 (pán lè)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "般樂 般乐 [pan2 le4] /to play/to amuse oneself/"
+            }
+          ],
+          "cedict": {
+            "term": "般樂",
+            "occurrenceIndex": 0,
+            "rawLine": "般樂 般乐 [pan2 le4] /to play/to amuse oneself/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "芥": {
+      "recordedRow": [
+        "芥",
+        "jiè",
+        "mustard plant; mustard; tiny",
+        "7 strokes · 艸 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "jiè": "mustard",
+        "gài": "see 芥藍 / 芥蓝 (gài lán)"
+      },
+      "changes": {
+        "gài": {
+          "prefix": "Chinese broccoli; Chinese kale (in 芥藍)",
+          "meaning": "Chinese broccoli; Chinese kale (in 芥藍); see 芥藍 / 芥蓝 (gài lán)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "see 芥藍 / 芥蓝 (gài lán)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "芥藍 芥蓝 [gai4 lan2] /Chinese broccoli/Chinese kale/cabbage mustard/Brassica oleracea var. alboglabra/also pr. [jie4 lan2]/"
+            }
+          ],
+          "cedict": {
+            "term": "芥藍",
+            "occurrenceIndex": 0,
+            "rawLine": "芥藍 芥蓝 [gai4 lan2] /Chinese broccoli/Chinese kale/cabbage mustard/Brassica oleracea var. alboglabra/also pr. [jie4 lan2]/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "芾": {
+      "recordedRow": [
+        "芾",
+        "fèi",
+        "flower; small; little; lush",
+        "7 strokes · 艸 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "fèi": "see 蔽芾 (bì fèi)",
+        "fú": "luxuriance of vegetation"
+      },
+      "changes": {
+        "fèi": {
+          "prefix": "lush; luxuriant (in 蔽芾)",
+          "meaning": "lush; luxuriant (in 蔽芾); see 蔽芾 (bì fèi)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "see 蔽芾 (bì fèi)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "蔽芾 蔽芾 [bi4 fei4] /luxuriant/lush/young (plants)/"
+            }
+          ],
+          "cedict": {
+            "term": "蔽芾",
+            "occurrenceIndex": 1,
+            "rawLine": "蔽芾 蔽芾 [bi4 fei4] /luxuriant/lush/young (plants)/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "荠": {
+      "recordedRow": [
+        "荠",
+        "jì",
+        "water-chestnuts; caltrop",
+        "9 strokes · 艸 radical",
+        "Simplified"
+      ],
+      "recordedReadings": {
+        "jì": "see 薺菜 / 荠菜 (jì cài)",
+        "qí": "used in 荸薺 / 荸荠 (bí qí)"
+      },
+      "changes": {
+        "jì": {
+          "prefix": "shepherd’s purse (Capsella bursa-pastoris) (in 荠菜)",
+          "meaning": "shepherd’s purse (Capsella bursa-pastoris) (in 荠菜); see 薺菜 / 荠菜 (jì cài)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "see 薺菜 / 荠菜 (jì cài)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "薺菜 荠菜 [ji4 cai4] /shepherd's purse (Capsella bursa-pastoris)/"
+            }
+          ],
+          "cedict": {
+            "term": "荠菜",
+            "occurrenceIndex": 0,
+            "rawLine": "薺菜 荠菜 [ji4 cai4] /shepherd's purse (Capsella bursa-pastoris)/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "薺": {
+      "recordedRow": [
+        "薺",
+        "jì",
+        "water-chestnuts; caltrop",
+        "17 strokes · 艸 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "jì": "see 薺菜 / 荠菜 (jì cài)",
+        "qí": "used in 荸薺 / 荸荠 (bí qí)"
+      },
+      "changes": {
+        "jì": {
+          "prefix": "shepherd’s purse (Capsella bursa-pastoris) (in 薺菜)",
+          "meaning": "shepherd’s purse (Capsella bursa-pastoris) (in 薺菜); see 薺菜 / 荠菜 (jì cài)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "see 薺菜 / 荠菜 (jì cài)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "薺菜 荠菜 [ji4 cai4] /shepherd's purse (Capsella bursa-pastoris)/"
+            }
+          ],
+          "cedict": {
+            "term": "薺菜",
+            "occurrenceIndex": 0,
+            "rawLine": "薺菜 荠菜 [ji4 cai4] /shepherd's purse (Capsella bursa-pastoris)/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "蕉": {
+      "recordedRow": [
+        "蕉",
+        "jiāo",
+        "banana; plantain",
+        "15 strokes · 艸 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "jiāo": "banana",
+        "qiáo": "see 蕉萃 (qiáo cuì)"
+      },
+      "changes": {
+        "qiáo": {
+          "prefix": "wan; haggard; emaciated (in 蕉萃)",
+          "meaning": "wan; haggard; emaciated (in 蕉萃); see 蕉萃 (qiáo cuì)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "see 蕉萃 (qiáo cuì)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "蕉萃 蕉萃 [qiao2 cui4] /variant of 憔悴[qiao2 cui4]/"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "憔悴 憔悴 [qiao2 cui4] /wan and sallow/thin and pallid/haggard/(of plants) withered/"
+            }
+          ],
+          "cedict": {
+            "term": "蕉萃",
+            "occurrenceIndex": 0,
+            "rawLine": "蕉萃 蕉萃 [qiao2 cui4] /variant of 憔悴[qiao2 cui4]/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "薄": {
+      "recordedRow": [
+        "薄",
+        "báo / bó",
+        "thin, slight, weak; poor, stingy",
+        "16 strokes · 艸 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "báo": "thin; weak; light; infertile; cold in manner",
+        "bó": "slight; meager; weak; ungenerous; to despise; to approach",
+        "bò": "see 薄荷 (bò he)"
+      },
+      "changes": {
+        "bò": {
+          "prefix": "mint (the plant) (in 薄荷)",
+          "meaning": "mint (the plant) (in 薄荷); see 薄荷 (bò he)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "see 薄荷 (bò he)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "薄荷 薄荷 [bo4 he5] /mint (plant)/Taiwan pr. [bo4he2]/"
+            }
+          ],
+          "cedict": {
+            "term": "薄荷",
+            "occurrenceIndex": 0,
+            "rawLine": "薄荷 薄荷 [bo4 he5] /mint (plant)/Taiwan pr. [bo4he2]/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "蛄": {
+      "recordedRow": [
+        "蛄",
+        "gū",
+        "mole cricket",
+        "11 strokes · 虫 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "gū": "see 螻蛄 / 蝼蛄 (lóu gū)",
+        "gǔ": "used in 蝲蛄 (là gǔ); used in 蝲蝲蛄 (là là gǔ)"
+      },
+      "changes": {
+        "gū": {
+          "prefix": "mole cricket (in 螻蛄)",
+          "meaning": "mole cricket (in 螻蛄); see 螻蛄 / 蝼蛄 (lóu gū)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "see 螻蛄 / 蝼蛄 (lóu gū)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "螻蛄 蝼蛄 [lou2 gu1] /mole cricket/Gryllolaptaptidae, family of burrowing insects of order Orthoptera (a serious agricultural pest)/"
+            }
+          ],
+          "cedict": {
+            "term": "螻蛄",
+            "occurrenceIndex": 1,
+            "rawLine": "螻蛄 蝼蛄 [lou2 gu1] /mole cricket/Gryllolaptaptidae, family of burrowing insects of order Orthoptera (a serious agricultural pest)/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "蛵": {
+      "recordedRow": [
+        "蛵",
+        "xīng",
+        "dragonfly",
+        "13 strokes · 虫 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "xīng": "(Chinese Text Project reading) a dragonfly, in the historical compound 虰蛵",
+        "xíng": "see 虰蛵 (dīng xíng)"
+      },
+      "changes": {
+        "xíng": {
+          "prefix": "dragonfly (in 虰蛵)",
+          "meaning": "dragonfly (in 虰蛵); see 虰蛵 (dīng xíng)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "see 虰蛵 (dīng xíng)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "虰蛵 虰蛵 [ding1 xing2] /less common word for dragonfly 蜻蜓/"
+            }
+          ],
+          "cedict": {
+            "term": "虰蛵",
+            "occurrenceIndex": 1,
+            "rawLine": "虰蛵 虰蛵 [ding1 xing2] /less common word for dragonfly 蜻蜓/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "跂": {
+      "recordedRow": [
+        "跂",
+        "qí",
+        "creeping, crawling",
+        "11 strokes · 足 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "qí": "sixth (extra) toe; to crawl",
+        "jī": "foot",
+        "qǐ": "to climb; to hope",
+        "qì": "to stand on tiptoe; to sit with feet hanging",
+        "zhī": "see 踶跂 (dì zhī)"
+      },
+      "changes": {
+        "zhī": {
+          "prefix": "overconfident and conceited mannerisms (in 踶跂)",
+          "meaning": "overconfident and conceited mannerisms (in 踶跂); see 踶跂 (dì zhī)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "see 踶跂 (dì zhī)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "踶跂 踶跂 [di4 zhi1] /overconfident and conceited mannerisms/"
+            }
+          ],
+          "cedict": {
+            "term": "踶跂",
+            "occurrenceIndex": 1,
+            "rawLine": "踶跂 踶跂 [di4 zhi1] /overconfident and conceited mannerisms/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "踏": {
+      "recordedRow": [
+        "踏",
+        "tà",
+        "step on, trample, tread on, walk",
+        "15 strokes · 足 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "tà": "to tread; to stamp; to step on; to press a pedal; to investigate on the spot",
+        "tā": "see 踏實 / 踏实 (tā shi)"
+      },
+      "changes": {
+        "tā": {
+          "prefix": "steady; steadfast; free from anxiety (in 踏實)",
+          "meaning": "steady; steadfast; free from anxiety (in 踏實); see 踏實 / 踏实 (tā shi)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "see 踏實 / 踏实 (tā shi)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "踏實 踏实 [ta1 shi5] /firmly-based/steady/steadfast/to have peace of mind/free from anxiety/Taiwan pr. [ta4 shi2]/"
+            }
+          ],
+          "cedict": {
+            "term": "踏實",
+            "occurrenceIndex": 0,
+            "rawLine": "踏實 踏实 [ta1 shi5] /firmly-based/steady/steadfast/to have peace of mind/free from anxiety/Taiwan pr. [ta4 shi2]/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "蹶": {
+      "recordedRow": [
+        "蹶",
+        "jué",
+        "stumble, fall down; trample",
+        "19 strokes · 足 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "jué": "to stumble; to trample; to kick (of horse)",
+        "juě": "see 尥蹶子 (liào juě zi)"
+      },
+      "changes": {
+        "juě": {
+          "prefix": "to kick backward (of a horse or mule) (in 尥蹶子)",
+          "meaning": "to kick backward (of a horse or mule) (in 尥蹶子); see 尥蹶子 (liào juě zi)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "see 尥蹶子 (liào juě zi)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "尥蹶子 尥蹶子 [liao4 jue3 zi5] /(of mules, horses etc) to kick backward/to kick with the hind legs/fig. to flare up in anger/to display defiance/"
+            }
+          ],
+          "cedict": {
+            "term": "尥蹶子",
+            "occurrenceIndex": 1,
+            "rawLine": "尥蹶子 尥蹶子 [liao4 jue3 zi5] /(of mules, horses etc) to kick backward/to kick with the hind legs/fig. to flare up in anger/to display defiance/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "轉": {
+      "recordedRow": [
+        "轉",
+        "zhuǎn",
+        "shift, move, turn",
+        "18 strokes · 車 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "zhuǎn": "to turn; to change direction; to transfer; to forward (mail); (Internet) to share (sb else's content)",
+        "zhuǎi": "see 轉文 / 转文 (zhuǎi wén)",
+        "zhuàn": "to revolve; to turn; to circle about; to walk about; classifier for revolutions (per minute etc): revs, rpm; classifier for repeated actions"
+      },
+      "changes": {
+        "zhuǎi": {
+          "prefix": "to show off literary allusions in speech or writing (in 轉文)",
+          "meaning": "to show off literary allusions in speech or writing (in 轉文); see 轉文 / 转文 (zhuǎi wén)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "see 轉文 / 转文 (zhuǎi wén)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "轉文 转文 [zhuai3 wen2] /to parade by interspersing one's speech or writing with literary allusions/Taiwan pr. [zhuan3 wen2]/"
+            }
+          ],
+          "cedict": {
+            "term": "轉文",
+            "occurrenceIndex": 0,
+            "rawLine": "轉文 转文 [zhuai3 wen2] /to parade by interspersing one's speech or writing with literary allusions/Taiwan pr. [zhuan3 wen2]/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "转": {
+      "recordedRow": [
+        "转",
+        "zhuǎn",
+        "shift, move, turn",
+        "8 strokes · 車 radical",
+        "Simplified"
+      ],
+      "recordedReadings": {
+        "zhuǎn": "to turn; to change direction; to transfer; to forward (mail); (Internet) to share (sb else's content)",
+        "zhuǎi": "see 轉文 / 转文 (zhuǎi wén)",
+        "zhuàn": "to revolve; to turn; to circle about; to walk about; classifier for revolutions (per minute etc): revs, rpm; classifier for repeated actions"
+      },
+      "changes": {
+        "zhuǎi": {
+          "prefix": "to show off literary allusions in speech or writing (in 转文)",
+          "meaning": "to show off literary allusions in speech or writing (in 转文); see 轉文 / 转文 (zhuǎi wén)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "see 轉文 / 转文 (zhuǎi wén)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "轉文 转文 [zhuai3 wen2] /to parade by interspersing one's speech or writing with literary allusions/Taiwan pr. [zhuan3 wen2]/"
+            }
+          ],
+          "cedict": {
+            "term": "转文",
+            "occurrenceIndex": 0,
+            "rawLine": "轉文 转文 [zhuai3 wen2] /to parade by interspersing one's speech or writing with literary allusions/Taiwan pr. [zhuan3 wen2]/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "钌": {
+      "recordedRow": [
+        "钌",
+        "liǎo",
+        "ruthenium (element 44, Ru)",
+        "7 strokes · 金 radical",
+        "Simplified"
+      ],
+      "recordedReadings": {
+        "liǎo": "ruthenium (chemistry); (Taiwan reading) see 釕銱兒 / 钌铞儿[liao4 diao4 r5]",
+        "liào": "see 釕銱兒 / 钌铞儿[liao4 diao4 r5]; Taiwan pr. [liao3]"
+      },
+      "changes": {
+        "liào": {
+          "prefix": "hasp (in 钌铞儿)",
+          "meaning": "hasp (in 钌铞儿); see 釕銱兒 / 钌铞儿[liao4 diao4 r5]; Taiwan pr. [liao3]",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "see 釕銱兒 / 钌铞儿[liao4 diao4 r5]; Taiwan pr. [liao3]"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "釕銱兒 钌铞儿 [liao4 diao4 r5] /hasp/"
+            }
+          ],
+          "cedict": {
+            "term": "钌铞儿",
+            "occurrenceIndex": 0,
+            "rawLine": "釕銱兒 钌铞儿 [liao4 diao4 r5] /hasp/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "南": {
+      "recordedRow": [
+        "南",
+        "nán",
+        "south; southern part; southward",
+        "9 strokes · 十 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "nán": "surname Nan; south",
+        "nā": "used in 南無 / 南无 (nā mó); Taiwan pr. [na2]",
+        "ná": "(Taiwan reading) used in 南無 / 南无 (nā mó)"
+      },
+      "changes": {
+        "ná": {
+          "prefix": "Buddhist salutation or expression of faith (in 南無, Taiwan reading)",
+          "meaning": "Buddhist salutation or expression of faith (in 南無, Taiwan reading); (Taiwan reading) used in 南無 / 南无 (nā mó)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(Taiwan reading) used in 南無 / 南无 (nā mó)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "南無 南无 [na1 mo2] /Buddhist salutation or expression of faith (loanword from Sanskrit)/Taiwan pr. [na2 mo2]/"
+            }
+          ],
+          "recordedCompound": {
+            "term": "南無",
+            "occurrenceIndex": 0,
+            "rawLine": "南無 南无 [na1 mo2] /Buddhist salutation or expression of faith (loanword from Sanskrit)/Taiwan pr. [na2 mo2]/",
+            "qualifier": "(Taiwan reading)"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "呱": {
+      "recordedRow": [
+        "呱",
+        "gū",
+        "wail, crying of child; swear at",
+        "8 strokes · 口 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "gū": "used in 呱呱 (gū gū); Taiwan pr. [wa1]",
+        "guā": "used in 呱呱 (guā guā)",
+        "wā": "(Taiwan reading) used in 呱呱 (gū gū)"
+      },
+      "changes": {
+        "wā": {
+          "prefix": "the crying of a baby (in 呱呱, Taiwan reading)",
+          "meaning": "the crying of a baby (in 呱呱, Taiwan reading); (Taiwan reading) used in 呱呱 (gū gū)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(Taiwan reading) used in 呱呱 (gū gū)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "呱呱 呱呱 [gu1 gu1] /(onom.) the crying of a baby/"
+            }
+          ],
+          "recordedCompound": {
+            "term": "呱呱",
+            "occurrenceIndex": 0,
+            "rawLine": "呱呱 呱呱 [gu1 gu1] /(onom.) the crying of a baby/",
+            "qualifier": "(Taiwan reading)"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "哳": {
+      "recordedRow": [
+        "哳",
+        "zhā",
+        "to twitter",
+        "10 strokes · 口 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "zhā": "to twitter",
+        "zhá": "(Taiwan reading) used in 嘲哳 (zhāo zhā) and 啁哳 (zhāo zhā)"
+      },
+      "changes": {
+        "zhá": {
+          "prefix": "clamorous noise (in 嘲哳, Taiwan reading)",
+          "meaning": "clamorous noise (in 嘲哳, Taiwan reading); (Taiwan reading) used in 嘲哳 (zhāo zhā) and 啁哳 (zhāo zhā)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(Taiwan reading) used in 嘲哳 (zhāo zhā) and 啁哳 (zhāo zhā)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "嘲哳 嘲哳 [zhao1 zha1] /(onom.) clamorous noise made by numerous people talking or singing, or by musical instruments, or birds twittering/"
+            }
+          ],
+          "recordedCompound": {
+            "term": "嘲哳",
+            "occurrenceIndex": 1,
+            "rawLine": "嘲哳 嘲哳 [zhao1 zha1] /(onom.) clamorous noise made by numerous people talking or singing, or by musical instruments, or birds twittering/",
+            "qualifier": "(Taiwan reading)"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "圾": {
+      "recordedRow": [
+        "圾",
+        "jī",
+        "garbage, rubbish; shaking; danger",
+        "6 strokes · 土 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "jī": "garbage, rubbish; shaking; danger",
+        "sè": "(Taiwan reading) used in 垃圾 (lā jī)"
+      },
+      "changes": {
+        "sè": {
+          "prefix": "garbage; trash (in 垃圾, Taiwan reading)",
+          "meaning": "garbage; trash (in 垃圾, Taiwan reading); (Taiwan reading) used in 垃圾 (lā jī)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(Taiwan reading) used in 垃圾 (lā jī)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "垃圾 垃圾 [la1 ji1] /trash/refuse/garbage/(coll.) of poor quality/Taiwan pr. [le4 se4]/"
+            }
+          ],
+          "recordedCompound": {
+            "term": "垃圾",
+            "occurrenceIndex": 1,
+            "rawLine": "垃圾 垃圾 [la1 ji1] /trash/refuse/garbage/(coll.) of poor quality/Taiwan pr. [le4 se4]/",
+            "qualifier": "(Taiwan reading)"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "垃": {
+      "recordedRow": [
+        "垃",
+        "lā",
+        "garbage, refuse, waste",
+        "8 strokes · 土 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "lā": "garbage, refuse, waste",
+        "lè": "(Taiwan reading) used in 垃圾 (lā jī)"
+      },
+      "changes": {
+        "lè": {
+          "prefix": "garbage; trash (in 垃圾, Taiwan reading)",
+          "meaning": "garbage; trash (in 垃圾, Taiwan reading); (Taiwan reading) used in 垃圾 (lā jī)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(Taiwan reading) used in 垃圾 (lā jī)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "垃圾 垃圾 [la1 ji1] /trash/refuse/garbage/(coll.) of poor quality/Taiwan pr. [le4 se4]/"
+            }
+          ],
+          "recordedCompound": {
+            "term": "垃圾",
+            "occurrenceIndex": 0,
+            "rawLine": "垃圾 垃圾 [la1 ji1] /trash/refuse/garbage/(coll.) of poor quality/Taiwan pr. [le4 se4]/",
+            "qualifier": "(Taiwan reading)"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "幞": {
+      "recordedRow": [
+        "幞",
+        "fú",
+        "turban",
+        "15 strokes · 巾 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "fú": "turban",
+        "pú": "(Taiwan reading) used in 幞頭 / 幞头 (fú tóu); (Taiwan reading) variant of 袱 (fú)"
+      },
+      "changes": {
+        "pú": {
+          "prefix": "an ancient men’s headscarf (in 幞頭, Taiwan reading)",
+          "meaning": "an ancient men’s headscarf (in 幞頭, Taiwan reading); (Taiwan reading) used in 幞頭 / 幞头 (fú tóu); (Taiwan reading) variant of 袱 (fú)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(Taiwan reading) used in 幞頭 / 幞头 (fú tóu); (Taiwan reading) variant of 袱 (fú)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "幞頭 幞头 [fu2 tou2] /a kind of headscarf worn by men in ancient China/"
+            }
+          ],
+          "recordedCompound": {
+            "term": "幞頭",
+            "occurrenceIndex": 0,
+            "rawLine": "幞頭 幞头 [fu2 tou2] /a kind of headscarf worn by men in ancient China/",
+            "qualifier": "(Taiwan reading)"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "澎": {
+      "recordedRow": [
+        "澎",
+        "péng",
+        "splatter",
+        "15 strokes · 水 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "péng": "splatter",
+        "pēng": "(Taiwan reading) used in 澎湃 (péng pài)"
+      },
+      "changes": {
+        "pēng": {
+          "prefix": "surging; tempestuous (in 澎湃, Taiwan reading)",
+          "meaning": "surging; tempestuous (in 澎湃, Taiwan reading); (Taiwan reading) used in 澎湃 (péng pài)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(Taiwan reading) used in 澎湃 (péng pài)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "澎湃 澎湃 [peng2 pai4] /(of the sea etc) surging; tempestuous/(fig.) highly emotional; fervent/"
+            }
+          ],
+          "recordedCompound": {
+            "term": "澎湃",
+            "occurrenceIndex": 0,
+            "rawLine": "澎湃 澎湃 [peng2 pai4] /(of the sea etc) surging; tempestuous/(fig.) highly emotional; fervent/",
+            "qualifier": "(Taiwan reading)"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "犸": {
+      "recordedRow": [
+        "犸",
+        "mǎ",
+        "mammoth",
+        "6 strokes · 犬 radical",
+        "Simplified"
+      ],
+      "recordedReadings": {
+        "mǎ": "mammoth",
+        "mà": "(Taiwan reading) used in 猛獁 / 猛犸 (měng mǎ)"
+      },
+      "changes": {
+        "mà": {
+          "prefix": "mammoth (in 猛犸, Taiwan reading)",
+          "meaning": "mammoth (in 猛犸, Taiwan reading); (Taiwan reading) used in 猛獁 / 猛犸 (měng mǎ)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(Taiwan reading) used in 猛獁 / 猛犸 (měng mǎ)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "猛獁 猛犸 [meng3 ma3] /mammoth (genus Mammuthus)/"
+            }
+          ],
+          "recordedCompound": {
+            "term": "猛犸",
+            "occurrenceIndex": 1,
+            "rawLine": "猛獁 猛犸 [meng3 ma3] /mammoth (genus Mammuthus)/",
+            "qualifier": "(Taiwan reading)"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "猞": {
+      "recordedRow": [
+        "猞",
+        "shē",
+        "a wild cat; 猞猁, a lynx",
+        "11 strokes · 犬 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "shē": "a wild cat; 猞猁, a lynx",
+        "shè": "(Taiwan reading) used in 猞猁 (shē lì)"
+      },
+      "changes": {
+        "shè": {
+          "prefix": "lynx (in 猞猁, Taiwan reading)",
+          "meaning": "lynx (in 猞猁, Taiwan reading); (Taiwan reading) used in 猞猁 (shē lì)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(Taiwan reading) used in 猞猁 (shē lì)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "猞猁 猞猁 [she1 li4] /lynx/"
+            }
+          ],
+          "recordedCompound": {
+            "term": "猞猁",
+            "occurrenceIndex": 0,
+            "rawLine": "猞猁 猞猁 [she1 li4] /lynx/",
+            "qualifier": "(Taiwan reading)"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "瘛": {
+      "recordedRow": [
+        "瘛",
+        "chì",
+        "childhood disease",
+        "15 strokes · 疒 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "chì": "childhood disease",
+        "qì": "(Taiwan reading) used in 瘛瘲 / 瘛疭 (chì zòng)"
+      },
+      "changes": {
+        "qì": {
+          "prefix": "clonic convulsions (traditional Chinese medicine) (in 瘛瘲, Taiwan reading)",
+          "meaning": "clonic convulsions (traditional Chinese medicine) (in 瘛瘲, Taiwan reading); (Taiwan reading) used in 瘛瘲 / 瘛疭 (chì zòng)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(Taiwan reading) used in 瘛瘲 / 瘛疭 (chì zòng)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "瘛瘲 瘛疭 [chi4 zong4] /(TCM) clonic convulsion/"
+            }
+          ],
+          "recordedCompound": {
+            "term": "瘛瘲",
+            "occurrenceIndex": 0,
+            "rawLine": "瘛瘲 瘛疭 [chi4 zong4] /(TCM) clonic convulsion/",
+            "qualifier": "(Taiwan reading)"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "睥": {
+      "recordedRow": [
+        "睥",
+        "pì",
+        "look askance at, glare at",
+        "13 strokes · 目 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "pì": "look askance at, glare at",
+        "bì": "(Taiwan reading) used in 睥睨 (pì nì)"
+      },
+      "changes": {
+        "bì": {
+          "prefix": "to look askance; to look disdainfully (in 睥睨, Taiwan reading)",
+          "meaning": "to look askance; to look disdainfully (in 睥睨, Taiwan reading); (Taiwan reading) used in 睥睨 (pì nì)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(Taiwan reading) used in 睥睨 (pì nì)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "睥睨 睥睨 [pi4 ni4] /(literary) to look disdainfully out of the corner of one's eye; to look askance at/"
+            }
+          ],
+          "recordedCompound": {
+            "term": "睥睨",
+            "occurrenceIndex": 0,
+            "rawLine": "睥睨 睥睨 [pi4 ni4] /(literary) to look disdainfully out of the corner of one's eye; to look askance at/",
+            "qualifier": "(Taiwan reading)"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "矻": {
+      "recordedRow": [
+        "矻",
+        "kū",
+        "toil, slave away; busy",
+        "8 strokes · 石 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "kū": "toil, slave away; busy",
+        "kù": "(Taiwan reading) used in 矻矻 (kū kū)"
+      },
+      "changes": {
+        "kù": {
+          "prefix": "assiduously; diligently (in 矻矻, Taiwan reading)",
+          "meaning": "assiduously; diligently (in 矻矻, Taiwan reading); (Taiwan reading) used in 矻矻 (kū kū)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(Taiwan reading) used in 矻矻 (kū kū)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "矻矻 矻矻 [ku1 ku1] /assiduously/"
+            }
+          ],
+          "recordedCompound": {
+            "term": "矻矻",
+            "occurrenceIndex": 0,
+            "rawLine": "矻矻 矻矻 [ku1 ku1] /assiduously/",
+            "qualifier": "(Taiwan reading)"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "磅": {
+      "recordedRow": [
+        "磅",
+        "bàng",
+        "pound; weigh",
+        "15 strokes · 石 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "bàng": "scale (instrument for weighing); to weigh; (loanword) pound (unit of weight, about 454 grams); (printing) point (unit used to measure the size of type); (Tw) (printing) pound; ream weight (used to describe paper thickness)",
+        "páng": "used in 磅礡 / 磅礴 (páng bó); Taiwan pr. [pang1]",
+        "pāng": "(Taiwan reading) used in 磅礡 / 磅礴 (páng bó)"
+      },
+      "changes": {
+        "pāng": {
+          "prefix": "majestic; boundless (in 磅礡, Taiwan reading)",
+          "meaning": "majestic; boundless (in 磅礡, Taiwan reading); (Taiwan reading) used in 磅礡 / 磅礴 (páng bó)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(Taiwan reading) used in 磅礡 / 磅礴 (páng bó)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "磅礡 磅礴 [pang2 bo2] /majestic; boundless/to fill; to pervade/"
+            }
+          ],
+          "recordedCompound": {
+            "term": "磅礡",
+            "occurrenceIndex": 0,
+            "rawLine": "磅礡 磅礴 [pang2 bo2] /majestic; boundless/to fill; to pervade/",
+            "qualifier": "(Taiwan reading)"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "窣": {
+      "recordedRow": [
+        "窣",
+        "sū",
+        "to rush out of a den; rustling, whispering",
+        "13 strokes · 穴 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "sū": "to rush out of a den; rustling, whispering",
+        "sù": "(Taiwan reading) used in 窸窣 (xī sū)"
+      },
+      "changes": {
+        "sù": {
+          "prefix": "a rustling noise (in 窸窣, Taiwan reading)",
+          "meaning": "a rustling noise (in 窸窣, Taiwan reading); (Taiwan reading) used in 窸窣 (xī sū)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(Taiwan reading) used in 窸窣 (xī sū)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "窸窣 窸窣 [xi1 su1] /(onom.) a rustling noise/"
+            }
+          ],
+          "recordedCompound": {
+            "term": "窸窣",
+            "occurrenceIndex": 1,
+            "rawLine": "窸窣 窸窣 [xi1 su1] /(onom.) a rustling noise/",
+            "qualifier": "(Taiwan reading)"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "耵": {
+      "recordedRow": [
+        "耵",
+        "dīng",
+        "earwax",
+        "8 strokes · 耳 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "dīng": "earwax",
+        "dǐng": "(Taiwan reading) used in 耵聹 / 耵聍 (dīng níng)"
+      },
+      "changes": {
+        "dǐng": {
+          "prefix": "earwax; cerumen (in 耵聹, Taiwan reading)",
+          "meaning": "earwax; cerumen (in 耵聹, Taiwan reading); (Taiwan reading) used in 耵聹 / 耵聍 (dīng níng)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(Taiwan reading) used in 耵聹 / 耵聍 (dīng níng)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "耵聹 耵聍 [ding1 ning2] /earwax; cerumen/"
+            }
+          ],
+          "recordedCompound": {
+            "term": "耵聹",
+            "occurrenceIndex": 0,
+            "rawLine": "耵聹 耵聍 [ding1 ning2] /earwax; cerumen/",
+            "qualifier": "(Taiwan reading)"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "腌": {
+      "recordedRow": [
+        "腌",
+        "yān",
+        "salt, pickle; be dirty",
+        "12 strokes · 肉 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "yān": "variant of 醃 / 腌 (yān); to salt; to pickle; to cure (meat); to marinate",
+        "ā": "used in 腌臢 / 腌臜 (ā zā); Taiwan pr. [ang1]",
+        "āng": "(Taiwan reading) used in 腌臢 / 腌臜 (ā zā)"
+      },
+      "changes": {
+        "āng": {
+          "prefix": "dirty; filthy (in 腌臢, Taiwan reading)",
+          "meaning": "dirty; filthy (in 腌臢, Taiwan reading); (Taiwan reading) used in 腌臢 / 腌臜 (ā zā)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(Taiwan reading) used in 腌臢 / 腌臜 (ā zā)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "腌臢 腌臜 [a1 za1] /dirty/filthy/awkward/disgusting/nauseating/Taiwan pr. [ang1 zang1]/"
+            }
+          ],
+          "recordedCompound": {
+            "term": "腌臢",
+            "occurrenceIndex": 0,
+            "rawLine": "腌臢 腌臜 [a1 za1] /dirty/filthy/awkward/disgusting/nauseating/Taiwan pr. [ang1 zang1]/",
+            "qualifier": "(Taiwan reading)"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "臜": {
+      "recordedRow": [
+        "臜",
+        "zā",
+        "dirty; filthy",
+        "20 strokes · 肉 radical",
+        "Simplified"
+      ],
+      "recordedReadings": {
+        "zā": "dirty; filthy",
+        "zāng": "(Taiwan reading) used in 腌臢 / 腌臜 (ā zā)"
+      },
+      "changes": {
+        "zāng": {
+          "prefix": "dirty; filthy (in 腌臜, Taiwan reading)",
+          "meaning": "dirty; filthy (in 腌臜, Taiwan reading); (Taiwan reading) used in 腌臢 / 腌臜 (ā zā)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(Taiwan reading) used in 腌臢 / 腌臜 (ā zā)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "腌臢 腌臜 [a1 za1] /dirty/filthy/awkward/disgusting/nauseating/Taiwan pr. [ang1 zang1]/"
+            }
+          ],
+          "recordedCompound": {
+            "term": "腌臜",
+            "occurrenceIndex": 1,
+            "rawLine": "腌臢 腌臜 [a1 za1] /dirty/filthy/awkward/disgusting/nauseating/Taiwan pr. [ang1 zang1]/",
+            "qualifier": "(Taiwan reading)"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "臢": {
+      "recordedRow": [
+        "臢",
+        "zā",
+        "dirty; filthy",
+        "23 strokes · 肉 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "zā": "dirty; filthy",
+        "zāng": "(Taiwan reading) used in 腌臢 / 腌臜 (ā zā)"
+      },
+      "changes": {
+        "zāng": {
+          "prefix": "dirty; filthy (in 腌臢, Taiwan reading)",
+          "meaning": "dirty; filthy (in 腌臢, Taiwan reading); (Taiwan reading) used in 腌臢 / 腌臜 (ā zā)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(Taiwan reading) used in 腌臢 / 腌臜 (ā zā)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "腌臢 腌臜 [a1 za1] /dirty/filthy/awkward/disgusting/nauseating/Taiwan pr. [ang1 zang1]/"
+            }
+          ],
+          "recordedCompound": {
+            "term": "腌臢",
+            "occurrenceIndex": 1,
+            "rawLine": "腌臢 腌臜 [a1 za1] /dirty/filthy/awkward/disgusting/nauseating/Taiwan pr. [ang1 zang1]/",
+            "qualifier": "(Taiwan reading)"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "艟": {
+      "recordedRow": [
+        "艟",
+        "chōng",
+        "ancient warship",
+        "18 strokes · 舟 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "chōng": "ancient warship",
+        "tóng": "(Taiwan reading) used in 艨艟 (méng chōng)"
+      },
+      "changes": {
+        "tóng": {
+          "prefix": "an ancient leather-clad warship (in 艨艟, Taiwan reading)",
+          "meaning": "an ancient leather-clad warship (in 艨艟, Taiwan reading); (Taiwan reading) used in 艨艟 (méng chōng)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(Taiwan reading) used in 艨艟 (méng chōng)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "艨艟 艨艟 [meng2 chong1] /ancient leatherclad warship/"
+            }
+          ],
+          "recordedCompound": {
+            "term": "艨艟",
+            "occurrenceIndex": 1,
+            "rawLine": "艨艟 艨艟 [meng2 chong1] /ancient leatherclad warship/",
+            "qualifier": "(Taiwan reading)"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "芏": {
+      "recordedRow": [
+        "芏",
+        "dù",
+        "(茳芏) Cyperus malaccensis",
+        "6 strokes · 艸 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "dù": "(茳芏) Cyperus malaccensis",
+        "tǔ": "(Taiwan reading) used in 茳芏 (jiāng dù)"
+      },
+      "changes": {
+        "tǔ": {
+          "prefix": "Cyperus malaccensis (in 茳芏, Taiwan reading)",
+          "meaning": "Cyperus malaccensis (in 茳芏, Taiwan reading); (Taiwan reading) used in 茳芏 (jiāng dù)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(Taiwan reading) used in 茳芏 (jiāng dù)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "茳芏 茳芏 [jiang1 du4] /Cyperus malaccensis/"
+            }
+          ],
+          "recordedCompound": {
+            "term": "茳芏",
+            "occurrenceIndex": 1,
+            "rawLine": "茳芏 茳芏 [jiang1 du4] /Cyperus malaccensis/",
+            "qualifier": "(Taiwan reading)"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "蹒": {
+      "recordedRow": [
+        "蹒",
+        "pán",
+        "to jump over; to limp",
+        "17 strokes · 足 radical",
+        "Simplified"
+      ],
+      "recordedReadings": {
+        "pán": "to jump over; to limp",
+        "mán": "(Taiwan reading) used in 蹣跚 / 蹒跚 (pán shān)"
+      },
+      "changes": {
+        "mán": {
+          "prefix": "to stagger; to walk unsteadily (in 蹒跚, Taiwan reading)",
+          "meaning": "to stagger; to walk unsteadily (in 蹒跚, Taiwan reading); (Taiwan reading) used in 蹣跚 / 蹒跚 (pán shān)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(Taiwan reading) used in 蹣跚 / 蹒跚 (pán shān)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "蹣跚 蹒跚 [pan2 shan1] /to walk unsteadily; to stagger; to lurch; to hobble; to totter/"
+            }
+          ],
+          "recordedCompound": {
+            "term": "蹒跚",
+            "occurrenceIndex": 0,
+            "rawLine": "蹣跚 蹒跚 [pan2 shan1] /to walk unsteadily; to stagger; to lurch; to hobble; to totter/",
+            "qualifier": "(Taiwan reading)"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "霢": {
+      "recordedRow": [
+        "霢",
+        "mài",
+        "dust",
+        "18 strokes · 雨 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "mài": "dust",
+        "mò": "(Taiwan reading) used in 霢霂 (mài mù)"
+      },
+      "changes": {
+        "mò": {
+          "prefix": "light rain; drizzle (in 霢霂, Taiwan reading)",
+          "meaning": "light rain; drizzle (in 霢霂, Taiwan reading); (Taiwan reading) used in 霢霂 (mài mù)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(Taiwan reading) used in 霢霂 (mài mù)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "霢霂 霢霂 [mai4 mu4] /(literary) light rain; drizzle/"
+            }
+          ],
+          "recordedCompound": {
+            "term": "霢霂",
+            "occurrenceIndex": 0,
+            "rawLine": "霢霂 霢霂 [mai4 mu4] /(literary) light rain; drizzle/",
+            "qualifier": "(Taiwan reading)"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "飩": {
+      "recordedRow": [
+        "飩",
+        "tún",
+        "stuffed dumplings",
+        "12 strokes · 食 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "tún": "stuffed dumplings",
+        "dùn": "(Taiwan reading) used in 餛飩 / 馄饨 (hún tun)"
+      },
+      "changes": {
+        "dùn": {
+          "prefix": "wonton (Chinese filled dumpling) (in 餛飩, Taiwan reading)",
+          "meaning": "wonton (Chinese filled dumpling) (in 餛飩, Taiwan reading); (Taiwan reading) used in 餛飩 / 馄饨 (hún tun)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(Taiwan reading) used in 餛飩 / 馄饨 (hún tun)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "餛飩 馄饨 [hun2 tun5] /wonton; Chinese ravioli (served in soup)/Taiwan pr. [hun2dun5]/"
+            }
+          ],
+          "recordedCompound": {
+            "term": "餛飩",
+            "occurrenceIndex": 1,
+            "rawLine": "餛飩 馄饨 [hun2 tun5] /wonton; Chinese ravioli (served in soup)/Taiwan pr. [hun2dun5]/",
+            "qualifier": "(Taiwan reading)"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "饨": {
+      "recordedRow": [
+        "饨",
+        "tún",
+        "stuffed dumplings",
+        "7 strokes · 食 radical",
+        "Simplified"
+      ],
+      "recordedReadings": {
+        "tún": "stuffed dumplings",
+        "dùn": "(Taiwan reading) used in 餛飩 / 馄饨 (hún tun)"
+      },
+      "changes": {
+        "dùn": {
+          "prefix": "wonton (Chinese filled dumpling) (in 馄饨, Taiwan reading)",
+          "meaning": "wonton (Chinese filled dumpling) (in 馄饨, Taiwan reading); (Taiwan reading) used in 餛飩 / 馄饨 (hún tun)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(Taiwan reading) used in 餛飩 / 馄饨 (hún tun)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "餛飩 馄饨 [hun2 tun5] /wonton; Chinese ravioli (served in soup)/Taiwan pr. [hun2dun5]/"
+            }
+          ],
+          "recordedCompound": {
+            "term": "馄饨",
+            "occurrenceIndex": 1,
+            "rawLine": "餛飩 馄饨 [hun2 tun5] /wonton; Chinese ravioli (served in soup)/Taiwan pr. [hun2dun5]/",
+            "qualifier": "(Taiwan reading)"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "蕁": {
+      "recordedRow": [
+        "蕁",
+        "qián",
+        "nettle",
+        "15 strokes · 艸 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "qián": "used in 蕁麻 / 荨麻 (qián má); also pr. [xun2]",
+        "xún": "(alternative reading) used in 蕁麻 / 荨麻 (qián má)"
+      },
+      "changes": {
+        "xún": {
+          "prefix": "nettle (in 蕁麻, alternative reading)",
+          "meaning": "nettle (in 蕁麻, alternative reading); (alternative reading) used in 蕁麻 / 荨麻 (qián má)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(alternative reading) used in 蕁麻 / 荨麻 (qián má)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "蕁麻 荨麻 [qian2 ma2] /nettle/also pr. [xun2ma2]/"
+            }
+          ],
+          "recordedCompound": {
+            "term": "蕁麻",
+            "occurrenceIndex": 0,
+            "rawLine": "蕁麻 荨麻 [qian2 ma2] /nettle/also pr. [xun2ma2]/",
+            "qualifier": "(alternative reading)"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "劐": {
+      "recordedRow": [
+        "劐",
+        "huō",
+        "destroy",
+        "15 strokes · 刀 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "huō": "(coll.) to slit with a knife; (variant of 耠 (huō)) hoe; to loosen soil with a hoe",
+        "huò": "(literary) variant of 穫 / 获 (huò)"
+      },
+      "changes": {
+        "huò": {
+          "prefix": "to reap; to harvest",
+          "meaning": "to reap; to harvest; (literary) variant of 穫 / 获 (huò)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(literary) variant of 穫 / 获 (huò)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "穫 获 [huo4] /(bound form) to reap; to harvest/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "穫",
+            "rawLine": "穫 获 [huo4] /(bound form) to reap; to harvest/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "嬛": {
+      "recordedRow": [
+        "嬛",
+        "huán",
+        "apt, clever; sycophant, flatterer",
+        "16 strokes · 女 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "huán": "(used in names)",
+        "qióng": "variant of 煢 / 茕 (qióng)",
+        "xuān": "used in 便嬛 (pián xuān)"
+      },
+      "changes": {
+        "qióng": {
+          "prefix": "alone; desolate",
+          "meaning": "alone; desolate; variant of 煢 / 茕 (qióng)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "variant of 煢 / 茕 (qióng)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "煢 茕 [qiong2] /alone/desolate/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "煢",
+            "rawLine": "煢 茕 [qiong2] /alone/desolate/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "怂": {
+      "recordedRow": [
+        "怂",
+        "sǒng",
+        "instigate, arouse, incite",
+        "8 strokes · 心 radical",
+        "Simplified"
+      ],
+      "recordedReadings": {
+        "sǒng": "used in 慫恿 / 怂恿 (sǒng yǒng); (literary) terrified",
+        "sóng": "variant of 㞞 / 𪨊 (sóng)"
+      },
+      "changes": {
+        "sóng": {
+          "prefix": "weak and incompetent (colloquial)",
+          "meaning": "weak and incompetent (colloquial); variant of 㞞 / 𪨊 (sóng)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "variant of 㞞 / 𪨊 (sóng)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "㞞 𪨊 [song2] /(coll.) semen/(coll.) weak and incompetent/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "㞞",
+            "rawLine": "㞞 𪨊 [song2] /(coll.) semen/(coll.) weak and incompetent/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "慫": {
+      "recordedRow": [
+        "慫",
+        "sǒng",
+        "to alarm; to instigate, arouse, incite",
+        "15 strokes · 心 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "sǒng": "used in 慫恿 / 怂恿 (sǒng yǒng); (literary) terrified",
+        "sóng": "variant of 㞞 / 𪨊 (sóng)"
+      },
+      "changes": {
+        "sóng": {
+          "prefix": "weak and incompetent (colloquial)",
+          "meaning": "weak and incompetent (colloquial); variant of 㞞 / 𪨊 (sóng)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "variant of 㞞 / 𪨊 (sóng)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "㞞 𪨊 [song2] /(coll.) semen/(coll.) weak and incompetent/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "㞞",
+            "rawLine": "㞞 𪨊 [song2] /(coll.) semen/(coll.) weak and incompetent/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "桔": {
+      "recordedRow": [
+        "桔",
+        "jié",
+        "Chinese bellflower; well-swept; the inner fibers of corn-stalks",
+        "10 strokes · 木 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "jié": "used in 桔梗 (jié gěng); used in 桔槔 (jié gāo)",
+        "jú": "variant of 橘 (jú)"
+      },
+      "changes": {
+        "jú": {
+          "prefix": "mandarin orange; tangerine",
+          "meaning": "mandarin orange; tangerine; variant of 橘 (jú)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "variant of 橘 (jú)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "橘 橘 [ju2] /(bound form) mandarin orange (Citrus reticulata); tangerine; (loosely) orange/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "橘",
+            "rawLine": "橘 橘 [ju2] /(bound form) mandarin orange (Citrus reticulata); tangerine; (loosely) orange/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "椎": {
+      "recordedRow": [
+        "椎",
+        "zhuī",
+        "hammer, mallet; vertebra",
+        "12 strokes · 木 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "zhuī": "(bound form) vertebra",
+        "chuí": "(literary) variant of 槌 (chuí); (literary) variant of 捶 (chuí)"
+      },
+      "changes": {
+        "chuí": {
+          "prefix": "mallet; pestle",
+          "meaning": "mallet; pestle; (literary) variant of 槌 (chuí); (literary) variant of 捶 (chuí)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(literary) variant of 槌 (chuí); (literary) variant of 捶 (chuí)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "槌 槌 [chui2] /mallet/pestle/beetle (for wedging or ramming)/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "槌",
+            "rawLine": "槌 槌 [chui2] /mallet/pestle/beetle (for wedging or ramming)/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "繆": {
+      "recordedRow": [
+        "繆",
+        "móu",
+        "wind around, bind; prepare",
+        "17 strokes · 糸 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "móu": "used in 綢繆 / 绸缪 (chóu móu)",
+        "miào": "surname Miao",
+        "miù": "variant of 謬 / 谬 (miù)",
+        "mù": "old variant of 穆 (mù)"
+      },
+      "changes": {
+        "miù": {
+          "prefix": "false; erroneous; absurd",
+          "meaning": "false; erroneous; absurd; variant of 謬 / 谬 (miù)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "variant of 謬 / 谬 (miù)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "謬 谬 [miu4] /(bound form) false; erroneous; absurd/mu (Greek letter Μ, μ)/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "謬",
+            "rawLine": "謬 谬 [miu4] /(bound form) false; erroneous; absurd/mu (Greek letter Μ, μ)/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "缪": {
+      "recordedRow": [
+        "缪",
+        "móu",
+        "wind around, bind; prepare",
+        "14 strokes · 糸 radical",
+        "Simplified"
+      ],
+      "recordedReadings": {
+        "móu": "used in 綢繆 / 绸缪 (chóu móu)",
+        "miào": "surname Miao",
+        "miù": "variant of 謬 / 谬 (miù)",
+        "mù": "old variant of 穆 (mù)"
+      },
+      "changes": {
+        "miù": {
+          "prefix": "false; erroneous; absurd",
+          "meaning": "false; erroneous; absurd; variant of 謬 / 谬 (miù)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "variant of 謬 / 谬 (miù)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "謬 谬 [miu4] /(bound form) false; erroneous; absurd/mu (Greek letter Μ, μ)/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "謬",
+            "rawLine": "謬 谬 [miu4] /(bound form) false; erroneous; absurd/mu (Greek letter Μ, μ)/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "莶": {
+      "recordedRow": [
+        "莶",
+        "xiān",
+        "vine",
+        "10 strokes · 艸 radical",
+        "Simplified"
+      ],
+      "recordedReadings": {
+        "xiān": "used in 豨薟 / 豨莶 (xī xiān); Taiwan pr. [lian4]",
+        "liǎn": "variant of 蘞 / 蔹 (liǎn); Taiwan pr. [lian4]",
+        "liàn": "(Taiwan reading) variant of 蘞 / 蔹 (liǎn); (Taiwan reading) used in 豨薟 / 豨莶 (xī xiān)"
+      },
+      "changes": {
+        "liǎn": {
+          "prefix": "creeping or trailing vine",
+          "meaning": "creeping or trailing vine; variant of 蘞 / 蔹 (liǎn); Taiwan pr. [lian4]",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "variant of 蘞 / 蔹 (liǎn); Taiwan pr. [lian4]"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "蘞 蔹 [lian3] /trailing plant/liana/creeper/wild vine (Gynostemma pentaphyllum or Vitis pentaphylla)/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "蘞",
+            "rawLine": "蘞 蔹 [lian3] /trailing plant/liana/creeper/wild vine (Gynostemma pentaphyllum or Vitis pentaphylla)/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "薟": {
+      "recordedRow": [
+        "薟",
+        "xiān",
+        "vine",
+        "16 strokes · 艸 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "liàn": "(Taiwan reading) variant of 蘞 / 蔹 (liǎn); (Taiwan reading) used in 豨薟 / 豨莶 (xī xiān)",
+        "xiān": "used in 豨薟 / 豨莶 (xī xiān); Taiwan pr. [lian4]",
+        "liǎn": "variant of 蘞 / 蔹 (liǎn); Taiwan pr. [lian4]"
+      },
+      "changes": {
+        "liǎn": {
+          "prefix": "creeping or trailing vine",
+          "meaning": "creeping or trailing vine; variant of 蘞 / 蔹 (liǎn); Taiwan pr. [lian4]",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "variant of 蘞 / 蔹 (liǎn); Taiwan pr. [lian4]"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "蘞 蔹 [lian3] /trailing plant/liana/creeper/wild vine (Gynostemma pentaphyllum or Vitis pentaphylla)/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "蘞",
+            "rawLine": "蘞 蔹 [lian3] /trailing plant/liana/creeper/wild vine (Gynostemma pentaphyllum or Vitis pentaphylla)/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "輾": {
+      "recordedRow": [
+        "輾",
+        "zhǎn",
+        "turn over, roll",
+        "17 strokes · 車 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "zhǎn": "used in 輾轉 / 辗转 (zhǎn zhuǎn)",
+        "niǎn": "variant of 碾 (niǎn)"
+      },
+      "changes": {
+        "niǎn": {
+          "prefix": "to grind; to crush",
+          "meaning": "to grind; to crush; variant of 碾 (niǎn)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "variant of 碾 (niǎn)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "碾 碾 [nian3] /stone roller/roller and millstone/to grind/to crush/to husk/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "碾",
+            "rawLine": "碾 碾 [nian3] /stone roller/roller and millstone/to grind/to crush/to husk/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "辗": {
+      "recordedRow": [
+        "辗",
+        "zhǎn",
+        "turn over, roll",
+        "14 strokes · 車 radical",
+        "Simplified"
+      ],
+      "recordedReadings": {
+        "zhǎn": "used in 輾轉 / 辗转 (zhǎn zhuǎn)",
+        "niǎn": "variant of 碾 (niǎn)"
+      },
+      "changes": {
+        "niǎn": {
+          "prefix": "to grind; to crush",
+          "meaning": "to grind; to crush; variant of 碾 (niǎn)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "variant of 碾 (niǎn)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "碾 碾 [nian3] /stone roller/roller and millstone/to grind/to crush/to husk/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "碾",
+            "rawLine": "碾 碾 [nian3] /stone roller/roller and millstone/to grind/to crush/to husk/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "龜": {
+      "recordedRow": [
+        "龜",
+        "guī",
+        "turtle or tortoise; cuckold; Kangxi radical 213",
+        "17 strokes · 龜 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "guī": "tortoise; turtle; (coll.) cuckold",
+        "jūn": "variant of 皸 / 皲 (jūn)",
+        "qiū": "used in 龜茲 / 龟兹 (Qiū cí)"
+      },
+      "changes": {
+        "jūn": {
+          "prefix": "to chap (of skin)",
+          "meaning": "to chap (of skin); variant of 皸 / 皲 (jūn)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "variant of 皸 / 皲 (jūn)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "皸 皲 [jun1] /to chap/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "皸",
+            "rawLine": "皸 皲 [jun1] /to chap/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "龟": {
+      "recordedRow": [
+        "龟",
+        "guī",
+        "turtle or tortoise; cuckold",
+        "7 strokes · 龜 radical",
+        "Simplified"
+      ],
+      "recordedReadings": {
+        "guī": "tortoise; turtle; (coll.) cuckold",
+        "jūn": "variant of 皸 / 皲 (jūn)",
+        "qiū": "used in 龜茲 / 龟兹 (Qiū cí)"
+      },
+      "changes": {
+        "jūn": {
+          "prefix": "to chap (of skin)",
+          "meaning": "to chap (of skin); variant of 皸 / 皲 (jūn)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "variant of 皸 / 皲 (jūn)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "皸 皲 [jun1] /to chap/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "皸",
+            "rawLine": "皸 皲 [jun1] /to chap/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "吅": {
+      "recordedRow": [
+        "吅",
+        "xuān",
+        "variant of 喧 (xuān)",
+        "6 strokes · 口 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "xuān": "variant of 喧 (xuān)",
+        "sòng": "variant of 訟 / 讼 (sòng)"
+      },
+      "changes": {
+        "xuān": {
+          "prefix": "clamor; noise",
+          "meaning": "clamor; noise; variant of 喧 (xuān)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "variant of 喧 (xuān)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "喧 喧 [xuan1] /clamor/noise/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "喧",
+            "rawLine": "喧 喧 [xuan1] /clamor/noise/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "唘": {
+      "recordedRow": [
+        "唘",
+        "qǐ",
+        "variant of 啟 / 启 (qǐ)",
+        "10 strokes · 口 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "qǐ": "variant of 啟 / 启 (qǐ)"
+      },
+      "changes": {
+        "qǐ": {
+          "prefix": "to open; to start; to enlighten",
+          "meaning": "to open; to start; to enlighten; variant of 啟 / 启 (qǐ)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "variant of 啟 / 启 (qǐ)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "啟 启 [qi3] /to open/to start/to initiate/to enlighten or awaken/to state/to inform/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "啟",
+            "rawLine": "啟 启 [qi3] /to open/to start/to initiate/to enlighten or awaken/to state/to inform/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "囙": {
+      "recordedRow": [
+        "囙",
+        "yīn",
+        "old variant of 因 (yīn)",
+        "5 strokes · 囗 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "yīn": "old variant of 因 (yīn)"
+      },
+      "changes": {
+        "yīn": {
+          "prefix": "cause; reason; because",
+          "meaning": "cause; reason; because; old variant of 因 (yīn)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "old variant of 因 (yīn)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "囙 因 [yin1] /old variant of 因[yin1]/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "因",
+            "rawLine": "囙 因 [yin1] /old variant of 因[yin1]/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "巜": {
+      "recordedRow": [
+        "巜",
+        "kuài",
+        "old variant of 澮 / 浍 (kuài)",
+        "2 strokes · 巛 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "kuài": "old variant of 澮 / 浍 (kuài)"
+      },
+      "changes": {
+        "kuài": {
+          "prefix": "drain; stream",
+          "meaning": "drain; stream; old variant of 澮 / 浍 (kuài)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "old variant of 澮 / 浍 (kuài)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "澮 浍 [kuai4] /drain/stream/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "澮",
+            "rawLine": "澮 浍 [kuai4] /drain/stream/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "撡": {
+      "recordedRow": [
+        "撡",
+        "cāo",
+        "old variant of 操 (cāo)",
+        "15 strokes · 手 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "cāo": "old variant of 操 (cāo)"
+      },
+      "changes": {
+        "cāo": {
+          "prefix": "to grasp; to hold; to operate",
+          "meaning": "to grasp; to hold; to operate; old variant of 操 (cāo)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "old variant of 操 (cāo)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "撡 操 [cao1] /old variant of 操[cao1]/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "操",
+            "rawLine": "撡 操 [cao1] /old variant of 操[cao1]/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "桒": {
+      "recordedRow": [
+        "桒",
+        "sāng",
+        "old variant of 桑 (sāng)",
+        "9 strokes · 木 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "sāng": "old variant of 桑 (sāng)"
+      },
+      "changes": {
+        "sāng": {
+          "prefix": "mulberry tree",
+          "meaning": "mulberry tree; old variant of 桑 (sāng)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "old variant of 桑 (sāng)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "桑 桑 [Sang1] /surname Sang/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "桑",
+            "rawLine": "桑 桑 [Sang1] /surname Sang/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "諙": {
+      "recordedRow": [
+        "諙",
+        "huà",
+        "old variant of 話 / 话 (huà)",
+        "15 strokes · 言 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "huà": "old variant of 話 / 话 (huà)"
+      },
+      "changes": {
+        "huà": {
+          "prefix": "speech; talk; conversation",
+          "meaning": "speech; talk; conversation; old variant of 話 / 话 (huà)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "old variant of 話 / 话 (huà)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "話 话 [hua4] /dialect/language/spoken words/speech/talk/words/conversation/what sb said/CL:種|种[zhong3],席[xi2],句[ju4],口[kou3],番[fan1]/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "話",
+            "rawLine": "話 话 [hua4] /dialect/language/spoken words/speech/talk/words/conversation/what sb said/CL:種|种[zhong3],席[xi2],句[ju4],口[kou3],番[fan1]/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "䛻": {
+      "recordedRow": [
+        "䛻",
+        "yòu",
+        "(same as 誘) to induce; to entice; to mislead; to lead on",
+        "16 strokes · 言 radical"
+      ],
+      "recordedReadings": {
+        "yòu": "(alternative) alternative form of 誘 /诱 (yòu)"
+      },
+      "changes": {
+        "yòu": {
+          "prefix": "to induce; to entice",
+          "meaning": "to induce; to entice; (alternative) alternative form of 誘 /诱 (yòu)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(alternative) alternative form of 誘 /诱 (yòu)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "誘 诱 [you4] /(literary) to induce; to entice/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "誘",
+            "rawLine": "誘 诱 [you4] /(literary) to induce; to entice/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "䥝": {
+      "recordedRow": [
+        "䥝",
+        "áo",
+        "(standard form of 鏖) desperate fighting; to fight hard, (a stove) for keeping warm; to stew something until it's tender",
+        "21 strokes · 金 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "áo": "(alternative) alternative form of 鏖 (áo)"
+      },
+      "changes": {
+        "áo": {
+          "prefix": "fierce fighting",
+          "meaning": "fierce fighting; (alternative) alternative form of 鏖 (áo)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(alternative) alternative form of 鏖 (áo)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "鏖 鏖 [ao2] /violent fighting/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "鏖",
+            "rawLine": "鏖 鏖 [ao2] /violent fighting/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "嚞": {
+      "recordedRow": [
+        "嚞",
+        "zhé",
+        "old variant of 哲 (zhé)",
+        "18 strokes · 口 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "zhé": "old variant of 哲 (zhé)"
+      },
+      "changes": {
+        "zhé": {
+          "prefix": "wise; a sage",
+          "meaning": "wise; a sage; old variant of 哲 (zhé)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "old variant of 哲 (zhé)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "哲 哲 [zhe2] /wise/a sage/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "哲",
+            "rawLine": "哲 哲 [zhe2] /wise/a sage/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "埫": {
+      "recordedRow": [
+        "埫",
+        "tǎng",
+        "flat land; (used in place names)",
+        "11 strokes · 土 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "tǎng": "flat land; (used in place names)",
+        "chǒng": "only used in 埫塎",
+        "shǎng": "variant of 垧 (shǎng); Taiwan pr. [chong3]"
+      },
+      "changes": {
+        "shǎng": {
+          "prefix": "shang, a traditional Chinese unit of land area",
+          "meaning": "shang, a traditional Chinese unit of land area; variant of 垧 (shǎng); Taiwan pr. [chong3]",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "variant of 垧 (shǎng); Taiwan pr. [chong3]"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "垧 垧 [shang3] /unit of land area (equivalent to 10 or 15 mǔ 畝|亩[mu3] in parts of northeast China, but only 3 or 5 mǔ in northwest China)/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "垧",
+            "rawLine": "垧 垧 [shang3] /unit of land area (equivalent to 10 or 15 mǔ 畝|亩[mu3] in parts of northeast China, but only 3 or 5 mǔ in northwest China)/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "孄": {
+      "recordedRow": [
+        "孄",
+        "lǎn",
+        "old variant of 懶 / 懒 (lǎn)",
+        "20 strokes · 女 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "lǎn": "old variant of 懶 / 懒 (lǎn)"
+      },
+      "changes": {
+        "lǎn": {
+          "prefix": "lazy",
+          "meaning": "lazy; old variant of 懶 / 懒 (lǎn)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "old variant of 懶 / 懒 (lǎn)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "懶 懒 [lan3] /lazy/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "懶",
+            "rawLine": "懶 懒 [lan3] /lazy/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "宩": {
+      "recordedRow": [
+        "宩",
+        "shǐ",
+        "old variant of 屎 (shǐ)",
+        "9 strokes · 宀 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "shǐ": "old variant of 屎 (shǐ)"
+      },
+      "changes": {
+        "shǐ": {
+          "prefix": "feces; excrement",
+          "meaning": "feces; excrement; old variant of 屎 (shǐ)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "old variant of 屎 (shǐ)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "屎 屎 [shi3] /feces; excrement; a stool/(bound form) secretion (of the ear, eye etc)/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "屎",
+            "rawLine": "屎 屎 [shi3] /feces; excrement; a stool/(bound form) secretion (of the ear, eye etc)/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "尛": {
+      "recordedRow": [
+        "尛",
+        "mó",
+        "ancient form of 麼",
+        "9 strokes · 小 radical"
+      ],
+      "recordedReadings": {
+        "mó": "ancient form of 麼"
+      },
+      "changes": {
+        "mó": {
+          "prefix": "tiny; insignificant",
+          "meaning": "tiny; insignificant; ancient form of 麼",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "ancient form of 麼"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "麼 麽 [mo2] /tiny/insignificant/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "麼",
+            "rawLine": "麼 麽 [mo2] /tiny/insignificant/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "揅": {
+      "recordedRow": [
+        "揅",
+        "yán",
+        "grind, rub; study, research; (Cant.) to play a stringed instrument",
+        "13 strokes · 手 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "yán": "(literary) variant of 研 (yán)"
+      },
+      "changes": {
+        "yán": {
+          "prefix": "to grind; to study; to research",
+          "meaning": "to grind; to study; to research; (literary) variant of 研 (yán)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(literary) variant of 研 (yán)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "研 研 [yan2] /to grind/study/research/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "研",
+            "rawLine": "研 研 [yan2] /to grind/study/research/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "昦": {
+      "recordedRow": [
+        "昦",
+        "hào",
+        "variant of 昊 (hào); (alternative) alternative form of 昊 (hào)",
+        "9 strokes · 日 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "hào": "variant of 昊 (hào); (alternative) alternative form of 昊 (hào)"
+      },
+      "changes": {
+        "hào": {
+          "prefix": "the vast sky; vast and limitless",
+          "meaning": "the vast sky; vast and limitless; variant of 昊 (hào); (alternative) alternative form of 昊 (hào)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "variant of 昊 (hào); (alternative) alternative form of 昊 (hào)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "昊 昊 [Hao4] /surname Hao/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "昊",
+            "rawLine": "昊 昊 [Hao4] /surname Hao/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "曐": {
+      "recordedRow": [
+        "曐",
+        "xīng",
+        "old variant of 星 (xīng)",
+        "17 strokes · 日 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "xīng": "old variant of 星 (xīng)"
+      },
+      "changes": {
+        "xīng": {
+          "prefix": "star",
+          "meaning": "star; old variant of 星 (xīng)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "old variant of 星 (xīng)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "星 星 [xing1] /star/heavenly body/satellite/small amount/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "星",
+            "rawLine": "星 星 [xing1] /star/heavenly body/satellite/small amount/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "椉": {
+      "recordedRow": [
+        "椉",
+        "chéng",
+        "old variant of 乘 (chéng)",
+        "12 strokes · 木 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "chéng": "old variant of 乘 (chéng)"
+      },
+      "changes": {
+        "chéng": {
+          "prefix": "to ride; to mount",
+          "meaning": "to ride; to mount; old variant of 乘 (chéng)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "old variant of 乘 (chéng)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "乘 乘 [Cheng2] /surname Cheng/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "乘",
+            "rawLine": "乘 乘 [Cheng2] /surname Cheng/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "歮": {
+      "recordedRow": [
+        "歮",
+        "sè",
+        "old variant of 澀 / 涩 (sè)",
+        "12 strokes · 止 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "sè": "old variant of 澀 / 涩 (sè)"
+      },
+      "changes": {
+        "sè": {
+          "prefix": "astringent; rough",
+          "meaning": "astringent; rough; old variant of 澀 / 涩 (sè)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "old variant of 澀 / 涩 (sè)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "澀 涩 [se4] /astringent/tart/acerbity/unsmooth/rough (surface)/hard to understand/obscure/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "澀",
+            "rawLine": "澀 涩 [se4] /astringent/tart/acerbity/unsmooth/rough (surface)/hard to understand/obscure/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "炗": {
+      "recordedRow": [
+        "炗",
+        "guāng",
+        "old variant of 光 (guāng)",
+        "8 strokes · 火 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "guāng": "old variant of 光 (guāng)"
+      },
+      "changes": {
+        "guāng": {
+          "prefix": "light; bright",
+          "meaning": "light; bright; old variant of 光 (guāng)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "old variant of 光 (guāng)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "光 光 [guang1] /light; ray (CL:道[dao4])/bright; shiny/only; merely/used up; finished/to leave (a part of the body) uncovered/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "光",
+            "rawLine": "光 光 [guang1] /light; ray (CL:道[dao4])/bright; shiny/only; merely/used up; finished/to leave (a part of the body) uncovered/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "燇": {
+      "recordedRow": [
+        "燇",
+        "jùn",
+        "old variant of 焌 (jùn)",
+        "16 strokes · 火 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "jùn": "old variant of 焌 (jùn)"
+      },
+      "changes": {
+        "jùn": {
+          "prefix": "to ignite; to set fire to",
+          "meaning": "to ignite; to set fire to; old variant of 焌 (jùn)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "old variant of 焌 (jùn)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "焌 焌 [jun4] /to set fire to/to ignite/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "焌",
+            "rawLine": "焌 焌 [jun4] /to set fire to/to ignite/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "瑬": {
+      "recordedRow": [
+        "瑬",
+        "liú",
+        "(alternative, literary) alternative form of 旒 (liú)",
+        "15 strokes · 玉 radical"
+      ],
+      "recordedReadings": {
+        "liú": "(alternative, literary) alternative form of 旒 (liú)"
+      },
+      "changes": {
+        "liú": {
+          "prefix": "tassel",
+          "meaning": "tassel; (alternative, literary) alternative form of 旒 (liú)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(alternative, literary) alternative form of 旒 (liú)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "旒 旒 [liu2] /tassel/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "旒",
+            "rawLine": "旒 旒 [liu2] /tassel/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "璝": {
+      "recordedRow": [
+        "璝",
+        "guī",
+        "variant of 瑰 (guī)",
+        "16 strokes · 玉 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "guī": "variant of 瑰 (guī)"
+      },
+      "changes": {
+        "guī": {
+          "prefix": "semiprecious stone; extraordinary",
+          "meaning": "semiprecious stone; extraordinary; variant of 瑰 (guī)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "variant of 瑰 (guī)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "瑰 瑰 [gui1] /(semiprecious stone)/extraordinary/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "瑰",
+            "rawLine": "瑰 瑰 [gui1] /(semiprecious stone)/extraordinary/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "畮": {
+      "recordedRow": [
+        "畮",
+        "mǔ",
+        "old variant of 畝 / 亩 (mǔ)",
+        "12 strokes · 田 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "mǔ": "old variant of 畝 / 亩 (mǔ)"
+      },
+      "changes": {
+        "mǔ": {
+          "prefix": "mu, a Chinese unit of land area (about 667 square meters)",
+          "meaning": "mu, a Chinese unit of land area (about 667 square meters); old variant of 畝 / 亩 (mǔ)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "old variant of 畝 / 亩 (mǔ)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "畝 亩 [mu3] /mu, Chinese unit of area equal to 1/15 hectare (about 667 square meters)/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "畝",
+            "rawLine": "畝 亩 [mu3] /mu, Chinese unit of area equal to 1/15 hectare (about 667 square meters)/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "皢": {
+      "recordedRow": [
+        "皢",
+        "xiǎo",
+        "(alternative) alternative form of 曉 /晓 (xiǎo)",
+        "17 strokes · 白 radical"
+      ],
+      "recordedReadings": {
+        "xiǎo": "(alternative) alternative form of 曉 /晓 (xiǎo)"
+      },
+      "changes": {
+        "xiǎo": {
+          "prefix": "dawn; daybreak; to know",
+          "meaning": "dawn; daybreak; to know; (alternative) alternative form of 曉 /晓 (xiǎo)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(alternative) alternative form of 曉 /晓 (xiǎo)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "曉 晓 [xiao3] /dawn/daybreak/to know/to let sb know/to make explicit/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "曉",
+            "rawLine": "曉 晓 [xiao3] /dawn/daybreak/to know/to let sb know/to make explicit/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "稧": {
+      "recordedRow": [
+        "稧",
+        "xì",
+        "(alternative) alternative form of 禊 (xì)",
+        "14 strokes · 禾 radical"
+      ],
+      "recordedReadings": {
+        "xì": "(alternative) alternative form of 禊 (xì)"
+      },
+      "changes": {
+        "xì": {
+          "prefix": "a semiannual purification ceremony",
+          "meaning": "a semiannual purification ceremony; (alternative) alternative form of 禊 (xì)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(alternative) alternative form of 禊 (xì)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "禊 禊 [xi4] /semiannual ceremony of purification/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "禊",
+            "rawLine": "禊 禊 [xi4] /semiannual ceremony of purification/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "薻": {
+      "recordedRow": [
+        "薻",
+        "zǎo",
+        "old variant of 藻 (zǎo)",
+        "17 strokes · 艸 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "zǎo": "old variant of 藻 (zǎo)"
+      },
+      "changes": {
+        "zǎo": {
+          "prefix": "aquatic plants",
+          "meaning": "aquatic plants; old variant of 藻 (zǎo)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "old variant of 藻 (zǎo)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "藻 藻 [zao3] /aquatic grasses/elegant/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "藻",
+            "rawLine": "藻 藻 [zao3] /aquatic grasses/elegant/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "衟": {
+      "recordedRow": [
+        "衟",
+        "dào",
+        "old variant of 道 (dào)",
+        "16 strokes · 行 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "dào": "old variant of 道 (dào)"
+      },
+      "changes": {
+        "dào": {
+          "prefix": "road; path; way",
+          "meaning": "road; path; way; old variant of 道 (dào)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "old variant of 道 (dào)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "道 道 [dao4] /road; path (CL:條|条[tiao2],股[gu3])/(bound form) way; reason; principle/(bound form) a skill; an art; a specialization/(Daoism) the Way; the Dao/to say (introducing a direct quotation, as in a novel)/(bound form) to express; to extend (polite words)/classifier for long thin things (rivers, cracks, shadows etc), barriers (walls, doors etc), questions (in an exam etc), commands, courses in a meal, steps in a process/(old) circuit (administrative division)/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "道",
+            "rawLine": "道 道 [dao4] /road; path (CL:條|条[tiao2],股[gu3])/(bound form) way; reason; principle/(bound form) a skill; an art; a specialization/(Daoism) the Way; the Dao/to say (introducing a direct quotation, as in a novel)/(bound form) to express; to extend (polite words)/classifier for long thin things (rivers, cracks, shadows etc), barriers (walls, doors etc), questions (in an exam etc), commands, courses in a meal, steps in a process/(old) circuit (administrative division)/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "譡": {
+      "recordedRow": [
+        "譡",
+        "dǎng",
+        "old variant of 讜 / 谠 (dǎng)",
+        "20 strokes · 言 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "dǎng": "old variant of 讜 / 谠 (dǎng)"
+      },
+      "changes": {
+        "dǎng": {
+          "prefix": "honest; straightforward",
+          "meaning": "honest; straightforward; old variant of 讜 / 谠 (dǎng)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "old variant of 讜 / 谠 (dǎng)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "讜 谠 [dang3] /honest/straightforward/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "讜",
+            "rawLine": "讜 谠 [dang3] /honest/straightforward/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "譱": {
+      "recordedRow": [
+        "譱",
+        "shàn",
+        "old variant of 善 (shàn)",
+        "20 strokes · 言 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "shàn": "old variant of 善 (shàn)"
+      },
+      "changes": {
+        "shàn": {
+          "prefix": "good; benevolent",
+          "meaning": "good; benevolent; old variant of 善 (shàn)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "old variant of 善 (shàn)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "善 善 [shan4] /good (virtuous)/benevolent/well-disposed/good at sth/to improve or perfect/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "善",
+            "rawLine": "善 善 [shan4] /good (virtuous)/benevolent/well-disposed/good at sth/to improve or perfect/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "賸": {
+      "recordedRow": [
+        "賸",
+        "shèng",
+        "leftovers, residue, remains",
+        "17 strokes · 貝 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "shèng": "variant of 剩 (shèng); (alternative) alternative form of 剩 (shèng)"
+      },
+      "changes": {
+        "shèng": {
+          "prefix": "to remain; to be left over",
+          "meaning": "to remain; to be left over; variant of 剩 (shèng); (alternative) alternative form of 剩 (shèng)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "variant of 剩 (shèng); (alternative) alternative form of 剩 (shèng)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "剩 剩 [sheng4] /to remain/to be left/to have as remainder/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "剩",
+            "rawLine": "剩 剩 [sheng4] /to remain/to be left/to have as remainder/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "跀": {
+      "recordedRow": [
+        "跀",
+        "yuè",
+        "to cut off the feet, to stretch up",
+        "11 strokes · 足 radical"
+      ],
+      "recordedReadings": {
+        "yuè": "(alternative) alternative form of 刖 (yuè)"
+      },
+      "changes": {
+        "yuè": {
+          "prefix": "to amputate the feet (an ancient punishment)",
+          "meaning": "to amputate the feet (an ancient punishment); (alternative) alternative form of 刖 (yuè)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(alternative) alternative form of 刖 (yuè)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "刖 刖 [yue4] /to amputate one or both feet (punishment in imperial China) (one of the five mutilating punishments 五刑[wu3 xing2])/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "刖",
+            "rawLine": "刖 刖 [yue4] /to amputate one or both feet (punishment in imperial China) (one of the five mutilating punishments 五刑[wu3 xing2])/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "鈅": {
+      "recordedRow": [
+        "鈅",
+        "yuè",
+        "(alternative) alternative form of 鉞 /钺 (yuè)",
+        "12 strokes · 金 radical"
+      ],
+      "recordedReadings": {
+        "yuè": "(alternative) alternative form of 鉞 /钺 (yuè)"
+      },
+      "changes": {
+        "yuè": {
+          "prefix": "battle-ax",
+          "meaning": "battle-ax; (alternative) alternative form of 鉞 /钺 (yuè)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(alternative) alternative form of 鉞 /钺 (yuè)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "鉞 钺 [yue4] /battle-ax/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "鉞",
+            "rawLine": "鉞 钺 [yue4] /battle-ax/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "鏠": {
+      "recordedRow": [
+        "鏠",
+        "fēng",
+        "old variant of 鋒 / 锋 (fēng)",
+        "18 strokes · 金 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "fēng": "old variant of 鋒 / 锋 (fēng)"
+      },
+      "changes": {
+        "fēng": {
+          "prefix": "spear point; cutting edge",
+          "meaning": "spear point; cutting edge; old variant of 鋒 / 锋 (fēng)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "old variant of 鋒 / 锋 (fēng)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "鋒 锋 [feng1] /point of a spear/edge of a tool/vanguard/forward (in sports team)/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "鋒",
+            "rawLine": "鋒 锋 [feng1] /point of a spear/edge of a tool/vanguard/forward (in sports team)/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "餴": {
+      "recordedRow": [
+        "餴",
+        "fēn",
+        "(alternative) alternative form of 饙 /𱄀 (fēn)",
+        "16 strokes · 食 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "fēn": "(alternative) alternative form of 饙 /𱄀 (fēn)"
+      },
+      "changes": {
+        "fēn": {
+          "prefix": "to steam rice",
+          "meaning": "to steam rice; (alternative) alternative form of 饙 /𱄀 (fēn)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(alternative) alternative form of 饙 /𱄀 (fēn)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "饙 饙 [fen1] /to steam rice/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "饙",
+            "rawLine": "饙 饙 [fen1] /to steam rice/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "饄": {
+      "recordedRow": [
+        "饄",
+        "táng",
+        "old variant of 糖 (táng)",
+        "19 strokes · 食 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "táng": "old variant of 糖 (táng)"
+      },
+      "changes": {
+        "táng": {
+          "prefix": "sugar; sweets; candy",
+          "meaning": "sugar; sweets; candy; old variant of 糖 (táng)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "old variant of 糖 (táng)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "糖 糖 [tang2] /sugar/sweets/candy/CL:顆|颗[ke1],塊|块[kuai4]/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "糖",
+            "rawLine": "糖 糖 [tang2] /sugar/sweets/candy/CL:顆|颗[ke1],塊|块[kuai4]/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "鵄": {
+      "recordedRow": [
+        "鵄",
+        "chī",
+        "(variant of 鴟) kite, horned owl; wine cups",
+        "17 strokes · 鳥 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "chī": "(alternative) alternative form of 鴟 /鸱 (chī)"
+      },
+      "changes": {
+        "chī": {
+          "prefix": "scops owl",
+          "meaning": "scops owl; (alternative) alternative form of 鴟 /鸱 (chī)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(alternative) alternative form of 鴟 /鸱 (chī)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "鴟 鸱 [chi1] /scops owl/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "鴟",
+            "rawLine": "鴟 鸱 [chi1] /scops owl/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "鶾": {
+      "recordedRow": [
+        "鶾",
+        "hàn",
+        "(alternative) alternative form of 翰 (hàn)",
+        "21 strokes · 鳥 radical"
+      ],
+      "recordedReadings": {
+        "hàn": "(alternative) alternative form of 翰 (hàn)"
+      },
+      "changes": {
+        "hàn": {
+          "prefix": "writing brush; writing",
+          "meaning": "writing brush; writing; (alternative) alternative form of 翰 (hàn)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(alternative) alternative form of 翰 (hàn)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "翰 翰 [Han4] /surname Han/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "翰",
+            "rawLine": "翰 翰 [Han4] /surname Han/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "𡈊": {
+      "recordedRow": [
+        "𡈊",
+        "zhí",
+        "(alternative) alternative form of 縶 /絷 (zhí)",
+        "13 strokes · 囗 radical"
+      ],
+      "recordedReadings": {
+        "zhí": "(alternative) alternative form of 縶 /絷 (zhí)"
+      },
+      "changes": {
+        "zhí": {
+          "prefix": "to tie up; to connect",
+          "meaning": "to tie up; to connect; (alternative) alternative form of 縶 /絷 (zhí)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(alternative) alternative form of 縶 /絷 (zhí)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "縶 絷 [zhi2] /to connect/to tie up/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "縶",
+            "rawLine": "縶 絷 [zhi2] /to connect/to tie up/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "𣄸": {
+      "recordedRow": [
+        "𣄸",
+        "huò",
+        "(alternative) alternative form of 禍 /祸 (huò)",
+        "13 strokes · 无 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "huò": "(alternative) alternative form of 禍 /祸 (huò)"
+      },
+      "changes": {
+        "huò": {
+          "prefix": "disaster; misfortune",
+          "meaning": "disaster; misfortune; (alternative) alternative form of 禍 /祸 (huò)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(alternative) alternative form of 禍 /祸 (huò)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "禍 祸 [huo4] /disaster/misfortune/calamity/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "禍",
+            "rawLine": "禍 祸 [huo4] /disaster/misfortune/calamity/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "敓": {
+      "recordedRow": [
+        "敓",
+        "duó",
+        "old variant of 奪 / 夺 (duó)",
+        "11 strokes · 攴 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "duó": "old variant of 奪 / 夺 (duó)"
+      },
+      "changes": {
+        "duó": {
+          "prefix": "to seize; to take away forcibly",
+          "meaning": "to seize; to take away forcibly; old variant of 奪 / 夺 (duó)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "old variant of 奪 / 夺 (duó)"
+            },
+            {
+              "sourceId": "cedict",
+              "excerpt": "奪 夺 [duo2] /to seize/to take away forcibly/to wrest control of/to compete or strive for/to force one's way through/to leave out/to lose/"
+            }
+          ],
+          "linkedVariant": {
+            "target": "奪",
+            "rawLine": "奪 夺 [duo2] /to seize/to take away forcibly/to wrest control of/to compete or strive for/to force one's way through/to leave out/to lose/"
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "鷞": {
+      "recordedRow": [
+        "鷞",
+        "shuāng",
+        "turquoise kingfisher",
+        "22 strokes · 鳥 radical",
+        "Traditional"
+      ],
+      "recordedReadings": {
+        "shuāng": "variant of 鸘 / 鹴 (shuāng); only used in 鷫鷞／鹔𮭪 (sùshuāng)",
+        "shuǎng": "only used in 鷞鳩"
+      },
+      "changes": {
+        "shuāng": {
+          "prefix": "a wild goose-like bird; a legendary bird of the west (in 鷫鷞)",
+          "meaning": "a wild goose-like bird; a legendary bird of the west (in 鷫鷞); variant of 鸘 / 鹴 (shuāng); only used in 鷫鷞／鹔𮭪 (sùshuāng)",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "variant of 鸘 / 鹴 (shuāng); only used in 鷫鷞／鹔𮭪 (sùshuāng)"
+            },
+            {
+              "sourceId": "kaikki-followup-9deb-9dde",
+              "excerpt": "a kind of wild goose-like bird"
+            },
+            {
+              "sourceId": "kaikki-followup-9deb-9dde",
+              "excerpt": "a kind of legendary bird from the west"
+            }
+          ],
+          "wiktionary": {
+            "sourceId": "kaikki-followup-9deb-9dde",
+            "entryIndex": 0,
+            "term": "鷫鷞",
+            "occurrenceIndex": 1,
+            "pinyin": "sùshuāng",
+            "syllables": [
+              "sù",
+              "shuāng"
+            ]
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "謦": {
+      "recordedRow": [
+        "謦",
+        "qìng",
+        "to speak softly",
+        "18 strokes · 言 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "qìng": "(Guoyu reading) used in 謦欬",
+        "qǐng": "used in 謦欬 (qǐngkài), to cough lightly; also conversation or laughter",
+        "qì": "cough slightly"
+      },
+      "changes": {
+        "qìng": {
+          "prefix": "to cough; to chat pleasantly (in 謦欬, Guoyu reading)",
+          "meaning": "to cough; to chat pleasantly (in 謦欬, Guoyu reading); (Guoyu reading) used in 謦欬",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(Guoyu reading) used in 謦欬"
+            },
+            {
+              "sourceId": "kaikki-followup-8b26-6b2c",
+              "excerpt": "to cough"
+            },
+            {
+              "sourceId": "kaikki-followup-8b26-6b2c",
+              "excerpt": "to talk casually; to have a pleasant chat"
+            }
+          ],
+          "wiktionary": {
+            "sourceId": "kaikki-followup-8b26-6b2c",
+            "entryIndex": 0,
+            "term": "謦欬",
+            "occurrenceIndex": 0,
+            "pinyin": "qìngkài",
+            "syllables": [
+              "qìng",
+              "kài"
+            ]
+          }
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "𧊭": {
+      "recordedRow": [
+        "𧊭",
+        "yīn",
+        "(Classical) only used in 𧊭䗸",
+        "12 strokes · 虫 radical"
+      ],
+      "recordedReadings": {
+        "yīn": "(Classical) only used in 𧊭䗸"
+      },
+      "changes": {
+        "yīn": {
+          "prefix": "a kind of wasp (in 𧊭䗸)",
+          "meaning": "a kind of wasp (in 𧊭䗸); (Classical) only used in 𧊭䗸",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(Classical) only used in 𧊭䗸"
+            },
+            {
+              "sourceId": "zdic-followup-272ad",
+              "excerpt": "〔～䗸〕蜾蠃，一种寄生蜂。"
+            }
+          ]
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    },
+    "蚵": {
+      "recordedRow": [
+        "蚵",
+        "hé",
+        "oyster",
+        "11 strokes · 虫 radical",
+        "Common"
+      ],
+      "recordedReadings": {
+        "hé": "(older catalogue reading) used in 蚵蠪, a lizard name",
+        "kē": "used in 屎蚵蜋, dung beetle",
+        "é": "(Tw) oyster (from Taiwanese, Tai-lo pr. [ô])"
+      },
+      "changes": {
+        "hé": {
+          "prefix": "lizard (in 蚵蠪, older catalogue reading)",
+          "meaning": "lizard (in 蚵蠪, older catalogue reading); (older catalogue reading) used in 蚵蠪, a lizard name",
+          "evidence": [
+            {
+              "sourceId": "original-meaning",
+              "excerpt": "(older catalogue reading) used in 蚵蠪, a lizard name"
+            },
+            {
+              "sourceId": "zdic-followup-86b5",
+              "excerpt": "蚵蠪，蜥蜴也。"
+            }
+          ]
+        }
+      },
+      "note": "Practical English reviewed from explicit dictionary/compound evidence. Retain the original reference, regional qualifier and complete reading map. This authored lead does not create an alias, a new pronunciation, or general inheritance of another form’s senses."
+    }
+  }
+}

@@ -1,0 +1,5458 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-28",
+  "scope": "All browsable Characters and all validated per-reading meanings through the actual shared adapters. Combined unpartitioned readings remain combined. Excluded component-only rows are counted separately.",
+  "fingerprintMode": "Repository-owned UTF-8 text with CRLF converted to LF only. No Unicode, whitespace or order normalization. Downloaded/pinned evidence retains its exact SHA-256 bindings in the source manifests.",
+  "screeningLimit": "Usage/reference leads are review candidates, not an asserted count of missing translations. Some already explain a meaning, a proper name or grammatical function. Uncertainty can qualify a useful definition. No meaning is inferred from appearance, IDS, etymology or a different reading.",
+  "inputs": {
+    "public/data/catalog.json": "b7032203cffe7db26c4656b0be595058979f2572a14c452e7d60e6c166fccf85",
+    "public/data/characters.json": "f095c7caba168b23ecfb5f109bc58c553ca7215be85b0d22d0a1be16bc170e31",
+    "public/data/components.json": "6c90c52f84f7bf76965e467a6a5ee3783a007b62b0dcb120a31af4f372366b4a",
+    "public/data/radicals.json": "9c4dde1e3561d968b051c5500b95ccf824a6c1774ba6a19d555c38d5fc43987a",
+    "public/data/strokes.json": "8adff494f921822f232b6215b7f8404f6a9e0aa33f888da7ae80492036a7533f",
+    "public/data/character-meaning-normalizations.json": "2f90add378a2e6ebcf0624c489f5bf5ee676e00390b88fdb695a8c99c063f5d7",
+    "public/data/character-variants-v1.4.0.json": "77d1544e819d758449cae1dd7303c8fc02138de0a7ea34230b67d6f1cf8ecfd4",
+    "public/data/radical-identities.json": "02e539cd6ec6ced6cada48ece34893066e0b5e4c368ca9099ad3bfe20cecfaf7",
+    "public/data/radical-strokes.json": "d2a46841506d819c9e3c96bdfab2af04fa7b421507a031e6e6f09fc84fd9ed8a",
+    "importer/data/character-meanings/practical-glosses/review.json": "cf7ea6ce1bee3129da1c47f7fcc5cb8b90f3a3ca3cf649d5d05737ac2132468e",
+    "importer/data/character-meanings/practical-glosses/followup-review.json": "00314e5db4ab35599412ea6fa66121d5ac420d2aa79a4b35fb7c6bf9a5ded0b8",
+    "importer/data/character-meanings/practical-glosses/manifest.json": "5a9bba5a9da1b689d1dcdc411fe663cbcdb5c17e37cd3de0dd3b2875b0b4199e",
+    "importer/data/character-meanings/practical-glosses/followup-manifest.json": "fb98eb3eb5b3f78c608e5d1aae0819ad73e17c304680f170d65e0abc23d73b25",
+    "scripts/practical_character_glosses.py": "8f7c39a35389c09bc910b293e71c947740b3a2797233acbe5e924c56fde60fdd",
+    "scripts/import-missing-character-definitions.py": "ca434c825eb3316d169abce3a6b00e102f9b6f31863d03f0e2160f606b65b653",
+    "src/lib/catalog-store.ts": "73948925c49e1f7dabbf6e1590e66c0b164b940eb7a3151690b218bf62c6faa0",
+    "src/lib/glyph-presentation.ts": "bee9aef4f241d481c0e63fc807c32cd732e42bfb9a700e302e0abb6904c3c3dc",
+    "src/lib/vocabulary-meaning.ts": "15117e91767bd51798413b3f559c6c3e4c11fb9af285360ab5d2a09062c82edc",
+    "src/lib/character-library.ts": "df739eab33c9d961ce507df4ef44ee5a3ff2d5f0ac918878cf56f2e41b5a2225",
+    "scripts/audit-character-translation-coverage.mjs": "07581a13c4327c325d4dde51df8d2b306b3bfc075e65d689bb12e0debee6952a"
+  },
+  "summary": {
+    "storedCharacters": 12500,
+    "browsableCharacters": 12461,
+    "excludedComponentRows": 39,
+    "readingRows": 14469,
+    "missingCardEnglish": 0,
+    "missingReadingEnglish": 0,
+    "unattestedReadingMeanings": 17,
+    "uncertainWithSomeRecordedContext": 11,
+    "namesOrTransliterationRoles": 88,
+    "remainingUsageLeadsForReview": 30,
+    "remainingReferenceLeadsForReview": 93,
+    "addedInFollowup": 112,
+    "followupCharacters": 112,
+    "totalPracticalReadingLeads": 638,
+    "totalCharactersWithPracticalLeads": 564
+  },
+  "completed": [
+    {
+      "glyph": "大",
+      "reading": "dài",
+      "before": "see 大夫 (dài fu)",
+      "after": "doctor; physician (in 大夫); see 大夫 (dài fu)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "嵌",
+      "reading": "kǎn",
+      "before": "see 赤嵌樓 / 赤嵌楼 (Chì kǎn lóu)",
+      "after": "Chihkan Tower in Tainan, Taiwan (in 赤嵌樓); see 赤嵌樓 / 赤嵌楼 (Chì kǎn lóu)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "崁",
+      "reading": "kǎn",
+      "before": "see 赤崁樓 / 赤崁楼 (Chì kǎn lóu)",
+      "after": "Chihkan Tower in Tainan, Taiwan (in 赤崁樓); see 赤崁樓 / 赤崁楼 (Chì kǎn lóu)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "挝",
+      "reading": "wō",
+      "before": "used 老撾 / 老挝 (Lǎo wō)",
+      "after": "Laos (in 老挝); used 老撾 / 老挝 (Lǎo wō)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "撾",
+      "reading": "wō",
+      "before": "used 老撾 / 老挝 (Lǎo wō)",
+      "after": "Laos (in 老撾); used 老撾 / 老挝 (Lǎo wō)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "挲",
+      "reading": "suō",
+      "before": "variant of 挲 (suō); used in 摩挲 (mó suō)",
+      "after": "to stroke; to caress (in 摩挲); variant of 挲 (suō); used in 摩挲 (mó suō)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "汗",
+      "reading": "hán",
+      "before": "see 可汗 (kè hán), 汗國 / 汗国 (hán guó)",
+      "after": "khan (a ruler’s title) (in 可汗); see 可汗 (kè hán), 汗國 / 汗国 (hán guó)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "爌",
+      "reading": "kòng",
+      "before": "see 爌肉 (kòng ròu)",
+      "after": "slow-braised pork belly (in 爌肉); see 爌肉 (kòng ròu)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "秘",
+      "reading": "bì",
+      "before": "see 秘魯 / 秘鲁 (Bì lǔ)",
+      "after": "Peru (in 秘魯); see 秘魯 / 秘鲁 (Bì lǔ)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "絛",
+      "reading": "dí",
+      "before": "see 絛綸 / 绦纶 (dí lún)",
+      "after": "polyester (in 絛綸); see 絛綸 / 绦纶 (dí lún)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "绦",
+      "reading": "dí",
+      "before": "see 絛綸 / 绦纶 (dí lún)",
+      "after": "polyester (in 绦纶); see 絛綸 / 绦纶 (dí lún)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "脈",
+      "reading": "mò",
+      "before": "see 脈脈 / 脉脉 (mò mò)",
+      "after": "affectionate; loving (in 脈脈); see 脈脈 / 脉脉 (mò mò)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "脉",
+      "reading": "mò",
+      "before": "see 脈脈 / 脉脉 (mò mò)",
+      "after": "affectionate; loving (in 脉脉); see 脈脈 / 脉脉 (mò mò)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "般",
+      "reading": "pán",
+      "before": "see 般樂 / 般乐 (pán lè)",
+      "after": "to play; to amuse oneself (in 般樂); see 般樂 / 般乐 (pán lè)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "芥",
+      "reading": "gài",
+      "before": "see 芥藍 / 芥蓝 (gài lán)",
+      "after": "Chinese broccoli; Chinese kale (in 芥藍); see 芥藍 / 芥蓝 (gài lán)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "芾",
+      "reading": "fèi",
+      "before": "see 蔽芾 (bì fèi)",
+      "after": "lush; luxuriant (in 蔽芾); see 蔽芾 (bì fèi)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "荠",
+      "reading": "jì",
+      "before": "see 薺菜 / 荠菜 (jì cài)",
+      "after": "shepherd’s purse (Capsella bursa-pastoris) (in 荠菜); see 薺菜 / 荠菜 (jì cài)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "薺",
+      "reading": "jì",
+      "before": "see 薺菜 / 荠菜 (jì cài)",
+      "after": "shepherd’s purse (Capsella bursa-pastoris) (in 薺菜); see 薺菜 / 荠菜 (jì cài)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "蕉",
+      "reading": "qiáo",
+      "before": "see 蕉萃 (qiáo cuì)",
+      "after": "wan; haggard; emaciated (in 蕉萃); see 蕉萃 (qiáo cuì)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "薄",
+      "reading": "bò",
+      "before": "see 薄荷 (bò he)",
+      "after": "mint (the plant) (in 薄荷); see 薄荷 (bò he)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "蛄",
+      "reading": "gū",
+      "before": "see 螻蛄 / 蝼蛄 (lóu gū)",
+      "after": "mole cricket (in 螻蛄); see 螻蛄 / 蝼蛄 (lóu gū)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "蛵",
+      "reading": "xíng",
+      "before": "see 虰蛵 (dīng xíng)",
+      "after": "dragonfly (in 虰蛵); see 虰蛵 (dīng xíng)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "跂",
+      "reading": "zhī",
+      "before": "see 踶跂 (dì zhī)",
+      "after": "overconfident and conceited mannerisms (in 踶跂); see 踶跂 (dì zhī)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "踏",
+      "reading": "tā",
+      "before": "see 踏實 / 踏实 (tā shi)",
+      "after": "steady; steadfast; free from anxiety (in 踏實); see 踏實 / 踏实 (tā shi)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "蹶",
+      "reading": "juě",
+      "before": "see 尥蹶子 (liào juě zi)",
+      "after": "to kick backward (of a horse or mule) (in 尥蹶子); see 尥蹶子 (liào juě zi)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "轉",
+      "reading": "zhuǎi",
+      "before": "see 轉文 / 转文 (zhuǎi wén)",
+      "after": "to show off literary allusions in speech or writing (in 轉文); see 轉文 / 转文 (zhuǎi wén)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "转",
+      "reading": "zhuǎi",
+      "before": "see 轉文 / 转文 (zhuǎi wén)",
+      "after": "to show off literary allusions in speech or writing (in 转文); see 轉文 / 转文 (zhuǎi wén)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "钌",
+      "reading": "liào",
+      "before": "see 釕銱兒 / 钌铞儿[liao4 diao4 r5]; Taiwan pr. [liao3]",
+      "after": "hasp (in 钌铞儿); see 釕銱兒 / 钌铞儿[liao4 diao4 r5]; Taiwan pr. [liao3]",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "南",
+      "reading": "ná",
+      "before": "(Taiwan reading) used in 南無 / 南无 (nā mó)",
+      "after": "Buddhist salutation or expression of faith (in 南無, Taiwan reading); (Taiwan reading) used in 南無 / 南无 (nā mó)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "呱",
+      "reading": "wā",
+      "before": "(Taiwan reading) used in 呱呱 (gū gū)",
+      "after": "the crying of a baby (in 呱呱, Taiwan reading); (Taiwan reading) used in 呱呱 (gū gū)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "哳",
+      "reading": "zhá",
+      "before": "(Taiwan reading) used in 嘲哳 (zhāo zhā) and 啁哳 (zhāo zhā)",
+      "after": "clamorous noise (in 嘲哳, Taiwan reading); (Taiwan reading) used in 嘲哳 (zhāo zhā) and 啁哳 (zhāo zhā)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "圾",
+      "reading": "sè",
+      "before": "(Taiwan reading) used in 垃圾 (lā jī)",
+      "after": "garbage; trash (in 垃圾, Taiwan reading); (Taiwan reading) used in 垃圾 (lā jī)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "垃",
+      "reading": "lè",
+      "before": "(Taiwan reading) used in 垃圾 (lā jī)",
+      "after": "garbage; trash (in 垃圾, Taiwan reading); (Taiwan reading) used in 垃圾 (lā jī)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "幞",
+      "reading": "pú",
+      "before": "(Taiwan reading) used in 幞頭 / 幞头 (fú tóu); (Taiwan reading) variant of 袱 (fú)",
+      "after": "an ancient men’s headscarf (in 幞頭, Taiwan reading); (Taiwan reading) used in 幞頭 / 幞头 (fú tóu); (Taiwan reading) variant of 袱 (fú)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "澎",
+      "reading": "pēng",
+      "before": "(Taiwan reading) used in 澎湃 (péng pài)",
+      "after": "surging; tempestuous (in 澎湃, Taiwan reading); (Taiwan reading) used in 澎湃 (péng pài)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "犸",
+      "reading": "mà",
+      "before": "(Taiwan reading) used in 猛獁 / 猛犸 (měng mǎ)",
+      "after": "mammoth (in 猛犸, Taiwan reading); (Taiwan reading) used in 猛獁 / 猛犸 (měng mǎ)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "猞",
+      "reading": "shè",
+      "before": "(Taiwan reading) used in 猞猁 (shē lì)",
+      "after": "lynx (in 猞猁, Taiwan reading); (Taiwan reading) used in 猞猁 (shē lì)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "瘛",
+      "reading": "qì",
+      "before": "(Taiwan reading) used in 瘛瘲 / 瘛疭 (chì zòng)",
+      "after": "clonic convulsions (traditional Chinese medicine) (in 瘛瘲, Taiwan reading); (Taiwan reading) used in 瘛瘲 / 瘛疭 (chì zòng)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "睥",
+      "reading": "bì",
+      "before": "(Taiwan reading) used in 睥睨 (pì nì)",
+      "after": "to look askance; to look disdainfully (in 睥睨, Taiwan reading); (Taiwan reading) used in 睥睨 (pì nì)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "矻",
+      "reading": "kù",
+      "before": "(Taiwan reading) used in 矻矻 (kū kū)",
+      "after": "assiduously; diligently (in 矻矻, Taiwan reading); (Taiwan reading) used in 矻矻 (kū kū)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "磅",
+      "reading": "pāng",
+      "before": "(Taiwan reading) used in 磅礡 / 磅礴 (páng bó)",
+      "after": "majestic; boundless (in 磅礡, Taiwan reading); (Taiwan reading) used in 磅礡 / 磅礴 (páng bó)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "窣",
+      "reading": "sù",
+      "before": "(Taiwan reading) used in 窸窣 (xī sū)",
+      "after": "a rustling noise (in 窸窣, Taiwan reading); (Taiwan reading) used in 窸窣 (xī sū)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "耵",
+      "reading": "dǐng",
+      "before": "(Taiwan reading) used in 耵聹 / 耵聍 (dīng níng)",
+      "after": "earwax; cerumen (in 耵聹, Taiwan reading); (Taiwan reading) used in 耵聹 / 耵聍 (dīng níng)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "腌",
+      "reading": "āng",
+      "before": "(Taiwan reading) used in 腌臢 / 腌臜 (ā zā)",
+      "after": "dirty; filthy (in 腌臢, Taiwan reading); (Taiwan reading) used in 腌臢 / 腌臜 (ā zā)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "臜",
+      "reading": "zāng",
+      "before": "(Taiwan reading) used in 腌臢 / 腌臜 (ā zā)",
+      "after": "dirty; filthy (in 腌臜, Taiwan reading); (Taiwan reading) used in 腌臢 / 腌臜 (ā zā)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "臢",
+      "reading": "zāng",
+      "before": "(Taiwan reading) used in 腌臢 / 腌臜 (ā zā)",
+      "after": "dirty; filthy (in 腌臢, Taiwan reading); (Taiwan reading) used in 腌臢 / 腌臜 (ā zā)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "艟",
+      "reading": "tóng",
+      "before": "(Taiwan reading) used in 艨艟 (méng chōng)",
+      "after": "an ancient leather-clad warship (in 艨艟, Taiwan reading); (Taiwan reading) used in 艨艟 (méng chōng)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "芏",
+      "reading": "tǔ",
+      "before": "(Taiwan reading) used in 茳芏 (jiāng dù)",
+      "after": "Cyperus malaccensis (in 茳芏, Taiwan reading); (Taiwan reading) used in 茳芏 (jiāng dù)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "蹒",
+      "reading": "mán",
+      "before": "(Taiwan reading) used in 蹣跚 / 蹒跚 (pán shān)",
+      "after": "to stagger; to walk unsteadily (in 蹒跚, Taiwan reading); (Taiwan reading) used in 蹣跚 / 蹒跚 (pán shān)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "霢",
+      "reading": "mò",
+      "before": "(Taiwan reading) used in 霢霂 (mài mù)",
+      "after": "light rain; drizzle (in 霢霂, Taiwan reading); (Taiwan reading) used in 霢霂 (mài mù)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "飩",
+      "reading": "dùn",
+      "before": "(Taiwan reading) used in 餛飩 / 馄饨 (hún tun)",
+      "after": "wonton (Chinese filled dumpling) (in 餛飩, Taiwan reading); (Taiwan reading) used in 餛飩 / 馄饨 (hún tun)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "饨",
+      "reading": "dùn",
+      "before": "(Taiwan reading) used in 餛飩 / 馄饨 (hún tun)",
+      "after": "wonton (Chinese filled dumpling) (in 馄饨, Taiwan reading); (Taiwan reading) used in 餛飩 / 馄饨 (hún tun)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "蕁",
+      "reading": "xún",
+      "before": "(alternative reading) used in 蕁麻 / 荨麻 (qián má)",
+      "after": "nettle (in 蕁麻, alternative reading); (alternative reading) used in 蕁麻 / 荨麻 (qián má)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "劐",
+      "reading": "huò",
+      "before": "(literary) variant of 穫 / 获 (huò)",
+      "after": "to reap; to harvest; (literary) variant of 穫 / 获 (huò)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "嬛",
+      "reading": "qióng",
+      "before": "variant of 煢 / 茕 (qióng)",
+      "after": "alone; desolate; variant of 煢 / 茕 (qióng)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "怂",
+      "reading": "sóng",
+      "before": "variant of 㞞 / 𪨊 (sóng)",
+      "after": "weak and incompetent (colloquial); variant of 㞞 / 𪨊 (sóng)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "慫",
+      "reading": "sóng",
+      "before": "variant of 㞞 / 𪨊 (sóng)",
+      "after": "weak and incompetent (colloquial); variant of 㞞 / 𪨊 (sóng)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "桔",
+      "reading": "jú",
+      "before": "variant of 橘 (jú)",
+      "after": "mandarin orange; tangerine; variant of 橘 (jú)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "椎",
+      "reading": "chuí",
+      "before": "(literary) variant of 槌 (chuí); (literary) variant of 捶 (chuí)",
+      "after": "mallet; pestle; (literary) variant of 槌 (chuí); (literary) variant of 捶 (chuí)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "繆",
+      "reading": "miù",
+      "before": "variant of 謬 / 谬 (miù)",
+      "after": "false; erroneous; absurd; variant of 謬 / 谬 (miù)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "缪",
+      "reading": "miù",
+      "before": "variant of 謬 / 谬 (miù)",
+      "after": "false; erroneous; absurd; variant of 謬 / 谬 (miù)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "莶",
+      "reading": "liǎn",
+      "before": "variant of 蘞 / 蔹 (liǎn); Taiwan pr. [lian4]",
+      "after": "creeping or trailing vine; variant of 蘞 / 蔹 (liǎn); Taiwan pr. [lian4]",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "薟",
+      "reading": "liǎn",
+      "before": "variant of 蘞 / 蔹 (liǎn); Taiwan pr. [lian4]",
+      "after": "creeping or trailing vine; variant of 蘞 / 蔹 (liǎn); Taiwan pr. [lian4]",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "輾",
+      "reading": "niǎn",
+      "before": "variant of 碾 (niǎn)",
+      "after": "to grind; to crush; variant of 碾 (niǎn)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "辗",
+      "reading": "niǎn",
+      "before": "variant of 碾 (niǎn)",
+      "after": "to grind; to crush; variant of 碾 (niǎn)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "龜",
+      "reading": "jūn",
+      "before": "variant of 皸 / 皲 (jūn)",
+      "after": "to chap (of skin); variant of 皸 / 皲 (jūn)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "龟",
+      "reading": "jūn",
+      "before": "variant of 皸 / 皲 (jūn)",
+      "after": "to chap (of skin); variant of 皸 / 皲 (jūn)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "吅",
+      "reading": "xuān",
+      "before": "variant of 喧 (xuān)",
+      "after": "clamor; noise; variant of 喧 (xuān)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "唘",
+      "reading": "qǐ",
+      "before": "variant of 啟 / 启 (qǐ)",
+      "after": "to open; to start; to enlighten; variant of 啟 / 启 (qǐ)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "囙",
+      "reading": "yīn",
+      "before": "old variant of 因 (yīn)",
+      "after": "cause; reason; because; old variant of 因 (yīn)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "巜",
+      "reading": "kuài",
+      "before": "old variant of 澮 / 浍 (kuài)",
+      "after": "drain; stream; old variant of 澮 / 浍 (kuài)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "撡",
+      "reading": "cāo",
+      "before": "old variant of 操 (cāo)",
+      "after": "to grasp; to hold; to operate; old variant of 操 (cāo)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "桒",
+      "reading": "sāng",
+      "before": "old variant of 桑 (sāng)",
+      "after": "mulberry tree; old variant of 桑 (sāng)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "諙",
+      "reading": "huà",
+      "before": "old variant of 話 / 话 (huà)",
+      "after": "speech; talk; conversation; old variant of 話 / 话 (huà)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "䛻",
+      "reading": "yòu",
+      "before": "(alternative) alternative form of 誘 /诱 (yòu)",
+      "after": "to induce; to entice; (alternative) alternative form of 誘 /诱 (yòu)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "䥝",
+      "reading": "áo",
+      "before": "(alternative) alternative form of 鏖 (áo)",
+      "after": "fierce fighting; (alternative) alternative form of 鏖 (áo)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "嚞",
+      "reading": "zhé",
+      "before": "old variant of 哲 (zhé)",
+      "after": "wise; a sage; old variant of 哲 (zhé)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "埫",
+      "reading": "shǎng",
+      "before": "variant of 垧 (shǎng); Taiwan pr. [chong3]",
+      "after": "shang, a traditional Chinese unit of land area; variant of 垧 (shǎng); Taiwan pr. [chong3]",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "孄",
+      "reading": "lǎn",
+      "before": "old variant of 懶 / 懒 (lǎn)",
+      "after": "lazy; old variant of 懶 / 懒 (lǎn)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "宩",
+      "reading": "shǐ",
+      "before": "old variant of 屎 (shǐ)",
+      "after": "feces; excrement; old variant of 屎 (shǐ)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "尛",
+      "reading": "mó",
+      "before": "ancient form of 麼",
+      "after": "tiny; insignificant; ancient form of 麼",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "揅",
+      "reading": "yán",
+      "before": "(literary) variant of 研 (yán)",
+      "after": "to grind; to study; to research; (literary) variant of 研 (yán)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "昦",
+      "reading": "hào",
+      "before": "variant of 昊 (hào); (alternative) alternative form of 昊 (hào)",
+      "after": "the vast sky; vast and limitless; variant of 昊 (hào); (alternative) alternative form of 昊 (hào)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "曐",
+      "reading": "xīng",
+      "before": "old variant of 星 (xīng)",
+      "after": "star; old variant of 星 (xīng)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "椉",
+      "reading": "chéng",
+      "before": "old variant of 乘 (chéng)",
+      "after": "to ride; to mount; old variant of 乘 (chéng)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "歮",
+      "reading": "sè",
+      "before": "old variant of 澀 / 涩 (sè)",
+      "after": "astringent; rough; old variant of 澀 / 涩 (sè)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "炗",
+      "reading": "guāng",
+      "before": "old variant of 光 (guāng)",
+      "after": "light; bright; old variant of 光 (guāng)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "燇",
+      "reading": "jùn",
+      "before": "old variant of 焌 (jùn)",
+      "after": "to ignite; to set fire to; old variant of 焌 (jùn)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "瑬",
+      "reading": "liú",
+      "before": "(alternative, literary) alternative form of 旒 (liú)",
+      "after": "tassel; (alternative, literary) alternative form of 旒 (liú)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "璝",
+      "reading": "guī",
+      "before": "variant of 瑰 (guī)",
+      "after": "semiprecious stone; extraordinary; variant of 瑰 (guī)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "畮",
+      "reading": "mǔ",
+      "before": "old variant of 畝 / 亩 (mǔ)",
+      "after": "mu, a Chinese unit of land area (about 667 square meters); old variant of 畝 / 亩 (mǔ)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "皢",
+      "reading": "xiǎo",
+      "before": "(alternative) alternative form of 曉 /晓 (xiǎo)",
+      "after": "dawn; daybreak; to know; (alternative) alternative form of 曉 /晓 (xiǎo)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "稧",
+      "reading": "xì",
+      "before": "(alternative) alternative form of 禊 (xì)",
+      "after": "a semiannual purification ceremony; (alternative) alternative form of 禊 (xì)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "薻",
+      "reading": "zǎo",
+      "before": "old variant of 藻 (zǎo)",
+      "after": "aquatic plants; old variant of 藻 (zǎo)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "衟",
+      "reading": "dào",
+      "before": "old variant of 道 (dào)",
+      "after": "road; path; way; old variant of 道 (dào)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "譡",
+      "reading": "dǎng",
+      "before": "old variant of 讜 / 谠 (dǎng)",
+      "after": "honest; straightforward; old variant of 讜 / 谠 (dǎng)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "譱",
+      "reading": "shàn",
+      "before": "old variant of 善 (shàn)",
+      "after": "good; benevolent; old variant of 善 (shàn)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "賸",
+      "reading": "shèng",
+      "before": "variant of 剩 (shèng); (alternative) alternative form of 剩 (shèng)",
+      "after": "to remain; to be left over; variant of 剩 (shèng); (alternative) alternative form of 剩 (shèng)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "跀",
+      "reading": "yuè",
+      "before": "(alternative) alternative form of 刖 (yuè)",
+      "after": "to amputate the feet (an ancient punishment); (alternative) alternative form of 刖 (yuè)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "鈅",
+      "reading": "yuè",
+      "before": "(alternative) alternative form of 鉞 /钺 (yuè)",
+      "after": "battle-ax; (alternative) alternative form of 鉞 /钺 (yuè)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "鏠",
+      "reading": "fēng",
+      "before": "old variant of 鋒 / 锋 (fēng)",
+      "after": "spear point; cutting edge; old variant of 鋒 / 锋 (fēng)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "餴",
+      "reading": "fēn",
+      "before": "(alternative) alternative form of 饙 /𱄀 (fēn)",
+      "after": "to steam rice; (alternative) alternative form of 饙 /𱄀 (fēn)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "饄",
+      "reading": "táng",
+      "before": "old variant of 糖 (táng)",
+      "after": "sugar; sweets; candy; old variant of 糖 (táng)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "鵄",
+      "reading": "chī",
+      "before": "(alternative) alternative form of 鴟 /鸱 (chī)",
+      "after": "scops owl; (alternative) alternative form of 鴟 /鸱 (chī)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "鶾",
+      "reading": "hàn",
+      "before": "(alternative) alternative form of 翰 (hàn)",
+      "after": "writing brush; writing; (alternative) alternative form of 翰 (hàn)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "𡈊",
+      "reading": "zhí",
+      "before": "(alternative) alternative form of 縶 /絷 (zhí)",
+      "after": "to tie up; to connect; (alternative) alternative form of 縶 /絷 (zhí)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "𣄸",
+      "reading": "huò",
+      "before": "(alternative) alternative form of 禍 /祸 (huò)",
+      "after": "disaster; misfortune; (alternative) alternative form of 禍 /祸 (huò)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "敓",
+      "reading": "duó",
+      "before": "old variant of 奪 / 夺 (duó)",
+      "after": "to seize; to take away forcibly; old variant of 奪 / 夺 (duó)",
+      "sourceUrl": "https://www.mdbg.net/chinese/dictionary?page=cedict"
+    },
+    {
+      "glyph": "鷞",
+      "reading": "shuāng",
+      "before": "variant of 鸘 / 鹴 (shuāng); only used in 鷫鷞／鹔𮭪 (sùshuāng)",
+      "after": "a wild goose-like bird; a legendary bird of the west (in 鷫鷞); variant of 鸘 / 鹴 (shuāng); only used in 鷫鷞／鹔𮭪 (sùshuāng)",
+      "sourceUrl": "https://kaikki.org/dictionary/Chinese/meaning/%E9%B7%AB/%E9%B7%AB%E9%B7%9E/%E9%B7%AB%E9%B7%9E.html"
+    },
+    {
+      "glyph": "謦",
+      "reading": "qìng",
+      "before": "(Guoyu reading) used in 謦欬",
+      "after": "to cough; to chat pleasantly (in 謦欬, Guoyu reading); (Guoyu reading) used in 謦欬",
+      "sourceUrl": "https://kaikki.org/dictionary/Chinese/meaning/%E8%AC%A6/%E8%AC%A6%E6%AC%AC/%E8%AC%A6%E6%AC%AC.html"
+    },
+    {
+      "glyph": "𧊭",
+      "reading": "yīn",
+      "before": "(Classical) only used in 𧊭䗸",
+      "after": "a kind of wasp (in 𧊭䗸); (Classical) only used in 𧊭䗸",
+      "sourceUrl": "https://www.zdic.net/hans/%F0%A7%8A%AD"
+    },
+    {
+      "glyph": "蚵",
+      "reading": "hé",
+      "before": "(older catalogue reading) used in 蚵蠪, a lizard name",
+      "after": "lizard (in 蚵蠪, older catalogue reading); (older catalogue reading) used in 蚵蠪, a lizard name",
+      "sourceUrl": "https://www.zdic.net/hans/%E8%9A%B5"
+    }
+  ],
+  "findings": [
+    {
+      "id": "Characters:㔾",
+      "glyph": "㔾",
+      "codePoint": "U+353E",
+      "reading": "fàn",
+      "english": "(Han Dian historical entry) same as 节",
+      "recordedRow": [
+        "㔾",
+        "xiān",
+        "(same as 筄) last name; Kangxi radical 26; a joint, a seal, (ancient form of 節)",
+        "3 strokes · 卩 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:乐",
+      "glyph": "乐",
+      "codePoint": "U+4E50",
+      "reading": "lào",
+      "english": "used in place names",
+      "recordedRow": [
+        "乐",
+        "lè",
+        "happy, glad; enjoyable; music",
+        "5 strokes · 丿 radical",
+        "Simplified"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:仡",
+      "glyph": "仡",
+      "codePoint": "U+4EE1",
+      "reading": "qì",
+      "english": "(Taiwan reading) used in 仡佬族 (Gē lǎo zú), Gelao or Klau ethnic group of Guizhou",
+      "recordedRow": [
+        "仡",
+        "gē",
+        "strong; valiant",
+        "5 strokes · 人 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:傕",
+      "glyph": "傕",
+      "codePoint": "U+5095",
+      "reading": "jué",
+      "english": "used in old names",
+      "recordedRow": [
+        "傕",
+        "jué",
+        "used in old names",
+        "12 strokes · 人 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:六",
+      "glyph": "六",
+      "codePoint": "U+516D",
+      "reading": "lù",
+      "english": "used in place names",
+      "recordedRow": [
+        "六",
+        "liù",
+        "number six",
+        "4 strokes · 八 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:凵",
+      "glyph": "凵",
+      "codePoint": "U+51F5",
+      "reading": "kǎn",
+      "english": "same as 坎 (kǎn); a pit or depression; Kangxi radical 17",
+      "recordedRow": [
+        "凵",
+        "qiǎn",
+        "receptacle; Kangxi radical 17",
+        "2 strokes · 凵 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:叚",
+      "glyph": "叚",
+      "codePoint": "U+53DA",
+      "reading": "xiá",
+      "english": "used in personal names and surnames",
+      "recordedRow": [
+        "叚",
+        "xiá / jiǎ",
+        "false",
+        "9 strokes · 又 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:台",
+      "glyph": "台",
+      "codePoint": "U+53F0",
+      "reading": "tāi",
+      "english": "used in place names",
+      "recordedRow": [
+        "台",
+        "tái",
+        "platform; unit; term of address",
+        "5 strokes · 口 radical",
+        "Simplified"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:吒",
+      "glyph": "吒",
+      "codePoint": "U+5412",
+      "reading": "zhà",
+      "english": "(Taiwan reading) used for the sound \"zha\" in the names of certain legendary figures (e.g. 哪吒 (Né zhā)); variant of 咤 (zhà)",
+      "recordedRow": [
+        "吒",
+        "zhā",
+        "shout, roar, bellow; scold",
+        "6 strokes · 口 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:呢",
+      "glyph": "呢",
+      "codePoint": "U+5462",
+      "reading": "ne",
+      "english": "(sentence-final particle) used in questions to link back to prior discourse or context (\"what about...?\", \"and...?\"); (sentence-final particle) indicating that a state or situation still holds; (discourse particle) used to mark a slight pause or emphasis in speech",
+      "recordedRow": [
+        "呢",
+        "ne",
+        "interrogative or emphatic final; (Cant.) this",
+        "8 strokes · 口 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:咱",
+      "glyph": "咱",
+      "codePoint": "U+54B1",
+      "reading": "zá",
+      "english": "see 咱 (zán)",
+      "recordedRow": [
+        "咱",
+        "zán",
+        "we, us",
+        "9 strokes · 口 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:哪",
+      "glyph": "哪",
+      "codePoint": "U+54EA",
+      "reading": "nuó",
+      "english": "(Taiwan reading) used in 哪吒 (Né zhā)",
+      "recordedRow": [
+        "哪",
+        "nǎ",
+        "which? where? how?",
+        "9 strokes · 口 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:喿",
+      "glyph": "喿",
+      "codePoint": "U+55BF",
+      "reading": "zào",
+      "english": "same as 噪; noise or birds calling together",
+      "recordedRow": [
+        "喿",
+        "zào",
+        "chirping of birds",
+        "13 strokes · 口 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:喿",
+      "glyph": "喿",
+      "codePoint": "U+55BF",
+      "reading": "qiāo",
+      "english": "same as 鍫 / 鍬, a digging implement",
+      "recordedRow": [
+        "喿",
+        "zào",
+        "chirping of birds",
+        "13 strokes · 口 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:嗒",
+      "glyph": "嗒",
+      "codePoint": "U+55D2",
+      "reading": "dā",
+      "english": "(onom.) used in words that describe machine gunfire, the ticking of a clock or the clatter of horse hooves etc",
+      "recordedRow": [
+        "嗒",
+        "dā",
+        "absent-minded",
+        "12 strokes · 口 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:嗶",
+      "glyph": "嗶",
+      "codePoint": "U+55F6",
+      "reading": "bì",
+      "english": "used in transliterations",
+      "recordedRow": [
+        "嗶",
+        "bì",
+        "used in transliterations",
+        "13 strokes · 口 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:嘹",
+      "glyph": "嘹",
+      "codePoint": "U+5639",
+      "reading": "liáo",
+      "english": "used describe clarity of voice; resonant",
+      "recordedRow": [
+        "嘹",
+        "liáo",
+        "used describe clarity of voice; resonant",
+        "15 strokes · 口 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:噁",
+      "glyph": "噁",
+      "codePoint": "U+5641",
+      "reading": "è",
+      "english": "variant of 惡 / 恶 (è), used in names of chemical compounds",
+      "recordedRow": [
+        "噁",
+        "ě",
+        "nastiness; nauseate: sickening",
+        "15 strokes · 口 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:堡",
+      "glyph": "堡",
+      "codePoint": "U+5821",
+      "reading": "pù",
+      "english": "used in place names; variant of 鋪 / 铺 (pù)",
+      "recordedRow": [
+        "堡",
+        "bǎo",
+        "fort, fortress; town, village",
+        "12 strokes · 土 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:壳",
+      "glyph": "壳",
+      "codePoint": "U+58F3",
+      "reading": "qiào",
+      "english": "variant of 殼 / 壳 (qiào); (bound form) shell; Taiwan pr. [ke2]",
+      "recordedRow": [
+        "壳",
+        "ké",
+        "casing, shell, husk",
+        "7 strokes · 士 radical",
+        "Simplified"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:宁",
+      "glyph": "宁",
+      "codePoint": "U+5B81",
+      "reading": "nìng",
+      "english": "old variant of 寧 / 宁 (nìng); would rather; to prefer; how (emphatic); Taiwan pr. [ning2]",
+      "recordedRow": [
+        "宁",
+        "níng",
+        "calm, peaceful, serene; healthy",
+        "5 strokes · 宀 radical",
+        "Simplified"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:巆",
+      "glyph": "巆",
+      "codePoint": "U+5DC6",
+      "reading": "hóng",
+      "english": "(Taiwan MOE historical reading) same as 謍, a loud sound",
+      "recordedRow": [
+        "巆",
+        "róng",
+        "deep; lofty",
+        "19 strokes · 山 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:彟",
+      "glyph": "彟",
+      "codePoint": "U+5F5F",
+      "reading": "huò",
+      "english": "see 武士彠 / 武士彟 (Wǔ Shì huò); old variant of 蒦 (huò)",
+      "recordedRow": [
+        "彟",
+        "yuē",
+        "scale, standard",
+        "19 strokes · 彐 radical",
+        "Simplified"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:慑",
+      "glyph": "慑",
+      "codePoint": "U+6151",
+      "reading": "zhé",
+      "english": "(Taiwan reading) variant of 懾 / 慑 (shè); (Taiwan reading) (bound form) to fear; to be cowed; (Taiwan reading) (bound form) to frighten; to intimidate",
+      "recordedRow": [
+        "慑",
+        "shè",
+        "afraid, scared, fearful",
+        "13 strokes · 心 radical",
+        "Simplified"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:慴",
+      "glyph": "慴",
+      "codePoint": "U+6174",
+      "reading": "zhé",
+      "english": "(Taiwan reading) variant of 懾 / 慑 (shè)",
+      "recordedRow": [
+        "慴",
+        "shè",
+        "fear; terrified, fearful; fear",
+        "14 strokes · 心 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:扎",
+      "glyph": "扎",
+      "codePoint": "U+624E",
+      "reading": "zā",
+      "english": "variant of 紮 / 扎 (zā); to tie; to bind; classifier for flowers, banknotes etc: bundle; Taiwan pr. [zha2]",
+      "recordedRow": [
+        "扎",
+        "zhā",
+        "pull up; pierce; struggle free",
+        "4 strokes · 手 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:朮",
+      "glyph": "朮",
+      "codePoint": "U+672E",
+      "reading": "shú",
+      "english": "same as 秫, glutinous grain",
+      "recordedRow": [
+        "朮",
+        "shù",
+        "skill, art; method; trick, device",
+        "5 strokes · 木 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:枒",
+      "glyph": "枒",
+      "codePoint": "U+6792",
+      "reading": "yē",
+      "english": "same as 椰, coconut palm",
+      "recordedRow": [
+        "枒",
+        "yā",
+        "the coconut tree; rim",
+        "8 strokes · 木 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:桧",
+      "glyph": "桧",
+      "codePoint": "U+6867",
+      "reading": "kuài",
+      "english": "(Taiwan reading) used in 秦檜 / 秦桧 (Qín Huì); (Taiwan reading) (bound form) Chinese juniper (Juniperus chinensis); (Taiwan reading) (old) coffin lid decoration",
+      "recordedRow": [
+        "桧",
+        "guì",
+        "Chinese cypress, Chinese juniper",
+        "10 strokes · 木 radical",
+        "Simplified"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:楂",
+      "glyph": "楂",
+      "codePoint": "U+6942",
+      "reading": "zhā",
+      "english": "(bound form) used in the names of certain rosaceous fruit trees, e.g. 山楂 (shān zhā), 榠楂 (míng zhā), 歐楂 / 欧楂 (ōu zhā)",
+      "recordedRow": [
+        "楂",
+        "zhā",
+        "a raft, to hew, to fell trees",
+        "13 strokes · 木 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:楞",
+      "glyph": "楞",
+      "codePoint": "U+695E",
+      "reading": "léng",
+      "english": "used for Ceylon in Buddhist texts",
+      "recordedRow": [
+        "楞",
+        "léng",
+        "used for Ceylon in Buddhist texts",
+        "13 strokes · 木 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:楞",
+      "glyph": "楞",
+      "codePoint": "U+695E",
+      "reading": "lèng",
+      "english": "used for Ceylon in Buddhist texts",
+      "recordedRow": [
+        "楞",
+        "léng",
+        "used for Ceylon in Buddhist texts",
+        "13 strokes · 木 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:樂",
+      "glyph": "樂",
+      "codePoint": "U+6A02",
+      "reading": "lào",
+      "english": "used in place names",
+      "recordedRow": [
+        "樂",
+        "lè",
+        "happy, glad; enjoyable; music",
+        "15 strokes · 木 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:檜",
+      "glyph": "檜",
+      "codePoint": "U+6A9C",
+      "reading": "kuài",
+      "english": "(Taiwan reading) used in 秦檜 / 秦桧 (Qín Huì); (Taiwan reading) (bound form) Chinese juniper (Juniperus chinensis); (Taiwan reading) (old) coffin lid decoration",
+      "recordedRow": [
+        "檜",
+        "guì",
+        "Chinese cypress, Chinese juniper",
+        "17 strokes · 木 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:氾",
+      "glyph": "氾",
+      "codePoint": "U+6C3E",
+      "reading": "fán",
+      "english": "used in personal names and surnames",
+      "recordedRow": [
+        "氾",
+        "fán / fàn",
+        "overflow, flood, inundate",
+        "5 strokes · 水 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:氿",
+      "glyph": "氿",
+      "codePoint": "U+6C3F",
+      "reading": "jiǔ",
+      "english": "used in the names of East Jiu and West Jiu lakes in Yixing",
+      "recordedRow": [
+        "氿",
+        "jiǔ / guǐ",
+        "spring",
+        "5 strokes · 水 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:焘",
+      "glyph": "焘",
+      "codePoint": "U+7118",
+      "reading": "tāo",
+      "english": "used in given names",
+      "recordedRow": [
+        "焘",
+        "tāo",
+        "shine, illuminate; cover, envelope",
+        "11 strokes · 火 radical",
+        "Simplified"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:燾",
+      "glyph": "燾",
+      "codePoint": "U+71FE",
+      "reading": "tāo",
+      "english": "used in given names",
+      "recordedRow": [
+        "燾",
+        "dào",
+        "shine, illuminate; cover, envelope",
+        "18 strokes · 火 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:玩",
+      "glyph": "玩",
+      "codePoint": "U+73A9",
+      "reading": "wàn",
+      "english": "(Taiwan reading) variant of 玩 (wán); (Taiwan reading) curio or antique",
+      "recordedRow": [
+        "玩",
+        "wán",
+        "play with, joke, enjoy",
+        "8 strokes · 玉 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:琊",
+      "glyph": "琊",
+      "codePoint": "U+740A",
+      "reading": "yé",
+      "english": "(Taiwan reading) used in place names, notably 瑯琊山 / 琅琊山 (Láng yá Shān)",
+      "recordedRow": [
+        "琊",
+        "yá",
+        "a place in eastern Shandong",
+        "10 strokes · 玉 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:町",
+      "glyph": "町",
+      "codePoint": "U+753A",
+      "reading": "dīng",
+      "english": "used in place names",
+      "recordedRow": [
+        "町",
+        "tǐng / dīng",
+        "raised path between fields",
+        "7 strokes · 田 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:箢",
+      "glyph": "箢",
+      "codePoint": "U+7BA2",
+      "reading": "wǎn",
+      "english": "(Taiwan reading) used in 箢箕 (yuān jī) and 箢篼 (yuān dōu)",
+      "recordedRow": [
+        "箢",
+        "yuān",
+        "",
+        "14 strokes · 竹 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:繆",
+      "glyph": "繆",
+      "codePoint": "U+7E46",
+      "reading": "mù",
+      "english": "old variant of 穆 (mù)",
+      "recordedRow": [
+        "繆",
+        "móu",
+        "wind around, bind; prepare",
+        "17 strokes · 糸 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:缪",
+      "glyph": "缪",
+      "codePoint": "U+7F2A",
+      "reading": "mù",
+      "english": "old variant of 穆 (mù)",
+      "recordedRow": [
+        "缪",
+        "móu",
+        "wind around, bind; prepare",
+        "14 strokes · 糸 radical",
+        "Simplified"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:花",
+      "glyph": "花",
+      "codePoint": "U+82B1",
+      "reading": "wěi",
+      "english": "(alternative reading) variant of 花 (huā); (alternative reading) flower; (alternative reading) blossom",
+      "recordedRow": [
+        "花",
+        "huā",
+        "flower; blossoms",
+        "7 strokes · 艸 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:茜",
+      "glyph": "茜",
+      "codePoint": "U+831C",
+      "reading": "xī",
+      "english": "used in the transliteration of people's names",
+      "recordedRow": [
+        "茜",
+        "qiàn",
+        "madder, Rubia cordifolia; reeds",
+        "9 strokes · 艸 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:莶",
+      "glyph": "莶",
+      "codePoint": "U+83B6",
+      "reading": "liàn",
+      "english": "(Taiwan reading) variant of 蘞 / 蔹 (liǎn); (Taiwan reading) used in 豨薟 / 豨莶 (xī xiān)",
+      "recordedRow": [
+        "莶",
+        "xiān",
+        "vine",
+        "10 strokes · 艸 radical",
+        "Simplified"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:蓿",
+      "glyph": "蓿",
+      "codePoint": "U+84FF",
+      "reading": "sù",
+      "english": "(Guoyu reading) used in 苜蓿, alfalfa or lucerne; (Taiwan reading) clover",
+      "recordedRow": [
+        "蓿",
+        "xu",
+        "clover, lucerne",
+        "14 strokes · 艸 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:蕒",
+      "glyph": "蕒",
+      "codePoint": "U+8552",
+      "reading": "mǎi",
+      "english": "used in plant names such as for Sonchus brachyotus, Ixeridium dentatum",
+      "recordedRow": [
+        "蕒",
+        "mǎi",
+        "used in plant names such as for Sonchus brachyotus, Ixeridium dentatum",
+        "15 strokes · 艸 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:謎",
+      "glyph": "謎",
+      "codePoint": "U+8B0E",
+      "reading": "mèi",
+      "english": "see 謎兒 / 谜儿[mei4 r5], riddle",
+      "recordedRow": [
+        "謎",
+        "mí",
+        "riddle, conundrum; puzzle",
+        "16 strokes · 言 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:谜",
+      "glyph": "谜",
+      "codePoint": "U+8C1C",
+      "reading": "mèi",
+      "english": "see 謎兒 / 谜儿[mei4 r5], riddle",
+      "recordedRow": [
+        "谜",
+        "mí",
+        "riddle, conundrum; puzzle",
+        "11 strokes · 言 radical",
+        "Simplified"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:跶",
+      "glyph": "跶",
+      "codePoint": "U+8DF6",
+      "reading": "dá",
+      "english": "(Han Dian basic-entry reading) used in 遛跶 and 跳跶",
+      "recordedRow": [
+        "跶",
+        "da",
+        "stumble, slip",
+        "13 strokes · 足 radical",
+        "Simplified"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:遢",
+      "glyph": "遢",
+      "codePoint": "U+9062",
+      "reading": "tà",
+      "english": "(Guoyu/basic-entry reading) used in 邋遢, sloppy or slovenly",
+      "recordedRow": [
+        "遢",
+        "ta",
+        "careless, negligent, slipshod",
+        "13 strokes · 辵 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:酦",
+      "glyph": "酦",
+      "codePoint": "U+9166",
+      "reading": "pò",
+      "english": "(Taiwan reading) used in 醱酵 / 酦酵 (fā jiào); (Taiwan reading) to ferment alcohol",
+      "recordedRow": [
+        "酦",
+        "pō",
+        "fermentation, brewing",
+        "12 strokes · 酉 radical",
+        "Simplified"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:鉄",
+      "glyph": "鉄",
+      "codePoint": "U+9244",
+      "reading": "zhí",
+      "english": "(historical) same as 紩: a cord; to stitch or sew",
+      "recordedRow": [
+        "鉄",
+        "zhí",
+        "iron; strong, solid, firm",
+        "13 strokes · 金 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:隡",
+      "glyph": "隡",
+      "codePoint": "U+96A1",
+      "reading": "sà",
+      "english": "used in place names (lexical meaning uncertain)",
+      "recordedRow": [
+        "隡",
+        "sà",
+        "",
+        "13 strokes · 阜 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": true,
+      "nameRole": false,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:卨",
+      "glyph": "卨",
+      "codePoint": "U+5368",
+      "reading": "xiè",
+      "english": "used in old names; phonetic seol used in Korean names",
+      "recordedRow": [
+        "卨",
+        "xiè",
+        "used in old names; phonetic seol used in Korean names",
+        "10 strokes · 卜 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:吅",
+      "glyph": "吅",
+      "codePoint": "U+5405",
+      "reading": "sòng",
+      "english": "variant of 訟 / 讼 (sòng)",
+      "recordedRow": [
+        "吅",
+        "xuān",
+        "variant of 喧 (xuān)",
+        "6 strokes · 口 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:嶋",
+      "glyph": "嶋",
+      "codePoint": "U+5D8B",
+      "reading": "dǎo",
+      "english": "used as second component of Japanese names with phonetic value -shima or -jima; variant of 島 / 岛 (dǎo), island",
+      "recordedRow": [
+        "嶋",
+        "dǎo",
+        "island",
+        "14 strokes · 山 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:朲",
+      "glyph": "朲",
+      "codePoint": "U+6732",
+      "reading": "rén",
+      "english": "a wooden object or figure inside a room; an upper room (traditional dictionary wording; interpretation uncertain)",
+      "recordedRow": [
+        "朲",
+        "rén",
+        "",
+        "6 strokes · 木 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": true,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:莐",
+      "glyph": "莐",
+      "codePoint": "U+8390",
+      "reading": "chén",
+      "english": "used in 莐藩, an old name for 知母, a medicinal herb",
+      "recordedRow": [
+        "莐",
+        "chén",
+        "",
+        "10 strokes · 艸 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:薟",
+      "glyph": "薟",
+      "codePoint": "U+859F",
+      "reading": "liàn",
+      "english": "(Taiwan reading) variant of 蘞 / 蔹 (liǎn); (Taiwan reading) used in 豨薟 / 豨莶 (xī xiān)",
+      "recordedRow": [
+        "薟",
+        "xiān",
+        "vine",
+        "16 strokes · 艸 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:𠈌",
+      "glyph": "𠈌",
+      "codePoint": "U+2020C",
+      "reading": "yú",
+      "english": "used in 人從眾𠈌 / 人从众𠈌 (rén cóng zhòng yú); old variant of 虞 (yú)",
+      "recordedRow": [
+        "𠈌",
+        "yú",
+        "old variant of 虞 (yú); used in 人從眾𠈌 / 人从众𠈌 (rén cóng zhòng yú)",
+        "8 strokes · 人 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:茝",
+      "glyph": "茝",
+      "codePoint": "U+831D",
+      "reading": "chǎi",
+      "english": "aromatic plant, possibly Dahurian angelica 白芷 (bái zhǐ) (archaic)",
+      "recordedRow": [
+        "茝",
+        "chǎi",
+        "(archaic) an aromatic grass",
+        "10 strokes · 艸 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": true,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:㑁",
+      "glyph": "㑁",
+      "codePoint": "U+3441",
+      "reading": "zhuō",
+      "english": "(alternative) alternative form of 𠭴",
+      "recordedRow": [
+        "㑁",
+        "zhuō",
+        "(same as 𠭴) short; of short stature",
+        "7 strokes · 人 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:㗊",
+      "glyph": "㗊",
+      "codePoint": "U+35CA",
+      "reading": "léi",
+      "english": "(Ancient) Ancient form of 雷 (léi, “thunder”).; (obsolete) porphin",
+      "recordedRow": [
+        "㗊",
+        "jí",
+        "public opinion; clamour; noise, (ancient form of 雷); thunder, an organic compound (porphin); (porphyrins)",
+        "12 strokes · 口 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:㜂",
+      "glyph": "㜂",
+      "codePoint": "U+3702",
+      "reading": "fēng",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "㜂",
+        "fēng",
+        "used in girl's name",
+        "12 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:㜋",
+      "glyph": "㜋",
+      "codePoint": "U+370B",
+      "reading": "yì",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "㜋",
+        "yì",
+        "used in girl's name",
+        "13 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:㜍",
+      "glyph": "㜍",
+      "codePoint": "U+370D",
+      "reading": "táng",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "㜍",
+        "táng",
+        "used in girl's name",
+        "13 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:㻇",
+      "glyph": "㻇",
+      "codePoint": "U+3EC7",
+      "reading": "quán",
+      "english": "Used in personal names.",
+      "recordedRow": [
+        "㻇",
+        "quán",
+        "Used in personal names.",
+        "10 strokes · 玉 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:䄩",
+      "glyph": "䄩",
+      "codePoint": "U+4129",
+      "reading": "yì",
+      "english": "(alternative) alternative form of 䴬 /𪎈 (yì, “bran; chaff”); grains; cereals",
+      "recordedRow": [
+        "䄩",
+        "yì",
+        "(same as 䴬) bran; chaff, grains; corns; cereals",
+        "8 strokes · 禾 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:䗟",
+      "glyph": "䗟",
+      "codePoint": "U+45DF",
+      "reading": "yì",
+      "english": "(Classical) kind of insect; further details are uncertain",
+      "recordedRow": [
+        "䗟",
+        "yì",
+        "a kind of insect",
+        "17 strokes · 虫 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": true,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:䠊",
+      "glyph": "䠊",
+      "codePoint": "U+480A",
+      "reading": "fèi",
+      "english": "(alternative) alternative form of 刖 (yuè)",
+      "recordedRow": [
+        "䠊",
+        "fèi",
+        "to cut off the feet (one of the five punishments in ancient times)",
+        "15 strokes · 足 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:䭫",
+      "glyph": "䭫",
+      "codePoint": "U+4B6B",
+      "reading": "qǐ",
+      "english": "(alternative) alternative form of 稽 (qǐ, “to rest; to stay”), used in 稽首 (qǐshǒu)",
+      "recordedRow": [
+        "䭫",
+        "qǐ",
+        "(interchangeable 稽) to kowtow; to bow to the ground",
+        "15 strokes · 首 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:俈",
+      "glyph": "俈",
+      "codePoint": "U+4FC8",
+      "reading": "kù",
+      "english": "(alternative) alternative form of 嚳 /喾 (Kù, “Emperor Ku”); cruel",
+      "recordedRow": [
+        "俈",
+        "kù",
+        "to inform quickly; an urgent communication",
+        "9 strokes · 人 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:倯",
+      "glyph": "倯",
+      "codePoint": "U+502F",
+      "reading": "sōng",
+      "english": "(alternative) alternative form of 㞞 /𪨊 (sóng, “weak; useless”); (Min, Southern) tacky",
+      "recordedRow": [
+        "倯",
+        "sōng",
+        "(alternative) alternative form of 㞞 /𪨊 (sóng, “weak; useless”); (Min, Southern) tacky",
+        "10 strokes · 人 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:働",
+      "glyph": "働",
+      "codePoint": "U+50CD",
+      "reading": "dòng",
+      "english": "(dated, uncommon) Used in borrowings of Japanese words: labor; work",
+      "recordedRow": [
+        "働",
+        "dòng",
+        "labor; work",
+        "13 strokes · 人 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:凷",
+      "glyph": "凷",
+      "codePoint": "U+51F7",
+      "reading": "kuài",
+      "english": "(alternative) alternative form of 塊 /块 (clod; lump; piece)",
+      "recordedRow": [
+        "凷",
+        "kuài",
+        "dirt clod; piece",
+        "5 strokes · 凵 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:匵",
+      "glyph": "匵",
+      "codePoint": "U+5335",
+      "reading": "dú",
+      "english": "(alternative) alternative form of 櫝 /椟 (dú, “case; casket”); old variant of 櫝 / 椟 (dú)",
+      "recordedRow": [
+        "匵",
+        "dú",
+        "case; casket",
+        "17 strokes · 匚 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:嚟",
+      "glyph": "嚟",
+      "codePoint": "U+569F",
+      "reading": "lì",
+      "english": "used in transliteration",
+      "recordedRow": [
+        "嚟",
+        "lí",
+        "(Cant.) to come, arrive",
+        "18 strokes · 口 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:嚬",
+      "glyph": "嚬",
+      "codePoint": "U+56AC",
+      "reading": "pín",
+      "english": "(alternative, dated) alternative form of 顰 /颦 (pín, “to frown; frown”); variant of 顰 / 颦 (pín)",
+      "recordedRow": [
+        "嚬",
+        "pín",
+        "frown",
+        "19 strokes · 口 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:圫",
+      "glyph": "圫",
+      "codePoint": "U+572B",
+      "reading": "zhūn",
+      "english": "Used in place names.",
+      "recordedRow": [
+        "圫",
+        "tuō",
+        "(used in place names)",
+        "6 strokes · 土 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:圶",
+      "glyph": "圶",
+      "codePoint": "U+5736",
+      "reading": "qià",
+      "english": "(archaic) Used in place names.",
+      "recordedRow": [
+        "圶",
+        "qià",
+        "(archaic) Used in place names.",
+        "6 strokes · 土 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:坈",
+      "glyph": "坈",
+      "codePoint": "U+5748",
+      "reading": "rǒng",
+      "english": "(archaic) Used in place names.",
+      "recordedRow": [
+        "坈",
+        "rǒng",
+        "(archaic) Used in place names.",
+        "7 strokes · 土 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:坈",
+      "glyph": "坈",
+      "codePoint": "U+5748",
+      "reading": "kēng",
+      "english": "(archaic) Used in place names.",
+      "recordedRow": [
+        "坈",
+        "rǒng",
+        "(archaic) Used in place names.",
+        "7 strokes · 土 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:妡",
+      "glyph": "妡",
+      "codePoint": "U+59A1",
+      "reading": "xīn",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "妡",
+        "xīn",
+        "Used in female personal names.",
+        "7 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:娮",
+      "glyph": "娮",
+      "codePoint": "U+5A2E",
+      "reading": "yán",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "娮",
+        "yán",
+        "Used in female personal names.",
+        "10 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:婖",
+      "glyph": "婖",
+      "codePoint": "U+5A56",
+      "reading": "tiān",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "婖",
+        "tiān",
+        "Used in female personal names.",
+        "11 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:婛",
+      "glyph": "婛",
+      "codePoint": "U+5A5B",
+      "reading": "jīng",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "婛",
+        "jīng",
+        "Used in female personal names.",
+        "11 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:婝",
+      "glyph": "婝",
+      "codePoint": "U+5A5D",
+      "reading": "diàn",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "婝",
+        "diàn",
+        "Used in female personal names.",
+        "11 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:婰",
+      "glyph": "婰",
+      "codePoint": "U+5A70",
+      "reading": "diǎn",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "婰",
+        "diǎn",
+        "Used in female personal names.",
+        "11 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:媑",
+      "glyph": "媑",
+      "codePoint": "U+5A91",
+      "reading": "zhòng",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "媑",
+        "zhòng",
+        "Used in female personal names.",
+        "12 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:媗",
+      "glyph": "媗",
+      "codePoint": "U+5A97",
+      "reading": "xuān",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "媗",
+        "xuān",
+        "Used in female personal names.",
+        "12 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:媘",
+      "glyph": "媘",
+      "codePoint": "U+5A98",
+      "reading": "jiē",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "媘",
+        "jiē",
+        "Used in female personal names.",
+        "12 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:媜",
+      "glyph": "媜",
+      "codePoint": "U+5A9C",
+      "reading": "zhēng",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "媜",
+        "zhēng",
+        "Used in female personal names.",
+        "12 strokes · 女 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:媝",
+      "glyph": "媝",
+      "codePoint": "U+5A9D",
+      "reading": "qiū",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "媝",
+        "qiū",
+        "Used in female personal names.",
+        "12 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:媡",
+      "glyph": "媡",
+      "codePoint": "U+5AA1",
+      "reading": "liàn",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "媡",
+        "liàn",
+        "Used in female personal names.",
+        "12 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:媴",
+      "glyph": "媴",
+      "codePoint": "U+5AB4",
+      "reading": "yuán",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "媴",
+        "yuán",
+        "Used in female personal names.",
+        "13 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:媹",
+      "glyph": "媹",
+      "codePoint": "U+5AB9",
+      "reading": "liú",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "媹",
+        "liú",
+        "Used in female personal names.",
+        "13 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:嫀",
+      "glyph": "嫀",
+      "codePoint": "U+5AC0",
+      "reading": "qín",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "嫀",
+        "qín",
+        "Used in female personal names.",
+        "13 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:嫃",
+      "glyph": "嫃",
+      "codePoint": "U+5AC3",
+      "reading": "zhēn",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "嫃",
+        "zhēn",
+        "Used in female personal names.",
+        "13 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:嫅",
+      "glyph": "嫅",
+      "codePoint": "U+5AC5",
+      "reading": "jiē / suǒ",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "嫅",
+        "jiē / suǒ",
+        "Used in female personal names.",
+        "12 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:嫆",
+      "glyph": "嫆",
+      "codePoint": "U+5AC6",
+      "reading": "róng",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "嫆",
+        "róng",
+        "Used in female personal names.",
+        "13 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:嫊",
+      "glyph": "嫊",
+      "codePoint": "U+5ACA",
+      "reading": "sù",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "嫊",
+        "sù",
+        "Used in female personal names.",
+        "13 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:嫍",
+      "glyph": "嫍",
+      "codePoint": "U+5ACD",
+      "reading": "tāo",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "嫍",
+        "tāo",
+        "Used in female personal names.",
+        "13 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:嫎",
+      "glyph": "嫎",
+      "codePoint": "U+5ACE",
+      "reading": "páng",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "嫎",
+        "páng",
+        "Used in female personal names.",
+        "13 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:嫾",
+      "glyph": "嫾",
+      "codePoint": "U+5AFE",
+      "reading": "lián",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "嫾",
+        "lián",
+        "Used in female personal names.",
+        "15 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:嬂",
+      "glyph": "嬂",
+      "codePoint": "U+5B02",
+      "reading": "zhí",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "嬂",
+        "zhí",
+        "Used in female personal names.",
+        "15 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:嬏",
+      "glyph": "嬏",
+      "codePoint": "U+5B0F",
+      "reading": "fān",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "嬏",
+        "fān",
+        "Used in female personal names.",
+        "15 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:嬑",
+      "glyph": "嬑",
+      "codePoint": "U+5B11",
+      "reading": "yì",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "嬑",
+        "yì",
+        "Used in female personal names.",
+        "16 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:嬓",
+      "glyph": "嬓",
+      "codePoint": "U+5B13",
+      "reading": "jiào",
+      "english": "Used in personal names.",
+      "recordedRow": [
+        "嬓",
+        "jiào",
+        "used in names",
+        "16 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:嬕",
+      "glyph": "嬕",
+      "codePoint": "U+5B15",
+      "reading": "shì",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "嬕",
+        "shì",
+        "Used in female personal names.",
+        "16 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:嬘",
+      "glyph": "嬘",
+      "codePoint": "U+5B18",
+      "reading": "suì",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "嬘",
+        "suì",
+        "Used in female personal names.",
+        "15 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:嬞",
+      "glyph": "嬞",
+      "codePoint": "U+5B1E",
+      "reading": "dǒng",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "嬞",
+        "dǒng",
+        "Used in female personal names.",
+        "15 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:嬟",
+      "glyph": "嬟",
+      "codePoint": "U+5B1F",
+      "reading": "yì",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "嬟",
+        "yì",
+        "Used in female personal names.",
+        "16 strokes · 女 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:嬦",
+      "glyph": "嬦",
+      "codePoint": "U+5B26",
+      "reading": "chóu",
+      "english": "(archaic) used in ladies' names",
+      "recordedRow": [
+        "嬦",
+        "chóu",
+        "(archaic) used in ladies' names",
+        "17 strokes · 女 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:孇",
+      "glyph": "孇",
+      "codePoint": "U+5B47",
+      "reading": "shuāng",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "孇",
+        "shuāng",
+        "Used in female personal names.",
+        "21 strokes · 女 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:孍",
+      "glyph": "孍",
+      "codePoint": "U+5B4D",
+      "reading": "yán",
+      "english": "Used in female personal names.",
+      "recordedRow": [
+        "孍",
+        "yán",
+        "Used in female personal names.",
+        "22 strokes · 女 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:寊",
+      "glyph": "寊",
+      "codePoint": "U+5BCA",
+      "reading": "zhēn",
+      "english": "(archaic) Used in personal names.",
+      "recordedRow": [
+        "寊",
+        "zhēn",
+        "(archaic) Used in personal names.",
+        "12 strokes · 宀 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:戵",
+      "glyph": "戵",
+      "codePoint": "U+6235",
+      "reading": "qú",
+      "english": "(alternative) alternative form of 瞿 (“halberd-like weapon”)",
+      "recordedRow": [
+        "戵",
+        "qú",
+        "a halberd",
+        "22 strokes · 戈 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:搆",
+      "glyph": "搆",
+      "codePoint": "U+6406",
+      "reading": "gòu",
+      "english": "(Tw) (coll.) variant of 夠 / 够 (gòu); to reach by stretching; to cause; to lead to; to build; to construct; to touch; variant of 構 / 构 (gòu)",
+      "recordedRow": [
+        "搆",
+        "gòu",
+        "pull, drag; reach; implicate",
+        "13 strokes · 手 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:斁",
+      "glyph": "斁",
+      "codePoint": "U+6581",
+      "reading": "tú",
+      "english": "(alternative) alternative form of 塗 /涂 (tú, “to plaster; to paint”)",
+      "recordedRow": [
+        "斁",
+        "yì",
+        "dislike; be weary of; explain",
+        "17 strokes · 攴 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:暀",
+      "glyph": "暀",
+      "codePoint": "U+6680",
+      "reading": "wǎng",
+      "english": "(obsolete) obsolete form of 往 (“to go to”); light; virtue; upright, straight",
+      "recordedRow": [
+        "暀",
+        "wǎng",
+        "(obsolete) obsolete form of 往 (“to go to”); light; virtue; upright, straight",
+        "12 strokes · 日 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:桙",
+      "glyph": "桙",
+      "codePoint": "U+6859",
+      "reading": "yú / móu",
+      "english": "A kind of implement; further details are uncertain.; (alt. form 模) only used in 桙樣／桙样",
+      "recordedRow": [
+        "桙",
+        "yú / móu",
+        "A kind of implement; further details are uncertain.; (alt. form 模) only used in 桙樣／桙样",
+        "10 strokes · 木 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": true,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:槯",
+      "glyph": "槯",
+      "codePoint": "U+69EF",
+      "reading": "cuī",
+      "english": "A kind of tree suitable for making staffs; further details are uncertain.",
+      "recordedRow": [
+        "槯",
+        "cuī",
+        "A kind of tree suitable for making staffs; further details are uncertain.",
+        "15 strokes · 木 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": true,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:槷",
+      "glyph": "槷",
+      "codePoint": "U+69F7",
+      "reading": "niè",
+      "english": "(alternative, archaic) alternative form of 臬 (niè, “gnomon; target”); (alternative, archaic) alternative form of 闑 /𫔶 (niè, “wooden post in the center of a doorway”)",
+      "recordedRow": [
+        "槷",
+        "niè",
+        "(alternative, archaic) alternative form of 臬 (niè, “gnomon; target”); (alternative, archaic) alternative form of 闑 /𫔶 (niè, “wooden post in the center of a doorway”)",
+        "15 strokes · 木 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:泃",
+      "glyph": "泃",
+      "codePoint": "U+6CC3",
+      "reading": "gōu",
+      "english": "(alternative) alternative form of 沟 (gōu, “sound of water”)",
+      "recordedRow": [
+        "泃",
+        "jū",
+        "river in Henan",
+        "8 strokes · 水 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:漊",
+      "glyph": "漊",
+      "codePoint": "U+6F0A",
+      "reading": "lóu",
+      "english": "see 漊水 / 溇水 (Lóu Shuǐ); Loushui River (a river in Hubei and Hunan provinces, China)",
+      "recordedRow": [
+        "漊",
+        "lóu",
+        "river in Hubei province",
+        "14 strokes · 水 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:澐",
+      "glyph": "澐",
+      "codePoint": "U+6F90",
+      "reading": "yún",
+      "english": "river waves; billows of a river (possibly specifically the Yangtze River)",
+      "recordedRow": [
+        "澐",
+        "yún",
+        "billows",
+        "15 strokes · 水 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": true,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:濄",
+      "glyph": "濄",
+      "codePoint": "U+6FC4",
+      "reading": "guō",
+      "english": "(alternative) alternative form of 渦 /涡 (Guō, “Guo River”); a surname",
+      "recordedRow": [
+        "濄",
+        "guō",
+        "(simplified form of 濄) (same as 渦) name of a river, to whirl, an eddy",
+        "14 strokes · 水 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:爒",
+      "glyph": "爒",
+      "codePoint": "U+7212",
+      "reading": "liǎo",
+      "english": "(alternative) alternative form of 燎 (liǎo, “to roast”)",
+      "recordedRow": [
+        "爒",
+        "liǎo",
+        "(alternative) alternative form of 燎 (liǎo, “to roast”)",
+        "20 strokes · 火 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:犇",
+      "glyph": "犇",
+      "codePoint": "U+7287",
+      "reading": "bēn",
+      "english": "(alternative) alternative form of 奔 (bēn, “to run; to rush”); a surname; variant of 奔 (bēn)",
+      "recordedRow": [
+        "犇",
+        "bēn",
+        "run fast, flee; rush about; run",
+        "12 strokes · 牛 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:狵",
+      "glyph": "狵",
+      "codePoint": "U+72F5",
+      "reading": "máng",
+      "english": "(alternative) alternative form of 尨 (shaggy dog)",
+      "recordedRow": [
+        "狵",
+        "máng",
+        "blend; variegated; striped",
+        "10 strokes · 犬 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:狾",
+      "glyph": "狾",
+      "codePoint": "U+72FE",
+      "reading": "zhì",
+      "english": "(alternative) alternative form of 瘈 (jì, zhì, “mad; rabid”)",
+      "recordedRow": [
+        "狾",
+        "zhì",
+        "(alternative) alternative form of 瘈 (jì, zhì, “mad; rabid”)",
+        "10 strokes · 犬 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:獶",
+      "glyph": "獶",
+      "codePoint": "U+7376",
+      "reading": "náo",
+      "english": "(alternative) alternative form of 猱 (náo, “macaque”); used in 獶人 and 獶雜／獶杂",
+      "recordedRow": [
+        "獶",
+        "nǎo",
+        "frightened; scared; barking of a frightened dog",
+        "18 strokes · 犬 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:璿",
+      "glyph": "璿",
+      "codePoint": "U+74BF",
+      "reading": "xuán",
+      "english": "(alternative) alternative form of 璇 (xuán, “fine jade”); variant of 璇 (xuán)",
+      "recordedRow": [
+        "璿",
+        "xuán",
+        "fine jade",
+        "18 strokes · 玉 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:疄",
+      "glyph": "疄",
+      "codePoint": "U+7584",
+      "reading": "lìn",
+      "english": "(alternative) alternative form of 躪 /躏 (lìn, “to roll the field using wheels of a carriage”)",
+      "recordedRow": [
+        "疄",
+        "lìn",
+        "(alternative) alternative form of 躪 /躏 (lìn, “to roll the field using wheels of a carriage”)",
+        "17 strokes · 田 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:磒",
+      "glyph": "磒",
+      "codePoint": "U+78D2",
+      "reading": "yǔn",
+      "english": "(alternative) alternative form of 隕 /陨 (“to fall”)",
+      "recordedRow": [
+        "磒",
+        "yǔn",
+        "to fall from or into",
+        "15 strokes · 石 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:筶",
+      "glyph": "筶",
+      "codePoint": "U+7B76",
+      "reading": "gào / gǎo",
+      "english": "(alternative) alternative form of 珓 (jiào); Used in place names",
+      "recordedRow": [
+        "筶",
+        "gào / gǎo",
+        "(alternative) alternative form of 珓 (jiào); Used in place names",
+        "13 strokes · 竹 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:籭",
+      "glyph": "籭",
+      "codePoint": "U+7C6D",
+      "reading": "sī / shāi",
+      "english": "old variant of 篩 / 筛 (shāi)",
+      "recordedRow": [
+        "籭",
+        "sī / shāi",
+        "old variant of 篩 / 筛 (shāi)",
+        "25 strokes · 竹 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:粎",
+      "glyph": "粎",
+      "codePoint": "U+7C8E",
+      "reading": "mǐ",
+      "english": "(alternative) alternative form of 米 (mǐ, “metre”)",
+      "recordedRow": [
+        "粎",
+        "mǐ",
+        "meter",
+        "10 strokes · 米 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:絫",
+      "glyph": "絫",
+      "codePoint": "U+7D6B",
+      "reading": "lěi",
+      "english": "variant of 累 (lěi), to accumulate",
+      "recordedRow": [
+        "絫",
+        "lěi",
+        "variant of 累 (lěi), to accumulate",
+        "12 strokes · 糸 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:緧",
+      "glyph": "緧",
+      "codePoint": "U+7DE7",
+      "reading": "qiū",
+      "english": "(alternative) alternative form of 鞧 (qiū, “crupper”)",
+      "recordedRow": [
+        "緧",
+        "qiū",
+        "(alternative) alternative form of 鞧 (qiū, “crupper”)",
+        "15 strokes · 糸 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:耎",
+      "glyph": "耎",
+      "codePoint": "U+800E",
+      "reading": "ruǎn",
+      "english": "(alternative) alternative form of 軟 /软 (ruǎn, “soft; weak; pliable”); to shrink back; to recoil; to cower; old variant of 軟 / 软 (ruǎn)",
+      "recordedRow": [
+        "耎",
+        "ruǎn",
+        "weak, pliable, soft, yielding",
+        "9 strokes · 而 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:肨",
+      "glyph": "肨",
+      "codePoint": "U+80A8",
+      "reading": "pàng",
+      "english": "(alternative) alternative form of 胖 (“fat”)",
+      "recordedRow": [
+        "肨",
+        "pàng",
+        "to swell; fat, swollen",
+        "8 strokes · 肉 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:莯",
+      "glyph": "莯",
+      "codePoint": "U+83AF",
+      "reading": "mù",
+      "english": "A kind of grass; further details are uncertain.",
+      "recordedRow": [
+        "莯",
+        "mù",
+        "A kind of grass; further details are uncertain.",
+        "10 strokes · 艸 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": true,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:萣",
+      "glyph": "萣",
+      "codePoint": "U+8423",
+      "reading": "dìng",
+      "english": "see 茄萣 (Qié dìng); only used in 茄萣 (Jiādìng, “a district in Kaohsiung, Taiwan”)",
+      "recordedRow": [
+        "萣",
+        "dìng",
+        "see 茄萣 (Qié dìng); only used in 茄萣 (Jiādìng, “a district in Kaohsiung, Taiwan”)",
+        "11 strokes · 艸 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:藠",
+      "glyph": "藠",
+      "codePoint": "U+85E0",
+      "reading": "jiào",
+      "english": "see 藠頭 / 藠头 (jiào tou); Chinese onion (Allium chinense)",
+      "recordedRow": [
+        "藠",
+        "jiào",
+        "Allium chinense, Chinese onion",
+        "18 strokes · 艸 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:蘁",
+      "glyph": "蘁",
+      "codePoint": "U+8601",
+      "reading": "wù",
+      "english": "to disobey; contrary; against; to go against; to violate; obscure character, possibly variant of 惡 / 恶 (è); to oppose; to disobey",
+      "recordedRow": [
+        "蘁",
+        "wù",
+        "to disobey; contrary; against; to go against; to violate; obscure character, possibly variant of 惡 / 恶 (è); to oppose; to disobey",
+        "19 strokes · 艸 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": true,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:蛽",
+      "glyph": "蛽",
+      "codePoint": "U+86FD",
+      "reading": "bèi / bài",
+      "english": "(alternative) alternative form of 貝 /贝 (bèi)",
+      "recordedRow": [
+        "蛽",
+        "bèi / bài",
+        "(alternative) alternative form of 貝 /贝 (bèi)",
+        "13 strokes · 虫 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:蝆",
+      "glyph": "蝆",
+      "codePoint": "U+8746",
+      "reading": "yǎng / yáng",
+      "english": "(alternative) alternative form of 蛘 (yáng)",
+      "recordedRow": [
+        "蝆",
+        "yǎng / yáng",
+        "(alternative) alternative form of 蛘 (yáng)",
+        "13 strokes · 虫 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:蝳",
+      "glyph": "蝳",
+      "codePoint": "U+8773",
+      "reading": "dài",
+      "english": "see 蝳蝐 (dài mào); only used in 蝳蝐 (“hawksbill sea turtle (Eretmochelys imbricata)”)",
+      "recordedRow": [
+        "蝳",
+        "dú",
+        "only used in 蝳蜍 (dúyú, “spider”)",
+        "15 strokes · 虫 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:螔",
+      "glyph": "螔",
+      "codePoint": "U+8794",
+      "reading": "yí",
+      "english": "(obsolete) used in 螔蝓 (yíyú); (Hakka) land snail",
+      "recordedRow": [
+        "螔",
+        "yí",
+        "(obsolete) used in 螔蝓 (yíyú); (Hakka) land snail",
+        "16 strokes · 虫 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:蠒",
+      "glyph": "蠒",
+      "codePoint": "U+8812",
+      "reading": "jiǎn",
+      "english": "variant of 繭 / 茧 (jiǎn)",
+      "recordedRow": [
+        "蠒",
+        "jiǎn",
+        "variant of 繭 / 茧 (jiǎn)",
+        "20 strokes · 虫 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:逷",
+      "glyph": "逷",
+      "codePoint": "U+9037",
+      "reading": "tì",
+      "english": "(alternative) alternative form of 逖 (tì, “far; distant”)",
+      "recordedRow": [
+        "逷",
+        "tì",
+        "distant, far away",
+        "11 strokes · 辵 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:邚",
+      "glyph": "邚",
+      "codePoint": "U+909A",
+      "reading": "rú",
+      "english": "(alternative) alternative form of 𨚴; an ancient country name",
+      "recordedRow": [
+        "邚",
+        "rú",
+        "(alternative) alternative form of 𨚴; an ancient country name",
+        "5 strokes · 邑 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:鍫",
+      "glyph": "鍫",
+      "codePoint": "U+936B",
+      "reading": "qiāo",
+      "english": "(alternative) alternative form of 鍬 /锹 (qiāo, “shovel; spade”); variant of 鍬 / 锹 (qiāo)",
+      "recordedRow": [
+        "鍫",
+        "qiāo",
+        "shovel",
+        "17 strokes · 金 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:隬",
+      "glyph": "隬",
+      "codePoint": "U+96AC",
+      "reading": "nǐ",
+      "english": "(archaic) Used in place names.",
+      "recordedRow": [
+        "隬",
+        "nǐ",
+        "(archaic) Used in place names.",
+        "16 strokes · 阜 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:霺",
+      "glyph": "霺",
+      "codePoint": "U+973A",
+      "reading": "wéi / wēi",
+      "english": "old variant of 溦 (wēi)",
+      "recordedRow": [
+        "霺",
+        "wéi / wēi",
+        "old variant of 溦 (wēi)",
+        "21 strokes · 雨 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:靬",
+      "glyph": "靬",
+      "codePoint": "U+976C",
+      "reading": "qián / jiān / kān / hàn",
+      "english": "see 犂靬 (Lí jiān), Han dynasty name for countries in far West; dry leather; a component of the liuma (流馬); only used in 犁靬 (Líjiān); horse tack; (alternative) alternative form of 釬 /焊 (hàn, “brassard; armour plate for the arm”)",
+      "recordedRow": [
+        "靬",
+        "qián / jiān / kān / hàn",
+        "see 犂靬 (Lí jiān), Han dynasty name for countries in far West; dry leather; a component of the liuma (流馬); only used in 犁靬 (Líjiān); horse tack; (alternative) alternative form of 釬 /焊 (hàn, “brassard; armour plate for the arm”)",
+        "12 strokes · 革 radical",
+        "Common"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:鞪",
+      "glyph": "鞪",
+      "codePoint": "U+97AA",
+      "reading": "mù / móu",
+      "english": "(alternative) alternative form of 鍪 (móu)",
+      "recordedRow": [
+        "鞪",
+        "mù / móu",
+        "(alternative) alternative form of 鍪 (móu)",
+        "18 strokes · 革 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:韯",
+      "glyph": "韯",
+      "codePoint": "U+97EF",
+      "reading": "xiān",
+      "english": "(alternative) alternative form of 韱 (xiān, “wild onion; leek”)",
+      "recordedRow": [
+        "韯",
+        "xiān",
+        "wild onions or leeks",
+        "15 strokes · 韭 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:頫",
+      "glyph": "頫",
+      "codePoint": "U+982B",
+      "reading": "fǔ",
+      "english": "(alternative) alternative form of 俯 (fǔ, “to bow the head”); Used in personal names.; variant of 俯 (fǔ)",
+      "recordedRow": [
+        "頫",
+        "fǔ",
+        "bow; nod; condescend",
+        "15 strokes · 頁 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:鬠",
+      "glyph": "鬠",
+      "codePoint": "U+9B20",
+      "reading": "kuò",
+      "english": "(alternative) alternative form of 髺 (“to bind one's hair”)",
+      "recordedRow": [
+        "鬠",
+        "kuò",
+        "to make a top knot; (Cant.) 鬅鬠, to be slovenly dressed",
+        "23 strokes · 髟 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:鼃",
+      "glyph": "鼃",
+      "codePoint": "U+9F03",
+      "reading": "wā",
+      "english": "(alternative) alternative form of 蛙 (“frog”); (alternative, obsolete) alternative form of 哇; old variant of 蛙 (wā)",
+      "recordedRow": [
+        "鼃",
+        "wā",
+        "the edible water-frog",
+        "19 strokes · 黽 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:齼",
+      "glyph": "齼",
+      "codePoint": "U+9F7C",
+      "reading": "chǔ",
+      "english": "(alternative) alternative form of 齭 /𫜭",
+      "recordedRow": [
+        "齼",
+        "chǔ",
+        "(alternative) alternative form of 齭 /𫜭",
+        "28 strokes · 齒 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:龣",
+      "glyph": "龣",
+      "codePoint": "U+9FA3",
+      "reading": "jué",
+      "english": "alternative form of 角; third note in the Chinese pentatonic scale or mi; An ancient musical instrument used in the army.",
+      "recordedRow": [
+        "龣",
+        "jué",
+        "alternative form of 角; third note in the Chinese pentatonic scale or mi; An ancient musical instrument used in the army.",
+        "25 strokes · 龠 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:𠁓",
+      "glyph": "𠁓",
+      "codePoint": "U+20053",
+      "reading": "yù",
+      "english": "(Taiwan) Used in personal names.",
+      "recordedRow": [
+        "𠁓",
+        "yù",
+        "(Taiwan) Used in personal names.",
+        "15 strokes · 一 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𠆧",
+      "glyph": "𠆧",
+      "codePoint": "U+201A7",
+      "reading": "tú",
+      "english": "(Eastern, Min, alternative) alternative form of 儂 /侬 (“person; a person associated with a particular identity or trait; physical, psychological or moral quality or condition; others; I; pronoun suffix”)",
+      "recordedRow": [
+        "𠆧",
+        "tú",
+        "(Eastern, Min, alternative) alternative form of 儂 /侬 (“person; a person associated with a particular identity or trait; physical, psychological or moral quality or condition; others; I; pronoun suffix”)",
+        "4 strokes · 人 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:𠌕",
+      "glyph": "𠌕",
+      "codePoint": "U+20315",
+      "reading": "gòng",
+      "english": "Note: meaning unattested in historical dictionaries (only pronunciation recorded)",
+      "recordedRow": [
+        "𠌕",
+        "gòng",
+        "The meaning of this term is uncertain.",
+        "12 strokes · 人 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": true,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𠔻",
+      "glyph": "𠔻",
+      "codePoint": "U+2053B",
+      "reading": "zhèng",
+      "english": "Note: meaning unattested in historical dictionaries (only pronunciation recorded)",
+      "recordedRow": [
+        "𠔻",
+        "zhèng",
+        "The meaning of this term is uncertain.",
+        "64 strokes · 臼 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": true,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𠣘",
+      "glyph": "𠣘",
+      "codePoint": "U+208D8",
+      "reading": "zhōu",
+      "english": "(alternative, obsolete) alternative form of 周 (zhōu, “all around; all over”)",
+      "recordedRow": [
+        "𠣘",
+        "zhōu",
+        "(alternative, obsolete) alternative form of 周 (zhōu, “all around; all over”)",
+        "8 strokes · 勹 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:𠨕",
+      "glyph": "𠨕",
+      "codePoint": "U+20A15",
+      "reading": "jì",
+      "english": "Note: meaning unattested in historical dictionaries (only pronunciation recorded)",
+      "recordedRow": [
+        "𠨕",
+        "jì",
+        "The meaning of this term is uncertain.",
+        "6 strokes · 卩 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": true,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𠶧",
+      "glyph": "𠶧",
+      "codePoint": "U+20DA7",
+      "reading": "diān",
+      "english": "(Cantonese, alternative) alternative form of 掂 (“straight; upright; settled; smooth”)",
+      "recordedRow": [
+        "𠶧",
+        "diān",
+        "(Cant.) straight, vertical; OK; to pick up with the fingers; verbal aspect marker of successful completion",
+        "11 strokes · 口 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:𠺅",
+      "glyph": "𠺅",
+      "codePoint": "U+20E85",
+      "reading": "liè",
+      "english": "(Taiwanese-Mandarin) Used in personal names.",
+      "recordedRow": [
+        "𠺅",
+        "liè",
+        "(Taiwanese-Mandarin) Used in personal names.",
+        "13 strokes · 口 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𡀇",
+      "glyph": "𡀇",
+      "codePoint": "U+21007",
+      "reading": "dǒng",
+      "english": "(Taiwanese-Mandarin) Used in personal names.",
+      "recordedRow": [
+        "𡀇",
+        "dǒng",
+        "(Taiwanese-Mandarin) Used in personal names.",
+        "16 strokes · 口 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𡂏",
+      "glyph": "𡂏",
+      "codePoint": "U+2108F",
+      "reading": "liè",
+      "english": "(onomatopoeic) Used to describe the sound of gnawing on bones",
+      "recordedRow": [
+        "𡂏",
+        "liè",
+        "(onomatopoeic) Used to describe the sound of gnawing on bones",
+        "18 strokes · 口 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𡙒",
+      "glyph": "𡙒",
+      "codePoint": "U+21652",
+      "reading": "tiān",
+      "english": "Note: meaning unattested for reading tiān in historical dictionaries (same as 太 when read tài)",
+      "recordedRow": [
+        "𡙒",
+        "tiān",
+        "The meaning of this term is uncertain.",
+        "12 strokes · 大 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": true,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𡦪",
+      "glyph": "𡦪",
+      "codePoint": "U+219AA",
+      "reading": "jí",
+      "english": "Note: meaning unattested in historical dictionaries (only pronunciation recorded)",
+      "recordedRow": [
+        "𡦪",
+        "jí",
+        "The meaning of this term is uncertain.",
+        "18 strokes · 子 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": true,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𡷈",
+      "glyph": "𡷈",
+      "codePoint": "U+21DC8",
+      "reading": "shì",
+      "english": "used in place names (such as 𡷈屾山); rock (Dong dialect); alternative form of 澀 / 涩",
+      "recordedRow": [
+        "𡷈",
+        "shì",
+        "The meaning of this term is uncertain. Possibilities include",
+        "9 strokes · 山 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𡷴",
+      "glyph": "𡷴",
+      "codePoint": "U+21DF4",
+      "reading": "cén",
+      "english": "(Taiwanese-Mandarin) Used in personal names.",
+      "recordedRow": [
+        "𡷴",
+        "cén",
+        "(Taiwanese-Mandarin) Used in personal names.",
+        "10 strokes · 山 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𡿭",
+      "glyph": "𡿭",
+      "codePoint": "U+21FED",
+      "reading": "kūn",
+      "english": "variant of 坤",
+      "recordedRow": [
+        "𡿭",
+        "kūn / shuǐ",
+        "The meaning of this term is uncertain.",
+        "6 strokes · 巛 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:𡿭",
+      "glyph": "𡿭",
+      "codePoint": "U+21FED",
+      "reading": "shuǐ",
+      "english": "variant of 水",
+      "recordedRow": [
+        "𡿭",
+        "kūn / shuǐ",
+        "The meaning of this term is uncertain.",
+        "6 strokes · 巛 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:𢈍",
+      "glyph": "𢈍",
+      "codePoint": "U+2220D",
+      "reading": "shǐ",
+      "english": "(Taiwan) Used in personal names.",
+      "recordedRow": [
+        "𢈍",
+        "shǐ",
+        "(Taiwan) Used in personal names.",
+        "9 strokes · 广 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𢈻",
+      "glyph": "𢈻",
+      "codePoint": "U+2223B",
+      "reading": "jié",
+      "english": "Used in personal names.",
+      "recordedRow": [
+        "𢈻",
+        "jié",
+        "Used in personal names.",
+        "11 strokes · 广 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𢣩",
+      "glyph": "𢣩",
+      "codePoint": "U+228E9",
+      "reading": "yín",
+      "english": "(Taiwanese-Mandarin) Used in personal names.",
+      "recordedRow": [
+        "𢣩",
+        "yín",
+        "(Taiwanese-Mandarin) Used in personal names.",
+        "17 strokes · 心 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𢦞",
+      "glyph": "𢦞",
+      "codePoint": "U+2299E",
+      "reading": "guó",
+      "english": "(rare) alternative form of 馘; unable to proceed; tied up; fettered; alternative form of 戩 / 戬 (jiǎn, “blessing”)",
+      "recordedRow": [
+        "𢦞",
+        "guó",
+        "(alternative, rare) alternative form of 馘; The meaning of this term is uncertain. Possibilities include; The meaning of this term is uncertain. Possibilities include:; unable to proceed; tied up; fettered; The meaning of this term is uncertain. Possibilities include; (alternative) The meaning of this term is uncertain. Possibilities include:; (alternative) alternative form of 戩 /戬 (jiǎn, “blessing”)",
+        "8 strokes · 戈 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:𢬗",
+      "glyph": "𢬗",
+      "codePoint": "U+22B17",
+      "reading": "lěi",
+      "english": "(Taiwanese-Mandarin) Used in personal names.",
+      "recordedRow": [
+        "𢬗",
+        "lěi",
+        "(Taiwanese-Mandarin) Used in personal names.",
+        "9 strokes · 手 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𣞁",
+      "glyph": "𣞁",
+      "codePoint": "U+23781",
+      "reading": "róng",
+      "english": "Used in personal names.",
+      "recordedRow": [
+        "𣞁",
+        "róng",
+        "Used in personal names.",
+        "18 strokes · 木 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𣡕",
+      "glyph": "𣡕",
+      "codePoint": "U+23855",
+      "reading": "yàn",
+      "english": "Note: meaning unattested in historical dictionaries (only pronunciation recorded)",
+      "recordedRow": [
+        "𣡕",
+        "yàn",
+        "The meaning of this term is uncertain.",
+        "24 strokes · 木 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": true,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𣡽",
+      "glyph": "𣡽",
+      "codePoint": "U+2387D",
+      "reading": "shā / qí",
+      "english": "Note: meaning unattested in historical dictionaries (only pronunciation recorded)",
+      "recordedRow": [
+        "𣡽",
+        "shā / qí",
+        "The meaning of this term is uncertain.",
+        "32 strokes · 木 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": true,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𣡾",
+      "glyph": "𣡾",
+      "codePoint": "U+2387E",
+      "reading": "hū",
+      "english": "Note: meaning unattested in historical dictionaries (only pronunciation recorded)",
+      "recordedRow": [
+        "𣡾",
+        "hū",
+        "The meaning of this term is uncertain.",
+        "32 strokes · 木 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": true,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𣴏",
+      "glyph": "𣴏",
+      "codePoint": "U+23D0F",
+      "reading": "yǒng",
+      "english": "(Taiwanese-Mandarin) Used in personal names.",
+      "recordedRow": [
+        "𣴏",
+        "yǒng",
+        "(Taiwanese-Mandarin) Used in personal names.",
+        "10 strokes · 水 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𤆁",
+      "glyph": "𤆁",
+      "codePoint": "U+24181",
+      "reading": "chéng",
+      "english": "Note: meaning unattested in historical dictionaries (only pronunciation recorded)",
+      "recordedRow": [
+        "𤆁",
+        "chéng",
+        "The meaning of this term is uncertain.",
+        "35 strokes · 水 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": true,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𤇢",
+      "glyph": "𤇢",
+      "codePoint": "U+241E2",
+      "reading": "bái",
+      "english": "(Taiwanese-Mandarin) Used in personal names.",
+      "recordedRow": [
+        "𤇢",
+        "bái",
+        "(Taiwanese-Mandarin) Used in personal names.",
+        "9 strokes · 火 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𤑟",
+      "glyph": "𤑟",
+      "codePoint": "U+2445F",
+      "reading": "lǔ",
+      "english": "(Taiwanese-Mandarin) Used in personal names.",
+      "recordedRow": [
+        "𤑟",
+        "lǔ",
+        "(Taiwanese-Mandarin) Used in personal names.",
+        "19 strokes · 火 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𤒶",
+      "glyph": "𤒶",
+      "codePoint": "U+244B6",
+      "reading": "zǎo",
+      "english": "(Taiwan) Used in personal names.",
+      "recordedRow": [
+        "𤒶",
+        "zǎo",
+        "(Taiwan) Used in personal names.",
+        "21 strokes · 火 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𤔙",
+      "glyph": "𤔙",
+      "codePoint": "U+24519",
+      "reading": "shuǎ",
+      "english": "Note: meaning unattested in historical dictionaries (only pronunciation recorded)",
+      "recordedRow": [
+        "𤔙",
+        "shuǎ",
+        "The meaning of this term is uncertain.",
+        "12 strokes · 爪 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": true,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𤕇",
+      "glyph": "𤕇",
+      "codePoint": "U+24547",
+      "reading": "sǒu",
+      "english": "Note: meaning unattested in historical dictionaries (only pronunciation recorded)",
+      "recordedRow": [
+        "𤕇",
+        "sǒu",
+        "The meaning of this term is uncertain.",
+        "21 strokes · 爪 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": true,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𤭢",
+      "glyph": "𤭢",
+      "codePoint": "U+24B62",
+      "reading": "cèi / suì",
+      "english": "ancient form of 碎 (suì, “broken into small pieces; shattered”)",
+      "recordedRow": [
+        "𤭢",
+        "cèi / suì",
+        "ancient form of 碎 (suì, “broken into small pieces; shattered”)",
+        "13 strokes · 瓦 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:𤹿",
+      "glyph": "𤹿",
+      "codePoint": "U+24E7F",
+      "reading": "qí",
+      "english": "(archaic) Used in personal names.",
+      "recordedRow": [
+        "𤹿",
+        "qí",
+        "(archaic) Used in personal names.",
+        "16 strokes · 疒 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𥃣",
+      "glyph": "𥃣",
+      "codePoint": "U+250E3",
+      "reading": "kǎi",
+      "english": "Note: meaning unattested in historical dictionaries (only pronunciation recorded)",
+      "recordedRow": [
+        "𥃣",
+        "kǎi",
+        "The meaning of this term is uncertain.",
+        "33 strokes · 皿 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": true,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𥗽",
+      "glyph": "𥗽",
+      "codePoint": "U+255FD",
+      "reading": "lán",
+      "english": "Used in place names.",
+      "recordedRow": [
+        "𥗽",
+        "lán",
+        "Used in place names.",
+        "26 strokes · 石 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𥥱",
+      "glyph": "𥥱",
+      "codePoint": "U+25971",
+      "reading": "chéng",
+      "english": "Note: meaning unattested in historical dictionaries (only pronunciation recorded)",
+      "recordedRow": [
+        "𥥱",
+        "chéng",
+        "The meaning of this term is uncertain.",
+        "11 strokes · 穴 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": true,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𥭘",
+      "glyph": "𥭘",
+      "codePoint": "U+25B58",
+      "reading": "chī",
+      "english": "(Min, alternative) variant of 篩／筛 (“sieve, to sift”)",
+      "recordedRow": [
+        "𥭘",
+        "chī",
+        "(Min, alternative) variant of 篩／筛 (“sieve, to sift”)",
+        "13 strokes · 竹 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:𥷹",
+      "glyph": "𥷹",
+      "codePoint": "U+25DF9",
+      "reading": "sè",
+      "english": "Note: meaning unattested in historical dictionaries (only pronunciation recorded)",
+      "recordedRow": [
+        "𥷹",
+        "sè",
+        "The meaning of this term is uncertain.",
+        "24 strokes · 竹 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": true,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𦾈",
+      "glyph": "𦾈",
+      "codePoint": "U+26F88",
+      "reading": "zǎo",
+      "english": "(Taiwan) Used in personal names.",
+      "recordedRow": [
+        "𦾈",
+        "zǎo",
+        "(Taiwan) Used in personal names.",
+        "17 strokes · 艸 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𦾮",
+      "glyph": "𦾮",
+      "codePoint": "U+26FAE",
+      "reading": "gàn",
+      "english": "A kind of grass; further details are uncertain.",
+      "recordedRow": [
+        "𦾮",
+        "gàn",
+        "A kind of grass; further details are uncertain.",
+        "18 strokes · 艸 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": true,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𧈸",
+      "glyph": "𧈸",
+      "codePoint": "U+27238",
+      "reading": "zǐ",
+      "english": "(Taiwanese-Mandarin) Used in personal names.",
+      "recordedRow": [
+        "𧈸",
+        "zǐ",
+        "(Taiwanese-Mandarin) Used in personal names.",
+        "9 strokes · 虫 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𧈹",
+      "glyph": "𧈹",
+      "codePoint": "U+27239",
+      "reading": "zǎo / dà",
+      "english": "(Taiwanese-Mandarin) Used in personal names.",
+      "recordedRow": [
+        "𧈹",
+        "zǎo / dà",
+        "(Taiwanese-Mandarin) Used in personal names.",
+        "9 strokes · 虫 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𧊜",
+      "glyph": "𧊜",
+      "codePoint": "U+2729C",
+      "reading": "è",
+      "english": "(alternative) alternative form of 鱷 /鳄 (è, “crocodile”)",
+      "recordedRow": [
+        "𧊜",
+        "è",
+        "(alternative) alternative form of 鱷 /鳄 (è, “crocodile”)",
+        "12 strokes · 虫 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:𧔦",
+      "glyph": "𧔦",
+      "codePoint": "U+27526",
+      "reading": "yè / yē",
+      "english": "(alternative) alternative form of 蠮 (yē), only used in 𧔦螉",
+      "recordedRow": [
+        "𧔦",
+        "yè / yē",
+        "(alternative) alternative form of 蠮 (yē), only used in 𧔦螉",
+        "22 strokes · 虫 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:𧜉",
+      "glyph": "𧜉",
+      "codePoint": "U+27709",
+      "reading": "gǎo",
+      "english": "Note: meaning unattested in classical dictionaries (suspected variant of 稾)",
+      "recordedRow": [
+        "𧜉",
+        "gǎo",
+        "The meaning of this term is uncertain.",
+        "15 strokes · 衣 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": true,
+      "uncertain": true,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𨄥",
+      "glyph": "𨄥",
+      "codePoint": "U+28125",
+      "reading": "hū",
+      "english": "(Taiwanese-Mandarin) Used in personal names.",
+      "recordedRow": [
+        "𨄥",
+        "hū",
+        "(Taiwanese-Mandarin) Used in personal names.",
+        "18 strokes · 足 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𨟠",
+      "glyph": "𨟠",
+      "codePoint": "U+287E0",
+      "reading": "quān",
+      "english": "Used in place names.",
+      "recordedRow": [
+        "𨟠",
+        "quān",
+        "Used in place names.",
+        "20 strokes · 邑 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𨩝",
+      "glyph": "𨩝",
+      "codePoint": "U+28A5D",
+      "reading": "nüè",
+      "english": "(Taiwan) Used in personal names.",
+      "recordedRow": [
+        "𨩝",
+        "nüè",
+        "(Taiwan) Used in personal names.",
+        "17 strokes · 金 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𨰻",
+      "glyph": "𨰻",
+      "codePoint": "U+28C3B",
+      "reading": "bǎo / yù",
+      "english": "(archaic, rare) meaning uncertain in historical dictionaries; possibly treasure (see 寶 / 宝 bǎo) or jade (see 玉 yù)",
+      "recordedRow": [
+        "𨰻",
+        "bǎo / yù",
+        "(archaic, rare) The meaning of this term is uncertain. Possibilities include:; (archaic, rare) treasure ⇒ 寶／宝 (bǎo); (archaic, rare) jade ⇒ 玉 (yù)",
+        "32 strokes · 金 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": true,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𨷾",
+      "glyph": "𨷾",
+      "codePoint": "U+28DFE",
+      "reading": "dàng",
+      "english": "Note: meaning unattested in historical dictionaries (possibly a bustling gate/courtyard)",
+      "recordedRow": [
+        "𨷾",
+        "dàng",
+        "The meaning of this term is uncertain.",
+        "32 strokes · 門 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": true,
+      "uncertain": true,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𨻧",
+      "glyph": "𨻧",
+      "codePoint": "U+28EE7",
+      "reading": "liú",
+      "english": "Used in place names.",
+      "recordedRow": [
+        "𨻧",
+        "liú",
+        "Used in place names.",
+        "12 strokes · 阜 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𨽣",
+      "glyph": "𨽣",
+      "codePoint": "U+28F63",
+      "reading": "zǎo",
+      "english": "(Taiwan) Used in personal names.",
+      "recordedRow": [
+        "𨽣",
+        "zǎo",
+        "(Taiwan) Used in personal names.",
+        "19 strokes · 阜 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𨾊",
+      "glyph": "𨾊",
+      "codePoint": "U+28F8A",
+      "reading": "hóng",
+      "english": "(alternative) alternative form of 䲨 /𬷾 (hóng, “swan goose”); synonym of 傭 /佣",
+      "recordedRow": [
+        "𨾊",
+        "hóng",
+        "(alternative) alternative form of 䲨 /𬷾 (hóng, “swan goose”); synonym of 傭 /佣",
+        "11 strokes · 隹 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:𩃬",
+      "glyph": "𩃬",
+      "codePoint": "U+290EC",
+      "reading": "yīn",
+      "english": "(alternative) alternative form of 陰 /阴 (yīn); a surname",
+      "recordedRow": [
+        "𩃬",
+        "yīn",
+        "(alternative) alternative form of 陰 /阴 (yīn); a surname",
+        "16 strokes · 雨 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:𪚥",
+      "glyph": "𪚥",
+      "codePoint": "U+2A6A5",
+      "reading": "zhé",
+      "english": "(alternative, obsolete, rare) alternative form of 讋 /詟 (zhé, “verbose; talkative”)",
+      "recordedRow": [
+        "𪚥",
+        "zhé",
+        "verbose",
+        "64 strokes · 龍 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:𪟧",
+      "glyph": "𪟧",
+      "codePoint": "U+2A7E7",
+      "reading": "nào",
+      "english": "Note: meaning unattested in historical dictionaries (only pronunciation recorded)",
+      "recordedRow": [
+        "𪟧",
+        "nào",
+        "The meaning of this term is uncertain.",
+        "21 strokes · 力 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": true,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𪧷",
+      "glyph": "𪧷",
+      "codePoint": "U+2A9F7",
+      "reading": "lè",
+      "english": "used in personal names.",
+      "recordedRow": [
+        "𪧷",
+        "lè",
+        "used in personal names.",
+        "6 strokes · 寸 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𪨫",
+      "glyph": "𪨫",
+      "codePoint": "U+2AA2B",
+      "reading": "mǎo",
+      "english": "(Taiwanese-Mandarin) Used in personal names.",
+      "recordedRow": [
+        "𪨫",
+        "mǎo",
+        "(Taiwanese-Mandarin) Used in personal names.",
+        "8 strokes · 山 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𪭴",
+      "glyph": "𪭴",
+      "codePoint": "U+2AB74",
+      "reading": "zǒu",
+      "english": "(Taiwanese-Mandarin) Used in personal names.",
+      "recordedRow": [
+        "𪭴",
+        "zǒu",
+        "(Taiwanese-Mandarin) Used in personal names.",
+        "10 strokes · 手 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𫞂",
+      "glyph": "𫞂",
+      "codePoint": "U+2B782",
+      "reading": "yù",
+      "english": "(Taiwanese-Mandarin) Used in personal names.",
+      "recordedRow": [
+        "𫞂",
+        "yù",
+        "(Taiwanese-Mandarin) Used in personal names.",
+        "9 strokes · 日 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𫡅",
+      "glyph": "𫡅",
+      "codePoint": "U+2B845",
+      "reading": "jiū",
+      "english": "(Taiwanese-Mandarin) Used in personal names.",
+      "recordedRow": [
+        "𫡅",
+        "jiū",
+        "(Taiwanese-Mandarin) Used in personal names.",
+        "4 strokes · 丨 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𭯹",
+      "glyph": "𭯹",
+      "codePoint": "U+2DBF9",
+      "reading": "yì",
+      "english": "(Taiwanese-Mandarin) Used in personal names.",
+      "recordedRow": [
+        "𭯹",
+        "yì",
+        "(Taiwanese-Mandarin) Used in personal names.",
+        "7 strokes · 水 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𱒌",
+      "glyph": "𱒌",
+      "codePoint": "U+3148C",
+      "reading": "yǎng",
+      "english": "(Taiwanese-Mandarin) Used in personal names.; (Hakka, Hong-Kong) Used to indicate the sound of a dog barking",
+      "recordedRow": [
+        "𱒌",
+        "yǎng",
+        "(Taiwanese-Mandarin) Used in personal names.; (Hakka, Hong-Kong) Used to indicate the sound of a dog barking",
+        "7 strokes · 口 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𲆱",
+      "glyph": "𲆱",
+      "codePoint": "U+321B1",
+      "reading": "péng",
+      "english": "(Taiwan) only used in 𲆱酸 (“boronic acid”)",
+      "recordedRow": [
+        "𲆱",
+        "péng",
+        "(Taiwan) only used in 𲆱酸 (“boronic acid”)",
+        "15 strokes · 酉 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𲠆",
+      "glyph": "𲠆",
+      "codePoint": "U+32806",
+      "reading": "àn",
+      "english": "(Taiwanese-Mandarin) Used in company names",
+      "recordedRow": [
+        "𲠆",
+        "àn",
+        "(Taiwanese-Mandarin) Used in company names",
+        "11 strokes · 心 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:𲤖",
+      "glyph": "𲤖",
+      "codePoint": "U+32916",
+      "reading": "sù",
+      "english": "(Taiwan) Used in personal names.",
+      "recordedRow": [
+        "𲤖",
+        "sù",
+        "(Taiwan) Used in personal names.",
+        "9 strokes · 日 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": true,
+      "usageLead": true,
+      "referenceLead": false
+    },
+    {
+      "id": "Characters:挩",
+      "glyph": "挩",
+      "codePoint": "U+6329",
+      "reading": "yǎn",
+      "english": "same as 抁 (moving or shaking)",
+      "recordedRow": [
+        "挩",
+        "tuō",
+        "release; omission or error; strike or beat",
+        "10 strokes · 手 radical",
+        "Traditional"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:捝",
+      "glyph": "捝",
+      "codePoint": "U+635D",
+      "reading": "tuō / tuì / shuì / yǎn",
+      "english": "variant of 挩",
+      "recordedRow": [
+        "捝",
+        "tuō / tuì / shuì / yǎn",
+        "variant of 挩",
+        "10 strokes · 手 radical",
+        "Simplified"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:涚",
+      "glyph": "涚",
+      "codePoint": "U+6D9A",
+      "reading": "shuì",
+      "english": "variant of 涗",
+      "recordedRow": [
+        "涚",
+        "shuì",
+        "variant of 涗",
+        "10 strokes · 水 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    },
+    {
+      "id": "Characters:蒀",
+      "glyph": "蒀",
+      "codePoint": "U+8480",
+      "reading": "yūn",
+      "english": "variant of 蒕",
+      "recordedRow": [
+        "蒀",
+        "yūn",
+        "variant of 蒕",
+        "12 strokes · 艸 radical"
+      ],
+      "missingEnglish": false,
+      "unattested": false,
+      "uncertain": false,
+      "nameRole": false,
+      "usageLead": false,
+      "referenceLead": true
+    }
+  ]
+}
