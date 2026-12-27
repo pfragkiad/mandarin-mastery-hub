@@ -299,12 +299,12 @@ export function PairMatrix({ data, pair, hidden, search, onFilter, onPick }: { d
   const filter = matrixFilter(search);
   return <section className="tone-matrix-section" aria-label="Tone pairs">
     <h2 className="pinyin-group-title">Choose a tone pair <span>20 pairs · {data.examples.filter(e => e.inPairMatrix).length} words</span></h2>
-    <p className="tone-sounds-helper tone-matrix-guide">First tone down the side, second tone across the top.</p>
+    <p className="tone-sounds-helper tone-matrix-guide">First syllable down the side, second syllable across the top.</p>
     <div className="tone-following-filter tone-matrix-filter" role="group" aria-label="Tone pair filter">
-      <FilterSelect label="Filter by" ariaLabel="Filter tone position" value={filter.axis}
-        items={[{ value: 'first', label: 'First tone' }, { value: 'second', label: 'Second tone' }]}
+      <FilterSelect label="Filter by" ariaLabel="Filter syllable position" value={filter.axis}
+        items={[{ value: 'first', label: 'First syllable' }, { value: 'second', label: 'Second syllable' }]}
         onValueChange={axis => onFilter({ matrixAxis: axis, matrixTone: String(filter.tone === 5 ? 1 : filter.tone) })}/>
-      <div className="tone-following-filter" role="group" aria-label={filter.axis === 'first' ? 'First tone' : 'Second tone'}>
+      <div className="tone-following-filter" role="group" aria-label={filter.axis === 'first' ? 'First syllable' : 'Second syllable'}>
         {filter.tones.map(tone => <Button key={tone} variant="ghost" size="sm"
           className={`stroke-pill sound-secondary-toggle tone-${tone}${filter.tone === tone ? ' is-on' : ''}`}
           aria-pressed={filter.tone === tone} onClick={() => onFilter({ matrixTone: String(tone) })}>

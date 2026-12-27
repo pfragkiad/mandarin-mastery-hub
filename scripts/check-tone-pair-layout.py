@@ -36,15 +36,15 @@ async def main():
      if axis=='second':
       await page.set_viewport_size({'width':849,'height':1800})
       await expect(filters).to_be_visible()
-      await filters.get_by_role('combobox',name='Filter tone position',exact=True).click()
-      await page.get_by_role('option',name='Second tone',exact=True).click()
+      await filters.get_by_role('combobox',name='Filter syllable position',exact=True).click()
+      await page.get_by_role('option',name='Second syllable',exact=True).click()
       await filters.get_by_role('button',name='Neutral',exact=True).click()
       await expect(cells).to_have_count(4)
      elif menu=='rail':
       await page.set_viewport_size({'width':849,'height':1800})
       await expect(filters).to_be_visible()
-      await filters.get_by_role('combobox',name='Filter tone position',exact=True).click()
-      await page.get_by_role('option',name='First tone',exact=True).click()
+      await filters.get_by_role('combobox',name='Filter syllable position',exact=True).click()
+      await page.get_by_role('option',name='First syllable',exact=True).click()
       await expect(cells).to_have_count(5)
      states={}
      switches=[]
