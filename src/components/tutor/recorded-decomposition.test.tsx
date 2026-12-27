@@ -6,7 +6,7 @@ import { parseIdsTree } from '@/lib/ids-tree';
 import { catalog } from '@/lib/catalog-store';
 import { RecordedDecomposition } from './character-enrichment';
 
-vi.mock('./decomposition-tree', () => ({ DecompositionTree: ({ node }: { node: unknown }) => <li>{JSON.stringify(node)}</li> }));
+vi.mock('./decomposition-tree', async importOriginal => ({ ...(await importOriginal<object>()), DecompositionTree: ({ node }: { node: unknown }) => <li>{JSON.stringify(node)}</li> }));
 vi.mock('./graphical-relationship', () => ({ useIdentifiedHanziForms: () => undefined, useHanziStandIns: () => undefined }));
 vi.mock('./decomposition-labels', () => ({ useSharedLabelColumn: () => undefined }));
 vi.mock('./source-info', () => ({ SourceInfo: () => null }));

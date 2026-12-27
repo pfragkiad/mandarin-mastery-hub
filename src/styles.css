@@ -1023,7 +1023,7 @@ html:root .decomposition-trees > p.enrichment-expression > small { font-size: va
 .decomposition-owning-root:not(.hide-structure-names *) > .decomposition-node:has(+ ul:not([hidden]))::after { content: ''; position: absolute; left: 12px; top: calc(50% + 16px); height: calc(50% - 16px + var(--record-tile-gap)); border-left: 1px solid var(--border); pointer-events: none; }
 .decomposition-owning-root > .decomposition-node { position: relative; }
 .decomposition-source-heading { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
-.decomposition-extension-tools { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 8px 16px; }
+.decomposition-extension-tools { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 8px 16px; margin-bottom: var(--record-tile-gap); }
 /* Depth selector (shared segmented look) and the separate Structure names switch. */
 .decomposition-depth-options { display: inline-flex; text-transform: none; letter-spacing: normal; }
 .decomposition-depth-options button { height: 26px; padding: 0 10px; font-size: 12px; }

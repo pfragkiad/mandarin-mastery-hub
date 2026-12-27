@@ -1,4 +1,6 @@
 # Current request
+- [x] Add the shared revealed-count / Hide again control beside decomposition hiding; reset both sources without changing collapse/depth. Verified on 我 at 1280px/390px and in the focused regression test.
+- [x] Add spacing below the common Base/Full depth settings row; measured 12px to the source heading at 1280px/390px.
 - [x] Keep the shared collapse chevron beside nested layout icons with names hidden; verified 我/我们 in both source trees at wide/narrow widths.
 - [x] Keep tiles visible when collapsed layout names are hidden; preserve glyph collapse.
 - [x] Reuse the overlaid slot icon for nested BabelStone groups; verified 我 and 我们 in both source trees at 1280px/390px.

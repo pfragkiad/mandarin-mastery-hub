@@ -4,7 +4,7 @@ import { TileStampHint } from './tile-stamp-hint';
 import { HintPill } from './click-hint';
 import { MeaningText } from './meaning-text';
 import { openDetailsHint } from '@/lib/tile-hints';
-import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from 'react';
+import { createContext, useContext, useEffect, useId, useRef, useState, type ReactNode } from 'react';
 import { Link } from '@tanstack/react-router';
 import { ChevronRight, Columns2, Columns3, Rows2, Rows3, FlipHorizontal2, RotateCw, Layers2, Minus } from 'lucide-react';
 import { CloseButton } from '@/components/ui/close-button';
@@ -150,6 +150,9 @@ export type StandIns = Record<string, StandIn>;
 const ExtensionContext = createContext<DecompositionResolver | undefined>(undefined);
 const StructureNamesContext = createContext(true);
 const HiddenContentContext = createContext(false);
+/** Shared occurrence identities allow Hide again to reset both source trees without
+ * remounting rows or losing their independent expansion/collapse choices. */
+export const DecompositionRevealContext = createContext<{ revealed: ReadonlySet<string>; toggle: (id: string) => void; forget: (id: string) => void } | null>(null);
 export function DecompositionTree({ node, owner, scope, identified, standIns, resolve, structureNames = true, hideContent = false }: { hideContent?: boolean; structureNames?: boolean; resolve?: DecompositionResolver | undefined; node: ExtendedNode; owner?: string | undefined; scope?: DecompositionScope | undefined; identified?: IdentifiedForms | undefined; standIns?: StandIns | undefined }) {
   const [rootClosed, setRootClosed] = useState(false);
   const rows = <DecompositionNodeRow node={node} owner={owner} scope={scope} identified={identified} standIns={standIns} path={ROOT_PATH} ancestors={owner ? [owner] : []}/>;
@@ -196,9 +199,18 @@ function DecompositionNodeRow({ node, owner, scope, identified, standIns, path, 
   const resolve = useContext(ExtensionContext);
   const structureNames = useContext(StructureNamesContext);
   const hideContent = useContext(HiddenContentContext);
+  const revealGroup = useContext(DecompositionRevealContext);
+  const occurrenceId = useId();
   // Local occurrence state: revealing one row never reveals siblings or another source.
-  const [revealed, setRevealed] = useState(false);
+  const [localRevealed, setRevealed] = useState(false);
+  const revealed = revealGroup ? revealGroup.revealed.has(occurrenceId) : localRevealed;
+  const forget = revealGroup?.forget;
+  useEffect(() => () => { forget?.(occurrenceId); }, [forget, occurrenceId]);
   useEffect(() => { setRevealed(false); }, [hideContent, node.glyph]);
+  function toggleContent() {
+    if (revealGroup) revealGroup.toggle(occurrenceId);
+    else setRevealed(value => !value);
+  }
   const [candidate, setCandidate] = useState<DecompositionNode | null>(null);
   const [closed, setClosed] = useState(false);
   const [extended, setExtended] = useState(false);
@@ -371,8 +383,8 @@ function DecompositionNodeRow({ node, owner, scope, identified, standIns, path, 
   return <li className={`decomposition-loading-stage${prefix ? " decomposition-owning-root" : ""}${IDS_LAYOUTS[node.glyph] ? " decomposition-operator" : ""}`}><div className="decomposition-node">{node.position ? <PositionLabel position={node.position} slot={slot}/> : null}{prefix}{(children?.length || candidate) ? <Button variant="ghost" size="icon" className="decomposition-expand" aria-expanded={Boolean(children?.length && !childrenClosed)} aria-label={`${children?.length && !childrenClosed ? 'Collapse' : 'Expand'} ${node.glyph} decomposition`} onClick={() => { void toggleNode(); }}><ChevronRight className={children?.length && !childrenClosed ? 'is-open' : ''}/></Button> : null}{IDS_LAYOUTS[node.glyph] ? <div className="decomposition-layout" aria-label={`${IDS_LAYOUTS[node.glyph]} structure`}><LayoutIcon operator={node.glyph}/><small>{IDS_LAYOUTS[node.glyph]}</small></div> : <div className={`decomposition-part${hideContent ? ' cursor-pointer' : ''}`} data-content-hidden={hideContent && !revealed ? 'true' : undefined} role={hideContent ? 'button' : undefined} tabIndex={hideContent ? 0 : undefined} aria-label={hideContent ? `${revealed ? 'Hide' : 'Reveal'} ${node.glyph} translation and pinyin` : undefined} aria-pressed={hideContent ? revealed : undefined} onClick={event => {
     const control = event.target instanceof Element ? event.target.closest('button, a, [role="button"]') : null;
     if (!hideContent || (control && control !== event.currentTarget)) return;
-    event.stopPropagation(); setRevealed(value => !value);
+    event.stopPropagation(); toggleContent();
   }} onKeyDown={event => {
-    if (hideContent && event.target === event.currentTarget && (event.key === 'Enter' || event.key === ' ')) { event.preventDefault(); event.stopPropagation(); setRevealed(value => !value); }
+    if (hideContent && event.target === event.currentTarget && (event.key === 'Enter' || event.key === ' ')) { event.preventDefault(); event.stopPropagation(); toggleContent(); }
   }}>{glyph}<small className="decomposition-facts"><span className="decomposition-facts-row">{/* Omit the empty pronunciation slot so its flex gap never indents a classification-only row. */}{(pinyin || spoken) ? <span className="decomposition-pronunciation">{spoken && reading && pinyin === reading && hasReadingOptions(spoken, reading) ? <MultiReadingSpeakers spoken={spoken} reading={reading} variant="inline"/> : <>{pinyin ? <span className="pinyin">{pinyin}</span> : null}{spoken ? <NodeAudio glyph={node.glyph} spoken={spoken} reading={reading} recording={Boolean(recording)} available={available}/> : null}</>}</span> : null}{/* Identity pills are one group: Radical and Traditional move to the next line together. */}<span className="identity-pill-group">{standIn ? <span className="decomposition-classification">Modern shape</span> : context.radicals.length ? context.radicals.map(radical => <HintPill key={radical.id} className="word-hsk-id radical-tag" title={radicalTitle ?? `Kangxi radical #${radical.number}`}>Radical #{radical.number}</HintPill>) : !dictionary ? <span className="decomposition-classification">{classification}</span> : null}{traditional && <HintPill className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</HintPill>}</span></span>{standIn && <span className="decomposition-meaning"><StandInNote standIn={standIn}/></span>}{(dictionary || fallback?.meaning) ? <span className="decomposition-meaning"><MeaningText text={dictionary || fallback?.meaning || ''} qualifierPills="senses" tail={dictionary && exactRecord && card && !shared && !fallback ? <CharacterMeaningsBadge glyph={node.glyph} reading={card.pinyin} meaning={card.meaning} kind={card.kind}/> : undefined}/></span> : null}{isUnlistedUnicode && <GraphicalStructuralVariant query={relationshipQuery} parent={scope?.parent ?? null} part={scope ? node.glyph : null} gTree={scope?.gTree} structuralRadical={(scope ? structuralRadicalAt(scope.parent, scope.hanziTree, scope.gTree, path) : null)}/>}</small></div>}</div>{loading && <div className="decomposition-wait-overlay"><SectionPlaceholder heading={null} label="Extending decomposition" shape="text" rows={2}/></div>}{children?.length ? <ul hidden={childrenClosed}>{children.map((child, i) => <DecompositionNodeRow key={`${child.position}-${i}`} node={child} slot={IDS_LAYOUTS[node.glyph] ? { operator: node.glyph, index: i } : undefined} owner={graft ? node.glyph : childOwner(node, owner)} scope={graft ? undefined : scope} identified={graft ? undefined : identified} standIns={graft ? undefined : standIns} path={graft ? [] : [...path, i]} ancestors={graft ? [...ancestors, node.glyph] : ancestors}/> )}</ul> : null}{after}</li>;
 }
