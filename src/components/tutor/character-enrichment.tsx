@@ -58,7 +58,7 @@ export function RecordedDecomposition({ character, tree, status, record }: { cha
   // One presentation choice controls all sources; Minimal also hides structure names.
   const [minimal, setMinimal] = useState(true);
   const [hanziOnly, setHanziOnly] = useState(false);
-  const [audioOnReveal, setAudioOnReveal] = useState(false);
+  const [audioOnReveal, setAudioOnReveal] = useState(true);
   // Exact row instances, not glyph text: repeated parts and the two sources stay independent.
   const [revealed, setRevealed] = useState<ReadonlySet<string>>(() => new Set());
   const toggleReveal = useCallback((id: string) => setRevealed(previous => {

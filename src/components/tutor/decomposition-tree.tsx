@@ -11,8 +11,8 @@ import { CloseButton } from '@/components/ui/close-button';
 import { Button } from '@/components/ui/button';
 import { decompositionGlyphIndex as glyphIndex, glyphScript, decompositionDestination as libraryDestination, libraryEntries, radicalVariantFallback, type DecompositionNode } from '@/lib/character-library';
 import { glyphPresentation } from '@/lib/glyph-presentation';
-import { characterRecording, playCharacter } from '@/lib/catalog-store';
-import { CharacterMeaningsBadge, MultiReadingSpeakers, hasReadingOptions } from './reading-speakers';
+import { characterRecording, playCharacter, primaryReadings } from '@/lib/catalog-store';
+import { CharacterMeaningsBadge, MultiReadingSpeakers, hasReadingOptions, splitReadings } from './reading-speakers';
 import { glyphLead } from '@/lib/vocabulary-meaning';
 import { useWorkspace } from './workspace';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
@@ -213,7 +213,7 @@ function DecompositionNodeRow({ node, owner, scope, identified, standIns, path, 
     else setRevealed(value => !value);
     // User-initiated reveal only: reuse the speaker's exact speech/reading and
     // availability, never infer audio for graphical parts or play on a reset.
-    if (!revealed && revealGroup?.autoPlay && spoken && available) void playCharacter(spoken, preferences.slow, reading);
+    if (!revealed && revealGroup?.autoPlay && spoken && revealAvailable) void playCharacter(spoken, preferences.slow, revealReading);
   }
   const [candidate, setCandidate] = useState<DecompositionNode | null>(null);
   const [closed, setClosed] = useState(false);
@@ -282,6 +282,14 @@ function DecompositionNodeRow({ node, owner, scope, identified, standIns, path, 
   const pinyin = standIn ? '' : shared ? shared.pinyin : fallback ? fallback.pinyin : exactRecord ? presentation?.reading || '' : '';
   const recording = spoken ? characterRecording(spoken, reading) : null;
   const available = usePronunciationAvailability(Boolean(recording), reading);
+  // MultiReadingSpeakers reduces the source field to visible primary readings.
+  // Reveal must use that same adapter, not the combined field (丨: gǔn / shù).
+  // A single reveal action plays only the first visible reading, never joined pinyin.
+  const revealReading = spoken && reading && pinyin === reading && hasReadingOptions(spoken, reading)
+    ? splitReadings(primaryReadings(spoken, reading).pinyin)[0] ?? null
+    : reading;
+  const revealRecording = spoken ? characterRecording(spoken, revealReading) : null;
+  const revealAvailable = usePronunciationAvailability(Boolean(revealRecording), revealReading);
   // Say why a context-resolved badge differs from the glyph's standalone identity.
   const radicalTitle = context.basis === 'declared' ? `Declared radical of ${owner} (Unihan)` : context.basis === 'etymology' ? `Identified as ${resolvedHeading} through this character’s etymology` : context.basis === 'position' ? `${node.position[0]?.toUpperCase()}${node.position.slice(1)}-side ${node.glyph} is the ${resolvedHeading} form` : undefined;
   const linkTitle = shared ? `Open Kangxi radical #${context.radicals[0]?.number} ${resolvedHeading}` : exactRecord ? `Open the ${card?.kind.replace(/s$/, '').toLowerCase()} card for ${node.glyph}` : `Open the sourced Kangxi radical for ${node.glyph}`;

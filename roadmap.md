@@ -1,4 +1,5 @@
 # Current request
+- [x] Match decomposition reveal audio to the visible tile reading using the shared primary-reading adapter. Radical 2 regression and all 34 decomposition tests pass; 他 browser check confirms reveal and speaker request the identical gǔn recording, with hide silent.
 - [x] Allow main record tabs to wrap as Usage/Draw and Decomposition/Etymology; keep other tab rows unchanged. Verified 320–1280px narrowing/widening, no clipping and tab switching; 16 existing tab tests pass.
 - [x] Disable hints on blurred decomposition occurrences and keep owning roots visible; 39 focused tests pass, pictured Vocabulary card verified at 1280px/390px and 我 character card at 1280px.
 - [x] Match decomposition grouping mockup with shared Separator after Minimal and Hide translation before Audio on reveal; verified wrapping and zero toggle/thumb movement at 1520px/1280px/390px.

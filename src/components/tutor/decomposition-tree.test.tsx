@@ -36,6 +36,23 @@ vi.mock('./use-pronunciation-availability', () => ({
 }));
 
 describe('Decomposition component audio', () => {
+  it('reveals radical 2 with the displayed gǔn reading, exactly like its visible speaker, not secondary shù', () => {
+    vi.mocked(playCharacter).mockClear();
+    render(<RecordedDecomposition tree={{ glyph: '⿰', position: '', children: [{ glyph: '丨', position: 'right' }] }} source="test" record={null}/>);
+    fireEvent.click(screen.getByRole('switch', { name: 'Hide translation and pinyin' }));
+    const tile = screen.getByRole('button', { name: 'Reveal 丨 translation and pinyin' });
+    fireEvent.click(tile);
+    expect(tile.querySelector('.pinyin')).toHaveTextContent('gǔn');
+    expect(playCharacter).toHaveBeenCalledExactlyOnceWith('丨', false, 'gǔn');
+    fireEvent.click(screen.getByRole('button', { name: 'Listen to 丨 gǔn' }));
+    expect(playCharacter).toHaveBeenCalledTimes(2);
+    expect(playCharacter).toHaveBeenLastCalledWith('丨', false, 'gǔn');
+    fireEvent.click(tile);
+    expect(playCharacter).toHaveBeenCalledTimes(2);
+    fireEvent.keyDown(tile, { key: 'Enter' });
+    expect(playCharacter).toHaveBeenCalledTimes(3);
+    expect(playCharacter).toHaveBeenLastCalledWith('丨', false, 'gǔn');
+  });
   it('disables hidden occurrence hints and restores them only after that tile is revealed', () => {
     hints.enabled = true;
     hints.open.mockClear();
@@ -65,13 +82,15 @@ describe('Decomposition component audio', () => {
     expect(container.querySelector('.decomposition-owning-root .decomposition-facts')).not.toHaveAttribute('inert');
     expect(screen.getByRole('button', { name: 'Reveal 木 translation and pinyin' })).toHaveAttribute('data-content-hidden', 'true');
   });
-  it('defaults reveal audio off and plays the exact tile reading only on enabled reveals in either source', () => {
+  it('defaults reveal audio on and plays the exact tile reading only on enabled reveals in either source', () => {
     vi.mocked(playCharacter).mockClear();
     const tree = { glyph: '⿰', position: '', children: [{ glyph: '木', position: 'left' }, { glyph: '水', position: 'right' }] };
     const record = { comparison: { alternatives: [{ directG: true, expression: '⿱木木', qualifiers: 'G', virtualG: false }] } } as CharacterEnrichment;
     render(<RecordedDecomposition tree={tree} source="test" record={record}/>);
     const audio = screen.getByRole('switch', { name: 'Audio on reveal' });
-    expect(audio).toHaveAttribute('aria-checked', 'false');
+    expect(audio).toHaveAttribute('aria-checked', 'true');
+    expect(playCharacter).not.toHaveBeenCalled();
+    fireEvent.click(audio); // Explicitly disabling audio keeps reveals silent.
     fireEvent.click(screen.getByRole('switch', { name: 'Hide translation and pinyin' }));
     const parts = screen.getAllByRole('button', { name: 'Reveal 木 translation and pinyin' });
     fireEvent.click(parts[0]!);
@@ -95,7 +114,6 @@ describe('Decomposition component audio', () => {
     vi.mocked(playCharacter).mockClear();
     render(<RecordedDecomposition tree={{ glyph: '⿰', position: '', children: [{ glyph: '?', position: 'left' }, { glyph: '木', position: 'right' }] }} source="test" record={null}/>);
     fireEvent.click(screen.getByRole('switch', { name: 'Hide translation and pinyin' }));
-    fireEvent.click(screen.getByRole('switch', { name: 'Audio on reveal' }));
     fireEvent.click(screen.getByRole('button', { name: 'Reveal ? translation and pinyin' }));
     expect(playCharacter).not.toHaveBeenCalled();
     expect(screen.getByRole('button', { name: 'Hide ? translation and pinyin' })).not.toHaveAttribute('data-content-hidden');
