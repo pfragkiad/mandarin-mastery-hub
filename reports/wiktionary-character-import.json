@@ -45,14 +45,16 @@
       "gzip": 499596
     }
   },
+  "resultBytesMode": "Repository-owned UTF-8 text with CRLF converted to LF only; files are not rewritten",
+  "baselineBytesMode": "Unchanged frozen exact-byte measurements from selection.json",
   "resultBytes": {
     "characters": {
       "raw": 1103355,
-      "gzip": 257536
+      "gzip": 258460
     },
     "catalog": {
-      "raw": 8047947,
-      "gzip": 736426
+      "raw": 8566516,
+      "gzip": 804376
     }
   },
   "selectionSha256": "66d96659ec7513fb6f8e8893353836ab760069065121d22b484e0ec0726adc75",

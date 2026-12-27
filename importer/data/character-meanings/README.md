@@ -1,5 +1,21 @@
 # Reviewed script-pair English glosses
 
+## Practical English before usage notes
+
+The owner's [practical-gloss review](practical-glosses/README.md) adds **526
+reading-specific English leads on 478 Characters**, keeping the exact original
+usage afterward. All 81 “only used in…” senses are covered. The review audits
+588 usage-leading senses on 540 characters; naming/transcription functions and
+already meaningful entries retain their scope.
+
+`scripts/practical_character_glosses.py` runs inside the existing missing-definition
+compiler. Its generated `definitionSupplements` records bind both the original
+tuple and complete original reading/meaning map. Compound translations remain
+explicitly scoped, and original readings, other senses and usage wording survive.
+See [the audit](../../../reports/practical-character-glosses.md). Per-entry sources
+and the Preferences Licenses/Credits register retain the CC-CEDICT, Wiktionary/
+Kaikki/Wiktextract and scoped Han Dian attribution and reuse terms.
+
 ## Missing single-character definitions
 
 The [complete frontend handoff](../../../reports/glyph-completeness-frontend-handoff.md)

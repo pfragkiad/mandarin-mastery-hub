@@ -19,9 +19,21 @@ class WiktionaryCharacterTests(unittest.TestCase):
         self.assertEqual(summary['dictionaryRadicalAvailable'], 2310)
         self.assertEqual(summary['gapsInExistingNotes'], 498)
         for path, content in outputs.items():
-            self.assertEqual(path.read_bytes(), content, str(path))
+            actual = path.read_bytes()
+            if path.parent == module.ROOT / 'reports':
+                actual = actual.decode('utf8').replace('\r\n', '\n').encode('utf8')
+            self.assertEqual(actual, content, str(path))
         for path, content in module.source.build()[0].items():
             self.assertEqual(path.read_bytes(), content, str(path))
+
+    def test_result_measurements_ignore_checkout_newlines_only(self):
+        for name in ['characters', 'catalog']:
+            raw = (module.ROOT / f'public/data/{name}.json').read_bytes()
+            lf = raw.replace(b'\r\n', b'\n')
+            crlf = lf.replace(b'\n', b'\r\n')
+            self.assertEqual(module.portable_result_bytes(lf), module.portable_result_bytes(crlf))
+            self.assertNotEqual(module.portable_result_bytes(lf), module.portable_result_bytes(lf + b' '))
+            self.assertEqual((module.ROOT / f'public/data/{name}.json').read_bytes(), raw)
 
     def test_transcriptions_do_not_create_readings_from_word_parts_or_dictionary_locations(self):
         for text, expected in [('zhèn (zhen⁴)', 'zhèn'), ('ba³', 'bǎ'), ('lü4', 'lǜ'),

@@ -28,6 +28,12 @@ spec.loader.exec_module(source)
 sha, compact, require = source.sha, source.compact, source.require
 
 
+def portable_result_bytes(raw):
+    """Measure repository JSON as UTF-8/CRLF-to-LF; leave stored bytes untouched."""
+    canonical = raw.decode('utf8').replace('\r\n', '\n').encode('utf8')
+    return {'raw': len(canonical), 'gzip': len(gzip.compress(canonical, mtime=0))}
+
+
 def prepare(archive):
     require(not (INPUT / 'selection.json').exists(), 'Refusing to overwrite the frozen selection')
     audit = json.loads((ROOT / 'reports/wiktionary-missing-characters.json').read_bytes())
@@ -383,7 +389,9 @@ def build(refresh_batch=False):
         'readings': sum(len(bindings[g]) for g in chosen),
         'recordedSyllableBindings': sum(bool(v) for g in chosen for v in bindings[g].values()),
         'unsupportedSourceTranscriptions': unsupported, 'baselineBytes': plan['baselineBytes'],
-        'resultBytes': {name: {'raw': len(b), 'gzip': len(gzip.compress(b, mtime=0))} for name, b in [('characters', generated), ('catalog', metadata)]},
+        'resultBytesMode': 'Repository-owned UTF-8 text with CRLF converted to LF only; files are not rewritten',
+        'baselineBytesMode': 'Unchanged frozen exact-byte measurements from selection.json',
+        'resultBytes': {name: portable_result_bytes(b) for name, b in [('characters', generated), ('catalog', metadata)]},
         'selectionSha256': sha(plan_raw), 'sourcesSha256': sha(evidence_raw)}
     return {path: generated, catalog_path: metadata, ROOT / 'reports/wiktionary-character-import.json':
         (json.dumps(summary, ensure_ascii=False, indent=2) + '\n').encode('utf8')}, summary
@@ -408,5 +416,8 @@ if __name__ == '__main__':
             if args.write:
                 path.write_bytes(content)
             else:
-                require(path.read_bytes() == content, f'Stale output: {path}')
+                actual = path.read_bytes()
+                if path.parent == ROOT / 'reports':
+                    actual = actual.decode('utf8').replace('\r\n', '\n').encode('utf8')
+                require(actual == content, f'Stale output: {path}')
         print(json.dumps({k: v for k, v in summary.items() if k != 'unsupportedSourceTranscriptions'}, indent=2))

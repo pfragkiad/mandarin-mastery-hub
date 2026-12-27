@@ -53,6 +53,9 @@ export type DefinitionSupplementRecord = {
   unattested?: boolean;
   /** Optional source-bound per-reading definitions (e.g. Taiwan MOE C03024). */
   readings?: Record<string, string>;
+  /** Practical leads keep an exact binding to every original reading's meaning. */
+  recordedReadings?: Record<string, string>;
+  practicalUsageLead?: boolean;
 };
 export type DefinitionSupplementFile = { schemaVersion: number; reviewSha256: string; records: Record<string, DefinitionSupplementRecord> };
 /** Logical catalogue passed to hydration after joining metadata with the three row files. */
@@ -110,6 +113,7 @@ export const catalog = {
 // Only exact validated pronunciation overlays have a source-row binding. Keep
 // both snapshots so later edits to either source or display fail closed.
 let recordedRows = new WeakMap<CatalogRow, { source: CatalogRow; sourceSnapshot: string; displaySnapshot: string }>();
+let practicalMeaningGlyphs = new Set<string>();
 
 /** Original tuple behind an unchanged, validated reading overlay. Contextual
  * annotations and family names use their reviewed source reading rather than
@@ -157,13 +161,13 @@ export function characterDictionaryRadicals(glyph: string) {
   return characterAddition(glyph)?.radicals.map(radical => ({ id: `kangxi-${radical.number}`, number: radical.number, glyph: radical.glyph })) ?? [];
 }
 
-/** Fill an exact source-bound empty or unattested-placeholder definition. A different reading
+/** Apply an exact source-bound definition supplement or practical usage lead. A different reading
  * or edited tuple never borrows it. Accept the applied gloss too for idempotent presentation. */
 export function definitionSupplement(glyph: string, pinyin: string, meaning: string): DefinitionSupplementRecord | undefined {
   const record = catalog.definitionSupplements.records[glyph];
   const row = record ? catalogRowIndex().characters.get(glyph) : undefined;
   const original = row ? recordedCatalogRow(row) : undefined;
-  if (!record || !row || !original || !record.meaning.trim() ||
+  if (!record || !row || !original || !record.meaning.trim() || (record.practicalUsageLead && !practicalMeaningGlyphs.has(glyph)) ||
       JSON.stringify(original) !== JSON.stringify(record.recordedRow) || pinyin !== row[1] ||
       (meaning !== '' && meaning !== record.recordedRow[2] && meaning !== record.meaning)) return undefined;
   return record;
@@ -244,6 +248,7 @@ export function primaryReadings(glyph: string, pinyin: string): { pinyin: string
 
 export function hydrateCatalog(data: CatalogData, identities?: RadicalIdentityFile, strokes?: RadicalStrokeFile, strokeCatalog?: StrokeFile) {
   recordedRows = new WeakMap();
+  practicalMeaningGlyphs = new Set();
   const revisionsByGlyph = new Map<string, ReadingRevisionRecord[]>();
   for (const revision of data.readingRevisions ?? []) {
     const revisions = revisionsByGlyph.get(revision.glyph) ?? [];
@@ -266,7 +271,7 @@ export function hydrateCatalog(data: CatalogData, identities?: RadicalIdentityFi
       }
       const addition = key === 'characters' && additions.schemaVersion === 1 ? additions.records[row[0]] : undefined;
       const supplement = key === 'characters' ? data.definitionSupplements?.records[row[0]] : undefined;
-      const supplementMatches = Boolean(supplement && supplement.meaning.trim() && JSON.stringify(supplement.recordedRow) === JSON.stringify(row));
+      const supplementMatches = Boolean(supplement && !supplement.practicalUsageLead && supplement.meaning.trim() && JSON.stringify(supplement.recordedRow) === JSON.stringify(row));
       if (addition && JSON.stringify(addition.recordedRow) === JSON.stringify(row)) {
         if (supplementMatches) {
           const supReadings = supplement?.readings ? Object.keys(supplement.readings) : [];
@@ -323,6 +328,23 @@ export function hydrateCatalog(data: CatalogData, identities?: RadicalIdentityFi
   catalog.characterAdditions = additions;
   catalog.meaningPointers = data.meaningPointers ?? {};
   catalog.definitionSupplements = data.definitionSupplements ?? { schemaVersion: 1, reviewSha256: '', records: {} };
+  // Apply English leads after the normal source/review reading maps are built.
+  // Matching the entire old map prevents a later import from losing a sense,
+  // changing a pronunciation or assigning a word's meaning to another reading.
+  const characterRows = new Map(catalog.characters.map(row => [row[0], row]));
+  for (const [glyph, supplement] of Object.entries(catalog.definitionSupplements.records)) {
+    if (!supplement.practicalUsageLead || !supplement.recordedReadings) continue;
+    const row = characterRows.get(glyph);
+    const original = row && recordedCatalogRow(row);
+    if (!row || !original || JSON.stringify(original) !== JSON.stringify(supplement.recordedRow)) continue;
+    const before = catalog.readingMeanings[glyph]?.readings ?? { [original[1]]: original[2] };
+    if (JSON.stringify(before) !== JSON.stringify(supplement.recordedReadings)) continue;
+    if (supplement.readings) {
+      if (JSON.stringify(Object.keys(before)) !== JSON.stringify(Object.keys(supplement.readings)) || Object.values(supplement.readings).some(meaning => !meaning.trim())) continue;
+      catalog.readingMeanings[glyph] = { readings: supplement.readings, combined: original[2], source: supplement.source, sourceUrl: supplement.sourceUrl, note: supplement.note };
+    }
+    practicalMeaningGlyphs.add(glyph);
+  }
   catalog.meaningNormalizations = data.meaningNormalizations ?? [];
   catalog.translationSenseLeads = data.translationSenseLeads ?? { schemaVersion: 1, reviewSha256: '', entries: {} };
   readingUsageGlyphs = new Set();
@@ -342,7 +364,7 @@ export function readingMeanings(glyph: string): { reading: string; meaning: stri
   const row = record ? catalogRowIndex().characters.get(glyph) : undefined;
   if (!record || !row || row[2] !== record.combined || (catalog.characterAdditions.records[glyph] && !characterAddition(glyph))) return null;
   const readings = row[1].split('/').map(part => part.trim()).filter(Boolean);
-  if ((!catalog.characterAdditions.records[glyph] && readings.length < 2) || readings.length !== Object.keys(record.readings).length || readings.some(reading => !record.readings[reading])) return null;
+  if ((!catalog.characterAdditions.records[glyph] && !practicalMeaningGlyphs.has(glyph) && readings.length < 2) || readings.length !== Object.keys(record.readings).length || readings.some(reading => !record.readings[reading])) return null;
   return readings.map(reading => ({ reading, meaning: record.readings[reading] as string }));
 }
 

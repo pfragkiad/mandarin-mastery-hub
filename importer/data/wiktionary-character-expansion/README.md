@@ -60,6 +60,12 @@ changed batch source bindings and never rewrites another batch or the base prefi
 
 Ordinary replay is offline:
 
+The import report measures current repository-owned JSON as UTF-8 with CRLF
+converted to LF only, so Windows and Unix checkouts report the same raw/gzip
+sizes. Measuring does not rewrite catalogue or character bytes. Frozen baseline
+measurements, downloaded source bytes and their exact SHA-256 bindings stay
+unchanged; report comparison permits CRLF/LF checkout conversion only.
+
 ```text
 python scripts/import-wiktionary-gap-characters.py --write
 python scripts/import-wiktionary-gap-characters.py --check

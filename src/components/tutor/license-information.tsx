@@ -35,7 +35,7 @@ export function LicenseInformation() {
         <DialogTrigger asChild><Button variant="outline" size="sm"><Scale/>View licenses</Button></DialogTrigger>
         <DialogContent className="license-dialog">
           <DialogTitle>License information</DialogTitle>
-          <DialogDescription>The app builds on these open collections. Each keeps its own licence.</DialogDescription>
+          <DialogDescription>Each source keeps its own terms and attribution.</DialogDescription>
           <div className="license-dialog-body" tabIndex={0}>
             {LICENSE_GROUPS.map(group => <div className="license-group" key={group.id}>
               <h3 className="eyebrow">{group.title}</h3>

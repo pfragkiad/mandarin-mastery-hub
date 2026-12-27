@@ -211,3 +211,41 @@ it('ignores pinyin capitalisation without moving secondary meanings to the prima
   expect(store.readingMeaning('舍', 'Shè')).toContain('residence');
   expect(store.readingMeaning('舍', 'Shě')).not.toContain('residence');
 });
+
+describe('source-bound practical English before usage notes', () => {
+  it('displays the practical 䖃 translation on the shared character lead', async () => {
+    store.hydrateCatalog(readCatalog());
+    const row = store.catalog.characters.find(row => row[0] === '䖃')!;
+    const { glyphLead } = await import('./vocabulary-meaning');
+    expect(store.readingMeaning('䖃', 'yuè')).toBe('water rippling in the wind; only used in 䖃䖃');
+    expect(glyphLead('Characters', row[0], row[1], row[2]).lead.startsWith('water rippling in the wind')).toBe(true);
+    expect(glyphLead('Characters', row[0], row[1], row[2]).full).toContain('only used in 䖃䖃');
+  });
+
+  it('applies every reviewed English lead without changing other reading meanings', () => {
+    const review = JSON.parse(readFileSync('importer/data/character-meanings/practical-glosses/review.json', 'utf8')) as {
+      entries: Record<string, { recordedReadings: Record<string, string>; changes: Record<string, { prefix: string; meaning: string }> }>;
+    };
+    store.hydrateCatalog(readCatalog());
+    for (const [glyph, record] of Object.entries(review.entries)) {
+      for (const [reading, before] of Object.entries(record.recordedReadings)) {
+        const expected = record.changes[reading]?.meaning ?? before;
+        if (reading.includes('/')) {
+          const row = store.catalog.characters.find(row => row[0] === glyph)!;
+          expect(store.definitionSupplement(glyph, row[1], row[2])?.meaning, glyph).toBe(expected);
+        } else {
+          expect(store.readingMeaning(glyph, reading), `${glyph} ${reading}`).toBe(expected);
+        }
+      }
+    }
+  });
+
+  it('rejects a practical lead after its original meaning map changes', () => {
+    const data = readCatalog();
+    data.characterAdditions!.records['䖃']!.readings['yuè'] = 'updated source definition';
+    store.hydrateCatalog(data);
+    const row = store.catalog.characters.find(row => row[0] === '䖃')!;
+    expect(store.readingMeaning('䖃', 'yuè')).toBe('updated source definition');
+    expect(store.definitionSupplement('䖃', row[1], row[2])).toBeUndefined();
+  });
+});

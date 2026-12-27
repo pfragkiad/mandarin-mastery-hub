@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 INPUT = Path('importer/data/character-meanings')
 CATALOG = Path('public/data/catalog.json')
 REPORT = Path('reports/missing-character-definitions.md')
+PRACTICAL_REPORT = Path('reports/practical-character-glosses.md')
 spec = importlib.util.spec_from_file_location('definition_sources', Path(__file__).with_name('acquire-missing-character-definitions.py'))
 source_module = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(source_module)
@@ -139,6 +140,38 @@ def build(root=ROOT):
     payload = {'schemaVersion': 1, 'reviewSha256': hashlib.sha256(review_bytes).hexdigest(),
                **({'wiktionaryReviewSha256': hashlib.sha256(wikt_review_bytes).hexdigest()} if wikt_review_bytes else {}),
                'records': records}
+    practical_content = None
+    practical_path = root / 'importer/data/character-meanings/practical-glosses/review.json'
+    if practical_path.exists():
+        practical_spec = importlib.util.spec_from_file_location('practical_glosses', Path(__file__).with_name('practical_character_glosses.py'))
+        practical_module = importlib.util.module_from_spec(practical_spec)
+        practical_spec.loader.exec_module(practical_module)
+        practical_records, practical_hash, practical_report = practical_module.build(root, catalog, rows_by_glyph, records)
+        records.update(practical_records)
+        payload['practicalReviewSha256'] = practical_hash
+        practical_review = json.loads(practical_path.read_bytes())
+        inventory = practical_review['inventory']
+        practical_lines = ['# Practical English before character usage notes', '',
+            f'{len(practical_report)} reading-specific English leads on {len(practical_records)} exact Characters records. '
+            f'The review covers {len(inventory)} usage-leading senses on {len(set(item["glyph"] for item in inventory))} characters.', '',
+            'Each lead is followed by the unchanged original usage text. Other readings and meanings remain intact. '
+            'Compound translations stay scoped to the named compound; no word reading is imported as a new character reading. '
+            'English adaptations are AI-assisted and source-bound, not independent linguistic certification.', '',
+            'Source data: [review and licences](../importer/data/character-meanings/practical-glosses/README.md). '
+            'Runtime: the existing `definitionSupplements` catalogue layer, validated against original tuples and complete reading maps. '
+            'Learner-facing credits are in Preferences → Sources and licenses.', '',
+            '| Character | Reading | Prepended translation | Preserved usage |', '| --- | --- | --- | --- |']
+        for glyph, reading, prefix, usage in practical_report:
+            practical_lines.append(f'| {glyph} | {reading} | {prefix} | {usage} |')
+        practical_lines += ['', '## Retained naming, transcription and already meaningful entries', '',
+            'These keep their recorded scope. A name/transcription role does not establish an ordinary lexical translation. '
+            'Already supplied practical meanings are not replaced with guesses.', '',
+            '| Character | Reading | Recorded function / meaning |', '| --- | --- | --- |']
+        for item in inventory:
+            if item['outcome'] != 'practical-lead-added':
+                practical_lines.append(f'| {item["glyph"]} | {item["reading"]} | {item["meaning"]} |')
+        practical_content = ('\n'.join(practical_lines) + '\n').encode('utf8')
+        lines += ['', f'{len(practical_report)} additional practical English leads: [complete review](practical-character-glosses.md).']
     key = 'definitionSupplements'
     if key in catalog:
         marker = f'"{key}":'
@@ -151,13 +184,14 @@ def build(root=ROOT):
     # Guard the writer's ownership: only the new independent metadata key may differ.
     require({k: v for k, v in json.loads(updated).items() if k != key} == {k: v for k, v in catalog.items() if k != key},
             'Unrelated catalogue metadata changed')
-    lines += ['', f'{len(records)} source-bound supplements; {len(missing) - len(records)} existing reading reviews reused.', '',
+    lines += ['', f'{len(records)} source-bound supplements; {len(missing) - sum(g in missing for g in records)} existing blank-definition reading reviews reused.', '',
               'Raw tuples and their empty imported English remain preserved, with no pronunciation, audio, identity, IDS or geometry changes.', '',
               '韰 uses its own narrow-minded/swift/surname senses, not a shallot gloss inherited from 薤. 隡 retains visible lexical uncertainty.', '',
               'Definitions are dictionary adaptations, not historical/etymological annotations or independent linguistic certification.', '',
               'Inputs and exact evidence: [source guide](../importer/data/character-meanings/README.md).',
               'Generate/check with `python scripts/import-missing-character-definitions.py --write` / `--check`.', '']
-    return {CATALOG: updated.encode('utf8'), REPORT: '\n'.join(lines).encode('utf8')}
+    return {CATALOG: updated.encode('utf8'), REPORT: '\n'.join(lines).encode('utf8'),
+            **({PRACTICAL_REPORT: practical_content} if practical_content else {})}
 
 
 if __name__ == '__main__':
@@ -170,5 +204,6 @@ if __name__ == '__main__':
         if args.write:
             (ROOT / path).write_bytes(content)
         else:
-            require((ROOT / path).read_bytes() == content, f'Stale output: {path}')
+            actual = (ROOT / path).read_bytes().decode('utf8').replace('\r\n', '\n')
+            require(actual == content.decode('utf8').replace('\r\n', '\n'), f'Stale output: {path}')
     print(('Wrote' if args.write else 'Verified') + ' missing Character definitions; source rows and readings unchanged.')

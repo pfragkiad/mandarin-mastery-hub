@@ -2,6 +2,13 @@
 
 Files here are served directly below `/data/`. They are publicly downloadable from the deployed app. JSON is fetched at runtime rather than imported into page JavaScript bundles.
 
+The [practical English review](../../importer/data/character-meanings/practical-glosses/README.md)
+prepends 526 source-bound English translations on 478 Characters while retaining
+the exact original usage notes and other readings. It uses the existing lazy
+catalogue `definitionSupplements` layer, with original-tuple and complete-reading-map
+guards. Sources are credited in Preferences → Sources and licenses. Generate/check
+with `scripts/import-missing-character-definitions.py`; see [the audit](../../reports/practical-character-glosses.md).
+
 The [Wiktionary-related batch](../../importer/data/wiktionary-character-expansion/README.md)
 adds 2,311 source-backed entries, bringing the selectable Characters total to 12,438.
 It preserves previous tuples/recordings, exact identity, lazy loading, independent

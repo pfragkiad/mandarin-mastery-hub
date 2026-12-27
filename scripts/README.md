@@ -255,6 +255,16 @@ review and compiles only catalogue `definitionSupplements` plus
 polyphone reviews stay intact. Tests: `python scripts/import-missing-character-definitions.test.py`.
 See [the review guide](../importer/data/character-meanings/README.md).
 
+The same compiler calls `practical_character_glosses.py` for the
+[practical English review](../importer/data/character-meanings/practical-glosses/README.md):
+526 reading-specific leads on 478 Characters, including all 81 “only used in…”
+senses. It preserves original usage and complete reading maps, source-binds
+compound context without importing its pronunciation, and adds
+`reports/practical-character-glosses.md`. The original 106 definition records
+remain intact. Repository-text fingerprints use UTF-8 CRLF-to-LF only; source
+archives/HTML/JSONL response hashes remain exact. The shared catalogue adapter
+and Licenses/Credits register consume this review's provenance.
+
 Run scripts from the repository root. Importer-only pinned inputs belong in [importer/data/](../importer/data/README.md); runtime outputs belong in [public/data/](../public/data/README.md) or [src/data/](../src/data/README.md). Standalone analysis outputs belong in [reports/](../reports/README.md). Read [catalog.md](../public/data/catalog.md) before changing catalogue inputs or output schemas.
 
 | Script | Usage and output |

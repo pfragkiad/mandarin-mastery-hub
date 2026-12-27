@@ -247,6 +247,7 @@ See the [source guide](../importer/data/stroke-names/README.md).
 - [Component translation/pinyin completeness](component-completeness.md), [complete JSON](component-completeness.json), [spreadsheet CSV](component-completeness.csv): all 1,843 exact Components records, raw versus rendered gaps and source-checked follow-ups. Generated/checked by `scripts/audit-component-completeness.mjs`; includes the bundled Character definition supplements without modifying app data.
 
 - [Missing Character English definitions](missing-character-definitions.md): all 37 empty-English imported Characters tuples; 35 source-bound supplements and two reused per-reading reviews. Generated/checked by `scripts/import-missing-character-definitions.py`; original rows/readings/audio stay intact.
+- [Practical English before usage notes](practical-character-glosses.md): 526 reading-specific English leads on 478 Characters, from an exact review of all 588 usage-leading senses on 540 characters. Includes every “only used in…” sense, retaining usage, other meanings/readings and compound scope. The 106 earlier definition records remain intact. Sources and reuse terms are also recorded in Preferences → Sources and licenses; generate/check with the same missing-definition compiler.
 
 [Frontend verification after 3ab2deb4](translation-sense-frontend-verification.md)
 records desktop/small-screen sense checks, compatibility with primary Unihan and

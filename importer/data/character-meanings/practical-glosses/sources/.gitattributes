@@ -1,0 +1,3 @@
+# Original response and clearly labelled excerpt bytes are SHA-256 bound.
+*.gz -text
+*.json -text

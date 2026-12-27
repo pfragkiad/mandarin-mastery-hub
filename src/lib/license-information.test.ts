@@ -22,6 +22,13 @@ describe('license information', () => {
   it('gives every entry a use line and a licence', () => {
     for (const entry of entries) { expect(entry.use.length).toBeGreaterThan(0); expect(entry.license.length).toBeGreaterThan(0); }
   });
+  it('credits practical translations and preserves the scope of Han Dian’s dedication', () => {
+    expect(useOf('CC-CEDICT')).toContain('practical English leads');
+    expect(useOf('English Wiktionary lexical')).toContain('usage-only glosses');
+    expect(entries.find(entry => entry.name.includes('English Wiktionary lexical'))?.credits?.join(' ')).toContain('Tatu Ylonen');
+    expect(licenseOf('Han Dian')).toBe('CC0 1.0 for Han Dian-owned rights');
+    expect(entries.find(entry => entry.name.includes('Han Dian'))?.credits?.join(' ')).toContain('third-party rights are excluded');
+  });
   it('links only to main or licence pages, never to data files or downloads', () => {
     const links = LICENSE_GROUPS.flatMap(group => group.entries.flatMap(entry => [entry.url, entry.licenseUrl])).filter(Boolean);
     for (const link of links) expect(link).not.toMatch(/download|\/Public\/|\.(?:zip|json|tsv|csv|xlsx?)(?:$|\?)/i);
