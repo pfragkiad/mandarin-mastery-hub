@@ -226,3 +226,7 @@
 - [x] Validate schema-v2 practice geometry and exact parent/asset bindings; all 53 assets checked.
 - [x] Connect the existing Trace/Recall writer, preserve recorded-outline priority and Recall locks; replace report-only content.
 - [x] Verify native practice (106 engine rounds plus real mouse Trace/Recall on 𠂆), Play/Pause/Resume/Reset, 390/949/1280px layouts, Components, recorded outlines and corrupted parent/asset rejection.
+
+## Shared decomposition controls
+- [x] Share depth, Minimal/names and hidden-content controls above both source headings.
+- [x] Verify independent tile reveal and shared settings in focused tests and the selected word’s 1280/390px preview.

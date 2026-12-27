@@ -1,4 +1,4 @@
-import { fireEvent, render, screen, within } from '@testing-library/react';
+import { fireEvent, render, screen } from '@testing-library/react';
 import { readFileSync } from 'node:fs';
 import { describe, expect, it, vi } from 'vitest';
 import type { CharacterEnrichment } from '@/lib/character-enrichment';
@@ -13,77 +13,24 @@ vi.mock('./source-info', () => ({ SourceInfo: () => null }));
 
 /** Verify the shared renderer hides duplicate display without changing strict source parsing. */
 describe('modified-source duplicate presentation', () => {
-  it('toggles Hide translation and pinyin independently without changing Minimal or source trees', () => {
+  it('shares hidden content and Minimal across both unchanged source trees', () => {
     const tree = parseIdsTree('⿻一乙')!;
     const record = JSON.parse(readFileSync('public/data/character-enrichment/4e03.json', 'utf8')).record as CharacterEnrichment;
     render(<RecordedDecomposition character="七" tree={tree} source="test" record={record}/>);
-    const toggles = screen.getAllByRole('switch', { name: 'Hide translation and pinyin' });
-    expect(toggles).toHaveLength(2);
-    for (const toggle of toggles) expect(toggle).toHaveAttribute('aria-checked', 'false');
-    const gSource = screen.getByRole('list', { name: 'BabelStone G-source 1' });
-    const hanzi = screen.getByRole('list', { name: 'Hanzi graphical structure' });
-    const original = [gSource.textContent, hanzi.textContent];
-    fireEvent.click(toggles[0]!);
-    expect(toggles[0]).toHaveAttribute('aria-checked', 'true');
-    expect(toggles[1]).toHaveAttribute('aria-checked', 'false');
-    expect(gSource.closest('.decomposition-hanzi-only')).not.toBeNull();
-    expect(hanzi.closest('.decomposition-hanzi-only')).toBeNull();
-    for (const toggle of screen.getAllByRole('switch', { name: 'Minimal' })) expect(toggle).toHaveAttribute('aria-checked', 'true');
-    fireEvent.click(toggles[0]!);
-    expect(gSource.closest('.decomposition-hanzi-only')).toBeNull();
-    expect([gSource.textContent, hanzi.textContent]).toEqual(original);
-  });
-  it.each([320, 800])('defaults Minimal on at width %s and keeps source choices independent', (width) => {
-    const expected = true;
-    const bounds = vi.spyOn(HTMLElement.prototype, 'getBoundingClientRect').mockReturnValue({ width } as DOMRect);
-    try {
-      const tree = parseIdsTree('⿻一乙')!;
-      const record = JSON.parse(readFileSync('public/data/character-enrichment/4e03.json', 'utf8')).record as CharacterEnrichment;
-      render(<RecordedDecomposition character="七" tree={tree} source="test" record={record}/>);
-      const switches = screen.getAllByRole('switch', { name: 'Minimal' });
-      expect(switches).toHaveLength(2);
-      for (const toggle of switches) expect(toggle).toHaveAttribute('aria-checked', String(expected));
-      const gSource = screen.getByRole('list', { name: 'BabelStone G-source 1' });
-      const hanzi = screen.getByRole('list', { name: 'Hanzi graphical structure' });
-      const sourceText = [gSource.textContent, hanzi.textContent];
-      fireEvent.click(switches[0]!);
-      expect(switches[0]).toHaveAttribute('aria-checked', String(!expected));
-      expect(switches[1]).toHaveAttribute('aria-checked', String(expected));
-      expect(Boolean(gSource.closest('.decomposition-minimal'))).toBe(!expected);
-      expect(Boolean(hanzi.closest('.decomposition-minimal'))).toBe(expected);
-      expect([gSource.textContent, hanzi.textContent]).toEqual(sourceText);
-    } finally { bounds.mockRestore(); }
-  });
-  it('keeps structure-name visibility independent for each source without replacing their trees', () => {
-    const tree = parseIdsTree('⿻一乙')!;
-    const record = JSON.parse(readFileSync('public/data/character-enrichment/4e03.json', 'utf8')).record as CharacterEnrichment;
-    render(<RecordedDecomposition character="七" tree={tree} source="test" record={record}/>);
-    const gSource = screen.getByRole('list', { name: 'BabelStone G-source 1' });
-    const hanzi = screen.getByRole('list', { name: 'Hanzi graphical structure' });
-    const sourceText = [gSource.textContent, hanzi.textContent];
-    const switches = screen.getAllByRole('switch', { name: 'Structure names' });
-    expect(switches).toHaveLength(2);
-    // Structure names start off (compact default); the first assertions cover that default.
-    for (const toggle of switches) expect(toggle).toHaveAttribute('aria-checked', 'false');
-    expect(gSource.closest('.hide-structure-names')).not.toBeNull();
-    expect(hanzi.closest('.hide-structure-names')).not.toBeNull();
-    expect(screen.getByRole('list', { name: 'BabelStone G-source 1' })).toBe(gSource);
-    expect([gSource.textContent, hanzi.textContent]).toEqual(sourceText);
-    fireEvent.click(switches[1]!);
-    expect(switches[1]).toHaveAttribute('aria-checked', 'true');
-    expect(switches[0]).toHaveAttribute('aria-checked', 'false');
-    expect(hanzi.closest('.hide-structure-names')).toBeNull();
-    expect(gSource.closest('.hide-structure-names')).not.toBeNull();
-    fireEvent.click(switches[0]!);
-    fireEvent.click(switches[1]!);
-    expect(switches[0]).toHaveAttribute('aria-checked', 'true');
-    expect(switches[1]).toHaveAttribute('aria-checked', 'false');
-    expect(gSource.closest('.hide-structure-names')).toBeNull();
-    expect(hanzi.closest('.hide-structure-names')).not.toBeNull();
-    expect([gSource.textContent, hanzi.textContent]).toEqual(sourceText);
+    const sources = [screen.getByRole('list', { name: 'BabelStone G-source 1' }), screen.getByRole('list', { name: 'Hanzi graphical structure' })];
+    const original = sources.map(source => source.textContent);
+    expect(screen.queryByRole('switch', { name: 'Structure names' })).not.toBeInTheDocument();
+    const minimal = screen.getByRole('switch', { name: 'Minimal' });
+    expect(minimal).toHaveAttribute('aria-checked', 'true');
+    for (const source of sources) expect(source.closest('.hide-structure-names.decomposition-minimal')).not.toBeNull();
+    fireEvent.click(minimal);
+    for (const source of sources) expect(source.closest('.hide-structure-names, .decomposition-minimal')).toBeNull();
+    fireEvent.click(screen.getByRole('switch', { name: 'Hide translation and pinyin' }));
+    for (const source of sources) expect(source.closest('.decomposition-hanzi-only')).not.toBeNull();
+    expect(sources.map(source => source.textContent)).toEqual(original);
   });
 
-  it('expands and resets only the selected structure when both are visible', async () => {
+  it('expands and resets both sources using their own resolvers', async () => {
     const original = catalog.trees['巾'];
     catalog.trees['巾'] = parseIdsTree('⿻冂丨')!;
     try {
@@ -94,13 +41,12 @@ describe('modified-source duplicate presentation', () => {
       const babelstone = screen.getByRole('list', { name: 'BabelStone G-source 1' });
       const originalG = babelstone.textContent;
       const originalHanzi = hanzi.textContent;
-      const heading = screen.getByRole('heading', { name: /Hanzi graphical structure/ });
-      fireEvent.click(within(heading).getByRole('button', { name: 'Full depth' }));
-      await within(heading).findByRole('button', { name: 'Full depth', pressed: true });
+      fireEvent.click(screen.getByRole('button', { name: 'Full depth' }));
+      await screen.findByRole('button', { name: 'Full depth', pressed: true });
       expect(hanzi.textContent).toContain('"extension":true');
       expect(babelstone.textContent).toBe(originalG);
       expect(screen.getAllByRole('button', { name: 'Full depth', pressed: true })).toHaveLength(1);
-      fireEvent.click(within(heading).getByRole('button', { name: 'Base depth' }));
+      fireEvent.click(screen.getByRole('button', { name: 'Base depth' }));
       expect(hanzi.textContent).toBe(originalHanzi);
       expect(babelstone.textContent).toBe(originalG);
     } finally {
@@ -123,9 +69,6 @@ describe('modified-source duplicate presentation', () => {
       await screen.findAllByRole('button', { name: 'Full depth', pressed: true });
       expect(screen.getByRole('list', { name: 'Hanzi graphical structure' })).toBeInTheDocument();
       fireEvent.click(screen.getAllByRole('button', { name: 'Base depth' })[0]!);
-      // Once the completed sources diverge, each reset belongs to its own tree too.
-      expect(screen.getByRole('list', { name: 'Hanzi graphical structure' })).toBeInTheDocument();
-      fireEvent.click(screen.getByRole('button', { name: 'Base depth', pressed: false }));
       expect(screen.queryByRole('list', { name: 'Hanzi graphical structure' })).not.toBeInTheDocument();
     } finally {
       if (original) catalog.trees['巾'] = original;

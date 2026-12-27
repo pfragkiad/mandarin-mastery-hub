@@ -35,6 +35,19 @@ vi.mock('./use-pronunciation-availability', () => ({
 }));
 
 describe('Decomposition component audio', () => {
+  it('reveals and hides only the clicked occurrence and preserves independent audio controls', () => {
+    render(<DecompositionTree hideContent node={{ glyph: '⿰', position: '', children: [{ glyph: '木', position: 'left' }, { glyph: '木', position: 'right' }] }}/>);
+    const parts = screen.getAllByRole('button', { name: 'Reveal 木 translation and pinyin' });
+    for (const part of parts) expect(part).toHaveAttribute('data-content-hidden', 'true');
+    fireEvent.click(parts[0]!);
+    expect(parts[0]).not.toHaveAttribute('data-content-hidden');
+    expect(parts[1]).toHaveAttribute('data-content-hidden', 'true');
+    fireEvent.click(parts[0]!.querySelector('button.decomposition-listen')!);
+    expect(parts[0]).not.toHaveAttribute('data-content-hidden');
+    fireEvent.keyDown(parts[0]!, { key: 'Enter' });
+    expect(parts[0]).toHaveAttribute('data-content-hidden', 'true');
+    expect(parts[1]).toHaveAttribute('data-content-hidden', 'true');
+  });
   it('shows the same validated ⺍ variant translation as its hint, not the positional description', () => {
     const { container } = render(<DecompositionTree node={{ glyph: '⺍', position: 'top' }} owner="学"/>);
     const meaning = container.querySelector('.decomposition-meaning');
