@@ -301,7 +301,7 @@ export function PairMatrix({ data, pair, hidden, search, onFilter, onPick }: { d
     <h2 className="pinyin-group-title">Choose a tone pair <span>20 pairs · {data.examples.filter(e => e.inPairMatrix).length} words</span></h2>
     <p className="tone-sounds-helper tone-matrix-guide">Pick the tones of a two-syllable word.</p>
     <div className="tone-following-filter tone-matrix-filter" role="group" aria-label="Tone pair filter">
-      <FilterSelect label="Filter by" ariaLabel="Filter syllable position" value={filter.axis}
+      <FilterSelect className="w-auto max-w-none! shrink-0" label="Filter by" ariaLabel="Filter syllable position" value={filter.axis}
         items={[{ value: 'first', label: 'First syllable' }, { value: 'second', label: 'Second syllable' }]}
         onValueChange={axis => onFilter({ matrixAxis: axis, matrixTone: String(filter.tone === 5 ? 1 : filter.tone) })}/>
       <div className="tone-following-filter" role="group" aria-label={filter.axis === 'first' ? 'First syllable' : 'Second syllable'}>
