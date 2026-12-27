@@ -20,7 +20,7 @@ function TatoebaContributors() {
   return <p className="license-credit">Sentences and translations by Tatoeba contributors: {names.join(', ')}.</p>;
 }
 
-/** Preferences' closing section: one row with a "View licenses" button. The licences and
+/** Preferences' closing section: one row with a "View licenses, credits" button. The licences and
  *  credits themselves open in a popup form whose list scrolls inside the window (title and
  *  close button stay in place), so the Preferences page itself stays short. This is the only
  *  place licence terms are shown; hints elsewhere stay about the content itself.
@@ -28,13 +28,13 @@ function TatoebaContributors() {
  *  src/lib/license-information.ts, grouped by type of content. */
 export function LicenseInformation() {
   return <section className="settings-section license-section">
-    <h2>License information</h2>
+    <h2>Licenses, credits</h2>
     <div className="settings-row">
-      <div><label>Sources and licenses</label><p>Dictionaries, recordings, example sentences, frequency lists and fonts the app builds on.</p></div>
+      <div><label>Sources, licenses, credits</label><p>Dictionaries, recordings, example sentences, frequency lists and fonts the app builds on.</p></div>
       <Dialog>
-        <DialogTrigger asChild><Button variant="outline" size="sm"><Scale/>View licenses</Button></DialogTrigger>
+        <DialogTrigger asChild><Button variant="outline" size="sm"><Scale/>View licenses, credits</Button></DialogTrigger>
         <DialogContent className="license-dialog">
-          <DialogTitle>License information</DialogTitle>
+          <DialogTitle>Licenses, credits</DialogTitle>
           <DialogDescription>Each source keeps its own terms and attribution.</DialogDescription>
           <div className="license-dialog-body" tabIndex={0}>
             {LICENSE_GROUPS.map(group => <div className="license-group" key={group.id}>

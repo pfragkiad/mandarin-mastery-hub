@@ -980,11 +980,11 @@ html:root .decomposition-trees > p.enrichment-expression > small { font-size: va
 /* Each nested row gets a rounded elbow, like a reply thread. Separate rails continue
    past earlier siblings but stop at the last row's centre, even when its text wraps.
    Only nested breakdown rows receive connectors; flat word/phrase lists stay untouched. */
-.decomposition-tree ul { list-style: none; margin: 0 0 0 2px; padding: 0 0 0 22px; border-left: 0; }
+.decomposition-tree ul:not(.decomposition-tree) { list-style: none; margin: 0 0 0 2px; padding: 0 0 0 22px; border-left: 0; }
 .decomposition-tree ul > li { position: relative; }
-.decomposition-tree ul > li:not(:last-child)::before { content: ''; position: absolute; left: -22px; top: calc(-1 * var(--record-tile-gap)); bottom: calc(-1 * var(--record-tile-gap)); border-left: 1px solid var(--border); pointer-events: none; }
+.decomposition-tree ul:not(.decomposition-tree) > li:not(:last-child)::before { content: ''; position: absolute; left: -22px; top: calc(-1 * var(--record-tile-gap)); bottom: calc(-1 * var(--record-tile-gap)); border-left: 1px solid var(--border); pointer-events: none; }
 .decomposition-tree ul > li > .decomposition-node { position: relative; }
-.decomposition-tree ul > li > .decomposition-node::before { content: ''; position: absolute; left: -22px; top: calc(-1 * var(--record-tile-gap)); width: 16px; height: calc(50% + var(--record-tile-gap)); border-left: 1px solid var(--border); border-bottom: 1px solid var(--border); border-bottom-left-radius: 12px; pointer-events: none; }
+.decomposition-tree ul:not(.decomposition-tree) > li > .decomposition-node::before { content: ''; position: absolute; left: -22px; top: calc(-1 * var(--record-tile-gap)); width: 16px; height: calc(50% + var(--record-tile-gap)); border-left: 1px solid var(--border); border-bottom: 1px solid var(--border); border-bottom-left-radius: 12px; pointer-events: none; }
 /* Position labels share one right-aligned column so the outline icon or glyph sits a uniform,
    short distance to the right of every label (root, top, bottom, stroke numbers). */
 .decomposition-node { display: flex; align-items: center; gap: 10px; min-height: 46px; }
@@ -1001,9 +1001,20 @@ html:root .decomposition-trees > p.enrichment-expression > small { font-size: va
 .decomposition-tree ul[hidden] { display: none; }
 /* Hide only the layout-name row: retain every nested list's original indentation
    so internal glyphs never move left of their parent when names are hidden.
-   Keep source paths and each branch's existing collapse state intact. */
+   Keep source paths and each branch's existing collapse state intact. A hidden
+   operator without a slot cannot expose its Expand control, so show its parts
+   while names are off. Visible slot rows keep the ordinary collapse chevron. */
 .hide-structure-names .decomposition-tree li.decomposition-operator > .decomposition-node { display: none; }
-.hide-structure-names .decomposition-tree li.decomposition-operator::before { content: none; }
+/* A nested layout still occupies a slot in its parent (e.g. the first overlaid
+   part of 我). Reuse that slot icon to introduce its children, without its name. */
+.hide-structure-names .decomposition-tree li.decomposition-operator > .decomposition-node:has(> .decomposition-position.has-icon) { display: flex; min-height: 22px; }
+.hide-structure-names .decomposition-tree li.decomposition-operator > .decomposition-node > .decomposition-layout { display: none; }
+/* A hidden layout row keeps its place on its parent's rail: the rail runs on past it to later
+   siblings, and a rounded elbow joins it to the rail of its own parts, which starts at that
+   elbow instead of floating above it. */
+.hide-structure-names .decomposition-tree li.decomposition-operator > ul > li.decomposition-operator:not(:has(> .decomposition-node > .decomposition-position.has-icon))::after { content: ''; position: absolute; left: -22px; top: calc(-1 * var(--record-tile-gap)); width: 25px; height: var(--record-tile-gap); border-left: 1px solid var(--border); border-bottom: 1px solid var(--border); border-bottom-left-radius: min(12px, var(--record-tile-gap)); pointer-events: none; }
+.hide-structure-names .decomposition-tree li.decomposition-operator > ul > li.decomposition-operator:not(:has(> .decomposition-node > .decomposition-position.has-icon)) > ul > li:first-child::before { top: 0; }
+.hide-structure-names .decomposition-tree li.decomposition-operator > ul > li.decomposition-operator:not(:has(> .decomposition-node > .decomposition-position.has-icon)) > ul > li:first-child > .decomposition-node::before { top: 0; height: 50%; }
 /* With structure names shown, the owning tile's 24px chevron anchors the root
    rail horizontally: the rail sits on the chevron's centre line but starts just
    below the chevron button (owner: aligned with it, never joined to the arrow).
@@ -1012,12 +1023,12 @@ html:root .decomposition-trees > p.enrichment-expression > small { font-size: va
 .decomposition-owning-root:not(.hide-structure-names *) > .decomposition-node:has(+ ul:not([hidden]))::after { content: ''; position: absolute; left: 12px; top: calc(50% + 16px); height: calc(50% - 16px + var(--record-tile-gap)); border-left: 1px solid var(--border); pointer-events: none; }
 .decomposition-owning-root > .decomposition-node { position: relative; }
 .decomposition-source-heading { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
-.decomposition-extension-tools { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 8px 16px; }
+.decomposition-extension-tools { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 8px 16px; margin-bottom: var(--record-tile-gap); }
 /* Depth selector (shared segmented look) and the separate Structure names switch. */
-.decomposition-depth-options { display: inline-flex; text-transform: none; letter-spacing: normal; }
+.decomposition-depth-options { display: inline-flex; align-items: center; min-height: 32px; text-transform: none; letter-spacing: normal; }
 .decomposition-depth-options button { height: 26px; padding: 0 10px; font-size: 12px; }
 .decomposition-depth-options button:disabled { opacity: 1; }
-.decomposition-structure-switch { display: inline-flex; align-items: center; gap: 7px; font-size: 12px; font-weight: 400; text-transform: none; letter-spacing: normal; color: var(--muted-foreground); cursor: pointer; }
+.decomposition-structure-switch { display: inline-flex; align-items: center; min-height: 32px; gap: 7px; font-size: 12px; font-weight: 400; text-transform: none; letter-spacing: normal; color: var(--muted-foreground); cursor: pointer; }
 /* Waiting never participates in layout. Delay feedback to avoid a cached-load flash. */
 .decomposition-loading-stage { position: relative; }
 .decomposition-wait-overlay { position: absolute; top: 40px; right: 0; width: 160px; z-index: 2; pointer-events: none; opacity: 0; animation: decomposition-wait-appear 120ms 200ms forwards; }
@@ -1034,6 +1045,12 @@ html:root .decomposition-trees > p.enrichment-expression > small { font-size: va
 .hide-structure-names .decomposition-tree li:not(.decomposition-operator) > ul:has(> li.decomposition-operator) { margin-left: 0; padding-left: 0; }
 .hide-structure-names .decomposition-tree li:not(.decomposition-operator) > ul > li.decomposition-operator > ul { margin-left: var(--decomposition-chevron-centre); }
 .hide-structure-names .decomposition-tree li:not(.decomposition-operator) > .decomposition-node:has(+ ul:not([hidden]) > li.decomposition-operator)::after { content: ''; position: absolute; left: var(--decomposition-chevron-centre); top: calc(50% + 16px); height: calc(50% - 16px + var(--record-tile-gap)); border-left: 1px solid var(--border); pointer-events: none; }
+/* Visible nested layout groups (slot icon + collapse chevron) anchor their children's
+   rail on that same chevron centre, starting 4px below the 24px chevron button to match
+   the gap on glyph rows (50% + 16px). */
+.hide-structure-names .decomposition-tree li.decomposition-operator:has(> .decomposition-node > .decomposition-position.has-icon) > ul { margin-left: var(--decomposition-chevron-centre); }
+.hide-structure-names .decomposition-tree li.decomposition-operator:has(> .decomposition-node > .decomposition-position.has-icon) > ul > li:first-child::before { top: calc(4px - var(--record-tile-gap)); }
+.hide-structure-names .decomposition-tree li.decomposition-operator:has(> .decomposition-node > .decomposition-position.has-icon) > ul > li:first-child > .decomposition-node::before { top: calc(4px - var(--record-tile-gap)); height: calc(50% + var(--record-tile-gap) - 4px); }
 /* Position names (top, bottom, outer…) are structure names too: while hidden, a
    small grey slot icon replaces each one, so nested rows indent far less. Labels
    without a drawable slot keep their recorded text and the shared label column. */
@@ -1055,9 +1072,10 @@ html:root .decomposition-trees > p.enrichment-expression > small { font-size: va
 .decomposition-node .decomposition-facts { min-width: 0; overflow-wrap: anywhere; }
 .decomposition-tree { container-type: inline-size; }
 @container (max-width: 400px) {
-  .decomposition-tree ul { padding-left: 10px; margin-left: 0; }
-  .decomposition-tree ul > li:not(:last-child)::before,
-  .decomposition-tree ul > li > .decomposition-node::before { left: -10px; }
+  .decomposition-tree ul:not(.decomposition-tree) { padding-left: 10px; margin-left: 0; }
+  .decomposition-tree ul:not(.decomposition-tree) > li:not(:last-child)::before,
+  .decomposition-tree ul:not(.decomposition-tree) > li > .decomposition-node::before { left: -10px; }
+  .hide-structure-names .decomposition-tree li.decomposition-operator > ul > li.decomposition-operator:not(:has(> .decomposition-node > .decomposition-position.has-icon))::after { left: -10px; width: 11px; }
   .decomposition-tree ul > li > .decomposition-node::before { width: 8px; }
   .decomposition-node { flex-wrap: wrap; gap: 6px; }
   /* The row gap is 6px here, so the nested chevron centre sits 4px further left. */
@@ -2438,7 +2456,7 @@ html:root .library-minimal .card-rail-usage { display: none; }
 /* Hidden faces on grid cards blur in place (owner's choice, like lessons), so card sizes never
    change between modes. A blurred face takes no pointer or selection, so its speaker can't play
    and a click falls through to the card, which reveals it (card-peek.ts). */
-.decomposition-hanzi-only .decomposition-tree :is(.decomposition-pronunciation, .decomposition-meaning), :is(.reveal-hide-meaning, .reveal-hide-pinyin-meaning, .reveal-hide-hanzi-meaning) .word-meaning, :is(.reveal-hide-meaning, .reveal-hide-pinyin-meaning, .reveal-hide-hanzi-meaning) .catalog-entry-meaning, :is(.reveal-hide-hanzi, .reveal-hide-hanzi-pinyin, .reveal-hide-hanzi-meaning) .word-character > span[lang="zh-CN"], :is(.reveal-hide-hanzi, .reveal-hide-hanzi-pinyin, .reveal-hide-hanzi-meaning) :is(.tile-hanzi-row, .record-row-forms-tiles), :is(.reveal-hide-hanzi, .reveal-hide-hanzi-pinyin, .reveal-hide-hanzi-meaning) .usage-strokes, :is(.reveal-hide-pinyin, .reveal-hide-pinyin-meaning, .reveal-hide-hanzi-pinyin) .word-character .pinyin, :is(.reveal-hide-pinyin, .reveal-hide-pinyin-meaning, .reveal-hide-hanzi-pinyin) .inline-reading-prefix { filter: blur(6px); pointer-events: none; user-select: none; transition: none; }
+.decomposition-part[data-content-hidden] :is(.decomposition-pronunciation, .decomposition-meaning), :is(.reveal-hide-meaning, .reveal-hide-pinyin-meaning, .reveal-hide-hanzi-meaning) .word-meaning, :is(.reveal-hide-meaning, .reveal-hide-pinyin-meaning, .reveal-hide-hanzi-meaning) .catalog-entry-meaning, :is(.reveal-hide-hanzi, .reveal-hide-hanzi-pinyin, .reveal-hide-hanzi-meaning) .word-character > span[lang="zh-CN"], :is(.reveal-hide-hanzi, .reveal-hide-hanzi-pinyin, .reveal-hide-hanzi-meaning) :is(.tile-hanzi-row, .record-row-forms-tiles), :is(.reveal-hide-hanzi, .reveal-hide-hanzi-pinyin, .reveal-hide-hanzi-meaning) .usage-strokes, :is(.reveal-hide-pinyin, .reveal-hide-pinyin-meaning, .reveal-hide-hanzi-pinyin) .word-character .pinyin, :is(.reveal-hide-pinyin, .reveal-hide-pinyin-meaning, .reveal-hide-hanzi-pinyin) .inline-reading-prefix { filter: blur(6px); pointer-events: none; user-select: none; transition: none; }
 /* Hanzi are drawn far larger than text lines, so 6px still left simple characters (人, 了, 不)
    readable: hidden hanzi get a much stronger blur and a slight fade (owner request). */
 :is(.reveal-hide-hanzi, .reveal-hide-hanzi-pinyin, .reveal-hide-hanzi-meaning) .word-character > span[lang="zh-CN"], :is(.reveal-hide-hanzi, .reveal-hide-hanzi-pinyin, .reveal-hide-hanzi-meaning) :is(.tile-hanzi-row, .record-row-forms-tiles), :is(.reveal-hide-hanzi, .reveal-hide-hanzi-pinyin, .reveal-hide-hanzi-meaning) .usage-strokes { filter: blur(16px) opacity(.75); }
@@ -2614,7 +2632,6 @@ html:root .library-page .shared-filter-form > .filter-submit { min-width: 330px;
 .game-setup .shared-filter-form > .game-filter-row { grid-column: 1 / -1; }
 .game-setup .shared-filter-form > .filter-submit { grid-column: 1 / -1; min-height: var(--game-filter-control-height); justify-content: flex-end; align-self: end; }
 .game-setup .shared-filter-form > .game-filter-disclosure { grid-column: 1 / -1; }
-.game-setup .shared-filter-form[data-filters-changed] .filter-submit button[type='submit'] { border-color: var(--primary); color: var(--primary); }
 /* Vocabulary's level pills need the whole form width. Apply/Reset appear only after a
    draft edit; if they shared the filters' grid row, their arrival narrowed that row and
    wrapped a level even though the level itself had not changed size. */

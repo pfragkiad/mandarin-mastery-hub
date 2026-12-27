@@ -2,7 +2,8 @@ import { render, screen, fireEvent } from '@testing-library/react';
 import { describe, expect, it, vi } from 'vitest';
 import type { ReactNode } from 'react';
 import { DecompositionTree } from './decomposition-tree';
-import { SourceGlyphs } from './character-enrichment';
+import { RecordedDecomposition, SourceGlyphs } from './character-enrichment';
+import type { CharacterEnrichment } from '@/lib/character-enrichment';
 import { playCharacter } from '@/lib/catalog-store';
 import { pronunciationAvailable } from '@/lib/audio';
 import { lessonGlyphHints } from '@/lib/lesson-hints';
@@ -35,6 +36,107 @@ vi.mock('./use-pronunciation-availability', () => ({
 }));
 
 describe('Decomposition component audio', () => {
+  it('disables hidden occurrence hints and restores them only after that tile is revealed', () => {
+    hints.enabled = true;
+    hints.open.mockClear();
+    try {
+      render(<DecompositionTree hideContent node={{ glyph: '⿰', position: '', children: [{ glyph: '木', position: 'left' }, { glyph: '水', position: 'right' }] }}/>);
+      const wood = screen.getByRole('button', { name: 'Reveal 木 translation and pinyin' });
+      expect(screen.queryByRole('button', { name: '木: quick card' })).not.toBeInTheDocument();
+      expect(wood.querySelector('.decomposition-facts')).toHaveAttribute('inert');
+      fireEvent.click(wood.querySelector('.decomposition-glyph')!);
+      expect(hints.open).not.toHaveBeenCalled();
+      expect(wood.querySelector('.decomposition-facts')).not.toHaveAttribute('inert');
+      fireEvent.click(screen.getByRole('button', { name: '木: quick card' }));
+      expect(hints.open).toHaveBeenCalledExactlyOnceWith('木');
+      expect(screen.queryByRole('button', { name: '水: quick card' })).not.toBeInTheDocument();
+      fireEvent.click(wood);
+      expect(screen.queryByRole('button', { name: '木: quick card' })).not.toBeInTheDocument();
+    } finally { hints.enabled = false; }
+  });
+  it('keeps the owning root visible while hiding its parts, with or without a separate owner row', () => {
+    const node = { glyph: '木', position: '', children: [{ glyph: '一', position: 'top' }] };
+    const { container, rerender } = render(<DecompositionTree hideContent node={node}/>);
+    expect(screen.queryByRole('button', { name: 'Reveal 木 translation and pinyin' })).not.toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Reveal 一 translation and pinyin' })).toHaveAttribute('data-content-hidden', 'true');
+    expect(container.querySelector('.decomposition-part')).not.toHaveAttribute('data-content-hidden');
+    rerender(<DecompositionTree hideContent node={node} owner="林" resolve={async () => null}/>);
+    expect(screen.queryByRole('button', { name: 'Reveal 林 translation and pinyin' })).not.toBeInTheDocument();
+    expect(container.querySelector('.decomposition-owning-root .decomposition-facts')).not.toHaveAttribute('inert');
+    expect(screen.getByRole('button', { name: 'Reveal 木 translation and pinyin' })).toHaveAttribute('data-content-hidden', 'true');
+  });
+  it('defaults reveal audio off and plays the exact tile reading only on enabled reveals in either source', () => {
+    vi.mocked(playCharacter).mockClear();
+    const tree = { glyph: '⿰', position: '', children: [{ glyph: '木', position: 'left' }, { glyph: '水', position: 'right' }] };
+    const record = { comparison: { alternatives: [{ directG: true, expression: '⿱木木', qualifiers: 'G', virtualG: false }] } } as CharacterEnrichment;
+    render(<RecordedDecomposition tree={tree} source="test" record={record}/>);
+    const audio = screen.getByRole('switch', { name: 'Audio on reveal' });
+    expect(audio).toHaveAttribute('aria-checked', 'false');
+    fireEvent.click(screen.getByRole('switch', { name: 'Hide translation and pinyin' }));
+    const parts = screen.getAllByRole('button', { name: 'Reveal 木 translation and pinyin' });
+    fireEvent.click(parts[0]!);
+    expect(playCharacter).not.toHaveBeenCalled();
+    fireEvent.click(audio);
+    expect(playCharacter).not.toHaveBeenCalled();
+    fireEvent.click(parts[0]!); // Hide is silent.
+    expect(playCharacter).not.toHaveBeenCalled();
+    fireEvent.click(parts[0]!);
+    expect(playCharacter).toHaveBeenCalledExactlyOnceWith('木', false, 'mù');
+    fireEvent.keyDown(parts[2]!, { key: 'Enter' });
+    expect(playCharacter).toHaveBeenCalledTimes(2);
+    expect(playCharacter).toHaveBeenLastCalledWith('木', false, 'mù');
+    fireEvent.click(screen.getByRole('button', { name: '2 revealed · Hide again' }));
+    expect(playCharacter).toHaveBeenCalledTimes(2);
+    fireEvent.click(audio);
+    fireEvent.click(parts[2]!);
+    expect(playCharacter).toHaveBeenCalledTimes(2);
+  });
+  it('keeps unavailable source parts silent when Audio on reveal is enabled', () => {
+    vi.mocked(playCharacter).mockClear();
+    render(<RecordedDecomposition tree={{ glyph: '⿰', position: '', children: [{ glyph: '?', position: 'left' }, { glyph: '木', position: 'right' }] }} source="test" record={null}/>);
+    fireEvent.click(screen.getByRole('switch', { name: 'Hide translation and pinyin' }));
+    fireEvent.click(screen.getByRole('switch', { name: 'Audio on reveal' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Reveal ? translation and pinyin' }));
+    expect(playCharacter).not.toHaveBeenCalled();
+    expect(screen.getByRole('button', { name: 'Hide ? translation and pinyin' })).not.toHaveAttribute('data-content-hidden');
+  });
+  it('counts independent reveals across both sources and hides them again without resetting collapse', () => {
+    const tree = { glyph: '⿰', position: '', children: [{ glyph: '木', position: 'left' }, { glyph: '水', position: 'right' }] };
+    const record = { comparison: { alternatives: [{ directG: true, expression: '⿱木木', qualifiers: 'G', virtualG: false }] } } as CharacterEnrichment;
+    render(<RecordedDecomposition tree={tree} source="test" record={record}/>);
+    expect(screen.queryByRole('button', { name: /revealed · Hide again/ })).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole('switch', { name: 'Hide translation and pinyin' }));
+    const parts = screen.getAllByRole('button', { name: 'Reveal 木 translation and pinyin' });
+    expect(parts).toHaveLength(3);
+    fireEvent.click(parts[0]!);
+    expect(screen.getByRole('button', { name: '1 revealed · Hide again' })).toBeInTheDocument();
+    fireEvent.click(parts[2]!);
+    fireEvent.click(screen.getByRole('switch', { name: 'Minimal' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Collapse ⿱ decomposition' }));
+    fireEvent.click(screen.getByRole('button', { name: '2 revealed · Hide again' }));
+    for (const part of parts) expect(part).toHaveAttribute('data-content-hidden', 'true');
+    expect(screen.getByRole('button', { name: 'Expand ⿱ decomposition' })).toHaveAttribute('aria-expanded', 'false');
+    expect(screen.queryByRole('button', { name: /revealed · Hide again/ })).not.toBeInTheDocument();
+    expect(screen.getByRole('switch', { name: 'Hide translation and pinyin' })).toHaveAttribute('aria-checked', 'true');
+    fireEvent.click(parts[2]!);
+    fireEvent.click(screen.getByRole('switch', { name: 'Hide translation and pinyin' }));
+    fireEvent.click(screen.getByRole('switch', { name: 'Hide translation and pinyin' }));
+    expect(parts[2]).toHaveAttribute('data-content-hidden', 'true');
+    expect(screen.queryByRole('button', { name: /revealed · Hide again/ })).not.toBeInTheDocument();
+  });
+  it('reveals and hides only the clicked occurrence and preserves independent audio controls', () => {
+    render(<DecompositionTree hideContent node={{ glyph: '⿰', position: '', children: [{ glyph: '木', position: 'left' }, { glyph: '木', position: 'right' }] }}/>);
+    const parts = screen.getAllByRole('button', { name: 'Reveal 木 translation and pinyin' });
+    for (const part of parts) expect(part).toHaveAttribute('data-content-hidden', 'true');
+    fireEvent.click(parts[0]!);
+    expect(parts[0]).not.toHaveAttribute('data-content-hidden');
+    expect(parts[1]).toHaveAttribute('data-content-hidden', 'true');
+    fireEvent.click(parts[0]!.querySelector('button.decomposition-listen')!);
+    expect(parts[0]).not.toHaveAttribute('data-content-hidden');
+    fireEvent.keyDown(parts[0]!, { key: 'Enter' });
+    expect(parts[0]).toHaveAttribute('data-content-hidden', 'true');
+    expect(parts[1]).toHaveAttribute('data-content-hidden', 'true');
+  });
   it('shows the same validated ⺍ variant translation as its hint, not the positional description', () => {
     const { container } = render(<DecompositionTree node={{ glyph: '⺍', position: 'top' }} owner="学"/>);
     const meaning = container.querySelector('.decomposition-meaning');
@@ -52,6 +154,35 @@ describe('Decomposition component audio', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Expand ⿱ decomposition' }));
     expect(container.querySelector('ul')).not.toHaveAttribute('hidden');
     expect(container.querySelector('a.decomposition-glyph')).toHaveAttribute('href', 'Components:木');
+  });
+  it('keeps layout children reachable with names hidden and restores their remembered collapse', () => {
+    const node = { glyph: '⿱', position: 'root', children: [{ glyph: '木', position: 'top' }] };
+    const { container, rerender } = render(<DecompositionTree node={node} structureNames/>);
+    fireEvent.click(screen.getByRole('button', { name: 'Collapse ⿱ decomposition' }));
+    expect(container.querySelector('ul')).toHaveAttribute('hidden');
+    rerender(<DecompositionTree node={node} structureNames={false}/>);
+    expect(container.querySelector('ul')).not.toHaveAttribute('hidden');
+    rerender(<DecompositionTree node={node} structureNames/>);
+    expect(container.querySelector('ul')).toHaveAttribute('hidden');
+  });
+  it('still collapses glyph children while structure names are hidden', () => {
+    render(<DecompositionTree structureNames={false} node={{ glyph: '木', position: '', children: [{ glyph: '一', position: 'top' }] }}/>);
+    fireEvent.click(screen.getByRole('button', { name: 'Collapse 木 decomposition' }));
+    expect(screen.getByRole('button', { name: 'Expand 木 decomposition' })).toHaveAttribute('aria-expanded', 'false');
+    expect(screen.getByText('一').closest('ul')).toHaveAttribute('hidden');
+  });
+  it('keeps a nested layout slot collapsible without names or a glyph tile', () => {
+    const node = { glyph: '⿻', position: '', children: [{ glyph: '⿱', position: 'first', children: [{ glyph: '木', position: 'top' }] }] };
+    const { container, rerender } = render(<DecompositionTree node={node} structureNames={false}/>);
+    const nested = container.querySelector('li.decomposition-operator li.decomposition-operator > ul');
+    fireEvent.click(screen.getByRole('button', { name: 'Collapse ⿱ decomposition' }));
+    expect(nested).toHaveAttribute('hidden');
+    expect(screen.getByRole('button', { name: 'Expand ⿱ decomposition' })).toHaveAttribute('aria-expanded', 'false');
+    rerender(<DecompositionTree node={node} structureNames/>);
+    expect(nested).toHaveAttribute('hidden');
+    rerender(<DecompositionTree node={node} structureNames={false}/>);
+    fireEvent.click(screen.getByRole('button', { name: 'Expand ⿱ decomposition' }));
+    expect(nested).not.toHaveAttribute('hidden');
   });
   it('links 木 and 卓 to Components but 杲 to its Characters record', () => {
     const { container } = render(<DecompositionTree node={{ glyph: '⿱', position: '', children: [{ glyph: '卓', position: 'top' }, { glyph: '木', position: 'bottom' }, { glyph: '杲', position: 'bottom' }] }}/>);

@@ -1,4 +1,13 @@
 # Current request
+- [x] Disable hints on blurred decomposition occurrences and keep owning roots visible; 39 focused tests pass, pictured Vocabulary card verified at 1280px/390px and 我 character card at 1280px.
+- [x] Match decomposition grouping mockup with shared Separator after Minimal and Hide translation before Audio on reveal; verified wrapping and zero toggle/thumb movement at 1520px/1280px/390px.
+- [x] Prevent decomposition toggle/thumb movement when Hide again appears; measured zero movement at 1520px/1280px/390px, using shared control heights and removing the extra wrapper.
+- [x] Add shared Audio on reveal toggle, default off; exact-reading and unavailable-part tests pass, playback triggers verified in both source trees at 1520px/1280px/390px.
+- [x] Add the shared revealed-count / Hide again control beside decomposition hiding; reset both sources without changing collapse/depth. Verified on 我 at 1280px/390px and in the focused regression test.
+- [x] Add spacing below the common Base/Full depth settings row; measured 12px to the source heading at 1280px/390px.
+- [x] Keep the shared collapse chevron beside nested layout icons with names hidden; verified 我/我们 in both source trees at wide/narrow widths.
+- [x] Keep tiles visible when collapsed layout names are hidden; preserve glyph collapse.
+- [x] Reuse the overlaid slot icon for nested BabelStone groups; verified 我 and 我们 in both source trees at 1280px/390px.
 - [x] Make Grid rail icon buttons equal 32×32 squares, including unavailable sections.
 - [x] Match Minimal card top bookmark clearance and bottom Trace/Recall/Open clearance; measured equal 14px at wide/narrow widths.
 - [x] Space named Hanzi references from parenthesized pinyin/audio in shared meanings; verified the pictured 是的 popup wide and narrow.
@@ -223,3 +232,7 @@
 - [x] Validate schema-v2 practice geometry and exact parent/asset bindings; all 53 assets checked.
 - [x] Connect the existing Trace/Recall writer, preserve recorded-outline priority and Recall locks; replace report-only content.
 - [x] Verify native practice (106 engine rounds plus real mouse Trace/Recall on 𠂆), Play/Pause/Resume/Reset, 390/949/1280px layouts, Components, recorded outlines and corrupted parent/asset rejection.
+
+## Shared decomposition controls
+- [x] Share depth, Minimal/names and hidden-content controls above both source headings.
+- [x] Verify independent tile reveal and shared settings in focused tests and the selected word’s 1280/390px preview.
