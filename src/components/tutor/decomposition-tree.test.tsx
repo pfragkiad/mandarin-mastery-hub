@@ -36,6 +36,35 @@ vi.mock('./use-pronunciation-availability', () => ({
 }));
 
 describe('Decomposition component audio', () => {
+  it('disables hidden occurrence hints and restores them only after that tile is revealed', () => {
+    hints.enabled = true;
+    hints.open.mockClear();
+    try {
+      render(<DecompositionTree hideContent node={{ glyph: '⿰', position: '', children: [{ glyph: '木', position: 'left' }, { glyph: '水', position: 'right' }] }}/>);
+      const wood = screen.getByRole('button', { name: 'Reveal 木 translation and pinyin' });
+      expect(screen.queryByRole('button', { name: '木: quick card' })).not.toBeInTheDocument();
+      expect(wood.querySelector('.decomposition-facts')).toHaveAttribute('inert');
+      fireEvent.click(wood.querySelector('.decomposition-glyph')!);
+      expect(hints.open).not.toHaveBeenCalled();
+      expect(wood.querySelector('.decomposition-facts')).not.toHaveAttribute('inert');
+      fireEvent.click(screen.getByRole('button', { name: '木: quick card' }));
+      expect(hints.open).toHaveBeenCalledExactlyOnceWith('木');
+      expect(screen.queryByRole('button', { name: '水: quick card' })).not.toBeInTheDocument();
+      fireEvent.click(wood);
+      expect(screen.queryByRole('button', { name: '木: quick card' })).not.toBeInTheDocument();
+    } finally { hints.enabled = false; }
+  });
+  it('keeps the owning root visible while hiding its parts, with or without a separate owner row', () => {
+    const node = { glyph: '木', position: '', children: [{ glyph: '一', position: 'top' }] };
+    const { container, rerender } = render(<DecompositionTree hideContent node={node}/>);
+    expect(screen.queryByRole('button', { name: 'Reveal 木 translation and pinyin' })).not.toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Reveal 一 translation and pinyin' })).toHaveAttribute('data-content-hidden', 'true');
+    expect(container.querySelector('.decomposition-part')).not.toHaveAttribute('data-content-hidden');
+    rerender(<DecompositionTree hideContent node={node} owner="林" resolve={async () => null}/>);
+    expect(screen.queryByRole('button', { name: 'Reveal 林 translation and pinyin' })).not.toBeInTheDocument();
+    expect(container.querySelector('.decomposition-owning-root .decomposition-facts')).not.toHaveAttribute('inert');
+    expect(screen.getByRole('button', { name: 'Reveal 木 translation and pinyin' })).toHaveAttribute('data-content-hidden', 'true');
+  });
   it('defaults reveal audio off and plays the exact tile reading only on enabled reveals in either source', () => {
     vi.mocked(playCharacter).mockClear();
     const tree = { glyph: '⿰', position: '', children: [{ glyph: '木', position: 'left' }, { glyph: '水', position: 'right' }] };
