@@ -215,6 +215,11 @@
 
 ## Derived stroke orders in Draw
 - [x] Load the exact-ID sidecar lazily and validate every parent binding; focused tests cover missing and changed evidence.
-- [x] Show read-only sequences and parent evidence in Draw, preserving standalone-outline priority and unavailable Trace/Recall.
+- [x] Initial read-only display superseded by the updated drawable-geometry handoff below.
 - [x] Place the shared warning triangle beside the Draw tab label and omit “(unverified)” from displayed text.
 - [x] Verify 𠂆 and the Components record wide/narrow, normal writing, reload and invalidated parent geometry in the preview.
+
+## Drawable inferred forms (updated handoff)
+- [x] Validate schema-v2 practice geometry and exact parent/asset bindings; all 53 assets checked.
+- [x] Connect the existing Trace/Recall writer, preserve recorded-outline priority and Recall locks; replace report-only content.
+- [x] Verify native practice (106 engine rounds plus real mouse Trace/Recall on 𠂆), Play/Pause/Resume/Reset, 390/949/1280px layouts, Components, recorded outlines and corrupted parent/asset rejection.

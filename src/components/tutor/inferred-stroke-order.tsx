@@ -17,29 +17,22 @@ export function useInferredStrokeOrder(query: InferredOrderQuery, enabled: boole
   return enabled && result?.key === key ? result.order : null;
 }
 
-/** Read-only names/directions and all supporting/conflicting evidence. Uses existing
- * record panel, hint rows and source tiles; there is deliberately no writer or playback. */
+/** Compact context for the existing writer; the caller hides it under the same Recall
+ * lock as the stroke panel. No second writing surface or report-only practice face. */
 export function InferredStrokeOrderPanel({ order }: { order: InferredStrokeOrder }) {
   const supporting = order.parentOccurrences.filter(parent => parent.agreesWithCandidate === true);
-  const exceptions = order.parentOccurrences.filter(parent => parent.agreesWithCandidate !== true);
-  return <section className="card-view-panel" aria-label={`Derived stroke order for ${order.glyph}`}>
-    <div>
-      <strong>Derived from character occurrences</strong>
-      <p className="library-note">{order.status === 'derived-candidate-single-parent' ? 'Single-parent inference' : order.status === 'derived-candidate-unanimous' ? 'Multi-parent agreement' : 'Inference with retained exceptions'} · {order.strokeCount} strokes</p>
-      <ol className="hint-rows record-gap" aria-label="Derived stroke sequence">{order.sequence.map((stroke, index) => <li key={index}>
-        <span>{index + 1}. {stroke.name ?? 'Name not recorded'} · {stroke.direction}</span>
-        {stroke.recordedName !== stroke.name && stroke.recordedName !== null && <span>Recorded name: {stroke.recordedName} ({stroke.nameAlignment})</span>}
-      </li>)}</ol>
-      <div className="record-gap"><p className="library-note">{derivedDisplayText(order.inferenceNote)}</p></div>
+  return <div className="record-gap" aria-label="Derived practice context">
+    <p className="library-note">Derived from character occurrences · {order.strokeCount} practice strokes</p>
+    <details><summary>Evidence details</summary>
+      <p className="library-note">{derivedDisplayText(order.inferenceNote)}</p>
       <div className="record-gap"><strong>Supporting characters</strong><div className="record-gap"><SourceGlyphs text={supporting.map(parent => parent.parent).join('、')}/></div></div>
-      {exceptions.length > 0 && <div className="record-gap"><strong>Exceptions and unresolved occurrences</strong>{exceptions.map((parent, index) => <div className="record-gap" key={index}>
-        <div><SourceGlyphs text={parent.parent}/> · {parent.boundaryStatus.replaceAll('-', ' ')}{parent.strokeNames ? ` · ${parent.strokeNames.join(' → ')}` : ''}</div>
-      </div>)}</div>}
-      <details className="record-gap"><summary>Evidence details</summary>{order.parentOccurrences.map((parent, index) => <div className="record-gap" key={index}>
-        <div><SourceGlyphs text={parent.parent}/> · <SourceGlyphs text={parent.expression}/> · {parent.qualifiers}</div>
-        <p className="library-note">{parent.strokeIndices ? `Parent strokes: ${parent.strokeIndices.map(i => i + 1).join(', ')}` : 'Stroke boundary unresolved'} · Occurrence: [{parent.occurrencePath.join(', ')}]</p>
+      {order.parentOccurrences.map((parent, index) => <div className="record-gap" key={index}>
+        <div><SourceGlyphs text={parent.parent}/> · {parent.agreesWithCandidate === true ? 'Supporting occurrence' : 'Exception or unresolved occurrence'} · {parent.boundaryStatus.replaceAll('-', ' ')}</div>
+        <p className="library-note">{parent.strokeNames?.join(' → ')}{parent.strokeIndices ? ` · Parent strokes: ${parent.strokeIndices.map(i => i + 1).join(', ')}` : ' · Stroke boundary unresolved'}</p>
+        <p className="library-note">{parent.expression} · {parent.qualifiers} · Occurrence: [{parent.occurrencePath.join(', ')}]</p>
         <p className="library-note">{parent.notes.join(' ')}</p>
-      </div>)}<div className="record-gap"><HintBody>{order.limitations.map((limitation, index) => <div key={index}>{limitation}</div>)}</HintBody></div></details>
-    </div>
-  </section>;
+      </div>)}
+      <div className="record-gap"><HintBody>{order.limitations.map((limitation, index) => <div key={index}>{limitation}</div>)}</HintBody></div>
+    </details>
+  </div>;
 }

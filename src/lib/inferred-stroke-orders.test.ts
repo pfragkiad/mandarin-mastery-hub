@@ -2,8 +2,9 @@ import { readFileSync } from 'node:fs';
 import { webcrypto } from 'node:crypto';
 import { beforeAll, describe, expect, it, vi } from 'vitest';
 import { catalog } from './catalog-store';
+import * as evidence from './character-enrichment';
 import { sha256, type BoundGeometry, type CharacterEnrichment } from './character-enrichment';
-import { inferredOrderSchema, matchesInferredIdentity, validateInferredOrder, type InferredStrokeOrder } from './inferred-stroke-orders';
+import { inferredEnvelopeSchema, inferredOrderSchema, loadPracticeGeometry, matchesInferredIdentity, validateInferredGeometry, validateInferredOrder, type InferredStrokeOrder } from './inferred-stroke-orders';
 
 beforeAll(() => vi.stubGlobal('crypto', webcrypto));
 const exported = JSON.parse(readFileSync('public/data/inferred-stroke-orders.json', 'utf8'));
@@ -15,7 +16,53 @@ async function parent(glyph: string) {
   const enrichment: CharacterEnrichment = JSON.parse(readFileSync(`public/data/character-enrichment/${hex}.json`, 'utf8')).record;
   return { tree: catalog.trees[glyph], geometry, enrichment };
 }
-describe('read-only inferred stroke evidence', () => {
+describe('validated inferred practice geometry', () => {
+  it('accepts the schema-v2 native practice policy, not the obsolete read-only policy', () => {
+    expect(inferredEnvelopeSchema.safeParse(exported).success).toBe(true);
+    expect(inferredEnvelopeSchema.safeParse({ ...exported, schemaVersion: 1 }).success).toBe(false);
+    expect(inferredEnvelopeSchema.safeParse({ ...exported, consumerPolicy: { ...exported.consumerPolicy, scoringAllowed: false } }).success).toBe(false);
+  });
+  it('validates every extracted asset and preserves its supplied paths and medians', async () => {
+    for (const raw of Object.values(exported.records)) {
+      const record = inferredOrderSchema.parse(raw);
+      const bytes = new Uint8Array(readFileSync(`public${record.geometry.file}`));
+      const bound = await validateInferredGeometry(record, bytes.buffer);
+      const asset = JSON.parse(new TextDecoder().decode(bytes));
+      expect(bound.data.strokes).toEqual(asset.strokes);
+      expect(bound.data.medians).toEqual(asset.medians);
+      expect(bound.data.strokes.length).toBe(record.strokeCount);
+    }
+  });
+  it('rejects changed raw bytes', async () => {
+    const record = order();
+    const bytes = new TextEncoder().encode(readFileSync(`public${record.geometry.file}`, 'utf8') + ' ');
+    await expect(validateInferredGeometry(record, bytes.buffer)).rejects.toThrow('Changed derived geometry');
+  });
+  it('rejects a wrong source occurrence even when the asset checksum matches', async () => {
+    const record = order();
+    const asset = JSON.parse(readFileSync(`public${record.geometry.file}`, 'utf8'));
+    asset.source.strokeIndices = [1, 2];
+    const bytes = new TextEncoder().encode(JSON.stringify(asset));
+    record.geometry.sha256 = await sha256(bytes);
+    await expect(validateInferredGeometry(record, bytes.buffer)).rejects.toThrow('Invalid derived geometry');
+  });
+  it('rejects a foreign record identity', async () => {
+    const record = order();
+    record.recordId = 'Components:𠂆';
+    const bytes = new Uint8Array(readFileSync(`public${record.geometry.file}`));
+    await expect(validateInferredGeometry(record, bytes.buffer)).rejects.toThrow('Invalid derived geometry');
+  });
+  it('keeps recorded geometry ahead of the inferred fallback', async () => {
+    const geometry = (await parent('反')).geometry;
+    const spy = vi.spyOn(evidence, 'loadStrokeGeometry').mockResolvedValueOnce(geometry);
+    try { expect(await loadPracticeGeometry('𠂆', { recordId: 'Characters:𠂆', glyph: '𠂆' })).toBe(geometry); }
+    finally { spy.mockRestore(); }
+  });
+  it('never substitutes derived data after a network failure', async () => {
+    const spy = vi.spyOn(evidence, 'loadStrokeGeometry').mockRejectedValueOnce(new Error('Network failure'));
+    try { await expect(loadPracticeGeometry('𠂆', { recordId: 'Characters:𠂆', glyph: '𠂆' })).rejects.toThrow('Network failure'); }
+    finally { spy.mockRestore(); }
+  });
   it('parses all exported orders without losing null names or exceptions', () => {
     for (const record of Object.values(exported.records)) expect(inferredOrderSchema.safeParse(record).success).toBe(true);
   });
