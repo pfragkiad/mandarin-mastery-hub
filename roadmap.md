@@ -208,3 +208,7 @@
 - [x] Keep selector mode through the side-menu → bottom-navigation change without changing the shared controls.
 - [x] Verified 824 actual resizes across full/slim menus and both tone filters: one switch per direction, no audio wraps, same layout at the same width; fresh loads retain Neutral. Browser regression saved.
 - [x] First-tone column now says Tone 1–4, sharing the top-row axis styling; verified matching size, weight, colour and gap.
+
+## Tone-pair mockup axes
+- [x] Add the mockup’s horizontal Second syllable axis and vertical First syllable axis; preserve card styling and narrow selector mode.
+- [x] Compare the running matrix with the mockup at 1946/1280px; verify axis alignment, narrow hiding, and one transition per direction with full/slim menus and both filters.

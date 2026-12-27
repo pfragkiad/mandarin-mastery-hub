@@ -20,7 +20,25 @@ async def main():
    filters=page.get_by_role('group',name='Tone pair filter',exact=True)
    cells=matrix.get_by_role('button',name=re.compile(r'^\d \+ .*;')).filter(visible=True)
    await expect(page.get_by_role('button',name='Shrink menu to icons',exact=True)).to_be_visible()
+   await expect(page.get_by_text('Loading words…',exact=True)).to_be_hidden()
    await expect(cells).to_have_count(20)
+   horizontal=matrix.get_by_text('Second syllable →',exact=True)
+   vertical=matrix.get_by_text('← First syllable',exact=True)
+   await expect(horizontal).to_be_visible()
+   await expect(vertical).to_be_visible()
+   axes=await matrix.evaluate('''root=>{
+    const h=root.querySelector('.tone-matrix-position.is-second'),v=root.querySelector('.tone-matrix-position.is-first');
+    const headers=Array.from(root.querySelectorAll('.tone-matrix-axis'));
+    const cells=Array.from(root.querySelectorAll('.tone-matrix-cell'));
+    const hr=h.getBoundingClientRect(),vr=v.getBoundingClientRect(),first=cells[0].getBoundingClientRect(),last=cells.at(-1).getBoundingClientRect();
+    return {above:hr.bottom<=headers[0].getBoundingClientRect().top,left:vr.right<=headers[5].getBoundingClientRect().left,
+     aligned:Math.abs(hr.left-first.left)<1&&Math.abs(hr.right-last.right)<1,
+     centred:Math.abs((vr.top+vr.bottom)/2-(first.top+last.bottom)/2)<1,
+     lines:['::before','::after'].every(p=>getComputedStyle(h,p).borderTopWidth==='1px'),vertical:getComputedStyle(v).writingMode==='vertical-rl'};
+   }''')
+   assert all(axes.values()),axes
+   await matrix.screenshot(path='/tmp/browser/tone-transition/mockup-axes.png')
+   print('PASS mockup axes above columns and beside rows, aligned rules and centred vertical title',axes,flush=True)
    await expect(matrix.get_by_text('Tone 1',exact=True)).to_have_count(2)
    await expect(matrix.get_by_text('Tone 4',exact=True)).to_have_count(2)
    labels=await matrix.evaluate('''root=>Array.from(root.querySelectorAll('.tone-matrix-axis')).filter(el=>el.textContent==='Tone 1').map(el=>{const c=getComputedStyle(el);return {size:c.fontSize,weight:c.fontWeight,color:c.color,gap:c.gap}})''')
@@ -59,6 +77,12 @@ async def main():
        else: await expect(toggle).to_be_hidden()
        await page.wait_for_function("() => !document.querySelector('.main-shell').getAnimations().some(a=>a.playState==='running')")
        selector=await filters.is_visible()
+       if selector:
+        await expect(horizontal).to_be_hidden()
+        await expect(vertical).to_be_hidden()
+       else:
+        await expect(horizontal).to_be_visible()
+        await expect(vertical).to_be_visible()
        if last is not None and selector!=last: changed.append(width)
        last=selector
        if width<=850: assert selector,(menu,axis,direction,width,'bottom navigation restored grid')

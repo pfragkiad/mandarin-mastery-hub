@@ -299,7 +299,7 @@ export function PairMatrix({ data, pair, hidden, search, onFilter, onPick }: { d
   const filter = matrixFilter(search);
   return <section className="tone-matrix-section" aria-label="Tone pairs">
     <h2 className="pinyin-group-title">Choose a tone pair <span>20 pairs · {data.examples.filter(e => e.inPairMatrix).length} words</span></h2>
-    <p className="tone-sounds-helper tone-matrix-guide">First syllable down the side, second syllable across the top.</p>
+    <p className="tone-sounds-helper tone-matrix-guide">Pick the tones of a two-syllable word.</p>
     <div className="tone-following-filter tone-matrix-filter" role="group" aria-label="Tone pair filter">
       <FilterSelect label="Filter by" ariaLabel="Filter syllable position" value={filter.axis}
         items={[{ value: 'first', label: 'First syllable' }, { value: 'second', label: 'Second syllable' }]}
@@ -313,7 +313,11 @@ export function PairMatrix({ data, pair, hidden, search, onFilter, onPick }: { d
       </div>
     </div>
     <div className="tone-matrix" role="group" aria-label="Tone pairs by dictionary tones">
+      {/* Position labels belong to the drawn axes, not the tone-value headings.
+          The same matrix hides these tracks when its shared narrow filter is active. */}
       <span className="tone-matrix-corner" aria-hidden="true"/>
+      <span className="tone-matrix-position is-second">Second syllable →</span>
+      <span className="tone-matrix-position is-first">← First syllable</span>
       {SECOND_TONES.map(t => <span key={t} className={`tone-matrix-axis tone-${t}`}><ToneContour tone={t}/>{t === 5 ? 'Neutral' : `Tone ${t}`}</span>)}
       {FIRST_TONES.map(first => [
         <span key={`row-${first}`} className={`tone-matrix-axis tone-${first}`}><ToneContour tone={first}/>{`Tone ${first}`}</span>,

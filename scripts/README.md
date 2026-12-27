@@ -427,5 +427,7 @@ output. Its correction list contains only the 110 changed targets.
 It sweeps 320–1280px in both directions with full and slim side menus and
 both tone-filter modes, including exact navigation-boundary widths. It fails
 on a second layout transition, a direction-dependent layout, wrapped audio,
-or mismatched first/second-tone heading styles. Fresh reloads retain Neutral.
+or mismatched tone-heading styles. It also verifies the mockup's horizontal
+Second syllable rule and centred vertical First syllable axis, hiding both
+in selector mode. Fresh reloads retain Neutral.
 Screenshots and failure evidence stay under `/tmp/browser/tone-transition/`.
