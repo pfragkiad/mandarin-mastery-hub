@@ -2632,7 +2632,6 @@ html:root .library-page .shared-filter-form > .filter-submit { min-width: 330px;
 .game-setup .shared-filter-form > .game-filter-row { grid-column: 1 / -1; }
 .game-setup .shared-filter-form > .filter-submit { grid-column: 1 / -1; min-height: var(--game-filter-control-height); justify-content: flex-end; align-self: end; }
 .game-setup .shared-filter-form > .game-filter-disclosure { grid-column: 1 / -1; }
-.game-setup .shared-filter-form[data-filters-changed] .filter-submit button[type='submit'] { border-color: var(--primary); color: var(--primary); }
 /* Vocabulary's level pills need the whole form width. Apply/Reset appear only after a
    draft edit; if they shared the filters' grid row, their arrival narrowed that row and
    wrapped a level even though the level itself had not changed size. */
