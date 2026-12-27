@@ -53,6 +53,7 @@ import { formatStrokeRangeLabel } from '@/lib/stroke-range';
 import { libraryEntries, glyphDecomposition, filterLibrary, libraryPage, libraryDestination, glyphIndex, glyphScript, plannedCounts, radicalCardRecord, radicalVariantEntryFallback, radicalVariantFallback, radicalVariantMeaning, radicalVariantEntry, savedGlyphEntry, savedGlyphDestination, type LibraryKind, type LibraryEntry } from '@/lib/character-library';
 import { playCharacter, characterRecording, catalog, characterAddition, characterDictionaryRadicals, primaryReading, primaryReadings, readingMeanings } from '@/lib/catalog-store';
 import { strokeSpeech } from '@/lib/stroke-names';
+import { InferredStrokeOrderPanel, useInferredStrokeOrder } from './inferred-stroke-order';
 import { useRecordScroll, focusRecordCard } from '@/lib/selection-scroll';
 import { includeSelectedRecord } from '@/lib/record-selection';
 
@@ -272,11 +273,14 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource, gues
   const cardEtymology = useCardEtymology(etymologyRequest);
   const cardDecomposition = unified && entry.decomposition && hasBreakdown ? entry.decomposition : null;
   // No recorded handwriting outline for this exact form (齉): Draw is struck through like any empty tab.
-  const canDraw = !drawUnavailable(form?.character ?? entry.hanzi);
+  const hasOutline = !drawUnavailable(form?.character ?? entry.hanzi);
+  const inferredOrder = useInferredStrokeOrder({ recordId: etymologyKey, glyph: entry.hanzi,
+    family: etymologyFamily?.id, formKey: etymologyFormKey }, unified && !guest && !hasOutline);
+  const canDraw = hasOutline || inferredOrder !== null;
   const view = resolveCardView(card.view, { usageEmpty, decomposition: guest ? guest.decomposition : cardDecomposition !== null, etymology: guest ? guest.etymology : cardEtymology.available, draw: canDraw });
   const practising = unified ? view === 'practice' : strokePractice;
   // Recall hides the answer wherever the card would show it: hero, form tiles, memory picture.
-  const recall = practising && card.mode === 'recall';
+  const recall = practising && hasOutline && card.mode === 'recall';
   const recallComplete = recall && recallHeadwordComplete(entry.hanzi, recallRevealed);
   useRequestedCardTab(guest?.cardKey ?? heading.id, card.setView);
   const info = glyphPresentation(entry.hanzi, kind, entry.pinyin, entry.meaning);
@@ -432,7 +436,7 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource, gues
     {/* Facts follow the title's variant selector; exact Kangxi provenance lives on
         the Radical label above its card. All script forms share this template. */}
     {/* Usage | Practice: the same card, heading and facts; switching replaces the history entry. */}
-    {unified && <CardViewTabs view={view} onChange={card.setView} onPractice={card.openPractice} usageEmpty={usageEmpty} decomposition={cardDecomposition !== null} etymology={cardEtymology.available} draw={canDraw}/>}
+    {unified && <CardViewTabs view={view} onChange={card.setView} onPractice={hasOutline ? card.openPractice : undefined} usageEmpty={usageEmpty} decomposition={cardDecomposition !== null} etymology={cardEtymology.available} draw={canDraw} derivedDraw={inferredOrder !== null}/>}
     {strokePractice && <CardViewTabs view="practice" onChange={() => undefined} onPractice={card.setMode} usageEmpty/>}
     {(kind === 'Characters' || kind === 'Components') && !recall && <ComponentFormReference glyph={entry.hanzi}/>}
     {/* Usage face only (Practice shows the writing card instead), framed like the Practice
@@ -464,7 +468,8 @@ export function CharacterDetails({ entry: input, kind, variant, rankSource, gues
       decomposition={cardDecomposition ? { info: null, body: <div className="decomposition-section"><CharacterDecomposition character={entry.hanzi} tree={cardDecomposition.root} source={cardDecomposition.source} status={cardDecomposition.status}/></div> } : null}/>}
     {/* Practice face + footer (StrokesPage `embedded`): the writing card and its Strokes drawer
         show on Practice only; Print sheet and Find similar end the Trace | Recall row; the footer holds Web search. */}
-    {unified && !guest && <StrokesPage initialCharacter={entry.hanzi} family={form ? heading.kangxiIndex : undefined} variant={form?.key} mode={card.mode} onModeChange={card.setMode}
+    {unified && !guest && inferredOrder && view === 'practice' && <InferredStrokeOrderPanel order={inferredOrder}/>}
+    {unified && !guest && hasOutline && <StrokesPage initialCharacter={entry.hanzi} family={form ? heading.kangxiIndex : undefined} variant={form?.key} mode={card.mode} onModeChange={card.setMode}
       embedded={{ view, cardKey: heading.id, component: kind === 'Components', onRecallRevealed: setRecallRevealed, decomposition: null, etymology: null,
         rowActions: <FindSimilarAction similar={entry.hanzi}/>,
         footer: ((hosted?.kind === 'word' || (hosted?.kind === 'glyph' ? hosted.library === 'Characters' : kind === 'Characters')) && preferences.cardExamplesLinks === true ? externalExampleSources(entry.hanzi)[0] : undefined) ? <DetailWebAction hanzi={entry.hanzi} internetSearch={(hosted?.kind === 'word' || (hosted?.kind === 'glyph' ? hosted.library === 'Characters' : kind === 'Characters')) && preferences.cardExamplesLinks === true ? externalExampleSources(entry.hanzi)[0] : undefined}/> : undefined }}/>}

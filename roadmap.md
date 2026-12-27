@@ -212,3 +212,9 @@
 ## Tone-pair mockup axes
 - [x] Add the mockup’s horizontal Second syllable axis and vertical First syllable axis; preserve card styling and narrow selector mode.
 - [x] Compare the running matrix with the mockup at 1946/1280px; verify axis alignment, narrow hiding, and one transition per direction with full/slim menus and both filters.
+
+## Derived stroke orders in Draw
+- [x] Load the exact-ID sidecar lazily and validate every parent binding; focused tests cover missing and changed evidence.
+- [x] Show read-only sequences and parent evidence in Draw, preserving standalone-outline priority and unavailable Trace/Recall.
+- [x] Place the shared warning triangle beside the Draw tab label and omit “(unverified)” from displayed text.
+- [x] Verify 𠂆 and the Components record wide/narrow, normal writing, reload and invalidated parent geometry in the preview.

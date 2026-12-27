@@ -3,7 +3,9 @@
 Fetch **`/data/inferred-stroke-orders.json`** lazily for glyph details. This is
 the frontend handoff for **53 inferred glyph orders**, generated from the
 [compound-occurrence audit](../../reports/babelstone-stroke-candidates/README.md).
-The frontend agent owns display integration; this change adds data only.
+The frontend uses `src/lib/inferred-stroke-orders.ts` for exact-ID lookup and
+parent validation, and `src/components/tutor/inferred-stroke-order.tsx` for the
+read-only Draw view when no standalone outline is available.
 
 It is a separate metadata sidecar. Existing catalogue records, recorded stroke
 outlines, source trees, radical sequences and occurrence mappings are unchanged.
@@ -59,9 +61,13 @@ glyph and was never renamed or used as an identity alias for **𠂆**.
 
 ## Required consumer behavior
 
-Display **“Derived from character occurrences (unverified)”**, with parent
+Display **“Derived from character occurrences”**, with the shared warning
+triangle beside the **Draw** tab label and its explanatory hint, with parent
 examples and the per-record inference note. Preserve the differences between a
 single-parent inference, multi-parent agreement and retained exceptions.
+This owner-approved presentation omits “(unverified)” only in displayed text;
+the generated dataset and original audit wording remain unchanged. It does not
+promote inferred evidence to verified or enable Trace/Recall.
 
 Before showing an order, validate its included parent evidence against current
 data. Use the existing exact `loadStrokeGeometry(parent)` and tree checksum

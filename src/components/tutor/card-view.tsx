@@ -6,6 +6,7 @@ import { useNavigate, useSearch } from '@tanstack/react-router';
 import { Tabs, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { practiceMode, type PracticeMode } from '@/lib/practice-mode';
 import { ScrollableTabStrip } from './example-tabs';
+import { SourceInfo } from './source-info';
 
 /** The four faces of one record card: usage examples, writing practice, the recorded
  *  breakdown and the etymology notes. `details` is the Usage tab's URL-era name. */
@@ -140,7 +141,7 @@ export function useTracePlaybackShortcut(root: { current: HTMLElement | null }, 
  *  whether the record has a breakdown / notes, `draw` whether a handwriting outline exists; a tab with nothing recorded is dimmed and struck
  *  through the same way (styles.css .card-view-tabs [role='tab']:disabled). All four labels
  *  remain on one line; the shared viewport adds chevrons only when they no longer fit. */
-export function CardViewTabs({ view, onChange, onPractice, usageEmpty = false, decomposition = false, etymology = false, draw = true }: { view: CardView; onChange: (view: CardView) => void; onPractice?: (mode: PracticeMode) => void; usageEmpty?: boolean; decomposition?: boolean; etymology?: boolean; draw?: boolean }) {
+export function CardViewTabs({ view, onChange, onPractice, usageEmpty = false, decomposition = false, etymology = false, draw = true, derivedDraw = false }: { view: CardView; onChange: (view: CardView) => void; onPractice?: ((mode: PracticeMode) => void) | undefined; usageEmpty?: boolean; decomposition?: boolean; etymology?: boolean; draw?: boolean; derivedDraw?: boolean }) {
   const root = useRef<HTMLDivElement>(null);
   // Only the visible, topmost detail window owns letter keys. Popup editors, IME,
   // browser commands and unavailable faces must retain their normal behavior.
@@ -175,7 +176,7 @@ export function CardViewTabs({ view, onChange, onPractice, usageEmpty = false, d
   return <Tabs ref={root} value={view} onValueChange={value => onChange(parseCardView(value))} className="practice-mode-tabs card-view-tabs">
     <ScrollableTabStrip><TabsList aria-label="Card view">
       <TabsTrigger value="details" disabled={usageEmpty} aria-keyshortcuts="U" title={usageEmpty ? 'No usage examples recorded' : 'Usage (U)'}><TextQuote aria-hidden="true"/>Usage<kbd className="detail-shortcut-key" aria-hidden="true">U</kbd></TabsTrigger>
-      <TabsTrigger value="practice" disabled={!draw} title={draw ? undefined : 'No stroke order recorded'}><PracticeIcon aria-hidden="true"/>Draw</TabsTrigger>
+      <span className="stroke-tab-item"><TabsTrigger value="practice" disabled={!draw} title={draw ? undefined : 'No stroke order recorded'}><PracticeIcon aria-hidden="true"/>Draw</TabsTrigger>{derivedDraw && <SourceInfo className="library-note" inline variant="warning" label="About the derived stroke order">Derived from character occurrences.<br/>Read-only evidence, not a recorded standalone outline. Trace and Recall are unavailable.<br/>Parent-specific variants and unresolved exceptions remain visible.</SourceInfo>}</span>
       <TabsTrigger value="decomposition" disabled={!decomposition} aria-keyshortcuts="D" title={decomposition ? 'Decomposition (D)' : 'No breakdown recorded'}><GitBranch aria-hidden="true"/>Decomposition<kbd className="detail-shortcut-key" aria-hidden="true">D</kbd></TabsTrigger>
       <TabsTrigger value="etymology" disabled={!etymology} aria-keyshortcuts="E" title={etymology ? 'Etymology (E)' : 'No etymology notes recorded'}><EtymologyIcon aria-hidden="true"/>Etymology<kbd className="detail-shortcut-key" aria-hidden="true">E</kbd></TabsTrigger>
     </TabsList></ScrollableTabStrip>

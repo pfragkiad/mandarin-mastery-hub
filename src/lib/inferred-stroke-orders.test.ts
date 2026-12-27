@@ -1,0 +1,57 @@
+import { readFileSync } from 'node:fs';
+import { webcrypto } from 'node:crypto';
+import { beforeAll, describe, expect, it, vi } from 'vitest';
+import { catalog } from './catalog-store';
+import { sha256, type BoundGeometry, type CharacterEnrichment } from './character-enrichment';
+import { inferredOrderSchema, matchesInferredIdentity, validateInferredOrder, type InferredStrokeOrder } from './inferred-stroke-orders';
+
+beforeAll(() => vi.stubGlobal('crypto', webcrypto));
+const exported = JSON.parse(readFileSync('public/data/inferred-stroke-orders.json', 'utf8'));
+const order = (): InferredStrokeOrder => inferredOrderSchema.parse(exported.records['Characters:𠂆']);
+async function parent(glyph: string) {
+  const hex = glyph.codePointAt(0)?.toString(16);
+  const bytes = readFileSync(`public/data/hanzi-writer-data/${hex}.json`);
+  const geometry: BoundGeometry = { data: JSON.parse(bytes.toString()), checksum: await sha256(new Uint8Array(bytes)) };
+  const enrichment: CharacterEnrichment = JSON.parse(readFileSync(`public/data/character-enrichment/${hex}.json`, 'utf8')).record;
+  return { tree: catalog.trees[glyph], geometry, enrichment };
+}
+describe('read-only inferred stroke evidence', () => {
+  it('parses all exported orders without losing null names or exceptions', () => {
+    for (const record of Object.values(exported.records)) expect(inferredOrderSchema.safeParse(record).success).toBe(true);
+  });
+  it('accepts the complete bound 𠂆 evidence and keeps its two recorded names', async () => {
+    const record = order();
+    expect(await validateInferredOrder(record, parent)).toBe(true);
+    expect(record.sequence.map(stroke => stroke.name)).toEqual(['撇', '撇']);
+    expect(record.parentOccurrences.filter(row => row.agreesWithCandidate !== true).map(row => row.parent)).toEqual(['㐆', '戶', '虒']);
+  });
+  it('never borrows a Characters order for Components or another family', () => {
+    expect(matchesInferredIdentity(order(), { recordId: 'Components:𠂆', glyph: '𠂆' })).toBe(false);
+    expect(matchesInferredIdentity(order(), { recordId: 'Characters:𠂆', glyph: '𠂆', family: 27, formKey: '27-0' })).toBe(false);
+  });
+  it('invalidates the whole record when even a conflicting parent geometry changes', async () => {
+    expect(await validateInferredOrder(order(), async glyph => { const data = await parent(glyph); return glyph === '戶' ? { ...data, geometry: { ...data.geometry, checksum: '0'.repeat(64) } } : data; })).toBe(false);
+  });
+  it('rejects a changed tree', async () => {
+    expect(await validateInferredOrder(order(), async glyph => ({ ...await parent(glyph), tree: catalog.trees['林'] }))).toBe(false);
+  });
+  it('rejects unavailable parent enrichment rather than showing a partial inference', async () => {
+    expect(await validateInferredOrder(order(), async glyph => ({ ...await parent(glyph), enrichment: null }))).toBe(false);
+  });
+  it('rejects a changed parent stroke count', async () => {
+    expect(await validateInferredOrder(order(), async glyph => { const data = await parent(glyph); return { ...data, geometry: { ...data.geometry, data: { ...data.geometry.data, strokes: [] } } }; })).toBe(false);
+  });
+  it('rejects missing exact direct-G qualifiers instead of using another region', async () => {
+    expect(await validateInferredOrder(order(), async glyph => { const data = await parent(glyph); return { ...data, enrichment: { ...data.enrichment, comparison: { ...data.enrichment.comparison, alternatives: data.enrichment.comparison.alternatives.map(row => ({ ...row, qualifiers: 'changed' })) } } }; })).toBe(false);
+  });
+  it('rejects a changed target occurrence path', async () => {
+    const record = order();
+    record.parentOccurrences[0]!.occurrencePath = [99];
+    expect(await validateInferredOrder(record, parent)).toBe(false);
+  });
+  it('does not create names for null source names', () => {
+    const record = order();
+    record.sequence[0]!.name = null;
+    expect(inferredOrderSchema.parse(record).sequence[0]?.name).toBeNull();
+  });
+});
