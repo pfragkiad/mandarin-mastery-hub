@@ -1,5 +1,17 @@
 # Importers and font builders
 
+`python scripts/audit-babelstone-stroke-candidates.py --write` / `--check`
+generates the [offline BabelStone stroke-candidate audit](../reports/babelstone-stroke-candidates/README.md)
+and the separate [inferred-order runtime handoff](../public/data/INFERRED_STROKE_ORDERS.md)
+for the frontend agent. The latter contains exact-ID orders, inference notes and
+parent bindings, without standalone geometry or UI changes.
+It checks exact standalone availability, every direct-G parent occurrence,
+record kind/family selection, original geometry/tree bindings and independently
+inspected stroke boundaries. The 𠂆 test case preserves the distinct 厂 source
+label and holds 戶's ambiguous boundary. No catalogue or recorded-geometry edits, standalone
+path synthesis or derived-parent chaining occurs. Tests:
+`python scripts/audit-babelstone-stroke-candidates.test.py`.
+
 `python scripts/import-wiktionary-gap-characters.py --write` / `--check` imports
 the [frozen 2,311 Wiktionary-related gaps](../importer/data/wiktionary-character-expansion/README.md)
 using the existing exact-row addition adapter. Per-reading English remains

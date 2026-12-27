@@ -27,6 +27,7 @@ The complete glyph file layout and migration contract are in [catalog.md](catalo
 
 | File or directory | Purpose and consumer |
 | --- | --- |
+| `inferred-stroke-orders.json` | Frontend handoff for 53 exact-ID inferred glyph orders, with per-record notes, ordered names/directions and all checksum-bound parent evidence. Load lazily; separate from standalone geometry and scoring. Generate/check with `scripts/audit-babelstone-stroke-candidates.py`; see [the contract](INFERRED_STROKE_ORDERS.md). |
 | [character-mnemonics/](character-mnemonics/README.md) | Independent Make Me a Hanzi hints for future **Facts** integration; lazy source-attributed index/shards with exact record/family-form gates. Generated/checked by `scripts/import-glyph-notes.py`; not historical etymology. |
 | [etymology/wiktionary/](etymology/wiktionary/README.md) | Independent English Wiktionary glyph-origin source for future **Etymology** integration, retaining exact text/template evidence and mixed-context scope. Own index/shards; existing Howell/Shuowen UI is unchanged. |
 | `glyph-notes.schema.json` | JSON Schema version 1 for both independent glyph-note datasets. See the [frontend handoff](../../reports/glyph-notes-frontend-handoff.md). |

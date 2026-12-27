@@ -1,5 +1,16 @@
 # Audit and review reports
 
+[BabelStone stroke candidates](babelstone-stroke-candidates/README.md) audits
+64 exact Characters/Components targets across 247 direct-G compound occurrences.
+It retains the 𠂆/厂 distinction, independent geometry inspections, parent
+exceptions, raw geometry bindings and portable repository-text fingerprints.
+The [report](babelstone-stroke-candidates/audit.md), JSON candidates and original
+compound-geometry viewer are offline audit outputs. The separate
+[runtime handoff](../public/data/INFERRED_STROKE_ORDERS.md) supplies 53 inferred
+orders, notes and parent evidence to the frontend agent; no recorded geometry,
+catalogue, mappings, scoring or UI changes. Generate/check with
+`python scripts/audit-babelstone-stroke-candidates.py --write` / `--check`.
+
 [Frontend handover for the character expansion](wiktionary-character-expansion-frontend-handoff.md)
 documents the shipped 2,311 additions, shared loading/lookup APIs, source and
 reading boundaries, etymology/usage behavior, exact font fallback, unavailable
