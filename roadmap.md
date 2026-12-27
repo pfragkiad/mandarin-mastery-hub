@@ -1,4 +1,6 @@
 # Current request
+- [x] Keep tiles visible when collapsed layout names are hidden; preserve glyph collapse.
+- [x] Reuse the overlaid slot icon for nested BabelStone groups; verified 我 and 我们 in both source trees at 1280px/390px.
 - [x] Make Grid rail icon buttons equal 32×32 squares, including unavailable sections.
 - [x] Match Minimal card top bookmark clearance and bottom Trace/Recall/Open clearance; measured equal 14px at wide/narrow widths.
 - [x] Space named Hanzi references from parenthesized pinyin/audio in shared meanings; verified the pictured 是的 popup wide and narrow.

@@ -1001,14 +1001,20 @@ html:root .decomposition-trees > p.enrichment-expression > small { font-size: va
 .decomposition-tree ul[hidden] { display: none; }
 /* Hide only the layout-name row: retain every nested list's original indentation
    so internal glyphs never move left of their parent when names are hidden.
-   Keep source paths and each branch's existing collapse state intact. */
+   Keep source paths and each branch's existing collapse state intact. A hidden
+   operator cannot expose its Expand control, so show its parts while names are
+   off; restoring names restores its remembered collapse. Glyph rows still collapse. */
 .hide-structure-names .decomposition-tree li.decomposition-operator > .decomposition-node { display: none; }
+/* A nested layout still occupies a slot in its parent (e.g. the first overlaid
+   part of 我). Reuse that slot icon to introduce its children, without its name. */
+.hide-structure-names .decomposition-tree li.decomposition-operator > .decomposition-node:has(> .decomposition-position.has-icon) { display: flex; min-height: 22px; }
+.hide-structure-names .decomposition-tree li.decomposition-operator > .decomposition-node > :is(.decomposition-expand, .decomposition-layout) { display: none; }
 /* A hidden layout row keeps its place on its parent's rail: the rail runs on past it to later
    siblings, and a rounded elbow joins it to the rail of its own parts, which starts at that
    elbow instead of floating above it. */
-.hide-structure-names .decomposition-tree li.decomposition-operator > ul > li.decomposition-operator::after { content: ''; position: absolute; left: -22px; top: calc(-1 * var(--record-tile-gap)); width: 25px; height: var(--record-tile-gap); border-left: 1px solid var(--border); border-bottom: 1px solid var(--border); border-bottom-left-radius: min(12px, var(--record-tile-gap)); pointer-events: none; }
-.hide-structure-names .decomposition-tree li.decomposition-operator > ul > li.decomposition-operator > ul > li:first-child::before { top: 0; }
-.hide-structure-names .decomposition-tree li.decomposition-operator > ul > li.decomposition-operator > ul > li:first-child > .decomposition-node::before { top: 0; height: 50%; }
+.hide-structure-names .decomposition-tree li.decomposition-operator > ul > li.decomposition-operator:not(:has(> .decomposition-node > .decomposition-position.has-icon))::after { content: ''; position: absolute; left: -22px; top: calc(-1 * var(--record-tile-gap)); width: 25px; height: var(--record-tile-gap); border-left: 1px solid var(--border); border-bottom: 1px solid var(--border); border-bottom-left-radius: min(12px, var(--record-tile-gap)); pointer-events: none; }
+.hide-structure-names .decomposition-tree li.decomposition-operator > ul > li.decomposition-operator:not(:has(> .decomposition-node > .decomposition-position.has-icon)) > ul > li:first-child::before { top: 0; }
+.hide-structure-names .decomposition-tree li.decomposition-operator > ul > li.decomposition-operator:not(:has(> .decomposition-node > .decomposition-position.has-icon)) > ul > li:first-child > .decomposition-node::before { top: 0; height: 50%; }
 /* With structure names shown, the owning tile's 24px chevron anchors the root
    rail horizontally: the rail sits on the chevron's centre line but starts just
    below the chevron button (owner: aligned with it, never joined to the arrow).
@@ -1063,7 +1069,7 @@ html:root .decomposition-trees > p.enrichment-expression > small { font-size: va
   .decomposition-tree ul:not(.decomposition-tree) { padding-left: 10px; margin-left: 0; }
   .decomposition-tree ul:not(.decomposition-tree) > li:not(:last-child)::before,
   .decomposition-tree ul:not(.decomposition-tree) > li > .decomposition-node::before { left: -10px; }
-  .hide-structure-names .decomposition-tree li.decomposition-operator > ul > li.decomposition-operator::after { left: -10px; width: 11px; }
+  .hide-structure-names .decomposition-tree li.decomposition-operator > ul > li.decomposition-operator:not(:has(> .decomposition-node > .decomposition-position.has-icon))::after { left: -10px; width: 11px; }
   .decomposition-tree ul > li > .decomposition-node::before { width: 8px; }
   .decomposition-node { flex-wrap: wrap; gap: 6px; }
   /* The row gap is 6px here, so the nested chevron centre sits 4px further left. */
