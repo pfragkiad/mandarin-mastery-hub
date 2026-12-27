@@ -7144,12 +7144,12 @@ html:root .daily-hero-copy > p {
 .card-face-info { float: right; margin-left: 10px; }
 .card-face-selector { display: flex; width: calc(100% - 34px); min-width: 0; margin-bottom: var(--detail-section-gap, 16px); }
 .card-face .decomposition-section, .card-face .etymology-section { margin-top: 0; }
-/* Detail tabs keep their natural label widths inside the shared chevron viewport. */
+/* Main record tabs wrap as two whole pairs; other tab strips retain chevron scrolling. */
 .card-view-tabs [role='tab'] { min-width: 0; padding-inline: 6px; gap: 6px; }
 .card-view-tabs [role='tab'] > svg { width: 16px; height: 16px; flex-shrink: 0; }
-/* Fill roomy rows evenly while preserving natural label widths in narrower cards. */
-.card-view-tabs { container-type: inline-size; }
-.card-view-tabs [role='tablist'] { display: flex; width: max-content; min-width: 100%; }
+/* Natural pair widths choose the same arrangement when narrowing or widening. */
+.card-view-tabs [role='tablist'] { display: flex; flex-wrap: wrap; width: 100%; }
+.card-view-pair { display: flex; flex: 1 1 max-content; min-width: 0; }
 .card-view-tabs [role='tab'] { flex: 1 0 auto; white-space: nowrap; }
 .card-view-tabs .card-view-draw { position: relative; display: flex; flex: 1 0 auto; }
 .card-view-draw [role='tab'] { width: 100%; }
