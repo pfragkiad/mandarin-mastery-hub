@@ -291,7 +291,8 @@ function NeutralPitchMark({ first }: { first: 1 | 2 | 3 | 4 }) {
   return <span className="tone-pair-change tone-neutral-pitch" title={`Neutral syllable sits ${NEUTRAL_PITCH[first]}`}> → <ToneDigit tone={first} compact/> + <Icon size={13} strokeWidth={2.4} aria-hidden="true"/></span>;
 }
 
-/** 4 × 5 grid of dictionary tone pairs; each cell shows its first word (hidden in Listen first). */
+/** 4 × 5 grid of dictionary tone pairs; each cell shows its first word (hidden in Listen first).
+ * Header halves wrap as whole blocks, above the hanzi and its pronunciation row. */
 export function PairMatrix({ data, pair, hidden, onPick }: { data: TonePairData; pair: string; hidden: boolean; onPick: (pair: string) => void }) {
   return <section className="tone-matrix-section" aria-label="Tone pairs">
     <h2 className="pinyin-group-title">Choose a tone pair <span>20 pairs · {data.examples.filter(e => e.inPairMatrix).length} words</span></h2>
@@ -320,7 +321,7 @@ export function PairMatrix({ data, pair, hidden, onPick }: { data: TonePairData;
               detailTrail.clear();
               onPick(key);
             }}/>
-            <span className="tone-matrix-code"><ToneDigit tone={first} compact/> + <ToneDigit tone={second} compact/>{changedWord && <span className="tone-pair-change"> → <ToneDigit tone={changedWord.expectedSpokenTones[0] ?? first} compact/> + <ToneDigit tone={changedWord.expectedSpokenTones[1] ?? second} compact/></span>}{neutral && !changedWord && <NeutralPitchMark first={first}/>}</span>
+            <span className="tone-matrix-code"><span><ToneDigit tone={first} compact/> + <ToneDigit tone={second} compact/></span>{changedWord && <span className="tone-pair-change"> → <ToneDigit tone={changedWord.expectedSpokenTones[0] ?? first} compact/> + <ToneDigit tone={changedWord.expectedSpokenTones[1] ?? second} compact/></span>}{neutral && !changedWord && <NeutralPitchMark first={first}/>}</span>
             {sample && <span className="tone-matrix-example">
               <span className="tone-matrix-word" lang="zh-CN">{hidden ? '••' : sample.headword}</span>
               {!hidden && <span className="tone-matrix-reading">
