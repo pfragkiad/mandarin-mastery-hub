@@ -152,7 +152,7 @@ const StructureNamesContext = createContext(true);
 const HiddenContentContext = createContext(false);
 /** Shared occurrence identities allow Hide again to reset both source trees without
  * remounting rows or losing their independent expansion/collapse choices. */
-export const DecompositionRevealContext = createContext<{ revealed: ReadonlySet<string>; toggle: (id: string) => void; forget: (id: string) => void } | null>(null);
+export const DecompositionRevealContext = createContext<{ revealed: ReadonlySet<string>; toggle: (id: string) => void; forget: (id: string) => void; autoPlay: boolean } | null>(null);
 export function DecompositionTree({ node, owner, scope, identified, standIns, resolve, structureNames = true, hideContent = false }: { hideContent?: boolean; structureNames?: boolean; resolve?: DecompositionResolver | undefined; node: ExtendedNode; owner?: string | undefined; scope?: DecompositionScope | undefined; identified?: IdentifiedForms | undefined; standIns?: StandIns | undefined }) {
   const [rootClosed, setRootClosed] = useState(false);
   const rows = <DecompositionNodeRow node={node} owner={owner} scope={scope} identified={identified} standIns={standIns} path={ROOT_PATH} ancestors={owner ? [owner] : []}/>;
@@ -210,6 +210,9 @@ function DecompositionNodeRow({ node, owner, scope, identified, standIns, path, 
   function toggleContent() {
     if (revealGroup) revealGroup.toggle(occurrenceId);
     else setRevealed(value => !value);
+    // User-initiated reveal only: reuse the speaker's exact speech/reading and
+    // availability, never infer audio for graphical parts or play on a reset.
+    if (!revealed && revealGroup?.autoPlay && spoken && available) void playCharacter(spoken, preferences.slow, reading);
   }
   const [candidate, setCandidate] = useState<DecompositionNode | null>(null);
   const [closed, setClosed] = useState(false);

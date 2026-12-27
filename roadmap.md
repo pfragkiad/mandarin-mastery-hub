@@ -1,4 +1,6 @@
 # Current request
+- [x] Prevent decomposition toggle/thumb movement when Hide again appears; measured zero movement at 1520px/1280px/390px, using shared control heights and removing the extra wrapper.
+- [x] Add shared Audio on reveal toggle, default off; exact-reading and unavailable-part tests pass, playback triggers verified in both source trees at 1520px/1280px/390px.
 - [x] Add the shared revealed-count / Hide again control beside decomposition hiding; reset both sources without changing collapse/depth. Verified on 我 at 1280px/390px and in the focused regression test.
 - [x] Add spacing below the common Base/Full depth settings row; measured 12px to the source heading at 1280px/390px.
 - [x] Keep the shared collapse chevron beside nested layout icons with names hidden; verified 我/我们 in both source trees at wide/narrow widths.

@@ -57,6 +57,7 @@ export function RecordedDecomposition({ character, tree, status, record }: { cha
   // One presentation choice controls all sources; Minimal also hides structure names.
   const [minimal, setMinimal] = useState(true);
   const [hanziOnly, setHanziOnly] = useState(false);
+  const [audioOnReveal, setAudioOnReveal] = useState(false);
   // Exact row instances, not glyph text: repeated parts and the two sources stay independent.
   const [revealed, setRevealed] = useState<ReadonlySet<string>>(() => new Set());
   const toggleReveal = useCallback((id: string) => setRevealed(previous => {
@@ -132,11 +133,12 @@ export function RecordedDecomposition({ character, tree, status, record }: { cha
         <Button type="button" variant="ghost" size="sm" className={expanded ? 'active' : ''} aria-pressed={expanded} disabled={loading !== null} onClick={() => { if (!expanded) void changeDepth(); }}>Full depth</Button>
       </span>
       <label className="decomposition-structure-switch" title="Hide structure names and extra reading, meaning, Radical and Traditional pills; keep text, audio and corner badges"><Switch checked={minimal} onCheckedChange={setMinimal} aria-label="Minimal"/><span>Minimal</span></label>
-      <span className="inline-flex flex-wrap items-center gap-2"><label className="decomposition-structure-switch" title="Blur translations, pinyin and audio in place; click a tile’s content to reveal or hide only that tile"><Switch checked={hanziOnly} onCheckedChange={setHanziOnly} aria-label="Hide translation and pinyin"/><span>Hide translation and pinyin</span></label>
-      {hanziOnly && revealed.size > 0 && <Button type="button" variant="outline" size="sm" onClick={() => setRevealed(new Set())}>{revealed.size} revealed · Hide again</Button>}</span>
+      <label className="decomposition-structure-switch" title="Play the tile’s available pronunciation when its hidden content is revealed"><Switch checked={audioOnReveal} onCheckedChange={setAudioOnReveal} aria-label="Audio on reveal"/><span>Audio on reveal</span></label>
+      <label className="decomposition-structure-switch" title="Blur translations, pinyin and audio in place; click a tile’s content to reveal or hide only that tile"><Switch checked={hanziOnly} onCheckedChange={setHanziOnly} aria-label="Hide translation and pinyin"/><span>Hide translation and pinyin</span></label>
+      {hanziOnly && revealed.size > 0 && <Button type="button" variant="outline" size="sm" onClick={() => setRevealed(new Set())}>{revealed.size} revealed · Hide again</Button>}
     </span>;
   }
-  return <DecompositionRevealContext.Provider value={{ revealed, toggle: toggleReveal, forget: forgetReveal }}><div ref={treesRef} className="decomposition-trees">
+  return <DecompositionRevealContext.Provider value={{ revealed, toggle: toggleReveal, forget: forgetReveal, autoPlay: audioOnReveal }}><div ref={treesRef} className="decomposition-trees">
     {depthControls()}
 
     {/* Keep the old tree mounted while resolving; feedback overlays it only after a

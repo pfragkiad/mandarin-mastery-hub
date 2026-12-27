@@ -36,6 +36,41 @@ vi.mock('./use-pronunciation-availability', () => ({
 }));
 
 describe('Decomposition component audio', () => {
+  it('defaults reveal audio off and plays the exact tile reading only on enabled reveals in either source', () => {
+    vi.mocked(playCharacter).mockClear();
+    const tree = { glyph: '⿰', position: '', children: [{ glyph: '木', position: 'left' }, { glyph: '水', position: 'right' }] };
+    const record = { comparison: { alternatives: [{ directG: true, expression: '⿱木木', qualifiers: 'G', virtualG: false }] } } as CharacterEnrichment;
+    render(<RecordedDecomposition tree={tree} source="test" record={record}/>);
+    const audio = screen.getByRole('switch', { name: 'Audio on reveal' });
+    expect(audio).toHaveAttribute('aria-checked', 'false');
+    fireEvent.click(screen.getByRole('switch', { name: 'Hide translation and pinyin' }));
+    const parts = screen.getAllByRole('button', { name: 'Reveal 木 translation and pinyin' });
+    fireEvent.click(parts[0]!);
+    expect(playCharacter).not.toHaveBeenCalled();
+    fireEvent.click(audio);
+    expect(playCharacter).not.toHaveBeenCalled();
+    fireEvent.click(parts[0]!); // Hide is silent.
+    expect(playCharacter).not.toHaveBeenCalled();
+    fireEvent.click(parts[0]!);
+    expect(playCharacter).toHaveBeenCalledExactlyOnceWith('木', false, 'mù');
+    fireEvent.keyDown(parts[2]!, { key: 'Enter' });
+    expect(playCharacter).toHaveBeenCalledTimes(2);
+    expect(playCharacter).toHaveBeenLastCalledWith('木', false, 'mù');
+    fireEvent.click(screen.getByRole('button', { name: '2 revealed · Hide again' }));
+    expect(playCharacter).toHaveBeenCalledTimes(2);
+    fireEvent.click(audio);
+    fireEvent.click(parts[2]!);
+    expect(playCharacter).toHaveBeenCalledTimes(2);
+  });
+  it('keeps unavailable source parts silent when Audio on reveal is enabled', () => {
+    vi.mocked(playCharacter).mockClear();
+    render(<RecordedDecomposition tree={{ glyph: '⿰', position: '', children: [{ glyph: '?', position: 'left' }, { glyph: '木', position: 'right' }] }} source="test" record={null}/>);
+    fireEvent.click(screen.getByRole('switch', { name: 'Hide translation and pinyin' }));
+    fireEvent.click(screen.getByRole('switch', { name: 'Audio on reveal' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Reveal ? translation and pinyin' }));
+    expect(playCharacter).not.toHaveBeenCalled();
+    expect(screen.getByRole('button', { name: 'Hide ? translation and pinyin' })).not.toHaveAttribute('data-content-hidden');
+  });
   it('counts independent reveals across both sources and hides them again without resetting collapse', () => {
     const tree = { glyph: '⿰', position: '', children: [{ glyph: '木', position: 'left' }, { glyph: '水', position: 'right' }] };
     const record = { comparison: { alternatives: [{ directG: true, expression: '⿱木木', qualifiers: 'G', virtualG: false }] } } as CharacterEnrichment;
