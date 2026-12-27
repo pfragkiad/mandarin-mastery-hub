@@ -6448,6 +6448,16 @@ button.lesson-sheet-row { padding: 0; border: 0; border-top: 1px solid var(--bor
 /* Matrix: an axis column, then five second-tone columns; cells are equal boxes. */
 .tone-matrix { display: grid; grid-template-columns: 40px repeat(5, minmax(0, 1fr)); gap: 6px; }
 html:root .tone-matrix { max-width: 1120px; }
+.tone-following-filter.tone-matrix-filter { display: none; }
+/* Switch before the widest pinyin + shared audio circle wraps, independent of shell width.
+   Keep the same cells and shared controls; no resize state or competing card renderer. */
+@container tone-sounds (max-width: 760px) {
+  .tone-following-filter.tone-matrix-filter { display: flex; }
+  .tone-matrix-filter > .tone-following-filter { margin-bottom: 0; }
+  .tone-matrix { grid-template-columns: minmax(0, 1fr); }
+  .tone-matrix .tone-matrix-axis, .tone-matrix-corner, .tone-matrix-guide,
+  .tone-matrix-cell[data-filter-match='false'] { display: none; }
+}
 .tone-matrix-axis { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; font-size: 11px; color: var(--tone-ink, var(--muted-foreground)); font-weight: 600; }
 .tone-matrix-axis .tone-contour { width: 26px; height: 16px; }
 .tone-matrix-axis.is-row { font-size: 15px; }
@@ -6477,8 +6487,6 @@ html:root .tone-matrix { max-width: 1120px; }
 .tone-matrix-reading { display: inline-flex; align-items: center; gap: 3px var(--pronunciation-group-gap, 8px); min-width: 0; }
 .tone-matrix-reading .pinyin { line-height: 1.2; }
 .tone-matrix-audio { pointer-events: auto; display: inline-flex; align-items: center; }
-.tone-matrix-audio button { width: 24px; height: 24px; }
-.tone-matrix-audio button svg { width: 13px; height: 13px; }
 
 /* Tone change focus areas: related cases sit under a small shared section heading. */
 .tone-rule-list { display: grid; margin-bottom: 12px; }
@@ -6606,8 +6614,6 @@ html:root .tone-matrix-cell { min-height: 82px; padding: 10px 12px; }
 html:root :is(.tone-sounds-helper, .tone-sounds-status, .tone-sounds-draft) { font-size: 14px; }
 html:root .tone-rule-copy { font-size: 16px; }
 html:root .tone-sounds-reveal.tone-sounds-reveal { height: 34px; font-size: 14px; }
-/* Narrow matrix: smaller words and codes so five columns still fit. */
-@container tone-sounds (max-width: 460px) { .tone-matrix { grid-template-columns: 30px repeat(5, minmax(0, 1fr)); gap: 4px; } .tone-matrix-axis { font-size: 9px; } .tone-matrix-axis .tone-contour { width: 18px; height: 12px; } }
 
 /* Global geometry includes library grids, detail windows, panels, tiles and
    controls in both themes and display sizes. Circles, pills, joined edges and
@@ -6916,11 +6922,6 @@ html:root .tone-matrix-reading .pinyin {
   white-space: normal;
   overflow-wrap: anywhere;
   text-align: center;
-}
-@container tone-sounds (max-width: 460px) {
-  /* Comfortable cells keep the same narrow inset as Compact: spend the available
-     width on the shared reading size, not the desktop control padding. */
-  html:root .tone-matrix-cell { padding: 6px 2px; }
 }
 
 /* Expanded narrow Start rows use shared detail text roles. Full random cards inherit

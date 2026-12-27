@@ -81,8 +81,20 @@ export const isPair = (value: unknown): value is string => typeof value === 'str
 export const isRule = (value: unknown): value is ToneRule => value === 'third' || value === 'yi' || value === 'yi-2' || value === 'yi-4' || value === 'bu' || value === 'neutral' || value === 'neutral-1' || value === 'neutral-2' || value === 'neutral-3' || value === 'neutral-4';
 
 export type ToneSoundsSearch = { exampleWordFreq?: 'subtlex' | 'chipola' | undefined; example?: string | undefined; listen?: true | undefined };
-export type TonePairsSearch = ToneSoundsSearch & { pair?: string | undefined };
+export type TonePairsSearch = ToneSoundsSearch & { pair?: string | undefined; matrixAxis?: string | undefined; matrixTone?: string | undefined };
 export type ToneChangesSearch = ToneSoundsSearch & { rule?: ToneRule | undefined; closed?: true | undefined; following?: string | undefined };
+
+/** Narrow browsing is presentation only: filter dictionary pairs, never their spoken tones.
+ * Both choices stay in history; the complete matrix ignores them when it has room. */
+export function matrixFilter(search: Pick<TonePairsSearch, 'matrixAxis' | 'matrixTone'>) {
+  const axis: 'first' | 'second' = search.matrixAxis === 'second' ? 'second' : 'first';
+  const tones = axis === 'second' ? SECOND_TONES : FIRST_TONES;
+  const tone = tones.find(t => String(t) === search.matrixTone) ?? 1;
+  return { axis, tone, tones };
+}
+export function matrixPairMatches(pair: string, axis: 'first' | 'second', tone: PairTone) {
+  return isPair(pair) && pair.split('-')[axis === 'first' ? 0 : 1] === String(tone);
+}
 
 /** Shared part of both validators: unknown values are dropped, never guessed. */
 function common(search: Record<string, unknown>): ToneSoundsSearch {
@@ -98,6 +110,8 @@ function common(search: Record<string, unknown>): ToneSoundsSearch {
 export function validateTonePairsSearch(search: Record<string, unknown>): TonePairsSearch {
   const out: TonePairsSearch = common(search);
   if (isPair(search['pair'])) out.pair = search['pair'];
+  if (typeof search['matrixAxis'] === 'string') out.matrixAxis = search['matrixAxis'];
+  if (typeof search['matrixTone'] === 'string' || typeof search['matrixTone'] === 'number') out.matrixTone = String(search['matrixTone']);
   return out;
 }
 export function validateToneChangesSearch(search: Record<string, unknown>): ToneChangesSearch {

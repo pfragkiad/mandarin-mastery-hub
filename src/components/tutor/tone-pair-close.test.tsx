@@ -51,7 +51,7 @@ describe('Tone-pair shared Close destinations', () => {
     visit(230, '/pinyin/tone-pairs');
     detailTrail.replace({ label: '可以', href: window.location.href });
     const onPick = vi.fn();
-    render(<PairMatrix data={data as unknown as TonePairData} pair="1-1" hidden onPick={onPick}/>);
+    render(<PairMatrix data={data as unknown as TonePairData} pair="1-1" hidden search={{}} onFilter={vi.fn()} onPick={onPick}/>);
     fireEvent.click(screen.getByRole('button', { name: /^3 \+ 3;/ }));
     expect(onPick).toHaveBeenCalledWith('3-3');
     expect(detailTrail.get()).toEqual([]);

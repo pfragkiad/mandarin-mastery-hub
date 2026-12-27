@@ -199,3 +199,7 @@
 ## Restore Minimal Decomposition
 - [x] Restore the existing Decomposition action in Minimal Grid and List; keep Etymology hidden.
 - [x] Verify Bookmark remains on the right at roomy and narrow widths (1867/390/1867); narrow List menu retains Decomposition.
+
+## Narrow tone-pair browsing
+- [x] Reuse the shared dropdown and tone pills for First-tone / Second-tone filtering, with URL history.
+- [x] Stack cards before audio wraps; verified both modes, Neutral, reload/Back, wide/narrow resizing and shared tone-control appearance.

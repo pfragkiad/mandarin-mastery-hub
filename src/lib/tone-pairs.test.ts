@@ -5,11 +5,29 @@ import { describe, expect, it } from 'vitest';
 import data from '@/data/pinyin/tone-pairs.json';
 import { vocabularyData } from './data-contract';
 import inventory from '@/data/pinyin/inventory.json';
-import { FIRST_TONES, SECOND_TONES, followingToneFilter, followingTonePool, matrixPairOrder, nextExample, pairLabel, pairPool, rulePool, resolveToneRule, selectedExample, toneLabel, tonesChanged, validateToneChangesSearch, validateTonePairsSearch, type TonePairData } from './tone-pairs';
+import { FIRST_TONES, SECOND_TONES, followingToneFilter, followingTonePool, matrixPairOrder, matrixFilter, matrixPairMatches, nextExample, pairLabel, pairPool, rulePool, resolveToneRule, selectedExample, toneLabel, tonesChanged, validateToneChangesSearch, validateTonePairsSearch, type TonePairData } from './tone-pairs';
 
 const tp = data as unknown as TonePairData;
 
 describe('tone pair matrix', () => {
+  it('first-tone browsing retains all five endings, including neutral', () => {
+    const filter = matrixFilter({ matrixAxis: 'first', matrixTone: '3' });
+    expect(filter.tones).toEqual([1, 2, 3, 4]);
+    expect(matrixPairOrder(() => true).filter(pair => matrixPairMatches(pair, filter.axis, filter.tone)))
+      .toEqual(['3-1', '3-2', '3-3', '3-4', '3-5']);
+  });
+  it('second-tone browsing compares four starting tones, including neutral endings', () => {
+    const filter = matrixFilter(validateTonePairsSearch({ matrixAxis: 'second', matrixTone: 5 }));
+    expect(filter.tones).toEqual([1, 2, 3, 4, 5]);
+    expect(matrixPairOrder(() => true).filter(pair => matrixPairMatches(pair, filter.axis, filter.tone)))
+      .toEqual(['1-5', '2-5', '3-5', '4-5']);
+  });
+  it('restores URL choices and defaults invalid or first-tone-neutral choices safely', () => {
+    expect(validateTonePairsSearch({ pair: '3-3', matrixAxis: 'second', matrixTone: '4', listen: 1 }))
+      .toEqual({ pair: '3-3', matrixAxis: 'second', matrixTone: '4', listen: true });
+    expect(matrixFilter({ matrixAxis: 'first', matrixTone: '5' }).tone).toBe(1);
+    expect(matrixFilter({ matrixAxis: 'wrong', matrixTone: 'wrong' })).toEqual({ axis: 'first', tone: 1, tones: [1, 2, 3, 4] });
+  });
   it('filters by the following original tone, retaining exact links and all-tone comparison', () => {
     const pool = rulePool(tp, 'bu');
     expect(followingToneFilter(pool, 'bu')).toBe(4);

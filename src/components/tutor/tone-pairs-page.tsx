@@ -37,7 +37,7 @@ import { usePublishSections } from '@/lib/section-switch';
 import { hasRecording, loadPinyinData, recordingFor, soundId, toneMark, type PinyinData, type Tone } from '@/lib/pinyin-guide';
 import {
   DEFAULT_PAIR, DEFAULT_RULE, FIRST_TONES, RULE_ORDER, SECOND_TONES, TONE_RULES,
-  NEUTRAL_PITCH, NEUTRAL_PITCH_LEVEL, neutralPitchFirst, loadTonePairs, matrixPairOrder, neutralPitchNote, primarySpeakerOnly, pairLabel, pairPool, rulePool, resolveToneRule, selectedExample, toneLabel, tonesChanged, followingToneFilter, followingTonePool,
+  NEUTRAL_PITCH, NEUTRAL_PITCH_LEVEL, neutralPitchFirst, loadTonePairs, matrixPairOrder, matrixFilter, matrixPairMatches, neutralPitchNote, primarySpeakerOnly, pairLabel, pairPool, rulePool, resolveToneRule, selectedExample, toneLabel, tonesChanged, followingToneFilter, followingTonePool,
   type TonePairData, type TonePairExample, type ToneRule, type ToneChangesSearch, type TonePairsSearch,
 } from '@/lib/tone-pairs';
 import { SourceInfo } from './source-info';
@@ -63,10 +63,11 @@ import { SoundPlaybackRow } from './sound-playback-row';
 import { toSentenceWord } from './use-sentence-words';
 import { RailBookmark, CardDetailsAction } from './record-card-footer';
 import { useAdminAccess } from '@/lib/admin-access';
+import { FilterSelect } from './filter-select';
 
 export type ToneSoundsMode = 'pairs' | 'changes';
 type Search = TonePairsSearch & ToneChangesSearch;
-export type ToneSoundsPatch = { pair?: string | undefined; rule?: ToneRule | undefined; example?: string | undefined; listen?: true | undefined; closed?: true | undefined; following?: string | undefined };
+export type ToneSoundsPatch = { pair?: string | undefined; rule?: ToneRule | undefined; example?: string | undefined; listen?: true | undefined; closed?: true | undefined; following?: string | undefined; matrixAxis?: string | undefined; matrixTone?: string | undefined };
 /** The Sound chart recordings behind the card's syllable chips (lazy), and their player. */
 type SyllableChips = { data: PinyinData | null; player: PinyinPlayer; error: string; onPlay: (base: string, tone: Tone) => void };
 
@@ -244,7 +245,7 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
       : <div className="tone-sounds-layout">
         <div className="tone-sounds-main" ref={gridRef}>
           {mode === 'pairs'
-            ? <PairMatrix data={data} pair={pair} hidden={hidden} onPick={p => onChange({ pair: p, example: undefined })}/>
+            ? <PairMatrix data={data} pair={pair} hidden={hidden} search={search} onFilter={onChange} onPick={p => onChange({ pair: p, example: undefined })}/>
             : <RuleList data={data} rule={rule} onPick={r => onChange({ rule: r, example: r === rule ? search.example : undefined, closed: undefined, ...(r !== rule && search.following !== undefined ? { following: undefined } : {}) })}/>}
         </div>
         {/* Mount only while open so the shared window records the actual opening
@@ -292,11 +293,25 @@ function NeutralPitchMark({ first }: { first: 1 | 2 | 3 | 4 }) {
 }
 
 /** 4 × 5 grid of dictionary tone pairs; each cell shows its first word (hidden in Listen first).
- * Header halves wrap as whole blocks, above the hanzi and its pronunciation row. */
-export function PairMatrix({ data, pair, hidden, onPick }: { data: TonePairData; pair: string; hidden: boolean; onPick: (pair: string) => void }) {
+ * One set of cells serves both layouts: container CSS stacks only matching dictionary
+ * pairs when narrow. Shared controls retain their URL-backed choices when widened. */
+export function PairMatrix({ data, pair, hidden, search, onFilter, onPick }: { data: TonePairData; pair: string; hidden: boolean; search: TonePairsSearch; onFilter: (patch: ToneSoundsPatch) => void; onPick: (pair: string) => void }) {
+  const filter = matrixFilter(search);
   return <section className="tone-matrix-section" aria-label="Tone pairs">
     <h2 className="pinyin-group-title">Choose a tone pair <span>20 pairs · {data.examples.filter(e => e.inPairMatrix).length} words</span></h2>
-    <p className="tone-sounds-helper">First tone down the side, second tone across the top.</p>
+    <p className="tone-sounds-helper tone-matrix-guide">First tone down the side, second tone across the top.</p>
+    <div className="tone-following-filter tone-matrix-filter" role="group" aria-label="Tone pair filter">
+      <FilterSelect label="Filter by" ariaLabel="Filter tone position" value={filter.axis}
+        items={[{ value: 'first', label: 'First tone' }, { value: 'second', label: 'Second tone' }]}
+        onValueChange={axis => onFilter({ matrixAxis: axis, matrixTone: String(filter.tone === 5 ? 1 : filter.tone) })}/>
+      <div className="tone-following-filter" role="group" aria-label={filter.axis === 'first' ? 'First tone' : 'Second tone'}>
+        {filter.tones.map(tone => <Button key={tone} variant="ghost" size="sm"
+          className={`stroke-pill sound-secondary-toggle tone-${tone}${filter.tone === tone ? ' is-on' : ''}`}
+          aria-pressed={filter.tone === tone} onClick={() => onFilter({ matrixTone: String(tone) })}>
+          {tone === 5 ? 'Neutral' : `Tone ${tone}`}
+        </Button>)}
+      </div>
+    </div>
     <div className="tone-matrix" role="group" aria-label="Tone pairs by dictionary tones">
       <span className="tone-matrix-corner" aria-hidden="true"/>
       {SECOND_TONES.map(t => <span key={t} className={`tone-matrix-axis tone-${t}`}><ToneContour tone={t}/>{t === 5 ? 'Neutral' : `Tone ${t}`}</span>)}
@@ -314,7 +329,7 @@ export function PairMatrix({ data, pair, hidden, onPick }: { data: TonePairData;
           // a fainter glow than 3 + 3, and the header pictures the recorded description.
           const neutral = second === 5;
           const pitch = neutral ? `Neutral syllable sits ${NEUTRAL_PITCH[first]}` : undefined;
-          return <div key={key} className={`tone-matrix-cell${pair === key ? ' is-selected' : ''}${changes ? ' is-tone-change' : neutral ? ' is-neutral-pitch' : ''}`} title={changes ? 'Changes tone in speech' : pitch}>
+          return <div key={key} data-filter-match={matrixPairMatches(key, filter.axis, filter.tone)} className={`tone-matrix-cell${pair === key ? ' is-selected' : ''}${changes ? ' is-tone-change' : neutral ? ' is-neutral-pitch' : ''}`} title={changes ? 'Changes tone in speech' : pitch}>
             <button type="button" data-sound-group={key} className="tone-matrix-cell-trigger" aria-pressed={pair === key} aria-label={`${pairLabel(key)}; ${words.length} words${changes ? '; changes tone in speech' : pitch ? `; ${pitch.toLowerCase()}` : ''}`} onClick={() => {
               // A matrix click is a new grid-originated browsing session. An old word-detail
               // return step must not hide the pair arrows or send Close back to Vocabulary.
