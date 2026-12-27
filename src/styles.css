@@ -1002,13 +1002,13 @@ html:root .decomposition-trees > p.enrichment-expression > small { font-size: va
 /* Hide only the layout-name row: retain every nested list's original indentation
    so internal glyphs never move left of their parent when names are hidden.
    Keep source paths and each branch's existing collapse state intact. A hidden
-   operator cannot expose its Expand control, so show its parts while names are
-   off; restoring names restores its remembered collapse. Glyph rows still collapse. */
+   operator without a slot cannot expose its Expand control, so show its parts
+   while names are off. Visible slot rows keep the ordinary collapse chevron. */
 .hide-structure-names .decomposition-tree li.decomposition-operator > .decomposition-node { display: none; }
 /* A nested layout still occupies a slot in its parent (e.g. the first overlaid
    part of 我). Reuse that slot icon to introduce its children, without its name. */
 .hide-structure-names .decomposition-tree li.decomposition-operator > .decomposition-node:has(> .decomposition-position.has-icon) { display: flex; min-height: 22px; }
-.hide-structure-names .decomposition-tree li.decomposition-operator > .decomposition-node > :is(.decomposition-expand, .decomposition-layout) { display: none; }
+.hide-structure-names .decomposition-tree li.decomposition-operator > .decomposition-node > .decomposition-layout { display: none; }
 /* A hidden layout row keeps its place on its parent's rail: the rail runs on past it to later
    siblings, and a rounded elbow joins it to the rail of its own parts, which starts at that
    elbow instead of floating above it. */

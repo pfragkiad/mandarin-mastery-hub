@@ -1,4 +1,5 @@
 # Current request
+- [x] Keep the shared collapse chevron beside nested layout icons with names hidden; verified 我/我们 in both source trees at wide/narrow widths.
 - [x] Keep tiles visible when collapsed layout names are hidden; preserve glyph collapse.
 - [x] Reuse the overlaid slot icon for nested BabelStone groups; verified 我 and 我们 in both source trees at 1280px/390px.
 - [x] Make Grid rail icon buttons equal 32×32 squares, including unavailable sections.

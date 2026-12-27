@@ -69,6 +69,19 @@ describe('Decomposition component audio', () => {
     expect(screen.getByRole('button', { name: 'Expand 木 decomposition' })).toHaveAttribute('aria-expanded', 'false');
     expect(screen.getByText('一').closest('ul')).toHaveAttribute('hidden');
   });
+  it('keeps a nested layout slot collapsible without names or a glyph tile', () => {
+    const node = { glyph: '⿻', position: '', children: [{ glyph: '⿱', position: 'first', children: [{ glyph: '木', position: 'top' }] }] };
+    const { container, rerender } = render(<DecompositionTree node={node} structureNames={false}/>);
+    const nested = container.querySelector('li.decomposition-operator li.decomposition-operator > ul');
+    fireEvent.click(screen.getByRole('button', { name: 'Collapse ⿱ decomposition' }));
+    expect(nested).toHaveAttribute('hidden');
+    expect(screen.getByRole('button', { name: 'Expand ⿱ decomposition' })).toHaveAttribute('aria-expanded', 'false');
+    rerender(<DecompositionTree node={node} structureNames/>);
+    expect(nested).toHaveAttribute('hidden');
+    rerender(<DecompositionTree node={node} structureNames={false}/>);
+    fireEvent.click(screen.getByRole('button', { name: 'Expand ⿱ decomposition' }));
+    expect(nested).not.toHaveAttribute('hidden');
+  });
   it('links 木 and 卓 to Components but 杲 to its Characters record', () => {
     const { container } = render(<DecompositionTree node={{ glyph: '⿱', position: '', children: [{ glyph: '卓', position: 'top' }, { glyph: '木', position: 'bottom' }, { glyph: '杲', position: 'bottom' }] }}/>);
     expect([...container.querySelectorAll('a.decomposition-glyph')].map(link => link.getAttribute('href'))).toEqual(['Components:卓', 'Components:木', 'Characters:杲']);

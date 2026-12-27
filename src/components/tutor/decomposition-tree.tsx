@@ -208,9 +208,11 @@ function DecompositionNodeRow({ node, owner, scope, identified, standIns, path, 
     return () => { active = false; };
   }, [node, resolve, ancestors.join('|')]);
   const children = node.children ?? (extended && candidate ? [candidate] : undefined);
-  // Layout controls disappear with names: their children must remain reachable.
-  // Preserve the remembered collapse for when names return; glyph collapse is independent.
-  const childrenClosed = closed && (structureNames || !IDS_LAYOUTS[node.glyph]);
+  // Nested layouts retain a parent-slot icon and the ordinary collapse chevron.
+  // Only entirely hidden layout rows expose children automatically: otherwise
+  // their hidden Expand control would make a collapsed branch unreachable.
+  const visibleLayoutSlot = Boolean(node.position && positionIcon(slot, node.position));
+  const childrenClosed = closed && (structureNames || !IDS_LAYOUTS[node.glyph] || visibleLayoutSlot);
   const graft = Boolean(node.extension || extended);
   async function toggleNode() {
     if (children?.length) { setClosed(value => !value); return; }

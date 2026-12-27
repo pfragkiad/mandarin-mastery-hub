@@ -27,6 +27,20 @@ async def main():
       await expect(marker).to_be_visible()
       await expect(marker).to_have_attribute('aria-label','first')
       assert await marker.locator('rect').evaluate_all("rs=>rs.map(r=>r.getAttribute('x'))")==['3','8']
+      group=marker.locator('../../..')
+      toggle=group.locator(':scope > .decomposition-node').get_by_role('button',name='Collapse ⿱ decomposition',exact=True)
+      await expect(toggle).to_be_visible()
+      reference=tree.get_by_role('button',name='Expand 扌 decomposition',exact=True)
+      for control in [toggle,reference]:
+       assert await control.evaluate("e=>[getComputedStyle(e).width,getComputedStyle(e).height]")==['24px','24px']
+      await toggle.click()
+      await expect(group.locator(':scope > ul')).to_be_hidden()
+      await names.check()
+      await expect(group.locator(':scope > ul')).to_be_hidden()
+      await names.uncheck()
+      await expect(group.locator(':scope > ul')).to_be_hidden()
+      await group.locator(':scope > .decomposition-node').get_by_role('button',name='Expand ⿱ decomposition',exact=True).click()
+      await expect(group.locator(':scope > ul')).to_be_visible()
      await tree.screenshot(path=str(OUT/f'{case}-{op}-wide.png'))
      await page.set_viewport_size({'width':390,'height':1800})
      await expect(operator.locator(':scope > ul')).to_be_visible()
