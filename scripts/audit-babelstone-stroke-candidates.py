@@ -1,4 +1,6 @@
-"""Offline, occurrence-bound audit; never writes catalogue or runtime geometry.
+"""Occurrence-bound audit and separate derived practice assets.
+
+Never changes catalogue records, original geometry or source occurrence bindings.
 
 Generate/check reports and the runtime metadata handoff with --write / --check. --inspect emits provisional
 segmentation suggestions for review, never candidates. Node reads the exact
@@ -20,9 +22,11 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'reports/babelstone-stroke-candidates'
 REVIEW = OUT / 'occurrence-review.json'
 RUNTIME = ROOT / 'public/data/inferred-stroke-orders.json'
+OUTLINES = ROOT / 'public/data/inferred-stroke-outlines'
 ARITIES = {**{c: 2 for c in '⿰⿱⿴⿵⿶⿷⿸⿹⿺⿻⿼⿽㇯'}, '⿲': 3, '⿳': 3, '⿾': 1, '⿿': 1}
-LIMITATION = ('Derived from compound occurrences, not a recorded standalone outline or an official stroke-order standard. '
-              'No standalone paths are supplied; no authorization for Trace/Recall scoring, lexical identity, pronunciation or radical reassignment.')
+LIMITATION = ('Derived from recorded compound occurrences, not a recorded standalone stroke-order standard. '
+              'Parent-extracted paths and medians support Trace/Recall with the inference note and retained exceptions. '
+              'No missing paths, lexical identity, pronunciation or radical assignments are invented.')
 
 
 def sha(raw):
@@ -391,9 +395,12 @@ def collect():
     enrichment_manifest = inputs.json('public/data/character-enrichment/manifest.json')
     hanzi_manifest = inputs.json('public/data/hanzi-writer-data/manifest.json')
     rows = defaultdict(list)
+    recorded_counts = {}
     for kind in ('Characters', 'Components'):
         for row in inputs.json(f'public/data/{kind.lower()}.json')[kind.lower()]:
             rows[row[0]].append(kind)
+            count = re.match(r'(\d+) strokes?', row[3])
+            recorded_counts[f'{kind}:{row[0]}'] = int(count[1]) if count else None
     radical = inputs.json('public/data/radical-strokes.json')
     families, form_records = defaultdict(list), {}
     for family in radical['families']:
@@ -401,6 +408,7 @@ def collect():
             identity = {'family': family['id'], 'formKey': form['key'], 'heading': family['kangxiHeading']}
             families[form['character']].append(identity)
             form_records[form['key']] = form['record']
+            recorded_counts[f"Radicals:{family['kangxiHeading']}:variant:{form['key']}"] = form['strokeCount']
     manifests = [inputs.json(f'src/data/{name}.json') for name in
                  ('supplementary-outlines', 'component-stroke-outlines', 'character-stroke-outlines')]
     dictionary = cnchar_dictionary(inputs)
@@ -579,13 +587,14 @@ def collect():
                     for e in evidence if not e['usableGeometry'] or e['boundaryStatus'] != 'exact-boundary' or e['agreesWithCandidate'] is not True]
         contexts = sorted({position_context(parse_ids(e['expression']), e['occurrencePath']) for e in evidence if e['boundaryStatus'] == 'exact-boundary'})
         record = {'targetGlyph': glyph, 'codePoint': f'U+{ord(glyph):04X}', 'recordIdentities': target['recordIdentities'],
+                  'recordedStrokeCounts': {i['recordId']: recorded_counts.get(i['recordId']) for i in target['recordIdentities']},
                   'status': status, 'confidenceNote': 'Unreviewed AI audit of recorded compound geometry; not owner approval. '
                      + ('A representative occurrence supplies the candidate; exceptions and missing names remain explicit.' if anchor else 'No candidate emitted without a clear, reviewed boundary and a cross-parent majority where applicable.'),
                   'candidateStrokeCount': len(anchor['strokeIndices']) if anchor else None,
                   'candidateSequence': anchor['sequence'] if anchor else None,
                   'inferred': anchor is not None,
                   'inferenceNote': inference_note(status, evidence, rejected, len(contexts) <= 1),
-                  'candidateReference': {k: anchor[k] for k in ('parent', 'expression', 'occurrencePath', 'treeChecksum', 'geometryChecksum')} if anchor else None,
+                  'candidateReference': {k: anchor[k] for k in ('parent', 'expression', 'qualifiers', 'occurrencePath', 'strokeIndices', 'strokeCount', 'treeChecksum', 'geometryChecksum')} if anchor else None,
                   'evidence': evidence, 'pairwiseComparisons': pairwise, 'excludedOrConflictingParents': rejected,
                   'secondaryContext': [{**{k: e[k] for k in ('parent', 'expression', 'qualifiers', 'occurrencePath', 'directG')},
                                         'parentCodePoint': f'U+{ord(e["parent"]):04X}',
@@ -619,13 +628,85 @@ def collect():
     return audit, inspection
 
 
-def runtime_data(audit):
-    """Export exact-ID inferred orders for the frontend handoff, never outlines.
+def path_segments(path):
+    """Read recorded absolute curves without inventing, flattening or joining paths."""
+    token = r'[MLCQZ]|[-+]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][-+]?\d+)?'
+    if re.sub(token, '', path).strip(' ,\t\r\n'):
+        raise ValueError('Unsupported recorded path command')
+    tokens = re.findall(token, path)
+    segments, cursor = [], 0
+    while cursor < len(tokens):
+        command = tokens[cursor]
+        cursor += 1
+        if command not in ('M', 'L', 'C', 'Q', 'Z'):
+            raise ValueError('Missing absolute path command')
+        values = []
+        while cursor < len(tokens) and tokens[cursor] not in ('M', 'L', 'C', 'Q', 'Z'):
+            values.append(float(tokens[cursor]))
+            cursor += 1
+        arity = {'M': 2, 'L': 2, 'Q': 4, 'C': 6, 'Z': 0}[command]
+        if (arity and (not values or len(values) % arity)) or (not arity and values):
+            raise ValueError('Invalid recorded path coordinates')
+        segments.append((command, values))
+    return segments
 
-    Parent geometry/tree bindings and source occurrence tuples travel with the
-    sequence. Consumers must validate them before displaying derived orders;
-    these records never enter the recorded-geometry/scoring lookup.
+
+def extract_geometry(row, identity):
+    """Fit actual selected parent curves into writer space using one affine transform.
+
+    Every source command, control point, median vertex and stroke order survives.
+    Only a common positive uniform scale and translation changes coordinates.
+    Catalogue counts remain source facts; differences are explicit practice notes.
     """
+    ref = row['candidateReference']
+    evidence = next(e for e in row['evidence'] if all(e[k] == ref[k] for k in
+        ('parent', 'expression', 'qualifiers', 'occurrencePath', 'treeChecksum', 'geometryChecksum')))
+    if evidence['boundaryStatus'] != 'exact-boundary' or evidence['agreesWithCandidate'] is not True:
+        raise ValueError('Practice extraction requires a clear supporting occurrence')
+    raw = (ROOT / evidence['geometryFile']).read_bytes()
+    if sha(raw) != evidence['geometryChecksum']:
+        raise ValueError('Parent geometry bytes changed before extraction')
+    parent = json.loads(raw)
+    indices = evidence['strokeIndices']
+    segments = [path_segments(parent['strokes'][i]) for i in indices]
+    medians = [parent['medians'][i] for i in indices]
+    points = [p for median in medians for p in median]
+    points += [[values[i], values[i + 1]] for stroke in segments for _, values in stroke for i in range(0, len(values), 2)]
+    low = [min(p[k] for p in points) for k in (0, 1)]
+    high = [max(p[k] for p in points) for k in (0, 1)]
+    extent = max(high[k] - low[k] for k in (0, 1))
+    if extent <= 0 or len(indices) != row['candidateStrokeCount']:
+        raise ValueError('Invalid selected parent geometry')
+    scale = 832 / extent
+    shift = [512 - scale * (low[0] + high[0]) / 2, 388 - scale * (low[1] + high[1]) / 2]
+    transform = lambda p: [round(p[k] * scale + shift[k], 6) for k in (0, 1)]
+    strokes = []
+    for stroke in segments:
+        parts = []
+        for command, values in stroke:
+            coordinates = [v for i in range(0, len(values), 2) for v in transform(values[i:i + 2])]
+            parts.append(' '.join([command, *[format(v, '.6f').rstrip('0').rstrip('.') if v != 0 else '0' for v in coordinates]]))
+        strokes.append(' '.join(parts))
+    geometry = {'format': 'mandarin-parent-extracted-strokes', 'schemaVersion': 1,
+        'character': row['targetGlyph'], 'recordId': identity['recordId'], 'derived': True,
+        'source': {**ref, 'parentGeometryFile': evidence['geometryFile'], 'kind': 'recorded-parent-occurrence',
+                   'name': parent.get('source', {}).get('name', 'Hanzi Writer Data / Make Me a Hanzi') + ' · parent-extracted strokes',
+                   'license': parent.get('source', {}).get('license', 'Arphic Public License')},
+        'transform': {'kind': 'uniform-scale-and-translate', 'scale': scale, 'translate': shift,
+                      'sourceBounds': [*low, *high], 'writerBounds': [96, -28, 928, 804]},
+        'strokes': strokes, 'medians': [[transform(p) for p in median] for median in medians]}
+    stem = f"{identity['recordKind'].lower()}-{ord(row['targetGlyph']):x}"
+    if identity.get('formKey'):
+        stem += f"-{identity['family']}-{identity['formKey']}"
+    path = OUTLINES / f'{stem}.json'
+    raw_export = encoded(geometry, compact=True)
+    return path, raw_export
+
+
+def runtime_data(audit, geometry_outputs=None):
+    """Export drawable inferred orders with exact parent evidence and derived provenance."""
+    if geometry_outputs is None:
+        geometry_outputs = {}
     records, glyphs = {}, {}
     parent_fields = ('parent', 'parentCodePoint', 'parentRecordIdentities', 'parentFamilyForms',
                      'expression', 'qualifiers', 'occurrencePath', 'directG',
@@ -640,10 +721,22 @@ def runtime_data(audit):
             record_id = identity['recordId']
             if record_id in records:
                 raise ValueError(f'Duplicate runtime record identity: {record_id}')
+            path, raw_geometry = extract_geometry(row, identity)
+            geometry_outputs[path] = raw_geometry
+            recorded_count = row['recordedStrokeCounts'].get(record_id)
+            count_difference = recorded_count is not None and recorded_count != row['candidateStrokeCount']
+            note = row['inferenceNote']
+            if count_difference:
+                note += f" Practice uses the {row['candidateStrokeCount']}-stroke compound-derived form; the catalogue records {recorded_count} strokes."
             records[record_id] = {**identity, 'glyph': row['targetGlyph'], 'codePoint': row['codePoint'],
                 'status': row['status'], 'inferred': True,
-                'displayLabel': audit['displayLabel'], 'inferenceNote': row['inferenceNote'],
+                'displayLabel': audit['displayLabel'], 'inferenceNote': note,
                 'strokeCount': row['candidateStrokeCount'],
+                'recordedStrokeCount': recorded_count, 'countDifference': count_difference,
+                'practice': {'drawAllowed': True, 'traceAllowed': True, 'recallAllowed': True,
+                             'scoringAllowed': True, 'scoringScope': 'this-parent-extracted-derived-form'},
+                'geometry': {'file': '/data/inferred-stroke-outlines/' + path.name,
+                             'sha256': sha(raw_geometry), 'checksumMode': 'source-bytes', 'derived': True},
                 'sequence': [{k: stroke[k] for k in stroke_fields} for stroke in row['candidateSequence']],
                 'referenceOccurrence': row['candidateReference'],
                 'parentOccurrences': [{k: parent[k] for k in parent_fields} for parent in row['evidence']],
@@ -651,13 +744,16 @@ def runtime_data(audit):
                 'compoundPositions': row['compoundPositions'], 'compoundPositionBias': row['compoundPositionBias'],
                 'limitations': row['limitations']}
             glyphs.setdefault(row['targetGlyph'], []).append(record_id)
-    return {'format': 'mandarin-inferred-stroke-orders', 'schemaVersion': 1,
+    return {'format': 'mandarin-inferred-stroke-orders', 'schemaVersion': 2,
             'displayLabel': audit['displayLabel'], 'inferredGlyphCount': len(glyphs), 'recordCount': len(records),
+            'drawableGlyphCount': len(glyphs),
             'sources': audit['sources'],
             'auditBinding': {'file': 'reports/babelstone-stroke-candidates/audit.json',
                 'sha256': fingerprint(encoded(audit, compact=True)), 'checksumMode': 'repository-text-lf'},
             'consumerPolicy': {'loadLazily': True, 'validateParentBindings': True,
-                'preserveExactRecordIdentity': True, 'standaloneGeometry': False, 'scoringAllowed': False,
+                'preserveExactRecordIdentity': True, 'standaloneGeometry': False, 'parentExtractedGeometry': True,
+                'traceAllowed': True, 'recallAllowed': True, 'scoringAllowed': True,
+                'scoringScope': 'validated-parent-extracted-derived-form',
                 'normalization': 'Direction start/end coordinates are normalized within the selected parent occurrence, with writer y increasing upward; they are not standalone paths.'},
             'glyphs': glyphs, 'records': records}
 
@@ -744,17 +840,20 @@ def main():
     modes.add_argument('--inspect', action='store_true')
     args = parser.parse_args()
     audit, inspection = collect()
+    geometry_outputs = {}
+    runtime = runtime_data(audit, geometry_outputs)
     candidates = {'schemaVersion': 1, 'displayLabel': audit['displayLabel'], 'limitations': LIMITATION,
                   'records': [row for row in audit['records'] if row['candidateSequence'] is not None]}
     outputs = {OUT / 'audit.json': encoded(audit, compact=True), OUT / 'candidates.json': encoded(candidates, compact=True),
                OUT / 'audit.md': markdown(audit), OUT / 'geometry.html': render_inspection(inspection),
-               RUNTIME: encoded(runtime_data(audit), compact=True)}
+               RUNTIME: encoded(runtime, compact=True), **geometry_outputs}
     if args.inspect:
         OUT.mkdir(exist_ok=True)
         (OUT / 'inspection.json').write_bytes(encoded(inspection))
         (OUT / 'geometry.html').write_bytes(outputs[OUT / 'geometry.html'])
     elif args.write:
         OUT.mkdir(exist_ok=True)
+        OUTLINES.mkdir(exist_ok=True)
         for path, raw in outputs.items():
             path.write_bytes(raw)
     elif args.check:

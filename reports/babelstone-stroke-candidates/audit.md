@@ -107,7 +107,7 @@ Only exact recorded standalone parent geometry with matching tree, raw geometry 
 
 Checksums for repository-owned text use UTF-8 with CRLF converted to LF **only**; Unicode, meaningful whitespace and ordering remain exact. Downloaded/pinned archives and all recorded geometry use original bytes. A stale review fails generation/checking; neither geometry nor historical bindings are normalized or refreshed.
 
-Derived from compound occurrences, not a recorded standalone outline or an official stroke-order standard. No standalone paths are supplied; no authorization for Trace/Recall scoring, lexical identity, pronunciation or radical reassignment.
+Derived from recorded compound occurrences, not a recorded standalone stroke-order standard. Parent-extracted paths and medians support Trace/Recall with the inference note and retained exceptions. No missing paths, lexical identity, pronunciation or radical assignments are invented.
 
 ## Reproduce
 

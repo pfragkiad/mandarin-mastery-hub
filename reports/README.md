@@ -7,8 +7,9 @@ exceptions, raw geometry bindings and portable repository-text fingerprints.
 The [report](babelstone-stroke-candidates/audit.md), JSON candidates and original
 compound-geometry viewer are offline audit outputs. The separate
 [runtime handoff](../public/data/INFERRED_STROKE_ORDERS.md) supplies 53 inferred
-orders, notes and parent evidence to the frontend agent; no recorded geometry,
-catalogue, mappings, scoring or UI changes. Generate/check with
+orders, notes, parent evidence and drawable parent-extracted geometry to the
+frontend agent, explicitly enabling native Trace/Recall for the derived forms.
+No original recorded geometry, catalogue or mappings change. Generate/check with
 `python scripts/audit-babelstone-stroke-candidates.py --write` / `--check`.
 
 [Frontend handover for the character expansion](wiktionary-character-expansion-frontend-handoff.md)

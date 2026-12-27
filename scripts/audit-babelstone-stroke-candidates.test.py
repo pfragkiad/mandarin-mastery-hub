@@ -147,12 +147,13 @@ class AuditTests(unittest.TestCase):
         self.assertEqual(runtime['records']['Characters:𠂆']['sequence'][0]['name'], '撇')
         self.assertEqual(runtime['records']['Characters:𠂆']['sequence'][1]['name'], '撇')
 
-    def test_runtime_handoff_retains_parent_bindings_without_standalone_paths(self):
+    def test_runtime_handoff_retains_parent_bindings_and_enables_derived_practice(self):
         runtime = json.loads(audit.RUNTIME.read_bytes())
         binding = runtime['auditBinding']
         self.assertEqual(audit.fingerprint((audit.ROOT / binding['file']).read_bytes(), binding['checksumMode']), binding['sha256'])
         self.assertFalse(runtime['consumerPolicy']['standaloneGeometry'])
-        self.assertFalse(runtime['consumerPolicy']['scoringAllowed'])
+        self.assertTrue(runtime['consumerPolicy']['scoringAllowed'])
+        self.assertEqual(runtime['schemaVersion'], 2)
         for record_id, record in runtime['records'].items():
             with self.subTest(record_id=record_id):
                 self.assertTrue(record['inferred'])
@@ -161,11 +162,57 @@ class AuditTests(unittest.TestCase):
                 self.assertNotIn('strokes', record)
                 self.assertNotIn('medians', record)
                 self.assertTrue(all('path' not in item for item in record['sequence']))
+                self.assertTrue(record['practice']['traceAllowed'])
+                self.assertTrue(record['practice']['recallAllowed'])
+                raw_geometry = (audit.ROOT / ('public' + record['geometry']['file'])).read_bytes()
+                self.assertEqual(audit.sha(raw_geometry), record['geometry']['sha256'])
+                geometry = json.loads(raw_geometry)
+                self.assertEqual(geometry['recordId'], record_id)
+                self.assertEqual(geometry['character'], record['glyph'])
+                self.assertTrue(geometry['derived'])
+                self.assertEqual(len(geometry['strokes']), record['strokeCount'])
+                self.assertEqual(len(geometry['medians']), record['strokeCount'])
                 for parent in record['parentOccurrences']:
                     source = json.loads((audit.ROOT / f'public/data/character-enrichment/{ord(parent["parent"]):x}.json').read_bytes())['record']
                     self.assertEqual(parent['treeChecksum'], source['bindings']['treeChecksum'])
                     self.assertEqual(parent['geometryChecksum'], source['bindings']['geometryChecksum'])
                     self.assertEqual(parent['strokeCount'], source['bindings']['strokeCount'])
+
+    def test_extracted_paths_preserve_every_source_command_point_and_order(self):
+        runtime = json.loads(audit.RUNTIME.read_bytes())
+        for record_id, record in runtime['records'].items():
+            geometry = json.loads((audit.ROOT / ('public' + record['geometry']['file'])).read_bytes())
+            source = geometry['source']
+            parent_raw = (audit.ROOT / source['parentGeometryFile']).read_bytes()
+            self.assertEqual(audit.sha(parent_raw), source['geometryChecksum'])
+            parent = json.loads(parent_raw)
+            scale = geometry['transform']['scale']
+            shift = geometry['transform']['translate']
+            self.assertGreater(scale, 0)
+            with self.subTest(record_id=record_id):
+                for position, source_index in enumerate(source['strokeIndices']):
+                    before = audit.path_segments(parent['strokes'][source_index])
+                    after = audit.path_segments(geometry['strokes'][position])
+                    self.assertEqual([cmd for cmd, _ in before], [cmd for cmd, _ in after])
+                    for (_, original), (_, extracted) in zip(before, after):
+                        self.assertEqual(len(original), len(extracted))
+                        for i, (a, b) in enumerate(zip(original, extracted)):
+                            self.assertAlmostEqual(a * scale + shift[i % 2], b, places=5)
+                    original_median = parent['medians'][source_index]
+                    median = geometry['medians'][position]
+                    self.assertEqual(len(original_median), len(median))
+                    for a, b in zip(original_median, median):
+                        for k in (0, 1):
+                            self.assertAlmostEqual(a[k] * scale + shift[k], b[k], places=5)
+
+    def test_catalogue_count_differences_are_notes_on_the_derived_form(self):
+        runtime = json.loads(audit.RUNTIME.read_bytes())
+        differences = [row for row in runtime['records'].values() if row['countDifference']]
+        self.assertEqual(len(differences), 6)
+        for row in differences:
+            self.assertNotEqual(row['strokeCount'], row['recordedStrokeCount'])
+            self.assertIn(f"catalogue records {row['recordedStrokeCount']} strokes", row['inferenceNote'])
+            self.assertTrue(row['practice']['traceAllowed'])
 
     def test_shape_and_direction_disagreement_survives_matching_names(self):
         a = self.evidence('反')

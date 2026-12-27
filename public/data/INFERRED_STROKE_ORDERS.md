@@ -1,105 +1,128 @@
-# Inferred stroke-order data handoff
+# Frontend handover: enable Draw / Trace / Recall for inferred glyphs
 
-Fetch **`/data/inferred-stroke-orders.json`** lazily for glyph details. This is
-the frontend handoff for **53 inferred glyph orders**, generated from the
-[compound-occurrence audit](../../reports/babelstone-stroke-candidates/README.md).
-The frontend uses `src/lib/inferred-stroke-orders.ts` for exact-ID lookup and
-parent validation, and `src/components/tutor/inferred-stroke-order.tsx` for the
-read-only Draw view when no standalone outline is available.
+**The required outcome is a working writing square with Trace, Recall,
+Play/Pause/Resume, Step where supported, and Reset. An ordered text list or an
+evidence report alone does not complete this task.** Keep the inference warning
+and supporting examples as context around the existing writer.
 
-It is a separate metadata sidecar. Existing catalogue records, recorded stroke
-outlines, source trees, radical sequences and occurrence mappings are unchanged.
-It contains no standalone stroke paths and does not change outline availability.
+The handoff now includes **53 drawable inferred glyphs**, with actual extracted
+stroke paths and medians. These are geometry-backed practice forms. All
+classifications, source differences and record identities remain explicit.
 
-## Lookup and fields
+## Data to consume
 
-The root envelope has `format: "mandarin-inferred-stroke-orders"`,
-`schemaVersion: 1`, `inferredGlyphCount`, `recordCount`, `sources`, `auditBinding`,
-`consumerPolicy`, `glyphs` and `records`.
+1. Fetch `/data/inferred-stroke-orders.json` lazily. Its envelope is now
+   **schemaVersion 2**, format `mandarin-inferred-stroke-orders`.
+2. Select `records[exactRecordId]`, such as `Characters:𠂆`. `glyphs` is an
+   exact-glyph index, never an identity alias between Characters, Components
+   or radical family/form selections.
+3. Validate all included parent evidence, then fetch the record's
+   `geometry.file` under `/data/inferred-stroke-outlines/`.
+4. Verify the geometry file's **raw-byte SHA-256**, `recordId`, `character`,
+   `derived: true`, path/median counts and source occurrence against the index.
+5. Supply its actual `strokes` and `medians` to the **existing Hanzi Writer**
+   through `charDataLoader`. Its JSON already uses the normal writer coordinates.
 
-- `records` is keyed by **exact record ID**, such as `Characters:𠂆` or
-  `Components:𦥑`. Preserve Characters/Components identities independently.
-- `glyphs` maps an exact glyph to its available record IDs. It is an index,
-  not an alias or permission to apply one kind's record to another kind.
-- A family-qualified record, if eligible, keeps its exact `family` and
-  `formKey`. Never borrow another family's same-looking form.
-- Each record has `inferred: true`, its `derived-candidate-*` status,
-  `strokeCount`, `sequence`, `displayLabel`, `inferenceNote`,
-  `referenceOccurrence`, `parentOccurrences`, `excludedOrConflictingParents`,
-  `compoundPositions`, `compoundPositionBias` and `limitations`.
-- `sequence` is already in writing order. Each item retains `name`,
-  `recordedName`, `nameAlignment`, `direction`, `start` and `end`. A null `name`
-  means no suitable recorded name is available at that position; do not invent
-  a name or speech. `recordedName` retains a source label even when its direction
-  contradicts the selected median. Ambiguous source labels remain intact.
-- `direction` is a readable summary of the original parent median. `start` and
-  `end` are occurrence-normalized coordinates, with writer y increasing upward.
-  They are not endpoints from which to synthesize a missing stroke path.
-- `parentOccurrences` retains every direct-G evidence occurrence separately,
-  including exact parent IDs, family keys, expression, qualifiers, occurrence
-  path, parent tree/geometry SHA-256, parent stroke count, selected zero-based
-  `strokeIndices`, boundary status, recorded names and exceptions.
+`practice.drawAllowed`, `.traceAllowed`, `.recallAllowed` and `.scoringAllowed`
+are **true** for every exported record. The root policy also explicitly allows
+Trace/Recall with validated parent-extracted geometry. Scores and acceptance
+refer to that derived practice form. `standaloneGeometry: false` means these
+are not recorded standalone standards; it **does not disable drawing**.
 
-Only targets with an inferred sequence are exported. Conflicting and ambiguous
-targets without a sequence remain in the offline audit; absence from this file
-does not mean a zero-stroke order.
+Preserve source priority: use an exact recorded standalone outline when one
+exists. On a confirmed missing-outline 404, use this validated derived fallback.
+Do not treat network failures as permission to substitute data. Do not write
+these assets into original Hanzi Writer, supplementary or catalogue files.
 
-## Example: 𠂆
+## Required frontend changes from the current read-only implementation
 
-Look up `records["Characters:𠂆"]`, whose sequence is **撇 → 撇** and whose status
-is `derived-candidate-with-exceptions`. Its parent evidence includes:
+- **`src/lib/inferred-stroke-orders.ts`**: accept schema version 2 and its true
+  practice/scoring flags. The old `z.literal(false)` on `scoringAllowed` must
+  be removed/replaced; it rejects the corrected handoff. Add a validated lazy
+  loader for `record.geometry.file`, returning the path/median data to practice.
+- **`characters-page.tsx`**: mount `StrokesPage` for a validated inferred order
+  as well as a recorded outline. The existing `hasOutline && <StrokesPage ...>`
+  gate is the reason inferred glyphs currently show no writing square. Enable
+  the Draw tab's practice-mode action for inferred glyphs too, and pass their
+  exact order identity into the writer. Replace the report-only body with the
+  actual writer; retain evidence in a compact note or disclosure.
+- **`writing-practice.tsx`**: add the validated inferred geometry fallback to
+  the missing-outline load path. Reuse its existing native quiz, mode changes,
+  animation, Pause/Resume and Reset. Do not implement another writing tool or
+  guess quiz acceptance. Use the extracted geometry's stroke count and order.
+- **`card-view.tsx`**: retain the shared warning triangle beside Draw, but
+  remove the obsolete text saying Trace and Recall are unavailable. Explain
+  that practice uses strokes extracted from parent occurrences.
+- **Recall**: apply the existing hidden-outline and hint gates to inferred
+  glyphs too. Hide stroke lists, parent examples, source paths and evidence
+  details until Reveal/completion; the warning itself may remain visible.
+  The current `practising && hasOutline && mode === 'recall'` heading gate must
+  use validated draw capability too, or the inferred glyph leaks in Recall.
 
-- **反**: direct-G `⿸𠂆又`, qualifiers `GHPV`, occurrence path `[0]`,
-  selected parent stroke indices `[0,1]`.
-- **斤、盾、质** support the same ordered names and geometry comparison.
-- **㐆、虒** retain recorded **撇 → 竖撇** name variants.
-- **戶** remains an ambiguous occurrence; its recorded 尸 mapping does not
-  supply a clean 𠂆 boundary.
+No outline should be synthesized from `sequence.start`, `sequence.end` or a
+direction name. Those are summaries. Use the supplied real paths and medians.
 
-The original Hanzi mapping still names **厂** in 反. It is a different exact
-glyph and was never renamed or used as an identity alias for **𠂆**.
+## What the extracted geometry contains
 
-## Required consumer behavior
+Each asset has `format: "mandarin-parent-extracted-strokes"`, `schemaVersion: 1`,
+`character`, exact `recordId`, `derived: true`, `source`, `transform`, `strokes`
+and `medians`. Source metadata retains the parent, direct-G expression and
+qualifiers, occurrence path, original selected indices, parent count and raw
+geometry/tree checksums. Every source command, curve control point, median
+vertex and stroke order is preserved under one common positive uniform scale
+and translation. No missing stroke is invented or borrowed from another glyph.
 
-Display **“Derived from character occurrences”**, with the shared warning
-triangle beside the **Draw** tab label and its explanatory hint, with parent
-examples and the per-record inference note. Preserve the differences between a
-single-parent inference, multi-parent agreement and retained exceptions.
-This owner-approved presentation omits “(unverified)” only in displayed text;
-the generated dataset and original audit wording remain unchanged. It does not
-promote inferred evidence to verified or enable Trace/Recall.
+`sequence` retains source names, nullable unresolved names, direction summaries
+and alignment concerns. `parentOccurrences`, `excludedOrConflictingParents`,
+`inferenceNote` and the audit preserve all exceptions. A null name must not
+prevent drawing an existing path; any existing estimated-name fallback keeps
+its usual explicit label.
 
-Before showing an order, validate its included parent evidence against current
-data. Use the existing exact `loadStrokeGeometry(parent)` and tree checksum
-adapter: raw geometry SHA-256, tree SHA-256 and parent stroke count must match.
-The current enrichment must still contain the exact `directG: true` expression,
-qualifiers and target token at the recorded occurrence path. Check these source
-tuples independently of the Hanzi mapping labels. No shape/Unicode normalization
-or lexical-identity substitution is allowed.
+Six records have `countDifference: true`: their compound-derived practice count
+differs from `recordedStrokeCount`. Show the difference in the warning/details;
+practice uses `strokeCount` from the derived asset. Never silently change the
+catalogue count or claim that the alternate practice form is an official
+standalone standard. The inference note already spells out both counts.
 
-A changed parent binding invalidates the derived record; do not silently drop
-the changed occurrence, refresh its checksum or recompute a consensus in the
-browser. Regenerate and reinspect the affected audit evidence first. Existing
-recorded standalone data retains priority if supplied later.
+## 𠂆 acceptance case
 
-The dataset does not authorize standalone outline substitution, Trace/Recall
-acceptance or scoring from a compound-derived sequence. Original parent geometry
-may illustrate the evidence in its recorded compound context; never generate
-missing paths from these direction summaries.
+- Open exact **`Characters:𠂆`** and select **Draw**.
+- A real writing square and **Trace / Recall** mode controls must appear.
+- Load `/data/inferred-stroke-outlines/characters-20086.json`: two paths and
+  two medians extracted from **反**, indices `[0,1]`, in order **撇 → 撇**.
+- Play/Step visibly draw those two strokes. Trace accepts them through the
+  native quiz. Recall starts without outlines or automatic hints and accepts
+  the same paths in order; Reset starts a fresh round.
+- Retain the derived warning and supporting **反、斤、盾、质**. Keep
+  **㐆、虒** name variants and **戶**'s ambiguous boundary in evidence details.
+- Keep **厂** a different exact glyph. No 厂 outline or mapping is relabelled
+  as 𠂆; these are independently inspected parent stroke selections.
 
-## Generate and check
+## Freshness and checks
 
-From the repository root:
+Before use, all included parent tree/geometry/count bindings and exact direct-G
+expression/qualifier/occurrence tuples must match current data. Validate the
+derived asset's raw-byte checksum too. A changed parent invalidates the record;
+do not silently discard changed parents or chain derived assets as evidence.
+Existing recorded geometry always keeps priority.
+
+Generate/check from the repository root:
 
 ```sh
 python scripts/audit-babelstone-stroke-candidates.py --write
 python scripts/audit-babelstone-stroke-candidates.py --check
 python scripts/audit-babelstone-stroke-candidates.test.py
+node scripts/inferred-stroke-practice.test.mjs
 ```
 
-The generator writes both the offline reports and this runtime JSON. `--check`
-recomputes eligibility, all parent bindings, classifications and the handoff.
-`auditBinding` ties the runtime export to its complete report. Repository text
-fingerprints use UTF-8 with **CRLF converted to LF only**; original geometry and
-pinned upstream archives retain exact byte SHA-256 checksums. No glyph,
-whitespace or ordering normalization is performed.
+The native test loads all 53 extracted files into Hanzi Writer's SVG renderer
+and completes its real quiz using the transformed recorded medians in Trace
+and Recall: **106 rounds**. Forced acceptance and automatic hints are disabled.
+The frontend must additionally verify that the real card mounts that writer
+and its mode controls instead of the read-only report.
+
+Repository-text fingerprints use UTF-8 with CRLF converted to LF only. Original
+parent files and pinned archives retain their exact bytes. The new extracted
+JSON assets also have exact-byte checksums, with Git newline conversion disabled
+in their own directory. See the [geometry guide](inferred-stroke-outlines/README.md)
+and [complete audit](../../reports/babelstone-stroke-candidates/README.md).

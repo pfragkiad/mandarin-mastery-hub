@@ -8,8 +8,11 @@ supporting parents and retaining exceptions. Conflicting/ambiguous cases have
 status and source attribution; they do not become owner approvals or recorded
 standalone outlines. The separate [runtime JSON](../../public/data/inferred-stroke-orders.json)
 and [frontend contract](../../public/data/INFERRED_STROKE_ORDERS.md) make the data
-available for the frontend agent. No UI, Trace/Recall scoring, catalogue data,
-source tree or existing mapping changes.
+available for the frontend agent. The [parent-extracted assets](../../public/data/inferred-stroke-outlines/README.md)
+now supply actual paths and medians for native Draw, Trace and Recall, with
+warnings and native scoring scoped to the derived practice form. The handover
+requires a working writer rather than a report-only view. Original catalogue
+records, source trees, geometry and mappings remain unchanged.
 
 | File | Purpose and consumer |
 | --- | --- |
@@ -19,6 +22,7 @@ source tree or existing mapping changes.
 | [occurrence-review.json](occurrence-review.json) | AI visual-inspection findings for each exact parent/expression/qualifier/path tuple, including raw geometry/tree checksums, stroke selection, other-stroke accounting and held boundaries. Input to the generator, not owner approval or a runtime binding. |
 | [geometry.html](geometry.html) | Generated offline viewer of the **original complete compound** paths and medians, with zero-based stroke numbers. Blue highlights reviewed selections; it never constructs standalone target geometry. |
 | [Runtime handoff](../../public/data/INFERRED_STROKE_ORDERS.md) | Generated `/data/inferred-stroke-orders.json`: compact exact-ID records for lazy frontend loading, with inference notes and all parent bindings. |
+| [Drawable geometry](../../public/data/inferred-stroke-outlines/README.md) | 53 lazy JSON assets with actual selected parent paths/medians, uniformly fitted to writer space, for native Trace/Recall and animation. |
 
 Generator and checks, from the repository root:
 

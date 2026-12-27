@@ -3,8 +3,11 @@
 `python scripts/audit-babelstone-stroke-candidates.py --write` / `--check`
 generates the [offline BabelStone stroke-candidate audit](../reports/babelstone-stroke-candidates/README.md)
 and the separate [inferred-order runtime handoff](../public/data/INFERRED_STROKE_ORDERS.md)
-for the frontend agent. The latter contains exact-ID orders, inference notes and
-parent bindings, without standalone geometry or UI changes.
+for the frontend agent. The latter includes 53 parent-extracted geometry assets
+with actual paths and medians for native Draw/Trace/Recall, exact-ID orders,
+inference notes and parent bindings. Catalogue count differences are disclosed
+as derived-form warnings. Native renderer/quiz check:
+`node scripts/inferred-stroke-practice.test.mjs` (106 Trace/Recall rounds).
 It checks exact standalone availability, every direct-G parent occurrence,
 record kind/family selection, original geometry/tree bindings and independently
 inspected stroke boundaries. The 𠂆 test case preserves the distinct 厂 source

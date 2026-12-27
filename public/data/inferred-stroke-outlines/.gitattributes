@@ -1,0 +1,3 @@
+# Generated parent-extracted assets have exact byte SHA-256 bindings in the runtime index.
+# This does not change or normalize any original recorded parent geometry.
+*.json -text
