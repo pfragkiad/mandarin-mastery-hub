@@ -1045,6 +1045,12 @@ html:root .decomposition-trees > p.enrichment-expression > small { font-size: va
 .hide-structure-names .decomposition-tree li:not(.decomposition-operator) > ul:has(> li.decomposition-operator) { margin-left: 0; padding-left: 0; }
 .hide-structure-names .decomposition-tree li:not(.decomposition-operator) > ul > li.decomposition-operator > ul { margin-left: var(--decomposition-chevron-centre); }
 .hide-structure-names .decomposition-tree li:not(.decomposition-operator) > .decomposition-node:has(+ ul:not([hidden]) > li.decomposition-operator)::after { content: ''; position: absolute; left: var(--decomposition-chevron-centre); top: calc(50% + 16px); height: calc(50% - 16px + var(--record-tile-gap)); border-left: 1px solid var(--border); pointer-events: none; }
+/* Visible nested layout groups (slot icon + collapse chevron) anchor their children's
+   rail on that same chevron centre, starting 4px below the 24px chevron button to match
+   the gap on glyph rows (50% + 16px). */
+.hide-structure-names .decomposition-tree li.decomposition-operator:has(> .decomposition-node > .decomposition-position.has-icon) > ul { margin-left: var(--decomposition-chevron-centre); }
+.hide-structure-names .decomposition-tree li.decomposition-operator:has(> .decomposition-node > .decomposition-position.has-icon) > ul > li:first-child::before { top: calc(4px - var(--record-tile-gap)); }
+.hide-structure-names .decomposition-tree li.decomposition-operator:has(> .decomposition-node > .decomposition-position.has-icon) > ul > li:first-child > .decomposition-node::before { top: calc(4px - var(--record-tile-gap)); height: calc(50% + var(--record-tile-gap) - 4px); }
 /* Position names (top, bottom, outer…) are structure names too: while hidden, a
    small grey slot icon replaces each one, so nested rows indent far less. Labels
    without a drawable slot keep their recorded text and the shared label column. */
