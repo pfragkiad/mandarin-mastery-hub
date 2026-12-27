@@ -5,7 +5,6 @@ import { EtymologyIcon } from './etymology-icon';
 import { useNavigate, useSearch } from '@tanstack/react-router';
 import { Tabs, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { practiceMode, type PracticeMode } from '@/lib/practice-mode';
-import { ScrollableTabStrip } from './example-tabs';
 import { SourceInfo } from './source-info';
 
 /** The four faces of one record card: usage examples, writing practice, the recorded
@@ -139,8 +138,8 @@ export function useTracePlaybackShortcut(root: { current: HTMLElement | null }, 
  *  and facts row. Those are the learner-facing labels; the Usage URL/state value stays `details`.
  *  `usageEmpty` disables Usage (the card then opens Practice). `decomposition` / `etymology` say
  *  whether the record has a breakdown / notes, `draw` whether a handwriting outline exists; a tab with nothing recorded is dimmed and struck
- *  through the same way (styles.css .card-view-tabs [role='tab']:disabled). All four labels
- *  remain on one line; the shared viewport adds chevrons only when they no longer fit. */
+ *  through the same way (styles.css .card-view-tabs [role='tab']:disabled). The two tab pairs
+ *  wrap together when needed: Usage/Draw, then Decomposition/Etymology. */
 export function CardViewTabs({ view, onChange, onPractice, usageEmpty = false, decomposition = false, etymology = false, draw = true, derivedDraw = false }: { view: CardView; onChange: (view: CardView) => void; onPractice?: ((mode: PracticeMode) => void) | undefined; usageEmpty?: boolean; decomposition?: boolean; etymology?: boolean; draw?: boolean; derivedDraw?: boolean }) {
   const root = useRef<HTMLDivElement>(null);
   // Only the visible, topmost detail window owns letter keys. Popup editors, IME,
@@ -174,11 +173,11 @@ export function CardViewTabs({ view, onChange, onPractice, usageEmpty = false, d
     return () => { window.removeEventListener('keydown', onKey); };
   }, [onChange, onPractice, usageEmpty, decomposition, etymology, draw]);
   return <Tabs ref={root} value={view} onValueChange={value => onChange(parseCardView(value))} className="practice-mode-tabs card-view-tabs">
-    <ScrollableTabStrip><TabsList aria-label="Card view">
+    <TabsList aria-label="Card view"><span className="card-view-pair">
       <TabsTrigger value="details" disabled={usageEmpty} aria-keyshortcuts="U" title={usageEmpty ? 'No usage examples recorded' : 'Usage (U)'}><TextQuote aria-hidden="true"/>Usage<kbd className="detail-shortcut-key" aria-hidden="true">U</kbd></TabsTrigger>
       <span className="card-view-draw"><TabsTrigger value="practice" disabled={!draw} title={draw ? undefined : 'No stroke order recorded'}><span className="inline-flex items-center gap-[6px]"><PracticeIcon aria-hidden="true"/>Draw{derivedDraw && <span className="w-4 shrink-0" aria-hidden="true"/>}</span></TabsTrigger>{derivedDraw && <SourceInfo className="library-note" inline variant="warning" label="About the derived stroke order">Inferred stroke geometry.<br/>Trace, Recall and scores use recorded paths extracted from parent occurrences or arranged according to a source-described construction. This is an inferred practice form.<br/>Source differences, count differences and unresolved exceptions remain in the evidence details, hidden until Reveal or completion in Recall.</SourceInfo>}</span>
-      <TabsTrigger value="decomposition" disabled={!decomposition} aria-keyshortcuts="D" title={decomposition ? 'Decomposition (D)' : 'No breakdown recorded'}><GitBranch aria-hidden="true"/>Decomposition<kbd className="detail-shortcut-key" aria-hidden="true">D</kbd></TabsTrigger>
+      </span><span className="card-view-pair"><TabsTrigger value="decomposition" disabled={!decomposition} aria-keyshortcuts="D" title={decomposition ? 'Decomposition (D)' : 'No breakdown recorded'}><GitBranch aria-hidden="true"/>Decomposition<kbd className="detail-shortcut-key" aria-hidden="true">D</kbd></TabsTrigger>
       <TabsTrigger value="etymology" disabled={!etymology} aria-keyshortcuts="E" title={etymology ? 'Etymology (E)' : 'No etymology notes recorded'}><EtymologyIcon aria-hidden="true"/>Etymology<kbd className="detail-shortcut-key" aria-hidden="true">E</kbd></TabsTrigger>
-    </TabsList></ScrollableTabStrip>
+    </span></TabsList>
   </Tabs>;
 }
