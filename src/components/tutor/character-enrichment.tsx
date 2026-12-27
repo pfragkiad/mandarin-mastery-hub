@@ -6,6 +6,7 @@ import { visibleGSourceDecompositions, resolveEnrichment, recordedLayoutDifferen
 import { hasKnownDecomposition, modifiedIdsDisplayTree } from '@/lib/ids-tree';
 import { Button } from '@/components/ui/button';
 import { Switch } from '@/components/ui/switch';
+import { Separator } from '@/components/ui/separator';
 import { DecompositionTree, DecompositionRevealContext } from './decomposition-tree';
 import { useHanziStandIns, useIdentifiedHanziForms } from './graphical-relationship';
 import { useSharedLabelColumn } from './decomposition-labels';
@@ -132,9 +133,9 @@ export function RecordedDecomposition({ character, tree, status, record }: { cha
         <Button type="button" variant="ghost" size="sm" className={expanded ? '' : 'active'} aria-pressed={!expanded} disabled={loading !== null} onClick={() => { if (expanded) void changeDepth(true); }}>Base depth</Button>
         <Button type="button" variant="ghost" size="sm" className={expanded ? 'active' : ''} aria-pressed={expanded} disabled={loading !== null} onClick={() => { if (!expanded) void changeDepth(); }}>Full depth</Button>
       </span>
-      <label className="decomposition-structure-switch" title="Hide structure names and extra reading, meaning, Radical and Traditional pills; keep text, audio and corner badges"><Switch checked={minimal} onCheckedChange={setMinimal} aria-label="Minimal"/><span>Minimal</span></label>
-      <label className="decomposition-structure-switch" title="Play the tile’s available pronunciation when its hidden content is revealed"><Switch checked={audioOnReveal} onCheckedChange={setAudioOnReveal} aria-label="Audio on reveal"/><span>Audio on reveal</span></label>
+      <span className="inline-flex items-center gap-4"><label className="decomposition-structure-switch" title="Hide structure names and extra reading, meaning, Radical and Traditional pills; keep text, audio and corner badges"><Switch checked={minimal} onCheckedChange={setMinimal} aria-label="Minimal"/><span>Minimal</span></label><Separator orientation="vertical" className="h-6"/></span>
       <label className="decomposition-structure-switch" title="Blur translations, pinyin and audio in place; click a tile’s content to reveal or hide only that tile"><Switch checked={hanziOnly} onCheckedChange={setHanziOnly} aria-label="Hide translation and pinyin"/><span>Hide translation and pinyin</span></label>
+      <label className="decomposition-structure-switch" title="Play the tile’s available pronunciation when its hidden content is revealed"><Switch checked={audioOnReveal} onCheckedChange={setAudioOnReveal} aria-label="Audio on reveal"/><span>Audio on reveal</span></label>
       {hanziOnly && revealed.size > 0 && <Button type="button" variant="outline" size="sm" onClick={() => setRevealed(new Set())}>{revealed.size} revealed · Hide again</Button>}
     </span>;
   }

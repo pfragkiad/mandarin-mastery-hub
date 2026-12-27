@@ -1,4 +1,5 @@
 # Current request
+- [x] Match decomposition grouping mockup with shared Separator after Minimal and Hide translation before Audio on reveal; verified wrapping and zero toggle/thumb movement at 1520px/1280px/390px.
 - [x] Prevent decomposition toggle/thumb movement when Hide again appears; measured zero movement at 1520px/1280px/390px, using shared control heights and removing the extra wrapper.
 - [x] Add shared Audio on reveal toggle, default off; exact-reading and unavailable-part tests pass, playback triggers verified in both source trees at 1520px/1280px/390px.
 - [x] Add the shared revealed-count / Hide again control beside decomposition hiding; reset both sources without changing collapse/depth. Verified on 我 at 1280px/390px and in the focused regression test.
