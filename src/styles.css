@@ -7134,6 +7134,10 @@ html:root .daily-hero-copy > p {
 .card-view-tabs { container-type: inline-size; }
 .card-view-tabs [role='tablist'] { display: flex; width: max-content; min-width: 100%; }
 .card-view-tabs [role='tab'] { flex: 1 0 auto; white-space: nowrap; }
+.card-view-tabs .card-view-draw { position: relative; display: flex; flex: 1 0 auto; }
+.card-view-draw [role='tab'] { width: 100%; }
+.card-view-draw [role='tab'] svg { width: 16px; height: 16px; flex-shrink: 0; }
+.card-view-draw > .source-info-trigger { position: absolute; left: calc(50% + 20px); top: 50%; transform: translateY(-50%); margin: 0; }
 @media (max-width: 460px) { .card-view-tabs [role='tab'], html:root .card-view-tabs [role='tab'] { font-size: 12px; padding-inline: 2px; letter-spacing: 0; } }
 .practice-embedded { min-width: 0; }
 .practice-embedded .writing-tool[hidden] { display: none; }
