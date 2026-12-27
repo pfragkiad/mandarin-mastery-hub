@@ -203,3 +203,8 @@
 ## Narrow tone-pair browsing
 - [x] Reuse the shared dropdown and tone pills for First-tone / Second-tone filtering, with URL history.
 - [x] Stack cards before audio wraps; verified both modes, Neutral, reload/Back, wide/narrow resizing and shared tone-control appearance.
+
+## Tone-pair navigation transition
+- [x] Keep selector mode through the side-menu → bottom-navigation change without changing the shared controls.
+- [x] Verified 824 actual resizes across full/slim menus and both tone filters: one switch per direction, no audio wraps, same layout at the same width; fresh loads retain Neutral. Browser regression saved.
+- [x] First-tone column now says Tone 1–4, sharing the top-row axis styling; verified matching size, weight, colour and gap.

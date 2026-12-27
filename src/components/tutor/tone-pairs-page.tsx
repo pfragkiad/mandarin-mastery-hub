@@ -316,7 +316,7 @@ export function PairMatrix({ data, pair, hidden, search, onFilter, onPick }: { d
       <span className="tone-matrix-corner" aria-hidden="true"/>
       {SECOND_TONES.map(t => <span key={t} className={`tone-matrix-axis tone-${t}`}><ToneContour tone={t}/>{t === 5 ? 'Neutral' : `Tone ${t}`}</span>)}
       {FIRST_TONES.map(first => [
-        <span key={`row-${first}`} className={`tone-matrix-axis is-row tone-${first}`}><ToneContour tone={first}/>{first}</span>,
+        <span key={`row-${first}`} className={`tone-matrix-axis tone-${first}`}><ToneContour tone={first}/>{`Tone ${first}`}</span>,
         ...SECOND_TONES.map(second => {
           const key = `${first}-${second}`;
           const words = toneExamplesByHsk(pairPool(data, key), vocabularyWords);

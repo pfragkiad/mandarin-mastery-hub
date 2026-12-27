@@ -419,3 +419,13 @@ An existing reading may append qualified meanings only with an explicit
 and audio. `audit-existing-reading-notes.mjs --write` / `--check` validates all
 141 manually dispositioned notice cases against the pinned source and generated
 output. Its correction list contains only the 110 changed targets.
+
+## Tone-pair browser layout regression
+
+`python3 scripts/check-tone-pair-layout.py` checks the running preview at
+`http://localhost:8080/pinyin/tone-pairs` with Python Playwright and Chromium.
+It sweeps 320–1280px in both directions with full and slim side menus and
+both tone-filter modes, including exact navigation-boundary widths. It fails
+on a second layout transition, a direction-dependent layout, wrapped audio,
+or mismatched first/second-tone heading styles. Fresh reloads retain Neutral.
+Screenshots and failure evidence stay under `/tmp/browser/tone-transition/`.

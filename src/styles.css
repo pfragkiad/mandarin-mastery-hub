@@ -6446,21 +6446,23 @@ button.lesson-sheet-row { padding: 0; border: 0; border-top: 1px solid var(--bor
 .tone-matrix-section .tone-sounds-helper:last-child { margin: 12px 0 0; }
 
 /* Matrix: an axis column, then five second-tone columns; cells are equal boxes. */
-.tone-matrix { display: grid; grid-template-columns: 40px repeat(5, minmax(0, 1fr)); gap: 6px; }
+.tone-matrix { display: grid; grid-template-columns: var(--tone-matrix-columns, 40px repeat(5, minmax(0, 1fr))); gap: 6px; }
 html:root .tone-matrix { max-width: 1120px; }
-.tone-following-filter.tone-matrix-filter { display: none; }
-/* Switch before the widest pinyin + shared audio circle wraps, independent of shell width.
-   Keep the same cells and shared controls; no resize state or competing card renderer. */
+.tone-following-filter.tone-matrix-filter { display: var(--tone-matrix-filter-display, none); }
+.tone-matrix-filter > .tone-following-filter { margin-bottom: 0; }
+.tone-matrix-corner, .tone-matrix-guide { display: var(--tone-matrix-hidden-display, block); }
+.tone-matrix .tone-matrix-cell[data-filter-match='false'] { display: var(--tone-matrix-hidden-display, flex); }
+/* Both constraints select ONE layout: insufficient content width, or bottom navigation.
+   At NAV_PHONE_MAX the sidebar gives width back; that must not restore the full matrix.
+   Only layout state is repeated here; card and control styles remain shared below. */
 @container tone-sounds (max-width: 760px) {
-  .tone-following-filter.tone-matrix-filter { display: flex; }
-  .tone-matrix-filter > .tone-following-filter { margin-bottom: 0; }
-  .tone-matrix { grid-template-columns: minmax(0, 1fr); }
-  .tone-matrix .tone-matrix-axis, .tone-matrix-corner, .tone-matrix-guide,
-  .tone-matrix-cell[data-filter-match='false'] { display: none; }
+  .tone-matrix-section { --tone-matrix-columns: minmax(0, 1fr); --tone-matrix-filter-display: flex; --tone-matrix-hidden-display: none; }
 }
-.tone-matrix-axis { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; font-size: 11px; color: var(--tone-ink, var(--muted-foreground)); font-weight: 600; }
+@media (max-width: 850px) {
+  .tone-matrix-section { --tone-matrix-columns: minmax(0, 1fr); --tone-matrix-filter-display: flex; --tone-matrix-hidden-display: none; }
+}
+.tone-matrix-axis { display: var(--tone-matrix-hidden-display, flex); flex-direction: column; align-items: center; justify-content: center; gap: 2px; font-size: 11px; color: var(--tone-ink, var(--muted-foreground)); font-weight: 600; }
 .tone-matrix-axis .tone-contour { width: 26px; height: 16px; }
-.tone-matrix-axis.is-row { font-size: 15px; }
 .tone-matrix-axis.tone-5 { --tone-ink: var(--muted-foreground); }
 .tone-matrix-cell { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; border: 1px solid var(--border); border-radius: var(--control-radius); background: var(--card); color: var(--foreground); transition: border-color .15s, color .15s; }
 .tone-matrix-cell-trigger { position: absolute; inset: 0; border: 0; background: transparent; border-radius: inherit; cursor: pointer; z-index: 0; }
