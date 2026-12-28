@@ -242,3 +242,5 @@
 ## Half third tone
 - [x] Mark 3+1, 3+2 and 3+4 cells with shared hints and add one Tone changes case using “Half third tone”.
 - [x] Verify exact pools and unchanged recordings: 44 focused tests pass; all three shared hints and the collected case checked at 1280px/390px.
+
+- [x] Replace half-third cell hints with a shared footer remark and faint green borders; detail wording retained, 1280/390/1280px checked and 44 focused tests pass.

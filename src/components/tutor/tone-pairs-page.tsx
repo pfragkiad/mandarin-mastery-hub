@@ -334,16 +334,14 @@ export function PairMatrix({ data, pair, hidden, search, onFilter, onPick }: { d
           const neutral = second === 5;
           const halfThird = isHalfThird([first, second]);
           const pitch = neutral ? `Neutral syllable sits ${NEUTRAL_PITCH[first]}` : undefined;
-          return <div key={key} data-filter-match={matrixPairMatches(key, filter.axis, filter.tone)} className={`tone-matrix-cell${pair === key ? ' is-selected' : ''}${changes ? ' is-tone-change' : neutral ? ' is-neutral-pitch' : ''}`} title={changes ? 'Changes tone in speech' : pitch}>
+          return <div key={key} data-filter-match={matrixPairMatches(key, filter.axis, filter.tone)} className={`tone-matrix-cell${pair === key ? ' is-selected' : ''}${changes ? ' is-tone-change' : neutral ? ' is-neutral-pitch' : halfThird ? ' is-half-third' : ''}`} title={changes ? 'Changes tone in speech' : pitch}>
             <button type="button" data-sound-group={key} className="tone-matrix-cell-trigger" aria-pressed={pair === key} aria-label={`${pairLabel(key)}; ${words.length} words${changes ? '; changes tone in speech' : pitch ? `; ${pitch.toLowerCase()}` : ''}`} onClick={() => {
               // A matrix click is a new grid-originated browsing session. An old word-detail
               // return step must not hide the pair arrows or send Close back to Vocabulary.
               detailTrail.clear();
               onPick(key);
             }}/>
-            <span className="tone-matrix-code"><span><ToneDigit tone={first} compact/> + <ToneDigit tone={second} compact/></span>{changedWord && <span className="tone-pair-change"> → <ToneDigit tone={changedWord.expectedSpokenTones[0] ?? first} compact/> + <ToneDigit tone={changedWord.expectedSpokenTones[1] ?? second} compact/></span>}{neutral && !changedWord && <NeutralPitchMark first={first}/>}{halfThird && <span className="pointer-events-auto inline-flex items-center">
-              <SourceInfo inline className="detail-footnote" label={`Half third tone: ${pairLabel(key)}`}>{TONE_RULES['half-third'].detail}</SourceInfo>
-            </span>}</span>
+            <span className="tone-matrix-code"><span><ToneDigit tone={first} compact/> + <ToneDigit tone={second} compact/></span>{changedWord && <span className="tone-pair-change"> → <ToneDigit tone={changedWord.expectedSpokenTones[0] ?? first} compact/> + <ToneDigit tone={changedWord.expectedSpokenTones[1] ?? second} compact/></span>}{neutral && !changedWord && <NeutralPitchMark first={first}/>}</span>
             {sample && <span className="tone-matrix-example">
               <span className="tone-matrix-word" lang="zh-CN">{hidden ? '••' : sample.headword}</span>
               {!hidden && <span className="tone-matrix-reading">
@@ -357,7 +355,7 @@ export function PairMatrix({ data, pair, hidden, search, onFilter, onPick }: { d
         }),
       ])}
     </div>
-    <p className="tone-sounds-helper"><strong>Dictionary tones stay visible.</strong> In the 3 + 3 cell, the first syllable normally rises in speech. A neutral ending has no fixed contour of its own.</p>
+    <p className="tone-sounds-helper"><strong>Dictionary tones stay visible.</strong> In the 3 + 3 cell, the first syllable normally rises in speech. In 3 + 1, 3 + 2 and 3 + 4, it usually stays low without the full rise (half third tone). A neutral ending has no fixed contour of its own.</p>
   </section>;
 }
 
