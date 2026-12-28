@@ -169,6 +169,10 @@ def load_plan():
 
 
 def apply(data, planned):
+    # Exact reviewed English prefixes are a later enrichment, like examples/audio.
+    # Compare their bound original meanings; arbitrary meaning edits still fail closed.
+    from vocabulary_reference_glosses import load_review, original_meanings
+    gloss_rows = {r['identity']['id']: r for r in load_review()['rows']}
     data = copy.deepcopy(data)
     existing = {e["id"]: e for e in data["entries"]}
     planned_ids = {e["id"] for e in planned}
@@ -178,7 +182,8 @@ def apply(data, planned):
         old = existing.get(entry["id"])
         if old:
             # Later sentence/audio enrichment must survive replay of this import.
-            if any(old.get(k) != v for k, v in entry.items() if k not in {"examples", "audio", "updatedAt"}):
+            if any((original_meanings(old, gloss_rows) if k == 'meanings' else old.get(k)) != v
+                   for k, v in entry.items() if k not in {"examples", "audio", "updatedAt"}):
                 raise ValueError("Changed imported lexical record; refusing to overwrite: " + entry["id"])
         else:
             if entry["simplified"] in other_forms:

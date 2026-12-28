@@ -1,5 +1,15 @@
 # Audit and review reports
 
+[Reference-only word translations](vocabulary-reference-glosses.json) accounts
+for 168 exact vocabulary records: 73 applied English prefixes, 88 existing variant
+translations, five already-English abbreviations and two naming functions.
+Original dictionary notes follow every new prefix; IDs/readings/audio/examples
+stay intact. Generate/check with `python scripts/vocabulary_reference_glosses.py
+--write` / `--check`; see the
+[source and regeneration guide](../importer/data/vocabulary-glosses/README.md).
+Review/report fingerprints canonicalize UTF-8 CRLF to LF only; the pinned dictionary
+gzip is exact-byte SHA-256 provenance, without normalization.
+
 [Preferred Sound chart recordings](pinyin-preferred-audio.json) records the
 owner-requested Yue Tan preference: 854 exact source-index-checked single-character
 word recordings take priority over the unchanged original chart clips; 434

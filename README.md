@@ -16,6 +16,7 @@ Start with [catalog.md](public/data/catalog.md) for the split glyph catalogue, J
 | `public/data/hanzi-writer-data/` | [Self-hosted stroke outlines, source checksums and regeneration](public/data/hanzi-writer-data/README.md) |
 | `public/data/word-frequency.json` | [Independent SUBTLEX/Chipola word-frequency handoff](public/data/WORD_FREQUENCY.md), separate from HSK curriculum metadata |
 | `src/data/` | [Data imported through TypeScript](src/data/README.md) |
+| Reference-only word translations | [Source-bound English prefixes and regeneration](importer/data/vocabulary-glosses/README.md) |
 | `src/assets/mnemonics/` | [Memory pictures and their naming](src/assets/mnemonics/README.md) |
 | `importer/data/` | [Importer-only source inputs](importer/data/README.md) |
 | `importer/data/stroke-names/` | [Pinned stroke-name libraries and reference downloads](importer/data/stroke-names/README.md) and [missing-name audit](reports/missing-stroke-names.md) |

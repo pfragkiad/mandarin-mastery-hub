@@ -48,7 +48,7 @@ The runtime file exports only exact app headword matches, keeping it below 10 MB
 
 The supplied context's approximate claims should not be used as data: for example, 啥 is word rank #726 in SUBTLEX and #326 in Chipola, not top 50–300. See measured values above rather than assuming any relationship between HSK ordering and corpus ordering.
 
-Runtime: `public/data/word-frequency.json` (5,276,289 bytes), SHA-256 `e8221d55d10da563bf4b50bb5b3be370487a32a11d1ccbf76bd0a5877fa1b0e0`.
+Runtime: `public/data/word-frequency.json` (5,276,289 bytes), SHA-256 `04c7a3a0554fa4000b990aa2103c3b1e218c067cc7fb9a23025cafc5504f2e0b`.
 
 Source metadata and original attribution/reuse notices remain in the runtime JSON. Full input bindings, missing forms/record IDs and examples are in [word-import.json](word-import.json). The frontend contract is in [WORD_FREQUENCY.md](../../public/data/WORD_FREQUENCY.md).
 

@@ -23,8 +23,8 @@
       "bytes": 1431984
     },
     "src/data/vocabulary/unlevelled.json": {
-      "sha256": "5b5de8a5b9fb85c24451b2a7fd1142d1fb831ad62dc9b40859c93ff4b528486d",
-      "bytes": 3032350
+      "sha256": "f6f8dd8976e7a5872774b4c0c694ce9ae089cae084d20e55e1b908e32fe78d2c",
+      "bytes": 3034929
     },
     "src/data/vocabulary/level-2.json": {
       "sha256": "fee68fbb550ddd8020d70fed8bf9b434f1a261919d9257e049841a69ad5eedcc",
@@ -51,16 +51,16 @@
       "bytes": 4917697
     },
     "src/data/vocabulary/level-7-part-1.json": {
-      "sha256": "2824470925d91d85bf9b6254626339bae20db3e8c624eccea1ad2519582877d3",
-      "bytes": 7533972
+      "sha256": "928d93ff5973b27649dfc4f3eec3944a8cfc65012848de853b6a1eb06b4ad07f",
+      "bytes": 7534503
     },
     "src/data/vocabulary/level-7-part-2.json": {
-      "sha256": "c67785b3fb834d280f807384c0764388dbef286060731abe8fe6d17f17e43f64",
-      "bytes": 7314381
+      "sha256": "b2503236093222b97d150c5a245969976f546891e451841006cbbf1706232498",
+      "bytes": 7314827
     },
     "src/data/vocabulary/level-7-part-3.json": {
-      "sha256": "e2711ab19b0ae8badf0d99a09e2b55b0643beadfe73ac1b037038259922af80e",
-      "bytes": 7782593
+      "sha256": "207ca4a1387de6540a4a72b884ac1221acb95ed45127339fd566590b7d2a9a65",
+      "bytes": 7783436
     }
   },
   "sourceManifestSha256": "fb6bf2d86a1e4d75eda2e0b08c32a290a53a03d8a11e73ea18112b027af18679",
@@ -2465,7 +2465,7 @@
   ],
   "runtime": {
     "path": "public/data/word-frequency.json",
-    "sha256": "e8221d55d10da563bf4b50bb5b3be370487a32a11d1ccbf76bd0a5877fa1b0e0",
+    "sha256": "04c7a3a0554fa4000b990aa2103c3b1e218c067cc7fb9a23025cafc5504f2e0b",
     "bytes": 5276289
   }
 }
