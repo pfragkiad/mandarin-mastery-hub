@@ -18,6 +18,19 @@ The HSK and audio importers use `scripts/vocabulary-store.mjs` or
 `scripts/vocabulary_store.py` to read and write the same shape. A `.json` path
 passed to an importer remains a single combined file. Preserve record IDs,
 source metadata, examples, and CDN audio attachments when updating the data.
+After vocabulary/audio imports, regenerate and check the exact Yue Tan Sound
+chart preferences with `python scripts/import-preferred-pinyin-audio.py --write`
+and `--check`; see [the pinyin data guide](../pinyin/README.md).
+The [owner's whole-word listening review](../../../importer/data/hsk-audio/pinyin-word-listening-review.json)
+accepts four exactly bound full-tone/neutral-tone variants. It preserves current
+entry IDs, meanings and original source tuples. The [application layer](../../../importer/data/hsk-audio/pinyin-application-review.json)
+now applies the owner's preferred pinyin/tokens and exact reading-qualified audio
+to the actual parts, including five removed mismatching attachments. The fourth
+listening batch also adds explicit neutral/full-tone alternatives for 买卖, 媳妇,
+费用 and 教训, qualifies each recording and changes 教训 word tokens to jiàoxun. Reapply with
+`python scripts/import-preferred-pinyin-audio.py --write` after base/audio imports
+before summary/search/public-data/frequency regeneration. Check the [review report](../../../reports/pinyin-word-listening-review.json)
+before treating those historical source-label differences as new recording errors.
 Writers clean up only obsolete level parts and preserve auxiliary JSON sidecars.
 Tatoeba examples use the owner's Pass-only AI selection: 574 unchanged original
 examples plus 60 additional source pairs and 445 later application-checked Pass

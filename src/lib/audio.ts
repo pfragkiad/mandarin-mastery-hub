@@ -6,9 +6,10 @@
 import { readingKey } from './reading-groups';
 import { adminAccessCode } from './admin-access';
 import { pinyinNumbered } from './pinyin-tones';
+import { loadPinyinRecordings } from './pinyin-guide';
 import wordRecordingConflicts from '@/data/pinyin/word-recording-conflicts.json';
 
-export type AudioAttachment = { url: string; source: string; license: string; recordingKind?: string | null; /** Names the record a borrowed recording was made for (the stroke ㇒ playing the radical 丿's syllable clip), so the credit survives into the candidate label. */ via?: string };
+export type AudioAttachment = { url: string; source: string; license: string; recordingKind?: string | null; /** Exact owner-reviewed pronunciation in this clip, when recorded. */ reading?: string; /** Names the record a borrowed recording was made for (the stroke ㇒ playing the radical 丿's syllable clip), so the credit survives into the candidate label. */ via?: string };
 export type CharacterReadingAudio = AudioAttachment & { glyph: string; reading: string };
 /** `alternativeAudio` holds recordings recorded for a different glyph that say this exact
  *  syllable and tone (a stroke's reading and its matching Kangxi radical). They are offered
@@ -87,7 +88,11 @@ export type PronunciationSpeed = boolean | 'slowest';
 export const pronunciationRate = (speed: PronunciationSpeed = false) => speed === 'slowest' ? SLOWEST_RATE : speed === true ? SLOW_RATE : NORMAL_RATE;
 export const clampRate = (rate: number) => Math.min(RATE_MAX, Math.max(RATE_MIN, Number.isFinite(rate) ? rate : NORMAL_RATE));
 
-const recordingLabel = (a: AudioAttachment) => `Recording${a.via ? ` · ${a.via}` : ''}`;
+const recordingLabel = (a: AudioAttachment) => `Recording${a.reading ? ` · ${a.reading}` : ''}${a.via ? ` · ${a.via}` : ''}`;
+/** A reviewed primary clip cannot be relabeled as another displayed alternative.
+ * Spaces in word pinyin do not change syllables; tones and senses stay distinct. */
+const attachedReadingMatches = (req: AudioRequest) => !req.audio?.reading || !req.reading ||
+  req.reading.split('/').some(reading => readingKey(reading).replace(/\s/g, '') === readingKey(req.audio!.reading!).replace(/\s/g, ''));
 
 /** Erhua's written -r is a non-syllabic ending. Speaking the glyph by itself
  * would produce ér (or the letter name), so browser TTS cannot model this use. */
@@ -119,9 +124,8 @@ let syllableRecordings: Map<string, AudioAttachment> | null = null;
 let syllableLoading: Promise<void> | null = null;
 /** Loads the Sound chart recording manifest once (lazy chunk, outside page bundles). */
 export function loadSyllableRecordings(): Promise<void> {
-  syllableLoading ??= import('@/data/pinyin/audio.json').then(module => {
-    const data = module.default;
-    syllableRecordings = new Map(Object.entries(data.recordings).map(([id, r]) => [id, { url: r.url, source: `${data.source.name} / Chen Wang`, license: data.source.license, recordingKind: 'syllable' }]));
+  syllableLoading ??= loadPinyinRecordings().then(data => {
+    syllableRecordings = new Map(Object.entries(data.recordings).map(([id, r]) => [id, { url: r.url, source: r.source ?? `${data.source.name} / Chen Wang`, license: r.license ?? data.source.license, recordingKind: r.recordingKind ?? 'syllable' }]));
     if (typeof window !== 'undefined') window.dispatchEvent(new Event(ttsChangeEvent));
   }).catch(() => { syllableLoading = null; });
   return syllableLoading;
@@ -131,7 +135,7 @@ export function loadSyllableRecordings(): Promise<void> {
  * attachment or a source-conflicting one, with no exact character recording to use instead. */
 function syllableId(req: AudioRequest): string | null {
   if (!req.reading || Array.from(req.text).length !== 1) return null;
-  if (req.audio?.url && !sourceConflict(req)) return null;
+  if (req.audio?.url && attachedReadingMatches(req) && !sourceConflict(req)) return null;
   if (req.characterAudio?.some(c => c.glyph === req.text && readingKey(c.reading) === readingKey(req.reading!))) return null;
   const id = pinyinNumbered(req.reading.normalize('NFC').trim());
   return /^[a-zü]+[1-4]$/.test(id) && !quarantinedSyllables.has(id) ? id : null;
@@ -146,7 +150,7 @@ export function audioCandidates(req: AudioRequest): AudioCandidate[] {
     ? req.characterAudio?.find(c => c.glyph === req.text && readingKey(c.reading) === readingKey(req.reading!)) ?? null : null;
   const replacement = exact ?? syllable;
   const setAside = sourceConflict(req) && replacement !== null && replacement.url !== req.audio?.url;
-  const attachment = setAside ? null : req.audio;
+  const attachment = setAside || !attachedReadingMatches(req) ? null : req.audio;
   if (attachment?.url) list.push({ kind: 'recording', tier: 'attached', attachment, label: recordingLabel(attachment) });
   const glyphs = Array.from(req.text);
   if (glyphs.length === 1 && req.reading) {

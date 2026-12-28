@@ -1,0 +1,356 @@
+{
+  "schemaVersion": 1,
+  "reviewer": "owner",
+  "reviewedAt": "2026-12-28",
+  "scope": "Owner identifies the actual pronunciation in four exact linked upstream clips. Matching recordings remain attached only to their recorded reading; an observed primary alternative does not certify the other alternative. Separate neutral-reading entries retain their original readings and meanings while their mismatching attachments are set aside. This does not declare full-tone forms invalid in every region or authorize regional/sense inheritance. Original attachments remain archived here. The legacy 谁 CDN attachment is an index association, not newly byte-certified. Fourth batch: 买卖 mǎimài, 媳妇 xífù, 费用 fèiyòng, 教训 jiàoxun are owner-confirmed clips. Individually cited dictionary entries support full-tone and neutral-final variants for these exact unchanged lexical tuples. Both forms become visible in actual vocabulary data, with neutral forms leading and each clip qualified by its observed reading. 教训 word-context tokens change to neutral xun; sentence readings are not inferred from a word recording.",
+  "sourceIndex": {
+    "path": "importer/data/hsk-audio/cmn-caen-tan-index.xml.bz2",
+    "sha256": "59052c11fcdfd0f0f21fcaf9618371f269f4a0228eaed920c3923e827f8d81a6"
+  },
+  "reviews": [
+    {
+      "word": "谁",
+      "observedReading": "shéi",
+      "sourceFiles": [
+        {
+          "reading": "sheí",
+          "file": "cmn-26ca4504.mp3"
+        }
+      ],
+      "reviewedMedia": {
+        "url": "https://fsi-languages.yojik.eu/audiocollections/detailled/cmn-caen-tan/mp3/cmn-26ca4504.mp3",
+        "bytes": 9601,
+        "sha256": "6e308b3379c01bc4ffdf73aa198d93d9c6548a80e52627116635ffced122ce5b"
+      },
+      "bindings": [
+        {
+          "entryId": "e14e979e-4882-4b9b-af5a-e9895ba09048",
+          "reading": "shéi / shuí",
+          "meanings": [
+            "who"
+          ],
+          "originalAudio": {
+            "url": "/__l5e/assets-v1/04b2b469-31b5-4b53-aaaf-f382f8481411/cmn-808cfdb76fb0.mp3",
+            "source": "audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan",
+            "license": "CC BY-SA 3.0 US",
+            "recordingKind": "word"
+          },
+          "action": "retain",
+          "unverifiedReadings": [
+            "shuí"
+          ]
+        }
+      ]
+    },
+    {
+      "word": "熟",
+      "observedReading": "shú",
+      "sourceFiles": [
+        {
+          "reading": "shú",
+          "file": "cmn-5e85ae2f.mp3"
+        }
+      ],
+      "reviewedMedia": {
+        "url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/hsk/cmn-%E7%86%9F.mp3",
+        "bytes": 8776,
+        "sha256": "f8b511e5bf6a16a18c3ce1647b07f3d0ebb1a2fe7beef9c5a32a5565cce77eb0"
+      },
+      "bindings": [
+        {
+          "entryId": "9fdc742e-6d7b-5027-8834-ee8644981655",
+          "reading": "shú/shóu",
+          "meanings": [
+            "ripe",
+            "cooked",
+            "familiar"
+          ],
+          "originalAudio": {
+            "url": "/__l5e/assets-v1/af19bfcb-7e22-4fa9-83a3-dbe9ab772a4c/missing-v3-f8b511e5bf6a16a1.mp3",
+            "recordingKind": "word",
+            "source": "Shtooka cmn-caen-tan",
+            "speaker": "Yue Tan",
+            "license": "CC BY-SA 3.0 US",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/"
+          },
+          "action": "retain",
+          "unverifiedReadings": [
+            "shóu"
+          ]
+        }
+      ]
+    },
+    {
+      "word": "精神",
+      "observedReading": "jīngshén",
+      "sourceFiles": [
+        {
+          "reading": "jīngshén",
+          "file": "cmn-4543d88e.mp3"
+        }
+      ],
+      "reviewedMedia": {
+        "url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/hsk/cmn-%E7%B2%BE%E7%A5%9E.mp3",
+        "bytes": 11492,
+        "sha256": "ac4fd6ef8fc44435b9e3e972430bf28bfff796ff8c0f58e96e577ec5d1714f98"
+      },
+      "bindings": [
+        {
+          "entryId": "89675cda-481b-5aae-b640-b9b3529880a3",
+          "reading": "jīngshen",
+          "meanings": [
+            "vigor"
+          ],
+          "originalAudio": {
+            "url": "/__l5e/assets-v1/ce192198-45fd-4ad5-8b6b-ed8a564361e5/hsk7-ac4fd6ef8fc44435.mp3",
+            "recordingKind": "word",
+            "source": "Shtooka cmn-caen-tan",
+            "speaker": "Yue Tan",
+            "license": "CC BY-SA 3.0 US",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/"
+          },
+          "action": "set-aside-for-reading"
+        },
+        {
+          "entryId": "7db64ded-3e1e-5198-bb09-5f4374406795",
+          "reading": "jīngshén",
+          "meanings": [
+            "spirit",
+            "mind",
+            "consciousness",
+            "thought"
+          ],
+          "originalAudio": {
+            "url": "/__l5e/assets-v1/ce192198-45fd-4ad5-8b6b-ed8a564361e5/hsk7-ac4fd6ef8fc44435.mp3",
+            "source": "audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan",
+            "license": "CC BY-SA 3.0 US",
+            "recordingKind": "word"
+          },
+          "action": "retain"
+        }
+      ]
+    },
+    {
+      "word": "地道",
+      "observedReading": "dìdào",
+      "sourceFiles": [
+        {
+          "reading": "dìdào",
+          "file": "cmn-13622fc2.mp3"
+        }
+      ],
+      "reviewedMedia": {
+        "url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/hsk/cmn-%E5%9C%B0%E9%81%93.mp3",
+        "bytes": 10030,
+        "sha256": "d5e3d38d0c49a9e6889acf7be3393937607171c18ccc90cd29304816d059c979"
+      },
+      "bindings": [
+        {
+          "entryId": "67fabf65-98a8-5df3-bd51-ae78cf87edb3",
+          "reading": "dìdao",
+          "meanings": [
+            "authentic",
+            "idiomatic",
+            "genuine"
+          ],
+          "originalAudio": {
+            "url": "/__l5e/assets-v1/3d04f110-c277-4632-a412-1613c14218e2/hsk7-d5e3d38d0c49a9e6.mp3",
+            "recordingKind": "word",
+            "source": "Shtooka cmn-caen-tan",
+            "speaker": "Yue Tan",
+            "license": "CC BY-SA 3.0 US",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/"
+          },
+          "action": "set-aside-for-reading"
+        },
+        {
+          "entryId": "a15ee8ac-46ea-5618-8284-db00c0564d95",
+          "reading": "dìdào",
+          "meanings": [
+            "tunnel",
+            "causeway"
+          ],
+          "originalAudio": {
+            "url": "/__l5e/assets-v1/3d04f110-c277-4632-a412-1613c14218e2/hsk7-d5e3d38d0c49a9e6.mp3",
+            "source": "audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan",
+            "license": "CC BY-SA 3.0 US",
+            "recordingKind": "word"
+          },
+          "action": "retain"
+        }
+      ]
+    },
+    {
+      "word": "买卖",
+      "observedReading": "mǎimài",
+      "sourceFiles": [
+        {
+          "reading": "mǎimài",
+          "file": "cmn-04da1ef4.mp3"
+        }
+      ],
+      "reviewedMedia": {
+        "url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/hsk/cmn-%E4%B9%B0%E5%8D%96.mp3",
+        "bytes": 11074,
+        "sha256": "de0494427c330acfcd24362003edd5bdc7759efcd1b10e057605e333b6c49fa7"
+      },
+      "dictionaryEvidence": [
+        {
+          "name": "Wiktionary: 買賣",
+          "url": "https://en.wiktionary.org/wiki/%E8%B2%B7%E8%B3%A3",
+          "headword": "買賣",
+          "reading": "mǎimai / mǎimài",
+          "scope": "Entry explicitly maps the simplified headword and lists full-tone and toneless-final Mandarin variants. Applies only to this entry and its unchanged recorded meanings; no other sense or regional identity is inherited."
+        }
+      ],
+      "bindings": [
+        {
+          "entryId": "5a62ac30-dd57-5793-a3da-b510abd3f417",
+          "reading": "mǎimai",
+          "meanings": [
+            "buying and selling"
+          ],
+          "originalAudio": {
+            "url": "/__l5e/assets-v1/9bc8bee5-d91c-4338-a328-b34c68cd611f/missing-v3-de0494427c330acf.mp3",
+            "recordingKind": "word",
+            "source": "Shtooka cmn-caen-tan",
+            "speaker": "Yue Tan",
+            "license": "CC BY-SA 3.0 US",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/"
+          },
+          "action": "retain-as-reviewed-variant"
+        }
+      ]
+    },
+    {
+      "word": "媳妇",
+      "observedReading": "xífù",
+      "sourceFiles": [
+        {
+          "reading": "xífù",
+          "file": "cmn-e6b35276.mp3"
+        }
+      ],
+      "reviewedMedia": {
+        "url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/hsk/cmn-%E5%AA%B3%E5%A6%87.mp3",
+        "bytes": 11492,
+        "sha256": "d1e9accd126236884f07c1e4838ced04d70a7f58580a5bdd1d1b722085b948f4"
+      },
+      "dictionaryEvidence": [
+        {
+          "name": "Wiktionary: 媳婦",
+          "url": "https://en.wiktionary.org/wiki/%E5%AA%B3%E5%A9%A6",
+          "headword": "媳婦",
+          "reading": "xífu / xífù",
+          "scope": "Entry explicitly maps the simplified headword and lists full-tone and toneless-final Mandarin variants. Applies only to this entry and its unchanged recorded meanings; no other sense or regional identity is inherited."
+        }
+      ],
+      "bindings": [
+        {
+          "entryId": "5c097aed-a909-5689-b835-5d34fe1ef940",
+          "reading": "xífu",
+          "meanings": [
+            "(dialect) wife",
+            "(dialect) young married woman"
+          ],
+          "originalAudio": {
+            "url": "/__l5e/assets-v1/3b2fd8b6-da1e-4328-9db0-76564499739b/missing-v3-d1e9accd12623688.mp3",
+            "recordingKind": "word",
+            "source": "Shtooka cmn-caen-tan",
+            "speaker": "Yue Tan",
+            "license": "CC BY-SA 3.0 US",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/"
+          },
+          "action": "retain-as-reviewed-variant"
+        }
+      ]
+    },
+    {
+      "word": "费用",
+      "observedReading": "fèiyòng",
+      "sourceFiles": [
+        {
+          "reading": "fèiyòng",
+          "file": "cmn-af653569.mp3"
+        }
+      ],
+      "reviewedMedia": {
+        "url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/hsk/cmn-%E8%B4%B9%E7%94%A8.mp3",
+        "bytes": 11074,
+        "sha256": "92204416cd87240e0c34d3fac189301a2f4a18155a38ec48de19e2b4cb2f82b2"
+      },
+      "dictionaryEvidence": [
+        {
+          "name": "Wiktionary: 費用",
+          "url": "https://en.wiktionary.org/wiki/%E8%B2%BB%E7%94%A8",
+          "headword": "費用",
+          "reading": "fèiyong / fèiyòng",
+          "scope": "Entry explicitly maps the simplified headword and lists full-tone and toneless-final Mandarin variants. Applies only to this entry and its unchanged recorded meanings; no other sense or regional identity is inherited."
+        }
+      ],
+      "bindings": [
+        {
+          "entryId": "ec0992a6-35ad-59bb-8ea7-04e2b67efd92",
+          "reading": "fèiyong",
+          "meanings": [
+            "fee",
+            "expense"
+          ],
+          "originalAudio": {
+            "url": "/__l5e/assets-v1/a1c3f6c6-3366-46ed-aa0f-fed8bc8ae619/missing-v3-92204416cd87240e.mp3",
+            "recordingKind": "word",
+            "source": "Shtooka cmn-caen-tan",
+            "speaker": "Yue Tan",
+            "license": "CC BY-SA 3.0 US",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/"
+          },
+          "action": "retain-as-reviewed-variant"
+        }
+      ]
+    },
+    {
+      "word": "教训",
+      "observedReading": "jiàoxun",
+      "sourceFiles": [
+        {
+          "reading": "jiàoxun",
+          "file": "cmn-97639058.mp3"
+        }
+      ],
+      "reviewedMedia": {
+        "url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/hsk/cmn-%E6%95%99%E8%AE%AD.mp3",
+        "bytes": 10030,
+        "sha256": "b99929638b15a8d58aaffb6e8f2d5d66cb252b886d5cf560807ebd710a35ab80"
+      },
+      "dictionaryEvidence": [
+        {
+          "name": "Wiktionary: 教訓",
+          "url": "https://en.wiktionary.org/wiki/%E6%95%99%E8%A8%93",
+          "headword": "教訓",
+          "reading": "jiàoxun / jiàoxùn",
+          "scope": "Entry explicitly maps the simplified headword and lists full-tone and toneless-final Mandarin variants. Applies only to this entry and its unchanged recorded meanings; no other sense or regional identity is inherited."
+        }
+      ],
+      "bindings": [
+        {
+          "entryId": "ecd3543f-3003-5214-8351-521efd590d16",
+          "reading": "jiàoxùn",
+          "meanings": [
+            "to provide guidance",
+            "to lecture sb",
+            "to upbraid"
+          ],
+          "originalAudio": {
+            "url": "/__l5e/assets-v1/0308a6ad-c014-4b24-8543-8b45c22bca8e/missing-v3-b99929638b15a8d5.mp3",
+            "recordingKind": "word",
+            "source": "Shtooka cmn-caen-tan",
+            "speaker": "Yue Tan",
+            "license": "CC BY-SA 3.0 US",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/"
+          },
+          "action": "retain-as-reviewed-variant"
+        }
+      ]
+    }
+  ]
+}

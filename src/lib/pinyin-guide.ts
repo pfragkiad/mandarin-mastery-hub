@@ -14,7 +14,9 @@
 export type Tone = 1 | 2 | 3 | 4 | 5;
 export const SPOKEN_TONES = [1, 2, 3, 4] as const;
 export type PinyinSyllable = { base: string; initial: string | null; final: string; tones: Tone[]; note: string | null };
-export type PinyinRecording = { url: string; ms: number };
+/** Existing word attachments have no measured duration here; never borrow the
+ * original syllable clip's duration or its speaker/licence for a preferred clip. */
+export type PinyinRecording = { url: string; ms?: number; source?: string; license?: string; recordingKind?: string };
 /** A neutral-tone sound: the exact recording of one single-character word read in that toneless syllable. */
 export type NeutralRecording = PinyinRecording & { word: string; reading: string; entryId: string | null; hskIndex: number | null; source: string; license: string; recordingKind: string; alsoRecordedIn?: string[] };
 export type PinyinSource = { name: string; url: string; license: string; [key: string]: unknown };
@@ -308,16 +310,27 @@ export function loadSyllableInventory(): Promise<PinyinSyllable[]> {
   return inventoryLoading;
 }
 
-/** Lazily load both sidecars so ~1,300 recording entries never enter page bundles. */
+/** One lazy recording handoff for chart playback and shared pronunciation fallback.
+ * Exact source-index-checked word clips take priority; original clips stay intact. */
+let recordingLoading: Promise<{ source: PinyinData['audioSource']; recordings: Record<string, PinyinRecording> }> | null = null;
+export function loadPinyinRecordings() {
+  recordingLoading ??= Promise.all([import('@/data/pinyin/audio.json'), import('@/data/pinyin/preferred-audio.json')]).then(([audio, preferred]) => ({
+    source: audio.default.source,
+    recordings: { ...audio.default.recordings, ...preferred.default.recordings },
+  })).catch(error => { recordingLoading = null; throw error; });
+  return recordingLoading;
+}
+
+/** Lazily load the sidecars so recording entries never enter page bundles. */
 let loading: Promise<PinyinData> | null = null;
 export function loadPinyinData(): Promise<PinyinData> {
-  loading ??= Promise.all([import('@/data/pinyin/inventory.json'), import('@/data/pinyin/audio.json'), import('@/data/pinyin/neutral-audio.json')]).then(([inventory, audio, neutral]) => {
+  loading ??= Promise.all([import('@/data/pinyin/inventory.json'), loadPinyinRecordings(), import('@/data/pinyin/neutral-audio.json')]).then(([inventory, audio, neutral]) => {
     const data: PinyinData = {
       syllables: (inventory.default.syllables as PinyinSyllable[]),
-      recordings: audio.default.recordings as Record<string, PinyinRecording>,
+      recordings: audio.recordings,
       neutral: neutral.default.recordings as Record<string, NeutralRecording>,
       inventorySource: inventory.default.source,
-      audioSource: audio.default.source,
+      audioSource: audio.source,
     };
     const missing = missingRecordings(data);
     if (missing.length) throw new IncompletePinyinDataError(missing);
@@ -326,4 +339,4 @@ export function loadPinyinData(): Promise<PinyinData> {
   return loading;
 }
 // Dev only: drop the memoised sidecars when files change so an open tab never keeps an older recording list.
-if (import.meta.hot) import.meta.hot.on('vite:beforeUpdate', () => { loading = null; inventoryLoading = null; });
+if (import.meta.hot) import.meta.hot.on('vite:beforeUpdate', () => { loading = null; inventoryLoading = null; recordingLoading = null; });

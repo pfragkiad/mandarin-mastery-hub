@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { recordingFor, allSounds, randomRecordedSyllable, recordedTones, checkTyped, hasRecording, missingRecordings, matchesInitial, matchesSyllable, parsePinyin, soundAlikes, soundChartSummary, toneMark, type PinyinData } from './pinyin-guide';
+import { loadPinyinData, recordingFor, allSounds, randomRecordedSyllable, recordedTones, checkTyped, hasRecording, missingRecordings, matchesInitial, matchesSyllable, parsePinyin, soundAlikes, soundChartSummary, toneMark, type PinyinData } from './pinyin-guide';
 
 const rec = { url: '/x.mp3', ms: 900 };
 const data: PinyinData = {
@@ -61,6 +61,38 @@ describe('typed answers', () => {
 });
 
 describe('shipped pinyin sidecars', () => {
+  it('uses the owner-confirmed gē clip while retaining its original source label', async () => {
+    const data = await loadPinyinData();
+    expect(data.recordings['ge1']).toMatchObject({
+      word: '歌', reading: 'gē',
+      url: '/__l5e/assets-v1/96a0dd64-db3a-4f12-802c-ee97f11a8047/cmn-638fb020bd58.mp3',
+      sourceFiles: [{ reading: 'gēge', file: 'cmn-ad8978af.mp3' }],
+      listeningReview: { reviewer: 'owner', observedReading: 'gē', matchesExpectedReading: true },
+    });
+    const review = (await import('../../importer/data/hsk-audio/pinyin-listening-review.json')).default;
+    for (const row of review.reviews.slice(1)) {
+      const sound = parsePinyin(row.expectedReading)!;
+      expect(recordingFor(data, sound.base, sound.tone!)?.url).not.toBe(row.attachment.url);
+    }
+  });
+  it('prefers the exact Yue Tan clips while retaining uncovered sounds and neutral recordings', async () => {
+    const data = await loadPinyinData();
+    const preferred = (await import('@/data/pinyin/preferred-audio.json')).default.recordings;
+    const original = (await import('@/data/pinyin/audio.json')).default.recordings;
+    const neutral = (await import('@/data/pinyin/neutral-audio.json')).default.recordings;
+    expect(data.recordings['pa4']).toMatchObject({
+      word: '怕', reading: 'pà', speaker: 'Yue Tan',
+      url: '/__l5e/assets-v1/6e070dd8-e655-408a-b9f7-5be0a08f1444/hsk3-0e09ad48dd81999e.mp3',
+      license: 'CC BY-SA 3.0 US',
+    });
+    expect(missingRecordings(data)).toEqual([]);
+    expect(Object.keys(data.recordings)).toEqual(Object.keys(original));
+    for (const [id, clip] of Object.entries(original)) {
+      expect(data.recordings[id]).toEqual((preferred as Record<string, unknown>)[id] ?? clip);
+    }
+    expect(data.neutral).toEqual(neutral);
+    expect(data.recordings['pa4']?.url).not.toBe(data.recordings['pai4']?.url);
+  });
   it('have a recording for every attested tone 1–4 (incl. shang, sha, shi, xi, zhen)', async () => {
     const inventory = (await import('@/data/pinyin/inventory.json')).default;
     const audio = (await import('@/data/pinyin/audio.json')).default;

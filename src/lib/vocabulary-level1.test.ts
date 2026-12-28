@@ -10,6 +10,9 @@ const raw = readFileSync('importer/hsk/hsk3_level1_1.7.2.json', 'utf8');
 const source = JSON.parse(raw) as { data_version: string; taxonomy: { topics: { id: string; label: string }[] }; entries: { id: number; legacy_syllabus_id?: number; headword: string; pinyin: string; meaning_en: string; primary_topic_id: string; topic_ids: string[]; examples: { hanzi: string; pinyin: string; english: string; style: string; note: string; register: string }[] }[] };
 const inventory = new Set((JSON.parse(readFileSync('src/data/pinyin/inventory.json', 'utf8')) as { syllables: { base: string }[] }).syllables.map(s => s.base));
 const level1 = vocabularyData.entries.filter(e => e.hskLevel === 1);
+const pronunciationReview = JSON.parse(readFileSync('importer/data/hsk-audio/pinyin-application-review.json', 'utf8')).rows as {
+  entryId: string; recordedEntry: { pinyinDisplay: string }; applied: { pinyinDisplay: string };
+}[];
 
 describe('Versioned Level 1 handoff', () => {
   it('retains every exact headword identity, source meaning, reading and checksum', () => {
@@ -17,7 +20,9 @@ describe('Versioned Level 1 handoff', () => {
     for (const recorded of source.entries) {
       const entry = level1.find(e => e.hsk_index === recorded.id)!;
       expect(entry.simplified).toBe(recorded.headword);
-      expect(entry.pinyinDisplay).toBe(recorded.pinyin);
+      const applied = pronunciationReview.find(row => row.entryId === entry.id);
+      if (applied) expect(applied.recordedEntry.pinyinDisplay).toBe(recorded.pinyin);
+      expect(entry.pinyinDisplay).toBe(applied?.applied.pinyinDisplay ?? recorded.pinyin);
       expect(entry.meanings).toEqual(recorded.meaning_en.split(';').map(s => s.trim()).filter(Boolean));
       expect(entry.studyMetadata?.sourceSha256).toBe(createHash('sha256').update(raw).digest('hex'));
       expect(entry.contentStatus).toBe('draft');

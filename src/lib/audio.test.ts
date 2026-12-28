@@ -1,15 +1,21 @@
 import { readCatalog } from '@/test/catalog-fixture';
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
+import preferred from '@/data/pinyin/preferred-audio.json';
+import original from '@/data/pinyin/audio.json';
+
 import { audioCandidates, pickMandarinVoice, clampRate, SLOW_RATE, pronunciationRate, pronunciationAvailable, playPronunciation, loadSyllableRecordings } from './audio';
 import wordRecordingConflicts from '@/data/pinyin/word-recording-conflicts.json';
 import { characterAudioRequest, characterRecording, hydrateCatalog, isNeutralReading } from './catalog-store';
+const preferredById = preferred.recordings as Record<string, { url: string; source: string; license: string; recordingKind: string }>;
+const originalById = original.recordings as Record<string, { url: string }>;
+const selectedUrl = (id: string) => (preferredById[id] ?? originalById[id])!.url;
 const rec = { url: '/api/media/a.mp3', source: 'Shtooka', license: 'CC BY-SA 3.0 US', recordingKind: 'word' };
 const char = { url: '/api/media/zhong1.mp3', source: 'audio-cmn', license: 'CC BY-SA 3.0', recordingKind: 'syllable', glyph: '中', reading: 'zhōng' };
 describe('Audio fallback order', () => {
   const reportedZhi = { ...rec, url: '/__l5e/assets-v1/9c7c4d8f-ec3d-46b7-899a-a44aa7bf65c6/cmn-97e234dd55bd.mp3' };
   const reportedHai = { ...rec, url: '/__l5e/assets-v1/98dc819c-9845-4174-a9ed-d899133f5316/cmn-5d26e0f8d773.mp3' };
-  const syllable = (id: string) => ({ kind: 'recording', tier: 'character-reading', attachment: { url: expect.stringMatching(new RegExp(`/pinyin-${id}\\.mp3$`)), source: 'audio-cmn / Chen Wang', recordingKind: 'syllable' } });
+  const syllable = (id: string) => ({ kind: 'recording', tier: 'character-reading', attachment: { url: selectedUrl(id), source: preferredById[id]?.source ?? 'audio-cmn / Chen Wang', recordingKind: preferredById[id]?.recordingKind ?? 'syllable' } });
   it('keeps a source-conflicting clip until an exact recording of the reading is known', () => {
     expect(audioCandidates({ text: '只', reading: 'zhī', audio: reportedZhi })[0]).toMatchObject({ tier: 'attached', attachment: reportedZhi });
   });
@@ -41,6 +47,55 @@ describe('Audio fallback order', () => {
     await loadSyllableRecordings();
     expect(audioCandidates({ text: '还', reading: 'huán', audio: null })[0]).toMatchObject(syllable('huan2'));
     expect(audioCandidates({ text: '还', reading: 'huán', audio: null, characterAudio: [{ ...char, glyph: '还', reading: 'hái' }] })[0]).toMatchObject(syllable('huan2'));
+  });
+  it('uses the owner-approved Yue Tan pà clip with its own source and licence', async () => {
+    await loadSyllableRecordings();
+    expect(audioCandidates({ text: '帕', reading: 'pà' })[0]).toMatchObject({
+      kind: 'recording', attachment: {
+        url: '/__l5e/assets-v1/6e070dd8-e655-408a-b9f7-5be0a08f1444/hsk3-0e09ad48dd81999e.mp3',
+        source: 'audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan',
+        license: 'CC BY-SA 3.0 US', recordingKind: 'word',
+      },
+    });
+    expect(selectedUrl('pai4')).not.toBe(selectedUrl('pa4'));
+  });
+  it('retains the confirmed gē attachment despite the preserved conflicting source label', async () => {
+    await loadSyllableRecordings();
+    const confirmed = { ...rec, source: 'audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan',
+      url: '/__l5e/assets-v1/96a0dd64-db3a-4f12-802c-ee97f11a8047/cmn-638fb020bd58.mp3' };
+    expect(audioCandidates({ text: '歌', reading: 'gē', audio: confirmed })[0]).toMatchObject({
+      kind: 'recording', tier: 'attached', attachment: confirmed,
+    });
+  });
+  it('does not present the reviewed full-tone word clips as neutral-reading recordings', () => {
+    const fixtures = [
+      { file: 'level-5.json', id: '89675cda-481b-5aae-b640-b9b3529880a3', text: '精神', reading: 'jīngshen' },
+      { file: 'level-6-part-1.json', id: '67fabf65-98a8-5df3-bd51-ae78cf87edb3', text: '地道', reading: 'dìdao' },
+    ];
+    for (const fixture of fixtures) {
+      const entries = JSON.parse(readFileSync(`src/data/vocabulary/${fixture.file}`, 'utf8')) as { id: string; pinyinDisplay: string; audio: null }[];
+      const entry = entries.find(e => e.id === fixture.id)!;
+      expect(entry.pinyinDisplay).toBe(fixture.reading);
+      expect(entry.audio).toBeNull();
+      expect(audioCandidates({ text: fixture.text, reading: fixture.reading, audio: entry.audio }).map(c => c.kind)).toEqual(['tts']);
+    }
+  });
+  it('qualifies reviewed recordings by their actual reading and rejects other alternatives', async () => {
+    await loadSyllableRecordings();
+    const review = JSON.parse(readFileSync('importer/data/hsk-audio/pinyin-application-review.json', 'utf8')).rows as {
+      entryId: string; observedReading: string; recordedEntry: { simplified: string }; applied: { pinyinDisplay: string; audio: typeof rec & { reading?: string } | null };
+    }[];
+    for (const glyph of ['谁', '熟', '买卖', '媳妇', '费用', '教训']) {
+      const row = review.find(r => r.recordedEntry.simplified === glyph)!;
+      const request = { text: glyph, reading: row.applied.pinyinDisplay, audio: row.applied.audio };
+      expect(audioCandidates(request)[0]).toMatchObject({ tier: 'attached', label: `Recording · ${row.observedReading}` });
+      const secondary = row.applied.pinyinDisplay.split('/').map(s => s.trim()).find(s => s !== row.observedReading)!;
+      expect(audioCandidates({ ...request, reading: secondary }).some(c => c.kind === 'recording' && c.attachment.url === row.applied.audio!.url)).toBe(false);
+    }
+    const outside = review.find(r => r.recordedEntry.simplified === '外边')!;
+    expect(audioCandidates({ text: '外边', reading: outside.applied.pinyinDisplay, audio: outside.applied.audio })[0])
+      .toMatchObject({ label: 'Recording · wàibiān', tier: 'attached' });
+    expect(audioCandidates({ text: '外边', reading: 'wàibian', audio: outside.applied.audio }).map(c => c.kind)).toEqual(['tts']);
   });
   it('leaves unlisted attachments, multi-character words and toneless readings alone', async () => {
     await loadSyllableRecordings();
@@ -103,9 +158,9 @@ describe('Character recording lookup', () => {
   });
   it('returns the exact-reading recording only when the reading is known', () => {
     expect(characterRecording('中', 'zhōng')?.url).toBe('/api/media/zhong1.mp3');
-    expect(characterRecording('中', 'zhòng')?.url).toMatch(/pinyin-zhong4\.mp3$/);
+    expect(characterRecording('中', 'zhòng')?.url).toBe(selectedUrl('zhong4'));
     expect(characterRecording('中')).toBeNull();
-    expect(characterRecording('水', 'shuǐ')?.url).toMatch(/pinyin-shui3\.mp3$/);
+    expect(characterRecording('水', 'shuǐ')?.url).toBe(selectedUrl('shui3'));
   });
 });
 
@@ -147,13 +202,13 @@ describe('Neutral-tone character readings', () => {
     // The toned reading keeps its own syllable clip.
     expect(characterRecording('地', 'dì')?.url).toBe('/di4.mp3');
     // A toned reading never borrows the neutral recording: it plays its own exact syllable.
-    expect(characterRecording('吧', 'bā')?.url).toMatch(/pinyin-ba1\.mp3$/);
+    expect(characterRecording('吧', 'bā')?.url).toBe(selectedUrl('ba1'));
     // Exact word recordings supply le / a / la / wa and the three newly reviewed neutral readings.
     expect(characterRecording('了', 'le')?.url).toMatch(/missing-e2dafa559bf7224a\.mp3$/);
     expect(characterRecording('啊', 'a')?.url).toMatch(/missing-863b8ff6668e7500\.mp3$/);
     expect(characterRecording('啦', 'la')?.url).toMatch(/hsk6-6ba151632e3cadb6\.mp3$/);
     expect(characterRecording('哇', 'wa')?.url).toMatch(/missing-8f80d73d89eea3e0\.mp3$/);
-    expect(characterRecording('哇', 'wā')?.url).toMatch(/pinyin-wa1\.mp3$/);
+    expect(characterRecording('哇', 'wā')?.url).toBe(selectedUrl('wa1'));
     expect(characterRecording('过', 'guo')?.url).toMatch(/missing-9c307f8facc8ed33\.wav$/);
     expect(characterRecording('头', 'tou')?.url).toMatch(/missing-/);
     expect(characterRecording('子', 'zi')?.url).toMatch(/missing-/);

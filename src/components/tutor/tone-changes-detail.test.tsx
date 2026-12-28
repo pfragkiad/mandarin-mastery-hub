@@ -17,7 +17,10 @@ vi.mock('@/lib/admin-access', () => ({ useAdminAccess: () => adminMock.value }))
 vi.mock('./workspace', () => ({ useWorkspace: () => ({ preferences: { slow: sharedSpeed.slow }, setPreferences: sharedSpeed.setPreferences, saved: [] as string[], toggleSaved: vi.fn() }) }));
 vi.mock('@/lib/section-switch', () => ({ usePublishSections: vi.fn() }));
 vi.mock('./one-line-title', () => ({ useOneLineTitle: vi.fn() }));
-vi.mock('./source-info', () => ({ SourceInfo: () => null }));
+// Keep shared hint exports used by record footers while hiding source popovers.
+vi.mock('./source-info', async importOriginal => ({
+  ...await importOriginal<typeof import('./source-info')>(), SourceInfo: () => null,
+}));
 vi.mock('./sentence-section', () => ({ SentenceHints: ({ children }: { children: ReactNode }) => children, ExampleCardMeta: () => null }));
 vi.mock('./sound-example-glyph', () => ({ SoundExampleGlyph: ({ fallback }: { fallback: ReactNode }) => fallback }));
 vi.mock('./expandable-character-grid', () => ({ ExpandableCharacterGrid: ({ cards }: { cards: ReactNode[] }) => cards }));

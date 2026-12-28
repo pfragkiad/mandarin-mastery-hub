@@ -60,7 +60,7 @@ export function RadicalVariantEtymology({ familyId, formKey, reading }: { family
     const parsed = parsePinyin(reading);
     if (!pinyin || !parsed?.tone || !hasRecording(pinyin, parsed.base, parsed.tone)) return null;
     const clip = pinyin.recordings[soundId(parsed.base, parsed.tone)];
-    return clip ? { url: clip.url, source: pinyin.audioSource.name, license: pinyin.audioSource.license, recordingKind: 'syllable' } : null;
+    return clip ? { url: clip.url, source: clip.source ?? pinyin.audioSource.name, license: clip.license ?? pinyin.audioSource.license, recordingKind: clip.recordingKind ?? 'syllable' } : null;
   };
   useEffect(() => { let live = true; loadAudit().then(d => { if (live) setData(d); }).catch(() => undefined); return () => { live = false; }; }, []);
   const record = data?.variants.find(v => v.radicalId === familyId && v.formKey === formKey);

@@ -1,0 +1,975 @@
+{
+  "schemaVersion": 1,
+  "reviewer": "owner",
+  "reviewedAt": "2026-12-28",
+  "instruction": "Apply all listening reviews to actual application data, not only audit metadata. Preserve exact IDs, source records, meanings and source bytes. Neutral teaching forms lead; recorded sourced alternatives remain visible. Exact recording readings qualify playback; mismatching clips are removed from those reading/sense entries.",
+  "sourceReviews": [
+    "pinyin-listening-review.json",
+    "pinyin-word-listening-review.json",
+    "pinyin-reading-coverage-review.json"
+  ],
+  "rows": [
+    {
+      "entryId": "a66630e1-9e62-441c-b294-7035352198ad",
+      "observedReading": "gē",
+      "recordedEntry": {
+        "id": "a66630e1-9e62-441c-b294-7035352198ad",
+        "simplified": "歌",
+        "entryKind": "word",
+        "pinyinDisplay": "gē",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "歌",
+            "pinyin": "gē",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "song"
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/96a0dd64-db3a-4f12-802c-ee97f11a8047/cmn-638fb020bd58.mp3",
+          "source": "audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan",
+          "license": "CC BY-SA 3.0 US",
+          "recordingKind": "word"
+        }
+      },
+      "applied": {
+        "pinyinDisplay": "gē",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "歌",
+            "pinyin": "gē",
+            "reviewed": false
+          }
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/96a0dd64-db3a-4f12-802c-ee97f11a8047/cmn-638fb020bd58.mp3",
+          "source": "audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan",
+          "license": "CC BY-SA 3.0 US",
+          "recordingKind": "word",
+          "reading": "gē"
+        }
+      }
+    },
+    {
+      "entryId": "f1edeb1a-b87b-47b7-9da9-69accf1d2eb9",
+      "observedReading": "huàn",
+      "recordedEntry": {
+        "id": "f1edeb1a-b87b-47b7-9da9-69accf1d2eb9",
+        "simplified": "还",
+        "entryKind": "word",
+        "pinyinDisplay": "hái",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "还",
+            "pinyin": "hái",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "still",
+          "also"
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/98dc819c-9845-4174-a9ed-d899133f5316/cmn-5d26e0f8d773.mp3",
+          "source": "audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan",
+          "license": "CC BY-SA 3.0 US",
+          "recordingKind": "word"
+        }
+      },
+      "applied": {
+        "pinyinDisplay": "hái",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "还",
+            "pinyin": "hái",
+            "reviewed": false
+          }
+        ],
+        "audio": null
+      }
+    },
+    {
+      "entryId": "ed0d9145-b21f-4046-8a0f-a06187f9d3c0",
+      "observedReading": "na",
+      "recordedEntry": {
+        "id": "ed0d9145-b21f-4046-8a0f-a06187f9d3c0",
+        "simplified": "哪",
+        "entryKind": "word",
+        "pinyinDisplay": "nǎ",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "哪",
+            "pinyin": "nǎ",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "which"
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/1a8844e7-a43b-4f39-a203-35eff4e79a42/cmn-dd32c3731346.mp3",
+          "source": "audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan",
+          "license": "CC BY-SA 3.0 US",
+          "recordingKind": "word"
+        }
+      },
+      "applied": {
+        "pinyinDisplay": "nǎ",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "哪",
+            "pinyin": "nǎ",
+            "reviewed": false
+          }
+        ],
+        "audio": null
+      }
+    },
+    {
+      "entryId": "602ea2e6-b6d9-4827-8e22-41b23e44575d",
+      "observedReading": "zhǐ",
+      "recordedEntry": {
+        "id": "602ea2e6-b6d9-4827-8e22-41b23e44575d",
+        "simplified": "只",
+        "entryKind": "word",
+        "pinyinDisplay": "zhī",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "只",
+            "pinyin": "zhī",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "measure word for animals",
+          "only"
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/9c7c4d8f-ec3d-46b7-899a-a44aa7bf65c6/cmn-97e234dd55bd.mp3",
+          "source": "audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan",
+          "license": "CC BY-SA 3.0 US",
+          "recordingKind": "word"
+        }
+      },
+      "applied": {
+        "pinyinDisplay": "zhī",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "只",
+            "pinyin": "zhī",
+            "reviewed": false
+          }
+        ],
+        "audio": null
+      }
+    },
+    {
+      "entryId": "2bfd4583-6c98-43f6-9968-2b0eb3f27089",
+      "observedReading": "nàli",
+      "recordedEntry": {
+        "id": "2bfd4583-6c98-43f6-9968-2b0eb3f27089",
+        "simplified": "那里",
+        "entryKind": "word",
+        "pinyinDisplay": "nàlǐ",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "那",
+            "pinyin": "nà",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "里",
+            "pinyin": "lǐ",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "there"
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/cea55078-d179-420e-9cf8-082c6340c8b0/cmn-e0e372847e45.mp3",
+          "source": "audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan",
+          "license": "CC BY-SA 3.0 US",
+          "recordingKind": "word"
+        }
+      },
+      "applied": {
+        "pinyinDisplay": "nàli / nàlǐ",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "那",
+            "pinyin": "nà",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "里",
+            "pinyin": "li",
+            "reviewed": false
+          }
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/cea55078-d179-420e-9cf8-082c6340c8b0/cmn-e0e372847e45.mp3",
+          "source": "audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan",
+          "license": "CC BY-SA 3.0 US",
+          "recordingKind": "word",
+          "reading": "nàli"
+        }
+      }
+    },
+    {
+      "entryId": "f8890ce0-5a36-4ac5-9862-4d5d99f0ade0",
+      "observedReading": "wàibiān",
+      "recordedEntry": {
+        "id": "f8890ce0-5a36-4ac5-9862-4d5d99f0ade0",
+        "simplified": "外边",
+        "entryKind": "word",
+        "pinyinDisplay": "wàibian",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "外",
+            "pinyin": "wài",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "边",
+            "pinyin": "bian",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "outside"
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/191557ca-6b2d-4788-ac3d-8f2d31ebb379/cmn-4fe8fbb04e87.mp3",
+          "source": "audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan",
+          "license": "CC BY-SA 3.0 US",
+          "recordingKind": "word"
+        }
+      },
+      "applied": {
+        "pinyinDisplay": "wàibian / wàibiān",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "外",
+            "pinyin": "wài",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "边",
+            "pinyin": "bian",
+            "reviewed": false
+          }
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/191557ca-6b2d-4788-ac3d-8f2d31ebb379/cmn-4fe8fbb04e87.mp3",
+          "source": "audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan",
+          "license": "CC BY-SA 3.0 US",
+          "recordingKind": "word",
+          "reading": "wàibiān"
+        }
+      }
+    },
+    {
+      "entryId": "9077b44b-e5aa-423f-bbaf-09c817a71af4",
+      "observedReading": "xuésheng",
+      "recordedEntry": {
+        "id": "9077b44b-e5aa-423f-bbaf-09c817a71af4",
+        "simplified": "学生",
+        "entryKind": "word",
+        "pinyinDisplay": "xuéshēng",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "学",
+            "pinyin": "xué",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "生",
+            "pinyin": "shēng",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "student"
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/18f7c7c9-555e-485f-8003-5640c6bbc5a5/cmn-a3b8bd97eaaa.mp3",
+          "source": "audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan",
+          "license": "CC BY-SA 3.0 US",
+          "recordingKind": "word"
+        }
+      },
+      "applied": {
+        "pinyinDisplay": "xuésheng / xuéshēng",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "学",
+            "pinyin": "xué",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "生",
+            "pinyin": "sheng",
+            "reviewed": false
+          }
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/18f7c7c9-555e-485f-8003-5640c6bbc5a5/cmn-a3b8bd97eaaa.mp3",
+          "source": "audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan",
+          "license": "CC BY-SA 3.0 US",
+          "recordingKind": "word",
+          "reading": "xuésheng"
+        }
+      }
+    },
+    {
+      "entryId": "62d7bf52-f550-4639-9900-1a135fe16e0e",
+      "observedReading": "zhèli",
+      "recordedEntry": {
+        "id": "62d7bf52-f550-4639-9900-1a135fe16e0e",
+        "simplified": "这里",
+        "entryKind": "word",
+        "pinyinDisplay": "zhèlǐ",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "这",
+            "pinyin": "zhè",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "里",
+            "pinyin": "lǐ",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "here"
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/cad4a219-b140-42c2-8d38-522faa6a4469/cmn-88d205a45d7b.mp3",
+          "source": "audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan",
+          "license": "CC BY-SA 3.0 US",
+          "recordingKind": "word"
+        }
+      },
+      "applied": {
+        "pinyinDisplay": "zhèli / zhèlǐ",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "这",
+            "pinyin": "zhè",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "里",
+            "pinyin": "li",
+            "reviewed": false
+          }
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/cad4a219-b140-42c2-8d38-522faa6a4469/cmn-88d205a45d7b.mp3",
+          "source": "audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan",
+          "license": "CC BY-SA 3.0 US",
+          "recordingKind": "word",
+          "reading": "zhèli"
+        }
+      }
+    },
+    {
+      "entryId": "e14e979e-4882-4b9b-af5a-e9895ba09048",
+      "observedReading": "shéi",
+      "recordedEntry": {
+        "id": "e14e979e-4882-4b9b-af5a-e9895ba09048",
+        "simplified": "谁",
+        "entryKind": "word",
+        "pinyinDisplay": "shéi / shuí",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "谁",
+            "pinyin": "shéi",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "who"
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/04b2b469-31b5-4b53-aaaf-f382f8481411/cmn-808cfdb76fb0.mp3",
+          "source": "audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan",
+          "license": "CC BY-SA 3.0 US",
+          "recordingKind": "word"
+        }
+      },
+      "applied": {
+        "pinyinDisplay": "shéi / shuí",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "谁",
+            "pinyin": "shéi",
+            "reviewed": false
+          }
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/04b2b469-31b5-4b53-aaaf-f382f8481411/cmn-808cfdb76fb0.mp3",
+          "source": "audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan",
+          "license": "CC BY-SA 3.0 US",
+          "recordingKind": "word",
+          "reading": "shéi"
+        }
+      }
+    },
+    {
+      "entryId": "9fdc742e-6d7b-5027-8834-ee8644981655",
+      "observedReading": "shú",
+      "recordedEntry": {
+        "id": "9fdc742e-6d7b-5027-8834-ee8644981655",
+        "simplified": "熟",
+        "entryKind": "word",
+        "pinyinDisplay": "shú/shóu",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "熟",
+            "pinyin": "shú",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "ripe",
+          "cooked",
+          "familiar"
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/af19bfcb-7e22-4fa9-83a3-dbe9ab772a4c/missing-v3-f8b511e5bf6a16a1.mp3",
+          "recordingKind": "word",
+          "source": "Shtooka cmn-caen-tan",
+          "speaker": "Yue Tan",
+          "license": "CC BY-SA 3.0 US",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/"
+        }
+      },
+      "applied": {
+        "pinyinDisplay": "shú/shóu",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "熟",
+            "pinyin": "shú",
+            "reviewed": false
+          }
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/af19bfcb-7e22-4fa9-83a3-dbe9ab772a4c/missing-v3-f8b511e5bf6a16a1.mp3",
+          "recordingKind": "word",
+          "source": "Shtooka cmn-caen-tan",
+          "speaker": "Yue Tan",
+          "license": "CC BY-SA 3.0 US",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/",
+          "reading": "shú"
+        }
+      }
+    },
+    {
+      "entryId": "89675cda-481b-5aae-b640-b9b3529880a3",
+      "observedReading": "jīngshén",
+      "recordedEntry": {
+        "id": "89675cda-481b-5aae-b640-b9b3529880a3",
+        "simplified": "精神",
+        "entryKind": "word",
+        "pinyinDisplay": "jīngshen",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "精",
+            "pinyin": "jīng",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "神",
+            "pinyin": "shen",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "vigor"
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/ce192198-45fd-4ad5-8b6b-ed8a564361e5/hsk7-ac4fd6ef8fc44435.mp3",
+          "recordingKind": "word",
+          "source": "Shtooka cmn-caen-tan",
+          "speaker": "Yue Tan",
+          "license": "CC BY-SA 3.0 US",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/"
+        }
+      },
+      "applied": {
+        "pinyinDisplay": "jīngshen",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "精",
+            "pinyin": "jīng",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "神",
+            "pinyin": "shen",
+            "reviewed": false
+          }
+        ],
+        "audio": null
+      }
+    },
+    {
+      "entryId": "7db64ded-3e1e-5198-bb09-5f4374406795",
+      "observedReading": "jīngshén",
+      "recordedEntry": {
+        "id": "7db64ded-3e1e-5198-bb09-5f4374406795",
+        "simplified": "精神",
+        "entryKind": "word",
+        "pinyinDisplay": "jīngshén",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "精",
+            "pinyin": "jīng",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "神",
+            "pinyin": "shén",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "spirit",
+          "mind",
+          "consciousness",
+          "thought"
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/ce192198-45fd-4ad5-8b6b-ed8a564361e5/hsk7-ac4fd6ef8fc44435.mp3",
+          "source": "audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan",
+          "license": "CC BY-SA 3.0 US",
+          "recordingKind": "word"
+        }
+      },
+      "applied": {
+        "pinyinDisplay": "jīngshén",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "精",
+            "pinyin": "jīng",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "神",
+            "pinyin": "shén",
+            "reviewed": false
+          }
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/ce192198-45fd-4ad5-8b6b-ed8a564361e5/hsk7-ac4fd6ef8fc44435.mp3",
+          "source": "audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan",
+          "license": "CC BY-SA 3.0 US",
+          "recordingKind": "word",
+          "reading": "jīngshén"
+        }
+      }
+    },
+    {
+      "entryId": "67fabf65-98a8-5df3-bd51-ae78cf87edb3",
+      "observedReading": "dìdào",
+      "recordedEntry": {
+        "id": "67fabf65-98a8-5df3-bd51-ae78cf87edb3",
+        "simplified": "地道",
+        "entryKind": "word",
+        "pinyinDisplay": "dìdao",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "地",
+            "pinyin": "dì",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "道",
+            "pinyin": "dao",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "authentic",
+          "idiomatic",
+          "genuine"
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/3d04f110-c277-4632-a412-1613c14218e2/hsk7-d5e3d38d0c49a9e6.mp3",
+          "recordingKind": "word",
+          "source": "Shtooka cmn-caen-tan",
+          "speaker": "Yue Tan",
+          "license": "CC BY-SA 3.0 US",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/"
+        }
+      },
+      "applied": {
+        "pinyinDisplay": "dìdao",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "地",
+            "pinyin": "dì",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "道",
+            "pinyin": "dao",
+            "reviewed": false
+          }
+        ],
+        "audio": null
+      }
+    },
+    {
+      "entryId": "a15ee8ac-46ea-5618-8284-db00c0564d95",
+      "observedReading": "dìdào",
+      "recordedEntry": {
+        "id": "a15ee8ac-46ea-5618-8284-db00c0564d95",
+        "simplified": "地道",
+        "entryKind": "word",
+        "pinyinDisplay": "dìdào",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "地",
+            "pinyin": "dì",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "道",
+            "pinyin": "dào",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "tunnel",
+          "causeway"
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/3d04f110-c277-4632-a412-1613c14218e2/hsk7-d5e3d38d0c49a9e6.mp3",
+          "source": "audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan",
+          "license": "CC BY-SA 3.0 US",
+          "recordingKind": "word"
+        }
+      },
+      "applied": {
+        "pinyinDisplay": "dìdào",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "地",
+            "pinyin": "dì",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "道",
+            "pinyin": "dào",
+            "reviewed": false
+          }
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/3d04f110-c277-4632-a412-1613c14218e2/hsk7-d5e3d38d0c49a9e6.mp3",
+          "source": "audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan",
+          "license": "CC BY-SA 3.0 US",
+          "recordingKind": "word",
+          "reading": "dìdào"
+        }
+      }
+    },
+    {
+      "entryId": "5a62ac30-dd57-5793-a3da-b510abd3f417",
+      "observedReading": "mǎimài",
+      "recordedEntry": {
+        "id": "5a62ac30-dd57-5793-a3da-b510abd3f417",
+        "simplified": "买卖",
+        "entryKind": "word",
+        "pinyinDisplay": "mǎimai",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "买",
+            "pinyin": "mǎi",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "卖",
+            "pinyin": "mai",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "buying and selling"
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/9bc8bee5-d91c-4338-a328-b34c68cd611f/missing-v3-de0494427c330acf.mp3",
+          "recordingKind": "word",
+          "source": "Shtooka cmn-caen-tan",
+          "speaker": "Yue Tan",
+          "license": "CC BY-SA 3.0 US",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/"
+        }
+      },
+      "applied": {
+        "pinyinDisplay": "mǎimai / mǎimài",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "买",
+            "pinyin": "mǎi",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "卖",
+            "pinyin": "mai",
+            "reviewed": false
+          }
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/9bc8bee5-d91c-4338-a328-b34c68cd611f/missing-v3-de0494427c330acf.mp3",
+          "recordingKind": "word",
+          "source": "Shtooka cmn-caen-tan",
+          "speaker": "Yue Tan",
+          "license": "CC BY-SA 3.0 US",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/",
+          "reading": "mǎimài"
+        }
+      }
+    },
+    {
+      "entryId": "5c097aed-a909-5689-b835-5d34fe1ef940",
+      "observedReading": "xífù",
+      "recordedEntry": {
+        "id": "5c097aed-a909-5689-b835-5d34fe1ef940",
+        "simplified": "媳妇",
+        "entryKind": "word",
+        "pinyinDisplay": "xífu",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "媳",
+            "pinyin": "xí",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "妇",
+            "pinyin": "fu",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "(dialect) wife",
+          "(dialect) young married woman"
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/3b2fd8b6-da1e-4328-9db0-76564499739b/missing-v3-d1e9accd12623688.mp3",
+          "recordingKind": "word",
+          "source": "Shtooka cmn-caen-tan",
+          "speaker": "Yue Tan",
+          "license": "CC BY-SA 3.0 US",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/"
+        }
+      },
+      "applied": {
+        "pinyinDisplay": "xífu / xífù",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "媳",
+            "pinyin": "xí",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "妇",
+            "pinyin": "fu",
+            "reviewed": false
+          }
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/3b2fd8b6-da1e-4328-9db0-76564499739b/missing-v3-d1e9accd12623688.mp3",
+          "recordingKind": "word",
+          "source": "Shtooka cmn-caen-tan",
+          "speaker": "Yue Tan",
+          "license": "CC BY-SA 3.0 US",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/",
+          "reading": "xífù"
+        }
+      }
+    },
+    {
+      "entryId": "ec0992a6-35ad-59bb-8ea7-04e2b67efd92",
+      "observedReading": "fèiyòng",
+      "recordedEntry": {
+        "id": "ec0992a6-35ad-59bb-8ea7-04e2b67efd92",
+        "simplified": "费用",
+        "entryKind": "word",
+        "pinyinDisplay": "fèiyong",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "费",
+            "pinyin": "fèi",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "用",
+            "pinyin": "yong",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "fee",
+          "expense"
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/a1c3f6c6-3366-46ed-aa0f-fed8bc8ae619/missing-v3-92204416cd87240e.mp3",
+          "recordingKind": "word",
+          "source": "Shtooka cmn-caen-tan",
+          "speaker": "Yue Tan",
+          "license": "CC BY-SA 3.0 US",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/"
+        }
+      },
+      "applied": {
+        "pinyinDisplay": "fèiyong / fèiyòng",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "费",
+            "pinyin": "fèi",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "用",
+            "pinyin": "yong",
+            "reviewed": false
+          }
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/a1c3f6c6-3366-46ed-aa0f-fed8bc8ae619/missing-v3-92204416cd87240e.mp3",
+          "recordingKind": "word",
+          "source": "Shtooka cmn-caen-tan",
+          "speaker": "Yue Tan",
+          "license": "CC BY-SA 3.0 US",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/",
+          "reading": "fèiyòng"
+        }
+      }
+    },
+    {
+      "entryId": "ecd3543f-3003-5214-8351-521efd590d16",
+      "observedReading": "jiàoxun",
+      "recordedEntry": {
+        "id": "ecd3543f-3003-5214-8351-521efd590d16",
+        "simplified": "教训",
+        "entryKind": "word",
+        "pinyinDisplay": "jiàoxùn",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "教",
+            "pinyin": "jiào",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "训",
+            "pinyin": "xùn",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "to provide guidance",
+          "to lecture sb",
+          "to upbraid"
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/0308a6ad-c014-4b24-8543-8b45c22bca8e/missing-v3-b99929638b15a8d5.mp3",
+          "recordingKind": "word",
+          "source": "Shtooka cmn-caen-tan",
+          "speaker": "Yue Tan",
+          "license": "CC BY-SA 3.0 US",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/"
+        }
+      },
+      "applied": {
+        "pinyinDisplay": "jiàoxun / jiàoxùn",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "教",
+            "pinyin": "jiào",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "训",
+            "pinyin": "xun",
+            "reviewed": false
+          }
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/0308a6ad-c014-4b24-8543-8b45c22bca8e/missing-v3-b99929638b15a8d5.mp3",
+          "recordingKind": "word",
+          "source": "Shtooka cmn-caen-tan",
+          "speaker": "Yue Tan",
+          "license": "CC BY-SA 3.0 US",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/",
+          "reading": "jiàoxun"
+        }
+      }
+    }
+  ]
+}

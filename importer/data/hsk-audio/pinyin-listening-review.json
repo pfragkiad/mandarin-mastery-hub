@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "reviewer": "owner",
+  "reviewedAt": "2026-12-28",
+  "scope": "Owner listening observations of the four linked upstream Shtooka MP3s. The exact existing runtime attachment tuples are source-index associations; these observations do not newly certify byte equality of the CDN files, change lexical readings or authorize other clips. Original index labels remain unchanged.",
+  "sourceIndex": {
+    "path": "importer/data/hsk-audio/cmn-caen-tan-index.xml.bz2",
+    "sha256": "59052c11fcdfd0f0f21fcaf9618371f269f4a0228eaed920c3923e827f8d81a6"
+  },
+  "reviews": [
+    {
+      "entryId": "a66630e1-9e62-441c-b294-7035352198ad",
+      "word": "歌",
+      "expectedReading": "gē",
+      "observedReading": "gē",
+      "attachment": {
+        "url": "/__l5e/assets-v1/96a0dd64-db3a-4f12-802c-ee97f11a8047/cmn-638fb020bd58.mp3",
+        "source": "audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan",
+        "license": "CC BY-SA 3.0 US",
+        "recordingKind": "word"
+      },
+      "sourceFiles": [
+        {
+          "reading": "gēge",
+          "file": "cmn-ad8978af.mp3"
+        }
+      ],
+      "reviewedMedia": {
+        "url": "https://fsi-languages.yojik.eu/audiocollections/detailled/cmn-caen-tan/mp3/cmn-ad8978af.mp3",
+        "bytes": 9183,
+        "sha256": "3dc20efc30f9ae2a3e6db12931ecd863bf958e5eea83d293cff0bed7c0438e2a"
+      }
+    },
+    {
+      "entryId": "f1edeb1a-b87b-47b7-9da9-69accf1d2eb9",
+      "word": "还",
+      "expectedReading": "hái",
+      "observedReading": "huàn",
+      "attachment": {
+        "url": "/__l5e/assets-v1/98dc819c-9845-4174-a9ed-d899133f5316/cmn-5d26e0f8d773.mp3",
+        "source": "audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan",
+        "license": "CC BY-SA 3.0 US",
+        "recordingKind": "word"
+      },
+      "sourceFiles": [
+        {
+          "reading": "huàn",
+          "file": "cmn-c539f10b.mp3"
+        }
+      ],
+      "reviewedMedia": {
+        "url": "https://fsi-languages.yojik.eu/audiocollections/detailled/cmn-caen-tan/mp3/cmn-c539f10b.mp3",
+        "bytes": 9601,
+        "sha256": "9d6439ba0afdba8b7adb8aad71e58a726306557f6344fbc082cb2b6be1645df4"
+      }
+    },
+    {
+      "entryId": "ed0d9145-b21f-4046-8a0f-a06187f9d3c0",
+      "word": "哪",
+      "expectedReading": "nǎ",
+      "observedReading": "na",
+      "attachment": {
+        "url": "/__l5e/assets-v1/1a8844e7-a43b-4f39-a203-35eff4e79a42/cmn-dd32c3731346.mp3",
+        "source": "audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan",
+        "license": "CC BY-SA 3.0 US",
+        "recordingKind": "word"
+      },
+      "sourceFiles": [
+        {
+          "reading": "na",
+          "file": "cmn-3c075876.mp3"
+        }
+      ],
+      "reviewedMedia": {
+        "url": "https://fsi-languages.yojik.eu/audiocollections/detailled/cmn-caen-tan/mp3/cmn-3c075876.mp3",
+        "bytes": 8556,
+        "sha256": "68efe1f703e882de33835eb73144791f0739f7895008bf700de3e2194639e205"
+      }
+    },
+    {
+      "entryId": "602ea2e6-b6d9-4827-8e22-41b23e44575d",
+      "word": "只",
+      "expectedReading": "zhī",
+      "observedReading": "zhǐ",
+      "attachment": {
+        "url": "/__l5e/assets-v1/9c7c4d8f-ec3d-46b7-899a-a44aa7bf65c6/cmn-97e234dd55bd.mp3",
+        "source": "audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan",
+        "license": "CC BY-SA 3.0 US",
+        "recordingKind": "word"
+      },
+      "sourceFiles": [
+        {
+          "reading": "zhǐ",
+          "file": "cmn-da70052b.mp3"
+        }
+      ],
+      "reviewedMedia": {
+        "url": "https://fsi-languages.yojik.eu/audiocollections/detailled/cmn-caen-tan/mp3/cmn-da70052b.mp3",
+        "bytes": 10855,
+        "sha256": "a8b31c56bbd84880d733a69d1f867843ab6d3f98aafa0f879768425f5f6b9bd9"
+      }
+    }
+  ]
+}

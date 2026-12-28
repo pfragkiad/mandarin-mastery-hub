@@ -40,7 +40,12 @@ export function vocabularyToneExample(word: Word, syllables: PinyinSyllable[]): 
   const audio = word.audio;
   // Any attached human recording qualifies. Unrecorded words never promise a clip.
   if (!audio?.url || !audio.source || !audio.license) return null;
-  const pairing = alignPhrasePinyin(word.hanzi, word.pinyin, new Set(syllables.map(s => s.base)));
+  // A reviewed clip may record one explicit alternative of the word. Classify
+  // the heard pronunciation, keeping the card's preferred spelling separate.
+  const recordedReading = audio.reading ?? word.pinyin;
+  const key = (reading: string) => reading.trim().normalize('NFC').replace(/\s/g, '').toLowerCase();
+  if (audio.reading && !word.pinyin.split('/').some(reading => key(reading) === key(audio.reading!))) return null;
+  const pairing = alignPhrasePinyin(word.hanzi, recordedReading, new Set(syllables.map(s => s.base)));
   if (!pairing) return null;
   const readings = pairing.tokens.flatMap(t => t.pieces.filter(p => p.pair !== null).map(p => p.text));
   if (readings.length !== 2) return null;
@@ -69,7 +74,7 @@ export function vocabularyToneExample(word: Word, syllables: PinyinSyllable[]): 
   const speaker = recordingSpeaker(audio);
   return {
     id: `vocabulary:${word.id}`, vocabularyEntryId: word.id, sourceFileIds: [],
-    headword: word.hanzi, sourceReading: word.pinyin, english: word.meaning,
+    headword: word.hanzi, sourceReading: recordedReading, english: word.meaning,
     citationSyllables: readings, citationTones, expectedSpokenTones,
     expectedSpokenSyllables: chartLinks.map((l, i) => toneMark(l.base, expectedSpokenTones[i] ?? l.tone)),
     pair: citationTones.join('-'), rule: contextual ? contextual.rule : third ? 'third' : null, inPairMatrix: !contextual,

@@ -7,6 +7,9 @@ import { vocabularyFacetOptions, vocabularyKind, words } from './mandarin';
 const raw = readFileSync('importer/hsk/hsk3_level6_1.0.1.json');
 const source = JSON.parse(raw.toString());
 const level6 = vocabularyData.entries.filter(e => e.hskLevel === 6);
+const pronunciationReview = JSON.parse(readFileSync('importer/data/hsk-audio/pinyin-application-review.json', 'utf8')).rows as {
+  entryId: string; recordedEntry: { pinyinDisplay: string }; applied: { pinyinDisplay: string };
+}[];
 const tatoebaImport = JSON.parse(readFileSync('reports/tatoeba-word-review/import.json', 'utf8'));
 const acceptedTatoeba = new Set<string>(tatoebaImport.historical.acceptedIds);
 const addedTatoeba = new Set<string>(tatoebaImport.batch002.acceptedIds);
@@ -65,7 +68,9 @@ describe('Level 6 imported vocabulary', () => {
     for (const entry of level6) {
       const recorded = source.entries.find((row: { id: number }) => row.id === entry.hsk_index);
       expect(entry.simplified).toBe(recorded.headword);
-      expect(entry.pinyinDisplay).toBe(recorded.pinyin);
+      const applied = pronunciationReview.find(row => row.entryId === entry.id);
+      if (applied) expect(applied.recordedEntry.pinyinDisplay).toBe(recorded.pinyin);
+      expect(entry.pinyinDisplay).toBe(applied?.applied.pinyinDisplay ?? recorded.pinyin);
       expect(entry.studyMetadata?.sourceSha256).toBe(hash);
       expect(entry.studyMetadata?.meaningSource).toEqual(recorded.meaning_source);
       expect(entry.studyMetadata?.subtopicIds).toEqual(recorded.subtopic_ids);
@@ -111,7 +116,9 @@ describe('Level 6 imported vocabulary', () => {
     const exampleIds = new Set(vocabularyData.entries.flatMap(e => e.examples.map(ex => ex.id)));
     for (const row of tatoebaImport.historical.heldRows) expect(exampleIds.has(row.id)).toBe(false);
     // 1,313 originals + 65 first-round reviews + 13 second-round sandhi + 17 third-round global missing-audio clips.
-    expect(level6.filter(e => e.audio).length).toBe(1408);
+    const applicationReview = JSON.parse(readFileSync('importer/data/hsk-audio/pinyin-application-review.json', 'utf8')).rows as { entryId: string; applied: { audio: unknown } }[];
+    const setAside = new Set(applicationReview.filter(row => row.applied.audio === null).map(row => row.entryId));
+    expect(level6.filter(e => e.audio).length).toBe(1408 - level6.filter(entry => setAside.has(entry.id)).length);
     const review = JSON.parse(readFileSync('importer/data/missing-audio/listening-review.json', 'utf8'));
     const clips = JSON.parse(readFileSync('importer/data/missing-audio/manifest.json', 'utf8')).clips;
     const reviewed = review.words.filter((row: { hskLevel: number }) => row.hskLevel === 6);

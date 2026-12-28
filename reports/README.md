@@ -1,5 +1,40 @@
 # Audit and review reports
 
+[Preferred Sound chart recordings](pinyin-preferred-audio.json) records the
+owner-requested Yue Tan preference: 854 exact source-index-checked single-character
+word recordings take priority over the unchanged original chart clips; 434
+original sounds remain, and three conflicting source-reading candidates are held.
+This is metadata verification, not a listening review of every clip. The owner
+specifically listened to and approved 怕 pà, then reviewed the four source-index
+conflicts: 歌 is heard as gē and now supplies ge1; 还/哪/只 are confirmed
+huàn/neutral na/zhǐ and stay excluded for hái/nǎ/zhī. The original source labels
+remain unchanged alongside the [bound review](../importer/data/hsk-audio/pinyin-listening-review.json).
+Generate/check with
+`python scripts/import-preferred-pinyin-audio.py --write` / `--check`; see
+the [runtime data guide](../src/data/pinyin/README.md).
+
+[Accepted word recordings](pinyin-word-listening-review.json) records the owner's
+second listening batch: 那里 nàli, 外边 wàibiān, 学生 xuésheng and 这里 zhèli.
+All four are accepted pronunciation variants, with exact source-media SHA-256,
+current word/audio tuples and scoped dictionary evidence. The owner's preferred
+neutral-final teaching notation leads the applied card pinyin, with sourced
+alternatives and original tuples retained. Earlier metadata-audit differences remain source comparisons,
+rather than unresolved recording errors for these reviewed exact tuples.
+Generate/check with `python scripts/import-preferred-pinyin-audio.py --write` /
+`--check`; add `--verify-reviewed-audio` to recheck original upstream bytes.
+
+[Applied pronunciation changes](pinyin-application-review.json) shows actual data
+changes for all 14 reviewed bindings, not only review notes. It applies neutral-first
+word pinyin/tokens, retains sourced alternatives, qualifies recordings by actual
+reading, and removes five wrong-reading attachments. The third
+[reading-coverage review](pinyin-reading-coverage-review.json) retains shéi/shú and
+the fully toned 精神/地道 clips while keeping secondary and neutral readings
+separate. Reapply with `python scripts/import-preferred-pinyin-audio.py --write`
+after imports; then regenerate lesson/vocabulary summaries, sync public data and
+check word frequency. All frequencies/ranks/denominators remain unchanged; only
+input fingerprints change for the actual reviewed vocabulary edits. CRLF/LF-only
+differences must be checked before interpreting any fingerprint mismatch.
+
 [BabelStone stroke candidates](babelstone-stroke-candidates/README.md) audits
 64 exact Characters/Components targets across 247 direct-G compound occurrences.
 It retains the 𠂆/厂 distinction, independent geometry inspections, parent

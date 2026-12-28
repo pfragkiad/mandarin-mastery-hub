@@ -10,6 +10,14 @@ const data = authored as unknown as TonePairData;
 const syllables = inventory.syllables as PinyinSyllable[];
 const base: Word = { id: 'test-word', hanzi: '你好', pinyin: 'nǐhǎo', meaning: 'hello', type: '', collection: '', level: '', sentence: '', translation: '', entryKind: 'word', audio: { url: 'https://example.test/exact.mp3', source: 'Shtooka / Yue Tan', license: 'CC BY-SA 3.0' } };
 describe('recorded two-character tone associations', () => {
+  it('uses the confirmed audio reading among explicit word alternatives', () => {
+    const word: Word = { ...base, hanzi: '外边', pinyin: 'wàibian / wàibiān',
+      audio: { ...base.audio!, reading: 'wàibiān' } };
+    expect(vocabularyToneExample(word, syllables)).toMatchObject({ pair: '4-1', sourceReading: 'wàibiān' });
+    expect(vocabularyToneExample({ ...word, audio: { ...word.audio!, reading: 'wàibian' } }, syllables))
+      .toMatchObject({ pair: '4-5', sourceReading: 'wàibian' });
+    expect(vocabularyToneExample({ ...word, audio: { ...word.audio!, reading: 'wàibiǎn' } }, syllables)).toBeNull();
+  });
   it('sorts exact words by recorded HSK index, with missing indices last and source rows untouched', () => {
     const row = vocabularyToneExample(base, syllables);
     if (!row) throw new Error('Expected a recorded tone example');
@@ -71,7 +79,7 @@ describe('recorded two-character tone associations', () => {
     for (const row of enriched.examples.slice(48)) {
       const word = words.find(w => w.id === row.vocabularyEntryId);
       expect(row.audio.url).toBe(word?.audio?.url);
-      expect(row.sourceReading).toBe(word?.pinyin);
+      expect(row.sourceReading).toBe(word?.audio?.reading ?? word?.pinyin);
     }
   });
 });

@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "reviewer": "owner",
+  "reviewedAt": "2026-12-28",
+  "scope": "Owner listening observations of four complete Yue Tan word recordings. These exact word/reading/source/attachment tuples are retained as accepted pronunciation variants, not mislabeled as recording errors. Imported pinyin and tokens, lexical meanings, source labels, recording URLs and Sound chart syllable choices remain unchanged. Source observations certify only the checksum-bound linked upstream MP3s; CDN byte equality is not newly certified.",
+  "sourceIndex": {
+    "path": "importer/data/hsk-audio/cmn-caen-tan-index.xml.bz2",
+    "sha256": "59052c11fcdfd0f0f21fcaf9618371f269f4a0228eaed920c3923e827f8d81a6"
+  },
+  "ownerGuidance": "The owner favors neutral-final teaching notation for 学生, 外边, 那里 and 这里 and supplied these exact listening observations. Teaching preferences are recorded separately from what each recording says and do not silently replace imported pinyin. Dictionary conventions and regional variants remain individually sourced; no globally exclusive standard is asserted.",
+  "reviews": [
+    {
+      "entryId": "2bfd4583-6c98-43f6-9968-2b0eb3f27089",
+      "word": "那里",
+      "expectedReading": "nàlǐ",
+      "observedReading": "nàli",
+      "ownerPreferredTeachingReading": "nà·li",
+      "reviewDecision": "retain-as-valid-variant",
+      "attachment": {
+        "url": "/__l5e/assets-v1/cea55078-d179-420e-9cf8-082c6340c8b0/cmn-e0e372847e45.mp3",
+        "source": "audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan",
+        "license": "CC BY-SA 3.0 US",
+        "recordingKind": "word"
+      },
+      "sourceFiles": [
+        {
+          "reading": "nàli",
+          "file": "cmn-228e9458.mp3"
+        }
+      ],
+      "reviewedMedia": {
+        "url": "https://fsi-languages.yojik.eu/audiocollections/detailled/cmn-caen-tan/mp3/cmn-228e9458.mp3",
+        "bytes": 9601,
+        "sha256": "f1c265aa0f1baaba26d030a6ab91d00d9dc48e4b356085dde88365dbf0ea0e64"
+      },
+      "dictionaryEvidence": [
+        {
+          "name": "Wiktionary: 那裡",
+          "url": "https://zh.wiktionary.org/zh-hant/%E9%82%A3%E8%A3%A1",
+          "headword": "那裡",
+          "reading": "nàlǐ → nàli",
+          "scope": "Entry explicitly gives the full-tone form and the neutral-final alternative; the entry records simplified 那里."
+        }
+      ]
+    },
+    {
+      "entryId": "f8890ce0-5a36-4ac5-9862-4d5d99f0ade0",
+      "word": "外边",
+      "expectedReading": "wàibian",
+      "observedReading": "wàibiān",
+      "ownerPreferredTeachingReading": "wàibian",
+      "reviewDecision": "retain-as-valid-variant",
+      "attachment": {
+        "url": "/__l5e/assets-v1/191557ca-6b2d-4788-ac3d-8f2d31ebb379/cmn-4fe8fbb04e87.mp3",
+        "source": "audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan",
+        "license": "CC BY-SA 3.0 US",
+        "recordingKind": "word"
+      },
+      "sourceFiles": [
+        {
+          "reading": "wàibiān",
+          "file": "cmn-85cda5ba.mp3"
+        }
+      ],
+      "reviewedMedia": {
+        "url": "https://fsi-languages.yojik.eu/audiocollections/detailled/cmn-caen-tan/mp3/cmn-85cda5ba.mp3",
+        "bytes": 11690,
+        "sha256": "882feaaf49d8dc9da86d49eb3f1e83458af64de903f9dab1c34d761e65d2e906"
+      },
+      "dictionaryEvidence": [
+        {
+          "name": "Taiwan Ministry of Education, Concised Dictionary: 外邊",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=43189",
+          "headword": "外邊",
+          "reading": "wài biān",
+          "scope": "Explicit dictionary support for the recording's full-tone final syllable; does not establish that the speaker or recording is Taiwanese."
+        },
+        {
+          "name": "ChinesePod dictionary: 外边",
+          "url": "https://chinesepod.com/dictionary/%E5%A4%96%E8%BE%B9",
+          "headword": "外边",
+          "reading": "wài bian",
+          "scope": "Supports the neutral-final variant and the owner's preferred teaching notation."
+        }
+      ]
+    },
+    {
+      "entryId": "9077b44b-e5aa-423f-bbaf-09c817a71af4",
+      "word": "学生",
+      "expectedReading": "xuéshēng",
+      "observedReading": "xuésheng",
+      "ownerPreferredTeachingReading": "xué·sheng",
+      "reviewDecision": "retain-as-valid-variant",
+      "attachment": {
+        "url": "/__l5e/assets-v1/18f7c7c9-555e-485f-8003-5640c6bbc5a5/cmn-a3b8bd97eaaa.mp3",
+        "source": "audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan",
+        "license": "CC BY-SA 3.0 US",
+        "recordingKind": "word"
+      },
+      "sourceFiles": [
+        {
+          "reading": "xuésheng",
+          "file": "cmn-cecc3182.mp3"
+        }
+      ],
+      "reviewedMedia": {
+        "url": "https://fsi-languages.yojik.eu/audiocollections/detailled/cmn-caen-tan/mp3/cmn-cecc3182.mp3",
+        "bytes": 10855,
+        "sha256": "695d33cda6fc490e56250268208c005a157eb48c255ec6a7b9cb2896ac124371"
+      },
+      "dictionaryEvidence": [
+        {
+          "name": "Chinese Text Project dictionary: 學生, CC-CEDICT section",
+          "url": "https://ctext.org/dictionary.pl?char=%E5%AD%B8%E7%94%9F&if=gb",
+          "headword": "學生",
+          "reading": "xué sheng",
+          "scope": "The explicitly attributed CC-CEDICT section records the neutral-final student/schoolchild reading."
+        },
+        {
+          "name": "Taiwan Ministry of Education, Concised Dictionary: 學生",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=28513",
+          "headword": "學生",
+          "reading": "xué shēng",
+          "scope": "Explicit dictionary support for the fully toned variant; no exclusive or universal dictionary preference is inferred."
+        }
+      ]
+    },
+    {
+      "entryId": "62d7bf52-f550-4639-9900-1a135fe16e0e",
+      "word": "这里",
+      "expectedReading": "zhèlǐ",
+      "observedReading": "zhèli",
+      "ownerPreferredTeachingReading": "zhè·li",
+      "reviewDecision": "retain-as-valid-variant",
+      "attachment": {
+        "url": "/__l5e/assets-v1/cad4a219-b140-42c2-8d38-522faa6a4469/cmn-88d205a45d7b.mp3",
+        "source": "audio-cmn / Shtooka (cmn-caen-tan) / Yue Tan",
+        "license": "CC BY-SA 3.0 US",
+        "recordingKind": "word"
+      },
+      "sourceFiles": [
+        {
+          "reading": "zhèli",
+          "file": "cmn-2ff5230f.mp3"
+        }
+      ],
+      "reviewedMedia": {
+        "url": "https://fsi-languages.yojik.eu/audiocollections/detailled/cmn-caen-tan/mp3/cmn-2ff5230f.mp3",
+        "bytes": 9601,
+        "sha256": "10d59614bd0a7e14ae295cfb412df78166ab333e51c92bf7bd7abfef74cbaf05"
+      },
+      "dictionaryEvidence": [
+        {
+          "name": "Wiktionary: 這裡",
+          "url": "https://zh.wiktionary.org/zh-hant/%E8%BF%99%E9%87%8C",
+          "headword": "這裡",
+          "reading": "zhèlǐ → zhèli",
+          "scope": "Entry explicitly gives the full-tone form and the neutral-final alternative; the entry records simplified 这里."
+        }
+      ]
+    }
+  ]
+}

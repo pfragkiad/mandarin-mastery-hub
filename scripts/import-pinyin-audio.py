@@ -19,6 +19,10 @@ Rules enforced here (fail closed):
   * no frequency, ranking or pronunciation is inferred — only recorded facts are copied.
 
 Usage: python3 scripts/import-pinyin-audio.py <material-dir> <uploads-dir>
+
+The separate preferred-audio.json layer is generated/checkable with
+scripts/import-preferred-pinyin-audio.py after vocabulary or word-audio imports;
+this base importer never overwrites those exact Yue Tan word preferences.
 """
 import hashlib
 import json
