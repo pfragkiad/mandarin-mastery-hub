@@ -22,7 +22,9 @@ export function MnemonicHintFact({ request }: { request: EtymologyRequest }) {
   if (!view || view.status !== 'exact-headword' || !view.entries.length) return null;
   return <div className="catalog-mnemonic-fact"><dt className="catalog-rank-label">Mnemonic hint<SourceInfo inline className="detail-footnote" label="About this mnemonic hint">Make Me a Hanzi mnemonic hint</SourceInfo></dt><dd>
     {view.entries.map(entry => <div key={entry.id}>
-      <p className="glyph-note-text">{entry.text || 'No mnemonic hint text recorded for this form.'}</p>
+      {/* A form with no recorded hint text is an absence, not a statement: it reuses the
+          shared grey-italic small "nothing recorded" note instead of reading like the hint. */}
+      <p className={entry.text ? 'glyph-note-text' : 'glyph-note-text meaning-missing'}>{entry.text || 'No mnemonic hint text recorded for this form.'}</p>
     </div>)}
   </dd></div>;
 }
