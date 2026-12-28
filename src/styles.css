@@ -6046,8 +6046,10 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-substitu
 :root { --etymology-glyph-size: 28px; --etymology-pinyin-size: 13px; }
 .etymology-section .etymology-entries { display: grid; gap: 10px; }
 .etymology-section .etymology-entry { display: grid; gap: 6px; padding: 12px 14px; border: 1px solid var(--border); border-radius: var(--form-radius); background: color-mix(in oklch, var(--muted) 45%, transparent); min-width: 0; }
-.etymology-section .etymology-entry-head { display: flex; flex-wrap: wrap; align-items: center; column-gap: 8px; row-gap: 4px; }
-.etymology-section .etymology-source-name { font-weight: 600; color: var(--foreground); }
+.etymology-section .etymology-entry-head { position: relative; display: flex; flex-wrap: wrap; align-items: center; column-gap: 8px; row-gap: 4px; margin: -12px -14px 6px; padding: 8px 42px 8px 14px; border-radius: calc(var(--form-radius) - 1px) calc(var(--form-radius) - 1px) 0 0; background: var(--muted); }
+.etymology-section .etymology-entry-head > .source-info-trigger { position: absolute; right: 14px; top: 8px; }
+.etymology-section .etymology-source-name { font-weight: 600; color: var(--muted-foreground); }
+.etymology-section .etymology-entry-head > .etymology-source-kind { border: 1px solid var(--border); border-radius: 999px; padding: 2px 8px; line-height: 1.2; }
 .etymology-section .etymology-source-kind { color: var(--muted-foreground); }
 .etymology-section .etymology-level-pill { font-weight: 600; text-transform: uppercase; color: var(--experimental); border: 1px solid color-mix(in oklch, var(--experimental) 45%, transparent); border-radius: 999px; padding: 2px 8px; }
 .etymology-section .etymology-text { margin: 0; line-height: 1.65; color: var(--foreground); overflow-wrap: anywhere; }
