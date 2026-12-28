@@ -35,7 +35,7 @@ describe('Pinyin game tone eligibility', () => {
   }
   it('does not offer neutral-tone comparison playback for a typed answer', () => {
     const play = vi.fn().mockResolvedValue(undefined);
-    render(<TypeDrill data={data} player={{ play, stop: vi.fn(), playing: null, error: '' }}
+    render(<TypeDrill data={data} player={{ play, stop: vi.fn(), playing: null, error: '', sequencing: false, sequence: vi.fn().mockResolvedValue(undefined), clearError: vi.fn() }}
       filters={{ initial: 'b', final: 'a' }} onFilters={vi.fn()} slow={false} onSlow={vi.fn()}/>);
     fireEvent.click(screen.getByRole('button', { name: 'Start · 4 sounds' }));
     expect(play).toHaveBeenCalledWith(expect.objectContaining({ base: 'ba', tone: expect.any(Number) }));
