@@ -46,3 +46,17 @@ it('offers ice speech for ⺀ only under a recorded ice-family owner', () => {
   fireEvent.click(screen.getByRole('button', { name: 'Listen to 冫' }));
   expect(playCharacter).toHaveBeenCalledWith('冫', false, 'bīng');
 });
+
+it('gives a stroke-group heading the same translation rule as its Decomposition row', async () => {
+  // Owner rule: both surfaces share breakdownMeaning and the decomposition record lookup.
+  const { breakdownMeaning } = await import('./decomposition-tree');
+  const { decompositionGlyphIndex } = await import('@/lib/character-library');
+  for (const glyph of ['丁', '女', '雨', '口']) {
+    const card = decompositionGlyphIndex()[glyph];
+    const expected = breakdownMeaning(glyph, null, null, card);
+    expect(expected).not.toBe('');
+    const { container, unmount } = render(<ComponentPronunciation glyph={glyph} showMeaning/>);
+    expect(container.querySelector('.stroke-component-meaning')?.textContent).toBe(expected);
+    unmount();
+  }
+});

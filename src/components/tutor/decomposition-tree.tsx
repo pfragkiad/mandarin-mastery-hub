@@ -121,6 +121,17 @@ function UnknownPartMark({ glyph }: { glyph: string }) {
   return <span ref={markRef} className="decomposition-unknown-mark" style={style}>{glyph}</span>;
 }
 
+/** The one translation rule for a breakdown part, shared by Decomposition rows and the
+ *  Strokes group headings so both always show the same text: the context-resolved family
+ *  form, else the family fallback of a component form, else the exact record's lead (primary
+ *  meaning of its primary reading) without bare Kangxi index notes. */
+export function breakdownMeaning(glyph: string, shared: { meaning: string } | null | undefined, fallback: { meaning: string; headingGlyph: string } | null | undefined, card: { kind: string; pinyin: string; meaning: string } | null | undefined): string {
+  if (shared) return shared.meaning;
+  if (fallback) return `${fallback.meaning}; component form of ${fallback.headingGlyph}`;
+  if (!card?.meaning) return '';
+  return glyphLead(card.kind, glyph, card.pinyin, card.meaning).lead.split(';').map(part => part.trim()).filter(part => part && !/^(?:Kangxi radical\s*#?|rad\.?|radical)\s*#?\s*\d+$/i.test(part)).join('; ');
+}
+
 /** Presentation for a shared glyph that context resolved to another family's form (鄱's
  *  阝 → 邑's ⻏): reading, sound, meaning and link come from that family form — its own
  *  record when it is the family heading (曰), else the family fallback (⻏ → 邑 yì). The
@@ -276,7 +287,7 @@ function DecompositionNodeRow({ node, owner, scope, identified, standIns, path, 
   const fallback = !standIn && !shared && presentation?.component ? radicalVariantFallback(node.glyph, card?.pinyin ?? '') : null;
   // Match the quick hint's validated exact-form/family translation before a positional
   // description. This never supplies lexical meaning to an unrelated look-alike.
-  const dictionary = standIn ? '' : shared ? shared.meaning : fallback ? `${fallback.meaning}; component form of ${fallback.headingGlyph}` : exactRecord && card?.meaning ? glyphLead(card.kind, node.glyph, card.pinyin, card.meaning).lead.split(';').map(part => part.trim()).filter(part => part && !/^(?:Kangxi radical\s*#?|rad\.?|radical)\s*#?\s*\d+$/i.test(part)).join('; ') : '';
+  const dictionary = standIn ? '' : breakdownMeaning(node.glyph, shared, fallback, exactRecord ? card : null);
   const spoken = standIn ? null : strokeName ? strokeName.name : shared ? shared.spoken : fallback ? fallback.spoken : exactRecord ? presentation?.speech ?? null : null;
   const reading = strokeName ? strokeName.reading : shared ? shared.reading : fallback ? fallback.reading : exactRecord ? presentation?.reading || null : null;
   const pinyin = standIn ? '' : shared ? shared.pinyin : fallback ? fallback.pinyin : exactRecord ? presentation?.reading || '' : '';
