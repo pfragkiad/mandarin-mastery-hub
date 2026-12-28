@@ -6490,7 +6490,8 @@ html:root .tone-matrix { max-width: 1154px; }
 .tone-matrix-axis.tone-5 { --tone-ink: var(--muted-foreground); }
 .tone-matrix-cell { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; border: 1px solid var(--border); border-radius: var(--control-radius); background: var(--card); color: var(--foreground); transition: border-color .15s, color .15s; }
 .tone-matrix-cell-trigger { position: absolute; inset: 0; border: 0; background: transparent; border-radius: inherit; cursor: pointer; z-index: 0; }
-.tone-matrix-cell-trigger:focus-visible { outline: 2px solid var(--ring); outline-offset: -5px; }
+.tone-matrix-cell-trigger:focus-visible { outline: none; }
+.tone-matrix-cell:hover, .tone-matrix-cell:has(.tone-matrix-cell-trigger:focus-visible) { border-color: var(--primary); }
 .tone-neutral-pitch svg { display: inline-block; vertical-align: -2px; }
 .tone-matrix-code { position: relative; z-index: 1; pointer-events: none; display: flex; flex-wrap: wrap; justify-content: center; column-gap: 3px; max-width: 100%; color: var(--muted-foreground); text-align: center; }
 .tone-matrix-code > span { white-space: nowrap; }
