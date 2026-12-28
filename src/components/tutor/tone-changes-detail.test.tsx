@@ -17,7 +17,7 @@ vi.mock('@/lib/admin-access', () => ({ useAdminAccess: () => adminMock.value }))
 vi.mock('./workspace', () => ({ useWorkspace: () => ({ preferences: { slow: sharedSpeed.slow }, setPreferences: sharedSpeed.setPreferences, saved: [] as string[], toggleSaved: vi.fn() }) }));
 vi.mock('@/lib/section-switch', () => ({ usePublishSections: vi.fn() }));
 vi.mock('./one-line-title', () => ({ useOneLineTitle: vi.fn() }));
-vi.mock('./source-info', () => ({ SourceInfo: () => null }));
+vi.mock('./source-info', async () => ({ ...await vi.importActual<typeof import('./source-info')>('./source-info'), SourceInfo: () => null }));
 vi.mock('./sentence-section', () => ({ SentenceHints: ({ children }: { children: ReactNode }) => children, ExampleCardMeta: () => null }));
 vi.mock('./sound-example-glyph', () => ({ SoundExampleGlyph: ({ fallback }: { fallback: ReactNode }) => fallback }));
 vi.mock('./expandable-character-grid', () => ({ ExpandableCharacterGrid: ({ cards }: { cards: ReactNode[] }) => cards }));
@@ -149,7 +149,7 @@ describe('Tone changes shared detail navigation', () => {
     const onChange = vi.fn();
     render(<ToneSoundsPage mode="changes" search={{ rule: 'third' }} onChange={onChange}/>);
     fireEvent.click(await screen.findByRole('button', { name: 'Next tone change in this list' }));
-    expect(onChange).toHaveBeenCalledWith({ rule: 'yi-2', example: undefined, closed: undefined });
+    expect(onChange).toHaveBeenCalledWith({ rule: 'half-third', example: undefined, closed: undefined });
   });
   it('clears a comparison filter when stepping to a different case', async () => {
     const onChange = vi.fn();
@@ -188,7 +188,7 @@ describe('Tone changes shared detail navigation', () => {
     render(<RuleList data={data as unknown as TonePairData} rule="neutral-3" onPick={onPick}/>);
     expect(screen.getByRole('heading', { name: /The tone of 一/ })).toBeVisible();
     expect(screen.getByRole('heading', { name: /The neutral tone/ })).toBeVisible();
-    expect(screen.getAllByRole('button')).toHaveLength(8);
+    expect(screen.getAllByRole('button')).toHaveLength(9);
     expect(screen.getByRole('button', { name: /After tone 3/ })).toHaveAttribute('aria-pressed', 'true');
     fireEvent.click(screen.getByRole('button', { name: /After tone 4/ }));
     expect(onPick).toHaveBeenCalledWith('neutral-4');
@@ -201,6 +201,18 @@ describe('Tone changes shared detail navigation', () => {
     fireEvent.click(screen.getByRole('button', { name: /The tone of 一 · 1 → 2/ }));
     expect(onPick).toHaveBeenCalledWith('yi-2');
     expect(detailTrail.get()).toEqual([]);
+  });
+  it('opens the half-third case with the same six exact matrix words', async () => {
+    const onPick = vi.fn();
+    const view = render(<RuleList data={data as unknown as TonePairData} rule="third" onPick={onPick}/>);
+    fireEvent.click(screen.getByRole('button', { name: /Half third tone/ }));
+    expect(onPick).toHaveBeenCalledWith('half-third');
+    view.unmount();
+    const example = rulePool(data as unknown as TonePairData, 'half-third').find(row => row.headword === '老师');
+    if (!example) throw new Error('Missing exact 老师 fixture');
+    render(<ToneSoundsPage mode="changes" search={{ rule: 'half-third', example: example.id }} onChange={vi.fn()}/>);
+    await screen.findByRole('tab', { name: 'In a word (6)' });
+    expect(screen.getByRole('button', { name: 'Play 老师' })).toBeVisible();
   });
 
   it('Written → Spoken plays both citation syllables with pauses before the whole word and highlights each playing tone card', async () => {

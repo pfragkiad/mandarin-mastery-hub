@@ -17,7 +17,7 @@
  */
 
 export type PairTone = 1 | 2 | 3 | 4 | 5;
-export type ToneRule = 'third' | 'yi' | 'yi-2' | 'yi-4' | 'bu' | 'neutral' | 'neutral-1' | 'neutral-2' | 'neutral-3' | 'neutral-4';
+export type ToneRule = 'third' | 'half-third' | 'yi' | 'yi-2' | 'yi-4' | 'bu' | 'neutral' | 'neutral-1' | 'neutral-2' | 'neutral-3' | 'neutral-4';
 export type TonePairExample = {
   id: string; sourceFileIds: string[]; headword: string; sourceReading: string;
   citationSyllables: string[]; citationTones: PairTone[];
@@ -41,6 +41,7 @@ export const DEFAULT_RULE: ToneRule = 'third';
 /** Separate display cases retain the source rule and exact expected-tone metadata. */
 export const TONE_RULES: Record<ToneRule, { symbol: string; hanzi: boolean; title: string; short: string; description: string; detail: string }> = {
   third: { symbol: '3 + 3', hanzi: false, title: 'Two third tones', short: '3 + 3 becomes 2 + 3', description: 'The first third tone takes a rising form before another third tone.', detail: 'Listen for the first syllable rising into the second. Its dictionary identity stays third tone.' },
+  'half-third': { symbol: '3', hanzi: false, title: 'Half third tone', short: 'The dictionary tone stays 3', description: 'Before tones 1, 2 or 4, the first syllable usually stays low, without the full third-tone rise.', detail: 'Half third tone: before tones 1, 2 or 4, the first syllable usually stays low without the full rise heard in isolation. Its dictionary tone remains 3.' },
   yi: { symbol: '一', hanzi: true, title: 'The tone of 一', short: '1 becomes 2 or 4', description: 'Usually yí before tone 4; yì before tones 1, 2 and 3.', detail: 'These examples illustrate common contextual readings of 一. Counting and ordinal uses can retain yī.' },
   'yi-2': { symbol: '一', hanzi: true, title: 'The tone of 一 · 1 → 2', short: '1 becomes 2', description: 'Usually yí before tone 4.', detail: 'Before a fourth tone, 一 is usually spoken with tone 2. Counting and ordinal uses can retain yī.' },
   'yi-4': { symbol: '一', hanzi: true, title: 'The tone of 一 · 1 → 4', short: '1 becomes 4', description: 'Usually yì before tones 1, 2 and 3.', detail: 'Before tones 1, 2 and 3, 一 is usually spoken with tone 4. Counting and ordinal uses can retain yī.' },
@@ -53,7 +54,11 @@ export const TONE_RULES: Record<ToneRule, { symbol: string; hanzi: boolean; titl
   'neutral-3': { symbol: '3 + ·', hanzi: false, title: 'After tone 3', short: 'Higher', description: 'After a third tone, the neutral syllable sits higher.', detail: 'Before a neutral syllable a third tone stays low without rising, and the neutral syllable lands above it.' },
   'neutral-4': { symbol: '4 + ·', hanzi: false, title: 'After tone 4', short: 'At its lowest', description: 'After a fourth tone, the neutral syllable sits at its lowest.', detail: 'Keep the neutral syllable short and light, at its lowest after the fourth tone.' },
 };
-export const RULE_ORDER: ToneRule[] = ['third', 'yi-2', 'yi-4', 'bu', 'neutral-1', 'neutral-2', 'neutral-3', 'neutral-4'];
+export const RULE_ORDER: ToneRule[] = ['third', 'half-third', 'yi-2', 'yi-4', 'bu', 'neutral-1', 'neutral-2', 'neutral-3', 'neutral-4'];
+/** Shared scope for the matrix remark and contextual case; never relabel source tones. */
+export function isHalfThird(tones: readonly number[]): boolean {
+  return tones.length === 2 && tones[0] === 3 && (tones[1] === 1 || tones[1] === 2 || tones[1] === 4);
+}
 /** Where a neutral second syllable sits after each first tone (teaching description, Chao's
  * relative heights 2 / 3 / 4 / 1). It describes pitch only; no tone label is changed. */
 export const NEUTRAL_PITCH: Record<1 | 2 | 3 | 4, string> = { 1: 'fairly low', 2: 'in the middle', 3: 'higher', 4: 'at its lowest' };
@@ -78,7 +83,7 @@ export const primarySpeakerOnly = <T extends Pick<TonePairData, 'examples'>>(dat
 
 const PAIR_RE = /^[1-4]-[1-5]$/;
 export const isPair = (value: unknown): value is string => typeof value === 'string' && PAIR_RE.test(value);
-export const isRule = (value: unknown): value is ToneRule => value === 'third' || value === 'yi' || value === 'yi-2' || value === 'yi-4' || value === 'bu' || value === 'neutral' || value === 'neutral-1' || value === 'neutral-2' || value === 'neutral-3' || value === 'neutral-4';
+export const isRule = (value: unknown): value is ToneRule => value === 'third' || value === 'half-third' || value === 'yi' || value === 'yi-2' || value === 'yi-4' || value === 'bu' || value === 'neutral' || value === 'neutral-1' || value === 'neutral-2' || value === 'neutral-3' || value === 'neutral-4';
 
 export type ToneSoundsSearch = { exampleWordFreq?: 'subtlex' | 'chipola' | undefined; example?: string | undefined; listen?: true | undefined };
 export type TonePairsSearch = ToneSoundsSearch & { pair?: string | undefined; matrixAxis?: string | undefined; matrixTone?: string | undefined };
@@ -139,6 +144,7 @@ export function matrixPairOrder(hasExamples: (pair: string) => boolean): string[
 }
 /** Examples for one tone change: the two 3 + 3 matrix words, or the 一 / 不 sets. */
 export const rulePool = (data: Pick<TonePairData, 'examples'>, rule: ToneRule) => data.examples.filter(e => {
+  if (rule === 'half-third') return e.inPairMatrix && isHalfThird(e.citationTones);
   if (rule === 'yi-2' || rule === 'yi-4') return e.rule === 'yi' && e.citationTones[0] === 1 && e.expectedSpokenTones[0] === (rule === 'yi-2' ? 2 : 4);
   if (rule === 'neutral') return e.inPairMatrix && e.citationTones.length === 2 && e.citationTones[1] === 5;
   if (rule === 'neutral-1' || rule === 'neutral-2' || rule === 'neutral-3' || rule === 'neutral-4') {
@@ -194,7 +200,7 @@ export function listeningTip(e: TonePairExample): string {
   if (e.rule) return TONE_RULES[e.rule].detail;
   const neutral = neutralPitchNote(e);
   if (neutral) return `${neutral}. Listen to its short, light delivery.`;
-  if (e.citationTones[0] === 3) return 'The first third tone is often low here, without the full rise heard in isolation.';
+  if (isHalfThird(e.citationTones)) return TONE_RULES['half-third'].detail;
   return 'Listen once, pause, then say the whole word. Play each dictionary sound below to compare the syllables on their own.';
 }
 

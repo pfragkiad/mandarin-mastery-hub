@@ -5,11 +5,28 @@ import { describe, expect, it } from 'vitest';
 import data from '@/data/pinyin/tone-pairs.json';
 import { vocabularyData } from './data-contract';
 import inventory from '@/data/pinyin/inventory.json';
-import { FIRST_TONES, SECOND_TONES, followingToneFilter, followingTonePool, matrixPairOrder, matrixFilter, matrixPairMatches, nextExample, pairLabel, pairPool, rulePool, resolveToneRule, selectedExample, toneLabel, tonesChanged, validateToneChangesSearch, validateTonePairsSearch, type TonePairData } from './tone-pairs';
+import { FIRST_TONES, SECOND_TONES, isHalfThird, followingToneFilter, followingTonePool, matrixPairOrder, matrixFilter, matrixPairMatches, nextExample, pairLabel, pairPool, rulePool, resolveToneRule, selectedExample, toneLabel, tonesChanged, validateToneChangesSearch, validateTonePairsSearch, type TonePairData } from './tone-pairs';
 
 const tp = data as unknown as TonePairData;
 
 describe('tone pair matrix', () => {
+  it('marks only 3+1, 3+2 and 3+4 as half third tone', () => {
+    expect(matrixPairOrder(() => true).filter(pair => isHalfThird(pair.split('-').map(Number))))
+      .toEqual(['3-1', '3-2', '3-4']);
+    expect(isHalfThird([3])).toBe(false);
+    expect(isHalfThird([3, 1, 4])).toBe(false);
+  });
+  it('collects the same exact matrix words without changing their tones or recordings', () => {
+    const rows = rulePool(tp, 'half-third');
+    expect(rows).toEqual(tp.examples.filter(e => e.inPairMatrix && ['3-1', '3-2', '3-4'].includes(e.pair)));
+    expect(rows.map(e => e.headword)).toEqual(['老师', '小心', '旅游', '语言', '好看', '考试']);
+    for (const row of rows) {
+      expect(tp.examples.find(e => e.id === row.id)).toBe(row);
+      expect(tonesChanged(row)).toBe(false);
+    }
+    expect(validateToneChangesSearch({ rule: 'half-third', example: rows[0]?.id }))
+      .toEqual({ rule: 'half-third', example: rows[0]?.id });
+  });
   it('first-tone browsing retains all five endings, including neutral', () => {
     const filter = matrixFilter({ matrixAxis: 'first', matrixTone: '3' });
     expect(filter.tones).toEqual([1, 2, 3, 4]);

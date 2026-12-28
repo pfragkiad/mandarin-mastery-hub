@@ -36,7 +36,7 @@ import { openDetailsHint } from '@/lib/tile-hints';
 import { usePublishSections } from '@/lib/section-switch';
 import { hasRecording, loadPinyinData, recordingFor, soundId, toneMark, type PinyinData, type Tone } from '@/lib/pinyin-guide';
 import {
-  DEFAULT_PAIR, DEFAULT_RULE, FIRST_TONES, RULE_ORDER, SECOND_TONES, TONE_RULES,
+  DEFAULT_PAIR, DEFAULT_RULE, FIRST_TONES, RULE_ORDER, SECOND_TONES, TONE_RULES, isHalfThird,
   NEUTRAL_PITCH, NEUTRAL_PITCH_LEVEL, neutralPitchFirst, loadTonePairs, matrixPairOrder, matrixFilter, matrixPairMatches, neutralPitchNote, primarySpeakerOnly, pairLabel, pairPool, rulePool, resolveToneRule, selectedExample, toneLabel, tonesChanged, followingToneFilter, followingTonePool,
   type TonePairData, type TonePairExample, type ToneRule, type ToneChangesSearch, type TonePairsSearch,
 } from '@/lib/tone-pairs';
@@ -332,6 +332,7 @@ export function PairMatrix({ data, pair, hidden, search, onFilter, onPick }: { d
           // Neutral endings change no tone label, but their pitch depends on the tone before:
           // a fainter glow than 3 + 3, and the header pictures the recorded description.
           const neutral = second === 5;
+          const halfThird = isHalfThird([first, second]);
           const pitch = neutral ? `Neutral syllable sits ${NEUTRAL_PITCH[first]}` : undefined;
           return <div key={key} data-filter-match={matrixPairMatches(key, filter.axis, filter.tone)} className={`tone-matrix-cell${pair === key ? ' is-selected' : ''}${changes ? ' is-tone-change' : neutral ? ' is-neutral-pitch' : ''}`} title={changes ? 'Changes tone in speech' : pitch}>
             <button type="button" data-sound-group={key} className="tone-matrix-cell-trigger" aria-pressed={pair === key} aria-label={`${pairLabel(key)}; ${words.length} words${changes ? '; changes tone in speech' : pitch ? `; ${pitch.toLowerCase()}` : ''}`} onClick={() => {
@@ -340,7 +341,9 @@ export function PairMatrix({ data, pair, hidden, search, onFilter, onPick }: { d
               detailTrail.clear();
               onPick(key);
             }}/>
-            <span className="tone-matrix-code"><span><ToneDigit tone={first} compact/> + <ToneDigit tone={second} compact/></span>{changedWord && <span className="tone-pair-change"> → <ToneDigit tone={changedWord.expectedSpokenTones[0] ?? first} compact/> + <ToneDigit tone={changedWord.expectedSpokenTones[1] ?? second} compact/></span>}{neutral && !changedWord && <NeutralPitchMark first={first}/>}</span>
+            <span className="tone-matrix-code"><span><ToneDigit tone={first} compact/> + <ToneDigit tone={second} compact/></span>{changedWord && <span className="tone-pair-change"> → <ToneDigit tone={changedWord.expectedSpokenTones[0] ?? first} compact/> + <ToneDigit tone={changedWord.expectedSpokenTones[1] ?? second} compact/></span>}{neutral && !changedWord && <NeutralPitchMark first={first}/>}{halfThird && <span className="pointer-events-auto inline-flex items-center">
+              <SourceInfo inline className="detail-footnote" label={`Half third tone: ${pairLabel(key)}`}>{TONE_RULES['half-third'].detail}</SourceInfo>
+            </span>}</span>
             {sample && <span className="tone-matrix-example">
               <span className="tone-matrix-word" lang="zh-CN">{hidden ? '••' : sample.headword}</span>
               {!hidden && <span className="tone-matrix-reading">
@@ -370,7 +373,7 @@ export function RuleList({ data, rule, onPick }: { data?: TonePairData; rule: To
   };
   return <section className="tone-rule-section" aria-label="Tone changes">
     <h2 className="pinyin-group-title">Common tone changes <span>{RULE_ORDER.length} cases</span></h2>
-    <div className="tone-rule-list">{card('third')}</div>
+    <div className="tone-rule-list">{card('third')}{card('half-third')}</div>
     <section className="tone-rule-subsection" aria-labelledby="tone-change-yi-heading">
       <h3 id="tone-change-yi-heading" className="pinyin-group-title">The tone of 一 <span>2 cases</span></h3>
       <p className="tone-sounds-helper">In these common contextual uses, the following syllable determines whether 一 rises to tone 2 or falls to tone 4.</p>
@@ -382,7 +385,7 @@ export function RuleList({ data, rule, onPick }: { data?: TonePairData; rule: To
       <p className="tone-sounds-helper">A neutral syllable is short and light, with no fixed contour of its own. Its relative pitch depends on the full tone before it.</p>
       <div className="tone-rule-list">{(['neutral-1', 'neutral-2', 'neutral-3', 'neutral-4'] as const).map(card)}</div>
     </section>
-    <p className="tone-sounds-helper"><strong>Speech has context.</strong> A third tone often stays low before a non-third tone. Longer third-tone chains depend on phrasing. This small sample does not cover every exception or regional pattern.</p>
+    <p className="tone-sounds-helper"><strong>Speech has context.</strong> Longer third-tone chains depend on phrasing. This small sample does not cover every exception or regional pattern.</p>
   </section>;
 }
 
@@ -439,7 +442,7 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
   const description = changed
     ? `${toneLabel(row.citationTones)} → ${toneLabel(row.expectedSpokenTones)} · Expected in speech · draft`
     : neutralPitchNote(row) ? `Dictionary tones: ${toneLabel(row.citationTones)} · ${neutralPitchNote(row)}`
-    : `Dictionary tones: ${toneLabel(row.citationTones)}`;
+    : `Dictionary tones: ${toneLabel(row.citationTones)}${isHalfThird(row.citationTones) ? ` · ${TONE_RULES['half-third'].detail}` : ''}`;
   const selectedRecord = row.vocabularyEntryId ? wordsById.get(row.vocabularyEntryId) : undefined;
   const selectedWord: HintWord | null = selectedRecord ? toSentenceWord(selectedRecord) : null;
   // Keep the selected word beside the group title; use the same exact-form hints

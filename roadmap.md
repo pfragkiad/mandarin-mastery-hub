@@ -238,3 +238,7 @@
 ## Shared decomposition controls
 - [x] Share depth, Minimal/names and hidden-content controls above both source headings.
 - [x] Verify independent tile reveal and shared settings in focused tests and the selected word’s 1280/390px preview.
+
+## Half third tone
+- [x] Mark 3+1, 3+2 and 3+4 cells with shared hints and add one Tone changes case using “Half third tone”.
+- [x] Verify exact pools and unchanged recordings: 44 focused tests pass; all three shared hints and the collected case checked at 1280px/390px.
