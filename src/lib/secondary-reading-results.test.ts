@@ -24,8 +24,8 @@ describe('secondary-reading search results', () => {
     expect(expandSecondaryReadings([le], 'le', 'exact').entries).toEqual([le]);
   });
 
-  it('hides secondary-only matches when Secondary entries is off', () => {
-    expect(expandSecondaryReadings([le], 'to finish', 'any', true)).toEqual({ entries: [], count: 1 });
+  it('hides secondary-only matches when Secondary readings is off', () => {
+    expect(expandSecondaryReadings([le], 'to finish', 'any', true)).toEqual({ entries: [], count: 1, meaningCount: 0 });
   });
 
   it('applies to Search everything character hits', () => {
@@ -55,5 +55,10 @@ describe('secondary meaning matches', () => {
   it('gives Search everything the same exact sense', () => {
     const hit = searchAll([], 'honorific title', false, Infinity, 'any', { splitReadings: true }).find(hit => hit.kind === 'Character' && hit.hanzi === '令');
     expect(hit && hit.kind !== 'Word' ? hit.matchedMeaning : undefined).toEqual({ reading: 'lìng', text: 'honorific title' });
+  });
+  it('hides secondary-meaning-only matches when Secondary meanings is off and reports meaningCount', () => {
+    const entry = libraryEntries('Characters').find(row => row.hanzi === '令')!;
+    expect(expandSecondaryReadings([entry], 'honorific title', 'any', false, '', false).meaningCount).toBe(1);
+    expect(expandSecondaryReadings([entry], 'honorific title', 'any', false, '', true)).toEqual({ entries: [], count: 0, meaningCount: 1 });
   });
 });

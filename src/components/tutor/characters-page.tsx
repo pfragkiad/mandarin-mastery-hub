@@ -26,7 +26,7 @@ import { Fragment, memo, useCallback, useEffect, useLayoutEffect, useMemo, useRe
 import { useSideFit } from './use-side-fit';
 import { useSenseTrim } from './use-sense-trim';
 import { exactReadingLead, glyphLead, glyphMeaning, uniqueFormSenses } from '@/lib/vocabulary-meaning';
-import { expandSecondaryReadings, secondaryMeaningMatch, SECONDARY_RESULTS_KEY } from '@/lib/secondary-reading-results';
+import { expandSecondaryReadings, secondaryMeaningMatch, SECONDARY_MEANINGS_KEY, SECONDARY_RESULTS_KEY, secondaryMeaningsHidden } from '@/lib/secondary-reading-results';
 import { useCardTopRowFit } from './use-card-top-row-fit';
 import { useCardFooterFit } from './use-card-footer-fit';
 import { RadicalPill } from './radical-pill';
@@ -795,7 +795,7 @@ function GlyphFilterShortcutHint({ kind }: { kind: LibraryKind }) {
     <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 text-xs">
       {(kind === 'Characters' || kind === 'Components') && <><dt><kbd className="keyboard-keycap keyboard-keycap-single">R</kbd></dt><dd>Toggle Show radicals</dd></>}
       <dt><kbd className="keyboard-keycap keyboard-keycap-single">T</kbd></dt><dd>Toggle Show Traditional</dd>
-      {kind === 'Characters' && <><dt><kbd className="keyboard-keycap keyboard-keycap-single">S</kbd></dt><dd>Toggle Secondary entries</dd></>}
+      {kind === 'Characters' && <><dt><kbd className="keyboard-keycap keyboard-keycap-single">S</kbd></dt><dd>Toggle Secondary readings</dd></>}
     </dl>
     <p className="mt-2 border-t border-border pt-2 text-xs text-muted-foreground">Changes apply immediately, including with Filters or View open. Shortcuts pause while you type or a detail or hint card is open.</p>
   </>}><Button asChild variant="ghost" size="icon" className="size-6" aria-label="Filter keyboard shortcuts"><span><Keyboard className="size-4" aria-hidden="true"/></span></Button></ClickHint>;
@@ -825,10 +825,17 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   const query = search.q ?? '';
   const strokeCount = search.strokes ?? '';
   const pinyinOnly = Boolean(search.py);
-  // Remembered "Secondary entries" choice for search results; read after mount so SSR agrees.
+  // Remembered Secondary readings & Secondary meanings choices; read after mount so SSR agrees.
   const [hideSecondary, setHideSecondaryState] = useState(false);
-  useEffect(() => { try { setHideSecondaryState(localStorage.getItem(SECONDARY_RESULTS_KEY) === '1'); } catch { /* storage unavailable */ } }, []);
+  const [hideSecondaryMeanings, setHideSecondaryMeaningsState] = useState(false);
+  useEffect(() => {
+    try {
+      setHideSecondaryState(localStorage.getItem(SECONDARY_RESULTS_KEY) === '1');
+      setHideSecondaryMeaningsState(secondaryMeaningsHidden(SECONDARY_MEANINGS_KEY));
+    } catch { /* storage unavailable */ }
+  }, []);
   const setHideSecondary = (value: boolean) => { setHideSecondaryState(value); try { localStorage.setItem(SECONDARY_RESULTS_KEY, value ? '1' : '0'); } catch { /* ignore */ } };
+  const setHideSecondaryMeanings = (value: boolean) => { setHideSecondaryMeaningsState(value); try { localStorage.setItem(SECONDARY_MEANINGS_KEY, value ? '1' : '0'); } catch { /* ignore */ } };
   const hasUsage = kind !== 'Strokes';
   const sort = hasUsage && (search.sort === 'pinyin' || search.sort === 'random') ? search.sort : 'rank';
   const seed = search.seed ?? 1;
@@ -900,9 +907,9 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   const graphicalSheetIndex = selectedGraphicalId !== null && isGraphical ? graphicalItems.findIndex(item => item.detailId === selectedGraphicalId) : -1;
   // `rank` is the drafted filter source (Characters only; absent = the shown source). It rides
   // with the Rank filter's Apply but is not itself a filter, so it never lights X/Clear.
-  const appliedFilters = { q: query, strokes: strokeCount, usage, py: search.py, usageUpTo: search.usageUpTo, strokesUpTo: search.strokesUpTo, hideRadicals: hideRadicalsField, hideSecondary, includeTraditional: preferences.includeTraditional, rank: kind === 'Characters' && search.rank !== rankSource ? search.rank : undefined, col: collectionKey || undefined };
-  const activeFilters = Boolean(strokeCount || usage || savedOnly || hideRadicals || (kind === 'Characters' && hideSecondary) || (kind !== 'Strokes' && !preferences.includeTraditional));
-  const clearFilters = () => { if (kind !== 'Strokes' && !preferences.includeTraditional) setPreferences({ ...preferences, includeTraditional: true }); if (kind === 'Characters') setHideSecondary(false); set({ strokes: '', usage: undefined, status: undefined, col: undefined, page: 1, id: '', variant: undefined, usageUpTo: undefined, strokesUpTo: undefined, hideRadicals: undefined }); };
+  const appliedFilters = { q: query, strokes: strokeCount, usage, py: search.py, usageUpTo: search.usageUpTo, strokesUpTo: search.strokesUpTo, hideRadicals: hideRadicalsField, hideSecondary, hideSecondaryMeanings, includeTraditional: preferences.includeTraditional, rank: kind === 'Characters' && search.rank !== rankSource ? search.rank : undefined, col: collectionKey || undefined };
+  const activeFilters = Boolean(strokeCount || usage || savedOnly || hideRadicals || (kind === 'Characters' && (hideSecondary || hideSecondaryMeanings)) || (kind !== 'Strokes' && !preferences.includeTraditional));
+  const clearFilters = () => { if (kind !== 'Strokes' && !preferences.includeTraditional) setPreferences({ ...preferences, includeTraditional: true }); if (kind === 'Characters') { setHideSecondary(false); setHideSecondaryMeanings(false); } set({ strokes: '', usage: undefined, status: undefined, col: undefined, page: 1, id: '', variant: undefined, usageUpTo: undefined, strokesUpTo: undefined, hideRadicals: undefined }); };
   const setPage = (p: number) => set({ page: p, id: '' });
   const detailLoading = useDetailLoading();
   const setSelectedId = (id: string, matchReading?: string) => { void detailLoading.run(id, () => { const entry = savedGlyphEntry(id); return set(entry ? { ...savedGlyphDestination(entry), variant: entry.radicalVariant, matchReading } : { id, variant: undefined, matchReading }); }); };
@@ -959,14 +966,13 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   // A selected substitute is its own card, so paging, highlight and arrows follow that card.
   const cardSelectedId = requestedHeading && requestedForm && isRadicalSubstitute(requestedHeading.kangxiIndex, requestedForm.key) ? requestedId : groupScripts && targetId.startsWith(`${kind}:`) && entries.some(entry => entry.id === `${kind}:${cardHead(targetId.slice(kind.length + 1))}`) ? `${kind}:${cardHead(targetId.slice(kind.length + 1))}` : targetId;
   const unordered = useMemo(() => includeSelectedRecord(requestedHeading && requestedForm ? [...entries, radicalVariantEntry(requestedHeading, requestedForm)] : entries, browsed, savedOnly ? requestedId : cardSelectedId), [entries, browsed, requestedHeading, requestedForm, savedOnly, requestedId, cardSelectedId]);
-  // Secondary-reading results (Characters only): a search that matches a character through a
-  // reading other than its primary one lists a card for that exact reading; the remembered
-  // "Secondary entries" switch hides them (secondary-reading-results.ts).
+  // Secondary-reading & secondary-meaning results (Characters only): the remembered
+  // "Secondary readings" and "Secondary meanings" switches control each independently.
   const ordered = useMemo(() => orderLibrary(unordered, sort, seed), [unordered, sort, seed]);
   const secondaryKeepId = savedOnly ? requestedId : cardSelectedId;
   const secondaryResults = useMemo(() => kind === 'Characters'
-    ? expandSecondaryReadings(ordered, query, search.py === 'exact' ? 'exact' : pinyinOnly ? 'pinyin' : 'any', hideSecondary, secondaryKeepId)
-    : { entries: ordered, count: 0 }, [kind, ordered, query, search.py, pinyinOnly, hideSecondary, secondaryKeepId, catalogVersion]);
+    ? expandSecondaryReadings(ordered, query, search.py === 'exact' ? 'exact' : pinyinOnly ? 'pinyin' : 'any', hideSecondary, secondaryKeepId, hideSecondaryMeanings)
+    : { entries: ordered, count: 0, meaningCount: 0 }, [kind, ordered, query, search.py, pinyinOnly, hideSecondary, hideSecondaryMeanings, secondaryKeepId, catalogVersion]);
   const pronunciationSearch = useMemo(() => hanziPronunciationSearch(query, pinyinOnly), [query, pinyinOnly, catalogVersion]);
   const filtered = useMemo(() => orderPronunciationMatches(secondaryResults.entries, pronunciationSearch), [secondaryResults.entries, pronunciationSearch]);
   // Preserve explicitly selected records even when browsing filters exclude them;
@@ -1206,7 +1212,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
             <CatalogPagination {...graphicalPaginationProps}/>
           </section></div>
         </> : <>
-        <DraftFilterForm headingActions={<GlyphFilterShortcutHint kind={k}/>} historyScope={k} showCount={false} searchKey="q" searchModeKey="py" grouped applied={appliedFilters} active={activeFilters} count={filtered.length} resetLabel="Reset" onApply={({ hideSecondary: nextHideSecondary, includeTraditional, ...draft }) => { if (includeTraditional !== preferences.includeTraditional) setPreferences({ ...preferences, includeTraditional }); setHideSecondary(nextHideSecondary); set({ ...draft, status: undefined, page: 1, id: '', variant: undefined }); }} onClear={() => { clearFilters(); return { q: query, strokes: '', usage: undefined, py: search.py, usageUpTo: undefined, strokesUpTo: undefined, hideRadicals: undefined, hideSecondary: kind === 'Characters' ? false : hideSecondary, includeTraditional: kind !== 'Strokes' ? true : preferences.includeTraditional, rank: appliedFilters.rank, col: undefined }; }} chips={[...(savedOnly ? [{ label: `Collection: ${collectionFilterLabel(collectionChoices, collectionIds)}`, clear: { col: undefined } }] : []), ...(appliedFilters.usage ? [{ label: (() => { const custom = parseRankRange(appliedFilters.usage); if (custom) return `Rank ${rankRangeLabel(custom)}`; return usageUpTo ? `Rank 1–${(usageGroups(kind).find(group => group.value === appliedFilters.usage)?.max ?? 0).toLocaleString('en-US')}` : usageGroups(kind).find(group => group.value === appliedFilters.usage)?.label ?? appliedFilters.usage; })(), clear: { usage: undefined, usageUpTo: undefined } }] : []), ...(appliedFilters.strokes ? [{ label: formatStrokeRangeLabel(appliedFilters.strokes, strokesUpTo), clear: { strokes: '', strokesUpTo: undefined } }] : []), ...(hideRadicals ? [{ label: 'Radicals hidden', clear: { hideRadicals: undefined } }] : [])]} filterFields={({ draft, patch }) => { const draftRankSource: RankSource = k === 'Characters' ? draft.rank ?? rankSource : 'written'; return <>
+        <DraftFilterForm headingActions={<GlyphFilterShortcutHint kind={k}/>} historyScope={k} showCount={false} searchKey="q" searchModeKey="py" grouped applied={appliedFilters} active={activeFilters} count={filtered.length} resetLabel="Reset" onApply={({ hideSecondary: nextHideSecondary, hideSecondaryMeanings: nextHideSecondaryMeanings, includeTraditional, ...draft }) => { if (includeTraditional !== preferences.includeTraditional) setPreferences({ ...preferences, includeTraditional }); setHideSecondary(nextHideSecondary); setHideSecondaryMeanings(nextHideSecondaryMeanings); set({ ...draft, status: undefined, page: 1, id: '', variant: undefined }); }} onClear={() => { clearFilters(); return { q: query, strokes: '', usage: undefined, py: search.py, usageUpTo: undefined, strokesUpTo: undefined, hideRadicals: undefined, hideSecondary: kind === 'Characters' ? false : hideSecondary, hideSecondaryMeanings: kind === 'Characters' ? false : hideSecondaryMeanings, includeTraditional: kind !== 'Strokes' ? true : preferences.includeTraditional, rank: appliedFilters.rank, col: undefined }; }} chips={[...(savedOnly ? [{ label: `Collection: ${collectionFilterLabel(collectionChoices, collectionIds)}`, clear: { col: undefined } }] : []), ...(appliedFilters.usage ? [{ label: (() => { const custom = parseRankRange(appliedFilters.usage); if (custom) return `Rank ${rankRangeLabel(custom)}`; return usageUpTo ? `Rank 1–${(usageGroups(kind).find(group => group.value === appliedFilters.usage)?.max ?? 0).toLocaleString('en-US')}` : usageGroups(kind).find(group => group.value === appliedFilters.usage)?.label ?? appliedFilters.usage; })(), clear: { usage: undefined, usageUpTo: undefined } }] : []), ...(appliedFilters.strokes ? [{ label: formatStrokeRangeLabel(appliedFilters.strokes, strokesUpTo), clear: { strokes: '', strokesUpTo: undefined } }] : []), ...(hideRadicals ? [{ label: 'Radicals hidden', clear: { hideRadicals: undefined } }] : [])]} filterFields={({ draft, patch }) => { const draftRankSource: RankSource = k === 'Characters' ? draft.rank ?? rankSource : 'written'; return <>
           <CollectionFilter collections={collectionChoices} value={parseCollectionIds(draft.col)} onChange={ids => patch({ col: ids.join(',') || undefined })}/>
           {hasUsage && <span className="filter-field-row"><FrequencyRangeControl labelled={false} source={k === 'Characters' ? { value: draftRankSource, defaultValue: rankSource, onChange: next => patch({ rank: next === rankSource ? undefined : next }) } : undefined} value={parseGameUsageFilter(kind, draft.usage) ?? ''} upTo={draft.usageUpTo === '1'} groups={(draftRankSource === filterRankSource ? rankGroups : usageGroups(kind)).map(group => ({ ...group, label: group.value === 'unranked' && compatibleFilters && draftRankSource === filterRankSource ? `Unranked · ${availableOptions.unrankedCount.toLocaleString('en-US')}` : usageGroupLabel(group, kind, preferences.includeTraditional, draftRankSource) }))} maxRank={draftRankSource === filterRankSource ? maxRank : usageRankMaximum(kind, preferences.includeTraditional, draftRankSource)} onChange={(nextUsage, upTo) => patch({ usage: nextUsage || undefined, usageUpTo: upTo ? '1' : undefined })}/></span>}
           {k !== 'Strokes' && <span className="filter-field-row"><StrokeRangeControl labelled={false} value={draft.strokes ?? ''} strokesUpTo={draft.strokesUpTo === '1'} minStrokes={strokeBounds.min} maxStrokes={strokeBounds.max} onChange={strokes => patch({ strokes, strokesUpTo: undefined })}/></span>}
@@ -1216,7 +1222,8 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
           {/* Share the global script preference, but keep manual edits in the filter draft. */}
           {k !== 'Strokes' && <label className="library-remember-row"><span>Show <span className="traditional-character">Traditional</span></span><Switch className="traditional-switch" checked={draft.includeTraditional} onCheckedChange={includeTraditional => patch({ includeTraditional })} aria-label="Show Traditional"/></label>}
           {/* Like the other filter switches, only Apply commits this remembered choice. */}
-          {secondaryResults.count > 0 && <label className="library-remember-row" title="Include characters that match this search through a secondary reading"><span>Secondary entries</span><Switch checked={!draft.hideSecondary} onCheckedChange={checked => patch({ hideSecondary: !checked })} aria-label="Secondary entries"/></label>}
+          {secondaryResults.count > 0 && <label className="library-remember-row" title="Include characters that match this search through a secondary reading"><span>Secondary readings</span><Switch checked={!draft.hideSecondary} onCheckedChange={checked => patch({ hideSecondary: !checked })} aria-label="Secondary readings"/></label>}
+          {secondaryResults.meaningCount > 0 && <label className="library-remember-row" title="Include characters that match this search through a secondary meaning"><span>Secondary meanings</span><Switch checked={!draft.hideSecondaryMeanings} onCheckedChange={checked => patch({ hideSecondaryMeanings: !checked })} aria-label="Secondary meanings"/></label>}
         </>; }}>{({ draft, patch }) => <>
           <PinyinSearchInput value={draft.q} onChange={q => patch({ q })} py={draft.py} onPyChange={py => patch({ py })} ariaLabel="Search character library" placeholder="Search Chinese, pinyin or English…"/>
         </>}</DraftFilterForm>

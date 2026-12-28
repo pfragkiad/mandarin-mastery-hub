@@ -69,10 +69,10 @@ describe('Sound chart secondary readings', () => {
     expect(card?.querySelector('.glyph-usage-meaning .more-readings-badge')).toHaveAttribute('aria-label', 'All meanings of 乐: +1 meaning');
   });
 
-  it('starts with Secondary entries off when nothing is remembered', () => {
+  it('starts with Secondary readings off when nothing is remembered', () => {
     localStorage.clear();
     const { container } = renderSound('pao', 1);
-    expect(screen.getByRole('switch', { name: 'Secondary entries' })).not.toBeChecked();
+    expect(screen.getByRole('switch', { name: 'Secondary readings' })).not.toBeChecked();
     expect(cardOf(container, '泡')).toBeUndefined();
   });
 
@@ -86,7 +86,7 @@ describe('Sound chart secondary readings', () => {
   it('hides secondary readings with the remembered switch and restores them', () => {
     const { container } = renderSound('pao', 1);
     expect(cardOf(container, '泡')).toBeDefined();
-    const toggle = screen.getByRole('switch', { name: 'Secondary entries' });
+    const toggle = screen.getByRole('switch', { name: 'Secondary readings' });
     expect(toggle).toBeChecked();
     fireEvent.click(toggle);
     const showAll = screen.queryByRole('button', { name: /show all/i });
@@ -94,7 +94,7 @@ describe('Sound chart secondary readings', () => {
     expect(cardOf(container, '泡')).toBeUndefined();
     expect(container.querySelector('.sound-secondary-pill')).toBeNull();
     expect(localStorage.getItem('tutor.sound.primaryReadingsOnly')).toBe('1');
-    fireEvent.click(screen.getByRole('switch', { name: 'Secondary entries' }));
+    fireEvent.click(screen.getByRole('switch', { name: 'Secondary readings' }));
     const again = screen.queryByRole('button', { name: /show all/i });
     if (again) fireEvent.click(again);
     expect(cardOf(container, '泡')).toBeDefined();

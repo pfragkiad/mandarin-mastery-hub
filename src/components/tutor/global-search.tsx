@@ -10,7 +10,9 @@ import { vocabularyKind, type Word } from '@/lib/mandarin';
 import { loadIdioms } from '@/lib/idioms';
 import { sectionIcons } from '@/lib/section-icons';
 import { ExampleTabBar, SecondaryEntriesToggle } from './example-tabs';
-import { SECONDARY_RESULTS_KEY, secondaryEntriesHidden } from '@/lib/secondary-reading-results';
+import { primaryReading } from '@/lib/catalog-store';
+import { pinyinReadingMatches } from '@/lib/pinyin-tones';
+import { SECONDARY_MEANINGS_KEY, SECONDARY_RESULTS_KEY, secondaryEntriesHidden, secondaryMeaningsHidden } from '@/lib/secondary-reading-results';
 import { SearchHitContent } from './search-hit-content';
 import { IncrementalList } from './incremental-list';
 import { PinyinSearchInput, SearchBoxActionsContext } from './filter-form';
@@ -161,30 +163,53 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
   // Words order by their recorded spoken frequency once that lazy table is here (same source as cards).
   const rankSource = defaultWordRankSource(preferences.wordRankSource);
   // eslint-disable-next-line react-hooks/exhaustive-deps -- catalogVersion / wordFrequencyVersion re-run the search when lazy data lands
-  // Remembered "Secondary entries" choice, shared with the Glyphs grid; read after mount so SSR agrees.
+  // Remembered Secondary readings (off by default) and Secondary meanings (on by default) choices;
+  // read after mount so SSR agrees.
   const [hideSecondary, setHideSecondaryState] = useState(true);
-  useEffect(() => { try { setHideSecondaryState(secondaryEntriesHidden(SECONDARY_RESULTS_KEY)); } catch { /* storage unavailable */ } }, [open]);
+  const [hideSecondaryMeanings, setHideSecondaryMeaningsState] = useState(false);
+  useEffect(() => {
+    try {
+      setHideSecondaryState(secondaryEntriesHidden(SECONDARY_RESULTS_KEY));
+      setHideSecondaryMeaningsState(secondaryMeaningsHidden(SECONDARY_MEANINGS_KEY));
+    } catch { /* storage unavailable */ }
+  }, [open]);
   const setHideSecondary = (value: boolean) => { setHideSecondaryState(value); try { localStorage.setItem(SECONDARY_RESULTS_KEY, value ? '1' : '0'); } catch { /* ignore */ } };
+  const setHideSecondaryMeanings = (value: boolean) => { setHideSecondaryMeaningsState(value); try { localStorage.setItem(SECONDARY_MEANINGS_KEY, value ? '1' : '0'); } catch { /* ignore */ } };
   const allHits = useMemo(() => searchAll(searchItems, applied.query, preferences.includeTraditional, Infinity, applied.py, { phrases: true, splitReadings: true, ...(preferences.rankSource ? { characterRankSource: preferences.rankSource } : {}), ...(wordFrequencyStore.loaded ? { wordRank: word => wordRank(word, rankSource) } : {}) }), [searchItems, applied, preferences.includeTraditional, preferences.rankSource, catalogVersion, wordFrequencyVersion, rankSource]);
   // One ordered search, split by record kind: each tab keeps the search's own order.
   const groups = useMemo(() => {
     const byTab: Record<SearchTab, SearchHit[]> = { word: [], character: [], component: [], radical: [], phrase: [], idiom: [] };
     for (const hit of allHits) byTab[hitTab(hit)].push(hit);
-    // Characters matched through a secondary reading list one row per matching reading; the
-    // remembered "Secondary entries" pill hides those rows (secondary-reading-results.ts).
+    // Characters matched through a secondary reading or secondary meaning can be hidden
+    // independently through the remembered switches under the tab rule.
     // searchAll already placed each of those rows by its own match step.
     const secondaryCount = byTab.character.filter(hit => hit.kind !== 'Word' && hit.matchedReading).length;
+    const secondaryMeaningCount = byTab.character.filter(hit => hit.kind !== 'Word' && hit.matchedMeaning).length;
     if (hideSecondary) byTab.character = byTab.character.filter(hit => hit.kind === 'Word' || !hit.matchedReading);
-    return { ...byTab, secondaryCount };
-  }, [allHits, applied, hideSecondary]);
-  const secondaryToggle = groups.secondaryCount > 0 ? <SecondaryEntriesToggle checked={!hideSecondary} onCheckedChange={checked => setHideSecondary(!checked)} title={hideSecondary ? 'Secondary readings are hidden. Click to also list characters that match this search only through a secondary reading.' : 'Click to hide rows for characters that match this search through a secondary reading.'}/> : null;
+    if (hideSecondaryMeanings) {
+      byTab.character = byTab.character.flatMap<SearchHit>(hit => {
+        if (hit.kind === 'Word' || !hit.matchedMeaning) return [hit];
+        const reading = hit.matchedReading ?? primaryReading(hit.hanzi) ?? '';
+        if (applied.py === 'any' && reading && pinyinReadingMatches(reading, applied.query, false)) {
+          const { matchedMeaning: _drop, ...rest } = hit;
+          return [rest];
+        }
+        return [];
+      });
+    }
+    return { ...byTab, secondaryCount, secondaryMeaningCount };
+  }, [allHits, applied, hideSecondary, hideSecondaryMeanings]);
+  const secondaryToggle = groups.secondaryCount > 0 || groups.secondaryMeaningCount > 0 ? <>
+    {groups.secondaryCount > 0 && <SecondaryEntriesToggle label="Secondary readings" checked={!hideSecondary} onCheckedChange={checked => setHideSecondary(!checked)} title={hideSecondary ? 'Secondary readings are hidden. Click to also list characters that match this search only through a secondary reading.' : 'Click to hide rows for characters that match this search through a secondary reading.'}/>}
+    {groups.secondaryMeaningCount > 0 && <SecondaryEntriesToggle label="Secondary meanings" checked={!hideSecondaryMeanings} onCheckedChange={checked => setHideSecondaryMeanings(!checked)} title={hideSecondaryMeanings ? 'Secondary meanings are hidden. Click to also list characters that match this search through a secondary meaning.' : 'Click to hide rows for characters that match this search only through a secondary meaning.'}/>}
+  </> : null;
   const pronunciationSearch = useMemo(() => hanziPronunciationSearch(applied.query, applied.py !== 'any', searchItems), [applied, searchItems, catalogVersion]);
   const active = tab && groups[tab].length ? tab : pronunciationSearch && groups.character.some(hit => hit.kind !== 'Word' && hit.hanzi === pronunciationSearch.written) ? 'character' : SEARCH_TABS.find(item => groups[item.id].length)?.id;
   const tabHits = active ? groups[active] : [];
   const pages = Math.max(1, Math.ceil(tabHits.length / density.size));
   const current = Math.min(page, pages);
   const hits = tabHits.slice((current - 1) * density.size, current * density.size);
-  const searchRef = useSearchWindowHeight(resize.sheet, open, `${applied.query}\0${active}\0${current}\0${hits.length}\0${catalogVersion}\0${hideSecondary}`);
+  const searchRef = useSearchWindowHeight(resize.sheet, open, `${applied.query}\0${active}\0${current}\0${hits.length}\0${catalogVersion}\0${hideSecondary}\0${hideSecondaryMeanings}`);
   useEffect(() => { if (page > pages) setPage(pages); }, [page, pages]);
   const changePage = (next: number) => {
     setPage(next);

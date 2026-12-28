@@ -18,11 +18,11 @@ export const useExampleTab = () => useContext(Context)?.active;
 
 const formatTabLabel = (label: string, count?: number) => typeof count === 'number' ? `${label} (${count})` : label;
 
-/** One controlled Secondary entries switch for the Sound card and Search everything: the
+/** One controlled Secondary readings/meanings switch for the Sound card and Search everything: the
  * same shared Switch + label row as the Decomposition tools. Callers retain their exact
- * matching and remembered choice (off until the learner turns it on). */
-export function SecondaryEntriesToggle({ checked, onCheckedChange, title }: { checked: boolean; onCheckedChange: (checked: boolean) => void; title: string }) {
-  return <label className="decomposition-structure-switch sound-secondary-toggle" title={title}><Switch checked={checked} onCheckedChange={onCheckedChange} aria-label="Secondary entries"/><span>Secondary entries</span></label>;
+ * matching and remembered choice. */
+export function SecondaryEntriesToggle({ checked, onCheckedChange, title, label = 'Secondary readings' }: { checked: boolean; onCheckedChange: (checked: boolean) => void; title: string; label?: string }) {
+  return <label className="decomposition-structure-switch sound-secondary-toggle" title={title}><Switch checked={checked} onCheckedChange={onCheckedChange} aria-label={label}/><span>{label}</span></label>;
 }
 
 /** Shared horizontal viewport for Search and every detail tab row. Arrows only scroll;

@@ -54,7 +54,7 @@ afterEach(() => { cleanup(); workspace.includeTraditional = false; workspace.set
 const page = () => <TooltipProvider><CharactersPage search={{}} onSearch={() => {}} /></TooltipProvider>;
 
 // Exercise the real page's switch and storage, not just the generic draft form.
-describe('Secondary entries filter draft', () => {
+describe('Secondary readings filter draft', () => {
   it('keeps results and the remembered choice unchanged until Apply; Reset discards edits', async () => {
     workspace.version = 1;
     localStorage.setItem(SECONDARY_RESULTS_KEY, '0');
@@ -63,16 +63,16 @@ describe('Secondary entries filter draft', () => {
     const cards = () => Number(container.querySelector('.catalog-page-range')?.textContent?.match(/of ([\d,]+)/)?.[1]?.replaceAll(',', ''));
     const before = cards();
     fireEvent.click(screen.getByRole('button', { name: 'Filters' }));
-    fireEvent.click(screen.getByRole('switch', { name: 'Secondary entries' }));
+    fireEvent.click(screen.getByRole('switch', { name: 'Secondary readings' }));
     expect(cards()).toBe(before);
     expect(localStorage.getItem(SECONDARY_RESULTS_KEY)).toBe('0');
     expect(change).not.toHaveBeenCalled();
     expect(screen.getByRole('button', { name: 'Apply' })).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Reset' }));
-    expect(screen.getByRole('switch', { name: 'Secondary entries' })).toBeChecked();
+    expect(screen.getByRole('switch', { name: 'Secondary readings' })).toBeChecked();
     expect(screen.queryByRole('button', { name: 'Apply' })).not.toBeInTheDocument();
     expect(localStorage.getItem(SECONDARY_RESULTS_KEY)).toBe('0');
-    fireEvent.click(screen.getByRole('switch', { name: 'Secondary entries' }));
+    fireEvent.click(screen.getByRole('switch', { name: 'Secondary readings' }));
     fireEvent.click(screen.getByRole('button', { name: 'Apply' }));
     await waitFor(() => expect(localStorage.getItem(SECONDARY_RESULTS_KEY)).toBe('1'));
     await waitFor(() => expect(cards()).toBeLessThan(before));
@@ -158,7 +158,7 @@ describe('Immediate glyph filter shortcuts', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Filter keyboard shortcuts' }));
     expect(screen.getByText('Toggle Show radicals')).toBeInTheDocument();
     expect(screen.getByText('Toggle Show Traditional')).toBeInTheDocument();
-    expect(screen.getByText('Toggle Secondary entries')).toBeInTheDocument();
+    expect(screen.getByText('Toggle Secondary readings')).toBeInTheDocument();
     expect(screen.getByText(/Changes apply immediately/)).toBeInTheDocument();
   });
 

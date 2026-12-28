@@ -60,26 +60,47 @@ function virtualEntry<T extends { hanzi: string }>(entry: T, reading: string | u
 }
 
 /** Replace/extend matched records with their secondary-reading cards, in place in the list.
- *  `hideSecondary` (the "Secondary entries" switch off) drops those cards, and with them records
- *  that matched only through a secondary reading — except `keepId`, the explicitly selected record.
- *  `count` is how many secondary cards the search produced, hidden or not. */
-export function expandSecondaryReadings<T extends { id?: string; hanzi: string; pinyin: string; matchedReading?: string; matchedMeaning?: MatchedMeaning }>(entries: readonly T[], query: string, mode: SecondaryMode, hideSecondary = false, keepId = ''): { entries: T[]; count: number } {
+ *  `hideSecondary` (the "Secondary readings" switch off) drops secondary-reading cards, and with
+ *  them records that matched only through a secondary reading — except `keepId`.
+ *  `hideSecondaryMeanings` (the "Secondary meanings" switch off) drops cards that matched only
+ *  through a secondary meaning (retaining cards whose own reading also matches in 'any' mode,
+ *  and always keeping `keepId`).
+ *  `count` and `meaningCount` report how many matching cards exist, hidden or not. */
+export function expandSecondaryReadings<T extends { id?: string; hanzi: string; pinyin: string; matchedReading?: string; matchedMeaning?: MatchedMeaning }>(entries: readonly T[], query: string, mode: SecondaryMode, hideSecondary = false, keepId = '', hideSecondaryMeanings = false): { entries: T[]; count: number; meaningCount: number } {
   let count = 0;
+  let meaningCount = 0;
   const out: T[] = [];
+  const push = (entry: T, reading: string | undefined, meaningReading: string) => {
+    const meaning = secondaryMeaningMatch(entry.hanzi, meaningReading, query, mode);
+    if (meaning) meaningCount++;
+    if (meaning && hideSecondaryMeanings) {
+      if ((mode === 'any' && meaningReading && pinyinReadingMatches(meaningReading, query, false)) || entry.id === keepId) {
+        out.push(virtualEntry(entry, reading, undefined));
+      }
+      return;
+    }
+    out.push(virtualEntry(entry, reading, meaning));
+  };
   for (const entry of entries) {
     const match = secondaryReadingMatches(entry.hanzi, entry.pinyin, query, mode);
     count += match.secondary.length;
-    if (!match.secondary.length) { out.push(virtualEntry(entry, entry.matchedReading, secondaryMeaningMatch(entry.hanzi, entry.matchedReading ?? primaryReading(entry.hanzi) ?? '', query, mode))); continue; }
-    if (match.primary || (hideSecondary && entry.id === keepId)) out.push(virtualEntry(entry, undefined, secondaryMeaningMatch(entry.hanzi, primaryReading(entry.hanzi) ?? '', query, mode)));
-    if (!hideSecondary) for (const reading of match.secondary) out.push(virtualEntry(entry, reading, secondaryMeaningMatch(entry.hanzi, reading, query, mode)));
+    if (!match.secondary.length) { push(entry, entry.matchedReading, entry.matchedReading ?? primaryReading(entry.hanzi) ?? ''); continue; }
+    if (match.primary || (hideSecondary && entry.id === keepId)) push(entry, undefined, primaryReading(entry.hanzi) ?? '');
+    if (!hideSecondary) for (const reading of match.secondary) push(entry, reading, reading);
   }
-  return { entries: out, count };
+  return { entries: out, count, meaningCount };
 }
 
-/** Remembered "Secondary entries" choice for search results (stored as hidden: '1' = off,
+/** Remembered "Secondary readings" choice for search results (stored as hidden: '1' = off,
  *  '0' = on). Nothing stored means off: see secondaryEntriesHidden. */
 export const SECONDARY_RESULTS_KEY = 'tutor.search.hideSecondaryReadings';
-/** Owner rule: the Secondary entries switch starts OFF on the Sound card and in Search
+/** Remembered "Secondary meanings" choice for search results (stored as hidden: '1' = off,
+ *  '0' = on). Nothing stored means ON: see secondaryMeaningsHidden. */
+export const SECONDARY_MEANINGS_KEY = 'tutor.search.hideSecondaryMeanings';
+/** Owner rule: the Secondary readings switch starts OFF on the Sound card and in Search
  *  everything; only an explicit stored '0' shows them. The Glyphs grid keeps its own filter
  *  default (shown until hidden), because there hiding is a filter that Clear filters undoes. */
 export const secondaryEntriesHidden = (key: string): boolean => { try { return localStorage.getItem(key) !== '0'; } catch { return true; } };
+/** Owner rule (2026-12-28): the Secondary meanings switch starts ON by default everywhere;
+ *  only an explicit stored '1' hides them. */
+export const secondaryMeaningsHidden = (key = SECONDARY_MEANINGS_KEY): boolean => { try { return localStorage.getItem(key) === '1'; } catch { return false; } };

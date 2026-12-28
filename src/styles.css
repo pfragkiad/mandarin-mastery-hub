@@ -7921,7 +7921,7 @@ html:root .current-meaning-pill { margin-inline-start: 6px; }
    writing switches (Arrows, Next stroke), on = secondary readings listed. */
 /* Filter pills under the tab rule: left-aligned, one shared gap wherever they appear; where a
    Frequency row follows the tabs (Sound card) the same pill starts that row instead. */
-.example-tabs-below { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 8px; margin-top: var(--example-tabs-below-gap, 14px); }
+.example-tabs-below { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 8px 16px; margin-top: var(--example-tabs-below-gap, 14px); }
 :is(.example-tabs-below, .example-controls-toolbar) > .stroke-pill { flex: none; border: 1px solid var(--border); border-radius: 999px; padding-inline: 12px; height: 28px; font-size: 13px; }
 .readings-form-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
 .readings-form-heading h3 { margin: 0; padding-right: 0; }
