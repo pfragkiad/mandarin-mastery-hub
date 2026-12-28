@@ -7,6 +7,18 @@ holds shared categories, other top-level metadata, and the ordered part filename
 the index also records `entryOrder` as exact entry IDs. This split follows the
 recorded `hskLevel`, not whether a source is official.
 
+The [meaning-reference expansion](../../../importer/data/vocabulary-references/README.md)
+adds 1,235 unlevelled draft `word` records, including 恒星系 / 恆星系 (héng xīng xì).
+References across both Vocabulary and glyph meanings are covered, recursively
+including added entries. Existing records stay exact. Source-context expressions
+are explicitly qualified; 69 independent definitions and 239 Mandarin word readings
+are unrecorded, without invented English or composed pinyin. Reapply
+`python scripts/vocabulary_meaning_references.py --write` after base imports and
+the example/pronunciation/English overlays; `--check` verifies applied records and
+coverage. Regenerate variant glosses, lesson/vocabulary summaries, public mirrors
+and word frequency afterward. Search uses only recorded word spellings, including
+the compact index's optional trailing Traditional field.
+
 The [reference-only word review](../../../importer/data/vocabulary-glosses/README.md)
 prepends sourced English translations to 73 actual records, retaining the complete
 original meaning array afterward (星系: `galaxy`, then its original `see …` note).

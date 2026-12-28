@@ -4,11 +4,14 @@ import { pinyinReadingMatches } from "./pinyin-tones";
 import { hanziPronunciationSearch, pronunciationTier, orderPronunciationMatches } from './hanzi-pronunciation-search';
 import { speakTts, pronunciationRate, type PronunciationSpeed, type AudioAttachment } from "./audio";
 import type { SearchMode } from './site-search';
+import { recordedWordForms } from './word-forms';
 import { ALL_VOCABULARY_LEVELS, entryToWord, categoryName, loadVocabularyData, sentencePhraseEntries, phraseStyle, PHRASE_STYLES, vocabularyData, vocabularyPartsForLevels, type Entry } from "./data-contract";
 export { ALL_VOCABULARY_LEVELS };
 export type Word = {
   id: string;
   hanzi: string;
+  /** Exact source spellings retained by the compact lazy search index. */
+  recordedForms?: readonly string[];
   pinyin: string;
   meaning: string;
   type: string;
@@ -56,7 +59,7 @@ let cachedSummary: VocabularySummary | null = null;
 let pendingSummary: Promise<VocabularySummary> | null = null;
 export const getVocabularySummary = () => cachedSummary;
 
-type SearchIndexTuple = [string, string, string, string, string, string, 0 | 1, number | null];
+type SearchIndexTuple = [string, string, string, string, string, string, 0 | 1, number | null, (string | null)?];
 let cachedSearchWords: Word[] | null = null;
 let pendingSearchIndex: Promise<Word[]> | null = null;
 export const getVocabularySearchWords = () => (vocabularyLoaded ? words : cachedSearchWords);
@@ -77,10 +80,11 @@ export function loadVocabularySearchIndex(): Promise<Word[]> {
       return res.json();
     };
     pendingSearchIndex = loadRaw().then(({ rows }) => {
-      cachedSearchWords = rows.map(([id, hanzi, pinyin, meaning, translation, type, kindCode, hskLevel]) => {
+      cachedSearchWords = rows.map(([id, hanzi, pinyin, meaning, translation, type, kindCode, hskLevel, traditional]) => {
         const entryKind = kindCode === 1 ? 'phrase' : 'word';
         return {
           id, hanzi, pinyin, meaning, translation, type,
+          ...(traditional ? { recordedForms: [hanzi, traditional] } : {}),
           collection: '', level: '', sentence: '',
           entryKind,
           ...(hskLevel != null ? { entry: { entryKind, hskLevel } as Entry } : {}),
@@ -251,10 +255,10 @@ export function filterWords(
   const matches = (w: Word) =>
     !q ? true
       : pronunciation ? Number.isFinite(pronunciationTier(pronunciation, w))
-      : effectiveMode === 'hanzi' ? (w.hanzi.includes(written) || Boolean(w.idiomMeta?.traditional?.includes(written)))
+      : effectiveMode === 'hanzi' ? recordedWordForms(w).some(form => form.includes(written))
       : effectiveMode === 'english' ? normalize(w.meaning).includes(q)
       : effectiveMode === 'pinyin' || effectiveMode === 'exact' ? pinyinReadingMatches(w.pinyin, query, effectiveMode === 'exact')
-      : normalize(`${w.hanzi} ${w.idiomMeta?.traditional ?? ""} ${w.pinyin} ${w.meaning} ${w.type}`).includes(q) ||
+      : normalize(`${recordedWordForms(w).join(' ')} ${w.pinyin} ${w.meaning} ${w.type}`).includes(q) ||
         pinyinReadingMatches(w.pinyin, query, false);
   return orderPronunciationMatches(items.filter(
     (w) =>

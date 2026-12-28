@@ -94,7 +94,7 @@ def build_search_rows(entries: list[dict], variant_glosses: dict[str, dict]) -> 
         variant = variant_glosses.get(e['id'])
         meaning = (variant['gloss'] if variant and e.get('meanings') == variant['meanings'] else None) \
             or '; '.join(e.get('meanings') or [])
-        rows.append([
+        row = [
             e['id'],
             e['simplified'],
             e['pinyinDisplay'],
@@ -103,7 +103,12 @@ def build_search_rows(entries: list[dict], variant_glosses: dict[str, dict]) -> 
             entry_type_label(e),
             1 if e.get('entryKind') == 'phrase' else 0,
             e.get('hskLevel'),
-        ])
+        ]
+        # Optional trailing field: exact recorded Traditional word spelling.
+        # Old eight-field rows remain valid; no script aliases are synthesized.
+        if e.get('traditional') and e['traditional'] != e['simplified']:
+            row.append(e['traditional'])
+        rows.append(row)
 
     # 2. Distinct sentence phrases derived from words (matching sentencePhraseEntries)
     groups: dict[str, tuple[dict, list[dict]]] = {}

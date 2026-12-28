@@ -19,8 +19,11 @@ class SharedWordTests(unittest.TestCase):
         cls.planned = module.planned_entries(cls.plan)
         cls.current = read_vocabulary()
         cls.ids = {e['id'] for e in cls.planned}
+        # Reconstruct this frozen import's original baseline. Later reference-word
+        # additions belong to a separate append-only import, tested by full replay below.
+        cls.baseline_ids = set(cls.plan['baseline']['entryIds'])
         cls.before = copy.deepcopy(cls.current)
-        cls.before['entries'] = [e for e in cls.before['entries'] if e['id'] not in cls.ids]
+        cls.before['entries'] = [e for e in cls.before['entries'] if e['id'] in cls.baseline_ids]
 
     def test_exact_missing_selection_and_original_order(self):
         self.assertEqual(len(self.plan['forms']), 1176)
@@ -35,7 +38,7 @@ class SharedWordTests(unittest.TestCase):
 
     def test_existing_records_preserved_and_replay_retains_enrichment(self):
         updated = module.apply(self.before, self.planned)
-        self.assertEqual([e['id'] for e in updated['entries']], [e['id'] for e in self.current['entries']])
+        self.assertEqual([e['id'] for e in updated['entries']], [e['id'] for e in self.current['entries'] if e['id'] in self.baseline_ids | self.ids])
         self.assertEqual(updated['entries'][:len(self.before['entries'])], self.before['entries'])
         self.assertEqual(module.apply(updated, self.planned), updated)
         self.assertEqual(module.apply(self.current, self.planned), self.current)

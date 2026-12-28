@@ -6,6 +6,12 @@ The app loads these JSON parts lazily through its existing vocabulary loader.
 Shared metadata and part order come from `src/data/vocabulary/index.json`.
 Do not edit mirrored JSON independently.
 
+The unlevelled source now includes 1,235 owner-requested meaning-reference word
+records, including 恒星系 / 恆星系. Source-context and unattested data are qualified;
+see the [reference-source contract](../../../importer/data/vocabulary-references/README.md).
+The optional ninth search-index tuple field is the exact recorded Traditional word
+form, shared with the full library's exact-form search; no script alias is inferred.
+
 The source parts include 73 applied, source-bound English prefixes for formerly
 reference-only word meanings; original notes remain afterward. Reapply
 `python scripts/vocabulary_reference_glosses.py --write` after base imports and

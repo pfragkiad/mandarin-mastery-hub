@@ -1,5 +1,15 @@
 # Audit and review reports
 
+[Multi-character meaning references](vocabulary-meaning-references.json) binds
+each word/glyph meaning reference to actual Words record IDs, including targets
+introduced by imported meanings. The initial import adds 1,235 records; source
+contexts, unattested definitions/readings and the two exact non-reference
+exclusions stay explicit. Generate/check with
+`python scripts/vocabulary_meaning_references.py --write` / `--check`; see the
+[source and regeneration contract](../importer/data/vocabulary-references/README.md).
+Repository-text fingerprints use UTF-8 CRLF-to-LF only; original compressed
+dictionary/JSONL evidence retains exact SHA-256 bytes.
+
 [Reference-only word translations](vocabulary-reference-glosses.json) accounts
 for 168 exact vocabulary records: 73 applied English prefixes, 88 existing variant
 translations, five already-English abbreviations and two naming functions.

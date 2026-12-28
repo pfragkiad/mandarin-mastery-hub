@@ -10,6 +10,7 @@ import { normalizeHanziWhitespace } from './hanzi-whitespace';
 import { primaryReading, readingMeaning } from './catalog-store';
 import { secondaryReadingMatches, secondaryMeaningMatch } from './secondary-reading-results';
 import { hanziPronunciationSearch, pronunciationTier } from './hanzi-pronunciation-search';
+import { recordedWordForms } from './word-forms';
 
 const normalize = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
@@ -20,10 +21,12 @@ const normalize = (value: string) => value.normalize('NFD').replace(/[\u0300-\u0
 const wordText = new WeakMap<Word, { source: string; hanziPinyinMeaning: string; all: string; hanzi: string; meaning: string; meaningWords: string[] }>();
 const wordSearchText = (w: Word) => {
   let text = wordText.get(w);
+  const forms = recordedWordForms(w).join(' ');
+  const source = `${forms}\u0000${w.pinyin}\u0000${w.meaning}\u0000${w.translation}`;
   // Session edits may replace a word's fields, so rebuild if the source text changed.
-  if (!text || text.source !== `${w.hanzi}\u0000${w.pinyin}\u0000${w.meaning}\u0000${w.translation}`) {
+  if (!text || text.source !== source) {
     const meaning = normalize(w.meaning);
-    text = { source: `${w.hanzi}\u0000${w.pinyin}\u0000${w.meaning}\u0000${w.translation}`, hanziPinyinMeaning: normalize(`${w.hanzi} ${w.pinyin} ${w.meaning}`), all: normalize(`${w.hanzi} ${w.pinyin} ${w.meaning} ${w.translation}`), hanzi: normalize(w.hanzi), meaning, meaningWords: meaning.split(/[^a-z]+/) };
+    text = { source, hanziPinyinMeaning: normalize(`${forms} ${w.pinyin} ${w.meaning}`), all: normalize(`${forms} ${w.pinyin} ${w.meaning} ${w.translation}`), hanzi: normalize(w.hanzi), meaning, meaningWords: meaning.split(/[^a-z]+/) };
     wordText.set(w, text);
   }
   return text;
@@ -125,7 +128,7 @@ export function searchAll(items: Word[], query: string, includeTraditional = fal
     // Reuse the exact-reading search and its per-reading cards/ranks. Only the typed form
     // receives containing-word expansion; a homophone never expands to its containing words.
     const writtenHits = searchAll(items, pronunciation.written, includeTraditional, Infinity, 'hanzi', options)
-      .filter(hit => (hit.kind === 'Word' ? hit.word.hanzi : hit.hanzi).includes(pronunciation.written));
+      .filter(hit => hit.kind === 'Word' ? recordedWordForms(hit.word).some(form => form.includes(pronunciation.written)) : hit.hanzi.includes(pronunciation.written));
     const soundHits = pronunciation.readings.flatMap(reading => searchAll(items, reading, includeTraditional, Infinity, 'exact', options));
     const seen = new Set<string>();
     return [...writtenHits, ...soundHits].filter(hit => {
@@ -142,7 +145,7 @@ export function searchAll(items: Word[], query: string, includeTraditional = fal
   const hanQuery = /\p{Script=Han}/u.test(written);
   const wordMatch = pinyinMode === 'any'
     ? (w: Word) => wordSearchText(w).all.includes(q) || pinyinReadingMatches(w.pinyin, query, false)
-    : pinyinMode === 'hanzi' ? (w: Word) => w.hanzi.includes(written) || Boolean(w.idiomMeta?.traditional?.includes(written))
+    : pinyinMode === 'hanzi' ? (w: Word) => recordedWordForms(w).some(form => form.includes(written))
     // English: the word's own recorded meaning only, not its example sentence translation.
     : pinyinMode === 'english' ? (w: Word) => wordSearchText(w).meaning.includes(q)
     : (w: Word) => pinyinReadingMatches(w.pinyin, query, pinyinMode === 'exact');
@@ -161,9 +164,8 @@ export function searchAll(items: Word[], query: string, includeTraditional = fal
     return step == null ? null : step + offset;
   };
   const wordTier = (word: Word) => {
-    const text = wordSearchText(word);
-    if (text.hanzi === q) return WRITTEN_FORM;
-    if (hanQuery) return word.hanzi.includes(written) ? 0 : OTHER_TEXT;
+    if (recordedWordForms(word).some(form => normalize(form) === q)) return WRITTEN_FORM;
+    if (hanQuery) return recordedWordForms(word).some(form => form.includes(written)) ? 0 : OTHER_TEXT;
     return scopeStep([word.pinyin], word.meaning, 0) ?? OTHER_TEXT;
   };
   type RefRow = (typeof referenceCatalog)[number]['entries'][number];

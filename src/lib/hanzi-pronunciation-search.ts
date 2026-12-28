@@ -1,8 +1,9 @@
 import { searchReadings } from './catalog-store';
 import { normalizeHanziWhitespace } from './hanzi-whitespace';
 import { pinyinNumbered } from './pinyin-tones';
+import { recordedWordForms, type WrittenFormsRecord } from './word-forms';
 
-export type PronunciationRecord = { hanzi: string; pinyin: string; matchedReading?: string };
+export type PronunciationRecord = WrittenFormsRecord & { pinyin: string; matchedReading?: string };
 export type HanziPronunciationSearch = { written: string; readings: string[]; tones: string[] };
 
 /** Resolve only exact recorded input readings. Multi-character inputs need their own word
@@ -11,15 +12,15 @@ export function hanziPronunciationSearch(query: string, enabled: boolean, words:
   const written = normalizeHanziWhitespace(query).trim();
   if (!enabled || !/^\p{Script=Han}+$/u.test(written)) return null;
   const recorded = searchReadings(written);
-  const wordReadings = [...written].length > 1 || !recorded.length ? words.filter(word => word.hanzi === written).flatMap(word => word.pinyin.split('/').map(reading => reading.trim().normalize('NFC'))) : [];
+  const wordReadings = [...written].length > 1 || !recorded.length ? words.filter(word => recordedWordForms(word).includes(written)).flatMap(word => word.pinyin.split('/').map(reading => reading.trim().normalize('NFC'))) : [];
   const readings = [...new Set([...recorded, ...wordReadings].filter(Boolean))];
   return { written, readings, tones: readings.map(pinyinNumbered) };
 }
 
 /** Same whole reading and tone only, even when the ordinary Pinyin mode is loose. */
 export function pronunciationTier(search: HanziPronunciationSearch, record: PronunciationRecord): number {
-  if (record.hanzi === search.written) return 0;
-  if (record.hanzi.includes(search.written)) return 1;
+  if (recordedWordForms(record).includes(search.written)) return 0;
+  if (recordedWordForms(record).some(form => form.includes(search.written))) return 1;
   const tones = (record.matchedReading ?? record.pinyin).split('/').map(value => pinyinNumbered(value.trim()));
   const index = search.tones.findIndex(tone => tone !== '' && tones.includes(tone));
   return index < 0 ? Infinity : index + 2;
