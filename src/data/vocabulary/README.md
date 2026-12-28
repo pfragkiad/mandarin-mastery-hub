@@ -31,6 +31,10 @@ listening batch also adds explicit neutral/full-tone alternatives for 买卖, �
 `python scripts/import-preferred-pinyin-audio.py --write` after base/audio imports
 before summary/search/public-data/frequency regeneration. Check the [review report](../../../reports/pinyin-word-listening-review.json)
 before treating those historical source-label differences as new recording errors.
+The [Tone changes follow-up](../../../importer/data/hsk-audio/tone-changes-handover/CURRENT_REVIEW.md)
+also applies four approved first-tone 一 recordings: 周一, 第一 and both distinct
+十一 entries. It preserves the earlier Lovable attachments for 之一/忍不住 and
+all original meanings, pinyin and word tokens.
 Writers clean up only obsolete level parts and preserve auxiliary JSON sidecars.
 Tatoeba examples use the owner's Pass-only AI selection: 574 unchanged original
 examples plus 60 additional source pairs and 445 later application-checked Pass

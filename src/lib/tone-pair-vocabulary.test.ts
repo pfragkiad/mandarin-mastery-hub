@@ -97,7 +97,8 @@ describe('recorded two-character tone associations', () => {
     const yi1 = rulePool(enriched, 'yi-1');
     expect(yi1.some(e => e.headword === '一' && e.audio !== null)).toBe(true);
     expect(yi1.some(e => e.headword === '统一' && e.inPairMatrix)).toBe(true);
-    expect(yi1.some(e => e.headword === '第一' && e.audio === null && !e.inPairMatrix)).toBe(true);
+    expect(yi1.some(e => e.headword === '第一' && e.audio !== null)).toBe(true);
+    expect(yi1.some(e => e.headword === '单一' && e.audio === null && !e.inPairMatrix)).toBe(true);
     // Leading CC-CEDICT citation yī words (like 一点) must not be misclassified as unchanged yī.
     expect(yi1.some(e => e.headword === '一点')).toBe(false);
 
@@ -114,5 +115,23 @@ describe('recorded two-character tone associations', () => {
     expect(chains.some(e => e.headword === '导火索' && e.audio === null && !e.inPairMatrix)).toBe(true);
     // Non-consecutive third tones (like 指手画脚 3-3-4-3) stay out of longer 3rd-tone chains.
     expect(chains.some(e => e.headword === '指手画脚')).toBe(false);
+  });
+  it('uses the owner-approved first-tone 一 recordings on all four exact Tone changes entries', () => {
+    const enriched = enrichTonePairs(data, words, syllables);
+    const ids = ['70c24b6b-2c2c-5006-989d-2ecddf498a3d', '073992b0-1156-5708-aa70-ef4cdd12877e',
+      '2fee2f32-0c18-59e2-8653-ce2ba2512ff9', 'f3d149ef-8d9c-53e3-9aaf-ed9ccbbbe638'];
+    const rows = rulePool(enriched, 'yi-1').filter(row => ids.includes(row.vocabularyEntryId ?? ''));
+    expect(new Set(rows.map(row => row.vocabularyEntryId))).toEqual(new Set(ids));
+    for (const row of rows) {
+      const word = words.find(word => word.id === row.vocabularyEntryId)!;
+      expect(row.expectedSpokenTones.at(-1)).toBe(1);
+      expect(row.audio?.url).toBe(word.audio?.url);
+      expect(row.audio?.url).toMatch(/^\/__l5e\/assets-v1\//);
+      expect(row.sourceReading).toBe(word.pinyin);
+    }
+    const eleven = rows.filter(row => row.headword === '十一');
+    expect(eleven).toHaveLength(2);
+    expect(eleven[0]?.audio?.url).toBe(eleven[1]?.audio?.url);
+    expect(eleven[0]?.english).not.toBe(eleven[1]?.english);
   });
 });

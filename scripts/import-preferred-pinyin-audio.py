@@ -35,6 +35,7 @@ COVERAGE_REVIEW = 'importer/data/hsk-audio/pinyin-reading-coverage-review.json'
 COVERAGE_REPORT = 'reports/pinyin-reading-coverage-review.json'
 APPLICATION_REVIEW = 'importer/data/hsk-audio/pinyin-application-review.json'
 APPLICATION_REPORT = 'reports/pinyin-application-review.json'
+TONE_CHANGE_REVIEW = 'importer/data/hsk-audio/tone-changes-handover/listening-review.json'
 SOURCE_AUDIO_BASE = 'https://fsi-languages.yojik.eu/audiocollections/detailled/cmn-caen-tan/mp3/'
 PINNED = {
     INDEX: '59052c11fcdfd0f0f21fcaf9618371f269f4a0228eaed920c3923e827f8d81a6',
@@ -101,9 +102,55 @@ def verify_reviewed_audio(document):
     """Checksums apply to original response bytes, without text/newline conversion."""
     for row in document['reviews']:
         media = row['reviewedMedia']
-        with urllib.request.urlopen(media['url'], timeout=30) as response:
+        request = urllib.request.Request(media['url'], headers={'User-Agent': 'MandarinMasteryRecordingReview/1.0'})
+        with urllib.request.urlopen(request, timeout=30) as response:
             data = response.read()
         assert len(data) == media['bytes'] and hashlib.sha256(data).hexdigest() == media['sha256'], f"Reviewed media changed: {media['url']}"
+
+
+def reviewed_tone_change_attachments(document):
+    """Resolve newly approved whole-word clips from the unchanged upload handover.
+
+    The three owner observations cover four exact records, not new meanings or
+    chart syllables. Original archive/source bytes and returned CDN pointers stay
+    pinned; repository JSON parsing never normalizes glyphs, tones or senses.
+    """
+    assert document['schemaVersion'] == 1 and document['reviewer'] == 'owner', 'Unexpected tone-change review authority'
+    folder = Path(TONE_CHANGE_REVIEW).parent
+    for path, digest in document['pinnedInputs'].items():
+        assert hashlib.sha256((ROOT / path).read_bytes()).hexdigest() == digest, f'Reviewed handover changed: {path}'
+    handover = read(folder / 'handover.json')
+    uploads = read(folder / 'uploads.json')
+    # Original archive inventory includes offline media. Those exact responses
+    # are checked separately by --verify-reviewed-audio, never committed here.
+    for path, binding in read(folder / 'checksums.json')['files'].items():
+        if path.startswith('recordings/'):
+            continue
+        raw = (ROOT / folder / path).read_bytes()
+        assert len(raw) == binding['bytes'] and hashlib.sha256(raw).hexdigest() == binding['sha256'], f'Original handover source changed: {path}'
+    clips = {c['clipId']: c for c in handover['recordings']}
+    expected = {e['entryId']: e for e in handover['entries']}
+    key = lambda text: ''.join(unicodedata.normalize('NFC', text).lower().split())
+    attachments = {}
+    for row in document['reviews']:
+        clip = clips[row['clipId']]
+        assert row['word'] == clip['recordedHeadword'], 'Reviewed headword changed'
+        assert row['reviewedMedia'] == {'url': clip['sourceUrl'].split('?')[0], 'bytes': clip['bytes'], 'sha256': clip['sha256']}, 'Reviewed media binding changed'
+        assert row['decision'] == 'approve-exact-reading' and key(row['observedReading']).endswith('yī'), 'Unapproved recording reading'
+        assert set(row['entryIds']) == {e['entryId'] for e in handover['entries'] if e['clipId'] == row['clipId']}, 'Reviewed entry scope changed'
+        pointer = uploads[row['clipId']]
+        assert pointer['project_id'] == handover['projectId'] and pointer['size'] == clip['bytes'] and pointer['content_type'] == clip['mimeType'], 'Uploaded asset metadata changed'
+        assert re.fullmatch(r'/__l5e/assets-v1/[0-9a-f-]{36}/[^/]+\.(?:mp3|wav)', pointer['url']), 'Invalid reviewed CDN pointer'
+        for eid in row['entryIds']:
+            assert eid not in attachments, 'Duplicate reviewed tone-change entry'
+            original = expected[eid]['expectedEntry']
+            assert original['audio'] is None and key(original['pinyinDisplay']) == key(row['observedReading']), 'Reviewed reading differs from the original entry'
+            attachments[eid] = {'original': original, 'audio': {
+                'url': pointer['url'], 'source': clip['source'], 'speaker': clip['speaker'],
+                'license': clip['license'], 'licenseUrl': clip['licenseUrl'],
+                'recordingKind': 'word', 'reading': original['pinyinDisplay'],
+            }}
+    return attachments
 
 
 def application_review(document, words):
@@ -115,6 +162,8 @@ def application_review(document, words):
     assert document['schemaVersion'] == 1 and document['reviewer'] == 'owner', 'Unexpected application review'
     rows = {r['entryId']: r for r in document['rows']}
     assert len(rows) == len(document['rows']), 'Duplicate reviewed application entry'
+    new_attachments = reviewed_tone_change_attachments(read(TONE_CHANGE_REVIEW))
+    assert {eid for eid, row in rows.items() if row.get('recordingReview') == TONE_CHANGE_REVIEW} == set(new_attachments), 'Tone-change application scope changed'
     originals, states, found = [], [], set()
     for word in words:
         row = rows.get(word['id'])
@@ -130,7 +179,14 @@ def application_review(document, words):
         intermediate = {**before, 'audio': applied['audio']}
         assert current in (before, applied, intermediate), 'Reviewed data changed; do not overwrite a new edit/recording'
         if applied['audio'] is not None:
-            assert applied['audio'] == {**recorded['audio'], 'reading': row['observedReading']}, 'Recording was substituted without evidence'
+            if recorded['audio'] is None:
+                binding = new_attachments.get(word['id'])
+                assert binding is not None and row.get('recordingReview') == TONE_CHANGE_REVIEW, 'New recording needs an exact owner review'
+                assert recorded == {k: binding['original'][k] for k in recorded}, 'Reviewed original tuple changed'
+                assert all(word.get(k) == v for k, v in binding['original'].items() if k != 'audio'), 'Reviewed tone-change entry changed'
+                assert applied['audio'] == binding['audio'], 'Reviewed recording was substituted'
+            else:
+                assert applied['audio'] == {**recorded['audio'], 'reading': row['observedReading']}, 'Recording was substituted without evidence'
             assert row['observedReading'] in [s.strip() for s in applied['pinyinDisplay'].split('/')], 'Recorded reading must be an explicit displayed alternative'
         originals.append({**word, **recorded})
         states.append({'entryId': word['id'], 'word': word['simplified'], 'observedReading': row['observedReading'],
@@ -330,6 +386,7 @@ def main():
         verify_reviewed_audio(read(REVIEW))
         verify_reviewed_audio(read(WORD_REVIEW))
         verify_reviewed_audio(read(COVERAGE_REVIEW))
+        verify_reviewed_audio(read(TONE_CHANGE_REVIEW))
     pending = outputs[APPLICATION_REPORT]['pendingChanges']
     if args.check:
         assert not pending, 'Reviewed attachment corrections are pending; run --write'

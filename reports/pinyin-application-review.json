@@ -876,6 +876,206 @@
         }
       },
       "state": "applied"
+    },
+    {
+      "entryId": "073992b0-1156-5708-aa70-ef4cdd12877e",
+      "word": "第一",
+      "observedReading": "dì yī",
+      "before": {
+        "pinyinDisplay": "dì yī",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "第",
+            "pinyin": "dì",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "一",
+            "pinyin": "yī",
+            "reviewed": false
+          }
+        ],
+        "audio": null
+      },
+      "applied": {
+        "pinyinDisplay": "dì yī",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "第",
+            "pinyin": "dì",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "一",
+            "pinyin": "yī",
+            "reviewed": false
+          }
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/b963f10c-2fb0-4c8f-825a-316ef1ceec7c/tone-changes-455ff00b0e35270c.wav",
+          "source": "Wikimedia Commons / Lingua Libre / CanonNi",
+          "speaker": "CanonNi",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "recordingKind": "word",
+          "reading": "dì yī"
+        }
+      },
+      "state": "applied"
+    },
+    {
+      "entryId": "70c24b6b-2c2c-5006-989d-2ecddf498a3d",
+      "word": "周一",
+      "observedReading": "Zhōu yī",
+      "before": {
+        "pinyinDisplay": "Zhōu yī",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "周",
+            "pinyin": "Zhōu",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "一",
+            "pinyin": "yī",
+            "reviewed": false
+          }
+        ],
+        "audio": null
+      },
+      "applied": {
+        "pinyinDisplay": "Zhōu yī",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "周",
+            "pinyin": "Zhōu",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "一",
+            "pinyin": "yī",
+            "reviewed": false
+          }
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/fde5486d-a026-4185-b628-6741cafa1c92/tone-changes-0b70f2a8a87e11f8.mp3",
+          "source": "Shtooka cmn-balm-congcong",
+          "speaker": "Congcong",
+          "license": "CC BY 3.0 US",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/",
+          "recordingKind": "word",
+          "reading": "Zhōu yī"
+        }
+      },
+      "state": "applied"
+    },
+    {
+      "entryId": "2fee2f32-0c18-59e2-8653-ce2ba2512ff9",
+      "word": "十一",
+      "observedReading": "Shí Yī",
+      "before": {
+        "pinyinDisplay": "Shí Yī",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "十",
+            "pinyin": "Shí",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "一",
+            "pinyin": "Yī",
+            "reviewed": false
+          }
+        ],
+        "audio": null
+      },
+      "applied": {
+        "pinyinDisplay": "Shí Yī",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "十",
+            "pinyin": "Shí",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "一",
+            "pinyin": "Yī",
+            "reviewed": false
+          }
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/9632b7f2-f8e5-4baa-88ff-8c0f04f1eee0/tone-changes-45f8865ea311b970.wav",
+          "source": "Wikimedia Commons / Lingua Libre / Shangkuanlc",
+          "speaker": "Shangkuanlc",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "recordingKind": "word",
+          "reading": "Shí Yī"
+        }
+      },
+      "state": "applied"
+    },
+    {
+      "entryId": "f3d149ef-8d9c-53e3-9aaf-ed9ccbbbe638",
+      "word": "十一",
+      "observedReading": "shí yī",
+      "before": {
+        "pinyinDisplay": "shí yī",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "十",
+            "pinyin": "shí",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "一",
+            "pinyin": "yī",
+            "reviewed": false
+          }
+        ],
+        "audio": null
+      },
+      "applied": {
+        "pinyinDisplay": "shí yī",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "十",
+            "pinyin": "shí",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "一",
+            "pinyin": "yī",
+            "reviewed": false
+          }
+        ],
+        "audio": {
+          "url": "/__l5e/assets-v1/9632b7f2-f8e5-4baa-88ff-8c0f04f1eee0/tone-changes-45f8865ea311b970.wav",
+          "source": "Wikimedia Commons / Lingua Libre / Shangkuanlc",
+          "speaker": "Shangkuanlc",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "recordingKind": "word",
+          "reading": "shí yī"
+        }
+      },
+      "state": "applied"
     }
   ],
   "pendingChanges": []

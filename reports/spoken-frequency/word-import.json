@@ -23,8 +23,8 @@
       "bytes": 1431984
     },
     "src/data/vocabulary/unlevelled.json": {
-      "sha256": "91f4eadef6fbed461fcdfb4f8f61b5c6c69d863dcee322b5de621e6d58cb90b4",
-      "bytes": 3031160
+      "sha256": "5b5de8a5b9fb85c24451b2a7fd1142d1fb831ad62dc9b40859c93ff4b528486d",
+      "bytes": 3032350
     },
     "src/data/vocabulary/level-2.json": {
       "sha256": "fee68fbb550ddd8020d70fed8bf9b434f1a261919d9257e049841a69ad5eedcc",
@@ -2465,7 +2465,7 @@
   ],
   "runtime": {
     "path": "public/data/word-frequency.json",
-    "sha256": "a4f051947787d77bdc4c819d8b29a994df5aca2fd8987e8fb8d0c3cd531d28a8",
+    "sha256": "e8221d55d10da563bf4b50bb5b3be370487a32a11d1ccbf76bd0a5877fa1b0e0",
     "bytes": 5276289
   }
 }

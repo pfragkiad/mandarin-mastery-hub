@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "reviewer": "owner",
+  "reviewedAt": "2026-12-28",
+  "ownerConfirmation": "yes all 3 stay yī - they are fine",
+  "scope": "Owner approves the three exact linked whole-word recordings, confirming unchanged first-tone yī. Attach to the four exact existing entries, including both independent 十一 records. Preserve all lexical fields and separate meanings; no other clip or dictionary sense is certified. Original upstream response bytes are pinned; uploaded clip identity follows the preserved Lovable upload pointers.",
+  "pinnedInputs": {
+    "importer/data/hsk-audio/tone-changes-handover/handover.json": "24fd3fef5e76a3b994ff277e0bf4c8a4c16099b4a2aa595c0693ceb33c508b4b",
+    "importer/data/hsk-audio/tone-changes-handover/checksums.json": "85aefa149aa71e6815a1453c5ed218599be5ce937b5c35db3cb389d725a2b77b",
+    "importer/data/hsk-audio/tone-changes-handover/uploads.json": "97c14f25022296735e30c5f7bf9d1c565c58f03d0d07bdef08b5738384e439c0"
+  },
+  "reviews": [
+    {
+      "word": "周一",
+      "observedReading": "zhōu yī",
+      "decision": "approve-exact-reading",
+      "clipId": "0b70f2a8a87e11f8",
+      "reviewedMedia": {
+        "url": "https://fsi-languages.yojik.eu/audiocollections/detailled/cmn-balm-congcong/mp3/cmn-fcbdcb34.mp3",
+        "bytes": 12328,
+        "sha256": "0b70f2a8a87e11f8f2d5621f969e746e59cfb68feedf8778cb43ce840dd16aae"
+      },
+      "entryIds": [
+        "70c24b6b-2c2c-5006-989d-2ecddf498a3d"
+      ]
+    },
+    {
+      "word": "第一",
+      "observedReading": "dì yī",
+      "decision": "approve-exact-reading",
+      "clipId": "455ff00b0e35270c",
+      "reviewedMedia": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/LL-Q9192_%28cmn%29-CanonNi-%E7%AC%AC%E4%B8%80.wav",
+        "bytes": 86828,
+        "sha256": "455ff00b0e35270c623e70513eb0ffc4d7c587d21fe2ec22b6b5af2ea3dfe12f"
+      },
+      "entryIds": [
+        "073992b0-1156-5708-aa70-ef4cdd12877e"
+      ]
+    },
+    {
+      "word": "十一",
+      "observedReading": "shí yī",
+      "decision": "approve-exact-reading",
+      "clipId": "45f8865ea311b970",
+      "reviewedMedia": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/LL-Q727694_%28cmn%29-Shangkuanlc-%E5%8D%81%E4%B8%80.wav",
+        "bytes": 86572,
+        "sha256": "45f8865ea311b970eb711e48db5b249b8bf8fa3adec2a27fb28fa5b0842d72ed"
+      },
+      "entryIds": [
+        "2fee2f32-0c18-59e2-8653-ce2ba2512ff9",
+        "f3d149ef-8d9c-53e3-9aaf-ed9ccbbbe638"
+      ]
+    }
+  ]
+}

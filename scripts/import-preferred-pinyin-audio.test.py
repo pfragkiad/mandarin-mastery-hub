@@ -143,8 +143,10 @@ class ListeningReviewBindings(unittest.TestCase):
     def test_application_changes_real_fields_and_preserves_original_source_tuples(self):
         document = audio.read(audio.APPLICATION_REVIEW)
         words = [copy.deepcopy(row['recordedEntry']) for row in document['rows']]
+        additions = audio.reviewed_tone_change_attachments(audio.read(audio.TONE_CHANGE_REVIEW))
+        words = [{**copy.deepcopy(additions[w['id']]['original']), **w} if w['id'] in additions else w for w in words]
         originals, pending = audio.application_review(document, words)
-        self.assertEqual(len(pending['pendingChanges']), 18)
+        self.assertEqual(len(pending['pendingChanges']), 22)
         before = copy.deepcopy(words)
         for word, row in zip(words, document['rows']):
             word.update(copy.deepcopy(row['applied']))
@@ -173,6 +175,38 @@ class ListeningReviewBindings(unittest.TestCase):
         row['dictionaryEvidence'] = []
         with self.assertRaises(AssertionError):
             audio.reviewed_reading_coverage(document, originals, sources)
+
+    def test_owner_approved_yi_recordings_bind_four_exact_entries_and_fail_on_drift(self):
+        document = audio.read(audio.TONE_CHANGE_REVIEW)
+        additions = audio.reviewed_tone_change_attachments(document)
+        self.assertEqual(len(additions), 4)
+        self.assertEqual([r['observedReading'] for r in document['reviews']], ['zhōu yī', 'dì yī', 'shí yī'])
+        eleven = [r for r in additions.values() if r['original']['simplified'] == '十一']
+        self.assertEqual(len(eleven), 2)
+        self.assertEqual(eleven[0]['audio']['url'], eleven[1]['audio']['url'])
+        self.assertNotEqual(eleven[0]['original']['meanings'], eleven[1]['original']['meanings'])
+        document['reviews'][0]['observedReading'] = 'zhōu yì'
+        with self.assertRaises(AssertionError):
+            audio.reviewed_tone_change_attachments(document)
+        document = audio.read(audio.TONE_CHANGE_REVIEW)
+        document['reviews'][-1]['entryIds'].pop()
+        with self.assertRaises(AssertionError):
+            audio.reviewed_tone_change_attachments(document)
+
+    def test_new_review_changes_only_audio_and_cannot_replace_a_newer_recording(self):
+        document = audio.read(audio.APPLICATION_REVIEW)
+        words = audio.vocabulary_store.read_vocabulary()['entries']
+        by_id = {w['id']: w for w in words}
+        additions = [r for r in document['rows'] if r.get('recordingReview') == audio.TONE_CHANGE_REVIEW]
+        for row in additions:
+            word = by_id[row['entryId']]
+            self.assertEqual(word['audio'], row['applied']['audio'])
+            self.assertEqual(word['pinyinDisplay'], row['recordedEntry']['pinyinDisplay'])
+            self.assertEqual(word['tokens'], row['recordedEntry']['tokens'])
+            self.assertEqual(word['meanings'], row['recordedEntry']['meanings'])
+        with patch.dict(by_id[additions[0]['entryId']]['audio'], {'url': '/another-clip.mp3'}):
+            with self.assertRaises(AssertionError):
+                audio.application_review(document, words)
 
 
 if __name__ == '__main__':
