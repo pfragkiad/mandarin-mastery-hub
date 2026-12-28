@@ -1,4 +1,5 @@
 # Current request
+- [x] Add Sound chart Compact/Expanded grid switch with original badges and direct exact-recording playback; 23 focused tests pass. Browser verified playback and spelling-click details, shared 32px speaker diameter, original colours, reload, both themes, and 320/390/850/1280/1718px layouts.
 - [x] Match decomposition reveal audio to the visible tile reading using the shared primary-reading adapter. Radical 2 regression and all 34 decomposition tests pass; 他 browser check confirms reveal and speaker request the identical gǔn recording, with hide silent.
 - [x] Allow main record tabs to wrap as Usage/Draw and Decomposition/Etymology; keep other tab rows unchanged. Verified 320–1280px narrowing/widening, no clipping and tab switching; 16 existing tab tests pass.
 - [x] Disable hints on blurred decomposition occurrences and keep owning roots visible; 39 focused tests pass, pictured Vocabulary card verified at 1280px/390px and 我 character card at 1280px.

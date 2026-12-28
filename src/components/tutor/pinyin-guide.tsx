@@ -70,12 +70,13 @@ function PinyinShell({ mode, children, grouping = 'initials' }: { mode: PinyinMo
 }
 
 /** Sound chart page (/pinyin): syllable and tone stay in URL search (s, t). */
-export function PinyinChartPage({ selected, tone, filters, onSelect, onTone, onFilters, grouping, onGrouping }: {
+export function PinyinChartPage({ selected, tone, filters, onSelect, onTone, onFilters, grouping, onGrouping, expanded, onExpanded }: {
   grouping: SoundGrouping; onGrouping: (mode: SoundGrouping) => void;
+  expanded: boolean; onExpanded: (expanded: boolean) => void;
   selected?: string | undefined; tone: Tone | null; filters: ChartFilters;
   onSelect: (base: string | undefined, tone?: Tone) => void; onTone: (tone: Tone | undefined) => void; onFilters: (f: ChartFilters, pick?: { base: string; tone: Tone }) => void;
 }) {
-  return <PinyinShell mode="chart" grouping={grouping}>{ctx => <PinyinChart data={ctx.data} player={ctx.player} filters={filters} selected={selected} tone={tone} slow={ctx.slow} onSlow={ctx.onSlow} onSelect={onSelect} onTone={onTone} onFilters={onFilters} grouping={grouping} onGrouping={onGrouping} />}</PinyinShell>;
+  return <PinyinShell mode="chart" grouping={grouping}>{ctx => <PinyinChart data={ctx.data} player={ctx.player} filters={filters} selected={selected} tone={tone} slow={ctx.slow} onSlow={ctx.onSlow} onSelect={onSelect} onTone={onTone} onFilters={onFilters} grouping={grouping} onGrouping={onGrouping} expanded={expanded} onExpanded={onExpanded} />}</PinyinShell>;
 }
 
 /** One quiz game page (/pinyin/tone-quiz, /pinyin/sound-alikes, /pinyin/type-what-you-hear). */

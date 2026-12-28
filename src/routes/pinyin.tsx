@@ -7,11 +7,12 @@ import { exampleTabSearch, type ExampleTabSearch } from '@/lib/detail-example-ta
 // The Sound chart's own page. URL search keeps the selected syllable (s), its
 // chosen tone (t) and the applied chart filters, so history and shared links
 // restore exactly. The three quiz games live on their own routes under /pinyin.
-export type PinyinSearch = { exampleFreq?: 'written' | 'subtlex' | 'chipola' | undefined; group?: 'finals' | undefined; examples?: ExampleTabSearch | undefined; focus?: string | undefined; s?: string | undefined; t?: Tone | undefined; q?: string | undefined; initial?: string | undefined; final?: string | undefined };
+export type PinyinSearch = { view?: 'expanded' | undefined; exampleFreq?: 'written' | 'subtlex' | 'chipola' | undefined; group?: 'finals' | undefined; examples?: ExampleTabSearch | undefined; focus?: string | undefined; s?: string | undefined; t?: Tone | undefined; q?: string | undefined; initial?: string | undefined; final?: string | undefined };
 const text = (v: unknown) => (typeof v === 'string' && v.trim() ? v : undefined);
 export const Route = createFileRoute('/pinyin')({
   validateSearch: (search: Record<string, unknown>): PinyinSearch => {
     const out: PinyinSearch = {};
+    if (search['view'] === 'expanded') out.view = 'expanded';
     if (search['exampleFreq'] === 'written' || search['exampleFreq'] === 'subtlex' || search['exampleFreq'] === 'chipola') out.exampleFreq = search['exampleFreq'];
     if (search['group'] === 'finals') out.group = 'finals';
     const examples = exampleTabSearch(search['examples']); if (examples) out.examples = examples;
@@ -29,6 +30,8 @@ function PinyinRoute() {
   const search = Route.useSearch();
   const navigate = Route.useNavigate();
   return <PinyinChartPage
+    expanded={search.view === 'expanded'}
+    onExpanded={expanded => navigate({ search: prev => ({ ...prev, view: expanded ? 'expanded' : undefined }), resetScroll: false })}
     grouping={search.group === 'finals' ? 'finals' : 'initials'}
     onGrouping={mode => navigate({ search: prev => ({ ...prev, group: mode === 'finals' ? 'finals' : undefined }), resetScroll: false })}
     selected={search.s}

@@ -122,8 +122,9 @@ let chartMounts = 0;
 let leftForCharacter = false;
 // A Back step is identified by its history entry (historyEntry), not just its URL.
 
-export function PinyinChart({ data, player, filters, selected, tone: requestedTone, slow, onSlow, onSelect, onTone, onFilters, grouping = 'initials', onGrouping }: {
+export function PinyinChart({ data, player, filters, selected, tone: requestedTone, slow, onSlow, onSelect, onTone, onFilters, grouping = 'initials', onGrouping, expanded = false, onExpanded }: {
   grouping?: SoundGrouping; onGrouping?: (mode: SoundGrouping) => void;
+  expanded?: boolean; onExpanded?: (expanded: boolean) => void;
   data: PinyinData; player: PinyinPlayer; filters: ChartFilters; selected?: string | undefined; tone: Tone | null; slow: import('@/lib/audio').PronunciationSpeed;
   onSlow: (slow: import('@/lib/audio').PronunciationSpeed) => void; onSelect: (base: string | undefined, tone?: Tone) => void; onTone: (tone: Tone | undefined) => void;
   /** `pick`: the sound the applied search names outright (see directSoundMatch), selected in the same history step. */
@@ -245,7 +246,7 @@ export function PinyinChart({ data, player, filters, selected, tone: requestedTo
     onSelect={selectAlike} onLeave={() => { player.stop(); leftForCharacter = true; }} />;
 
   return <div className="pinyin-chart-host"><div className="pinyin-chart-layout" ref={chartRef}>
-    <div className="pinyin-chart-main">
+    <div className={`pinyin-chart-main${expanded ? ' pinyin-chart-expanded' : ''}`}>
       {/* The small syllable pool filters live through the shared form; dropdown facets
           stay scoped to the current search and the other selected dropdown. */}
       {/* Applying a toned search (ma1) that leaves one exact tile also selects that syllable
@@ -260,15 +261,45 @@ export function PinyinChart({ data, player, filters, selected, tone: requestedTo
         filterFields={({ draft, patch }) => { const options = chartFilterOptions(sorted, filters.q, draft.initial, draft.final); return <><InitialSelect value={draft.initial} available={options.initials} onChange={initial => patch({ initial })} /><FinalSelect value={draft.final} available={options.finals} onChange={final => patch({ final })} /></>; }}>
         {({ draft, patch }) => <SearchInput ariaLabel="Search syllables" placeholder="Find a syllable: rén, ren2, ren…" value={draft.q} onChange={q => patch({ q })}/>}
       </DraftFilterForm>
+      <div className="flex flex-wrap items-center gap-x-4">
       {onGrouping && <div className="lesson-view-switch writer-speed-options" role="group" aria-label="Organise sounds">
         <Button variant="ghost" size="sm" type="button" className={grouping === 'initials' ? 'active' : ''} aria-pressed={grouping === 'initials'} onClick={() => onGrouping('initials')}>By initials</Button>
         <Button variant="ghost" size="sm" type="button" className={grouping === 'finals' ? 'active' : ''} aria-pressed={grouping === 'finals'} onClick={() => onGrouping('finals')}>By finals</Button>
       </div>}
+      {onExpanded && <div className="lesson-view-switch writer-speed-options" role="group" aria-label="Sound grid view">
+        <Button variant="ghost" size="sm" type="button" className={!expanded ? 'active' : ''} aria-pressed={!expanded} onClick={() => onExpanded(false)}>Compact</Button>
+        <Button variant="ghost" size="sm" type="button" className={expanded ? 'active' : ''} aria-pressed={expanded} onClick={() => onExpanded(true)}>Expanded</Button>
+      </div>}
+      </div>
+      {expanded && player.error && <p className="pinyin-audio-error" role="alert">{player.error}</p>}
       {groups.length === 0 ? <div className="record-gap pinyin-absent"><p>No syllable matches this search.</p></div> : groups.map(group => <SoundChartSection key={`${grouping}:${group.label}`} label={grouping === 'finals' ? 'Finals with' : group.label} summary={grouping === 'finals' ? group.label.replace('Finals with ', '') : group.summary} selected={group.subgroups.some(subgroup => subgroup.items.some(s => s.base === selected))}>
         {group.subgroups.map(subgroup => <fieldset key={subgroup.label} className="pinyin-initial-group">
           <legend className="pinyin-initial-title">{subgroup.label}</legend>
         <div className="pinyin-tiles">{subgroup.items.map(s => {
           const recorded = s.tones.filter(t => hasRecording(data, s.base, t)).length;
+          const open = () => { setRecent(null); player.stop(); soundTrail.clear(); onSelect(s.base === selected ? undefined : s.base); };
+          // Expanded cards have sibling navigation/playback buttons, never nested buttons.
+          // Only the circles intercept clicks; their spelling and the rest of the tile open details.
+          if (expanded) return <div key={s.base} data-base={s.base} className={`pinyin-tile${s.base === selected ? ' is-selected' : ''}${s.base === recent ? ' is-recent' : ''}`}
+            onPointerEnter={() => { if (recent && recent !== s.base) setRecent(null); }}>
+            <button type="button" className="absolute inset-0 rounded-[inherit]" aria-label={`Open ${s.base} sound details`} title={syllableTonesHint(s)} onClick={open}/>
+            <span className="pinyin-tile-base pointer-events-none" lang="zh-Latn-pinyin">{s.base}</span>
+            <span className="pinyin-tile-tones pointer-events-none">{ALL_TONES.map(t => {
+              const playable = hasRecording(data, s.base, t);
+              const exists = s.tones.includes(t);
+              const state = playable ? 'on' : exists ? 'off' : 'none';
+              const label = toneMark(s.base, t);
+              return <span key={t} className="flex flex-col items-center gap-1">
+                {exists || playable ? <button type="button" className={`pinyin-grid-tone pointer-events-auto tone-${t}`} aria-label={playable ? `Listen to ${label}` : `Open ${label} · no recording`}
+                  title={playable ? `Listen to ${label}` : `No recording · open ${label} sound details`}
+                  aria-busy={player.playing === soundId(s.base, t)}
+                  onClick={() => { if (playable) { if (player.playing !== soundId(s.base, t)) void player.play(sound(s.base, t)); } else { player.stop(); soundTrail.clear(); onSelect(s.base, t); } }}>
+                  <TileToneBadge tone={t} state={state}/>
+                </button> : <TileToneBadge tone={t} state={state}/>}
+                <span className={playable ? '' : 'text-muted-foreground'} lang="zh-Latn-pinyin">{exists || playable ? label : '–'}</span>
+              </span>;
+            })}</span>
+          </div>;
           return <button key={s.base} type="button" data-base={s.base} className={`pinyin-tile${s.base === selected ? ' is-selected' : ''}${s.base === recent ? ' is-recent' : ''}`}
             onPointerEnter={() => { if (recent && recent !== s.base) setRecent(null); }} aria-pressed={s.base === selected}
             // Hovering the card lists the tones this syllable really has (attested spellings)
@@ -278,7 +309,7 @@ export function PinyinChart({ data, player, filters, selected, tone: requestedTo
             // Selecting a tile only opens it in the player — it never plays or highlights
             // a tone by itself; any sound still running from the previous syllable stops.
             // A grid card starts a fresh Back trail, like Previous/Next in the details window.
-            onClick={() => { setRecent(null); player.stop(); soundTrail.clear(); onSelect(s.base === selected ? undefined : s.base); }}>
+            onClick={open}>
             <span className="pinyin-tile-base" lang="zh-Latn-pinyin">{s.base}</span>
             <TileTones data={data} syllable={s} />
           </button>;

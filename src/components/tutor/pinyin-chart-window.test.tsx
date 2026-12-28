@@ -155,3 +155,52 @@ describe('Sound chart selected-syllable window', () => {
     expect(backTrailSteps(soundTrail.get(), undefined).map(step => step.label)).toEqual(['pá', 'bā']);
   });
 });
+
+
+describe('Expanded Sound chart grid', () => {
+  function expandedChart() {
+    const player = { playing: null, sequencing: false, error: '', play: vi.fn(async () => {}), sequence: vi.fn(async () => {}), stop: vi.fn(), clearError: vi.fn() };
+    const onSelect = vi.fn();
+    const onExpanded = vi.fn();
+    const view = render(<PinyinChart data={data} player={player} filters={{ q: '', initial: '', final: '' }} tone={null} slow={false} onSlow={() => {}} onSelect={onSelect} onTone={() => {}} onFilters={() => {}} expanded onExpanded={onExpanded}/>);
+    return { player, onSelect, onExpanded, ...view };
+  }
+
+  it('plays the exact recorded tone without opening details', () => {
+    const { player, onSelect } = expandedChart();
+    fireEvent.click(screen.getByRole('button', { name: 'Listen to bá' }));
+    expect(player.play).toHaveBeenCalledWith({ id: 'ba2', base: 'ba', tone: 2 });
+    expect(onSelect).not.toHaveBeenCalled();
+    expect(document.querySelector('.pinyin-sound-sheet')).toBeNull();
+  });
+
+  it('opens details from the rest of the card without playing', () => {
+    const { player, onSelect } = expandedChart();
+    fireEvent.click(screen.getByRole('button', { name: 'Open ba sound details' }));
+    expect(onSelect).toHaveBeenCalledWith('ba');
+    expect(player.stop).toHaveBeenCalledOnce();
+    expect(player.play).not.toHaveBeenCalled();
+  });
+
+  it('keeps attested unrecorded tones hollow and never fabricates playback', () => {
+    const { player, onSelect } = expandedChart();
+    fireEvent.click(screen.getByRole('button', { name: 'Open bǎ · no recording' }));
+    expect(onSelect).toHaveBeenCalledWith('ba', 3);
+    expect(player.play).not.toHaveBeenCalled();
+    expect(document.querySelector('.pinyin-tile[data-base="ba"] .tone-3.off')).not.toBeNull();
+  });
+
+  it('retains five fixed slots with unavailable tones inert', () => {
+    const { container } = expandedChart();
+    const pa = container.querySelector('.pinyin-tile[data-base="pa"]');
+    expect(pa?.querySelectorAll('.pinyin-tile-badge')).toHaveLength(5);
+    expect(pa?.querySelector('.tone-1.none')?.closest('button')).toBeNull();
+    expect(container.querySelector('button button')).toBeNull();
+  });
+
+  it('switches back to Compact through the shared view controls', () => {
+    const { onExpanded } = expandedChart();
+    fireEvent.click(screen.getByRole('button', { name: 'Compact' }));
+    expect(onExpanded).toHaveBeenCalledWith(false);
+  });
+});
