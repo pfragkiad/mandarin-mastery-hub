@@ -325,22 +325,26 @@ export function PairMatrix({ data, pair, hidden, search, onFilter, onPick }: { d
           const key = `${first}-${second}`;
           const words = toneExamplesByHsk(pairPool(data, key), vocabularyWords);
           const sample = words[0];
-          // Pairs whose words change tone in speech (today only 3 + 3) get the neon border,
-          // and their tile header shows the change (3 + 3 → 2 + 3).
+          // Keep recorded tone changes in the header; contextual guidance belongs to
+          // the same shared warning hint for every special case, not a border variant.
           const changedWord = words.find(tonesChanged);
           const changes = Boolean(changedWord);
-          // Neutral endings change no tone label, but their pitch depends on the tone before:
-          // a fainter glow than 3 + 3, and the header pictures the recorded description.
+          // Neutral endings keep their tone label and show the recorded pitch description.
           const neutral = second === 5;
           const halfThird = isHalfThird([first, second]);
           const pitch = neutral ? `Neutral syllable sits ${NEUTRAL_PITCH[first]}` : undefined;
-          return <div key={key} data-filter-match={matrixPairMatches(key, filter.axis, filter.tone)} className={`tone-matrix-cell${pair === key ? ' is-selected' : ''}${changes ? ' is-tone-change' : neutral ? ' is-neutral-pitch' : halfThird ? ' is-half-third' : ''}`} title={changes ? 'Changes tone in speech' : pitch}>
+          const remark = changes ? TONE_RULES.third.detail : halfThird ? TONE_RULES['half-third'].detail
+            : neutral ? TONE_RULES[`neutral-${first}`].detail : null;
+          return <div key={key} data-filter-match={matrixPairMatches(key, filter.axis, filter.tone)} className={`tone-matrix-cell${pair === key ? ' is-selected' : ''}`}>
             <button type="button" data-sound-group={key} className="tone-matrix-cell-trigger" aria-pressed={pair === key} aria-label={`${pairLabel(key)}; ${words.length} words${changes ? '; changes tone in speech' : pitch ? `; ${pitch.toLowerCase()}` : ''}`} onClick={() => {
               // A matrix click is a new grid-originated browsing session. An old word-detail
               // return step must not hide the pair arrows or send Close back to Vocabulary.
               detailTrail.clear();
               onPick(key);
             }}/>
+            {remark && <span className="absolute right-1 top-1 z-10 inline-flex">
+              <SourceInfo inline variant="warning" className="detail-footnote" align="end" label={`Tone pair remark: ${pairLabel(key)}`}>{remark}</SourceInfo>
+            </span>}
             <span className="tone-matrix-code"><span><ToneDigit tone={first} compact/> + <ToneDigit tone={second} compact/></span>{changedWord && <span className="tone-pair-change"> → <ToneDigit tone={changedWord.expectedSpokenTones[0] ?? first} compact/> + <ToneDigit tone={changedWord.expectedSpokenTones[1] ?? second} compact/></span>}{neutral && !changedWord && <NeutralPitchMark first={first}/>}</span>
             {sample && <span className="tone-matrix-example">
               <span className="tone-matrix-word" lang="zh-CN">{hidden ? '••' : sample.headword}</span>

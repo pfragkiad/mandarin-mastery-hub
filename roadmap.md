@@ -244,3 +244,6 @@
 - [x] Verify exact pools and unchanged recordings: 44 focused tests pass; all three shared hints and the collected case checked at 1280px/390px.
 
 - [x] Replace half-third cell hints with a shared footer remark and faint green borders; detail wording retained, 1280/390/1280px checked and 44 focused tests pass.
+
+## Tone-pair warning markers
+- [x] Replace all special borders/glows with top-right shared clickable warning triangles and case-specific hints; all eight hints verified at 1280/390px without changing selection, equal resting borders checked, 44 focused tests pass.
