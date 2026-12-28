@@ -57,6 +57,8 @@ export function RecordedDecomposition({ character, tree, status, record }: { cha
   const [loading, setLoading] = useState<string | null>(null);
   // One presentation choice controls all sources; Minimal also hides structure names.
   const [minimal, setMinimal] = useState(true);
+  // The top tile repeats the card's own Hanzi; hiding it leaves the parts and their settings untouched.
+  const [rootTile, setRootTile] = useState(true);
   const [hanziOnly, setHanziOnly] = useState(false);
   const [audioOnReveal, setAudioOnReveal] = useState(true);
   // Exact row instances, not glyph text: repeated parts and the two sources stay independent.
@@ -133,7 +135,7 @@ export function RecordedDecomposition({ character, tree, status, record }: { cha
         <Button type="button" variant="ghost" size="sm" className={expanded ? '' : 'active'} aria-pressed={!expanded} disabled={loading !== null} onClick={() => { if (expanded) void changeDepth(true); }}>Base depth</Button>
         <Button type="button" variant="ghost" size="sm" className={expanded ? 'active' : ''} aria-pressed={expanded} disabled={loading !== null} onClick={() => { if (!expanded) void changeDepth(); }}>Full depth</Button>
       </span>
-      <span className="inline-flex items-center gap-4"><label className="decomposition-structure-switch" title="Hide structure names and extra reading, meaning, Radical and Traditional pills; keep text, audio and corner badges"><Switch checked={minimal} onCheckedChange={setMinimal} aria-label="Minimal"/><span>Minimal</span></label><Separator orientation="vertical" className="h-6"/></span>
+      <span className="inline-flex items-center gap-4"><label className="decomposition-structure-switch" title="Hide structure names and extra reading, meaning, Radical and Traditional pills; keep text, audio and corner badges"><Switch checked={minimal} onCheckedChange={setMinimal} aria-label="Minimal"/><span>Minimal</span></label><label className="decomposition-structure-switch" title="Show the card’s own character as the top tile of each breakdown"><Switch checked={rootTile} onCheckedChange={setRootTile} aria-label="Root tile"/><span>Root tile</span></label><Separator orientation="vertical" className="h-6"/></span>
       <label className="decomposition-structure-switch" title="Blur translations, pinyin and audio in place; click a tile’s content to reveal or hide only that tile"><Switch checked={hanziOnly} onCheckedChange={setHanziOnly} aria-label="Hide translation and pinyin"/><span>Hide translation and pinyin</span></label>
       <label className="decomposition-structure-switch" title="Play the tile’s available pronunciation when its hidden content is revealed"><Switch checked={audioOnReveal} onCheckedChange={setAudioOnReveal} aria-label="Audio on reveal"/><span>Audio on reveal</span></label>
       {hanziOnly && revealed.size > 0 && <Button type="button" variant="outline" size="sm" onClick={() => setRevealed(new Set())}>{revealed.size} revealed · Hide again</Button>}
@@ -147,17 +149,17 @@ export function RecordedDecomposition({ character, tree, status, record }: { cha
     <div className="decomposition-loading-stage" aria-busy={loading !== null}>
     {loading && <div className="decomposition-wait-overlay"><SectionPlaceholder heading={null} label="Extending decomposition" shape="text" rows={2}/></div>}
     <div className="decomposition-trees">
-    {alternatives.map((alternative, index) => <div key={`${alternative.expression}-${index}`} className={presentationClass}>
-      <h4 className="library-note decomposition-source-heading"><span>BabelStone · G-source<SourceInfo inline className="detail-footnote">IDS source qualifiers · {alternative.qualifiers}<br/>Graphical structure only · not verified etymology or stroke geometry{!alternative.tree && alternative.displayTree && <><br/>Recorded with the 〾 source modifier; retained expression: {alternative.expression}</>}{index === 0 && sharedNote}</SourceInfo></span></h4>
+    {alternatives.map((alternative, index) => <div key={`${alternative.expression}-${index}`} className={`etymology-entry ${presentationClass}`}>
+      <div className="etymology-entry-head"><h4 className="etymology-source-name">BabelStone · G-source</h4><SourceInfo inline className="detail-footnote">IDS source qualifiers · {alternative.qualifiers}<br/>Graphical structure only · not verified etymology or stroke geometry{!alternative.tree && alternative.displayTree && <><br/>Recorded with the 〾 source modifier; retained expression: {alternative.expression}</>}{index === 0 && sharedNote}</SourceInfo></div>
       {/* Modified source trees are presentation only: duplicate display may be suppressed,
           but no contextual identity propagation, strict source agreement or geometry is established. */}
-      {alternative.displayTree ? <ul className="decomposition-tree" aria-label={`BabelStone G-source ${index + 1}`}><DecompositionTree structureNames={!minimal} hideContent={hanziOnly} key={fullAlternatives[index] ? 'full' : 'base'} node={alternative.displayTree} resolve={alternative.tree ? babelstoneResolve : undefined} owner={character} scope={character && alternative.tree ? { parent: character, expression: alternative.expression, qualifiers: alternative.qualifiers, hanziTree: hasHanziStructure ? tree : undefined, gTree: alternative.tree } : undefined}/></ul> : <p className="enrichment-expression"><span lang="zh-CN"><SourceGlyphs text={alternative.expression}/></span><small>Source notation retained; tree unavailable.</small></p>}
+      {alternative.displayTree ? <ul className="decomposition-tree" aria-label={`BabelStone G-source ${index + 1}`}><DecompositionTree showRoot={rootTile} structureNames={!minimal} hideContent={hanziOnly} key={fullAlternatives[index] ? 'full' : 'base'} node={alternative.displayTree} resolve={alternative.tree ? babelstoneResolve : undefined} owner={character} scope={character && alternative.tree ? { parent: character, expression: alternative.expression, qualifiers: alternative.qualifiers, hanziTree: hasHanziStructure ? tree : undefined, gTree: alternative.tree } : undefined}/></ul> : <p className="enrichment-expression"><span lang="zh-CN"><SourceGlyphs text={alternative.expression}/></span><small>Source notation retained; tree unavailable.</small></p>}
     </div>)}
     {hasHanziStructure && (matchesGSource
       ? <p className="enrichment-expression"><small>The recorded graphical structure matches the G-source breakdown above.</small></p>
-      : <div className={presentationClass}>
-        <h4 className="library-note decomposition-source-heading"><span>Hanzi graphical structure<SourceInfo inline className="detail-footnote">{status ?? 'Imported graphical structure · not verified etymology'}{!alternatives.length && sharedNote}</SourceInfo></span></h4>
-        <ul className="decomposition-tree" aria-label="Hanzi graphical structure"><DecompositionTree structureNames={!minimal} hideContent={hanziOnly} key={fullTree ? 'full' : 'base'} node={displayTree} resolve={hanziResolve} owner={character} identified={identified} standIns={standIns}/></ul>
+      : <div className={`etymology-entry ${presentationClass}`}>
+        <div className="etymology-entry-head"><h4 className="etymology-source-name">Hanzi graphical structure</h4><SourceInfo inline className="detail-footnote">{status ?? 'Imported graphical structure · not verified etymology'}{!alternatives.length && sharedNote}</SourceInfo></div>
+        <ul className="decomposition-tree" aria-label="Hanzi graphical structure"><DecompositionTree showRoot={rootTile} structureNames={!minimal} hideContent={hanziOnly} key={fullTree ? 'full' : 'base'} node={displayTree} resolve={hanziResolve} owner={character} identified={identified} standIns={standIns}/></ul>
       </div>)}
     </div></div>
   </div></DecompositionRevealContext.Provider>;

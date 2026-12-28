@@ -960,11 +960,16 @@ button[data-ui-button][aria-pressed='false']:is(:hover, :focus, :focus-visible, 
 .decomposition-tree { list-style: none; margin: 6px 0 4px; padding: 0; }
 /* Box-less wrapper that only carries the shared label width for every tree in a panel. */
 .decomposition-trees { display: contents; }
-/* The second breakdown's heading is a direct child of the wrapper (the BabelStone blocks sit in
-   their own divs), so this selector reaches only "Hanzi graphical structure". It follows a whole
-   tree rather than a section heading, so it gets the panel block gap instead of the 2px note
-   spacing that .decomposition-section .library-note uses. */
-.decomposition-trees > h4.library-note { margin-top: 22px; }
+/* BabelStone and Hanzi breakdowns reuse the Etymology source sections (.etymology-entry with
+   its header band); the common tools stay above them. Same 10px gap as .etymology-entries. */
+.decomposition-trees > .etymology-entry + .etymology-entry { margin-top: 10px; }
+.decomposition-trees > .etymology-entry > .decomposition-tree { min-width: 0; margin: 0; }
+/* Root tile off (or a tree without an owning tile) with structure names hidden: the hidden
+   top layout row has no chevron to hang a line from, so its parts start at the section edge
+   with no incoming connector (owner: lines never dangle). Deeper rows keep their rails. */
+.hide-structure-names .decomposition-tree > li.decomposition-operator:not(:has(> .decomposition-node > .decomposition-position.has-icon)) > ul { margin-left: 0; padding-left: 0; }
+.hide-structure-names .decomposition-tree > li.decomposition-operator:not(:has(> .decomposition-node > .decomposition-position.has-icon)) > ul > li::before,
+.hide-structure-names .decomposition-tree > li.decomposition-operator:not(:has(> .decomposition-node > .decomposition-position.has-icon)) > ul > li > .decomposition-node::before { content: none; }
 /* The "matches the G-source breakdown above" note replaces that second heading, so it gets the
    same 22px block gap instead of the 2px note spacing. Direct-child only: the "tree unavailable"
    note sits inside a BabelStone block's own div and keeps its tight spacing. */
@@ -1022,7 +1027,6 @@ html:root .decomposition-trees > p.enrichment-expression > small { font-size: va
 .decomposition-owning-root:not(.hide-structure-names *) > ul { margin-left: 12px; }
 .decomposition-owning-root:not(.hide-structure-names *) > .decomposition-node:has(+ ul:not([hidden]))::after { content: ''; position: absolute; left: 12px; top: calc(50% + 16px); height: calc(50% - 16px + var(--record-tile-gap)); border-left: 1px solid var(--border); pointer-events: none; }
 .decomposition-owning-root > .decomposition-node { position: relative; }
-.decomposition-source-heading { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
 .decomposition-extension-tools { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 8px 16px; margin-bottom: var(--record-tile-gap); }
 /* Depth selector (shared segmented look) and the separate Structure names switch. */
 .decomposition-depth-options { display: inline-flex; align-items: center; min-height: 32px; text-transform: none; letter-spacing: normal; }
@@ -6045,10 +6049,10 @@ html :is(.practice-header, .catalog-detail-forms) .form-switch-thumb.is-substitu
    Shuowen subsection folds behind one Advanced toggle row, its Classical Chinese larger and airier. */
 :root { --etymology-glyph-size: 28px; --etymology-pinyin-size: 13px; }
 .etymology-section .etymology-entries { display: grid; gap: 10px; }
-.etymology-section .etymology-entry { display: grid; gap: 6px; padding: 12px 14px; border: 1px solid var(--border); border-radius: var(--form-radius); background: color-mix(in oklch, var(--muted) 45%, transparent); min-width: 0; }
-.etymology-section .etymology-entry-head { position: relative; display: flex; flex-wrap: wrap; align-items: center; column-gap: 8px; row-gap: 4px; margin: -12px -14px 6px; padding: 8px 42px 8px 14px; border-radius: calc(var(--form-radius) - 1px) calc(var(--form-radius) - 1px) 0 0; background: var(--muted); }
-.etymology-section .etymology-entry-head > .source-info-trigger { position: absolute; right: 14px; top: 8px; }
-.etymology-section .etymology-source-name { font-weight: 600; color: var(--muted-foreground); }
+:is(.etymology-section, .decomposition-trees) .etymology-entry { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 12px 14px; border: 1px solid var(--border); border-radius: var(--form-radius); background: color-mix(in oklch, var(--muted) 45%, transparent); min-width: 0; }
+:is(.etymology-section, .decomposition-trees) .etymology-entry-head { position: relative; display: flex; flex-wrap: wrap; align-items: center; column-gap: 8px; row-gap: 4px; margin: -12px -14px 6px; padding: 8px 42px 8px 14px; border-radius: calc(var(--form-radius) - 1px) calc(var(--form-radius) - 1px) 0 0; background: var(--muted); }
+:is(.etymology-section, .decomposition-trees) .etymology-entry-head > .source-info-trigger { position: absolute; right: 14px; top: 8px; }
+:is(.etymology-section, .decomposition-trees) .etymology-source-name { font-weight: 600; color: var(--muted-foreground); }
 .etymology-section .etymology-entry-head > .etymology-source-kind { border: 1px solid var(--border); border-radius: 999px; padding: 2px 8px; line-height: 1.2; }
 .etymology-section .etymology-source-kind { color: var(--muted-foreground); }
 .etymology-section .etymology-level-pill { font-weight: 600; text-transform: uppercase; color: var(--experimental); border: 1px solid color-mix(in oklch, var(--experimental) 45%, transparent); border-radius: 999px; padding: 2px 8px; }
@@ -6079,7 +6083,7 @@ html:root .etymology-section .reference-glyph-target:is(.shuowen-inline-glyph, .
 .etymology-section .etymology-uncertain-trigger svg { width: 14px; height: 14px; transform: translateY(calc(14px * 2 / 24)); }
 .etymology-section .etymology-uncertain-trigger:hover, .etymology-section .etymology-uncertain-trigger:focus-visible { background: color-mix(in oklch, var(--experimental) 16%, transparent); outline: none; }
 .etymology-section .etymology-classical-entry { display: grid; gap: 6px; }
-html:root .etymology-section .etymology-source-name { font-size: 14px; }
+html:root :is(.etymology-section, .decomposition-trees) .etymology-source-name { font-size: 14px; }
 html:root .etymology-section .etymology-source-kind { font-size: 13px; }
 html:root .etymology-section .etymology-text { font-size: 15px; }
 html:root .etymology-section .etymology-classical { font-size: 21px; }
