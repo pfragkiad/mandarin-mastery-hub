@@ -51,8 +51,8 @@ function PinyinShell({ mode, children, grouping = 'initials' }: { mode: PinyinMo
   return <div className={`page-enter library-page pinyin-page${mode === 'chart' ? '' : ' game-page'}`}>
     <div className="page-heading library-heading"><div><div className="eyebrow library-eyebrow">LISTEN · COMPARE · REPEAT</div><h1 ref={titleRef}>{headings[mode]}{data && <SourceInfo inline className="detail-footnote pinyin-source">
         {/* Learner note only: source names and credits live in Preferences → License information. */}
-        Every sound is a real recording{data.audioSource.accent ? ` by a ${data.audioSource.accent.toLowerCase()}` : ''}.<br/>
-        Neutral tones are played from whole-word recordings.
+        Every sound is a real recording{data.audioSource.accent ? ` by a ${data.audioSource.accent.toLowerCase()}` : ''}.
+        {mode === 'chart' && <><br/>Neutral tones are played from whole-word recordings.</>}
       </SourceInfo>}</h1></div>
       {/* Decorative title mark: 拼音 on the Sound chart, 听 on the listening games (like 记/写). */}
       <span className="heading-hanzi" lang="zh-CN" aria-hidden="true">{mode === 'chart' ? <>拼音<span>pīn yīn</span></> : <>听<span>tīng</span></>}</span>
