@@ -17,7 +17,7 @@ import { HintChar, HintGlyphs, LessonHintsProvider, useLessonHints } from './les
 import { SentenceHints } from './sentence-section';
 import { glyphScript, libraryDestination } from '@/lib/character-library';
 import { openDetailsHint } from '@/lib/tile-hints';
-import { hasAnyOwnEtymologyText, inheritableCounterpart, loadEtymologyIndex, resolveDisplayEtymology, resolveEtymology, resolveSourceHeadword, type EtymologyEntry, type EtymologyIndex, type EtymologyRequest, type EtymologyView, type InheritableRelatedForm, type RelatedForm } from '@/lib/etymology';
+import { etymologyNoteText, hasAnyOwnEtymologyText, inheritableCounterpart, loadEtymologyIndex, resolveDisplayEtymology, resolveEtymology, resolveSourceHeadword, type EtymologyEntry, type EtymologyIndex, type EtymologyRequest, type EtymologyView, type InheritableRelatedForm, type RelatedForm } from '@/lib/etymology';
 
 /**
  * Etymology tab content of a glyph detail card (Characters, Components, Radicals and radical
@@ -318,7 +318,7 @@ function RelatedEtymology({ view, headless }: { view: EtymologyView; headless: b
   const recordLink = (id: string, target: string) => <EtymologyRecordLink id={id} glyph={target}/>;
   return <>
     <p className="glyph-usage-meaning">No entry for <span lang="zh-CN">{view.glyph}</span> in Howell or Shuowen Jiezi. Related written forms have their own notes:</p>
-    <div className="glyph-usage-parents">{linked.map(item => <div key={item.recordId} className="glyph-usage-reference">{recordLink(item.recordId, item.glyph)}{item.explanation && <span className="glyph-usage-meaning">{item.explanation}</span>}</div>)}</div>
+    <div className="glyph-usage-parents">{linked.map(item => <div key={item.recordId} className="glyph-usage-reference">{recordLink(item.recordId, item.glyph)}{item.explanation && <span className="glyph-usage-meaning">{etymologyNoteText(item.explanation)}</span>}</div>)}</div>
   </>;
 }
 

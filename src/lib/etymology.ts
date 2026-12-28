@@ -160,6 +160,14 @@ export function inheritableCounterpart(view: EtymologyView | null | undefined, i
   return isTraditional(form.glyph) ? (form as RelatedForm & { recordId: string }) : null;
 }
 
+/** Unihan field codes (`kTraditionalVariant`, `kSimplifiedVariant`, `kZVariant`) are source
+ *  identifiers, not learner-facing words. Every recorded related-form note shown to a learner
+ *  passes through here: the code becomes its readable label ("Traditional Variant"), while the
+ *  stored note, its identity bindings and every checksum stay untouched. */
+export function etymologyNoteText(text: string): string {
+  return text.replace(/\bk([A-Z][A-Za-z]*)\b/g, (_match, words: string) => words.replace(/([A-Z])/g, ' $1').trim());
+}
+
 /** Howell marks glossed senses with *asterisks*; split them out for emphasis without altering text.
  *  An unpaired asterisk stays literal. `#` cross-reference markers are kept as written. */
 export function howellSegments(text: string): { text: string; emphasis: boolean }[] {
