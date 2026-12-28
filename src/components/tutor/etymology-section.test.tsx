@@ -218,6 +218,22 @@ describe("Wiktionary fallback asterisk note", () => {
     metadata: { source_id: "wiktionary", source_name: "Wiktionary", label: "Wiktionary", content_kind: "glyph-origin-explanation", intended_ui_section: "Etymology", version: "1.0.0", import_date: "2026-01-01", review_status: "unreviewed-source-material", license: "CC-BY-SA-4.0", license_url: "https://example.test", attribution: "Wiktionary", changes: "none", disclaimer: "none", license_notices: [] },
   });
 
+  it("groups asterisk-started lines into lists without treating reconstructions as bullets", () => {
+    const { container } = render(<WorkspaceProvider><WiktionaryGlyphNotes view={makeView([{
+      ...baseEntry,
+      text: 'Possible explanations:\n* First explanation.\n* Second explanation with OC *la.\nFollowing narrative.\n*la remains a reconstruction.\n* Another explanation.',
+      textScope: "origin-section-with-additional-context",
+      etymologyTemplates: [],
+      glyphOriginEvidence: [],
+    }])} /></WorkspaceProvider>);
+    const lists = container.querySelectorAll('.wiktionary-text ul');
+    expect(lists).toHaveLength(2);
+    expect(Array.from(lists[0]!.children, item => item.textContent)).toEqual(['First explanation.', 'Second explanation with OC *la.']);
+    expect(lists[1]).toHaveTextContent('Another explanation.');
+    expect(container.querySelector('.wiktionary-text')).toHaveTextContent('*la remains a reconstruction.');
+    expect(container.querySelector('.wiktionary-text')).toHaveTextContent('Following narrative.');
+  });
+
   it("names the Chinese varieties cited by a fallback note instead of raw template names", () => {
     const { container } = render(<WorkspaceProvider><WiktionaryGlyphNotes view={makeView([{
       ...baseEntry,

@@ -1,6 +1,6 @@
 import { Fragment, useMemo } from 'react';
 import type { GlyphNoteEntry } from '@/lib/glyph-notes';
-import { wiktionaryInline, wiktionaryPresentation, wiktionaryReadings, wiktionaryTranslationText, wiktionaryPronunciationGlyphs, wiktionaryDisplayText } from '@/lib/wiktionary-structure';
+import { wiktionaryInline, wiktionaryPresentation, wiktionaryReadings, wiktionaryTranslationText, wiktionaryPronunciationGlyphs, wiktionaryDisplayText, type WiktionaryBlock } from '@/lib/wiktionary-structure';
 import { HintChar, useLessonHints } from './lesson-hints';
 import { SentenceHints } from './sentence-section';
 import { MeaningReading } from './meaning-reading';
@@ -12,10 +12,29 @@ import { EtymologyPart, HowellGlyph } from './howell-entry';
  * quoted translation chains get the existing Meaning path layout. Modern quick cards
  * remain independent of every historical reading and described component role. */
 export function WiktionaryEntry({ entry, glyph }: { entry: Extract<GlyphNoteEntry, { sourceId: 'wiktionary' }>; glyph: string }) {
-  const blocks = useMemo(() => wiktionaryPresentation(entry.text, entry.glyphOriginEvidence), [entry]);
+  const blocks = useMemo(() => {
+    const grouped: (WiktionaryBlock | { kind: 'list'; items: string[] })[] = [];
+    // Group source bullet lines only in presentation. A star attached to an OC
+    // reconstruction is not a list marker; source text and evidence stay unchanged.
+    for (const block of wiktionaryPresentation(entry.text, entry.glyphOriginEvidence)) {
+      if (block.kind === 'gap') continue;
+      const item = block.kind === 'prose' ? /^\s*\*\s+(.+)$/.exec(block.text)?.[1] : undefined;
+      if (item !== undefined) {
+        const display = wiktionaryDisplayText(item);
+        if (!display.trim()) continue;
+        const previous = grouped.at(-1);
+        if (previous?.kind === 'list') previous.items.push(display);
+        else grouped.push({ kind: 'list', items: [display] });
+      } else grouped.push(block);
+    }
+    return grouped;
+  }, [entry]);
   return <SentenceHints backLabel={glyph}><div className="howell wiktionary-text">
     {blocks.map((block, i) => {
       if (block.kind === 'gap') return null;
+      if (block.kind === 'list') return <ul key={i} className="etymology-text list-disc pl-5">
+        {block.items.map((text, j) => <li key={j}><WiktionaryInline text={text}/></li>)}
+      </ul>;
       if (block.kind === 'compound') return <div key={i} className="wiktionary-compound">
         <p className="etymology-text"><WiktionaryInline text={block.header}/></p>
         <div className="howell-parts">{block.parts.map((part, j) => <span key={j} className="howell-unit">
