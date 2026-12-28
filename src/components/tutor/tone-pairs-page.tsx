@@ -26,11 +26,11 @@ import { wordRank } from '@/lib/word-frequency';
 //   separate; the draft is labelled as such and nothing here claims listening approval.
 // - Listen first hides every word name and reading (cells, list, card) but keeps the
 //   selected pair/rule visible: a shadowing aid, not a scored quiz.
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
 import { Link } from '@tanstack/react-router';
 import { ArrowDown, ArrowDownRight, ArrowDownToLine, ArrowUp, BookOpen, Minus, Play } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { playRecordingAt, stopRecording, pronunciationRate, type RecordingSettle } from '@/lib/audio';
+import { audioMessage, playRecordingAt, speakTts, stopAllAudio, stopRecording, pronunciationRate, type RecordingSettle } from '@/lib/audio';
 import { words as vocabularyWords } from '@/lib/mandarin';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { usePublishSections } from '@/lib/section-switch';
@@ -108,7 +108,7 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
   const [activeCard, setActiveCard] = useState<ActiveToneCard>(null);
   // Each play gets a generation number; a settle from an older play is ignored.
   const generation = useRef(0);
-  const stop = () => { generation.current += 1; chipStop.current(); stopRecording(); setStatus(IDLE); setActiveCard(null); };
+  const stop = () => { generation.current += 1; chipStop.current(); stopAllAudio(); setStatus(IDLE); setActiveCard(null); };
   // The header's Pinyin sounds switcher stops playback before changing page.
   usePublishSections('pinyin-sounds', null, { beforeSwitch: stop });
 
@@ -178,7 +178,7 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
     const keepGridAudio = gridAudioSelection.current === latestSelectionKey.current;
     gridAudioSelection.current = null;
     if (keepGridAudio) return;
-    generation.current += 1; chipStop.current(); stopRecording(); setStatus(IDLE); setActiveCard(null);
+    generation.current += 1; chipStop.current(); stopAllAudio(); setStatus(IDLE); setActiveCard(null);
   }, [selectionKey]);
 
   const play = async () => {
@@ -224,11 +224,28 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
       }
     }
     setActiveCard({ row: changed ? 'spoken' : 'written', index: 'all' });
-    const how = await playClip(row.audio.url);
+    if (row.audio) {
+      const how = await playClip(row.audio.url);
+      if (mine !== generation.current) return;
+      setActiveCard(null);
+      // A finished recording leaves no label behind; only a failure says anything.
+      if (how === 'failed') setStatus({ kind: 'error', text: 'The recording could not play. No other voice was used.' });
+      else setStatus(IDLE);
+      return;
+    }
+    // Unrecorded Tone changes examples fall back to Mandarin TTS (owner, 2026-12-28).
+    const ttsResult = await new Promise<ReturnType<typeof speakTts>>(resolve => {
+      let settled = false;
+      let ended = false;
+      let result: ReturnType<typeof speakTts> = { ok: true, candidate: { kind: 'tts', label: 'Browser TTS' } };
+      const done = (result: ReturnType<typeof speakTts>) => { if (!settled) { settled = true; resolve(result); } };
+      result = speakTts(row.headword, rate, () => { ended = true; done(result); }, row.sourceReading);
+      if (!result.ok || ended) done(result);
+      else if (mine === generation.current) setStatus({ kind: 'playing', text: '' });
+    });
     if (mine !== generation.current) return;
     setActiveCard(null);
-    // A finished recording leaves no label behind; only a failure says anything.
-    if (how === 'failed') setStatus({ kind: 'error', text: 'The recording could not play. No other voice was used.' });
+    if (!ttsResult.ok) setStatus({ kind: 'error', text: audioMessage(ttsResult) ?? 'Mandarin speech could not play on this device.' });
     else setStatus(IDLE);
   };
   return <div className="page-enter library-page pinyin-page tone-sounds-page">
@@ -236,7 +253,9 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
       <div className="eyebrow library-eyebrow">PINYIN SOUNDS · {mode === 'pairs' ? 'TONE PAIRS' : 'TONE CHANGES'}</div>
       <h1 ref={titleRef}>{headings[mode]}{data && <SourceInfo inline className="detail-footnote pinyin-source">
         {/* Learner note only: source names and credits live in Preferences → License information. */}
-        Each word is one real recording of the whole word, the same one its word card plays.<br/>
+        {mode === 'pairs'
+          ? 'Each word is one real recording of the whole word, the same one its word card plays.'
+          : 'Recorded words play their real whole-word recording; unrecorded examples use Mandarin speech (TTS).'}<br/>
         Syllable chips play the Sound chart’s recordings. Slower pronunciation in Preferences slows them down.
       </SourceInfo>}</h1>
     </div>{/* Decorative title mark, as on Glyphs (汉字). */}<span className="heading-hanzi" lang="zh-CN" aria-hidden="true">{mode === 'pairs' ? <>声调<span>shēng diào</span></> : <>变调<span>biàn diào</span></>}</span></div>
@@ -375,13 +394,17 @@ export function RuleList({ data, rule, onPick }: { data?: TonePairData; rule: To
   };
   return <section className="tone-rule-section" aria-label="Tone changes">
     <h2 className="pinyin-group-title">Common tone changes <span>{RULE_ORDER.length} cases</span></h2>
-    <div className="tone-rule-list">{card('third')}{card('half-third')}</div>
+    <div className="tone-rule-list">{card('third')}{card('half-third')}{card('third-chain')}</div>
     <section className="tone-rule-subsection" aria-labelledby="tone-change-yi-heading">
-      <h3 id="tone-change-yi-heading" className="pinyin-group-title">The tone of 一 <span>2 cases</span></h3>
-      <p className="tone-sounds-helper">In these common contextual uses, the following syllable determines whether 一 rises to tone 2 or falls to tone 4.</p>
-      <div className="tone-rule-list">{(['yi-2', 'yi-4'] as const).map(card)}</div>
+      <h3 id="tone-change-yi-heading" className="pinyin-group-title">The tone of 一 <span>3 cases</span></h3>
+      <p className="tone-sounds-helper">In common contextual uses, the following syllable determines whether 一 rises to tone 2 or falls to tone 4. Alone, at the end of a word, or when counting, it stays yī.</p>
+      <div className="tone-rule-list">{(['yi-2', 'yi-4', 'yi-1'] as const).map(card)}</div>
     </section>
-    <div className="tone-rule-list">{card('bu')}</div>
+    <section className="tone-rule-subsection" aria-labelledby="tone-change-bu-heading">
+      <h3 id="tone-change-bu-heading" className="pinyin-group-title">The tone of 不 <span>2 cases</span></h3>
+      <p className="tone-sounds-helper">Before another fourth tone, 不 rises to tone 2 (bú); before other full tones it stays bù. Between syllables in compounds or A-not-A forms, it becomes neutral.</p>
+      <div className="tone-rule-list">{(['bu', 'bu-neutral'] as const).map(card)}</div>
+    </section>
     <section className="tone-rule-subsection" aria-labelledby="tone-change-neutral-heading">
       <h3 id="tone-change-neutral-heading" className="pinyin-group-title">The neutral tone <span>4 cases</span></h3>
       <p className="tone-sounds-helper">A neutral syllable is short and light, with no fixed contour of its own. Its relative pitch depends on the full tone before it.</p>
@@ -438,7 +461,7 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
       <ToneContour tone={t} neutralLevel={pitched && neutralFirst ? NEUTRAL_PITCH_LEVEL[neutralFirst] : undefined}/><small>{pitched && neutralFirst ? `Neutral · ${NEUTRAL_PITCH[neutralFirst]}` : toneCaption(t)}</small>{!hidden && <span className="pinyin tone-row-reading" lang="zh-Latn-pinyin">{syllables[i]}</span>}
     </button>;
   });
-  const groupTitle = mode === 'changes' && row.rule && row.rule !== 'third'
+  const groupTitle = mode === 'changes' && (row.rule === 'yi' || row.rule === 'bu')
     ? <>{TONE_RULES[row.rule].symbol} + {toneCaption(row.citationTones[1] ?? 5).toLowerCase()}</>
     : toneLabel(row.citationTones);
   const description = changed
@@ -512,7 +535,7 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
                     card still ignores the button afterward; onAudioPick preserves this new
                     recording through the selection change instead of stopping it. */}
                 <span onClick={() => onAudioPick(example.id)}>
-                  <ExamplePronunciation request={{ text: example.headword, audio: example.audio }} label={hidden ? `recording ${index + 1}` : example.headword}/>
+                  <ExamplePronunciation request={{ text: example.headword, audio: example.audio, reading: example.sourceReading }} label={hidden ? `recording ${index + 1}` : example.headword}/>
                 </span>
               </span></span>
               {!hidden && <SmallGridMeaning text={example.english}/>}
@@ -527,25 +550,25 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
       <div className="tone-pair-hero">
         <div className="tone-pair-contour-row" aria-label={`Dictionary tones: ${toneLabel(row.citationTones)}`}>
           <span className="eyebrow">Written</span>
-          <div className="tone-pair-hero-group">{toneTiles(row.citationTones, row.citationSyllables)}</div>
+          <div className="tone-pair-hero-group" style={{ '--tone-syllables': row.citationTones.length } as CSSProperties}>{toneTiles(row.citationTones, row.citationSyllables)}</div>
         </div>
         {changed && <>
           <span className="tone-pair-spoken-sep"><ArrowDown size={12} aria-hidden="true"/>becomes</span>
           <div className="tone-pair-contour-row" aria-label={`Expected in speech: ${toneLabel(row.expectedSpokenTones)}`}>
             <span className="eyebrow">Spoken <SourceInfo inline className="detail-footnote">Expected in speech · draft. These contours are teaching labels, not listening-reviewed; playback uses the selected word’s unchanged whole-word recording.</SourceInfo></span>
-            <div className="tone-pair-hero-group">{toneTiles(row.expectedSpokenTones, row.expectedSpokenSyllables, true)}</div>
+            <div className="tone-pair-hero-group" style={{ '--tone-syllables': row.expectedSpokenTones.length } as CSSProperties}>{toneTiles(row.expectedSpokenTones, row.expectedSpokenSyllables, true)}</div>
           </div>
         </>}
         {!changed && neutralFirst && <>
           <span className="tone-pair-spoken-sep"><ArrowDown size={12} aria-hidden="true"/>becomes</span>
           <div className="tone-pair-contour-row" aria-label={`Expected in speech: neutral syllable ${NEUTRAL_PITCH[neutralFirst]}`}>
             <span className="eyebrow">Spoken <SourceInfo inline className="detail-footnote">Expected in speech · draft. The tones keep their labels; only the height of the neutral syllable is described, and it is not listening-reviewed. Playback uses the selected word’s unchanged whole-word recording.</SourceInfo></span>
-            <div className="tone-pair-hero-group">{toneTiles(row.citationTones, row.citationSyllables, true)}</div>
+            <div className="tone-pair-hero-group" style={{ '--tone-syllables': row.citationTones.length } as CSSProperties}>{toneTiles(row.citationTones, row.citationSyllables, true)}</div>
           </div>
         </>}
       </div>
       <SoundPlaybackRow slow={slow} onSlow={onSlow} showSpeed={false}>
-        <Button variant="outline" size="sm" className="pinyin-playall" aria-label={`Play ${hidden ? 'the recording' : row.headword}`} title={`Play word · ${row.audio.speaker}`} onClick={onPlay}>
+        <Button variant="outline" size="sm" className="pinyin-playall" aria-label={`Play ${hidden ? 'the recording' : row.headword}`} title={row.audio ? `Play word · ${row.audio.speaker}` : 'Play word · Mandarin speech (no recording)'} onClick={onPlay}>
           <span><Play aria-hidden="true"/>{changed || neutralFirst ? 'Written → Spoken' : 'Play word'}</span>
         </Button>
       </SoundPlaybackRow>

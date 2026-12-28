@@ -51,7 +51,7 @@ export function TonePairDiscoveryTile({ open = false, onToggle = () => {}, mode 
     const byId = new Map(words.map(word => [word.id, word]));
     return { ...data, examples: data.examples.filter(row => {
       const word = row.vocabularyEntryId ? byId.get(row.vocabularyEntryId) : undefined;
-      return word && includeScript(word.script, preferences.includeTraditional) && word.hanzi === row.headword && word.pinyin === row.sourceReading && word.audio?.url === row.audio.url;
+      return word && includeScript(word.script, preferences.includeTraditional) && word.hanzi === row.headword && word.pinyin === row.sourceReading && row.audio !== null && word.audio?.url === row.audio.url;
     }) };
   }, [data, preferences.includeTraditional, vocabularyVersion]);
   useEffect(() => {

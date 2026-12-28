@@ -30,7 +30,11 @@ vi.mock('@/lib/pinyin-guide', async () => {
 });
 const chipPlayMock = vi.hoisted(() => vi.fn());
 vi.mock('./pinyin-shared', () => ({ ToneContour: () => null, sound: (base: string, tone: number) => ({ base, tone }), usePinyinPlayer: () => ({ play: chipPlayMock, stop: vi.fn(), clearError: vi.fn(), error: '', playing: null }) }));
-vi.mock('@/lib/audio', async () => ({ ...await vi.importActual<typeof import('@/lib/audio')>('@/lib/audio'), playRecordingAt: vi.fn(async () => true), playPronunciation: vi.fn(async () => ({ ok: true })), stopRecording: vi.fn() }));
+vi.mock('@/lib/audio', async () => {
+  const actual = await vi.importActual<typeof import('@/lib/audio')>('@/lib/audio');
+  const stopRecording = vi.fn();
+  return { ...actual, playRecordingAt: vi.fn(async () => true), playPronunciation: vi.fn(async () => ({ ok: true })), speakTts: vi.fn((_text, _rate, onEnd) => { onEnd?.(); return { ok: true, candidate: { kind: 'tts', label: 'Browser TTS' } }; }), stopRecording, stopAllAudio: stopRecording };
+});
 
 afterEach(() => { cleanup(); detailTrail.clear(); vi.clearAllMocks(); sharedSpeed.slow = false; chartDataMock.current = null; adminMock.value = false; toneDataMock.current = null; });
 
@@ -180,18 +184,47 @@ describe('Tone changes shared detail navigation', () => {
     const { playRecordingAt } = await import('@/lib/audio');
     render(<ToneSoundsPage mode="changes" search={{ rule: 'bu', example: row.id }} onChange={vi.fn()}/>);
     fireEvent.click(await screen.findByRole('button', { name: 'Play 不错' }));
-    expect(playRecordingAt).toHaveBeenCalledWith(row.audio.url, 1, expect.any(Function));
+    expect(playRecordingAt).toHaveBeenCalledWith(row.audio?.url, 1, expect.any(Function));
   });
 
-  it('groups 一 into two cases and neutral tone into four preceding-tone cases', () => {
+  it('groups 一, 不 and neutral tone into separate subsections', () => {
     const onPick = vi.fn();
     render(<RuleList data={data as unknown as TonePairData} rule="neutral-3" onPick={onPick}/>);
-    expect(screen.getByRole('heading', { name: /The tone of 一/ })).toBeVisible();
-    expect(screen.getByRole('heading', { name: /The neutral tone/ })).toBeVisible();
-    expect(screen.getAllByRole('button')).toHaveLength(9);
+    const yiHeading = screen.getByRole('heading', { name: /The tone of 一/ });
+    const buHeading = screen.getByRole('heading', { name: /The tone of 不/ });
+    const neutralHeading = screen.getByRole('heading', { name: /The neutral tone/ });
+    expect(yiHeading).toBeVisible();
+    expect(buHeading).toBeVisible();
+    expect(neutralHeading).toBeVisible();
+    const yiSection = yiHeading.closest('section');
+    const buSection = buHeading.closest('section');
+    expect(yiSection).not.toBeNull();
+    expect(buSection).not.toBeNull();
+    expect(within(yiSection!).queryByRole('button', { name: /不/ })).not.toBeInTheDocument();
+    expect(within(buSection!).getByRole('button', { name: /The tone of 不/ })).toBeVisible();
+    expect(within(buSection!).getByRole('button', { name: /Neutral 不/ })).toBeVisible();
+    expect(screen.getAllByRole('button')).toHaveLength(12);
     expect(screen.getByRole('button', { name: /After tone 3/ })).toHaveAttribute('aria-pressed', 'true');
     fireEvent.click(screen.getByRole('button', { name: /After tone 4/ }));
     expect(onPick).toHaveBeenCalledWith('neutral-4');
+  });
+
+  it('plays unrecorded Tone changes examples with Mandarin TTS when no recording is attached', async () => {
+    const ttsRow: import('@/lib/tone-pairs').TonePairExample = {
+      id: 'vocabulary:tts-dongbudong', vocabularyEntryId: null, sourceFileIds: [], headword: '动不动', sourceReading: 'dòngbudòng',
+      citationSyllables: ['dòng', 'bù', 'dòng'], citationTones: [4, 4, 4],
+      expectedSpokenSyllables: ['dòng', 'bu', 'dòng'], expectedSpokenTones: [4, 5, 4],
+      pair: '4-4-4', rule: 'bu-neutral', inPairMatrix: false, english: 'easily; frequently',
+      reviewStatus: 'editorial_draft_audio_not_listening_reviewed',
+      chartLinks: [{ reading: 'dòng', base: 'dong', tone: 4 }, { reading: 'bù', base: 'bu', tone: 4 }, { reading: 'dòng', base: 'dong', tone: 4 }],
+      audio: null,
+    };
+    toneDataMock.current = { ...(data as unknown as TonePairData), examples: [...(data as unknown as TonePairData).examples, ttsRow] };
+    const { speakTts, playRecordingAt } = await import('@/lib/audio');
+    render(<ToneSoundsPage mode="changes" search={{ rule: 'bu-neutral', example: ttsRow.id }} onChange={vi.fn()}/>);
+    fireEvent.click(await screen.findByRole('button', { name: 'Play 动不动' }));
+    expect(playRecordingAt).not.toHaveBeenCalled();
+    expect(speakTts).toHaveBeenCalledWith('动不动', 1, expect.any(Function), 'dòngbudòng');
   });
 
   it('starts a new grid-originated browsing session when choosing a rule', () => {
@@ -239,7 +272,7 @@ describe('Tone changes shared detail navigation', () => {
     await vi.waitFor(() => { expect(btn).toBeTruthy(); });
     fireEvent.click(btn);
     await vi.waitFor(() => {
-      expect(played).toEqual(['https://cdn.example/bu4.mp3', 'https://cdn.example/cuo4.mp3', row.audio.url]);
+      expect(played).toEqual(['https://cdn.example/bu4.mp3', 'https://cdn.example/cuo4.mp3', row.audio?.url]);
     }, { timeout: 2000 });
   });
 

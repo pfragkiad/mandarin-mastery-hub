@@ -17,7 +17,8 @@
  */
 
 export type PairTone = 1 | 2 | 3 | 4 | 5;
-export type ToneRule = 'third' | 'half-third' | 'yi' | 'yi-2' | 'yi-4' | 'bu' | 'neutral' | 'neutral-1' | 'neutral-2' | 'neutral-3' | 'neutral-4';
+export type ToneRule = 'third' | 'half-third' | 'third-chain' | 'yi' | 'yi-2' | 'yi-4' | 'yi-1' | 'bu' | 'bu-neutral' | 'neutral' | 'neutral-1' | 'neutral-2' | 'neutral-3' | 'neutral-4';
+export type TonePairAudio = { url: string; upstreamUrl?: string; speaker: string; source: string; license: string; licenseUrl: string; recordingKind: string; sha256?: string };
 export type TonePairExample = {
   id: string; sourceFileIds: string[]; headword: string; sourceReading: string;
   citationSyllables: string[]; citationTones: PairTone[];
@@ -25,7 +26,7 @@ export type TonePairExample = {
   pair: string; rule: ToneRule | null; inPairMatrix: boolean; english: string;
   reviewStatus: string; vocabularyEntryId: string | null;
   chartLinks: { reading: string; base: string; tone: PairTone }[];
-  audio: { url: string; upstreamUrl?: string; speaker: string; source: string; license: string; licenseUrl: string; recordingKind: string; sha256?: string };
+  audio: TonePairAudio | null;
 };
 export type TonePairData = {
   reviewStatus: string; acquiredOn: string;
@@ -42,10 +43,13 @@ export const DEFAULT_RULE: ToneRule = 'third';
 export const TONE_RULES: Record<ToneRule, { symbol: string; hanzi: boolean; title: string; short: string; description: string; detail: string }> = {
   third: { symbol: '3 + 3', hanzi: false, title: 'Two third tones', short: '3 + 3 becomes 2 + 3', description: 'The first third tone takes a rising form before another third tone.', detail: 'Listen for the first syllable rising into the second. Its dictionary identity stays third tone.' },
   'half-third': { symbol: '3', hanzi: false, title: 'Half third tone', short: 'The dictionary tone stays 3', description: 'Before tones 1, 2 or 4, the first syllable usually stays low, without the full third-tone rise.', detail: 'Half third tone: before tones 1, 2 or 4, the first syllable usually stays low without the full rise heard in isolation. Its dictionary tone remains 3.' },
+  'third-chain': { symbol: '3 + …', hanzi: false, title: 'Longer third-tone chains', short: 'Depends on phrasing', description: 'Three or more third tones in a row change according to how the syllables group in speech.', detail: 'When three or more third tones meet, the last syllable stays low while earlier ones rise by phrasing (such as 2 + 2 + 3 or 3 + 2 + 3). Dictionary tones stay 3.' },
   yi: { symbol: '一', hanzi: true, title: 'The tone of 一', short: '1 becomes 2 or 4', description: 'Usually yí before tone 4; yì before tones 1, 2 and 3.', detail: 'These examples illustrate common contextual readings of 一. Counting and ordinal uses can retain yī.' },
-  'yi-2': { symbol: '一', hanzi: true, title: 'The tone of 一 · 1 → 2', short: '1 becomes 2', description: 'Usually yí before tone 4.', detail: 'Before a fourth tone, 一 is usually spoken with tone 2. Counting and ordinal uses can retain yī.' },
-  'yi-4': { symbol: '一', hanzi: true, title: 'The tone of 一 · 1 → 4', short: '1 becomes 4', description: 'Usually yì before tones 1, 2 and 3.', detail: 'Before tones 1, 2 and 3, 一 is usually spoken with tone 4. Counting and ordinal uses can retain yī.' },
-  bu: { symbol: '不', hanzi: true, title: 'The tone of 不', short: '4 + 4 becomes 2 + 4', description: 'Usually bú before another fourth tone; bù before other full tones.', detail: 'Compare 不要 and 不错 with 不行. The word’s source reading remains attached to its whole-word recording.' },
+  'yi-2': { symbol: '一', hanzi: true, title: 'The tone of 一 · 1 → 2', short: '1 becomes 2', description: 'Usually yí before tone 4 (including neutral 个, as in 一个 yí ge).', detail: 'Before a fourth tone, 一 is usually spoken with tone 2. This also holds before a neutral syllable that comes from a fourth tone, such as 一个 (yí ge).' },
+  'yi-4': { symbol: '一', hanzi: true, title: 'The tone of 一 · 1 → 4', short: '1 becomes 4', description: 'Usually yì before tones 1, 2 and 3.', detail: 'Before tones 1, 2 and 3, 一 is usually spoken with tone 4. Counting and ordinal uses retain yī.' },
+  'yi-1': { symbol: '一', hanzi: true, title: 'The tone of 一 · stays 1', short: 'Stays yī', description: 'Alone, at the end of a word, or in ordinals and counting, 一 keeps its original first tone.', detail: 'Alone (一), at the end of a word (统一, 唯一, 第一, 十一), or when counting, 一 keeps its first tone yī. Between repeated verbs (such as 看一看 or 想一想), 一 can become neutral.' },
+  bu: { symbol: '不', hanzi: true, title: 'The tone of 不 · 4 → 2', short: '4 + 4 becomes 2 + 4', description: 'Usually bú before another fourth tone; bù before other full tones.', detail: 'Compare 不要 and 不错 with 不行. The word’s source reading remains attached to its whole-word recording.' },
+  'bu-neutral': { symbol: '不', hanzi: true, title: 'Neutral 不', short: '4 becomes neutral in the middle', description: 'Between syllables in compounds or A-not-A forms (such as 对不起, 差不多, 动不动), 不 becomes light and neutral.', detail: 'In potential complements (对不起, 来不及, 受不了), fixed compounds (差不多), and A-not-A patterns (是不是, 好不好, 动不动), 不 is spoken lightly in the neutral tone.' },
   // The neutral case is a pitch description, not a tone relabelling: rows keep rule null and
   // unchanged dictionary tones, and the pool is every matrix word with a neutral second syllable.
   neutral: { symbol: '轻声', hanzi: true, title: 'The neutral tone', short: 'Pitch follows the tone before it', description: 'Short and light, with no pitch of its own: fairly low after tone 1, in the middle after tone 2, higher after tone 3, lowest after tone 4.', detail: 'Before a neutral syllable a third tone stays low without rising, and the neutral syllable lands above it.' },
@@ -54,10 +58,19 @@ export const TONE_RULES: Record<ToneRule, { symbol: string; hanzi: boolean; titl
   'neutral-3': { symbol: '3 + ·', hanzi: false, title: 'After tone 3', short: 'Higher', description: 'After a third tone, the neutral syllable sits higher.', detail: 'Before a neutral syllable a third tone stays low without rising, and the neutral syllable lands above it.' },
   'neutral-4': { symbol: '4 + ·', hanzi: false, title: 'After tone 4', short: 'At its lowest', description: 'After a fourth tone, the neutral syllable sits at its lowest.', detail: 'Keep the neutral syllable short and light, at its lowest after the fourth tone.' },
 };
-export const RULE_ORDER: ToneRule[] = ['third', 'half-third', 'yi-2', 'yi-4', 'bu', 'neutral-1', 'neutral-2', 'neutral-3', 'neutral-4'];
+export const RULE_ORDER: ToneRule[] = ['third', 'half-third', 'third-chain', 'yi-2', 'yi-4', 'yi-1', 'bu', 'bu-neutral', 'neutral-1', 'neutral-2', 'neutral-3', 'neutral-4'];
 /** Shared scope for the matrix remark and contextual case; never relabel source tones. */
 export function isHalfThird(tones: readonly number[]): boolean {
   return tones.length === 2 && tones[0] === 3 && (tones[1] === 1 || tones[1] === 2 || tones[1] === 4);
+}
+/** True when three or more consecutive syllables carry dictionary tone 3. */
+export function hasThirdToneChain(tones: readonly number[]): boolean {
+  let run = 0;
+  for (const tone of tones) {
+    if (tone === 3) { run += 1; if (run >= 3) return true; }
+    else run = 0;
+  }
+  return false;
 }
 /** Where a neutral second syllable sits after each first tone (teaching description, Chao's
  * relative heights 2 / 3 / 4 / 1). It describes pitch only; no tone label is changed. */
@@ -79,11 +92,11 @@ export function neutralPitchNote(e: Pick<TonePairExample, 'citationTones'>): str
 /** The whole bank's original speaker. Learners hear every recorded speaker; only the admin
  * audit filter narrows to this one. */
 export const PRIMARY_SPEAKER = 'Yue Tan';
-export const primarySpeakerOnly = <T extends Pick<TonePairData, 'examples'>>(data: T): T => ({ ...data, examples: data.examples.filter(e => e.audio.speaker === PRIMARY_SPEAKER) });
+export const primarySpeakerOnly = <T extends Pick<TonePairData, 'examples'>>(data: T): T => ({ ...data, examples: data.examples.filter(e => e.audio?.speaker === PRIMARY_SPEAKER) });
 
 const PAIR_RE = /^[1-4]-[1-5]$/;
 export const isPair = (value: unknown): value is string => typeof value === 'string' && PAIR_RE.test(value);
-export const isRule = (value: unknown): value is ToneRule => value === 'third' || value === 'half-third' || value === 'yi' || value === 'yi-2' || value === 'yi-4' || value === 'bu' || value === 'neutral' || value === 'neutral-1' || value === 'neutral-2' || value === 'neutral-3' || value === 'neutral-4';
+export const isRule = (value: unknown): value is ToneRule => value === 'third' || value === 'half-third' || value === 'third-chain' || value === 'yi' || value === 'yi-2' || value === 'yi-4' || value === 'yi-1' || value === 'bu' || value === 'bu-neutral' || value === 'neutral' || value === 'neutral-1' || value === 'neutral-2' || value === 'neutral-3' || value === 'neutral-4';
 
 export type ToneSoundsSearch = { exampleWordFreq?: 'subtlex' | 'chipola' | undefined; example?: string | undefined; listen?: true | undefined };
 export type TonePairsSearch = ToneSoundsSearch & { pair?: string | undefined; matrixAxis?: string | undefined; matrixTone?: string | undefined };
@@ -145,6 +158,10 @@ export function matrixPairOrder(hasExamples: (pair: string) => boolean): string[
 /** Examples for one tone change: the two 3 + 3 matrix words, or the 一 / 不 sets. */
 export const rulePool = (data: Pick<TonePairData, 'examples'>, rule: ToneRule) => data.examples.filter(e => {
   if (rule === 'half-third') return e.inPairMatrix && isHalfThird(e.citationTones);
+  if (rule === 'yi-1') {
+    const last = e.citationTones.length - 1;
+    return e.rule === 'yi-1' || (e.inPairMatrix && e.headword.endsWith('一') && e.citationTones[last] === 1 && e.chartLinks[last]?.base === 'yi');
+  }
   if (rule === 'yi-2' || rule === 'yi-4') return e.rule === 'yi' && e.citationTones[0] === 1 && e.expectedSpokenTones[0] === (rule === 'yi-2' ? 2 : 4);
   if (rule === 'neutral') return e.inPairMatrix && e.citationTones.length === 2 && e.citationTones[1] === 5;
   if (rule === 'neutral-1' || rule === 'neutral-2' || rule === 'neutral-3' || rule === 'neutral-4') {
@@ -220,7 +237,7 @@ export async function loadTonePairForWord(word: import('./mandarin').Word): Prom
   // Contextual 一/不 words are not in the matrix; their link opens Tone changes instead.
   return adapter.enrichTonePairs(data, [word], syllables).examples.find(e =>
     (e.inPairMatrix || e.rule !== null) && e.vocabularyEntryId === word.id && e.headword === word.hanzi &&
-    e.sourceReading === word.pinyin && e.audio.url === word.audio?.url) ?? null;
+    e.sourceReading === word.pinyin && e.audio !== null && e.audio.url === word.audio?.url) ?? null;
 }
 
 let loading: Promise<TonePairData> | null = null;

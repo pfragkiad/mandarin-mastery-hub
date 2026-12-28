@@ -22,7 +22,7 @@ export function TonePairLink({ word, variant }: { word: Word; variant: 'tile' | 
     }, () => {});
     return () => { live = false; };
   }, [word]);
-  if (!row || row.vocabularyEntryId !== word.id || row.headword !== word.hanzi || row.sourceReading !== word.pinyin || row.audio.url !== word.audio?.url) return null;
+  if (!row || row.vocabularyEntryId !== word.id || row.headword !== word.hanzi || row.sourceReading !== word.pinyin || !row.audio || row.audio.url !== word.audio?.url) return null;
   const rule = row.inPairMatrix ? null : exampleToneRule(row);
   const label = `Open ${word.hanzi} in ${rule ? 'Tone changes' : 'Tone pairs'}`;
   const icon = <><AudioLines/><ChevronRight className="sound-chart-link-arrow" aria-hidden/></>;

@@ -6600,13 +6600,13 @@ html:root .tone-pair-pill { font-size: 13px; padding: 3px 10px; }
 .tone-pair-hero { display: grid; gap: 12px; padding: 4px 0; }
 .tone-pair-contour-row { display: grid; grid-template-columns: 76px minmax(0, 1fr); align-items: center; gap: 12px; }
 .tone-pair-contour-row > .eyebrow { min-width: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
-.tone-pair-hero-group { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.tone-pair-hero-group { display: grid; grid-template-columns: repeat(var(--tone-syllables, 2), minmax(0, 1fr)); gap: 8px; }
 .tone-pair-hero .tone-pair-tile { background: var(--secondary); }
 .tone-pair-hero .tone-pair-tile.is-changed { border-color: var(--rank-gold); box-shadow: inset 0 0 0 1px var(--rank-gold); }
 .tone-pair-hero .tone-pair-tile.is-current { border-color: var(--tone-ink); box-shadow: inset 0 0 0 1px var(--tone-ink); background: color-mix(in oklch, var(--tone-ink) 14%, var(--secondary)); }
 .tone-pair-hero .tone-pair-tile.tone-5.is-current { border-color: var(--primary); box-shadow: inset 0 0 0 1px var(--primary); background: color-mix(in oklch, var(--primary) 14%, var(--secondary)); }
 .tone-row-reading.pinyin { line-height: 1.4; }
-html:root .tone-pair-hero-group { max-width: 344px; }
+html:root .tone-pair-hero-group { max-width: calc(var(--tone-syllables, 2) * 168px + (var(--tone-syllables, 2) - 1) * 8px); }
 html:root .tone-pair-hero .tone-pair-tile { width: 100%; height: auto; min-height: 98px; }
 html:root .tone-row-reading.pinyin { font-size: 14px; }
 .tone-pair-tile-step { display: inline-flex; align-items: center; gap: 8px; }

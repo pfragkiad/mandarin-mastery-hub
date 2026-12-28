@@ -9,7 +9,7 @@
 import { alignPhrasePinyin } from './phrase-pinyin-align';
 import { soundChartTarget, toneMark, type PinyinSyllable } from './pinyin-guide';
 import { vocabularyKind, type Word } from './mandarin';
-import { PRIMARY_SPEAKER, type TonePairData, type TonePairExample, type PairTone } from './tone-pairs';
+import { PRIMARY_SPEAKER, hasThirdToneChain, type TonePairAudio, type TonePairData, type TonePairExample, type PairTone } from './tone-pairs';
 
 /** Presentation-only HSK ordering resolves exact vocabulary IDs; missing indices remain
  * last in source order, never borrowing an index from another word of the same spelling. */
@@ -35,21 +35,39 @@ export function recordingSpeaker(audio: NonNullable<Word['audio']>): string {
   return audio.source.split(' / ').pop()?.trim() ?? '';
 }
 
-export function vocabularyToneExample(word: Word, syllables: PinyinSyllable[]): TonePairExample | null {
-  if (vocabularyKind(word) !== 'word' || !/^\p{Script=Han}{2}$/u.test(word.hanzi)) return null;
+/** Build an exact whole-word audio descriptor when a human recording is attached, else null (TTS fallback). */
+function tonePairAudio(word: Word): TonePairAudio | null {
   const audio = word.audio;
-  // Any attached human recording qualifies. Unrecorded words never promise a clip.
   if (!audio?.url || !audio.source || !audio.license) return null;
+  return {
+    url: audio.url, source: audio.source, license: audio.license, speaker: recordingSpeaker(audio),
+    licenseUrl: LICENSE_URLS[audio.license] ?? '', recordingKind: audio.recordingKind ?? 'whole-word',
+  };
+}
+
+/** Align a word's recorded pinyin to its exact Han characters and Sound chart targets. */
+function alignedWordLinks(word: Word, syllables: PinyinSyllable[]): { readings: string[]; chartLinks: TonePairExample['chartLinks'] } | null {
   const pairing = alignPhrasePinyin(word.hanzi, word.pinyin, new Set(syllables.map(s => s.base)));
   if (!pairing) return null;
   const readings = pairing.tokens.flatMap(t => t.pieces.filter(p => p.pair !== null).map(p => p.text));
-  if (readings.length !== 2) return null;
+  if (readings.length !== Array.from(word.hanzi).length) return null;
   const chartLinks: TonePairExample['chartLinks'] = [];
   for (const reading of readings) {
     const target = soundChartTarget({ syllables }, reading);
     if (!target) return null;
     chartLinks.push({ reading, ...target });
   }
+  return { readings, chartLinks };
+}
+
+export function vocabularyToneExample(word: Word, syllables: PinyinSyllable[]): TonePairExample | null {
+  if (vocabularyKind(word) !== 'word' || !/^\p{Script=Han}{2}$/u.test(word.hanzi)) return null;
+  // Any attached human recording qualifies for Tone pairs. Unrecorded words never enter the matrix.
+  const audio = tonePairAudio(word);
+  if (!audio) return null;
+  const aligned = alignedWordLinks(word, syllables);
+  if (!aligned || aligned.readings.length !== 2) return null;
+  const { readings, chartLinks } = aligned;
   const first = chartLinks[0]; const second = chartLinks[1];
   if (!first || !second || first.tone === 5) return null;
   const recordedTones: PairTone[] = [first.tone, second.tone];
@@ -66,7 +84,6 @@ export function vocabularyToneExample(word: Word, syllables: PinyinSyllable[]): 
   const third = !contextual && first.tone === 3 && second.tone === 3;
   // This is the same explicitly unreviewed 3+3 teaching draft as the authored examples.
   const expectedSpokenTones: PairTone[] = third ? [2, 3] : recordedTones;
-  const speaker = recordingSpeaker(audio);
   return {
     id: `vocabulary:${word.id}`, vocabularyEntryId: word.id, sourceFileIds: [],
     headword: word.hanzi, sourceReading: word.pinyin, english: word.meaning,
@@ -74,9 +91,65 @@ export function vocabularyToneExample(word: Word, syllables: PinyinSyllable[]): 
     expectedSpokenSyllables: chartLinks.map((l, i) => toneMark(l.base, expectedSpokenTones[i] ?? l.tone)),
     pair: citationTones.join('-'), rule: contextual ? contextual.rule : third ? 'third' : null, inPairMatrix: !contextual,
     reviewStatus: 'editorial_draft_audio_not_listening_reviewed', chartLinks,
-    audio: { url: audio.url, source: audio.source, license: audio.license, speaker,
-      licenseUrl: LICENSE_URLS[audio.license] ?? '', recordingKind: audio.recordingKind ?? 'whole-word' },
+    audio,
   };
+}
+
+/** Additional Tone changes cases (unchanged 一, neutral 不, longer 3rd-tone chains).
+ * Never enter the 2-syllable Tone pairs matrix; unrecorded words fall back to TTS (owner, 2026-12-28). */
+export function toneChangeOnlyExample(word: Word, syllables: PinyinSyllable[]): TonePairExample | null {
+  if (vocabularyKind(word) !== 'word' || !/^\p{Script=Han}+$/u.test(word.hanzi)) return null;
+  const aligned = alignedWordLinks(word, syllables);
+  if (!aligned) return null;
+  const { readings, chartLinks } = aligned;
+  const chars = Array.from(word.hanzi);
+  const recordedTones: PairTone[] = chartLinks.map(l => l.tone);
+  const audio = tonePairAudio(word);
+  // Neutral 不 between syllables (potential complements, fixed compounds, A-not-A forms).
+  const neutralBuIndexes = chars.flatMap((ch, i) => (i > 0 && ch === '不' && chartLinks[i]?.base === 'bu' && chartLinks[i]?.tone === 5 ? [i] : []));
+  if (neutralBuIndexes.length > 0) {
+    const citationTones = [...recordedTones];
+    const citationSyllables = [...readings];
+    const citationLinks = [...chartLinks];
+    for (const index of neutralBuIndexes) {
+      const dictionary = toneMark('bu', 4);
+      citationTones[index] = 4;
+      citationSyllables[index] = dictionary;
+      citationLinks[index] = { reading: dictionary, base: 'bu', tone: 4 };
+    }
+    return {
+      id: `vocabulary:${word.id}`, vocabularyEntryId: word.id, sourceFileIds: [],
+      headword: word.hanzi, sourceReading: word.pinyin, english: word.meaning,
+      citationSyllables, citationTones, expectedSpokenTones: recordedTones,
+      expectedSpokenSyllables: readings,
+      pair: citationTones.join('-'), rule: 'bu-neutral', inPairMatrix: false,
+      reviewStatus: 'editorial_draft_audio_not_listening_reviewed', chartLinks: citationLinks, audio,
+    };
+  }
+  // Longer 3rd-tone chains: 3+ consecutive dictionary third tones.
+  if (chars.length >= 3 && hasThirdToneChain(recordedTones)) {
+    return {
+      id: `vocabulary:${word.id}`, vocabularyEntryId: word.id, sourceFileIds: [],
+      headword: word.hanzi, sourceReading: word.pinyin, english: word.meaning,
+      citationSyllables: readings, citationTones: recordedTones, expectedSpokenTones: recordedTones,
+      expectedSpokenSyllables: readings,
+      pair: recordedTones.join('-'), rule: 'third-chain', inPairMatrix: false,
+      reviewStatus: 'editorial_draft_audio_not_listening_reviewed', chartLinks, audio,
+    };
+  }
+  // Unchanged yī: standalone 一 or word-final 一 with recorded yī (excludes CC-CEDICT leading yī drafts).
+  const last = chars.length - 1;
+  if ((word.hanzi === '一' || chars[last] === '一') && chartLinks[last]?.base === 'yi' && chartLinks[last]?.tone === 1) {
+    return {
+      id: `vocabulary:${word.id}`, vocabularyEntryId: word.id, sourceFileIds: [],
+      headword: word.hanzi, sourceReading: word.pinyin, english: word.meaning,
+      citationSyllables: readings, citationTones: recordedTones, expectedSpokenTones: recordedTones,
+      expectedSpokenSyllables: readings,
+      pair: recordedTones.join('-'), rule: 'yi-1', inPairMatrix: false,
+      reviewStatus: 'editorial_draft_audio_not_listening_reviewed', chartLinks, audio,
+    };
+  }
+  return null;
 }
 
 /** Authored rows retain their IDs, order, provenance and speech labels; additions use exact
@@ -86,7 +159,7 @@ export function enrichTonePairs(data: TonePairData, words: readonly Word[], syll
   const examples = [...data.examples];
   for (const word of words) {
     if (existing.has(word.id)) continue;
-    const row = vocabularyToneExample(word, syllables);
+    const row = vocabularyToneExample(word, syllables) ?? toneChangeOnlyExample(word, syllables);
     if (row) { examples.push(row); existing.add(word.id); }
   }
   return { ...data, examples };

@@ -133,7 +133,7 @@ describe('exact bindings', () => {
       expect(record, e.headword).toBeTruthy();
       expect(record!.simplified).toBe(e.headword);
       expect(fold(record!.pinyinDisplay)).toBe(fold(e.sourceReading));
-      expect(record!.audio?.url).toBe(e.audio.url);
+      expect(record!.audio?.url).toBe(e.audio?.url);
     }
   });
   it('links each syllable only to an attested Sound chart sound', () => {

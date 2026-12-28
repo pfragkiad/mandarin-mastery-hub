@@ -13,6 +13,6 @@ it('resolves the exact recorded word sound link without requesting full vocabula
   const row = await loadTonePairForWord(word);
   expect(row?.vocabularyEntryId).toBe(word.id);
   expect(row?.sourceReading).toBe(word.pinyin);
-  expect(row?.audio.url).toBe(word.audio?.url);
+  expect(row?.audio?.url).toBe(word.audio?.url);
   expect(loadVocabulary).not.toHaveBeenCalled();
 });
