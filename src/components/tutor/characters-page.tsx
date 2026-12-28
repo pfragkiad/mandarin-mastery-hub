@@ -38,7 +38,7 @@ import { useFooterFitColumns } from './use-footer-fit-columns';
 import { libraryShortcutBlocked } from '@/lib/shortcut-notice';
 import { useKeyboardPaging } from '@/lib/keyboard-paging';
 import { Link } from '@tanstack/react-router';
-import { Search, GitBranch, Keyboard } from 'lucide-react';
+import { Search, GitBranch, Keyboard, Info } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Switch } from '@/components/ui/switch';
 import { babelStoneId, parseBabelStoneId, parseUnicodeGraphicalId, unicodeCodePointLabel, unicodeGraphicalId } from '@/lib/babelstone-components';
@@ -66,7 +66,7 @@ import { RecordRowHeading, RecordRowReading, RecordRowPrimary, RecordRowSenses, 
 import { RailBookmark, CardPracticeActions, CardSideRail, CardSourceAction, CardSourceUnavailable, CardTopMeta, DetailBookmark, DetailWebAction, FindSimilarAction, RecordCardFooter } from './record-card-footer';
 import { TileSpeaker } from './tile-speaker';
 import { CharacterWordsSection, CharacterIdiomsSection, GlyphUsageExamples } from './glyph-usage';
-import { ExampleTabs } from './example-tabs';
+import { ExampleTabs, ToggleHint } from './example-tabs';
 import type { ExampleTabSearch } from '@/lib/detail-example-tabs';
 import { SentenceHints } from './sentence-section';
 import { SoundExampleGlyph } from './sound-example-glyph';
@@ -1222,8 +1222,8 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
           {/* Share the global script preference, but keep manual edits in the filter draft. */}
           {k !== 'Strokes' && <label className="library-remember-row"><span>Show <span className="traditional-character">Traditional</span></span><Switch className="traditional-switch" checked={draft.includeTraditional} onCheckedChange={includeTraditional => patch({ includeTraditional })} aria-label="Show Traditional"/></label>}
           {/* Like the other filter switches, only Apply commits this remembered choice. */}
-          {secondaryResults.count > 0 && <label className="library-remember-row" title="Include characters that match this search through a secondary reading"><span>Secondary readings</span><Switch checked={!draft.hideSecondary} onCheckedChange={checked => patch({ hideSecondary: !checked })} aria-label="Secondary readings"/></label>}
-          {secondaryResults.meaningCount > 0 && <label className="library-remember-row" title="Include characters that match this search through a secondary meaning"><span>Secondary meanings</span><Switch checked={!draft.hideSecondaryMeanings} onCheckedChange={checked => patch({ hideSecondaryMeanings: !checked })} aria-label="Secondary meanings"/></label>}
+          {secondaryResults.count > 0 && <label className="library-remember-row"><span className="flex items-center gap-2">Secondary readings<ToggleHint label="Secondary readings" hint="Shows characters that match this search through a secondary reading — a pronunciation other than their primary one."/></span><Switch checked={!draft.hideSecondary} onCheckedChange={checked => patch({ hideSecondary: !checked })} aria-label="Secondary readings"/></label>}
+          {secondaryResults.meaningCount > 0 && <label className="library-remember-row"><span className="flex items-center gap-2">Secondary meanings<ToggleHint label="Secondary meanings" hint="Shows characters that match this search through a secondary meaning of their primary reading."/></span><Switch checked={!draft.hideSecondaryMeanings} onCheckedChange={checked => patch({ hideSecondaryMeanings: !checked })} aria-label="Secondary meanings"/></label>}
         </>; }}>{({ draft, patch }) => <>
           <PinyinSearchInput value={draft.q} onChange={q => patch({ q })} py={draft.py} onPyChange={py => patch({ py })} ariaLabel="Search character library" placeholder="Search Chinese, pinyin or English…"/>
         </>}</DraftFilterForm>

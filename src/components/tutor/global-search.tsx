@@ -200,8 +200,8 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
     return { ...byTab, secondaryCount, secondaryMeaningCount };
   }, [allHits, applied, hideSecondary, hideSecondaryMeanings]);
   const secondaryToggle = groups.secondaryCount > 0 || groups.secondaryMeaningCount > 0 ? <>
-    {groups.secondaryCount > 0 && <SecondaryEntriesToggle label="Secondary readings" checked={!hideSecondary} onCheckedChange={checked => setHideSecondary(!checked)} title={hideSecondary ? 'Secondary readings are hidden. Click to also list characters that match this search only through a secondary reading.' : 'Click to hide rows for characters that match this search through a secondary reading.'}/>}
-    {groups.secondaryMeaningCount > 0 && <SecondaryEntriesToggle label="Secondary meanings" checked={!hideSecondaryMeanings} onCheckedChange={checked => setHideSecondaryMeanings(!checked)} title={hideSecondaryMeanings ? 'Secondary meanings are hidden. Click to also list characters that match this search through a secondary meaning.' : 'Click to hide rows for characters that match this search only through a secondary meaning.'}/>}
+    {groups.secondaryCount > 0 && <SecondaryEntriesToggle label="Secondary readings" checked={!hideSecondary} onCheckedChange={checked => setHideSecondary(!checked)} hint="Shows characters that match this search through a secondary reading — a pronunciation other than their primary one."/>}
+    {groups.secondaryMeaningCount > 0 && <SecondaryEntriesToggle label="Secondary meanings" checked={!hideSecondaryMeanings} onCheckedChange={checked => setHideSecondaryMeanings(!checked)} hint="Shows characters that match this search through a secondary meaning of their primary reading."/>}
   </> : null;
   const pronunciationSearch = useMemo(() => hanziPronunciationSearch(applied.query, applied.py !== 'any', searchItems), [applied, searchItems, catalogVersion]);
   const active = tab && groups[tab].length ? tab : pronunciationSearch && groups.character.some(hit => hit.kind !== 'Word' && hit.hanzi === pronunciationSearch.written) ? 'character' : SEARCH_TABS.find(item => groups[item.id].length)?.id;

@@ -1,6 +1,6 @@
 import { useContext, useEffect, useId, useMemo, useRef, useState, type ComponentType, type ReactNode, type Ref } from 'react';
 import { useNavigate, useSearch } from '@tanstack/react-router';
-import { ChevronLeft, ChevronRight, type LucideIcon, type LucideProps } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Info, type LucideIcon, type LucideProps } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Switch } from '@/components/ui/switch';
 import { stableContext } from '@/lib/stable-context';
@@ -8,6 +8,7 @@ import { exampleTabSearch, type ExampleTab } from '@/lib/detail-example-tabs';
 import { DetailLoading, useDetailLoading } from './detail-loading';
 import { SectionPlaceholder } from './section-placeholder';
 import { SourceInfo } from './source-info';
+import { ClickHint } from './click-hint';
 
 type Section = { id: ExampleTab; label: string; icon: LucideIcon; count?: number | undefined; emphasized?: boolean; hint?: string | undefined };
 type ExampleContext = { active: ExampleTab | undefined; panelId: string; register: (section: Section) => () => void; loading: ReturnType<typeof useDetailLoading> };
@@ -19,10 +20,17 @@ export const useExampleTab = () => useContext(Context)?.active;
 const formatTabLabel = (label: string, count?: number) => typeof count === 'number' ? `${label} (${count})` : label;
 
 /** One controlled Secondary readings/meanings switch for the Sound card and Search everything: the
- * same shared Switch + label row as the Decomposition tools. Callers retain their exact
+ * same shared Switch + label row as the Decomposition tools, with the shared click-open (i) hint
+ * beside its name (the same trigger as the View panel's Minimal row). Callers retain their exact
  * matching and remembered choice. */
-export function SecondaryEntriesToggle({ checked, onCheckedChange, title, label = 'Secondary readings' }: { checked: boolean; onCheckedChange: (checked: boolean) => void; title: string; label?: string }) {
-  return <label className="decomposition-structure-switch sound-secondary-toggle" title={title}><Switch checked={checked} onCheckedChange={onCheckedChange} aria-label={label}/><span>{label}</span></label>;
+export function SecondaryEntriesToggle({ checked, onCheckedChange, hint, label = 'Secondary readings' }: { checked: boolean; onCheckedChange: (checked: boolean) => void; hint: string; label?: string }) {
+  return <label className="decomposition-structure-switch sound-secondary-toggle"><Switch checked={checked} onCheckedChange={onCheckedChange} aria-label={label}/><span className="flex items-center gap-2">{label}<ToggleHint label={label} hint={hint}/></span></label>;
+}
+
+/** The (i) beside a library switch: the shared click hint and trigger used by the View panel's
+ * Minimal row, so every explanatory (i) in the app opens the same way. */
+export function ToggleHint({ label, hint }: { label: string; hint: string }) {
+  return <ClickHint side="bottom" content={<p className="text-sm">{hint}</p>}><span className="inline-flex size-6 items-center justify-center text-muted-foreground" aria-label={`About ${label.toLowerCase()}`}><Info className="size-4" aria-hidden="true"/></span></ClickHint>;
 }
 
 /** Shared horizontal viewport for Search and every detail tab row. Arrows only scroll;

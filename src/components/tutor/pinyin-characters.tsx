@@ -94,7 +94,7 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
   const anySecondary = tone !== null && Object.values(secondaryCounts).some(count => (count ?? 0) > 0);
   // "Secondary readings" switch at the left of the Frequency row under the tabs, off by default: on lists secondary readings, off
   // keeps only glyphs whose main reading is this sound (stored as the primary-only choice).
-  const secondaryPill = anySecondary ? <SecondaryEntriesToggle checked={!primaryOnly} onCheckedChange={checked => setPrimaryOnly(!checked)} title={primaryOnly ? 'Secondary readings are hidden. Click to also list characters, components and radicals that read this sound only as a secondary reading.' : 'Click to hide characters, components and radicals that read this sound only as a secondary reading.'}/> : null;
+  const secondaryPill = anySecondary ? <SecondaryEntriesToggle checked={!primaryOnly} onCheckedChange={checked => setPrimaryOnly(!checked)} hint="Shows characters, components and radicals that read this sound only as a secondary reading."/> : null;
   // Keep tab + panel in one block, as in record details: the player's flex gap must
   // not add another boundary gap. The shared example scope also styles docked cards.
   return <SentenceHints backLabel={backLabel}><div className="pinyin-characters detail-examples"><ExampleTabs key={`${base}:${tone}`}>
