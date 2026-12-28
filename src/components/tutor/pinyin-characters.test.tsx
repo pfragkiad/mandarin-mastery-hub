@@ -5,7 +5,7 @@
 // .example-pinyin-row) and the speaker's own aria-label, and check that a multi-reading
 // record contributes only the reading this sound card is about — never its other tone.
 import { cleanup, render, waitFor } from '@testing-library/react';
-import { afterEach, describe, expect, it, vi } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import type { ReactNode } from 'react';
 import { SyllableCharacters } from './pinyin-characters';
 import type { LibraryEntry } from '@/lib/character-library';
@@ -35,6 +35,8 @@ vi.mock('@/lib/character-library', async importOriginal => ({
   libraryEntries: (kind: string) => (kind === 'Characters' ? entries : []),
 }));
 
+// These cases inspect every listed card, so Secondary entries starts turned on.
+beforeEach(() => { localStorage.setItem('tutor.sound.primaryReadingsOnly', '0'); });
 afterEach(() => { cleanup(); vi.clearAllMocks(); localStorage.clear(); entries.splice(2); soundSearch.focus = ''; });
 
 const renderCard = () => render(<TooltipProvider><SyllableCharacters base="bao" tone={1} backLabel="Sound chart" onLeave={() => {}}/></TooltipProvider>);

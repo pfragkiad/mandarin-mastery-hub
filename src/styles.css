@@ -7917,9 +7917,12 @@ html:root :is(.secondary-meaning-pill, .current-meaning-pill).word-hsk-id { colo
 html:root .secondary-meaning-pill.word-hsk-id { vertical-align: middle; margin-inline-start: 0; }
 html:root .current-meaning-pill { margin-inline-start: 6px; }
 
-/* "Secondary entries" pill at the right end of the sound card's tab bar: the same pill as the
+/* Legacy pill look, still used by the tone pages' filter pills under the tab rule: the same pill as the
    writing switches (Arrows, Next stroke), on = secondary readings listed. */
-.example-tabs .stroke-tabs > .stroke-pill { flex: none; border: 1px solid var(--border); border-radius: 999px; padding-inline: 12px; height: 28px; font-size: 13px; }
+/* Filter pills under the tab rule: left-aligned, one shared gap wherever they appear; where a
+   Frequency row follows the tabs (Sound card) the same pill starts that row instead. */
+.example-tabs-below { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 8px; margin-top: var(--example-tabs-below-gap, 14px); }
+:is(.example-tabs-below, .example-controls-toolbar) > .stroke-pill { flex: none; border: 1px solid var(--border); border-radius: 999px; padding-inline: 12px; height: 28px; font-size: 13px; }
 .readings-form-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
 .readings-form-heading h3 { margin: 0; padding-right: 0; }
 .readings-form-heading > button { flex: none; }
@@ -8009,22 +8012,16 @@ html:root .global-search .search-field.is-unified .search-modes { flex-wrap: now
 .example-tab-strip .stroke-tab-list { width: max-content; min-width: 100%; flex-wrap: nowrap; }
 .example-tab-strip .stroke-tab-item { flex-shrink: 0; white-space: nowrap; }
 .example-tab-arrow { width: 32px; height: 32px; align-self: center; }
-.global-search > .example-tabs .stroke-tabs > .stroke-pill { margin: 10px 0 12px auto; }
-/* Search's divider belongs to the tabs, not the trailing secondary-reading control.
-   An inset rule shares the selected underline's baseline without adding height. */
-.global-search > .example-tabs .stroke-tabs { box-shadow: none; flex-wrap: wrap; }
-.global-search > .example-tabs .example-tab-strip { flex-basis: 100%; }
-.global-search > .example-tabs .example-tab-strip { box-shadow: inset 0 -1px var(--border); }
 /* Limited vertical space belongs to the results, not the introductory copy.
    Keep title, search, tabs and paging visible; only the results scroll. */
 @media (max-height: 760px) {
-  html:root .global-search:has(.global-search-results) { padding: 16px; gap: 12px; }
+  html:root .global-search:has(.global-search-results) { padding: 16px; gap: 12px; --example-tabs-below-gap: 12px; }
   .global-search:has(.global-search-results) > h2 { padding-inline-end: 40px; }
   .global-search:has(.global-search-results) > p { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .global-search:has(.global-search-results) > .global-search-results { flex: 1 1 0; }
 }
 @media (max-height: 600px) {
-  html:root .global-search:has(.global-search-results) { padding-block: 12px; gap: 8px; }
+  html:root .global-search:has(.global-search-results) { padding-block: 12px; gap: 8px; --example-tabs-below-gap: 8px; }
   .global-search > .example-tabs .stroke-tab { padding-block: 6px; }
 }
 /* Full-screen windows: when a standard floating window plus its gutters no longer
@@ -8055,6 +8052,7 @@ html:root .global-search .search-field.is-unified .search-modes { flex-wrap: now
     translate: none;
     overflow: hidden;
     gap: 12px;
+    --example-tabs-below-gap: 12px;
     padding: max(16px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
   }
   html:root .global-search:has(.global-search-results):not([style*="--detail-sheet-height"]) { height: 100dvh; }

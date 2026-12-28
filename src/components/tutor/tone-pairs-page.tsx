@@ -488,7 +488,7 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
     onClick={() => onPrimaryOnly(!primaryOnly)}>Speaker: Yue Tan only</Button> : null;
   const selectedIndex = visiblePool.findIndex(e => e.id === row.id);
   const initialCount = 6;
-  const wordBank = <SentenceHints backLabel={row.headword}><div className="pinyin-characters detail-examples tone-sounds-bank">{toneFilter}<ExampleTabs trailing={speakerFilter}><ExampleSection id="word" label="In a word" count={visiblePool.length} icon={BookOpen}>
+  const wordBank = <SentenceHints backLabel={row.headword}><div className="pinyin-characters detail-examples tone-sounds-bank">{toneFilter}<ExampleTabs below={speakerFilter}><ExampleSection id="word" label="In a word" count={visiblePool.length} icon={BookOpen}>
     <ExpandableCharacterGrid toolbar={!hidden ? frequency.control(true) : undefined} key={`${mode}:${visiblePool[0]?.id}:${hidden}:${primaryOnly}:${following}`} initialCount={initialCount} defaultExpanded={selectedIndex >= initialCount} selectedKey={row.id} cards={visiblePool.map((example, index) => {
       const record = example.vocabularyEntryId ? wordsById.get(example.vocabularyEntryId) : undefined;
       const hsk = record ? wordHskPill(record) : null;

@@ -76,5 +76,10 @@ export function expandSecondaryReadings<T extends { id?: string; hanzi: string; 
   return { entries: out, count };
 }
 
-/** Remembered "Secondary entries" choice for search results (stored as hidden: '1' = off). */
+/** Remembered "Secondary entries" choice for search results (stored as hidden: '1' = off,
+ *  '0' = on). Nothing stored means off: see secondaryEntriesHidden. */
 export const SECONDARY_RESULTS_KEY = 'tutor.search.hideSecondaryReadings';
+/** Owner rule: the Secondary entries switch starts OFF on the Sound card and in Search
+ *  everything; only an explicit stored '0' shows them. The Glyphs grid keeps its own filter
+ *  default (shown until hidden), because there hiding is a filter that Clear filters undoes. */
+export const secondaryEntriesHidden = (key: string): boolean => { try { return localStorage.getItem(key) !== '0'; } catch { return true; } };

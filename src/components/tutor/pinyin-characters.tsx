@@ -30,6 +30,7 @@ import { characterAudioRequest, isPrimaryReading, primaryReading } from '@/lib/c
 import { exactReadingLead } from '@/lib/vocabulary-meaning';
 import { toneMark, type Tone } from '@/lib/pinyin-guide';
 import { groupScriptForms, groupSoundForms, libraryDestinations, radicalDestinations, syllableCharacters } from '@/lib/syllable-characters';
+import { secondaryEntriesHidden } from '@/lib/secondary-reading-results';
 import { kindRankSource, usageOrder, usageRank } from '@/lib/usage-frequency';
 import { UsageLabel } from './usage-label';
 import { ExampleCardMeta, SentenceHints } from './sentence-section';
@@ -48,7 +49,7 @@ import { ExampleSection, ExampleTabs, SecondaryEntriesToggle, useExampleTab } fr
 /** Characters shown before "Show all". */
 export const SYLLABLE_CHARACTERS_SHOWN = 5;
 
-/** Remembered choice of the "Secondary entries" pill (stored as primary-only: '1' = pill off). */
+/** Remembered choice of the "Secondary entries" switch (stored as primary-only: '1' = off, '0' = on; nothing stored = off). */
 const PRIMARY_ONLY_KEY = 'tutor.sound.primaryReadingsOnly';
 
 /** A character listed under a sound that is not its designated primary reading (泡 under pāo).
@@ -84,27 +85,27 @@ export function SyllableCharacters({ base, tone, backLabel, onLeave }: { base: s
   // Learner switch shared by all three tabs: hide glyphs that read this sound only as a
   // secondary reading. Read after mount so the server and first client render agree;
   // remembered across sounds.
-  const [primaryOnly, setPrimaryOnlyState] = useState(false);
-  useEffect(() => { try { setPrimaryOnlyState(localStorage.getItem(PRIMARY_ONLY_KEY) === '1'); } catch { /* storage unavailable */ } }, []);
+  const [primaryOnly, setPrimaryOnlyState] = useState(true);
+  useEffect(() => { try { setPrimaryOnlyState(secondaryEntriesHidden(PRIMARY_ONLY_KEY)); } catch { /* storage unavailable */ } }, []);
   const setPrimaryOnly = (value: boolean) => { setPrimaryOnlyState(value); try { localStorage.setItem(PRIMARY_ONLY_KEY, value ? '1' : '0'); } catch { /* ignore */ } };
   // Each tab reports how many of its rows are secondary readings; the switch shows when any has one.
   const [secondaryCounts, setSecondaryCounts] = useState<Partial<Record<SoundKind, number>>>({});
   const report = useMemo(() => (kind: SoundKind, count: number) => setSecondaryCounts(current => (current[kind] === count ? current : { ...current, [kind]: count })), []);
   const anySecondary = tone !== null && Object.values(secondaryCounts).some(count => (count ?? 0) > 0);
-  // "Secondary entries" pill in the tab bar, on by default: on lists secondary readings, off
+  // "Secondary entries" switch at the left of the Frequency row under the tabs, off by default: on lists secondary readings, off
   // keeps only glyphs whose main reading is this sound (stored as the primary-only choice).
   const secondaryPill = anySecondary ? <SecondaryEntriesToggle checked={!primaryOnly} onCheckedChange={checked => setPrimaryOnly(!checked)} title={primaryOnly ? 'Secondary readings are hidden. Click to also list characters, components and radicals that read this sound only as a secondary reading.' : 'Click to hide characters, components and radicals that read this sound only as a secondary reading.'}/> : null;
   // Keep tab + panel in one block, as in record details: the player's flex gap must
   // not add another boundary gap. The shared example scope also styles docked cards.
-  return <SentenceHints backLabel={backLabel}><div className="pinyin-characters detail-examples"><ExampleTabs key={`${base}:${tone}`} trailing={secondaryPill}>
-    {SOUND_TABS.map(tab => <SoundKindSection key={tab.kind} {...tab} base={base} tone={tone} backLabel={backLabel} onLeave={onLeave} primaryOnly={primaryOnly} onSecondaryCount={report}/>)}
+  return <SentenceHints backLabel={backLabel}><div className="pinyin-characters detail-examples"><ExampleTabs key={`${base}:${tone}`}>
+    {SOUND_TABS.map(tab => <SoundKindSection key={tab.kind} {...tab} base={base} tone={tone} backLabel={backLabel} onLeave={onLeave} primaryOnly={primaryOnly} onSecondaryCount={report} secondaryPill={secondaryPill}/>)}
   </ExampleTabs></div></SentenceHints>;
 }
 
 /** One tab of the sound card: the records of one library reading exactly this sound, in that
  *  library's own rank order. Inputs: the library kind and its tab identity, the sound, the
  *  shared primary-only choice, and a callback reporting its secondary-reading row count. */
-function SoundKindSection({ kind, id, label, noun, icon, base, tone, backLabel, onLeave, primaryOnly, onSecondaryCount }: { kind: SoundKind; id: ExampleTab; label: string; noun: string; icon: LucideIcon; base: string; tone: Tone | null; backLabel: string; onLeave: () => void; primaryOnly: boolean; onSecondaryCount: (kind: SoundKind, count: number) => void }) {
+function SoundKindSection({ kind, id, label, noun, icon, base, tone, backLabel, onLeave, primaryOnly, onSecondaryCount, secondaryPill }: { /** Shared Secondary entries pill, shown at the left start of the Frequency row. */ secondaryPill?: ReactNode; kind: SoundKind; id: ExampleTab; label: string; noun: string; icon: LucideIcon; base: string; tone: Tone | null; backLabel: string; onLeave: () => void; primaryOnly: boolean; onSecondaryCount: (kind: SoundKind, count: number) => void }) {
   const active = useExampleTab() === id;
   const search = useSearch({ strict: false });
   const { preferences, catalogVersion, saved, toggleSaved } = useWorkspace();
@@ -153,7 +154,7 @@ function SoundKindSection({ kind, id, label, noun, icon, base, tone, backLabel, 
       : !matches.length ? <p className="library-note">No {noun} in the dictionary reads <span lang="zh-Latn-pinyin">{toneMark(base, tone)}</span>.</p>
       : <>
         {!rows.length && <p className="library-note">No {noun} has <span lang="zh-Latn-pinyin">{shownReading}</span> as its primary reading.</p>}
-        <ExpandableCharacterGrid toolbar={kind === 'Characters' ? frequency.control() : undefined} key={`${kind}:${base}:${tone}:${includeTraditional}:${primaryOnly}:${search.focus ?? ''}`} initialCount={SYLLABLE_CHARACTERS_SHOWN} totalCount={rows.length} defaultExpanded={selectedIndex >= SYLLABLE_CHARACTERS_SHOWN} {...(selectedKey ? { selectedKey } : {})} cards={rows.map(({ key, forms }) => {
+        <ExpandableCharacterGrid toolbarLead={secondaryPill} toolbar={kind === 'Characters' ? frequency.control() : undefined} key={`${kind}:${base}:${tone}:${includeTraditional}:${primaryOnly}:${search.focus ?? ''}`} initialCount={SYLLABLE_CHARACTERS_SHOWN} totalCount={rows.length} defaultExpanded={selectedIndex >= SYLLABLE_CHARACTERS_SHOWN} {...(selectedKey ? { selectedKey } : {})} cards={rows.map(({ key, forms }) => {
           // Script-group order puts the simplified form first: its exact-reading
           // definition, meaning count and speaker serve verified pairs without rewriting either record.
           const first = forms[0];

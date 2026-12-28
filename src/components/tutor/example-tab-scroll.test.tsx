@@ -2,7 +2,7 @@ import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, expect, it, vi } from 'vitest';
 import { BookOpen } from 'lucide-react';
 import { ExampleTabBar } from './example-tabs';
-import { CardViewTabs } from './card-view';
+import { PracticeModeTabs, PracticeRowActions } from './practice-mode-tabs';
 
 afterEach(() => { cleanup(); vi.restoreAllMocks(); });
 it('scrolls overflow without changing the selected result kind', () => {
@@ -32,18 +32,24 @@ it('hides the right arrow at the end and shows only the left arrow', () => {
   expect(screen.queryByRole('button', { name: 'Scroll tabs right' })).not.toBeInTheDocument();
   expect(screen.getByRole('button', { name: 'Scroll tabs left' })).toBeEnabled();
 });
-it('uses the same chevrons for main detail tabs without switching content or submitting a form', () => {
+it('scrolls Trace | Recall with the same chevrons while Print sheet and Find similar stay outside the strip', () => {
   vi.spyOn(HTMLElement.prototype, 'clientWidth', 'get').mockReturnValue(300);
   vi.spyOn(HTMLElement.prototype, 'scrollWidth', 'get').mockReturnValue(700);
   const scroll = vi.fn();
   Object.defineProperty(HTMLElement.prototype, 'scrollBy', { configurable: true, value: scroll });
-  const change = vi.fn(), submit = vi.fn();
-  render(<form onSubmit={submit}><CardViewTabs view="details" onChange={change} decomposition etymology/></form>);
-  const right = screen.getByRole('button', { name: 'Scroll tabs right' });
-  expect(right).toHaveAttribute('type', 'button');
-  fireEvent.click(right);
+  const change = vi.fn();
+  render(<PracticeRowActions.Provider value={<button type="button">Find similar</button>}><PracticeModeTabs mode="trace" onChange={change}/></PracticeRowActions.Provider>);
+  fireEvent.click(screen.getByRole('button', { name: 'Scroll tabs right' }));
   expect(scroll).toHaveBeenCalledWith({ left: 225 });
   expect(change).not.toHaveBeenCalled();
-  expect(submit).not.toHaveBeenCalled();
-  expect(screen.getByRole('tab', { name: 'Usage' })).toHaveAttribute('aria-selected', 'true');
+  const action = screen.getByRole('button', { name: 'Find similar' });
+  expect(action.closest('.example-tab-strip')).toBeNull();
+  expect(action.closest('.stroke-tabs')).not.toBeNull();
+  expect(screen.getByRole('tab', { name: 'Trace' }).closest('.example-tab-strip')).not.toBeNull();
+});
+it('places a filter pill under the tab rule instead of at the end of the tab row', () => {
+  render(<ExampleTabBar sections={[{ id: 'word', label: 'In a word', icon: BookOpen }]} active="word" panelId="test-results" onSelect={vi.fn()} below={<button type="button">Secondary entries</button>}/>);
+  const pill = screen.getByRole('button', { name: 'Secondary entries' }); // any control passed as below
+  expect(pill.closest('.example-tabs-below')).not.toBeNull();
+  expect(pill.closest('.stroke-tabs')).toBeNull();
 });

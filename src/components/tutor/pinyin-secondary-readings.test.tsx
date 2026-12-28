@@ -1,11 +1,11 @@
 // Sound chart "In a character": a character listed under a sound that is not its primary
 // reading (觉 under jiào) keeps that exact reading, audio and meaning, is marked as a
 // secondary reading with the shared readings form, and can be hidden by the remembered
-// "Secondary entries" pill (on by default). Uses the real hydrated catalogue (test setup), so the
+// "Secondary entries" switch (off by default). Uses the real hydrated catalogue (test setup), so the
 // classification comes from catalog-store isPrimaryReading, never from this file. The
 // search assertions confirm a secondary match keeps the character's default record.
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
-import { afterEach, describe, expect, it, vi } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import type { ReactNode } from 'react';
 import { SyllableCharacters } from './pinyin-characters';
 import { TooltipProvider } from '@/components/ui/tooltip';
@@ -25,6 +25,8 @@ vi.mock('./workspace', () => ({
   }),
 }));
 
+// Most cases inspect secondary cards, so they start with the switch turned on.
+beforeEach(() => { localStorage.setItem('tutor.sound.primaryReadingsOnly', '0'); });
 afterEach(() => { cleanup(); localStorage.clear(); });
 
 const cardOf = (container: HTMLElement, glyph: string) =>
@@ -67,6 +69,13 @@ describe('Sound chart secondary readings', () => {
     expect(card?.querySelector('.glyph-usage-meaning .more-readings-badge')).toHaveAttribute('aria-label', 'All meanings of 乐: +1 meaning');
   });
 
+  it('starts with Secondary entries off when nothing is remembered', () => {
+    localStorage.clear();
+    const { container } = renderSound('pao', 1);
+    expect(screen.getByRole('switch', { name: 'Secondary entries' })).not.toBeChecked();
+    expect(cardOf(container, '泡')).toBeUndefined();
+  });
+
   it('does not mark a character under its primary reading', () => {
     const { container } = renderSound('jue', 2);
     const card = cardOf(container, '觉');
@@ -77,14 +86,15 @@ describe('Sound chart secondary readings', () => {
   it('hides secondary readings with the remembered switch and restores them', () => {
     const { container } = renderSound('pao', 1);
     expect(cardOf(container, '泡')).toBeDefined();
-    const toggle = screen.getByRole('button', { name: 'Secondary entries' });
+    const toggle = screen.getByRole('switch', { name: 'Secondary entries' });
+    expect(toggle).toBeChecked();
     fireEvent.click(toggle);
     const showAll = screen.queryByRole('button', { name: /show all/i });
     if (showAll) fireEvent.click(showAll);
     expect(cardOf(container, '泡')).toBeUndefined();
     expect(container.querySelector('.sound-secondary-pill')).toBeNull();
     expect(localStorage.getItem('tutor.sound.primaryReadingsOnly')).toBe('1');
-    fireEvent.click(screen.getByRole('button', { name: 'Secondary entries' }));
+    fireEvent.click(screen.getByRole('switch', { name: 'Secondary entries' }));
     const again = screen.queryByRole('button', { name: /show all/i });
     if (again) fireEvent.click(again);
     expect(cardOf(container, '泡')).toBeDefined();

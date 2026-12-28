@@ -2,6 +2,7 @@ import { useContext, useEffect, useId, useMemo, useRef, useState, type Component
 import { useNavigate, useSearch } from '@tanstack/react-router';
 import { ChevronLeft, ChevronRight, type LucideIcon, type LucideProps } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { Switch } from '@/components/ui/switch';
 import { stableContext } from '@/lib/stable-context';
 import { exampleTabSearch, type ExampleTab } from '@/lib/detail-example-tabs';
 import { DetailLoading, useDetailLoading } from './detail-loading';
@@ -17,10 +18,11 @@ export const useExampleTab = () => useContext(Context)?.active;
 
 const formatTabLabel = (label: string, count?: number) => typeof count === 'number' ? `${label} (${count})` : label;
 
-/** One controlled Secondary entries pill for every In a… tab bar. Callers retain
- * their exact matching and remembered choice; presentation and activation stay shared. */
+/** One controlled Secondary entries switch for the Sound card and Search everything: the
+ * same shared Switch + label row as the Decomposition tools. Callers retain their exact
+ * matching and remembered choice (off until the learner turns it on). */
 export function SecondaryEntriesToggle({ checked, onCheckedChange, title }: { checked: boolean; onCheckedChange: (checked: boolean) => void; title: string }) {
-  return <Button type="button" variant="ghost" size="sm" className={`stroke-pill sound-secondary-toggle${checked ? ' is-on' : ''}`} aria-pressed={checked} onClick={() => onCheckedChange(!checked)} title={title}>Secondary entries</Button>;
+  return <label className="decomposition-structure-switch sound-secondary-toggle" title={title}><Switch checked={checked} onCheckedChange={onCheckedChange} aria-label="Secondary entries"/><span>Secondary entries</span></label>;
 }
 
 /** Shared horizontal viewport for Search and every detail tab row. Arrows only scroll;
@@ -55,7 +57,7 @@ export function ScrollableTabStrip({ children }: { children: ReactNode }) {
  * and the row height cannot drift apart. Tabs stay on one line inside the shared chevron
  * strip; `trailing` controls (Print sheet, Find similar, Secondary entries) sit outside
  * that strip and are therefore never scrolled away or hidden by it. */
-export function ExampleTabBar<Id extends string>({ sections, active, panelId, waiting = false, onSelect, trailing, label = 'Examples', className, mode }: { sections: { id: Id; label: string; icon: ComponentType<LucideProps>; count?: number | undefined; emphasized?: boolean; hint?: string | undefined; /** Single-key shortcut shown as the shared muted keycap. */ shortcut?: string }[]; active: Id | undefined; /** Omit when the row controls no single tabpanel. */ panelId?: string; waiting?: boolean; onSelect: (id: Id) => void; trailing?: ReactNode; label?: string; className?: string; /** Exposed as data-practice-mode for the Recall overlay rule. */ mode?: string }) {
+export function ExampleTabBar<Id extends string>({ sections, active, panelId, waiting = false, onSelect, trailing, below, label = 'Examples', className, mode }: { sections: { id: Id; label: string; icon: ComponentType<LucideProps>; count?: number | undefined; emphasized?: boolean; hint?: string | undefined; /** Single-key shortcut shown as the shared muted keycap. */ shortcut?: string }[]; active: Id | undefined; /** Omit when the row controls no single tabpanel. */ panelId?: string; waiting?: boolean; onSelect: (id: Id) => void; trailing?: ReactNode; /** Filter pills (Secondary entries) shown left-aligned on their own line under the rule. */ below?: ReactNode; label?: string; className?: string; /** Exposed as data-practice-mode for the Recall overlay rule. */ mode?: string }) {
   const tabs = <div className="stroke-tab-list" role="tablist" aria-label={label}>
     {sections.map(({ id, label: name, icon: Icon, count, emphasized, hint, shortcut }) => {
       const disabled = waiting || count === 0;
@@ -70,6 +72,7 @@ export function ExampleTabBar<Id extends string>({ sections, active, panelId, wa
       <ScrollableTabStrip>{tabs}</ScrollableTabStrip>
       {trailing}
     </div>
+    {below && <div className="example-tabs-below">{below}</div>}
   </div>;
 }
 
@@ -77,7 +80,7 @@ export function ExampleTabBar<Id extends string>({ sections, active, panelId, wa
  * register availability after exact source loading; only the selected body mounts.
  * URL selection preserves browser Back and exact record links. Legacy off selections
  * fall back to the first available section instead of hiding all content. */
-export function ExampleTabs({ children, trailing }: { children: ReactNode; /** Optional control at the right end of the tab bar (the sound card's Secondary entries pill). */ trailing?: ReactNode }) {
+export function ExampleTabs({ children, below }: { children: ReactNode; /** Optional filter pill under the tab rule, left-aligned (Secondary entries). */ below?: ReactNode }) {
   const search = useSearch({ strict: false });
   const navigate = useNavigate();
   const loading = useDetailLoading();
@@ -105,7 +108,7 @@ export function ExampleTabs({ children, trailing }: { children: ReactNode; /** O
     void loading.run('', action);
   };
   return <Context.Provider value={value}>
-    {sections.length > 0 && <ExampleTabBar sections={sections} active={active} panelId={panelId} waiting={waiting} onSelect={select} trailing={trailing}/>}
+    {sections.length > 0 && <ExampleTabBar sections={sections} active={active} panelId={panelId} waiting={waiting} onSelect={select} below={below}/>}
     {waiting && <SectionPlaceholder heading={null} label="Examples" shape={sections.some(section => section.id === 'phrase' || section.id === 'idiom') ? 'cards' : 'tiles'} rows={2}/>}
     {children}
   </Context.Provider>;
