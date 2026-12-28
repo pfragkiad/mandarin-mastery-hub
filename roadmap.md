@@ -1,4 +1,9 @@
 # Current request
+## Tone changes recording handover
+- [x] Validate the uploaded package and attach only the two source-matched recordings (之一, 忍不住); keep 周一, 第一 and both 十一 entries held for listening review.
+- [x] Regenerate public vocabulary/search and frequency outputs; only the changed vocabulary input size/checksum changed in frequency metadata, with every corpus measurement unchanged.
+- [x] Pass 81 focused tone/audio tests and vocabulary storage tests; browser-play both new recordings with exact SHA-256-verified CDN responses and confirm 第一 keeps the Mandarin fallback.
+- [x] Record that the handover's `import-preferred-pinyin-audio.py` command is absent in this checkout; no unrelated importer was substituted.
 - [x] Add Sound chart Compact/Expanded grid switch with original badges and direct exact-recording playback; 23 focused tests pass. Browser verified playback and spelling-click details, shared 32px speaker diameter, original colours, reload, both themes, and 320/390/850/1280/1718px layouts.
 - [x] Match decomposition reveal audio to the visible tile reading using the shared primary-reading adapter. Radical 2 regression and all 34 decomposition tests pass; 他 browser check confirms reveal and speaker request the identical gǔn recording, with hide silent.
 - [x] Allow main record tabs to wrap as Usage/Draw and Decomposition/Etymology; keep other tab rows unchanged. Verified 320–1280px narrowing/widening, no clipping and tab switching; 16 existing tab tests pass.

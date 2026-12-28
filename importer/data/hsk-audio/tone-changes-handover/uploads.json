@@ -1,0 +1,57 @@
+{
+  "ed378ee52d4917b1": {
+    "version": 1,
+    "asset_id": "1ed7e0da-17d2-4716-897e-37ad3fd6e8f8",
+    "project_id": "0c46b9ee-9d06-49c0-b59e-9197ea6e6754",
+    "url": "/__l5e/assets-v1/1ed7e0da-17d2-4716-897e-37ad3fd6e8f8/tone-changes-ed378ee52d4917b1.mp3",
+    "r2_key": "a/v1/0c46b9ee-9d06-49c0-b59e-9197ea6e6754/1ed7e0da-17d2-4716-897e-37ad3fd6e8f8/tone-changes-ed378ee52d4917b1.mp3",
+    "original_filename": "tone-changes-ed378ee52d4917b1.mp3",
+    "size": 11074,
+    "content_type": "audio/mpeg",
+    "created_at": "2026-12-28T17:44:09Z"
+  },
+  "85e2dd5654ba4863": {
+    "version": 1,
+    "asset_id": "e75cf32b-1c0c-4221-8a22-5e2bf76f77cf",
+    "project_id": "0c46b9ee-9d06-49c0-b59e-9197ea6e6754",
+    "url": "/__l5e/assets-v1/e75cf32b-1c0c-4221-8a22-5e2bf76f77cf/tone-changes-85e2dd5654ba4863.mp3",
+    "r2_key": "a/v1/0c46b9ee-9d06-49c0-b59e-9197ea6e6754/e75cf32b-1c0c-4221-8a22-5e2bf76f77cf/tone-changes-85e2dd5654ba4863.mp3",
+    "original_filename": "tone-changes-85e2dd5654ba4863.mp3",
+    "size": 11492,
+    "content_type": "audio/mpeg",
+    "created_at": "2026-12-28T17:44:10Z"
+  },
+  "0b70f2a8a87e11f8": {
+    "version": 1,
+    "asset_id": "fde5486d-a026-4185-b628-6741cafa1c92",
+    "project_id": "0c46b9ee-9d06-49c0-b59e-9197ea6e6754",
+    "url": "/__l5e/assets-v1/fde5486d-a026-4185-b628-6741cafa1c92/tone-changes-0b70f2a8a87e11f8.mp3",
+    "r2_key": "a/v1/0c46b9ee-9d06-49c0-b59e-9197ea6e6754/fde5486d-a026-4185-b628-6741cafa1c92/tone-changes-0b70f2a8a87e11f8.mp3",
+    "original_filename": "tone-changes-0b70f2a8a87e11f8.mp3",
+    "size": 12328,
+    "content_type": "audio/mpeg",
+    "created_at": "2026-12-28T17:44:11Z"
+  },
+  "45f8865ea311b970": {
+    "version": 1,
+    "asset_id": "9632b7f2-f8e5-4baa-88ff-8c0f04f1eee0",
+    "project_id": "0c46b9ee-9d06-49c0-b59e-9197ea6e6754",
+    "url": "/__l5e/assets-v1/9632b7f2-f8e5-4baa-88ff-8c0f04f1eee0/tone-changes-45f8865ea311b970.wav",
+    "r2_key": "a/v1/0c46b9ee-9d06-49c0-b59e-9197ea6e6754/9632b7f2-f8e5-4baa-88ff-8c0f04f1eee0/tone-changes-45f8865ea311b970.wav",
+    "original_filename": "tone-changes-45f8865ea311b970.wav",
+    "size": 86572,
+    "content_type": "audio/wav",
+    "created_at": "2026-12-28T17:44:12Z"
+  },
+  "455ff00b0e35270c": {
+    "version": 1,
+    "asset_id": "b963f10c-2fb0-4c8f-825a-316ef1ceec7c",
+    "project_id": "0c46b9ee-9d06-49c0-b59e-9197ea6e6754",
+    "url": "/__l5e/assets-v1/b963f10c-2fb0-4c8f-825a-316ef1ceec7c/tone-changes-455ff00b0e35270c.wav",
+    "r2_key": "a/v1/0c46b9ee-9d06-49c0-b59e-9197ea6e6754/b963f10c-2fb0-4c8f-825a-316ef1ceec7c/tone-changes-455ff00b0e35270c.wav",
+    "original_filename": "tone-changes-455ff00b0e35270c.wav",
+    "size": 86828,
+    "content_type": "audio/wav",
+    "created_at": "2026-12-28T17:44:13Z"
+  }
+}
