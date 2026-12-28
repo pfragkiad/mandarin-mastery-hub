@@ -16,6 +16,7 @@ import { glyphCardInk, isRadicalGlyph } from './card-ink';
 import { matchesStrokeFilter } from './stroke-range';
 import { normalizeHanziWhitespace } from './hanzi-whitespace';
 import { hanziPronunciationSearch, pronunciationTier, orderPronunciationMatches } from './hanzi-pronunciation-search';
+import type { SearchMode } from './site-search';
 
 export type LibraryKind = 'Characters' | 'Radicals' | 'Components' | 'Strokes';
 export type DecompositionNode = { glyph: string; position: string; children?: DecompositionNode[] };
@@ -161,7 +162,7 @@ export function radicalCardRecord(entry: LibraryEntry, kind: LibraryKind, all: r
 // pinyinExact (only with pinyinOnly) requires a whole tone-stripped reading to
 // equal the query — "qi" matches 七 (qī) but not readings merely containing it.
 // Tone numbers are accepted too: "shi1" matches only shī, never shí/shǐ/shì.
-export function filterLibrary(entries: LibraryEntry[], query: string, strokeCount = '', sourceOnly = false, includeTraditional = false, usage?: string, savedIds?: readonly string[], pinyinOnly = false, pinyinExact = false, usageUpTo = false, strokesUpTo = false, rankSource: RankSource = 'written') {
+export function filterLibrary(entries: LibraryEntry[], query: string, strokeCount = '', sourceOnly = false, includeTraditional = false, usage?: string, savedIds?: readonly string[], pinyinOnly = false, pinyinExact = false, usageUpTo = false, strokesUpTo = false, rankSource: RankSource = 'written', searchMode?: SearchMode) {
   // Only Saved browsing expands family-qualified variant bookmarks. The normal
   // radical catalogue remains one card per family instead of duplicating forms.
   const saved = savedIds ? new Set(savedIds) : undefined;
@@ -169,7 +170,8 @@ export function filterLibrary(entries: LibraryEntry[], query: string, strokeCoun
   const variants = kind === 'Radicals' && savedIds ? savedIds.flatMap(id => { const entry = id.includes(':variant:') ? savedGlyphEntry(id) : undefined; return entry && entries.some(heading => heading.id === entry.radicalHeadingId) ? [entry] : []; }) : [];
   const q = normalize(query);
   const hanQuery = /\p{Script=Han}/u.test(query);
-  const pronunciation = hanziPronunciationSearch(query, pinyinOnly);
+  const effectiveMode: SearchMode = searchMode ?? (pinyinOnly ? (pinyinExact ? 'exact' : 'pinyin') : 'any');
+  const pronunciation = hanziPronunciationSearch(query, effectiveMode === 'pinyin' || effectiveMode === 'exact');
   const matchesQuery = (entry: LibraryEntry) => {
     if (!q) return true;
     // Plain (non-Pinyin) mode still honours pinyin input exactly like global
@@ -181,10 +183,11 @@ export function filterLibrary(entries: LibraryEntry[], query: string, strokeCoun
     // hold the stroke's own Chinese name (横折), which stays searchable.
     // Context-dependent related characters (干 ↔ 乾 / 幹, from the v1.4.0 variants file) are
     // written forms of one recorded association set, so they still find each other.
-    if (hanQuery && !pinyinOnly) return [entry.hanzi, ...relatedGroup(entry.hanzi), ...(kind === 'Characters' || kind === 'Components' ? sourceVariantGlyphs(entry.hanzi) : []), ...(kind === 'Strokes' ? [entry.note ?? ''] : []), ...radicalSearchGlyphs(entry.hanzi), ...(entry.kangxiIndex ? radicalFamily(entry.kangxiIndex)?.forms.flatMap(form => [form.character, ...form.aliases]) ?? [] : [])].join(' ').includes(normalizeHanziWhitespace(query).trim());
+    if (effectiveMode === 'hanzi' || (hanQuery && effectiveMode === 'any')) return [entry.hanzi, ...relatedGroup(entry.hanzi), ...(kind === 'Characters' || kind === 'Components' ? sourceVariantGlyphs(entry.hanzi) : []), ...(kind === 'Strokes' ? [entry.note ?? ''] : []), ...radicalSearchGlyphs(entry.hanzi), ...(entry.kangxiIndex ? radicalFamily(entry.kangxiIndex)?.forms.flatMap(form => [form.character, ...form.aliases]) ?? [] : [])].join(' ').includes(normalizeHanziWhitespace(query).trim());
     const text = rowSearchText(entry, entry.hanzi, entry.pinyin, entry.meaning, entry.note);
     if (pronunciation) return Number.isFinite(pronunciationTier(pronunciation, { hanzi: entry.hanzi, pinyin: text.readings.join('/') }));
-    if (pinyinOnly) return text.readings.some(reading => pinyinReadingMatches(reading, query, pinyinExact));
+    if (effectiveMode === 'pinyin' || effectiveMode === 'exact') return text.readings.some(reading => pinyinReadingMatches(reading, query, effectiveMode === 'exact'));
+    if (effectiveMode === 'english') return text.meaning.includes(q);
     return text.text.includes(q) || text.readings.some(reading => pinyinReadingMatches(reading, query, false)) || Boolean(entry.kangxiIndex && normalize(radicalFamily(entry.kangxiIndex)?.forms.flatMap(form => [form.character, ...form.aliases]).join(' ') ?? '').includes(q));
   };
   // "Include lower ranks" widens a rank group into rank 1..group.max (usage-frequency

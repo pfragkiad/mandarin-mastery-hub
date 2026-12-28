@@ -1,6 +1,7 @@
 import { filterWords, type Word } from './mandarin';
 import { ALL_SUBTOPICS, inSubtopic } from './vocabulary-subtopics';
 import { parseRankRange, rankRangeMatches } from './rank-range';
+import type { SearchMode } from './site-search';
 
 export type IdiomRankClass = {
   id: string;
@@ -126,9 +127,10 @@ export function filterIdioms(
   bandUpTo = false,
   collection = 'All collections',
   subtopic = ALL_SUBTOPICS,
+  searchMode?: SearchMode,
 ): Word[] {
   const byBand = band && band !== ALL_IDIOM_BANDS ? idioms.filter(w => matchesIdiomBand(w, band, rankClasses, bandUpTo)) : idioms;
-  const byWords = filterWords(byBand, query, collection, 'All levels', status, saved, pinyinOnly, 'All types', exactPinyin);
+  const byWords = filterWords(byBand, query, collection, 'All levels', status, saved, pinyinOnly, 'All types', exactPinyin, searchMode);
   return subtopic && subtopic !== ALL_SUBTOPICS ? byWords.filter(w => inSubtopic(w, subtopic)) : byWords;
 }
 

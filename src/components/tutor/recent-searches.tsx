@@ -3,6 +3,10 @@ import { History, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Popover, PopoverAnchor, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { clearRecentSearches, readRecentSearchEntries, rememberSearchEntry, removeRecentSearch, type RecentSearchEntry, type RecentSearchMode } from '@/lib/recent-searches';
+import { containsHanzi } from '@/lib/site-search';
+
+const recentModeLabel = (entry: RecentSearchEntry) =>
+  containsHanzi(entry.term) ? 'Hanzi' : entry.mode === 'exact' ? 'Exact' : entry.mode === 'pinyin' ? 'Pinyin' : 'English';
 
 /** Isolated history state: typing never writes a cookie or changes the result owner. */
 export function useRecentSearches(scope: string | undefined) {
@@ -19,7 +23,7 @@ export function RecentSearches({ terms, entries, onSelect, onClear, onRemove, ch
   const trigger = <PopoverTrigger asChild><Button type="button" variant="ghost" size="icon" className="recent-search-trigger" disabled={!rows.length} title="Recent searches" aria-label="Recent searches"><History/></Button></PopoverTrigger>;
   return <Popover open={open} onOpenChange={setOpen}>{children ? <PopoverAnchor asChild>{children(trigger)}</PopoverAnchor> : trigger}<PopoverContent align="start" className={`recent-search-popover${children ? ' is-search-anchored' : ''}`} aria-label="Recent searches" onOpenAutoFocus={event => event.preventDefault()}>
     <p className="px-2 py-1 text-sm text-muted-foreground">Recent searches</p>
-    <div className="flex flex-col">{rows.map(entry => <div className="recent-search-row" key={JSON.stringify(entry)}><Button type="button" variant="ghost" className="recent-search-choice" aria-label={entries ? `${entry.term} · ${entry.mode === 'all' ? 'All text' : entry.mode === 'exact' ? 'Exact' : 'Pinyin'}` : entry.term} onClick={() => { onSelect(entry.term, entry.mode); setOpen(false); }}><span>{entry.term}</span>{entries && <span className="recent-search-mode">{entry.mode === 'all' ? 'All text' : entry.mode === 'exact' ? 'Exact' : 'Pinyin'}</span>}</Button>{onRemove && <Button type="button" variant="ghost" size="icon" className="recent-search-remove" aria-label={`Remove ${entry.term} · ${entry.mode} from recent searches`} onClick={() => onRemove(entry)}><X/></Button>}</div>)}</div>
+    <div className="flex flex-col">{rows.map(entry => { const modeLabel = recentModeLabel(entry); return <div className="recent-search-row" key={JSON.stringify(entry)}><Button type="button" variant="ghost" className="recent-search-choice" aria-label={entries ? `${entry.term} · ${modeLabel}` : entry.term} onClick={() => { onSelect(entry.term, entry.mode); setOpen(false); }}><span>{entry.term}</span>{entries && <span className="recent-search-mode">{modeLabel}</span>}</Button>{onRemove && <Button type="button" variant="ghost" size="icon" className="recent-search-remove" aria-label={`Remove ${entry.term} · ${entry.mode} from recent searches`} onClick={() => onRemove(entry)}><X/></Button>}</div>; })}</div>
     <div className="mt-2 border-t pt-2"><Button type="button" variant="ghost" className="w-full justify-start text-muted-foreground" onClick={() => { onClear(); setOpen(false); }}>Clear recent searches</Button></div>
   </PopoverContent></Popover>;
 }

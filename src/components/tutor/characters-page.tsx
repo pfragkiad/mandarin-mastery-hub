@@ -27,6 +27,7 @@ import { useSideFit } from './use-side-fit';
 import { useSenseTrim } from './use-sense-trim';
 import { exactReadingLead, glyphLead, glyphMeaning, uniqueFormSenses } from '@/lib/vocabulary-meaning';
 import { expandSecondaryReadings, secondaryMeaningMatch, SECONDARY_MEANINGS_KEY, SECONDARY_RESULTS_KEY, secondaryMeaningsHidden } from '@/lib/secondary-reading-results';
+import { startSearchMode, type SearchMode } from '@/lib/site-search';
 import { useCardTopRowFit } from './use-card-top-row-fit';
 import { useCardFooterFit } from './use-card-footer-fit';
 import { RadicalPill } from './radical-pill';
@@ -825,6 +826,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   const query = search.q ?? '';
   const strokeCount = search.strokes ?? '';
   const pinyinOnly = Boolean(search.py);
+  const searchMode: SearchMode = startSearchMode(query, pinyinOnly ? 'pinyin' : 'english', search.py === 'exact');
   // Remembered Secondary readings & Secondary meanings choices; read after mount so SSR agrees.
   const [hideSecondary, setHideSecondaryState] = useState(false);
   const [hideSecondaryMeanings, setHideSecondaryMeaningsState] = useState(false);
@@ -929,7 +931,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   // (rank, search, saved, hide-radicals, script preference) so min/max always reflect real records.
   const strokeBounds = useMemo(() => {
     if (kind === 'Strokes') return { min: undefined as number | undefined, max: undefined as number | undefined };
-    const withoutStrokes = filterLibrary(savedOnly ? entries : browsable, query, '', false, preferences.includeTraditional, usage, savedOnly ? saved : undefined, pinyinOnly, search.py === 'exact', usageUpTo, false, filterRankSource);
+    const withoutStrokes = filterLibrary(savedOnly ? entries : browsable, query, '', false, preferences.includeTraditional, usage, savedOnly ? saved : undefined, pinyinOnly, search.py === 'exact', usageUpTo, false, filterRankSource, searchMode);
     const kept = hideRadicals ? withoutStrokes.filter(entry => !radicalCardRecord(entry, kind, entries, preferences.includeTraditional)) : withoutStrokes;
     let min = Infinity;
     let max = -Infinity;
@@ -939,14 +941,14 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
       if (entry.strokes > max) max = entry.strokes;
     }
     return min <= max ? { min, max } : { min: undefined, max: undefined };
-  }, [kind, savedOnly, entries, browsable, query, preferences.includeTraditional, usage, saved, pinyinOnly, search.py, usageUpTo, hideRadicals, filterRankSource]);
+  }, [kind, savedOnly, entries, browsable, query, preferences.includeTraditional, usage, saved, pinyinOnly, search.py, searchMode, usageUpTo, hideRadicals, filterRankSource]);
   const targetId = selectedId || search.show || '';
   const requestedHeading = entries.find(entry => entry.id === targetId);
   const requestedForm = requestedHeading?.kangxiIndex ? radicalForm(requestedHeading.kangxiIndex, search.variant) : undefined;
   const requestedId = requestedHeading && requestedForm ? radicalVariantEntry(requestedHeading, requestedForm).id : targetId;
   // Form selection changes the sheet, not the applied browsing pool. Keep the expensive
   // catalogue scan cached until a real filter/source/catalogue change.
-  const filteredRecords = useMemo(() => filterLibrary(savedOnly ? entries : browsable, query, strokeCount, false, preferences.includeTraditional, usage, savedOnly ? saved : undefined, pinyinOnly, search.py === 'exact', usageUpTo, strokesUpTo, filterRankSource), [savedOnly, entries, browsable, query, strokeCount, preferences.includeTraditional, usage, saved, pinyinOnly, search.py, usageUpTo, strokesUpTo, filterRankSource, catalogVersion]);
+  const filteredRecords = useMemo(() => filterLibrary(savedOnly ? entries : browsable, query, strokeCount, false, preferences.includeTraditional, usage, savedOnly ? saved : undefined, pinyinOnly, search.py === 'exact', usageUpTo, strokesUpTo, filterRankSource, searchMode), [savedOnly, entries, browsable, query, strokeCount, preferences.includeTraditional, usage, saved, pinyinOnly, search.py, searchMode, usageUpTo, strokesUpTo, filterRankSource, catalogVersion]);
   // The filter picked the cards by its own source; their order is always the shown source's.
   const browsedRecords = useMemo(() => filterRankSource === rankSource ? filteredRecords : sortByUsage(filteredRecords, kind, preferences.includeTraditional, rankSource), [filterRankSource, rankSource, filteredRecords, kind, preferences.includeTraditional, catalogVersion]);
   // Grouped traditional records share their simplified card (a search hitting only 爺 shows 爷's card).
@@ -971,9 +973,9 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   const ordered = useMemo(() => orderLibrary(unordered, sort, seed), [unordered, sort, seed]);
   const secondaryKeepId = savedOnly ? requestedId : cardSelectedId;
   const secondaryResults = useMemo(() => kind === 'Characters'
-    ? expandSecondaryReadings(ordered, query, search.py === 'exact' ? 'exact' : pinyinOnly ? 'pinyin' : 'any', hideSecondary, secondaryKeepId, hideSecondaryMeanings)
-    : { entries: ordered, count: 0, meaningCount: 0 }, [kind, ordered, query, search.py, pinyinOnly, hideSecondary, hideSecondaryMeanings, secondaryKeepId, catalogVersion]);
-  const pronunciationSearch = useMemo(() => hanziPronunciationSearch(query, pinyinOnly), [query, pinyinOnly, catalogVersion]);
+    ? expandSecondaryReadings(ordered, query, searchMode, hideSecondary, secondaryKeepId, hideSecondaryMeanings)
+    : { entries: ordered, count: 0, meaningCount: 0 }, [kind, ordered, query, searchMode, hideSecondary, hideSecondaryMeanings, secondaryKeepId, catalogVersion]);
+  const pronunciationSearch = useMemo(() => hanziPronunciationSearch(query, searchMode === 'pinyin' || searchMode === 'exact'), [query, searchMode, catalogVersion]);
   const filtered = useMemo(() => orderPronunciationMatches(secondaryResults.entries, pronunciationSearch), [secondaryResults.entries, pronunciationSearch]);
   // Preserve explicitly selected records even when browsing filters exclude them;
   // density-aware paging then reveals their exact card, including saved variants.
@@ -1108,7 +1110,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   // Derive from the applied query on reload; never change the catalogue's recorded fields.
   const selected = originalSelected && kind === 'Characters' ? selectedMatch ?? (() => {
     const matchedReading = search.matchReading && splitReadings(originalSelected.pinyin).includes(search.matchReading) ? search.matchReading : undefined;
-    const matchedMeaning = secondaryMeaningMatch(originalSelected.hanzi, matchedReading ?? primaryReading(originalSelected.hanzi) ?? '', query, search.py === 'exact' ? 'exact' : pinyinOnly ? 'pinyin' : 'any');
+    const matchedMeaning = secondaryMeaningMatch(originalSelected.hanzi, matchedReading ?? primaryReading(originalSelected.hanzi) ?? '', query, searchMode);
     return matchedReading || matchedMeaning ? { ...originalSelected, ...(matchedReading ? { matchedReading } : {}), ...(matchedMeaning ? { matchedMeaning } : {}) } : originalSelected;
   })() : originalSelected;
   const selectedForm = selected?.kangxiIndex ? radicalForm(selected.kangxiIndex, search.variant) : undefined;
@@ -1223,7 +1225,7 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
           {k !== 'Strokes' && <label className="library-remember-row"><span>Show <span className="traditional-character">Traditional</span></span><Switch className="traditional-switch" checked={draft.includeTraditional} onCheckedChange={includeTraditional => patch({ includeTraditional })} aria-label="Show Traditional"/></label>}
           {/* Like the other filter switches, only Apply commits this remembered choice. */}
           {secondaryResults.count > 0 && <label className="library-remember-row"><span className="flex items-center gap-2">Secondary readings<ToggleHint label="Secondary readings" hint="Shows characters that match this search through a secondary reading — a pronunciation other than their primary one."/></span><Switch checked={!draft.hideSecondary} onCheckedChange={checked => patch({ hideSecondary: !checked })} aria-label="Secondary readings"/></label>}
-          {secondaryResults.meaningCount > 0 && <label className="library-remember-row"><span className="flex items-center gap-2">Secondary meanings<ToggleHint label="Secondary meanings" hint="Shows characters that match this search through a secondary meaning of their primary reading."/></span><Switch checked={!draft.hideSecondaryMeanings} onCheckedChange={checked => patch({ hideSecondaryMeanings: !checked })} aria-label="Secondary meanings"/></label>}
+          {secondaryResults.meaningCount > 0 && <label className="library-remember-row"><span className="flex items-center gap-2">Secondary meanings<ToggleHint label="Secondary meanings" hint="Shows characters that match this search through a secondary meaning — a sense other than the first meaning of the matched reading."/></span><Switch checked={!draft.hideSecondaryMeanings} onCheckedChange={checked => patch({ hideSecondaryMeanings: !checked })} aria-label="Secondary meanings"/></label>}
         </>; }}>{({ draft, patch }) => <>
           <PinyinSearchInput value={draft.q} onChange={q => patch({ q })} py={draft.py} onPyChange={py => patch({ py })} ariaLabel="Search character library" placeholder="Search Chinese, pinyin or English…"/>
         </>}</DraftFilterForm>

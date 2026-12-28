@@ -314,6 +314,29 @@ it('panel Reset discards drafts first, then clears applied filters while preserv
   expect(screen.getByLabelText('Query')).toHaveValue('shi4');
 });
 
+describe('Pinyin | EN switch with Hanzi override', () => {
+  it('defaults to EN, switches to Pinyin + Exact, and disables both when Hanzi is typed', () => {
+    const onPyChange = vi.fn();
+    const view = render(<PinyinSearchInput ariaLabel="Query" placeholder="Search" value="chi" onChange={vi.fn()} py={undefined} onPyChange={onPyChange}/>);
+    expect(screen.getByRole('button', { name: 'EN' })).toHaveAttribute('aria-pressed', 'true');
+    expect(screen.getByRole('button', { name: 'Pinyin' })).toHaveAttribute('aria-pressed', 'false');
+    expect(screen.queryByRole('button', { name: 'Exact' })).not.toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole('button', { name: 'Pinyin' }));
+    expect(onPyChange).toHaveBeenLastCalledWith('pinyin');
+
+    view.rerender(<PinyinSearchInput ariaLabel="Query" placeholder="Search" value="chi" onChange={vi.fn()} py="pinyin" onPyChange={onPyChange}/>);
+    expect(screen.getByRole('button', { name: 'Pinyin' })).toHaveAttribute('aria-pressed', 'true');
+    expect(screen.getByRole('button', { name: 'EN' })).toHaveAttribute('aria-pressed', 'false');
+    expect(screen.getByRole('button', { name: 'Exact' })).toBeInTheDocument();
+
+    view.rerender(<PinyinSearchInput ariaLabel="Query" placeholder="Search" value="水" onChange={vi.fn()} py="pinyin" onPyChange={onPyChange}/>);
+    expect(screen.getByRole('button', { name: 'Pinyin' })).toBeDisabled();
+    expect(screen.getByRole('button', { name: 'EN' })).toBeDisabled();
+    expect(screen.queryByRole('button', { name: 'Exact' })).not.toBeInTheDocument();
+  });
+});
+
 it.each([[false, false, false], [false, true, true], [true, false, true]] as const)('Filters active=%s edited=%s gives the requested action states', (active, edited, resetEnabled) => {
   vi.stubGlobal('matchMedia', () => ({ matches: false, addEventListener: vi.fn(), removeEventListener: vi.fn() }));
   render(<DraftFilterForm grouped applied={{ strokes: active ? '1-25' : '' }} active={active} count={10} onApply={vi.fn()} onClear={() => ({ strokes: '' })} filterFields={({ draft, patch }) => <input aria-label="Strokes" value={draft.strokes} onChange={e => patch({ strokes: e.target.value })}/>}>

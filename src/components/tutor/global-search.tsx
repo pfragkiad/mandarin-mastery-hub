@@ -5,7 +5,7 @@ import { useNavigate, useRouter } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
 import { ApplyButton } from './apply-button';
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/components/ui/dialog';
-import { searchAll, type GlobalPinyinMode, type SearchHit } from '@/lib/site-search';
+import { containsHanzi, searchAll, startSearchMode, type SearchHit, type SearchMode } from '@/lib/site-search';
 import { vocabularyKind, type Word } from '@/lib/mandarin';
 import { loadIdioms } from '@/lib/idioms';
 import { sectionIcons } from '@/lib/section-icons';
@@ -146,15 +146,18 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
   }, [open]);
   const [query, setQuery] = useState('');
   const history = useRecentSearches('global');
-  // Pinyin/Exact toggles inside the global search box, mirroring the library filters.
-  const [py, setPy] = useState<GlobalPinyinMode>('any');
-  const [applied, setApplied] = useState<{ query: string; py: GlobalPinyinMode }>({ query: '', py: 'any' });
+  // Pinyin | English switch (with Exact under Pinyin) inside the global search box;
+  // typing Hanzi overrides both and searches written forms with primary readings only.
+  const [py, setPy] = useState<'pinyin' | 'exact' | undefined>(undefined);
+  const effectiveMode = (text: string, mode: 'pinyin' | 'exact' | undefined): SearchMode => startSearchMode(text, mode ? 'pinyin' : 'english', mode === 'exact');
+  const [applied, setApplied] = useState<{ query: string; py: SearchMode }>({ query: '', py: 'english' });
   // A mode toggle alone filters nothing while the box is empty, so it never offers Apply.
-  const changed = query.trim() !== '' && (query !== applied.query || py !== applied.py);
-  const apply = () => { if (changed) { history.remember(query, py === 'any' ? 'all' : py); scrollTop.current = 0; setResultChunk(80); setPage(1); setTab(null); setApplied({ query, py }); } };
+  const nextMode = effectiveMode(query, py);
+  const changed = query.trim() !== '' && (query !== applied.query || nextMode !== applied.py);
+  const apply = () => { if (changed) { history.remember(query, !containsHanzi(query) && py ? py : 'all'); scrollTop.current = 0; setResultChunk(80); setPage(1); setTab(null); setApplied({ query, py: nextMode }); } };
   const editQuery = (value: string) => {
     setQuery(value);
-    if (value.trim() === '') setApplied({ query: '', py });
+    if (value.trim() === '') setApplied({ query: '', py: effectiveMode('', py) });
   };
   // Keep one ordered result set through lazy catalogue hydration and handle-driven
   // resizing. Pagination changes only the visible slice, never matching or ordering.
@@ -189,11 +192,6 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
     if (hideSecondaryMeanings) {
       byTab.character = byTab.character.flatMap<SearchHit>(hit => {
         if (hit.kind === 'Word' || !hit.matchedMeaning) return [hit];
-        const reading = hit.matchedReading ?? primaryReading(hit.hanzi) ?? '';
-        if (applied.py === 'any' && reading && pinyinReadingMatches(reading, applied.query, false)) {
-          const { matchedMeaning: _drop, ...rest } = hit;
-          return [rest];
-        }
         return [];
       });
     }
@@ -201,9 +199,9 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
   }, [allHits, applied, hideSecondary, hideSecondaryMeanings]);
   const secondaryToggle = groups.secondaryCount > 0 || groups.secondaryMeaningCount > 0 ? <>
     {groups.secondaryCount > 0 && <SecondaryEntriesToggle label="Secondary readings" checked={!hideSecondary} onCheckedChange={checked => setHideSecondary(!checked)} hint="Shows characters that match this search through a secondary reading — a pronunciation other than their primary one."/>}
-    {groups.secondaryMeaningCount > 0 && <SecondaryEntriesToggle label="Secondary meanings" checked={!hideSecondaryMeanings} onCheckedChange={checked => setHideSecondaryMeanings(!checked)} hint="Shows characters that match this search through a secondary meaning of their primary reading."/>}
+    {groups.secondaryMeaningCount > 0 && <SecondaryEntriesToggle label="Secondary meanings" checked={!hideSecondaryMeanings} onCheckedChange={checked => setHideSecondaryMeanings(!checked)} hint="Shows characters that match this search through a secondary meaning — a sense other than the first meaning of the matched reading."/>}
   </> : null;
-  const pronunciationSearch = useMemo(() => hanziPronunciationSearch(applied.query, applied.py !== 'any', searchItems), [applied, searchItems, catalogVersion]);
+  const pronunciationSearch = useMemo(() => hanziPronunciationSearch(applied.query, applied.py === 'pinyin' || applied.py === 'exact', searchItems), [applied, searchItems, catalogVersion]);
   const active = tab && groups[tab].length ? tab : pronunciationSearch && groups.character.some(hit => hit.kind !== 'Word' && hit.hanzi === pronunciationSearch.written) ? 'character' : SEARCH_TABS.find(item => groups[item.id].length)?.id;
   const tabHits = active ? groups[active] : [];
   const pages = Math.max(1, Math.ceil(tabHits.length / density.size));
@@ -233,7 +231,7 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
       navigate({ to: '/characters', search: { tab, id: `${tab}:${hit.hanzi}`, ...(hit.kind === 'Character' && (hit.matchedReading || hit.matchedMeaning) ? { q: applied.query, matchReading: hit.matchedReading } : {}) } });
     }
   };
-  return <Dialog open={open} onOpenChange={onOpenChange}><DialogContent ref={searchRef} style={resize.style} className="global-search" overlayClassName="detail-sheet-overlay"><DialogTitle className="font-display text-xl">Search everything</DialogTitle><DialogDescription>Words, characters, radicals, components, and phrases.</DialogDescription><form className="global-search-bar" onSubmit={e => { e.preventDefault(); apply(); }}><SearchBoxActionsContext.Provider value={{ history, onSelect: (term, mode) => { editQuery(term); setPy(mode === 'pinyin' || mode === 'exact' ? mode : 'any'); }, clear: () => editQuery(''), apply: changed ? <ApplyButton type="submit"/> : null }}><PinyinSearchInput autoFocus value={query} onChange={editQuery} py={py === 'any' ? undefined : py} onPyChange={next => setPy(next ?? 'any')} ariaLabel="Search everything" placeholder="Search Chinese, pinyin, or meaning…" onKeyDown={e => {
+  return <Dialog open={open} onOpenChange={onOpenChange}><DialogContent ref={searchRef} style={resize.style} className="global-search" overlayClassName="detail-sheet-overlay"><DialogTitle className="font-display text-xl">Search everything</DialogTitle><DialogDescription>Words, characters, radicals, components, and phrases.</DialogDescription><form className="global-search-bar" onSubmit={e => { e.preventDefault(); apply(); }}><SearchBoxActionsContext.Provider value={{ history, onSelect: (term, mode) => { editQuery(term); setPy(mode === 'pinyin' || mode === 'exact' ? mode : undefined); }, clear: () => editQuery(''), apply: changed ? <ApplyButton type="submit"/> : null }}><PinyinSearchInput autoFocus value={query} onChange={editQuery} py={py} onPyChange={setPy} ariaLabel="Search everything" placeholder="Search Chinese, pinyin, or meaning…" onKeyDown={e => {
       // Enter is handled here, not by form submission: browsers skip implicit
       // submission while the Apply button is disabled, which would stop Enter
       // from opening the first result of an already-applied search.

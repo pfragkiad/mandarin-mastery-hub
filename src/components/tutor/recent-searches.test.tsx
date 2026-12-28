@@ -20,7 +20,7 @@ it('choosing a remembered query only drafts it until Apply', () => {
   const apply = vi.fn();
   render(<DraftFilterForm historyScope="word" searchKey="q" applied={{ q: '', level: '2' }} active={false} count={0} onApply={apply} onClear={() => ({ q: '', level: '2' })}>{({ draft, patch }) => <input aria-label="Query" value={draft.q} onChange={e => patch({ q: e.target.value })}/>}</DraftFilterForm>);
   fireEvent.click(screen.getByRole('button', { name: 'Recent searches' }));
-  fireEvent.click(screen.getByRole('button', { name: '学生 · All text' }));
+  fireEvent.click(screen.getByRole('button', { name: '学生 · Hanzi' }));
   expect(screen.getByRole('textbox')).toHaveValue('学生');
   expect(apply).not.toHaveBeenCalled();
 });
@@ -61,7 +61,7 @@ it('embeds Sound chart history and immediately applies a selected entry with cur
   const trigger = screen.getByRole('button', { name: 'Recent searches' });
   expect(trigger.closest('.search-field')).not.toBeNull();
   fireEvent.click(trigger);
-  fireEvent.click(screen.getByRole('button', { name: 'ren · All text' }));
+  fireEvent.click(screen.getByRole('button', { name: 'ren · English' }));
   expect(apply).toHaveBeenLastCalledWith({ q: 'ren', initial: 'r' });
   expect(screen.getByRole('searchbox', { name: 'Search syllables' })).toHaveValue('ren');
   expect(screen.queryByRole('button', { name: 'Apply' })).not.toBeInTheDocument();

@@ -3,6 +3,7 @@ import { normalizeHanziWhitespace } from './hanzi-whitespace';
 import { pinyinReadingMatches } from "./pinyin-tones";
 import { hanziPronunciationSearch, pronunciationTier, orderPronunciationMatches } from './hanzi-pronunciation-search';
 import { speakTts, pronunciationRate, type PronunciationSpeed, type AudioAttachment } from "./audio";
+import type { SearchMode } from './site-search';
 import { ALL_VOCABULARY_LEVELS, entryToWord, categoryName, loadVocabularyData, sentencePhraseEntries, phraseStyle, PHRASE_STYLES, vocabularyData, vocabularyPartsForLevels, type Entry } from "./data-contract";
 export { ALL_VOCABULARY_LEVELS };
 export type Word = {
@@ -233,6 +234,7 @@ export function filterWords(
   pinyinOnly = false,
   pos = "All types",
   pinyinExact = false,
+  searchMode?: SearchMode,
 ) {
   const normalize = (s: string) =>
     s
@@ -240,13 +242,18 @@ export function filterWords(
       .replace(/[\u0300-\u036f]/g, "")
       .toLowerCase();
   query = normalizeHanziWhitespace(query);
-  const q = normalize(query.trim());
-  const pronunciation = hanziPronunciationSearch(query, pinyinOnly, items);
+  const written = query.trim();
+  const q = normalize(written);
+  const effectiveMode: SearchMode = searchMode ?? (pinyinOnly ? (pinyinExact ? 'exact' : 'pinyin') : 'any');
+  const pronunciation = hanziPronunciationSearch(query, effectiveMode === 'pinyin' || effectiveMode === 'exact', items);
   // Plain mode keeps the free-text match and adds the same pinyin fallback as
   // global search, so tone-number input ("shi4") still finds 是 (shì).
   const matches = (w: Word) =>
-    pronunciation ? Number.isFinite(pronunciationTier(pronunciation, w)) : pinyinOnly
-      ? pinyinReadingMatches(w.pinyin, query, pinyinExact)
+    !q ? true
+      : pronunciation ? Number.isFinite(pronunciationTier(pronunciation, w))
+      : effectiveMode === 'hanzi' ? (w.hanzi.includes(written) || Boolean(w.idiomMeta?.traditional?.includes(written)))
+      : effectiveMode === 'english' ? normalize(w.meaning).includes(q)
+      : effectiveMode === 'pinyin' || effectiveMode === 'exact' ? pinyinReadingMatches(w.pinyin, query, effectiveMode === 'exact')
       : normalize(`${w.hanzi} ${w.idiomMeta?.traditional ?? ""} ${w.pinyin} ${w.meaning} ${w.type}`).includes(q) ||
         pinyinReadingMatches(w.pinyin, query, false);
   return orderPronunciationMatches(items.filter(

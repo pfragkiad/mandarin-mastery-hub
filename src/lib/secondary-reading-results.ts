@@ -19,12 +19,13 @@ import { hanziPronunciationSearch, pronunciationTier } from './hanzi-pronunciati
  * a combined dictionary line is never assigned to one reading by guesswork; a record without a
  * designated primary reading yields no secondary matches.
  */
-export type SecondaryMode = 'any' | 'pinyin' | 'exact' | 'english';
+export type SecondaryMode = 'any' | 'pinyin' | 'exact' | 'english' | 'hanzi';
 const normalize = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
 const HAN = /\p{Script=Han}/u;
 
 export function secondaryReadingMatches(glyph: string, pinyin: string, query: string, mode: SecondaryMode = 'any'): { primary: boolean; secondary: string[] } {
   const none = { primary: true, secondary: [] as string[] };
+  if (mode === 'hanzi') return none;
   const q = normalize(query);
   const pronunciation = hanziPronunciationSearch(query, mode === 'pinyin' || mode === 'exact');
   if (!q || (HAN.test(query) && !pronunciation) || pronunciation && glyph.includes(pronunciation.written)) return none;

@@ -33,6 +33,7 @@ import { includeSelectedRecord } from '@/lib/record-selection';
 import { DetailLoading, useDetailLoading } from './detail-loading';
 import { GridCardPlaceholder } from './section-placeholder';
 import { DraftFilterForm, PinyinSearchInput } from './filter-form';
+import { startSearchMode, type SearchMode } from '@/lib/site-search';
 import { LibraryTools } from './library-tools';
 import { CollectionFilter, collectionFilterLabel, parseCollectionIds, type CollectionChoice } from './saved-filter';
 import { DEFAULT_COLLECTION_ID } from '@/lib/collections';
@@ -154,18 +155,19 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
   // leaves only the styles and types recorded at that level.
   const idiomRankClasses = idiomsState?.dataset.rankClasses ?? EMPTY_IDIOM_CLASSES;
   const idiomMaxRank = useMemo(() => kind === 'idiom' ? Math.max(0, ...kindItems.map(word => word.idiomMeta?.rank ?? 0)) : 0, [kind, kindItems]);
-  const facetBase = useMemo(() => kind === 'idiom' ? [] : filterWords(kindItems, query, 'All collections', 'All levels', status, saved, Boolean(py), 'All types', py === 'exact'), [kind, kindItems, query, status, saved, py]);
+  const searchMode: SearchMode = startSearchMode(query, py ? 'pinyin' : 'english', py === 'exact');
+  const facetBase = useMemo(() => kind === 'idiom' ? [] : filterWords(kindItems, query, 'All collections', 'All levels', status, saved, Boolean(py), 'All types', py === 'exact', searchMode), [kind, kindItems, query, status, saved, py, searchMode]);
   const appliedWordRank = kind === 'word' ? parseWordUsageFilter(band === ALL_IDIOM_BANDS ? '' : band) : undefined;
   // Memoised so display-only changes (hide/blur modes, per-card reveals) reuse the filtered
   // and sorted list without rescanning or re-sorting the vocabulary.
   const unordered = useMemo(() => kind === 'idiom'
-    ? includeSelectedRecord(kindItems, filterIdioms(kindItems, idiomRankClasses, query, band, status, saved, Boolean(py), py === 'exact', bandUpTo === '1', collection, subtopic), initialWordId)
-    : includeSelectedRecord(categoryItems, filterWordsByRank(filterWords(categoryItems, query, collection, level, status, saved, Boolean(py), pos, py === 'exact').filter(w => inSubtopic(w, subtopic)), filterWordSource, appliedWordRank, bandUpTo === '1'), initialWordId),
-    [kind, kindItems, idiomRankClasses, query, band, status, saved, py, bandUpTo, collection, subtopic, initialWordId, categoryItems, level, pos, filterWordSource, appliedWordRank, wordFrequencyVersion]);
+    ? includeSelectedRecord(kindItems, filterIdioms(kindItems, idiomRankClasses, query, band, status, saved, Boolean(py), py === 'exact', bandUpTo === '1', collection, subtopic, searchMode), initialWordId)
+    : includeSelectedRecord(categoryItems, filterWordsByRank(filterWords(categoryItems, query, collection, level, status, saved, Boolean(py), pos, py === 'exact', searchMode).filter(w => inSubtopic(w, subtopic)), filterWordSource, appliedWordRank, bandUpTo === '1'), initialWordId),
+    [kind, kindItems, idiomRankClasses, query, band, status, saved, py, searchMode, bandUpTo, collection, subtopic, initialWordId, categoryItems, level, pos, filterWordSource, appliedWordRank, wordFrequencyVersion]);
   // Words: empirical word frequency is the default ('rank'), with HSK index ('hsk') beside it.
   // Phrases keep HSK index as 'rank' (no empirical phrase frequency); Idioms keep THUOCL rank.
   const wordSort = vocabularySort(sort, preferences.wordSort, kind);
-  const pronunciationSearch = useMemo(() => hanziPronunciationSearch(query, Boolean(py), kindItems), [query, py, kindItems, catalogVersion]);
+  const pronunciationSearch = useMemo(() => hanziPronunciationSearch(query, searchMode === 'pinyin' || searchMode === 'exact', kindItems), [query, searchMode, kindItems, catalogVersion]);
   const filtered = useMemo(() => {
     if (kind === 'idiom') return orderPronunciationMatches(orderLibrary(unordered, wordSort, seed), pronunciationSearch);
     if (kind === 'word' && wordSort === 'rank') return orderPronunciationMatches(sortWordsByFrequency(orderVocabulary(unordered, 'rank', seed), wordRankSource), pronunciationSearch);
@@ -269,7 +271,7 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
       if (kind === 'idiom') {
         const draftTopic = draft.collection || 'All collections';
         const draftSubtopic = draft.subtopic || ALL_SUBTOPICS;
-        const idiomPool = filterIdioms(kindItems, idiomRankClasses, query, draft.band || ALL_IDIOM_BANDS, status, saved, Boolean(py), py === 'exact', draft.bandUpTo === '1');
+        const idiomPool = filterIdioms(kindItems, idiomRankClasses, query, draft.band || ALL_IDIOM_BANDS, status, saved, Boolean(py), py === 'exact', draft.bandUpTo === '1', 'All collections', ALL_SUBTOPICS, searchMode);
         const topicFacets = topicSelectionFacets(idiomPool, collection, subtopic);
         return <>
           {collectionField(draft.col, patch)}

@@ -61,4 +61,21 @@ describe('secondary meaning matches', () => {
     expect(expandSecondaryReadings([entry], 'honorific title', 'any', false, '', false).meaningCount).toBe(1);
     expect(expandSecondaryReadings([entry], 'honorific title', 'any', false, '', true)).toEqual({ entries: [], count: 0, meaningCount: 1 });
   });
+
+  it('enforces mode separation: pinyin has secondary readings only, english has both, hanzi has primary only', () => {
+    const le = libraryEntries('Characters').find(row => row.hanzi === '了')!;
+    const xing = libraryEntries('Characters').find(row => row.hanzi === '行')!;
+    // Pinyin: secondary readings only, never secondary meanings.
+    const py = expandSecondaryReadings([le], 'liao', 'pinyin');
+    expect(py.count).toBeGreaterThan(0);
+    expect(py.meaningCount).toBe(0);
+    // English: both secondary readings and secondary meanings.
+    const en = expandSecondaryReadings([xing], 'commercial firm', 'english');
+    expect(en.count).toBeGreaterThan(0);
+    expect(en.meaningCount).toBeGreaterThan(0);
+    // Hanzi: primary reading only — neither secondary readings nor secondary meanings.
+    const hz = expandSecondaryReadings([le, xing], '了', 'hanzi');
+    expect(hz.count).toBe(0);
+    expect(hz.meaningCount).toBe(0);
+  });
 });

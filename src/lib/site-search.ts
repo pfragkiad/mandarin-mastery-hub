@@ -142,7 +142,7 @@ export function searchAll(items: Word[], query: string, includeTraditional = fal
   const hanQuery = /\p{Script=Han}/u.test(written);
   const wordMatch = pinyinMode === 'any'
     ? (w: Word) => wordSearchText(w).all.includes(q) || pinyinReadingMatches(w.pinyin, query, false)
-    : pinyinMode === 'hanzi' ? (w: Word) => w.hanzi.includes(written)
+    : pinyinMode === 'hanzi' ? (w: Word) => w.hanzi.includes(written) || Boolean(w.idiomMeta?.traditional?.includes(written))
     // English: the word's own recorded meaning only, not its example sentence translation.
     : pinyinMode === 'english' ? (w: Word) => wordSearchText(w).meaning.includes(q)
     : (w: Word) => pinyinReadingMatches(w.pinyin, query, pinyinMode === 'exact');
