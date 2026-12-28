@@ -21,7 +21,7 @@ it('scrolls overflow without changing the selected result kind', () => {
 it('does not offer arrows when every tab fits', () => {
   vi.spyOn(HTMLElement.prototype, 'clientWidth', 'get').mockReturnValue(700);
   vi.spyOn(HTMLElement.prototype, 'scrollWidth', 'get').mockReturnValue(300);
-  render(<ExampleTabBar scrollable sections={[{ id: 'word', label: 'In a word', icon: BookOpen }]} active="word" panelId="test-results" onSelect={vi.fn()}/>);
+  render(<ExampleTabBar sections={[{ id: 'word', label: 'In a word', icon: BookOpen }]} active="word" panelId="test-results" onSelect={vi.fn()}/>);
   expect(screen.queryByRole('button', { name: 'Scroll tabs right' })).not.toBeInTheDocument();
 });
 it('hides the right arrow at the end and shows only the left arrow', () => {

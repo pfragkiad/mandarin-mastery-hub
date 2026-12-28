@@ -1,3 +1,4 @@
+import { ExampleTabBar } from './example-tabs';
 import { useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { Link } from '@tanstack/react-router';
 import { Bookmark, Copy, Download, FolderPlus, Layers, Pencil, Printer, Trash2, Upload, Eraser, CircleHelp, ListPlus, Library, PenLine, MoreHorizontal, Search, FileText, ChevronDown, Plus } from 'lucide-react';
@@ -409,10 +410,7 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
         </div>
 
         {/* The shared non-collapsible tab row (Trace | Recall, In a …). */}
-        <div className="collections-browse-bar"><div className="stroke-guide collections-tabs"><div className="stroke-tabs"><div className="stroke-tab-list" role="tablist" aria-label="Collection view">
-          <span className="stroke-tab-item"><Button type="button" variant="ghost" role="tab" className="stroke-tab" aria-selected={tab === 'cards'} onClick={() => { if (tab !== 'cards') onSelect(isDefault ? undefined : current.id, { replace: true, tab: 'cards' }); }}><Layers size={13} aria-hidden="true"/>Cards</Button></span>
-          <span className="stroke-tab-item"><Button type="button" variant="ghost" role="tab" className="stroke-tab" aria-selected={tab === 'print'} onClick={() => { if (tab !== 'print') onSelect(isDefault ? undefined : current.id, { replace: true, tab: 'print' }); }}><Printer size={13} aria-hidden="true"/>Print</Button></span>
-        </div></div></div>
+        <div className="collections-browse-bar"><ExampleTabBar className="collections-tabs" label="Collection view" sections={[{ id: 'cards', label: 'Cards', icon: Layers }, { id: 'print', label: 'Print', icon: Printer }]} active={tab} onSelect={next => onSelect(isDefault ? undefined : current.id, { replace: true, tab: next })}/>
           {tab === 'cards' && <div className="collections-card-tools"><form className="search-field" onSubmit={event => { event.preventDefault(); onQuery?.(searchDraft.trim()); }}><Search aria-hidden="true"/><input type="search" aria-label="Search collection items" placeholder={`Search ${current.itemIds.length} items`} value={searchDraft} onChange={event => { setSearchDraft(event.target.value); if (!event.target.value) onQuery?.(''); }}/></form><RecordLayoutToggle list={listView} onChange={setListView}/></div>}
         </div>
 

@@ -4384,17 +4384,23 @@ html:root .word-strip-pinyin { font-size: 16px; }
 
 /* Drawer tabs under the controls: plain text tabs (underlined while open) with the open tab's
    source note beside it and a collapse chevron at the right; collapsed, only the tab row shows. */
-.stroke-guide .stroke-tabs { display: flex; align-items: center; justify-content: space-between; gap: 12px; border-bottom: 1px solid var(--border); }
+/* ONE section tab row (In a…, Trace | Recall, Search kinds, Finder, Collections): the rule
+   is an inset line on the row, tabs stretch to the row's full height and the selected
+   underline sits on that same line, so rule, underline and row height are shared by
+   construction. Everything that is not the tab list (Print sheet, Find similar, Secondary
+   entries, arrows) centres itself on the row. */
+.stroke-guide .stroke-tabs { display: flex; align-items: stretch; justify-content: space-between; gap: 12px; box-shadow: inset 0 -1px var(--border); }
+.stroke-tabs > :not(.stroke-tab-list, .example-tab-strip) { align-self: center; }
 .stroke-guide { border-top: 0; padding-top: 0; }
 /* Wrapped drawer labels retain their horizontal separation without adding that
    same gap between rows; each tab already supplies its own vertical tap padding. */
-.stroke-tab-list { display: flex; align-items: center; column-gap: 22px; row-gap: 0; min-width: 0; flex-wrap: wrap; }
+.stroke-tab-list { display: flex; align-items: stretch; column-gap: 22px; row-gap: 0; min-width: 0; flex-wrap: wrap; }
 .stroke-tab-item { display: inline-flex; align-items: center; gap: 8px; }
 .stroke-tab-item .source-info-trigger { margin-top: 0; flex-shrink: 0; }
 /* Drawer tab labels match the section eyebrows ("IN A PHRASE", "LESSONS"): small,
    uppercase, wide-tracked, muted; the open tab reads in full colour with its underline. */
 /* Symmetric padding keeps the label's centre on the sibling hint icon's centre. */
-.stroke-tab { position: relative; display: inline-flex; align-items: center; gap: 7px; height: auto; border-radius: 0; background: none; border: 0; padding: 11px 2px; font: inherit; font-size: 9px; letter-spacing: 1.65px; font-weight: 600; text-transform: uppercase; color: var(--muted-foreground); cursor: pointer; transition: color .15s; }
+.stroke-tab { position: relative; display: inline-flex; align-items: center; align-self: stretch; gap: 7px; height: auto; border-radius: 0; background: none; border: 0; padding: 11px 2px; font: inherit; font-size: 9px; letter-spacing: 1.65px; font-weight: 600; text-transform: uppercase; color: var(--muted-foreground); cursor: pointer; transition: color .15s; }
 .stroke-tab > svg { width: 13px; height: 13px; }
 .stroke-tab:hover { background: transparent; }
 .stroke-tab:hover:not(:disabled) { color: var(--foreground); }
@@ -4402,7 +4408,7 @@ html:root .word-strip-pinyin { font-size: 16px; }
 /* A Characters record's rare decomposition-parent tab keeps its green italic identity
    in idle, hover and selected states; every other shared tab remains unchanged. */
 .stroke-tab.record-parent-emphasis, .stroke-tab.record-parent-emphasis:hover:not(:disabled), .stroke-tab.record-parent-emphasis[aria-selected='true'] { color: var(--primary); font-style: italic; }
-.stroke-tab[aria-selected='true']::after { content: ''; position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; border-radius: 2px; background: var(--foreground); }
+.stroke-tab[aria-selected='true']::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; border-radius: 2px; background: var(--foreground); }
 .stroke-tab:disabled { opacity: .45; cursor: not-allowed; }
 /* Recall keeps the answer tabs readable but visibly locked. The chevron still opens only the
    lock explanation; finishing or Reveal unlocks the same remembered open/closed choice. */
@@ -4413,12 +4419,11 @@ html:root .word-strip-pinyin { font-size: 16px; }
 @container practice-card (max-width: 560px) {
   .stroke-lock-note { display: none; }
 }
-.stroke-tab:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; border-radius: var(--control-radius); }
+.stroke-tab:focus-visible { outline: 2px solid var(--ring); outline-offset: -2px; border-radius: var(--control-radius); }
 /* Trace | Recall row end: Print sheet and Find similar sit just before the collapse arrow.
    When the row is too narrow for their labels (small screens), only the icons remain. */
 .practice-row-end { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
 .practice-row-actions { display: flex; align-items: center; gap: 8px; }
-.practice-row-end .stroke-tabs-collapse { align-self: center; }
 .practice-mode-section { container-type: inline-size; }
 /* A tab row that opens a bordered card (Trace | Recall on Draw, "In a…" on Usage) is symmetric
    around one centre line: the card's own top padding moves into the tabs' block padding, so the
@@ -4428,14 +4433,13 @@ html:root .word-strip-pinyin { font-size: 16px; }
 .card-view-panel > .example-tabs:first-child,
 .detail-sheet .catalog-detail .card-view-panel > .example-tabs:first-child { margin-top: calc(-1 * var(--tab-row-inset, 14px)); }
 :is(.writing-tool-tabbed > .practice-mode-section, .card-view-panel > .example-tabs):first-child > .stroke-tabs .stroke-tab { padding-block: calc(11px + var(--tab-row-inset, 14px) / 2); }
-:is(.writing-tool-tabbed > .practice-mode-section, .card-view-panel > .example-tabs):first-child > .stroke-tabs .stroke-tabs-collapse { align-self: center; }
 @container (max-width: 520px) {
   .practice-row-actions .practice-row-action-label { display: none; }
   /* Printing is a desktop task: small screens drop Print sheet entirely (owner, 2026-12-12). */
   .practice-row-actions .practice-print-action { display: none; }
   .practice-row-actions [data-ui-button] { padding-inline: 8px; }
 }
-.stroke-tabs-collapse { flex-shrink: 0; align-self: flex-start; color: var(--muted-foreground); }
+.stroke-tabs-collapse { flex-shrink: 0; color: var(--muted-foreground); }
 .stroke-tabs-collapse:hover { color: var(--primary); background: color-mix(in srgb, var(--primary) 12%, transparent); }
 /* "In a…" tab row: the three labels belong on one line. The row measures its own width
    (not the screen's, since the detail window is resizable) and tightens in two steps before
@@ -7993,7 +7997,7 @@ html:root .global-search .search-field.is-unified .search-modes { flex-wrap: now
 .global-search > .example-tabs { margin: 0; padding: 0; border: 0; }
 /* Search and detail forms share one natural-width row with overflow chevrons. */
 .example-tabs .stroke-tabs { flex-wrap: nowrap; min-width: 0; }
-.example-tab-strip { width: 100%; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; }
+.example-tab-strip { width: 100%; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr); align-items: stretch; }
 .example-tabs .example-tab-strip { flex: 1 1 0; width: 0; }
 .example-tab-strip.is-overflowing { grid-template-columns: var(--tab-left-width, 0px) minmax(0, 1fr) var(--tab-right-width, 0px); }
 .example-tab-strip.has-left { --tab-left-width: 32px; }
@@ -8001,18 +8005,16 @@ html:root .global-search .search-field.is-unified .search-modes { flex-wrap: now
 .example-tab-strip.is-overflowing > .example-tab-viewport { grid-column: 2; grid-row: 1; }
 .example-tab-arrow-left { grid-column: 1; grid-row: 1; }
 .example-tab-arrow-right { grid-column: 3; grid-row: 1; }
-.example-tab-viewport { min-width: 0; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; padding-block: 2px; }
+.example-tab-viewport { display: flex; min-width: 0; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; }
 .example-tab-strip .stroke-tab-list { width: max-content; min-width: 100%; flex-wrap: nowrap; }
 .example-tab-strip .stroke-tab-item { flex-shrink: 0; white-space: nowrap; }
 .example-tab-arrow { width: 32px; height: 32px; align-self: center; }
 .global-search > .example-tabs .stroke-tabs > .stroke-pill { margin: 10px 0 12px auto; }
 /* Search's divider belongs to the tabs, not the trailing secondary-reading control.
    An inset rule shares the selected underline's baseline without adding height. */
-.global-search > .example-tabs .stroke-tabs { border-bottom: 0; flex-wrap: wrap; }
+.global-search > .example-tabs .stroke-tabs { box-shadow: none; flex-wrap: wrap; }
 .global-search > .example-tabs .example-tab-strip { flex-basis: 100%; }
 .global-search > .example-tabs .example-tab-strip { box-shadow: inset 0 -1px var(--border); }
-.global-search > .example-tabs .example-tab-viewport { padding-bottom: 0; }
-.global-search > .example-tabs .stroke-tab[aria-selected='true']::after { bottom: 0; }
 /* Limited vertical space belongs to the results, not the introductory copy.
    Keep title, search, tabs and paging visible; only the results scroll. */
 @media (max-height: 760px) {
@@ -8333,7 +8335,7 @@ html:root .collections-sidebar-backup > button { padding-inline: 8px; gap: 6px; 
 .collections-storage-note { padding: 10px 4px 0; color: var(--muted-foreground); font-size: 12px; line-height: 1.5; }
 .collections-sidebar-search { flex: none; width: 100%; min-width: 0; }
 .collections-sidebar-search input { width: 100%; min-width: 0; }
-.collections-browse-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin: 24px 0 18px; border-bottom: 1px solid var(--border); }
+.collections-browse-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin: 24px 0 18px; box-shadow: inset 0 -1px var(--border); }
 .collections-card-tools { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; min-width: 0; margin-bottom: 8px; margin-left: auto; }
 .collections-card-tools .search-field { width: 228px; max-width: 100%; }
 .collections-card-tools .search-field input { min-width: 0; width: 100%; }
@@ -8463,8 +8465,9 @@ html:root .collections-library-dialog .game-setup .shared-filter-form > .filter-
 html:root .collections-dialog-choices > button { height: auto; min-height: 44px; padding: 8px 14px; display: grid; justify-items: start; justify-content: stretch; gap: 2px; text-align: left; white-space: normal; }
 .collections-dialog-choices small { font-size: 12px; font-weight: 400; opacity: 0.8; }
 /* Merge tab and the new-name import row. */
-.collections-tabs { margin: 0; align-self: flex-end; }
-.collections-tabs .stroke-tabs { margin: 0; border-bottom: 0; }
+/* Two short tabs beside the search box: no width-based tightening, so icons stay. */
+.stroke-guide.collections-tabs { container: none; margin: 0; align-self: flex-end; flex: 1 1 160px; min-width: 0; }
+.collections-tabs .stroke-tabs { margin: 0; box-shadow: none; }
 .collections-preview-actions { align-items: center; }
 .collections-preview-actions > button:last-child { flex-shrink: 0; }
 .collections-merge { display: grid; gap: 18px; max-width: 560px; }

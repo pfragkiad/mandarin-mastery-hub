@@ -1,6 +1,6 @@
 import { createContext, useContext, type ReactNode } from 'react';
-import { Button } from '@/components/ui/button';
 import type { PracticeMode } from '@/lib/practice-mode';
+import { ExampleTabBar } from './example-tabs';
 import { ExpertPracticeIcon, PracticeIcon } from './practice-icons';
 
 /** Record actions shown at the end of the Trace | Recall row
@@ -9,22 +9,17 @@ import { ExpertPracticeIcon, PracticeIcon } from './practice-icons';
  * the writers. Absent provider = a plain tab row. */
 export const PracticeRowActions = createContext<ReactNode>(null);
 
-/** Shared non-collapsible writing-mode tabs. The caller owns the mode and mounted
- * writer; clicking the active mode leaves its progress and visible content unchanged. */
+const MODES = [
+  { id: 'trace', label: 'Trace', icon: PracticeIcon, shortcut: 'T' },
+  { id: 'recall', label: 'Recall', icon: ExpertPracticeIcon, shortcut: 'R' },
+] satisfies { id: PracticeMode; label: string; icon: typeof PracticeIcon | typeof ExpertPracticeIcon; shortcut: string }[];
+
+/** Writing-mode tabs, rendered by the shared section tab row (ExampleTabBar) so they match
+ * the In a… row exactly. The caller owns the mode and mounted writer; clicking the active
+ * mode leaves its progress and visible content unchanged. The row actions sit outside the
+ * scrolling strip and stay visible however narrow the row gets. */
 export function PracticeModeTabs({ mode, onChange }: { mode: PracticeMode; onChange?: (mode: PracticeMode) => void }) {
   const actions = useContext(PracticeRowActions);
-  return <div className="stroke-guide practice-mode-tabs practice-mode-section" data-practice-mode={mode}>
-    <div className="stroke-tabs">
-      <div className="stroke-tab-list" role="tablist" aria-label="Writing practice mode">
-        {(['trace', 'recall'] as const).map(value => {
-          const Icon = value === 'recall' ? ExpertPracticeIcon : PracticeIcon;
-          const open = mode === value;
-          return <span className="stroke-tab-item" key={value}>
-            <Button type="button" variant="ghost" role="tab" className="stroke-tab" aria-selected={open} aria-keyshortcuts={value === 'trace' ? 'T' : 'R'} title={value === 'trace' ? 'Trace (T)' : 'Recall (R)'} onClick={() => { if (!open) onChange?.(value); }}><Icon size={13} aria-hidden="true"/>{value === 'trace' ? 'Trace' : 'Recall'}<kbd className="detail-shortcut-key" aria-hidden="true">{value === 'trace' ? 'T' : 'R'}</kbd></Button>
-          </span>;
-        })}
-      </div>
-      {actions && <div className="practice-row-end"><div className="practice-row-actions">{actions}</div></div>}
-    </div>
-  </div>;
+  return <ExampleTabBar className="practice-mode-tabs practice-mode-section" mode={mode} label="Writing practice mode" sections={MODES} active={mode === 'recall' ? 'recall' : 'trace'} onSelect={value => onChange?.(value)}
+    trailing={actions ? <div className="practice-row-end"><div className="practice-row-actions">{actions}</div></div> : undefined}/>;
 }

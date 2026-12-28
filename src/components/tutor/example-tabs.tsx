@@ -1,6 +1,6 @@
-import { useContext, useEffect, useId, useMemo, useRef, useState, type ReactNode, type Ref } from 'react';
+import { useContext, useEffect, useId, useMemo, useRef, useState, type ComponentType, type ReactNode, type Ref } from 'react';
 import { useNavigate, useSearch } from '@tanstack/react-router';
-import { ChevronLeft, ChevronRight, type LucideIcon } from 'lucide-react';
+import { ChevronLeft, ChevronRight, type LucideIcon, type LucideProps } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { stableContext } from '@/lib/stable-context';
 import { exampleTabSearch, type ExampleTab } from '@/lib/detail-example-tabs';
@@ -50,19 +50,24 @@ export function ScrollableTabStrip({ children }: { children: ReactNode }) {
   </div>;
 }
 
-export function ExampleTabBar<Id extends string>({ sections, active, panelId, waiting = false, onSelect, trailing, label = 'Examples', scrollable = true }: { sections: { id: Id; label: string; icon: LucideIcon; count?: number | undefined; emphasized?: boolean; hint?: string | undefined }[]; active: Id | undefined; panelId: string; waiting?: boolean; onSelect: (id: Id) => void; trailing?: ReactNode; label?: string; scrollable?: boolean }) {
+/** THE section tab row: In a…, Trace | Recall, Search kinds, Finder and Collections all
+ * render through this one component, so the rule under the tabs, the selected underline
+ * and the row height cannot drift apart. Tabs stay on one line inside the shared chevron
+ * strip; `trailing` controls (Print sheet, Find similar, Secondary entries) sit outside
+ * that strip and are therefore never scrolled away or hidden by it. */
+export function ExampleTabBar<Id extends string>({ sections, active, panelId, waiting = false, onSelect, trailing, label = 'Examples', className, mode }: { sections: { id: Id; label: string; icon: ComponentType<LucideProps>; count?: number | undefined; emphasized?: boolean; hint?: string | undefined; /** Single-key shortcut shown as the shared muted keycap. */ shortcut?: string }[]; active: Id | undefined; /** Omit when the row controls no single tabpanel. */ panelId?: string; waiting?: boolean; onSelect: (id: Id) => void; trailing?: ReactNode; label?: string; className?: string; /** Exposed as data-practice-mode for the Recall overlay rule. */ mode?: string }) {
   const tabs = <div className="stroke-tab-list" role="tablist" aria-label={label}>
-    {sections.map(({ id, label: name, icon: Icon, count, emphasized, hint }) => {
+    {sections.map(({ id, label: name, icon: Icon, count, emphasized, hint, shortcut }) => {
       const disabled = waiting || count === 0;
       return <span className="stroke-tab-item" key={id}>
-        <Button type="button" variant="ghost" role="tab" id={`${panelId}-${id}`} className={`stroke-tab${emphasized ? ' record-parent-emphasis' : ''}`} disabled={disabled} aria-disabled={disabled || undefined} aria-selected={active === id} aria-controls={active === id ? panelId : undefined} onClick={() => { if (!disabled && active !== id) onSelect(id); }}><Icon size={13} aria-hidden="true"/>{formatTabLabel(name, count)}</Button>
+        <Button type="button" variant="ghost" role="tab" id={panelId ? `${panelId}-${id}` : undefined} className={`stroke-tab${emphasized ? ' record-parent-emphasis' : ''}`} disabled={disabled} aria-disabled={disabled || undefined} aria-selected={active === id} aria-controls={panelId && active === id ? panelId : undefined} aria-keyshortcuts={shortcut} title={shortcut ? `${name} (${shortcut})` : undefined} onClick={() => { if (!disabled && active !== id) onSelect(id); }}><Icon size={13} aria-hidden="true"/>{formatTabLabel(name, count)}{shortcut && <kbd className="detail-shortcut-key" aria-hidden="true">{shortcut}</kbd>}</Button>
         {hint && <SourceInfo inline className="detail-footnote" label={`About ${name.toLowerCase()}`}>{hint}</SourceInfo>}
       </span>;
     })}
   </div>;
-  return <div className={`stroke-guide example-tabs${active ? ' is-open' : ''}`}>
+  return <div className={`stroke-guide example-tabs${active ? ' is-open' : ''}${className ? ` ${className}` : ''}`} data-practice-mode={mode}>
     <div className="stroke-tabs">
-      {scrollable ? <ScrollableTabStrip>{tabs}</ScrollableTabStrip> : tabs}
+      <ScrollableTabStrip>{tabs}</ScrollableTabStrip>
       {trailing}
     </div>
   </div>;
