@@ -251,13 +251,9 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
   return <div className="page-enter library-page pinyin-page tone-sounds-page">
     <div className="page-heading library-heading"><div>
       <div className="eyebrow library-eyebrow">PINYIN SOUNDS · {mode === 'pairs' ? 'TONE PAIRS' : 'TONE CHANGES'}</div>
-      {/* The Tone changes title carries no note (owner, 2026-12-28): it told the learner nothing
-          they could act on. Tone pairs keeps its recording note. */}
-      <h1 ref={titleRef}>{headings[mode]}{data && mode === 'pairs' && <SourceInfo inline className="detail-footnote pinyin-source">
-        {/* Learner note only: source names and credits live in Preferences → License information. */}
-        Each word is one real recording of the whole word, the same one its word card plays.<br/>
-        Syllable chips play the Sound chart’s recordings. Slower pronunciation in Preferences slows them down.
-      </SourceInfo>}</h1>
+      {/* Neither tone title carries a note (owner, 2026-12-28): they told the learner nothing
+          they could act on. Source names and credits live in Preferences → License information. */}
+      <h1 ref={titleRef}>{headings[mode]}</h1>
     </div>{/* Decorative title mark, as on Glyphs (汉字). */}<span className="heading-hanzi" lang="zh-CN" aria-hidden="true">{mode === 'pairs' ? <>声调<span>shēng diào</span></> : <>变调<span>biàn diào</span></>}</span></div>
     {failed ? <div className="record-gap pinyin-absent"><p>The tone pairs couldn’t load. <Button variant="link" size="sm" onClick={() => setAttempt(a => a + 1)}>Try again</Button></p></div>
       : !data || !row ? <p className="library-note">Loading words…</p>
