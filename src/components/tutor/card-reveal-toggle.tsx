@@ -106,9 +106,9 @@ export function CardRevealToggle({ study, sort, play, faceLabel, layout }: { stu
   if (study) {
     const nonDefaultSort = (sort !== undefined && sort.value !== 'rank' && sort.value !== 'hsk');
     const defaultSource = sort?.frequencySource?.sources[0]?.id;
-    const canReset = current !== defaultPreferences.cardReveal || preferences.gridMinimal === true || Boolean(preferences.rememberCardReveals) || Boolean(sort && sort.value !== 'rank') || Boolean(defaultSource && sort?.frequencySource?.value !== defaultSource);
+    const canReset = current !== defaultPreferences.cardReveal || preferences.gridMinimal === true || Boolean(preferences.rememberCardReveals) || preferences.cardAudioOnReveal === false || Boolean(sort && sort.value !== 'rank') || Boolean(defaultSource && sort?.frequencySource?.value !== defaultSource);
     const resetPanel = () => {
-      setPreferences({ ...preferences, cardReveal: defaultPreferences.cardReveal, gridMinimal: false, rememberCardReveals: false });
+      setPreferences({ ...preferences, cardReveal: defaultPreferences.cardReveal, gridMinimal: false, rememberCardReveals: false, cardAudioOnReveal: true });
       if (sort?.onApply) sort.onApply('rank', defaultSource, false);
       else { sort?.onChange('rank'); if (defaultSource) sort?.frequencySource?.onChange(defaultSource, false); }
     };
@@ -118,6 +118,7 @@ export function CardRevealToggle({ study, sort, play, faceLabel, layout }: { stu
       {sort && <section className="library-study-section"><h3>Sort</h3><LibrarySort {...sort} layout="sheet"/></section>}
       <section className="library-study-section"><h3>Show</h3>{toggles('toolbar')}</section>
       <div className="library-remember-row"><span className="flex items-center gap-2">Minimal<ClickHint side="bottom" content={<p className="text-sm">Hides extra metadata and Etymology for simpler cards. Keeps readings, meanings, audio and core actions.</p>}><span className="inline-flex size-6 items-center justify-center text-muted-foreground" aria-label="About Minimal view"><Info className="size-4" aria-hidden="true"/></span></ClickHint></span><Switch aria-label="Minimal" checked={preferences.gridMinimal === true} onCheckedChange={gridMinimal => setPreferences({ ...preferences, gridMinimal })}/></div>
+      <label className="library-remember-row">Audio on reveal<Switch aria-label="Audio on reveal" checked={preferences.cardAudioOnReveal !== false} onCheckedChange={cardAudioOnReveal => setPreferences({ ...preferences, cardAudioOnReveal })}/></label>
       {current !== 'all' && <label className="library-remember-row">Remember revealed cards<Switch checked={Boolean(preferences.rememberCardReveals)} onCheckedChange={rememberCardReveals => setPreferences({ ...preferences, rememberCardReveals })}/></label>}
       <div className="library-sheet-actions"><div className="library-sheet-submit-row"><Button type="button" variant="ghost" disabled={!canReset} onClick={resetPanel}><RotateCcw/>Reset</Button></div></div>
     </>;

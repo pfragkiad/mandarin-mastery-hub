@@ -55,8 +55,8 @@ const EMPTY_IDIOM_CLASSES: IdiomDataset['rankClasses'] = [];
 
 /** Memoised grid card wrapper: keeps per-card callbacks stable so hide-mode switches
  * and unrelated page updates never re-render unchanged Vocabulary cards. */
-const MemoWordCard = memo(function GridWordCard({ word, rowList, rankSource, initiallyOpen, open, revealed, pinyinRevealed, onReveal, onClose, onOpenDetails }: { word: Word; rowList: boolean; rankSource: WordRankSource | undefined; initiallyOpen: boolean; open: boolean | undefined; revealed: boolean; pinyinRevealed: boolean; onReveal: ((id: string) => void) | undefined; onClose: (() => void) | undefined; onOpenDetails: ((id: string) => void) | undefined }) {
-  return <WordCard word={word} rowList={rowList} rankSource={rankSource} initiallyOpen={initiallyOpen} revealed={revealed} pinyinRevealed={pinyinRevealed} {...(onReveal && onClose && onOpenDetails ? { open: Boolean(open), onOpenChange: next => { if (next) onReveal(word.id); else onClose(); }, onDetails: () => onOpenDetails(word.id) } : {})}/>;
+const MemoWordCard = memo(function GridWordCard({ word, rowList, rankSource, initiallyOpen, open, revealed, pinyinRevealed, onReveal, onClose, onOpenDetails }: { word: Word; rowList: boolean; rankSource: WordRankSource | undefined; initiallyOpen: boolean; open: boolean | undefined; revealed: boolean; pinyinRevealed: boolean; onReveal: ((id: string, onPinyinReveal?: () => void) => void) | undefined; onClose: (() => void) | undefined; onOpenDetails: ((id: string) => void) | undefined }) {
+  return <WordCard word={word} rowList={rowList} rankSource={rankSource} initiallyOpen={initiallyOpen} revealed={revealed} pinyinRevealed={pinyinRevealed} {...(onReveal && onClose && onOpenDetails ? { open: Boolean(open), onOpenChange: (next, onPinyinReveal) => { if (next) onReveal(word.id, onPinyinReveal); else onClose(); }, onDetails: () => onOpenDetails(word.id) } : {})}/>;
 });
 
 export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId = '', tab, page, sort, seed = 1, collection = 'All collections', subtopic = ALL_SUBTOPICS, level = 'All levels', status: legacyStatus = 'All words', col = undefined, py = undefined, pos = 'All types', style = 'All styles', band = ALL_IDIOM_BANDS, bandUpTo = undefined, rank = undefined, freq = undefined, onWordOpen, onPageChange, onFiltersChange }: { revealId?: string; initialQuery?: string; initialWordId?: string; sort?: Sort | undefined; seed?: number | undefined; tab?: 'word' | 'idiom' | 'phrase'; page?: number; collection?: string; subtopic?: string; level?: string; status?: string | undefined; col?: string | undefined; py?: 'pinyin' | 'exact' | undefined; pos?: string; style?: string; band?: string; bandUpTo?: '1' | undefined; rank?: WordRankSource | undefined; freq?: WordRankSource | undefined; onWordOpen?: (id: string | null, page?: number) => void; onPageChange?: (page: number) => void; onFiltersChange?: (filters: Filters, replace?: boolean) => void } = {}) {
@@ -214,11 +214,11 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
     } } } : {}),
   };
   // Shared hide-mode cycle, with pinyin first in modes 2/4; reset on tab/page/filter change.
-  const peek = useCardPeek(preferences.cardReveal, `${kind}|${paged.current}|${filtered.length}|${status}|${JSON.stringify(appliedFilters)}|${wordSort}|${seed}|${wordRankSource}`, preferences.rememberCardReveals);
+  const peek = useCardPeek(preferences.cardReveal, `${kind}|${paged.current}|${filtered.length}|${status}|${JSON.stringify(appliedFilters)}|${wordSort}|${seed}|${wordRankSource}`, preferences.rememberCardReveals, preferences.cardAudioOnReveal !== false);
   // Stable grid card callbacks: hide-mode switches and per-card peeks must not defeat MemoWordCard.
   const gridActions = useRef({ reveal: peek.reveal, onWordOpen, detailLoading, currentPage: paged.current });
   useLayoutEffect(() => { gridActions.current = { reveal: peek.reveal, onWordOpen, detailLoading, currentPage: paged.current }; });
-  const revealGridCard = useCallback((id: string) => gridActions.current.reveal(id), []);
+  const revealGridCard = useCallback((id: string, onPinyinReveal?: () => void) => gridActions.current.reveal(id, onPinyinReveal), []);
   const closeGridCard = useCallback(() => gridActions.current.onWordOpen?.(null, gridActions.current.currentPage), []);
   const openGridCardDetails = useCallback((id: string) => { const { detailLoading: loader, onWordOpen: openWord, currentPage } = gridActions.current; if (openWord) void loader.run(id, () => openWord(id, currentPage)); }, []);
   // An absent selection is an empty string, not undefined; block paging only

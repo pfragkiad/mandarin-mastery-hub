@@ -7,6 +7,33 @@ import { render } from '@testing-library/react';
 vi.mock('@/lib/catalog-store', () => ({ loadCatalog: async () => {}, catalog: { version: 1 } }));
 
 describe('useCardPeek', () => {
+  it.each(['pinyin', 'hanzi-pinyin', 'pinyin-meaning'] as const)('%s plays once when pinyin first appears, not for later reveal/hide or return', mode => {
+    const play = vi.fn();
+    const { result } = renderHook(() => useCardPeek(mode, 'p1'));
+    act(() => result.current.reveal('a', play));
+    expect(play).toHaveBeenCalledTimes(1);
+    act(() => result.current.reveal('a', play));
+    if (mode !== 'pinyin') act(() => result.current.reveal('a', play));
+    expect(play).toHaveBeenCalledTimes(1);
+    act(() => result.current.ensureRevealed('b'));
+    expect(play).toHaveBeenCalledTimes(1);
+    act(() => result.current.reveal('a', play));
+    expect(play).toHaveBeenCalledTimes(2);
+  });
+  it('stays silent with Audio on reveal off', () => {
+    const play = vi.fn();
+    const { result } = renderHook(() => useCardPeek('pinyin-meaning', 'p1', false, false));
+    act(() => result.current.reveal('a', play));
+    expect(result.current.pinyinRevealed.has('a')).toBe(true);
+    expect(play).not.toHaveBeenCalled();
+  });
+  it.each(['all', 'hanzi', 'meaning'] as const)('%s never autoplays already-visible pinyin', mode => {
+    const play = vi.fn();
+    const { result } = renderHook(() => useCardPeek(mode, 'p1'));
+    act(() => result.current.reveal('a', play));
+    expect(play).not.toHaveBeenCalled();
+  });
+
   it.each(['hanzi-pinyin', 'pinyin-meaning'] as const)('%s cycles pinyin, all, hidden independently per card', mode => {
     const { result } = renderHook(() => useCardPeek(mode, 'p1'));
     act(() => result.current.reveal('a'));

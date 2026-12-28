@@ -253,3 +253,7 @@
 
 ## Tone-pair warning markers
 - [x] Replace all special borders/glows with top-right shared clickable warning triangles and case-specific hints; all eight hints verified at 1280/390px without changing selection, equal resting borders checked, 44 focused tests pass.
+
+## Library audio on reveal
+- [x] Reuse View switch with default-on audio, retaining exact card readings and existing reveal cycles; no added styles.
+- [x] 60 focused tests pass. Browser checks Glyphs/Vocabulary Grid and List, identical reveal/manual recording URLs, silent later clicks/off, Reset and matching switch sizes at 1280px/390px; build OK.

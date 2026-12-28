@@ -15,6 +15,7 @@ vi.mock('./workspace', () => ({ useWorkspace: () => ({ preferences, setPreferenc
 beforeEach(() => {
   preferences.cardReveal = 'all';
   delete preferences.gridMinimal;
+  delete preferences.cardAudioOnReveal;
   preferences.rememberCardReveals = false;
   delete preferences.lessonFaces;
   delete preferences.gridHints;
@@ -372,5 +373,20 @@ describe('library Minimal', () => {
     fireEvent.keyDown(window, { key: 'm' });
     expect(setPreferences).not.toHaveBeenCalled();
     dialog.remove();
+  });
+});
+
+
+describe('library Audio on reveal', () => {
+  it('defaults on, updates immediately and Reset restores on', () => {
+    const { rerender } = render(<CardRevealToggle study/>);
+    fireEvent.click(screen.getByRole('button', { name: 'View' }));
+    expect(screen.getByRole('switch', { name: 'Audio on reveal' })).toHaveAttribute('aria-checked', 'true');
+    fireEvent.click(screen.getByRole('switch', { name: 'Audio on reveal' }));
+    expect(preferences.cardAudioOnReveal).toBe(false);
+    rerender(<CardRevealToggle study/>);
+    expect(screen.getByRole('switch', { name: 'Audio on reveal' })).toHaveAttribute('aria-checked', 'false');
+    fireEvent.click(screen.getByRole('button', { name: 'Reset' }));
+    expect(preferences.cardAudioOnReveal).toBe(true);
   });
 });
