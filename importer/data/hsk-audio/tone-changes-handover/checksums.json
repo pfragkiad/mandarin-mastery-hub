@@ -1,0 +1,66 @@
+{
+  "algorithm": "SHA-256",
+  "policy": "Exact original bytes for every package file; no normalization. This inventory excludes itself to avoid a self-reference.",
+  "files": {
+    "apply-recordings.py": {
+      "bytes": 5767,
+      "sha256": "fec9a84fcba469349fcdf3796164f1ab68abc19b85170c8a029d67453412ae8b"
+    },
+    "handover.json": {
+      "bytes": 38869,
+      "sha256": "24fd3fef5e76a3b994ff277e0bf4c8a4c16099b4a2aa595c0693ceb33c508b4b"
+    },
+    "README.md": {
+      "bytes": 3598,
+      "sha256": "6e04156fcfe9e08f4c29d6fdfa91a79985526813d4042ddc79663a7e8afd8f22"
+    },
+    "recordings/tone-changes-0b70f2a8a87e11f8.mp3": {
+      "bytes": 12328,
+      "sha256": "0b70f2a8a87e11f8f2d5621f969e746e59cfb68feedf8778cb43ce840dd16aae"
+    },
+    "recordings/tone-changes-455ff00b0e35270c.wav": {
+      "bytes": 86828,
+      "sha256": "455ff00b0e35270c623e70513eb0ffc4d7c587d21fe2ec22b6b5af2ea3dfe12f"
+    },
+    "recordings/tone-changes-45f8865ea311b970.wav": {
+      "bytes": 86572,
+      "sha256": "45f8865ea311b970eb711e48db5b249b8bf8fa3adec2a27fb28fa5b0842d72ed"
+    },
+    "recordings/tone-changes-85e2dd5654ba4863.mp3": {
+      "bytes": 11492,
+      "sha256": "85e2dd5654ba4863231a8ea0599e9b9c4f011aceb3d2844e198b6ea55c756cff"
+    },
+    "recordings/tone-changes-ed378ee52d4917b1.mp3": {
+      "bytes": 11074,
+      "sha256": "ed378ee52d4917b1f4842e261f2ddafdda48a72d3e20825606f40ba7f00ec7d3"
+    },
+    "sources/cmn-balm-congcong-index.xml": {
+      "bytes": 6017,
+      "sha256": "260a89420bce15f15423d565758caf28500f48e885c6c381ba824fe0073f905f"
+    },
+    "sources/cmn-balm-congcong-readme.txt": {
+      "bytes": 713,
+      "sha256": "d48777b1e1a4e387b2f90531fedd1917e26eaabd7f48186b3ccd989e62e72c46"
+    },
+    "sources/cmn-balm-hsk1-index.xml": {
+      "bytes": 14508,
+      "sha256": "0b0a8cd7932a9cecf1d0bcaeb789e2c3bfcf383e749c9de1fd06246ec77ef807"
+    },
+    "sources/cmn-balm-hsk1-readme.txt": {
+      "bytes": 833,
+      "sha256": "0beb464f17ec5b1bd465a2b152e7261e8cb9d2dba92023925837556f8366ca95"
+    },
+    "sources/cmn-caen-tan-index.xml.bz2": {
+      "bytes": 125108,
+      "sha256": "59052c11fcdfd0f0f21fcaf9618371f269f4a0228eaed920c3923e827f8d81a6"
+    },
+    "sources/cmn-caen-tan-readme.txt": {
+      "bytes": 721,
+      "sha256": "11584998323723287f6922af24006a794efcb02d0fc1ded75e9c6589e18ff95b"
+    },
+    "sources/commons-imageinfo-response.json": {
+      "bytes": 6146,
+      "sha256": "e13c41ebff4d52b304e14eb6e82cedf23a72b3935345b3766c038544e566a52a"
+    }
+  }
+}

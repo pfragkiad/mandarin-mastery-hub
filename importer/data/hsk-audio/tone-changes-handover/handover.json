@@ -1,0 +1,1223 @@
+{
+  "schemaVersion": 1,
+  "createdAtUtc": "2026-12-28T17:36:56.916438+00:00",
+  "projectId": "0c46b9ee-9d06-49c0-b59e-9197ea6e6754",
+  "purpose": "Owner-requested temporary recording ZIP and JSON handover for 22 exact missing Tone changes vocabulary entries.",
+  "summary": {
+    "requestedEntries": 22,
+    "currentlyRecorded": 0,
+    "includedOriginalRecordings": 5,
+    "sourceReadingMatchedEntries": 2,
+    "heldListeningEntries": 4,
+    "noConfirmedSourceEntries": 16
+  },
+  "countsScope": "22 exact supplied vocabulary records verified. Owner section labels are preserved for reference; the other-section count 1385 and newer section layout were not verified in this checkout.",
+  "readingMatchPolicy": "Only NFC/case/whitespace folding of explicit pinyin for source comparison; preserve all application pinyin, glyphs, IDs, meaningful whitespace, order and senses. No tone folding or script normalization.",
+  "sourceCoverage": "Exact headwords checked in preserved Yue Tan, Congcong and Wei Gao indexes. Wikimedia Mandarin candidates checked against per-file metadata. Some other Commons searches were rate-limited or returned search-busy errors; no-confirmed-source does not claim that a recording does not exist.",
+  "uploadState": "No new uploads or runtime attachments made here. No existing Git-blob upload-map matches found for the five included clips.",
+  "sources": [
+    {
+      "repositoryPath": "importer/data/hsk-audio/cmn-caen-tan-index.xml.bz2",
+      "archivePath": "sources/cmn-caen-tan-index.xml.bz2",
+      "bytes": 125108,
+      "sha256": "59052c11fcdfd0f0f21fcaf9618371f269f4a0228eaed920c3923e827f8d81a6",
+      "fingerprint": "Exact original bytes; no normalization."
+    },
+    {
+      "repositoryPath": "importer/data/hsk-audio/cmn-caen-tan-readme.txt",
+      "archivePath": "sources/cmn-caen-tan-readme.txt",
+      "bytes": 721,
+      "sha256": "11584998323723287f6922af24006a794efcb02d0fc1ded75e9c6589e18ff95b",
+      "fingerprint": "Exact original bytes; no normalization."
+    },
+    {
+      "repositoryPath": "importer/data/missing-audio/notices/cmn-balm-congcong-index.xml",
+      "archivePath": "sources/cmn-balm-congcong-index.xml",
+      "bytes": 6017,
+      "sha256": "260a89420bce15f15423d565758caf28500f48e885c6c381ba824fe0073f905f",
+      "fingerprint": "Exact original bytes; no normalization."
+    },
+    {
+      "repositoryPath": "importer/data/missing-audio/notices/cmn-balm-congcong-readme.txt",
+      "archivePath": "sources/cmn-balm-congcong-readme.txt",
+      "bytes": 713,
+      "sha256": "d48777b1e1a4e387b2f90531fedd1917e26eaabd7f48186b3ccd989e62e72c46",
+      "fingerprint": "Exact original bytes; no normalization."
+    },
+    {
+      "repositoryPath": "importer/data/missing-audio/notices/cmn-balm-hsk1-index.xml",
+      "archivePath": "sources/cmn-balm-hsk1-index.xml",
+      "bytes": 14508,
+      "sha256": "0b0a8cd7932a9cecf1d0bcaeb789e2c3bfcf383e749c9de1fd06246ec77ef807",
+      "fingerprint": "Exact original bytes; no normalization."
+    },
+    {
+      "repositoryPath": "importer/data/missing-audio/notices/cmn-balm-hsk1-readme.txt",
+      "archivePath": "sources/cmn-balm-hsk1-readme.txt",
+      "bytes": 833,
+      "sha256": "0beb464f17ec5b1bd465a2b152e7261e8cb9d2dba92023925837556f8366ca95",
+      "fingerprint": "Exact original bytes; no normalization."
+    },
+    {
+      "archivePath": "sources/commons-imageinfo-response.json",
+      "bytes": 6146,
+      "sha256": "e13c41ebff4d52b304e14eb6e82cedf23a72b3935345b3766c038544e566a52a",
+      "fingerprint": "Exact original Wikimedia API response bytes.",
+      "source": "https://commons.wikimedia.org/w/api.php",
+      "request": {
+        "action": "query",
+        "format": "json",
+        "prop": "imageinfo",
+        "iiprop": "url|extmetadata|size|sha1",
+        "titles": "File:LL-Q9192 (cmn)-CanonNi-第一.wav|File:LL-Q727694 (cmn)-Shangkuanlc-十一.wav"
+      }
+    }
+  ],
+  "recordings": [
+    {
+      "clipId": "ed378ee52d4917b1",
+      "recordedHeadword": "之一",
+      "sourcePinyin": "zhīyī",
+      "speaker": "Yue Tan",
+      "source": "Shtooka cmn-caen-tan",
+      "license": "CC BY-SA 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/",
+      "sourceUrl": "https://raw.githubusercontent.com/hugolpz/audio-cmn/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/hsk/cmn-%E4%B9%8B%E4%B8%80.mp3",
+      "sourcePage": null,
+      "sourceIndexFile": "cmn-74d77c84.mp3",
+      "sourceTitle": null,
+      "sourceSha1": null,
+      "archivePath": "recordings/tone-changes-ed378ee52d4917b1.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 11074,
+      "sha256": "ed378ee52d4917b1f4842e261f2ddafdda48a72d3e20825606f40ba7f00ec7d3",
+      "gitBlob": "601d7c2d94e0234f8ab9e2e67abbdcec4a20cd97",
+      "transformation": "none; original downloaded bytes",
+      "ownerListeningConfirmed": false,
+      "eligibleBySourceReading": true,
+      "mediaProbe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_rate": "22050",
+            "channels": 1,
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "duration": "1.300000"
+        }
+      },
+      "sourceIndexArchivePath": "sources/cmn-caen-tan-index.xml.bz2",
+      "uploadCommand": [
+        "lovable-assets",
+        "create",
+        "--file",
+        "recordings/tone-changes-ed378ee52d4917b1.mp3",
+        "--filename",
+        "tone-changes-ed378ee52d4917b1.mp3"
+      ],
+      "saveUploadResponseAs": "uploads/ed378ee52d4917b1.json"
+    },
+    {
+      "clipId": "85e2dd5654ba4863",
+      "recordedHeadword": "忍不住",
+      "sourcePinyin": "rěnbuzhù",
+      "speaker": "Yue Tan",
+      "source": "Shtooka cmn-caen-tan",
+      "license": "CC BY-SA 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/",
+      "sourceUrl": "https://raw.githubusercontent.com/hugolpz/audio-cmn/f759a0f18f27690742957619e1248ed91e9b3f2c/64k/hsk/cmn-%E5%BF%8D%E4%B8%8D%E4%BD%8F.mp3",
+      "sourcePage": null,
+      "sourceIndexFile": "cmn-4069ddac.mp3",
+      "sourceTitle": null,
+      "sourceSha1": null,
+      "archivePath": "recordings/tone-changes-85e2dd5654ba4863.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 11492,
+      "sha256": "85e2dd5654ba4863231a8ea0599e9b9c4f011aceb3d2844e198b6ea55c756cff",
+      "gitBlob": "c5bad44d54e5add5bfef79ac777026de4e706e9d",
+      "transformation": "none; original downloaded bytes",
+      "ownerListeningConfirmed": false,
+      "eligibleBySourceReading": true,
+      "mediaProbe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_rate": "22050",
+            "channels": 1,
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "duration": "1.350023"
+        }
+      },
+      "sourceIndexArchivePath": "sources/cmn-caen-tan-index.xml.bz2",
+      "uploadCommand": [
+        "lovable-assets",
+        "create",
+        "--file",
+        "recordings/tone-changes-85e2dd5654ba4863.mp3",
+        "--filename",
+        "tone-changes-85e2dd5654ba4863.mp3"
+      ],
+      "saveUploadResponseAs": "uploads/85e2dd5654ba4863.json"
+    },
+    {
+      "clipId": "0b70f2a8a87e11f8",
+      "recordedHeadword": "周一",
+      "sourcePinyin": null,
+      "speaker": "Congcong",
+      "source": "Shtooka cmn-balm-congcong",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/",
+      "sourceUrl": "https://fsi-languages.yojik.eu/audiocollections/detailled/cmn-balm-congcong/mp3/cmn-fcbdcb34.mp3",
+      "sourcePage": null,
+      "sourceIndexFile": "cmn-fcbdcb34.mp3",
+      "sourceTitle": null,
+      "sourceSha1": null,
+      "archivePath": "recordings/tone-changes-0b70f2a8a87e11f8.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 12328,
+      "sha256": "0b70f2a8a87e11f8f2d5621f969e746e59cfb68feedf8778cb43ce840dd16aae",
+      "gitBlob": "e839c954a74f4713c59c49ab82709f30cf6a5471",
+      "transformation": "none; original downloaded bytes",
+      "ownerListeningConfirmed": false,
+      "eligibleBySourceReading": false,
+      "mediaProbe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_rate": "44100",
+            "channels": 1,
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "duration": "1.450000"
+        }
+      },
+      "sourceIndexArchivePath": "sources/cmn-balm-congcong-index.xml",
+      "uploadCommand": [
+        "lovable-assets",
+        "create",
+        "--file",
+        "recordings/tone-changes-0b70f2a8a87e11f8.mp3",
+        "--filename",
+        "tone-changes-0b70f2a8a87e11f8.mp3"
+      ],
+      "saveUploadResponseAs": "uploads/0b70f2a8a87e11f8.json"
+    },
+    {
+      "clipId": "45f8865ea311b970",
+      "recordedHeadword": "十一",
+      "sourcePinyin": null,
+      "speaker": "Shangkuanlc",
+      "source": "Wikimedia Commons / Lingua Libre / Shangkuanlc",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/LL-Q727694_%28cmn%29-Shangkuanlc-%E5%8D%81%E4%B8%80.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:LL-Q727694_(cmn)-Shangkuanlc-%E5%8D%81%E4%B8%80.wav",
+      "sourceIndexFile": null,
+      "sourceTitle": "File:LL-Q727694 (cmn)-Shangkuanlc-十一.wav",
+      "sourceSha1": "02c96e3bd69d781a420b47cc13ead1ffc5734659",
+      "archivePath": "recordings/tone-changes-45f8865ea311b970.wav",
+      "mimeType": "audio/wav",
+      "bytes": 86572,
+      "sha256": "45f8865ea311b970eb711e48db5b249b8bf8fa3adec2a27fb28fa5b0842d72ed",
+      "gitBlob": "ff5f2c687e1e9ee4de861a118248e6eb7bb96d6d",
+      "transformation": "none; original downloaded bytes",
+      "ownerListeningConfirmed": false,
+      "eligibleBySourceReading": false,
+      "mediaProbe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "0.901333"
+        }
+      },
+      "uploadCommand": [
+        "lovable-assets",
+        "create",
+        "--file",
+        "recordings/tone-changes-45f8865ea311b970.wav",
+        "--filename",
+        "tone-changes-45f8865ea311b970.wav"
+      ],
+      "saveUploadResponseAs": "uploads/45f8865ea311b970.json"
+    },
+    {
+      "clipId": "455ff00b0e35270c",
+      "recordedHeadword": "第一",
+      "sourcePinyin": null,
+      "speaker": "CanonNi",
+      "source": "Wikimedia Commons / Lingua Libre / CanonNi",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/LL-Q9192_%28cmn%29-CanonNi-%E7%AC%AC%E4%B8%80.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-CanonNi-%E7%AC%AC%E4%B8%80.wav",
+      "sourceIndexFile": null,
+      "sourceTitle": "File:LL-Q9192 (cmn)-CanonNi-第一.wav",
+      "sourceSha1": "7b812a325960840d4b65a74c3c70660c06836301",
+      "archivePath": "recordings/tone-changes-455ff00b0e35270c.wav",
+      "mimeType": "audio/wav",
+      "bytes": 86828,
+      "sha256": "455ff00b0e35270c623e70513eb0ffc4d7c587d21fe2ec22b6b5af2ea3dfe12f",
+      "gitBlob": "e638789931344b9e75ecc0f168e035b55eb299c8",
+      "transformation": "none; original downloaded bytes",
+      "ownerListeningConfirmed": false,
+      "eligibleBySourceReading": false,
+      "mediaProbe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "0.904000"
+        }
+      },
+      "uploadCommand": [
+        "lovable-assets",
+        "create",
+        "--file",
+        "recordings/tone-changes-455ff00b0e35270c.wav",
+        "--filename",
+        "tone-changes-455ff00b0e35270c.wav"
+      ],
+      "saveUploadResponseAs": "uploads/455ff00b0e35270c.json"
+    }
+  ],
+  "entries": [
+    {
+      "entryId": "adb307ca-efca-573b-b6c7-3d426a55c814",
+      "vocabularyPart": "src/data/vocabulary/level-7-part-1.json",
+      "ownerSection": "Longer third-tone chains",
+      "expectedEntry": {
+        "id": "adb307ca-efca-573b-b6c7-3d426a55c814",
+        "simplified": "导火索",
+        "traditional": null,
+        "entryKind": "word",
+        "hskLevel": 7,
+        "pinyinDisplay": "dǎohuǒsuǒ",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "导",
+            "pinyin": "dǎo",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "火",
+            "pinyin": "huǒ",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "索",
+            "pinyin": "suǒ",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "fuse (for explosive)"
+        ],
+        "audio": null
+      },
+      "clipId": null,
+      "status": "no-confirmed-reusable-source",
+      "attachmentTemplate": null
+    },
+    {
+      "entryId": "865ff8a5-3a09-5610-9ed2-c987fa2f73d1",
+      "vocabularyPart": "src/data/vocabulary/unlevelled.json",
+      "ownerSection": "Longer third-tone chains",
+      "expectedEntry": {
+        "id": "865ff8a5-3a09-5610-9ed2-c987fa2f73d1",
+        "simplified": "有史以来",
+        "traditional": "有史以來",
+        "entryKind": "word",
+        "hskLevel": null,
+        "pinyinDisplay": "yǒu shǐ yǐ lái",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "有",
+            "pinyin": "yǒu",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "史",
+            "pinyin": "shǐ",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "以",
+            "pinyin": "yǐ",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "来",
+            "pinyin": "lái",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "since the beginning of history"
+        ],
+        "audio": null
+      },
+      "clipId": null,
+      "status": "no-confirmed-reusable-source",
+      "attachmentTemplate": null
+    },
+    {
+      "entryId": "58e52431-72a0-5570-a1e1-3fcb3f30fe17",
+      "vocabularyPart": "src/data/vocabulary/level-5.json",
+      "ownerSection": "The tone of 一 · stays 1",
+      "expectedEntry": {
+        "id": "58e52431-72a0-5570-a1e1-3fcb3f30fe17",
+        "simplified": "单一",
+        "traditional": null,
+        "entryKind": "word",
+        "hskLevel": 5,
+        "pinyinDisplay": "dānyī",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "单",
+            "pinyin": "dān",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "一",
+            "pinyin": "yī",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "single"
+        ],
+        "audio": null
+      },
+      "clipId": null,
+      "status": "no-confirmed-reusable-source",
+      "attachmentTemplate": null
+    },
+    {
+      "entryId": "98bbcb78-785b-595b-b76c-e6f8e4ba275c",
+      "vocabularyPart": "src/data/vocabulary/level-7-part-2.json",
+      "ownerSection": "The tone of 一 · stays 1",
+      "expectedEntry": {
+        "id": "98bbcb78-785b-595b-b76c-e6f8e4ba275c",
+        "simplified": "如一",
+        "traditional": null,
+        "entryKind": "word",
+        "hskLevel": 7,
+        "pinyinDisplay": "rúyī",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "如",
+            "pinyin": "rú",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "一",
+            "pinyin": "yī",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "consistent",
+          "the same",
+          "unvarying"
+        ],
+        "audio": null
+      },
+      "clipId": null,
+      "status": "no-confirmed-reusable-source",
+      "attachmentTemplate": null
+    },
+    {
+      "entryId": "ab409f43-3d58-54be-b8ed-4a77c446ff80",
+      "vocabularyPart": "src/data/vocabulary/level-7-part-3.json",
+      "ownerSection": "The tone of 一 · stays 1",
+      "expectedEntry": {
+        "id": "ab409f43-3d58-54be-b8ed-4a77c446ff80",
+        "simplified": "逐一",
+        "traditional": null,
+        "entryKind": "word",
+        "hskLevel": 7,
+        "pinyinDisplay": "zhúyī",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "逐",
+            "pinyin": "zhú",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "一",
+            "pinyin": "yī",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "one by one"
+        ],
+        "audio": null
+      },
+      "clipId": null,
+      "status": "no-confirmed-reusable-source",
+      "attachmentTemplate": null
+    },
+    {
+      "entryId": "073992b0-1156-5708-aa70-ef4cdd12877e",
+      "vocabularyPart": "src/data/vocabulary/unlevelled.json",
+      "ownerSection": "The tone of 一 · stays 1",
+      "expectedEntry": {
+        "id": "073992b0-1156-5708-aa70-ef4cdd12877e",
+        "simplified": "第一",
+        "traditional": "第一",
+        "entryKind": "word",
+        "hskLevel": null,
+        "pinyinDisplay": "dì yī",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "第",
+            "pinyin": "dì",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "一",
+            "pinyin": "yī",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "first",
+          "most important; primary; foremost"
+        ],
+        "audio": null
+      },
+      "clipId": "455ff00b0e35270c",
+      "status": "held-for-owner-listening",
+      "attachmentTemplate": null
+    },
+    {
+      "entryId": "75a09c9b-9d77-513f-9407-37eb2e4952b6",
+      "vocabularyPart": "src/data/vocabulary/unlevelled.json",
+      "ownerSection": "The tone of 一 · stays 1",
+      "expectedEntry": {
+        "id": "75a09c9b-9d77-513f-9407-37eb2e4952b6",
+        "simplified": "之一",
+        "traditional": "之一",
+        "entryKind": "word",
+        "hskLevel": null,
+        "pinyinDisplay": "zhī yī",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "之",
+            "pinyin": "zhī",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "一",
+            "pinyin": "yī",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "one of (sth)",
+          "one out of a multitude",
+          "one (third, quarter, percent etc)"
+        ],
+        "audio": null
+      },
+      "clipId": "ed378ee52d4917b1",
+      "status": "source-reading-match-awaiting-upload",
+      "attachmentTemplate": {
+        "recordingKind": "word",
+        "source": "Shtooka cmn-caen-tan",
+        "speaker": "Yue Tan",
+        "license": "CC BY-SA 3.0 US",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/",
+        "reading": "zhī yī"
+      }
+    },
+    {
+      "entryId": "70c24b6b-2c2c-5006-989d-2ecddf498a3d",
+      "vocabularyPart": "src/data/vocabulary/unlevelled.json",
+      "ownerSection": "The tone of 一 · stays 1",
+      "expectedEntry": {
+        "id": "70c24b6b-2c2c-5006-989d-2ecddf498a3d",
+        "simplified": "周一",
+        "traditional": "週一",
+        "entryKind": "word",
+        "hskLevel": null,
+        "pinyinDisplay": "Zhōu yī",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "周",
+            "pinyin": "Zhōu",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "一",
+            "pinyin": "yī",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "Monday"
+        ],
+        "audio": null
+      },
+      "clipId": "0b70f2a8a87e11f8",
+      "status": "held-for-owner-listening",
+      "attachmentTemplate": null
+    },
+    {
+      "entryId": "2fee2f32-0c18-59e2-8653-ce2ba2512ff9",
+      "vocabularyPart": "src/data/vocabulary/unlevelled.json",
+      "ownerSection": "The tone of 一 · stays 1",
+      "expectedEntry": {
+        "id": "2fee2f32-0c18-59e2-8653-ce2ba2512ff9",
+        "simplified": "十一",
+        "traditional": "十一",
+        "entryKind": "word",
+        "hskLevel": null,
+        "pinyinDisplay": "Shí Yī",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "十",
+            "pinyin": "Shí",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "一",
+            "pinyin": "Yī",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "PRC National Day (October 1st)"
+        ],
+        "audio": null
+      },
+      "clipId": "45f8865ea311b970",
+      "status": "held-for-owner-listening",
+      "attachmentTemplate": null
+    },
+    {
+      "entryId": "f3d149ef-8d9c-53e3-9aaf-ed9ccbbbe638",
+      "vocabularyPart": "src/data/vocabulary/unlevelled.json",
+      "ownerSection": "The tone of 一 · stays 1",
+      "expectedEntry": {
+        "id": "f3d149ef-8d9c-53e3-9aaf-ed9ccbbbe638",
+        "simplified": "十一",
+        "traditional": "十一",
+        "entryKind": "word",
+        "hskLevel": null,
+        "pinyinDisplay": "shí yī",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "十",
+            "pinyin": "shí",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "一",
+            "pinyin": "yī",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "eleven",
+          "11"
+        ],
+        "audio": null
+      },
+      "clipId": "45f8865ea311b970",
+      "status": "held-for-owner-listening",
+      "attachmentTemplate": null
+    },
+    {
+      "entryId": "bbeeadbe-8687-56f2-8b4d-5bd4533cc5c0",
+      "vocabularyPart": "src/data/vocabulary/level-7-part-1.json",
+      "ownerSection": "Neutral 不",
+      "expectedEntry": {
+        "id": "bbeeadbe-8687-56f2-8b4d-5bd4533cc5c0",
+        "simplified": "巴不得",
+        "traditional": null,
+        "entryKind": "word",
+        "hskLevel": 7,
+        "pinyinDisplay": "bābudé",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "巴",
+            "pinyin": "bā",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "不",
+            "pinyin": "bu",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "得",
+            "pinyin": "dé",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "(coll.) to be eager for",
+          "to long for",
+          "to look forward to"
+        ],
+        "audio": null
+      },
+      "clipId": null,
+      "status": "no-confirmed-reusable-source",
+      "attachmentTemplate": null
+    },
+    {
+      "entryId": "3198167c-cca6-5797-b4c1-5ec97dd04049",
+      "vocabularyPart": "src/data/vocabulary/level-7-part-1.json",
+      "ownerSection": "Neutral 不",
+      "expectedEntry": {
+        "id": "3198167c-cca6-5797-b4c1-5ec97dd04049",
+        "simplified": "动不动",
+        "traditional": null,
+        "entryKind": "word",
+        "hskLevel": 7,
+        "pinyinDisplay": "dòngbudòng",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "动",
+            "pinyin": "dòng",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "不",
+            "pinyin": "bu",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "动",
+            "pinyin": "dòng",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "(typically followed by 就[jiu4]) apt to (lose one's temper, catch a cold etc)",
+          "at the drop of a hat"
+        ],
+        "audio": null
+      },
+      "clipId": null,
+      "status": "no-confirmed-reusable-source",
+      "attachmentTemplate": null
+    },
+    {
+      "entryId": "c4c62b8c-e1a8-5042-acba-f0aa83f07d58",
+      "vocabularyPart": "src/data/vocabulary/level-7-part-1.json",
+      "ownerSection": "Neutral 不",
+      "expectedEntry": {
+        "id": "c4c62b8c-e1a8-5042-acba-f0aa83f07d58",
+        "simplified": "过不去",
+        "traditional": null,
+        "entryKind": "word",
+        "hskLevel": 7,
+        "pinyinDisplay": "guòbuqù",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "过",
+            "pinyin": "guò",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "不",
+            "pinyin": "bu",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "去",
+            "pinyin": "qù",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "to make life difficult for",
+          "to embarrass",
+          "unable to make it through"
+        ],
+        "audio": null
+      },
+      "clipId": null,
+      "status": "no-confirmed-reusable-source",
+      "attachmentTemplate": null
+    },
+    {
+      "entryId": "302bd2e5-962a-52c7-a6ef-937a2a980857",
+      "vocabularyPart": "src/data/vocabulary/level-7-part-1.json",
+      "ownerSection": "Neutral 不",
+      "expectedEntry": {
+        "id": "302bd2e5-962a-52c7-a6ef-937a2a980857",
+        "simplified": "划不来",
+        "traditional": null,
+        "entryKind": "word",
+        "hskLevel": 7,
+        "pinyinDisplay": "huábulái",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "划",
+            "pinyin": "huá",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "不",
+            "pinyin": "bu",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "来",
+            "pinyin": "lái",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "not worth it"
+        ],
+        "audio": null
+      },
+      "clipId": null,
+      "status": "no-confirmed-reusable-source",
+      "attachmentTemplate": null
+    },
+    {
+      "entryId": "4860178a-15cd-51de-93fb-006e935dc205",
+      "vocabularyPart": "src/data/vocabulary/level-7-part-2.json",
+      "ownerSection": "Neutral 不",
+      "expectedEntry": {
+        "id": "4860178a-15cd-51de-93fb-006e935dc205",
+        "simplified": "禁不住",
+        "traditional": null,
+        "entryKind": "word",
+        "hskLevel": 7,
+        "pinyinDisplay": "jīnbuzhù",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "禁",
+            "pinyin": "jīn",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "不",
+            "pinyin": "bu",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "住",
+            "pinyin": "zhù",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "can't help it",
+          "can't bear it"
+        ],
+        "audio": null
+      },
+      "clipId": null,
+      "status": "no-confirmed-reusable-source",
+      "attachmentTemplate": null
+    },
+    {
+      "entryId": "56c65431-fb33-5551-9661-0a04be3237e2",
+      "vocabularyPart": "src/data/vocabulary/level-7-part-2.json",
+      "ownerSection": "Neutral 不",
+      "expectedEntry": {
+        "id": "56c65431-fb33-5551-9661-0a04be3237e2",
+        "simplified": "免不了",
+        "traditional": null,
+        "entryKind": "word",
+        "hskLevel": 7,
+        "pinyinDisplay": "miǎnbuliǎo",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "免",
+            "pinyin": "miǎn",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "不",
+            "pinyin": "bu",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "了",
+            "pinyin": "liǎo",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "unavoidable",
+          "can't be avoided"
+        ],
+        "audio": null
+      },
+      "clipId": null,
+      "status": "no-confirmed-reusable-source",
+      "attachmentTemplate": null
+    },
+    {
+      "entryId": "5b9047cf-dbea-5ce2-8cce-c0fc2d93fd62",
+      "vocabularyPart": "src/data/vocabulary/level-7-part-2.json",
+      "ownerSection": "Neutral 不",
+      "expectedEntry": {
+        "id": "5b9047cf-dbea-5ce2-8cce-c0fc2d93fd62",
+        "simplified": "少不了",
+        "traditional": null,
+        "entryKind": "word",
+        "hskLevel": 7,
+        "pinyinDisplay": "shǎobuliǎo",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "少",
+            "pinyin": "shǎo",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "不",
+            "pinyin": "bu",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "了",
+            "pinyin": "liǎo",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "cannot do without",
+          "to be unavoidable",
+          "are bound to be many"
+        ],
+        "audio": null
+      },
+      "clipId": null,
+      "status": "no-confirmed-reusable-source",
+      "attachmentTemplate": null
+    },
+    {
+      "entryId": "1aac4fba-2b96-5df9-9cb2-fd6be1c4b150",
+      "vocabularyPart": "src/data/vocabulary/level-7-part-3.json",
+      "ownerSection": "Neutral 不",
+      "expectedEntry": {
+        "id": "1aac4fba-2b96-5df9-9cb2-fd6be1c4b150",
+        "simplified": "说不上",
+        "traditional": null,
+        "entryKind": "word",
+        "hskLevel": 7,
+        "pinyinDisplay": "shuōbushàng",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "说",
+            "pinyin": "shuō",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "不",
+            "pinyin": "bu",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "上",
+            "pinyin": "shàng",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "to be unable to say or tell",
+          "to not be worth mentioning"
+        ],
+        "audio": null
+      },
+      "clipId": null,
+      "status": "no-confirmed-reusable-source",
+      "attachmentTemplate": null
+    },
+    {
+      "entryId": "6ac2b873-5275-5b58-ac2e-5a5592b6604b",
+      "vocabularyPart": "src/data/vocabulary/unlevelled.json",
+      "ownerSection": "Neutral 不",
+      "expectedEntry": {
+        "id": "6ac2b873-5275-5b58-ac2e-5a5592b6604b",
+        "simplified": "只不过",
+        "traditional": "只不過",
+        "entryKind": "word",
+        "hskLevel": null,
+        "pinyinDisplay": "zhǐ bu guò",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "只",
+            "pinyin": "zhǐ",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "不",
+            "pinyin": "bu",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "过",
+            "pinyin": "guò",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "only; merely; nothing but; no more than",
+          "it's just that ..."
+        ],
+        "audio": null
+      },
+      "clipId": null,
+      "status": "no-confirmed-reusable-source",
+      "attachmentTemplate": null
+    },
+    {
+      "entryId": "bf537b50-2e27-5c69-8b6e-b0da202abde4",
+      "vocabularyPart": "src/data/vocabulary/unlevelled.json",
+      "ownerSection": "Neutral 不",
+      "expectedEntry": {
+        "id": "bf537b50-2e27-5c69-8b6e-b0da202abde4",
+        "simplified": "忍不住",
+        "traditional": "忍不住",
+        "entryKind": "word",
+        "hskLevel": null,
+        "pinyinDisplay": "rěn bu zhù",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "忍",
+            "pinyin": "rěn",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "不",
+            "pinyin": "bu",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "住",
+            "pinyin": "zhù",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "cannot help",
+          "unable to bear"
+        ],
+        "audio": null
+      },
+      "clipId": "85e2dd5654ba4863",
+      "status": "source-reading-match-awaiting-upload",
+      "attachmentTemplate": {
+        "recordingKind": "word",
+        "source": "Shtooka cmn-caen-tan",
+        "speaker": "Yue Tan",
+        "license": "CC BY-SA 3.0 US",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/",
+        "reading": "rěn bu zhù"
+      }
+    },
+    {
+      "entryId": "39cc5c29-eacd-5e22-896a-9ca8cd3ef9e6",
+      "vocabularyPart": "src/data/vocabulary/unlevelled.json",
+      "ownerSection": "Neutral 不",
+      "expectedEntry": {
+        "id": "39cc5c29-eacd-5e22-896a-9ca8cd3ef9e6",
+        "simplified": "想不到",
+        "traditional": "想不到",
+        "entryKind": "word",
+        "hskLevel": null,
+        "pinyinDisplay": "xiǎng bu dào",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "想",
+            "pinyin": "xiǎng",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "不",
+            "pinyin": "bu",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "到",
+            "pinyin": "dào",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "unexpected",
+          "hard to imagine",
+          "it had not occurred to me",
+          "who could have thought that"
+        ],
+        "audio": null
+      },
+      "clipId": null,
+      "status": "no-confirmed-reusable-source",
+      "attachmentTemplate": null
+    },
+    {
+      "entryId": "8c6fc0f3-6e8b-558d-aa9d-981efb00624b",
+      "vocabularyPart": "src/data/vocabulary/unlevelled.json",
+      "ownerSection": "Neutral 不",
+      "expectedEntry": {
+        "id": "8c6fc0f3-6e8b-558d-aa9d-981efb00624b",
+        "simplified": "可不",
+        "traditional": "可不",
+        "entryKind": "word",
+        "hskLevel": null,
+        "pinyinDisplay": "kě bu",
+        "tokens": [
+          {
+            "kind": "hanzi",
+            "text": "可",
+            "pinyin": "kě",
+            "reviewed": false
+          },
+          {
+            "kind": "hanzi",
+            "text": "不",
+            "pinyin": "bu",
+            "reviewed": false
+          }
+        ],
+        "meanings": [
+          "see 可不是[ke3 bu5 shi4]"
+        ],
+        "audio": null
+      },
+      "clipId": null,
+      "status": "no-confirmed-reusable-source",
+      "attachmentTemplate": null
+    }
+  ],
+  "listeningReviewRequired": [
+    {
+      "word": "周一",
+      "speaker": "Congcong",
+      "expectedReading": "Zhōu yī",
+      "question": "Confirm zhōu yī and first-tone 一. Source index has no pinyin."
+    },
+    {
+      "word": "第一",
+      "speaker": "CanonNi",
+      "expectedReading": "dì yī",
+      "question": "Confirm dì yī and first-tone 一. Mandarin language and license metadata do not certify syllable tones."
+    },
+    {
+      "word": "十一",
+      "speaker": "Shangkuanlc",
+      "expectedReading": "shí yī",
+      "question": "Confirm shí yī and first-tone 一. Keep the two exact eleven/National Day IDs separate; the clip does not certify their lexical meanings."
+    }
+  ],
+  "handoverSteps": [
+    "Extract ZIP outside the repository. Read README.md and inspect handover.json. Verify every checksums.json original-byte binding.",
+    "In the authenticated target Lovable project, run apply-recordings.py --repo <repo> --upload. This uploads all five source clips once for playback/review, but never attaches the three held clips.",
+    "Run apply-recordings.py --repo <repo> --write. Only 之一 and 忍不住 may be attached from validated project/size/media-type/CDN pointers. Preserve every other field and any newer/different attachment.",
+    "Retain the source/manifest and returned upload JSONs under importer/data/hsk-audio/tone-changes-handover with its usage README. No media or ZIP in Git.",
+    "Get exact owner listening observations for 周一, 第一 and 十一; bind to the included media SHA-256 and exact IDs before a separately reviewed application change. Do not edit the manifest eligibility flag to bypass review.",
+    "Run preferred-pronunciation overlay, lesson/public/vocabulary summary regeneration, then word-frequency check. If input snapshots differ, first exclude CRLF/LF-only changes; regenerate only expected reviewed-input fingerprints while proving ranks/corpus measurements unchanged.",
+    "Check actual CDN playback and exact relevant Tone changes entries. Keep no-source/held entries unrecorded; do not use TTS as a human recording or build words by stitching syllables.",
+    "Keep the working branch consistent with Lovable. Do not force push or rewrite published history. Remove temporary media only after upload and playback verification."
+  ],
+  "postAttachmentCommands": [
+    "python scripts/import-preferred-pinyin-audio.py --write",
+    "python scripts/generate-lesson-summaries.py",
+    "python scripts/sync-public-data.py",
+    "python scripts/generate-vocabulary-summary.py",
+    "python scripts/import-word-frequency.py --check",
+    "python scripts/import-preferred-pinyin-audio.py --check",
+    "npx tsc --noEmit"
+  ]
+}

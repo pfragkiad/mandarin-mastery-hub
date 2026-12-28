@@ -9,6 +9,15 @@
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
 
+Before pushing the connected branch, fetch all remote branches and check for
+newer Lovable work, including `lovable-sync` when present. A fast-forward GitHub
+push alone does not establish that the active Lovable editor has no newer work.
+Preserve both commit histories when reconciling changes. If Lovable shows its
+recovery dialog, use Decide later while preparing and verifying the combined
+version; recommend Keep repository version only after its saved commit and the
+repository changes are both included. Never resolve that dialog by discarding
+one side's work or rewriting published history.
+
 ## Application architecture
 - Graphical structural-variant identification and visual stand-ins follow the owner's consolidated [rules](importer/data/components/STRUCTURAL_VARIANTS.md), including independently derived evidence tiers as well as exact approvals. This reference supersedes older approval-only or combined-only summaries. Keep Howell's priority, confirmed absence versus unavailable notes, parent-radical agreement and exact occurrence scope across all shared surfaces; never turn derived identifications into owner approvals.
 - Glyph catalogue storage and importer handoff are documented beside the data in [public/data/catalog.md](public/data/catalog.md): section rows live in characters.json, components.json, radicals.json and strokes.json; catalog.json retains shared metadata. Keep the unified browser catalogue and exact record identities.

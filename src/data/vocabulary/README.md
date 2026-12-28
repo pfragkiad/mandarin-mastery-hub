@@ -165,6 +165,11 @@ without a pronunciation match and both non-neutral 呀 candidates remain unattac
 25 reviewed yán slots replace the old quarantined clip. Repeat imports and both
 official-ID validators preserve these additions and every older attachment.
 
+The [Tone changes recording handover](../../../importer/data/hsk-audio/tone-changes-handover/README.md)
+adds exact Yue Tan recordings for 之一 zhī yī and 忍不住 rěn bu zhù. 周一, 第一
+and both 十一 entries remain unrecorded pending listening review; their candidate
+clips and the other 16 unresolved entries are not attached. No lexical fields changed.
+
 The [whole-app reference audit](../../../reports/hsk-current-app-references.md) checks all 5,400 words, 100 lessons, curriculum and neutral-audio bindings. No historical HSK IDs are exported to the browser.
 
 ## Sentence-length revisions

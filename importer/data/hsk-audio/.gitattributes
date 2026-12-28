@@ -4,3 +4,7 @@ cmn-caen-tan-index.xml.bz2 -text
 cmn-caen-tan-readme.txt -text -whitespace
 level6-manifest-1.0.1.json -text
 level*-manifest-*.json -text
+# The archived handover binds original ZIP files by exact bytes, including CRLF
+# source notices and their original whitespace. Never normalize or rehash them.
+tone-changes-handover/* -text
+tone-changes-handover/sources/* -text -whitespace
