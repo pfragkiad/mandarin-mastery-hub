@@ -296,7 +296,7 @@ export function PinyinChart({ data, player, filters, selected, tone: requestedTo
                   onClick={() => { if (playable) { if (player.playing !== soundId(s.base, t)) void player.play(sound(s.base, t)); } else { player.stop(); soundTrail.clear(); onSelect(s.base, t); } }}>
                   <TileToneBadge tone={t} state={state}/>
                 </button> : <TileToneBadge tone={t} state={state}/>}
-                <span className={playable ? '' : 'text-muted-foreground'} lang="zh-Latn-pinyin">{exists || playable ? label : '–'}</span>
+                <span className={playable ? `tone-pair-syllable tone-${t}` : 'text-muted-foreground'} lang="zh-Latn-pinyin">{exists || playable ? label : '–'}</span>
               </span>;
             })}</span>
           </div>;
@@ -418,7 +418,7 @@ export function PinyinPlayerPanel({ data, player, syllable, tone, slow, onSlow, 
         {/* Recorded neutral pitch is contextual even when another tone is selected. */}
         {t === 5 && availableNeutral && <ClickHint content={neutralRecordingHint}><span className="pinyin-tone-neutral-warning" aria-label="Neutral tone in speech"><TriangleAlert size={18} aria-hidden="true"/></span></ClickHint>}
         {!playable && <span className="pinyin-tone-norec" aria-hidden="true"><VolumeX /></span>}
-        <ToneContour tone={t} /><span lang="zh-Latn-pinyin">{toneMark(syllable.base, t)}</span><small>{t === 5 ? 'Neutral' : `Tone ${t}`}</small>
+        <ToneContour tone={t} /><span className={playable ? 'tone-pair-syllable' : undefined} lang="zh-Latn-pinyin">{toneMark(syllable.base, t)}</span><small>{t === 5 ? 'Neutral' : `Tone ${t}`}</small>
       </button>;
     })}</div>
     <SoundPlaybackRow slow={slow} onSlow={onSlow} showSpeed={false}>

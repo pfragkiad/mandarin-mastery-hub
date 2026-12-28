@@ -130,6 +130,12 @@ describe('Sound chart selected-syllable window', () => {
     expect(card?.textContent).toContain('bā');
   });
 
+  it('keeps the detail spelling on the same tone-colour role as the expanded grid', () => {
+    render(<Harness/>);
+    const spelling = screen.getByRole('button', { name: '1st tone: bā' }).querySelector('[lang="zh-Latn-pinyin"]');
+    expect(spelling).toHaveClass('tone-pair-syllable');
+  });
+
   it('never leaves a copy of the card docked inside the chart layout', () => {
     render(<Harness/>);
     expect(document.querySelector('.pinyin-chart-layout > .pinyin-player')).toBeNull();
@@ -158,11 +164,11 @@ describe('Sound chart selected-syllable window', () => {
 
 
 describe('Expanded Sound chart grid', () => {
-  function expandedChart() {
+  function expandedChart(chartData: PinyinData = data) {
     const player = { playing: null, sequencing: false, error: '', play: vi.fn(async () => {}), sequence: vi.fn(async () => {}), stop: vi.fn(), clearError: vi.fn() };
     const onSelect = vi.fn();
     const onExpanded = vi.fn();
-    const view = render(<PinyinChart data={data} player={player} filters={{ q: '', initial: '', final: '' }} tone={null} slow={false} onSlow={() => {}} onSelect={onSelect} onTone={() => {}} onFilters={() => {}} expanded onExpanded={onExpanded}/>);
+    const view = render(<PinyinChart data={chartData} player={player} filters={{ q: '', initial: '', final: '' }} tone={null} slow={false} onSlow={() => {}} onSelect={onSelect} onTone={() => {}} onFilters={() => {}} expanded onExpanded={onExpanded}/>);
     return { player, onSelect, onExpanded, ...view };
   }
 
@@ -196,6 +202,26 @@ describe('Expanded Sound chart grid', () => {
     expect(pa?.querySelectorAll('.pinyin-tile-badge')).toHaveLength(5);
     expect(pa?.querySelector('.tone-1.none')?.closest('button')).toBeNull();
     expect(container.querySelector('button button')).toBeNull();
+  });
+
+  it('uses the detail spelling colour role for every recorded expanded tone', () => {
+    expandedChart({
+      ...data,
+      recordings: {
+        ...data.recordings,
+        ba3: { url: 'https://cdn/ba3.mp3', ms: 400 },
+        ba4: { url: 'https://cdn/ba4.mp3', ms: 400 },
+      },
+      neutral: { ba5: {
+        url: 'https://cdn/ba5.mp3', ms: 400, word: '吧', reading: 'ba', entryId: null,
+        hskIndex: null, source: 'test recording', license: 'test', recordingKind: 'word',
+      } },
+    });
+    const tile = document.querySelector('.pinyin-tile[data-base="ba"]');
+    for (const tone of [1, 2, 3, 4, 5]) {
+      const button = tile?.querySelector(`.pinyin-grid-tone.tone-${tone}`);
+      expect(button?.nextElementSibling).toHaveClass('tone-pair-syllable', `tone-${tone}`);
+    }
   });
 
   it('switches back to Compact through the shared view controls', () => {
