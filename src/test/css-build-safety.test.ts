@@ -21,3 +21,29 @@ it('keeps every translate declaration through the published-build CSS rewrite', 
   expect(checked).toBeGreaterThan(0);
   expect(lost).toEqual([]);
 });
+
+/* A `:has()` written inside another `:has()` is never evaluated: the browser keeps the rule
+   but it can never match, so the surface silently falls back to whatever the plainer rule
+   gives it. That is how the shared pinyin/audio gap rule lost the flashcard answer face,
+   which kept the bare 2px speaker gap. Require every `:has()` to stand on its own. */
+it('keeps every :has() selector out of another :has()', () => {
+  // Blank comment bodies out so prose about `:has()` cannot open or close a selector group,
+  // while every character keeps its offset and the file's line numbers stay true.
+  const css = readFileSync('src/styles.css', 'utf8').replace(/\/\*[\s\S]*?\*\//g, body => body.replace(/[^\n]/g, ' '));
+  const nested: string[] = [];
+  const stack: boolean[] = [];
+  let line = 1;
+  for (let i = 0; i < css.length; i += 1) {
+    const char = css[i];
+    if (char === '\n') { line += 1; continue; }
+    if (css.startsWith(':has(', i)) {
+      stack.push(true);
+      if (stack.filter(Boolean).length > 1) nested.push(`line ${line}: ${css.slice(i, i + 60).split('\n')[0]}`);
+      i += 4;
+      continue;
+    }
+    if (char === '(') { stack.push(false); continue; }
+    if (char === ')') { stack.pop(); continue; }
+  }
+  expect(nested).toEqual([]);
+});

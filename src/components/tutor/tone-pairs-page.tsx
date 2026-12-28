@@ -26,17 +26,17 @@ import { wordRank } from '@/lib/word-frequency';
 //   separate; the draft is labelled as such and nothing here claims listening approval.
 // - Listen first hides every word name and reading (cells, list, card) but keeps the
 //   selected pair/rule visible: a shadowing aid, not a scored quiz.
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
 import { Link } from '@tanstack/react-router';
 import { ArrowDown, ArrowDownRight, ArrowDownToLine, ArrowUp, BookOpen, Minus, Play } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { playRecordingAt, stopRecording, pronunciationRate, type RecordingSettle } from '@/lib/audio';
+import { audioMessage, playRecordingAt, speakTts, stopAllAudio, stopRecording, pronunciationRate, type RecordingSettle } from '@/lib/audio';
 import { words as vocabularyWords } from '@/lib/mandarin';
 import { openDetailsHint } from '@/lib/tile-hints';
 import { usePublishSections } from '@/lib/section-switch';
 import { hasRecording, loadPinyinData, recordingFor, soundId, toneMark, type PinyinData, type Tone } from '@/lib/pinyin-guide';
 import {
-  DEFAULT_PAIR, DEFAULT_RULE, FIRST_TONES, RULE_ORDER, SECOND_TONES, TONE_RULES,
+  DEFAULT_PAIR, DEFAULT_RULE, FIRST_TONES, RULE_ORDER, SECOND_TONES, TONE_RULES, isHalfThird,
   NEUTRAL_PITCH, NEUTRAL_PITCH_LEVEL, neutralPitchFirst, loadTonePairs, matrixPairOrder, matrixFilter, matrixPairMatches, neutralPitchNote, primarySpeakerOnly, pairLabel, pairPool, rulePool, resolveToneRule, selectedExample, toneLabel, tonesChanged, followingToneFilter, followingTonePool,
   type TonePairData, type TonePairExample, type ToneRule, type ToneChangesSearch, type TonePairsSearch,
 } from '@/lib/tone-pairs';
@@ -108,7 +108,7 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
   const [activeCard, setActiveCard] = useState<ActiveToneCard>(null);
   // Each play gets a generation number; a settle from an older play is ignored.
   const generation = useRef(0);
-  const stop = () => { generation.current += 1; chipStop.current(); stopRecording(); setStatus(IDLE); setActiveCard(null); };
+  const stop = () => { generation.current += 1; chipStop.current(); stopAllAudio(); setStatus(IDLE); setActiveCard(null); };
   // The header's Pinyin sounds switcher stops playback before changing page.
   usePublishSections('pinyin-sounds', null, { beforeSwitch: stop });
 
@@ -178,7 +178,7 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
     const keepGridAudio = gridAudioSelection.current === latestSelectionKey.current;
     gridAudioSelection.current = null;
     if (keepGridAudio) return;
-    generation.current += 1; chipStop.current(); stopRecording(); setStatus(IDLE); setActiveCard(null);
+    generation.current += 1; chipStop.current(); stopAllAudio(); setStatus(IDLE); setActiveCard(null);
   }, [selectionKey]);
 
   const play = async () => {
@@ -224,21 +224,36 @@ export function ToneSoundsPage({ mode, search, onChange }: { mode: ToneSoundsMod
       }
     }
     setActiveCard({ row: changed ? 'spoken' : 'written', index: 'all' });
-    const how = await playClip(row.audio.url);
+    if (row.audio) {
+      const how = await playClip(row.audio.url);
+      if (mine !== generation.current) return;
+      setActiveCard(null);
+      // A finished recording leaves no label behind; only a failure says anything.
+      if (how === 'failed') setStatus({ kind: 'error', text: 'The recording could not play. No other voice was used.' });
+      else setStatus(IDLE);
+      return;
+    }
+    // Unrecorded Tone changes examples fall back to Mandarin TTS (owner, 2026-12-28).
+    const ttsResult = await new Promise<ReturnType<typeof speakTts>>(resolve => {
+      let settled = false;
+      let ended = false;
+      let result: ReturnType<typeof speakTts> = { ok: true, candidate: { kind: 'tts', label: 'Browser TTS' } };
+      const done = (result: ReturnType<typeof speakTts>) => { if (!settled) { settled = true; resolve(result); } };
+      result = speakTts(row.headword, rate, () => { ended = true; done(result); }, row.sourceReading);
+      if (!result.ok || ended) done(result);
+      else if (mine === generation.current) setStatus({ kind: 'playing', text: '' });
+    });
     if (mine !== generation.current) return;
     setActiveCard(null);
-    // A finished recording leaves no label behind; only a failure says anything.
-    if (how === 'failed') setStatus({ kind: 'error', text: 'The recording could not play. No other voice was used.' });
+    if (!ttsResult.ok) setStatus({ kind: 'error', text: audioMessage(ttsResult) ?? 'Mandarin speech could not play on this device.' });
     else setStatus(IDLE);
   };
   return <div className="page-enter library-page pinyin-page tone-sounds-page">
     <div className="page-heading library-heading"><div>
       <div className="eyebrow library-eyebrow">PINYIN SOUNDS · {mode === 'pairs' ? 'TONE PAIRS' : 'TONE CHANGES'}</div>
-      <h1 ref={titleRef}>{headings[mode]}{data && <SourceInfo inline className="detail-footnote pinyin-source">
-        {/* Learner note only: source names and credits live in Preferences → License information. */}
-        Each word is one real recording of the whole word, the same one its word card plays.<br/>
-        Syllable chips play the Sound chart’s recordings. Slower pronunciation in Preferences slows them down.
-      </SourceInfo>}</h1>
+      {/* Neither tone title carries a note (owner, 2026-12-28): they told the learner nothing
+          they could act on. Source names and credits live in Preferences → License information. */}
+      <h1 ref={titleRef}>{headings[mode]}</h1>
     </div>{/* Decorative title mark, as on Glyphs (汉字). */}<span className="heading-hanzi" lang="zh-CN" aria-hidden="true">{mode === 'pairs' ? <>声调<span>shēng diào</span></> : <>变调<span>biàn diào</span></>}</span></div>
     {failed ? <div className="record-gap pinyin-absent"><p>The tone pairs couldn’t load. <Button variant="link" size="sm" onClick={() => setAttempt(a => a + 1)}>Try again</Button></p></div>
       : !data || !row ? <p className="library-note">Loading words…</p>
@@ -325,21 +340,26 @@ export function PairMatrix({ data, pair, hidden, search, onFilter, onPick }: { d
           const key = `${first}-${second}`;
           const words = toneExamplesByHsk(pairPool(data, key), vocabularyWords);
           const sample = words[0];
-          // Pairs whose words change tone in speech (today only 3 + 3) get the neon border,
-          // and their tile header shows the change (3 + 3 → 2 + 3).
+          // Keep recorded tone changes in the header; contextual guidance belongs to
+          // the same shared warning hint for every special case, not a border variant.
           const changedWord = words.find(tonesChanged);
           const changes = Boolean(changedWord);
-          // Neutral endings change no tone label, but their pitch depends on the tone before:
-          // a fainter glow than 3 + 3, and the header pictures the recorded description.
+          // Neutral endings keep their tone label and show the recorded pitch description.
           const neutral = second === 5;
+          const halfThird = isHalfThird([first, second]);
           const pitch = neutral ? `Neutral syllable sits ${NEUTRAL_PITCH[first]}` : undefined;
-          return <div key={key} data-filter-match={matrixPairMatches(key, filter.axis, filter.tone)} className={`tone-matrix-cell${pair === key ? ' is-selected' : ''}${changes ? ' is-tone-change' : neutral ? ' is-neutral-pitch' : ''}`} title={changes ? 'Changes tone in speech' : pitch}>
+          const remark = changes ? TONE_RULES.third.detail : halfThird ? TONE_RULES['half-third'].detail
+            : neutral ? TONE_RULES[`neutral-${first}`].detail : null;
+          return <div key={key} data-filter-match={matrixPairMatches(key, filter.axis, filter.tone)} className="tone-matrix-cell">
             <button type="button" data-sound-group={key} className="tone-matrix-cell-trigger" aria-pressed={pair === key} aria-label={`${pairLabel(key)}; ${words.length} words${changes ? '; changes tone in speech' : pitch ? `; ${pitch.toLowerCase()}` : ''}`} onClick={() => {
               // A matrix click is a new grid-originated browsing session. An old word-detail
               // return step must not hide the pair arrows or send Close back to Vocabulary.
               detailTrail.clear();
               onPick(key);
             }}/>
+            {remark && <span className="absolute right-1 top-1 z-10 inline-flex">
+              <SourceInfo inline variant="warning" className="detail-footnote" align="end" label={`Tone pair remark: ${pairLabel(key)}`}>{remark}</SourceInfo>
+            </span>}
             <span className="tone-matrix-code"><span><ToneDigit tone={first} compact/> + <ToneDigit tone={second} compact/></span>{changedWord && <span className="tone-pair-change"> → <ToneDigit tone={changedWord.expectedSpokenTones[0] ?? first} compact/> + <ToneDigit tone={changedWord.expectedSpokenTones[1] ?? second} compact/></span>}{neutral && !changedWord && <NeutralPitchMark first={first}/>}</span>
             {sample && <span className="tone-matrix-example">
               <span className="tone-matrix-word" lang="zh-CN">{hidden ? '••' : sample.headword}</span>
@@ -354,7 +374,7 @@ export function PairMatrix({ data, pair, hidden, search, onFilter, onPick }: { d
         }),
       ])}
     </div>
-    <p className="tone-sounds-helper"><strong>Dictionary tones stay visible.</strong> In the 3 + 3 cell, the first syllable normally rises in speech. A neutral ending has no fixed contour of its own.</p>
+    <p className="tone-sounds-helper"><strong>Dictionary tones stay visible.</strong> In the 3 + 3 cell, the first syllable normally rises in speech. In 3 + 1, 3 + 2 and 3 + 4, it usually stays low without the full rise (half third tone). A neutral ending has no fixed contour of its own.</p>
   </section>;
 }
 
@@ -370,19 +390,23 @@ export function RuleList({ data, rule, onPick }: { data?: TonePairData; rule: To
   };
   return <section className="tone-rule-section" aria-label="Tone changes">
     <h2 className="pinyin-group-title">Common tone changes <span>{RULE_ORDER.length} cases</span></h2>
-    <div className="tone-rule-list">{card('third')}</div>
+    <div className="tone-rule-list">{card('third')}{card('half-third')}{card('third-chain')}</div>
     <section className="tone-rule-subsection" aria-labelledby="tone-change-yi-heading">
-      <h3 id="tone-change-yi-heading" className="pinyin-group-title">The tone of 一 <span>2 cases</span></h3>
-      <p className="tone-sounds-helper">In these common contextual uses, the following syllable determines whether 一 rises to tone 2 or falls to tone 4.</p>
-      <div className="tone-rule-list">{(['yi-2', 'yi-4'] as const).map(card)}</div>
+      <h3 id="tone-change-yi-heading" className="pinyin-group-title">The tone of 一 <span>3 cases</span></h3>
+      <p className="tone-sounds-helper">In common contextual uses, the following syllable determines whether 一 rises to tone 2 or falls to tone 4. Alone, at the end of a word, or when counting, it stays yī.</p>
+      <div className="tone-rule-list">{(['yi-2', 'yi-4', 'yi-1'] as const).map(card)}</div>
     </section>
-    <div className="tone-rule-list">{card('bu')}</div>
+    <section className="tone-rule-subsection" aria-labelledby="tone-change-bu-heading">
+      <h3 id="tone-change-bu-heading" className="pinyin-group-title">The tone of 不 <span>2 cases</span></h3>
+      <p className="tone-sounds-helper">Before another fourth tone, 不 rises to tone 2 (bú); before other full tones it stays bù. Between syllables in compounds or A-not-A forms, it becomes neutral.</p>
+      <div className="tone-rule-list">{(['bu', 'bu-neutral'] as const).map(card)}</div>
+    </section>
     <section className="tone-rule-subsection" aria-labelledby="tone-change-neutral-heading">
       <h3 id="tone-change-neutral-heading" className="pinyin-group-title">The neutral tone <span>4 cases</span></h3>
       <p className="tone-sounds-helper">A neutral syllable is short and light, with no fixed contour of its own. Its relative pitch depends on the full tone before it.</p>
       <div className="tone-rule-list">{(['neutral-1', 'neutral-2', 'neutral-3', 'neutral-4'] as const).map(card)}</div>
     </section>
-    <p className="tone-sounds-helper"><strong>Speech has context.</strong> A third tone often stays low before a non-third tone. Longer third-tone chains depend on phrasing. This small sample does not cover every exception or regional pattern.</p>
+    <p className="tone-sounds-helper"><strong>Speech has context.</strong> Longer third-tone chains depend on phrasing. This small sample does not cover every exception or regional pattern.</p>
   </section>;
 }
 
@@ -433,13 +457,13 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
       <ToneContour tone={t} neutralLevel={pitched && neutralFirst ? NEUTRAL_PITCH_LEVEL[neutralFirst] : undefined}/><small>{pitched && neutralFirst ? `Neutral · ${NEUTRAL_PITCH[neutralFirst]}` : toneCaption(t)}</small>{!hidden && <span className="pinyin tone-row-reading" lang="zh-Latn-pinyin">{syllables[i]}</span>}
     </button>;
   });
-  const groupTitle = mode === 'changes' && row.rule && row.rule !== 'third'
+  const groupTitle = mode === 'changes' && (row.rule === 'yi' || row.rule === 'bu')
     ? <>{TONE_RULES[row.rule].symbol} + {toneCaption(row.citationTones[1] ?? 5).toLowerCase()}</>
     : toneLabel(row.citationTones);
   const description = changed
     ? `${toneLabel(row.citationTones)} → ${toneLabel(row.expectedSpokenTones)} · Expected in speech · draft`
     : neutralPitchNote(row) ? `Dictionary tones: ${toneLabel(row.citationTones)} · ${neutralPitchNote(row)}`
-    : `Dictionary tones: ${toneLabel(row.citationTones)}`;
+    : `Dictionary tones: ${toneLabel(row.citationTones)}${isHalfThird(row.citationTones) ? ` · ${TONE_RULES['half-third'].detail}` : ''}`;
   const selectedRecord = row.vocabularyEntryId ? wordsById.get(row.vocabularyEntryId) : undefined;
   const selectedWord: HintWord | null = selectedRecord ? toSentenceWord(selectedRecord) : null;
   // Keep the selected word beside the group title; use the same exact-form hints
@@ -507,7 +531,7 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
                     card still ignores the button afterward; onAudioPick preserves this new
                     recording through the selection change instead of stopping it. */}
                 <span onClick={() => onAudioPick(example.id)}>
-                  <ExamplePronunciation request={{ text: example.headword, audio: example.audio }} label={hidden ? `recording ${index + 1}` : example.headword}/>
+                  <ExamplePronunciation request={{ text: example.headword, audio: example.audio, reading: example.sourceReading }} label={hidden ? `recording ${index + 1}` : example.headword}/>
                 </span>
               </span></span>
               {!hidden && <SmallGridMeaning text={example.english}/>}
@@ -522,25 +546,25 @@ function PracticeCard({ row, pool, mode, hidden, status, activeCard, onPlay, onP
       <div className="tone-pair-hero">
         <div className="tone-pair-contour-row" aria-label={`Dictionary tones: ${toneLabel(row.citationTones)}`}>
           <span className="eyebrow">Written</span>
-          <div className="tone-pair-hero-group">{toneTiles(row.citationTones, row.citationSyllables)}</div>
+          <div className="tone-pair-hero-group" style={{ '--tone-syllables': row.citationTones.length } as CSSProperties}>{toneTiles(row.citationTones, row.citationSyllables)}</div>
         </div>
         {changed && <>
           <span className="tone-pair-spoken-sep"><ArrowDown size={12} aria-hidden="true"/>becomes</span>
           <div className="tone-pair-contour-row" aria-label={`Expected in speech: ${toneLabel(row.expectedSpokenTones)}`}>
             <span className="eyebrow">Spoken <SourceInfo inline className="detail-footnote">Expected in speech · draft. These contours are teaching labels, not listening-reviewed; playback uses the selected word’s unchanged whole-word recording.</SourceInfo></span>
-            <div className="tone-pair-hero-group">{toneTiles(row.expectedSpokenTones, row.expectedSpokenSyllables, true)}</div>
+            <div className="tone-pair-hero-group" style={{ '--tone-syllables': row.expectedSpokenTones.length } as CSSProperties}>{toneTiles(row.expectedSpokenTones, row.expectedSpokenSyllables, true)}</div>
           </div>
         </>}
         {!changed && neutralFirst && <>
           <span className="tone-pair-spoken-sep"><ArrowDown size={12} aria-hidden="true"/>becomes</span>
           <div className="tone-pair-contour-row" aria-label={`Expected in speech: neutral syllable ${NEUTRAL_PITCH[neutralFirst]}`}>
             <span className="eyebrow">Spoken <SourceInfo inline className="detail-footnote">Expected in speech · draft. The tones keep their labels; only the height of the neutral syllable is described, and it is not listening-reviewed. Playback uses the selected word’s unchanged whole-word recording.</SourceInfo></span>
-            <div className="tone-pair-hero-group">{toneTiles(row.citationTones, row.citationSyllables, true)}</div>
+            <div className="tone-pair-hero-group" style={{ '--tone-syllables': row.citationTones.length } as CSSProperties}>{toneTiles(row.citationTones, row.citationSyllables, true)}</div>
           </div>
         </>}
       </div>
       <SoundPlaybackRow slow={slow} onSlow={onSlow} showSpeed={false}>
-        <Button variant="outline" size="sm" className="pinyin-playall" aria-label={`Play ${hidden ? 'the recording' : row.headword}`} title={`Play word · ${row.audio.speaker}`} onClick={onPlay}>
+        <Button variant="outline" size="sm" className="pinyin-playall" aria-label={`Play ${hidden ? 'the recording' : row.headword}`} title={row.audio ? `Play word · ${row.audio.speaker}` : 'Play word · Mandarin speech (no recording)'} onClick={onPlay}>
           <span><Play aria-hidden="true"/>{changed || neutralFirst ? 'Written → Spoken' : 'Play word'}</span>
         </Button>
       </SoundPlaybackRow>

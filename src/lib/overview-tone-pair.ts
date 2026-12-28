@@ -3,7 +3,7 @@ import { isPair, RULE_ORDER, rulePool, type ToneRule, type TonePairData, type To
 /** Use exactly the page's recorded rule pools, including neutral-tone examples. */
 export function recordedDiscoveryChanges(data: Pick<TonePairData, 'examples'>): Map<ToneRule, TonePairExample[]> {
   return new Map(RULE_ORDER.flatMap(rule => {
-    const examples = rulePool(data, rule).filter(row => Boolean(row.audio.url));
+    const examples = rulePool(data, rule).filter(row => Boolean(row.audio?.url));
     return examples.length ? [[rule, examples] as const] : [];
   }));
 }
@@ -24,7 +24,7 @@ export function randomDiscoveryChange(data: Pick<TonePairData, 'examples'>, prev
 export function recordedDiscoveryPairs(data: Pick<TonePairData, 'examples'>): Map<string, TonePairExample[]> {
   const groups = new Map<string, TonePairExample[]>();
   for (const row of data.examples) {
-    if (!row.inPairMatrix || !isPair(row.pair) || !row.audio.url || row.citationTones.length !== 2 || row.pair !== row.citationTones.join('-')) continue;
+    if (!row.inPairMatrix || !isPair(row.pair) || !row.audio?.url || row.citationTones.length !== 2 || row.pair !== row.citationTones.join('-')) continue;
     groups.set(row.pair, [...(groups.get(row.pair) ?? []), row]);
   }
   return groups;

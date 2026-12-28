@@ -270,7 +270,7 @@ export function TypeDrill(props: DrillProps) {
     if (!isScored(verdict)) { setHint(typedPrompts[verdict] ?? ''); return; }
     setHint('');
     // Offer "hear what you typed" only when that exact sound has a recording.
-    setTyped(parsed?.tone && verdict !== 'correct' && findSyllable(props.data, parsed.base) && hasRecording(props.data, parsed.base, parsed.tone) ? sound(parsed.base, parsed.tone) : null);
+    setTyped(parsed?.tone && parsed.tone !== 5 && verdict !== 'correct' && findSyllable(props.data, parsed.base) && hasRecording(props.data, parsed.base, parsed.tone) ? sound(parsed.base, parsed.tone) : null);
     drill.answer(verdict === 'correct', text);
   };
   const verdictNote = result && !result.correct ? (() => { const { verdict, parsed } = checkTyped(result.choice, current!.base, current!.tone); return verdict === 'wrong-tone' ? `Right syllable, wrong tone: you wrote ${toneMark(parsed!.base, parsed!.tone!)}.` : parsed?.tone ? `You wrote ${toneMark(parsed.base, parsed.tone)}.` : null; })() : null;

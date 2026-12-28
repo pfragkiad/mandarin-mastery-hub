@@ -3921,6 +3921,18 @@ html:root .pinyin-tile { min-height: 68px; gap: 8px; }
 html:root .pinyin-tile-base { font-size: 18px; }
 html:root .pinyin-tile-tones { gap: 3px; }
 html:root .pinyin-tile-badge { width: 12px; height: 12px; }
+/* Expanded uses the original badges/palette and the shared audio-control diameter.
+   Five fixed slots never wrap; only the circle buttons intercept the tile's detail link. */
+html:root .pinyin-chart-expanded .pinyin-tiles { grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); }
+html:root .pinyin-chart-expanded .pinyin-tile { min-height: 128px; padding: 16px 12px; gap: 16px; }
+html:root .pinyin-chart-expanded .pinyin-tile-base { font-size: 24px; }
+html:root .pinyin-chart-expanded .pinyin-tile-tones { grid-template-columns: repeat(5, var(--pronunciation-control-size)); gap: 12px; font-size: 12px; color: var(--foreground); }
+html:root .pinyin-chart-expanded .pinyin-tile-badge { width: var(--pronunciation-control-size); height: var(--pronunciation-control-size); }
+.pinyin-grid-tone { position: relative; border-radius: 50%; padding: 0; cursor: pointer; }
+.pinyin-grid-tone:hover { filter: brightness(1.12); }
+.pinyin-grid-tone:focus-visible { outline: 2px solid var(--tone-ink); outline-offset: 3px; }
+.pinyin-chart-expanded .pinyin-tile:has(> button:focus-visible) { outline: 2px solid var(--primary); outline-offset: 2px; }
+
 html:root .pinyin-player { gap: 14px; }
 html:root .pinyin-player-empty { font-size: 21px; }
 html:root .pinyin-player-tip { font-size: 14px; line-height: 1.6; }
@@ -6492,17 +6504,7 @@ html:root .tone-matrix { max-width: 1154px; }
 .tone-matrix-cell-trigger { position: absolute; inset: 0; border: 0; background: transparent; border-radius: inherit; cursor: pointer; z-index: 0; }
 .tone-matrix-cell-trigger:focus-visible { outline: none; }
 .tone-matrix-cell:hover, .tone-matrix-cell:has(.tone-matrix-cell-trigger:focus-visible) { border-color: var(--primary); }
-.tone-matrix-cell.is-selected { border-color: var(--primary); box-shadow: inset 0 0 0 1px var(--primary); }
-/* Pairs that change tone in speech (today only 3 + 3) glow, so the special case is visible before it is selected. */
-.tone-matrix-cell.is-tone-change { border-color: var(--primary); box-shadow: 0 0 10px color-mix(in oklch, var(--primary) 55%, transparent), inset 0 0 6px color-mix(in oklch, var(--primary) 25%, transparent); animation: tone-change-glow 2.4s ease-in-out infinite; }
-.tone-matrix-cell.is-tone-change.is-selected { box-shadow: 0 0 12px color-mix(in oklch, var(--primary) 65%, transparent), inset 0 0 0 1px var(--primary); }
-/* Tone + neutral: no label changes, only the neutral syllable's pitch. Its glow uses the neutral tone's grey (not the 3 + 3 green), steady and still weaker than that pulsing one. */
-.tone-matrix-cell.is-neutral-pitch { --neutral-pitch-glow: var(--muted-foreground); border-color: color-mix(in oklch, var(--neutral-pitch-glow) 65%, var(--border)); box-shadow: 0 0 8px color-mix(in oklch, var(--neutral-pitch-glow) 38%, transparent), inset 0 0 4px color-mix(in oklch, var(--neutral-pitch-glow) 14%, transparent); }
-.tone-matrix-cell.is-neutral-pitch:hover { border-color: var(--neutral-pitch-glow); }
-.tone-matrix-cell.is-neutral-pitch.is-selected { border-color: var(--neutral-pitch-glow); box-shadow: 0 0 10px color-mix(in oklch, var(--neutral-pitch-glow) 48%, transparent), inset 0 0 0 1px var(--neutral-pitch-glow); }
 .tone-neutral-pitch svg { display: inline-block; vertical-align: -2px; }
-@keyframes tone-change-glow { 0%, 100% { box-shadow: 0 0 6px color-mix(in oklch, var(--primary) 40%, transparent), inset 0 0 4px color-mix(in oklch, var(--primary) 18%, transparent); } 50% { box-shadow: 0 0 14px color-mix(in oklch, var(--primary) 70%, transparent), inset 0 0 8px color-mix(in oklch, var(--primary) 32%, transparent); } }
-@media (prefers-reduced-motion: reduce) { .tone-matrix-cell.is-tone-change { animation: none; } }
 .tone-matrix-code { position: relative; z-index: 1; pointer-events: none; display: flex; flex-wrap: wrap; justify-content: center; column-gap: 3px; max-width: 100%; color: var(--muted-foreground); text-align: center; }
 .tone-matrix-code > span { white-space: nowrap; }
 .tone-matrix-code .tone-pair-change { color: var(--muted-foreground); }
@@ -6610,13 +6612,13 @@ html:root .tone-pair-pill { font-size: 13px; padding: 3px 10px; }
 .tone-pair-hero { display: grid; gap: 12px; padding: 4px 0; }
 .tone-pair-contour-row { display: grid; grid-template-columns: 76px minmax(0, 1fr); align-items: center; gap: 12px; }
 .tone-pair-contour-row > .eyebrow { min-width: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
-.tone-pair-hero-group { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.tone-pair-hero-group { display: grid; grid-template-columns: repeat(var(--tone-syllables, 2), minmax(0, 1fr)); gap: 8px; }
 .tone-pair-hero .tone-pair-tile { background: var(--secondary); }
 .tone-pair-hero .tone-pair-tile.is-changed { border-color: var(--rank-gold); box-shadow: inset 0 0 0 1px var(--rank-gold); }
 .tone-pair-hero .tone-pair-tile.is-current { border-color: var(--tone-ink); box-shadow: inset 0 0 0 1px var(--tone-ink); background: color-mix(in oklch, var(--tone-ink) 14%, var(--secondary)); }
 .tone-pair-hero .tone-pair-tile.tone-5.is-current { border-color: var(--primary); box-shadow: inset 0 0 0 1px var(--primary); background: color-mix(in oklch, var(--primary) 14%, var(--secondary)); }
 .tone-row-reading.pinyin { line-height: 1.4; }
-html:root .tone-pair-hero-group { max-width: 344px; }
+html:root .tone-pair-hero-group { max-width: calc(var(--tone-syllables, 2) * 168px + (var(--tone-syllables, 2) - 1) * 8px); }
 html:root .tone-pair-hero .tone-pair-tile { width: 100%; height: auto; min-height: 98px; }
 html:root .tone-row-reading.pinyin { font-size: 14px; }
 .tone-pair-tile-step { display: inline-flex; align-items: center; gap: 8px; }
@@ -7414,13 +7416,16 @@ html:root :is(.example-listen, .decomposition-listen, .practice-listen, .tile-sp
 html:root .catalog-detail-audio-group.catalog-detail-audio-group > :is(button, .tile-speaker, .example-listen, .decomposition-listen, .practice-listen) {
   border: 0; width: 26px; min-width: 26px; height: 26px;
 }
+/* A speaker that is a plain button is matched as `button > .lucide-volume-2`. Writing it as
+   `button:has(> .lucide-volume-2)` inside this `:has()` never matches — a nested `:has()` is
+   not evaluated — so every row whose speaker is a bare button silently kept the bare 2px gap. */
 html:root :is(.word-character .pinyin, .example-pinyin-row, .sentence-pinyin, .lesson-hint-pinyin,
   .lesson-hint-word-pronunciation, .multi-reading-part, .reading-meaning-reading, .decomposition-pronunciation,
   .component-pronunciation, .graphical-structural-reading, .word-strip-reading,
   .daily-hero-pinyin, .discovery-record-pinyin, .flash-pinyin-row,
   .practice-reading, .practice-reading-line, .lesson-term-reading, .finder-hit-pinyin, .howell-glyph-reading):has(>
-  :is(.example-listen, .decomposition-listen, .practice-listen, .tile-speaker,
-    .catalog-detail-audio-group, button:has(> .lucide-volume-2))) {
+  :is(.example-listen, .decomposition-listen, .practice-listen, .tile-speaker, .catalog-detail-audio-group),
+  > button > .lucide-volume-2) {
   column-gap: var(--pronunciation-group-gap);
 }
 html:root .word-character-picker .example-pinyin-row:has(> .word-character-picker-audio) { column-gap: var(--pronunciation-group-gap); }

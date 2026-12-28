@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { createHash, webcrypto } from 'node:crypto';
-import { etymologyTarget, etymologyView, hasAnyOwnEtymologyText, hasOwnEtymologyText, inheritableCounterpart, howellSegments, validateEtymologyTranslations, type EtymologyIndex, type EtymologyRequest, type EtymologyCharacter, type EtymologyEntry } from './etymology';
+import { etymologyNoteText, etymologyTarget, etymologyView, hasAnyOwnEtymologyText, hasOwnEtymologyText, inheritableCounterpart, howellSegments, validateEtymologyTranslations, type EtymologyIndex, type EtymologyRequest, type EtymologyCharacter, type EtymologyEntry } from './etymology';
 
 // Real generated data, read from disk like the browser would fetch it.
 const dir = 'public/data/etymology/';
@@ -160,6 +160,27 @@ describe('source-bound Shuowen English', () => {
     const checked = await validateEtymologyTranslations(input);
     expect(checked.entries[0]?.translation).toBeUndefined();
     expect(checked.entries[0]?.text).toBe('在口所以言也。');
+  });
+});
+
+describe('related-form note wording', () => {
+  it('reads the Unihan traditional-variant code as "Traditional Variant"', () => {
+    expect(etymologyNoteText('Unihan kTraditionalVariant via 为 form 爲')).toBe('Unihan Traditional Variant via 为 form 爲');
+    expect(etymologyNoteText('Unihan kTraditionalVariant form 紬')).toBe('Unihan Traditional Variant form 紬');
+  });
+  it('applies the same rule to the other Unihan field codes', () => {
+    expect(etymologyNoteText('Unihan kSimplifiedVariant form 蒙')).toBe('Unihan Simplified Variant form 蒙');
+    expect(etymologyNoteText('Unihan kZVariant via 鄉 form 鄕')).toBe('Unihan Z Variant via 鄉 form 鄕');
+  });
+  it('leaves notes without a field code exactly as recorded', () => {
+    expect(etymologyNoteText('Traditional variant of 为')).toBe('Traditional variant of 为');
+    expect(etymologyNoteText('')).toBe('');
+  });
+  it('keeps the stored note untouched while the displayed 為 → 爲 note reads readably', () => {
+    const result = view({ recordId: 'Characters:為', glyph: '為' });
+    const note = result?.related.find(item => item.glyph === '爲')?.explanation;
+    expect(note).toBe('Unihan kTraditionalVariant via 为 form 爲');
+    expect(etymologyNoteText(note ?? '')).toBe('Unihan Traditional Variant via 为 form 爲');
   });
 });
 

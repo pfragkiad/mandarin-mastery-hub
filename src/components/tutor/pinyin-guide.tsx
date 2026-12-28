@@ -51,8 +51,8 @@ function PinyinShell({ mode, children, grouping = 'initials' }: { mode: PinyinMo
   return <div className={`page-enter library-page pinyin-page${mode === 'chart' ? '' : ' game-page'}`}>
     <div className="page-heading library-heading"><div><div className="eyebrow library-eyebrow">LISTEN · COMPARE · REPEAT</div><h1 ref={titleRef}>{headings[mode]}{data && <SourceInfo inline className="detail-footnote pinyin-source">
         {/* Learner note only: source names and credits live in Preferences → License information. */}
-        Every sound is a real recording.<br/>
-        Neutral tones are played from whole-word recordings.
+        Every sound is a real recording.
+        {mode === 'chart' && <><br/>Neutral tones are played from whole-word recordings.</>}
       </SourceInfo>}</h1></div>
       {/* Decorative title mark: 拼音 on the Sound chart, 听 on the listening games (like 记/写). */}
       <span className="heading-hanzi" lang="zh-CN" aria-hidden="true">{mode === 'chart' ? <>拼音<span>pīn yīn</span></> : <>听<span>tīng</span></>}</span>
@@ -70,12 +70,13 @@ function PinyinShell({ mode, children, grouping = 'initials' }: { mode: PinyinMo
 }
 
 /** Sound chart page (/pinyin): syllable and tone stay in URL search (s, t). */
-export function PinyinChartPage({ selected, tone, filters, onSelect, onTone, onFilters, grouping, onGrouping }: {
+export function PinyinChartPage({ selected, tone, filters, onSelect, onTone, onFilters, grouping, onGrouping, expanded, onExpanded }: {
   grouping: SoundGrouping; onGrouping: (mode: SoundGrouping) => void;
+  expanded: boolean; onExpanded: (expanded: boolean) => void;
   selected?: string | undefined; tone: Tone | null; filters: ChartFilters;
   onSelect: (base: string | undefined, tone?: Tone) => void; onTone: (tone: Tone | undefined) => void; onFilters: (f: ChartFilters, pick?: { base: string; tone: Tone }) => void;
 }) {
-  return <PinyinShell mode="chart" grouping={grouping}>{ctx => <PinyinChart data={ctx.data} player={ctx.player} filters={filters} selected={selected} tone={tone} slow={ctx.slow} onSlow={ctx.onSlow} onSelect={onSelect} onTone={onTone} onFilters={onFilters} grouping={grouping} onGrouping={onGrouping} />}</PinyinShell>;
+  return <PinyinShell mode="chart" grouping={grouping}>{ctx => <PinyinChart data={ctx.data} player={ctx.player} filters={filters} selected={selected} tone={tone} slow={ctx.slow} onSlow={ctx.onSlow} onSelect={onSelect} onTone={onTone} onFilters={onFilters} grouping={grouping} onGrouping={onGrouping} expanded={expanded} onExpanded={onExpanded} />}</PinyinShell>;
 }
 
 /** One quiz game page (/pinyin/tone-quiz, /pinyin/sound-alikes, /pinyin/type-what-you-hear). */
