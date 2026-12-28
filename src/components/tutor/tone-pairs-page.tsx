@@ -335,7 +335,7 @@ export function PairMatrix({ data, pair, hidden, search, onFilter, onPick }: { d
           const pitch = neutral ? `Neutral syllable sits ${NEUTRAL_PITCH[first]}` : undefined;
           const remark = changes ? TONE_RULES.third.detail : halfThird ? TONE_RULES['half-third'].detail
             : neutral ? TONE_RULES[`neutral-${first}`].detail : null;
-          return <div key={key} data-filter-match={matrixPairMatches(key, filter.axis, filter.tone)} className={`tone-matrix-cell${pair === key ? ' is-selected' : ''}`}>
+          return <div key={key} data-filter-match={matrixPairMatches(key, filter.axis, filter.tone)} className="tone-matrix-cell">
             <button type="button" data-sound-group={key} className="tone-matrix-cell-trigger" aria-pressed={pair === key} aria-label={`${pairLabel(key)}; ${words.length} words${changes ? '; changes tone in speech' : pitch ? `; ${pitch.toLowerCase()}` : ''}`} onClick={() => {
               // A matrix click is a new grid-originated browsing session. An old word-detail
               // return step must not hide the pair arrows or send Close back to Vocabulary.
