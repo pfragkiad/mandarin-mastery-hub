@@ -60,3 +60,10 @@ it('gives a stroke-group heading the same translation rule as its Decomposition 
     unmount();
   }
 });
+
+it('keeps a stroke-group heading free of reading and meaning pills', () => {
+  // Owner rule (2026-12-28): the stroke container stays minimal — gloss only, no "+N" pills.
+  const { container } = render(<ComponentPronunciation glyph="丁" showMeaning/>);
+  expect(container.querySelector('.stroke-component-meaning')?.textContent).toBe('male adult');
+  expect(container.textContent).not.toMatch(/\+\d+ (?:reading|meaning)/);
+});

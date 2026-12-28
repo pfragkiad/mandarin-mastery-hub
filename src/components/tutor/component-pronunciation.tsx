@@ -9,12 +9,13 @@ import { useWorkspace } from './workspace';
 import { contextualRadical } from '@/lib/radical-context';
 import { breakdownMeaning, sharedFormPresentation } from './decomposition-tree';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
-import { CharacterMeaningsBadge, MultiReadingSpeakers, hasReadingOptions } from './reading-speakers';
+import { MultiReadingSpeakers, hasReadingOptions } from './reading-speakers';
 import { MeaningText } from './meaning-text';
 
 /** Keep the recorded gloss intact; offer the shared full-text hint only when the
- * two-line presentation actually clips, including after the group is resized. */
-function StrokeGroupMeaning({ meaning, more }: { meaning: string; more?: React.ReactNode }) {
+ * two-line presentation actually clips, including after the group is resized.
+ * The stroke container stays minimal: no "+N meanings" pill beside the gloss. */
+function StrokeGroupMeaning({ meaning }: { meaning: string }) {
   const ref = useRef<HTMLSpanElement>(null);
   const [clipped, setClipped] = useState(false);
   useEffect(() => {
@@ -30,12 +31,10 @@ function StrokeGroupMeaning({ meaning, more }: { meaning: string; more?: React.R
     return () => observer?.disconnect();
   }, [meaning, clipped]);
   const text = <span ref={ref} className="stroke-component-meaning"><MeaningText text={meaning} qualifierPills="senses"/></span>;
-  // The whole "+N meanings" pill wraps below the text rather than being clipped by its clamp.
-  const withMore = (node: React.ReactNode) => more ? <span className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-1">{node}{more}</span> : node;
-  if (!clipped) return withMore(text);
-  return withMore(<ClickHint content={<p className="tile-tooltip-meaning"><MeaningText text={meaning}/></p>}>
+  if (!clipped) return text;
+  return <ClickHint content={<p className="tile-tooltip-meaning"><MeaningText text={meaning}/></p>}>
     <span className="stroke-component-meaning-hint">{text}</span>
-  </ClickHint>);
+  </ClickHint>;
 }
 
 /** Exact component readings only; optional stroke-heading meanings use the same resolved
@@ -57,16 +56,16 @@ export function ComponentPronunciation({ glyph, position, owner, showMeaning = f
   const pinyin = shared ? shared.pinyin : fallback?.pinyin ?? (exact ? presentation?.reading || '' : '');
   const recording = spoken ? characterRecording(spoken, reading) : null;
   const available = usePronunciationAvailability(Boolean(recording), reading, spoken ?? undefined);
-  // Same text and "+N meanings" pill as this part's Decomposition row (shared rule).
+  // Same text as this part's Decomposition row (shared rule); the stroke container shows
+  // the gloss alone, without the "+N meanings" pill its breakdown row carries.
   const meaning = breakdownMeaning(glyph, shared, fallback, exact ? card : null) || fallback?.meaning || null;
-  const more = meaning && exact && card && !shared && !fallback ? <CharacterMeaningsBadge glyph={glyph} reading={card.pinyin} meaning={card.meaning} kind={card.kind}/> : undefined;
   const translation = showMeaning && pinyin && meaning
-    ? <StrokeGroupMeaning meaning={meaning} more={more}/>
+    ? <StrokeGroupMeaning meaning={meaning}/>
     : null;
   const withMeaning = (pronunciation: React.ReactNode) => translation
     ? <span className="stroke-component-reading-meaning">{pronunciation}{translation}</span>
     : pronunciation;
   // Several recorded readings (" / ") each get their own speaker for that exact reading.
-  if (spoken && reading && pinyin === reading && hasReadingOptions(spoken, reading)) return withMeaning(<span className="component-pronunciation"><MultiReadingSpeakers spoken={spoken} reading={reading} variant="inline"/></span>);
+  if (spoken && reading && pinyin === reading && hasReadingOptions(spoken, reading)) return withMeaning(<span className="component-pronunciation"><MultiReadingSpeakers spoken={spoken} reading={reading} variant="inline" showMoreReadings={!showMeaning}/></span>);
   return withMeaning(<span className="component-pronunciation">{pinyin && <span className="pinyin">{pinyin}</span>}<Button variant="ghost" size="icon" className={`decomposition-listen${recording ? '' : ' audio-tts-only'}`} disabled={!available} aria-label={available ? `Listen to ${spoken ?? glyph}` : `No audio available for ${glyph}`} title={available ? 'Listen to component pronunciation' : 'No recorded component pronunciation'} onClick={() => { if (spoken) void playCharacter(spoken, preferences.slow, reading); }}><AudioPlaybackIcon text={spoken} reading={reading} size={13}/></Button></span>);
 }
