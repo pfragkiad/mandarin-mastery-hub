@@ -1,3 +1,8 @@
+## Source-context word cards
+- [x] Verify 媞媞 uses its context-specific secondary tí reading, not primary shì.
+- [x] Remove repeated own-word scope, offer source-qualified implied pinyin and retain left-aligned unavailable audio.
+- [x] Verify contextual grid/detail cards and narrow/wide Grid/List alignment; test unchanged source records and missing/ambiguous handling. Browser speech requests verified with a simulated Mandarin voice; audible pronunciation was not checked.
+
 # Current request
 ## Tone changes recording handover
 - [x] Validate the uploaded package and attach only the two source-matched recordings (之一, 忍不住); keep 周一, 第一 and both 十一 entries held for listening review.
