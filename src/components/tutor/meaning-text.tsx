@@ -20,7 +20,9 @@ export const maskMeaningHanzi = (text: string) => text.replace(/[\p{Script=Han}\
 export function meaningReadings(text: string, preceding = ''): Array<{ text: string; reading?: string; glyph?: string }> {
   const parts: Array<{ text: string; reading?: string; glyph?: string }> = [];
   let start = 0;
-  for (const match of text.matchAll(/\[([^\[\]\n]+)\]|[（(]([^（）()\n]+)[）)]/g)) {
+  // Do not consume an explanatory parenthesis containing a bracketed reading:
+  // `(short name 渝[Yu2])` must reach the same exact-reading renderer as `渝[Yu2]`.
+  for (const match of text.matchAll(/\[([^\[\]\n]+)\]|[（(]([^（）()\[\]\n]+)[）)]/g)) {
     const raw = (match[1] ?? match[2])?.trim().normalize('NFC');
     if (!raw) continue;
     const numbered = /^(?:[a-züÜvV:]+[1-5][\s'’-]*)+$/i.test(raw);

@@ -28,6 +28,13 @@ describe('meaningParts', () => {
 });
 
 describe('numbered readings in translations', () => {
+  it('formats a numbered reading inside an explanatory parenthesis without changing source text', () => {
+    const text = 'Chongqing municipality (short name 渝[Yu2])';
+    const pieces = meaningReadings(text);
+    expect(pieces.filter(piece => piece.reading)).toEqual([{ text: '[Yu2]', reading: 'yú', glyph: '渝' }]);
+    expect(pieces.map(piece => piece.text).join('')).toBe(text);
+    expect(meaningReadings('（short name 渝[Yu2]）').find(piece => piece.reading)?.reading).toBe('yú');
+  });
   it('converts [he2] to hé and keeps its exact referenced 和', () => {
     const text = 'old variant of 和[he2]';
     expect(meaningReadings(text)).toEqual([{ text: 'old variant of 和' }, { text: '[he2]', reading: 'hé', glyph: '和' }, { text: '' }]);
