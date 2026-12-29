@@ -1,3 +1,8 @@
+## Device-independent self-hosted fonts
+- [x] Put every app-hosted handwritten face before KaiTi/STKaiti and centralize the three style stacks so Preferences buttons and all Hanzi surfaces share the same complete fallbacks.
+- [x] Mirror 426 exact Google WOFF2 sources (18,872,352 bytes) onto the Lovable CDN with five retained OFL notices; remove the root Google stylesheet/preconnects and all runtime Google font URLs.
+- [x] Rebuild/check the complete installed CSS block and all 426 CDN response hashes; 17 focused font/license tests plus both updated stack assertions pass. Browser verified 𥐞碭 at 1280/390px and all three Preferences style buttons, with no Google requests and Tutor Kai Coverage + LXGW WenKai TC selected. Build OK. Self-hosting removes the third-party dependency but does not provide offline support by itself.
+
 ## Sans and print font coverage
 - [x] Generate disjoint matching Extras subsets from full Noto Sans + Plangothic and BabelStone + Jigmo; preserve handwritten forms and existing coverage. 73 sans + 74 print slices total 3,864,692 bytes, loaded only for displayed ranges; every catalogue character has matching style coverage.
 - [x] Independent rebuild verifies exact source/license/subset hashes and installed ranges; all 11 focused font/handoff tests pass. Browser verified actual custom fonts and hints for 𥐞碭, 㺑㺝 and 蠄蟝 in both styles at 1280/390/restored-1280px; all 147 font response hashes match. Compared before/after tile appearance; shared borders, colour, spacing and alignment retained. Build OK; existing nested-button warnings unchanged. Not every catalogue glyph was visually inspected.

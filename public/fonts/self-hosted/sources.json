@@ -1,0 +1,3963 @@
+{
+  "stylesheet": {
+    "url": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+SC:wght@400;500&family=Noto+Serif+SC:wght@400;500&family=LXGW+WenKai+TC&display=swap",
+    "bytes": 608128,
+    "sha256": "8df837f93b28efd6c2b0b2469f714c9b2950e93c8f392516774c144b336d9889"
+  },
+  "fonts": [
+    {
+      "file": "dm-sans-3bfe4586eb9a.woff2",
+      "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6h9Q.woff2",
+      "families": [
+        "DM Sans"
+      ],
+      "bytes": 18228,
+      "sha256": "a5d38fe99f930275684999b462c7123faa063d9e44e73b4b241723d884aa0f49"
+    },
+    {
+      "file": "dm-sans-713ca32c3c8b.woff2",
+      "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2",
+      "families": [
+        "DM Sans"
+      ],
+      "bytes": 36932,
+      "sha256": "9fea608a947e67020c33cad9a6fe3d60c54119dfb8cff87768a8117a15ed7543"
+    },
+    {
+      "file": "lora-0ac8cbc5a930.woff2",
+      "url": "https://fonts.gstatic.com/s/lora/v37/0QIvMX1D_JOuMw77I-NP.woff2",
+      "families": [
+        "Lora"
+      ],
+      "bytes": 21232,
+      "sha256": "c57d9ca3bd42e6bc093badc7744dd2059a78f66a3a4dc6ca40574480c870f553"
+    },
+    {
+      "file": "lora-1cb2e5bc34ca.woff2",
+      "url": "https://fonts.gstatic.com/s/lora/v37/0QIvMX1D_JOuM2T7I-NP.woff2",
+      "families": [
+        "Lora"
+      ],
+      "bytes": 17248,
+      "sha256": "2df52199eac56e2ec7a735e609bb151bdab79422c3e73948f4b6580c66bb5a50"
+    },
+    {
+      "file": "lora-316d2b9253b5.woff2",
+      "url": "https://fonts.gstatic.com/s/lora/v37/0QIvMX1D_JOuM3b7I-NP.woff2",
+      "families": [
+        "Lora"
+      ],
+      "bytes": 29240,
+      "sha256": "a8c4cb778ab6202d22bdea2ccc8d7e7caf802cfe0a7ce37df7b212f82341468f"
+    },
+    {
+      "file": "lora-332e2e554e11.woff2",
+      "url": "https://fonts.gstatic.com/s/lora/v37/0QIvMX1D_JOuMwf7I-NP.woff2",
+      "families": [
+        "Lora"
+      ],
+      "bytes": 23636,
+      "sha256": "0e523e4bc3c6308f002a3208ea2990cb4f64282d4fbb67c12f5726d13b66eef6"
+    },
+    {
+      "file": "lora-37201e51a443.woff2",
+      "url": "https://fonts.gstatic.com/s/lora/v37/0QIvMX1D_JOuMwX7I-NP.woff2",
+      "families": [
+        "Lora"
+      ],
+      "bytes": 8992,
+      "sha256": "98c22de85f6e83bcd6ae1a443e12e256fbc8de7142bec4f76b059f8ff9c2797e"
+    },
+    {
+      "file": "lora-3972e3480bc8.woff2",
+      "url": "https://fonts.gstatic.com/s/lora/v37/0QIhMX1D_JOuMw_LL_tLp_A.woff2",
+      "families": [
+        "Lora"
+      ],
+      "bytes": 21128,
+      "sha256": "45f989df83f3a9f40007d2ecdea98bff248c8767a1a0bbe60e94fb37b605ecee"
+    },
+    {
+      "file": "lora-3ac9c0751ea1.woff2",
+      "url": "https://fonts.gstatic.com/s/lora/v37/0QIhMX1D_JOuMw_LJftLp_A.woff2",
+      "families": [
+        "Lora"
+      ],
+      "bytes": 22972,
+      "sha256": "405b30a5bea8b70446e08e40e5d70b7bf5262ef3c4a9e4f3e4672e079a01a4cd"
+    },
+    {
+      "file": "lora-651ca85fa3f2.woff2",
+      "url": "https://fonts.gstatic.com/s/lora/v37/0QIhMX1D_JOuMw_LXftLp_A.woff2",
+      "families": [
+        "Lora"
+      ],
+      "bytes": 31364,
+      "sha256": "49e796554ee2343f0d7a7f111d5dbc64fc5da47ad7168734e9a2d1f302ef3245"
+    },
+    {
+      "file": "lora-6aacf4f8c2fa.woff2",
+      "url": "https://fonts.gstatic.com/s/lora/v37/0QIvMX1D_JOuMwT7I-NP.woff2",
+      "families": [
+        "Lora"
+      ],
+      "bytes": 20088,
+      "sha256": "2a2d9c22c9863086a23f5013fede1428585321812b25f2662542c39d02967c5e"
+    },
+    {
+      "file": "lora-797af9274050.woff2",
+      "url": "https://fonts.gstatic.com/s/lora/v37/0QIhMX1D_JOuMw_LLvtLp_A.woff2",
+      "families": [
+        "Lora"
+      ],
+      "bytes": 9344,
+      "sha256": "3acfc1db6992c092405884cf12763e512e21229cc040a1eea94549869006736a"
+    },
+    {
+      "file": "lora-7d7da0fe4e25.woff2",
+      "url": "https://fonts.gstatic.com/s/lora/v37/0QIhMX1D_JOuMw_LIftL.woff2",
+      "families": [
+        "Lora"
+      ],
+      "bytes": 40772,
+      "sha256": "d824d807d4d832d12c87932d0b8ec1314dcfd502157a56dee6bb04cf8a3768ae"
+    },
+    {
+      "file": "lora-8b9d5dd7b0b7.woff2",
+      "url": "https://fonts.gstatic.com/s/lora/v37/0QIhMX1D_JOuMw_LT_tLp_A.woff2",
+      "families": [
+        "Lora"
+      ],
+      "bytes": 18892,
+      "sha256": "db2a8b067f0fd836ae1e5155575a1afdb93e7ebc07b4680c4c2438e69e37515f"
+    },
+    {
+      "file": "lora-a7e54face04d.woff2",
+      "url": "https://fonts.gstatic.com/s/lora/v37/0QIhMX1D_JOuMw_LLPtLp_A.woff2",
+      "families": [
+        "Lora"
+      ],
+      "bytes": 27348,
+      "sha256": "b67b0f50d1d03fc36a1b3ded113de24a0ab71b838cc27e493d4f62cea00be99b"
+    },
+    {
+      "file": "lora-ebd7f0a79e32.woff2",
+      "url": "https://fonts.gstatic.com/s/lora/v37/0QIvMX1D_JOuMwr7Iw.woff2",
+      "families": [
+        "Lora"
+      ],
+      "bytes": 37788,
+      "sha256": "ddb8c66035104e233fc024669183aad3738b6daa16deee2ebb1241bd0f98ace1"
+    },
+    {
+      "file": "lxgw-wenkai-tc-033440bee436.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.111.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 76180,
+      "sha256": "4895434f4a346ed289b4bfd645d02adcebe1d4a5d0d17a9f453e8e770434fcb5"
+    },
+    {
+      "file": "lxgw-wenkai-tc-050454fe36a7.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.62.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 40296,
+      "sha256": "cf6e9414cfd438e3cd294428b6197634e17b53dc7a7d808ce07b340c3cb3d065"
+    },
+    {
+      "file": "lxgw-wenkai-tc-05caa0b5e802.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.65.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 53252,
+      "sha256": "c3657a8eab0aaf06bc1c1c5cf429f54b8a7a914c5638e7245916d2cccd7d310e"
+    },
+    {
+      "file": "lxgw-wenkai-tc-0ce00eb0316d.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.92.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 5880,
+      "sha256": "9f0037567a4fa97657b9cc518e686c3d463481c2837e0bb8d1dfd8d904b31e82"
+    },
+    {
+      "file": "lxgw-wenkai-tc-125e25f03a4e.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.102.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 11692,
+      "sha256": "86a20aa839484bff5837ad4066d105ed4558d4e74f0d4f720d562a0d1c577466"
+    },
+    {
+      "file": "lxgw-wenkai-tc-16a0e562c81c.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.12.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 6196,
+      "sha256": "cd7fb44fbb9540e8dd83999bdb75f6fd58bbf6d868cf389a33fe50151d67e6f7"
+    },
+    {
+      "file": "lxgw-wenkai-tc-1775c0ffa419.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.103.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 8916,
+      "sha256": "6345792dd46f9b0481e05a4d70a6e6448fada19f9437e032f101217551973454"
+    },
+    {
+      "file": "lxgw-wenkai-tc-189c439a7291.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.88.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 26500,
+      "sha256": "2829c0ee8e0af8d887dbc6cbd1165d500396ae7de228270ee42bb7128d156de6"
+    },
+    {
+      "file": "lxgw-wenkai-tc-1ad954a39ef5.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb4_uNJ9w.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 17832,
+      "sha256": "1819583a1c255ae6ba05444910220b8a60dc91b1ba45774f023c939c53001d67"
+    },
+    {
+      "file": "lxgw-wenkai-tc-1aebc6fa1390.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.26.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 53568,
+      "sha256": "e5c175dbc746ef9512cfd30cfc600910950ff43a73eff750c5407e9392723fdd"
+    },
+    {
+      "file": "lxgw-wenkai-tc-1d31dc2624f3.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.80.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 43432,
+      "sha256": "a46aee461d53754c5045a84dad5cbd8c94cc719b9f72d5124c654c65aa981ab8"
+    },
+    {
+      "file": "lxgw-wenkai-tc-20530efc50d7.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.64.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 33024,
+      "sha256": "c79f386e0b61d7ece394a3f5ed3987ddf23324cd11c2fb5d71b63f369e31e244"
+    },
+    {
+      "file": "lxgw-wenkai-tc-21abdc82a497.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.85.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 39728,
+      "sha256": "054f1d177ad893c04d58833d2ff4b1c4640b999b4ec16c37e57615f70b530e81"
+    },
+    {
+      "file": "lxgw-wenkai-tc-2215100cda42.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.97.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 1172,
+      "sha256": "8f9e35de6fbcace1e4010b5ac572e8f5875ccb7e00910a02f8d0a761d38f74ad"
+    },
+    {
+      "file": "lxgw-wenkai-tc-22cf56983273.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.49.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 54652,
+      "sha256": "1cedbe18fd3da7f562d8c5f2eb6da65fe10ad0d43984ee116dbbf686f924cee8"
+    },
+    {
+      "file": "lxgw-wenkai-tc-234e77922513.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.33.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 42180,
+      "sha256": "d5d3c95ce66167678349a2651b64bf7d6084341c15958d3bdbbaaa67498c9f5b"
+    },
+    {
+      "file": "lxgw-wenkai-tc-2405e097e5a7.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.39.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 48924,
+      "sha256": "a5f768e014f146c558bcf23212d2acb3671eeb991c37d220b727298898077d2a"
+    },
+    {
+      "file": "lxgw-wenkai-tc-27294d660e18.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.112.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 74260,
+      "sha256": "fc393e8babec48d0e76bc588500e2578fe403e94460dcfcb092cf92204902373"
+    },
+    {
+      "file": "lxgw-wenkai-tc-2a3faa73dde0.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.46.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 45660,
+      "sha256": "3f55c8c706272086f74d03c4d06316a6059c89c43e72f4a8bb2b294a09274fbe"
+    },
+    {
+      "file": "lxgw-wenkai-tc-2e543a82c567.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb4_vLJ9wRZw.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 5024,
+      "sha256": "00518d5a2a5c50365a18f5b45651c903ea2241bdc5dba2aaeccaa0bb5b8a7359"
+    },
+    {
+      "file": "lxgw-wenkai-tc-2ebe17b1d3c8.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.11.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 12776,
+      "sha256": "a79bc8c3de774083d4a21bfc11ccbf4f66f50cefe1c0777d1d952f47a1343840"
+    },
+    {
+      "file": "lxgw-wenkai-tc-32a50d8b82c9.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.36.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 52380,
+      "sha256": "d5954fc38e659e457bb0d6157c541ef059bffc4efcd216cb72cc81b20ed9bce4"
+    },
+    {
+      "file": "lxgw-wenkai-tc-3493941bf443.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.50.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 51120,
+      "sha256": "8d50547520984a8be5564fadfbdd3a75efba70ef3de1d7345964696761488d67"
+    },
+    {
+      "file": "lxgw-wenkai-tc-38b4c77b570d.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.90.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 8860,
+      "sha256": "74c7e00686715c6844dae0ab033b53ea9daa629764e247cb7da5f53e89d33a79"
+    },
+    {
+      "file": "lxgw-wenkai-tc-3cf249a619b8.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.60.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 43900,
+      "sha256": "55546019020bd15bbe183543cc05c47788aca87907a0607ef6febe9fb750ac35"
+    },
+    {
+      "file": "lxgw-wenkai-tc-3df6af06d599.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.34.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 45744,
+      "sha256": "84be32f1561a28b468d029d4311fb17283b92ca45cb48feab6e68c4719836752"
+    },
+    {
+      "file": "lxgw-wenkai-tc-3ef37a077220.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.63.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 35460,
+      "sha256": "2deccafa445fe5f6d67231490250dc789e35a52133875dfae4d2d744c8bf3b9e"
+    },
+    {
+      "file": "lxgw-wenkai-tc-3f170758fec2.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.82.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 45524,
+      "sha256": "ba10bee2575a36fbd0d37c5d7bac67ad6765a18caae3ec00edbf219b968ec90b"
+    },
+    {
+      "file": "lxgw-wenkai-tc-45c5b87d55fd.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.48.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 42380,
+      "sha256": "d04c5b07c5511c5919d9b4c4975852b9d36fda386be18bb48a58d1e1d57ed535"
+    },
+    {
+      "file": "lxgw-wenkai-tc-49fa4406348e.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb4_uOJ9wRZw.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 9944,
+      "sha256": "c292e12f8b9e340f272c57951fa940db850f6d180990c63c4237e981d2d24087"
+    },
+    {
+      "file": "lxgw-wenkai-tc-4ed6496b9f7c.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.55.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 46340,
+      "sha256": "e980f3e3faefa67a0510462495e8037e659cf1d9a99c4cc0eb8dc1f2ec6ab271"
+    },
+    {
+      "file": "lxgw-wenkai-tc-4f469e6d9512.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.41.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 50848,
+      "sha256": "979d89a9d317cc053b6d1cf0bf174d88cf5b802b29b42b5889da6f57513bd89f"
+    },
+    {
+      "file": "lxgw-wenkai-tc-51a720aba5b3.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.4.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 6644,
+      "sha256": "945f0e409c9799460d7680c4e98f28aeba57c44a60874e8fb8bf951eb9a08503"
+    },
+    {
+      "file": "lxgw-wenkai-tc-52aa495d4052.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.96.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 4504,
+      "sha256": "bf0f253de6a1ca2c760f212fda47fdac43e2dfeb425eb8cd2e010a54697221c6"
+    },
+    {
+      "file": "lxgw-wenkai-tc-53ae368cd003.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.116.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 76120,
+      "sha256": "3e4211aadce53da64fa80186ac984b1d72faa26018f989d082afec8f17016b9a"
+    },
+    {
+      "file": "lxgw-wenkai-tc-5f29f382f5c3.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.72.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 39776,
+      "sha256": "3d5845dcef2b3b48460fd3247fc9f20f6a1ff3b28a1522d432e6a6cee00582a4"
+    },
+    {
+      "file": "lxgw-wenkai-tc-6341b8b04dc8.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb4_uCJ9wRZw.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 5316,
+      "sha256": "c72fe616989f3f915940edd5297c67d4a971c7090282f8d0c1113bd269c0d3f7"
+    },
+    {
+      "file": "lxgw-wenkai-tc-64283a0aad99.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.37.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 44768,
+      "sha256": "218ee14836734b0e5a1065514c26176da6d6f9dd6ef340fc5b3c3d7a30ddf1dc"
+    },
+    {
+      "file": "lxgw-wenkai-tc-647ff62ec97e.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.24.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 58816,
+      "sha256": "fb0335bd9604266d00ade57759b79072d9085ed8939fc6433677cdb49bc5f7ab"
+    },
+    {
+      "file": "lxgw-wenkai-tc-69f409384750.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.76.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 40944,
+      "sha256": "5efe1b55667535497148bb65e48bdef10e765b9d351a519511d9a4c7009c668f"
+    },
+    {
+      "file": "lxgw-wenkai-tc-6a695d8a8839.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.42.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 41224,
+      "sha256": "29dd1439736c054e6b56bedfd867e383ad33a27e3280c248974183bdd12804a2"
+    },
+    {
+      "file": "lxgw-wenkai-tc-6b503488464c.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.122.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 63172,
+      "sha256": "89a26e5d01bf11f948eaf79599b44351b9155926e779d284a0f59fe9e3ffda06"
+    },
+    {
+      "file": "lxgw-wenkai-tc-6b821a5b5413.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.81.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 40176,
+      "sha256": "fcb7c089ba2098f3944610f2ffa60d65ea68b2a3622a57f41da92b72bc9cc7f3"
+    },
+    {
+      "file": "lxgw-wenkai-tc-6c9b9f3a711a.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.51.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 42644,
+      "sha256": "f5baf38f580ed1d744c04735ef9617ca5baf7cf41abaa598042850270b5cae73"
+    },
+    {
+      "file": "lxgw-wenkai-tc-6f35adfbabf9.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.67.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 37760,
+      "sha256": "328f297c80eaa7553a020d41a7fbb754edef29e11426c839f3df6390f15dbf51"
+    },
+    {
+      "file": "lxgw-wenkai-tc-744f1bd76f3e.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.114.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 80260,
+      "sha256": "ff0fa0926f3925ffaba51c20770ccd127b7c1587543e348854dacb91709698fb"
+    },
+    {
+      "file": "lxgw-wenkai-tc-7837dd1deb76.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.95.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 9004,
+      "sha256": "47908599247209295e501672dd9611d1e39965cd21b133362b98f4b18ae0187a"
+    },
+    {
+      "file": "lxgw-wenkai-tc-7dbc5326c993.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.119.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 74880,
+      "sha256": "044b927e2984a9b18db2d9563d6719986d052ea530d8bc5e12241c5d334f0a7b"
+    },
+    {
+      "file": "lxgw-wenkai-tc-7f2647ef72e4.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.25.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 57312,
+      "sha256": "bb3c2afe9fb6decf439b0740ed041898b85e3bea3c85f097ea0810302ea37477"
+    },
+    {
+      "file": "lxgw-wenkai-tc-83067131996f.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.68.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 35636,
+      "sha256": "cf8b7a7376b2cd23de060e2df815f43191f93d8519966bbe0331da07a893d3ce"
+    },
+    {
+      "file": "lxgw-wenkai-tc-837e52014f00.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.43.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 55384,
+      "sha256": "d03fb4c5456da71fec5ab147c21d2eb90f1a324d10d5f72dd737f5c21d88f809"
+    },
+    {
+      "file": "lxgw-wenkai-tc-88984d4ef826.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.69.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 36732,
+      "sha256": "c822347af2d002d149feacf689ac5a02dadb7cd3d3d28876f044d01a0624eea7"
+    },
+    {
+      "file": "lxgw-wenkai-tc-8aec17b35b1f.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.73.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 43344,
+      "sha256": "ffbc08b81d96321f3934a787b364a07719971fe008db28fb0d539c066b25ac54"
+    },
+    {
+      "file": "lxgw-wenkai-tc-8ddb5bbbb2c2.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.101.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 2924,
+      "sha256": "1a084ec21a40aab40c54d78051ba801776e2431624530db71fe981ed34a744a7"
+    },
+    {
+      "file": "lxgw-wenkai-tc-8fc53700a26f.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.44.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 41632,
+      "sha256": "ba0626ab664162eebb6d3db75f2035a6b197512ff2670ba65b3bbe21222a22f0"
+    },
+    {
+      "file": "lxgw-wenkai-tc-91a14fe16146.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.32.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 51908,
+      "sha256": "a2bb761d7f2777a2fa101ee4dfeafaacd22ba1903f8aa8aaf0800923e2e3b7b0"
+    },
+    {
+      "file": "lxgw-wenkai-tc-92f7865ec435.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.28.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 45356,
+      "sha256": "50a2935a3cde6489b452e9ea69eb7d91a39e976803ae926a0c04a22605453252"
+    },
+    {
+      "file": "lxgw-wenkai-tc-94e42ccdb283.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.30.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 39472,
+      "sha256": "a7434095f858b84bb7ec9ce50b7b0634a35fd58c55c3865768135fd92ff51752"
+    },
+    {
+      "file": "lxgw-wenkai-tc-95129a99322a.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.79.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 36832,
+      "sha256": "52c657f8f328d45c01c1277e1cfd8ef2946494e67b32d8bb0e6d4769ffc7475e"
+    },
+    {
+      "file": "lxgw-wenkai-tc-96cf1bc21cc7.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.123.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 30420,
+      "sha256": "d706d8c5c8b59c2da354585275b7f77cc81e5904a5f99a5c92cdfb89bd6224a8"
+    },
+    {
+      "file": "lxgw-wenkai-tc-9776e4f1dadb.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.113.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 74264,
+      "sha256": "a5a7dc00eb9cb58f4c5833a7ba51d9f27988f3ffa7c1d550c6273a2e02c66315"
+    },
+    {
+      "file": "lxgw-wenkai-tc-98c05e1f793a.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.56.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 45288,
+      "sha256": "9dc68d2cb6a6d392f823454c983da7d534f06e841a9b58915c95bc173f4af180"
+    },
+    {
+      "file": "lxgw-wenkai-tc-993a2ce49965.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.3.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 10020,
+      "sha256": "b5855c6bb0a4caa17797c7adde84696098b65287e4ae98e70c13363f52e2bc38"
+    },
+    {
+      "file": "lxgw-wenkai-tc-9a396d39f428.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.115.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 77356,
+      "sha256": "39b9678d4f6f57b41d64970771310f5fbea54d29580a4d9ed501c9554e1ca7ca"
+    },
+    {
+      "file": "lxgw-wenkai-tc-9a87904d0910.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.27.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 48788,
+      "sha256": "cb5ff97952da6f288cc65e86e5cc13dc57348ae03866379ceadfd239872ba930"
+    },
+    {
+      "file": "lxgw-wenkai-tc-9acb142b4bf1.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.31.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 43968,
+      "sha256": "2d899b94598674febc75eb016ed2acb353f30f2b70c7002cfe003ba0bad7e906"
+    },
+    {
+      "file": "lxgw-wenkai-tc-9c8ac6fc0198.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.59.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 46596,
+      "sha256": "af714e6898efff7d4ceb6a94113701465023917cab4b239420ccfd07e4661ccb"
+    },
+    {
+      "file": "lxgw-wenkai-tc-9eb3fc2a5489.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.53.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 39704,
+      "sha256": "14d0ad0fc3e6a8286948e971f6dd58ec780fa0306bb9176ae62ffa7bbfb1a2b5"
+    },
+    {
+      "file": "lxgw-wenkai-tc-9f1a4fbcc28a.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb4_uJJ9wRZw.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 8384,
+      "sha256": "2a2027229dceace1f40383ed53ebb2bc33ce18c173ea74b7c50c66284c1d694f"
+    },
+    {
+      "file": "lxgw-wenkai-tc-9f1e786d341d.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.66.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 46044,
+      "sha256": "64a093eede468bc944a0ba2f8efb4402f0b51e6c8033b8e178dc2a4cc828b155"
+    },
+    {
+      "file": "lxgw-wenkai-tc-a20c635c343b.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.94.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 8308,
+      "sha256": "841d1fb39fc420380377090e8cf5a43cc92169782ac823752bfcce83a05ffaf7"
+    },
+    {
+      "file": "lxgw-wenkai-tc-a914fb2bced3.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.106.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 71500,
+      "sha256": "848538d78be0afef249905df83e3acde08ed41fdde8ebfdf13575f7f83e2b49e"
+    },
+    {
+      "file": "lxgw-wenkai-tc-b1d2b4be7fb8.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.108.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 75636,
+      "sha256": "9df47bbd122a22b67a9f1442e09dd9a836af1fa0e2f05d7d9362b44e4d39a6fa"
+    },
+    {
+      "file": "lxgw-wenkai-tc-b25a6f31a679.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb4_uBJ9wRZw.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 6660,
+      "sha256": "24c4dec395fb337064b60ddb326e678c6354fd81519ba664371abca19244a4f6"
+    },
+    {
+      "file": "lxgw-wenkai-tc-b51a650c53e5.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb4_uAJ9wRZw.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 5876,
+      "sha256": "20d911075d50d3fb6d787d7117e624757bf315a116d6b6d40c975ed519c9ca36"
+    },
+    {
+      "file": "lxgw-wenkai-tc-b5e67d023813.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.93.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 8788,
+      "sha256": "2e506e2babebd1c089c6ba64f361cfb21db331244b45a4d324749606d6c407a3"
+    },
+    {
+      "file": "lxgw-wenkai-tc-b6537e9a8179.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.91.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 4360,
+      "sha256": "9d934ec5ef6352b7eea343e0ec151f00ccb0249d6e1c2c81fd6d2911300a9ce4"
+    },
+    {
+      "file": "lxgw-wenkai-tc-b8bf5215863e.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.87.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 31144,
+      "sha256": "2fd73dd9fa500722db4a82f82ee094e0102a77094c29f17226c28e17f71642e0"
+    },
+    {
+      "file": "lxgw-wenkai-tc-b9fa810df115.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.109.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 73772,
+      "sha256": "7b100a0b4029c88fc02e1df119e20c34da524e94d2e65b3143329df25ba4be86"
+    },
+    {
+      "file": "lxgw-wenkai-tc-bc45b0103c44.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.47.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 41456,
+      "sha256": "1aef110d30c8a53d76ae9f7e943bc7984668184ea3effd93ba90d4da63ff8e1e"
+    },
+    {
+      "file": "lxgw-wenkai-tc-c017eecf0c8c.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.61.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 44220,
+      "sha256": "7afe3ef5f70c884ee1f9160a47eab55a479977d9721ff494fc8961fdbcd0441d"
+    },
+    {
+      "file": "lxgw-wenkai-tc-c085316c8923.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.2.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 51892,
+      "sha256": "d6861f28290df4dfc1cd8a136df9ed325d37c3b3c7208f5e86804374d15c3aec"
+    },
+    {
+      "file": "lxgw-wenkai-tc-c44e287bb942.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.77.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 32204,
+      "sha256": "fd9e6354bd68a4e3637a8ba9724019eb02e73c674bf1445bab775acd57a0be1d"
+    },
+    {
+      "file": "lxgw-wenkai-tc-c741b81397b7.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.107.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 74436,
+      "sha256": "1d80acfdd90c29ba95d7e7111524279292ddfe12a9f006cd1939cd9b38939e1b"
+    },
+    {
+      "file": "lxgw-wenkai-tc-c884a47de2b7.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.120.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 75132,
+      "sha256": "54fc2e1d5114b11975d0a77610a0e9395022f0e4f4c0fd543ccc25e4fd96b9cd"
+    },
+    {
+      "file": "lxgw-wenkai-tc-cacb0ee6e9aa.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.86.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 43404,
+      "sha256": "e194839e751848dd5d4bead04e4527815e3cf504108403f5e0977a66cab9e381"
+    },
+    {
+      "file": "lxgw-wenkai-tc-cadf7eef18bc.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.75.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 40568,
+      "sha256": "290c29b0569b42e2f40a85fd931051143c93d992cebb8f59e1b05f5c23f50793"
+    },
+    {
+      "file": "lxgw-wenkai-tc-ccd8b4ed1409.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.1.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 51936,
+      "sha256": "28b79ceeb30a27dbad725924c70bbd5e6b7e7f64be9ca5cc1eeeff38d286e208"
+    },
+    {
+      "file": "lxgw-wenkai-tc-d059a6964168.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.45.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 30820,
+      "sha256": "166763c4128de92b228a5b54bac4cec4cafe0a449adc713796432c74883a5764"
+    },
+    {
+      "file": "lxgw-wenkai-tc-d1ca407ca746.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.29.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 51728,
+      "sha256": "f46f7ae7be335c867cb300385bd4129d36b94351ef3ab3f0732d2058a46febcb"
+    },
+    {
+      "file": "lxgw-wenkai-tc-d22b781b3ce6.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.84.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 30744,
+      "sha256": "d855199681edc16ea963924241723b19a3d35df0abf505a8e48d662f5c2ee66e"
+    },
+    {
+      "file": "lxgw-wenkai-tc-d3ec7f084337.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.40.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 48476,
+      "sha256": "d984bf30992f7e3f7d4812f6652534d9a5fefe4ddd9c9958b62e090b9b7471c1"
+    },
+    {
+      "file": "lxgw-wenkai-tc-d521dfcc614d.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.71.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 43924,
+      "sha256": "4f5ae039f2d3853e170b6b70bc6e9642f99cab6a3ccc7d90030ca297b7ef51dd"
+    },
+    {
+      "file": "lxgw-wenkai-tc-d7ef9a4c040d.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.54.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 35812,
+      "sha256": "736f628c05bd06e7c01519eacd1b3fbecf6449828a683b908452b5feb08d51d8"
+    },
+    {
+      "file": "lxgw-wenkai-tc-dc0c19aa4ea5.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.38.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 39608,
+      "sha256": "0b18a0fa02fa588fe09dba4a5e15af07c88184dd05c24dec1e71688714e0f224"
+    },
+    {
+      "file": "lxgw-wenkai-tc-dc58b12ad6a4.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.117.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 74836,
+      "sha256": "3e53afc17054cb46ef6438c4f69fc18de2e83f65df53c3fffc6642cb0c64395c"
+    },
+    {
+      "file": "lxgw-wenkai-tc-dcc527961645.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb4_uDJ9wRZw.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 37144,
+      "sha256": "1550532d571444bf5ac831596cccb01b07802bb4d3c94aa99ebc36891b135494"
+    },
+    {
+      "file": "lxgw-wenkai-tc-de56bef24ab6.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.74.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 33288,
+      "sha256": "a2f7edffae206f7674a9c1c7ed9fa20240c7e26ec297fe93c10771e5ebb839b7"
+    },
+    {
+      "file": "lxgw-wenkai-tc-de67b9e0004e.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.52.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 45124,
+      "sha256": "ce4a056c4b9a8ea60f6621731af0d8ec9987fd2d75779b49b7199a97728cb4d2"
+    },
+    {
+      "file": "lxgw-wenkai-tc-dedba6097ecf.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.70.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 50748,
+      "sha256": "64e70a408779db2a7ad442940e64d9b7918b24a4fde3ebb6e05071a81c1e3c87"
+    },
+    {
+      "file": "lxgw-wenkai-tc-e33666c361b9.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.105.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 71592,
+      "sha256": "2bbf1ded671da676e6ef53a5629cb9963c257bcee3c246c4693e6042c271af46"
+    },
+    {
+      "file": "lxgw-wenkai-tc-e5fb55143d5d.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.16.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 1172,
+      "sha256": "1161eab83de134eb4e6470c393d5b21faf64b5822232c7ffb8d8bebb94f7c236"
+    },
+    {
+      "file": "lxgw-wenkai-tc-e64d46239001.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.83.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 33340,
+      "sha256": "d518f5446ea14ad96caf5a2a56040cdf7c9ca3e9b0f156fce22f14cd713d5c01"
+    },
+    {
+      "file": "lxgw-wenkai-tc-e689c0ab23ac.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.23.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 35440,
+      "sha256": "3b47f69546040811ef7c36693f305d9180238f1f6a16a254d9b6b0e1dec0e0df"
+    },
+    {
+      "file": "lxgw-wenkai-tc-e7f8ed29251a.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.78.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 53612,
+      "sha256": "41f61b4c743a4d50d424385696215c65d1f3bf01d343370bed8122b4d24ebfe7"
+    },
+    {
+      "file": "lxgw-wenkai-tc-ee8bf4c4333a.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.10.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 9572,
+      "sha256": "81751bed8b4a512ad43f2a9802b059e5c566d5bbc74d4aa152a628813ed144a5"
+    },
+    {
+      "file": "lxgw-wenkai-tc-f07e48f4581c.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.104.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 70724,
+      "sha256": "89e8bf179e9e4b0446381e761cc498a3f76bc3cf714b2bda4d95eca994d19249"
+    },
+    {
+      "file": "lxgw-wenkai-tc-f169002ff3d9.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.121.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 67484,
+      "sha256": "a30516dd718cf3cb4409eea2517834b1949d4628c803ad8e70ec4ae1cbf63b3e"
+    },
+    {
+      "file": "lxgw-wenkai-tc-f38b0e38f801.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.35.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 42572,
+      "sha256": "a0700876e553510587754242b00ee494d8d7900d99e7a40af03884bf7542d237"
+    },
+    {
+      "file": "lxgw-wenkai-tc-f3a82ffbd980.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.57.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 39544,
+      "sha256": "549ed9227ed3e369746c3673b73799a74910c1ace8c4818e26e0b845010b9bed"
+    },
+    {
+      "file": "lxgw-wenkai-tc-f4200bdcfab9.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.89.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 22048,
+      "sha256": "cc8980b93c44b469a37812ecd2d9a323f80b4511a0915e35abb5da2b153c2118"
+    },
+    {
+      "file": "lxgw-wenkai-tc-fa14dcd1bb1b.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.58.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 40716,
+      "sha256": "962bf4035442f1c87be7523ea7bf0c70d28f021108a8ebdd23eeffec0d55e108"
+    },
+    {
+      "file": "lxgw-wenkai-tc-fa551d8a0b0e.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.118.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 42404,
+      "sha256": "d5f6431a90188bb2be4085384aa4d2992051a95594aa3e76f2cb5e0c4c78b06f"
+    },
+    {
+      "file": "lxgw-wenkai-tc-fb34b497b710.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.0.woff2",
+      "families": [
+        "LXGW WenKai TC"
+      ],
+      "bytes": 47128,
+      "sha256": "84bf0b7df68c98fec318e63441176bcd22ca0d79017e0f90ed853f8476bd31c9"
+    },
+    {
+      "file": "lxgw-wenkai-tc-fd8242c9b6a8.woff2",
+      "url": "https://fonts.gstatic.com/s/lxgwwenkaitc/v11/w8gDH20td8wNsI3f40DmtXZb48uPRcYjfVkya1rPVMJ1s2xFdzxf8zbrG4pFHAjgWCOdOe9j.110.woff2",
+      "families": [
+        "LXGW WenKai TC",
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 77700,
+      "sha256": "29f686788335b1a71f0e57c911e25e2d79e137e037a946b13b2f59840594a2d2"
+    },
+    {
+      "file": "noto-sans-sc-008dc87bc808.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.4.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 3764,
+      "sha256": "29634170d5eb07f460a9eb1b2d0ef126ad0b5ef705e4c25191fd5794dc930d4d"
+    },
+    {
+      "file": "noto-sans-sc-020dbfda423c.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.117.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 52228,
+      "sha256": "3d7ced7101c03dfa9bf0e60460a1b91fc6f1166fb33f718506e8110bb12e74a7"
+    },
+    {
+      "file": "noto-sans-sc-0804e3e568e4.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.73.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 39096,
+      "sha256": "92f8b99dc1a79089d18b1684447e31ef62abf48de736555cf5840b781aeb9d56"
+    },
+    {
+      "file": "noto-sans-sc-0939479293f8.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.53.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 43284,
+      "sha256": "13b6821eb6534f1ac72a4bab506de7012bec7fe0b9bb0a73733d5c798dd45e29"
+    },
+    {
+      "file": "noto-sans-sc-0aab735a0f43.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.79.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 41064,
+      "sha256": "db79df334235f3d72cc0a7e625bfee1c3d6a76104af15e0814c4926ceee6188e"
+    },
+    {
+      "file": "noto-sans-sc-0eecef1c612d.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.87.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 7956,
+      "sha256": "40292a14f8f52accb05252b7ec7c68e00f35781d2a726223bec1685eee6312b5"
+    },
+    {
+      "file": "noto-sans-sc-0f742d556c21.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.102.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 60516,
+      "sha256": "4ea85e144cb385ce086b21b307730d3fdb70a587aaf350b12d0c4c2f13e66d27"
+    },
+    {
+      "file": "noto-sans-sc-0f7d1a156ebf.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.64.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 41408,
+      "sha256": "d490960a491521936b84a4be078a9570444960a2dc73c584b802d2c9c8fba1c1"
+    },
+    {
+      "file": "noto-sans-sc-147cccb8afc7.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.21.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 11276,
+      "sha256": "0c5afc8752b151a444ccb3b21d740cc8e429347ea52bd4cf9d22b73937624bbf"
+    },
+    {
+      "file": "noto-sans-sc-15a0363dca6b.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.33.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 47332,
+      "sha256": "02fd273486d8e0c876b3b5d2c3c131b9ce85058196ee3ed77c7d38a7a10e139c"
+    },
+    {
+      "file": "noto-sans-sc-17ac0d8ddd11.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.65.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 41392,
+      "sha256": "086958b9f441a2ba9fca76e9ac4924bc4acb60559bd5620d348c707ff154ee83"
+    },
+    {
+      "file": "noto-sans-sc-1887b427e17e.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.39.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 51616,
+      "sha256": "e73a947fa1fb1a7385e9d654fa0fe7dd8a2241e9b73282f67941c650c94de326"
+    },
+    {
+      "file": "noto-sans-sc-1ae9e94f5afb.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.99.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 9696,
+      "sha256": "6b2d1065f737c83608088c2e241c605683d94c6160121ca976496507ebc6cc94"
+    },
+    {
+      "file": "noto-sans-sc-1d785474a91d.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.77.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 36664,
+      "sha256": "bc249f82f40ec61d6ec096c748603fdb4e946adaf659392b06c6810169e81513"
+    },
+    {
+      "file": "noto-sans-sc-1f018b4b3d76.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.84.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 32516,
+      "sha256": "e1b9b9aee81a74fc4ec19e1709c64a0042d9d898a2f00f6c3b2012564b6a4783"
+    },
+    {
+      "file": "noto-sans-sc-22eb4ecc8843.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.100.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 64376,
+      "sha256": "2c5ddf9cdfad73afb5235e06bc8ed3b5c627849200d673978148700c78f84160"
+    },
+    {
+      "file": "noto-sans-sc-23a12db6ab06.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.103.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 63732,
+      "sha256": "1bfdb1f001006c62434577b60064c3ec0562e4a68191acbc7feeba4b303bf095"
+    },
+    {
+      "file": "noto-sans-sc-260dcaac2795.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.45.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 67436,
+      "sha256": "ea12aaa5635e53eaf7429500be57e9e8a6030e0906f985426412a1303761f77f"
+    },
+    {
+      "file": "noto-sans-sc-28ca83def0ed.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.111.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 62400,
+      "sha256": "aaa67a70f5e8b351c558e32345093fdfd86f089726b3b86d84b58de6a2475104"
+    },
+    {
+      "file": "noto-sans-sc-2cd036d7e3fe.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.51.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 41476,
+      "sha256": "48810df68807cb9a06052daa52495183575373dc1f3294cce7739a6f37ff25cf"
+    },
+    {
+      "file": "noto-sans-sc-2d00c63396e2.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALRKoKIyQ4.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 9896,
+      "sha256": "811e869a2b23ff46086eeff6fa59185bb1aa982f5bcd8d34db51e10ea8e5f7e1"
+    },
+    {
+      "file": "noto-sans-sc-2f4f55ca9684.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.63.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 49052,
+      "sha256": "0897654d316342cdf37bb3d16fcf1a51fdcc38fcf1fb39880b5d3f17e87bf7de"
+    },
+    {
+      "file": "noto-sans-sc-2fe7614bbf4e.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.119.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 76324,
+      "sha256": "09b9fa5a9521fbeccb8267a5abe7443c83cbe25b32eb15b00de316d913235525"
+    },
+    {
+      "file": "noto-sans-sc-346446b4825b.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.62.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 58956,
+      "sha256": "d532c89a0da063c68ce871a7f85fa75448efc3089335e012f107d80618512fd4"
+    },
+    {
+      "file": "noto-sans-sc-35130d6c5e23.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.101.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 58028,
+      "sha256": "a33308bf652e64ac2884bfe830996e933322b939b915bb823fd47383580664ad"
+    },
+    {
+      "file": "noto-sans-sc-3884819a0f36.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.31.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 47084,
+      "sha256": "def5793483c7abc922de654bc16262646c9ae263819e663990b52fd56a3d5d69"
+    },
+    {
+      "file": "noto-sans-sc-3b1044582b08.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.80.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 32448,
+      "sha256": "c9ce6e0654379a2dd291a6f29323ff2d7f06156389ffb3e4d087a9d211887a6b"
+    },
+    {
+      "file": "noto-sans-sc-3d7487b97580.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.25.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 58224,
+      "sha256": "074e6162a8ba4f9cf25881da25ce522bb949c1e2516142746daf85471bc48a9c"
+    },
+    {
+      "file": "noto-sans-sc-434573d50e78.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.76.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 48240,
+      "sha256": "8a31272bf31f9340747866ad1a59ff6073bf92fe802e2ba5a531f6a8aac2a42b"
+    },
+    {
+      "file": "noto-sans-sc-455df3b0261a.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.72.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 46916,
+      "sha256": "71d3da5b2d0e05b8899e271aaa49982fa73a589168be26a8350ff6f79f20bfd7"
+    },
+    {
+      "file": "noto-sans-sc-49e34e804554.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.86.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 33428,
+      "sha256": "55fd1a42ab8ace744691b59c535499ad22b22c7c98b1d69a22fe101a2cd9b0e9"
+    },
+    {
+      "file": "noto-sans-sc-4a681dc68f05.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.109.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 60208,
+      "sha256": "85ebc9985c665dd55346ebc78b93f8d8ef6ff972d78afc288b75d697a242d780"
+    },
+    {
+      "file": "noto-sans-sc-4cc6d8faf042.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.30.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 54416,
+      "sha256": "12acd771479c93c76f064a81447266c349d6a33d2f1893d5413c6303b1156fef"
+    },
+    {
+      "file": "noto-sans-sc-4e734958538f.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALRIIKIyQ4.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 8128,
+      "sha256": "0049f7154dcc3fa0d585f80383b232cb9e497084ee77e10519747d668db3cb55"
+    },
+    {
+      "file": "noto-sans-sc-50fe2c53b85d.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.113.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 58428,
+      "sha256": "40290d98d5c121bdbb1909e39c9c0242eae3a5a88f1bbe302857e525b90056df"
+    },
+    {
+      "file": "noto-sans-sc-5434603ddf2c.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.36.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 41692,
+      "sha256": "21b841e271833161fe5f70a2052399e79faac029667abdcdffe81f260f2ce6b5"
+    },
+    {
+      "file": "noto-sans-sc-5cee4a2a16fc.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.58.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 57468,
+      "sha256": "b4a952b513ca0e1b594a856e5398d1e40d69b0bf220825210955fde747faa8d0"
+    },
+    {
+      "file": "noto-sans-sc-5d251b3f862b.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.34.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 46748,
+      "sha256": "13a18e443a4bf6557e252a63061914ce19c4be018c9b16eaf5c75842ee88baf5"
+    },
+    {
+      "file": "noto-sans-sc-60dd7500d663.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.24.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 62552,
+      "sha256": "fc59757db66129052cd8e4248045f92f8273b37f719be2a058a55859de190a0e"
+    },
+    {
+      "file": "noto-sans-sc-67e74244c1be.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.49.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 52768,
+      "sha256": "2418a76f14f6299b160af41cd283ed529b0030e2448b2ec11895ea5009561e25"
+    },
+    {
+      "file": "noto-sans-sc-6cda5c60dd49.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.35.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 50464,
+      "sha256": "68413e3f3e5b912efd25702281aae9acb37c9920bb7bb941404506ab520add49"
+    },
+    {
+      "file": "noto-sans-sc-6d632346af86.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.38.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 54424,
+      "sha256": "ca375e4a6ecc230333656ad11081b26e6b8f3240f4160e22f75150d4fdddcc9f"
+    },
+    {
+      "file": "noto-sans-sc-6e915a118300.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.114.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 57740,
+      "sha256": "c49b2eb658a0c2d76de9a279945de30bf32acd8fdd6d56cf84aea9c6b14aacae"
+    },
+    {
+      "file": "noto-sans-sc-70262083686c.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.118.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 45992,
+      "sha256": "f26330ce4056382832c0f2a0d7f411e0b4140fc87937e8865d91664410cfb98c"
+    },
+    {
+      "file": "noto-sans-sc-736c6acd5b8d.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALRLoKI.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 24880,
+      "sha256": "cf5346b0747cd71123c8f74da0ad41fc0f63eda07b9d8e0382e00882ae743733"
+    },
+    {
+      "file": "noto-sans-sc-7479da63c88a.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.97.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 2072,
+      "sha256": "7671f7b32d4c5c11ba72df9e6b9a18a6441f863aade2623ac0562ebd34b82bc7"
+    },
+    {
+      "file": "noto-sans-sc-75af5b7267af.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.88.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 7228,
+      "sha256": "008f38db74bc1c346ba8f4d6065dd41d0fe33a4ed2f9909cb880b81c5a3f9334"
+    },
+    {
+      "file": "noto-sans-sc-760de351e10c.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.70.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 42080,
+      "sha256": "8474823a5264bfdee208fd16e2e5f3fe689e8eb18941446678426dc5f1264d19"
+    },
+    {
+      "file": "noto-sans-sc-76c135d30e8d.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.47.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 55972,
+      "sha256": "d5c48bd3b5502918adf253c96909f27be4eda7653fc0254a6564557b516cb2e1"
+    },
+    {
+      "file": "noto-sans-sc-77d331ba8ff8.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.23.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 56700,
+      "sha256": "a8f6664d83439cd5d329e9b35a54fb4d9d3786e80d3eaebbaeac24e3acf950fc"
+    },
+    {
+      "file": "noto-sans-sc-790e5ca8be74.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.75.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 43824,
+      "sha256": "216c1c94ee016db46f8d1dc5c51f402215dbf9013fbf9f60f3db3901f9a3b035"
+    },
+    {
+      "file": "noto-sans-sc-795da5a290f7.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.22.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 65220,
+      "sha256": "b15b23e18f7b765bd08d12d13210c0af8d32bee34712bc3152d0b386d043ec04"
+    },
+    {
+      "file": "noto-sans-sc-7a5ff07bb72e.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.48.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 50616,
+      "sha256": "c4f53f8b05fa6350ac20f8a12b550f9634ed31b084dc50b1263f2080e392b9f7"
+    },
+    {
+      "file": "noto-sans-sc-7ce97238878c.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.89.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 10792,
+      "sha256": "74a75243aa93eb61367a28d217ce82b76c6cf9e86d0f23fd96708bfd91b68f46"
+    },
+    {
+      "file": "noto-sans-sc-800121916479.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.112.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 57460,
+      "sha256": "34e76675ceffd89824fb130d7649dc92df9e57843a73b9996d405baa2ff9ecff"
+    },
+    {
+      "file": "noto-sans-sc-81516bee61fd.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.98.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 3412,
+      "sha256": "94e55b60e87bfb909709592144002c0b10a4214612ea512b38bb719c9ef45c49"
+    },
+    {
+      "file": "noto-sans-sc-8358e55bdb42.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.26.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 50744,
+      "sha256": "68074245ba1ea9745cad9cf3780b69c9def3568891296e44d60e070e45df7b7a"
+    },
+    {
+      "file": "noto-sans-sc-8465bb57d8bb.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.6.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 11388,
+      "sha256": "675ff09731b49aeff9031c6d8edb3d54766aec64e4c6c699be5766729e4dad98"
+    },
+    {
+      "file": "noto-sans-sc-867f0388b58e.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.28.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 50016,
+      "sha256": "31bb7facf7a62ee189026f7ff725b9c4639c712762036394c2996db140549746"
+    },
+    {
+      "file": "noto-sans-sc-8af3f8d741c0.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.68.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 41380,
+      "sha256": "3ed406ceb43b6f73a6a42ad9e8b2a9aab96fd6603bab5b73a908ca53f0d354a8"
+    },
+    {
+      "file": "noto-sans-sc-8b56d5441e16.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.29.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 53848,
+      "sha256": "67d137f738bc8294a0365f60661e31b33a6e534d56d7e5ed6982d5e6ffa5663c"
+    },
+    {
+      "file": "noto-sans-sc-8be643fedfc3.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.37.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 53356,
+      "sha256": "bcbdf5fd7899c7ed192a0c89de9c6c92477be74b8c2343e74914359bfd32a10f"
+    },
+    {
+      "file": "noto-sans-sc-8cbfab9b1aba.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.61.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 45096,
+      "sha256": "21c21d2375925f742573edc50e3bca85a63350bf1d5d566d2d762f8ce2b259d9"
+    },
+    {
+      "file": "noto-sans-sc-8cf124c9e2ab.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.5.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 20044,
+      "sha256": "08f7b17fb6a88382277dfa1b6969f1f0b73a1f87819713849bb9e1ff6017088e"
+    },
+    {
+      "file": "noto-sans-sc-9249df14e7a8.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.81.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 47504,
+      "sha256": "9958d614924fa54de4f661febd02c1de787ef640d58970e4d928e1ecd7c17990"
+    },
+    {
+      "file": "noto-sans-sc-92cb3eb52559.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.105.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 61612,
+      "sha256": "ade910a27a4bd65baed59a8a86a3a6a80f6083daa7123bb9ff32da15e56fda9d"
+    },
+    {
+      "file": "noto-sans-sc-96ac774a03a6.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.50.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 45724,
+      "sha256": "050cbf869048801588356d05f1145c601ddb9063a9e9fd241bbd0997a5ca263f"
+    },
+    {
+      "file": "noto-sans-sc-992ac969fdc0.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.56.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 53332,
+      "sha256": "cc5fe9a6dedd91e7b95482713b12c84d99a04f90d5124e50db3efa9f2450923f"
+    },
+    {
+      "file": "noto-sans-sc-a21bc08ac29d.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.106.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 62444,
+      "sha256": "d31c838eb0e43043109bd6ddc23c295c340fc50f9a2f2381076ae8c0fa7f980b"
+    },
+    {
+      "file": "noto-sans-sc-a3cab7df3959.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.40.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 46432,
+      "sha256": "2f186187cfd9a546d199aac41fbaed1241a47a7d5aad1804f98127506af80340"
+    },
+    {
+      "file": "noto-sans-sc-a3dbe2d38e97.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.52.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 51772,
+      "sha256": "bf40713c12d0ae841b4cbe9d487724e4ee780fdb84844a96ba8ebae6b79a3191"
+    },
+    {
+      "file": "noto-sans-sc-a43dc9aaf6ba.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.54.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 51816,
+      "sha256": "db60ee4c755151c036004e39bde39fa9676c6a9d1753d9842ae1a7b2e5899b83"
+    },
+    {
+      "file": "noto-sans-sc-a46a13fb68c8.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.107.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 60828,
+      "sha256": "d8d9b5fd2b266fdf3f6855444e7769e54f39806e48994e7fe5e0c4ace9553c81"
+    },
+    {
+      "file": "noto-sans-sc-a60cebdbd6b5.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.59.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 47504,
+      "sha256": "0557109d55c77ff9c9b5c9732d732c5328bd0b61038cffe611d9d62b26ded420"
+    },
+    {
+      "file": "noto-sans-sc-a725b2020a71.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.78.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 48916,
+      "sha256": "26210c38ccee9b53194481bed1dfc1aa4f74810d5672b2e7ed6a2e44b169835d"
+    },
+    {
+      "file": "noto-sans-sc-a9b46007718f.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.91.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 8616,
+      "sha256": "7bf857d9d1285675fe572e64f968ae1f3213da7654ffd335633fb5b39493c057"
+    },
+    {
+      "file": "noto-sans-sc-a9cf44a53915.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.71.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 47768,
+      "sha256": "734da1dcc260ca6cc29c9e42078125ae8e4583fbc1f7cc76d82572a73767f04d"
+    },
+    {
+      "file": "noto-sans-sc-aa582bc8a3b1.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.85.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 26768,
+      "sha256": "cce97c39b9304c87e55ed84d511d479afd3343b91c04b3ac7bdc5beb9ecf709d"
+    },
+    {
+      "file": "noto-sans-sc-af2b419b58c7.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.57.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 55348,
+      "sha256": "3a4bddf6442271be898390e29e344183f5f10a97eefa04595c9537f535f34927"
+    },
+    {
+      "file": "noto-sans-sc-b3bed28dac32.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.43.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 46488,
+      "sha256": "a98ffa0839e353eb7e768084e27892596616f6a3d8bb65c94202898bccb1fd68"
+    },
+    {
+      "file": "noto-sans-sc-b7c59dce268e.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.66.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 52620,
+      "sha256": "50c8a455f282618211dacd6a0a30c1dee510d6d46eea9be79937b24e69cb0353"
+    },
+    {
+      "file": "noto-sans-sc-bc60b6ff294d.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.116.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 52796,
+      "sha256": "002e502515bee8b9efa1b17abf7e52b51d4cfa20538ae2b2bd82ac52e1153f5e"
+    },
+    {
+      "file": "noto-sans-sc-be61d5db8d16.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.108.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 64340,
+      "sha256": "12fcc1175cb6370acb056743f4fea7fdde85b6376ada2f15dfbab59f02b45988"
+    },
+    {
+      "file": "noto-sans-sc-c25c383065bf.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.67.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 52464,
+      "sha256": "54fc8c9eca1c929480b2c090907dfd9d42875cec49989b0737af2b6a60097f29"
+    },
+    {
+      "file": "noto-sans-sc-c5a4cfe2b3b7.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.69.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 55520,
+      "sha256": "c7d1f5b0f95f358dee4cf9e76eda5c0465eb9d0f4e21a13ef39d0cf8761e5b9d"
+    },
+    {
+      "file": "noto-sans-sc-cb32afef0b90.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALRIYKIyQ4.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 8976,
+      "sha256": "310e65da63933201c3381173106418442de6441742594001290b4056abbc9ed8"
+    },
+    {
+      "file": "noto-sans-sc-cbb3b5a695a2.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.115.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 56264,
+      "sha256": "6c0cda055b31066fb60058ac30ede37f6f9ca02265c2e1a84aee81175f567fa8"
+    },
+    {
+      "file": "noto-sans-sc-d0b10224020a.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.55.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 47948,
+      "sha256": "70105493871b782981352a0cf696487afc098a69a4708d87a7931607fe15a128"
+    },
+    {
+      "file": "noto-sans-sc-d212762c3ad5.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.90.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 9224,
+      "sha256": "80d51f95afbebcbed0cc53985fbce43eec3a37c8ec88b08d316c56a32aa77843"
+    },
+    {
+      "file": "noto-sans-sc-d92f516b9b7f.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.83.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 43356,
+      "sha256": "24a037cbb07cb4de1f92993a9ceda16ba4483f1d63f6f529ea26ae44f01243fd"
+    },
+    {
+      "file": "noto-sans-sc-daccccdf4a9c.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.44.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 54096,
+      "sha256": "aa1a541dfacfcad0c66fb7f9dd4f9c12ce729d98311336c634702d066aabbbc2"
+    },
+    {
+      "file": "noto-sans-sc-e07e6786859d.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.42.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 45432,
+      "sha256": "c53279f786dde3590baf0343d080fad8c7bd976e9dccecd2adea893cfad2f99a"
+    },
+    {
+      "file": "noto-sans-sc-e151c760a682.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.60.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 41300,
+      "sha256": "105d09095364787b4eef08ecd4faa975d66ad3ce2be43bb968dd37b9285e6667"
+    },
+    {
+      "file": "noto-sans-sc-e4d4f290cad3.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.82.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 46008,
+      "sha256": "2129264ef35c203e3a2c2bc16abc437c110c57006d108ff107ad775dc7ea1e39"
+    },
+    {
+      "file": "noto-sans-sc-e63f3a5f4c8f.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.104.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 61404,
+      "sha256": "1e716b78655e396075808be52a9e749df1b6b5d17bd0ccedc6dcb89586903737"
+    },
+    {
+      "file": "noto-sans-sc-e995618c90d6.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.110.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 61188,
+      "sha256": "51785f4a4d2a011d877052cab1bc4c36cabcc4e186ed0176214061c174b7f024"
+    },
+    {
+      "file": "noto-sans-sc-ea952b1b0ca0.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.27.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 47324,
+      "sha256": "4e0dafaa26d924f5612a138a34a817aa06b8f72bad9798fe64d221fb13001d31"
+    },
+    {
+      "file": "noto-sans-sc-eaac29c76943.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.32.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 52368,
+      "sha256": "2d884d1cfd97c6f72518a2d690573e4130b0b707423f25963d7cc975388adf3e"
+    },
+    {
+      "file": "noto-sans-sc-eb4a098892d8.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.41.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 36284,
+      "sha256": "7e2a21f95e969165ff32e2fdab8422b489d2c7b0f899f69bfc83d71872cde2af"
+    },
+    {
+      "file": "noto-sans-sc-f02df04df042.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.74.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 56260,
+      "sha256": "5c8faf77fe0277b9e59904396fdf3fe24088bcb2decfc5729895b279c53754f6"
+    },
+    {
+      "file": "noto-sans-sc-f3d95cf3200e.woff2",
+      "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kXo84MPvpLmixcA63oeALhLOCT-xWNm8Hqd37g1OkDRZe7lR4sg1IzSy-MNbE9VH8V.46.woff2",
+      "families": [
+        "Noto Sans SC"
+      ],
+      "bytes": 57520,
+      "sha256": "d4a75aa10eb4487dcd94ff2009ef0f185d35f0e3264fa87532887c5c1517c816"
+    },
+    {
+      "file": "noto-serif-sc-04eaf1a99936.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.116.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 67304,
+      "sha256": "06ad3ccc929aa35ffb271c64ba4b1a8a14c8a2076b583eb2b32c7169f74c33c3"
+    },
+    {
+      "file": "noto-serif-sc-053609e6b57c.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.111.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 81144,
+      "sha256": "8164af476b514e30654ecf3aa34edeecbad209782f4b026964032e4f594a2881"
+    },
+    {
+      "file": "noto-serif-sc-05a7d600a249.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.98.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 4376,
+      "sha256": "26b9dec17f125371d5f5089f89de39094a11f98ffebb061011158d7e4aa602d0"
+    },
+    {
+      "file": "noto-serif-sc-09c325c9da42.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.110.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 79548,
+      "sha256": "1a109586fcc58c9daa102480dc0de03623a59be55a8726b3c7a83f19475f2f13"
+    },
+    {
+      "file": "noto-serif-sc-0a8cf734a0b6.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.91.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 10640,
+      "sha256": "b86248889e23aba82ffa3e7327bf94eb44a73ca14e74dd3587848ff5adc1cacf"
+    },
+    {
+      "file": "noto-serif-sc-14213d7fbd6a.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.83.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 58812,
+      "sha256": "bf628db08549cbf5090c3486717d5121d48af1d82c79b6ab181ed9b49ba5e31b"
+    },
+    {
+      "file": "noto-serif-sc-1a993e7ab856.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.33.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 66088,
+      "sha256": "a1e18c863c00ab7e6f17fddcc42b193fb94ccb5e3e01ee394a189c149aef447e"
+    },
+    {
+      "file": "noto-serif-sc-20f6ba8c0c26.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.76.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 65740,
+      "sha256": "f0dbe158fa641cc4297af81a4d44d2a9a2b775a32a96d4f665d62820ee2e6562"
+    },
+    {
+      "file": "noto-serif-sc-2306716a58a5.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.68.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 54196,
+      "sha256": "bca8897bbf2ee33d854e2d2cb19a31c66d549c2eb585af439e905378486df29e"
+    },
+    {
+      "file": "noto-serif-sc-23acd90334da.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.79.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 58804,
+      "sha256": "a5fdbb67e3dadebda5b447c1707fe47a2d9e40f095fb22dedc63aadf969d6609"
+    },
+    {
+      "file": "noto-serif-sc-23f09a3fd29c.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.65.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 58572,
+      "sha256": "24f7302e65f8adaec36d642aa8caf68cdf4c50c91e54f75e9e535382366766b4"
+    },
+    {
+      "file": "noto-serif-sc-2944f60aea48.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.100.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 84696,
+      "sha256": "fed9f7a5c10a94cbe0a7e6789512607a1abdf797ac9c6d1f2462e6bca2573734"
+    },
+    {
+      "file": "noto-serif-sc-2ef4d8c6c25a.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.117.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 66656,
+      "sha256": "fd992a95c6a01de7bfb520c01ca4ad20c60cb5a91f0fb21cf46fe1e13e78fd2b"
+    },
+    {
+      "file": "noto-serif-sc-38475678e2d1.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7kq6Wbghq.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 10920,
+      "sha256": "9826143bb6278155de4f76910fd6ec34fe450385dd0d85df10e4497bb174eac7"
+    },
+    {
+      "file": "noto-serif-sc-3bc0783456e1.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.26.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 71356,
+      "sha256": "158a0be2cbba07d17824a5ba52319a3f914c59857f4bd70a332596bbe1b1128f"
+    },
+    {
+      "file": "noto-serif-sc-3bf9956fe5c5.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.102.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 79680,
+      "sha256": "6d6aedcf1f83747c7b38f7045470ba70b3352b162616313c7923a6bbde81915c"
+    },
+    {
+      "file": "noto-serif-sc-3c66c61b08f9.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.71.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 62884,
+      "sha256": "6b91a10abb4a03d31c63d528f6ef6b0fcdf4dbe7c030d67e1943f6139c115d73"
+    },
+    {
+      "file": "noto-serif-sc-3ff1abbbffc8.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.84.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 42656,
+      "sha256": "60e71123f0b838bf4fd52cb5de5e3d6af8e48c8f7f32481a39da625d1e63fd2e"
+    },
+    {
+      "file": "noto-serif-sc-4168a698bef8.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.27.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 64664,
+      "sha256": "dc5909d502de13c096a9d4b6f674433f2da1ef62f71cce1e3f43be499f1a4a52"
+    },
+    {
+      "file": "noto-serif-sc-41d1d19f7beb.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.70.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 53064,
+      "sha256": "b677122aea77998b4b6c991cc0268585a48690a9347bd17057ac589728176c5d"
+    },
+    {
+      "file": "noto-serif-sc-47d3dc9f8403.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.103.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 84088,
+      "sha256": "c94541da7c8ec39d9f581019203b36f53c719151623281cc14ec9984731a1f47"
+    },
+    {
+      "file": "noto-serif-sc-48c235f25cd2.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.90.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 9736,
+      "sha256": "5968dd127304a59f1e2ea36b875f3702dadb0a229bc87a9053727c26807a15dc"
+    },
+    {
+      "file": "noto-serif-sc-497141c2daba.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.88.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 6892,
+      "sha256": "45cb9a16cbc13eff333b49bfa5c63f0478078ac6bdc327de9d69bdb6cdd8ce2b"
+    },
+    {
+      "file": "noto-serif-sc-4a7ea73dc15f.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.104.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 81044,
+      "sha256": "3f24940446111010a3117ae4054c7265f9d90bfd8acc16c41a7c9092150fde3d"
+    },
+    {
+      "file": "noto-serif-sc-4af13061394e.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.45.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 91672,
+      "sha256": "6b583a41d620c6b504ce9d451fdbb8e08d073b2573e46d444820959647d7f3e0"
+    },
+    {
+      "file": "noto-serif-sc-4ca36ec0898d.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.50.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 64520,
+      "sha256": "80938d29c0efdbd634308ac52ecbbda6707a0b3e3b7d1c84e197c28a6c8c837b"
+    },
+    {
+      "file": "noto-serif-sc-4e47f619496a.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.25.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 77944,
+      "sha256": "9fa23b6cf30829d06600bda44f2b5d31880d088ef9bd5626aaf4557941457c10"
+    },
+    {
+      "file": "noto-serif-sc-500793f7237d.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.55.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 61532,
+      "sha256": "c940bed82b2192c9a436af93a8ae990c9e66d1384376f56878c3906c6de35353"
+    },
+    {
+      "file": "noto-serif-sc-50a18da9b492.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.34.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 64724,
+      "sha256": "ba9fbd7fdbf7cce92c1a95946a7ad7b10ff9d3098403174b2b2b11ba6b282eb0"
+    },
+    {
+      "file": "noto-serif-sc-584928307244.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.115.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 72508,
+      "sha256": "a56a7e1d3efa7e7a4b30b086153398d3ed87a2b984551c046b614c03b4c3f9cd"
+    },
+    {
+      "file": "noto-serif-sc-59aba4ce37e0.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7kq-Wbghq.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 10332,
+      "sha256": "b07e7e5e090ed9220e5fd4afc6a22339a77f63f79f1f7ac010e3b05a8849c5ce"
+    },
+    {
+      "file": "noto-serif-sc-5b4fc0b27a8a.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.82.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 62128,
+      "sha256": "45f3ed82e9bd8231532b58a0de47d0b26fbe8e4ceba610615903e346e5213263"
+    },
+    {
+      "file": "noto-serif-sc-5c92b2016607.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.112.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 75996,
+      "sha256": "675553f67dda471ccc684b734a07db465fb6bb9ec1ce5a70b6d6b0f9a36a7a26"
+    },
+    {
+      "file": "noto-serif-sc-5e6011e3010d.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.85.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 40440,
+      "sha256": "d8f48bbf844eadbaa2e3db648ed6889ccb8083572437eb6f0f717f9097b9e45b"
+    },
+    {
+      "file": "noto-serif-sc-5f6c87a981ef.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.6.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 15672,
+      "sha256": "aba77127699e71bc7d13fd80c4eaaebcb5065862590f6dfbb05ba14bb0c0d2d8"
+    },
+    {
+      "file": "noto-serif-sc-620f5f28321b.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.58.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 82552,
+      "sha256": "4fb8ac1d7a95c72aa66de7673a352e3e8b9046ffa90c444d0f961221f7052e40"
+    },
+    {
+      "file": "noto-serif-sc-62d567322492.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.49.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 70316,
+      "sha256": "ca078411ddf19a164747d6e2220b0b2022f08e1682a1dc660a8902da13f2b0e0"
+    },
+    {
+      "file": "noto-serif-sc-63e1e25c8807.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.38.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 75304,
+      "sha256": "60bae2b9a8bf65e1b4c1a06d529079cea1824bbab0a37840469f24b698880aab"
+    },
+    {
+      "file": "noto-serif-sc-658210c7f683.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.59.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 69524,
+      "sha256": "f69a03144d47d4987530030eceff2c2c4e37388ce5e45976a7a15f4dcd849d30"
+    },
+    {
+      "file": "noto-serif-sc-65a11622c84a.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.86.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 47820,
+      "sha256": "a07d70eab2f78b6978c9e3e93056c5c3afdf649940959fa78cf345dd35b1f7a9"
+    },
+    {
+      "file": "noto-serif-sc-6c7df51c2d34.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.47.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 74000,
+      "sha256": "a491a10a853d1fb3480d4471a275fd8824726b0e1a795fe8a98eb946001ac80e"
+    },
+    {
+      "file": "noto-serif-sc-6d4e9520e29f.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.87.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 7400,
+      "sha256": "50751cd23b3787eff2af23d3b9676b13cb5263e750a72fd258328f5812520b08"
+    },
+    {
+      "file": "noto-serif-sc-70a0301ffa86.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.31.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 64260,
+      "sha256": "b9df2ce5d328a524975728c051385e14c1c823798e084c1227101ed4acc6174a"
+    },
+    {
+      "file": "noto-serif-sc-71139ee70c1b.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.106.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 81652,
+      "sha256": "1066b4dc2f377882adc40e8501b1fdf1ab020a6aed5522503e5b1fadfe36281a"
+    },
+    {
+      "file": "noto-serif-sc-75c0090760a6.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.107.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 79804,
+      "sha256": "c5026c625c58b58b56e629faf50cb622aa9f03ab223eaaab89033b6ba5960aab"
+    },
+    {
+      "file": "noto-serif-sc-78bd32786a1b.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.36.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 57848,
+      "sha256": "b36a86aa9d07ae91a379ef0661f723c323677fb9106457318b1194d5c5f7cbc9"
+    },
+    {
+      "file": "noto-serif-sc-795b87224e8d.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.60.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 61376,
+      "sha256": "952351694a0ada3a721a73decd3afeac99fac4637e0dbd2af987c7e147205ff1"
+    },
+    {
+      "file": "noto-serif-sc-7a0b612893fa.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.28.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 67936,
+      "sha256": "93daeb451edfe65dad18a468cc90933d6a5fc79e9411ce28027bacbfd7bfa0b8"
+    },
+    {
+      "file": "noto-serif-sc-7b3ddaeea40a.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.4.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 4644,
+      "sha256": "92b93561d8af27754352918934377dc09ecbf91d2d65a0951fb1d60895367330"
+    },
+    {
+      "file": "noto-serif-sc-7e74d2ffc02d.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.30.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 76908,
+      "sha256": "106e18d90034e75630790ad203bc69850747bf96c0a398b96bd88bcaa81e9480"
+    },
+    {
+      "file": "noto-serif-sc-847818b9c196.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.77.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 51780,
+      "sha256": "cfabb52e72825965ec66b18bc1bab646d150206f2a3aa6d4fa6f29040058515e"
+    },
+    {
+      "file": "noto-serif-sc-84a684f5b970.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.44.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 72500,
+      "sha256": "3f116c05fbb0abc3fba86bb85b4426eca3a41650d2763ed4c5b31fe8b28f752e"
+    },
+    {
+      "file": "noto-serif-sc-8953b4246f39.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.21.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 26040,
+      "sha256": "c56fed07baa5368c483c00d7963847caf0f9aff18bc78561fe8b14db7171b572"
+    },
+    {
+      "file": "noto-serif-sc-89c8b72714b2.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7kqWWbghq.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 14476,
+      "sha256": "d6e6ed7b0a14b508f94072aea3bb29abe236fd012ba6174b49292a6c900718e6"
+    },
+    {
+      "file": "noto-serif-sc-8a51ce32a2d6.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.72.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 65720,
+      "sha256": "713d2bb29db38602e97e272bdafa666c5b426b7b779dbf3beb32313fd95b8551"
+    },
+    {
+      "file": "noto-serif-sc-8eae1f2d9b73.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.108.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 83484,
+      "sha256": "4665f9383f65a4fb003c53808f5b91d1e93fcccd3d2d8c799cfda6e3d14656d7"
+    },
+    {
+      "file": "noto-serif-sc-935e2cf08e92.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.23.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 73872,
+      "sha256": "e50204d9c99dee1b284a8f5c9508295fe6209c54e089ba7146813360d9c17713"
+    },
+    {
+      "file": "noto-serif-sc-95d37f56ac50.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.29.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 72784,
+      "sha256": "d4ba29a42d58e9c71f523225d6c2257e231e4d3fe92b720bbcbf99dd08add33c"
+    },
+    {
+      "file": "noto-serif-sc-96088f438d29.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.74.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 74576,
+      "sha256": "365512ffc9e2717c81cf5d9af42646426d657d5494b4fd04501a5beb0af6f2e7"
+    },
+    {
+      "file": "noto-serif-sc-9af011928c66.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.5.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 27568,
+      "sha256": "7610e185ab6d54a3d50860f45dac1db9614e70acf4fde1cc419b85b48ad1bd4f"
+    },
+    {
+      "file": "noto-serif-sc-9d0550296822.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.40.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 66144,
+      "sha256": "5392252c91bd0707d647df33a9a279501a029388c7882a0ad420a40b760e5a62"
+    },
+    {
+      "file": "noto-serif-sc-9fcc77355f5a.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.54.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 69316,
+      "sha256": "2263f0841a3499dd34793a4b21c831760bcae5582b047cbcab0b55cf9b105ab5"
+    },
+    {
+      "file": "noto-serif-sc-a263283eb6ff.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.109.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 79044,
+      "sha256": "45838ba623192deef4a4a71d1c1ddca77ea5b3281b96e3017972ce14e2f10f6d"
+    },
+    {
+      "file": "noto-serif-sc-a3739966a326.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.46.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 77584,
+      "sha256": "1581af3bbb4e78f52db3b1078a85595e0ffa30ee334b7dbb49baf42ba9fbb28a"
+    },
+    {
+      "file": "noto-serif-sc-a7c81fbdd8cc.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.78.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 71048,
+      "sha256": "2101d62af080d6803513f4fe5d91aba6831b61bc95ed172dace75caa2a5b8c2d"
+    },
+    {
+      "file": "noto-serif-sc-a806fd74a821.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.35.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 63760,
+      "sha256": "0eb731d70aa1f4966dfffab308b3fb11975886fd5375f45ce6b16f1eaebafb83"
+    },
+    {
+      "file": "noto-serif-sc-a8901603a8f6.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.48.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 64612,
+      "sha256": "cad6d79ef7a000ed533559c080e92351797bb90d800243fa3a25c7064a3ce93e"
+    },
+    {
+      "file": "noto-serif-sc-aebf42c37a63.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.80.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 45184,
+      "sha256": "0a97bd54c22add0ce1fd54256f20bcafa92b8db870b3f80cefd3672da29eb3ae"
+    },
+    {
+      "file": "noto-serif-sc-af97bfb909af.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.43.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 58348,
+      "sha256": "7e94834579a87ac5bbeae3c8d0cfc33206d7e0fc85e7c59568f75358fb000c44"
+    },
+    {
+      "file": "noto-serif-sc-b140f9d60ba8.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.101.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 77788,
+      "sha256": "5054480a15959f80c101094a5d9eb749a0c8c5654e17b3219e16f7a5abe006e0"
+    },
+    {
+      "file": "noto-serif-sc-b14a1ed0396f.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.52.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 67828,
+      "sha256": "6f05dd92f2f040024ed6f401c03a78ec8f8058313ecab04b6ff195a0041a4a5a"
+    },
+    {
+      "file": "noto-serif-sc-b37a954f47c0.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.69.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 73588,
+      "sha256": "52740303931d8b85ab9529076bf835aeaf877c56e47aead612281bc128318282"
+    },
+    {
+      "file": "noto-serif-sc-b42723fe5359.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.97.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 2416,
+      "sha256": "91923c87f9f32c46056285e69b1009fbb71c0bd27a1a1f9d386bc9248217606f"
+    },
+    {
+      "file": "noto-serif-sc-b4bf867aff4a.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.64.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 51012,
+      "sha256": "ab7aef1b30a10f6643f3271cb55e64c49e6d8c4b91a2e68287196cde66ad7614"
+    },
+    {
+      "file": "noto-serif-sc-b5ae0757f6ec.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.24.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 82664,
+      "sha256": "03de62bc4c94fcf00ad2a87ed76731c95b0852b0b41c9028844e1a05c06082c0"
+    },
+    {
+      "file": "noto-serif-sc-b73283458ef2.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.99.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 12324,
+      "sha256": "7bf7c8fd9809004cba36338a94c338cffbce66069c2b091a7472e0b4dfa6b041"
+    },
+    {
+      "file": "noto-serif-sc-b7668e18fe9c.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.67.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 71680,
+      "sha256": "a4557ab88bbc6bb5272d315402d2448f92a7e53bdf3e89f1d839e95e5b67999a"
+    },
+    {
+      "file": "noto-serif-sc-badb08d4ed31.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.39.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 72288,
+      "sha256": "ef454fca50875c2536bfbcf4e0b540f456c012a61d08ff778ea4e3e640bd938b"
+    },
+    {
+      "file": "noto-serif-sc-beed123d60cc.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.53.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 53856,
+      "sha256": "039698b9bc16db3439b86528c88c369086ed237f7baa13873ca33a0922edce18"
+    },
+    {
+      "file": "noto-serif-sc-c08b4b4d95cf.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.81.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 60576,
+      "sha256": "5945538dcbfc11c1db2d573e1a0889c33b90b45d8445cb9ce1f18b38db36336c"
+    },
+    {
+      "file": "noto-serif-sc-c4c44fadfc63.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.56.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 69656,
+      "sha256": "373d1b4d724f4ee5fa02eb5ee5474033a914a990d966f2abbb36c96682e5e993"
+    },
+    {
+      "file": "noto-serif-sc-ca6307f70603.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.119.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 104964,
+      "sha256": "25412edffa19ad8baf75508052ec4b5c8ecfcf75384f98b67cea291886f8d0c4"
+    },
+    {
+      "file": "noto-serif-sc-cf0b566ed87b.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.63.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 63936,
+      "sha256": "9d345b17ad128918a7d4eea67714a376f8840ffdc82b77da8dbc416071491f65"
+    },
+    {
+      "file": "noto-serif-sc-cf9cd646bc0d.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.57.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 74032,
+      "sha256": "a8e46481396f2a9e4ac4875b64645f26e4e9ff185a8503c2402c2bc9bf46219c"
+    },
+    {
+      "file": "noto-serif-sc-d8c61f0c834f.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7kqGWbg.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 32964,
+      "sha256": "be8c3c315592fbeda0f6acbe9914a0b4c1da1b7e30889ddab5e145d346ae4928"
+    },
+    {
+      "file": "noto-serif-sc-dc00089f866f.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.51.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 57320,
+      "sha256": "6e0e93e30ac6e513ffdb1e5ddc50337e81c5f33d54bc3bb0e044113f228f5727"
+    },
+    {
+      "file": "noto-serif-sc-df78bcc0618f.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.62.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 79496,
+      "sha256": "854a14f63241e795bc8a17e64d472f09c834a02f9b59258637063aabca530070"
+    },
+    {
+      "file": "noto-serif-sc-e0d8fdb665a1.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.75.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 57824,
+      "sha256": "f0e12f7e577876bf2d554e924f0a2bbce375b647d885a568b37dd5b042133ad1"
+    },
+    {
+      "file": "noto-serif-sc-e110453047bf.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.66.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 69204,
+      "sha256": "5c818243ce70b138c5e7edd2798f92d311d8d9158eb60bad6c4f5cebe4d46fc6"
+    },
+    {
+      "file": "noto-serif-sc-e55b19a3912a.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.22.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 85288,
+      "sha256": "4e943fdd06982ac9a81d192846dab76a2797321c990774600dc65ff8fe1d4e68"
+    },
+    {
+      "file": "noto-serif-sc-e9d83a6fe760.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.61.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 61312,
+      "sha256": "90a9d9858975f1c073521af5df9a7286356ff78397d274cfe7b64cb97f719920"
+    },
+    {
+      "file": "noto-serif-sc-ea65d613de62.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.41.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 51516,
+      "sha256": "0f39f0bbe9a7a450b994c3c3bd9aa0627ae2dea8d36b67fc5a3554830f28005e"
+    },
+    {
+      "file": "noto-serif-sc-eb4969d42102.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.89.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 12280,
+      "sha256": "ba142270184772c2bbc1985bf88e42d05e9462b14163001b8c253765c3f1d55e"
+    },
+    {
+      "file": "noto-serif-sc-f0721a3949f8.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.105.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 81516,
+      "sha256": "f43c00b1e7e213add01d19eecf6ef2e8a96f7087b46b908df407490b72fe09d9"
+    },
+    {
+      "file": "noto-serif-sc-f192aec3fa1f.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.113.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 75872,
+      "sha256": "1594e53f4ab5fe067f7ba108b65a71ed07b2fb9da68af01349b4966c871e4d36"
+    },
+    {
+      "file": "noto-serif-sc-f44e78d8ce83.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.37.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 67828,
+      "sha256": "5b42c53aa93cc2a7fd855c85a5ca733d4da8d06984df8b4c9b2b76ce1090bc80"
+    },
+    {
+      "file": "noto-serif-sc-f624e6edcc42.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.42.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 62740,
+      "sha256": "2db79fd3aa1d48c07e30664553e9d1ddb9fc4c23fdf02d48c63e094ebf275a5d"
+    },
+    {
+      "file": "noto-serif-sc-f6255320a8ec.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.114.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 74744,
+      "sha256": "f402c381cb2eb5c6d1e65a8bae7629b5cb97faaa42759af6874f6d33fcc98273"
+    },
+    {
+      "file": "noto-serif-sc-f63d970a7b2b.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.118.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 58224,
+      "sha256": "b75a2da2189e8db96e83563b650fb04466ca9284d28a1e27ff4d4aaaee5d13b6"
+    },
+    {
+      "file": "noto-serif-sc-f65e41fe796f.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.32.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 68000,
+      "sha256": "87fdad598fb7ab598784e43f87f1da2c5476f88e4a5a9aba56abc73973449a42"
+    },
+    {
+      "file": "noto-serif-sc-ffa6ae4b9eb5.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4chBXePl9DZ0Xe7gG9cyOj7oqP0dTpxZbB9E9gjjmzKvaeKHUTtJDWv3z-us4bxD8F5og.73.woff2",
+      "families": [
+        "Noto Serif SC"
+      ],
+      "bytes": 56040,
+      "sha256": "c5cbbb60e77f863af35524ec5a6674f5ce15735f05746923caa8d07e99b55886"
+    },
+    {
+      "file": "tutor-sans-extras-8a8e6a85a721.woff2",
+      "url": "https://fonts.gstatic.com/l/font?kit=k3kCo84MPvpLmixcA63oeAL7Iqp5IZJF9bmaG9_FnYlVVBdIfpTVadPQp69kyCHxh4q-K7q7c4mes0AP_H_Jf5PbC_WrS3WvILRWUc0Nn8aOeh_hOB8kX1yr1jj_xQ&skey=cf0bb10b5602fdc3&v=v41",
+      "families": [
+        "Tutor Sans Extras"
+      ],
+      "bytes": 5316,
+      "sha256": "e1a12eff2bc3c4a1971749f13625b567865aff257de45adcedcfb85d849e429d"
+    },
+    {
+      "file": "tutor-serif-extras-1f73a81831d7.woff2",
+      "url": "https://fonts.gstatic.com/l/font?kit=H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWq67YK7q9n3d8uPNMuW3thwxKMCcOvxsr0ZWPt_aSU92XYOpo3tjlgXXWKYEyN1-a4A6QMK9tDrjdy4K6MuA4&skey=37fe335b8fd815cc&v=v36",
+      "families": [
+        "Tutor Serif Extras"
+      ],
+      "bytes": 6980,
+      "sha256": "57d8ad52d1fce2d30604df70be79a08b25fdc44e5990ff161d3b35dd015f5ed8"
+    },
+    {
+      "file": "tutor-vocabulary-kai-57a252711bf1.woff2",
+      "url": "https://fonts.gstatic.com/l/font?kit=w8gDH20td8wNsI3f40DmtXZb48uPNd_P5oqnqr8&skey=48fda7aef9028035&v=v11",
+      "families": [
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 1428,
+      "sha256": "fbb066d3c18a16a6f082dd485f22ba850e6e4d00377894a7bf65d8f06a5be129"
+    },
+    {
+      "file": "tutor-vocabulary-kai-81fc87266d90.woff2",
+      "url": "https://fonts.gstatic.com/l/font?kit=w8gDH20td8wNsI3f40DmtXZb48uPNczN3Y6lg5FDnQn8SL3O5t_fJcZn72A&skey=48fda7aef9028035&v=v11",
+      "families": [
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 3624,
+      "sha256": "e17abc5b5b8ced45268621b6675eaafc51cc29ebaa715a4ae6c594db2117cd00"
+    },
+    {
+      "file": "tutor-vocabulary-kai-a9245d2465eb.woff2",
+      "url": "https://fonts.gstatic.com/l/font?kit=w8gDH20td8wNsI3f40DmtXZb48uPNS4sgpXU7oYwxBOAObWLvueMfuELjFaUnNcI3epvqUDCkgZ_xdHYrCEzwCmoe_WS42MFkO5BHXhmdZB7wyDsIQB9bXujaNAQwfGZhaxAw5jsJwb3azMuOJQOIXm4ylueZCgltIWGwKd-KzbRw0IIU-xCKo32KsGaCce7Ku8BsQ6i7QsAV_hMSeIPC59nl_zUgncj0164LxfVPppNsS8oLLLbjySAP9GlhPAh4KCw_EEHAS_W5qDCR6FmfyAtyvxTYXuqghyQqQDFa77LTt_y6NeEQ_DKykWmqZETctuFbYveRhIWjIxqBOL3Jl9bN57UpVw4KcUxCLdcf39kf0Cw30TpcMLLs6Ht-C3Gns-IkJO9a1C7I5-WfeGcPe7QZ1_PZN1iz4mkCWCAIS7cr14yuTmMn15Y86X64KESA6_mwWzghYOOKieMimHbXoIZdX2odcLohfFR7PpymZt2j7PhImstyw66_lZa6ze6WN7UH6nvwI40MUsjqACJNyCjnZy4gZWsApAy-7J2tE-Z94iP_uvmD6ZAR1k-ow7i64xIaX5Cz5V2DnaxN3UUhTAPheFHWGUanXq4CeYzjuq1riChdb8XSBVZ7LVEiHNspou5IcXSvVekcN6loPoYFsHlwk-hfUK4WXgTeZO-eBW1I9Mxpu2a_2fh4bAM2DnEkwBCnckkJ1NFtNqRplE3XgFeKDz0rMayBkcqWLPnYb_WYeIgPtOiCSdS3DvdMV67RZaV1I9NVBo11zf35NIemYaWyNkP-OnwPAvFcYJcTYNyBi48haU5rsOBxvSYQFCYoT8eImn3nV67eKtluPH6QMGMwrhJ7DtpJTeqPySka2EFpfXxTV18uOx6MZMa4Bgam8ZWaSuK79VtAfS0WCm0XWbuzAhqmrE-u1FrouzDKnDZdPk5Sqr_Rx1mr3HwN8Sw2eRejikGRCKSTHYSYgb9IgZELGUe_jTjMAyru-sOyG9LWPYGDbCSgr0fGCdY5RLBlNM2cb2hmKn7l5eYj4n8&skey=48fda7aef9028035&v=v11",
+      "families": [
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 75752,
+      "sha256": "07358c089f7bccaafa7d1b178cf3f30764f3a96549407f31faf8628b3fcf8f88"
+    },
+    {
+      "file": "tutor-vocabulary-kai-ce1645980097.woff2",
+      "url": "https://fonts.gstatic.com/l/font?kit=w8gDH20td8wNsI3f40DmtXZb48uPNV4jgpXO7oY1xBO_ObWZvueKfuAwjFaRnNQU3e9iqUb7kz9BxOnurRofwRC2esqo4lwukdFQHEdsdK5Fwh3zID1ZbEaIaewnwM2rhJBxwqzhJjLyagcZOaAdIE2zy2yLZR8QtbKYwZNfKgPwwnEDUt9RK7_PKsy2CcqCKuE7sQC87QU-V_VFSe8sC5Vyl_bIgn0P01SBLwLQPo5wsTguLKfTjzGxP8K0hO8a4LOO_FQaATjK5orWR417fwwEytB1YVeKgjO7qS3ya53gTvnW6PWUQ9PKymaIqbIRcviPbajURiwVjLJyBN38JmBVN6HTpWM4KfoaCI5af0hIf3aP33LMcPf5s5Tq-B_jnv-0k4OsaEC4II-EfvGePvzMZErsZ8hgzJOHCnquIjTQrEM3uiWinENS8LnC47EvAL_7wnz-hpKSKTeiiXH9XZIzdk2GdvH7hsR2789nmq9xjIHZIVg7yDOi_Wtp6A6GW-TLHJzow74TMng7qzCoNC-cnpGbgpm-AZo3-LtIt1Gq9Jee_erwDKdZRFsaoAv26Ih1anpUzJlIDXaJNHQlhjIYhuRrW2IGnnyHC90ajNKGrBmTd4AWSil07odFikFRpL6jI_D_v2KScuyfotYnFO7DwGG-f2ihW1MUe7iJejKVIfc-pMmJ_nzV4Ks12Sf5kh5QnNQSJnNGtf2np3UgXyJaKRDbreuhB2IHWZXEYJnQYNghP-mYCBRF3QjcMG-4RKeF1b5yVSst1gL05ecxl42IxtI99uXBMgbIf41-Q49JCCM4i68eoNafyOKNTkaqryMLLHTGk0GbdrNPtvfVTsGxzI9o4g1xKwGhMRKqZVoGq8_GQ2NBttFbP6EL7iwilfRLZxmt4fh-D9y-VgKAU07awipClJACtU5zrcz9JVH1e9kIRYr3SDxPoFXTOPSA1tNlgRA0SxiLQ0MFbTP5LTBNI1Mv8RjsPyGjtMU9x39_V-YqAqCzja8wFzNS6gXJm8U1fq-zl7fYmJCFgIf2JIc4KpAMsiVW1Kw_XLtnOdjnzsrW_XR7Km6o3AYOr2pwGRBWZqlcL1RmKTVOaIuQOnDe5q4kSG8phwQgoRNGCd-JSKGHtagrb1sM0vMx1c9LqqmF83by6-nfdwzRvWj8Rf98QhtwNJM_mnVx8TH_bT83koMoh7C5qjgmymBF3YWOAl1-t20ncvj7VIgWC987yPzorlI6PfDUghBLf3Y3zNCO0UaTDxk7PKQ3RvtfpAPxcb8oalWysUj5qdjkRevTokRx3UR0V9tnNPQkiY7_ohHrC_Rbj4XeiRS5E_DssE_dzC--_59ehBgtwjAwTez23uV5xjxm8YuXfKwM2qXo5cyA5lKQ_gM9dYimiWzSU7MBvTHyzBhRqIyaabDjY_7ev6NCm_d--0AQltbnEAZRRd53tMfFw0vZCPQ2snfe4WAPVerFw8xymly8FiWnOWxAWs5K-LrQFkDU2butLll2rlcaGF5dgIICLAI0Ma9y6GWie261ZQ9bIi0ak-oUAfni6DXU75gZEXUwt_AWaqJ6Iym7g1Za20jXS9_vNJpmD3ICeR4Bk3mL8Sc0oe0sQXaRToN7MlsGu-Cqn_pMT4vhqPMtZ-idWUNmABqj-vs2KXQ4VJxYxjF-sRr7Ef3S90kGRCicaC36sit_VlO3LStqiauveQN22ECgbvermE5B34qydj7Oj-fxKr8HNy_FHeea&skey=48fda7aef9028035&v=v11",
+      "families": [
+        "Tutor Vocabulary Kai"
+      ],
+      "bytes": 127320,
+      "sha256": "ce2430275d3f0720bb148897e35bb6b4f1bfdcc8be1ddf02e811b8f800f1ba6d"
+    },
+    {
+      "file": "tutor-vocabulary-serif-03cdac5d43cb.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.75.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 30712,
+      "sha256": "cd9fa7f2609359dd37475cf265ea8d0e2faa146aff777d0068290e9747ef3017"
+    },
+    {
+      "file": "tutor-vocabulary-serif-03e6e0cc8486.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.70.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 27820,
+      "sha256": "c257f9abfc8b90cae12396c85fdb0bd69f3feb09ab1935faab7bbc67e4b89512"
+    },
+    {
+      "file": "tutor-vocabulary-serif-05a9ef435e18.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.54.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 36656,
+      "sha256": "60e16a0fc5c4b5b056334b1217802a9e06d2a56cd37a1b75ac9ed72c63246e8f"
+    },
+    {
+      "file": "tutor-vocabulary-serif-05cbb3aed5bd.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.52.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 35772,
+      "sha256": "8fbd3b1114a2d94c6166d85dc093f43487def661be2fdc369c4207d1ad681344"
+    },
+    {
+      "file": "tutor-vocabulary-serif-111565709199.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.39.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 37824,
+      "sha256": "27e6d1a3e8135ddcd1bcac7dd2de96fb40a43efc38d84e414b802e2bafcb66a2"
+    },
+    {
+      "file": "tutor-vocabulary-serif-177b8a2d4dbd.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.117.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 35120,
+      "sha256": "85a1ff3520d799b288f00df8ba06a99e9bbd3565897ad72c5e6733ccd3926a0c"
+    },
+    {
+      "file": "tutor-vocabulary-serif-17c2c3adeadd.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.58.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 43316,
+      "sha256": "7db027f41d886ba883186df4149118bf2bd67d209fa20e6b35cead28ec00b2ef"
+    },
+    {
+      "file": "tutor-vocabulary-serif-188f91121d47.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.72.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 34460,
+      "sha256": "ce64b49d6f171ff84ab32e47a8846dd08c2492fd51ee1f4a010f86e5cd07ef2e"
+    },
+    {
+      "file": "tutor-vocabulary-serif-1dd40a357678.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.59.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 36416,
+      "sha256": "0a274c73d62090bcd19ce602b70333b65a2949ffff0fb58a9c0764c28b14eea6"
+    },
+    {
+      "file": "tutor-vocabulary-serif-1f482117d950.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.84.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 22548,
+      "sha256": "1402df11d4b72efc3d38950afb081a291f789972c6b50a61ac5e58f880b71a44"
+    },
+    {
+      "file": "tutor-vocabulary-serif-2087af74b009.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.36.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 30716,
+      "sha256": "e3e327821de43568afbf311b9a52234c28e34a5eac2969d7bde522704dd11ce7"
+    },
+    {
+      "file": "tutor-vocabulary-serif-232ca41fc424.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.45.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 47976,
+      "sha256": "674be02327f6b5489cbe5d5cc9c8fddba0604b359523d25d3cc6c98d11742a28"
+    },
+    {
+      "file": "tutor-vocabulary-serif-2412926347ae.woff2",
+      "url": "https://fonts.gstatic.com/l/font?kit=H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWq64wP9Ypk4cc&skey=37fe335b8fd815cc&v=v36",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 1336,
+      "sha256": "596f7f3ef80235f5e728f4ae0501efc83d3d62eb10cbc05edb9051114c171756"
+    },
+    {
+      "file": "tutor-vocabulary-serif-2bc97e705186.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.74.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 39460,
+      "sha256": "7b8dd20a7927cc71bee8cfea0555909a93172423e62b18c84b3dcf9dd173d34b"
+    },
+    {
+      "file": "tutor-vocabulary-serif-2fdefc7d030e.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.61.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 32148,
+      "sha256": "bc969adb767ff5c0da99b82efc653ea11200cfec96a7acd21202ad780c24ffdb"
+    },
+    {
+      "file": "tutor-vocabulary-serif-35fb80f812f5.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.101.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 41212,
+      "sha256": "424c0e24e4d5ff3c27bc40b55a7826693259012525d82673eaae00e2def71aea"
+    },
+    {
+      "file": "tutor-vocabulary-serif-3b4557c50256.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.48.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 33700,
+      "sha256": "087d91daec02168b3fbfc2d4cbd9dcf9e7b6edf262c2e58abc12ceee4da9253a"
+    },
+    {
+      "file": "tutor-vocabulary-serif-3f6b6f3b8a29.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.56.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 37056,
+      "sha256": "32064b13723da0ce323148eabc3aead3cd3123d41cb6f020f08c0d818a0d6a5c"
+    },
+    {
+      "file": "tutor-vocabulary-serif-40a2e2e06a28.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.31.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 33856,
+      "sha256": "a888b15fb48d49247cfbaee526993f75b6c118573b4a1664560f34998940274c"
+    },
+    {
+      "file": "tutor-vocabulary-serif-42d1bef865d9.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.40.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 34364,
+      "sha256": "1b5b7e6eba0a7a95f142349a9a214f55c30b025183a5ddc64e364ac6e5472b1e"
+    },
+    {
+      "file": "tutor-vocabulary-serif-43f1f8560f9b.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.51.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 30040,
+      "sha256": "dadb6d424a9bd9264082a0fcb522cd1b92b74126f6508d125a549c6a52a2f306"
+    },
+    {
+      "file": "tutor-vocabulary-serif-47b69a1e4d6d.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.38.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 39684,
+      "sha256": "0ed19348b9acc0d78251a9358dfcd406f1e68d86ed3d3080dcf2352042e37131"
+    },
+    {
+      "file": "tutor-vocabulary-serif-4cff5ca457de.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.76.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 34612,
+      "sha256": "9513ffe226cad7bee226ef503eeb32733443530882cd9dbd628fcc54ab066533"
+    },
+    {
+      "file": "tutor-vocabulary-serif-4ec1c28c1907.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.41.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 26576,
+      "sha256": "f97119290ab53f15ddcf931c20f89ac822787b59fcbde8439bca09ff9ba77405"
+    },
+    {
+      "file": "tutor-vocabulary-serif-5248cb456e19.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.82.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 32600,
+      "sha256": "f2fd134835797badf5edb26ff2513507cf67827b0503b53493c4a07a3543acb1"
+    },
+    {
+      "file": "tutor-vocabulary-serif-5293eb6bba1a.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.29.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 38108,
+      "sha256": "2b99bfe3ebbbee489e29e6e7261bd43911b4fef73f567c40fb046726d6e1fba5"
+    },
+    {
+      "file": "tutor-vocabulary-serif-53d486d2ad63.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.66.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 36504,
+      "sha256": "c4afcce8095fbb98cdfee097ffaeacd4f5bf6692d4b655ff3fc82651a8199937"
+    },
+    {
+      "file": "tutor-vocabulary-serif-5721b9f55a8c.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.44.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 37972,
+      "sha256": "c79ebadffcbc63731481f32fb59c3690e776cd0dea07bc3bc920c9f58573f6ea"
+    },
+    {
+      "file": "tutor-vocabulary-serif-58925be1ff26.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.33.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 34764,
+      "sha256": "668cb1a991576f49da8bb311efb227e888752b05d4a5983d39fab70b5e056d6f"
+    },
+    {
+      "file": "tutor-vocabulary-serif-58d6c03ce69d.woff2",
+      "url": "https://fonts.gstatic.com/l/font?kit=H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWq633skZUXpf5cZONRMV8mhw3SRuvMqdecDWWEn73tmn6eVZNP5ykPPmPHD3DqudX4arxUUPsc9jMjuKLe4ylgHKih0tEE3zvE-Pqd-1u19JxegKudKOchCmS9EVtOIvJtuWE0XnELGH0a57-Jssg9o1PiDCM_7nrMGmW3lgBmN9NTsHyTo9tT_g7FCK1gTaL95oX13f_E8H8QbuSlwkrYph1DCX7OfXYT8Z1RxHFs9gY3lpNYa6dAAN-ERfrlAbA0KUpnL1N_REWXoaSlYQyhgU8yrAA9z4gPzYnrt-15BaamGT6FPAZdHbREC02nOBIdNFpfaLGGkMz5ZglO6dkDR7HyKGGk_RYxZXrNzmijNi9GWmeBY_VxHD0T7XXm_ErCsE8w-HHNnipGh0Ee1XLwNXqedOjrk_ZGJOOEJPGJyeaEVuInbVr0CwS8hf0uMdg0ZYdHR7--ZuPVn2W7reJgsOlErWafwfPvyZLdvcR-lIA0UDCUp1DCJowv-y2asShlT0FbZDKpYb3Am8E7XxE0JcbuukbKh6O6sPw0k99gCR2z-dFKDnfI_-s_jS4OLKIfD7Us08v-OY204vF1F4DNVRNfiUtYgwG3hpqoKwRLmwqXksvTj7yFNvqjq76k0XyBqd2zvtsHJqQrdYWD7WwYLzS4F2H9qrbhAkE0kjYxLQBl8fFw5cR1VYKg8YPPAx63y7_wtM54adiJhjbnkFzXBkTrtFhAHt6GXizBAHDZhUbQ-Gwqq6aivYIdcdnfhLDTZtEiKZY9ciuIpEoCVVv0NsxClCQ5q-YfIOPeVficMRmbuDKrYD7xhJrdr44gvMu_DDaAGTDU0lko-aNbwfG27K46DGa4VF8ow5ZQ0lSYFKKChfYS5t04RGNVZkeEsCueS3ZtIYzxtN3mLWs92zKUDhWyA02Pg6vp1cxEHQ58ybMgSx8kpMsfjP18-igzQV0BTwJTOVEo57HezEGKw5mMLJf4GRSEVT6h2YaW8yyMyr-MfKMCNVQPVoow&skey=37fe335b8fd815cc&v=v36",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 52060,
+      "sha256": "946f7a2eccd64d875b510f9d1e8e605fd30a2894750f7e921b97c83746a6e719"
+    },
+    {
+      "file": "tutor-vocabulary-serif-59f38ec52e46.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.77.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 27224,
+      "sha256": "9d298d19de6fa484d53e9fc566a784320d3a34b9dac7f96e60a8e7afd97f28dc"
+    },
+    {
+      "file": "tutor-vocabulary-serif-5a079950569f.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.85.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 21816,
+      "sha256": "5f82871e558477f3b479dad534993f2bc5b41aa99cf8bb867a2bbe7ccc3b5569"
+    },
+    {
+      "file": "tutor-vocabulary-serif-5bae5b46eac7.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.34.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 33960,
+      "sha256": "66c35dc76153487b017608264634ea093981271548c59aaa394772ed08c81e73"
+    },
+    {
+      "file": "tutor-vocabulary-serif-5c4de6745668.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.32.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 35632,
+      "sha256": "286168fa3f8c3ff0393f7be781beedb78d319703458e84233d490b91427cb064"
+    },
+    {
+      "file": "tutor-vocabulary-serif-666a9c942c01.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.107.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 41844,
+      "sha256": "3c9fded1c99c9b9ff49a2946e3f9d1fdfffe7d99f5afb83ed36bcdfa4cb863db"
+    },
+    {
+      "file": "tutor-vocabulary-serif-6c0fdf773449.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.83.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 30896,
+      "sha256": "4e65935907a097807dcbc71ab80d0ac87ece0c60e09437c85e79546cc0e3c966"
+    },
+    {
+      "file": "tutor-vocabulary-serif-6d237b1085a1.woff2",
+      "url": "https://fonts.gstatic.com/s/notoseriftc/v37/XLYzIZb5bJNDGYxLBibeHZ0BnHwmuanx8cUaGX9aMOpGUX0OtQ__6wAz38iTx4hXFby9Bs3q2e57ciWURAY9WpIx.68.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 22560,
+      "sha256": "fe3aaa245e5f6c31232c9345ec531d3a05556439d8689650f2ce1de03dae7e31"
+    },
+    {
+      "file": "tutor-vocabulary-serif-6d6f7550573f.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.114.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 39360,
+      "sha256": "70c38bdf292733a2167b8091110fc650442b9888cece984552ec6c90775b0e22"
+    },
+    {
+      "file": "tutor-vocabulary-serif-6eb5f48b8121.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.64.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 27052,
+      "sha256": "1bd4082ecf77eca7a90b0d8f2bed3757ea13268fb0fc693d6b46653aec202e72"
+    },
+    {
+      "file": "tutor-vocabulary-serif-706996dff677.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.78.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 37096,
+      "sha256": "f1b0994f0406bf6f01cd31ea312cbf2f7e114e224053f6040a57a3720066bbce"
+    },
+    {
+      "file": "tutor-vocabulary-serif-76b46abc5e78.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.27.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 34048,
+      "sha256": "04a269894c40bda831579d523c916d592937a71c81be01cc5334368c7b5d5bca"
+    },
+    {
+      "file": "tutor-vocabulary-serif-796b0bbf35e3.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.28.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 35520,
+      "sha256": "6d6246c6fd7a03e5eee9ccbbae5a0bf67ff9624535575e2a34a7bb1d10b3d862"
+    },
+    {
+      "file": "tutor-vocabulary-serif-7d35bf3978ce.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.104.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 42612,
+      "sha256": "02acf1996e65a18f1740e9d6bc22ab75b0095aeedb014d43fc8653154af09f17"
+    },
+    {
+      "file": "tutor-vocabulary-serif-7e7a571ba810.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.106.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 43148,
+      "sha256": "a69e4919aaf46031a1bfa206280a497669b2af64f0de0a973cfdb0601406a1cf"
+    },
+    {
+      "file": "tutor-vocabulary-serif-825fd50b3120.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.60.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 31860,
+      "sha256": "c4d16a9a50ff199e3fb1f724e4de1554d988125d5b9f82e2141cd96d8a099009"
+    },
+    {
+      "file": "tutor-vocabulary-serif-84194dbc3b7e.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.24.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 43748,
+      "sha256": "74edac9ceae09ba64ec6c5029a45a768dcfa40a4b6cce51c8b0418150b18c384"
+    },
+    {
+      "file": "tutor-vocabulary-serif-845ff62bd4f7.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.103.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 44476,
+      "sha256": "45fb7120ec9d94c70bd107bffadfc17176c0e81cc531b115324fc872a6948aba"
+    },
+    {
+      "file": "tutor-vocabulary-serif-87de7cce42b8.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.100.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 44800,
+      "sha256": "d3c38854e9bbe14c9e9e7007d47fbecf9bd51e7a67585c96538f1e40a1f8def2"
+    },
+    {
+      "file": "tutor-vocabulary-serif-880f9870f2b9.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.109.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 41812,
+      "sha256": "f07bcd4a75335ccd17deaf012e51b732658b69d340363aec9ad8392b4ad1d7b8"
+    },
+    {
+      "file": "tutor-vocabulary-serif-896310e70dd4.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.102.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 42172,
+      "sha256": "fbb76004518f2c84e088db7f422bbbb6b322fef39f636f89aa0463a114de5373"
+    },
+    {
+      "file": "tutor-vocabulary-serif-8df80a6b9eb8.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.46.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 40772,
+      "sha256": "0931bf8ea722d78f80595729507547f67e4b45344ef8b21381c20cdcd32be2bf"
+    },
+    {
+      "file": "tutor-vocabulary-serif-8e0997e082ca.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.69.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 38460,
+      "sha256": "d4be17011f92b819855d0fc092230c0eb13baad1be4bd17d9b6bd9b0ee8ebd6b"
+    },
+    {
+      "file": "tutor-vocabulary-serif-90188abe1292.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.111.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 42724,
+      "sha256": "781006ca8d5463354fb6fde2b118875a6da699b1796ce22be3abc003777b6b71"
+    },
+    {
+      "file": "tutor-vocabulary-serif-910d7bfc0b58.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.53.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 28512,
+      "sha256": "d02835c0c38db449e5bdc5d02e3cdee9a98c5a83668db45ea4c3ceedeb26ad98"
+    },
+    {
+      "file": "tutor-vocabulary-serif-96f47459b292.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.67.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 37656,
+      "sha256": "4984939cfbdf151cde1a5108c294d310e749def5d91af0f3b1b3495eb963a5fa"
+    },
+    {
+      "file": "tutor-vocabulary-serif-97096cd1167d.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.49.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 37080,
+      "sha256": "85ac5231f9a586452eeb6b5b23198e547dcc18fc6903755d7ff87a2af5bdc7ef"
+    },
+    {
+      "file": "tutor-vocabulary-serif-99ad2c37227b.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.118.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 30804,
+      "sha256": "2d8ada37568200a83ad829b355c863a705e875cde00571c89a8f903b138b3907"
+    },
+    {
+      "file": "tutor-vocabulary-serif-9a8c57069ad6.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.73.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 29204,
+      "sha256": "4f7bc6b6b51b96c5d7107a4b1476e4d6136ff0b019a0adf5c028eec37d3175b7"
+    },
+    {
+      "file": "tutor-vocabulary-serif-9c8b8a00fb26.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.71.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 33128,
+      "sha256": "99b09b56badaabbd842d58a0b48905b2b62eb8dc91514081264247c1eebaf102"
+    },
+    {
+      "file": "tutor-vocabulary-serif-9ce40fa04203.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.42.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 33116,
+      "sha256": "cb42250607c16ac6644ad2bfcb783c3355ede2fd3834cc2d5cd9c2e343d2ce6d"
+    },
+    {
+      "file": "tutor-vocabulary-serif-9df8817962e1.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.22.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 44632,
+      "sha256": "68cf19eb70c5a1cad04ba1eb7b89231843e12aab918963c898b7e744e87e726f"
+    },
+    {
+      "file": "tutor-vocabulary-serif-9ea6a87c008d.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.43.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 30832,
+      "sha256": "b5b61d6a1157229150ff66d1d2997ff72d0e6722e92e05ba7b3ebe716b36a2da"
+    },
+    {
+      "file": "tutor-vocabulary-serif-9f4dee1caf4f.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.37.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 35708,
+      "sha256": "53b49f61dc76d9ec3e302fc4d2e64f1cdf81ec61902f7216e58d68f348972973"
+    },
+    {
+      "file": "tutor-vocabulary-serif-aa05e85a776f.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.116.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 35464,
+      "sha256": "0e385bef95ce8fdfac8b3e1776f042b59e02c4d3160a967809fb6a8a22b0990e"
+    },
+    {
+      "file": "tutor-vocabulary-serif-abe5a5caa4f9.woff2",
+      "url": "https://fonts.gstatic.com/l/font?kit=H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWq6w3jkZUNpf5ZZONuMV80hw3URur3qdeZDWaYn7jgmninVKpx5hE5P1jrDkn0uOrCa4N_UcQN9wwpuZzg4hR_HZWF0-wv3gfz-cav-meE9ahTgZ-YKdMWC1CuEG9FI8V4uFYBX0YVGUk75oqos_s2omDxDREG7nfgGmiOlg5cN91NsHKto9Za_gPmCKd1Tajh5o_Z3fX98GoVbvCYwl3epghLCWv_fWUC8YJqxGJS9hMqloREa41UAPOZRdbMAZwSKWZHL3xURGigoYeOYSqFgW0irCM9z6shzarpt85zBYWsGQCGPDhFHYtPC3KpOC0aNGVfaI6tkPX_Zj5i6e88R4fXKFSW_SM2ZUjozlifNT9XWXeCYOVjHy0R7mf6_1_hs1oy-2vunTBohFsS1m_1Nmawd_XhkOp-J_O5J-GUyvaaVfM7bkraCBSahu0EMugaZrRURIqZZdbAnFG8rtBYs9pSrluHws7cyqvhvv5hl7UzUwCzpGPaJbwO-CKlsiVGTE1JZzisYrT-mN8IXA4lJsf4uUfThKGes_kgkNtdChml-t10DXfw_OoOjiwZL6czDLIw0M3BO7ad4MlGFbn_Vyxei3d1gTO2hKiVKTFRmT-6kP7ljY6_NNacqZGC01Keq_eqvPAAJI8cd6Kj70gXLRCrFnrJq63YA18JkygjLB1T8NFz5ONDVKa38KDLAjKYypLjtetVaP6qhxDhkWbWB37RtWtXH-2HXx3CAUHJhHfv-V0yqpOhvLcyf9LBirvhaN0TJ5swfCSqqkY5W1bwOMZlmjEnpfAKLvXsW-SJPwSqti2LbibbipzyoY4dsvyeAgCYFwbf3G8m95hYz8uB4pAHAluZWm05zaJo3GaFGpCli9sB6PUySkhhaG-wvgm2RVdRL5Ppu_3YIkoR1BKlATW6DGymjI_K2vx0EjlHxooSRCU9q_4Ig8h49R46TmswQC5cNnwg6J_tw1G-zImgI4fZFgarWiqr1pGe_DqPxa2ec70hOlMSWYQ6S9QTsLHJ2jLLOTkGWPq5Bt_0mMw_DZq-y4VN9iLVSS-zBlZhko6MNJHhbjSMrZiNxYzaViMOkLW0YYF0V4iEfS98JWhY7-Jp2FN-D_0Szdpk_oa3ecm-U-eKLLcAUMNWH3JaLaDk-inDCGcOoytP9lrZ1Yrs3fWWNStubt6nVoNDyP-MSd3foqZK7dgmbbXEpvFOCGCBe1Bo2mA1-UCfAJquXLPK0qfi2FYFHVaNQACxhVBuvjuU7HXzNWQeCRV4tqgE0F9O-I850zCD00Ob0aZ45FsId7VjZZKeXn1xgHtWS7ix7RzeeFN9DYaflEDN7eoczNAl0b2MVMa3VA8I9j-v_4rw9Iau8wwci6-Vnh3rnkoUeEogPq4_YoKqiIso0fks1wKF2L9hXudAR36UjugipO5b2z1k66mWvTLy7q0txYZuiEmHruu5CN4D3Aid4YZiMniQ3r2WYv7BAUIZh54krj32N8TleqdMhkvrZG_BT2rl_wqbuNm9b5k1uqpoYf19ElzyGdgKmQd01OaJY17GHZGmDieADLa0YVt-nJwaFmVYIl4BzeWpiOeUOLkWrGC4L5y3pAh1LYv35V957jigjX5Y4Vw-AEYkEqyyPyTqZXfIOyQHOggjrBIOPXeszLIHiYwTi-HFZn0xclO6LgUeRaP8A6254GeUFEPAtSgaT5rFMLICxAGepZ_wtWrG&skey=37fe335b8fd815cc&v=v36",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 87236,
+      "sha256": "41a8f8e5d493c20975f84ff3bfbc2cc091fd9f0144526987cd916b4c6a9d47a5"
+    },
+    {
+      "file": "tutor-vocabulary-serif-ae8df4229a9b.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.26.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 37516,
+      "sha256": "ee1c7471882eaf5709ad479d849bcc70eef214803732bdfb8dd56fd502e132dd"
+    },
+    {
+      "file": "tutor-vocabulary-serif-b1c5e21b0112.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.55.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 32452,
+      "sha256": "9335e5aa92ad3ef8b200e7816cc4a09848be9ead6178319db16c22cd3d63da02"
+    },
+    {
+      "file": "tutor-vocabulary-serif-c26c52f3a404.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.63.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 33804,
+      "sha256": "7dbf09a682a4e05cc0de4c5fe93a79d3bdc6053147f29a21f295da532e5e26e5"
+    },
+    {
+      "file": "tutor-vocabulary-serif-c3ea02c807c2.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.25.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 41088,
+      "sha256": "20b2e93a5303c61e6b0e44dfa042f994d82c3ad07f516cf597ed9dcd7beec66e"
+    },
+    {
+      "file": "tutor-vocabulary-serif-c5baeb956a74.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.115.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 38216,
+      "sha256": "e613ce4ca826a1e6a94565095e32385ae30644870f0e6e11465f1570a308fe9a"
+    },
+    {
+      "file": "tutor-vocabulary-serif-caef921a8dde.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.68.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 28556,
+      "sha256": "28302b1b4d060e430cf017b32df943740cdfb5a9bc34e4e7f9998db0f5aeb051"
+    },
+    {
+      "file": "tutor-vocabulary-serif-d2245e40cc58.woff2",
+      "url": "https://fonts.gstatic.com/l/font?kit=H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWq658Nzo5myOkvPfktQFdj3zWBHcygyuE&skey=37fe335b8fd815cc&v=v36",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 2680,
+      "sha256": "fd00ef8b25916d888eca067a0b7378e41bbbdb37d4479e900e606e966c5eb107"
+    },
+    {
+      "file": "tutor-vocabulary-serif-d4b0a7a57aff.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.35.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 33388,
+      "sha256": "550c508b2da2f686ad407094fc61abb8ca4955579a2a651296e4687df991eebd"
+    },
+    {
+      "file": "tutor-vocabulary-serif-d4b51b2e1105.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.47.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 38900,
+      "sha256": "32e1b98d5994e97170930a6f8b833715ea3965dd2a1415fcd6046e96c7055433"
+    },
+    {
+      "file": "tutor-vocabulary-serif-d4d6436c5dfa.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.30.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 40412,
+      "sha256": "d64a121cdd32be0a6e82bec5a9c918893ea9537f07a8bb2f10e6a6654bb2f598"
+    },
+    {
+      "file": "tutor-vocabulary-serif-d8b63193f0bc.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.110.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 41908,
+      "sha256": "5f828453da22a27898473a8a844d1d7d1a56cadaf76471a9c676ac9ff131e291"
+    },
+    {
+      "file": "tutor-vocabulary-serif-e24257c84d51.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.62.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 41948,
+      "sha256": "1d36caa852ee220398f9a65ad101a67b24fcc7a113146a0d1db6aa0b1d5d7313"
+    },
+    {
+      "file": "tutor-vocabulary-serif-e42ca2a48717.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.113.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 39828,
+      "sha256": "a39469f99e4d3b6e269ff700d8b2edc0bea839d0c46cf43d0c1a1c8a71ad8dc7"
+    },
+    {
+      "file": "tutor-vocabulary-serif-e6b815b1eff8.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.50.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 33908,
+      "sha256": "a914664a32e633cb38770d83feb472e90e4ace016ccafb0634f3e4f9ded0d6ec"
+    },
+    {
+      "file": "tutor-vocabulary-serif-ead18d37b144.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.81.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 31920,
+      "sha256": "72b8d3706a36345da7281d52b8e1402646541a2a873059443a825e6ac21fe0c9"
+    },
+    {
+      "file": "tutor-vocabulary-serif-eb2e0d63abce.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.57.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 39076,
+      "sha256": "c719a170320a936006435ef3b866396ccb3240f095e6192cd1a9676a45364913"
+    },
+    {
+      "file": "tutor-vocabulary-serif-ec8e8a526c4b.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.112.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 39948,
+      "sha256": "8b2392a29608a069b9636467ec19a0aed362671d8a4f3dd403b5dd13926cbc2a"
+    },
+    {
+      "file": "tutor-vocabulary-serif-ee343855e31e.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.79.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 30736,
+      "sha256": "f08743b215770a2dc231e056d0128b8a5b607985e2aabbeb76a19a8d0df455ad"
+    },
+    {
+      "file": "tutor-vocabulary-serif-f260db3a6a93.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.105.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 42780,
+      "sha256": "b05da70aec9bf352fb77b3a07e5477c95587eb836a720943460a49d8fffc84d2"
+    },
+    {
+      "file": "tutor-vocabulary-serif-f8f5befcb43c.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.65.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 30352,
+      "sha256": "8c63cc77c1d220108f47708b6806eddb56da5fddc877d2e8f8bed9f592e82719"
+    },
+    {
+      "file": "tutor-vocabulary-serif-fd0e0ccd3425.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.108.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 43852,
+      "sha256": "a9d450627989c9e65347e9ea95146034f15d168b74285e84e8a23d256c3ef28c"
+    },
+    {
+      "file": "tutor-vocabulary-serif-fea088771ac3.woff2",
+      "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWqm5Tjb17qLDam6T2isIOpAN0AzDc6KDF2jLlrDm0HbsE.21.woff2",
+      "families": [
+        "Tutor Vocabulary Serif"
+      ],
+      "bytes": 13968,
+      "sha256": "198318a26fef917346dd6ed4c78da03f1c5760a04ca865b70f414183890ebba0"
+    }
+  ],
+  "licenses": [
+    {
+      "family": "DM Sans",
+      "file": "dm-sans-OFL.txt",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/dmsans/OFL.txt",
+      "bytes": 4482,
+      "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+    },
+    {
+      "family": "Lora",
+      "file": "lora-OFL.txt",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/lora/OFL.txt",
+      "bytes": 4423,
+      "sha256": "1d9a970809ac804b582a6ce7f0ebc4e7fefcbfd7ff6299cad35ee656a21be716"
+    },
+    {
+      "family": "Noto Sans SC",
+      "file": "noto-sans-OFL.txt",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssc/OFL.txt",
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "family": "Noto Serif SC",
+      "file": "noto-serif-OFL.txt",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notoserifsc/OFL.txt",
+      "bytes": 4350,
+      "sha256": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6"
+    },
+    {
+      "family": "LXGW WenKai TC",
+      "file": "lxgw-wenkai-tc-OFL.txt",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/lxgwwenkaitc/OFL.txt",
+      "bytes": 4390,
+      "sha256": "4fff27d35db0e22cd81d58da6f20e09f415cf354a3338e3cf1fc0eb9222c7174"
+    }
+  ]
+}

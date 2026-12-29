@@ -1,5 +1,11 @@
 # Importers and font builders
 
+`python3 scripts/self-host-google-fonts.py prepare|install|check --cache /tmp/tutor-font-self-host`
+mirrors every runtime Google WOFF2 onto the Lovable CDN, removes the root Google
+stylesheet and verifies exact source/license bytes and installed ranges. See
+[self-hosted fonts](../public/fonts/self-hosted/README.md). It changes hosting
+only, not glyph designs; self-hosting alone is not offline support.
+
 `python3 scripts/build-style-font-coverage.py --source-dir /tmp/style-fonts
 --output-dir /tmp/style-build [--check]` builds/checks the shared style-matched
 sans and print Extras subsets, reusing the existing exact subset generator.
