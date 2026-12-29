@@ -2,8 +2,11 @@ import type { Word } from './mandarin';
 import type { CatalogRow } from './catalog-store';
 import { parsePinyin, toneMark } from './pinyin-guide';
 
-type Occurrence = { forms: string[]; owner: string; field: string };
+type Occurrence = { forms: string[]; owner: string; field: string; sourceText?: string };
 const contextEntry = (word: Word) => word.entry?.sourceName === 'Meaning reference context';
+const CITED_PLACEHOLDER = 'Cited expression; the supplied evidence does not record an independent English definition.';
+const isPlaceholderMeaning = (text: string) => !text.trim() || /^Cited (?:expression|dictionary form);/i.test(text.trim());
+const ALT_FORM_NOTE = /(?:used in|in)\s+([\p{Script=Han}/／|]+)\s*[,:]\s*(?:an?\s+)?alternative form of\s+([\p{Script=Han}]+(?:\s*[/／|]\s*[\p{Script=Han}]+)*)(?:\s*\(([^)]+)\))?([^;]*)/iu;
 /** Only explicit co-listed source spellings may remove a repeated scope; unrelated
  * contextual compounds and qualifications remain exactly as written. */
 function occurrences(word: Word): Occurrence[] {
@@ -23,6 +26,59 @@ export function sourceContextMeaning(word: Word): string {
 export const impliedReadingNote = (word: Word): string | undefined =>
   contextEntry(word) && !word.entry?.pinyinDisplay.trim() && word.pinyin
     ? 'Implied from source-context character readings; the word pronunciation is not recorded.' : undefined;
+
+/** Resolve placeholder "Cited expression" entries whose source note explicitly names a
+ * whole-expression "alternative form of <target>" (e.g. 𥐞碭/𥐞砀 → 芒碭). Single-character
+ * alternative-form notes are skipped so a character gloss never becomes a compound meaning.
+ * Fail closed when no unique non-placeholder target gloss or trailing English description exists. */
+export function resolveSourceContextWords(list: Word[]): Word[] {
+  const byForm = new Map<string, Word[]>();
+  for (const w of list) {
+    if (w.entry?.entryKind !== 'word' || isPlaceholderMeaning(w.meaning)) continue;
+    for (const form of [w.hanzi, w.entry.traditional]) {
+      if (!form) continue;
+      const bucket = byForm.get(form);
+      if (bucket) bucket.push(w);
+      else byForm.set(form, [w]);
+    }
+  }
+  return list.map(word => {
+    if (!contextEntry(word) || word.variantNote || word.meaning !== CITED_PLACEHOLDER) return word;
+    for (const row of occurrences(word)) {
+      if (typeof row.sourceText !== 'string') continue;
+      const match = row.sourceText.match(ALT_FORM_NOTE);
+      if (!match) continue;
+      const srcForms = (match[1] ?? '').split(/[/／|]/).map(s => s.trim()).filter(Boolean);
+      const dstRaw = (match[2] ?? '').trim();
+      const dstForms = dstRaw.split(/[/／|]/).map(s => s.trim()).filter(Boolean);
+      if (!dstForms.length || dstForms.some(form => Array.from(form).length < 2)) continue;
+      const inSrc = srcForms.includes(word.hanzi);
+      const inDst = dstForms.includes(word.hanzi);
+      if (!inSrc && !inDst) continue;
+      if (inSrc) {
+        const targets = dstForms.flatMap(form => byForm.get(form) ?? []).filter(t => t.id !== word.id);
+        const uniqueMeanings = [...new Set(targets.map(t => t.meaning))];
+        if (uniqueMeanings.length === 1 && targets[0]) {
+          const target = targets[0];
+          const pinyin = match[3]?.trim();
+          const altNote = `alternative form of ${dstRaw}${pinyin ? ` (${pinyin})` : ''}`;
+          const dict = target.entry?.sourceName || 'Vocabulary';
+          return {
+            ...word,
+            meaning: target.meaning,
+            variantNote: {
+              note: altNote,
+              source: `Gloss recorded for ${target.hanzi}, the form this entry is an alternative form of · ${dict}`,
+            },
+          };
+        }
+      }
+      const desc = (match[4] ?? '').replace(/^\s*,\s*/, '').trim();
+      if (desc && /[A-Za-z]/.test(desc)) return { ...word, meaning: `(source context) ${desc}` };
+    }
+    return word;
+  });
+}
 
 /** Presentation-only fallback requested for contextual expressions, never a new lexical
  * reading or recording. Exact source-scoped readings win; otherwise require one unique

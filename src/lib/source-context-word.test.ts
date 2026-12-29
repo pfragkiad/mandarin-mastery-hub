@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { fixtureEntries, fixtureCategories, entryToWord } from './data-contract';
-import { impliedReadingNote, sourceContextWord } from './source-context-word';
+import { fixtureEntries, fixtureCategories, entryToWord, vocabularyData } from './data-contract';
+import { impliedReadingNote, resolveSourceContextWords, sourceContextWord } from './source-context-word';
 import type { CatalogRow } from './catalog-store';
 
 const makeWord = () => entryToWord({ ...fixtureEntries[0]!, sourceName: 'Meaning reference context', simplified: '驫驫水',
@@ -47,5 +47,20 @@ describe('Source-context word presentation', () => {
     expect(sourceContextWord({ ...makeWord(), pinyin: 'recorded' }, characters).pinyin).toBe('recorded');
     const word = entryToWord(fixtureEntries[0]!, fixtureCategories);
     expect(sourceContextWord(word, characters)).toBe(word);
+  });
+  it('resolves 𥐞碭 and 𥐞砀 to 芒碭’s recorded translation and keeps the alternative-form note for ⓘ', () => {
+    const words = resolveSourceContextWords(vocabularyData.entries.map(e => entryToWord(e, vocabularyData.categories)));
+    for (const hanzi of ['𥐞碭', '𥐞砀']) {
+      const item = words.find(w => w.hanzi === hanzi);
+      expect(item?.meaning).toContain('Mount Mang and Mount Dang');
+      expect(item?.variantNote?.note).toBe('alternative form of 芒碭／芒砀 (Mángdàng)');
+      expect(item?.variantNote?.source).toContain('芒碭');
+    }
+    // Trailing English description in the same clause (𲐇惹熊曲 / 亞爾惹熊曲 / 亚尔惹熊曲)
+    expect(words.find(w => w.hanzi === '𲐇惹熊曲')?.meaning).toContain('Doilungdêqên, Lhasa');
+    // Single-character alternative-form notes must never copy a character gloss onto a compound
+    for (const hanzi of ['流馬', '𧔦螉', '獶人']) {
+      expect(words.find(w => w.hanzi === hanzi)?.meaning).toMatch(/^Cited expression;/);
+    }
   });
 });

@@ -6,6 +6,7 @@ import { speakTts, pronunciationRate, type PronunciationSpeed, type AudioAttachm
 import type { SearchMode } from './site-search';
 import { recordedWordForms } from './word-forms';
 import { ALL_VOCABULARY_LEVELS, entryToWord, categoryName, loadVocabularyData, sentencePhraseEntries, phraseStyle, PHRASE_STYLES, vocabularyData, vocabularyPartsForLevels, type Entry } from "./data-contract";
+import { resolveSourceContextWords } from './source-context-word';
 export { ALL_VOCABULARY_LEVELS };
 export type Word = {
   id: string;
@@ -146,7 +147,7 @@ export function loadVocabulary(levels?: readonly string[]): Promise<Word[]> {
   const load = (!levels?.length || levels.includes('All levels')) && pendingVocabulary
     ? pendingVocabulary
     : loadVocabularyData(levels).then(({ categories, entries, allLoaded }) => {
-        const loaded = entries.map((e) => entryToWord(e, categories));
+        const loaded = resolveSourceContextWords(entries.map((e) => entryToWord(e, categories)));
         if (sentencePhrasesLoaded) {
           loaded.push(...sentencePhraseEntries(entries).map((e) => entryToWord(e, categories)));
         }
