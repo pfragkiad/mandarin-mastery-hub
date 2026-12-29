@@ -1,3 +1,8 @@
+## Rare-character font coverage
+- [x] Measure existing Characters against declared app and live Google font faces: 12,608 selectable records; 156 lack handwritten coverage, 241 print, 242 sans, and 53 lack every style. Device-installed fonts are excluded.
+- [x] Check PlanKai v0.100 beta P1: it covers 17 of the 156 handwritten gaps, 35 of the 147 meaning-reference additions, and 𥐞; among those additions only 蟝 lacks every declared style. No font files changed.
+- [ ] Decide whether to add the prerelease PlanKai P1 subset after the owner reviews the coverage; preserve all existing fallbacks for uncovered records.
+
 ## Unicode character hints
 - [x] Fix the shared Han-character check so 𥐞 opens its exact hint in Vocabulary grid and details.
 - [x] Check every included Characters Han form plus examples across supplementary blocks; 123 focused tests pass. Browser verified 𥐞 grid/detail hints at 1280/390px and later-block 𱉵. Shared sentence/writing hints inherit the fix; lessons already use Unicode-aware checks. Correct source-note boxes and print-sheet selection too, without changing recorded data or deliberate common-character browser speech substitutions.
