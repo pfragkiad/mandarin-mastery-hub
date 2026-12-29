@@ -35,6 +35,8 @@ vi.mock('@tanstack/react-router', () => ({
   useNavigate: () => navigate,
 }));
 vi.mock('./workspace', () => ({
+  // These popup fixtures do not mount a workspace for inline meaning links.
+  useOptionalWorkspace: () => null,
   useWorkspace: () => ({
     items: [
       { id: 'jintian', hanzi: '今天', pinyin: 'jīntiān', meaning: 'today', collection: 'Time', level: 'Level 1', audio: { url: 'https://example.com/jintian.mp3', source: 'Test', license: 'Test' } },

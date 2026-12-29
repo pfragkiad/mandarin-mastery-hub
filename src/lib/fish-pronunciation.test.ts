@@ -4,6 +4,10 @@ import { fishPinyinSyllables, fishPronunciationText } from './fish-pronunciation
 const tagged = (reading: string) => `<|phoneme_start|>${reading}<|phoneme_end|>`;
 
 describe('Fish Chinese pronunciation control', () => {
+  it('keeps both syllables for rare source-context words', () => {
+    expect(fishPronunciationText('䗚蟭', 'bó jiāo')).toBe(`${tagged('bo2')}${tagged('jiao1')}`);
+    expect(fishPronunciationText('𥐞碭', 'máng dàng')).toBe(`${tagged('mang2')}${tagged('dang4')}`);
+  });
   it('pins 大学生 to its recorded dàxuéshēng reading', () => {
     expect(fishPronunciationText('大学生', 'dàxuéshēng')).toBe(
       `${tagged('da4')}${tagged('xue2')}${tagged('sheng1')}`,

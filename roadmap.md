@@ -1,4 +1,5 @@
 ## Source-context word cards
+- [x] Verify full-word browser TTS for 䗚蟭 and 𥐞碭 in grid/detail speakers; 47 focused tests pass. Browser requests checked with a simulated Mandarin voice; actual device speech remains unverified. Original records and exact syllable/tone scope preserved.
 - [x] Verify 媞媞 uses its context-specific secondary tí reading, not primary shì.
 - [x] Remove repeated own-word scope, offer source-qualified implied pinyin and retain left-aligned unavailable audio.
 - [x] Verify contextual grid/detail cards and narrow/wide Grid/List alignment; test unchanged source records and missing/ambiguous handling. Browser speech requests verified with a simulated Mandarin voice; audible pronunciation was not checked.

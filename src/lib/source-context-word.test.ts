@@ -2,6 +2,11 @@ import { describe, expect, it } from 'vitest';
 import { fixtureEntries, fixtureCategories, entryToWord, vocabularyData } from './data-contract';
 import { impliedReadingNote, resolveSourceContextWords, sourceContextWord } from './source-context-word';
 import type { CatalogRow } from './catalog-store';
+import { catalog, characterAudioRequest, hydrateCatalog } from './catalog-store';
+import { readCatalog } from '@/test/catalog-fixture';
+import { fishPinyinSyllables } from './fish-pronunciation';
+import { hydrateUsageOrder } from './usage-frequency';
+import { readFileSync } from 'node:fs';
 
 const makeWord = () => entryToWord({ ...fixtureEntries[0]!, sourceName: 'Meaning reference context', simplified: '驫驫水',
   pinyinDisplay: '', tokens: [], audio: null, meanings: ['(source context) river name (in 驫驫水)'],
@@ -11,6 +16,29 @@ const makeWord = () => entryToWord({ ...fixtureEntries[0]!, sourceName: 'Meaning
 }, fixtureCategories);
 const characters: CatalogRow[] = [['驫', 'biāo', '', ''], ['水', 'shuǐ', '', '']];
 describe('Source-context word presentation', () => {
+  it('preserves both TTS syllables for 䗚蟭 and 𥐞碭 without sending unsupported rare Hanzi to the device voice', () => {
+    hydrateCatalog(readCatalog());
+    hydrateUsageOrder(JSON.parse(readFileSync('public/data/usage-order.json', 'utf8')));
+    for (const [hanzi, expected] of [['䗚蟭', 'bó jiāo'], ['𥐞碭', 'máng dàng']] as const) {
+      const entry = vocabularyData.entries.find(e => e.simplified === hanzi)!;
+      const word = sourceContextWord(entryToWord(entry, vocabularyData.categories), catalog.characters);
+      expect(word.pinyin).toBe(expected);
+      const request = characterAudioRequest(word.hanzi, word.pinyin);
+      expect(request.text).toBe(hanzi);
+      expect(Array.from(request.browserText ?? '')).toHaveLength(2);
+      expect(request.browserText).toMatch(/^[\u4e00-\u9fff]{2}$/);
+      Array.from(request.browserText!).forEach((glyph, index) => {
+        const surrogate = catalog.characters.find(row => row[0] === glyph)!;
+        expect(fishPinyinSyllables(surrogate[1])).toEqual([fishPinyinSyllables(expected)![index]]);
+      });
+      expect(entry.pinyinDisplay).toBe('');
+    }
+    expect(characterAudioRequest('𥐞碭', 'máng').browserText).toBeUndefined();
+    expect(characterAudioRequest('𥐞碭', '').browserText).toBeUndefined();
+    expect(characterAudioRequest('中国', 'zhōng guó').browserText).toBeUndefined();
+    expect(characterAudioRequest('䗚蟭', 'bó jiāo').browserText).toBe('博交');
+    expect(characterAudioRequest('𥐞碭', 'máng dàng').browserText).toBe('忙荡');
+  });
   it('omits only repeated own-word scope and retains the source qualification', () => {
     const word = makeWord();
     expect(sourceContextWord(word, characters).meaning).toBe('(source context) river name');
