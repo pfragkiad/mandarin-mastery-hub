@@ -25,10 +25,17 @@ describe('Handwritten font source preference', () => {
     expect(state.save).toHaveBeenCalledExactlyOnceWith({ ...defaultPreferences, handwrittenFontSource: 'web' });
   });
 
-  it('offers the source choice only while Handwritten is selected', () => {
+  it('keeps the source choice visible but inert while another style is selected', () => {
     state.font = 'Sans';
     render(<PreferencesPage/>);
     expect(screen.getByRole('group', { name: 'Character style' })).toBeInTheDocument();
-    expect(screen.queryByRole('group', { name: 'Handwritten font' })).not.toBeInTheDocument();
+    const group = screen.getByRole('group', { name: 'Handwritten font' });
+    expect(group).toBeInTheDocument();
+    // Every option is disabled, so a click cannot change the saved source.
+    for (const name of ['Device Kai font', 'App web font']) {
+      expect(screen.getByRole('button', { name: new RegExp(`^${name}$`) })).toBeDisabled();
+    }
+    fireEvent.click(screen.getByRole('button', { name: /^App web font$/ }));
+    expect(state.save).not.toHaveBeenCalled();
   });
 });
