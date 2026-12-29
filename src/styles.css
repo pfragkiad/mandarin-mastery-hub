@@ -1193,7 +1193,6 @@ this keeps the number right beside the stroke tile. */
 @media(max-width:580px) { .catalog-tabs > [role='tablist'] { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); overflow-x: visible; }.catalog-tabs [role='tab'] { gap: 7px; font-size: 12px; padding: 0 10px; }.catalog-entry-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }.catalog-entry { padding: 10px; }.topbar-actions { gap: 4px; }.topbar-actions > a:first-child, .topbar-actions .avatar, .breadcrumb-home { display: none; }.breadcrumbs > svg { display: none; }.catalog-detail-title { gap: 12px; }.catalog-pagination { font-size: 10px; } }
 
 .daily-word > a.daily-word-content { height: auto; padding: 0; color: var(--foreground); }
-.daily-word-content:hover h3 { color: var(--primary); }
 .traditional-character, .is-traditional [lang="zh-CN"], .is-traditional .word-level { color: var(--traditional); }
 /* Traditional marker as a pill matching the Radical pill shape, in the record's own colour. */
 .word-hsk-id.traditional-pill { font-size: 8px; color: var(--traditional); border-color: color-mix(in oklab, var(--traditional) 40%, transparent); }
@@ -1704,10 +1703,11 @@ html:root .kangxi-identity-rows { margin-top: 8px; }
 .discovery-tile-body { display: contents; }
 .overview-record-link { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; color: var(--foreground); min-width: 0; }
 .overview-record-link strong,.overview-record-link h2 { transition: color .18s ease; }
-.overview-record-link:hover strong,.overview-record-link:hover h2,.overview-record-link:focus-visible strong,.overview-record-link:focus-visible h2 { color: var(--primary); }
+.overview-record-link:hover strong,.overview-record-link:focus-visible strong { color: var(--primary); }
 /* Start's random glyph cards: the identity class (src/lib/card-ink.ts) sets --card-ink, so the
-   hanzi wears it at rest and hanzi + translation take it on hover, as on the library cards. */
-.overview-record-link:is(.is-traditional,.card-ink-radical,.card-ink-character,.card-ink-component) > strong,.overview-record-link:is(.is-traditional,.card-ink-radical,.card-ink-character,.card-ink-component):is(:hover,:focus-visible) :is(strong,h2) { color: var(--card-ink); }
+   hanzi wears it at rest and takes it on hover, as on the library cards. The translation keeps
+   its own colour. */
+.overview-record-link:is(.is-traditional,.card-ink-radical,.card-ink-character,.card-ink-component) > strong,.overview-record-link:is(.is-traditional,.card-ink-radical,.card-ink-character,.card-ink-component):is(:hover,:focus-visible) strong { color: var(--card-ink); }
 .overview-library-search { position: relative; z-index: 21; margin: 0 0 24px; }
 .overview-library-search .hero-search { width: 100%; max-width: none; margin: 0; }
 .overview-library-search .search-field input { height: 56px; font-size: 14px; padding-left: 48px; border-color: color-mix(in oklab, var(--primary) 55%, var(--border)); box-shadow: var(--shadow-soft); }
@@ -1948,7 +1948,7 @@ p.source-note { color: var(--muted-foreground); font-size: 9px; line-height: 1.7
 .catalog-card .component-reuse-label { font-size: 9px; }
 .catalog-card .traditional-label { font-size: 7px; }
 .catalog-card .catalog-entry:hover, .catalog-card .catalog-entry:focus-visible { background: transparent; }
-.catalog-card .catalog-entry:hover strong:not(.traditional-character), .catalog-card .catalog-entry:hover .catalog-entry-meaning, .catalog-card .catalog-entry:focus-visible strong:not(.traditional-character), .catalog-card .catalog-entry:focus-visible .catalog-entry-meaning { color: var(--primary); }
+.catalog-card .catalog-entry:hover strong:not(.traditional-character), .catalog-card .catalog-entry:focus-visible strong:not(.traditional-character) { color: var(--primary); }
 .catalog-card-audio-error { font-size: 10px; color: var(--muted-foreground); padding: 0 16px 10px; }
 @media(max-width:1150px) { .glyph-category-row { flex-wrap: wrap; } .glyph-category-row .vocabulary-saved-filter { flex-basis: 100%; margin-left: 0; } }
 @media(max-width:580px) {
@@ -2483,8 +2483,8 @@ html:root .library-minimal .card-rail-usage { display: none; }
    (characters-page.tsx `cardInk`, word-card.tsx, writing-practice.tsx) set the ink token on
    whatever element carries them: purple traditional, gold sourced radicals, green Characters,
    foreground Components. On a card, `card-ink` plus that class makes the hanzi wear the ink,
-   hover/selected/reveal/focus frames take it, and the translation stays foreground until
-   hovered; outside a card (the Practice reading glyph) the element just reads the token.
+   hover/selected/reveal/focus frames take it, and the translation always stays foreground.
+   Outside a card (the Practice reading glyph) the element just reads the token.
    Traditional form tiles inside a card keep their own purple. */
 .is-traditional { --card-ink: var(--traditional); }
 .card-ink-radical { --card-ink: var(--hsk-id); }
@@ -2500,7 +2500,13 @@ html:root .library-minimal .card-rail-usage { display: none; }
 .word-card:is(.card-ink, .stroke-card).is-selected { border-color: var(--card-ink); box-shadow: 0 0 0 1px var(--card-ink); }
 .word-card:is(.card-ink, .stroke-card).is-revealed:not(.is-selected) { outline-color: var(--card-ink); }
 .word-card:is(.card-ink, .stroke-card)[tabindex="-1"]:focus, .word-card:is(.card-ink, .stroke-card) :is(.word-open, .catalog-entry):focus-visible { outline-color: var(--card-ink); }
-[class*="reveal-hide-"] .word-card:is(.card-ink, .stroke-card):hover :is(.catalog-entry-meaning, .word-meaning), .word-card:is(.card-ink, .stroke-card) .catalog-entry:is(:hover, :focus-visible) :is(strong, .catalog-entry-meaning):not(.traditional-character) { color: var(--card-ink); }
+/* A card body is a ghost button whose hover text colour is the accent, and a List row body
+   additionally carries .glyph-usage-reference's hover ink. The translation is content, not a
+   control, so the body keeps its resting text colour while the card is hovered or
+   keyboard-focused: in Grid and List, in Show-all and every Hide mode. The hanzi and the
+   controls keep their own ink through the identity rules below and in .catalog-card. */
+.word-card :is(.word-open, .catalog-entry):is(:hover, :focus-visible) { color: var(--foreground); }
+.word-card:is(.card-ink, .stroke-card) .catalog-entry:is(:hover, :focus-visible) strong:not(.traditional-character) { color: var(--card-ink); }
 /* Variant tiles inside a traditional radical card are other forms, not traditional
    themselves — keep them muted despite the `.is-traditional [lang]` rule above. */
 .word-card.is-traditional .radical-tile-forms [lang="zh-CN"] { color: var(--muted-foreground); }
