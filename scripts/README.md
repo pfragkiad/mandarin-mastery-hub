@@ -1,5 +1,13 @@
 # Importers and font builders
 
+`python3 scripts/build-style-font-coverage.py --source-dir /tmp/style-fonts
+--output-dir /tmp/style-build [--check]` builds/checks the shared style-matched
+sans and print Extras subsets, reusing the existing exact subset generator.
+Original sources, Google range snapshots, licenses, manifests and asset pointers
+are documented in [style coverage](../public/fonts/style-coverage/README.md).
+The separate [original WenKai builder](../public/fonts/wenkai-coverage/README.md)
+continues to own handwritten coverage; neither builder changes catalogue data.
+
 `python scripts/import-word-reference-characters.py --write` / `--check` fills
 147 exact character-card gaps in the meaning-reference Words expansion and its
 newly cited contexts. It preserves prior rows/IDs/audio/geometry, binds Unicode,

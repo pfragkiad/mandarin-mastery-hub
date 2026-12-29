@@ -1,3 +1,7 @@
+## Sans and print font coverage
+- [x] Generate disjoint matching Extras subsets from full Noto Sans + Plangothic and BabelStone + Jigmo; preserve handwritten forms and existing coverage. 73 sans + 74 print slices total 3,864,692 bytes, loaded only for displayed ranges; every catalogue character has matching style coverage.
+- [x] Independent rebuild verifies exact source/license/subset hashes and installed ranges; all 11 focused font/handoff tests pass. Browser verified actual custom fonts and hints for 𥐞碭, 㺑㺝 and 蠄蟝 in both styles at 1280/390/restored-1280px; all 147 font response hashes match. Compared before/after tile appearance; shared borders, colour, spacing and alignment retained. Build OK; existing nested-button warnings unchanged. Not every catalogue glyph was visually inspected.
+
 ## Rare-character font coverage
 - [x] Compare the full LXGW WenKai fonts against the same gaps. Full LXGW WenKai TC v1.330 (the design the app already serves) fixes 48 of 156 handwritten gaps and 35 of 53 every-style gaps, and does not contain 𥐞 or 蟝. Full LXGW WenKai v1.530 fixes 155 of 156 handwritten gaps (only 𠩺 left), 52 of 53 every-style gaps, covers 𥐞 and 蟝, and would move 2,869 characters off the geometric Tutor Rare Han fallback. PlanKai P1 fixes 17 of 156.
 - [x] Check the two LXGW variants visually side by side: the v1.530 default variant draws the same handwritten design as the TC variant the app uses, so its subsets can sit behind the existing Kai faces without a style change.
