@@ -18,6 +18,6 @@ describe('handwritten variant override font', () => {
     for (const glyph of ['為', '为']) expect(covered.has(glyph.codePointAt(0)!)).toBe(false);
   });
   it('precedes the vocabulary and Google handwritten faces', () => {
-    expect(css).toContain("--font-hanzi: 'KaiTi', 'STKaiti', 'Tutor Kai Variants', 'Tutor Vocabulary Kai', 'LXGW WenKai TC', 'Tutor Kai Extras', serif; }");
+    expect(css).toContain("--font-hanzi: 'KaiTi', 'STKaiti', 'Tutor Kai Variants', 'Tutor Vocabulary Kai', 'LXGW WenKai TC', 'Tutor Kai Extras', 'Tutor Rare Han', serif; }");
   });
 });

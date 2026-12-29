@@ -1,7 +1,9 @@
 ## Rare-character font coverage
 - [x] Compare the full LXGW WenKai fonts against the same gaps. Full LXGW WenKai TC v1.330 (the design the app already serves) fixes 48 of 156 handwritten gaps and 35 of 53 every-style gaps, and does not contain 𥐞 or 蟝. Full LXGW WenKai v1.530 fixes 155 of 156 handwritten gaps (only 𠩺 left), 52 of 53 every-style gaps, covers 𥐞 and 蟝, and would move 2,869 characters off the geometric Tutor Rare Han fallback. PlanKai P1 fixes 17 of 156.
 - [x] Check the two LXGW variants visually side by side: the v1.530 default variant draws the same handwritten design as the TC variant the app uses, so its subsets can sit behind the existing Kai faces without a style change.
-- [ ] Decide which font to add as the handwritten fallback for the uncovered characters.
+- [x] Owner selected full original LXGW WenKai v1.530, not PlanKai.
+- [x] Generate and store disjoint demand-loaded subsets through the shared Kai Extras family, retaining existing exact-form overrides and fallback.
+- [x] Verify deterministic source/subset hashes, all 43 stored-font response hashes and exact runtime coverage; 13 focused tests pass. Browser verified matching handwritten 𥐞碭, 㺑㺝, 𬌷㺝 and 蠄蟝 plus exact character hints at 1280/390/1280px. Build OK. Existing nested-button warnings remain unchanged; 𠩺 still has no original-WenKai glyph.
 
 ## Unicode character hints
 - [x] Fix the shared Han-character check so 𥐞 opens its exact hint in Vocabulary grid and details.

@@ -8,3 +8,7 @@ Source/subset hashes and licensing are recorded beside the import review.
 original-WenKai web subset and its unchanged OFL license. The other existing
 font subsets and Google Fonts remain referenced by `src/styles.css`. Font loads
 follow exact `unicode-range` demand and do not enter JavaScript bundles.
+
+[Original WenKai handwritten coverage](wenkai-coverage/README.md) extends the
+existing Kai Extras family with disjoint, demand-loaded v1.530 subsets; existing
+Kai shapes/overrides keep priority and print/sans are unchanged.

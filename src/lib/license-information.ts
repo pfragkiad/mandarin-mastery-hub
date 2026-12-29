@@ -77,6 +77,7 @@ export const LICENSE_GROUPS: LicenseGroup[] = [
   ] },
   { id: 'fonts', title: 'Fonts', entries: [
     { name: 'LXGW WenKai, LXGW WenKai TC, Noto Sans SC, Noto Serif SC', url: 'https://fonts.google.com', use: 'The three character styles.', license: 'SIL Open Font License 1.1', licenseUrl: 'https://openfontlicense.org' },
+    { name: 'LXGW WenKai v1.530', url: 'https://github.com/lxgw/LxgwWenKai', use: 'Small embedded handwritten fallback subsets for rare characters; existing Kai forms keep priority.', credits: ['LXGW; The Klee Project Authors'], license: 'SIL Open Font License 1.1', licenseUrl: '/fonts/pinyin-character-coverage/OFL.txt' },
     { name: 'DM Sans, Lora', url: 'https://fonts.google.com', use: 'Interface text and headings.', license: 'SIL Open Font License 1.1', licenseUrl: 'https://openfontlicense.org' },
     { name: 'BabelStone Han PUA', url: 'https://www.babelstone.co.uk/Fonts/PUA.html', use: 'Graphical components that have no standard character.', license: 'See the font’s page for its terms' },
     { name: 'BabelStone Han 16.0.3', url: 'https://www.babelstone.co.uk/Fonts/Han.html', use: 'Renamed exact-code-point fallback subsets for rare characters and words cited by meanings. Original glyphs and notices are retained.', credits: ['Andrew West; Arphic Technology'], license: 'Arphic Public License', licenseUrl: '/fonts/wiktionary-character-expansion/arphic-license.txt' },

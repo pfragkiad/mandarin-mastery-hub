@@ -485,3 +485,12 @@ or mismatched tone-heading styles. It also verifies the mockup's horizontal
 Second syllable rule and centred vertical First syllable axis, hiding both
 in selector mode. Fresh reloads retain Neutral.
 Screenshots and failure evidence stay under `/tmp/browser/tone-transition/`.
+
+## Original WenKai coverage
+
+`build-wenkai-coverage.py --source-font <pinned v1.530.ttf> --output-dir /tmp/wenkai-build`
+builds exact, disjoint handwritten fallback subsets. `--check` rebuilds and
+compares source/subset byte hashes, current runtime points and installed CSS
+against the [font manifest](../public/fonts/wenkai-coverage/README.md). Source
+fonts stay outside the repository; upload outputs with `lovable-assets` and
+retain the returned pointers. Never refresh a source hash to hide a mismatch.
