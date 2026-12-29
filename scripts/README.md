@@ -1,5 +1,13 @@
 # Importers and font builders
 
+`python scripts/import-word-reference-characters.py --write` / `--check` fills
+147 exact character-card gaps in the meaning-reference Words expansion and its
+newly cited contexts. It preserves prior rows/IDs/audio/geometry, binds Unicode,
+CC-CEDICT and dictionary evidence, and keeps 54 English drafts unreviewed. Two
+Cantonese context Words records retain empty Mandarin pinyin. See the
+[batch guide](../importer/data/vocabulary-references/characters/README.md) and
+`python scripts/import-word-reference-characters.test.py`.
+
 `python scripts/audit-babelstone-stroke-candidates.py --write` / `--check`
 generates the [offline BabelStone stroke-candidate audit](../reports/babelstone-stroke-candidates/README.md)
 and the separate [inferred-order runtime handoff](../public/data/INFERRED_STROKE_ORDERS.md)

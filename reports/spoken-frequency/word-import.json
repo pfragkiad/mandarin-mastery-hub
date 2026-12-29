@@ -11,20 +11,20 @@
     "written": "No written word source is supplied. Jun Da is character-only. HSK level/index remain curriculum metadata, never empirical frequency.",
     "coverage": "Form coverage counts each exact headword once; record-ID coverage preserves homographs. Source corpus token coverage has a separate denominator."
   },
-  "vocabularyRecordCount": 13643,
-  "uniqueVocabularyForms": 14391,
+  "vocabularyRecordCount": 13645,
+  "uniqueVocabularyForms": 14393,
   "vocabularyInputs": {
     "src/data/vocabulary/index.json": {
-      "sha256": "c46580cb4bc40326d04770326d84a8204c2b7a02d41eaf9be20005c4f17c2db0",
-      "bytes": 660401
+      "sha256": "662414a89b1aef0dcf6d4b37e437728ecdc177db2ddec14fc9b0ce4d262c8c30",
+      "bytes": 660497
     },
     "src/data/vocabulary/level-1.json": {
       "sha256": "1cfbab73aef57b02e1391926dde24827947fea844d47beec57bb954f01634172",
       "bytes": 1431984
     },
     "src/data/vocabulary/unlevelled.json": {
-      "sha256": "8e56e51849e2c90c84a063d23de5f7a3c04eb7db8dbed2479dc102e68e7c2f9b",
-      "bytes": 5710661
+      "sha256": "b34548bc46de71c02bb3ef66ec27cc3be09590fef3232d4aaf21f697a1be5de6",
+      "bytes": 5714387
     },
     "src/data/vocabulary/level-2.json": {
       "sha256": "fee68fbb550ddd8020d70fed8bf9b434f1a261919d9257e049841a69ad5eedcc",
@@ -69,9 +69,9 @@
       "sourceTypes": 99121,
       "tokenDenominator": 33546516,
       "contextDenominator": 6243,
-      "uniqueVocabularyForms": 14391,
+      "uniqueVocabularyForms": 14393,
       "matchedForms": 12152,
-      "matchedFormPercent": 84.44166493,
+      "matchedFormPercent": 84.42993122,
       "unmatchedForms": [
         "T裇",
         "㘓哰",
@@ -855,6 +855,7 @@
         "忽冷忽热",
         "怎麼",
         "怐愗",
+        "怐豆",
         "怔忪",
         "性价比",
         "性別",
@@ -1748,6 +1749,7 @@
         "蟏蛸",
         "蟱𧍪",
         "蟲",
+        "蠄蟝",
         "蠄蟧",
         "蠏",
         "蠐螬",
@@ -3415,7 +3417,9 @@
         "4a815c42-288f-56d4-8604-4454fa93ae64",
         "74f01fd3-0a3b-589a-9848-8a34917d1f12",
         "c4b6c34c-df58-57dd-ab56-686adf05e34d",
-        "4762db78-0527-5551-9cd4-0644dd56c612"
+        "4762db78-0527-5551-9cd4-0644dd56c612",
+        "1450ca9f-0067-57a2-9d48-bcdbc1ce0428",
+        "7659c108-23e4-5284-a2e7-d1f3b4db9335"
       ],
       "corpusTokenCoveragePercent": 94.05817284
     },
@@ -3423,9 +3427,9 @@
       "sourceTypes": 88085,
       "tokenDenominator": 31207184,
       "contextDenominator": 5175,
-      "uniqueVocabularyForms": 14391,
+      "uniqueVocabularyForms": 14393,
       "matchedForms": 12157,
-      "matchedFormPercent": 84.47640887,
+      "matchedFormPercent": 84.46467033,
       "unmatchedForms": [
         "T裇",
         "㘓哰",
@@ -4183,6 +4187,7 @@
         "心眼儿",
         "忻州市",
         "怐愗",
+        "怐豆",
         "怔忪",
         "怠工",
         "急中生智",
@@ -5085,6 +5090,7 @@
         "蟏蛸",
         "蟱𧍪",
         "蟲",
+        "蠄蟝",
         "蠄蟧",
         "蠏",
         "蠐螬",
@@ -6768,7 +6774,9 @@
         "221f3a62-6726-5cc3-a58c-ccde80f28af6",
         "4a815c42-288f-56d4-8604-4454fa93ae64",
         "c4b6c34c-df58-57dd-ab56-686adf05e34d",
-        "4762db78-0527-5551-9cd4-0644dd56c612"
+        "4762db78-0527-5551-9cd4-0644dd56c612",
+        "1450ca9f-0067-57a2-9d48-bcdbc1ce0428",
+        "7659c108-23e4-5284-a2e7-d1f3b4db9335"
       ],
       "corpusTokenCoveragePercent": 94.35378085
     }
@@ -7113,7 +7121,7 @@
   ],
   "runtime": {
     "path": "public/data/word-frequency.json",
-    "sha256": "fd953dfd787a27c109729c3728b9fd34678215835177bd0dfe6d0653d139b9fa",
-    "bytes": 5468456
+    "sha256": "e3b01bc4cd2b602bcd1dd5d2dc9e82a0e40cdeea5af4dcac2d3d89ca4289888e",
+    "bytes": 5468620
   }
 }

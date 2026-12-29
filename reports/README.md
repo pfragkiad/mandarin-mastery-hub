@@ -1,5 +1,15 @@
 # Audit and review reports
 
+[Word-reference character cards](word-reference-character-import.json) lists
+147 source-bound additions, their containing word IDs and zero remaining card
+gaps. It distinguishes 54 unreviewed dictionary English drafts and two qualified
+Cantonese context references. Generate/check with
+`scripts/import-word-reference-characters.py`; see the
+[source guide](../importer/data/vocabulary-references/characters/README.md).
+The [frontend handover](word-reference-character-frontend-handoff.md) records the
+synced supplementary-Han changes, exact delivery scope, completed data checks and
+the owner's boundary against further frontend checks/dependency changes here.
+
 [Multi-character meaning references](vocabulary-meaning-references.json) binds
 each word/glyph meaning reference to actual Words record IDs, including targets
 introduced by imported meanings. The initial import adds 1,235 records; source

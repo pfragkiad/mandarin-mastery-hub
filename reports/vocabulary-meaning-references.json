@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "planSha256Utf8CrlfToLf": "cd97948a43b918ae8542f9848922c308ce1b49b64b57082eb4bd2f7d203a505f",
   "scope": "All Vocabulary meanings, rendered variant glosses, Characters/Components/Radicals/Strokes meanings, per-reading meanings and definition supplements; recursively includes imported targets.",
-  "wordRecords": 13643,
+  "wordRecords": 13645,
   "addedWordRecords": 1235,
-  "resolvedOccurrences": 5254,
-  "resolvedWrittenForms": 1816,
+  "resolvedOccurrences": 5288,
+  "resolvedWrittenForms": 1818,
   "missingReferences": [],
   "unrecordedMandarinReadings": [
     "bd5e4a18-a485-529e-8997-59dee96193a9",
@@ -30357,6 +30357,556 @@
       "sourceText": "in 葐蒕: luxuriant growth; fragrance; also in the plant name 千年蒕",
       "entryIds": [
         "0bda9f0e-d3d1-51cf-8d2a-37ab7213045a"
+      ]
+    },
+    {
+      "forms": [
+        "倱伅"
+      ],
+      "reading": null,
+      "start": 8,
+      "end": 10,
+      "text": "倱伅",
+      "form": "倱伅",
+      "owner": "characters:伅",
+      "field": "meaning",
+      "sourceText": "used in 倱伅; see 倱",
+      "entryIds": [
+        "0cc06893-67f7-5d73-89fe-4fc9bf1cd8e6"
+      ]
+    },
+    {
+      "forms": [
+        "傝儑"
+      ],
+      "reading": null,
+      "start": 64,
+      "end": 66,
+      "text": "傝儑",
+      "form": "傝儑",
+      "owner": "characters:傝",
+      "field": "meaning",
+      "sourceText": "uneasy; shameless; neglectful of proper business or decorum (in 傝儑)",
+      "entryIds": [
+        "75081221-4005-5dbf-abf6-e1d2d7e12c7f"
+      ]
+    },
+    {
+      "forms": [
+        "厏厊"
+      ],
+      "reading": null,
+      "start": 39,
+      "end": 41,
+      "text": "厏厊",
+      "form": "厏厊",
+      "owner": "characters:厏",
+      "field": "meaning",
+      "sourceText": "incompatible; not fitting together (in 厏厊)",
+      "entryIds": [
+        "4a97bde2-a3df-5a6b-bb8a-2df70b942abc"
+      ]
+    },
+    {
+      "forms": [
+        "嚈噠"
+      ],
+      "reading": null,
+      "start": 8,
+      "end": 10,
+      "text": "嚈噠",
+      "form": "嚈噠",
+      "owner": "characters:嚈",
+      "field": "meaning",
+      "sourceText": "used in 嚈噠, the name of the Hephthalites (White Huns)",
+      "entryIds": [
+        "3ce1d447-9f07-5c39-a745-6201a55e484a"
+      ]
+    },
+    {
+      "forms": [
+        "埫塎"
+      ],
+      "reading": null,
+      "start": 22,
+      "end": 24,
+      "text": "埫塎",
+      "form": "埫塎",
+      "owner": "characters:塎",
+      "field": "meaning",
+      "sourceText": "unsettled; uneasy (in 埫塎)",
+      "entryIds": [
+        "ccc17c37-03a0-51d1-89ef-e95bffa3001d"
+      ]
+    },
+    {
+      "forms": [
+        "嬮嬱"
+      ],
+      "reading": null,
+      "start": 22,
+      "end": 24,
+      "text": "嬮嬱",
+      "form": "嬮嬱",
+      "owner": "characters:嬱",
+      "field": "meaning",
+      "sourceText": "variant of 㜞; used in 嬮嬱",
+      "entryIds": [
+        "a3d89124-b279-529a-9fe7-1a1a7051cd1a"
+      ]
+    },
+    {
+      "forms": [
+        "嵱嵷"
+      ],
+      "reading": null,
+      "start": 43,
+      "end": 45,
+      "text": "嵱嵷",
+      "form": "嵱嵷",
+      "owner": "characters:嵱",
+      "field": "meaning",
+      "sourceText": "many mountain peaks rising and falling (in 嵱嵷)",
+      "entryIds": [
+        "bb359e03-cca4-54e7-bdae-04e957a94195"
+      ]
+    },
+    {
+      "forms": [
+        "巏嵍"
+      ],
+      "reading": null,
+      "start": 8,
+      "end": 10,
+      "text": "巏嵍",
+      "form": "巏嵍",
+      "owner": "characters:巏",
+      "field": "meaning",
+      "sourceText": "used in 巏嵍, a mountain name west of Longyao County, Hebei",
+      "entryIds": [
+        "a7624f90-2405-519d-9b3d-44a1825f9b1e"
+      ]
+    },
+    {
+      "forms": [
+        "怐豆"
+      ],
+      "reading": null,
+      "start": 8,
+      "end": 10,
+      "text": "怐豆",
+      "form": "怐豆",
+      "owner": "characters:怐",
+      "field": "meaning",
+      "sourceText": "(Cant.) 怐豆 to stare",
+      "entryIds": [
+        "1450ca9f-0067-57a2-9d48-bcdbc1ce0428"
+      ]
+    },
+    {
+      "forms": [
+        "怐愗"
+      ],
+      "reading": null,
+      "start": 8,
+      "end": 10,
+      "text": "怐愗",
+      "form": "怐愗",
+      "owner": "characters:愗",
+      "field": "meaning",
+      "sourceText": "used in 怐愗 (kòu mào)",
+      "entryIds": [
+        "9e29860c-edf8-554b-b578-091dc2c60a92"
+      ]
+    },
+    {
+      "forms": [
+        "榠楂"
+      ],
+      "reading": null,
+      "start": 8,
+      "end": 10,
+      "text": "榠楂",
+      "form": "榠楂",
+      "owner": "characters:榠",
+      "field": "meaning",
+      "sourceText": "used in 榠楂 (míng zhā)",
+      "entryIds": [
+        "46ac3de8-9a0a-5734-b31b-649cd10ab07f"
+      ]
+    },
+    {
+      "forms": [
+        "瑊玏"
+      ],
+      "reading": null,
+      "start": 29,
+      "end": 31,
+      "text": "瑊玏",
+      "form": "瑊玏",
+      "owner": "characters:玏",
+      "field": "meaning",
+      "sourceText": "a stone inferior to jade (in 瑊玏)",
+      "entryIds": [
+        "77cf86bc-8749-5859-b143-b33e5d8db1ba"
+      ]
+    },
+    {
+      "forms": [
+        "蝄蜽"
+      ],
+      "reading": null,
+      "start": 8,
+      "end": 10,
+      "text": "蝄蜽",
+      "form": "蝄蜽",
+      "owner": "characters:蜽",
+      "field": "meaning",
+      "sourceText": "used in 蝄蜽 (wǎng liǎng)",
+      "entryIds": [
+        "7b347cbf-fc39-556c-96af-1718e07fcc91"
+      ]
+    },
+    {
+      "forms": [
+        "蝳蝐"
+      ],
+      "reading": null,
+      "start": 4,
+      "end": 6,
+      "text": "蝳蝐",
+      "form": "蝳蝐",
+      "owner": "characters:蝐",
+      "field": "meaning",
+      "sourceText": "see 蝳蝐 (dài mào)",
+      "entryIds": [
+        "dc714e11-dad5-5f9a-8049-351bb0bc4646"
+      ]
+    },
+    {
+      "forms": [
+        "蝲蛄"
+      ],
+      "reading": null,
+      "start": 8,
+      "end": 10,
+      "text": "蝲蛄",
+      "form": "蝲蛄",
+      "owner": "characters:蝲",
+      "field": "meaning",
+      "sourceText": "used in 蝲蛄 (là gǔ); used in 蝲蝲蛄 (là là gǔ)",
+      "entryIds": [
+        "b9f61d83-9e6d-5643-a238-5d68f2e66357"
+      ]
+    },
+    {
+      "forms": [
+        "蝲蝲蛄"
+      ],
+      "reading": null,
+      "start": 28,
+      "end": 31,
+      "text": "蝲蝲蛄",
+      "form": "蝲蝲蛄",
+      "owner": "characters:蝲",
+      "field": "meaning",
+      "sourceText": "used in 蝲蛄 (là gǔ); used in 蝲蝲蛄 (là là gǔ)",
+      "entryIds": [
+        "b17c514c-6577-583e-8b94-ba20a8f71e92"
+      ]
+    },
+    {
+      "forms": [
+        "螏蟍"
+      ],
+      "reading": null,
+      "start": 16,
+      "end": 18,
+      "text": "螏蟍",
+      "form": "螏蟍",
+      "owner": "characters:螏",
+      "field": "meaning",
+      "sourceText": "a centipede (in 螏蟍)",
+      "entryIds": [
+        "494f8fc6-d229-54fc-a305-4d2dbc8d558f"
+      ]
+    },
+    {
+      "forms": [
+        "蠄蟧"
+      ],
+      "reading": null,
+      "start": 8,
+      "end": 10,
+      "text": "蠄蟧",
+      "form": "蠄蟧",
+      "owner": "characters:蠄",
+      "field": "meaning",
+      "sourceText": "(Cant.) 蠄蟧, a spider; 蠄蟝, a toad",
+      "entryIds": [
+        "e82a0e6d-b8a6-55fc-b177-c56bcae4ab66"
+      ]
+    },
+    {
+      "forms": [
+        "蠄蟝"
+      ],
+      "reading": null,
+      "start": 22,
+      "end": 24,
+      "text": "蠄蟝",
+      "form": "蠄蟝",
+      "owner": "characters:蠄",
+      "field": "meaning",
+      "sourceText": "(Cant.) 蠄蟧, a spider; 蠄蟝, a toad",
+      "entryIds": [
+        "7659c108-23e4-5284-a2e7-d1f3b4db9335"
+      ]
+    },
+    {
+      "forms": [
+        "靉霼"
+      ],
+      "reading": null,
+      "start": 36,
+      "end": 38,
+      "text": "靉霼",
+      "form": "靉霼",
+      "owner": "characters:霼",
+      "field": "meaning",
+      "sourceText": "cloudy or indistinct appearance (in 靉霼)",
+      "entryIds": [
+        "3c71c293-1613-5d65-bc96-df6d60599cd2"
+      ]
+    },
+    {
+      "forms": [
+        "靉靅"
+      ],
+      "reading": null,
+      "start": 42,
+      "end": 44,
+      "text": "靉靅",
+      "form": "靉靅",
+      "owner": "characters:靅",
+      "field": "meaning",
+      "sourceText": "dense clouds spreading across the sky (in 靉靅)",
+      "entryIds": [
+        "d6ad60aa-63df-5aa5-a777-614a7f8a5017"
+      ]
+    },
+    {
+      "forms": [
+        "鬅鬠"
+      ],
+      "reading": null,
+      "start": 43,
+      "end": 45,
+      "text": "鬅鬠",
+      "form": "鬅鬠",
+      "owner": "characters:鬅",
+      "field": "meaning",
+      "sourceText": "unkempt hair; loose; flowing hair; (Cant.) 鬅鬠, to be slovenly dressed",
+      "entryIds": [
+        "562ee665-ffa5-557d-a900-7df9946e227d"
+      ]
+    },
+    {
+      "forms": [
+        "鵱鷜"
+      ],
+      "reading": null,
+      "start": 17,
+      "end": 19,
+      "text": "鵱鷜",
+      "form": "鵱鷜",
+      "owner": "characters:鷜",
+      "field": "meaning",
+      "sourceText": "a wild goose (in 鵱鷜)",
+      "entryIds": [
+        "9ce3510f-b424-5200-81d1-3b3e0e4c1a9d"
+      ]
+    },
+    {
+      "forms": [
+        "鶶鷵"
+      ],
+      "reading": null,
+      "start": 36,
+      "end": 38,
+      "text": "鶶鷵",
+      "form": "鶶鷵",
+      "owner": "characters:鷵",
+      "field": "meaning",
+      "sourceText": "a crow-like, greyish-white bird (in 鶶鷵)",
+      "entryIds": [
+        "0c0cd6a0-cb33-5ae4-8912-913466925a85"
+      ]
+    },
+    {
+      "forms": [
+        "傏𠊲"
+      ],
+      "reading": null,
+      "start": 19,
+      "end": 21,
+      "text": "傏𠊲",
+      "form": "傏𠊲",
+      "owner": "characters:𠊲",
+      "field": "meaning",
+      "sourceText": "rude; insolent (in 傏𠊲)",
+      "entryIds": [
+        "85b39050-ece9-57da-96e3-adaddd0abed9"
+      ]
+    },
+    {
+      "forms": [
+        "𤸵𤻱"
+      ],
+      "reading": null,
+      "start": 22,
+      "end": 24,
+      "text": "𤸵𤻱",
+      "form": "𤸵𤻱",
+      "owner": "characters:𤸵",
+      "field": "meaning",
+      "sourceText": "a type of illness (in 𤸵𤻱)",
+      "entryIds": [
+        "d430320c-6ba2-5b49-a2ad-3eb1719397c9"
+      ]
+    },
+    {
+      "forms": [
+        "蟱𧍪"
+      ],
+      "reading": null,
+      "start": 19,
+      "end": 21,
+      "text": "蟱𧍪",
+      "form": "蟱𧍪",
+      "owner": "characters:𧍪",
+      "field": "meaning",
+      "sourceText": "an insect name (in 蟱𧍪)",
+      "entryIds": [
+        "9cd822d4-92b0-5935-ab05-9fbf9fd8c351"
+      ]
+    },
+    {
+      "forms": [
+        "岭巆",
+        "岭𫶕"
+      ],
+      "reading": null,
+      "start": 8,
+      "end": 15,
+      "text": "岭巆 / 岭𫶕",
+      "form": "岭巆",
+      "owner": "characters:𫶕",
+      "field": "meaning",
+      "sourceText": "used in 岭巆 / 岭𫶕 (líng yíng)",
+      "entryIds": [
+        "0c49a7ad-4fe0-5012-8d4d-a4b9cc27393d"
+      ]
+    },
+    {
+      "forms": [
+        "岭巆",
+        "岭𫶕"
+      ],
+      "reading": null,
+      "start": 8,
+      "end": 15,
+      "text": "岭巆 / 岭𫶕",
+      "form": "岭𫶕",
+      "owner": "characters:𫶕",
+      "field": "meaning",
+      "sourceText": "used in 岭巆 / 岭𫶕 (líng yíng)",
+      "entryIds": [
+        "0c49a7ad-4fe0-5012-8d4d-a4b9cc27393d"
+      ]
+    },
+    {
+      "forms": [
+        "鶆䴈",
+        "𱉵𬸩"
+      ],
+      "reading": null,
+      "start": 8,
+      "end": 15,
+      "text": "鶆䴈 / 𱉵𬸩",
+      "form": "鶆䴈",
+      "owner": "characters:𱉵",
+      "field": "meaning",
+      "sourceText": "used in 鶆䴈 / 𱉵𬸩 (lái ǎo)",
+      "entryIds": [
+        "8dcac323-fa31-5727-97fe-8f2d8604ebbb"
+      ]
+    },
+    {
+      "forms": [
+        "鶆䴈",
+        "𱉵𬸩"
+      ],
+      "reading": null,
+      "start": 8,
+      "end": 15,
+      "text": "鶆䴈 / 𱉵𬸩",
+      "form": "𱉵𬸩",
+      "owner": "characters:𱉵",
+      "field": "meaning",
+      "sourceText": "used in 鶆䴈 / 𱉵𬸩 (lái ǎo)",
+      "entryIds": [
+        "8dcac323-fa31-5727-97fe-8f2d8604ebbb"
+      ]
+    },
+    {
+      "forms": [
+        "齱齵",
+        "𱌶𱌹"
+      ],
+      "reading": null,
+      "start": 8,
+      "end": 15,
+      "text": "齱齵 / 𱌶𱌹",
+      "form": "齱齵",
+      "owner": "characters:𱌶",
+      "field": "meaning",
+      "sourceText": "used in 齱齵 / 𱌶𱌹 (zōu yú)",
+      "entryIds": [
+        "eee04740-ef7f-5bd4-86d1-61316af05636"
+      ]
+    },
+    {
+      "forms": [
+        "齱齵",
+        "𱌶𱌹"
+      ],
+      "reading": null,
+      "start": 8,
+      "end": 15,
+      "text": "齱齵 / 𱌶𱌹",
+      "form": "𱌶𱌹",
+      "owner": "characters:𱌶",
+      "field": "meaning",
+      "sourceText": "used in 齱齵 / 𱌶𱌹 (zōu yú)",
+      "entryIds": [
+        "eee04740-ef7f-5bd4-86d1-61316af05636"
+      ]
+    },
+    {
+      "forms": [
+        "蠄蟝"
+      ],
+      "reading": null,
+      "start": 8,
+      "end": 10,
+      "text": "蠄蟝",
+      "form": "蠄蟝",
+      "owner": "characters:蟝",
+      "field": "meaning",
+      "sourceText": "(Cant.) 蠄蟝, a dragonfly",
+      "entryIds": [
+        "7659c108-23e4-5284-a2e7-d1f3b4db9335"
       ]
     },
     {
