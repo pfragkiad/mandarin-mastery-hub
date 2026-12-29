@@ -1159,13 +1159,18 @@ html .workspace.is-collapsed .help-link svg:last-child { display: none; }
 .flash-missed { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }.flash-missed a { display: flex; flex-direction: column; align-items: center; border: 1px solid var(--border); border-radius: var(--control-radius); padding: 4px 10px; color: var(--foreground); text-decoration: none; transition: border-color .2s, background .2s; }.flash-missed a:hover { border-color: var(--primary); background: var(--secondary); }.flash-missed a span { font-family: var(--font-hanzi); font-size: 22px; }.flash-missed a small { font-size: 10px; color: var(--muted-foreground); }
 .flash-repeat { justify-content: flex-end; }.flash-repeat > span:last-child { min-height: 36px; }
 .flash-start { margin-left: auto; display: flex; align-items: center; }
-/* Shared style stacks: app-hosted fonts precede device Kai fonts, so every device uses the same recorded glyph designs; local Kai remains only a final fallback. */
+/* Shared style stacks: Handwritten defaults to the previous device-Kai-first behaviour;
+   App web moves the same app-hosted faces ahead of the device fonts. Sans and Print
+   always keep their app-hosted faces first. */
 :root {
   --font-hanzi-sans: 'Noto Sans SC', 'Tutor Sans Extras', 'Tutor Rare Han', 'PingFang SC', 'Microsoft YaHei', sans-serif;
-  --font-hanzi-handwritten: 'Tutor Kai Variants', 'Tutor Vocabulary Kai', 'LXGW WenKai TC', 'Tutor Kai Extras', 'Tutor Rare Han', 'KaiTi', 'STKaiti', serif;
+  --font-hanzi-handwritten-device: 'KaiTi', 'STKaiti', 'Tutor Kai Variants', 'Tutor Vocabulary Kai', 'LXGW WenKai TC', 'Tutor Kai Extras', 'Tutor Rare Han', serif;
+  --font-hanzi-handwritten-web: 'Tutor Kai Variants', 'Tutor Vocabulary Kai', 'LXGW WenKai TC', 'Tutor Kai Extras', 'Tutor Rare Han', 'KaiTi', 'STKaiti', serif;
+  --font-hanzi-handwritten: var(--font-hanzi-handwritten-device);
   --font-hanzi-print: 'Tutor Vocabulary Serif', 'Noto Serif SC', 'Tutor Serif Extras', 'Tutor Rare Han', 'SimSun', 'Songti SC', serif;
   --font-hanzi: var(--font-hanzi-sans);
 }
+:root[data-hanzi-kai='web'] { --font-hanzi-handwritten: var(--font-hanzi-handwritten-web); }
 :root[data-hanzi-font='handwritten'] { --font-hanzi: var(--font-hanzi-handwritten); }
 :root[data-hanzi-font='print'] { --font-hanzi: var(--font-hanzi-print); }
 
@@ -3735,12 +3740,12 @@ html:root { --ui-label-size: 13px; --ui-control-size: 15px; }
    Override fixed-size variants so Comfortable never leaves their text compact.
    Hanzi tiles are content, not labels: linked tiles must retain the same glyph
    size as quick-card spans when hints are disabled. */
-html:root [data-ui-button]:not(.stroke-tab):not(.decomposition-glyph) { font-size: var(--ui-control-size) !important; }
+html:root [data-ui-button]:not(.stroke-tab):not(.decomposition-glyph):not([data-font]) { font-size: var(--ui-control-size) !important; }
 /* Height and text come from the shared footer-action role at the end of this file; this rule
    only keeps the trio wrapping instead of overflowing when the card is narrow. */
 html:root .daily-hero-actions [data-ui-button] { white-space: normal; text-align: center; }
 html:root :is(.filter-select, .filter-upto-toggle, .search-field input, .form-field input, .form-field select, .practice-options select) { font-size: var(--ui-control-size); min-height: 44px; }
-html:root :is(.filter-bar button, .catalog-tools-row button, .vocabulary-saved-filter button, .catalog-pagination button, .catalog-pagination input, .writer-controls button, .writer-controls a, .writer-controls-arranged button, .drawing-actions button, .drawing-board-meta button, .game-setup button, .game-ready button, .settings-row button, .word-detail-actions button, .word-detail-actions a):not([role='switch']) { font-size: var(--ui-control-size); min-height: 40px; }
+html:root :is(.filter-bar button, .catalog-tools-row button, .vocabulary-saved-filter button, .catalog-pagination button, .catalog-pagination input, .writer-controls button, .writer-controls a, .writer-controls-arranged button, .drawing-actions button, .drawing-board-meta button, .game-setup button, .game-ready button, .settings-row button, .word-detail-actions button, .word-detail-actions a):not([role='switch']):not([data-font]) { font-size: var(--ui-control-size); min-height: 40px; }
 html:root :is(.catalog-results-count, .catalog-tab-count, .catalog-pagination, .pagination-jump, .pagination-per-page, .form-field, .settings-row label, .practice-kind, .writer-status, .stroke-guide-top, .drawing-status, .drawing-board-meta, .drawing-rule, .flash-options, .game-setup label, .game-ready, .catalog-facts dt, .catalog-record-note, .library-note, .detail-reference-label) { font-size: var(--ui-label-size); line-height: 1.6; }
 html:root .library-page [role='tab']:not(.stroke-tab) { font-size: var(--ui-control-size); }
 html:root .library-page [role='tab'] .catalog-tab-count { font-size: inherit; }
@@ -4679,7 +4684,7 @@ html:not(.dark) { --examples-link: oklch(.48 .18 278); }
 
 /* Preferences → Character style: the 永 picker at a comfortable tap size, with the
    preview line tucked directly under its row so each tap shows the new face. */
-.settings-row .font-toggle button { width: 46px; height: 38px; font-size: 20px; }
+.settings-row .font-toggle button { width: 46px; height: 38px; font-size: 28px; }
 .settings-row + .font-preview { padding: 0 0 15px; margin-top: -4px; }
 /* Phone header (≤850px, NAV_PHONE_MAX): just the page title in the display serif,
    then Search as a 44px target. Theme, display size and the account avatar move to

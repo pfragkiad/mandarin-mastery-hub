@@ -10,7 +10,7 @@ import { useWorkspace } from './workspace';
 import { audioMessage, playPronunciation, setTtsEngine } from '@/lib/audio';
 import { useAdminAccess, lockAdmin, unlockAdmin } from '@/lib/admin-access';
 import { Input } from '@/components/ui/input';
-import { defaultPreferences, vocabularySort, type Preferences } from '@/lib/learning-preferences';
+import { defaultPreferences, vocabularySort, handwrittenFontSource, type Preferences } from '@/lib/learning-preferences';
 import { HandwritingTryPad } from './handwriting-try-pad';
 import { CharacterStyleToggle } from './character-style-toggle';
 import { FilterSelect } from './filter-select';
@@ -50,6 +50,8 @@ export function PreferencesPage() {
    {/* The same 永 picker the topbar used to carry; the preview sits right under it so a tap shows the face at once. */}
    <div className="settings-row"><div><label id="font-setting-label">Character style</label><p>Handwritten, clean sans or print: the font for hanzi everywhere except stroke practice.</p></div><CharacterStyleToggle id="font-setting"/></div>
    <div className="font-preview" lang="zh-CN">学无止境，一步一步。</div>
+   {/* Handwritten alone has a device-first history; Sans and Print keep their app-hosted stacks. */}
+   {preferences.font === 'Handwritten' && <div className="settings-row"><div><label id="handwritten-font-setting-label">Handwritten font</label><p>Use your device’s Kai font when installed, or always use the app’s LXGW WenKai web font. Both keep the app’s rare-character fallbacks.</p></div><span className="writer-speed-options" role="group" aria-labelledby="handwritten-font-setting-label">{([{ value: 'device', label: 'Device Kai font' }, { value: 'web', label: 'App web font' }] as const).map(option => { const on = handwrittenFontSource(preferences.handwrittenFontSource) === option.value; return <Button key={option.value} variant="ghost" size="sm" type="button" className={on ? 'active' : ''} aria-pressed={on} onClick={() => setPreferences({...preferences,handwrittenFontSource:option.value})}>{option.label}</Button>; })}</span></div>}
    {/* Theme and display size mirror the topbar controls, so phones (whose slim header shows only Search) can change them too. Both reuse the shared segmented-button look. */}
    <div className="settings-row"><div><label id="theme-setting-label">Theme</label><p>Light or dark colours for the whole app.</p></div><span className="writer-speed-options" role="group" aria-labelledby="theme-setting-label">{(['light', 'dark'] as const).map(t => <Button key={t} variant="ghost" size="sm" type="button" className={theme === t ? 'active' : ''} aria-pressed={theme === t} onClick={() => setTheme(t)}>{t === 'light' ? <Sun/> : <Moon/>}{t === 'light' ? 'Light' : 'Dark'}</Button>)}</span></div>
   </section>

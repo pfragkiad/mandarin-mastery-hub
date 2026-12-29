@@ -28,7 +28,8 @@ describe('vocabulary font subsets', () => {
     });
   }
   it('handwritten and print styles try the subsets before the sliced web fonts', () => {
-    expect(css).toContain("--font-hanzi-handwritten: 'Tutor Kai Variants', 'Tutor Vocabulary Kai', 'LXGW WenKai TC', 'Tutor Kai Extras', 'Tutor Rare Han', 'KaiTi', 'STKaiti', serif;");
+    expect(css).toContain("--font-hanzi-handwritten-device: 'KaiTi', 'STKaiti', 'Tutor Kai Variants', 'Tutor Vocabulary Kai', 'LXGW WenKai TC', 'Tutor Kai Extras', 'Tutor Rare Han', serif;");
+    expect(css).toContain("--font-hanzi-handwritten-web: 'Tutor Kai Variants', 'Tutor Vocabulary Kai', 'LXGW WenKai TC', 'Tutor Kai Extras', 'Tutor Rare Han', 'KaiTi', 'STKaiti', serif;");
     expect(css).toContain(":root[data-hanzi-font='handwritten'] { --font-hanzi: var(--font-hanzi-handwritten); }");
     expect(css).toContain("--font-hanzi-print: 'Tutor Vocabulary Serif', 'Noto Serif SC', 'Tutor Serif Extras', 'Tutor Rare Han', 'SimSun', 'Songti SC', serif;");
     expect(css).toContain(":root[data-hanzi-font='print'] { --font-hanzi: var(--font-hanzi-print); }");

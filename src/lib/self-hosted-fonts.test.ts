@@ -42,11 +42,15 @@ describe('self-hosted runtime fonts', () => {
     }
   });
 
-  it('puts app-hosted handwritten fonts before device Kai fonts everywhere', () => {
-    const stack = css.match(/--font-hanzi-handwritten:\s*([^;]+);/)?.[1];
-    expect(stack).toBeDefined();
-    expect(stack!.indexOf("'Tutor Rare Han'")).toBeLessThan(stack!.indexOf("'KaiTi'"));
-    expect(stack!.indexOf("'KaiTi'")).toBeLessThan(stack!.indexOf("'STKaiti'"));
+  it('defaults Handwritten to device Kai and offers the app-hosted web stack', () => {
+    const device = css.match(/--font-hanzi-handwritten-device:\s*([^;]+);/)?.[1];
+    const web = css.match(/--font-hanzi-handwritten-web:\s*([^;]+);/)?.[1];
+    expect(device).toBe("'KaiTi', 'STKaiti', 'Tutor Kai Variants', 'Tutor Vocabulary Kai', 'LXGW WenKai TC', 'Tutor Kai Extras', 'Tutor Rare Han', serif");
+    expect(web).toBe("'Tutor Kai Variants', 'Tutor Vocabulary Kai', 'LXGW WenKai TC', 'Tutor Kai Extras', 'Tutor Rare Han', 'KaiTi', 'STKaiti', serif");
+    expect(css).toContain('--font-hanzi-handwritten: var(--font-hanzi-handwritten-device);');
+    expect(css).toContain(":root[data-hanzi-kai='web'] { --font-hanzi-handwritten: var(--font-hanzi-handwritten-web); }");
+    expect(root).toContain('data-hanzi-kai="device"');
+    expect(root).toContain("p.handwrittenFontSource==='web'?'web':'device'");
     expect(css).toContain(":root[data-hanzi-font='handwritten'] { --font-hanzi: var(--font-hanzi-handwritten); }");
     for (const style of ['sans', 'handwritten', 'print']) {
       expect(css).toContain(`.font-toggle button[data-font='${style}'] { font-family: var(--font-hanzi-${style}); }`);

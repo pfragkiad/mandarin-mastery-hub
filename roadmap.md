@@ -1,3 +1,7 @@
+## Handwritten font source preference
+- [x] Add a Handwritten-only Device Kai (default) / App web choice, applied before first paint and preserved on reload.
+- [x] Enlarge the three 永 Preferences style-picker glyphs to 28px with the existing shared control; verified wide/narrow against Theme, with 27 focused tests passing and build OK.
+
 ## Device-independent self-hosted fonts
 - [x] Put every app-hosted handwritten face before KaiTi/STKaiti and centralize the three style stacks so Preferences buttons and all Hanzi surfaces share the same complete fallbacks.
 - [x] Mirror 426 exact Google WOFF2 sources (18,872,352 bytes) onto the Lovable CDN with five retained OFL notices; remove the root Google stylesheet/preconnects and all runtime Google font URLs.
