@@ -47,14 +47,17 @@ export function PreferencesPage() {
   <div className="page-heading"><div><div className="eyebrow">WORKSPACE & STUDY PREFERENCES</div><h1>Preferences</h1><p>Adjust character display, frequency sources, study cards, handwriting and audio.</p></div></div>
   <div className="settings-notice"><Info size={16} className="shrink-0"/>Your preferences are saved in this browser and stay set when you come back.</div>
   <section className="settings-section"><h2>Display & typography</h2>
-   {/* The same 永 picker the topbar used to carry; the preview follows the font choices below. */}
+   {/* The same labelled 我 picker the topbar used to carry; the preview follows the font choices below. */}
    <div className="settings-row"><div><label id="font-setting-label">Character style</label><p>Handwritten, clean sans or print: the font for hanzi everywhere except stroke practice.</p></div><CharacterStyleToggle id="font-setting"/></div>
    {/* Handwritten alone has a device-first history; Sans and Print keep their app-hosted stacks.
        The row stays mounted when another style is active and only its buttons disable, so the
        choice is never missing from the page — the shared Button disabled look marks it inert. */}
-   <div className="settings-row"><div><label id="handwritten-font-setting-label">Handwritten font</label><p>Use your device’s Kai font when installed, or always use the app’s LXGW WenKai web font. Both keep the app’s rare-character fallbacks.</p></div><span className="writer-speed-options" role="group" aria-labelledby="handwritten-font-setting-label">{([{ value: 'device', label: 'Device Kai font' }, { value: 'web', label: 'App web font' }] as const).map(option => { const on = handwrittenFontSource(preferences.handwrittenFontSource) === option.value; return <Button key={option.value} variant="ghost" size="sm" type="button" className={on ? 'active' : ''} aria-pressed={on} disabled={preferences.font !== 'Handwritten'} onClick={() => setPreferences({...preferences,handwrittenFontSource:option.value})}>{option.label}</Button>; })}</span></div>
-   {/* The preview sits under the last font choice, so a tap on either the style or the Kai source shows the face at once. */}
-   <div className="font-preview" lang="zh-CN">学无止境，一步一步。</div>
+   <div className="settings-row">
+    <div><label id="handwritten-font-setting-label">Handwritten font</label><p>Use your device’s Kai font when installed, or always use the app’s LXGW WenKai web font. Both keep the app’s rare-character fallbacks.</p></div>
+    <span className="writer-speed-options" role="group" aria-labelledby="handwritten-font-setting-label">{([{ value: 'device', label: 'Device Kai font' }, { value: 'web', label: 'App web font' }] as const).map(option => { const on = handwrittenFontSource(preferences.handwrittenFontSource) === option.value; return <Button key={option.value} variant="ghost" size="sm" type="button" className={on ? 'active' : ''} aria-pressed={on} disabled={preferences.font !== 'Handwritten'} onClick={() => setPreferences({...preferences,handwrittenFontSource:option.value})}>{option.label}</Button>; })}</span>
+    {/* The larger 我 preview shares this row with the Kai source choice, so both changes show immediately. */}
+    <div className="font-preview" lang="zh-CN">我</div>
+   </div>
    {/* Theme and display size mirror the topbar controls, so phones (whose slim header shows only Search) can change them too. Both reuse the shared segmented-button look. */}
    <div className="settings-row"><div><label id="theme-setting-label">Theme</label><p>Light or dark colours for the whole app.</p></div><span className="writer-speed-options" role="group" aria-labelledby="theme-setting-label">{(['light', 'dark'] as const).map(t => <Button key={t} variant="ghost" size="sm" type="button" className={theme === t ? 'active' : ''} aria-pressed={theme === t} onClick={() => setTheme(t)}>{t === 'light' ? <Sun/> : <Moon/>}{t === 'light' ? 'Light' : 'Dark'}</Button>)}</span></div>
   </section>

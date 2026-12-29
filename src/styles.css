@@ -1360,10 +1360,11 @@ html:root .find-examples-link .find-examples-icon { width: 17px; height: 17px; }
 
 /* Character style toggle in the top bar */
 .font-toggle { display: flex; align-items: center; gap: 2px; padding: 2px; border: 1px solid var(--border); border-radius: 999px; background: var(--card); }
-.font-toggle button { width: 34px; height: 30px; border: none; border-radius: 999px; background: transparent; color: var(--muted-foreground); font-size: 16px; line-height: 1; padding: 0; cursor: pointer; display: grid; place-items: center; transition: background .2s, color .2s; }
+.font-toggle button { min-width: 34px; height: 30px; border: none; border-radius: 999px; background: transparent; color: var(--muted-foreground); font-size: 16px; line-height: 1; padding: 0 8px; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px; transition: background .2s, color .2s; }
+.font-toggle-label { font-family: var(--font-sans); font-size: 10px; line-height: 1; }
 .font-toggle button:hover { color: var(--foreground); }
 .font-toggle button.active { background: var(--secondary); color: var(--primary); }
-@media(max-width:850px) { .font-toggle button { width: 30px; height: 28px; font-size: 14px; } }
+@media(max-width:850px) { .font-toggle button { min-width: 30px; height: 28px; font-size: 14px; } }
 
 /* Theme roles: body text meets WCAG AA on every surface. */
 :root.dark {
@@ -4682,10 +4683,10 @@ html:not(.dark) { --examples-link: oklch(.48 .18 278); }
 /* Start page: the Character of the day's speaker is 40px with a 24px icon, so its Sound chart link
    matches that size; margins keep the speaker midway between the pinyin and the link. */
 
-/* Preferences → Character style: the 永 picker at a comfortable tap size, with the
-   preview line tucked directly under its row so each tap shows the new face. */
-.settings-row .font-toggle button { width: 46px; height: 38px; font-size: 28px; }
-.settings-row + .font-preview { padding: 0 0 15px; margin-top: -4px; }
+/* Preferences → Character style: the labelled 我 picker at a comfortable tap size, with the
+   larger 我 preview sharing the Handwritten font row below its source choice. */
+.settings-row .font-toggle button { min-width: 46px; height: 38px; font-size: 28px; }
+.settings-row > .font-preview { grid-column: 1 / -1; font-size: 64px; padding: 0 0 15px; margin-top: -4px; }
 /* Phone header (≤850px, NAV_PHONE_MAX): just the page title in the display serif,
    then Search as a 44px target. Theme, display size and the account avatar move to
    Preferences there. Wider windows keep the breadcrumb header. */

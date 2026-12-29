@@ -1,4 +1,6 @@
 ## Handwritten font source preference
+- [x] Label the three Character style choices and use 我 instead of 永; verified the shared control at 1280/390px, with seven focused tests and build OK.
+- [x] Combine the Handwritten font choice with a larger 64px 我 preview in one block; the source choice stays visible and disables under other styles, verified at 1280/390px.
 - [x] Add a Handwritten-only Device Kai (default) / App web choice, applied before first paint and preserved on reload.
 - [x] Enlarge the three 永 Preferences style-picker glyphs to 28px with the existing shared control; verified wide/narrow against Theme, with 27 focused tests passing and build OK.
 - [x] Move the 学无止境，一步一步。 preview below the Handwritten font choice so it sits under the last font selection; shared .settings-row + .font-preview spacing retained, verified wide/narrow in the browser, 27 focused tests pass, build OK.
