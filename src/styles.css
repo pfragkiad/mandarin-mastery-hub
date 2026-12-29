@@ -8095,19 +8095,24 @@ html:root .search-hit .hit-meaning .meaning-reading .tile-speaker { width: 26px;
    button that quietly disappeared. */
 .card-source-unavailable { display: inline-flex; align-items: center; justify-content: center; gap: 10px; cursor: default; color: var(--muted-foreground); border-radius: var(--control-radius); }
 .card-source-icon-frame { position: relative; display: inline-grid; place-items: center; }
-/* One backslash marks unavailable actions consistently in Grid and List. */
-.card-source-icon-frame::after {
+/* One backslash marks every unavailable action the same way: the section slots in Grid and
+   List, and any speaker control with nothing playable — a disabled button or an inert tile
+   speaker holding the shared volume icon. The mark is drawn across the control's own box. */
+:is(.card-source-icon-frame, .tile-speaker[aria-disabled='true'], button:disabled:has(> svg.lucide-volume-2))::after {
   content: '';
   position: absolute;
   left: 50%;
   top: 50%;
-  width: 24px;
+  width: var(--unavailable-mark-width, 24px);
   height: 1.5px;
   border-radius: 1px;
   background: currentColor;
   transform: translate(-50%, -50%) rotate(45deg);
   pointer-events: none;
 }
+/* Audio controls are square boxes, so their mark scales with the control: the 32px speaker,
+   the 26px capsule member and the 18px inline speaker all get the same proportion. */
+:is(.tile-speaker[aria-disabled='true'], button:disabled:has(> svg.lucide-volume-2)) { position: relative; --unavailable-mark-width: 75%; }
 html:root .card-side-rail .card-source-unavailable { opacity: .6; }
 /* The rail's generic indicator-span rule would size this slot to the bare icon; keep it the
    same box as the enabled section buttons beside it. */

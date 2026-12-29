@@ -78,8 +78,16 @@ describe('shared icon controls keep one look', () => {
 
   it('sizes standalone audio circles only through the shared pronunciation tokens', () => {
     const speaker = /\.(?:tile-speaker|example-listen|decomposition-listen|practice-listen)\b/;
-    const sized = rules.filter(rule => speaker.test(subject(rule.selector)) && SIZE.test(rule.body)).map(rule => rule.selector);
+    // A pseudo-element is the unavailable mark, not a size; it is guarded on its own below.
+    const sized = rules.filter(rule => !rule.selector.includes('::') && speaker.test(subject(rule.selector)) && SIZE.test(rule.body)).map(rule => rule.selector);
     expect(sized).toEqual(SPEAKER_RULES);
+  });
+
+  it('draws the unavailable mark in exactly one rule, shared by section slots and speakers', () => {
+    const mark = rules.filter(rule => rule.selector.endsWith('::after') && /rotate\(45deg\)/.test(rule.body) && /background:\s*currentColor/.test(rule.body));
+    expect(mark.map(rule => rule.selector)).toEqual([
+      ":is(.card-source-icon-frame, .tile-speaker[aria-disabled='true'], button:disabled:has(> svg.lucide-volume-2))::after",
+    ]);
   });
 
   it('sizes and borders the Open chevron circle once; only the labelled main-grid Open differs', () => {
