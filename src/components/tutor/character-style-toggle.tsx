@@ -1,22 +1,30 @@
 import { Button } from '@/components/ui/button';
 import { useWorkspace } from './workspace';
+import { handwrittenFontSource } from '@/lib/learning-preferences';
+
+export const DEFAULT_FONT_PREVIEW = '学无止境，一步一步。';
 
 /**
- * Character style picker: three labelled 我 buttons, each glyph drawn in the face it selects
- * (Handwritten kai, Clean sans, Print song), so the choice previews itself.
- * Reads and writes the saved `preferences.font` through the workspace; it holds
- * no state of its own. Used in Preferences → Display & typography (the topbar no
- * longer carries it); the per-face fonts come from .font-toggle [data-font] CSS.
+ * Character style picker: four selectable preview choices (Device Kai, App web Kai, Clean sans,
+ * Print), merging character style and handwritten Kai source into one preference. Each option
+ * renders the active preview text (default sentence or custom pasted hanzi) in its own exact face
+ * via .font-toggle [data-font] CSS.
  */
 const STYLES = [
-  { font: 'Handwritten', data: 'handwritten', label: 'Handwritten', accessibleLabel: 'Handwritten characters' },
-  { font: 'Sans', data: 'sans', label: 'Clean sans', accessibleLabel: 'Clean sans characters' },
-  { font: 'Print', data: 'print', label: 'Print', accessibleLabel: 'Print (song) characters' },
+  { key: 'handwritten-device', font: 'Handwritten', source: 'device', data: 'handwritten-device', label: 'Device Kai', accessibleLabel: 'Device Kai handwritten characters' },
+  { key: 'handwritten-web', font: 'Handwritten', source: 'web', data: 'handwritten-web', label: 'App web Kai', accessibleLabel: 'App web Kai handwritten characters' },
+  { key: 'sans', font: 'Sans', source: null, data: 'sans', label: 'Clean sans', accessibleLabel: 'Clean sans characters' },
+  { key: 'print', font: 'Print', source: null, data: 'print', label: 'Print', accessibleLabel: 'Print (song) characters' },
 ] as const;
 
-export function CharacterStyleToggle({ id }: { id?: string }) {
+export function CharacterStyleToggle({ id, previewText }: { id?: string; previewText?: string }) {
   const { preferences, setPreferences } = useWorkspace();
+  const activeSource = handwrittenFontSource(preferences.handwrittenFontSource);
+  const sample = previewText?.trim() ? previewText : DEFAULT_FONT_PREVIEW;
   return <div id={id} className="font-toggle" role="group" aria-label="Character style">{STYLES.map(s =>
-    <Button key={s.font} variant="ghost" type="button" className={preferences.font === s.font ? 'active' : ''} data-font={s.data} aria-pressed={preferences.font === s.font} aria-label={s.accessibleLabel} title={s.accessibleLabel} onClick={() => setPreferences({ ...preferences, font: s.font })}><span className="font-toggle-label">{s.label}</span><span aria-hidden="true">我</span></Button>)}
+    {
+      const active = s.source ? preferences.font === s.font && activeSource === s.source : preferences.font === s.font;
+      return <Button key={s.key} variant="ghost" type="button" className={active ? 'active' : ''} data-font={s.data} aria-pressed={active} aria-label={s.accessibleLabel} title={s.accessibleLabel} onClick={() => setPreferences(s.source ? { ...preferences, font: s.font, handwrittenFontSource: s.source } : { ...preferences, font: s.font })}><span className="font-toggle-label">{s.label}</span><span className="font-toggle-sample" lang="zh-CN">{sample}</span></Button>;
+    })}
   </div>;
 }

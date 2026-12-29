@@ -52,7 +52,7 @@ describe('self-hosted runtime fonts', () => {
     expect(root).toContain('data-hanzi-kai="device"');
     expect(root).toContain("p.handwrittenFontSource==='web'?'web':'device'");
     expect(css).toContain(":root[data-hanzi-font='handwritten'] { --font-hanzi: var(--font-hanzi-handwritten); }");
-    for (const style of ['sans', 'handwritten', 'print']) {
+    for (const style of ['sans', 'handwritten', 'handwritten-device', 'handwritten-web', 'print']) {
       expect(css).toContain(`.font-toggle button[data-font='${style}'] { font-family: var(--font-hanzi-${style}); }`);
     }
   });

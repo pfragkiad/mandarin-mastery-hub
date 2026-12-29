@@ -1,4 +1,5 @@
 ## Handwritten font source preference
+- [x] Merge Character style and Handwritten font into one preference with 4 live sentence preview choices (Device Kai, App web Kai, Clean sans, Print) showing 学无止境，一步一步。 by default and overriding all 4 previews when custom hanzi is typed or pasted.
 - [x] Label the three Character style choices and use 我 instead of 永; verified the shared control at 1280/390px, with seven focused tests and build OK.
 - [x] Combine the Handwritten font choice with a larger 64px 我 preview in one block; the source choice stays visible and disables under other styles, verified at 1280/390px.
 - [x] Add a Handwritten-only Device Kai (default) / App web choice, applied before first paint and preserved on reload.

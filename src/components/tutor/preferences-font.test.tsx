@@ -12,52 +12,58 @@ vi.mock('./handwriting-try-pad', () => ({ HandwritingTryPad: () => null }));
 vi.mock('./license-information', () => ({ LicenseInformation: () => null }));
 vi.mock('./audio-playback-icon', () => ({ AudioPlaybackIcon: () => null }));
 
-describe('Handwritten font source preference', () => {
+describe('Merged Character style preference', () => {
   beforeEach(() => { state.font = 'Handwritten'; state.source = 'device'; state.save.mockReset(); });
   afterEach(cleanup);
 
-  it('defaults to Device Kai and saves App web without changing other preferences', () => {
+  it('defaults to Device Kai and switches to App web Kai within the single Character style preference', () => {
     render(<PreferencesPage/>);
-    expect(screen.getByRole('button', { name: /^Device Kai font$/ })).toHaveAttribute('aria-pressed', 'true');
-    const web = screen.getByRole('button', { name: /^App web font$/ });
+    expect(screen.queryByRole('group', { name: 'Handwritten font' })).not.toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Device Kai handwritten characters' })).toHaveAttribute('aria-pressed', 'true');
+    const web = screen.getByRole('button', { name: 'App web Kai handwritten characters' });
     expect(web).toHaveAttribute('aria-pressed', 'false');
     fireEvent.click(web);
-    expect(state.save).toHaveBeenCalledExactlyOnceWith({ ...defaultPreferences, handwrittenFontSource: 'web' });
+    expect(state.save).toHaveBeenCalledExactlyOnceWith({ ...defaultPreferences, font: 'Handwritten', handwrittenFontSource: 'web' });
   });
 
-  it('labels each character style and uses 我 for its glyph sample', () => {
+  it('offers all four labelled options previewing the example sentence', () => {
     render(<PreferencesPage/>);
     for (const [accessibleName, label] of [
-      ['Handwritten characters', 'Handwritten'],
+      ['Device Kai handwritten characters', 'Device Kai'],
+      ['App web Kai handwritten characters', 'App web Kai'],
       ['Clean sans characters', 'Clean sans'],
       ['Print (song) characters', 'Print'],
     ] as const) {
       const button = screen.getByRole('button', { name: accessibleName });
       expect(button).toHaveTextContent(label);
-      expect(button).toHaveTextContent('我');
-      expect(button).not.toHaveTextContent('永');
+      expect(button).toHaveTextContent('学无止境，一步一步。');
     }
   });
 
-  it('combines the Handwritten source choice with a larger 我 preview', () => {
+  it('updates all four preview choices when custom hanzi is typed or pasted and restores the sentence when cleared', () => {
     render(<PreferencesPage/>);
-    const source = screen.getByRole('group', { name: 'Handwritten font' });
-    const preview = screen.getByText('我', { selector: '.font-preview' });
-    expect(source.closest('.settings-row')).toContainElement(preview);
-    expect(preview).toHaveTextContent('我');
+    const input = screen.getByRole('textbox', { name: 'Custom hanzi preview' });
+    fireEvent.change(input, { target: { value: '𥐞碭' } });
+    for (const accessibleName of [
+      'Device Kai handwritten characters',
+      'App web Kai handwritten characters',
+      'Clean sans characters',
+      'Print (song) characters',
+    ]) {
+      expect(screen.getByRole('button', { name: accessibleName })).toHaveTextContent('𥐞碭');
+    }
+    fireEvent.change(input, { target: { value: '' } });
+    expect(screen.getByRole('button', { name: 'Device Kai handwritten characters' })).toHaveTextContent('学无止境，一步一步。');
   });
 
-  it('keeps the source choice visible but inert while another style is selected', () => {
+  it('marks only Clean sans active when Sans is selected and lets clicking Device Kai restore Handwritten', () => {
     state.font = 'Sans';
+    state.source = 'web';
     render(<PreferencesPage/>);
-    expect(screen.getByRole('group', { name: 'Character style' })).toBeInTheDocument();
-    const group = screen.getByRole('group', { name: 'Handwritten font' });
-    expect(group).toBeInTheDocument();
-    // Every option is disabled, so a click cannot change the saved source.
-    for (const name of ['Device Kai font', 'App web font']) {
-      expect(screen.getByRole('button', { name: new RegExp(`^${name}$`) })).toBeDisabled();
-    }
-    fireEvent.click(screen.getByRole('button', { name: /^App web font$/ }));
-    expect(state.save).not.toHaveBeenCalled();
+    expect(screen.getByRole('button', { name: 'Clean sans characters' })).toHaveAttribute('aria-pressed', 'true');
+    expect(screen.getByRole('button', { name: 'Device Kai handwritten characters' })).toHaveAttribute('aria-pressed', 'false');
+    expect(screen.getByRole('button', { name: 'App web Kai handwritten characters' })).toHaveAttribute('aria-pressed', 'false');
+    fireEvent.click(screen.getByRole('button', { name: 'Device Kai handwritten characters' }));
+    expect(state.save).toHaveBeenCalledExactlyOnceWith({ ...defaultPreferences, font: 'Handwritten', handwrittenFontSource: 'device' });
   });
 });
