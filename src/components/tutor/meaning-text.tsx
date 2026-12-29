@@ -1,9 +1,12 @@
 import { vocabularyData } from '@/lib/data-contract';
 import { parsePinyin, toneMark } from '@/lib/pinyin-guide';
 import { MeaningReading } from './meaning-reading';
-import { createContext, Fragment, useContext, type ReactNode } from 'react';
+import { MeaningWordLink } from './meaning-word-link';
+import { useOptionalWorkspace } from './workspace';
+import { createContext, Fragment, useContext, useEffect, useMemo, type ReactNode } from 'react';
 import { isCantoneseUsage, pronunciationNote } from '@/lib/translation-senses';
 import { meaningSegments, regionalMeaningLabel } from '@/lib/meaning-presentation';
+import { buildMeaningWordIndex, hasMeaningWordCandidate, meaningWordSegments, resolveMeaningWord, type MeaningWordIndex } from '@/lib/meaning-word-links';
 
 /** Recall/Drawing scope: mask written references before parsing them, so neither
  * visible translations nor inline reference speakers expose the hidden answer.
@@ -81,9 +84,12 @@ export function stackedDictionaryExamples(text: string): { lead: string; example
 }
 
 /** Shared structured example presentation; the source reading owns its independent audio. */
-function DictionaryExamples({ value }: { value: NonNullable<ReturnType<typeof stackedDictionaryExamples>> }) {
+function DictionaryExamples({ value, wordIndex }: { value: NonNullable<ReturnType<typeof stackedDictionaryExamples>>; wordIndex: MeaningWordIndex | null }) {
   return <span className="dictionary-example-sense"><span className="dictionary-example-lead"><MeaningText text={value.tail.trim() === ')' ? value.lead.replace(/^[（(]/u, '') : value.lead} notes/></span><span className="dictionary-example-list">{value.examples.map(example => <span className="dictionary-example" key={`${example.hanzi}-${example.reading}`}>
-    <span className="dictionary-example-heading"><span lang="zh-CN" className="dictionary-example-hanzi">{example.hanzi}</span><MeaningReading reading={example.reading} glyph={example.spoken} stacked/></span>
+    <span className="dictionary-example-heading">{(() => {
+      const linked = wordIndex ? resolveMeaningWord(wordIndex, example.hanzi.split(/\s*[|/]\s*/u), example.reading) : null;
+      return linked ? <MeaningWordLink word={linked} text={example.hanzi} className="dictionary-example-hanzi"/> : <span lang="zh-CN" className="dictionary-example-hanzi">{example.hanzi}</span>;
+    })()}<MeaningReading reading={example.reading} glyph={example.spoken} stacked/></span>
     <span lang="en" className="dictionary-example-translation">{example.translation}</span>
   </span>)}</span></span>;
 }
@@ -165,22 +171,32 @@ function withTail(content: ReactNode[], tail: ReactNode): ReactNode[] {
 }
 
 export function MeaningText({ text, hideHanzi = false, sentence = false, qualifierPills = true, stackExamples = false, notes = stackExamples, tail }: { /** Shown directly after the text and kept on its last line (see withTail). */ tail?: ReactNode; text: string; hideHanzi?: boolean; sentence?: boolean; qualifierPills?: boolean | 'senses'; /** Grey upright explanations, as in reading forms, meaning forms and List rows. */ notes?: boolean; /** Readings forms retain stacked dictionary examples and grey explanatory notes. */ stackExamples?: boolean }) {
+  const workspace = useOptionalWorkspace();
   const hidden = useMeaningHanziHidden() || hideHanzi;
   const safeText = hidden ? maskMeaningHanzi(text) : text;
   const displayed = sentence ? safeText : trimTranslationPeriod(safeText);
+  const wantsWordLinks = !sentence && !hidden && workspace !== null && hasMeaningWordCandidate(displayed);
+  const lookupSource = workspace ? (workspace.vocabularyReady ? workspace.items : workspace.vocabularySearchWords) : null;
+  useEffect(() => {
+    if (wantsWordLinks && workspace && !lookupSource) workspace.ensureVocabularySearch();
+  }, [wantsWordLinks, workspace, lookupSource]);
+  const wordIndex = useMemo(
+    () => (wantsWordLinks && lookupSource ? buildMeaningWordIndex(lookupSource) : null),
+    [wantsWordLinks, lookupSource],
+  );
   const unattested = sentence ? null : unattestedMeaningNote(safeText);
   if (unattested !== null) return <><span className="meaning-unattested">{unattested}</span>{tail}</>;
   // Recognise the complete reference before label/prose segmentation splits its pinyin
   // parentheses away from the Hanzi and quoted translation (e.g. 子 → 椅子).
   const completeExample = stackExamples && !sentence ? stackedDictionaryExamples(displayed) : null;
-  if (completeExample) return <><DictionaryExamples value={completeExample}/>{tail}</>;
+  if (completeExample) return <><DictionaryExamples value={completeExample} wordIndex={wordIndex}/>{tail}</>;
   const parts = meaningSegments(displayed, sentence);
   if (!parts.length) return <>{tail}</>;
   return <>{parts.map((segment, index) => {
     const part = segment.text;
     const stacked = stackExamples ? stackedDictionaryExamples(part) : null;
     const final = tail != null && tail !== false && index === parts.length - 1;
-    if (stacked) return <Fragment key={index}><DictionaryExamples value={stacked}/>{final ? tail : null}</Fragment>;
+    if (stacked) return <Fragment key={index}><DictionaryExamples value={stacked} wordIndex={wordIndex}/>{final ? tail : null}</Fragment>;
     // Recorded pronunciation notes keep their separate audio-capable presentation.
     // Categories inside an explanatory outer bracket never escape that context.
     const pronunciation = !sentence && qualifierPills && segment.reason !== 'unbalanced parentheses' ? pronunciationNote(part) : null;
@@ -195,9 +211,14 @@ export function MeaningText({ text, hideHanzi = false, sentence = false, qualifi
     // Translation-internal parentheses are ordinary translation text and stay untouched.
     const proseNotes = notes || stackExamples;
     const note = proseNotes && !sentence && segment.parenthesized && qualifier === null && /^[（(].*[）)]$/su.test(part.trim()) ? part.trim().slice(1, -1) : null;
-    const pieces: ReactNode[] = meaningReadings(note ?? label, parts.slice(0, index).map(part => part.text).join('')).map((piece, i) => piece.reading
-      ? <MeaningReading key={i} reading={piece.reading} glyph={piece.glyph ?? ''} bare={qualifier !== null || (proseNotes && !piece.glyph)}/>
-      : piece.text);
+    const readingPieces = meaningReadings(note ?? label, parts.slice(0, index).map(part => part.text).join(''));
+    const pieces: ReactNode[] = readingPieces.flatMap((piece, i) => {
+      if (piece.reading) return [<MeaningReading key={`r-${i}`} reading={piece.reading} glyph={piece.glyph ?? ''} bare={qualifier !== null || (proseNotes && !piece.glyph)}/>];
+      const nextReading = readingPieces[i + 1]?.reading;
+      return meaningWordSegments(piece.text, wordIndex, nextReading).map((seg, j) =>
+        seg.word ? <MeaningWordLink key={`w-${i}-${j}`} word={seg.word} text={seg.text}/> : seg.text,
+      );
+    });
     // A qualifier pill is already unbreakable: the tail joins it from outside the pill.
     const content = final && qualifier === null ? withTail(pieces, tail) : pieces;
     if (qualifier !== null && final) return <span key={index} className="meaning-tail"><span className={`word-hsk-id phrase-style-pill translation-qualifier${regional ? ' translation-region' : ''}${cantonese ? ' translation-cantonese' : ''}`}>{content}</span>{tail}</span>;

@@ -219,6 +219,7 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
   return <LibraryMinimalContext.Provider value={gridMinimal === true}><WorkspaceContext.Provider value={value}><CardRevealsContext.Provider value={reveals}><DrawingSessionProvider><FlashcardSessionProvider>{children}</FlashcardSessionProvider></DrawingSessionProvider></CardRevealsContext.Provider></WorkspaceContext.Provider></LibraryMinimalContext.Provider>;
 }
 export function useWorkspace() { const value = useContext(WorkspaceContext); if (!value) throw new Error('WorkspaceProvider is required'); return value; }
+export function useOptionalWorkspace() { return useContext(WorkspaceContext); }
 export function useEnsureVocabulary(levels?: readonly string[]) {
   const { ensureVocabulary } = useWorkspace();
   const key = levels?.join(',') ?? '';
