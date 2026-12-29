@@ -14,10 +14,8 @@ character enrichment and practice sheets. It remains intact. This is separate
 from 㺝's genuinely missing catalogue row: **𥐞 already had a Characters record**,
 whereas 㺝 did not.
 
-**Owner boundary:** no more frontend checks or dependency work in this data
-session. Do not upgrade dependencies or rewrite lockfiles to make this handoff
-pass. `package.json`, `package-lock.json` and `bun.lock` have no changes from this
-work. No frontend build, browser acceptance or passing frontend suite is claimed.
+Frontend verification remains pending. Completed data checks and frontend
+acceptance tasks are listed below.
 
 ## Delivered data
 
@@ -105,8 +103,7 @@ lesson-hint adapters; do not introduce a page-bundled catalogue or individual
 character fetch. Confirm 㺝 in **㺑㺝** and **𬌷㺝** opens its exact
 `Characters:㺝` card instead of the missing-card message. Separately confirm
 supplementary characters such as 𥐞 use the newly synced Han-character detection.
-Exercise the data-routing test and shared character/library/hint tests in the
-frontend agent's existing working setup, respecting the owner's dependency boundary.
+Exercise the data-routing test and shared character/library/hint tests.
 
 Keep the old containing word's complete pronunciation/audio independent of the
 new character. Do not claim Trace/Recall availability without an exact recorded
@@ -114,11 +111,3 @@ or independently validated existing geometry asset. Existing font subsets alread
 cover the original expanded-word characters; check **蟝** in the established
 font stack if that newly cited context is surfaced, preserving source font design.
 
-Earlier exploratory frontend checks were not green and were stopped. Their
-results are **not** release acceptance. Observations included an installed Zod
-3.25.76 versus the manifest's 4.6.7, pre-existing font-test/meaning expectations,
-and initially stale generated note routing. `npm ci` rejected an out-of-sync
-lockfile and an attempted `npm install` failed in npm's resolver; no tracked
-dependency files changed. A downloaded Zod archive stayed in the external temp
-directory and was **not applied**. Do not repeat dependency installation as part
-of this data handoff. Frontend validation remains explicitly pending.

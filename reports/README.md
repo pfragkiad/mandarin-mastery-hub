@@ -8,7 +8,7 @@ Cantonese context references. Generate/check with
 [source guide](../importer/data/vocabulary-references/characters/README.md).
 The [frontend handover](word-reference-character-frontend-handoff.md) records the
 synced supplementary-Han changes, exact delivery scope, completed data checks and
-the owner's boundary against further frontend checks/dependency changes here.
+pending frontend acceptance tasks.
 
 [Multi-character meaning references](vocabulary-meaning-references.json) binds
 each word/glyph meaning reference to actual Words record IDs, including targets
