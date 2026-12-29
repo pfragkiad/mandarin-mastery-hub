@@ -1,6 +1,7 @@
 ## Handwritten font source preference
 - [x] Add a Handwritten-only Device Kai (default) / App web choice, applied before first paint and preserved on reload.
 - [x] Enlarge the three 永 Preferences style-picker glyphs to 28px with the existing shared control; verified wide/narrow against Theme, with 27 focused tests passing and build OK.
+- [x] Move the 学无止境，一步一步。 preview below the Handwritten font choice so it sits under the last font selection; shared .settings-row + .font-preview spacing retained, verified wide/narrow in the browser, 27 focused tests pass, build OK.
 
 ## Device-independent self-hosted fonts
 - [x] Put every app-hosted handwritten face before KaiTi/STKaiti and centralize the three style stacks so Preferences buttons and all Hanzi surfaces share the same complete fallbacks.
