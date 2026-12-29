@@ -4831,10 +4831,12 @@ html:root .form-pair-marker > .word-hsk-id { background: var(--card); height: au
    The row carries the stamp token so the marker and the stamp beside it stay equal height. */
 :is(.tile-hanzi-row, .pinyin-character-glyphs) { --traditional-mark-size: 14px; }
 html:root .grid-pair-marker > .word-hsk-id { font-size: var(--traditional-mark-size, 13px); line-height: 1; padding: 1px 3px; }
-/* Centre the same relationship badge over the gap, not the potentially stretched row.
-   Absolute positioning keeps tile sizing and the side-layout fit measurements unchanged. */
+/* Centre the same relationship badge in the gap between the two form boxes, not the
+   potentially stretched row. Absolute positioning keeps tile sizing and the side-layout fit
+   measurements unchanged; the vertical centre keeps the badge clear of the 繁 / 部 corner
+   stamp, which sits at the top of the traditional tile. */
 :is(.tile-hanzi-row, .pinyin-character-glyphs):has(> .grid-pair-marker) { position: relative; }
-.grid-pair-marker { display: flex; line-height: 1; position: absolute; top: 0; left: calc(var(--reference-glyph-box-size) + 4px); transform: translate(-50%, -50%); z-index: 3; }
+.grid-pair-marker { display: flex; line-height: 1; position: absolute; top: 50%; left: calc(var(--reference-glyph-box-size) + 4px); transform: translate(-50%, -50%); z-index: 3; }
 .tile-hanzi-row > .grid-pair-marker { left: calc(var(--form-ratio, 1.34) * 1em + var(--form-gap, 9px) / 2); }
 html:root .radical-family-section { --form-switch-tile-max: 340px; }
 /* Available tray width, not viewport or form count, determines wrapping. The minimum
