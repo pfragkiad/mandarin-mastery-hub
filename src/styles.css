@@ -3743,7 +3743,9 @@ html:root { --ui-label-size: 13px; --ui-control-size: 15px; }
    Override fixed-size variants so Comfortable never leaves their text compact.
    Hanzi tiles are content, not labels: linked tiles must retain the same glyph
    size as quick-card spans when hints are disabled. */
-html:root [data-ui-button]:not(.stroke-tab):not(.decomposition-glyph):not([data-font]) { font-size: var(--ui-control-size) !important; }
+/* The 1-1 pair marker is a corner stamp beside a tile's 繁 / 部 mark, not an ordinary control,
+   so it keeps its own size instead of the shared UI-control font size. */
+html:root [data-ui-button]:not(.stroke-tab):not(.decomposition-glyph):not([data-font]):not(.grid-pair-marker .word-hsk-id) { font-size: var(--ui-control-size) !important; }
 /* Height and text come from the shared footer-action role at the end of this file; this rule
    only keeps the trio wrapping instead of overflowing when the card is narrow. */
 html:root .daily-hero-actions [data-ui-button] { white-space: normal; text-align: center; }
@@ -4824,6 +4826,11 @@ html .practice-title-glyph.is-radical.is-traditional { color: var(--trad-radical
 .form-switch-row > .source-info-trigger { flex: none; margin-top: 2px; }
 .form-switch .form-pair-marker { position: absolute; left: 50%; top: 0; transform: translate(-50%, -50%); z-index: 3; }
 html:root .form-pair-marker > .word-hsk-id { background: var(--card); height: auto; min-height: 0; }
+/* The grid marker stands beside a tile's 繁 / 部 corner stamp, so it takes that stamp's exact
+   box — same font size, line height, padding and border — instead of the pill's taller metrics.
+   The row carries the stamp token so the marker and the stamp beside it stay equal height. */
+:is(.tile-hanzi-row, .pinyin-character-glyphs) { --traditional-mark-size: 14px; }
+html:root .grid-pair-marker > .word-hsk-id { font-size: var(--traditional-mark-size, 13px); line-height: 1; padding: 1px 3px; }
 /* Centre the same relationship badge over the gap, not the potentially stretched row.
    Absolute positioning keeps tile sizing and the side-layout fit measurements unchanged. */
 :is(.tile-hanzi-row, .pinyin-character-glyphs):has(> .grid-pair-marker) { position: relative; }
