@@ -11,6 +11,7 @@ import { buildPracticePages, PRACTICE_CELLS_PER_ROW, PRACTICE_PAPER, type Practi
 import { loadStrokeGeometry } from '@/lib/character-enrichment';
 import { preparePracticePdf, downloadPracticePdf } from './practice-sheet-pdf';
 import { WritingCellGuides } from './writing-cell-guides';
+import { isHanziChar } from '@/lib/sentence-align';
 
 type StrokeModel = { strokes: string[] } | null;
 
@@ -141,7 +142,9 @@ export function PracticeSheet({ text, pinyin: recordedPinyin, meaning: recordedM
       : leadingSense(recordedMeaning).lead : undefined;
   const readings = pinyin?.trim().split(/\s+/) ?? [];
   const tokens = useMemo<PracticeToken[]>(() => {
-    const glyphs = Array.from(text).filter(ch => /[㐀-鿿豈-﫿\u31C0-\u31EF]/.test(ch));
+    // Share quick-card eligibility so rare Han forms keep their position/reading;
+    // exact recorded stroke symbols remain printable as before.
+    const glyphs = Array.from(text).filter(ch => isHanziChar(ch) || /^[\u31C0-\u31EF]$/u.test(ch));
     return glyphs.map((ch, i) => ({ text: ch, pinyin: readings.length === glyphs.length ? readings[i] : undefined }));
   }, [text, pinyin]); // eslint-disable-line react-hooks/exhaustive-deps
   const [rows, setRows] = useState<1 | 2>(1);

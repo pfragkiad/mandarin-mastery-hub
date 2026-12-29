@@ -1,3 +1,7 @@
+## Unicode character hints
+- [x] Fix the shared Han-character check so 𥐞 opens its exact hint in Vocabulary grid and details.
+- [x] Check every included Characters Han form plus examples across supplementary blocks; 123 focused tests pass. Browser verified 𥐞 grid/detail hints at 1280/390px and later-block 𱉵. Shared sentence/writing hints inherit the fix; lessons already use Unicode-aware checks. Correct source-note boxes and print-sheet selection too, without changing recorded data or deliberate common-character browser speech substitutions.
+
 ## Source-context word cards
 - [x] Verify full-word browser TTS for 䗚蟭 and 𥐞碭 in grid/detail speakers; 47 focused tests pass. Browser requests checked with a simulated Mandarin voice; actual device speech remains unverified. Original records and exact syllable/tone scope preserved.
 - [x] Verify 媞媞 uses its context-specific secondary tí reading, not primary shì.

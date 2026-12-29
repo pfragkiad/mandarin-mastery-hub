@@ -16,7 +16,9 @@ import { componentInk } from '@/lib/practice-stroke-groups';
 
 /** Source notation keeps its brackets, operators and separators plain; every hanzi inside it gets
  *  the same thin box the breakdown rows use, so a raw expression reads like the tree it stands in for. */
-const HANZI = /[\u2E80-\u2FDF\u3005\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF\u{20000}-\u{2EBEF}]/u;
+// Han script includes supplementary recorded forms without a versioned block cutoff;
+// retain the existing radical-symbol range for raw source notation.
+const HANZI = /^[\p{Script=Han}\u2E80-\u2FDF\u3005]$/u;
 export function SourceGlyphs({ text }: { text: string }) {
   return <>{Array.from(text, (char, index) => HANZI.test(char)
     ? <span key={index} lang="zh-CN" className="source-glyph-box">{char}</span>

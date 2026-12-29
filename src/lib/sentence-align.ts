@@ -18,7 +18,10 @@ export interface SentencePair {
   syllableIndex: number;
 }
 
-const HANZI = /[㐀-鿿豈-﫿]/;
+// Match one complete Han code point, as in the shared lesson/glyph renderers.
+// A BMP-only range silently excluded recorded supplementary forms such as 𥐞
+// from word, sentence and writing-header quick cards and positional alignment.
+const HANZI = /^\p{Script=Han}$/u;
 /** Pinyin letters including tone-marked vowels and the sourced syllabic nasal ǹ. */
 const PINYIN_LETTER = "a-zA-ZāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜüÜǹǸĀÁǍÀĒÉĚÈĪÍǏÌŌÓǑÒŪÚǓÙǕǗǙǛ";
 
