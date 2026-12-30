@@ -49,13 +49,18 @@ class MeaningReferenceTests(unittest.TestCase):
         self.assertIsNone(entry['audio'])
 
     def test_import_only_appends_and_preserves_every_existing_field(self):
-        baseline = {**self.data, 'entries': [e for e in self.data['entries'] if e['id'] not in self.ids]}
+        # Replay the historical initial import independently of subsequent batches;
+        # a replay over the current library must preserve later records in place.
+        initial_ids = self.ids | set(self.plan['baselineIds'])
+        initial = {**self.data, 'entries': [e for e in self.data['entries'] if e['id'] in initial_ids]}
+        baseline = {**initial, 'entries': [e for e in initial['entries'] if e['id'] not in self.ids]}
         before = copy.deepcopy(baseline)
         updated = module.apply(baseline, self.plan, self.tokens)
-        self.assertEqual(updated, self.data)
+        self.assertEqual(updated, initial)
         self.assertEqual(baseline, before)
         self.assertEqual(updated['entries'][:len(before['entries'])], before['entries'])
         self.assertEqual(module.apply(updated, self.plan, self.tokens), updated)
+        self.assertEqual(module.apply(self.data, self.plan, self.tokens), self.data)
         one = next(e for e in self.data['entries'] if e['id'] in self.ids)
         changed = {'entries': [copy.deepcopy(one)]}
         changed['entries'][0]['meanings'] = ['unreviewed replacement']

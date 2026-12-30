@@ -3,7 +3,7 @@ import { afterEach, expect, it, vi } from 'vitest';
 import { ComponentPronunciation } from './component-pronunciation';
 import { playCharacter } from '@/lib/catalog-store';
 import { usePronunciationAvailability } from './use-pronunciation-availability';
-vi.mock('./workspace', () => ({ useWorkspace: () => ({ preferences: { slow: false } }) }));
+vi.mock('./workspace', () => ({ useOptionalWorkspace: () => null, useWorkspace: () => ({ preferences: { slow: false } }) }));
 vi.mock('@/lib/catalog-store', async original => ({ ...await original<object>(), characterRecording: () => null, playCharacter: vi.fn(async () => null) }));
 vi.mock('./use-pronunciation-availability', () => ({ usePronunciationAvailability: vi.fn((_recording: boolean, reading: string | null) => Boolean(reading)) }));
 afterEach(() => { cleanup(); vi.clearAllMocks(); });

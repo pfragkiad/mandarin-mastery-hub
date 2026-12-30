@@ -538,7 +538,15 @@ def load_plan(path=PLAN):
     require(plan['schemaVersion'] == 1 and plan.get('reviewComplete'), 'Reference plan needs a completed source review')
     require(sha(CEDICT.read_bytes()) == plan['dictionary']['sha256'] == CEDICT_SHA, 'Changed exact-byte dictionary source')
     for name, fingerprint in plan['repositoryInputs'].items():
-        require(sha(canonical((ROOT / name).read_bytes())) == fingerprint['sha256Utf8CrlfToLf'], 'Changed repository meaning input: ' + name)
+        raw = (ROOT / name).read_bytes()
+        if sha(canonical(raw)) != fingerprint['sha256Utf8CrlfToLf'] and name in ('public/data/characters.json', 'public/data/catalog.json'):
+            # The separately source-bound character-card follow-up adds records;
+            # it must reconstruct the exact frozen input, never waive its hash.
+            spec = importlib.util.spec_from_file_location('reference_character_followup', ROOT / 'scripts/import-word-reference-characters.py')
+            followup = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(followup)
+            raw = followup.baseline_meaning_input(name)
+        require(sha(canonical(raw)) == fingerprint['sha256Utf8CrlfToLf'], 'Changed repository meaning input: ' + name)
     evidence = plan['wiktionary']
     raw = (ROOT / evidence['path']).read_bytes()
     require(sha(raw) == evidence['sha256'], 'Changed exact-byte Wiktionary subset')

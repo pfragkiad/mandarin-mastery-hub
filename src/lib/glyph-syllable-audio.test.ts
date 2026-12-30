@@ -59,7 +59,7 @@ describe('latest syllable recordings across glyph libraries', () => {
     }
     expect(JSON.stringify(data)).toBe(original);
     expect(JSON.stringify(store.catalog.readingAudio)).toBe(bindings);
-  });
+  }, 30000); // Full catalogue coverage also resolves the rare-glyph browser speech surrogates.
 
   it('never plays an older glyph clip when the latest manifest fails to load', async () => {
     const pinyin = await import('./pinyin-guide');

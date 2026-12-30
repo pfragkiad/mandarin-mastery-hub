@@ -47,7 +47,7 @@ def originals():
     return result
 
 
-def subset_font(raw, points, index):
+def subset_font(raw, points, index, family='Tutor Rare Han'):
     from fontTools.ttLib import TTFont
     from fontTools import subset
     font = TTFont(io.BytesIO(raw), recalcTimestamp=False)
@@ -60,6 +60,9 @@ def subset_font(raw, points, index):
     names = {1: 'Tutor Rare Han', 2: 'Regular', 3: f'TutorRareHan-{index}',
              4: f'Tutor Rare Han {index}', 6: f'TutorRareHan-{index}', 16: 'Tutor Rare Han',
              17: 'Regular', 18: f'Tutor Rare Han {index}', 21: 'Tutor Rare Han', 22: 'Regular'}
+    if family != 'Tutor Rare Han':
+        names = {key: value.replace('Tutor Rare Han', family).replace('TutorRareHan', family.replace(' ', ''))
+                 for key, value in names.items()}
     for record in font['name'].names:
         if record.nameID in names:
             record.string = names[record.nameID].encode(record.getEncoding())

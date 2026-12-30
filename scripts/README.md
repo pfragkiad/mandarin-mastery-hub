@@ -1,5 +1,27 @@
 # Importers and font builders
 
+`python3 scripts/self-host-google-fonts.py prepare|install|check --cache /tmp/tutor-font-self-host`
+mirrors every runtime Google WOFF2 onto the Lovable CDN, removes the root Google
+stylesheet and verifies exact source/license bytes and installed ranges. See
+[self-hosted fonts](../public/fonts/self-hosted/README.md). It changes hosting
+only, not glyph designs; self-hosting alone is not offline support.
+
+`python3 scripts/build-style-font-coverage.py --source-dir /tmp/style-fonts
+--output-dir /tmp/style-build [--check]` builds/checks the shared style-matched
+sans and print Extras subsets, reusing the existing exact subset generator.
+Original sources, Google range snapshots, licenses, manifests and asset pointers
+are documented in [style coverage](../public/fonts/style-coverage/README.md).
+The separate [original WenKai builder](../public/fonts/wenkai-coverage/README.md)
+continues to own handwritten coverage; neither builder changes catalogue data.
+
+`python scripts/import-word-reference-characters.py --write` / `--check` fills
+147 exact character-card gaps in the meaning-reference Words expansion and its
+newly cited contexts. It preserves prior rows/IDs/audio/geometry, binds Unicode,
+CC-CEDICT and dictionary evidence, and keeps 54 English drafts unreviewed. Two
+Cantonese context Words records retain empty Mandarin pinyin. See the
+[batch guide](../importer/data/vocabulary-references/characters/README.md) and
+`python scripts/import-word-reference-characters.test.py`.
+
 `python scripts/audit-babelstone-stroke-candidates.py --write` / `--check`
 generates the [offline BabelStone stroke-candidate audit](../reports/babelstone-stroke-candidates/README.md)
 and the separate [inferred-order runtime handoff](../public/data/INFERRED_STROKE_ORDERS.md)
@@ -477,3 +499,12 @@ or mismatched tone-heading styles. It also verifies the mockup's horizontal
 Second syllable rule and centred vertical First syllable axis, hiding both
 in selector mode. Fresh reloads retain Neutral.
 Screenshots and failure evidence stay under `/tmp/browser/tone-transition/`.
+
+## Original WenKai coverage
+
+`build-wenkai-coverage.py --source-font <pinned v1.530.ttf> --output-dir /tmp/wenkai-build`
+builds exact, disjoint handwritten fallback subsets. `--check` rebuilds and
+compares source/subset byte hashes, current runtime points and installed CSS
+against the [font manifest](../public/fonts/wenkai-coverage/README.md). Source
+fonts stay outside the repository; upload outputs with `lovable-assets` and
+retain the returned pointers. Never refresh a source hash to hide a mismatch.

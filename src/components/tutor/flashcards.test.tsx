@@ -14,7 +14,7 @@ const numbers = ['二', '三', '四', '五', '六', '七', '八', '九', '十', 
 // Match the real workspace's stable imported items: a fresh array on every
 // render repeatedly retriggers the course-deck effect's empty-state update.
 const workspaceItems = [{ id: 'hello', hanzi: '你好', pinyin: 'nǐ hǎo', meaning: 'hello', collection: 'Greetings', level: 'Level 1', audio: { url: 'https://example.com/hello.mp3', source: 'Test', license: 'Test' } }, ...numbers, { id: 'phrase-1', hanzi: '你好吗', pinyin: 'nǐ hǎo ma', meaning: 'how are you', collection: 'Greetings', level: 'Level 1', entryKind: 'phrase' }];
-vi.mock('./workspace', () => ({ useWorkspace: () => ({ items: workspaceItems, saved: bookmarks.saved, toggleSaved: bookmarks.toggle, ...(bookmarks.collections ? { bookmarkCollections: bookmarks.collections } : {}), preferences: { includeTraditional: false }, catalogVersion: 1 }) }));
+vi.mock('./workspace', () => ({ useWorkspace: () => ({ items: workspaceItems, saved: bookmarks.saved, toggleSaved: bookmarks.toggle, ...(bookmarks.collections ? { bookmarkCollections: bookmarks.collections } : {}), preferences: { includeTraditional: false }, catalogVersion: 1 }), useOptionalWorkspace: () => null }));
 vi.mock('@/lib/audio', async importOriginal => ({ ...await importOriginal<typeof import('@/lib/audio')>(), playPronunciation: vi.fn() }));
 // The fixture's collections are not in the real taxonomy, so the shared facet helper lists them from the fixture (other facets stay real).
 vi.mock('@/lib/mandarin', async importOriginal => { const real = await importOriginal<typeof import('@/lib/mandarin')>(); const fixtureCollections = (items: { collection: string }[]) => ['Greetings', 'Numbers'].filter(name => items.some(w => w.collection === name)); return { ...real, collections: ['Greetings', 'Numbers'], collectionOptions: fixtureCollections, vocabularyFacetOptions: (items: Parameters<typeof real.vocabularyFacetOptions>[0], selection: Parameters<typeof real.vocabularyFacetOptions>[1]) => { const facets = real.vocabularyFacetOptions(items, selection); const inOthers = items.filter(w => (selection.level === 'All levels' || w.level === selection.level) && (selection.pos === 'All types' || real.partOfSpeechList(w).includes(selection.pos))); const listed = fixtureCollections(inOthers); return { ...facets, collections: selection.collection === 'All collections' || listed.includes(selection.collection) ? listed : [...listed, selection.collection] }; }, speak: vi.fn() }; });
@@ -166,7 +166,7 @@ describe('Saved deck', () => {
 });
 
 describe('Card details and Back', () => {
-  it('offers Usage only on the answer side and Back resumes the same turned-over card', async () => {
+  it('offers Details only on the answer side and Back resumes the same turned-over card', async () => {
     // The provider stays mounted (as at the app root) while the page leaves and returns.
     const page = (shown: boolean) => <FlashcardSessionProvider>{shown && <FlashcardsPage />}</FlashcardSessionProvider>;
     const view = await renderWords(page(true));
@@ -175,6 +175,9 @@ describe('Card details and Back', () => {
     expect(screen.queryByRole('link', { name: 'Open details for 你好' })).not.toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Flip card' }));
     const details = screen.getByRole('link', { name: 'Open details for 你好' });
+    expect(details).toHaveTextContent('Details');
+    expect(details.querySelector('svg')).toBeNull();
+    expect(details).toHaveClass('card-open-labelled');
     expect(details).toHaveAttribute('href', '/vocabulary?word=hello&tab=word');
     fireEvent.click(details);
     expect(detailTrail.get()).toEqual([{ label: 'Flashcards', href: window.location.href }]);

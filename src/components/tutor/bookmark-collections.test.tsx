@@ -1,6 +1,7 @@
 import { describe, expect, it, vi, beforeEach } from 'vitest';
 import { act, fireEvent, render, screen } from '@testing-library/react';
 import { DetailBookmark, RailBookmark } from './record-card-footer';
+import { ExpandableCharacterGrid } from './expandable-character-grid';
 import { useWorkspace, WorkspaceProvider } from './workspace';
 import { COLLECTIONS_STORAGE_KEY } from '@/lib/collections';
 
@@ -157,6 +158,35 @@ it('does not reuse anchors from another displayed list', () => {
   act(() => workspace.bookmarkCard('a', 'default', { scope: first, order: ['a', 'b', 'c'], shift: false }));
   act(() => workspace.bookmarkCard('c', 'default', { scope: second, order: ['a', 'b', 'c'], shift: true }));
   expect(workspace.saved).toEqual(['a', 'c']);
+});
+
+/** The same bookmarks inside the shared example grid. `bookmarkRange={false}` is what a
+ *  collection's own card list passes, where the bookmark only toggles the card it sits on. */
+function GridBookmarks({ ids, bookmarkRange }: { ids: string[]; bookmarkRange?: boolean }) {
+  const { saved, toggleSaved } = useWorkspace();
+  return <ExpandableCharacterGrid {...(bookmarkRange === undefined ? {} : { bookmarkRange })} initialCount={ids.length} label="Test grid"
+    cards={ids.map(id => <RailBookmark key={id} recordId={id} hanzi={id} bookmarked={saved.includes(id)} onBookmark={() => toggleSaved(id)}/>)}/>;
+}
+
+describe('Bookmark range selection in a shared grid', () => {
+  beforeEach(() => {
+    localStorage.clear();
+    vi.spyOn(HTMLElement.prototype, 'getClientRects').mockReturnValue([{ width: 10, height: 10 }] as unknown as DOMRectList);
+  });
+
+  it('keeps a shift-click an ordinary toggle where the list opts out of consecutive selection', () => {
+    render(<WorkspaceProvider><Probe/><GridBookmarks ids={['a', 'b', 'c']} bookmarkRange={false}/></WorkspaceProvider>);
+    fireEvent.click(screen.getByRole('button', { name: 'Bookmark a' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Remove bookmark a' }), { shiftKey: true });
+    expect(workspace.saved).toEqual([]);
+  });
+
+  it('still adds the consecutive range in an ordinary example grid', () => {
+    render(<WorkspaceProvider><Probe/><GridBookmarks ids={['a', 'b', 'c']}/></WorkspaceProvider>);
+    fireEvent.click(screen.getByRole('button', { name: 'Bookmark a' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Bookmark c' }), { shiftKey: true });
+    expect(workspace.saved).toEqual(['a', 'b', 'c']);
+  });
 });
 
 

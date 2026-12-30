@@ -6,7 +6,7 @@ import { DrawingSessionProvider } from './drawing-session';
 import { FlashcardSessionProvider } from './flashcard-session';
 import { loadCatalog, catalog } from '@/lib/catalog-store';
 import { loadWordFrequency, wordFrequencyStore } from '@/lib/word-frequency';
-import { defaultPreferences, learningCardReveal, defaultTheme, restoredTheme, includeScript, type Preferences } from '@/lib/learning-preferences';
+import { defaultPreferences, learningCardReveal, defaultTheme, restoredTheme, includeScript, handwrittenFontSource, type Preferences } from '@/lib/learning-preferences';
 import { setTtsEngine } from '@/lib/audio';
 import { useAdminAccess, webSearchLinksEnabled } from '@/lib/admin-access';
 import { addOwnEntries, mergeOwnEntries, OWN_ENTRIES_STORAGE_KEY, ownEntryWord, removeOwnEntry, restoreOwnEntries, storedOwnEntries, updateOwnEntry, type OwnEntry, type OwnEntryDraft } from '@/lib/own-entries';
@@ -194,6 +194,7 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
   useEffect(() => { if (loaded) localStorage.setItem('tutor-preferences', JSON.stringify(preferences)); }, [preferences, loaded]);
   useEffect(() => { setTtsEngine(preferences.ttsEngine !== 'browser' ? 'fish' : 'browser'); }, [preferences.ttsEngine]);
   useEffect(() => { document.documentElement.dataset['hanziFont'] = preferences.font.toLowerCase(); }, [preferences.font]);
+  useEffect(() => { document.documentElement.dataset['hanziKai'] = handwrittenFontSource(preferences.handwrittenFontSource); }, [preferences.handwrittenFontSource]);
   // Changing the hidden-face mode or switching off "Remember revealed cards"
   // hides every card again: remembered reveals belong only to the mode and
   // remember-setting they were made under.
@@ -219,6 +220,7 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
   return <LibraryMinimalContext.Provider value={gridMinimal === true}><WorkspaceContext.Provider value={value}><CardRevealsContext.Provider value={reveals}><DrawingSessionProvider><FlashcardSessionProvider>{children}</FlashcardSessionProvider></DrawingSessionProvider></CardRevealsContext.Provider></WorkspaceContext.Provider></LibraryMinimalContext.Provider>;
 }
 export function useWorkspace() { const value = useContext(WorkspaceContext); if (!value) throw new Error('WorkspaceProvider is required'); return value; }
+export function useOptionalWorkspace() { return useContext(WorkspaceContext); }
 export function useEnsureVocabulary(levels?: readonly string[]) {
   const { ensureVocabulary } = useWorkspace();
   const key = levels?.join(',') ?? '';

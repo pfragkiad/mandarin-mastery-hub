@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "sourceGlyph": "怐",
+      "sourceText": "(Cant.) 怐豆 to stare",
+      "entry": {
+        "id": "1450ca9f-0067-57a2-9d48-bcdbc1ce0428",
+        "sourceName": "Unicode character reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "6485b4f516f6b26bc5abd6aed50cff7eb3bbbd8e138776c7add2b8ef1b5ad1a2",
+        "simplified": "怐豆",
+        "traditional": null,
+        "pinyinDisplay": "",
+        "tokens": [],
+        "meanings": [
+          "(Cantonese source context) to stare"
+        ],
+        "entryKind": "word",
+        "hskLevel": null,
+        "hskVersion": null,
+        "hsk_index": null,
+        "hskSource": null,
+        "categoryId": null,
+        "categoryIds": [],
+        "partOfSpeech": null,
+        "partOfSpeechSource": null,
+        "tags": [],
+        "contentStatus": "draft",
+        "audio": null,
+        "examples": [],
+        "createdAt": "2026-12-29T00:00:00+00:00",
+        "updatedAt": "2026-12-29T00:00:00+00:00",
+        "studyMetadata": {
+          "source": {
+            "sourceName": "Unicode character reference",
+            "sourceVersion": "meaning-reference-expansion-1",
+            "sourceId": "6485b4f516f6b26bc5abd6aed50cff7eb3bbbd8e138776c7add2b8ef1b5ad1a2"
+          },
+          "sourceSha256": "c647971d0d3ebf195b78c6321bae0891b4680a955749a53e6502e692d84fef1d",
+          "taxonomyVersion": "unclassified",
+          "primaryTopicId": "",
+          "topicIds": [],
+          "primaryPosId": "",
+          "posIds": [],
+          "posLabels": [],
+          "posNote": null,
+          "verificationStatus": "source_context_draft",
+          "classificationStatus": "unclassified",
+          "meaningSource": {
+            "name": "Unicode Unihan 17.0.0, character kDefinition reference",
+            "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=6010",
+            "license": "Unicode License V3",
+            "source_sha256": "c647971d0d3ebf195b78c6321bae0891b4680a955749a53e6502e692d84fef1d",
+            "source_path": "importer/data/vocabulary-references/characters/sources.json.gz",
+            "source_text": "(Cant.) 怐豆 to stare",
+            "adaptation": "Exact Cantonese compound usage in a character definition. English is qualified source context; no Mandarin word reading or independent dictionary entry is claimed."
+          }
+        }
+      }
+    },
+    {
+      "sourceGlyph": "蠄",
+      "sourceText": "(Cant.) 蠄蟧, a spider; 蠄蟝, a toad",
+      "entry": {
+        "id": "7659c108-23e4-5284-a2e7-d1f3b4db9335",
+        "sourceName": "Unicode character reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "8456fa98419a5ab7f9e24d559e08a4cb39348a2a18892a5a5881ab5d0fd69172",
+        "simplified": "蠄蟝",
+        "traditional": null,
+        "pinyinDisplay": "",
+        "tokens": [],
+        "meanings": [
+          "(Cantonese source context) a toad (recorded under 蠄)",
+          "(Cantonese source context) a dragonfly (recorded under 蟝)"
+        ],
+        "entryKind": "word",
+        "hskLevel": null,
+        "hskVersion": null,
+        "hsk_index": null,
+        "hskSource": null,
+        "categoryId": null,
+        "categoryIds": [],
+        "partOfSpeech": null,
+        "partOfSpeechSource": null,
+        "tags": [],
+        "contentStatus": "draft",
+        "audio": null,
+        "examples": [],
+        "createdAt": "2026-12-29T00:00:00+00:00",
+        "updatedAt": "2026-12-29T00:00:00+00:00",
+        "studyMetadata": {
+          "source": {
+            "sourceName": "Unicode character reference",
+            "sourceVersion": "meaning-reference-expansion-1",
+            "sourceId": "8456fa98419a5ab7f9e24d559e08a4cb39348a2a18892a5a5881ab5d0fd69172"
+          },
+          "sourceSha256": "16fff39c574aa71dd9948e4e805637c3e5c507d6ac93e6e0a2317ffb355e075f",
+          "taxonomyVersion": "unclassified",
+          "primaryTopicId": "",
+          "topicIds": [],
+          "primaryPosId": "",
+          "posIds": [],
+          "posLabels": [],
+          "posNote": null,
+          "verificationStatus": "source_context_draft",
+          "classificationStatus": "unclassified",
+          "meaningSource": {
+            "name": "Unicode Unihan 17.0.0, character kDefinition reference",
+            "url": "https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=8804",
+            "license": "Unicode License V3",
+            "source_sha256": "16fff39c574aa71dd9948e4e805637c3e5c507d6ac93e6e0a2317ffb355e075f",
+            "source_path": "importer/data/vocabulary-references/characters/sources.json.gz",
+            "source_text": "(Cant.) 蠄蟧, a spider; 蠄蟝, a toad",
+            "adaptation": "Exact Cantonese compound usage in a character definition. English is qualified source context; no Mandarin word reading or independent dictionary entry is claimed. The two exact character definitions disagree (toad versus dragonfly); both source contexts are retained without resolving their lexical identity.",
+            "additional_source_text": "U+87DD\tkDefinition\t(Cant.) 蠄蟝, a dragonfly"
+          }
+        }
+      }
+    }
+  ]
+}

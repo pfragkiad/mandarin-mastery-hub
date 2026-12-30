@@ -104,9 +104,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         href: appCss,
       },
       { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
-      { rel: "preconnect", href: "https://fonts.googleapis.com" },
-      { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+SC:wght@400;500&family=Noto+Serif+SC:wght@400;500&family=LXGW+WenKai+TC&display=swap" },
     ],
   }),
   shellComponent: RootShell,
@@ -115,15 +112,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
   errorComponent: ErrorComponent,
 });
 
-// Mirrors workspace.tsx: preferences.font (Handwritten/Sans/Print) lowercased onto <html>.
-const savedHanziFontScript = `try{var f=String((JSON.parse(localStorage.getItem('tutor-preferences')||'{}')||{}).font||'').toLowerCase();if(f==='handwritten'||f==='sans'||f==='print')document.documentElement.dataset.hanziFont=f}catch(e){}`;
+// Mirrors workspace.tsx: preferences.font and handwrittenFontSource restored onto <html>.
+const savedHanziFontScript = `try{var p=JSON.parse(localStorage.getItem('tutor-preferences')||'{}')||{};var f=String(p.font||'').toLowerCase();if(f==='handwritten'||f==='sans'||f==='print')document.documentElement.dataset.hanziFont=f;document.documentElement.dataset.hanziKai=p.handwrittenFontSource==='web'?'web':'device'}catch(e){}`;
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    // data-hanzi-font starts at the default style and the inline script swaps in the saved one
-    // before first paint; otherwise phones (slow to hydrate) draw every character in the plain
-    // sans style for a moment before the chosen Handwritten/Print style appears.
-    <html lang="en" data-hanzi-font="handwritten" suppressHydrationWarning>
+    // data-hanzi-font and data-hanzi-kai start at the defaults; the inline script restores
+    // both saved choices before first paint, so slow hydration cannot flash another style.
+    <html lang="en" data-hanzi-font="handwritten" data-hanzi-kai="device" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: savedHanziFontScript }} />
         {/* Before any module loads: recover tabs left on an earlier publish (stale-build-reload.ts). */}

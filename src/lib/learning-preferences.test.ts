@@ -3,7 +3,7 @@
 // must show the sound-wave link beside every glyph card's speaker. Only an
 // explicit stored `false` hides it, so the default can never drift to hidden.
 import { describe, expect, it } from 'vitest';
-import { defaultPreferences, vocabularySort, practiceProgressPicture, practiceCanvasMinimum, practiceCanvasSize, PRACTICE_PROGRESS_PICTURE_MIN, PRACTICE_PROGRESS_PICTURE_MAX } from './learning-preferences';
+import { defaultPreferences, vocabularySort, practiceProgressPicture, practiceCanvasMinimum, practiceCanvasSize, handwrittenFontSource, PRACTICE_PROGRESS_PICTURE_MIN, PRACTICE_PROGRESS_PICTURE_MAX } from './learning-preferences';
 
 describe('universal study defaults', () => {
   it('enables Glyph quick cards for first visits', () => {
@@ -16,6 +16,15 @@ describe('universal study defaults', () => {
   });
   it('keeps an explicitly saved quick-card choice', () => {
     expect({ ...defaultPreferences, gridHints: false }.gridHints).toBe(false);
+  });
+});
+
+describe('handwritten font source', () => {
+  it('defaults to Device Kai and accepts only an explicit App web choice', () => {
+    expect(defaultPreferences.handwrittenFontSource).toBe('device');
+    expect(handwrittenFontSource(undefined)).toBe('device');
+    expect(handwrittenFontSource('web')).toBe('web');
+    expect(handwrittenFontSource('unknown')).toBe('device');
   });
 });
 

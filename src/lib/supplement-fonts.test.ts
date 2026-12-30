@@ -1,6 +1,6 @@
 // Guards the breakdown font fix: radical forms such as ⺝ (U+2E9D) are outside every Google
 // Fonts slice, so each character style needs its "Extras" face (scripts/build-supplement-fonts.py)
-// listed right after its Google family, or those parts fall back to the system font.
+// listed right after its self-hosted base family, or those parts fall back to the system font.
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { describe, expect, it } from 'vitest';
@@ -41,9 +41,9 @@ describe('extras font faces', () => {
       expect(covered.has(0x2f49)).toBe(true);
     });
   }
-  it('each character style lists its extras face right after its Google family', () => {
-    expect(css).toContain("--font-hanzi: 'Noto Sans SC', 'Tutor Sans Extras',");
-    expect(css).toContain("'LXGW WenKai TC', 'Tutor Kai Extras', 'Tutor Rare Han', serif; }");
-    expect(css).toContain("'Noto Serif SC', 'Tutor Serif Extras',");
+  it('each character style lists its extras face right after its self-hosted base family', () => {
+    expect(css).toContain("--font-hanzi-sans: 'Noto Sans SC', 'Tutor Sans Extras',");
+    expect(css).toContain("'LXGW WenKai TC', 'Tutor Kai Extras', 'Tutor Rare Han', 'KaiTi', 'STKaiti', serif;");
+    expect(css).toContain("--font-hanzi-print: 'Tutor Vocabulary Serif', 'Noto Serif SC', 'Tutor Serif Extras',");
   });
 });

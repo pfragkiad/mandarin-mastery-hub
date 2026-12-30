@@ -1,5 +1,10 @@
 # Public vocabulary data
 
+Two additional Cantonese source-context references, 怐豆 and 蠄蟝, come from the
+[character-card batch](../../../importer/data/vocabulary-references/characters/README.md).
+They have no attested Mandarin word reading. Preserve their qualified meanings
+and exact IDs when syncing the source parts.
+
 Runtime mirrors of the compact [source vocabulary parts](../../../src/data/vocabulary/README.md)
 and `variant-glosses.json`, copied by `python scripts/sync-public-data.py`.
 The app loads these JSON parts lazily through its existing vocabulary loader.

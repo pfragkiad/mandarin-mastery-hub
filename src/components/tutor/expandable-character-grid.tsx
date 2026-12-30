@@ -65,13 +65,15 @@ function measureRowFloor(element: HTMLElement, maxRows = 3): number {
  * `defaultExpanded` opens the list immediately (e.g. when a deep-linked word sits past
  * `initialCount`) and scrolls any `.is-selected` card into view inside the grid.
  * `animateSelection` opts exact `data-layout-key` cards into measured layout motion;
- * other example grids keep their existing behaviour. */
+ * other example grids keep their existing behaviour.
+ * `bookmarkRange={false}` marks a list whose bookmark only toggles the record it sits on
+ * (a collection's own cards), so its hint never promises shift-click consecutive selection. */
 export function ExpandableCharacterGrid({ controlledList, ...props }: Omit<Parameters<typeof CharacterGrid>[0], 'list'> & { controlledList?: boolean }) {
   return <SmallCardLayout inlineTools {...(controlledList !== undefined ? { controlledList } : {})}>{(list, tools) => <CharacterGrid {...props} list={list} layoutTools={tools}/>}</SmallCardLayout>;
 }
 
 /** Keep expansion and paging independent of the selected display layout. */
-function CharacterGrid({ cards, initialCount, totalCount = cards.length, defaultExpanded = false, selectedKey, animateSelection = false, layout: initialLayout = 'grid', label = 'All character examples', searchTexts, list, resetKey, toolbar, toolbarLead, layoutTools }: { cards: ReactNode[]; initialCount: number; totalCount?: number; defaultExpanded?: boolean; selectedKey?: string; animateSelection?: boolean; layout?: 'grid' | 'list'; label?: string; searchTexts?: string[]; list: boolean; resetKey?: string; toolbar?: ReactNode; /** Filter pill at the left start of the controls row (Secondary entries). */ toolbarLead?: ReactNode; layoutTools?: ReactNode }) {
+function CharacterGrid({ cards, initialCount, totalCount = cards.length, defaultExpanded = false, selectedKey, animateSelection = false, layout: initialLayout = 'grid', label = 'All character examples', searchTexts, list, resetKey, toolbar, toolbarLead, layoutTools, bookmarkRange = true }: { cards: ReactNode[]; initialCount: number; totalCount?: number; defaultExpanded?: boolean; selectedKey?: string; animateSelection?: boolean; layout?: 'grid' | 'list'; label?: string; searchTexts?: string[]; list: boolean; resetKey?: string; toolbar?: ReactNode; /** Filter pill at the left start of the controls row (Secondary entries). */ toolbarLead?: ReactNode; layoutTools?: ReactNode; /** Whether this list offers shift-click consecutive bookmarking. */ bookmarkRange?: boolean }) {
   const layout = list ? 'list' : initialLayout;
   const [expanded, setExpanded] = useState(defaultExpanded);
   const [isPending, startTransition] = useTransition();
@@ -257,7 +259,7 @@ function CharacterGrid({ cards, initialCount, totalCount = cards.length, default
   return <>
     {(searching || toolbar || toolbarLead || layoutTools) && <div className="example-results-toolbar example-controls-toolbar">{toolbarLead}{searching && <div className="search-field"><Search aria-hidden="true"/><input type="search" aria-label={`Search ${label.toLowerCase()}`} placeholder="Hanzi, pinyin, English…" value={query} onChange={event => { setQuery(event.target.value); if (grid.current) grid.current.scrollTop = 0; }}/></div>}<div className="example-controls-actions">{toolbar}{layoutTools}</div></div>}
     {searching && <span className="catalog-results-count" aria-live="polite">{shown.length.toLocaleString('en-US')} matches</span>}
-    <div data-bookmark-scope ref={grid} id={id} style={expanded && availableHeight !== undefined ? { '--character-grid-available-height': `${availableHeight}px` } as CSSProperties : undefined} className={`glyph-usage-parents expandable-character-grid${list ? ' small-card-list' : ''}${layout === 'list' ? ' example-list' : ''}${expanded ? ' is-expanded' : ''}${expanded && scrollable ? ' is-scrollable' : ''}${visible.length === 1 && !loadingMore ? ' is-single' : ''}`} tabIndex={expanded ? 0 : undefined} role={expanded ? 'region' : undefined} aria-label={expanded ? label : undefined} aria-busy={loadingMore || undefined} onScroll={batch.hasMore ? event => batch.checkScroll(event.currentTarget) : undefined}>
+    <div {...(bookmarkRange ? { 'data-bookmark-scope': '' } : {})} ref={grid} id={id} style={expanded && availableHeight !== undefined ? { '--character-grid-available-height': `${availableHeight}px` } as CSSProperties : undefined} className={`glyph-usage-parents expandable-character-grid${list ? ' small-card-list' : ''}${layout === 'list' ? ' example-list' : ''}${expanded ? ' is-expanded' : ''}${expanded && scrollable ? ' is-scrollable' : ''}${visible.length === 1 && !loadingMore ? ' is-single' : ''}`} tabIndex={expanded ? 0 : undefined} role={expanded ? 'region' : undefined} aria-label={expanded ? label : undefined} aria-busy={loadingMore || undefined} onScroll={batch.hasMore ? event => batch.checkScroll(event.currentTarget) : undefined}>
       {visible.length ? visible : <p className="library-note">No matching examples.</p>}
       {/* Only shown by the shared resize CSS: one reused skeleton paints while
           the real cards stay mounted but unlayouted until pointer release. */}

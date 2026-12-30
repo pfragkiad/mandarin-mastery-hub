@@ -1,0 +1,1908 @@
+{
+  "schemaVersion": 1,
+  "selected": 147,
+  "baseCharacters": 12500,
+  "totalRawCharacters": 12647,
+  "remainingCharacterCardGaps": [],
+  "englishDefinitions": 147,
+  "englishUnrecorded": [],
+  "sourceBoundEnglishDrafts": 54,
+  "exactSyllableBindings": 159,
+  "contextWordReferences": [
+    "怐豆",
+    "蠄蟝"
+  ],
+  "scripts": {
+    "Simplified": 58,
+    "unclassified": 40,
+    "Traditional": 27,
+    "Common": 22
+  },
+  "records": [
+    {
+      "glyph": "㑇",
+      "recordedRow": [
+        "㑇",
+        "zhòu",
+        "clever, ingenious; cute; pretty",
+        "7 strokes · 人 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "be251210-1a78-5b8b-8ca6-e329682d737e"
+      ]
+    },
+    {
+      "glyph": "㑩",
+      "recordedRow": [
+        "㑩",
+        "luó",
+        "(simplified form of 儸) smart; clever",
+        "10 strokes · 人 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "57d3ee54-1c0c-5ad2-93dd-44dba5242118"
+      ]
+    },
+    {
+      "glyph": "㔞",
+      "recordedRow": [
+        "㔞",
+        "kuài",
+        "vigorous; with great strength",
+        "10 strokes · 力 radical"
+      ],
+      "referencedBy": [
+        "d658b3e2-f141-57c3-b861-1002f42d509e"
+      ]
+    },
+    {
+      "glyph": "㙡",
+      "recordedRow": [
+        "㙡",
+        "zōng",
+        "a kind of edible mushroom",
+        "14 strokes · 土 radical",
+        "Traditional"
+      ],
+      "referencedBy": [
+        "0e352e9d-b255-589d-b676-f06813c3d35f"
+      ]
+    },
+    {
+      "glyph": "㶉",
+      "recordedRow": [
+        "㶉",
+        "xī",
+        "Mandarin duck, Aix galericulata",
+        "19 strokes · 水 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "00393d53-d8de-55dc-ad17-f314b11ea29e"
+      ]
+    },
+    {
+      "glyph": "㺝",
+      "recordedRow": [
+        "㺝",
+        "hàn",
+        "sound of a tiger, a fierce dog barking endlessly, a fierce dog, sound of a dog's biting",
+        "17 strokes · 犬 radical"
+      ],
+      "referencedBy": [
+        "f5652145-dc20-5ea6-a106-88dcbb5fd8f1",
+        "6be20e6a-6dff-524a-8b9b-416220c991c8"
+      ]
+    },
+    {
+      "glyph": "䓖",
+      "recordedRow": [
+        "䓖",
+        "qióng",
+        "Cnidium officinale, a kind of medicinal herb",
+        "11 strokes · 艸 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "5b9fcbcf-661c-517f-8eab-38e002cae685"
+      ]
+    },
+    {
+      "glyph": "䗔",
+      "recordedRow": [
+        "䗔",
+        "hóu",
+        "a house-lizard or gecko, a kind of insect; living in the water",
+        "15 strokes · 虫 radical"
+      ],
+      "referencedBy": [
+        "179d4718-ddfc-5bc4-a6d3-aad098148360"
+      ]
+    },
+    {
+      "glyph": "䗥",
+      "recordedRow": [
+        "䗥",
+        "zōng",
+        "the solitary wasp, lice on cattle, a kind of gad-fly",
+        "17 strokes · 虫 radical",
+        "Traditional"
+      ],
+      "referencedBy": [
+        "440eb7eb-9a1c-5b32-ae82-28b4e3d0a558"
+      ]
+    },
+    {
+      "glyph": "䗸",
+      "recordedRow": [
+        "䗸",
+        "yōng",
+        "a kind of insect; a weevil found in rice, etc.",
+        "19 strokes · 虫 radical"
+      ],
+      "referencedBy": [
+        "d8082363-947e-5594-bcc1-3bead8e25c3f"
+      ]
+    },
+    {
+      "glyph": "䘎",
+      "recordedRow": [
+        "䘎",
+        "wān",
+        "name of an insect",
+        "28 strokes · 虫 radical"
+      ],
+      "referencedBy": [
+        "131787e4-9c40-5ead-a0b8-ef8397d9698d"
+      ]
+    },
+    {
+      "glyph": "䘕",
+      "recordedRow": [
+        "䘕",
+        "háng",
+        "prostitute, a trade; an occupation; a profession",
+        "10 strokes · 行 radical"
+      ],
+      "referencedBy": [
+        "a7ab8c42-c4a5-5ce4-ab21-6588e9153d68"
+      ]
+    },
+    {
+      "glyph": "䠧",
+      "recordedRow": [
+        "䠧",
+        "chú",
+        "hard to go forward, stop; to delay",
+        "19 strokes · 足 radical"
+      ],
+      "referencedBy": [
+        "cdeec883-1115-5142-86b0-97a2418b6426"
+      ]
+    },
+    {
+      "glyph": "䡵",
+      "recordedRow": [
+        "䡵",
+        "suì",
+        "decoration on carriage",
+        "19 strokes · 車 radical",
+        "Traditional"
+      ],
+      "referencedBy": [
+        "1615536a-206f-565d-93db-cd37ff2f410a"
+      ]
+    },
+    {
+      "glyph": "䥈",
+      "recordedRow": [
+        "䥈",
+        "mǔ",
+        "the symbol for Cobalt, an iron (for pressing clothes)",
+        "19 strokes · 金 radical"
+      ],
+      "referencedBy": [
+        "152b5d51-d983-5a7c-b5a4-369f509bba88",
+        "d39c81f3-3910-5395-8df4-529cca27d4f2"
+      ]
+    },
+    {
+      "glyph": "䩄",
+      "recordedRow": [
+        "䩄",
+        "miǎn",
+        "face to face; to blush; ashamed, embarrassed",
+        "13 strokes · 面 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "e6561628-fe25-5fa3-9823-3e004e215745"
+      ]
+    },
+    {
+      "glyph": "伅",
+      "recordedRow": [
+        "伅",
+        "dùn",
+        "used in 倱伅; see 倱",
+        "6 strokes · 人 radical"
+      ],
+      "referencedBy": [
+        "0cc06893-67f7-5d73-89fe-4fc9bf1cd8e6"
+      ]
+    },
+    {
+      "glyph": "偒",
+      "recordedRow": [
+        "偒",
+        "tǎng",
+        "pond, pool; wash away, cleanse",
+        "11 strokes · 人 radical"
+      ],
+      "referencedBy": [
+        "d7bcaf50-b5d9-5daa-a6e5-27a1b0e54788"
+      ]
+    },
+    {
+      "glyph": "偛",
+      "recordedRow": [
+        "偛",
+        "chā",
+        "crafty; wrinkled skin",
+        "11 strokes · 人 radical"
+      ],
+      "referencedBy": [
+        "1b34fcf4-c3ea-56bf-ac02-c1ec9c6f0ee8",
+        "be251210-1a78-5b8b-8ca6-e329682d737e"
+      ]
+    },
+    {
+      "glyph": "傗",
+      "recordedRow": [
+        "傗",
+        "chù",
+        "a healthy, moist facial complexion; variant of 滀",
+        "12 strokes · 人 radical"
+      ],
+      "referencedBy": [
+        "42df40db-04f3-5abe-aeb2-54bdfa1c2f5a"
+      ]
+    },
+    {
+      "glyph": "傝",
+      "recordedRow": [
+        "傝",
+        "tàn",
+        "uneasy; shameless; neglectful of proper business or decorum (in 傝儑)",
+        "12 strokes · 人 radical"
+      ],
+      "referencedBy": [
+        "75081221-4005-5dbf-abf6-e1d2d7e12c7f"
+      ]
+    },
+    {
+      "glyph": "厏",
+      "recordedRow": [
+        "厏",
+        "zhǎ",
+        "incompatible; not fitting together (in 厏厊)",
+        "7 strokes · 厂 radical"
+      ],
+      "referencedBy": [
+        "4a97bde2-a3df-5a6b-bb8a-2df70b942abc"
+      ]
+    },
+    {
+      "glyph": "叆",
+      "recordedRow": [
+        "叆",
+        "ài",
+        "cloudy sky; dark, obscure",
+        "14 strokes · 厶 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "fa645dcb-8858-5071-bb31-3153c5f0af60",
+        "5ca24720-56ba-54b5-9341-d34888332c6b",
+        "43755c17-cdad-5742-988c-79309f6890e3",
+        "8a9f6217-7ddd-56ac-a5e9-3555c34ec180"
+      ]
+    },
+    {
+      "glyph": "叇",
+      "recordedRow": [
+        "叇",
+        "dài",
+        "cloudy sky; not clear; dark",
+        "15 strokes · 厶 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "fa645dcb-8858-5071-bb31-3153c5f0af60"
+      ]
+    },
+    {
+      "glyph": "吥",
+      "recordedRow": [
+        "吥",
+        "bù",
+        "a swelling; spongy, flabby",
+        "7 strokes · 口 radical",
+        "Common"
+      ],
+      "referencedBy": [
+        "454c7cb9-9822-5a38-b65a-c10af40d8e27"
+      ]
+    },
+    {
+      "glyph": "哋",
+      "recordedRow": [
+        "哋",
+        "diè / dì",
+        "(Cant.) plural; adverb",
+        "9 strokes · 口 radical",
+        "Common"
+      ],
+      "referencedBy": [
+        "e00555d0-0cd9-5e05-b4a5-025751b994d2"
+      ]
+    },
+    {
+      "glyph": "哰",
+      "recordedRow": [
+        "哰",
+        "láo",
+        "incoherent chatter",
+        "10 strokes · 口 radical",
+        "Common"
+      ],
+      "referencedBy": [
+        "eae334a3-526d-5d42-aaf9-da10c1009f78"
+      ]
+    },
+    {
+      "glyph": "啲",
+      "recordedRow": [
+        "啲",
+        "dī",
+        "(Cant.) a few",
+        "11 strokes · 口 radical",
+        "Common"
+      ],
+      "referencedBy": [
+        "1a2b67a2-5f83-5b7b-95a9-ec10d9055ce1"
+      ]
+    },
+    {
+      "glyph": "嚈",
+      "recordedRow": [
+        "嚈",
+        "yè",
+        "used in 嚈噠, the name of the Hephthalites (White Huns)",
+        "17 strokes · 口 radical",
+        "Traditional"
+      ],
+      "referencedBy": [
+        "3ce1d447-9f07-5c39-a745-6201a55e484a"
+      ]
+    },
+    {
+      "glyph": "坱",
+      "recordedRow": [
+        "坱",
+        "yǎng",
+        "dust",
+        "8 strokes · 土 radical",
+        "Common"
+      ],
+      "referencedBy": [
+        "a98742eb-17a8-50b0-9d4a-832e4d112d35"
+      ]
+    },
+    {
+      "glyph": "塎",
+      "recordedRow": [
+        "塎",
+        "yǒng",
+        "unsettled; uneasy (in 埫塎)",
+        "13 strokes · 土 radical"
+      ],
+      "referencedBy": [
+        "ccc17c37-03a0-51d1-89ef-e95bffa3001d"
+      ]
+    },
+    {
+      "glyph": "奵",
+      "recordedRow": [
+        "奵",
+        "dǐng / dīng / tiǎn",
+        "self-possessed; composed (in a compound)",
+        "5 strokes · 女 radical"
+      ],
+      "referencedBy": [
+        "5504407e-8b0d-5e2f-8b87-f292c8ce5442"
+      ]
+    },
+    {
+      "glyph": "嬱",
+      "recordedRow": [
+        "嬱",
+        "qiàn",
+        "variant of 㜞; used in 嬮嬱",
+        "17 strokes · 女 radical"
+      ],
+      "referencedBy": [
+        "a3d89124-b279-529a-9fe7-1a1a7051cd1a",
+        "c0acce3c-0e03-5d91-bece-4990b45a5bdb"
+      ]
+    },
+    {
+      "glyph": "崄",
+      "recordedRow": [
+        "崄",
+        "xiǎn",
+        "high, steep, precipitous",
+        "10 strokes · 山 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "9378d007-d976-5e0f-92ab-71344b9ccae9"
+      ]
+    },
+    {
+      "glyph": "嵖",
+      "recordedRow": [
+        "嵖",
+        "chá",
+        "name of a mountain; (Cant.) to obstruct",
+        "12 strokes · 山 radical",
+        "Common"
+      ],
+      "referencedBy": [
+        "9427bc46-6ae0-59c0-b5a7-f89bc2eced97"
+      ]
+    },
+    {
+      "glyph": "嵱",
+      "recordedRow": [
+        "嵱",
+        "yǒng",
+        "many mountain peaks rising and falling (in 嵱嵷)",
+        "13 strokes · 山 radical"
+      ],
+      "referencedBy": [
+        "bb359e03-cca4-54e7-bdae-04e957a94195",
+        "6d2146a4-76b1-57c7-852e-955666be44b8"
+      ]
+    },
+    {
+      "glyph": "巃",
+      "recordedRow": [
+        "巃",
+        "lóng",
+        "lofty",
+        "19 strokes · 山 radical",
+        "Traditional"
+      ],
+      "referencedBy": [
+        "473769fa-a7c6-547c-a4e0-f501d2b2aeb1"
+      ]
+    },
+    {
+      "glyph": "巏",
+      "recordedRow": [
+        "巏",
+        "quán",
+        "used in 巏嵍, a mountain name west of Longyao County, Hebei",
+        "20 strokes · 山 radical"
+      ],
+      "referencedBy": [
+        "a7624f90-2405-519d-9b3d-44a1825f9b1e"
+      ]
+    },
+    {
+      "glyph": "怐",
+      "recordedRow": [
+        "怐",
+        "jù / kòu",
+        "(Cant.) 怐豆 to stare",
+        "8 strokes · 心 radical",
+        "Common"
+      ],
+      "referencedBy": [
+        "9e29860c-edf8-554b-b578-091dc2c60a92"
+      ]
+    },
+    {
+      "glyph": "愗",
+      "recordedRow": [
+        "愗",
+        "mào",
+        "used in 怐愗 (kòu mào)",
+        "13 strokes · 心 radical",
+        "Common"
+      ],
+      "referencedBy": [
+        "9e29860c-edf8-554b-b578-091dc2c60a92"
+      ]
+    },
+    {
+      "glyph": "榠",
+      "recordedRow": [
+        "榠",
+        "míng",
+        "used in 榠楂 (míng zhā)",
+        "14 strokes · 木 radical",
+        "Common"
+      ],
+      "referencedBy": [
+        "46ac3de8-9a0a-5734-b31b-649cd10ab07f"
+      ]
+    },
+    {
+      "glyph": "歈",
+      "recordedRow": [
+        "歈",
+        "yú",
+        "songs",
+        "13 strokes · 欠 radical",
+        "Common"
+      ],
+      "referencedBy": [
+        "26ce7180-0a81-5654-88e5-eb61d1da4798"
+      ]
+    },
+    {
+      "glyph": "瀁",
+      "recordedRow": [
+        "瀁",
+        "yàng",
+        "waves, ripples, rapids; overflow",
+        "17 strokes · 水 radical",
+        "Traditional"
+      ],
+      "referencedBy": [
+        "6737afd3-1601-59f8-b652-08c6ab68d5fa"
+      ]
+    },
+    {
+      "glyph": "瀎",
+      "recordedRow": [
+        "瀎",
+        "mò",
+        "to coat; to apply a finish",
+        "17 strokes · 水 radical"
+      ],
+      "referencedBy": [
+        "00a7cc4d-6d66-5a77-a604-66c5a92c3de8"
+      ]
+    },
+    {
+      "glyph": "猭",
+      "recordedRow": [
+        "猭",
+        "chuān / yuán",
+        "ape; Hylobates agilis",
+        "12 strokes · 犬 radical",
+        "Common"
+      ],
+      "referencedBy": [
+        "6d596659-7a71-54f3-abc6-a99a0926f8d4"
+      ]
+    },
+    {
+      "glyph": "獀",
+      "recordedRow": [
+        "獀",
+        "sōu",
+        "to gather; to hunt or search for",
+        "12 strokes · 犬 radical",
+        "Common"
+      ],
+      "referencedBy": [
+        "1450a5df-366f-5890-bf49-abe4ab43c291"
+      ]
+    },
+    {
+      "glyph": "玏",
+      "recordedRow": [
+        "玏",
+        "lè",
+        "a stone inferior to jade (in 瑊玏)",
+        "6 strokes · 玉 radical"
+      ],
+      "referencedBy": [
+        "77cf86bc-8749-5859-b143-b33e5d8db1ba"
+      ]
+    },
+    {
+      "glyph": "瑽",
+      "recordedRow": [
+        "瑽",
+        "cōng",
+        "tinkling of jade pendants",
+        "15 strokes · 玉 radical",
+        "Traditional"
+      ],
+      "referencedBy": [
+        "9f175541-28a8-5c9e-85e6-2957c4dd181e"
+      ]
+    },
+    {
+      "glyph": "瘉",
+      "recordedRow": [
+        "瘉",
+        "yù",
+        "get well, recover",
+        "14 strokes · 疒 radical",
+        "Common"
+      ],
+      "referencedBy": [
+        "3fcc6c3c-5b8b-5dcd-9fdd-46f1c26696a7"
+      ]
+    },
+    {
+      "glyph": "矟",
+      "recordedRow": [
+        "矟",
+        "shuò",
+        "lance",
+        "12 strokes · 矛 radical",
+        "Common"
+      ],
+      "referencedBy": [
+        "69e3c972-865d-5390-8c7e-fd1517cc7bd3",
+        "63a12f28-027d-5a2b-a0b6-4791812dd830"
+      ]
+    },
+    {
+      "glyph": "硠",
+      "recordedRow": [
+        "硠",
+        "láng",
+        "the sound of stones striking each other; the reverberating sound of falling rocks or thunder",
+        "12 strokes · 石 radical"
+      ],
+      "referencedBy": [
+        "2b13771b-e147-506d-b4d7-5682eb6d47b3"
+      ]
+    },
+    {
+      "glyph": "碕",
+      "recordedRow": [
+        "碕",
+        "qí",
+        "a cape, spit, promontory",
+        "13 strokes · 石 radical"
+      ],
+      "referencedBy": [
+        "0d0ea01e-529d-5335-b255-f146760df636"
+      ]
+    },
+    {
+      "glyph": "礐",
+      "recordedRow": [
+        "礐",
+        "què",
+        "(arch.) large stone; boulder; hard",
+        "18 strokes · 石 radical",
+        "Traditional"
+      ],
+      "referencedBy": [
+        "835fac42-9b5b-5610-af48-853486c04cc8"
+      ]
+    },
+    {
+      "glyph": "箳",
+      "recordedRow": [
+        "箳",
+        "píng",
+        "bamboo mat used to protect carriage passengers from dust (vulgar form)",
+        "15 strokes · 竹 radical"
+      ],
+      "referencedBy": [
+        "70496db8-90d0-55f9-b250-9df37c07c392"
+      ]
+    },
+    {
+      "glyph": "絪",
+      "recordedRow": [
+        "絪",
+        "yīn",
+        "matting; coverlet; cloudy",
+        "12 strokes · 糸 radical",
+        "Traditional"
+      ],
+      "referencedBy": [
+        "1ca04ea7-ad69-500a-8c81-f740ef73471c"
+      ]
+    },
+    {
+      "glyph": "葐",
+      "recordedRow": [
+        "葐",
+        "pén",
+        "a plant name, used in a compound referring to a raspberry-like fruit",
+        "12 strokes · 艸 radical"
+      ],
+      "referencedBy": [
+        "9fa697f0-f766-58f0-a195-78c63d11d244"
+      ]
+    },
+    {
+      "glyph": "蘲",
+      "recordedRow": [
+        "蘲",
+        "léi",
+        "a basket made of vines; variant of 蔂",
+        "21 strokes · 艸 radical"
+      ],
+      "referencedBy": [
+        "ee3a4114-f649-5cef-98a9-ad99a1982d41"
+      ]
+    },
+    {
+      "glyph": "蚗",
+      "recordedRow": [
+        "蚗",
+        "jué",
+        "a cicada (in a compound)",
+        "10 strokes · 虫 radical"
+      ],
+      "referencedBy": [
+        "1dcf1232-1d53-54f3-b84e-c8edcc247bf7"
+      ]
+    },
+    {
+      "glyph": "蛣",
+      "recordedRow": [
+        "蛣",
+        "qī / jié",
+        "(dung) beetle",
+        "12 strokes · 虫 radical",
+        "Common"
+      ],
+      "referencedBy": [
+        "b0bbefba-8975-5aa8-bc3a-67ac3ea44c11"
+      ]
+    },
+    {
+      "glyph": "蜋",
+      "recordedRow": [
+        "蜋",
+        "láng",
+        "mantis, dung beetle; insect",
+        "13 strokes · 虫 radical",
+        "Traditional"
+      ],
+      "referencedBy": [
+        "34189e04-4d76-5b78-b6b7-4c34052b7e44"
+      ]
+    },
+    {
+      "glyph": "蜽",
+      "recordedRow": [
+        "蜽",
+        "liǎng",
+        "used in 蝄蜽 (wǎng liǎng)",
+        "14 strokes · 虫 radical",
+        "Traditional"
+      ],
+      "referencedBy": [
+        "7b347cbf-fc39-556c-96af-1718e07fcc91"
+      ]
+    },
+    {
+      "glyph": "蝐",
+      "recordedRow": [
+        "蝐",
+        "mào",
+        "see 蝳蝐 (dài mào)",
+        "15 strokes · 虫 radical",
+        "Common"
+      ],
+      "referencedBy": [
+        "dc714e11-dad5-5f9a-8049-351bb0bc4646"
+      ]
+    },
+    {
+      "glyph": "蝲",
+      "recordedRow": [
+        "蝲",
+        "là",
+        "used in 蝲蛄 (là gǔ); used in 蝲蝲蛄 (là là gǔ)",
+        "15 strokes · 虫 radical",
+        "Common"
+      ],
+      "referencedBy": [
+        "b9f61d83-9e6d-5643-a238-5d68f2e66357",
+        "b17c514c-6577-583e-8b94-ba20a8f71e92"
+      ]
+    },
+    {
+      "glyph": "螏",
+      "recordedRow": [
+        "螏",
+        "jí",
+        "a centipede (in 螏蟍)",
+        "16 strokes · 虫 radical"
+      ],
+      "referencedBy": [
+        "494f8fc6-d229-54fc-a305-4d2dbc8d558f"
+      ]
+    },
+    {
+      "glyph": "蟷",
+      "recordedRow": [
+        "蟷",
+        "dāng",
+        "mantis",
+        "19 strokes · 虫 radical",
+        "Traditional"
+      ],
+      "referencedBy": [
+        "74b30855-6aa0-5245-bbdb-80c3900739b7"
+      ]
+    },
+    {
+      "glyph": "蠄",
+      "recordedRow": [
+        "蠄",
+        "qín",
+        "(Cant.) 蠄蟧, a spider; 蠄蟝, a toad",
+        "18 strokes · 虫 radical"
+      ],
+      "referencedBy": [
+        "e82a0e6d-b8a6-55fc-b177-c56bcae4ab66"
+      ]
+    },
+    {
+      "glyph": "蠪",
+      "recordedRow": [
+        "蠪",
+        "lóng",
+        "a large ant described in ancient books",
+        "22 strokes · 虫 radical",
+        "Traditional"
+      ],
+      "referencedBy": [
+        "4e80b7b7-007d-5670-bb52-9177d1529613"
+      ]
+    },
+    {
+      "glyph": "覥",
+      "recordedRow": [
+        "覥",
+        "tiǎn",
+        "ashamed",
+        "15 strokes · 見 radical",
+        "Traditional"
+      ],
+      "referencedBy": [
+        "e6561628-fe25-5fa3-9823-3e004e215745"
+      ]
+    },
+    {
+      "glyph": "觍",
+      "recordedRow": [
+        "觍",
+        "tiǎn",
+        "ashamed",
+        "12 strokes · 見 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "e6561628-fe25-5fa3-9823-3e004e215745"
+      ]
+    },
+    {
+      "glyph": "迍",
+      "recordedRow": [
+        "迍",
+        "zhūn",
+        "falter, hesitate",
+        "7 strokes · 辵 radical",
+        "Common"
+      ],
+      "referencedBy": [
+        "bb4b8d24-1007-56e5-9113-766965465929"
+      ]
+    },
+    {
+      "glyph": "邅",
+      "recordedRow": [
+        "邅",
+        "zhān",
+        "hesitant, faltering",
+        "16 strokes · 辵 radical",
+        "Common"
+      ],
+      "referencedBy": [
+        "dfafe288-64e6-5c7d-8835-b447273dd642",
+        "bb4b8d24-1007-56e5-9113-766965465929"
+      ]
+    },
+    {
+      "glyph": "釕",
+      "recordedRow": [
+        "釕",
+        "liǎo",
+        "ruthenium (element 44, Ru)",
+        "10 strokes · 金 radical",
+        "Traditional"
+      ],
+      "referencedBy": [
+        "caa24edf-648d-5f8c-aa85-89bba90e3c10"
+      ]
+    },
+    {
+      "glyph": "鉏",
+      "recordedRow": [
+        "鉏",
+        "chú",
+        "hoe; eradicate, eliminate",
+        "13 strokes · 金 radical",
+        "Traditional"
+      ],
+      "referencedBy": [
+        "b6dcc068-057d-50e6-9f62-ba120200431a"
+      ]
+    },
+    {
+      "glyph": "銱",
+      "recordedRow": [
+        "銱",
+        "diào",
+        "hasp and staple",
+        "14 strokes · 金 radical",
+        "Traditional"
+      ],
+      "referencedBy": [
+        "caa24edf-648d-5f8c-aa85-89bba90e3c10"
+      ]
+    },
+    {
+      "glyph": "鋣",
+      "recordedRow": [
+        "鋣",
+        "yé",
+        "sword",
+        "14 strokes · 金 radical",
+        "Traditional"
+      ],
+      "referencedBy": [
+        "495fa7f6-6321-52d6-b28a-24a8920d90a8"
+      ]
+    },
+    {
+      "glyph": "阨",
+      "recordedRow": [
+        "阨",
+        "è",
+        "in distress; adverse; strategic; (Cant.) to swindle",
+        "6 strokes · 阜 radical",
+        "Common"
+      ],
+      "referencedBy": [
+        "af84602d-d2a8-562c-bca2-07b9c6b949b5"
+      ]
+    },
+    {
+      "glyph": "霵",
+      "recordedRow": [
+        "霵",
+        "jí",
+        "falling rain; the appearance of a downpour",
+        "20 strokes · 雨 radical"
+      ],
+      "referencedBy": [
+        "4747a043-23d5-5fa9-9daf-722c659c464d"
+      ]
+    },
+    {
+      "glyph": "霼",
+      "recordedRow": [
+        "霼",
+        "xì",
+        "cloudy or indistinct appearance (in 靉霼)",
+        "22 strokes · 雨 radical",
+        "Traditional"
+      ],
+      "referencedBy": [
+        "3c71c293-1613-5d65-bc96-df6d60599cd2"
+      ]
+    },
+    {
+      "glyph": "靅",
+      "recordedRow": [
+        "靅",
+        "fèi",
+        "dense clouds spreading across the sky (in 靉靅)",
+        "24 strokes · 雨 radical",
+        "Traditional"
+      ],
+      "referencedBy": [
+        "d6ad60aa-63df-5aa5-a777-614a7f8a5017"
+      ]
+    },
+    {
+      "glyph": "靆",
+      "recordedRow": [
+        "靆",
+        "dài",
+        "cloudy sky; not clear; dark",
+        "23 strokes · 雨 radical",
+        "Traditional"
+      ],
+      "referencedBy": [
+        "fa645dcb-8858-5071-bb31-3153c5f0af60"
+      ]
+    },
+    {
+      "glyph": "餷",
+      "recordedRow": [
+        "餷",
+        "chā",
+        "stir and cook",
+        "17 strokes · 食 radical",
+        "Traditional"
+      ],
+      "referencedBy": [
+        "18d055c2-cffd-53fb-a17b-77cbd2c97ec4"
+      ]
+    },
+    {
+      "glyph": "髞",
+      "recordedRow": [
+        "髞",
+        "sào",
+        "high, imposing, eminent",
+        "23 strokes · 高 radical"
+      ],
+      "referencedBy": [
+        "8ac4955f-86e4-5cce-8b37-72cec887d2ee"
+      ]
+    },
+    {
+      "glyph": "髳",
+      "recordedRow": [
+        "髳",
+        "máo",
+        "state",
+        "15 strokes · 髟 radical",
+        "Common"
+      ],
+      "referencedBy": [
+        "5c3f3638-3aec-5aa3-ac19-c1d6d337c23e",
+        "0b8616a5-bdc4-5963-888c-789d34f14aef"
+      ]
+    },
+    {
+      "glyph": "鬅",
+      "recordedRow": [
+        "鬅",
+        "péng",
+        "unkempt hair; loose; flowing hair; (Cant.) 鬅鬠, to be slovenly dressed",
+        "18 strokes · 髟 radical",
+        "Common"
+      ],
+      "referencedBy": [
+        "562ee665-ffa5-557d-a900-7df9946e227d"
+      ]
+    },
+    {
+      "glyph": "鮍",
+      "recordedRow": [
+        "鮍",
+        "pī / pí",
+        "Spanish mackerel",
+        "16 strokes · 魚 radical",
+        "Traditional"
+      ],
+      "referencedBy": [
+        "13465ff7-6d8a-5ea4-87f9-b5f921310524"
+      ]
+    },
+    {
+      "glyph": "鱇",
+      "recordedRow": [
+        "鱇",
+        "kāng",
+        "anglerfish",
+        "22 strokes · 魚 radical",
+        "Traditional"
+      ],
+      "referencedBy": [
+        "2d78aef6-c2c1-527a-90b4-5ac0987c8aff"
+      ]
+    },
+    {
+      "glyph": "鲏",
+      "recordedRow": [
+        "鲏",
+        "pí",
+        "Spanish mackerel",
+        "13 strokes · 魚 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "13465ff7-6d8a-5ea4-87f9-b5f921310524"
+      ]
+    },
+    {
+      "glyph": "鵃",
+      "recordedRow": [
+        "鵃",
+        "zhōu",
+        "ancient name for a bird with black featers and a short tail",
+        "17 strokes · 鳥 radical",
+        "Traditional"
+      ],
+      "referencedBy": [
+        "927e3c7e-e88a-579a-b4d3-f881a9e59a23"
+      ]
+    },
+    {
+      "glyph": "鷜",
+      "recordedRow": [
+        "鷜",
+        "lǘ",
+        "a wild goose (in 鵱鷜)",
+        "22 strokes · 鳥 radical",
+        "Traditional"
+      ],
+      "referencedBy": [
+        "9ce3510f-b424-5200-81d1-3b3e0e4c1a9d"
+      ]
+    },
+    {
+      "glyph": "鷵",
+      "recordedRow": [
+        "鷵",
+        "tú",
+        "a crow-like, greyish-white bird (in 鶶鷵)",
+        "22 strokes · 鳥 radical",
+        "Traditional"
+      ],
+      "referencedBy": [
+        "0c0cd6a0-cb33-5ae4-8912-913466925a85"
+      ]
+    },
+    {
+      "glyph": "鸼",
+      "recordedRow": [
+        "鸼",
+        "zhōu",
+        "ancient name for a bird with black featers and a short tail",
+        "11 strokes · 鳥 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "927e3c7e-e88a-579a-b4d3-f881a9e59a23"
+      ]
+    },
+    {
+      "glyph": "𠊲",
+      "recordedRow": [
+        "𠊲",
+        "tū",
+        "rude; insolent (in 傏𠊲)",
+        "11 strokes · 人 radical"
+      ],
+      "referencedBy": [
+        "85b39050-ece9-57da-96e3-adaddd0abed9"
+      ]
+    },
+    {
+      "glyph": "𢞡",
+      "recordedRow": [
+        "𢞡",
+        "xiǎng",
+        "stubborn; contrary (in a compound)",
+        "13 strokes · 心 radical"
+      ],
+      "referencedBy": [
+        "2027241a-9906-5003-b6d9-0821b0eeff57"
+      ]
+    },
+    {
+      "glyph": "𤞃",
+      "recordedRow": [
+        "𤞃",
+        "huì",
+        "analogically simplified form of 獩",
+        "9 strokes · 犬 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "c99d20c0-6007-52f3-8962-b7b304bf4c1d"
+      ]
+    },
+    {
+      "glyph": "𤸵",
+      "recordedRow": [
+        "𤸵",
+        "bù",
+        "a type of illness (in 𤸵𤻱)",
+        "15 strokes · 疒 radical"
+      ],
+      "referencedBy": [
+        "d430320c-6ba2-5b49-a2ad-3eb1719397c9"
+      ]
+    },
+    {
+      "glyph": "𥰠",
+      "recordedRow": [
+        "𥰠",
+        "lǘ",
+        "a vessel for cooked rice; variant of 筥",
+        "16 strokes · 竹 radical"
+      ],
+      "referencedBy": [
+        "d2bb1944-ac7e-5c05-b032-50195a1f7418"
+      ]
+    },
+    {
+      "glyph": "𧇠",
+      "recordedRow": [
+        "𧇠",
+        "yào",
+        "unsettled; uneasy (in a compound)",
+        "16 strokes · 虍 radical"
+      ],
+      "referencedBy": [
+        "a75b5aff-2e2e-5b3a-b855-f008479fed5d"
+      ]
+    },
+    {
+      "glyph": "𧍪",
+      "recordedRow": [
+        "𧍪",
+        "yú",
+        "an insect name (in 蟱𧍪)",
+        "15 strokes · 虫 radical"
+      ],
+      "referencedBy": [
+        "9cd822d4-92b0-5935-ab05-9fbf9fd8c351"
+      ]
+    },
+    {
+      "glyph": "𧽼",
+      "recordedRow": [
+        "𧽼",
+        "tán",
+        "to walk; to run",
+        "19 strokes · 走 radical"
+      ],
+      "referencedBy": [
+        "b49dcee0-8ed5-53f2-be42-4cc1026a340d",
+        "bd7a71b6-1021-5499-9af9-792f0f99373e"
+      ]
+    },
+    {
+      "glyph": "𨔣",
+      "recordedRow": [
+        "𨔣",
+        "jiā",
+        "to restrain or obstruct each other (in a compound); to extort money",
+        "12 strokes · 辵 radical"
+      ],
+      "referencedBy": [
+        "fa4431f4-8863-511c-ab48-36cb5133a422"
+      ]
+    },
+    {
+      "glyph": "𩽺",
+      "recordedRow": [
+        "𩽺",
+        "fū",
+        "analogically simplified form of 𩵩",
+        "12 strokes · 魚 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "22f15ffc-6678-53c0-ba81-3d50a13c49a9"
+      ]
+    },
+    {
+      "glyph": "𩽾",
+      "recordedRow": [
+        "𩽾",
+        "ān",
+        "anglerfish",
+        "14 strokes · 魚 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "2d78aef6-c2c1-527a-90b4-5ac0987c8aff"
+      ]
+    },
+    {
+      "glyph": "𩾌",
+      "recordedRow": [
+        "𩾌",
+        "kāng",
+        "anglerfish",
+        "19 strokes · 魚 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "2d78aef6-c2c1-527a-90b4-5ac0987c8aff"
+      ]
+    },
+    {
+      "glyph": "𪧘",
+      "recordedRow": [
+        "𪧘",
+        "jù",
+        "poor, impoverished",
+        "12 strokes · 宀 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "894f1b0c-c2e7-5b63-aff4-bc9cd76f6f9d"
+      ]
+    },
+    {
+      "glyph": "𪵣",
+      "recordedRow": [
+        "𪵣",
+        "xì",
+        "analogically simplified form of 霼",
+        "8 strokes · 气 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "43755c17-cdad-5742-988c-79309f6890e3"
+      ]
+    },
+    {
+      "glyph": "𪻐",
+      "recordedRow": [
+        "𪻐",
+        "cōng",
+        "tinkling of jade pendants",
+        "8 strokes · 玉 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "9f175541-28a8-5c9e-85e6-2957c4dd181e"
+      ]
+    },
+    {
+      "glyph": "𫎺",
+      "recordedRow": [
+        "𫎺",
+        "cān",
+        "to move or march swiftly; to walk quickly; to run, to go; to go to a meeting",
+        "15 strokes · 走 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "bd7a71b6-1021-5499-9af9-792f0f99373e"
+      ]
+    },
+    {
+      "glyph": "𫐘",
+      "recordedRow": [
+        "𫐘",
+        "kǎn",
+        "fail",
+        "17 strokes · 車 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "0c5e9fa6-65f8-583e-9cd1-7658345a64d7"
+      ]
+    },
+    {
+      "glyph": "𫗦",
+      "recordedRow": [
+        "𫗦",
+        "bù",
+        "eat; dinner time; sunset",
+        "10 strokes · 食 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "981e2c03-bdba-5bf9-bfa9-0a610eef733a"
+      ]
+    },
+    {
+      "glyph": "𫚒",
+      "recordedRow": [
+        "𫚒",
+        "fú",
+        "curtained carriage used by women",
+        "10 strokes · 魚 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "bc823746-0797-5d4a-a257-cc72e82bc36a"
+      ]
+    },
+    {
+      "glyph": "𫛰",
+      "recordedRow": [
+        "𫛰",
+        "qí",
+        "(same as 鶀) small wild goose",
+        "13 strokes · 鳥 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "8de3f2e3-19d9-585b-8c40-317fef544041"
+      ]
+    },
+    {
+      "glyph": "𫛶",
+      "recordedRow": [
+        "𫛶",
+        "chì",
+        "a duck-like bird",
+        "14 strokes · 鳥 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "00393d53-d8de-55dc-ad17-f314b11ea29e"
+      ]
+    },
+    {
+      "glyph": "𫟦",
+      "recordedRow": [
+        "𫟦",
+        "suì",
+        "decoration on carriage",
+        "17 strokes · 車 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "35e50d9f-2580-500c-89ec-d652dd20dade"
+      ]
+    },
+    {
+      "glyph": "𫶕",
+      "recordedRow": [
+        "𫶕",
+        "yíng",
+        "used in 岭巆 / 岭𫶕 (líng yíng)",
+        "14 strokes · 山 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "0c49a7ad-4fe0-5012-8d4d-a4b9cc27393d"
+      ]
+    },
+    {
+      "glyph": "𬌷",
+      "recordedRow": [
+        "𬌷",
+        "shān",
+        "dogs wormed through a narrow place, to oppress cruelly; to injure heartlessly, dogs biting, dog's hair, legendary monster (looks like a dwarf), bark",
+        "11 strokes · 犬 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "6be20e6a-6dff-524a-8b9b-416220c991c8",
+        "63d3160f-3218-53ae-9e01-d9945e802477"
+      ]
+    },
+    {
+      "glyph": "𬒈",
+      "recordedRow": [
+        "𬒈",
+        "què",
+        "(arch.) large stone; boulder; hard",
+        "10 strokes · 石 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "b0c9e2c8-9a30-50d6-a558-b39b3df4a7a0"
+      ]
+    },
+    {
+      "glyph": "𬘡",
+      "recordedRow": [
+        "𬘡",
+        "yīn",
+        "matting; coverlet; cloudy",
+        "9 strokes · 糸 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "1ca04ea7-ad69-500a-8c81-f740ef73471c"
+      ]
+    },
+    {
+      "glyph": "𬠅",
+      "recordedRow": [
+        "𬠅",
+        "dāng",
+        "mantis",
+        "12 strokes · 虫 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "7030f953-6c1c-5d81-aaba-cefcd06ec30b"
+      ]
+    },
+    {
+      "glyph": "𬢒",
+      "recordedRow": [
+        "𬢒",
+        "míng",
+        "analogically simplified form of 覭",
+        "14 strokes · 見 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "0b8616a5-bdc4-5963-888c-789d34f14aef"
+      ]
+    },
+    {
+      "glyph": "𬧀",
+      "recordedRow": [
+        "𬧀",
+        "qiāng / qiàng",
+        "to limp; walking; in motion",
+        "17 strokes · 足 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "c2eaf0a3-014f-5013-8c49-bb300dcec7fe"
+      ]
+    },
+    {
+      "glyph": "𬱼",
+      "recordedRow": [
+        "𬱼",
+        "kǎi",
+        "analogically simplified form of 颽",
+        "10 strokes · 風 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "7a000e98-cdaa-5ab7-8505-b02828d3a19a"
+      ]
+    },
+    {
+      "glyph": "𬸞",
+      "recordedRow": [
+        "𬸞",
+        "lǘ",
+        "analogically simplified form of 鷜; pigeon (Jin Chinese, in a repeated form)",
+        "14 strokes · 鳥 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "854ada60-a9cf-53ae-95c1-98cd880b6270"
+      ]
+    },
+    {
+      "glyph": "𬸩",
+      "recordedRow": [
+        "𬸩",
+        "ǎo",
+        "(non-classical form) a kind of water bird",
+        "17 strokes · 鳥 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "8dcac323-fa31-5727-97fe-8f2d8604ebbb"
+      ]
+    },
+    {
+      "glyph": "𭎂",
+      "recordedRow": [
+        "𭎂",
+        "zōng",
+        "a kind of edible mushroom",
+        "7 strokes · 土 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "0e352e9d-b255-589d-b676-f06813c3d35f"
+      ]
+    },
+    {
+      "glyph": "𮔅",
+      "recordedRow": [
+        "𮔅",
+        "fù",
+        "analogically simplified form of 蝜",
+        "12 strokes · 虫 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "3af887ef-27b8-5fe4-afa5-f202063e3414"
+      ]
+    },
+    {
+      "glyph": "𮔊",
+      "recordedRow": [
+        "𮔊",
+        "liǎng",
+        "analogically simplified form of 蜽",
+        "13 strokes · 虫 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "dfa83b0f-3e47-5016-8b5d-83a20a19c696"
+      ]
+    },
+    {
+      "glyph": "𮫂",
+      "recordedRow": [
+        "𮫂",
+        "níng",
+        "analogically simplified form of 鬡",
+        "15 strokes · 髟 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "7557905f-a032-53c0-a0d5-512c63b7abb6"
+      ]
+    },
+    {
+      "glyph": "𮭪",
+      "recordedRow": [
+        "𮭪",
+        "shuāng",
+        "turquoise kingfisher",
+        "16 strokes · 鳥 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "b5dd106f-1e36-50ad-bb2b-408b60fb75de"
+      ]
+    },
+    {
+      "glyph": "𰁧",
+      "recordedRow": [
+        "𰁧",
+        "sǒng",
+        "analogically simplified form of 傱",
+        "6 strokes · 人 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "8d30ce7c-dab8-5090-9911-dd24a040a03d"
+      ]
+    },
+    {
+      "glyph": "𰂜",
+      "recordedRow": [
+        "𰂜",
+        "tuǐ",
+        "analogically simplified form of 僓",
+        "11 strokes · 人 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "a13765a4-9e33-5486-a0eb-9f4833fae978"
+      ]
+    },
+    {
+      "glyph": "𰋽",
+      "recordedRow": [
+        "𰋽",
+        "yān",
+        "analogically simplified form of 嬮",
+        "9 strokes · 女 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "c0acce3c-0e03-5d91-bece-4990b45a5bdb"
+      ]
+    },
+    {
+      "glyph": "𰎌",
+      "recordedRow": [
+        "𰎌",
+        "sǒng",
+        "analogically simplified form of 嵷",
+        "7 strokes · 山 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "65d7a347-906a-5b8d-81dc-180f474bfecc",
+        "6d2146a4-76b1-57c7-852e-955666be44b8"
+      ]
+    },
+    {
+      "glyph": "𰎎",
+      "recordedRow": [
+        "𰎎",
+        "lóng",
+        "lofty",
+        "8 strokes · 山 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "65d7a347-906a-5b8d-81dc-180f474bfecc"
+      ]
+    },
+    {
+      "glyph": "𰱛",
+      "recordedRow": [
+        "𰱛",
+        "zhōng",
+        "analogically simplified form of 蔠",
+        "12 strokes · 艸 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "1d5da77c-540e-57fd-8477-3c97b4776ba4"
+      ]
+    },
+    {
+      "glyph": "𰲯",
+      "recordedRow": [
+        "𰲯",
+        "zōng",
+        "the solitary wasp, lice on cattle, a kind of gad-fly",
+        "10 strokes · 虫 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "ec02d451-c9b3-5baa-b9b6-38511c2d3bdb"
+      ]
+    },
+    {
+      "glyph": "𰷦",
+      "recordedRow": [
+        "𰷦",
+        "fèi",
+        "analogically simplified form of 靅",
+        "13 strokes · 貝 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "8a9f6217-7ddd-56ac-a5e9-3555c34ec180"
+      ]
+    },
+    {
+      "glyph": "𰾚",
+      "recordedRow": [
+        "𰾚",
+        "wěi",
+        "analogically simplified form of 鍡",
+        "14 strokes · 金 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "207803ab-f4db-5b0f-b8f6-4d5a4c20d5ed"
+      ]
+    },
+    {
+      "glyph": "𰿉",
+      "recordedRow": [
+        "𰿉",
+        "lěi",
+        "analogically simplified form of 鑸",
+        "23 strokes · 金 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "207803ab-f4db-5b0f-b8f6-4d5a4c20d5ed"
+      ]
+    },
+    {
+      "glyph": "𱁺",
+      "recordedRow": [
+        "𱁺",
+        "lóu",
+        "analogically simplified form of 鞻",
+        "18 strokes · 革 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "400a7427-b1d4-5d34-8ec8-e4cf41973dda"
+      ]
+    },
+    {
+      "glyph": "𱉵",
+      "recordedRow": [
+        "𱉵",
+        "lái",
+        "used in 鶆䴈 / 𱉵𬸩 (lái ǎo)",
+        "12 strokes · 鳥 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "8dcac323-fa31-5727-97fe-8f2d8604ebbb",
+        "1cf9bbd3-b8d8-524a-9693-64b30cd86aad"
+      ]
+    },
+    {
+      "glyph": "𱉽",
+      "recordedRow": [
+        "𱉽",
+        "jì",
+        "analogically simplified form of 鵋",
+        "12 strokes · 鳥 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "8de3f2e3-19d9-585b-8c40-317fef544041"
+      ]
+    },
+    {
+      "glyph": "𱊀",
+      "recordedRow": [
+        "𱊀",
+        "lù",
+        "analogically simplified form of 鵱",
+        "13 strokes · 鳥 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "854ada60-a9cf-53ae-95c1-98cd880b6270"
+      ]
+    },
+    {
+      "glyph": "𱊝",
+      "recordedRow": [
+        "𱊝",
+        "táng",
+        "analogically simplified form of 鶶",
+        "15 strokes · 鳥 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "3681a015-fd49-527a-9d57-62c91bc7c596"
+      ]
+    },
+    {
+      "glyph": "𱊩",
+      "recordedRow": [
+        "𱊩",
+        "tú",
+        "analogically simplified form of 鷵",
+        "17 strokes · 鳥 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "3681a015-fd49-527a-9d57-62c91bc7c596"
+      ]
+    },
+    {
+      "glyph": "𱌶",
+      "recordedRow": [
+        "𱌶",
+        "zōu",
+        "used in 齱齵 / 𱌶𱌹 (zōu yú)",
+        "16 strokes · 齒 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "eee04740-ef7f-5bd4-86d1-61316af05636"
+      ]
+    },
+    {
+      "glyph": "𱌹",
+      "recordedRow": [
+        "𱌹",
+        "óu / yú",
+        "uneven (teeth)",
+        "17 strokes · 齒 radical",
+        "Simplified"
+      ],
+      "referencedBy": [
+        "eee04740-ef7f-5bd4-86d1-61316af05636"
+      ]
+    },
+    {
+      "glyph": "蟝",
+      "recordedRow": [
+        "蟝",
+        "qú",
+        "(Cant.) 蠄蟝, a dragonfly",
+        "17 strokes · 虫 radical"
+      ],
+      "referencedBy": []
+    }
+  ]
+}

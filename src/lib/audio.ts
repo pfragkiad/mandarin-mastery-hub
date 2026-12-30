@@ -15,7 +15,7 @@ export type CharacterReadingAudio = AudioAttachment & { glyph: string; reading: 
 /** `alternativeAudio` holds recordings recorded for a different glyph that say this exact
  *  syllable and tone (a stroke's reading and its matching Kangxi radical). They are offered
  *  after the entry's own recordings and before the browser voice. */
-export type AudioRequest = { text: string; audio?: AudioAttachment | null; reading?: string | null; characterAudio?: CharacterReadingAudio[]; alternativeAudio?: CharacterReadingAudio[]; /** Glyph libraries use the latest Sound chart selection for each exact syllable + tone. */ useSyllableRecording?: boolean };
+export type AudioRequest = { text: string; /** Exact-reading, common-character speech surrogate for rare Hanzi; browser TTS only. */ browserText?: string; audio?: AudioAttachment | null; reading?: string | null; characterAudio?: CharacterReadingAudio[]; alternativeAudio?: CharacterReadingAudio[]; /** Glyph libraries use the latest Sound chart selection for each exact syllable + tone. */ useSyllableRecording?: boolean };
 export type AudioCandidate = { kind: 'recording'; tier: 'attached' | 'character-reading' | 'radical-reading'; attachment: AudioAttachment; label: string } | { kind: 'tts'; label: 'Browser TTS' | 'Fish Audio' };
 export type PlayResult = { ok: true; candidate: AudioCandidate; warning?: 'fish-failed' | 'fish-invalid-text' } | { ok: false; candidate: AudioCandidate | null; reason: 'recording-failed' | 'no-mandarin-voice' | 'unsupported' | 'fish-failed' | 'fish-invalid-text' | 'stopped'; canUseTts: boolean };
 
@@ -222,7 +222,7 @@ let speaking: SpeechSynthesisUtterance | null = null;
 // onEnd fires once when the utterance finishes, errors or is cancelled, so callers
 // (stroke Play) can wait for the spoken name. A timeout guards browsers whose
 // speech engine never reports the end; if speech can't start, onEnd is not called.
-export function speakTts(text: string, rate = NORMAL_RATE, onEnd?: () => void, reading?: string | null): PlayResult {
+export function speakTts(text: string, rate = NORMAL_RATE, onEnd?: () => void, reading?: string | null, identityText = text): PlayResult {
   const candidate: AudioCandidate = { kind: 'tts', label: 'Browser TTS' };
   if (typeof window === 'undefined' || !('speechSynthesis' in window)) return { ok: false, candidate, reason: 'unsupported', canUseTts: false };
   if (!voices.length) voices = window.speechSynthesis.getVoices();
@@ -240,7 +240,7 @@ export function speakTts(text: string, rate = NORMAL_RATE, onEnd?: () => void, r
   const u = new SpeechSynthesisUtterance(text);
   u.lang = voice.lang; u.voice = voice; u.rate = clampRate(rate);
   speaking = u;
-  const waiting = beginPreparation({ text, reading });
+  const waiting = beginPreparation({ text: identityText, reading });
   const clear = () => { finishPreparation(waiting); if (speaking === u) speaking = null; };
   // Also settle preparation when a device accepts speech but never reports start.
   const preparationGuard = window.setTimeout(() => finishPreparation(waiting), 4000 + text.length * 600);
@@ -413,14 +413,14 @@ async function preparePronunciation(req: AudioRequest, slow: PronunciationSpeed,
   if (!preferTts && ttsEngine === 'fish' && fishConfigured && fishEligible(req.text)) {
     const fish = await playFish(req.text, rate, req.reading);
     if (fish.ok || fish.reason === 'stopped') return fish;
-    const browser = speakTts(req.text, rate, undefined, req.reading);
+    const browser = speakTts(req.browserText ?? req.text, rate, undefined, req.reading, req.text);
     if (browser.ok && (fish.reason === 'fish-failed' || fish.reason === 'fish-invalid-text')) {
       console.warn('Fish Audio was unavailable; using the browser Mandarin voice.');
       return { ...browser, warning: fish.reason };
     }
     return fish;
   }
-  return speakTts(req.text, rate, undefined, req.reading);
+  return speakTts(req.browserText ?? req.text, rate, undefined, req.reading, req.text);
 }
 
 export function audioMessage(r: PlayResult) {

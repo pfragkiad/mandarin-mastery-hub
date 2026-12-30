@@ -1,4 +1,5 @@
-import { characterAudioRequest } from '@/lib/catalog-store';
+import { catalog, characterAudioRequest } from '@/lib/catalog-store';
+import { sourceContextWord, impliedReadingNote } from '@/lib/source-context-word';
 import { HintPill } from './click-hint';
 import { useEffect, type ReactNode } from 'react';
 import { wordLead } from '@/lib/vocabulary-meaning';
@@ -28,7 +29,7 @@ import { RailBookmark, CardDetailsAction } from './record-card-footer';
  * navigation, HSK, frequency and matching-reading audio. Missing matches stay unlinked.
  * Lesson-only marker classes preserve the existing reveal controls, not styling.
  */
-export function WordSmallCard({ word, lessonText, sameLabel, footer, rankSource, tab = 'word' }: {
+export function WordSmallCard({ word: recordedWord, lessonText, sameLabel, footer, rankSource, tab = 'word' }: {
   word: Word | null;
   rankSource?: WordRankSource | undefined;
   /** Vocabulary tab the record lives in; Collections passes 'phrase' / 'idiom' so the link opens the right card. */
@@ -38,6 +39,7 @@ export function WordSmallCard({ word, lessonText, sameLabel, footer, rankSource,
   footer?: ReactNode;
 }) {
   const { preferences, ensureWordFrequency, wordFrequencyVersion = 0, saved, toggleSaved } = useWorkspace();
+  const word = recordedWord ? sourceContextWord(recordedWord, catalog.characters) : null;
   useEffect(() => { ensureWordFrequency?.(); }, [ensureWordFrequency]);
   const hanzi = lessonText?.hanzi ?? word?.hanzi ?? '';
   const pinyin = lessonText?.pinyin ?? word?.pinyin ?? '';
@@ -69,7 +71,7 @@ export function WordSmallCard({ word, lessonText, sameLabel, footer, rankSource,
         <CopyHanzi text={hanzi}/>
       </span>
       <span className="glyph-usage-facts">
-        {preferences.pinyin && pinyin && <span className="glyph-usage-facts-row"><span className="example-pinyin-row"><span className="pinyin">{pinyin}</span><ExamplePronunciation request={{ ...characterAudioRequest(hanzi, pinyin), audio: word && sameReading(word.pinyin, pinyin) ? word.audio ?? null : null }} label={hanzi}/></span></span>}
+        {preferences.pinyin && <span className="glyph-usage-facts-row"><span className="example-pinyin-row">{pinyin && <span className="pinyin" title={word ? impliedReadingNote(word) : undefined}>{pinyin}</span>}<ExamplePronunciation request={{ ...characterAudioRequest(hanzi, pinyin), audio: word && sameReading(word.pinyin, pinyin) ? word.audio ?? null : null }} label={hanzi}/></span></span>}
         <span className={lessonText ? 'lesson-translation' : undefined}><SmallGridMeaning text={meaning} after={word && lead && lead.more > 0 ? <WordMeaningsBadge hanzi={word.hanzi} pinyin={word.pinyin} meaning={word.meaning} more={lead.more} speaker={<ExamplePronunciation request={{ ...characterAudioRequest(word.hanzi, word.pinyin), audio: word.audio ?? null }} label={word.hanzi}/>}/> : undefined}/></span>
       </span>
     </DetailExampleReference>

@@ -2,6 +2,12 @@
 
 Files here are served directly below `/data/`. They are publicly downloadable from the deployed app. JSON is fetched at runtime rather than imported into page JavaScript bundles.
 
+The [meaning-reference word character batch](../../importer/data/vocabulary-references/characters/README.md)
+adds 147 exact Characters cards, including 㺝, with preserved original tuples and
+word records. The catalogue now has 12,647 raw rows / 12,608 selectable Characters.
+Fifty-four definitions use attributed, unreviewed AI translations of exact Chinese
+dictionary entries. Script evidence, dictionary radicals and geometry stay independent.
+
 The [practical English review](../../importer/data/character-meanings/practical-glosses/README.md)
 prepends 638 source-bound English translations on 564 Characters while retaining
 the exact original usage notes and other readings. It uses the existing lazy

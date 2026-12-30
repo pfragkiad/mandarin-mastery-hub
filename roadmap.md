@@ -1,3 +1,38 @@
+## Handwritten font source preference
+- [x] Merge Character style and Handwritten font into one preference with 4 live sentence preview choices (Device Kai, App web Kai, Clean sans, Print) showing 学无止境，一步一步。 by default and overriding all 4 previews when custom hanzi is typed or pasted.
+- [x] Label the three Character style choices and use 我 instead of 永; verified the shared control at 1280/390px, with seven focused tests and build OK.
+- [x] Combine the Handwritten font choice with a larger 64px 我 preview in one block; the source choice stays visible and disables under other styles, verified at 1280/390px.
+- [x] Add a Handwritten-only Device Kai (default) / App web choice, applied before first paint and preserved on reload.
+- [x] Enlarge the three 永 Preferences style-picker glyphs to 28px with the existing shared control; verified wide/narrow against Theme, with 27 focused tests passing and build OK.
+- [x] Move the 学无止境，一步一步。 preview below the Handwritten font choice so it sits under the last font selection; shared .settings-row + .font-preview spacing retained, verified wide/narrow in the browser, 27 focused tests pass, build OK.
+- [x] Keep the Handwritten font row visible under Clean sans and Print with its options disabled (shared Button disabled look) instead of hiding it; verified wide/narrow in the browser, 27 focused tests pass, build OK.
+
+## Device-independent self-hosted fonts
+- [x] Put every app-hosted handwritten face before KaiTi/STKaiti and centralize the three style stacks so Preferences buttons and all Hanzi surfaces share the same complete fallbacks.
+- [x] Mirror 426 exact Google WOFF2 sources (18,872,352 bytes) onto the Lovable CDN with five retained OFL notices; remove the root Google stylesheet/preconnects and all runtime Google font URLs.
+- [x] Rebuild/check the complete installed CSS block and all 426 CDN response hashes; 17 focused font/license tests plus both updated stack assertions pass. Browser verified 𥐞碭 at 1280/390px and all three Preferences style buttons, with no Google requests and Tutor Kai Coverage + LXGW WenKai TC selected. Build OK. Self-hosting removes the third-party dependency but does not provide offline support by itself.
+
+## Sans and print font coverage
+- [x] Generate disjoint matching Extras subsets from full Noto Sans + Plangothic and BabelStone + Jigmo; preserve handwritten forms and existing coverage. 73 sans + 74 print slices total 3,864,692 bytes, loaded only for displayed ranges; every catalogue character has matching style coverage.
+- [x] Independent rebuild verifies exact source/license/subset hashes and installed ranges; all 11 focused font/handoff tests pass. Browser verified actual custom fonts and hints for 𥐞碭, 㺑㺝 and 蠄蟝 in both styles at 1280/390/restored-1280px; all 147 font response hashes match. Compared before/after tile appearance; shared borders, colour, spacing and alignment retained. Build OK; existing nested-button warnings unchanged. Not every catalogue glyph was visually inspected.
+
+## Rare-character font coverage
+- [x] Compare the full LXGW WenKai fonts against the same gaps. Full LXGW WenKai TC v1.330 (the design the app already serves) fixes 48 of 156 handwritten gaps and 35 of 53 every-style gaps, and does not contain 𥐞 or 蟝. Full LXGW WenKai v1.530 fixes 155 of 156 handwritten gaps (only 𠩺 left), 52 of 53 every-style gaps, covers 𥐞 and 蟝, and would move 2,869 characters off the geometric Tutor Rare Han fallback. PlanKai P1 fixes 17 of 156.
+- [x] Check the two LXGW variants visually side by side: the v1.530 default variant draws the same handwritten design as the TC variant the app uses, so its subsets can sit behind the existing Kai faces without a style change.
+- [x] Owner selected full original LXGW WenKai v1.530, not PlanKai.
+- [x] Generate and store disjoint demand-loaded subsets through the shared Kai Extras family, retaining existing exact-form overrides and fallback.
+- [x] Verify deterministic source/subset hashes, all 43 stored-font response hashes and exact runtime coverage; 13 focused tests pass. Browser verified matching handwritten 𥐞碭, 㺑㺝, 𬌷㺝 and 蠄蟝 plus exact character hints at 1280/390/1280px. Build OK. Existing nested-button warnings remain unchanged; 𠩺 still has no original-WenKai glyph.
+
+## Unicode character hints
+- [x] Fix the shared Han-character check so 𥐞 opens its exact hint in Vocabulary grid and details.
+- [x] Check every included Characters Han form plus examples across supplementary blocks; 123 focused tests pass. Browser verified 𥐞 grid/detail hints at 1280/390px and later-block 𱉵. Shared sentence/writing hints inherit the fix; lessons already use Unicode-aware checks. Correct source-note boxes and print-sheet selection too, without changing recorded data or deliberate common-character browser speech substitutions.
+
+## Source-context word cards
+- [x] Verify full-word browser TTS for 䗚蟭 and 𥐞碭 in grid/detail speakers; 47 focused tests pass. Browser requests checked with a simulated Mandarin voice; actual device speech remains unverified. Original records and exact syllable/tone scope preserved.
+- [x] Verify 媞媞 uses its context-specific secondary tí reading, not primary shì.
+- [x] Remove repeated own-word scope, offer source-qualified implied pinyin and retain left-aligned unavailable audio.
+- [x] Verify contextual grid/detail cards and narrow/wide Grid/List alignment; test unchanged source records and missing/ambiguous handling. Browser speech requests verified with a simulated Mandarin voice; audible pronunciation was not checked.
+
 # Current request
 ## Tone changes recording handover
 - [x] Validate the uploaded package and attach only the two source-matched recordings (之一, 忍不住); keep 周一, 第一 and both 十一 entries held for listening review.

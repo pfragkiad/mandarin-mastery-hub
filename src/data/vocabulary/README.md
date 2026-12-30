@@ -1,5 +1,12 @@
 # Vocabulary data
 
+The [character-card follow-up](../../../importer/data/vocabulary-references/characters/README.md)
+also appends two qualified Cantonese references introduced by the new character
+definitions, 怐豆 and 蠄蟝. Their Mandarin pinyin, tokens and audio stay empty;
+the conflicting source descriptions of 蠄蟝 remain separately qualified. Reapply
+with `python scripts/import-word-reference-characters.py --write` before summary,
+public-mirror and frequency regeneration. The initial 1,235-record plan stays frozen.
+
 The split files contain the browser-consumed Mandarin Tutor vocabulary. `index.json`
 holds shared categories, other top-level metadata, and the ordered part filenames.
 `level-1.json` through `level-5.json` and the two `level-6-part-*.json` files hold the corresponding HSK entries;

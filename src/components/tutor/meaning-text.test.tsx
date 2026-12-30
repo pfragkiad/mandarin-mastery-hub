@@ -38,6 +38,12 @@ describe('hint translation duplicate pronunciation', () => {
 });
 
 describe("shared meaning renderer", () => {
+  it('routes a numbered reading within a meaning note through the shared inline pronunciation', () => {
+    const html = renderToStaticMarkup(<MeaningText text="Chongqing municipality (short name 渝[Yu2])"/>);
+    expect(html).toContain('aria-label="Listen to 渝 yú"');
+    expect(html).not.toContain('[Yu2]');
+    expect(html).toContain('short name 渝');
+  });
   it('uses shared pills for explicit idiom literal and figurative prefixes, including sentence cards', () => {
     const text = "lit. to have a target in mind when shooting one's arrows; fig. to have a clear objective";
     for (const sentence of [false, true]) {

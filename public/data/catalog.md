@@ -30,7 +30,7 @@ Deploy the shared file and all section files together with the updated loader. C
 
 | File | Top-level content | Purpose |
 | --- | --- | --- |
-| `public/data/characters.json` | `{ "characters": [...] }` | 12,477 raw rows: original 9,575 plus the frozen 571 app/corpus, 20 Pinyin and 2,311 Wiktionary-related additions. Presentation excludes the same 39 pure components, leaving 12,438 Characters entries. |
+| `public/data/characters.json` | `{ "characters": [...] }` | 12,647 raw rows: original 9,575 plus 571 app/corpus, 20 Pinyin, 2,311 Wiktionary-related, 23 regional and 147 [meaning-reference word character additions](../../importer/data/vocabulary-references/characters/README.md). Presentation excludes the same 39 pure components, leaving 12,608 Characters entries. |
 | `public/data/components.json` | `{ "components": [...] }` | 1,843 raw component rows at migration time. |
 | `public/data/radicals.json` | `{ "radicals": [...] }` | Exactly 214 Kangxi heading rows; variants remain in their family sidecars. |
 | `public/data/strokes.json` | `{ "strokes": [...] }` | 38 stroke-type rows, including recorded symbols, readings, descriptions, and source notes. These are not handwriting paths. |

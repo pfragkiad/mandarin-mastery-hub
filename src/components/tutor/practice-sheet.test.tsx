@@ -8,6 +8,14 @@ vi.mock('./practice-sheet-pdf', () => ({
 }));
 
 describe('optional cumulative practice-sheet strokes', () => {
+  it('keeps supplementary word glyphs and their exact syllable positions on paper', async () => {
+    render(<PracticeSheet text="𥐞碭" kind="word" pinyin="máng dàng" onClose={() => {}} outlines={{ '𥐞': { strokes: ['M0 0 L1 1'] }, 碭: { strokes: ['M0 0 L1 1'] } }}/>);
+    const preview = screen.getByLabelText('Practice sheet preview');
+    await waitFor(() => expect(preview).toHaveAttribute('aria-busy', 'false'));
+    expect(screen.getByRole('img', { name: '𥐞: 1 of 1 strokes' })).toBeInTheDocument();
+    expect(screen.getByRole('img', { name: '碭: 1 of 1 strokes' })).toBeInTheDocument();
+    expect([...preview.querySelectorAll('.practice-row-label .pinyin')].map(node => node.textContent)).toEqual(['máng', 'dàng']);
+  });
   it('prints only the primary reading and its primary meaning for 鱻', async () => {
     render(<PracticeSheet text="鱻" pinyin="xiān / xiǎn" meaning="fish; old variant of 鮮 / 鲜 (xiān)" onClose={() => {}} outlines={{ 鱻: { strokes: ['M0 0 L1 1'] } }}/>);
     const preview = screen.getByLabelText('Practice sheet preview');
@@ -19,7 +27,7 @@ describe('optional cumulative practice-sheet strokes', () => {
     render(<PracticeSheet text="丷" kind="Components" pinyin="bā" meaning="variant of 八 (bā)" onClose={() => {}} outlines={{ 丷: { strokes: ['M0 0 L1 1'] } }}/>);
     const preview = screen.getByLabelText('Practice sheet preview');
     await waitFor(() => expect(preview).toHaveAttribute('aria-busy', 'false'));
-    expect(preview.querySelector('.practice-translation')).toHaveTextContent('variant of 八 (bā)');
+    expect(preview.querySelector('.practice-translation')).toHaveTextContent('“ears-out” component used in some Chinese characters');
     expect(preview.querySelectorAll('button')).toHaveLength(0);
   });
   it('keeps a one-character word bound to its own reading and first meaning', async () => {

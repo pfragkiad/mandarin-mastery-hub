@@ -298,13 +298,15 @@ export function CardSideRail({ hanzi, bookmarked, onBookmark, indicators, record
  * (齉), so it promises only the record's detail card. Section shortcuts (In a word…) stay
  * in the side rail. Callers retain exact destinations/return trails via a link renderer or
  * callback; the icon, circle and accessible name are never recreated by individual pages. */
-export function CardDetailsAction({ hanzi, onDetails, renderLink, className = '' }: {
+export function CardDetailsAction({ hanzi, onDetails, renderLink, className = '', label = 'Open' }: {
   hanzi: string;
   className?: string;
+  /** Flashcards' answer side uses an explicit Details label without a navigation arrow. */
+  label?: 'Open' | 'Details';
 } & ({ onDetails: () => void; renderLink?: never } | { renderLink: (content: ReactNode) => ReactElement; onDetails?: never })) {
-  // Main grid footers expose the label; other shared placements keep their icon control.
-  const content = <><span className="card-open-label">Open</span><ChevronRight aria-hidden="true"/></>;
-  return <Button asChild={Boolean(renderLink)} variant="outline" size="icon" className={`card-details-action card-open-action ${className}`} title={`Open details for ${hanzi}`} aria-label={`Open details for ${hanzi}`} onClick={onDetails}>{renderLink ? renderLink(content) : content}</Button>;
+  // Main grid footers and the flashcard answer expose a label; other shared placements keep their icon control.
+  const content = <><span className="card-open-label">{label}</span>{label === 'Open' && <ChevronRight aria-hidden="true"/>}</>;
+  return <Button asChild={Boolean(renderLink)} variant="outline" size="icon" className={`card-details-action card-open-action${label === 'Details' ? ' card-open-labelled' : ''} ${className}`} title={`Open details for ${hanzi}`} aria-label={`Open details for ${hanzi}`} onClick={onDetails}>{renderLink ? renderLink(content) : content}</Button>;
 }
 
 /** One writing action for every card and detail panel. Callers keep exact glyph,

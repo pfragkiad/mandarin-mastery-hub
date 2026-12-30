@@ -1,0 +1,62 @@
+[
+  {
+    "file": "NotoSansSC.ttf",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssc/NotoSansSC%5Bwght%5D.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "style": "sans",
+    "license": "noto-sans-OFL.txt",
+    "licenseSha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+  },
+  {
+    "file": "PlangothicP1-Regular.ttf",
+    "url": "https://github.com/Losketch/Plangothic-Project/releases/download/V2.9.5795/PlangothicP1-Regular.ttf",
+    "sha256": "322a96735fd2ee13bb58337e338d891eda3c3a8231f866222e684c9a4b1b5833",
+    "style": "sans",
+    "license": "plangothic-license.txt",
+    "licenseSha256": "e564f06d018e7b95bc3594c96a17f1d41865af4038c375e7aa974dd69df38602"
+  },
+  {
+    "file": "PlangothicP2-Regular.ttf",
+    "url": "https://github.com/Losketch/Plangothic-Project/releases/download/V2.9.5795/PlangothicP2-Regular.ttf",
+    "sha256": "33d6a17c587fcce54bab5d0aeeeacd0c632e0d2fd4754c89af401d859207d44c",
+    "style": "sans",
+    "license": "plangothic-license.txt",
+    "licenseSha256": "e564f06d018e7b95bc3594c96a17f1d41865af4038c375e7aa974dd69df38602"
+  },
+  {
+    "file": "BabelStoneHan-16.0.3.zip",
+    "url": "https://www.babelstone.co.uk/Fonts/Download/BabelStoneHan-16.0.3.zip",
+    "sha256": "6a928e436ee52d1857c32b5e4d5e71f4f0a9d13ccf660fc4f1ff08df930e12dc",
+    "style": "serif",
+    "license": "arphic-license.txt",
+    "member": "BabelStoneHan.ttf",
+    "licenseSha256": "ba74a961aaa5fa7e73dc67276df2781ba405da2cb30c52c9d9eee9c200d4d11e"
+  },
+  {
+    "file": "Jigmo-20250912.zip",
+    "member": "Jigmo.ttf",
+    "url": "https://kamichikoichi.github.io/jigmo/Jigmo-20250912.zip",
+    "sha256": "5744c7386d129475d87607ca66d043c8793c65448adeaedc921b6931890e5d0b",
+    "style": "serif",
+    "license": "jigmo-LICENSE.txt",
+    "licenseSha256": "437ca31a127c9f1b191ff9a42bb563e5f7e414ae819006dca4635d9fb34aeb94"
+  },
+  {
+    "file": "Jigmo-20250912.zip",
+    "member": "Jigmo2.ttf",
+    "url": "https://kamichikoichi.github.io/jigmo/Jigmo-20250912.zip",
+    "sha256": "5744c7386d129475d87607ca66d043c8793c65448adeaedc921b6931890e5d0b",
+    "style": "serif",
+    "license": "jigmo-LICENSE.txt",
+    "licenseSha256": "437ca31a127c9f1b191ff9a42bb563e5f7e414ae819006dca4635d9fb34aeb94"
+  },
+  {
+    "file": "Jigmo-20250912.zip",
+    "member": "Jigmo3.ttf",
+    "url": "https://kamichikoichi.github.io/jigmo/Jigmo-20250912.zip",
+    "sha256": "5744c7386d129475d87607ca66d043c8793c65448adeaedc921b6931890e5d0b",
+    "style": "serif",
+    "license": "jigmo-LICENSE.txt",
+    "licenseSha256": "437ca31a127c9f1b191ff9a42bb563e5f7e414ae819006dca4635d9fb34aeb94"
+  }
+]

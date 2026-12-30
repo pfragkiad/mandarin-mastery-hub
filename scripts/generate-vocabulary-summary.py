@@ -81,8 +81,77 @@ def entry_type_label(e: dict) -> str:
     return pos or 'Unspecified'
 
 
+CITED_PLACEHOLDER = 'Cited expression; the supplied evidence does not record an independent English definition.'
+ALT_FORM_NOTE = re.compile(
+    r'(?:used in|in)\s+([\u3400-\u9fff\U00020000-\U0003ffff/／|]+)\s*[,:]\s*(?:an?\s+)?alternative form of\s+'
+    r'([\u3400-\u9fff\U00020000-\U0003ffff]+(?:\s*[/／|]\s*[\u3400-\u9fff\U00020000-\U0003ffff]+)*)'
+    r'(?:\s*\(([^)]+)\))?([^;]*)',
+    re.IGNORECASE,
+)
+
+
+def is_placeholder_meaning(text: str) -> bool:
+    t = (text or '').strip()
+    return not t or bool(re.match(r'^Cited (?:expression|dictionary form);', t, re.IGNORECASE))
+
+
+def resolve_alternative_form_meanings(entries: list[dict], base_meanings: dict[str, str]) -> dict[str, str]:
+    """Mirror src/lib/source-context-word.ts resolveSourceContextWords for compact search rows."""
+    by_form: dict[str, list[dict]] = {}
+    for e in entries:
+        if e.get('entryKind') != 'word':
+            continue
+        meaning = base_meanings.get(e['id'], '')
+        if is_placeholder_meaning(meaning):
+            continue
+        for key in ('simplified', 'traditional'):
+            form = e.get(key)
+            if form:
+                by_form.setdefault(form, []).append(e)
+    resolved: dict[str, str] = {}
+    for e in entries:
+        if e.get('sourceName') != 'Meaning reference context':
+            continue
+        if base_meanings.get(e['id']) != CITED_PLACEHOLDER:
+            continue
+        occs = ((e.get('studyMetadata') or {}).get('meaningSource') or {}).get('reference_occurrences') or []
+        for row in occs:
+            forms = row.get('forms') or []
+            st = row.get('sourceText')
+            if e['simplified'] not in forms or not isinstance(st, str):
+                continue
+            m = ALT_FORM_NOTE.search(st)
+            if not m:
+                continue
+            src_forms = [p.strip() for p in re.split(r'[/／|]', m.group(1)) if p.strip()]
+            dst_forms = [p.strip() for p in re.split(r'[/／|]', m.group(2)) if p.strip()]
+            if not dst_forms or any(len(f) < 2 for f in dst_forms):
+                continue
+            in_src = e['simplified'] in src_forms
+            in_dst = e['simplified'] in dst_forms
+            if not in_src and not in_dst:
+                continue
+            if in_src:
+                targets = [t for df in dst_forms for t in by_form.get(df, []) if t['id'] != e['id']]
+                unique = list(dict.fromkeys(base_meanings[t['id']] for t in targets))
+                if len(unique) == 1:
+                    resolved[e['id']] = unique[0]
+                    break
+            desc = re.sub(r'^\s*,\s*', '', m.group(4) or '').strip()
+            if desc and re.search(r'[A-Za-z]', desc):
+                resolved[e['id']] = f'(source context) {desc}'
+                break
+    return resolved
+
+
 def build_search_rows(entries: list[dict], variant_glosses: dict[str, dict]) -> list[list]:
     rows: list[list] = []
+    base_meanings: dict[str, str] = {}
+    for e in entries:
+        variant = variant_glosses.get(e['id'])
+        base_meanings[e['id']] = (variant['gloss'] if variant and e.get('meanings') == variant['meanings'] else None) \
+            or '; '.join(e.get('meanings') or [])
+    alt_meanings = resolve_alternative_form_meanings(entries, base_meanings)
     # 1. All recorded entries (words + standalone phrases)
     for e in entries:
         ordered_ex = order_examples(e.get('examples') or [])
@@ -91,9 +160,7 @@ def build_search_rows(entries: list[dict], variant_glosses: dict[str, dict]) -> 
         # A record whose only recorded meaning is a "variant of …" note searches by the gloss
         # recorded for the referenced form (the same substitution the browser adapter applies);
         # the raw note stays in the vocabulary record and is shown as source detail.
-        variant = variant_glosses.get(e['id'])
-        meaning = (variant['gloss'] if variant and e.get('meanings') == variant['meanings'] else None) \
-            or '; '.join(e.get('meanings') or [])
+        meaning = alt_meanings.get(e['id']) or base_meanings[e['id']]
         row = [
             e['id'],
             e['simplified'],

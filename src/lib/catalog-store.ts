@@ -1,4 +1,5 @@
 import { readingKey } from './reading-groups';
+import { fishPinyinSyllables } from './fish-pronunciation';
 // Unified reference catalogue, assembled lazily from the shared catalog.json and
 // separate glyph row files (see public/data/catalog.md). Reference data stays out of page bundles.
 // Rows are mutated in place so synchronous readers retain their array references.
@@ -9,7 +10,7 @@ import neutralAudio from '@/data/pinyin/neutral-audio.json';
 import type { DecompositionNode } from './character-library';
 import type { RadicalIdentityFile } from './radical-identities';
 import type { RadicalStrokeFile } from './radical-strokes';
-import { hydrateUsageOrder, type UsageOrderFile } from './usage-frequency';
+import { hydrateUsageOrder, usageOrder, type UsageOrderFile } from './usage-frequency';
 import { hydrateCharacterVariants, type CharacterVariantFile } from './character-variants';
 import { supplementaryReadingUsage } from './translation-senses';
 import type { ReviewedTranslationSenseLeadFile } from './reviewed-translation-senses';
@@ -531,7 +532,29 @@ export function characterAudioRequest(glyph: string, reading?: string | null): A
   // for (the card's own speaker for "de"), plus any toneless reading the glyph records.
   const neutralReadings = new Set([chosen, ...Object.keys(readings)].filter((r): r is string => Boolean(r) && isNeutralReading(r!)).map(r => r.normalize('NFC')));
   for (const r of neutralReadings) { const a = neutralSyllableAudio.get(r.toLowerCase()); if (a) characterAudio.push({ ...a, glyph, reading: r }); }
-  return { text: glyph, reading: chosen, characterAudio, alternativeAudio: strokeReadingAudio(glyph, chosen), useSyllableRecording: true };
+  const browserText = browserReadingText(glyph, chosen);
+  return { text: glyph, reading: chosen, characterAudio, alternativeAudio: strokeReadingAudio(glyph, chosen), useSyllableRecording: true, ...(browserText ? { browserText } : {}) };
+}
+
+/** Device voices can omit extension Hanzi entirely. For a fully aligned reading,
+ * express every syllable using common, single-reading catalogue
+ * characters of the exact same syllable AND tone. Display, recordings, Fish text,
+ * and record identities remain original; unresolved alignments stay untouched. */
+function browserReadingText(text: string, reading: string | null): string | undefined {
+  const glyphs = Array.from(text);
+  if (!reading || !glyphs.some(glyph => /^\p{Script=Han}$/u.test(glyph) && !/^[\u4e00-\u9fff]$/.test(glyph))) return undefined;
+  const syllables = fishPinyinSyllables(reading);
+  if (!syllables || syllables.length !== glyphs.length || !glyphs.every(glyph => /^\p{Script=Han}$/u.test(glyph))) return undefined;
+  const ranks = usageOrder.data?.scopes.all.characters;
+  const spoken = glyphs.map((_, index) => {
+    const candidates = catalog.characters.filter(row => /^[\u4e00-\u9fff]$/.test(row[0]) &&
+      !row[1].includes('/') && fishPinyinSyllables(row[1])?.join(' ') === syllables[index]);
+    // Prefer the familiar exact-reading character, never the first rare row in
+    // Unicode order. The corpus only chooses speech text; no ranks are changed.
+    candidates.sort((a, b) => (ranks?.[a[0]] ?? Infinity) - (ranks?.[b[0]] ?? Infinity));
+    return candidates[0]?.[0];
+  });
+  return spoken.every(Boolean) ? spoken.join('') : undefined;
 }
 
 /** Exact-reading recording for a glyph, or null when only browser TTS could speak it. */

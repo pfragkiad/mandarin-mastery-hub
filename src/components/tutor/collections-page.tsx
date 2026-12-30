@@ -421,7 +421,7 @@ export function CollectionsPage({ selected, tab = 'cards', query = '', onQuery, 
             Collection groups change only the heading, never the cards' presentation. */}
         <SentenceHints backLabel="Collections"><div className="pinyin-characters detail-examples collections-cards">
           {groups.map(({ group, records: allRecords }) => { const records = allRecords.filter(record => exampleSearchMatches([record.hanzi, record.word?.pinyin ?? record.entry?.pinyin, record.word?.meaning ?? record.entry?.meaning].join(' '), query)); if (!records.length) return null; const Icon = sectionIcons[group]; return section(group, records.length, <Icon size={13} aria-hidden="true"/>,
-            <ExpandableCharacterGrid key={`${current.id}:${group}`} initialCount={12} controlledList={listView} label={`All ${group.toLowerCase()} in ${current.name}`} cards={records.map(record => record.word
+            <ExpandableCharacterGrid key={`${current.id}:${group}`} initialCount={12} controlledList={listView} bookmarkRange={false} label={`All ${group.toLowerCase()} in ${current.name}`} cards={records.map(record => record.word
               ? <WordSmallCard key={record.id} word={record.word} tab={VOCABULARY_TAB[group as keyof typeof VOCABULARY_TAB]}/>
               : <CharacterSmallCard key={record.id} entry={record.entry!} kind={group as LibraryKind}/>)}/>); })}
           {query && !groups.some(({ records }) => records.some(record => exampleSearchMatches([record.hanzi, record.word?.pinyin ?? record.entry?.pinyin, record.word?.meaning ?? record.entry?.meaning].join(' '), query))) && <p className="library-note">No matching items in this collection.</p>}

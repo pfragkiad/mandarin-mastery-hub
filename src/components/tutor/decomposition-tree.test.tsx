@@ -19,6 +19,7 @@ vi.mock('@tanstack/react-router', () => ({
   Link: ({ children, className, search }: { children?: ReactNode; className?: string; search?: { id?: string } }) => <a className={className} href={search?.id}>{children}</a>,
 }));
 vi.mock('./workspace', () => ({
+  useOptionalWorkspace: () => null,
   useWorkspace: () => ({
     items: [], saved: [], toggleSaved: () => {},
     preferences: { includeTraditional: false, pinyin: true, slow: false },
@@ -284,6 +285,11 @@ describe('breakdown character boxes', () => {
 });
 
 describe('hanzi quoted inside a source note', () => {
+  it('boxes recorded supplementary forms beyond the old Unicode cutoff', () => {
+    const { container } = render(<SourceGlyphs text="⿰𥐞𰀡𱒌"/>);
+    expect([...container.querySelectorAll('.source-glyph-box')].map(node => node.textContent)).toEqual(['𥐞', '𰀡', '𱒌']);
+    expect(container.textContent).toBe('⿰𥐞𰀡𱒌');
+  });
   it('boxes every character in a raw expression and leaves the notation plain', () => {
     const { container } = render(<SourceGlyphs text="⿵冂⿱一丨"/>);
     expect([...container.querySelectorAll('.source-glyph-box')].map(node => node.textContent)).toEqual(['冂', '一', '丨']);

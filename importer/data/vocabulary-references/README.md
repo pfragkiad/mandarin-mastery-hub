@@ -1,5 +1,10 @@
 # Words referenced by meanings
 
+The follow-up [character-card batch](characters/README.md) fills 146 missing glyph
+cards in these entries plus one recursively referenced character. It retains the
+original word plan unchanged and separately binds two Cantonese source-context
+word references introduced by the new character definitions.
+
 The owner's request adds missing multi-character reference targets to the Words
 library, including **恆星系 / 恒星系 — héng xīng xì — stellar system; galaxy**.
 The initial source-bound selection contains **1,235** new, unlevelled draft word
