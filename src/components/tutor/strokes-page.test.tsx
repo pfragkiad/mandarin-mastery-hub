@@ -37,6 +37,7 @@ vi.mock('./workspace', () => ({
     preferences: { includeTraditional: false, pinyin: true, slow: false, gridHints: true },
     catalogVersion: 1, theme: 'light',
   }),
+  useOptionalWorkspace: () => null,
 }));
 vi.mock('./use-pronunciation-availability', () => ({ usePronunciationAvailability: (recording: boolean, reading: string | null) => recording || Boolean(reading) }));
 vi.mock('@/lib/character-enrichment', async importOriginal => ({
@@ -553,6 +554,33 @@ describe('unified vocabulary word character drawers', () => {
     expect(screen.queryByText('Whole-word breakdown must not be reused')).toBeNull();
     expect(screen.getByRole('group', { name: 'Characters in this word' }).closest('.word-character-guide')).toHaveAttribute('data-character', '乙');
   });
+
+  it('resets a completed writer when the word reset signal changes', async () => {
+    // Hidden word characters stay mounted. The shared Reset all signal must clear
+    // a completed writer even when its saved progress is cleared by the parent.
+    writer.create.mockClear();
+    writer.quiz.mockClear();
+    writer.create.mockImplementation((_el: unknown, _glyph: string, options: { onLoadCharDataSuccess?: () => void }) => {
+      queueMicrotask(() => options.onLoadCharDataSuccess?.());
+      return writer;
+    });
+    const practice = (resetSignal: number) => <WritingPractice character="学" view="practice" mode="recall" resetSignal={resetSignal}/>;
+    const { rerender } = render(practice(0));
+    await waitFor(() => expect(writer.quiz).toHaveBeenCalled());
+    const callbacks = writer.quiz.mock.calls.at(-1)?.[0] as {
+      onCorrectStroke: (args: { strokeNum: number; mistakesOnStroke: number }) => void;
+      onComplete: (args: { totalMistakes: number }) => void;
+    };
+    for (const strokeNum of [0, 1]) act(() => callbacks.onCorrectStroke({ strokeNum, mistakesOnStroke: 0 }));
+    act(() => callbacks.onComplete({ totalMistakes: 0 }));
+    await waitFor(() => expect(document.querySelector('.stroke-progress-tile')?.textContent).toContain('100% accuracy'));
+
+    rerender(practice(1));
+    await waitFor(() => expect(writer.quiz.mock.calls.at(-1)?.[0].quizStartStrokeNum).toBe(0));
+    expect(document.querySelector('.stroke-progress-tile')?.textContent).toContain('0 of 2 drawn');
+    expect(document.querySelector('.stroke-progress-tile')?.textContent).not.toContain('100% accuracy');
+  });
+
 });
 
 describe('multi-character practice tile filtering', () => {

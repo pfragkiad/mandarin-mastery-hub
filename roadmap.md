@@ -34,6 +34,9 @@
 - [x] Verify contextual grid/detail cards and narrow/wide Grid/List alignment; test unchanged source records and missing/ambiguous handling. Browser speech requests verified with a simulated Mandarin voice; audible pronunciation was not checked.
 
 # Current request
+## Practice Reset all
+- [x] Reset every mounted character writer through one shared reset signal, not only the dropdown's saved progress; selecting the second and third characters after Reset all must show fresh writing areas.
+- [x] Add a completed-writer reset regression and retain the parent Reset all progress-tile test; both focused checks pass. The owner will perform the running Recall check.
 ## Tone changes recording handover
 - [x] Validate the uploaded package and attach only the two source-matched recordings (之一, 忍不住); keep 周一, 第一 and both 十一 entries held for listening review.
 - [x] Regenerate public vocabulary/search and frequency outputs; only the changed vocabulary input size/checksum changed in frequency metadata, with every corpus measurement unchanged.
