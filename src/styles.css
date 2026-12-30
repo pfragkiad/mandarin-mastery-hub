@@ -1474,7 +1474,13 @@ html:root .find-examples-link .find-examples-icon { width: 17px; height: 17px; }
 .writer-speed-options { flex-shrink: 0; }
 /* Practice writing square spans the card's content width (same edges as the
    mode tabs and the Play/Reset row). */
-.writer-stage { display: flex; align-items: center; justify-content: center; gap: 12px; width: 100%; }
+/* The square's own box is the vertical reference for the side chevrons. The room around
+   the square lives on the stage, not on the square, so the flex line is exactly as tall as
+   the square and the arrows stay on its mid line at every size the resize grip produces. */
+.writer-stage { display: flex; align-items: center; justify-content: center; gap: 12px; width: 100%; --writer-space-above: 20px; --writer-space-below: 12px; padding-block: var(--writer-space-above) var(--writer-space-below); }
+/* Small squares move the three canvas switches above the square; that reserved room stays
+   outside the square's box, so the chevrons still centre on the square itself. */
+.writer-stage[data-writer-switches='above'] { --writer-space-above: 60px; }
 .writer-stage > .writer-board { margin: 0; min-width: 0; flex: 0 1 auto; }
 /* Left/right chevron arrows beside the practice square in multi-character words and phrases. */
 .writer-char-nav { flex: 0 0 auto; width: 38px; height: 38px; border-radius: var(--control-radius); border: 1px solid var(--border); background: var(--card); color: var(--muted-foreground); transition: color .15s, border-color .15s, background-color .15s; }
@@ -4192,7 +4198,8 @@ html:root .practice-intro .practice-meaning:has(> .practice-hanzi) > .practice-h
 /* Equal gap above (square) and below (Play/Reset): the line is centred vertically
    in its two-line box, so one- and two-line messages sit midway. */
 .writing-tool-tabbed .writer-status { min-height: 2lh; margin: 0; display: flex; align-items: center; justify-content: center; }
-.writer-board.writer-board-fill .writing-grid { margin-bottom: 12px; }
+/* The fill square carries no vertical margin of its own: the stage owns the room around it. */
+.writer-board.writer-board-fill > .writing-grid { margin: 0; }
 
 /* Practice status cue: "Draw again to start over." follows its one-word result on the same line;
    it is bold only — the grade colour belongs to the result word, not the instruction. */
@@ -8286,10 +8293,10 @@ html:root .practice-progress-row:not(.word-strip-picker-menu) .stroke-progress-p
 .writing-grid > .writer-toggles-overlay > .stroke-pill { width: 28px; height: 28px; min-width: 0; padding: 0; gap: 0; border-color: transparent; border-radius: var(--control-radius); justify-content: center; }
 .writing-grid > .writer-toggles-overlay > .stroke-pill svg { width: 15px; height: 15px; }
 /* Measure the resizable square itself, not the screen. Small squares put the same three
-   switches above the top-right edge, reserving space so neither ink nor the card is covered. */
+   switches above the top-right edge; the room they need is reserved by the stage
+   (data-writer-switches), never by a margin on the square itself. */
 .writer-board.writer-board-fill { container: writing-square / inline-size; }
 @container writing-square (max-width: 339px) {
-  .writer-board.writer-board-fill > .writing-grid { margin-top: 60px; }
   .writing-grid > .writer-toggles-overlay { top: auto; bottom: calc(100% + 8px); right: 0; flex-direction: row; }
 }
 /* Side stroke panel (record card). The writing column stays on the left whether the
