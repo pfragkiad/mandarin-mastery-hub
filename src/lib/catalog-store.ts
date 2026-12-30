@@ -445,7 +445,8 @@ export function loadCatalog(): Promise<void> {
   return pending;
 }
 
-/** Audio request for a single character, offering its exact-reading recording when one exists.
+/** Audio request for a single character, selecting the latest Sound chart recording
+ * for its exact reading while retaining original catalogue bindings as provenance.
  * With no pinyin recorded, no tone is guessed; UI availability still requires a known reading for TTS. */
 // The legacy shared yán clip was reported to pronounce mén. Its 25 bindings have
 // been replaced by reviewed Yue Tan recordings; keep the old asset ID quarantined
@@ -530,7 +531,7 @@ export function characterAudioRequest(glyph: string, reading?: string | null): A
   // for (the card's own speaker for "de"), plus any toneless reading the glyph records.
   const neutralReadings = new Set([chosen, ...Object.keys(readings)].filter((r): r is string => Boolean(r) && isNeutralReading(r!)).map(r => r.normalize('NFC')));
   for (const r of neutralReadings) { const a = neutralSyllableAudio.get(r.toLowerCase()); if (a) characterAudio.push({ ...a, glyph, reading: r }); }
-  return { text: glyph, reading: chosen, characterAudio, alternativeAudio: strokeReadingAudio(glyph, chosen) };
+  return { text: glyph, reading: chosen, characterAudio, alternativeAudio: strokeReadingAudio(glyph, chosen), useSyllableRecording: true };
 }
 
 /** Exact-reading recording for a glyph, or null when only browser TTS could speak it. */
@@ -538,7 +539,7 @@ export function characterRecording(glyph: string, reading?: string | null): Audi
   return recordingCandidates(characterAudioRequest(glyph, reading))[0]?.attachment ?? null;
 }
 
-/** Plays a character (exact-reading recording first, then validated Mandarin TTS); returns an error message or null. */
+/** Plays a glyph's latest exact syllable (original exact clip if unavailable), then validated Mandarin TTS; returns an error message or null. */
 export async function playCharacter(glyph: string, slow: import('./audio').PronunciationSpeed = false, reading?: string | null) {
   return audioMessage(await playPronunciation(characterAudioRequest(glyph, reading), slow));
 }

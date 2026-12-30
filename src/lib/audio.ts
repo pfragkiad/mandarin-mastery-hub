@@ -2,6 +2,7 @@
 // 1. recording attached to the entry/example (manual or complete word/sentence match, as returned by the API)
 // 2. character-reading recording for the exact glyph + reading (never a different tone)
 // 3. Fish Audio only for missing multi-character recordings, then a validated browser Mandarin voice
+// Glyph libraries opt into the latest Sound chart selection ahead of catalogue bindings.
 
 import { readingKey } from './reading-groups';
 import { adminAccessCode } from './admin-access';
@@ -14,7 +15,7 @@ export type CharacterReadingAudio = AudioAttachment & { glyph: string; reading: 
 /** `alternativeAudio` holds recordings recorded for a different glyph that say this exact
  *  syllable and tone (a stroke's reading and its matching Kangxi radical). They are offered
  *  after the entry's own recordings and before the browser voice. */
-export type AudioRequest = { text: string; audio?: AudioAttachment | null; reading?: string | null; characterAudio?: CharacterReadingAudio[]; alternativeAudio?: CharacterReadingAudio[] };
+export type AudioRequest = { text: string; audio?: AudioAttachment | null; reading?: string | null; characterAudio?: CharacterReadingAudio[]; alternativeAudio?: CharacterReadingAudio[]; /** Glyph libraries use the latest Sound chart selection for each exact syllable + tone. */ useSyllableRecording?: boolean };
 export type AudioCandidate = { kind: 'recording'; tier: 'attached' | 'character-reading' | 'radical-reading'; attachment: AudioAttachment; label: string } | { kind: 'tts'; label: 'Browser TTS' | 'Fish Audio' };
 export type PlayResult = { ok: true; candidate: AudioCandidate; warning?: 'fish-failed' | 'fish-invalid-text' } | { ok: false; candidate: AudioCandidate | null; reason: 'recording-failed' | 'no-mandarin-voice' | 'unsupported' | 'fish-failed' | 'fish-invalid-text' | 'stopped'; canUseTts: boolean };
 
@@ -125,20 +126,23 @@ let syllableLoading: Promise<void> | null = null;
 /** Loads the Sound chart recording manifest once (lazy chunk, outside page bundles). */
 export function loadSyllableRecordings(): Promise<void> {
   syllableLoading ??= loadPinyinRecordings().then(data => {
-    syllableRecordings = new Map(Object.entries(data.recordings).map(([id, r]) => [id, { url: r.url, source: r.source ?? `${data.source.name} / Chen Wang`, license: r.license ?? data.source.license, recordingKind: r.recordingKind ?? 'syllable' }]));
+    syllableRecordings = new Map(Object.entries(data.recordings)
+      // A newer exact word selection may replace a quarantined original syllable.
+      .filter(([id, r]) => !quarantinedSyllables.has(id) || r.recordingKind === 'word')
+      .map(([id, r]) => [id, { url: r.url, source: r.source ?? `${data.source.name} / Chen Wang`, license: r.license ?? data.source.license, recordingKind: r.recordingKind ?? 'syllable' }]));
     if (typeof window !== 'undefined') window.dispatchEvent(new Event(ttsChangeEvent));
   }).catch(() => { syllableLoading = null; });
   return syllableLoading;
 }
 
-/** Whether this request depends on the chart: one glyph, a tone 1–4 reading, and either no
- * attachment or a source-conflicting one, with no exact character recording to use instead. */
+/** Glyph libraries explicitly select the chart's latest sound. Other one-character
+ * requests use it only as fallback, preserving attached Vocabulary recordings. */
 function syllableId(req: AudioRequest): string | null {
   if (!req.reading || Array.from(req.text).length !== 1) return null;
   if (req.audio?.url && attachedReadingMatches(req) && !sourceConflict(req)) return null;
-  if (req.characterAudio?.some(c => c.glyph === req.text && readingKey(c.reading) === readingKey(req.reading!))) return null;
+  if (!req.useSyllableRecording && req.characterAudio?.some(c => c.glyph === req.text && readingKey(c.reading) === readingKey(req.reading!))) return null;
   const id = pinyinNumbered(req.reading.normalize('NFC').trim());
-  return /^[a-zü]+[1-4]$/.test(id) && !quarantinedSyllables.has(id) ? id : null;
+  return /^[a-zü]+[1-4]$/.test(id) && (req.useSyllableRecording || !quarantinedSyllables.has(id)) ? id : null;
 }
 
 export function audioCandidates(req: AudioRequest): AudioCandidate[] {
@@ -156,7 +160,12 @@ export function audioCandidates(req: AudioRequest): AudioCandidate[] {
   if (glyphs.length === 1 && req.reading) {
     // A word recording cannot establish a constituent character's pronunciation;
     // only the exact single-glyph reading is eligible for this tier.
-    const match = req.characterAudio?.find(c => c.glyph === glyphs[0] && readingKey(c.reading) === readingKey(req.reading!));
+    // The request keeps original catalogue bindings as provenance, but all glyph
+    // sections speak the same current sound, retaining its own source and licence.
+    const recorded = req.characterAudio?.find(c => c.glyph === glyphs[0] && readingKey(c.reading) === readingKey(req.reading!));
+    const match = req.useSyllableRecording && syllable
+      ? { ...syllable, glyph: glyphs[0]!, reading: recorded?.reading ?? req.reading }
+      : recorded;
     if (match) list.push({ kind: 'recording', tier: 'character-reading', attachment: match, label: recordingLabel(match) });
   }
   // A recording made for a different glyph that says this exact syllable and tone: ㇒ records
@@ -166,8 +175,8 @@ export function audioCandidates(req: AudioRequest): AudioCandidate[] {
   if (req.reading) for (const alt of req.alternativeAudio ?? []) {
     if (readingKey(alt.reading) === readingKey(req.reading)) list.push({ kind: 'recording', tier: 'radical-reading', attachment: alt, label: recordingLabel(alt) });
   }
-  // Last recording tier: the Sound chart's exact syllable + tone, after the glyph's own clips.
-  if (syllable) list.push({ kind: 'recording', tier: 'character-reading', attachment: syllable, label: recordingLabel(syllable) });
+  // Other requests use the chart as fallback; glyph-library requests selected it above.
+  if (syllable && !req.useSyllableRecording) list.push({ kind: 'recording', tier: 'character-reading', attachment: syllable, label: recordingLabel(syllable) });
   if (standaloneTtsReading(req.reading)) list.push({ kind: 'tts', label: ttsLabel(req.text) });
   return list;
 }
@@ -378,7 +387,10 @@ export function stopAllAudio() {
 export async function playPronunciation(req: AudioRequest, slow: PronunciationSpeed = false, preferTts = false): Promise<PlayResult> {
   const waiting = beginPreparation({ text: req.text, reading: req.reading });
   try {
-    if (syllableId(req) && !syllableRecordings) await loadSyllableRecordings();
+    const id = syllableId(req);
+    if (id && !syllableRecordings) await loadSyllableRecordings();
+    // A failed selector load must never play a superseded glyph recording.
+    if (id && req.useSyllableRecording && !syllableRecordings && !preferTts) return { ok: false, candidate: null, reason: 'recording-failed', canUseTts: true };
     return await preparePronunciation(req, slow, preferTts);
   } finally {
     // Browser speech replaces this token and settles on its actual start event.

@@ -149,15 +149,17 @@ describe('Rates', () => {
 
 describe('Character recording lookup', () => {
   hydrateCatalog({ version: 1, source: 'test', characters: [], radicals: [], components: [], trees: {}, readingAudio: { '中': { 'zhōng': 'zhong1' }, '讠': { 'yán': 'cmn-syl-yan2' }, '言': { 'yán': 'cmn-syl-yan2' }, '颜': { 'yán': 'cmn-syl-yan2' }, '门': { 'mén': 'cmn-syl-men2' } }, audio: { zhong1: { url: '/api/media/zhong1.mp3', source: 'audio-cmn', license: 'CC BY-SA 3.0' }, 'cmn-syl-yan2': { url: '/reported-wrong-yan.mp3', source: 'audio-cmn', license: 'CC BY-SA 3.0' }, 'cmn-syl-men2': { url: '/correct-men.mp3', source: 'audio-cmn', license: 'CC BY-SA 3.0' } } });
-  it('excludes the reported mén-sounding yán clip for all its glyph bindings', () => {
+  it('uses the latest yán selection instead of the quarantined clip for all its glyph bindings', async () => {
+    await loadSyllableRecordings();
     for (const glyph of ['讠', '言', '颜']) {
-      expect(characterRecording(glyph, 'yán')).toBeNull();
-      expect(audioCandidates(characterAudioRequest(glyph, 'yán')).map(candidate => candidate.kind)).toEqual(['tts']);
+      expect(characterRecording(glyph, 'yán')?.url).toBe(selectedUrl('yan2'));
+      expect(characterRecording(glyph, 'yán')?.url).not.toBe('/reported-wrong-yan.mp3');
     }
-    expect(characterRecording('门', 'mén')?.url).toBe('/correct-men.mp3');
+    expect(characterRecording('门', 'mén')?.url).toBe(selectedUrl('men2'));
   });
-  it('returns the exact-reading recording only when the reading is known', () => {
-    expect(characterRecording('中', 'zhōng')?.url).toBe('/api/media/zhong1.mp3');
+  it('returns the latest exact-reading recording only when the reading is known', async () => {
+    await loadSyllableRecordings();
+    expect(characterRecording('中', 'zhōng')?.url).toBe(selectedUrl('zhong1'));
     expect(characterRecording('中', 'zhòng')?.url).toBe(selectedUrl('zhong4'));
     expect(characterRecording('中')).toBeNull();
     expect(characterRecording('水', 'shuǐ')?.url).toBe(selectedUrl('shui3'));
@@ -185,7 +187,7 @@ describe('Neutral-tone character readings', () => {
     hydrateCatalog({ version: 1, source: 'test', characters: [], radicals: [], components: [], trees: {}, readingAudio: { '吧': { 'ba': 'cmn-syl-ba5', 'bā': 'cmn-syl-ba1' } }, audio: { 'cmn-syl-ba5': { url: '/french.mp3', source: 'audio-cmn', license: 'CC BY-SA 3.0' }, 'cmn-syl-ba1': { url: '/ba1.mp3', source: 'audio-cmn', license: 'CC BY-SA 3.0' } } });
     expect(characterRecording('吧', 'ba')?.url).not.toBe('/french.mp3');
     expect(audioCandidates(characterAudioRequest('了', 'le')).map(c => c.kind)).toEqual(['recording', 'tts']);
-    expect(characterRecording('吧', 'bā')?.url).toBe('/ba1.mp3');
+    expect(characterRecording('吧', 'bā')?.url).toBe(selectedUrl('ba1'));
     expect(isNeutralReading('ba')).toBe(true);
     expect(isNeutralReading('bā')).toBe(false);
   });
@@ -199,8 +201,8 @@ describe('Neutral-tone character readings', () => {
     expect(characterRecording('地', 'de')?.url).toMatch(/cmn-6b192093367f\.mp3$/);
     expect(characterRecording('嘛', 'ma')?.url).toMatch(/cmn-efb8320d2b52\.mp3$/);
     expect(characterRecording('著', 'zhe')?.url).toMatch(/hsk2-d0c1708fa56e7cbf\.mp3$/);
-    // The toned reading keeps its own syllable clip.
-    expect(characterRecording('地', 'dì')?.url).toBe('/di4.mp3');
+    // The toned reading uses the latest exact syllable, independently of neutral de.
+    expect(characterRecording('地', 'dì')?.url).toBe(selectedUrl('di4'));
     // A toned reading never borrows the neutral recording: it plays its own exact syllable.
     expect(characterRecording('吧', 'bā')?.url).toBe(selectedUrl('ba1'));
     // Exact word recordings supply le / a / la / wa and the three newly reviewed neutral readings.

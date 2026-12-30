@@ -37,6 +37,16 @@ unless their exact source recording has a separately bound owner confirmation.
 Neutral tones keep their separate existing source policy. A failed preferred
 recording never automatically switches to another clip.
 
+Characters, Components and Radicals all select this same latest syllable set for
+single-character playback through `catalog-store.ts` / `audio.ts`, including
+glyphs with an older word or syllable binding. The first click awaits the lazy
+manifest; a failed manifest load does not play an older clip. Original catalogue
+bindings stay unchanged as provenance. Only an exact syllable and tone may replace
+a binding; readings absent from the chart retain their exact sourced recording,
+and neutral readings retain the separate neutral set. Vocabulary's own word
+attachments keep their existing priority. Regression coverage lives in
+`src/lib/glyph-syllable-audio.test.ts`.
+
 The second [word-recording review](../../../importer/data/hsk-audio/pinyin-word-listening-review.json)
 records 那里 nàli, 外边 wàibiān, 学生 xuésheng and 这里 zhèli as owner-heard
 accepted variants. The owner's neutral-final teaching preferences lead the actual
