@@ -1659,6 +1659,10 @@ html:root .decomposition-trees > p.enrichment-expression > small { font-size: va
 /* Source-local text hiding shares the grid's in-place blur below; keep facts mounted
    so switching visibility never removes the space for readings and translations. */
 .decomposition-node .decomposition-facts { min-width: 0; overflow-wrap: anywhere; }
+/* Plain component descriptions share the facts row, not the atomic badge sizing:
+   constrain them like meanings so nested rows wrap within their available width. */
+.decomposition-facts-row { max-width: 100%; }
+.decomposition-facts-row > .identity-pill-group:has(.decomposition-classification) { min-width: 0; max-width: 100%; flex: 0 1 auto; }
 .decomposition-tree { container-type: inline-size; }
 @container (max-width: 400px) {
   .decomposition-tree ul:not(.decomposition-tree) { padding-left: 10px; margin-left: 0; }
