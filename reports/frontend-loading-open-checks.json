@@ -1,0 +1,860 @@
+{
+  "baselineCommit": "148edfcd89e64ab1350b2adce64f0c554dfa1cf0",
+  "measuredUtc": "2026-12-31T15:01:29.836151+00:00",
+  "scope": "Read-only audit of compiled local production bundle; no source, font, pointer or data changes",
+  "compression": {
+    "baseline": "pre-R7 built CSS archived during grouping",
+    "current": "styles-CVd36l00.css",
+    "before": {
+      "raw": 1703655,
+      "gzip6": 411497,
+      "gzip9": 409642,
+      "brotli5": 232710,
+      "brotli11": 180156
+    },
+    "after": {
+      "raw": 1670333,
+      "gzip6": 407884,
+      "gzip9": 405985,
+      "brotli5": 230864,
+      "brotli11": 178857
+    },
+    "savings": {
+      "raw": {
+        "bytes": 33322,
+        "percent": 1.96
+      },
+      "gzip6": {
+        "bytes": 3613,
+        "percent": 0.88
+      },
+      "gzip9": {
+        "bytes": 3657,
+        "percent": 0.89
+      },
+      "brotli5": {
+        "bytes": 1846,
+        "percent": 0.79
+      },
+      "brotli11": {
+        "bytes": 1299,
+        "percent": 0.72
+      }
+    },
+    "largestBuiltAssets": [
+      {
+        "file": "styles-CVd36l00.css",
+        "raw": 1670333,
+        "gzip6": 407884
+      },
+      {
+        "file": "lesson-curricula-Jr1LGGxX.js",
+        "raw": 2757510,
+        "gzip6": 346965
+      },
+      {
+        "file": "mandarin-S7SsYQ3T.js",
+        "raw": 602458,
+        "gzip6": 297731
+      },
+      {
+        "file": "es-yYtPOqle.js",
+        "raw": 426904,
+        "gzip6": 177467
+      },
+      {
+        "file": "index-_Ln-ElBK.js",
+        "raw": 377325,
+        "gzip6": 119689
+      },
+      {
+        "file": "preferred-audio-DECsJdDS.js",
+        "raw": 326187,
+        "gzip6": 72062
+      },
+      {
+        "file": "html2canvas-pro.esm-BN4bmvi_.js",
+        "raw": 218040,
+        "gzip6": 66190
+      },
+      {
+        "file": "lesson-hints-CJhPuEK6.js",
+        "raw": 216560,
+        "gzip6": 64810
+      },
+      {
+        "file": "glyph-usage-KtED-gqg.js",
+        "raw": 182913,
+        "gzip6": 55060
+      },
+      {
+        "file": "cnchar.min-DycWCj1z.js",
+        "raw": 76803,
+        "gzip6": 51022
+      },
+      {
+        "file": "cnchar.order.min-BydixQW2.js",
+        "raw": 142928,
+        "gzip6": 49108
+      },
+      {
+        "file": "audio-Cl6Y8K8m.js",
+        "raw": 125589,
+        "gzip6": 38272
+      }
+    ]
+  },
+  "coldLoadMethod": {
+    "cacheDisabled": true,
+    "freshBrowserContextPerCase": true,
+    "serviceWorkersBlockedAndBypassed": true,
+    "viewport": [
+      1280,
+      1000
+    ],
+    "runner": "Chrome via Playwright 1.58.2",
+    "server": "Temporary Node HTTP adapter invoking the existing compiled Cloudflare worker fetch handler and serving .output/public",
+    "textEncoding": "Static text Brotli quality 5; HTML identity; WOFF2 not recompressed",
+    "uploadedFontPolicy": "HTTP 503 explicitly returned locally because no authenticated Lovable asset proxy is configured",
+    "measurement": "CDP loadingFinished encodedDataLength: recorded response bytes including headers; failed requests can have unrecorded byte counts. Local successful bytes exclude unavailable CDN font bodies. No production timing claim."
+  },
+  "coldLoads": [
+    {
+      "case": "home-device",
+      "route": "/",
+      "preferences": {
+        "font": "handwritten",
+        "handwrittenFontSource": "device"
+      },
+      "status": 200,
+      "renderedCards": 10,
+      "ready": true,
+      "requests": 128,
+      "recordedResponseBytes": 8125633,
+      "pageErrors": [],
+      "byResourceType": {
+        "Document": {
+          "requests": 1,
+          "wireBytes": 96583,
+          "errors": 0
+        },
+        "Stylesheet": {
+          "requests": 1,
+          "wireBytes": 231127,
+          "errors": 0
+        },
+        "Script": {
+          "requests": 90,
+          "wireBytes": 1221866,
+          "errors": 0
+        },
+        "Font": {
+          "requests": 9,
+          "wireBytes": 0,
+          "errors": 9
+        },
+        "Other": {
+          "requests": 1,
+          "wireBytes": 20527,
+          "errors": 0
+        },
+        "Fetch": {
+          "requests": 26,
+          "wireBytes": 6555530,
+          "errors": 0
+        }
+      },
+      "largestSuccessfulResponses": [
+        {
+          "path": "/data/usage-order.json",
+          "status": 200,
+          "recordedBytes": 657719,
+          "encoding": "br",
+          "initiatorScript": "/assets/catalog-store-DKu7_xsx.js"
+        },
+        {
+          "path": "/data/catalog.json",
+          "status": 200,
+          "recordedBytes": 646805,
+          "encoding": "br",
+          "initiatorScript": "/assets/catalog-store-DKu7_xsx.js"
+        },
+        {
+          "path": "/data/vocabulary/level-7-part-3.json",
+          "status": 200,
+          "recordedBytes": 613549,
+          "encoding": "br",
+          "initiatorScript": "/assets/mandarin-S7SsYQ3T.js"
+        },
+        {
+          "path": "/data/vocabulary/level-7-part-1.json",
+          "status": 200,
+          "recordedBytes": 589742,
+          "encoding": "br",
+          "initiatorScript": "/assets/mandarin-S7SsYQ3T.js"
+        },
+        {
+          "path": "/data/vocabulary/level-5.json",
+          "status": 200,
+          "recordedBytes": 561318,
+          "encoding": "br",
+          "initiatorScript": "/assets/mandarin-S7SsYQ3T.js"
+        },
+        {
+          "path": "/data/vocabulary/level-7-part-2.json",
+          "status": 200,
+          "recordedBytes": 557049,
+          "encoding": "br",
+          "initiatorScript": "/assets/mandarin-S7SsYQ3T.js"
+        },
+        {
+          "path": "/data/idioms.json",
+          "status": 200,
+          "recordedBytes": 483669,
+          "encoding": "br",
+          "initiatorScript": "/assets/idioms-DVUtMNIe.js"
+        },
+        {
+          "path": "/data/vocabulary/unlevelled.json",
+          "status": 200,
+          "recordedBytes": 458988,
+          "encoding": "br",
+          "initiatorScript": "/assets/mandarin-S7SsYQ3T.js"
+        },
+        {
+          "path": "/data/vocabulary/level-6-part-2.json",
+          "status": 200,
+          "recordedBytes": 400798,
+          "encoding": "br",
+          "initiatorScript": "/assets/mandarin-S7SsYQ3T.js"
+        },
+        {
+          "path": "/data/vocabulary/level-6-part-1.json",
+          "status": 200,
+          "recordedBytes": 393518,
+          "encoding": "br",
+          "initiatorScript": "/assets/mandarin-S7SsYQ3T.js"
+        }
+      ]
+    },
+    {
+      "case": "vocabulary-device",
+      "route": "/vocabulary?tab=word",
+      "preferences": {
+        "font": "handwritten",
+        "handwrittenFontSource": "device"
+      },
+      "status": 200,
+      "renderedCards": 10,
+      "ready": true,
+      "requests": 120,
+      "recordedResponseBytes": 9028229,
+      "pageErrors": [],
+      "byResourceType": {
+        "Document": {
+          "requests": 1,
+          "wireBytes": 55017,
+          "errors": 0
+        },
+        "Stylesheet": {
+          "requests": 1,
+          "wireBytes": 231127,
+          "errors": 0
+        },
+        "Script": {
+          "requests": 82,
+          "wireBytes": 1065759,
+          "errors": 0
+        },
+        "Font": {
+          "requests": 8,
+          "wireBytes": 0,
+          "errors": 8
+        },
+        "Other": {
+          "requests": 1,
+          "wireBytes": 20527,
+          "errors": 0
+        },
+        "Fetch": {
+          "requests": 27,
+          "wireBytes": 7655799,
+          "errors": 0
+        }
+      },
+      "largestSuccessfulResponses": [
+        {
+          "path": "/data/word-frequency.json",
+          "status": 200,
+          "recordedBytes": 802129,
+          "encoding": "br",
+          "initiatorScript": "/assets/dialog-B1TsIWYF.js"
+        },
+        {
+          "path": "/data/usage-order.json",
+          "status": 200,
+          "recordedBytes": 657719,
+          "encoding": "br",
+          "initiatorScript": "/assets/catalog-store-DKu7_xsx.js"
+        },
+        {
+          "path": "/data/catalog.json",
+          "status": 200,
+          "recordedBytes": 646805,
+          "encoding": "br",
+          "initiatorScript": "/assets/catalog-store-DKu7_xsx.js"
+        },
+        {
+          "path": "/data/vocabulary/level-7-part-3.json",
+          "status": 200,
+          "recordedBytes": 613549,
+          "encoding": "br",
+          "initiatorScript": "/assets/mandarin-S7SsYQ3T.js"
+        },
+        {
+          "path": "/data/vocabulary/level-7-part-1.json",
+          "status": 200,
+          "recordedBytes": 589742,
+          "encoding": "br",
+          "initiatorScript": "/assets/mandarin-S7SsYQ3T.js"
+        },
+        {
+          "path": "/data/vocabulary/level-5.json",
+          "status": 200,
+          "recordedBytes": 561318,
+          "encoding": "br",
+          "initiatorScript": "/assets/mandarin-S7SsYQ3T.js"
+        },
+        {
+          "path": "/data/vocabulary/level-7-part-2.json",
+          "status": 200,
+          "recordedBytes": 557049,
+          "encoding": "br",
+          "initiatorScript": "/assets/mandarin-S7SsYQ3T.js"
+        },
+        {
+          "path": "/data/idioms.json",
+          "status": 200,
+          "recordedBytes": 483669,
+          "encoding": "br",
+          "initiatorScript": "/assets/idioms-DVUtMNIe.js"
+        },
+        {
+          "path": "/data/vocabulary/unlevelled.json",
+          "status": 200,
+          "recordedBytes": 458988,
+          "encoding": "br",
+          "initiatorScript": "/assets/mandarin-S7SsYQ3T.js"
+        },
+        {
+          "path": "/data/vocabulary/level-6-part-2.json",
+          "status": 200,
+          "recordedBytes": 400798,
+          "encoding": "br",
+          "initiatorScript": "/assets/mandarin-S7SsYQ3T.js"
+        }
+      ]
+    },
+    {
+      "case": "vocabulary-web",
+      "route": "/vocabulary?tab=word",
+      "preferences": {
+        "font": "handwritten",
+        "handwrittenFontSource": "web"
+      },
+      "status": 200,
+      "renderedCards": 10,
+      "ready": true,
+      "requests": 127,
+      "recordedResponseBytes": 9028229,
+      "pageErrors": [],
+      "byResourceType": {
+        "Document": {
+          "requests": 1,
+          "wireBytes": 55017,
+          "errors": 0
+        },
+        "Stylesheet": {
+          "requests": 1,
+          "wireBytes": 231127,
+          "errors": 0
+        },
+        "Script": {
+          "requests": 82,
+          "wireBytes": 1065759,
+          "errors": 0
+        },
+        "Font": {
+          "requests": 15,
+          "wireBytes": 0,
+          "errors": 15
+        },
+        "Other": {
+          "requests": 1,
+          "wireBytes": 20527,
+          "errors": 0
+        },
+        "Fetch": {
+          "requests": 27,
+          "wireBytes": 7655799,
+          "errors": 0
+        }
+      },
+      "largestSuccessfulResponses": [
+        {
+          "path": "/data/word-frequency.json",
+          "status": 200,
+          "recordedBytes": 802129,
+          "encoding": "br",
+          "initiatorScript": "/assets/dialog-B1TsIWYF.js"
+        },
+        {
+          "path": "/data/usage-order.json",
+          "status": 200,
+          "recordedBytes": 657719,
+          "encoding": "br",
+          "initiatorScript": "/assets/catalog-store-DKu7_xsx.js"
+        },
+        {
+          "path": "/data/catalog.json",
+          "status": 200,
+          "recordedBytes": 646805,
+          "encoding": "br",
+          "initiatorScript": "/assets/catalog-store-DKu7_xsx.js"
+        },
+        {
+          "path": "/data/vocabulary/level-7-part-3.json",
+          "status": 200,
+          "recordedBytes": 613549,
+          "encoding": "br",
+          "initiatorScript": "/assets/mandarin-S7SsYQ3T.js"
+        },
+        {
+          "path": "/data/vocabulary/level-7-part-1.json",
+          "status": 200,
+          "recordedBytes": 589742,
+          "encoding": "br",
+          "initiatorScript": "/assets/mandarin-S7SsYQ3T.js"
+        },
+        {
+          "path": "/data/vocabulary/level-5.json",
+          "status": 200,
+          "recordedBytes": 561318,
+          "encoding": "br",
+          "initiatorScript": "/assets/mandarin-S7SsYQ3T.js"
+        },
+        {
+          "path": "/data/vocabulary/level-7-part-2.json",
+          "status": 200,
+          "recordedBytes": 557049,
+          "encoding": "br",
+          "initiatorScript": "/assets/mandarin-S7SsYQ3T.js"
+        },
+        {
+          "path": "/data/idioms.json",
+          "status": 200,
+          "recordedBytes": 483669,
+          "encoding": "br",
+          "initiatorScript": "/assets/idioms-DVUtMNIe.js"
+        },
+        {
+          "path": "/data/vocabulary/unlevelled.json",
+          "status": 200,
+          "recordedBytes": 458988,
+          "encoding": "br",
+          "initiatorScript": "/assets/mandarin-S7SsYQ3T.js"
+        },
+        {
+          "path": "/data/vocabulary/level-6-part-2.json",
+          "status": 200,
+          "recordedBytes": 400798,
+          "encoding": "br",
+          "initiatorScript": "/assets/mandarin-S7SsYQ3T.js"
+        }
+      ]
+    },
+    {
+      "case": "vocabulary-print",
+      "route": "/vocabulary?tab=word",
+      "preferences": {
+        "font": "print",
+        "handwrittenFontSource": "device"
+      },
+      "status": 200,
+      "renderedCards": 10,
+      "ready": true,
+      "requests": 131,
+      "recordedResponseBytes": 9028229,
+      "pageErrors": [],
+      "byResourceType": {
+        "Document": {
+          "requests": 1,
+          "wireBytes": 55017,
+          "errors": 0
+        },
+        "Stylesheet": {
+          "requests": 1,
+          "wireBytes": 231127,
+          "errors": 0
+        },
+        "Script": {
+          "requests": 82,
+          "wireBytes": 1065759,
+          "errors": 0
+        },
+        "Font": {
+          "requests": 19,
+          "wireBytes": 0,
+          "errors": 19
+        },
+        "Other": {
+          "requests": 1,
+          "wireBytes": 20527,
+          "errors": 0
+        },
+        "Fetch": {
+          "requests": 27,
+          "wireBytes": 7655799,
+          "errors": 0
+        }
+      },
+      "largestSuccessfulResponses": [
+        {
+          "path": "/data/word-frequency.json",
+          "status": 200,
+          "recordedBytes": 802129,
+          "encoding": "br",
+          "initiatorScript": "/assets/dialog-B1TsIWYF.js"
+        },
+        {
+          "path": "/data/usage-order.json",
+          "status": 200,
+          "recordedBytes": 657719,
+          "encoding": "br",
+          "initiatorScript": "/assets/catalog-store-DKu7_xsx.js"
+        },
+        {
+          "path": "/data/catalog.json",
+          "status": 200,
+          "recordedBytes": 646805,
+          "encoding": "br",
+          "initiatorScript": "/assets/catalog-store-DKu7_xsx.js"
+        },
+        {
+          "path": "/data/vocabulary/level-7-part-3.json",
+          "status": 200,
+          "recordedBytes": 613549,
+          "encoding": "br",
+          "initiatorScript": "/assets/mandarin-S7SsYQ3T.js"
+        },
+        {
+          "path": "/data/vocabulary/level-7-part-1.json",
+          "status": 200,
+          "recordedBytes": 589742,
+          "encoding": "br",
+          "initiatorScript": "/assets/mandarin-S7SsYQ3T.js"
+        },
+        {
+          "path": "/data/vocabulary/level-5.json",
+          "status": 200,
+          "recordedBytes": 561318,
+          "encoding": "br",
+          "initiatorScript": "/assets/mandarin-S7SsYQ3T.js"
+        },
+        {
+          "path": "/data/vocabulary/level-7-part-2.json",
+          "status": 200,
+          "recordedBytes": 557049,
+          "encoding": "br",
+          "initiatorScript": "/assets/mandarin-S7SsYQ3T.js"
+        },
+        {
+          "path": "/data/idioms.json",
+          "status": 200,
+          "recordedBytes": 483669,
+          "encoding": "br",
+          "initiatorScript": "/assets/idioms-DVUtMNIe.js"
+        },
+        {
+          "path": "/data/vocabulary/unlevelled.json",
+          "status": 200,
+          "recordedBytes": 458988,
+          "encoding": "br",
+          "initiatorScript": "/assets/mandarin-S7SsYQ3T.js"
+        },
+        {
+          "path": "/data/vocabulary/level-6-part-2.json",
+          "status": 200,
+          "recordedBytes": 400798,
+          "encoding": "br",
+          "initiatorScript": "/assets/mandarin-S7SsYQ3T.js"
+        }
+      ]
+    },
+    {
+      "case": "characters-device",
+      "route": "/characters?tab=Characters",
+      "preferences": {
+        "font": "handwritten",
+        "handwrittenFontSource": "device"
+      },
+      "status": 200,
+      "renderedCards": 10,
+      "ready": true,
+      "requests": 109,
+      "recordedResponseBytes": 3456893,
+      "pageErrors": [],
+      "byResourceType": {
+        "Document": {
+          "requests": 1,
+          "wireBytes": 56881,
+          "errors": 0
+        },
+        "Stylesheet": {
+          "requests": 1,
+          "wireBytes": 231127,
+          "errors": 0
+        },
+        "Script": {
+          "requests": 82,
+          "wireBytes": 1192352,
+          "errors": 0
+        },
+        "Font": {
+          "requests": 8,
+          "wireBytes": 0,
+          "errors": 8
+        },
+        "Other": {
+          "requests": 1,
+          "wireBytes": 20527,
+          "errors": 0
+        },
+        "Fetch": {
+          "requests": 16,
+          "wireBytes": 1956006,
+          "errors": 0
+        }
+      },
+      "largestSuccessfulResponses": [
+        {
+          "path": "/data/usage-order.json",
+          "status": 200,
+          "recordedBytes": 657719,
+          "encoding": "br",
+          "initiatorScript": "/assets/catalog-store-DKu7_xsx.js"
+        },
+        {
+          "path": "/data/catalog.json",
+          "status": 200,
+          "recordedBytes": 646805,
+          "encoding": "br",
+          "initiatorScript": "/assets/catalog-store-DKu7_xsx.js"
+        },
+        {
+          "path": "/assets/mandarin-S7SsYQ3T.js",
+          "status": 200,
+          "recordedBytes": 302233,
+          "encoding": "br",
+          "initiatorScript": ""
+        },
+        {
+          "path": "/assets/lesson-curricula-Jr1LGGxX.js",
+          "status": 200,
+          "recordedBytes": 232707,
+          "encoding": "br",
+          "initiatorScript": ""
+        },
+        {
+          "path": "/assets/styles-CVd36l00.css",
+          "status": 200,
+          "recordedBytes": 231127,
+          "encoding": "br",
+          "initiatorScript": ""
+        },
+        {
+          "path": "/data/characters.json",
+          "status": 200,
+          "recordedBytes": 223740,
+          "encoding": "br",
+          "initiatorScript": "/assets/catalog-store-DKu7_xsx.js"
+        },
+        {
+          "path": "/data/etymology/wiktionary/index.json",
+          "status": 200,
+          "recordedBytes": 201530,
+          "encoding": "br",
+          "initiatorScript": "/assets/lesson-hints-CJhPuEK6.js"
+        },
+        {
+          "path": "/assets/index-_Ln-ElBK.js",
+          "status": 200,
+          "recordedBytes": 114895,
+          "encoding": "br",
+          "initiatorScript": ""
+        },
+        {
+          "path": "/data/translation-sense-leads.json",
+          "status": 200,
+          "recordedBytes": 104567,
+          "encoding": "br",
+          "initiatorScript": "/assets/catalog-store-DKu7_xsx.js"
+        },
+        {
+          "path": "/data/etymology/index.json",
+          "status": 200,
+          "recordedBytes": 99289,
+          "encoding": "br",
+          "initiatorScript": "/assets/lesson-hints-CJhPuEK6.js"
+        }
+      ]
+    },
+    {
+      "case": "character-recall",
+      "route": "/characters?tab=Characters&id=Characters%3A%E5%AD%A6&card=practice&mode=recall",
+      "preferences": {
+        "font": "handwritten",
+        "handwrittenFontSource": "device"
+      },
+      "status": 200,
+      "renderedCards": 10,
+      "ready": true,
+      "requests": 131,
+      "recordedResponseBytes": 3577867,
+      "pageErrors": [],
+      "byResourceType": {
+        "Document": {
+          "requests": 1,
+          "wireBytes": 56881,
+          "errors": 0
+        },
+        "Stylesheet": {
+          "requests": 1,
+          "wireBytes": 231127,
+          "errors": 0
+        },
+        "Script": {
+          "requests": 85,
+          "wireBytes": 1080448,
+          "errors": 0
+        },
+        "Font": {
+          "requests": 9,
+          "wireBytes": 31348,
+          "errors": 8
+        },
+        "Other": {
+          "requests": 1,
+          "wireBytes": 20527,
+          "errors": 0
+        },
+        "Fetch": {
+          "requests": 34,
+          "wireBytes": 2157536,
+          "errors": 0
+        }
+      },
+      "largestSuccessfulResponses": [
+        {
+          "path": "/data/usage-order.json",
+          "status": 200,
+          "recordedBytes": 657719,
+          "encoding": "br",
+          "initiatorScript": "/assets/catalog-store-DKu7_xsx.js"
+        },
+        {
+          "path": "/data/catalog.json",
+          "status": 200,
+          "recordedBytes": 646805,
+          "encoding": "br",
+          "initiatorScript": "/assets/catalog-store-DKu7_xsx.js"
+        },
+        {
+          "path": "/assets/mandarin-S7SsYQ3T.js",
+          "status": 200,
+          "recordedBytes": 302233,
+          "encoding": "br",
+          "initiatorScript": ""
+        },
+        {
+          "path": "/assets/lesson-curricula-Jr1LGGxX.js",
+          "status": 200,
+          "recordedBytes": 232707,
+          "encoding": "br",
+          "initiatorScript": ""
+        },
+        {
+          "path": "/assets/styles-CVd36l00.css",
+          "status": 200,
+          "recordedBytes": 231127,
+          "encoding": "br",
+          "initiatorScript": ""
+        },
+        {
+          "path": "/data/characters.json",
+          "status": 200,
+          "recordedBytes": 223740,
+          "encoding": "br",
+          "initiatorScript": "/assets/catalog-store-DKu7_xsx.js"
+        },
+        {
+          "path": "/data/etymology/wiktionary/index.json",
+          "status": 200,
+          "recordedBytes": 201530,
+          "encoding": "br",
+          "initiatorScript": "/assets/lesson-hints-CJhPuEK6.js"
+        },
+        {
+          "path": "/assets/index-_Ln-ElBK.js",
+          "status": 200,
+          "recordedBytes": 114895,
+          "encoding": "br",
+          "initiatorScript": ""
+        },
+        {
+          "path": "/data/translation-sense-leads.json",
+          "status": 200,
+          "recordedBytes": 104567,
+          "encoding": "br",
+          "initiatorScript": "/assets/catalog-store-DKu7_xsx.js"
+        },
+        {
+          "path": "/data/etymology/index.json",
+          "status": 200,
+          "recordedBytes": 99289,
+          "encoding": "br",
+          "initiatorScript": "/assets/lesson-hints-CJhPuEK6.js"
+        }
+      ]
+    }
+  ],
+  "vocabularyCoverage": [
+    {
+      "family": "Tutor Vocabulary Kai",
+      "testInventoryHanPoints": 5405,
+      "declaredPoints": 2754,
+      "missingHanPoints": 2665,
+      "cachedExactFonts": 87,
+      "missingCoveredByExistingFontCmaps": 2224,
+      "outsideCachedExactCmaps": 441,
+      "checksumErrors": 0,
+      "scope": "87 existing aliased original font binaries per family, checked against recorded exact size/SHA-256; not a complete font-universe audit or permission to substitute another family"
+    },
+    {
+      "family": "Tutor Vocabulary Serif",
+      "testInventoryHanPoints": 5405,
+      "declaredPoints": 2754,
+      "missingHanPoints": 2665,
+      "cachedExactFonts": 87,
+      "missingCoveredByExistingFontCmaps": 2194,
+      "outsideCachedExactCmaps": 471,
+      "checksumErrors": 0,
+      "scope": "87 existing aliased original font binaries per family, checked against recorded exact size/SHA-256; not a complete font-universe audit or permission to substitute another family"
+    }
+  ],
+  "openChecks": {
+    "deployedOrigin": "Current public/preview URL requested; repository homepage and connected document session unavailable",
+    "cdnFonts": "Prior 16-URL recheck returned 403 at sample origin; authenticated correct-origin verification remains open",
+    "manualRecall": "No drawing simulated; owner hand-drawn native acceptance/completion and hidden completed-character Reset all check remain open"
+  }
+}

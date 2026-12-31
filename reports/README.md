@@ -1,5 +1,11 @@
 # Audit and review reports
 
+[Frontend loading and open checks](frontend-loading-open-checks.md) records the
+post-R7 compressed-CSS comparison, real local cold-load request measurements,
+primary vocabulary-font coverage audit and outstanding authenticated CDN/manual
+Recall checks. [Compact measurements](frontend-loading-open-checks.json) retain
+the settings, byte counts and limits without credentials or source regeneration.
+
 [Word-reference character cards](word-reference-character-import.json) lists
 147 source-bound additions, their containing word IDs and zero remaining card
 gaps. It distinguishes 54 unreviewed dictionary English drafts and two qualified
