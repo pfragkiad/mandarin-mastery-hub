@@ -1,5 +1,12 @@
 # Audit and review reports
 
+[HSK / unindexed vocabulary overlap review](vocabulary-hsk-overlap-review.md)
+recommends grouping 72 unindexed records into 71 HSK-oriented cards and keeping
+four separate. It requires preserving exact identities, meanings, forms, readings
+and source distinctions; no vocabulary records have been changed by the report.
+The [implementation handover](vocabulary-unification-handover.md) records the
+remaining work and validation status.
+
 [D3 Vocabulary loading](frontend-loading-batch-3.md) records complete-index
 filter/sort parity, exact owning-part loading, compact Search alignment and
 controlled cold-load savings. [F1 font renewal](vocabulary-font-renewal-f1.md)
