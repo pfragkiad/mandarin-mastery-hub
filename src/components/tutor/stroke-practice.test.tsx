@@ -10,6 +10,7 @@ vi.mock('@tanstack/react-router', () => ({
   useNavigate: () => () => {},
 }));
 vi.mock('./workspace', () => ({
+  useOptionalWorkspace: () => null,
   useWorkspace: () => ({
     items: [], saved: [], toggleSaved: () => {},
     preferences: { includeTraditional: false, pinyin: true, slow: false },

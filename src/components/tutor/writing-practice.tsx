@@ -1,12 +1,9 @@
 import { EtymologyIcon } from './etymology-icon';
 import { useStrokesShortcut, useTracePlaybackShortcut } from './card-view';
 import { HintPill } from './click-hint';
-import { AudioPlaybackIcon } from './audio-playback-icon';
-import { practiceOrigin } from '@/lib/practice-return';
 import { alignDetailSection } from '@/lib/detail-section-scroll';
 import { MeaningText, maskMeaningHanzi, useMeaningHanziHidden } from './meaning-text';
 import { progressPictureSize, strokeStatusMayWrap } from '@/lib/stroke-progress-layout';
-import { ComponentFormReference } from './component-form-reference';
 import { strokeSpeed } from '@/lib/practice-speed';
 import { SourceInfo } from '@/components/tutor/source-info';
 import { characterScore, completionWord, finishedResult, mistakeNote, strokeScore, strokeAccuracyGrade, resultHasSuccessTick, type CharacterResult } from '@/lib/stroke-score';
@@ -15,7 +12,6 @@ import { practiceCanvasSize, practiceCanvasMinimum } from '@/lib/learning-prefer
 import { accuracyGrade, type AccuracyGrade } from '@/lib/accuracy-grade';
 import { componentInk, practiceStrokeGroups, strokeGroupAt, strokeGroupRuns, revealStrokeGroup, DEFAULT_GROUPING_SOURCE, type PracticeStrokeGroup } from '@/lib/practice-stroke-groups';
 import { decompositionHasContent, type CharacterEnrichment } from '@/lib/character-enrichment';
-import { Link, useNavigate } from '@tanstack/react-router';
 import { Check, ChevronLeft, ChevronRight, ChevronUp, ChevronDown, GitBranch, Lock, PenTool, Pin, Play, Pause, RotateCcw, Eye, MoveUpRight, Volume2, StepForward, TriangleAlert } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible';
@@ -25,11 +21,9 @@ import { practiceModeOptions, type PracticeMode } from '@/lib/practice-mode';
 import { leniency } from '@/lib/handwriting-strictness';
 import { vocabularyKind, words } from '@/lib/mandarin';
 import { glyphLead } from '@/lib/vocabulary-meaning';
-import { glyphDecomposition, glyphScript, libraryDestination, libraryEntries, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
-import { CardDetailsAction } from './record-card-footer';
+import { glyphDecomposition, glyphScript, libraryEntries, type LibraryEntry, type LibraryKind } from '@/lib/character-library';
 import { pureComponentForm } from '@/lib/glyph-presentation';
-import { catalog, playCharacter, characterRecording, characterAudioRequest, primaryReadings } from '@/lib/catalog-store';
-import { usePronunciationAvailability } from './use-pronunciation-availability';
+import { catalog, primaryReadings } from '@/lib/catalog-store';
 import { useWorkspace } from './workspace';
 import { referenceCatalog, radicalVariantFallback, radicalVariantMeaning, type ReferenceKind } from '@/lib/character-library';
 import { PracticeFooterRow, PracticePrintButton, PracticeSheet } from './practice-sheet';
@@ -37,42 +31,33 @@ import type HanziWriter from 'hanzi-writer';
 import { StrokeDataUnavailable, type ComponentOccurrence, type OutlineSource } from '@/lib/character-enrichment';
 import { formatStrokeIndices, strokeNames, strokeSpeech, type StrokeName } from '@/lib/stroke-names';
 import { strokeLabelsForGeometry, type StrokeLabel } from '@/lib/stroke-name-fallback';
-import { historicalRadicalHeading, orderedRadicalForms, practiceStrokeNames, radicalFamily, radicalForm, radicalForms, radicalStrokes, type RadicalForm } from '@/lib/radical-strokes';
-import { RadicalForms } from './radical-forms';
-import { RadicalSubstituteHint } from './radical-substitute-hint';
+import { historicalRadicalHeading, practiceStrokeNames, radicalForm, radicalForms, radicalStrokes, type RadicalForm } from '@/lib/radical-strokes';
 import { isRadicalSubstitute } from '@/lib/radical-substitute';
-import { ScriptForms, scriptFormRecords, cardFormRecords } from './script-forms';
-import { audioCandidates, audioMessage, playPronunciation, speakTts, stopAllAudio } from '@/lib/audio';
-import { PracticeHeader, recallHeadwordComplete } from './practice-header';
+import { scriptFormRecords } from './script-forms';
+import { speakTts, stopAllAudio } from '@/lib/audio';
 import { RecallRevealTarget, useRecallRevealRequest } from './recall-reveal';
 import { UsageLabel } from './usage-label';
 import { RadicalPill } from './radical-pill';
-import { WordIdentityPills } from './word-identity-pills';
 import { kindRankSource, usageOrder, usageRank } from '@/lib/usage-frequency';
 import { glyphCardInk, isRadicalGlyph } from '@/lib/card-ink';
-import { cardReadingSplit, glyphPresentation } from '@/lib/glyph-presentation';
+import { glyphPresentation } from '@/lib/glyph-presentation';
 import { nextStepIndex } from '@/lib/step-playback';
 import { StrokeDirectionHints } from './stroke-direction-hints';
 import type { MedianPoint } from '@/lib/stroke-directions';
 import { useCharacterEnrichment, RecordedDecomposition } from './character-enrichment';
 import { ComponentPronunciation } from './component-pronunciation';
 import { occurrenceContext } from '@/lib/radical-context';
-import { isHanziChar } from '@/lib/sentence-align';
-import { SentenceHints } from './sentence-section';
 import { SmallGridMeaning } from './small-grid-meaning';
 import { HintChar, useLessonHints } from './lesson-hints';
-import { usePhrasePairing } from './phrase-pairing';
 import { GlyphReadingSpeaker, MultiReadingSpeakers, isMultiReading } from './reading-speakers';
 import { usePerfectCelebration } from './perfect-celebration';
 import { shownGlyph } from '@/lib/radical-display-glyph';
-import { toSentenceWord } from './use-sentence-words';
 import type { EtymologyRequest } from '@/lib/etymology';
 import { EtymologyPanel, etymologyHasContent, useEtymologyViews } from './etymology-section';
 import { WordEtymologyPanel } from './word-etymology';
 import { historyPosition } from '@/lib/detail-trail';
 import { noteDetailEntry, takeRequestedTab } from '@/lib/detail-tab-memory';
 import type { CardView } from './card-view';
-
 import { loadPracticeGeometry, type InferredOrderQuery, type InferredStrokeOrder } from '@/lib/inferred-stroke-orders';
 import { InferredStrokeOrderPanel } from './inferred-stroke-order';
 
@@ -82,9 +67,6 @@ import { InferredStrokeOrderPanel } from './inferred-stroke-order';
 const WRITER_SWITCHES_ABOVE_MAX = 339;
 
 type StrokeInfo = StrokeLabel;
-
-
-
 
 /** Boolean preference remembered in this browser. Starts at `initial` (SSR-safe), then applies
  *  the stored value after mount; only explicit changes are written back. */
@@ -1377,11 +1359,9 @@ export function characterDecompositionPanel(character: string, enrichment: Chara
     : null;
 }
 
-
-/** How a record card (Glyphs / Vocabulary details) hosts this practice as its Practice face.
- *  The card owns the heading, form selector and Details content; this component then renders
- *  only the writing card (hidden on Details), the shared Strokes | Decomposition | Etymology
- *  drawer and the card's own `footer` actions (Print sheet and `rowActions` end the Trace | Recall row). */
+/** Required record-card host for the Practice face. The card owns its heading, form
+ * selector and Usage/Decomposition/Etymology faces; practice supplies the mounted writer,
+ * its Strokes panel and footer actions. Print sheet/rowActions end the Trace/Recall row. */
 export type EmbeddedPractice = {
   /** Exact glyph/kind/family identity authorizing only a validated missing-outline fallback. */
   inferredQuery?: InferredOrderQuery | undefined;
@@ -1438,7 +1418,10 @@ function WordCharacterPractice({ embedded, character, mode, onModeChange, groupi
     panel={panel} onPanelChange={onPanelChange}/>;
 }
 
-export function StrokesPage({ embedded, initialCharacter = '我', focus: requestedFocus = 0, family, variant, mode = 'trace', onModeChange, groupingSource = DEFAULT_GROUPING_SOURCE }: { embedded?: EmbeddedPractice | undefined;  groupingSource?: string; onGroupingSourceChange?: (source: string) => void; mode?: PracticeMode | undefined; onModeChange?: ((mode: PracticeMode) => void) | undefined; initialCharacter?: string; focus?: number; family?: number | undefined; variant?: string | undefined }) {
+/** Record-card practice body. The required host owns heading/forms, URL focus and
+ * face selection; this component keeps the existing writers, progress and reset signal
+ * mounted across face/character switches and supplies the print/footer actions. */
+export function StrokesPage({ embedded, initialCharacter, focus: requestedFocus = 0, family, variant, mode = 'trace', onModeChange, groupingSource = DEFAULT_GROUPING_SOURCE }: { embedded: EmbeddedPractice;  groupingSource?: string; mode?: PracticeMode | undefined; onModeChange?: ((mode: PracticeMode) => void) | undefined; initialCharacter: string; focus?: number; family?: number | undefined; variant?: string | undefined }) {
   const rawChars = Array.from(initialCharacter);
   const isWord = rawChars.length > 1;
   // Multi-character practice strips punctuation, quotes, spaces, and other non-Han
@@ -1451,26 +1434,16 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus: request
   // character's first occurrence here and is written back as that position.
   const wordChars = textChars.filter((glyph, index) => textChars.indexOf(glyph) === index);
   const focus = Math.max(0, wordChars.indexOf(textChars[requestedFocus] ?? ''));
-  const { preferences, vocabularyVersion, ensureVocabulary } = useWorkspace();
+  const { preferences, ensureVocabulary } = useWorkspace();
   useEffect(() => { ensureVocabulary?.(); }, [ensureVocabulary]);
-  const wordFact = useMemo(() => embedded?.word ?? (isWord ? words.find(w => w.hanzi === initialCharacter) : undefined), [embedded?.word, isWord, initialCharacter, vocabularyVersion]);
-  const navigate = useNavigate();
+  const wordFact = embedded.word;
   const character = wordChars[focus] ?? wordChars[0] ?? '我';
   // Switching characters within the same word stays on the same card: replace the
   // history entry and keep grid/record/grouping search state intact so Back and Close
   // never treat another character in the word as a separate card.
   const setCharacter = (distinctIndex: number) => {
     const i = Math.max(0, textChars.indexOf(wordChars[distinctIndex] ?? ''));
-    if (embedded) { embedded.onFocus?.(i); return; }
-    navigate({
-      to: '/strokes',
-      search: prev => {
-        const { focus: _focus, ...rest } = prev as Record<string, unknown>;
-        return { ...rest, character: initialCharacter, mode, ...(i > 0 ? { focus: i } : {}) };
-      },
-      replace: true,
-      resetScroll: false,
-    });
+    embedded.onFocus?.(i);
   };
   const [sheet, setSheet] = useState(false);
   const [audioError, setAudioError] = useState(false);
@@ -1483,18 +1456,14 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus: request
   // A single-character record reports through the same exact progress contract so its hero
   // can restore hints on completion and withdraw them on Reset, just like a whole word.
   const [singleProgress, setSingleProgress] = useState<PracticeProgress>();
-  // Practice character positions share one drawer selection. Opening Strokes/Decomposition/
-  // Etymology and then moving to another character keeps that tab open; Recall still locks it.
-  // Usage shows the same single drawer for the dropdown's character, so it shares the choice.
+  // Keep the remembered panel owner shared across word positions. Record cards offer
+  // Strokes here; the host owns the separate Decomposition/Etymology faces. Recall locks
+  // the panel without changing this remembered choice.
   const [wordPanel, setWordPanel] = useRememberedChoice<PracticePanel>('tutor-practice-panel', '', ['', 'strokes', 'decomposition', 'etymology']);
   // The shared word drawer is owned here rather than by its hidden sibling writers. Apply the
   // same direct-Trace default after this hook has loaded the remembered choice, just once.
-  const openWordStrokesOnEntry = useRef(Boolean(isWord && embedded?.view === 'practice' && mode !== 'recall'));
+  const openWordStrokesOnEntry = useRef(Boolean(isWord && embedded.view === 'practice' && mode !== 'recall'));
   useEffect(() => { if (openWordStrokesOnEntry.current) setWordPanel('strokes'); }, []); // eslint-disable-line react-hooks/exhaustive-deps
-  // The shared detail window owns the trail: a link followed inside this page (a
-  // Decomposition part) is recorded by the window itself, so the chain back through
-  // Practice to the originating card stays intact and the Back dropdown can offer it.
-  useWorkspace().catalogVersion;
   const requestedForm = family ? radicalForm(family, variant) : undefined;
   const radicalSelection = requestedForm?.character === character ? requestedForm : undefined;
   const familyId = radicalSelection ? family : radicalForms(character).length === 1 ? radicalForms(character)[0]?.family.id : undefined;
@@ -1514,34 +1483,18 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus: request
   // the same translation the reference detail card shows (e.g. 訁 follows 讠/言).
   const variantMeaning = familyId ? radicalVariantMeaning(character, ownInfo.meaning, familyId) : null;
   const info = fallback ? { ...ownInfo, reading: fallback.pinyin, speech: fallback.spoken, ...(fallback.meaning ? { meaning: `${fallback.meaning}; component form of ${fallback.headingGlyph}` } : {}) } : variantMeaning ? { ...ownInfo, meaning: variantMeaning } : ownInfo;
-  // A character keeps its own translation (never a word's); plainCharacter still decides
-  // whether the separate "HSK word" line repeats a reading already shown.
-  const plainCharacter = fact?.kind === 'Character' && !fallback && !variantMeaning && !cardReadingSplit(character, fact.pinyin, fact.meaning);
-  const practiceMeaning = info.meaning;
   // The progress card follows the library's authored first-sense rule, not the
   // full primary-reading translation retained by the heading and print sheet.
   const progressMeaning = glyphLead(fact?.kind ?? 'Character', character, info.reading, info.meaning).lead;
-  const wordReadingShown = plainCharacter && Boolean(fact?.word) && info.reading.split('/').some(part => part.trim().normalize('NFC') === fact?.word?.pinyin.trim().normalize('NFC'));
   // Glyphs such as 丷 have both a Characters and a Components record; Practice is per glyph,
   // so it labels the record the learner opened it from (the Components tab), not a guess.
-  const openedFromComponents = embedded ? embedded.component === true : (() => { const origin = practiceOrigin(); if (!origin) return false; const url = new URL(origin, 'http://x'); return url.pathname === '/characters' && url.searchParams.get('tab') === 'Components'; })();
+  const openedFromComponents = embedded.component === true;
   // Pure component forms live only in the Components library; label them as the library does
   // (exact record membership, never shape) so Practice and the detail card agree.
   const kindLabel = pureComponentForm(character) || openedFromComponents ? 'Component' : info.label;
-  const reading = info.reading?.split(' / ')[0] || null;
-  const recording = info.speech ? characterRecording(info.speech, reading) : null;
-  const audioAvailable = usePronunciationAvailability(Boolean(recording), reading);
-  const listen = async () => { if (info.speech) setAudioError(Boolean(await playCharacter(info.speech, preferences.slow, reading))); };
-  // A single character in a simplified/traditional group (Include traditional on) shows
-  // both form tiles instead of one large glyph, like the detail card; each tile opens
-  // Practice for that exact form. Word practice keeps its own character picker.
-  // Component forms (opened from Components, or existing only there) group within Components
-  // records, so their tiles show component ranks; ordinary characters group within Characters.
+  // Use the existing exact library membership for progress-card script metadata.
+  // The host owns all script/family form selection UI.
   const scriptKind = openedFromComponents || pureComponentForm(character) || scriptFormRecords(character).length < 2 ? 'Components' : 'Characters';
-  // Component forms also offer their radical-family card forms (刀 刂 ⺈, component-families.ts),
-  // independent of the Traditional preference, matching the Components card and details.
-  const componentCardTiles = scriptKind === 'Components' && (openedFromComponents || pureComponentForm(character));
-  const scriptTiles = !isWord && (componentCardTiles ? cardFormRecords(character, 'Components', preferences.includeTraditional).length > 1 : preferences.includeTraditional && scriptFormRecords(character, scriptKind).length > 1);
   // Traditional pill follows the exact practised record, not the first glyph-index hit
   // (門 resolves to its Common radical record there): a radical family form is
   // Traditional when it is the family's historical Kangxi heading (same rule as the
@@ -1569,28 +1522,12 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus: request
   // stroke sequence stays one group.
   const showEnrichment = Boolean(enrichment);
   const recall = mode === 'recall';
-  // Form switch (right side of the title card): radical-family forms, or script/component
-  // card forms when there is more than one; a simplified-only record shows no tiles.
-  // Words have no traditional records yet, so word practice never shows tiles.
-  // A one-form radical family shows no switch: the title's single hanzi already is that form.
-  const familyForms = familyId ? radicalFamily(familyId) : undefined;
-  const forms = isWord ? undefined
-    : familyId ? familyForms && orderedRadicalForms(familyForms).length > 1 ? <RadicalForms familyId={familyId} selectedKey={radicalSelection?.key ?? radicalForms(character).find(match => match.family.id === familyId)?.form.key} destination="practice" mode={mode} hideLabel layout="switch" hideGlyph={recall}/> : undefined
-    : scriptTiles ? <ScriptForms glyph={character} kind={scriptKind} destination="practice" mode={mode} hideLabel grouping={componentCardTiles ? 'card' : 'script'} layout="switch" hideGlyph={recall}/>
-    : undefined;
-  const characterReading = info.speech && isMultiReading(info.reading)
-    ? <MultiReadingSpeakers spoken={info.speech} reading={info.reading} variant="practice" prefix={info.componentName ? 'Component name · ' : undefined} onError={message => setAudioError(Boolean(message))}/>
-    : <>{info.reading ? <span className="pinyin">{info.componentName ? `Component name · ${info.reading}` : info.reading}</span> : <span className="pinyin">{info.readingFallback}</span>}<Button variant="ghost" size="icon" className={`practice-listen${audioAvailable ? '' : ' audio-tts-only'}`} disabled={!audioAvailable} aria-label={audioAvailable ? `Listen to ${character}` : `No audio available for ${character}`} title={audioAvailable ? recording ? 'Listen to pronunciation' : 'Mandarin speech · no recording for this character' : undefined} onClick={listen}><AudioPlaybackIcon text={info.speech} reading={reading}/></Button></>;
-  // Rank (for glyphs) or HSK/identity pills (for words) lead the top row before the kind pill,
-  // reusing UsageLabel and WordIdentityPills so Practice matches the library and detail cards.
-  // Traditional is named by the form switch when shown, so its pill appears only without tiles.
+  // Progress rank follows the exact library/family of the hosted record.
   const rankKind: LibraryKind = familyId ? 'Radicals' : openedFromComponents || pureComponentForm(character) ? 'Components' : 'Characters';
   const rankEntry = familyId
     ? libraryEntries('Radicals').find(entry => entry.kangxiIndex === familyId)
     : libraryEntries(rankKind).find(entry => entry.hanzi === character);
   const practiceRank = usageOrder.loaded && rankEntry ? usageRank(rankEntry, rankKind, preferences.includeTraditional, kindRankSource(rankKind, preferences.rankSource)) : null;
-  const characterPills = <span className="practice-pills">{practiceRank != null && <UsageLabel rank={practiceRank} kind={rankKind} source={kindRankSource(rankKind, preferences.rankSource)} glyph={character} includeTraditional={preferences.includeTraditional} compact/>}{traditionalPill && !forms && <HintPill className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</HintPill>}{radId ? <HintPill className="word-hsk-id" title="Official Kangxi radical index">Radical #{radId}</HintPill> : <span className="practice-kind">{kindLabel}</span>}</span>;
-  const wordPills = wordFact ? <span className="practice-pills"><WordIdentityPills word={wordFact}/></span> : undefined;
   const strip = wordChars.length > 1 ? (focusTile: ((word: ProgressTileWord) => ReactNode) | null) => <WordCharacterStrip characters={wordChars} repeats={repeats} focus={focus} hideGlyphs={recall} mode={mode} progress={wordProgress} onSelect={setCharacter} focusTile={focusTile} onError={message => setAudioError(Boolean(message))}/> : undefined;
   // Repeated characters (爸爸…): how often each distinct character occurs, for the "×2" badge.
   const repeatUnit = wordFact && vocabularyKind(wordFact) === 'word' ? 'word' : hanChars.length !== rawChars.length || textChars.length > 4 ? 'sentence' : 'word';
@@ -1603,26 +1540,17 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus: request
       ? wordChars.filter((glyph, index) => { const p = wordProgress[index]; return Boolean(p && p.mode === 'recall' && p.character === glyph && p.total && p.start >= p.total); }).join('')
       : singleProgress?.mode === 'recall' && singleProgress.character === character && singleProgress.total > 0 && singleProgress.start >= singleProgress.total ? character : ''
     : '';
-  const onRecallRevealed = embedded?.onRecallRevealed;
+  const onRecallRevealed = embedded.onRecallRevealed;
   useEffect(() => { onRecallRevealed?.(recallRevealed); }, [recallRevealed]); // eslint-disable-line react-hooks/exhaustive-deps
-  const pairing = usePhrasePairing(initialCharacter, wordFact?.pinyin, isWord && !recall, true);
-  const titleText = isWord ? initialCharacter : shownGlyph(character);
-  const recallComplete = recall && recallHeadwordComplete(titleText, recallRevealed);
-  // Details belongs to the writing footer, not the quick-card popup. Keep explicit
-  // component/family identities; otherwise use the exact recorded glyph destination.
-  const detailGlyph = rankEntry && (family || openedFromComponents || pureComponentForm(character))
-    ? { tab: rankKind, id: rankEntry.id, ...(radicalSelection ? { variant: radicalSelection.key } : {}) }
-    : libraryDestination(character, preferences.includeTraditional);
-  const ownDecomposition = characterDecompositionPanel(character, enrichment);
   // Every multi-character vocabulary record (word, phrase or idiom) practises one character at
   // a time, and its Strokes | Decomposition | Etymology drawer always belongs to that ONE
   // character (the strip / character selector above the square picks it) — never a list of
   // all characters. Words keep every character's writer mounted (hidden) so progress survives
   // switching; phrases and idioms can be long sentences, so they mount only the selected
   // character and restore its progress from `wordProgress`.
-  const perCharacterWord = embedded?.word && isWord ? embedded.word : undefined;
+  const perCharacterWord = embedded.word && isWord ? embedded.word : undefined;
   const keepWriters = perCharacterWord ? vocabularyKind(perCharacterWord) === 'word' : false;
-  const writing = perCharacterWord && embedded ? <div className="word-character-guides">{wordChars.map((glyph, index) => {
+  const writing = perCharacterWord ? <div className="word-character-guides">{wordChars.map((glyph, index) => {
     const selected = index === focus;
     if (!selected && !keepWriters) return null;
     return <section key={`${glyph}-${index}`} className="word-character-guide" data-character={glyph} aria-label={`Character ${index + 1}: ${glyph}`} hidden={!selected}>
@@ -1631,13 +1559,13 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus: request
         onResetAll={selected ? resetAll : undefined} resetSignal={resetAllVersion}
         characterNav={selected && wordChars.length > 1 ? { hasPrev: focus > 0, hasNext: focus < wordChars.length - 1, onPrev: () => setCharacter(Math.max(0, focus - 1)), onNext: () => setCharacter(Math.min(wordChars.length - 1, focus + 1)) } : undefined}/>
     </section>;
-  })}</div> : <WritingPractice inferredQuery={embedded?.inferredQuery} view={embedded?.view} etymology={embedded?.etymology ?? null} cardKey={embedded?.cardKey} decomposition={embedded ? embedded.decomposition : ownDecomposition} key={isWord ? focus : undefined} resetSignal={resetAllVersion} character={character} enrichment={showEnrichment ? enrichment : null} groupingSource={groupingSource} radicalSelection={radicalSelection} mode={mode} onModeChange={onModeChange} strip={strip} savedProgress={isWord ? wordProgress[focus] : undefined} onProgress={isWord ? progress => setWordProgress(prev => ({ ...prev, [focus]: progress })) : setSingleProgress} onResetAll={isWord ? resetAll : undefined} characterNav={wordChars.length > 1 ? { hasPrev: focus > 0, hasNext: focus < wordChars.length - 1, onPrev: () => setCharacter(Math.max(0, focus - 1)), onNext: () => setCharacter(Math.min(wordChars.length - 1, focus + 1)) } : undefined} progressInk={isWord ? undefined : practiceInk} fact={isWord ? undefined : { identity: <>{traditionalPill && <HintPill className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</HintPill>}{radId && <RadicalPill number={radId} title="Sourced Kangxi radical identity"/>}</>, meaning: progressMeaning || undefined, rank: practiceRank != null ? <UsageLabel rank={practiceRank} kind={rankKind} source={kindRankSource(rankKind, preferences.rankSource)} glyph={character} includeTraditional={preferences.includeTraditional} compact/> : undefined }} reading={!isWord && info.speech && info.reading ? { spoken: info.speech, reading: info.reading, onError: message => setAudioError(Boolean(message)) } : undefined}/>;
+  })}</div> : <WritingPractice inferredQuery={embedded.inferredQuery} view={embedded.view} etymology={embedded.etymology} cardKey={embedded.cardKey} decomposition={embedded.decomposition} key={isWord ? focus : undefined} resetSignal={resetAllVersion} character={character} enrichment={showEnrichment ? enrichment : null} groupingSource={groupingSource} radicalSelection={radicalSelection} mode={mode} onModeChange={onModeChange} strip={strip} savedProgress={isWord ? wordProgress[focus] : undefined} onProgress={isWord ? progress => setWordProgress(prev => ({ ...prev, [focus]: progress })) : setSingleProgress} onResetAll={isWord ? resetAll : undefined} characterNav={wordChars.length > 1 ? { hasPrev: focus > 0, hasNext: focus < wordChars.length - 1, onPrev: () => setCharacter(Math.max(0, focus - 1)), onNext: () => setCharacter(Math.min(wordChars.length - 1, focus + 1)) } : undefined} progressInk={isWord ? undefined : practiceInk} fact={isWord ? undefined : { identity: <>{traditionalPill && <HintPill className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</HintPill>}{radId && <RadicalPill number={radId} title="Sourced Kangxi radical identity"/>}</>, meaning: progressMeaning || undefined, rank: practiceRank != null ? <UsageLabel rank={practiceRank} kind={rankKind} source={kindRankSource(rankKind, preferences.rankSource)} glyph={character} includeTraditional={preferences.includeTraditional} compact/> : undefined }} reading={!isWord && info.speech && info.reading ? { spoken: info.speech, reading: info.reading, onError: message => setAudioError(Boolean(message)) } : undefined}/>;
   const printSheet = sheet && <PracticeSheet text={initialCharacter} pinyin={wordFact?.pinyin ?? info.reading} meaning={wordFact?.meaning ?? info.meaning} kind={wordFact ? vocabularyKind(wordFact) : rankKind} onClose={() => setSheet(false)}/>;
   // Record card: no heading of its own (the card's hero is shared by Details and Practice).
   // The practice scope class keeps every writing style; the footer row is the card's own.
   // Print sheet (then the card's Find similar) ends every Trace | Recall row under this practice.
-  const rowActions = <><PracticePrintButton onPrint={() => setSheet(true)}/>{embedded?.rowActions}</>;
-  if (embedded) return <PracticeRowActions.Provider value={rowActions}>
+  const rowActions = <><PracticePrintButton onPrint={() => setSheet(true)}/>{embedded.rowActions}</>;
+  return <PracticeRowActions.Provider value={rowActions}>
     <div className="practice-page-content practice-embedded">
       {embedded.view === 'practice' && audioError && <p role="status" className="meaning-missing">Audio isn’t available in this browser.</p>}
       <div className="practice-layout practice-layout-single">{writing}</div>
@@ -1645,24 +1573,6 @@ export function StrokesPage({ embedded, initialCharacter = '我', focus: request
     <PracticeFooterRow>{embedded.footer}</PracticeFooterRow>
     {printSheet}
   </PracticeRowActions.Provider>;
-  return <PracticeRowActions.Provider value={rowActions}><div className="page-enter practice-page-content">
-    <SentenceHints backLabel={recall ? 'Practice' : `Practice (${isWord ? initialCharacter : character})`}>
-      <PracticeHeader glyphBadge={!isWord && substituteInk && !recall ? <RadicalSubstituteHint familyId={familyId}/> : undefined} glyph={titleText} glyphNode={recall && !recallComplete ? undefined : <PracticeTitleGlyphs text={titleText} word={wordFact} pairing={pairing} isWord={isWord}/>} glyphClassName={isWord ? 'card-ink-character' : `${practiceInk}${script === 'Traditional' ? ' traditional-character' : ''}`} hideGlyph={recall && !recallComplete} revealed={recallRevealed}
-        reading={isWord ? <WordReading word={wordFact} pinyin={pairing.pinyinText} onError={setAudioError}/> : characterReading}
-        meaning={isWord ? wordFact?.meaning || <span className="meaning-missing">Word practice</span> : fact?.word && fact.word.meaning !== info.meaning && !wordReadingShown ? <>{practiceMeaning ? <MeaningText text={practiceMeaning}/> : <span className="meaning-missing">No English meaning recorded yet</span>}<span className="practice-hsk-word">HSK word{fact.word.pinyin !== info.reading ? <> (<span className="pinyin">{fact.word.pinyin}</span>)</> : null}: {fact.word.meaning}</span></> : practiceMeaning || <span className="meaning-missing">No English meaning recorded yet</span>}
-        pills={isWord ? wordPills : characterPills} forms={forms}
-        after={audioError ? <p role="status" className="meaning-missing">Audio isn’t available in this browser.</p> : undefined}/>
-    </SentenceHints>
-    {!isWord && !recall && <ComponentFormReference glyph={character}/>}
-    {/* One centred column: the breakdown no longer has its own column but opens in the Strokes
-        panel's drawer via the Decomposition pill (never for radical practice, which has none). */}
-    <div className="practice-layout practice-layout-single">{writing}
-      {/* Footer action row: the link back to the record's details. */}
-      <PracticeFooterRow>
-        {isWord ? wordFact && <CardDetailsAction hanzi={initialCharacter} renderLink={content => <Link to="/vocabulary" search={{ tab: vocabularyKind(wordFact), word: wordFact.id }}>{content}</Link>}/>
-          : detailGlyph && <CardDetailsAction hanzi={character} renderLink={content => <Link to="/characters" search={detailGlyph}>{content}</Link>}/>}
-      </PracticeFooterRow>
-      {printSheet}</div></div></PracticeRowActions.Provider>;
 }
 
 // Word practice's character strip, inside the writing card under the mode tabs.
@@ -1769,29 +1679,4 @@ function WordCharacterStrip({ characters, repeats, focus, hideGlyphs, mode, prog
       </PopoverContent>
     </Popover>
   </div>;
-}
-
-// The practised word's own reading and speaker: the word's recorded audio first, then the
-// shared pronunciation pipeline (src/lib/audio.ts) for that exact word reading.
-/** The Practice "Write <glyph>" headword: reciprocal hanzi ↔ pinyin hover pairing for
- *  multi-character words/phrases, plus quick-card targets when Glyph quick cards are on. */
-function PracticeTitleGlyphs({ text, word, pairing, isWord }: { text: string; word: (typeof words)[number] | undefined; pairing: ReturnType<typeof usePhrasePairing>; isWord: boolean }) {
-  const hints = useLessonHints();
-  const phrase = word ? vocabularyKind(word) === 'phrase' || vocabularyKind(word) === 'idiom' : isWord;
-  const own = word ? toSentenceWord(word) : null;
-  const contexts = useMemo(() => (hints?.enabled && phrase ? hints.wordsFor(text, false, text, pairing.wordGuard) : null), [hints, phrase, text, pairing.wordGuard]);
-  const chars = Array.from(text);
-  if (!isWord) return hints?.enabled && isHanziChar(text) ? <HintChar glyph={text} word={own}/> : <>{text}</>;
-  if (!hints?.enabled) return <>{chars.map(pairing.glyph)}</>;
-  return <>{chars.map((ch, i) => isHanziChar(ch)
-    ? <HintChar key={i} glyph={ch} word={phrase ? contexts?.[i] ?? null : own} {...pairing.glyphProps(i)}/>
-    : pairing.glyph(ch, i))}</>;
-}
-
-function WordReading({ word, pinyin, onError }: { word: (typeof words)[number] | undefined; pinyin?: ReactNode; onError: (failed: boolean) => void }) {
-  const { preferences } = useWorkspace();
-  const request = word ? { ...characterAudioRequest(word.hanzi, word.pinyin), audio: word.audio ?? null } : null;
-  const available = usePronunciationAvailability(Boolean(request && audioCandidates(request).some(candidate => candidate.kind === 'recording')), word?.pinyin, request?.text);
-  if (!word || !request) return null;
-  return <><span className="pinyin">{pinyin ?? word.pinyin}</span><Button variant="ghost" size="icon" className={`practice-listen${available ? '' : ' audio-tts-only'}`} disabled={!available} aria-label={available ? `Listen to ${word.hanzi}` : `No audio available for ${word.hanzi}`} title={available ? 'Listen to pronunciation' : undefined} onClick={async () => onError(Boolean(audioMessage(await playPronunciation(request, preferences.slow))))}><AudioPlaybackIcon text={request.text} reading={request.reading}/></Button></>;
 }
