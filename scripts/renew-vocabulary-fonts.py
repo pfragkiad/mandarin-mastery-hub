@@ -10,7 +10,7 @@ import io
 import json
 from pathlib import Path
 import re
-from vocabulary_font_css import candidate_order, group_vocabulary_faces, points, unicode_range, vocabulary_faces
+from vocabulary_font_css import FACE, candidate_order, group_vocabulary_faces, points, unicode_range, vocabulary_faces
 
 ROOT = Path(__file__).resolve().parents[1]
 DIRECTORY = ROOT / 'public/fonts/vocabulary-renewal'
@@ -83,8 +83,19 @@ def verify(css, manifest, cache=None):
         expected = set(manifest['approvedKaiFallback']['codepoints']) if family.endswith('Kai') else set()
         assert han - covered == expected, family + ' effective coverage changed'
         print(f'{family}: {len(han - covered)} effective missing points ({len(expected)} explicitly approved fallback)')
-    fallback = set().union(*(points(row['unicodeRange']) & points(records[row['url']]['cmapRange']) for row in manifest['fallbackSources']))
+    fallback = set()
+    fallback_faces = []
+    for face in FACE.finditer(css):
+        if "font-family: 'Tutor Rare Han'" not in face[0]:
+            continue
+        url = re.search(r"url\(['\"]?([^'\")]+)", face[0])[1]
+        selected = points(re.search(r'unicode-range:\s*([^;]+);', face[0])[1])
+        fallback_faces.append((url, selected))
+        if url in records:
+            fallback |= selected & points(records[url]['cmapRange'])
     assert set(manifest['approvedKaiFallback']['codepoints']) <= fallback, 'Existing Rare Han fallback lost coverage'
+    candidates = [[cp, list(dict.fromkeys(url for url, selected in reversed(fallback_faces) if cp in selected))] for cp in manifest['approvedKaiFallback']['codepoints']]
+    assert sha(json.dumps(candidates, separators=(',', ':')).encode()) == manifest['fallbackCandidateOrderSha256'], 'Existing fallback priority changed'
 
 
 def rebuild(source_font, manifest):
