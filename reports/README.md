@@ -1,5 +1,11 @@
 # Audit and review reports
 
+[Loading batch 2 — Catalogue and usage demand](frontend-loading-batch-2.md)
+records the route/interaction loading split, first-click rare-Han browser speech,
+controlled cold-load savings and preservation of the newer Lovable hint-ref fix.
+[Verification data](frontend-loading-batch-2.json) includes exact source
+fingerprints, loading-state/deep-link checks and existing test limitations.
+
 [Published frontend checks and loading batch 1](frontend-loading-batch-1.md)
 closes the earlier 16-font CDN access check, distinguishes CSS-only from effective
 vocabulary font coverage, and records the lesson-reference loading boundary with

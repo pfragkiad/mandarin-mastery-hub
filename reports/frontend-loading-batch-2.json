@@ -1,0 +1,961 @@
+{
+  "baseline": "0265c238f",
+  "implementation": "51db2b549",
+  "combinedCommit": "924723462",
+  "preservedLovableCommit": "1ec3e4d81",
+  "method": {
+    "origin": "http://127.0.0.1:4173",
+    "browser": "Chrome via pinned Playwright 1.58.2",
+    "viewport": "1280 x 1000",
+    "httpCacheDisabled": true,
+    "serviceWorkersBypassed": true,
+    "compression": "Compiled Cloudflare worker with local static-text Brotli quality 5 adapter. Recorded response bytes include headers. These are local byte measurements, not live gzip savings or mobile timings.",
+    "fonts": "Uploaded CDN assets deliberately return 503 in this local adapter; no new live CDN verification or font-performance claim.",
+    "settling": "Start and Recall were remeasured alone until every Script/Fetch request completed. The old Recall baseline was incomplete, so its transfer delta is excluded. Start random record IDs are not an order comparison."
+  },
+  "coldLoads": [
+    {
+      "name": "preferences",
+      "route": "/preferences",
+      "status": 200,
+      "ready": true,
+      "cards": 0,
+      "pageErrors": [],
+      "beforeFetch": {
+        "requests": 13,
+        "wireBytes": 1807767,
+        "errors": 0
+      },
+      "afterFetch": {
+        "requests": 2,
+        "wireBytes": 31499,
+        "errors": 0
+      },
+      "completeBefore": true,
+      "completeAfter": true,
+      "comparableTransfer": true,
+      "avoidedRecordedFetchBytes": 1776268,
+      "removedFetchUrls": [
+        "/data/catalog.json",
+        "/data/character-meaning-normalizations.json",
+        "/data/character-variants-v1.4.0.json",
+        "/data/characters.json",
+        "/data/components.json",
+        "/data/radical-identities.json",
+        "/data/radical-strokes.json",
+        "/data/radicals.json",
+        "/data/strokes.json",
+        "/data/translation-sense-leads.json",
+        "/data/usage-order.json"
+      ],
+      "addedFetchUrls": [],
+      "entryIdsEqual": true,
+      "entryIds": [],
+      "lessonReferenceRequests": 0
+    },
+    {
+      "name": "lessons-index",
+      "route": "/lessons",
+      "status": 200,
+      "ready": true,
+      "cards": 0,
+      "pageErrors": [],
+      "beforeFetch": {
+        "requests": 12,
+        "wireBytes": 1807041,
+        "errors": 0
+      },
+      "afterFetch": {
+        "requests": 1,
+        "wireBytes": 30773,
+        "errors": 0
+      },
+      "completeBefore": true,
+      "completeAfter": true,
+      "comparableTransfer": true,
+      "avoidedRecordedFetchBytes": 1776268,
+      "removedFetchUrls": [
+        "/data/catalog.json",
+        "/data/character-meaning-normalizations.json",
+        "/data/character-variants-v1.4.0.json",
+        "/data/characters.json",
+        "/data/components.json",
+        "/data/radical-identities.json",
+        "/data/radical-strokes.json",
+        "/data/radicals.json",
+        "/data/strokes.json",
+        "/data/translation-sense-leads.json",
+        "/data/usage-order.json"
+      ],
+      "addedFetchUrls": [],
+      "entryIdsEqual": true,
+      "entryIds": [],
+      "lessonReferenceRequests": 0
+    },
+    {
+      "name": "sound-chart",
+      "route": "/pinyin",
+      "status": 200,
+      "ready": true,
+      "cards": 0,
+      "pageErrors": [],
+      "beforeFetch": {
+        "requests": 12,
+        "wireBytes": 1807041,
+        "errors": 0
+      },
+      "afterFetch": {
+        "requests": 1,
+        "wireBytes": 30773,
+        "errors": 0
+      },
+      "completeBefore": true,
+      "completeAfter": true,
+      "comparableTransfer": true,
+      "avoidedRecordedFetchBytes": 1776268,
+      "removedFetchUrls": [
+        "/data/catalog.json",
+        "/data/character-meaning-normalizations.json",
+        "/data/character-variants-v1.4.0.json",
+        "/data/characters.json",
+        "/data/components.json",
+        "/data/radical-identities.json",
+        "/data/radical-strokes.json",
+        "/data/radicals.json",
+        "/data/strokes.json",
+        "/data/translation-sense-leads.json",
+        "/data/usage-order.json"
+      ],
+      "addedFetchUrls": [],
+      "entryIdsEqual": true,
+      "entryIds": [],
+      "lessonReferenceRequests": 0
+    },
+    {
+      "name": "tone-quiz",
+      "route": "/pinyin/tone-quiz",
+      "status": 200,
+      "ready": true,
+      "cards": 0,
+      "pageErrors": [],
+      "beforeFetch": {
+        "requests": 12,
+        "wireBytes": 1807041,
+        "errors": 0
+      },
+      "afterFetch": {
+        "requests": 1,
+        "wireBytes": 30773,
+        "errors": 0
+      },
+      "completeBefore": true,
+      "completeAfter": true,
+      "comparableTransfer": true,
+      "avoidedRecordedFetchBytes": 1776268,
+      "removedFetchUrls": [
+        "/data/catalog.json",
+        "/data/character-meaning-normalizations.json",
+        "/data/character-variants-v1.4.0.json",
+        "/data/characters.json",
+        "/data/components.json",
+        "/data/radical-identities.json",
+        "/data/radical-strokes.json",
+        "/data/radicals.json",
+        "/data/strokes.json",
+        "/data/translation-sense-leads.json",
+        "/data/usage-order.json"
+      ],
+      "addedFetchUrls": [],
+      "entryIdsEqual": true,
+      "entryIds": [],
+      "lessonReferenceRequests": 0
+    },
+    {
+      "name": "home-device",
+      "route": "/",
+      "status": 200,
+      "ready": true,
+      "cards": 10,
+      "pageErrors": [],
+      "beforeFetch": {
+        "requests": 26,
+        "wireBytes": 6555530,
+        "errors": 0
+      },
+      "afterFetch": {
+        "requests": 26,
+        "wireBytes": 6555530,
+        "errors": 0
+      },
+      "completeBefore": true,
+      "completeAfter": true,
+      "comparableTransfer": true,
+      "avoidedRecordedFetchBytes": 0,
+      "removedFetchUrls": [],
+      "addedFetchUrls": [],
+      "entryIdsEqual": null,
+      "entryIds": null,
+      "lessonReferenceRequests": 0
+    },
+    {
+      "name": "vocabulary-device",
+      "route": "/vocabulary?tab=word",
+      "status": 200,
+      "ready": true,
+      "cards": 10,
+      "pageErrors": [],
+      "beforeFetch": {
+        "requests": 27,
+        "wireBytes": 7655799,
+        "errors": 0
+      },
+      "afterFetch": {
+        "requests": 26,
+        "wireBytes": 6998080,
+        "errors": 0
+      },
+      "completeBefore": true,
+      "completeAfter": true,
+      "comparableTransfer": true,
+      "avoidedRecordedFetchBytes": 657719,
+      "removedFetchUrls": [
+        "/data/usage-order.json"
+      ],
+      "addedFetchUrls": [],
+      "entryIdsEqual": true,
+      "entryIds": [
+        "b9ae6bdc-ce00-41d3-921f-ba24971fea05",
+        "57e9db8b-b309-49f7-bb8e-893c2a1e59eb",
+        "b8a2c1ac-66c9-424f-bb24-8a691784f6af",
+        "cd93eabd-f367-4967-965d-515344db1fb9",
+        "4acf54bb-a35e-41cf-8844-51c11d4af89f",
+        "4f85f3b3-2661-4ce9-8235-1a7ca5775bd9",
+        "033ca5f9-d88d-48f2-8b2e-abffbbc2e727",
+        "bf50756d-9e5c-4430-9164-f8e84b571bf3",
+        "b7339cc1-0af4-43f5-b7de-90ce791e5444",
+        "34bcd925-9a55-49c7-a8e4-3cfe88126e14"
+      ],
+      "lessonReferenceRequests": 0
+    },
+    {
+      "name": "vocabulary-web",
+      "route": "/vocabulary?tab=word",
+      "status": 200,
+      "ready": true,
+      "cards": 10,
+      "pageErrors": [],
+      "beforeFetch": {
+        "requests": 27,
+        "wireBytes": 7655799,
+        "errors": 0
+      },
+      "afterFetch": {
+        "requests": 26,
+        "wireBytes": 6998080,
+        "errors": 0
+      },
+      "completeBefore": true,
+      "completeAfter": true,
+      "comparableTransfer": true,
+      "avoidedRecordedFetchBytes": 657719,
+      "removedFetchUrls": [
+        "/data/usage-order.json"
+      ],
+      "addedFetchUrls": [],
+      "entryIdsEqual": true,
+      "entryIds": [
+        "b9ae6bdc-ce00-41d3-921f-ba24971fea05",
+        "57e9db8b-b309-49f7-bb8e-893c2a1e59eb",
+        "b8a2c1ac-66c9-424f-bb24-8a691784f6af",
+        "cd93eabd-f367-4967-965d-515344db1fb9",
+        "4acf54bb-a35e-41cf-8844-51c11d4af89f",
+        "4f85f3b3-2661-4ce9-8235-1a7ca5775bd9",
+        "033ca5f9-d88d-48f2-8b2e-abffbbc2e727",
+        "bf50756d-9e5c-4430-9164-f8e84b571bf3",
+        "b7339cc1-0af4-43f5-b7de-90ce791e5444",
+        "34bcd925-9a55-49c7-a8e4-3cfe88126e14"
+      ],
+      "lessonReferenceRequests": 0
+    },
+    {
+      "name": "vocabulary-print",
+      "route": "/vocabulary?tab=word",
+      "status": 200,
+      "ready": true,
+      "cards": 10,
+      "pageErrors": [],
+      "beforeFetch": {
+        "requests": 27,
+        "wireBytes": 7655799,
+        "errors": 0
+      },
+      "afterFetch": {
+        "requests": 26,
+        "wireBytes": 6998080,
+        "errors": 0
+      },
+      "completeBefore": true,
+      "completeAfter": true,
+      "comparableTransfer": true,
+      "avoidedRecordedFetchBytes": 657719,
+      "removedFetchUrls": [
+        "/data/usage-order.json"
+      ],
+      "addedFetchUrls": [],
+      "entryIdsEqual": true,
+      "entryIds": [
+        "b9ae6bdc-ce00-41d3-921f-ba24971fea05",
+        "57e9db8b-b309-49f7-bb8e-893c2a1e59eb",
+        "b8a2c1ac-66c9-424f-bb24-8a691784f6af",
+        "cd93eabd-f367-4967-965d-515344db1fb9",
+        "4acf54bb-a35e-41cf-8844-51c11d4af89f",
+        "4f85f3b3-2661-4ce9-8235-1a7ca5775bd9",
+        "033ca5f9-d88d-48f2-8b2e-abffbbc2e727",
+        "bf50756d-9e5c-4430-9164-f8e84b571bf3",
+        "b7339cc1-0af4-43f5-b7de-90ce791e5444",
+        "34bcd925-9a55-49c7-a8e4-3cfe88126e14"
+      ],
+      "lessonReferenceRequests": 0
+    },
+    {
+      "name": "characters-device",
+      "route": "/characters?tab=Characters",
+      "status": 200,
+      "ready": true,
+      "cards": 10,
+      "pageErrors": [],
+      "beforeFetch": {
+        "requests": 16,
+        "wireBytes": 2157536,
+        "errors": 0
+      },
+      "afterFetch": {
+        "requests": 16,
+        "wireBytes": 2157536,
+        "errors": 0
+      },
+      "completeBefore": true,
+      "completeAfter": true,
+      "comparableTransfer": true,
+      "avoidedRecordedFetchBytes": 0,
+      "removedFetchUrls": [],
+      "addedFetchUrls": [],
+      "entryIdsEqual": true,
+      "entryIds": [
+        "Characters:的",
+        "Characters:一",
+        "Characters:是",
+        "Characters:不",
+        "Characters:了",
+        "Characters:在",
+        "Characters:人",
+        "Characters:有",
+        "Characters:我",
+        "Characters:他"
+      ],
+      "lessonReferenceRequests": 0
+    },
+    {
+      "name": "character-recall",
+      "route": "/characters?tab=Characters&id=Characters%3A%E5%AD%A6&card=practice&mode=recall",
+      "status": 200,
+      "ready": true,
+      "cards": 10,
+      "pageErrors": [],
+      "beforeFetch": {
+        "requests": 34,
+        "wireBytes": 2157536,
+        "errors": 0
+      },
+      "afterFetch": {
+        "requests": 39,
+        "wireBytes": 10424609,
+        "errors": 0
+      },
+      "completeBefore": false,
+      "completeAfter": true,
+      "comparableTransfer": false,
+      "avoidedRecordedFetchBytes": null,
+      "removedFetchUrls": [],
+      "addedFetchUrls": [
+        "/data/character-enrichment/5b78.json",
+        "/data/etymology/glyphs/004e.json",
+        "/data/etymology/wiktionary/glyphs/005b.json",
+        "/data/hanzi-writer-data/5b78.json",
+        "/data/stroke-names/supplements.json"
+      ],
+      "entryIdsEqual": true,
+      "entryIds": [
+        "Characters:多",
+        "Characters:经",
+        "Characters:么",
+        "Characters:去",
+        "Characters:法",
+        "Characters:学",
+        "Characters:如",
+        "Characters:都",
+        "Characters:同",
+        "Characters:现"
+      ],
+      "lessonReferenceRequests": 0
+    }
+  ],
+  "sourceFiles": {
+    "public/data/catalog.json": {
+      "checkoutBytes": 8864221,
+      "gzip6Bytes": 836740,
+      "utf8CrlfToLfSha256": "ab38abf6d6a5b0ec9bfb87067c88f7f3239914aaec2a12e566355713a3df6572",
+      "unchangedFromBaselineAfterNewlineCanonicalization": true
+    },
+    "public/data/characters.json": {
+      "checkoutBytes": 1125988,
+      "gzip6Bytes": 263165,
+      "utf8CrlfToLfSha256": "7f1ba7ef5b182e8856091fe5fba560c8656f1b19073774a036391cf88b4c2f01",
+      "unchangedFromBaselineAfterNewlineCanonicalization": true
+    },
+    "public/data/usage-order.json": {
+      "checkoutBytes": 4956689,
+      "gzip6Bytes": 970191,
+      "utf8CrlfToLfSha256": "e7b4fe65a8dbea5478a845a587d46fe597c7128e613e4705ebd6c12119b189f7",
+      "unchangedFromBaselineAfterNewlineCanonicalization": true
+    },
+    "public/data/word-frequency.json": {
+      "checkoutBytes": 5468620,
+      "gzip6Bytes": 902262,
+      "utf8CrlfToLfSha256": "e3b01bc4cd2b602bcd1dd5d2dc9e82a0e40cdeea5af4dcac2d3d89ca4289888e",
+      "unchangedFromBaselineAfterNewlineCanonicalization": true
+    }
+  },
+  "tests": {
+    "files": 27,
+    "total": 376,
+    "passed": 372,
+    "failed": 4,
+    "failures": [
+      {
+        "file": "components/tutor/lesson-hint-speakers.test.tsx",
+        "name": "quick-card speakers groups 好 character and component with the hǎo word, sharing identical glyph translations"
+      },
+      {
+        "file": "components/tutor/lesson-hint-speakers.test.tsx",
+        "name": "quick-card speakers speaks a reused kind reading from the hero without losing the exact record link"
+      },
+      {
+        "file": "components/tutor/lesson-hint-speakers.test.tsx",
+        "name": "quick-card hero is reading only has no link in the hero of a character inside a word, and the record stays one tap below"
+      },
+      {
+        "file": "components/tutor/word-card-example-pills.test.tsx",
+        "name": "Recorded sentence style sits in the small card header row does not request character-containment idioms for the Word view of 爱"
+      }
+    ],
+    "baselineEvidence": "The four failing assertions were reproduced with the exact pre-D2 component source from 0265c238f, using the same updated mocks and current source data. Temporary copies were removed."
+  },
+  "typeScript": "pass",
+  "productionBuild": "pass on combined commit",
+  "cssControls": {
+    "passed": 88,
+    "widths": [
+      390,
+      1280
+    ],
+    "themes": [
+      "light",
+      "dark"
+    ]
+  },
+  "css": {
+    "file": "styles-CVd36l00.css",
+    "bytes": 1670333,
+    "sha256": "500e7e2159a48e91c21e9ca552c22e1da70c46a1d88550191fcc17fcdfc9824d"
+  },
+  "interactions": [
+    {
+      "name": "deferred navigation waits for ranks and preserves Vocabulary order on Back",
+      "passed": true,
+      "evidence": {
+        "before": [
+          "b9ae6bdc-ce00-41d3-921f-ba24971fea05",
+          "57e9db8b-b309-49f7-bb8e-893c2a1e59eb",
+          "b8a2c1ac-66c9-424f-bb24-8a691784f6af",
+          "cd93eabd-f367-4967-965d-515344db1fb9",
+          "4acf54bb-a35e-41cf-8844-51c11d4af89f",
+          "4f85f3b3-2661-4ce9-8235-1a7ca5775bd9",
+          "033ca5f9-d88d-48f2-8b2e-abffbbc2e727",
+          "bf50756d-9e5c-4430-9164-f8e84b571bf3",
+          "b7339cc1-0af4-43f5-b7de-90ce791e5444",
+          "34bcd925-9a55-49c7-a8e4-3cfe88126e14"
+        ],
+        "after": [
+          "b9ae6bdc-ce00-41d3-921f-ba24971fea05",
+          "57e9db8b-b309-49f7-bb8e-893c2a1e59eb",
+          "b8a2c1ac-66c9-424f-bb24-8a691784f6af",
+          "cd93eabd-f367-4967-965d-515344db1fb9",
+          "4acf54bb-a35e-41cf-8844-51c11d4af89f",
+          "4f85f3b3-2661-4ce9-8235-1a7ca5775bd9",
+          "033ca5f9-d88d-48f2-8b2e-abffbbc2e727",
+          "bf50756d-9e5c-4430-9164-f8e84b571bf3",
+          "b7339cc1-0af4-43f5-b7de-90ce791e5444",
+          "34bcd925-9a55-49c7-a8e4-3cfe88126e14"
+        ],
+        "glyphIds": [
+          "Characters:的",
+          "Characters:一",
+          "Characters:是",
+          "Characters:不",
+          "Characters:了",
+          "Characters:在",
+          "Characters:人",
+          "Characters:有",
+          "Characters:我",
+          "Characters:他"
+        ],
+        "catalogRequests": 1,
+        "usageRequests": 1
+      },
+      "requests": [
+        "/data/vocabulary/vocabulary-summary.json",
+        "/data/hanzi-writer-data/5927.json",
+        "/data/catalog.json",
+        "/data/characters.json",
+        "/data/radicals.json",
+        "/data/components.json",
+        "/data/radical-identities.json",
+        "/data/radical-strokes.json",
+        "/data/character-variants-v1.4.0.json",
+        "/data/strokes.json",
+        "/data/character-meaning-normalizations.json",
+        "/data/translation-sense-leads.json",
+        "/data/vocabulary/level-1.json",
+        "/data/vocabulary/unlevelled.json",
+        "/data/vocabulary/level-2.json",
+        "/data/vocabulary/level-3.json",
+        "/data/vocabulary/level-4.json",
+        "/data/vocabulary/level-5.json",
+        "/data/vocabulary/level-6-part-1.json",
+        "/data/vocabulary/level-6-part-2.json",
+        "/data/vocabulary/level-7-part-1.json",
+        "/data/vocabulary/level-7-part-2.json",
+        "/data/vocabulary/level-7-part-3.json",
+        "/data/word-frequency.json",
+        "/data/idioms.json",
+        "/data/etymology/wiktionary/index.json",
+        "/data/etymology/index.json",
+        "/data/usage-order.json",
+        "/data/character-enrichment/babelstone-parents.json",
+        "/data/character-enrichment/g-source-parents.json"
+      ],
+      "errors": []
+    },
+    {
+      "name": "Search from Preferences waits rather than showing premature no-matches",
+      "passed": true,
+      "evidence": {
+        "options": 10,
+        "tabs": [
+          "In a word (58)",
+          "In a character (1)",
+          "In a phrase (1079)",
+          "In an idiom (34)"
+        ]
+      },
+      "requests": [
+        "/data/vocabulary/vocabulary-summary.json",
+        "/data/hanzi-writer-data/5927.json",
+        "/data/idioms.json",
+        "/data/catalog.json",
+        "/data/characters.json",
+        "/data/radicals.json",
+        "/data/components.json",
+        "/data/radical-identities.json",
+        "/data/radical-strokes.json",
+        "/data/character-variants-v1.4.0.json",
+        "/data/strokes.json",
+        "/data/character-meaning-normalizations.json",
+        "/data/translation-sense-leads.json",
+        "/data/usage-order.json",
+        "/data/vocabulary/search-index.json",
+        "/data/word-frequency.json"
+      ],
+      "errors": []
+    },
+    {
+      "name": "Vocabulary quick card upgrades metadata without a premature absent record",
+      "passed": true,
+      "evidence": {
+        "records": 1,
+        "catalogRequests": 1,
+        "usageRequests": 1
+      },
+      "requests": [
+        "/data/catalog.json",
+        "/data/characters.json",
+        "/data/radicals.json",
+        "/data/components.json",
+        "/data/radical-identities.json",
+        "/data/radical-strokes.json",
+        "/data/character-variants-v1.4.0.json",
+        "/data/strokes.json",
+        "/data/character-meaning-normalizations.json",
+        "/data/translation-sense-leads.json",
+        "/data/vocabulary/vocabulary-summary.json",
+        "/data/vocabulary/level-1.json",
+        "/data/vocabulary/unlevelled.json",
+        "/data/vocabulary/level-2.json",
+        "/data/vocabulary/level-3.json",
+        "/data/vocabulary/level-4.json",
+        "/data/vocabulary/level-5.json",
+        "/data/vocabulary/level-6-part-1.json",
+        "/data/vocabulary/level-6-part-2.json",
+        "/data/vocabulary/level-7-part-1.json",
+        "/data/vocabulary/level-7-part-2.json",
+        "/data/vocabulary/level-7-part-3.json",
+        "/data/word-frequency.json",
+        "/data/idioms.json",
+        "/data/etymology/wiktionary/index.json",
+        "/data/etymology/index.json",
+        "/data/usage-order.json",
+        "/data/etymology/glyphs/0076.json",
+        "/data/etymology/wiktionary/glyphs/0076.json"
+      ],
+      "errors": []
+    },
+    {
+      "name": "direct Sound detail",
+      "passed": true,
+      "evidence": {
+        "url": "http://127.0.0.1:4173/pinyin?s=ma&t=3",
+        "dialogs": 1,
+        "catalogRequests": 1,
+        "usageRequests": 1
+      },
+      "requests": [
+        "/data/catalog.json",
+        "/data/characters.json",
+        "/data/radicals.json",
+        "/data/components.json",
+        "/data/radical-identities.json",
+        "/data/radical-strokes.json",
+        "/data/character-variants-v1.4.0.json",
+        "/data/strokes.json",
+        "/data/character-meaning-normalizations.json",
+        "/data/translation-sense-leads.json",
+        "/data/usage-order.json",
+        "/data/vocabulary/vocabulary-summary.json",
+        "/data/vocabulary/search-index.json"
+      ],
+      "errors": []
+    },
+    {
+      "name": "direct word decomposition",
+      "passed": true,
+      "evidence": {
+        "url": "http://127.0.0.1:4173/vocabulary?tab=word&word=41d48b35-b3b9-4d8c-878f-174bd46a0b65&card=decomposition",
+        "dialogs": 1,
+        "catalogRequests": 1,
+        "usageRequests": 1
+      },
+      "requests": [
+        "/data/catalog.json",
+        "/data/characters.json",
+        "/data/radicals.json",
+        "/data/components.json",
+        "/data/radical-identities.json",
+        "/data/radical-strokes.json",
+        "/data/character-variants-v1.4.0.json",
+        "/data/strokes.json",
+        "/data/character-meaning-normalizations.json",
+        "/data/translation-sense-leads.json",
+        "/data/usage-order.json",
+        "/data/vocabulary/vocabulary-summary.json",
+        "/data/vocabulary/level-1.json",
+        "/data/vocabulary/unlevelled.json",
+        "/data/vocabulary/level-2.json",
+        "/data/vocabulary/level-3.json",
+        "/data/vocabulary/level-4.json",
+        "/data/vocabulary/level-5.json",
+        "/data/vocabulary/level-6-part-1.json",
+        "/data/vocabulary/level-6-part-2.json",
+        "/data/vocabulary/level-7-part-1.json",
+        "/data/vocabulary/level-7-part-2.json",
+        "/data/vocabulary/level-7-part-3.json",
+        "/data/word-frequency.json",
+        "/data/idioms.json",
+        "/data/character-enrichment/7231.json",
+        "/data/hanzi-writer-data/7231.json",
+        "/data/etymology/index.json",
+        "/data/etymology/wiktionary/index.json",
+        "/data/etymology/glyphs/0072.json",
+        "/data/character-enrichment/53cb.json",
+        "/data/etymology/wiktionary/glyphs/0072.json",
+        "/data/etymology/glyphs/005e.json",
+        "/data/etymology/glyphs/0065.json",
+        "/data/etymology/glyphs/0095.json",
+        "/data/etymology/glyphs/008b.json",
+        "/data/hanzi-writer-data/53cb.json"
+      ],
+      "errors": []
+    },
+    {
+      "name": "direct lesson",
+      "passed": true,
+      "evidence": {
+        "url": "http://127.0.0.1:4173/lessons/char-6B21",
+        "dialogs": 0,
+        "catalogRequests": 1,
+        "usageRequests": 1
+      },
+      "requests": [
+        "/data/catalog.json",
+        "/data/characters.json",
+        "/data/radicals.json",
+        "/data/components.json",
+        "/data/radical-identities.json",
+        "/data/radical-strokes.json",
+        "/data/character-variants-v1.4.0.json",
+        "/data/strokes.json",
+        "/data/character-meaning-normalizations.json",
+        "/data/translation-sense-leads.json",
+        "/data/usage-order.json",
+        "/data/vocabulary/vocabulary-summary.json",
+        "/data/word-frequency.json",
+        "/data/vocabulary/level-1.json",
+        "/data/vocabulary/level-2.json",
+        "/data/vocabulary/level-3.json",
+        "/data/vocabulary/level-4.json",
+        "/data/vocabulary/level-5.json",
+        "/data/vocabulary/level-6-part-1.json",
+        "/data/vocabulary/level-6-part-2.json"
+      ],
+      "errors": []
+    }
+  ],
+  "lessonGameConsumers": [
+    {
+      "name": "lesson",
+      "status": 200,
+      "referenceRequests": 1,
+      "errors": [],
+      "title": "次 · Talking About Times & Occasions · Mandarin Tutor",
+      "lessonLinks": [],
+      "startButtons": [],
+      "hasLesson": true
+    },
+    {
+      "name": "flashcards",
+      "status": 200,
+      "referenceRequests": 1,
+      "errors": [],
+      "title": "Flashcards · Mandarin Tutor",
+      "lessonLinks": [],
+      "startButtons": [
+        {
+          "label": "Start · 10 cards",
+          "disabled": false
+        }
+      ],
+      "hasLesson": false
+    },
+    {
+      "name": "drawing",
+      "status": 200,
+      "referenceRequests": 1,
+      "errors": [],
+      "title": "Drawing game · Mandarin Tutor",
+      "lessonLinks": [],
+      "startButtons": [
+        {
+          "label": "Start · 10 cards",
+          "disabled": false
+        }
+      ],
+      "hasLesson": false
+    }
+  ],
+  "recallResize": {
+    "combinedCommit": "924723462",
+    "cases": [
+      {
+        "kind": "character",
+        "viewport": 1280,
+        "passed": true,
+        "widths": [
+          {
+            "wanted": 900,
+            "actual": 900
+          },
+          {
+            "wanted": 700,
+            "actual": 700
+          },
+          {
+            "wanted": 600,
+            "actual": 600
+          },
+          {
+            "wanted": 500,
+            "actual": 500
+          },
+          {
+            "wanted": 420,
+            "actual": 420
+          },
+          {
+            "wanted": 380,
+            "actual": 380
+          },
+          {
+            "wanted": 360,
+            "actual": 360
+          },
+          {
+            "wanted": 480,
+            "actual": 480
+          },
+          {
+            "wanted": 360,
+            "actual": 360
+          },
+          {
+            "wanted": 720,
+            "actual": 720
+          },
+          {
+            "wanted": 360,
+            "actual": 360
+          }
+        ],
+        "errors": [],
+        "reactErrors": [],
+        "url": "http://127.0.0.1:4173/characters?tab=Characters&id=Characters%3A%E5%AD%A6&card=practice&mode=recall",
+        "drawingSimulated": false
+      },
+      {
+        "kind": "word",
+        "viewport": 1280,
+        "passed": true,
+        "widths": [
+          {
+            "wanted": 900,
+            "actual": 900
+          },
+          {
+            "wanted": 700,
+            "actual": 700
+          },
+          {
+            "wanted": 600,
+            "actual": 600
+          },
+          {
+            "wanted": 500,
+            "actual": 500
+          },
+          {
+            "wanted": 420,
+            "actual": 420
+          },
+          {
+            "wanted": 380,
+            "actual": 380
+          },
+          {
+            "wanted": 360,
+            "actual": 360
+          },
+          {
+            "wanted": 480,
+            "actual": 480
+          },
+          {
+            "wanted": 360,
+            "actual": 360
+          },
+          {
+            "wanted": 720,
+            "actual": 720
+          },
+          {
+            "wanted": 360,
+            "actual": 360
+          }
+        ],
+        "errors": [],
+        "reactErrors": [],
+        "url": "http://127.0.0.1:4173/vocabulary?tab=word&word=2619f3bf-a6c2-490c-9f0b-dd529ee29746&card=practice&mode=recall",
+        "drawingSimulated": false
+      },
+      {
+        "kind": "character",
+        "viewport": 390,
+        "passed": true,
+        "widths": [
+          {
+            "viewportWidth": 430,
+            "actual": 430
+          },
+          {
+            "viewportWidth": 390,
+            "actual": 390
+          },
+          {
+            "viewportWidth": 360,
+            "actual": 360
+          },
+          {
+            "viewportWidth": 340,
+            "actual": 340
+          },
+          {
+            "viewportWidth": 320,
+            "actual": 320
+          },
+          {
+            "viewportWidth": 390,
+            "actual": 390
+          }
+        ],
+        "errors": [],
+        "reactErrors": [],
+        "url": "http://127.0.0.1:4173/characters?tab=Characters&id=Characters%3A%E5%AD%A6&card=practice&mode=recall",
+        "drawingSimulated": false
+      },
+      {
+        "kind": "word",
+        "viewport": 390,
+        "passed": true,
+        "widths": [
+          {
+            "viewportWidth": 430,
+            "actual": 430
+          },
+          {
+            "viewportWidth": 390,
+            "actual": 390
+          },
+          {
+            "viewportWidth": 360,
+            "actual": 360
+          },
+          {
+            "viewportWidth": 340,
+            "actual": 340
+          },
+          {
+            "viewportWidth": 320,
+            "actual": 320
+          },
+          {
+            "viewportWidth": 390,
+            "actual": 390
+          }
+        ],
+        "errors": [],
+        "reactErrors": [],
+        "url": "http://127.0.0.1:4173/vocabulary?tab=word&word=2619f3bf-a6c2-490c-9f0b-dd529ee29746&card=practice&mode=recall",
+        "drawingSimulated": false
+      }
+    ],
+    "scope": "Desktop detail-window grip repeatedly shrunk to 360 px; mobile grip is intentionally hidden, so viewport widths were changed down to 320 px. No automated handwriting/stroke simulation, no reveal. Native hand-drawn acceptance remains an owner check."
+  }
+}
