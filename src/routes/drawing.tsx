@@ -1,6 +1,6 @@
 import { createFileRoute } from '@tanstack/react-router';
 import { DrawingGamePage } from '@/components/tutor/drawing-game';
-import { drawingSearch } from '@/lib/drawing-game';
+import { drawingSearch } from '@/lib/drawing-search';
 import { pageHead } from '@/lib/mandarin';
 
 export const Route = createFileRoute('/drawing')({

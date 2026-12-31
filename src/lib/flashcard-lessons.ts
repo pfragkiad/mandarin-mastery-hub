@@ -14,7 +14,8 @@
  * naming its HSK number; character: lessons about that record), reusing lessons.ts and
  * lesson-curricula.ts so the Flashcards links agree with the detail cards.
  */
-import { SYLLABUS_VERSION, syllabusIndexForReference, characterLessons, lessonCharacterRefs, lessonSummaries, type LessonSummary } from './lessons';
+import { SYLLABUS_VERSION, syllabusIndexForReference, characterLessons, lessonSummaries, type LessonSummary } from './lessons';
+import { lessonCharacterRefs } from './lesson-character-refs';
 import { courses as projectCourses, lessonsForWord, projectIndependentLessons, sectionPlacements, type Course, type SyllabusWord } from './lesson-curricula';
 
 /**

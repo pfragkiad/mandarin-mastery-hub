@@ -1,4 +1,5 @@
 import { wordHskPill } from './word-identity-pills';
+import { lessonCharacterRefs } from '@/lib/lesson-character-refs';
 import { formatHskLevel } from '@/lib/data-contract';
 import { LessonEntryGrid } from './lesson-fit-grid';
 import { WordSmallCard } from './word-small-card';
@@ -26,7 +27,7 @@ import { ArrowLeft, ArrowRight, BookText, Check, CheckCircle2, ChevronDown, Exte
 import { Button } from '@/components/ui/button';
 import { detailTrail } from '@/lib/detail-trail';
 import { parseAnswerLines } from '@/lib/lesson-answer';
-import { correctLessonChoices, lessonCharacterRefs, syllabusEntryFor, type PlanLine, type TopicExample, type TopicVocabItem, type LessonBlock, type LessonChoice, type LessonDocument, type LessonPreference, type LessonQuestion, type LessonSummary, type LessonVocabItem } from '@/lib/lessons';
+import { correctLessonChoices, syllabusEntryFor, type PlanLine, type TopicExample, type TopicVocabItem, type LessonBlock, type LessonChoice, type LessonDocument, type LessonPreference, type LessonQuestion, type LessonSummary, type LessonVocabItem } from '@/lib/lessons';
 import { toPatternHeading } from '@/lib/lesson-pattern';
 import { LessonHeadword, LessonPairedLine, LessonPatternHeading, LessonTerm, LessonText, LessonWord } from './lesson-text';
 import { positionsOf, type LessonPosition } from '@/lib/lesson-curricula';

@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
+import { lessonCharacterRefs } from './lesson-character-refs';
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { toTopicContent, buildLessonIndex, correctLessonChoices, lessonCategories, lessonCharacterRefs, lessonKindFor, lessonSummaries, lessonsForCharacterRecord, loadLesson, summarizeLesson, syllabusEntryFor, syllabusIndexForReference, type LessonQuestion } from './lessons';
+import { toTopicContent, buildLessonIndex, correctLessonChoices, lessonCategories, lessonKindFor, lessonSummaries, lessonsForCharacterRecord, loadLesson, summarizeLesson, syllabusEntryFor, syllabusIndexForReference, type LessonQuestion } from './lessons';
 import { lessonGlyphHintById } from './lesson-hints';
 
 // Rules for the study lessons: kinds come from the explicit schema id, categories only from
@@ -162,8 +163,8 @@ describe('recorded quiz answers', () => {
   }, 60_000);
 });
 
-// Every lesson file must carry each key lessons.ts imports by name: in the browser a named
-// import of a missing JSON key fails the whole app, not just the lesson.
+// Every lesson source must carry the keys used by the shared summary and separate
+// reference handoffs; the real-catalogue assertion above still validates every ref.
 describe('lesson files', () => {
   const root = 'src/data/study_lessons/lessons';
   const files = (dir: string): string[] => readdirSync(dir, { withFileTypes: true }).flatMap(d => {

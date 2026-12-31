@@ -33,7 +33,7 @@ describe('custom game rank ranges', () => {
       expect(drawingSearch({ kind, usage: 'range:37-300+unranked' }).usage).toBe('range:37-300+unranked');
     }
     expect(drawingSearch({ usage: 'range:37-300' }).usage).toBe('range:37-300');
-    expect(drawingSearch({ kind: 'Words', usage: 'range:37-300' }).usage).toBeUndefined();
+    expect(drawingSearch({ kind: 'Words', usage: 'range:37-300' }).usage).toBe('range:37-300');
   });
   it('rejects invalid custom ranges without replacing recorded group IDs', () => {
     for (const value of ['range:0-300', 'range:300-1', 'range:1.5-300', 'range:1-NaN']) {

@@ -13,6 +13,8 @@
  * - Precompiled summaries (title, topics, headword, status, objectives) are read eagerly,
  *   so only the summary index reaches the page bundle;
  *   the index page, the menu and the character cards can list lessons synchronously.
+ *   Exact per-lesson character references are a separate route-loaded table in
+ *   lesson-character-refs.ts, used by lesson pages and lesson-based games.
  * - A whole lesson is fetched lazily from public/data only when its page opens,
  *   with a request-origin URL during SSR and a same-origin path in the browser.
  *
@@ -360,7 +362,7 @@ export function hskLevelFromLessonPath(path: string): number | null {
 }
 export const DISABLED_LESSON_HSK_LEVELS = parseDisabledLessonHskLevels(import.meta.env?.['VITE_DISABLED_LESSON_HSK_LEVELS']);
 
-type PrecompiledSummaryEntry = RawLesson & { catalog_character_refs?: unknown };
+type PrecompiledSummaryEntry = RawLesson;
 const allPrecompiled = (lessonSummariesData as { lessons: Record<string, PrecompiledSummaryEntry> }).lessons;
 const precompiled: Record<string, PrecompiledSummaryEntry> = Object.fromEntries(
   Object.entries(allPrecompiled).filter(([path]) => {
@@ -392,27 +394,6 @@ export function lessonsForCharacterRecord(summaries: LessonSummary[], recordId: 
   return summaries.filter(s => s.kind === 'character' && (s.catalogCharacterId ? s.catalogCharacterId === recordId : s.headword?.hanzi === hanzi));
 }
 export const characterLessons = (recordId: string, hanzi: string) => lessonsForCharacterRecord(lessonSummaries, recordId, hanzi);
-
-/** A lesson's recorded catalog_character_refs, validated: single-character keys mapped to
- *  exact "Kind:glyph" record IDs. Anything malformed is dropped, never repaired. */
-function validCharacterRefs(raw: unknown): Record<string, string> {
-  const refs: Record<string, string> = {};
-  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return refs;
-  for (const [glyph, id] of Object.entries(raw as Record<string, unknown>)) {
-    if (Array.from(glyph).length !== 1 || typeof id !== 'string') continue;
-    const sep = id.indexOf(':');
-    if (sep <= 0 || id.slice(sep + 1) !== glyph) continue;
-    refs[glyph] = id;
-  }
-  return refs;
-}
-/** Per-lesson exact character → record ID tables (top-level catalog_character_refs). */
-export const lessonCharacterRefs: Record<string, Record<string, string>> = Object.fromEntries(
-  Object.values(precompiled).flatMap(entry => {
-    const id = str(entry.lesson_id);
-    return id ? [[id, validCharacterRefs(entry.catalog_character_refs)]] : [];
-  }),
-);
 
 /** Loads one whole lesson (fetched from public/data/study_lessons/lessons/); null when no lesson has this ID. */
 export async function loadLesson(id: string): Promise<LessonDocument | null> {

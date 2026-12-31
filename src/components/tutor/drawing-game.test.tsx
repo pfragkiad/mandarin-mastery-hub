@@ -15,7 +15,7 @@ const fake = vi.hoisted(() => ({ create: vi.fn(), cancelQuiz: vi.fn(), showChara
 vi.mock('hanzi-writer', () => ({ default: { create: fake.create } }));
 const state = vi.hoisted(() => ({ saved: [] as string[], toggleSaved: vi.fn() }));
 const workspace = vi.hoisted(() => ({ useWorkspace: vi.fn() }));
-vi.mock('./workspace', () => ({ useWorkspace: workspace.useWorkspace }));
+vi.mock('./workspace', () => ({ useWorkspace: workspace.useWorkspace, useOptionalWorkspace: workspace.useWorkspace }));
 vi.mock('./use-pronunciation-availability', () => ({ usePronunciationAvailability: () => false }));
 vi.mock('@/lib/character-enrichment', () => ({ loadStrokeGeometry: async () => ({ data: { strokes: ['one'], medians: [[[0, 0], [400, 0]]] } }) }));
 vi.mock('@/lib/catalog-store', async importOriginal => ({ ...(await importOriginal<object>()), characterRecording: () => null, playCharacter: async () => undefined }));
@@ -48,7 +48,7 @@ beforeEach(() => {
   state.saved = [];
   state.toggleSaved = vi.fn((id: string) => { state.saved.push(id); });
   const word: Word = { id: 'word-hello', hanzi: '你好', pinyin: 'nǐ hǎo', meaning: 'hello', collection: 'Greetings', level: 'HSK 1', type: '', sentence: '', translation: '', entryKind: 'word' };
-  workspace.useWorkspace.mockReturnValue({ items: [word], catalogVersion: 1, theme: 'dark', saved: state.saved, toggleSaved: state.toggleSaved, preferences: { slow: false, includeTraditional: false, font: 'handwritten' } });
+  workspace.useWorkspace.mockReturnValue({ items: [word], vocabularyReady: true, catalogVersion: 1, theme: 'dark', saved: state.saved, toggleSaved: state.toggleSaved, preferences: { slow: false, includeTraditional: false, font: 'handwritten' } });
   vi.spyOn(HTMLCanvasElement.prototype, 'getContext').mockReturnValue(null);
   fake.create.mockReturnValue(fake);
 });

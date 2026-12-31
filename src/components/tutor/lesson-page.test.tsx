@@ -1,10 +1,12 @@
-import { afterEach, describe, expect, it, vi } from 'vitest';
+import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest';
+import { readFileSync } from 'node:fs';
 import { cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import { LessonPage } from './lesson-page';
-import { lessonSummaries, loadLesson } from '@/lib/lessons';
+import { lessonSummaries, loadLesson, type LessonDocument } from '@/lib/lessons';
 import { CardRevealToggle } from './card-reveal-toggle';
 import type { Preferences } from '@/lib/learning-preferences';
 import { readProgress } from '@/lib/lesson-progress';
+import { hydrateWordFrequency } from '@/lib/word-frequency';
 
 const router = vi.hoisted(() => ({ navigate: vi.fn() }));
 vi.mock('@tanstack/react-router', () => ({
@@ -12,11 +14,22 @@ vi.mock('@tanstack/react-router', () => ({
   Link: ({ children, className, to }: { children?: React.ReactNode; className?: string; to?: string }) => <a className={className} data-to={to}>{children}</a>,
 }));
 const prefs = vi.hoisted(() => ({ gridHints: true, cardReveal: 'all' as Preferences['cardReveal'], items: [] as unknown[] }));
-vi.mock('./workspace', () => ({
-  useWorkspace: () => ({ items: prefs.items, saved: [], preferences: { includeTraditional: false, pinyin: true, slow: false, gridHints: prefs.gridHints, cardReveal: prefs.cardReveal }, setPreferences: (next: Preferences) => { prefs.gridHints = next.gridHints === true; prefs.cardReveal = next.cardReveal; }, catalogVersion: 0, theme: 'light' }),
-}));
+vi.mock('./workspace', () => {
+  const useWorkspace = () => ({ items: prefs.items, vocabularyReady: true, saved: [], preferences: { includeTraditional: false, pinyin: true, slow: false, gridHints: prefs.gridHints, cardReveal: prefs.cardReveal }, setPreferences: (next: Preferences) => { prefs.gridHints = next.gridHints === true; prefs.cardReveal = next.cardReveal; }, catalogVersion: 0, theme: 'light' });
+  return { useWorkspace, useOptionalWorkspace: useWorkspace };
+});
 vi.mock('./use-pronunciation-availability', () => ({ usePronunciationAvailability: () => true }));
+// Render the settled page with its recorded sidecar instead of leaving associated
+// cards in their frequency-loading placeholders.
+beforeAll(() => hydrateWordFrequency(JSON.parse(readFileSync('public/data/word-frequency.json', 'utf8'))));
 afterEach(() => { cleanup(); prefs.gridHints = true; prefs.cardReveal = 'all'; prefs.items = []; });
+
+// Every source pattern must produce one heading in the existing per-lesson render
+// sweep. Count recorded blocks independently of the DOM without rendering each
+// full lesson a second time in one long-lived test/root registry.
+const recordedPatternCount = (lesson: LessonDocument) => (lesson.topic?.plan?.patterns.length ?? 0)
+  + (lesson.sections.blocks?.filter(block => block.kind === 'grammar_pattern').length ?? 0)
+  + (lesson.sections.constructions?.enabled ? lesson.sections.constructions.items.length : 0);
 
 describe('LessonPage', () => {
   it('copies each conversation sentence exactly without opening a hint or completing its task', async () => {
@@ -80,7 +93,7 @@ describe('LessonPage', () => {
     expect(['mandarin-character-lesson/3.2.0', 'mandarin-topic-lesson/3.3.0', 'mandarin-topic-lesson/3.4.0', 'mandarin-general-lesson/3.2.0', 'mandarin-general-lesson/3.3.0', 'mandarin-general-lesson/3.4.0']).toContain(lesson.summary.schemaVersion);
     if (lesson.topic?.plan) {
       // v3.1: teaching path first, every word once in the word bank, no source examples repeated.
-      expect(container.querySelectorAll('.lesson-details .lesson-bank-word')).toHaveLength(lesson.topic.items.length);
+      expect(container.querySelectorAll('.lesson-details .lesson-vocab-grid > .glyph-parent-card')).toHaveLength(lesson.topic.items.length);
       expect(container.querySelectorAll('.lesson-turn')).toHaveLength(lesson.topic.plan.dialogue.turns.length);
       expect(container.querySelector('.lesson-topic-word')).toBeNull();
     } else if (lesson.sections.blocks) {
@@ -88,10 +101,18 @@ describe('LessonPage', () => {
       const turns = blocks.reduce((n, b) => n + (b.kind === 'dialogue' ? b.turns.length : 0), 0);
       const expressions = blocks.reduce((n, b) => n + (b.kind === 'review_set' ? b.items.length : 0), 0);
       expect(container.querySelectorAll('.lesson-turn')).toHaveLength(turns);
-      expect(container.querySelectorAll('.lesson-vocab')).toHaveLength(expressions);
+      expect(container.querySelectorAll('.lesson-vocab-grid > .glyph-parent-card')).toHaveLength(expressions);
       expect(container.querySelectorAll('.lesson-question')).toHaveLength(lesson.sections.practice!.questions.length);
-      expect(container.querySelector('.lesson-hero .eyebrow')?.textContent).toContain('CONVERSATION LESSON');
+      expect(container.querySelector('.lesson-hero .eyebrow')?.textContent).toContain(lesson.summary.lessonType === 'dialogue' ? 'CONVERSATION LESSON' : 'TOPIC LESSON');
     } else expect(container.querySelectorAll('#lesson-examples .lesson-example')).toHaveLength(lesson.sections.examples!.items.length);
+    const patterns = container.querySelectorAll('.lesson-pattern-heading');
+    expect(patterns).toHaveLength(recordedPatternCount(lesson));
+    patterns.forEach(line => {
+      expect(line.querySelector('.lesson-hanzi')?.textContent, `${id} hanzi ${line.textContent}`).toBeTruthy();
+      expect(line.querySelector('.pinyin')?.textContent, `${id} pinyin ${line.textContent}`).toBeTruthy();
+      expect(line.querySelector('.lesson-pattern-gloss')?.textContent, `${id} gloss ${line.textContent}`).toBeTruthy();
+      expect(line.querySelector('button'), id).toBeNull();
+    });
     expect(container.querySelector('#lesson-sources, .lesson-provenance')).toBeNull();
   });
 
@@ -173,21 +194,13 @@ describe('LessonPage', () => {
 
   // Core v3.6.0 migration report: every released pattern shows Hanzi, pinyin and pseudo-translation;
   // owner decision 2026-11-24: pattern lines carry no speaker (the worked example keeps its audio).
-  it('every released pattern shows three lines and no speaker, in all three lesson families', async () => {
+  it('retains the recorded pattern inventory across all three lesson families', async () => {
     let total = 0;
     for (const summary of lessonSummaries) {
       const lesson = (await loadLesson(summary.id))!;
-      const { container, unmount } = render(<LessonPage lesson={lesson} priority={undefined} onPriority={() => {}}/>);
-      container.querySelectorAll('.lesson-pattern-heading').forEach(line => {
-        total++;
-        expect(line.querySelector('.lesson-hanzi')?.textContent, `${summary.id} hanzi ${line.textContent}`).toBeTruthy();
-        expect(line.querySelector('.pinyin')?.textContent, `${summary.id} pinyin ${line.textContent}`).toBeTruthy();
-        expect(line.querySelector('.lesson-pattern-gloss')?.textContent, `${summary.id} gloss ${line.textContent}`).toBeTruthy();
-        expect(line.querySelector('button'), summary.id).toBeNull();
-      });
-      unmount();
+      total += recordedPatternCount(lesson);
     }
-    expect(total).toBe(92 + 70 + 43 + 11 + 120 + 168);
+    expect(total).toBe(48 + 42 + 50 + 70 + 11 + 120 + 168 + 204);
   }, 60_000);
 
   it('the pseudo-translation keeps <slots> visible and fixed Mandarin bold', async () => {
