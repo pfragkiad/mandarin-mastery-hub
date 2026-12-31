@@ -5,6 +5,7 @@ import { describe, expect, it } from 'vitest';
 import { appStylesheet } from '../test/app-stylesheet';
 
 const css = appStylesheet();
+const renewal = JSON.parse(readFileSync('public/fonts/vocabulary-renewal/coverage.json', 'utf8')) as { fonts: { url: string; cmapRange: string }[]; approvedKaiFallback: { codepoints: number[] } };
 // Every level part of the split vocabulary (src/data/vocabulary/*.json).
 const vocabulary = readdirSync('src/data/vocabulary').filter(name => name.endsWith('.json')).map(name => readFileSync(`src/data/vocabulary/${name}`, 'utf8')).join('');
 
@@ -12,9 +13,19 @@ function coverage(family: string): Set<number> {
   const faces = [...css.matchAll(new RegExp(`@font-face \\{ font-family: '${family}';[^}]*unicode-range: ([^;]+);`, 'g'))];
   if (!faces.length) throw new Error(`${family} @font-face missing`);
   const points = new Set<number>();
-  for (const face of faces) for (const part of face[1]!.split(',')) {
-    const [a, b] = part.trim().slice(2).split('-').map(h => parseInt(h, 16));
-    for (let p = a!; p <= (b ?? a!); p++) points.add(p);
+  for (const face of faces) {
+    const url = face[0].match(/url\(['"]?([^'"\)]+)/)![1]!;
+    const font = renewal.fonts.find(font => font.url === url);
+    if (!font) throw new Error(`Unreviewed vocabulary font: ${url}`);
+    const actual = new Set<number>();
+    for (const part of font.cmapRange.split(',')) {
+      const [a, b] = part.trim().slice(2).split('-').map(h => parseInt(h, 16));
+      for (let p = a!; p <= (b ?? a!); p++) actual.add(p);
+    }
+    for (const part of face[1]!.split(',')) {
+      const [a, b] = part.trim().slice(2).split('-').map(h => parseInt(h, 16));
+      for (let p = a!; p <= (b ?? a!); p++) if (actual.has(p)) points.add(p);
+    }
   }
   return points;
 }
@@ -40,9 +51,10 @@ describe('vocabulary font subsets', () => {
     }
   });
   for (const family of ['Tutor Vocabulary Kai', 'Tutor Vocabulary Serif']) {
-    it(`${family} covers every Words/Phrases character (rerun scripts/build-vocabulary-fonts.py if not)`, () => {
+    it(`${family} retains effective coverage and only the owner's exact reviewed Kai fallback`, () => {
       const covered = coverage(family);
-      expect(hanzi.filter(c => !covered.has(c.codePointAt(0)!))).toEqual([]);
+      const missing = hanzi.filter(c => !covered.has(c.codePointAt(0)!)).map(c => c.codePointAt(0)!).sort((a, b) => a - b);
+      expect(missing).toEqual(family.endsWith('Kai') ? renewal.approvedKaiFallback.codepoints : []);
     });
   }
   it('handwritten and print styles try the subsets before the sliced web fonts', () => {

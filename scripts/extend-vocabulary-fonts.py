@@ -46,7 +46,11 @@ def extend(cache, label):
         covered = set()
         for face in re.findall(r"@font-face \{ font-family: '" + family + r"';[^}]*unicode-range: ([^;]+);", css):
             covered.update(points(face))
-        missing = chars - covered
+        # F1's exact owner-approved points have no glyph in either pinned
+        # WenKai source. Keep their existing fallback without claiming coverage.
+        renewal = ROOT / 'public/fonts/vocabulary-renewal/coverage.json'
+        approved = set(json.loads(renewal.read_bytes())['approvedKaiFallback']['codepoints']) if family.endswith('Kai') and renewal.exists() else set()
+        missing = chars - covered - approved
         if not missing:
             continue
         # The request deliberately contains no text= argument or repository content.

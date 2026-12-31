@@ -527,3 +527,12 @@ retains source entryOrder and exact glyphs, canonicalizing repository text only
 from UTF-8 CRLF to LF for fingerprints. `python
 scripts/generate-vocabulary-browse.test.py` checks output and both checkout
 styles; `src/lib/vocabulary-browse.test.ts` checks full-runtime adapter parity.
+
+`python scripts/renew-vocabulary-fonts.py --write` / `--check` maintains the
+reviewed F1 ranges. `--cache` checks actual binary hashes/cmaps; `--source-font`
+checks byte-identical rebuilding from pinned original WenKai v1.530. Three
+`renew-vocabulary-fonts.test.py` tests cover exact outlines/advances, the 50
+owner-approved source-absent Kai fallback points, and LF/CRLF priority. The eight
+font-stylesheet replay tests protect installer compatibility; the self-hosted
+installer replaces its block in place so preceding renewal rules never move.
+See [the font handoff](../public/fonts/vocabulary-renewal/README.md).

@@ -178,9 +178,14 @@ def install():
     uploaded = pointers(sources)
     css_path = ROOT / 'src/fonts.css'
     css = css_path.read_text(encoding='utf8')
-    css = re.sub(re.escape(START) + r'[\s\S]*?' + re.escape(END) + r'\n?', '', css)
     css = replace_urls(css, sources, uploaded)
-    css = expected_block(sources, uploaded) + '\n' + css
+    block = expected_block(sources, uploaded)
+    # Renewal/extension faces can precede this block. Replacing it in place
+    # preserves their recorded candidate order and makes installer replay stable.
+    if START in css:
+        css = re.sub(re.escape(START) + r'[\s\S]*?' + re.escape(END), lambda _: block, css, count=1)
+    else:
+        css = block + '\n' + css
     css_path.write_text(group_vocabulary_faces(css), encoding='utf8')
 
     root_path = ROOT / 'src/routes/__root.tsx'

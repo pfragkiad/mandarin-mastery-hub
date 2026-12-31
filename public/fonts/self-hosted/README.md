@@ -33,3 +33,9 @@ first use and may cache it afterward. Repository text fingerprints, when needed,
 use UTF-8 CRLF-to-LF only; original fonts and licenses retain exact bytes.
 The pinned source CSS and notices have `-text` Git attributes so Windows checkouts
 also retain their checksum-bound original bytes.
+
+F1 additionally aliases existing exact font files into the Vocabulary families;
+its separate [coverage handoff](../vocabulary-renewal/README.md) records those
+ranges without modifying this pinned provenance. Installer replay replaces this
+block in place, retaining any reviewed faces before it. The original source CSS,
+font bytes and five notices remain unchanged.
