@@ -9,7 +9,7 @@ switches style at once from one small download.
 
 Usage: python3 scripts/build-vocabulary-fonts.py <out dir>
 Then upload each file with lovable-assets, and paste the printed unicode-range into the two
-'Tutor Vocabulary' @font-face rules in src/styles.css (src/lib/vocabulary-fonts.test.ts fails
+'Tutor Vocabulary' @font-face rules in src/fonts.css (src/lib/vocabulary-fonts.test.ts fails
 when the vocabulary gains a character the files lack)."""
 import io, re, sys, pathlib, urllib.parse, urllib.request
 from fontTools.merge import Merger

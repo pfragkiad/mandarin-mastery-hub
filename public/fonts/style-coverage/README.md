@@ -19,7 +19,7 @@ script identity, decomposition or Hanzi Writer geometry.
 Build with `python3 scripts/build-style-font-coverage.py --source-dir /tmp/style-fonts
 --output-dir /tmp/style-build`, using the original files named in `sources.json`.
 Upload completed WOFF2 files with `lovable-assets`, save the pointers here and install
-exact faces in the marked shared CSS block. `--check` rebuilds into `/tmp` and checks
+exact faces in the marked `src/fonts.css` block. `--check` rebuilds into `/tmp` and checks
 manifest equality, source/license hashes and all installed CSS ranges. Run the
 companion `src/lib/style-font-coverage.test.ts`; browser checks verify downloaded
 bytes and actual font selection in both styles. Rebuild when runtime data grows.

@@ -3,9 +3,10 @@
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import { appStylesheet } from '../test/app-stylesheet';
 
 const directory = 'public/fonts/style-coverage';
-const css = readFileSync('src/styles.css', 'utf8');
+const css = appStylesheet();
 type Chunk = { file: string; family: string; source: number; codepoints: number[]; sha256: string; bytes: number };
 const manifest = JSON.parse(readFileSync(`${directory}/manifest.json`, 'utf8')) as {
   chunks: Chunk[];

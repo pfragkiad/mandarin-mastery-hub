@@ -10,7 +10,7 @@ original v1.530 URL/SHA-256, original cmap ranges, exact subset points and hashe
 `google-coverage.json` preserves the Google WenKai TC range boundary used for
 selection, with its source URL and original response SHA-256. Do not silently
 refresh this boundary. Existing `Tutor Kai Variants`, vocabulary and TC faces
-retain their priority. `src/styles.css` adds disjoint slices to the existing
+retain their priority. `src/fonts.css` adds disjoint slices to the existing
 `Tutor Kai Extras` family, before `Tutor Rare Han`, so every shared Hanzi surface
 uses the same fallback without local overrides. Sans and print are unchanged.
 This improves 𥐞 and newly added 蟝; unsupported points retain the existing fallback.

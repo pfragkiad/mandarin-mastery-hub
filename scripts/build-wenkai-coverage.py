@@ -72,7 +72,7 @@ def build(source, output, check):
     original = json.loads((ROOT / 'importer/data/pinyin-character-coverage/font-sources.json').read_text())['kai-original']
     raw = source.read_bytes()
     assert sha(raw) == original['sourceSha256'], 'Pinned WenKai v1.530 source changed'
-    css = (ROOT / 'src/styles.css').read_text(encoding='utf8')
+    css = (ROOT / 'src/fonts.css').read_text(encoding='utf8')
     cmap = TTFont(io.BytesIO(raw)).getBestCmap()
     points = sorted((used_points() - existing_coverage(css)) & set(cmap))
     output.mkdir(parents=True, exist_ok=True)

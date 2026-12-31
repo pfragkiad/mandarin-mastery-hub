@@ -2,8 +2,9 @@
 // Source cmap and disjoint ranges are frozen in the manifest; the Python --check rebuilds bytes.
 import { readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import { appStylesheet } from '../test/app-stylesheet';
 
-const css = readFileSync('src/styles.css', 'utf8');
+const css = appStylesheet();
 const directory = 'public/fonts/wenkai-coverage';
 const manifest = JSON.parse(readFileSync(`${directory}/manifest.json`, 'utf8')) as {
   sourceUnicodeRange: string;

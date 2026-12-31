@@ -1,7 +1,7 @@
 # Exact fallback fonts for the Wiktionary character expansion
 
 `rare-*.woff2` are renamed, unmodified-outline subsets for the 2,311 imported
-exact glyphs. `src/styles.css` selects them through disjoint `unicode-range`
+exact glyphs. `src/fonts.css` selects them through disjoint `unicode-range`
 rules with `font-display: swap`, after each existing style's Extras face.
 There is no preload or eager font download. Each slice contains at most 100
 characters; existing styled glyphs retain their earlier font priority.

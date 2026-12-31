@@ -1,10 +1,10 @@
 // Guards the phone fix for look-alike forms: LXGW WenKai TC draws 爲 with 為's glyph and
 // Simplified 内 with 內's, so those exact code points must come from 'Tutor Kai Variants'
 // (scripts/build-kai-variant-font.py), listed before every TC face in the handwritten stack.
-import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import { appStylesheet } from '../test/app-stylesheet';
 
-const css = readFileSync('src/styles.css', 'utf8');
+const css = appStylesheet();
 
 describe('handwritten variant override font', () => {
   const face = css.match(/@font-face \{ font-family: 'Tutor Kai Variants';[^}]*unicode-range: ([^;]+);/);

@@ -3,8 +3,9 @@
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import { appStylesheet } from '../test/app-stylesheet';
 
-const css = readFileSync('src/styles.css', 'utf8');
+const css = appStylesheet();
 const root = readFileSync('src/routes/__root.tsx', 'utf8');
 const directory = 'public/fonts/self-hosted';
 type FontSource = { file: string; url: string; bytes: number; sha256: string };

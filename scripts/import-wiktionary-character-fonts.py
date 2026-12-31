@@ -122,7 +122,7 @@ def build(rebuild=False, verify_cmaps=False):
         assert sha(raw) == checksum, 'Source license changed'
         outputs[OUTPUT / name] = raw
     rules.append(END)
-    path = ROOT / 'src/styles.css'
+    path = ROOT / 'src/fonts.css'
     raw = path.read_bytes()
     newline = '\r\n' if b'\r\n' in raw else '\n'
     css = raw.decode('utf8').replace('\r\n', '\n')
@@ -133,6 +133,12 @@ def build(rebuild=False, verify_cmaps=False):
         css = before + block + after
     else:
         css = css.rstrip('\n') + '\n\n' + block + '\n'
+    outputs[path] = css.replace('\n', newline).encode('utf8')
+    # Font declarations and layout stacks have separate owners.
+    path = ROOT / 'src/styles.css'
+    raw = path.read_bytes()
+    newline = '\r\n' if b'\r\n' in raw else '\n'
+    css = raw.decode('utf8').replace('\r\n', '\n')
     for family in ['Tutor Sans Extras', 'Tutor Kai Extras', 'Tutor Serif Extras']:
         old = f"'{family}',"
         new = f"'{family}', 'Tutor Rare Han',"

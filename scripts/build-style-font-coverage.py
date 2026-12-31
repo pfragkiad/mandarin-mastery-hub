@@ -62,7 +62,7 @@ def build(source_dir, output, check):
             font.save(buffer)
             raw = buffer.getvalue()
         fonts.append((raw, cmap))
-    css = (ROOT / 'src/styles.css').read_text()
+    css = (ROOT / 'src/fonts.css').read_text(encoding='utf8')
     used = common.used_points()
     characters = {ord(row[0]) for row in json.loads((ROOT / 'public/data/characters.json').read_text())['characters']}
     output.mkdir(parents=True, exist_ok=True)

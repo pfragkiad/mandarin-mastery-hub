@@ -62,7 +62,7 @@ def build(source_font=None):
     assert sha((ROOT / 'public/fonts/pinyin-character-coverage/OFL.txt').read_bytes()) == manifest['kai-original']['licenseSha256'], 'Font license changed'
     rules.append(END)
     block = '\n'.join(rules)
-    path = ROOT / 'src/styles.css'
+    path = ROOT / 'src/fonts.css'
     raw = path.read_bytes()
     newline = '\r\n' if b'\r\n' in raw else '\n'
     current = raw.decode('utf8').replace('\r\n', '\n')

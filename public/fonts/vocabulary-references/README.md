@@ -1,7 +1,7 @@
 # Meaning-reference word glyphs
 
 Ten demand-loaded WOFF2 subsets add 821 exact written-form code points to the
-existing shared `Tutor Rare Han` fallback in `src/styles.css`. Existing font
+existing shared `Tutor Rare Han` fallback in `src/fonts.css`. Existing font
 stacks and subset files are unchanged. These fonts provide visible glyphs only,
 never lexical identity, pronunciation or Hanzi Writer geometry.
 

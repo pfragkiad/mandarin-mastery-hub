@@ -17,7 +17,7 @@ Usage: python3 scripts/build-supplement-fonts.py <full-font dir> <out dir>
   <full-font dir> holds the google/fonts originals: LXGWWenKaiTC-Regular.ttf,
   NotoSerifSC[wght].ttf, NotoSansSC[wght].ttf (variable fonts are pinned to wght=400).
 Then upload each file with lovable-assets and paste the printed @font-face rules into
-src/styles.css (src/lib/supplement-fonts.test.ts checks their ranges against the data)."""
+src/fonts.css (src/lib/supplement-fonts.test.ts checks their ranges against the data)."""
 import io, json, pathlib, re, sys, urllib.request
 from fontTools.ttLib import TTFont
 from fontTools import subset

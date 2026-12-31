@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { readCatalog } from '@/test/catalog-fixture';
+import { appStylesheet } from '@/test/app-stylesheet';
 import chartAudio from '@/data/pinyin/audio.json';
 import { catalog, characterAddition, characterDictionaryRadicals, characterRecording, hydrateCatalog, readingMeanings } from './catalog-store';
 import { decompositionDestination, glyphIndex, libraryEntries } from './character-library';
@@ -63,7 +64,7 @@ describe('exact character examples for previously empty sounds', () => {
 
   it('covers the rare exact glyphs in each character style and retains the compiled font and license', () => {
     const sources = JSON.parse(readFileSync('importer/data/pinyin-character-coverage/font-sources.json', 'utf8'));
-    const css = readFileSync('src/styles.css', 'utf8');
+    const css = appStylesheet();
     for (const [key, family] of [['kai-original', 'Tutor Kai Extras'], ['serif', 'Tutor Serif Extras'], ['sans', 'Tutor Sans Extras']] as const) {
       const points = new Set<number>();
       for (const face of css.matchAll(new RegExp(`@font-face \\{ font-family: '${family}';[^}]*unicode-range: ([^;]+);`, 'g'))) {

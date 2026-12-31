@@ -2,8 +2,9 @@
 // vocabulary shows, and the handwritten/print stacks must use them before the sliced web fonts.
 import { readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import { appStylesheet } from '../test/app-stylesheet';
 
-const css = readFileSync('src/styles.css', 'utf8');
+const css = appStylesheet();
 // Every level part of the split vocabulary (src/data/vocabulary/*.json).
 const vocabulary = readdirSync('src/data/vocabulary').filter(name => name.endsWith('.json')).map(name => readFileSync(`src/data/vocabulary/${name}`, 'utf8')).join('');
 

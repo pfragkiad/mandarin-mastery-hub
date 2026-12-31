@@ -1,12 +1,24 @@
 # Supplemental web fonts
 
+Runtime `@font-face` declarations and generated section markers live in
+[`src/fonts.css`](../../src/fonts.css), imported once with the leading imports in
+[`src/styles.css`](../../src/styles.css). Family stacks and layout variables stay
+in `styles.css`. Font builders/readers target `fonts.css`; coverage tests expand
+that local import in place. Font URLs, ranges and demand-driven loading stay intact.
+
+Repository-owned CSS comparisons use UTF-8 with CRLF converted to LF only,
+preserving every other character and its order. Pinned upstream CSS, licences and
+font binaries retain original bytes and exact SHA-256 checksums. The font-specific
+`.gitattributes` entries prevent checkout newline conversion of pinned text; do
+not normalize it or refresh its checksums to conceal a mismatch.
+
 [Meaning-reference words](vocabulary-references/README.md) reuse pinned font
 sources in ten exact-code-point fallback subsets for 821 additional word glyphs.
 Source/subset hashes and licensing are recorded beside the import review.
 
 [Pinyin character coverage](pinyin-character-coverage/README.md) contains a tiny
 original-WenKai web subset and its unchanged OFL license. The other existing
-font subsets remain referenced by `src/styles.css`. [Self-hosted runtime
+font subsets remain referenced by `src/fonts.css`. [Self-hosted runtime
 slices](self-hosted/README.md) mirror the former Google font files on our own
 CDN. Font loads follow exact `unicode-range` demand and do not enter JavaScript
 bundles.

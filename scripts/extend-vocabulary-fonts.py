@@ -54,7 +54,7 @@ def extend(cache, label):
     if cache == ROOT or ROOT in cache.parents:
         raise ValueError('Font cache must remain outside the repository')
     cache.mkdir(parents=True, exist_ok=True)
-    css_path = ROOT / 'src/styles.css'
+    css_path = ROOT / 'src/fonts.css'
     css = css_path.read_text('utf-8')
     text = ''.join(path.read_text('utf-8') for path in (ROOT / 'src/data/vocabulary').glob('*.json'))
     chars = {ord(c) for c in text if 0x3400 <= ord(c) <= 0x9FFF or 0x20000 <= ord(c) <= 0x3FFFF}
@@ -120,7 +120,7 @@ def extend(cache, label):
                         'allNewGlyphsVerified': True, 'slices': verified})
     if rules:
         addition = f'/* {label}: public font slices; new glyphs verified locally without text-subset requests. */\n' + '\n'.join(rules) + '\n'
-        css_path.write_text(css.replace('@custom-variant dark (&:is(.dark *));', '@custom-variant dark (&:is(.dark *));\n' + addition, 1), 'utf-8')
+        css_path.write_text(addition + css, 'utf-8')
     return reports
 
 

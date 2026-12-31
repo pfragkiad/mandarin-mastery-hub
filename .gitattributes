@@ -1,0 +1,18 @@
+# Pinned font provenance keeps original bytes; never apply checkout newline conversion.
+importer/data/pinyin-character-coverage/sans-font-source.css -text
+importer/data/pinyin-character-coverage/serif-font-source.css -text
+importer/data/wiktionary-character-expansion/arphic-license.txt -text
+importer/data/wiktionary-character-expansion/plangothic-license.txt -text
+public/fonts/pinyin-character-coverage/OFL.txt -text
+public/fonts/self-hosted/dm-sans-OFL.txt -text
+public/fonts/self-hosted/google-source.css -text
+public/fonts/self-hosted/lora-OFL.txt -text
+public/fonts/self-hosted/lxgw-wenkai-tc-OFL.txt -text
+public/fonts/self-hosted/noto-sans-OFL.txt -text
+public/fonts/self-hosted/noto-serif-OFL.txt -text
+public/fonts/style-coverage/arphic-license.txt -text
+public/fonts/style-coverage/jigmo-LICENSE.txt -text
+public/fonts/style-coverage/noto-sans-OFL.txt -text
+public/fonts/style-coverage/plangothic-license.txt -text
+public/fonts/wiktionary-character-expansion/arphic-license.txt -text
+public/fonts/wiktionary-character-expansion/plangothic-license.txt -text

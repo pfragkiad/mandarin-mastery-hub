@@ -15,7 +15,7 @@ Usage: python3 scripts/build-kai-variant-font.py <LXGWWenKaiTC-Regular.ttf> <LXG
   TC:  https://github.com/google/fonts/raw/main/ofl/lxgwwenkaitc/LXGWWenKaiTC-Regular.ttf
   GB:  https://github.com/lxgw/LxgwWenKai/releases/latest/download/LXGWWenKai-Regular.ttf
 Then upload kai-variants.woff2 with lovable-assets and paste the printed @font-face rule into
-src/styles.css (src/lib/kai-variant-font.test.ts guards the range and the stack order)."""
+src/fonts.css (src/lib/kai-variant-font.test.ts guards the range and the stack order)."""
 import pathlib, re, sys
 from fontTools.ttLib import TTFont
 from fontTools import subset

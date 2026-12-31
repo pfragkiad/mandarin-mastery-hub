@@ -4,6 +4,9 @@ This directory mirrors every Google-hosted WOFF2 file used by the app: 426
 unique demand-loaded subsets, 18,872,352 bytes in total. The runtime CSS and
 root shell reference only the Lovable CDN URLs in these `.asset.json` pointers;
 they no longer request `fonts.googleapis.com` or `fonts.gstatic.com`.
+The installed block and all runtime faces are in [`src/fonts.css`](../../../src/fonts.css),
+imported by the layout stylesheet. `prepare` reads that font file, `install`
+updates it, and `check` checks both runtime stylesheets and the root shell.
 
 `google-source.css` is the exact original Google stylesheet response, kept only
 as provenance for its family/style/weight declarations and Unicode ranges. It
@@ -25,3 +28,5 @@ Self-hosting removes the third-party font dependency; it does not by itself make
 the application available offline. Browsers still fetch each required slice on
 first use and may cache it afterward. Repository text fingerprints, when needed,
 use UTF-8 CRLF-to-LF only; original fonts and licenses retain exact bytes.
+The pinned source CSS and notices have `-text` Git attributes so Windows checkouts
+also retain their checksum-bound original bytes.

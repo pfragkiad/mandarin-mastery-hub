@@ -78,7 +78,7 @@ def prepare(cache):
     (cache / 'licenses').mkdir(parents=True, exist_ok=True)
     google_raw = fetch(GOOGLE_STYLESHEET_URL)
     google_css = google_raw.decode('utf8')
-    css = (ROOT / 'src/styles.css').read_text(encoding='utf8')
+    css = (ROOT / 'src/fonts.css').read_text(encoding='utf8')
     previous_path = FONT_DIR / 'sources.json'
     previous = load_json(previous_path) if previous_path.exists() else {'fonts': []}
     urls = font_urls(css) | font_urls(google_css) | {font['url'] for font in previous['fonts']}
@@ -175,14 +175,11 @@ def expected_block(sources, uploaded):
 def install():
     sources = load_json(FONT_DIR / 'sources.json')
     uploaded = pointers(sources)
-    css_path = ROOT / 'src/styles.css'
+    css_path = ROOT / 'src/fonts.css'
     css = css_path.read_text(encoding='utf8')
     css = re.sub(re.escape(START) + r'[\s\S]*?' + re.escape(END) + r'\n?', '', css)
     css = replace_urls(css, sources, uploaded)
-    marker = '@custom-variant dark (&:is(.dark *));'
-    if marker not in css:
-        raise ValueError('Shared CSS insertion point is missing')
-    css = css.replace(marker, marker + '\n' + expected_block(sources, uploaded), 1)
+    css = expected_block(sources, uploaded) + '\n' + css
     css_path.write_text(css, encoding='utf8')
 
     root_path = ROOT / 'src/routes/__root.tsx'
@@ -203,7 +200,8 @@ def check(cache):
         raw = (FONT_DIR / license['file']).read_bytes()
         assert sha(raw) == license['sha256'], f'License changed: {license["file"]}'
         assert len(raw) == license['bytes'], f'License size changed: {license["file"]}'
-    css = (ROOT / 'src/styles.css').read_text(encoding='utf8')
+    css = (ROOT / 'src/fonts.css').read_text(encoding='utf8')
+    css += (ROOT / 'src/styles.css').read_text(encoding='utf8')
     root = (ROOT / 'src/routes/__root.tsx').read_text(encoding='utf8')
     assert 'fonts.googleapis.com' not in css and 'fonts.gstatic.com' not in css, 'Runtime CSS still uses Google'
     assert 'fonts.googleapis.com' not in root and 'fonts.gstatic.com' not in root, 'Root still uses Google'

@@ -603,7 +603,7 @@ def font_assets(prepare=False, verify_cmaps=False):
     output = ROOT / 'public/fonts/vocabulary-references'
     plan = load_plan()
     wanted = {ord(c) for e in plan['entries'] for form in (e['simplified'], e.get('traditional') or '') for c in form if re.fullmatch(HAN, c)}
-    css_path = ROOT / 'src/styles.css'
+    css_path = ROOT / 'src/fonts.css'
     css_raw = css_path.read_bytes()
     css = css_raw.decode('utf-8').replace('\r\n', '\n')
     if prepare:

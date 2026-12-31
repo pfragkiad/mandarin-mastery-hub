@@ -4,13 +4,14 @@
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { describe, expect, it } from 'vitest';
+import { appStylesheet } from '../test/app-stylesheet';
 
-const css = readFileSync('src/styles.css', 'utf8');
+const css = appStylesheet();
 
 /** Union of the unicode-ranges of every @font-face rule for `family` (extras ship as two files). */
-function coverage(family: string): Set<number> {
+function coverage(family: string, sheet = css): Set<number> {
   const points = new Set<number>();
-  for (const face of css.matchAll(new RegExp(`@font-face \\{ font-family: '${family}';[^}]*unicode-range: ([^;]+);`, 'g'))) {
+  for (const face of sheet.matchAll(new RegExp(`@font-face \\{ font-family: '${family}';[^}]*unicode-range: ([^;]+);`, 'g'))) {
     for (const part of face[1]!.split(',')) {
       const [a, b] = part.trim().slice(2).split('-').map(h => parseInt(h, 16));
       for (let p = a!; p <= (b ?? a!); p++) points.add(p);
@@ -27,7 +28,9 @@ describe('extras font faces', () => {
     };
     const points = manifest.chunks.flatMap(chunk => chunk.codepoints);
     expect(new Set(points).size).toBe(points.length);
-    expect(coverage('Tutor Rare Han')).toEqual(new Set(plan.glyphs.map(glyph => glyph.codePointAt(0)!)));
+    // Meaning-reference words have their own separately bound slices in this family.
+    const block = css.split('/* Wiktionary character fallback fonts: begin */')[1]!.split('/* Wiktionary character fallback fonts: end */')[0]!;
+    expect(coverage('Tutor Rare Han', block)).toEqual(new Set(plan.glyphs.map(glyph => glyph.codePointAt(0)!)));
     for (const chunk of manifest.chunks) {
       const raw = readFileSync(`public/fonts/wiktionary-character-expansion/${chunk.file}`);
       expect(createHash('sha256').update(raw).digest('hex')).toBe(chunk.sha256);
