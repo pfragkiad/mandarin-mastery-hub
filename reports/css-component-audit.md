@@ -2,7 +2,7 @@
 
 Reviewed 2026-12-31 against `641d3c1e8`. The original audit was read-only. Before publishing, the checkout was fast-forwarded to `0df1a04b5`; references below were refreshed for its practice reset and chevron-alignment changes. Measurements and validation in the audit remain those of the original reviewed baseline.
 
-The fix pass repaired the unresolved CSS tokens and completed the conservative stylesheet cleanup below. Unused UI scaffolding, the practice component's standalone branch, Button sizing and font-file extraction remain separate refactor opportunities. Existing shared record, audio, meaning and measured-layout components remain the foundation.
+The fix pass repaired the unresolved CSS tokens and completed the conservative stylesheet cleanup below. [R1 subsequently removed the unused UI scaffolding and dependencies](component-refactor-r1.md). The practice component's standalone branch, Button sizing and font-file extraction remain separate refactor opportunities. Existing shared record, audio, meaning and measured-layout components remain the foundation.
 
 The remaining work is organized in [four core component refactoring batches plus optional presentation extraction and font/CSS separation](component-refactor-plan.md). The recommended order is R1 → R4 → R2 → R3, with dependencies, scope and completion checks in the plan.
 
@@ -51,7 +51,7 @@ These are invalid-at-computed-value failures. A declaration using an unresolved 
 
    Keep the shared Button and introduce one explicit control-text-size contract for ordinary controls, card actions and compact badges. Let the relevant role supply the value, instead of maintaining a growing global exclusion list plus local counter-overrides. Migrate one role at a time; retain special Hanzi tiles, bookmarks, speakers and pair markers under their existing shared contracts. This can simplify both component class lists and the cascade without changing the owner-approved sizes.
 
-4. **Remove unused generated UI components before abstracting active domain components further.** An import/export graph of production `.ts`/`.tsx`/`.js`/`.jsx` files, including literal dynamic imports and `@/` aliases, found 47 UI modules. Twenty-three have no incoming production imports; 26 are unreachable from the router/start/server/root entry graph when their unused helper chains are included. The two existing `import.meta.glob` patterns load data, not UI modules.
+4. **Remove unused generated UI components before abstracting active domain components further — completed in R1.** The original import/export graph of production `.ts`/`.tsx`/`.js`/`.jsx` files, including literal dynamic imports and `@/` aliases, found 47 UI modules. Twenty-three had no incoming production imports; 26 were unreachable from the router/start/server/root entry graph when their unused helper chains were included. The two existing `import.meta.glob` patterns load data, not UI modules. [R1](component-refactor-r1.md) rechecked consumers including tests/scripts/configuration and removed the 26 modules, their exclusive mobile hook and 19 unused dependencies.
 
    The unreachable set is:
 
@@ -62,7 +62,7 @@ These are invalid-at-computed-value failures. A declaration using an unresolved 
    scroll-area, sidebar, skeleton, slider, table, toggle-group, toggle
    ```
 
-   The unused [UI sidebar](../src/components/ui/sidebar.tsx) alone is 744 lines; navigation actually lives in [the tutor shell](../src/components/tutor/shell.tsx). Remove unused modules in a separate cleanup, then check whether their exclusive dependencies can leave the package manifest/lockfile. Examples include `recharts`, `embla-carousel-react`, `react-day-picker`, `cmdk` and several Radix packages. A package-level usage check remains necessary before uninstalling anything, including config/scripts/test consumers.
+   The removed [UI sidebar at the pre-R1 snapshot](https://github.com/pfragkiad/mandarin-mastery-hub/blob/808c1cf1c/src/components/ui/sidebar.tsx) alone was 744 lines; navigation lives in [the tutor shell](../src/components/tutor/shell.tsx). Source removal and dependency cleanup were separate commits. Package-level usage checks covered code, tests, scripts and configuration; packages still used by active controls were retained.
 
    This is a source/dependency-maintenance opportunity. The import findings alone do not prove these modules contribute JavaScript to the production bundle. The broad [Tailwind source scan](https://github.com/pfragkiad/mandarin-mastery-hub/blob/0df1a04b5d2e348f57193c594316f18bdcf8bc31/src/styles.css#L3) is another reason to remove unused scaffolding, but CSS savings should be measured rather than assumed.
 
@@ -90,4 +90,4 @@ Glyph and vocabulary cards share measured fitting hooks. Their different data id
 - Loaded that emitted CSS in headless Chrome with isolated search, segmented-control and loading-card DOM fixtures. Verified the focus halo, border, padding and radius failures, and checked that supplying the missing variables changes the computed styles as expected. These were stylesheet fixtures, not a visual regression run across full application routes. The checklist hover finding is based on token resolution and the active consumer, not a full-page hover screenshot.
 - No source hashes were compared or refreshed, no data/font bytes were changed, and source byte totals above describe this checkout rather than portable fingerprints. The pre-existing untracked `reports/image.png` was left untouched.
 
-The token repairs, rendered-style coverage, confirmed dead-selector cleanup and listed unconditional size defaults are complete. Remaining refactors can migrate control sizing, remove unused UI scaffolding, narrow practice presentation and extract styles by responsibility while preserving cascade order. Check Grid/List, narrow/wide layouts, light/dark themes, keyboard focus, portalled forms and Recall after the relevant change. The existing published-build CSS guards remain necessary.
+The token repairs, rendered-style coverage, confirmed dead-selector cleanup, listed unconditional size defaults and R1 scaffolding/dependency removal are complete. Remaining refactors can migrate control sizing, narrow practice presentation and extract styles by responsibility while preserving cascade order. Check Grid/List, narrow/wide layouts, light/dark themes, keyboard focus, portalled forms and Recall after the relevant change. The existing published-build CSS guards remain necessary.

@@ -36,7 +36,8 @@
 # Current request
 ## Component refactoring
 - [x] Repair unresolved CSS tokens and conservatively remove retired stylesheet rules (`ad4d5ed69`); 101 tests, 32 computed-style browser checks and production build pass.
-- [ ] Follow the [component refactoring batches](reports/component-refactor-plan.md) in order R1 → R4 → R2 → R3; reassess optional R5 after R4 and keep R6 separate. Record commits, validation and any pending manual Recall checks in that plan.
+- [x] Complete [R1](reports/component-refactor-r1.md): remove 26 unused UI modules, their mobile hook and 19 dependencies in separate source/dependency commits (`f5c87b1db`, `02bd67b4e`); 145 tests, TypeScript, production build, lock checks and 32 browser style checks pass.
+- [ ] Continue the [component refactoring batches](reports/component-refactor-plan.md) with R4 → R2 → R3; reassess optional R5 after R4 and keep R6 separate. Record commits, validation and any pending manual Recall checks in that plan.
 
 ## Practice Reset all
 - [x] Reset every mounted character writer through one shared reset signal, not only the dropdown's saved progress; selecting the second and third characters after Reset all must show fresh writing areas.

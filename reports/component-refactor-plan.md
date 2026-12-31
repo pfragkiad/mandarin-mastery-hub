@@ -1,10 +1,10 @@
 # Component refactoring batches
 
-Planning baseline: `ad4d5ed69`, after the [CSS fixes and audit](css-component-audit.md). These are implementation batches, each ending in reviewed changes, relevant passing checks and a separate commit. No component refactor is included in this planning change.
+Planning baseline: `ad4d5ed69`, after the [CSS fixes and audit](css-component-audit.md). These are implementation batches, each ending in reviewed changes, relevant passing checks and a separate commit. Progress and validation are recorded below.
 
 | Batch | Scope | Depends on | Rough effort, including checks | Status |
 | --- | --- | --- | --- | --- |
-| R1 | Remove unused UI scaffolding and then its exclusive dependencies | None | 20–40 minutes | Planned |
+| R1 | Remove unused UI scaffolding and then its exclusive dependencies | None | 20–40 minutes | Complete |
 | R4 | Make record practice explicitly embedded and remove its dormant presentation | None | 45–75 minutes | Planned |
 | R2 | Establish shared Button text sizing; migrate ordinary controls | None | 30–45 minutes | Planned |
 | R3 | Migrate fitted card actions and compact badges to that sizing contract | R2 | 30–60 minutes | Planned |
@@ -16,6 +16,8 @@ Recommended sequence: **R1 → R4 → R2 → R3**. Keep the existing batch IDs s
 Estimates are planning ranges, not deadlines; update them if a batch exposes additional consumers or test work. A batch that grows beyond its stated scope should become another named batch rather than expanding into unrelated changes.
 
 **R1 — Remove unused UI scaffolding**
+
+Completed in `f5c87b1db` (27 source files, 3,169 lines) and `02bd67b4e` (19 dependencies and both lockfiles). See [R1 evidence and validation](component-refactor-r1.md): 145 tests, TypeScript, production build, lock checks and 32 browser style checks pass.
 
 - Recheck the audit's 26 candidate modules under `src/components/ui/` against the current import/export graph, literal dynamic imports, globs, tests, scripts and configuration. Do not equate missing literal class names with unused UI.
 - Delete only modules with no retained consumer. The unused generated sidebar is a candidate; `src/components/tutor/shell.tsx` is the active navigation and stays intact.
@@ -76,6 +78,7 @@ Estimates are planning ranges, not deadlines; update them if a batch exposes add
 
 | Batch | Commit(s) | Validation and result |
 | --- | --- | --- |
-| R1, R4, R2, R3 | — | Not started; recommended execution order |
+| R1 | `f5c87b1db`, `02bd67b4e` | Complete; [source/dependency evidence and checks](component-refactor-r1.md) |
+| R4, R2, R3 | — | Not started; next in recommended execution order |
 | R5 | — | Optional; reassess after R4 |
 | R6 | — | Deferred; optional |
