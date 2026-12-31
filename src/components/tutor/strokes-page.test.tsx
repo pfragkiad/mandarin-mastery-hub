@@ -1,7 +1,13 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { readCatalog } from '@/test/catalog-fixture';
 import { cleanup, fireEvent, render, screen, waitFor, act, within } from '@testing-library/react';
-import { StrokesPage, WritingPractice } from './writing-practice';
+import HanziWriter from 'hanzi-writer';
+import { StrokesPage, WritingPractice, characterDecompositionPanel } from './writing-practice';
+import { useState, type ComponentProps } from 'react';
+import { CharacterDetails } from './characters-page';
+import { WordDetailContent } from './word-card';
+import { libraryEntries, glyphDecomposition, type LibraryEntry } from '@/lib/character-library';
+import { radicalFamily, radicalForms } from '@/lib/radical-strokes';
 import { hydrateCatalog, type CatalogData } from '@/lib/catalog-store';
 import type { RadicalStrokeFile } from '@/lib/radical-strokes';
 import type { Word } from '@/lib/mandarin';
@@ -9,6 +15,7 @@ import * as catalogStore from '@/lib/catalog-store';
 import * as strokeNameSource from '@/lib/stroke-names';
 
 const navigateSpy = vi.hoisted(() => vi.fn());
+const route = vi.hoisted(() => ({ search: {} as Record<string, unknown>, pathname: '/characters' }));
 vi.mock('@tanstack/react-router', () => ({
   // The mock keeps the classes and the selection marker the real Link gets, so tests can see
   // which form tile is the current one (the sliding frame is chosen from that tile).
@@ -16,6 +23,8 @@ vi.mock('@tanstack/react-router', () => ({
   Link: ({ children, className, to, search, 'aria-current': ariaCurrent }: { children?: React.ReactNode; className?: string; to?: string; search?: unknown; 'aria-current'?: 'page' | 'step' | 'location' | 'date' | 'time' | boolean | 'true' | 'false' }) =>
     <a className={className} aria-current={ariaCurrent} data-to={to} data-search={typeof search === 'object' ? JSON.stringify(search) : undefined}>{children}</a>,
   useNavigate: () => navigateSpy,
+  useSearch: (options?: { select?: (search: Record<string, unknown>) => unknown }) => options?.select ? options.select(route.search) : route.search,
+  useLocation: (options?: { select?: (location: { pathname: string }) => unknown }) => options?.select ? options.select(route) : route,
   useRouter: () => ({ history: { back: () => {} } }),
 }));
 /** Word practice picks its character from a dropdown whose menu lists one progress tile per
@@ -30,10 +39,24 @@ const writer = vi.hoisted(() => ({
   cancelQuiz: vi.fn(), quiz: vi.fn(), showCharacter: vi.fn(), hideCharacter: vi.fn(),
   showOutline: vi.fn(), hideOutline: vi.fn(), pauseAnimation: vi.fn(), setSpeed: vi.fn(),
 }));
-vi.mock('hanzi-writer', () => ({ default: { create: writer.create } }));
+// All sibling lazy imports share this real factory; only native instances are replaced.
+vi.spyOn(HanziWriter, 'create').mockImplementation((...args) => writer.create(...args));
+
+/** Model separate mounted native writers so a hidden sibling cannot overwrite the
+ * selected character's mock quiz callbacks. These are unit events, not browser drawing. */
+function loadedWritersByGlyph() {
+  type Callbacks = { onCorrectStroke: (event: { strokeNum: number; mistakesOnStroke: number }) => void; onComplete: (event: { totalMistakes: number }) => void; quizStartStrokeNum: number };
+  const quizzes = new Map<string, Callbacks>();
+  writer.create.mockImplementation((_element: unknown, glyph: string, options: { onLoadCharDataSuccess?: () => void }) => {
+    const instance = { ...writer, quiz: vi.fn((callbacks: Callbacks) => { quizzes.set(glyph, callbacks); writer.quiz(callbacks); }) };
+    queueMicrotask(() => options.onLoadCharDataSuccess?.());
+    return instance;
+  });
+  return quizzes;
+}
 vi.mock('./workspace', () => ({
   useWorkspace: () => ({
-    items: [], saved: [], toggleSaved: () => {},
+    items: [], saved: [], bookmarkCollections: [], toggleSaved: () => {}, ensureWordFrequency: () => {},
     preferences: { includeTraditional: false, pinyin: true, slow: false, gridHints: true },
     catalogVersion: 1, theme: 'light',
   }),
@@ -69,13 +92,38 @@ const catalogData: CatalogData = {
 
 hydrateCatalog(catalogData);
 
+/** Use the production record-card owners; only router state and source data are fixtures.
+ * Character selection goes through the card URL adapter and keeps the exact word record. */
+function RecordPractice({ initialCharacter = '学', mode = 'trace', focus = 0, family, variant }: Omit<ComponentProps<typeof StrokesPage>, 'embedded'>) {
+  const [navigation, setNavigation] = useState<Record<string, unknown>>({});
+  route.search = { ...navigation, card: navigation['card'] ?? 'practice', mode, focus };
+  navigateSpy.mockImplementation((options: { search?: Record<string, unknown> | ((previous: Record<string, unknown>) => Record<string, unknown>) }) => {
+    setNavigation(typeof options.search === 'function' ? options.search(route.search) : options.search ?? {});
+  });
+  if (Array.from(initialCharacter).length > 1) {
+    route.pathname = '/vocabulary';
+    const word: Word = { id: 'fixture-word', hanzi: initialCharacter, pinyin: initialCharacter === '学要' ? 'xué yào' : 'xué yǐ', meaning: 'test word', type: 'noun', collection: 'Test', level: '1', sentence: '', translation: '', entryKind: 'word' };
+    return <WordDetailContent word={word}/>;
+  }
+  route.pathname = '/characters';
+  const familyId = family ?? radicalForms(initialCharacter)[0]?.family.id;
+  const selectedFamily = familyId ? radicalFamily(familyId) : undefined;
+  const kind = selectedFamily ? 'Radicals' : 'Characters';
+  const glyph = selectedFamily?.canonical ?? initialCharacter;
+  const entry: LibraryEntry = libraryEntries(kind).find(row => row.hanzi === glyph) ?? {
+    id: `${kind}:${glyph}`, hanzi: glyph, pinyin: selectedFamily?.familyPinyin ?? '', meaning: 'test radical', note: `2 strokes · Radical #${familyId}`,
+    ...(familyId ? { kangxiIndex: familyId } : {}), ...glyphDecomposition(glyph),
+  };
+  return <CharacterDetails entry={entry} kind={kind} variant={variant}/>;
+}
+
 describe('single-character progress meaning', () => {
   afterEach(() => { cleanup(); hydrateCatalog(catalogData); localStorage.clear(); });
 
   it.each(['trace', 'recall'] as const)('shows only 说’s authored first meaning in %s', async mode => {
     hydrateCatalog(readCatalog());
     writer.create.mockReturnValue(writer);
-    render(<StrokesPage initialCharacter="说" mode={mode}/>);
+    render(<RecordPractice initialCharacter="说" mode={mode}/>);
     await waitFor(() => {
       const meaning = document.querySelector('.practice-progress-row .stroke-progress-meaning > .glyph-usage-meaning');
       expect(meaning?.textContent).toBe('to speak; to talk; to say');
@@ -167,12 +215,8 @@ const familyFile: RadicalStrokeFile = {
   }],
 };
 
-const practiceHeading = () => screen.getByRole('heading', { name: 'Write 学' });
-const titleGlyph = () => practiceHeading().querySelector('.practice-title-glyph');
-
-const visibleHeadingGlyphs = () => Array.from(practiceHeading().querySelectorAll(':scope > span'))
-  .filter(node => !node.classList.contains('sr-only'))
-  .map(node => node.textContent);
+const titleGlyph = () => document.querySelector('.catalog-detail-glyph-row strong');
+const visibleHeadingGlyphs = () => Array.from(document.querySelectorAll('.catalog-detail-glyph-row strong')).map(node => node.textContent);
 
 describe('character practice sections by mode', () => {
   vi.spyOn(HTMLCanvasElement.prototype, 'getContext').mockReturnValue(null);
@@ -180,11 +224,12 @@ describe('character practice sections by mode', () => {
   // Pill choices are remembered in localStorage; each test starts from the first-visit defaults.
   afterEach(() => { cleanup(); localStorage.clear(); });
   const decompositionPill = () => screen.queryByRole('tab', { name: 'Decomposition' });
+  const chooseDecomposition = () => { fireEvent.mouseDown(decompositionPill()!, { button: 0, ctrlKey: false }); fireEvent.click(decompositionPill()!); };
 
   it('keeps the breakdown closed until the Decomposition tab opens it', async () => {
-    render(<StrokesPage initialCharacter="学" mode="watch"/>);
+    render(<RecordPractice initialCharacter="学" mode="watch"/>);
     expect(screen.queryByText('Hanzi graphical structure')).toBeNull();
-    fireEvent.click(decompositionPill()!);
+    chooseDecomposition();
     expect(decompositionPill()).toHaveAttribute('aria-selected', 'true');
     expect(await screen.findByText('Hanzi graphical structure')).toBeInTheDocument();
     expect(titleGlyph()).not.toHaveClass('sr-only');
@@ -193,22 +238,23 @@ describe('character practice sections by mode', () => {
     expect(document.querySelector('.practice-facts')).toBeNull();
   });
 
-  it('puts the title above one writing card, with the breakdown inside its Strokes panel', async () => {
-    render(<StrokesPage initialCharacter="学" mode="watch"/>);
+  it('keeps the shared heading above one writing card and owns Decomposition outside it', async () => {
+    render(<RecordPractice initialCharacter="学" mode="watch"/>);
+    expect(document.querySelectorAll('.catalog-detail-title')).toHaveLength(1);
     const page = document.querySelector('.practice-page-content')!;
-    expect(page.firstElementChild).toHaveClass('practice-header');
-    const blocks = Array.from(document.querySelectorAll('.practice-layout > *'));
-    // The writing card, then the footer action row that holds the printable sheet.
-    expect(blocks).toHaveLength(2);
+    expect(page.firstElementChild).toHaveClass('practice-layout');
+    const blocks = Array.from(page.querySelectorAll('.practice-layout > *'));
+    expect(blocks).toHaveLength(1);
     expect(blocks[0]).toHaveClass('writing-tool');
-    expect(blocks[1]).toHaveClass('detail-reference-row');
     expect(document.querySelector('.practice-detail')).toBeNull();
-    fireEvent.click(decompositionPill()!);
-    await waitFor(() => expect(blocks[0]?.querySelector('.stroke-drawer-decomposition')?.textContent).toContain('Hanzi graphical structure'));
+    chooseDecomposition();
+    const structure = await screen.findByText('Hanzi graphical structure');
+    expect(structure.closest('.writing-tool')).toBeNull();
+    expect(blocks[0]).toHaveAttribute('hidden');
   });
 
   it('shows Strokes and Decomposition one at a time in the same drawer', async () => {
-    render(<StrokesPage initialCharacter="学" mode="watch"/>);
+    render(<WritingPractice character="学" mode="watch" decomposition={characterDecompositionPanel('学', null)}/>);
     const strokesPill = await screen.findByRole('tab', { name: 'Strokes' });
     // The drawer tabs are not canvas switches: Arrows, Next stroke and Names sit in the writing square.
     expect(screen.queryByRole('button', { name: 'Strokes' })).toBeNull();
@@ -226,36 +272,38 @@ describe('character practice sections by mode', () => {
     await waitFor(() => expect(document.querySelector('.stroke-drawer .stroke-guide-strip')).not.toBeNull());
   });
 
-  it('shows no form tiles for a simplified-only character', () => {
-    render(<StrokesPage initialCharacter="学" mode="watch"/>);
-    expect(document.querySelector('.practice-header-forms')).toBeNull();
+  it('omits the form switch when only one recorded character form is available', () => {
+    render(<RecordPractice initialCharacter="要" mode="watch"/>);
+    expect(document.querySelector('.catalog-detail-forms .form-switch')).toBeNull();
   });
 
   it('locks the breakdown in recall, keeping its tab, the reading and the meaning', () => {
-    render(<StrokesPage initialCharacter="学" mode="recall"/>);
+    render(<WritingPractice character="学" mode="recall" decomposition={characterDecompositionPanel('学', null)} reading={{ spoken: '学', reading: 'xué' }} fact={{ meaning: 'learn' }}/>);
     // The locked tab remains visible, but its recorded breakdown never mounts.
     expect(decompositionPill()).toBeDisabled();
     expect(screen.queryByText('Hanzi graphical structure')).toBeNull();
-    // Recall keeps "Write" but the glyph is only read aloud by screen readers.
-    expect(titleGlyph()).toHaveClass('sr-only');
+    // The writer keeps the recorded clue while its own answer panels stay locked.
     expect(document.querySelector('.practice-facts')).toBeNull();
+    cleanup();
+    render(<RecordPractice initialCharacter="学" mode="recall"/>);
     expect(screen.getByText('xué')).toBeInTheDocument();
     expect(screen.getAllByText('learn').length).toBeGreaterThan(0);
   });
 
   it('creates the writer with character and outline hidden on direct Recall entry', async () => {
     writer.create.mockClear();
-    render(<StrokesPage initialCharacter="学" mode="recall"/>);
+    render(<RecordPractice initialCharacter="学" mode="recall"/>);
     await waitFor(() => expect(writer.create).toHaveBeenCalled());
     expect(writer.create.mock.calls[0]?.[2]).toMatchObject({ showCharacter: false, showOutline: false });
+    expect(document.querySelector('.catalog-detail-glyph-row .is-blurred')).toHaveAttribute('aria-hidden', 'true');
   });
 
   it('shows the radical family and its recorded graphical breakdown, never a stroke breakdown', async () => {
     hydrateCatalog(catalogData, undefined, familyFile);
-    render(<StrokesPage initialCharacter="冂" mode="watch"/>);
+    render(<RecordPractice initialCharacter="冂" mode="watch"/>);
     expect(screen.getByRole('group', { name: 'Forms of Kangxi radical 17' })).toBeInTheDocument();
     // A radical with a recorded tree gets the same Decomposition tab as characters.
-    fireEvent.click(decompositionPill()!);
+    chooseDecomposition();
     expect(await screen.findByText('Hanzi graphical structure')).toBeInTheDocument();
     expect(document.body.textContent).not.toContain('RADICAL FAMILY');
     expect(document.body.textContent).not.toContain('STROKE DECOMPOSITION');
@@ -263,31 +311,32 @@ describe('character practice sections by mode', () => {
 
   it('never lends a radical heading’s breakdown to a variant form without its own tree', () => {
     hydrateCatalog(catalogData, undefined, familyFile);
-    render(<StrokesPage initialCharacter="⺆" family={17} variant="alt" mode="watch"/>);
-    expect(decompositionPill()).toBeNull();
+    render(<RecordPractice initialCharacter="⺆" family={17} variant="alt" mode="watch"/>);
+    expect(decompositionPill()).toBeDisabled();
+    expect(screen.queryByText('Hanzi graphical structure')).toBeNull();
   });
 
   it('omits the form switch for a one-form radical family, whose title already shows that form', () => {
     hydrateCatalog(catalogData, undefined, familyFile);
-    render(<StrokesPage initialCharacter="乙" mode="watch"/>);
-    expect(document.querySelector('.practice-header .form-switch')).toBeNull();
+    render(<RecordPractice initialCharacter="乙" mode="watch"/>);
+    expect(document.querySelector('.catalog-detail-title .form-switch')).toBeNull();
   });
 
   it('labels radical practice with the Radical pill instead of Character', () => {
     hydrateCatalog(catalogData, undefined, familyFile);
-    render(<StrokesPage initialCharacter="乙" mode="watch"/>);
-    expect(document.querySelector('.practice-pills .word-hsk-id:not(.traditional-pill)')?.textContent).toBe('Radical #5');
+    render(<RecordPractice initialCharacter="乙" mode="watch"/>);
+    expect(document.querySelector('.catalog-detail-title')?.textContent).toContain('Radical #5');
   });
 
   it('shows the heading with the hanzi only, without the Kangxi suffix', () => {
     hydrateCatalog(catalogData, undefined, familyFile);
-    render(<StrokesPage initialCharacter="乙" mode="watch"/>);
-    expect(screen.getByRole('heading', { name: 'Write 乙' })).toBeInTheDocument();
+    render(<RecordPractice initialCharacter="乙" mode="watch"/>);
+    expect(document.querySelector('.catalog-detail-glyph-row strong')?.textContent).toBe('乙');
   });
 
   it('keeps the radical form tiles blurred and the breakdown tab locked in recall', () => {
     hydrateCatalog(catalogData, undefined, familyFile);
-    render(<StrokesPage initialCharacter="冂" mode="recall"/>);
+    render(<RecordPractice initialCharacter="冂" mode="recall"/>);
     const group = screen.getByRole('group', { name: 'Forms of Kangxi radical 17' });
     const blurred = Array.from(group.querySelectorAll('strong.form-switch-glyph.is-blurred'));
     expect(blurred.length).toBeGreaterThan(0);
@@ -298,14 +347,14 @@ describe('character practice sections by mode', () => {
       expect(tile).toHaveAttribute('aria-hidden', 'true');
       expect(tile).toHaveAttribute('lang', 'zh-CN');
     });
-    // Recall keeps the radical's breakdown tab visible but locked, like characters.
-    expect(decompositionPill()).toBeDisabled();
+    // The host owns the separate Decomposition face; its content stays closed in Recall.
+    expect(decompositionPill()).not.toHaveAttribute('aria-selected', 'true');
     expect(screen.queryByText('Hanzi graphical structure')).toBeNull();
   });
 
   it('marks the chosen form with one frame that wears that form\'s identity ink', async () => {
     hydrateCatalog(catalogData, undefined, familyFile);
-    render(<StrokesPage initialCharacter="冂" mode="recall"/>);
+    render(<RecordPractice initialCharacter="冂" mode="recall"/>);
     const group = screen.getByRole('group', { name: 'Forms of Kangxi radical 17' });
     const frame = group.querySelector('.form-switch-thumb');
     expect(frame).not.toBeNull();
@@ -322,23 +371,23 @@ describe('character practice sections by mode', () => {
   });
 
   it("word practice shows a character strip with each character's own reading, blanked in recall", () => {
-    const { unmount } = render(<StrokesPage initialCharacter="学乙" mode="trace"/>);
+    const { unmount } = render(<RecordPractice initialCharacter="学乙" mode="trace"/>);
     expect(screen.getByRole('group', { name: 'Characters in this word' }).closest('.writing-tool')).not.toBeNull();
     const strip = characterMenu();
     expect(Array.from(strip.querySelectorAll('.word-strip-pinyin')).map(node => node.textContent)).toEqual(['xué', 'yǐ']);
     // The focused 学 tile waits for its writer with an empty picture (no glyph flash); 乙 shows its hanzi.
     expect(strip.textContent).toContain('乙');
-    // Words have no traditional records yet, so no form tiles.
-    expect(document.querySelector('.practice-header-forms')).toBeNull();
+    // This fixture has one recorded spelling, so it has no form switch.
+    expect(document.querySelector('.catalog-detail-forms .form-switch')).toBeNull();
     unmount();
-    render(<StrokesPage initialCharacter="学乙" mode="recall"/>);
+    render(<RecordPractice initialCharacter="学乙" mode="recall"/>);
     const recallStrip = characterMenu();
     expect(recallStrip.textContent).not.toContain('学');
     expect(recallStrip.textContent).not.toContain('乙');
   });
 
   it("puts each tile's reading and its speaker in one centred pair", () => {
-    const { unmount } = render(<StrokesPage initialCharacter="学乙" mode="trace"/>);
+    const { unmount } = render(<RecordPractice initialCharacter="学乙" mode="trace"/>);
     const strip = characterMenu();
     // The focused 学 tile is the live progress tile, so its reading pair lives there; 乙 is the
     // inactive tile. Both readings sit in the head's centre column with the speaker right after.
@@ -356,7 +405,7 @@ describe('character practice sections by mode', () => {
   });
 
   it('shows a multi-reading character\'s primary reading, audio and primary meaning in both selector views', () => {
-    render(<StrokesPage initialCharacter="学要" focus={1} mode="trace"/>);
+    render(<RecordPractice initialCharacter="学要" focus={1} mode="trace"/>);
     const closed = document.querySelector('.word-strip-picker > .stroke-progress-tile') as HTMLElement;
     expect(closed.querySelector('.word-strip-pinyin')?.textContent).toBe('yào');
     expect(within(closed).getByRole('button', { name: 'Listen to 要 yào' })).not.toBeNull();
@@ -373,7 +422,7 @@ describe('character practice sections by mode', () => {
 
   it("plays a tile's character from its speaker without selecting that tile", () => {
     const play = vi.spyOn(catalogStore, 'playCharacter').mockResolvedValue(null);
-    const { unmount } = render(<StrokesPage initialCharacter="学乙" mode="trace"/>);
+    const { unmount } = render(<RecordPractice initialCharacter="学乙" mode="trace"/>);
     const strip = screen.getByRole('group', { name: 'Characters in this word' });
     const menu = characterMenu();
     fireEvent.click(within(menu).getByRole('button', { name: 'Listen to 乙 yǐ' }));
@@ -387,7 +436,7 @@ describe('character practice sections by mode', () => {
   });
 
   it("merges the selector and the character's facts into one card: translation shown, no link, hanzi hidden in Recall", () => {
-    const { unmount } = render(<StrokesPage initialCharacter="学乙" mode="trace"/>);
+    const { unmount } = render(<RecordPractice initialCharacter="学乙" mode="trace"/>);
     const card = document.querySelector('.word-strip.is-picker .word-strip-picker > .stroke-progress-tile') as HTMLElement;
     // One card only: no separate small grid card beside it, and nothing that navigates away.
     expect(document.querySelector('.word-strip.is-picker .glyph-parent-card')).toBeNull();
@@ -395,7 +444,7 @@ describe('character practice sections by mode', () => {
     expect(card.querySelector('.stroke-progress-position')?.textContent).toBe('Character 1 of 2');
     expect(card.querySelector('a')).toBeNull();
     unmount();
-    render(<StrokesPage initialCharacter="学乙" mode="recall"/>);
+    render(<RecordPractice initialCharacter="学乙" mode="recall"/>);
     const masked = document.querySelector('.word-strip.is-picker .word-strip-picker > .stroke-progress-tile') as HTMLElement;
     // Recall: the translation stays as the cue; the hanzi is never rendered in the card.
     expect(masked.querySelector('.stroke-progress-meaning .glyph-usage-meaning')?.textContent).toBeTruthy();
@@ -405,15 +454,12 @@ describe('character practice sections by mode', () => {
 
   it('offers Reset all beside Reset in word practice, clearing every character', async () => {
     // Every writer build reports its stroke data as loaded, so each character's round arms.
-    writer.create.mockImplementation((_el: unknown, _glyph: string, options: { onLoadCharDataSuccess?: () => void }) => {
-      queueMicrotask(() => options.onLoadCharDataSuccess?.());
-      return writer;
-    });
-    const { rerender } = render(<StrokesPage initialCharacter="学乙" focus={1} mode="trace"/>);
-    await waitFor(() => expect(writer.quiz).toHaveBeenCalled());
+    const quizzes = loadedWritersByGlyph();
+    const { rerender } = render(<RecordPractice initialCharacter="学乙" focus={1} mode="trace"/>);
+    await waitFor(() => expect(quizzes.has('乙')).toBe(true));
     // Draw 乙's first stroke, then move back to 学: 乙 keeps that drawn stroke in the strip.
-    act(() => writer.quiz.mock.calls.at(-1)?.[0].onCorrectStroke({ strokeNum: 0, mistakesOnStroke: 0 }));
-    rerender(<StrokesPage initialCharacter="学乙" focus={0} mode="trace"/>);
+    act(() => quizzes.get('乙')!.onCorrectStroke({ strokeNum: 0, mistakesOnStroke: 0 }));
+    rerender(<RecordPractice initialCharacter="学乙" focus={0} mode="trace"/>);
     const secondTile = () => (within(characterMenu()).getByRole('button', { name: /^Practice character 2/ }).closest('.word-strip-tile') as HTMLElement);
     // The dropdown retains the saved half-complete round when focus moves away.
     await waitFor(() => expect(secondTile().querySelector<HTMLElement>('.word-strip-progress')?.dataset['done']).toBe('1'));
@@ -429,7 +475,7 @@ describe('character practice sections by mode', () => {
   });
 
   it('shows no Reset all for a single character', () => {
-    render(<StrokesPage initialCharacter="学" mode="trace"/>);
+    render(<RecordPractice initialCharacter="学" mode="trace"/>);
     expect(screen.getByRole('button', { name: 'Reset character' })).toBeInTheDocument();
     expect(screen.queryByRole('button', { name: 'Reset all characters' })).toBeNull();
   });
@@ -442,7 +488,7 @@ describe('character practice sections by mode', () => {
       queueMicrotask(() => options.onLoadCharDataSuccess?.());
       return writer;
     });
-    const { unmount } = render(<StrokesPage initialCharacter="学" mode="trace"/>);
+    const { unmount } = render(<RecordPractice initialCharacter="学" mode="trace"/>);
     // Wait for the round to arm (the overlay can mount a render before the quiz picks stroke 1).
     const shown = () => Array.from(document.querySelectorAll('[data-direction-stroke]')).map(node => node.getAttribute('data-direction-stroke'));
     await waitFor(() => expect(shown()).toEqual(['0']));
@@ -450,7 +496,7 @@ describe('character practice sections by mode', () => {
     unmount();
   });
 
-  it('uses family 5 reading yǐ and the 乙 audio target when practising its unrecorded 乚 variant', () => {
+  it('uses family 5 reading yǐ and the 乙 audio target when practising its unrecorded 乚 variant', async () => {
     hydrateCatalog({ ...catalogData, radicals: [['乙', 'yǐ', 'second; 2nd heavenly stem', '1 stroke · Radical #5']] }, undefined, {
       ...familyFile,
       families: [{ id: 5, canonical: '乙', kangxiHeading: '乙', familyPinyin: 'yǐ', forms: [
@@ -459,9 +505,9 @@ describe('character practice sections by mode', () => {
       ] }],
     });
     const play = vi.spyOn(catalogStore, 'playCharacter').mockResolvedValue(null);
-    render(<StrokesPage initialCharacter="乚" family={5} variant="5-1" mode="watch"/>);
-    expect(document.querySelector('.practice-header .pinyin')?.textContent).toBe('yǐ');
-    fireEvent.click(screen.getByRole('button', { name: /^Listen to 乚$/ }));
+    render(<RecordPractice initialCharacter="乚" family={5} variant="5-1" mode="watch"/>);
+    expect(document.querySelector('.catalog-detail-title .pinyin')?.textContent).toBe('yǐ');
+    fireEvent.click(within(document.querySelector('.catalog-detail-title') as HTMLElement).getByRole('button', { name: 'Listen to 乙' }));
     expect(play).toHaveBeenCalledWith('乙', false, 'yǐ');
     play.mockRestore();
   });
@@ -471,13 +517,13 @@ describe('Practice heading actions', () => {
   afterEach(() => { cleanup(); localStorage.clear(); });
 
   it('carries no top-right details arrow: the sheet’s own Back/Close leave Practice', () => {
-    render(<StrokesPage initialCharacter="学" mode="trace"/>);
-    expect(document.querySelector('.practice-header .practice-details-link')).toBeNull();
-    expect(document.querySelector('.practice-header .card-open-arrow')).toBeNull();
+    render(<RecordPractice initialCharacter="学" mode="trace"/>);
+    expect(document.querySelector('.catalog-detail-title .practice-details-link')).toBeNull();
+    expect(document.querySelector('.catalog-detail-title .card-open-action')).toBeNull();
   });
 
   it('puts Print sheet at the end of the non-collapsible Trace | Recall row', () => {
-    render(<StrokesPage initialCharacter="学" mode="trace"/>);
+    render(<RecordPractice initialCharacter="学" mode="trace"/>);
     const end = document.querySelector('.practice-mode-tabs .practice-row-end')!;
     expect(end.querySelector('.practice-row-actions .practice-print-action')?.textContent).toBe('Print sheet');
     expect(end.lastElementChild).toHaveClass('practice-row-actions');
@@ -486,14 +532,14 @@ describe('Practice heading actions', () => {
   });
 
   it('uses the shared record heading: hanzi with the identity pills on its line, then the reading and translation', () => {
-    render(<StrokesPage initialCharacter="学" mode="trace"/>);
+    render(<RecordPractice initialCharacter="学" mode="trace"/>);
     // Practice reuses RecordDetailTitle's standard arrangement (no separate practice layout).
     expect(document.querySelector('.catalog-detail-title.is-practice')).toBeNull();
-    const row = document.querySelector('.practice-header .catalog-detail-glyph-row');
+    const row = document.querySelector('.catalog-detail-title .catalog-detail-glyph-row');
     if (!row) throw new Error('Missing shared glyph row');
     expect(row.querySelector('strong')?.textContent).toBe('学');
-    expect(row.querySelector('.practice-pills')?.textContent).toContain('Character');
-    const head = document.querySelector('.practice-header .catalog-detail-head');
+    expect(document.querySelector('.catalog-detail-title .practice-kind')?.textContent).toContain('Character');
+    const head = document.querySelector('.catalog-detail-title .catalog-detail-head');
     if (!head) throw new Error('Missing shared heading');
     expect(head.querySelector('.catalog-detail-pinyin-row .catalog-detail-reading')).not.toBeNull();
     expect(head.querySelector('h2')).not.toBeNull();
@@ -534,7 +580,7 @@ describe('unified vocabulary word character drawers', () => {
     rerender(<StrokesPage initialCharacter="学乙" focus={1} mode="trace" embedded={{
       view: 'practice', cardKey: 'word-test', word, etymology: null, decomposition: null,
     }}/>);
-    expect(screen.getByRole('region', { name: 'Strokes' })).toBeInTheDocument();
+    expect(await screen.findByRole('region', { name: 'Strokes' })).toBeInTheDocument();
     expect(document.querySelector('.word-character-guide[data-character="乙"] .stroke-guide-strip')).not.toBeNull();
     // Hiding the panel on this character hides it for the word's other characters too.
     fireEvent.click(screen.getByRole('button', { name: 'Hide strokes' }));
@@ -553,6 +599,26 @@ describe('unified vocabulary word character drawers', () => {
     expect(await screen.findByRole('region', { name: 'Strokes' })).toBeInTheDocument();
     expect(screen.queryByText('Whole-word breakdown must not be reused')).toBeNull();
     expect(screen.getByRole('group', { name: 'Characters in this word' }).closest('.word-character-guide')).toHaveAttribute('data-character', '乙');
+  });
+
+  it('Reset all re-arms a hidden completed word writer without remounting it', async () => {
+    const quizzes = loadedWritersByGlyph();
+    writer.create.mockClear();
+    const { rerender } = render(<RecordPractice initialCharacter="学乙" focus={1} mode="recall"/>);
+    await waitFor(() => expect(quizzes.has('乙')).toBe(true));
+    const completed = quizzes.get('乙')!;
+    for (const strokeNum of [0, 1]) act(() => completed.onCorrectStroke({ strokeNum, mistakesOnStroke: 0 }));
+    act(() => completed.onComplete({ totalMistakes: 0 }));
+    const builds = writer.create.mock.calls.length;
+    rerender(<RecordPractice initialCharacter="学乙" focus={0} mode="recall"/>);
+    expect(document.querySelector('.word-character-guide[data-character="乙"]')).toHaveAttribute('hidden');
+    fireEvent.click(screen.getByRole('button', { name: 'Reset all characters' }));
+    await waitFor(() => {
+      expect(quizzes.get('乙')).not.toBe(completed);
+      expect(quizzes.get('乙')?.quizStartStrokeNum).toBe(0);
+    });
+    expect(writer.create).toHaveBeenCalledTimes(builds);
+    writer.create.mockReturnValue(writer);
   });
 
   it('resets a completed writer when the word reset signal changes', async () => {
@@ -587,7 +653,7 @@ describe('multi-character practice tile filtering', () => {
   afterEach(() => { cleanup(); localStorage.clear(); });
 
   it('omits punctuation, quotes, and spaces from character tiles', () => {
-    render(<StrokesPage initialCharacter="“学，乙。” 乙。" mode="trace"/>);
+    render(<RecordPractice initialCharacter="“学，乙。” 乙。" mode="trace"/>);
     // A repeated character (乙) is offered once.
     const tiles = characterMenu().querySelectorAll('.word-strip-tile');
     expect(tiles).toHaveLength(2);
@@ -600,38 +666,37 @@ describe('multi-character practice tile filtering', () => {
   });
 
   it('makes Hanzi in the Write title clickable hint targets in Trace, and hides them in Recall', () => {
-    const { unmount } = render(<StrokesPage initialCharacter="“学，乙。”" mode="trace"/>);
-    const hintButtons = document.querySelectorAll('.practice-title-glyph .lesson-hint-char');
+    const { unmount } = render(<RecordPractice initialCharacter="“学，乙。”" mode="trace"/>);
+    const hintButtons = document.querySelectorAll('.catalog-detail-glyph-row .lesson-hint-char');
     expect(Array.from(hintButtons).map(el => el.textContent)).toEqual(['学', '乙']);
     unmount();
-    render(<StrokesPage initialCharacter="“学，乙。”" mode="recall"/>);
-    expect(document.querySelectorAll('.practice-title-glyph .lesson-hint-char')).toHaveLength(0);
+    render(<RecordPractice initialCharacter="“学，乙。”" mode="recall"/>);
+    expect(document.querySelectorAll('.catalog-detail-glyph-row .lesson-hint-char')).toHaveLength(0);
   });
 
   it('restores hero hints only after full Recall completion and hides them after either reset', async () => {
-    writer.create.mockImplementation((_el: unknown, _glyph: string, options: { onLoadCharDataSuccess?: () => void }) => {
-      queueMicrotask(() => options.onLoadCharDataSuccess?.());
-      return writer;
-    });
-    const { rerender } = render(<StrokesPage initialCharacter="学乙" focus={0} mode="recall"/>);
-    const firstQuiz = writer.quiz.mock.calls.length;
-    await waitFor(() => expect(writer.quiz.mock.calls.length).toBeGreaterThanOrEqual(firstQuiz + 1));
-    const heroHints = () => document.querySelectorAll('.practice-title-glyph .lesson-hint-char');
-    const complete = (call: number) => {
-      const callbacks = writer.quiz.mock.calls[call]?.[0];
+    const quizzes = loadedWritersByGlyph();
+    writer.create.mockClear();
+    const { rerender } = render(<RecordPractice initialCharacter="学乙" focus={0} mode="recall"/>);
+    await waitFor(() => expect(quizzes.has('学')).toBe(true));
+    const builds = writer.create.mock.calls.length;
+    const heroHints = () => document.querySelectorAll('.catalog-detail-glyph-row .lesson-hint-char');
+    const complete = (glyph: string) => {
+      const callbacks = quizzes.get(glyph)!;
       for (const strokeNum of [0, 1]) act(() => callbacks.onCorrectStroke({ strokeNum, mistakesOnStroke: 0 }));
       act(() => callbacks.onComplete({ totalMistakes: 0 }));
     };
     expect(heroHints()).toHaveLength(0);
-    complete(firstQuiz);
+    complete('学');
     expect(heroHints()).toHaveLength(0); // one finished character is not full-word completion
-    rerender(<StrokesPage initialCharacter="学乙" focus={1} mode="recall"/>);
-    await waitFor(() => expect(writer.quiz.mock.calls.length).toBeGreaterThanOrEqual(firstQuiz + 2));
-    complete(firstQuiz + 1);
+    rerender(<RecordPractice initialCharacter="学乙" focus={1} mode="recall"/>);
+    await waitFor(() => expect(quizzes.has('乙')).toBe(true));
+    expect(writer.create).toHaveBeenCalledTimes(builds);
+    complete('乙');
     await waitFor(() => expect(heroHints()).toHaveLength(2));
     fireEvent.click(screen.getByRole('button', { name: 'Reset character' }));
     await waitFor(() => expect(heroHints()).toHaveLength(0));
-    complete(writer.quiz.mock.calls.length - 1);
+    complete('乙');
     await waitFor(() => expect(heroHints()).toHaveLength(2));
     fireEvent.click(screen.getByRole('button', { name: 'Reset all characters' }));
     await waitFor(() => expect(heroHints()).toHaveLength(0));
@@ -640,22 +705,22 @@ describe('multi-character practice tile filtering', () => {
 
   it('replaces the history entry and keeps grid/record search state when switching characters in a word', () => {
     navigateSpy.mockClear();
-    render(<StrokesPage initialCharacter="学乙" focus={0} mode="trace"/>);
+    render(<RecordPractice initialCharacter="学乙" focus={0} mode="trace"/>);
     const tiles = characterMenu().querySelectorAll<HTMLButtonElement>('.word-strip-select');
     fireEvent.click(tiles[1]!);
     expect(navigateSpy).toHaveBeenCalledTimes(1);
     const call = navigateSpy.mock.calls[0]?.[0] as { to: string; replace?: boolean; resetScroll?: boolean; search: (prev: Record<string, unknown>) => Record<string, unknown> };
-    expect(call.to).toBe('/strokes');
+    expect(call.to).toBe('.');
     expect(call.replace).toBe(true);
     expect(call.resetScroll).toBe(false);
     expect(call.search({ grid: 'g1', record: 'Words:学乙', grouping: 'make-me-a-hanzi' })).toEqual({
-      grid: 'g1', record: 'Words:学乙', grouping: 'make-me-a-hanzi', character: '学乙', mode: 'trace', focus: 1,
+      grid: 'g1', record: 'Words:学乙', grouping: 'make-me-a-hanzi', focus: 1,
     });
   });
 
   it.each(['trace', 'recall'] as const)('shows left/right chevron arrows beside the square for multi-character words in %s', mode => {
     navigateSpy.mockClear();
-    const { rerender } = render(<StrokesPage initialCharacter="学乙" focus={0} mode={mode}/>);
+    const { rerender } = render(<RecordPractice initialCharacter="学乙" focus={0} mode={mode}/>);
     const prev = document.querySelector<HTMLButtonElement>('button[aria-label="Previous character"]');
     const next = document.querySelector<HTMLButtonElement>('button[aria-label="Next character"]');
     expect(prev?.disabled).toBe(true);
@@ -663,19 +728,19 @@ describe('multi-character practice tile filtering', () => {
     fireEvent.click(next!);
     expect(navigateSpy).toHaveBeenCalledTimes(1);
     const forward = navigateSpy.mock.calls[0]?.[0] as { search: (p: Record<string, unknown>) => Record<string, unknown> };
-    expect(forward.search({})).toEqual({ character: '学乙', mode, focus: 1 });
+    expect(forward.search({ word: 'fixture-word', card: 'practice', mode })).toEqual({ word: 'fixture-word', card: 'practice', mode, focus: 1 });
 
     navigateSpy.mockClear();
-    rerender(<StrokesPage initialCharacter="学乙" focus={1} mode={mode}/>);
+    rerender(<RecordPractice initialCharacter="学乙" focus={1} mode={mode}/>);
     expect(document.querySelector<HTMLButtonElement>('button[aria-label="Previous character"]')?.disabled).toBe(false);
     expect(document.querySelector<HTMLButtonElement>('button[aria-label="Next character"]')?.disabled).toBe(true);
     fireEvent.click(document.querySelector<HTMLButtonElement>('button[aria-label="Previous character"]')!);
     const backward = navigateSpy.mock.calls[0]?.[0] as { search: (p: Record<string, unknown>) => Record<string, unknown> };
-    expect(backward.search({ focus: 1 })).toEqual({ character: '学乙', mode });
+    expect(backward.search({ word: 'fixture-word', card: 'practice', mode, focus: 1 })).toEqual({ word: 'fixture-word', card: 'practice', mode });
   });
 
   it('omits left/right chevron arrows for single-character practice (including characters with variants)', () => {
-    render(<StrokesPage initialCharacter="学" mode="trace"/>);
+    render(<RecordPractice initialCharacter="学" mode="trace"/>);
     expect(document.querySelector('button[aria-label="Previous character"]')).toBeNull();
     expect(document.querySelector('button[aria-label="Next character"]')).toBeNull();
   });
