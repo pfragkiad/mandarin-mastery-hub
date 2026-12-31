@@ -18,7 +18,7 @@ import { parseRankRange, rankRangeLabel } from '@/lib/rank-range';
 import { useWorkspace } from './workspace';
 import { useLibraryMinimal } from './library-minimal';
 import { WordCard, WordDetailContent } from './word-card';
-import { ALL_VOCABULARY_LEVELS, collections, filterWords, isSentencePhrasesLoaded, isVocabularyLoaded, loadVocabulary, parseSelectedLevels, vocabularyFacetOptions, vocabularyKind, type Word } from '@/lib/mandarin';
+import { ALL_VOCABULARY_LEVELS, collections, filterWords, isSentencePhrasesLoaded, isVocabularyLoaded, loadVocabulary, loadVocabularyBrowseIndex, loadVocabularyRecords, vocabularyRecordsReady, parseSelectedLevels, vocabularyFacetOptions, vocabularyKind, type Word } from '@/lib/mandarin';
 import { ALL_IDIOM_BANDS, filterIdioms, loadIdioms, type IdiomDataset } from '@/lib/idioms';
 import { WORD_RANK_SOURCES, WORD_USAGE_GROUPS, defaultWordRankSource, filterWordsByRank, loadWordFrequency, parseWordUsageFilter, sortWordsByFrequency, wordFrequencyStore, wordRank, wordRankMaximum, wordUsageGroupLabel, type WordRankSource } from '@/lib/word-frequency';
 import { ALL_SUBTOPICS, inSubtopic, subtopicById } from '@/lib/vocabulary-subtopics';
@@ -31,7 +31,7 @@ import { useKeyboardPaging } from '@/lib/keyboard-paging';
 import { useRecordScroll, focusRecordCard } from '@/lib/selection-scroll';
 import { includeSelectedRecord } from '@/lib/record-selection';
 import { DetailLoading, useDetailLoading } from './detail-loading';
-import { GridCardPlaceholder } from './section-placeholder';
+import { DetailCardPlaceholder, GridCardPlaceholder } from './section-placeholder';
 import { DraftFilterForm, PinyinSearchInput } from './filter-form';
 import { startSearchMode, type SearchMode } from '@/lib/site-search';
 import { LibraryTools } from './library-tools';
@@ -67,7 +67,8 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
   const rowClass = rowList ? ' record-row-grid' : '';
   const wantedLevels = !initialWordId && tab !== 'phrase' && level !== 'All levels' ? parseSelectedLevels(level) : undefined;
   const wantedKey = wantedLevels?.join(',') ?? '';
-  const { items, bookmarkCollections, addWord, preferences, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency, wordFrequencyVersion, vocabularySummary, catalogVersion } = useWorkspace();
+  const compactBrowse = tab !== 'phrase' && tab !== 'idiom' && !initialWordId.startsWith('sentence-') && !initialWordId.startsWith('idiom-');
+  const { items, bookmarkCollections, addWord, preferences, ensureVocabulary, ensureVocabularyBrowse, ensureVocabularyRecords, ensureSentencePhrases, ensureWordFrequency, wordFrequencyVersion, vocabularySummary, catalogVersion } = useWorkspace();
   const gridMinimal = useLibraryMinimal(preferences.gridMinimal);
   // Wait for the requested level pool and frequency sidecar before mounting cards:
   // seed/partial records otherwise briefly display HSK order before frequency arrives.
@@ -77,11 +78,13 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
   useEffect(() => {
     let cancelled = false;
     setGridError(false);
-    loadVocabulary(wantedLevels).then(() => { if (!cancelled) setLoadedPool(wantedKey); })
+    (compactBrowse ? loadVocabularyBrowseIndex() : loadVocabulary(wantedLevels)).then(() => { if (!cancelled) setLoadedPool(wantedKey); })
       .catch(() => { if (!cancelled) setGridError(true); });
     return () => { cancelled = true; };
-  }, [wantedKey]);
-  useEffect(() => { ensureVocabulary?.(wantedLevels); }, [ensureVocabulary, wantedKey]);
+  }, [wantedKey, compactBrowse]);
+  useEffect(() => {
+    if (compactBrowse) ensureVocabularyBrowse?.(); else ensureVocabulary?.(wantedLevels);
+  }, [compactBrowse, ensureVocabularyBrowse, ensureVocabulary, wantedKey]);
   useEffect(() => {
     if (tab === 'phrase' || initialWordId.startsWith('sentence-')) ensureSentencePhrases?.();
   }, [tab, initialWordId, ensureSentencePhrases]);
@@ -179,6 +182,18 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
   // exclude it; pagination uses that same pool for reference-window navigation.
   const density = useLibraryDensity(() => onPageChange?.(1));
   const paged = useMemo(() => vocabularyPage(filtered, kind, page, initialWordId || revealId, density.size), [filtered, kind, page, initialWordId, revealId, density.size]);
+  const requiredRecordIds = [...new Set([...paged.entries.map(word => word.id), ...(linkedWord ? [linkedWord.id] : [])])];
+  const requiredRecordKey = requiredRecordIds.join('|');
+  const [, recordsArrived] = useState(0);
+  const recordsReady = !compactBrowse || vocabularyRecordsReady(requiredRecordIds);
+  useEffect(() => {
+    if (!compactBrowse || loadedPool !== wantedKey || (!wordFrequencyStore.loaded && !frequencyError) || vocabularyRecordsReady(requiredRecordIds)) return;
+    let cancelled = false;
+    ensureVocabularyRecords?.(requiredRecordIds);
+    loadVocabularyRecords(requiredRecordIds).then(() => { if (!cancelled) recordsArrived(version => version + 1); })
+      .catch(() => { if (!cancelled) setGridError(true); });
+    return () => { cancelled = true; };
+  }, [compactBrowse, requiredRecordKey, ensureVocabularyRecords, loadedPool, wantedKey, wordFrequencyVersion, frequencyError]);
   // `show` (from another page's grid shortcut, e.g. Practice opened from Flashcards): page to
   // that exact card and focus it, then fold the request into a plain page so details never open.
   useEffect(() => {
@@ -238,7 +253,7 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
   const resultsReady = gridReady && (kind === 'idiom'
     ? Boolean(idiomsState) || Boolean(idiomsError)
     : gridError || (loadedPool === wantedKey && (kind !== 'phrase' || isSentencePhrasesLoaded())
-      && (kind !== 'word' || wordFrequencyStore.loaded || frequencyError)));
+      && recordsReady && (kind !== 'word' || wordFrequencyStore.loaded || frequencyError)));
   // The returned callback goes on the grid's ref, so the column rule follows the mounted grid.
   // Hide modes preserve card geometry, so they must not restart column fitting.
   const gridFit = useFooterFitColumns(gridRef, [preferences.font, gridMinimal, kind, resultsReady, filtered.length > 0, rowList]);
@@ -324,7 +339,7 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
       <DetailLoading loading={sortLoading} variant="grid" gridClassName={`word-grid vocab-grid ${gridKindClass} list-view library-list-view${rowClass}`}><div data-bookmark-scope ref={gridFit} onClickCapture={capturePractice} className={`word-grid vocab-grid ${gridKindClass} list-view library-list-view${rowClass}`}>{paged.entries.map((w, index) => <Fragment key={w.id}><PronunciationSearchLabel search={pronunciationSearch} record={w} previous={paged.entries[index - 1]}/><MemoWordCard word={w} rowList={rowList} key={w.id} rankSource={kind === 'word' ? wordRankSource : undefined} initiallyOpen={w.id === initialWordId} open={onWordOpen ? w.id === selectedWord?.id : undefined} revealed={peek.revealed.has(w.id)} pinyinRevealed={peek.pinyinRevealed.has(w.id)} onReveal={onWordOpen ? revealGridCard : undefined} onClose={onWordOpen ? closeGridCard : undefined} onOpenDetails={onWordOpen ? openGridCardDetails : undefined}/></Fragment>)}</div></DetailLoading>
       <CatalogPagination {...paginationProps} />
     </> : <div className="empty-state"><BookOpen size={32}/><h3>{status === 'Saved words' ? 'A place for your favorite words.' : `No ${label} found.`}</h3><p>{status === 'Saved words' ? 'Your bookmarked vocabulary will be right here.' : 'Try another meaning, Chinese character, or pinyin.'}</p>{activeFilters && <Button variant="outline" onClick={reset}>Clear filters</Button>}</div>}
-    </section></LessonHintsProvider></div>{onWordOpen && linkedWord && (() => { const index = filtered.findIndex(w => w.id === linkedWord.id); const step = (i: number) => { const target = filtered[i]; if (target) void detailLoading.run(target.id, () => onWordOpen(target.id, Math.floor(i / paged.size) + 1)); }; return <DetailSheet open originFromHistory title={`Details for ${linkedWord.hanzi}`} label={linkedWord.hanzi} position={index} total={filtered.length} previousLabel={kind !== 'phrase' && index > 0 ? filtered[index - 1]?.hanzi : undefined} nextLabel={kind !== 'phrase' && index >= 0 ? filtered[index + 1]?.hanzi : undefined} gridAction={gridShortcut} onClose={() => { onWordOpen(null, paged.current); focusRecordCard(linkedWord.id); }} onPrevious={index > 0 ? () => step(index - 1) : undefined} onNext={index >= 0 && index < filtered.length - 1 ? () => step(index + 1) : undefined}><DetailLoading loading={detailLoading}><section className="catalog-detail word-detail-panel"><WordDetailContent key={linkedWord.id} word={linkedWord} rankSource={kind === 'word' ? wordRankSource : undefined}/></section></DetailLoading></DetailSheet>; })()}
+    </section></LessonHintsProvider></div>{onWordOpen && linkedWord && (() => { const index = filtered.findIndex(w => w.id === linkedWord.id); const step = (i: number) => { const target = filtered[i]; if (target) void detailLoading.run(target.id, () => onWordOpen(target.id, Math.floor(i / paged.size) + 1)); }; return <DetailSheet open originFromHistory title={`Details for ${linkedWord.hanzi}`} label={linkedWord.hanzi} position={index} total={filtered.length} previousLabel={kind !== 'phrase' && index > 0 ? filtered[index - 1]?.hanzi : undefined} nextLabel={kind !== 'phrase' && index >= 0 ? filtered[index + 1]?.hanzi : undefined} gridAction={gridShortcut} onClose={() => { onWordOpen(null, paged.current); focusRecordCard(linkedWord.id); }} onPrevious={index > 0 ? () => step(index - 1) : undefined} onNext={index >= 0 && index < filtered.length - 1 ? () => step(index + 1) : undefined}><DetailLoading loading={detailLoading}><section className="catalog-detail word-detail-panel">{linkedWord.browseOnly ? <DetailCardPlaceholder/> : <WordDetailContent key={linkedWord.id} word={linkedWord} rankSource={kind === 'word' ? wordRankSource : undefined}/>}</section></DetailLoading></DetailSheet>; })()}
     </TabsContent></Tabs>
     <Dialog open={adding} onOpenChange={setAdding}><DialogContent><DialogTitle className="font-display text-2xl">A new word to know.</DialogTitle><DialogDescription>Add to your collection for this session.</DialogDescription><form onSubmit={e => { e.preventDefault(); const data = new FormData(e.currentTarget); const hanzi = String(data.get('hanzi')).trim(); const meaning = String(data.get('meaning')).trim(); if (!hanzi || !meaning) return; addWord({ id: `custom-${Date.now()}`, hanzi, pinyin: String(data.get('pinyin')).trim(), meaning, type: String(data.get('kind')) === 'phrase' ? 'Personal phrase' : 'Personal word', entryKind: String(data.get('kind')) === 'phrase' ? 'phrase' : 'word', collection: String(data.get('collection')), level: 'Unclassified', sentence: '', translation: '' }); setAdding(false); }}><div className="form-grid"><label className="form-field full">Entry type<select name="kind" defaultValue={kind}><option value="word">Word</option><option value="phrase">Phrase / expression</option></select></label><label className="form-field">Chinese<input name="hanzi" lang="zh-CN" required maxLength={12} placeholder="学习"/></label><label className="form-field">Pinyin<input name="pinyin" placeholder="xué xí"/></label><label className="form-field full">Meaning<input name="meaning" required placeholder="To learn"/></label><label className="form-field full">Topic<select name="collection">{collections.map(c => <option key={c}>{c}</option>)}</select></label></div><Button type="submit" className="mt-6 w-full"><Check/>Add to collection</Button></form></DialogContent></Dialog>
   </div>;

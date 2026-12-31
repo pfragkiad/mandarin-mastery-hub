@@ -1,3 +1,4 @@
+import { vocabularyLevelsReady } from '@/lib/mandarin';
 import { AudioPlaybackIcon } from './audio-playback-icon';
 import { courses as pickerCourses, CourseLessonPickerBody, NO_LESSONS, parseCourseValue, courseCollectionSummary, courseLessonsList } from './course-lesson-collection';
 import { loadCourseLessonDeck, parseLessonContent, parseLessonIdsParam, type LessonFlashcardContent } from '@/lib/course-lesson-deck';
@@ -244,7 +245,7 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
     return savedFilter ? base.filter(card => poolSaved.includes(card.id)) : base;
   };
   const poolDeps = [applied.rank, preferences.rankSource, preferences.wordRankSource, wordFrequencyVersion, items, idiomWords, idiomRankClasses, category, collection, subtopic, level, pos, savedOnly, saved, usage, strokes, usageUpTo, strokesUpTo, style, course, lesson, preferences.includeTraditional, catalogVersion, useCourseCollection, courseDeck, useSavedCollection, poolSaved];
-  const pool = useMemo(() => !catalogVersion ? [] : useSavedCollection ? [...new Map(flashcardKinds.flatMap(k => poolFor({ category: k.value, collection: '', level: 'All levels', pos: 'All types', usage: '', strokes: '' }, true)).map(c => [c.id, c])).values()] : useCourseCollection ? (savedOnly ? courseDeck.filter(c => saved.includes(c.id)) : courseDeck) : poolFor({ ...applied, style, course, lesson }, savedOnly), poolDeps);
+  const pool = useMemo(() => !catalogVersion || ((category === 'Words' || category === 'Phrases' || useSavedCollection) && !vocabularyLevelsReady(wantedLevels)) ? [] : useSavedCollection ? [...new Map(flashcardKinds.flatMap(k => poolFor({ category: k.value, collection: '', level: 'All levels', pos: 'All types', usage: '', strokes: '' }, true)).map(c => [c.id, c])).values()] : useCourseCollection ? (savedOnly ? courseDeck.filter(c => saved.includes(c.id)) : courseDeck) : poolFor({ ...applied, style, course, lesson }, savedOnly), poolDeps);
   // Count shown on the Saved half of the All/Saved switch: bookmarks in this category.
   const savedCount = useMemo(() => useCourseCollection ? courseDeck.filter(c => saved.includes(c.id)).length : poolFor({ ...applied, style, course, lesson }, true).length, poolDeps);
   // Course and lesson choices for a draft: only those with at least one card under the

@@ -1,3 +1,4 @@
+import { vocabularyLevelsReady } from '@/lib/mandarin';
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { openDetailsHint, practiceHint } from '@/lib/tile-hints';
 import { FilterSelect } from './filter-select';
@@ -133,10 +134,10 @@ export function DrawingGamePage({
   }, [appliedKey, words, saved, catalogVersion, wordFrequencyVersion, preferences.includeTraditional, preferences.rankSource, preferences.wordRankSource]);
   const pool = useMemo(
     () =>
-      !catalogVersion ? [] : kind === "Words"
+      !catalogVersion || (kind === "Words" && !vocabularyLevelsReady(wantedLevels)) ? [] : kind === "Words"
         ? drawingWordPool(words, search, preferences.includeTraditional, saved, preferences.wordRankSource)
         : drawingPool(entries, search, preferences.includeTraditional, saved, preferences.rankSource),
-    [kind, words, entries, search, preferences.includeTraditional, preferences.rankSource, preferences.wordRankSource, wordFrequencyVersion, catalogVersion, saved],
+    [kind, words, entries, search, preferences.includeTraditional, preferences.rankSource, preferences.wordRankSource, wordFrequencyVersion, catalogVersion, saved, wantedKey],
   );
   const savedCount = useMemo(
     () =>

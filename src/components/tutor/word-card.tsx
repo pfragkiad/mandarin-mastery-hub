@@ -1,3 +1,4 @@
+import { VocabularyRecord } from './vocabulary-record';
 import { AudioPlaybackIcon } from './audio-playback-icon';
 import { AudioControlGroup } from './audio-control-group';
 import { MeaningText, MeaningHanziHidden } from './meaning-text';
@@ -115,7 +116,7 @@ function useCardHintGlyph(word: Word, pairing: ReturnType<typeof usePhrasePairin
  *  only its heading, facts row, tab row and Usage tab; the host card keeps Practice,
  *  Decomposition and Etymology mounted below it. Without `guest` it is a full card, and may
  *  itself host another entry of the same single character (`hosted`). */
-export function WordDetailContent({ word: recordedWord, onNavigate, rankSource, guest }: { word: Word; onNavigate?: () => void; /** The grid's chosen word frequency source; its row is marked in the Frequency block. */ rankSource?: WordRankSource | undefined; guest?: GuestFaces | undefined }) {
+function FullWordDetailContent({ word: recordedWord, onNavigate, rankSource, guest }: { word: Word; onNavigate?: () => void; /** The grid's chosen word frequency source; its row is marked in the Frequency block. */ rankSource?: WordRankSource | undefined; guest?: GuestFaces | undefined }) {
   const { catalogVersion, ensureCatalog } = useWorkspace();
   useEffect(() => { ensureCatalog?.(); }, [ensureCatalog]);
   const word = useMemo(() => sourceContextWord(recordedWord, catalog.characters), [recordedWord, catalogVersion]);
@@ -313,7 +314,7 @@ export function wordTileFit(hanzi: string): { lines: 1 | 2; style: CSSProperties
 // with the caller's own row (section link + shuffle); body and footer stay the exact grid card.
 // `hideInternetSearch` (Start's random tone-pair card) drops the external example-search link
 // from the footer while leaving every other card action, including the preference, untouched.
-export function WordCard({ word: recordedWord, rowList = false, list = false, initiallyOpen = false, open: controlledOpen, onOpenChange, revealed = false, pinyinRevealed = false, hidePractice = false, hideInternetSearch = false, onDetails, header, rankSource }: { word: Word; rowList?: boolean; list?: boolean; initiallyOpen?: boolean; open?: boolean; onOpenChange?: (open: boolean, onPinyinReveal?: () => void) => void; revealed?: boolean; pinyinRevealed?: boolean; hidePractice?: boolean; hideInternetSearch?: boolean; onDetails?: () => void; header?: ReactNode; /** Words grid: the source whose rank the card shows. */ rankSource?: WordRankSource | undefined }) {
+function FullWordCard({ word: recordedWord, rowList = false, list = false, initiallyOpen = false, open: controlledOpen, onOpenChange, revealed = false, pinyinRevealed = false, hidePractice = false, hideInternetSearch = false, onDetails, header, rankSource }: { word: Word; rowList?: boolean; list?: boolean; initiallyOpen?: boolean; open?: boolean; onOpenChange?: (open: boolean, onPinyinReveal?: () => void) => void; revealed?: boolean; pinyinRevealed?: boolean; hidePractice?: boolean; hideInternetSearch?: boolean; onDetails?: () => void; header?: ReactNode; /** Words grid: the source whose rank the card shows. */ rankSource?: WordRankSource | undefined }) {
   const { catalogVersion, ensureCatalog } = useWorkspace();
   // Extension Hanzi's device-speech fallback chooses a familiar exact-reading
   // character by written rank. Ordinary grid words do not need that table.
@@ -450,4 +451,14 @@ export function WordCard({ word: recordedWord, rowList = false, list = false, in
     {hasSideRail && <CardSideRail recordId={word.id} hanzi={word.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(word.id)} indicators={railIndicators}/>}
     </>}
   </article></>;
+}
+
+/** Full record readiness is shared by grids, Start and hosted detail entries. */
+export function WordDetailContent(props: Parameters<typeof FullWordDetailContent>[0]) {
+  return <VocabularyRecord word={props.word}>{word => word ? <FullWordDetailContent {...props} word={word}/> : null}</VocabularyRecord>;
+}
+
+/** Full record readiness is shared by grids, Start and hosted detail entries. */
+export function WordCard(props: Parameters<typeof FullWordCard>[0]) {
+  return <VocabularyRecord word={props.word}>{word => word ? <FullWordCard {...props} word={word}/> : null}</VocabularyRecord>;
 }

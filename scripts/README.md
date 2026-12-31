@@ -519,3 +519,11 @@ compares source/subset byte hashes, current runtime points and installed CSS
 against the [font manifest](../public/fonts/wenkai-coverage/README.md). Source
 fonts stay outside the repository; upload outputs with `lovable-assets` and
 retain the returned pointers. Never refresh a source hash to hide a mismatch.
+
+`python scripts/generate-vocabulary-browse.py` emits the complete Words filter/sort
+index and exact-ID part locations under public/data/vocabulary; `--check` rejects
+stale output. generate-vocabulary-summary.py also calls it after imports. It
+retains source entryOrder and exact glyphs, canonicalizing repository text only
+from UTF-8 CRLF to LF for fingerprints. `python
+scripts/generate-vocabulary-browse.test.py` checks output and both checkout
+styles; `src/lib/vocabulary-browse.test.ts` checks full-runtime adapter parity.

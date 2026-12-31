@@ -5,11 +5,13 @@ import { hanziPronunciationSearch, pronunciationTier, orderPronunciationMatches 
 import { speakTts, pronunciationRate, type PronunciationSpeed, type AudioAttachment } from "./audio";
 import type { SearchMode } from './site-search';
 import { recordedWordForms } from './word-forms';
-import { ALL_VOCABULARY_LEVELS, entryToWord, categoryName, loadVocabularyData, sentencePhraseEntries, phraseStyle, PHRASE_STYLES, vocabularyData, vocabularyPartsForLevels, type Entry } from "./data-contract";
+import { ALL_VOCABULARY_LEVELS, entryToWord, categoryName, loadVocabularyData, loadVocabularyParts, sentencePhraseEntries, phraseStyle, PHRASE_STYLES, vocabularyData, vocabularyPartsForLevels, type Entry } from "./data-contract";
 import { resolveSourceContextWords } from './source-context-word';
 export { ALL_VOCABULARY_LEVELS };
 export type Word = {
   id: string;
+  /** Complete-pool filter descriptor; fetch its full record before rendering a card. */
+  browseOnly?: true;
   hanzi: string;
   /** Exact source spellings retained by the compact lazy search index. */
   recordedForms?: readonly string[];
@@ -127,11 +129,99 @@ export function loadVocabularySummary(): Promise<VocabularySummary> {
   return pendingSummary;
 }
 
+type BrowseIndex = { schemaVersion: number; entries: Entry[]; partsById: Record<string, string> };
+let browseIndex: { words: Word[]; partsById: Record<string, string> } | null = null;
+let pendingBrowse: Promise<Word[]> | null = null;
+let mergedBrowse: { revision: number; words: Word[] } | null = null;
+/** Complete recorded order, with full records replacing descriptors as parts arrive. */
+export function getVocabularyBrowseWords(): Word[] | null {
+  if (!browseIndex || vocabularyLoaded) return vocabularyLoaded ? words : null;
+  if (!mergedBrowse || mergedBrowse.revision !== vocabularyRevision) {
+    const full = new Map(words.map(word => [word.id, word]));
+    const indexed = new Set(browseIndex.words.map(word => word.id));
+    mergedBrowse = { revision: vocabularyRevision, words: [...browseIndex.words.map(word => full.get(word.id) ?? word), ...words.filter(word => !indexed.has(word.id))] };
+  }
+  return mergedBrowse.words;
+}
+
+/** Shared adapter for generated descriptors and parity checks. Never render its output before hydration. */
+export function vocabularyBrowseWords(entries: Entry[]): Word[] {
+  return resolveSourceContextWords(entries.map(entry => ({ ...entryToWord({ ...entry, tokens: [], examples: [], audio: null }, vocabularyData.categories), browseOnly: true as const })));
+}
+
+/** Complete browse metadata only; descriptors are never displayed as full cards. */
+export function loadVocabularyBrowseIndex(): Promise<Word[]> {
+  if (vocabularyLoaded) return Promise.resolve(words);
+  if (browseIndex) return Promise.resolve(getVocabularyBrowseWords()!);
+  pendingBrowse ??= (async () => {
+    let data: BrowseIndex;
+    if (import.meta.env?.['VITEST']) {
+      const { readFile } = await import('node:fs/promises');
+      data = JSON.parse(await readFile('public/data/vocabulary/browse-index.json', 'utf8'));
+    } else {
+      const response = await fetch('/data/vocabulary/browse-index.json');
+      if (!response.ok) throw new Error(`Vocabulary browse index (${response.status})`);
+      data = await response.json();
+    }
+    if (data.schemaVersion !== 1 || new Set(data.entries.map(entry => entry.id)).size !== data.entries.length ||
+      data.entries.some(entry => !vocabularyPartsForLevels().includes(data.partsById[entry.id] ?? ''))) throw new Error('Invalid vocabulary browse index');
+    browseIndex = { words: vocabularyBrowseWords(data.entries), partsById: data.partsById };
+    mergedBrowse = null;
+    rebuildWordCollections(vocabularyData.categories);
+    return getVocabularyBrowseWords()!;
+  })().catch(error => { pendingBrowse = null; throw error; });
+  return pendingBrowse;
+}
+
+/** Readiness is exact-record scoped, independent of filters or index membership. */
+export function vocabularyRecordsReady(ids: readonly string[]): boolean {
+  if (vocabularyLoaded) return true;
+  const full = new Set(words.map(word => word.id));
+  return ids.every(id => !browseIndex?.partsById[id] || full.has(id));
+}
+
+const pendingRecordBatches = new Map<string, Promise<Word[]>>();
+/** Fetch only the existing parts owning this page/selection; no alternate IDs or rows. */
+export async function loadVocabularyRecords(ids: readonly string[]): Promise<Word[]> {
+  if (vocabularyLoaded) return words;
+  await loadVocabularyBrowseIndex();
+  const parts = [...new Set(ids.flatMap(id => browseIndex?.partsById[id] ? [browseIndex.partsById[id]!] : []))];
+  if (!parts.length || parts.every(part => loadedPartWords.has(part))) return words;
+  const key = parts.slice().sort().join('|');
+  let pending = pendingRecordBatches.get(key);
+  if (!pending) {
+    pending = loadVocabularyParts(parts).then(data => {
+      for (const part of parts) loadedPartWords.add(part);
+      return publishVocabulary(data);
+    }).finally(() => { pendingRecordBatches.delete(key); });
+    pendingRecordBatches.set(key, pending);
+  }
+  return pending;
+}
+
+function publishVocabulary({ categories, entries, allLoaded }: Awaited<ReturnType<typeof loadVocabularyData>>): Word[] {
+  const raw = entries.map(entry => entryToWord(entry, categories));
+  // Cross-part source-context references must resolve against the entire index,
+  // not whichever part happened to arrive first.
+  const full = new Map(raw.map(word => [word.id, word]));
+  const resolved = resolveSourceContextWords(browseIndex && !allLoaded ? browseIndex.words.map(word => full.get(word.id) ?? word) : raw);
+  const byId = new Map(resolved.map(word => [word.id, word]));
+  const loaded = raw.map(word => byId.get(word.id) ?? word);
+  if (sentencePhrasesLoaded) loaded.push(...sentencePhraseEntries(entries).map(entry => entryToWord(entry, categories)));
+  words.splice(0, words.length, ...loaded);
+  vocabularyRevision += 1;
+  if (allLoaded) vocabularyLoaded = true;
+  rebuildWordCollections(categories);
+  return words;
+}
+
 const loadedPartWords = new Set<string>();
+/** Games may request a filtered level pool; it must contain full records before dealing. */
+export const vocabularyLevelsReady = (levels?: readonly string[]) => vocabularyLoaded || vocabularyPartsForLevels(levels).every(part => loadedPartWords.has(part));
 function rebuildWordCollections(categories: { name: string }[]) {
   const loadedCollections = categories
     .map((c) => categoryName(c.name))
-    .filter((name) => words.some((w) => wordCollections(w).includes(name)))
+    .filter((name) => (getVocabularyBrowseWords() ?? words).some((w) => wordCollections(w).includes(name)))
     .filter((name, index, names) => names.indexOf(name) === index)
     .sort((a, b) => a.localeCompare(b));
   collections.splice(0, collections.length, ...loadedCollections);
@@ -146,17 +236,9 @@ export function loadVocabulary(levels?: readonly string[]): Promise<Word[]> {
   }
   const load = (!levels?.length || levels.includes('All levels')) && pendingVocabulary
     ? pendingVocabulary
-    : loadVocabularyData(levels).then(({ categories, entries, allLoaded }) => {
-        const loaded = resolveSourceContextWords(entries.map((e) => entryToWord(e, categories)));
-        if (sentencePhrasesLoaded) {
-          loaded.push(...sentencePhraseEntries(entries).map((e) => entryToWord(e, categories)));
-        }
-        words.splice(0, words.length, ...loaded);
-        vocabularyRevision += 1;
-        for (const p of parts) loadedPartWords.add(p);
-        rebuildWordCollections(categories);
-        if (allLoaded) vocabularyLoaded = true;
-        return words;
+    : loadVocabularyData(levels).then(data => {
+        for (const part of parts) loadedPartWords.add(part);
+        return publishVocabulary(data);
       });
   if (!levels?.length || levels.includes('All levels')) {
     pendingVocabulary = load.catch((err) => {
@@ -179,7 +261,7 @@ export function loadSentencePhrases(): Promise<Word[]> {
         vocabularyRevision += 1;
         const loadedCollections = vocabularyData.categories
           .map((c) => categoryName(c.name))
-          .filter((name) => words.some((w) => wordCollections(w).includes(name)))
+          .filter((name) => (getVocabularyBrowseWords() ?? words).some((w) => wordCollections(w).includes(name)))
           .filter((name, index, names) => names.indexOf(name) === index)
           .sort((a, b) => a.localeCompare(b));
         collections.splice(0, collections.length, ...loadedCollections);

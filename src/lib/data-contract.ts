@@ -111,7 +111,13 @@ function loadPart(name: string): Promise<Entry[]> {
  *  per requested level (or all levels when omitted) so Vite/Nitro never bundles 45+ MB into
  *  the Cloudflare Worker and level-filtered views only download their own level files. */
 export async function loadVocabularyData(levels?: readonly string[]): Promise<{ categories: Category[]; entries: Entry[]; allLoaded: boolean }> {
-  const partsToLoad = vocabularyPartsForLevels(levels);
+  return loadVocabularyParts(vocabularyPartsForLevels(levels));
+}
+
+/** Load exact recorded parts for visible/selected records, sharing the existing cache.
+ * No caller can fetch an arbitrary path or replace the recorded global entry order. */
+export async function loadVocabularyParts(partsToLoad: readonly string[]): Promise<{ categories: Category[]; entries: Entry[]; allLoaded: boolean }> {
+  if (partsToLoad.some(name => !index.parts.includes(name))) throw new Error('Unknown vocabulary part');
   await Promise.all(partsToLoad.map(loadPart));
   const allLoaded = index.parts.every(p => loadedParts.has(p));
   const combined = index.parts.flatMap(p => loadedParts.get(p) ?? []);

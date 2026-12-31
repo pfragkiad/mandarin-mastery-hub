@@ -240,6 +240,10 @@ def main():
     ).encode('utf-8')
     SEARCH_PATH.write_bytes(search_bytes)
     gz_len = len(gzip.compress(search_bytes))
+    # Keep the complete browser filter index in the same post-import regeneration.
+    import runpy
+    browse = runpy.run_path(str(Path(__file__).with_name('generate-vocabulary-browse.py')))
+    browse['OUTPUT'].write_bytes(browse['generate']())
     print(f'Summary: {len(seed_entries)} seed entries ({len(summary_bytes):,} bytes)')
     print(f'Search index: {len(search_rows)} rows ({len(search_bytes):,} bytes raw, {gz_len:,} bytes gzipped)')
 

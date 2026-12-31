@@ -214,3 +214,12 @@ English change together; word UUIDs, official IDs, meanings, classifications and
 all 4,530 word recordings remain exact. The other 10,768 example IDs stay exact.
 Changed examples have new IDs and no inherited audio. All parts remain compact
 and below 9 MB. [Replacement report](../../../reports/hsk-short-sentence-replacements.md).
+
+The complete Words browsing handoff is generated directly in
+`public/data/vocabulary/browse-index.json` by
+`scripts/generate-vocabulary-browse.py`; the summary generator calls it after
+imports. It preserves index.json entryOrder and exact spellings/filter metadata,
+without duplicating full examples/provenance. Full cards fetch their unchanged
+owning parts. `python scripts/generate-vocabulary-browse.py --check` and
+`python scripts/generate-vocabulary-browse.test.py` verify current data and both
+checkout newline styles. It is not a replacement source vocabulary export.

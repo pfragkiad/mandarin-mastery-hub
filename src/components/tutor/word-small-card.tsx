@@ -1,3 +1,4 @@
+import { VocabularyRecord } from './vocabulary-record';
 import { catalog, characterAudioRequest } from '@/lib/catalog-store';
 import { sourceContextWord, impliedReadingNote } from '@/lib/source-context-word';
 import { HintPill } from './click-hint';
@@ -29,7 +30,7 @@ import { RailBookmark, CardDetailsAction } from './record-card-footer';
  * navigation, HSK, frequency and matching-reading audio. Missing matches stay unlinked.
  * Lesson-only marker classes preserve the existing reveal controls, not styling.
  */
-export function WordSmallCard({ word: recordedWord, lessonText, sameLabel, footer, rankSource, tab = 'word' }: {
+function FullWordSmallCard({ word: recordedWord, lessonText, sameLabel, footer, rankSource, tab = 'word' }: {
   word: Word | null;
   rankSource?: WordRankSource | undefined;
   /** Vocabulary tab the record lives in; Collections passes 'phrase' / 'idiom' so the link opens the right card. */
@@ -78,4 +79,8 @@ export function WordSmallCard({ word: recordedWord, lessonText, sameLabel, foote
     {sameLabel && <p className="small-card-same-footer exact-glyph-label">{sameLabel}</p>}
     {footer}
   </div>;
+}
+/** Quick cards and reference lists also wait for their own exact full record. */
+export function WordSmallCard(props: Parameters<typeof FullWordSmallCard>[0]) {
+  return <VocabularyRecord word={props.word}>{word => <FullWordSmallCard {...props} word={word}/>}</VocabularyRecord>;
 }
