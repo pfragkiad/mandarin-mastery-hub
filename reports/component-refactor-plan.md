@@ -8,10 +8,10 @@ Planning baseline: `ad4d5ed69`, after the [CSS fixes and audit](css-component-au
 | R4 | Make record practice explicitly embedded and remove its dormant presentation | None | 45–75 minutes | Complete |
 | R2 | Establish shared Button text sizing; migrate ordinary controls | None | 30–45 minutes | Complete |
 | R3 | Migrate fitted card actions and compact badges to that sizing contract | R2 | 30–60 minutes | Complete |
-| R5 | Optionally extract practice presentation into focused components | R4 | 45–75 minutes if selected | Optional |
+| R5 | Extract practice presentation into focused components | R4 | 45–75 minutes if selected | Complete |
 | R6 | Separate font declarations from layout CSS | Optional, after the main batches | 45–90 minutes | Deferred |
 
-Recommended sequence: **R1 → R4 → R2 → R3**. Keep the existing batch IDs so prior references remain valid. R1 and R4 offer the most direct reduction; R4 still needs careful regression checks because its shared calculations and writer mounting can affect active practice. Treat R2/R3 as two commits toward one measurable simplification. R5 is optional polish after R4; R6 remains a separate stylesheet/tooling task. Targeted source searches address immediate stylesheet-reading overhead without making font extraction a prerequisite.
+Completed sequence: **R1 → R4 → R2 → R3 → R5**. The owner selected optional R5 after the core batches. Keep the existing batch IDs so prior references remain valid. R2/R3 delivered the measurable sizing reduction; R5 separates presentation from the native writer while preserving behavior. R6 remains a separate optional stylesheet/tooling task. Targeted source searches address immediate stylesheet-reading overhead without making font extraction a prerequisite.
 
 Estimates are planning ranges, not deadlines; update them if a batch exposes additional consumers or test work. A batch that grows beyond its stated scope should become another named batch rather than expanding into unrelated changes.
 
@@ -49,7 +49,7 @@ Completed in `69cfb4141`. See [R2 evidence](component-refactor-r2.md) and the [R
 
 **R3 — Migrate card actions and compact badges**
 
-Completed in `7db7b18db`. See [R3 evidence and intentional footer fix](component-refactor-r3.md). The shared consumer and all six legacy rules no longer use important priority; R2/R3's scoped font-size declarations decrease from 19 to two, with zero important declarations or transitional overrides left. Ordinary sizes remain unchanged; the previously blocked 14px/13px footer fallback is intentionally restored. All 89 focused tests, TypeScript, build, 88 built-CSS checks, 524 full-page control comparisons and live fitter/alignment checks pass. The four core batches are complete; R5/R6 remain optional.
+Completed in `7db7b18db`. See [R3 evidence and intentional footer fix](component-refactor-r3.md). The shared consumer and all six legacy rules no longer use important priority; R2/R3's scoped font-size declarations decrease from 19 to two, with zero important declarations or transitional overrides left. Ordinary sizes remain unchanged; the previously blocked 14px/13px footer fallback is intentionally restored. All 89 focused tests, TypeScript, build, 88 built-CSS checks, 524 full-page control comparisons and live fitter/alignment checks pass. The four core batches are complete; the subsequently selected R5 is recorded below. R6 remains optional.
 
 - Use [the frozen R2/R3 inventory](component-refactor-button-sizing.json) and [R2's compatibility notes](component-refactor-r2.md). The scoped baseline has 19 font-size declarations (10 important); R2 leaves seven (all important), including the shared consumer and six named R3 targets. Preserve actual computed sizes when migrating: an important declaration may still lose to the shared selector's specificity.
 - Scope: shared record-card actions, readings/meaning badges, metadata disclosure, and their size overrides in `src/styles.css`.
@@ -59,6 +59,8 @@ Completed in `7db7b18db`. See [R3 evidence and intentional footer fix](component
 - **Done when:** Grid/List, Start cards, small reference cards and portalled readings forms retain their sizes, wrapping and interaction. Run the relevant card-footer, top-row/footer-fit, record-row, readings-popup and shared-icon tests, plus built-CSS and browser checks at narrow/wide widths and a resized intermediate width.
 
 **R5 — Optional practice presentation extraction**
+
+Selected by the owner and completed in `eb1bc5d76` (progress/pictures and baseline test repairs) and `f9a36cf41` (drawer/selector). See [R5 evidence and module ownership](component-refactor-r5.md). The parent is 591 lines shorter (1,682 → 1,091); all 22 original functions, 12 type aliases and five variables retain identical signatures/text under LF and CRLF comparisons. No new props or wrappers were introduced. All 253 tests, TypeScript, build, 88 built-CSS checks and relevant browser interactions pass; the emitted CSS is byte-identical. Live hand-drawn Recall remains unverified.
 
 - Reassess after R4: proceed only where a boundary owns a coherent presentation responsibility. Moving code into files alone is not evidence of less complexity.
 - Use two reviewable commits: first extract progress/stroke-picture presentation, then the stroke drawer and word-character selector if their dependencies remain small.
@@ -89,5 +91,5 @@ Completed in `7db7b18db`. See [R3 evidence and intentional footer fix](component
 | R4 | `f8d9603d1`, `af6530abb` | Complete; [embedded-contract evidence and checks](component-refactor-r4.md); live hand-drawn Recall unverified |
 | R2 | `69cfb4141` | Complete; [sizing reduction and validation](component-refactor-r2.md); six legacy role overrides retained for R3 |
 | R3 | `7db7b18db` | Complete; [sizing migration, intentional footer fix and alignment checks](component-refactor-r3.md); no transitional sizing overrides remain |
-| R5 | — | Optional; reassess after R4 |
+| R5 | `eb1bc5d76`, `f9a36cf41` | Complete after owner selection; [module boundaries, preserved behavior and checks](component-refactor-r5.md) |
 | R6 | — | Deferred; optional |

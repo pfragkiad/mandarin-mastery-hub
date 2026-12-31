@@ -40,7 +40,8 @@
 - [x] Complete [R4](reports/component-refactor-r4.md): require the record-card host and remove dormant practice presentation (`f8d9603d1`, `af6530abb`); 194 tests, TypeScript, build, 32 CSS checks and card/navigation/resize browser checks pass. Live hand-drawn Recall remains unverified.
 - [x] Complete [R2](reports/component-refactor-r2.md) (`69cfb4141`): shared Button text-size property, 12 redundant declarations and three important overrides removed; 82 tests, TypeScript, build, 56 CSS checks and browser comparisons/interactions pass with unchanged rendered sizes.
 - [x] Complete [R3](reports/component-refactor-r3.md) (`7db7b18db`): remove important priority from the shared Button consumer and all six legacy rules; intentionally restore 14px/13px fitted footers with unchanged icon alignment. 89 tests, TypeScript, build, 88 CSS checks, 524 page comparisons and live fitter checks pass.
-- [ ] Optional only: reassess R5 presentation extraction for coherent boundaries with few forwarded props; keep R6 font/CSS separation separate. All four core [refactoring batches](reports/component-refactor-plan.md) are complete.
+- [x] Complete owner-selected [R5](reports/component-refactor-r5.md) (`eb1bc5d76`, `f9a36cf41`): extract progress/pictures, drawer and word selector with a type-only contract and shared unchanged lookup; parent 591 lines shorter, all functions unchanged. 253 tests, TypeScript, build, 88 CSS checks and browser navigation/Reveal/reset/resize checks pass; emitted CSS byte-identical.
+- [ ] Optional only: revisit R6 font/CSS separation as a separate task. All four core [refactoring batches](reports/component-refactor-plan.md) and selected R5 are complete.
 
 ## Practice Reset all
 - [x] Reset every mounted character writer through one shared reset signal, not only the dropdown's saved progress; selecting the second and third characters after Reset all must show fresh writing areas.
