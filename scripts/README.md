@@ -1,5 +1,13 @@
 # Importers and font builders
 
+`python scripts/check-css-controls.py` checks computed focus, border, loading-card
+spacing/corners and checklist hover styles in the published CSS at narrow/wide
+widths and in light/dark themes. Run `npm run build` first; the script discovers
+Chrome/Edge or accepts `--browser PATH` / `CHROME_BIN`. `--css PATH` selects a build.
+It uses temporary DOM fixtures without app data or additional Python packages.
+The companion `src/test/css-tokens.test.ts` rejects required CSS variables without
+a stylesheet declaration or a documented runtime owner.
+
 `python3 scripts/self-host-google-fonts.py prepare|install|check --cache /tmp/tutor-font-self-host`
 mirrors every runtime Google WOFF2 onto the Lovable CDN, removes the root Google
 stylesheet and verifies exact source/license bytes and installed ranges. See
