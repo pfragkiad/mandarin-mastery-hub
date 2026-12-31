@@ -98,6 +98,14 @@ function ResizableHintContent({ children, anchor, ...props }: ComponentPropsWith
   const [sheetNode, setSheetNode] = useState<HTMLDivElement | null>(null);
   const leftPin = usePopoverLeftPin(sheetRef, () => anchor);
   const resize = useDetailSheetResize('tutor-hint-width', undefined, true, { anchored: true, keepLeftEdge: true, onBegin: leftPin.begin });
+  // Radix composes this with state-backed refs. A new callback on every render
+  // detaches/reattaches the same node and can repeatedly schedule null/node updates.
+  const resizeSheet = resize.sheet;
+  const attachSheet = useCallback((node: HTMLDivElement | null) => {
+    sheetRef.current = node;
+    resizeSheet.current = node;
+    setSheetNode(node);
+  }, [resizeSheet]);
   const [position, setPosition] = useState({ x: 0, y: 0 });
   const [clampY, setClampY] = useState(0);
   const moving = useRef<{ x: number; y: number; left: number; top: number; width: number; height: number; offsetX: number; offsetY: number } | null>(null);
@@ -157,7 +165,7 @@ function ResizableHintContent({ children, anchor, ...props }: ComponentPropsWith
     moving.current = null;
     if (event.currentTarget.hasPointerCapture(event.pointerId)) event.currentTarget.releasePointerCapture(event.pointerId);
   };
-  return <PopoverContent {...props} side={placement.side} align={placement.align} {...leftPin.props} onKeyDown={floatingFormScrollKeys('.lesson-hint-scroll')} onWheel={floatingFormWheel('.lesson-hint-scroll')} onPointerDown={startDrag} onPointerMove={moveDrag} onPointerUp={endDrag} onPointerCancel={() => { moving.current = null; }} ref={node => { sheetRef.current = node; resize.sheet.current = node; setSheetNode(node); }} style={{ ...resize.style, translate: `${position.x}px ${position.y + clampY}px` }}>
+  return <PopoverContent {...props} side={placement.side} align={placement.align} {...leftPin.props} onKeyDown={floatingFormScrollKeys('.lesson-hint-scroll')} onWheel={floatingFormWheel('.lesson-hint-scroll')} onPointerDown={startDrag} onPointerMove={moveDrag} onPointerUp={endDrag} onPointerCancel={() => { moving.current = null; }} ref={attachSheet} style={{ ...resize.style, translate: `${position.x}px ${position.y + clampY}px` }}>
     {children}
     <DetailSheetResizeHandle resize={resize} label="Resize hint form"/>
   </PopoverContent>;
