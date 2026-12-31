@@ -4,7 +4,7 @@ Reviewed 2026-12-31 against `641d3c1e8`. The original audit was read-only. Befor
 
 The fix pass repaired the unresolved CSS tokens and completed the conservative stylesheet cleanup below. Unused UI scaffolding, the practice component's standalone branch, Button sizing and font-file extraction remain separate refactor opportunities. Existing shared record, audio, meaning and measured-layout components remain the foundation.
 
-The remaining work is organized in [five component refactoring batches plus an optional font/CSS batch](component-refactor-plan.md), with dependencies, scope and completion checks.
+The remaining work is organized in [four core component refactoring batches plus optional presentation extraction and font/CSS separation](component-refactor-plan.md). The recommended order is R1 → R4 → R2 → R3, with dependencies, scope and completion checks in the plan.
 
 **Implemented fix pass, 2026-12-31**
 

@@ -36,7 +36,7 @@
 # Current request
 ## Component refactoring
 - [x] Repair unresolved CSS tokens and conservatively remove retired stylesheet rules (`ad4d5ed69`); 101 tests, 32 computed-style browser checks and production build pass.
-- [ ] Follow the [component refactoring batches](reports/component-refactor-plan.md), starting with R1; record each batch's commits and validation in that plan.
+- [ ] Follow the [component refactoring batches](reports/component-refactor-plan.md) in order R1 → R4 → R2 → R3; reassess optional R5 after R4 and keep R6 separate. Record commits, validation and any pending manual Recall checks in that plan.
 
 ## Practice Reset all
 - [x] Reset every mounted character writer through one shared reset signal, not only the dropdown's saved progress; selecting the second and third characters after Reset all must show fresh writing areas.
