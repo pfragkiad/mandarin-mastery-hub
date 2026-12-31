@@ -34,6 +34,9 @@ const buttonVariants = cva(
 export interface ButtonProps
   extends React.ButtonHTMLAttributes<HTMLButtonElement>, VariantProps<typeof buttonVariants> {
   asChild?: boolean;
+  /** Text defaults to the shared UI size. Roles override this on the control itself;
+   * size variants keep their existing height, padding and line-height. */
+  style?: (React.CSSProperties & { "--button-text-size"?: string }) | undefined;
 }
 
 const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(

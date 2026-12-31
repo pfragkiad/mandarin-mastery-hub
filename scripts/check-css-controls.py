@@ -32,6 +32,12 @@ FIXTURE = r'''<!doctype html><meta charset="utf-8">
 <label id="lesson" class="course-lesson-check audit-hover"><input type="checkbox">Lesson</label>
 <div class="global-search-results"><button id="hit" class="search-hit">Search result</button></div>
 <button id="tab" class="stroke-tab">Strokes</button>
+<button id="button" data-ui-button>Reset</button>
+<button id="apply" class="shared-apply-button" data-ui-button disabled>Apply</button>
+<a id="linked-button" data-ui-button href="#">Linked action</a>
+<div id="role-button" data-ui-button style="--button-text-size:19px">
+  Role action <button id="nested-button" data-ui-button>Independent action</button>
+</div>
 <div id="probe"></div><pre id="result"></pre>
 <script>
 window.onload = () => {
@@ -71,6 +77,14 @@ window.onload = () => {
         el(id).focus();
         check(`${theme}: ${id} keyboard focus`, style(id).outlineStyle === 'solid' && style(id).outlineWidth === '2px' && style(id).outlineColor === primary, style(id).outline);
       }
+      // Exercise the Button contract against the published CSS, including Slot links,
+      // disabled/focused controls and isolation from a containing role's custom size.
+      for (const id of ['button', 'apply', 'linked-button', 'nested-button']) {
+        check(`${theme}: ${id} default text`, style(id).fontSize === '15px', style(id).fontSize);
+      }
+      check(`${theme}: role text override`, style('role-button').fontSize === '19px', style('role-button').fontSize);
+      el('button').focus();
+      check(`${theme}: focused Button text`, style('button').fontSize === '15px', style('button').fontSize);
     }
     el('result').textContent = JSON.stringify({width: innerWidth, results});
   } catch (error) {

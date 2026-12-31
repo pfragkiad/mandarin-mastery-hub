@@ -3210,7 +3210,7 @@ html:root .library-page .shared-filter-form > .filter-submit { min-width: 330px;
 .game-range-trigger .game-range-source { flex: none; white-space: nowrap; }
 .shared-filter-form .catalog-results-count { margin-left: auto; font-size: 11px; color: var(--muted-foreground); }
 .catalog-tools-row { gap: 8px; margin-bottom: 12px; }
-.catalog-tools-row > button { height: 32px; font-size: 11px; }
+.catalog-tools-row > button { height: 32px; }
 .catalog-tools-row > button.selected { background: var(--secondary); color: var(--primary); }
 /* Shared game settings: one framed tool, with optional filters and live pool feedback.
    The container switches columns only when both settings and feedback fit. */
@@ -3233,7 +3233,7 @@ html:root .library-page .shared-filter-form > .filter-submit { min-width: 330px;
 .game-kind-groups .game-setup-label { color: var(--select-topic); }
 .game-choice-field { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
 .game-setup .game-choice-options { border-radius: var(--form-radius); flex-wrap: wrap; justify-content: flex-start; background: var(--background); padding: 3px; gap: 3px; }
-.game-setup .game-choice-options button { border-radius: var(--control-radius); min-height: 36px; height: auto; min-width: 36px; flex: 1 0 auto; padding: 8px; font-size: 12px; font-weight: 500; white-space: normal; }
+.game-setup .game-choice-options button { border-radius: var(--control-radius); min-height: 36px; height: auto; min-width: 36px; flex: 1 0 auto; padding: 8px; font-weight: 500; white-space: normal; }
 .game-setup .game-choice-options button.active { background: var(--primary); color: var(--primary-foreground); }
 .game-filter-disclosure { width: 100%; min-width: 0; border-top: 1px solid var(--border); padding-top: var(--game-field-gap); }
 .game-setup .game-filter-heading { width: 100%; display: grid; grid-template-columns: auto auto minmax(0,1fr) auto; align-items: center; min-height: 26px; justify-content: start; padding: 6px 0; gap: 8px; color: var(--foreground); font-size: 13px; }
@@ -3243,7 +3243,7 @@ html:root .library-page .shared-filter-form > .filter-submit { min-width: 330px;
 .game-filter-number { justify-self: start; color: var(--primary); font-variant-numeric: tabular-nums; }
 /* The games' clear-all lives on the Filters heading line: labelled, right-aligned, and only
    mounted while an applied filter exists (see FilterFormClearButton). */
-html .game-filter-heading .filter-clear-heading[data-ui-button] { grid-column: 4; justify-self: end; height: 26px; min-height: 0; padding: 0 8px; gap: 5px; font-size: 12px; font-weight: 500; color: var(--muted-foreground); white-space: nowrap; }
+html .game-filter-heading .filter-clear-heading[data-ui-button] { grid-column: 4; justify-self: end; height: 26px; min-height: 0; padding: 0 8px; gap: 5px; font-weight: 500; color: var(--muted-foreground); white-space: nowrap; }
 .game-filter-heading .filter-clear-heading svg { width: 13px; height: 13px; }
 .game-filter-heading .filter-clear-heading:hover { color: var(--foreground); }
 .game-filter-grid { display: flex; flex-wrap: wrap; align-items: end; gap: var(--game-field-gap); padding-top: var(--game-field-gap); }
@@ -3254,7 +3254,7 @@ html .game-filter-heading .filter-clear-heading[data-ui-button] { grid-column: 4
 .game-filter-grid .saved-filter-toggle { width: 100%; justify-content: center; }
 /* Checks occupy the existing left padding, outside flex layout. Both states keep
    identical dimensions and centred labels; only available width can wrap the group. */
-html .game-setup .game-level-pill[data-ui-button] { position: relative; flex: 0 0 auto; height: var(--game-filter-control-height); min-height: var(--game-filter-control-height); padding: 0 20px; gap: 6px; border-radius: var(--control-radius); background: var(--card); border-color: var(--border); color: var(--foreground); font-size: 13px; font-weight: 500; white-space: nowrap; }
+html .game-setup .game-level-pill[data-ui-button] { position: relative; flex: 0 0 auto; height: var(--game-filter-control-height); min-height: var(--game-filter-control-height); padding: 0 20px; gap: 6px; border-radius: var(--control-radius); background: var(--card); border-color: var(--border); color: var(--foreground); font-weight: 500; white-space: nowrap; }
 html .game-setup .game-level-pill[data-ui-button]:hover { border-color: color-mix(in oklab, var(--primary) 40%, var(--border)); }
 html .game-setup .game-level-pill.is-selected[data-ui-button] { background: var(--secondary); color: var(--primary); border-color: color-mix(in oklab, var(--primary) 50%, var(--border)); }
 html .game-setup .game-level-pill > span { white-space: nowrap; }
@@ -3289,9 +3289,9 @@ html .game-setup .game-level-pill svg { position: absolute; left: 4px; top: 50%;
 .stroke-range-card.is-active { border-color: color-mix(in oklab, var(--primary) 55%, var(--border)); }
 .stroke-range-header { --stroke-range-label-size: 15px; display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 .stroke-range-label { font-size: var(--stroke-range-label-size); font-weight: 500; color: var(--foreground); font-variant-numeric: tabular-nums; }
-/* This inline reset keeps identical metrics in both states and display sizes,
-   overriding the general game-button sizing without affecting other controls. */
-html :is(.game-setup, .game-range-popover) .stroke-range-any[data-ui-button] { font-size: var(--stroke-range-label-size) !important; font-weight: 400; line-height: 1.5; min-height: 0; height: auto; color: var(--muted-foreground); font-variant-numeric: tabular-nums; background: none; border: 0; padding: 0; }
+/* This inline reset uses the shared Button text size in both states; keep its
+   compact placement and quiet styling independent of the range label. */
+html :is(.game-setup, .game-range-popover) .stroke-range-any[data-ui-button] { font-weight: 400; line-height: 1.5; min-height: 0; height: auto; color: var(--muted-foreground); font-variant-numeric: tabular-nums; background: none; border: 0; padding: 0; }
 html :is(.game-setup, .game-range-popover) .stroke-range-any[data-ui-button]:disabled { opacity: 1; }
 .stroke-range-any.is-reset { cursor: pointer; }
 .stroke-range-any.is-reset:hover { color: var(--primary); }
@@ -3308,7 +3308,7 @@ html :is(.game-setup, .game-range-popover) .stroke-range-any[data-ui-button]:dis
 /* Floating range panel footer: quick choices on the left, the small explicit close on the
    right. Done only dismisses the panel — the game's Apply stays the only commit. */
 .game-range-footer { display: flex; align-items: center; justify-content: space-between; gap: var(--library-controls-gap, 8px); flex-wrap: wrap; }
-html :is(.game-setup, .game-range-popover) .game-range-done[data-ui-button] { margin-left: auto; min-height: 32px; height: auto; padding: 5px 12px; font-size: 12px; font-weight: 500; border-radius: var(--control-radius); border-color: color-mix(in oklab, var(--primary) 35%, var(--border)); color: var(--primary); background: var(--card); }
+html :is(.game-setup, .game-range-popover) .game-range-done[data-ui-button] { margin-left: auto; min-height: 32px; height: auto; padding: 5px 12px; font-weight: 500; border-radius: var(--control-radius); border-color: color-mix(in oklab, var(--primary) 35%, var(--border)); color: var(--primary); background: var(--card); }
 html :is(.game-setup, .game-range-popover) .game-range-done[data-ui-button]:hover { border-color: color-mix(in oklab, var(--primary) 55%, var(--border)); background: var(--secondary); }
 .game-setup .saved-filter-toggle { align-self: end; justify-self: start; }
 .game-setup .game-setting-field > .saved-filter-toggle { align-self: start; }
@@ -3332,7 +3332,7 @@ html :is(.game-setup, .game-range-popover) .game-range-done[data-ui-button]:hove
 .game-setup-footer { display: flex; flex-direction: column; align-items: stretch; gap: 12px; margin-top: auto; padding-top: 18px; border-top: 1px solid var(--border); }
 .game-setup-summary { font-size: 12px; color: var(--muted-foreground); min-width: 0; }
 .game-setup .flash-start { margin: 0; }
-.game-setup .flash-start button { width: 100%; min-height: 44px; padding-inline: 16px; font-size: 14px; white-space: normal; }
+.game-setup .flash-start button { width: 100%; min-height: 44px; padding-inline: 16px; white-space: normal; }
 @container (min-width: 780px) {
   .game-setup-settings { width: 68%; }
   .game-setup-feedback { position: absolute; inset: 0 0 0 68%; border-left: 1px solid var(--border); border-radius: 0 var(--control-radius) var(--control-radius) 0; }
@@ -3725,13 +3725,14 @@ html:root .library-page .filter-bar .search-field .search-modes { position: stat
 /* Readable UI sizing is separate from hanzi/content sizing. The document role
    reaches portalled menus too, while named selectors leave cards/boards alone. */
 html:root { --ui-label-size: 13px; --ui-control-size: 15px; }
-/* Shared Button marks both buttons and linked actions, including portalled controls.
-   Override fixed-size variants so Comfortable never leaves their text compact.
-   Hanzi tiles are content, not labels: linked tiles must retain the same glyph
-   size as quick-card spans when hints are disabled. */
-/* The 1-1 pair marker is a corner stamp beside a tile's 繁 / 部 mark, not an ordinary control,
-   so it keeps its own size instead of the shared UI-control font size. */
-html:root [data-ui-button]:not(.stroke-tab):not(.decomposition-glyph):not([data-font]):not(.form-pair-marker .word-hsk-id) { font-size: var(--ui-control-size) !important; }
+/* Shared Button text contract, including linked/portalled controls. Set the role's
+   --button-text-size on the control itself. Reset it on each Button so a nested
+   control cannot inherit another role's size. Keep priority and content exclusions:
+   Hanzi tiles, font samples, stroke tabs and pair stamps own their typography.
+   The component's text utilities still supply line-height and primitive fallbacks.
+   R3 migrates the retained card/pill font-size overrides to this same property. */
+html:root [data-ui-button] { --button-text-size: var(--ui-control-size); }
+html:root [data-ui-button]:not(.stroke-tab):not(.decomposition-glyph):not([data-font]):not(.form-pair-marker .word-hsk-id) { font-size: var(--button-text-size) !important; }
 /* Height and text come from the shared footer-action role at the end of this file; this rule
    only keeps the trio wrapping instead of overflowing when the card is narrow. */
 html:root .daily-hero-actions [data-ui-button] { white-space: normal; text-align: center; }
@@ -4055,7 +4056,7 @@ html:root .face-toggles.is-toolbar .library-sort-frequency > .library-sort-sourc
   .mobile-search-actions .close-x { opacity: 1; }
   .mobile-filter-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--library-controls-gap, 8px); }
   .library-page .catalog-tools-row { gap: var(--library-controls-gap, 8px); margin-top: 8px; margin-bottom: 12px; }
-  .library-page .mobile-filter-actions > button, .library-page .catalog-tools-row > button, html:root .library-page .mobile-filter-actions > button, html:root .library-page .catalog-tools-row > button { min-height: 36px; height: auto; font-size: 13px; padding-inline: 8px; }
+  .library-page .mobile-filter-actions > button, .library-page .catalog-tools-row > button, html:root .library-page .mobile-filter-actions > button, html:root .library-page .catalog-tools-row > button { min-height: 36px; height: auto; padding-inline: 8px; }
   /* Filters and Study open matching sheets, so they share one width and their state chips line up. */
   .library-page .mobile-filter-actions > button:first-child, .library-page .catalog-tools-row > button:first-child { min-width: 112px; justify-content: flex-start; }
 }
@@ -4070,7 +4071,7 @@ html .library-play-icon { width: auto; min-width: 36px; gap: 4px; padding-inline
   html:root .library-page .mobile-library-filters .search-field input { height: 44px; font-size: var(--ui-control-size); }
   html:root .library-page .mobile-library-filters .search-field .search-toggle { height: 40px; min-height: 40px; padding-inline: 14px; font-size: 12px; }
   html:root .library-page .mobile-filter-actions > button,
-  html:root .library-page .catalog-tools-row > button { min-height: 40px; font-size: var(--ui-control-size); }
+  html:root .library-page .catalog-tools-row > button { min-height: 40px; }
 }
 
 
@@ -5510,8 +5511,6 @@ html:root .library-page .mobile-library-filters .search-field input { height: 40
   /* Preserve the title-to-selector space; increase the lower margin to match
      the visible gap, including the heading's own line-box space. */
   .library-page [role='tabpanel'] > .components-view-switch { margin-block: var(--library-top-gap) calc(2 * var(--library-top-gap)); }
-  html .library-page .components-view-switch > button,
-  html:root .library-page [role='tabpanel'] > .components-view-switch > button[data-ui-button] { font-size: 13px !important; }
   /* An absent Apply/X must not leave a phantom trailing column and its gap:
      the Components search, selector and result cards share the same right edge. */
   .library-page [role='tabpanel']:has(> .components-view-switch) .mobile-library-filters > .filter-bar:not(:has(> .mobile-search-actions)) { grid-template-columns: minmax(0, 1fr); }
@@ -9155,7 +9154,7 @@ html:root .collections-page .collections-section .glyph-usage-parents:not(.examp
   .mobile-library-filters.is-grouped .mobile-search-actions { display: inline-flex; align-items: center; gap: 4px; }
   .library-page [role='tabpanel']:has(> .mobile-library-filters.is-grouped) > .catalog-tools-row { flex: none; margin: 0 0 0 auto; gap: 8px; }
   html:root .library-page .mobile-library-filters.is-grouped > .mobile-filter-actions > button,
-  html:root .library-page [role='tabpanel']:has(> .mobile-library-filters.is-grouped) > .catalog-tools-row button[data-ui-button] { height: 40px; min-height: 40px; font-size: var(--ui-control-size); }
+  html:root .library-page [role='tabpanel']:has(> .mobile-library-filters.is-grouped) > .catalog-tools-row button[data-ui-button] { height: 40px; min-height: 40px; }
 }
 /* Popover shell of the shared Filters / View panel: same fields and spacing as the bottom
    sheet (.library-control-sheet), sized to its button instead of the screen. */
@@ -9191,7 +9190,7 @@ html:root .library-control-sheet { scrollbar-gutter: auto; }
 /* Reset stays visible but reads as inactive at defaults in both Filters and View.
    Apply retains its separate readable outline treatment below. */
 html:root .library-sheet-actions button[data-ui-button]:disabled:not(.shared-apply-button) { color: var(--muted-foreground); opacity: .5; background: transparent; cursor: default; }
-html:root .shared-apply-button[data-ui-button] { height: 40px; min-height: 40px; flex-shrink: 0; padding: 0 16px; gap: 8px; border: 1px solid transparent; border-radius: var(--control-radius); background: var(--primary); color: var(--primary-foreground); font-size: var(--ui-control-size) !important; font-weight: 500; line-height: 1.5; }
+html:root .shared-apply-button[data-ui-button] { height: 40px; min-height: 40px; flex-shrink: 0; padding: 0 16px; gap: 8px; border: 1px solid transparent; border-radius: var(--control-radius); background: var(--primary); color: var(--primary-foreground); font-weight: 500; line-height: 1.5; }
 html:root .shared-apply-button[data-ui-button]:hover { background: color-mix(in oklab, var(--primary) 90%, transparent); }
 html:root .shared-apply-button[data-ui-button]:disabled { opacity: 1; background: transparent; border-color: var(--border); color: var(--muted-foreground); cursor: default; }
 html:root .shared-apply-button[data-ui-button] > svg { width: 16px; height: 16px; }
