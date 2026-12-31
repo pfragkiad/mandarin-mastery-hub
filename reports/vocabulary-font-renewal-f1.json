@@ -1,0 +1,847 @@
+{
+  "implementation": "7d7632d31",
+  "baseline": "058a8749e",
+  "hanPoints": 5405,
+  "families": [
+    {
+      "family": "Tutor Vocabulary Kai",
+      "effectiveMissingBefore": 3039,
+      "reusedPrimaryCmapPoints": 2601,
+      "reusedOtherExistingCmapPoints": 371,
+      "newDerivativePoints": 17,
+      "effectiveMissingAfter": 50,
+      "faceCountAfter": 138
+    },
+    {
+      "family": "Tutor Vocabulary Serif",
+      "effectiveMissingBefore": 3039,
+      "reusedPrimaryCmapPoints": 2559,
+      "reusedOtherExistingCmapPoints": 480,
+      "newDerivativePoints": 0,
+      "effectiveMissingAfter": 0,
+      "faceCountAfter": 159
+    }
+  ],
+  "newBinary": {
+    "path": "public/fonts/vocabulary-renewal/kai.woff2",
+    "bytes": 7488,
+    "source": {
+      "url": "https://github.com/lxgw/LxgwWenKai/releases/download/v1.530/LXGWWenKai-Regular.ttf",
+      "file": "LXGWWenKai-Regular.ttf",
+      "sha256": "2d73eea94ad808999d90c0000c239a84a33b09d4bc6ab6c5b8bbf1eda8a7fc8b",
+      "bytes": 25928940,
+      "family": "LXGW WenKai",
+      "cmapPoints": 46926,
+      "remainingCovered": 17,
+      "coveredRange": "U+3449, U+4F05, U+4FC7, U+5031, U+5052, U+5975, U+6856, U+6DE2, U+6E31, U+72B5, U+732D, U+7340, U+7369, U+791C, U+8F30, U+98BD, U+9EDA",
+      "stillMissing": "U+202B2, U+21D06, U+21DC8, U+21FBB, U+224CB, U+227A1, U+2368E, U+24783, U+24E35, U+24EF1, U+25B14, U+25C20, U+25D12, U+265D4, U+27244, U+272AD, U+27526, U+29D69, U+29F7A, U+2A88C, U+2A8A0, U+2A9D8, U+2AD63, U+2B3BA, U+2B6F0, U+2BD95, U+2C337, U+2C892, U+2CC7C, U+2CE1E, U+30067, U+3009C, U+30195, U+302FD, U+3038C, U+3038E, U+30C5B, U+30CAF, U+30F9A, U+30FA4, U+30FC9, U+3107A, U+3127D, U+31280, U+3129D, U+312A9, U+31336, U+31339, U+31FD7, U+32407"
+    },
+    "all17CurvesAndAdvancesUnchanged": true
+  },
+  "approvedFallback": {
+    "codepoints": [
+      131762,
+      138502,
+      138696,
+      139195,
+      140491,
+      141217,
+      145038,
+      149379,
+      151093,
+      151281,
+      154388,
+      154656,
+      154898,
+      157140,
+      160324,
+      160429,
+      161062,
+      171369,
+      171898,
+      174220,
+      174240,
+      174552,
+      175459,
+      177082,
+      177904,
+      179605,
+      181047,
+      182418,
+      183420,
+      183838,
+      196711,
+      196764,
+      197013,
+      197373,
+      197516,
+      197518,
+      199771,
+      199855,
+      200602,
+      200612,
+      200649,
+      200826,
+      201341,
+      201344,
+      201373,
+      201385,
+      201526,
+      201529,
+      204759,
+      205831
+    ],
+    "unicodeRange": "U+202B2, U+21D06, U+21DC8, U+21FBB, U+224CB, U+227A1, U+2368E, U+24783, U+24E35, U+24EF1, U+25B14, U+25C20, U+25D12, U+265D4, U+27244, U+272AD, U+27526, U+29D69, U+29F7A, U+2A88C, U+2A8A0, U+2A9D8, U+2AD63, U+2B3BA, U+2B6F0, U+2BD95, U+2C337, U+2C892, U+2CC7C, U+2CE1E, U+30067, U+3009C, U+30195, U+302FD, U+3038C, U+3038E, U+30C5B, U+30CAF, U+30F9A, U+30FA4, U+30FC9, U+3107A, U+3127D, U+31280, U+3129D, U+312A9, U+31336, U+31339, U+31FD7, U+32407",
+    "ownerDecision": "Preserve existing fallback for these 50; no relabelled Serif outlines as Kai.",
+    "originalWenKaiSha256": "2d73eea94ad808999d90c0000c239a84a33b09d4bc6ab6c5b8bbf1eda8a7fc8b",
+    "tcWenKaiSha256": "6662480a3f95b4a90c80b189c679617a48adce3a505118a6af63ce5a482b83fa",
+    "coveredByCurrentRareHanDeclaredCmaps": 50
+  },
+  "coverageManifest": "public/fonts/vocabulary-renewal/coverage.json",
+  "faceCounts": {
+    "primaryBefore": 176,
+    "primaryAfter": 297,
+    "totalBefore": 980,
+    "totalAfter": 1101
+  },
+  "bindings": {
+    "fontsChecked": 306,
+    "historicalHashMatches": 290,
+    "observationsOrNewDerivative": 16,
+    "oldSourceHashesUpdated": 0,
+    "newUploads": 0
+  },
+  "pinnedProvenance": [
+    {
+      "path": "public/fonts/self-hosted/google-source.css",
+      "sha256": "8df837f93b28efd6c2b0b2469f714c9b2950e93c8f392516774c144b336d9889",
+      "byteExactToBaseline": true
+    },
+    {
+      "path": "public/fonts/self-hosted/dm-sans-OFL.txt",
+      "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+      "byteExactToBaseline": true
+    },
+    {
+      "path": "public/fonts/self-hosted/lora-OFL.txt",
+      "sha256": "1d9a970809ac804b582a6ce7f0ebc4e7fefcbfd7ff6299cad35ee656a21be716",
+      "byteExactToBaseline": true
+    },
+    {
+      "path": "public/fonts/self-hosted/lxgw-wenkai-tc-OFL.txt",
+      "sha256": "4fff27d35db0e22cd81d58da6f20e09f415cf354a3338e3cf1fc0eb9222c7174",
+      "byteExactToBaseline": true
+    },
+    {
+      "path": "public/fonts/self-hosted/noto-sans-OFL.txt",
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+      "byteExactToBaseline": true
+    },
+    {
+      "path": "public/fonts/self-hosted/noto-serif-OFL.txt",
+      "sha256": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6",
+      "byteExactToBaseline": true
+    }
+  ],
+  "browser": {
+    "passed": true,
+    "method": "Standalone browser validation using exact verified cached font bytes for existing CDN URLs; new 17-point font served at its real local production URL. No live transfer-performance claim.",
+    "results": [
+      {
+        "id": "new-kai",
+        "fonts": [
+          {
+            "familyName": "Tutor Vocabulary Kai Renewal",
+            "postScriptName": "TutorVocabularyKaiRenewal",
+            "isCustomFont": true,
+            "glyphCount": 17
+          }
+        ]
+      },
+      {
+        "id": "kai-fallback",
+        "fonts": [
+          {
+            "familyName": "Tutor Rare Han",
+            "postScriptName": "TutorRareHan-MeaningReference09",
+            "isCustomFont": true,
+            "glyphCount": 15
+          },
+          {
+            "familyName": "Tutor Rare Han",
+            "postScriptName": "TutorRareHan-MeaningReference10",
+            "isCustomFont": true,
+            "glyphCount": 3
+          },
+          {
+            "familyName": "Tutor Rare Han",
+            "postScriptName": "TutorRareHan-20",
+            "isCustomFont": true,
+            "glyphCount": 4
+          },
+          {
+            "familyName": "Tutor Rare Han",
+            "postScriptName": "TutorRareHan-21",
+            "isCustomFont": true,
+            "glyphCount": 2
+          },
+          {
+            "familyName": "Tutor Rare Han",
+            "postScriptName": "TutorRareHan-MeaningReference08",
+            "isCustomFont": true,
+            "glyphCount": 13
+          },
+          {
+            "familyName": "Tutor Rare Han",
+            "postScriptName": "TutorRareHan-24",
+            "isCustomFont": true,
+            "glyphCount": 6
+          },
+          {
+            "familyName": "Tutor Rare Han",
+            "postScriptName": "TutorRareHan-22",
+            "isCustomFont": true,
+            "glyphCount": 3
+          },
+          {
+            "familyName": "Tutor Rare Han",
+            "postScriptName": "TutorRareHan-25",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Tutor Rare Han",
+            "postScriptName": "TutorRareHan-23",
+            "isCustomFont": true,
+            "glyphCount": 3
+          }
+        ]
+      },
+      {
+        "id": "kai-variants",
+        "fonts": [
+          {
+            "familyName": "LXGW WenKai",
+            "postScriptName": "LXGWWenKai-Regular",
+            "isCustomFont": true,
+            "glyphCount": 3
+          }
+        ]
+      },
+      {
+        "id": "serif-all",
+        "fonts": [
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-12",
+            "isCustomFont": true,
+            "glyphCount": 8
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-41",
+            "isCustomFont": true,
+            "glyphCount": 7
+          },
+          {
+            "familyName": "Noto Serif SC ExtraLight",
+            "postScriptName": "Noto-Serif-SC-ExtraLight",
+            "isCustomFont": true,
+            "glyphCount": 71
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-05",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-50",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-59",
+            "isCustomFont": true,
+            "glyphCount": 4
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-11",
+            "isCustomFont": true,
+            "glyphCount": 4
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-04",
+            "isCustomFont": true,
+            "glyphCount": 5
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-44",
+            "isCustomFont": true,
+            "glyphCount": 3
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-5-02",
+            "isCustomFont": true,
+            "glyphCount": 3
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-01",
+            "isCustomFont": true,
+            "glyphCount": 9
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-64",
+            "isCustomFont": true,
+            "glyphCount": 19
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-36",
+            "isCustomFont": true,
+            "glyphCount": 2
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-25",
+            "isCustomFont": true,
+            "glyphCount": 3
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-45",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-27",
+            "isCustomFont": true,
+            "glyphCount": 3
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-14",
+            "isCustomFont": true,
+            "glyphCount": 10
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-51",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-63",
+            "isCustomFont": true,
+            "glyphCount": 8
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-40",
+            "isCustomFont": true,
+            "glyphCount": 3
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-48",
+            "isCustomFont": true,
+            "glyphCount": 3
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-55",
+            "isCustomFont": true,
+            "glyphCount": 3
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-26",
+            "isCustomFont": true,
+            "glyphCount": 9
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-06",
+            "isCustomFont": true,
+            "glyphCount": 2
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-32",
+            "isCustomFont": true,
+            "glyphCount": 22
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-08",
+            "isCustomFont": true,
+            "glyphCount": 3
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-18",
+            "isCustomFont": true,
+            "glyphCount": 4
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-09",
+            "isCustomFont": true,
+            "glyphCount": 4
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-00",
+            "isCustomFont": true,
+            "glyphCount": 7
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-52",
+            "isCustomFont": true,
+            "glyphCount": 2
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-07",
+            "isCustomFont": true,
+            "glyphCount": 13
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-60",
+            "isCustomFont": true,
+            "glyphCount": 7
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-37",
+            "isCustomFont": true,
+            "glyphCount": 3
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-5-04",
+            "isCustomFont": true,
+            "glyphCount": 3
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-5-00",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-17",
+            "isCustomFont": true,
+            "glyphCount": 7
+          },
+          {
+            "familyName": "Noto Serif SC",
+            "postScriptName": "NotoSerifSC-Regular",
+            "isCustomFont": true,
+            "glyphCount": 619
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-42",
+            "isCustomFont": true,
+            "glyphCount": 4
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-56",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-28",
+            "isCustomFont": true,
+            "glyphCount": 2
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-24",
+            "isCustomFont": true,
+            "glyphCount": 10
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-5-03",
+            "isCustomFont": true,
+            "glyphCount": 2
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-34",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-20",
+            "isCustomFont": true,
+            "glyphCount": 3
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-43",
+            "isCustomFont": true,
+            "glyphCount": 12
+          },
+          {
+            "familyName": "Noto Serif SC ExtraLight",
+            "postScriptName": "NotoSerifSCExtraLight-Regular",
+            "isCustomFont": true,
+            "glyphCount": 4295
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-6-00",
+            "isCustomFont": true,
+            "glyphCount": 2
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-30",
+            "isCustomFont": true,
+            "glyphCount": 9
+          },
+          {
+            "familyName": "Noto Serif SC ExtraLight",
+            "postScriptName": "NotoSerifSC-ExtraLight",
+            "isCustomFont": true,
+            "glyphCount": 83
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-19",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-39",
+            "isCustomFont": true,
+            "glyphCount": 5
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-33",
+            "isCustomFont": true,
+            "glyphCount": 4
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-16",
+            "isCustomFont": true,
+            "glyphCount": 5
+          },
+          {
+            "familyName": "Noto Serif TC ExtraLight",
+            "postScriptName": "NotoSerifTCExtraLight-Regular",
+            "isCustomFont": true,
+            "glyphCount": 11
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-10",
+            "isCustomFont": true,
+            "glyphCount": 2
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-5-01",
+            "isCustomFont": true,
+            "glyphCount": 2
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-02",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-21",
+            "isCustomFont": true,
+            "glyphCount": 2
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-65",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-29",
+            "isCustomFont": true,
+            "glyphCount": 5
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-53",
+            "isCustomFont": true,
+            "glyphCount": 2
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-62",
+            "isCustomFont": true,
+            "glyphCount": 9
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-22",
+            "isCustomFont": true,
+            "glyphCount": 8
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-47",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-38",
+            "isCustomFont": true,
+            "glyphCount": 5
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-13",
+            "isCustomFont": true,
+            "glyphCount": 10
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-35",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-15",
+            "isCustomFont": true,
+            "glyphCount": 3
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-03",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-31",
+            "isCustomFont": true,
+            "glyphCount": 15
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-23",
+            "isCustomFont": true,
+            "glyphCount": 3
+          },
+          {
+            "familyName": "Tutor Serif Coverage",
+            "postScriptName": "TutorSerifCoverage-serif-3-61",
+            "isCustomFont": true,
+            "glyphCount": 6
+          }
+        ]
+      }
+    ],
+    "requestedFonts": [
+      "/__l5e/assets-v1/54481cad-35a4-4e49-9d04-bb395d63c936/vocabulary-serif.woff2",
+      "/__l5e/assets-v1/c78daffe-4e81-496a-988b-7ad8f881a50e/kai-variants.woff2",
+      "/__l5e/assets-v1/17137b9c-0d61-4d40-a245-1efb0e36bd98/lxgw-wenkai-tc-1ad954a39ef5.woff2",
+      "/__l5e/assets-v1/80537e03-7868-4ff4-b776-f573ccd640a2/tutor-vocabulary-serif-6d237b1085a1.woff2",
+      "/__l5e/assets-v1/3a398bd1-74b5-44be-9afc-228307f0d969/tutor-vocabulary-serif-99ad2c37227b.woff2",
+      "/__l5e/assets-v1/7d8bde6c-4239-456a-8bdb-9297247b1744/tutor-vocabulary-serif-c5baeb956a74.woff2",
+      "/__l5e/assets-v1/55fe9b3a-f14f-42aa-8f4c-6f69cde326a8/tutor-vocabulary-serif-e42ca2a48717.woff2",
+      "/__l5e/assets-v1/d7950999-47a0-4248-8d26-022aed8d37ae/tutor-vocabulary-serif-ec8e8a526c4b.woff2",
+      "/__l5e/assets-v1/e5e4caba-d745-47cf-bc68-0a9f68931696/tutor-vocabulary-serif-90188abe1292.woff2",
+      "/__l5e/assets-v1/ac1731dd-c871-4a2d-b8f8-e96dcbdf4b2b/tutor-vocabulary-serif-d8b63193f0bc.woff2",
+      "/__l5e/assets-v1/49d6fc2a-7002-4ccb-99e2-ec697fe12fce/tutor-vocabulary-serif-880f9870f2b9.woff2",
+      "/__l5e/assets-v1/13252a9e-ea74-4309-8bd5-c0b055904535/tutor-vocabulary-serif-fd0e0ccd3425.woff2",
+      "/__l5e/assets-v1/a28b53b0-9500-4658-b29e-db0ea39bf20c/tutor-vocabulary-serif-666a9c942c01.woff2",
+      "/__l5e/assets-v1/888d83bd-5097-48f3-8d5e-9105cfc5593a/tutor-vocabulary-serif-7e7a571ba810.woff2",
+      "/__l5e/assets-v1/908a0c6f-70c8-465b-acdc-854b6b8af9bb/tutor-vocabulary-serif-f260db3a6a93.woff2",
+      "/__l5e/assets-v1/d4c93eba-420f-4885-8f39-ec00558b1fe2/tutor-vocabulary-serif-7d35bf3978ce.woff2",
+      "/__l5e/assets-v1/bd8ed95d-f121-427e-9670-91c9da5f5249/tutor-vocabulary-serif-845ff62bd4f7.woff2",
+      "/__l5e/assets-v1/d2ab3119-3ae2-4fb3-8199-6e5859fcb88b/tutor-vocabulary-serif-896310e70dd4.woff2",
+      "/__l5e/assets-v1/d078588e-85ec-4fef-aef8-fc56db6c9e8d/tutor-vocabulary-serif-35fb80f812f5.woff2",
+      "/__l5e/assets-v1/d827bab2-355c-484e-bb06-fa61e02d90fa/tutor-vocabulary-serif-87de7cce42b8.woff2",
+      "/__l5e/assets-v1/ad0679a5-0413-4231-9dc0-87daafc20e78/tutor-vocabulary-serif-5a079950569f.woff2",
+      "/__l5e/assets-v1/cbb872d8-272b-420b-a912-cb1c561bdaa8/tutor-vocabulary-serif-1f482117d950.woff2",
+      "/__l5e/assets-v1/27bcdda4-0d0c-4a3a-84c9-234e755bf3d2/tutor-vocabulary-serif-6c0fdf773449.woff2",
+      "/__l5e/assets-v1/f78586c0-c0f5-4116-ae32-f0c6fdfdbb34/tutor-vocabulary-serif-5248cb456e19.woff2",
+      "/__l5e/assets-v1/07522e52-07f3-4c9b-a468-8b21a54608d6/tutor-vocabulary-serif-ead18d37b144.woff2",
+      "/__l5e/assets-v1/4bdfccf5-737f-4773-ab06-009d88383113/tutor-vocabulary-serif-ee343855e31e.woff2",
+      "/__l5e/assets-v1/323d0e2f-b631-4a0a-ac04-adcaf4c8d517/tutor-vocabulary-serif-706996dff677.woff2",
+      "/__l5e/assets-v1/155d6569-185d-42b9-b644-4033d20a17cf/tutor-vocabulary-serif-59f38ec52e46.woff2",
+      "/__l5e/assets-v1/bdf21f76-80a7-443f-9538-ac02ce9b4270/tutor-vocabulary-serif-4cff5ca457de.woff2",
+      "/__l5e/assets-v1/b8b0cb87-b8a5-498f-85e2-eb13e105c47a/tutor-vocabulary-serif-03cdac5d43cb.woff2",
+      "/__l5e/assets-v1/ef79a972-d295-41bf-b844-89b62d6c87c1/tutor-vocabulary-serif-2bc97e705186.woff2",
+      "/__l5e/assets-v1/817b2775-9c0c-43d9-836d-bb8c68b42160/tutor-vocabulary-serif-9a8c57069ad6.woff2",
+      "/__l5e/assets-v1/35c374e9-e93e-4a19-8776-e1faabfe7de1/tutor-vocabulary-serif-188f91121d47.woff2",
+      "/__l5e/assets-v1/e170a0d2-dcb5-4201-a649-a323c100be3e/tutor-vocabulary-serif-9c8b8a00fb26.woff2",
+      "/__l5e/assets-v1/14331268-d3bc-4e0b-9096-f82652ad0fcf/tutor-vocabulary-serif-03e6e0cc8486.woff2",
+      "/__l5e/assets-v1/c0a52ef3-732e-47cd-b780-7c622b04ea5b/tutor-vocabulary-serif-8e0997e082ca.woff2",
+      "/__l5e/assets-v1/b5b31ee3-ed1d-4615-98cf-61f207581580/tutor-vocabulary-serif-caef921a8dde.woff2",
+      "/__l5e/assets-v1/f74286e4-8e05-4b0e-a6d7-c2f9940ded2d/tutor-vocabulary-serif-96f47459b292.woff2",
+      "/__l5e/assets-v1/194a8ff7-f774-4491-85be-0aa7dcdb58df/tutor-vocabulary-serif-53d486d2ad63.woff2",
+      "/__l5e/assets-v1/ac8412db-8329-491b-a665-f0198b262cd9/tutor-vocabulary-serif-f8f5befcb43c.woff2",
+      "/__l5e/assets-v1/8f3d9817-94be-46dc-9e7f-e141c3411d2c/tutor-vocabulary-serif-6eb5f48b8121.woff2",
+      "/__l5e/assets-v1/4a5d3c58-4de1-4f19-b009-d49d6da9ae94/tutor-vocabulary-serif-c26c52f3a404.woff2",
+      "/__l5e/assets-v1/0a65adbf-970b-4784-9b32-57e558688cb8/tutor-vocabulary-serif-e24257c84d51.woff2",
+      "/__l5e/assets-v1/476acd20-7295-4d76-bf5d-1d628932b23c/tutor-vocabulary-serif-2fdefc7d030e.woff2",
+      "/__l5e/assets-v1/aff5cc61-81f4-4330-8b38-e013b4306af6/tutor-vocabulary-serif-825fd50b3120.woff2",
+      "/__l5e/assets-v1/c21c8e6c-b100-4919-adbe-86d313fac230/tutor-vocabulary-serif-1dd40a357678.woff2",
+      "/__l5e/assets-v1/534e6c4c-5da0-463d-85c8-9cf5a5d8f0fc/tutor-vocabulary-serif-17c2c3adeadd.woff2",
+      "/__l5e/assets-v1/c27be8b6-2610-413f-80f2-ece34319b037/tutor-vocabulary-serif-eb2e0d63abce.woff2",
+      "/__l5e/assets-v1/a35f9505-1f35-49f0-857e-6cae684a9660/tutor-vocabulary-serif-3f6b6f3b8a29.woff2",
+      "/__l5e/assets-v1/a4b15d40-bfc0-49cc-be65-75ac3b3190a0/tutor-vocabulary-serif-b1c5e21b0112.woff2",
+      "/__l5e/assets-v1/1b34a4d0-e35a-4afa-b266-038a50b55cb3/tutor-vocabulary-serif-05a9ef435e18.woff2",
+      "/__l5e/assets-v1/4f666076-54be-4dd8-a708-a4b2583de6da/tutor-vocabulary-serif-910d7bfc0b58.woff2",
+      "/__l5e/assets-v1/737d0590-9983-4135-b356-e2b259f3aa42/tutor-vocabulary-serif-05cbb3aed5bd.woff2",
+      "/__l5e/assets-v1/588cfc85-bf35-4caf-a1d7-fa355588e108/tutor-vocabulary-serif-43f1f8560f9b.woff2",
+      "/__l5e/assets-v1/43d944d0-7c86-498a-a1e0-bad1c22a8b5d/tutor-vocabulary-serif-e6b815b1eff8.woff2",
+      "/__l5e/assets-v1/1be55c01-be19-4059-a00a-272ed35ed772/tutor-vocabulary-serif-97096cd1167d.woff2",
+      "/__l5e/assets-v1/754d6e3b-283a-4c22-9d39-8984e6ed8a18/tutor-vocabulary-serif-3b4557c50256.woff2",
+      "/__l5e/assets-v1/2aa74b28-296f-4936-adbb-00fed483ac3b/tutor-vocabulary-serif-d4b51b2e1105.woff2",
+      "/__l5e/assets-v1/a259a71c-b6c2-466f-adfc-3759be046584/tutor-vocabulary-serif-8df80a6b9eb8.woff2",
+      "/__l5e/assets-v1/c97545a4-acb8-4e8b-ae7d-567e88bd787a/tutor-vocabulary-serif-232ca41fc424.woff2",
+      "/__l5e/assets-v1/ff8c79e8-acec-4868-887a-c8d6dbdf445d/tutor-vocabulary-serif-5721b9f55a8c.woff2",
+      "/__l5e/assets-v1/09752331-6295-48b8-8bf7-1c8e9bad0964/tutor-vocabulary-serif-9ea6a87c008d.woff2",
+      "/__l5e/assets-v1/96589d71-b92f-441e-b4c7-84d77bc8c3d7/tutor-vocabulary-serif-9ce40fa04203.woff2",
+      "/__l5e/assets-v1/b3216d96-a644-4788-8753-650669a8f49a/tutor-vocabulary-serif-4ec1c28c1907.woff2",
+      "/__l5e/assets-v1/af370aa3-24be-4075-bc3a-61531fd67288/tutor-vocabulary-serif-42d1bef865d9.woff2",
+      "/__l5e/assets-v1/f0ca9f77-4010-4eb4-b5b9-43a81317fff0/tutor-vocabulary-serif-111565709199.woff2",
+      "/__l5e/assets-v1/97d7efdd-9d6a-454a-accd-7800f0fab467/tutor-vocabulary-serif-47b69a1e4d6d.woff2",
+      "/__l5e/assets-v1/9385f289-9966-47fe-b937-eef4d1b699b3/tutor-vocabulary-serif-9f4dee1caf4f.woff2",
+      "/__l5e/assets-v1/cb5f896f-bea4-4332-9cca-61629c3cc229/tutor-vocabulary-serif-2087af74b009.woff2",
+      "/__l5e/assets-v1/329c4e24-8e23-464b-9382-cd02adc9ac04/tutor-vocabulary-serif-d4b0a7a57aff.woff2",
+      "/__l5e/assets-v1/0153e165-2f09-4491-902f-b27f4c01eaf3/tutor-vocabulary-serif-5bae5b46eac7.woff2",
+      "/__l5e/assets-v1/cf03289c-8fc4-4e20-bbf2-650bc4bb6ae1/tutor-vocabulary-serif-58925be1ff26.woff2",
+      "/__l5e/assets-v1/ce574c30-62c7-4ddb-ad87-d2a915346aec/tutor-vocabulary-serif-5c4de6745668.woff2",
+      "/__l5e/assets-v1/b5f99bc4-e8e7-462f-a458-627ae1e7e255/tutor-vocabulary-serif-40a2e2e06a28.woff2",
+      "/__l5e/assets-v1/7290d2e5-f739-46bf-a8cb-f4b4f48c2dcd/tutor-vocabulary-serif-d4d6436c5dfa.woff2",
+      "/__l5e/assets-v1/5b098361-04a7-40f6-8019-b25f31c21b0d/tutor-vocabulary-serif-5293eb6bba1a.woff2",
+      "/__l5e/assets-v1/49e787b3-cc40-4df2-a47c-452330d7b430/tutor-vocabulary-serif-796b0bbf35e3.woff2",
+      "/__l5e/assets-v1/821bd11c-566f-44b5-b1dc-997f6ef4b3e7/tutor-vocabulary-serif-76b46abc5e78.woff2",
+      "/__l5e/assets-v1/ecd6d37f-d04d-42ff-8510-8165da2b0375/tutor-vocabulary-serif-ae8df4229a9b.woff2",
+      "/__l5e/assets-v1/2bd4ddaf-243b-4429-b202-3c78c8c40424/tutor-vocabulary-serif-c3ea02c807c2.woff2",
+      "/__l5e/assets-v1/d11da2a6-6924-4199-8d56-bcf078c2357f/tutor-vocabulary-serif-84194dbc3b7e.woff2",
+      "/__l5e/assets-v1/ecdcdfd5-2c3a-4b30-bb69-43618f8dea05/tutor-vocabulary-serif-9df8817962e1.woff2",
+      "/__l5e/assets-v1/5f29a1ca-1eb7-4ac0-974a-6d0cfb1d2c83/tutor-vocabulary-serif-fea088771ac3.woff2",
+      "/__l5e/assets-v1/9a9a4602-42a5-4667-bd53-719237aace6d/serif-extras-rare.woff2",
+      "/__l5e/assets-v1/b2744a96-74c7-4f0d-b31c-4b0ffddab9de/serif-3-00.woff2",
+      "/__l5e/assets-v1/66791107-3e1b-4ff0-bbe8-d2e98dedab61/serif-3-01.woff2",
+      "/__l5e/assets-v1/36ba2624-2f58-48a6-8135-41e938c1cb71/serif-3-02.woff2",
+      "/__l5e/assets-v1/2a458c27-396e-49ce-a3b2-db6c633f310e/serif-3-03.woff2",
+      "/__l5e/assets-v1/d8742a8d-c270-4c53-838d-4b2ce58a906c/serif-3-04.woff2",
+      "/__l5e/assets-v1/d0986e83-693d-4a5b-9d3c-3e5f44f41dbb/serif-3-05.woff2",
+      "/__l5e/assets-v1/b0d46d1d-52dd-4e91-90ff-7f6809e6551c/serif-3-06.woff2",
+      "/__l5e/assets-v1/dae25ca0-0929-4381-99ba-ff7c700b1c9a/serif-3-07.woff2",
+      "/__l5e/assets-v1/b912069f-b23b-4251-ad57-3f676b193389/serif-3-08.woff2",
+      "/__l5e/assets-v1/c263e008-bd60-4b61-ba55-a4082cdaae13/serif-3-09.woff2",
+      "/__l5e/assets-v1/e1a19b9b-98c9-4832-9748-881272e325c0/serif-3-10.woff2",
+      "/__l5e/assets-v1/64b2e19e-b901-4248-82d3-d70fc309734b/serif-3-11.woff2",
+      "/__l5e/assets-v1/1432e14c-e679-4470-b049-a4910997a26f/serif-3-12.woff2",
+      "/__l5e/assets-v1/1dd28bc5-8d9d-468b-bf06-d0637a7c8436/serif-3-13.woff2",
+      "/__l5e/assets-v1/3dc1b9fa-1333-4f2c-8b95-b2b14ab6c974/serif-3-14.woff2",
+      "/__l5e/assets-v1/c4fbf6cd-fcc7-4f82-8de0-910dc882f0e4/serif-3-15.woff2",
+      "/__l5e/assets-v1/739131ea-faec-46c8-aba9-fdc858aa3f79/serif-3-16.woff2",
+      "/__l5e/assets-v1/a14d6535-91a9-485a-be44-b17f47ceef54/serif-3-17.woff2",
+      "/__l5e/assets-v1/d61f93aa-1271-498d-85b2-075c38a534ae/serif-3-18.woff2",
+      "/__l5e/assets-v1/de814566-f9eb-4638-828a-24d94a36ca2f/serif-3-19.woff2",
+      "/__l5e/assets-v1/baa1ed97-445b-41f2-bfca-b9ab77f247a2/serif-3-20.woff2",
+      "/__l5e/assets-v1/9042f63d-14f0-4f5f-bab6-01db6d5d675f/serif-3-21.woff2",
+      "/__l5e/assets-v1/d4f8739e-7b02-4c02-baf4-10e39f35622e/serif-3-22.woff2",
+      "/__l5e/assets-v1/98de3424-783e-4ac9-a4f5-324e16f7dc97/serif-3-23.woff2",
+      "/__l5e/assets-v1/48dbde2f-5775-4fc2-ba76-a1fbc5be25ba/serif-3-24.woff2",
+      "/__l5e/assets-v1/b54864cb-f637-48aa-a56d-a76defce9ace/serif-3-25.woff2",
+      "/__l5e/assets-v1/5321e65d-0980-4307-9039-d04836356320/serif-3-26.woff2",
+      "/__l5e/assets-v1/d67c2891-4c4a-4dfc-bf2a-49213898dd6a/serif-3-27.woff2",
+      "/__l5e/assets-v1/79d49a30-966f-4281-b355-74ca2ea781bd/serif-3-28.woff2",
+      "/__l5e/assets-v1/ede3464b-2156-47bf-b24e-7387156c58ff/serif-3-29.woff2",
+      "/__l5e/assets-v1/f8a03ac7-0a38-4f9c-aa6e-a88e230b67cf/serif-3-30.woff2",
+      "/__l5e/assets-v1/ab7bba24-369c-4448-8e12-7686269744ca/serif-3-31.woff2",
+      "/__l5e/assets-v1/e896845a-8195-4be3-b648-a9a9fd7d7693/serif-3-32.woff2",
+      "/__l5e/assets-v1/3fd560ff-1f26-4aa6-86c6-5caf1295f49f/serif-3-33.woff2",
+      "/__l5e/assets-v1/2d464267-9bdd-44b5-b56d-2c4c5b02c047/serif-3-34.woff2",
+      "/__l5e/assets-v1/396ac7d2-4b89-4c01-90b2-4a2abed71389/serif-3-35.woff2",
+      "/__l5e/assets-v1/b4844d31-8970-431b-b227-2130ec675f0d/serif-3-36.woff2",
+      "/__l5e/assets-v1/d7dd6529-66f4-4f3a-9c6e-af00175278d2/serif-3-37.woff2",
+      "/__l5e/assets-v1/b0963f54-890d-444e-9e66-a22713775321/serif-3-38.woff2",
+      "/__l5e/assets-v1/8f790b10-a50e-4502-9083-c1b9dfdca985/serif-3-39.woff2",
+      "/__l5e/assets-v1/5c1b8006-e524-4b90-88de-5ee628aecc92/serif-3-40.woff2",
+      "/__l5e/assets-v1/4f9794c9-4163-4747-beb8-fc64415928ed/serif-3-41.woff2",
+      "/__l5e/assets-v1/07150074-c512-46d0-b95e-625ca6c5041a/serif-3-42.woff2",
+      "/__l5e/assets-v1/3b410770-69a7-4626-9384-7ea1ccfaf18a/serif-3-43.woff2",
+      "/__l5e/assets-v1/38d8bb29-544e-4a29-a4cf-97bf66b0b059/serif-3-44.woff2",
+      "/__l5e/assets-v1/d1cab9f5-ec58-4fc7-8a59-794940764c1c/serif-3-45.woff2",
+      "/__l5e/assets-v1/c73a4dcb-36ec-483d-8103-59cf0add375f/serif-3-47.woff2",
+      "/__l5e/assets-v1/3a445966-1020-43da-9f95-5ab18f4d30f1/serif-3-48.woff2",
+      "/__l5e/assets-v1/aa84e162-f309-4cfe-9786-3ea6090e40a8/serif-3-50.woff2",
+      "/__l5e/assets-v1/ddc7a0be-800f-44ff-9277-51c87dfccb42/serif-3-51.woff2",
+      "/__l5e/assets-v1/fe5d78aa-373e-48ea-9827-cced7d6b63e9/serif-3-52.woff2",
+      "/__l5e/assets-v1/36e32487-37f2-4768-a3e5-f3989118ad90/serif-3-53.woff2",
+      "/__l5e/assets-v1/d3f4913a-04e7-4861-b0d4-7b20f75e5b48/serif-3-55.woff2",
+      "/__l5e/assets-v1/0ec7f5b2-53e5-4c06-a951-5d04883b29d1/serif-3-56.woff2",
+      "/__l5e/assets-v1/569e8e2a-168b-4b41-8ea3-88c153253f43/serif-3-59.woff2",
+      "/__l5e/assets-v1/c327c454-5271-4c3f-b248-ccd9b02ba93e/serif-3-60.woff2",
+      "/__l5e/assets-v1/0ac35a87-b41f-40f5-9d5b-aa26d853b8c3/serif-3-61.woff2",
+      "/__l5e/assets-v1/b36d032e-6d37-4795-bb4d-df249e98ae77/serif-3-62.woff2",
+      "/__l5e/assets-v1/49941aca-f7e9-4a88-bcce-2ac78208ac29/serif-3-63.woff2",
+      "/__l5e/assets-v1/7c053a45-7791-436f-99a2-5ae4800d6316/serif-3-64.woff2",
+      "/__l5e/assets-v1/933e6fc5-fa49-490b-898a-a37e6bda8055/serif-3-65.woff2",
+      "/__l5e/assets-v1/31056b9a-4d68-4aa2-a5ad-56790fe8d753/serif-5-00.woff2",
+      "/__l5e/assets-v1/97b621ef-1532-4fee-b62e-3bf82a2a437b/serif-5-01.woff2",
+      "/__l5e/assets-v1/85f3fd80-9559-4e19-b286-7c5018ad6b84/serif-5-02.woff2",
+      "/__l5e/assets-v1/5c6d090c-02a4-4888-8531-78aef136222f/serif-5-03.woff2",
+      "/__l5e/assets-v1/734ad300-a2e4-4dca-b577-2779ba1726c2/serif-5-04.woff2",
+      "/__l5e/assets-v1/32436186-0320-4544-b975-bf2e6f1a5d4a/serif-6-00.woff2",
+      "/__l5e/assets-v1/da0c90c8-b943-4b95-ba64-87cd9e5429c4/noto-serif-sc-935e2cf08e92.woff2",
+      "/__l5e/assets-v1/a3ee79c0-c7f6-411c-8feb-e18172e08277/noto-serif-sc-aebf42c37a63.woff2",
+      "/__l5e/assets-v1/181b200c-07a5-47c8-8940-b94a8d3c3a72/tutor-vocabulary-serif-2412926347ae.woff2",
+      "/__l5e/assets-v1/7fb8346c-9036-4b22-8a42-26a4876c93cd/tutor-vocabulary-serif-d2245e40cc58.woff2",
+      "/__l5e/assets-v1/e40339ac-c2e0-4f2f-b75a-2b08cafc6634/tutor-vocabulary-serif-58d6c03ce69d.woff2",
+      "/__l5e/assets-v1/17409364-e10c-479d-8a27-134c117d1f8a/tutor-vocabulary-serif-abe5a5caa4f9.woff2",
+      "/__l5e/assets-v1/52819076-a2f9-4836-92e4-356d02dc6fd2/tutor-vocabulary-serif-177b8a2d4dbd.woff2",
+      "/__l5e/assets-v1/3bd61302-4fd1-48cf-b566-d4c5d3c99774/tutor-vocabulary-serif-aa05e85a776f.woff2",
+      "/__l5e/assets-v1/b1317a46-9c01-4234-a5c6-e7fe51e73374/tutor-vocabulary-serif-6d6f7550573f.woff2",
+      "/__l5e/assets-v1/13bf2848-5e1b-4130-a395-a91d0f5329ef/noto-serif-sc-ca6307f70603.woff2"
+    ],
+    "errors": []
+  },
+  "tests": {
+    "vitestFiles": 11,
+    "vitestPassed": 118,
+    "vitestFailed": 0,
+    "fontRenewalPythonPassed": 3,
+    "fontInstallerPythonPassed": 8,
+    "browseGeneratorPythonPassed": 2,
+    "cssControlsPassed": 88,
+    "typeScript": "pass",
+    "productionBuild": "pass"
+  },
+  "limits": "Browser font validation used the exact verified cached bytes for existing CDN URLs; not a new live CDN transfer/access or mobile performance measurement. The owner explicitly retained the exact 50 Kai fallback points.",
+  "fallbackPriorityCommit": "838ee3d34"
+}

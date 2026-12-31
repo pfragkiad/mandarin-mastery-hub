@@ -1,5 +1,11 @@
 # Audit and review reports
 
+[D3 Vocabulary loading](frontend-loading-batch-3.md) records complete-index
+filter/sort parity, exact owning-part loading, compact Search alignment and
+controlled cold-load savings. [F1 font renewal](vocabulary-font-renewal-f1.md)
+records effective cmap coverage, the 17-point original-WenKai derivative and the
+owner's exact 50-point Kai fallback decision. Both link their verification data.
+
 [Loading batch 2 — Catalogue and usage demand](frontend-loading-batch-2.md)
 records the route/interaction loading split, first-click rare-Han browser speech,
 controlled cold-load savings and preservation of the newer Lovable hint-ref fix.
