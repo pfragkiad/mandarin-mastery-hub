@@ -79,7 +79,9 @@ function openPopupFor(hanzi: string, text = '今天') {
 
 function wordRow(card: HTMLElement, label: string) {
   return Array.from(card.querySelectorAll<HTMLElement>('.lesson-hint-word'))
-    .find(row => row.querySelector('.lesson-hint-word-label')?.textContent === label);
+    // The label also contains rank/HSK metadata. Match its visible role text
+    // independently so that metadata cannot hide an otherwise valid record row.
+    .find(row => within(row).queryByText(label, { exact: true }));
 }
 
 afterEach(() => { cleanup(); detailTrail.clear(); routeLocation.pathname = '/lessons'; routeLocation.search = {}; navigate.mockClear(); });
@@ -254,7 +256,13 @@ describe('quick-card speakers', () => {
     // The character/component have the same recorded lead: one translation group
     // keeps both exact role links, while the word remains independently grouped.
     expect(primary.querySelectorAll('.lesson-hint-translation-group')).toHaveLength(2);
-    expect(Array.from(primary.querySelectorAll('.lesson-hint-word-label')).map(row => row.textContent)).toEqual(['As a word', 'As a character', 'As a component']);
+    const labels = ['As a word', 'As a character', 'As a component'];
+    expect(Array.from(primary.querySelectorAll<HTMLElement>('.lesson-hint-word'))
+      .map(row => labels.find(label => within(row).queryByText(label, { exact: true })))).toEqual(labels);
+    // The selector fix must not remove the independently recorded rank to pass.
+    const ranks = JSON.parse(readFileSync('public/data/usage-order.json', 'utf8')).scopes.simplified;
+    expect(within(wordRow(card, 'As a character')!).getByText(`Written #${ranks.characters['好'].toLocaleString('en-US')}`)).toBeInTheDocument();
+    expect(within(wordRow(card, 'As a component')!).getByText(`Written #${ranks.components['好'].toLocaleString('en-US')}`)).toBeInTheDocument();
     expect(primary.querySelector('a[data-search*=\"hao3\"]')).not.toBeNull();
     expect(primary.querySelector('a[data-search*=\"Characters\"]')).not.toBeNull();
     expect(primary.querySelector('a[data-search*=\"Components\"]')).not.toBeNull();

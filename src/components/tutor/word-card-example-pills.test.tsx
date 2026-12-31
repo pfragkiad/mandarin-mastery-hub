@@ -27,7 +27,7 @@ vi.mock('./workspace', () => ({
 // The detail body's own chrome is not under test here: only the example cards' header row is.
 vi.mock('./detail-sheet', () => ({ DetailSheet: () => null }));
 vi.mock('./record-detail-title', () => ({ RecordDetailTitle: () => null }));
-const idiomSection = vi.hoisted(() => vi.fn(() => null));
+const idiomSection = vi.hoisted(() => vi.fn((_props: { entry: { id: string; hanzi: string } }) => null));
 vi.mock('./glyph-usage', () => ({ WrittenFormIdiomsSection: idiomSection }));
 vi.mock('./lesson-links', () => ({
   WordLessonIndicator: () => null, WordLessonsSection: () => null, wordLessonCount: () => 0,
@@ -55,10 +55,19 @@ function exampleCards() {
 }
 
 describe('Recorded sentence style sits in the small card header row', () => {
-  it('does not request character-containment idioms for the Word view of 爱', () => {
+  it.each([
+    [RECORD, '爱'],
+    ['2619f3bf-a6c2-490c-9f0b-dd529ee29746', '中国'],
+  ])('requests whole-form idioms for exact Vocabulary record %s rather than a Character proxy', (id, hanzi) => {
     idiomSection.mockClear();
-    exampleCards();
-    expect(idiomSection).not.toHaveBeenCalled();
+    const word = words.find(word => word.id === id);
+    if (!word) throw new Error(`Missing recorded word ${id}`);
+    render(<WordDetailContent word={word}/>);
+    expect(idiomSection).toHaveBeenCalled();
+    for (const [props] of idiomSection.mock.calls) {
+      expect(props.entry.id).toBe(id);
+      expect(props.entry.hanzi).toBe(hanzi);
+    }
   });
 
   it('puts every recorded style pill in the header row above the Hanzi box', () => {
