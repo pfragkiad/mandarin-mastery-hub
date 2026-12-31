@@ -1,0 +1,173 @@
+{
+  "baselineCommit": "6fae3ffc0",
+  "textComparison": "Repository-owned UTF-8 CSS: convert CRLF to LF only; preserve glyphs, other whitespace and order. Pinned fonts/assets retain exact bytes.",
+  "scope": {
+    "ordinaryRemoved": [
+      {
+        "selector": ".catalog-tools-row > button",
+        "value": "11px",
+        "important": false
+      },
+      {
+        "selector": ".game-setup .game-choice-options button",
+        "value": "12px",
+        "important": false
+      },
+      {
+        "selector": "html .game-filter-heading .filter-clear-heading[data-ui-button]",
+        "value": "12px",
+        "important": false
+      },
+      {
+        "selector": "html .game-setup .game-level-pill[data-ui-button]",
+        "value": "13px",
+        "important": false
+      },
+      {
+        "selector": "html :is(.game-setup, .game-range-popover) .stroke-range-any[data-ui-button]",
+        "value": "var(--stroke-range-label-size)",
+        "important": true
+      },
+      {
+        "selector": "html :is(.game-setup, .game-range-popover) .game-range-done[data-ui-button]",
+        "value": "12px",
+        "important": false
+      },
+      {
+        "selector": ".game-setup .flash-start button",
+        "value": "14px",
+        "important": false
+      },
+      {
+        "selector": ".library-page .mobile-filter-actions > button, .library-page .catalog-tools-row > button, html:root .library-page .mobile-filter-actions > button, html:root .library-page .catalog-tools-row > button",
+        "value": "13px",
+        "important": false
+      },
+      {
+        "selector": "html:root .library-page .mobile-filter-actions > button,\n  html:root .library-page .catalog-tools-row > button",
+        "value": "var(--ui-control-size)",
+        "important": false
+      },
+      {
+        "selector": "html .library-page .components-view-switch > button,\n  html:root .library-page [role='tabpanel'] > .components-view-switch > button[data-ui-button]",
+        "value": "13px",
+        "important": true
+      },
+      {
+        "selector": "html:root .library-page .mobile-library-filters.is-grouped > .mobile-filter-actions > button,\n  html:root .library-page [role='tabpanel']:has(> .mobile-library-filters.is-grouped) > .catalog-tools-row button[data-ui-button]",
+        "value": "var(--ui-control-size)",
+        "important": false
+      },
+      {
+        "selector": "html:root .shared-apply-button[data-ui-button]",
+        "value": "var(--ui-control-size)",
+        "important": true
+      }
+    ],
+    "sharedPriorityConsumer": {
+      "selector": "html:root [data-ui-button]:not(.stroke-tab):not(.decomposition-glyph):not([data-font]):not(.form-pair-marker .word-hsk-id)",
+      "value": "var(--ui-control-size)",
+      "important": true
+    },
+    "retainedForR3": [
+      {
+        "selector": "html:root .word-card[data-card-foot-step] .word-card-bottom [data-ui-button]",
+        "value": "var(--card-foot-size)",
+        "important": true
+      },
+      {
+        "selector": "html:root .daily-hero-card .daily-hero-actions :is(a, button)[data-ui-button]:not(.card-open-action)",
+        "value": "var(--grid-card-action-size)",
+        "important": true
+      },
+      {
+        "selector": "html:root .record-metadata-summary button.record-metadata-trigger[data-ui-button]",
+        "value": "inherit",
+        "important": true
+      },
+      {
+        "selector": "html:root button.more-readings-badge.more-readings-badge[data-ui-button]",
+        "value": "var(--card-pill-size)",
+        "important": true
+      },
+      {
+        "selector": "html:root button.reading-translation-trigger.reading-translation-trigger",
+        "value": "inherit",
+        "important": true
+      },
+      {
+        "selector": "html:root .word-card:not(.record-row-card) > .word-card-bottom > .card-open-action,\nhtml:root .daily-hero-actions > .card-open-action,\nhtml:root .card-open-action.card-open-labelled",
+        "value": "var(--card-foot-size)",
+        "important": true
+      }
+    ],
+    "nativeFallbacksRetained": [
+      {
+        "selector": ".writer-speed-options button",
+        "value": "10px",
+        "important": false
+      },
+      {
+        "selector": ".settings-row .writer-speed-options button",
+        "value": "13px",
+        "important": false
+      }
+    ]
+  },
+  "counts": {
+    "baseline": {
+      "allFontSizeDeclarations": 1071,
+      "allImportantFontSizeDeclarations": 12,
+      "scopedFontSizeDeclarations": 19,
+      "scopedImportantFontSizeDeclarations": 10
+    },
+    "afterR2": {
+      "allFontSizeDeclarations": 1059,
+      "allImportantFontSizeDeclarations": 9,
+      "scopedFontSizeDeclarations": 7,
+      "scopedImportantFontSizeDeclarations": 7
+    }
+  },
+  "contract": {
+    "property": "--button-text-size",
+    "default": "var(--ui-control-size)",
+    "defaultPixels": 15,
+    "priority": "Retain the shared font-size !important and html:root selector until remaining roles are migrated and measured.",
+    "inheritance": "Reset on each data-ui-button; role properties belong on the control itself.",
+    "componentUtilities": "Retained for line-height, excluded content roles and buttonVariants-only primitives."
+  },
+  "validation": {
+    "renderedCases": 25,
+    "viewportWidths": [
+      390,
+      960,
+      1280,
+      960,
+      390,
+      1280
+    ],
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "states": [
+      "rest",
+      "focus"
+    ],
+    "comparisons": 600,
+    "metrics": [
+      "font-size",
+      "line-height",
+      "height",
+      "min-height",
+      "padding",
+      "border-width",
+      "border-radius",
+      "tag",
+      "disabled"
+    ],
+    "result": "Exact before/after equality; override to 19px leaves nested Button at 15px.",
+    "unchangedFontFaces": 1128,
+    "fontComparison": "Ordered @font-face text agrees with LF and CRLF checkout representations; no pinned assets changed."
+  }
+}

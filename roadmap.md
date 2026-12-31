@@ -38,7 +38,8 @@
 - [x] Repair unresolved CSS tokens and conservatively remove retired stylesheet rules (`ad4d5ed69`); 101 tests, 32 computed-style browser checks and production build pass.
 - [x] Complete [R1](reports/component-refactor-r1.md): remove 26 unused UI modules, their mobile hook and 19 dependencies in separate source/dependency commits (`f5c87b1db`, `02bd67b4e`); 145 tests, TypeScript, production build, lock checks and 32 browser style checks pass.
 - [x] Complete [R4](reports/component-refactor-r4.md): require the record-card host and remove dormant practice presentation (`f8d9603d1`, `af6530abb`); 194 tests, TypeScript, build, 32 CSS checks and card/navigation/resize browser checks pass. Live hand-drawn Recall remains unverified.
-- [ ] Continue the [component refactoring batches](reports/component-refactor-plan.md) with R2 → R3. R5 remains optional and should be selected only for coherent boundaries with few forwarded props; keep R6 separate.
+- [x] Complete [R2](reports/component-refactor-r2.md) (`69cfb4141`): shared Button text-size property, 12 redundant declarations and three important overrides removed; 82 tests, TypeScript, build, 56 CSS checks and browser comparisons/interactions pass with unchanged rendered sizes.
+- [ ] Continue the [component refactoring batches](reports/component-refactor-plan.md) with R3, using the [sizing baseline](reports/component-refactor-button-sizing.json) and six named compatibility targets. R5 remains optional; keep R6 separate.
 
 ## Practice Reset all
 - [x] Reset every mounted character writer through one shared reset signal, not only the dropdown's saved progress; selecting the second and third characters after Reset all must show fresh writing areas.

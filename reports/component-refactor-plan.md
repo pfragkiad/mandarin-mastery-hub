@@ -6,7 +6,7 @@ Planning baseline: `ad4d5ed69`, after the [CSS fixes and audit](css-component-au
 | --- | --- | --- | --- | --- |
 | R1 | Remove unused UI scaffolding and then its exclusive dependencies | None | 20–40 minutes | Complete |
 | R4 | Make record practice explicitly embedded and remove its dormant presentation | None | 45–75 minutes | Complete |
-| R2 | Establish shared Button text sizing; migrate ordinary controls | None | 30–45 minutes | Planned |
+| R2 | Establish shared Button text sizing; migrate ordinary controls | None | 30–45 minutes | Complete |
 | R3 | Migrate fitted card actions and compact badges to that sizing contract | R2 | 30–60 minutes | Planned |
 | R5 | Optionally extract practice presentation into focused components | R4 | 45–75 minutes if selected | Optional |
 | R6 | Separate font declarations from layout CSS | Optional, after the main batches | 45–90 minutes | Deferred |
@@ -26,7 +26,7 @@ Completed in `f5c87b1db` (27 source files, 3,169 lines) and `02bd67b4e` (19 depe
 
 **R4 — Narrow record practice to its supported contract**
 
-Completed in `f8d9603d1` (tests through real record owners) and `af6530abb` (required host and dormant-branch removal). See [R4 evidence and validation](component-refactor-r4.md): 194 tests, TypeScript, production build, 32 built-CSS checks and live card/navigation/resize checks pass. Live hand-drawn Recall remains unverified. R2 is next.
+Completed in `f8d9603d1` (tests through real record owners) and `af6530abb` (required host and dormant-branch removal). See [R4 evidence and validation](component-refactor-r4.md): 194 tests, TypeScript, production build, 32 built-CSS checks and live card/navigation/resize checks pass. Live hand-drawn Recall remains unverified.
 
 - Scope: `StrokesPage` in `src/components/tutor/writing-practice.tsx`, its two embedded callers in `characters-page.tsx`/`word-card.tsx`, and `strokes-page.test.tsx`.
 - Review shared calculations, component keys and writer mounting before removing the unused branch. Fewer presentation branches do not by themselves prove that active practice is unaffected.
@@ -38,6 +38,8 @@ Completed in `f8d9603d1` (tests through real record owners) and `af6530abb` (req
 
 **R2 — Establish Button text sizing**
 
+Completed in `69cfb4141`. See [R2 evidence](component-refactor-r2.md) and the [R2/R3 sizing inventory](component-refactor-button-sizing.json): 12 redundant font-size declarations and three important overrides removed; 82 tests, TypeScript, build, 56 built-CSS checks and rendered-control/full-page browser checks pass. The shared consumer now reads `--button-text-size`, resetting its default on each Button. The global priority and six pre-existing card/pill overrides remain for R3; no new compatibility overrides were added. R3 is next.
+
 - Scope: `src/components/ui/button.tsx`, its global sizing rules in `src/styles.css`, and ordinary toolbar/settings/Apply/Reset controls.
 - Capture computed sizes for the controls being migrated, including disabled/focused states and linked `asChild` buttons. Use one explicit Button text-size contract, with the existing UI size as its default and a role-level override for exceptional text sizes.
 - Record a baseline inventory of competing text-size declarations and `!important` overrides for the roles covered by R2/R3. Name any temporary compatibility rules and their R3 replacement/removal targets; a new sizing layer alone is not the final outcome.
@@ -47,6 +49,7 @@ Completed in `f8d9603d1` (tests through real record owners) and `af6530abb` (req
 
 **R3 — Migrate card actions and compact badges**
 
+- Use [the frozen R2/R3 inventory](component-refactor-button-sizing.json) and [R2's compatibility notes](component-refactor-r2.md). The scoped baseline has 19 font-size declarations (10 important); R2 leaves seven (all important), including the shared consumer and six named R3 targets. Preserve actual computed sizes when migrating: an important declaration may still lose to the shared selector's specificity.
 - Scope: shared record-card actions, readings/meaning badges, metadata disclosure, and their size overrides in `src/styles.css`.
 - Feed the existing card-action and pill sizes through R2's contract. Remove superseded per-surface text-size counter-overrides only after that role is covered. This batch aims to reduce competing declarations, not to change the approved sizes or eliminate every legitimate `!important`.
 - Close out R2's temporary compatibility rules. Judge R2/R3 together against the scoped baseline: competing sizing declarations and `!important` counter-overrides must decrease, with no redundant transitional sizing layer left behind. Preserve any priority override still required by the approved layout.
@@ -75,13 +78,14 @@ Completed in `f8d9603d1` (tests through real record owners) and `af6530abb` (req
 - Keep each batch independently reviewable; dependency removal and component extraction can use the separate commits described above. Record its actual commit, checks and any remaining limitation in the status log below.
 - Run checks relevant to the changed behavior. Reuse existing tests rather than adding source-shape assertions for simple moves/deletions. Compare against a baseline if an unrelated check fails.
 - On the current Node installation, practice tests need `NODE_OPTIONS=--no-experimental-webstorage` so JSDOM supplies storage. This is a local test invocation setting, not a production change.
-- After a build, `python scripts/check-css-controls.py` checks 32 control styles at exact 390px/1280px in both themes. It does not replace full-route interaction/visual checks for the component being changed. For layout-sensitive work, also check an intermediate width and resize in both directions.
+- After a build, `python scripts/check-css-controls.py` checks 56 control styles at exact 390px/1280px in both themes, including R2's default/role/nested/linked Button cases. It does not replace full-route interaction/visual checks for the component being changed. For layout-sensitive work, also check an intermediate width and resize in both directions.
 - Preserve exact record IDs, source data, recorded pronunciation, geometry, lazy loading, URL state and existing layout priorities. Fetch all remote branches, including `lovable-sync`, before each sync; preserve both published histories. Normal commits can be reverted without rewriting history.
 
 | Batch | Commit(s) | Validation and result |
 | --- | --- | --- |
 | R1 | `f5c87b1db`, `02bd67b4e` | Complete; [source/dependency evidence and checks](component-refactor-r1.md) |
 | R4 | `f8d9603d1`, `af6530abb` | Complete; [embedded-contract evidence and checks](component-refactor-r4.md); live hand-drawn Recall unverified |
-| R2, R3 | — | Not started; next in recommended execution order |
+| R2 | `69cfb4141` | Complete; [sizing reduction and validation](component-refactor-r2.md); six legacy role overrides retained for R3 |
+| R3 | — | Not started; next in recommended execution order |
 | R5 | — | Optional; reassess after R4 |
 | R6 | — | Deferred; optional |
