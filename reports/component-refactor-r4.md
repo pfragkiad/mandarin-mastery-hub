@@ -29,4 +29,6 @@ The migrated [practice tests](../src/components/tutor/strokes-page.test.tsx) use
 
 No browser drawing or stroke simulation was automated in Recall. Live hand-drawn Recall acceptance/completion remains unverified and belongs to the owner's manual check; the mocked reset regression does not claim that validation. This is recorded as a limitation, not an approval gate for the completed refactor.
 
+The development console also logged nested-button warnings in unchanged library/readings controls, including during the pre-refactor browser baseline. The browser checks above collected uncaught page errors; they do not establish a warning-free console. Those existing markup warnings remain outside R4.
+
 No CSS rules, font declarations/assets, catalogue/source data, geometry, recordings, package manifests or lockfiles changed. No fingerprints were refreshed. The pre-existing untracked `reports/image.png` was left local and untouched. R2/R3 remain the next planned batches; they were not started by this R4 request.
