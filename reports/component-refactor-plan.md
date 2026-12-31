@@ -9,9 +9,9 @@ Planning baseline: `ad4d5ed69`, after the [CSS fixes and audit](css-component-au
 | R2 | Establish shared Button text sizing; migrate ordinary controls | None | 30–45 minutes | Complete |
 | R3 | Migrate fitted card actions and compact badges to that sizing contract | R2 | 30–60 minutes | Complete |
 | R5 | Extract practice presentation into focused components | R4 | 45–75 minutes if selected | Complete |
-| R6 | Separate font declarations from layout CSS | Optional, after the main batches | 45–90 minutes | Deferred |
+| R6 | Separate font declarations from layout CSS | Optional, after the main batches | 45–90 minutes | Complete; baseline coverage gaps |
 
-Completed sequence: **R1 → R4 → R2 → R3 → R5**. The owner selected optional R5 after the core batches. Keep the existing batch IDs so prior references remain valid. R2/R3 delivered the measurable sizing reduction; R5 separates presentation from the native writer while preserving behavior. R6 remains a separate optional stylesheet/tooling task. Targeted source searches address immediate stylesheet-reading overhead without making font extraction a prerequisite.
+Completed sequence: **R1 → R4 → R2 → R3 → R5 → R6**. The owner selected optional R5 and R6 after the core batches. Keep the existing batch IDs so prior references remain valid. R2/R3 delivered the measurable sizing reduction; R5 separates presentation from the native writer while preserving behavior. R6 separates the font/tooling surface; see its recorded baseline test gaps and browser limitations below.
 
 Estimates are planning ranges, not deadlines; update them if a batch exposes additional consumers or test work. A batch that grows beyond its stated scope should become another named batch rather than expanding into unrelated changes.
 
@@ -49,7 +49,7 @@ Completed in `69cfb4141`. See [R2 evidence](component-refactor-r2.md) and the [R
 
 **R3 — Migrate card actions and compact badges**
 
-Completed in `7db7b18db`. See [R3 evidence and intentional footer fix](component-refactor-r3.md). The shared consumer and all six legacy rules no longer use important priority; R2/R3's scoped font-size declarations decrease from 19 to two, with zero important declarations or transitional overrides left. Ordinary sizes remain unchanged; the previously blocked 14px/13px footer fallback is intentionally restored. All 89 focused tests, TypeScript, build, 88 built-CSS checks, 524 full-page control comparisons and live fitter/alignment checks pass. The four core batches are complete; the subsequently selected R5 is recorded below. R6 remains optional.
+Completed in `7db7b18db`. See [R3 evidence and intentional footer fix](component-refactor-r3.md). The shared consumer and all six legacy rules no longer use important priority; R2/R3's scoped font-size declarations decrease from 19 to two, with zero important declarations or transitional overrides left. Ordinary sizes remain unchanged; the previously blocked 14px/13px footer fallback is intentionally restored. All 89 focused tests, TypeScript, build, 88 built-CSS checks, 524 full-page control comparisons and live fitter/alignment checks pass. The four core batches are complete; the subsequently selected R5 is recorded below. The subsequently selected R6 is recorded below.
 
 - Use [the frozen R2/R3 inventory](component-refactor-button-sizing.json) and [R2's compatibility notes](component-refactor-r2.md). The scoped baseline has 19 font-size declarations (10 important); R2 leaves seven (all important), including the shared consumer and six named R3 targets. Preserve actual computed sizes when migrating: an important declaration may still lose to the shared selector's specificity.
 - Scope: shared record-card actions, readings/meaning badges, metadata disclosure, and their size overrides in `src/styles.css`.
@@ -70,6 +70,8 @@ Selected by the owner and completed in `eb1bc5d76` (progress/pictures and baseli
 - **Done when:** each extracted component has a clear purpose/input/state comment, the parent orchestration is smaller, and existing writing/progress/drawer/Recall/reset tests and relevant browser scenarios pass. Skip an extraction that mainly forwards a large collection of props or creates tangled cross-imports, recording the reason instead of adding wrappers to complete the batch.
 
 **R6 — Optional font/CSS separation**
+
+Selected by the owner and implemented in `49d09bb14`; see [R6 evidence, baseline failures and browser limits](component-refactor-r6.md). All 1,128 ordered faces move to `src/fonts.css`, imported before Tailwind directives; layout CSS is 54.64% smaller under UTF-8 CRLF-to-LF-only comparison. Builders, readers, tests and guides use the new boundary. Production font declarations and layout CSS are separately byte-identical to baseline. Build, TypeScript, 88 CSS checks, installer replay and 28 of 30 focused tests pass. Two pre-existing primary-vocabulary-subset coverage assertions still fail with identical missing lists; no font ranges/assets were changed. Browser comparisons preserve available font selections, but the complete uploaded font set was unavailable locally.
 
 - Keep this separate from the core component batches. Font builders and coverage tests make it more than a file move; revisit its priority if stylesheet-maintenance overhead remains significant after targeted searches.
 - Extract font declarations into a dedicated stylesheet while preserving the ordered `@font-face` inventory and the order/priority of layout rules. Do not change fonts, ranges, family stacks, URLs, loading policy or glyph identity.
@@ -92,4 +94,4 @@ Selected by the owner and completed in `eb1bc5d76` (progress/pictures and baseli
 | R2 | `69cfb4141` | Complete; [sizing reduction and validation](component-refactor-r2.md); six legacy role overrides retained for R3 |
 | R3 | `7db7b18db` | Complete; [sizing migration, intentional footer fix and alignment checks](component-refactor-r3.md); no transitional sizing overrides remain |
 | R5 | `eb1bc5d76`, `f9a36cf41` | Complete after owner selection; [module boundaries, preserved behavior and checks](component-refactor-r5.md) |
-| R6 | — | Deferred; optional |
+| R6 | `49d09bb14` | Implemented; [font split, preservation checks and known baseline test/CDN limits](component-refactor-r6.md) |
