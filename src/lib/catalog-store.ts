@@ -10,7 +10,7 @@ import neutralAudio from '@/data/pinyin/neutral-audio.json';
 import type { DecompositionNode } from './character-library';
 import type { RadicalIdentityFile } from './radical-identities';
 import type { RadicalStrokeFile } from './radical-strokes';
-import { hydrateUsageOrder, usageOrder, type UsageOrderFile } from './usage-frequency';
+import { loadUsageOrder, usageOrder } from './usage-frequency';
 import { hydrateCharacterVariants, type CharacterVariantFile } from './character-variants';
 import { supplementaryReadingUsage } from './translation-senses';
 import type { ReviewedTranslationSenseLeadFile } from './reviewed-translation-senses';
@@ -422,28 +422,39 @@ export function readingPopupData(glyph: string, pinyin: string): { items: Readin
   return { items, sourceItems, ...(overview ? { overview } : {}) };
 }
 
-let pending: Promise<void> | null = null;
-/** Share concurrent browser loads; a failed request clears the promise so a later visit can retry. */
-export function loadCatalog(): Promise<void> {
+let pendingMetadata: Promise<void> | null = null;
+/** Visible cards need exact metadata even when they do not display character ranks.
+ * Commit the metadata together; usage tables have an independent demand/retry boundary. */
+export function loadCatalogMetadata(): Promise<void> {
   if (catalog.loaded || typeof window === 'undefined') return Promise.resolve();
-  pending ??= Promise.all([
+  pendingMetadata ??= Promise.all([
     fetch('/data/catalog.json').then(r => { if (!r.ok) throw new Error(`catalog ${r.status}`); return r.json() as Promise<CatalogFile>; }),
     fetch('/data/characters.json').then(r => { if (!r.ok) throw new Error(`characters ${r.status}`); return r.json() as Promise<CharacterFile>; }),
     fetch('/data/radicals.json').then(r => { if (!r.ok) throw new Error(`radicals ${r.status}`); return r.json() as Promise<RadicalFile>; }),
     fetch('/data/components.json').then(r => { if (!r.ok) throw new Error(`components ${r.status}`); return r.json() as Promise<ComponentFile>; }),
     fetch('/data/radical-identities.json').then(r => { if (!r.ok) throw new Error(`radical identities ${r.status}`); return r.json() as Promise<RadicalIdentityFile>; }),
     fetch('/data/radical-strokes.json').then(r => { if (!r.ok) throw new Error(`radical strokes ${r.status}`); return r.json() as Promise<RadicalStrokeFile>; }),
-    fetch('/data/usage-order.json').then(r => { if (!r.ok) throw new Error(`usage order ${r.status}`); return r.json() as Promise<UsageOrderFile>; }),
     fetch('/data/character-variants-v1.4.0.json').then(r => { if (!r.ok) throw new Error(`character variants ${r.status}`); return r.json() as Promise<CharacterVariantFile>; }),
     fetch('/data/strokes.json').then(r => { if (!r.ok) throw new Error(`strokes ${r.status}`); return r.json() as Promise<StrokeFile>; }),
     fetch('/data/character-meaning-normalizations.json').then(r => { if (!r.ok) throw new Error(`character-meaning-normalizations ${r.status}`); return r.json() as Promise<MeaningNormalizationFile>; }),
     fetch('/data/translation-sense-leads.json').then(r => { if (!r.ok) throw new Error(`translation-sense-leads ${r.status}`); return r.json() as Promise<ReviewedTranslationSenseLeadFile>; }),
-  ]).then(([data, characters, radicals, components, identities, strokes, usage, variants, strokeCatalog, meanings, senseLeads]) => {
+  ]).then(([data, characters, radicals, components, identities, strokes, variants, strokeCatalog, meanings, senseLeads]) => {
     // Commit only after every required file succeeds, so consumers never see a partial catalogue.
-    hydrateUsageOrder(usage); hydrateCharacterVariants(variants);
+    hydrateCharacterVariants(variants);
     hydrateCatalog({ ...data, characters: characters.characters, radicals: radicals.radicals, components: components.components, meaningNormalizations: meanings.pairs, translationSenseLeads: senseLeads }, identities, strokes, strokeCatalog);
-  }).catch(err => { pending = null; throw err; });
-  return pending;
+  }).catch(err => { pendingMetadata = null; throw err; });
+  return pendingMetadata;
+}
+
+let pendingCatalog: Promise<void> | null = null;
+/** Existing full-catalogue consumers retain metadata plus the original complete rank tables. */
+export function loadCatalog(): Promise<void> {
+  if ((catalog.loaded && usageOrder.loaded) || typeof window === 'undefined') return Promise.resolve();
+  pendingCatalog ??= Promise.all([loadCatalogMetadata(), loadUsageOrder()]).then(() => {}).catch(error => {
+    pendingCatalog = null;
+    throw error;
+  });
+  return pendingCatalog;
 }
 
 /** Audio request for a single character, selecting the latest Sound chart recording
@@ -533,7 +544,11 @@ export function characterAudioRequest(glyph: string, reading?: string | null): A
   const neutralReadings = new Set([chosen, ...Object.keys(readings)].filter((r): r is string => Boolean(r) && isNeutralReading(r!)).map(r => r.normalize('NFC')));
   for (const r of neutralReadings) { const a = neutralSyllableAudio.get(r.toLowerCase()); if (a) characterAudio.push({ ...a, glyph, reading: r }); }
   const browserText = browserReadingText(glyph, chosen);
-  return { text: glyph, reading: chosen, characterAudio, alternativeAudio: strokeReadingAudio(glyph, chosen), useSyllableRecording: true, ...(browserText ? { browserText } : {}) };
+  // Grid cards may arrive before usage ranks. Browser speech must await those
+  // ranks on its very first click; recordings and Fish keep their existing priority.
+  const prepareBrowserText = !usageOrder.loaded && chosen && Array.from(glyph).some(char => /^\p{Script=Han}$/u.test(char) && !/^[\u4e00-\u9fff]$/.test(char))
+    ? async () => { await loadCatalog(); return browserReadingText(glyph, chosen); } : undefined;
+  return { text: glyph, reading: chosen, characterAudio, ...(prepareBrowserText ? { prepareBrowserText } : {}), alternativeAudio: strokeReadingAudio(glyph, chosen), useSyllableRecording: true, ...(browserText ? { browserText } : {}) };
 }
 
 /** Device voices can omit extension Hanzi entirely. For a fully aligned reading,
@@ -542,7 +557,7 @@ export function characterAudioRequest(glyph: string, reading?: string | null): A
  * and record identities remain original; unresolved alignments stay untouched. */
 function browserReadingText(text: string, reading: string | null): string | undefined {
   const glyphs = Array.from(text);
-  if (!reading || !glyphs.some(glyph => /^\p{Script=Han}$/u.test(glyph) && !/^[\u4e00-\u9fff]$/.test(glyph))) return undefined;
+  if (!usageOrder.loaded || !reading || !glyphs.some(glyph => /^\p{Script=Han}$/u.test(glyph) && !/^[\u4e00-\u9fff]$/.test(glyph))) return undefined;
   const syllables = fishPinyinSyllables(reading);
   if (!syllables || syllables.length !== glyphs.length || !glyphs.every(glyph => /^\p{Script=Han}$/u.test(glyph))) return undefined;
   const ranks = usageOrder.data?.scopes.all.characters;

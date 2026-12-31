@@ -57,6 +57,45 @@ describe('primary reading designation', () => {
 });
 
 describe('split catalogue loading', () => {
+  it('keeps usage off metadata-only cards, then shares an upgrade without refetching metadata', async () => {
+    const fetchFile = vi.fn(async (url: string) => ({ ok: true, json: async () => JSON.parse(readFileSync(`public${url}`, 'utf8')) }));
+    vi.stubGlobal('fetch', fetchFile);
+    const usage = await import('./usage-frequency');
+    const metadata = store.loadCatalogMetadata();
+    expect(store.loadCatalogMetadata()).toBe(metadata);
+    await metadata;
+    expect(store.catalog.loaded).toBe(true);
+    expect(usage.usageOrder.loaded).toBe(false);
+    expect(store.characterAudioRequest('䗚蟭', 'bó jiāo').browserText).toBeUndefined();
+    expect(fetchFile.mock.calls.some(([url]) => url === '/data/usage-order.json')).toBe(false);
+    const version = store.catalog.version;
+    const upgrade = store.loadCatalog();
+    const separateUsage = usage.loadUsageOrder();
+    await Promise.all([upgrade, separateUsage]);
+    expect(store.catalog.version).toBe(version);
+    expect(fetchFile.mock.calls.filter(([url]) => url === '/data/catalog.json')).toHaveLength(1);
+    expect(fetchFile.mock.calls.filter(([url]) => url === '/data/usage-order.json')).toHaveLength(1);
+    expect(usage.usageOrder.data).toEqual(JSON.parse(readFileSync('public/data/usage-order.json', 'utf8')));
+    expect(store.characterAudioRequest('䗚蟭', 'bó jiāo').browserText).toBe('博交');
+  });
+
+  it('retries unavailable rank tables without discarding already usable card metadata', async () => {
+    let fail = true;
+    const fetchFile = vi.fn(async (url: string) => ({ ok: !(fail && url === '/data/usage-order.json'), status: 503, json: async () => JSON.parse(readFileSync(`public${url}`, 'utf8')) }));
+    vi.stubGlobal('fetch', fetchFile);
+    await store.loadCatalogMetadata();
+    await expect(store.loadCatalog()).rejects.toThrow('usage order 503');
+    const usage = await import('./usage-frequency');
+    expect(store.catalog.loaded).toBe(true);
+    expect(usage.usageOrder.loaded).toBe(false);
+    expect(usage.usageOrder.data).toBeNull();
+    fail = false;
+    await store.loadCatalog();
+    expect(usage.usageOrder.loaded).toBe(true);
+    expect(fetchFile.mock.calls.filter(([url]) => url === '/data/catalog.json')).toHaveLength(1);
+    expect(fetchFile.mock.calls.filter(([url]) => url === '/data/usage-order.json')).toHaveLength(2);
+  });
+
   it('joins the recorded sections and sidecars once while retaining shared row arrays', async () => {
     const rows = { characters: store.catalog.characters, radicals: store.catalog.radicals, components: store.catalog.components, strokes: store.catalog.strokes };
     const fetchFile = vi.fn(async (url: string) => ({ ok: true, json: async () => JSON.parse(readFileSync(`public${url}`, 'utf8')) }));

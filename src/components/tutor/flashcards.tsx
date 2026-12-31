@@ -244,7 +244,7 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
     return savedFilter ? base.filter(card => poolSaved.includes(card.id)) : base;
   };
   const poolDeps = [applied.rank, preferences.rankSource, preferences.wordRankSource, wordFrequencyVersion, items, idiomWords, idiomRankClasses, category, collection, subtopic, level, pos, savedOnly, saved, usage, strokes, usageUpTo, strokesUpTo, style, course, lesson, preferences.includeTraditional, catalogVersion, useCourseCollection, courseDeck, useSavedCollection, poolSaved];
-  const pool = useMemo(() => useSavedCollection ? [...new Map(flashcardKinds.flatMap(k => poolFor({ category: k.value, collection: '', level: 'All levels', pos: 'All types', usage: '', strokes: '' }, true)).map(c => [c.id, c])).values()] : useCourseCollection ? (savedOnly ? courseDeck.filter(c => saved.includes(c.id)) : courseDeck) : poolFor({ ...applied, style, course, lesson }, savedOnly), poolDeps);
+  const pool = useMemo(() => !catalogVersion ? [] : useSavedCollection ? [...new Map(flashcardKinds.flatMap(k => poolFor({ category: k.value, collection: '', level: 'All levels', pos: 'All types', usage: '', strokes: '' }, true)).map(c => [c.id, c])).values()] : useCourseCollection ? (savedOnly ? courseDeck.filter(c => saved.includes(c.id)) : courseDeck) : poolFor({ ...applied, style, course, lesson }, savedOnly), poolDeps);
   // Count shown on the Saved half of the All/Saved switch: bookmarks in this category.
   const savedCount = useMemo(() => useCourseCollection ? courseDeck.filter(c => saved.includes(c.id)).length : poolFor({ ...applied, style, course, lesson }, true).length, poolDeps);
   // Course and lesson choices for a draft: only those with at least one card under the
@@ -416,7 +416,7 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
     {/* Game dropdowns apply immediately: filters only shape the next deck, never the active round. */}
     {!deck && <>
       {setup(<Button onClick={() => start(pool)} disabled={!pool.length} aria-label={`Start · ${cardsUnit(roundSize)}`}><Play />Start</Button>, deckSummary(roundSize, pool.length))}
-      <GameReady available={pool.length > 0} loading={courseDeckLoading}/>
+      <GameReady available={pool.length > 0} loading={courseDeckLoading || !catalogVersion}/>
     </>}
 
     {deck && !done && <section className="game-play" aria-label="Game">

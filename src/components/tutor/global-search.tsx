@@ -17,6 +17,7 @@ import { SearchHitContent } from './search-hit-content';
 import { IncrementalList } from './incremental-list';
 import { PinyinSearchInput, SearchBoxActionsContext } from './filter-form';
 import { defaultWordRankSource, wordFrequencyStore, wordRank } from '@/lib/word-frequency';
+import { usageOrder } from '@/lib/usage-frequency';
 import { DetailSheetResizeHandle, useDetailSheetResize } from './detail-sheet';
 import { useWorkspace } from './workspace';
 import { detailTrail, historyEntry } from '@/lib/detail-trail';
@@ -126,7 +127,7 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
     detailTrail.sync(historyEntry());
     onOpenChange(true);
   }), [router, onOpenChange]);
-  const { preferences, items, catalogVersion, vocabularySearchWords, ensureVocabularySearch, ensureWordFrequency, wordFrequencyVersion = 0 } = useWorkspace();
+  const { preferences, items, catalogVersion, vocabularySearchWords, ensureVocabularySearch, ensureWordFrequency, ensureCatalog, wordFrequencyVersion = 0 } = useWorkspace();
   // Idioms live in their own lazy file; they join the search only once this window opens.
   const [idioms, setIdioms] = useState<Word[]>([]);
   useEffect(() => { if (!open) return; let live = true; loadIdioms().then(({ words }) => { if (live) setIdioms(words); }).catch(() => { /* the idiom tab simply stays empty */ }); return () => { live = false; }; }, [open]);
@@ -137,8 +138,8 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
   const density = useLibraryDensity(() => setPage(1));
   const resize = useDetailSheetResize('tutor-search-width', SEARCH_HEIGHT_KEY, false);
   useEffect(() => {
-    if (open) { ensureVocabularySearch(); ensureWordFrequency?.(); }
-  }, [open, ensureVocabularySearch, ensureWordFrequency]);
+    if (open) { ensureCatalog?.(); ensureVocabularySearch(); ensureWordFrequency?.(); }
+  }, [open, ensureCatalog, ensureVocabularySearch, ensureWordFrequency]);
   useEffect(() => {
     if (!open) return;
     const frame = requestAnimationFrame(() => { if (results.current) results.current.scrollTop = scrollTop.current; });
@@ -178,7 +179,8 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
   }, [open]);
   const setHideSecondary = (value: boolean) => { setHideSecondaryState(value); try { localStorage.setItem(SECONDARY_RESULTS_KEY, value ? '1' : '0'); } catch { /* ignore */ } };
   const setHideSecondaryMeanings = (value: boolean) => { setHideSecondaryMeaningsState(value); try { localStorage.setItem(SECONDARY_MEANINGS_KEY, value ? '1' : '0'); } catch { /* ignore */ } };
-  const allHits = useMemo(() => searchAll(searchItems, applied.query, preferences.includeTraditional, Infinity, applied.py, { phrases: true, splitReadings: true, ...(preferences.rankSource ? { characterRankSource: preferences.rankSource } : {}), ...(wordFrequencyStore.loaded ? { wordRank: word => wordRank(word, rankSource) } : {}) }), [searchItems, applied, preferences.includeTraditional, preferences.rankSource, catalogVersion, wordFrequencyVersion, rankSource]);
+  const catalogReady = catalogVersion > 0 && usageOrder.loaded;
+  const allHits = useMemo(() => !catalogReady ? [] : searchAll(searchItems, applied.query, preferences.includeTraditional, Infinity, applied.py, { phrases: true, splitReadings: true, ...(preferences.rankSource ? { characterRankSource: preferences.rankSource } : {}), ...(wordFrequencyStore.loaded ? { wordRank: word => wordRank(word, rankSource) } : {}) }), [searchItems, applied, preferences.includeTraditional, preferences.rankSource, catalogVersion, catalogReady, wordFrequencyVersion, rankSource]);
   // One ordered search, split by record kind: each tab keeps the search's own order.
   const groups = useMemo(() => {
     const byTab: Record<SearchTab, SearchHit[]> = { word: [], character: [], component: [], radical: [], phrase: [], idiom: [] };
@@ -241,7 +243,7 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
     }}/></SearchBoxActionsContext.Provider></form>
     <PronunciationSearchNote search={pronunciationSearch}/>
     {applied.query.trim() !== '' && allHits.length > 0 && <ExampleTabBar sections={SEARCH_TABS.filter(item => groups[item.id].length > 0).map(item => ({ ...item, count: groups[item.id].length }))} active={active} panelId="global-search-panel" onSelect={selectTab} label="Result kinds" below={secondaryToggle}/>}
-    {applied.query.trim() === '' ? <p className="global-search-hint">Type, then press Apply or Enter to search. Press Enter again to open the first result.</p> : hits.length ? <div ref={results} id="global-search-panel" className="global-search-results" role="listbox" aria-label="Search results"><IncrementalList items={hits} resetKey={`${applied.query}\0${applied.py}\0${active}\0${current}\0${density.size}`} chunk={resultChunk} renderItem={hit => <Fragment key={hit.kind === 'Word' ? `w-${hit.word.id}` : `${hit.kind}-${hit.hanzi}${hit.matchedReading ? `-${hit.matchedReading}` : ''}`}><PronunciationSearchLabel search={pronunciationSearch} record={hit.kind === 'Word' ? hit.word : hit} previous={(() => { const previous = hits[hits.indexOf(hit) - 1]; return previous?.kind === 'Word' ? previous.word : previous; })()}/><div className="hero-search-hit search-hit" role="option" tabIndex={0} aria-selected={false} onClick={event => { if (!rowControl(event.target, event.currentTarget)) openHit(hit); }} onKeyDown={event => { if (event.key === 'Enter' && event.target === event.currentTarget) openHit(hit); }}><SearchHitContent hit={hit} interactive/></div></Fragment>}/></div> : <p className="hero-search-empty">No matches yet — try a character, pinyin, or English meaning.</p>}
+    {applied.query.trim() === '' ? <p className="global-search-hint">Type, then press Apply or Enter to search. Press Enter again to open the first result.</p> : !catalogReady ? <p className="global-search-hint" role="status">Loading search data…</p> : hits.length ? <div ref={results} id="global-search-panel" className="global-search-results" role="listbox" aria-label="Search results"><IncrementalList items={hits} resetKey={`${applied.query}\0${applied.py}\0${active}\0${current}\0${density.size}`} chunk={resultChunk} renderItem={hit => <Fragment key={hit.kind === 'Word' ? `w-${hit.word.id}` : `${hit.kind}-${hit.hanzi}${hit.matchedReading ? `-${hit.matchedReading}` : ''}`}><PronunciationSearchLabel search={pronunciationSearch} record={hit.kind === 'Word' ? hit.word : hit} previous={(() => { const previous = hits[hits.indexOf(hit) - 1]; return previous?.kind === 'Word' ? previous.word : previous; })()}/><div className="hero-search-hit search-hit" role="option" tabIndex={0} aria-selected={false} onClick={event => { if (!rowControl(event.target, event.currentTarget)) openHit(hit); }} onKeyDown={event => { if (event.key === 'Enter' && event.target === event.currentTarget) openHit(hit); }}><SearchHitContent hit={hit} interactive/></div></Fragment>}/></div> : <p className="hero-search-empty">No matches yet — try a character, pinyin, or English meaning.</p>}
     {applied.query.trim() !== '' && hits.length > 0 && <div className="global-search-foot global-search-pager"><CatalogPagination total={tabHits.length} current={current} pages={pages} range={`${(current - 1) * density.size + 1}–${Math.min(current * density.size, tabHits.length)}`} perPage={density.size} onPerPageChange={density.onPerPageChange} onPageChange={changePage} showShortcuts={false}/></div>}
     <DetailSheetResizeHandle resize={resize} label="Resize search window" corner/>
   </DialogContent></Dialog>;

@@ -1,11 +1,13 @@
 import { act, cleanup, render } from '@testing-library/react';
 import { afterEach, expect, it, vi } from 'vitest';
 import { getVocabularySearchWords, getVocabularySummary, isSentencePhrasesLoaded, isVocabularyLoaded, loadSentencePhrases, loadVocabularySearchIndex, words, type Word } from '@/lib/mandarin';
+import { loadCatalog, loadCatalogMetadata, catalog } from '@/lib/catalog-store';
+import { usageOrder } from '@/lib/usage-frequency';
 import { defaultPreferences } from '@/lib/learning-preferences';
 import { useLibraryMinimal } from './library-minimal';
 import { WorkspaceProvider, useWorkspace } from './workspace';
 
-vi.mock('@/lib/catalog-store', () => ({ loadCatalog: () => Promise.resolve(), catalog: { version: 1 } }));
+vi.mock('@/lib/catalog-store', () => ({ loadCatalog: vi.fn(async () => {}), loadCatalogMetadata: vi.fn(async () => {}), catalog: { version: 1 } }));
 vi.mock('@/lib/mandarin', async importOriginal => {
   const actual = await importOriginal<typeof import('@/lib/mandarin')>();
   return {
@@ -151,4 +153,31 @@ it('Minimal updates only display subscribers and preserves unrelated preference 
   await act(async () => { workspace!.setPreferences({ ...workspace!.preferences, gridMinimal: true }); });
   await act(async () => { workspace!.setPreferences(defaultPreferences); });
   expect(minimal).toBe(false);
+});
+
+// Initial entries keep their metadata; rank-demanding navigation must not expose
+// an apparently ready pool while its independent frequency tables are pending.
+it('loads only the requested catalogue tier and keeps ranked navigation pending', async () => {
+  const originalLoaded = usageOrder.loaded;
+  usageOrder.loaded = false;
+  vi.mocked(loadCatalog).mockClear();
+  vi.mocked(loadCatalogMetadata).mockClear();
+  let workspace: ReturnType<typeof useWorkspace> | undefined;
+  function Probe() { workspace = useWorkspace(); return null; }
+  let finish: (() => void) | undefined;
+  try {
+    const view = render(<WorkspaceProvider><Probe/></WorkspaceProvider>);
+    expect(loadCatalog).not.toHaveBeenCalled();
+    expect(loadCatalogMetadata).not.toHaveBeenCalled();
+    await act(async () => { view.rerender(<WorkspaceProvider catalogDemand="metadata" catalogPath="/vocabulary"><Probe/></WorkspaceProvider>); });
+    expect(loadCatalogMetadata).toHaveBeenCalledTimes(1);
+    expect(loadCatalog).not.toHaveBeenCalled();
+    expect(workspace?.catalogVersion).toBe(catalog.version);
+    vi.mocked(loadCatalog).mockImplementationOnce(() => new Promise(resolve => { finish = resolve; }));
+    await act(async () => { view.rerender(<WorkspaceProvider catalogDemand="ranked" catalogPath="/characters"><Probe/></WorkspaceProvider>); });
+    expect(workspace?.catalogVersion).toBe(0);
+    await act(async () => { usageOrder.loaded = true; finish?.(); });
+    expect(workspace?.catalogVersion).toBe(catalog.version + 1);
+    expect(workspace?.ensureCatalog).toBeTypeOf('function');
+  } finally { usageOrder.loaded = originalLoaded; }
 });

@@ -1,3 +1,6 @@
+import { readFileSync } from 'node:fs';
+import { hydrateUsageOrder } from '@/lib/usage-frequency';
+hydrateUsageOrder(JSON.parse(readFileSync('public/data/usage-order.json', 'utf8')));
 import { useState } from 'react';
 import { act, cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, expect, it, vi } from 'vitest';
@@ -6,8 +9,8 @@ import { detailTrail, historyEntry } from '@/lib/detail-trail';
 const routing = vi.hoisted(() => ({ navigate: vi.fn(), resolved: null as (() => void) | null }));
 const router = { subscribe: (_event: string, callback: () => void) => { routing.resolved = callback; return () => { routing.resolved = null; }; } };
 vi.mock('@tanstack/react-router', () => ({ useNavigate: () => routing.navigate, useRouter: () => router }));
-vi.mock('./workspace', () => ({ useWorkspace: () => ({ preferences: { includeTraditional: false }, items: [], ensureVocabularySearch: () => {} }) }));
-vi.mock('@/lib/site-search', () => ({ searchAll: (_items: unknown, query: string) => query ? [{ kind: 'Character', hanzi: '水' }] : [] }));
+vi.mock('./workspace', () => ({ useWorkspace: () => ({ preferences: { includeTraditional: false }, catalogVersion: 1, items: [], ensureVocabularySearch: () => {} }) }));
+vi.mock('@/lib/site-search', async importOriginal => ({ ...(await importOriginal<object>()), searchAll: (_items: unknown, query: string) => query ? [{ kind: 'Character', hanzi: '水' }] : [] }));
 vi.mock('./search-hit-content', () => ({ SearchHitContent: () => <>水</> }));
 vi.mock('./incremental-list', () => ({ IncrementalList: ({ items, renderItem }: { items: unknown[]; renderItem: (item: unknown) => React.ReactNode }) => <>{items.map(renderItem)}</> }));
 

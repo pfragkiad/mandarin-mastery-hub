@@ -1,5 +1,5 @@
 // Corpus frequency ranks (Jun Da Modern Chinese list; component/radical ranks are the supplied
-// derived exposure estimates). Loaded lazily from /data/usage-order.json alongside the catalogue.
+// derived exposure estimates). Loaded from /data/usage-order.json only by rank consumers.
 // The rank scope follows the Traditional preference: "all" includes traditional-only forms.
 import type { LibraryEntry, LibraryKind } from './character-library';
 import { parseRankRange, rankRangeMatches } from './rank-range';
@@ -106,6 +106,17 @@ export function frequencyBarFraction(percent: number | null, topPercent: number 
 const empty: ScopeRanks = { characters: {}, components: {}, radicals: {} };
 export const usageOrder: { loaded: boolean; data: UsageOrderFile | null } = { loaded: false, data: null };
 export function hydrateUsageOrder(data: UsageOrderFile) { usageOrder.data = data; usageOrder.loaded = true; }
+
+let pendingUsage: Promise<void> | null = null;
+/** Preserve the complete source tables/denominators; share requests and allow a later retry. */
+export function loadUsageOrder(): Promise<void> {
+  if (usageOrder.loaded || typeof window === 'undefined') return Promise.resolve();
+  pendingUsage ??= fetch('/data/usage-order.json').then(response => {
+    if (!response.ok) throw new Error(`usage order ${response.status}`);
+    return response.json() as Promise<UsageOrderFile>;
+  }).then(hydrateUsageOrder).catch(error => { pendingUsage = null; throw error; });
+  return pendingUsage;
+}
 
 export type UsageGroup = { value: string; label: string; min: number; max: number };
 const bin = (min: number, max: number): UsageGroup => ({ value: `${min}-${Number.isFinite(max) ? max : 'plus'}`, label: Number.isFinite(max) ? `Rank ${min.toLocaleString('en-US')}–${max.toLocaleString('en-US')}` : `Rank ${min.toLocaleString('en-US')}+`, min, max });

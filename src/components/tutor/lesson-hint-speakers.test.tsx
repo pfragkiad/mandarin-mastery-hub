@@ -1,3 +1,6 @@
+import { readFileSync } from 'node:fs';
+import { hydrateUsageOrder } from '@/lib/usage-frequency';
+hydrateUsageOrder(JSON.parse(readFileSync('public/data/usage-order.json', 'utf8')));
 // ============= File header =============
 // The quick-card popup is where a learner hears a hint before deciding to open the record,
 // so every small card that shows a reading must carry its own speaker, and that speaker must

@@ -18,6 +18,24 @@ Character example sentences remain separate from catalogue identities, readings 
 meanings. The [sentence annotation contract](TATOEBA_SENTENCES.md) describes the lazy
 Tatoeba sidecar, latest review provenance and per-sentence source/warning hints.
 
+## Runtime demand
+
+`src/lib/catalog-demand.ts` declares initial route needs. Vocabulary's first grid
+loads complete card metadata immediately through `loadCatalogMetadata()`;
+`usage-order.json` waits for a ranked screen, detail card, quick card, global
+Search or rare-Han speech. Preferences, the Lessons index, the unselected Sound
+chart and Pinyin drills do not request the catalogue on entry. `loadCatalog()`
+retains the full metadata-plus-usage contract for existing consumers. Both loads
+share in-flight requests and retry independently after failures. Ranked libraries
+and games retain loading feedback until complete source tables are ready.
+
+This changes request timing only. Metadata, exact record IDs, tuples, corpus
+ranks, denominators, ordering and public data URLs remain unchanged. Browser TTS
+for extension Hanzi waits for written ranks on its first click before selecting
+the existing exact-reading familiar homophones; failure/cancellation never starts
+an unsupported or stale utterance. This is separate from any future compact
+Vocabulary index/record-pool work.
+
 ## Migration from the monolithic catalogue
 
 Previously, `public/data/catalog.json` contained `characters`, `radicals`, `components`, and `strokes` arrays together with shared data. Strokes were extracted first. The remaining three row arrays now also live in separate files. `catalog.json` has schema `version: 2` and contains no glyph section arrays.

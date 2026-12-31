@@ -915,10 +915,10 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   const setPage = (p: number) => set({ page: p, id: '' });
   const detailLoading = useDetailLoading();
   const setSelectedId = (id: string, matchReading?: string) => { void detailLoading.run(id, () => { const entry = savedGlyphEntry(id); return set(entry ? { ...savedGlyphDestination(entry), variant: entry.radicalVariant, matchReading } : { id, variant: undefined, matchReading }); }); };
-  const entries = useMemo(() => libraryEntries(kind), [kind, catalogVersion]);
+  const entries = useMemo(() => catalogReady ? libraryEntries(kind) : [], [kind, catalogVersion, catalogReady]);
   // The Radicals grid adds one card per substitute (radical-substitute.ts), placed by the family's
   // rank right after its family card; Saved browsing already lists saved forms by their own IDs.
-  const browsable = useMemo(() => kind === 'Radicals' ? [...entries, ...radicalSubstituteEntries()] : entries, [kind, entries, catalogVersion]);
+  const browsable = useMemo(() => !catalogReady ? [] : kind === 'Radicals' ? [...entries, ...radicalSubstituteEntries()] : entries, [kind, entries, catalogVersion, catalogReady]);
   // Characters, Components and Radicals: rank and stroke lists narrow each other
   // (Strokes has no rank filter, so it lists every recorded count).
   const compatibleFilters = kind !== 'Strokes';

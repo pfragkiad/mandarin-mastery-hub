@@ -4,6 +4,7 @@ import {
   Link,
   createRootRouteWithContext,
   useRouter,
+  useRouterState,
   HeadContent,
   Scripts,
   type ErrorComponentProps,
@@ -17,6 +18,7 @@ import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { isStaleBuildError, reloadForStaleBuild, STALE_BUILD_RELOAD_SCRIPT } from "../lib/stale-build-reload";
 import { TutorShell } from "@/components/tutor/shell";
+import { catalogDemand } from "@/lib/catalog-demand";
 import { WorkspaceProvider } from "@/components/tutor/workspace";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { Toaster } from "@/components/ui/sonner";
@@ -135,6 +137,8 @@ function RootShell({ children }: { children: ReactNode }) {
 }
 
 function RootComponent() {
+  const location = useRouterState({ select: state => state.location });
+  const demand = catalogDemand(location.pathname, location.searchStr);
   const { queryClient } = Route.useRouteContext();
   useEffect(() => watchClipPaths(), []);
   // Publish the scrollbar's layout width once so scroll panels can keep their
@@ -147,7 +151,7 @@ function RootComponent() {
 
   return (
     <QueryClientProvider client={queryClient}>
-      <TooltipProvider delayDuration={160} skipDelayDuration={300} disableHoverableContent><WorkspaceProvider><TutorShell><Outlet /></TutorShell></WorkspaceProvider><Toaster position="bottom-center" offset={{ bottom: "var(--toast-bottom)" }} mobileOffset={{ bottom: "var(--toast-bottom)" }}/></TooltipProvider>
+      <TooltipProvider delayDuration={160} skipDelayDuration={300} disableHoverableContent><WorkspaceProvider catalogDemand={demand} catalogPath={location.pathname}><TutorShell><Outlet /></TutorShell></WorkspaceProvider><Toaster position="bottom-center" offset={{ bottom: "var(--toast-bottom)" }} mobileOffset={{ bottom: "var(--toast-bottom)" }}/></TooltipProvider>
     </QueryClientProvider>
   );
 }

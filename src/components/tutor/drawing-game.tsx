@@ -133,10 +133,10 @@ export function DrawingGamePage({
   }, [appliedKey, words, saved, catalogVersion, wordFrequencyVersion, preferences.includeTraditional, preferences.rankSource, preferences.wordRankSource]);
   const pool = useMemo(
     () =>
-      kind === "Words"
+      !catalogVersion ? [] : kind === "Words"
         ? drawingWordPool(words, search, preferences.includeTraditional, saved, preferences.wordRankSource)
         : drawingPool(entries, search, preferences.includeTraditional, saved, preferences.rankSource),
-    [kind, words, entries, search, preferences.includeTraditional, preferences.rankSource, preferences.wordRankSource, wordFrequencyVersion, saved],
+    [kind, words, entries, search, preferences.includeTraditional, preferences.rankSource, preferences.wordRankSource, wordFrequencyVersion, catalogVersion, saved],
   );
   const savedCount = useMemo(
     () =>

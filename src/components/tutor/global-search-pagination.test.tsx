@@ -1,3 +1,6 @@
+import { readFileSync } from 'node:fs';
+import { hydrateUsageOrder } from '@/lib/usage-frequency';
+hydrateUsageOrder(JSON.parse(readFileSync('public/data/usage-order.json', 'utf8')));
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import type { SearchHit } from '@/lib/site-search';

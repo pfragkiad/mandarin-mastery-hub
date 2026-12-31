@@ -34,7 +34,7 @@ import { hasKnownDecomposition } from '@/lib/ids-tree';
 import { useCharacterEnrichment } from './character-enrichment';
 import { etymologyHasContent, useEtymologyView } from './etymology-section';
 import { UsageLabel } from './usage-label';
-import { kindRankSource, parseRankSource } from '@/lib/usage-frequency';
+import { kindRankSource, parseRankSource, usageOrder } from '@/lib/usage-frequency';
 import { DetailExampleReference } from './detail-example-reference';
 import { HintRecordActions } from './record-card-footer';
 import { externalExampleSources } from '@/lib/external-examples';
@@ -280,10 +280,10 @@ function CurrentMarker() {
  *  stroke count only.
  *  A one-character word (我) is the head entry itself; glyph rank/strokes sit on their own row. */
 function HintCard({ glyph, word, radicals, currentReading, currentMeaning, onClose }: { glyph: string; word: HintWord | null; radicals?: number[] | undefined; currentReading?: string | undefined; currentMeaning?: MatchedMeaning | undefined; onClose: () => void }) {
-  const { preferences, items, catalogVersion, vocabularyReady, ensureVocabulary } = useWorkspace();
+  const { preferences, items, catalogVersion, vocabularyReady, ensureVocabulary, ensureCatalog } = useWorkspace();
   // Quick cards can open on a direct glyph detail visit before full vocabulary
   // has loaded; trigger it so single-character word entries (e.g. 地) appear.
-  useEffect(() => { ensureVocabulary?.(); }, [ensureVocabulary]);
+  useEffect(() => { ensureCatalog?.(); ensureVocabulary?.(); }, [ensureCatalog, ensureVocabulary]);
   const hints = useLessonHints();
   const location = useLocation();
   const navigate = useNavigate();
@@ -403,7 +403,7 @@ function HintCard({ glyph, word, radicals, currentReading, currentMeaning, onClo
   };
   // Wait for the real catalogue and all vocabulary parts, not a timed delay or the
   // summary seed: otherwise word rows prepend themselves to an already visible card.
-  if (vocabularyReady === false || !catalogVersion) return <div className="lesson-hint-body" aria-busy="true">
+  if (vocabularyReady === false || !catalogVersion || !usageOrder.loaded) return <div className="lesson-hint-body" aria-busy="true">
     <div className="lesson-hint-toolbar"><CloseButton className="lesson-hint-close" onClick={onClose}/></div>
     <div className="section-placeholder" role="status">
       <span className="sr-only">Loading hint…</span>

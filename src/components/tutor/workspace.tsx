@@ -4,7 +4,9 @@ import { LibraryMinimalContext } from './library-minimal';
 import { getVocabularySearchWords, getVocabularySummary, isSentencePhrasesLoaded, isVocabularyLoaded, loadSentencePhrases, loadVocabulary, loadVocabularySearchIndex, loadVocabularySummary, words, type VocabularySummary, type Word } from '@/lib/mandarin';
 import { DrawingSessionProvider } from './drawing-session';
 import { FlashcardSessionProvider } from './flashcard-session';
-import { loadCatalog, catalog } from '@/lib/catalog-store';
+import { loadCatalog, loadCatalogMetadata, catalog } from '@/lib/catalog-store';
+import type { CatalogDemand } from '@/lib/catalog-demand';
+import { usageOrder } from '@/lib/usage-frequency';
 import { loadWordFrequency, wordFrequencyStore } from '@/lib/word-frequency';
 import { defaultPreferences, learningCardReveal, defaultTheme, restoredTheme, includeScript, handwrittenFontSource, type Preferences } from '@/lib/learning-preferences';
 import { setTtsEngine } from '@/lib/audio';
@@ -17,7 +19,7 @@ export type CollectionActions = { /** Apply an entire validated workspace in one
 /** The learner's own words (lib/own-entries.ts). `add` returns each draft's card ID; `remove` also takes the card out of every collection. */
 export type OwnEntryActions = { add: (drafts: readonly OwnEntryDraft[]) => string[]; update: (id: string, draft: OwnEntryDraft) => void; remove: (id: string) => void };
 export type BookmarkRangeSelection = { scope: object; order: readonly string[]; shift: boolean };
-type Workspace = { /** Words the learner added themselves, kept in this browser with the collections. */ ownEntries: OwnEntry[]; ownEntryActions: OwnEntryActions; bookmarkLastRange: (id: string, selection: BookmarkRangeSelection | null) => void; bookmarkCard: (id: string, collectionId: string, selection: BookmarkRangeSelection | null) => void; items: Word[]; addWord: (word: Word) => void; /** The Default collection's record IDs: what every "saved" filter and count means. */ saved: string[]; /** Adds or removes a record in one collection (Default when none is named). */ toggleSaved: (id: string, collectionId?: string) => void; /** Every bookmark collection, Default first; remembered in this browser. */ bookmarkCollections: BookmarkCollection[]; collectionActions: CollectionActions; preferences: Preferences; setPreferences: (value: Preferences) => void; theme: 'light' | 'dark'; setTheme: (value: 'light' | 'dark') => void; catalogVersion: number; vocabularyVersion: number; wordFrequencyVersion: number; vocabularyReady: boolean; sentencePhrasesReady: boolean; vocabularySummary: VocabularySummary | null; ensureVocabulary: (levels?: readonly string[]) => void; ensureSentencePhrases: () => void; ensureWordFrequency: () => void; vocabularySearchWords: Word[] | null; ensureVocabularySearch: () => void };
+type Workspace = { /** Words the learner added themselves, kept in this browser with the collections. */ ownEntries: OwnEntry[]; ownEntryActions: OwnEntryActions; bookmarkLastRange: (id: string, selection: BookmarkRangeSelection | null) => void; bookmarkCard: (id: string, collectionId: string, selection: BookmarkRangeSelection | null) => void; items: Word[]; addWord: (word: Word) => void; /** The Default collection's record IDs: what every "saved" filter and count means. */ saved: string[]; /** Adds or removes a record in one collection (Default when none is named). */ toggleSaved: (id: string, collectionId?: string) => void; /** Every bookmark collection, Default first; remembered in this browser. */ bookmarkCollections: BookmarkCollection[]; collectionActions: CollectionActions; preferences: Preferences; setPreferences: (value: Preferences) => void; theme: 'light' | 'dark'; setTheme: (value: 'light' | 'dark') => void; catalogVersion: number; vocabularyVersion: number; wordFrequencyVersion: number; vocabularyReady: boolean; sentencePhrasesReady: boolean; vocabularySummary: VocabularySummary | null; ensureCatalog: (ranked?: boolean) => void; ensureVocabulary: (levels?: readonly string[]) => void; ensureSentencePhrases: () => void; ensureWordFrequency: () => void; vocabularySearchWords: Word[] | null; ensureVocabularySearch: () => void };
 /** Independently subscribed, session-only reveals survive route unmounts without
  * rerendering the entire workspace or persisting record IDs in browser storage. */
 const CardRevealsContext = stableContext<{ stages: ReadonlyMap<string, 1 | 2>; setStages: Dispatch<SetStateAction<ReadonlyMap<string, 1 | 2>>> } | null>('workspace.cardReveals', null);
@@ -25,7 +27,7 @@ export function useSessionCardReveals() { return useContext(CardRevealsContext);
 // Shared session records, browser-remembered bookmark collections and display preferences live here;
 // page selections and applied filters belong to route search, not this context.
 const WorkspaceContext = stableContext<Workspace | null>('workspace', null);
-export function WorkspaceProvider({ children }: { children: ReactNode }) {
+export function WorkspaceProvider({ children, catalogDemand = 'none', catalogPath = '' }: { children: ReactNode; catalogDemand?: CatalogDemand; catalogPath?: string }) {
   // Imported records must stay live when corrected; only session additions belong in state.
   const [sessionOnly, setSessionItems] = useState<Word[]>([]);
   // The learner's own words are part of the workspace: restored from this browser after
@@ -176,7 +178,16 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
     if (isVocabularyLoaded()) { ensureSentencePhrases(); return; }
     loadVocabularySearchIndex().then(loaded => setSearchWords(loaded)).catch(() => { ensureSentencePhrases(); });
   }, [searchWords, ensureSentencePhrases]);
-  useEffect(() => { loadCatalog().then(() => setCatalogVersion(catalog.version)).catch(() => { /* catalogue unavailable; screens show loading/empty states */ }); }, []);
+  const ensureCatalog = useCallback((ranked = true) => {
+    const request = ranked ? loadCatalog() : loadCatalogMetadata();
+    // Rank arrival invalidates consumers independently of metadata. Never expose a
+    // reduced rank pool while a ranked route is still waiting for its source tables.
+    request.then(() => setCatalogVersion(catalog.version + Number(usageOrder.loaded))).catch(() => { /* a later route visit or interaction retries */ });
+  }, []);
+  useEffect(() => {
+    if (catalogDemand !== 'none') ensureCatalog(catalogDemand === 'ranked');
+  }, [catalogDemand, catalogPath, ensureCatalog]);
+  const readyCatalogVersion = catalogDemand === 'ranked' && !usageOrder.loaded ? 0 : catalogVersion;
   useEffect(() => {
     if (isVocabularyLoaded()) return;
     loadVocabularySummary().then(summary => setVocabularySummary(summary)).catch(() => { /* fallback to full load if needed */ });
@@ -214,8 +225,8 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
   const addWord = useCallback((w: Word) => setSessionItems(prev => [...prev, w]), []);
   // One stable value between real changes: the root rerenders on every navigation, and a fresh
   // object here would rerender every card, tile and menu that reads the workspace.
-  const value = useMemo<Workspace>(() => ({ ownEntries, ownEntryActions, items: visibleItems, addWord, saved, toggleSaved, bookmarkCard, bookmarkLastRange, bookmarkCollections, collectionActions, preferences: effectivePreferences, setPreferences, theme, setTheme, catalogVersion, vocabularyVersion, wordFrequencyVersion, vocabularyReady, sentencePhrasesReady, vocabularySummary, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency, vocabularySearchWords, ensureVocabularySearch }),
-    [ownEntries, ownEntryActions, visibleItems, addWord, saved, toggleSaved, bookmarkCard, bookmarkLastRange, bookmarkCollections, collectionActions, effectivePreferences, theme, catalogVersion, vocabularyVersion, wordFrequencyVersion, vocabularyReady, sentencePhrasesReady, vocabularySummary, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency, vocabularySearchWords, ensureVocabularySearch]);
+  const value = useMemo<Workspace>(() => ({ ownEntries, ownEntryActions, items: visibleItems, addWord, saved, toggleSaved, bookmarkCard, bookmarkLastRange, bookmarkCollections, collectionActions, preferences: effectivePreferences, setPreferences, theme, setTheme, catalogVersion: readyCatalogVersion, vocabularyVersion, wordFrequencyVersion, vocabularyReady, sentencePhrasesReady, vocabularySummary, ensureCatalog, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency, vocabularySearchWords, ensureVocabularySearch }),
+    [ownEntries, ownEntryActions, visibleItems, addWord, saved, toggleSaved, bookmarkCard, bookmarkLastRange, bookmarkCollections, collectionActions, effectivePreferences, theme, readyCatalogVersion, vocabularyVersion, wordFrequencyVersion, vocabularyReady, sentencePhrasesReady, vocabularySummary, ensureCatalog, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency, vocabularySearchWords, ensureVocabularySearch]);
   const reveals = useMemo(() => ({ stages, setStages }), [stages]);
   return <LibraryMinimalContext.Provider value={gridMinimal === true}><WorkspaceContext.Provider value={value}><CardRevealsContext.Provider value={reveals}><DrawingSessionProvider><FlashcardSessionProvider>{children}</FlashcardSessionProvider></DrawingSessionProvider></CardRevealsContext.Provider></WorkspaceContext.Provider></LibraryMinimalContext.Provider>;
 }

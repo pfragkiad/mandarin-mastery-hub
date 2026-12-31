@@ -116,7 +116,8 @@ function useCardHintGlyph(word: Word, pairing: ReturnType<typeof usePhrasePairin
  *  Decomposition and Etymology mounted below it. Without `guest` it is a full card, and may
  *  itself host another entry of the same single character (`hosted`). */
 export function WordDetailContent({ word: recordedWord, onNavigate, rankSource, guest }: { word: Word; onNavigate?: () => void; /** The grid's chosen word frequency source; its row is marked in the Frequency block. */ rankSource?: WordRankSource | undefined; guest?: GuestFaces | undefined }) {
-  const { catalogVersion } = useWorkspace();
+  const { catalogVersion, ensureCatalog } = useWorkspace();
+  useEffect(() => { ensureCatalog?.(); }, [ensureCatalog]);
   const word = useMemo(() => sourceContextWord(recordedWord, catalog.characters), [recordedWord, catalogVersion]);
   const card = useCardView();
   const hosted = useGuestView(word.hanzi, { word: word.id }, !guest);
@@ -313,7 +314,11 @@ export function wordTileFit(hanzi: string): { lines: 1 | 2; style: CSSProperties
 // `hideInternetSearch` (Start's random tone-pair card) drops the external example-search link
 // from the footer while leaving every other card action, including the preference, untouched.
 export function WordCard({ word: recordedWord, rowList = false, list = false, initiallyOpen = false, open: controlledOpen, onOpenChange, revealed = false, pinyinRevealed = false, hidePractice = false, hideInternetSearch = false, onDetails, header, rankSource }: { word: Word; rowList?: boolean; list?: boolean; initiallyOpen?: boolean; open?: boolean; onOpenChange?: (open: boolean, onPinyinReveal?: () => void) => void; revealed?: boolean; pinyinRevealed?: boolean; hidePractice?: boolean; hideInternetSearch?: boolean; onDetails?: () => void; header?: ReactNode; /** Words grid: the source whose rank the card shows. */ rankSource?: WordRankSource | undefined }) {
-  const { catalogVersion } = useWorkspace();
+  const { catalogVersion, ensureCatalog } = useWorkspace();
+  // Extension Hanzi's device-speech fallback chooses a familiar exact-reading
+  // character by written rank. Ordinary grid words do not need that table.
+  const needsSpeechRanks = Array.from(recordedWord.hanzi).some(glyph => /^\p{Script=Han}$/u.test(glyph) && !/^[\u4e00-\u9fff]$/.test(glyph));
+  useEffect(() => { if (needsSpeechRanks) ensureCatalog?.(); }, [needsSpeechRanks, ensureCatalog]);
   const word = useMemo(() => sourceContextWord(recordedWord, catalog.characters), [recordedWord, catalogVersion]);
   const [internalOpen, setInternalOpen] = useState(initiallyOpen);
   const open = controlledOpen ?? internalOpen;

@@ -31,6 +31,7 @@ vi.mock('@tanstack/react-router', () => ({
   useNavigate: () => () => {},
 }));
 vi.mock('./workspace', () => ({
+  useOptionalWorkspace: () => null,
   useWorkspace: () => ({
     items: [
       { id: 'jintian', hanzi: '今天', pinyin: 'jīntiān', meaning: 'today', collection: 'Time', level: 'Level 1', audio: { url: 'https://example.com/jintian.mp3', source: 'Test', license: 'Test' } },
