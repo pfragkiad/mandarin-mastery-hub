@@ -65,11 +65,11 @@ export const getVocabularySummary = () => cachedSummary;
 type SearchIndexTuple = [string, string, string, string, string, string, 0 | 1, number | null, (string | null)?];
 let cachedSearchWords: Word[] | null = null;
 let pendingSearchIndex: Promise<Word[]> | null = null;
-export const getVocabularySearchWords = () => (vocabularyLoaded ? words : cachedSearchWords);
+export const getVocabularySearchWords = () => (vocabularyLoaded && sentencePhrasesLoaded ? words : cachedSearchWords);
 
 /** Load the compact all-HSK search index (27k words & sentence phrases, ~2.3 MB gzipped vs 45 MB full). */
 export function loadVocabularySearchIndex(): Promise<Word[]> {
-  if (vocabularyLoaded) return Promise.resolve(words);
+  if (vocabularyLoaded && sentencePhrasesLoaded) return Promise.resolve(words);
   if (cachedSearchWords) return Promise.resolve(cachedSearchWords);
   if (!pendingSearchIndex) {
     const loadRaw = async (): Promise<{ rows: SearchIndexTuple[] }> => {

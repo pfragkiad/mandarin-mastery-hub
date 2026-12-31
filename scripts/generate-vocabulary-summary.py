@@ -69,8 +69,8 @@ def align_sentence_ending(pinyin: str, translation: str) -> str:
 
 
 def order_examples(examples: list[dict]) -> list[dict]:
-    rank = {'conversational': 0, 'written': 1}
-    return sorted(examples, key=lambda ex: rank.get(ex.get('style'), 2))
+    # Same stable two-band rule as data-contract.ts: only conversational moves first.
+    return sorted(examples, key=lambda ex: 0 if ex.get('style') == 'conversational' else 1)
 
 
 def entry_type_label(e: dict) -> str:
@@ -183,9 +183,8 @@ def build_search_rows(entries: list[dict], variant_glosses: dict[str, dict]) -> 
         if w.get('entryKind') != 'word':
             continue
         for ex in w.get('examples') or []:
-            s = (ex.get('simplified') or '').strip()
-            if not s:
-                continue
+            # Exact sentence text is the runtime group key; preserve meaningful whitespace.
+            s = ex['simplified']
             if s not in groups:
                 groups[s] = (ex, [w])
             elif all(p['id'] != w['id'] for p in groups[s][1]):
@@ -215,6 +214,12 @@ def main():
     entries = []
     for part in index['parts']:
         entries.extend(json.loads((VOCAB_DIR / part).read_text('utf-8')))
+
+    if index.get('entryOrder'):
+        by_id = {entry['id']: entry for entry in entries}
+        if len(set(index['entryOrder'])) != len(entries) or set(index['entryOrder']) != set(by_id):
+            raise ValueError('Invalid recorded vocabulary order')
+        entries = [by_id[record_id] for record_id in index['entryOrder']]
 
     search_rows = build_search_rows(entries, load_variant_glosses())
     word_count = sum(1 for r in search_rows if r[6] == 0)

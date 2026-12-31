@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { entryToWord, vocabularyData, type Entry } from './data-contract';
-import { filterWords, vocabularyBrowseWords, vocabularyFacetOptions, partOfSpeechList } from './mandarin';
+import { filterWords, vocabularyBrowseWords, vocabularyFacetOptions, partOfSpeechList, words } from './mandarin';
 import { recordedWordForms } from './word-forms';
 import { wordSubtopicIds } from './vocabulary-subtopics';
 import { resolveSourceContextWords } from './source-context-word';
@@ -15,6 +15,13 @@ const ids = (rows: { id: string }[]) => rows.map(row => row.id);
 hydrateWordFrequency(JSON.parse(readFileSync('public/data/word-frequency.json', 'utf8')));
 
 describe('complete Vocabulary browse index', () => {
+  it('keeps global compact Search in complete-runtime order with exact phrase IDs and first-example translations', () => {
+    const search = JSON.parse(readFileSync('public/data/vocabulary/search-index.json', 'utf8')) as { rows: unknown[][] };
+    const summary = JSON.parse(readFileSync('public/data/vocabulary/vocabulary-summary.json', 'utf8'));
+    expect(search.rows.map(row => row.slice(0, 6))).toEqual(words.map(word => [word.id, word.hanzi, word.pinyin, word.meaning, word.translation, word.type]));
+    expect(summary.wordCount).toBe(words.filter(word => word.entry?.entryKind === 'word').length);
+    expect(summary.phraseCount).toBe(words.filter(word => word.entry?.entryKind === 'phrase').length);
+  });
   it('retains recorded entryOrder, exact forms and every field used by filtering/sorting', () => {
     expect(ids(compact)).toEqual(ids(full));
     const projection = (word: typeof compact[number]) => ({
