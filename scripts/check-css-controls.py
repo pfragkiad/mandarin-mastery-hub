@@ -38,6 +38,24 @@ FIXTURE = r'''<!doctype html><meta charset="utf-8">
 <div id="role-button" data-ui-button style="--button-text-size:19px">
   Role action <button id="nested-button" data-ui-button>Independent action</button>
 </div>
+<div class="word-card" data-card-foot-step="1"><div class="word-card-bottom">
+  <button id="footer-step-one" data-ui-button>Trace</button>
+</div></div>
+<div class="word-card" data-card-foot-step="2"><div class="word-card-bottom">
+  <button id="footer-step-two" class="card-open-action" data-ui-button>Open</button>
+</div></div>
+<div class="word-card" data-card-head-step="2"><div class="word-card-bottom">
+  <button id="independent-footer" data-ui-button>Recall</button>
+</div></div>
+<div class="daily-hero-card"><div class="daily-hero-actions">
+  <button id="hero-action" data-ui-button>Trace</button>
+</div></div>
+<button id="readings-badge" class="more-readings-badge" data-ui-button>+2 readings</button>
+<div class="record-metadata-summary" style="font-size:13px">
+  <button id="metadata-trigger" class="record-metadata-trigger" data-ui-button>Facts</button>
+</div>
+<div style="font-size:16px"><button id="native-reading-trigger" class="reading-translation-trigger">Meaning</button></div>
+<button id="labelled-open" class="card-open-action card-open-labelled" data-ui-button>Open</button>
 <div id="probe"></div><pre id="result"></pre>
 <script>
 window.onload = () => {
@@ -85,6 +103,14 @@ window.onload = () => {
       check(`${theme}: role text override`, style('role-button').fontSize === '19px', style('role-button').fontSize);
       el('button').focus();
       check(`${theme}: focused Button text`, style('button').fontSize === '15px', style('button').fontSize);
+      for (const [id, expected] of [
+        ['footer-step-one', '14px'], ['footer-step-two', '13px'],
+        ['independent-footer', '15px'], ['hero-action', '15px'],
+        ['readings-badge', '15px'], ['metadata-trigger', '15px'],
+        ['native-reading-trigger', '16px'], ['labelled-open', '15px'],
+      ]) {
+        check(`${theme}: ${id} role text`, style(id).fontSize === expected, style(id).fontSize);
+      }
     }
     el('result').textContent = JSON.stringify({width: innerWidth, results});
   } catch (error) {

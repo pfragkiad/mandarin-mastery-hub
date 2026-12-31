@@ -3727,12 +3727,12 @@ html:root .library-page .filter-bar .search-field .search-modes { position: stat
 html:root { --ui-label-size: 13px; --ui-control-size: 15px; }
 /* Shared Button text contract, including linked/portalled controls. Set the role's
    --button-text-size on the control itself. Reset it on each Button so a nested
-   control cannot inherit another role's size. Keep priority and content exclusions:
+   control cannot inherit another role's size. Keep specificity/content exclusions:
    Hanzi tiles, font samples, stroke tabs and pair stamps own their typography.
-   The component's text utilities still supply line-height and primitive fallbacks.
-   R3 migrates the retained card/pill font-size overrides to this same property. */
+   Text utilities still supply line-height and primitive fallbacks. Fitted footer
+   roles set this property; ordinary actions and Button badges use its UI default. */
 html:root [data-ui-button] { --button-text-size: var(--ui-control-size); }
-html:root [data-ui-button]:not(.stroke-tab):not(.decomposition-glyph):not([data-font]):not(.form-pair-marker .word-hsk-id) { font-size: var(--button-text-size) !important; }
+html:root [data-ui-button]:not(.stroke-tab):not(.decomposition-glyph):not([data-font]):not(.form-pair-marker .word-hsk-id) { font-size: var(--button-text-size); }
 /* Height and text come from the shared footer-action role at the end of this file; this rule
    only keeps the trio wrapping instead of overflowing when the card is narrow. */
 html:root .daily-hero-actions [data-ui-button] { white-space: normal; text-align: center; }
@@ -6317,10 +6317,9 @@ html:root .word-card[data-card-head-step='2'] { --card-head-size: 13px; --card-h
    Same floors: 9px (Compact) / 13px (Comfortable); past that the button row wraps. */
 html:root .word-card[data-card-foot-step='1'] { --card-foot-size: 14px; }
 html:root .word-card[data-card-foot-step='2'] { --card-foot-size: 13px; }
-/* Comfortable forces every UI button's font with !important (html:root
-   [data-ui-button]), so the footer step answers in the same voice — scoped to the footer's own
-   controls, so the card face and its text are never touched. */
-html:root .word-card[data-card-foot-step] .word-card-bottom [data-ui-button] { font-size: var(--card-foot-size) !important; }
+/* Feed the footer's measured size into the shared Button text contract. This
+   changes only footer controls; header fitting and the record body stay independent. */
+html:root .word-card[data-card-foot-step] .word-card-bottom [data-ui-button] { --button-text-size: var(--card-foot-size); }
 
 /* Radical pill abbreviation: the full "Radical #N" label shows by default; when the card's top
    row is too narrow for it, useCardTopRowFit measured that the row wraps and that the
@@ -7431,7 +7430,6 @@ html:root :is(.etymology-section .etymology-text:not(.etymology-classical), .ety
   --grid-card-meaning-line: var(--card-meaning-line);
   --grid-card-speaker-size: 15px;
   --grid-card-rail-icon-size: 16px;
-  --grid-card-action-size: 13px;
   --grid-card-action-height: 26px;
   --grid-card-action-icon-size: 16px;
 }
@@ -7443,7 +7441,6 @@ html:root {
   --grid-card-mark-size: 15px;
   --grid-card-speaker-size: 17px;
   --grid-card-rail-icon-size: 18px;
-  --grid-card-action-size: 14px;
   --grid-card-action-height: 32px;
   --grid-card-action-icon-size: 18px;
 }
@@ -7579,15 +7576,9 @@ html:root .overview-discovery-row :is(.discovery-tile-count > span, .discovery-r
 }
 .overview-discovery-row .discovery-record-pinyin { flex-wrap: wrap; }
 
-/* The character-of-the-day hero takes the shared grid-card roles for its supporting text: the
-   eyebrow label uses the meta role and the Details/Trace/Recall trio uses the footer-action
-   role, so both follow Compact/Comfortable exactly like the library cards and Start's random
-   cards. The hero's own hanzi, reading and translation keep their large sizes — only these
-   supporting roles change here, plus the greeting's reading and the section's intro line.
-   The :is(a, button) suffix lifts this selector above the Comfortable button rule near the top
-   of the file, which otherwise forces its own !important size on every button. */
+/* Character-of-the-day actions keep the shared Button text size. Only their
+   height and icons take the grid-action role; the hero's record content is unchanged. */
 html:root .daily-hero-card .daily-hero-actions :is(a, button)[data-ui-button]:not(.card-open-action) {
-  font-size: var(--grid-card-action-size) !important;
   height: var(--grid-card-action-height);
   min-height: 0;
   padding-block: 0;
@@ -8334,7 +8325,7 @@ html:root .record-metadata-summary { display: flex; flex-wrap: nowrap; white-spa
 .record-metadata-summary > span + span::before { content: '·'; margin-right: 10px; color: var(--muted-foreground); }
 .record-metadata-summary .catalog-hsk-value { color: var(--hsk-level); }
 /* This inline disclosure shares the summary's text metrics, not the global control size. */
-html:root .record-metadata-summary button.record-metadata-trigger[data-ui-button] { flex: none; height: auto; min-height: 24px; padding: 0 2px; gap: 4px; font-size: inherit !important; line-height: inherit; font-weight: 400; color: var(--foreground); white-space: nowrap; }
+html:root .record-metadata-summary button.record-metadata-trigger[data-ui-button] { flex: none; height: auto; min-height: 24px; padding: 0 2px; gap: 4px; line-height: inherit; font-weight: 400; color: var(--foreground); white-space: nowrap; }
 html:root button.record-metadata-trigger > svg { width: 14px; height: 14px; transition: transform .15s; }
 .record-metadata-trigger > .is-open { transform: rotate(180deg); }
 html:root .record-metadata-drawer .catalog-facts { margin-top: 10px; }
@@ -8354,7 +8345,7 @@ html:root .more-readings-badge { flex: none; align-self: center; padding: 0 7px;
 
 /* All readings shares existing form tokens. Each exact reading has a pinyin/audio header
    beside its numbered meanings on wide forms and above them on narrow forms. */
-html:root button.more-readings-badge.more-readings-badge[data-ui-button] { height: auto; min-height: 0; padding: 2px 9px; font-size: var(--card-pill-size) !important; line-height: var(--card-pill-line); border-radius: var(--form-radius); }
+html:root button.more-readings-badge.more-readings-badge[data-ui-button] { height: auto; min-height: 0; padding: 2px 9px; line-height: var(--card-pill-line); border-radius: var(--form-radius); }
 .readings-form { --readings-action-size: 36px; --readings-form-inset: 18px; width: min(560px, calc(100vw - 32px)); max-height: min(75dvh, calc(var(--radix-popover-content-available-height, 75dvh) - 12px)); overflow-y: auto; overflow-x: hidden; scrollbar-gutter: stable; padding: var(--readings-form-inset); border-radius: var(--form-radius); background: var(--card); color: var(--foreground); box-shadow: var(--shadow-popover); container-type: inline-size; }
 /* The anchored popup keeps its natural height but takes the shared width variable, so the
    grip can widen it; the bottom sheet stays a full-width form with no grip. */
@@ -8397,7 +8388,7 @@ html:root button.more-readings-badge.more-readings-badge[data-ui-button] { heigh
 .readings-popup-list .reading-meaning-reading > .pinyin { display: flex; align-items: center; flex: none; width: var(--reading-pinyin-width, auto); min-height: var(--reading-row-height); white-space: nowrap; }
 .readings-popup-list .reading-single-sense { grid-column: 2; grid-row: 1; min-width: 0; display: grid; grid-template-columns: 3ch minmax(0, 1fr); gap: 12px; padding: calc((var(--reading-row-height) - 1lh) / 2) 0 calc((var(--reading-row-height) - 1lh) / 2) 8px; }
 /* The final fixed track shares the Close button's axis, even when preview text wraps. */
-html:root button.reading-translation-trigger.reading-translation-trigger { display: grid; grid-template-columns: minmax(0, 1fr) auto var(--readings-action-size); align-items: start; width: 100%; min-width: 0; height: auto; min-height: 0; padding: calc((var(--reading-row-height) - 1lh) / 2) 0 calc((var(--reading-row-height) - 1lh) / 2) 8px; gap: 8px; font-size: inherit !important; line-height: inherit; font-weight: inherit; text-align: left; white-space: normal; text-decoration: none; }
+html:root button.reading-translation-trigger.reading-translation-trigger { display: grid; grid-template-columns: minmax(0, 1fr) auto var(--readings-action-size); align-items: start; width: 100%; min-width: 0; height: auto; min-height: 0; padding: calc((var(--reading-row-height) - 1lh) / 2) 0 calc((var(--reading-row-height) - 1lh) / 2) 8px; gap: 8px; font-size: inherit; line-height: inherit; font-weight: inherit; text-align: left; white-space: normal; text-decoration: none; }
 .reading-translation-trigger > .reading-first-sense { min-width: 0; display: grid; grid-template-columns: 3ch minmax(0, 1fr); gap: 12px; }
 /* The count keeps one place on every row: its own track beside the chevron, centred on the
    first line. The closed preview is clamped so a long first sense never pushes it around. */
@@ -9305,7 +9296,7 @@ html:root .card-open-action.card-open-labelled {
   padding: 0 12px; gap: 8px; border-radius: var(--control-radius);
   border: 1px solid color-mix(in oklch, var(--primary) 70%, transparent);
   background: color-mix(in oklch, var(--primary) 14%, transparent); color: var(--primary);
-  font-size: var(--card-foot-size) !important;
+  --button-text-size: var(--card-foot-size);
   align-self: flex-end;
 }
 html:root .word-card:not(.record-row-card) > .word-card-bottom > .card-open-action .card-open-label,
