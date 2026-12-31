@@ -5,7 +5,7 @@ Planning baseline: `ad4d5ed69`, after the [CSS fixes and audit](css-component-au
 | Batch | Scope | Depends on | Rough effort, including checks | Status |
 | --- | --- | --- | --- | --- |
 | R1 | Remove unused UI scaffolding and then its exclusive dependencies | None | 20–40 minutes | Complete |
-| R4 | Make record practice explicitly embedded and remove its dormant presentation | None | 45–75 minutes | Planned |
+| R4 | Make record practice explicitly embedded and remove its dormant presentation | None | 45–75 minutes | Complete |
 | R2 | Establish shared Button text sizing; migrate ordinary controls | None | 30–45 minutes | Planned |
 | R3 | Migrate fitted card actions and compact badges to that sizing contract | R2 | 30–60 minutes | Planned |
 | R5 | Optionally extract practice presentation into focused components | R4 | 45–75 minutes if selected | Optional |
@@ -25,6 +25,8 @@ Completed in `f5c87b1db` (27 source files, 3,169 lines) and `02bd67b4e` (19 depe
 - **Done when:** retained imports resolve, relevant existing tests and the production build pass, and the dependency changes have no unrelated version churn. A smaller source tree is the outcome; bundle savings require measurement.
 
 **R4 — Narrow record practice to its supported contract**
+
+Completed in `f8d9603d1` (tests through real record owners) and `af6530abb` (required host and dormant-branch removal). See [R4 evidence and validation](component-refactor-r4.md): 194 tests, TypeScript, production build, 32 built-CSS checks and live card/navigation/resize checks pass. Live hand-drawn Recall remains unverified. R2 is next.
 
 - Scope: `StrokesPage` in `src/components/tutor/writing-practice.tsx`, its two embedded callers in `characters-page.tsx`/`word-card.tsx`, and `strokes-page.test.tsx`.
 - Review shared calculations, component keys and writer mounting before removing the unused branch. Fewer presentation branches do not by themselves prove that active practice is unaffected.
@@ -79,6 +81,7 @@ Completed in `f5c87b1db` (27 source files, 3,169 lines) and `02bd67b4e` (19 depe
 | Batch | Commit(s) | Validation and result |
 | --- | --- | --- |
 | R1 | `f5c87b1db`, `02bd67b4e` | Complete; [source/dependency evidence and checks](component-refactor-r1.md) |
-| R4, R2, R3 | — | Not started; next in recommended execution order |
+| R4 | `f8d9603d1`, `af6530abb` | Complete; [embedded-contract evidence and checks](component-refactor-r4.md); live hand-drawn Recall unverified |
+| R2, R3 | — | Not started; next in recommended execution order |
 | R5 | — | Optional; reassess after R4 |
 | R6 | — | Deferred; optional |
