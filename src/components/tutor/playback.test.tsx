@@ -18,7 +18,7 @@ vi.mock('hanzi-writer', () => ({ default: { create: (_node: unknown, _char: stri
   queueMicrotask(options.onLoadCharDataSuccess);
   return fake;
 } } }));
-vi.mock('./workspace', () => ({ useWorkspace: () => ({ theme: 'light', catalogVersion: 1, preferences: { slow: false }, setPreferences: () => {} }) }));
+vi.mock('./workspace', () => ({ useOptionalWorkspace: () => null, useWorkspace: () => ({ theme: 'light', catalogVersion: 1, preferences: { slow: false }, setPreferences: () => {} }) }));
 vi.mock('@/lib/audio', async importOriginal => ({
   ...await importOriginal<typeof import('@/lib/audio')>(),
   speakTts: vi.fn(),
@@ -753,8 +753,8 @@ it('the progress tile shows the next stroke glowing and fills its bar as strokes
   expect(tile()?.querySelector('.stroke-shape-current')).not.toBeNull();
   act(() => fake.quiz.mock.calls.at(-1)?.[0].onCorrectStroke({ strokeNum: 0, mistakesOnStroke: 0 }));
   expect(tile()?.getAttribute('aria-label')).toMatch(/^Next: stroke 2 of 3/);
-  expect(tile()?.querySelectorAll('.word-strip-progress.is-chunked > i').length).toBe(3);
-  expect(tile()?.querySelectorAll('.word-strip-progress > i.is-done').length).toBe(1);
+  expect(tile()?.querySelectorAll('.word-strip-progress.is-chunked > button').length).toBe(3);
+  expect(tile()?.querySelectorAll('.word-strip-progress > button.is-done').length).toBe(1);
   // Next stroke off hides only the picture: the title keeps the stroke you are on and the
   // sub-line switches from the next stroke to the one just completed, never "Preview hidden".
   const named = tile()?.querySelector('.stroke-pinyin')?.textContent;
@@ -794,13 +794,12 @@ it('a finished character shows its total accuracy on the tile instead of "done",
     quiz?.onCorrectStroke({ strokeNum: 2, mistakesOnStroke: 2 });
     quiz?.onComplete({ totalMistakes: 3 });
   });
-  // (100 + 75 + 50) / 3 = 75% → the brown "fair" band; the canvas line says only "Complete."
+  // (100 + 75 + 50) / 3 = 75% → the shared medium stroke band; the canvas line says "Complete."
   await waitFor(() => expect(tile()?.querySelector('.stroke-pinyin')?.textContent).toBe('75% accuracy (3 mistakes)'));
-  expect(tile()?.querySelector('.stroke-pinyin .accuracy-grade-fair')).not.toBeNull();
+  expect(tile()?.querySelector('.stroke-pinyin .stroke-grade-medium')).not.toBeNull();
   expect(screen.getByText('Complete.')).toBeInTheDocument();
   expect(screen.queryByText('Perfect!')).not.toBeInTheDocument();
-  // The completion word wears the same grade colour as the tile's score; the "start over" cue
-  // stays bold but uncoloured.
+  // The completion word retains its status grade; the "start over" cue stays bold but uncoloured.
   const status = document.querySelector('.writer-status');
   expect(status?.querySelector('.accuracy-grade-fair')?.textContent).toBe('Complete.');
   const cue = status?.querySelector('.writer-status-cue') as HTMLElement;
@@ -840,14 +839,16 @@ it('a single character\'s progress tile leads with its reading and speaker', asy
   expect(tile?.getAttribute('role')).toBe('group');
 });
 
-it('a character with no recorded reading keeps a plain progress readout', async () => {
+it('a character with no recorded reading keeps inspectable progress without a speaker', async () => {
   render(<WritingPractice character="我" mode="trace"/>);
   await waitFor(() => expect(document.querySelector('.stroke-progress-tile')).not.toBeNull());
   const tile = document.querySelector('.stroke-progress-tile');
   expect(tile?.querySelector('.stroke-progress-head .word-strip-pinyin')).toBeNull();
   expect(tile?.querySelector('.stroke-progress-head .stroke-progress-title')).toBeNull();
-  // No control inside, so the read-out stays a plain image label.
-  expect(tile?.getAttribute('role')).toBe('img');
+  expect(tile?.querySelector('.tile-speaker')).toBeNull();
+  expect(tile?.querySelectorAll('.word-strip-progress > button')).toHaveLength(3);
+  // Stroke inspection controls remain reachable even without a pronunciation control.
+  expect(tile?.getAttribute('role')).toBe('group');
 });
 
 it('while Play runs, the progress tile names the stroke being drawn even with the preview hidden', async () => {
