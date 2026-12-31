@@ -22,6 +22,7 @@ import re
 import time
 import urllib.request
 from fontTools.ttLib import TTFont
+from vocabulary_font_css import group_vocabulary_faces
 
 ROOT = Path(__file__).resolve().parents[1]
 FONT_DIR = ROOT / 'public/fonts/self-hosted'
@@ -180,7 +181,7 @@ def install():
     css = re.sub(re.escape(START) + r'[\s\S]*?' + re.escape(END) + r'\n?', '', css)
     css = replace_urls(css, sources, uploaded)
     css = expected_block(sources, uploaded) + '\n' + css
-    css_path.write_text(css, encoding='utf8')
+    css_path.write_text(group_vocabulary_faces(css), encoding='utf8')
 
     root_path = ROOT / 'src/routes/__root.tsx'
     root = root_path.read_text(encoding='utf8')

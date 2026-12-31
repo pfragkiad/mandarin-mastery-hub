@@ -7,6 +7,9 @@ they no longer request `fonts.googleapis.com` or `fonts.gstatic.com`.
 The installed block and all runtime faces are in [`src/fonts.css`](../../../src/fonts.css),
 imported by the layout stylesheet. `prepare` reads that font file, `install`
 updates it, and `check` checks both runtime stylesheets and the root shell.
+`install` also groups repeated Tutor Vocabulary URLs using the shared CSS helper,
+preserving all descriptors and per-character candidate priorities. It does not
+merge font binaries or remove original font pointers.
 
 `google-source.css` is the exact original Google stylesheet response, kept only
 as provenance for its family/style/weight declarations and Unicode ranges. It

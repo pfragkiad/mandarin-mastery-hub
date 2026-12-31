@@ -16,27 +16,10 @@ import time
 import urllib.parse
 import urllib.request
 from fontTools.ttLib import TTFont
+from vocabulary_font_css import group_vocabulary_faces, points, unicode_range
 
 ROOT = Path(__file__).resolve().parent.parent
 UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/130 Safari/537.36'}
-
-
-def points(value):
-    result = set()
-    for part in value.split(','):
-        ends = [int(x, 16) for x in part.strip()[2:].split('-')]
-        result.update(range(ends[0], ends[-1] + 1))
-    return result
-
-
-def unicode_range(values):
-    ranges = []
-    for point in sorted(values):
-        if ranges and point == ranges[-1][1] + 1:
-            ranges[-1][1] = point
-        else:
-            ranges.append([point, point])
-    return ', '.join(f'U+{a:X}' if a == b else f'U+{a:X}-{b:X}' for a, b in ranges)
 
 
 def fetch(url):
@@ -120,7 +103,7 @@ def extend(cache, label):
                         'allNewGlyphsVerified': True, 'slices': verified})
     if rules:
         addition = f'/* {label}: public font slices; new glyphs verified locally without text-subset requests. */\n' + '\n'.join(rules) + '\n'
-        css_path.write_text(addition + css, 'utf-8')
+        css_path.write_text(group_vocabulary_faces(addition + css), 'utf-8')
     return reports
 
 

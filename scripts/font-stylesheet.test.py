@@ -9,6 +9,7 @@ from pathlib import Path
 import tempfile
 import unittest
 from unittest.mock import patch
+from vocabulary_font_css import candidate_order, group_vocabulary_faces, vocabulary_faces
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -24,7 +25,74 @@ def canonical(raw):
     return raw.decode('utf8').replace('\r\n', '\n')
 
 
+def face(url, ranges, weight=400):
+    return ("@font-face { font-family: 'Tutor Vocabulary Kai'; "
+            f"src: url('{url}') format('woff2'); font-weight: {weight}; "
+            f"font-style: normal; font-display: swap; unicode-range: {ranges}; }}\n")
+
+
+class VocabularyGroupingTests(unittest.TestCase):
+    def test_grouping_preserves_complete_fallback_order_and_other_faces_in_both_checkouts(self):
+        unrelated = "/* source marker */\n@font-face { font-family: 'Other'; src: url('other.woff2'); }\n"
+        original = (unrelated + face('a.woff2', 'U+4E02, U+4E00') + face('b.woff2', 'U+4E03')
+                    + face('a.woff2', 'U+4E01') + face('c.woff2', 'U+4E00-4E03'))
+        for newline in ['\n', '\r\n']:
+            css = original.replace('\n', newline)
+            grouped = group_vocabulary_faces(css)
+            self.assertEqual(candidate_order(vocabulary_faces(css)), candidate_order(vocabulary_faces(grouped)))
+            self.assertEqual(len(vocabulary_faces(grouped)), 3)
+            self.assertIn('unicode-range: U+4E00-4E02;', grouped)
+            self.assertTrue(grouped.startswith(unrelated.replace('\n', newline)))
+            self.assertEqual(group_vocabulary_faces(grouped), grouped)
+            self.assertEqual(grouped.count('\r\n'), grouped.count('\n') if newline == '\r\n' else 0)
+
+    def test_intervening_overlap_cannot_silently_change_the_winner(self):
+        css = face('a.woff2', 'U+4E00') + face('b.woff2', 'U+4E00') + face('a.woff2', 'U+4E00')
+        with self.assertRaisesRegex(ValueError, 'candidate order'):
+            group_vocabulary_faces(css)
+
+    def test_same_url_with_different_descriptors_is_rejected(self):
+        css = face('a.woff2', 'U+4E00') + face('a.woff2', 'U+4E01', weight=500)
+        with self.assertRaisesRegex(ValueError, 'different descriptors'):
+            group_vocabulary_faces(css)
+
+
 class FontStylesheetTests(unittest.TestCase):
+    def test_vocabulary_extension_reads_grouped_ranges_without_re_requesting_existing_glyphs(self):
+        module = load('extend-vocabulary-fonts')
+        with tempfile.TemporaryDirectory() as directory, tempfile.TemporaryDirectory() as cache:
+            root = Path(directory)
+            (root / 'src/data/vocabulary').mkdir(parents=True)
+            (root / 'src/data/vocabulary/level-1.json').write_text('["学"]', encoding='utf8')
+            (root / 'src/fonts.css').write_bytes((ROOT / 'src/fonts.css').read_bytes())
+            with patch.object(module, 'ROOT', root), patch.object(module, 'fetch', side_effect=AssertionError('Unexpected font request')):
+                self.assertEqual(module.extend(Path(cache), 'Existing covered glyph'), [])
+
+    def test_vocabulary_extension_groups_a_new_range_for_an_existing_url(self):
+        from fontTools.ttLib import TTFont
+        import io
+        module = load('extend-vocabulary-fonts')
+        font_raw = (ROOT / 'public/fonts/pinyin-character-coverage/kai.woff2').read_bytes()
+        source_font = TTFont(io.BytesIO(font_raw))
+        first, second = sorted(source_font.getBestCmap())[:2]
+        source_font.close()
+        url = 'https://fonts.gstatic.com/recorded-test.woff2'
+        sheet = f"@font-face {{ src: url({url}); unicode-range: U+{first:X}, U+{second:X}; }}".encode()
+        with tempfile.TemporaryDirectory() as directory, tempfile.TemporaryDirectory() as cache:
+            root = Path(directory)
+            (root / 'src/data/vocabulary').mkdir(parents=True)
+            (root / 'src/data/vocabulary/level-1.json').write_text(chr(second), encoding='utf8')
+            css = face(url, f'U+{first:X}')
+            css += css.replace('Tutor Vocabulary Kai', 'Tutor Vocabulary Serif')
+            (root / 'src/fonts.css').write_text(css, encoding='utf8')
+            with patch.object(module, 'ROOT', root), patch.object(module, 'fetch', side_effect=lambda requested: font_raw if requested == url else sheet):
+                self.assertEqual(len(module.extend(Path(cache), 'New exact range')), 2)
+            grouped = vocabulary_faces((root / 'src/fonts.css').read_text(encoding='utf8'))
+            self.assertEqual(len(grouped), 2)
+            for record in grouped:
+                self.assertEqual(record.points, {first, second})
+                self.assertEqual(record.url, url)
+
     def test_self_host_install_preserves_faces_and_layout_in_both_checkouts(self):
         module = load('self-host-google-fonts')
         fonts = canonical((ROOT / 'src/fonts.css').read_bytes())

@@ -6,6 +6,14 @@ Runtime `@font-face` declarations and generated section markers live in
 in `styles.css`. Font builders/readers target `fonts.css`; coverage tests expand
 that local import in place. Font URLs, ranges and demand-driven loading stay intact.
 
+The two Tutor Vocabulary families each use 88 grouped URL declarations (formerly
+194 Kai / 130 Serif). `scripts/vocabulary_font_css.py --check` verifies sorted
+ranges and one rule per URL; `--write` performs grouping only if the complete
+candidate order stays identical. The vocabulary extender and self-hosted mirror
+apply it automatically. Historical section comments and per-addition font
+reports remain; grouped ranges can span those sections. No binaries are merged,
+and the 83 Kai URLs shared with the base LXGW WenKai TC family stay shared.
+
 Repository-owned CSS comparisons use UTF-8 with CRLF converted to LF only,
 preserving every other character and its order. Pinned upstream CSS, licences and
 font binaries retain original bytes and exact SHA-256 checksums. The font-specific

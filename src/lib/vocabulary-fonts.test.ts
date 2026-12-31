@@ -22,6 +22,23 @@ function coverage(family: string): Set<number> {
 const hanzi = [...new Set(Array.from(vocabulary).filter(c => /\p{Script=Han}/u.test(c)))];
 
 describe('vocabulary font subsets', () => {
+  it('groups each recorded URL once per family with sorted, disjoint ranges', () => {
+    for (const family of ['Tutor Vocabulary Kai', 'Tutor Vocabulary Serif']) {
+      const faces = [...css.matchAll(new RegExp(`@font-face \\{ font-family: '${family}';([^}]+)\\}`, 'g'))];
+      const urls = faces.map(face => face[1]!.match(/url\(['"]?([^'"\)]+)/)![1]!);
+      expect(new Set(urls).size).toBe(urls.length);
+      for (const face of faces) {
+        let previous = -1;
+        const ranges = face[1]!.match(/unicode-range:\s*([^;]+);/)![1]!;
+        for (const part of ranges.split(',')) {
+          const [a, b] = part.trim().slice(2).split('-').map(value => parseInt(value, 16));
+          expect(a!).toBeGreaterThan(previous);
+          expect(b ?? a!).toBeGreaterThanOrEqual(a!);
+          previous = b ?? a!;
+        }
+      }
+    }
+  });
   for (const family of ['Tutor Vocabulary Kai', 'Tutor Vocabulary Serif']) {
     it(`${family} covers every Words/Phrases character (rerun scripts/build-vocabulary-fonts.py if not)`, () => {
       const covered = coverage(family);
