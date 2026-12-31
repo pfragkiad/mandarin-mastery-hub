@@ -856,5 +856,13 @@
     "deployedOrigin": "Current public/preview URL requested; repository homepage and connected document session unavailable",
     "cdnFonts": "Prior 16-URL recheck returned 403 at sample origin; authenticated correct-origin verification remains open",
     "manualRecall": "No drawing simulated; owner hand-drawn native acceptance/completion and hidden completed-character Reset all check remain open"
+  },
+  "followup": {
+    "report": "frontend-loading-batch-1.md",
+    "publishedOrigin": "https://mandarin-character-joy.lovable.app",
+    "cdnVerification": "All 16 URLs now return valid WOFF2 responses with correct sizes; all 11 recorded manifest hash/cmap bindings match. Legacy observed hashes remain observations.",
+    "effectivePrimaryMissingHanPointsPerFamily": 3039,
+    "cssOnlyPrimaryMissingHanPointsPerFamily": 2665,
+    "manualRecall": "Still requires owner hand-drawn native acceptance/completion checks; no drawing simulated."
   }
 }

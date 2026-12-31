@@ -28,4 +28,3 @@ export function drawingSearch(search: Record<string, unknown>): DrawingSearch {
     ...(kind === 'Words' && (search['rank'] === 'subtlex' || search['rank'] === 'chipola') ? { rank: search['rank'] } : {}),
     ...(search['saved'] === true || search['saved'] === '1' ? { saved: true } : {}) };
 }
-

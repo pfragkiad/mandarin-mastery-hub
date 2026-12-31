@@ -1,0 +1,933 @@
+{
+  "baselineCommit": "05641acdc",
+  "checkedUtc": "2026-12-31T15:33:08.360270+00:00",
+  "liveOrigin": "https://mandarin-character-joy.lovable.app",
+  "liveBuildVerification": {
+    "cssFile": "styles-CVd36l00.css",
+    "cssBytes": 1670333,
+    "servedCssByteIdenticalToBaselineLocalBuild": true
+  },
+  "liveMethod": {
+    "freshContextPerCase": true,
+    "httpCacheDisabled": true,
+    "serviceWorkersBypassed": true,
+    "responseSubstitution": false,
+    "throttling": false,
+    "viewport": [
+      1280,
+      1000
+    ],
+    "byteMetric": "CDP loadingFinished encodedDataLength including recorded response headers; single-run observations, not timing budgets"
+  },
+  "liveColdLoads": [
+    {
+      "case": "home-device",
+      "route": "/",
+      "preferences": {
+        "font": "handwritten",
+        "handwrittenFontSource": "device"
+      },
+      "status": 200,
+      "requestCount": 130,
+      "recordedResponseBytes": 11277331,
+      "byType": {
+        "Document": {
+          "requests": 1,
+          "wireBytes": 12826,
+          "errors": 0
+        },
+        "Stylesheet": {
+          "requests": 1,
+          "wireBytes": 404248,
+          "errors": 0
+        },
+        "Script": {
+          "requests": 91,
+          "wireBytes": 1370981,
+          "errors": 0
+        },
+        "Font": {
+          "requests": 9,
+          "wireBytes": 304092,
+          "errors": 0
+        },
+        "Fetch": {
+          "requests": 27,
+          "wireBytes": 9164802,
+          "errors": 0
+        },
+        "Other": {
+          "requests": 1,
+          "wireBytes": 20382,
+          "errors": 0
+        }
+      },
+      "pageErrors": [],
+      "largestSuccessfulResponses": [
+        {
+          "path": "/data/usage-order.json",
+          "bytes": 917503,
+          "encoding": "gzip"
+        },
+        {
+          "path": "/data/vocabulary/level-7-part-3.json",
+          "bytes": 911015,
+          "encoding": "gzip"
+        },
+        {
+          "path": "/data/vocabulary/level-7-part-1.json",
+          "bytes": 867494,
+          "encoding": "gzip"
+        },
+        {
+          "path": "/data/vocabulary/level-5.json",
+          "bytes": 842166,
+          "encoding": "gzip"
+        },
+        {
+          "path": "/data/catalog.json",
+          "bytes": 828408,
+          "encoding": "gzip"
+        }
+      ]
+    },
+    {
+      "case": "vocabulary-device",
+      "route": "/vocabulary?tab=word",
+      "preferences": {
+        "font": "handwritten",
+        "handwrittenFontSource": "device"
+      },
+      "status": 200,
+      "requestCount": 122,
+      "recordedResponseBytes": 12374328,
+      "byType": {
+        "Document": {
+          "requests": 1,
+          "wireBytes": 10148,
+          "errors": 0
+        },
+        "Stylesheet": {
+          "requests": 1,
+          "wireBytes": 405739,
+          "errors": 0
+        },
+        "Script": {
+          "requests": 83,
+          "wireBytes": 1210917,
+          "errors": 0
+        },
+        "Font": {
+          "requests": 8,
+          "wireBytes": 263042,
+          "errors": 0
+        },
+        "Fetch": {
+          "requests": 28,
+          "wireBytes": 10464105,
+          "errors": 0
+        },
+        "Other": {
+          "requests": 1,
+          "wireBytes": 20377,
+          "errors": 0
+        }
+      },
+      "pageErrors": [],
+      "largestSuccessfulResponses": [
+        {
+          "path": "/data/usage-order.json",
+          "bytes": 917560,
+          "encoding": "gzip"
+        },
+        {
+          "path": "/data/vocabulary/level-7-part-3.json",
+          "bytes": 910846,
+          "encoding": "gzip"
+        },
+        {
+          "path": "/data/word-frequency.json",
+          "bytes": 878598,
+          "encoding": "gzip"
+        },
+        {
+          "path": "/data/vocabulary/level-7-part-1.json",
+          "bytes": 867429,
+          "encoding": "gzip"
+        },
+        {
+          "path": "/data/vocabulary/level-5.json",
+          "bytes": 842242,
+          "encoding": "gzip"
+        }
+      ]
+    },
+    {
+      "case": "vocabulary-web",
+      "route": "/vocabulary?tab=word",
+      "preferences": {
+        "font": "handwritten",
+        "handwrittenFontSource": "web"
+      },
+      "status": 200,
+      "requestCount": 129,
+      "recordedResponseBytes": 12874608,
+      "byType": {
+        "Document": {
+          "requests": 1,
+          "wireBytes": 10048,
+          "errors": 0
+        },
+        "Stylesheet": {
+          "requests": 1,
+          "wireBytes": 405705,
+          "errors": 0
+        },
+        "Script": {
+          "requests": 83,
+          "wireBytes": 1209980,
+          "errors": 0
+        },
+        "Font": {
+          "requests": 15,
+          "wireBytes": 764034,
+          "errors": 0
+        },
+        "Fetch": {
+          "requests": 28,
+          "wireBytes": 10464461,
+          "errors": 0
+        },
+        "Other": {
+          "requests": 1,
+          "wireBytes": 20380,
+          "errors": 0
+        }
+      },
+      "pageErrors": [],
+      "largestSuccessfulResponses": [
+        {
+          "path": "/data/usage-order.json",
+          "bytes": 917561,
+          "encoding": "gzip"
+        },
+        {
+          "path": "/data/vocabulary/level-7-part-3.json",
+          "bytes": 910853,
+          "encoding": "gzip"
+        },
+        {
+          "path": "/data/word-frequency.json",
+          "bytes": 878645,
+          "encoding": "gzip"
+        },
+        {
+          "path": "/data/vocabulary/level-7-part-1.json",
+          "bytes": 867374,
+          "encoding": "gzip"
+        },
+        {
+          "path": "/data/vocabulary/level-5.json",
+          "bytes": 842178,
+          "encoding": "gzip"
+        }
+      ]
+    },
+    {
+      "case": "vocabulary-print",
+      "route": "/vocabulary?tab=word",
+      "preferences": {
+        "font": "print",
+        "handwrittenFontSource": "device"
+      },
+      "status": 200,
+      "requestCount": 132,
+      "recordedResponseBytes": 13020130,
+      "byType": {
+        "Document": {
+          "requests": 1,
+          "wireBytes": 10088,
+          "errors": 0
+        },
+        "Stylesheet": {
+          "requests": 1,
+          "wireBytes": 404635,
+          "errors": 0
+        },
+        "Script": {
+          "requests": 83,
+          "wireBytes": 1209368,
+          "errors": 0
+        },
+        "Font": {
+          "requests": 18,
+          "wireBytes": 912606,
+          "errors": 0
+        },
+        "Fetch": {
+          "requests": 28,
+          "wireBytes": 10463054,
+          "errors": 0
+        },
+        "Other": {
+          "requests": 1,
+          "wireBytes": 20379,
+          "errors": 0
+        }
+      },
+      "pageErrors": [],
+      "largestSuccessfulResponses": [
+        {
+          "path": "/data/usage-order.json",
+          "bytes": 917578,
+          "encoding": "gzip"
+        },
+        {
+          "path": "/data/vocabulary/level-7-part-3.json",
+          "bytes": 911228,
+          "encoding": "gzip"
+        },
+        {
+          "path": "/data/word-frequency.json",
+          "bytes": 878571,
+          "encoding": "gzip"
+        },
+        {
+          "path": "/data/vocabulary/level-7-part-1.json",
+          "bytes": 867405,
+          "encoding": "gzip"
+        },
+        {
+          "path": "/data/vocabulary/level-5.json",
+          "bytes": 842239,
+          "encoding": "gzip"
+        }
+      ]
+    },
+    {
+      "case": "characters-device",
+      "route": "/characters?tab=Characters",
+      "preferences": {
+        "font": "handwritten",
+        "handwrittenFontSource": "device"
+      },
+      "status": 200,
+      "requestCount": 111,
+      "recordedResponseBytes": 4315207,
+      "byType": {
+        "Document": {
+          "requests": 1,
+          "wireBytes": 10044,
+          "errors": 0
+        },
+        "Stylesheet": {
+          "requests": 1,
+          "wireBytes": 404239,
+          "errors": 0
+        },
+        "Script": {
+          "requests": 83,
+          "wireBytes": 1224914,
+          "errors": 0
+        },
+        "Font": {
+          "requests": 8,
+          "wireBytes": 263064,
+          "errors": 0
+        },
+        "Fetch": {
+          "requests": 17,
+          "wireBytes": 2392550,
+          "errors": 0
+        },
+        "Other": {
+          "requests": 1,
+          "wireBytes": 20396,
+          "errors": 0
+        }
+      },
+      "pageErrors": [],
+      "largestSuccessfulResponses": [
+        {
+          "path": "/data/usage-order.json",
+          "bytes": 917570,
+          "encoding": "gzip"
+        },
+        {
+          "path": "/data/catalog.json",
+          "bytes": 827822,
+          "encoding": "gzip"
+        },
+        {
+          "path": "/assets/styles-CVd36l00.css",
+          "bytes": 404239,
+          "encoding": "gzip"
+        },
+        {
+          "path": "/assets/lesson-curricula-BxZIGYbr.js",
+          "bytes": 341163,
+          "encoding": "gzip"
+        },
+        {
+          "path": "/assets/mandarin-BMFrmTpr.js",
+          "bytes": 297922,
+          "encoding": "gzip"
+        }
+      ]
+    },
+    {
+      "case": "character-recall",
+      "route": "/characters?tab=Characters&id=Characters%3A%E5%AD%A6&card=practice&mode=recall",
+      "preferences": {
+        "font": "handwritten",
+        "handwrittenFontSource": "device"
+      },
+      "status": 200,
+      "requestCount": 133,
+      "recordedResponseBytes": 9366076,
+      "byType": {
+        "Document": {
+          "requests": 1,
+          "wireBytes": 10021,
+          "errors": 0
+        },
+        "Stylesheet": {
+          "requests": 1,
+          "wireBytes": 405680,
+          "errors": 0
+        },
+        "Script": {
+          "requests": 86,
+          "wireBytes": 1450819,
+          "errors": 0
+        },
+        "Font": {
+          "requests": 9,
+          "wireBytes": 294721,
+          "errors": 0
+        },
+        "Fetch": {
+          "requests": 35,
+          "wireBytes": 7184457,
+          "errors": 0
+        },
+        "Other": {
+          "requests": 1,
+          "wireBytes": 20378,
+          "errors": 0
+        }
+      },
+      "pageErrors": [],
+      "largestSuccessfulResponses": [
+        {
+          "path": "/data/usage-order.json",
+          "bytes": 917370,
+          "encoding": "gzip"
+        },
+        {
+          "path": "/data/vocabulary/level-7-part-3.json",
+          "bytes": 911076,
+          "encoding": "gzip"
+        },
+        {
+          "path": "/data/word-frequency.json",
+          "bytes": 878497,
+          "encoding": "gzip"
+        },
+        {
+          "path": "/data/catalog.json",
+          "bytes": 828703,
+          "encoding": "gzip"
+        },
+        {
+          "path": "/data/vocabulary/level-7-part-2.json",
+          "bytes": 813918,
+          "encoding": "gzip"
+        }
+      ]
+    }
+  ],
+  "cdnVerification": {
+    "origin": "https://mandarin-character-joy.lovable.app",
+    "checkedUtc": "2026-12-31T15:13:54.108260+00:00",
+    "results": [
+      {
+        "file": "kai-39.woff2",
+        "url": "/__l5e/assets-v1/076013f1-8eeb-4c88-85e6-07046023c3bf/kai-39.woff2",
+        "pointer": "public\\fonts\\wenkai-coverage\\kai-39.woff2.asset.json",
+        "status": 200,
+        "mime": "font/woff2",
+        "encoding": null,
+        "bytes": 39664,
+        "expectedBytes": 39664,
+        "sizeMatches": true,
+        "woff2Header": true,
+        "sha256": "e34432dc7fd9b4e26533da4f077e7e57fde0b69f42702f3b943e9f7626e078a4",
+        "cmapPoints": 100,
+        "weightClass": 400,
+        "familyName": "Tutor Kai Coverage",
+        "recordedSha256Matches": true,
+        "recordedCmapMatches": true,
+        "sameBytesAsPriorVerifiedFetch": true
+      },
+      {
+        "file": "kai-extras-radicals.woff2",
+        "url": "/__l5e/assets-v1/2a02cc76-974b-4bc4-b0b5-ac378a9ed9fe/kai-extras-radicals.woff2",
+        "pointer": "src\\assets\\fonts\\kai-extras-radicals.woff2.asset.json",
+        "status": 200,
+        "mime": "font/woff2",
+        "encoding": null,
+        "bytes": 59448,
+        "expectedBytes": 59448,
+        "sizeMatches": true,
+        "woff2Header": true,
+        "sha256": "c07255d22bfea2073e71b2280d0142e18ef5f9d9453fa33097438dfcee2c8e18",
+        "cmapPoints": 354,
+        "weightClass": 400,
+        "familyName": "LXGW WenKai TC",
+        "sameBytesAsPriorVerifiedFetch": true
+      },
+      {
+        "file": "vocabulary-kai.woff2",
+        "url": "/__l5e/assets-v1/c557a6d0-b61a-49b0-be99-8839c1d18839/vocabulary-kai.woff2",
+        "pointer": "src\\assets\\fonts\\vocabulary-kai.woff2.asset.json",
+        "status": 200,
+        "mime": "font/woff2",
+        "encoding": null,
+        "bytes": 161036,
+        "expectedBytes": 161036,
+        "sizeMatches": true,
+        "woff2Header": true,
+        "sha256": "f10ddd0c9d84c6d04f285d2e12ac081e7f4f05e4fd551128ab266e625ba35d87",
+        "cmapPoints": 490,
+        "weightClass": 400,
+        "familyName": "LXGW WenKai TC",
+        "sameBytesAsPriorVerifiedFetch": true
+      },
+      {
+        "file": "kai-28.woff2",
+        "url": "/__l5e/assets-v1/e63f4d9a-c470-4cff-b02f-19a7c836eeee/kai-28.woff2",
+        "pointer": "public\\fonts\\wenkai-coverage\\kai-28.woff2.asset.json",
+        "status": 200,
+        "mime": "font/woff2",
+        "encoding": null,
+        "bytes": 39612,
+        "expectedBytes": 39612,
+        "sizeMatches": true,
+        "woff2Header": true,
+        "sha256": "eba27058da44c110111992044aee823d651e10cc398a622598c01cb7fd6b4583",
+        "cmapPoints": 100,
+        "weightClass": 400,
+        "familyName": "Tutor Kai Coverage",
+        "recordedSha256Matches": true,
+        "recordedCmapMatches": true,
+        "sameBytesAsPriorVerifiedFetch": true
+      },
+      {
+        "file": "kai-04.woff2",
+        "url": "/__l5e/assets-v1/bdd28ab6-d0c1-449a-b886-23f871cb1087/kai-04.woff2",
+        "pointer": "public\\fonts\\wenkai-coverage\\kai-04.woff2.asset.json",
+        "status": 200,
+        "mime": "font/woff2",
+        "encoding": null,
+        "bytes": 37992,
+        "expectedBytes": 37992,
+        "sizeMatches": true,
+        "woff2Header": true,
+        "sha256": "ec563dd3b9bb2af25b6579a6a5dcdcbe3ae4fc30b310ca8fd045629e85b88544",
+        "cmapPoints": 100,
+        "weightClass": 400,
+        "familyName": "Tutor Kai Coverage",
+        "recordedSha256Matches": true,
+        "recordedCmapMatches": true,
+        "sameBytesAsPriorVerifiedFetch": true
+      },
+      {
+        "file": "sans-1-11.woff2",
+        "url": "/__l5e/assets-v1/2d4e34ee-6601-4449-8ec4-55256657917c/sans-1-11.woff2",
+        "pointer": "public\\fonts\\style-coverage\\sans-1-11.woff2.asset.json",
+        "status": 200,
+        "mime": "font/woff2",
+        "encoding": null,
+        "bytes": 19060,
+        "expectedBytes": 19060,
+        "sizeMatches": true,
+        "woff2Header": true,
+        "sha256": "df3b56fcb47437af5827a21445fa2f7239693fbb99245fc7a1f3feca10f08bad",
+        "cmapPoints": 100,
+        "weightClass": 400,
+        "familyName": "Tutor Sans Coverage",
+        "recordedSha256Matches": true,
+        "recordedCmapMatches": true,
+        "sameBytesAsPriorVerifiedFetch": true
+      },
+      {
+        "file": "sans-0-31.woff2",
+        "url": "/__l5e/assets-v1/f6514642-21fa-4dea-bd80-3eed492612dc/sans-0-31.woff2",
+        "pointer": "public\\fonts\\style-coverage\\sans-0-31.woff2.asset.json",
+        "status": 200,
+        "mime": "font/woff2",
+        "encoding": null,
+        "bytes": 21524,
+        "expectedBytes": 21524,
+        "sizeMatches": true,
+        "woff2Header": true,
+        "sha256": "89cfe8bd7464b8fa6a1b232604e8c15893e2fbde2d189b9c86ab05d6ef0f79b9",
+        "cmapPoints": 100,
+        "weightClass": 400,
+        "familyName": "Tutor Sans Coverage",
+        "recordedSha256Matches": true,
+        "recordedCmapMatches": true,
+        "sameBytesAsPriorVerifiedFetch": true
+      },
+      {
+        "file": "sans-0-04.woff2",
+        "url": "/__l5e/assets-v1/46512f4b-2cef-4caa-a0e2-d72876e76cac/sans-0-04.woff2",
+        "pointer": "public\\fonts\\style-coverage\\sans-0-04.woff2.asset.json",
+        "status": 200,
+        "mime": "font/woff2",
+        "encoding": null,
+        "bytes": 24040,
+        "expectedBytes": 24040,
+        "sizeMatches": true,
+        "woff2Header": true,
+        "sha256": "7aecfd60c33bf8fbe28b19c459b10613504289ad603d5a642d47fa691d9da8c5",
+        "cmapPoints": 100,
+        "weightClass": 400,
+        "familyName": "Tutor Sans Coverage",
+        "recordedSha256Matches": true,
+        "recordedCmapMatches": true,
+        "sameBytesAsPriorVerifiedFetch": true
+      },
+      {
+        "file": "sans-1-02.woff2",
+        "url": "/__l5e/assets-v1/999fe843-4671-4a91-8bba-0238bd1662f2/sans-1-02.woff2",
+        "pointer": "public\\fonts\\style-coverage\\sans-1-02.woff2.asset.json",
+        "status": 200,
+        "mime": "font/woff2",
+        "encoding": null,
+        "bytes": 14148,
+        "expectedBytes": 14148,
+        "sizeMatches": true,
+        "woff2Header": true,
+        "sha256": "6402dba6421244fac0fc4d964e8f5e92abb75d0576e4e1890a9ad44108e613da",
+        "cmapPoints": 100,
+        "weightClass": 400,
+        "familyName": "Tutor Sans Coverage",
+        "recordedSha256Matches": true,
+        "recordedCmapMatches": true,
+        "sameBytesAsPriorVerifiedFetch": true
+      },
+      {
+        "file": "sans-extras-radicals.woff2",
+        "url": "/__l5e/assets-v1/57d5103f-241a-4d96-aebc-7195460dad07/sans-extras-radicals.woff2",
+        "pointer": "src\\assets\\fonts\\sans-extras-radicals.woff2.asset.json",
+        "status": 200,
+        "mime": "font/woff2",
+        "encoding": null,
+        "bytes": 33008,
+        "expectedBytes": 33008,
+        "sizeMatches": true,
+        "woff2Header": true,
+        "sha256": "5f7579faa3706e9045ce352cdeca41155e96dd607f2e63f13fdf5cebb4570482",
+        "cmapPoints": 350,
+        "weightClass": 400,
+        "familyName": "Noto Sans SC Thin",
+        "sameBytesAsPriorVerifiedFetch": true
+      },
+      {
+        "file": "vocabulary-serif.woff2",
+        "url": "/__l5e/assets-v1/54481cad-35a4-4e49-9d04-bb395d63c936/vocabulary-serif.woff2",
+        "pointer": "src\\assets\\fonts\\vocabulary-serif.woff2.asset.json",
+        "status": 200,
+        "mime": "font/woff2",
+        "encoding": null,
+        "bytes": 84532,
+        "expectedBytes": 84532,
+        "sizeMatches": true,
+        "woff2Header": true,
+        "sha256": "e8e893db2c422e42f7c357fa8472005b57a23523cbf015fd744becaa3cb5dcad",
+        "cmapPoints": 364,
+        "weightClass": 400,
+        "familyName": "Noto Serif SC ExtraLight",
+        "sameBytesAsPriorVerifiedFetch": true
+      },
+      {
+        "file": "serif-5-02.woff2",
+        "url": "/__l5e/assets-v1/85f3fd80-9559-4e19-b286-7c5018ad6b84/serif-5-02.woff2",
+        "pointer": "public\\fonts\\style-coverage\\serif-5-02.woff2.asset.json",
+        "status": 200,
+        "mime": "font/woff2",
+        "encoding": null,
+        "bytes": 34556,
+        "expectedBytes": 34556,
+        "sizeMatches": true,
+        "woff2Header": true,
+        "sha256": "343b79daa2578b98f2a29c33350c93497c1c18169511b7895746dbb6960c52b1",
+        "cmapPoints": 100,
+        "weightClass": 500,
+        "familyName": "Tutor Serif Coverage",
+        "recordedSha256Matches": true,
+        "recordedCmapMatches": true,
+        "sameBytesAsPriorVerifiedFetch": true
+      },
+      {
+        "file": "serif-3-32.woff2",
+        "url": "/__l5e/assets-v1/e896845a-8195-4be3-b648-a9a9fd7d7693/serif-3-32.woff2",
+        "pointer": "public\\fonts\\style-coverage\\serif-3-32.woff2.asset.json",
+        "status": 200,
+        "mime": "font/woff2",
+        "encoding": null,
+        "bytes": 34128,
+        "expectedBytes": 34128,
+        "sizeMatches": true,
+        "woff2Header": true,
+        "sha256": "e23e40966b6c5013f3ca980289c42f9ef1ae812c77b0b032e02e9e0d0837e917",
+        "cmapPoints": 100,
+        "weightClass": 400,
+        "familyName": "Tutor Serif Coverage",
+        "recordedSha256Matches": true,
+        "recordedCmapMatches": true,
+        "sameBytesAsPriorVerifiedFetch": true
+      },
+      {
+        "file": "serif-3-04.woff2",
+        "url": "/__l5e/assets-v1/d8742a8d-c270-4c53-838d-4b2ce58a906c/serif-3-04.woff2",
+        "pointer": "public\\fonts\\style-coverage\\serif-3-04.woff2.asset.json",
+        "status": 200,
+        "mime": "font/woff2",
+        "encoding": null,
+        "bytes": 37460,
+        "expectedBytes": 37460,
+        "sizeMatches": true,
+        "woff2Header": true,
+        "sha256": "80d50c3b9e0b867608327f0304115439d0de31dd3215b410b5dd2bef5fdef114",
+        "cmapPoints": 100,
+        "weightClass": 400,
+        "familyName": "Tutor Serif Coverage",
+        "recordedSha256Matches": true,
+        "recordedCmapMatches": true,
+        "sameBytesAsPriorVerifiedFetch": true
+      },
+      {
+        "file": "serif-3-46.woff2",
+        "url": "/__l5e/assets-v1/82adbfa0-52dd-4a2d-89b2-39fb32fdf619/serif-3-46.woff2",
+        "pointer": "public\\fonts\\style-coverage\\serif-3-46.woff2.asset.json",
+        "status": 200,
+        "mime": "font/woff2",
+        "encoding": null,
+        "bytes": 27180,
+        "expectedBytes": 27180,
+        "sizeMatches": true,
+        "woff2Header": true,
+        "sha256": "2b24c65bfb7ae8788ab62db43d48938db6587593f531dd2d4a2716d4c56c2e97",
+        "cmapPoints": 100,
+        "weightClass": 400,
+        "familyName": "Tutor Serif Coverage",
+        "recordedSha256Matches": true,
+        "recordedCmapMatches": true,
+        "sameBytesAsPriorVerifiedFetch": true
+      },
+      {
+        "file": "serif-extras-radicals.woff2",
+        "url": "/__l5e/assets-v1/df6d3e79-d9ff-45e3-a8f1-8343bda924cc/serif-extras-radicals.woff2",
+        "pointer": "src\\assets\\fonts\\serif-extras-radicals.woff2.asset.json",
+        "status": 200,
+        "mime": "font/woff2",
+        "encoding": null,
+        "bytes": 41952,
+        "expectedBytes": 41952,
+        "sizeMatches": true,
+        "woff2Header": true,
+        "sha256": "9030afdab07835125d9297d2e778dab80f651a954e41c5c8b0962ef6d3aeb445",
+        "cmapPoints": 350,
+        "weightClass": 400,
+        "familyName": "Noto Serif SC ExtraLight",
+        "sameBytesAsPriorVerifiedFetch": true
+      }
+    ]
+  },
+  "effectiveVocabularyCoverage": [
+    {
+      "family": "Tutor Vocabulary Kai",
+      "declaredOnlyMissing": 2665,
+      "effectivePrimaryMissing": 3039,
+      "declaredButNoPrimaryCmap": 374,
+      "mismatchingFaces": [
+        {
+          "file": "vocabulary-kai.woff2",
+          "declaredPoints": 2752,
+          "actualCmapPoints": 490,
+          "declaredPointsOutsideCmap": 2400
+        }
+      ]
+    },
+    {
+      "family": "Tutor Vocabulary Serif",
+      "declaredOnlyMissing": 2665,
+      "effectivePrimaryMissing": 3039,
+      "declaredButNoPrimaryCmap": 374,
+      "mismatchingFaces": [
+        {
+          "file": "vocabulary-serif.woff2",
+          "declaredPoints": 2752,
+          "actualCmapPoints": 364,
+          "declaredPointsOutsideCmap": 2400
+        }
+      ]
+    }
+  ],
+  "dataLoadingBatch": {
+    "sharedLessonMetadataRawBytes": [
+      2580435,
+      418703
+    ],
+    "separateReferenceTableRawBytes": 2224083,
+    "lessonCount": 347,
+    "originalSummaryObjectsReconstructExactly": true,
+    "sourceLessonsAndPublicLessonMirrorsChanged": false,
+    "sharedChunk": {
+      "rawBytes": [
+        2757510,
+        595427
+      ],
+      "gzip6Bytes": [
+        339619,
+        114663
+      ],
+      "brotli5Bytes": [
+        232437,
+        98326
+      ]
+    },
+    "localMethod": "Same compiled-worker measurement adapter as the baseline audit; static text Brotli q5, HTML identity, unavailable uploaded fonts explicitly HTTP 503; local comparisons only",
+    "localColdLoadComparisons": [
+      {
+        "case": "home-device",
+        "scriptResponseBytesBefore": 1221866,
+        "scriptResponseBytesAfter": 1086093,
+        "bytesSaved": 135773,
+        "referenceChunkRequests": 0,
+        "dataFetchUrlSetsIdentical": true,
+        "pageErrors": []
+      },
+      {
+        "case": "vocabulary-device",
+        "scriptResponseBytesBefore": 1065759,
+        "scriptResponseBytesAfter": 929995,
+        "bytesSaved": 135764,
+        "referenceChunkRequests": 0,
+        "dataFetchUrlSetsIdentical": true,
+        "pageErrors": []
+      },
+      {
+        "case": "vocabulary-web",
+        "scriptResponseBytesBefore": 1065759,
+        "scriptResponseBytesAfter": 929995,
+        "bytesSaved": 135764,
+        "referenceChunkRequests": 0,
+        "dataFetchUrlSetsIdentical": true,
+        "pageErrors": []
+      },
+      {
+        "case": "vocabulary-print",
+        "scriptResponseBytesBefore": 1065759,
+        "scriptResponseBytesAfter": 929995,
+        "bytesSaved": 135764,
+        "referenceChunkRequests": 0,
+        "dataFetchUrlSetsIdentical": true,
+        "pageErrors": []
+      },
+      {
+        "case": "characters-device",
+        "scriptResponseBytesBefore": 1192352,
+        "scriptResponseBytesAfter": 1056574,
+        "bytesSaved": 135778,
+        "referenceChunkRequests": 0,
+        "dataFetchUrlSetsIdentical": true,
+        "pageErrors": []
+      },
+      {
+        "case": "character-recall",
+        "scriptResponseBytesBefore": 1080448,
+        "scriptResponseBytesAfter": 944670,
+        "bytesSaved": 135778,
+        "referenceChunkRequests": 0,
+        "dataFetchUrlSetsIdentical": true,
+        "pageErrors": []
+      }
+    ],
+    "consumerBrowserChecks": [
+      {
+        "name": "lesson",
+        "status": 200,
+        "referenceRequests": 1,
+        "errors": [],
+        "title": "次 · Talking About Times & Occasions · Mandarin Tutor",
+        "lessonLinks": [],
+        "startButtons": [],
+        "hasLesson": true
+      },
+      {
+        "name": "flashcards",
+        "status": 200,
+        "referenceRequests": 1,
+        "errors": [],
+        "title": "Flashcards · Mandarin Tutor",
+        "lessonLinks": [],
+        "startButtons": [
+          {
+            "label": "Start · 10 cards",
+            "disabled": false
+          }
+        ],
+        "hasLesson": false
+      },
+      {
+        "name": "drawing",
+        "status": 200,
+        "referenceRequests": 1,
+        "errors": [],
+        "title": "Drawing game · Mandarin Tutor",
+        "lessonLinks": [],
+        "startButtons": [
+          {
+            "label": "Start · 10 cards",
+            "disabled": false
+          }
+        ],
+        "hasLesson": false
+      }
+    ],
+    "validation": {
+      "vitestCases": 495,
+      "passed": 494,
+      "failed": 1,
+      "executionGroups": 9,
+      "allLessonRenders": 347,
+      "allRecordedPatterns": 713,
+      "lessonInteractions": 24,
+      "baselineFailure": "lesson-curricula.test.ts: later vocabulary example makes the pre-existing lesson/vocabulary example equality assertion fail; independently reproduced at 05641acdc",
+      "pythonGeneratorTestsPassed": 2,
+      "typescriptPassed": true,
+      "productionBuildPassed": true,
+      "cssChecksPassed": 88,
+      "preservedMetadataBytesAfterReconstruction": true,
+      "dataFetchUrlSetsUnchangedForAllSixCases": true
+    }
+  },
+  "renewalCandidateScope88Files": [
+    {
+      "family": "Tutor Vocabulary Kai",
+      "effectiveMissing": 3039,
+      "coveredByExisting88UploadedCmaps": 2601,
+      "outsideThoseCmaps": 438
+    },
+    {
+      "family": "Tutor Vocabulary Serif",
+      "effectiveMissing": 3039,
+      "coveredByExisting88UploadedCmaps": 2559,
+      "outsideThoseCmaps": 480
+    }
+  ]
+}

@@ -1,5 +1,11 @@
 # Audit and review reports
 
+[Published frontend checks and loading batch 1](frontend-loading-batch-1.md)
+closes the earlier 16-font CDN access check, distinguishes CSS-only from effective
+vocabulary font coverage, and records the lesson-reference loading boundary with
+controlled before/after request measurements. [Verification data](frontend-loading-batch-1.json)
+retains the response sizes, source bindings and scope of each comparison.
+
 [Frontend loading and open checks](frontend-loading-open-checks.md) records the
 post-R7 compressed-CSS comparison, real local cold-load request measurements,
 primary vocabulary-font coverage audit and outstanding authenticated CDN/manual

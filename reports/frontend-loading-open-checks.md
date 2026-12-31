@@ -1,5 +1,12 @@
 # Loading measurements and remaining frontend checks
 
+**Follow-up:** [Published-site verification and loading batch 1](frontend-loading-batch-1.md)
+now verifies all 16 CDN URLs at the confirmed live origin and records the first
+data-loading change. Actual font cmaps expose an effective primary-family gap of
+3,039 Han points each; the 2,665 figures below remain the original CSS-only test
+inventory. The original local measurements and access limitation below are kept
+as the historical baseline.
+
 Read-only audit after R7, against `148edfcd8`. Measurements are in the companion
 [JSON report](frontend-loading-open-checks.json). No application code, fonts,
 asset pointers, source records or checksum bindings were changed.

@@ -1,6 +1,6 @@
 # Lesson documents
 
-Current Core v3.6.1 library: HSK Levels 1–2, Conversational Mandarin and two independent character lessons. Each `*_LESSON_*` directory holds one canonical
+The active library includes HSK topic lessons, Conversational Mandarin and independent lessons. Each `*_LESSON_*` directory holds one canonical
 lesson JSON plus its generated Markdown/HTML companions and an editorial `report.md`:
 
 | Path | Purpose | Consumer |
