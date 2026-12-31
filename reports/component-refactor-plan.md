@@ -10,8 +10,9 @@ Planning baseline: `ad4d5ed69`, after the [CSS fixes and audit](css-component-au
 | R3 | Migrate fitted card actions and compact badges to that sizing contract | R2 | 30–60 minutes | Complete |
 | R5 | Extract practice presentation into focused components | R4 | 45–75 minutes if selected | Complete |
 | R6 | Separate font declarations from layout CSS | Optional, after the main batches | 45–90 minutes | Complete; baseline coverage gaps |
+| R7 | Group repeated vocabulary font URLs; preserve candidate order and regeneration | R6 | Small CSS/tooling follow-up | Complete; baseline coverage gaps unchanged |
 
-Completed sequence: **R1 → R4 → R2 → R3 → R5 → R6**. The owner selected optional R5 and R6 after the core batches. Keep the existing batch IDs so prior references remain valid. R2/R3 delivered the measurable sizing reduction; R5 separates presentation from the native writer while preserving behavior. R6 separates the font/tooling surface; see its recorded baseline test gaps and browser limitations below.
+Completed sequence: **R1 → R4 → R2 → R3 → R5 → R6 → R7**. The owner selected optional R5/R6 and the subsequent R7 vocabulary CSS grouping follow-up after the core batches. Keep the existing batch IDs so prior references remain valid. R2/R3 delivered the measurable sizing reduction; R5 separates presentation from the native writer while preserving behavior. R6 separates the font/tooling surface; see its recorded baseline test gaps and browser limitations below.
 
 Estimates are planning ranges, not deadlines; update them if a batch exposes additional consumers or test work. A batch that grows beyond its stated scope should become another named batch rather than expanding into unrelated changes.
 
@@ -79,6 +80,10 @@ Selected by the owner and implemented in `49d09bb14`; see [R6 evidence, baseline
 - Compare repository-owned CSS text as UTF-8 with CRLF converted to LF only, retaining glyphs, whitespace and ordering. Original/pinned font assets and other byte-bound inputs keep their exact bytes and SHA-256 bindings; do not refresh hashes to hide a mismatch.
 - **Done when:** the ordered font declarations agree under that documented newline-only comparison, original assets remain unchanged, font coverage/build-safety tests and the production build pass, and representative rare/Simplified/Traditional forms retain their selected fonts. This is organizational work; reduced download size is not assumed.
 
+**R7 — Group repeated vocabulary font URLs**
+
+Completed in `825fac3b6`; see [R7 preservation checks and remaining follow-ups](component-refactor-r7.md). Kai 194 → 88 declarations and Serif 130 → 88, with sorted exact ranges and identical complete candidate lists for every code point. The extender/mirror keep that form and reject unsafe overlap or descriptor changes. No font files, URLs or uploads change; 83 Kai URLs retain base-family cache sharing. Total faces fall 1,128 → 980 and built CSS saves 33,322 bytes with byte-identical layout rules. Primary coverage renewal, authenticated CDN verification and manual hand-drawn Recall remain separate.
+
 **Shared completion checks**
 
 - Keep each batch independently reviewable; dependency removal and component extraction can use the separate commits described above. Record its actual commit, checks and any remaining limitation in the status log below.
@@ -95,3 +100,4 @@ Selected by the owner and implemented in `49d09bb14`; see [R6 evidence, baseline
 | R3 | `7db7b18db` | Complete; [sizing migration, intentional footer fix and alignment checks](component-refactor-r3.md); no transitional sizing overrides remain |
 | R5 | `eb1bc5d76`, `f9a36cf41` | Complete after owner selection; [module boundaries, preserved behavior and checks](component-refactor-r5.md) |
 | R6 | `49d09bb14` | Implemented; [font split, preservation checks and known baseline test/CDN limits](component-refactor-r6.md) |
+| R7 | `825fac3b6` | Complete; [CSS grouping, regeneration safety, validation and open follow-ups](component-refactor-r7.md) |
