@@ -3,12 +3,13 @@ import { loadVocabularyRecords, type Word } from '@/lib/mandarin';
 import { useWorkspace } from './workspace';
 import { GridCardPlaceholder } from './section-placeholder';
 import { Button } from '@/components/ui/button';
+import { groupVocabularyWords } from '@/lib/vocabulary-groups';
 
 const indexes = new WeakMap<Word[], Map<string, Word>>();
 /** Index once per stable workspace list, rather than scanning the library per card. */
 function fullRecord(items: Word[], id: string): Word | undefined {
   let index = indexes.get(items);
-  if (!index) { index = new Map(items.filter(word => !word.browseOnly).map(word => [word.id, word])); indexes.set(items, index); }
+  if (!index) { index = new Map(groupVocabularyWords(items).filter(word => !word.browseOnly).map(word => [word.id, word])); indexes.set(items, index); }
   return index.get(id);
 }
 

@@ -39,6 +39,7 @@ import { DrawingBoard } from "./drawing-board";
 import { useWorkspace } from "./workspace";
 import { WORD_RANK_SOURCES, WORD_USAGE_GROUPS, defaultWordRankSource, parseWordRankSource, parseWordUsageFilter, wordRankMaximum, wordUsageGroupLabel } from "@/lib/word-frequency";
 import { useDrawingSession } from "./drawing-session";
+import { groupVocabularyWords } from '@/lib/vocabulary-groups';
 
 const deckSizes = ROUND_SIZES; // shared with every game
 export function DrawingGamePage({
@@ -79,7 +80,7 @@ export function DrawingGamePage({
   const { deckSize, deck, answers, round, board } = session;
   const setDeckSize = (value: number | "all") => setSession((previous) => ({ ...previous, deckSize: value }));
   const entries = useMemo(() => (kind === "Words" ? [] : libraryEntries(kind)), [kind, catalogVersion]);
-  const words = useMemo(() => (items ?? []).filter((word) => vocabularyKind(word) === "word"), [items]);
+  const words = useMemo(() => groupVocabularyWords(items ?? []).filter((word) => vocabularyKind(word) === "word"), [items]);
   // Setup dropdown choices, each narrowed by the other current (draft) picks so a
   // dropdown never offers a choice with no cards behind it. Words share the
   // libraries' vocabularyFacetOptions over the playable words (script preference

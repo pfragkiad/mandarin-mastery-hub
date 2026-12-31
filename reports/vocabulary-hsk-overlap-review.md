@@ -1,8 +1,9 @@
 # Vocabulary: unindexed / HSK overlap review
 
-**Status: owner requested implementation of the final AI recommendation.
-No records have been merged or changed.** Snapshot: repository `main` at
-`33b9f01e7`.
+**Status: implemented as a reversible display grouping.** All source records
+and IDs remain unchanged. The review snapshot was repository `main` at
+`33b9f01e7`; see the [handover](vocabulary-unification-handover.md) for
+implementation and validation details.
 
 The final recommendation is to group **72 unindexed records into 71
 HSK-oriented cards**, and keep four unindexed records separate. This is a
@@ -330,7 +331,7 @@ regional Traditional preferences (e.g., `動盪`/`動蕩`, `祕訣`/`秘訣`,
 `溼地`/`濕地`, `噁心`/`惡心`) remain source-scoped rather than normalized into
 one "only correct" form. The counts exclude indexed-to-indexed comparisons and
 unindexed-to-unindexed comparisons, and do not assert that every other
-vocabulary record is unique. Implementation remains pending.
+vocabulary record is unique. The grouping implementation preserves those limits.
 
 ## Final external checks
 

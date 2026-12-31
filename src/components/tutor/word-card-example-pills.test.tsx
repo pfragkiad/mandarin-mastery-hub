@@ -3,11 +3,15 @@
 // card's shared header row above the Hanzi box — the same row and pill form the HSK level/ID
 // and frequency-rank labels use in every other small grid card. It must never ride the
 // reading line, where it used to compete with the speaker and the note's (i).
-import { cleanup, fireEvent, render, screen } from '@testing-library/react';
+import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import type { ReactNode } from 'react';
 import { words } from '@/lib/mandarin';
 import { WordDetailContent } from './word-card';
+import { groupVocabularyWords } from '@/lib/vocabulary-groups';
+import { playPronunciation } from '@/lib/audio';
+import { hydrateCharacterVariants, type CharacterVariantFile } from '@/lib/character-variants';
+import { readFileSync } from 'node:fs';
 
 vi.mock('@tanstack/react-router', () => ({
   Link: ({ children }: { children?: ReactNode }) => <a>{children}</a>,
@@ -25,8 +29,10 @@ vi.mock('./workspace', () => ({
   }),
 }));
 // The detail body's own chrome is not under test here: only the example cards' header row is.
-vi.mock('./detail-sheet', () => ({ DetailSheet: () => null }));
-vi.mock('./record-detail-title', () => ({ RecordDetailTitle: () => null }));
+vi.mock('./detail-sheet', async importOriginal => ({ ...(await importOriginal<typeof import('./detail-sheet')>()), DetailSheet: () => null }));
+vi.mock('./writing-practice', () => ({ StrokesPage: () => null }));
+vi.mock('./record-detail-title', () => ({ RecordDetailTitle: ({ meaning, meaningExtra, formSwitch, pinyinContent, source }: { meaning?: string; meaningExtra?: ReactNode; formSwitch?: ReactNode; pinyinContent?: ReactNode; source?: ReactNode }) =>
+  <header>{pinyinContent}<h2>{meaning}{meaningExtra}</h2><span>{source}</span>{formSwitch}</header> }));
 const idiomSection = vi.hoisted(() => vi.fn(() => null));
 vi.mock('./glyph-usage', () => ({ WrittenFormIdiomsSection: idiomSection }));
 vi.mock('./lesson-links', () => ({
@@ -40,7 +46,7 @@ vi.mock('./source-info', async importOriginal => ({ ...(await importOriginal<typ
 // Only playback is stubbed: the real module still answers which recordings exist.
 vi.mock('@/lib/audio', async () => {
   const actual = await vi.importActual<typeof import('@/lib/audio')>('@/lib/audio');
-  return { ...actual, playPronunciation: async () => ({ ok: false, canUseTts: false }) };
+  return { ...actual, playPronunciation: vi.fn(async () => ({ ok: false, canUseTts: false })) };
 });
 
 afterEach(cleanup);
@@ -55,6 +61,33 @@ function exampleCards() {
 }
 
 describe('Recorded sentence style sits in the small card header row', () => {
+  it('integrates the reviewed form and meanings into the normal card heading', () => {
+    hydrateCharacterVariants(JSON.parse(readFileSync('public/data/character-variants-v1.4.0.json', 'utf8')) as CharacterVariantFile);
+    const word = groupVocabularyWords(words).find(item => item.id === '344de6da-967d-4b73-be0e-4c50afb60628');
+    if (!word) throw new Error('Missing 没有');
+    render(<WordDetailContent word={word}/>);
+    expect(screen.queryByRole('region', { name: 'Related recorded forms' })).not.toBeInTheDocument();
+    expect(screen.getByRole('group', { name: 'Script forms of 没有' })).toHaveTextContent('沒有');
+    expect(screen.getByRole('group', { name: 'Script forms of 没有' })).toHaveTextContent('Simplified');
+    expect(screen.getByRole('group', { name: 'Script forms of 没有' })).toHaveTextContent('Traditional');
+    expect(screen.getByRole('button', { name: 'One-to-one pair: 没有 and 沒有' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: /do not have/ })).toHaveTextContent('to not be');
+    expect(screen.getByText('CC-CEDICT')).toBeInTheDocument();
+  });
+
+  it('uses the secondary reading without borrowing the 恶心 HSK recording', async () => {
+    const word = groupVocabularyWords(words).find(item => item.entry?.hsk_index === 3944);
+    if (!word) throw new Error('Missing 恶心');
+    vi.mocked(playPronunciation).mockClear();
+    render(<WordDetailContent word={word}/>);
+    expect(screen.getByRole('group', { name: 'Script forms of 恶心' })).toHaveTextContent('惡心');
+    expect(screen.getByRole('group', { name: 'Script forms of 恶心' })).toHaveTextContent('噁心');
+    expect(screen.queryByRole('button', { name: /One-to-one pair/ })).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: /All readings of 恶心/ }));
+    fireEvent.click(screen.getByRole('button', { name: 'Listen to 恶心 ě xīn' }));
+    await waitFor(() => expect(playPronunciation).toHaveBeenCalledWith(
+      expect.objectContaining({ text: '恶心', reading: 'ě xīn', audio: null }), false));
+  });
   it('does not request character-containment idioms for the Word view of 爱', () => {
     idiomSection.mockClear();
     exampleCards();

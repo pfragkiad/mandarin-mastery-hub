@@ -6,6 +6,7 @@ import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/comp
 import { HintBody } from './source-info';
 import { useWorkspace, type BookmarkRangeSelection } from './workspace';
 import { DEFAULT_COLLECTION_ID } from '@/lib/collections';
+import { vocabularyPrimaryId } from '@/lib/vocabulary-groups';
 import { ExpertPracticeIcon, PracticeIcon } from './practice-icons';
 import { useRailHanziTop } from './use-rail-hanzi-top';
 import { drawUnavailable } from '@/lib/stroke-availability';
@@ -113,7 +114,7 @@ export function useBookmarkTarget(recordId: string | undefined, bookmarked: bool
     else onBookmark();
   };
   const rangeHint = 'Shift-click to add consecutive cards to the last chosen collection';
-  const held = collections?.filter(collection => recordId && collection.itemIds.includes(recordId)) ?? [];
+  const held = collections?.filter(collection => recordId && collection.itemIds.some(id => vocabularyPrimaryId(id) === vocabularyPrimaryId(recordId))) ?? [];
   const names = held.length ? held.map(collection => collection.name) : bookmarked ? ['Default'] : [];
   // Hover hints use separate action, membership and shortcut lines so long
   // collection names remain readable without mixing them into one sentence.
@@ -168,7 +169,7 @@ export function useBookmarkTarget(recordId: string | undefined, bookmarked: bool
         onInteractOutside={event => { if ((event.target as Element | null)?.closest?.('[data-bookmark-menu="open"]')) event.preventDefault(); }}>
         <span className="bookmark-collection-menu-title">Bookmark in</span>
         {collections.map(collection => {
-          const checked = collection.itemIds.includes(recordId);
+          const checked = collection.itemIds.some(id => vocabularyPrimaryId(id) === vocabularyPrimaryId(recordId));
           return <Button key={collection.id} type="button" variant="ghost" role="menuitemcheckbox" aria-checked={checked} className="bookmark-collection-option" onClick={event => {
             const selection = pendingSelection.current;
             workspace.bookmarkCard(recordId, collection.id, selection ? { ...selection, shift: selection.shift || event.shiftKey } : null);

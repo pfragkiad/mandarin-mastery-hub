@@ -5,6 +5,7 @@ import { hanziPronunciationSearch, pronunciationTier, orderPronunciationMatches 
 import { speakTts, pronunciationRate, type PronunciationSpeed, type AudioAttachment } from "./audio";
 import type { SearchMode } from './site-search';
 import { recordedWordForms } from './word-forms';
+import { assertReviewedVocabularyGroups, vocabularyGroupIds, vocabularyPartsWithGroups } from './vocabulary-groups';
 import { ALL_VOCABULARY_LEVELS, entryToWord, categoryName, loadVocabularyData, loadVocabularyParts, sentencePhraseEntries, phraseStyle, PHRASE_STYLES, vocabularyData, vocabularyPartsForLevels, type Entry } from "./data-contract";
 import { resolveSourceContextWords } from './source-context-word';
 export { ALL_VOCABULARY_LEVELS };
@@ -15,6 +16,10 @@ export type Word = {
   hanzi: string;
   /** Exact source spellings retained by the compact lazy search index. */
   recordedForms?: readonly string[];
+  /** Source records displayed with this explicitly reviewed primary, retaining their own identities. */
+  groupedSources?: readonly Word[];
+  groupedPrimaryForms?: readonly string[];
+  groupedSourceReadings?: readonly { forms: readonly string[]; pinyin: string }[];
   pinyin: string;
   meaning: string;
   type: string;
@@ -83,7 +88,7 @@ export function loadVocabularySearchIndex(): Promise<Word[]> {
       return res.json();
     };
     pendingSearchIndex = loadRaw().then(({ rows }) => {
-      cachedSearchWords = rows.map(([id, hanzi, pinyin, meaning, translation, type, kindCode, hskLevel, traditional]) => {
+      const loaded: Word[] = rows.map(([id, hanzi, pinyin, meaning, translation, type, kindCode, hskLevel, traditional]) => {
         const entryKind = kindCode === 1 ? 'phrase' : 'word';
         return {
           id, hanzi, pinyin, meaning, translation, type,
@@ -93,7 +98,9 @@ export function loadVocabularySearchIndex(): Promise<Word[]> {
           ...(hskLevel != null ? { entry: { entryKind, hskLevel } as Entry } : {}),
         };
       });
-      return cachedSearchWords;
+      assertReviewedVocabularyGroups(loaded);
+      cachedSearchWords = loaded;
+      return loaded;
     }).catch((err) => {
       pendingSearchIndex = null;
       throw err;
@@ -165,7 +172,9 @@ export function loadVocabularyBrowseIndex(): Promise<Word[]> {
     }
     if (data.schemaVersion !== 1 || new Set(data.entries.map(entry => entry.id)).size !== data.entries.length ||
       data.entries.some(entry => !vocabularyPartsForLevels().includes(data.partsById[entry.id] ?? ''))) throw new Error('Invalid vocabulary browse index');
-    browseIndex = { words: vocabularyBrowseWords(data.entries), partsById: data.partsById };
+    const browseWords = vocabularyBrowseWords(data.entries);
+    assertReviewedVocabularyGroups(browseWords);
+    browseIndex = { words: browseWords, partsById: data.partsById };
     mergedBrowse = null;
     rebuildWordCollections(vocabularyData.categories);
     return getVocabularyBrowseWords()!;
@@ -177,7 +186,7 @@ export function loadVocabularyBrowseIndex(): Promise<Word[]> {
 export function vocabularyRecordsReady(ids: readonly string[]): boolean {
   if (vocabularyLoaded) return true;
   const full = new Set(words.map(word => word.id));
-  return ids.every(id => !browseIndex?.partsById[id] || full.has(id));
+  return ids.flatMap(vocabularyGroupIds).every(id => !browseIndex?.partsById[id] || full.has(id));
 }
 
 const pendingRecordBatches = new Map<string, Promise<Word[]>>();
@@ -185,7 +194,7 @@ const pendingRecordBatches = new Map<string, Promise<Word[]>>();
 export async function loadVocabularyRecords(ids: readonly string[]): Promise<Word[]> {
   if (vocabularyLoaded) return words;
   await loadVocabularyBrowseIndex();
-  const parts = [...new Set(ids.flatMap(id => browseIndex?.partsById[id] ? [browseIndex.partsById[id]!] : []))];
+  const parts = [...new Set(ids.flatMap(vocabularyGroupIds).flatMap(id => browseIndex?.partsById[id] ? [browseIndex.partsById[id]!] : []))];
   if (!parts.length || parts.every(part => loadedPartWords.has(part))) return words;
   const key = parts.slice().sort().join('|');
   let pending = pendingRecordBatches.get(key);
@@ -205,6 +214,7 @@ function publishVocabulary({ categories, entries, allLoaded }: Awaited<ReturnTyp
   // not whichever part happened to arrive first.
   const full = new Map(raw.map(word => [word.id, word]));
   const resolved = resolveSourceContextWords(browseIndex && !allLoaded ? browseIndex.words.map(word => full.get(word.id) ?? word) : raw);
+  if (allLoaded) assertReviewedVocabularyGroups(resolved);
   const byId = new Map(resolved.map(word => [word.id, word]));
   const loaded = raw.map(word => byId.get(word.id) ?? word);
   if (sentencePhrasesLoaded) loaded.push(...sentencePhraseEntries(entries).map(entry => entryToWord(entry, categories)));
@@ -217,7 +227,12 @@ function publishVocabulary({ categories, entries, allLoaded }: Awaited<ReturnTyp
 
 const loadedPartWords = new Set<string>();
 /** Games may request a filtered level pool; it must contain full records before dealing. */
-export const vocabularyLevelsReady = (levels?: readonly string[]) => vocabularyLoaded || vocabularyPartsForLevels(levels).every(part => loadedPartWords.has(part));
+export const vocabularyLevelsReady = (levels?: readonly string[]) => {
+  if (vocabularyLoaded) return true;
+  const parts = vocabularyPartsForLevels(levels);
+  if (!levels?.length || levels.includes('All levels')) return parts.every(part => loadedPartWords.has(part));
+  return Boolean(browseIndex && vocabularyPartsWithGroups(parts, browseIndex.partsById).every(part => loadedPartWords.has(part)));
+};
 function rebuildWordCollections(categories: { name: string }[]) {
   const loadedCollections = categories
     .map((c) => categoryName(c.name))
@@ -230,17 +245,21 @@ function rebuildWordCollections(categories: { name: string }[]) {
 /** Lazily load and cache vocabulary entries (all levels, or only the requested HSK levels),
  *  deferring the 16k derived sentence phrases until Phrases / Flashcards (Phrases) opens. */
 export function loadVocabulary(levels?: readonly string[]): Promise<Word[]> {
-  const parts = vocabularyPartsForLevels(levels);
-  if (vocabularyLoaded || (parts.length > 0 && parts.every(p => loadedPartWords.has(p)))) {
+  if (vocabularyLevelsReady(levels)) {
     return Promise.resolve(words);
   }
-  const load = (!levels?.length || levels.includes('All levels')) && pendingVocabulary
+  const allLevels = !levels?.length || levels.includes('All levels');
+  const load = allLevels && pendingVocabulary
     ? pendingVocabulary
-    : loadVocabularyData(levels).then(data => {
+    : (async () => {
+        const requested = vocabularyPartsForLevels(levels);
+        if (!allLevels) await loadVocabularyBrowseIndex();
+        const parts = !allLevels && browseIndex ? vocabularyPartsWithGroups(requested, browseIndex.partsById) : requested;
+        const data = await loadVocabularyParts(parts);
         for (const part of parts) loadedPartWords.add(part);
         return publishVocabulary(data);
-      });
-  if (!levels?.length || levels.includes('All levels')) {
+      })();
+  if (allLevels) {
     pendingVocabulary = load.catch((err) => {
       pendingVocabulary = null;
       throw err;
@@ -339,10 +358,11 @@ export function filterWords(
     !q ? true
       : pronunciation ? Number.isFinite(pronunciationTier(pronunciation, w))
       : effectiveMode === 'hanzi' ? recordedWordForms(w).some(form => form.includes(written))
-      : effectiveMode === 'english' ? normalize(w.meaning).includes(q)
-      : effectiveMode === 'pinyin' || effectiveMode === 'exact' ? pinyinReadingMatches(w.pinyin, query, effectiveMode === 'exact')
-      : normalize(`${recordedWordForms(w).join(' ')} ${w.pinyin} ${w.meaning} ${w.type}`).includes(q) ||
-        pinyinReadingMatches(w.pinyin, query, false);
+      : effectiveMode === 'english' ? [w, ...(w.groupedSources ?? [])].some(source => normalize(source.meaning).includes(q))
+      : effectiveMode === 'pinyin' || effectiveMode === 'exact' ? [w, ...(w.groupedSources ?? [])].some(source => pinyinReadingMatches(source.pinyin, query, effectiveMode === 'exact'))
+      : [w, ...(w.groupedSources ?? [])].some(source =>
+        normalize(`${recordedWordForms(source).join(' ')} ${source.pinyin} ${source.meaning} ${source.type}`).includes(q) ||
+        pinyinReadingMatches(source.pinyin, query, false));
   return orderPronunciationMatches(items.filter(
     (w) =>
       matches(w) &&

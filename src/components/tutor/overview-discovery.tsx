@@ -10,6 +10,7 @@ import { ChevronDown, ChevronRight, Dice5 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useWorkspace } from './workspace';
 import { isSentencePhrasesLoaded, isVocabularyLoaded, vocabularyKind, type Word } from '@/lib/mandarin';
+import { groupVocabularyWords, reviewedVocabularySourceCount } from '@/lib/vocabulary-groups';
 import { randomOverviewWord, randomOverviewIdiom, overviewWordDestination, randomOverviewCharacter, overviewCharacterDestination } from '@/lib/overview';
 import { loadIdioms, type IdiomRankClass } from '@/lib/idioms';
 import { catalog, characterAudioRequest } from '@/lib/catalog-store';
@@ -122,6 +123,7 @@ export function DiscoveryRowList({ groups, renderSound, renderTonePair, renderTo
 export function DiscoveryTile({ category, open = false, onToggle = () => {} }: { category: DiscoveryCategory; open?: boolean; onToggle?: () => void }) {
   const meta = CATEGORY_META[category];
   const { items, preferences, catalogVersion, vocabularyVersion, vocabularySummary, saved, toggleSaved } = useWorkspace();
+  const groupedItems = useMemo(() => groupVocabularyWords(items), [items]);
   const navigate = useNavigate();
   const [selectedId, setSelectedId] = useState<string>();
   const [audioError, setAudioError] = useState<string | null>(null);
@@ -137,8 +139,8 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
   }, [category]);
 
   const vocabularyPool = useMemo(
-    () => (category === 'idiom' ? (idioms?.words ?? []) : isVocabulary(category) ? items.filter(word => vocabularyKind(word) === category && word.script !== 'Traditional') : []),
-    [items, category, idioms],
+    () => (category === 'idiom' ? (idioms?.words ?? []) : isVocabulary(category) ? groupedItems.filter(word => vocabularyKind(word) === category && word.script !== 'Traditional') : []),
+    [groupedItems, category, idioms],
   );
   const entries = useMemo(() => (isVocabulary(category) ? [] : libraryEntries(category as LibraryKind)), [category, catalogVersion]);
   const visible = useMemo(() => (entries.length ? filterLibrary(entries, '', '', false, false) : []), [entries]);
@@ -149,7 +151,7 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
     const keptValid = kept && (isVocabulary(category) ? vocabularyPool.some(word => word.id === kept) : entries.some(candidate => candidate.id === kept));
     if (keptValid) setSelectedId(kept);
     else if (category === 'idiom' && idioms) setSelectedId(randomOverviewIdiom(idioms.words, idioms.rankClasses)?.id);
-    else if (isVocabulary(category)) setSelectedId(randomOverviewWord(items, undefined, Math.random, category)?.id);
+    else if (isVocabulary(category)) setSelectedId(randomOverviewWord(groupedItems, undefined, Math.random, category)?.id);
     else setSelectedId(randomOverviewCharacter(entries)?.id);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [category, catalogVersion, vocabularyVersion, vocabularySummary, idioms]);
@@ -164,7 +166,7 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
   const count = category === 'idiom'
     ? (idioms?.total ?? null)
     : category === 'word'
-      ? (vocabularySummary?.wordCount ?? (isVocabularyLoaded() ? vocabularyPool.length : null))
+      ? (vocabularySummary ? vocabularySummary.wordCount - reviewedVocabularySourceCount : (isVocabularyLoaded() ? vocabularyPool.length : null))
       : category === 'phrase'
         ? (vocabularySummary?.phraseCount ?? (isSentencePhrasesLoaded() ? vocabularyPool.length : null))
     : catalogVersion
@@ -178,7 +180,7 @@ export function DiscoveryTile({ category, open = false, onToggle = () => {} }: {
   const shuffle = () => {
     setAudioError(null);
     if (category === 'idiom' && idioms) setSelectedId(randomOverviewIdiom(idioms.words, idioms.rankClasses, word?.id)?.id);
-    else if (isVocabulary(category)) setSelectedId(randomOverviewWord(items, word?.id, Math.random, category)?.id);
+    else if (isVocabulary(category)) setSelectedId(randomOverviewWord(groupedItems, word?.id, Math.random, category)?.id);
     else setSelectedId(randomOverviewCharacter(entries, entry?.id)?.id);
   };
 

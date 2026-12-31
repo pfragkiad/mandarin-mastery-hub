@@ -44,6 +44,7 @@ import { usePublishSections } from '@/lib/section-switch';
 import { useOneLineTitle } from './one-line-title';
 import { usePracticeGrid } from './use-practice-grid';
 import { vocabularySort } from '@/lib/learning-preferences';
+import { groupVocabularyWords, reviewedVocabularySourceCount, vocabularyPrimaryId } from '@/lib/vocabulary-groups';
 // Motivational small-caps line shared by Words and Phrases; the per-kind
 // provenance note stays in the (i) beside the title.
 const vocabularyMotto = 'WORDS BUILT FROM THE CHARACTERS YOU KNOW';
@@ -60,7 +61,9 @@ const MemoWordCard = memo(function GridWordCard({ word, rowList, rankSource, ini
   return <WordCard word={word} rowList={rowList} rankSource={rankSource} initiallyOpen={initiallyOpen} revealed={revealed} pinyinRevealed={pinyinRevealed} {...(onReveal && onClose && onOpenDetails ? { open: Boolean(open), onOpenChange: (next, onPinyinReveal) => { if (next) onReveal(word.id, onPinyinReveal); else onClose(); }, onDetails: () => onOpenDetails(word.id) } : {})}/>;
 });
 
-export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId = '', tab, page, sort, seed = 1, collection = 'All collections', subtopic = ALL_SUBTOPICS, level = 'All levels', status: legacyStatus = 'All words', col = undefined, py = undefined, pos = 'All types', style = 'All styles', band = ALL_IDIOM_BANDS, bandUpTo = undefined, rank = undefined, freq = undefined, onWordOpen, onPageChange, onFiltersChange }: { revealId?: string; initialQuery?: string; initialWordId?: string; sort?: Sort | undefined; seed?: number | undefined; tab?: 'word' | 'idiom' | 'phrase'; page?: number; collection?: string; subtopic?: string; level?: string; status?: string | undefined; col?: string | undefined; py?: 'pinyin' | 'exact' | undefined; pos?: string; style?: string; band?: string; bandUpTo?: '1' | undefined; rank?: WordRankSource | undefined; freq?: WordRankSource | undefined; onWordOpen?: (id: string | null, page?: number) => void; onPageChange?: (page: number) => void; onFiltersChange?: (filters: Filters, replace?: boolean) => void } = {}) {
+export function VocabularyPage({ initialQuery = '', initialWordId: requestedWordId = '', revealId: requestedRevealId = '', tab, page, sort, seed = 1, collection = 'All collections', subtopic = ALL_SUBTOPICS, level = 'All levels', status: legacyStatus = 'All words', col = undefined, py = undefined, pos = 'All types', style = 'All styles', band = ALL_IDIOM_BANDS, bandUpTo = undefined, rank = undefined, freq = undefined, onWordOpen, onPageChange, onFiltersChange }: { revealId?: string; initialQuery?: string; initialWordId?: string; sort?: Sort | undefined; seed?: number | undefined; tab?: 'word' | 'idiom' | 'phrase'; page?: number; collection?: string; subtopic?: string; level?: string; status?: string | undefined; col?: string | undefined; py?: 'pinyin' | 'exact' | undefined; pos?: string; style?: string; band?: string; bandUpTo?: '1' | undefined; rank?: WordRankSource | undefined; freq?: WordRankSource | undefined; onWordOpen?: (id: string | null, page?: number) => void; onPageChange?: (page: number) => void; onFiltersChange?: (filters: Filters, replace?: boolean) => void } = {}) {
+  const initialWordId = vocabularyPrimaryId(requestedWordId);
+  const revealId = vocabularyPrimaryId(requestedRevealId);
   const [listChoice, setListChoice] = useState(false);
   // List is a layout choice, not a wide-screen mode: once chosen it stays a list at every width.
   const rowList = listChoice;
@@ -68,7 +71,8 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
   const wantedLevels = !initialWordId && tab !== 'phrase' && level !== 'All levels' ? parseSelectedLevels(level) : undefined;
   const wantedKey = wantedLevels?.join(',') ?? '';
   const compactBrowse = tab !== 'phrase' && tab !== 'idiom' && !initialWordId.startsWith('sentence-') && !initialWordId.startsWith('idiom-');
-  const { items, bookmarkCollections, addWord, preferences, ensureVocabulary, ensureVocabularyBrowse, ensureVocabularyRecords, ensureSentencePhrases, ensureWordFrequency, wordFrequencyVersion, vocabularySummary, catalogVersion } = useWorkspace();
+  const { items: rawItems, bookmarkCollections, addWord, preferences, ensureVocabulary, ensureVocabularyBrowse, ensureVocabularyRecords, ensureSentencePhrases, ensureWordFrequency, wordFrequencyVersion, vocabularySummary, catalogVersion } = useWorkspace();
+  const items = useMemo(() => groupVocabularyWords(rawItems), [rawItems]);
   const gridMinimal = useLibraryMinimal(preferences.gridMinimal);
   // Wait for the requested level pool and frequency sidecar before mounting cards:
   // seed/partial records otherwise briefly display HSK order before frequency arrives.
@@ -113,7 +117,7 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
   const collectionKey = col ?? (legacyStatus === 'Saved words' ? DEFAULT_COLLECTION_ID : '');
   const collectionIds = useMemo(() => parseCollectionIds(collectionKey), [collectionKey]);
   const status = collectionIds.length ? 'Saved words' : 'All words';
-  const saved = useMemo(() => [...new Set(bookmarkCollections.filter(c => collectionIds.includes(c.id)).flatMap(c => c.itemIds))], [bookmarkCollections, collectionIds]);
+  const saved = useMemo(() => [...new Set(bookmarkCollections.filter(c => collectionIds.includes(c.id)).flatMap(c => c.itemIds.map(vocabularyPrimaryId)))], [bookmarkCollections, collectionIds]);
   const appliedFilters = { q: query, collection, subtopic, level, pos, py, style, band, bandUpTo, rank: rank !== wordRankSource ? rank : undefined, col: collectionKey || undefined };
   const activeFilters = Boolean(collectionIds.length || collection !== 'All collections' || subtopic !== ALL_SUBTOPICS || level !== 'All levels' || pos !== 'All types' || style !== 'All styles' || band !== ALL_IDIOM_BANDS || status !== 'All words');
   const [adding, setAdding] = useState(false);
@@ -144,7 +148,7 @@ export function VocabularyPage({ initialQuery = '', initialWordId = '', revealId
   // The Words/Idioms/Phrases switch lives in the header (section-picker.tsx); hand it the
   // shown tab (a linked phrase/idiom may open without `tab` in the URL) and all counts.
   const kindCounts = useMemo(() => ({
-    word: { count: isVocabularyLoaded() ? items.filter(w => vocabularyKind(w) === 'word').length : (vocabularySummary?.wordCount ?? items.filter(w => vocabularyKind(w) === 'word').length) },
+    word: { count: isVocabularyLoaded() ? items.filter(w => vocabularyKind(w) === 'word').length : (vocabularySummary ? vocabularySummary.wordCount - reviewedVocabularySourceCount : items.filter(w => vocabularyKind(w) === 'word').length) },
     idiom: { count: idiomsState?.dataset.total ?? 8519 },
     phrase: { count: isSentencePhrasesLoaded() ? items.filter(w => vocabularyKind(w) === 'phrase').length : (vocabularySummary?.phraseCount ?? items.filter(w => vocabularyKind(w) === 'phrase').length) },
   }), [items, idiomsState, vocabularySummary]);

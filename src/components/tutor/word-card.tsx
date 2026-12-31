@@ -5,7 +5,7 @@ import { MeaningText, MeaningHanziHidden } from './meaning-text';
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { RecallHeadword, recallHeadwordComplete } from './practice-header';
 import { RecallRevealTarget, recallHeroNeedsReveal, requestRecallReveal } from './recall-reveal';
-import { IdiomForms } from './script-forms';
+import { IdiomForms, VocabularyForms } from './script-forms';
 import { GitBranch, Quote } from 'lucide-react';
 import { EtymologyIcon } from './etymology-icon';
 import { Link, useSearch } from '@tanstack/react-router';
@@ -64,6 +64,47 @@ import { examplePinyin, orderExamples, phraseStyle } from '@/lib/data-contract';
 import { toSentenceWord } from './use-sentence-words';
 import { learnerNote } from '@/lib/learner-note';
 import { hasRecordedMetadata, missingMetadataClass } from './metadata-presentation';
+import { recordedWordForms } from '@/lib/word-forms';
+import { vocabularyReadingKey } from '@/lib/vocabulary-groups';
+import { ReadingsPopup } from './readings-popup';
+
+/** Alternate recordings remain bound to the exact reading and source record. */
+function GroupedVocabularySpeaker({ source, forms }: { source: Word; forms: string[] }) {
+  const { preferences } = useWorkspace();
+  const [error, setError] = useState<string | null>(null);
+  const request = { ...characterAudioRequest(source.hanzi, source.pinyin), audio: source.audio ?? null };
+  const hasRecording = audioCandidates(request).some(candidate => candidate.kind === 'recording');
+  const available = usePronunciationAvailability(hasRecording, source.pinyin, request.text);
+  const listen = async () => {
+    const result = await playPronunciation(request, preferences.slow);
+    setError(audioMessage(result));
+  };
+  return <><span lang="zh">{forms.join(' / ')}</span><Button variant="ghost" size="icon" disabled={!available} aria-label={`Listen to ${source.hanzi} ${source.pinyin}`} onClick={() => void listen()}><AudioPlaybackIcon text={request.text} reading={request.reading}/></Button>
+    {error && <span role="status">{error}</span>}</>;
+}
+
+/** The existing readings popup keeps additional readings and their meanings on the same card. */
+function GroupedVocabularyReadings({ word, speaker }: { word: Word; speaker: ReactNode }) {
+  const primaryKey = vocabularyReadingKey(word.pinyin);
+  const readings = new Map<string, { source: Word; meanings: string[]; forms: string[] }>();
+  for (const source of word.groupedSources ?? []) {
+    const key = vocabularyReadingKey(source.pinyin);
+    if (!key || key === primaryKey) continue;
+    const existing = readings.get(key);
+    if (existing) {
+      if (!existing.meanings.includes(source.meaning)) existing.meanings.push(source.meaning);
+      for (const form of recordedWordForms(source)) if (!existing.forms.includes(form)) existing.forms.push(form);
+    } else readings.set(key, { source, meanings: [source.meaning], forms: recordedWordForms(source) });
+  }
+  if (!readings.size) return null;
+  const items = [{ reading: word.pinyin, meaning: word.meaning },
+    ...[...readings.values()].map(({ source, meanings }) => ({ reading: source.pinyin, meaning: meanings.join('; ') }))];
+  return <ReadingsPopup count={readings.size} glyph={word.hanzi} items={items} recordReviews={{}}
+    primary={word.pinyin} speaker={reading => {
+      const entry = readings.get(vocabularyReadingKey(reading));
+      return entry ? <GroupedVocabularySpeaker source={entry.source} forms={entry.forms}/> : speaker;
+    }}/>;
+}
 
 /**
  * Detail heading glyphs of a multi-character word or phrase.
@@ -136,9 +177,20 @@ function FullWordDetailContent({ word: recordedWord, onNavigate, rankSource, gue
   // Decomposition and Etymology use. `studied` is the same record with that form's hanzi.
   const includeTraditional = useWorkspace().preferences.includeTraditional;
   const idiomTraditional = includeTraditional && word.idiomMeta?.traditional && word.idiomMeta.traditional !== word.hanzi ? word.idiomMeta.traditional : null;
+  const traditionalForms = useMemo(() => word.groupedSources && includeTraditional
+    ? recordedWordForms(word).filter(form => form !== word.hanzi) : [], [word, includeTraditional]);
   const formSearch = useSearch({ strict: false }) as Record<string, unknown>;
-  const studyTraditional = idiomTraditional !== null && formSearch['form'] === 'traditional';
-  const studied = useMemo(() => studyTraditional && idiomTraditional ? { ...word, hanzi: idiomTraditional } : word, [word, studyTraditional, idiomTraditional]);
+  const alternatives = idiomTraditional ? [idiomTraditional] : traditionalForms;
+  const selectedForm = formSearch['form'] === 'traditional' ? alternatives[0]
+    : alternatives.find(form => form === formSearch['form']);
+  const studyTraditional = Boolean(selectedForm);
+  const studied = useMemo(() => {
+    if (!selectedForm) return word;
+    if (idiomTraditional) return { ...word, hanzi: selectedForm };
+    const source = word.groupedSources?.find(item => recordedWordForms(item).includes(selectedForm));
+    const reading = source?.pinyin ?? word.groupedSourceReadings?.find(item => item.forms.includes(selectedForm))?.pinyin;
+    return { ...word, hanzi: selectedForm, pinyin: reading ?? word.pinyin, audio: source?.audio ?? null, ...(source ? { meaning: source.meaning } : {}) };
+  }, [word, selectedForm, idiomTraditional]);
   const faceCharacters = useMemo(() => [...new Set(Array.from(studied.hanzi).filter(isChineseGlyph))], [studied.hanzi]);
   const multiCharacter = faceCharacters.length > 1;
   // Recall hides the answer in the shared heading too.
@@ -227,11 +279,16 @@ function FullWordDetailContent({ word: recordedWord, onNavigate, rankSource, gue
       {showType && <div><dt>Part of speech</dt><dd className={`catalog-record-value ${missingMetadataClass(word.type)}`}>{word.type}</dd></div>}
       {topics.length > 0 && <div><dt>{topics.length > 1 ? 'Topics' : 'Topic'}</dt><dd className="catalog-record-value">{topics.map((topic, index) => <span key={topic} className={missingMetadataClass(topic)}>{index > 0 ? ' · ' : ''}{topic}</span>)}</dd></div>}
     </dl>;
-  // A word entry with several senses leads with its first one; the rest sit behind the shared
-  // "+N meanings" pill at the end of the translation. Per entry: only this record's own meaning is read.
+  // Reviewed same-reading senses share the existing meanings control.
   const detailLead = wordLead(word);
   const headMeaning = detailLead.lead;
   const moreMeanings = detailLead.more ? <WordMeaningsBadge key={word.id} hanzi={word.hanzi} pinyin={word.pinyin} meaning={word.meaning} more={detailLead.more} speaker={<TileSpeaker available={audioAvailable} hasRecording={hasRecording} label={`Listen to ${word.hanzi}`} unavailableLabel={`No audio available for ${word.hanzi}`} onActivate={() => { void listen(); }}/>}/> : null;
+  const groupedReadings = word.groupedSources?.some(source => vocabularyReadingKey(source.pinyin) !== vocabularyReadingKey(word.pinyin));
+  const detailSource = (!idiom && !word.entry) || word.variantNote || word.groupedSources?.length
+    ? <>{!idiom && !word.entry && <>Added this session<br/></>}
+      {word.variantNote && <>Recorded meaning: {word.variantNote.note}<br/>{word.variantNote.source}<br/></>}
+      {word.groupedSources?.length && <>Additional recorded forms and meanings: <a href="https://www.mdbg.net/chinese/dictionary?page=cc-cedict" target="_blank" rel="noopener noreferrer">CC-CEDICT</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></>}
+    </> : undefined;
   // One hints provider for the whole card: the heading and "In a phrase" share one popup.
   return <MeaningHanziHidden.Provider value={recall}><SentenceHints backLabel={word.hanzi}>
     {/* Owner-created file metadata stays internal; only genuine public sources and audio credits belong in this hint. */}
@@ -239,7 +296,19 @@ function FullWordDetailContent({ word: recordedWord, onNavigate, rankSource, gue
         viewed as another entry of the same character, that entry's (GuestTop). One fixed slot,
         so the tabs rendered after it are never remounted by a switch. */}
     {hosted ? <GuestTop view={hosted} fallback={<DetailCardPlaceholder/>} faces={{ cardKey: `word-${word.id}`, decomposition: true, etymology: cardEtymology.available, recallRevealed, onUsageEmpty: setHostedUsageEmpty }}/> : <>
-    <RecordDetailTitle metadataSummary={metadataSummary} metadataDetails={metadataDetails} hideCopy={recall} stateControl={<DetailBookmark recordId={word.id} hanzi={word.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(word.id)}/>} hanzi={word.hanzi} {...(recall ? { glyphContent: recallComplete ? <HeadwordGlyphs word={word} pairing={pairing}/> : recallHeroLocked ? <RecallRevealTarget multiCharacter={multiCharacter} onReveal={() => requestRecallReveal(guest?.cardKey ?? `word-${word.id}`)}><RecallHeadword text={studied.hanzi} revealed={recallRevealed}/></RecallRevealTarget> : <RecallHeadword text={studied.hanzi} revealed={recallRevealed}/> } : headwordHints ? { glyphContent: <HeadwordGlyphs word={word} pairing={pairing}/> } : {})} {...(idiomTraditional ? { formSwitch: <IdiomForms simplified={word.hanzi} traditional={idiomTraditional} selected={studyTraditional ? 'traditional' : 'simplified'} hideGlyph={recall}/> } : {})} {...((pairing.paired || !word.pinyin) ? { pinyinContent: <>{word.pinyin && <span className="pinyin" title={impliedReadingNote(word)}>{pairing.pinyinText ?? word.pinyin}</span>}<AudioControlGroup>{speaker}{vocabularyKind(word) === 'word' && <TonePairLink word={word} variant="header"/>}</AudioControlGroup></> } : {})} {...(moreMeanings ? { meaningExtra: moreMeanings } : {})} {...((!idiom && !word.entry) || word.variantNote ? { source: <>{!idiom && !word.entry ? <>Added this session<br/></> : null}{word.variantNote && <>Recorded meaning: {word.variantNote.note}<br/>{word.variantNote.source}</>}</> } : {})} pill={!idiom && hasPills ? <WordIdentityPills word={word} traditional={false} hsk={false}/> : undefined} category={<RecordKindSwitch glyph={word.hanzi} label={kindLabel} current={{ word: word.id }}/>} compactHero={idiom ? 'idiom' : vocabularyKind(word) === 'phrase' ? 'phrase' : false} glyphClassName="vocabulary-hanzi" pinyin={word.pinyin} meaning={headMeaning} {...(usageNote ? { meaningNote: recall ? <MeaningText text={usageNote} sentence/> : usageNote } : {})} script={word.script} audio={speaker} chartLink={vocabularyKind(word) === 'word' ? (Array.from(word.hanzi).length === 1 ? <SoundChartLink reading={word.pinyin} from={word.hanzi} variant="header"/> : <TonePairLink word={word} variant="header"/>) : undefined}/>
+    <RecordDetailTitle metadataSummary={metadataSummary} metadataDetails={metadataDetails} hideCopy={recall}
+      stateControl={<DetailBookmark recordId={word.id} hanzi={word.hanzi} bookmarked={bookmarked} onBookmark={() => toggleSaved(word.id)}/>}
+      hanzi={word.hanzi} {...(recall ? { glyphContent: recallComplete ? <HeadwordGlyphs word={word} pairing={pairing}/> : recallHeroLocked ? <RecallRevealTarget multiCharacter={multiCharacter} onReveal={() => requestRecallReveal(guest?.cardKey ?? `word-${word.id}`)}><RecallHeadword text={studied.hanzi} revealed={recallRevealed}/></RecallRevealTarget> : <RecallHeadword text={studied.hanzi} revealed={recallRevealed}/> } : headwordHints ? { glyphContent: <HeadwordGlyphs word={word} pairing={pairing}/> } : {})}
+      {...(idiomTraditional ? { formSwitch: <IdiomForms simplified={word.hanzi} traditional={idiomTraditional} selected={studyTraditional ? 'traditional' : 'simplified'} hideGlyph={recall}/> }
+        : traditionalForms.length ? { formSwitch: <VocabularyForms simplified={word.hanzi} traditional={traditionalForms} selected={selectedForm ?? word.hanzi} hideGlyph={recall}/> } : {})}
+      {...((pairing.paired || !word.pinyin || groupedReadings) ? { pinyinContent: <>{word.pinyin && <span className="pinyin" title={impliedReadingNote(word)}>{pairing.pinyinText ?? word.pinyin}</span>}<AudioControlGroup>{speaker}{vocabularyKind(word) === 'word' && <TonePairLink word={word} variant="header"/>}</AudioControlGroup>{groupedReadings && <GroupedVocabularyReadings word={word} speaker={speaker}/>}</> } : {})}
+      {...(moreMeanings ? { meaningExtra: moreMeanings } : {})} {...(detailSource ? { source: detailSource } : {})}
+      pill={!idiom && hasPills ? <WordIdentityPills word={word} traditional={false} hsk={false}/> : undefined}
+      category={<RecordKindSwitch glyph={word.hanzi} label={kindLabel} current={{ word: word.id }}/>}
+      compactHero={idiom ? 'idiom' : vocabularyKind(word) === 'phrase' ? 'phrase' : false}
+      glyphClassName="vocabulary-hanzi" pinyin={word.pinyin} meaning={headMeaning}
+      {...(usageNote ? { meaningNote: recall ? <MeaningText text={usageNote} sentence/> : usageNote } : {})}
+      script={word.script} audio={speaker} chartLink={vocabularyKind(word) === 'word' ? (Array.from(word.hanzi).length === 1 ? <SoundChartLink reading={word.pinyin} from={word.hanzi} variant="header"/> : <TonePairLink word={word} variant="header"/>) : undefined}/>
     {audioError && <p role="status" className="library-note">{audioError}{canTts && <> <Button variant="link" size="sm" className="h-auto p-0" onClick={() => listen(true)}>Use Browser TTS</Button></>}</p>}
     {/* HSK level/index is plain metadata immediately before Part of speech; only its value is red. */}
     {/* Usage | Practice: the same card, heading and facts; switching replaces the history entry. */}
@@ -273,11 +342,11 @@ function FullWordDetailContent({ word: recordedWord, onNavigate, rankSource, gue
     </>}
     {/* Decomposition and Etymology tabs: a one-character word shows its own breakdown and
         inherited notes; longer records choose one character with the tab's own selector. */}
-    {!guest && <CardFaces key={`${word.id}${studyTraditional ? ':traditional' : ''}`} view={view} etymology={cardEtymology} characters={faceCharacters}
+    {!guest && <CardFaces key={`${word.id}:${selectedForm ?? ''}`} view={view} etymology={cardEtymology} characters={faceCharacters}
       decomposition={{ info: <VocabularyDecompositionInfo word={word}/>, body: <VocabularyDecomposition word={studied} bare/> }}/>}
     {/* Practice face (the word's character strip, writing square and Strokes drawer) + the
         Print sheet footer shown under every tab. */}
-    {!guest && <StrokesPage key={studyTraditional ? 'traditional' : 'recorded'} initialCharacter={studied.hanzi} focus={card.focus} mode={card.mode} onModeChange={card.setMode}
+    {!guest && <StrokesPage key={selectedForm ?? 'recorded'} initialCharacter={studied.hanzi} focus={card.focus} mode={card.mode} onModeChange={card.setMode}
       embedded={{ view, cardKey: `word-${word.id}`, word: studied, onFocus: card.setFocus, onRecallRevealed: setRecallRevealed, etymology: null, decomposition: null,
         rowActions: (faceCharacters.length === 1 ? word.hanzi : undefined) ? <FindSimilarAction similar={word.hanzi} onNavigate={close}/> : undefined,
         footer: (preferences.cardExamplesLinks === true && (hosted?.kind === 'glyph' ? hosted.library === 'Characters' : Boolean(word.sentence || vocabularyKind(word) === 'word')) ? externalExampleSources(word.hanzi)[0] : undefined) ? <DetailWebAction hanzi={word.hanzi} internetSearch={preferences.cardExamplesLinks === true && (hosted?.kind === 'glyph' ? hosted.library === 'Characters' : Boolean(word.sentence || vocabularyKind(word) === 'word')) ? externalExampleSources(word.hanzi)[0] : undefined}/> : undefined }}/>}

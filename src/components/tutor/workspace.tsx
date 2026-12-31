@@ -13,6 +13,7 @@ import { setTtsEngine } from '@/lib/audio';
 import { useAdminAccess, webSearchLinksEnabled } from '@/lib/admin-access';
 import { addOwnEntries, mergeOwnEntries, OWN_ENTRIES_STORAGE_KEY, ownEntryWord, removeOwnEntry, restoreOwnEntries, storedOwnEntries, updateOwnEntry, type OwnEntry, type OwnEntryDraft } from '@/lib/own-entries';
 import { addCollectionItems, bookmarkRangeIds, clearCollection, COLLECTIONS_STORAGE_KEY, createCollection, DEFAULT_COLLECTION_ID, deleteCollection, duplicateCollection, importCollection, importWorkspace, mergeCollections, renameCollection, restoreCollections, storedCollections, toggleCollectionItem, type BookmarkCollection, type CollectionFileItem, type ImportMode, type MergeTarget, type WorkspaceImportMode } from '@/lib/collections';
+import { groupVocabularyWords, vocabularyGroupIds, vocabularyPrimaryId } from '@/lib/vocabulary-groups';
 /** Collection management for the Collections page and the bookmark menu. Every action keeps
  * the built-in Default collection first; `create` and `importFile` return the collection's ID. */
 export type CollectionActions = { /** Apply an entire validated workspace in one state update. */ importWorkspace: (collections: readonly { name: string; items: readonly CollectionFileItem[] }[], mode: WorkspaceImportMode, ownEntries?: readonly OwnEntry[]) => void; newWorkspace: () => void; create: (name: string) => string; rename: (id: string, name: string) => void; remove: (id: string) => void; clear: (id: string) => void; /** `copyName` names the new collection when mode is 'copy'. */ importFile: (file: { name: string; items: readonly CollectionFileItem[] }, mode: ImportMode, copyName?: string) => { id: string; added: number }; /** Copies a collection under a new name; returns the copy's ID. */ duplicate: (id: string, name: string) => string; /** Combines the named collections into an existing or a new one; sources stay as they are. */ merge: (sourceIds: readonly string[], target: MergeTarget) => { id: string; added: number } };
@@ -78,8 +79,17 @@ export function WorkspaceProvider({ children, catalogDemand = 'none', catalogPat
     setCollectionsLoaded(true);
   }, [updateCollections]);
   useEffect(() => { if (collectionsLoaded) { try { localStorage.setItem(COLLECTIONS_STORAGE_KEY, JSON.stringify(storedCollections(bookmarkCollections))); } catch { /* storage full or unavailable: keep for this visit */ } } }, [bookmarkCollections, collectionsLoaded]);
-  const saved = useMemo(() => bookmarkCollections[0]?.itemIds ?? [], [bookmarkCollections]);
-  const toggleSaved = useCallback((id: string, collectionId: string = DEFAULT_COLLECTION_ID) => updateCollections(toggleCollectionItem(collectionsRef.current, collectionId, id)), [updateCollections]);
+  const saved = useMemo(() => [...new Set((bookmarkCollections[0]?.itemIds ?? []).flatMap(id => [id, vocabularyPrimaryId(id)]))], [bookmarkCollections]);
+  const toggleSaved = useCallback((id: string, collectionId: string = DEFAULT_COLLECTION_ID) => {
+    const ids = vocabularyGroupIds(id);
+    const target = collectionsRef.current.find(collection => collection.id === collectionId);
+    if (!target) return;
+    const existing = ids.filter(candidate => target.itemIds.includes(candidate));
+    let next = collectionsRef.current;
+    if (existing.length) for (const candidate of existing) next = toggleCollectionItem(next, collectionId, candidate);
+    else next = toggleCollectionItem(next, collectionId, ids[0]!);
+    updateCollections(next);
+  }, [updateCollections]);
   // Per-list and per-collection anchors never leak across pages or detail lists.
   // An order change (filter, sort, paging) invalidates a prior range anchor.
   const bookmarkAnchors = useRef(new WeakMap<object, Map<string, { id: string; order: string }>>());
@@ -87,7 +97,7 @@ export function WorkspaceProvider({ children, catalogDemand = 'none', catalogPat
   const bookmarkCard = useCallback((id: string, collectionId: string, selection: BookmarkRangeSelection | null) => {
     const target = collectionsRef.current.find(c => c.id === collectionId);
     if (!target) return;
-    const adding = selection?.shift || !target.itemIds.includes(id);
+    const adding = selection?.shift || !target.itemIds.some(item => vocabularyPrimaryId(item) === vocabularyPrimaryId(id));
     if (adding) lastBookmarkTarget.current = collectionId;
     if (!selection) { toggleSaved(id, collectionId); return; }
     const anchors = bookmarkAnchors.current.get(selection.scope) ?? new Map<string, { id: string; order: string }>();
@@ -227,7 +237,7 @@ export function WorkspaceProvider({ children, catalogDemand = 'none', catalogPat
   const sentencePhrasesReady = isSentencePhrasesLoaded();
   const includeTraditional = preferences.includeTraditional;
   const visibleItems = useMemo(() => items.filter(w => includeScript(w.script, includeTraditional)), [items, includeTraditional]);
-  const vocabularySearchWords = useMemo(() => vocabularyReady && sentencePhrasesReady ? items : searchWords ? [...searchWords, ...sessionItems].filter(w => includeScript(w.script, includeTraditional)) : null, [vocabularyReady, sentencePhrasesReady, items, searchWords, sessionItems, includeTraditional]);
+  const vocabularySearchWords = useMemo(() => vocabularyReady && sentencePhrasesReady ? groupVocabularyWords(items) : searchWords ? groupVocabularyWords([...searchWords, ...sessionItems].filter(w => includeScript(w.script, includeTraditional))) : null, [vocabularyReady, sentencePhrasesReady, items, searchWords, sessionItems, includeTraditional]);
   const addWord = useCallback((w: Word) => setSessionItems(prev => [...prev, w]), []);
   // One stable value between real changes: the root rerenders on every navigation, and a fresh
   // object here would rerender every card, tile and menu that reads the workspace.

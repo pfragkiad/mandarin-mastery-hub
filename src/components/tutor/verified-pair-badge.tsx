@@ -7,9 +7,9 @@ import { HintBody } from './source-info';
  * pair (a verified simplification pair or a strict printed-shape pair, each with its own hint); contextual relationships and source-only forms never qualify. IdiomForms passes its
  * recorded distinct traditional form explicitly, so the badge describes that dataset's one-to-one
  * written-form pairing without borrowing the character table's Taiwan/Hong Kong assurance. */
-export function VerifiedPairBadge({ glyph, simplified: recordedSimplified, idiom = false }: { glyph: string; simplified?: string; idiom?: boolean }) {
+export function VerifiedPairBadge({ glyph, simplified: recordedSimplified, idiom = false, recordedHint }: { glyph: string; simplified?: string; idiom?: boolean; recordedHint?: string | undefined }) {
   const simplified = recordedSimplified ?? scriptHead(glyph);
-  const hint = idiom ? 'These recorded simplified and traditional idiom forms are a one-to-one pair.' : oneToOnePairHint(simplified, glyph);
+  const hint = recordedHint ?? (idiom ? 'These recorded simplified and traditional idiom forms are a one-to-one pair.' : oneToOnePairHint(simplified, glyph));
   if (simplified === glyph || !hint) return null;
   return <ClickHint content={<HintBody>{hint}</HintBody>}><Button asChild variant="ghost" size="sm" className="word-hsk-id traditional-pill" aria-label={`One-to-one pair: ${simplified} and ${glyph}`}><span><span><span className="text-primary">1</span><span className="text-foreground">-</span><span className="traditional-character">1</span></span></span></Button></ClickHint>;
 }

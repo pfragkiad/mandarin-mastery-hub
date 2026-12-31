@@ -4,6 +4,7 @@ import { filterWords, words } from '@/lib/mandarin';
 import { sortWordsByFrequency } from '@/lib/word-frequency';
 import type { CardReveal } from '@/lib/learning-preferences';
 import { VocabularyPage } from './vocabulary';
+import { DetailSheet } from './detail-sheet';
 
 const state = vi.hoisted(() => ({ mode: 'all' as CardReveal, minimal: false }));
 vi.mock('@/lib/mandarin', async importOriginal => {
@@ -27,7 +28,7 @@ vi.mock('./workspace', () => ({ useSessionCardReveals: () => null, useWorkspace:
 vi.mock('./use-library-density', () => ({ useLibraryDensity: () => ({ size: 12, onPerPageChange: vi.fn() }) }));
 vi.mock('@/lib/selection-scroll', () => ({ useRecordScroll: vi.fn() }));
 vi.mock('./detail-loading', () => ({ useDetailLoading: () => ({ run: vi.fn() }), DetailLoading: () => null }));
-vi.mock('./detail-sheet', () => ({ DetailSheet: () => null }));
+vi.mock('./detail-sheet', () => ({ DetailSheet: vi.fn(() => null) }));
 vi.mock('./record-kind-switch', () => ({ useGuestView: () => null }));
 vi.mock('./word-card', () => ({ WordCard: () => null, WordDetailContent: () => null }));
 vi.mock('./catalog-pagination', () => ({ CatalogPagination: () => null, StickyPagination: () => null }));
@@ -41,6 +42,11 @@ vi.mock('./source-info', async () => { const actual = await vi.importActual<type
 afterEach(() => { cleanup(); state.mode = 'all'; state.minimal = false; });
 
 describe('Vocabulary keyboard paging', () => {
+  it('resolves an old reviewed source ID to its HSK detail card', () => {
+    vi.mocked(DetailSheet).mockClear();
+    render(<VocabularyPage initialWordId="cee686f7-916e-5da4-b551-04c4b231d405" onWordOpen={vi.fn()}/>);
+    expect(vi.mocked(DetailSheet).mock.calls.some(([props]) => props.title === 'Details for 没有')).toBe(true);
+  });
   it.each(['word', 'phrase', 'idiom'] as const)('%s popover clear preserves search text and mode', tab => {
     const change = vi.fn();
     const { getByRole } = render(<VocabularyPage tab={tab} initialQuery="shi4" py="exact" level="HSK 1" onFiltersChange={change}/>);

@@ -2,33 +2,27 @@
 
 ## Status
 
-**The vocabulary unification is not implemented.** The user requested that
-the reviewed entries appear unified in the application and that the completed
-changes be pushed. Restoring dependencies and investigating test failures did
-not implement that request. This document and the review are a handover, not
-the implementation.
+**Implemented as display-time grouping, not record deletion.** The 72 reviewed
+unindexed records appear on 71 primary HSK cards; their original records and
+IDs remain in the vocabulary. The four exclusions remain separate.
 
 The user approved proceeding with the recommendations in
-[the overlap review](vocabulary-hsk-overlap-review.md). Preserve the
-reviewer's edits and update the status when implementing the decision.
+[the overlap review](vocabulary-hsk-overlap-review.md). Its reviewer edits and
+the original lexical decisions remain intact.
 
-At the last fetch, local `main` and `origin/main` were both at
-`33b9f01e7e1b783d11959ad588ceea168757529d`. `origin/lovable-sync` was at
-`845ed831c8345a7c460c44675014e2fc2d1b95a4`, already an ancestor of
-`origin/main`. Fetch **all** branches again before pushing and check for
-newer Lovable work; do not rewrite published history.
-
-Worktree state when this handover was prepared:
-
-- `reports/vocabulary-hsk-overlap-review.md` and this handover: documentation
-  for this task, including the external reviewer's edits. Preserve them.
-- `reports/README.md`: modified to link the documentation.
-- `src/routeTree.gen.ts`, `src/styles.css` and
-  `src/test/css-build-safety.test.ts`: unrelated user changes. Do not revert
-  or stage them as part of this task.
-
-No vocabulary data or grouping code was changed in this work. Do not push
-only the review while suggesting that grouping has been implemented.
+[`reviewed-hsk-groups.json`](../src/data/vocabulary/reviewed-hsk-groups.json)
+binds the explicit associations to source tuples.
+[`vocabulary-groups.ts`](../src/lib/vocabulary-groups.ts) validates them and
+groups complete pairs. Old related IDs resolve to the primary card and existing
+bookmarks remain usable. Browse, search and study pools group the same records;
+level-filtered pools load the corresponding source parts. The ordinary card heading combines same-reading senses and shows recorded
+forms; distinct readings and their source-scoped meanings use the existing
+readings control. Attribution stays in the source information control. Audio
+and frequency remain scoped to their exact records; no vocabulary source row changes.
+The shared idiom selector presents recorded script alternatives on the detail
+card. A word's 1-1 badge requires a single Traditional alternative and verified
+one-to-one relationships for every changed character; it does not certify
+identical dictionary glosses.
 
 ## Approved scope and invariants
 
@@ -56,7 +50,7 @@ The prior review verified all 76 unindexed IDs against the repository and
 spot-checked consequential dictionary evidence; it does not claim independent
 external certification of every pair.
 
-## Implementation starting points
+## Implementation locations
 
 - [`src/lib/mandarin.ts`](../src/lib/mandarin.ts): lazy vocabulary loading,
   browse descriptors, search cache and publication of hydrated records.
@@ -76,15 +70,30 @@ external certification of every pair.
   and [`scripts/generate-vocabulary-summary.py`](../scripts/generate-vocabulary-summary.py):
   compact browse and global-search handoffs.
 
-Use explicit, source-bound reviewed associations. A single `traditional`
-field cannot represent all approved forms. Design the grouped display and
-lazy hydration so related unlevelled records can be loaded without bundling
-the whole reference dataset. Compact browsing, hydrated cards and global
-search must agree. Check filters, paging, games, lessons, exact links,
-bookmarks, pronunciation and tone pairs without treating a grouped identity
-as permission to replace or delete its source IDs.
+The associations are source-bound and lazy record loading includes the related
+parts; no full reference vocabulary is included in page bundles. Compact
+browsing, hydrated cards and global search use the same reviewed identities.
 
-## Validation baseline
+## Validation and baseline
+
+The focused grouping, Vocabulary, workspace, flashcards, drawing, global-search
+and pronunciation suites passed 120 tests. Two focused grouped detail tests
+passed, including the distinct `恶心` secondary reading and its audio request.
+`npx tsc --noEmit --pretty false`, an isolated `npm run build`,
+`python scripts/vocabulary_meaning_references.py --check` and
+`python scripts/import-word-frequency.py --check` passed.
+In an isolated development server, opening the former `没有` source ID showed
+the unified HSK card, integrated meanings and shared form selector. The
+`没有`/`沒有` 1-1 hint identifies the independently verified character pair.
+The isolated Vite preview returned HTTP 500 because it looked for
+`dist/server/server.js` despite the Nitro build writing `.output`; the successful
+build and development-server check do not establish that preview works locally.
+
+The full existing word-card example-pills suite has an unrelated assertion
+about the idiom section for `爱`; the existing overview-hint suite has a
+separate HSK-pill assertion failure. The focused changed cases pass. The
+following dependency and compact-search baseline was established before
+implementation:
 
 `npm ci` restored the locked local dependencies: Zod `4.6.7`, Vite `8.4.2`
 and Vitest `4.1.12`. It reported seven dependency advisories and warned that
@@ -106,13 +115,6 @@ this Node runtime's `\p{Script=Han}` does not. The committed search index
 matches the current Python generator exactly, so regeneration alone does
 not resolve this discrepancy. Do not infer that the same failure has been
 confirmed in Lovable; its runtime has not been inspected.
-
-Add focused grouping regression tests, including `没有`, the four exclusions,
-the multiple `恶心` forms, alternative readings/audio, exact old IDs and
-bookmarks, lazy search/browse parity and exact frequency behavior. Address
-or clearly account for the existing parity failure, run appropriate targeted
-tests and build/type checks, and run data regeneration/checks required by
-any files changed. Update the review and directly affected documentation.
 
 ## Before pushing
 

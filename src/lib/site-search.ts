@@ -22,11 +22,13 @@ const wordText = new WeakMap<Word, { source: string; hanziPinyinMeaning: string;
 const wordSearchText = (w: Word) => {
   let text = wordText.get(w);
   const forms = recordedWordForms(w).join(' ');
-  const source = `${forms}\u0000${w.pinyin}\u0000${w.meaning}\u0000${w.translation}`;
+  const readings = [w, ...(w.groupedSources ?? [])].map(source => source.pinyin).join(' ');
+  const meanings = [w, ...(w.groupedSources ?? [])].map(source => source.meaning).join('; ');
+  const source = `${forms}\u0000${readings}\u0000${meanings}\u0000${w.translation}`;
   // Session edits may replace a word's fields, so rebuild if the source text changed.
   if (!text || text.source !== source) {
-    const meaning = normalize(w.meaning);
-    text = { source, hanziPinyinMeaning: normalize(`${forms} ${w.pinyin} ${w.meaning}`), all: normalize(`${forms} ${w.pinyin} ${w.meaning} ${w.translation}`), hanzi: normalize(w.hanzi), meaning, meaningWords: meaning.split(/[^a-z]+/) };
+    const meaning = normalize(meanings);
+    text = { source, hanziPinyinMeaning: normalize(`${forms} ${readings} ${meanings}`), all: normalize(`${forms} ${readings} ${meanings} ${w.translation}`), hanzi: normalize(w.hanzi), meaning, meaningWords: meaning.split(/[^a-z]+/) };
     wordText.set(w, text);
   }
   return text;
@@ -144,11 +146,11 @@ export function searchAll(items: Word[], query: string, includeTraditional = fal
   // every character filed under 干 (年, 平, 幸…) look like a match for 干.
   const hanQuery = /\p{Script=Han}/u.test(written);
   const wordMatch = pinyinMode === 'any'
-    ? (w: Word) => wordSearchText(w).all.includes(q) || pinyinReadingMatches(w.pinyin, query, false)
+    ? (w: Word) => wordSearchText(w).all.includes(q) || [w, ...(w.groupedSources ?? [])].some(source => pinyinReadingMatches(source.pinyin, query, false))
     : pinyinMode === 'hanzi' ? (w: Word) => recordedWordForms(w).some(form => form.includes(written))
     // English: the word's own recorded meaning only, not its example sentence translation.
     : pinyinMode === 'english' ? (w: Word) => wordSearchText(w).meaning.includes(q)
-    : (w: Word) => pinyinReadingMatches(w.pinyin, query, pinyinMode === 'exact');
+    : (w: Word) => [w, ...(w.groupedSources ?? [])].some(source => pinyinReadingMatches(source.pinyin, query, pinyinMode === 'exact'));
   const wordHits: SearchHit[] = items
     // Keep free-text discovery while sharing tone-number matching with library filters.
     .filter(w => includeScript(w.script, includeTraditional) && wordMatch(w))
@@ -166,7 +168,8 @@ export function searchAll(items: Word[], query: string, includeTraditional = fal
   const wordTier = (word: Word) => {
     if (recordedWordForms(word).some(form => normalize(form) === q)) return WRITTEN_FORM;
     if (hanQuery) return recordedWordForms(word).some(form => form.includes(written)) ? 0 : OTHER_TEXT;
-    return scopeStep([word.pinyin], word.meaning, 0) ?? OTHER_TEXT;
+    return lowest(scopeStep([word.pinyin], word.meaning, 0),
+      ...(word.groupedSources ?? []).map(source => scopeStep([source.pinyin], source.meaning, SECONDARY))) ?? OTHER_TEXT;
   };
   type RefRow = (typeof referenceCatalog)[number]['entries'][number];
   /** Steps of a glyph row per reading. Only a designated primary reading splits the readings;

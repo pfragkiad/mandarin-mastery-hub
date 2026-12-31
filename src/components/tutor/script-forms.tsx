@@ -6,7 +6,7 @@ import { Link } from '@tanstack/react-router';
 import { ArrowLeftRight, ChevronDown, Globe } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { SourceInfo } from '@/components/tutor/source-info';
-import { associationNote, characterVariants, CONTEXT_DEPENDENT, oneToOnePairHint, regionalFormSentence, regionalFormsFor, regionalTraditionalTag, regionalTraditionalTriple, relatedGroup, scriptGroup, selectorScriptGroup, verifiedOneToOneRow, type AssociationNote, type RegionalForm } from '@/lib/character-variants';
+import { associationNote, characterVariants, CONTEXT_DEPENDENT, oneToOnePairHint, oneToOneRecordedWordHint, regionalFormSentence, regionalFormsFor, regionalTraditionalTag, regionalTraditionalTriple, relatedGroup, scriptGroup, selectorScriptGroup, verifiedOneToOneRow, type AssociationNote, type RegionalForm } from '@/lib/character-variants';
 import { componentCardGlyphs, componentFamilyGroup } from '@/lib/component-families';
 import { resolveEtymology, type RelatedForm } from '@/lib/etymology';
 import { FormSwitchThumb } from './form-switch-thumb';
@@ -364,24 +364,30 @@ export function RegionalForms({ glyph }: { glyph: string }) {
  * search with a replaced history entry (same card, like every other form switch); the card then
  * draws, breaks down and annotates that form's own characters.
  */
-export function IdiomForms({ simplified, traditional, selected, hideGlyph = false }: { simplified: string; traditional: string; selected: 'simplified' | 'traditional'; hideGlyph?: boolean }) {
-  const tiles = [{ id: 'simplified' as const, text: simplified, label: 'Simplified' }, { id: 'traditional' as const, text: traditional, label: 'Traditional' }];
+/** Recorded vocabulary forms share the idiom selector; multiple traditional forms retain exact URLs. */
+export function VocabularyForms({ simplified, traditional, selected, hideGlyph = false, idiom = false }: { simplified: string; traditional: readonly string[]; selected: string; hideGlyph?: boolean; idiom?: boolean }) {
+  const tiles = [{ text: simplified, label: 'Simplified', form: undefined }, ...traditional.map((text, index) => ({ text, label: 'Traditional', form: index === 0 ? 'traditional' : text }))];
+  const recordedHint = traditional.length === 1 && !idiom ? oneToOneRecordedWordHint(simplified, traditional[0]!) : undefined;
   return <div className="radical-family-section script-forms form-switch idiom-forms">
-    <div className="radical-form-list" role="group" aria-label={`Script forms of ${simplified}`} style={{ '--form-switch-cols': 2 } as CSSProperties}>
+    <div className={`radical-form-list${tiles.length > 2 ? ' is-multiple' : ''}`} role="group" aria-label={`Script forms of ${simplified}`} style={{ '--form-switch-cols': formSwitchColumns(tiles.length) } as CSSProperties}>
       <FormSwitchThumb/>
       {/* Every recorded idiom traditional field is one distinct counterpart of its simplified
           headword; the badge never certifies an inferred or context-dependent character pair. */}
-      <span className="form-pair-marker"><VerifiedPairBadge glyph={traditional} simplified={simplified} idiom/></span>
+      {traditional.length === 1 && (idiom || recordedHint) && <span className="form-pair-marker"><VerifiedPairBadge glyph={traditional[0]!} simplified={simplified} idiom={idiom} recordedHint={recordedHint}/></span>}
       {tiles.map(tile => {
-        const current = tile.id === selected;
+        const current = tile.text === selected;
         const hint = current ? `Drawing the ${tile.label.toLowerCase()} form` : `Draw the ${tile.label.toLowerCase()} form`;
-        return <Button key={tile.id} asChild variant="ghost" className={`radical-form-choice ${tile.id === 'traditional' ? 'is-traditional' : ''} ${current ? 'is-selected' : ''}`}>
+        return <Button key={tile.text} asChild variant="ghost" className={`radical-form-choice ${tile.form ? 'is-traditional' : ''} ${current ? 'is-selected' : ''}`}>
           {/* The character position belongs to the other form's character list, so it restarts. */}
-          <Link to="." search={((prev: Record<string, unknown>) => { const { form: _form, focus: _focus, ...rest } = prev; return tile.id === 'traditional' ? { ...rest, form: 'traditional' } : rest; }) as never} replace resetScroll={false} data-replace="true" aria-current={current ? 'true' : undefined} title={hint} aria-label={`${tile.label} form · ${hint}`}>
-            {!hideGlyph && tile.id === 'traditional' && <TileStampHint glyph={tile.text} traditional counterpart={simplified}/>}<FormSwitchGlyph glyph={tile.text} hidden={hideGlyph}/><span className="form-switch-text"><b>{tile.label}</b></span>
+          <Link to="." search={((prev: Record<string, unknown>) => { const { form: _form, focus: _focus, ...rest } = prev; return tile.form ? { ...rest, form: tile.form } : rest; }) as never} replace resetScroll={false} data-replace="true" aria-current={current ? 'true' : undefined} title={hint} aria-label={`${tile.label} form · ${hint}${tiles.length > 2 ? ` ${tile.text}` : ''}`}>
+            {!hideGlyph && tile.form && <TileStampHint glyph={tile.text} traditional counterpart={simplified}/>}<FormSwitchGlyph glyph={tile.text} hidden={hideGlyph}/><span className="form-switch-text"><b>{tile.label}</b></span>
           </Link>
         </Button>;
       })}
     </div>
   </div>;
+}
+
+export function IdiomForms({ simplified, traditional, selected, hideGlyph = false }: { simplified: string; traditional: string; selected: 'simplified' | 'traditional'; hideGlyph?: boolean }) {
+  return <VocabularyForms simplified={simplified} traditional={[traditional]} selected={selected === 'traditional' ? traditional : simplified} hideGlyph={hideGlyph} idiom/>;
 }

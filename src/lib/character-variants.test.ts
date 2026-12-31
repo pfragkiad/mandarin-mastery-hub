@@ -1,7 +1,7 @@
 import { readCatalog } from '@/test/catalog-fixture';
 import { readFileSync } from 'node:fs';
 import { beforeAll, describe, expect, it } from 'vitest';
-import { associationNote, characterVariants, hydrateCharacterVariants, oneToOnePairHint, regionalFormSentences, regionalFormsFor, regionalTraditionalTag, regionalTraditionalTriple, relatedGroup, scriptGroup, scriptHead, selectorScriptGroup, VERIFIED_PAIR_HINT, verifiedOneToOneRow, type CharacterVariantFile } from './character-variants';
+import { associationNote, characterVariants, hydrateCharacterVariants, oneToOnePairHint, oneToOneRecordedWordHint, regionalFormSentences, regionalFormsFor, regionalTraditionalTag, regionalTraditionalTriple, relatedGroup, scriptGroup, scriptHead, selectorScriptGroup, VERIFIED_PAIR_HINT, verifiedOneToOneRow, type CharacterVariantFile } from './character-variants';
 import { splitReadings, isMultiReading } from '@/components/tutor/reading-speakers';
 
 beforeAll(() => hydrateCharacterVariants(JSON.parse(readFileSync('public/data/character-variants-v1.4.0.json', 'utf8')) as CharacterVariantFile));
@@ -120,6 +120,12 @@ describe('full 2013 & OpenCC variant audit coverage', () => {
     expect(verifiedOneToOneRow('兑', '兌')).toBeUndefined();
     expect(oneToOnePairHint('着', '著')).toBeUndefined();
     expect(oneToOnePairHint('说', '說')).toBeUndefined();
+  });
+  it('marks a recorded word pair only when every changed character is verified one-to-one', () => {
+    expect(oneToOneRecordedWordHint('没有', '沒有')).toContain('没 / 沒');
+    expect(oneToOneRecordedWordHint('了解', '瞭解')).toBeUndefined();
+    expect(oneToOneRecordedWordHint('恶心', '惡心')).toBeUndefined();
+    expect(oneToOneRecordedWordHint('没有', '没')).toBeUndefined();
   });
   it('links unpaired regional forms without merging their cards', () => {
     expect(regionalFormSentences('峰')).toEqual(['Where Hong Kong writes 峯, Taiwan writes 峰.']);
