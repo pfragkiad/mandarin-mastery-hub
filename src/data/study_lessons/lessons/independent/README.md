@@ -1,4 +1,4 @@
-# Independent character lessons
+# Independent lessons
 
 `CHARACTER_LESSON_CI/` and `CHARACTER_LESSON_YI/` contain the supplied lessons for
 次 and 以. Each directory keeps canonical JSON, HTML, Markdown and `report.md`.
@@ -8,6 +8,12 @@
 files from the current Other Lessons package. The current package adds eleven three-line constructions across the two lessons;
 lesson, construction and checkpoint IDs are preserved.
 The lessons remain independent of course placement.
+
+`GRAMMAR_LESSON_MEASURE_WORDS/` is written in this project and installed from its own
+[package](../../../../../importer/data/lessons/README.md) with the same four files. To change
+it, edit and run `scripts/build-measure-words-lesson.py`, update the checksum in
+`scripts/import-lesson-measure-words.py`, then run that importer with `--write`
+(both need `jsonschema`). Do not edit the installed files.
 
 See the [source guide](../../../../../importer/data/lessons/README.md) and
 [import audit](../../../../../reports/lessons-3.6.1-import.json).

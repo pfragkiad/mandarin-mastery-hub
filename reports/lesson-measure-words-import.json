@@ -1,0 +1,26 @@
+{
+  "source": {
+    "file": "Mandarin_Grammar_Lesson_Measure_Words_v1.0.0_taxonomy-v2.0.0.zip",
+    "sha256": "27e50118f7e24887b67aa3b2ba88e2961ba28d13999f078236d7ddc7f8d36a39"
+  },
+  "checks": {
+    "schemaAndCatalogueReferencesValidated": true,
+    "entries": 245,
+    "namedEntryGroups": 7,
+    "threeLinePatterns": 5,
+    "practiceQuestions": 5,
+    "checkpointIdentitiesPreserved": true
+  },
+  "lesson": {
+    "lesson_id": "grammar-measure-words",
+    "directory": "src/data/study_lessons/lessons/independent/GRAMMAR_LESSON_MEASURE_WORDS",
+    "schema_version": "mandarin-general-lesson/3.4.0",
+    "nestedSha256": "da3281463ea7ecc0ac332e87a37c0edbfbab6c48c52b3e602eb0a6df017f9d69",
+    "files": {
+      "GRAMMAR_LESSON_MEASURE_WORDS.json": "5221699c2573f3712187ad36bb227c9a73ac3987f463821a675d0ff575f0ab54",
+      "GRAMMAR_LESSON_MEASURE_WORDS.html": "8d85e3225c0fcfb950586a83f4bc4b43c25936577e312d90693be79262313fa2",
+      "GRAMMAR_LESSON_MEASURE_WORDS.md": "0eb934f773903dc61f0365ad3585ba3262bfc3b1f19fd4fe299f6a8390c76731",
+      "report.md": "cd6eadde75d73038e8bb1538b76d5a8ba985af1b53813da8a1b905ec09fd42c4"
+    }
+  }
+}

@@ -27,7 +27,7 @@ import { ArrowLeft, ArrowRight, BookText, Check, CheckCircle2, ChevronDown, Exte
 import { Button } from '@/components/ui/button';
 import { detailTrail } from '@/lib/detail-trail';
 import { parseAnswerLines } from '@/lib/lesson-answer';
-import { correctLessonChoices, syllabusEntryFor, type PlanLine, type TopicExample, type TopicVocabItem, type LessonBlock, type LessonChoice, type LessonDocument, type LessonPreference, type LessonQuestion, type LessonSummary, type LessonVocabItem } from '@/lib/lessons';
+import { correctLessonChoices, syllabusEntryFor, type PlanLine, type TopicExample, type TopicVocabItem, type LessonBlock, type LessonChoice, type LessonDocument, type LessonPreference, type LessonQuestion, type LessonSummary, type LessonVocabItem, type ReviewSetItem } from '@/lib/lessons';
 import { toPatternHeading } from '@/lib/lesson-pattern';
 import { LessonHeadword, LessonPairedLine, LessonPatternHeading, LessonTerm, LessonText, LessonWord } from './lesson-text';
 import { positionsOf, type LessonPosition } from '@/lib/lesson-curricula';
@@ -365,7 +365,9 @@ export function LessonPage({ lesson, priority, onPriority }: { lesson: LessonDoc
   for (const b of blocks) {
     // The final-study importer keeps the source's vocabulary bank independent
     // of library matches, including words with no Vocabulary record.
-    if (b.kind === 'review_set' && b.items.length) sections.push({ id: `block-${b.id}`, title: b.id === 'study-vocabulary' ? 'Vocabulary' : 'Key expressions', hint: count(b.items.length, b.id === 'study-vocabulary' ? 'entry' : 'expression'), body: <LessonEntryGrid cards={b.items.map((item, i) => ({
+    if (b.kind !== 'review_set' || !b.items.length) continue;
+    const groupLabel = b.id === 'study-vocabulary' ? 'Vocabulary' : sharedUsageLabel(b.items);
+    sections.push({ id: `block-${b.id}`, title: groupLabel ?? 'Key expressions', hint: count(b.items.length, groupLabel ? 'entry' : 'expression'), body: <LessonEntryGrid cards={b.items.map((item, i) => ({
       key: item.expression_id ?? `${item.hanzi}-${i}`, associated: Boolean(exactLessonWord(items, item.hanzi, item.pinyin)), word: exactLessonWord(items, item.hanzi, item.pinyin),
       content: <KeyExpressionCard hanzi={item.hanzi} pinyin={item.pinyin} meaning={item.meaning_en} usageLabel={item.usage_label} usageNote={item.usage_note}/>,
     }))}/> });
@@ -812,6 +814,13 @@ function TopicWordCard({ item, record }: { item: TopicVocabItem; record: Word | 
 function exactLessonWord(items: readonly Word[], hanzi: string, pinyin: string): Word | null {
   const matches = items.filter(w => w.hanzi === hanzi && sameReading(w.pinyin, pinyin));
   return matches.length === 1 ? matches[0] ?? null : null;
+}
+
+/** A review set whose items all record one usage label is a named group (e.g. "P1 · Essential");
+ *  mixed or missing labels name nothing. */
+function sharedUsageLabel(items: readonly ReviewSetItem[]): string | undefined {
+  const label = items[0]?.usage_label;
+  return label && items.every(item => item.usage_label === label) ? label : undefined;
 }
 
 function KeyExpressionCard({ hanzi, pinyin, meaning, usageLabel, usageNote }: { hanzi: string; pinyin: string; meaning?: string | undefined; usageLabel?: string | undefined; usageNote?: string | undefined }) {

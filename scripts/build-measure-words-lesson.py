@@ -1,34 +1,32 @@
 #!/usr/bin/env python3
-"""Build and validate the independent Measure Words (量词) grammar lesson (212 entries).
+"""Build the Measure Words (量词) grammar lesson package (245 entries).
 
-Writes:
-  src/data/study_lessons/lessons/independent/GRAMMAR_LESSON_MEASURE_WORDS/GRAMMAR_LESSON_MEASURE_WORDS.json
-Then validates against general_lesson.schema.json + catalog_ids.json,
-regenerates lesson-summaries.json, and syncs public/data/.
+Validates the lesson, then writes only
+  importer/data/lessons/Mandarin_Grammar_Lesson_Measure_Words_v1.0.0_taxonomy-v2.0.0.zip
+holding README.md and the four-file lesson ZIP (JSON, HTML, Markdown, report.md).
+Install it with import-lesson-measure-words.py, which pins the printed SHA-256;
+raise VERSION and update that pin whenever the content changes. Requires jsonschema.
 """
 from __future__ import annotations
 
-import importlib.util
+import hashlib
+import io
 import json
 from pathlib import Path
 import sys
 import unicodedata
+import zipfile
 
 sys.dont_write_bytecode = True
 ROOT = Path(__file__).resolve().parent.parent
 CORE = ROOT / 'src/data/study_lessons/core'
-OUT_DIR = ROOT / 'src/data/study_lessons/lessons/independent/GRAMMAR_LESSON_MEASURE_WORDS'
+STEM = 'GRAMMAR_LESSON_MEASURE_WORDS'
+VERSION = '1.0.0'
+OUT_ZIP = ROOT / f'importer/data/lessons/Mandarin_Grammar_Lesson_Measure_Words_v{VERSION}_taxonomy-v2.0.0.zip'
 
 sys.path.insert(0, str(CORE))
+import generate_lesson
 import validate_core
-
-spec_sum = importlib.util.spec_from_file_location('lesson_summaries', ROOT / 'scripts/generate-lesson-summaries.py')
-summaries = importlib.util.module_from_spec(spec_sum)
-spec_sum.loader.exec_module(summaries)
-
-spec_pub = importlib.util.spec_from_file_location('sync_public_data', ROOT / 'scripts/sync-public-data.py')
-sync_pub = importlib.util.module_from_spec(spec_pub)
-spec_pub.loader.exec_module(sync_pub)
 
 # (num, simp, trad_or_None, pinyin, usage_en, ex_phrase, ex_pinyin, ex_en, sentence_or_None)
 TIERS = [
@@ -679,30 +677,55 @@ def build_lesson(catalog: dict[str, str]) -> dict:
     return doc
 
 
+def render_report(doc: dict) -> str:
+    sets = '\n'.join(f'- {label}: {len(rows)} entries' for label, _, rows in TIERS)
+    return (
+        f'# {doc["lesson"]["title"]} ({STEM})\n\n'
+        f'- **Lesson ID:** `{doc["lesson_id"]}`\n'
+        f'- **Schema:** `{doc["schema_version"]}`\n'
+        f'- **Package version:** {VERSION}\n'
+        '- **Source:** written in this project (`scripts/build-measure-words-lesson.py`); no external source package.\n'
+        '- **Placement:** independent; in no course.\n'
+        f'- **Editorial status:** {doc["metadata"]["status"]}; structurally validated against the Core general-lesson schema and exact catalogue IDs. No independent linguistic review is recorded.\n\n'
+        f'## Entry groups\n\n{sets}\n'
+    )
+
+
+def lesson_files(doc: dict) -> dict[str, bytes]:
+    html, markdown = generate_lesson.render_lesson(doc)
+    texts = {
+        f'{STEM}.json': json.dumps(doc, ensure_ascii=False, indent=2) + '\n',
+        f'{STEM}.html': html,
+        f'{STEM}.md': markdown,
+        'report.md': render_report(doc),
+    }
+    return {name: text.encode('utf-8') for name, text in texts.items()}
+
+
+def zip_bytes(files: dict[str, bytes]) -> bytes:
+    """Fixed member dates, so rebuilding unchanged content keeps the pinned checksum."""
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, 'w') as package:
+        for name, data in files.items():
+            info = zipfile.ZipInfo(name, date_time=(1980, 1, 1, 0, 0, 0))
+            info.create_system = 3
+            info.compress_type = zipfile.ZIP_DEFLATED
+            package.writestr(info, data)
+    return buf.getvalue()
+
+
 def main():
     catalog = json.loads((ROOT / 'public/data/catalog_ids.json').read_bytes())['characters']
     doc = build_lesson(catalog)
     validate_core.checks_lesson(doc, catalog)
-
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
-    out_json = OUT_DIR / 'GRAMMAR_LESSON_MEASURE_WORDS.json'
-    out_json.write_bytes((json.dumps(doc, ensure_ascii=False, indent=2) + '\n').encode('utf-8'))
-
-    # Update lesson-cards.json
-    cards_path = ROOT / 'src/data/study_lessons/lessons/lesson-cards.json'
-    cards_doc = json.loads(cards_path.read_bytes())
-    req = sum(1 for s in doc['progress']['sections'] for c in s['checkpoints'] if not c['optional'])
-    opt = sum(1 for s in doc['progress']['sections'] for c in s['checkpoints'] if c['optional'])
-    cards_doc['lessons'][doc['lesson_id']] = {
-        'required': req,
-        'optional': opt,
-        'estimated_minutes': doc['estimated_minutes'],
-    }
-    cards_path.write_bytes((json.dumps(cards_doc, ensure_ascii=False, indent=2) + '\n').encode('utf-8'))
-
-    summaries.main()
-    l_count = sync_pub.sync_lessons()
-    print(f'Wrote {out_json.relative_to(ROOT)} (245 measure words, {req} req / {opt} opt checkpoints, synced {l_count} lessons to public/data/)')
+    readme = (
+        f'# Mandarin Measure Words lesson v{VERSION}\n\n'
+        f'One independent grammar lesson (`{doc["lesson_id"]}`, `{doc["schema_version"]}`, taxonomy v2.0.0) with '
+        f'{sum(len(rows) for _, _, rows in TIERS)} entries in {len(TIERS)} groups. Written in this project, not externally supplied.\n'
+    )
+    raw = zip_bytes({'README.md': readme.encode('utf-8'), f'independent/{STEM}.zip': zip_bytes(lesson_files(doc))})
+    OUT_ZIP.write_bytes(raw)
+    print(f'Wrote {OUT_ZIP.relative_to(ROOT)} ({len(raw):,} bytes)\nSHA256: {hashlib.sha256(raw).hexdigest()}')
 
 
 if __name__ == '__main__':

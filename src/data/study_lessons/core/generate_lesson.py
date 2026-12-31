@@ -314,16 +314,26 @@ def render_character(data,refs):
         for q in s['practice']['questions']:m +=[question_md(q)]
     return '\n'.join(a),'\n\n'.join(z for z in m if z)+'\n'
 
+def shared_usage_label(block):
+    """The one usage label every item of a review set records (its group name), else None."""
+    labels={it.get('usage_label') for it in block.get('items',[]) if isinstance(it,dict)}
+    return next(iter(labels)) if len(labels)==1 else None
+
 def render_general(data,refs):
     a=['<h2>Learning objectives</h2><ul>']
     for ob in data['learning_objectives']:a.append(f'<li>{rich(ob,refs)}</li>')
     a.append('</ul>')
     m=['# '+data['lesson']['title'],data['lesson']['description'],'## Learning objectives',*['- '+v for v in data['learning_objectives']]]
     for block in data['sections']['blocks']:
-        name=block.get('title') or block.get('kind','Lesson section').replace('_',' ').title()
+        group=shared_usage_label(block)
+        name=block.get('title') or group or block.get('kind','Lesson section').replace('_',' ').title()
         a.append(f'<h2>{rich(name,refs)}</h2>');m.append('## '+name)
         if block.get('text'):
             a.append(f'<p>{rich(block["text"],refs)}</p>');m.append(block['text'])
+        if block.get('kind')=='grammar_pattern':
+            gloss=block.get('pattern_pseudo_translation')
+            a.append(f'<p><b>{pair(block["pattern_hanzi"],block["pattern_pinyin"],refs)}</b></p>'+(f'<p class="muted">{esc(gloss)}</p>' if gloss else '')+f'<p>{rich(block["function_en"],refs)}</p>'+ex_html(block['example'],refs))
+            m.extend([f'**{block["pattern_hanzi"]}** ({block["pattern_pinyin"]})',*([f'`{gloss}`'] if gloss else []),block['function_en'],example_md(block['example'])])
         for turn in block.get('turns',[]):
             speaker=turn.get('speaker','Speaker')
             a.append(f'<p><b>{esc(speaker)}:</b> {pair(turn["hanzi"],turn["pinyin"],refs)} — {esc(turn["english"])}</p>')
@@ -332,7 +342,10 @@ def render_general(data,refs):
             if isinstance(it,str):a.append(f'<p>{rich(it,refs)}</p>');m.append(it)
             elif isinstance(it,dict):
                 h=it.get('hanzi');p=it.get('pinyin');eng=it.get('english') or it.get('meaning_en') or ''
-                if h and p:a.append(f'<p>{pair(h,p,refs)} — {esc(eng)}</p>');m.append(f'{h} ({p}) — {eng}')
+                if h and p:
+                    a.append(f'<p>{pair(h,p,refs)} — {esc(eng)}</p>');m.append(f'{h} ({p}) — {eng}')
+                    note=': '.join(v for v in (None if group else it.get('usage_label'),it.get('usage_note')) if v)
+                    if note:a.append(f'<p class="note">{rich(note,refs)}</p>');m.append('> '+note)
                 else:
                     a.append(f'<p>{rich(it.get("text",str(it)),refs)}</p>');m.append(it.get('text',str(it)))
     if data['sections']['practice']['enabled']:
