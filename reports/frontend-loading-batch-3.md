@@ -1,5 +1,9 @@
 # D3 — Complete Vocabulary browsing index and demand-loaded parts
 
+Published follow-up: [live verification and D2 assertion cleanup](published-d3-f1-verification.md)
+closes the later publication/CDN checks and four stale assertions. The original
+batch measurements and verification scope are retained below.
+
 Implementation `f74c61954`; Search alignment `12a368e9f`; course-deck readiness
 `27bd3997c`. Baseline `058a8749e` (D2).
 [Verification data](frontend-loading-batch-3.json) records the controlled browser

@@ -1,5 +1,12 @@
 # Audit and review reports
 
+[Published D3/F1 verification and assertion cleanup](published-d3-f1-verification.md)
+closes the publication/live-network check: ten error-free cold navigations,
+306 exact font responses, default Words data at 4.82 MB gzip, and the four stale
+D2 assertions resolved with 61 passing related tests.
+[Verification data](published-d3-f1-verification.json) retains the source scope
+and distinguishes live font fitting from local-adapter text snapshots.
+
 [D3 Vocabulary loading](frontend-loading-batch-3.md) records complete-index
 filter/sort parity, exact owning-part loading, compact Search alignment and
 controlled cold-load savings. [F1 font renewal](vocabulary-font-renewal-f1.md)

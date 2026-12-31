@@ -1,5 +1,9 @@
 # F1 — Verified primary Vocabulary font renewal
 
+Published follow-up: [live verification and D2 assertion cleanup](published-d3-f1-verification.md)
+closes the later publication/CDN checks and four stale assertions. The original
+batch measurements and verification scope are retained below.
+
 Implementation `7d7632d31`; fallback-priority guard `838ee3d34`; baseline `058a8749e`.
 [Verification data](vocabulary-font-renewal-f1.json) and the
 [font handoff](../public/fonts/vocabulary-renewal/README.md) retain source hashes,

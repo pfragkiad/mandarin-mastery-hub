@@ -48,7 +48,9 @@
 - [x] Complete [loading batch 2 — catalogue/usage demand](reports/frontend-loading-batch-2.md): keep first-entry metadata eager, defer character ranks off Vocabulary grids and catalogue/usage off light routes. Controlled local cold loads avoid 658 KB Brotli on Vocabulary and 1.78 MB on Preferences, Lessons index, plain Sound chart and Tone quiz; preserve first-click rare-Han speech and the newer Lovable hint-ref fix.
 - [x] Complete [D3 Vocabulary loading](reports/frontend-loading-batch-3.md): whole-pool compact index, exact visible/selected part loading and full-record card/game guards. Default Words data falls 7.0 MB → 3.9 MB Brotli locally; five cases keep identical card IDs/text. Align all 30,118 Search rows with complete runtime order/fields.
 - [x] Complete [F1 font renewal](reports/vocabulary-font-renewal-f1.md): Serif effective gap 3,039 → 0; Kai 3,039 → the owner-approved 50 existing fallback points. Reuse verified font bytes and add a 7,488-byte original-WenKai 17-point subset; retain Kai Variants priority.
-- [ ] Publish and remeasure D3/F1 live; owner hand-drawn native Recall acceptance remains open. Any further Kai source work must preserve the exact reviewed 50-point fallback scope until a separately reviewed handwriting source is available.
+- [x] Verify [published D3/F1 loading and fonts](reports/published-d3-f1-verification.md): default Words 10.46 → 4.82 MB gzip versus the earlier published baseline, unchanged record IDs/order, and 306/306 exact font responses.
+- [x] Resolve the four stale D2 assertions (`1fd31dd0a`): role labels keep rank metadata and exact links/speakers; whole-form idioms receive exact Vocabulary identities. All 61 related tests and TypeScript pass.
+- [ ] Owner hand-drawn native Recall acceptance remains open. Any further Kai source work must preserve the exact reviewed 50-point fallback scope until a separately reviewed handwriting source is available.
 
 ## Practice Reset all
 - [x] Reset every mounted character writer through one shared reset signal, not only the dropdown's saved progress; selecting the second and third characters after Reset all must show fresh writing areas.
