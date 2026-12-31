@@ -126,15 +126,22 @@
       "allImportantFontSizeDeclarations": 9,
       "scopedFontSizeDeclarations": 7,
       "scopedImportantFontSizeDeclarations": 7
+    },
+    "afterR3": {
+      "allFontSizeDeclarations": 1054,
+      "allImportantFontSizeDeclarations": 2,
+      "scopedFontSizeDeclarations": 2,
+      "scopedImportantFontSizeDeclarations": 0
     }
   },
   "contract": {
     "property": "--button-text-size",
     "default": "var(--ui-control-size)",
     "defaultPixels": 15,
-    "priority": "Retain the shared font-size !important and html:root selector until remaining roles are migrated and measured.",
+    "priority": "R3 retains html:root specificity and content exclusions; the shared consumer and all six legacy role rules no longer use !important.",
     "inheritance": "Reset on each data-ui-button; role properties belong on the control itself.",
-    "componentUtilities": "Retained for line-height, excluded content roles and buttonVariants-only primitives."
+    "componentUtilities": "Retained for line-height, excluded content roles and buttonVariants-only primitives.",
+    "priorityAtR2": "Retain the shared font-size !important and html:root selector until remaining roles are migrated and measured."
   },
   "validation": {
     "renderedCases": 25,
@@ -169,5 +176,99 @@
     "result": "Exact before/after equality; override to 19px leaves nested Button at 15px.",
     "unchangedFontFaces": 1128,
     "fontComparison": "Ordered @font-face text agrees with LF and CRLF checkout representations; no pinned assets changed."
+  },
+  "completedThrough": "R3",
+  "r3": {
+    "sourceCommit": "7db7b18db",
+    "baselineCommit": "67f1711c3",
+    "resolutions": [
+      {
+        "selector": "html:root .word-card[data-card-foot-step] .word-card-bottom [data-ui-button]",
+        "result": "Feed fitted --card-foot-size through --button-text-size. Intentionally restore the previously blocked 14px/13px fallback."
+      },
+      {
+        "selector": "html:root .daily-hero-card .daily-hero-actions :is(a, button)[data-ui-button]:not(.card-open-action)",
+        "result": "Remove the ineffective font-size declaration; retain the measured 15px UI default and existing action geometry. Remove the two now-unused grid-card-action-size assignments."
+      },
+      {
+        "selector": "html:root .record-metadata-summary button.record-metadata-trigger[data-ui-button]",
+        "result": "Remove the ineffective inherit override; retain measured 15px through the UI default."
+      },
+      {
+        "selector": "html:root button.more-readings-badge.more-readings-badge[data-ui-button]",
+        "result": "Remove the ineffective Button font-size override; retain measured 15px. Static non-Button pills keep their existing size."
+      },
+      {
+        "selector": "html:root button.reading-translation-trigger.reading-translation-trigger",
+        "result": "Native AccordionTrigger, not Button: retain font-size: inherit with normal priority. No new marker or wrapper."
+      },
+      {
+        "selector": "html:root .word-card:not(.record-row-card) > .word-card-bottom > .card-open-action,\nhtml:root .daily-hero-actions > .card-open-action,\nhtml:root .card-open-action.card-open-labelled",
+        "result": "Feed --card-foot-size through --button-text-size; preserve the default 15px and participate in fitted footer steps."
+      }
+    ],
+    "fullPageValidation": {
+      "widths": [
+        390,
+        960,
+        1280
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "scenarios": 42,
+      "exactControlComparisons": 524,
+      "exactEquality": true,
+      "surfaces": [
+        "Glyphs Grid/List",
+        "Vocabulary Grid/List",
+        "Glyph details and small cards",
+        "Readings popup/sheet",
+        "Start hero"
+      ]
+    },
+    "publishedCssValidation": {
+      "checks": 88,
+      "widths": [
+        390,
+        1280
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "realComponentComparisons": 192,
+      "unchangedComparisons": 120,
+      "intendedFittedComparisons": 72
+    },
+    "intentionalFooterFix": {
+      "before": "The important shared consumer kept requested footer steps at 15px. Removing only its priority would also unmask unintended badge/hero/Facts sizes.",
+      "after": "Migrate footer steps to the property; remove ineffective role counter-overrides before reducing shared priority.",
+      "desktopLibraryContainerWidths": {
+        "stepOne": 330,
+        "stepTwo": 322
+      },
+      "desktopViewport": 1280,
+      "forced15pxBaselineWraps": true,
+      "fitted14pxAnd13pxDoNotWrap": true,
+      "controlHeight": 32,
+      "iconWidth": 16,
+      "iconHeight": 16,
+      "maximumIconCentreOffset": 0,
+      "maximumLabelCentreOffset": 0.0078125,
+      "mobileViewport": 390,
+      "mobileExplicitSizeStates": [
+        15,
+        14,
+        13,
+        15
+      ],
+      "mobileExistingNowrapPlacementUnchanged": true,
+      "independentHeaderSize": 13,
+      "tooNarrowReturnsToDefault": true,
+      "fewerWiderColumnsBeforeShrinking": true
+    },
+    "remainingCompatibilityOverrides": 0
   }
 }
