@@ -4,6 +4,8 @@ Reviewed 2026-12-31 against `641d3c1e8`. The original audit was read-only. Befor
 
 The fix pass repaired the unresolved CSS tokens and completed the conservative stylesheet cleanup below. Unused UI scaffolding, the practice component's standalone branch, Button sizing and font-file extraction remain separate refactor opportunities. Existing shared record, audio, meaning and measured-layout components remain the foundation.
 
+The remaining work is organized in [five component refactoring batches plus an optional font/CSS batch](component-refactor-plan.md), with dependencies, scope and completion checks.
+
 **Implemented fix pass, 2026-12-31**
 
 - Fixed all four confirmed styling defects: focus halos/outlines use `--primary`; toolbar borders/dividers use `--border`; loading cards use `--small-card-edge-gap` and `--form-radius`; checklist hover uses a foreground colour mix. Corrected the related meaning-pointer hover and control-radius aliases too, and retained the practice panel's existing 14px radius directly instead of an undefined alias with a fallback.

@@ -34,6 +34,10 @@
 - [x] Verify contextual grid/detail cards and narrow/wide Grid/List alignment; test unchanged source records and missing/ambiguous handling. Browser speech requests verified with a simulated Mandarin voice; audible pronunciation was not checked.
 
 # Current request
+## Component refactoring
+- [x] Repair unresolved CSS tokens and conservatively remove retired stylesheet rules (`ad4d5ed69`); 101 tests, 32 computed-style browser checks and production build pass.
+- [ ] Follow the [component refactoring batches](reports/component-refactor-plan.md), starting with R1; record each batch's commits and validation in that plan.
+
 ## Practice Reset all
 - [x] Reset every mounted character writer through one shared reset signal, not only the dropdown's saved progress; selecting the second and third characters after Reset all must show fresh writing areas.
 - [x] Add a completed-writer reset regression and retain the parent Reset all progress-tile test; both focused checks pass. The owner will perform the running Recall check.
