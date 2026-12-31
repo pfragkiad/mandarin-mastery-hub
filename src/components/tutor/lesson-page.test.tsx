@@ -135,6 +135,14 @@ describe('LessonPage', () => {
     expect(items.filter(i => i.usage_note)).toHaveLength(1);
   });
 
+  it('keeps calendar sequences in recorded order even when only some months have a Vocabulary record', async () => {
+    const { container } = render(<LessonPage lesson={(await loadLesson('grammar-time-and-dates'))!} priority={undefined} onPriority={() => {}}/>);
+    const text = (id: string) => container.querySelector(`#lesson-block-${id}`)!.textContent!;
+    const inOrder = (value: string, forms: string[]) => forms.reduce((at, form) => { const next = value.indexOf(form, at); expect(next, form).toBeGreaterThanOrEqual(at); return next + form.length; }, 0);
+    inOrder(text('sequence-months'), ['January', 'March', 'April', 'May', 'June', 'July', 'December']);
+    inOrder(text('sequence-weekdays'), ['Monday', 'Tuesday', 'Saturday', 'Sunday']);
+  });
+
   it('names each measure-word group in the outline by its recorded label, keeping Key expressions for unlabelled sets', async () => {
     const outline = (container: HTMLElement) => Array.from(container.querySelectorAll('.lesson-toc-list a[data-section^="block-"]')).map(a => a.firstChild?.textContent);
     const grammar = render(<LessonPage lesson={(await loadLesson('grammar-measure-words'))!} priority={undefined} onPriority={() => {}}/>);

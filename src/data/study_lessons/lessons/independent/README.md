@@ -15,6 +15,10 @@ it, edit and run `scripts/build-measure-words-lesson.py`, update the checksum in
 `scripts/import-lesson-measure-words.py`, then run that importer with `--write`
 (both need `jsonschema`). Do not edit the installed files.
 
+`GRAMMAR_LESSON_TIME_AND_DATES/` is also written in this project. Edit and rerun
+`scripts/build-time-and-dates-lesson.py` (needs `jsonschema`); it validates the lesson and
+regenerates the lesson cards, summaries, character references and public copies.
+
 See the [source guide](../../../../../importer/data/lessons/README.md) and
 [import audit](../../../../../reports/lessons-3.6.1-import.json).
 

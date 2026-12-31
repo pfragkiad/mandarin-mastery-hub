@@ -367,7 +367,7 @@ export function LessonPage({ lesson, priority, onPriority }: { lesson: LessonDoc
     // of library matches, including words with no Vocabulary record.
     if (b.kind !== 'review_set' || !b.items.length) continue;
     const groupLabel = b.id === 'study-vocabulary' ? 'Vocabulary' : sharedUsageLabel(b.items);
-    sections.push({ id: `block-${b.id}`, title: groupLabel ?? 'Key expressions', hint: count(b.items.length, groupLabel ? 'entry' : 'expression'), body: <LessonEntryGrid cards={b.items.map((item, i) => ({
+    sections.push({ id: `block-${b.id}`, title: groupLabel ?? 'Key expressions', hint: count(b.items.length, groupLabel ? 'entry' : 'expression'), body: <LessonEntryGrid recordedOrder={b.id.startsWith('sequence-')} cards={b.items.map((item, i) => ({
       key: item.expression_id ?? `${item.hanzi}-${i}`, associated: Boolean(exactLessonWord(items, item.hanzi, item.pinyin)), word: exactLessonWord(items, item.hanzi, item.pinyin),
       content: <KeyExpressionCard hanzi={item.hanzi} pinyin={item.pinyin} meaning={item.meaning_en} usageLabel={item.usage_label} usageNote={item.usage_note}/>,
     }))}/> });

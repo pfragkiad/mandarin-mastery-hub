@@ -28,9 +28,10 @@ type RawLessonItem = { key: string; hanzi: string; pinyin: string; meaning: stri
 
 function extractVocabularyItems(doc: LessonDocument): RawLessonItem[] {
   const items: RawLessonItem[] = [];
-  // General / Conversational Mandarin lessons store vocabulary in a 'study-vocabulary' review_set.
+  // General lessons store vocabulary in 'study-vocabulary' or in named groups (weekdays, months…);
+  // every review_set except 'key-expressions' is vocabulary.
   for (const block of doc.sections.blocks ?? []) {
-    if (block.kind === 'review_set' && block.id === 'study-vocabulary') {
+    if (block.kind === 'review_set' && block.id !== 'key-expressions') {
       block.items.forEach((item, i) => {
         if (item.hanzi && item.meaning_en) {
           items.push({ key: item.expression_id ?? `vocab-${i}`, hanzi: item.hanzi, pinyin: item.pinyin, meaning: item.meaning_en });

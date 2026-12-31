@@ -20,6 +20,15 @@ describe('course-lesson-deck', () => {
     expect(vocab[0]?.meaning).toBeTruthy();
   });
 
+  it('collects every named word group of a general lesson, apart from its key expressions', async () => {
+    const doc = (await loadLesson('grammar-time-and-dates'))!;
+    const vocab = extractLessonFlashcards(doc, 'vocabulary').map(c => c.hanzi);
+    const expr = extractLessonFlashcards(doc, 'expressions').map(c => c.hanzi);
+    expect(vocab).toEqual(expect.arrayContaining(['两点半', '星期一', '星期天', '十二月', '后年']));
+    expect(expr).toContain('今天几月几号？');
+    expect(vocab).not.toContain('今天几月几号？');
+  });
+
   it('deduplicates cards across multiple lessons', async () => {
     const deck = await loadCourseLessonDeck(['convm-asking-directions', 'convm-asking-directions'], 'vocabulary');
     const uniqueHanzi = new Set(deck.map(c => c.hanzi));
