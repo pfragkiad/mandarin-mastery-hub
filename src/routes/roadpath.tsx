@@ -7,7 +7,7 @@ import { roadpathSearch } from '@/lib/roadpath-search';
 // choices (tone of "shi", shared part, word seed) so history and shared links restore them.
 export const Route = createFileRoute('/roadpath')({
   validateSearch: roadpathSearch,
-  head: () => pageHead('Roadpath', 'The 4-stage mastery path: 100 radicals, 1,000 components, 1,000 characters and 2,000 characters, with the sound and word bridges that connect them.'),
+  head: () => pageHead('Roadpath', 'The mastery path: 100 radicals, 300 and 500 components, and 1,000 and 2,000 characters, connected by sound and words.'),
   component: RoadpathRoute,
 });
 

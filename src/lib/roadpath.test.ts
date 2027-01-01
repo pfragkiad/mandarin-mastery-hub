@@ -12,10 +12,23 @@ const usage = JSON.parse(readFileSync('public/data/usage-order.json', 'utf8'));
 beforeAll(() => { hydrateUsageOrder(usage); });
 
 describe('roadpath links', () => {
+  it('orders the foundation before the mastery milestones with distinct additional-rank tiers', () => {
+    expect(ROAD_STAGES.map(({ number, phase, kind, goal, tiers }) => ({
+      number, phase, kind, goal, ranges: tiers.map(({ min, max }) => [min, max]),
+    }))).toEqual([
+      { number: '1', phase: 'Foundation', kind: 'Radicals', goal: 100, ranges: [[1, 25], [26, 100]] },
+      { number: '2A', phase: 'Foundation', kind: 'Components', goal: 300, ranges: [[1, 100], [101, 300]] },
+      { number: '3A', phase: 'Foundation', kind: 'Characters', goal: 1000, ranges: [[1, 100], [101, 500], [501, 1000]] },
+      { number: '2B', phase: 'Mastery & fluency', kind: 'Components', goal: 500, ranges: [[301, 500]] },
+      { number: '3B', phase: 'Mastery & fluency', kind: 'Characters', goal: 2000, ranges: [[1001, 2000]] },
+    ]);
+  });
+
   it('opens each tier as an explicit rank range, pinning Characters to the Written list', () => {
     expect(roadLibrarySearch('Radicals', 1, 100)).toEqual({ tab: 'Radicals', usage: 'range:1-100' });
     expect(roadLibrarySearch('Characters', 1001, 2000)).toEqual({ rank: 'written', usage: 'range:1001-2000' });
-    expect(roadFlashcardSearch('Components', 1, 1000)).toEqual({ category: 'Ref:Component', usage: 'range:1-1000' });
+    expect(roadFlashcardSearch('Components', 301, 500)).toEqual({ category: 'Ref:Component', usage: 'range:301-500' });
+    expect(roadDrawingSearch('Components', 301, 500)).toEqual({ kind: 'Components', usage: 'range:301-500' });
     expect(roadDrawingSearch('Characters', 1, 1000)).toEqual({ kind: 'Characters', usage: 'range:1-1000', rank: 'written' });
     for (const stage of ROAD_STAGES) for (const tier of stage.tiers) expect(parseRankRange(roadLibrarySearch(stage.kind, tier.min, tier.max).usage)).toEqual({ min: tier.min, max: tier.max, unranked: false });
   });
@@ -32,7 +45,12 @@ describe('roadpath recorded figures', () => {
     const recorded = usage.scopes.simplified.groupCumulative;
     expect(roadCoverage('Characters', 1000, false)).toBe(recorded.characters['501-1000']);
     expect(roadCoverage('Radicals', 100, false)).toBe(recorded.radicals['51-100']);
-    expect(roadCoverage('Components', 1000, false)).toBe(recorded.components['501-1000']);
+    expect(roadCoverage('Components', 300, false)).toBe(recorded.components['201-300']);
+    expect(roadCoverage('Components', 500, false)).toBe(recorded.components['301-500']);
+    for (const includeTraditional of [false, true]) {
+      expect(roadCoverage('Components', 300, includeTraditional)).toBeCloseTo(93.4, 1);
+      expect(roadCoverage('Components', 500, includeTraditional)).toBeCloseTo(97.9, 1);
+    }
     expect(roadCoverage('Characters', 750, false)).toBeNull();
     // Every milestone and tier on the page ends at a recorded boundary.
     for (const stage of ROAD_STAGES) for (const max of [stage.goal, ...stage.tiers.map(tier => tier.max)]) expect(roadCoverage(stage.kind, max, false)).not.toBeNull();

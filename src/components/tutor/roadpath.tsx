@@ -18,7 +18,8 @@ const TIER_EXAMPLES = 10;
 
 /**
  * Roadpath: the second start page (/roadpath, opened from Start's hero). It lays the library out
- * as four milestones — 100 radicals, 1,000 components, 1,000 characters, 2,000 characters —
+ * as five milestones — 100 radicals, 300 components, 1,000 characters, 500 components and
+ * 2,000 characters —
  * with the Sound and Word bridges that run across them, then Lessons and the games.
  *
  * Inputs: the route's validated search (the three spotlight choices) and `onSearch`, which
@@ -36,8 +37,8 @@ export function RoadpathPage({ search, onSearch }: { search: RoadpathSearch; onS
     <header className="roadpath-hero">
       <Link to="/" className="roadpath-back"><ArrowLeft aria-hidden="true"/>Start</Link>
       <div className="eyebrow">ROADPATH</div>
-      <h1>The 4-stage mastery path</h1>
-      <p>Four milestones, from the first 100 radicals to 2,000 characters. Each one opens a measured share of written Chinese, and each links straight into the library filtered to exactly that tier.</p>
+      <h1>The mastery path</h1>
+      <p>Build a foundation with 100 radicals, 300 components and 1,000 characters, then continue toward mastery and fluency with 500 components and 2,000 characters.</p>
     </header>
 
     <MilestoneLadder/>
@@ -53,7 +54,7 @@ export function RoadpathPage({ search, onSearch }: { search: RoadpathSearch; onS
     <section className="roadpath-stages" aria-labelledby="roadpath-stages-title">
       <div className="eyebrow" id="roadpath-stages-title">STAGE BY STAGE</div>
       {ROAD_STAGES.map(stage => <StageSection key={stage.number} stage={stage}/>)}
-      <p className="roadpath-source">Coverage is the recorded cumulative share at each rank, from the Jun Da Modern Chinese character frequency list. Radical and component figures are estimates derived from those character frequencies, so the three scales are not comparable with one another. Sources and licences: <Link to="/preferences">Preferences</Link>.</p>
+      <p className="roadpath-source">Coverage is the recorded cumulative share at each rank, from the Jun Da Modern Chinese character frequency list. Radical and component figures are estimates derived from those character frequencies; component exposure is the share of weighted known-leaf occurrences, not character corpus coverage. The three scales are not comparable with one another. Sources and licences: <Link to="/preferences">Preferences</Link>.</p>
     </section>
 
     <section className="roadpath-curriculum" aria-labelledby="roadpath-curriculum-title">
@@ -70,7 +71,7 @@ export function RoadpathPage({ search, onSearch }: { search: RoadpathSearch; onS
   </div>;
 }
 
-/** The stage's own rank range: stages 1–3 count from rank 1, stage 4 is the second thousand. */
+/** The stage's own rank range; the B stages start after their foundation milestones. */
 const stageRange = (stage: RoadStage) => ({ min: stage.tiers[0]?.min ?? 1, max: stage.goal });
 const stageAnchor = (stage: RoadStage) => `roadpath-stage-${stage.number}`;
 
@@ -83,14 +84,16 @@ function useCoverage(kind: RoadKind, max: number) {
 }
 
 /**
- * The milestone ladder: four cards on one rail, in learning order. Each card is one link that
- * opens Glyphs filtered from rank 1 to the milestone (100 Radicals, 1,000 Components, 1,000 and
- * 2,000 Characters); its bar is the recorded coverage at that rank. No inputs or state.
+ * The milestone ladder groups foundation and mastery milestones in learning order. Each card
+ * opens Glyphs from rank 1 to its cumulative goal; its bar is the recorded share at that rank.
  */
 function MilestoneLadder() {
   return <section className="roadpath-ladder" aria-labelledby="roadpath-ladder-title">
     <div className="eyebrow" id="roadpath-ladder-title">THE MILESTONE LADDER</div>
-    <ol className="roadpath-ladder-list">{ROAD_STAGES.map(stage => <li key={stage.number}><MilestoneCard stage={stage}/></li>)}</ol>
+    {(['Foundation', 'Mastery & fluency'] as const).map((phase, index) => <div key={phase} className="roadpath-ladder-phase">
+      <h3>{phase}</h3>
+      <ol className="roadpath-ladder-list" start={index === 0 ? 1 : 4}>{ROAD_STAGES.filter(stage => stage.phase === phase).map(stage => <li key={stage.number}><MilestoneCard stage={stage}/></li>)}</ol>
+    </div>)}
   </section>;
 }
 
@@ -130,7 +133,7 @@ function StageSection({ stage }: { stage: RoadStage }) {
     <header className="roadpath-stage-head">
       <span className="roadpath-stage-number" aria-hidden="true">{stage.number}</span>
       <div>
-        <div className="roadpath-stage-range">Stage {stage.number} · {stage.range}</div>
+        <div className="roadpath-stage-range">Stage {stage.number} · {stage.range} · {stage.phase}</div>
         <h2 id={`${stageAnchor(stage)}-title`}>{stage.title}</h2>
         <p>{stage.intro}</p>
       </div>

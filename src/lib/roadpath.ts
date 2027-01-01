@@ -1,5 +1,5 @@
 /**
- * The 4-stage mastery path shown on /roadpath (components/tutor/roadpath.tsx).
+ * The mastery path shown on /roadpath (components/tutor/roadpath.tsx).
  *
  * Only the stage wording lives here. Every number and glyph the page shows is read from the
  * recorded data at render time and fails closed when it is missing:
@@ -26,7 +26,8 @@ import { groupVocabularyWords } from './vocabulary-groups';
 export type RoadKind = 'Radicals' | 'Components' | 'Characters';
 export type RoadTier = { min: number; max: number; label: string; note: string };
 export type RoadStage = {
-  number: 1 | 2 | 3 | 4;
+  number: '1' | '2A' | '3A' | '2B' | '3B';
+  phase: 'Foundation' | 'Mastery & fluency';
   kind: RoadKind;
   /** The milestone ladder counts from rank 1 to this rank. */
   goal: number;
@@ -42,7 +43,7 @@ export type RoadStage = {
 
 export const ROAD_STAGES: readonly RoadStage[] = [
   {
-    number: 1, kind: 'Radicals', goal: 100, title: 'The Semantic Anchors', unit: 'Radicals', range: 'Radicals 1–100',
+    number: '1', phase: 'Foundation', kind: 'Radicals', goal: 100, title: 'The Semantic Anchors', unit: 'Radicals', range: 'Radicals 1–100',
     summary: 'The core semantic roots that file almost every character you will read.',
     intro: 'Out of the 214 historical Kangxi radicals, usage follows an extreme power law: a few families carry most of the text.',
     milestone: 'Once you know the top 100 radicals, practically no character looks like an alien shape anymore: every character reveals its semantic domain (liquid, action, emotion, plant, body part).',
@@ -52,18 +53,17 @@ export const ROAD_STAGES: readonly RoadStage[] = [
     ],
   },
   {
-    number: 2, kind: 'Components', goal: 1000, title: 'The Building Blocks', unit: 'Components', range: 'Components 1–1,000',
-    summary: 'The recurring visual and phonetic units that assemble every glyph.',
-    intro: 'Characters are not drawn stroke by stroke; they are built from recurring modular units.',
-    milestone: 'Reaching 1,000 components means you have mastered the complete visual vocabulary of the script. Any newly encountered character is just a recombination of blocks you already recognize.',
+    number: '2A', phase: 'Foundation', kind: 'Components', goal: 300, title: 'The Building Blocks', unit: 'Components', range: 'Components 1–300',
+    summary: 'Start recognizing the most frequently encountered building blocks.',
+    intro: 'Characters contain recurring modular units, including visual and phonetic components.',
+    milestone: 'The first 300 components give you a foundation for recognizing recurring parts of characters.',
     tiers: [
       { min: 1, max: 100, label: 'Components 1–100', note: 'The heavy lifters that appear in hundreds of glyphs.' },
-      { min: 101, max: 500, label: 'Components 101–500', note: 'The common phonetic indicators and structural frames.' },
-      { min: 501, max: 1000, label: 'Components 501–1,000', note: 'Secondary phonetic and ideographic components.' },
+      { min: 101, max: 300, label: 'Components 101–300', note: 'More recurring components, including phonetic indicators and structural frames.' },
     ],
   },
   {
-    number: 3, kind: 'Characters', goal: 1000, title: 'The Functional Skeleton', unit: 'Characters', range: 'Characters 1–1,000',
+    number: '3A', phase: 'Foundation', kind: 'Characters', goal: 1000, title: 'The Functional Skeleton', unit: 'Characters', range: 'Characters 1–1,000',
     summary: 'The Pareto threshold: the characters that carry daily written Chinese.',
     intro: 'This is the single most critical inflection point in learning Chinese.',
     milestone: 'You can read street signs, menus, text messages and social media without a dictionary.',
@@ -74,7 +74,16 @@ export const ROAD_STAGES: readonly RoadStage[] = [
     ],
   },
   {
-    number: 4, kind: 'Characters', goal: 2000, title: 'The Fluency Horizon', unit: 'Characters', range: 'Characters 1,001–2,000',
+    number: '2B', phase: 'Mastery & fluency', kind: 'Components', goal: 500, title: 'The Extended Building Blocks', unit: 'Components', range: 'Components 301–500',
+    summary: 'Extend your visual vocabulary with 200 more recurring components.',
+    intro: 'Build on the first 300 components with further phonetic indicators and structural frames.',
+    milestone: 'At 500 components, you can recognize more recurring parts across the script; less frequent components remain to be learned.',
+    tiers: [
+      { min: 301, max: 500, label: 'Components 301–500', note: 'Extend the foundation with more recurring components.' },
+    ],
+  },
+  {
+    number: '3B', phase: 'Mastery & fluency', kind: 'Characters', goal: 2000, title: 'The Fluency Horizon', unit: 'Characters', range: 'Characters 1,001–2,000',
     summary: 'Full working literacy across modern text, literature and news.',
     intro: 'The second thousand turns functional reading into fluent reading.',
     milestone: 'At 2,000 characters you can read modern novels, newspapers and professional articles with fluid speed.',
@@ -87,7 +96,7 @@ export const ROAD_STAGES: readonly RoadStage[] = [
 /** What a kind's recorded cumulative share counts, worded so the three are never read as one scale. */
 export const ROAD_COVERAGE_UNIT: Record<RoadKind, string> = {
   Radicals: 'of running text is written with characters filed under these radicals',
-  Components: 'of component occurrences in running text',
+  Components: 'of weighted known-leaf component exposure',
   Characters: 'of running text',
 };
 

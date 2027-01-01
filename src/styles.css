@@ -8482,8 +8482,10 @@ html:root .own-entry-row-actions > button:hover { color: var(--foreground); }
 .roadpath-toggle-option.is-on { background: var(--primary); color: var(--primary-foreground); }
 .roadpath-toggle-option [lang="zh-CN"] { font-size: 21px; }
 
-/* Milestone ladder: four linked cards on one rail. */
-.roadpath-ladder-list { list-style: none; margin: 14px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+/* Milestone ladder: linked cards grouped by phase. */
+.roadpath-ladder-phase { margin-top: 16px; }
+.roadpath-ladder-phase h3 { margin: 0; color: var(--muted-foreground); font-size: 14px; font-weight: 600; }
+.roadpath-ladder-list { list-style: none; margin: 10px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
 .roadpath-ladder-list > li { position: relative; display: flex; min-width: 0; }
 .roadpath-ladder-list > li + li::before { content: ''; position: absolute; left: -18px; top: 33px; width: 18px; height: 2px; background: color-mix(in oklab, var(--primary) 35%, var(--border)); }
 .roadpath-milestone { flex: 1; display: flex; flex-direction: column; gap: 10px; min-width: 0; padding: 20px 20px 18px; border: 1px solid var(--border); border-radius: var(--form-radius); background: var(--card); box-shadow: var(--shadow-soft); color: var(--foreground); transition: border-color .18s ease, background-color .18s ease; }

@@ -1,0 +1,41 @@
+import { readFileSync } from 'node:fs';
+import type { ReactNode } from 'react';
+import { cleanup, render, screen, within } from '@testing-library/react';
+import { afterEach, beforeAll, expect, it, vi } from 'vitest';
+import { hydrateUsageOrder } from '@/lib/usage-frequency';
+
+vi.mock('@tanstack/react-router', () => ({
+  Link: ({ children, to, search, ...props }: { children: ReactNode; to: string; search?: object }) =>
+    <a href={to} data-search={JSON.stringify(search)} {...props}>{children}</a>,
+}));
+vi.mock('./workspace', () => ({ useWorkspace: () => ({ preferences: { includeTraditional: false }, catalogVersion: 0 }) }));
+vi.mock('./roadpath-bridges', () => ({ SoundBridge: () => null, WordBridge: () => null }));
+vi.mock('./overview-games', () => ({ OverviewGames: () => null }));
+vi.mock('./roadpath-chip', () => ({ GlyphChip: () => null }));
+
+import { RoadpathPage } from './roadpath';
+
+beforeAll(() => hydrateUsageOrder(JSON.parse(readFileSync('public/data/usage-order.json', 'utf8'))));
+afterEach(cleanup);
+
+it('shows five ordered milestones with cumulative links and additional-rank practice for 2B and 3B', () => {
+  render(<RoadpathPage search={{}} onSearch={() => {}}/>);
+  const ladder = screen.getByRole('region', { name: 'THE MILESTONE LADDER' });
+  const cards = within(ladder).getAllByRole('link');
+  expect(cards.map(card => card.getAttribute('aria-label')?.match(/^Stage (\w+)/)?.[1]))
+    .toEqual(['1', '2A', '3A', '2B', '3B']);
+  expect(cards[1]).toHaveTextContent('93.4%');
+  expect(cards[3]).toHaveTextContent('97.9%');
+  expect(JSON.parse(cards[1]!.getAttribute('data-search')!)).toEqual({ tab: 'Components', usage: 'range:1-300' });
+  expect(JSON.parse(cards[3]!.getAttribute('data-search')!)).toEqual({ tab: 'Components', usage: 'range:1-500' });
+  const stage2b = screen.getByRole('group', { name: 'Study stage 2B' });
+  const stage3b = screen.getByRole('group', { name: 'Study stage 3B' });
+  for (const link of within(stage2b).getAllByRole('link')) {
+    expect(JSON.parse(link.getAttribute('data-search')!).usage).toBe('range:301-500');
+  }
+  for (const link of within(stage3b).getAllByRole('link')) {
+    const search = JSON.parse(link.getAttribute('data-search')!);
+    expect(search.usage).toBe('range:1001-2000');
+    expect(search.rank).toBe('written');
+  }
+});
