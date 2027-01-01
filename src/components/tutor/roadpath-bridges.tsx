@@ -1,18 +1,15 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from '@tanstack/react-router';
-import { ArrowRight, AudioLines, BookOpen, Volume2 } from 'lucide-react';
+import { ArrowRight, AudioLines, BookOpen } from 'lucide-react';
 import { useWorkspace } from './workspace';
 import { usePinyinPlayer, sound } from './pinyin-shared';
-import { GlyphChip } from './roadpath-chip';
+import { CharacterSmallCard } from './character-small-card';
+import { Button } from '@/components/ui/button';
+import { AudioPlaybackIcon } from './audio-playback-icon';
+import { WordSmallCard } from './word-small-card';
 import { libraryEntries } from '@/lib/character-library';
-import { primaryReadings } from '@/lib/catalog-store';
-import { vocabularyKind } from '@/lib/mandarin';
-import { overviewWordDestination } from '@/lib/overview';
 import { hasRecording, loadPinyinData, toneMark, TONE_NAMES, type PinyinData } from '@/lib/pinyin-guide';
-import { libraryDestinations } from '@/lib/syllable-characters';
-import { openDetailsHint } from '@/lib/tile-hints';
-import { usageRank } from '@/lib/usage-frequency';
-import { exactReadingLead, wordLead } from '@/lib/vocabulary-meaning';
+import { exactReadingLead } from '@/lib/vocabulary-meaning';
 import { ROAD_SOUND_BASE, roadCompounds, roadHomophones, roadSharedPart } from '@/lib/roadpath';
 import { ROAD_SOUND_PARTS, ROAD_SOUND_TONES, ROAD_WORD_SEEDS, type RoadSoundPart, type RoadSoundTone, type RoadWordSeed } from '@/lib/roadpath-search';
 
@@ -48,46 +45,43 @@ export function SoundBridge({ tone, part, onTone, onPart }: { tone: RoadSoundTon
   const player = usePinyinPlayer(data, preferences.slow);
   const reading = toneMark(ROAD_SOUND_BASE, tone).normalize('NFC');
   const current = sound(ROAD_SOUND_BASE, tone);
-  // catalogVersion: libraryEntries is a new list once the catalogue lands.
-  const destinations = useMemo(() => libraryDestinations(catalogVersion ? libraryEntries('Characters') : [], 'Characters' as const, includeTraditional), [includeTraditional, catalogVersion]);
   // catalogVersion re-runs the lookup when the catalogue lands.
   const homophones = useMemo(() => catalogVersion ? roadHomophones(ROAD_SOUND_BASE, tone, includeTraditional, HOMOPHONES_SHOWN) : [], [tone, includeTraditional, catalogVersion]);
   // catalogVersion re-runs the lookup when the catalogue lands.
   const shared = useMemo(() => catalogVersion ? roadSharedPart(part, includeTraditional, SHARED_PART_SHOWN) : null, [part, includeTraditional, catalogVersion]);
-  const search = (id: string) => destinations.get(id) ?? { tab: 'Characters' as const, id };
   const pending = <p className="library-note">{catalogVersion ? 'Nothing recorded here.' : 'Loading characters…'}</p>;
 
-  return <article className="roadpath-bridge" aria-labelledby="roadpath-sound-title">
-    <header className="roadpath-bridge-head">
-      <span className="roadpath-bridge-icon" aria-hidden="true"><AudioLines/></span>
-      <div><h2 id="roadpath-sound-title">The Sound bridge</h2><p>One spoken syllable, many written characters.</p></div>
+  return <article className="lesson-card min-w-0 h-full" aria-labelledby="roadpath-sound-title">
+    <header className="flex items-center gap-3">
+      <span className="overview-game-group-icon" aria-hidden="true"><AudioLines/></span>
+      <div><h2 className="lesson-card-title" id="roadpath-sound-title">The Sound bridge</h2><p>One spoken syllable, many written characters.</p></div>
     </header>
 
-    <section className="roadpath-spot" aria-label={`Characters that sound like ${reading}`}>
-      <div className="roadpath-spot-head">
+    <section className="grid min-w-0 gap-3 border-t pt-4" aria-label={`Characters that sound like ${reading}`}>
+      <div className="flex flex-wrap items-center gap-3">
         <h3>Sounds like</h3>
-        <div className="roadpath-toggle" role="group" aria-label="Tone of shi">{ROAD_SOUND_TONES.map(option => <button key={option} type="button" className={`roadpath-toggle-option${option === tone ? ' is-on' : ''}`} aria-pressed={option === tone} title={TONE_NAMES[option]} onClick={() => { if (option !== tone) { player.stop(); onTone(option); } }}><span lang="zh-Latn-pinyin">{toneMark(ROAD_SOUND_BASE, option)}</span></button>)}</div>
-        {data && hasRecording(data, ROAD_SOUND_BASE, tone) && <button type="button" className={`roadpath-speaker${player.playing === current.id ? ' is-playing' : ''}`} aria-label={`Play ${reading}`} title={`Play ${reading} · Recording`} onClick={() => void player.play(current)}><Volume2 aria-hidden="true"/></button>}
+        <div className="lesson-view-switch writer-speed-options" role="group" aria-label="Tone of shi">{ROAD_SOUND_TONES.map(option => <Button variant="ghost" size="sm" key={option} type="button" className={option === tone ? 'active' : ''} aria-pressed={option === tone} title={TONE_NAMES[option]} onClick={() => { if (option !== tone) { player.stop(); onTone(option); } }}><span lang="zh-Latn-pinyin">{toneMark(ROAD_SOUND_BASE, option)}</span></Button>)}</div>
+        {data && hasRecording(data, ROAD_SOUND_BASE, tone) && <Button variant="ghost" size="icon" type="button" aria-label={`Play ${reading}`} title={`Play ${reading} · Recording`} onClick={() => void player.play(current)}><AudioPlaybackIcon/></Button>}
       </div>
       {homophones.length
-        ? <ul className="roadpath-chips roadpath-chips-meaning" aria-live="polite">{homophones.map(entry => { const lead = exactReadingLead(entry.hanzi, reading, entry.meaning).lead; return <li key={entry.id}><GlyphChip entry={entry} kind="Characters" search={search(entry.id)} reading={reading} caption={lead} captionTitle={lead}/></li>; })}</ul>
+        ? <ul className="lesson-grid" aria-live="polite">{homophones.map(entry => { const lead = exactReadingLead(entry.hanzi, reading, entry.meaning).lead; return <li key={entry.id}><CharacterSmallCard entry={{ ...entry, pinyin: reading, meaning: lead }} kind="Characters" rankSource="written"/></li>; })}</ul>
         : pending}
       {player.error && <p className="library-note" role="status">{player.error}</p>}
-      <Link to="/pinyin" search={{ s: ROAD_SOUND_BASE, t: tone, examples: 'character' }} className="roadpath-tier-link">Every character read <span lang="zh-Latn-pinyin">{reading}</span> in the Sound chart<ArrowRight aria-hidden="true"/></Link>
+      <Button asChild variant="link" className="h-auto justify-start whitespace-normal px-0"><Link to="/pinyin" search={{ s: ROAD_SOUND_BASE, t: tone, examples: 'character' }}>Every character read <span lang="zh-Latn-pinyin">{reading}</span> in the Sound chart<ArrowRight aria-hidden="true"/></Link></Button>
     </section>
 
-    <section className="roadpath-spot" aria-label={`Characters built with ${part}`}>
-      <div className="roadpath-spot-head">
+    <section className="grid min-w-0 gap-3 border-t pt-4" aria-label={`Characters built with ${part}`}>
+      <div className="flex flex-wrap items-center gap-3">
         <h3>Same part, compare the sound</h3>
-        <div className="roadpath-toggle" role="group" aria-label="Shared part">{ROAD_SOUND_PARTS.map(option => <button key={option} type="button" className={`roadpath-toggle-option${option === part ? ' is-on' : ''}`} aria-pressed={option === part} onClick={() => { if (option !== part) onPart(option); }}><span lang="zh-CN">{option}</span></button>)}</div>
+        <div className="lesson-view-switch writer-speed-options" role="group" aria-label="Shared part">{ROAD_SOUND_PARTS.map(option => <Button variant="ghost" size="sm" key={option} type="button" className={option === part ? 'active' : ''} aria-pressed={option === part} onClick={() => { if (option !== part) onPart(option); }}><span lang="zh-CN">{option}</span></Button>)}</div>
       </div>
       {shared && shared.members.length
-        ? <ul className="roadpath-chips roadpath-family" aria-live="polite">
-            <li className="roadpath-family-head"><GlyphChip entry={shared.head} kind="Characters" search={search(shared.head.id)} caption="the part"/></li>
-            {shared.members.map(entry => <li key={entry.id}><GlyphChip entry={entry} kind="Characters" search={search(entry.id)}/></li>)}
+        ? <ul className="lesson-grid" aria-live="polite">
+            <li><CharacterSmallCard entry={shared.head} kind="Characters" rankSource="written" headerNote="the part"/></li>
+            {shared.members.map(entry => <li key={entry.id}><CharacterSmallCard entry={entry} kind="Characters" rankSource="written"/></li>)}
           </ul>
         : pending}
-      <p className="roadpath-spot-note">Listed because their recorded structure contains <span lang="zh-CN">{part}</span>; each reading is the character’s own. Whether <span lang="zh-CN">{part}</span> is the historical sound part is stated on a character’s Etymology tab.</p>
+      <p className="library-note">Listed because their recorded structure contains <span lang="zh-CN">{part}</span>; each reading is the character’s own. Whether <span lang="zh-CN">{part}</span> is the historical sound part is stated on a character’s Etymology tab.</p>
     </section>
   </article>;
 }
@@ -111,42 +105,25 @@ export function WordBridge({ seed, onSeed }: { seed: RoadWordSeed; onSeed: (seed
   const words = useMemo(() => source ? roadCompounds(seed, source, includeTraditional, COMPOUNDS_SHOWN) : [], [seed, source, includeTraditional]);
   // catalogVersion: the record and its rank arrive with the catalogue.
   const entry = useMemo(() => catalogVersion ? libraryEntries('Characters').find(candidate => candidate.hanzi === seed) : undefined, [seed, catalogVersion]);
-  // catalogVersion: libraryEntries is a new list once the catalogue lands.
-  const destinations = useMemo(() => libraryDestinations(catalogVersion ? libraryEntries('Characters') : [], 'Characters' as const, includeTraditional), [includeTraditional, catalogVersion]);
-  const rank = entry ? usageRank(entry, 'Characters', includeTraditional) : null;
 
-  return <article className="roadpath-bridge" aria-labelledby="roadpath-word-title">
-    <header className="roadpath-bridge-head">
-      <span className="roadpath-bridge-icon" aria-hidden="true"><BookOpen/></span>
-      <div><h2 id="roadpath-word-title">The Word bridge</h2><p>Known characters assemble into multi-character words.</p></div>
+  return <article className="lesson-card min-w-0 h-full" aria-labelledby="roadpath-word-title">
+    <header className="flex items-center gap-3">
+      <span className="overview-game-group-icon" aria-hidden="true"><BookOpen/></span>
+      <div><h2 className="lesson-card-title" id="roadpath-word-title">The Word bridge</h2><p>Known characters assemble into multi-character words.</p></div>
     </header>
 
-    <section className="roadpath-spot" aria-label={`Words built with ${seed}`}>
-      <div className="roadpath-spot-head">
+    <section className="grid min-w-0 gap-3 border-t pt-4" aria-label={`Words built with ${seed}`}>
+      <div className="flex flex-wrap items-center gap-3">
         <h3>Build words from</h3>
-        <div className="roadpath-toggle" role="group" aria-label="Character to build words from">{ROAD_WORD_SEEDS.map(option => <button key={option} type="button" className={`roadpath-toggle-option${option === seed ? ' is-on' : ''}`} aria-pressed={option === seed} onClick={() => { if (option !== seed) onSeed(option); }}><span lang="zh-CN">{option}</span></button>)}</div>
+        <div className="lesson-view-switch writer-speed-options" role="group" aria-label="Character to build words from">{ROAD_WORD_SEEDS.map(option => <Button variant="ghost" size="sm" key={option} type="button" className={option === seed ? 'active' : ''} aria-pressed={option === seed} onClick={() => { if (option !== seed) onSeed(option); }}><span lang="zh-CN">{option}</span></Button>)}</div>
       </div>
-      <div className="roadpath-compound">
-        <Link to="/characters" search={entry ? destinations.get(entry.id) ?? { tab: 'Characters', id: entry.id } : { q: seed }} className="roadpath-seed" title={openDetailsHint(seed, 'Characters')}>
-          <span className="pinyin">{preferences.pinyin && entry ? primaryReadings(entry.hanzi, entry.pinyin).pinyin : ''}</span>
-          <strong lang="zh-CN">{seed}</strong>
-          <span className="roadpath-seed-rank">{rank === null ? ' ' : `Rank #${rank.toLocaleString('en-US')}`}</span>
-        </Link>
+      <div className="grid min-w-0 gap-3">
+        {entry && <CharacterSmallCard entry={entry} kind="Characters" rankSource="written"/>}
         {words.length
-          ? <ul className="roadpath-words" aria-live="polite">{words.map(word => {
-              const level = word.entry?.hskLevel;
-              return <li key={word.id}><Link to="/vocabulary" search={overviewWordDestination(word)} className="roadpath-word" title={openDetailsHint(word.hanzi, vocabularyKind(word))}>
-                <strong lang="zh-CN">{Array.from(word.hanzi).map((glyph, index) => glyph === seed ? <mark key={index}>{glyph}</mark> : glyph)}</strong>
-                <span className="roadpath-word-facts">
-                  {preferences.pinyin && <span className="pinyin">{word.pinyin}</span>}
-                  <span className="roadpath-word-meaning">{wordLead(word).lead}</span>
-                </span>
-                {level != null && <span className="roadpath-word-level">HSK {level}</span>}
-              </Link></li>;
-            })}</ul>
+          ? <ul className="grid min-w-0 gap-3" aria-live="polite">{words.map(word => <li key={word.id}><WordSmallCard word={word}/></li>)}</ul>
           : <p className="library-note">{source ? 'No recorded words contain this character.' : 'Loading words…'}</p>}
       </div>
-      <Link to="/vocabulary" search={{ q: seed }} className="roadpath-tier-link">Every word with <span lang="zh-CN">{seed}</span> in Vocabulary<ArrowRight aria-hidden="true"/></Link>
+      <Button asChild variant="link" className="h-auto justify-start whitespace-normal px-0"><Link to="/vocabulary" search={{ q: seed }}>Every word with <span lang="zh-CN">{seed}</span> in Vocabulary<ArrowRight aria-hidden="true"/></Link></Button>
     </section>
   </article>;
 }

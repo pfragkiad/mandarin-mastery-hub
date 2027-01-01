@@ -322,3 +322,7 @@
 - [x] Verify focused tests and wide/narrow UI against the shared reference controls; preserve Simplified headings, exact audio bindings and compatible form URLs.
 
 - Verified grouped 恶心 popup speakers and exact 噁心 URL at 1280/390px; primary heading retained. Shared-popup and changed card/search tests pass. Known unrelated 爱 idiom assertion remains unchanged; audible playback and live hand-drawn Recall were not tested.
+
+## Roadpath shared UI
+- [x] Remove Roadpath-only CSS and chip component; reuse shared cards, selectors, buttons, audio and HSK pills.
+- [x] Check shared-control appearance and Roadpath navigation at wide/narrow widths; no overflow or page errors.

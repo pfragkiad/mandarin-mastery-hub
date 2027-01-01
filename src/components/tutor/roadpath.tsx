@@ -5,9 +5,8 @@ import { useWorkspace } from './workspace';
 import { OverviewGames } from './overview-games';
 import { HANZI_GAMES } from './game-catalog';
 import { SoundBridge, WordBridge } from './roadpath-bridges';
-import { GlyphChip, type GlyphChipSearch } from './roadpath-chip';
-import { libraryEntries } from '@/lib/character-library';
-import { libraryDestinations } from '@/lib/syllable-characters';
+import { CharacterSmallCard } from './character-small-card';
+import { Button } from '@/components/ui/button';
 import { sectionIcons } from '@/lib/section-icons';
 import { formatUsagePercentage } from '@/lib/usage-frequency';
 import { ROAD_COVERAGE_UNIT, ROAD_STAGES, roadCoverage, roadDrawingSearch, roadExamples, roadFlashcardSearch, roadLibrarySearch, type RoadKind, type RoadStage, type RoadTier } from '@/lib/roadpath';
@@ -32,36 +31,36 @@ export function RoadpathPage({ search, onSearch }: { search: RoadpathSearch; onS
   const tone = search.tone ?? ROAD_SOUND_DEFAULT_TONE;
   const part = search.part ?? ROAD_SOUND_PARTS[0];
   const seed = search.seed ?? ROAD_WORD_SEEDS[0];
-  return <div className="page-enter roadpath-page">
-    <header className="roadpath-hero">
-      <Link to="/" className="roadpath-back"><ArrowLeft aria-hidden="true"/>Start</Link>
+  return <div className="page-enter grid min-w-0 gap-8">
+    <header className="grid min-w-0 gap-3">
+      <Link to="/" className="inline-flex items-center gap-2 text-primary"><ArrowLeft aria-hidden="true"/>Start</Link>
       <div className="eyebrow">ROADPATH</div>
-      <h1>The 4-stage mastery path</h1>
-      <p>Four milestones, from the first 100 radicals to 2,000 characters. Each one opens a measured share of written Chinese, and each links straight into the library filtered to exactly that tier.</p>
+      <div className="page-heading"><div><h1>The 4-stage mastery path</h1>
+      <p className="page-intro">Four milestones, from the first 100 radicals to 2,000 characters. Each one opens a measured share of written Chinese, and each links straight into the library filtered to exactly that tier.</p></div></div>
     </header>
 
     <MilestoneLadder/>
 
-    <section className="roadpath-bridges" aria-labelledby="roadpath-bridges-title">
+    <section aria-labelledby="roadpath-bridges-title">
       <div className="eyebrow" id="roadpath-bridges-title">TWO BRIDGES ACROSS EVERY STAGE</div>
-      <div className="roadpath-bridge-grid">
+      <div className="grid min-w-0 grid-cols-[repeat(auto-fit,minmax(min(100%,480px),1fr))] gap-4 items-stretch">
         <SoundBridge tone={tone} part={part} onTone={next => onSearch({ ...search, tone: next })} onPart={next => onSearch({ ...search, part: next })}/>
         <WordBridge seed={seed} onSeed={next => onSearch({ ...search, seed: next })}/>
       </div>
     </section>
 
-    <section className="roadpath-stages" aria-labelledby="roadpath-stages-title">
+    <section className="grid min-w-0 gap-4" aria-labelledby="roadpath-stages-title">
       <div className="eyebrow" id="roadpath-stages-title">STAGE BY STAGE</div>
       {ROAD_STAGES.map(stage => <StageSection key={stage.number} stage={stage}/>)}
-      <p className="roadpath-source">Coverage is the recorded cumulative share at each rank, from the Jun Da Modern Chinese character frequency list. Radical and component figures are estimates derived from those character frequencies, so the three scales are not comparable with one another. Sources and licences: <Link to="/preferences">Preferences</Link>.</p>
+      <p className="library-note">Coverage is the recorded cumulative share at each rank, from the Jun Da Modern Chinese character frequency list. Radical and component figures are estimates derived from those character frequencies, so the three scales are not comparable with one another. Sources and licences: <Button asChild variant="link"><Link to="/preferences">Preferences</Link></Button>.</p>
     </section>
 
-    <section className="roadpath-curriculum" aria-labelledby="roadpath-curriculum-title">
+    <section className="grid min-w-0 gap-3" aria-labelledby="roadpath-curriculum-title">
       <div className="eyebrow" id="roadpath-curriculum-title">CURRICULUM &amp; GAMES</div>
       <p>Deliberate practice for whichever milestone you are working on.</p>
-      <Link to="/lessons" className="roadpath-lessons">
-        <span className="roadpath-lessons-icon" aria-hidden="true"><BookText/></span>
-        <span className="roadpath-lessons-text"><strong>Lessons</strong><span>Guided lessons by course and topic, with examples and self-check questions.</span></span>
+      <Link to="/lessons" className="lesson-card min-w-0">
+        <span className="overview-game-group-icon" aria-hidden="true"><BookText/></span>
+        <span className="overview-game-text"><strong>Lessons</strong><span>Guided lessons by course and topic, with examples and self-check questions.</span></span>
         <ArrowRight aria-hidden="true"/>
       </Link>
     </section>
@@ -88,9 +87,9 @@ function useCoverage(kind: RoadKind, max: number) {
  * 2,000 Characters); its bar is the recorded coverage at that rank. No inputs or state.
  */
 function MilestoneLadder() {
-  return <section className="roadpath-ladder" aria-labelledby="roadpath-ladder-title">
+  return <section aria-labelledby="roadpath-ladder-title">
     <div className="eyebrow" id="roadpath-ladder-title">THE MILESTONE LADDER</div>
-    <ol className="roadpath-ladder-list">{ROAD_STAGES.map(stage => <li key={stage.number}><MilestoneCard stage={stage}/></li>)}</ol>
+    <ol className="grid min-w-0 grid-cols-[repeat(auto-fit,minmax(min(100%,240px),1fr))] gap-4 mt-4">{ROAD_STAGES.map(stage => <li key={stage.number}><MilestoneCard stage={stage}/></li>)}</ol>
   </section>;
 }
 
@@ -98,17 +97,17 @@ function MilestoneCard({ stage }: { stage: RoadStage }) {
   const coverage = useCoverage(stage.kind, stage.goal);
   const Icon = sectionIcons[stage.kind];
   const count = stage.goal.toLocaleString('en-US');
-  return <Link to="/characters" search={roadLibrarySearch(stage.kind, 1, stage.goal)} className="roadpath-milestone"
+  return <Link to="/characters" search={roadLibrarySearch(stage.kind, 1, stage.goal)} className="lesson-card min-w-0 h-full"
     title={`Open ${stage.unit} ranked 1–${count} in Glyphs`} aria-label={`Stage ${stage.number}, ${stage.title}: open ${stage.unit} ranked 1 to ${count} in Glyphs`}>
-    <span className="roadpath-milestone-stage"><span className="roadpath-milestone-number">{stage.number}</span>Stage {stage.number}</span>
-    <span className="roadpath-milestone-count"><strong>{count}</strong><span><Icon aria-hidden="true"/>{stage.unit}</span></span>
-    <span className="roadpath-milestone-title">{stage.title}</span>
-    <span className="roadpath-milestone-summary">{stage.summary}</span>
-    <span className="roadpath-milestone-coverage">
-      <span className="roadpath-meter" aria-hidden="true"><span style={{ width: `${coverage.percent ?? 0}%` }}/></span>
-      <span className="roadpath-milestone-figure"><strong>{coverage.text}</strong> {ROAD_COVERAGE_UNIT[stage.kind]}</span>
+    <span className="eyebrow flex items-center gap-2"><span className="text-primary">{stage.number}</span>Stage {stage.number}</span>
+    <span className="flex flex-wrap items-baseline gap-2 text-primary text-3xl"><strong>{count}</strong><span><Icon aria-hidden="true"/>{stage.unit}</span></span>
+    <span className="lesson-card-title">{stage.title}</span>
+    <span className="overview-game-line">{stage.summary}</span>
+    <span className="grid min-w-0 gap-2 mt-auto pt-4">
+      <span className="lesson-progress" role="progressbar" aria-label="Recorded cumulative coverage" aria-valuemin={0} aria-valuemax={100} aria-valuenow={coverage.percent ?? 0}><span style={{ width: `${coverage.percent ?? 0}%` }}/></span>
+      <span className="overview-game-line"><strong>{coverage.text}</strong> {ROAD_COVERAGE_UNIT[stage.kind]}</span>
     </span>
-    <span className="roadpath-milestone-open">Open in Glyphs<ArrowRight aria-hidden="true"/></span>
+    <span className="inline-flex items-center gap-2 text-primary">Open in Glyphs<ArrowRight aria-hidden="true"/></span>
   </Link>;
 }
 
@@ -118,53 +117,48 @@ function MilestoneCard({ stage }: { stage: RoadStage }) {
  * Hanzi games. Input: the stage definition. State: none.
  */
 function StageSection({ stage }: { stage: RoadStage }) {
-  const { preferences, catalogVersion } = useWorkspace();
-  const includeTraditional = preferences.includeTraditional;
-  // Exact record ID plus its grid page for every visible record of this library, built once.
-  // catalogVersion: libraryEntries is a new list once the catalogue lands.
-  const destinations = useMemo(() => libraryDestinations(catalogVersion ? libraryEntries(stage.kind) : [], stage.kind, includeTraditional), [stage.kind, includeTraditional, catalogVersion]);
   const range = stageRange(stage);
   const flashcards = HANZI_GAMES.find(game => game.key === 'flashcards');
   const drawing = HANZI_GAMES.find(game => game.key === 'drawing');
-  return <article className="roadpath-stage" id={stageAnchor(stage)} aria-labelledby={`${stageAnchor(stage)}-title`}>
-    <header className="roadpath-stage-head">
-      <span className="roadpath-stage-number" aria-hidden="true">{stage.number}</span>
+  return <article className="lesson-card min-w-0 scroll-mt-24" id={stageAnchor(stage)} aria-labelledby={`${stageAnchor(stage)}-title`}>
+    <header className="flex items-start gap-4">
+      <span className="text-primary text-3xl" aria-hidden="true">{stage.number}</span>
       <div>
-        <div className="roadpath-stage-range">Stage {stage.number} · {stage.range}</div>
-        <h2 id={`${stageAnchor(stage)}-title`}>{stage.title}</h2>
+        <div className="eyebrow">Stage {stage.number} · {stage.range}</div>
+        <h2 className="lesson-card-title" id={`${stageAnchor(stage)}-title`}>{stage.title}</h2>
         <p>{stage.intro}</p>
       </div>
     </header>
-    <div className="roadpath-tiers">{stage.tiers.map(tier => <TierRow key={tier.label} kind={stage.kind} tier={tier} destinations={destinations}/>)}</div>
-    <div className="roadpath-stage-foot">
-      <p className="roadpath-stage-milestone"><Flag aria-hidden="true"/><span><strong>The milestone.</strong> {stage.milestone}</span></p>
-      <div className="roadpath-stage-actions" role="group" aria-label={`Study stage ${stage.number}`}>
-        <Link to="/characters" search={roadLibrarySearch(stage.kind, range.min, range.max)} className="roadpath-action is-primary"><Library aria-hidden="true"/>Browse this stage</Link>
-        {flashcards && <Link to="/flashcards" search={roadFlashcardSearch(stage.kind, range.min, range.max)} className="roadpath-action"><flashcards.icon aria-hidden="true"/>{flashcards.label}</Link>}
-        {drawing && <Link to="/drawing" search={roadDrawingSearch(stage.kind, range.min, range.max)} className="roadpath-action"><drawing.icon aria-hidden="true"/>{drawing.label}</Link>}
+    <div>{stage.tiers.map(tier => <TierRow key={tier.label} kind={stage.kind} tier={tier}/>)}</div>
+    <div className="flex flex-wrap gap-4 border-t pt-4">
+      <p className="flex flex-1 items-start gap-2 min-w-0"><Flag aria-hidden="true"/><span><strong>The milestone.</strong> {stage.milestone}</span></p>
+      <div className="flex flex-wrap gap-2" role="group" aria-label={`Study stage ${stage.number}`}>
+        <Button asChild variant="default"><Link to="/characters" search={roadLibrarySearch(stage.kind, range.min, range.max)}><Library aria-hidden="true"/>Browse this stage</Link></Button>
+        {flashcards && <Button asChild variant="outline"><Link to="/flashcards" search={roadFlashcardSearch(stage.kind, range.min, range.max)}><flashcards.icon aria-hidden="true"/>{flashcards.label}</Link></Button>}
+        {drawing && <Button asChild variant="outline"><Link to="/drawing" search={roadDrawingSearch(stage.kind, range.min, range.max)}><drawing.icon aria-hidden="true"/>{drawing.label}</Link></Button>}
       </div>
     </div>
   </article>;
 }
 
-function TierRow({ kind, tier, destinations }: { kind: RoadKind; tier: RoadTier; destinations: Map<string, GlyphChipSearch> }) {
+function TierRow({ kind, tier }: { kind: RoadKind; tier: RoadTier }) {
   const { preferences, catalogVersion } = useWorkspace();
   const includeTraditional = preferences.includeTraditional;
   const coverage = useCoverage(kind, tier.max);
   // catalogVersion re-reads the ranks when they land.
   const examples = useMemo(() => catalogVersion ? roadExamples(kind, tier.min, tier.max, includeTraditional, TIER_EXAMPLES) : [], [kind, tier.min, tier.max, includeTraditional, catalogVersion]);
-  return <section className="roadpath-tier" aria-label={tier.label}>
-    <div className="roadpath-tier-head">
+  return <section className="grid min-w-0 grid-cols-[repeat(auto-fit,minmax(min(100%,300px),1fr))] gap-4 border-t py-4" aria-label={tier.label}>
+    <div className="grid min-w-0 content-start gap-2">
       <h3>{tier.label}</h3>
       <p>{tier.note}</p>
-      <p className="roadpath-tier-coverage"><strong>{coverage.text}</strong> {ROAD_COVERAGE_UNIT[kind]}{tier.min > 1 ? ', counted from rank 1' : ''}</p>
-      <span className="roadpath-meter" aria-hidden="true"><span style={{ width: `${coverage.percent ?? 0}%` }}/></span>
+      <p className="library-note"><strong>{coverage.text}</strong> {ROAD_COVERAGE_UNIT[kind]}{tier.min > 1 ? ', counted from rank 1' : ''}</p>
+      <span className="lesson-progress" role="progressbar" aria-label="Recorded cumulative coverage" aria-valuemin={0} aria-valuemax={100} aria-valuenow={coverage.percent ?? 0}><span style={{ width: `${coverage.percent ?? 0}%` }}/></span>
     </div>
-    <div className="roadpath-tier-body">
+    <div className="grid min-w-0 gap-3">
       {examples.length
-        ? <ul className="roadpath-chips" aria-label={`First ${examples.length} of ${tier.label}`}>{examples.map(({ entry, rank }) => <li key={entry.id}><GlyphChip entry={entry} kind={kind} search={destinations.get(entry.id) ?? { tab: kind, id: entry.id }} caption={`#${rank.toLocaleString('en-US')}`}/></li>)}</ul>
+        ? <ul className="lesson-grid" aria-label={`First ${examples.length} of ${tier.label}`}>{examples.map(({ entry }) => <li key={entry.id}><CharacterSmallCard entry={entry} kind={kind} rankSource="written"/></li>)}</ul>
         : <p className="library-note">{catalogVersion ? 'No ranked records in this range.' : 'Loading examples…'}</p>}
-      <Link to="/characters" search={roadLibrarySearch(kind, tier.min, tier.max)} className="roadpath-tier-link">Browse all {(tier.max - tier.min + 1).toLocaleString('en-US')}<ArrowRight aria-hidden="true"/></Link>
+      <Button asChild variant="link" className="h-auto justify-start whitespace-normal px-0"><Link to="/characters" search={roadLibrarySearch(kind, tier.min, tier.max)}>Browse all {(tier.max - tier.min + 1).toLocaleString('en-US')}<ArrowRight aria-hidden="true"/></Link></Button>
     </div>
   </section>;
 }
