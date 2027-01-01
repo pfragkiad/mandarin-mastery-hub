@@ -63,3 +63,21 @@ describe('Global Glyph quick cards preference', () => {
   expect(preferenceActions.save).toHaveBeenCalledExactlyOnceWith({ ...defaultPreferences, gridHints: false });
  });
 });
+
+// Fish playback is an admin tool: its choice appears only after server-verified admin access.
+describe('Mandarin speech choice', () => {
+ afterEach(cleanup);
+ it('hides the Fish choice and its wording until admin access is unlocked', () => {
+  access.unlocked = false;
+  render(<PreferencesPage/>);
+  expect(screen.queryByRole('group', { name: 'Mandarin speech' })).not.toBeInTheDocument();
+  expect(screen.queryByRole('button', { name: 'Fish + device' })).not.toBeInTheDocument();
+  expect(screen.getByText('Uses your device’s Mandarin voice.')).toBeInTheDocument();
+  cleanup();
+  access.unlocked = true;
+  render(<PreferencesPage/>);
+  expect(screen.getByRole('group', { name: 'Mandarin speech' })).toBeInTheDocument();
+  expect(screen.getByRole('button', { name: 'Fish + device' })).toBeInTheDocument();
+  access.unlocked = false;
+ });
+});
