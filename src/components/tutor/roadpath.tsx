@@ -40,13 +40,15 @@ export function RoadpathPage({ search, onSearch }: { search: RoadpathSearch; onS
   const tone = search.tone ?? ROAD_SOUND_DEFAULT_TONE;
   const part = search.part ?? ROAD_SOUND_PARTS[0];
   const seed = search.seed ?? ROAD_WORD_SEEDS[0];
+  const foundationCoverage = useCoverage('Characters', 1000);
+  const masteryCoverage = useCoverage('Characters', 2000);
   return <div className="page-enter roadpath-page">
     <header className="roadpath-hero">
       <Link to="/" className="roadpath-back"><ArrowLeft aria-hidden="true"/>Start</Link>
       <div className="eyebrow">ROADPATH</div>
       <h1>The mastery path</h1>
       <p>Our library contains over <strong className="text-primary">10,000 characters</strong>, roughly <strong className="text-(--component-card-ink)">2,000 components</strong> (including graphical forms), and <strong className="text-(--hsk-id)">214 Kangxi radicals</strong>. Many characters and components are rare, so you do not need to learn them all to start reading: the most frequent provide a useful foundation. Understanding words and context matters too.</p>
-      <p>Build a foundation with <strong className="text-(--hsk-id)">100 radicals</strong>, <strong className="text-(--component-card-ink)">300 components</strong> and <strong className="text-primary">1,000 characters</strong>, then add <strong className="text-(--component-card-ink)">200 components</strong> and <strong className="text-primary">1,000 characters</strong> to reach <strong className="text-(--component-card-ink)">500 components</strong> and <strong className="text-primary">2,000 characters</strong> in total.</p>
+      <p>Build a foundation with <strong className="text-(--hsk-id)">100 radicals</strong>, <strong className="text-(--component-card-ink)">300 components</strong> and <strong className="text-primary">1,000 characters</strong>. Those characters account for {foundationCoverage.percent === null ? '—' : `about ${foundationCoverage.text}`} of character occurrences in the Jun Da written corpus. Then add <strong className="text-(--component-card-ink)">200 components</strong> and <strong className="text-primary">1,000 characters</strong> to reach <strong className="text-(--component-card-ink)">500 components</strong> and <strong className="text-primary">2,000 characters</strong> in total; the top 2,000 characters account for {masteryCoverage.percent === null ? '—' : `about ${masteryCoverage.text}`} of the same corpus.</p>
     </header>
 
     <MilestoneLadder/>

@@ -24,6 +24,9 @@ it('shows five ordered milestones with cumulative links and additional-rank prac
   expect(intro).toHaveTextContent('over 10,000 characters, roughly 2,000 components');
   expect(intro).toHaveTextContent('214 Kangxi radicals');
   expect(intro).toHaveTextContent('including graphical forms');
+  const path = screen.getByText(/Build a foundation with/);
+  expect(path).toHaveTextContent('1,000 characters. Those characters account for about 89.1% of character occurrences in the Jun Da written corpus.');
+  expect(path).toHaveTextContent('2,000 characters in total; the top 2,000 characters account for about 97.1% of the same corpus.');
   const ladder = screen.getByRole('region', { name: 'THE MILESTONE LADDER' });
   const cards = within(ladder).getAllByRole('link');
   expect(cards.map(card => card.getAttribute('aria-label')?.match(/^Stage (\w+)/)?.[1]))
