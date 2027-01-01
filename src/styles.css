@@ -1643,8 +1643,10 @@ p.source-note { color: var(--muted-foreground); font-size: 9px; line-height: 1.7
 @keyframes stroke-model-in { from { opacity: 0; transform: scale(.94); } to { opacity: 1; transform: none; } }
 .stroke-drawing { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: crosshair; }
 
-/* Overview: character-of-the-day hero. */
-.daily-hero { display: grid; grid-template-columns: minmax(0,1.1fr) minmax(320px,.9fr); gap: 40px; align-items: stretch; margin-bottom: 28px; min-height: min(60vh, 560px); }
+/* Overview: character-of-the-day hero. The card column follows the library grid below
+   (--daily-hero-card-width, set in overview.tsx): two cards wide when that grid has three
+   columns or more, one when it has two. */
+.daily-hero { display: grid; grid-template-columns: minmax(0,1fr) var(--daily-hero-card-width, minmax(320px,.9fr)); gap: 40px; align-items: stretch; margin-bottom: 28px; min-height: min(44vh, 430px); }
 .daily-hero-copy { display: flex; flex-direction: column; justify-content: center; gap: 14px; min-width: 0; position: relative; z-index: 21; }
 .daily-hero-copy h1 { display: flex; flex-direction: row; align-items: center; gap: 6px 20px; margin: 4px 0 0; font-weight: 400; }
 /* Start hero title: the brand message enlarged (Lora like the side-menu lockup), greeting as line two. */
@@ -1659,7 +1661,7 @@ p.source-note { color: var(--muted-foreground); font-size: 9px; line-height: 1.7
 .daily-hero-copy .overview-library-search { margin: 0; }
 .overview-mastery-link { --form-radius: 0px; width: var(--overview-card-width, 100%); max-width: 100%; }
 @media (max-width: 700px) { .overview-mastery-link { width: 100%; } }
-.daily-hero-card { --daily-glyph-size: 300px; position: relative; overflow: hidden; border: 1px solid var(--border); border-radius: var(--form-radius); background: radial-gradient(120% 90% at 50% 30%, color-mix(in oklab, var(--primary) 12%, var(--card)), var(--card) 70%); box-shadow: var(--shadow-soft); padding: 22px 24px; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.daily-hero-card { --daily-glyph-size: 220px; position: relative; overflow: hidden; border: 1px solid var(--border); border-radius: var(--form-radius); background: radial-gradient(120% 90% at 50% 30%, color-mix(in oklab, var(--primary) 12%, var(--card)), var(--card) 70%); box-shadow: var(--shadow-soft); padding: 22px 24px; display: flex; flex-direction: column; align-items: center; gap: 12px; }
 .daily-hero-label { align-self: flex-start; position: relative; display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; }
 .daily-hero-ghost { position: absolute; right: -8%; top: -10%; font-size: 340px; line-height: 1; color: var(--primary); opacity: .05; pointer-events: none; user-select: none; }
 /* One size variable drives the stroke animation (created at this size in overview-hero.tsx,
@@ -1675,7 +1677,7 @@ p.source-note { color: var(--muted-foreground); font-size: 9px; line-height: 1.7
 .daily-hero-pinyin > button { width: 40px; height: 40px; }
 .daily-hero-pinyin > button svg { width: 24px; height: 24px; }
 .daily-hero-pinyin .library-note { flex-basis: 100%; margin: 0; }
-.daily-hero-meaning { font-family: var(--font-display); font-size: 20px; font-weight: 400; margin: 0; max-width: 32ch; text-align: center; }
+.daily-hero-meaning { font-family: var(--font-display); font-size: 20px; font-weight: 400; margin: 0; max-width: 56ch; text-align: center; }
 .daily-hero-actions { position: relative; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: auto; }
 .saved-strip { margin: -12px 0 32px; display: flex; flex-direction: column; gap: 6px; }
 .saved-strip .eyebrow { display: inline-flex; align-items: center; gap: 6px; }

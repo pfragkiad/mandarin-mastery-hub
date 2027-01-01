@@ -56,6 +56,12 @@ export function dailyCharacter(entries: LibraryEntry[], vocabulary: Word[], date
   return fallback[((day * 2654435761) >>> 0) % fallback.length];
 }
 
+/** How many library columns the Character of the day card takes: two when the grid below has
+ *  room for a third column, otherwise one, so the greeting always keeps a column of its own. */
+export function dailyHeroCardSpan(columns: number): number {
+  return columns >= 3 ? 2 : 1;
+}
+
 export function greeting(hour: number) {
   if (hour >= 5 && hour < 12) return { hanzi: '早上好', pinyin: 'zǎoshang hǎo', english: 'Good morning' };
   if (hour >= 12 && hour < 18) return { hanzi: '下午好', pinyin: 'xiàwǔ hǎo', english: 'Good afternoon' };

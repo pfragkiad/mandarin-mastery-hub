@@ -9,7 +9,7 @@ import { useWorkspace } from './workspace';
 import { SearchHitContent } from './search-hit-content';
 import { IncrementalList } from './incremental-list';
 import { DetailSheetResizeHandle, useDetailSheetResize } from './detail-sheet';
-import { overviewWordDestination } from '@/lib/overview';
+import { dailyHeroCardSpan, overviewWordDestination } from '@/lib/overview';
 import { libraryDestination } from '@/lib/character-library';
 import { containsHanzi, isSearchableQuery, searchAll, startSearchMode, type SearchMode } from '@/lib/site-search';
 import { DailyCharacterHero, SavedStrip } from './overview-hero';
@@ -41,15 +41,22 @@ export function OverviewPage() {
     const page = grid?.parentElement;
     if (!grid || !page) return;
     const syncWidth = () => {
-      const width = getComputedStyle(grid).gridTemplateColumns.split(' ')[0];
-      page.style.setProperty('--overview-card-width', width ?? '100%');
+      const style = getComputedStyle(grid);
+      const tracks = style.gridTemplateColumns.split(' ').filter(track => parseFloat(track) > 0);
+      const width = tracks[0] ?? '';
+      page.style.setProperty('--overview-card-width', width || '100%');
+      // Character of the day spans two library columns when the grid below has room for a
+      // third; with only two columns it takes one, so the greeting keeps its own column.
+      const span = dailyHeroCardSpan(tracks.length);
+      const gap = (parseFloat(style.columnGap) || 0) * (span - 1);
+      page.style.setProperty('--daily-hero-card-width', width ? `calc(${span} * ${width} + ${gap}px)` : '');
     };
     syncWidth();
     const resize = new ResizeObserver(syncWidth);
     const columns = new MutationObserver(syncWidth);
     resize.observe(grid);
     columns.observe(grid, { attributes: true, attributeFilter: ['style'] });
-    return () => { resize.disconnect(); columns.disconnect(); page.style.removeProperty('--overview-card-width'); };
+    return () => { resize.disconnect(); columns.disconnect(); page.style.removeProperty('--overview-card-width'); page.style.removeProperty('--daily-hero-card-width'); };
   }, []);
   return <div className="page-enter overview-page">
     {/* No search here: the header Search already covers the library. The hero's one extra
