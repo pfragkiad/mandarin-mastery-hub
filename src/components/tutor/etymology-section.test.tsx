@@ -245,10 +245,27 @@ describe("Wiktionary fallback asterisk note", () => {
     const note = container.querySelector(".etymology-fallback-note");
     expect(note).toHaveTextContent("* Forms cited: Chinese (zh), Middle Chinese (ltc)");
     expect(note?.textContent).not.toMatch(/zh-l|ltc-l|template|Fallback/i);
+    // The heading hint keeps only the single source link; the scope stays in the footnote.
     fireEvent.click(screen.getByRole("button", { name: "About Wiktionary glyph origin" }));
-    const infoNote = screen.getByText(/\* Forms cited: Chinese \(zh\), Middle Chinese \(ltc\)/, { selector: "span" });
-    expect(infoNote).toBeVisible();
-    expect(infoNote.textContent).not.toMatch(/zh-l|ltc-l|template|Fallback/i);
+    const hint = document.querySelector(".source-info-popover");
+    expect(hint?.querySelectorAll("a")).toHaveLength(1);
+    expect(hint?.textContent).toBe("Wiktionary entry for 做");
+    expect(hint?.textContent).not.toMatch(/Forms cited/i);
+  });
+
+  it("keeps one link to the character's Wiktionary entry, with no per-record list", () => {
+    render(<WorkspaceProvider><WiktionaryGlyphNotes view={makeView([
+      { ...baseEntry, textScope: "origin-section-with-additional-context", etymologyTemplates: [], glyphOriginEvidence: [] },
+      { ...baseEntry, id: "wiktionary:zh:505a:line-2", text: "A second recorded note.", textScope: "origin-section-with-additional-context", etymologyTemplates: [], glyphOriginEvidence: [] },
+    ])} /></WorkspaceProvider>);
+    fireEvent.click(screen.getByRole("button", { name: "About Wiktionary glyph origin" }));
+    const hint = document.querySelector(".source-info-popover");
+    expect(hint).not.toBeNull();
+    const links = hint?.querySelectorAll("a") ?? [];
+    expect(links).toHaveLength(1);
+    expect(links[0]?.getAttribute("href")).toBe("https://en.wiktionary.org/wiki/%E5%81%9A#Chinese");
+    expect(hint?.textContent).toBe("Wiktionary entry for 做");
+    expect(hint?.textContent).not.toMatch(/Source record|Page history/i);
   });
 
   it("shows soft-redirect asterisk footnote and omits asterisk on standard templated glyph origins", () => {
@@ -264,9 +281,6 @@ describe("Wiktionary fallback asterisk note", () => {
     }], "丢")} /></WorkspaceProvider>);
     expect(container.querySelector(".etymology-fallback-asterisk")).toHaveTextContent("*");
     expect(container.querySelector(".etymology-fallback-note")).toHaveTextContent("* Forms cited: Chinese (zh)");
-    fireEvent.click(screen.getByRole("button", { name: "About Wiktionary glyph origin" }));
-    expect(screen.getByText(/\* Forms cited: Chinese \(zh\)/, { selector: "span" })).toBeVisible();
-    fireEvent.keyDown(document.activeElement ?? document.body, { key: "Escape" });
 
     rerender(<WorkspaceProvider><WiktionaryGlyphNotes view={makeView([{
       ...baseEntry,
