@@ -1,6 +1,6 @@
 import { useMemo, useRef, useState } from 'react';
 import { Link, useNavigate } from '@tanstack/react-router';
-import { Search, Maximize2, Minimize2, Library, BookOpen, AudioLines } from 'lucide-react';
+import { Search, Maximize2, Minimize2, Library, BookOpen, AudioLines, Milestone, ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { ApplyButton } from './apply-button';
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/components/ui/dialog';
@@ -35,7 +35,10 @@ export function OverviewPage() {
   // The returned callback goes on the grid's ref, so the column rule follows the mounted grid.
   const discoveryFit = useFooterFitColumns(discoveryRef, [preferences.font], START_CARD_COLUMNS);
   return <div className="page-enter overview-page">
-    {/* No search here: the header Search already covers the library. */}<DailyCharacterHero/>
+    {/* No search here: the header Search already covers the library. The hero's one extra
+        link opens Roadpath, the second start page (routes/roadpath.tsx). */}<DailyCharacterHero>
+      <Link to="/roadpath" className="roadpath-entry" title="Open the 4-stage mastery path"><Milestone aria-hidden="true"/><span><strong>The 4-stage mastery path</strong><small>100 radicals to 2,000 characters, one milestone at a time</small></span><ArrowRight aria-hidden="true"/></Link>
+    </DailyCharacterHero>
     <section ref={discoveryFit} className="overview-discovery-row" aria-label="Learning library — totals and a random record per category">
       {/* Recorded syllables, tone pairs and tone changes join the library cards; narrow rows
           share one expansion state across all nine discoveries. */}

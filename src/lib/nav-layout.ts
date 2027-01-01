@@ -45,7 +45,8 @@ export type PhoneTab = 'start' | 'glyphs' | 'vocabulary' | 'games' | 'lessons' |
  * tab claims it.
  */
 export function phoneTabFor(path: string): PhoneTab | null {
-  if (path === '/') return 'start';
+  // Roadpath is the second start page (opened from Start), so it keeps the Start tab lit.
+  if (path === '/' || path === '/roadpath') return 'start';
   if (path === '/characters') return 'glyphs';
   if (path === '/vocabulary') return 'vocabulary';
   if (path === '/flashcards' || path === '/drawing') return 'games';

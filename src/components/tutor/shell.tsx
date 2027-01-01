@@ -90,7 +90,7 @@ export function TutorShell({ children }: { children: React.ReactNode }) {
   // The breadcrumb (and phone title) names the exact page; inside a game, the game.
   const currentGame = [...HANZI_GAMES, ...PINYIN_GAMES].find(g => g.to === path);
   const currentSoundPage = pinyinSoundPages.find(p => p.to === path);
-  const current = currentGame?.label ?? currentSoundPage?.label ?? [...navigation, settingsItem].find(n => n.to === path)?.name ?? (path === '/finder' ? finderSection.label : path === '/strokes' ? 'Practice' : path.startsWith('/lessons/') ? 'Lessons' : 'Start');
+  const current = currentGame?.label ?? currentSoundPage?.label ?? [...navigation, settingsItem].find(n => n.to === path)?.name ?? (path === '/finder' ? finderSection.label : path === '/strokes' ? 'Practice' : path.startsWith('/lessons/') ? 'Lessons' : path === '/roadpath' ? 'Roadpath' : 'Start');
   // Header section switcher (section-picker.tsx): on Glyphs, Vocabulary and the five
   // games the breadcrumb's last step is a dropdown of that page's sections, built
   // here from the URL so its label is right on the first paint; the page only adds
@@ -182,8 +182,8 @@ export function TutorShell({ children }: { children: React.ReactNode }) {
           : n.key === 'pinyin' ? pinyinSoundPages.map(p => ({ key: p.key, label: p.label, to: p.to, active: currentSoundPage?.key === p.key, icon: p.icon, cls: 'nav-sub-tab' }))
           : n.games ? n.games.map(g => ({ key: g.key, label: g.label, to: g.to, active: currentGame?.key === g.key, icon: g.icon, cls: 'nav-sub-game' }))
           : null;
-        // A game family owns its own game pages; Pinyin sounds owns its three pages; Lessons owns every lesson page.
-        const selected = n.games ? Boolean(currentGame && n.games.includes(currentGame)) : n.key === 'pinyin' ? Boolean(currentSoundPage) : n.to === '/lessons' ? path === '/lessons' || path.startsWith('/lessons/') : path === n.to || (n.to === '/characters' && path === '/finder');
+        // A game family owns its own game pages; Pinyin sounds owns its three pages; Lessons owns every lesson page; Start owns Roadpath, its second page.
+        const selected = n.games ? Boolean(currentGame && n.games.includes(currentGame)) : n.key === 'pinyin' ? Boolean(currentSoundPage) : n.to === '/lessons' ? path === '/lessons' || path.startsWith('/lessons/') : path === n.to || (n.to === '/characters' && path === '/finder') || (n.to === '/' && path === '/roadpath');
         return <NavGroup key={n.key} id={n.key} name={n.name} to={n.to} icon={n.icon} selected={selected} subs={subs} folded={foldNav && !selected} rail={navMode === 'rail'} onNavigate={() => setMobileOpen(false)} open={flyout === n.key} onOpenChange={open => setFlyout(current => open ? n.key : current === n.key ? null : current)}/>;
         })}</div>)}</nav>
       <div className="sidebar-bottom"><Button variant="ghost" onClick={() => setHelp(true)} className="help-link" title="About this workspace"><CircleHelp /><span>A little guidance</span><ArrowUpRight size={14}/></Button><div className="sidebar-bottom-row"><NavGroup id="settings" name={settingsItem.name} to={settingsItem.to} icon={settingsItem.icon} selected={path === settingsItem.to} subs={null} rail={navMode === 'rail'} onNavigate={() => setMobileOpen(false)} open={false} onOpenChange={() => setFlyout(null)}/>{navSize === 'wide' && (expanded
