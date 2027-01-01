@@ -7,7 +7,7 @@ import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/re
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import type { ReactNode } from 'react';
 import { words } from '@/lib/mandarin';
-import { WordDetailContent } from './word-card';
+import { WordCard, WordDetailContent } from './word-card';
 import { groupVocabularyWords } from '@/lib/vocabulary-groups';
 import { playPronunciation } from '@/lib/audio';
 import { hydrateCharacterVariants, type CharacterVariantFile } from '@/lib/character-variants';
@@ -40,7 +40,7 @@ vi.mock('./lesson-links', () => ({
 }));
 vi.mock('./word-etymology', () => ({ wordEtymologyRequests: () => [] }));
 vi.mock('./use-pronunciation-availability', () => ({
-  usePronunciationAvailability: () => ({ available: false, canTts: false }),
+  usePronunciationAvailability: vi.fn(() => true),
 }));
 vi.mock('./source-info', async importOriginal => ({ ...(await importOriginal<typeof import('./source-info')>()), SourceInfo: () => null }));
 // Only playback is stubbed: the real module still answers which recordings exist.
@@ -72,7 +72,8 @@ describe('Recorded sentence style sits in the small card header row', () => {
     expect(screen.getByRole('group', { name: 'Script forms of 没有' })).toHaveTextContent('Traditional');
     expect(screen.getByRole('button', { name: 'One-to-one pair: 没有 and 沒有' })).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: /do not have/ })).toHaveTextContent('to not be');
-    expect(screen.getByText('CC-CEDICT')).toBeInTheDocument();
+    expect(screen.getByText(/Additional recorded forms and meanings: CC-CEDICT/)).toBeInTheDocument();
+    expect(screen.queryByText('CC BY-SA 4.0')).not.toBeInTheDocument();
   });
 
   it('uses the secondary reading without borrowing the 恶心 HSK recording', async () => {
@@ -84,10 +85,23 @@ describe('Recorded sentence style sits in the small card header row', () => {
     expect(screen.getByRole('group', { name: 'Script forms of 恶心' })).toHaveTextContent('噁心');
     expect(screen.queryByRole('button', { name: /One-to-one pair/ })).not.toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: /All readings of 恶心/ }));
-    fireEvent.click(screen.getByRole('button', { name: 'Listen to 恶心 ě xīn' }));
+    const secondarySpeaker = screen.getByRole('button', { name: 'Listen to 恶心 ě xīn' });
+    expect(secondarySpeaker).toHaveClass('tile-speaker', 'audio-tts-only');
+    fireEvent.click(secondarySpeaker);
     await waitFor(() => expect(playPronunciation).toHaveBeenCalledWith(
       expect.objectContaining({ text: '恶心', reading: 'ě xīn', audio: null }), false));
   });
+  it('uses the same readings disclosure on Grid and List cards', () => {
+    const word = groupVocabularyWords(words).find(item => item.entry?.hsk_index === 3944);
+    if (!word) throw new Error('Missing 恶心');
+    const { rerender, container } = render(<WordCard word={word}/>);
+    expect(screen.getByRole('button', { name: /All readings of 恶心/ })).toBeInTheDocument();
+    expect(screen.getByText('Traditional forms')).toBeInTheDocument();
+    expect(container.querySelector('.word-open button')).toBeNull();
+    rerender(<WordCard word={word} list/>);
+    expect(screen.getByRole('button', { name: /All readings of 恶心/ })).toBeInTheDocument();
+  });
+
   it('does not request character-containment idioms for the Word view of 爱', () => {
     idiomSection.mockClear();
     exampleCards();

@@ -4,8 +4,9 @@ import { formatHskLevel } from '@/lib/data-contract';
 import type { SearchHit } from '@/lib/site-search';
 import { exactReadingLead, glyphLead, wordLead } from '@/lib/vocabulary-meaning';
 import { MeaningText } from './meaning-text';
-import { useWorkspace } from './workspace';
+import { useOptionalWorkspace, useWorkspace } from './workspace';
 import { characterAudioRequest, primaryReading } from '@/lib/catalog-store';
+import { WordIdentityPills } from './word-identity-pills';
 import { ExamplePronunciation } from './example-pronunciation';
 import { CharacterMeaningsBadge, GlyphReadingSpeaker, MoreReadingsBadge, MultiReadingSpeakers, splitReadings, WordMeaningsBadge, hasReadingOptions } from './reading-speakers';
 
@@ -27,6 +28,7 @@ function WordHitSpeaker({ word }: { word: Word }) {
  * references in the translation shown as tone-marked pinyin with their own speaker. Start's
  * rows are single links, so they keep plain text. */
 export function SearchHitContent({ hit, interactive = false }: { hit: SearchHit; interactive?: boolean }) {
+  const workspace = useOptionalWorkspace();
   const record = hit.kind === 'Word' ? hit.word : hit;
   const traditional = record.script === 'Traditional';
   const hskLevel = hit.kind === 'Word' ? hit.word.entry?.hskLevel ?? null : null;
@@ -44,14 +46,14 @@ export function SearchHitContent({ hit, interactive = false }: { hit: SearchHit;
     {/* Badges come first so float:right pins them on line 1 while hanzi, pinyin and meaning flow inline beside and below them. */}
     <span className="search-hit-badges">
       {hskLevel != null && <HintPill className="word-hsk-id hsk-level-pill" title="HSK 3.0 level in the syllabus">HSK {formatHskLevel(hskLevel)}</HintPill>}
-      {traditional && <span className="word-hsk-id traditional-pill">Traditional</span>}
+      {hit.kind === 'Word' ? <WordIdentityPills word={hit.word} hsk={false} traditional={workspace?.preferences.includeTraditional !== false || traditional}/> : traditional && <span className="word-hsk-id traditional-pill">Traditional</span>}
       {matchedMeaning && <span className="word-hsk-id phrase-style-pill secondary-meaning-pill">Secondary meaning</span>}{matched && <HintPill className="word-hsk-id phrase-style-pill sound-secondary-pill" title={`${matched} is a secondary reading of ${record.hanzi}; its primary reading is ${primaryReading(record.hanzi)}.`}>Secondary reading</HintPill>}
       <span className="word-hsk-id hit-kind">{kind}</span>
     </span>
     <strong lang="zh-CN" className={traditional ? 'traditional-character' : undefined}>{record.hanzi}</strong>
     {matched ? <span className="search-hit-reading"><span className="pinyin">{matched}</span>{interactive && <><GlyphReadingSpeaker spoken={record.hanzi} reading={matched} variant="example"/><MoreReadingsBadge count={splitReadings(record.pinyin).length - 1} spoken={record.hanzi} reading={record.pinyin} currentReading={matched} currentMeaning={matchedMeaning}/></>}</span>
       : !interactive ? <span className="pinyin">{record.pinyin}</span>
-      : hit.kind === 'Word' ? <span className="search-hit-reading"><span className="pinyin">{hit.word.pinyin}</span>{hit.word.pinyin && wordSpeaker}{lead.more > 0 && <WordMeaningsBadge hanzi={hit.word.hanzi} pinyin={hit.word.pinyin} meaning={hit.word.meaning} more={lead.more} speaker={wordSpeaker}/>}</span>
+      : hit.kind === 'Word' ? <span className="search-hit-reading"><span className="pinyin">{hit.word.pinyin}</span>{hit.word.pinyin && wordSpeaker}<MoreReadingsBadge word={hit.word} count={0} spoken={hit.word.hanzi} reading={hit.word.pinyin}/>{lead.more > 0 && <WordMeaningsBadge hanzi={hit.word.hanzi} pinyin={hit.word.pinyin} meaning={hit.word.meaning} more={lead.more} speaker={wordSpeaker}/>}</span>
       : hit.pinyin ? <span className="search-hit-reading">{hasReadingOptions(hit.hanzi, hit.pinyin)
         ? <MultiReadingSpeakers currentMeaning={matchedMeaning} spoken={hit.hanzi} reading={hit.pinyin} variant="example"/>
         : <><span className="pinyin">{hit.pinyin}</span><GlyphReadingSpeaker spoken={hit.hanzi} reading={hit.pinyin} variant="example"/></>}</span> : null}

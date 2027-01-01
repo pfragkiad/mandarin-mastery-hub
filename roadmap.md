@@ -316,3 +316,9 @@
 - [x] Centre the Trace/Recall previous/next character chevrons on the writing square's own mid line, in both switch placements (switches inside the square, and switches above it when the square is small).
 - [x] Keep the resize grip in sync: the room around the square lives on the stage, so dragging the square's size moves the chevrons with it. Verified 328px, 430px (switches inside), 248px narrow and 143px after a shrink drag — offset 0.0 in every case.
 - [x] Guard test for the alignment contract plus the existing 41 practice page tests pass; build OK.
+
+## Reviewed vocabulary UI alignment
+- [x] Replace added grouped controls with existing reading/speaker controls, expose recorded alternatives consistently, and remove inline licence text. No new components or styles.
+- [x] Verify focused tests and wide/narrow UI against the shared reference controls; preserve Simplified headings, exact audio bindings and compatible form URLs.
+
+- Verified grouped 恶心 popup speakers and exact 噁心 URL at 1280/390px; primary heading retained. Shared-popup and changed card/search tests pass. Known unrelated 爱 idiom assertion remains unchanged; audible playback and live hand-drawn Recall were not tested.

@@ -4,6 +4,7 @@ import { vocabularyKind } from '@/lib/mandarin';
 import { formatHskLevel, phraseStyle } from '@/lib/data-contract';
 import { wordRadicalNumber } from '@/lib/card-ink';
 import { RadicalPill } from './radical-pill';
+import { recordedWordForms } from '@/lib/word-forms';
 import { UsageLabel } from './usage-label';
 
 /**
@@ -23,9 +24,10 @@ export function WordIdentityPills({ word, traditional = true, hsk = true }: { wo
   const radicalNumber = wordRadicalNumber(word.hanzi);
   const isPhrase = vocabularyKind(word) === 'phrase';
   const idiomRank = word.idiomMeta?.rank;
-  const showTraditional = traditional && word.script === 'Traditional';
+  const alternatives = word.groupedSources ? recordedWordForms(word).filter(form => form !== word.hanzi) : [];
+  const showTraditional = traditional && (word.script === 'Traditional' || alternatives.length > 0);
   const radicalPill = radicalNumber !== undefined ? <RadicalPill number={radicalNumber} title="Sourced Kangxi radical identity of this character"/> : null;
-  const traditionalPill = <HintPill className="word-hsk-id traditional-pill" title="Traditional-form record">Traditional</HintPill>;
+  const traditionalPill = <HintPill className="word-hsk-id traditional-pill" title={word.script === 'Traditional' ? 'Traditional-form record' : `Recorded Traditional forms: ${alternatives.join(' / ')}`}>{word.script === 'Traditional' ? 'Traditional' : 'Traditional forms'}</HintPill>;
   return <>
     {hskIdentity && <HintPill className="word-hsk-id hsk-level-pill" title={hskIdentity.title}>{hskIdentity.label}</HintPill>}
     {idiomRank != null && <UsageLabel rank={idiomRank} scale="idiom" compact title={`How often ${word.hanzi} appears in the THUOCL chengyu corpus.`}/>}
