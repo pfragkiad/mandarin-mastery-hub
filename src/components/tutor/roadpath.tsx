@@ -38,8 +38,8 @@ export function RoadpathPage({ search, onSearch }: { search: RoadpathSearch; onS
       <Link to="/" className="roadpath-back"><ArrowLeft aria-hidden="true"/>Start</Link>
       <div className="eyebrow">ROADPATH</div>
       <h1>The mastery path</h1>
-      <p>Our library contains over 10,000 characters, roughly 2,000 components (including graphical forms), and 214 Kangxi radicals. Many characters and components are rare, so you do not need to learn them all to start reading: the most frequent provide a useful foundation. Understanding words and context matters too.</p>
-      <p>Build a foundation with 100 radicals, 300 components and 1,000 characters, then add 200 components and 1,000 characters to reach 500 components and 2,000 characters in total.</p>
+      <p>Our library contains over <strong className="text-primary">10,000 characters</strong>, roughly <strong className="text-foreground">2,000 components</strong> (including graphical forms), and <strong className="text-(--hsk-id)">214 Kangxi radicals</strong>. Many characters and components are rare, so you do not need to learn them all to start reading: the most frequent provide a useful foundation. Understanding words and context matters too.</p>
+      <p>Build a foundation with <strong className="text-(--hsk-id)">100 radicals</strong>, <strong className="text-foreground">300 components</strong> and <strong className="text-primary">1,000 characters</strong>, then add <strong className="text-foreground">200 components</strong> and <strong className="text-primary">1,000 characters</strong> to reach <strong className="text-foreground">500 components</strong> and <strong className="text-primary">2,000 characters</strong> in total.</p>
     </header>
 
     <MilestoneLadder/>
