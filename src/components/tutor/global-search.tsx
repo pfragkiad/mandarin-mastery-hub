@@ -5,7 +5,7 @@ import { useNavigate, useRouter } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
 import { ApplyButton } from './apply-button';
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/components/ui/dialog';
-import { containsHanzi, searchAll, startSearchMode, type SearchHit, type SearchMode } from '@/lib/site-search';
+import { containsHanzi, searchAll, startSearchMode, type SearchChoice, type SearchHit, type SearchMode } from '@/lib/site-search';
 import { vocabularyKind, type Word } from '@/lib/mandarin';
 import { loadIdioms } from '@/lib/idioms';
 import { sectionIcons } from '@/lib/section-icons';
@@ -147,11 +147,11 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
   }, [open]);
   const [query, setQuery] = useState('');
   const history = useRecentSearches('global');
-  // Pinyin | English switch (with Exact under Pinyin) inside the global search box;
+  // Auto | Pinyin | EN switch (Auto by default, Exact under Pinyin) inside the global search box;
   // typing Hanzi overrides both and searches written forms with primary readings only.
-  const [py, setPy] = useState<'pinyin' | 'exact' | undefined>(undefined);
-  const effectiveMode = (text: string, mode: 'pinyin' | 'exact' | undefined): SearchMode => startSearchMode(text, mode ? 'pinyin' : 'english', mode === 'exact');
-  const [applied, setApplied] = useState<{ query: string; py: SearchMode }>({ query: '', py: 'english' });
+  const [py, setPy] = useState<SearchChoice | undefined>(undefined);
+  const effectiveMode = (text: string, mode: SearchChoice | undefined): SearchMode => startSearchMode(text, mode);
+  const [applied, setApplied] = useState<{ query: string; py: SearchMode }>({ query: '', py: 'any' });
   // A mode toggle alone filters nothing while the box is empty, so it never offers Apply.
   const nextMode = effectiveMode(query, py);
   const changed = query.trim() !== '' && (query !== applied.query || nextMode !== applied.py);
@@ -233,7 +233,7 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
       navigate({ to: '/characters', search: { tab, id: `${tab}:${hit.hanzi}`, ...(hit.kind === 'Character' && (hit.matchedReading || hit.matchedMeaning) ? { q: applied.query, matchReading: hit.matchedReading } : {}) } });
     }
   };
-  return <Dialog open={open} onOpenChange={onOpenChange}><DialogContent ref={searchRef} style={resize.style} className="global-search" overlayClassName="detail-sheet-overlay"><DialogTitle className="font-display text-xl">Search everything</DialogTitle><DialogDescription>Words, characters, radicals, components, and phrases.</DialogDescription><form className="global-search-bar" onSubmit={e => { e.preventDefault(); apply(); }}><SearchBoxActionsContext.Provider value={{ history, onSelect: (term, mode) => { editQuery(term); setPy(mode === 'pinyin' || mode === 'exact' ? mode : undefined); }, clear: () => editQuery(''), apply: changed ? <ApplyButton type="submit"/> : null }}><PinyinSearchInput autoFocus value={query} onChange={editQuery} py={py} onPyChange={setPy} ariaLabel="Search everything" placeholder="Search Chinese, pinyin, or meaning…" onKeyDown={e => {
+  return <Dialog open={open} onOpenChange={onOpenChange}><DialogContent ref={searchRef} style={resize.style} className="global-search" overlayClassName="detail-sheet-overlay"><DialogTitle className="font-display text-xl">Search everything</DialogTitle><DialogDescription>Words, characters, radicals, components, and phrases.</DialogDescription><form className="global-search-bar" onSubmit={e => { e.preventDefault(); apply(); }}><SearchBoxActionsContext.Provider value={{ history, onSelect: (term, mode) => { editQuery(term); setPy(mode && mode !== 'all' ? mode : undefined); }, clear: () => editQuery(''), apply: changed ? <ApplyButton type="submit"/> : null }}><PinyinSearchInput autoFocus value={query} onChange={editQuery} py={py} onPyChange={setPy} ariaLabel="Search everything" placeholder="Search Chinese, pinyin, or meaning…" onKeyDown={e => {
       // Enter is handled here, not by form submission: browsers skip implicit
       // submission while the Apply button is disabled, which would stop Enter
       // from opening the first result of an already-applied search.

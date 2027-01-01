@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { isSearchableQuery, searchAll, startSearchMode } from './site-search';
+import { isSearchableQuery, orderBySearchMatch, searchAll, searchMatchRank, startSearchMode } from './site-search';
 import { words, type Word } from './mandarin';
 import * as frequency from './usage-frequency';
 import { catalog } from './catalog-store';
@@ -102,9 +102,9 @@ describe('Header search across the library', () => {
       .flatMap(hit => hit.kind === 'Word' ? [hit.word.id] : []);
     expect(ids).toEqual(['c', 'r', 'p', 'm']);
   });
-  // Owner rule (2026-12-17): an exact meaning leads, then whole reading, part of a reading, the
-  // rest of the meanings, and last of all matches found only in parenthesised text.
-  it('puts an exact meaning first, then readings, other meanings and parenthesised text last', () => {
+  // Owner rule (2027-01-01, Auto): exact matches lead — whole reading, then exact meaning — then
+  // part of a reading, the rest of the meanings, and last matches found only in parenthesised text.
+  it('puts a whole reading, then an exact meaning, before partial readings and meanings', () => {
     const base = { translation: '', type: 'noun', collection: 'test', level: '', sentence: '', entryKind: 'word' as const };
     const list = [
       { ...base, id: 'paren', hanzi: '甲', pinyin: 'jiǎ', meaning: 'number (zzsix)' },
@@ -116,7 +116,7 @@ describe('Header search across the library', () => {
       { ...base, id: 'exact', hanzi: '庚', pinyin: 'gēng', meaning: '(Numeral) zzsix' },
     ];
     const ids = searchAll(list, 'zzsix', false, 10000).flatMap(hit => hit.kind === 'Word' ? [hit.word.id] : []);
-    expect(ids).toEqual(['exact', 'later', 'reading', 'partial', 'word', 'inside', 'paren']);
+    expect(ids).toEqual(['reading', 'exact', 'later', 'partial', 'word', 'inside', 'paren']);
   });
   it('lists 六 first for "six" and treats "to eat" like "eat"', () => {
     const six = searchAll(words, 'six', false, 10000);
@@ -229,10 +229,11 @@ describe('Start page search rules', () => {
     expect(isSearchableQuery('水')).toBe(true);
   });
   it('hanzi input searches written forms whatever the switch says', () => {
-    expect(startSearchMode('水', 'english', false)).toBe('hanzi');
-    expect(startSearchMode('水', 'pinyin', true)).toBe('hanzi');
-    expect(startSearchMode('shui', 'pinyin', true)).toBe('exact');
-    expect(startSearchMode('shui', 'english', true)).toBe('english');
+    expect(startSearchMode('水', 'english')).toBe('hanzi');
+    expect(startSearchMode('水', 'exact')).toBe('hanzi');
+    expect(startSearchMode('shui', 'exact')).toBe('exact');
+    expect(startSearchMode('shui', 'english')).toBe('english');
+    expect(startSearchMode('shui')).toBe('any');
   });
   it('hanzi search finds records containing the hanzi', () => {
     expect(searchAll([water], '水', false, 100, 'hanzi')).toContainEqual({ kind: 'Word', word: water });
@@ -253,5 +254,27 @@ describe('Start page search rules', () => {
     for (const hits of [anyHits, englishHits]) {
       expect(hits.some(hit => hit.kind !== 'Word' && (hit.hanzi === '丶' || hit.hanzi === '辵' || hit.hanzi === '言'))).toBe(false);
     }
+  });
+});
+
+// Owner rule (2027-01-01): library grids keep exact matches first in every mode, and Auto
+// searches readings before English meanings.
+describe('library grid match order', () => {
+  const rows = [
+    { id: 'partial-meaning', pinyin: 'rén', meaning: 'the shipping' },
+    { id: 'partial-reading', pinyin: 'shìchǎng', meaning: 'market' },
+    { id: 'exact-meaning', pinyin: 'chuán', meaning: 'shi; boat' },
+    { id: 'exact-reading', pinyin: 'shì', meaning: 'to be' },
+  ];
+  const order = (mode: Parameters<typeof searchMatchRank>[0]) => orderBySearchMatch(rows, 'shi', row => searchMatchRank(mode, 'shi', [], [row.pinyin], [row.meaning])).map(row => row.id);
+  it('Auto: whole reading, exact meaning, partial reading, partial meaning', () => {
+    expect(order('any')).toEqual(['exact-reading', 'exact-meaning', 'partial-reading', 'partial-meaning']);
+  });
+  it('Pinyin and EN each put their exact match first', () => {
+    expect(order('pinyin').slice(0, 2)).toEqual(['exact-reading', 'partial-reading']);
+    expect(order('english').slice(0, 2)).toEqual(['exact-meaning', 'partial-meaning']);
+  });
+  it('Hanzi input puts the typed form before forms that only contain it', () => {
+    expect(searchMatchRank('hanzi', '是', ['是'], [], [])).toBeLessThan(searchMatchRank('hanzi', '是', ['不是'], [], []));
   });
 });

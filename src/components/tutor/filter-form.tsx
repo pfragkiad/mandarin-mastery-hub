@@ -8,7 +8,9 @@ import { useSmallLibraryScreen } from './use-small-library-screen';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { CloseButton } from '@/components/ui/close-button';
 import { normalizeHanziWhitespace } from '@/lib/hanzi-whitespace';
-import { containsHanzi } from '@/lib/site-search';
+import { containsHanzi, type SearchChoice } from '@/lib/site-search';
+import { SearchModeButtons } from './search-mode-buttons';
+import type { RecentSearchMode } from '@/lib/recent-searches';
 import { RecentSearches, useRecentSearches } from './recent-searches';
 
 /** Dashed-outline filter toggle shared by "+ lower ranks", "+ fewer strokes", and "Hide radicals". */
@@ -35,7 +37,7 @@ export function FilterFormClearButton() {
 }
 
 /** Search-only presentation supplied by the form, without rerendering result owners. */
-export const SearchBoxActionsContext = createContext<{ history?: ReturnType<typeof useRecentSearches>; onSelect?: (term: string, mode?: 'all' | 'pinyin' | 'exact') => void; clear?: () => void; apply?: ReactNode } | null>(null);
+export const SearchBoxActionsContext = createContext<{ history?: ReturnType<typeof useRecentSearches>; onSelect?: (term: string, mode?: RecentSearchMode) => void; clear?: () => void; apply?: ReactNode } | null>(null);
 
 /** Plain search field shares the whole-box history and clear controls, without reading modes. */
 export function SearchInput({ value, onChange, ariaLabel, placeholder }: { value: string; onChange: (value: string) => void; ariaLabel: string; placeholder: string }) {
@@ -44,8 +46,8 @@ export function SearchInput({ value, onChange, ariaLabel, placeholder }: { value
   return actions?.history && actions.onSelect ? <RecentSearches terms={actions.history.terms} entries={actions.history.entries} onClear={actions.history.clear} onRemove={actions.history.remove} onSelect={actions.onSelect}>{box}</RecentSearches> : box();
 }
 
-/** Shared search input with embedded Pinyin | English switch and Exact toggle; Hanzi input overrides both. */
-export function PinyinSearchInput({ value, onChange, py, onPyChange, ariaLabel, placeholder, autoFocus, onKeyDown }: { value: string; onChange: (value: string) => void; py: 'pinyin' | 'exact' | undefined; onPyChange: (next: 'pinyin' | 'exact' | undefined) => void; ariaLabel: string; placeholder: string; autoFocus?: boolean; onKeyDown?: (event: KeyboardEvent<HTMLInputElement>) => void }) {
+/** Shared search input with embedded Auto | Pinyin | EN switch and Exact toggle; Hanzi input overrides both. */
+export function PinyinSearchInput({ value, onChange, py, onPyChange, ariaLabel, placeholder, autoFocus, onKeyDown }: { value: string; onChange: (value: string) => void; py: SearchChoice | undefined; onPyChange: (next: SearchChoice | undefined) => void; ariaLabel: string; placeholder: string; autoFocus?: boolean; onKeyDown?: (event: KeyboardEvent<HTMLInputElement>) => void }) {
   const actions = useContext(SearchBoxActionsContext);
   const hanziInput = containsHanzi(value);
   const box = (historyTrigger?: ReactNode) => <div className={`search-field${actions ? ' is-unified' : ''}`}><Search/><input autoFocus={autoFocus} aria-label={ariaLabel} placeholder={placeholder} value={value} onChange={e => onChange(normalizeHanziWhitespace(e.target.value))} onPaste={e => {
@@ -59,7 +61,7 @@ export function PinyinSearchInput({ value, onChange, py, onPyChange, ariaLabel, 
     const end = input.selectionEnd ?? start;
     onChange(normalizeHanziWhitespace(value.slice(0, start) + clean + value.slice(end)));
     requestAnimationFrame(() => input.setSelectionRange(start + clean.length, start + clean.length));
-  }} onKeyDown={onKeyDown}/>{/* One flex group holds the mode buttons, so their gap never depends on measured button widths. */}<div className="search-modes">{actions?.clear && value && <Button type="button" variant="ghost" size="icon" aria-label="Clear search" title="Clear search" onClick={actions.clear}><X/></Button>}{historyTrigger}<div className="search-language" role="group" aria-label="Search by"><Button type="button" variant="ghost" className={`search-toggle${!hanziInput && Boolean(py) ? ' on' : ''}`} aria-pressed={!hanziInput && Boolean(py)} disabled={hanziInput} title={hanziInput ? 'Hanzi search the characters directly' : 'Search pinyin readings only'} onClick={() => onPyChange(py ?? 'pinyin')}>Pinyin</Button><Button type="button" variant="ghost" className={`search-toggle${!hanziInput && !py ? ' on' : ''}`} aria-pressed={!hanziInput && !py} disabled={hanziInput} title={hanziInput ? 'Hanzi search the characters directly' : 'Search English meanings only'} onClick={() => onPyChange(undefined)}>EN</Button></div>{py && !hanziInput && <Button type="button" variant="ghost" className={`search-toggle${py === 'exact' ? ' on' : ''}`} aria-pressed={py === 'exact'} title="Match the exact pinyin reading only" onClick={() => onPyChange(py === 'exact' ? 'pinyin' : 'exact')}>Exact</Button>}{actions?.apply}</div></div>;
+  }} onKeyDown={onKeyDown}/>{/* One flex group holds the mode buttons, so their gap never depends on measured button widths. */}<div className="search-modes">{actions?.clear && value && <Button type="button" variant="ghost" size="icon" aria-label="Clear search" title="Clear search" onClick={actions.clear}><X/></Button>}{historyTrigger}<SearchModeButtons choice={py} onChange={onPyChange} hanziInput={hanziInput}/>{actions?.apply}</div></div>;
   return actions?.history && actions.onSelect ? <RecentSearches terms={actions.history.terms} entries={actions.history.entries} onClear={actions.history.clear} onRemove={actions.history.remove} onSelect={actions.onSelect}>{box}</RecentSearches> : box();
 }
 
@@ -127,7 +129,7 @@ export function DraftFilterForm<T extends object>({ applied, active, count, onAp
     pendingClearDraft.current = null;
   }, [JSON.stringify(applied)]);
   const history = useRecentSearches(historyScope);
-  const applyDraft = (draft: T) => { if (searchKey) { const text = String(draft[searchKey] ?? ''); history.remember(text, !containsHanzi(text) && searchModeKey && (draft[searchModeKey] === 'pinyin' || draft[searchModeKey] === 'exact') ? draft[searchModeKey] as 'pinyin' | 'exact' : 'all'); } onApply(draft); };
+  const applyDraft = (draft: T) => { if (searchKey) { const text = String(draft[searchKey] ?? ''); history.remember(text, !containsHanzi(text) && searchModeKey && (draft[searchModeKey] === 'pinyin' || draft[searchModeKey] === 'exact' || draft[searchModeKey] === 'english') ? draft[searchModeKey] as SearchChoice : 'all'); } onApply(draft); };
   const recent = historyScope && searchKey ? <RecentSearches terms={history.terms} entries={history.entries} onClear={history.clear} onRemove={history.remove} onSelect={(term, mode) => controls.setDraft(previous => ({ ...previous, [searchKey]: term, ...(searchModeKey ? { [searchModeKey]: mode === 'all' ? undefined : mode } : {}) }))}/> : null;
   const formRef = useRef<HTMLFormElement>(null);
   const autoApply = autoApplyProp || live;

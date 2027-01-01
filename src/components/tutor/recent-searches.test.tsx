@@ -39,7 +39,7 @@ it('clears history without changing the query or applying filters', () => {
 it('restores an embedded history entry mode without applying and removes individual entries', () => {
   rememberSearchEntry('Characters', 'he1', 'exact');
   const apply = vi.fn();
-  render(<DraftFilterForm grouped historyScope="Characters" searchKey="q" searchModeKey="py" applied={{ q: '', py: undefined as 'pinyin' | 'exact' | undefined }} active={false} count={0} onApply={apply} onClear={() => ({ q: '', py: undefined })} filterFields={() => null}>{({ draft, patch }) => <PinyinSearchInput ariaLabel="Query" placeholder="Search" value={draft.q} onChange={q => patch({ q })} py={draft.py} onPyChange={py => patch({ py })}/>}</DraftFilterForm>);
+  render(<DraftFilterForm grouped historyScope="Characters" searchKey="q" searchModeKey="py" applied={{ q: '', py: undefined as 'pinyin' | 'exact' | 'english' | undefined }} active={false} count={0} onApply={apply} onClear={() => ({ q: '', py: undefined })} filterFields={() => null}>{({ draft, patch }) => <PinyinSearchInput ariaLabel="Query" placeholder="Search" value={draft.q} onChange={q => patch({ q })} py={draft.py} onPyChange={py => patch({ py })}/>}</DraftFilterForm>);
   fireEvent.click(screen.getByRole('button', { name: 'Recent searches' }));
   fireEvent.click(screen.getByRole('button', { name: 'he1 · Exact' }));
   expect(screen.getByRole('textbox')).toHaveValue('he1');
@@ -61,7 +61,7 @@ it('embeds Sound chart history and immediately applies a selected entry with cur
   const trigger = screen.getByRole('button', { name: 'Recent searches' });
   expect(trigger.closest('.search-field')).not.toBeNull();
   fireEvent.click(trigger);
-  fireEvent.click(screen.getByRole('button', { name: 'ren · English' }));
+  fireEvent.click(screen.getByRole('button', { name: 'ren · Auto' }));
   expect(apply).toHaveBeenLastCalledWith({ q: 'ren', initial: 'r' });
   expect(screen.getByRole('searchbox', { name: 'Search syllables' })).toHaveValue('ren');
   expect(screen.queryByRole('button', { name: 'Apply' })).not.toBeInTheDocument();

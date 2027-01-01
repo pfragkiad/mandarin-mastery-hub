@@ -58,10 +58,12 @@ export const isSearchableQuery = (query: string) => {
   return trimmed !== '' && (containsHanzi(trimmed) || [...trimmed].length >= 2);
 };
 
-/** The Start page's effective mode: hanzi input always searches written forms,
- * otherwise the Pinyin/English toggle (with Exact under Pinyin) decides. */
-export const startSearchMode = (query: string, language: 'pinyin' | 'english', exact: boolean): SearchMode =>
-  containsHanzi(query) ? 'hanzi' : language === 'english' ? 'english' : exact ? 'exact' : 'pinyin';
+/** The switch inside every reading-capable search box: no choice is Auto. */
+export type SearchChoice = 'pinyin' | 'exact' | 'english';
+/** Effective mode of a search box: hanzi input always searches written forms; otherwise
+ * the chosen Pinyin / Exact / EN mode, or Auto ('any': readings first, then meanings). */
+export const startSearchMode = (query: string, choice?: SearchChoice): SearchMode =>
+  containsHanzi(query) ? 'hanzi' : choice ?? 'any';
 
 /** `phrases` (default on) lists phrases and idioms after everything else; `wordRank` supplies a
  * word's recorded spoken frequency rank (lower = more frequent) once that lazy table is loaded.
@@ -108,6 +110,13 @@ function meaningStep(meaning: string, q: string): number | null {
   if (senses.parenText.includes(q)) return PARENTHESISED + 5;
   return null;
 }
+// Auto order (owner rule, 2027-01-01): exact matches lead (a whole reading, then a whole meaning),
+// partial ones follow in the same reading-then-meaning order ("six" → 六 before sīxiǎng). The
+// original step stays as the last key, keeping primary readings ahead of secondary ones, and
+// text found only in parentheses counts as partial.
+const AUTO_OTHER = 90000;
+const autoRank = (field: 0 | 1, partial: boolean, step: number) => (partial ? 10000 : 0) + field * 1000 + step;
+const meaningPartial = (step: number) => step % 10 > 1 || step >= PARENTHESISED;
 const lowest = (...steps: (number | null | undefined)[]) => steps.reduce<number | null>((best, step) => step == null ? best : best == null || step < best ? step : best, null);
 
 /**
@@ -156,20 +165,25 @@ export function searchAll(items: Word[], query: string, includeTraditional = fal
     .filter(w => includeScript(w.script, includeTraditional) && wordMatch(w))
     .map(word => ({ kind: 'Word' as const, word }));
   const allowMeaning = pinyinMode === 'any' || pinyinMode === 'english';
+  // Auto ('any') ranks with autoRank; text outside readings and meanings always comes last.
+  const auto = pinyinMode === 'any';
+  const OTHER = auto ? AUTO_OTHER : OTHER_TEXT;
   const allowPinyin = pinyinMode !== 'english' && pinyinMode !== 'hanzi';
   /** Best step of one reading (or reading group) with its own meaning text. */
   const scopeStep = (readings: string[], meaning: string, offset: number): number | null => {
     const reading = !allowPinyin ? null
       : readings.some(item => pinyinReadingMatches(item, query, true)) ? 2
       : readings.some(item => pinyinReadingMatches(item, query, false)) || normalize(readings.join(' / ')).includes(q) ? 3 : null;
-    const step = lowest(reading, allowMeaning ? meaningStep(meaning, q) : null);
+    const sense = allowMeaning ? meaningStep(meaning, q) : null;
+    if (auto) return lowest(reading == null ? null : autoRank(0, reading === 3, reading + offset), sense == null ? null : autoRank(1, meaningPartial(sense), sense + offset));
+    const step = lowest(reading, sense);
     return step == null ? null : step + offset;
   };
   const wordTier = (word: Word) => {
     if (recordedWordForms(word).some(form => normalize(form) === q)) return WRITTEN_FORM;
-    if (hanQuery) return recordedWordForms(word).some(form => form.includes(written)) ? 0 : OTHER_TEXT;
+    if (hanQuery) return recordedWordForms(word).some(form => form.includes(written)) ? 0 : OTHER;
     return lowest(scopeStep([word.pinyin], word.meaning, 0),
-      ...(word.groupedSources ?? []).map(source => scopeStep([source.pinyin], source.meaning, SECONDARY))) ?? OTHER_TEXT;
+      ...(word.groupedSources ?? []).map(source => scopeStep([source.pinyin], source.meaning, SECONDARY))) ?? OTHER;
   };
   type RefRow = (typeof referenceCatalog)[number]['entries'][number];
   /** Steps of a glyph row per reading. Only a designated primary reading splits the readings;
@@ -177,8 +191,8 @@ export function searchAll(items: Word[], query: string, includeTraditional = fal
   const refSteps = (kind: ReferenceKind, row: RefRow) => {
     const [hanzi, pinyin, meaning, note] = row;
     const text = rowSearchText(row, hanzi, pinyin, meaning, note);
-    if (hanzi === written) return { primary: WRITTEN_FORM, secondary: new Map<string, number>(), rest: OTHER_TEXT };
-    if (hanQuery) return { primary: text.written.includes(written) ? 0 : OTHER_TEXT, secondary: new Map<string, number>(), rest: OTHER_TEXT };
+    if (hanzi === written) return { primary: WRITTEN_FORM, secondary: new Map<string, number>(), rest: OTHER };
+    if (hanQuery) return { primary: text.written.includes(written) ? 0 : OTHER, secondary: new Map<string, number>(), rest: OTHER };
     const readings = text.readings.map(reading => reading.normalize('NFC'));
     const designated = primaryReading(hanzi)?.normalize('NFC');
     const main = designated && readings.includes(designated) ? designated : undefined;
@@ -190,7 +204,7 @@ export function searchAll(items: Word[], query: string, includeTraditional = fal
       if (step != null) secondary.set(reading, step);
     }
     // Meaning text not bound to one reading (the combined source line) ranks with the remaining meanings.
-    const rest = allowMeaning && text.meaning.includes(q) ? SECONDARY + 5 : OTHER_TEXT;
+    const rest = allowMeaning && text.meaning.includes(q) ? (auto ? autoRank(1, true, SECONDARY + 5) : SECONDARY + 5) : OTHER;
     return { primary, secondary, rest };
   };
   // Mirror the library filters: 'any' keeps loose tone-number reading matches on
@@ -214,11 +228,11 @@ export function searchAll(items: Word[], query: string, includeTraditional = fal
         const hit = { kind, hanzi, pinyin, meaning: glyphMeaning(kind, hanzi, pinyin, meaning), note, ...(script ? { script } : {}), ...(readingSplit ? { readingSplit } : {}) };
         const steps = refSteps(kind, row);
         const split = options.splitReadings && kind === 'Character' && pinyinMode !== 'hanzi' ? secondaryReadingMatches(hanzi, pinyin, query, pinyinMode) : undefined;
-        if (!split?.secondary.length) return [{ hit, tier: lowest(steps.primary, ...steps.secondary.values(), steps.rest) ?? OTHER_TEXT }];
+        if (!split?.secondary.length) return [{ hit, tier: lowest(steps.primary, ...steps.secondary.values(), steps.rest) ?? OTHER }];
         // One row per matching secondary reading, each placed by its own step; the ordinary row
         // stays only when the primary reading (or its meaning) matched too.
         return [
-          ...(split.primary ? [{ hit, tier: lowest(steps.primary, steps.rest) ?? OTHER_TEXT }] : []),
+          ...(split.primary ? [{ hit, tier: lowest(steps.primary, steps.rest) ?? OTHER }] : []),
           ...split.secondary.map(reading => ({ hit: { ...hit, matchedReading: reading }, tier: steps.secondary.get(reading) ?? steps.rest })),
         ];
       }),
@@ -262,4 +276,30 @@ export function searchAll(items: Word[], query: string, includeTraditional = fal
   const phrases = options.phrases === false ? [] : phraseHits
     .sort((a, b) => wordTier(a.word) - wordTier(b.word) || order(hskLevel(a), hskLevel(b)));
   return [...ordered, ...phrases].slice(0, limit);
+}
+
+/** Library grid order (owner rule, 2027-01-01): exact matches precede partial ones in every
+ * mode — the typed written form, a whole reading, a whole meaning — and Auto lists reading
+ * matches before meaning matches within each. Records that matched another way (linked record) stay last. */
+export function searchMatchRank(mode: SearchMode, query: string, forms: readonly string[], readings: readonly string[], meanings: readonly string[]): number {
+  const written = normalizeHanziWhitespace(query).trim();
+  const q = normalize(written);
+  if (!q) return 0;
+  if (mode === 'hanzi' || containsHanzi(written)) return forms.includes(written) ? 0 : 1;
+  const reading = mode === 'english' ? null
+    : readings.some(item => pinyinReadingMatches(item, query, true)) ? autoRank(0, false, 0)
+    : readings.some(item => pinyinReadingMatches(item, query, false)) ? autoRank(0, true, 0) : null;
+  const sense = mode === 'pinyin' || mode === 'exact' ? null : lowest(...meanings.map(meaning => meaningStep(meaning, q)));
+  return lowest(reading, sense == null ? null : autoRank(1, meaningPartial(sense), sense)) ?? AUTO_OTHER;
+}
+/** Glyph rows: a secondary-reading card ranks by its own reading and meaning. */
+export const glyphMatchRank = (mode: SearchMode, query: string, entry: { hanzi: string; pinyin: string; meaning: string; note?: string | undefined; matchedReading?: string | undefined }): number =>
+  searchMatchRank(mode, query, [entry.hanzi],
+    entry.matchedReading ? [entry.matchedReading] : rowSearchText(entry, entry.hanzi, entry.pinyin, entry.meaning, entry.note ?? '').readings,
+    [entry.matchedReading ? readingMeaning(entry.hanzi, entry.matchedReading) ?? '' : entry.meaning]);
+/** Stable: records of one rank keep the order of the chosen sort. */
+export function orderBySearchMatch<T extends object>(entries: readonly T[], query: string, rank: (entry: T) => number): T[] {
+  if (!query.trim()) return entries as T[];
+  const ranks = new Map(entries.map(entry => [entry, rank(entry)]));
+  return [...entries].sort((a, b) => (ranks.get(a) ?? 0) - (ranks.get(b) ?? 0));
 }

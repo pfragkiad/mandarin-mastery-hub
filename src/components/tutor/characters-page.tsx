@@ -27,7 +27,7 @@ import { useSideFit } from './use-side-fit';
 import { useSenseTrim } from './use-sense-trim';
 import { exactReadingLead, glyphLead, glyphMeaning, uniqueFormSenses } from '@/lib/vocabulary-meaning';
 import { expandSecondaryReadings, secondaryMeaningMatch, SECONDARY_MEANINGS_KEY, SECONDARY_RESULTS_KEY, secondaryMeaningsHidden } from '@/lib/secondary-reading-results';
-import { startSearchMode, type SearchMode } from '@/lib/site-search';
+import { glyphMatchRank, orderBySearchMatch, startSearchMode, type SearchMode } from '@/lib/site-search';
 import { useCardTopRowFit } from './use-card-top-row-fit';
 import { useCardFooterFit } from './use-card-footer-fit';
 import { RadicalPill } from './radical-pill';
@@ -802,7 +802,7 @@ function GlyphFilterShortcutHint({ kind }: { kind: LibraryKind }) {
   </>}><Button asChild variant="ghost" size="icon" className="size-6" aria-label="Filter keyboard shortcuts"><span><Keyboard className="size-4" aria-hidden="true"/></span></Button></ClickHint>;
 }
 
-export type CharactersSearch = { /** Exact secondary reading selected from the filtered cards; scoped to the open record. */ matchReading?: string | undefined; exampleFreq?: RankSource | undefined; exampleWordFreq?: 'subtlex' | 'chipola' | undefined; exampleList?: string | undefined; /** Kind switch: the open card viewed as another entry of the same character (record-kind-switch.tsx). */ as?: string | undefined; /** Unified record card: 'practice' shows the writing face; `mode` is its Trace/Recall tab. */ card?: 'practice' | 'decomposition' | 'etymology' | undefined; mode?: 'recall' | undefined; examples?: ExampleTabSearch | undefined; sort?: Sort | undefined; seed?: number | undefined; character?: string; tab?: LibraryKind; view?: 'graphical' | undefined; unicode?: '1' | undefined; q?: string; strokes?: string; usage?: string | undefined; page?: number; /** Exact grid record to reveal without opening a detail card. */ show?: string; id?: string; status?: 'saved' | undefined; /** Collection filter: comma-separated bookmark collection IDs (legacy `status=saved` means Default). */ col?: string | undefined; py?: 'pinyin' | 'exact' | undefined; variant?: string | undefined; /** '1' widens the rank group to rank 1..group end ("include lower ranks"). */ usageUpTo?: '1' | undefined; /** '1' widens the stroke count to 1..count ("include fewer strokes"). */ strokesUpTo?: '1' | undefined; /** '1' hides cards whose glyph is a Kangxi radical (Characters and Components tabs). */ hideRadicals?: '1' | undefined; /** Characters tab: the Rank filter's own frequency source (absent = follows `freq`). It only decides which cards pass the filter. */ rank?: 'written' | 'subtlex' | 'chipola' | undefined; /** Characters tab: frequency source of the Frequency order and the cards' rank label (absent = Preferences default). */ freq?: 'written' | 'subtlex' | 'chipola' | undefined };
+export type CharactersSearch = { /** Exact secondary reading selected from the filtered cards; scoped to the open record. */ matchReading?: string | undefined; exampleFreq?: RankSource | undefined; exampleWordFreq?: 'subtlex' | 'chipola' | undefined; exampleList?: string | undefined; /** Kind switch: the open card viewed as another entry of the same character (record-kind-switch.tsx). */ as?: string | undefined; /** Unified record card: 'practice' shows the writing face; `mode` is its Trace/Recall tab. */ card?: 'practice' | 'decomposition' | 'etymology' | undefined; mode?: 'recall' | undefined; examples?: ExampleTabSearch | undefined; sort?: Sort | undefined; seed?: number | undefined; character?: string; tab?: LibraryKind; view?: 'graphical' | undefined; unicode?: '1' | undefined; q?: string; strokes?: string; usage?: string | undefined; page?: number; /** Exact grid record to reveal without opening a detail card. */ show?: string; id?: string; status?: 'saved' | undefined; /** Collection filter: comma-separated bookmark collection IDs (legacy `status=saved` means Default). */ col?: string | undefined; py?: 'pinyin' | 'exact' | 'english' | undefined; variant?: string | undefined; /** '1' widens the rank group to rank 1..group end ("include lower ranks"). */ usageUpTo?: '1' | undefined; /** '1' widens the stroke count to 1..count ("include fewer strokes"). */ strokesUpTo?: '1' | undefined; /** '1' hides cards whose glyph is a Kangxi radical (Characters and Components tabs). */ hideRadicals?: '1' | undefined; /** Characters tab: the Rank filter's own frequency source (absent = follows `freq`). It only decides which cards pass the filter. */ rank?: 'written' | 'subtlex' | 'chipola' | undefined; /** Characters tab: frequency source of the Frequency order and the cards' rank label (absent = Preferences default). */ freq?: 'written' | 'subtlex' | 'chipola' | undefined };
 
 /** All library state lives in the URL so browser back/forward restores tab, filters, page and selection. */
 export function CharactersPage({ search, onSearch }: { search: CharactersSearch; onSearch: (next: CharactersSearch, replace?: boolean) => void }) {
@@ -825,8 +825,8 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
   const showUnicode = isGraphical && search.unicode === '1';
   const query = search.q ?? '';
   const strokeCount = search.strokes ?? '';
-  const pinyinOnly = Boolean(search.py);
-  const searchMode: SearchMode = startSearchMode(query, pinyinOnly ? 'pinyin' : 'english', search.py === 'exact');
+  const pinyinOnly = search.py === 'pinyin' || search.py === 'exact';
+  const searchMode: SearchMode = startSearchMode(query, search.py);
   // Remembered Secondary readings & Secondary meanings choices; read after mount so SSR agrees.
   const [hideSecondary, setHideSecondaryState] = useState(false);
   const [hideSecondaryMeanings, setHideSecondaryMeaningsState] = useState(false);
@@ -976,7 +976,8 @@ export function CharactersPage({ search, onSearch }: { search: CharactersSearch;
     ? expandSecondaryReadings(ordered, query, searchMode, hideSecondary, secondaryKeepId, hideSecondaryMeanings)
     : { entries: ordered, count: 0, meaningCount: 0 }, [kind, ordered, query, searchMode, hideSecondary, hideSecondaryMeanings, secondaryKeepId, catalogVersion]);
   const pronunciationSearch = useMemo(() => hanziPronunciationSearch(query, searchMode === 'pinyin' || searchMode === 'exact'), [query, searchMode, catalogVersion]);
-  const filtered = useMemo(() => orderPronunciationMatches(secondaryResults.entries, pronunciationSearch), [secondaryResults.entries, pronunciationSearch]);
+  // Exact matches lead, and Auto lists reading matches before meaning matches; the chosen sort orders each group.
+  const filtered = useMemo(() => orderBySearchMatch(orderPronunciationMatches(secondaryResults.entries, pronunciationSearch), query, entry => glyphMatchRank(searchMode, query, entry)), [secondaryResults.entries, pronunciationSearch, query, searchMode]);
   // Preserve explicitly selected records even when browsing filters exclude them;
   // density-aware paging then reveals their exact card, including saved variants.
   const density = useLibraryDensity(() => set({ page: 1, id: '', variant: undefined }));

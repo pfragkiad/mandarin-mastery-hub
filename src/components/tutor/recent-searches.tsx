@@ -6,7 +6,7 @@ import { clearRecentSearches, readRecentSearchEntries, rememberSearchEntry, remo
 import { containsHanzi } from '@/lib/site-search';
 
 const recentModeLabel = (entry: RecentSearchEntry) =>
-  containsHanzi(entry.term) ? 'Hanzi' : entry.mode === 'exact' ? 'Exact' : entry.mode === 'pinyin' ? 'Pinyin' : 'English';
+  containsHanzi(entry.term) ? 'Hanzi' : entry.mode === 'exact' ? 'Exact' : entry.mode === 'pinyin' ? 'Pinyin' : entry.mode === 'english' ? 'English' : 'Auto';
 
 /** Isolated history state: typing never writes a cookie or changes the result owner. */
 export function useRecentSearches(scope: string | undefined) {

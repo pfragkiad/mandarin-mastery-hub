@@ -1718,7 +1718,7 @@ p.source-note { color: var(--muted-foreground); font-size: 9px; line-height: 1.7
   .daily-hero-meaning { grid-area: meaning; text-align: left; font-size: 17px; align-self: start; }
   .daily-hero-actions { grid-area: actions; margin-top: 8px; }
 }
-.search-field .search-toggle { position: absolute; top: 50%; transform: translateY(-50%); right: 7px; padding: 0 10px; text-transform: uppercase; color: var(--muted-foreground); border: 1px solid var(--border); border-radius: var(--control-radius); background: transparent; cursor: pointer; transition: color .15s, border-color .15s, background-color .15s; }
+.search-field .search-toggle { position: absolute; top: 50%; transform: translateY(-50%); right: 7px; padding: 0 10px; color: var(--muted-foreground); border: 1px solid var(--border); border-radius: var(--control-radius); background: transparent; cursor: pointer; transition: color .15s, border-color .15s, background-color .15s; }
 /* Two toggles (Pinyin + Exact) sit side by side; the first shifts left. */
 /* Pinyin + Exact sit in one flex group pinned to the right edge: the gap comes from the group,
    never from a fixed pixel offset, so the two can't overlap at any zoom, font or display size. */
@@ -4137,14 +4137,14 @@ html:root .word-strip-pinyin { font-size: 16px; }
 }
 
 
-/* Start page search: the Pinyin | English switch (joined segments) and the
+/* Start page search: the Auto | Pinyin | EN switch (joined segments) and the
    optional Exact toggle sit together in one trailing group inside the box, laid
    out by flex rather than the shared absolute toggle offsets. */
 .search-field .search-trailing { position: absolute; top: 50%; right: 7px; transform: translateY(-50%); display: flex; align-items: center; gap: 6px; }
 html .search-field .search-trailing .search-toggle { position: static; transform: none; right: auto; }
 .search-field .search-language { display: flex; }
-.search-field .search-language .search-toggle:first-child { border-top-right-radius: 0; border-bottom-right-radius: 0; }
-.search-field .search-language .search-toggle:last-child { border-top-left-radius: 0; border-bottom-left-radius: 0; margin-left: -1px; }
+.search-field .search-language .search-toggle:not(:last-child) { border-top-right-radius: 0; border-bottom-right-radius: 0; }
+.search-field .search-language .search-toggle:not(:first-child) { border-top-left-radius: 0; border-bottom-left-radius: 0; margin-left: -1px; }
 html .search-field .search-language .search-toggle.on { position: relative; right: auto; z-index: 1; }
 .search-field .search-language .search-toggle:disabled { opacity: .45; }
 html:root .search-field:has(.search-trailing) input { padding-right: 176px; }
@@ -7651,7 +7651,7 @@ html:root .global-search .search-field.is-unified .search-modes { flex-wrap: now
 @container (max-width: 480px) {
   html:root .global-search .search-field.is-unified > svg { display: none; }
   html:root .global-search .search-field.is-unified input { padding-inline: 10px 2px; }
-  html:root .global-search .search-field.is-unified .search-toggle { padding-inline: 4px; letter-spacing: 0; text-transform: none; }
+  html:root .global-search .search-field.is-unified .search-toggle { padding-inline: 4px; letter-spacing: 0; }
   html:root .global-search .search-field.is-unified .search-modes { gap: 2px; }
   html:root .global-search .search-field.is-unified .search-modes > button:not(.search-toggle):not(.shared-apply-button) { width: 28px; }
   html:root .global-search .search-field.is-unified .shared-apply-button { padding-inline: 8px; gap: 0; }

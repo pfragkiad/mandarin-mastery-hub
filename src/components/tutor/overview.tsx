@@ -11,7 +11,8 @@ import { IncrementalList } from './incremental-list';
 import { DetailSheetResizeHandle, useDetailSheetResize } from './detail-sheet';
 import { dailyHeroCardSpan, overviewWordDestination } from '@/lib/overview';
 import { libraryDestination } from '@/lib/character-library';
-import { containsHanzi, isSearchableQuery, searchAll, startSearchMode, type SearchMode } from '@/lib/site-search';
+import { containsHanzi, isSearchableQuery, searchAll, startSearchMode, type SearchChoice, type SearchMode } from '@/lib/site-search';
+import { SearchModeButtons } from './search-mode-buttons';
 import { DailyCharacterHero, SavedStrip } from './overview-hero';
 import { useFooterFitColumns } from './use-footer-fit-columns';
 import { DiscoveryRowList, type DiscoveryGroup } from './overview-discovery';
@@ -96,12 +97,11 @@ export function OverviewPage() {
 export function OverviewSearch({ items, includeTraditional, catalogVersion }: { items: ReturnType<typeof useWorkspace>['items']; includeTraditional: boolean; catalogVersion: unknown }) {
   const navigate = useNavigate();
   const [query, setQuery] = useState('');
-  // English is the default so meaning searches ("water") keep working as before.
-  const [language, setLanguage] = useState<'pinyin' | 'english'>('english');
-  const [exact, setExact] = useState(false);
-  const py: SearchMode = startSearchMode(query, language, exact);
+  // Auto is the default: Hanzi, then readings, then meanings ("water" still finds 水).
+  const [choice, setChoice] = useState<SearchChoice | undefined>(undefined);
+  const py: SearchMode = startSearchMode(query, choice);
   const hanziInput = containsHanzi(query);
-  const [applied, setApplied] = useState<{ query: string; py: SearchMode }>({ query: '', py: 'english' });
+  const [applied, setApplied] = useState<{ query: string; py: SearchMode }>({ query: '', py: 'any' });
   const [open, setOpen] = useState(false);
   const [expanded, setExpanded] = useState(true);
   const resize = useDetailSheetResize('tutor-search-width', SEARCH_HEIGHT_KEY, expanded);
@@ -143,8 +143,8 @@ export function OverviewSearch({ items, includeTraditional, catalogVersion }: { 
       if (e.key !== 'Enter') return;
       e.preventDefault();
       if (changed) apply(); else openFirst();
-    }}/>{/* Pinyin | English switch; hanzi input searches written forms, so it steps aside. */}
-    <div className="search-trailing"><div className="search-language" role="group" aria-label="Search by">{(['pinyin', 'english'] as const).map(option => <Button key={option} variant="ghost" type="button" className={`search-toggle${!hanziInput && language === option ? ' on' : ''}`} aria-pressed={!hanziInput && language === option} disabled={hanziInput} title={hanziInput ? 'Hanzi search the characters directly' : option === 'pinyin' ? 'Search pinyin readings only' : 'Search English meanings only'} onClick={() => setLanguage(option)}>{option === 'pinyin' ? 'Pinyin' : 'EN'}</Button>)}</div>{language === 'pinyin' && !hanziInput && <Button variant="ghost" type="button" className={`search-toggle${exact ? ' on' : ''}`} aria-pressed={exact} title="Match the exact pinyin reading only" onClick={() => setExact(value => !value)}>Exact</Button>}</div></div>{/* Apply appears only while there is something valid and new to search. */}{changed && <ApplyButton type="submit" className="global-search-apply"/>}</form>;
+    }}/>{/* Auto | Pinyin | EN switch; hanzi input searches written forms, so it steps aside. */}
+    <div className="search-trailing"><SearchModeButtons choice={choice} onChange={setChoice} hanziInput={hanziInput}/></div></div>{/* Apply appears only while there is something valid and new to search. */}{changed && <ApplyButton type="submit" className="global-search-apply"/>}</form>;
   return <section className="overview-library-search"><div className="hero-search">{bar('Search the library', 'Discover a word, character, pinyin, or meaning…')}{!open && query.trim() !== '' && !searchable && <div className="hero-search-results"><p className="hero-search-empty">Type at least two letters, or a hanzi.</p></div>}{hasApplied && searchable && !open && <div className="hero-search-results">{hits.length ? <><div className="global-search-foot"><span>{hits.length.toLocaleString()} {hits.length === 1 ? 'match' : 'matches'}</span><Button variant="ghost" type="button" onClick={() => { setExpanded(true); setOpen(true); }}><Maximize2/>Show all results</Button></div><div role="listbox" aria-label="Library search results">{hits.slice(0, 20).map(renderHit)}</div></> : <p className="hero-search-empty">No matches — try another word or meaning.</p>}</div>}</div>
     <Dialog open={open} onOpenChange={setOpen}><DialogContent ref={searchRef} style={resize.style} overlayClassName="detail-sheet-overlay" className={`global-search${expanded ? ' global-search-expanded' : ''}`}><DialogTitle className="font-display text-xl">Search everything</DialogTitle><DialogDescription>Words, characters, radicals, components, and phrases.</DialogDescription>{bar('Search everything', 'Search Chinese, pinyin, or meaning…', true)}{!hasApplied ? <p className="global-search-hint">Type, then press Apply or Enter to search. Press Enter again to open the first result.</p> : hits.length ? <div className="global-search-results" role="listbox" aria-label="Search results"><IncrementalList items={expanded ? hits : hits.slice(0, 50)} renderItem={renderHit} resetKey={applied}/></div> : <p className="hero-search-empty">No matches — try another word or meaning.</p>}{hasApplied && hits.length > 0 && <div className="global-search-foot"><span>{!expanded && hits.length > 50 ? `50 of ${hits.length.toLocaleString()} matches` : `${hits.length.toLocaleString()} ${hits.length === 1 ? 'match' : 'matches'}`}</span><Button variant="ghost" type="button" aria-expanded={expanded} onClick={() => setExpanded(value => !value)}>{expanded ? <Minimize2/> : <Maximize2/>}{expanded ? 'Compact window' : 'Show all results'}</Button></div>}<DetailSheetResizeHandle resize={resize} label="Resize search window" corner/></DialogContent></Dialog>
   </section>;

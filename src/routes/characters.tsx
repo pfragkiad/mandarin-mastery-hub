@@ -30,7 +30,7 @@ export const Route = createFileRoute('/characters')({
     if (search['freq'] === 'written' || search['freq'] === 'subtlex' || search['freq'] === 'chipola') out.freq = search['freq'];
     if (search['status'] === 'saved') out.status = 'saved';
     const col = str(search['col']); if (col) out.col = col;
-    if (search['py'] === 'pinyin' || search['py'] === 'exact') out.py = search['py'];
+    if (search['py'] === 'pinyin' || search['py'] === 'exact' || search['py'] === 'english') out.py = search['py'];
     if (search['usageUpTo'] === '1' || search['usageUpTo'] === true) out.usageUpTo = '1';
     if (search['strokesUpTo'] === '1' || search['strokesUpTo'] === true) out.strokesUpTo = '1';
     if (search['hideRadicals'] === '1' || search['hideRadicals'] === true) out.hideRadicals = '1';

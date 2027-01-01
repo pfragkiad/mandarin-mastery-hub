@@ -11,7 +11,8 @@ export function clearRecentSearches(scope: string): void {
   } catch { /* Clearing the visible list still works when cookies are blocked. */ }
 }
 
-export type RecentSearchMode = 'all' | 'pinyin' | 'exact';
+/** 'all' is Auto (also older entries recorded before modes were stored). */
+export type RecentSearchMode = 'all' | 'pinyin' | 'exact' | 'english';
 export type RecentSearchEntry = { term: string; mode: RecentSearchMode };
 
 /** Read older text-only history without pretending its original mode was recorded. */
@@ -26,7 +27,7 @@ export function readRecentSearchEntries(scope: string): RecentSearchEntry[] {
     const entries: RecentSearchEntry[] = [];
     for (const item of value) {
       const term = typeof item === 'string' ? item : item?.term;
-      const mode: RecentSearchMode = item?.mode === 'pinyin' || item?.mode === 'exact' ? item.mode : 'all';
+      const mode: RecentSearchMode = item?.mode === 'pinyin' || item?.mode === 'exact' || item?.mode === 'english' ? item.mode : 'all';
       if (typeof term !== 'string' || !term.trim() || entries.some(entry => entry.term === term && entry.mode === mode)) continue;
       entries.push({ term, mode });
       if (entries.length === RECENT_SEARCH_LIMIT) break;

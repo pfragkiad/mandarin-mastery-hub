@@ -257,7 +257,7 @@ describe('One contextual library Apply', () => {
   it('moves the one Apply between the search box and Filters without losing the shared draft', async () => {
     vi.stubGlobal('matchMedia', () => ({ matches: false, addEventListener: vi.fn(), removeEventListener: vi.fn() }));
     const apply = vi.fn();
-    render(<DraftFilterForm grouped searchKey="q" searchModeKey="py" applied={{ q: 'shi4', py: undefined as 'pinyin' | 'exact' | undefined, strokes: '' }} active count={10} onApply={apply} onClear={() => ({ q: '', py: undefined, strokes: '' })} filterFields={({ draft, patch }) => <input aria-label="Stroke filter" value={draft.strokes} onChange={e => patch({ strokes: e.target.value })}/>}>
+    render(<DraftFilterForm grouped searchKey="q" searchModeKey="py" applied={{ q: 'shi4', py: undefined as 'pinyin' | 'exact' | 'english' | undefined, strokes: '' }} active count={10} onApply={apply} onClear={() => ({ q: '', py: undefined, strokes: '' })} filterFields={({ draft, patch }) => <input aria-label="Stroke filter" value={draft.strokes} onChange={e => patch({ strokes: e.target.value })}/>}>
       {({ draft, patch }) => <PinyinSearchInput ariaLabel="Query" placeholder="Search" value={draft.q} onChange={q => patch({ q })} py={draft.py} onPyChange={py => patch({ py })}/>}
     </DraftFilterForm>);
     fireEvent.change(screen.getByRole('textbox', { name: 'Query' }), { target: { value: 'he1' } });
@@ -282,8 +282,8 @@ describe('Independent search clear', () => {
     vi.stubGlobal('matchMedia', () => ({ matches: false, addEventListener: vi.fn(), removeEventListener: vi.fn() }));
     const apply = vi.fn();
     const props = { grouped: true, searchKey: 'q' as const, searchModeKey: 'py' as const, active: true, count: 10, onApply: apply, onClear: () => ({ q: 'shi4', py: 'exact' as const, strokes: '' }), filterFields: ({ draft, patch }: { draft: { strokes: string }; patch: (next: { strokes: string }) => void }) => <input aria-label="Stroke filter" value={draft.strokes} onChange={e => patch({ strokes: e.target.value })}/> };
-    type ClearDraft = { q: string; py: 'pinyin' | 'exact' | undefined; strokes: string };
-    const children = ({ draft, patch }: { draft: ClearDraft; patch: (next: { q: string } | { py: 'pinyin' | 'exact' | undefined }) => void }) => <PinyinSearchInput ariaLabel="Query" placeholder="Search" value={draft.q} onChange={q => patch({ q })} py={draft.py} onPyChange={py => patch({ py })}/>;
+    type ClearDraft = { q: string; py: 'pinyin' | 'exact' | 'english' | undefined; strokes: string };
+    const children = ({ draft, patch }: { draft: ClearDraft; patch: (next: { q: string } | { py: 'pinyin' | 'exact' | 'english' | undefined }) => void }) => <PinyinSearchInput ariaLabel="Query" placeholder="Search" value={draft.q} onChange={q => patch({ q })} py={draft.py} onPyChange={py => patch({ py })}/>;
     const view = render(<DraftFilterForm<ClearDraft> {...props} applied={{ q: 'shi4', py: 'exact', strokes: '10' }}>{children}</DraftFilterForm>);
     fireEvent.click(screen.getByRole('button', { name: 'Filters' }));
     fireEvent.change(screen.getByLabelText('Stroke filter'), { target: { value: '5' } });
@@ -315,12 +315,15 @@ it('panel Reset discards drafts first, then clears applied filters while preserv
 });
 
 describe('Pinyin | EN switch with Hanzi override', () => {
-  it('defaults to EN, switches to Pinyin + Exact, and disables both when Hanzi is typed', () => {
+  it('defaults to Auto, switches to Pinyin + Exact, and disables both when Hanzi is typed', () => {
     const onPyChange = vi.fn();
     const view = render(<PinyinSearchInput ariaLabel="Query" placeholder="Search" value="chi" onChange={vi.fn()} py={undefined} onPyChange={onPyChange}/>);
-    expect(screen.getByRole('button', { name: 'EN' })).toHaveAttribute('aria-pressed', 'true');
+    expect(screen.getByRole('button', { name: 'Auto' })).toHaveAttribute('aria-pressed', 'true');
+    expect(screen.getByRole('button', { name: 'EN' })).toHaveAttribute('aria-pressed', 'false');
     expect(screen.getByRole('button', { name: 'Pinyin' })).toHaveAttribute('aria-pressed', 'false');
     expect(screen.queryByRole('button', { name: 'Exact' })).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'EN' }));
+    expect(onPyChange).toHaveBeenLastCalledWith('english');
 
     fireEvent.click(screen.getByRole('button', { name: 'Pinyin' }));
     expect(onPyChange).toHaveBeenLastCalledWith('pinyin');
