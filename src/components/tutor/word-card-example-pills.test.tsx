@@ -20,11 +20,12 @@ vi.mock('@tanstack/react-router', () => ({
   useLocation: () => '/vocabulary',
   useSearch: () => ({}),
 }));
+const browsingPreferences = vi.hoisted(() => ({ includeTraditional: true }));
 vi.mock('./workspace', () => ({
   useOptionalWorkspace: () => null,
   useWorkspace: () => ({
     items: [], saved: [], toggleSaved: () => {},
-    preferences: { includeTraditional: true, pinyin: true, meaning: true, slow: false, cardExamplesLinks: false },
+    preferences: { includeTraditional: browsingPreferences.includeTraditional, pinyin: true, meaning: true, slow: false, cardExamplesLinks: false },
     catalogVersion: 0, theme: 'light', wordFrequencyVersion: 0, ensureWordFrequency: vi.fn(),
   }),
 }));
@@ -49,7 +50,7 @@ vi.mock('@/lib/audio', async () => {
   return { ...actual, playPronunciation: vi.fn(async () => ({ ok: false, canUseTts: false })) };
 });
 
-afterEach(cleanup);
+afterEach(() => { cleanup(); browsingPreferences.includeTraditional = true; });
 
 // Level 1 record whose entry records one conversational and one written example sentence.
 const RECORD = '41d48b35-b3b9-4d8c-878f-174bd46a0b65';
@@ -61,6 +62,14 @@ function exampleCards() {
 }
 
 describe('Recorded sentence style sits in the small card header row', () => {
+  it('keeps the unified word form selector when Traditional browsing is excluded', () => {
+    browsingPreferences.includeTraditional = false;
+    const word = groupVocabularyWords(words).find(item => item.id === '344de6da-967d-4b73-be0e-4c50afb60628');
+    if (!word) throw new Error('Missing 没有');
+    render(<WordDetailContent word={word}/>);
+    expect(screen.getByRole('group', { name: 'Script forms of 没有' })).toHaveTextContent('沒有');
+    expect(screen.getByRole('heading', { name: /do not have/ })).toHaveTextContent('to not be');
+  });
   it('integrates the reviewed form and meanings into the normal card heading', () => {
     hydrateCharacterVariants(JSON.parse(readFileSync('public/data/character-variants-v1.4.0.json', 'utf8')) as CharacterVariantFile);
     const word = groupVocabularyWords(words).find(item => item.id === '344de6da-967d-4b73-be0e-4c50afb60628');

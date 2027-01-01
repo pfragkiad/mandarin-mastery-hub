@@ -136,10 +136,11 @@ function FullWordDetailContent({ word: recordedWord, onNavigate, rankSource, gue
   // An idiom recorded in both scripts keeps its Simplified heading; the form switch below it
   // (URL `form=traditional`, replaced history) picks which form's characters Draw,
   // Decomposition and Etymology use. `studied` is the same record with that form's hanzi.
-  const includeTraditional = useWorkspace().preferences.includeTraditional;
-  const idiomTraditional = includeTraditional && word.idiomMeta?.traditional && word.idiomMeta.traditional !== word.hanzi ? word.idiomMeta.traditional : null;
-  const traditionalForms = useMemo(() => word.groupedSources && includeTraditional
-    ? recordedWordForms(word).filter(form => form !== word.hanzi) : [], [word, includeTraditional]);
+  // Browsing preferences filter library results, not the exact recorded forms of an open card.
+  // Keep explicit form links usable even when Traditional discovery is switched off.
+  const idiomTraditional = word.idiomMeta?.traditional && word.idiomMeta.traditional !== word.hanzi ? word.idiomMeta.traditional : null;
+  const traditionalForms = useMemo(() => word.groupedSources
+    ? recordedWordForms(word).filter(form => form !== word.hanzi) : [], [word]);
   const formSearch = useSearch({ strict: false }) as Record<string, unknown>;
   const alternatives = idiomTraditional ? [idiomTraditional] : traditionalForms;
   const selectedForm = formSearch['form'] === 'traditional' ? alternatives[0]
