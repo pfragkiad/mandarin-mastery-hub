@@ -326,3 +326,11 @@
 ## Roadpath shared UI
 - [x] Remove Roadpath-only CSS and chip component; reuse shared cards, selectors, buttons, audio and HSK pills.
 - [x] Check shared-control appearance and Roadpath navigation at wide/narrow widths; no overflow or page errors.
+
+## Start mastery-path card
+- [x] Add a stationary neon edge and match the resolved library-card width without changing random records.
+- [x] Keep the card short with square corners, as clarified by the owner; verify wide/narrow layouts.
+
+## Roadpath layout regression
+- [x] Restore original Roadpath structure and compact strips after the incompatible full-card replacement.
+- [x] Change only the Roadpath speaker to the existing common audio control; leave other original controls and layout unchanged. Verified 32px foreground speaker, tone selection/URL and compact tiers at 1280/1962/390px.
