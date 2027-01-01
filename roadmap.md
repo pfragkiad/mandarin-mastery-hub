@@ -339,3 +339,7 @@
 ## Roadpath layout regression
 - [x] Restore original Roadpath structure and compact strips after the incompatible full-card replacement.
 - [x] Change only the Roadpath speaker to the existing common audio control; leave other original controls and layout unchanged. Verified 32px foreground speaker, tone selection/URL and compact tiers at 1280/1962/390px.
+
+## Character of the day card span
+- [x] Span the card across two library columns when the grid below has three or more, one when it has two, and full width once the hero stacks; shorten it at the same time.
+- [x] Verify the card's left and right edges against the grid below at 1962/1390/1100/700/390px with no overflow; focused span test, shared control tests and build pass.

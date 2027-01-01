@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { words, vocabularyKind } from './mandarin';
-import { randomOverviewWord, overviewWordDestination, randomOverviewCharacter, overviewCharacterDestination } from './overview';
+import { dailyHeroCardSpan, randomOverviewWord, overviewWordDestination, randomOverviewCharacter, overviewCharacterDestination } from './overview';
 import { type LibraryEntry } from './character-library';
 import { defaultPreferences, restoredTheme } from './learning-preferences';
 
@@ -125,5 +125,14 @@ describe('Overview character of the day', () => {
     expect(greeting(8).hanzi).toBe('早上好');
     expect(greeting(14).hanzi).toBe('下午好');
     expect(greeting(21).hanzi).toBe('晚上好');
+  });
+});
+
+describe('Character of the day card span', () => {
+  it('takes two library columns only when the grid below has a third left for the greeting', () => {
+    expect(dailyHeroCardSpan(1)).toBe(1);
+    expect(dailyHeroCardSpan(2)).toBe(1);
+    expect(dailyHeroCardSpan(3)).toBe(2);
+    expect(dailyHeroCardSpan(9)).toBe(2);
   });
 });
